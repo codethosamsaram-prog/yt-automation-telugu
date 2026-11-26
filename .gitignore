@@ -26,3 +26,4 @@ web/.vercel/
 # other channels' transcripts: analysis only, never committed
 research/transcripts/
 research/thumbs/*.jpg
+research/vc_compare_out/

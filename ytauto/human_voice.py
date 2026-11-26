@@ -57,24 +57,38 @@ def take_for(board: dict, i: int) -> Path | None:
     return folder(board) / f"beat_{i:02d}.wav" if status(board)[i] == "ok" else None
 
 
-def process(raw: Path, out: Path) -> float:
+def process(raw: Path, out: Path, denoise: bool = True) -> float:
     """Browser recording -> clean mono WAV: rumble cut, light denoise, silence trimmed at both ends
-    (keeping a short natural tail). Returns the duration in seconds."""
+    (keeping a short natural tail). Returns the duration in seconds.
+    denoise=False for voice-changed takes: they're already clean, and afftdn strips the target voice's airy top
+    (measured 2026-11-27: brightness 2317 -> 1236 Hz, the converted voice drifted back toward the owner's)."""
     trim = "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.08:detection=rms"
-    chain = f"highpass=f=70,afftdn=nf=-28,{trim},areverse,{trim},areverse,apad=pad_dur=0.12"
+    dn = "afftdn=nf=-28," if denoise else ""
+    chain = f"highpass=f=70,{dn}{trim},areverse,{trim},areverse,apad=pad_dur=0.12"
     subprocess.run([settings.binary("ffmpeg"), "-loglevel", "error", "-y", "-i", str(raw), "-af", chain,
                     "-ar", str(audio.SR), "-ac", "1", str(out)], check=True)
     return len(audio._read(out)) / audio.SR
 
 
-def save_take(board: dict, i: int, raw: Path) -> float:
+def save_take(board: dict, i: int, raw: Path, converted: bool = False) -> float:
+    """converted=True: the take came out of the voice changer (no denoise here, none in the build chain either)."""
     d = folder(board)
     d.mkdir(parents=True, exist_ok=True)
-    dur = process(raw, d / f"beat_{i:02d}.wav")
+    dur = process(raw, d / f"beat_{i:02d}.wav", denoise=not converted)
     meta = _meta(board)
-    meta[str(i)] = {"hash": line_hash(board["beats"][i]["narration"]), "dur": round(dur, 2)}
+    meta[str(i)] = {"hash": line_hash(board["beats"][i]["narration"]), "dur": round(dur, 2), "vc": converted}
     (d / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     return dur
+
+
+def is_converted(take: str | Path) -> bool:
+    """True when voice_takes/<topic>/beat_NN.wav was produced by the voice changer (meta.json "vc")."""
+    p = Path(take)
+    m = re.search(r"beat_(\d+)", p.stem)
+    meta = p.parent / "meta.json"
+    if not m or not meta.exists():
+        return False
+    return bool(json.loads(meta.read_text(encoding="utf-8")).get(str(int(m.group(1))), {}).get("vc"))
 
 
 def speech_segments(wav: Path, min_pause: float = 0.16) -> list[tuple[float, float]]:

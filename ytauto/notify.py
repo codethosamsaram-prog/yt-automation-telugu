@@ -92,7 +92,14 @@ def topics(path: Path) -> None:
 
 
 def review() -> None:
-    entry = next(e for e in reversed(runlog.history()) if e.get("video_id"))
+    # the newest run log that uploaded something (test renders upload too but never enter history.json)
+    entry = None
+    for f in sorted(settings.LOGS.glob("run_*.json"), key=lambda f: f.stat().st_mtime, reverse=True):
+        run = json.loads(f.read_text(encoding="utf-8"))
+        if (run.get("youtube") or {}).get("video_id"):
+            entry = {"video_id": run["youtube"]["video_id"], "title": run.get("title", "")}
+            break
+    entry = entry or next(e for e in reversed(runlog.history()) if e.get("video_id"))
     vid = entry["video_id"]
     send(f"✅ Video ready for review: {entry.get('title', vid)[:70]}",
          f"<h2>{html.escape(entry.get('title', ''))}</h2>"

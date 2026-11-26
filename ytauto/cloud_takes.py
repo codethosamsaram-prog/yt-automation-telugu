@@ -25,7 +25,23 @@ import requests
 from . import human_voice, settings
 
 
-def install(board: dict, data: bytes) -> list[int]:
+def clean_zip(data: bytes) -> bytes:
+    """Denoise + trim every phone take BEFORE the voice change (a cleaner input converts better, and the converted
+    audio must not be denoised afterwards)."""
+    buf = io.BytesIO()
+    with zipfile.ZipFile(io.BytesIO(data)) as z, tempfile.TemporaryDirectory() as tmp, zipfile.ZipFile(buf, "w") as out:
+        for name in sorted(z.namelist()):
+            m = re.search(r"(beat_\d+)\.(webm|m4a|mp4|wav|ogg|mp3|aac)$", name, re.I)
+            if not m:
+                continue
+            src, dst = Path(tmp) / Path(name).name, Path(tmp) / f"{m.group(1)}.clean.wav"
+            src.write_bytes(z.read(name))
+            human_voice.process(src, dst, denoise=True)
+            out.write(dst, f"{m.group(1)}.wav")
+    return buf.getvalue()
+
+
+def install(board: dict, data: bytes, converted: bool = False) -> list[int]:
     """Unpack a zip of beat_NN.* files into the topic's takes folder; returns the beat indexes installed."""
     done = []
     with zipfile.ZipFile(io.BytesIO(data)) as z, tempfile.TemporaryDirectory() as tmp:
@@ -39,7 +55,7 @@ def install(board: dict, data: bytes) -> list[int]:
                 continue
             src = Path(tmp) / Path(name).name
             src.write_bytes(z.read(name))
-            dur = human_voice.save_take(board, i, src)
+            dur = human_voice.save_take(board, i, src, converted=converted)
             done.append(i)
             print(f"[takes] line {i + 1}: {dur:.1f}s")
     return done
@@ -65,8 +81,8 @@ def main() -> int:
         data = a.zip.read_bytes()
     if a.voice_change:
         from . import kaggle_vc
-        data = kaggle_vc.convert_zip(data)
-    done = install(board, data)
+        data = kaggle_vc.convert_zip(clean_zip(data))
+    done = install(board, data, converted=a.voice_change)
     st = human_voice.status(board)
     missing = [i + 1 for i, s in enumerate(st) if s != "ok"]
     print(f"[takes] installed {len(done)} files; {st.count('ok')}/{len(st)} lines ready"

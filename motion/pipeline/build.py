@@ -188,16 +188,18 @@ def _voice(i: int, text: str, reveal: bool, work: Path, take: str | None = None)
         # arnndn spits a full-scale burst into the last ~30 ms at end of stream (some lengths only), which
         # forced the final loudnorm into dynamic mode: pad 0.5 s of silence first, trim back right after
         take_s = len(audio._read(raw)) / audio.SR
-        chain = (f"volume={_take_gain(raw):.1f}dB,apad=pad_dur=0.5,arnndn=m='{rnn}':mix=0.95,"
-                 f"atrim=duration={take_s:.4f},afftdn=nr=6:nf=-55,"
+        converted = human_voice.is_converted(take)
+        # a voice-changed take is clean generated audio: no denoisers/gate/de-esser (they dull the target voice)
+        clean = (f"apad=pad_dur=0.5,arnndn=m='{rnn}':mix=0.95,atrim=duration={take_s:.4f},afftdn=nr=6:nf=-55,"
                  # soft downward gate: room tone between words drops ~20 dB, words untouched
-                 "agate=threshold=0.012:ratio=2.5:range=0.1:attack=4:release=180,"
+                 "agate=threshold=0.012:ratio=2.5:range=0.1:attack=4:release=180,") if not converted else ""
+        chain = (f"volume={_take_gain(raw):.1f}dB,{clean}"
                  # trim dead air at both ends, keep a short natural lead-in / tail
                  "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.12,areverse,"
                  "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.2,areverse,"
                  # a hesitation longer than 0.5 s is cut down to 0.5 s ("..." pauses stay, dead air goes)
                  "silenceremove=stop_periods=-1:stop_duration=0.5:stop_threshold=-42dB:stop_silence=0.5,"
-                 "deesser=i=0.5:m=0.5:f=0.5,"
+                 + ("deesser=i=0.5:m=0.5:f=0.5," if not converted else "") +
                  # "radio storyteller" (owner's pick 2026-11-26): warm body, airy top, close-mic compression,
                  # a whisper of room so it isn't bone-dry. Replaces the generic studio chain for human takes.
                  "equalizer=f=180:t=q:w=1.0:g=2,highshelf=f=8000:g=3,"
