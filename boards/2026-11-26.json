@@ -1,0 +1,158 @@
+{
+ "topic": "Kedarnath temple survived 2013 flood (30s sample)",
+ "angle": "the boulder that stopped the flood",
+ "title": "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood",
+ "thumbnail_text": "కూలని ఆలయం!",
+ "thumbnail_visual": "ancient stone Himalayan temple standing intact while a wall of muddy floodwater splits around a giant boulder behind it",
+ "description": [
+  "రెండు వేల పదమూడు కేదార్‌నాథ్ వరదల్లో అన్నీ కొట్టుకుపోయాయి, కానీ ఆలయం మాత్రం నిలిచింది. ఎందుకో ఈ వీడియోలో చూడండి.",
+  "భీమ శిల అనే ఒక పెద్ద బండరాయి వరదను ఎలా రెండుగా చీల్చిందో తెలుసుకోండి.",
+  "In June 2013, flash floods devastated Kedarnath in Uttarakhand. The ancient temple survived, and a huge boulder that came to rest behind it is believed to have split the flood. A 30-second sample."
+ ],
+ "tags": [
+  "Kedarnath",
+  "Kedarnath temple",
+  "Kedarnath flood 2013",
+  "Bheem Shila",
+  "Uttarakhand flood",
+  "Telugu facts",
+  "Telugu mystery",
+  "temple mystery",
+  "Shiva temple",
+  "Indian temples",
+  "Char Dham",
+  "Telugu documentary"
+ ],
+ "chapters": [
+  "జల ప్రళయం",
+  "అన్నీ కొట్టుకుపోయాయి",
+  "నిలిచిన ఆలయం",
+  "భీమ శిల"
+ ],
+ "sources": [
+  {
+   "title": "Kedarnath Temple - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kedarnath_Temple"
+  },
+  {
+   "title": "2013 North India floods - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2013_North_India_floods"
+  }
+ ],
+ "characters": {
+  "temple": {
+   "look": "Kedarnath Temple: ancient grey granite Nagara-style Hindu temple with one tall pyramidal stone shikhara tower and a pillared front hall with a sloped roof, in a high Himalayan valley below snow peaks",
+   "photo": {
+    "search": "Kedarnath Temple",
+    "pick": 2
+   }
+  }
+ },
+ "beats": [
+  {
+   "narration": "రెండు వేల పదమూడు... కేదార్‌నాథ్ మీద ఒక జల ప్రళయం విరుచుకుపడింది.",
+   "visual": "storm and flood over a Himalayan temple valley",
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "chapter": 0,
+   "reveal": true,
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "aerial view of a narrow Himalayan valley under black monsoon storm clouds, torrential rain, lightning, @temple small far below in the valley",
+     "motion": "zoom_in",
+     "label": "KEDARNATH, 2013"
+    },
+    {
+     "prompt": "a towering wall of muddy brown floodwater roaring down a steep mountain valley, carrying rocks and trees, spray and mist",
+     "motion": "zoom_out"
+    }
+   ],
+   "narration_roman": "Rendu vela padamoodu... Kedarnath meeda oka jala pralayam viruchukupadindi."
+  },
+  {
+   "narration": "ఇళ్ళు, హోటళ్ళు, రోడ్లు... అన్నీ కొట్టుకుపోయాయి. వేలాది మంది ప్రాణాలు పోయాయి.",
+   "visual": "buildings swept away by the flood",
+   "search": "Kedarnath Temple",
+   "chapter": 1,
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "multi-storey guesthouses in a mountain town collapsing into a raging brown river, debris everywhere, heavy rain, wide shot",
+     "motion": "pan_right"
+    },
+    {
+     "prompt": "a broken mountain road washed away by a flood, a lone abandoned umbrella on the mud, grey rain, sorrowful mood",
+     "motion": "zoom_in"
+    }
+   ],
+   "narration_roman": "Illu, hotallu, roadlu... anni kottukupoyaayi. Velaadi mandi praanaalu poyaayi."
+  },
+  {
+   "narration": "కానీ వెయ్యి ఏళ్ళ నాటి ఆ ఆలయం... చెక్కుచెదరలేదు!",
+   "visual": "the ancient temple standing intact after the flood",
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "chapter": 2,
+   "reveal": true,
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "@temple standing perfectly intact amid mud, boulders and destroyed buildings after a flood, morning mist, god rays",
+     "motion": "zoom_in",
+     "label": "UNTOUCHED"
+    },
+    {
+     "search": "Kedarnath flood",
+     "pick": 3,
+     "motion": "pan_right",
+     "label": "REAL PHOTO, 2014"
+    }
+   ],
+   "narration_roman": "Kaani veyyi ella naati aa aalayam... chekku chedaraledu!"
+  },
+  {
+   "narration": "ఎందుకు తెలుసా? పైనుంచి కొట్టుకొచ్చిన ఒక పెద్ద బండరాయి... సరిగ్గా ఆలయం వెనుక ఆగిపోయింది.",
+   "visual": "a giant boulder stops right behind the temple",
+   "search": "Kedarnath Temple",
+   "chapter": 3,
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "a giant boulder tumbling down a mountainside inside a torrent of floodwater toward @temple, dramatic low angle",
+     "motion": "zoom_in"
+    },
+    {
+     "search": "Bhim Shila Kedarnath",
+     "pick": 1,
+     "motion": "zoom_out",
+     "label": "THE REAL ROCK"
+    }
+   ],
+   "narration_roman": "Enduku telusaa? Painunchi kottukochchina oka pedda bandaraayi... sariggaa aalayam venuka aagipoyindi."
+  },
+  {
+   "narration": "ఆ రాయి వరదను రెండుగా చీల్చింది. ఇప్పుడు భక్తులు దాన్ని భీమ శిల అని పూజిస్తారు.",
+   "visual": "the boulder splitting the flood, devotees praying",
+   "search": "Kedarnath Temple",
+   "chapter": 3,
+   "reveal": true,
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "top-down drone view of brown floodwater splitting into two streams around a huge rock, sparing @temple below it",
+     "motion": "pan_left",
+     "label": "BHEEM SHILA"
+    },
+    {
+     "search": "Kedarnath Temple",
+     "pick": 5,
+     "motion": "zoom_in"
+    }
+   ],
+   "narration_roman": "Aa raayi varadanu renduga cheelchindi. Ippudu bhaktulu daanni Bheema Shila ani poojistaaru."
+  }
+ ],
+ "music": "auto",
+ "minutes": 0.5
+}

@@ -1,0 +1,52 @@
+{
+  "date": "20261125",
+  "started": "2026-11-25T23:34:37+05:30",
+  "events": [
+    {
+      "t": "2026-11-25T23:34:37+05:30",
+      "step": "validate",
+      "msg": "5 beats, 48 words, visuals {'ai_video': 0, 'ai_image': 5, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-11-25T23:34:37+05:30",
+      "step": "validate",
+      "msg": "warning: no callout cards: add 'callout' to the key stat/hook beats"
+    },
+    {
+      "t": "2026-11-25T23:34:37+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 0/5 beats, edge-tts for the other 5"
+    },
+    {
+      "t": "2026-11-25T23:34:37+05:30",
+      "step": "motion",
+      "msg": "5 scenes: story=5, photo=0, map=0, document=0, checklist=0, split=0, chapter=0; AI shots {'generated': 0, 'cached': 7, 'failed': 0, 'providers': {}}"
+    },
+    {
+      "t": "2026-11-25T23:34:37+05:30",
+      "step": "music",
+      "msg": "krishna_flute (krishna_flute.wav), volume 0.24, duck 0.6"
+    },
+    {
+      "t": "2026-11-25T23:42:09+05:30",
+      "step": "render",
+      "msg": "motion engine: 5 scenes, 18.9 MB, 3 archive credits, 7 AI images"
+    },
+    {
+      "t": "2026-11-25T23:42:19+05:30",
+      "step": "thumbnail",
+      "msg": "thumbnail.jpg 299 KB, classic, text 'కూలని ఆలయం!'"
+    }
+  ],
+  "status": "failed:verify",
+  "topic": "Kedarnath temple survived 2013 flood (30s sample)",
+  "title": "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood",
+  "errors": [
+    {
+      "t": "2026-11-25T23:42:23+05:30",
+      "step": "verify",
+      "error": "RuntimeError: ffprobe checks failed: duration 25.9s < 45s",
+      "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\bobbi\\Desktop\\yt automation\\ytauto\\main.py\", line 65, in main\n    report = editor.verify(final, expected)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\bobbi\\Desktop\\yt automation\\ytauto\\editor.py\", line 434, in verify\n    raise RuntimeError(\"ffprobe checks failed: \" + \"; \".join(problems))\nRuntimeError: ffprobe checks failed: duration 25.9s < 45s\n"
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+"""Script + images -> scene JSON -> 1080p60 documentary render.
+
+    python -m pipeline.build examples/sr71.script.json            # build props + render out/sr71.mp4
+    python -m pipeline.build examples/sr71.script.json --props-only
+
+The script is the scene schema (src/schema.ts) with local image paths and narration text instead of
+public/ paths and frame counts. Narration uses the project's Telugu chain (ytauto.audio: number/acronym
+normalization + edge-tts te-IN-MohanNeural with question/reveal pitch), so durations come from the real voice.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import math
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+MOTION = Path(__file__).resolve().parent.parent
+ROOT = MOTION.parent
+sys.path.insert(0, str(ROOT))
+
+from ytauto import audio, human_voice, settings  # noqa: E402
+
+from . import archive, depth_layers, fact_sheet, sfx_bank  # noqa: E402
+
+PUBLIC = MOTION / "public"
+RUN = PUBLIC / "run"
+FPS = 30  # 30 fps: looks the same for documentary motion, renders ~2x faster than 60
+T = 9  # transition frames (0.3 s)
+
+
+def _asset(path: str, base: Path) -> str:
+    """Copy a local asset into public/run/ and return its public path."""
+    src = (base / path).resolve() if not Path(path).is_absolute() else Path(path)
+    if not src.exists():
+        raise FileNotFoundError(src)
+    # archive photos are all called 00.jpg, 01.jpg... in per-query folders: keep public names unique
+    tag = __import__("hashlib").md5(str(src).encode()).hexdigest()[:6]
+    dst = RUN / f"{src.stem}_{tag}{src.suffix}" if src.parent != RUN else src
+    if src != dst:
+        shutil.copy(src, dst)
+    return f"run/{dst.name}"
+
+
+def _photo_file(spec: dict, base: Path, used: set[str], credits: list[dict]) -> str:
+    """A scene image: an explicit file ("image"/"src"), or an archive photo for "search" (candidate "pick", default best)."""
+    if spec.get("image") or spec.get("src"):
+        return spec.get("image") or spec["src"]
+    query, pick = spec["search"], spec.get("pick")
+    if pick:
+        cands = archive.search(query, sources=spec.get("sources"))
+        c = next((c for c in cands if c["n"] == pick), None)
+        if not c:
+            raise LookupError(f"pick {pick} not among {len(cands)} candidates for {query!r}")
+        if not archive.full(c):
+            raise LookupError(f"pick {pick} for {query!r}: the full-size photo is too small or unavailable")
+        used.add(archive.key(c))
+    else:
+        try:
+            c = archive.fetch(query, used, spec.get("sources"))
+        except LookupError:
+            # one missing photo must not kill a 4-minute render: fall back to the video's main subject
+            if not spec.get("fallback_search"):
+                raise
+            print(f"[archive] nothing for {query!r}; falling back to {spec['fallback_search']!r}")
+            c = archive.fetch(spec["fallback_search"], used, spec.get("sources"))
+    credits.append({k: c[k] for k in ("title", "author", "license", "provider", "source_url")})
+    print(f"[archive] {query!r} -> #{c['n']} {c['title'][:60]} ({c['license']})")
+    return str(ROOT / c["file"])
+
+
+def _fact_document(fact: dict, idx: int, dur: float, t_in: float) -> dict:
+    """A generated fact sheet; highlight sweeps spread over the first ~70% of the narration."""
+    out = RUN / f"fact_{idx:02d}.jpg"
+    boxes = fact_sheet.make(fact["title"], fact["source"], fact["paragraphs"], fact.get("highlight", []), out)
+    start, span = t_in + 0.9, max(0.6, dur * 0.7 - 0.9)
+    for i, b in enumerate(boxes):
+        b["at"] = round(start + span * i / max(1, len(boxes)), 2)
+    doc = {"src": f"run/{out.name}", "highlights": boxes}
+    if fact.get("headline"):
+        doc["headline"] = fact["headline"]
+    return doc
+
+
+def _photo_spec(spec: dict, base: Path, used: set[str], credits: list[dict], parallax: bool = True) -> dict:
+    """Image file (AI shot or archive search) -> public photo dict with depth planes."""
+    photo = {"motion": spec.get("motion", "push_in"), "era": spec.get("era", "modern"), "frame": "full"}
+    photo["src"] = _asset(_photo_file(spec, base, used, credits), base)
+    if parallax:
+        info = depth_layers.make_planes(PUBLIC / photo["src"], RUN)
+        photo["planes"] = [f"run/{p}" for p in info["planes"]]
+    return photo
+
+
+def _pauses(wav: Path, min_gap: float = 0.12) -> list[tuple[float, float]]:
+    """Breaths/pauses inside a narration take: (start, end) seconds where the 20 ms RMS stays 16 dB under the speech
+    (tuned on the owner's takes 2026-11-26: 26 dB missed soft breaths)."""
+    import numpy as np
+    sig = audio._read(wav)
+    hop = int(0.02 * audio.SR)
+    rms = np.sqrt(np.convolve(sig ** 2, np.ones(hop) / hop, mode="same")[::hop] + 1e-12)
+    loud = np.percentile(rms, 90)
+    quiet = rms < loud * 10 ** (-16 / 20)
+    end = len(rms) * 0.02 - 0.3  # the tail after the last word is not a pause
+    out, start = [], None
+    for k, q in enumerate(np.append(quiet, False)):
+        if q and start is None:
+            start = k
+        elif not q and start is not None:
+            a, b = start * 0.02, k * 0.02
+            if b - a >= min_gap and a > 0.15 and b < end:  # skip the lead-in silence and the tail
+                out.append((a, b))
+            start = None
+    return out
+
+
+def _story(raw: dict, words: list[dict], frames: int, t_in: int, base: Path, used: set[str], credits: list[dict],
+           pauses: list[tuple[float, float]] | None = None) -> list[dict]:
+    """1-3 shots splitting one beat. With a recorded take each cut lands in the narrator's real pause nearest the
+    even split (the picture turns when the sentence turns); with TTS, just before the word at the split."""
+    shots, n = [], len(raw["shots"])
+    for k, spec in enumerate(raw["shots"]):
+        if k == 0:
+            start = 0
+        elif pauses:
+            voiced = (frames - t_in - T) / FPS
+            goal = voiced * k / n
+            # nearest pause to the even split, favouring longer ones (a sentence break beats a quick breath)
+            prev = (shots[-1]["from"] - t_in) / FPS if shots else 0.0
+            # only pauses that leave both neighbouring shots >= 1.2 s on screen
+            ok = [p for p in pauses if prev + 1.2 <= (p[0] + p[1]) / 2 <= voiced - 1.2]
+            a, b = min(ok, key=lambda p: abs((p[0] + p[1]) / 2 - goal) - (p[1] - p[0])) if ok else (goal, goal)
+            mid = (a + b) / 2 if abs((a + b) / 2 - goal) < voiced * 0.35 else goal
+            start = max(t_in + 6, round(t_in + mid * FPS))
+        elif words:
+            w = words[min(len(words) - 1, round(k * len(words) / n))]
+            start = max(t_in + 6, round(w["t"] * FPS) - 3)
+        else:
+            start = round(frames * k / n)
+        shot = {"photo": _photo_spec(spec, base, used, credits), "from": start}
+        for f in ("label", "quote"):
+            if spec.get(f):
+                shot[f] = spec[f]
+        if spec.get("inset"):
+            ins = spec["inset"]
+            try:  # evidence is a bonus: a missing archive photo must not stop the render
+                shot["inset"] = {"src": _asset(_photo_file(ins, base, used, credits), base)}
+                if ins.get("label"):
+                    shot["inset"]["label"] = ins["label"]
+            except (LookupError, OSError) as exc:
+                print(f"[inset] skipped {ins.get('search')!r}: {exc}")
+        shots.append(shot)
+    # a shot squeezed under ~1.2 s by word timing reads as a glitch: drop it
+    keep = [shots[0]] + [b for a, b in zip(shots, shots[1:]) if b["from"] - a["from"] >= 36]
+    keep = [a for a, b in zip(keep, keep[1:] + [{"from": frames}]) if b["from"] - a["from"] >= 36] or keep[:1]
+    keep[0]["from"] = 0
+    return keep
+
+
+def _take_gain(wav: Path, target: float = -19.0) -> float:
+    """dB to bring a recorded take to `target` LUFS (before the studio compressor), capped at +30 dB."""
+    err = subprocess.run([settings.binary("ffmpeg"), "-hide_banner", "-i", str(wav), "-af", "ebur128", "-f", "null", "-"],
+                         capture_output=True, text=True, encoding="utf-8", errors="replace").stderr
+    import re as _re
+    m = _re.findall(r"I:\s+(-?[\d.]+) LUFS", err)
+    return min(30.0, target - float(m[-1])) if m else 0.0
+
+
+def _voice(i: int, text: str, reveal: bool, work: Path, take: str | None = None) -> tuple[str, float, list[dict]]:
+    """Narration for one scene: the narrator's recorded take when there is one, else edge-tts."""
+    tokens = text.split()
+    wav = RUN / f"voice_{i:02d}.wav"
+    if take:
+        shutil.copy(take, wav)
+        spoken, words = None, None
+    else:
+        spoken = [audio.normalize_telugu_tts(t) if t != "ఒక" else t for t in audio.normalize_tokens(tokens)]
+        words = audio.edge_beat(" ".join(spoken), reveal, wav, work, f"m{i:02d}")
+    # studio chain (EQ + compressor) per scene; loudness is normalised once on the final mix
+    chain = ",".join(f for f in settings.CFG["audio"]["voice_master"].split(",") if not f.startswith("loudnorm"))
+    raw = wav.with_name(wav.stem + "_raw.wav")
+    wav.replace(raw)
+    if take:  # a human take: bring every line to the same loudness first (mic distance varies line to line)
+        rnn = str(ROOT / "assets" / "rnnoise" / "cb.rnnn").replace("\\", "/").replace(":", "\:")
+        chain = (f"volume={_take_gain(raw):.1f}dB,arnndn=m='{rnn}':mix=0.95,afftdn=nr=6:nf=-55,"
+                 # soft downward gate: room tone between words drops ~20 dB, words untouched
+                 "agate=threshold=0.012:ratio=2.5:range=0.1:attack=4:release=180,"
+                 # trim dead air at both ends, keep a short natural lead-in / tail
+                 "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.12,areverse,"
+                 "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.2,areverse,"
+                 # a hesitation longer than 0.5 s is cut down to 0.5 s ("..." pauses stay, dead air goes)
+                 "silenceremove=stop_periods=-1:stop_duration=0.5:stop_threshold=-42dB:stop_silence=0.5,"
+                 "deesser=i=0.5:m=0.5:f=0.5,"
+                 # "radio storyteller" (owner's pick 2026-11-26): warm body, airy top, close-mic compression,
+                 # a whisper of room so it isn't bone-dry. Replaces the generic studio chain for human takes.
+                 "equalizer=f=180:t=q:w=1.0:g=2,highshelf=f=8000:g=3,"
+                 "acompressor=threshold=-24dB:ratio=4:attack=5:release=120:makeup=3,"
+                 "aecho=0.9:0.4:22:0.05,alimiter=limit=0.89:level=disabled")
+    subprocess.run([settings.binary("ffmpeg"), "-loglevel", "error", "-y", "-i", str(raw), "-af", chain,
+                    "-ar", str(audio.SR), "-ac", "1", str(wav)], check=True)
+    raw.unlink()
+    dur = len(audio._read(wav)) / audio.SR
+    if take:
+        times = human_voice.word_times(tokens, wav)
+        _voice.spoken[i] = ""  # a person read it: nothing for the TTS-leak check
+    else:
+        times = audio.token_times(tokens, spoken, words, dur)
+        _voice.spoken[i] = " ".join(spoken)
+    return f"run/{wav.name}", dur, [{"w": tok, "t": round(t, 3), "e": round(e, 3)} for tok, (t, e) in zip(tokens, times)]
+
+
+_voice.spoken = {}  # scene index -> the exact text the TTS spoke (QA checks it for digit/acronym leaks)
+
+
+def build(script_path: Path) -> Path:
+    script = json.loads(script_path.read_text(encoding="utf-8"))
+    base = script_path.parent
+    shutil.rmtree(RUN, ignore_errors=True)
+    RUN.mkdir(parents=True)
+    work = settings.WORK / "motion"
+    work.mkdir(parents=True, exist_ok=True)
+    sfx_bank.ensure(PUBLIC / "sfx")
+    scenes, credits, used = [], [], set()
+    for i, raw in enumerate(script["scenes"]):
+        s = {k: v for k, v in raw.items() if k not in ("narration", "image", "search", "pick", "sources", "fact", "fallback_search", "take", "shots")}
+        s.setdefault("id", f"s{i:02d}")
+        t_in = 0 if i == 0 or s.get("transitionIn") == "cut" else T
+        if raw.get("narration"):
+            voice, dur, words = _voice(i, raw["narration"], raw.get("reveal", False), work, raw.get("take"))
+            s["voice"] = voice
+            s["spoken"] = _voice.spoken[i]
+            s["words"] = [{**w, "t": w["t"] + t_in / FPS, "e": w["e"] + t_in / FPS} for w in words]
+        else:
+            dur = float(raw.get("seconds", 3.0))
+        if s["type"] == "photo":
+            photo = dict(s.get("photo", {}))
+            img = _asset(_photo_file(raw, base, used, credits), base)
+            photo["src"] = img
+            if photo.pop("parallax", True):
+                info = depth_layers.make_planes(PUBLIC / img, RUN)
+                photo["planes"] = [f"run/{p}" for p in info["planes"]]
+            s["photo"] = photo
+        frames = t_in + math.ceil((dur + (0.35 if raw.get("narration") else 0)) * FPS) + T
+        if s["type"] == "story":
+            pauses = _pauses(PUBLIC / s["voice"]) if raw.get("take") and s.get("voice") else None
+            s["shots"] = _story(raw, s.get("words", []), frames, t_in, base, used, credits, pauses)
+            if pauses:
+                print(f"[align] {s['id']}: pauses {[(round(a, 2), round(b, 2)) for a, b in pauses]} -> cuts at "
+                      f"{[round((sh['from'] - t_in) / FPS, 2) for sh in s['shots'][1:]]} s")
+        if s["type"] == "document":
+            if raw.get("fact"):
+                s["document"] = _fact_document(raw["fact"], i, dur, t_in / FPS)
+                credits.append({"title": raw["fact"]["title"], "author": "", "license": "", "provider": "text",
+                                "source_url": raw["fact"]["source"]})
+            else:
+                s["document"] = {**s["document"], "src": _asset(s["document"]["src"], base)}
+        if s["type"] == "split":
+            for side in ("left", "right"):
+                spec = s["split"][side]
+                s["split"][side] = {"label": spec["label"], "src": _asset(_photo_file(spec, base, used, credits), base)}
+        # room for the incoming transition, the voice, a breath, and the next scene's transition
+        s["durationInFrames"] = frames
+        scenes.append(s)
+        print(f"[scene] {s['id']} {s['type']}: {s['durationInFrames'] / FPS:.1f}s")
+    (RUN / "credits.json").write_text(json.dumps(credits, ensure_ascii=False, indent=1), encoding="utf-8")
+    music = script.get("music")
+    if music is None:  # the project's generated warm piano bed
+        music_src = audio.pick_music()
+        shutil.copy(music_src, RUN / "music.wav")
+        music = "run/music.wav"
+    elif music:
+        music = _asset(music, base)
+    props = {"fps": FPS, "transitionFrames": T, "music": music or None, "musicVolume": script.get("musicVolume", 0.14),
+             "musicDuck": script.get("musicDuck", 0.45),
+             "sfxVolume": script.get("sfxVolume", 0.4), "captionFont": "Noto Sans Telugu",
+             "captions": bool(script.get("captions", settings.CFG.get("captions", {}).get("burn_in", False))), "scenes": scenes}
+    if not props["music"]:
+        props.pop("music")
+    out = RUN / "props.json"
+    out.write_text(json.dumps(props, ensure_ascii=False, indent=1), encoding="utf-8")
+    return out
+
+
+def render(props: Path, name: str) -> Path:
+    out = MOTION / "out" / f"{name}.mp4"
+    out.parent.mkdir(exist_ok=True)
+    npx = shutil.which("npx") or shutil.which("npx.cmd")
+    subprocess.run([npx, "remotion", "render", "src/index.ts", "Documentary", str(out), f"--props={props}",
+                    "--concurrency=50%", "--crf=22", "--log=warn"], cwd=MOTION, check=True)
+    return out
+
+
+if __name__ == "__main__":
+    if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
+        sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("script", type=Path)
+    ap.add_argument("--props-only", action="store_true")
+    a = ap.parse_args()
+    p = build(a.script)
+    print(f"[props] {p}")
+    if not a.props_only:
+        print(f"[render] {render(p, a.script.stem.split('.')[0])}")

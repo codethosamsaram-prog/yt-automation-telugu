@@ -1,0 +1,134 @@
+{
+ "engine": "motion",
+ "channel_name": "Deep Telugu Explained",
+ "language": "te",
+ "voice": "te-IN-MohanNeural",
+ "voice_en": "en-IN-PrabhatNeural",
+ "voice_rate": "+5%",
+ "format": "long",
+ "script": {
+  "minutes": 4,
+  "words": {
+   "te": [
+    330,
+    420
+   ],
+   "en": [
+    520,
+    650
+   ]
+  },
+  "words_note": "Telugu edge-tts runs at 1.56 words/s (measured), English ~2.4: both ranges give 3.5-4.5 minutes",
+  "beats": [
+   30,
+   34
+  ],
+  "ai_video": [
+   1,
+   2
+  ],
+  "ai_image": [
+   19,
+   22
+  ],
+  "stock_video": [
+   9,
+   11
+  ]
+ },
+ "publish": {
+  "timezone": "Asia/Kolkata",
+  "peak_slot": "19:30",
+  "publish_now_window_minutes": 30,
+  "privacy": "private",
+  "category_id": "27",
+  "review": true
+ },
+ "reference_channels": {
+  "primary": {
+   "name": "Think Deep",
+   "id": "UCfPUSRpnCWPgWv3CEIoYf4A"
+  },
+  "comparable": [
+   {
+    "name": "BBC News Telugu",
+    "id": "UCiTCB-B_weEmwHk7ifNobQw"
+   },
+   {
+    "name": "Anaati Kathalu",
+    "id": "UC7RTvwkgfjabB9-iIeUTadA"
+   },
+   {
+    "name": "RTV",
+    "id": "UCE5RIa7b_JIK0a31Uaq4xRw"
+   },
+   {
+    "name": "Varahi News",
+    "id": "UCK-jgcnISpQw2GSTn83uSRQ"
+   }
+  ],
+  "videos_per_channel": 20,
+  "transcripts_from_top": 4
+ },
+ "visuals": {
+  "style": "cinematic dark documentary illustration, dramatic rim lighting, deep moody shadows, rich color contrast, 8k, no text",
+  "negative": "text, letters, words, watermark, logo, signature, caption, blurry, deformed, cartoon",
+  "video_spaces": [
+   "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+   "multimodalart/wan2-1-fast",
+   "r3gm/wan2-2-fp8da-aoti-preview"
+  ],
+  "video_timeout_seconds": 90,
+  "zoom_max": 1.14,
+  "zoom_fallback": 1.18,
+  "crossfade": 0.35,
+  "shot_seconds": [
+   3.5,
+   5.0
+  ],
+  "chapter_card_seconds": 1.0,
+  "callout_seconds": 3.2,
+  "alt_prompts": [
+   "extreme close-up detail shot of the same subject",
+   "wide establishing shot from a different angle"
+  ],
+  "max_ai_video_clips": 2,
+  "max_alt_images": 8,
+  "flux_steps": 4
+ },
+ "captions": {
+  "timing": "edge",
+  "whisper_model": "small",
+  "min_match": 0.35,
+  "burn_in": false
+ },
+ "audio": {
+  "music_db": -19,
+  "music_duck_db": -26,
+  "music_fade": 2.5,
+  "sfx_db": -6,
+  "beat_pause": 0.2,
+  "chapter_pause": 0.55,
+  "question_pitch": "+2Hz",
+  "reveal_pitch": "-3Hz",
+  "voice_master": "highpass=f=80,lowpass=f=13000,equalizer=f=160:t=q:w=1.2:g=2.5,equalizer=f=3200:t=q:w=1.5:g=2.0,acompressor=threshold=-18dB:ratio=3.2:attack=12:release=140:makeup=2,loudnorm=I=-16:TP=-1.5:LRA=8",
+  "clone_spaces": [
+   "ai4bharat/IndicF5",
+   "mrfakename/E2-F5-TTS"
+  ],
+  "clone_timeout_seconds": 120,
+  "music_tracks": [
+   "pleasant_storytelling",
+   "warm_mystery_piano"
+  ],
+  "require_human_voice": false
+ },
+ "scenes": {
+  "style": "cinematic film still, photorealistic, dramatic volumetric lighting, deep moody shadows, teal and orange color grade, shallow depth of field, anamorphic 16:9 composition, highly detailed, no text, no letters, no watermark",
+  "shots_per_beat": [
+   1,
+   3
+  ],
+  "note": "AI-scene-first (2026-11-25): ~70% of beats are 'shots' (ytauto/scenes.py), archive photos for evidence insets + fallback"
+ }
+}

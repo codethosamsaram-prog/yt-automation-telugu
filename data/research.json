@@ -1,0 +1,1262 @@
+{
+ "date": "20261124",
+ "channels": [
+  {
+   "id": "UCfPUSRpnCWPgWv3CEIoYf4A",
+   "name": "Think Deep",
+   "primary": true,
+   "source": "yt-dlp",
+   "median_views": 115500.0,
+   "videos": [
+    {
+     "id": "y1ZHac-MUgc",
+     "title": "బ్రిటిష్ సామ్రాజ్యం ఇంత వేగంగా ఎలా కూలింది? | How the British Empire Fell",
+     "views": 26000,
+     "duration": 777,
+     "description": "",
+     "outlier": 0.23
+    },
+    {
+     "id": "GqGfsejXOow",
+     "title": "భూమి కంటే మెరుగైన గ్రహం, కానీ నరకం! | Scientists Found a Better Earth",
+     "views": 119000,
+     "duration": 630,
+     "description": "",
+     "outlier": 1.03
+    },
+    {
+     "id": "puA-EWaY8nk",
+     "title": "టైటానిక్ కంటే బలమైన నౌక 55 నిమిషాల్లో ఎలా మునిగింది? | Sinking of Britannic",
+     "views": 96000,
+     "duration": 689,
+     "description": "",
+     "outlier": 0.83
+    },
+    {
+     "id": "Jjt4xbmPWfk",
+     "title": "ఒక్క ముద్దుకు ₹50,000.. బెంగళూరు ప్రిన్సిపాల్ హనీ ట్రాప్! | Bengaluru Honey Trap Case",
+     "views": 107000,
+     "duration": 898,
+     "description": "",
+     "outlier": 0.93
+    },
+    {
+     "id": "-sjILai4vFM",
+     "title": "నక్షత్రం లోపల దాక్కున్న రాక్షస బ్లాక్ హోల్! | Giant Black Hole Inside a Star",
+     "views": 91000,
+     "duration": 610,
+     "description": "",
+     "outlier": 0.79
+    },
+    {
+     "id": "YrbOKwpSMIM",
+     "title": "\"నేను చిక్కుకుపోయాను\".. అంకిత చివరి ఫోన్ కాల్! | Ankita Bhandari's Last Call",
+     "views": 129000,
+     "duration": 822,
+     "description": "",
+     "outlier": 1.12
+    },
+    {
+     "id": "vpHeZ2S4d-E",
+     "title": "100 ఏళ్లుగా మనుషులకు దొరకని సముద్ర రాక్షసి! | The Ocean Monster Still Hiding",
+     "views": 147000,
+     "duration": 640,
+     "description": "",
+     "outlier": 1.27
+    },
+    {
+     "id": "4T_EDr97PLM",
+     "title": "ఈ చేప కనిపిస్తే ప్రళయం వస్తుందా? | Mystery of the Doomsday Oarfish",
+     "views": 297000,
+     "duration": 673,
+     "description": "",
+     "outlier": 2.57
+    },
+    {
+     "id": "vudO4tiLL3E",
+     "title": "ఖాళీ ఆయిల్ ట్యాంకర్ ఎందుకు అంత ప్రమాదకరం? | Why Empty Oil Tankers Can Explode",
+     "views": 69000,
+     "duration": 542,
+     "description": "",
+     "outlier": 0.6
+    },
+    {
+     "id": "FKGYA_KZOR8",
+     "title": "దావూద్ ఇబ్రహీంకే చెమటలు పట్టించిన ముంబై డాన్! | The Don Who Terrified Dawood",
+     "views": 304000,
+     "duration": 1020,
+     "description": "",
+     "outlier": 2.63
+    },
+    {
+     "id": "vdrq2VzrEI0",
+     "title": "మరో యూనివర్స్ నుంచి వచ్చిన రహస్య శబ్దం! | Mystery Signal From Another Universe",
+     "views": 39000,
+     "duration": 632,
+     "description": "",
+     "outlier": 0.34
+    },
+    {
+     "id": "80dNjsklZPo",
+     "title": "డైనోసార్లను చంపింది ఒక్క ఆస్టరాయిడ్ కాదా? | New Dinosaur Extinction Proof",
+     "views": 124000,
+     "duration": 552,
+     "description": "",
+     "outlier": 1.07
+    },
+    {
+     "id": "IEpSTKvDwhU",
+     "title": "50 లక్షల మంది ఉన్న నగరం ఎలా మాయమైంది? | Mystery of Indus Valley Civilization",
+     "views": 66000,
+     "duration": 502,
+     "description": "",
+     "outlier": 0.57
+    },
+    {
+     "id": "1FQwIzdyGRo",
+     "title": "20,000 కిలోల యాంకర్ షిప్‌ను ఎందుకు ఆపలేదు? | Why Giant Anchors Can't Stop Ships",
+     "views": 185000,
+     "duration": 523,
+     "description": "",
+     "outlier": 1.6
+    },
+    {
+     "id": "p_W_0Q0Ieu0",
+     "title": "ఒక్క బుల్లెట్ వాడకుండా దావూద్‌ను కొట్టిన RAW! | RAW's Silent Revenge",
+     "views": 576000,
+     "duration": 893,
+     "description": "",
+     "outlier": 4.99
+    },
+    {
+     "id": "aCndoCfQkZ4",
+     "title": "భారత్ దగ్గరున్న టాప్ 5 ప్రమాదకరమైన క్షిపణులు! | India's Top 5 Deadliest Missiles",
+     "views": 82000,
+     "duration": 455,
+     "description": "",
+     "outlier": 0.71
+    },
+    {
+     "id": "41HPMsSGgSo",
+     "title": "అంతరిక్షం వదిలి సముద్రం అడుగున నాసా ఏం వెతుకుతోంది? | What NASA Is Looking For",
+     "views": 120000,
+     "duration": 464,
+     "description": "",
+     "outlier": 1.04
+    },
+    {
+     "id": "FHRu2fZfYHM",
+     "title": "థార్ ఎడారిలో 91 రోజులు ఒంటరిగా బతికిన అమ్మాయి! | 91 Days Alone in the Thar Desert",
+     "views": 70000,
+     "duration": 462,
+     "description": "",
+     "outlier": 0.61
+    },
+    {
+     "id": "cNGWX_iwdp8",
+     "title": "0.3 సెకన్లలో ఫైటర్ జెట్ సీట్ ఎలా బయటకు వస్తుంది? | How Fighter Jet Ejection Works",
+     "views": 213000,
+     "duration": 497,
+     "description": "",
+     "outlier": 1.84
+    },
+    {
+     "id": "bAnkufOa_Co",
+     "title": "పాకిస్థాన్‌లో అజిత్ దోవల్ పట్టుబడ్డ వేళ! | When Ajit Doval Was Caught in Pakistan",
+     "views": 112000,
+     "duration": 962,
+     "description": "",
+     "outlier": 0.97
+    }
+   ]
+  },
+  {
+   "id": "UCiTCB-B_weEmwHk7ifNobQw",
+   "name": "BBC News Telugu",
+   "primary": false,
+   "source": "yt-dlp",
+   "median_views": 58000,
+   "videos": [
+    {
+     "id": "dg6wvIYhNto",
+     "title": "Nvidia: Jensen Huangను మళ్లీ నియమించడంలో Trump పాత్రపై విమర్శలు | BBC Prapancham with Gowthami Khan",
+     "views": 1500,
+     "duration": 662,
+     "description": "",
+     "outlier": 0.03
+    },
+    {
+     "id": "zxpMz_9i7wA",
+     "title": "Weather Report: తెలుగు రాష్ట్రాల్లో వర్షాలు ఎక్కడ పడతాయి?  హైదరాబాద్‌లో వాతావరణం ఎలా ఉండబోతోంది?",
+     "views": 17000,
+     "duration": 183,
+     "description": "",
+     "outlier": 0.29
+    },
+    {
+     "id": "sar3HeFzBn0",
+     "title": "Polavaram Project నిర్మాణం ఎంతవరకు వచ్చింది? ఎప్పటికి పూర్తవుతుంది? | Ground Report | BBC Telugu",
+     "views": 70000,
+     "duration": 628,
+     "description": "",
+     "outlier": 1.21
+    },
+    {
+     "id": "vAqh4K4iufI",
+     "title": "ఈ-ఆటోతో మారిన జీవితం: నెలకు రూ. 45 వేలు సంపాదిస్తూ కొడుకును సైంటిస్ట్ చేయాలని తల్లి కల | BBC Telugu",
+     "views": 44000,
+     "duration": 397,
+     "description": "",
+     "outlier": 0.76
+    },
+    {
+     "id": "vjlPPu9_zJA",
+     "title": "Libya తీరంలో Russian యుద్ధనౌకలను పేల్చివేసిన Ukraine Drones| BBC Prapancham with Gowthami Khan",
+     "views": 44000,
+     "duration": 662,
+     "description": "",
+     "outlier": 0.76
+    },
+    {
+     "id": "0FEGkrhnhxE",
+     "title": "Weather Report: ఏపీ, తెలంగాణల్లో రాబోయే రెండు రోజుల్లో తేలికపాటి వర్షాలు కురిసే అవకాశం ఎక్కడంటే..",
+     "views": 24000,
+     "duration": 222,
+     "description": "",
+     "outlier": 0.41
+    },
+    {
+     "id": "3794AY7KjXo",
+     "title": "Flu Vaccine: చలికాలంలో ఫ్లూ వ్యాక్సీన్ తీసుకోవడం మంచిదేనా? వైద్యులేం చెబుతున్నారు? | BBC Telugu",
+     "views": 11000,
+     "duration": 279,
+     "description": "",
+     "outlier": 0.19
+    },
+    {
+     "id": "CzwWwMUam0k",
+     "title": "పాకిస్తాన్‌: సింధ్ ప్రభుత్వ బడుల్లో హిందూ పిల్లలకు హిందూ ధర్మ పాఠ్యాంశాలు, 1947 తర్వాత తొలిసారి..",
+     "views": 63000,
+     "duration": 343,
+     "description": "",
+     "outlier": 1.09
+    },
+    {
+     "id": "mUJvhKt8tQE",
+     "title": "అఫ్గానిస్తాన్‌ను సుసంపన్నం చేయగల రూ.280 లక్షల కోట్ల నిధులు అక్కడి పర్వతాల కింద ఉన్నాయా? | BBC Telugu",
+     "views": 189000,
+     "duration": 346,
+     "description": "",
+     "outlier": 3.26
+    },
+    {
+     "id": "77bw_TgYl2k",
+     "title": "Vijayawada: అవార్డులో వచ్చినట్లుగా విజయవాడ అంతా క్లీన్ సిటీగా ఉందా? ప్రజలేమంటున్నారు? | BBC Telugu",
+     "views": 45000,
+     "duration": 475,
+     "description": "",
+     "outlier": 0.78
+    },
+    {
+     "id": "fdLXqgv20ek",
+     "title": "‘నా డబ్బుకు నేనే యజమానిని’ -  సోలార్ మిల్క్ డెయిరీలు నడుపుతున్న100 మంది మహిళలు.. | BBC Telugu",
+     "views": 84000,
+     "duration": 351,
+     "description": "",
+     "outlier": 1.45
+    },
+    {
+     "id": "fndk0DDSjBo",
+     "title": "‘నేను ఆ రోజు బయటకు వెళ్లేటప్పుడు నా కూతురి కాళ్లకు నమస్కరించి వెళ్లాను’ | BBC Telugu",
+     "views": 23000,
+     "duration": 255,
+     "description": "",
+     "outlier": 0.4
+    },
+    {
+     "id": "t-OLQJLsZO8",
+     "title": "Mosquito Paste: దోమలను ఇలా నోటితో పీల్చి పట్టుకుని, గ్రైండ్ చేసి పేస్ట్‌గా మారుస్తారు, ఆ తర్వాత...",
+     "views": 225000,
+     "duration": 281,
+     "description": "",
+     "outlier": 3.88
+    },
+    {
+     "id": "j_ERZubY_c8",
+     "title": "BBC Earth Video: నీటిని తాగేందుకు కొలనుకి వచ్చిన జింకల కోసం Mugger crocodile పన్నిన ఉచ్చు ఇది..",
+     "views": 387000,
+     "duration": 190,
+     "description": "",
+     "outlier": 6.67
+    },
+    {
+     "id": "gpQbRVXQdCc",
+     "title": "Ukraineపై Russia భారీ దాడులు, ప్రతీకారంతో రగిలిపోతున్న Putin | BBC Prapancham with Eswar",
+     "views": 79000,
+     "duration": 660,
+     "description": "",
+     "outlier": 1.36
+    },
+    {
+     "id": "jQstYLke9D8",
+     "title": "భారత్‌లో హిందూ ముస్లిం జనాభాల్లో మార్పులు.. Pew Research స్టడీ ఏం చెబుతోంది? | Weekly Show with GS",
+     "views": 71000,
+     "duration": 611,
+     "description": "",
+     "outlier": 1.22
+    },
+    {
+     "id": "dhTJd30Okdg",
+     "title": "Cyclone Akvan: తీరం దాటిన తుపాను ప్రభావం తెలుగు రాష్ట్రాలపై ఎలా ఉండబోతోందంటే..  | BBC Telugu",
+     "views": 58000,
+     "duration": 211,
+     "description": "",
+     "outlier": 1.0
+    },
+    {
+     "id": "boGWAnGZato",
+     "title": "Marital Rape: సెక్స్ విషయంలో మహిళకున్న సమ్మతి హక్కును వివాహం హరించగలదా? | BBC Telugu",
+     "views": 20000,
+     "duration": 646,
+     "description": "",
+     "outlier": 0.34
+    },
+    {
+     "id": "tgMMAimDL9I",
+     "title": "Trump, Putin, Xi Meetingను Yalta కాన్ఫరెన్స్‌తో ఎందుకు పోలుస్తున్నారు? | BBC Prapancham with Eswar",
+     "views": 79000,
+     "duration": 657,
+     "description": "",
+     "outlier": 1.36
+    }
+   ]
+  },
+  {
+   "id": "UC7RTvwkgfjabB9-iIeUTadA",
+   "name": "Anaati Kathalu",
+   "primary": false,
+   "source": "yt-dlp",
+   "median_views": 58000.0,
+   "videos": [
+    {
+     "id": "I8WAfD53XsA",
+     "title": "ఉచిత సలహా - New Telugu Stories -moral stories in telugu -Stories in telugu -Telugu kathalu",
+     "views": 22000,
+     "duration": 1697,
+     "description": "",
+     "outlier": 0.38
+    },
+    {
+     "id": "Wg7RnqxPc-E",
+     "title": "సోమరి భార్య - New Telugu Stories -moral stories in telugu -Stories in telugu -Telugu kathalu",
+     "views": 29000,
+     "duration": 1746,
+     "description": "",
+     "outlier": 0.5
+    },
+    {
+     "id": "4_q1ltWpymE",
+     "title": "అదృశ్య నగరం - New Telugu Stories -moral stories in telugu -Stories in telugu -Telugu kathalu",
+     "views": 76000,
+     "duration": 1912,
+     "description": "",
+     "outlier": 1.31
+    },
+    {
+     "id": "y2D3n4w1gyU",
+     "title": "బావి నీది నీరు నాది - New Telugu Stories -moral stories in telugu -Stories in telugu -Telugu kathalu",
+     "views": 49000,
+     "duration": 1724,
+     "description": "",
+     "outlier": 0.84
+    },
+    {
+     "id": "KItM-CTzphE",
+     "title": "వంటల పోటీ - New Telugu Stories - moral stories in telugu - Stories in telugu - Telugu kathalu",
+     "views": 28000,
+     "duration": 2046,
+     "description": "",
+     "outlier": 0.48
+    },
+    {
+     "id": "byCCugP3ZUg",
+     "title": "ఆదర్శ కుటుంబం - New Telugu Stories - moral stories in telugu - Stories in telugu - Telugu kathalu",
+     "views": 28000,
+     "duration": 1732,
+     "description": "",
+     "outlier": 0.48
+    },
+    {
+     "id": "wswkrCBipN8",
+     "title": "బుద్ధిబలం - New Telugu Stories - moral stories in telugu - Stories in telugu - Telugu kathalu",
+     "views": 57000,
+     "duration": 1682,
+     "description": "",
+     "outlier": 0.98
+    },
+    {
+     "id": "02Trt6_VzvA",
+     "title": "పేదరైతు నిజాయితీ - New Telugu Stories - moral stories in telugu - Stories in telugu - Telugu kathalu",
+     "views": 29000,
+     "duration": 1685,
+     "description": "",
+     "outlier": 0.5
+    },
+    {
+     "id": "3mlHtSxL6OE",
+     "title": "మాటతప్పని రైతు - New Telugu Stories - moral stories in telugu - Stories in telugu - Telugu kathalu",
+     "views": 65000,
+     "duration": 1878,
+     "description": "",
+     "outlier": 1.12
+    },
+    {
+     "id": "ptkdyESb_WQ",
+     "title": "అహంకారికి గుణపాఠం - New Telugu Stories - moral stories in telugu - Stories in telugu -Telugu kathalu",
+     "views": 37000,
+     "duration": 1810,
+     "description": "",
+     "outlier": 0.64
+    },
+    {
+     "id": "hYu42UK-Mmo",
+     "title": "పల్లెటూరి న్యాయం - New Telugu Stories - moral stories in telugu - Stories in telugu",
+     "views": 42000,
+     "duration": 1705,
+     "description": "",
+     "outlier": 0.72
+    },
+    {
+     "id": "ClbNTtzW88s",
+     "title": "బంగారు మజ్జిగ - New Telugu Stories - moral stories in telugu - Stories in telugu",
+     "views": 162000,
+     "duration": 2139,
+     "description": "",
+     "outlier": 2.79
+    },
+    {
+     "id": "MRxPbJtA1AI",
+     "title": "సత్యం పండే విత్తనాలు - New Telugu Stories - moral stories in telugu - Stories in telugu",
+     "views": 25000,
+     "duration": 1688,
+     "description": "",
+     "outlier": 0.43
+    },
+    {
+     "id": "G5Go5AiQxo4",
+     "title": "నీటి సాక్ష్యం - New Telugu Stories - moral stories in telugu - Stories in telugu",
+     "views": 59000,
+     "duration": 1693,
+     "description": "",
+     "outlier": 1.02
+    },
+    {
+     "id": "A-SXizKaGk8",
+     "title": "బంగారు పళ్ళెం - New Telugu Stories - moral stories in telugu - Stories in telugu",
+     "views": 71000,
+     "duration": 1614,
+     "description": "",
+     "outlier": 1.22
+    },
+    {
+     "id": "P1VluqUc1lg",
+     "title": "కోపాన్ని తగ్గించే వంట - New Telugu Stories - moral stories in telugu - Stories in telugu",
+     "views": 74000,
+     "duration": 1974,
+     "description": "",
+     "outlier": 1.28
+    },
+    {
+     "id": "WURBctBhMUA",
+     "title": "సమయస్ఫూర్తి - New Telugu Stories - moral stories in telugu - Stories in telugu",
+     "views": 76000,
+     "duration": 1900,
+     "description": "",
+     "outlier": 1.31
+    },
+    {
+     "id": "l1UWvh-w4zI",
+     "title": "నిజాయితీ గల రైతు - New Telugu Stories - moral stories in telugu - Stories in telugu",
+     "views": 117000,
+     "duration": 1626,
+     "description": "",
+     "outlier": 2.02
+    },
+    {
+     "id": "1-lnZXOowWk",
+     "title": "కలిమి లేములు - New Telugu Stories - moral stories in telugu - Stories in telugu",
+     "views": 61000,
+     "duration": 1951,
+     "description": "",
+     "outlier": 1.05
+    },
+    {
+     "id": "xWckHmUlB3k",
+     "title": "నలుగురు బాటసారులు మూడు రొట్టెలు - New Telugu Stories - moral stories in telugu - Stories in telugu",
+     "views": 130000,
+     "duration": 1679,
+     "description": "",
+     "outlier": 2.24
+    }
+   ]
+  },
+  {
+   "id": "UCE5RIa7b_JIK0a31Uaq4xRw",
+   "name": "RTV",
+   "primary": false,
+   "source": "yt-dlp",
+   "median_views": 2300.0,
+   "videos": [
+    {
+     "id": "MufcLkfySZ8",
+     "title": "Revanth Reddy Good News to Komatireddy | రాజగోపాల్ కి హైకమాండ్ గుడ్‌ న్యూస్ | Key Post in Cabinet",
+     "views": 397,
+     "duration": 732,
+     "description": "",
+     "outlier": 0.17
+    },
+    {
+     "id": "uaFbmtcqnI0",
+     "title": "RS Praveen Serious on CM Revanth Reddy | Telangana Police | ప్రజల రక్షకులా? ప్రభుత్వ కవచాలా? | RTV",
+     "views": 95,
+     "duration": 686,
+     "description": "",
+     "outlier": 0.04
+    },
+    {
+     "id": "aqIJUlvz7KI",
+     "title": "సెప్టిక్ ట్యాంక్‌లో మృత్యుఘోష శుభ్రం చేద్దామని దిగితే | Septic Tank Incident | Bachupally, Hyderabad",
+     "views": 267,
+     "duration": 702,
+     "description": "",
+     "outlier": 0.12
+    },
+    {
+     "id": "6MTqAYiz4SI",
+     "title": "Massive Road Accident in Khammam | కారును ఢీకొట్టిన లారీ | Devarapalli Greenfield Highway | RTV",
+     "views": 438,
+     "duration": 494,
+     "description": "",
+     "outlier": 0.19
+    },
+    {
+     "id": "VqUsaw1yhJ0",
+     "title": "Telangana High Court Shock to Doctors | IVF Mafia Exposed | ఫెర్టిలిటీ సెంటర్లపై హైకోర్టు ఉక్కుపాదం!",
+     "views": 0,
+     "duration": 0,
+     "description": "",
+     "outlier": 0.0
+    },
+    {
+     "id": "x_kuA2cQoQ4",
+     "title": "Bad News For KCR | అటెండర్ మణికుమార్ మృతి | KCR Attender Manikumar is No More | RTV",
+     "views": 3300,
+     "duration": 763,
+     "description": "",
+     "outlier": 1.43
+    },
+    {
+     "id": "NGtMFXYBa2k",
+     "title": "టీడీపీకి ఎలా సపోర్ట్ చేస్తావ్ | Janasena Activists Serious on MLA Sridhar | Pawan Kalyan | RTV",
+     "views": 1600,
+     "duration": 597,
+     "description": "",
+     "outlier": 0.7
+    },
+    {
+     "id": "qxv8ZinZFyc",
+     "title": "కూటమిలో మంట పెట్టిన మున్సిపల్ పోస్ట్.. | Nidadavolu Muncipal Post Issue In TDP Janasena | RTV",
+     "views": 1200,
+     "duration": 531,
+     "description": "",
+     "outlier": 0.52
+    },
+    {
+     "id": "ird0dnDuLMY",
+     "title": "Bangladesh Violence : బంగ్లాలో మళ్లీ హింస అసలేం జరుగుతుంది? | Awami League | Sheikh Hasina | RTV",
+     "views": 1500,
+     "duration": 673,
+     "description": "",
+     "outlier": 0.65
+    },
+    {
+     "id": "vnTbcYGHgNc",
+     "title": "షర్మిల చేతికి యలహంక అఫిడవిట్ | Relief To YS Sharmila In Yelahanka Palace Dispute | Devnahalli Court",
+     "views": 16000,
+     "duration": 593,
+     "description": "",
+     "outlier": 6.96
+    },
+    {
+     "id": "_1KPNSKjEeg",
+     "title": "Sangareddy Teacher Incident | విద్యార్థిని వాట్సాప్ చూస్తే | Obscene Messages to Student | Ameenpur",
+     "views": 3300,
+     "duration": 704,
+     "description": "",
+     "outlier": 1.43
+    },
+    {
+     "id": "_hu3WkMMVfo",
+     "title": "KCR చేసిన తప్పేంటి? | Harish Rao Fires On CM Revanth Reddy Over Comments On KCR | BRS | RTV",
+     "views": 2100,
+     "duration": 510,
+     "description": "",
+     "outlier": 0.91
+    },
+    {
+     "id": "yCrEAvse860",
+     "title": "యలహంక ప్యాలస్ వివాదంలో జగన్ కు షాక్ | Devanahalli Court On Yelahanka Palace Issue | Jagan | Sharmila",
+     "views": 11000,
+     "duration": 500,
+     "description": "",
+     "outlier": 4.78
+    },
+    {
+     "id": "-j_hE_mqv44",
+     "title": "అదుపు తప్పిన కారు.. ఇద్దరు అయ్యప్ప స్వాములు మృతి | Palnadu Ayyappa Devotees Car Accident | RTV",
+     "views": 2500,
+     "duration": 530,
+     "description": "",
+     "outlier": 1.09
+    },
+    {
+     "id": "iI_Pvmz5klo",
+     "title": "నిడదవోలులో టీడీపీకి జనసేన షాక్ | Janasena Big Shock To TDP In Municipal Elections | Nidadavolu | RTV",
+     "views": 3900,
+     "duration": 650,
+     "description": "",
+     "outlier": 1.7
+    },
+    {
+     "id": "r0Fle1mnOFU",
+     "title": "జిల్లాల్లోనే తేల్చుకుంటాం | MLA Raj Thakur Over Meeting With AICC Secretary Sachin Sawanth | RTV",
+     "views": 5700,
+     "duration": 538,
+     "description": "",
+     "outlier": 2.48
+    },
+    {
+     "id": "KGfwvA5rmdw",
+     "title": "రష్యా షిప్ పేల్చేసిన ఉక్రెయిన్ | Ukraine Naval Drone Attack On Russia Warshi In Libya | Putin | RTV",
+     "views": 2500,
+     "duration": 665,
+     "description": "",
+     "outlier": 1.09
+    },
+    {
+     "id": "mI1sppYpylk",
+     "title": "4 రోజులు దంచుడే దంచుడు.. | Heavy Rains To Hit Telugu States | AP Rains | IMD Alert | Weather | RTV",
+     "views": 60000,
+     "duration": 475,
+     "description": "",
+     "outlier": 26.09
+    }
+   ]
+  },
+  {
+   "id": "UCK-jgcnISpQw2GSTn83uSRQ",
+   "name": "Varahi News",
+   "primary": false,
+   "source": "yt-dlp",
+   "median_views": 702.5,
+   "videos": [
+    {
+     "id": "WVKItjNuGBw",
+     "title": "జేసీ ప్రభాకర్ రెడ్డి గురించి చెప్తూ స్పీచ్ ఇరగదీసిన జేసీ అస్మిత్ రెడ్డి..నాకు చేతులు వణుకుతున్నాయి",
+     "views": 19,
+     "duration": 3600,
+     "description": "",
+     "outlier": 0.03
+    },
+    {
+     "id": "mW93heAFXBA",
+     "title": "Watch how this woman lashed out at Jagan in front of JC Prabhakar Reddy! Asmith Reddy shocked by ...",
+     "views": 36,
+     "duration": 364,
+     "description": "",
+     "outlier": 0.05
+    },
+    {
+     "id": "MdZq4rpZsgI",
+     "title": "అరేయ్ పెద్దా రెడ్డి..అసలు ఆట ఇప్పుడు మొదలవుద్ది..వార్నింగ్ ఇచ్చిన జేసీ!! ఒక్కొక్కడికి ఉచ్చ పోయిస్తా?",
+     "views": 288,
+     "duration": 1327,
+     "description": "",
+     "outlier": 0.41
+    },
+    {
+     "id": "mrDVe6XpWp4",
+     "title": "ఆ నాని గాడి లాగా గాల్లో రాళ్లు వెయ్యను నేను గురి చూసి కొడతాను..దెబ్బకు వాడికి పాడే కట్టాల్సిందే!!",
+     "views": 115,
+     "duration": 2325,
+     "description": "",
+     "outlier": 0.16
+    },
+    {
+     "id": "ddB0BakLgsM",
+     "title": "Now that's a real challenge! JC throws down the gauntlet with a fierce stance—Video of the day.",
+     "views": 97,
+     "duration": 487,
+     "description": "",
+     "outlier": 0.14
+    },
+    {
+     "id": "PyOg_ZXDOC8",
+     "title": "రేయ్ నాని..నీ తాటాకు చప్పుళ్లకు భయపడే బ్లడ్ కాదురా నువ్వు మగాడివైతే దాన్ని ఆపరా ?? సవాల్ నీఅబ్బ",
+     "views": 689,
+     "duration": 537,
+     "description": "",
+     "outlier": 0.98
+    },
+    {
+     "id": "FzPjBAaQnJE",
+     "title": "భూమా అఖిల ప్రియకు తమ్ముడంటే ఎంత ఇష్టమో చూడండి !! బావ తో సరదా సరదాగా భూమా విఖ్యాత్ రెడ్డి Varahi News",
+     "views": 1700,
+     "duration": 1157,
+     "description": "",
+     "outlier": 2.42
+    },
+    {
+     "id": "Ycc0KG3N00o",
+     "title": "అరేయ్ గంగుల ఆడదే కదా ఏం చేస్తాది అనుకుంటున్నావేమో ఒక్కొక్కడికి కోసి కారం పెడతా బిడ్డా?అఖిల వార్నింగ్",
+     "views": 2200,
+     "duration": 692,
+     "description": "",
+     "outlier": 3.13
+    },
+    {
+     "id": "t3fG5IGlPZ4",
+     "title": "Look at the low blow Jagan resorted to, with Sharmila's daughter's wedding scheduled for tomorrow...",
+     "views": 716,
+     "duration": 871,
+     "description": "",
+     "outlier": 1.02
+    },
+    {
+     "id": "u60jAgOtodE",
+     "title": "Vijaya-amma finally breaks her silence on the Bengaluru property... Shocking truths about Jagan a...",
+     "views": 1300,
+     "duration": 357,
+     "description": "",
+     "outlier": 1.85
+    },
+    {
+     "id": "7ntVTDR-LyQ",
+     "title": "కడప మేయర్ గా ప్రమాణస్వీకారం చేసిన వెంటనే జగన్ కి సవాల్ విసిరిన మట్లి సువర్ణ ?? ఇది కదా కడప పౌరుషం అం",
+     "views": 485,
+     "duration": 507,
+     "description": "",
+     "outlier": 0.69
+    },
+    {
+     "id": "3iQJFEYbmUg",
+     "title": "ఏంటి నాన్న గారు ఏమైంది..?  నేను చూసుకుంటా?? జేసీ ప్రభాకర్ రెడ్డితో అస్మిత్ రెడ్డి సీరియస్ డిస్కషన్",
+     "views": 4700,
+     "duration": 1260,
+     "description": "",
+     "outlier": 6.69
+    },
+    {
+     "id": "qN4Ph-x4tRE",
+     "title": "రేయ్ జగన్..పొన్నూరు గడ్డపై వైసీపీని పండబెడతా..సభలో తొడగొట్టి మరీ శపథం చేసిన ధూళిపాళ్ల నరేంద్ర..",
+     "views": 259,
+     "duration": 1284,
+     "description": "",
+     "outlier": 0.37
+    },
+    {
+     "id": "YINDErPn38M",
+     "title": "ఒంగోలు డిప్యూటీ మేయర్ గా ప్రమాణస్వీకారం అవ్వగానే చావలి చర్పిత ఏం చేసిందో చూడండి విజిల్స్ తో దద్దరిల్",
+     "views": 394,
+     "duration": 1400,
+     "description": "",
+     "outlier": 0.56
+    },
+    {
+     "id": "sM9ZbyEaa3A",
+     "title": "తాడిపత్రి అంటే జేసీ..జేసీ అంటేనే తాడిపత్రి..జేసీ ప్రభాకర్ రెడ్డి పై మహిళా వైస్ చైర్మన్ గూస్ బంప్స్ క",
+     "views": 3400,
+     "duration": 428,
+     "description": "",
+     "outlier": 4.84
+    },
+    {
+     "id": "7jnKIrIB70o",
+     "title": "Did the shock from Sharmila and Vijayamma shake the foundations of Jagan's Yelahanka palace? Bhar...",
+     "views": 4000,
+     "duration": 810,
+     "description": "",
+     "outlier": 5.69
+    },
+    {
+     "id": "VZA6ZN4rfmc",
+     "title": "Mayor Mukka Sravani gets emotional upon seeing Nara Lokesh; Lokesh pays tribute to Mutyala Naidu",
+     "views": 1900,
+     "duration": 809,
+     "description": "",
+     "outlier": 2.7
+    },
+    {
+     "id": "wA3EeWeSaeA",
+     "title": "Public Bytes 5",
+     "views": 217,
+     "duration": 491,
+     "description": "",
+     "outlier": 0.31
+    },
+    {
+     "id": "0JQQAABaSmU",
+     "title": "Lokesh, I have never seen a visionary leader like your father in my entire life: Pavitra Margarit...",
+     "views": 1100,
+     "duration": 558,
+     "description": "",
+     "outlier": 1.57
+    },
+    {
+     "id": "rWQ28PD6DPs",
+     "title": "Naval Staff Chief Krishna Swaminathan's goosebumps-inducing speech with interesting comments on N...",
+     "views": 1200,
+     "duration": 999,
+     "description": "",
+     "outlier": 1.71
+    }
+   ]
+  }
+ ],
+ "outliers": [
+  {
+   "id": "p_W_0Q0Ieu0",
+   "title": "ఒక్క బుల్లెట్ వాడకుండా దావూద్‌ను కొట్టిన RAW! | RAW's Silent Revenge",
+   "views": 576000,
+   "duration": 893,
+   "description": "",
+   "outlier": 4.99,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "FKGYA_KZOR8",
+   "title": "దావూద్ ఇబ్రహీంకే చెమటలు పట్టించిన ముంబై డాన్! | The Don Who Terrified Dawood",
+   "views": 304000,
+   "duration": 1020,
+   "description": "",
+   "outlier": 2.63,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "4T_EDr97PLM",
+   "title": "ఈ చేప కనిపిస్తే ప్రళయం వస్తుందా? | Mystery of the Doomsday Oarfish",
+   "views": 297000,
+   "duration": 673,
+   "description": "",
+   "outlier": 2.57,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "cNGWX_iwdp8",
+   "title": "0.3 సెకన్లలో ఫైటర్ జెట్ సీట్ ఎలా బయటకు వస్తుంది? | How Fighter Jet Ejection Works",
+   "views": 213000,
+   "duration": 497,
+   "description": "",
+   "outlier": 1.84,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "1FQwIzdyGRo",
+   "title": "20,000 కిలోల యాంకర్ షిప్‌ను ఎందుకు ఆపలేదు? | Why Giant Anchors Can't Stop Ships",
+   "views": 185000,
+   "duration": 523,
+   "description": "",
+   "outlier": 1.6,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "vpHeZ2S4d-E",
+   "title": "100 ఏళ్లుగా మనుషులకు దొరకని సముద్ర రాక్షసి! | The Ocean Monster Still Hiding",
+   "views": 147000,
+   "duration": 640,
+   "description": "",
+   "outlier": 1.27,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "YrbOKwpSMIM",
+   "title": "\"నేను చిక్కుకుపోయాను\".. అంకిత చివరి ఫోన్ కాల్! | Ankita Bhandari's Last Call",
+   "views": 129000,
+   "duration": 822,
+   "description": "",
+   "outlier": 1.12,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "80dNjsklZPo",
+   "title": "డైనోసార్లను చంపింది ఒక్క ఆస్టరాయిడ్ కాదా? | New Dinosaur Extinction Proof",
+   "views": 124000,
+   "duration": 552,
+   "description": "",
+   "outlier": 1.07,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "41HPMsSGgSo",
+   "title": "అంతరిక్షం వదిలి సముద్రం అడుగున నాసా ఏం వెతుకుతోంది? | What NASA Is Looking For",
+   "views": 120000,
+   "duration": 464,
+   "description": "",
+   "outlier": 1.04,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "GqGfsejXOow",
+   "title": "భూమి కంటే మెరుగైన గ్రహం, కానీ నరకం! | Scientists Found a Better Earth",
+   "views": 119000,
+   "duration": 630,
+   "description": "",
+   "outlier": 1.03,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "bAnkufOa_Co",
+   "title": "పాకిస్థాన్‌లో అజిత్ దోవల్ పట్టుబడ్డ వేళ! | When Ajit Doval Was Caught in Pakistan",
+   "views": 112000,
+   "duration": 962,
+   "description": "",
+   "outlier": 0.97,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "Jjt4xbmPWfk",
+   "title": "ఒక్క ముద్దుకు ₹50,000.. బెంగళూరు ప్రిన్సిపాల్ హనీ ట్రాప్! | Bengaluru Honey Trap Case",
+   "views": 107000,
+   "duration": 898,
+   "description": "",
+   "outlier": 0.93,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "puA-EWaY8nk",
+   "title": "టైటానిక్ కంటే బలమైన నౌక 55 నిమిషాల్లో ఎలా మునిగింది? | Sinking of Britannic",
+   "views": 96000,
+   "duration": 689,
+   "description": "",
+   "outlier": 0.83,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "-sjILai4vFM",
+   "title": "నక్షత్రం లోపల దాక్కున్న రాక్షస బ్లాక్ హోల్! | Giant Black Hole Inside a Star",
+   "views": 91000,
+   "duration": 610,
+   "description": "",
+   "outlier": 0.79,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "aCndoCfQkZ4",
+   "title": "భారత్ దగ్గరున్న టాప్ 5 ప్రమాదకరమైన క్షిపణులు! | India's Top 5 Deadliest Missiles",
+   "views": 82000,
+   "duration": 455,
+   "description": "",
+   "outlier": 0.71,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "FHRu2fZfYHM",
+   "title": "థార్ ఎడారిలో 91 రోజులు ఒంటరిగా బతికిన అమ్మాయి! | 91 Days Alone in the Thar Desert",
+   "views": 70000,
+   "duration": 462,
+   "description": "",
+   "outlier": 0.61,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "vudO4tiLL3E",
+   "title": "ఖాళీ ఆయిల్ ట్యాంకర్ ఎందుకు అంత ప్రమాదకరం? | Why Empty Oil Tankers Can Explode",
+   "views": 69000,
+   "duration": 542,
+   "description": "",
+   "outlier": 0.6,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "IEpSTKvDwhU",
+   "title": "50 లక్షల మంది ఉన్న నగరం ఎలా మాయమైంది? | Mystery of Indus Valley Civilization",
+   "views": 66000,
+   "duration": 502,
+   "description": "",
+   "outlier": 0.57,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "vdrq2VzrEI0",
+   "title": "మరో యూనివర్స్ నుంచి వచ్చిన రహస్య శబ్దం! | Mystery Signal From Another Universe",
+   "views": 39000,
+   "duration": 632,
+   "description": "",
+   "outlier": 0.34,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "y1ZHac-MUgc",
+   "title": "బ్రిటిష్ సామ్రాజ్యం ఇంత వేగంగా ఎలా కూలింది? | How the British Empire Fell",
+   "views": 26000,
+   "duration": 777,
+   "description": "",
+   "outlier": 0.23,
+   "channel": "Think Deep",
+   "primary": true
+  },
+  {
+   "id": "mI1sppYpylk",
+   "title": "4 రోజులు దంచుడే దంచుడు.. | Heavy Rains To Hit Telugu States | AP Rains | IMD Alert | Weather | RTV",
+   "views": 60000,
+   "duration": 475,
+   "description": "",
+   "outlier": 26.09,
+   "channel": "RTV",
+   "primary": false
+  },
+  {
+   "id": "vnTbcYGHgNc",
+   "title": "షర్మిల చేతికి యలహంక అఫిడవిట్ | Relief To YS Sharmila In Yelahanka Palace Dispute | Devnahalli Court",
+   "views": 16000,
+   "duration": 593,
+   "description": "",
+   "outlier": 6.96,
+   "channel": "RTV",
+   "primary": false
+  },
+  {
+   "id": "3iQJFEYbmUg",
+   "title": "ఏంటి నాన్న గారు ఏమైంది..?  నేను చూసుకుంటా?? జేసీ ప్రభాకర్ రెడ్డితో అస్మిత్ రెడ్డి సీరియస్ డిస్కషన్",
+   "views": 4700,
+   "duration": 1260,
+   "description": "",
+   "outlier": 6.69,
+   "channel": "Varahi News",
+   "primary": false
+  },
+  {
+   "id": "j_ERZubY_c8",
+   "title": "BBC Earth Video: నీటిని తాగేందుకు కొలనుకి వచ్చిన జింకల కోసం Mugger crocodile పన్నిన ఉచ్చు ఇది..",
+   "views": 387000,
+   "duration": 190,
+   "description": "",
+   "outlier": 6.67,
+   "channel": "BBC News Telugu",
+   "primary": false
+  },
+  {
+   "id": "7jnKIrIB70o",
+   "title": "Did the shock from Sharmila and Vijayamma shake the foundations of Jagan's Yelahanka palace? Bhar...",
+   "views": 4000,
+   "duration": 810,
+   "description": "",
+   "outlier": 5.69,
+   "channel": "Varahi News",
+   "primary": false
+  },
+  {
+   "id": "sM9ZbyEaa3A",
+   "title": "తాడిపత్రి అంటే జేసీ..జేసీ అంటేనే తాడిపత్రి..జేసీ ప్రభాకర్ రెడ్డి పై మహిళా వైస్ చైర్మన్ గూస్ బంప్స్ క",
+   "views": 3400,
+   "duration": 428,
+   "description": "",
+   "outlier": 4.84,
+   "channel": "Varahi News",
+   "primary": false
+  },
+  {
+   "id": "yCrEAvse860",
+   "title": "యలహంక ప్యాలస్ వివాదంలో జగన్ కు షాక్ | Devanahalli Court On Yelahanka Palace Issue | Jagan | Sharmila",
+   "views": 11000,
+   "duration": 500,
+   "description": "",
+   "outlier": 4.78,
+   "channel": "RTV",
+   "primary": false
+  },
+  {
+   "id": "t-OLQJLsZO8",
+   "title": "Mosquito Paste: దోమలను ఇలా నోటితో పీల్చి పట్టుకుని, గ్రైండ్ చేసి పేస్ట్‌గా మారుస్తారు, ఆ తర్వాత...",
+   "views": 225000,
+   "duration": 281,
+   "description": "",
+   "outlier": 3.88,
+   "channel": "BBC News Telugu",
+   "primary": false
+  },
+  {
+   "id": "mUJvhKt8tQE",
+   "title": "అఫ్గానిస్తాన్‌ను సుసంపన్నం చేయగల రూ.280 లక్షల కోట్ల నిధులు అక్కడి పర్వతాల కింద ఉన్నాయా? | BBC Telugu",
+   "views": 189000,
+   "duration": 346,
+   "description": "",
+   "outlier": 3.26,
+   "channel": "BBC News Telugu",
+   "primary": false
+  },
+  {
+   "id": "Ycc0KG3N00o",
+   "title": "అరేయ్ గంగుల ఆడదే కదా ఏం చేస్తాది అనుకుంటున్నావేమో ఒక్కొక్కడికి కోసి కారం పెడతా బిడ్డా?అఖిల వార్నింగ్",
+   "views": 2200,
+   "duration": 692,
+   "description": "",
+   "outlier": 3.13,
+   "channel": "Varahi News",
+   "primary": false
+  },
+  {
+   "id": "ClbNTtzW88s",
+   "title": "బంగారు మజ్జిగ - New Telugu Stories - moral stories in telugu - Stories in telugu",
+   "views": 162000,
+   "duration": 2139,
+   "description": "",
+   "outlier": 2.79,
+   "channel": "Anaati Kathalu",
+   "primary": false
+  },
+  {
+   "id": "VZA6ZN4rfmc",
+   "title": "Mayor Mukka Sravani gets emotional upon seeing Nara Lokesh; Lokesh pays tribute to Mutyala Naidu",
+   "views": 1900,
+   "duration": 809,
+   "description": "",
+   "outlier": 2.7,
+   "channel": "Varahi News",
+   "primary": false
+  },
+  {
+   "id": "r0Fle1mnOFU",
+   "title": "జిల్లాల్లోనే తేల్చుకుంటాం | MLA Raj Thakur Over Meeting With AICC Secretary Sachin Sawanth | RTV",
+   "views": 5700,
+   "duration": 538,
+   "description": "",
+   "outlier": 2.48,
+   "channel": "RTV",
+   "primary": false
+  },
+  {
+   "id": "FzPjBAaQnJE",
+   "title": "భూమా అఖిల ప్రియకు తమ్ముడంటే ఎంత ఇష్టమో చూడండి !! బావ తో సరదా సరదాగా భూమా విఖ్యాత్ రెడ్డి Varahi News",
+   "views": 1700,
+   "duration": 1157,
+   "description": "",
+   "outlier": 2.42,
+   "channel": "Varahi News",
+   "primary": false
+  },
+  {
+   "id": "xWckHmUlB3k",
+   "title": "నలుగురు బాటసారులు మూడు రొట్టెలు - New Telugu Stories - moral stories in telugu - Stories in telugu",
+   "views": 130000,
+   "duration": 1679,
+   "description": "",
+   "outlier": 2.24,
+   "channel": "Anaati Kathalu",
+   "primary": false
+  },
+  {
+   "id": "l1UWvh-w4zI",
+   "title": "నిజాయితీ గల రైతు - New Telugu Stories - moral stories in telugu - Stories in telugu",
+   "views": 117000,
+   "duration": 1626,
+   "description": "",
+   "outlier": 2.02,
+   "channel": "Anaati Kathalu",
+   "primary": false
+  },
+  {
+   "id": "u60jAgOtodE",
+   "title": "Vijaya-amma finally breaks her silence on the Bengaluru property... Shocking truths about Jagan a...",
+   "views": 1300,
+   "duration": 357,
+   "description": "",
+   "outlier": 1.85,
+   "channel": "Varahi News",
+   "primary": false
+  },
+  {
+   "id": "rWQ28PD6DPs",
+   "title": "Naval Staff Chief Krishna Swaminathan's goosebumps-inducing speech with interesting comments on N...",
+   "views": 1200,
+   "duration": 999,
+   "description": "",
+   "outlier": 1.71,
+   "channel": "Varahi News",
+   "primary": false
+  },
+  {
+   "id": "iI_Pvmz5klo",
+   "title": "నిడదవోలులో టీడీపీకి జనసేన షాక్ | Janasena Big Shock To TDP In Municipal Elections | Nidadavolu | RTV",
+   "views": 3900,
+   "duration": 650,
+   "description": "",
+   "outlier": 1.7,
+   "channel": "RTV",
+   "primary": false
+  },
+  {
+   "id": "0JQQAABaSmU",
+   "title": "Lokesh, I have never seen a visionary leader like your father in my entire life: Pavitra Margarit...",
+   "views": 1100,
+   "duration": 558,
+   "description": "",
+   "outlier": 1.57,
+   "channel": "Varahi News",
+   "primary": false
+  }
+ ],
+ "transcripts": [
+  {
+   "id": "p_W_0Q0Ieu0",
+   "title": "ఒక్క బుల్లెట్ వాడకుండా దావూద్‌ను కొట్టిన RAW! | RAW's Silent Revenge",
+   "words": 1890,
+   "words_per_sec": 2.12,
+   "hook": "2023 డిసెంబర్ 15 పాకిస్తాన్ రాజధानी ఇస్లామాబాద్ అప్పుడు రాత్రి సమయం సుమారుగా రెండు అవుతుంది. పాకిస్తాన్ లెఫ్ట్నెంట్ కలనల్ ఇమ్రాన్ కి ఒక ఫోన్ వస్తుంది. లైన్ కి అవతల వైపు కరాచీ నుంచి ఐఎస్ఐ మేజర్ అమీర్ ఉన్నాడు. కరాచీలో దావూద్ ఇబ్రహీం కు కేర్ టేకర్ గా ఉన్నది ఈ మేజర్ అమీరే. దావూద్ కు సంబంధించిన ప్రతి సమాచారం ఉంచుకోవడం అమీర్ బాధ్యత. ఇమ్రాన్ ఫోన్ లో ఇలా అడిగాడు ఇంత రాత్రి పూట ఎందుకు ఫోన్ చేసావ్ అమీర్ అంతా బానే ఉంది కదా అప్పుడు మేజర్ అమీర్ వణుకుతున్న స్వరంతో సార్ పరిస్థితులు చేయి దాటి పోయాయి అని సమాధానం ఇచ్చాడు. దావూద్ బాయి జాన్ ఆరోగ్యం చాలా దారుణంగా క్షీణించింది మాకు వెంటనే మీ అవసరం ఉంది",
+   "excerpt": "2023 డిసెంబర్ 15 పాకిస్తాన్ రాజధानी ఇస్లామాబాద్ అప్పుడు రాత్రి సమయం సుమారుగా రెండు అవుతుంది. పాకిస్తాన్ లెఫ్ట్నెంట్ కలనల్ ఇమ్రాన్ కి ఒక ఫోన్ వస్తుంది. లైన్ కి అవతల వైపు కరాచీ నుంచి ఐఎస్ఐ మేజర్ అమీర్ ఉన్నాడు. కరాచీలో దావూద్ ఇబ్రహీం కు కేర్ టేకర్ గా ఉన్నది ఈ మేజర్ అమీరే. దావూద్ కు సంబంధించిన ప్రతి సమాచారం ఉంచుకోవడం అమీర్ బాధ్యత. ఇమ్రాన్ ఫోన్ లో ఇలా అడిగాడు ఇంత రాత్రి పూట ఎందుకు ఫోన్ చేసావ్ అమీర్ అంతా బానే ఉంది కదా అప్పుడు మేజర్ అమీర్ వణుకుతున్న స్వరంతో సార్ పరిస్థితులు చేయి దాటి పోయాయి అని సమాధానం ఇచ్చాడు. దావూద్ బాయి జాన్ ఆరోగ్యం చాలా దారుణంగా క్షీణించింది మాకు వెంటనే మీ అవసరం ఉంది అని చెప్పాడు. అది వినగానే ఇమ్రాన్ కి చెమటలు పట్టాయి. దావూద్ చాలా కాలంగా అనారోగ్యంతో ఉన్నాడు ఈ విషయం ఐఎస్ఐ పెద్ద ఆఫీసర్లకు కూడా తెలుసు కానీ ఆ రోజు అతడి ఆరోగ్యం ఎంతలా పాడై పోయింది అంటే అమీర్ లాంటి అనుభవజ్ఞుడైన ఆఫీసర్ కూడా చేతులు ఎత్తేసాడు. ఆ రాత్రికి దావూద్ బ్రతుకుతాడా అనిపించేలా పరిస్థితి ఉంది. ఇమ్రాన్ వెంటనే ఫోన్ లో ఇలా అన్నాడు నీకు ఏమైనా పిచ్చా ఫోన్ లో ఇవన్నీ ఎందుకు వాగుతున్నావ్ నేను ఇప్పుడే కరాచీ బయలుదేరుతున్నాను. అదే రాత్రి ఇమ్రాన్ ఒక స్పెషల్ ఫ్లైట్ లో కరాచీ చేరుకున్నాడు. మేజర్ అమీర్ ఎదురు చూస్తున్న హాస్పిటల్ ఫ్లోర్ కు ఇమ్రాన్ వేగంగా వెళ్తాడు. ఇమ్రాన్ అమీర్ కాలర్ పట్టుకొని ఈ వార్త ఎట్టి పరిస్థితుల్లోనూ బయటికి వెళ్ళకూడదు అని హెచ్చరించాడు. మీడియా కి ఏ మాత్రం అనుమానం రాకూడదు అప్పుడు మేజర్ అమీర్ భయపడుతూ సార్ మేము మా ఫ్లోర్ మొత్తం ఖాళీ చేయించాం అని చెప్పాడు. ఎవరికీ లోపలికి వచ్చే అనుమతి లేదు కేవలం డాక్టర్స్ మాత్రమే. కాసేపటికి హాస్పిటల్ బయట కార్ల కాన్వాయ్ సాగింది. ఆ కాన్వాయ్ లో పాకిస్తాన్ లోనే అత్యంత శక్తివంతమైన వ్యక్తి ఉన్నాడు పరిస్థితుల్ని స్వయంగా సమీక్షించేందుకు ఐఎస్ఐ చీఫ్ ఫైజ్ హమీద్ కరాచీ చేరుకున్నాడు. అతను నేరుగా ఇమ్రాన్ ఉన్న ఫ్లోర్ కు వస్తాడు. ఫైజ్ హమీద్ ఇమ్రాన్ వైపు చూస్తూ ఇమ్రాన్ నాకు సమాధానం కావాలి అని అడిగాడు నాకు అత్యంత ముఖ్యమైన వ్యక్తికి అకస్మాత్తుగా ఏమైంది ఇమ్రాన్ తలదించుకొని అసలు అతనికి ఏమైందో డాక్టర్లకు కూడా అర్థం కావటం లేదని భయపడుతూ జవాబు ఇచ్చాడు. మేమంతా చాలా టెన్షన్ లో ఉన్నాం హాస్పిటల్ లోని సీనియర్ ఎక్స్పర్ట్ డాక్టర్లు కూడా ఆశ్చర్యపోతున్నారు దావూద్ పరిస్థితి అంతకంతకు విషమిస్తుంది కానీ ఏ టెస్ట్ లోనూ ఏ జబ్బు అనేది దొరకటం లేదు. ఇది సాధారణ హార్ట్ ఎటాక్ అయితే కాదు అలాగని దావూద్ ఆర్గాన్స్ ఫెయిల్ అవ్వలేదు. ఇది ఒక మిస్టరీ వ్యాధిలా మారింది. దీని గురించి డాక్టర్లకు ఏమాత్రం అంతుచిక్కడం లేదు. దావుద్ ఇబ్రహీంకి ఎవరైనా విషం ఇచ్చి ఉంటారేమో అని ఐఎస్ఐ ఆఫీసర్లకు అనుమానం మొదలైంది. దావుద్ శరీరంలో అన్ని రకాల పాయిజన్ టెస్ట్లు చేయాలని ఫైజ్ హమీద్ డాక్టర్లను ఆదేశించాడు. కానీ అన్ని టెస్ట్లు చేసిన తర్వాత కూడా నార్మల్. దావుద్ శరీరంలో ఎలాంటి విషం దొరకలేదు. దాంతో ఐఎస్ఐ పూర్తిగా ఆందోళన పడింది. ఐఎస్ఐ చేతిలో ఉన్న అతిపెద్ద ఆయుధం ఆ రోజు హాస్పిటల్ బెడ్ పైన నిస్సహాయంగా పడి ఉంది. అతన్ని కాపాడే వాళ్లకు అసలు అతన్ని ఎవరు చంపుతున్నారో అర్థం కావడం లేదు. 1986 జూలై 26 ముంబై నగర వీధుల్లో రక్తపుటేరులు పారించిన ఒక క్రిమినల్ కోసం ముంబై పోలీసు వెతుకుతోంది. కానీ పోలీసులు అక్కడికి చేరుకోవడానికి కొద్ది క్షణాల ముందే ఆ క్రిమినల్ నకిలీ పాస్‌పోర్ట్‌తో ఇండియా విడిచి వెళ్ళిపోయాడు. ఆ క్రిమినల్ మరెవరో కాదు దావుద్ ఇబ్రహీం. ఆ రోజు ఇండియాను వదిలి వెళ్ళిన దావుద్ మళ్ళీ ఎప్పుడూ తిరిగి రాలేదు. మొదట్లో దావుద్ దుబాయ్‌లో తన కొత్త అడ్డాగా మార్చుకున్నాడు అన్నారు. కానీ 1993 బాంబే బ్లాస్ట్ తర్వాత అంతా మారిపోయింది. దావుద్ ను పట్టుకునేందుకు ఇండియా ఇంటెలిజెన్స్ ఏజెన్సీలు, పోలీస్ ప్రపంచ వ్యాప్తంగా వలపన్నాయి. ఇండియా తీసుకున్న ఈ కఠినమైన యాక్షన్ చూసి దావుద్ పూర్తిగా భయపడ్డాడు. ఇక దుబాయ్‌లో తాను సేఫ్ కాదని అతనికి అర్థమైంది. దావుద్ దాక్కోవడానికి బహిరంగంగా టెర్రరిస్టులకు ఆశ్రయం ఇచ్చే దేశం ఒక్కటే. అదే పాకిస్తాన్. ఇండియాకు అతిపెద్ద శత్రువైన దావుద్ దుబాయ్‌లో భయంతో ఉన్నాడని పాకిస్తాన్ ఇంటెలిజెన్స్ ఏజెన్సీ ఐఎస్ఐ కి తెలిసింది. వెంటనే వాళ్ళు దావుద్ ను కాంటాక్ట్ చేశారు. ఐఎస్ఐ దావుద్ కు ఒక పెద్ద ఆఫర్ ఇచ్చింది. నీ డబ్బు, నెట్‌వర్క్ అంతా తీసుకుని పాకిస్తాన్ వచ్చేయ్. మేము చూసుకుంటాం అన్నారు. నీకు, నీ ఫ్యామిలీకి [సంగీతం] మేము పూర్తి సెక్యూరిటీ ఇస్తాం. నిన్ను ఎవరు టచ్ చేయలేరని భరోసా ఇచ్చారు. దావుద్ కు వేరే దారి లేదు. ఇండియా భయంతో అతను రాత్రికి రాత్రే దుబాయ్ నుంచి పారిపోయి స్పెషల్ ఫ్లైట్‌లో కరాచీ చేరుకున్నాడు. ఇండియా నుంచి పారిపోయిన ఈ పిరికి కోడు ఇప్పుడు ఐఎస్ఐ దయాదక్షిణాలపై బతుకుతున్నాడు. అది 2000 సంవత్సరం ఆ ప్రాంతం. పాకిస్తాన్లో కరాచీ నగరంలో అత్యంత ఖరీదైన పాష్ ఏరియా క్లిఫ్టన్. ఈ ఏరియాలో వైట్ హౌస్ అని పిలిచే ఒక పెద్ద విలాసవంతమైన బంగ్లా ఉంది. ఈ బంగ్లానే దావుద్ కొత్త అడ్డా. దావుద్ ను దాచించడానికి ఐఎస్ఐ ఈ వైట్ హౌస్ని ఎంచుకుంది. 2005 జూలై 23 దుబాయ్లోని ఫేమస్ గ్రాండ్ హయత్ హోటల్ ఆ రోజు ప్రపంచవ్యాప్తంగా ఉన్న ఏజెన్సీలను అలర్ట్ చేసే ఒక పెళ్లి జరుగుతోంది. పాకిస్తాన్ ప్రముఖ క్రికెటర్ జావేద్ మియాందాద్ కొడుకు జునైద్ మియాందాద్ తో దావుద్ కూతురు మెహరుక్కు పెళ్లి జరుగుతోంది. పెళ్లి తర్వాత ఐఎస్ఐ కి చెందిన ఒక ఆఫీసర్ జావేద్ మియాందాద్ తో ఇలా అన్నాడు. జావేద్ నువ్వు దావుద్ కూతురితో నీ కొడుకు పెళ్లి చేసావ్. కానీ ఒక విషయం ఎప్పుడూ గుర్తుపెట్టుకో. ఈరోజు తర్వాత నోటి నుంచి గానీ, నీ ఫ్యామిలీ నుంచి గానీ దావుద్ పేరు ఎప్పుడూ బయటకు రాకూడదు. అర్థమైందా? సరే నాకు అర్థమైంది. నేను ఎవరితోనూ దావుద్ భాయ్ గురించి ఏం మాట్లాడను అని జావేద్ మియాందాద్ సమాధానం ఇచ్చాడు. మియాందాద్ ఫ్యామిలీ పై నిఘా ఉంచడానికి ఐఎస్ఐ తమ అత్యంత తెలివైన ఏజెంట్లను వాడింది. ఆ ఏజెంట్లో జావేద్ మియాందాద్ ను అతని ఫ్యామిలీని ఎప్పటికప్పుడు ట్రాక్ చేస్తున్నారు. మియాందాద్ ఫ్యామిలీ ఫోన్స్ కంటిన్యూగా"
+  },
+  {
+   "id": "FKGYA_KZOR8",
+   "title": "దావూద్ ఇబ్రహీంకే చెమటలు పట్టించిన ముంబై డాన్! | The Don Who Terrified Dawood",
+   "words": 2459,
+   "words_per_sec": 2.41,
+   "hook": "1982 జనవరి 11 ముంబై లోని వడాల ఏరియాలో ఉన్న అంబేద్కర్ కాలేజ్ గేట్ చుట్టుపక్కల కొందరు స్టూడెంట్స్ చేతుల్లో లావుపాటి పుస్తకాలు పట్టుకొని తిరుగుతున్నారు. కానీ ఆ పుస్తకాల పేజీలను కట్ చేసి లోపల ఆయుధాలు దాచారు. వాళ్ళు నిజమైన స్టూడెంట్స్ కాదు ముంబై పోలీస్ క్రైమ్ బ్రాంచ్ ఆఫీసర్స్. ఐదు నెలల పాటు వేసిన ఒక పక్కా హనీ ట్రాప్ లో ఈరోజు ఆ టార్గెట్ స్వయంగా చిక్కుకోబోతుంది. సరిగ్గా అదే సమయానికి కాలేజ్ గేట్ బయట ఒక టాక్సీ వచ్చి ఆగిందీ. అందులో నుంచి ఒక పొడవాటి బలిష్టమైన వ్యక్తి కిందకు దిగి నేరుగా తన గర్ల్ ఫ్రెండ్ వైపు నడుచుకుంటూ వెళ్ళాడు. వెంటనే స్టూడెంట్స్ వేషంలో ఉన్న ఇద్దరు పోలీసులు వేగంగా పరిగెత్తుకుంటూ వచ్చి పుస్తకాల్లో దాచిన పిస్తోల్స్ తీసి ఆ",
+   "excerpt": "1982 జనవరి 11 ముంబై లోని వడాల ఏరియాలో ఉన్న అంబేద్కర్ కాలేజ్ గేట్ చుట్టుపక్కల కొందరు స్టూడెంట్స్ చేతుల్లో లావుపాటి పుస్తకాలు పట్టుకొని తిరుగుతున్నారు. కానీ ఆ పుస్తకాల పేజీలను కట్ చేసి లోపల ఆయుధాలు దాచారు. వాళ్ళు నిజమైన స్టూడెంట్స్ కాదు ముంబై పోలీస్ క్రైమ్ బ్రాంచ్ ఆఫీసర్స్. ఐదు నెలల పాటు వేసిన ఒక పక్కా హనీ ట్రాప్ లో ఈరోజు ఆ టార్గెట్ స్వయంగా చిక్కుకోబోతుంది. సరిగ్గా అదే సమయానికి కాలేజ్ గేట్ బయట ఒక టాక్సీ వచ్చి ఆగిందీ. అందులో నుంచి ఒక పొడవాటి బలిష్టమైన వ్యక్తి కిందకు దిగి నేరుగా తన గర్ల్ ఫ్రెండ్ వైపు నడుచుకుంటూ వెళ్ళాడు. వెంటనే స్టూడెంట్స్ వేషంలో ఉన్న ఇద్దరు పోలీసులు వేగంగా పరిగెత్తుకుంటూ వచ్చి పుస్తకాల్లో దాచిన పిస్తోల్స్ తీసి ఆ వ్యక్తి గుండెలకు గురి పెట్టారు. కానీ అతను సరెండర్ అవ్వడానికి బదులు రెప్పపాటులో తన జేబులో నుంచి రివాల్వర్ తీసి పోలీసుల మీద విచక్షణ రహితంగా ఫైరింగ్ మొదలు పెట్టాడు. పోలీసుల తుపాకులు కూడా దానికి బదులుగా నిప్పులు చెరగడం మొదలు పెట్టాయి. కొన్ని సెకండ్లలోనే కాలేజ్ బయట భయానక వాతావరణం. బుల్లెట్ల వర్షం కురుస్తున్న ఆ సమయంలో ఆ వ్యక్తి శరీరానికి వరుసగా ఎనిమిది బుల్లెట్లు దూసుకువెళ్ళాయి. అతను రక్తపు మడుగులో నేలమీద పడిపోయాడు. అయినా సరే అతను ఇంకా చనిపోలేదు ప్రాణాలతోనే ఉన్నాడు. ఆ వ్యక్తి మరెవరో కాదు ముంబై అండర్ వరల్డ్ చరిత్రలోనే అత్యంత చదువుకున్న ప్రమాదకరమైన డాన్ మాన్య సుర్వే. ఇది బిఎస్సి కెమిస్ట్రీలో 78% మార్కులు సాధించిన ఒక తెలివైన స్టూడెంట్ కదా. కానీ సిస్టం చేసిన అన్యాయం పోలీసుల కఠినత్వం అతన్ని నెమ్మదిగా క్రైమ్ ప్రపంచం వైపు నెట్టాయి. ఇంగ్లీష్ క్రైమ్ నవలలు చదువుతూ దోపిడీలు హత్యలకు ప్లాన్ వేసే మాన్య అండర్ వరల్డ్ లో చాలా భయం పుట్టించాడు. దావూద్ ఇబ్రహీం పఠాన్ గ్యాంగ్ లాంటి పెద్ద పేర్లు కూడా అతన్ని చూసి భయపడేవి. దావూద్ సోదరుడిని చంపేసిన తర్వాత మాన్య సుర్వే అంతం భారతదేశ చరిత్రలో మొట్టమొదటి పోలీస్ ఎన్కౌంటర్ గా ముగిసింది. మాన్య సుర్వే అసలు పేరు మనోహర్ అర్జున్ సుర్వే. మనోహర్ చిన్నగా ఉన్నప్పుడే అతని తల్లి వేరే పెళ్లి చేసుకుంది. అలా మనోహర్కు ఒక కొత్త ఫ్యామిలీ దొరికింది. ఈ కొత్త ఫ్యామిలీలో సవతి తండ్రి తో పాటు భార్గవ్ సుర్వే అనే ఒక అన్నయ్య ఉన్నాడు. వాళ్ళిద్దరూ సవతి సోదరులైనా సరే సొంత అన్నదమ్ముల కంటే ఎక్కువగా ఉండేవారు. 1952లో మనోహర్కు ఎనిమిదేళ్ల వయసు ఉన్నప్పుడు వాళ్ళ ఫ్యామిలీ రత్నగిరి వదిలేసి ముంబైకి వచ్చింది. ముంబై వచ్చాక వాళ్ళు ఎల్ఫిన్స్టన్ రోడ్డు దగ్గర ఉన్న ఒక చిన్న చాల్ లో అద్దెకు ఉండేవారు. అతని తండ్రి ఒక టెక్స్టైల్ మిల్లులో పని చేసేవాడు. కానీ ఆ కొద్దిపాటి జీతంతో ఇల్లు గడవడం చాలా కష్టంగా ఉండేది. ఆ పేదరికము నుంచి బయటపడడానికి మనోహర్ అన్నయ్య భార్గవ్ నెమ్మదిగా నేరాల ప్రపంచంలోకి అడుగు పెట్టాడు. తన యవ్వనంలోనే అక్రమ మద్యం దందా మొదలు పెట్టాడు. ఆ తర్వాత చుట్టుపక్కల ఉన్న వ్యాపారులు, దుకాణదారుల దగ్గర వసూళ్లకు పాల్పడడం మొదలు పెట్టాడు. దాంతో స్థానికులు అతన్ని చూసి భయపడ్డారు. ఆ ఏరియాలో అతను భార్గవ్ దాదాగా ఫేమస్ అయ్యాడు. ఇంటి బాధ్యత మొత్తం భార్గవ్ సుర్వే చూసుకునేవాడు. తను ఎన్ని తప్పులు చేసినా తన తమ్ముడు మాత్రం బాగా చదువుకుని సమాజంలో పెద్ద పేరు తెచ్చుకోవాలని కలగన్నాడు. ఆ కలని నిజం చేయడానికి 12వ తరగతి తర్వాత మనోహర్ ను దాదర్ లో కీర్తి కాలేజీలో చేర్పించాడు. మనోహర్ చదువులో చాలా చురుకుగా ఉండేవాడు. బిఎస్సి కెమిస్ట్రీలో ఏకంగా 78% మార్కులతో డిగ్రీ పూర్తి చేశాడు. ఆ రోజుల్లో అన్ని మార్కులు రావడం చాలా గొప్ప విషయం. మనోహర్ ఎప్పుడూ స్కూల్ లేదా కాలేజీలో ఎలాంటి గొడవలకు వెళ్ళేవాడు కాదు. తన అన్నయ్య పేరు చెప్పి చుట్టుపక్కల వాళ్ళను ఎప్పుడూ వేధించలేదు. కానీ భార్గవ్ ముంబైలో ఏదైనా క్రైమ్ చేసినప్పుడు, ఎవరినైనా కొట్టినప్పుడు కొన్ని రోజుల పాటు సిటీ వదిలి పారిపోయేవాడు. ఆ కేసులో ఎంక్వైరీ కోసం వచ్చిన పోలీసులు నేరుగా మనోహర్ ను ఇంట్లో నుంచి ఎత్తుకెళ్లేవాళ్ళు. పోలీస్ స్టేషన్ కు తీసుకువెళ్లి అతన్ని దారుణంగా కొడుతూ నీ అన్నయ్య భార్గవ్ ని ఎక్కడ దాచావని హింసించేవారు. ఇలా మనోహర్ కు ఒకటి రెండు సార్లు కాదు ఆ కాలేజీ రోజుల్లో ఎన్నో సార్లు జరిగింది. కానీ మనోహర్ ప్రతి సారి దెబ్బలు తిని సైలెంట్ గా తిరిగి తన చదువులో మునిగిపోయేవాడు. పోలీసుల ఆ కిరాతక ప్రవర్తన మనోహర్ మనసులో నెమ్మదిగా ద్వేషాన్ని పెంచింది. అతను సిస్టం మీద, పోలీసుల మీద విపరీతమైన కోపం పెంచుకున్నాడు. గ్రాడ్యుయేషన్ పూర్తయ్యాక మనోహర్ కూడా తన అన్నయ్య స్నేహితులతో తిరగడం మొదలు పెట్టాడు. 1969లో భార్గవ్ సుర్వే ఒక వ్యాపారికి ₹500 అప్పు ఇచ్చాడు. ఆ డబ్బు తిరిగి ఇవ్వడానికి ఆ వ్యాపారి నిరాకరించడంతో భార్గవ్ మరియు అతని అనుచరులు ఆ వ్యాపారిని హాకీ స్టిక్స్, లావుపాటి కర్రలతో దారుణంగా కొట్టారు. ఆ దెబ్బలకు ఆ వ్యాపారి అక్కడికక్కడే చనిపోయాడు. పోలీసులు ఈ కేసును డీప్ గా ఇన్వెస్టిగేషన్ చేసినప్పుడు ఒక నిజం బయటపడింది. భార్గవ్ ఆ వ్యాపారిని కొడుతున్న సమయంలో అక్కడే మనోహర్ కూడా ఉన్నాడు. కానీ మనోహర్ తన అన్నయ్యకు ఎలాంటి సహాయం చేయలేదు. కనీసం ఆ వ్యాపారిని ముట్టుకోలేదు కూడా. అతను కేవలం అక్కడ నిలబడి ఉన్నాడు అంతే. అయినా సరే ముంబై పోలీసులు భార్గవతో పాటు మనోహర్ని కూడా అరెస్ట్ చేశారు. కోర్టు ఇద్దరికీ జీవిత ఖైదు విధించింది. మనోహర్కు బీడీలు వేస్తున్నప్పుడు అతను కోర్టులో జడ్జి కళ్ళల్లో చూస్తూ చాలా కోపంగా ఒక మాట అన్నాడు. ఒక అమ్మాయి కుడికి ఇంత పెద్ద శిక్ష వేసి మీరు చాలా పెద్ద తప్పు చేశారు సార్ అన్నాడు. మీరు నా జీవితాన్ని నాశనం చేశారు. నా కెరీర్ మొత్తం ముగించేశారు. ఒక అసలైన క్రిమినల్ ఎలా ఉంటాడో ఇకపై మీరు చూస్తారు అని వార్నింగ్ ఇచ్చాడు. దేశవ్యాప్తంగా పోలీసుల నిద్ర చెడగొట్టిన ముంబై అండర్ వరల్డ్ చరిత్రలోని ఆ భయంకరమైన పేరు పుట్టింది సరిగ్గా ఆ క్షణంలోనే. ఆ రోజు నుంచే మనోహర్ సుర్వే మాన్యా సుర్వేగా మారిపోయాడు. శిక్ష పడిన తర్వాత మాన్యా సుర్వేను అతని సోదరుడిని పూణేలోని ప్రసిద్ధ ఎరవాడ జైలుకు పంపించారు. అక్కడ అతనికి ఎంతోమంది కరుడుగట్టిన నేరస్తులతో పరిచయం ఏర్పడి అతని ఆలోచన విధానం పూర్తిగా మారిపోయింది. సిస్టం తనను బలవంతంగా తప్పుడు మార్గంలోకి"
+  },
+  {
+   "id": "4T_EDr97PLM",
+   "title": "ఈ చేప కనిపిస్తే ప్రళయం వస్తుందా? | Mystery of the Doomsday Oarfish",
+   "words": 1465,
+   "words_per_sec": 2.18,
+   "hook": "ఇది కేరళ సముద్రం. సమయం ఉదయం 5:00. ఒక చిన్న పడవలో నలుగురు జాలర్లు వల లాగుతున్నారు. రోజులాగే సాధారణ చేపలు పడతాయని వాళ్ళు అనుకున్నారు. కానీ ఈ రోజు వల నలుగురు తమ పూర్తి శక్తిని ఉపయోగించాల్సినంత బరువుగా ఉంది. వల నీటి పైకి రాగానే అందులో కళ్ళు చెదిరేలా మెరుస్తున్న ఒక వింత ఆకారం కనిపించింది. ఎవరో నీటిలో అద్దాని కరిగించి పోసినట్లు దాన్ని ఒడ్డుకు లాగాక కానీ దాని అసలు పొడవు అర్థం కాలేదు. ఆ చేప ఎంత పొడవుగా బరువుగా ఉందంటే నలుగురు సరిపోక మరో ఇద్దరు సహాయానికి పరిగెత్తుకొచ్చారు. దాని శరీరం పొడوین వెండి రేకులా ఉంటే ముఖం చేపలా కాకుండా గుర్రంలా ఉంది. తలపై మంట లాంటి ఎర్రటి కిరీటం ఉంది. ఈ వార్త వ్యాపించి ఒడ్డున జనం",
+   "excerpt": "ఇది కేరళ సముద్రం. సమయం ఉదయం 5:00. ఒక చిన్న పడవలో నలుగురు జాలర్లు వల లాగుతున్నారు. రోజులాగే సాధారణ చేపలు పడతాయని వాళ్ళు అనుకున్నారు. కానీ ఈ రోజు వల నలుగురు తమ పూర్తి శక్తిని ఉపయోగించాల్సినంత బరువుగా ఉంది. వల నీటి పైకి రాగానే అందులో కళ్ళు చెదిరేలా మెరుస్తున్న ఒక వింత ఆకారం కనిపించింది. ఎవరో నీటిలో అద్దాని కరిగించి పోసినట్లు దాన్ని ఒడ్డుకు లాగాక కానీ దాని అసలు పొడవు అర్థం కాలేదు. ఆ చేప ఎంత పొడవుగా బరువుగా ఉందంటే నలుగురు సరిపోక మరో ఇద్దరు సహాయానికి పరిగెత్తుకొచ్చారు. దాని శరీరం పొడوین వెండి రేకులా ఉంటే ముఖం చేపలా కాకుండా గుర్రంలా ఉంది. తలపై మంట లాంటి ఎర్రటి కిరీటం ఉంది. ఈ వార్త వ్యాపించి ఒడ్డున జనం గుమిగూడారు. ఇంతకు మునుపు ఎన్నడూ ఇలాంటి చేపను చూడకపోవడంతో అందరూ నవ్వుతూ ఫోటోలు వీడియోలు తీసుకున్నారు. కానీ ఆ గుంపులోని ఒక ముసలి జాలరి మాత్రం ఆ చేపను గుర్తుపట్టి నిశ్శబ్దంగా రెండు అడుగులు వెనక్కి వేసాడు. దీని పేరే ఓర్ ఫిష్. ప్రపంచం దీన్ని డూమ్స్ డే ఫిష్ అంటే విద్వాంసపు చేప అని కూడా పిలుస్తుంది. ఇది ఎంత అరుదైనదంటే భూమిపై ఉన్న 800 కోట్ల మందిలో చాలా మంది తమ జీవిత కాలంలో దీన్ని ఒక్కసారి కూడా చూడకుండానే చనిపోతారు. వందల ఏళ్ల మానవ చరిత్రలో ఇది ఒడ్డుకు కొట్టుకొచ్చిన సంఘటనలు కేవలం 250 మాత్రమే. ఏదైనా పెద్ద విపత్తు రాబోయే ముందు ఇది సముద్ర తీరాల్లో కనిపించడం వల్లే దీనికి ఆ పేరు వచ్చింది. ఉదాహరణకు 2011 కు కొన్ని నెలల ముందు జపాన్ తీరాల్లో ఇలాంటి డజన్ల కొద్ది చేపలు వరుసగా కొట్టుకొచ్చాయి. ఆ తర్వాత కొన్ని నెలలకే జపాన్ చరిత్రలోనే అతి పెద్ద భూకంపం, సునామీ వచ్చి ఒక్క రోజులో దాదాపుగా 18,000 మంది చనిపోయారు. మరి ఈ చేప నిజంగానే మృత్యు సందేశాన్ని మోసుకొస్తుందా? అసలు ఈ ఓర్ ఫిష్ ఇంత పెద్దగా వింతగా ఎందుకు ఉంటుంది? సముద్రంలో ఎక్కడ ఉంటుంది? ఏం తింటుంది? దీని ఒక స్పష్టమైన ఫోటో తీయడానికి మనుషులకు వందల ఏళ్లు ఎందుకు పట్టింది? చివరిగా శాస్త్రవేత్తలకు దీని 400 పిల్లలు దొరికినప్పుడు భూమిపై మరే ఇతర జీవిలోనూ కనిపించని ఏ వింత లక్షణాలను వాళ్ళు గమనించారో ఈరోజు తెలుసుకోబోతున్నాం. 1938 లో దక్షిణాఫ్రికాలోని ఒక చేపల వలలో లాగినప్పుడు వందలాది సాధారణ చేపల మధ్య ఒక వింత చేపను చూసి జాలరి వెనక్కి తగ్గడు. సుమారుగా ఐదు అడుగుల పొడవు ముదురు నీలం రంగులో ఉన్న ఆ చేపకు వింతగా ఉన్న చిన్న చిన్న రెక్కలున్నాయి. జాలర్లు దాన్ని సమీప పట్టణంలోని మ్యూజియంకు తీసుకువెళ్లారు. సముద్రం నుంచి వచ్చే వింత జీవులను గుర్తించే మార్జోరీ కోర్ట్లే కూడా దాన్ని గుర్తుపట్టలేక దేశంలోని అతిపెద్ద మత్స్య శాస్త్రవేత్త డాక్టర్ జెఎల్బి స్మిత్ కు ఆ చేప ఫోటో పంపాడు. ఆ ఫోటో చూడగానే డాక్టర్ స్మిత్ చేతులు వణికాయి. ఎందుకంటే ఆ వలలో చిక్కింది సీలకాన్త్. ఆకాశం నుంచి ఆస్ట్రాయిడ్ పడి డైనోసార్ లు అంతరించిపోయిన రోజే అంటే ఆరు కోట్ల సంవత్సరాల క్రితమే ఇది కూడా అంతరించిపోయిందని ప్రపంచ వ్యాప్తంగా శాస్త్రవేత్తలు భావించారు. కానీ వాళ్ళ అంచనా తప్పయింది. మనుషుల కళ్ళు ఎప్పుడూ చేరని సముద్రపు చీకట్ల మూలల్లో ఇది కోట్ల సంవత్సరాలుగా దాక్కుని ఉంది. ఈ రోజుకి మనం మన సముద్రంలో కేవలం 5% మాత్రమే చూడగలిగాం. మన దగ్గర చంద్రుడు, అంగారకుడికి పూర్తి మ్యాప్స్ ఉన్నాయి. కానీ సముద్రంలో ఏం జరుగుతుందో మనకి తెలియదు. అలాంటి అంతుచిక్కని ప్రపంచంలోనే వేల సంవత్సరాలుగా మనుషుల కంటపడకుండా ఏలియన్ గ్రహం నుంచి వచ్చిన ఒక సరికొత్త జీవం లాంటి ఓర్ ఫిష్ దాగి ఉంది. దీని శరీర నిర్మాణమే దీని సాధారణ చేపల కంటే భిన్నంగా నిలబెట్టింది. ఇది సుమారుగా ఎనిమిది మీటర్ల పొడవు అంటే రెండు అంతస్తుల భవనం అంత ఎత్తు పెరగగలదు. దీని బరువు దాదాపుగా 270 కిలోలు ఉంటుంది. అంటే నలుగురు మనుషులతో సమానం. దీని చర్మంపై ఒక్క పొలుసు కూడా ఉండదు. పైనుంచి వచ్చే కాస్త వెలుతురును కూడా తిప్పికొట్టే నునుపైన అద్దం లాంటి పొర ఉంటుంది. అయితే దీని పరిమాణం కంటే ఇది ఈదే విధానం ఇంకా వింతగా ఉంటుంది. ప్రపంచంలోని దాదాపు ప్రతి చేప తల, తోక ఒకే వరుసలో ఉండేలా అడ్డంగా ఎత్తుతుంది. కానీ ఓర్ ఫిష్ తల పైకి నీటి ఉపరితలం వైపు తోక కింద చీకటి వైపు వేలాడేలా నిటారుగా నిలబడి ఈదుతుంది. చిమ్మ చీకటిగా ఉన్న నీటిలో ఎనిమిది మీటర్ల పొడవైన ఒక వెండి స్తంభం లాగా ఇది కనిపిస్తుంది. ఇది ఇలా ఎందుకు చేస్తుందో శాస్త్రవేత్తలకు ఇప్పటికీ అర్థం కాలేదు. మరి ఇంత పెద్దగా ఇంతలా మెరిసే ఈ చేప మనకు ఎందుకు కనిపించదు? దానికి సమాధానం ఇది నివసించే ప్రదేశంలో ఉంది. సముద్ర ఉపరితలం నుంచి 200 మీటర్ల లోతులో మొదలై 1000 మీటర్ల వరకు ఉండే ట్విలైట్ జోన్లో ఇది ఉంటుంది. ఇక్కడ సూర్యకాంతి సున్నా. చుట్టూ మసక చీకటి అలుముకుంటుంది. ప్రత్యేకమైన సూట్ లేకుండా మనిషి అక్కడికి వెళితే తునాతునకలు అయిపోతాడు. ఇక్కడ నీటి ప్రవాహం కూడా దాదాపుగా ఉండదు కాబట్టి అంతా నిశ్శబ్దమే. నెమ్మదిగా ఉంటుంది. ఈ నిశ్శబ్దమే కొన్ని లక్షల సంవత్సరాల్లో దీని శరీరాన్ని పూర్తిగా ఏలియన్ జీవుల మార్చేసింది. ఇక్కడ వేగంగా పరిగెత్తాల్సిన అవసరం ఎప్పుడూ లేకపోవడంతో దీని శరీరంలో బలమైన కండరాలు కూడా లేవు. ఇలాంటి చోట ఈ చేపను వెతకడం ఎంత కష్టం అంటే కొన్ని వందల ఏళ్ల క్రితం వరకు మనం దీన్ని కేవలం కథల్లో రాక్షసుల మాత్రమే భావించాం. శాస్త్రవేత్తలు దీన్ని మొదటిసారి చూసినప్పుడు లేదా ఫోటోలు తీసినప్పుడు కూడా ఎక్కువగా సముద్ర తీరాలకు కొట్టుకొచ్చిన కలేబరాలను చూశారు. 1771లో మొదటిసారి ఒక శాస్త్రవేత్త నార్వే తీరంలో పడి ఉన్న ఈ చేపను చూశాడు. ఆ తర్వాత 200 ఏళ్ల పాటు శాస్త్రవేత్తలు దీని కలేబరాల ద్వారానే దీన్ని అర్థం చేసుకునే ప్రయత్నం చేశారు. కానీ బతికి ఉన్నప్పుడు ఇది చీకట్లో తన దారిని ఎలా వెతుక్కుంటుంది? ఇంత పెద్ద సముద్రంలో ఒక దాన్ని మరొకటి ఎలా కనుగొంటుంది? వీటిలో సగానికి పైగా చేపలకు తోక ఎందుకు ఉండదు అనే అసలైన విషయాలకు ఆ కలేబరాలు సమాధానాలు చెప్పలేకపోయాయి. ఆ చేపకు సంబంధించిన ఇలాంటి ఎన్నో మిస్టరీస్ 230 ఏళ్ల పాటు మనుషులకు ప్రశ్నలుగానే మిగిలిపోయాయి. చివరికి ఆ కలయిక ఏ ప్లాన్ ప్రకారమో"
+  },
+  {
+   "id": "cNGWX_iwdp8",
+   "title": "0.3 సెకన్లలో ఫైటర్ జెట్ సీట్ ఎలా బయటకు వస్తుంది? | How Fighter Jet Ejection Works",
+   "words": 1201,
+   "words_per_sec": 2.42,
+   "hook": "లివర్ లాగిన కేవలం 0.3 సెకండ్స్ లో ఫైటర్ జెట్ నుంచి సీట్ బయటక వచ్చేస్తుంది. ఇది పైలట్లకు ఉండే ఒక ఎమర్జెన్సీ టూల్ ఫైటర్ జెట్ ఇంజిన్ లో ఏదైనా లోపం ఉన్నా లేదా శత్రువుల మిసైల్స్ దాడి నుంచి తప్పించుకోలేకపోయినా దీన్ని ఉపయోగిస్తాడు. పైలట్ తన ప్రాణాలు కాపాడుకోవడానికి ఇది లాస్ట్ ఆప్షన్ అన్నమాట. అందుకే సీట్ తో సహా పైలట్ జెట్ నుంచి బయటికి వచ్చేస్తాడు. అయితే ఈ 0.3 సెకండ్స్ ఎలా పని చేస్తాయో ఇప్పుడు చూద్దాం. కానీ ఇది పైలట్ కు చాలా ప్రమాదకరం. సీట్ బయటక వచ్చే సమయంలో పైలట్ మీద గ్రావిటేషనల్ ఫోర్స్ దాదాపుగా 15 రెట్లు పెరుగుతుంది. ఆ సమయంలో చేతులు కాళ్ళు సరిగ్గా ఉంచుకోకపోతే ఆ ఎయిర్ ప్రెషర్ కి ఎముకలు ఇరిగిపోయే ప్రమాదం",
+   "excerpt": "లివర్ లాగిన కేవలం 0.3 సెకండ్స్ లో ఫైటర్ జెట్ నుంచి సీట్ బయటక వచ్చేస్తుంది. ఇది పైలట్లకు ఉండే ఒక ఎమర్జెన్సీ టూల్ ఫైటర్ జెట్ ఇంజిన్ లో ఏదైనా లోపం ఉన్నా లేదా శత్రువుల మిసైల్స్ దాడి నుంచి తప్పించుకోలేకపోయినా దీన్ని ఉపయోగిస్తాడు. పైలట్ తన ప్రాణాలు కాపాడుకోవడానికి ఇది లాస్ట్ ఆప్షన్ అన్నమాట. అందుకే సీట్ తో సహా పైలట్ జెట్ నుంచి బయటికి వచ్చేస్తాడు. అయితే ఈ 0.3 సెకండ్స్ ఎలా పని చేస్తాయో ఇప్పుడు చూద్దాం. కానీ ఇది పైలట్ కు చాలా ప్రమాదకరం. సీట్ బయటక వచ్చే సమయంలో పైలట్ మీద గ్రావిటేషనల్ ఫోర్స్ దాదాపుగా 15 రెట్లు పెరుగుతుంది. ఆ సమయంలో చేతులు కాళ్ళు సరిగ్గా ఉంచుకోకపోతే ఆ ఎయిర్ ప్రెషర్ కి ఎముకలు ఇరిగిపోయే ప్రమాదం ఉంది. ఇలాంటి లైఫ్ త్రెట్టింగ్ ఎమర్జెన్సీ సమయంలోనే పైలట్ ఈ ఎంజెక్షన్ లివర్ ను లాగుతాడు. ఈ లివర్ పైలట్ రెండు కాళ్ళ మధ్యలో అలాగే తల పై భాగంలో ఉంటుంది. లింకేజ్ రాడ్స్ ఇంకా ఇంజర్స్ సమయంలో ఈ లివర్ ఒక సేఫ్టీ లాక్ కి కనెక్ట్ అయి ఉంటుంది. నిజంగానే సిస్టం లో ఏదైనా ఎమర్జెన్సీ ఉందా లేక పొరపాటున లివర్ లాగారా అనేది ఈ సేఫ్టీ లాక్ డిసైడ్ చేస్తుంది. పరిస్థితి నార్మల్ కండిషన్ లో ఉంటే ఆ మూమెంట్ అక్కడే ఆపేస్తుంది. కానీ నిజంగా ఎమర్జెన్సీ అయితే ఆ సిగ్నల్ ను ఫైరింగ్ యూనిట్ వరకు పంపిస్తుంది. అదే సమయంలో సేఫ్టీ రిస్ట్రైన్ సిస్టం కూడా యక్టివేట్ అవుతుంది. ఇది పైలట్ బాడీకి ఫిజికల్ సపోర్ట్ ఇస్తుంది. కాళ్ళ దగ్గర ఉండే గాటస్ టైట్ అవుతాయి. అలాగే ఆర్మెస్లు కూడా లాక్ అవుతాయి. సీట్ ఒక్కసారిగా కాక్పిట్ నుంచి బయటక వచ్చినప్పుడు గాలి ఒత్తిడి చాలా ఎక్కువగా ఉంటుంది. ఆ హై ప్రెషర్ కి చేతులు కాళ్ళు విరగకుండా ఆర్మెస్లు అలాగే మెడకు సపోర్ట్ ఇవ్వడానికి హెడ్ రెస్ట్ యాక్టివేట్ అవుతాయి. వీటితో పాటే గాలి వేగాన్ని చెక్ చేయడానికి హిటా ట్యూబ్స్ కూడా యాక్టివేట్ అవుతాయి. ఇప్పుడు పైలట్ బాడీ పోస్చర్ పూర్తిగా రెడీగా ఉంటుంది. ఎందుకంటే వెంటనే ఫైరింగ్ యూనిట్ తన పని పూర్తి చేస్తుంది. ఇజక్షన్ లివర్ నేరుగా స్ట్రైకర్ పిన్ ను యాక్టివేట్ చేస్తుంది. ఈ స్ట్రైకర్ పిన్ ముందు ఉండే స్ప్రింగ్ ఫుల్ టెన్షన్ లో ఉంటుంది. అది ఫ్రీ అవ్వగానే ఫైరింగ్ పిన్ మీద ఫోర్స్ పడుతుంది. ఆ ఫైరింగ్ పిన్ ముందుకు వెళ్లి ఇనిషియేటివ్ కార్ జీడ్ ను డీకొంటుంది. దీనివల్ల ఒక చిన్న ఎక్స్ప్లోజన్ జరుగుతుంది. ఒక గన్ ఫైర్ చేసినప్పుడు ఎలా జరుగుతుందో ఇక్కడ కూడా సేమ్ ప్రాసెస్ ఉంటుంది. కాకపోతే ఈ ఎక్స్ప్లోజన్ వల్ల ఇక్కడ ఒక గ్యాస్ ఇంపల్స్ జనరేట్ అవుతుంది. ఈ గ్యాస్ ఇంపల్స్ అవుట్పుట్ పైప్ ద్వారా సీక్వెన్సర్ యూనిట్ కు చేరుకుంటుంది. ఈ సీక్వెన్సర్ యూనిట్ అనేది ఒక డిస్ట్రిబ్యూషన్ బాక్స్ లాంటిది. ఇది కేవలం మూడు సిస్టమ్స్ ను యాక్టివేట్ చేసే పనిచేస్తుంది. ఇదంతా జరుగుతున్నప్పుడు పైలట్ ఇంకా ఫైటర్ జెట్ లోపల ఉన్న గ్లాస్ కిందే ఉంటాడు. మల్టిపుల్ పాలీకార్బోనేట్ ప్లాస్టిక్ లేయర్స్ తో ఎంతో స్ట్రాంగ్ గా ఉండే ఈ భాగాన్ని కానోపి అంటారు. సీక్వెన్సర్ నుంచి వచ్చే మొదటి గ్యాస్ ఇంపల్స్ నేరుగా ఈ కానోపీ దగ్గరకు వెళ్తుంది. కానోపీ లోపల ఎక్స్ప్లోజవ్ బోల్ట్స్ ఉంటాయి. ఇంపల్స్ రాగానే బోల్ట్స్ లోపల ఉండే పైరో టెక్నిక్ పౌడర్ మండిపోయి ఎక్స్ప్లోజన్ జరిగి గ్యాసెస్ రిలీజ్ అవుతాయి. దీనివల్ల జనరేట్ అయ్యే షాక్ వేవ్స్ హై డెన్సిటీ ఎక్స్ప్లోజర్స్ ను బ్లాస్ట్ చేస్తాయి. దాంతో ఆ బోల్ట్ అక్కడి నుంచి విడిపోతుంది. వెంటనే గాలి ఒత్తిడికి ఆ కానోపి ఎగిరిపోతుంది. దీన్నే జెట్టిసన్ మెథడ్ అంటారు. కానీ మోడర్న్ ఫ్లైట్ జెట్స్ లో మినియేచర్ డెటోనేషన్ కోడ్ అనే కొత్త పద్ధతిని వాడుతున్నారు. మీరు ఫైటర్ జెట్ కానోపీని గమనిస్తే దాని మీద కొన్ని పాటర్న్స్ కనిపిస్తాయి. అవన్నీ ఈ డెటోనేషన్ కోడ్స్ కి సంబంధించినవే. సీక్వెన్సర్ నుంచి సిగ్నల్ రాగానే ఆ లైన్స్ అన్ని పేలిపోయి కానోపి ముక్కలు ముక్కలు అవుతుంది. కానోపి పగిలిపోయిన తర్వాత సెకండ్ గ్యాప్ ఇంపల్స్ సిగ్నల్ నేరుగా కాటపోల్ సిస్టం కి వెళ్తుంది. అందుకే కానోపి సిగ్నల్స్ తో పోలిస్తే ఈ సిగ్నల్స్ కాస్త డిలే అవుతాయి. పైలట్ వెళ్లి కానోపీ కి గుద్దుకోకూడదనే ఉద్దేశంతోనే కావాలని ఇలా డిలే చేస్తారు. ఈ సిస్టమ్స్ చాలా హై స్పీడ్ లో యాక్టివేట్ అవ్వడం వల్ల పైలట్ గాయపడే అవకాశం కూడా ఉంటుంది. పైలట్ సీట్ ను జాగ్రత్తగా గమనిస్తే అది వెనుక భాగంలో ఉన్న రెండు గైడెడ్ రైల్స్ మధ్య సెట్ చేసి ఉంటుంది. ఆ రైల్స్ ఆధారంగానే సీట్ బయటకు మూవ్ అవుతుంది. దీనికి ఫోర్స్ ఇవ్వడానికి రెండు వేరు వేరు సిస్టమ్స్ ఉంటాయి. ముందుగా సీట్ మధ్యలో ఉండే కార్టాప్ట్ సిస్టం యక్టివేట్ అవుతుంది. అది సిలిండ్రికల్ షేప్ లో ఉండి అందులో మల్టిపుల్ టెలిస్కోపిక్ పిస్టన్స్ ఉంటాయి. సీక్వెల్స్ నుంచి ఇంపల్స్ రాగానే పైన ఉండే ఇనిషియేటివ్ యాక్టివేట్ అవుతుంది. ఈ ఎక్స్ప్లోజన్ వల్ల కొన్ని గ్యాసెస్ రిలీజ్ అవుతాయి. ఇవి క్యాటపుల్ట్ కింద భాగానికి వెళ్లి పిస్టన్ మీద ఫోర్స్ అప్లై చేస్తాయి. ఆ చాంబర్ లో గ్యాస్ ప్రెజర్ పెరిగినప్పుడు ఇక్కడ ఉండే బాలిస్టిక్ లాంచ్ ఆ ప్రెజర్ సాయంతో పిస్టన్ ను పక్కకు నడుతుంది. దీనివల్ల క్యాటపుల్ట్ మెయిన్ సిస్టం అన్లాక్ అవుతుంది. సాధారణ పరిస్థితుల్లో ఈ సిస్టమే సీట్ ను కదలకుండా లాక్ చేసి ఉంచుతుంది. లేదంటే సీట్ ఎప్పుడైనా బయటకి వచ్చేసే ప్రమాదం ఉంటుంది. సిస్టం అన్లాక్ అవ్వగానే ఆ హై ప్రెజర్ వల్ల పిస్టన్ పైకి మూవ్ అవుతుంది. కానీ ఆ ప్రెజర్ సీటును పైకి నట్టడానికి సరిపోదు. పిస్టన్ కొద్దిగా పైకి రాగానే అక్కడ ఒక హోల్ ఓపెన్ అవుతుంది. ఆ గ్యాస్ లోపలికి వెళ్లి సెకండ్ కార్డ్ ను ఆక్టివేట్ చేస్తుంది. ఇది చాలా విపరీతమైన హై ప్రెషర్ గ్యాస్ ను జనరేట్ చేస్తుంది. దీనివల్ల మొదట ఒక పిస్టన్ బయటక వస్తుంది. అది పూర్తిగా బయటకు రాగానే రెండోది ఆ తర్వాత మూడోది. ఇలా వరుసగా ఎక్స్పాండ్ అవుతూ ఉంటాయి. నిజానికి ఇది ఒక చిన్న సిలిండర్ మాత్రమే. కానీ ఇలా టెలిస్కోపిక్ పిస్టన్స్ ఎక్స్పాండ్ అవ్వడం వల్ల భారీగా ఫోర్స్ జనరేట్ అవుతుంది. అప్పుడు ఆ సీట్ రైల్స్ మధ్యలో నుంచి పైకి కదులుతుంది."
+  }
+ ]
+}

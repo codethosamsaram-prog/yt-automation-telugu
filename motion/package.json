@@ -1,0 +1,31 @@
+{
+  "name": "yt-motion",
+  "private": true,
+  "version": "1.0.0",
+  "description": "2.5D documentary motion-graphics renderer (Remotion) driven by scene JSON",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Documentary",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.540",
+    "@remotion/google-fonts": "4.0.540",
+    "@remotion/transitions": "4.0.540",
+    "@remotion/zod-types": "4.0.540",
+    "d3-geo": "3.1.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.540",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "3.1.0",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/topojson-client": "3.1.5",
+    "typescript": "7.0.2"
+  }
+}

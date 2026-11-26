@@ -1,0 +1,81 @@
+import React from "react";
+import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { z } from "zod";
+import { Photo } from "../schema";
+import { expoOut, inter, sineInOut } from "../theme";
+import { FilmGrain, useGateWeave } from "./Background";
+
+type P = z.infer<typeof Photo>;
+
+/** Plane depth factors: how much of the camera move each plane receives. */
+const DEPTH = [0.35, 0.7, 1.15];
+const OVERSCAN = 1.12;
+
+/** Layer B: one camera moving through far / mid / near planes cut from a depth map (true 2.5D). */
+export const ParallaxPhoto: React.FC<{ photo: P; duration: number }> = ({ photo, duration }) => {
+  const frame = useCurrentFrame();
+  const { width, height } = useVideoConfig();
+  const p = interpolate(frame, [0, duration], [0, 1], {
+    easing: photo.motion.startsWith("pan") ? sineInOut : expoOut,
+    extrapolateRight: "clamp",
+  });
+  const weave = useGateWeave(photo.era === "archival");
+  const planes = photo.planes?.length ? photo.planes : [photo.src];
+
+  const camera = (depth: number) => {
+    const push = photo.motion === "push_in" ? p : photo.motion === "pull_out" ? 1 - p : 0.5;
+    const pan = photo.motion === "pan_left" ? 1 - p : photo.motion === "pan_right" ? p : 0.5;
+    const scale = OVERSCAN + 0.1 * push * depth;
+    const tx = (pan - 0.5) * 70 * depth;
+    const ty = -push * 14 * depth;
+    return `translate(${tx}px, ${ty}px) scale(${scale})`;
+  };
+
+  const stack = (
+    <AbsoluteFill style={{ transform: weave }}>
+      {planes.map((src, i) => (
+        <AbsoluteFill key={src} style={{ transform: camera(planes.length === 1 ? 1 : DEPTH[i]) }}>
+          <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        </AbsoluteFill>
+      ))}
+      {photo.era === "archival" && (
+        <AbsoluteFill style={{ filter: "none", background: "rgba(80,60,30,0.18)", mixBlendMode: "multiply" }} />
+      )}
+    </AbsoluteFill>
+  );
+
+  if (photo.frame === "full") {
+    return (
+      <AbsoluteFill style={{ filter: photo.era === "archival" ? "grayscale(0.85) contrast(1.08) sepia(0.25)" : "none" }}>
+        {stack}
+        {photo.era === "archival" && <FilmGrain />}
+      </AbsoluteFill>
+    );
+  }
+
+  // print: paper-cut photo lying on the background, slightly rotated, with a contact shadow
+  const tilt = interpolate(p, [0, 1], [-2.2, -1.2]);
+  const w = width * 0.62;
+  const h = height * 0.66;
+  return (
+    <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
+      <div
+        style={{
+          width: w + 36, height: h + (photo.caption ? 96 : 36), background: "#EDE6D6", padding: 18,
+          transform: `rotate(${tilt}deg) scale(${1 + 0.04 * p})`,
+          boxShadow: "0 30px 60px rgba(0,0,0,0.55), 0 6px 14px rgba(0,0,0,0.45)",
+        }}
+      >
+        <div style={{ width: w, height: h, overflow: "hidden", position: "relative",
+          filter: photo.era === "archival" ? "grayscale(0.85) contrast(1.08) sepia(0.25)" : "none" }}>
+          {stack}
+          {photo.era === "archival" && <FilmGrain strength={0.8} />}
+        </div>
+        {photo.caption && (
+          <div style={{ fontFamily: inter, fontWeight: 700, fontSize: 30, color: "#2B2B2B", marginTop: 16,
+            letterSpacing: 1 }}>{photo.caption}</div>
+        )}
+      </div>
+    </AbsoluteFill>
+  );
+};

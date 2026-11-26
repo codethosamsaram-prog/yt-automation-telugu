@@ -1,0 +1,30 @@
+# When the daily routine pushes a new script (boards/YYYY-MM-DD.json), email the owner the phone recorder link.
+name: script-ready
+on:
+  push:
+    paths: ["boards/*.json"]
+  workflow_dispatch:
+    inputs:
+      board: { description: "boards/YYYY-MM-DD.json", required: true }
+
+jobs:
+  email:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Email the recorder link
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
+          LINK_SECRET: ${{ secrets.LINK_SECRET }}
+          RECORDER_URL: ${{ vars.RECORDER_URL }}
+          PYTHONIOENCODING: utf-8
+        run: |
+          BOARD="${{ github.event.inputs.board }}"
+          [ -z "$BOARD" ] && BOARD=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'boards/*.json' | tail -1)
+          [ -z "$BOARD" ] && { echo "no new board in this push"; exit 0; }
+          python -m ytauto.notify record --board "$BOARD"

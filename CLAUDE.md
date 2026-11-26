@@ -1,0 +1,205 @@
+# Daily Telugu deep-dive video — Cloud Routine instructions
+
+You are running as a scheduled, unattended Claude Code session. Produce and publish **one** Telugu
+deep-dive explainer video (3.5–4.5 min) per day, in the style of Think Deep (UCfPUSRpnCWPgWv3CEIoYf4A)
+and comparable Telugu channels. **Never ask for confirmation.** Work through every step below, then
+commit the logs. Budget policy: `zero_extra_cost`, so only call the free tiers already wired into the code.
+Never add a paid API, and never install local GPU models.
+
+The work is split into two stages:
+- **Stage 1 (you):** research, pick the topic, gather facts, write the storyboard.
+- **Stage 2 (deterministic Python, no LLM):** `python -m ytauto.main --storyboard <board>`
+
+## Cloud mode (the default since 2026-11-26): the owner records, the cloud renders
+
+The owner narrates every video himself on his phone, so **you do Stage 1 only**:
+1. Do steps 0-3 below, but write the storyboard to **`boards/<today IST, YYYY-MM-DD>.json`** (not `output/`), with
+   `narration_roman` on every beat (he reads that line). Validate with `python -m ytauto.writer boards/<date>.json`.
+2. `git add boards/<date>.json && git commit -m "board: <date> <topic>" && git push`. That push makes
+   `.github/workflows/notify.yml` email him the phone recorder link (`web/`, hosted on Vercel).
+3. **Stop.** Do NOT run Stage 2 and do not upload. When he presses "Make my video", the recorder starts
+   `.github/workflows/render.yml`: takes -> (optional Kaggle voice change, `ytauto/kaggle_vc.py`) -> render + QA ->
+   YouTube PRIVATE -> review email with a "Yes, publish" button. If `boards/<date>.json` already exists, stop.
+
+## 0. Setup (the container is fresh every run)
+
+```bash
+git pull --rebase || true
+which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core)
+fc-list | grep -qi "Noto Sans Telugu" || sudo apt-get install -y -qq fonts-noto-core
+pip install -q -r requirements.txt
+```
+
+The keys come from the routine's environment: `CF_ACCOUNT_ID`, `CF_API_TOKEN`, `HF_TOKEN`,
+`PEXELS_API_KEY`, `PIXABAY_API_KEY`, `YOUTUBE_CLIENT_SECRET` (the JSON text of the Google OAuth client
+file), and `YOUTUBE_REFRESH_TOKEN`. A missing image or video key is not fatal, because the code falls
+back to free Wikimedia photos. Missing YouTube keys make Stage 2 fail at the publish step.
+
+If `logs/history.json` already has an entry for today (IST) with a `video_id`, stop here. Today's video is done.
+
+## 1. Research (Stage 1)
+
+```bash
+python -m ytauto.research        # outliers on the reference channels, opening hooks, topics already covered
+```
+- Read the outlier titles (what gets far above a channel's median), the opening hooks and the
+  "ALREADY COVERED" list. If yt-dlp is blocked, the cached `data/research.json` is used; also run a
+  web search for what is trending in science, space, history, mystery and Indian investigations this week.
+- Pick ONE topic: a mystery, space/science, history, engineering or investigative story with a
+  strong curiosity gap and well-documented facts. It must not be in `logs/history.json`, and it must not
+  repeat a reference channel's exact recent video (take a fresh angle or a neighbouring story).
+
+## 2. Facts
+
+```bash
+python -m ytauto.research facts "Exact Wikipedia Title" "Another Title"
+```
+Use **only** facts from these sources (plus pages you fetched yourself and list in `sources`).
+Never invent numbers, names, dates or quotes. If a fact isn't in a source, leave it out.
+
+## 3. Write `output/storyboard.json`
+
+The schema is `python -m ytauto.writer --schema`. Required fields:
+`topic` (short English, the dedupe key), `angle`, `title`, `thumbnail_text`, `thumbnail_visual`,
+`description` (exactly 3 paragraphs), `tags` (15), `chapters` (4–6), `sources` (≥1), and `beats`.
+
+**Script**
+- Spoken Telugu (వాడుక భాష), not bookish Telugu, in Telugu script. Keep common English technical words the
+  way Telugu YouTubers say them, written in Telugu script (మిసైల్, శాటిలైట్, నాసా). Talk to the viewer.
+  **Sentences of 7–11 words**, zero filler, and dramatic punctuation for pauses: `...` before a reveal,
+  `,` for breath, `?` for questions.
+- Numbers, years and acronyms: write them **phonetically in Telugu script** the way they're spoken
+  (నైంటీన్ సిక్స్టీలలో, ఎస్ ఆర్ సెవెంటీ వన్, మాక్ త్రీ పాయింట్ టూ, ఎయిటీ ఫైవ్ థౌజండ్ అడుగులు). Digits and Latin
+  acronyms are also auto-converted before TTS as a safety net (`ytauto/audio.py: normalize`), but phonetic text
+  gives you control over how it's said. Callout cards (below) are where digits belong.
+- Every beat also gets `narration_roman`: the SAME line in English letters, the way it's spoken
+  ("Kaani veyyi ella naati aa aalayam... chekku chedaraledu!"). The owner records the narration himself and reads this
+  version in the recorder (`python -m ytauto.recorder`); it's display-only.
+- **330–420 Telugu words in total** (Telugu TTS speaks about 1.56 words/s, so this lands at 3.5–4.5 min).
+- Hook (beat 0, about 8 s): a pattern interrupt, such as a shocking fact, a paradox or an unanswered question. No greeting, no channel intro.
+- Body: 4–5 chapters that escalate. Each ends on a mini cliffhanger, and the biggest reveal comes late.
+- Ending: a thought-provoking conclusion, then ONE subtle line inviting viewers to subscribe.
+
+**Storyboard: 30–34 beats, each 9–14 words (6–10 s spoken).** The default engine is `motion`
+(`config.json` → `"engine"`): a Remotion 2.5D documentary (`motion/`, design notes in `motion/MOTION_DESIGN.md`).
+Every beat becomes one scene; a chapter change inserts a 1.2 s chapter card automatically.
+
+*AI-scene-first (about 70% of beats): show the STORY, not a museum photo of the object.*
+This is how ThinkDeep works (measured 2026-11-25, `research/analyze_ref.py`): about 90% of their frames are cinematic
+AI scenes of people doing what the narration says, with recurring characters, big keyword labels and something
+changing on screen every 2-3 s.
+- Top-level `characters`: `{"pilot": "1960s USAF test pilot, square jaw, short dark hair, orange pressure suit, white
+  helmet"}`. Write the look ONCE, then use `@pilot` in prompts. FLUX.2 [klein] gets that character's reference portrait,
+  so the face stays the same. Max 3 characters per video, and never a real living person's face. Use a role ("a CIA
+  officer") with period clothes; real people appear only in archive insets.
+- `shots`: 1-3 per beat (2 on most beats, so shots last 2.5-4 s). They split the beat's narration evenly, and each cut
+  lands on a word. Each shot: `{"prompt": ..., "motion": zoom_in|zoom_out|pan_left|pan_right, "label"?, "quote"?, "inset"?}`.
+  - `prompt` (English): subject + action + setting + era + camera + light, e.g. `"@pilot gripping the throttle, red
+    warning lights flashing across his visor, cramped 1960s cockpit, extreme close-up, night"`. Show what the words
+    SAY: the emotion, the moment, the place. Mix wide establishing, medium and close-up shots. For an object, try a
+    showcase: `"SR-71 Blackbird on a glowing circular display platform in a dark studio, blue rim light"`.
+  - `label`: a BIG 1-3 word UPPERCASE keyword (`"MACH 3.2"`, `"PROTOTYPE"`). Use it on 1 beat in 3, never two in a row.
+  - `quote`: an on-screen quote card. Use only a real, sourced quote.
+  - `inset`: `{"search": "Francis Gary Powers", "pick": 2, "label": "REAL PHOTO, 1960"}`, a real archive photo that
+    pops in as evidence over the AI scene. Use one every 4-6 beats for the key real people, documents and objects. Pick it
+    from the contact sheet: `cd motion && python -m pipeline.archive "<search>"`.
+- Keep `search` (+ `pick`) on every shot beat: it's the fallback photo when the free image quota runs out.
+- `era: "archival"` gives shots the film-grain look (pre-1990 stories).
+- Budget: Cloudflare's free tier is about 150 images a day (each image ~60 of the 10k neurons). Keep it to **70 AI shots
+  or fewer** per video. Images are cached, so QA re-renders cost nothing.
+
+*Plain photo beats* (no `shots`): a real archive photo for `search`/`pick`, with Depth-Anything parallax. Use them when
+the real photo IS the point.
+
+*Graphic scenes: set `scene` instead of shots. Use one every 5–7 beats, never two of the same type in a row.*
+- `{"type": "map", "map": {"pins": [{"lonlat": [lon, lat], "label": "Kadena", "at": 0.3}], "routes": [{"from": [lon, lat],
+  "to": [lon, lat], "at": 0.8, "color": "#38BDF8", "dashed": true}], "focus": [[lon, lat], [lon, lat]]}}`: real
+  geography with great-circle routes. `at` is seconds from the scene start: time it to the words. Coordinates must be real.
+- `{"type": "document", "fact": {"title": ..., "source": "Wikipedia, '<page>' (CC BY-SA 4.0)", "headline": "<3-5 words>",
+  "paragraphs": ["<verbatim source sentences>", ...], "highlight": ["<the one sentence the line is about>"]}}`: a fact
+  sheet with highlighter sweeps. Quote the source **verbatim**; this is the "here's the evidence" beat.
+- `{"type": "checklist", "checklist": {"title": "...", "items": [{"text": "32 విమానాలు", "ok": true, "at": 0.8}, ...]}}`:
+  2–4 ticks or crosses timed to the narration (Telugu speaks ~1.56 words/s).
+- `{"type": "split", "split": {"left": {"search": "...", "label": "U-2"}, "right": {"search": "...", "label": "SR-71"}}}`:
+  a then/now or slow/fast comparison.
+
+*On every beat:*
+- No burned-in subtitles (`config.json` → `captions.burn_in: false`); the references use none.
+- `badge`/`callout` show only on graphic and plain photo scenes. On shot beats, use the shot `label` instead.
+- `reveal: true` on the 2–4 biggest reveals (adds a bass hit).
+- `chapter`: index into `chapters` (0 = hook). Indexes never go backwards.
+
+The `classic` engine (`--engine classic`, FFmpeg Ken Burns with AI images) still works. It needs
+`visual_type` ai_image/stock_video/ai_video and is quota-limited.
+
+**Publishing**
+- `title`: `"<Telugu curiosity-gap hook ending in ! or ?> | <short English title>"`, under 95 characters.
+- `thumbnail_text`: 2–3 shocking Telugu words. `thumbnail_visual`: one bold, high-contrast focal subject.
+- `description`: two Telugu paragraphs, then one English summary paragraph, all keyword-rich. The code appends
+  chapters with timestamps, sources, credits and the AI disclosure.
+
+Validate, and fix until it passes:
+```bash
+python -m ytauto.writer output/storyboard.json
+```
+
+## 4. Build and publish (Stage 2)
+
+```bash
+python -m ytauto.main --storyboard output/storyboard.json
+```
+With the motion engine it renders the scenes through Remotion (30 fps), normalises loudness to -14 LUFS and
+makes a cut-out thumbnail (rembg). Then, as with the classic engine: this normalizes numbers/acronyms for Telugu TTS (no digit or acronym ever reaches a voice), narrates with
+the zero-shot cloned narrator (IndicF5, then F5-TTS, on ZeroGPU) when `assets/voice_ref/` holds a consented
+reference, otherwise edge-tts te-IN-MohanNeural (male) with question/reveal prosody. Cloning is all-or-nothing, so one voice
+covers the whole video. Then: studio vocal master, the $0 visuals (Cloudflare FLUX, HF FLUX backup;
+Pexels/Pixabay b-roll; ZeroGPU Wan 2.2 for ai_video beats with a hard 90 s limit; no Wikimedia while
+Cloudflare is configured), 3.5–5 s shots with callout and chapter cards, a warm piano bed (-21 dB in
+pauses, ducked to -30 dB under the voice) and soft SFX. It renders 1080p30 H.264 + AAC 192k, runs the ffprobe checks (it never uploads a 0-byte file, a file
+without audio or one shorter than 45 s), uploads with the synthetic-content disclosure, and schedules for
+19:30 IST. Exit code 0 means scheduled or published; 1 means failed (see `logs/run_YYYYMMDD.json` → `errors`).
+
+### 4b. QA loop: mandatory, up to 3 iterations
+
+Every render runs `ytauto/qa.py` before upload. Exit code **2** means QA failed and nothing was uploaded.
+After every render (pass or fail):
+1. **Look** at `output/qa/qa_frame_1.png` … `qa_frame_6.png` and `output/qa/spectrogram.png` (open the images),
+   and read `output/qa/report.json`.
+2. **Judge against the references:** ThinkDeep's dark documentary polish (consistent moody grade, a clear
+   subject in every frame, bold readable callouts, no generic or wrong-looking subject) and LifeOrama's
+   storytelling warmth (calm and intriguing, music present but never over the voice, unhurried but tight).
+   Check: a wrong or off-topic image, a muddy or too-bright frame, an unreadable or clipped callout,
+   caption collisions, music too loud or inaudible (`voice_over_music_db` between 13 and 30 dB; the louder Krishna-flute bed sits near 14-15),
+   loudness outside -15..-13 LUFS, robotic flat delivery (beats with no `...` or `?` rhythm).
+3. **Fix the cause**, not the symptom: rewrite the beat's `visual` prompt (describe shapes, lighting,
+   era), split long sentences, add `...` before reveals, adjust `config.json` audio levels, or fix code.
+4. Re-run Stage 2. **Stop after 3 iterations**, or as soon as every check passes and the frames hold up.
+   If iteration 3 still fails, keep the best render, don't upload, and record why in the run log.
+
+- **Failed before `publish`:** read the error. Fix the storyboard if it's a content problem and rerun once.
+- **Failed at `publish`** (quota/auth): don't retry in a loop. The rendered files are in `output/`. If `gh`
+  is available, attach them to a release:
+  `gh release create "video-$(date +%Y%m%d)" output/final_video.mp4 output/thumbnail.jpg output/description.txt output/storyboard.json --title "Unpublished $(date +%F)" --notes "Upload failed; see logs/"`
+
+## 5. Commit the logs
+
+```bash
+git add logs/ data/research.json
+git commit -m "chore(daily): $(date +%F) video log" || true
+git push || git push origin HEAD:claude/daily-logs
+```
+Never commit `output/`, `work/` or `.env`.
+
+## Narrator voice
+
+Only clone a voice we have the right to use (the owner's own recording or a narrator who agreed),
+prepared once with `python -m ytauto.voice_cloner prepare --source … --transcript … --consent …`.
+**Never** take a reference from another creator's videos, LifeOrama and ThinkDeep included. Match their
+storytelling style through the script and the edit, never by copying a voice.
+
+## Network domains the routine must allow
+
+api.cloudflare.com, huggingface.co, router.huggingface.co, *.hf.space, api.pexels.com, pixabay.com,
+*.pexels.com, *.pixabay.com, commons.wikimedia.org, upload.wikimedia.org, en.wikipedia.org,
+speech.platform.bing.com (edge-tts), www.youtube.com, *.googlevideo.com (yt-dlp), www.googleapis.com,
+oauth2.googleapis.com, pypi.org, files.pythonhosted.org, github.com.

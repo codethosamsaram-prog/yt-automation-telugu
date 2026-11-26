@@ -1,0 +1,122 @@
+# Cloud render: the owner's phone takes + the storyboard -> finished video, uploaded PRIVATE, then an email
+# with a "Yes, publish" button. Nothing renders on the laptop.
+#
+# Started by the phone recorder ("Done - make my video") through repository_dispatch, or by hand:
+#   gh workflow run render.yml -f storyboard=output/storyboard.json -f takes_url="https://.../takes.zip"
+name: render
+
+on:
+  workflow_dispatch:
+    inputs:
+      storyboard: { description: "storyboard JSON in the repo", default: "output/storyboard.json" }
+      takes_url: { description: "zip of the phone takes (beat_00..NN)", required: false }
+      minutes: { description: "length scale for short tests, e.g. 0.5", required: false }
+      upload: { description: "upload to YouTube as private", type: boolean, default: true }
+  repository_dispatch:
+    types: [render]
+
+concurrency: { group: render, cancel-in-progress: false }
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    timeout-minutes: 240
+    env:
+      STORYBOARD: ${{ github.event.inputs.storyboard || github.event.client_payload.storyboard || 'output/storyboard.json' }}
+      TAKES_URL: ${{ github.event.inputs.takes_url || github.event.client_payload.takes_url }}
+      MINUTES: ${{ github.event.inputs.minutes || github.event.client_payload.minutes }}
+      UPLOAD: ${{ github.event.inputs.upload || github.event.client_payload.upload || 'true' }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      CF_BACKUP_1_ACCOUNT_ID: ${{ secrets.CF_BACKUP_1_ACCOUNT_ID }}
+      CF_BACKUP_1_API_TOKEN: ${{ secrets.CF_BACKUP_1_API_TOKEN }}
+      CF_BACKUP_2_ACCOUNT_ID: ${{ secrets.CF_BACKUP_2_ACCOUNT_ID }}
+      CF_BACKUP_2_API_TOKEN: ${{ secrets.CF_BACKUP_2_API_TOKEN }}
+      CF_BACKUP_3_ACCOUNT_ID: ${{ secrets.CF_BACKUP_3_ACCOUNT_ID }}
+      CF_BACKUP_3_API_TOKEN: ${{ secrets.CF_BACKUP_3_API_TOKEN }}
+      NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_TOKEN: ${{ secrets.KAGGLE_TOKEN }}
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
+      LINK_SECRET: ${{ secrets.LINK_SECRET }}
+      RECORDER_URL: ${{ vars.RECORDER_URL }}
+      VOICE_CHANGE: ${{ vars.VOICE_CHANGE }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: System packages (ffmpeg with rubberband, Telugu fonts)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-extra
+          ffmpeg -hide_banner -filters | grep -E "arnndn|rubberband|deesser" || echo "::warning::ffmpeg lacks a voice filter"
+
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - name: Python packages
+        run: pip install -r requirements.txt -r requirements-cloud.txt --extra-index-url https://download.pytorch.org/whl/cpu
+
+      - uses: actions/setup-node@v4
+        with: { node-version: "20", cache: npm, cache-dependency-path: motion/package-lock.json }
+      - name: Remotion
+        working-directory: motion
+        run: npm ci && npx remotion browser ensure
+
+      # AI scenes, archive photos and the depth model are cached between runs: re-renders spend no quota
+      - uses: actions/cache@v4
+        with:
+          path: |
+            cache
+            ~/.cache/huggingface
+          key: media-${{ hashFiles(env.STORYBOARD) }}
+          restore-keys: media-
+
+      - name: Phone takes
+        if: env.TAKES_URL != ''
+        run: |
+          VC=""; [ "$VOICE_CHANGE" = "true" ] && VC="--voice-change"
+          python -m ytauto.cloud_takes --storyboard "$STORYBOARD" --zip-url "$TAKES_URL" $VC
+
+      - name: Render + QA (+ private upload)
+        run: |
+          # a test board can carry "minutes": 0.5 (short render with scaled limits)
+          [ -z "$MINUTES" ] && MINUTES=$(python -c "import json,sys;print(json.load(open(sys.argv[1],encoding='utf-8')).get('minutes') or '')" "$STORYBOARD")
+          ARGS="--storyboard $STORYBOARD"
+          [ -n "$MINUTES" ] && ARGS="$ARGS --minutes $MINUTES"
+          [ "$UPLOAD" != "true" ] && ARGS="$ARGS --no-upload"
+          python -m ytauto.main $ARGS
+
+      - name: Keep the result for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ github.run_number }}
+          retention-days: 14
+          path: |
+            output/final_video.mp4
+            output/thumbnail.jpg
+            output/description.txt
+            output/qa/
+            logs/
+
+      - name: Save the run log
+        if: always()
+        run: |
+          git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
+          git add logs/ && git commit -qm "chore(render): run ${{ github.run_number }} log" && git pull -q --rebase && git push -q || true
+
+      - name: Email - ready for review
+        if: success() && env.UPLOAD == 'true'
+        run: python -m ytauto.notify review
+
+      - name: Email - failed
+        if: failure()
+        run: python -m ytauto.notify failed --why "Today's video did not finish (step failed or QA rejected it). Nothing was published." --url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

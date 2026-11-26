@@ -1,0 +1,244 @@
+"""Engine "motion": storyboard beats -> Remotion 2.5D documentary (motion/), instead of the FFmpeg Ken Burns editor.
+
+    beat (search)            -> photo scene: real archive photo, Depth-Anything parallax planes
+    beat (visual_type=ai_*)  -> photo scene from FLUX when the free quota allows, else the archive photo
+    beat (scene={...})       -> map / document (or generated fact sheet) / checklist / split scene
+    chapter change           -> 1.8 s chapter card
+    then: Remotion render (30 fps) -> two-pass loudnorm to -16 LUFS -> voice stem for QA.
+
+    python -m ytauto.motion_engine output/storyboard.json   # build + render only (no QA, no upload)
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+from typing import Any
+
+import numpy as np
+
+from . import audio, human_voice, scenes as ai_scenes, settings, visuals
+
+MOTION = settings.ROOT / "motion"
+sys.path.insert(0, str(MOTION))
+from pipeline import build as mbuild  # noqa: E402
+
+MOTIONS = {"zoom_in": "push_in", "zoom_out": "pull_out", "pan_left": "pan_left", "pan_right": "pan_right"}
+CHAPTER_SECONDS = 1.0  # + the two 0.3 s transitions = ~1.2 s on screen
+
+
+def _transition(i: int, scene: dict, prev: dict | None) -> str:
+    """Transitions carry meaning: paper = new document, burn = into the archive, fade = reflective, whip = jump."""
+    if i == 0:
+        return "cut"
+    if scene["type"] == "chapter":
+        return "fade"
+    if scene["type"] == "document":
+        return "paper"
+    if scene.get("photo", {}).get("era") == "archival" and (prev or {}).get("photo", {}).get("era") != "archival":
+        return "burn"
+    return "whip" if i % 3 else "fade"
+
+
+def _ai_image(beat: dict, idx: int, work: Path, errors: list[str]) -> tuple[str, dict] | None:
+    """FLUX for an ai_* beat when the free quota allows; None means 'use the archive instead'."""
+    data, meta = visuals.image(beat["visual"], beat.get("search", ""), "", set(), idx, errors)
+    if meta.get("provider") in ("card", "wikimedia"):
+        return None
+    out = work / f"flux_{idx:02d}.jpg"
+    visuals.grade(data, out)
+    return str(out), meta
+
+
+def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> list[dict] | None:
+    """AI shots for one beat. A shot the free quota can't make is replaced by the beat's archive photo
+    (once); None when no shot could be made at all, so the beat falls back to a plain photo scene."""
+    out, errors, archive_used = [], [], False
+    chars = board.get("characters") or {}
+    for k, sh in enumerate(b["shots"]):
+        spec = {"motion": MOTIONS[sh["motion"]], "era": b.get("era", "modern")}
+        got = None if sh.get("search") else ai_scenes.shot(sh["prompt"], chars, seed=1000 + i * 10 + k, errors=errors)
+        if sh.get("search"):  # a real archive photo, chosen on the contact sheet
+            spec.update({"search": sh["search"], "fallback_search": b.get("search") or board["topic"]})
+            if sh.get("pick"):
+                spec["pick"] = sh["pick"]
+        elif got:
+            spec["image"] = got["file"]
+            ai_credits.append({"provider": got["provider"], "ai": True, "file": Path(got["file"]).name,
+                               "license": "AI-generated", "author": "", "source": ""})
+        elif b.get("search") and not archive_used:
+            archive_used = True
+            spec.update({"search": b["search"], "fallback_search": board["beats"][0].get("search") or board["topic"]})
+            if b.get("pick"):
+                spec["pick"] = b["pick"]
+        else:
+            continue
+        for f in ("label", "quote"):
+            if sh.get(f):
+                spec[f] = sh[f]
+        if sh.get("inset"):
+            spec["inset"] = {k2: v for k2, v in sh["inset"].items() if v}
+        out.append(spec)
+    if errors:
+        log.event("scenes", f"beat {i}: " + "; ".join(sorted(set(errors)))[:300])
+    return out or None
+
+
+def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]:
+    """Beats -> the motion script (motion/pipeline/build.py input). Returns (script, ai_credits)."""
+    scenes: list[dict] = []
+    ai_credits: list[dict] = []
+    last_ch = 0
+    for i, b in enumerate(board["beats"]):
+        long_video = len(board["beats"]) >= 12  # chapter cards are dead air in a short/sample video
+        if long_video and b["chapter"] != last_ch and b["chapter"] > 0:
+            scenes.append({"type": "chapter", "background": "grid", "seconds": CHAPTER_SECONDS,
+                           "chapter": {"number": b["chapter"], "title": board["chapters"][b["chapter"]]}})
+        last_ch = b["chapter"]
+        base = {"narration": b["narration"], "reveal": b["reveal"]}
+        if b.get("badge") or b.get("callout"):
+            base["badge"] = (b.get("badge") or b["callout"])[:32]
+        story = _story_shots(board, b, i, ai_credits, log) if b.get("shots") and not b.get("scene") else None
+        if story:
+            scene = {"type": "story", **base, "shots": story}
+        elif b.get("scene"):
+            spec = dict(b["scene"])
+            kind = spec.pop("type")
+            scene = {"type": kind, **base, "background": spec.pop("background", "desk" if kind == "document" else "grid")}
+            if kind == "document" and "fact" in spec:
+                scene["fact"] = spec.pop("fact")
+            if kind in spec:
+                scene[kind] = spec.pop(kind)
+        else:
+            photo = {"motion": MOTIONS[b["motion"]], "era": b.get("era", "modern"), "frame": "full"}
+            scene = {"type": "photo", **base, "photo": photo}
+            got = _ai_image(b, i, work, []) if b["visual_type"] in ("ai_image", "ai_video") else None
+            if got:
+                scene["image"] = got[0]
+                ai_credits.append(got[1])
+            else:
+                scene["search"] = b.get("search") or " ".join(b["visual"].split()[:5])
+                scene["fallback_search"] = board["beats"][0].get("search") or board["topic"]
+                if b.get("pick"):
+                    scene["pick"] = b["pick"]
+        take = human_voice.take_for(board, i)
+        if take:
+            scene["take"] = str(take)
+        scene["transitionIn"] = _transition(len(scenes), scene, scenes[-1] if scenes else None)
+        scenes.append(scene)
+    st = human_voice.status(board)
+    if settings.CFG["audio"].get("require_human_voice") and st.count("ok") < len(st):
+        raise RuntimeError(f"require_human_voice: {st.count('missing')} beats missing, {st.count('stale')} stale; "
+                           "record them with: python -m ytauto.recorder")
+    log.event("voice", f"narrator takes for {st.count('ok')}/{len(st)} beats"
+                       + (f", edge-tts for the other {len(st) - st.count('ok')}" if st.count("ok") < len(st) else ""))
+    log.event("motion", f"{len(scenes)} scenes: " + ", ".join(
+        f"{k}={sum(s['type'] == k for s in scenes)}" for k in ("story", "photo", "map", "document", "checklist", "split", "chapter"))
+        + f"; AI shots {ai_scenes.stats}")
+    mood = audio.music_mood(board)
+    track, vol, duck = audio.MOODS.get(mood, (mood, 0.14, 0.45))
+    music = audio.ensure_assets().get(track) or audio.pick_music()
+    log.event("music", f"{mood} ({Path(music).name}), volume {vol}, duck {duck}")
+    return {"title": board["title"], "scenes": scenes, "music": str(music), "musicVolume": vol, "musicDuck": duck}, ai_credits
+
+
+def _scene_starts(props: dict) -> list[int]:
+    """Python twin of motion/src/timeline.ts sceneStarts()."""
+    starts, clock, T = [], 0, props["transitionFrames"]
+    for i, s in enumerate(props["scenes"]):
+        clock -= 0 if i == 0 or s.get("transitionIn") == "cut" else T
+        starts.append(max(0, clock))
+        clock += s["durationInFrames"]
+    return starts
+
+
+def voice_stem(props: dict, out: Path) -> list[tuple[float, float]]:
+    """Every scene's narration placed where Remotion plays it -> one mono WAV (QA needs the voice on its own).
+    Returns the speech intervals in seconds."""
+    fps, T = props["fps"], props["transitionFrames"]
+    starts = _scene_starts(props)
+    total = starts[-1] + props["scenes"][-1]["durationInFrames"]
+    mix = np.zeros(int(total / fps * audio.SR) + audio.SR, np.float32)
+    spans = []
+    for i, s in enumerate(props["scenes"]):
+        if not s.get("voice"):
+            continue
+        sig = audio._read(MOTION / "public" / s["voice"])
+        at = int((starts[i] + (0 if i == 0 or s.get("transitionIn") == "cut" else T)) / fps * audio.SR)
+        mix[at:at + len(sig)] += sig[: len(mix) - at]
+        if s.get("words"):
+            spans.append((starts[i] / fps + s["words"][0]["t"], starts[i] / fps + s["words"][-1]["e"]))
+    audio._write_wav(out, mix)
+    return spans
+
+
+def _loudnorm(src: Path, dst: Path) -> None:
+    """Two-pass EBU R128 to -14 LUFS (YouTube's reference; the references master at -13..-14) / -1.5 dBTP on the final mix; video stream copied untouched."""
+    ff = settings.binary("ffmpeg")
+    target = "I=-14:TP=-1.5:LRA=11"
+    err = subprocess.run([ff, "-hide_banner", "-i", str(src), "-af", f"loudnorm={target}:print_format=json",
+                          "-f", "null", "-"], capture_output=True, text=True).stderr
+    m = json.loads(err[err.rindex("{"):err.rindex("}") + 1])
+    second = (f"loudnorm={target}:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
+              f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+    subprocess.run([ff, "-loglevel", "error", "-y", "-i", str(src), "-c:v", "copy", "-af", second, "-ar", "48000",
+                    "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(dst)], check=True)
+
+
+def render(board: dict[str, Any], work: Path, out_video: Path, log) -> dict[str, Any]:
+    script, ai_credits = to_script(board, work, log)
+    script_path = work / "motion.script.json"
+    script_path.write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
+    props_path = mbuild.build(script_path)
+    props = json.loads(props_path.read_text(encoding="utf-8"))
+    credits = json.loads((mbuild.RUN / "credits.json").read_text(encoding="utf-8"))
+    raw = mbuild.render(props_path, "_motion_raw")
+    _loudnorm(raw, out_video)
+    spans = voice_stem(props, settings.OUTPUT / "voice.wav")
+    # beat start/end from the real scene timings (chapters in the description, QA speech windows);
+    # a chapter's first beat starts at its chapter card
+    starts, fps, k, pending = _scene_starts(props), props["fps"], 0, None
+    for s, t0 in zip(props["scenes"], starts):
+        if s["type"] == "chapter":
+            pending = t0 / fps
+            continue
+        b = board["beats"][k]
+        b["start"] = pending if pending is not None else t0 / fps
+        b["end"] = (t0 + s["durationInFrames"]) / fps
+        pending, k = None, k + 1
+    shutil.copy(props_path, settings.OUTPUT / "motion.props.json")
+    log.event("render", f"motion engine: {len(props['scenes'])} scenes, {out_video.stat().st_size / 1e6:.1f} MB, "
+                        f"{len(credits)} archive credits, {len(ai_credits)} AI images")
+    return {"props": props, "speech": spans, "credits": credits, "ai_credits": ai_credits}
+
+
+def credits_for_publish(info: dict) -> list[dict]:
+    """Shape the archive credits like visuals.fetch_all() credits so publish.description() can list them."""
+    out = [{"provider": c["provider"], "ai": False, "file": c["title"], "license": c["license"], "author": c["author"],
+            "source": c["source_url"]} for c in info["credits"] if c["provider"] != "text"]
+    return out + [{**c, "ai": True} for c in info["ai_credits"]]
+
+
+def thumbnail_base(info: dict, work: Path) -> Path:
+    """The first (hook) photo scene's full-resolution image."""
+    for s in info["props"]["scenes"]:
+        if s["type"] == "photo":
+            return MOTION / "public" / s["photo"]["src"]
+        if s["type"] == "story":
+            return MOTION / "public" / s["shots"][0]["photo"]["src"]
+    raise LookupError("no photo scene for the thumbnail")
+
+
+if __name__ == "__main__":
+    if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
+        sys.stdout.reconfigure(encoding="utf-8")
+    from . import runlog, writer
+    board = writer.load(Path(sys.argv[1]), None, check_history=False)
+    work = settings.WORK / "motion_cli"
+    work.mkdir(parents=True, exist_ok=True)
+    info = render(board, work, settings.OUTPUT / "final_video.mp4", runlog.RunLog())
+    print(json.dumps({"scenes": len(info["props"]["scenes"]), "credits": len(info["credits"])}))

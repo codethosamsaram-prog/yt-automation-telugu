@@ -1,0 +1,190 @@
+{
+ "title": "SR-71 motion test",
+ "scenes": [
+  {
+   "type": "photo",
+   "image": "assets/sr71_flight.jpg",
+   "transitionIn": "cut",
+   "reveal": true,
+   "badge": "OUTRUN THE MISSILE",
+   "photo": {
+    "frame": "full",
+    "motion": "push_in",
+    "era": "modern"
+   },
+   "narration": "మిసైల్ వస్తే... ఈ విమానం చేసేది ఒక్కటే. ఇంకా వేగం పెంచడం!"
+  },
+  {
+   "type": "map",
+   "transitionIn": "whip",
+   "badge": "COLD WAR MISSIONS",
+   "map": {
+    "routes": [
+     {
+      "from": [
+       127.77,
+       26.35
+      ],
+      "to": [
+       127.3,
+       39.4
+      ],
+      "at": 0.6
+     },
+     {
+      "from": [
+       0.49,
+       52.36
+      ],
+      "to": [
+       38.0,
+       71.5
+      ],
+      "at": 1.8,
+      "dashed": true,
+      "color": "#38BDF8"
+     }
+    ],
+    "pins": [
+     {
+      "lonlat": [
+       127.77,
+       26.35
+      ],
+      "label": "Kadena",
+      "at": 0.3
+     },
+     {
+      "lonlat": [
+       0.49,
+       52.36
+      ],
+      "label": "Mildenhall",
+      "at": 1.5
+     }
+    ]
+   },
+   "narration": "ఒకినావా నుంచి నార్త్ కొరియా వరకు, బ్రిటన్ నుంచి సోవియట్ తీరం వరకు... SR-71 ఎగిరింది."
+  },
+  {
+   "type": "document",
+   "transitionIn": "paper",
+   "background": "desk",
+   "badge": "THE ONLY DEFENCE",
+   "document": {
+    "src": "assets/fact_sheet.jpg",
+    "headline": "Standard evasive action",
+    "highlights": [
+     {
+      "x": 0.06612903225806452,
+      "y": 0.4491525423728814,
+      "w": 0.7677419354838709,
+      "h": 0.03559322033898305,
+      "at": 1.2
+     },
+     {
+      "x": 0.06612903225806452,
+      "y": 0.488135593220339,
+      "w": 0.8403225806451613,
+      "h": 0.03559322033898305,
+      "at": 1.75
+     },
+     {
+      "x": 0.06612903225806452,
+      "y": 0.5271186440677966,
+      "w": 0.12903225806451613,
+      "h": 0.03559322033898305,
+      "at": 2.3
+     },
+     {
+      "x": 0.06612903225806452,
+      "y": 0.588135593220339,
+      "w": 0.7387096774193549,
+      "h": 0.03559322033898305,
+      "at": 3.45
+     },
+     {
+      "x": 0.06612903225806452,
+      "y": 0.6271186440677966,
+      "w": 0.4774193548387097,
+      "h": 0.03559322033898305,
+      "at": 4.0
+     }
+    ]
+   },
+   "narration": "మిసైల్ ప్రయోగిస్తే పైలట్లకు ఒకటే సూచన. వేగం పెంచి, దాన్ని వెనక్కి వదిలేయండి. 32 విమానాల్లో ఒక్కటీ శత్రువుకు దొరకలేదు."
+  },
+  {
+   "type": "photo",
+   "image": "assets/u2_plane.jpg",
+   "transitionIn": "burn",
+   "background": "desk",
+   "badge": "THE U-2 PROBLEM",
+   "photo": {
+    "frame": "print",
+    "motion": "pan_right",
+    "era": "archival",
+    "caption": "Lockheed U-2"
+   },
+   "narration": "అంతకుముందు U-2 నెమ్మదిగా ఎగిరేది. అందుకే అది కూలిపోయింది."
+  },
+  {
+   "type": "split",
+   "transitionIn": "whip",
+   "badge": "SLOW VS FAST",
+   "split": {
+    "left": {
+     "src": "assets/u2_plane.jpg",
+     "label": "U-2"
+    },
+    "right": {
+     "src": "assets/sr71_hangar.jpg",
+     "label": "SR-71"
+    },
+    "at": 0.3
+   },
+   "narration": "U-2 గంటకు ఎనిమిది వందల కిలోమీటర్లు. SR-71 దానికి నాలుగు రెట్లు వేగం."
+  },
+  {
+   "type": "photo",
+   "image": "assets/sr71_hangar.jpg",
+   "transitionIn": "fade",
+   "background": "grid",
+   "badge": "STILL UNBEATEN",
+   "photo": {
+    "frame": "full",
+    "motion": "pull_out",
+    "era": "modern"
+   },
+   "narration": "ఈ రోజుకీ... దాని వేగం రికార్డు ఎవరూ బద్దలు కొట్టలేదు."
+  },
+  {
+   "type": "checklist",
+   "transitionIn": "whip",
+   "background": "grid",
+   "reveal": true,
+   "badge": "ZERO LOST TO ENEMIES",
+   "checklist": {
+    "title": "SR-71 record",
+    "items": [
+     {
+      "text": "32 విమానాలు తయారీ",
+      "ok": true,
+      "at": 0.6
+     },
+     {
+      "text": "12 ప్రమాదాల్లో నష్టం",
+      "ok": false,
+      "at": 1.5
+     },
+     {
+      "text": "శత్రువు కూల్చినవి: 0",
+      "ok": true,
+      "at": 2.4
+     }
+    ]
+   },
+   "narration": "మొత్తం 32 విమానాలు. 12 ప్రమాదాల్లో పోయాయి. కానీ శత్రువు చేతిలో... ఒక్కటీ కాదు."
+  }
+ ]
+}

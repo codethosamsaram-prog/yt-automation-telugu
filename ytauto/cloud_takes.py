@@ -1,0 +1,78 @@
+"""Cloud step: fetch the owner's phone recordings into voice_takes/<topic>/ before the render.
+
+The phone recorder uploads one file per line; the render job is started with a URL to a zip of them
+(beat_00.webm/.m4a/.wav ...). Each file goes through human_voice.save_take(), exactly like a take recorded
+with the desktop recorder, so the line hashes, durations and the radio-storyteller chain all apply.
+
+    python -m ytauto.cloud_takes --storyboard output/storyboard.json --zip-url "https://.../takes.zip"
+    python -m ytauto.cloud_takes --storyboard output/storyboard.json --zip local_takes.zip
+    ... --voice-change      # first turn the owner's voice into the assets/vc_target voice (Kaggle GPU)
+"""
+
+from __future__ import annotations
+
+import argparse
+import io
+import json
+import re
+import sys
+import tempfile
+import zipfile
+from pathlib import Path
+
+import requests
+
+from . import human_voice, settings
+
+
+def install(board: dict, data: bytes) -> list[int]:
+    """Unpack a zip of beat_NN.* files into the topic's takes folder; returns the beat indexes installed."""
+    done = []
+    with zipfile.ZipFile(io.BytesIO(data)) as z, tempfile.TemporaryDirectory() as tmp:
+        for name in sorted(z.namelist()):
+            m = re.search(r"beat_(\d+)\.(webm|m4a|mp4|wav|ogg|mp3|aac)$", name, re.I)
+            if not m:
+                continue
+            i = int(m.group(1))
+            if i >= len(board["beats"]):
+                print(f"[takes] skip {name}: the storyboard has only {len(board['beats'])} lines")
+                continue
+            src = Path(tmp) / Path(name).name
+            src.write_bytes(z.read(name))
+            dur = human_voice.save_take(board, i, src)
+            done.append(i)
+            print(f"[takes] line {i + 1}: {dur:.1f}s")
+    return done
+
+
+def main() -> int:
+    if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
+        sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--storyboard", type=Path, default=settings.OUTPUT / "storyboard.json")
+    src = ap.add_mutually_exclusive_group(required=True)
+    src.add_argument("--zip-url")
+    src.add_argument("--zip", type=Path)
+    ap.add_argument("--voice-change", action="store_true",
+                    help="convert the takes to the assets/vc_target voice on Kaggle's GPU first (ytauto.kaggle_vc)")
+    a = ap.parse_args()
+    board = json.loads(a.storyboard.read_text(encoding="utf-8"))
+    if a.zip_url:
+        resp = requests.get(a.zip_url, timeout=300)
+        resp.raise_for_status()
+        data = resp.content
+    else:
+        data = a.zip.read_bytes()
+    if a.voice_change:
+        from . import kaggle_vc
+        data = kaggle_vc.convert_zip(data)
+    done = install(board, data)
+    st = human_voice.status(board)
+    missing = [i + 1 for i, s in enumerate(st) if s != "ok"]
+    print(f"[takes] installed {len(done)} files; {st.count('ok')}/{len(st)} lines ready"
+          + (f"; missing/stale lines: {missing}" if missing else ""))
+    return 0 if not missing else 3
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,235 @@
+"""Cloud voice change on Kaggle's free GPU: the owner's phone takes -> the target voice (Seed-VC), words and timing kept.
+
+GitHub's runners have no GPU (Seed-VC on CPU runs ~30x slower than real time), so this ships the takes to a private
+Kaggle notebook that has a GPU, waits for it and brings the converted takes back.
+
+To save model loading, all takes are joined into ONE file with 0.6 s of silence between them, converted in a single
+pass (--length-adjust 1.0 keeps the length) and cut back apart at the same sample offsets.
+
+    python -m ytauto.kaggle_vc --zip takes.zip --out takes_vc.zip      # test by hand
+
+Needs KAGGLE_USERNAME + KAGGLE_KEY (phone-verified account, so GPU + internet are allowed) and a target voice clip in
+assets/vc_target/ (one file, 10-25 s, clean, a voice we may use).
+"""
+
+from __future__ import annotations
+
+import argparse
+import io
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import time
+import zipfile
+from pathlib import Path
+
+import wave
+
+import numpy as np
+
+from . import settings
+
+SR = 22050                    # Seed-VC v1 speech model rate
+GAP = int(0.6 * SR)           # silence between takes (crossfades stay inside it)
+TARGET_DIR = settings.ROOT / "assets" / "vc_target"
+SEEDVC_COMMIT = "51383efd921027683c89e5348211d93ff12ac2a8"   # the commit tested locally on Telugu (2026-11-26)
+STEPS = int(os.getenv("VC_STEPS", "50"))                     # owner picked "A": v1, 50 steps, cfg 0.7 (2026-11-26)
+TIMEOUT_S = int(os.getenv("VC_TIMEOUT_S", "3600"))
+QUEUE_LIMIT_S = int(os.getenv("VC_QUEUE_LIMIT_S", "900"))    # still QUEUED after 15 min -> fall back
+
+KERNEL_SCRIPT = r'''
+import json, os, re, subprocess, sys, glob
+import numpy as np, soundfile as sf
+COMMIT, STEPS = "{commit}", {steps}
+src = glob.glob("/kaggle/input/**/joined.wav", recursive=True)[0]
+tgt = glob.glob("/kaggle/input/**/target.wav", recursive=True)[0]
+cuts = json.load(open(glob.glob("/kaggle/input/**/cuts.json", recursive=True)[0]))
+run = lambda c: subprocess.run(c, shell=True, check=True)
+run("git clone -q https://github.com/Plachtaa/seed-vc.git /tmp/svc && cd /tmp/svc && git checkout -q " + COMMIT)
+run("pip install -q munch einops librosa soundfile hydra-core pydub descript-audio-codec 'transformers==4.46.3'")
+p = "/tmp/svc/inference.py"
+code = open(p).read()
+code = re.sub(r"torchaudio\.save\((.*), vc_wave\.cpu\(\), sr\)",
+              r"__import__('soundfile').write(\1, vc_wave.cpu().squeeze(0).numpy(), sr)", code)
+open(p, "w").write(code)
+run(f"cd /tmp/svc && USE_TF=0 TRANSFORMERS_NO_TF=1 USE_FLAX=0 python inference.py --source {{src}} --target {{tgt}} --output /tmp/out "
+    f"--diffusion-steps {{STEPS}} --length-adjust 1.0 --inference-cfg-rate 0.7 --f0-condition False --fp16 True")
+y, sr = sf.read(glob.glob("/tmp/out/*.wav")[0])
+os.makedirs("/kaggle/working/vc", exist_ok=True)
+for c in cuts:
+    a, b = c["start"], min(c["end"], len(y))
+    sf.write(f"/kaggle/working/vc/{{c['name']}}.wav", y[a:b], sr)
+print("converted", len(cuts), "takes;", len(y) / sr, "s")
+'''
+
+
+_CWD: str | None = None   # run the CLI from the work dir with relative paths (its Windows upload path breaks on "C:/")
+
+
+def _kaggle(*args: str, check: bool = True) -> subprocess.CompletedProcess:
+    env = dict(os.environ)
+    if env.get("KAGGLE_TOKEN") and not env.get("KAGGLE_API_TOKEN"):   # new-style KGAT_ tokens
+        env["KAGGLE_API_TOKEN"] = env["KAGGLE_TOKEN"]
+    return subprocess.run([sys.executable, "-m", "kaggle", *args], capture_output=True, text=True, check=check,
+                          env=env, cwd=_CWD)
+
+
+def _load(path: Path) -> np.ndarray:
+    """Any phone/browser format -> mono float32 at SR (ffmpeg decodes webm/m4a/aac/...)."""
+    out = subprocess.run([settings.binary("ffmpeg"), "-loglevel", "error", "-i", str(path), "-ac", "1", "-ar", str(SR),
+                          "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    return np.frombuffer(out, dtype=np.float32)
+
+
+def _write(path: Path, y: np.ndarray) -> None:
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes((np.clip(y, -1, 1) * 32767).astype("<i2").tobytes())
+
+
+def _target() -> Path:
+    clips = [p for p in TARGET_DIR.glob("*") if p.suffix.lower() in {".wav", ".mp3", ".m4a", ".flac", ".ogg"}]
+    if len(clips) != 1:
+        raise SystemExit(f"[vc] put exactly one target voice clip in {TARGET_DIR} (found {len(clips)})")
+    return clips[0]
+
+
+def convert_zip(data: bytes) -> bytes:
+    """Kaggle first (30 GPU h/week); if it fails or stays queued, the public Seed-VC Space on HF ZeroGPU."""
+    backend = os.getenv("VC_BACKEND", "auto")
+    if backend in ("auto", "kaggle") and os.getenv("KAGGLE_USERNAME"):
+        try:
+            return _convert_kaggle(data)
+        except SystemExit as exc:
+            if backend == "kaggle":
+                raise
+            print(f"[vc] Kaggle failed ({str(exc)[:200]}); falling back to the HF Space")
+    return _convert_hf(data)
+
+
+def _convert_hf(data: bytes) -> bytes:
+    """Same settings as the owner's pick "A" (v1, 50 steps, cfg 0.7, no f0), one call per take."""
+    from gradio_client import Client, handle_file
+    client = Client("Plachta/Seed-VC", token=os.getenv("HF_TOKEN"), verbose=False)
+    buf = io.BytesIO()
+    with zipfile.ZipFile(io.BytesIO(data)) as z, tempfile.TemporaryDirectory() as tmp,             zipfile.ZipFile(buf, "w") as zout:
+        tgt = Path(tmp, "target.wav")
+        _write(tgt, _load(_target())[: 25 * SR])
+        names = sorted(n for n in z.namelist() if re.search(r"beat_\d+\.\w+$", n))
+        for k, name in enumerate(names, 1):
+            stem = re.search(r"(beat_\d+)", name).group(1)
+            raw = Path(tmp, Path(name).name)
+            raw.write_bytes(z.read(name))
+            src = Path(tmp, f"{stem}_src.wav")
+            _write(src, _load(raw))
+            for attempt in range(3):
+                try:
+                    r = client.predict(source_audio_path=handle_file(str(src)), target_audio_path=handle_file(str(tgt)),
+                                       diffusion_steps=STEPS, length_adjust=1.0, inference_cfg_rate=0.7,
+                                       f0_condition=False, auto_f0_adjust=False, pitch_shift=0, api_name="/predict_1")
+                    break
+                except Exception as exc:  # ZeroGPU queue/quota hiccups
+                    if attempt == 2:
+                        raise SystemExit(f"[vc] HF Space failed on {stem}: {exc}")
+                    time.sleep(20)
+            out = r[1] if isinstance(r, (list, tuple)) else r
+            zout.write(out, f"{stem}.wav")
+            print(f"[vc] HF {k}/{len(names)} {stem}")
+    return buf.getvalue()
+
+
+def _convert_kaggle(data: bytes) -> bytes:
+    user = os.environ["KAGGLE_USERNAME"]   # + KAGGLE_KEY (legacy) or KAGGLE_TOKEN / KAGGLE_API_TOKEN (KGAT_)
+    takes: list[tuple[str, np.ndarray]] = []
+    with zipfile.ZipFile(io.BytesIO(data)) as z, tempfile.TemporaryDirectory() as tmp:
+        for name in sorted(z.namelist()):
+            m = re.search(r"(beat_\d+)\.\w+$", name)
+            if m:
+                p = Path(tmp) / Path(name).name
+                p.write_bytes(z.read(name))
+                takes.append((m.group(1), _load(p)))
+    if not takes:
+        raise SystemExit("[vc] no beat_NN files in the zip")
+
+    parts, cuts, pos = [np.zeros(GAP, np.float32)], [], GAP
+    for name, y in takes:
+        cuts.append({"name": name, "start": pos, "end": pos + len(y)})
+        parts += [y, np.zeros(GAP, np.float32)]
+        pos += len(y) + GAP
+    joined = np.concatenate(parts)
+    print(f"[vc] {len(takes)} takes, {len(joined) / SR:.0f} s of audio -> Kaggle GPU")
+
+    global _CWD
+    with tempfile.TemporaryDirectory() as work:
+        _CWD = work
+        ds, kn, out = Path(work, "ds"), Path(work, "kn"), Path(work, "out")
+        for d in (ds, kn, out):
+            d.mkdir()
+        _write(ds / "joined.wav", joined)
+        _write(ds / "target.wav", _load(_target())[: 25 * SR])
+        (ds / "cuts.json").write_text(json.dumps(cuts))
+        ds_id = f"{user}/ytauto-vc-takes"
+        (ds / "dataset-metadata.json").write_text(json.dumps(
+            {"title": "ytauto-vc-takes", "id": ds_id, "licenses": [{"name": "other"}]}))
+        exists = _kaggle("datasets", "status", ds_id, check=False).returncode == 0
+        r = (_kaggle("datasets", "version", "-p", "ds", "-m", time.strftime("%Y-%m-%d %H:%M"), check=False) if exists
+             else _kaggle("datasets", "create", "-p", "ds", check=False))      # new datasets are private
+        if r.returncode != 0:
+            raise SystemExit(f"[vc] dataset upload failed: {r.stderr or r.stdout}")
+        for _ in range(60):                       # the kernel must mount the NEW version
+            if "ready" in _kaggle("datasets", "status", ds_id, check=False).stdout:
+                break
+            time.sleep(10)
+
+        kid = f"{user}/ytauto-voice-change"
+        (kn / "vc.py").write_text(KERNEL_SCRIPT.format(commit=SEEDVC_COMMIT, steps=STEPS))
+        (kn / "kernel-metadata.json").write_text(json.dumps({
+            "id": kid, "title": "ytauto-voice-change", "code_file": "vc.py", "language": "python",
+            "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
+            "dataset_sources": [ds_id], "competition_sources": [], "kernel_sources": []}))
+        r = _kaggle("kernels", "push", "-p", "kn", check=False)
+        if r.returncode != 0 or "error" in (r.stdout + r.stderr).lower():
+            raise SystemExit(f"[vc] kernel push failed: {r.stdout} {r.stderr}")
+
+        t0, status = time.time(), ""
+        while time.time() - t0 < TIMEOUT_S:
+            time.sleep(30)
+            status = _kaggle("kernels", "status", kid, check=False).stdout.lower()
+            if "queued" in status and time.time() - t0 > QUEUE_LIMIT_S:
+                raise SystemExit("still queued on Kaggle after 15 min")
+            if "complete" in status or "error" in status or "cancel" in status:
+                break
+        print(f"[vc] kernel finished in {time.time() - t0:.0f} s: {status.strip()}")
+        _kaggle("kernels", "output", kid, "-p", "out", check=False)
+        if "complete" not in status:
+            log = next(out.glob("*.log"), None)
+            tail = log.read_text(errors="ignore")[-1500:] if log else ""
+            raise SystemExit(f"[vc] Kaggle run failed ({status.strip()}). Log tail:\n{tail}")
+
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w") as z:
+            for name, _ in takes:
+                f = next(out.rglob(f"{name}.wav"), None)
+                if not f:
+                    raise SystemExit(f"[vc] Kaggle output is missing {name}.wav")
+                z.write(f, f"{name}.wav")
+        return buf.getvalue()
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--zip", type=Path, required=True)
+    ap.add_argument("--out", type=Path, required=True)
+    a = ap.parse_args()
+    a.out.write_bytes(convert_zip(a.zip.read_bytes()))
+    print(f"[vc] wrote {a.out}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

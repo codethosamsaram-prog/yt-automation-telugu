@@ -1,0 +1,6 @@
+{"title":"story test","scenes":[
+ {"type":"story","narration":"ఆ రోజు... మనిషి మొదటిసారి చంద్రుడి మీద అడుగుపెట్టాడు. ప్రపంచం మొత్తం ఊపిరి బిగబట్టి చూసింది.","reveal":true,"transitionIn":"cut",
+  "shots":[{"image":"../../cache/archive/apollo-11-moon-landing-wikimedia+nasa+openverse-771c81/02.jpg","motion":"push_in","label":"FIRST STEP"},{"image":"../../cache/archive/apollo-11-moon-landing-wikimedia+nasa+openverse-771c81/03.jpg","motion":"pan_right","quote":"ఒక చిన్న అడుగు"}]},
+ {"type":"story","narration":"కానీ ఈ ఫోటో వెనుక ఒక రహస్యం ఉంది. ఎవరూ చెప్పని నిజం.","transitionIn":"whip",
+  "shots":[{"image":"../../cache/archive/apollo-11-moon-landing-wikimedia+nasa+openverse-771c81/06.jpg","motion":"pull_out","inset":{"image":"../../cache/archive/apollo-11-moon-landing-wikimedia+nasa+openverse-771c81/09.jpg","label":"REAL PHOTO, 1969"}},{"image":"../../cache/archive/apollo-11-moon-landing-wikimedia+nasa+openverse-771c81/15.jpg","motion":"pan_left","label":"THE SECRET"}]}
+]}

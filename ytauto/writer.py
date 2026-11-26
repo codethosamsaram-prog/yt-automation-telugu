@@ -1,0 +1,244 @@
+"""Storyboard contract between Stage 1 (Claude writes output/storyboard.json) and Stage 2 (this pipeline).
+
+No model is called here. This module only defines the schema, validates a storyboard against it,
+repairs harmless things (repeated motions, duplicate tags, backwards chapters) and refuses the rest
+with a precise message Claude can act on.
+
+    python -m ytauto.writer output/storyboard.json              # validate (exit 1 + reasons on failure)
+    python -m ytauto.writer output/storyboard.json --minutes 1.5
+    python -m ytauto.writer --schema                            # print the JSON schema
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+from typing import Literal
+
+from pydantic import BaseModel, Field, ValidationError, field_validator, model_validator
+
+from . import runlog, settings
+
+Motion = Literal["zoom_in", "zoom_out", "pan_left", "pan_right"]
+VisualType = Literal["archive", "ai_video", "ai_image", "stock_video"]
+SceneType = Literal["map", "document", "checklist", "split"]
+MOTIONS: list[str] = ["zoom_in", "zoom_out", "pan_left", "pan_right"]
+
+
+class Inset(BaseModel):
+    search: str = Field(min_length=2, max_length=80, description="Archive photo search for the real evidence picture.")
+    pick: int | None = Field(default=None, ge=1, le=12)
+    label: str = Field(default="", max_length=32, description="Small caption under the inset, e.g. 'REAL PHOTO, 1966'.")
+
+
+class Shot(BaseModel):
+    prompt: str = Field(default="", max_length=600, description=(
+        "English AI scene prompt showing what the words SAY: subject + action + setting + era + camera + light. "
+        "Reference recurring characters as @id. No text in the image. Leave empty for a real photo (search)."))
+    search: str = Field(default="", max_length=80, description="REAL archive photo for this shot instead of AI "
+                        "(pick the number from the contact sheet). Use real photos for real people, places, objects.")
+    pick: int | None = Field(default=None, ge=1, le=12)
+    motion: Motion = "zoom_in"
+    label: str = Field(default="", max_length=26, description="Optional BIG keyword on screen, 1-3 UPPERCASE words.")
+    quote: str = Field(default="", max_length=80, description="Optional on-screen quote card (a real, sourced quote).")
+    inset: Inset | None = Field(default=None, description="Optional real archive photo that pops in as evidence.")
+
+    @field_validator("prompt", "label", "quote", "search")
+    @classmethod
+    def _squash(cls, v: str) -> str:
+        return re.sub(r"\s+", " ", v).strip()
+
+    @model_validator(mode="after")
+    def _one_source(self) -> "Shot":
+        if not (self.prompt or self.search):
+            raise ValueError("a shot needs 'prompt' (AI scene) or 'search' (real photo)")
+        if self.prompt and self.search:
+            raise ValueError("a shot takes 'prompt' OR 'search', not both")
+        if self.prompt and len(self.prompt) < 10:
+            raise ValueError("prompt too short")
+        return self
+
+
+class Beat(BaseModel):
+    narration: str = Field(min_length=3, description="Spoken line in the channel language (6-10 s).")
+    narration_roman: str = Field(default="", max_length=400, description=(
+        "The same line in English letters (Telugu words, e.g. 'Kaani veyyi ella naati aa aalayam...') for the human "
+        "narrator to read in the recorder. Display only; the take is matched to `narration`."))
+    visual_type: VisualType = Field(default="archive", description=(
+        "archive: a real photo from Wikimedia/NASA/Openverse found with `search` (motion engine default); "
+        "ai_image/ai_video: FLUX/Wan (quota-limited); stock_video: b-roll."))
+    visual: str = Field(min_length=10, max_length=700,
+                        description="English prompt: a cinematic documentary shot of exactly what the line says. No text/logos.")
+    search: str = Field(default="", max_length=80, description="2-4 English keywords for stock video / photo search.")
+    motion: Motion = "zoom_in"
+    chapter: int = Field(default=0, ge=0)
+    callout: str = Field(default="", max_length=28,
+                         description="Optional on-screen stat/hook card, e.g. 'మాక్ 3.2' or '32 విమానాలు'. 6-10 per video.")
+    callout_sub: str = Field(default="", max_length=40, description="Optional small second line under the callout.")
+    reveal: bool = Field(default=False, description="True on the 2-4 biggest reveals: adds a bass hit.")
+    # ---- motion engine (engine="motion") ----
+    badge: str = Field(default="", max_length=32,
+                       description="2-4 word UPPERCASE English anchor pill for viewers on mute, e.g. 'OUTRUN THE MISSILE'.")
+    pick: int | None = Field(default=None, ge=1, le=12,
+                             description="Which archive candidate to use (the number on the contact sheet); default best.")
+    era: Literal["modern", "archival"] = Field(default="modern", description="archival: grain, flicker, sepia, shutter SFX.")
+    scene: dict | None = Field(default=None, description=(
+        "Instead of a photo: {'type': 'map'|'document'|'checklist'|'split', ...spec} (see CLAUDE.md, Motion scenes)."))
+    shots: list[Shot] = Field(default_factory=list, max_length=3, description=(
+        "AI-scene-first: 1-3 cinematic AI shots that split this beat's narration evenly. `search` stays the "
+        "archive fallback when the free image quota is used up."))
+
+    @field_validator("scene")
+    @classmethod
+    def _scene(cls, v: dict | None) -> dict | None:
+        if v is not None and v.get("type") not in ("map", "document", "checklist", "split"):
+            raise ValueError("scene.type must be map, document, checklist or split")
+        if v is not None and v["type"] not in v and not (v["type"] == "document" and "fact" in v):
+            raise ValueError(f"scene needs a '{v['type']}' object" + (" or 'fact'" if v["type"] == "document" else ""))
+        return v
+
+    @field_validator("narration", "visual", "search", "callout", "callout_sub")
+    @classmethod
+    def _squash(cls, v: str) -> str:
+        return re.sub(r"\s+", " ", v).strip()
+
+
+class Source(BaseModel):
+    title: str
+    url: str
+
+
+class Storyboard(BaseModel):
+    topic: str = Field(min_length=3, description="Short English topic name; checked against logs/history.json.")
+    angle: str = ""
+    title: str = Field(min_length=10, max_length=100, description="'<Telugu hook!> | <English title>'")
+    thumbnail_text: str = Field(min_length=2, max_length=40, description="2-3 word hook in the channel language.")
+    thumbnail_visual: str = Field(min_length=10, max_length=700)
+    description: list[str] = Field(min_length=3, max_length=3, description="3 keyword-rich paragraphs.")
+    tags: list[str] = Field(min_length=10, max_length=20)
+    chapters: list[str] = Field(min_length=4, max_length=8, description="Chapter titles; chapter 0 is the hook.")
+    sources: list[Source] = Field(min_length=1, description="Where the facts came from (Wikipedia URLs etc.).")
+    music: Literal["auto", "krishna_flute", "pleasant_storytelling", "warm_mystery_piano"] = Field(
+        default="auto", description="Background bed. auto = Krishna flute (bansuri + tanpura) for temple / Hindu "
+                                    "stories, otherwise the day's piano bed.")
+    characters: dict[str, str | dict] = Field(default_factory=dict, description=(
+        "Recurring people/places, {id: fixed English look} or {id: {'look': ..., 'photo': {'search', 'pick'}}}. "
+        "People: a look string (the same generated face is kept). Real places/objects: add a public-domain archive "
+        "'photo' so every shot is drawn from the real thing. Use @id in shot prompts."))
+
+    @field_validator("characters")
+    @classmethod
+    def _chars(cls, v: dict) -> dict:
+        for k, spec in v.items():
+            if isinstance(spec, dict) and not (isinstance(spec.get("look"), str) and
+                                               (not spec.get("photo") or spec["photo"].get("search"))):
+                raise ValueError(f"characters.{k}: needs 'look' (and 'photo': {{'search', 'pick'}} if given)")
+        return v
+    beats: list[Beat]
+
+
+def limits(minutes: float | None = None) -> dict[str, tuple[int, int]]:
+    """Targets from config.json, scaled when a shorter test video is requested."""
+    sc = settings.CFG["script"]
+    f = (minutes or sc["minutes"]) / sc["minutes"]
+    out = {}
+    for key in ("words", "beats", "ai_video", "ai_image", "stock_video"):
+        lo, hi = sc[key][settings.LANG if settings.LANG in sc[key] else "en"] if isinstance(sc[key], dict) else sc[key]
+        out[key] = (round(lo * f), max(1, round(hi * f)))
+    out["beats"] = (max(4, out["beats"][0]), max(5, out["beats"][1]))
+    return out
+
+
+def validate(raw: dict, minutes: float | None = None, check_history: bool = True) -> dict:
+    """Return the cleaned storyboard dict, or raise ValueError listing every problem."""
+    try:
+        sb = Storyboard.model_validate(raw)
+    except ValidationError as exc:
+        raise ValueError("schema: " + "; ".join(f"{'.'.join(map(str, e['loc']))}: {e['msg']}"
+                                                for e in exc.errors()[:15])) from None
+    lim = limits(minutes)
+    problems: list[str] = []
+    words = sum(len(b.narration.split()) for b in sb.beats)
+    counts = {t: sum(b.visual_type == t for b in sb.beats) for t in ("ai_video", "ai_image", "stock_video")}
+    if not lim["words"][0] <= words <= lim["words"][1]:
+        problems.append(f"{words} narration words, need {lim['words'][0]}-{lim['words'][1]}")
+    if not lim["beats"][0] <= len(sb.beats) <= lim["beats"][1]:
+        problems.append(f"{len(sb.beats)} beats, need {lim['beats'][0]}-{lim['beats'][1]}")
+    if counts["ai_video"] > lim["ai_video"][1]:
+        problems.append(f"{counts['ai_video']} ai_video beats, max {lim['ai_video'][1]} (they are slow free GPU jobs)")
+    if sb.beats[0].visual_type == "stock_video":
+        problems.append("beat 0 is the hook: make it ai_video or ai_image, not stock_video")
+    for i, b in enumerate(sb.beats):
+        for sh in b.shots:
+            for cid in re.findall(r"@([a-z0-9_]+)", sh.prompt):
+                if cid not in sb.characters:
+                    problems.append(f"beat {i}: shot uses @{cid} but 'characters' has no '{cid}'")
+        if b.shots and b.scene:
+            problems.append(f"beat {i}: give either 'shots' or 'scene', not both")
+    if max(b.chapter for b in sb.beats) >= len(sb.chapters):
+        problems.append("a beat points at a chapter index that doesn't exist")
+    if check_history:
+        done = {_norm(h.get("topic", "")) for h in runlog.history() if not str(h.get("status", "")).startswith("failed")}
+        if _norm(sb.topic) in done:
+            problems.append(f"topic '{sb.topic}' is already in logs/history.json")
+    if problems:
+        raise ValueError("; ".join(problems))
+
+    board = sb.model_dump()
+    prev, last_ch = None, 0
+    for b in board["beats"]:
+        if b["motion"] == prev:
+            b["motion"] = MOTIONS[(MOTIONS.index(prev) + 3) % len(MOTIONS)]
+        prev = b["motion"]
+        b["chapter"] = max(b["chapter"], last_ch)  # chapters only move forward
+        last_ch = b["chapter"]
+    seen, tags = set(), []
+    for t in board["tags"]:
+        t = re.sub(r"[<>\"]", "", t).strip()[:60]
+        if t and t.lower() not in seen:
+            seen.add(t.lower())
+            tags.append(t)
+    board["tags"] = tags[:15]
+    board["est_words"] = words
+    board["visual_counts"] = counts
+    classic = settings.CFG.get("engine", "motion") == "classic"  # the AI-visual mix only matters there
+    board["warnings"] = [f"{t}: {counts[t]} beats (target {lim[t][0]}-{lim[t][1]})"
+                         for t in ("ai_video", "ai_image", "stock_video")
+                         if classic and not lim[t][0] <= counts[t] <= lim[t][1]]
+    for i, b in enumerate(board["beats"]):  # spoken style: short sentences
+        for sent in re.split(r"[.!?…]+", b["narration"]):
+            if len(sent.split()) > 13:
+                board["warnings"].append(f"beat {i}: a {len(sent.split())}-word sentence; keep sentences to 7-11 words")
+    all_shots = [sh for b in board["beats"] for sh in b["shots"]]
+    real = sum(bool(sh["search"]) for sh in all_shots)
+    if all_shots and not 0.3 <= real / len(all_shots) <= 0.6:
+        board["warnings"].append(f"{real}/{len(all_shots)} shots are real photos; aim for 40-50% real, rest AI scenes")
+    if not any(b["callout"] for b in board["beats"]):
+        board["warnings"].append("no callout cards: add 'callout' to the key stat/hook beats")
+    return board
+
+
+def _norm(s: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def load(path: Path, minutes: float | None = None, check_history: bool = True) -> dict:
+    return validate(json.loads(path.read_text(encoding="utf-8")), minutes, check_history)
+
+
+if __name__ == "__main__":
+    args = sys.argv[1:]
+    if "--schema" in args:
+        print(json.dumps(Storyboard.model_json_schema(), indent=1))
+        sys.exit(0)
+    mins = float(args[args.index("--minutes") + 1]) if "--minutes" in args else None
+    try:
+        b = load(Path(args[0]), mins)
+    except (ValueError, OSError, IndexError) as exc:
+        print(f"INVALID: {exc}")
+        sys.exit(1)
+    print(f"OK: {len(b['beats'])} beats, {b['est_words']} words, visuals {b['visual_counts']}")
+    for w in b["warnings"]:
+        print("warning:", w)

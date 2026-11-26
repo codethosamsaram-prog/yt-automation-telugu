@@ -1,0 +1,10 @@
+# Extra packages the GitHub Actions render machine needs on top of requirements.txt.
+# CPU-only torch (the runner has no GPU); install with:
+#   pip install -r requirements.txt -r requirements-cloud.txt --extra-index-url https://download.pytorch.org/whl/cpu
+torch
+transformers>=4.46
+google-auth>=2.20
+scipy>=1.11
+kaggle>=1.7.4.5
+six
+gradio_client>=1.3

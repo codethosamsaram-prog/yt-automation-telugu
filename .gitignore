@@ -1,0 +1,24 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+output/
+work/
+client_secret*.json
+cache/
+assets/voice_ref/
+voice_takes/
+
+# local-only heavy folders
+research/seedvc/
+research/refs/*.mp4
+motion/node_modules/
+motion/out/
+motion/public/run/
+
+# owner recordings stay local
+voice_changer/1_put_phone_recordings_here/
+voice_changer/2_target_voice/
+voice_changer/3_changed_voice_output/
+web/node_modules/
+web/.vercel/

@@ -1,0 +1,33 @@
+{
+ "id": "final_video",
+ "duration_s": 31.5,
+ "cuts": 7,
+ "cuts_per_min": 13.3,
+ "cuts_per_min_hook_0_60": 13.3,
+ "cuts_per_min_body": null,
+ "cuts_per_min_end": 0.0,
+ "shot_len_median_s": 3.42,
+ "shot_len_p10_p90_s": [
+  1.73,
+  7.4
+ ],
+ "shots_over_8s": 0,
+ "audio": {
+  "integrated_lufs": -14.0,
+  "lra_lu": 5.5,
+  "short_term_lufs_p10_p90": null,
+  "pauses_over_0_35s": 1,
+  "pause_median_s": 0.69,
+  "pauses_per_min": 1.9
+ },
+ "speech": null,
+ "cut_times": [
+  1.73,
+  4.5,
+  11.9,
+  17.47,
+  22.1,
+  25.37,
+  27.93
+ ]
+}

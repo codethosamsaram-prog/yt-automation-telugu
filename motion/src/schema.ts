@@ -1,0 +1,102 @@
+import { z } from "zod";
+
+/** Scene JSON contract. pipeline/build.py writes it; Remotion renders it. Times (`at`) are seconds from scene start. */
+
+const LonLat = z.tuple([z.number(), z.number()]);
+
+export const Photo = z.object({
+  src: z.string(), // public/ path of the full image (fallback when no planes)
+  planes: z.array(z.string()).optional(), // [far, mid, near] RGBA PNGs from depth_layers.py
+  frame: z.enum(["full", "print"]).default("full"), // print = paper-cut photo with border + shadow on the background
+  motion: z.enum(["push_in", "pull_out", "pan_left", "pan_right"]).default("push_in"),
+  era: z.enum(["archival", "modern"]).default("modern"),
+  caption: z.string().optional(), // small vector caption under a print, e.g. "Okinawa, 1968"
+});
+
+export const Highlight = z.object({
+  x: z.number(), y: z.number(), w: z.number(), h: z.number(), // normalized 0-1 in document image space
+  at: z.number(),
+});
+
+export const Document = z.object({
+  src: z.string(),
+  highlights: z.array(Highlight).default([]),
+  headline: z.string().optional(), // crisp vector headline cut-out above the scan
+});
+
+export const Route = z.object({
+  from: LonLat, to: LonLat,
+  color: z.string().default("#F97316"),
+  dashed: z.boolean().default(false),
+  at: z.number().default(0.4),
+  label: z.string().optional(),
+});
+
+export const Pin = z.object({ at: z.number().default(0.2), lonlat: LonLat, label: z.string() });
+
+export const MapSpec = z.object({
+  routes: z.array(Route).default([]),
+  pins: z.array(Pin).default([]),
+  focus: z.array(LonLat).optional(), // extra points to fit the view to
+});
+
+export const Split = z.object({
+  left: z.object({ src: z.string(), label: z.string() }),
+  right: z.object({ src: z.string(), label: z.string() }),
+  at: z.number().default(0.3),
+});
+
+export const Checklist = z.object({
+  title: z.string(),
+  items: z.array(z.object({ text: z.string(), ok: z.boolean(), at: z.number() })),
+});
+
+export const Chapter = z.object({
+  number: z.number().int().positive(),
+  title: z.string(), // Telugu or English chapter title
+  kicker: z.string().optional(), // small English line above, e.g. "THE ESCAPE"
+});
+
+export const Shot = z.object({
+  photo: Photo, // the AI scene (or archive fallback) with its own parallax planes and camera move
+  from: z.number().int().nonnegative(), // frame offset inside the scene (cut lands on a word boundary)
+  label: z.string().optional(), // BIG keyword, e.g. "PROTOTYPE"
+  quote: z.string().optional(),
+  inset: z.object({ src: z.string(), label: z.string().optional() }).optional(), // real photo as evidence
+});
+
+export const Word = z.object({ w: z.string(), t: z.number(), e: z.number() });
+
+export const Scene = z.object({
+  id: z.string(),
+  type: z.enum(["photo", "story", "document", "map", "split", "checklist", "chapter"]),
+  durationInFrames: z.number().int().positive(), // written by build.py from the narration length
+  background: z.enum(["grid", "desk", "topo", "none"]).default("grid"),
+  transitionIn: z.enum(["cut", "whip", "paper", "burn", "fade"]).default("whip"),
+  badge: z.string().max(32).optional(), // 2-4 English words, uppercase
+  reveal: z.boolean().default(false), // bass hit at the start
+  voice: z.string().optional(), // narration audio in public/
+  words: z.array(Word).default([]), // caption timing, seconds from scene start
+  photo: Photo.optional(),
+  shots: z.array(Shot).optional(),
+  document: Document.optional(),
+  map: MapSpec.optional(),
+  split: Split.optional(),
+  checklist: Checklist.optional(),
+  chapter: Chapter.optional(),
+});
+
+export const DocumentaryProps = z.object({
+  fps: z.number().default(60),
+  transitionFrames: z.number().default(18),
+  music: z.string().optional(),
+  musicVolume: z.number().default(0.12), // level in the pauses
+  musicDuck: z.number().default(0.45), // multiplier while the narrator speaks
+  sfxVolume: z.number().default(0.35),
+  captionFont: z.string().default("Noto Sans Telugu"),
+  captions: z.boolean().default(false), // ThinkDeep/LifeOrama burn in none: a cleaner cinematic frame
+  scenes: z.array(Scene),
+});
+
+export type SceneT = z.infer<typeof Scene>;
+export type DocumentaryPropsT = z.infer<typeof DocumentaryProps>;

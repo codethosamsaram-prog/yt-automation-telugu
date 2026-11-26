@@ -1,0 +1,138 @@
+import React from "react";
+import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { z } from "zod";
+import { Chapter as ChapterS, Checklist as ChecklistS, Split, Word } from "../schema";
+import { C, expoOut, inter, oswald, POP, telugu } from "../theme";
+
+/** Layer D: the yellow anchor pill: 2-4 English words that summarise the beat, for viewers on mute. */
+export const AnchorBadge: React.FC<{ text: string; duration: number }> = ({ text, duration }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const inP = spring({ frame: frame - 8, fps, config: POP });
+  const out = interpolate(frame, [duration - 10, duration], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <div style={{ position: "absolute", left: 96, bottom: 150, display: "flex", alignItems: "stretch",
+      transform: `translateX(${(1 - inP) * -60 - out * 40}px)`, opacity: Math.min(inP, 1 - out) }}>
+      <div style={{ width: 10, background: C.ink }} />
+      <div style={{ background: C.badge, color: C.ink, fontFamily: `${oswald}, ${telugu}`, fontWeight: 700, fontSize: 46,
+        textTransform: "uppercase", letterSpacing: 1.5, padding: "8px 26px 10px", borderRadius: "0 999px 999px 0",
+        boxShadow: "0 12px 28px rgba(0,0,0,0.45)" }}>{text}</div>
+    </div>
+  );
+};
+
+/** Split screen: then vs now, divider wipes in, labels pop. */
+export const SplitCompare: React.FC<{ split: z.infer<typeof Split>; duration: number }> = ({ split, duration }) => {
+  const frame = useCurrentFrame();
+  const { fps, width } = useVideoConfig();
+  const wipe = interpolate(frame / fps - split.at, [0, 0.7], [0, 1], { easing: expoOut, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const drift = interpolate(frame, [0, duration], [1.08, 1.14]);
+  const label = (txt: string, side: "l" | "r", delay: number) => {
+    const s = spring({ frame: frame - Math.round((split.at + delay) * fps), fps, config: POP });
+    return (
+      <div style={{ position: "absolute", top: 90, [side === "l" ? "left" : "right"]: 80, transform: `scale(${s})`,
+        background: side === "l" ? "rgba(9,9,11,0.85)" : C.badge, color: side === "l" ? "#fff" : C.ink,
+        fontFamily: oswald, fontWeight: 700, fontSize: 54, padding: "6px 24px", letterSpacing: 2 }}>{txt}</div>
+    );
+  };
+  const half = (src: string, gray: boolean) => (
+    <div style={{ flex: 1, overflow: "hidden", position: "relative" }}>
+      <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${drift})`,
+        filter: gray ? "grayscale(0.9) sepia(0.2) contrast(1.1)" : "none" }} />
+    </div>
+  );
+  return (
+    <AbsoluteFill style={{ flexDirection: "row" }}>
+      {half(split.left.src, true)}
+      <div style={{ width: 0 }} />
+      {half(split.right.src, false)}
+      <div style={{ position: "absolute", left: width / 2 - 3, top: 0, width: 6, height: `${wipe * 100}%`, background: C.badge,
+        boxShadow: `0 0 24px ${C.badge}` }} />
+      {label(split.left.label, "l", 0.35)}
+      {label(split.right.label, "r", 0.55)}
+    </AbsoluteFill>
+  );
+};
+
+/** Decision card: items tick in with drawn check/cross marks. */
+export const Checklist: React.FC<{ list: z.infer<typeof ChecklistS> }> = ({ list }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = frame / fps;
+  const card = spring({ frame, fps, config: { damping: 18, stiffness: 120 } });
+  return (
+    <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
+      <div style={{ minWidth: 960, maxWidth: 1500, marginBottom: 120, background: "rgba(12,14,18,0.92)", border: "1px solid rgba(255,255,255,0.08)", borderRadius: 18,
+        padding: "60px 76px", transform: `translateY(${(1 - card) * 60}px)`, opacity: card, boxShadow: "0 40px 90px rgba(0,0,0,0.6)" }}>
+        <div style={{ fontFamily: oswald, fontWeight: 700, fontSize: 76, color: C.badge, textTransform: "uppercase",
+          letterSpacing: 2, marginBottom: 26 }}>{list.title}</div>
+        {list.items.map((it, i) => {
+          const p = interpolate(t - it.at, [0, 0.35], [0, 1], { easing: expoOut, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+          const draw = interpolate(t - it.at - 0.1, [0, 0.3], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+          return (
+            <div key={i} style={{ display: "flex", alignItems: "center", gap: 34, margin: "26px 0", opacity: p,
+              transform: `translateX(${(1 - p) * -30}px)` }}>
+              <svg width={76} height={76} viewBox="0 0 58 58">
+                <circle cx={29} cy={29} r={26} fill="none" stroke={it.ok ? C.ok : C.bad} strokeWidth={4} />
+                {it.ok ? (
+                  <path d="M16 30 L26 40 L43 20" fill="none" stroke={C.ok} strokeWidth={6} strokeLinecap="round"
+                    strokeDasharray={50} strokeDashoffset={50 * (1 - draw)} />
+                ) : (
+                  <path d="M19 19 L39 39 M39 19 L19 39" fill="none" stroke={C.bad} strokeWidth={6} strokeLinecap="round"
+                    strokeDasharray={60} strokeDashoffset={60 * (1 - draw)} />
+                )}
+              </svg>
+              <div style={{ fontFamily: `${telugu}, ${inter}`, fontWeight: 700, fontSize: 60, color: "#F1F5F9" }}>{it.text}</div>
+            </div>
+          );
+        })}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+/** Telugu captions: 3-word chunks from the narration's word timings, active word in yellow. */
+export const Captions: React.FC<{ words: z.infer<typeof Word>[] }> = ({ words }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = frame / fps;
+  if (!words.length) return null;
+  const chunks: z.infer<typeof Word>[][] = [];
+  for (const w of words) {
+    const cur = chunks[chunks.length - 1];
+    if (cur && cur.length < 3 && w.t - cur[cur.length - 1].e < 0.5) cur.push(w);
+    else chunks.push([w]);
+  }
+  const chunk = chunks.find((c, i) => t >= c[0].t && t < (chunks[i + 1]?.[0].t ?? c[c.length - 1].e + 0.4));
+  if (!chunk) return null;
+  return (
+    <div style={{ position: "absolute", bottom: 64, width: "100%", textAlign: "center", fontFamily: telugu, fontWeight: 700,
+      fontSize: 54, color: "#fff", textShadow: "0 3px 0 #000, 0 0 18px rgba(0,0,0,0.9)" }}>
+      {chunk.map((w, i) => (
+        <span key={i} style={{ color: t >= w.t && t < w.e + 0.05 ? C.badge : "#fff", margin: "0 10px" }}>{w.w}</span>
+      ))}
+    </div>
+  );
+};
+
+/** Chapter break: big number, a yellow rule that draws on, the title rising in. ~2 s, no voice. */
+export const ChapterCard: React.FC<{ chapter: z.infer<typeof ChapterS>; duration: number }> = ({ chapter, duration }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const inn = spring({ frame: frame - 4, fps, config: { damping: 20, stiffness: 110 } });
+  const rule = interpolate(frame, [6, 6 + fps * 0.6], [0, 1], { easing: expoOut, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const out = interpolate(frame, [duration - fps * 0.35, duration], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", opacity: out }}>
+      <div style={{ fontFamily: oswald, fontWeight: 700, fontSize: 260, lineHeight: 1, color: "rgba(250,204,21,0.12)",
+        position: "absolute", transform: `scale(${0.9 + 0.1 * inn})` }}>{String(chapter.number).padStart(2, "0")}</div>
+      {chapter.kicker && (
+        <div style={{ fontFamily: oswald, fontWeight: 600, fontSize: 38, letterSpacing: 10, color: C.badge,
+          opacity: inn, transform: `translateY(${(1 - inn) * 20}px)`, marginBottom: 18 }}>{chapter.kicker.toUpperCase()}</div>
+      )}
+      <div style={{ width: 520 * rule, height: 5, background: C.badge, borderRadius: 3, marginBottom: 30 }} />
+      <div style={{ fontFamily: `${telugu}, ${oswald}`, fontWeight: 700, fontSize: 92, color: "#F8FAFC", textAlign: "center",
+        maxWidth: 1500, opacity: inn, transform: `translateY(${(1 - inn) * 40}px)` }}>{chapter.title}</div>
+    </AbsoluteFill>
+  );
+};

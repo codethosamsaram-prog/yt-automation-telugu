@@ -1,0 +1,308 @@
+"""Real photos from free, keyless archives: no AI quota, so a run never falls back to placeholder cards.
+
+    python -m pipeline.archive "SR-71 Blackbird flight"            # candidates + numbered contact sheet
+    python -m pipeline.archive "SR-71 Blackbird flight" --source nasa
+
+Sources, all free and keyless:
+  wikimedia : Wikimedia Commons (public domain / CC BY / CC BY-SA only, reuses ytauto.visuals._commons rules)
+  nasa      : NASA Image and Video Library (images-api.nasa.gov), generally public domain
+  openverse : Openverse (api.openverse.org), filtered to licences allowing commercial use + modification
+
+Stage 1 (Claude) runs the CLI, LOOKS at the contact sheet and writes the chosen file into the scene
+("image": "<path>"). A scene that only has "search" gets candidate #1 automatically (fetch()).
+Every candidate is cached in cache/archive/<slug>/ with its credit, so re-runs cost nothing.
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import io
+import json
+import re
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+import requests
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = Path(__file__).resolve().parent.parent.parent
+sys.path.insert(0, str(ROOT))
+from ytauto import settings  # noqa: E402
+
+CACHE = ROOT / "cache" / "archive"
+UA = {"User-Agent": settings.USER_AGENT}
+MIN_W, MIN_H = 1100, 600
+OK_LICENSES = ("public domain", "pd", "cc0", "cc by", "cc-by", "no restrictions", "by", "by-sa")
+
+
+def _get(url: str, **kw) -> requests.Response:
+    """GET that honours 429 Retry-After (Wikimedia rate-limits bursts) instead of failing the source."""
+    import time
+    timeout = kw.pop("timeout", 40)
+    for attempt in range(4):
+        r = requests.get(url, timeout=timeout, headers=UA, **kw)
+        if r.status_code != 429:
+            r.raise_for_status()
+            return r
+        time.sleep(min(20.0, float(r.headers.get("Retry-After") or 2 ** (attempt + 1))))
+    r.raise_for_status()
+    return r
+
+
+STOP = {"the", "a", "an", "of", "in", "on", "at", "and", "to", "for", "with", "from", "by"}
+JUNK = re.compile(r"anniversar|festival|celebrat|ceremony|commemorat|logo|poster|exhibit|visitor|"
+                  r"event|reunion|lecture|panel|award|portrait of|selfie|stamp|coin|model kit|toy", re.I)
+
+
+def score(c: dict, query: str) -> float:
+    """Relevance: query words in the title (full weight) or description (half), minus event/junk photos.
+    Wikimedia gets a small bonus: it's the best archive for history; NASA's search ranks by recency."""
+    words = [w for w in re.findall(r"[a-z0-9]+", query.lower()) if w not in STOP]
+    title, desc = c["title"].lower(), c.get("desc", "").lower()
+    hit = sum(1.0 if w in title else 0.5 if w in desc else 0 for w in words) / max(1, len(words))
+    junk = 0.7 if JUNK.search(title) or JUNK.search(desc[:300]) else 0
+    return hit - junk + (0.15 if c.get("provider") == "wikimedia" else 0) - 0.01 * c.get("rank", 0)
+
+
+def _slug(query: str, source: str) -> str:
+    base = re.sub(r"[^a-z0-9]+", "-", query.lower()).strip("-")[:48]
+    return f"{base}-{source}-{hashlib.md5(query.encode()).hexdigest()[:6]}"
+
+
+def _clean(html: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", html or "")).strip()
+
+
+# ---------- sources: each returns [{url, w, h, title, license, author, source_url, provider}] ----------
+
+def wikimedia(query: str, n: int) -> list[dict]:
+    r = _get("https://commons.wikimedia.org/w/api.php", params={
+        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+        "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": 30, "prop": "imageinfo",
+        "iiprop": "url|size|extmetadata|mime", "iiurlwidth": 2400})
+    r.raise_for_status()
+    out = []
+    for p in sorted(r.json().get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99)):
+        ii = (p.get("imageinfo") or [{}])[0]
+        meta = ii.get("extmetadata", {})
+        lic = _clean(meta.get("LicenseShortName", {}).get("value", ""))
+        low = lic.lower()
+        if ii.get("mime") not in ("image/jpeg", "image/png"):
+            continue
+        if not any(low.startswith(ok) for ok in OK_LICENSES[:5]) or "nc" in low.replace(" ", "-").split("-") \
+                or "nd" in low.replace(" ", "-").split("-"):
+            continue
+        full = ii.get("thumburl") or ii["url"]
+        out.append({"url": full, "preview": full.replace("/2400px-", "/480px-"),
+                    "w": ii.get("width", 0), "h": ii.get("height", 0),
+                    "title": p["title"].removeprefix("File:"), "license": lic,
+                    "author": _clean(meta.get("Artist", {}).get("value", ""))[:80] or "Unknown",
+                    "source_url": ii.get("descriptionurl", ""), "provider": "wikimedia"})
+    return out[: n * 2]
+
+
+def nasa(query: str, n: int) -> list[dict]:
+    r = _get("https://images-api.nasa.gov/search", params={"q": query, "media_type": "image", "page_size": 40})
+    r.raise_for_status()
+    out = []
+    items = [(item, (item.get("data") or [{}])[0]) for item in r.json().get("collection", {}).get("items", [])]
+    items.sort(key=lambda it: -score({"title": it[1].get("title", ""), "desc": it[1].get("description", "")[:400], "provider": "nasa"}, query))
+    def manifest(nid: str) -> list[str]:  # ~orig / ~large / ~medium / ~thumb renditions
+        try:
+            assets = requests.get(f"https://images-api.nasa.gov/asset/{nid}", timeout=30, headers=UA).json()
+            return [a["href"].replace("http://", "https://") for a in assets["collection"]["items"]]
+        except Exception:  # noqa: BLE001
+            return []
+    items = [(item, d) for item, d in items[: n * 2] if d.get("nasa_id")]
+    with ThreadPoolExecutor(6) as ex:
+        manifests = list(ex.map(lambda it: manifest(it[1]["nasa_id"]), items))
+    for (item, d), hrefs in zip(items, manifests):
+        nid = d["nasa_id"]
+        pick = next((h for tag in ("~large.jpg", "~orig.jpg", "~medium.jpg") for h in hrefs if h.endswith(tag)), None)
+        if not pick:
+            continue
+        prev = next((h for tag in ("~small.jpg", "~thumb.jpg", "~medium.jpg") for h in hrefs if h.endswith(tag)), pick)
+        out.append({"url": pick, "preview": prev, "w": 0, "h": 0, "title": d.get("title", nid),
+                    "license": "Public domain (NASA)", "author": d.get("photographer") or d.get("center") or "NASA",
+                    "source_url": f"https://images.nasa.gov/details/{nid}", "provider": "nasa",
+                    "desc": _clean(d.get("description", ""))[:400]})
+    return out
+
+
+def openverse(query: str, n: int) -> list[dict]:
+    r = _get("https://api.openverse.org/v1/images/", timeout=20, params={
+        "q": query, "license_type": "commercial,modification", "aspect_ratio": "wide", "size": "large",
+        "page_size": 20, "mature": "false"})
+    r.raise_for_status()
+    out = []
+    for it in r.json().get("results", []):
+        lic = f"CC {it.get('license', '').upper()} {it.get('license_version') or ''}".strip()
+        if it.get("license") in ("pdm", "cc0"):
+            lic = "Public domain" if it["license"] == "pdm" else "CC0"
+        out.append({"url": it["url"], "preview": it.get("thumbnail") or it["url"], "w": it.get("width") or 0, "h": it.get("height") or 0,
+                    "title": it.get("title") or "untitled", "license": lic, "author": it.get("creator") or "Unknown",
+                    "source_url": it.get("foreign_landing_url", ""), "provider": "openverse"})
+    return out[: n * 2]
+
+
+SOURCES = {"wikimedia": wikimedia, "nasa": nasa, "openverse": openverse}
+
+
+# ---------- download, filter, cache ----------
+
+def _fits(w: int, h: int) -> bool:
+    return w >= MIN_W and h >= MIN_H and 1.05 <= w / h <= 2.4  # landscape, no panoramas, big enough for 1080p
+
+
+def _rel(p: Path) -> str:
+    return str(p.relative_to(ROOT)).replace("\\", "/")
+
+
+def _download_full(c: dict, dst: Path) -> bool:
+    try:
+        im = Image.open(io.BytesIO(_get(c["url"], timeout=90).content))
+        im.load()
+    except Exception:  # noqa: BLE001
+        return False
+    w, h = im.size
+    if not _fits(w, h):
+        return False
+    im = im.convert("RGB")
+    if w > 2600:
+        im = im.resize((2600, round(h * 2600 / w)), Image.LANCZOS)
+    im.save(dst, quality=92)
+    return True
+
+
+def _download_preview(c: dict, dst: Path) -> dict | None:
+    try:
+        im = Image.open(io.BytesIO(_get(c.get("preview") or c["url"], timeout=40).content))
+        im.load()
+    except Exception:  # noqa: BLE001
+        return None
+    if im.width / max(1, im.height) < 1.0:  # a portrait can't fill a landscape frame
+        return None
+    im = im.convert("RGB")
+    im.thumbnail((640, 640))
+    im.save(dst, quality=85)
+    return {**c, "preview_file": _rel(dst), "file": None}
+
+
+def key(c: dict) -> str:
+    """Identity of a candidate for 'already used in this video'."""
+    return c.get("preview_file") or c["file"]
+
+
+def full(c: dict) -> str | None:
+    """Full-resolution file for a candidate: downloaded on first use, cached next to its preview.
+    None if it's unavailable or too small for 1080p."""
+    if c.get("file") and (ROOT / c["file"]).exists():
+        return c["file"]
+    prev = ROOT / c["preview_file"]
+    dst = prev.with_name(prev.stem + "_full.jpg")
+    if dst.exists() or _download_full(c, dst):
+        c["file"] = _rel(dst)
+        return c["file"]
+    return None
+
+
+def search(query: str, n: int = 8, sources: list[str] | None = None) -> list[dict]:
+    """Up to n candidates as small previews, best-scored first across sources. Cached per query."""
+    sources = sources or list(SOURCES)
+    folder = CACHE / _slug(query, "+".join(sources))
+    index = folder / "candidates.json"
+    if index.exists():
+        return json.loads(index.read_text(encoding="utf-8"))
+    folder.mkdir(parents=True, exist_ok=True)
+    with ThreadPoolExecutor(len(sources)) as ex:
+        results = {}
+        for name, fut in [(s, ex.submit(SOURCES[s], query, n)) for s in sources]:
+            try:
+                results[name] = fut.result()
+            except Exception as exc:  # noqa: BLE001
+                print(f"[archive] {name}: {type(exc).__name__} {str(exc)[:100]}")
+                results[name] = None
+    failed = [name for name in sources if results[name] is None]
+    for name in sources:
+        for rank, c in enumerate(results[name] or []):
+            c["rank"] = rank
+    queue, seen = [], set()
+    for c in sorted((c for name in sources for c in results[name] or []), key=lambda c: -score(c, query)):
+        k = re.sub(r"\.(jpe?g|png|tiff?)$", "", c["title"].lower()).strip()  # same file mirrored on 2 sources
+        if k in seen or (c["w"] and not _fits(c["w"], c["h"])):  # size known from the API: skip before downloading
+            continue
+        seen.add(k)
+        queue.append(c)
+    picked: list[dict] = []
+    with ThreadPoolExecutor(3) as ex:  # upload.wikimedia.org 429s bursts
+        futs = [ex.submit(_download_preview, c, folder / f"{i:02d}.jpg") for i, c in enumerate(queue[: n + 4])]
+        for f in futs:
+            got = f.result()
+            if got and len(picked) < n:
+                picked.append(got)
+    for i, c in enumerate(picked, 1):
+        c["n"] = i
+    # Always cache a non-empty result, even if a source was down: a `pick` refers to the contact sheet
+    # someone looked at, so the render must see exactly the same candidate list.
+    if picked:
+        index.write_text(json.dumps(picked, ensure_ascii=False, indent=1), encoding="utf-8")
+    if failed:
+        print(f"[archive] note: {', '.join(failed)} unavailable for {query!r}; cached what the others returned")
+    return picked
+
+
+def fetch(query: str, used: set[str] | None = None, sources: list[str] | None = None) -> dict:
+    """The best candidate not yet used in this video whose full-size photo passes the size check.
+    Tries a shorter query before giving up."""
+    used = used if used is not None else set()
+    words = query.split()
+    for q in dict.fromkeys([query, " ".join(words[:3]), " ".join(words[:2])]):
+        for c in search(q, sources=sources):
+            if key(c) not in used and full(c):
+                used.add(key(c))
+                return c
+    raise LookupError(f"no archive photo for {query!r}")
+
+
+def credit_line(c: dict) -> str:
+    return f"{c['title']} - {c['author']} ({c['license']}) via {c['provider']}: {c['source_url']}"
+
+
+def contact_sheet(cands: list[dict], out: Path) -> Path:
+    tw, th, cols = 480, 270, 4
+    rows = max(1, -(-len(cands) // cols))
+    sheet = Image.new("RGB", (cols * tw, rows * th), (12, 12, 12))
+    d = ImageDraw.Draw(sheet)
+    try:
+        font = ImageFont.truetype("arialbd.ttf", 34)
+    except OSError:
+        font = ImageFont.load_default()
+    for i, c in enumerate(cands):
+        im = Image.open(ROOT / (c.get("preview_file") or c["file"])).convert("RGB")
+        im.thumbnail((tw - 6, th - 6))
+        x, y = (i % cols) * tw, (i // cols) * th
+        sheet.paste(im, (x + (tw - im.width) // 2, y + (th - im.height) // 2))
+        d.rectangle([x + 6, y + 6, x + 66, y + 50], fill=(250, 204, 21))
+        d.text((x + 16, y + 8), str(c["n"]), font=font, fill=(0, 0, 0))
+    sheet.save(out, quality=85)
+    return out
+
+
+if __name__ == "__main__":
+    if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
+        sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("query")
+    ap.add_argument("--n", type=int, default=8)
+    ap.add_argument("--source", action="append", choices=list(SOURCES))
+    a = ap.parse_args()
+    cands = search(a.query, a.n, a.source)
+    for c in cands:
+        print(f"#{c['n']} {key(c)}  {c['w']}x{c['h']}  [{c['provider']}] {c['title'][:70]} ({c['license']})")
+    if cands:
+        sheet = contact_sheet(cands, CACHE / f"{_slug(a.query, '+'.join(a.source or SOURCES))}.sheet.jpg")
+        print(f"[sheet] {sheet}")
+    else:
+        print("[archive] nothing usable; try a broader query")

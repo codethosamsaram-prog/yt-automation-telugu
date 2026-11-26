@@ -1,0 +1,201 @@
+{
+  "date": "20261124",
+  "started": "2026-11-24T23:59:57+05:30",
+  "events": [
+    {
+      "t": "2026-11-24T23:59:57+05:30",
+      "step": "validate",
+      "msg": "8 beats, 84 words, visuals {'ai_video': 1, 'ai_image': 5, 'stock_video': 2}"
+    },
+    {
+      "t": "2026-11-25T00:00:14+05:30",
+      "step": "voice",
+      "msg": "voice cloning unavailable (HF ZeroGPU daily quota used up (it is shared by every Space)); narrating the whole video with edge-tts instead"
+    },
+    {
+      "t": "2026-11-25T00:00:54+05:30",
+      "step": "voice",
+      "msg": "8 beats via ['edge-tts'], 47.5s, 84 caption words (pauses 0.2s / chapter 0.55s)"
+    },
+    {
+      "t": "2026-11-25T00:01:14+05:30",
+      "step": "visuals",
+      "msg": "beat 0 ai_video -> card (image) after: cloudflare: RuntimeError cloudflare daily free neurons used up (429); hf: NoMedia HF token lacks the 'Make calls to Inference Providers' permission (403); zerogpu-aoti/wan2-2-fp8da-aoti-faster: AppError You have exceeded your ZeroGPU runs limit. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU qu"
+    },
+    {
+      "t": "2026-11-25T00:01:23+05:30",
+      "step": "visuals",
+      "msg": "beat 1 ai_image -> card (image) after: cloudflare: RuntimeError cloudflare daily free neurons used up (429); hf: NoMedia HF token lacks the 'Make calls to Inference Providers' permission (403)"
+    },
+    {
+      "t": "2026-11-25T00:01:27+05:30",
+      "step": "visuals",
+      "msg": "beat 2 stock_video -> pixabay (video) after: PEXELS_API_KEY not set"
+    },
+    {
+      "t": "2026-11-25T00:01:36+05:30",
+      "step": "visuals",
+      "msg": "beat 3 ai_image -> card (image) after: cloudflare: RuntimeError cloudflare daily free neurons used up (429); hf: NoMedia HF token lacks the 'Make calls to Inference Providers' permission (403)"
+    },
+    {
+      "t": "2026-11-25T00:01:39+05:30",
+      "step": "visuals",
+      "msg": "beat 4 stock_video -> pixabay (video) after: PEXELS_API_KEY not set"
+    },
+    {
+      "t": "2026-11-25T00:01:49+05:30",
+      "step": "visuals",
+      "msg": "beat 5 ai_image -> card (image) after: cloudflare: RuntimeError cloudflare daily free neurons used up (429); hf: NoMedia HF token lacks the 'Make calls to Inference Providers' permission (403)"
+    },
+    {
+      "t": "2026-11-25T00:01:57+05:30",
+      "step": "visuals",
+      "msg": "beat 6 ai_image -> card (image) after: cloudflare: RuntimeError cloudflare daily free neurons used up (429); hf: NoMedia HF token lacks the 'Make calls to Inference Providers' permission (403)"
+    },
+    {
+      "t": "2026-11-25T00:02:07+05:30",
+      "step": "visuals",
+      "msg": "beat 7 ai_image -> card (image) after: cloudflare: RuntimeError cloudflare daily free neurons used up (429); hf: NoMedia HF token lacks the 'Make calls to Inference Providers' permission (403)"
+    },
+    {
+      "t": "2026-11-25T00:02:07+05:30",
+      "step": "visuals",
+      "msg": "8 visuals: {'card': 6, 'pixabay': 2}",
+      "providers": {
+        "card": 6,
+        "pixabay": 2
+      }
+    },
+    {
+      "t": "2026-11-25T00:02:18+05:30",
+      "step": "render",
+      "msg": "14 shots from 8 beats (2.8-5.5s each)"
+    },
+    {
+      "t": "2026-11-25T00:03:08+05:30",
+      "step": "render",
+      "msg": "final video final_video.mp4: 16.4 MB, music=warm_mystery_piano.wav, sfx cues=12"
+    },
+    {
+      "t": "2026-11-25T00:03:18+05:30",
+      "step": "thumbnail",
+      "msg": "no AI thumbnail (cloudflare: cloudflare daily free neurons used up (429); hf_image: HF token lacks the 'Make calls to Inference Providers' permission (403)); using a beat image"
+    },
+    {
+      "t": "2026-11-25T00:03:18+05:30",
+      "step": "thumbnail",
+      "msg": "thumbnail.jpg 143 KB, text 'మిసైల్ ఓడిపోయింది'"
+    },
+    {
+      "t": "2026-11-25T00:03:20+05:30",
+      "step": "verify",
+      "msg": "ok: 47.53s, 16.4 MB, mean -17.5 dB",
+      "report": {
+        "duration": 47.53,
+        "size_mb": 16.4,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "2560153"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "r_frame_rate": "0/0",
+          "bit_rate": "192202"
+        },
+        "mean_volume_db": -17.5,
+        "problems": []
+      }
+    },
+    {
+      "t": "2026-11-25T00:03:24+05:30",
+      "step": "qa",
+      "msg": "FAILED: a_no_wikimedia=ok, a_no_placeholder_cards=FAIL, b_shot_lengths=ok, b_motion=ok, c_loudness=ok, c_music_present=FAIL, d_tts_text_clean=ok; -15.1 LUFS, voice -28.4 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "duration": 47.53,
+        "voice_engines": [
+          "edge-tts"
+        ],
+        "providers": [
+          "card",
+          "pixabay"
+        ],
+        "shots": 14,
+        "checks": {
+          "a_no_wikimedia": {
+            "pass": true,
+            "beats": []
+          },
+          "a_no_placeholder_cards": {
+            "pass": false,
+            "beats": [
+              0,
+              1,
+              3,
+              5,
+              6,
+              7
+            ]
+          },
+          "b_shot_lengths": {
+            "pass": true,
+            "range_s": [
+              2.84,
+              5.53
+            ],
+            "out_of_range": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -15.1,
+            "lra_lu": 1.0,
+            "true_peak_dbfs": -3.1
+          },
+          "c_music_present": {
+            "pass": false,
+            "voice_db": -43.4,
+            "music_db": -15.0,
+            "voice_over_music_db": -28.4,
+            "pauses": {
+              "speech_db": -14.0,
+              "pause_db": -39.1,
+              "voice_over_music_db": 25.1
+            }
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": false,
+        "frames": [
+          "qa_frame_1.png @ 4.0s",
+          "qa_frame_2.png @ 11.9s",
+          "qa_frame_3.png @ 19.8s",
+          "qa_frame_4.png @ 27.7s",
+          "qa_frame_5.png @ 35.6s",
+          "qa_frame_6.png @ 43.6s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2026-11-25T00:03:24+05:30",
+      "step": "qa",
+      "msg": "not uploading: fix what output/qa/report.json flags and re-run (see CLAUDE.md, QA loop)"
+    }
+  ],
+  "status": "qa_failed",
+  "topic": "SR-71 Blackbird outrunning missiles",
+  "title": "మిసైల్ కంటే వేగంగా పారిపోయిన విమానం! | The Spy Plane That Outran Missiles"
+}

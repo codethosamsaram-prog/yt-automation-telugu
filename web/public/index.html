@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f0f12">
+<title>Voice Recorder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0f0f12; --card:#1a1a20; --line:#2a2a33; --text:#f2f2f5; --dim:#9a9aa8; --red:#e5484d; --green:#30a46c; --blue:#3e63dd; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body { margin:0; background:var(--bg); color:var(--text); font-family:Inter,system-ui,sans-serif; }
+  body { min-height:100dvh; display:flex; flex-direction:column; padding:max(12px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom)); }
+  header { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+  header h1 { font-size:15px; font-weight:600; color:var(--dim); margin:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  #count { font-weight:800; font-size:15px; white-space:nowrap; }
+  .bar { height:6px; background:var(--line); border-radius:3px; margin:10px 0 4px; overflow:hidden; }
+  .bar i { display:block; height:100%; background:var(--green); width:0; transition:width .3s; }
+  #dots { display:flex; flex-wrap:wrap; gap:4px; margin:8px 0 14px; }
+  #dots b { width:14px; height:14px; border-radius:4px; background:var(--line); cursor:pointer; }
+  #dots b.done { background:var(--green); } #dots b.cur { outline:2px solid #fff; outline-offset:1px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px 16px; flex:1; display:flex; flex-direction:column; gap:14px; min-height:0; }
+  #chap { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); }
+  #roman { font-size:clamp(22px,6.5vw,30px); line-height:1.35; font-weight:600; }
+  #te { font-family:"Noto Sans Telugu",sans-serif; font-size:clamp(16px,4.6vw,20px); line-height:1.6; color:var(--dim); }
+  #state { font-size:14px; color:var(--dim); min-height:20px; margin-top:auto; }
+  .controls { display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:12px; margin:16px 0 10px; }
+  .side { display:flex; gap:8px; } .side.r { justify-content:flex-end; }
+  button { font:inherit; border:0; color:var(--text); cursor:pointer; }
+  .sm { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; font-size:15px; min-width:48px; }
+  .sm:disabled { opacity:.35; }
+  #rec { width:96px; height:96px; border-radius:50%; background:var(--red); box-shadow:0 0 0 6px #e5484d33; display:grid; place-items:center; }
+  #rec span { width:34px; height:34px; border-radius:50%; background:#fff; transition:all .15s; }
+  #rec.on { animation:pulse 1.2s infinite; } #rec.on span { border-radius:6px; width:30px; height:30px; }
+  @keyframes pulse { 50% { box-shadow:0 0 0 16px #e5484d22; } }
+  #timer { text-align:center; font-variant-numeric:tabular-nums; color:var(--dim); font-size:14px; height:18px; }
+  #make { width:100%; padding:16px; border-radius:14px; background:var(--green); font-size:17px; font-weight:800; }
+  #make:disabled { background:var(--line); color:var(--dim); }
+  .msg { flex:1; display:grid; place-items:center; text-align:center; padding:24px; font-size:18px; line-height:1.5; }
+</style>
+</head>
+<body>
+<header><h1 id="title">Loading…</h1><div id="count"></div></header>
+<div class="bar"><i id="prog"></i></div>
+<div id="dots"></div>
+<div class="card">
+  <div id="chap"></div>
+  <div id="roman"></div>
+  <div id="te"></div>
+  <div id="state"></div>
+</div>
+<div class="controls">
+  <div class="side"><button class="sm" id="prev" aria-label="Previous line">◀</button><button class="sm" id="play" aria-label="Play take">▶︎</button></div>
+  <button id="rec" aria-label="Record"><span></span></button>
+  <div class="side r"><button class="sm" id="redo" aria-label="Retake">↺</button><button class="sm" id="next" aria-label="Next line">▶</button></div>
+</div>
+<div id="timer"></div>
+<button id="make" disabled>Make my video</button>
+
+<script>
+const q = new URLSearchParams(location.search), D = q.get("d"), K = q.get("k");
+const api = (p, extra = "") => `/api/${p}?d=${D}&k=${K}${extra}`;
+const $ = (id) => document.getElementById(id);
+let B = null, cur = 0, stream = null, rec = null, chunks = [], recIdx = 0, t0 = 0, tick = null, last = {}, lock = null;
+
+function fail(msg) { document.body.innerHTML = `<div class="msg">${msg}</div>`; }
+
+async function load() {
+  if (!D || !K) return fail("Open the recorder from the link in your email.");
+  const r = await fetch(api("board"));
+  const j = await r.json();
+  if (!r.ok) return fail(j.error || "Could not load the script.");
+  B = j;
+  $("title").textContent = B.title;
+  cur = Math.max(0, B.beats.findIndex((b) => !b.done));
+  if (B.beats.every((b) => b.done)) cur = 0;
+  render();
+}
+
+function render() {
+  const b = B.beats[cur], n = B.beats.length, done = B.beats.filter((x) => x.done).length;
+  $("count").textContent = `${done}/${n}`;
+  $("prog").style.width = `${(done / n) * 100}%`;
+  $("dots").innerHTML = B.beats.map((x, i) => `<b class="${x.done ? "done" : ""} ${i === cur ? "cur" : ""}" data-i="${i}"></b>`).join("");
+  $("chap").textContent = `Line ${cur + 1} · ${B.chapters?.[b.chapter]?.title || B.chapters?.[b.chapter] || ""}`;
+  $("roman").textContent = b.roman || b.text;
+  $("te").textContent = b.roman ? b.text : "";
+  $("state").textContent = b.done ? "✓ Recorded. Tap ↺ to redo, or go to the next line." : "Tap the red button and read the line.";
+  $("prev").disabled = cur === 0; $("next").disabled = cur === n - 1;
+  $("play").disabled = !last[cur]; $("redo").disabled = !b.done;
+  $("make").disabled = done < n;
+  $("make").textContent = done < n ? `Make my video (${n - done} lines left)` : "✅ Make my video";
+}
+
+async function mic() {
+  if (stream) return stream;
+  stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: true, channelCount: 1 } });
+  return stream;
+}
+const mime = () => ["audio/webm;codecs=opus", "audio/webm", "audio/mp4"].find((m) => window.MediaRecorder && MediaRecorder.isTypeSupported(m)) || "";
+
+async function toggle() {
+  if (rec && rec.state === "recording") return rec.stop();
+  try { await mic(); } catch { $("state").textContent = "⚠️ Allow the microphone (tap the lock icon in the address bar)."; return; }
+  try { lock = await navigator.wakeLock?.request("screen"); } catch {}
+  chunks = []; recIdx = cur;
+  rec = new MediaRecorder(stream, mime() ? { mimeType: mime() } : undefined);
+  rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+  rec.onstop = save;
+  rec.start();
+  t0 = Date.now(); $("rec").classList.add("on"); $("state").textContent = "🔴 Recording… tap again when you finish the line.";
+  tick = setInterval(() => ($("timer").textContent = ((Date.now() - t0) / 1000).toFixed(1) + " s"), 100);
+}
+
+async function save() {
+  clearInterval(tick); $("rec").classList.remove("on"); $("timer").textContent = "";
+  const i = recIdx, blob = new Blob(chunks, { type: rec.mimeType || "audio/webm" });
+  if (Date.now() - t0 < 700) { $("state").textContent = "Too short — tap and read the whole line."; return; }
+  last[i] = blob;
+  $("state").textContent = "Saving…";
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const r = await fetch(api("take", `&i=${i}`), { method: "POST", headers: { "Content-Type": blob.type }, body: blob });
+      if (!r.ok) throw new Error((await r.json()).error);
+      B.beats[i].done = true;
+      if (i === cur && cur < B.beats.length - 1) cur++;
+      render();
+      return;
+    } catch (e) { $("state").textContent = `Retrying… (${e.message || "network"})`; await new Promise((r) => setTimeout(r, 1500)); }
+  }
+  $("state").textContent = "⚠️ Could not save. Check your internet and record this line again.";
+}
+
+async function make() {
+  $("make").disabled = true; $("make").textContent = "Starting…";
+  const r = await fetch(api("done"), { method: "POST" });
+  const j = await r.json();
+  if (!r.ok) { $("make").disabled = false; $("make").textContent = "⚠️ " + (j.error || "Failed, tap to retry"); return; }
+  lock?.release?.();
+  fail(`✅ Done! ${j.lines} lines sent.<br><br>The cloud is making your video now.<br>You'll get an email when it's ready to review (about 1–2 hours).`);
+}
+
+$("rec").onclick = toggle;
+$("prev").onclick = () => { if (cur > 0) { cur--; render(); } };
+$("next").onclick = () => { if (cur < B.beats.length - 1) { cur++; render(); } };
+$("redo").onclick = () => toggle();
+$("play").onclick = () => last[cur] && new Audio(URL.createObjectURL(last[cur])).play();
+$("dots").onclick = (e) => { const i = e.target.dataset?.i; if (i !== undefined && !(rec && rec.state === "recording")) { cur = +i; render(); } };
+$("make").onclick = make;
+load();
+</script>
+</body>
+</html>
