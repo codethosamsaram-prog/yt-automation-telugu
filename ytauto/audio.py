@@ -582,7 +582,7 @@ def krishna_flute(path: Path, seconds: float = 120, seed: int = 8) -> Path:
 
 
 MOODS = {  # storyboard "music" -> (track, musicVolume in pauses, duck multiplier under the voice)
-    "krishna_flute": ("krishna_flute", 0.24, 0.5),  # swells in the pauses, steps back under the voice
+    "krishna_flute": ("krishna_flute", 0.19, 0.5),  # swells in the pauses, steps back under the voice (0.24 sat too close to the human voice)
     "pleasant_storytelling": ("pleasant_storytelling", 0.14, 0.45),
     "warm_mystery_piano": ("warm_mystery_piano", 0.14, 0.45),
 }

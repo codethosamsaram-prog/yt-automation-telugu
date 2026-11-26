@@ -193,6 +193,8 @@ def _motion_sfx_times(props: dict[str, Any]) -> list[tuple[float, str]]:
         ats += [r.get("at", 0.4) for r in (s.get("map") or {}).get("routes", [])]
         ats += [it["at"] for it in (s.get("checklist") or {}).get("items", [])]
         ats += [(s.get("split") or {}).get("at", 0.3)] if s.get("split") else []
+        # AI-scene shots: keyword labels pop (ui_pop) and archive insets slide in (paper_slide)
+        ats += [sh.get("from", 0) / fps for sh in s.get("shots") or [] if sh.get("label") or sh.get("inset")]
         out += [(t + a, "fx") for a in ats]
     return out
 

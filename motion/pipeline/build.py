@@ -185,7 +185,11 @@ def _voice(i: int, text: str, reveal: bool, work: Path, take: str | None = None)
     wav.replace(raw)
     if take:  # a human take: bring every line to the same loudness first (mic distance varies line to line)
         rnn = str(ROOT / "assets" / "rnnoise" / "cb.rnnn").replace("\\", "/").replace(":", "\\:")
-        chain = (f"volume={_take_gain(raw):.1f}dB,arnndn=m='{rnn}':mix=0.95,afftdn=nr=6:nf=-55,"
+        # arnndn spits a full-scale burst into the last ~30 ms at end of stream (some lengths only), which
+        # forced the final loudnorm into dynamic mode: pad 0.5 s of silence first, trim back right after
+        take_s = len(audio._read(raw)) / audio.SR
+        chain = (f"volume={_take_gain(raw):.1f}dB,apad=pad_dur=0.5,arnndn=m='{rnn}':mix=0.95,"
+                 f"atrim=duration={take_s:.4f},afftdn=nr=6:nf=-55,"
                  # soft downward gate: room tone between words drops ~20 dB, words untouched
                  "agate=threshold=0.012:ratio=2.5:range=0.1:attack=4:release=180,"
                  # trim dead air at both ends, keep a short natural lead-in / tail
@@ -198,7 +202,7 @@ def _voice(i: int, text: str, reveal: bool, work: Path, take: str | None = None)
                  # a whisper of room so it isn't bone-dry. Replaces the generic studio chain for human takes.
                  "equalizer=f=180:t=q:w=1.0:g=2,highshelf=f=8000:g=3,"
                  "acompressor=threshold=-24dB:ratio=4:attack=5:release=120:makeup=3,"
-                 "aecho=0.9:0.4:22:0.05,alimiter=limit=0.89:level=disabled")
+                 "aecho=1.0:0.95:22:0.05,alimiter=limit=0.89:level=disabled")  # out_gain 0.4 cut the voice ~9 dB under the music
     subprocess.run([settings.binary("ffmpeg"), "-loglevel", "error", "-y", "-i", str(raw), "-af", chain,
                     "-ar", str(audio.SR), "-ac", "1", str(wav)], check=True)
     raw.unlink()

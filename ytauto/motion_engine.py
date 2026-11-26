@@ -180,10 +180,21 @@ def _loudnorm(src: Path, dst: Path) -> None:
     """Two-pass EBU R128 to -14 LUFS (YouTube's reference; the references master at -13..-14) / -1.5 dBTP on the final mix; video stream copied untouched."""
     ff = settings.binary("ffmpeg")
     target = "I=-14:TP=-1.5:LRA=11"
-    err = subprocess.run([ff, "-hide_banner", "-i", str(src), "-af", f"loudnorm={target}:print_format=json",
-                          "-f", "null", "-"], capture_output=True, text=True).stderr
-    m = json.loads(err[err.rindex("{"):err.rindex("}") + 1])
-    second = (f"loudnorm={target}:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
+
+    def measure(pre: str) -> dict:
+        err = subprocess.run([ff, "-hide_banner", "-i", str(src), "-vn", "-af", f"{pre}loudnorm={target}:print_format=json",
+                              "-f", "null", "-"], capture_output=True, text=True).stderr
+        return json.loads(err[err.rindex("{"):err.rindex("}") + 1])
+
+    # loudnorm only stays linear (one fixed gain) when the peaks fit under -1.5 dBTP after the gain; otherwise it
+    # silently switches to dynamic mode and pumps the whole mix. Catch stray peaks with a limiter first.
+    pre, m = "", measure("")
+    gain = -14 - float(m["input_i"])
+    if float(m["input_tp"]) + gain > -2.0:
+        limit = 10 ** ((-2.5 - gain) / 20)
+        pre = f"alimiter=limit={max(limit, 0.0625):.4f}:level=disabled:latency=true,"
+        m = measure(pre)
+    second = (f"{pre}loudnorm={target}:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
               f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
     subprocess.run([ff, "-loglevel", "error", "-y", "-i", str(src), "-c:v", "copy", "-af", second, "-ar", "48000",
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(dst)], check=True)
