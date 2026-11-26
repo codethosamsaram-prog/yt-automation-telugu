@@ -36,7 +36,7 @@ SR = 22050                    # Seed-VC v1 speech model rate
 GAP = int(0.6 * SR)           # silence between takes (crossfades stay inside it)
 TARGET_DIR = settings.ROOT / "assets" / "vc_target"
 SEEDVC_COMMIT = "51383efd921027683c89e5348211d93ff12ac2a8"   # the commit tested locally on Telugu (2026-11-26)
-STEPS = int(os.getenv("VC_STEPS", "50"))                     # owner picked "A": v1, 50 steps, cfg 0.7 (2026-11-26)
+STEPS = int(os.getenv("VC_STEPS", "50"))   # owner picked "C" 2026-11-27: v1, 50 steps, cfg 0.7, f0 on + auto-f0 (keeps his intonation/pronunciation)
 TIMEOUT_S = int(os.getenv("VC_TIMEOUT_S", "3600"))
 QUEUE_LIMIT_S = int(os.getenv("VC_QUEUE_LIMIT_S", "900"))    # still QUEUED after 15 min -> fall back
 
@@ -56,11 +56,12 @@ code = re.sub(r"torchaudio\.save\((.*), vc_wave\.cpu\(\), sr\)",
               r"__import__('soundfile').write(\1, vc_wave.cpu().squeeze(0).numpy(), sr)", code)
 open(p, "w").write(code)
 run(f"cd /tmp/svc && USE_TF=0 TRANSFORMERS_NO_TF=1 USE_FLAX=0 python inference.py --source {{src}} --target {{tgt}} --output /tmp/out "
-    f"--diffusion-steps {{STEPS}} --length-adjust 1.0 --inference-cfg-rate 0.7 --f0-condition False --fp16 True")
+    f"--diffusion-steps {{STEPS}} --length-adjust 1.0 --inference-cfg-rate 0.7 --f0-condition True --auto-f0-adjust True --fp16 True")
 y, sr = sf.read(glob.glob("/tmp/out/*.wav")[0])
 os.makedirs("/kaggle/working/vc", exist_ok=True)
+k = sr / {src_sr}   # cuts are in source samples; the f0 model writes 44.1 kHz
 for c in cuts:
-    a, b = c["start"], min(c["end"], len(y))
+    a, b = int(c["start"] * k), min(int(c["end"] * k), len(y))
     sf.write(f"/kaggle/working/vc/{{c['name']}}.wav", y[a:b], sr)
 print("converted", len(cuts), "takes;", len(y) / sr, "s")
 '''
@@ -113,7 +114,7 @@ def convert_zip(data: bytes) -> bytes:
 
 
 def _convert_hf(data: bytes) -> bytes:
-    """Same settings as the owner's pick "A" (v1, 50 steps, cfg 0.7, no f0), one call per take."""
+    """Same settings as the owner's pick "C" (v1, 50 steps, cfg 0.7, f0 on + auto-f0), one call per take."""
     from gradio_client import Client, handle_file
     client = Client("Plachta/Seed-VC", token=os.getenv("HF_TOKEN"), verbose=False)
     buf = io.BytesIO()
@@ -131,7 +132,7 @@ def _convert_hf(data: bytes) -> bytes:
                 try:
                     r = client.predict(source_audio_path=handle_file(str(src)), target_audio_path=handle_file(str(tgt)),
                                        diffusion_steps=STEPS, length_adjust=1.0, inference_cfg_rate=0.7,
-                                       f0_condition=False, auto_f0_adjust=False, pitch_shift=0, api_name="/predict_1")
+                                       f0_condition=True, auto_f0_adjust=True, pitch_shift=0, api_name="/predict_1")
                     break
                 except Exception as exc:  # ZeroGPU queue/quota hiccups
                     if attempt == 2:
@@ -187,7 +188,7 @@ def _convert_kaggle(data: bytes) -> bytes:
             time.sleep(10)
 
         kid = f"{user}/ytauto-voice-change"
-        (kn / "vc.py").write_text(KERNEL_SCRIPT.format(commit=SEEDVC_COMMIT, steps=STEPS))
+        (kn / "vc.py").write_text(KERNEL_SCRIPT.format(commit=SEEDVC_COMMIT, steps=STEPS, src_sr=SR))
         (kn / "kernel-metadata.json").write_text(json.dumps({
             "id": kid, "title": "ytauto-voice-change", "code_file": "vc.py", "language": "python",
             "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,

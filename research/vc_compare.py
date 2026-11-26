@@ -93,14 +93,16 @@ def main() -> int:
             if "ready" in kaggle_vc._kaggle("datasets", "status", ds_id, check=False).stdout:
                 break
             time.sleep(10)
-        kid = f"{user}/ytauto-vc-compare"
+        kid = f"{user}/ytauto-voice-ab-test"
         (kn / "vc.py").write_text(KERNEL.format(commit=kaggle_vc.SEEDVC_COMMIT, variants=repr(VARIANTS)))
         (kn / "kernel-metadata.json").write_text(json.dumps({
-            "id": kid, "title": "ytauto-vc-compare", "code_file": "vc.py", "language": "python",
+            "id": kid, "title": "ytauto-voice-ab-test", "code_file": "vc.py", "language": "python",
             "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
             "dataset_sources": [ds_id], "competition_sources": [], "kernel_sources": []}))
         r = kaggle_vc._kaggle("kernels", "push", "-p", "kn", "--accelerator", "NvidiaTeslaT4", check=False)
         print(r.stdout.strip()[-200:], r.stderr.strip()[-200:])
+        if r.returncode != 0 or "error" in (r.stdout + r.stderr).lower():
+            raise SystemExit("[compare] Kaggle refused the job (another GPU job running?); try again later")
         t0 = time.time()
         while time.time() - t0 < 3600:
             time.sleep(30)
