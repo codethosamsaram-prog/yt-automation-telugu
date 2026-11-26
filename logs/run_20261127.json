@@ -1,52 +1,136 @@
 {
   "date": "20261127",
-  "started": "2026-11-27T00:05:00+05:30",
+  "started": "2026-11-27T00:18:59+05:30",
   "events": [
     {
-      "t": "2026-11-27T00:05:00+05:30",
+      "t": "2026-11-27T00:18:59+05:30",
       "step": "validate",
       "msg": "5 beats, 48 words, visuals {'ai_video': 0, 'ai_image': 5, 'stock_video': 0}"
     },
     {
-      "t": "2026-11-27T00:05:00+05:30",
+      "t": "2026-11-27T00:18:59+05:30",
       "step": "validate",
       "msg": "warning: no callout cards: add 'callout' to the key stat/hook beats"
     },
     {
-      "t": "2026-11-27T00:06:03+05:30",
+      "t": "2026-11-27T00:19:46+05:30",
       "step": "voice",
       "msg": "narrator takes for 5/5 beats"
     },
     {
-      "t": "2026-11-27T00:06:03+05:30",
+      "t": "2026-11-27T00:19:46+05:30",
       "step": "motion",
       "msg": "5 scenes: story=5, photo=0, map=0, document=0, checklist=0, split=0, chapter=0; AI shots {'generated': 7, 'cached': 0, 'failed': 0, 'providers': {'cf#0': 7, 'cf-flux2-klein': 7}}"
     },
     {
-      "t": "2026-11-27T00:06:03+05:30",
+      "t": "2026-11-27T00:19:46+05:30",
       "step": "music",
       "msg": "krishna_flute (krishna_flute.wav), volume 0.24, duck 0.5"
     },
     {
-      "t": "2026-11-27T00:11:49+05:30",
+      "t": "2026-11-27T00:24:15+05:30",
       "step": "render",
-      "msg": "motion engine: 5 scenes, 13.7 MB, 3 archive credits, 7 AI images"
+      "msg": "motion engine: 5 scenes, 13.8 MB, 3 archive credits, 7 AI images"
     },
     {
-      "t": "2026-11-27T00:12:42+05:30",
+      "t": "2026-11-27T00:24:59+05:30",
       "step": "thumbnail",
-      "msg": "thumbnail.jpg 286 KB, classic, text 'కూలని ఆలయం!'"
+      "msg": "thumbnail.jpg 340 KB, classic, text 'కూలని ఆలయం!'"
+    },
+    {
+      "t": "2026-11-27T00:25:02+05:30",
+      "step": "verify",
+      "msg": "ok: 28.9s, 13.8 MB, mean -15.7 dB",
+      "report": {
+        "duration": 28.9,
+        "size_mb": 13.8,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "3617404"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "191181"
+        },
+        "mean_volume_db": -15.7,
+        "problems": []
+      }
+    },
+    {
+      "t": "2026-11-27T00:25:09+05:30",
+      "step": "qa",
+      "msg": "FAILED: a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=FAIL, d_tts_text_clean=ok; -14.0 LUFS, voice 2.8 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 28.9,
+        "scenes": {
+          "story": 5,
+          "photo": 0,
+          "map": 0,
+          "document": 0,
+          "checklist": 0,
+          "split": 0,
+          "chapter": 0
+        },
+        "checks": {
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 10,
+            "archive_credits": 3,
+            "ai_images": 7
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 3.7,
+            "true_peak_dbfs": -1.4
+          },
+          "c_music_present": {
+            "pass": false,
+            "voice_lufs": -17.4,
+            "music_lufs": -20.2,
+            "voice_over_music_db": 2.8
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": false,
+        "frames": [
+          "qa_frame_1.png @ 2.4s",
+          "qa_frame_2.png @ 7.2s",
+          "qa_frame_3.png @ 12.0s",
+          "qa_frame_4.png @ 16.9s",
+          "qa_frame_5.png @ 21.7s",
+          "qa_frame_6.png @ 26.5s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2026-11-27T00:25:09+05:30",
+      "step": "qa",
+      "msg": "not uploading: fix what output/qa/report.json flags and re-run (see CLAUDE.md, QA loop)"
     }
   ],
-  "status": "failed:verify",
+  "status": "qa_failed",
   "topic": "Kedarnath temple survived 2013 flood (30s sample)",
-  "title": "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood",
-  "errors": [
-    {
-      "t": "2026-11-27T00:12:46+05:30",
-      "step": "verify",
-      "error": "RuntimeError: ffprobe checks failed: duration 29.0s < 45s",
-      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/main.py\", line 65, in main\n    report = editor.verify(final, expected)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/editor.py\", line 434, in verify\n    raise RuntimeError(\"ffprobe checks failed: \" + \"; \".join(problems))\nRuntimeError: ffprobe checks failed: duration 29.0s < 45s\n"
-    }
-  ]
+  "title": "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood"
 }
