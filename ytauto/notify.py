@@ -72,6 +72,25 @@ def record(board_path: Path) -> None:
          f"<p style='color:#888;font-size:13px'>Quiet room · phone 15-20 cm from your mouth · airplane mode on.</p>")
 
 
+def pick_link(day: str) -> str:
+    return f"{_base()}/pick.html?d={day}&k={sign('pick:' + day)}"
+
+
+def topics(path: Path) -> None:
+    """Morning email: today's topic ideas; the owner picks one (or writes his own) before any script is written."""
+    data = json.loads(path.read_text(encoding="utf-8"))
+    day = path.name.split(".")[0]
+    rows = "".join(
+        f"<li style='margin-bottom:12px'><b style='font-size:17px'>{html.escape(t.get('title_te', ''))}</b><br>"
+        f"{html.escape(t.get('title_en', ''))}<br><span style='color:#666;font-size:14px'>{html.escape(t.get('why', ''))}</span></li>"
+        for t in data.get("topics", []))
+    send(f"🗳️ Pick today's topic ({len(data.get('topics', []))} ideas)",
+         f"<h2>Which story should we make today?</h2><ol style='padding-left:20px'>{rows}</ol>"
+         f"<p>Tap below to choose one, or write your own topic and notes. "
+         f"The script is written only after you choose.</p>"
+         f"<p>{_button(pick_link(day), '🗳️ Choose a topic', '#30A46C')}</p>")
+
+
 def review() -> None:
     entry = next(e for e in reversed(runlog.history()) if e.get("video_id"))
     vid = entry["video_id"]
@@ -98,6 +117,8 @@ def main() -> int:
     r = sub.add_parser("record")
     r.add_argument("--board", type=Path, required=True)
     sub.add_parser("review")
+    t = sub.add_parser("topics")
+    t.add_argument("--file", type=Path, required=True)
     f = sub.add_parser("failed")
     f.add_argument("--why", default="The render stopped.")
     f.add_argument("--url", default="")
@@ -106,6 +127,8 @@ def main() -> int:
         record(a.board)
     elif a.cmd == "review":
         review()
+    elif a.cmd == "topics":
+        topics(a.file)
     else:
         failed(a.why, a.url)
     return 0

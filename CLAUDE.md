@@ -12,14 +12,36 @@ The work is split into two stages:
 
 ## Cloud mode (the default since 2026-11-26): the owner records, the cloud renders
 
-The owner narrates every video himself on his phone, so **you do Stage 1 only**:
-1. Do steps 0-3 below, but write the storyboard to **`boards/<today IST, YYYY-MM-DD>.json`** (not `output/`), with
+The owner narrates every video himself on his phone, **and he picks the topic** (owner's rule, 2026-11-27: never
+choose the topic or write a script before he has chosen). `<date>` = today in IST, YYYY-MM-DD. Each run, check the
+files in `boards/` and do exactly ONE of these phases:
+
+**Phase A: propose topics** (no `boards/<date>.topics.json` yet)
+1. Do steps 0-1 below (research). Pick **5 different topic ideas** that follow `research/thumbs/FINDINGS.md`
+   (Indian stories, famous names, holy-place mysteries, concrete numbers; nothing in `logs/history.json`).
+2. Write `boards/<date>.topics.json`:
+   `{"date": "<date>", "topics": [{"title_te": "<Telugu hook title>", "title_en": "<English title>",
+   "why": "<1-2 lines: why it will get views, which facts are documented>", "hook": "<the opening idea>",
+   "length": "<e.g. 10-12 min>", "sources": ["<Wikipedia titles/URLs>"]}, ...]}`
+3. `git add boards/<date>.topics.json && git commit -m "topics: <date>" && git push`. That push emails him a
+   "Pick today's topic" link (`web/public/pick.html`). **Stop.** Do not write a script.
+
+**Phase B: write the script** (`boards/<date>.choice.json` exists, `boards/<date>.json` doesn't)
+1. Read the choice: `{"pick": <index>, "topic": {...}}` (one of your ideas) or `{"custom": "<his own topic>"}`,
+   plus optional `"notes"` (his angle, facts to include, things to avoid). **Follow his notes.** For a custom topic,
+   research it with step 2 (facts) first; if it can't be sourced, write the best documented angle on it.
+2. Do steps 2-3 below, but write the storyboard to **`boards/<date>.json`** (not `output/`), with
    `narration_roman` on every beat (he reads that line). Validate with `python -m ytauto.writer boards/<date>.json`.
-2. `git add boards/<date>.json && git commit -m "board: <date> <topic>" && git push`. That push makes
-   `.github/workflows/notify.yml` email him the phone recorder link (`web/`, hosted on Vercel).
-3. **Stop.** Do NOT run Stage 2 and do not upload. When he presses "Make my video", the recorder starts
-   `.github/workflows/render.yml`: takes -> (optional Kaggle voice change, `ytauto/kaggle_vc.py`) -> render + QA ->
-   YouTube PRIVATE -> review email with a "Yes, publish" button. If `boards/<date>.json` already exists, stop.
+3. `git add boards/<date>.json && git commit -m "board: <date> <topic>" && git push`. That push emails him the
+   phone recorder link (`web/`, hosted on Vercel). **Stop.** Do NOT run Stage 2 and do not upload.
+
+**Nothing to do:** topics proposed but no choice yet (he hasn't picked; just stop), or `boards/<date>.json` exists.
+
+After he records and presses "Make my video", the recorder starts `.github/workflows/render.yml`: takes ->
+(Kaggle voice change, `ytauto/kaggle_vc.py`) -> render + QA -> YouTube PRIVATE -> review email with a
+"Yes, publish" button. Failure emails are OFF (repo variable `NOTIFY_FAILURES`); failures show in GitHub Actions.
+
+Schedule the routine at 08:00 IST (Phase A) and again every 2 hours until 20:00 IST (Phase B as soon as he has picked).
 
 ## Read before writing (owner's request, 2026-11-26)
 

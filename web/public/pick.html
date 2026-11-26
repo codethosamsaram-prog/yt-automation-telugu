@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f0f12">
+<title>Pick a Topic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0f0f12; --card:#1a1a20; --line:#2a2a33; --text:#f2f2f5; --dim:#9a9aa8; --red:#e5484d; --green:#30a46c; --blue:#3e63dd; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body { margin:0; background:var(--bg); color:var(--text); font-family:Inter,system-ui,sans-serif; }
+  body { padding:max(16px,env(safe-area-inset-top)) 16px max(24px,env(safe-area-inset-bottom)); max-width:640px; margin:0 auto; }
+  h1 { font-size:22px; margin:4px 0 4px; } .sub { color:var(--dim); margin:0 0 18px; font-size:15px; }
+  .t { background:var(--card); border:2px solid var(--line); border-radius:16px; padding:16px; margin-bottom:12px; cursor:pointer; }
+  .t.sel { border-color:var(--green); background:#16261d; }
+  .te { font-family:"Noto Sans Telugu",sans-serif; font-size:19px; font-weight:700; line-height:1.5; }
+  .en { font-weight:600; margin-top:4px; } .why { color:var(--dim); font-size:14px; margin-top:8px; line-height:1.45; }
+  .tag { display:inline-block; font-size:12px; color:var(--dim); border:1px solid var(--line); border-radius:999px; padding:2px 8px; margin-top:8px; }
+  label { display:block; font-weight:600; margin:20px 0 8px; }
+  textarea, input { width:100%; background:var(--card); border:2px solid var(--line); border-radius:12px; color:var(--text); font:16px Inter,"Noto Sans Telugu",sans-serif; padding:12px; }
+  textarea:focus, input:focus { outline:none; border-color:var(--blue); }
+  textarea { min-height:90px; resize:vertical; }
+  button { width:100%; margin-top:20px; padding:16px; border:0; border-radius:14px; background:var(--green); color:#fff; font:800 17px Inter,sans-serif; cursor:pointer; }
+  button:disabled { background:var(--line); color:var(--dim); }
+  .msg { text-align:center; padding:40px 12px; font-size:18px; line-height:1.5; }
+  .note { color:var(--dim); font-size:13px; margin-top:6px; }
+</style>
+</head>
+<body>
+<div id="app"><p class="msg">Loading…</p></div>
+<script>
+const q = new URLSearchParams(location.search), api = `/api/pick?d=${q.get("d")}&k=${q.get("k")}`;
+const app = document.getElementById("app");
+const esc = (s) => String(s || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+let sel = null;
+
+function done(text) { app.innerHTML = `<p class="msg">${text}</p>`; }
+
+async function load() {
+  const r = await fetch(api), j = await r.json();
+  if (!r.ok) return done(esc(j.error));
+  if (j.written) return done("✅ The script for this day is already written.<br>Check your email for the recorder link.");
+  const ch = j.choice;
+  app.innerHTML = `
+    <h1>Pick today's topic</h1>
+    <p class="sub">Tap one idea, or write your own below. The script is written only after you choose.</p>
+    ${j.topics.map((t, i) => `
+      <div class="t" data-i="${i}">
+        <div class="te">${esc(t.title_te)}</div>
+        <div class="en">${esc(t.title_en)}</div>
+        <div class="why">${esc(t.why)}</div>
+        ${t.hook ? `<div class="why"><b>Hook:</b> ${esc(t.hook)}</div>` : ""}
+        ${t.length ? `<span class="tag">${esc(t.length)}</span>` : ""}
+      </div>`).join("")}
+    <label for="custom">✍️ Or write your own topic</label>
+    <input id="custom" placeholder="e.g. The mystery of Lepakshi's hanging pillar">
+    <label for="notes">Notes for the script (optional)</label>
+    <textarea id="notes" placeholder="Angle you want, facts to include, things to avoid…"></textarea>
+    <p class="note">${ch ? "You already chose: " + esc(ch.custom || ch.topic?.title_en) + ". Choosing again replaces it." : ""}</p>
+    <button id="go" disabled>Choose this topic</button>`;
+  const go = document.getElementById("go"), custom = document.getElementById("custom");
+  const refresh = () => { go.disabled = sel === null && custom.value.trim().length < 3;
+                          go.textContent = custom.value.trim() ? "Use my topic" : "Choose this topic"; };
+  app.querySelectorAll(".t").forEach((el) => el.onclick = () => {
+    app.querySelectorAll(".t").forEach((x) => x.classList.remove("sel"));
+    el.classList.add("sel"); sel = +el.dataset.i; custom.value = ""; refresh();
+  });
+  custom.oninput = () => { if (custom.value.trim()) { sel = null; app.querySelectorAll(".t").forEach((x) => x.classList.remove("sel")); } refresh(); };
+  go.onclick = async () => {
+    go.disabled = true; go.textContent = "Saving…";
+    const body = custom.value.trim() ? { custom: custom.value.trim() } : { pick: sel };
+    body.notes = document.getElementById("notes").value;
+    const r = await fetch(api, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) { go.disabled = false; go.textContent = "Try again"; return alert(j.error || "Something went wrong"); }
+    done("✅ Got it!<br>The script will be written on the next run, and you'll get the recording email.");
+  };
+}
+load().catch(() => done("Couldn't load. Check your connection and open the link again."));
+</script>
+</body>
+</html>

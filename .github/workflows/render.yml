@@ -118,5 +118,6 @@ jobs:
         run: python -m ytauto.notify review
 
       - name: Email - failed
-        if: failure()
+        # off unless the repo variable NOTIFY_FAILURES is 'true' (the owner didn't want these emails)
+        if: failure() && vars.NOTIFY_FAILURES == 'true'
         run: python -m ytauto.notify failed --why "Today's video did not finish (step failed or QA rejected it). Nothing was published." --url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
