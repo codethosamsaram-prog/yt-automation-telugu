@@ -25,6 +25,6 @@ jobs:
           PYTHONIOENCODING: utf-8
         run: |
           BOARD="${{ github.event.inputs.board }}"
-          [ -z "$BOARD" ] && BOARD=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'boards/*.json' | tail -1)
+          [ -z "$BOARD" ] && BOARD=$(git diff-tree --root --no-commit-id --name-only -r --diff-filter=A HEAD -- 'boards/*.json' | tail -1)
           [ -z "$BOARD" ] && { echo "no new board in this push"; exit 0; }
           python -m ytauto.notify record --board "$BOARD"
