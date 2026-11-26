@@ -21,6 +21,15 @@ The owner narrates every video himself on his phone, so **you do Stage 1 only**:
    `.github/workflows/render.yml`: takes -> (optional Kaggle voice change, `ytauto/kaggle_vc.py`) -> render + QA ->
    YouTube PRIVATE -> review email with a "Yes, publish" button. If `boards/<date>.json` already exists, stop.
 
+## Read before writing (owner's request, 2026-11-26)
+
+- **`research/SCRIPT_PLAYBOOK.md`**: how the top Telugu deep-dive videos hook, escalate and end. Use the
+  patterns; write an ORIGINAL script on our own topic. Never copy, translate or retell a reference video.
+- **`research/thumbs/FINDINGS.md`**: what makes their thumbnails get clicked (one huge story scene, 2-line
+  Telugu text with a red/yellow payoff line, a pointer on the key detail, Indian stakes and a number) and
+  what flops (foreign or abstract topics, infographics, self-help).
+- Full-length videos (when the owner switches from the 4-min format): 10-12 min, 1,400-1,700 words, per the playbook.
+
 ## 0. Setup (the container is fresh every run)
 
 ```bash

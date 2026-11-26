@@ -397,7 +397,7 @@ Dialogue: 0,0:00:00.00,0:00:05.00,T,,0,0,0,,{body}
 
 # ---------- checks ----------
 
-def verify(path: Path, expected: float) -> dict[str, Any]:
+def verify(path: Path, expected: float, min_s: float = 45) -> dict[str, Any]:
     """Refuses to pass a file that is empty, silent, short, wrong size, or has undecodable frames."""
     if not path.exists() or path.stat().st_size == 0:
         raise RuntimeError("output missing or 0 bytes")
@@ -416,8 +416,8 @@ def verify(path: Path, expected: float) -> dict[str, Any]:
         problems.append(f"bad video stream {v}")
     if v and v.get("r_frame_rate") not in (f"{FPS}/1",):
         problems.append(f"frame rate {v.get('r_frame_rate')}")
-    if dur < 45:
-        problems.append(f"duration {dur:.1f}s < 45s")
+    if dur < min_s:
+        problems.append(f"duration {dur:.1f}s < {min_s:.0f}s")
     if abs(dur - expected) > 2:
         problems.append(f"duration {dur:.1f}s != narration {expected:.1f}s")
     dec = subprocess.run([settings.binary("ffmpeg"), "-v", "error", "-i", str(path), "-f", "null", "-"], capture_output=True, text=True)

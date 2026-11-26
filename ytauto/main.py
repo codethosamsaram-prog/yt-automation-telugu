@@ -20,6 +20,11 @@ from pathlib import Path
 from . import audio, editor, motion_engine, publish, qa, runlog, settings, uploader, visuals, writer
 
 
+def _min_len(args) -> float:
+    """45 s floor for real videos; a --minutes test render scales it (a 0.5 min test needs >= 20 s)."""
+    return min(45.0, args.minutes * 40) if args.minutes else 45.0
+
+
 def main() -> int:
     if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
         sys.stdout.reconfigure(encoding="utf-8")
@@ -62,7 +67,7 @@ def main() -> int:
             step = "verify"
             p = info["props"]
             expected = (motion_engine._scene_starts(p)[-1] + p["scenes"][-1]["durationInFrames"]) / p["fps"]
-            report = editor.verify(final, expected)
+            report = editor.verify(final, expected, min_s=_min_len(args))
             log.event("verify", f"ok: {report['duration']}s, {report['size_mb']} MB, mean {report['mean_volume_db']} dB",
                       report=report)
             (out / "storyboard.built.json").write_text(json.dumps(board, ensure_ascii=False, indent=1, default=str),
@@ -84,7 +89,7 @@ def main() -> int:
             thumb = editor.thumbnail(visuals.thumbnail_base(board, work, log), board["thumbnail_text"], work,
                                      out / "thumbnail.jpg", log)
             step = "verify"
-            report = editor.verify(final, narration["duration"])
+            report = editor.verify(final, narration["duration"], min_s=_min_len(args))
             log.event("verify", f"ok: {report['duration']}s, {report['size_mb']} MB, mean {report['mean_volume_db']} dB",
                       report=report)
             (out / "storyboard.built.json").write_text(json.dumps(board, ensure_ascii=False, indent=1, default=str),

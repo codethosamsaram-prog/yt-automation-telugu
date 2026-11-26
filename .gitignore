@@ -22,3 +22,7 @@ voice_changer/2_target_voice/
 voice_changer/3_changed_voice_output/
 web/node_modules/
 web/.vercel/
+
+# other channels' transcripts: analysis only, never committed
+research/transcripts/
+research/thumbs/*.jpg
