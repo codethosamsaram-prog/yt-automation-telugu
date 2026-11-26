@@ -184,7 +184,7 @@ def _voice(i: int, text: str, reveal: bool, work: Path, take: str | None = None)
     raw = wav.with_name(wav.stem + "_raw.wav")
     wav.replace(raw)
     if take:  # a human take: bring every line to the same loudness first (mic distance varies line to line)
-        rnn = str(ROOT / "assets" / "rnnoise" / "cb.rnnn").replace("\\", "/").replace(":", "\:")
+        rnn = str(ROOT / "assets" / "rnnoise" / "cb.rnnn").replace("\\", "/").replace(":", "\\:")
         chain = (f"volume={_take_gain(raw):.1f}dB,arnndn=m='{rnn}':mix=0.95,afftdn=nr=6:nf=-55,"
                  # soft downward gate: room tone between words drops ~20 dB, words untouched
                  "agate=threshold=0.012:ratio=2.5:range=0.1:attack=4:release=180,"
