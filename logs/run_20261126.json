@@ -1,52 +1,42 @@
 {
   "date": "20261126",
-  "started": "2026-11-26T00:38:40+05:30",
+  "started": "2026-11-26T23:47:27+05:30",
   "events": [
     {
-      "t": "2026-11-26T00:38:40+05:30",
+      "t": "2026-11-26T23:47:27+05:30",
       "step": "validate",
       "msg": "5 beats, 48 words, visuals {'ai_video': 0, 'ai_image': 5, 'stock_video': 0}"
     },
     {
-      "t": "2026-11-26T00:38:40+05:30",
+      "t": "2026-11-26T23:47:27+05:30",
       "step": "validate",
       "msg": "warning: no callout cards: add 'callout' to the key stat/hook beats"
     },
     {
-      "t": "2026-11-26T00:38:40+05:30",
+      "t": "2026-11-26T23:48:46+05:30",
       "step": "voice",
       "msg": "narrator takes for 5/5 beats"
     },
     {
-      "t": "2026-11-26T00:38:40+05:30",
+      "t": "2026-11-26T23:48:46+05:30",
       "step": "motion",
-      "msg": "5 scenes: story=5, photo=0, map=0, document=0, checklist=0, split=0, chapter=0; AI shots {'generated': 0, 'cached': 7, 'failed': 0, 'providers': {}}"
+      "msg": "5 scenes: story=5, photo=0, map=0, document=0, checklist=0, split=0, chapter=0; AI shots {'generated': 7, 'cached': 0, 'failed': 0, 'providers': {'cf#0': 7, 'cf-flux2-klein': 7}}"
     },
     {
-      "t": "2026-11-26T00:38:40+05:30",
+      "t": "2026-11-26T23:48:46+05:30",
       "step": "music",
       "msg": "krishna_flute (krishna_flute.wav), volume 0.24, duck 0.5"
-    },
-    {
-      "t": "2026-11-26T00:41:51+05:30",
-      "step": "render",
-      "msg": "motion engine: 5 scenes, 18.1 MB, 3 archive credits, 7 AI images"
-    },
-    {
-      "t": "2026-11-26T00:41:55+05:30",
-      "step": "thumbnail",
-      "msg": "thumbnail.jpg 299 KB, classic, text 'కూలని ఆలయం!'"
     }
   ],
-  "status": "failed:verify",
+  "status": "failed:render",
   "topic": "Kedarnath temple survived 2013 flood (30s sample)",
   "title": "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood",
   "errors": [
     {
-      "t": "2026-11-26T00:41:57+05:30",
-      "step": "verify",
-      "error": "RuntimeError: ffprobe checks failed: duration 27.3s < 45s",
-      "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\bobbi\\Desktop\\yt automation\\ytauto\\main.py\", line 65, in main\n    report = editor.verify(final, expected)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\bobbi\\Desktop\\yt automation\\ytauto\\editor.py\", line 434, in verify\n    raise RuntimeError(\"ffprobe checks failed: \" + \"; \".join(problems))\nRuntimeError: ffprobe checks failed: duration 27.3s < 45s\n"
+      "t": "2026-11-26T23:48:46+05:30",
+      "step": "render",
+      "error": "ModuleNotFoundError: No module named 'cv2'",
+      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/main.py\", line 58, in main\n    info = motion_engine.render(board, work, final, log)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/motion_engine.py\", line 196, in render\n    props_path = mbuild.build(script_path)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/build.py\", line 249, in build\n    s[\"shots\"] = _story(raw, s.get(\"words\", []), frames, t_in, base, used, credits, pauses)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/build.py\", line 143, in _story\n    shot = {\"photo\": _photo_spec(spec, base, used, credits), \"from\": start}\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/build.py\", line 93, in _photo_spec\n    info = depth_layers.make_planes(PUBLIC / photo[\"src\"], RUN)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/depth_layers.py\", line 49, in make_planes\n    import cv2\nModuleNotFoundError: No module named 'cv2'\n"
     }
   ]
 }
