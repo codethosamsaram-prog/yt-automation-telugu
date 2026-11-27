@@ -24,7 +24,8 @@ from . import settings
 TOKEN_URI = "https://oauth2.googleapis.com/token"
 AUTH_URL = "https://accounts.google.com/o/oauth2/v2/auth"
 # full YouTube access: upload + make public (the "Yes, publish" button) + delete. Upload-only could not publish.
-SCOPES = ["https://www.googleapis.com/auth/youtube"]
+SCOPES = ["https://www.googleapis.com/auth/youtube",
+          "https://www.googleapis.com/auth/yt-analytics.readonly"]   # + analytics (2026-11-28): ytauto.analytics
 P = settings.CFG["publish"]
 
 
@@ -63,7 +64,8 @@ def service():
         raise UploadError("YOUTUBE_REFRESH_TOKEN is not set (run: python -m ytauto.uploader login)")
     info = _client_info()
     creds = Credentials(token=None, refresh_token=settings.YOUTUBE_REFRESH_TOKEN, token_uri=TOKEN_URI,
-                        client_id=info["client_id"], client_secret=info["client_secret"], scopes=SCOPES)
+                        client_id=info["client_id"], client_secret=info["client_secret"])
+    # no scopes on refresh: an older token (consented before analytics was added) must keep uploading
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
 
@@ -78,7 +80,7 @@ def slot(now: datetime | None = None) -> str | None:
     return target.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def upload(video: Path, thumb: Path, *, title: str, description: str, tags: list[str], synthetic: bool,
+def upload(video: Path, thumb: Path | None, *, title: str, description: str, tags: list[str], synthetic: bool,
            log) -> dict[str, Any]:
     from googleapiclient.errors import HttpError
     from googleapiclient.http import MediaFileUpload
@@ -109,9 +111,10 @@ def upload(video: Path, thumb: Path, *, title: str, description: str, tags: list
         _, resp = req.next_chunk(num_retries=5)
     vid = resp["id"]
     log.event("publish", f"uploaded https://youtu.be/{vid} privacy={resp.get('status', {}).get('privacyStatus')}")
-    thumb_ok = True
+    thumb_ok = bool(thumb)
     try:
-        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb), mimetype="image/jpeg")).execute()
+        if thumb:  # Shorts upload without one (YouTube picks a frame)
+            yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb), mimetype="image/jpeg")).execute()
     except HttpError as exc:
         thumb_ok = False
         log.event("publish", f"thumbnail not set ({exc.status_code}); phone-verify the channel to allow custom thumbnails")

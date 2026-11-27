@@ -1,0 +1,39 @@
+# Analytics feedback loop: daily thumbnail swap (48 h+ old videos with weak CTR get the next variant from thumbs/),
+# weekly report of what worked (data/analytics.json, read by the routine's Phase A).
+name: analytics
+on:
+  schedule:
+    - cron: "30 1 * * *"     # 07:00 IST daily
+  workflow_dispatch:
+    inputs:
+      task: { description: "swap or report", default: "swap" }
+
+jobs:
+  analytics:
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    env:
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q google-api-python-client google-auth requests
+      - name: Thumbnail swap
+        if: github.event.inputs.task != 'report'
+        run: python -m ytauto.analytics swap
+      - name: Report (by hand)
+        if: github.event.inputs.task == 'report'
+        run: python -m ytauto.analytics report
+      - name: Weekly report on Sundays
+        if: github.event_name == 'schedule'
+        run: |
+          if [ "$(date -u +%u)" = "7" ]; then python -m ytauto.analytics report; else echo "not Sunday"; fi
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
+          git add data/thumb_swaps.json data/analytics.json 2>/dev/null || true
+          git commit -qm "chore(analytics): $(date -u +%F)" && git pull -q --rebase && git push -q || true

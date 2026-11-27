@@ -27,6 +27,8 @@ files in `boards/` and do exactly ONE of these phases:
      ongoing court cases (facts change; defamation risk).
    - Ask the council: write your shortlist + trend notes to a file, run
      `python -m ytauto.council topics --brief <file>` and weigh its answers (logs/council/).
+   - Read `data/analytics.json` (weekly, from `.github/workflows/analytics.yml`): our own best-retention and
+     most-subscriber videos. Favour their kinds of topics and hooks; avoid the weakest-retention ones' patterns.
    Pick **5 different topic ideas** that follow `research/thumbs/FINDINGS.md`
    (Indian stories, famous names, holy-place mysteries, concrete numbers; nothing in `logs/history.json`).
    At least 2 of the 5 should ride a current trend; say which trend in `why`.
@@ -147,9 +149,27 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   ("Kaani veyyi ella naati aa aalayam... chekku chedaraledu!"). The owner records the narration himself and reads this
   version in the recorder (`python -m ytauto.recorder`); it's display-only.
 - **330–420 Telugu words in total** (Telugu TTS speaks about 1.56 words/s, so this lands at 3.5–4.5 min).
-- Hook (beat 0, about 8 s): a pattern interrupt, such as a shocking fact, a paradox or an unanswered question. No greeting, no channel intro.
-- Body: 4–5 chapters that escalate. Each ends on a mini cliffhanger, and the biggest reveal comes late.
-- Ending: a thought-provoking conclusion, then ONE subtle line inviting viewers to subscribe.
+- **Opening = Promise + Proof + Path (0:00-0:25)**, owner-approved 2026-11-28. YouTube demotes videos whose opening
+  doesn't pay off the title/thumbnail:
+  - 0:00-0:05 (beat 0): a visual pattern interrupt that shows the EXACT mystery on the thumbnail. Make it a hero clip
+    (`"video": true` on its first shot). No greeting, no channel name, no logo.
+  - 0:05-0:15: the specific curiosity promise ("ఆ గుడి ఎలా నిలబడిందో... ఈ వీడియో చివర్లో తెలుస్తుంది").
+  - 0:15-0:25: credible PROOF on screen (a `document` scene with the verbatim source line, or a real archive `inset`),
+    then one line on the twist ahead.
+- Body: 4–5 chapters that escalate. Each chapter OPENS on a mini-question ("కానీ అసలు ట్విస్ట్ ఇక్కడే...") and ENDS on a
+  concrete payoff + the next cliffhanger, so the middle never sags. The biggest reveal comes at about 75%.
+- Ending: resolve the main question, leave one open mystery, one closing thought, then ONE identity-based subscribe
+  line ("ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం సబ్‌స్క్రైబ్ చేసుకోండి"), never "like, share, subscribe". Single-part videos
+  only (owner, 2026-11-28): no "Episode 2", no series promises. Never ask to subscribe mid-video.
+- **Hero clips:** set `"video": true` on 5-8 shots (beat 0 + the biggest reveals + the ending): the shot's AI image is
+  animated into a real video clip (`ytauto/clips.py`). Pick shots with clear motion in the words (water rushing, a crowd
+  running, a door opening). If no clip can be made, the shot stays an animated photo, so it never breaks the render.
+- **Shorts:** set top-level `"shorts": [{"from": <beat>, "to": <beat>, "title": "<Telugu hook | English>"}, ...]`, 2 of
+  them, each 35-50 s of narration: a self-contained mini-story that opens on its own hook and whose last line loops back
+  into its first line. They're cut from the finished video in the cloud (`ytauto/shorts.py`).
+- **Thumbnails:** give `"thumbnail_variants": [{"text": ..., "visual": ...}, {"text": ..., "visual": ...}]` (2 extra
+  ideas besides `thumbnail_text`/`thumbnail_visual`, each a DIFFERENT angle: a number, a face/emotion, the object). After
+  48 h the analytics job swaps in the next one if the click-through rate is low.
 
 **Storyboard: 30–34 beats, each 9–14 words (6–10 s spoken).** The default engine is `motion`
 (`config.json` → `"engine"`): a Remotion 2.5D documentary (`motion/`, design notes in `motion/MOTION_DESIGN.md`).

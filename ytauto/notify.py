@@ -97,7 +97,8 @@ def review() -> None:
     for f in sorted(settings.LOGS.glob("run_*.json"), key=lambda f: f.stat().st_mtime, reverse=True):
         run = json.loads(f.read_text(encoding="utf-8"))
         if (run.get("youtube") or {}).get("video_id"):
-            entry = {"video_id": run["youtube"]["video_id"], "title": run.get("title", "")}
+            entry = {"video_id": run["youtube"]["video_id"], "title": run.get("title", ""),
+                     "shorts": run["youtube"].get("shorts") or []}
             break
     entry = entry or next(e for e in reversed(runlog.history()) if e.get("video_id"))
     vid = entry["video_id"]
@@ -107,7 +108,10 @@ def review() -> None:
          f"<p>{_button(f'https://youtu.be/{vid}', '▶ Watch the video', '#3E63DD')}</p>"
          f"<p>Happy with it? One tap makes it public:</p>"
          f"<p>{_button(publish_link(vid), '✅ Yes, publish')}</p>"
-         f"<p style='color:#888;font-size:13px'>Not happy? Do nothing — it stays private.</p>",
+         + "".join(f"<hr><p><b>Short {n}:</b> {html.escape(sh.get('title', ''))}</p>"
+                   f"<p>{_button(sh['url'], '▶ Watch', '#3E63DD')} {_button(publish_link(sh['video_id']), '✅ Publish')}</p>"
+                   for n, sh in enumerate(entry.get("shorts") or [], 1))
+         + f"<p style='color:#888;font-size:13px'>Not happy? Do nothing — it stays private.</p>",
          attach=settings.OUTPUT / "thumbnail.jpg")
 
 

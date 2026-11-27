@@ -44,6 +44,9 @@ class Shot(BaseModel):
     label: str = Field(default="", max_length=26, description="Optional BIG keyword on screen, 1-3 UPPERCASE words.")
     quote: str = Field(default="", max_length=80, description="Optional on-screen quote card (a real, sourced quote).")
     inset: Inset | None = Field(default=None, description="Optional real archive photo that pops in as evidence.")
+    video: bool = Field(default=False, description=(
+        "Hero clip: animate this shot's AI image into a real video clip (ytauto/clips.py). 5-8 per video: the hook, "
+        "the biggest reveals, the ending. Falls back to the animated photo if no clip can be made."))
 
     @field_validator("prompt", "label", "quote", "search")
     @classmethod
@@ -105,6 +108,19 @@ class Beat(BaseModel):
         return re.sub(r"\s+", " ", v).strip()
 
 
+class ShortSpec(BaseModel):
+    from_beat: int = Field(alias="from", ge=0)
+    to_beat: int = Field(alias="to", ge=0)
+    title: str = Field(min_length=5, max_length=95)
+
+    model_config = {"populate_by_name": True}
+
+
+class ThumbVariant(BaseModel):
+    text: str = Field(min_length=2, max_length=40)
+    visual: str = Field(min_length=10, max_length=700)
+
+
 class Source(BaseModel):
     title: str
     url: str
@@ -136,6 +152,11 @@ class Storyboard(BaseModel):
                                                (not spec.get("photo") or spec["photo"].get("search"))):
                 raise ValueError(f"characters.{k}: needs 'look' (and 'photo': {{'search', 'pick'}} if given)")
         return v
+    shorts: list[ShortSpec] = Field(default_factory=list, max_length=3, description=(
+        "2 Shorts cut from the finished video: {from, to (beat indexes, inclusive), title}. 35-50 s each, "
+        "a self-contained mini-story whose last line loops back into its first."))
+    thumbnail_variants: list[ThumbVariant] = Field(default_factory=list, max_length=3, description=(
+        "2 alternative thumbnails (different angles) swapped in after 48 h if the click-through rate is low."))
     beats: list[Beat]
 
 
@@ -177,6 +198,12 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
                     problems.append(f"beat {i}: shot uses @{cid} but 'characters' has no '{cid}'")
         if b.shots and b.scene:
             problems.append(f"beat {i}: give either 'shots' or 'scene', not both")
+        for sh in b.shots:
+            if sh.video and not sh.prompt:
+                problems.append(f"beat {i}: 'video': true needs an AI 'prompt' shot (real photos aren't animated)")
+    for k, sp in enumerate(sb.shorts):
+        if not sp.from_beat <= sp.to_beat < len(sb.beats):
+            problems.append(f"shorts[{k}]: beats {sp.from_beat}-{sp.to_beat} are out of range")
     if max(b.chapter for b in sb.beats) >= len(sb.chapters):
         problems.append("a beat points at a chapter index that doesn't exist")
     if check_history:
@@ -186,7 +213,7 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     if problems:
         raise ValueError("; ".join(problems))
 
-    board = sb.model_dump()
+    board = sb.model_dump(by_alias=True)
     prev, last_ch = None, 0
     for b in board["beats"]:
         if b["motion"] == prev:

@@ -89,6 +89,10 @@ def _photo_spec(spec: dict, base: Path, used: set[str], credits: list[dict], par
     """Image file (AI shot or archive search) -> public photo dict with depth planes."""
     photo = {"motion": spec.get("motion", "push_in"), "era": spec.get("era", "modern"), "frame": "full"}
     photo["src"] = _asset(_photo_file(spec, base, used, credits), base)
+    if spec.get("video"):  # hero clip: real motion, so no depth planes needed
+        photo["video"] = _asset(spec["video"], base)
+        photo["videoSeconds"] = float(spec.get("video_seconds") or 3.0)
+        return photo
     if parallax:
         info = depth_layers.make_planes(PUBLIC / photo["src"], RUN)
         photo["planes"] = [f"run/{p}" for p in info["planes"]]

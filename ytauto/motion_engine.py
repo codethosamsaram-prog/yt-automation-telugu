@@ -21,7 +21,7 @@ from typing import Any
 
 import numpy as np
 
-from . import audio, human_voice, scenes as ai_scenes, settings, visuals
+from . import audio, clips, human_voice, scenes as ai_scenes, settings, visuals
 
 MOTION = settings.ROOT / "motion"
 sys.path.insert(0, str(MOTION))
@@ -70,6 +70,11 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
             spec["image"] = got["file"]
             ai_credits.append({"provider": got["provider"], "ai": True, "file": Path(got["file"]).name,
                                "license": "AI-generated", "author": "", "source": ""})
+            if sh.get("video"):  # hero clip: animate this exact image (same faces/places as the stills)
+                clip = clips.animate(got["file"], ai_scenes.expand(sh["prompt"], chars)[0], seed=1000 + i * 10 + k,
+                                     errors=errors)
+                if clip:
+                    spec["video"], spec["video_seconds"] = clip["file"], clip["seconds"]
         elif b.get("search") and not archive_used:
             archive_used = True
             spec.update({"search": b["search"], "fallback_search": board["beats"][0].get("search") or board["topic"]})
@@ -125,6 +130,7 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
                 scene["fallback_search"] = board["beats"][0].get("search") or board["topic"]
                 if b.get("pick"):
                     scene["pick"] = b["pick"]
+        scene["beat"] = i  # lets ytauto.shorts find each beat in the final video
         take = human_voice.take_for(board, i)
         if take:
             scene["take"] = str(take)
@@ -138,7 +144,7 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
                        + (f", edge-tts for the other {len(st) - st.count('ok')}" if st.count("ok") < len(st) else ""))
     log.event("motion", f"{len(scenes)} scenes: " + ", ".join(
         f"{k}={sum(s['type'] == k for s in scenes)}" for k in ("story", "photo", "map", "document", "checklist", "split", "chapter"))
-        + f"; AI shots {ai_scenes.stats}")
+        + f"; AI shots {ai_scenes.stats}; hero clips {clips.stats}")
     mood = audio.music_mood(board)
     track, vol, duck = audio.MOODS.get(mood, (mood, 0.14, 0.45))
     music = audio.ensure_assets().get(track) or audio.pick_music()

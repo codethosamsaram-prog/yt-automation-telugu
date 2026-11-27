@@ -17,7 +17,24 @@ import shutil
 import sys
 from pathlib import Path
 
-from . import audio, editor, motion_engine, publish, qa, runlog, settings, uploader, visuals, writer
+from . import audio, editor, motion_engine, publish, qa, runlog, settings, shorts, uploader, visuals, writer
+from . import scenes as ai_scenes
+
+
+def _thumb_variants(board: dict, base: Path, work: Path, log) -> list[Path]:
+    """thumbnail_variants -> output/thumb_b.jpg, thumb_c.jpg (the 48 h swap candidates). Each gets its own AI image
+    for its 'visual' when the image quota allows, else the main thumbnail's base image with the new text."""
+    out = []
+    for j, v in enumerate(board.get("thumbnail_variants") or []):
+        errs: list[str] = []
+        got = ai_scenes.shot(v["visual"], board.get("characters") or {}, seed=500 + j, errors=errs)
+        dst = settings.OUTPUT / f"thumb_{'bc'[j]}.jpg"
+        try:
+            editor.thumbnail(Path(got["file"]) if got else base, v["text"], work, dst, log)
+            out.append(dst)
+        except Exception as exc:  # noqa: BLE001 - a variant is a bonus
+            log.event("thumbnail", f"variant {'bc'[j]} failed: {exc}")
+    return out
 
 
 def _min_len(args) -> float:
@@ -62,8 +79,9 @@ def main() -> int:
             final = out / "final_video.mp4"
             info = motion_engine.render(board, work, final, log)
             credits = motion_engine.credits_for_publish(info)
-            thumb = editor.thumbnail(motion_engine.thumbnail_base(info, work), board["thumbnail_text"], work,
-                                     out / "thumbnail.jpg", log)
+            thumb_base = motion_engine.thumbnail_base(info, work)
+            thumb = editor.thumbnail(thumb_base, board["thumbnail_text"], work, out / "thumbnail.jpg", log)
+            variants = _thumb_variants(board, thumb_base, work, log)
             step = "verify"
             p = info["props"]
             expected = (motion_engine._scene_starts(p)[-1] + p["scenes"][-1]["durationInFrames"]) / p["fps"]
@@ -74,6 +92,7 @@ def main() -> int:
                                                        encoding="utf-8")
             step = "qa"
             qa_report = qa.run_motion(board, final, info, log)
+            made_shorts = shorts.make(board, info["props"], final, work) if qa_report["passed"] else []
         else:
             step = "voice"
             narration = audio.narrate(board, work, log)
@@ -113,6 +132,23 @@ def main() -> int:
             pub = uploader.upload(final, thumb, title=board["title"], description=desc, tags=board["tags"],
                                   synthetic=any(c.get("ai") for c in credits), log=log)
             entry.update(pub, status="awaiting_review" if pub.get("review") else "scheduled" if pub["publish_at"] else "published")
+            if args.engine == "motion":
+                # 48 h thumbnail swap candidates, committed by the workflow (ytauto/analytics.py swaps them in)
+                tdir = settings.ROOT / "thumbs" / pub["video_id"]
+                tdir.mkdir(parents=True, exist_ok=True)
+                shutil.copy(thumb, tdir / "a.jpg")
+                for v in variants:
+                    shutil.copy(v, tdir / f"{v.stem[-1]}.jpg")
+                pub["shorts"] = []
+                for r in made_shorts:
+                    try:
+                        sp = uploader.upload(Path(r["file"]), None, title=f"{r['title'][:88]} #Shorts",
+                                             description=shorts.description(r, board, pub["url"]),
+                                             tags=board["tags"][:10] + ["Shorts"],
+                                             synthetic=any(c.get("ai") for c in credits), log=log)
+                        pub["shorts"].append({"video_id": sp["video_id"], "url": sp["url"], "title": r["title"]})
+                    except Exception as exc:  # noqa: BLE001 - a Short never fails the long video
+                        log.event("shorts", f"short {r['n']} upload failed: {exc}")
             log.set("youtube", pub)
         if not args.minutes:  # test renders don't use up a topic
             runlog.add_history(entry)

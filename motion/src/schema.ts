@@ -11,6 +11,8 @@ export const Photo = z.object({
   motion: z.enum(["push_in", "pull_out", "pan_left", "pan_right"]).default("push_in"),
   era: z.enum(["archival", "modern"]).default("modern"),
   caption: z.string().optional(), // small vector caption under a print, e.g. "Okinawa, 1968"
+  video: z.string().optional(), // hero clip (public/ path): real motion instead of parallax planes
+  videoSeconds: z.number().optional(),
 });
 
 export const Highlight = z.object({

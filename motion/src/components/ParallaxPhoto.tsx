@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Img, interpolate, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { z } from "zod";
 import { Photo } from "../schema";
 import { expoOut, inter, sineInOut } from "../theme";
@@ -14,7 +14,7 @@ const OVERSCAN = 1.12;
 /** Layer B: one camera moving through far / mid / near planes cut from a depth map (true 2.5D). */
 export const ParallaxPhoto: React.FC<{ photo: P; duration: number }> = ({ photo, duration }) => {
   const frame = useCurrentFrame();
-  const { width, height } = useVideoConfig();
+  const { width, height, fps } = useVideoConfig();
   const p = interpolate(frame, [0, duration], [0, 1], {
     easing: photo.motion.startsWith("pan") ? sineInOut : expoOut,
     extrapolateRight: "clamp",
@@ -31,7 +31,19 @@ export const ParallaxPhoto: React.FC<{ photo: P; duration: number }> = ({ photo,
     return `translate(${tx}px, ${ty}px) scale(${scale})`;
   };
 
-  const stack = (
+  // hero clip: the AI image animated into real motion. Slowed (never sped up) to fill the shot, with a gentle push
+  // so the frame keeps breathing; the first frame is the same still, so the cut from a still shot stays seamless.
+  const rate = photo.video && photo.videoSeconds
+    ? Math.max(0.5, Math.min(1, (photo.videoSeconds * fps - 2) / Math.max(1, duration))) : 1;
+  const stack = photo.video ? (
+    <AbsoluteFill style={{ transform: `${weave} scale(${1.03 + 0.05 * p})` }}>
+      <OffthreadVideo src={staticFile(photo.video)} muted playbackRate={rate}
+        style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+      {photo.era === "archival" && (
+        <AbsoluteFill style={{ filter: "none", background: "rgba(80,60,30,0.18)", mixBlendMode: "multiply" }} />
+      )}
+    </AbsoluteFill>
+  ) : (
     <AbsoluteFill style={{ transform: weave }}>
       {planes.map((src, i) => (
         <AbsoluteFill key={src} style={{ transform: camera(planes.length === 1 ? 1 : DEPTH[i]) }}>
