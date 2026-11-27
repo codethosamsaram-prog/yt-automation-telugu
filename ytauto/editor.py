@@ -345,11 +345,12 @@ def _cutout_plate(src: Image.Image) -> Image.Image | None:
     return plate.convert("RGB")
 
 
-def thumbnail(base: Path, text: str, work: Path, out: Path, log) -> Path:
+def thumbnail(base: Path, text: str, work: Path, out: Path, log, cutout: bool = True) -> Path:
+    """cutout=False keeps the whole scene (variants: the cut-out dropped the story, e.g. a boulder without its temple)."""
     src = Image.open(base).convert("RGB")
     im = None
     try:
-        im = _cutout_plate(src)
+        im = _cutout_plate(src) if cutout else None
     except Exception as exc:  # noqa: BLE001 - the classic plate below is always available
         log.event("thumbnail", f"cut-out failed ({type(exc).__name__}); classic plate")
     style = "cut-out" if im is not None else "classic"

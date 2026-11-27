@@ -30,7 +30,7 @@ def _thumb_variants(board: dict, base: Path, work: Path, log) -> list[Path]:
         got = ai_scenes.shot(v["visual"], board.get("characters") or {}, seed=500 + j, errors=errs)
         dst = settings.OUTPUT / f"thumb_{'bc'[j]}.jpg"
         try:
-            editor.thumbnail(Path(got["file"]) if got else base, v["text"], work, dst, log)
+            editor.thumbnail(Path(got["file"]) if got else base, v["text"], work, dst, log, cutout=False)
             out.append(dst)
         except Exception as exc:  # noqa: BLE001 - a variant is a bonus
             log.event("thumbnail", f"variant {'bc'[j]} failed: {exc}")
