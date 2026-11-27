@@ -1,0 +1,182 @@
+{
+  "date": "20261128",
+  "started": "2026-11-28T00:39:51+05:30",
+  "events": [
+    {
+      "t": "2026-11-28T00:39:51+05:30",
+      "step": "validate",
+      "msg": "5 beats, 48 words, visuals {'ai_video': 0, 'ai_image': 5, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-11-28T00:39:51+05:30",
+      "step": "validate",
+      "msg": "warning: no callout cards: add 'callout' to the key stat/hook beats"
+    },
+    {
+      "t": "2026-11-28T00:42:11+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 5/5 beats"
+    },
+    {
+      "t": "2026-11-28T00:42:11+05:30",
+      "step": "motion",
+      "msg": "5 scenes: story=5, photo=0, map=0, document=0, checklist=0, split=0, chapter=0; AI shots {'generated': 0, 'cached': 7, 'failed': 0, 'providers': {}}; hero clips {'made': 3, 'cached': 0, 'failed': 0, 'by': {'wan22': 3}}"
+    },
+    {
+      "t": "2026-11-28T00:42:11+05:30",
+      "step": "music",
+      "msg": "krishna_flute (krishna_flute.wav), volume 0.19, duck 0.5"
+    },
+    {
+      "t": "2026-11-28T00:47:55+05:30",
+      "step": "render",
+      "msg": "motion engine: 5 scenes, 18.1 MB, 3 archive credits, 7 AI images"
+    },
+    {
+      "t": "2026-11-28T00:48:43+05:30",
+      "step": "thumbnail",
+      "msg": "thumbnail.jpg 305 KB, classic, text 'కూలని ఆలయం!'"
+    },
+    {
+      "t": "2026-11-28T00:48:54+05:30",
+      "step": "thumbnail",
+      "msg": "thumb_b.jpg 147 KB, cut-out, text 'ఒక్క బండరాయి'"
+    },
+    {
+      "t": "2026-11-28T00:49:03+05:30",
+      "step": "thumbnail",
+      "msg": "thumb_c.jpg 131 KB, cut-out, text '2013 రాత్రి'"
+    },
+    {
+      "t": "2026-11-28T00:49:07+05:30",
+      "step": "verify",
+      "msg": "ok: 31.87s, 18.1 MB, mean -16.7 dB",
+      "report": {
+        "duration": 31.87,
+        "size_mb": 18.1,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "4333010"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "192353"
+        },
+        "mean_volume_db": -16.7,
+        "problems": []
+      }
+    },
+    {
+      "t": "2026-11-28T00:49:17+05:30",
+      "step": "qa",
+      "msg": "PASSED: a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 14.9 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 31.87,
+        "scenes": {
+          "story": 5,
+          "photo": 0,
+          "map": 0,
+          "document": 0,
+          "checklist": 0,
+          "split": 0,
+          "chapter": 0
+        },
+        "checks": {
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 10,
+            "archive_credits": 3,
+            "ai_images": 7
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 2.8,
+            "true_peak_dbfs": -2.2
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.9,
+            "music_lufs": -29.8,
+            "voice_over_music_db": 14.9
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": true,
+        "frames": [
+          "qa_frame_1.png @ 2.7s",
+          "qa_frame_2.png @ 8.0s",
+          "qa_frame_3.png @ 13.3s",
+          "qa_frame_4.png @ 18.6s",
+          "qa_frame_5.png @ 23.9s",
+          "qa_frame_6.png @ 29.2s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2026-11-28T00:50:22+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-11-28T00:50:24+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/t9N5DjG73rw privacy=private"
+    },
+    {
+      "t": "2026-11-28T00:50:24+05:30",
+      "step": "publish",
+      "msg": "thumbnail not set (403); phone-verify the channel to allow custom thumbnails"
+    },
+    {
+      "t": "2026-11-28T00:50:24+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-11-28T00:50:26+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/13ZO9rgVzn0 privacy=private"
+    }
+  ],
+  "status": "awaiting_review",
+  "topic": "TEST hero clips (not a real topic)",
+  "title": "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood",
+  "youtube": {
+    "video_id": "t9N5DjG73rw",
+    "url": "https://youtu.be/t9N5DjG73rw",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": false,
+    "synthetic": true,
+    "shorts": [
+      {
+        "video_id": "13ZO9rgVzn0",
+        "url": "https://youtu.be/13ZO9rgVzn0",
+        "title": "వరదలో కూడా కూలని ఆలయం! | Kedarnath"
+      }
+    ]
+  }
+}
