@@ -12,6 +12,8 @@ Provider chain, all $0, all cached by prompt (re-renders never spend quota twice
      (each Cloudflare step tries the owner's account, then CF_BACKUP_1..3 lent by friends)
   3. NVIDIA build.nvidia.com FLUX.1 [schnell]                        (one-time free credits)
   4. Hugging Face ZeroGPU   black-forest-labs/FLUX.2-klein-4B Space  (reference images, daily GPU quota)
+  5. Pollinations.ai FLUX                                           (free; needs POLLINATIONS_TOKEN, else it
+                                                                     stamps a watermark, so it's skipped)
   -> None: the caller falls back to the beat's archive photo.
 
     python -m ytauto.scenes "a pilot in an orange pressure suit in a dark cockpit" [--char pilot="..."]
@@ -143,11 +145,29 @@ def _nvidia(prompt: str, refs: list[Path], seed: int) -> bytes:
     return base64.b64decode(arts[0]["base64"])
 
 
+def _pollinations(prompt: str, refs: list[Path], seed: int) -> bytes:
+    """Pollinations.ai FLUX, free. Only with a (free) account token: anonymous images carry a watermark."""
+    token = settings.env("POLLINATIONS_TOKEN")
+    if not token:
+        raise Quota("POLLINATIONS_TOKEN not set (anonymous images are watermarked)")
+    from urllib.parse import quote
+    resp = requests.get(f"https://image.pollinations.ai/prompt/{quote(prompt[:1500])}", timeout=180,
+                        headers={"Authorization": f"Bearer {token}"},
+                        params={"width": W, "height": H, "model": "flux", "seed": seed, "nologo": "true",
+                                "private": "true"})
+    if resp.status_code in (401, 402, 403, 429):
+        raise Quota(f"pollinations: HTTP {resp.status_code}")
+    if resp.status_code >= 400 or not resp.headers.get("content-type", "").startswith("image/"):
+        raise RuntimeError(f"pollinations: HTTP {resp.status_code} {resp.text[:160]}")
+    return resp.content
+
+
 PROVIDERS = [
     ("cf-flux2-klein", lambda pr, refs, seed: _cf("@cf/black-forest-labs/flux-2-klein-4b", pr, refs, seed)),
     ("cf-flux1-schnell", lambda pr, refs, seed: _cf("@cf/black-forest-labs/flux-1-schnell", pr, [], seed)),
     ("nvidia-flux1-schnell", _nvidia),
     ("hf-flux2-klein", _hf_space),
+    ("pollinations-flux", _pollinations),
 ]
 
 
