@@ -27,3 +27,5 @@ web/.vercel/
 research/transcripts/
 research/thumbs/*.jpg
 research/vc_compare_out/
+research/omnivoice_out/
+client_secret*.json
