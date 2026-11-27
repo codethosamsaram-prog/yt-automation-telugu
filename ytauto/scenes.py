@@ -7,6 +7,9 @@ jaw, ..."}) is spliced into every prompt that mentions @pilot, and FLUX.2 [klein
 character's generated reference portrait as an input image.
 
 Provider chain, all $0, all cached by prompt (re-renders never spend quota twice):
+  0. Hugging Face ZeroGPU   Tongyi-MAI/Z-Image-Turbo Space (Apache-2.0), 2048x1152, much sharper and more
+     photoreal (tested 2026-11-28 vs Cloudflare klein: 2048 px vs 1344 px, real faces/cloth/water). Text-to-image
+     only, so it takes shots WITHOUT @character references; the owner's HF_TOKEN, then FRIEND_n_HUGGING_KEY.
   1. Cloudflare Workers AI  @cf/black-forest-labs/flux-2-klein-4b   (reference images, 10k neurons/day)
   2. Cloudflare Workers AI  @cf/black-forest-labs/flux-1-schnell     (no references)
      (each Cloudflare step tries the owner's account, then CF_BACKUP_1..3 lent by friends)
@@ -49,6 +52,10 @@ stats = {"generated": 0, "cached": 0, "failed": 0, "providers": {}}
 
 class Quota(RuntimeError):
     pass
+
+
+class Skip(RuntimeError):
+    """The provider can't make this kind of shot (e.g. needs references): try the next one, nothing is 'dead'."""
 
 
 def expand(prompt: str, characters: dict[str, str | dict]) -> tuple[str, list[str]]:
@@ -127,6 +134,39 @@ def _hf_space(prompt: str, refs: list[Path], seed: int) -> bytes:
     return Path(p).read_bytes()
 
 
+_zimage_dead: set[str] = set()
+_zimage_made = [0]
+ZIMAGE_MAX = int(__import__("os").getenv("ZIMAGE_MAX", "40"))  # shares the HF GPU quota with hero clips
+
+
+def _zimage(prompt: str, refs: list[Path], seed: int) -> bytes:
+    """Z-Image-Turbo on HF ZeroGPU, rotating through the owner's + friends' tokens (each has its own daily quota)."""
+    if refs:
+        raise Skip("z-image: no reference images (character shot)")
+    if _zimage_made[0] >= ZIMAGE_MAX:
+        raise Skip(f"z-image: per-video budget of {ZIMAGE_MAX} reached (saving GPU quota for hero clips)")
+    from gradio_client import Client
+    from .clips import tokens, _is_quota
+    last = "no HF token"
+    for who, tok in tokens():
+        if who in _zimage_dead:
+            continue
+        try:
+            client = Client("Tongyi-MAI/Z-Image-Turbo", token=tok, verbose=False)
+            imgs, _, _ = client.predict(prompt[:1800], "2048x1152 ( 16:9 )", seed, 8, 3.0, False, [],
+                                        api_name="/generate")
+            im = imgs[0]["image"]
+            _zimage_made[0] += 1
+            return Path(im if isinstance(im, str) else im["path"]).read_bytes()
+        except Exception as exc:  # noqa: BLE001
+            last = f"{type(exc).__name__}: {str(exc)[:160]}"
+            if _is_quota(last):
+                _zimage_dead.add(who)
+                continue
+            raise RuntimeError(f"z-image: {last}") from exc
+    raise Quota(f"z-image: every token's ZeroGPU quota is used up ({last[:80]})")
+
+
 def _nvidia(prompt: str, refs: list[Path], seed: int) -> bytes:
     """NVIDIA build.nvidia.com hosted FLUX.1 [schnell] (one-time free starter credits, no references)."""
     key = settings.env("NVIDIA_API_KEY")
@@ -163,6 +203,7 @@ def _pollinations(prompt: str, refs: list[Path], seed: int) -> bytes:
 
 
 PROVIDERS = [
+    ("zimage-turbo", _zimage),
     ("cf-flux2-klein", lambda pr, refs, seed: _cf("@cf/black-forest-labs/flux-2-klein-4b", pr, refs, seed)),
     ("cf-flux1-schnell", lambda pr, refs, seed: _cf("@cf/black-forest-labs/flux-1-schnell", pr, [], seed)),
     ("nvidia-flux1-schnell", _nvidia),
@@ -179,6 +220,8 @@ def _generate(prompt: str, refs: list[Path], seed: int, errors: list[str]) -> tu
         for attempt in range(2):
             try:
                 return fn(prompt, refs, seed), name
+            except Skip:
+                break  # this provider can't do this kind of shot; not a quota problem
             except Quota as exc:
                 _dead.add(group)
                 errors.append(f"{name}: {exc}")
