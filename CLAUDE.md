@@ -157,6 +157,8 @@ changing on screen every 2-3 s.
   - `inset`: `{"search": "Francis Gary Powers", "pick": 2, "label": "REAL PHOTO, 1960"}`, a real archive photo that
     pops in as evidence over the AI scene. Use one every 4-6 beats for the key real people, documents and objects. Pick it
     from the contact sheet: `cd motion && python -m pipeline.archive "<search>"`.
+    For temple, deity and mythology stories try `--source met --source artic` (also searched by default): The Met and the Art Institute of Chicago give
+    public-domain (CC0) Indian sculpture, temple art and miniature paintings ("Shiva Nataraja", "Vishnu", "Chola bronze").
 - Keep `search` (+ `pick`) on every shot beat: it's the fallback photo when the free image quota runs out.
 - `era: "archival"` gives shots the film-grain look (pre-1990 stories).
 - Budget: Cloudflare's free tier is about 150 images a day (each image ~60 of the 10k neurons). Keep it to **70 AI shots
@@ -169,6 +171,8 @@ the real photo IS the point.
 - `{"type": "map", "map": {"pins": [{"lonlat": [lon, lat], "label": "Kadena", "at": 0.3}], "routes": [{"from": [lon, lat],
   "to": [lon, lat], "at": 0.8, "color": "#38BDF8", "dashed": true}], "focus": [[lon, lat], [lon, lat]]}}`: real
   geography with great-circle routes. `at` is seconds from the scene start: time it to the words. Coordinates must be real.
+  Get them with `python -m ytauto.geo "<place>, <district>, <state>"` (OpenStreetMap; India only unless `--world`). It
+  prints the top 3 matches: CHECK the state/country in the name (a bare "Kedarnath Temple" matches Nepal and Gujarat).
 - `{"type": "document", "fact": {"title": ..., "source": "Wikipedia, '<page>' (CC BY-SA 4.0)", "headline": "<3-5 words>",
   "paragraphs": ["<verbatim source sentences>", ...], "highlight": ["<the one sentence the line is about>"]}}`: a fact
   sheet with highlighter sweeps. Quote the source **verbatim**; this is the "here's the evidence" beat.

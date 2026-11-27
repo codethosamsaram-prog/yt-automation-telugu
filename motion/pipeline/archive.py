@@ -7,6 +7,9 @@ Sources, all free and keyless:
   wikimedia : Wikimedia Commons (public domain / CC BY / CC BY-SA only, reuses ytauto.visuals._commons rules)
   nasa      : NASA Image and Video Library (images-api.nasa.gov), generally public domain
   openverse : Openverse (api.openverse.org), filtered to licences allowing commercial use + modification
+  met       : The Metropolitan Museum of Art (public-domain objects only, CC0): Indian sculpture, temple art
+  artic     : Art Institute of Chicago (public-domain works only, CC0): paintings, miniatures, sculpture
+              (both found via github.com/public-apis/public-apis; best for temple/mythology/history topics)
 
 Stage 1 (Claude) runs the CLI, LOOKS at the contact sheet and writes the chosen file into the scene
 ("image": "<path>"). A scene that only has "search" gets candidate #1 automatically (fetch()).
@@ -41,8 +44,9 @@ def _get(url: str, **kw) -> requests.Response:
     """GET that honours 429 Retry-After (Wikimedia rate-limits bursts) instead of failing the source."""
     import time
     timeout = kw.pop("timeout", 40)
+    headers = {**UA, **kw.pop("headers", {})}
     for attempt in range(4):
-        r = requests.get(url, timeout=timeout, headers=UA, **kw)
+        r = requests.get(url, timeout=timeout, headers=headers, **kw)
         if r.status_code != 429:
             r.raise_for_status()
             return r
@@ -147,7 +151,54 @@ def openverse(query: str, n: int) -> list[dict]:
     return out[: n * 2]
 
 
-SOURCES = {"wikimedia": wikimedia, "nasa": nasa, "openverse": openverse}
+def met(query: str, n: int) -> list[dict]:
+    """The Met (collectionapi.metmuseum.org, keyless): only isPublicDomain objects (CC0). Strong for Indian
+    sculpture, temple art and miniature paintings (temple/mythology topics)."""
+    r = _get("https://collectionapi.metmuseum.org/public/collection/v1.1/search",
+             params={"q": query, "hasImages": "true", "limit": n * 2})   # v1/search retired 2026-10-01
+    r.raise_for_status()
+    ids = (r.json().get("objectIDs") or [])[: n * 2]
+
+    def one(oid: int) -> dict | None:
+        try:
+            d = requests.get(f"https://collectionapi.metmuseum.org/public/collection/v1/objects/{oid}",
+                             timeout=20, headers=UA).json()
+        except Exception:  # noqa: BLE001
+            return None
+        if not d.get("isPublicDomain") or not d.get("primaryImage"):
+            return None
+        return {"url": d["primaryImage"], "preview": d.get("primaryImageSmall") or d["primaryImage"], "w": 0, "h": 0,
+                "title": d.get("title") or "untitled", "license": "CC0 (The Met, public domain)",
+                "author": d.get("artistDisplayName") or d.get("culture") or "The Met",
+                "source_url": d.get("objectURL", ""), "provider": "met",
+                "desc": " ".join(filter(None, [d.get("objectDate"), d.get("culture"), d.get("medium")]))[:200]}
+
+    with ThreadPoolExecutor(6) as ex:
+        return [c for c in ex.map(one, ids) if c]
+
+
+def artic(query: str, n: int) -> list[dict]:
+    """Art Institute of Chicago (api.artic.edu, keyless): public-domain works only (CC0), IIIF images."""
+    r = _get("https://api.artic.edu/api/v1/artworks/search", headers={**UA, "AIC-User-Agent": settings.USER_AGENT},
+             params={"q": query, "query[term][is_public_domain]": "true", "limit": n * 2,
+                     "fields": "id,title,image_id,artist_display,date_display,thumbnail"})
+    r.raise_for_status()
+    out = []
+    for d in r.json().get("data", []):
+        if not d.get("image_id"):
+            continue
+        base = f"https://www.artic.edu/iiif/2/{d['image_id']}/full"
+        th = d.get("thumbnail") or {}
+        out.append({"url": f"{base}/1686,/0/default.jpg", "preview": f"{base}/400,/0/default.jpg",
+                    "w": th.get("width") or 0, "h": th.get("height") or 0, "title": d.get("title") or "untitled",
+                    "license": "CC0 (Art Institute of Chicago, public domain)",
+                    "author": (d.get("artist_display") or "Art Institute of Chicago").split("\n")[0][:80],
+                    "source_url": f"https://www.artic.edu/artworks/{d['id']}", "provider": "artic",
+                    "desc": d.get("date_display") or ""})
+    return out
+
+
+SOURCES = {"wikimedia": wikimedia, "nasa": nasa, "openverse": openverse, "met": met, "artic": artic}
 
 
 # ---------- download, filter, cache ----------
