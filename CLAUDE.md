@@ -48,6 +48,23 @@ After he records and presses "Make my video", the recorder starts `.github/workf
 
 Schedule the routine at 08:00 IST (Phase A) and again every 2 hours until 20:00 IST (Phase B as soon as he has picked).
 
+## YouTube skills (`.claude/skills/yt-*`, youtube-agent-skill, MIT; added 2026-11-27)
+
+Eleven skills + offline Python tools. The channel's voice profile is `.claude/youtube/voice.md` (never ask for
+videos). They are written for English creators, so use them as checks, and our rules in this file win on conflict
+(title format, Telugu narration, no publishing by the skills). The tools only understand ENGLISH: run them on an
+English gloss, then write the Telugu.
+- **Phase A** (topics): rank ideas the `/yt-viral` way (multiple over each channel's own median, not raw views):
+  `python3 .claude/skills/yt-viral/swipe.py <collected.json> --min 2.0` when you have collected outlier data.
+- **Phase B** (script): write 5 hook options from `.claude/skills/yt-script/hooks.json` + the playbook's 4 hook types,
+  score their English glosses (`python3 .claude/skills/yt-script/hookscore.py hooks.txt`), use the top one as beat 0.
+- **Phase B** (packaging): lint the English half of the title against the thumbnail text, translated
+  (`python3 .claude/skills/yt-package/title.py --title "<English part>" --thumb "<thumbnail text in English>"`);
+  fix duplication and vagueness. Our title stays "<Telugu hook> | <English>", under 95 chars; ignore the 60-char rule
+  for the Telugu half. Use `/yt-seo` for the description's English paragraph and the 15 tags.
+- **On request only** (the owner asks in a chat): `/yt-retention` (his retention CSV export), `/yt-audit`,
+  `/yt-comment`, `/yt-shorts`, `/yt-plan`, `/yt-chapters`, `/yt-edit`.
+
 ## Read before writing (owner's request, 2026-11-26)
 
 - **`research/SCRIPT_PLAYBOOK.md`**: how the top Telugu deep-dive videos hook, escalate and end. Use the
@@ -64,6 +81,7 @@ git pull --rebase || true
 which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core)
 fc-list | grep -qi "Noto Sans Telugu" || sudo apt-get install -y -qq fonts-noto-core
 pip install -q -r requirements.txt
+mkdir -p ~/.claude/youtube && cp .claude/youtube/voice.md ~/.claude/youtube/voice.md   # channel voice for the yt-* skills
 ```
 
 The keys come from the routine's environment: `CF_ACCOUNT_ID`, `CF_API_TOKEN`, `HF_TOKEN`,
