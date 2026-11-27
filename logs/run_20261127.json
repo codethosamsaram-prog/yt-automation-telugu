@@ -1,81 +1,76 @@
 {
   "date": "20261127",
-  "started": "2026-11-27T01:14:05+05:30",
+  "started": "2026-11-27T19:21:40+05:30",
   "events": [
     {
-      "t": "2026-11-27T01:14:05+05:30",
+      "t": "2026-11-27T19:21:40+05:30",
       "step": "validate",
       "msg": "5 beats, 48 words, visuals {'ai_video': 0, 'ai_image': 5, 'stock_video': 0}"
     },
     {
-      "t": "2026-11-27T01:14:05+05:30",
+      "t": "2026-11-27T19:21:40+05:30",
       "step": "validate",
       "msg": "warning: no callout cards: add 'callout' to the key stat/hook beats"
     },
     {
-      "t": "2026-11-27T01:15:04+05:30",
-      "step": "scenes",
-      "msg": "beat 1: cf-flux1-schnell: RuntimeError @cf/black-forest-labs/flux-1-schnell: HTTP 400 {\"errors\":[{\"message\":\"AiError: Bad input: Error: Additional or unevaluat; cf-flux2-klein: RuntimeError @cf/black-forest-labs/flux-2-klein-4b: HTTP 400 {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged."
-    },
-    {
-      "t": "2026-11-27T01:15:23+05:30",
+      "t": "2026-11-27T19:22:33+05:30",
       "step": "voice",
       "msg": "narrator takes for 5/5 beats"
     },
     {
-      "t": "2026-11-27T01:15:23+05:30",
+      "t": "2026-11-27T19:22:33+05:30",
       "step": "motion",
-      "msg": "5 scenes: story=5, photo=0, map=0, document=0, checklist=0, split=0, chapter=0; AI shots {'generated': 7, 'cached': 0, 'failed': 0, 'providers': {'cf#0': 6, 'cf-flux2-klein': 6, 'nvidia-flux1-schnell': 1}}"
+      "msg": "5 scenes: story=5, photo=0, map=0, document=0, checklist=0, split=0, chapter=0; AI shots {'generated': 7, 'cached': 0, 'failed': 0, 'providers': {'cf#0': 7, 'cf-flux2-klein': 7}}"
     },
     {
-      "t": "2026-11-27T01:15:23+05:30",
+      "t": "2026-11-27T19:22:33+05:30",
       "step": "music",
       "msg": "krishna_flute (krishna_flute.wav), volume 0.19, duck 0.5"
     },
     {
-      "t": "2026-11-27T01:19:24+05:30",
+      "t": "2026-11-27T19:26:39+05:30",
       "step": "render",
-      "msg": "motion engine: 5 scenes, 13.5 MB, 3 archive credits, 7 AI images"
+      "msg": "motion engine: 5 scenes, 14.9 MB, 3 archive credits, 7 AI images"
     },
     {
-      "t": "2026-11-27T01:20:00+05:30",
+      "t": "2026-11-27T19:27:22+05:30",
       "step": "thumbnail",
-      "msg": "thumbnail.jpg 289 KB, classic, text 'కూలని ఆలయం!'"
+      "msg": "thumbnail.jpg 305 KB, classic, text 'కూలని ఆలయం!'"
     },
     {
-      "t": "2026-11-27T01:20:03+05:30",
+      "t": "2026-11-27T19:27:25+05:30",
       "step": "verify",
-      "msg": "ok: 28.91s, 13.5 MB, mean -16.1 dB",
+      "msg": "ok: 31.21s, 14.9 MB, mean -16.8 dB",
       "report": {
-        "duration": 28.91,
-        "size_mb": 13.5,
+        "duration": 31.21,
+        "size_mb": 14.9,
         "video": {
           "codec_name": "h264",
           "codec_type": "video",
           "width": 1920,
           "height": 1080,
           "r_frame_rate": "30/1",
-          "bit_rate": "3542352"
+          "bit_rate": "3610089"
         },
         "audio": {
           "codec_name": "aac",
           "codec_type": "audio",
           "sample_rate": "48000",
           "r_frame_rate": "0/0",
-          "bit_rate": "192279"
+          "bit_rate": "191950"
         },
-        "mean_volume_db": -16.1,
+        "mean_volume_db": -16.8,
         "problems": []
       }
     },
     {
-      "t": "2026-11-27T01:20:08+05:30",
+      "t": "2026-11-27T19:27:32+05:30",
       "step": "qa",
-      "msg": "PASSED: a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 14.5 dB over music",
+      "msg": "PASSED: a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 13.6 dB over music",
       "report": {
         "video": "final_video.mp4",
         "engine": "motion",
-        "duration": 28.91,
+        "duration": 31.21,
         "scenes": {
           "story": 5,
           "photo": 0,
@@ -103,14 +98,14 @@
           "c_loudness": {
             "pass": true,
             "integrated_lufs": -14.0,
-            "lra_lu": 2.4,
-            "true_peak_dbfs": -2.5
+            "lra_lu": 1.7,
+            "true_peak_dbfs": -2.2
           },
           "c_music_present": {
             "pass": true,
-            "voice_lufs": -15.5,
-            "music_lufs": -30.0,
-            "voice_over_music_db": 14.5
+            "voice_lufs": -14.9,
+            "music_lufs": -28.5,
+            "voice_over_music_db": 13.6
           },
           "d_tts_text_clean": {
             "pass": true,
@@ -119,37 +114,42 @@
         },
         "passed": true,
         "frames": [
-          "qa_frame_1.png @ 2.4s",
-          "qa_frame_2.png @ 7.2s",
-          "qa_frame_3.png @ 12.0s",
-          "qa_frame_4.png @ 16.9s",
-          "qa_frame_5.png @ 21.7s",
-          "qa_frame_6.png @ 26.5s"
+          "qa_frame_1.png @ 2.6s",
+          "qa_frame_2.png @ 7.8s",
+          "qa_frame_3.png @ 13.0s",
+          "qa_frame_4.png @ 18.2s",
+          "qa_frame_5.png @ 23.4s",
+          "qa_frame_6.png @ 28.6s"
         ],
         "spectrogram": "spectrogram.png"
       }
     },
     {
-      "t": "2026-11-27T01:20:09+05:30",
+      "t": "2026-11-27T19:27:32+05:30",
       "step": "publish",
       "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
     },
     {
-      "t": "2026-11-27T01:20:11+05:30",
+      "t": "2026-11-27T19:27:34+05:30",
       "step": "publish",
-      "msg": "uploaded https://youtu.be/Y0AxHgGY2qk privacy=private"
+      "msg": "uploaded https://youtu.be/nWrRw06kTPE privacy=private"
+    },
+    {
+      "t": "2026-11-27T19:27:34+05:30",
+      "step": "publish",
+      "msg": "thumbnail not set (403); phone-verify the channel to allow custom thumbnails"
     }
   ],
   "status": "awaiting_review",
   "topic": "Kedarnath temple survived 2013 flood (30s sample)",
   "title": "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood",
   "youtube": {
-    "video_id": "Y0AxHgGY2qk",
-    "url": "https://youtu.be/Y0AxHgGY2qk",
+    "video_id": "nWrRw06kTPE",
+    "url": "https://youtu.be/nWrRw06kTPE",
     "publish_at": null,
     "review": true,
     "privacy": "private",
-    "thumbnail_set": true,
+    "thumbnail_set": false,
     "synthetic": true
   }
 }
