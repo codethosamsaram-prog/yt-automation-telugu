@@ -17,8 +17,19 @@ choose the topic or write a script before he has chosen). `<date>` = today in IS
 files in `boards/` and do exactly ONE of these phases:
 
 **Phase A: propose topics** (no `boards/<date>.topics.json` yet)
-1. Do steps 0-1 below (research). Pick **5 different topic ideas** that follow `research/thumbs/FINDINGS.md`
+1. Do steps 0-1 below (research), plus what's trending TODAY (owner's request 2026-11-28):
+   - `python -m ytauto.trends`: Google Trends India, Telugu Google News, YouTube's India trending chart, most-read
+     Telugu + India Wikipedia pages (digest printed, saved to data/trends.json).
+   - X/Twitter and Instagram have no free API (and trends24.in forbids AI readers), so use your web search:
+     "trending on X India today", "Telugu viral Instagram reels this week", "Telugu Twitter trending".
+   - A trend is a LEAD: turn it into a documented deep-dive angle (a film trailer about a real king -> the real
+     history; a temple in the news -> its centuries-old mystery). Avoid breaking news about living people and
+     ongoing court cases (facts change; defamation risk).
+   - Ask the council: write your shortlist + trend notes to a file, run
+     `python -m ytauto.council topics --brief <file>` and weigh its answers (logs/council/).
+   Pick **5 different topic ideas** that follow `research/thumbs/FINDINGS.md`
    (Indian stories, famous names, holy-place mysteries, concrete numbers; nothing in `logs/history.json`).
+   At least 2 of the 5 should ride a current trend; say which trend in `why`.
 2. Write `boards/<date>.topics.json`:
    `{"date": "<date>", "topics": [{"title_te": "<Telugu hook title>", "title_en": "<English title>",
    "why": "<1-2 lines: why it will get views, which facts are documented>", "hook": "<the opening idea>",
@@ -32,6 +43,9 @@ files in `boards/` and do exactly ONE of these phases:
    research it with step 2 (facts) first; if it can't be sourced, write the best documented angle on it.
 2. Do steps 2-3 below, but write the storyboard to **`boards/<date>.json`** (not `output/`), with
    `narration_roman` on every beat (he reads that line). Validate with `python -m ytauto.writer boards/<date>.json`.
+   Before pushing, get second opinions: `python -m ytauto.council hooks --brief <topic brief>` while choosing the hook,
+   then `python -m ytauto.council critique --board boards/<date>.json` on the draft. Apply the fixes you agree with
+   (Gemini's Telugu suggestions especially), re-validate. You decide; never copy a fact from the council.
 3. `git add boards/<date>.json && git commit -m "board: <date> <topic>" && git push`. That push emails him the
    phone recorder link (`web/`, hosted on Vercel). **Stop.** Do NOT run Stage 2 and do not upload.
 
@@ -83,6 +97,9 @@ fc-list | grep -qi "Noto Sans Telugu" || sudo apt-get install -y -qq fonts-noto-
 pip install -q -r requirements.txt
 mkdir -p ~/.claude/youtube && cp .claude/youtube/voice.md ~/.claude/youtube/voice.md   # channel voice for the yt-* skills
 ```
+
+Council keys (optional, each member is skipped without its key): `NVIDIA_API_KEY` (Kimi + Mistral), `GEMINI_API_KEY`,
+`GROQ_API_KEY`, `OPENROUTER_API_KEY`. `python -m ytauto.trends` uses the YouTube keys for the India trending chart.
 
 The keys come from the routine's environment: `CF_ACCOUNT_ID`, `CF_API_TOKEN`, `HF_TOKEN`,
 `PEXELS_API_KEY`, `PIXABAY_API_KEY`, `YOUTUBE_CLIENT_SECRET` (the JSON text of the Google OAuth client
@@ -260,4 +277,6 @@ storytelling style through the script and the edit, never by copying a voice.
 api.cloudflare.com, huggingface.co, router.huggingface.co, *.hf.space, api.pexels.com, pixabay.com,
 *.pexels.com, *.pixabay.com, commons.wikimedia.org, upload.wikimedia.org, en.wikipedia.org,
 speech.platform.bing.com (edge-tts), www.youtube.com, *.googlevideo.com (yt-dlp), www.googleapis.com,
-oauth2.googleapis.com, pypi.org, files.pythonhosted.org, github.com.
+oauth2.googleapis.com, pypi.org, files.pythonhosted.org, github.com, trends.google.com, news.google.com,
+wikimedia.org, te.wikipedia.org, nominatim.openstreetmap.org, collectionapi.metmuseum.org, api.artic.edu, www.artic.edu,
+integrate.api.nvidia.com, generativelanguage.googleapis.com, api.groq.com, openrouter.ai.
