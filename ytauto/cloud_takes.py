@@ -7,6 +7,7 @@ with the desktop recorder, so the line hashes, durations and the radio-storytell
     python -m ytauto.cloud_takes --storyboard output/storyboard.json --zip-url "https://.../takes.zip"
     python -m ytauto.cloud_takes --storyboard output/storyboard.json --zip local_takes.zip
     ... --voice-change      # first turn the owner's voice into the assets/vc_target voice (Kaggle GPU)
+    python -m ytauto.cloud_takes --storyboard boards/X.json --tts   # no recording: OmniVoice reads the lines (Kaggle GPU)
 """
 
 from __future__ import annotations
@@ -69,11 +70,15 @@ def main() -> int:
     src = ap.add_mutually_exclusive_group(required=True)
     src.add_argument("--zip-url")
     src.add_argument("--zip", type=Path)
+    src.add_argument("--tts", action="store_true", help="no takes: AI narration in the target voice (ytauto.kaggle_tts)")
     ap.add_argument("--voice-change", action="store_true",
                     help="convert the takes to the assets/vc_target voice on Kaggle's GPU first (ytauto.kaggle_vc)")
     a = ap.parse_args()
     board = json.loads(a.storyboard.read_text(encoding="utf-8"))
-    if a.zip_url:
+    if a.tts:
+        from . import kaggle_tts
+        data = kaggle_tts.synthesize_zip(board)
+    elif a.zip_url:
         resp = requests.get(a.zip_url, timeout=300)
         resp.raise_for_status()
         data = resp.content
@@ -82,7 +87,7 @@ def main() -> int:
     if a.voice_change:
         from . import kaggle_vc
         data = kaggle_vc.convert_zip(clean_zip(data))
-    done = install(board, data, converted=a.voice_change)
+    done = install(board, data, converted=a.voice_change or a.tts)
     st = human_voice.status(board)
     missing = [i + 1 for i, s in enumerate(st) if s != "ok"]
     print(f"[takes] installed {len(done)} files; {st.count('ok')}/{len(st)} lines ready"

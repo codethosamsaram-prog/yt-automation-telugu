@@ -37,6 +37,11 @@ files in `boards/` and do exactly ONE of these phases:
 
 **Nothing to do:** topics proposed but no choice yet (he hasn't picked; just stop), or `boards/<date>.json` exists.
 
+**Voice mode (repo variable `VOICE_MODE`):** `tts` (owner's pick 2026-11-27) = he does NOT record: the board push
+starts render.yml directly and OmniVoice reads every `narration` line in the target voice on Kaggle
+(`ytauto/kaggle_tts.py`). So write `narration` for a TTS reader: numbers and English words spelled phonetically in
+Telugu script, `...` and `,` for pauses. If Kaggle fails, he gets the recorder email instead. Unset = phone recording.
+
 After he records and presses "Make my video", the recorder starts `.github/workflows/render.yml`: takes ->
 (Kaggle voice change, `ytauto/kaggle_vc.py`) -> render + QA -> YouTube PRIVATE -> review email with a
 "Yes, publish" button. Failure emails are OFF (repo variable `NOTIFY_FAILURES`); failures show in GitHub Actions.

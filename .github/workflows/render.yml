@@ -10,6 +10,7 @@ on:
     inputs:
       storyboard: { description: "storyboard JSON in the repo", default: "output/storyboard.json" }
       takes_url: { description: "zip of the phone takes (beat_00..NN)", required: false }
+      voice: { description: "'tts' = no takes, OmniVoice reads the script (Kaggle GPU)", required: false }
       minutes: { description: "length scale for short tests, e.g. 0.5", required: false }
       upload: { description: "upload to YouTube as private", type: boolean, default: true }
   repository_dispatch:
@@ -25,6 +26,7 @@ jobs:
     env:
       STORYBOARD: ${{ github.event.inputs.storyboard || github.event.client_payload.storyboard || 'output/storyboard.json' }}
       TAKES_URL: ${{ github.event.inputs.takes_url || github.event.client_payload.takes_url }}
+      VOICE: ${{ github.event.inputs.voice || github.event.client_payload.voice }}
       MINUTES: ${{ github.event.inputs.minutes || github.event.client_payload.minutes }}
       UPLOAD: ${{ github.event.inputs.upload || github.event.client_payload.upload || 'true' }}
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
@@ -84,6 +86,14 @@ jobs:
         run: |
           VC=""; [ "$VOICE_CHANGE" = "true" ] && VC="--voice-change"
           python -m ytauto.cloud_takes --storyboard "$STORYBOARD" --zip-url "$TAKES_URL" $VC
+
+      - name: AI narration (no recording)
+        if: env.TAKES_URL == '' && env.VOICE == 'tts'
+        run: |
+          # Kaggle down or queued too long -> the owner gets the phone recorder email instead, so the day isn't lost
+          python -m ytauto.cloud_takes --storyboard "$STORYBOARD" --tts || {
+            echo "::warning::AI narration failed; emailing the recorder link"
+            python -m ytauto.notify record --board "$STORYBOARD"; exit 1; }
 
       - name: Render + QA (+ private upload)
         run: |

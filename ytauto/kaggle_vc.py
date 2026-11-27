@@ -74,7 +74,7 @@ def _kaggle(*args: str, check: bool = True) -> subprocess.CompletedProcess:
     env = dict(os.environ)
     if env.get("KAGGLE_TOKEN") and not env.get("KAGGLE_API_TOKEN"):   # new-style KGAT_ tokens
         env["KAGGLE_API_TOKEN"] = env["KAGGLE_TOKEN"]
-    return subprocess.run([sys.executable, "-m", "kaggle", *args], capture_output=True, text=True, check=check,
+    return subprocess.run([sys.executable, "-m", "kaggle", *args], capture_output=True, text=True, encoding="utf-8", errors="replace", check=check,
                           env=env, cwd=_CWD)
 
 
