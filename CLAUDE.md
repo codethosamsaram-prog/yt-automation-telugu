@@ -161,8 +161,10 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
 - Ending: resolve the main question, leave one open mystery, one closing thought, then ONE identity-based subscribe
   line ("ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం సబ్‌స్క్రైబ్ చేసుకోండి"), never "like, share, subscribe". Single-part videos
   only (owner, 2026-11-28): no "Episode 2", no series promises. Never ask to subscribe mid-video.
-- **Hero clips:** set `"video": true` on 5-8 shots (beat 0 + the biggest reveals + the ending): the shot's AI image is
-  animated into a real video clip (`ytauto/clips.py`). Pick shots with clear motion in the words (water rushing, a crowd
+- **Hero clips:** set `"video": true` on 25-30 AI shots (about 1 in 5; owner, 2026-11-28: the college A6000 makes
+  them, `gpu_worker/`), spread through the whole video, and ALSO `"hero": true` on the 6-8 most important of them
+  (beat 0 + the biggest reveals + the ending). When the college GPU is offline, only the `hero` ones are animated on the
+  free cloud GPUs. The shot's AI image is animated into a real video clip (`ytauto/clips.py`). Pick shots with clear motion in the words (water rushing, a crowd
   running, a door opening). If no clip can be made, the shot stays an animated photo, so it never breaks the render.
 - **Shorts:** set top-level `"shorts": [{"from": <beat>, "to": <beat>, "title": "<Telugu hook | English>"}, ...]`, 2 of
   them, each 35-50 s of narration: a self-contained mini-story that opens on its own hook and whose last line loops back

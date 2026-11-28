@@ -1,0 +1,14 @@
+# torch comes from the CUDA index (setup scripts); everything else from PyPI
+diffusers>=0.36.0
+transformers
+accelerate
+sentencepiece
+ftfy
+imageio
+imageio-ffmpeg
+fastapi
+uvicorn
+soundfile
+numpy
+pillow
+omnivoice

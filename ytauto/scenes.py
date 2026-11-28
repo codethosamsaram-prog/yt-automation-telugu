@@ -7,6 +7,8 @@ jaw, ..."}) is spliced into every prompt that mentions @pilot, and FLUX.2 [klein
 character's generated reference portrait as an input image.
 
 Provider chain, all $0, all cached by prompt (re-renders never spend quota twice):
+  -1. College A6000 GPU worker (gpu_worker/, ytauto/gpu.py): Z-Image-Turbo locally, no quota. Only when it's online,
+     and only for shots without @character references.
   0. Hugging Face ZeroGPU   Tongyi-MAI/Z-Image-Turbo Space (Apache-2.0), 2048x1152, much sharper and more
      photoreal (tested 2026-11-28 vs Cloudflare klein: 2048 px vs 1344 px, real faces/cloth/water). Text-to-image
      only, so it takes shots WITHOUT @character references; the owner's HF_TOKEN, then FRIEND_n_HUGGING_KEY.
@@ -167,6 +169,16 @@ def _zimage(prompt: str, refs: list[Path], seed: int) -> bytes:
     raise Quota(f"z-image: every token's ZeroGPU quota is used up ({last[:80]})")
 
 
+def _gpu_image(prompt: str, refs: list[Path], seed: int) -> bytes:
+    """The college A6000 (ytauto/gpu.py): same Z-Image-Turbo model, no quota, no per-video budget."""
+    from . import gpu
+    if refs:
+        raise Skip("gpu: no reference images (character shot)")
+    if not gpu.online():
+        raise Skip("gpu: offline")
+    return gpu.image(prompt[:2000], seed)
+
+
 def _nvidia(prompt: str, refs: list[Path], seed: int) -> bytes:
     """NVIDIA build.nvidia.com hosted FLUX.1 [schnell] (one-time free starter credits, no references)."""
     key = settings.env("NVIDIA_API_KEY")
@@ -203,6 +215,7 @@ def _pollinations(prompt: str, refs: list[Path], seed: int) -> bytes:
 
 
 PROVIDERS = [
+    ("gpu-zimage", _gpu_image),
     ("zimage-turbo", _zimage),
     ("cf-flux2-klein", lambda pr, refs, seed: _cf("@cf/black-forest-labs/flux-2-klein-4b", pr, refs, seed)),
     ("cf-flux1-schnell", lambda pr, refs, seed: _cf("@cf/black-forest-labs/flux-1-schnell", pr, [], seed)),

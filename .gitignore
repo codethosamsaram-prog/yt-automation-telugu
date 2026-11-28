@@ -30,3 +30,8 @@ research/vc_compare_out/
 research/omnivoice_out/
 client_secret*.json
 research/wan_out/
+gpu_worker/worker.env
+gpu_worker/.venv/
+gpu_worker/hf_cache/
+gpu_worker/cloudflared*
+gpu_worker/voice_ref.wav

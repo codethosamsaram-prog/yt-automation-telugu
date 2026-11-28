@@ -55,8 +55,25 @@ def lines(board: dict) -> list[tuple[str, str]]:
 
 
 def synthesize_zip(board: dict) -> bytes:
-    user = os.environ["KAGGLE_USERNAME"]
+    """The college A6000 first (no queue, ~1-2 min), then Kaggle's free T4."""
     todo = lines(board)
+    from . import gpu
+    if gpu.online():
+        try:
+            ref = io.BytesIO()
+            import soundfile as sf
+            sf.write(ref, kaggle_vc._load(kaggle_vc._target())[: 10 * kaggle_vc.SR], kaggle_vc.SR, format="WAV")
+            t0 = time.time()
+            data = gpu.tts(todo, ref.getvalue(), SPEED)
+            with zipfile.ZipFile(io.BytesIO(data)) as z:
+                missing = [n for n, _ in todo if f"{n}.wav" not in z.namelist()]
+            if missing:
+                raise RuntimeError(f"missing {missing[:3]}")
+            print(f"[tts] {len(todo)} lines on the college GPU in {time.time() - t0:.0f} s")
+            return data
+        except Exception as exc:  # noqa: BLE001
+            print(f"[tts] college GPU failed ({type(exc).__name__}: {str(exc)[:160]}); trying Kaggle")
+    user = os.environ["KAGGLE_USERNAME"]
     print(f"[tts] {len(todo)} lines -> OmniVoice on Kaggle GPU")
     with tempfile.TemporaryDirectory() as work:
         kaggle_vc._CWD = work

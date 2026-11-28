@@ -5,7 +5,9 @@ animated, so characters and places stay the same as in the still shots. Everythi
 re-render spends no quota. A clip that can't be made returns None and the shot stays an animated photo: the render
 never fails because of a clip.
 
-Providers (Hugging Face ZeroGPU Spaces, tried in order):
+Providers, tried in order:
+  gpu     the college A6000 worker (ytauto/gpu.py) when online: Wan 2.2 locally, budget GPU_MAX_CLIPS (30)
+Then Hugging Face ZeroGPU Spaces:
   wan22   zerogpu-aoti/wan2-2-fp8da-aoti-faster   Wan 2.2 image-to-video, best motion
   ltx     Lightricks/ltx-video-distilled           LTX-Video distilled, very fast (few GPU seconds)
 Tokens: the owner's HF_TOKEN, then friends' FRIEND_1_HUGGING_KEY .. FRIEND_10_HUGGING_KEY (each friend's OWN account,
@@ -30,7 +32,8 @@ from . import settings
 
 CACHE = settings.ROOT / "cache" / "clips"
 SECONDS = float(os.getenv("CLIP_SECONDS", "3.5"))
-MAX_CLIPS = int(os.getenv("MAX_CLIPS", "8"))
+MAX_CLIPS = int(os.getenv("MAX_CLIPS", "8"))            # free cloud GPUs (daily quotas)
+GPU_MAX_CLIPS = int(os.getenv("GPU_MAX_CLIPS", "30"))   # college A6000: ~3 min per clip
 MOTION_HINT = ("cinematic documentary shot, slow natural camera motion, realistic movement, consistent faces, "
                "no text, no morphing")
 
@@ -86,7 +89,8 @@ def _normalize(src: str, dst: Path) -> float:
     return float(probe.stdout.strip() or 0)
 
 
-def animate(image: str | Path, prompt: str, seed: int = 7, errors: list[str] | None = None) -> dict | None:
+def animate(image: str | Path, prompt: str, seed: int = 7, errors: list[str] | None = None,
+            priority: bool = True) -> dict | None:
     """{"file": mp4, "seconds": float, "provider": str} or None (the shot keeps its animated photo)."""
     errors = errors if errors is not None else []
     image = Path(image)
@@ -95,11 +99,33 @@ def animate(image: str | Path, prompt: str, seed: int = 7, errors: list[str] | N
     if dst.exists() and meta.exists():
         stats["cached"] += 1
         return {"file": str(dst), **json.loads(meta.read_text())}
-    if stats["made"] >= MAX_CLIPS:
-        errors.append(f"clip budget reached ({MAX_CLIPS})")
+    from . import gpu
+    full = f"{prompt}. {MOTION_HINT}"
+    if gpu.online() and stats["made"] < GPU_MAX_CLIPS:
+        t0 = time.time()
+        try:
+            CACHE.mkdir(parents=True, exist_ok=True)
+            raw = CACHE / f"{key}.raw.mp4"
+            raw.write_bytes(gpu.clip(image.read_bytes(), full, SECONDS, seed))
+            secs = _normalize(str(raw), dst)
+            raw.unlink(missing_ok=True)
+            if secs < 1.0:
+                raise RuntimeError(f"clip too short ({secs:.1f}s)")
+            info = {"seconds": round(secs, 2), "provider": "gpu:a6000"}
+            meta.write_text(json.dumps(info))
+            stats["made"] += 1
+            stats["by"]["gpu"] = stats["by"].get("gpu", 0) + 1
+            print(f"[clips] college GPU: {secs:.1f}s clip in {time.time() - t0:.0f}s")
+            return {"file": str(dst), **info}
+        except Exception as exc:  # noqa: BLE001 - fall back to the free Spaces
+            errors.append(f"gpu: {type(exc).__name__}: {str(exc)[:200]}")
+    if not priority:
+        errors.append("non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)")
+        return None
+    if stats["made"] >= (GPU_MAX_CLIPS if gpu.online() else MAX_CLIPS):
+        errors.append(f"clip budget reached ({stats['made']})")
         return None
     from gradio_client import Client
-    full = f"{prompt}. {MOTION_HINT}"
     for name, space, fn in PROVIDERS:
         if space in _dead_spaces:
             continue

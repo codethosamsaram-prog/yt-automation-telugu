@@ -60,6 +60,7 @@ jobs:
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
       NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
       LINK_SECRET: ${{ secrets.LINK_SECRET }}
+      GPU_SECRET: ${{ secrets.GPU_SECRET }}   # college A6000 worker (ytauto/gpu.py); offline = cloud GPUs
       RECORDER_URL: ${{ vars.RECORDER_URL }}
       VOICE_CHANGE: ${{ vars.VOICE_CHANGE }}
       PYTHONIOENCODING: utf-8

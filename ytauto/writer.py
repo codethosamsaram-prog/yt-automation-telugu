@@ -45,8 +45,11 @@ class Shot(BaseModel):
     quote: str = Field(default="", max_length=80, description="Optional on-screen quote card (a real, sourced quote).")
     inset: Inset | None = Field(default=None, description="Optional real archive photo that pops in as evidence.")
     video: bool = Field(default=False, description=(
-        "Hero clip: animate this shot's AI image into a real video clip (ytauto/clips.py). 5-8 per video: the hook, "
-        "the biggest reveals, the ending. Falls back to the animated photo if no clip can be made."))
+        "Hero clip: animate this shot's AI image into a real video clip (ytauto/clips.py). 25-30 per video (the college "
+        "GPU makes them all; the free cloud GPUs only make the 'hero' ones). Falls back to the animated photo."))
+    hero: bool = Field(default=False, description=(
+        "Top-priority clip (with video: true): the 6-8 most important (hook, biggest reveals, ending). Only these "
+        "are animated when the college GPU is offline."))
 
     @field_validator("prompt", "label", "quote", "search")
     @classmethod
