@@ -68,6 +68,7 @@ def main() -> int:
     step, board = "validate", None
     try:
         board = writer.load(args.storyboard, args.minutes, check_history=not args.force)
+        board["board_id"] = Path(args.storyboard).stem
         log.event("validate", f"{len(board['beats'])} beats, {board['est_words']} words, visuals {board['visual_counts']}")
         for w in board["warnings"]:
             log.event("validate", f"warning: {w}")

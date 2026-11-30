@@ -1,0 +1,67 @@
+// Pull-mode clip queue for the college GPU (owner 2026-11-30): the college network blocks tunnels, so the GPU
+// never receives connections. It PULLS jobs from here and PUSHES finished clips back. Every call needs
+// header x-gpu-key: GPU_SECRET.
+//   POST /api/clips            {board, jobs:[{id, prompt, negative, seconds, seed, hero, beat}]}  (cloud render)
+//   GET  /api/clips            -> {board, jobs, done:{id: url}}   newest board (the GPU polls this)
+//   GET  /api/clips?board=X    -> same for board X                (the cloud render waits on this)
+//   PUT  /api/clips?board=X&id=Y   body = mp4 bytes (< 4.5 MB)     (the GPU uploads a clip)
+import crypto from "node:crypto";
+import { put, list } from "@vercel/blob";
+import { ok, rawBody } from "./_lib.js";
+
+const secret = () => process.env.GPU_SECRET || "";
+const root = () => `clips/${crypto.createHmac("sha256", secret()).update("clips-root").digest("hex").slice(0, 20)}`;
+const safe = (s) => /^[A-Za-z0-9_.-]{1,80}$/.test(s || "");
+
+async function readJson(path) {
+  const { blobs } = await list({ prefix: path });
+  const b = blobs.find((x) => x.pathname === path);
+  if (!b) return null;
+  const r = await fetch(b.url + "?t=" + Date.now(), { cache: "no-store" });
+  return r.ok ? r.json() : null;
+}
+
+async function state(board) {
+  const jobs = (await readJson(`${root()}/${board}/jobs.json`)) || [];
+  const { blobs } = await list({ prefix: `${root()}/${board}/`, limit: 1000 });
+  const done = {};
+  for (const b of blobs) {
+    const m = b.pathname.match(/\/([A-Za-z0-9_-]+)\.mp4$/);
+    if (m) done[m[1]] = b.url;
+  }
+  return { board, jobs, done };
+}
+
+export default async function handler(req, res) {
+  res.setHeader("Cache-Control", "no-store");
+  if (!secret()) return res.status(503).json({ error: "GPU_SECRET not set" });
+  if (!ok(req.headers["x-gpu-key"], secret())) return res.status(403).json({ error: "bad key" });
+
+  if (req.method === "POST") {
+    let b;
+    try { b = JSON.parse((await rawBody(req)).toString("utf8")); } catch { return res.status(400).end(); }
+    if (!safe(b.board) || !Array.isArray(b.jobs)) return res.status(400).json({ error: "need board + jobs" });
+    const opts = { access: "public", addRandomSuffix: false, allowOverwrite: true, contentType: "application/json" };
+    await put(`${root()}/${b.board}/jobs.json`, JSON.stringify(b.jobs), opts);
+    await put(`${root()}/current.json`, JSON.stringify({ board: b.board, ts: Date.now() }), opts);
+    return res.json({ ok: true, jobs: b.jobs.length });
+  }
+
+  if (req.method === "PUT") {
+    const { board, id } = req.query;
+    if (!safe(board) || !/^[A-Za-z0-9_-]{4,40}$/.test(id || "")) return res.status(400).json({ error: "bad board/id" });
+    const body = await rawBody(req);
+    if (body.length < 1000) return res.status(400).json({ error: "empty clip" });
+    const r = await put(`${root()}/${board}/${id}.mp4`, body,
+      { access: "public", addRandomSuffix: false, allowOverwrite: true, contentType: "video/mp4" });
+    return res.json({ ok: true, url: r.url });
+  }
+
+  let board = req.query.board;
+  if (!board) board = ((await readJson(`${root()}/current.json`)) || {}).board;
+  if (!board) return res.json({ board: null, jobs: [], done: {} });
+  if (!safe(board)) return res.status(400).json({ error: "bad board" });
+  return res.json(await state(board));
+}
+
+export const config = { api: { bodyParser: false } };

@@ -21,7 +21,7 @@ from typing import Any
 
 import numpy as np
 
-from . import audio, clips, human_voice, scenes as ai_scenes, settings, visuals
+from . import gpu_pull, audio, clips, human_voice, scenes as ai_scenes, settings, visuals
 
 MOTION = settings.ROOT / "motion"
 sys.path.insert(0, str(MOTION))
@@ -61,8 +61,21 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
     chars = board.get("characters") or {}
     for k, sh in enumerate(b["shots"]):
         spec = {"motion": MOTIONS[sh["motion"]], "era": b.get("era", "modern")}
-        got = None if sh.get("search") else ai_scenes.shot(sh["prompt"], chars, seed=1000 + i * 10 + k, errors=errors)
-        if sh.get("search"):  # a real archive photo, chosen on the contact sheet
+        seed = 1000 + i * 10 + k
+        mine = gpu_pull.pulled(sh["video_prompt"].strip(), seed) if sh.get("video") and sh.get("video_prompt") else None
+        if mine:  # made by the college GPU from the detailed prompt (pull mode): no still needed
+            norm = str(Path(mine).with_name(Path(mine).stem + ".norm.mp4"))
+            secs = clips._normalize(mine, Path(norm))   # 1920x1080, 30 fps, like every other clip
+            spec.update({"image": gpu_pull.first_frame(norm), "video": norm, "video_seconds": secs})
+            ai_credits.append({"provider": "college GPU (Wan 2.2)", "ai": True, "file": Path(norm).name,
+                               "license": "AI-generated", "author": "", "source": ""})
+            clips.stats["made"] += 1
+            got = None
+        else:
+            got = None if sh.get("search") else ai_scenes.shot(sh["prompt"], chars, seed=seed, errors=errors)
+        if mine:
+            pass
+        elif sh.get("search"):  # a real archive photo, chosen on the contact sheet
             spec.update({"search": sh["search"], "fallback_search": b.get("search") or board["topic"]})
             if sh.get("pick"):
                 spec["pick"] = sh["pick"]
@@ -98,6 +111,18 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
 
 def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]:
     """Beats -> the motion script (motion/pipeline/build.py input). Returns (script, ai_credits)."""
+    # pull mode (owner 2026-11-30): make every ordinary AI still first while the college GPU works on the clips,
+    # then wait for its clips (they replace the stills of the clip shots).
+    if gpu_pull.jobs_for(board):
+        chars = board.get("characters") or {}
+        for i, b in enumerate(board["beats"]):
+            for k, sh in enumerate(b.get("shots") or []):
+                if not sh.get("search") and not (sh.get("video") and sh.get("video_prompt")):
+                    ai_scenes.shot(sh["prompt"], chars, seed=1000 + i * 10 + k, errors=[])
+        bid = board.get("board_id") or "board"
+        gpu_pull.publish(board, bid, log)        # again, in case the early post failed
+        got = gpu_pull.wait(board, bid, log)
+        log.event("clips", f"college GPU delivered {got}/{len(gpu_pull.jobs_for(board))} clips")
     scenes: list[dict] = []
     ai_credits: list[dict] = []
     last_ch = 0
