@@ -13,7 +13,9 @@ The work is split into two stages:
 ## Cloud mode (the default since 2026-11-26): the owner records, the cloud renders
 
 The owner narrates every video himself on his phone, **and he picks the topic** (owner's rule, 2026-11-27: never
-choose the topic or write a script before he has chosen). `<date>` = today in IST, YYYY-MM-DD. Each run, check the
+choose the topic or write a script before he has chosen). `<date>` = the EVENING CYCLE date in IST, YYYY-MM-DD:
+`TZ=Asia/Kolkata date -d '-14 hours' +%F` (owner 2026-11-30: the cycle starts at 20:00 IST, so a run after midnight
+still belongs to the evening before). Each run, check the
 files in `boards/` and do exactly ONE of these phases:
 
 **Phase A: propose topics** (no `boards/<date>.topics.json` yet)
@@ -62,7 +64,8 @@ After he records and presses "Make my video", the recorder starts `.github/workf
 (Kaggle voice change, `ytauto/kaggle_vc.py`) -> render + QA -> YouTube PRIVATE -> review email with a
 "Yes, publish" button. Failure emails are OFF (repo variable `NOTIFY_FAILURES`); failures show in GitHub Actions.
 
-Schedule the routine at 08:00 IST (Phase A) and again every 2 hours until 20:00 IST (Phase B as soon as he has picked).
+Schedule (owner 2026-11-30): 20:00 IST (Phase A, the topic email) and again every 2 hours until 06:00 IST
+(Phase B as soon as he has picked). Cron in UTC: `30 14,16,18,20,22,0 * * *`.
 
 ## OWNER'S STANDING RULES (2026-11-30): every video, until he changes them
 
