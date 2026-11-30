@@ -66,7 +66,11 @@ push. That push renders it. **Stop** (no topic email that evening).
 
 **Nothing to do:** topics proposed but no choice yet (he hasn't picked; just stop), or `boards/<date>.json` exists.
 
-**Voice mode (repo variable `VOICE_MODE`):** `tts` (owner's pick 2026-11-27) = he does NOT record: the board push
+**Voice (owner 2026-12-01, every video): the OWNER RECORDS the narration himself** on his phone (repo variable
+`VOICE_MODE` is unset). The pipeline only changes the voice's timbre (Seed-VC option C: f0 + auto-f0), never his words,
+slang, accent or delivery. So write `narration_roman` carefully: it is the line he reads.
+
+Old note, `VOICE_MODE`: `tts` (owner's pick 2026-11-27) = he does NOT record: the board push
 starts render.yml directly and OmniVoice reads every `narration` line in the target voice on Kaggle
 (`ytauto/kaggle_tts.py`). So write `narration` for a TTS reader: numbers and English words spelled phonetically in
 Telugu script, `...` and `,` for pauses. If Kaggle fails, he gets the recorder email instead. Unset = phone recording.
