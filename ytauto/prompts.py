@@ -33,7 +33,7 @@ def still(s: dict) -> str:
 def clip(s: dict, c: dict) -> str:
     extra = f", {s['avoid']}" if s.get("avoid") else ""
     return "\n".join([
-        f"SHOT: {s['subject']} (3.5 s image-to-video; the first frame is the still, keep its composition).",
+        f"SHOT: {s['subject']} (a 3.5 s cinematic video clip).",
         f"0.0-1.0 s: {c['t0']}",
         f"1.0-2.5 s: {c['t1']}",
         f"2.5-3.5 s: {c['t2']}",
