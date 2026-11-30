@@ -12,7 +12,9 @@ import { put, list } from "@vercel/blob";
 import { ok, rawBody } from "./_lib.js";
 
 const secret = () => process.env.GPU_SECRET || "";
-const root = () => `clips/${crypto.createHmac("sha256", secret()).update("clips-root").digest("hex").slice(0, 20)}`;
+// fixed storage folder (CLIPS_ROOT), so changing the GPU key never loses the queue or made clips
+const root = () => `clips/${process.env.CLIPS_ROOT ||
+  crypto.createHmac("sha256", secret()).update("clips-root").digest("hex").slice(0, 20)}`;
 const safe = (s) => /^[A-Za-z0-9_.-]{1,80}$/.test(s || "");
 const JSON_OPTS = { access: "public", addRandomSuffix: false, allowOverwrite: true, contentType: "application/json" };
 
@@ -54,9 +56,12 @@ export default async function handler(req, res) {
   if (req.method === "PUT") {
     const { board, id } = req.query;
     if (!safe(board) || !/^[A-Za-z0-9_-]{4,40}$/.test(id || "")) return res.status(400).json({ error: "bad board/id" });
+    const path = `${root()}/${board}/${id}.mp4`;
+    const { blobs } = await list({ prefix: path });
+    if (blobs.some((x) => x.pathname === path)) return res.status(409).json({ error: "clip already made" });  // no overwrites
     const body = await rawBody(req);
-    if (body.length < 1000) return res.status(400).json({ error: "empty clip" });
-    const r = await put(`${root()}/${board}/${id}.mp4`, body,
+    if (body.length < 50000) return res.status(400).json({ error: "clip too small" });
+    const r = await put(path, body,
       { access: "public", addRandomSuffix: false, allowOverwrite: true, contentType: "video/mp4" });
     return res.json({ ok: true, url: r.url });
   }

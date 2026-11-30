@@ -65,7 +65,13 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
         mine = gpu_pull.pulled(sh["video_prompt"].strip(), seed) if sh.get("video") and sh.get("video_prompt") else None
         if mine:  # made by the college GPU from the detailed prompt (pull mode): no still needed
             norm = str(Path(mine).with_name(Path(mine).stem + ".norm.mp4"))
-            secs = clips._normalize(mine, Path(norm))   # 1920x1080, 30 fps, like every other clip
+            try:
+                secs = clips._normalize(mine, Path(norm))   # 1920x1080, 30 fps, like every other clip
+            except Exception as exc:  # noqa: BLE001 - a broken upload: make the still instead
+                secs, errors = 0.0, errors + [f"pulled clip unreadable: {exc}"]
+            if secs < 1.5:          # broken/blank/too short (shared lab PC): don't trust it
+                mine = None
+        if mine:
             spec.update({"image": gpu_pull.first_frame(norm), "video": norm, "video_seconds": secs})
             ai_credits.append({"provider": "college GPU (Wan 2.2)", "ai": True, "file": Path(norm).name,
                                "license": "AI-generated", "author": "", "source": ""})

@@ -1,33 +1,47 @@
-"""College GPU, PULL mode (owner 2026-11-30): the college network blocks Cloudflare tunnels, so nothing connects IN.
+"""College GPU, weekly PULL session (owner 2026-11-30).
 
-Every 2 minutes this asks the recorder site for the newest video's clip jobs (detailed motion prompts written from
-the script), makes each missing clip with Wan 2.2 TEXT-to-video, and uploads the mp4 back. The cloud render waits
-for them and edits them in. ONLY video clips run here: no images, no voice.
+The college network blocks tunnels, so nothing connects IN. This asks the recorder site for the queued videos' clip
+jobs (detailed motion prompts), makes each clip with Wan 2.2 TEXT-to-video and uploads it back. ONLY video clips run
+here: no images, no voice.
 
-    python pull.py            # run forever (start_pull_windows.bat)
+Owner's rules for the shared lab PC:
+  * STOP_AT (default 08:30, this PC's clock): it stops by itself before then, even with clips still pending
+    (they carry over to next week). A clip is only started if it can finish in time.
+  * Each clip should take 2-3 minutes: it times every clip and lowers the step count if clips run slow
+    (CLIP_TARGET_S, default 150 s; never below MIN_STEPS).
+  * On exit it deletes its temporary files and worker.env (the key), so nothing of ours stays on the shared PC.
+    The models stay (they take hours to download).
+
+    python pull.py            # run until STOP_AT or Ctrl+C (start_pull_windows.bat)
     python pull.py once       # one pass, then exit (test)
 """
 
 from __future__ import annotations
 
+import atexit
+import datetime as dt
 import json
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 import traceback
+import urllib.error
 import urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 POLL_S = 120
+TMP = Path(tempfile.gettempdir()) / "yt_gpu_pull"
 
 
 def load_env() -> None:
     f = HERE / "worker.env"
     if not f.exists():
-        sys.exit("worker.env is missing")
+        sys.exit("worker.env is missing: start with start_pull_windows.bat (it asks for the key)")
     for line in f.read_text(encoding="utf-8-sig").splitlines():   # -sig: ignore a Windows BOM
         if "=" in line and not line.lstrip().startswith("#"):
             k, v = line.split("=", 1)
@@ -38,9 +52,41 @@ def load_env() -> None:
     if not key:
         sys.exit("worker.env has no GPU_SECRET")
     import hashlib
-    print(f"[pull] key: {len(key)} chars, fingerprint {hashlib.sha256(key.encode()).hexdigest()[:12]} "
-          "(the laptop's is 48 chars, 3fe8aa9cd1a1)", flush=True)
+    print(f"[pull] key: {len(key)} chars, fingerprint {hashlib.sha256(key.encode()).hexdigest()[:12]}", flush=True)
 
+
+# ---------- the 08:30 deadline + cleanup ----------
+
+def deadline() -> dt.datetime:
+    hh, mm = (int(x) for x in os.environ.get("STOP_AT", "08:30").split(":"))
+    now = dt.datetime.now()
+    d = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
+    if d <= now:
+        d += dt.timedelta(days=1)          # started after 08:30 -> stop at 08:30 tomorrow
+    return d - dt.timedelta(minutes=int(os.environ.get("STOP_MARGIN_MIN", "5")))   # leave time to clean up
+
+
+def cleanup() -> None:
+    shutil.rmtree(TMP, ignore_errors=True)
+    shutil.rmtree(HERE / "__pycache__", ignore_errors=True)
+    if os.environ.get("KEEP_KEY") != "1":
+        try:
+            (HERE / "worker.env").unlink(missing_ok=True)
+        except OSError:
+            pass
+    print("[pull] cleaned up: temporary files and worker.env (the key) deleted; models kept", flush=True)
+
+
+def watchdog(stop: dt.datetime) -> None:
+    """Hard stop: if a clip is still running at the deadline, kill everything and clean up."""
+    while dt.datetime.now() < stop + dt.timedelta(minutes=3):
+        time.sleep(20)
+    print("[pull] deadline reached during a clip: hard stop", flush=True)
+    cleanup()
+    os._exit(0)
+
+
+# ---------- talking to the site ----------
 
 def site() -> str:
     return os.environ.get("RECORDER_URL", "https://yt-recorder.vercel.app").rstrip("/")
@@ -54,7 +100,13 @@ def call(method: str, path: str, data: bytes | None = None, ctype: str = "applic
         return json.loads(r.read().decode())
 
 
+# ---------- the model ----------
+
 _pipe = None
+steps = {"now": int(os.environ.get("WAN_STEPS", "24"))}
+MIN_STEPS = int(os.environ.get("MIN_STEPS", "14"))
+TARGET_S = float(os.environ.get("CLIP_TARGET_S", "150"))
+times: list[float] = []
 
 
 def pipe():
@@ -83,7 +135,7 @@ def make_clip(job: dict, out: Path) -> Path:
     frames = int(float(job.get("seconds", 3.5)) * fps)
     frames = frames - (frames - 1) % 4                       # Wan needs 4k+1 frames
     video = p(prompt=job["prompt"][:2000], negative_prompt=job.get("negative", "")[:1000],
-              height=h, width=w, num_frames=frames, num_inference_steps=int(os.environ.get("WAN_STEPS", "30")),
+              height=h, width=w, num_frames=frames, num_inference_steps=steps["now"],
               guidance_scale=5.0, generator=torch.Generator("cuda").manual_seed(int(job.get("seed", 7)))).frames[0]
     raw = out / "raw.mp4"
     export_to_video(video, str(raw), fps=fps)
@@ -97,8 +149,23 @@ def make_clip(job: dict, out: Path) -> Path:
     return small
 
 
-def one_pass(failed: dict[str, int]) -> int:
-    """Work through every queued video, oldest first; when one is finished, go straight to the next."""
+def tune(seconds: float) -> None:
+    """Keep clips at 2-3 minutes: if the last 3 ran slow, take steps off (time scales ~linearly with steps)."""
+    times.append(seconds)
+    recent = times[-3:]
+    avg = sum(recent) / len(recent)
+    if len(recent) == 3 and avg > TARGET_S * 1.1 and steps["now"] > MIN_STEPS:
+        new = max(MIN_STEPS, int(steps["now"] * TARGET_S / avg))
+        if new < steps["now"]:
+            print(f"[pull] clips average {avg:.0f}s (target {TARGET_S:.0f}s): steps {steps['now']} -> {new}", flush=True)
+            steps["now"] = new
+            times.clear()
+
+
+# ---------- the loop ----------
+
+def one_pass(failed: dict[str, int], stop: dt.datetime) -> tuple[int, bool]:
+    """Work through every queued video, oldest first. Returns (clips made, deadline hit)."""
     st = call("GET", "/api/clips")
     queue = st.get("queue") or ([st] if st.get("board") else [])
     made = 0
@@ -109,34 +176,55 @@ def one_pass(failed: dict[str, int]) -> int:
             continue
         print(f"[pull] video {board}: {len(done)}/{len(jobs)} clips done, making {len(todo)}", flush=True)
         for j in todo:
+            est = (sum(times[-3:]) / len(times[-3:])) if times else TARGET_S * 1.5
+            if dt.datetime.now() + dt.timedelta(seconds=est) > stop:
+                print(f"[pull] not enough time before {stop:%H:%M} for another clip: stopping "
+                      "(the rest carry over to next week)", flush=True)
+                return made, True
             t0 = time.time()
             try:
-                with tempfile.TemporaryDirectory() as tmp:
+                TMP.mkdir(parents=True, exist_ok=True)
+                with tempfile.TemporaryDirectory(dir=TMP) as tmp:
                     mp4 = make_clip(j, Path(tmp))
-                    call("PUT", f"/api/clips?board={board}&id={j['id']}", mp4.read_bytes(), "video/mp4")
+                    try:
+                        call("PUT", f"/api/clips?board={board}&id={j['id']}", mp4.read_bytes(), "video/mp4")
+                    except urllib.error.HTTPError as e:
+                        if e.code != 409:          # 409 = already made (another session): fine
+                            raise
                 made += 1
+                secs = time.time() - t0
+                tune(secs)
                 print(f"[pull] {board} {j['id']} beat {j.get('beat')} {'HERO ' if j.get('hero') else ''}"
-                      f"done in {time.time() - t0:.0f}s", flush=True)
+                      f"done in {secs:.0f}s ({steps['now']} steps)", flush=True)
             except Exception:  # noqa: BLE001 - try it again next pass (max 2 tries)
                 failed[j["id"]] = failed.get(j["id"], 0) + 1
                 traceback.print_exc()
         print(f"[pull] video {board}: finished its clips, moving to the next video", flush=True)
-    return made
+    return made, False
 
 
 def main() -> None:
     load_env()
-    print(f"[pull] asking {site()} for clip jobs every {POLL_S}s (Ctrl+C to stop)", flush=True)
+    atexit.register(cleanup)
+    stop = deadline()
+    threading.Thread(target=watchdog, args=(stop,), daemon=True).start()
+    print(f"[pull] asking {site()} for clip jobs; will stop by {stop:%a %H:%M} and clean up", flush=True)
     failed: dict[str, int] = {}
-    while True:
+    while dt.datetime.now() < stop:
         try:
-            one_pass(failed)
+            _, hit = one_pass(failed, stop)
+            if hit:
+                break
         except Exception as exc:  # noqa: BLE001 - network hiccup: keep going
             print(f"[pull] {type(exc).__name__}: {exc}", flush=True)
         if sys.argv[1:] == ["once"]:
-            return
-        time.sleep(POLL_S)   # nothing left: check again in 2 minutes
+            break
+        time.sleep(POLL_S)          # nothing left right now: check again in 2 minutes
+    print("[pull] session over", flush=True)
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except KeyboardInterrupt:
+        print("[pull] stopped by hand", flush=True)
