@@ -166,6 +166,13 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   (beat 0 + the biggest reveals + the ending). When the college GPU is offline, only the `hero` ones are animated on the
   free cloud GPUs. The shot's AI image is animated into a real video clip (`ytauto/clips.py`). Pick shots with clear motion in the words (water rushing, a crowd
   running, a door opening). If no clip can be made, the shot stays an animated photo, so it never breaks the render.
+- **`video_prompt` on EVERY `video: true` shot** (owner's rule, 2026-11-30): the clip model's motion prompt, 10+ lines, max
+  2,000 chars, sent to the A6000 instead of the short still `prompt` (the still is the clip's first frame). Lines: SHOT, then
+  timed action `0.0-1.0 s` / `1.0-2.5 s` / `2.5-3.5 s` showing EXACTLY what the narration says ("the flood hits the boulder
+  and splits into two streams, one LEFT and one RIGHT of the temple"), PEOPLE (age, Indian clothing: dhoti, saree, tilak,
+  sindoor), SETTING, WEATHER, LIGHT AND GRADE, CAMERA (lens + move), PHYSICS (water flows downhill, heavy things move
+  heavily), SOUND (mood), STYLE, AVOID (pagoda roofs, foreign clothes, text, morphing). Template + example:
+  `research/build_kedarnath_board.py` (`vp()`). Optional `negative` = extra things the clip must avoid.
 - **Shorts:** set top-level `"shorts": [{"from": <beat>, "to": <beat>, "title": "<Telugu hook | English>"}, ...]`, 2 of
   them, each 35-50 s of narration: a self-contained mini-story that opens on its own hook and whose last line loops back
   into its first line. They're cut from the finished video in the cloud (`ytauto/shorts.py`).

@@ -123,7 +123,7 @@ def run_clip(j: dict, out: Path) -> Path:
     fps = 24 if "5B" in WAN_MODEL else 16
     frames = int(float(j.get("seconds", 3.5)) * fps)
     frames = frames - (frames - 1) % 4          # Wan needs 4k+1 frames
-    video = pipe(image=img, prompt=j["prompt"][:1500],
+    video = pipe(image=img, prompt=j["prompt"][:2000],
                  negative_prompt=j.get("negative", "blurry, distorted faces, morphing, text, watermark, jittery"),
                  height=h, width=w, num_frames=frames, num_inference_steps=int(j.get("steps", WAN_STEPS)),
                  guidance_scale=5.0, generator=torch.Generator("cuda").manual_seed(int(j.get("seed", 7)))).frames[0]

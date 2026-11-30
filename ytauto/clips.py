@@ -89,24 +89,29 @@ def _normalize(src: str, dst: Path) -> float:
     return float(probe.stdout.strip() or 0)
 
 
+NEGATIVE = ("blurry, distorted faces, extra limbs, morphing, melting, flicker, jittery, text, subtitles, watermark, "
+            "logo, cartoon, CGI look, Western or Central Asian clothing, Nepali or Chinese pagoda roofs")
+
+
 def animate(image: str | Path, prompt: str, seed: int = 7, errors: list[str] | None = None,
-            priority: bool = True) -> dict | None:
+            priority: bool = True, negative: str = "", detailed: bool = False) -> dict | None:
     """{"file": mp4, "seconds": float, "provider": str} or None (the shot keeps its animated photo)."""
     errors = errors if errors is not None else []
     image = Path(image)
-    key = hashlib.sha1(image.read_bytes() + prompt.encode() + str(seed).encode()).hexdigest()[:16]
+    key = hashlib.sha1(image.read_bytes() + prompt.encode() + negative.encode() + str(seed).encode()).hexdigest()[:16]
     dst, meta = CACHE / f"{key}.mp4", CACHE / f"{key}.json"
     if dst.exists() and meta.exists():
         stats["cached"] += 1
         return {"file": str(dst), **json.loads(meta.read_text())}
     from . import gpu
-    full = f"{prompt}. {MOTION_HINT}"
+    full = prompt if detailed else f"{prompt}. {MOTION_HINT}"   # a written video_prompt already says it all
+    neg = ", ".join(x for x in (NEGATIVE, negative) if x)
     if gpu.online() and stats["made"] < GPU_MAX_CLIPS:
         t0 = time.time()
         try:
             CACHE.mkdir(parents=True, exist_ok=True)
             raw = CACHE / f"{key}.raw.mp4"
-            raw.write_bytes(gpu.clip(image.read_bytes(), full, SECONDS, seed))
+            raw.write_bytes(gpu.clip(image.read_bytes(), full, SECONDS, seed, neg))
             secs = _normalize(str(raw), dst)
             raw.unlink(missing_ok=True)
             if secs < 1.0:

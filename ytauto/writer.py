@@ -47,11 +47,17 @@ class Shot(BaseModel):
     video: bool = Field(default=False, description=(
         "Hero clip: animate this shot's AI image into a real video clip (ytauto/clips.py). 25-30 per video (the college "
         "GPU makes them all; the free cloud GPUs only make the 'hero' ones). Falls back to the animated photo."))
+    video_prompt: str = Field(default="", max_length=2000, description=(
+        "REQUIRED on every video: true shot. The MOTION prompt for the clip model, 10+ lines in English: what moves "
+        "and how over the 3-5 s (the exact physical action the narration describes), each person's age/face/Indian "
+        "clothing, setting + architecture, weather, light, colour grade, camera + lens + camera move, sound, style, "
+        "and an AVOID line. Use @id for characters. The still image is the clip's first frame."))
+    negative: str = Field(default="", max_length=400, description="Optional extra things the clip must avoid.")
     hero: bool = Field(default=False, description=(
         "Top-priority clip (with video: true): the 6-8 most important (hook, biggest reveals, ending). Only these "
         "are animated when the college GPU is offline."))
 
-    @field_validator("prompt", "label", "quote", "search")
+    @field_validator("prompt", "label", "quote", "search", "negative")
     @classmethod
     def _squash(cls, v: str) -> str:
         return re.sub(r"\s+", " ", v).strip()

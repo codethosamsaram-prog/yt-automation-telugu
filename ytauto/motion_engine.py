@@ -72,8 +72,10 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
                                "license": "AI-generated", "author": "", "source": ""})
             if sh.get("video"):  # hero clip: animate this exact image (same faces/places as the stills)
                 has_hero = any(s2.get("hero") for b2 in board["beats"] for s2 in (b2.get("shots") or []))
-                clip = clips.animate(got["file"], ai_scenes.expand(sh["prompt"], chars)[0], seed=1000 + i * 10 + k,
-                                     errors=errors, priority=bool(sh.get("hero")) or not has_hero)
+                vp = (sh.get("video_prompt") or "").strip()
+                clip = clips.animate(got["file"], ai_scenes.expand(vp or sh["prompt"], chars)[0], seed=1000 + i * 10 + k,
+                                     errors=errors, priority=bool(sh.get("hero")) or not has_hero,
+                                     negative=sh.get("negative") or "", detailed=bool(vp))
                 if clip:
                     spec["video"], spec["video_seconds"] = clip["file"], clip["seconds"]
         elif b.get("search") and not archive_used:

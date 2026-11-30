@@ -96,9 +96,11 @@ def image(prompt: str, seed: int, width: int = 1920, height: int = 1088) -> byte
     return run("image", {"prompt": prompt, "seed": seed, "width": width, "height": height}, timeout_s=600)
 
 
-def clip(image_bytes: bytes, prompt: str, seconds: float, seed: int) -> bytes:
-    return run("clip", {"image_b64": base64.b64encode(image_bytes).decode(), "prompt": prompt,
-                        "seconds": seconds, "seed": seed}, timeout_s=1800)
+def clip(image_bytes: bytes, prompt: str, seconds: float, seed: int, negative: str = "") -> bytes:
+    job = {"image_b64": base64.b64encode(image_bytes).decode(), "prompt": prompt, "seconds": seconds, "seed": seed}
+    if negative:
+        job["negative"] = negative
+    return run("clip", job, timeout_s=1800)
 
 
 def tts(lines: list[tuple[str, str]], ref_wav: bytes, speed: float = 1.0) -> bytes:

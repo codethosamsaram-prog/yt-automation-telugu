@@ -1,0 +1,819 @@
+{
+ "topic": "Kedarnath 2013 flood: how one boulder (Bheem Shila) saved the temple",
+ "angle": "the flood that split in two around a single rock",
+ "title": "వరదను చీల్చిన ఒక్క రాయి! | How a Boulder Saved Kedarnath in 2013",
+ "thumbnail_text": "ఆలయాన్ని కాపాడిన రాయి!",
+ "thumbnail_visual": "a brown flood splitting into two streams around a giant boulder, the grey Kedarnath temple dry in the middle, aerial, dramatic",
+ "thumbnail_variants": [
+  {
+   "text": "6,054 మంది... కానీ ఆలయం?",
+   "visual": "the intact grey temple standing alone in a destroyed valley of boulders and mud"
+  },
+  {
+   "text": "ఈ రాయి వెనుక రహస్యం?",
+   "visual": "close-up of the giant boulder smeared with sindoor and marigolds, the temple shikhara behind it"
+  }
+ ],
+ "description": [
+  "రెండు వేల పదమూడు కేదార్‌నాథ్ వరదల్లో ఊరు మొత్తం కొట్టుకుపోయింది, కానీ ఆలయం మాత్రం నిలిచింది. చోరాబారి సరస్సు ఎలా పగిలింది, వరద ఎలా దూసుకొచ్చిందో ఈ వీడియోలో చూడండి.",
+  "భీమ శిల అనే ఒక పెద్ద బండరాయి వరదను ఎలా రెండు పాయలుగా చీల్చి ఆలయాన్ని కాపాడిందో తెలుసుకోండి.",
+  "On 16-17 June 2013, extreme rain and the outburst of Chorabari Lake sent a flood of water and boulders through Kedarnath in Uttarakhand. The town was destroyed and more than 6,000 people died, but the ancient Kedarnath Temple survived: a large boulder (Bheem Shila) came to rest behind it and acted as a barrier."
+ ],
+ "tags": [
+  "Kedarnath",
+  "Kedarnath flood 2013",
+  "Bheem Shila",
+  "Kedarnath temple",
+  "Chorabari lake",
+  "Uttarakhand flood",
+  "Telugu facts",
+  "Telugu mystery",
+  "temple mystery",
+  "Shiva temple",
+  "Char Dham",
+  "Telugu documentary"
+ ],
+ "chapters": [
+  "కేదార్‌నాథ్ అద్భుతం",
+  "కుండపోత వర్షం",
+  "పగిలిన సరస్సు",
+  "భీమ శిల",
+  "ఆ తర్వాత",
+  "ఎందుకు నిలిచింది?"
+ ],
+ "sources": [
+  {
+   "title": "Kedarnath Temple - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kedarnath_Temple"
+  },
+  {
+   "title": "2013 North India floods - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2013_North_India_floods"
+  },
+  {
+   "title": "Chorabari Lake - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chorabari_Lake"
+  }
+ ],
+ "music_mood": "temple",
+ "characters": {},
+ "shorts": [
+  {
+   "from": 14,
+   "to": 21,
+   "title": "వరదను చీల్చిన రాయి! | The rock that split the Kedarnath flood"
+  },
+  {
+   "from": 0,
+   "to": 3,
+   "title": "ఊరు పోయింది, ఆలయం నిలిచింది! | Kedarnath 2013"
+  }
+ ],
+ "beats": [
+  {
+   "narration": "జూన్ పదిహేడు, రెండు వేల పదమూడు... ఒక కొండంత వరద కేదార్‌నాథ్ ఆలయం వైపు దూసుకొచ్చింది.",
+   "narration_roman": "June padihedu, rendu vela padamoodu... oka kondantha varada Kedarnath aalayam vaipu doosukochchindi.",
+   "chapter": 0,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "wide aerial view of a narrow Himalayan valley at dawn, a gigantic wall of muddy brown floodwater and boulders roaring do",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "wide aerial view of a narrow Himalayan valley at dawn, a gigantic wall of muddy brown floodwater and boulders roaring down the valley straight toward a lone ancient grey stone Nagara temple with one tall pyramidal shikhara, small lodges around it, snow peaks behind, rain, mist, dramatic grey-blue light",
+     "motion": "zoom_in",
+     "label": "KEDARNATH 2013",
+     "video": true,
+     "video_prompt": "SHOT: drone shot of the 2013 Kedarnath flood racing toward the temple (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: a churning wall of thick brown mud-water with car-sized boulders, uprooted trees and tin sheets pours over the top of the valley 2 km above the town, foaming white at its edge.\n1.0-2.5 s: the wave front rolls fast down the valley floor toward the camera, swallowing the trekking path and the first tin-roof shops, spray exploding upward where boulders hit.\n2.5-3.5 s: the brown wall is now a few hundred metres behind the temple, the shikhara still standing calm and grey in the foreground, the town below it not yet hit.\nPEOPLE: no people visible at this distance, only tiny moving dots of people far below\nSETTING: the temple (grey granite Nagara temple, one tall pyramidal shikhara, pillared front hall, stone Nandi); Kedarnath valley, Uttarakhand, 3,583 m, moraine slopes, snow peaks, small lodges and tin-roof shops\nWEATHER: dawn after a night of torrential diagonal monsoon rain, black clouds on the peaks, mist\nLIGHT AND GRADE: cold grey-blue dawn light, desaturated, a faint warm glow on the temple stone, high contrast\nCAMERA: drone at 150 m, 24 mm lens, slow push forward and slight tilt down toward the temple, steady, no shake\nPHYSICS: the water is heavy and thick with mud, it tumbles and rolls rather than splashes, boulders bounce inside it\nSOUND (mood): a deep continuous roar like thunder that never stops, rocks grinding\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape. Also avoid: a clean blue-water wave, a tsunami from the sea.",
+     "hero": true
+    },
+    {
+     "prompt": "close-up of the grey granite shikhara of Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyramidal stone shikhara tower with a small golden kalash on top, a pillared front mandapa hall with a low sloped stone roof, a seated stone Nandi bull facing the door, rain streaming down the stones, dark storm sky",
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "ఊరు మొత్తం కొట్టుకుపోయింది. కానీ వెయ్యి ఏళ్ల ఆ ఆలయం మాత్రం... చెక్కుచెదరలేదు.",
+   "narration_roman": "Ooru mottham kottukupoyindi. Kaani veyyi ella aa aalayam maatram... chekkuchedaraledu.",
+   "chapter": 0,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "aftermath: a Himalayan town completely flattened into a field of grey boulders and mud, broken concrete and twisted iron",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "aftermath: a Himalayan town completely flattened into a field of grey boulders and mud, broken concrete and twisted iron rods, and in the middle Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyramidal stone shikhara tower with a small golden kalash on top, a pillared front mandapa hall with a low sloped stone roof, a seated stone Nandi bull facing the door standing perfectly intact, mist, overcast",
+     "motion": "zoom_out",
+     "video": true,
+     "video_prompt": "SHOT: the morning after: the destroyed town and the one temple still standing (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: mist drifts slowly across a flat sea of grey boulders and dried mud where the town used to be.\n1.0-2.5 s: the mist thins and reveals the grey granite temple standing whole in the centre, not one stone fallen, a saffron flag on its top still moving in the wind.\n2.5-3.5 s: thin streams of muddy water still trickle between the boulders around the temple base.\nPEOPLE: no people visible\nSETTING: the temple (grey granite Nagara temple, one tall pyramidal shikhara, pillared front hall, stone Nandi); Kedarnath valley, Uttarakhand, 3,583 m, moraine slopes, snow peaks, small lodges and tin-roof shops, but every lodge and shop around it is flattened into rubble, snapped iron rods, crushed tin roofs\nWEATHER: overcast, light drizzle stopping, low cloud on the peaks\nLIGHT AND GRADE: soft flat grey light, muted colours, the saffron flag the only strong colour\nCAMERA: slow crane up and pull back from 3 m to 40 m height, 35 mm lens, very smooth\nPHYSICS: nothing collapses, the scene is still except mist, water trickle and the flag\nSOUND (mood): silence, wind, dripping water, a distant crow\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape. Also avoid: dead bodies, gore.",
+     "hero": true
+    },
+    {
+     "prompt": "low angle of Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyramidal stone shikhara tower with a small golden kalash on top, a pillared front mandapa hall with a low sloped stone roof, a seated stone Nandi bull facing the door rising above piles of mud and broken timber, a saffron flag fluttering on top",
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆలయాన్ని కాపాడింది ఒక పెద్ద బండరాయి. ఒక్క రాయి వరదను ఎలా ఆపింది... ఈ వీడియో చివర్లో తెలుస్తుంది.",
+   "narration_roman": "Aalayaanni kaapaadindi oka pedda bandaraayi. Okka raayi varadanu ela aapindi... ee video chivarlo telusthundi.",
+   "chapter": 0,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "a single enormous rounded grey boulder, as big as a bus, sitting in mud directly behind Kedarnath Temple: an ancient Nor",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "a single enormous rounded grey boulder, as big as a bus, sitting in mud directly behind Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyramidal stone shikhara tower with a small golden kalash on top, a pillared front mandapa hall with a low sloped stone roof, a seated stone Nandi bull facing the door, mist, dramatic side light",
+     "motion": "pan_right",
+     "label": "ONE ROCK"
+    },
+    {
+     "prompt": "silhouette of the temple and the giant boulder at dusk, deep blue sky, rim light",
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "వికీపీడియా కూడా ఇదే చెబుతోంది... ఒక పెద్ద రాయి ఆలయానికి అడ్డుగోడలా నిలిచింది.",
+   "narration_roman": "Wikipedia kooda ide chebuthondi... oka pedda raayi aalayaaniki addugodalaa nilichindi.",
+   "chapter": 0,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "document graphic: Kedarnath 2013 flood",
+   "visual_type": "ai_image",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Kedarnath Temple",
+     "source": "Wikipedia, 'Kedarnath Temple' (CC BY-SA 4.0)",
+     "headline": "A ROCK SAVED THE TEMPLE",
+     "paragraphs": [
+      "Kēdāranātha was the worst affected area during the 2013 flash floods in North India.",
+      "The temple complex, surrounding areas, and Kēdāranātha town suffered extensive damage, but the temple structure did not suffer any major damage.",
+      "A large rock among the debris acted as a barrier, protecting the temple from the flood."
+     ],
+     "highlight": [
+      "A large rock among the debris acted as a barrier, protecting the temple from the flood."
+     ]
+    }
+   }
+  },
+  {
+   "narration": "కానీ అసలు ఆ రోజు ఏం జరిగింది? ఈ కథ... ఒక రోజు ముందే, ఒక వర్షంతో మొదలైంది.",
+   "narration_roman": "Kaani asalu aa roju em jarigindi? Ee katha... oka roju munde, oka varshamtho modalaindi.",
+   "chapter": 1,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "a crowded Kedarnath pilgrim town on a bright morning, Indian pilgrims: men in dhoti-kurta, shawls, tilak; women in saree",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "a crowded Kedarnath pilgrim town on a bright morning, Indian pilgrims: men in dhoti-kurta, shawls, tilak; women in sarees, sindoor; sadhus in saffron, a woman ringing a big brass temple bell, grey granite Nagara temple, one tall pyramidal shikhara, pillared front hall, stone Nandi behind, dark clouds gathering on the snow peaks",
+     "motion": "pan_left",
+     "video": true,
+     "video_prompt": "SHOT: the last normal morning in Kedarnath, June 2013 (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: pilgrims walk in a slow stream toward the temple door, a woman in a red saree rings the big brass bell.\n1.0-2.5 s: a family stops to fold hands and bow toward the shikhara; a sadhu in saffron blows a conch.\n2.5-3.5 s: dark clouds start rolling over the snow peaks behind the temple, the light dims slightly.\nPEOPLE: Indian pilgrims: men in dhoti-kurta, shawls, tilak; women in sarees, sindoor; sadhus in saffron; faces calm and devoted, nobody is running\nSETTING: the temple (grey granite Nagara temple, one tall pyramidal shikhara, pillared front hall, stone Nandi); Kedarnath valley, Uttarakhand, 3,583 m, moraine slopes, snow peaks, small lodges and tin-roof shops; stone-paved path, marigold garlands, brass bells, incense smoke\nWEATHER: cool clear morning turning cloudy, a light breeze\nLIGHT AND GRADE: warm sunlight on the stone first, then a cold shadow from the clouds, rich saffron and marigold colours\nCAMERA: steady gimbal tracking shot moving left along the crowd at walking speed, 35 mm lens, eye level\nPHYSICS: people walk at a normal pace, clothes and flags move in the breeze, smoke drifts sideways\nSOUND (mood): temple bells, conch, murmured 'Har Har Mahadev', footsteps\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape. Also avoid: people looking at the camera, modern selfie sticks."
+    },
+    {
+     "prompt": "close-up of an elderly Indian woman pilgrim in a cotton saree and woollen shawl, sindoor in her hair parting, folding her hands in prayer, eyes closed, temple bells blurred behind",
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "జూన్ పదహారు... హిమాలయాల మీద ఆగకుండా కుండపోత వర్షం కురిసింది.",
+   "narration_roman": "June padahaaru... Himalayaala meeda aagakunda kundapotha varsham kurisindi.",
+   "chapter": 1,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "black monsoon storm over a Himalayan temple valley, torrential diagonal monsoon rain, black clouds on the peaks, mist, l",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "black monsoon storm over a Himalayan temple valley, torrential diagonal monsoon rain, black clouds on the peaks, mist, lightning over snow peaks, Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyramidal stone shikhara tower with a small golden kalash on top, a pillared front mandapa hall with a low sloped stone roof, a seated stone Nandi bull facing the door small in the valley",
+     "motion": "zoom_in",
+     "label": "JUNE 16",
+     "video": true,
+     "video_prompt": "SHOT: the cloudburst begins over Kedarnath (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: a lightning bolt splits the black sky over the snow peaks and lights the whole valley for a moment.\n1.0-2.5 s: the rain becomes a solid grey curtain sweeping across the valley from left to right, swallowing the lights of the lodges one by one.\n2.5-3.5 s: streams of white water start pouring down every gully on the mountain sides.\nPEOPLE: no people visible\nSETTING: the temple (grey granite Nagara temple, one tall pyramidal shikhara, pillared front hall, stone Nandi) seen small from a high slope; high Himalayan glacial valley of the Mandakini river at 3,583 m in Uttarakhand, India: steep grey moraine slopes, snow peaks of Kedarnath and Kedar Dome directly behind, around the temple small 2-3 storey concrete lodges, tin-roof dharamshalas and pilgrim shops with saffron flags\nWEATHER: evening, torrential diagonal monsoon rain, black clouds on the peaks, mist, wind bending the rain\nLIGHT AND GRADE: near darkness, cold blue-black, lightning flashes white, a few warm yellow windows in the lodges\nCAMERA: static wide shot on a tripod, 24 mm lens, very slow push in\nPHYSICS: rain falls hard and diagonal, gullies fill with white water that flows DOWNHILL\nSOUND (mood): thunder rolling around the valley, roaring rain on tin roofs\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape."
+    },
+    {
+     "prompt": "rainwater gushing down a stone-paved Himalayan pilgrim path like a river, night, yellow lamp light, splashes",
+     "motion": "pan_right",
+     "video": true,
+     "video_prompt": "SHOT: the pilgrim path turns into a stream (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: rainwater pours over the stone steps of the path like a small waterfall.\n1.0-2.5 s: a dropped marigold garland and a plastic slipper are carried away down the steps by the water.\n2.5-3.5 s: the water rises to ankle height and spreads into the doorway of a closed shop.\nPEOPLE: no people visible\nSETTING: stone-paved pilgrim path between shops with shutters half down, saffron cloth banners, Kedarnath town, night\nWEATHER: torrential diagonal monsoon rain, black clouds on the peaks, mist\nLIGHT AND GRADE: warm yellow street lamp light on wet stone, deep blue shadows, reflections\nCAMERA: low camera 30 cm above the steps, 35 mm lens, slow push forward\nPHYSICS: the water follows the steps downhill, garland and slipper float and turn naturally\nSOUND (mood): heavy rain, gurgling water\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape."
+    }
+   ]
+  },
+  {
+   "narration": "ఆ సమయంలో కేదార్‌నాథ్‌లో... వేల మంది యాత్రికులు, దేశం నలుమూలల నుంచి వచ్చి ఉన్నారు.",
+   "narration_roman": "Aa samayamlo Kedarnath lo... vela mandi yaathrikulu, desham nalumoolala nunchi vachchi unnaaru.",
+   "chapter": 1,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "inside a crowded tin-roof dharamshala at night in Kedarnath, Indian pilgrims: men in dhoti-kurta, shawls, tilak; women i",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "inside a crowded tin-roof dharamshala at night in Kedarnath, Indian pilgrims: men in dhoti-kurta, shawls, tilak; women in sarees, sindoor; sadhus in saffron sitting on mats wrapped in blankets, rain hammering the roof, a kerosene lamp, worried faces",
+     "motion": "pan_left",
+     "video": true,
+     "video_prompt": "SHOT: stranded pilgrims wait out the storm in a dharamshala (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: rain hammers the tin roof; water drips through a crack into a steel tumbler.\n1.0-2.5 s: an old man looks up at the roof; a young mother pulls her sleeping child closer under a woollen blanket.\n2.5-3.5 s: the kerosene lamp flame flickers and dips as a gust shakes the door.\nPEOPLE: Indian pilgrims: men in dhoti-kurta, shawls, tilak; women in sarees, sindoor; sadhus in saffron; tired, worried, whispering; a child asleep\nSETTING: simple dharamshala hall with whitewashed walls, a Shiva calendar on the wall, bags and steel water bottles, plastic sheets, wet clothes hanging on a rope\nWEATHER: storm outside, rain sound only\nLIGHT AND GRADE: warm orange kerosene lamp light, deep shadows, faces half lit\nCAMERA: slow dolly sideways across the room at sitting height, 50 mm lens, shallow depth of field\nPHYSICS: small natural movements only, the lamp flame flickers, drops fall straight down\nSOUND (mood): drumming rain on tin, a baby fussing, low prayer chant\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape."
+    },
+    {
+     "prompt": "hundreds of colourful plastic raincoats of pilgrims crowded on a narrow Himalayan trek path in rain, ponies, seen from above",
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "గౌరీకుండ్ నుంచి పదిహేడు కిలోమీటర్లు నడిస్తేనే... ఆ ఆలయం చేరుకోగలం.",
+   "narration_roman": "Gaurikund nunchi padihedu kilometerlu nadisthene... aa aalayam cherukogalam.",
+   "chapter": 1,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "map graphic: Kedarnath 2013 flood",
+   "visual_type": "ai_image",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        79.0268,
+        30.6534
+       ],
+       "label": "Gaurikund",
+       "at": 0.5
+      },
+      {
+       "lonlat": [
+        79.0669,
+        30.7339
+       ],
+       "label": "Kedarnath",
+       "at": 2.2
+      }
+     ],
+     "routes": [
+      {
+       "from": [
+        79.0268,
+        30.6534
+       ],
+       "to": [
+        79.0669,
+        30.7339
+       ],
+       "at": 1.0,
+       "color": "#F59E0B",
+       "dashed": true
+      }
+     ],
+     "focus": [
+      [
+       78.99,
+       30.63
+      ],
+      [
+       79.1,
+       30.77
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఆ రాత్రి... మొదటి వరద బురదతో సహా ఊళ్లోకి దూసుకొచ్చింది.",
+   "narration_roman": "Aa raathri... modati varada buradatho saha oollloki doosukochchindi.",
+   "chapter": 1,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "night, a river of mud and rocks bursting between lodges into the Kedarnath town lanes, torrential diagonal monsoon rain,",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "night, a river of mud and rocks bursting between lodges into the Kedarnath town lanes, torrential diagonal monsoon rain, black clouds on the peaks, mist, torch beams",
+     "motion": "zoom_in",
+     "video": true,
+     "video_prompt": "SHOT: the first debris flow hits the town at night (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: a surge of brown mud and stones bursts out of a side gully between two lodges.\n1.0-2.5 s: it floods the lane knee-deep in a second, pushing a wooden cart and plastic chairs along with it.\n2.5-3.5 s: torch beams from windows above swing wildly over the moving water.\nPEOPLE: two pilgrim men in dhotis and shawls on a balcony shining torches, shouting, pulling each other back\nSETTING: narrow lane of 2-3 storey concrete lodges with signboards blurred and unreadable, Kedarnath town\nWEATHER: torrential diagonal monsoon rain, black clouds on the peaks, mist\nLIGHT AND GRADE: darkness lit only by white torch beams and a flickering tube light, brown water glinting\nCAMERA: handheld at street level, 28 mm lens, slight natural shake, slowly backing away from the surge\nPHYSICS: the mud is thick, it carries objects and pushes them, it does not splash like clean water\nSOUND (mood): roar of water, rocks knocking, shouting voices\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape. Also avoid: readable signboards, English text."
+    },
+    {
+     "prompt": "pilgrims running up stone steps at night in rain carrying children and bags, panic, torch light",
+     "motion": "pan_right",
+     "video": true,
+     "video_prompt": "SHOT: families run to higher ground (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: a man in a white dhoti lifts a small girl onto his shoulders and starts running up the steps.\n1.0-2.5 s: behind him an older woman in a green saree is helped up by a young man, both soaked.\n2.5-3.5 s: they reach the top step as brown water swirls over the bottom steps behind them.\nPEOPLE: Indian pilgrims: men in dhoti-kurta, shawls, tilak; women in sarees, sindoor; sadhus in saffron; frightened, urgent, helping each other\nSETTING: steep stone steps between lodges in Kedarnath, wet iron railings, saffron flags\nWEATHER: torrential diagonal monsoon rain, black clouds on the peaks, mist\nLIGHT AND GRADE: cold blue night, torch light and lightning flashes\nCAMERA: handheld following from behind and below, 35 mm lens, moving up the steps with them\nPHYSICS: people run with real weight, wet clothes cling and swing, water rises slowly behind\nSOUND (mood): rain, heavy breathing, shouts of 'jaldi, jaldi', roar behind\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape."
+    }
+   ]
+  },
+  {
+   "narration": "ఇళ్లు, హోటళ్లు, దుకాణాలు బురదలో మునిగాయి. చాలామంది ఆలయంలోకి పరుగెత్తారు.",
+   "narration_roman": "Illu, hotellu, dukaanaalu buradalo munigaayi. Chaalaamandi aalayamloki parugetthaaru.",
+   "chapter": 1,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "pilgrims crowding into the stone doorway of Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge ",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "pilgrims crowding into the stone doorway of Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyramidal stone shikhara tower with a small golden kalash on top, a pillared front mandapa hall with a low sloped stone roof, a seated stone Nandi bull facing the door at night to shelter, rain, oil lamps inside",
+     "motion": "zoom_in",
+     "video": true,
+     "video_prompt": "SHOT: pilgrims take shelter inside the temple (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: a crowd of soaked pilgrims pushes up the steps of the mandapa toward the open stone doorway.\n1.0-2.5 s: inside, oil lamps glow; people squeeze in shoulder to shoulder, an old priest waves them in.\n2.5-3.5 s: the doorway is packed; a last man helps a woman over the threshold as rain blows in.\nPEOPLE: Indian pilgrims: men in dhoti-kurta, shawls, tilak; women in sarees, sindoor; sadhus in saffron; a temple priest of about 60 in a white dhoti, bare chest with a sacred thread, ash stripes on forehead\nSETTING: the front mandapa of the temple (grey granite Nagara temple, one tall pyramidal shikhara, pillared front hall, stone Nandi); the seated stone Nandi in front, wet steps\nWEATHER: torrential diagonal monsoon rain, black clouds on the peaks, mist\nLIGHT AND GRADE: warm golden oil-lamp light from inside against cold blue rain outside\nCAMERA: slow push in from the Nandi toward the doorway, 35 mm lens, eye level\nPHYSICS: the crowd moves as one, nobody floats or slides unnaturally\nSOUND (mood): rain, murmured prayers, a bell ringing fast\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape."
+    },
+    {
+     "prompt": "brown floodwater swirling around the stone base of an ancient temple at night, lamp light",
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "కానీ అసలు ప్రమాదం ఇంకా రాలేదు... అది ఆలయం పైనే దాగి ఉంది.",
+   "narration_roman": "Kaani asalu pramaadam inka raaledu... adi aalayam paine daagi undi.",
+   "chapter": 2,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "camera rising from behind the temple up the valley toward a glacier and a hidden lake in dark clouds, Himalaya, pre-dawn",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "camera rising from behind the temple up the valley toward a glacier and a hidden lake in dark clouds, Himalaya, pre-dawn",
+     "motion": "zoom_in",
+     "video": true,
+     "video_prompt": "SHOT: the camera rises from the temple to the hidden danger above (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: start behind the temple shikhara in the dark rain.\n1.0-2.5 s: rise and fly up the narrow valley over boulders and a rushing stream toward the glacier.\n2.5-3.5 s: reveal a grey glacial lake trapped below the dirty glacier snout, full to the brim, wind ripples on it.\nPEOPLE: no people visible\nSETTING: the temple (grey granite Nagara temple, one tall pyramidal shikhara, pillared front hall, stone Nandi) at the start; then the narrow steep valley above Kedarnath, the Chorabari glacier covered in grey rock debris, a moraine ridge holding the lake\nWEATHER: pre-dawn, rain easing to drizzle, cloud lying low in the valley\nLIGHT AND GRADE: very dark blue-grey, ominous, the lake surface faintly reflecting the sky\nCAMERA: drone flying up the valley at 30 m height, 24 mm lens, smooth constant speed, ending on the lake\nPHYSICS: water in the stream runs down toward the town, the lake is calm but brim full\nSOUND (mood): low wind, distant rumble, tense low drone\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape. Also avoid: a pretty turquoise tourist lake, sunshine."
+    }
+   ]
+  },
+  {
+   "narration": "ఆలయానికి రెండు కిలోమీటర్ల పైన... చోరాబారి అనే హిమానీనద సరస్సు ఉంది.",
+   "narration_roman": "Aalayaaniki rendu kilometerla paina... Chorabari ane himaaneenada sarassu undi.",
+   "chapter": 2,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "map graphic: Kedarnath 2013 flood",
+   "visual_type": "ai_image",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        79.0669,
+        30.7339
+       ],
+       "label": "Kedarnath",
+       "at": 0.4
+      },
+      {
+       "lonlat": [
+        79.0608,
+        30.7475
+       ],
+       "label": "Chorabari Lake",
+       "at": 1.8
+      }
+     ],
+     "routes": [
+      {
+       "from": [
+        79.0608,
+        30.7475
+       ],
+       "to": [
+        79.0669,
+        30.7339
+       ],
+       "at": 2.6,
+       "color": "#EF4444"
+      }
+     ],
+     "focus": [
+      [
+       79.045,
+       30.725
+      ],
+      [
+       79.08,
+       30.755
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "narration": "వర్షం, కరిగిన మంచు కలిసి... ఆ సరస్సు నీటిమట్టం ఏడు మీటర్లు పెరిగింది.",
+   "narration_roman": "Varsham, karigina manchu kalisi... aa sarassu neetimattam edu meterlu perigindi.",
+   "chapter": 2,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "a grey glacial lake rising fast below a rock-covered glacier, waterfalls of meltwater and rain pouring into it from the ",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "a grey glacial lake rising fast below a rock-covered glacier, waterfalls of meltwater and rain pouring into it from the slopes, storm, Himalaya",
+     "motion": "zoom_in",
+     "label": "+7 METRES",
+     "video": true,
+     "video_prompt": "SHOT: the glacial lake fills up (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: dozens of thin white waterfalls of rain and meltwater pour off the rocky slopes into the lake.\n1.0-2.5 s: the water level visibly creeps up the stones of the moraine wall, swallowing a rock ledge.\n2.5-3.5 s: small waves slap against the top of the moraine; water starts seeping through it in thin jets.\nPEOPLE: no people visible\nSETTING: Chorabari glacial lake, 3,900 m, Kedarnath valley, Uttarakhand: a lake about 250 m long held by a grey rubble moraine ridge, dirty glacier snout behind, snow patches\nWEATHER: heavy rain, fog moving over the water\nLIGHT AND GRADE: dull grey-green water, cold grey light\nCAMERA: static wide shot at the moraine edge, 24 mm lens, slow push toward the wall\nPHYSICS: the water rises slowly and steadily, seepage jets spray out of the moraine low down\nSOUND (mood): rain on water, many trickling waterfalls, a creak of shifting stones\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape."
+    },
+    {
+     "prompt": "close-up of muddy water seeping and spurting through a wall of loose rocks and gravel",
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ నీటిని ఆపింది ఒక్కటే... రాళ్లు, మట్టితో ఏర్పడిన ఒక సహజమైన గోడ.",
+   "narration_roman": "Aa neetini aapindi okkate... raallu, mattitho erpadina oka sahajamaina goda.",
+   "chapter": 2,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "cross-section illustration-style but photoreal view of a glacial lake held back only by a loose wall of rocks and gravel",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "cross-section illustration-style but photoreal view of a glacial lake held back only by a loose wall of rocks and gravel (moraine), the valley and a temple far below, overcast",
+     "motion": "pan_right"
+    },
+    {
+     "prompt": "a lone Indian scientist in a rain jacket and woollen cap watching the lake from a small tent camp, measuring pole in the water, worried",
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "జూన్ పదిహేడు ఉదయం... ఒక హిమపాతం నేరుగా ఆ సరస్సులో కూలిపోయింది.",
+   "narration_roman": "June padihedu udayam... oka himapaatham neruga aa sarassulo koolipoyindi.",
+   "chapter": 2,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "an avalanche of snow and rock crashing down a Himalayan slope into a grey glacial lake, huge white spray, early morning",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "an avalanche of snow and rock crashing down a Himalayan slope into a grey glacial lake, huge white spray, early morning",
+     "motion": "zoom_out",
+     "label": "JUNE 17",
+     "video": true,
+     "video_prompt": "SHOT: the avalanche falls into Chorabari lake (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: high on the slope above the lake a slab of snow and rock breaks loose and starts sliding.\n1.0-2.5 s: the avalanche pours down the slope as a white-grey cloud and smashes into the lake.\n2.5-3.5 s: a huge wave rises across the lake and slams into the moraine wall, spray shooting 30 m high.\nPEOPLE: no people visible\nSETTING: Chorabari lake at 3,900 m below the glacier, steep snowy rock slopes above, moraine wall at the near end\nWEATHER: early morning, rain, low clouds, snow dust in the air\nLIGHT AND GRADE: cold blue-white morning light, white spray against dark grey rock\nCAMERA: static very wide shot from across the valley, 35 mm lens, slight camera shake when the wave hits\nPHYSICS: the avalanche falls downhill with real weight, the wave travels across the lake toward the moraine\nSOUND (mood): a cracking boom, a roaring slide, a crash of water\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape.",
+     "hero": true
+    }
+   ]
+  },
+  {
+   "narration": "ఆ గోడ బద్దలైంది. ఐదు నుంచి పది నిమిషాల్లో... సరస్సు మొత్తం ఖాళీ అయిపోయింది.",
+   "narration_roman": "Aa goda baddalaindi. Aidu nunchi padi nimishaallo... sarassu mottham khaali aipoyindi.",
+   "chapter": 2,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "a glacial lake bursting through its rock dam, a massive torrent of brown water and boulders exploding out of a breach in",
+   "visual_type": "ai_image",
+   "reveal": true,
+   "shots": [
+    {
+     "prompt": "a glacial lake bursting through its rock dam, a massive torrent of brown water and boulders exploding out of a breach into a steep Himalayan valley",
+     "motion": "zoom_in",
+     "video": true,
+     "video_prompt": "SHOT: the moraine dam breaks (glacial lake outburst) (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: a crack opens in the rock wall and a jet of brown water blasts out of it.\n1.0-2.5 s: the whole centre of the wall collapses; the lake pours through the breach as a giant torrent.\n2.5-3.5 s: the torrent tears boulders out of the valley sides and races down toward Kedarnath.\nPEOPLE: no people visible\nSETTING: the moraine wall of Chorabari lake, the steep narrow valley below it leading down to Kedarnath\nWEATHER: rain, spray, mist\nLIGHT AND GRADE: grey morning light, brown and white water, dark wet rock\nCAMERA: drone hovering beside the breach, 24 mm lens, then turning to follow the torrent downhill\nPHYSICS: the lake level drops fast, water and rocks move downhill only, rocks roll and bounce inside the flow\nSOUND (mood): an explosive crack then a continuous deafening roar\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape.",
+     "hero": true
+    },
+    {
+     "prompt": "an empty muddy lake bed with a small stream left, boulders everywhere, mist",
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "నీళ్లు, భారీ బండరాళ్లు, బురద... అన్నీ కలిసి కేదార్‌నాథ్ వైపు దూసుకెళ్లాయి.",
+   "narration_roman": "Neellu, bhaaree bandaraallu, burada... annee kalisi Kedarnath vaipu doosukellaayi.",
+   "chapter": 2,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "checklist graphic: Kedarnath 2013 flood",
+   "visual_type": "ai_image",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "వరదలో ఏమున్నాయి?",
+     "items": [
+      {
+       "text": "నీళ్లు",
+       "ok": true,
+       "at": 0.6
+      },
+      {
+       "text": "భారీ బండరాళ్లు",
+       "ok": true,
+       "at": 1.6
+      },
+      {
+       "text": "బురద",
+       "ok": true,
+       "at": 2.8
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "కానీ అసలు ట్విస్ట్ ఇక్కడే... ఆ వరదతో పాటు ఒక పెద్ద బండరాయి దొర్లుకొచ్చింది.",
+   "narration_roman": "Kaani asalu twist ikkade... aa varadatho paatu oka pedda bandaraayi dorlukochchindi.",
+   "chapter": 3,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "one gigantic rounded grey boulder, as big as a bus, tumbling down a Himalayan valley inside a torrent of brown floodwate",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "one gigantic rounded grey boulder, as big as a bus, tumbling down a Himalayan valley inside a torrent of brown floodwater and smaller rocks, spray",
+     "motion": "pan_left",
+     "video": true,
+     "video_prompt": "SHOT: the giant boulder rolls down with the flood (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: inside the brown torrent a single enormous rounded grey boulder lifts and turns over.\n1.0-2.5 s: it rolls heavily forward, crushing smaller rocks, water piling up and spraying over it.\n2.5-3.5 s: it keeps rolling toward the camera, slowing slightly on the flatter ground.\nPEOPLE: no people visible\nSETTING: the steep valley floor just above Kedarnath town, rubble, the first lodges visible below\nWEATHER: rain, spray, mud mist\nLIGHT AND GRADE: grey morning light, wet grey granite boulder shining, brown water\nCAMERA: low tracking shot moving alongside the boulder, 35 mm lens, slight shake\nPHYSICS: the boulder is massive and heavy: it rolls slowly, never bounces lightly, water flows around it\nSOUND (mood): grinding rock, deep thuds, roaring water\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape. Also avoid: a boulder that floats or flies, a small rock."
+    }
+   ]
+  },
+  {
+   "narration": "ఆ రాయి దొర్లుతూ, దొర్లుతూ... సరిగ్గా ఆలయం వెనకాల వచ్చి ఆగిపోయింది.",
+   "narration_roman": "Aa raayi dorluthoo, dorluthoo... sariggaa aalayam venakaala vachchi aagipoyindi.",
+   "chapter": 3,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "a gigantic grey boulder coming to rest in mud a few metres directly behind Kedarnath Temple: an ancient North Indian Nag",
+   "visual_type": "ai_image",
+   "reveal": true,
+   "shots": [
+    {
+     "prompt": "a gigantic grey boulder coming to rest in mud a few metres directly behind Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyramidal stone shikhara tower with a small golden kalash on top, a pillared front mandapa hall with a low sloped stone roof, a seated stone Nandi bull facing the door, floodwater around, rain",
+     "motion": "zoom_in",
+     "label": "BHEEM SHILA",
+     "video": true,
+     "video_prompt": "SHOT: the boulder stops right behind the temple (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: the giant boulder rolls out of the brown flood toward the back wall of the temple.\n1.0-2.5 s: it slows, grinds into the mud and debris, and rocks to a stop a few metres behind the shikhara.\n2.5-3.5 s: it settles completely still; floodwater begins to pile up against its upstream side.\nPEOPLE: no people visible\nSETTING: the back of the temple (grey granite Nagara temple, one tall pyramidal shikhara, pillared front hall, stone Nandi); high Himalayan glacial valley of the Mandakini river at 3,583 m in Uttarakhand, India: steep grey moraine slopes, snow peaks of Kedarnath and Kedar Dome directly behind, around the temple small 2-3 storey concrete lodges, tin-roof dharamshalas and pilgrim shops with saffron flags\nWEATHER: rain, mud mist\nLIGHT AND GRADE: grey morning light, wet grey stone of boulder and temple, brown water\nCAMERA: camera high behind the boulder looking down toward the temple, 28 mm lens, slow push in\nPHYSICS: the boulder stops with real weight and does not bounce; the temple does not move at all\nSOUND (mood): a final heavy grinding thud, then roaring water\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape. Also avoid: the boulder touching or damaging the temple.",
+     "hero": true
+    }
+   ]
+  },
+  {
+   "narration": "కొండంత వరద ఆ రాయిని బలంగా ఢీకొట్టి... రెండు పాయలుగా చీలిపోయింది!",
+   "narration_roman": "Kondantha varada aa raayini balamgaa dheekotti... rendu paayaluga cheelipoyindi!",
+   "chapter": 3,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "top-down aerial: a raging brown flood hitting a giant boulder behind Kedarnath Temple: an ancient North Indian Nagara-st",
+   "visual_type": "ai_image",
+   "reveal": true,
+   "shots": [
+    {
+     "prompt": "top-down aerial: a raging brown flood hitting a giant boulder behind Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyramidal stone shikhara tower with a small golden kalash on top, a pillared front mandapa hall with a low sloped stone roof, a seated stone Nandi bull facing the door and splitting into two separate streams that rush past on either side of the temple, the temple dry in the middle",
+     "motion": "zoom_out",
+     "label": "SPLIT IN TWO",
+     "video": true,
+     "video_prompt": "SHOT: the flood splits in two at the boulder (the key moment of the video) (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: a churning wall of thick brown mud-water with car-sized boulders, uprooted trees and tin sheets roars down from the top of the frame and crashes into the giant boulder behind the temple, a fountain of muddy spray shooting up.\n1.0-2.5 s: the flow is forced apart: one huge brown stream swerves LEFT of the temple, the other swerves RIGHT, both foaming and full of rocks and timber.\n2.5-3.5 s: the two streams race past both sides of the temple and rejoin below it; the temple stands in a dry wedge of calm behind the boulder, like an island.\nPEOPLE: no people visible\nSETTING: the temple (grey granite Nagara temple, one tall pyramidal shikhara, pillared front hall, stone Nandi), seen from directly above, the boulder just upstream; lodges on both sides being smashed by the streams\nWEATHER: rain, spray, mist\nLIGHT AND GRADE: grey morning light, strong contrast between brown water and the grey temple roof\nCAMERA: drone looking straight down from 80 m, 24 mm lens, very slow rise and rotation\nPHYSICS: water flows downhill from top to bottom of the frame and divides exactly at the boulder; it never flows over the temple; debris is carried along both streams\nSOUND (mood): thunderous roar, crashing timber\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape. Also avoid: water going over or through the temple, the temple moving.",
+     "hero": true
+    },
+    {
+     "prompt": "ground level: a torrent of brown floodwater rushing past the side wall of Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyramidal stone shikhara tower with a small golden kalash on top, a pillared front mandapa hall with a low sloped stone roof, a seated stone Nandi bull facing the door, spray, debris",
+     "motion": "pan_left",
+     "video": true,
+     "video_prompt": "SHOT: one arm of the split flood racing past the temple wall (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: a fast brown stream rushes along the side of the temple, a few metres from its grey wall.\n1.0-2.5 s: a broken wooden door and a tin roof sheet are swept past in the current.\n2.5-3.5 s: spray hits the temple steps but the wall stands untouched.\nPEOPLE: no people visible\nSETTING: side of the temple (grey granite Nagara temple, one tall pyramidal shikhara, pillared front hall, stone Nandi); smashed lodges on the far side of the stream\nWEATHER: rain, spray\nLIGHT AND GRADE: grey light, brown water, wet grey granite\nCAMERA: static camera at the temple corner, 24 mm lens, slight shake from the force\nPHYSICS: water flows strongly in one direction, debris bobs and spins naturally\nSOUND (mood): roaring water, banging debris\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape."
+    }
+   ]
+  },
+  {
+   "narration": "ఒక పాయ ఆలయానికి ఎడమ వైపు, ఇంకో పాయ కుడి వైపు దూసుకెళ్లాయి.",
+   "narration_roman": "Oka paaya aalayaaniki edama vaipu, inko paaya kudi vaipu doosukellaayi.",
+   "chapter": 3,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "wide frontal view of Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "wide frontal view of Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyramidal stone shikhara tower with a small golden kalash on top, a pillared front mandapa hall with a low sloped stone roof, a seated stone Nandi bull facing the door with brown floodwater racing past on its left and right sides, lodges collapsing on both sides, the temple untouched in the centre",
+     "motion": "zoom_out",
+     "video": true,
+     "video_prompt": "SHOT: front view: the flood passes on both sides (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: two brown streams pour past the left and right of the temple toward the camera.\n1.0-2.5 s: on the left a three-storey lodge leans and collapses into the water; on the right a row of shop roofs goes.\n2.5-3.5 s: the temple in the centre stays perfectly still and dry-topped, rain running off its shikhara.\nPEOPLE: no people visible\nSETTING: front of the temple (grey granite Nagara temple, one tall pyramidal shikhara, pillared front hall, stone Nandi); high Himalayan glacial valley of the Mandakini river at 3,583 m in Uttarakhand, India: steep grey moraine slopes, snow peaks of Kedarnath and Kedar Dome directly behind, around the temple small 2-3 storey concrete lodges, tin-roof dharamshalas and pilgrim shops with saffron flags\nWEATHER: rain, spray, mist\nLIGHT AND GRADE: cold grey light, the temple slightly brighter in the centre\nCAMERA: static wide shot from a slope in front, 28 mm lens, slow push in\nPHYSICS: buildings collapse with real weight and break apart; water only flows downhill\nSOUND (mood): roar, collapsing concrete\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape."
+    }
+   ]
+  },
+  {
+   "narration": "చుట్టూ వరద, మధ్యలో ఉన్న ఆలయం మాత్రం... ఒక దీవిలా నిలబడిపోయింది.",
+   "narration_roman": "Chuttu varada, madhyalo unna aalayam maatram... oka deevilaa nilabadipoyindi.",
+   "chapter": 3,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "aerial view of Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "aerial view of Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyramidal stone shikhara tower with a small golden kalash on top, a pillared front mandapa hall with a low sloped stone roof, a seated stone Nandi bull facing the door standing alone like an island in a sea of brown floodwater and debris, mist",
+     "motion": "zoom_out",
+     "video": true,
+     "video_prompt": "SHOT: the temple stands like an island (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: brown water swirls all around the temple, carrying debris.\n1.0-2.5 s: mist rolls across, partly hiding and then revealing the shikhara.\n2.5-3.5 s: the camera circles; the temple is the only standing structure in sight.\nPEOPLE: no people visible\nSETTING: the temple (grey granite Nagara temple, one tall pyramidal shikhara, pillared front hall, stone Nandi); Kedarnath valley, Uttarakhand, 3,583 m, moraine slopes, snow peaks, small lodges and tin-roof shops, but flooded\nWEATHER: rain easing, mist\nLIGHT AND GRADE: grey-blue, a faint brighter patch of sky above the temple\nCAMERA: drone orbit at 60 m, 24 mm lens, slow and smooth\nPHYSICS: water moves around the temple, never over it\nSOUND (mood): wind, flowing water, a low choir-like hum\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape."
+    }
+   ]
+  },
+  {
+   "narration": "లోపల బురద చేరింది, కానీ ఆలయంలోని శివలింగానికి... ఎలాంటి నష్టం జరగలేదు.",
+   "narration_roman": "Lopala burada cherindi, kaani aalayamloni Shivalingaaniki... elaanti nashtam jaragaledu.",
+   "chapter": 3,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "inside a dark ancient Himalayan stone temple sanctum, a rough natural rock Shiva lingam (not carved, three-sided boulder",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "inside a dark ancient Himalayan stone temple sanctum, a rough natural rock Shiva lingam (not carved, three-sided boulder shape) covered with marigold flowers and a brass lamp, mud on the floor around it",
+     "motion": "zoom_in",
+     "video": true,
+     "video_prompt": "SHOT: the sanctum after the flood: the lingam unharmed (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: darkness; a single brass oil lamp flickers beside the rough rock lingam.\n1.0-2.5 s: the light slowly grows, revealing mud and water on the stone floor around the base.\n2.5-3.5 s: a drop of water falls from the ceiling onto the lingam; the flowers on it are still in place.\nPEOPLE: a priest's hand in the corner of frame (about 60, a rudraksha bracelet) placing a fresh bilva leaf\nSETTING: the inner sanctum of Kedarnath: dark grey stone walls, low ceiling, the self-formed rough triangular rock lingam, brass bells\nWEATHER: inside, still air, damp\nLIGHT AND GRADE: warm golden lamp light only, deep blacks\nCAMERA: very slow push in at lingam height, 50 mm lens\nPHYSICS: the flame flickers gently, the drop falls straight down\nSOUND (mood): a single bell, soft 'Om Namah Shivaya'\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape. Also avoid: a smooth carved lingam, marble, bright lights."
+    }
+   ]
+  },
+  {
+   "narration": "అందుకే భక్తులు ఆ రాయిని ప్రేమగా... 'భీమ శిల' అని పిలుస్తారు.",
+   "narration_roman": "Anduke bhakthulu aa raayini premaga... 'Bheema Shila' ani pilusthaaru.",
+   "chapter": 3,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "today: the giant grey boulder behind Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly ",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "today: the giant grey boulder behind Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyramidal stone shikhara tower with a small golden kalash on top, a pillared front mandapa hall with a low sloped stone roof, a seated stone Nandi bull facing the door smeared with red sindoor and marigold garlands, Indian pilgrims touching it and praying, sunny morning, snow peaks",
+     "motion": "zoom_in",
+     "inset": {
+      "search": "Kedarnath Temple",
+      "pick": 2,
+      "label": "REAL PHOTO"
+     },
+     "video": true,
+     "video_prompt": "SHOT: Bheem Shila today, worshipped by pilgrims (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: a woman pilgrim in a yellow saree presses her palms on the boulder and bows her head.\n1.0-2.5 s: a man in a white kurta with tilak ties a red thread on a crack in the rock; marigolds hang over it.\n2.5-3.5 s: the camera rises to show the temple shikhara right in front of the rock in sunlight.\nPEOPLE: Indian pilgrims: men in dhoti-kurta, shawls, tilak; women in sarees, sindoor; sadhus in saffron; peaceful and devoted\nSETTING: the temple (grey granite Nagara temple, one tall pyramidal shikhara, pillared front hall, stone Nandi) rebuilt surroundings, stone-paved plaza; the boulder smeared with orange sindoor\nWEATHER: clear sunny morning, blue sky, snow on the peaks\nLIGHT AND GRADE: bright warm sunlight, vivid saffron and orange, deep blue sky\nCAMERA: slow crane up from the hands on the rock to the shikhara, 35 mm lens\nPHYSICS: people move calmly, marigolds sway\nSOUND (mood): temple bells, birds, chanting\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape."
+    }
+   ]
+  },
+  {
+   "narration": "కానీ చుట్టూ ఉన్న ఊరు మాత్రం... పూర్తిగా తుడిచిపెట్టుకుపోయింది.",
+   "narration_roman": "Kaani chuttu unna ooru maatram... poorthigaa thudichipettukupoyindi.",
+   "chapter": 4,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "aftermath: Kedarnath valley buried under grey boulders and mud, broken buildings half buried, Indian soldiers in olive u",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "aftermath: Kedarnath valley buried under grey boulders and mud, broken buildings half buried, Indian soldiers in olive uniforms searching the rubble, overcast",
+     "motion": "pan_right",
+     "video": true,
+     "video_prompt": "SHOT: the destroyed town (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: soldiers in olive-green Indian Army uniforms climb carefully over boulders and broken concrete.\n1.0-2.5 s: one lifts a crushed tin sheet and looks under it; another signals with his hand.\n2.5-3.5 s: the camera reveals the whole valley floor covered in rubble to the snow line.\nPEOPLE: Indian Army soldiers, NDRF rescuers in orange, ropes and helmets, tired and careful\nSETTING: Kedarnath valley, Uttarakhand, 3,583 m, moraine slopes, snow peaks, small lodges and tin-roof shops, now buried: half-buried lodges, snapped iron rods, boulders everywhere\nWEATHER: overcast, light drizzle\nLIGHT AND GRADE: flat grey light, desaturated, muddy browns\nCAMERA: slow lateral dolly right on a rubble ridge, 28 mm lens\nPHYSICS: people move carefully over unstable ground, nothing explodes\nSOUND (mood): wind, distant helicopter, quiet voices\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape. Also avoid: bodies, gore, foreign uniforms."
+    }
+   ]
+  },
+  {
+   "narration": "కింద ఉన్న రాంబాడా అనే ఊరు అయితే... మ్యాప్ మీద నుంచే పూర్తిగా మాయమైపోయింది.",
+   "narration_roman": "Kinda unna Rambada ane ooru aithe... map meeda nunche poorthigaa maayamaipoyindi.",
+   "chapter": 4,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "split comparison: a lively Himalayan trek market village with tin-roof shops by a river, versus the same spot as an empt",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "split comparison: a lively Himalayan trek market village with tin-roof shops by a river, versus the same spot as an empty riverbed of boulders",
+     "motion": "pan_left",
+     "video": true,
+     "video_prompt": "SHOT: Rambada: there, and then gone (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: a small trek market village of tin-roof shops and tea stalls on a riverbank, ponies tied, people walking.\n1.0-2.5 s: a brown flood fills the frame from the left and sweeps across the village.\n2.5-3.5 s: the water drains away leaving only a wide empty riverbed of boulders, no building left.\nPEOPLE: pilgrims and pony men in woollen caps and shawls (first part only)\nSETTING: Rambada, a halt on the Gaurikund-Kedarnath trek, Mandakini river gorge, steep green slopes\nWEATHER: first cloudy, then heavy rain, then grey mist\nLIGHT AND GRADE: natural muted colours, then grey\nCAMERA: static wide shot across the river, 35 mm lens, no camera move\nPHYSICS: the flood moves downstream with the river; after it the riverbed is wider\nSOUND (mood): river roar\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape."
+    }
+   ]
+  },
+  {
+   "narration": "ఆరు వేల మందికి పైగా... ఆ వరదలో ప్రాణాలు కోల్పోయారు.",
+   "narration_roman": "Aaru vela mandiki paiga... aa varadalo praanaalu kolpoyaaru.",
+   "chapter": 4,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "thousands of small clay diyas burning in rows on stone ghat steps by a Himalayan river at dusk, a memorial, marigold pet",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "thousands of small clay diyas burning in rows on stone ghat steps by a Himalayan river at dusk, a memorial, marigold petals, mist",
+     "motion": "zoom_out",
+     "label": "6,054",
+     "video": true,
+     "video_prompt": "SHOT: a memorial of lamps for the dead (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: rows of small clay oil lamps flicker on wet stone steps by the river.\n1.0-2.5 s: a woman's hands in a white saree place one more lamp and fold together in prayer.\n2.5-3.5 s: the camera rises to show thousands of lamps fading into the mist along the river.\nPEOPLE: a grieving Indian woman of about 50 in a white saree with her head covered (hands and back only)\nSETTING: stone ghat steps by the Mandakini river, mountains in mist\nWEATHER: dusk, still, light mist\nLIGHT AND GRADE: warm orange lamp glow against deep blue dusk\nCAMERA: slow crane up and back, 35 mm lens\nPHYSICS: flames flicker gently, petals float downstream\nSOUND (mood): river, soft bells, quiet\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape. Also avoid: bodies, crying faces in close-up."
+    }
+   ]
+  },
+  {
+   "narration": "ఆర్మీ, ఎయిర్ ఫోర్స్ కలిసి... లక్షా పది వేల మందికి పైగా ప్రజలను కాపాడాయి.",
+   "narration_roman": "Army, Air Force kalisi... laksha padi vela mandiki paiga prajalanu kaapaadaayi.",
+   "chapter": 4,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "an Indian Air Force Mi-17 helicopter landing on a muddy Himalayan helipad in fog, soldiers helping elderly Indian pilgri",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "an Indian Air Force Mi-17 helicopter landing on a muddy Himalayan helipad in fog, soldiers helping elderly Indian pilgrims aboard, rotor wash",
+     "motion": "zoom_in",
+     "label": "1,10,000+",
+     "video": true,
+     "video_prompt": "SHOT: the rescue: Indian Air Force Mi-17 lifts pilgrims out (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: an olive-grey Indian Air Force Mi-17 helicopter descends out of fog onto a muddy helipad, rotor wash flattening puddles.\n1.0-2.5 s: Indian Army soldiers run forward, carrying an elderly woman in a saree on a chair, guiding a line of pilgrims.\n2.5-3.5 s: the helicopter lifts off with pilgrims waving from the open door; a soldier salutes.\nPEOPLE: Indian Army soldiers in olive uniforms and IAF crew in flight suits; exhausted Indian pilgrims in dhotis, sarees and shawls, an old man in a woollen cap\nSETTING: a muddy clearing used as a helipad in the Kedarnath valley, rubble around, mountains in fog\nWEATHER: fog, drizzle, wind from the rotor\nLIGHT AND GRADE: grey-white foggy light, olive and saffron colours\nCAMERA: handheld from the ground at the edge of the pad, 28 mm lens, shaking with rotor wash\nPHYSICS: the helicopter moves slowly and heavily, rotor blur, clothes whipping in the wind\nSOUND (mood): loud rotor thump, shouting\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape. Also avoid: American or foreign helicopters or uniforms, numbers or text on the helicopter.",
+     "hero": true
+    },
+    {
+     "prompt": "Indian soldiers forming a human chain across a raging mountain river, helping pilgrims cross on a rope",
+     "motion": "pan_right",
+     "video": true,
+     "video_prompt": "SHOT: soldiers make a human chain across the river (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: soldiers in olive uniforms stand waist-deep in a fast brown river, arms locked.\n1.0-2.5 s: a pilgrim man in a dhoti, holding a rope, is passed hand to hand across.\n2.5-3.5 s: he reaches the bank and is pulled up; the next pilgrim starts.\nPEOPLE: Indian Army and ITBP soldiers with helmets; pilgrims in dhotis and sarees with shawls\nSETTING: a river gorge below Kedarnath, a rope tied between rocks\nWEATHER: drizzle\nLIGHT AND GRADE: grey daylight, brown water\nCAMERA: static wide shot from the bank, 35 mm lens\nPHYSICS: the current pushes hard against the soldiers' legs, everyone braces\nSOUND (mood): rushing river, shouts of encouragement\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape."
+    }
+   ]
+  },
+  {
+   "narration": "జూన్ ఇరవై ఐదున, ఆ ప్రయత్నంలో ఒక హెలికాప్టర్ కూలి... ఇరవై మంది వీరులు అమరులయ్యారు.",
+   "narration_roman": "June iravai aiduna, aa prayathnamlo oka helicopter kooli... iravai mandi veerulu amarulayyaaru.",
+   "chapter": 4,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "twenty Indian military caps and folded tricolour flags in a row on a stone platform in the mountains at dawn, a single l",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "twenty Indian military caps and folded tricolour flags in a row on a stone platform in the mountains at dawn, a single lamp, a memorial, respectful",
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "మరి ఆలయం ఎందుకు నిలిచింది? ఒకటి, ఆ రాయి. రెండు, దాని బలమైన రాతి నిర్మాణం.",
+   "narration_roman": "Mari aalayam enduku nilichindi? Okati, aa raayi. Rendu, daani balamaina raathi nirmaanam.",
+   "chapter": 5,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "close-up of the huge thick grey granite slabs of Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of ",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "close-up of the huge thick grey granite slabs of Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyramidal stone shikhara tower with a small golden kalash on top, a pillared front mandapa hall with a low sloped stone roof, a seated stone Nandi bull facing the door fitted tightly together, rain, texture",
+     "motion": "pan_left",
+     "video": true,
+     "video_prompt": "SHOT: the strength of the temple's stone (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: the camera glides along the wall: huge thick grey granite slabs fitted tightly with no gaps.\n1.0-2.5 s: rain water runs down the joints between the stones.\n2.5-3.5 s: the camera tilts up the wall to the base of the shikhara.\nPEOPLE: no people visible\nSETTING: the wall of the temple (grey granite Nagara temple, one tall pyramidal shikhara, pillared front hall, stone Nandi); ancient carvings worn smooth\nWEATHER: light rain\nLIGHT AND GRADE: soft grey light, the stone texture sharp, wet shine\nCAMERA: slow slider move along the wall then tilt up, 50 mm lens, close\nPHYSICS: only water moves\nSOUND (mood): rain, a low drone\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape."
+    },
+    {
+     "prompt": "the giant boulder and the temple seen together from the side, mist, strong backlight",
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "కానీ ఆ రాయి సరిగ్గా అక్కడే ఎందుకు ఆగింది? దానికి జవాబు... ఎవరి దగ్గరా లేదు.",
+   "narration_roman": "Kaani aa raayi sariggaa akkade enduku aagindi? Daaniki javaabu... evari daggaraa ledu.",
+   "chapter": 5,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "the giant grey boulder behind Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut gre",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "the giant grey boulder behind Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyramidal stone shikhara tower with a small golden kalash on top, a pillared front mandapa hall with a low sloped stone roof, a seated stone Nandi bull facing the door at dusk, deep blue sky, first stars, mist, a single oil lamp on the rock",
+     "motion": "zoom_in",
+     "video": true,
+     "video_prompt": "SHOT: the open question: why exactly there? (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: dusk; a single oil lamp flickers on top of the boulder.\n1.0-2.5 s: mist rolls slowly between the boulder and the temple behind it.\n2.5-3.5 s: the first stars appear above the shikhara as the sky deepens.\nPEOPLE: no people visible\nSETTING: the back of the temple (grey granite Nagara temple, one tall pyramidal shikhara, pillared front hall, stone Nandi) with the boulder a few metres behind it; snow peaks\nWEATHER: calm, clear dusk, light mist\nLIGHT AND GRADE: deep blue dusk with a warm lamp glow, the temple rim-lit\nCAMERA: very slow push in toward the lamp, 50 mm lens\nPHYSICS: only mist, flame and stars move\nSOUND (mood): wind, a distant bell, silence\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape."
+    }
+   ]
+  },
+  {
+   "narration": "సైన్స్ దాన్ని ఒక యాదృచ్ఛికం అంటుంది. కానీ భక్తులు మాత్రం... అది ఆ శివుడి లీల అంటారు.",
+   "narration_roman": "Science daanni oka yaadruchchikam antundi. Kaani bhakthulu maatram... adi aa Shivudi leela antaaru.",
+   "chapter": 5,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyra",
+   "visual_type": "ai_image",
+   "reveal": true,
+   "shots": [
+    {
+     "prompt": "Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyramidal stone shikhara tower with a small golden kalash on top, a pillared front mandapa hall with a low sloped stone roof, a seated stone Nandi bull facing the door glowing golden at sunrise under snow peaks, the giant boulder behind it, pilgrims below with folded hands, saffron flags, epic",
+     "motion": "zoom_out",
+     "video": true,
+     "video_prompt": "SHOT: final shot: the temple at sunrise (3.5 s image-to-video; the first frame is the still image, keep its composition).\n0.0-1.0 s: sunrise light hits the snow peaks first, turning them gold.\n1.0-2.5 s: the gold light slides down onto the shikhara and the boulder; saffron flags lift in the wind.\n2.5-3.5 s: the camera pulls back and up to show pilgrims below raising folded hands, the whole valley in light.\nPEOPLE: Indian pilgrims: men in dhoti-kurta, shawls, tilak; women in sarees, sindoor; sadhus in saffron; seen small, devoted\nSETTING: the temple (grey granite Nagara temple, one tall pyramidal shikhara, pillared front hall, stone Nandi); Kedarnath valley, Uttarakhand, 3,583 m, moraine slopes, snow peaks, small lodges and tin-roof shops, rebuilt, peaceful\nWEATHER: clear dawn, a few clouds lit pink\nLIGHT AND GRADE: golden hour, warm gold on stone, cool blue shadows, hopeful\nCAMERA: drone pull back and rise from 10 m to 120 m, 24 mm lens, smooth\nPHYSICS: the light moves naturally; flags and clothes move in the wind\nSOUND (mood): a single conch, temple bells, rising music\nSTYLE: photoreal Indian disaster-film documentary, natural physics, 24 fps motion blur.\nAVOID: pagoda roofs, gopurams, Western or Central Asian clothes or hats, cars, any text or logo, CGI look, morphing faces, extra limbs, water flowing uphill, the temple changing shape.",
+     "hero": true
+    }
+   ]
+  },
+  {
+   "narration": "ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం... సబ్‌స్క్రైబ్ చేసుకోండి.",
+   "narration_roman": "Prapancham daachina ilaanti asalu nijaala kosam... subscribe chesukondi.",
+   "chapter": 5,
+   "search": "Kedarnath Temple",
+   "pick": 2,
+   "visual": "Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyra",
+   "visual_type": "ai_image",
+   "shots": [
+    {
+     "prompt": "Kedarnath Temple: an ancient North Indian Nagara-style Hindu temple of huge evenly cut grey granite slabs, ONE tall pyramidal stone shikhara tower with a small golden kalash on top, a pillared front mandapa hall with a low sloped stone roof, a seated stone Nandi bull facing the door at night under the Milky Way, snow peaks, a few lit oil lamps at the door",
+     "motion": "zoom_out"
+    }
+   ]
+  }
+ ]
+}
