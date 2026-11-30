@@ -1,7 +1,7 @@
 # Daily Telugu deep-dive video — Cloud Routine instructions
 
 You are running as a scheduled, unattended Claude Code session. Produce and publish **one** Telugu
-deep-dive explainer video (3.5–4.5 min) per day, in the style of Think Deep (UCfPUSRpnCWPgWv3CEIoYf4A)
+deep-dive explainer video (10-12 min; owner's rule 2026-11-30: ALWAYS 10+ min) per day, in the style of Think Deep (UCfPUSRpnCWPgWv3CEIoYf4A)
 and comparable Telugu channels. **Never ask for confirmation.** Work through every step below, then
 commit the logs. Budget policy: `zero_extra_cost`, so only call the free tiers already wired into the code.
 Never add a paid API, and never install local GPU models.
@@ -88,7 +88,7 @@ English gloss, then write the Telugu.
 - **`research/thumbs/FINDINGS.md`**: what makes their thumbnails get clicked (one huge story scene, 2-line
   Telugu text with a red/yellow payoff line, a pointer on the key detail, Indian stakes and a number) and
   what flops (foreign or abstract topics, infographics, self-help).
-- Full-length videos (when the owner switches from the 4-min format): 10-12 min, 1,400-1,700 words, per the playbook.
+- Every video is full-length (owner, 2026-11-30): 10-12 min, 950-1,150 Telugu words for the TTS voice (~1.56 words/s).
 
 ## 0. Setup (the container is fresh every run)
 
@@ -148,7 +148,7 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
 - Every beat also gets `narration_roman`: the SAME line in English letters, the way it's spoken
   ("Kaani veyyi ella naati aa aalayam... chekku chedaraledu!"). The owner records the narration himself and reads this
   version in the recorder (`python -m ytauto.recorder`); it's display-only.
-- **330–420 Telugu words in total** (Telugu TTS speaks about 1.56 words/s, so this lands at 3.5–4.5 min).
+- **950–1,150 Telugu words in total** (Telugu TTS speaks about 1.56 words/s, so this lands at 10–12 min). Never shorter.
 - **Opening = Promise + Proof + Path (0:00-0:25)**, owner-approved 2026-11-28. YouTube demotes videos whose opening
   doesn't pay off the title/thumbnail:
   - 0:00-0:05 (beat 0): a visual pattern interrupt that shows the EXACT mystery on the thumbnail. Make it a hero clip
@@ -161,8 +161,8 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
 - Ending: resolve the main question, leave one open mystery, one closing thought, then ONE identity-based subscribe
   line ("ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం సబ్‌స్క్రైబ్ చేసుకోండి"), never "like, share, subscribe". Single-part videos
   only (owner, 2026-11-28): no "Episode 2", no series promises. Never ask to subscribe mid-video.
-- **Hero clips:** set `"video": true` on 25-30 AI shots (about 1 in 5; owner, 2026-11-28: the college A6000 makes
-  them, `gpu_worker/`), spread through the whole video, and ALSO `"hero": true` on the 6-8 most important of them
+- **Hero clips:** set `"video": true` on 40-45 AI shots (about 1 in 4; owner, 2026-11-28: the college A6000 makes
+  them, `gpu_worker/`), spread through the whole video, and ALSO `"hero": true` on the 8-10 most important of them
   (beat 0 + the biggest reveals + the ending). When the college GPU is offline, only the `hero` ones are animated on the
   free cloud GPUs. The shot's AI image is animated into a real video clip (`ytauto/clips.py`). Pick shots with clear motion in the words (water rushing, a crowd
   running, a door opening). If no clip can be made, the shot stays an animated photo, so it never breaks the render.
@@ -180,7 +180,7 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   ideas besides `thumbnail_text`/`thumbnail_visual`, each a DIFFERENT angle: a number, a face/emotion, the object). After
   48 h the analytics job swaps in the next one if the click-through rate is low.
 
-**Storyboard: 30–34 beats, each 9–14 words (6–10 s spoken).** The default engine is `motion`
+**Storyboard: 80–95 beats, each 9–14 words (6–10 s spoken), 5-7 chapters.** The default engine is `motion`
 (`config.json` → `"engine"`): a Remotion 2.5D documentary (`motion/`, design notes in `motion/MOTION_DESIGN.md`).
 Every beat becomes one scene; a chapter change inserts a 1.2 s chapter card automatically.
 
@@ -194,7 +194,12 @@ changing on screen every 2-3 s.
   officer") with period clothes; real people appear only in archive insets.
 - `shots`: 1-3 per beat (2 on most beats, so shots last 2.5-4 s). They split the beat's narration evenly, and each cut
   lands on a word. Each shot: `{"prompt": ..., "motion": zoom_in|zoom_out|pan_left|pan_right, "label"?, "quote"?, "inset"?}`.
-  - `prompt` (English): subject + action + setting + era + camera + light, e.g. `"@pilot gripping the throttle, red
+  - `prompt` (English): the STILL image prompt, **10+ lines, max ~1,700 chars** (owner's rule 2026-11-30, same detail as
+    `video_prompt`): SUBJECT, MOMENT (what the narration says, frozen at its most dramatic instant), PEOPLE (age, face,
+    Indian clothing: dhoti, saree, tilak, sindoor), SETTING (architecture, region), WEATHER, LIGHT, CAMERA (lens, angle,
+    composition), COLOUR GRADE, DETAILS (textures, props), STYLE, AVOID. For a `video: true` shot it is the clip's first
+    frame, so it shows the 0.0 s state of the `video_prompt`. Template: `sp()` in `research/build_kedarnath_board.py`.
+    The old one-line form was e.g. `"@pilot gripping the throttle, red
     warning lights flashing across his visor, cramped 1960s cockpit, extreme close-up, night"`. Show what the words
     SAY: the emotion, the moment, the place. Mix wide establishing, medium and close-up shots. For an object, try a
     showcase: `"SR-71 Blackbird on a glowing circular display platform in a dark studio, blue rim light"`.
@@ -207,8 +212,8 @@ changing on screen every 2-3 s.
     public-domain (CC0) Indian sculpture, temple art and miniature paintings ("Shiva Nataraja", "Vishnu", "Chola bronze").
 - Keep `search` (+ `pick`) on every shot beat: it's the fallback photo when the free image quota runs out.
 - `era: "archival"` gives shots the film-grain look (pre-1990 stories).
-- Budget: Cloudflare's free tier is about 150 images a day (each image ~60 of the 10k neurons). Keep it to **70 AI shots
-  or fewer** per video. Images are cached, so QA re-renders cost nothing.
+- Budget: the college A6000 makes the stills with no quota (~150-180 per video). When it's offline the free tiers run out
+  (Cloudflare ~150 a day), and later shots fall back to the beat's archive photo. Images are cached, so QA re-renders cost nothing.
 
 *Plain photo beats* (no `shots`): a real archive photo for `search`/`pick`, with Depth-Anything parallax. Use them when
 the real photo IS the point.

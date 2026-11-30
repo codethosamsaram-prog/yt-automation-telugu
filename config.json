@@ -7,33 +7,33 @@
  "voice_rate": "+5%",
  "format": "long",
  "script": {
-  "minutes": 4,
+  "minutes": 11,
   "words": {
    "te": [
-    330,
-    420
+    950,
+    1150
    ],
    "en": [
-    520,
-    650
+    1450,
+    1750
    ]
   },
-  "words_note": "Telugu edge-tts runs at 1.56 words/s (measured), English ~2.4: both ranges give 3.5-4.5 minutes",
+  "words_note": "owner's rule 2026-11-30: every video 10+ min. Telugu TTS ~1.56 words/s -> 950-1150 words = 10-12 min",
   "beats": [
-   30,
-   34
+   80,
+   95
   ],
   "ai_video": [
-   1,
-   2
+   3,
+   5
   ],
   "ai_image": [
-   19,
-   22
+   52,
+   60
   ],
   "stock_video": [
-   9,
-   11
+   25,
+   30
   ]
  },
  "publish": {

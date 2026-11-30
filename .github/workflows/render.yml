@@ -22,7 +22,7 @@ jobs:
   render:
     runs-on: ubuntu-latest
     permissions: { contents: write }
-    timeout-minutes: 240
+    timeout-minutes: 355
     env:
       STORYBOARD: ${{ github.event.inputs.storyboard || github.event.client_payload.storyboard || 'output/storyboard.json' }}
       TAKES_URL: ${{ github.event.inputs.takes_url || github.event.client_payload.takes_url }}

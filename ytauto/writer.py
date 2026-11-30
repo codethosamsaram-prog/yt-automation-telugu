@@ -34,7 +34,9 @@ class Inset(BaseModel):
 
 
 class Shot(BaseModel):
-    prompt: str = Field(default="", max_length=600, description=(
+    prompt: str = Field(default="", max_length=2000, description=(
+        "STILL IMAGE prompt, 10+ lines (owner's rule 2026-11-30): SUBJECT, MOMENT, PEOPLE (age, Indian clothing), SETTING, "
+        "WEATHER, LIGHT, CAMERA (lens, angle, composition), COLOUR GRADE, DETAILS, STYLE, AVOID. "
         "English AI scene prompt showing what the words SAY: subject + action + setting + era + camera + light. "
         "Reference recurring characters as @id. No text in the image. Leave empty for a real photo (search)."))
     search: str = Field(default="", max_length=80, description="REAL archive photo for this shot instead of AI "
