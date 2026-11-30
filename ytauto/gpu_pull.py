@@ -35,6 +35,16 @@ def _key() -> str:
     return (settings.env("GPU_SECRET") or "").strip()
 
 
+def board_id(path) -> str:
+    """The clip-queue name of a board file: its "clip_board" field (kept when a queued script is promoted to
+    boards/<date>.json, so its already-made clips are found), else the file name."""
+    p = Path(path)
+    try:
+        return json.loads(p.read_text(encoding="utf-8")).get("clip_board") or p.stem
+    except Exception:  # noqa: BLE001
+        return p.stem
+
+
 def job_id(video_prompt: str, seed: int) -> str:
     return hashlib.sha1(f"{video_prompt}|{seed}".encode()).hexdigest()[:16]
 
@@ -125,7 +135,7 @@ if __name__ == "__main__":
     if sys.argv[1:2] == ["publish"]:   # render.yml's first step: python -m ytauto.gpu_pull publish boards/X.json
         from . import writer
         bp = Path(sys.argv[2])
-        print(publish(writer.load(bp, None, check_history=False), bp.stem), "clip jobs posted")
+        print(publish(writer.load(bp, None, check_history=False), board_id(bp)), "clip jobs posted for", board_id(bp))
     elif sys.argv[1:2] == ["status"]:
         s = status(sys.argv[2])
         print(f"{s['board']}: {len(s['done'])}/{len(s['jobs'])} clips done")

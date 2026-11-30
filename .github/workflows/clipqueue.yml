@@ -1,0 +1,28 @@
+# Queued scripts (boards/queue/*.json, written ahead by the cloud script writers) -> their clip jobs go to the
+# college GPU's queue right away, so it makes clips for many videos in one 8-hour session (owner 2026-11-30).
+# Nothing renders here; each evening the routine promotes one queued script to boards/<date>.json, which renders.
+name: clip-queue
+
+on:
+  push:
+    paths: ["boards/queue/*.json"]
+  workflow_dispatch:
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    env:
+      GPU_SECRET: ${{ secrets.GPU_SECRET }}
+      RECORDER_URL: ${{ vars.RECORDER_URL }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt
+      - name: Post every queued script's clip jobs (already-made clips are skipped by id)
+        run: |
+          for f in boards/queue/*.json; do
+            [ -f "$f" ] || continue
+            python -m ytauto.gpu_pull publish "$f" || echo "skipped $f (does not validate yet)"
+          done

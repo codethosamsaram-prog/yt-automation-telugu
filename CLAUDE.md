@@ -18,7 +18,18 @@ choose the topic or write a script before he has chosen). `<date>` = the EVENING
 still belongs to the evening before). Each run, check the
 files in `boards/` and do exactly ONE of these phases:
 
-**Phase A: propose topics** (no `boards/<date>.topics.json` yet)
+**Phase 0: release a queued script** (owner 2026-11-30; checked FIRST). `boards/queue/*.json` holds scripts written
+ahead of time, whose clips the college GPU already made in one long session. If `boards/<date>.json` doesn't exist and
+the queue has a script: take the OLDEST (`ls -tr boards/queue/*.json | head -1`, or the lowest `queue_order`),
+`git mv boards/queue/<slug>.json boards/<date>.json` (it keeps `"clip_board": "<slug>"`, so its clips are found), check
+`python -m ytauto.writer boards/<date>.json` (history check included), commit "board: <date> <topic> (from queue)",
+push. That push renders it. **Stop** (no topic email that evening).
+
+**Queue writer** (a one-off writer told to "write a QUEUED script on <topic>"): same rules as Phase B, but write
+`boards/queue/<slug>.json` with top-level `"clip_board": "<slug>"` and `"queue_order": <n>`, validate, commit, push
+(`.github/workflows/clipqueue.yml` posts its clips to the GPU queue). Never write boards/<date>.json.
+
+**Phase A: propose topics** (no `boards/<date>.topics.json` yet, queue empty)
 1. Do steps 0-1 below (research), plus what's trending TODAY (owner's request 2026-11-28):
    - `python -m ytauto.trends`: Google Trends India, Telugu Google News, YouTube's India trending chart, most-read
      Telugu + India Wikipedia pages (digest printed, saved to data/trends.json).

@@ -98,27 +98,29 @@ def make_clip(job: dict, out: Path) -> Path:
 
 
 def one_pass(failed: dict[str, int]) -> int:
+    """Work through every queued video, oldest first; when one is finished, go straight to the next."""
     st = call("GET", "/api/clips")
-    board, jobs, done = st.get("board"), st.get("jobs") or [], st.get("done") or {}
-    todo = [j for j in jobs if j["id"] not in done and failed.get(j["id"], 0) < 2]
-    if not todo:
-        return 0
-    print(f"[pull] board {board}: {len(done)}/{len(jobs)} done, making {len(todo)}", flush=True)
+    queue = st.get("queue") or ([st] if st.get("board") else [])
     made = 0
-    for j in todo:
-        t0 = time.time()
-        try:
-            with tempfile.TemporaryDirectory() as tmp:
-                mp4 = make_clip(j, Path(tmp))
-                call("PUT", f"/api/clips?board={board}&id={j['id']}", mp4.read_bytes(), "video/mp4")
-            made += 1
-            print(f"[pull] {j['id']} beat {j.get('beat')} {'HERO ' if j.get('hero') else ''}"
-                  f"done in {time.time() - t0:.0f}s", flush=True)
-        except Exception:  # noqa: BLE001 - try it again next pass (max 2 tries)
-            failed[j["id"]] = failed.get(j["id"], 0) + 1
-            traceback.print_exc()
-        if call("GET", "/api/clips").get("board") != board:   # a newer video arrived: switch to it
-            break
+    for q in queue:
+        board, jobs, done = q.get("board"), q.get("jobs") or [], q.get("done") or {}
+        todo = [j for j in jobs if j["id"] not in done and failed.get(j["id"], 0) < 2]
+        if not todo:
+            continue
+        print(f"[pull] video {board}: {len(done)}/{len(jobs)} clips done, making {len(todo)}", flush=True)
+        for j in todo:
+            t0 = time.time()
+            try:
+                with tempfile.TemporaryDirectory() as tmp:
+                    mp4 = make_clip(j, Path(tmp))
+                    call("PUT", f"/api/clips?board={board}&id={j['id']}", mp4.read_bytes(), "video/mp4")
+                made += 1
+                print(f"[pull] {board} {j['id']} beat {j.get('beat')} {'HERO ' if j.get('hero') else ''}"
+                      f"done in {time.time() - t0:.0f}s", flush=True)
+            except Exception:  # noqa: BLE001 - try it again next pass (max 2 tries)
+                failed[j["id"]] = failed.get(j["id"], 0) + 1
+                traceback.print_exc()
+        print(f"[pull] video {board}: finished its clips, moving to the next video", flush=True)
     return made
 
 
@@ -133,7 +135,7 @@ def main() -> None:
             print(f"[pull] {type(exc).__name__}: {exc}", flush=True)
         if sys.argv[1:] == ["once"]:
             return
-        time.sleep(POLL_S)
+        time.sleep(POLL_S)   # nothing left: check again in 2 minutes
 
 
 if __name__ == "__main__":

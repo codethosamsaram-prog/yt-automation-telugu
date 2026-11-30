@@ -1,9 +1,11 @@
 // Pull-mode clip queue for the college GPU (owner 2026-11-30): the college network blocks tunnels, so the GPU
-// never receives connections. It PULLS jobs from here and PUSHES finished clips back. Every call needs
-// header x-gpu-key: GPU_SECRET.
-//   POST /api/clips            {board, jobs:[{id, prompt, negative, seconds, seed, hero, beat}]}  (cloud render)
-//   GET  /api/clips            -> {board, jobs, done:{id: url}}   newest board (the GPU polls this)
-//   GET  /api/clips?board=X    -> same for board X                (the cloud render waits on this)
+// never receives connections. It PULLS jobs from here and PUSHES finished clips back. The queue holds MANY videos
+// (owner: the GPU is free ~8 h at a time, so it works through several scripts in a row).
+// Every call needs header x-gpu-key: GPU_SECRET.
+//   POST /api/clips            {board, jobs:[{id, prompt, negative, seconds, seed, hero, beat}]}  add/refresh a video
+//   GET  /api/clips            -> {queue:[{board, jobs, done}]}  videos with clips still to make, oldest first
+//                                 (+ board/jobs/done of the first one, for older workers)
+//   GET  /api/clips?board=X    -> {board, jobs, done:{id: url}}   (the cloud render waits on this)
 //   PUT  /api/clips?board=X&id=Y   body = mp4 bytes (< 4.5 MB)     (the GPU uploads a clip)
 import crypto from "node:crypto";
 import { put, list } from "@vercel/blob";
@@ -12,6 +14,7 @@ import { ok, rawBody } from "./_lib.js";
 const secret = () => process.env.GPU_SECRET || "";
 const root = () => `clips/${crypto.createHmac("sha256", secret()).update("clips-root").digest("hex").slice(0, 20)}`;
 const safe = (s) => /^[A-Za-z0-9_.-]{1,80}$/.test(s || "");
+const JSON_OPTS = { access: "public", addRandomSuffix: false, allowOverwrite: true, contentType: "application/json" };
 
 async function readJson(path) {
   const { blobs } = await list({ prefix: path });
@@ -41,10 +44,11 @@ export default async function handler(req, res) {
     let b;
     try { b = JSON.parse((await rawBody(req)).toString("utf8")); } catch { return res.status(400).end(); }
     if (!safe(b.board) || !Array.isArray(b.jobs)) return res.status(400).json({ error: "need board + jobs" });
-    const opts = { access: "public", addRandomSuffix: false, allowOverwrite: true, contentType: "application/json" };
-    await put(`${root()}/${b.board}/jobs.json`, JSON.stringify(b.jobs), opts);
-    await put(`${root()}/current.json`, JSON.stringify({ board: b.board, ts: Date.now() }), opts);
-    return res.json({ ok: true, jobs: b.jobs.length });
+    await put(`${root()}/${b.board}/jobs.json`, JSON.stringify(b.jobs), JSON_OPTS);
+    const queue = (await readJson(`${root()}/queue.json`)) || [];
+    if (!queue.includes(b.board)) queue.push(b.board);
+    await put(`${root()}/queue.json`, JSON.stringify(queue), JSON_OPTS);
+    return res.json({ ok: true, jobs: b.jobs.length, position: queue.indexOf(b.board) + 1 });
   }
 
   if (req.method === "PUT") {
@@ -57,11 +61,21 @@ export default async function handler(req, res) {
     return res.json({ ok: true, url: r.url });
   }
 
-  let board = req.query.board;
-  if (!board) board = ((await readJson(`${root()}/current.json`)) || {}).board;
-  if (!board) return res.json({ board: null, jobs: [], done: {} });
-  if (!safe(board)) return res.status(400).json({ error: "bad board" });
-  return res.json(await state(board));
+  const board = req.query.board;
+  if (board) {
+    if (!safe(board)) return res.status(400).json({ error: "bad board" });
+    return res.json(await state(board));
+  }
+  // the GPU's view: every video that still has clips to make, oldest first (max 4 per answer)
+  const queue = (await readJson(`${root()}/queue.json`)) || [];
+  const pending = [];
+  for (const q of queue) {
+    const s = await state(q);
+    if (s.jobs.some((j) => !s.done[j.id])) pending.push(s);
+    if (pending.length >= 4) break;
+  }
+  const first = pending[0] || { board: null, jobs: [], done: {} };
+  return res.json({ queue: pending, ...first });
 }
 
 export const config = { api: { bodyParser: false } };
