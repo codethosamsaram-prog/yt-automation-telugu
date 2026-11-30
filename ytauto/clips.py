@@ -33,7 +33,7 @@ from . import settings
 CACHE = settings.ROOT / "cache" / "clips"
 SECONDS = float(os.getenv("CLIP_SECONDS", "3.5"))
 MAX_CLIPS = int(os.getenv("MAX_CLIPS", "8"))            # free cloud GPUs (daily quotas)
-GPU_MAX_CLIPS = int(os.getenv("GPU_MAX_CLIPS", "55"))   # college A6000: ~3 min per clip (10+ min videos)
+GPU_MAX_CLIPS = int(os.getenv("GPU_MAX_CLIPS", "25"))   # college A6000: ~3 min per clip (owner: 20-25 per video)
 MOTION_HINT = ("cinematic documentary shot, slow natural camera motion, realistic movement, consistent faces, "
                "no text, no morphing")
 

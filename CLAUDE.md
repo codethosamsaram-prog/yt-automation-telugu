@@ -64,6 +64,24 @@ After he records and presses "Make my video", the recorder starts `.github/workf
 
 Schedule the routine at 08:00 IST (Phase A) and again every 2 hours until 20:00 IST (Phase B as soon as he has picked).
 
+## OWNER'S STANDING RULES (2026-11-30): every video, until he changes them
+
+1. **Length: 10+ minutes, always.** 950-1,250 Telugu words, 80-110 beats, 5-7 chapters (the writer refuses less).
+2. **Full details of the subject.** Cover it completely: origin/legend, history, names and meanings, the people
+   who run it, unusual facts, the main event minute by minute, aftermath, open mystery. Every fact sourced.
+3. **20-25 AI video clips per video** (6-8 of them `hero`), made on the college A6000. The writer refuses other counts.
+4. **Everything else = detailed AI images + real photos.** Aim for ~20-30 real archive photos (look at the contact
+   sheets and set `pick`), the rest AI stills.
+5. **No captions on real photos.** No `label` on a real-photo shot, no `inset.label` (the renderer drops them anyway).
+6. **Every prompt detailed (10+ lines).** Write shots with structured `still` fields (and `clip` for video shots);
+   `ytauto/prompts.py` expands them into the 11-line image prompt and 13-line motion prompt. See "Shot format" below.
+7. **Suspicious thumbnail + title.** A question that makes people doubt and click: "శివుడే ఆ రాయిని పంపాడా?",
+   "ఈ రాయి ఎక్కడి నుంచి వచ్చింది?". The visual shows the mystery object with an eerie hint (a glow, a shadow, a
+   silhouette in the clouds). Beat 0-3 must raise the same question (the opening pays off the thumbnail).
+8. Remotion motion engine stays the renderer.
+
+Reference build: `research/build_kedarnath_board.py` (Kedarnath 2013, 103 beats, 23 clips, 21 real photos).
+
 ## YouTube skills (`.claude/skills/yt-*`, youtube-agent-skill, MIT; added 2026-11-27)
 
 Eleven skills + offline Python tools. The channel's voice profile is `.claude/youtube/voice.md` (never ask for
@@ -88,7 +106,7 @@ English gloss, then write the Telugu.
 - **`research/thumbs/FINDINGS.md`**: what makes their thumbnails get clicked (one huge story scene, 2-line
   Telugu text with a red/yellow payoff line, a pointer on the key detail, Indian stakes and a number) and
   what flops (foreign or abstract topics, infographics, self-help).
-- Every video is full-length (owner, 2026-11-30): 10-12 min, 950-1,150 Telugu words for the TTS voice (~1.56 words/s).
+- Every video is full-length (owner, 2026-11-30): 10-13 min, 950-1,250 Telugu words for the TTS voice (~1.56 words/s).
 
 ## 0. Setup (the container is fresh every run)
 
@@ -148,7 +166,7 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
 - Every beat also gets `narration_roman`: the SAME line in English letters, the way it's spoken
   ("Kaani veyyi ella naati aa aalayam... chekku chedaraledu!"). The owner records the narration himself and reads this
   version in the recorder (`python -m ytauto.recorder`); it's display-only.
-- **950–1,150 Telugu words in total** (Telugu TTS speaks about 1.56 words/s, so this lands at 10–12 min). Never shorter.
+- **950–1,250 Telugu words in total** (Telugu TTS speaks about 1.56 words/s, so this lands at 10–13 min). Never shorter.
 - **Opening = Promise + Proof + Path (0:00-0:25)**, owner-approved 2026-11-28. YouTube demotes videos whose opening
   doesn't pay off the title/thumbnail:
   - 0:00-0:05 (beat 0): a visual pattern interrupt that shows the EXACT mystery on the thumbnail. Make it a hero clip
@@ -161,26 +179,27 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
 - Ending: resolve the main question, leave one open mystery, one closing thought, then ONE identity-based subscribe
   line ("ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం సబ్‌స్క్రైబ్ చేసుకోండి"), never "like, share, subscribe". Single-part videos
   only (owner, 2026-11-28): no "Episode 2", no series promises. Never ask to subscribe mid-video.
-- **Hero clips:** set `"video": true` on 40-45 AI shots (about 1 in 4; owner, 2026-11-28: the college A6000 makes
-  them, `gpu_worker/`), spread through the whole video, and ALSO `"hero": true` on the 8-10 most important of them
+- **Hero clips:** give a `clip` to 20-25 AI shots (owner 2026-11-30; owner, 2026-11-28: the college A6000 makes
+  them, `gpu_worker/`), spread through the whole video, and ALSO `"hero": true` on the 6-8 most important of them
   (beat 0 + the biggest reveals + the ending). When the college GPU is offline, only the `hero` ones are animated on the
   free cloud GPUs. The shot's AI image is animated into a real video clip (`ytauto/clips.py`). Pick shots with clear motion in the words (water rushing, a crowd
   running, a door opening). If no clip can be made, the shot stays an animated photo, so it never breaks the render.
-- **`video_prompt` on EVERY `video: true` shot** (owner's rule, 2026-11-30): the clip model's motion prompt, 10+ lines, max
-  2,000 chars, sent to the A6000 instead of the short still `prompt` (the still is the clip's first frame). Lines: SHOT, then
-  timed action `0.0-1.0 s` / `1.0-2.5 s` / `2.5-3.5 s` showing EXACTLY what the narration says ("the flood hits the boulder
-  and splits into two streams, one LEFT and one RIGHT of the temple"), PEOPLE (age, Indian clothing: dhoti, saree, tilak,
-  sindoor), SETTING, WEATHER, LIGHT AND GRADE, CAMERA (lens + move), PHYSICS (water flows downhill, heavy things move
-  heavily), SOUND (mood), STYLE, AVOID (pagoda roofs, foreign clothes, text, morphing). Template + example:
-  `research/build_kedarnath_board.py` (`vp()`). Optional `negative` = extra things the clip must avoid.
+- **Shot format (owner 2026-11-30, every video):** write `still` fields, never a one-line prompt:
+  `{"still": {"subject", "moment", "people", "setting", "weather", "light", "camera", "grade", "details", "avoid"},
+  "clip": {"t0", "t1", "t2", "camera", "physics", "sound"}, "hero"?, "label"?, "motion"}`. `clip` = this shot is a
+  video clip (its `t0`/`t1`/`t2` = what happens in 0-1 s / 1-2.5 s / 2.5-3.5 s, EXACTLY what the narration says, e.g.
+  "the flood hits the boulder and splits into two streams, one LEFT and one RIGHT of the temple"). `people` names age
+  and Indian clothing (dhoti, saree, tilak, sindoor, uniforms) or "no people visible"; `setting` names the
+  architecture style and region; `avoid` lists shot-specific mistakes. The writer expands them (ytauto/prompts.py) and
+  refuses short prompts. Real photo shot: `{"search": "...", "pick": N, "motion": ...}` with no label.
 - **Shorts:** set top-level `"shorts": [{"from": <beat>, "to": <beat>, "title": "<Telugu hook | English>"}, ...]`, 2 of
   them, each 35-50 s of narration: a self-contained mini-story that opens on its own hook and whose last line loops back
   into its first line. They're cut from the finished video in the cloud (`ytauto/shorts.py`).
-- **Thumbnails:** give `"thumbnail_variants": [{"text": ..., "visual": ...}, {"text": ..., "visual": ...}]` (2 extra
+- **Thumbnails (suspicious, owner rule 7):** give `"thumbnail_variants": [{"text": ..., "visual": ...}, {"text": ..., "visual": ...}]` (2 extra
   ideas besides `thumbnail_text`/`thumbnail_visual`, each a DIFFERENT angle: a number, a face/emotion, the object). After
   48 h the analytics job swaps in the next one if the click-through rate is low.
 
-**Storyboard: 80–95 beats, each 9–14 words (6–10 s spoken), 5-7 chapters.** The default engine is `motion`
+**Storyboard: 80–110 beats, each 9–14 words (6–10 s spoken), 5-7 chapters.** The default engine is `motion`
 (`config.json` → `"engine"`): a Remotion 2.5D documentary (`motion/`, design notes in `motion/MOTION_DESIGN.md`).
 Every beat becomes one scene; a chapter change inserts a 1.2 s chapter card automatically.
 
@@ -194,7 +213,7 @@ changing on screen every 2-3 s.
   officer") with period clothes; real people appear only in archive insets.
 - `shots`: 1-3 per beat (2 on most beats, so shots last 2.5-4 s). They split the beat's narration evenly, and each cut
   lands on a word. Each shot: `{"prompt": ..., "motion": zoom_in|zoom_out|pan_left|pan_right, "label"?, "quote"?, "inset"?}`.
-  - `prompt` (English): the STILL image prompt, **10+ lines, max ~1,700 chars** (owner's rule 2026-11-30, same detail as
+  - `prompt` (legacy; use `still` instead): the STILL image prompt, **10+ lines, max ~1,700 chars** (owner's rule 2026-11-30, same detail as
     `video_prompt`): SUBJECT, MOMENT (what the narration says, frozen at its most dramatic instant), PEOPLE (age, face,
     Indian clothing: dhoti, saree, tilak, sindoor), SETTING (architecture, region), WEATHER, LIGHT, CAMERA (lens, angle,
     composition), COLOUR GRADE, DETAILS (textures, props), STYLE, AVOID. For a `video: true` shot it is the clip's first

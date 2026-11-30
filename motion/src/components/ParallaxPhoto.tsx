@@ -73,7 +73,7 @@ export const ParallaxPhoto: React.FC<{ photo: P; duration: number }> = ({ photo,
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
       <div
         style={{
-          width: w + 36, height: h + (photo.caption ? 96 : 36), background: "#EDE6D6", padding: 18,
+          width: w + 36, height: h + 36, background: "#EDE6D6", padding: 18,
           transform: `rotate(${tilt}deg) scale(${1 + 0.04 * p})`,
           boxShadow: "0 30px 60px rgba(0,0,0,0.55), 0 6px 14px rgba(0,0,0,0.45)",
         }}
@@ -83,7 +83,7 @@ export const ParallaxPhoto: React.FC<{ photo: P; duration: number }> = ({ photo,
           {stack}
           {photo.era === "archival" && <FilmGrain strength={0.8} />}
         </div>
-        {photo.caption && (
+        {false && photo.caption && (  /* owner: no captions on real photos */
           <div style={{ fontFamily: inter, fontWeight: 700, fontSize: 30, color: "#2B2B2B", marginTop: 16,
             letterSpacing: 1 }}>{photo.caption}</div>
         )}

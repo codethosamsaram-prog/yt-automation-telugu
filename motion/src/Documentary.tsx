@@ -25,7 +25,7 @@ const SceneView: React.FC<{ scene: SceneT; index: number; captions: boolean }> =
       {scene.type === "checklist" && scene.checklist && <Checklist list={scene.checklist} />}
       {scene.type === "chapter" && scene.chapter && <ChapterCard chapter={scene.chapter} duration={d} />}
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(0,0,0,0.55) 100%)" }} />
-      {scene.badge && scene.type !== "story" && <AnchorBadge text={scene.badge} duration={d} />}
+      {scene.badge && scene.type !== "story" && scene.type !== "photo" && <AnchorBadge text={scene.badge} duration={d} />}
       {captions && <Captions words={scene.words} />}
     </AbsoluteFill>
   );

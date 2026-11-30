@@ -93,27 +93,28 @@ def vp(k, v):
 def S(subject, moment, details, camera, P=NOBODY, Sx=TOWN, W=RAIN, L=GREY, G=G_STORM, avoid="", motion="zoom_in",
       label="", inset=None, v=None, hero=False):
     k = dict(subject=subject, moment=moment, details=details, camera=camera, P=P, S=Sx, W=W, L=L, G=G, avoid=avoid)
-    s = {"prompt": sp(k), "motion": motion}
+    s = {"still": {"subject": subject, "moment": moment, "people": P, "setting": Sx, "weather": W, "light": L,
+                   "camera": camera, "grade": G, "details": details, "avoid": avoid}, "motion": motion}
     if label:
         s["label"] = label
     if inset:
         s["inset"] = inset
     if v:
-        s["video"] = True
-        s["video_prompt"] = vp(k, v)
+        t0, t1, t2, cam, physics, sound = v
+        s["clip"] = {"t0": t0, "t1": t1, "t2": t2, "camera": cam, "physics": physics, "sound": sound}
         if hero:
             s["hero"] = True
     return s
 
 
-REAL = {"search": "Kedarnath Temple", "pick": 2, "label": "REAL PHOTO"}
+REAL = {"search": "Kedarnath Temple", "pick": 2}   # owner: no caption text on real photos
 beats = []
 
 
 def B(te, ro, ch, shots=None, scene=None, reveal=False, visual=""):
     b = {"narration": te, "narration_roman": ro, "chapter": ch, "search": "Kedarnath Temple", "pick": 2,
          "visual_type": "ai_image",
-         "visual": visual or (shots[0]["prompt"].split("\n")[0][9:130] if shots else f"{scene['type']} graphic")}
+         "visual": visual or (shots[0]["still"]["subject"][:120] if shots else f"{scene['type']} graphic")}
     if reveal:
         b["reveal"] = True
     if shots:
@@ -177,8 +178,8 @@ B("కానీ శతాబ్దాల నాటి ఆ రాతి ఆలయ
         "nothing collapses; only mist, trickling water and the flag move",
         "silence, wind, dripping water, a distant crow")),
 ])
-B("ఆ ఆలయాన్ని కాపాడింది కేవలం ఒక్క బండరాయి. ఒక రాయి వరదను ఎలా ఆపింది... ఈ వీడియో చివర్లో తెలుస్తుంది.",
-  "Aa aalayaanni kaapaadindi kevalam okka bandaraayi. Oka raayi varadanu ela aapindi... ee video chivarlo telusthundi.", 0, [
+B("ఆ ఆలయాన్ని కాపాడింది కేవలం ఒక్క బండరాయి. ఆ రాయిని... శివుడే పంపాడా? ఈ వీడియో చివర్లో మీరే చెప్పండి.",
+  "Aa aalayaanni kaapaadindi kevalam okka bandaraayi. Aa raayini... Shivude pampaadaa? Ee video chivarlo meere cheppandi.", 0, [
     S("one enormous rounded grey boulder resting in mud a few metres directly behind Kedarnath Temple",
       "the quiet morning after the flood, the boulder and the shikhara lined up one behind the other",
       "the boulder's wet granite surface with scratches from the flood, mud and pebbles piled against its uphill side",
@@ -330,6 +331,63 @@ B("ఆలయం లోపలి మొదటి మండపంలో... ఐద�
       Sx="the first mandapa hall inside Kedarnath Temple, carved stone pillars", W="indoors", L=LAMP, G=G_WARM,
       motion="pan_right"),
 ])
+B("కేదార్‌నాథ్ అంటే అర్థం... 'పొలానికి అధిపతి'. సంస్కృతంలో కేదార అంటే పొలం, నాథ అంటే ప్రభువు.",
+  "Kedarnath ante artham... 'polaaniki adhipathi'. Samskruthamlo Kedaara ante polam, Naatha ante prabhuvu.", 1, [
+    S("a Himalayan alpine meadow below Kedarnath glowing green with wildflowers, the temple tiny in the distance",
+      "the 'field' that gave the lord his name", "yellow and purple flowers, grazing sheep, a stream, prayer "
+      "flags", "wide shot, 35 mm lens", Sx="the meadows around Kedarnath, Uttarakhand", W=CLEAR, L=SUN, G=G_WARM,
+      motion="pan_right"),
+])
+B("స్కంద పురాణంలో కూడా కేదార ప్రస్తావన ఉంది... శివుడు తన జటాజూటం నుంచి గంగను వదిలిన చోటు ఇదే.",
+  "Skanda Puraanamlo kooda Kedaara prasthaavana undi... Shivudu thana jataajootam nunchi Gangani vadilina chotu ide.", 1, [
+    S("Lord Shiva as a mythic figure on a Himalayan peak releasing a glowing river from his matted hair",
+      "the holy water pouring down the mountain", "blue-grey skin, crescent moon in his hair, rudraksha, a "
+      "tiger skin, a trident; the river turning into a waterfall down the cliffs", "epic wide low angle, 24 mm lens",
+      P="Lord Shiva in classic Indian iconography, serene face, no real person's likeness", Sx=MYTH, W=CLEAR,
+      L=GOLD, G=G_MYTH, avoid="Western fantasy look", v=(
+        "Shiva stands on the peak with eyes half closed; wind lifts his matted hair.",
+        "a glowing stream of water pours out of his hair and falls down the cliff.",
+        "the water becomes a river winding down the valley below.",
+        "slow crane down from his face to the river",
+        "the water falls under gravity and flows downhill",
+        "rushing water, a deep 'Om', damru beat")),
+])
+B("పన్నెండో శతాబ్దం నాటికే... ఇది ఒక పెద్ద పుణ్యక్షేత్రంగా పేరు పొందింది.",
+  "Pannendo shathaabdam naatike... idi oka pedda punyakshethrangaa peru pondindi.", 1, [
+    S("medieval Indian pilgrims in the 12th century walking a rough mountain path toward a stone temple",
+      "a long devoted line of pilgrims", "simple cotton dhotis, wooden staffs, cloth bundles, bare feet, a sadhu "
+      "with a conch", "wide shot from above, 35 mm lens", P="medieval Indian pilgrims of all ages",
+      Sx=f"Kedarnath valley in the 12th century, {TEMPLE}", W=CLEAR, L=GOLD, G=G_MYTH, motion="pan_left"),
+])
+B("తమిళ శైవ కవులు అప్పర్, సుందరర్, జ్ఞానసంబంధర్... తమ తేవారం పాటల్లో ఈ ఆలయాన్ని కీర్తించారు.",
+  "Thamila Shaiva kavulu Appar, Sundarar, Gnaanasambandar... thama Thevaaram paatallo ee aalayaanni keerthinchaaru.", 1, [
+    S("ancient Tamil Shaiva poet-saints singing devotional hymns with cymbals in a stone temple hall",
+      "devotion in song", "palm-leaf manuscripts, brass cymbals, vibhuti on foreheads, white veshtis and shawls",
+      "medium shot, 50 mm lens", P="Tamil saints aged 30-60, bare-chested with sacred thread, vibhuti stripes",
+      Sx="a South Indian temple mandapa with stone pillars, 7th-8th century", W="indoors", L=LAMP, G=G_MYTH,
+      motion="zoom_in", avoid="North Indian clothes"),
+])
+B("ఇక్కడ ప్రధాన పూజారిని రావల్ అంటారు. ఆయన కర్ణాటక నుంచి వచ్చే వీరశైవ సమాజానికి చెందినవారు.",
+  "Ikkada pradhaana poojaarini Raaval antaaru. Aayana Karnaataka nunchi vachche Veerashaiva samaajaaniki chendinavaaru.", 1, [
+    S("a dignified elderly head priest in saffron robes with a rudraksha mala standing at the temple door",
+      "the Raval overseeing the morning rituals", "a silver staff, vibhuti stripes, a turban, marigold garlands on "
+      "the door", "medium low angle, 50 mm lens", P="an Indian head priest about 65, white beard, saffron robes, "
+      "no real person's likeness", W=CLEAR, L=SUN, G=G_WARM, motion="zoom_in"),
+])
+B("ఆలయాన్ని కాపాడే క్షేత్రపాలకుడు... భైరవనాథుడు. ఆయన ఆలయం పక్కనే కొండ మీద ఉంటుంది.",
+  "Aalayaanni kaapaade kshethrapaalakudu... Bhairavanaathudu. Aayana aalayam pakkane konda meeda untundi.", 1, [
+    S("a small stone shrine of Bhairavnath on a ridge above Kedarnath, saffron flags snapping in the wind",
+      "the guardian watching over the valley", "red cloth, bells, a trident stuck in the ground, the Kedarnath "
+      "temple far below", "wide shot from behind the shrine, 24 mm lens",
+      Sx="the Bhairavnath shrine on a ridge above Kedarnath", W=CLEAR, L=GOLD, G=G_WARM, motion="zoom_out"),
+])
+B("ఇంకో విచిత్రం... ఇక్కడి త్రికోణ శివలింగం మీద, ఒక మనిషి తల చెక్కి ఉంటుంది.",
+  "Inko vichithram... ikkadi thrikona Shivalingam meeda, oka manishi thala chekki untundi.", 1, [
+    S("a mysterious close-up of an ancient rough triangular rock lingam with a faint carved human head on it",
+      "lamp light revealing the carving", "worn stone, ghee shine, marigolds, a brass lamp, deep shadows",
+      "macro close-up, 85 mm lens", Sx="the inner sanctum of Kedarnath Temple", W="indoors", L=LAMP, G=G_WARM,
+      motion="zoom_in", avoid="a smooth carved or marble lingam"),
+])
 B("తర్వాత ఎనిమిదో శతాబ్దంలో, ఆది శంకరాచార్యులు ఈ ఆలయాన్ని పునరుద్ధరించారని నమ్ముతారు.",
   "Tharvaatha enimido shathaabdamlo, Aadi Shankaraachaaryulu ee aalayaanni punaruddharinchaarani nammuthaaru.", 1, [
     S("a young Indian ascetic in saffron robes with a staff walking through snow toward a stone temple",
@@ -343,6 +401,12 @@ B("తర్వాత ఎనిమిదో శతాబ్దంలో, ఆద�
         "slow tracking shot following from behind",
         "feet sink into snow, robes move in the wind",
         "wind, crunching snow, a soft chant")),
+])
+B("ఆది శంకరుల సమాధి కూడా... ఆలయం వెనుక కొండ మీదే ఉందని నమ్ముతారు.",
+  "Aadi Shankarula samaadhi kooda... aalayam venuka konda meede undani nammuthaaru.", 1, [
+    S("a simple open-air memorial shrine of Adi Shankara on a ridge overlooking Kedarnath Temple at dawn",
+      "a quiet place of reverence", "a stone platform, a saffron flag, flowers, the temple and snow peaks behind",
+      "wide shot, 35 mm lens", Sx=f"a ridge above {TEMPLE}", W=CLEAR, L=GOLD, G=G_WARM, motion="pan_right"),
 ])
 B("శీతాకాలంలో ఇక్కడ మంచు కప్పేస్తుంది. అందుకే ఆరు నెలలు ఆలయం మూసే ఉంటుంది.",
   "Sheethaakaalamlo ikkada manchu kappesthundi. Anduke aaru nelalu aalayam moose untundi.", 1, [
@@ -1119,15 +1183,17 @@ B("ప్రపంచం దాచిన ఇలాంటి అసలు ని�
 board = {
     "topic": "Kedarnath 2013 flood: how one boulder (Bheem Shila) saved the temple",
     "angle": "the flood that split in two around a single rock, from the Pandava legend to the rescue",
-    "title": "వరదను చీల్చిన ఒక్క రాయి! | How a Boulder Saved Kedarnath in 2013",
-    "thumbnail_text": "ఆలయాన్ని కాపాడిన రాయి!",
-    "thumbnail_visual": "a brown flood splitting into two streams around a giant boulder, the grey Kedarnath temple dry "
-                        "in the middle, aerial, dramatic",
+    "title": "శివుడే ఆ రాయిని పంపాడా?! | The Boulder That Saved Kedarnath in 2013",
+    "thumbnail_text": "శివుడే పంపాడా?",
+    "thumbnail_visual": "a giant dark boulder behind the grey Kedarnath temple with a brown flood splitting around it, "
+                        "a faint glowing trident silhouette of Shiva in the black storm clouds above, eerie light on "
+                        "the rock, mysterious and suspicious mood, dramatic aerial",
     "thumbnail_variants": [
-        {"text": "6,054 మంది... కానీ ఆలయం?",
-         "visual": "the intact grey temple standing alone in a destroyed valley of boulders and mud"},
-        {"text": "ఈ రాయి వెనుక రహస్యం?",
-         "visual": "close-up of the giant boulder smeared with sindoor and marigolds, the temple shikhara behind it"},
+        {"text": "ఈ రాయి ఎక్కడి నుంచి వచ్చింది?",
+         "visual": "close-up of the giant boulder smeared with sindoor and marigolds, the temple shikhara behind it, "
+                   "a strange golden glow on the rock, dusk"},
+        {"text": "6,054 మంది... కానీ గుడి?",
+         "visual": "the intact grey temple standing alone in a destroyed valley of boulders and mud, storm clouds"},
     ],
     "description": [
         "రెండు వేల పదమూడు కేదార్‌నాథ్ వరదల్లో ఊరు మొత్తం కొట్టుకుపోయింది, కానీ ఆలయం మాత్రం నిలిచింది. పాండవుల "
@@ -1154,6 +1220,44 @@ board = {
     "characters": {},
     "beats": beats,
 }
+# ---------------------------------------------------------------- owner 2026-11-30: 20-25 clips per video
+_all = [sh for b in beats for sh in b.get("shots", []) if sh.get("clip")]
+_hero = [sh for sh in _all if sh.get("hero")][:8]
+for sh in _all:
+    if sh.get("hero") and sh not in _hero:
+        del sh["hero"]
+_rest = [sh for sh in _all if sh not in _hero]
+_keep = {id(sh) for sh in _hero} | {id(_rest[round(i * (len(_rest) - 1) / 14)]) for i in range(15)}
+for sh in _all:
+    if id(sh) not in _keep:
+        del sh["clip"]          # stays a detailed AI still
+
+# real photos (picked by eye from the contact sheets, cache/archive/*.sheet.jpg); no labels on them
+REALS = [
+    ("కథలోకి వెళ్లే ముందు", "Kedarnath Temple", 2), ("శివుడి పన్నెండు", "Kedarnath Temple", 1),
+    ("కేదార్‌నాథ్ అంటే అర్థం", "Kedarnath valley", 4), ("ఆలయం లోపలి మొదటి", "Kedarnath Temple", 8),
+    ("ఆది శంకరుల సమాధి", "Kedarnath Temple", 5), ("మూపురం కేదార్‌నాథ్‌లో", None, None),
+    ("ఆ ఆరు నెలలు", "Omkareshwar Temple Ukhimath", 4), ("రెండు వేల పదమూడు జూన్‌లో", "Kedarnath Temple", 7),
+    ("కొంతమంది నడిచి", "Gaurikund", 4), ("దారి మధ్యలో రాంబాడా", "Gaurikund", 1),
+    ("ఎంత కష్టమైనా", "Kedarnath valley", 2), ("ఆలయం చుట్టూ హోటళ్లు", "Kedarnath valley", 3),
+    ("ఊరి పక్కనే ప్రవహించే", "Gaurikund", 5), ("కొండల మీద నుంచి వందల", "Gaurikund", 7),
+    ("కానీ అసలు భయం", "Kedarnath Temple", 6), ("అప్పటి నుంచి భక్తులు", "Kedarnath Temple", 3),
+    ("వరద తగ్గాక చూస్తే", "Kedarnath", 8), ("కింద ఉన్న రాంబాడా", "Gaurikund", 3),
+    ("వేల మంది కొండల్లో", "Kedarnath", 2), ("కేదార్‌నాథ్‌ను మళ్లీ నిర్మించే", "Kedarnath", 1),
+    ("మరి ఆలయం ఎందుకు", "Kedarnath Temple", 2), ("ప్రపంచం దాచిన", "Kedarnath Temple", 6),
+    ("మూపురం", None, None),
+]
+for prefix, q, pick in REALS:
+    if not q:
+        continue
+    b = next(b for b in beats if b["narration"].startswith(prefix))
+    if b.get("shots") and len(b["shots"]) < 3:
+        b["shots"].append({"search": q, "pick": pick, "motion": "zoom_out"})
+for b in beats:                  # no keyword label on a real photo; insets carry no caption
+    for sh in b.get("shots", []):
+        if sh.get("search"):
+            sh.pop("label", None)
+
 # shorts: the split story and the Bhima legend, each 35-50 s
 idx = {b["narration"][:12]: i for i, b in enumerate(beats)}
 split_from = next(i for i, b in enumerate(beats) if b["narration"].startswith("ఆ రాయి దొర్లుతూ"))
@@ -1166,9 +1270,8 @@ board["shorts"] = [
 out = Path(__file__).resolve().parents[1] / "boards" / f"{DAY}.json"
 out.write_text(json.dumps(board, ensure_ascii=False, indent=1), encoding="utf-8")
 shots = [s for b in beats for s in b.get("shots", [])]
-vids = [s for s in shots if s.get("video")]
+vids = [s for s in shots if s.get("clip")]
 words = sum(len(b["narration"].split()) for b in beats)
-print(f"{out.name}: {len(beats)} beats, {words} words (~{words / 1.56 / 60:.1f} min), {len(shots)} stills, "
-      f"{len(vids)} clips ({sum(1 for s in vids if s.get('hero'))} hero); still prompt "
-      f"{min(len(s['prompt']) for s in shots)}-{max(len(s['prompt']) for s in shots)} chars, video prompt "
-      f"{min(len(s['video_prompt']) for s in vids)}-{max(len(s['video_prompt']) for s in vids)} chars")
+print(f"{out.name}: {len(beats)} beats, {words} words (~{words / 1.56 / 60:.1f} min), {len(shots)} shots "
+      f"({sum(1 for s in shots if s.get('search'))} real photos), {len(vids)} clips "
+      f"({sum(1 for s in vids if s.get('hero'))} hero)")

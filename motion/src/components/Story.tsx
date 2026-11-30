@@ -83,7 +83,7 @@ export const Story: React.FC<{ shots: ShotT[]; duration: number }> = ({ shots, d
             <AbsoluteFill style={{ opacity: fadeIn }}>
               <ParallaxPhoto photo={sh.photo} duration={len} />
               <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.35) 0%, transparent 28%, transparent 70%, rgba(0,0,0,0.35) 100%)" }} />
-              {sh.inset && <InsetCard src={sh.inset.src} label={sh.inset.label} duration={len} />}
+              {sh.inset && <InsetCard src={sh.inset.src} duration={len} />  /* owner: no captions on real photos */}
               {sh.label && <KeywordLabel text={sh.label} duration={len} />}
               {sh.quote && <QuoteCard text={sh.quote} duration={len} />}
             </AbsoluteFill>

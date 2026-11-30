@@ -11,17 +11,17 @@
   "words": {
    "te": [
     950,
-    1150
+    1250
    ],
    "en": [
     1450,
     1750
    ]
   },
-  "words_note": "owner's rule 2026-11-30: every video 10+ min. Telugu TTS ~1.56 words/s -> 950-1150 words = 10-12 min",
+  "words_note": "owner 2026-11-30: every video 10+ min. Telugu TTS ~1.56 words/s -> 950-1250 words = 10-13 min; 20-25 AI clips, rest AI stills + real photos",
   "beats": [
    80,
-   95
+   110
   ],
   "ai_video": [
    3,
@@ -34,6 +34,14 @@
   "stock_video": [
    25,
    30
+  ],
+  "clips": [
+   20,
+   25
+  ],
+  "hero": [
+   6,
+   8
   ]
  },
  "publish": {

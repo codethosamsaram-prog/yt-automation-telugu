@@ -86,7 +86,7 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
         else:
             continue
         for f in ("label", "quote"):
-            if sh.get(f):
+            if sh.get(f) and not spec.get("search"):  # owner 2026-11-30: no caption text on real photos
                 spec[f] = sh[f]
         if sh.get("inset"):
             spec["inset"] = {k2: v for k2, v in sh["inset"].items() if v}

@@ -27,6 +27,35 @@ SceneType = Literal["map", "document", "checklist", "split"]
 MOTIONS: list[str] = ["zoom_in", "zoom_out", "pan_left", "pan_right"]
 
 
+class Still(BaseModel):
+    """Structured still-image description; ytauto.prompts expands it into the 11-line prompt (owner's rule 2026-11-30)."""
+    subject: str = Field(min_length=15, max_length=300, description="What we see, e.g. 'a raging flood hitting a giant "
+                         "boulder behind Kedarnath Temple and splitting into two streams'.")
+    moment: str = Field(min_length=10, max_length=250, description="The exact instant the narration describes.")
+    people: str = Field(min_length=5, max_length=500, description="Age, face, Indian clothing (dhoti, saree, tilak, "
+                        "sindoor, uniforms), or 'no people visible'.")
+    setting: str = Field(min_length=15, max_length=500, description="Place, region, architecture (name the style: "
+                         "'North Indian Nagara stone temple'), era.")
+    weather: str = Field(min_length=5, max_length=150)
+    light: str = Field(min_length=5, max_length=150)
+    camera: str = Field(min_length=5, max_length=150, description="Angle, distance, lens, composition.")
+    grade: str = Field(min_length=5, max_length=150, description="Colour grade / mood.")
+    details: str = Field(min_length=10, max_length=300, description="Textures, props, small things that sell realism.")
+    avoid: str = Field(default="", max_length=200, description="Extra things to avoid for THIS shot.")
+
+
+class Clip(BaseModel):
+    """How the still moves (3.5 s); with `still` it becomes the 13-line `video_prompt`."""
+    t0: str = Field(min_length=10, max_length=300, description="0.0-1.0 s: what happens first.")
+    t1: str = Field(min_length=10, max_length=300, description="1.0-2.5 s: the main action, EXACTLY what the narration "
+                    "says ('the flood hits the boulder and splits LEFT and RIGHT of the temple').")
+    t2: str = Field(min_length=10, max_length=300, description="2.5-3.5 s: how it ends.")
+    camera: str = Field(min_length=5, max_length=150, description="Camera move.")
+    physics: str = Field(min_length=10, max_length=250, description="How things move (heavy things move heavily, water "
+                         "flows downhill).")
+    sound: str = Field(min_length=5, max_length=150, description="Sound mood.")
+
+
 class Inset(BaseModel):
     search: str = Field(min_length=2, max_length=80, description="Archive photo search for the real evidence picture.")
     pick: int | None = Field(default=None, ge=1, le=12)
@@ -49,6 +78,10 @@ class Shot(BaseModel):
     video: bool = Field(default=False, description=(
         "Hero clip: animate this shot's AI image into a real video clip (ytauto/clips.py). 25-30 per video (the college "
         "GPU makes them all; the free cloud GPUs only make the 'hero' ones). Falls back to the animated photo."))
+    still: Still | None = Field(default=None, description="PREFERRED over a hand-written 'prompt': structured fields "
+                                "that become the detailed 11-line still prompt.")
+    clip: Clip | None = Field(default=None, description="Makes this shot a video clip (sets video: true) and becomes the "
+                              "13-line video_prompt. 20-25 per video.")
     video_prompt: str = Field(default="", max_length=2000, description=(
         "REQUIRED on every video: true shot. The MOTION prompt for the clip model, 10+ lines in English: what moves "
         "and how over the 3-5 s (the exact physical action the narration describes), each person's age/face/Indian "
@@ -66,6 +99,15 @@ class Shot(BaseModel):
 
     @model_validator(mode="after")
     def _one_source(self) -> "Shot":
+        from . import prompts
+        if self.still and not self.prompt:   # structured fields -> detailed prompts
+            self.prompt = prompts.still(self.still.model_dump())
+        if self.clip:
+            if not self.still:
+                raise ValueError("'clip' needs 'still' (the clip's first frame)")
+            self.video = True
+            if not self.video_prompt:
+                self.video_prompt = prompts.clip(self.still.model_dump(), self.clip.model_dump())
         if not (self.prompt or self.search):
             raise ValueError("a shot needs 'prompt' (AI scene) or 'search' (real photo)")
         if self.prompt and self.search:
@@ -176,7 +218,7 @@ def limits(minutes: float | None = None) -> dict[str, tuple[int, int]]:
     sc = settings.CFG["script"]
     f = (minutes or sc["minutes"]) / sc["minutes"]
     out = {}
-    for key in ("words", "beats", "ai_video", "ai_image", "stock_video"):
+    for key in ("words", "beats", "ai_video", "ai_image", "stock_video", "clips", "hero"):
         lo, hi = sc[key][settings.LANG if settings.LANG in sc[key] else "en"] if isinstance(sc[key], dict) else sc[key]
         out[key] = (round(lo * f), max(1, round(hi * f)))
     out["beats"] = (max(4, out["beats"][0]), max(5, out["beats"][1]))
@@ -212,6 +254,19 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
         for sh in b.shots:
             if sh.video and not sh.prompt:
                 problems.append(f"beat {i}: 'video': true needs an AI 'prompt' shot (real photos aren't animated)")
+    shots = [sh for b in sb.beats for sh in b.shots]
+    n_clip, n_hero = sum(sh.video for sh in shots), sum(sh.video and sh.hero for sh in shots)
+    lo, hi = lim["clips"]
+    if not lo <= n_clip <= hi:
+        problems.append(f"{n_clip} video clips, need {lo}-{hi} (owner's rule: 20-25 per full video)")
+    if n_clip and not min(lim["hero"][0], n_clip) <= n_hero <= lim["hero"][1]:
+        problems.append(f"{n_hero} hero clips, need {lim['hero'][0]}-{lim['hero'][1]}")
+    for i, b in enumerate(sb.beats):
+        for sh in b.shots:
+            if sh.prompt and sh.prompt.count(":") < 8 and len(sh.prompt) < 500:
+                problems.append(f"beat {i}: AI shot prompt is too short; give 'still' fields (10+ line prompt)")
+            if sh.video and len(sh.video_prompt) < 500:
+                problems.append(f"beat {i}: clip shot needs 'clip' fields (10+ line video_prompt)")
     for k, sp in enumerate(sb.shorts):
         if not sp.from_beat <= sp.to_beat < len(sb.beats):
             problems.append(f"shorts[{k}]: beats {sp.from_beat}-{sp.to_beat} are out of range")
