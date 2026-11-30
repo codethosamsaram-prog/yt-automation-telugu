@@ -28,12 +28,18 @@ def load_env() -> None:
     f = HERE / "worker.env"
     if not f.exists():
         sys.exit("worker.env is missing")
-    for line in f.read_text(encoding="utf-8").splitlines():
+    for line in f.read_text(encoding="utf-8-sig").splitlines():   # -sig: ignore a Windows BOM
         if "=" in line and not line.lstrip().startswith("#"):
             k, v = line.split("=", 1)
-            os.environ.setdefault(k.strip(), v.strip().strip('"'))
-    if not os.environ.get("GPU_SECRET"):
+            k = k.strip().lstrip("﻿")
+            if k == "GPU_SECRET" or k not in os.environ:      # worker.env always wins for the key
+                os.environ[k] = v.strip().strip('"').strip("'").strip()
+    key = os.environ.get("GPU_SECRET", "")
+    if not key:
         sys.exit("worker.env has no GPU_SECRET")
+    import hashlib
+    print(f"[pull] key: {len(key)} chars, fingerprint {hashlib.sha256(key.encode()).hexdigest()[:12]} "
+          "(the laptop's is 48 chars, 3fe8aa9cd1a1)", flush=True)
 
 
 def site() -> str:
