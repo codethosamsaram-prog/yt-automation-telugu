@@ -1,0 +1,54 @@
+{
+  "date": "20261130",
+  "started": "2026-11-30T23:03:16+05:30",
+  "events": [
+    {
+      "t": "2026-11-30T23:03:16+05:30",
+      "step": "validate",
+      "msg": "103 beats, 1042 words, visuals {'ai_video': 0, 'ai_image': 103, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-11-30T23:03:16+05:30",
+      "step": "validate",
+      "msg": "warning: 21/114 shots are real photos; aim for 40-50% real, rest AI scenes"
+    },
+    {
+      "t": "2026-11-30T23:03:16+05:30",
+      "step": "validate",
+      "msg": "warning: no callout cards: add 'callout' to the key stat/hook beats"
+    },
+    {
+      "t": "2026-12-01T03:04:53+05:30",
+      "step": "clips",
+      "msg": "posted 23 clip jobs for the college GPU (board 2026-11-30)"
+    },
+    {
+      "t": "2026-12-01T03:05:04+05:30",
+      "step": "clips",
+      "msg": "college GPU: 23/23 clips ready after 0 min"
+    },
+    {
+      "t": "2026-12-01T03:05:04+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 23/23 clips"
+    },
+    {
+      "t": "2026-12-01T03:18:46+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 103/103 beats"
+    },
+    {
+      "t": "2026-12-01T03:18:46+05:30",
+      "step": "motion",
+      "msg": "109 scenes: story=93, photo=0, map=5, document=3, checklist=2, split=0, chapter=6; AI shots {'generated': 70, 'cached': 57, 'failed': 13, 'providers': {'zimage-turbo': 8, 'cf#0': 62, 'cf-flux2-klein': 62}}; hero clips {'made': 23, 'cached': 0, 'failed': 0, 'by': {}}"
+    },
+    {
+      "t": "2026-12-01T03:18:47+05:30",
+      "step": "music",
+      "msg": "krishna_flute (krishna_flute.wav), volume 0.19, duck 0.5"
+    }
+  ],
+  "status": "running",
+  "topic": "Kedarnath 2013 flood: how one boulder (Bheem Shila) saved the temple",
+  "title": "శివుడే ఆ రాయిని పంపాడా?! | The Boulder That Saved Kedarnath in 2013"
+}
