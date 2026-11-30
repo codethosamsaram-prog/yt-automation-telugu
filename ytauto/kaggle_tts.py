@@ -58,7 +58,7 @@ def synthesize_zip(board: dict) -> bytes:
     """The college A6000 first (no queue, ~1-2 min), then Kaggle's free T4."""
     todo = lines(board)
     from . import gpu
-    if gpu.online():
+    if False and gpu.online():  # owner 2026-11-30: the college GPU makes ONLY video clips
         try:
             ref = io.BytesIO()
             import soundfile as sf

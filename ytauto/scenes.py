@@ -215,7 +215,7 @@ def _pollinations(prompt: str, refs: list[Path], seed: int) -> bytes:
 
 
 PROVIDERS = [
-    ("gpu-zimage", _gpu_image),
+    # ("gpu-zimage", _gpu_image),  owner 2026-11-30: the college GPU makes ONLY video clips
     ("zimage-turbo", _zimage),
     ("cf-flux2-klein", lambda pr, refs, seed: _cf("@cf/black-forest-labs/flux-2-klein-4b", pr, refs, seed)),
     ("cf-flux1-schnell", lambda pr, refs, seed: _cf("@cf/black-forest-labs/flux-1-schnell", pr, [], seed)),

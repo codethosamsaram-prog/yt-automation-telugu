@@ -231,8 +231,8 @@ changing on screen every 2-3 s.
     public-domain (CC0) Indian sculpture, temple art and miniature paintings ("Shiva Nataraja", "Vishnu", "Chola bronze").
 - Keep `search` (+ `pick`) on every shot beat: it's the fallback photo when the free image quota runs out.
 - `era: "archival"` gives shots the film-grain look (pre-1990 stories).
-- Budget: the college A6000 makes the stills with no quota (~150-180 per video). When it's offline the free tiers run out
-  (Cloudflare ~150 a day), and later shots fall back to the beat's archive photo. Images are cached, so QA re-renders cost nothing.
+- Budget: the college A6000 makes ONLY the video clips (owner 2026-11-30). Stills come from the free tiers: Z-Image on HF
+  (ZIMAGE_MAX 40/video), then Cloudflare (~150 a day); when both run out a shot falls back to the beat's archive photo. Images are cached, so QA re-renders cost nothing.
 
 *Plain photo beats* (no `shots`): a real archive photo for `search`/`pick`, with Depth-Anything parallax. Use them when
 the real photo IS the point.

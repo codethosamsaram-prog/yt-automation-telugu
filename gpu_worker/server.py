@@ -100,6 +100,9 @@ def _omnivoice():
 
 # ---------- jobs ----------
 
+ONLY_CLIPS = os.environ.get("ONLY_CLIPS", "1") == "1"   # owner 2026-11-30: this GPU makes ONLY video clips
+
+
 def run_image(j: dict, out: Path) -> Path:
     import torch
     pipe = _zimage()
@@ -199,6 +202,8 @@ async def submit(request: Request, authorization: str | None = Header(None)):
     req = await request.json()
     if req.get("kind") not in RUNNERS:
         raise HTTPException(400, "kind must be image, clip or tts")
+    if ONLY_CLIPS and req["kind"] != "clip":
+        raise HTTPException(403, "this worker makes only video clips (ONLY_CLIPS=1)")
     jid = uuid.uuid4().hex[:12]
     jobs[jid] = {"kind": req["kind"], "status": "queued", "created": time.time(), "req": req}
     todo.put(jid)
