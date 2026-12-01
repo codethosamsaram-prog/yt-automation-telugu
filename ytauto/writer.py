@@ -179,6 +179,56 @@ class Source(BaseModel):
     url: str
 
 
+# ---- Proof rules (owner 2026-12-01: "search for strong proofs") -------------------------------------------
+# LEAD-only sites never count as proof (follow their citations to the original instead).
+WEAK_DOMAINS = ("wikipedia.org", "wikiwand.com", "blogspot.", "wordpress.", "medium.com", "quora.com", "reddit.com",
+                "youtube.com", "youtu.be", "facebook.com", "instagram.com", "pinterest.", "twitter.com",
+                "speakingtree.in", "templepurohit.com", "astrology", "astrosage", "tripadvisor.", "holidify.com",
+                "thrillophilia.com", "scoopwhoop.com", "storypick.com", "boldsky.com", "zeenews", "aninews")
+# STRONG = primary or scholarly: government/heritage bodies, museums, universities, journals, scholarly books,
+# critical-edition texts, encyclopaedias with named experts.
+STRONG_DOMAINS = ("unesco.org", "asi.nic.in", ".gov", ".gov.in", ".nic.in", ".edu", ".ac.in", ".ac.uk", ".ac.jp",
+                  "britannica.com", "doi.org", "jstor.org", "ncbi.nlm.nih.gov", "nature.com", "science.org",
+                  "springer.com", "tandfonline.com", "cambridge.org", "oup.com", "academic.oup.com",
+                  "sciencedirect.com", "wiley.com", "archive.org", "books.google.", "sacred-texts.com",
+                  "bori.ac.in", "britishmuseum.org", "metmuseum.org", "louvre.fr", "salarjungmuseum.in",
+                  "nationalmuseumindia.gov.in", "indianmuseumkolkata.org", "vam.ac.uk", "si.edu", "loc.gov",
+                  "worldhistory.org", "smithsonianmag.com", "nationalgeographic.com", "time.com", "content.time.com",
+                  "imf.org", "worldbank.org", "forbes.com", "bloomberg.com", "britishlibrary", "bl.uk")
+# MEDIUM = reputed news; counts as an independent second source, never as the strong one.
+MEDIUM_DOMAINS = ("thehindu.com", "bbc.com", "bbc.co.uk", "indianexpress.com", "hindustantimes.com", "reuters.com",
+                  "apnews.com", "theguardian.com", "nytimes.com", "economictimes", "livemint.com", "deccanherald.com",
+                  "downtoearth.org.in", "scroll.in", "thewire.in", "frontline.thehindu.com", "theprint.in")
+
+
+def source_tier(url: str) -> str:
+    host = re.sub(r"^https?://(www\.)?", "", url.strip().lower()).split("/")[0]
+    full = url.lower()
+    if host == "x.com" or any(w in host for w in WEAK_DOMAINS):
+        return "weak"
+    if any(host.endswith(d.lstrip(".")) or d in host or (d.startswith("books.google") and d in full)
+           for d in STRONG_DOMAINS):
+        return "strong"
+    if any(d in host for d in MEDIUM_DOMAINS):
+        return "medium"
+    return "other"
+
+
+def _domain(url: str) -> str:
+    host = re.sub(r"^https?://(www\.)?", "", url.strip().lower()).split("/")[0]
+    return ".".join(host.split(".")[-2:])
+
+
+class Claim(BaseModel):
+    claim: str = Field(min_length=10, description="One checkable statement in English, as the video says it.")
+    beats: list[int] = Field(min_length=1, description="Beat indexes where the narration says it.")
+    status: Literal["fact", "legend", "disputed", "debunked"] = Field(description=(
+        "fact = proven; legend = a belief/story (narration must say 'legend says' / 'they believe'); "
+        "disputed = experts disagree (narration says so); debunked = popular myth the video corrects."))
+    sources: list[str] = Field(min_length=1, description="URLs that PROVE it (for a legend: that document the legend).")
+    quote: str = Field(default="", max_length=400, description="The exact sentence from the strongest source.")
+
+
 class Storyboard(BaseModel):
     topic: str = Field(min_length=3, description="Short English topic name; checked against logs/history.json.")
     angle: str = ""
@@ -189,6 +239,9 @@ class Storyboard(BaseModel):
     tags: list[str] = Field(min_length=10, max_length=20)
     chapters: list[str] = Field(min_length=4, max_length=8, description="Chapter titles; chapter 0 is the hook.")
     sources: list[Source] = Field(min_length=1, description="Where the facts came from (Wikipedia URLs etc.).")
+    claims: list[Claim] = Field(default_factory=list, description=(
+        "PROOF TABLE: every number, date, name, record, 'first/largest/richest' and mystery in the narration, each "
+        "with its proof URLs. See CLAUDE.md 'PROOF RULES'."))
     music: Literal["auto", "krishna_flute", "pleasant_storytelling", "warm_mystery_piano"] = Field(
         default="auto", description="Background bed. auto = Krishna flute (bansuri + tanpura) for temple / Hindu "
                                     "stories, otherwise the day's piano bed.")
@@ -272,6 +325,7 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
             problems.append(f"shorts[{k}]: beats {sp.from_beat}-{sp.to_beat} are out of range")
     if max(b.chapter for b in sb.beats) >= len(sb.chapters):
         problems.append("a beat points at a chapter index that doesn't exist")
+    problems += proof_problems(sb)
     if check_history:
         done = {_norm(h.get("topic", "")) for h in runlog.history() if not str(h.get("status", "")).startswith("failed")}
         if _norm(sb.topic) in done:
@@ -311,6 +365,41 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     if not any(b["callout"] for b in board["beats"]):
         board["warnings"].append("no callout cards: add 'callout' to the key stat/hook beats")
     return board
+
+
+LEGEND_MARKERS = ("అంటారు", "అని నమ్మ", "నమ్మకం", "ఐతిహ్యం", "పురాణ", "కథ", "చెబుతారు", "చెప్తారు", "legend", "అంటుంది")
+
+
+def proof_problems(sb: "Storyboard") -> list[str]:
+    """Owner 2026-12-01: strong proofs only. Errors, not warnings."""
+    out: list[str] = []
+    n = len(sb.beats)
+    if len(sb.claims) < 15:
+        out.append(f"only {len(sb.claims)} claims in the proof table; list every key fact (need 15+)")
+    covered: set[int] = set()
+    for k, c in enumerate(sb.claims):
+        tiers = [source_tier(u) for u in c.sources]
+        doms = {_domain(u) for u, t in zip(c.sources, tiers) if t != "weak"}
+        bad_beats = [b for b in c.beats if not 0 <= b < n]
+        if bad_beats:
+            out.append(f"claims[{k}]: beat {bad_beats} out of range")
+        covered.update(b for b in c.beats if 0 <= b < n)
+        if c.status in ("fact", "disputed", "debunked"):
+            if "strong" not in tiers:
+                out.append(f"claims[{k}] ({c.claim[:50]}): no STRONG source (gov/heritage body, museum, university, "
+                           f"journal, scholarly book, critical-edition text); Wikipedia/blogs are leads, not proof")
+            if len(doms) < 2:
+                out.append(f"claims[{k}] ({c.claim[:50]}): needs 2 independent non-weak sources (different sites)")
+        else:  # legend
+            if not any(t in ("strong", "medium") for t in tiers):
+                out.append(f"claims[{k}] ({c.claim[:50]}): a legend still needs a strong/news source that records it")
+            text = " ".join(sb.beats[b].narration for b in c.beats if 0 <= b < n)
+            if not any(m in text for m in LEGEND_MARKERS):
+                out.append(f"claims[{k}]: legend told as fact in beat(s) {c.beats}; say 'అని నమ్మకం' / 'అంటారు' / 'కథ'")
+    for i, b in enumerate(sb.beats):
+        if b.callout and i not in covered:
+            out.append(f"beat {i}: has a callout (a stat/claim card) but no proof-table claim covers it")
+    return out
 
 
 def _norm(s: str) -> str:

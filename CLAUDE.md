@@ -181,6 +181,28 @@ python -m ytauto.research        # outliers on the reference channels, opening h
   strong curiosity gap and well-documented facts. It must not be in `logs/history.json`, and it must not
   repeat a reference channel's exact recent video (take a fresh angle or a neighbouring story).
 
+## PROOF RULES (owner 2026-12-01: "search for strong proofs"), enforced by `ytauto/writer.py`
+
+Every board has a `claims` proof table (15+ rows): every number, date, name, record, "first/largest/richest",
+quote and mystery the narration states, with `beats`, `status` and the `sources` that PROVE it (+ `quote`: the exact
+sentence from the strongest source). The writer REFUSES the board when:
+- a `fact` / `disputed` / `debunked` claim has no **STRONG** source, or fewer than **2 independent** non-weak sites.
+  STRONG = government/heritage bodies (ASI, UNESCO, .gov/.gov.in/.nic.in), museums' own catalogue pages, universities
+  (.edu/.ac.in), peer-reviewed journals (doi.org, JSTOR, Springer...), scholarly books (archive.org, Google Books
+  with page), critical-edition texts (BORI; Ganguli on sacred-texts.com for the Mahabharata), Britannica, TIME/Forbes
+  for rich lists. MEDIUM = reputed news (The Hindu, BBC, Indian Express...): fine as the 2nd source.
+  WEAK = Wikipedia, blogs, Quora, YouTube, social media, temple-tourism and astrology sites: **leads only**. Open the
+  Wikipedia footnote and cite THAT original source instead.
+- a `legend` is told as fact: its beats must say "అని నమ్మకం" / "అంటారు" / "కథ ప్రకారం"; and even a legend needs a strong
+  or news source that records the belief.
+- a beat has a `callout` stat card that no claim covers.
+
+How to research: fetch the source page yourself and copy the exact sentence into `quote`; never cite a page you didn't
+open. If strong proof isn't found, CUT the claim or mark it `disputed` / `legend` and say so on screen. When a popular
+"mystery" has a known explanation (e.g. the Konark magnet story, "floating" bricks = light porous bricks), the video
+gives the explanation: mark it `debunked` and keep the twist honest. Money figures are estimates: say who estimated
+them and how. The description's last paragraph lists the 3-5 strongest sources.
+
 ## 2. Facts
 
 ```bash
