@@ -312,7 +312,7 @@ B("చంద్రభాగ నది ఒడ్డున మిత్రవన�
 ], search="Chandrabhaga beach")
 B("చర్మ వ్యాధుల్ని తగ్గించే దేవుడు సూర్యుడు... ఆయనే సాంబుడిని నయం చేశాడని కథ.",
   "Charma vyaadhulni thagginche dhevudu Suryudu... aayane Saambudini nayam chesaadani katha.", 1, [
-    S("brilliant sunlight pouring down on the meditating prince, his face healthy and glowing", "the cure",
+    S("brilliant sunlight pouring down on the meditating prince, his face healthy and glowing", "the moment of the cure",
       "rays of gold through the banyan leaves, the river shining", "low-angle medium shot, 35 mm lens",
       P=PRINCE.replace("pale and weak", "now healthy and glowing"), Sx=FOREST, W=CLEAR, L=GOLD),
 ], search="Surya")
@@ -431,6 +431,12 @@ B("ఇప్పుడు ఈ చక్రాల్లో ఉన్న... అస�
       "the carved hub, the spokes casting sharp shadows, dust in the beam", "frontal close shot, 50 mm lens",
       Sx=WHEEL, L=DRAMA, G=G_MYST),
 ], search="Konark wheel")
+B("ఈ చక్రాలు గుడికి ఉత్తరం వైపు, దక్షిణం వైపు... వరుసగా చెక్కి ఉంటాయి.",
+  "Ee chakraalu gudiki uttharam vaipu, dhakshinam vaipu... varusagaa chekki untaayi.", 2, [
+    S("an aerial top view of the Konark temple showing wheels lined along its north and south sides",
+      "the chariot seen from above", "the jagamohana roof in the centre, wheels like a chariot's sides, lawns around",
+      "top-down drone shot, 24 mm lens", L=SUN, motion="zoom_out"),
+], search="Konark Sun Temple aerial")
 B("ప్రతి చక్రంలో ఎనిమిది పెద్ద స్పోక్స్... వాటి మధ్యలో ఎనిమిది సన్నని స్పోక్స్.",
   "Prathi chakramlo enimidhi pedda spokes... vaati madhyalo enimidhi sannani spokes.", 2, [
     S("a Konark wheel with its eight thick and eight thin spokes highlighted", "the spokes counted",
@@ -612,6 +618,19 @@ B("అయితే చరిత్రకారులు ఏమంటారంట
       "a magnifying glass over empty palm leaves, an oil lamp", "top-down close-up, 50 mm lens",
       P=NOBODY, Sx="an old manuscript archive room", L=LAMP, G=G_ARCH),
 ])
+B("రెండు వేల పద్నాలుగులో ఒక సీ బీ ఎస్ ఈ పుస్తకం ధర్మపదుడి వయసు... ఇరవై రెండు అని రాసింది.",
+  "Rendu vela padhnaalugulo oka C B S E pusthakam Dharmapadhudi vayasu... iravai rendu ani raasindhi.", 3, [
+    S("a school textbook open on a classroom desk with a drawing of a temple and a boy", "a textbook error",
+      "a pencil, a page with an illustration of a stone chariot temple, a red pen mark",
+      "top-down close-up, 50 mm lens", P=NOBODY, Sx="an Indian school classroom with wooden desks",
+      L="soft window light", G=G_WARM),
+])
+B("ఒడిశాలో విమర్శలు వచ్చాయి... కథలో ధర్మపదుడు పన్నెండేళ్ల పిల్లాడేనని.",
+  "Odisha lo vimarshalu vachchaayi... kathalo Dharmapadhudu pannendella pillaadenani.", 3, [
+    S("a statue-like silhouette of a young boy holding a chisel against the Konark temple at sunset",
+      "the boy of the legend remembered", "the boy's small figure, the temple glowing behind, birds",
+      "wide shot from behind, 35 mm lens", P=BOY, Sx=TEMPLE, L=GOLD, G=G_WARM),
+])
 B("గోపబంధు దాస్ రాసిన కవితతోనే... ధర్మపదుడి కథ ఒడిశా అంతటా ఫేమస్ అయింది.",
   "Gopabandhu Dhaas raasina kavithathone... Dharmapadhudi katha Odisha anthataa famous ayindhi.", 3, [
     S("an old printed book of Odia poetry open on a desk by a window", "a story made immortal",
@@ -649,7 +668,7 @@ B("కథ ప్రకారం గుడి పై భాగంలో... ఒక
   "Katha prakaaram gudi pai bhaagamlo... oka pedda lodestone, ante sahaja ayaskaantham undedhi.", 4, [
     S("a rough black lodestone with iron nails clinging to it", "a natural magnet",
       "iron nails standing on end, a dark stone surface, a wooden table", "macro close-up, 100 mm lens",
-      P=NOBODY, Sx="a dim old room", L=DRAMA, label="LODESTONE", v=(
+      P=NOBODY, Sx="a dim old stone room with a wooden table", L=DRAMA, label="LODESTONE", v=(
         "a few iron nails lie on a table near a black stone.",
         "they twitch, then slide across the table toward it.",
         "they snap onto the stone and stand on end.",
@@ -783,6 +802,12 @@ B("కొందరు చరిత్రకారులు ఇంకో మా�
         "the crack grows slowly; the stones stay in shape",
         "a faint creak, a low drone")),
 ])
+B("ఇంకో లెక్క ప్రకారం... పదహారో శతాబ్దం నుంచి పంతొమ్మిదో శతాబ్దం వరకు, శిఖరం కొద్ది కొద్దిగా కూలింది.",
+  "Inko lekka prakaaram... padhahaaro shathaabdham nunchi panthommidho shathaabdham varaku, shikharam koddhi koddhigaa koolindhi.", 5, [
+    S("the old tower losing stones over centuries, shown as layers of time", "a slow decline",
+      "a few blocks fallen at each stage, grass growing on the ruins, the jagamohana unchanged",
+      "wide shot, 28 mm lens", L="soft grey light", G=G_ARCH, motion="pan_left"),
+])
 B("అసలు అది పూర్తిగా కట్టబడిందో లేదో కూడా... ఇప్పటికీ ఖచ్చితంగా ఎవరికీ తెలియదు.",
   "Asalu adhi poorthigaa kattabadindho ledho kooda... ippatikee khachchithamgaa evarikee theliyadhu.", 5, [
     S("an unfinished temple tower with scaffolding left at the top, mist around it", "an open question",
@@ -790,7 +815,7 @@ B("అసలు అది పూర్తిగా కట్టబడింద�
 ])
 B("ఏమైనా... పద్దెనిమిది వందల ముప్పై ఏడు నాటికి ఆ శిఖరం చాలా వరకు కూలిపోయింది.",
   "Emainaa... paddhenimidhi vandala muppai edu naatiki aa shikharam chaalaa varaku koolipoyindhi.", 5, [
-    S("the great Konark tower collapsing in a storm of dust", "the fall",
+    S("the great Konark tower collapsing in a storm of dust", "the moment of the fall",
       "huge blocks falling, dust clouds rising, the jagamohana standing firm in front", "wide shot, 24 mm lens",
       W=STORM, L=DRAMA, label="1837", hero=True, v=(
         "the tall tower stands against a stormy sky.",
@@ -819,14 +844,14 @@ B("అప్పుడు బ్రిటిష్ ప్రభుత్వం...
 ])
 B("బిషన్ స్వరూప్ అనే ఇంజనీర్ ఇచ్చిన రిపోర్టు... ఈ ప్లాన్‌కు దారి తీసింది.",
   "Bishan Swaroop ane engineer ichchina report... ee plan ku dhaari theesindhi.", 5, [
-    S("a handwritten 1900s engineering report and drawings of the temple hall", "the report",
+    S("a handwritten 1900s engineering report and drawings of the temple hall", "the engineer's report on the desk",
       "ink cross-sections of the jagamohana, a brass inkwell, a pith helmet on the desk",
       "top-down close-up, 50 mm lens", P=NOBODY, Sx="a colonial office tent at Konark", L="soft lamp light",
       G=G_ARCH),
 ])
 B("పంతొమ్మిది వందల మూడులో... బెంగాల్ లెఫ్టినెంట్ గవర్నర్ బోర్డిలాన్ ఆదేశం ఇచ్చారు.",
   "Panthommidhi vandala moodulo... Bengal Lieutenant Governor Bourdillon aadhesham ichchaaru.", 5, [
-    S("an official order being stamped with a wax seal on a desk", "the order of 1903",
+    S("an official order being stamped with a wax seal on a desk", "the official order of 1903",
       "a red wax seal, an official letter, a quill pen", "extreme close-up, 85 mm lens",
       P="a colonial official's hand in a white sleeve, no face", Sx="a colonial office", L="soft window light",
       G=G_ARCH, label="1903"),
@@ -846,7 +871,7 @@ B("జగమోహనం తలుపులన్నీ మూసేసి... �
 ], reveal=True)
 B("గోడలు కూలకుండా... లోపలి ఇసుక ఒక పెద్ద సపోర్ట్‌లా ఆపుతుందని వాళ్ల ఆలోచన.",
   "Godalu koolakundaa... lopali isuka oka pedda support laa aaputhundhani vaalla aalochana.", 5, [
-    S("a cross-section diagram-like view of the hall: sand inside pushing out against the walls", "the idea",
+    S("a cross-section diagram-like view of the hall: sand inside pushing out against the walls", "the engineers' idea made visible",
       "arrows of force drawn in light, walls held up by the sand", "side cross-section, 35 mm lens",
       Sx=HALL, L=DRAMA, motion="zoom_out"),
 ])
@@ -891,9 +916,15 @@ B("ఐ ఐ టీ మద్రాస్ ఆ ఇసుకను పరీక్�
       P="an Indian scientist in a white lab coat, seen from the side", Sx="a modern university laboratory",
       L="clean white lab light"),
 ])
+B("మొత్తం ఇసుక బయటికి తీయడానికి... దాదాపు మూడేళ్లు పడుతుందని ఒక అంచనా.",
+  "Motham isuka bayatiki theeyadaaniki... dhaadhaapu moodellu paduthundhani oka anchanaa.", 6, [
+    S("a growing pile of pale sand beside the temple with a small conveyor belt", "slow patient work",
+      "the conveyor carrying sand out, workers with shovels, the stone wall beside", "wide shot, 28 mm lens",
+      label="3 YEARS?", motion="pan_right"),
+])
 B("కానీ కొందరు నిపుణులు మాత్రం... ఈ పని ప్రమాదకరం అని హెచ్చరిస్తున్నారు.",
   "Kaani kondharu nipunulu maathram... ee pani pramaadhakaram ani heccharisthunnaaru.", 6, [
-    S("a crack in the jagamohana wall with a crack-monitoring gauge fixed across it", "a warning",
+    S("a crack in the jagamohana wall with a crack-monitoring gauge fixed across it", "a warning sign of danger",
       "a small steel gauge over the crack, weathered carved stone", "extreme close-up, 85 mm lens",
       P=NOBODY, Sx=TEMPLE, G=G_MYST),
 ])
@@ -938,7 +969,7 @@ B("ఇప్పుడు మొదటి ప్రశ్నకు సమాధ�
 ])
 B("లేదు. దానికి ఒక్క రుజువు కూడా లేదు. అది నావికుల జానపద కథ మాత్రమే.",
   "Ledhu. Dhaaniki okka rujuvu kooda ledhu. Adhi naavikula jaanapadha katha maathrame.", 6, [
-    S("the compass on a ship's deck pointing steadily north, calm sea beyond", "the answer",
+    S("the compass on a ship's deck pointing steadily north, calm sea beyond", "the calm answer revealed",
       "a brass compass needle still, sunlight on the glass", "close-up, 50 mm lens",
       P=NOBODY, Sx="the deck of a wooden ship off the Odisha coast", L=SUN),
 ])
@@ -1060,8 +1091,8 @@ for sh in _all:
 mg = next(i for i, b in enumerate(beats) if b["narration"].startswith("కథ ప్రకారం గుడి"))
 dp = next(i for i, b in enumerate(beats) if b["narration"].startswith("పని చివరికి"))
 board["shorts"] = [
-    {"from": mg - 2, "to": mg + 4, "title": "ఓడల్ని లాగిన గుడి?! | Konark's magnet legend"},
-    {"from": dp, "to": dp + 6, "title": "12 ఏళ్ల పిల్లాడు పూర్తి చేసిన గుడి! | The Dharmapada legend"},
+    {"from": mg, "to": mg + 6, "title": "ఓడల్ని లాగిన గుడి?! | Konark's magnet legend"},
+    {"from": dp, "to": dp + 7, "title": "12 ఏళ్ల పిల్లాడు పూర్తి చేసిన గుడి! | The Dharmapada legend"},
 ]
 
 out = Path(__file__).resolve().parents[1] / "boards" / "queue" / "konark.json"
