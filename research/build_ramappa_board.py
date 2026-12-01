@@ -165,6 +165,12 @@ B("ఆ గోపురం బరువెంత? దాని కింద ఉ�
       "side cross-section view, 35 mm lens, temple above and sand box below", Sx=FOUND, G=G_MYST,
       label="ఇసుక పునాది?", motion="zoom_out"),
 ])
+B("ఇసుక మీద గుడి కడితే కూలిపోదా? కానీ ఇది ఎనిమిది వందల ఏళ్లుగా నిలబడే ఉంది.",
+  "Isuka meedha gudi kadithe koolipodhaa? Kaani idhi enimidhi vandala ellugaa nilabade undhi.", 0, [
+    S("a child's sandcastle crumbling beside the solid ancient Ramappa temple platform", "a striking contrast",
+      "a sandcastle collapsing in the foreground, the stone platform sharp behind it", "low close-up, 35 mm lens",
+      P=NOBODY, Sx=TEMPLE, W=CLEAR, L=SUN, G=G_WARM, motion="zoom_out"),
+])
 B("భూకంపాలు, యుద్ధాలు వచ్చాయి... అయినా ఈ గుడి ఇంకా ఎలా నిలబడి ఉంది?",
   "Bhookampaalu, yuddhaalu vachchaayi... ainaa ee gudi inkaa ela nilabadi undi?", 0, [
     S("the Ramappa temple standing firm while the ground cracks around it in an earthquake",
@@ -232,6 +238,14 @@ B("అప్పుడు ఓరుగల్లు, అంటే వరంగల�
       "gold crown-cap, pearl necklaces, a sword across his lap, courtiers bowing",
       "medium low-angle shot, 50 mm lens", motion="zoom_in"),
 ], search="Kakatiya dynasty")
+B("ఈ గణపతి దేవుడి కూతురే... తర్వాత రాజ్యాన్ని ఏలిన వీరనారి రుద్రమదేవి.",
+  "Ee Ganapathi Devudi koothure... tharvaatha raajyaanni elina veeranaari Rudhramadhevi.", 1, [
+    S("a young Kakatiya princess in armour on horseback at the stone gateway of Warangal", "a proud ride out",
+      "a silk saree tied for riding, a sword, gold jewellery, the stone torana behind", "medium wide shot, 35 mm lens",
+      P="a young Telugu queen in her 20s in a silk saree tied for riding, gold jewellery, a sword, armour over her chest",
+      Sx=FORT.replace("in the 14th century", "in the 13th century").replace(", smoke from siege fires", ""),
+      W=CLEAR, L=GOLD, motion="pan_right"),
+], search="Kakatiya kala thoranam")
 B("ఆయన దగ్గర ఒక సేనాని ఉండేవాడు... పేరు రేచర్ల రుద్రుడు.",
   "Aayana daggara oka senaani undevaadu... peru Recherla Rudrudu.", 1, [
     S("a Kakatiya army general standing proudly in the court, hand on his sword", "introduced before the king",
@@ -250,8 +264,8 @@ B("యుద్ధాల్లో గెలిచిన ఆ సేనాని..
         "only the general's hands, the leaves and the flame move",
         "a temple bell, a low chant")),
 ], search="Shiva linga")
-B("దాని పేరు రుద్రేశ్వరాలయం. అంటే... రుద్రుడైన శివుడి గుడి.",
-  "Daani peru Rudreshwaraalayam. Ante... Rudrudaina Shivudi gudi.", 1, [
+B("ఆ గుడి అసలు పేరు రుద్రేశ్వరాలయం. అంటే... రుద్రుడైన శివుడి గుడి అని అర్థం.",
+  "Aa gudi asalu peru Rudreshwaraalayam. Ante... Rudrudaina Shivudi gudi ani artham.", 1, [
     S("a Shivalinga in a dark stone sanctum lit by one oil lamp", "a sacred quiet moment",
       "a black stone linga, a brass nagabharanam, flowers, a lamp", "close-up, 50 mm lens",
       P=NOBODY, Sx="the stone garbhagriha of the Ramappa temple", L=LAMP, G=G_MYST, label="RUDRESHWARA",
@@ -262,6 +276,13 @@ B("ఆ ఏడాదిని ఒక రాతి స్తంభం మీద...
     S("a dark basalt pillar covered in carved old Telugu-Kannada script", "the inscription freshly carved",
       "deep chiselled letters, a sculptor's hand and chisel at the edge of frame", "close-up, 85 mm lens",
       P=SCULPTOR, Sx="a stone courtyard near the Ramappa temple", L=SUN, G=G_WARM, motion="pan_right"),
+], search="Ramappa temple inscription")
+B("ఆ శాసనం చెక్కిన రాతి స్తంభం... గుడికి దగ్గర్లోని ఒక ప్రాంగణంలో దొరికింది.",
+  "Aa shaasanam chekkina raathi sthambham... gudiki daggarloni oka praanganamlo dhorikindhi.", 1, [
+    S("the old inscribed basalt pillar standing in a quiet stone courtyard near the temple", "found and standing again",
+      "weathered letters, grass between the paving stones, the temple's tower beyond the wall",
+      "medium shot, 50 mm lens", P=NOBODY, Sx="a stone courtyard near the Ramappa temple", L=SUN, G=G_WARM,
+      motion="zoom_in"),
 ], search="Ramappa temple inscription")
 B("ఆ శాసనం ప్రకారం... గుడి పని మొదలైంది పన్నెండు వందల పదమూడులో.",
   "Aa shaasanam prakaaram... gudi pani modalaindi pannendu vandala padamoodulo.", 1,
@@ -420,7 +441,7 @@ B("ఎనిమిది వందల ఏళ్లు గడిచినా... �
          "a soft shimmer sound")),
 ])
 CUR.update(S=HALL, W=STILLAIR, L=SHAFT, G=G_MYST)
-B("మండపం లోపల నల్లరాతి స్తంభాలు... అద్దంలా మెరిసేలా నున్నగా చెక్కారు.",
+B("మండపం లోపల ఉన్న నల్లరాతి స్తంభాలను... అద్దంలా మెరిసేలా నున్నగా చెక్కారు.",
   "Mandapam lopala nallaraathi sthambhaalu... addamlaa merisela nunnagaa chekkaaru.", 3, [
     S("rows of black basalt pillars inside the mandapa shining like dark mirrors", "light reflecting from pillar to pillar",
       "lathe-turned rings, carved friezes, reflections of the doorway", "wide shot down the hall, 24 mm lens",
@@ -465,6 +486,25 @@ B("శతాబ్దాల తర్వాత... డాక్టర్ నట�
         "realistic body motion, dust from feet, sashes swinging",
         "thunderous drums, ankle bells")),
 ], reveal=True, search="Perini Sivatandavam")
+B("గుడికి ఎదురుగా ఉన్న మండపంలో... ఒకే రాతితో చెక్కిన పెద్ద నంది కూర్చుని ఉంది.",
+  "Gudiki edhurugaa unna mandapamlo... oke raathitho chekkina pedda Nandhi koorchuni undhi.", 3, [
+    S("the monolithic stone Nandi in its open pillared mandapa facing the Ramappa temple", "calm and watchful",
+      "a carved bell necklace and garlands on the Nandi, pillars around it, the temple door ahead",
+      "medium wide shot, 35 mm lens", P=NOBODY, Sx=TEMPLE, W=CLEAR, L=GOLD, G=G_WARM, label="NANDI",
+      motion="zoom_in"),
+], search="Ramappa temple Nandi")
+B("ప్రధాన గుడికి రెండు వైపులా... రెండు చిన్న శివాలయాలు కూడా ఉన్నాయి.",
+  "Pradhaana gudiki rendu vaipulaa... rendu chinna Shivaalayaalu kooda unnaayi.", 3, [
+    S("two small stone Shiva shrines on either side of the main Ramappa temple", "a balanced, peaceful view",
+      "lawns, the main temple's brick tower in the centre, small shrines left and right", "wide shot, 24 mm lens",
+      P=NOBODY, Sx=TEMPLE, W=CLEAR, L=SUN, G=G_WARM, motion="pan_left"),
+])
+B("ఈ రోజు ఆ పేరిణి నాట్యం... మళ్లీ తెలంగాణ వేదికల మీద ఆడుతోంది.",
+  "Ee roju aa Perini naatyam... malli Telangana vedhikala meedha aaduthondhi.", 3, [
+    S("Perini dancers on an open-air stage lit by lamps, an audience of villagers watching", "a living tradition",
+      "drums, ankle bells, lamps along the stage edge, children in front", "wide shot, 28 mm lens", P=PERINI,
+      Sx="an open-air festival stage in a Telangana village", W=CLEAR, L=NIGHT, G=G_WARM, motion="pan_right"),
+], search="Perini Sivatandavam")
 B("కానీ అసలు అద్భుతం... కంటికి కనిపించే ఈ శిల్పాల్లో లేదు. నేల కింద దాగి ఉంది.",
   "Kaani asalu adbhutham... kantiki kanipinche ee shilpaallo ledu. Nela kinda daagi undi.", 3, [
     S("the camera sinking from the temple floor down into the dark earth below", "a mysterious descent",
@@ -497,8 +537,8 @@ B("ఆ గోతి లోతు దాదాపు మూడు మీటర్
       "a bamboo pole marked in lengths, the pit walls, a man looking up", "low-angle shot from the pit floor, 24 mm lens",
       label="3 METRES", motion="zoom_out"),
 ])
-B("ఆ గోతిని రాళ్లతో కాదు... ఇసుకతో నింపారు!",
-  "Aa gothini raallatho kaadu... isukatho nimpaaru!", 4, [
+B("ఆ పెద్ద గోతిని వాళ్లు రాళ్లతో నింపలేదు... ఇసుకతో నింపారు!",
+  "Aa pedda gothini vaallu raallatho nimpaledhu... isukatho nimpaaru!", 4, [
     S("lines of women pouring baskets of golden sand into the giant pit", "sand streaming down in the light",
       "golden sand clouds, head-baskets, the pit filling", "wide shot, 28 mm lens", L=GOLD, hero=True, v=(
         "women at the edge tip their baskets; golden sand pours into the pit.",
@@ -561,6 +601,13 @@ B("ఇప్పటి ఇంజనీర్లు వాడే బేస్ ఐ�
   scene={"type": "split", "split": {"left": {"search": "Ramappa temple", "label": "1213: ఇసుక పెట్టె"},
                                      "right": {"search": "base isolation building", "label": "నేడు: బేస్ ఐసోలేషన్"}}},
   visual="split: 13th-century sandbox vs modern base isolation")
+B("ఈ రోజు మనం పుస్తకాల్లో చదివే ఆలోచనను... వాళ్లు ఎనిమిది వందల ఏళ్ల క్రితమే నేల మీద చేసి చూపించారు.",
+  "Ee roju manam pusthakaallo chadhive aalochananu... vaallu enimidhi vandala ella krithame nela meedha chesi choopinchaaru.",
+  4, [
+    S("an old master builder drawing a temple plan with a stick in the sand, apprentices watching", "teaching the idea",
+      "lines in the sand, a sand-box sketch under a temple shape, palm shade", "medium shot, 35 mm lens",
+      P=SCULPTOR + "; two young apprentices in dhotis", Sx=FOUND, L=SUN, G=G_WARM, motion="zoom_in"),
+])
 B("కానీ నేల కింద ఇసుక ఉంటే సరిపోదు... పైన గోపురం బరువు కూడా తగ్గాలి.",
   "Kaani nela kinda isuka unte saripodhu... paina gopuram baruvu kooda thaggaali.", 4, [
     S("the heavy brick tower of a temple pressing down, glowing stress lines running to the foundation",
@@ -570,8 +617,8 @@ B("కానీ నేల కింద ఇసుక ఉంటే సరిపో
 
 # ================================================================ 5 THE FLOATING BRICKS
 CUR.update(P=MASONS, S=KILN, W=HAZE, L=SUN, G=G_WARM)
-B("అక్కడే కాకతీయులు... ఎవరూ ఊహించని ఒక పని చేశారు.",
-  "Akkade Kaakatheeyulu... evaroo oohinchani oka pani chesaaru.", 5, [
+B("అక్కడే కాకతీయ శిల్పులు... ఆ రోజుల్లో ఎవరూ ఊహించని ఒక తెలివైన పని చేశారు.",
+  "Akkade Kaakatheeya shilpulu... aa rojullo evaroo oohinchani oka thelivaina pani chesaaru.", 5, [
     S("a 13th-century kiln yard at dawn, smoke rising from a domed kiln", "a secret process beginning",
       "clay pits, heaps of chaff, rows of drying bricks", "wide shot, 28 mm lens", L=GOLD, motion="pan_right"),
 ], search="brick kiln")
@@ -598,6 +645,11 @@ B("బట్టీలో కాల్చినప్పుడు... ఆ చె�
         "realistic fire glow; the brick keeps its shape, only the fibres vanish",
         "fire crackling")),
 ], search="brick kiln")
+B("చూడటానికి ఆ ఇటుకలు మామూలుగానే ఉంటాయి... కానీ చేతిలోకి తీసుకుంటే చాలా తేలిగ్గా ఉంటాయి.",
+  "Choodataaniki aa itukalu maamoolugaane untaayi... kaani chethiloki theesukunte chaalaa theliggaa untaayi.", 5, [
+    S("a mason's hand lifting a pale porous brick with two fingers, surprised", "feeling how light it is",
+      "the brick between finger and thumb, clay dust on the hand", "close-up, 85 mm lens", Sx=KILN, motion="zoom_in"),
+], search="Ramappa temple bricks")
 B("అలా ఆ ఇటుక... లోపల గాలితో నిండిన స్పాంజిలా మారింది.",
   "Alaa aa ituka... lopala gaalitho nindina spongelaa maarindhi.", 5, [
     S("a broken porous temple brick showing a sponge-like inside full of tiny holes", "seen up close",
@@ -630,6 +682,12 @@ B("వాటి సాంద్రత నీటి కంటే తక్కు�
         "real buoyancy: the brick floats high, ripples spread out",
         "a splash, a rising musical sting")),
 ], reveal=True, search="Ramappa temple bricks")
+B("ఒక్కసారి ఆలోచించండి... నీటిలో తేలే ఇటుకలతో కట్టిన గోపురం! అదీ ఎనిమిది వందల ఏళ్ల క్రితం!",
+  "Okkasaari aalochinchandi... neetilo thele itukalatho kattina gopuram! Adhee enimidhi vandala ella kritham!", 5, [
+    S("the brick tower of the Ramappa temple reflected in a still pool of water after rain", "a poetic image",
+      "the tower upside down in the water, a single floating leaf", "low wide shot at water level, 24 mm lens",
+      P=NOBODY, Sx=VIMANA, W=MONSOON, L=GOLD, G=G_WARM, motion="zoom_out"),
+], search="Ramappa temple vimana")
 B("కాకతీయ వారసత్వ ట్రస్ట్ ప్రొఫెసర్ పాండురంగారావు లెక్కల ప్రకారం... వాటి సాంద్రత జీరో పాయింట్ ఎయిటీ ఫైవ్ నుంచి జీరో పాయింట్ నైన్.",
   "Kaakatheeya vaarasathva trust professor Paandurangaa Rao lekkala prakaaram... vaati saandratha zero point eighty "
   "five nunchi zero point nine.", 5,
@@ -661,6 +719,12 @@ B("పైన బరువు తక్కువ, కింద ఇసుక ప�
         "only light changes; the structure is still",
         "a resolving low chord")),
 ], reveal=True)
+B("యునెస్కో కూడా... ఈ ఇసుక పునాది, తేలే ఇటుకలే గుడిని భూకంపాల నుంచి కాపాడాయని చెబుతోంది.",
+  "UNESCO kooda... ee isuka punaadhi, thele itukale gudini bhookampaala nunchi kaapaadaayani chebuthondhi.", 5, [
+    S("the Ramappa temple seen through a heat shimmer, its brick tower and sandstone body sharp and whole",
+      "strength confirmed", "the star-shaped platform, the black eave figures, a clear sky", "wide shot, 28 mm lens",
+      P=NOBODY, Sx=TEMPLE, W=CLEAR, L=SUN, G=G_WARM, motion="pan_right"),
+])
 B("ఈ డిజైన్‌ను ఎనిమిది వందల ఏళ్లలో... ఎన్నో పెద్ద పరీక్షలు పరీక్షించాయి.",
   "Ee design nu enimidi vandala ellalo... enno pedda pareekshalu pareekshinchaayi.", 5, [
     S("the Ramappa temple under a dark gathering storm", "the calm before a long story of trials",
@@ -695,8 +759,8 @@ B("రాజు ప్రతాపరుద్రుడు బందీ అయ�
       "a torn banner, ash, an abandoned sword, the stone torana still standing", "low close-up, 35 mm lens",
       P=NOBODY, W="smoke-filled dawn", L="cold grey dawn light", motion="zoom_out"),
 ], search="Kakatiya kala thoranam")
-B("ఆ యుద్ధాల తర్వాత కూడా... ఈ గుడి నిలబడే ఉంది.",
-  "Aa yuddhaala tharvaatha kooda... ee gudi nilabade undhi.", 5, [
+B("ఓరుగల్లు కోట పడిపోయింది. కానీ అన్ని యుద్ధాల తర్వాత కూడా... ఈ గుడి నిలబడే ఉంది.",
+  "Orugallu kota padipoyindhi. Kaani anni yuddhaala tharvaatha kooda... ee gudi nilabade undhi.", 5, [
     S("the Ramappa temple standing alone in the forest after the wars, smoke drifting far away",
       "silent survival", "overgrown grass, a broken cart, distant smoke on the horizon", "wide shot, 28 mm lens",
       P=NOBODY, Sx=TEMPLE, W=HAZE, L="pale morning light", G=G_ARCH, motion="pan_left"),
@@ -729,8 +793,8 @@ B("కానీ కాలం గడిచే కొద్దీ... ఈ అద్
       "creepers, tall grass, birds nesting under the eave", "wide shot, 28 mm lens", P=NOBODY, G=G_ARCH,
       motion="pan_right"),
 ])
-B("ఉత్తర భారతంలో కొందరు ఈ గుడి పేరు కూడా విని ఉండరు.",
-  "Utthara Bhaarathamlo kondaru ee gudi peru kooda vini undaru.", 6, [
+B("మన తెలుగు వాళ్లలోనే చాలామందికి... ఈ గుడి పేరు కూడా తెలియని రోజులు వచ్చాయి.",
+  "Mana Telugu vaallalone chaalaamandhiki... ee gudi peru kooda theliyani rojulu vachchaayi.", 6, [
     S("a quiet forest path leading to the temple, empty except for a single goatherd", "silence and neglect",
       "a goatherd with goats, dappled light", "wide shot, 35 mm lens",
       P="an old goatherd in a dhoti and turban with a few goats", G=G_ARCH, motion="zoom_in"),
@@ -754,6 +818,19 @@ B("పోయిన తేలే ఇటుకల్ని... అదే పాత 
         "realistic clay, mould and hands",
         "birds, the slap of clay")),
 ], search="Ramappa temple bricks")
+B("కానీ ఈ గుర్తింపు అంత సులభంగా రాలేదు... ముందు దీని పరిశీలనను వాయిదా వేశారు.",
+  "Kaani ee gurthimpu antha sulabhamgaa raaledhu... mundhu dheeni pariisheelananu vaayidhaa veshaaru.", 6, [
+    S("a thick nomination file stamped and set aside on a long table", "a setback for the nomination",
+      "a dossier with a temple photo on the cover, a pen, a cup of tea going cold", "close-up, 50 mm lens",
+      P=NOBODY, Sx=MEET, L="cool office light", G="clean neutral tones", motion="zoom_in"),
+], search="UNESCO World Heritage Committee")
+B("చివరి సమావేశంలో నార్వే వ్యతిరేకించిందని, రష్యా మద్దతు ఇచ్చిందని... వార్తలు వచ్చాయి.",
+  "Chivari samaaveshamlo Norway vyathirekinchindhani, Russia maddhathu ichchindhani... vaarthalu vachchaayi.", 6, [
+    S("delegates debating in a large conference hall, hands raised, a temple on the big screen", "a tense debate in the hall",
+      "microphones, name plates with no readable text, a temple image on the screen", "wide shot, 28 mm lens",
+      P="international delegates in formal clothes, seen from behind, no recognisable faces", Sx=MEET,
+      L="cool conference-hall light", G="clean neutral tones", motion="pan_left"),
+], search="UNESCO World Heritage Committee")
 B("చివరికి రెండు వేల ఇరవై ఒకటి, జులై ఇరవై ఐదున... ఆ రోజు వచ్చింది.",
   "Chivariki rendu vela iravai okati, July iravai aiduna... aa roju vachchindhi.", 6, [
     S("a large international conference hall in 2021 with a screen showing a stone temple", "the decision moment",
@@ -818,7 +895,7 @@ B("రామప్ప అనే శిల్పిదా, సేనాని ర
   "Raamappa ane shilpidhaa, senaani Rudrudidhaa... leka peru theliyani vandala mandi kooleeladhaa?", 6, [
     S("three faint figures at the temple: a sculptor, a general and a line of labourers", "three possible answers",
       "each figure translucent, the temple solid in the centre", "wide shot, 35 mm lens",
-      P=SCULPTOR + "; " + GENERAL + "; " + MASONS, L=GOLD, motion="pan_left"),
+      P="a grey-bearded 13th-century sculptor in a turban, a Kakatiya general in a red turban and armour, and a line of bare-chested labourers in dhotis", L=GOLD, motion="pan_left"),
 ])
 B("ఆ పేరు... ఆ ఇటుకల్లాగే కాలం మీద తేలుతూనే ఉంది.",
   "Aa peru... aa itukallaage kaalam meedha theluthoone undhi.", 6, [
