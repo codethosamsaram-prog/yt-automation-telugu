@@ -252,6 +252,12 @@ B("అందుకే యునెస్కో పంతొమ్మిది �
           "real water and cloud physics; the rock and temple stay solid",
           "rain, flowing water, a soft flute")),
 ], search="Ellora Caves")
+B("ఇక్కడ బౌద్ధ, హిందూ, జైన శిల్పులు... ఒకే కొండను పంచుకున్నారు.",
+  "Ikkada bauddha, Hindu, Jaina shilpulu... oke kondanu panchukunnaaru.", 1, [
+    S("three groups of carvers working on neighbouring caves in the same cliff", "one hill, three faiths",
+      "a stupa being shaped, a Shiva pillar hall, a Jain shrine, all side by side in one rock",
+      "wide shot, 28 mm lens", P=CARVERS, Sx="the Ellora cliff in the 9th century", L=GOLD, motion="pan_right"),
+], search="Ellora Caves")
 B("కానీ అన్నిటికంటే ప్రత్యేకం... పదహారో నంబర్ గుహ. కైలాస దేవాలయం.",
   "Kaani annitikante prathyekam... padhahaaro number guha. Kailaasa dhevaalayam.", 1, [
     S("the Kailasa temple seen from the entrance gateway, the courtyard opening ahead", "the first full view",
@@ -346,8 +352,8 @@ B("ఇంకా... ఆ గుడి శిఖరం కళ్లతో చూస
       "a silver plate of rice and fruit untouched, a lamp, a window to the dark hills",
       "medium shot, 50 mm lens", Sx="an 8th-century Deccan palace chamber", L=LAMP, G=G_MYST),
 ])
-B("రాజు కోలుకున్నాడు. కానీ ఇప్పుడు పెద్ద సమస్య మొదలైంది.",
-  "Raaju kolukunnaadu. Kaani ippudu pedda samasya modhalaindhi.", 2, [
+B("శివుడి దయతో రాజు నెమ్మదిగా కోలుకున్నాడు. కానీ ఇప్పుడు అసలు పెద్ద సమస్య మొదలైంది.",
+  "Shivudi dhayatho raaju nemmadhigaa kolukunnaadu. Kaani ippudu asalu pedda samasya modhalaindhi.", 2, [
     S("the recovered king standing at a palace window at sunrise", "relief, then worry",
       "morning light, the queen thin and tired beside him", "medium-wide shot, 35 mm lens",
       P=KING + "; with " + QUEEN, Sx="an 8th-century Deccan palace", L=DAWN),
@@ -358,8 +364,8 @@ B("గుడి కట్టడానికి ఏళ్లు పడుతు�
       "palm-leaf plans spread on the floor, worried faces", "wide shot, 28 mm lens",
       P="8th-century court architects in white turbans and dhotis, bowing", Sx=COURT, L=LAMP),
 ])
-B("అప్పుడు పైఠాన్ నుంచి కోకస అనే శిల్పి వచ్చాడట.",
-  "Appudu Paithan nunchi Kokasa ane shilpi vacchaadata.", 2, [
+B("అప్పుడు గోదావరి ఒడ్డున ఉన్న పైఠాన్ నుంచి... కోకస అనే గొప్ప శిల్పి వచ్చాడట.",
+  "Appudu Godhaavari odduna unna Paithan nunchi... Kokasa ane goppa shilpi vacchaadata.", 2, [
     S("a master sculptor walking into the royal court carrying a bundle of chisels", "the hero arrives",
       "dusty feet, a cloth bundle of iron tools on his shoulder, courtiers turning to look",
       "low angle tracking shot, 35 mm lens", P=ARCH, Sx=COURT, L=GOLD, label="కోకస", v=(
@@ -370,9 +376,15 @@ B("అప్పుడు పైఠాన్ నుంచి కోకస అన�
           "real walking and cloth motion; faces stay the same",
           "footsteps on stone, murmurs, a drum beat")),
 ], search="Paithan")
+B("ఆయన రాజుకు ఒక మాట ఇచ్చాడు... రాణి ఎక్కువ రోజులు ఆకలితో ఉండదు.",
+  "Aayana raajuku oka maata icchaadu... raani ekkuva rojulu aakalitho undadhu.", 2, [
+    S("the sculptor bowing with folded hands as he gives his promise to the king", "the sculptor promising the king a quick end to the fast",
+      "the king leaning forward on his throne, the queen watching from behind a curtain",
+      "medium shot, 50 mm lens", P=ARCH + "; with " + KING, Sx=COURT, L=LAMP),
+])
 B("ఆయన ఒక తెలివైన మాట చెప్పాడు: కిందనుంచి కాదు... పైనుంచి చెక్కుదాం!",
   "Aayana oka thelivaina maata cheppaadu: kindhanunchi kaadhu... painunchi chekkudhaam!", 2, [
-    S("the sculptor pointing to the top of a rock hill while the king watches", "the idea",
+    S("the sculptor pointing to the top of a rock hill while the king watches", "the top-down idea explained to the king",
       "his hand pointing up, the hill glowing at sunrise, the queen watching from a palanquin",
       "wide shot, 28 mm lens", P=ARCH + "; with " + KING, Sx=CLIFF, L=DAWN, G=G_EPIC),
 ], reveal=True)
@@ -465,6 +477,11 @@ B("సారం కట్టలేదు. పైనుంచి కింది�
       "the rock itself is the platform", "no scaffolding, each level stands on the next uncut level",
       "side view, 35 mm lens"),
 ])
+B("ప్రతి అంతస్తు చెక్కిన తర్వాత... కింద ఉన్న రాయే వాళ్లకు నేలయింది.",
+  "Prathi anthasthu chekkina tharvaatha... kindha unna raaye vaallaku nelayindhi.", 3, [
+    S("carvers stepping down onto a fresh lower rock ledge after finishing a tier", "the rock is the floor",
+      "the finished tier above, a new rough ledge under their feet, ropes", "side view, 35 mm lens", L=GOLD),
+])
 B("ఇంకో భయంకరమైన నిజం... ఒక్క దెబ్బ తప్పితే, సరిచేయడం అసాధ్యం.",
   "Inko bhayankaramaina nijam... okka dhebba thappithe, saricheyadam asaadhyam.", 3, [
     S("a chisel striking a delicate carved figure, a crack line in the stone", "the fear of one mistake",
@@ -511,6 +528,12 @@ B("గుడి ఉన్న ప్రాంగణం... ఎనభై రెం�
           "slow vertical rise",
           "only the camera and shadows move",
           "wind, a hawk's cry")),
+])
+B("దాదాపు సగం ఫుట్‌బాల్ మైదానం అంత స్థలం... మొత్తం ఒకే రాయి లోంచి తొలిచారు!",
+  "Dhaadhaapu sagam football maidhaanam antha sthalam... mottham oke raayi lonchi tholichaaru!", 3, [
+    S("the vast rock courtyard seen from a corner, tiny visitors walking across it", "the size felt",
+      "the flat cut floor, the cliff walls on three sides, the temple in the centre", "wide shot, 16 mm lens",
+      P=DEVOTEES + ", very small", Sx=TEMPLE, W=CLEAR, motion="pan_left"),
 ])
 B("గుడి ఎత్తు దాదాపు ముప్పై మీటర్లు. అంటే పది అంతస్తుల భవనం అంత!",
   "Gudi etthu dhaadhaapu muppai meetarlu. Ante padhi anthasthula bhavanam antha!", 3, [
@@ -591,8 +614,8 @@ B("ఈ గోడలపై జీవ పరిమాణంలో... నిజమ�
                      "elephants and other animals."],
       "highlight": ["life-size sculptures of elephants"]}},
   visual="document: Britannica on the life-size elephants", search="Kailasa temple Ellora elephant")
-B("ముందు నంది మండపం. గుడికీ దానికీ మధ్య రాతి వంతెన.",
-  "Mundhu Nandi mandapam. Gudikee dhaanikee madhya raathi vanthena.", 4, [
+B("గుడికి ఎదురుగా నంది మండపం. గుడికీ దానికీ మధ్య ఒక రాతి వంతెన కూడా చెక్కారు.",
+  "Gudiki edhurugaa Nandi mandapam. Gudikee dhaanikee madhya oka raathi vanthena kooda chekkaaru.", 4, [
     S("the square Nandi pavilion facing the temple, joined by a rock bridge", "Shiva's bull waits",
       "a carved stone Nandi inside the pavilion, the bridge to the main hall", "three-quarter view, 35 mm lens",
       L=SUN),
@@ -657,14 +680,20 @@ B("పైన శివపార్వతులు ప్రశాంతంగా
       "calm power over pride", "the carved toe pressing the rock, Parvati holding his arm, attendants",
       "medium close-up, 50 mm lens", Sx=PANEL, W=STILLAIR, L=GOLD),
 ])
+B("గర్వంతో వచ్చిన రావణుడు... ఆ పర్వతం కిందే ఇరుక్కుపోయాడని పురాణం చెబుతుంది.",
+  "Garvamtho vacchina Raavanudu... aa parvatham kindhe irukkupoyaadani puraanam chebuthundhi.", 4, [
+    S("the carved Ravana trapped under the mountain, his many faces in pain", "pride crushed",
+      "crowned heads, many arms pinned, cracks in the rock", "close-up, 50 mm lens", Sx=PANEL, W=STILLAIR,
+      L=DRAMA, G=G_MYST),
+], search="Ravana shaking Mount Kailasa Ellora")
 B("ఈ శిల్పం... ప్రధాన గుడి తర్వాత చెక్కినట్టు ఉందని పరిశోధకులు అంటారు.",
   "Ee shilpam... pradhaana gudi tharvaatha chekkinattu undhani parishodhakulu antaaru.", 4, [
     S("carvers finishing the Ravana panel after the main temple is complete", "a later masterpiece",
       "the finished tower behind, scaffold-free rock ledges, chisels", "wide shot, 35 mm lens", P=CARVERS,
       Sx=PANEL, W=STILLAIR, L=LAMP),
 ])
-B("ఇంకో ఆశ్చర్యం... ఈ గుడి ఒకప్పుడు ఇలా నల్లగా లేదు.",
-  "Inko aashcharyam... ee gudi okappudu ilaa nallagaa ledhu.", 4, [
+B("ఇంకో ఆశ్చర్యం... ఈ గుడి ఒకప్పుడు ఇలా నల్లగా కనిపించేది కాదేమో.",
+  "Inko aashcharyam... ee gudi okappudu ilaa nallagaa kanipinchedhi kaadhemo.", 4, [
     S("the dark grey Kailasa temple today, weathered and black", "the temple as we see it",
       "dark stains, weathered carvings", "wide shot, 28 mm lens", W=MONSOON, L="soft overcast light",
       motion="zoom_in"),
@@ -681,6 +710,12 @@ B("ఒక సిద్ధాంతం ప్రకారం... మొత్త�
           "the shape never changes; only the surface colour changes",
           "a soft wind, a rising choir")),
 ], reveal=True)
+B("పండితుల మాట ప్రకారం... దీనికి రంగ్ మహల్, అంటే రంగుల మహల్ అనే పేరు కూడా ఉంది.",
+  "Pandithula maata prakaaram... dheeniki Rang Mahal, ante rangula mahal ane peru kooda undhi.", 4, [
+    S("the temple's carved hall imagined in full colour, red, gold and white", "the painted palace",
+      "painted pillars, coloured gods, lamps glowing", "wide interior shot, 24 mm lens", Sx=PAINTED,
+      W=STILLAIR, L=LAMP, G=G_EPIC, label="రంగ్ మహల్"),
+])
 B("గోడల మీద రంగుల చిత్రాలు ఉండేవి. ఈ రోజుకీ కొన్ని ముక్కలు మిగిలాయి.",
   "Godala meedha rangula chithraalu undevi. Ee rojukee konni mukkalu migilaayi.", 4, [
     S("faded fragments of ancient painting on a temple ceiling", "colour survives",
@@ -730,8 +765,8 @@ B("శక సంవత్సరం ఏడు వందల ముప్పై న
                                 "routes": [{"from": BAR, "to": ELL, "at": 3.5, "color": "#F59E0B", "dashed": True}],
                                 "focus": [[72.6, 19.6], [76.0, 22.7]]}},
   visual="map: the Baroda copper plate and Ellora", search="Rashtrakuta copper plate")
-B("దాన్ని రాయించింది రాష్ట్రకూట శాఖ రాజు కర్కరాజు.",
-  "Dhaanni raayinchindhi Raashtrakoota shaakha raaju Karkaraaju.", 5, [
+B("ఎనిమిది వందల పన్నెండు నాటి ఆ రాగి రేకులు... రాష్ట్రకూట శాఖ రాజు రెండో కర్కరాజువి.",
+  "Enimidhi vandhala pannendu naati aa raagi rekulu... Raashtrakoota shaakha raaju rendo Karkaraajuvi.", 5, [
     S("a court scribe engraving a copper plate while a king watches", "the record made",
       "a stylus, a copper sheet on a wooden block, a lamp", "medium shot, 50 mm lens",
       P="an 8th-century court scribe in a white dhoti; a Rashtrakuta king in a gold crown behind",
@@ -749,8 +784,8 @@ B("అందులో కృష్ణరాజు... ఏలాపురంలో
           "the copper stays solid; only the glow and the ghost image appear",
           "a soft metallic ring, a low choir")),
 ], reveal=True)
-B("ఏలాపురం అంటే... ఇప్పటి ఎల్లోరా. అదే ఊరు!",
-  "Elaapuram ante... ippati Ellora. Adhe ooru!", 5, [
+B("ఏలాపురం అంటే... ఇప్పుడు మనం పిలిచే ఎల్లోరా. సరిగ్గా అదే ఊరు!",
+  "Elaapuram ante... ippudu manam piliche Ellora. Sariggaa adhe ooru!", 5, [
     S("the Ellora cliff with the Kailasa temple at sunset", "the name matches",
       "the cliff glowing orange, the shikhara in its pit", "wide aerial shot, 24 mm lens", Sx=TEMPLE, W=CLEAR,
       L=GOLD, G=G_WARM, label="ఏలాపురం = ఎల్లోరా"),
@@ -762,8 +797,8 @@ B("చరిత్రకారుడు ఆర్ జీ భండార్క�
       "top-down close-up, 50 mm lens", Sx="a 19th-century scholar's study in Bombay",
       avoid=AVOID + ", readable text, any face", G=G_ARCH),
 ])
-B("కానీ ఇప్పుడు వస్తోంది అసలు షాకింగ్ భాగం.",
-  "Kaani ippudu vasthondhi asalu shocking bhaagam.", 5, [
+B("కానీ ఆ రాగి రేకులో... ఇప్పుడు వస్తోంది అసలు షాకింగ్ భాగం.",
+  "Kaani aa raagi rekulo... ippudu vasthondhi asalu shocking bhaagam.", 5, [
     S("the copper plate under a single beam of light in total darkness", "the moment before the reveal",
       "only the plate lit, dust in the beam", "close-up, 85 mm lens", L=DRAMA, motion="zoom_in"),
 ])
@@ -809,6 +844,13 @@ B("కానీ అర్థం ఒక్కటే. ఈ గుడి... మన�
 
 # ================================================================ 6 ATTACK, WORLD, ANSWER
 CUR.update(P=NOBODY, S=TEMPLE, W=HAZE, L=SUN, G=G_WARM)
+B("అంటే ఆ కాలంలోనే... ఈ గుడి ఒక అద్భుతంగా పేరుపొందింది.",
+  "Ante aa kaalamlone... ee gudi oka adbhuthamgaa perupondhindhi.", 5, [
+    S("pilgrims of the 9th century arriving at the temple with offerings", "famous in its own time",
+      "flowers, brass pots, a crowd at the gateway, the tower glowing", "wide shot, 28 mm lens",
+      P="9th-century Deccan pilgrims in dhotis and sarees, carrying flowers", Sx=TEMPLE, W=CLEAR, L=DAWN,
+      G=G_WARM),
+])
 B("తర్వాత వందల ఏళ్లు గడిచాయి. ఈ గుడికి ఎన్నో పరీక్షలు వచ్చాయి.",
   "Tharvaatha vandhala ellu gadichaayi. Ee gudiki enno pareekshalu vacchaayi.", 6, [
     S("seasons and centuries passing over the temple, grass growing on the cliff", "time passing",
@@ -850,8 +892,8 @@ B("గుడి మాత్రం నిలిచింది. ఒకే రా
           "only dust and light move; the temple stays solid",
           "silence, a single bell, wind")),
 ], reveal=True)
-B("పదిహేడో శతాబ్దంలో యూరప్ యాత్రికులు రావడం మొదలైంది.",
-  "Padhihedo shathaabdhamlo Europe yaathrikulu raavadam modhalaindhi.", 6, [
+B("పదిహేడో శతాబ్దం నుంచి... యూరప్ యాత్రికులు ఈ అద్భుతం చూడటానికి రావడం మొదలైంది.",
+  "Padhihedo shathaabdham nunchi... Europe yaathrikulu ee adbhutham choodataaniki raavadam modhalaindhi.", 6, [
     S("a European traveller on horseback arriving at the Ellora cliff with Indian guides", "the world arrives",
       "horses, a local guide pointing, the cliff with carved caves", "wide shot, 35 mm lens",
       P="a 1660s French traveller seen from behind in a long coat and hat; Deccan guides in turbans",
@@ -874,6 +916,12 @@ B("తర్వాత థామస్ డానియల్ వాటిని �
   scene={"type": "split", "split": {"left": {"search": "Thomas Daniell Ellora Kailasa", "label": "1803"},
                                     "right": {"search": "Kailasa temple Ellora", "label": "ఈ రోజు"}}},
   visual="split: the 1803 engraving and the temple today", search="Thomas Daniell Ellora")
+B("ఈ రోజు ప్రపంచం నలుమూలల నుంచి... ఈ ఒక్క రాయిని చూడటానికి జనం వస్తున్నారు.",
+  "Ee roju prapancham nalumoolala nunchi... ee okka raayini choodataaniki janam vasthunnaaru.", 6, [
+    S("crowds of visitors in the Kailasa courtyard looking up at the temple", "the wonder today",
+      "people with cameras, a school group, guides pointing", "wide shot, 24 mm lens", P=DEVOTEES, Sx=MODERN,
+      W=CLEAR, L=SUN, avoid=AVOID + ", logos, readable signs"),
+])
 B("ఇప్పుడు మొదటి ప్రశ్నకు సమాధానం... ఈ గుడిని ఎవరు చెక్కారు?",
   "Ippudu modhati prashnaku samaadhaanam... ee gudini evaru chekkaaru?", 6, [
     S("the silhouette on the cliff from the opening, now in daylight", "the question again",
@@ -898,8 +946,8 @@ B("రాష్ట్రకూట రాజుల ఆజ్ఞతో... వం�
       "a measuring cord, red ochre lines, a plumb bob", "close-up, 85 mm lens", P="an old craftsman's hands",
       Sx=SITE, L=GOLD),
 ])
-B("కానీ ఒక రహస్యం మాత్రం ఇంకా మిగిలే ఉంది.",
-  "Kaani oka rahasyam maathram inkaa migile undhi.", 6, [
+B("కానీ ఇంత తెలిసినా... ఒక రహస్యం మాత్రం ఇంకా మిగిలే ఉంది.",
+  "Kaani intha thelisinaa... oka rahasyam maathram inkaa migile undhi.", 6, [
     S("an empty rock-strewn plain near Ellora at dusk", "the open mystery",
       "scattered stones, dry grass, the cliff on the horizon", "wide shot, 24 mm lens", Sx=CLIFF,
       L="dusk, violet sky", G=G_MYST, motion="zoom_out"),
@@ -915,6 +963,12 @@ B("తీసిన లక్షల టన్నుల రాయి ఎక్క�
           "slow orbit",
           "the temple stays solid; only the heap and mist change",
           "wind, a haunting hum")),
+])
+B("ఉలి, సుత్తి, ఓపిక ఉంటే... మనిషి కొండను కూడా గుడిగా మార్చగలడు.",
+  "Uli, suththi, opika unte... manishi kondanu kooda gudigaa maarchagaladu.", 6, [
+    S("a single chisel resting on the temple steps at sunset, the tower behind", "the closing thought",
+      "the worn chisel, warm light, the carved elephants out of focus", "close-up, 85 mm lens", L=GOLD,
+      motion="zoom_out"),
 ])
 B("మీరేమంటారు? ఆ రాయి ఏమైంది? మీ ఆలోచన కామెంట్‌లో చెప్పండి.",
   "Meeremantaaru? Aa raayi emaindhi? Mee aalochana comment lo cheppandi.", 6, [
@@ -1014,11 +1068,11 @@ for sh in _all:
         del sh["clip"]          # stays a detailed AI still
 
 # shorts: the queen's vow legend and the copper-plate reveal, each 35-50 s
-qv = next(i for i, b in enumerate(beats) if b["narration"].startswith("కథ ప్రకారం..."))
-cp = next(i for i, b in enumerate(beats) if b["narration"].startswith("ఇప్పుడు పెద్ద ప్రశ్న"))
+qv = next(i for i, b in enumerate(beats) if b["narration"].startswith("రాణి మొక్కుకుంది"))
+cp = next(i for i, b in enumerate(beats) if b["narration"].startswith("ఎనిమిది వందల పన్నెండు నాటి"))
 board["shorts"] = [
-    {"from": qv, "to": qv + 10, "title": "రాణి మొక్కు కోసం కొండనే చెక్కారా?! | The Kailasa legend"},
-    {"from": cp, "to": cp + 10, "title": "ఈ గుడిని చూసి శిల్పే ఆశ్చర్యపోయాడు! | Kailasa's copper plate"},
+    {"from": qv, "to": qv + 6, "title": "రాణి మొక్కు కోసం కొండనే చెక్కారా?! | The Kailasa legend"},
+    {"from": cp, "to": cp + 6, "title": "ఈ గుడిని చూసి శిల్పే ఆశ్చర్యపోయాడు! | Kailasa's copper plate"},
 ]
 
 out = Path(__file__).resolve().parents[1] / "boards" / "queue" / "kailasa.json"
