@@ -20,7 +20,8 @@ files in `boards/` and do exactly ONE of these phases:
 
 **Phase 0: release a queued script** (owner 2026-11-30; checked FIRST). `boards/queue/*.json` holds scripts written
 ahead of time, whose clips the college GPU already made in one long session. If `boards/<date>.json` doesn't exist and
-the queue has a script: take the OLDEST (`ls -tr boards/queue/*.json | head -1`, or the lowest `queue_order`),
+the queue has a script: take the lowest `queue_order` whose `"category"` differs from the newest `boards/<date>.json`'s
+category (TOPIC MIX: never two in a row; if every queued script has that same category, take the lowest anyway),
 `git mv boards/queue/<slug>.json boards/<date>.json` (it keeps `"clip_board": "<slug>"`, so its clips are found), check
 `python -m ytauto.writer boards/<date>.json` (history check included), commit "board: <date> <topic> (from queue)",
 push. That push renders it. **Stop** (no topic email that evening).
