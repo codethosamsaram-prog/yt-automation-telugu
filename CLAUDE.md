@@ -93,11 +93,14 @@ top-level `"category"`: one of the ids below. Phase A's 5 topic ideas must span 
 |---|---|---|---|
 | `temple` | Temples & holy-place mysteries | Padmanabhaswamy vaults, Hampi musical pillars, Lepakshi | legend clearly labelled as legend |
 | `museum` | Great museums & their treasures | Salar Jung Museum (Hyderabad), Amaravati Marbles in the British Museum, Louvre, Indian Museum Kolkata | lead with the Indian/Telugu link; real objects, real catalogue facts |
-| `richest` | Richest person of every century (SERIES, 1st century AD to now) | Part 1: 1st-7th c, Part 2: 8th-14th c (Mansa Musa), Part 3: 15th-21st c (Nizam Osman Ali Khan, Rockefeller, today) | wealth figures are historians' ESTIMATES: say so, give the basis, never invent a number; living people: public facts only, no AI likeness |
+| `richest` | Rich-list stories | ONE video: the richest person of every century, 1st century AD to now (Augustus ... Mansa Musa ... Nizam Osman Ali Khan, Rockefeller, today) | wealth figures are historians' ESTIMATES: say so, give the basis, never invent a number; living people: public facts only, no AI likeness |
 | `mahabharata` | Untold Mahabharata stories | Barbarika (Khatu Shyam), Ashwatthama's curse, Eklavya, Karna's secrets, Yayati's bargain, Shikhandi | respectful; it is an epic, not "proved history"; say which text a story is from (Vyasa Mahabharata vs Skanda Purana / folk versions) |
 | `moral` | Hidden moral stories that shock | Vikram-Betaal riddles (the swapped heads), Jataka and Panchatantra stories with dark twists, Puranic stories few know | name the source text; the twist is the hook; end with the moral in one line |
 | `culture` | Hidden human cultures & customs | Khasi living-root bridges + matrilineal families, Toda people of the Nilgiris, Mayan/Egyptian daily life, strange old Indian customs | respectful, never mocking; no gore; uncontacted tribes only from documented sources, no photos of them |
 | `history` | Wars, rise-and-fall, lost civilisations, mysteries | Longewala 1971, Roopkund lake, Vijayanagara's fall, Indus cities | as before |
+
+**No multi-part videos (owner 2026-12-01) until the channel has reach:** every video is complete on its own; never
+"Part 1/2", never "to be continued". A big subject gets one tight 10+ min video, not a series.
 
 These categories are the owner's explicit choice and override FINDINGS.md's "foreign topics flop" for `museum`,
 `richest` and `culture`; still give every foreign topic an Indian hook in beats 0-3.
