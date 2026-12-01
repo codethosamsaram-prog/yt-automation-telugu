@@ -159,8 +159,8 @@ B("అసలు ఈ స్తంభం గాల్లో ఎలా వేలా
       "carved lotus petals on the pillar's base, the shadow's edge, motes of dust",
       "macro lens at floor level, shallow depth of field", label="ఎలా?", motion="zoom_in"),
 ])
-B("ఆ రహస్యం ఏంటో... ఈ వీడియో చివర్లో మీకే అర్థమవుతుంది.",
-  "Aa rahasyam ento... ee video chivarlo meeke ardhamavuthundi.", 0, [
+B("ఆ రహస్యం ఏంటో... ఈ వీడియో చివరి వరకు చూస్తే మీకే అర్థమవుతుంది.",
+  "Aa rahasyam ento... ee video chivari varaku choosthe meeke ardhamavuthundi.", 0, [
     S("Lepakshi temple on its grey granite hill seen from afar at sunset", "the whole temple glowing, mysterious",
       "the tortoise-shaped hill, the stone wall, palmyra palms around, birds flying home",
       "drone at 80 m slowly circling, 24 mm lens", Sx=TEMPLE, W=CLEAR, L=GOLD, G=G_WARM, motion="pan_left", v=(
@@ -212,6 +212,12 @@ B("బెంగళూరు నుంచి దాదాపు నూట ఇర�
       "a quiet afternoon, a bullock cart on the road", "groundnut fields, palmyra palms, boulder hills on the horizon",
       "high wide shot, 35 mm lens", motion="pan_right"),
 ])
+B("చుట్టూ ఎర్రటి నేల, పెద్ద పెద్ద బండరాళ్ల కొండలు... మధ్యలో ఒక చిన్న పల్లెటూరు.",
+  "Chuttoo errati nela, pedda pedda bandaraalla kondalu... madhyalo oka chinna palletooru.", 1, [
+    S("Lepakshi village among red fields and grey boulder hills at golden hour", "a calm village evening",
+      "tiled-roof houses, a temple wall on the hill, cattle returning home, smoke from kitchens",
+      "drone at 100 m drifting forward, 24 mm lens", P="villagers and cattle far below", L=GOLD, motion="zoom_in"),
+])
 B("అసలు ఈ ఊరికి... లేపాక్షి అనే వింత పేరు ఎలా వచ్చింది?",
   "Asalu ee ooriki... Lepakshi ane vintha peru ela vachchindi?", 1, [
     S("an old village elder sitting on a stone platform under a banyan tree in Lepakshi village, looking at the hill",
@@ -219,6 +225,12 @@ B("అసలు ఈ ఊరికి... లేపాక్షి అనే వి
       "children sitting around him", "medium shot, 50 mm lens",
       P="a Telugu village elder in his 70s with a white moustache, white dhoti and shirt, vibhuti on his forehead",
       motion="zoom_in"),
+])
+B("ఈ ప్రశ్నకు ఇక్కడి పెద్దలు రెండు కథలు చెబుతారు. మొదటిది... ఒక పక్షి కథ.",
+  "Ee prashnaku ikkadi peddalu rendu kathalu chebuthaaru. Modatidi... oka pakshi katha.", 1, [
+    S("a giant eagle-like bird's shadow sweeping over the granite boulders of Lepakshi", "a hint of the legend",
+      "the dark winged shadow on red soil and rock, a dry wind", "high wide shot, 35 mm lens", W=HAZE,
+      motion="pan_left", label="2 కథలు"),
 ])
 B("దానికి సమాధానం రామాయణంలో ఉందని... ఇక్కడి ప్రజలు నమ్ముతారు.",
   "Daaniki samaadhaanam Raamaayanamlo undani... ikkadi prajalu nammuthaaru.", 1, [
@@ -335,6 +347,20 @@ B("పదహారో శతాబ్దం... దక్షిణ భారత�
         "natural crowd movement, no one floats, cloth moves in the breeze",
         "crowd murmur, hooves, a temple bell")),
 ])
+B("ఆ సామ్రాజ్యం శిల్పకళకు, చిత్రకళకు... పెట్టింది పేరు.",
+  "Aa saamraajyam shilpakalaku, chithrakalaku... pettindi peru.", 2, [
+    S("a 16th-century painter applying ochre pigment to a temple wall while a sculptor carves nearby",
+      "art being made in the Vijayanagara age", "clay pigment bowls, a fine brush, a half-painted figure, stone dust",
+      "medium shot, 50 mm lens", P=SCULPTORS + "; a painter in his 30s in a white dhoti with a cloth headband",
+      Sx="a half-finished Vijayanagara temple hall", motion="pan_right"),
+])
+B("అప్పట్లో ఈ ప్రాంతం మొత్తం... విజయనగర రాజ్యంలో ఒక భాగం.",
+  "Appatlo ee praantham mottham... Vijayanagara raajyamlo oka bhaagam.", 2, [
+    S("a Vijayanagara horseman with a royal banner riding past granite boulder hills of Rayalaseema",
+      "a messenger of the empire crossing the land", "a saffron banner, dust behind the horse, palmyra palms",
+      "wide tracking shot, 35 mm lens", P="a Vijayanagara cavalryman in a turban and quilted tunic",
+      Sx=ROAD, W=HAZE, motion="pan_right"),
+])
 B("అప్పుడు సింహాసనం మీద ఉన్న రాజు... అచ్యుత దేవ రాయలు.",
   "Appudu simhaasanam meeda unna raaju... Achyutha Deva Raayalu.", 2, [
     S("a Vijayanagara king on his throne in a pillared court, courtiers bowing", "a formal audience",
@@ -425,9 +451,9 @@ B("ఇక్కడ ఆయన ఆయుధాలు పట్టుకుని..
 
 # ================================================================ 3 THE TEMPLE
 CUR.update(P=NOBODY, S=HALL, W=STILLAIR, L=SHAFT, G=G_WARM)
-B("ఇప్పుడు ఆ ఆలయం లోపలికి... మనం అడుగుపెడదాం.",
-  "Ippudu aa aalayam lopaliki... manam adugupedadaam.", 3, [
-    S("the stone gateway of the Lepakshi temple compound, seen from inside the outer courtyard", "entering",
+B("సరే, ఇప్పుడు ఆ ఆలయం లోపలికి... మనం కూడా ఒకసారి అడుగుపెడదాం.",
+  "Sare, ippudu aa aalayam lopaliki... manam kooda okasaari adugupedadaam.", 3, [
+    S("the stone gateway of the Lepakshi temple compound, seen from inside the outer courtyard", "stepping through the gateway into the courtyard",
       "a worn granite threshold, a carved door frame, sunlit courtyard beyond", "eye-level walking shot, 24 mm lens",
       Sx=TEMPLE, W=CLEAR, L=SUN, v=(
         "the camera walks up worn granite steps toward the stone gateway.",
@@ -469,8 +495,8 @@ B("అక్కడ దాదాపు డెబ్బై రాతి స్త�
         "parallax only; the pillars are solid and do not change",
         "an echoing hall, soft wind")),
 ])
-B("ప్రతి స్తంభం మీద... అద్భుతమైన శిల్పాలు చెక్కి ఉన్నాయి.",
-  "Prathi sthambham meeda... adbhuthamaina shilpaalu chekki unnaayi.", 3, [
+B("ప్రతి స్తంభం మీద... కళ్లు తిప్పుకోలేనంత అద్భుతమైన శిల్పాలు చెక్కి ఉన్నాయి.",
+  "Prathi sthambham meeda... kallu thippukolenantha adbhuthamaina shilpaalu chekki unnaayi.", 3, [
     S("close-up of richly carved figures on a granite pillar of Lepakshi", "light grazing the carving",
       "dancers and divine figures in deep relief, worn edges, tiny details of jewellery in stone",
       "macro close-up, 100 mm lens", motion="zoom_in"),
@@ -498,6 +524,12 @@ B("అనంతశయనుడు, దత్తాత్రేయుడు, చ�
     S("a mural of Vishnu reclining on the serpent Ananta painted in Vijayanagara style on a stone ceiling",
       "a sacred painted scene", "earthy red, ochre and black, decorative borders, faded white highlights",
       "close-up, 50 mm lens", motion="pan_right"),
+])
+B("ఈ చిత్రాలు నాట్య మండపంలో, కళ్యాణ మండపంలో... ఇప్పటికీ కనిపిస్తాయి.",
+  "Ee chithraalu naatya mandapamlo, kalyaana mandapamlo... ippatikee kanipisthaayi.", 3, [
+    S("a mural panel of musicians and sages painted on the hall ceiling", "a painted heavenly gathering",
+      "figures with veena and tambura in profile, red background, black outlines", "close-up, 50 mm lens",
+      motion="pan_left"),
 ])
 B("ఐదు వందల ఏళ్లు గడిచినా... ఆ రంగులు ఇంకా కనిపిస్తూనే ఉన్నాయి.",
   "Aidu vandala ellu gadichinaa... aa rangulu inkaa kanipisthoone unnaayi.", 3, [
@@ -586,6 +618,11 @@ B("బరువైన రాతి స్తంభం. పైన రాతి �
       "massive granite beams and slabs overhead, the pillar's top locked into the beam", "very low angle, 20 mm lens",
       motion="zoom_out"),
 ])
+B("ఒక్క అంగుళం కదిలినా... పైన ఉన్న రాతి దూలాలు కదిలిపోవాలి కదా?",
+  "Okka angulam kadilinaa... paina unna raathi doolaalu kadilipovaali kadaa?", 4, [
+    S("the heavy granite beams above the hanging pillar, seen in raking light", "tension in the stone",
+      "huge cut beams resting on capitals, painted plaster, cracks", "low angle, 35 mm lens", motion="pan_left"),
+])
 B("మరి ఆ స్తంభం ఎందుకు పడిపోవడం లేదు? ఆ పైకప్పు ఎందుకు కూలడం లేదు?",
   "Mari aa sthambham enduku padipovadam ledu? Aa paikappu enduku kooladam ledu?", 4, [
     S("the top of the hanging pillar where it meets the ceiling beam, cracks in old paint",
@@ -660,6 +697,12 @@ B("ఏది నిజమైనా... ఈ రోజు వరకు దీని
     S("the hanging pillar alone at night in the empty hall, a single lamp on the floor", "the mystery unsolved",
       "the lamp's glow under the gap, deep shadows", "wide shot, 35 mm lens", L=NIGHT, motion="zoom_out"),
 ])
+B("ఎన్ని వందల ఏళ్లు గడిచినా... ఆ స్తంభం ఇప్పటికీ అలాగే వేలాడుతూనే ఉంది.",
+  "Enni vandala ellu gadichinaa... aa sthambham ippatikee alaage velaaduthoone undi.", 4, [
+    S("time-lapse style image of light moving across the hanging pillar from morning to evening",
+      "centuries passing over the same pillar", "shadows of the pillars sweeping across the floor, the gap glowing",
+      "static wide shot, 35 mm lens", motion="zoom_in"),
+])
 B("కానీ లేపాక్షిలో ఇంకా పెద్ద అద్భుతం ఉంది... ఒకే రాతితో చెక్కిన భారీ నంది!",
   "Kaani Lepakshilo inkaa pedda adbhutham undi... oke raathitho chekkina bhaaree Nandi!", 4, [
     S("the silhouette of a giant stone bull against a dawn sky", "a teaser of the next wonder",
@@ -688,9 +731,9 @@ B("దాని ఎత్తు దాదాపు పదిహేను అడ�
       "the folded legs, a man standing by its knee", "side-on wide shot, 35 mm lens",
       P="one Telugu man in a white shirt and dhoti for scale", L=SUN, label="15 x 27 FT", motion="pan_right"),
 ])
-B("అంటే మనిషి కంటే దాదాపు మూడు రెట్లు ఎత్తు.",
-  "Ante manishi kante daadaapu moodu retlu etthu.", 5, [
-    S("a boy looking up at the towering head of the stone Nandi", "awe", "the boy small at the bottom, the bull's "
+B("అంటే మామూలు మనిషి కంటే... దాదాపు మూడు రెట్లు ఎత్తు ఉంటుంది!",
+  "Ante maamoolu manishi kante... daadaapu moodu retlu etthu untundi!", 5, [
+    S("a boy looking up at the towering head of the stone Nandi", "the boy gazing up in awe", "the boy small at the bottom, the bull's "
       "head and horns high above", "very low angle, 24 mm lens",
       P="a Telugu boy about 8 years old in shorts and a T-shirt", L=SUN, motion="zoom_out"),
 ])
@@ -710,6 +753,12 @@ B("భారతదేశంలోని అతి పెద్ద ఏకశి�
   "Bhaarathadeshamloni athi pedda ekashilaa Nandullo... idi okati.", 5, [
     S("the Nandi garlanded with marigolds in morning light", "a proud monument", "marigold garlands on the neck, "
       "kumkum on the forehead, pigeons on the hump", "medium shot, 50 mm lens", L=SUN, motion="zoom_in"),
+])
+B("అంత పెద్ద బండరాయిని ఎక్కడా విరగకుండా చెక్కడం... ఎంత కష్టమో ఆలోచించండి.",
+  "Antha pedda bandaraayini ekkadaa viragakundaa chekkadam... entha kashtamo aalochinchandi.", 5, [
+    S("a sculptor's hands holding an iron chisel against the curve of the giant stone bull's hump", "careful precision",
+      "rough and smooth granite side by side, stone dust on his fingers", "macro close-up, 100 mm lens",
+      P="the hands and forearms of a 16th-century Telugu stonemason", L=SUN, motion="zoom_in"),
 ])
 B("ఇంకో విషయం గమనించారా? ఆ నంది చూపు ఎటువైపు ఉందో?",
   "Inko vishayam gamaninchaaraa? Aa Nandi choopu etuvaipu undo?", 5, [
@@ -747,9 +796,9 @@ B("ఆ పాము శరీరం మూడు చుట్లుగా చు
         "the stone is solid; only light and camera move",
         "temple bells")),
 ])
-B("ఇది కూడా... ఒకే రాతితో చెక్కిన శిల్పమే.",
-  "Idi kooda... oke raathitho chekkina shilpame.", 5, [
-    S("the Naga Linga and the granite rock it grows out of, seen from the side", "one stone",
+B("ఇది కూడా ఎక్కడా అతుకులు లేకుండా... ఒకే రాతితో చెక్కిన శిల్పమే.",
+  "Idi kooda ekkadaa athukulu lekundaa... oke raathitho chekkina shilpame.", 5, [
+    S("the Naga Linga and the granite rock it grows out of, seen from the side", "the whole sculpture shown as one single stone",
       "no joints anywhere, the serpent's body flowing into the rock", "side wide shot, 35 mm lens", motion="zoom_out"),
 ])
 B("దీని వెనుక ఒక సరదా కథ ఉంది. ఒకరోజు శిల్పులు భోజనం కోసం ఎదురుచూస్తున్నారట.",
@@ -863,8 +912,8 @@ B("కానీ ఒక విషయం మాత్రం నిజం... ఆల
     S("the edge of the unfinished hall seen from a distance, pillars standing against the sky", "an incomplete dream",
       "rows of pillars with nothing on top, the temple behind", "wide shot, 35 mm lens", motion="zoom_in"),
 ])
-B("అదే కళ్యాణ మండపం... అంటే పెళ్లి మండపం.",
-  "Ade kalyaana mandapam... ante pelli mandapam.", 6, [
+B("దాని పేరే కళ్యాణ మండపం... తెలుగులో చెప్పాలంటే పెళ్లి మండపం.",
+  "Daani pere kalyaana mandapam... Telugulo cheppaalante pelli mandapam.", 6, [
     S("the Kalyana mandapa pillars with carved figures, seen at eye level", "the wedding hall",
       "finely carved pillar faces, mango-leaf garland, a lamp on the platform", "medium shot, 50 mm lens",
       motion="pan_left"),
@@ -892,8 +941,8 @@ B("ఎందుకు ఆగిపోయింది? విరుపణ్ణ �
     S("a half-finished pillar lying abandoned in the grass near the hall", "work stopped forever",
       "chisel marks, cracks, grass growing around it", "close-medium shot, 35 mm lens", L=SUN, motion="pan_right"),
 ])
-B("ఈ రోజు... ఆ అద్భుతాన్ని ప్రపంచం గుర్తిస్తోంది.",
-  "Ee roju... aa adbhuthaanni prapancham gurthisthondi.", 6, [
+B("ఐదు వందల ఏళ్ల తర్వాత, ఈ రోజు... ఆ అద్భుతాన్ని ప్రపంచం మొత్తం గుర్తిస్తోంది.",
+  "Aidu vandala ella tharvaatha, ee roju... aa adbhuthaanni prapancham mottham gurthisthondi.", 6, [
     S("visitors from across India walking through the Lepakshi hall, looking up at the ceiling", "admiration",
       "families, students with notebooks, the painted ceiling", "wide shot, 35 mm lens", P=PILGRIMS, Sx=HALL,
       L=SHAFT, motion="zoom_out"),
@@ -903,6 +952,12 @@ B("రెండు వేల ఇరవై రెండులో యునెస�
   6, scene=CHECK("యునెస్కో టెంటేటివ్ లిస్ట్, 2022", [("వీరభద్ర ఆలయం", True, 2.0), ("ఏకశిలా నంది", True, 4.0)]),
   visual="checklist: UNESCO tentative list 2022, temple and Nandi")
 CUR.update(S=PILLAR, W=STILLAIR, L=SHAFT, G=G_MYST)
+B("ప్రపంచ వారసత్వ జాబితాలోకి వెళ్లడానికి... ఇది మొదటి అడుగు.",
+  "Prapancha vaarasathva jaabithaaloki velladaaniki... idi modati adugu.", 6, [
+    S("the Lepakshi Nandi and the temple hill at golden hour with families visiting", "a proud heritage moment",
+      "children running on the lawn, a tricolour on a far pole, the temple on the hill", "wide shot, 35 mm lens",
+      P=PILGRIMS, Sx=NANDI, W=CLEAR, L=GOLD, G=G_WARM, motion="zoom_out"),
+])
 B("ఇక మన మొదటి ప్రశ్నకు వద్దాం... ఆ స్తంభం గాల్లో ఎలా వేలాడుతోంది?",
   "Ika mana modati prashnaku vaddaam... aa sthambham gaallo ela velaaduthondi?", 6, [
     S("the hanging pillar again, the cloth lying under it", "back to the first question",
