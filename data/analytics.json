@@ -1,7 +1,43 @@
 {
- "week_ending": "2026-11-29",
- "videos": [],
- "best_retention": [],
- "most_subscribers": [],
+ "week_ending": "2026-12-06",
+ "videos": [
+  {
+   "video": "t9N5DjG73rw",
+   "views": 2,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 63,
+   "averageViewPercentage": 199.26,
+   "subscribersGained": 0,
+   "title": "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood"
+  },
+  {
+   "video": "13ZO9rgVzn0",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 98.64,
+   "subscribersGained": 0,
+   "title": "వరదలో కూడా కూలని ఆలయం! | Kedarnath #Shorts"
+  },
+  {
+   "video": "nWrRw06kTPE",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 97.57,
+   "subscribersGained": 0,
+   "title": "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood"
+  }
+ ],
+ "best_retention": [
+  "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood",
+  "వరదలో కూడా కూలని ఆలయం! | Kedarnath #Shorts",
+  "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood"
+ ],
+ "most_subscribers": [
+  "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood",
+  "వరదలో కూడా కూలని ఆలయం! | Kedarnath #Shorts",
+  "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood"
+ ],
  "weakest_retention": []
 }
