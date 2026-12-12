@@ -1,0 +1,23 @@
+# Kedarnath (boards/2026-11-30.json) proof audit: LEADS (not yet opened)
+
+Run 2026-12-12: the session's network policy blocked every source host (en.wikipedia.org, currentscience.ac.in,
+pib.gov.in, ndma.gov.in, thehindu.com, britannica.com, asi.nic.in, archive.org, bbc.com, springer, jstor...).
+Only web-search result titles were visible, so nothing below has been opened or quoted yet. Open each, copy the
+exact sentence into `claims[].quote`, then build the 15+ row table (beats 7, 8, 30-31, 38, 55-66, 70-82, 85-97).
+
+| Claim area (beats) | Lead URL (tier) |
+|---|---|
+| Chorabari lake, burst morning 17 Jun 2013, drained in 5-10 min, moraine dam (55-68) | Dobhal et al. 2013, "Kedarnath disaster: facts and plausible causes", Current Science 105(2):171-174, https://www.currentscience.ac.in/Volumes/105/02/0171.pdf (strong, .ac.in) |
+| Same + rainfall 210 mm in 12 h at Chorabari camp; lake did not re-form (38, 63, 96) | NHESS 15:1597 (2015), https://nhess.copernicus.org/articles/15/1597/2015/nhess-15-1597-2015.pdf (journal; add doi.org link so the writer counts it strong) |
+| GLOF model of the event (64-68) | J. Mountain Science 2019, https://link.springer.com/doi/10.1007/s11629-018-4972-8 (strong) |
+| Natural Hazards 77(2):769-786 (2015) (64-68) | https://ideas.repec.org/a/spr/nathaz/v77y2015i2p769-786.html (lead to the doi) |
+| Temple trust's own 2013 account (77-82) | https://shrikedarnathcharitabletrust.uk.gov.in/Naturalcalamities2013 (strong, .gov.in) |
+| Uttarakhand gov reports (deaths, rescue) (87-94) | https://cdnbbsr.s3waas.gov.in/s34a06d868d044c50af0cf9bc82d2fc19f/uploads/2025/08/20250805999454833.pdf and .../202508051930025240.pdf (gov hosting) |
+| Climate background, "several thousand drowned" (87) | https://e360.yale.edu/features/unnatural_disaster_how_global_warming_helped_cause_indias_catastrophic_flood (strong, .edu) |
+| Lake at 3,960 m, ~2 km upstream (55, 58) | https://dialogue.earth/en/climate/death-of-chorabari-lake/ (other; 2nd source only) |
+
+Still to find: altitude 3,583 m and highest jyotirlinga (7-8), Rawal from Karnataka Veerashaiva (22), Thevaram (21),
+Adi Shankara (25-26, legend), Pandava/bull legend (9-16, legend: needs a strong/news source recording it),
+Gandhi Sarovar ashes (57), 6,054 deaths / 934 locals (87-88), 110,000+ evacuated, ITBP 33,000 (92-93),
+25 Jun helicopter crash, 20 dead (94), NIM rebuilding (97). Beat 4 says "Wikipedia kooda ide chebuthondi": change it
+to cite the paper/trust page once opened (Wikipedia is weak).
