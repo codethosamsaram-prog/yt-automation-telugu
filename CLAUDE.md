@@ -255,6 +255,16 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   and Indian clothing (dhoti, saree, tilak, sindoor, uniforms) or "no people visible"; `setting` names the
   architecture style and region; `avoid` lists shot-specific mistakes. The writer expands them (ytauto/prompts.py) and
   refuses short prompts. Real photo shot: `{"search": "...", "pick": N, "motion": ...}` with no label.
+- **How each clip starts: `clip_from` (owner 2026-12-13, mixed mode).** Set it on every `clip` shot:
+  - `"text"` (default): text-to-video from the motion prompt. Use for BIG ACTION where the motion matters more than
+    exact looks: floods, crowds running, battles, storms, fire.
+  - `"still"`: image+text. The AI still is made first and the clip starts on it. Use when the LOOK must be right:
+    the exact temple/place (with a `characters` photo ref), a recurring `@character`, a specific object or statue.
+  - `"photo"`: image+text from a REAL archive photo: `{"search", "pick", "still", "clip", "clip_from": "photo"}` (no
+    `prompt`; `still` describes what is in the photo, `clip` says how it moves: slow camera push, drifting mist,
+    flickering lamps, moving clouds; never make the building move). Places, temples, objects and art ONLY, **never a
+    photo of a real person**. Pick a sharp, wide, landscape photo on the contact sheet.
+  - Aim for about 1/3 each. Image+text clips move less, so give them gentle camera moves, not big physical action.
 - **Shorts:** set top-level `"shorts": [{"from": <beat>, "to": <beat>, "title": "<Telugu hook | English>"}, ...]`, 2 of
   them, each 35-50 s of narration: a self-contained mini-story that opens on its own hook and whose last line loops back
   into its first line. They're cut from the finished video in the cloud (`ytauto/shorts.py`).

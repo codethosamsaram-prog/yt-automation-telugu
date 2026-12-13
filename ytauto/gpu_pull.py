@@ -1,8 +1,12 @@
 """Pull-mode college GPU (owner 2026-11-30; the college network blocks Cloudflare tunnels).
 
 The render posts the video's clip jobs (detailed motion prompts) to the recorder site (web/api/clips.js). The college
-GPU (gpu_worker/pull.py) polls the site, makes each clip with Wan 2.2 TEXT-to-video and uploads the mp4 back. The
+GPU (gpu_worker/pull.py) polls the site, makes each clip with Wan 2.2 TI2V-5B and uploads the mp4 back. The
 render keeps making the voice and stills meanwhile, then waits for the clips and edits them in (Remotion).
+
+A shot's `clip_from` (owner 2026-12-13) picks the mode: "text" = text-to-video; "still" = image+text from the shot's AI
+still (made here first); "photo" = image+text from the shot's real archive photo (search + pick). The first-frame image
+is uploaded next to the job (1280x704 jpg) and the job gets its URL.
 
     python -m ytauto.gpu_pull status <board_id>      # what the GPU has finished
 """
@@ -20,6 +24,7 @@ import requests
 
 from . import settings
 from .clips import NEGATIVE, SECONDS
+from . import scenes
 from .scenes import expand
 
 CACHE = settings.ROOT / "cache" / "pulled"
@@ -45,24 +50,107 @@ def board_id(path) -> str:
         return p.stem
 
 
-def job_id(video_prompt: str, seed: int) -> str:
-    return hashlib.sha1(f"{video_prompt}|{seed}".encode()).hexdigest()[:16]
+W, H = 1280, 704                    # the clip size on the college GPU (Wan 2.2 TI2V-5B)
+
+
+def job_id(video_prompt: str, seed: int, mode: str = "text", source: str = "") -> str:
+    """Text jobs keep their old ids (clips already made stay valid); image jobs also hash their mode + source."""
+    extra = "" if mode == "text" else f"|{mode}|{source}"
+    return hashlib.sha1(f"{video_prompt}|{seed}{extra}".encode()).hexdigest()[:16]
+
+
+def _source(sh: dict) -> str:
+    if sh.get("clip_from") == "photo":
+        return f"{sh.get('search', '')}#{sh.get('pick') or 1}"
+    if sh.get("clip_from") == "still":
+        return sh.get("prompt", "")
+    return ""
+
+
+def shot_job_id(sh: dict, seed: int) -> str:
+    return job_id((sh.get("video_prompt") or "").strip(), seed, sh.get("clip_from") or "text", _source(sh))
+
+
+def _clip_shots(board: dict):
+    for i, b in enumerate(board["beats"]):
+        for k, sh in enumerate(b.get("shots") or []):
+            if sh.get("video") and (sh.get("video_prompt") or "").strip():
+                yield i, k, sh, 1000 + i * 10 + k
 
 
 def jobs_for(board: dict) -> list[dict]:
     chars = board.get("characters") or {}
     out = []
-    for i, b in enumerate(board["beats"]):
-        for k, sh in enumerate(b.get("shots") or []):
-            vp = (sh.get("video_prompt") or "").strip()
-            if not (sh.get("video") and vp):
-                continue
-            seed = 1000 + i * 10 + k
-            neg = ", ".join(x for x in (NEGATIVE, sh.get("negative") or "") if x)
-            out.append({"id": job_id(vp, seed), "prompt": expand(vp, chars)[0], "negative": neg,
-                        "seconds": SECONDS, "seed": seed, "hero": bool(sh.get("hero")), "beat": i})
+    for i, k, sh, seed in _clip_shots(board):
+        vp = sh["video_prompt"].strip()
+        neg = ", ".join(x for x in (NEGATIVE, sh.get("negative") or "") if x)
+        out.append({"id": shot_job_id(sh, seed), "prompt": expand(vp, chars)[0], "negative": neg,
+                    "seconds": SECONDS, "seed": seed, "hero": bool(sh.get("hero")), "beat": i,
+                    "mode": sh.get("clip_from") or "text"})
     out.sort(key=lambda j: (not j["hero"], j["beat"]))   # hero clips first
     return out
+
+
+def archive_photo(search: str, pick: int | None) -> tuple[Path, dict] | None:
+    """The full-size archive photo the writer picked on the contact sheet, with its credit data."""
+    sys.path.insert(0, str(settings.ROOT / "motion"))
+    from pipeline import archive  # noqa: PLC0415
+    cands = archive.search(search)
+    c = next((c for c in cands if c["n"] == (pick or 1)), None)
+    if not c or not archive.full(c):
+        return None
+    return settings.ROOT / c["file"], c
+
+
+def _frame(src: Path) -> bytes:
+    """Cover-crop to the clip size: the GPU starts the clip on exactly this picture."""
+    import io
+    from PIL import Image, ImageOps
+    im = ImageOps.fit(Image.open(src).convert("RGB"), (W, H), Image.LANCZOS)
+    buf = io.BytesIO()
+    im.save(buf, "JPEG", quality=90)
+    return buf.getvalue()
+
+
+def _first_image(sh: dict, seed: int, chars: dict, errors: list[str]) -> Path | None:
+    if sh.get("clip_from") == "photo":
+        got = archive_photo(sh["search"], sh.get("pick"))
+        return got[0] if got else None
+    got = scenes.shot(sh["prompt"], chars, seed=seed, errors=errors)   # cached: the render reuses it
+    return Path(got["file"]) if got else None
+
+
+def attach_images(board: dict, board_id: str, jobs: list[dict], log=None) -> None:
+    """Make + upload the first frame of every image+text job that isn't made yet. A job whose image can't be made
+    stays without one, and the GPU makes it from text (so the video still gets its clip)."""
+    want = {j["id"]: j for j in jobs if j["mode"] != "text"}
+    if not want:
+        return
+    try:
+        done = status(board_id).get("done") or {}
+    except Exception:  # noqa: BLE001 - nothing known yet: make them all
+        done = {}
+    chars = board.get("characters") or {}
+    made, failed = 0, []
+    for i, k, sh, seed in _clip_shots(board):
+        j = want.get(shot_job_id(sh, seed))
+        if not j or j["id"] in done:
+            continue
+        errors: list[str] = []
+        try:
+            src = _first_image(sh, seed, chars, errors)
+            if not src:
+                raise RuntimeError("; ".join(errors) or "no image")
+            r = requests.put(f"{_site()}/api/clips", params={"board": board_id, "id": j["id"], "kind": "image"},
+                             headers={"x-gpu-key": _key(), "Content-Type": "image/jpeg"}, data=_frame(src), timeout=60)
+            r.raise_for_status()
+            j["image"] = r.json()["url"]
+            made += 1
+        except Exception as exc:  # noqa: BLE001
+            failed.append(f"beat {i}: {exc}"[:120])
+    if log:
+        log.event("clips", f"uploaded {made} first-frame images for image+text clips"
+                           + (f"; {len(failed)} fall back to text: {failed[:3]}" if failed else ""))
 
 
 def publish(board: dict, board_id: str, log=None) -> int:
@@ -70,6 +158,7 @@ def publish(board: dict, board_id: str, log=None) -> int:
     if not _key():
         return 0
     jobs = jobs_for(board)
+    attach_images(board, board_id, jobs, log)
     try:
         r = requests.post(f"{_site()}/api/clips", headers={"x-gpu-key": _key()},
                           data=json.dumps({"board": board_id, "jobs": jobs}), timeout=30)
@@ -118,8 +207,8 @@ def wait(board: dict, board_id: str, log=None) -> int:
         time.sleep(60)
 
 
-def pulled(video_prompt: str, seed: int) -> str | None:
-    return _got.get(job_id(video_prompt, seed))
+def pulled(sh: dict, seed: int) -> str | None:
+    return _got.get(shot_job_id(sh, seed))
 
 
 def first_frame(mp4: str) -> str:
@@ -131,11 +220,17 @@ def first_frame(mp4: str) -> str:
     return str(dst)
 
 
+class _Print:
+    def event(self, kind: str, msg: str) -> None:
+        print(f"[{kind}] {msg}")
+
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["publish"]:   # render.yml's first step: python -m ytauto.gpu_pull publish boards/X.json
         from . import writer
         bp = Path(sys.argv[2])
-        print(publish(writer.load(bp, None, check_history=False), board_id(bp)), "clip jobs posted for", board_id(bp))
+        print(publish(writer.load(bp, None, check_history=False), board_id(bp), _Print()), "clip jobs posted for",
+              board_id(bp))
     elif sys.argv[1:2] == ["status"]:
         s = status(sys.argv[2])
         print(f"{s['board']}: {len(s['done'])}/{len(s['jobs'])} clips done")

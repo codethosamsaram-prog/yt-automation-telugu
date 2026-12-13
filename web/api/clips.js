@@ -2,11 +2,13 @@
 // never receives connections. It PULLS jobs from here and PUSHES finished clips back. The queue holds MANY videos
 // (owner: the GPU is free ~8 h at a time, so it works through several scripts in a row).
 // Every call needs header x-gpu-key: GPU_SECRET.
-//   POST /api/clips            {board, jobs:[{id, prompt, negative, seconds, seed, hero, beat}]}  add/refresh a video
+//   POST /api/clips            {board, jobs:[{id, prompt, negative, seconds, seed, hero, beat, mode, image?}]}  add/refresh a video
 //   GET  /api/clips            -> {queue:[{board, jobs, done}]}  videos with clips still to make, oldest first
 //                                 (+ board/jobs/done of the first one, for older workers)
 //   GET  /api/clips?board=X    -> {board, jobs, done:{id: url}}   (the cloud render waits on this)
 //   PUT  /api/clips?board=X&id=Y   body = mp4 bytes (< 4.5 MB)     (the GPU uploads a clip)
+//   PUT  /api/clips?board=X&id=Y&kind=image   body = jpg -> {url}   (the render uploads an image+text clip's first
+//                                 frame; the job then carries "image": url. Overwrites allowed.)
 import crypto from "node:crypto";
 import { put, list } from "@vercel/blob";
 import { ok, rawBody } from "./_lib.js";
@@ -54,8 +56,15 @@ export default async function handler(req, res) {
   }
 
   if (req.method === "PUT") {
-    const { board, id } = req.query;
+    const { board, id, kind } = req.query;
     if (!safe(board) || !/^[A-Za-z0-9_-]{4,40}$/.test(id || "")) return res.status(400).json({ error: "bad board/id" });
+    if (kind === "image") {
+      const img = await rawBody(req);
+      if (img.length < 5000 || img.length > 4_000_000) return res.status(400).json({ error: "bad image size" });
+      const r = await put(`${root()}/${board}/img/${id}.jpg`, img,
+        { access: "public", addRandomSuffix: false, allowOverwrite: true, contentType: "image/jpeg" });
+      return res.json({ ok: true, url: r.url });
+    }
     const path = `${root()}/${board}/${id}.mp4`;
     const { blobs } = await list({ prefix: path });
     if (blobs.some((x) => x.pathname === path)) return res.status(409).json({ error: "clip already made" });  // no overwrites

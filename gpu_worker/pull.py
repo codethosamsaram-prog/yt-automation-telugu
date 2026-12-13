@@ -1,8 +1,10 @@
 """College GPU, weekly PULL session (owner 2026-11-30).
 
 The college network blocks tunnels, so nothing connects IN. This asks the recorder site for the queued videos' clip
-jobs (detailed motion prompts), makes each clip with Wan 2.2 TEXT-to-video and uploads it back. ONLY video clips run
-here: no images, no voice.
+jobs (detailed motion prompts), makes each clip with Wan 2.2 TI2V-5B and uploads it back. ONLY video clips run
+here: no images, no voice. A job with "image" (a URL, owner 2026-12-13) is IMAGE+TEXT-to-video: the clip starts on that
+picture (an AI still or a real archive photo); without it, TEXT-to-video. If image mode fails, the job is made from
+text instead, so the video still gets its clip.
 
 Owner's rules for the shared lab PC:
   * STOP_AT (default 08:30, this PC's clock): it stops by itself before then, even with clips still pending
@@ -125,18 +127,53 @@ def pipe():
     return _pipe
 
 
+_ipipe = None
+_ifail = {"n": 0}
+
+
+def ipipe():
+    """The same model in image+text mode. Shares the loaded weights with pipe() (no second copy in VRAM)."""
+    global _ipipe
+    if _ipipe is None:
+        from diffusers import WanImageToVideoPipeline
+        _ipipe = WanImageToVideoPipeline.from_pipe(pipe())
+        print("[pull] image+text mode ready", flush=True)
+    return _ipipe
+
+
+def first_frame(url: str, w: int, h: int):
+    from PIL import Image, ImageOps
+    req = urllib.request.Request(url, headers={"User-Agent": "college-gpu-worker"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        data = r.read()
+    import io
+    return ImageOps.fit(Image.open(io.BytesIO(data)).convert("RGB"), (w, h), Image.LANCZOS)
+
+
 def make_clip(job: dict, out: Path) -> Path:
-    """Text-to-video from the detailed prompt -> small H.264 mp4 (< 4 MB, so it fits the upload limit)."""
+    """Text-to-video (or image+text-to-video when the job has "image") from the detailed prompt -> small H.264 mp4
+    (< 4 MB, so it fits the upload limit)."""
     import imageio_ffmpeg
     import torch
     from diffusers.utils import export_to_video
-    p = pipe()
     w, h, fps = 1280, 704, 24
     frames = int(float(job.get("seconds", 3.5)) * fps)
     frames = frames - (frames - 1) % 4                       # Wan needs 4k+1 frames
-    video = p(prompt=job["prompt"][:2000], negative_prompt=job.get("negative", "")[:1000],
-              height=h, width=w, num_frames=frames, num_inference_steps=steps["now"],
-              guidance_scale=5.0, generator=torch.Generator("cuda").manual_seed(int(job.get("seed", 7)))).frames[0]
+    args = dict(prompt=job["prompt"][:2000], negative_prompt=job.get("negative", "")[:1000],
+                height=h, width=w, num_frames=frames, num_inference_steps=steps["now"], guidance_scale=5.0)
+    gen = lambda: torch.Generator("cuda").manual_seed(int(job.get("seed", 7)))  # noqa: E731
+    video = None
+    if job.get("image") and _ifail["n"] < 3:     # image mode broke 3 times this session: text only from then on
+        try:
+            video = ipipe()(image=first_frame(job["image"], w, h), generator=gen(), **args).frames[0]
+            print(f"[pull] {job['id']}: image+text ({job.get('mode', 'still')})", flush=True)
+        except Exception:  # noqa: BLE001
+            _ifail["n"] += 1
+            traceback.print_exc()
+            print(f"[pull] {job['id']}: image+text failed ({_ifail['n']}/3), making it from text", flush=True)
+            torch.cuda.empty_cache()
+    if video is None:
+        video = pipe()(generator=gen(), **args).frames[0]
     raw = out / "raw.mp4"
     export_to_video(video, str(raw), fps=fps)
     small = out / "clip.mp4"

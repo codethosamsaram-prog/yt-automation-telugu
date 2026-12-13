@@ -88,6 +88,11 @@ class Shot(BaseModel):
         "clothing, setting + architecture, weather, light, colour grade, camera + lens + camera move, sound, style, "
         "and an AVOID line. Use @id for characters. The still image is the clip's first frame."))
     negative: str = Field(default="", max_length=400, description="Optional extra things the clip must avoid.")
+    clip_from: Literal["text", "still", "photo"] = Field(default="text", description=(
+        "How the college GPU starts the clip (owner 2026-12-13). 'text' = from the motion prompt only (big action: "
+        "floods, crowds, battles). 'still' = image+text: the AI still is made first and the clip starts on it (exact "
+        "place, recurring @characters, objects that must look right). 'photo' = image+text from a REAL archive photo "
+        "(give 'search' + 'pick' + 'still' + 'clip'; places and objects only, NEVER a photo of a real person)."))
     hero: bool = Field(default=False, description=(
         "Top-priority clip (with video: true): the 6-8 most important (hook, biggest reveals, ending). Only these "
         "are animated when the college GPU is offline."))
@@ -100,7 +105,11 @@ class Shot(BaseModel):
     @model_validator(mode="after")
     def _one_source(self) -> "Shot":
         from . import prompts
-        if self.still and not self.prompt:   # structured fields -> detailed prompts
+        if self.clip_from == "photo":        # a real photo is the first frame: 'still' only describes it for the clip
+            if not (self.search and self.clip and self.still):
+                raise ValueError("clip_from 'photo' needs 'search' (+ 'pick'), 'still' and 'clip'")
+            self.prompt = ""
+        elif self.still and not self.prompt:   # structured fields -> detailed prompts
             self.prompt = prompts.still(self.still.model_dump())
         if self.clip:
             if not self.still:
@@ -108,6 +117,8 @@ class Shot(BaseModel):
             self.video = True
             if not self.video_prompt:
                 self.video_prompt = prompts.clip(self.still.model_dump(), self.clip.model_dump())
+        if self.clip_from != "text" and not self.video:
+            raise ValueError(f"clip_from '{self.clip_from}' is only for clip shots (give 'clip')")
         if not (self.prompt or self.search):
             raise ValueError("a shot needs 'prompt' (AI scene) or 'search' (real photo)")
         if self.prompt and self.search:
@@ -305,8 +316,11 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
         if b.shots and b.scene:
             problems.append(f"beat {i}: give either 'shots' or 'scene', not both")
         for sh in b.shots:
-            if sh.video and not sh.prompt:
-                problems.append(f"beat {i}: 'video': true needs an AI 'prompt' shot (real photos aren't animated)")
+            if sh.video and not sh.prompt and sh.clip_from != "photo":
+                problems.append(f"beat {i}: 'video': true needs an AI 'prompt' shot, or clip_from 'photo' to animate "
+                                "the real photo")
+            if sh.clip_from == "photo" and not sh.pick:
+                problems.append(f"beat {i}: clip_from 'photo' needs 'pick' (look at the contact sheet)")
     shots = [sh for b in sb.beats for sh in b.shots]
     n_clip, n_hero = sum(sh.video for sh in shots), sum(sh.video and sh.hero for sh in shots)
     lo, hi = lim["clips"]

@@ -62,7 +62,7 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
     for k, sh in enumerate(b["shots"]):
         spec = {"motion": MOTIONS[sh["motion"]], "era": b.get("era", "modern")}
         seed = 1000 + i * 10 + k
-        mine = gpu_pull.pulled(sh["video_prompt"].strip(), seed) if sh.get("video") and sh.get("video_prompt") else None
+        mine = gpu_pull.pulled(sh, seed) if sh.get("video") and sh.get("video_prompt") else None
         if mine:  # made by the college GPU from the detailed prompt (pull mode): no still needed
             norm = str(Path(mine).with_name(Path(mine).stem + ".norm.mp4"))
             try:
@@ -75,6 +75,14 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
             spec.update({"image": gpu_pull.first_frame(norm), "video": norm, "video_seconds": secs})
             ai_credits.append({"provider": "college GPU (Wan 2.2)", "ai": True, "file": Path(norm).name,
                                "license": "AI-generated", "author": "", "source": ""})
+            if sh.get("clip_from") == "photo":   # an animated archive photo: its author is still credited
+                try:
+                    c = (gpu_pull.archive_photo(sh["search"], sh.get("pick")) or (None, None))[1]
+                except Exception:  # noqa: BLE001
+                    c = None
+                if c:
+                    ai_credits.append({"provider": c["provider"], "ai": False, "file": c["title"],
+                                       "license": c["license"], "author": c["author"], "source": c["source_url"]})
             clips.stats["made"] += 1
             got = None
         else:
@@ -105,7 +113,7 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
         else:
             continue
         for f in ("label", "quote"):
-            if sh.get(f) and not spec.get("search"):  # owner 2026-11-30: no caption text on real photos
+            if sh.get(f) and not spec.get("search") and sh.get("clip_from") != "photo":  # owner 2026-11-30: no caption text on real photos
                 spec[f] = sh[f]
         if sh.get("inset"):
             spec["inset"] = {k2: v for k2, v in sh["inset"].items() if v}
@@ -271,7 +279,7 @@ def credits_for_publish(info: dict) -> list[dict]:
     """Shape the archive credits like visuals.fetch_all() credits so publish.description() can list them."""
     out = [{"provider": c["provider"], "ai": False, "file": c["title"], "license": c["license"], "author": c["author"],
             "source": c["source_url"]} for c in info["credits"] if c["provider"] != "text"]
-    return out + [{**c, "ai": True} for c in info["ai_credits"]]
+    return out + [{**c, "ai": c.get("ai", True)} for c in info["ai_credits"]]
 
 
 def thumbnail_base(info: dict, work: Path) -> Path:

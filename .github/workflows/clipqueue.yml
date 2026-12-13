@@ -15,11 +15,38 @@ jobs:
       GPU_SECRET: ${{ secrets.GPU_SECRET }}
       RECORDER_URL: ${{ vars.RECORDER_URL }}
       PYTHONIOENCODING: utf-8
+      # image+text clips (clip_from still/photo): their first frame is made here and uploaded with the job
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      CF_BACKUP_1_ACCOUNT_ID: ${{ secrets.CF_BACKUP_1_ACCOUNT_ID }}
+      CF_BACKUP_1_API_TOKEN: ${{ secrets.CF_BACKUP_1_API_TOKEN }}
+      CF_BACKUP_2_ACCOUNT_ID: ${{ secrets.CF_BACKUP_2_ACCOUNT_ID }}
+      CF_BACKUP_2_API_TOKEN: ${{ secrets.CF_BACKUP_2_API_TOKEN }}
+      CF_BACKUP_3_ACCOUNT_ID: ${{ secrets.CF_BACKUP_3_ACCOUNT_ID }}
+      CF_BACKUP_3_API_TOKEN: ${{ secrets.CF_BACKUP_3_API_TOKEN }}
+      NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+      POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      FRIEND_1_HUGGING_KEY: ${{ secrets.FRIEND_1_HUGGING_KEY }}
+      FRIEND_2_HUGGING_KEY: ${{ secrets.FRIEND_2_HUGGING_KEY }}
+      FRIEND_3_HUGGING_KEY: ${{ secrets.FRIEND_3_HUGGING_KEY }}
+      FRIEND_4_HUGGING_KEY: ${{ secrets.FRIEND_4_HUGGING_KEY }}
+      FRIEND_5_HUGGING_KEY: ${{ secrets.FRIEND_5_HUGGING_KEY }}
+      FRIEND_6_HUGGING_KEY: ${{ secrets.FRIEND_6_HUGGING_KEY }}
+      FRIEND_7_HUGGING_KEY: ${{ secrets.FRIEND_7_HUGGING_KEY }}
+      FRIEND_8_HUGGING_KEY: ${{ secrets.FRIEND_8_HUGGING_KEY }}
+      FRIEND_9_HUGGING_KEY: ${{ secrets.FRIEND_9_HUGGING_KEY }}
+      FRIEND_10_HUGGING_KEY: ${{ secrets.FRIEND_10_HUGGING_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: cache
+          key: media-queue-${{ github.run_id }}
+          restore-keys: media-
       - name: Post every queued script's clip jobs (already-made clips are skipped by id)
         run: |
           for f in boards/queue/*.json; do
