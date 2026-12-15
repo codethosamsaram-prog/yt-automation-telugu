@@ -54,7 +54,9 @@ def start(hours: float) -> int:
         print("[kaggle-clips] no pending clips with a first-frame image: not starting a session")
         return 0
     st = state().lower()
-    if any(k in st for k in ("running", "queued")):
+    if "sslerror" in st or "max retries" in st:          # flaky network: ask once more before pushing
+        st = state().lower()
+    if any(f"kernelworkerstatus.{k}" in st for k in ("running", "queued")):
         print(f"[kaggle-clips] worker already busy ({st[-60:]}); {n} clips pending")
         return 0
     src = (KERNEL.read_text(encoding="utf-8").replace("__SITE__", gpu_pull._site())
