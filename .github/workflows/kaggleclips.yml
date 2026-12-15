@@ -1,0 +1,33 @@
+# Kaggle clip worker (owner 2026-12-15; replaces the lost college GPU). Starts one private Kaggle GPU session
+# (T4 x2, Wan 2.1 VACE from each shot's still) whenever the clip queue has pending clips and no session is running.
+# The session ends by itself when the queue is empty or after --hours (Kaggle: 12 h max, 30 GPU h a week).
+name: kaggle-clips
+
+on:
+  schedule:
+    - cron: "15 */6 * * *"          # every 6 h: a new session starts soon after the last one ends
+  workflow_run:
+    workflows: [clip-queue]          # right after queued scripts post their clip jobs
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      hours: { description: "session budget in hours (max ~11.5)", default: "11.3" }
+
+concurrency: { group: kaggle-clips, cancel-in-progress: false }
+
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    env:
+      GPU_SECRET: ${{ secrets.GPU_SECRET }}
+      RECORDER_URL: ${{ vars.RECORDER_URL }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_TOKEN: ${{ secrets.KAGGLE_TOKEN }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt "kaggle>=1.7.4.5" six
+      - name: Start a session if clips are pending
+        run: python -m ytauto.kaggle_clips start --hours "${{ github.event.inputs.hours || '11.3' }}"

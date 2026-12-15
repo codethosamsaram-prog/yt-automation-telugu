@@ -28,7 +28,10 @@ from . import scenes
 from .scenes import expand
 
 CACHE = settings.ROOT / "cache" / "pulled"
-WAIT_MIN = float(__import__("os").getenv("CLIP_WAIT_MIN", "150"))   # max wait for the college GPU, minutes
+WAIT_MIN = float(__import__("os").getenv("CLIP_WAIT_MIN", "150"))   # max wait for the GPU worker, minutes
+# owner 2026-12-15: the Kaggle worker (Wan 2.1 VACE) animates a still, so "text" clips get their AI still as the first
+# frame too (job ids unchanged, so clips already made stay valid). CLIP_FIRST_FRAME=text restores pure text jobs.
+TEXT_STILL = __import__("os").getenv("CLIP_FIRST_FRAME", "still") != "text"
 _got: dict[str, str] = {}           # job id -> local mp4 (filled by wait())
 
 
@@ -116,14 +119,14 @@ def _first_image(sh: dict, seed: int, chars: dict, errors: list[str]) -> Path | 
     if sh.get("clip_from") == "photo":
         got = archive_photo(sh["search"], sh.get("pick"))
         return got[0] if got else None
-    got = scenes.shot(sh["prompt"], chars, seed=seed, errors=errors)   # cached: the render reuses it
+    got = scenes.shot(sh["prompt"], chars, seed=seed, errors=errors)   # cached ("still" and "text" clips)
     return Path(got["file"]) if got else None
 
 
 def attach_images(board: dict, board_id: str, jobs: list[dict], log=None) -> None:
     """Make + upload the first frame of every image+text job that isn't made yet. A job whose image can't be made
     stays without one, and the GPU makes it from text (so the video still gets its clip)."""
-    want = {j["id"]: j for j in jobs if j["mode"] != "text"}
+    want = {j["id"]: j for j in jobs if j["mode"] != "text" or TEXT_STILL}
     if not want:
         return
     try:

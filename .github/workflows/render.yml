@@ -93,8 +93,12 @@ jobs:
           key: media-${{ hashFiles(env.STORYBOARD) }}
           restore-keys: media-
       # after the cache: image+text clips upload their first frame (AI still or archive photo), reusing cached images
-      - name: Post clip jobs to the college GPU (pull mode; it starts while we make the voice + stills)
+      - name: Post clip jobs to the GPU queue (pull mode; it starts while we make the voice + stills)
         run: python -m ytauto.gpu_pull publish "$STORYBOARD" || true
+      # owner 2026-12-15: the Kaggle T4 worker makes the clips (does nothing if a session is already running).
+      # Queued scripts have their clips made days ahead; a board pushed directly gets what finishes in CLIP_WAIT_MIN.
+      - name: Start the Kaggle clip worker
+        run: python -m ytauto.kaggle_clips start || true
 
       - name: Phone takes
         if: env.TAKES_URL != ''

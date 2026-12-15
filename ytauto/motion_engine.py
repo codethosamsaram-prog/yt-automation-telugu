@@ -73,7 +73,7 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
                 mine = None
         if mine:
             spec.update({"image": gpu_pull.first_frame(norm), "video": norm, "video_seconds": secs})
-            ai_credits.append({"provider": "college GPU (Wan 2.2)", "ai": True, "file": Path(norm).name,
+            ai_credits.append({"provider": "GPU clip worker (Wan)", "ai": True, "file": Path(norm).name,
                                "license": "AI-generated", "author": "", "source": ""})
             if sh.get("clip_from") == "photo":   # an animated archive photo: its author is still credited
                 try:
