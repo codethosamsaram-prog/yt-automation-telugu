@@ -1,0 +1,11 @@
+{
+ "date": "2026-12-15",
+ "sources": {},
+ "errors": {
+  "google_trends": "ProxyError: HTTPSConnectionPool(host='trends.google.com', port=443): Max retries exceeded with url: /trending/rss?geo=IN (Caused by ProxyError('Unable to connect ",
+  "news_te": "ProxyError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss?hl=te&gl=IN&ceid=IN:te (Caused by ProxyError('Unable to con",
+  "youtube_in": "UploadError: YOUTUBE_REFRESH_TOKEN is not set (run: python -m ytauto.uploader login)",
+  "wiki_te": "ProxyError: HTTPSConnectionPool(host='wikimedia.org', port=443): Max retries exceeded with url: /api/rest_v1/metrics/pageviews/top/te.wikipedia/all-access/2026/12",
+  "wiki_in": "ProxyError: HTTPSConnectionPool(host='wikimedia.org', port=443): Max retries exceeded with url: /api/rest_v1/metrics/pageviews/top-per-country/IN/all-access/2026/"
+ }
+}
