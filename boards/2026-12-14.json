@@ -73,6 +73,22 @@
   {
    "title": "Lepakshi temple: where Jatayu lay wounded - Oneindia",
    "url": "https://www.oneindia.com/india/lepakshi-temple-where-jatayu-fell-and-was-risen-to-moksha-by-lord-rama-who-said-le-pakshi-3478305.html"
+  },
+  {
+   "title": "W. Francis, Madras District Gazetteers: Anantapur (1905), Lepakshi entry, pp. 172-174 (archive.org)",
+   "url": "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt"
+  },
+  {
+   "title": "Outlook Traveller: Exploring Lepakshi",
+   "url": "https://www.outlooktraveller.com/destinations/india/exploring-lepakshi-the-temple-town-famous-for-its-hanging-pillar-and-stunning-murals"
+  },
+  {
+   "title": "The Hans India: Lepakshi on tentative list of UNESCO World Heritage (2022)",
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/lepakshi-on-tentative-list-of-unesco-world-heritage-735679"
+  },
+  {
+   "title": "Incredible India: Lepakshi (rural tourism)",
+   "url": "https://www.incredibleindia.gov.in/en/rural-tourism/lepakshi"
   }
  ],
  "music_mood": "temple",
@@ -81,8 +97,8 @@
  "queue_order": 1,
  "beats": [
   {
-   "narration": "ఒక రాతి స్తంభం... పైకప్పు నుంచి వేలాడుతోంది. కింద నేలను అసలు తాకడం లేదు!",
-   "narration_roman": "Oka raathi sthambham... paikappu nunchi velaaduthondi. Kinda nelanu asalu thaakadam ledu!",
+   "narration": "ఒక రాతి స్తంభం... పైకప్పు నుంచి వేలాడుతున్నట్టు ఉంటుంది. కింద నేలను తాకడం లేదా?",
+   "narration_roman": "Oka raathi sthambham... paikappu nunchi velaaduthunnattu untundi. Kinda nelanu thaakadam ledaa?",
    "chapter": 0,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -281,8 +297,8 @@
    ]
   },
   {
-   "narration": "ఈ ఆలయం ఉన్నది మన ఆంధ్రప్రదేశ్‌లోనే... శ్రీ సత్యసాయి జిల్లా, లేపాక్షి గ్రామంలో.",
-   "narration_roman": "Ee aalayam unnadi mana Andhra Pradesh lone... Sri Sathya Sai jilla, Lepakshi graamamlo.",
+   "narration": "ఈ ఆలయం ఉన్నది మన ఆంధ్రప్రదేశ్‌లోనే... ఉమ్మడి అనంతపురం జిల్లా, లేపాక్షి గ్రామంలో.",
+   "narration_roman": "Ee aalayam unnadi mana Andhra Pradesh lone... Ummadi Anantapuram jilla, Lepakshi graamamlo.",
    "chapter": 0,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -345,8 +361,8 @@
    }
   },
   {
-   "narration": "బెంగళూరు నుంచి దాదాపు నూట ఇరవై కిలోమీటర్లు, హిందూపురానికి పదిహేను కిలోమీటర్ల దూరంలో ఉంటుంది.",
-   "narration_roman": "Bengaluru nunchi daadaapu noota iravai kilometerlu, Hindupuraaniki padihenu kilometerla dooramlo untundi.",
+   "narration": "హిందూపురం పట్టణానికి... దాదాపు పదిహేను కిలోమీటర్ల దూరంలో ఈ ఊరు ఉంటుంది.",
+   "narration_roman": "Hindupuram pattanaaniki... daadaapu padihenu kilometerla dooramlo ee ooru untundi.",
    "chapter": 1,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -673,8 +689,8 @@
    ]
   },
   {
-   "narration": "ఇక్కడ రాతి మీద ఉన్న ఒక పెద్ద పాదముద్రను... సీతమ్మ పాదం అని భక్తులు చూపిస్తారు.",
-   "narration_roman": "Ikkada raathi meeda unna oka pedda paadamudranu... Seethamma paadam ani bhakthulu choopisthaaru.",
+   "narration": "ఇక్కడ రాతి మీద ఉన్న ఒక పెద్ద పాదముద్ర... సీతమ్మ పాదం అని నమ్మకం.",
+   "narration_roman": "Ikkada raathi meeda unna oka pedda paadamudra... Seethamma paadam ani nammakam.",
    "chapter": 1,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1130,8 +1146,8 @@
    ]
   },
   {
-   "narration": "ప్రధాన ఆలయానికి మూడు భాగాలు... ముఖ మండపం, అర్ధ మండపం, గర్భగుడి.",
-   "narration_roman": "Pradhaana aalayaaniki moodu bhaagaalu... mukha mandapam, ardha mandapam, garbhagudi.",
+   "narration": "ప్రధాన ఆలయంలో ముఖ్యమైన భాగాలు... నాట్య మండపం, అర్ధ మండపం, గర్భగుడి.",
+   "narration_roman": "Pradhaana aalayamlo mukhyamaina bhaagaalu... naatya mandapam, ardha mandapam, garbhagudi.",
    "chapter": 3,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1155,8 +1171,8 @@
    ]
   },
   {
-   "narration": "ముందుగా వచ్చేది నాట్య మండపం. దీన్నే రంగ మండపం అని కూడా అంటారు.",
-   "narration_roman": "Mundugaa vachchedi naatya mandapam. Deenne ranga mandapam ani kooda antaaru.",
+   "narration": "ముందుగా వచ్చేది నాట్య మండపం... అంటే నాట్యం చేసే పెద్ద మండపం.",
+   "narration_roman": "Mundugaa vachchedi naatya mandapam... ante naatyam chese pedda mandapam.",
    "chapter": 3,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1180,8 +1196,8 @@
    ]
   },
   {
-   "narration": "అక్కడ దాదాపు డెబ్బై రాతి స్తంభాలు... వరుసలు వరుసలుగా నిలబడి ఉంటాయి.",
-   "narration_roman": "Akkada daadaapu debbai raathi sthambhaalu... varusalu varusalugaa nilabadi untaayi.",
+   "narration": "అక్కడ అరవైకి పైగా రాతి స్తంభాలు... వరుసలు వరుసలుగా నిలబడి ఉంటాయి.",
+   "narration_roman": "Akkada aravaiki paigaa raathi sthambhaalu... varusalu varusalugaa nilabadi untaayi.",
    "chapter": 3,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1289,8 +1305,8 @@
    ]
   },
   {
-   "narration": "అనంతశయనుడు, దత్తాత్రేయుడు, చతుర్ముఖ బ్రహ్మ, నారదుడు, తుంబురుడు, రంభ...",
-   "narration_roman": "Ananthashayanudu, Dattaathreyudu, Chathurmukha Brahma, Naaradudu, Thumburudu, Rambha...",
+   "narration": "మహాభారతం, రామాయణం, పురాణాల్లోని దృశ్యాలు... మనిషి అంత పెద్ద బొమ్మలుగా!",
+   "narration_roman": "Mahaabhaaratham, Raamaayanam, Puraanaallo drushyaalu... manishi antha pedda bommalugaa!",
    "chapter": 3,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1314,8 +1330,8 @@
    ]
   },
   {
-   "narration": "ఈ చిత్రాలు నాట్య మండపంలో, కళ్యాణ మండపంలో... ఇప్పటికీ కనిపిస్తాయి.",
-   "narration_roman": "Ee chithraalu naatya mandapamlo, kalyaana mandapamlo... ippatikee kanipisthaayi.",
+   "narration": "ఆ చిత్రాలు ఈ మండపం పైకప్పు మొత్తం... ఇప్పటికీ పరుచుకుని ఉన్నాయి.",
+   "narration_roman": "Aa chithraalu ee mandapam paikappu mottham... ippatikee paruchukuni unnaayi.",
    "chapter": 3,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1447,8 +1463,8 @@
    ]
   },
   {
-   "narration": "డెబ్బై స్తంభాల్లో ఒక్కటి మాత్రం... నేలను తాకకుండా వేలాడుతూ ఉంటుంది.",
-   "narration_roman": "Debbai sthambhaallo okkati maatram... nelanu thaakakundaa velaaduthoo untundi.",
+   "narration": "అన్ని స్తంభాల్లో ఒక్కటి మాత్రం... నేలను తాకకుండా వేలాడుతున్నట్టు కనిపిస్తుంది.",
+   "narration_roman": "Anni sthambhaallo okkati maatram... nelanu thaakakundaa velaaduthunnattu kanipisthundi.",
    "chapter": 4,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1508,8 +1524,8 @@
    ]
   },
   {
-   "narration": "ఆ ఖాళీలోంచి ఒక పేపర్ కాదు... ఒక బట్టే అటు నుంచి ఇటు వెళ్లిపోతుంది.",
-   "narration_roman": "Aa khaaleelonchi oka paper kaadu... oka batte atu nunchi itu vellipothundi.",
+   "narration": "ఆ ఖాళీలోంచి భక్తులు ఒక బట్టను... అటు నుంచి ఇటు దూర్చి చూపిస్తారు.",
+   "narration_roman": "Aa khaaleelonchi bhakthulu oka battanu... atu nunchi itu doorchi choopisthaaru.",
    "chapter": 4,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1785,8 +1801,8 @@
    ]
   },
   {
-   "narration": "కానీ గుర్తుంచుకోండి... దీనికి ఏ రాతపూర్వక ఆధారమూ దొరకలేదు. ఇది ఒక జానపద కథ మాత్రమే.",
-   "narration_roman": "Kaani gurthunchukondi... deeniki e raathapoorvaka aadhaaramoo dorakaledu. Idi oka jaanapada katha maatrame.",
+   "narration": "కానీ గుర్తుంచుకోండి... ఇది ఆలయంలో వినిపించే కథ మాత్రమే. దీనికి ఆధారం లేదు.",
+   "narration_roman": "Kaani gurthunchukondi... idi aalayamlo vinipinche katha maatrame. Deeniki aadhaaram ledu.",
    "chapter": 4,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1810,8 +1826,8 @@
    ]
   },
   {
-   "narration": "మరి నిజం ఏంటి? దీనిపై రకరకాల సిద్ధాంతాలు ఉన్నాయి.",
-   "narration_roman": "Mari nijam enti? Deenipai rakarakaala siddhaanthaalu unnaayi.",
+   "narration": "మరి నిజం ఏంటి? దీనికి ఒక పాత బ్రిటిష్ రికార్డులో క్లూ ఉంది.",
+   "narration_roman": "Mari nijam enti? Deeniki oka paatha British recordulo clue undi.",
    "chapter": 4,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1841,8 +1857,8 @@
    }
   },
   {
-   "narration": "కొందరు... భూమి కదలికల వల్ల ఆ స్తంభం జరిగి ఉండొచ్చు అంటారు.",
-   "narration_roman": "Kondaru... bhoomi kadalikala valla aa sthambham jarigi undochchu antaaru.",
+   "narration": "పందొమ్మిది వందల ఐదులో... అనంతపురం జిల్లా గెజిటీర్ ఈ స్తంభం గురించి రాసింది.",
+   "narration_roman": "Pandommidi vandala aidulo... Anantapuram jilla gazetteer ee sthambham gurinchi raasindi.",
    "chapter": 4,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1866,8 +1882,8 @@
    ]
   },
   {
-   "narration": "మరికొందరు... కట్టేటప్పుడే అలా ఉండేలా చేశారని అంటారు.",
-   "narration_roman": "Marikondaru... kattetappude alaa undelaa chesaarani antaaru.",
+   "narration": "అందులో ఏం రాసి ఉందో... ఈ వీడియో చివర్లో మీకు చెబుతాను.",
+   "narration_roman": "Andulo em raasi undo... ee video chivarlo meeku chebuthaanu.",
    "chapter": 4,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1891,8 +1907,8 @@
    ]
   },
   {
-   "narration": "ఏది నిజమైనా... ఈ రోజు వరకు దీనికి ఖచ్చితమైన సమాధానం లేదు.",
-   "narration_roman": "Edi nijamainaa... ee roju varaku deeniki khachchithamaina samaadhaanam ledu.",
+   "narration": "అప్పటి వరకు... ఈ ప్రశ్నను మీ మనసులో పెట్టుకోండి.",
+   "narration_roman": "Appati varaku... ee prashnanu mee manasulo pettukondi.",
    "chapter": 4,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -2126,8 +2142,8 @@
    ]
   },
   {
-   "narration": "ఇంకో విషయం గమనించారా? ఆ నంది చూపు ఎటువైపు ఉందో?",
-   "narration_roman": "Inko vishayam gamaninchaaraa? Aa Nandi choopu etuvaipu undo?",
+   "narration": "ఇంకో అద్భుతం గుడి లోపలే ఉంది... గర్భగుడికి దక్షిణం వైపు.",
+   "narration_roman": "Inko adbhutham gudi lopale undi... garbhagudiki dakshinam vaipu.",
    "chapter": 5,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -2151,8 +2167,8 @@
    ]
   },
   {
-   "narration": "ఆ చూపు... కొండ మీద ఉన్న ఒక భారీ నాగలింగం వైపే ఉంటుంది.",
-   "narration_roman": "Aa choopu... konda meeda unna oka bhaaree Naagalingam vaipe untundi.",
+   "narration": "అక్కడ కొండరాతి నుంచే చెక్కిన... ఒక భారీ నాగలింగం ఉంటుంది.",
+   "narration_roman": "Akkada kondaraathi nunche chekkina... oka bhaaree Naagalingam untundi.",
    "chapter": 5,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -2211,8 +2227,8 @@
    ]
   },
   {
-   "narration": "ఆ పాము శరీరం మూడు చుట్లుగా చుట్టుకుని... పడగలను గొడుగులా విప్పింది.",
-   "narration_roman": "Aa paamu shareeram moodu chuttlugaa chuttukuni... padagalanu godugulaa vippindi.",
+   "narration": "ఆ పాము శరీరం లింగాన్ని చుట్టుకుని... పడగలను గొడుగులా విప్పింది.",
+   "narration_roman": "Aa paamu shareeram lingaanni chuttukuni... padagalanu godugulaa vippindi.",
    "chapter": 5,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -2536,8 +2552,8 @@
    ]
   },
   {
-   "narration": "లేపాక్షి అంటే 'గుడ్డి కన్ను' అనే అర్థం కూడా వస్తుందని... కొందరు అంటారు.",
-   "narration_roman": "Lepakshi ante 'guddi kannu' ane ardham kooda vasthundani... kondaru antaaru.",
+   "narration": "ఒకప్పుడు ఆ మరకల నుంచి... రక్తం కారేదని కూడా చెప్పేవారట.",
+   "narration_roman": "Okappudu aa marakala nunchi... raktham kaaredani kooda cheppevaarata.",
    "chapter": 6,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -2822,8 +2838,8 @@
    ]
   },
   {
-   "narration": "పైకప్పు బరువు ఆ ఒక్క స్తంభం మీద లేదు... మిగతా స్తంభాలే ఆ బరువును మోస్తున్నాయి.",
-   "narration_roman": "Paikappu baruvu aa okka sthambham meeda ledu... migathaa sthambhaale aa baruvunu mosthunnaayi.",
+   "narration": "ఆ పాత గెజిటీర్ చెప్పింది ఇదే... ఆ స్తంభం ఒక మూల నేలను తాకుతూనే ఉంది!",
+   "narration_roman": "Aa paatha gazetteer cheppindi idhe... aa sthambham oka moola nelanu thaakuthoone undi!",
    "chapter": 6,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -2856,8 +2872,8 @@
    ]
   },
   {
-   "narration": "కానీ అది అలా ఎందుకు ఉంది? శిల్పుల తెలివా, భూమి కదలికా, లేక ఆ ఇంజనీర్ కథా?",
-   "narration_roman": "Kaani adi alaa enduku undi? Shilpula thelivaa, bhoomi kadalikaa, leka aa engineer kathaa?",
+   "narration": "అప్పట్లో ఆలయ సిబ్బంది... బట్ట పూర్తిగా కింద నుంచి వెళ్లినట్టు నేర్పుగా చూపించేవారట.",
+   "narration_roman": "Appatlo aalaya sibbandi... batta poorthigaa kinda nunchi vellinattu nerpugaa choopinchevaarata.",
    "chapter": 6,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -2881,8 +2897,8 @@
    ]
   },
   {
-   "narration": "ఆ సమాధానం... ఐదు వందల ఏళ్లుగా ఆ రాతిలోనే దాగి ఉంది.",
-   "narration_roman": "Aa samaadhaanam... aidu vandala ellugaa aa raathilone daagi undi.",
+   "narration": "మరి ఆ స్తంభాన్ని అలా ఎందుకు చెక్కారు? ఆ సమాధానం మాత్రం... ఆ రాతిలోనే దాగి ఉంది.",
+   "narration_roman": "Mari aa sthambhaanni alaa enduku chekkaaru? Aa samaadhaanam maatram... aa raathilone daagi undi.",
    "chapter": 6,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -2977,5 +2993,353 @@
    "title": "ఈ స్తంభం ఎందుకు పడదు? | The hanging pillar & the British engineer"
   }
  ],
- "category": "temple"
+ "category": "temple",
+ "claims": [
+  {
+   "claim": "The Veerabhadra temple and the monolithic Nandi of Lepakshi were added to UNESCO's World Heritage Tentative List in 2022.",
+   "beats": [
+    5,
+    97,
+    98
+   ],
+   "status": "fact",
+   "sources": [
+    "https://whc.unesco.org/en/tentativelists/6607",
+    "https://www.thehansindia.com/news/cities/vijayawada/lepakshi-on-tentative-list-of-unesco-world-heritage-735679"
+   ],
+   "quote": "has now been included in the tentative list of World Heritage structures of the UNESCO (Hans India, 30 March 2022)"
+  },
+  {
+   "claim": "An inscription records the temple was built in AD 1538 by Virupanna, so it is close to 500 years old.",
+   "beats": [
+    2,
+    22,
+    29,
+    30
+   ],
+   "status": "fact",
+   "sources": [
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
+    "https://www.tribuneindia.com/news/schools/the-hanging-pillar-of%C2%A0-veerabhadra-temple-114744"
+   ],
+   "quote": "An inscription on the inside of the outer wall to the left of the main entrance records that it was constructed in A. D. 1538 by a \"shroff\" named Virupanna."
+  },
+  {
+   "claim": "The temple was built by two brothers, Virupanna and Veeranna.",
+   "beats": [
+    27,
+    29
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
+    "https://www.tribuneindia.com/news/schools/the-hanging-pillar-of%C2%A0-veerabhadra-temple-114744",
+    "https://www.thehansindia.com/news/cities/vijayawada/lepakshi-on-tentative-list-of-unesco-world-heritage-735679"
+   ],
+   "quote": "built by Virupanna and Veerana, two brothers who were governors under the Vijayanagara Empire"
+  },
+  {
+   "claim": "The builders served under the Vijayanagara king Achyuta Deva Raya.",
+   "beats": [
+    26
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
+    "https://www.outlooktraveller.com/destinations/india/exploring-lepakshi-the-temple-town-famous-for-its-hanging-pillar-and-stunning-murals",
+    "https://www.tribuneindia.com/news/schools/the-hanging-pillar-of%C2%A0-veerabhadra-temple-114744"
+   ],
+   "quote": "Constructed during the reign of Vijayanagara ruler Achyuta Deva Raya in the 16th century"
+  },
+  {
+   "claim": "Virupanna is said to have been the royal treasurer at Penukonda.",
+   "beats": [
+    28
+   ],
+   "status": "fact",
+   "sources": [
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
+    "https://www.tribuneindia.com/news/schools/the-hanging-pillar-of%C2%A0-veerabhadra-temple-114744"
+   ],
+   "quote": "The story goes that this Virupanna was treasurer at Penukonda to king Krishna Deva Raya of Vijayanagar"
+  },
+  {
+   "claim": "Lepakshi lay in the Vijayanagara empire and the temple is in the best Vijayanagara style.",
+   "beats": [
+    23,
+    24,
+    25
+   ],
+   "status": "fact",
+   "sources": [
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
+    "https://www.outlooktraveller.com/destinations/india/exploring-lepakshi-the-temple-town-famous-for-its-hanging-pillar-and-stunning-murals"
+   ],
+   "quote": "The temple, which is a notable erection in the style of the best of the Vijayanagar architecture, is built on a low rocky hill."
+  },
+  {
+   "claim": "The temple stands on a tortoise-shaped rocky hill called Kurmasailam.",
+   "beats": [
+    31,
+    32
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
+    "https://www.thehansindia.com/news/cities/vijayawada/lepakshi-on-tentative-list-of-unesco-world-heritage-735679",
+    "https://www.tribuneindia.com/news/schools/the-hanging-pillar-of%C2%A0-veerabhadra-temple-114744"
+   ],
+   "quote": "Built on a tortoise shaped rocky hill called Kurmasailam"
+  },
+  {
+   "claim": "The temple is dedicated to Veerabhadra, a fierce form of Shiva.",
+   "beats": [
+    34,
+    35
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
+    "https://www.tribuneindia.com/news/schools/the-hanging-pillar-of%C2%A0-veerabhadra-temple-114744"
+   ],
+   "quote": "Veerabhadra is an extremely fierce and frightening form of Lord Shiva."
+  },
+  {
+   "claim": "Lepakshi is a village in the old Anantapur district, about 15 km (nine miles) from Hindupur.",
+   "beats": [
+    7,
+    8
+   ],
+   "status": "fact",
+   "sources": [
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
+    "https://www.incredibleindia.gov.in/en/rural-tourism/lepakshi"
+   ],
+   "quote": "A small agricultural village with a population of 2,376, lying nine miles east of Hindupur."
+  },
+  {
+   "claim": "The temple has a natya mandapa (dance hall), an ardha mandapa and the sanctum.",
+   "beats": [
+    37,
+    38,
+    46
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
+    "https://www.outlooktraveller.com/destinations/india/exploring-lepakshi-the-temple-town-famous-for-its-hanging-pillar-and-stunning-murals"
+   ],
+   "quote": "One of the most striking sections of the temple is the Natya Mandapa, or dance pavilion."
+  },
+  {
+   "claim": "The great hall stands on more than sixty carved pillars (66 per the 1905 gazetteer).",
+   "beats": [
+    39,
+    40
+   ],
+   "status": "fact",
+   "sources": [
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
+    "https://www.thehansindia.com/news/cities/vijayawada/lepakshi-on-tentative-list-of-unesco-world-heritage-735679"
+   ],
+   "quote": "It is supported on sixty-six excellently sculptured pillars"
+  },
+  {
+   "claim": "The hall's roof is covered with life-size paintings of scenes from the Mahabharata, Ramayana and Puranas.",
+   "beats": [
+    41,
+    43,
+    44,
+    45
+   ],
+   "status": "fact",
+   "sources": [
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
+    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
+    "https://www.outlooktraveller.com/destinations/india/exploring-lepakshi-the-temple-town-famous-for-its-hanging-pillar-and-stunning-murals"
+   ],
+   "quote": "the numerous life-size paintings of scenes out of the Mahabharata, the Ramayana and the Puranas with which the whole of the roof is covered"
+  },
+  {
+   "claim": "The ceiling murals are counted among the finest Vijayanagara paintings.",
+   "beats": [
+    42
+   ],
+   "status": "fact",
+   "sources": [
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
+    "https://www.outlooktraveller.com/destinations/india/exploring-lepakshi-the-temple-town-famous-for-its-hanging-pillar-and-stunning-murals"
+   ],
+   "quote": "They exhibit wonderful mastery over the arts of drawing and colouring."
+  },
+  {
+   "claim": "Devotees slide a cloth through the small gap under the hanging pillar.",
+   "beats": [
+    1,
+    49,
+    50,
+    51,
+    52
+   ],
+   "status": "fact",
+   "sources": [
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
+    "https://www.outlooktraveller.com/destinations/india/exploring-lepakshi-the-temple-town-famous-for-its-hanging-pillar-and-stunning-murals",
+    "https://www.thehansindia.com/news/cities/vijayawada/lepakshi-on-tentative-list-of-unesco-world-heritage-735679"
+   ],
+   "quote": "Visitors often demonstrate the feature by sliding a piece of cloth or paper underneath it."
+  },
+  {
+   "claim": "The pillar does not touch the floor at all (popular claim); the 1905 gazetteer records that one corner rests on the floor.",
+   "beats": [
+    0,
+    99,
+    100,
+    101
+   ],
+   "status": "debunked",
+   "sources": [
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
+    "https://www.outlooktraveller.com/destinations/india/exploring-lepakshi-the-temple-town-famous-for-its-hanging-pillar-and-stunning-murals"
+   ],
+   "quote": "They now admit that one corner of each rests on the flooring"
+  },
+  {
+   "claim": "A European engineer is said to have disturbed the pillar while trying to find out how it hung.",
+   "beats": [
+    57,
+    58,
+    59,
+    60,
+    61
+   ],
+   "status": "legend",
+   "sources": [
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt"
+   ],
+   "quote": "allege that this is because a European engineer, who was examining them to see how they were suspended, injured them in the course of his experiments and caused them to sink"
+  },
+  {
+   "claim": "Legend: the name comes from Rama telling the wounded Jatayu 'Le Pakshi' (rise, bird).",
+   "beats": [
+    11,
+    12,
+    16,
+    18,
+    19
+   ],
+   "status": "legend",
+   "sources": [
+    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
+    "https://www.tribuneindia.com/news/schools/the-hanging-pillar-of%C2%A0-veerabhadra-temple-114744",
+    "https://www.outlooktraveller.com/destinations/india/exploring-lepakshi-the-temple-town-famous-for-its-hanging-pillar-and-stunning-murals"
+   ],
+   "quote": "Rama is said to have commanded the bird to rise: 'Le pakshi (Rise, bird)' in Telugu, hence the name of the village and temple."
+  },
+  {
+   "claim": "Legend: a large footprint on the rock is believed to be Sita's.",
+   "beats": [
+    20
+   ],
+   "status": "legend",
+   "sources": [
+    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
+    "https://www.outlooktraveller.com/destinations/india/exploring-lepakshi-the-temple-town-famous-for-its-hanging-pillar-and-stunning-murals"
+   ],
+   "quote": "the giant footprint carved into the temple floor, traditionally believed to belong to Sita"
+  },
+  {
+   "claim": "The monolithic Nandi is about 15 ft high and 27 ft long, carved from one stone, a short way from the temple.",
+   "beats": [
+    68,
+    69,
+    70,
+    71
+   ],
+   "status": "fact",
+   "sources": [
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
+    "https://www.outlooktraveller.com/destinations/india/exploring-lepakshi-the-temple-town-famous-for-its-hanging-pillar-and-stunning-murals"
+   ],
+   "quote": "It is a remarkable piece of work, being about fifteen feet high, some twenty-seven in length and finished with great care."
+  },
+  {
+   "claim": "The Lepakshi Nandi is one of the largest monolithic Nandis in India.",
+   "beats": [
+    72
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
+    "https://www.thehansindia.com/news/cities/vijayawada/lepakshi-on-tentative-list-of-unesco-world-heritage-735679"
+   ],
+   "quote": "Basavanna which is the largest monolithic sculpture of a Nandi (bull)"
+  },
+  {
+   "claim": "South of the main shrine is a huge naga-linga sheltered by a seven-headed cobra cut out of the rock.",
+   "beats": [
+    74,
+    75,
+    76,
+    77,
+    78
+   ],
+   "status": "fact",
+   "sources": [
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
+    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
+    "https://www.outlooktraveller.com/destinations/india/exploring-lepakshi-the-temple-town-famous-for-its-hanging-pillar-and-stunning-murals"
+   ],
+   "quote": "To the south of the main shrine is a huge nagalingam shrouded by a great seven-headed cobra cut out of the rock"
+  },
+  {
+   "claim": "Legend: the naga-linga was carved while the sculptor's mother was cooking his meal.",
+   "beats": [
+    79,
+    80,
+    81
+   ],
+   "status": "legend",
+   "sources": [
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt"
+   ],
+   "quote": "the local legend says that the lingam, base and all, was cut out by a workman while his mother was making his meals ready"
+  },
+  {
+   "claim": "Legend: Virupanna was ordered blinded for spending treasury money; two dark stains on the wall are said to be from his eyes and once 'sweated blood'.",
+   "beats": [
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90
+   ],
+   "status": "legend",
+   "sources": [
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
+    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
+    "https://www.tribuneindia.com/news/schools/the-hanging-pillar-of%C2%A0-veerabhadra-temple-114744"
+   ],
+   "quote": "two dark stains are shown upon the wall near the kalyana-mantapam which are said to be the marks made by his eyes"
+  },
+  {
+   "claim": "The kalyana mandapa was never finished and has no roof.",
+   "beats": [
+    91,
+    92,
+    93,
+    94,
+    95
+   ],
+   "status": "fact",
+   "sources": [
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
+    "https://www.tribuneindia.com/news/schools/the-hanging-pillar-of%C2%A0-veerabhadra-temple-114744",
+    "https://www.outlooktraveller.com/destinations/india/exploring-lepakshi-the-temple-town-famous-for-its-hanging-pillar-and-stunning-murals"
+   ],
+   "quote": "the work was stopped abruptly and the kalyana-mantapam remains unfinished."
+  }
+ ]
 }
