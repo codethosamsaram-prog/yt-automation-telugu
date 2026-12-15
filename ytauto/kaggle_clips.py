@@ -45,7 +45,7 @@ def state() -> str:
     return (r.stdout + r.stderr).strip()
 
 
-def start(hours: float) -> int:
+def start(hours: float, force: bool = False) -> int:
     if not gpu_pull._key():
         print("[kaggle-clips] GPU_SECRET is not set")
         return 1
@@ -56,7 +56,7 @@ def start(hours: float) -> int:
     st = state().lower()
     if "sslerror" in st or "max retries" in st:          # flaky network: ask once more before pushing
         st = state().lower()
-    if any(f"kernelworkerstatus.{k}" in st for k in ("running", "queued")):
+    if not force and any(f"kernelworkerstatus.{k}" in st for k in ("running", "queued")):
         print(f"[kaggle-clips] worker already busy ({st[-60:]}); {n} clips pending")
         return 0
     src = (KERNEL.read_text(encoding="utf-8").replace("__SITE__", gpu_pull._site())
@@ -101,5 +101,6 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["start", "status"])
     ap.add_argument("--hours", type=float, default=11.3)
+    ap.add_argument("--force", action="store_true", help="push a new version even if one is queued (e.g. after a key change)")
     a = ap.parse_args()
-    sys.exit(start(a.hours) if a.cmd == "start" else status())
+    sys.exit(start(a.hours, a.force) if a.cmd == "start" else status())
