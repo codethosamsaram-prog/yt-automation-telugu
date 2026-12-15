@@ -84,9 +84,20 @@ def topics(path: Path) -> None:
         f"<li style='margin-bottom:12px'><b style='font-size:17px'>{html.escape(t.get('title_te', ''))}</b><br>"
         f"{html.escape(t.get('title_en', ''))}<br><span style='color:#666;font-size:14px'>{html.escape(t.get('why', ''))}</span></li>"
         for t in data.get("topics", []))
-    send(f"🗳️ Pick today's topic ({len(data.get('topics', []))} ideas)",
-         f"<h2>Which story should we make today?</h2><ol style='padding-left:20px'>{rows}</ol>"
-         f"<p>Tap below to choose one, or write your own topic and notes. "
+    ready = []          # owner 2026-12-15: the ready queued scripts are offered too
+    for f in sorted((path.parent / "queue").glob("*.json")):
+        try:
+            b = json.loads(f.read_text(encoding="utf-8"))
+            ready.append((b.get("queue_order", 99), b.get("title") or b.get("topic") or f.stem))
+        except Exception:  # noqa: BLE001
+            pass
+    ready_html = ("<h3>📦 Ready scripts (fastest)</h3><ul style='padding-left:20px'>" + "".join(
+        f"<li style='margin-bottom:8px'><b>{html.escape(t)}</b></li>" for _, t in sorted(ready)) + "</ul>"
+        "<h3>💡 New ideas</h3>") if ready else ""
+    send(f"🗳️ Pick today's topic ({len(ready)} ready + {len(data.get('topics', []))} ideas)" if ready
+         else f"🗳️ Pick today's topic ({len(data.get('topics', []))} ideas)",
+         f"<h2>Which story should we make today?</h2>{ready_html}<ol style='padding-left:20px'>{rows}</ol>"
+         f"<p>Tap below to choose a ready script or an idea, or write your own topic and notes. "
          f"The script is written only after you choose.</p>"
          f"<p>{_button(pick_link(day), '🗳️ Choose a topic', '#30A46C')}</p>")
 

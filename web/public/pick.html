@@ -26,6 +26,8 @@
   button:disabled { background:var(--line); color:var(--dim); }
   .msg { text-align:center; padding:40px 12px; font-size:18px; line-height:1.5; }
   .note { color:var(--dim); font-size:13px; margin-top:6px; }
+  h2 { font-size:16px; margin:22px 0 4px; } .h2sub { color:var(--dim); font-size:13px; margin:0 0 10px; }
+  .ready { color:var(--green); border-color:#2b5c42; }
 </style>
 </head>
 <body>
@@ -45,7 +47,20 @@ async function load() {
   const ch = j.choice;
   app.innerHTML = `
     <h1>Pick today's topic</h1>
-    <p class="sub">Tap one idea, or write your own below. The script is written only after you choose.</p>
+    <p class="sub">Tap a ready script or a new idea, or write your own topic below. Nothing is made until you choose.</p>
+    ${(j.queued || []).length ? `<h2>📦 Ready scripts</h2>
+      <p class="h2sub">Already written; their video clips may be made already. Fastest to record.</p>
+      ${j.queued.map((t) => `
+      <div class="t" data-q="${esc(t.slug)}">
+        <div class="te">${esc(t.title_te)}</div>
+        <div class="en">${esc(t.title_en)}</div>
+        <span class="tag ready">ready script</span>
+        ${t.category ? `<span class="tag">${esc(t.category)}</span>` : ""}
+        <span class="tag">${t.beats} lines</span>
+        <span class="tag">${t.checked ? "sources checked" : "sources get checked first"}</span>
+      </div>`).join("")}
+      <h2>💡 New ideas</h2>
+      <p class="h2sub">Written fresh after you choose.</p>` : ""}
     ${j.topics.map((t, i) => `
       <div class="t" data-i="${i}">
         <div class="te">${esc(t.title_te)}</div>
@@ -65,17 +80,19 @@ async function load() {
                           go.textContent = custom.value.trim() ? "Use my topic" : "Choose this topic"; };
   app.querySelectorAll(".t").forEach((el) => el.onclick = () => {
     app.querySelectorAll(".t").forEach((x) => x.classList.remove("sel"));
-    el.classList.add("sel"); sel = +el.dataset.i; custom.value = ""; refresh();
+    el.classList.add("sel"); sel = el.dataset.q ? { queued: el.dataset.q } : { pick: +el.dataset.i };
+    custom.value = ""; refresh();
   });
   custom.oninput = () => { if (custom.value.trim()) { sel = null; app.querySelectorAll(".t").forEach((x) => x.classList.remove("sel")); } refresh(); };
   go.onclick = async () => {
     go.disabled = true; go.textContent = "Saving…";
-    const body = custom.value.trim() ? { custom: custom.value.trim() } : { pick: sel };
+    const body = custom.value.trim() ? { custom: custom.value.trim() } : { ...sel };
     body.notes = document.getElementById("notes").value;
     const r = await fetch(api, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
     const j = await r.json().catch(() => ({}));
     if (!r.ok) { go.disabled = false; go.textContent = "Try again"; return alert(j.error || "Something went wrong"); }
-    done("✅ Got it!<br>The script will be written on the next run, and you'll get the recording email.");
+    done(body.queued ? "✅ Got it!<br>That ready script will be released on the next run (sources checked first), and you'll get the recording email."
+                     : "✅ Got it!<br>The script will be written on the next run, and you'll get the recording email.");
   };
 }
 load().catch(() => done("Couldn't load. Check your connection and open the link again."));

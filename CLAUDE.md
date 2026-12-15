@@ -18,19 +18,15 @@ choose the topic or write a script before he has chosen). `<date>` = the EVENING
 still belongs to the evening before). Each run, check the
 files in `boards/` and do exactly ONE of these phases:
 
-**Phase 0: release a queued script** (owner 2026-11-30; checked FIRST). `boards/queue/*.json` holds scripts written
-ahead of time, whose clips the college GPU already made in one long session. If `boards/<date>.json` doesn't exist and
-the queue has a script: take the lowest `queue_order` whose `"category"` differs from the newest `boards/<date>.json`'s
-category (TOPIC MIX: never two in a row; if every queued script has that same category, take the lowest anyway),
-`git mv boards/queue/<slug>.json boards/<date>.json` (it keeps `"clip_board": "<slug>"`, so its clips are found), check
-`python -m ytauto.writer boards/<date>.json` (history check included), commit "board: <date> <topic> (from queue)",
-push. That push renders it. **Stop** (no topic email that evening).
+**No automatic release (owner 2026-12-15).** `boards/queue/*.json` holds ready scripts written ahead of time (their
+clips get made early on the Kaggle GPU). They are NEVER released on their own: the owner chooses each day between the
+ready scripts, the 5 new ideas and his own topic on the pick page (`web/public/pick.html` lists the queue for him).
 
 **Queue writer** (a one-off writer told to "write a QUEUED script on <topic>"): same rules as Phase B, but write
 `boards/queue/<slug>.json` with top-level `"clip_board": "<slug>"` and `"queue_order": <n>`, validate, commit, push
 (`.github/workflows/clipqueue.yml` posts its clips to the GPU queue). Never write boards/<date>.json.
 
-**Phase A: propose topics** (no `boards/<date>.topics.json` yet, queue empty)
+**Phase A: propose topics** (no `boards/<date>.topics.json` yet; ALWAYS, even when the queue has scripts)
 1. Do steps 0-1 below (research), plus what's trending TODAY (owner's request 2026-11-28):
    - `python -m ytauto.trends`: Google Trends India, Telugu Google News, YouTube's India trending chart, most-read
      Telugu + India Wikipedia pages (digest printed, saved to data/trends.json).
@@ -54,7 +50,12 @@ push. That push renders it. **Stop** (no topic email that evening).
    "Pick today's topic" link (`web/public/pick.html`). **Stop.** Do not write a script.
 
 **Phase B: write the script** (`boards/<date>.choice.json` exists, `boards/<date>.json` doesn't)
-1. Read the choice: `{"pick": <index>, "topic": {...}}` (one of your ideas) or `{"custom": "<his own topic>"}`,
+0. **He chose a READY script** (`{"queued": "<slug>", "notes"?}`): `git mv boards/queue/<slug>.json boards/<date>.json`
+   (keeps `"clip_board": "<slug>"`, so its clips are found). If it has under 15 `claims` or fails
+   `python -m ytauto.writer boards/<date>.json`, do the PROOF RULES audit first (fetch the sources yourself, cut or relabel
+   what can't be proved, keep `narration_roman` in step) and apply his notes. Commit "board: <date> <topic> (from queue,
+   owner's pick)", push (that push emails him the recorder link), **stop**. Skip steps 1-3.
+1. Otherwise read the choice: `{"pick": <index>, "topic": {...}}` (one of your ideas) or `{"custom": "<his own topic>"}`,
    plus optional `"notes"` (his angle, facts to include, things to avoid). **Follow his notes.** For a custom topic,
    research it with step 2 (facts) first; if it can't be sourced, write the best documented angle on it.
 2. Do steps 2-3 below, but write the storyboard to **`boards/<date>.json`** (not `output/`), with
