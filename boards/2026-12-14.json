@@ -600,7 +600,16 @@
       "details": "torn feathers drifting, the bird's head lowered, the sky orange",
       "avoid": "blood, gore"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "clip": {
+      "t0": "the giant wounded bird glides down out of the orange dusk sky toward the bare granite hilltop, one wing dragging.",
+      "t1": "it lands heavily on the rock; a cloud of dust bursts up around its talons and loose feathers swirl.",
+      "t2": "the bird lowers its head and folds its wings as the dust settles and drifts away in the wind.",
+      "camera": "wide static shot, a slight push in as it lands",
+      "physics": "heavy body, real dust burst on impact, feathers drift slowly; the hill and sky stay still; no blood",
+      "sound": "wind, the deep thump of the landing, a mythic low choir"
+     },
+     "clip_from": "text"
     }
    ]
   },
@@ -835,7 +844,16 @@
       "details": "a saffron banner, dust behind the horse, palmyra palms",
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
      },
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "clip": {
+      "t0": "a Vijayanagara horseman rides in from the left across the red-soil road, saffron banner streaming.",
+      "t1": "the horse gallops past the granite boulder hills, hooves kicking up a trail of red dust.",
+      "t2": "he rides on toward the right of frame, the dust hanging in the warm air behind him.",
+      "camera": "wide tracking shot moving with the rider, left to right",
+      "physics": "natural horse gallop, banner and turban cloth flap in the wind, dust rises and drifts; the hills stay still",
+      "sound": "galloping hooves, wind, a distant war drum"
+     },
+     "clip_from": "text"
     }
    ]
   },

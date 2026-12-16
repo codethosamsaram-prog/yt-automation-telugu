@@ -224,7 +224,16 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "pan_right",
-     "label": "BLACK PAGODA"
+     "label": "BLACK PAGODA",
+     "clip": {
+      "t0": "grey dawn sea; the dark temple stands over the sand dunes far beyond the waves.",
+      "t1": "waves roll in towards the shore and break white in the foreground.",
+      "t2": "a thin band of light opens in the clouds behind the dark temple.",
+      "camera": "slow push in from the sea toward the shore",
+      "physics": "only the waves, clouds and light move; the temple never moves",
+      "sound": "waves, wind, a low ominous drone"
+     },
+     "clip_from": "text"
     }
    ]
   },
@@ -481,7 +490,16 @@
       "details": "decorated elephants, parasols, drummers, banners, a stone temple town behind",
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "clip": {
+      "t0": "a royal procession comes forward along a broad road with decorated elephants in front.",
+      "t1": "the elephants sway as they walk; banners and parasols flutter above the crowd.",
+      "t2": "the procession passes the camera as dust rises gently from the road.",
+      "camera": "low wide shot, slow sideways track",
+      "physics": "heavy natural elephant gait, cloth banners in the wind, dust drifts",
+      "sound": "drums, conch shells, elephant footsteps"
+     },
+     "clip_from": "text"
     }
    ]
   },

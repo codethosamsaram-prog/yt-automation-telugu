@@ -386,7 +386,16 @@
       "details": "a row of dark cave mouths, carved facades, green monsoon grass, a stream",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "clip": {
+      "t0": "darkness over the long basalt cliff; the first orange sunlight touches its top edge.",
+      "t1": "the sunlight slides down the rock face, lighting up the cave openings one by one.",
+      "t2": "the whole cliff glows warm while mist drifts slowly in the valley below.",
+      "camera": "slow wide pan along the cliff, left to right",
+      "physics": "only the light and the mist move; the rock never moves",
+      "sound": "birdsong, a soft low drone"
+     },
+     "clip_from": "text"
     }
    ]
   },
@@ -467,7 +476,16 @@
       "details": "a Buddhist chaitya arch, a Shiva cave pillar hall, a Jain shrine, all in the same dark rock",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
-     "motion": "pan_left"
+     "motion": "pan_left",
+     "clip": {
+      "t0": "a monk in a saffron robe walks past a carved Buddhist cave front, left to right.",
+      "t1": "a priest with a tilak and a white-clad Jain ascetic follow along the same cliff path.",
+      "t2": "the three walk on past different cave fronts as their shadows stretch on the rock.",
+      "camera": "slow tracking shot moving with the walkers",
+      "physics": "natural walking, robes swaying; the carved caves stay still",
+      "sound": "footsteps on stone, a temple bell far away"
+     },
+     "clip_from": "text"
     }
    ]
   },
@@ -518,7 +536,16 @@
       "details": "a stupa being shaped, a Shiva pillar hall, a Jain shrine, all side by side in one rock",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "clip": {
+      "t0": "carvers swing iron chisels and hammers into the rock of three neighbouring caves.",
+      "t1": "chips of basalt fly and fine grey dust puffs out with each blow.",
+      "t2": "the dust drifts in the sunlight as they keep working in rhythm.",
+      "camera": "medium wide static shot, slight push in",
+      "physics": "real hammer strikes, flying stone chips, dust hangs in the light",
+      "sound": "the clink of chisels on stone, echoes"
+     },
+     "clip_from": "text"
     }
    ]
   },

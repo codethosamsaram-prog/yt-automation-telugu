@@ -76,12 +76,12 @@ class Shot(BaseModel):
     quote: str = Field(default="", max_length=80, description="Optional on-screen quote card (a real, sourced quote).")
     inset: Inset | None = Field(default=None, description="Optional real archive photo that pops in as evidence.")
     video: bool = Field(default=False, description=(
-        "Hero clip: animate this shot's AI image into a real video clip (ytauto/clips.py). 25-30 per video (the college "
+        "Hero clip: animate this shot's AI image into a real video clip (ytauto/clips.py). 25+ per video, owner 2026-12-16 (the Kaggle "
         "GPU makes them all; the free cloud GPUs only make the 'hero' ones). Falls back to the animated photo."))
     still: Still | None = Field(default=None, description="PREFERRED over a hand-written 'prompt': structured fields "
                                 "that become the detailed 11-line still prompt.")
     clip: Clip | None = Field(default=None, description="Makes this shot a video clip (sets video: true) and becomes the "
-                              "13-line video_prompt. 20-25 per video.")
+                              "13-line video_prompt. 25+ per video (owner 2026-12-16).")
     video_prompt: str = Field(default="", max_length=2000, description=(
         "REQUIRED on every video: true shot. The MOTION prompt for the clip model, 10+ lines in English: what moves "
         "and how over the 3-5 s (the exact physical action the narration describes), each person's age/face/Indian "
@@ -325,7 +325,7 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     n_clip, n_hero = sum(sh.video for sh in shots), sum(sh.video and sh.hero for sh in shots)
     lo, hi = lim["clips"]
     if not lo <= n_clip <= hi:
-        problems.append(f"{n_clip} video clips, need {lo}-{hi} (owner's rule: 20-25 per full video)")
+        problems.append(f"{n_clip} video clips, need {lo}-{hi} (owner's rule 2026-12-16: at least 25 per full video)")
     if n_clip and not min(lim["hero"][0], n_clip) <= n_hero <= lim["hero"][1]:
         problems.append(f"{n_hero} hero clips, need {lim['hero'][0]}-{lim['hero'][1]}")
     for i, b in enumerate(sb.beats):

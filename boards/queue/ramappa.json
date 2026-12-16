@@ -390,7 +390,16 @@
       "details": "palm trees, paddy fields, a bullock cart, red-earth road",
       "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
      },
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "clip": {
+      "t0": "the camera moves along a quiet country road between paddy fields and green wooded hills.",
+      "t1": "morning mist lifts off the fields; a few birds fly across the road.",
+      "t2": "the stone tower of the temple appears above the trees ahead.",
+      "camera": "slow forward dolly along the road",
+      "physics": "mist and birds move; the hills and temple stay still",
+      "sound": "birds, a light breeze, a soft flute"
+     },
+     "clip_from": "text"
     }
    ]
   },
@@ -466,7 +475,16 @@
       "details": "a silk saree tied for riding, a sword, gold jewellery, the stone torana behind",
       "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
      },
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "clip": {
+      "t0": "the stone gateway of Warangal; a young princess in armour rides out on horseback.",
+      "t1": "her horse trots forward, its hooves raising dust; her cloth sash streams behind her.",
+      "t2": "she rides past the camera, proud and calm, and the dust settles.",
+      "camera": "low wide tracking shot",
+      "physics": "natural horse trot, cloth moving in the wind, dust rising; the gateway stays still",
+      "sound": "hooves on stone, wind, a war drum"
+     },
+     "clip_from": "text"
     }
    ]
   },

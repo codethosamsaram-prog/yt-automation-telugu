@@ -139,7 +139,7 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
 1. **Length: 10+ minutes, always.** 950-1,250 Telugu words, 80-110 beats, 5-7 chapters (the writer refuses less).
 2. **Full details of the subject.** Cover it completely: origin/legend, history, names and meanings, the people
    who run it, unusual facts, the main event minute by minute, aftermath, open mystery. Every fact sourced.
-3. **20-25 AI video clips per video** (6-8 of them `hero`), made on the college A6000. The writer refuses other counts.
+3. **At least 25 AI video clips per video** (owner 2026-12-16; 25-32, 6-8 of them `hero`), made on the Kaggle GPU worker. The writer refuses fewer.
 4. **Everything else = detailed AI images + real photos.** Aim for ~20-30 real archive photos (look at the contact
    sheets and set `pick`), the rest AI stills.
 5. **No captions on real photos.** No `label` on a real-photo shot, no `inset.label` (the renderer drops them anyway).
@@ -271,7 +271,7 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
 - Ending: resolve the main question, leave one open mystery, one closing thought, then ONE identity-based subscribe
   line ("ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం సబ్‌స్క్రైబ్ చేసుకోండి"), never "like, share, subscribe". Single-part videos
   only (owner, 2026-11-28): no "Episode 2", no series promises. Never ask to subscribe mid-video.
-- **Hero clips:** give a `clip` to 20-25 AI shots (owner 2026-11-30; owner, 2026-11-28: the college A6000 makes
+- **Hero clips:** give a `clip` to 25-32 AI shots (owner 2026-12-16: minimum 25; owner, 2026-11-28: the college A6000 makes
   them, `gpu_worker/`), spread through the whole video, and ALSO `"hero": true` on the 6-8 most important of them
   (beat 0 + the biggest reveals + the ending). When the college GPU is offline, only the `hero` ones are animated on the
   free cloud GPUs. The shot's AI image is animated into a real video clip (`ytauto/clips.py`). Pick shots with clear motion in the words (water rushing, a crowd

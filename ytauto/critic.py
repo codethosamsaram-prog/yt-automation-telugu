@@ -129,9 +129,10 @@ def measure(props: dict, board: dict, qa: dict) -> tuple[dict, list[dict]]:
     # T6 clips rendered
     vids = sum(1 for t in content for sh in t["shots"] if _vid(sh))
     wanted = sum(1 for b in board.get("beats", []) for sh in (b.get("shots") or []) if "clip" in sh or sh.get("video"))
-    m["T6"] = {"pass": 20 <= vids <= 30, "rendered": vids, "planned": wanted}
+    m["T6"] = {"pass": vids >= 25,   # owner 2026-12-16: minimum 25 clips
+                "rendered": vids, "planned": wanted}
     if not m["T6"]["pass"]:
-        gaps.append(_gap("T6", "high", f"only {vids}/{wanted} planned clips rendered (target 20-25)", m["T6"],
+        gaps.append(_gap("T6", "high", f"only {vids}/{wanted} planned clips rendered (target 25+)", m["T6"],
                          "start the clip worker earlier (queue scripts days ahead), check Kaggle quota, "
                          "lower steps/frames to fit 30 GPU h/week", "ytauto/kaggle_clips.py, gpu_worker/kaggle_kernel.py"))
 
