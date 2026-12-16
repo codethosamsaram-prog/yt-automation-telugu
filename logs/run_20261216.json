@@ -1,0 +1,255 @@
+{
+  "date": "20261216",
+  "started": "2026-12-16T12:27:45+05:30",
+  "events": [
+    {
+      "t": "2026-12-16T12:27:45+05:30",
+      "step": "validate",
+      "msg": "105 beats, 969 words, visuals {'ai_video': 0, 'ai_image': 105, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-12-16T12:27:45+05:30",
+      "step": "validate",
+      "msg": "warning: 0/100 shots are real photos; aim for 40-50% real, rest AI scenes"
+    },
+    {
+      "t": "2026-12-16T12:27:45+05:30",
+      "step": "validate",
+      "msg": "warning: no callout cards: add 'callout' to the key stat/hook beats"
+    },
+    {
+      "t": "2026-12-16T12:31:33+05:30",
+      "step": "clips",
+      "msg": "uploaded 23 first-frame images for image+text clips"
+    },
+    {
+      "t": "2026-12-16T12:31:34+05:30",
+      "step": "clips",
+      "msg": "posted 23 clip jobs for the college GPU (board lepakshi)"
+    },
+    {
+      "t": "2026-12-16T12:31:34+05:30",
+      "step": "clips",
+      "msg": "college GPU: 0/23 clips ready after 0 min"
+    },
+    {
+      "t": "2026-12-16T15:02:13+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 0/23 clips"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "scenes",
+      "msg": "beat 0: ltx/owner: daily GPU quota used up; wan22/owner: daily GPU quota used up"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "scenes",
+      "msg": "beat 1: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "scenes",
+      "msg": "beat 6: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "scenes",
+      "msg": "beat 14: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "scenes",
+      "msg": "beat 18: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "scenes",
+      "msg": "beat 28: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "scenes",
+      "msg": "beat 33: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "scenes",
+      "msg": "beat 36: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "scenes",
+      "msg": "beat 39: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "scenes",
+      "msg": "beat 47: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "scenes",
+      "msg": "beat 51: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "scenes",
+      "msg": "beat 58: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "scenes",
+      "msg": "beat 77: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "scenes",
+      "msg": "beat 85: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "scenes",
+      "msg": "beat 86: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "scenes",
+      "msg": "beat 100: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 105/105 beats"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "motion",
+      "msg": "111 scenes: story=100, photo=0, map=1, document=1, checklist=3, split=0, chapter=6; AI shots {'generated': 77, 'cached': 123, 'failed': 0, 'providers': {'cf#0': 77, 'cf-flux2-klein': 77}}; hero clips {'made': 0, 'cached': 0, 'failed': 8, 'by': {}}"
+    },
+    {
+      "t": "2026-12-16T15:02:15+05:30",
+      "step": "music",
+      "msg": "krishna_flute (krishna_flute.wav), volume 0.19, duck 0.5"
+    },
+    {
+      "t": "2026-12-16T16:08:56+05:30",
+      "step": "render",
+      "msg": "motion engine: 111 scenes, 135.8 MB, 1 archive credits, 100 AI images"
+    },
+    {
+      "t": "2026-12-16T16:09:43+05:30",
+      "step": "thumbnail",
+      "msg": "thumbnail.jpg 114 KB, cut-out, text 'గాల్లో స్తంభం?!'"
+    },
+    {
+      "t": "2026-12-16T16:09:48+05:30",
+      "step": "thumbnail",
+      "msg": "thumb_b.jpg 191 KB, classic, text '70లో ఒక్కటి నేలను తాకదు!'"
+    },
+    {
+      "t": "2026-12-16T16:09:51+05:30",
+      "step": "thumbnail",
+      "msg": "thumb_c.jpg 232 KB, classic, text 'గోడపై కళ్ల మరకలు?'"
+    },
+    {
+      "t": "2026-12-16T16:10:48+05:30",
+      "step": "verify",
+      "msg": "ok: 588.71s, 135.8 MB, mean -17.0 dB",
+      "report": {
+        "duration": 588.71,
+        "size_mb": 135.8,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "1645849"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "191432"
+        },
+        "mean_volume_db": -17.0,
+        "problems": []
+      }
+    },
+    {
+      "t": "2026-12-16T16:11:56+05:30",
+      "step": "qa",
+      "msg": "FAILED: a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=FAIL, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 16.8 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 588.71,
+        "scenes": {
+          "story": 100,
+          "photo": 0,
+          "map": 1,
+          "document": 1,
+          "checklist": 3,
+          "split": 0,
+          "chapter": 6
+        },
+        "checks": {
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 100,
+            "archive_credits": 1,
+            "ai_images": 100
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": false,
+            "frozen_at_s": [
+              "22.933333",
+              "34.633333",
+              "43.466667"
+            ]
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 2.5,
+            "true_peak_dbfs": -2.4
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.3,
+            "music_lufs": -31.1,
+            "voice_over_music_db": 16.8
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": false,
+        "frames": [
+          "qa_frame_1.png @ 49.1s",
+          "qa_frame_2.png @ 147.2s",
+          "qa_frame_3.png @ 245.3s",
+          "qa_frame_4.png @ 343.4s",
+          "qa_frame_5.png @ 441.5s",
+          "qa_frame_6.png @ 539.7s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2026-12-16T16:11:56+05:30",
+      "step": "qa",
+      "msg": "not uploading: fix what output/qa/report.json flags and re-run (see CLAUDE.md, QA loop)"
+    }
+  ],
+  "status": "qa_failed",
+  "topic": "Lepakshi Veerabhadra Temple: the hanging pillar",
+  "title": "ఈ స్తంభం గాల్లో ఎలా వేలాడుతోంది?! | Lepakshi's Hanging Pillar Mystery"
+}
