@@ -1,0 +1,171 @@
+{
+ "board": "lepakshi",
+ "topic": "Lepakshi Veerabhadra Temple: the hanging pillar",
+ "at": "20261216-1825",
+ "run": "49801910241",
+ "commit": "5f21eedd2ff7ce198a9ef141344bf5c5bc2b9a22",
+ "score": 40.0,
+ "metrics": {
+  "T1": {
+   "pass": true,
+   "failed": []
+  },
+  "T2": {
+   "pass": false,
+   "seconds": 599
+  },
+  "T3": {
+   "pass": false,
+   "median_shot_s": 5.63,
+   "long_share": 0.543
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": false,
+   "beat0_clip": true,
+   "proof_at_s": 30.1,
+   "first_chapter_s": 49.2
+  },
+  "T6": {
+   "pass": false,
+   "rendered": 7,
+   "planned": 100
+  },
+  "T7": {
+   "pass": false,
+   "real_share": 0.0
+  },
+  "T8": {
+   "pass": false,
+   "graphics": 5,
+   "longest_gap_beats": 35
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.13,
+   "back_to_back": 0
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 7,
+   "longest_s": 128
+  },
+  "T11": {
+   "pass": false,
+   "skipped": "no GEMINI_API_KEY or no answer"
+  },
+  "T12": {
+   "pass": false,
+   "skipped": "no thumbnail"
+  }
+ },
+ "gaps": [
+  {
+   "target": "T5",
+   "severity": "critical",
+   "gap": "opening misses Promise+Proof+Path",
+   "evidence": {
+    "pass": false,
+    "beat0_clip": true,
+    "proof_at_s": 30.1,
+    "first_chapter_s": 49.2
+   },
+   "next_step": "beat 0 must be a hero clip that rendered (priority in kaggle clip worker); a document/inset before 0:25",
+   "where": "gpu_pull/kaggle_clips priority, CLAUDE.md opening rule"
+  },
+  {
+   "target": "T3",
+   "severity": "high",
+   "gap": "median shot 5.6 s, 54% of shots over 5.5 s",
+   "evidence": {
+    "longest(shot_s, beat)": [
+     [
+      8.3,
+      81
+     ],
+     [
+      8.1,
+      30
+     ],
+     [
+      7.8,
+      15
+     ],
+     [
+      7.7,
+      77
+     ],
+     [
+      7.5,
+      97
+     ]
+    ]
+   },
+   "next_step": "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
+   "where": "CLAUDE.md shots rule, ytauto/writer.py, ytauto/motion_engine.py"
+  },
+  {
+   "target": "T6",
+   "severity": "high",
+   "gap": "only 7/100 planned clips rendered (target 20-25)",
+   "evidence": {
+    "pass": false,
+    "rendered": 7,
+    "planned": 100
+   },
+   "next_step": "start the clip worker earlier (queue scripts days ahead), check Kaggle quota, lower steps/frames to fit 30 GPU h/week",
+   "where": "ytauto/kaggle_clips.py, gpu_worker/kaggle_kernel.py"
+  },
+  {
+   "target": "T2",
+   "severity": "high",
+   "gap": "length 10.0 min outside 10:00-13:30",
+   "evidence": 599,
+   "next_step": "adjust word count / beats in the writer rules (CLAUDE.md), or pause caps in build",
+   "where": "ytauto/writer.py, CLAUDE.md"
+  },
+  {
+   "target": "T8",
+   "severity": "medium",
+   "gap": "5 graphic scenes, longest run without one 35 beats",
+   "evidence": {
+    "pass": false,
+    "graphics": 5,
+    "longest_gap_beats": 35
+   },
+   "next_step": "writer validation: a graphic every 5-9 beats",
+   "where": "ytauto/writer.py"
+  },
+  {
+   "target": "T7",
+   "severity": "medium",
+   "gap": "real photos 0% of shots (target 15-35%)",
+   "evidence": {
+    "pass": false,
+    "real_share": 0.0
+   },
+   "next_step": "writer: pick more/fewer archive shots",
+   "where": "CLAUDE.md, research/build_*_board.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 13% of story beats, 0 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.13,
+    "back_to_back": 0
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "beat 0 must be a hero clip that rendered (priority in kaggle clip worker); a document/inset before 0:25",
+  "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
+  "start the clip worker earlier (queue scripts days ahead), check Kaggle quota, lower steps/frames to fit 30 GPU h/week"
+ ]
+}
