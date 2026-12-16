@@ -79,8 +79,12 @@ PROVIDERS = [("wan22", "zerogpu-aoti/wan2-2-fp8da-aoti-faster", _wan22),
 
 
 def _normalize(src: str, dst: Path) -> float:
-    """Any clip -> 1920x1080, 30 fps, H.264, no audio. Returns its length in seconds."""
+    """Any clip -> 1920x1080, 30 fps, H.264, no audio. Returns its length in seconds.
+    A low-fps AI clip (Wan: 16 fps) is first doubled by RIFE (ytauto/rife.py), so 30 fps shows real in-between
+    frames instead of repeated ones (owner 2026-12-16)."""
     ff = settings.binary("ffmpeg")
+    from . import rife
+    src = rife.smooth(src, dst.with_name(dst.stem + ".rife.mp4"))
     subprocess.run([ff, "-loglevel", "error", "-y", "-i", src, "-an", "-vf",
                     "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p",
                     "-c:v", "libx264", "-preset", "medium", "-crf", "18", str(dst)], check=True)

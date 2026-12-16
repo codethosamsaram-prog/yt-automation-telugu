@@ -8,3 +8,8 @@ scipy>=1.11
 kaggle>=1.7.4.5
 six
 gradio_client>=1.3
+safetensors>=0.4
+huggingface_hub>=0.23
+soundfile>=0.12
+torchaudio
+deepfilternet>=0.5.6

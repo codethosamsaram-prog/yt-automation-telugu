@@ -1,0 +1,71 @@
+# Lab test of new media tools on a GitHub runner (never on the owner's laptop). Run by hand:
+#   gh workflow run labtest.yml -f takes_url="https://.../takes.zip"
+name: labtest
+
+on:
+  workflow_dispatch:
+    inputs:
+      takes_url: { description: "zip of phone takes to denoise", required: false }
+      board: { description: "clip-queue board to take a clip from", default: "2026-12-14" }
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GPU_SECRET: ${{ secrets.GPU_SECRET }}
+      RECORDER_URL: ${{ vars.RECORDER_URL }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - name: Python packages (same as the render)
+        run: pip install -r requirements.txt -r requirements-cloud.txt --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: RIFE on a real Wan clip
+        run: |
+          mkdir -p lab
+          python - <<'EOF'
+          import requests, time, subprocess, json
+          from pathlib import Path
+          from ytauto import gpu_pull, rife, clips
+          done = gpu_pull.status("${{ inputs.board }}").get("done") or {}
+          print("clips done on the board:", len(done))
+          jid, url = next(iter(done.items()))
+          src = Path("lab/clip.mp4"); src.write_bytes(requests.get(url, timeout=120).content)
+          print("source", rife.probe(src))
+          t = time.time(); secs = clips._normalize(str(src), Path("lab/clip.norm.mp4"))
+          print(f"normalize with RIFE: {time.time()-t:.0f}s, {secs:.2f}s long, rife file:", Path("lab/clip.norm.rife.mp4").exists())
+          print("rife out", rife.probe("lab/clip.norm.rife.mp4"))
+          # contact strip: 4 consecutive frames from the middle (2 real + 2 drawn by RIFE)
+          subprocess.run(["ffmpeg","-loglevel","error","-y","-ss","1.5","-i","lab/clip.norm.rife.mp4","-frames:v","1",
+                          "-vf","select='between(n,0,3)',scale=480:-1,tile=4x1","lab/rife_strip.jpg"], check=True)
+          EOF
+      - name: DeepFilterNet on phone takes
+        if: inputs.takes_url != ''
+        run: |
+          python - <<'EOF'
+          import io, zipfile, requests, subprocess, time, re
+          import numpy as np, soundfile as sf
+          from pathlib import Path
+          from ytauto import denoise
+          z = zipfile.ZipFile(io.BytesIO(requests.get("${{ inputs.takes_url }}", timeout=300).content))
+          names = sorted(n for n in z.namelist() if re.search(r"beat_\d+\.", n))[:4]
+          def floor(p):
+              subprocess.run(["ffmpeg","-loglevel","error","-y","-i",str(p),"-ac","1","-ar","48000","lab/tmp.wav"], check=True)
+              x, sr = sf.read("lab/tmp.wav"); f = int(sr*0.05)
+              r = np.sqrt([np.mean(x[i:i+f]**2)+1e-12 for i in range(0, len(x)-f, f)])
+              db = 20*np.log10(r); return round(float(np.percentile(db,10)),1), round(float(np.percentile(db,90)),1), round(len(x)/sr,2)
+          for n in names:
+              src = Path("lab")/Path(n).name; src.write_bytes(z.read(n))
+              for mode in ("deepfilternet","afftdn"):
+                  import os; os.environ["DENOISE"] = mode
+                  dst = Path("lab")/f"{src.stem}.{mode}.wav"; t = time.time()
+                  how = denoise.clean(src, dst)
+                  print(f"{src.name} {how}: {time.time()-t:.1f}s  noise/voice/len before {floor(src)} after {floor(dst)}")
+          EOF
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: lab, path: lab/, retention-days: 3 }

@@ -23,13 +23,13 @@ from pathlib import Path
 
 import requests
 
-from . import human_voice, settings
+from . import denoise, human_voice, settings
 
 
 def clean_zip(data: bytes) -> bytes:
     """Denoise + trim every phone take BEFORE the voice change (a cleaner input converts better, and the converted
     audio must not be denoised afterwards)."""
-    buf = io.BytesIO()
+    buf, used = io.BytesIO(), {}
     with zipfile.ZipFile(io.BytesIO(data)) as z, tempfile.TemporaryDirectory() as tmp, zipfile.ZipFile(buf, "w") as out:
         for name in sorted(z.namelist()):
             m = re.search(r"(beat_\d+)\.(webm|m4a|mp4|wav|ogg|mp3|aac)$", name, re.I)
@@ -37,8 +37,12 @@ def clean_zip(data: bytes) -> bytes:
                 continue
             src, dst = Path(tmp) / Path(name).name, Path(tmp) / f"{m.group(1)}.clean.wav"
             src.write_bytes(z.read(name))
-            human_voice.process(src, dst, denoise=True)
+            dn = Path(tmp) / f"{m.group(1)}.dn.wav"
+            how = denoise.clean(src, dn)              # DeepFilterNet (afftdn if it fails), then trim
+            human_voice.process(dn, dst, denoise=False)
+            used[how] = used.get(how, 0) + 1
             out.write(dst, f"{m.group(1)}.wav")
+    print(f"[takes] denoised before the voice change: {used}")
     return buf.getvalue()
 
 
