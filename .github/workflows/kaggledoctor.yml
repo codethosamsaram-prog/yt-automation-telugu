@@ -1,0 +1,37 @@
+# Kaggle doctor (owner 2026-12-16): every 30 min, remove Kaggle jobs that are stuck (queued > 60 min, or running
+# with no new clip for 90 min, or voice-change jobs the render already gave up on), and start the clip worker
+# whenever clips are waiting, so the GPU is used as soon as Kaggle gives one. See ytauto/kaggle_doctor.py.
+name: kaggle-doctor
+
+on:
+  schedule:
+    - cron: "12,42 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run: { description: "only report", type: boolean, default: false }
+
+concurrency: { group: kaggle-clips, cancel-in-progress: false }
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions: { contents: write, actions: read }
+    env:
+      GPU_SECRET: ${{ secrets.GPU_SECRET }}
+      RECORDER_URL: ${{ vars.RECORDER_URL }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_TOKEN: ${{ secrets.KAGGLE_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt "kaggle>=1.7.4.5" six
+      - run: python -m ytauto.kaggle_doctor ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}
+      - name: Save the doctor log + GPU ledger
+        if: always()
+        run: |
+          git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
+          git add logs/kaggle_doctor.jsonl data/kaggle_doctor.json data/gpu_ledger.json 2>/dev/null
+          git commit -qm "chore(kaggle): doctor" && git pull -q --rebase && git push -q || true
