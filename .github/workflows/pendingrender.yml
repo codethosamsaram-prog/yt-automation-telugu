@@ -1,0 +1,42 @@
+# Owner 2026-12-16: a render that is waiting for Kaggle GPUs, kept on GitHub so the laptop can be off.
+# If data/pending_render.json exists, every 30 min: when fewer than 2 Kaggle GPU kernels are queued/running
+# (Kaggle allows 2 batch sessions) and VOICE_CHANGE is still true, start render.yml with it and delete the file.
+name: pending-render
+
+on:
+  schedule: [{ cron: "*/30 * * * *" }]
+  workflow_dispatch:
+
+concurrency: { group: pending-render, cancel-in-progress: false }
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions: { contents: write, actions: write }
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          if [ -f data/pending_render.json ]; then echo "has=1" >> "$GITHUB_OUTPUT"; else echo "nothing pending"; fi
+      - if: steps.p.outputs.has == '1'
+        run: pip install -q "kaggle>=1.7.4.5" six
+      - if: steps.p.outputs.has == '1'
+        run: |
+          [ "${{ vars.VOICE_CHANGE }}" = "true" ] || { echo "VOICE_CHANGE is not true: never render without voice change"; exit 0; }
+          n=0
+          for k in ytauto-clip-worker ytauto-voice-change ytauto-myvoice-test; do
+            s=$(kaggle kernels status "$KAGGLE_USERNAME/$k" 2>&1 || true); echo "$k: $s"
+            echo "$s" | grep -q -i -E "queued|running" && n=$((n+1))
+          done
+          echo "active GPU kernels: $n"
+          [ $n -lt 2 ] || { echo "no free Kaggle slot yet"; exit 0; }
+          sb=$(jq -r .storyboard data/pending_render.json); url=$(jq -r .takes_url data/pending_render.json)
+          gh workflow run render.yml -f storyboard="$sb" -f takes_url="$url"
+          git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
+          git rm -q data/pending_render.json
+          git commit -qm "pending-render: started render for $sb"
+          git push
