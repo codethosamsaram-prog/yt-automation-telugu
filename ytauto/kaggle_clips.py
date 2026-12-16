@@ -146,7 +146,8 @@ def start(hours: float, force: bool = False) -> int:
         print("[kaggle-clips] not starting: the rest of the week's GPU is kept for the voice change")
         return 0
     src = (KERNEL.read_text(encoding="utf-8").replace("__SITE__", gpu_pull._site())
-           .replace("__KEY__", gpu_pull._key()).replace("__HOURS__", str(hours)))
+           .replace("__KEY__", gpu_pull._key()).replace("__HOURS__", str(hours))
+           .replace("__RIFE_NET__", repr((settings.ROOT / "ytauto" / "rife_net.py").read_text(encoding="utf-8"))))
     with tempfile.TemporaryDirectory() as work:
         kaggle_vc._CWD = work
         kn = Path(work, "kn")

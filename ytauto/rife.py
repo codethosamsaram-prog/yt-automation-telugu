@@ -18,90 +18,24 @@ import sys
 import time
 from pathlib import Path
 
-from . import settings
+from . import rife_net, settings
 
-REPO = "TensorForger/RIFE-safetensors"
 MAX_FPS = 24.0                 # only clips below this are interpolated (AI clips: 16 fps; stock/real video: no)
+# CPU fallback only (the Kaggle worker already smooths its clips on the GPU, so they arrive at 32 fps and are skipped):
+# flow at half resolution (measured 2026-12-16: full quality = 150 s per 5 s clip on the runner), and a time budget
+# per render, so RIFE can never stretch a render; clips past the budget get the old plain resample.
+SCALES = (8, 4, 2) if os.getenv("RIFE_QUALITY", "fast") == "fast" else (4, 2, 1)
+BUDGET_S = float(os.getenv("RIFE_BUDGET_S", "1200"))
+_spent = 0.0
 _model = None
-
-
-def _net():
-    import torch
-    import torch.nn as nn
-    import torch.nn.functional as F
-
-    def conv(i, o, k=3, s=1, p=1, d=1):
-        return nn.Sequential(nn.Conv2d(i, o, k, s, p, d, bias=True), nn.PReLU(o))
-
-    def up(x, s):
-        return F.interpolate(x, scale_factor=s, mode="bilinear", align_corners=False, recompute_scale_factor=False)
-
-    def warp(img, flow):
-        n, _, h, w = flow.shape
-        gx = torch.linspace(-1.0, 1.0, w, device=flow.device, dtype=flow.dtype).view(1, 1, 1, w).expand(n, -1, h, -1)
-        gy = torch.linspace(-1.0, 1.0, h, device=flow.device, dtype=flow.dtype).view(1, 1, h, 1).expand(n, -1, -1, w)
-        flow = torch.cat([flow[:, 0:1] / ((img.shape[3] - 1.0) / 2.0), flow[:, 1:2] / ((img.shape[2] - 1.0) / 2.0)], 1)
-        g = (torch.cat([gx, gy], 1) + flow).permute(0, 2, 3, 1)
-        return F.grid_sample(img, g, mode="bilinear", padding_mode="border", align_corners=True)
-
-    class IFBlock(nn.Module):
-        def __init__(self, cin, c=64):
-            super().__init__()
-            self.conv0 = nn.Sequential(conv(cin, c // 2, 3, 2, 1), conv(c // 2, c, 3, 2, 1))
-            self.convblock0 = nn.Sequential(conv(c, c), conv(c, c))
-            self.convblock1 = nn.Sequential(conv(c, c), conv(c, c))
-            self.convblock2 = nn.Sequential(conv(c, c), conv(c, c))
-            self.convblock3 = nn.Sequential(conv(c, c), conv(c, c))
-            self.conv1 = nn.Sequential(nn.ConvTranspose2d(c, c // 2, 4, 2, 1), nn.PReLU(c // 2),
-                                       nn.ConvTranspose2d(c // 2, 4, 4, 2, 1))
-            self.conv2 = nn.Sequential(nn.ConvTranspose2d(c, c // 2, 4, 2, 1), nn.PReLU(c // 2),
-                                       nn.ConvTranspose2d(c // 2, 1, 4, 2, 1))
-
-        def forward(self, x, flow, scale=1):
-            x = up(x, 1.0 / scale)
-            flow = up(flow, 1.0 / scale) / scale
-            feat = self.conv0(torch.cat((x, flow), 1))
-            feat = self.convblock0(feat) + feat
-            feat = self.convblock1(feat) + feat
-            feat = self.convblock2(feat) + feat
-            feat = self.convblock3(feat) + feat
-            return up(self.conv1(feat), scale) * scale, up(self.conv2(feat), scale)
-
-    class IFNet(nn.Module):
-        def __init__(self):
-            super().__init__()
-            self.block0 = IFBlock(7 + 4, c=90)
-            self.block1 = IFBlock(7 + 4, c=90)
-            self.block2 = IFBlock(7 + 4, c=90)
-            self.block_tea = IFBlock(10 + 4, c=90)   # training-only teacher; kept so the weights load strictly
-
-        def forward(self, x):
-            img0, img1 = x[:, :3], x[:, 3:]
-            flow = x[:, :4] * 0
-            mask = x[:, :1] * 0
-            w0, w1 = img0, img1
-            for blk, scale in zip((self.block0, self.block1, self.block2), (4, 2, 1)):
-                f0, m0 = blk(torch.cat((w0, w1, mask), 1), flow, scale=scale)
-                f1, m1 = blk(torch.cat((w1, w0, -mask), 1), torch.cat((flow[:, 2:4], flow[:, :2]), 1), scale=scale)
-                flow = flow + (f0 + torch.cat((f1[:, 2:4], f1[:, :2]), 1)) / 2
-                mask = mask + (m0 - m1) / 2
-                w0, w1 = warp(img0, flow[:, :2]), warp(img1, flow[:, 2:4])
-            m = torch.sigmoid(mask)
-            return w0 * m + w1 * (1 - m)
-
-    return IFNet()
 
 
 def model():
     global _model
     if _model is None:
         import torch
-        from huggingface_hub import hf_hub_download
-        from safetensors.torch import load_file
         torch.set_num_threads(os.cpu_count() or 2)
-        net = _net()
-        net.load_state_dict(load_file(hf_hub_download(REPO, "flownet.safetensors")))
-        _model = net.eval()
+        _model = rife_net.load("cpu")
     return _model
 
 
@@ -141,12 +75,14 @@ def interpolate(src: str | Path, dst: str | Path) -> float:
             if k + 1 == len(frames):
                 break
             nxt = tens(frames[k + 1])
-            mid = net(torch.cat([prev, nxt], 1))[0, :, :h, :w]
+            mid = net(torch.cat([prev, nxt], 1), SCALES)[0, :, :h, :w]
             enc.stdin.write((mid.clamp(0, 1) * 255).round().byte().permute(1, 2, 0).numpy().tobytes())
             prev = nxt
     enc.stdin.close()
     if enc.wait():
         raise RuntimeError("ffmpeg failed writing the interpolated clip")
+    global _spent
+    _spent += time.time() - t0
     print(f"[rife] {Path(src).name}: {len(frames)} -> {2 * len(frames) - 1} frames, {fps:g} -> {2 * fps:g} fps, "
           f"{time.time() - t0:.0f}s", flush=True)
     return fps * 2
@@ -162,6 +98,9 @@ def smooth(src: str | Path, dst: str | Path) -> str:
         if d.exists() and d.stat().st_size > 10_000 and d.stat().st_mtime >= Path(src).stat().st_mtime:
             return str(d)                       # made on an earlier render (cache/ is kept between runs)
         if probe(src)[2] >= MAX_FPS:
+            return str(src)
+        if _spent > BUDGET_S:
+            print(f"[rife] budget of {BUDGET_S:.0f}s used: {Path(src).name} keeps the plain resample", flush=True)
             return str(src)
         interpolate(src, dst)
         return str(dst)

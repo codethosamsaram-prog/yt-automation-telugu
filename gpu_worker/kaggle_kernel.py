@@ -32,6 +32,7 @@ TMP = "/tmp/clips"
 START = time.time()
 END = START + HOURS * 3600
 MID = "Wan-AI/Wan2.1-VACE-1.3B-diffusers"
+RIFE_NET = __RIFE_NET__             # ytauto/rife_net.py source, filled in by ytauto/kaggle_clips.py
 
 
 def log(*a):
@@ -64,6 +65,25 @@ pipe.scheduler = UniPCMultistepScheduler.from_config(pipe.scheduler.config, flow
 pipe.to("cuda"); pipe.vae.enable_tiling()
 log("loaded", torch.cuda.get_device_name(0))
 w, h, fps = 832, 480, 16
+try:   # RIFE (owner 2026-12-16): 16 -> 32 fps of real in-between frames, a few seconds per clip on the T4
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import rife_net
+    rife = rife_net.load("cuda")
+except Exception:
+    traceback.print_exc(); rife = None; log("RIFE unavailable: clips stay 16 fps")
+
+def smooth(frames):
+    """frames (n, h, w, 3) floats 0-1 -> 2n-1 frames with a RIFE frame between every pair."""
+    import numpy as np
+    x = torch.from_numpy(np.stack(frames)).permute(0, 3, 1, 2).float().cuda()
+    ph, pw = (32 - h % 32) % 32, (32 - w % 32) % 32
+    x = torch.nn.functional.pad(x, (0, pw, 0, ph), mode="replicate")
+    out = []
+    with torch.inference_mode():
+        for k in range(len(x) - 1):
+            out += [x[k], rife(torch.stack([x[k], x[k + 1]]).reshape(1, 6, *x.shape[2:]))[0].clamp(0, 1)]
+        out.append(x[-1])
+    return [f[:, :h, :w].permute(1, 2, 0).cpu().numpy() for f in out]
 times = []
 
 def first_frame(url):
@@ -109,7 +129,13 @@ for j in jobs:
                 traceback.print_exc(); log(j["id"], "first frame unreadable: making it from text")
         fr = pipe(**kw).frames[0]
         raw, small = f"/tmp/raw_{g}.mp4", f"/tmp/clip_{g}.mp4"
-        export_to_video(fr, raw, fps=fps)
+        out_fps = fps
+        if rife is not None:
+            try:
+                fr, out_fps = smooth(fr), fps * 2
+            except Exception:
+                traceback.print_exc(); log(j["id"], "RIFE failed: keeping 16 fps")
+        export_to_video(fr, raw, fps=out_fps)
         for crf in (18, 22, 26, 30):
             subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", raw, "-an", "-c:v", "libx264",
                             "-preset", "slow", "-crf", str(crf), "-pix_fmt", "yuv420p", small], check=True)
@@ -147,7 +173,7 @@ def encode(batch, B):
 
 
 def main():
-    subprocess.run("pip install -q -U diffusers transformers accelerate ftfy imageio imageio-ffmpeg sentencepiece",
+    subprocess.run("pip install -q -U diffusers transformers accelerate ftfy imageio imageio-ffmpeg sentencepiece safetensors huggingface_hub",
                    shell=True, check=True)
     import torch
     ngpu = torch.cuda.device_count()
@@ -193,4 +219,5 @@ def main():
 
 os.makedirs(TMP, exist_ok=True)
 open(f"{TMP}/worker.py", "w").write(WORKER)
+open(f"{TMP}/rife_net.py", "w").write(RIFE_NET)
 main()
