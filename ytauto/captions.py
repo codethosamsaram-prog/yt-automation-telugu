@@ -106,7 +106,7 @@ def publish(video_id: str, board: dict, props: dict, desc: str, log) -> dict:
         spoken = lines(props)
         tracks = {"te": ("తెలుగు", telugu_cues(spoken))}
         for lang, name in (("en", "English"), ("hi", "हिन्दी")):
-            tr = translate.batch([ln["text"] for ln in spoken], lang)
+            tr = translate.batch([ln["text"] for ln in spoken], lang, beams=1, size=16)   # greedy: ~4x faster, fine for subtitles
             if tr:
                 tracks[lang] = (name, translated_cues(spoken, tr))
         for lang, (name, cues) in tracks.items():
