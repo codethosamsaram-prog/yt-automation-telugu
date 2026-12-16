@@ -84,6 +84,34 @@ After he records and presses "Make my video", the recorder starts `.github/workf
 Schedule (owner 2026-11-30): 20:00 IST (Phase A, the topic email) and again every 2 hours until 06:00 IST
 (Phase B as soon as he has picked). Cron in UTC: `30 14,16,18,20,22,0 * * *`.
 
+## Improver mode (owner 2026-12-16): the builder fixes what the critic finds, without asking him
+
+The owner wants the channel to improve by itself: "editing should look peak, do whatever it takes for top subscribers
+and likes; one agent builds, another says the gaps and next steps". **Never ask him about editing.** He only presses
+"Yes, publish" in the review email (that stays). A run started as "Improver mode" does ONLY this:
+
+1. `git pull --rebase`. Read `EXPECTED_OUTPUT.md` (the targets), `logs/critic/latest.json` (the last render: score,
+   ranked `gaps`, `next_steps`), `logs/critic/channel.json` (YouTube CTR/retention/subs/likes gaps),
+   `logs/critic/history.jsonl` (score per render + commit) and `logs/critic/improver.jsonl` (your past changes).
+2. **Judge your last change first.** For each merged improve/ change since the previous render, compare the critic
+   targets it aimed at before vs after (history.jsonl). If that target or the total score got WORSE, revert it
+   (`git revert <merge>` on an improve/ branch, same flow as step 4) and stop. If no render happened since, stop:
+   one change per render, so every change gets measured.
+3. Pick the top 1-2 gaps you can fix **at the source** (severity order). Fix the cause for every future video, never
+   just this one board: the writer rules + validation (`ytauto/writer.py`), prompt expansion (`ytauto/prompts.py`),
+   motion/edit code (`ytauto/motion_engine.py`, `motion/`), audio chain, clip worker settings, thumbnail code,
+   `research/SCRIPT_PLAYBOOK.md`, or this file's writing rules. Channel gaps (retention drop at a minute, low CTR):
+   find the beat at that minute in the board and change the PATTERN (hook type, chapter length, thumbnail style).
+4. Run `python -m ytauto.selfcheck` (must print PASSED), then commit to a NEW branch
+   `improve/<YYYYMMDD>-<target ids>` with message `improve(<T ids>): <what and why, citing the critic's evidence>`
+   and push it. `.github/workflows/improve.yml` re-runs the self-check and merges into main (or logs the rejection).
+   Never push improve work straight to main.
+5. Never trade away a hard rule for score: the owner's raw voice is never published (voice change stays on), PROOF
+   RULES, no copying other creators, the review email. Never lower a target in EXPECTED_OUTPUT.md to pass it; change a
+   target only with YouTube data in channel.json, and say so in the commit. Don't spend paid services. Don't render
+   on the owner's laptop. A gap you can't fix in code (Kaggle quota, missing key): write it in your commit-free
+   summary at the end, not in code.
+
 ## TOPIC MIX (owner 2026-12-01): not only temples
 
 The owner said: "why only temples?" Rotate through these 7 categories. **Never two scripts in a row from the same

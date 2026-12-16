@@ -1,0 +1,106 @@
+"""Safety check for the improver's changes (owner 2026-12-16: the loop changes code by itself, so it must not break).
+
+    python -m ytauto.selfcheck        # exit 0 = safe to merge into main
+Runs in .github/workflows/improve.yml on every improve/** branch. Cheap: no render, no GPU, no image quota.
+  1. every ytauto/ and motion/pipeline/ module compiles and imports
+  2. the critic scores a synthetic render (all targets computed, report written)
+  3. the reference boards still validate with the current writer rules (the audited Lepakshi board)
+  4. the hard rules are still in place (raw voice never published, proof table, review email)
+Real quality is judged after merge: the next render's critic score vs logs/critic/history.jsonl.
+"""
+
+from __future__ import annotations
+
+import compileall
+import importlib
+import json
+import pkgutil
+import sys
+import tempfile
+from pathlib import Path
+
+from . import settings
+
+ROOT = settings.ROOT
+REFERENCE_BOARDS = ["boards/2026-12-14.json"]
+
+
+def _synthetic(tmp: Path) -> None:
+    (tmp / "qa").mkdir()
+    scenes, beats = [], []
+    for i in range(100):
+        if i and i % 18 == 0:
+            scenes.append({"type": "chapter", "durationInFrames": 36})
+        if i % 7 == 3:
+            scenes.append({"type": "map", "beat": i, "durationInFrames": 210})
+            beats.append({"narration": "x", "chapter": i // 18})
+            continue
+        sh = [{"from": 0, "photo": {"src": "a.jpg", **({"video": "c.mp4"} if i % 4 == 0 else {})}},
+              {"from": 100, "photo": {"src": "b.jpg"}}]
+        scenes.append({"type": "story", "beat": i, "durationInFrames": 200, "shots": sh})
+        beats.append({"narration": "x", "chapter": i // 18, "shots": [{"clip": {}}]})
+    (tmp / "motion.props.json").write_text(json.dumps({"fps": 30, "transitionFrames": 12, "scenes": scenes}))
+    (tmp / "storyboard.built.json").write_text(json.dumps({"topic": "selfcheck", "chapters": ["a"] * 6, "beats": beats}))
+    (tmp / "qa" / "report.json").write_text(json.dumps({"duration": 690, "checks": {"x": {"pass": True}}}))
+
+
+def main() -> int:
+    if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
+        sys.stdout.reconfigure(encoding="utf-8")
+    bad: list[str] = []
+
+    for d in ("ytauto", "motion/pipeline"):
+        if not compileall.compile_dir(str(ROOT / d), quiet=1):
+            bad.append(f"{d}: does not compile")
+    skip = {"ytauto.recorder"}   # needs a desktop audio device
+    for m in pkgutil.iter_modules([str(ROOT / "ytauto")]):
+        name = f"ytauto.{m.name}"
+        if name in skip:
+            continue
+        try:
+            importlib.import_module(name)
+        except Exception as exc:  # noqa: BLE001
+            bad.append(f"import {name}: {type(exc).__name__}: {str(exc)[:160]}")
+
+    from . import critic
+    with tempfile.TemporaryDirectory() as t:
+        tmp = Path(t)
+        _synthetic(tmp)
+        critic.O, critic.OUT = tmp, tmp / "critic"
+        import os
+        key = os.environ.pop("GEMINI_API_KEY", None)
+        try:
+            critic.render()
+            rep = json.loads((tmp / "critic" / "latest.json").read_text(encoding="utf-8"))
+            missing = [k for k in critic.WEIGHTS if k not in rep["metrics"]]
+            if missing:
+                bad.append(f"critic: targets not computed {missing}")
+        except Exception as exc:  # noqa: BLE001
+            bad.append(f"critic: {type(exc).__name__}: {exc}")
+        finally:
+            if key:
+                os.environ["GEMINI_API_KEY"] = key
+
+    from . import writer
+    for b in REFERENCE_BOARDS:
+        try:
+            writer.load(ROOT / b, None, check_history=False)
+        except BaseException as exc:  # noqa: BLE001 - SystemExit too
+            bad.append(f"{b} no longer validates: {str(exc)[:300]}")
+
+    text = lambda p: (ROOT / p).read_text(encoding="utf-8", errors="ignore")  # noqa: E731
+    if "--voice-change" not in text(".github/workflows/render.yml"):
+        bad.append("render.yml lost the voice change: the owner's raw voice must never be published")
+    if "if len(sb.claims) < 15" not in text("ytauto/writer.py"):
+        bad.append("writer.py lost the 15-claim proof rule")
+    if "notify review" not in text(".github/workflows/render.yml"):
+        bad.append("render.yml lost the review email (owner approves every video)")
+
+    for b in bad:
+        print("FAIL", b)
+    print("SELFCHECK", "PASSED" if not bad else f"FAILED ({len(bad)})")
+    return 0 if not bad else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

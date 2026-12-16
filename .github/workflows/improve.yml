@@ -1,0 +1,48 @@
+# Merge gate for the improver routine (owner 2026-12-16: the builder fixes the critic's gaps by itself).
+# The improver pushes its change to improve/<date>-<target>. This runs the cheap self-check (no render, no GPU):
+# pass -> merged into main and the branch deleted; fail -> main untouched, the failure logged for the improver.
+# Real quality is judged after merge: the next render's critic score vs logs/critic/history.jsonl.
+name: improve
+on:
+  push:
+    branches: ["improve/**"]
+
+concurrency: { group: improve, cancel-in-progress: false }
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    env: { PYTHONIOENCODING: utf-8 }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt -r requirements-cloud.txt --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: Self-check
+        id: check
+        run: python -m ytauto.selfcheck 2>&1 | tee selfcheck.log
+      - name: Merge into main (or log the failure)
+        if: always()
+        run: |
+          git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
+          BR="${GITHUB_REF_NAME}"; MSG="$(git log -1 --format=%s)"
+          OK=$([ "${{ steps.check.outcome }}" = "success" ] && echo merged || echo rejected)
+          git fetch -q origin main && git checkout -q main && git reset -q --hard origin/main
+          if [ "$OK" = merged ]; then
+            git merge -q --no-ff "origin/$BR" -m "improve: merge $BR ($MSG)" || { git merge --abort; OK=conflict; }
+          fi
+          mkdir -p logs/critic
+          python - "$BR" "$OK" "$MSG" <<'EOF'
+          import json, sys, time
+          tail = open("selfcheck.log", encoding="utf-8", errors="ignore").read()[-1500:]
+          rec = {"at": time.strftime("%Y%m%d-%H%M"), "branch": sys.argv[1], "result": sys.argv[2], "change": sys.argv[3],
+                 "selfcheck_tail": tail if sys.argv[2] != "merged" else ""}
+          open("logs/critic/improver.jsonl", "a", encoding="utf-8").write(json.dumps(rec, ensure_ascii=False) + "\n")
+          EOF
+          git add logs/critic/improver.jsonl && git commit -qm "chore(improve): $BR $OK"
+          git pull -q --rebase origin main && git push -q origin main
+          [ "$OK" = merged ] && git push -q origin --delete "$BR" || true
+          echo "$BR -> $OK"

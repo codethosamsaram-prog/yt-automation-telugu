@@ -30,6 +30,7 @@ REPORT = settings.ROOT / "data" / "analytics.json"
 CTR_FLOOR = 4.0          # % : below this after 48 h, try the next thumbnail
 MIN_IMPRESSIONS = 300    # too few impressions = no verdict yet
 WAIT_H = 48
+RETENTION_MIN_VIEWS = 30   # YouTube returns no curve for tiny audiences
 
 
 def _creds():
@@ -145,7 +146,7 @@ def report() -> int:
     ya = _svc("youtubeAnalytics", "v2")
     end = date.today()
     res = ya.reports().query(ids="channel==MINE", startDate=str(end - timedelta(days=28)), endDate=str(end),
-                             metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained",
+                             metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained,likes",
                              dimensions="video", sort="-views", maxResults=50).execute()
     cols = [h["name"] for h in res.get("columnHeaders", [])]
     rows = [dict(zip(cols, r)) for r in res.get("rows", [])]
@@ -162,6 +163,14 @@ def report() -> int:
     for r in rows:
         r["title"] = titles.get(r["video"], "")
         r.update({f"thumb_{k}": v for k, v in (ctr.get(r["video"]) or {}).items()})
+        if r.get("views", 0) >= RETENTION_MIN_VIEWS:   # where viewers leave (critic.py maps it to a beat)
+            try:
+                cur = ya.reports().query(ids="channel==MINE", startDate=str(end - timedelta(days=28)), endDate=str(end),
+                                         metrics="audienceWatchRatio", dimensions="elapsedVideoTimeRatio",
+                                         filters=f"video=={r['video']}").execute()
+                r["retention"] = [[round(a, 2), round(b, 3)] for a, b in cur.get("rows", [])]
+            except Exception as exc:  # noqa: BLE001 - the curve is a bonus, never fatal
+                print(f"[analytics] retention curve for {r['video']} failed: {exc}")
     by_pct = sorted(rows, key=lambda r: -r.get("averageViewPercentage", 0))
     data = {"week_ending": str(end), "videos": rows,
             "best_retention": [r["title"] for r in by_pct[:5]],

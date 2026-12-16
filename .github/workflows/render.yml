@@ -63,6 +63,7 @@ jobs:
       GPU_SECRET: ${{ secrets.GPU_SECRET }}   # college A6000 worker (ytauto/gpu.py); offline = cloud GPUs
       RECORDER_URL: ${{ vars.RECORDER_URL }}
       VOICE_CHANGE: ${{ vars.VOICE_CHANGE }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # critic.py vision review (frames + thumbnail)
       VC_QUEUE_LIMIT_S: ${{ vars.VC_QUEUE_LIMIT_S || '900' }}   # Kaggle GPU queue can be slow; give up on it after this
       PYTHONIOENCODING: utf-8
     steps:
@@ -124,6 +125,12 @@ jobs:
           [ "$UPLOAD" != "true" ] && ARGS="$ARGS --no-upload"
           python -m ytauto.main $ARGS
 
+      # owner 2026-12-16: the critic scores every render against EXPECTED_OUTPUT.md -> logs/critic/latest.json,
+      # which the improver routine reads (CLAUDE.md "Improver mode"). Runs even when QA failed; never fails the job.
+      - name: Critic
+        if: always()
+        run: python -m ytauto.critic render || true
+
       - name: Keep the result for review
         if: always()
         uses: actions/upload-artifact@v4
@@ -137,6 +144,9 @@ jobs:
             output/short_*.mp4
             output/description.txt
             output/qa/
+            output/critic_frames/
+            output/motion.props.json
+            output/storyboard.built.json
             logs/
 
       - name: Save the run log
