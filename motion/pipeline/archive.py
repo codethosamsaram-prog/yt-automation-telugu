@@ -198,7 +198,28 @@ def artic(query: str, n: int) -> list[dict]:
     return out
 
 
-SOURCES = {"wikimedia": wikimedia, "nasa": nasa, "openverse": openverse, "met": met, "artic": artic}
+def cleveland(query: str, n: int) -> list[dict]:
+    """Cleveland Museum of Art Open Access (openaccess-api.clevelandart.org, keyless): CC0 works only. Strong for
+    Chola bronzes, temple sculpture and Indian miniatures (added 2026-12-16 from the public-apis review)."""
+    r = _get("https://openaccess-api.clevelandart.org/api/artworks/",
+             params={"q": query, "has_image": 1, "cc0": 1, "limit": n * 2})
+    r.raise_for_status()
+    out = []
+    for d in r.json().get("data", []):
+        im = d.get("images") or {}
+        big = (im.get("print") or im.get("web") or {})
+        if not big.get("url"):
+            continue
+        out.append({"url": big["url"], "preview": (im.get("web") or big)["url"],
+                    "w": int(big.get("width") or 0), "h": int(big.get("height") or 0),
+                    "title": d.get("title") or "untitled", "license": "CC0 (Cleveland Museum of Art, public domain)",
+                    "author": ((d.get("culture") or ["Cleveland Museum of Art"])[0])[:80],
+                    "source_url": d.get("url", ""), "provider": "cleveland",
+                    "desc": " ".join(filter(None, [d.get("creation_date"), d.get("technique")]))[:200]})
+    return out
+
+
+SOURCES = {"wikimedia": wikimedia, "nasa": nasa, "openverse": openverse, "met": met, "artic": artic, "cleveland": cleveland}
 
 
 # ---------- download, filter, cache ----------

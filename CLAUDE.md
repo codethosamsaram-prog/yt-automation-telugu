@@ -334,7 +334,7 @@ changing on screen every 2-3 s.
   - `inset`: `{"search": "Francis Gary Powers", "pick": 2, "label": "REAL PHOTO, 1960"}`, a real archive photo that
     pops in as evidence over the AI scene. Use one every 4-6 beats for the key real people, documents and objects. Pick it
     from the contact sheet: `cd motion && python -m pipeline.archive "<search>"`.
-    For temple, deity and mythology stories try `--source met --source artic` (also searched by default): The Met and the Art Institute of Chicago give
+    For temple, deity and mythology stories try `--source met --source artic --source cleveland` (also searched by default): The Met, the Art Institute of Chicago and the Cleveland Museum of Art give
     public-domain (CC0) Indian sculpture, temple art and miniature paintings ("Shiva Nataraja", "Vishnu", "Chola bronze").
 - Keep `search` (+ `pick`) on every shot beat: it's the fallback photo when the free image quota runs out.
 - `era: "archival"` gives shots the film-grain look (pre-1990 stories).
@@ -438,5 +438,5 @@ api.cloudflare.com, huggingface.co, router.huggingface.co, *.hf.space, api.pexel
 *.pexels.com, *.pixabay.com, commons.wikimedia.org, upload.wikimedia.org, en.wikipedia.org,
 speech.platform.bing.com (edge-tts), www.youtube.com, *.googlevideo.com (yt-dlp), www.googleapis.com,
 oauth2.googleapis.com, pypi.org, files.pythonhosted.org, github.com, trends.google.com, news.google.com,
-wikimedia.org, te.wikipedia.org, nominatim.openstreetmap.org, collectionapi.metmuseum.org, api.artic.edu, www.artic.edu,
+wikimedia.org, te.wikipedia.org, nominatim.openstreetmap.org, collectionapi.metmuseum.org, api.artic.edu, www.artic.edu, openaccess-api.clevelandart.org, openaccess-cdn.clevelandart.org,
 integrate.api.nvidia.com, generativelanguage.googleapis.com, api.groq.com, openrouter.ai.
