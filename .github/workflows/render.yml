@@ -148,6 +148,7 @@ jobs:
             output/critic_frames/
             output/motion.props.json
             output/storyboard.built.json
+            voice_takes/
             logs/
 
       - name: Save the run log

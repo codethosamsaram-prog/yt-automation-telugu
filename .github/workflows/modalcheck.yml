@@ -1,0 +1,15 @@
+# Checks the Modal token (MODAL_TOKEN_ID / MODAL_TOKEN_SECRET secrets) and shows the workspace. Run by hand.
+name: modalcheck
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q modal
+      - run: modal profile current && modal app list
