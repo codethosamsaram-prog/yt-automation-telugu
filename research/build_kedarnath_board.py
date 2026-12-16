@@ -1221,6 +1221,7 @@ board = {
     "beats": beats,
 }
 # ---------------------------------------------------------------- owner 2026-11-30: 20-25 clips per video
+EXTRA_CLIP_BEATS = (19, 54)
 _all = [sh for b in beats for sh in b.get("shots", []) if sh.get("clip")]
 _hero = [sh for sh in _all if sh.get("hero")][:8]
 for sh in _all:
@@ -1228,9 +1229,17 @@ for sh in _all:
         del sh["hero"]
 _rest = [sh for sh in _all if sh not in _hero]
 _keep = {id(sh) for sh in _hero} | {id(_rest[round(i * (len(_rest) - 1) / 14)]) for i in range(15)}
+_dropped = {}
 for sh in _all:
     if id(sh) not in _keep:
-        del sh["clip"]          # stays a detailed AI still
+        _dropped[id(sh)] = sh.pop("clip")          # stays a detailed AI still
+# owner 2026-12-16: at least 25 clips. Keep the 23 above unchanged (already made on the GPU) and restore
+# the dropped clips closest to the middle of the two longest clip-free stretches.
+_cand = [(bi, sh) for bi, b in enumerate(beats) for sh in b.get("shots", []) if id(sh) in _dropped]
+for target in EXTRA_CLIP_BEATS:
+    bi, sh = min(_cand, key=lambda c: abs(c[0] - target))
+    sh["clip"] = _dropped.pop(id(sh))
+    _cand = [c for c in _cand if c[1] is not sh]
 
 # real photos (picked by eye from the contact sheets, cache/archive/*.sheet.jpg); no labels on them
 REALS = [

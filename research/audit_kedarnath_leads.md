@@ -31,3 +31,11 @@ New leads from search titles only (NOT opened):
   differs from the "210 mm in 12 h" lead above: check which paper says what before beat 38/63 states a number.
 - Dobhal is quoted (news) blaming an avalanche into the lake on the morning of 17 Jun: a 2nd cause to mention as
   "experts disagree" if the sources hold.
+
+Run 2026-12-16 15:21 UTC: still blocked (curl: en.wikipedia.org, currentscience.ac.in, pib.gov.in, thehindu.com,
+britannica.com, archive.org, badrinath-kedarnath.gov.in, uttarakhandtourism.gov.in, nrsc.gov.in, rudraprayag.nic.in,
+nidm.gov.in refused; WebFetch DNS fails). Only pypi.org and api.github.com are reachable. No claims added. Fixed the
+offline part instead: 23 -> 25 clips (owner's 2026-12-16 rule) by restoring the builder's own clips on beats 19 and 55;
+the 23 existing clip shots are unchanged.
+More leads to open: badrinath-kedarnath.gov.in (Rawal, winter seat Ukhimath, 3,583 m), pib.gov.in 2013 releases
+(110,000+ evacuated, ITBP rescues, 25 Jun Mi-17 crash), NRSC/ISRO post-flood satellite report (beat 95).

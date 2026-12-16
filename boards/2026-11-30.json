@@ -709,7 +709,15 @@
       "details": "blue-grey skin, crescent moon in his hair, rudraksha, a tiger skin, a trident; the river turning into a waterfall down the cliffs",
       "avoid": "Western fantasy look"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "clip": {
+      "t0": "Shiva stands on the peak with eyes half closed; wind lifts his matted hair.",
+      "t1": "a glowing stream of water pours out of his hair and falls down the cliff.",
+      "t2": "the water becomes a river winding down the valley below.",
+      "camera": "slow crane down from his face to the river",
+      "physics": "the water falls under gravity and flows downhill",
+      "sound": "rushing water, a deep 'Om', damru beat"
+     }
     }
    ]
   },
@@ -1809,7 +1817,15 @@
       "details": "the lake surface rippling, rubble moraine wall, the glacier snout",
       "avoid": ""
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "clip": {
+      "t0": "start behind the temple shikhara in the drizzle.",
+      "t1": "fly up the narrow valley over boulders and a rushing stream.",
+      "t2": "reveal the grey lake trapped below the glacier, full to the brim.",
+      "camera": "smooth drone flight up the valley",
+      "physics": "the stream flows down toward the town; the lake is calm but full",
+      "sound": "low wind, a tense low drone"
+     }
     }
    ]
   },
