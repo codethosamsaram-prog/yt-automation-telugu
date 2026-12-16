@@ -4,7 +4,7 @@
 name: pending-render
 
 on:
-  schedule: [{ cron: "*/30 * * * *" }]
+  schedule: [{ cron: "7,37 * * * *" }, { cron: "21 */2 * * *" }]   # off the :00/:30 rush, GitHub drops those under load
   workflow_dispatch:
 
 concurrency: { group: pending-render, cancel-in-progress: false }
