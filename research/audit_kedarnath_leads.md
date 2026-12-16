@@ -21,3 +21,13 @@ Adi Shankara (25-26, legend), Pandava/bull legend (9-16, legend: needs a strong/
 Gandhi Sarovar ashes (57), 6,054 deaths / 934 locals (87-88), 110,000+ evacuated, ITBP 33,000 (92-93),
 25 Jun helicopter crash, 20 dead (94), NIM rebuilding (97). Beat 4 says "Wikipedia kooda ide chebuthondi": change it
 to cite the paper/trust page once opened (Wikipedia is weak).
+
+Run 2026-12-16: still blocked (curl: en.wikipedia.org, currentscience.ac.in, nhess.copernicus.org, uk.gov.in, yale.edu,
+britannica.com, archive.org, thehindu.com, pib.gov.in, unesco.org all refused by the network policy; WebFetch: DNS fails).
+New leads from search titles only (NOT opened):
+- Natural Hazards, doi 10.1007/s11069-015-2076-0 (https://link.springer.com/article/10.1007/s11069-015-2076-0)
+- Landslides, doi 10.1007/s10346-015-0584-3: "lake outburst and debris flow" caused most fatalities
+- Search snippet attributes to Singh et al. 2015: 115 mm between 05:00-17:00 IST on 16 Jun, 325 mm in 24 h. This
+  differs from the "210 mm in 12 h" lead above: check which paper says what before beat 38/63 states a number.
+- Dobhal is quoted (news) blaming an avalanche into the lake on the morning of 17 Jun: a 2nd cause to mention as
+  "experts disagree" if the sources hold.
