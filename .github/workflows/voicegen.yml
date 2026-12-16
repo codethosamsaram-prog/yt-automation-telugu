@@ -18,8 +18,9 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: |
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q git+https://github.com/huggingface/parler-tts.git soundfile librosa
+          # parler-tts (2024) uses torch.jit.script, which the newest torch removed: pin a 2024 torch
+          pip install -q torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q git+https://github.com/huggingface/parler-tts.git soundfile librosa "numpy<2"
       - run: python -m ytauto.voicegen make --board "${{ inputs.board }}" --out voice
       - uses: actions/upload-artifact@v4
         with: { name: voice-make, path: voice/, retention-days: 14 }
