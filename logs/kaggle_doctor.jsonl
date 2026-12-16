@@ -1,0 +1,6 @@
+{"t": "2026-12-16T14:05:57+00:00", "action": "deleted", "kernel": "ytauto-clip-worker", "why": "queued 102 min (> 60) - pushing a fresh one"}
+{"t": "2026-12-16T14:06:01+00:00", "action": "deleted", "kernel": "ytauto-voice-change", "why": "queued 65 min; the render has moved on (render running: True)"}
+{"t": "2026-12-16T14:06:03+00:00", "action": "deleted", "kernel": "ytauto-voice-change-cpu0", "why": "queued 127 min; the render has moved on (render running: True)"}
+{"t": "2026-12-16T14:06:05+00:00", "action": "deleted", "kernel": "ytauto-voice-change-cpu1", "why": "queued 127 min; the render has moved on (render running: True)"}
+{"t": "2026-12-16T14:06:07+00:00", "action": "deleted", "kernel": "ytauto-voice-change-cpu2", "why": "queued 49 min; the render has moved on (render running: True)"}
+{"t": "2026-12-16T14:06:15+00:00", "action": "started", "kernel": "ytauto-clip-worker", "why": "23 clips pending"}
