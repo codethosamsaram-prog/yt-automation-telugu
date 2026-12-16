@@ -49,12 +49,13 @@ def batch(lines: list[str], lang: str, beams: int = 4, size: int = 8) -> list[st
             chunk = ip.preprocess_batch(lines[i:i + size], src_lang=SRC, tgt_lang=tgt)
             enc = tok(chunk, truncation=True, padding="longest", return_tensors="pt", max_length=256)
             with torch.inference_mode():
-                gen = model.generate(**enc, max_length=256, num_beams=beams, use_cache=True)
+                gen = model.generate(**enc, max_length=256, num_beams=beams, use_cache=False)  # IndicTrans2 remote code breaks with the new KV cache
             out += ip.postprocess_batch(tok.batch_decode(gen, skip_special_tokens=True,
                                                          clean_up_tokenization_spaces=True), lang=tgt)
         return out
     except Exception as exc:  # noqa: BLE001
         _failed.add(lang)
+        import traceback; traceback.print_exc()
         print(f"[translate] {lang} unavailable: {type(exc).__name__}: {str(exc)[:200]}", flush=True)
         return None
 
