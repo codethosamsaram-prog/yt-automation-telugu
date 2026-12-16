@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Audio, Sequence, staticFile } from "remotion";
+import { AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
 import { DocumentaryPropsT, SceneT } from "./schema";
 import { sceneStarts, sfxCues, totalFrames, transitionOf } from "./timeline";
@@ -14,16 +14,25 @@ import { AnchorBadge, Captions, ChapterCard, Checklist, SplitCompare } from "./c
 /** Layers A (surface) -> B (hero media) -> C (vector telemetry) -> D (anchor badge) + captions. */
 const SceneView: React.FC<{ scene: SceneT; index: number; captions: boolean }> = ({ scene, index, captions }) => {
   const d = scene.durationInFrames;
+  const frame = useCurrentFrame();
+  const still = scene.type !== "story" && scene.type !== "photo";
+  const k = interpolate(frame, [0, Math.max(1, d)], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const push = 1 + 0.06 * k;
+  const dx = (index % 2 ? -1 : 1) * 18 * k, dy = -10 * k;
   return (
     <AbsoluteFill>
-      <Background kind={scene.type === "map" || scene.type === "story" || scene.photo?.frame === "full" ? "none" : scene.background} seed={index + 3} />
-      {scene.type === "story" && scene.shots && <Story shots={scene.shots} duration={d} />}
-      {scene.type === "photo" && scene.photo && <ParallaxPhoto photo={scene.photo} duration={d} />}
-      {scene.type === "document" && scene.document && <DocumentHighlight doc={scene.document} duration={d} />}
-      {scene.type === "map" && scene.map && <RouteMap map={scene.map} duration={d} />}
-      {scene.type === "split" && scene.split && <SplitCompare split={scene.split} duration={d} />}
-      {scene.type === "checklist" && scene.checklist && <Checklist list={scene.checklist} />}
-      {scene.type === "chapter" && scene.chapter && <ChapterCard chapter={scene.chapter} duration={d} />}
+      {/* QA b_motion (2026-12-16): graphic scenes held a still frame > 2 s after their build-in. A slow camera push
+          (0 -> 6 % zoom + drift) over the whole scene keeps every frame moving; story/photo scenes move on their own. */}
+      <AbsoluteFill style={{ transform: still ? `scale(${push}) translate(${dx}px, ${dy}px)` : undefined }}>
+        <Background kind={scene.type === "map" || scene.type === "story" || scene.photo?.frame === "full" ? "none" : scene.background} seed={index + 3} />
+        {scene.type === "story" && scene.shots && <Story shots={scene.shots} duration={d} />}
+        {scene.type === "photo" && scene.photo && <ParallaxPhoto photo={scene.photo} duration={d} />}
+        {scene.type === "document" && scene.document && <DocumentHighlight doc={scene.document} duration={d} />}
+        {scene.type === "map" && scene.map && <RouteMap map={scene.map} duration={d} />}
+        {scene.type === "split" && scene.split && <SplitCompare split={scene.split} duration={d} />}
+        {scene.type === "checklist" && scene.checklist && <Checklist list={scene.checklist} />}
+        {scene.type === "chapter" && scene.chapter && <ChapterCard chapter={scene.chapter} duration={d} />}
+      </AbsoluteFill>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(0,0,0,0.55) 100%)" }} />
       {scene.badge && scene.type !== "story" && scene.type !== "photo" && <AnchorBadge text={scene.badge} duration={d} />}
       {captions && <Captions words={scene.words} />}
