@@ -21,7 +21,7 @@ concurrency: { group: render, cancel-in-progress: false }
 jobs:
   render:
     runs-on: ubuntu-latest
-    permissions: { contents: write }
+    permissions: { contents: write, actions: write }   # actions: the GitHub voice-change fallback (vcgh.yml)
     timeout-minutes: 355   # GPU wait 15 min + CPU fallback up to ~2.5 h + render
     env:
       STORYBOARD: ${{ github.event.inputs.storyboard || github.event.client_payload.storyboard || 'output/storyboard.json' }}
@@ -55,6 +55,7 @@ jobs:
       YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
       YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
       KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
       KAGGLE_TOKEN: ${{ secrets.KAGGLE_TOKEN }}
       GMAIL_USER: ${{ secrets.GMAIL_USER }}
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}

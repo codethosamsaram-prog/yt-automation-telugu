@@ -1,0 +1,39 @@
+# Last-resort voice change on GitHub's CPU runners (owner 2026-12-16), started by ytauto/gh_vc.py from the render job
+# when Kaggle GPU and Kaggle CPU are both stuck. Same Seed-VC model + the owner's pick-C settings; never the raw voice.
+name: vc-github
+run-name: vc ${{ github.event.inputs.tag }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: "release tag holding takes.zip", required: true }
+      parts: { description: "parallel jobs", default: "8" }
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    timeout-minutes: 170
+    strategy:
+      fail-fast: true
+      matrix: { part: [0, 1, 2, 3, 4, 5, 6, 7] }
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - if: matrix.part < fromJSON(github.event.inputs.parts)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - if: matrix.part < fromJSON(github.event.inputs.parts)
+        uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - if: matrix.part < fromJSON(github.event.inputs.parts)
+        name: Seed-VC (pinned commit, CPU torch)
+        run: |
+          COMMIT=$(python -c "import re;print(re.search(r'SEEDVC_COMMIT = \"(\w+)\"', open('ytauto/kaggle_vc.py').read()).group(1))")
+          git clone -q https://github.com/Plachtaa/seed-vc.git /tmp/svc && git -C /tmp/svc checkout -q $COMMIT
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q numpy munch einops librosa soundfile hydra-core pydub descript-audio-codec "transformers==4.46.3" scipy
+          sed -i -E "s/torchaudio\.save\((.*), vc_wave\.cpu\(\), sr\)/__import__('soundfile').write(\1, vc_wave.cpu().squeeze(0).numpy(), sr)/" /tmp/svc/inference.py
+      - if: matrix.part < fromJSON(github.event.inputs.parts)
+        run: python -m ytauto.gh_vc convert --part ${{ matrix.part }} --parts ${{ github.event.inputs.parts }} --tag ${{ github.event.inputs.tag }}

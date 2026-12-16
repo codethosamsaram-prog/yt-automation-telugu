@@ -105,7 +105,7 @@ def _target() -> Path:
 
 
 def convert_zip(data: bytes) -> bytes:
-    """Kaggle first (30 GPU h/week); if it fails or stays queued, the public Seed-VC Space on HF ZeroGPU."""
+    """Kaggle GPU -> Kaggle CPU (parallel) -> GitHub CPU runners (vcgh.yml) -> the public Seed-VC Space on HF ZeroGPU."""
     backend = os.getenv("VC_BACKEND", "auto")
     if backend in ("auto", "kaggle") and os.getenv("KAGGLE_USERNAME"):
         try:
@@ -115,9 +115,15 @@ def convert_zip(data: bytes) -> bytes:
         try:
             return _convert_kaggle(data, gpu=False)
         except SystemExit as exc:
-            if backend == "kaggle":
+            print(f"[vc] Kaggle CPU failed ({str(exc)[:200]}); falling back to GitHub CPU runners")
+    if backend in ("auto", "kaggle", "github") and os.getenv("GITHUB_ACTIONS") == "true":
+        from . import gh_vc
+        try:
+            return gh_vc.convert_zip(data)
+        except SystemExit as exc:
+            if backend != "auto":
                 raise
-            print(f"[vc] Kaggle CPU failed ({str(exc)[:200]}); falling back to the HF Space")
+            print(f"[vc] GitHub CPU failed ({str(exc)[:200]}); falling back to the HF Space")
     return _convert_hf(data)
 
 
