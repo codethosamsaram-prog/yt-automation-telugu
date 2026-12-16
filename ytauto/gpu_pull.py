@@ -29,6 +29,11 @@ from .scenes import expand
 
 CACHE = settings.ROOT / "cache" / "pulled"
 WAIT_MIN = float(__import__("os").getenv("CLIP_WAIT_MIN", "150"))   # max wait for the GPU worker, minutes
+# owner 2026-12-16: clips are made AHEAD (queued scripts), so the render only waits while clips are really coming:
+# worker not running (queued/stuck/none) -> give up after IDLE_WAIT_MIN; running but no new clip of THIS video for
+# STALL_WAIT_MIN -> give up. Saves GitHub minutes; clips that arrive later are used on the next render.
+IDLE_WAIT_MIN = float(__import__("os").getenv("CLIP_IDLE_WAIT_MIN", "10"))
+STALL_WAIT_MIN = float(__import__("os").getenv("CLIP_STALL_WAIT_MIN", "45"))
 # owner 2026-12-15: the Kaggle worker (Wan 2.1 VACE) animates a still, so "text" clips get their AI still as the first
 # frame too (job ids unchanged, so clips already made stay valid). CLIP_FIRST_FRAME=text restores pure text jobs.
 TEXT_STILL = __import__("os").getenv("CLIP_FIRST_FRAME", "still") != "text"
@@ -188,6 +193,7 @@ def wait(board: dict, board_id: str, log=None) -> int:
         return 0
     CACHE.mkdir(parents=True, exist_ok=True)
     t0, last = time.time(), -1
+    progress_at, checked, worker = t0, 0.0, "unknown"
     while True:
         try:
             done = status(board_id).get("done") or {}
@@ -204,10 +210,42 @@ def wait(board: dict, board_id: str, log=None) -> int:
         have = len(want & set(_got))
         if have != last and log:
             log.event("clips", f"college GPU: {have}/{len(want)} clips ready after {(time.time() - t0) / 60:.0f} min")
+        if have != last:
+            progress_at = time.time()
         last = have
         if have == len(want) or time.time() - t0 > WAIT_MIN * 60:
             return have
+        if time.time() - checked > 300:          # ask Kaggle at most every 5 min
+            checked, worker = time.time(), _worker_state()
+        waited = (time.time() - t0) / 60
+        if worker in ("queued", "none") and waited > IDLE_WAIT_MIN:
+            if log:
+                log.event("clips", f"GPU worker is {worker}, not making clips: stop waiting after {waited:.0f} min "
+                                   f"({have}/{len(want)} ready; the rest stay AI stills this time)")
+            return have
+        if worker == "running" and (time.time() - progress_at) / 60 > STALL_WAIT_MIN:
+            if log:
+                log.event("clips", f"no new clip for {STALL_WAIT_MIN:.0f} min: stop waiting ({have}/{len(want)} ready)")
+            return have
         time.sleep(60)
+
+
+def _worker_state() -> str:
+    """running / queued / none / unknown for the Kaggle clip worker (unknown = can't tell: keep the old wait)."""
+    import os
+    if not os.getenv("KAGGLE_USERNAME"):
+        return "unknown"
+    try:
+        from . import kaggle_clips
+        st = kaggle_clips.state().lower()
+    except Exception:  # noqa: BLE001
+        return "unknown"
+    for k in ("running", "queued"):
+        if f"kernelworkerstatus.{k}" in st:
+            return k
+    if "kernelworkerstatus." in st or "not found" in st or "404" in st:
+        return "none"
+    return "unknown"
 
 
 def pulled(sh: dict, seed: int) -> str | None:
