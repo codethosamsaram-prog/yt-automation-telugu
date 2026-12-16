@@ -63,6 +63,7 @@ jobs:
       GPU_SECRET: ${{ secrets.GPU_SECRET }}   # college A6000 worker (ytauto/gpu.py); offline = cloud GPUs
       RECORDER_URL: ${{ vars.RECORDER_URL }}
       VOICE_CHANGE: ${{ vars.VOICE_CHANGE }}
+      VC_QUEUE_LIMIT_S: ${{ vars.VC_QUEUE_LIMIT_S || '900' }}   # Kaggle GPU queue can be slow; give up on it after this
       PYTHONIOENCODING: utf-8
     steps:
       - uses: actions/checkout@v4
