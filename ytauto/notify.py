@@ -59,7 +59,8 @@ def send(subject: str, body_html: str, attach: Path | list[Path] | None = None) 
     msg.add_alternative(f'<div style="font:16px/1.5 sans-serif;max-width:560px">{body_html}</div>', subtype="html")
     for a in (attach if isinstance(attach, list) else [attach] if attach else []):
         if a.exists():
-            msg.add_attachment(a.read_bytes(), maintype="image", subtype="jpeg", filename=a.name)
+            mt, st = {".mp3": ("audio", "mpeg"), ".wav": ("audio", "wav")}.get(a.suffix.lower(), ("image", "jpeg"))
+            msg.add_attachment(a.read_bytes(), maintype=mt, subtype=st, filename=a.name)
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as s:
         s.login(user, os.environ["GMAIL_APP_PASSWORD"].replace(" ", ""))
         s.send_message(msg)

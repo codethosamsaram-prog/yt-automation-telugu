@@ -1,0 +1,69 @@
+# Make the channel's target voice with Indic Parler-TTS, then A/B it with Seed-VC on 3 phone takes and email both.
+# owner 2026-12-17: "I don't like the voice, also the pronunciation" -> one new voice, chosen automatically.
+#   gh workflow run voicegen.yml -f takes_url="https://.../takes.zip"
+name: voicegen
+on:
+  workflow_dispatch:
+    inputs:
+      takes_url: { description: "zip of phone takes for the A/B test", required: true }
+      board: { description: "board whose lines the voice reads", default: "boards/2026-12-14.json" }
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}", PYTHONIOENCODING: utf-8 }
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q git+https://github.com/huggingface/parler-tts.git soundfile librosa
+      - run: python -m ytauto.voicegen make --board "${{ inputs.board }}" --out voice
+      - uses: actions/upload-artifact@v4
+        with: { name: voice-make, path: voice/, retention-days: 14 }
+  test:
+    needs: make
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      PYTHONIOENCODING: utf-8
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Seed-VC (CPU, same pin as the voice change)
+        run: |
+          COMMIT=$(python -c "import re;print(re.search(r'SEEDVC_COMMIT = \"(\w+)\"', open('ytauto/kaggle_vc.py').read()).group(1))")
+          git clone -q https://github.com/Plachtaa/seed-vc.git /tmp/svc && git -C /tmp/svc checkout -q $COMMIT
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q numpy munch einops librosa soundfile hydra-core pydub descript-audio-codec "transformers==4.46.3" scipy requests
+          sed -i -E "s/torchaudio\.save\((.*), vc_wave\.cpu\(\), sr\)/__import__('soundfile').write(\1, vc_wave.cpu().squeeze(0).numpy(), sr)/" /tmp/svc/inference.py
+      - uses: actions/download-artifact@v4
+        with: { name: voice-make, path: voice }
+      - run: |
+          mkdir -p ab && ffmpeg -loglevel error -y -i assets/vc_target/target.mp3 -ac 1 -ar 44100 ab/old_voice.wav
+          cp voice/target.wav ab/new_voice.wav
+          python -m ytauto.voicegen test --takes-url "${{ inputs.takes_url }}" --targets ab/old_voice.wav ab/new_voice.wav --out ab
+      - name: Email the A/B
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from ytauto import notify
+          r = json.load(open("voice/report.json", encoding="utf-8"))
+          notify.send("🎙️ New narrator voice: listen (old vs new)",
+              "<p>The same 3 lines of your Lepakshi recording, changed into the OLD voice and the NEW voice. "
+              "The new voice was made from a 25 s clean narrator sample (the old one was only 3 s, which is why words blurred).</p>"
+              f"<p>Picked: <b>{r['picked']}</b>.</p><p>No reply needed: the next video uses the new voice. "
+              "Reply 'old' only if you prefer the old one.</p>",
+              attach=[Path("ab/sample_old_voice.mp3"), Path("ab/sample_new_voice.mp3")])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: voice-ab, path: ab/*.mp3, retention-days: 14 }
