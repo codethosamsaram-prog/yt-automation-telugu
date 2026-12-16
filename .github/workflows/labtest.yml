@@ -25,6 +25,7 @@ jobs:
       - name: Python packages (same as the render)
         run: pip install -r requirements.txt -r requirements-cloud.txt --extra-index-url https://download.pytorch.org/whl/cpu
       - name: RIFE on a real Wan clip
+        if: inputs.board != 'skip'
         run: |
           mkdir -p lab
           python - <<'EOF'
@@ -52,7 +53,7 @@ jobs:
                           "-vf","select='between(n,0,3)',scale=480:-1,tile=4x1","lab/rife_strip.jpg"], check=True)
           EOF
       - name: DeepFilterNet on phone takes
-        if: always() && inputs.takes_url != ''
+        if: always() && inputs.takes_url != '' 
         run: |
           python - <<'EOF'
           import io, zipfile, requests, subprocess, time, re
@@ -73,6 +74,19 @@ jobs:
                   dst = Path("lab")/f"{src.stem}.{mode}.wav"; t = time.time()
                   how = denoise.clean(src, dst)
                   print(f"{src.name} {how}: {time.time()-t:.1f}s  noise/voice/len before {floor(src)} after {floor(dst)}")
+          EOF
+      - name: IndicTrans2 te -> en / hi
+        if: always()
+        run: |
+          python - <<'EOF'
+          import json, time
+          from ytauto import translate
+          b = json.load(open("boards/2026-12-14.json", encoding="utf-8"))
+          lines = [x["narration"] for x in b["beats"][:6]] + [b["title"].split("|")[0]]
+          for lang in ("en", "hi"):
+              t = time.time(); out = translate.batch(lines, lang)
+              print(lang, f"{time.time()-t:.0f}s")
+              for a, c in zip(lines, out or []): print("  ", a[:60], "->", c)
           EOF
       - uses: actions/upload-artifact@v4
         if: always()
