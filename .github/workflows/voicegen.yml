@@ -43,7 +43,7 @@ jobs:
         run: |
           COMMIT=$(python -c "import re;print(re.search(r'SEEDVC_COMMIT = \"(\w+)\"', open('ytauto/kaggle_vc.py').read()).group(1))")
           git clone -q https://github.com/Plachtaa/seed-vc.git /tmp/svc && git -C /tmp/svc checkout -q $COMMIT
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu   # seed-vc uses torch.jit.script (removed in the newest torch)
           pip install -q numpy munch einops librosa soundfile hydra-core pydub descript-audio-codec "transformers==4.46.3" scipy requests
           sed -i -E "s/torchaudio\.save\((.*), vc_wave\.cpu\(\), sr\)/__import__('soundfile').write(\1, vc_wave.cpu().squeeze(0).numpy(), sr)/" /tmp/svc/inference.py
       - uses: actions/download-artifact@v4
