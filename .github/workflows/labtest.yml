@@ -32,7 +32,11 @@ jobs:
           from pathlib import Path
           from ytauto import gpu_pull, rife, clips
           done = gpu_pull.status("${{ inputs.board }}").get("done") or {}
-          print("clips done on the board:", len(done))
+          if not done:   # any board in the queue with a finished clip
+              for q in requests.get(f"{gpu_pull._site()}/api/clips", headers={"x-gpu-key": gpu_pull._key()}, timeout=30).json().get("queue") or []:
+                  done = dict(q.get("done") or {}) or done
+                  if done: print("using board", q.get("board")); break
+          print("clips done:", len(done))
           jid, url = next(iter(done.items()))
           src = Path("lab/clip.mp4"); src.write_bytes(requests.get(url, timeout=120).content)
           print("source", rife.probe(src))
@@ -44,7 +48,7 @@ jobs:
                           "-vf","select='between(n,0,3)',scale=480:-1,tile=4x1","lab/rife_strip.jpg"], check=True)
           EOF
       - name: DeepFilterNet on phone takes
-        if: inputs.takes_url != ''
+        if: always() && inputs.takes_url != ''
         run: |
           python - <<'EOF'
           import io, zipfile, requests, subprocess, time, re

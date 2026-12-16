@@ -135,6 +135,9 @@ def main() -> int:
                                   synthetic=any(c.get("ai") for c in credits), log=log)
             entry.update(pub, status="awaiting_review" if pub.get("review") else "scheduled" if pub["publish_at"] else "published")
             if args.engine == "motion":
+                # te/en/hi subtitle tracks + en/hi title and description (never fails the upload)
+                from . import captions
+                pub["captions"] = captions.publish(pub["video_id"], board, info["props"], desc, log)
                 # 48 h thumbnail swap candidates, committed by the workflow (ytauto/analytics.py swaps them in)
                 tdir = settings.ROOT / "thumbs" / pub["video_id"]
                 tdir.mkdir(parents=True, exist_ok=True)
