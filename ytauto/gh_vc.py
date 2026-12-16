@@ -27,7 +27,7 @@ import numpy as np
 
 from . import kaggle_vc as kv
 
-PARTS = int(os.getenv("VC_GH_PARTS", "8"))
+PARTS = int(os.getenv("VC_GH_PARTS", "16"))   # 10 min video -> ~45-50 min per job (CPU ~67x real time, tested 2026-12-16)
 TIMEOUT_S = int(os.getenv("VC_GH_TIMEOUT_S", str(3 * 3600)))
 SVC = Path(os.getenv("SEEDVC_DIR", "/tmp/svc"))
 
