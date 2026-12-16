@@ -153,7 +153,7 @@ jobs:
         if: always()
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
-          git add logs/ thumbs/ && git commit -qm "chore(render): run ${{ github.run_number }} log" && git pull -q --rebase && git push -q || true
+          git add logs/ thumbs/ data/gpu_ledger.json && git commit -qm "chore(render): run ${{ github.run_number }} log" && git pull -q --rebase && git push -q || true
 
       - name: Email - ready for review
         if: success() && env.UPLOAD == 'true'

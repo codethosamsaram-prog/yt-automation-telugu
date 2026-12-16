@@ -1,0 +1,6 @@
+[
+ {"kind": "clip-compare-p100", "run": "2026-12-14 17:16:39", "hours": 3.0, "estimated": true},
+ {"kind": "clip-compare", "run": "2026-12-14 20:09:56", "hours": 3.0, "estimated": true},
+ {"kind": "clips-test", "run": "2026-12-15 10:00:00", "hours": 0.6, "estimated": true},
+ {"kind": "clips", "run": "2026-12-15 14:34:38.867000", "hours": 5.2, "estimated": true}
+]

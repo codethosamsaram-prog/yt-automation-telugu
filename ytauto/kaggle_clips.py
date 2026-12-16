@@ -6,6 +6,11 @@ its hour budget is used. Kaggle gives 30 GPU hours a week and stops a session at
 
 Starts nothing when the queue has no pending clips, or when the worker is already queued/running.
 
+GPU reserve (owner 2026-12-16, after the Lepakshi voice change got stuck behind an exhausted week): every finished
+session's real hours go into data/gpu_ledger.json; a new session's budget is capped at what is left of 30 h in the
+last 7 days MINUS a reserve (GPU_RESERVE_H, 3 h) kept for the voice change / TTS. Under 1 h left = no session (the
+render then uses the AI stills for clips that weren't made).
+
     python -m ytauto.kaggle_clips start [--hours 11.3]   # (kaggleclips.yml runs this daily)
     python -m ytauto.kaggle_clips status                 # kernel state + the tail of its log
 """
@@ -20,10 +25,81 @@ from pathlib import Path
 
 import requests
 
+import csv
+import io
+import os
+from datetime import datetime, timedelta, timezone
+
 from . import gpu_pull, kaggle_vc, settings
 
 SLUG = "ytauto-clip-worker"          # must differ from every dataset slug (Kaggle 409s otherwise)
 KERNEL = settings.ROOT / "gpu_worker" / "kaggle_kernel.py"
+LEDGER = settings.ROOT / "data" / "gpu_ledger.json"
+WEEKLY_H = float(os.getenv("KAGGLE_WEEKLY_H", "30"))
+RESERVE_H = float(os.getenv("GPU_RESERVE_H", "3"))      # always left for voice change + TTS (~10 min per video)
+MIN_SESSION_H = 1.0
+
+
+def _ledger() -> list[dict]:
+    try:
+        return json.loads(LEDGER.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return []
+
+
+def _last_run() -> str | None:
+    """lastRunTime of the clip worker (identifies the session) from `kernels list --mine`."""
+    r = kaggle_vc._kaggle("kernels", "list", "--mine", "-v", "--page-size", "50", check=False)
+    for row in csv.DictReader(io.StringIO(r.stdout)):
+        if row.get("ref", "").endswith("/" + SLUG):
+            return row.get("lastRunTime")
+    return None
+
+
+def record_finished() -> None:
+    """Add the last finished session's real hours to the ledger (once per session)."""
+    st = state().lower()
+    if any(f"kernelworkerstatus.{k}" in st for k in ("running", "queued")) or "complete" not in st and "error" not in st:
+        return
+    run = _last_run()
+    led = _ledger()
+    if not run or any(e.get("run") == run for e in led):
+        return
+    hours = None
+    with tempfile.TemporaryDirectory() as work:
+        kaggle_vc._CWD = work
+        kaggle_vc._kaggle("kernels", "output", _kid(), "-p", ".", "--file-pattern", r".*\.log$", check=False)
+        for f in Path(work).glob("*.log"):
+            txt = f.read_text(errors="ignore")
+            m = [l for l in txt.replace("\\n", "\n").splitlines() if "SESSION_DONE" in l]
+            if m:
+                try:
+                    hours = float(m[-1].split("hours")[-1].strip(" \"',]}"))
+                except ValueError:
+                    pass
+    if hours is None:      # killed / crashed without the final line: count the worst case
+        hours = 12.0
+    led.append({"kind": "clips", "run": run, "hours": round(hours + 0.15, 2)})   # + install/download time
+    LEDGER.parent.mkdir(parents=True, exist_ok=True)
+    LEDGER.write_text(json.dumps(led, indent=1), encoding="utf-8")
+    print(f"[kaggle-clips] ledger: session {run} used {hours:.2f} h")
+
+
+def used_7d() -> float:
+    cut = datetime.now(timezone.utc) - timedelta(days=7)
+    tot = 0.0
+    for e in _ledger():
+        try:
+            t = datetime.fromisoformat(e["run"].replace(" ", "T")).replace(tzinfo=timezone.utc)
+        except Exception:  # noqa: BLE001
+            continue
+        if t >= cut:
+            tot += float(e.get("hours", 0))
+    return tot
+
+
+def allowed_hours(requested: float) -> float:
+    return round(max(0.0, min(requested, WEEKLY_H - RESERVE_H - used_7d())), 2)
 
 
 def _kid() -> str:
@@ -58,6 +134,16 @@ def start(hours: float, force: bool = False) -> int:
         st = state().lower()
     if not force and any(f"kernelworkerstatus.{k}" in st for k in ("running", "queued")):
         print(f"[kaggle-clips] worker already busy ({st[-60:]}); {n} clips pending")
+        return 0
+    try:
+        record_finished()
+    except Exception as exc:  # noqa: BLE001 - the ledger must never block the worker... but see allowed_hours
+        print(f"[kaggle-clips] ledger update failed: {exc}")
+    want, hours = hours, allowed_hours(hours)
+    print(f"[kaggle-clips] GPU used in the last 7 days {used_7d():.1f} h of {WEEKLY_H:.0f}; reserve {RESERVE_H} h "
+          f"for voice change; session budget {hours} h (asked {want})")
+    if hours < MIN_SESSION_H:
+        print("[kaggle-clips] not starting: the rest of the week's GPU is kept for the voice change")
         return 0
     src = (KERNEL.read_text(encoding="utf-8").replace("__SITE__", gpu_pull._site())
            .replace("__KEY__", gpu_pull._key()).replace("__HOURS__", str(hours)))

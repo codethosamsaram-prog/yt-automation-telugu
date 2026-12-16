@@ -18,6 +18,7 @@ concurrency: { group: kaggle-clips, cancel-in-progress: false }
 jobs:
   start:
     runs-on: ubuntu-latest
+    permissions: { contents: write }
     env:
       GPU_SECRET: ${{ secrets.GPU_SECRET }}
       RECORDER_URL: ${{ vars.RECORDER_URL }}
@@ -31,3 +32,8 @@ jobs:
       - run: pip install -q -r requirements.txt "kaggle>=1.7.4.5" six
       - name: Start a session if clips are pending
         run: python -m ytauto.kaggle_clips start --hours "${{ github.event.inputs.hours || '11.3' }}"
+      - name: Save the GPU ledger (hours used per session, for the voice-change reserve)
+        if: always()
+        run: |
+          git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
+          git add data/gpu_ledger.json 2>/dev/null && git commit -qm "chore(gpu): ledger" && git pull -q --rebase && git push -q || true
