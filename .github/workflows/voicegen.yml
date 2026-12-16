@@ -21,6 +21,7 @@ jobs:
           # parler-tts (2024) uses torch.jit.script, which the newest torch removed: pin a 2024 torch
           pip install -q torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
           pip install -q git+https://github.com/huggingface/parler-tts.git soundfile librosa "numpy<2"
+          pip install -q -U "protobuf>=5.26"   # new sentencepiece model_pb2 needs protobuf runtime_version
       - run: python -m ytauto.voicegen make --board "${{ inputs.board }}" --out voice
       - uses: actions/upload-artifact@v4
         with: { name: voice-make, path: voice/, retention-days: 14 }
