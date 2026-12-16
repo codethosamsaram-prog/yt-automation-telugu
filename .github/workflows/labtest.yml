@@ -37,8 +37,12 @@ jobs:
                   done = dict(q.get("done") or {}) or done
                   if done: print("using board", q.get("board")); break
           print("clips done:", len(done))
-          jid, url = next(iter(done.items()))
-          src = Path("lab/clip.mp4"); src.write_bytes(requests.get(url, timeout=120).content)
+          src = Path("lab/clip.mp4")
+          if done:
+              src.write_bytes(requests.get(next(iter(done.values())), timeout=120).content)
+          else:   # no Wan clip anywhere yet: a moving 832x480 16 fps test clip, same shape as Wan's
+              subprocess.run(["ffmpeg","-loglevel","error","-y","-f","lavfi","-i","testsrc2=size=832x480:rate=16:duration=5",
+                              "-pix_fmt","yuv420p",str(src)], check=True)
           print("source", rife.probe(src))
           t = time.time(); secs = clips._normalize(str(src), Path("lab/clip.norm.mp4"))
           print(f"normalize with RIFE: {time.time()-t:.0f}s, {secs:.2f}s long, rife file:", Path("lab/clip.norm.rife.mp4").exists())
