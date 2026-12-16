@@ -269,9 +269,13 @@ class Storyboard(BaseModel):
                                                (not spec.get("photo") or spec["photo"].get("search"))):
                 raise ValueError(f"characters.{k}: needs 'look' (and 'photo': {{'search', 'pick'}} if given)")
         return v
-    shorts: list[ShortSpec] = Field(default_factory=list, max_length=3, description=(
-        "2 Shorts cut from the finished video: {from, to (beat indexes, inclusive), title}. 35-50 s each, "
-        "a self-contained mini-story whose last line loops back into its first."))
+    shorts: list[ShortSpec] = Field(default_factory=list, max_length=4, description=(
+        "4 Shorts cut from the finished video (owner 2026-12-16: Shorts-first growth, one goes public per day): "
+        "{from, to (beat indexes, inclusive), title}. 35-50 s each, a self-contained mini-story that opens on its own "
+        "hook and ends on a cliffhanger the full video pays off. Missing ones are auto-cut around reveal beats."))
+    comment: str = Field("", max_length=500, description=(
+        "Optional: ONE Telugu question the channel posts under the video when it goes public (owner 2026-12-16), "
+        "about this video's open mystery, so viewers answer in the comments."))
     thumbnail_variants: list[ThumbVariant] = Field(default_factory=list, max_length=3, description=(
         "2 alternative thumbnails (different angles) swapped in after 48 h if the click-through rate is low."))
     beats: list[Beat]
@@ -378,6 +382,8 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
         board["warnings"].append(f"{real}/{len(all_shots)} shots are real photos; aim for 40-50% real, rest AI scenes")
     if not any(b["callout"] for b in board["beats"]):
         board["warnings"].append("no callout cards: add 'callout' to the key stat/hook beats")
+    if len(board.get("shorts") or []) < 4:
+        board["warnings"].append(f"{len(board.get('shorts') or [])} shorts: write 4 (the rest are auto-cut around reveals)")
     return board
 
 

@@ -1,0 +1,50 @@
+"""Small free growth boosts on every upload (owner 2026-12-16: "more views and subscribers").
+
+* Playlists by category: the video joins its category's playlist (created on first use, public), so a viewer who
+  finishes one video gets the next in the same series (session watch time is what YouTube rewards).
+* The question comment: a board's "comment" (or a default question) travels in the "Yes, publish" link; the Vercel
+  publish endpoint posts it under the video once it is public. The API can't pin a comment: pin it in Studio.
+End screens are not in the YouTube API: set them once per video in Studio, or not at all.
+"""
+
+from __future__ import annotations
+
+PLAYLISTS = {
+    "temple": ("ఆలయ రహస్యాలు | Temple Mysteries", "Telugu deep dives into India's temple mysteries."),
+    "museum": ("మ్యూజియం నిధులు | Museum Treasures", "The stories behind the world's great museum treasures."),
+    "richest": ("చరిత్రలో ధనవంతులు | Richest in History", "The richest people of every era, in Telugu."),
+    "mahabharata": ("మహాభారతం తెలియని కథలు | Untold Mahabharata", "Lesser-known Mahabharata stories, with their sources."),
+    "moral": ("షాకింగ్ నీతి కథలు | Shocking Moral Stories", "Old stories with twists, and the moral of each."),
+    "culture": ("అద్భుత సంస్కృతులు | Hidden Cultures", "Little-known human cultures and customs."),
+    "history": ("చరిత్ర రహస్యాలు | History Mysteries", "Wars, lost cities and mysteries of history, in Telugu."),
+}
+DEFAULT_COMMENT = ("ఈ కథలో మిమ్మల్ని ఎక్కువగా ఆశ్చర్యపరిచిన నిజం ఏది? 👇 కామెంట్‌లో చెప్పండి. "
+                   "తర్వాత ఏ రహస్యం గురించి వీడియో చేయాలి?")
+
+
+def comment(board: dict) -> str:
+    return (board.get("comment") or DEFAULT_COMMENT).strip()[:500]
+
+
+def add_to_playlist(yt, video_id: str, board: dict, log) -> str | None:
+    """Put the video in its category playlist (created if missing). Never raises."""
+    cat = board.get("category") or "history"
+    title, desc = PLAYLISTS.get(cat, PLAYLISTS["history"])
+    try:
+        pid = None
+        req = yt.playlists().list(part="snippet", mine=True, maxResults=50)
+        while req is not None and not pid:
+            resp = req.execute()
+            pid = next((p["id"] for p in resp.get("items", []) if p["snippet"]["title"] == title), None)
+            req = yt.playlists().list_next(req, resp)
+        if not pid:
+            pid = yt.playlists().insert(part="snippet,status", body={
+                "snippet": {"title": title, "description": desc, "defaultLanguage": "te"},
+                "status": {"privacyStatus": "public"}}).execute()["id"]
+        yt.playlistItems().insert(part="snippet", body={"snippet": {
+            "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": video_id}}}).execute()
+        log.event("growth", f"added to playlist '{title}'")
+        return pid
+    except Exception as exc:  # noqa: BLE001
+        log.event("growth", f"playlist skipped: {str(exc)[:200]}")
+        return None

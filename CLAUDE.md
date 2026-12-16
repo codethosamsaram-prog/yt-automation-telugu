@@ -139,7 +139,12 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
 1. **Length: 10+ minutes, always.** 950-1,250 Telugu words, 80-110 beats, 5-7 chapters (the writer refuses less).
 2. **Full details of the subject.** Cover it completely: origin/legend, history, names and meanings, the people
    who run it, unusual facts, the main event minute by minute, aftermath, open mystery. Every fact sourced.
-3. **At least 25 AI video clips per video** (owner 2026-12-16; 25-32, 6-8 of them `hero`), made on the Kaggle GPU worker. The writer refuses fewer.
+3. **Write 25-32 AI video clip shots per video** (owner 2026-12-16; 6-8 of them `hero`), made on the Kaggle GPU worker. The writer refuses fewer.
+   **Best effort at render time** (owner, same day, "do all the above"): the render never waits more than 45 min for
+   clips; a shot whose clip isn't ready stays a parallax still. Publishing on schedule beats waiting for the GPU.
+3b. **Shorts-first growth** (owner 2026-12-16): write 4 `shorts` per board (missing ones are auto-cut around reveals);
+   after "Yes, publish" they go public one a day at 18:00 IST. Every board may set `"comment"`: one Telugu question
+   the channel posts under the video (default question otherwise). Videos join their category playlist automatically.
 4. **Everything else = detailed AI images + real photos.** Aim for ~20-30 real archive photos (look at the contact
    sheets and set `pick`), the rest AI stills.
 5. **No captions on real photos.** No `label` on a real-photo shot, no `inset.label` (the renderer drops them anyway).

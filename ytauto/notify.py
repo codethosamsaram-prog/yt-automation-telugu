@@ -35,8 +35,15 @@ def recorder_link(day: str) -> str:
     return f"{_base()}/?d={day}&k={sign('rec:' + day)}"
 
 
-def publish_link(video_id: str) -> str:
-    return f"{_base()}/api/publish?v={video_id}&s={sign('pub:' + video_id)}"
+def publish_link(video_id: str, shorts: list[str] | None = None, comment: str = "") -> str:
+    """The "Yes, publish" link. With shorts: they go public one a day after it (18:00 IST, day 1, 2, ...);
+    with comment: the channel posts it under the video once it is public (owner 2026-12-16)."""
+    if not shorts and not comment:
+        return f"{_base()}/api/publish?v={video_id}&s={sign('pub:' + video_id)}"
+    from urllib.parse import quote
+    sh = ",".join(shorts or [])
+    return (f"{_base()}/api/publish?v={video_id}&sh={sh}&c={quote(comment)}"
+            f"&s={sign(f'pub:{video_id}:{sh}:{comment}')}")
 
 
 def _button(url: str, text: str, color: str = "#E5484D") -> str:
@@ -44,14 +51,15 @@ def _button(url: str, text: str, color: str = "#E5484D") -> str:
             f'padding:16px 28px;border-radius:12px;font:600 18px sans-serif;text-decoration:none">{text}</a>')
 
 
-def send(subject: str, body_html: str, attach: Path | None = None) -> None:
+def send(subject: str, body_html: str, attach: Path | list[Path] | None = None) -> None:
     user = os.environ["GMAIL_USER"]
     msg = EmailMessage()
     msg["From"], msg["To"], msg["Subject"] = f"YT Robot <{user}>", os.getenv("NOTIFY_TO") or user, subject
     msg.set_content("Open this email in an app that shows HTML.")
     msg.add_alternative(f'<div style="font:16px/1.5 sans-serif;max-width:560px">{body_html}</div>', subtype="html")
-    if attach and attach.exists():
-        msg.add_attachment(attach.read_bytes(), maintype="image", subtype="jpeg", filename=attach.name)
+    for a in (attach if isinstance(attach, list) else [attach] if attach else []):
+        if a.exists():
+            msg.add_attachment(a.read_bytes(), maintype="image", subtype="jpeg", filename=a.name)
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as s:
         s.login(user, os.environ["GMAIL_APP_PASSWORD"].replace(" ", ""))
         s.send_message(msg)
@@ -109,21 +117,27 @@ def review() -> None:
         run = json.loads(f.read_text(encoding="utf-8"))
         if (run.get("youtube") or {}).get("video_id"):
             entry = {"video_id": run["youtube"]["video_id"], "title": run.get("title", ""),
-                     "shorts": run["youtube"].get("shorts") or []}
+                     "shorts": run["youtube"].get("shorts") or [], "comment": run["youtube"].get("comment") or ""}
             break
     entry = entry or next(e for e in reversed(runlog.history()) if e.get("video_id"))
     vid = entry["video_id"]
+    shorts = entry.get("shorts") or []
+    thumbs = [p for p in [settings.OUTPUT / "thumbnail.jpg", *sorted(settings.OUTPUT.glob("thumb_*.jpg"))] if p.exists()][:3]
     send(f"✅ Video ready for review: {entry.get('title', vid)[:70]}",
          f"<h2>{html.escape(entry.get('title', ''))}</h2>"
          f"<p>Uploaded as <b>private</b>. Watch it first (you're signed in to YouTube on your phone):</p>"
          f"<p>{_button(f'https://youtu.be/{vid}', '▶ Watch the video', '#3E63DD')}</p>"
-         f"<p>Happy with it? One tap makes it public:</p>"
-         f"<p>{_button(publish_link(vid), '✅ Yes, publish')}</p>"
+         f"<p>Happy with it? One tap makes it public"
+         + (f", then its {len(shorts)} Shorts go public <b>one a day</b> at 6 PM" if shorts else "")
+         + (", and the channel posts a question comment under it (pin it in YouTube Studio)" if entry.get("comment") else "")
+         + f":</p><p>{_button(publish_link(vid, [s['video_id'] for s in shorts], entry.get('comment', '')), '✅ Yes, publish')}</p>"
          + "".join(f"<hr><p><b>Short {n}:</b> {html.escape(sh.get('title', ''))}</p>"
-                   f"<p>{_button(sh['url'], '▶ Watch', '#3E63DD')} {_button(publish_link(sh['video_id']), '✅ Publish')}</p>"
-                   for n, sh in enumerate(entry.get("shorts") or [], 1))
+                   f"<p>{_button(sh['url'], '▶ Watch', '#3E63DD')} {_button(publish_link(sh['video_id']), 'Publish now')}</p>"
+                   for n, sh in enumerate(shorts, 1))
+         + (f"<hr><p><b>3 thumbnails attached.</b> For more views: YouTube Studio → this video → Thumbnail → "
+            f"<b>Test &amp; Compare</b> → add all 3. YouTube keeps the one people click most.</p>" if len(thumbs) > 1 else "")
          + f"<p style='color:#888;font-size:13px'>Not happy? Do nothing — it stays private.</p>",
-         attach=settings.OUTPUT / "thumbnail.jpg")
+         attach=thumbs)
 
 
 def failed(why: str, url: str) -> None:

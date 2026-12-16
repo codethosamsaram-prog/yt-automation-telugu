@@ -28,7 +28,9 @@ from . import scenes
 from .scenes import expand
 
 CACHE = settings.ROOT / "cache" / "pulled"
-WAIT_MIN = float(__import__("os").getenv("CLIP_WAIT_MIN", "150"))   # max wait for the GPU worker, minutes
+# owner 2026-12-16: clips are BEST EFFORT, the video never waits long for them (shots without a clip stay parallax
+# stills); the board still asks for 25-32 clips so the GPU makes as many as it can, ahead of time for queued scripts.
+WAIT_MIN = float(__import__("os").getenv("CLIP_WAIT_MIN", "45"))    # max wait for the GPU worker, minutes
 # owner 2026-12-16: clips are made AHEAD (queued scripts), so the render only waits while clips are really coming:
 # worker not running (queued/stuck/none) -> give up after IDLE_WAIT_MIN; running but no new clip of THIS video for
 # STALL_WAIT_MIN -> give up. Saves GitHub minutes; clips that arrive later are used on the next render.

@@ -138,6 +138,10 @@ def main() -> int:
                 # te/en/hi subtitle tracks + en/hi title and description (never fails the upload)
                 from . import captions
                 pub["captions"] = captions.publish(pub["video_id"], board, info["props"], desc, log)
+                # owner 2026-12-16: category playlist now; the question comment is posted by the publish button
+                from . import growth
+                pub["playlist"] = growth.add_to_playlist(uploader.service(), pub["video_id"], board, log)
+                pub["comment"] = growth.comment(board)
                 # 48 h thumbnail swap candidates, committed by the workflow (ytauto/analytics.py swaps them in)
                 tdir = settings.ROOT / "thumbs" / pub["video_id"]
                 tdir.mkdir(parents=True, exist_ok=True)

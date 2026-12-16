@@ -21,12 +21,37 @@ from . import settings
 MAX_S = 59.0  # stay a classic Short (< 60 s) everywhere
 
 
+WANT = 4   # owner 2026-12-16: 4 Shorts per video, released one a day (YouTube quota: 5 uploads/day incl. the long one)
+
+
+def _auto(board: dict) -> list[dict]:
+    """Extra Shorts when the board names fewer than WANT: the build-up to each reveal beat (6 beats ending on it),
+    not overlapping the board's own Shorts or each other."""
+    used = {b for sp in board.get("shorts") or [] for b in range(sp["from"], sp["to"] + 1)}
+    hook = board["title"].split("|")[0].strip()
+    out = []
+    beats = board["beats"]
+    cands = [i for i, b in enumerate(beats) if b.get("reveal")] + [i for i, b in enumerate(beats) if b.get("callout")]
+    for i in cands:
+        a = max(1, i - 5)
+        span = set(range(a, i + 1))
+        if i < 6 or span & used:
+            continue
+        used |= span
+        out.append({"from": a, "to": i, "title": hook, "auto": True})
+        if len(board.get("shorts") or []) + len(out) >= WANT:
+            break
+    return out
+
+
 def ranges(board: dict, props: dict) -> list[dict]:
     """Seconds (start, end) in the final video for each storyboard Short, from the scenes' beat tags."""
     from .motion_engine import _scene_starts
     starts, fps, T = _scene_starts(props), props["fps"], props["transitionFrames"]
     out = []
-    for k, sp in enumerate(board.get("shorts") or []):
+    specs = list(board.get("shorts") or [])[:WANT]
+    specs += _auto(board) if len(specs) < WANT else []
+    for k, sp in enumerate(specs):
         idx = [n for n, s in enumerate(props["scenes"]) if sp["from"] <= s.get("beat", -1) <= sp["to"]]
         if not idx:
             continue
@@ -38,7 +63,10 @@ def ranges(board: dict, props: dict) -> list[dict]:
     return out
 
 
-def _ass(title: str, path: Path) -> None:
+END_TEXT = "పూర్తి కథ ఛానెల్‌లో..."   # last 3 s: the cliffhanger points to the full video
+
+
+def _ass(title: str, path: Path, dur: float = 600.0) -> None:
     hook = title.split("|")[0].strip()
     hook = re.sub(r"[{}\\]", "", hook)
     path.write_text(f"""[Script Info]
@@ -51,17 +79,23 @@ WrapStyle: 0
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Hook,Noto Sans Telugu,86,&H0000E5FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,3,8,70,70,250,1
+Style: End,Noto Sans Telugu,72,&H00FFFFFF,&H000000FF,&H00000000,&HAA000000,-1,0,0,0,100,100,0,0,3,18,0,2,70,70,330,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.00,0:10:00.00,Hook,,0,0,0,,{hook}
+Dialogue: 0,{_t(max(0.0, dur - 3.0))},{_t(dur)},End,,0,0,0,,{{\\fad(250,0)}}{END_TEXT}
 """, encoding="utf-8")
+
+
+def _t(x: float) -> str:
+    return f"{int(x // 3600)}:{int(x // 60 % 60):02d}:{x % 60:05.2f}"
 
 
 def cut(final: Path, r: dict, out: Path, work: Path) -> Path:
     ass = work / f"short_{r['n']}.ass"
-    _ass(r["title"], ass)
     dur = r["end"] - r["start"]
+    _ass(r["title"], ass, dur)
     sub = str(ass).replace("\\", "/").replace(":", "\\:")
     vf = ("[0:v]split[a][b];"
           "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:4,eq=brightness=-0.12[bg];"

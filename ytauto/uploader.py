@@ -25,6 +25,7 @@ TOKEN_URI = "https://oauth2.googleapis.com/token"
 AUTH_URL = "https://accounts.google.com/o/oauth2/v2/auth"
 # full YouTube access: upload + make public (the "Yes, publish" button) + delete. Upload-only could not publish.
 SCOPES = ["https://www.googleapis.com/auth/youtube",
+          "https://www.googleapis.com/auth/youtube.force-ssl",       # 2026-12-16: subtitle tracks + the question comment
           "https://www.googleapis.com/auth/yt-analytics.readonly"]   # + analytics (2026-11-28): ytauto.analytics
 P = settings.CFG["publish"]
 
