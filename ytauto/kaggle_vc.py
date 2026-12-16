@@ -39,14 +39,18 @@ SEEDVC_COMMIT = "51383efd921027683c89e5348211d93ff12ac2a8"   # the commit tested
 STEPS = int(os.getenv("VC_STEPS", "50"))   # owner picked "C" 2026-11-27: v1, 50 steps, cfg 0.7, f0 on + auto-f0 (keeps his intonation/pronunciation)
 TIMEOUT_S = int(os.getenv("VC_TIMEOUT_S", "3600"))
 QUEUE_LIMIT_S = int(os.getenv("VC_QUEUE_LIMIT_S", "900"))    # still QUEUED after 15 min -> fall back
+# owner 2026-12-16: the Kaggle GPU queue can stall for hours, so a stuck GPU run falls back to Kaggle CPU sessions
+# (no GPU queue; same model + settings, ~30x slower than real time) split into parallel parts.
+CPU_PARTS = int(os.getenv("VC_CPU_PARTS", "3"))
+CPU_TIMEOUT_S = int(os.getenv("VC_CPU_TIMEOUT_S", str(4 * 3600)))
 
 KERNEL_SCRIPT = r'''
 import json, os, re, subprocess, sys, glob
 import numpy as np, soundfile as sf
-COMMIT, STEPS = "{commit}", {steps}
-src = glob.glob("/kaggle/input/**/joined.wav", recursive=True)[0]
+COMMIT, STEPS, PART, FP16 = "{commit}", {steps}, {part}, "{fp16}"
+src = glob.glob(f"/kaggle/input/**/joined_{{PART}}.wav", recursive=True)[0]
 tgt = glob.glob("/kaggle/input/**/target.wav", recursive=True)[0]
-cuts = json.load(open(glob.glob("/kaggle/input/**/cuts.json", recursive=True)[0]))
+cuts = json.load(open(glob.glob(f"/kaggle/input/**/cuts_{{PART}}.json", recursive=True)[0]))
 run = lambda c: subprocess.run(c, shell=True, check=True)
 run("git clone -q https://github.com/Plachtaa/seed-vc.git /tmp/svc && cd /tmp/svc && git checkout -q " + COMMIT)
 run("pip install -q munch einops librosa soundfile hydra-core pydub descript-audio-codec 'transformers==4.46.3'")
@@ -56,7 +60,7 @@ code = re.sub(r"torchaudio\.save\((.*), vc_wave\.cpu\(\), sr\)",
               r"__import__('soundfile').write(\1, vc_wave.cpu().squeeze(0).numpy(), sr)", code)
 open(p, "w").write(code)
 run(f"cd /tmp/svc && USE_TF=0 TRANSFORMERS_NO_TF=1 USE_FLAX=0 python inference.py --source {{src}} --target {{tgt}} --output /tmp/out "
-    f"--diffusion-steps {{STEPS}} --length-adjust 1.0 --inference-cfg-rate 0.7 --f0-condition True --auto-f0-adjust True --fp16 True")
+    f"--diffusion-steps {{STEPS}} --length-adjust 1.0 --inference-cfg-rate 0.7 --f0-condition True --auto-f0-adjust True --fp16 {{FP16}}")
 y, sr = sf.read(glob.glob("/tmp/out/*.wav")[0])
 os.makedirs("/kaggle/working/vc", exist_ok=True)
 k = sr / {src_sr}   # cuts are in source samples; the f0 model writes 44.1 kHz
@@ -105,11 +109,15 @@ def convert_zip(data: bytes) -> bytes:
     backend = os.getenv("VC_BACKEND", "auto")
     if backend in ("auto", "kaggle") and os.getenv("KAGGLE_USERNAME"):
         try:
-            return _convert_kaggle(data)
+            return _convert_kaggle(data, gpu=True)
+        except SystemExit as exc:
+            print(f"[vc] Kaggle GPU failed ({str(exc)[:200]}); falling back to {CPU_PARTS} Kaggle CPU sessions")
+        try:
+            return _convert_kaggle(data, gpu=False)
         except SystemExit as exc:
             if backend == "kaggle":
                 raise
-            print(f"[vc] Kaggle failed ({str(exc)[:200]}); falling back to the HF Space")
+            print(f"[vc] Kaggle CPU failed ({str(exc)[:200]}); falling back to the HF Space")
     return _convert_hf(data)
 
 
@@ -144,7 +152,7 @@ def _convert_hf(data: bytes) -> bytes:
     return buf.getvalue()
 
 
-def _convert_kaggle(data: bytes) -> bytes:
+def _convert_kaggle(data: bytes, gpu: bool = True) -> bytes:
     user = os.environ["KAGGLE_USERNAME"]   # + KAGGLE_KEY (legacy) or KAGGLE_TOKEN / KAGGLE_API_TOKEN (KGAT_)
     takes: list[tuple[str, np.ndarray]] = []
     with zipfile.ZipFile(io.BytesIO(data)) as z, tempfile.TemporaryDirectory() as tmp:
@@ -157,26 +165,29 @@ def _convert_kaggle(data: bytes) -> bytes:
     if not takes:
         raise SystemExit("[vc] no beat_NN files in the zip")
 
-    parts, cuts, pos = [np.zeros(GAP, np.float32)], [], GAP
-    for name, y in takes:
-        cuts.append({"name": name, "start": pos, "end": pos + len(y)})
-        parts += [y, np.zeros(GAP, np.float32)]
-        pos += len(y) + GAP
-    joined = np.concatenate(parts)
-    print(f"[vc] {len(takes)} takes, {len(joined) / SR:.0f} s of audio -> Kaggle GPU")
+    nparts = 1 if gpu else max(1, min(CPU_PARTS, len(takes)))
+    size = -(-len(takes) // nparts)
+    groups = [takes[i:i + size] for i in range(0, len(takes), size)]
+    kind = "GPU" if gpu else "CPU"
+    print(f"[vc] {len(takes)} takes, {sum(len(y) for _, y in takes) / SR:.0f} s of audio -> Kaggle {kind} x{len(groups)}")
 
     global _CWD
     with tempfile.TemporaryDirectory() as work:
         _CWD = work
-        ds, kn, out = Path(work, "ds"), Path(work, "kn"), Path(work, "out")
-        for d in (ds, kn, out):
-            d.mkdir()
-        _write(ds / "joined.wav", joined)
+        ds = Path(work, "ds")
+        ds.mkdir()
+        for k, group in enumerate(groups):
+            parts, cuts, pos = [np.zeros(GAP, np.float32)], [], GAP
+            for name, y in group:
+                cuts.append({"name": name, "start": pos, "end": pos + len(y)})
+                parts += [y, np.zeros(GAP, np.float32)]
+                pos += len(y) + GAP
+            _write(ds / f"joined_{k}.wav", np.concatenate(parts))
+            (ds / f"cuts_{k}.json").write_text(json.dumps(cuts))
         _write(ds / "target.wav", _load(_target())[: 25 * SR])
-        (ds / "cuts.json").write_text(json.dumps(cuts))
-        ds_id = f"{user}/ytauto-vc-takes"
+        ds_id = f"{user}/ytauto-vc-takes" + ("" if gpu else "-cpu")
         (ds / "dataset-metadata.json").write_text(json.dumps(
-            {"title": "ytauto-vc-takes", "id": ds_id, "licenses": [{"name": "other"}]}))
+            {"title": ds_id.split("/")[1], "id": ds_id, "licenses": [{"name": "other"}]}))
         exists = _kaggle("datasets", "status", ds_id, check=False).returncode == 0
         r = (_kaggle("datasets", "version", "-p", "ds", "-m", time.strftime("%Y-%m-%d %H:%M"), check=False) if exists
              else _kaggle("datasets", "create", "-p", "ds", check=False))      # new datasets are private
@@ -187,38 +198,49 @@ def _convert_kaggle(data: bytes) -> bytes:
                 break
             time.sleep(10)
 
-        kid = f"{user}/ytauto-voice-change"
-        (kn / "vc.py").write_text(KERNEL_SCRIPT.format(commit=SEEDVC_COMMIT, steps=STEPS, src_sr=SR))
-        (kn / "kernel-metadata.json").write_text(json.dumps({
-            "id": kid, "title": "ytauto-voice-change", "code_file": "vc.py", "language": "python",
-            "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
-            "dataset_sources": [ds_id], "competition_sources": [], "kernel_sources": []}))
-        r = _kaggle("kernels", "push", "-p", "kn", check=False)
-        if r.returncode != 0 or "error" in (r.stdout + r.stderr).lower():
-            raise SystemExit(f"[vc] kernel push failed: {r.stdout} {r.stderr}")
+        kids = []
+        for k in range(len(groups)):
+            kid = f"{user}/ytauto-voice-change" + ("" if gpu else f"-cpu{k}")
+            kn = Path(work, f"kn{k}")
+            kn.mkdir()
+            (kn / "vc.py").write_text(KERNEL_SCRIPT.format(commit=SEEDVC_COMMIT, steps=STEPS, src_sr=SR, part=k,
+                                                           fp16="True" if gpu else "False"))
+            (kn / "kernel-metadata.json").write_text(json.dumps({
+                "id": kid, "title": kid.split("/")[1], "code_file": "vc.py", "language": "python",
+                "kernel_type": "script", "is_private": True, "enable_gpu": gpu, "enable_internet": True,
+                "dataset_sources": [ds_id], "competition_sources": [], "kernel_sources": []}))
+            r = _kaggle("kernels", "push", "-p", kn.name, check=False)
+            if r.returncode != 0 or "error" in (r.stdout + r.stderr).lower():
+                raise SystemExit(f"[vc] kernel push failed ({kid}): {r.stdout} {r.stderr}")
+            kids.append(kid)
 
-        t0, status = time.time(), ""
-        while time.time() - t0 < TIMEOUT_S:
+        t0, done, limit = time.time(), {}, TIMEOUT_S if gpu else CPU_TIMEOUT_S
+        while time.time() - t0 < limit and len(done) < len(kids):
             time.sleep(30)
-            status = _kaggle("kernels", "status", kid, check=False).stdout.lower()
-            if "queued" in status and time.time() - t0 > QUEUE_LIMIT_S:
-                raise SystemExit("still queued on Kaggle after 15 min")
-            if "complete" in status or "error" in status or "cancel" in status:
-                break
-        print(f"[vc] kernel finished in {time.time() - t0:.0f} s: {status.strip()}")
-        _kaggle("kernels", "output", kid, "-p", "out", check=False)
-        if "complete" not in status:
-            log = next(out.glob("*.log"), None)
-            tail = log.read_text(errors="ignore")[-1500:] if log else ""
-            raise SystemExit(f"[vc] Kaggle run failed ({status.strip()}). Log tail:\n{tail}")
-
+            for kid in kids:
+                if kid in done:
+                    continue
+                status = _kaggle("kernels", "status", kid, check=False).stdout.lower()
+                if "queued" in status and time.time() - t0 > QUEUE_LIMIT_S:
+                    raise SystemExit(f"{kid} still queued on Kaggle after {QUEUE_LIMIT_S // 60} min")
+                if "complete" in status or "error" in status or "cancel" in status:
+                    done[kid] = status.strip()
+                    print(f"[vc] {kid} finished after {time.time() - t0:.0f} s: {done[kid]}")
         buf = io.BytesIO()
         with zipfile.ZipFile(buf, "w") as z:
-            for name, _ in takes:
-                f = next(out.rglob(f"{name}.wav"), None)
-                if not f:
-                    raise SystemExit(f"[vc] Kaggle output is missing {name}.wav")
-                z.write(f, f"{name}.wav")
+            for k, kid in enumerate(kids):
+                out = Path(work, f"out{k}")
+                out.mkdir()
+                _kaggle("kernels", "output", kid, "-p", out.name, check=False)
+                if "complete" not in done.get(kid, ""):
+                    log = next(out.glob("*.log"), None)
+                    tail = log.read_text(errors="ignore")[-1500:] if log else ""
+                    raise SystemExit(f"[vc] {kid} failed ({done.get(kid, 'timed out')}). Log tail:\n{tail}")
+                for name, _ in groups[k]:
+                    f = next(out.rglob(f"{name}.wav"), None)
+                    if not f:
+                        raise SystemExit(f"[vc] Kaggle output is missing {name}.wav")
+                    z.write(f, f"{name}.wav")
         return buf.getvalue()
 
 

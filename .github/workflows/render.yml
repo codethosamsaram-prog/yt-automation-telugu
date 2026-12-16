@@ -22,7 +22,7 @@ jobs:
   render:
     runs-on: ubuntu-latest
     permissions: { contents: write }
-    timeout-minutes: 355
+    timeout-minutes: 355   # GPU wait 15 min + CPU fallback up to ~2.5 h + render
     env:
       STORYBOARD: ${{ github.event.inputs.storyboard || github.event.client_payload.storyboard || 'output/storyboard.json' }}
       TAKES_URL: ${{ github.event.inputs.takes_url || github.event.client_payload.takes_url }}
@@ -64,7 +64,7 @@ jobs:
       RECORDER_URL: ${{ vars.RECORDER_URL }}
       VOICE_CHANGE: ${{ vars.VOICE_CHANGE }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # critic.py vision review (frames + thumbnail)
-      VC_QUEUE_LIMIT_S: ${{ vars.VC_QUEUE_LIMIT_S || '900' }}   # Kaggle GPU queue can be slow; give up on it after this
+      VC_QUEUE_LIMIT_S: ${{ vars.VC_QUEUE_LIMIT_S || '900' }}   # Kaggle GPU still queued after this -> parallel Kaggle CPU sessions
       PYTHONIOENCODING: utf-8
     steps:
       - uses: actions/checkout@v4
