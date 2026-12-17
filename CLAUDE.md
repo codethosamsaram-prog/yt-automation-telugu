@@ -136,7 +136,7 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
 
 ## OWNER'S STANDING RULES (2026-11-30): every video, until he changes them
 
-1. **Length: 10+ minutes, always.** 950-1,250 Telugu words, 80-110 beats, 5-7 chapters (the writer refuses less).
+1. **Length: 10+ minutes, always.** 1,000-1,250 (950 renders 9:59; the writer warns under 1,000) Telugu words, 80-110 beats, 5-7 chapters (the writer refuses less).
 2. **Full details of the subject.** Cover it completely: origin/legend, history, names and meanings, the people
    who run it, unusual facts, the main event minute by minute, aftermath, open mystery. Every fact sourced.
 3. **Write 25-32 AI video clip shots per video** (owner 2026-12-16; 6-8 of them `hero`), made on the Kaggle GPU worker. The writer refuses fewer.
@@ -271,6 +271,9 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   - 0:05-0:15: the specific curiosity promise ("ఆ గుడి ఎలా నిలబడిందో... ఈ వీడియో చివర్లో తెలుస్తుంది").
   - 0:15-0:25: credible PROOF on screen (a `document` scene with the verbatim source line, or a real archive `inset`),
     then one line on the twist ahead.
+- **Proof by beat 3, graphics every 5-9 beats** (critic T5/T8, render 2026-12-16: proof at 30 s, one 35-beat gap): put the
+  `document` scene or a real `inset` in beats 1-3 (before ~18 s of narration), then a map/document/checklist/split at
+  least every 9 beats. `ytauto/writer.py` warns on both.
 - Body: 4–5 chapters that escalate. Each chapter OPENS on a mini-question ("కానీ అసలు ట్విస్ట్ ఇక్కడే...") and ENDS on a
   concrete payoff + the next cliffhanger, so the middle never sags. The biggest reveal comes at about 75%.
 - Ending: resolve the main question, leave one open mystery, one closing thought, then ONE identity-based subscribe

@@ -367,9 +367,11 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
             tags.append(t)
     board["tags"] = tags[:15]
     board["est_words"] = words
+    board["warnings"] = pacing_problems(sb) + ([f"{words} words lands under 10:00 (render 2026-12-16 was 599 s at "
+                                                "this size); write 1,000+"] if words < 1000 else [])
     board["visual_counts"] = counts
     classic = settings.CFG.get("engine", "motion") == "classic"  # the AI-visual mix only matters there
-    board["warnings"] = [f"{t}: {counts[t]} beats (target {lim[t][0]}-{lim[t][1]})"
+    board["warnings"] += [f"{t}: {counts[t]} beats (target {lim[t][0]}-{lim[t][1]})"
                          for t in ("ai_video", "ai_image", "stock_video")
                          if classic and not lim[t][0] <= counts[t] <= lim[t][1]]
     for i, b in enumerate(board["beats"]):  # spoken style: short sentences
@@ -388,6 +390,33 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
 
 
 LEGEND_MARKERS = ("అంటారు", "అని నమ్మ", "నమ్మకం", "ఐతిహ్యం", "పురాణ", "కథ", "చెబుతారు", "చెప్తారు", "legend", "అంటుంది")
+
+
+def pacing_problems(sb: "Storyboard") -> list[str]:
+    """Critic T5/T8 (render 2026-12-16): the proof scene came at 30 s (target <=25 s) and one run of 35 beats had no
+    graphic scene. Spoken Telugu runs ~1.56 words/s plus ~0.4 s per beat of cuts/pauses."""
+    out: list[str] = []
+    t = 0.0
+    for i, b in enumerate(sb.beats):
+        if b.scene and b.scene.get("type") == "document" or any(sh.inset for sh in b.shots):
+            if t > 18:
+                out.append(f"beat {i}: first proof scene (document/inset) starts at ~{t:.0f} s; it must start "
+                           "before ~18 s (beat 1-3) so it lands before 0:25")
+            break
+        t += len(b.narration.split()) / 1.56 + 0.4
+    else:
+        out.append("no proof scene (a 'document' scene or a real-photo 'inset') in the opening")
+    gap = 0
+    for i, b in enumerate(sb.beats):
+        if b.scene and b.scene.get("type") in ("map", "document", "checklist", "split"):
+            gap = 0
+        else:
+            gap += 1
+            if gap > 9:
+                out.append(f"beat {i}: {gap} beats in a row without a graphic scene (map/document/checklist/split); "
+                           "add one every 5-9 beats")
+                break
+    return out
 
 
 def proof_problems(sb: "Storyboard") -> list[str]:
