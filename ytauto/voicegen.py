@@ -129,6 +129,8 @@ def test(takes_url: str, targets: list[Path], out: Path, n: int = 3) -> None:
     import requests
     from . import kaggle_vc as kv
     svc = Path(os.getenv("SEEDVC_DIR", "/tmp/svc"))
+    out = out.resolve()                      # inference.py runs with cwd=svc: relative paths would miss
+    targets = [t.resolve() for t in targets]
     out.mkdir(parents=True, exist_ok=True)
     z = zipfile.ZipFile(io.BytesIO(requests.get(takes_url, timeout=300).content))
     names = [x for x in sorted(z.namelist()) if re.search(r"beat_0[1-9]\.", x)][:n]
