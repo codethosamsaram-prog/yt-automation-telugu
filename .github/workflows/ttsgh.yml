@@ -1,0 +1,38 @@
+# Fully synthetic narration (owner 2026-12-17): Indic Parler-TTS reads every line on GitHub's CPU runners, started by
+# ytauto/parler_tts.py from the render job. No phone takes, no voice change, no real person's voice.
+name: tts-github
+run-name: tts ${{ github.event.inputs.tag }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: "release tag holding lines.json", required: true }
+      parts: { description: "parallel jobs (max 16)", default: "16" }
+
+jobs:
+  speak:
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    timeout-minutes: 170
+    strategy:
+      fail-fast: true
+      matrix: { part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] }
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      TTS_STYLE: ${{ vars.TTS_STYLE }}
+      PYTHONIOENCODING: utf-8
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - if: matrix.part < fromJSON(github.event.inputs.parts)
+        uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - if: matrix.part < fromJSON(github.event.inputs.parts)
+        name: Indic Parler-TTS (same pins as voicegen.yml)
+        run: |
+          pip install -q torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q git+https://github.com/huggingface/parler-tts.git soundfile librosa "numpy<2"
+          pip install -q -U "protobuf>=5.26"
+      - if: matrix.part < fromJSON(github.event.inputs.parts)
+        run: python -m ytauto.parler_tts speak --part ${{ matrix.part }} --parts ${{ github.event.inputs.parts }} --tag ${{ github.event.inputs.tag }}

@@ -10,7 +10,7 @@ on:
     inputs:
       storyboard: { description: "storyboard JSON in the repo", default: "output/storyboard.json" }
       takes_url: { description: "zip of the phone takes (beat_00..NN)", required: false }
-      voice: { description: "'tts' = no takes, OmniVoice reads the script (Kaggle GPU)", required: false }
+      voice: { description: "'tts' = no takes, Indic Parler-TTS reads the script (GitHub runners)", required: false }
       minutes: { description: "length scale for short tests, e.g. 0.5", required: false }
       upload: { description: "upload to YouTube as private", type: boolean, default: true }
   repository_dispatch:
@@ -112,7 +112,7 @@ jobs:
       - name: AI narration (no recording)
         if: env.TAKES_URL == '' && env.VOICE == 'tts'
         run: |
-          # Kaggle down or queued too long -> the owner gets the phone recorder email instead, so the day isn't lost
+          # Parler-TTS on GitHub runners failed -> the owner gets the phone recorder email instead, so the day isn't lost
           python -m ytauto.cloud_takes --storyboard "$STORYBOARD" --tts || {
             echo "::warning::AI narration failed; emailing the recorder link"
             python -m ytauto.notify record --board "$STORYBOARD"; exit 1; }

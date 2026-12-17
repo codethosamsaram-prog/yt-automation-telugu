@@ -13,6 +13,7 @@ with the desktop recorder, so the line hashes, durations and the radio-storytell
 from __future__ import annotations
 
 import argparse
+import os
 import io
 import json
 import re
@@ -80,8 +81,12 @@ def main() -> int:
     a = ap.parse_args()
     board = json.loads(a.storyboard.read_text(encoding="utf-8"))
     if a.tts:
-        from . import kaggle_tts
-        data = kaggle_tts.synthesize_zip(board)
+        if os.getenv("TTS_ENGINE", "parler") == "parler":   # owner 2026-12-17: fully synthetic, none of his voice
+            from . import parler_tts
+            data = parler_tts.synthesize_zip(board)
+        else:
+            from . import kaggle_tts
+            data = kaggle_tts.synthesize_zip(board)
     elif a.zip_url:
         resp = requests.get(a.zip_url, timeout=300)
         resp.raise_for_status()

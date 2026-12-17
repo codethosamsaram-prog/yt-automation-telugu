@@ -1,0 +1,42 @@
+# Listen first (owner 2026-12-17): the same 8 storytelling lines in each synthetic narrator style, emailed as mp3s.
+#   gh workflow run ttssample.yml
+name: tts-sample
+on:
+  workflow_dispatch:
+    inputs:
+      board: { description: "board whose lines are read", default: "boards/queue/kailasa.json" }
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      PYTHONIOENCODING: utf-8
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          pip install -q torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q git+https://github.com/huggingface/parler-tts.git soundfile librosa scipy requests "numpy<2"
+          pip install -q -U "protobuf>=5.26"
+      - run: python -m ytauto.parler_tts sample --board "${{ inputs.board }}" --out tts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: tts-sample, path: tts/*.mp3, retention-days: 14 }
+      - name: Email the samples
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from ytauto import notify
+          files = sorted(Path("tts").glob("sample_*.mp3"))
+          notify.send("🎙️ Fully AI narrator: 3 styles to hear",
+              "<p>No recording of yours is used at all: an AI Telugu storyteller voice reads the script lines.</p>"
+              "<p>" + "<br>".join(f.stem.replace('sample_', '') for f in files) + "</p>"
+              "<p>No reply needed: the next video uses <b>deep_storyteller</b>. Reply with another style's name to switch.</p>",
+              attach=files)
+          PY
