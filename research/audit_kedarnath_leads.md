@@ -55,3 +55,7 @@ fails). No claims added; queue writing stays paused.
 Run 2026-12-17 09:2x UTC: still blocked (curl 403 from proxy: en.wikipedia.org, britannica.com, pib.gov.in, thehindu.com,
 archive.org, currentscience.ac.in, doi.org, ndma.gov.in, jstor.org; WebFetch: "unable to fetch" britannica.com). No claims
 added; queue writing stays paused.
+
+Run 2026-12-17 12:2x UTC: still blocked (curl 403 from proxy: en.wikipedia.org, britannica.com, pib.gov.in, thehindu.com,
+archive.org, doi.org, asi.nic.in, whc.unesco.org, bbc.com; WebFetch: "unable to fetch" britannica.com). No claims added;
+all 4 boards still INVALID for 0 claims; queue writing stays paused.
