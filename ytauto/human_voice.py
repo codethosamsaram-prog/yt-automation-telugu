@@ -57,28 +57,44 @@ def take_for(board: dict, i: int) -> Path | None:
     return folder(board) / f"beat_{i:02d}.wav" if status(board)[i] == "ok" else None
 
 
-def process(raw: Path, out: Path, denoise: bool = True) -> float:
+def process(raw: Path, out: Path, denoise: bool = True, pad: float = 0.12) -> float:
     """Browser recording -> clean mono WAV: rumble cut, light denoise, silence trimmed at both ends
     (keeping a short natural tail). Returns the duration in seconds.
     denoise=False for voice-changed takes: they're already clean, and afftdn strips the target voice's airy top
     (measured 2026-11-27: brightness 2317 -> 1236 Hz, the converted voice drifted back toward the owner's)."""
     trim = "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.08:detection=rms"
     dn = "afftdn=nf=-28," if denoise else ""
-    chain = f"highpass=f=70,{dn}{trim},areverse,{trim},areverse,apad=pad_dur=0.12"
+    chain = f"highpass=f=70,{dn}{trim},areverse,{trim},areverse" + (f",apad=pad_dur={pad}" if pad > 0 else "")
     subprocess.run([settings.binary("ffmpeg"), "-loglevel", "error", "-y", "-i", str(raw), "-af", chain,
                     "-ar", str(audio.SR), "-ac", "1", str(out)], check=True)
     return len(audio._read(out)) / audio.SR
 
 
-def save_take(board: dict, i: int, raw: Path, converted: bool = False) -> float:
-    """converted=True: the take came out of the voice changer (no denoise here, none in the build chain either)."""
+def save_take(board: dict, i: int, raw: Path, converted: bool = False, tts: bool = False) -> float:
+    """converted=True: the take came out of the voice changer (no denoise here, none in the build chain either).
+    tts=True: a synthetic line (ytauto.parler_tts): no padding, and the video joins these lines with a short
+    continuous gap instead of a recorded-take breath (owner 2026-12-18: "continuous like famous YouTubers")."""
     d = folder(board)
     d.mkdir(parents=True, exist_ok=True)
-    dur = process(raw, d / f"beat_{i:02d}.wav", denoise=not converted)
+    dur = process(raw, d / f"beat_{i:02d}.wav", denoise=not converted, pad=0.0 if tts else 0.12)
     meta = _meta(board)
-    meta[str(i)] = {"hash": line_hash(board["beats"][i]["narration"]), "dur": round(dur, 2), "vc": converted}
+    meta[str(i)] = {"hash": line_hash(board["beats"][i]["narration"]), "dur": round(dur, 2), "vc": converted or tts, "tts": tts}
     (d / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     return dur
+
+
+def _take_meta(take: str | Path) -> dict:
+    p = Path(take)
+    m = re.search(r"beat_(\d+)", p.stem)
+    meta = p.parent / "meta.json"
+    if not m or not meta.exists():
+        return {}
+    return json.loads(meta.read_text(encoding="utf-8")).get(str(int(m.group(1))), {})
+
+
+def is_tts(take: str | Path) -> bool:
+    """True when the take is a synthetic line (meta.json "tts")."""
+    return bool(_take_meta(take).get("tts"))
 
 
 def is_converted(take: str | Path) -> bool:

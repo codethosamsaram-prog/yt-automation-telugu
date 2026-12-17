@@ -31,17 +31,31 @@ import numpy as np
 MODEL = "ai4bharat/indic-parler-tts"
 PARTS = int(os.getenv("TTS_GH_PARTS", "16"))
 TIMEOUT_S = int(os.getenv("TTS_GH_TIMEOUT_S", str(3 * 3600)))
-STYLE = os.getenv("TTS_STYLE", "deep_storyteller")
+STYLE = os.getenv("TTS_STYLE", "young_storyteller")
+# Owner 2026-12-18: the low-pitched styles sounded like an aged man; he wants a 22-25-year-old YouTuber's voice.
+# Parler has no age knob: a moderate (not low) pitch, a lively pace and "young" in the description are what move it.
 STYLES = {
+    "young_storyteller": ("Prakash, a young man in his early twenties, speaks with a moderate pitch in a lively, "
+                          "engaging and expressive storytelling tone at a moderate pace, like a popular YouTube "
+                          "narrator. The recording is very clear audio, close-sounding, with no background noise."),
+    "young_energetic": ("Prakash, a young man, speaks with a slightly high pitch in an energetic, excited and highly "
+                        "expressive tone at a moderately fast pace. Very clear studio audio, close-sounding, with no "
+                        "background noise."),
+    "kiran_young": ("Kiran, a young speaker, speaks with a moderate pitch in a friendly, expressive and engaging "
+                    "storytelling tone at a moderate pace. The recording is very clear audio, close-sounding, with no "
+                    "background noise."),
+    # older picks (2026-12-17), kept so TTS_STYLE can still name them
     "deep_storyteller": ("Prakash speaks in a deep, low-pitched and warm voice at a slightly slow pace, like a calm "
                          "storyteller, with expressive emotion. The recording is very clear audio, close-sounding, "
                          "with no background noise."),
-    "dramatic_narrator": ("Prakash speaks with a low pitch in a dramatic, highly expressive storytelling tone, slowing "
-                          "down before reveals, at a moderate pace. Very clear studio audio, close-sounding, with no "
-                          "background noise."),
-    "kiran_storyteller": ("Kiran speaks in a low-pitched, rich and expressive storytelling voice at a slightly slow "
-                          "pace. The recording is very clear audio, close-sounding, with no background noise."),
 }
+SAMPLE_STYLES = ["young_storyteller", "young_energetic", "kiran_young"]
+# Owner 2026-12-18: "don't keep audio sounding line by line, keep it continuous like famous YouTubers". Consecutive
+# lines of one chapter are read in ONE Parler pass (up to PASSAGE_LINES lines / PASSAGE_CHARS characters), so the
+# intonation carries across sentences, then the audio is cut back into beats at the pauses between the sentences.
+PASSAGE_LINES = int(os.getenv("TTS_PASSAGE_LINES", "3"))
+PASSAGE_CHARS = int(os.getenv("TTS_PASSAGE_CHARS", "210"))
+GAP_S = 0.36  # silence between two lines in the video (motion/pipeline/build.py, synthetic takes)
 
 
 def _gh(*args: str, check: bool = True) -> subprocess.CompletedProcess:
@@ -51,6 +65,26 @@ def _gh(*args: str, check: bool = True) -> subprocess.CompletedProcess:
 def lines(board: dict) -> list[tuple[str, str]]:
     from . import audio
     return [(f"beat_{i:02d}", audio.normalize_telugu_tts(b["narration"])) for i, b in enumerate(board["beats"])]
+
+
+def passages(board: dict) -> list[list[list[str]]]:
+    """Consecutive lines of one chapter, read together: [[[name, text], ...], ...] (each passage <= PASSAGE_LINES lines,
+    <= PASSAGE_CHARS characters; a chapter change always starts a new passage)."""
+    out: list[list[list[str]]] = []
+    prev = None
+    for (name, text), b in zip(lines(board), board["beats"]):
+        cur = out[-1] if out else None
+        if (cur is None or b.get("chapter") != prev or len(cur) >= PASSAGE_LINES
+                or sum(len(t) for _, t in cur) + len(text) > PASSAGE_CHARS):
+            out.append([])
+        out[-1].append([name, text])
+        prev = b.get("chapter")
+    return out
+
+
+def _as_passages(todo: list) -> list[list[list[str]]]:
+    """lines.json from an older render job is a flat [[name, text], ...]: one line per passage."""
+    return [[x] if isinstance(x[0], str) else x for x in todo]
 
 
 class Speaker:
@@ -115,12 +149,65 @@ class Speaker:
         return self.trim(best, self.sr)
 
 
+    def _split(self, y: np.ndarray, texts: list[str]) -> list[np.ndarray] | None:
+        """Cut one passage back into its lines at the pauses between the sentences. The expected cut is where the
+        characters say; the cut goes to the longest quiet stretch (>= 60 ms, 35 dB under the peak) within 0.9 s of
+        it. None when a boundary has no clear pause or a piece looks wrong: the caller then reads line by line."""
+        sr, h = self.sr, max(int(0.01 * self.sr), 1)
+        n = len(y) // h
+        db = 20 * np.log10(np.sqrt((y[: n * h].reshape(n, h) ** 2).mean(1)) + 1e-9)
+        quiet = db < db.max() - 35
+        total = sum(len(t) for t in texts)
+        cuts, acc, last = [], 0, 0
+        for t in texts[:-1]:
+            acc += len(t)
+            want = int(n * acc / total)
+            lo, hi = max(last + 1, want - 90), min(n - 1, want + 90)
+            best, i = None, lo
+            while i < hi:
+                if quiet[i]:
+                    j = i
+                    while j < n and quiet[j]:
+                        j += 1
+                    if j - i >= 6 and (best is None or (j - i) - abs((i + j) // 2 - want) / 10 >
+                                       (best[1] - best[0]) - abs(sum(best) // 2 - want) / 10):
+                        best = (i, j)
+                    i = j
+                else:
+                    i += 1
+            if best is None:
+                return None
+            last = (best[0] + best[1]) // 2
+            cuts.append(last * h)
+        pieces = [y[a:b] for a, b in zip([0] + cuts, cuts + [len(y)])]
+        for piece, t in zip(pieces, texts):
+            if not 0.035 <= len(piece) / sr / max(len(t), 1) <= 0.15:
+                return None
+        return [self.trim(piece, sr) for piece in pieces]
+
+    def say_passage(self, texts: list[str], seed: int) -> list[np.ndarray]:
+        """One Parler pass over consecutive lines (continuous delivery), cut back into one array per line."""
+        if len(texts) == 1:
+            return [self.say(texts[0], seed)]
+        joined = " ".join(texts)
+        for k in range(2):
+            y = self._once(joined, seed + 1000 * k)
+            if self.ok(y, self.sr, joined):
+                got = self._split(y, texts)
+                if got:
+                    return got
+        print(f"[tts] passage not split cleanly, reading its {len(texts)} lines one by one: {texts[0][:30]}", flush=True)
+        return [self.say(t, seed + 17 * i) for i, t in enumerate(texts)]
+
+
 def _groups(todo: list, parts: int) -> list[list]:
-    total = sum(len(t) for _, t in todo)
+    todo = _as_passages(todo)
+    size = [sum(len(t) for _, t in ps) for ps in todo]
+    total = sum(size)
     groups, cur, acc = [], [], 0
-    for x in todo:
-        cur.append(x)
-        acc += len(x[1])
+    for ps, n in zip(todo, size):
+        cur.append(ps)
+        acc += n
         if acc >= total * (len(groups) + 1) / parts and len(groups) < parts - 1:
             groups.append(cur)
             cur = []
@@ -136,19 +223,22 @@ def speak_part(todo: list, part: int, parts: int) -> bytes:
     with zipfile.ZipFile(buf, "w") as z:
         if part < len(groups):
             sp = Speaker()
-            for name, text in groups[part]:
+            for ps in groups[part]:
                 t0 = time.time()
-                y = sp.say(text, seed=int(name.split("_")[1]) + 7)
-                wav = io.BytesIO()
-                sf.write(wav, y, sp.sr, format="WAV")
-                z.writestr(f"{name}.wav", wav.getvalue())
-                print(f"[tts] {name}: {len(y) / sp.sr:.1f} s ({time.time() - t0:.0f} s)", flush=True)
+                ys = sp.say_passage([t for _, t in ps], seed=int(ps[0][0].split("_")[1]) + 7)
+                for (name, _), y in zip(ps, ys):
+                    wav = io.BytesIO()
+                    sf.write(wav, y, sp.sr, format="WAV")
+                    z.writestr(f"{name}.wav", wav.getvalue())
+                print(f"[tts] {ps[0][0]}..{ps[-1][0]}: " + ", ".join(f"{len(y) / sp.sr:.1f}" for y in ys)
+                      + f" s ({time.time() - t0:.0f} s)", flush=True)
     return buf.getvalue()
 
 
 def synthesize_zip(board: dict) -> bytes:
     """Run in the render job: hand the lines to ttsgh.yml, wait for its matrix, collect beat_NN.wav."""
-    todo = lines(board)
+    todo = passages(board)
+    names = [n for ps in todo for n, _ in ps]
     tag = f"tts-{time.strftime('%Y%m%d%H%M')}-{uuid.uuid4().hex[:6]}"
     with tempfile.TemporaryDirectory() as tmp:
         src = Path(tmp, "lines.json")
@@ -161,7 +251,7 @@ def synthesize_zip(board: dict) -> bytes:
             r = _gh("workflow", "run", "ttsgh.yml", "-f", f"tag={tag}", "-f", f"parts={PARTS}", check=False)
             if r.returncode != 0:
                 raise SystemExit(f"[tts] dispatch failed: {r.stderr}")
-            print(f"[tts] {len(todo)} lines -> Indic Parler-TTS on {PARTS} GitHub CPU jobs ({tag})", flush=True)
+            print(f"[tts] {len(names)} lines in {len(todo)} passages -> Indic Parler-TTS on {PARTS} GitHub CPU jobs ({tag})", flush=True)
             t0, run_id = time.time(), None
             while time.time() - t0 < TIMEOUT_S:
                 time.sleep(60)
@@ -188,7 +278,7 @@ def synthesize_zip(board: dict) -> bytes:
                         for n in z.namelist():
                             zout.writestr(n, z.read(n))
             got = {Path(n).stem for n in zipfile.ZipFile(io.BytesIO(buf.getvalue())).namelist()}
-            missing = [n for n, _ in todo if n not in got]
+            missing = [n for n in names if n not in got]
             if missing:
                 raise SystemExit(f"[tts] missing {missing[:5]}")
             return buf.getvalue()
@@ -197,21 +287,28 @@ def synthesize_zip(board: dict) -> bytes:
 
 
 def sample(board_path: Path, out: Path, n: int = 8) -> None:
-    """The same n storytelling lines in every style -> out/sample_<style>.mp3 (natural 0.45 s pauses)."""
+    """The board's first ~n lines in every SAMPLE_STYLES voice, read as passages exactly like a render and joined with
+    the video's own gap between lines (GAP_S) -> out/sample_<style>.mp3."""
     import soundfile as sf
     from .seedvc_batch import room_tone
     out.mkdir(parents=True, exist_ok=True)
-    todo = [x for x in lines(json.loads(board_path.read_text(encoding="utf-8"))) if 6 <= len(x[1].split()) <= 16][:n]
-    for style in STYLES:
+    todo, got = [], 0
+    for ps in passages(json.loads(board_path.read_text(encoding="utf-8"))):
+        if got >= n:
+            break
+        todo.append(ps)
+        got += len(ps)
+    for style in SAMPLE_STYLES:
         sp = Speaker(style)
         ys = []
-        for name, text in todo:
+        for ps in todo:
             t0 = time.time()
-            ys += [sp.say(text, seed=int(name.split("_")[1]) + 7), room_tone(int(0.45 * sp.sr), sp.sr, seed=len(ys))]
-            print(f"[tts] {style} {name} ({time.time() - t0:.0f} s)", flush=True)
+            for y in sp.say_passage([t for _, t in ps], seed=int(ps[0][0].split("_")[1]) + 7):
+                ys += [y, room_tone(int(GAP_S * sp.sr), sp.sr, seed=len(ys))]
+            print(f"[tts] {style} {ps[0][0]}..{ps[-1][0]} ({time.time() - t0:.0f} s)", flush=True)
         wav = out / f"sample_{style}.wav"
         sf.write(str(wav), np.concatenate(ys), sp.sr)
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav), "-af", "loudnorm=I=-16:TP=-1.5",
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav), "-af", "loudnorm=I=-16:TP=-1.5:linear=true",
                         "-c:a", "libmp3lame", "-q:a", "3", str(out / f"sample_{style}.mp3")], check=True)
 
 

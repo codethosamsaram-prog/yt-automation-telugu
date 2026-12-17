@@ -47,7 +47,7 @@ def clean_zip(data: bytes) -> bytes:
     return buf.getvalue()
 
 
-def install(board: dict, data: bytes, converted: bool = False) -> list[int]:
+def install(board: dict, data: bytes, converted: bool = False, tts: bool = False) -> list[int]:
     """Unpack a zip of beat_NN.* files into the topic's takes folder; returns the beat indexes installed."""
     done = []
     with zipfile.ZipFile(io.BytesIO(data)) as z, tempfile.TemporaryDirectory() as tmp:
@@ -61,7 +61,7 @@ def install(board: dict, data: bytes, converted: bool = False) -> list[int]:
                 continue
             src = Path(tmp) / Path(name).name
             src.write_bytes(z.read(name))
-            dur = human_voice.save_take(board, i, src, converted=converted)
+            dur = human_voice.save_take(board, i, src, converted=converted, tts=tts)
             done.append(i)
             print(f"[takes] line {i + 1}: {dur:.1f}s")
     return done
@@ -96,7 +96,7 @@ def main() -> int:
     if a.voice_change:
         from . import kaggle_vc
         data = kaggle_vc.convert_zip(clean_zip(data))
-    done = install(board, data, converted=a.voice_change or a.tts)
+    done = install(board, data, converted=a.voice_change or a.tts, tts=a.tts)
     st = human_voice.status(board)
     missing = [i + 1 for i, s in enumerate(st) if s != "ok"]
     print(f"[takes] installed {len(done)} files; {st.count('ok')}/{len(st)} lines ready"

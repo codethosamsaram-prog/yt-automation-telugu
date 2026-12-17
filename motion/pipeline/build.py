@@ -193,14 +193,15 @@ def _voice(i: int, text: str, reveal: bool, work: Path, take: str | None = None)
         # forced the final loudnorm into dynamic mode: pad 0.5 s of silence first, trim back right after
         take_s = len(audio._read(raw)) / audio.SR
         converted = human_voice.is_converted(take)
+        tts = human_voice.is_tts(take)
         # a voice-changed take is clean generated audio: no denoisers/gate/de-esser (they dull the target voice)
         clean = (f"apad=pad_dur=0.5,arnndn=m='{rnn}':mix=0.95,atrim=duration={take_s:.4f},afftdn=nr=6:nf=-55,"
                  # soft downward gate: room tone between words drops ~20 dB, words untouched
                  "agate=threshold=0.012:ratio=2.5:range=0.1:attack=4:release=180,") if not converted else ""
         chain = (f"volume={_take_gain(raw):.1f}dB,{clean}"
                  # trim dead air at both ends, keep a short natural lead-in / tail
-                 "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.12,areverse,"
-                 "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.2,areverse,"
+                 f"silenceremove=start_periods=1:start_threshold=-42dB:start_silence={0.03 if tts else 0.12},areverse,"
+                 f"silenceremove=start_periods=1:start_threshold=-42dB:start_silence={0.05 if tts else 0.2},areverse,"
                  # a hesitation longer than 0.5 s is cut down to 0.5 s ("..." pauses stay, dead air goes)
                  "silenceremove=stop_periods=-1:stop_duration=0.5:stop_threshold=-42dB:stop_silence=0.5,"
                  + ("deesser=i=0.5:m=0.5:f=0.5," if not converted else "") +
@@ -253,7 +254,10 @@ def build(script_path: Path) -> Path:
                 info = depth_layers.make_planes(PUBLIC / img, RUN)
                 photo["planes"] = [f"run/{p}" for p in info["planes"]]
             s["photo"] = photo
-        frames = t_in + math.ceil((dur + (0.35 if raw.get("narration") else 0)) * FPS) + T
+        # breath after the line: 0.35 s for a recorded take; a synthetic line flows straight on (owner 2026-12-18:
+        # "continuous like famous YouTubers"): gap to the next line = T (0.3 s) + its ~0.08 s of kept edges
+        breath = (0.0 if raw.get("take") and human_voice.is_tts(raw["take"]) else 0.35) if raw.get("narration") else 0
+        frames = t_in + math.ceil((dur + breath) * FPS) + T
         if s["type"] == "story":
             pauses = _pauses(PUBLIC / s["voice"]) if raw.get("take") and s.get("voice") else None
             s["shots"] = _story(raw, s.get("words", []), frames, t_in, base, used, credits, pauses)
