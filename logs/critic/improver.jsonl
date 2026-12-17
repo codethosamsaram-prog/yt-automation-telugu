@@ -1,0 +1,1 @@
+{"at": "20261217-0635", "branch": "improve/20261217-T5-T8-T2", "result": "merged", "change": "improve(T5,T8,T2): writer warns when proof scene starts after ~18 s, no graphic for 10+ beats, or under 1,000 words; critic render 2026-12-16 had proof at 30 s, 35-beat graphic gap, 599 s length", "selfcheck_tail": ""}
