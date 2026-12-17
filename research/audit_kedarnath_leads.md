@@ -47,3 +47,7 @@ because the audit must pass first.
 Run 2026-12-17 03:2x UTC: still blocked (curl 403 from proxy: en.wikipedia.org, currentscience.ac.in, pib.gov.in, thehindu.com,
 britannica.com, archive.org, doi.org, nhess.copernicus.org, link.springer.com, commons.wikimedia.org; WebFetch DNS fails).
 No claims added. All 4 boards (2026-11-30, kailasa, konark, ramappa) still INVALID for 0 claims; queue writing stays paused.
+
+Run 2026-12-17 06:2x UTC: still blocked (curl 403 from proxy: en.wikipedia.org, currentscience.ac.in, pib.gov.in, thehindu.com,
+britannica.com, archive.org, doi.org, nhess.copernicus.org, uk.gov.in, yale.edu, bbc.com, commons.wikimedia.org; WebFetch DNS
+fails). No claims added; queue writing stays paused.
