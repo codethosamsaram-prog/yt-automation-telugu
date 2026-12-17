@@ -51,3 +51,7 @@ No claims added. All 4 boards (2026-11-30, kailasa, konark, ramappa) still INVAL
 Run 2026-12-17 06:2x UTC: still blocked (curl 403 from proxy: en.wikipedia.org, currentscience.ac.in, pib.gov.in, thehindu.com,
 britannica.com, archive.org, doi.org, nhess.copernicus.org, uk.gov.in, yale.edu, bbc.com, commons.wikimedia.org; WebFetch DNS
 fails). No claims added; queue writing stays paused.
+
+Run 2026-12-17 09:2x UTC: still blocked (curl 403 from proxy: en.wikipedia.org, britannica.com, pib.gov.in, thehindu.com,
+archive.org, currentscience.ac.in, doi.org, ndma.gov.in, jstor.org; WebFetch: "unable to fetch" britannica.com). No claims
+added; queue writing stays paused.
