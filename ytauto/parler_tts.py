@@ -85,15 +85,34 @@ class Speaker:
         db = 20 * np.log10(np.sqrt((fr ** 2).mean(1)) + 1e-9)
         return float((db < db.max() - 40).mean()) < 0.35        # mostly silence = broken
 
+    @staticmethod
+    def trim(y: np.ndarray, sr: int, below: float = 30.0, keep_s: float = 0.12) -> np.ndarray:
+        """Cut Parler's lead-in/tail noise (owner 2026-12-18 heard a 'dizz' after every line: ~0.45 s of bright
+        -48 dB hiss that Parler generates after the words end). Keeps from 40 ms before the first to keep_s after the
+        last 10 ms frame within `below` dB of the line's peak, with short fades so the cut never clicks."""
+        h = max(int(0.01 * sr), 1)
+        n = len(y) // h
+        if n < 3:
+            return y
+        db = 20 * np.log10(np.sqrt((y[: n * h].reshape(n, h) ** 2).mean(1)) + 1e-9)
+        loud = np.flatnonzero(db > db.max() - below)
+        a = max(int(loud[0] * h - 0.04 * sr), 0)
+        b = min(int((loud[-1] + 1) * h + keep_s * sr), len(y))
+        out = y[a:b].astype(np.float32).copy()
+        fi, fo = min(int(0.015 * sr), len(out) // 4), min(int(0.06 * sr), len(out) // 4)
+        out[:fi] *= np.linspace(0, 1, fi, dtype=np.float32)
+        out[len(out) - fo:] *= np.linspace(1, 0, fo, dtype=np.float32)
+        return out
+
     def say(self, text: str, seed: int) -> np.ndarray:
         best = None
         for k in range(3):
             y = self._once(text, seed + 1000 * k)
             if self.ok(y, self.sr, text):
-                return y
+                return self.trim(y, self.sr)
             best = y if best is None else best
         print(f"[tts] kept a doubtful take for: {text[:40]}", flush=True)
-        return best
+        return self.trim(best, self.sr)
 
 
 def _groups(todo: list, parts: int) -> list[list]:
