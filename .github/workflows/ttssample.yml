@@ -37,6 +37,6 @@ jobs:
           notify.send("🎙️ Young AI narrator, continuous flow: 3 styles to hear",
               "<p>No recording of yours is used at all: an AI Telugu storyteller voice reads the script lines.</p>"
               "<p>" + "<br>".join(f.stem.replace('sample_', '') for f in files) + "</p>"
-              "<p>No reply needed: the next video uses <b>young_storyteller</b>. Reply with another style's name to switch.</p>",
+              "<p>No reply needed: the next video uses <b>kiran_young</b>. Reply with another style's name to switch.</p>",
               attach=files)
           PY

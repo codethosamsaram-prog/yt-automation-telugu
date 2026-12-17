@@ -31,7 +31,7 @@ import numpy as np
 MODEL = "ai4bharat/indic-parler-tts"
 PARTS = int(os.getenv("TTS_GH_PARTS", "16"))
 TIMEOUT_S = int(os.getenv("TTS_GH_TIMEOUT_S", str(3 * 3600)))
-STYLE = os.getenv("TTS_STYLE", "young_storyteller")
+STYLE = os.getenv("TTS_STYLE", "kiran_young")  # owner pick 2026-12-18
 # Owner 2026-12-18: the low-pitched styles sounded like an aged man; he wants a 22-25-year-old YouTuber's voice.
 # Parler has no age knob: a moderate (not low) pitch, a lively pace and "young" in the description are what move it.
 STYLES = {
@@ -49,7 +49,7 @@ STYLES = {
                          "storyteller, with expressive emotion. The recording is very clear audio, close-sounding, "
                          "with no background noise."),
 }
-SAMPLE_STYLES = ["young_storyteller", "young_energetic", "kiran_young"]
+SAMPLE_STYLES = ["kiran_young"]  # owner picked it 2026-12-18; add styles here to compare again
 # Owner 2026-12-18: "don't keep audio sounding line by line, keep it continuous like famous YouTubers". Consecutive
 # lines of one chapter are read in ONE Parler pass (up to PASSAGE_LINES lines / PASSAGE_CHARS characters), so the
 # intonation carries across sentences, then the audio is cut back into beats at the pauses between the sentences.
