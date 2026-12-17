@@ -290,7 +290,6 @@ def sample(board_path: Path, out: Path, n: int = 8) -> None:
     """The board's first ~n lines in every SAMPLE_STYLES voice, read as passages exactly like a render and joined with
     the video's own gap between lines (GAP_S) -> out/sample_<style>.mp3."""
     import soundfile as sf
-    from .seedvc_batch import room_tone
     out.mkdir(parents=True, exist_ok=True)
     todo, got = [], 0
     for ps in passages(json.loads(board_path.read_text(encoding="utf-8"))):
@@ -304,7 +303,9 @@ def sample(board_path: Path, out: Path, n: int = 8) -> None:
         for ps in todo:
             t0 = time.time()
             for y in sp.say_passage([t for _, t in ps], seed=int(ps[0][0].split("_")[1]) + 7):
-                ys += [y, room_tone(int(GAP_S * sp.sr), sp.sr, seed=len(ys))]
+                # true silence: room_tone here was boosted ~14 dB by loudnorm into the 'dizz' the owner heard
+                # between lines (2026-12-18); in a video the music bed fills the gap instead
+                ys += [y, np.zeros(int(GAP_S * sp.sr), np.float32)]
             print(f"[tts] {style} {ps[0][0]}..{ps[-1][0]} ({time.time() - t0:.0f} s)", flush=True)
         wav = out / f"sample_{style}.wav"
         sf.write(str(wav), np.concatenate(ys), sp.sr)
