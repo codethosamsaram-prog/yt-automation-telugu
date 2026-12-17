@@ -205,7 +205,8 @@ STRONG_DOMAINS = ("unesco.org", "asi.nic.in", ".gov", ".gov.in", ".nic.in", ".ed
                   "bori.ac.in", "britishmuseum.org", "metmuseum.org", "louvre.fr", "salarjungmuseum.in",
                   "nationalmuseumindia.gov.in", "indianmuseumkolkata.org", "vam.ac.uk", "si.edu", "loc.gov",
                   "worldhistory.org", "smithsonianmag.com", "nationalgeographic.com", "time.com", "content.time.com",
-                  "imf.org", "worldbank.org", "forbes.com", "bloomberg.com", "britishlibrary", "bl.uk")
+                  "imf.org", "worldbank.org", "forbes.com", "bloomberg.com", "britishlibrary", "bl.uk",
+                  "rbi.org.in")   # Reserve Bank of India: the official issuer (banknote designs, monetary facts)
 # MEDIUM = reputed news; counts as an independent second source, never as the strong one.
 MEDIUM_DOMAINS = ("thehindu.com", "bbc.com", "bbc.co.uk", "indianexpress.com", "hindustantimes.com", "reuters.com",
                   "apnews.com", "theguardian.com", "nytimes.com", "economictimes", "livemint.com", "deccanherald.com",
