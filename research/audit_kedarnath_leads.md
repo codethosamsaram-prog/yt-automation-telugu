@@ -39,3 +39,7 @@ offline part instead: 23 -> 25 clips (owner's 2026-12-16 rule) by restoring the 
 the 23 existing clip shots are unchanged.
 More leads to open: badrinath-kedarnath.gov.in (Rawal, winter seat Ukhimath, 3,583 m), pib.gov.in 2013 releases
 (110,000+ evacuated, ITBP rescues, 25 Jun Mi-17 crash), NRSC/ISRO post-flood satellite report (beat 95).
+
+Run 2026-12-17 00:2x UTC: still blocked (curl 403 from proxy: en.wikipedia.org, currentscience.ac.in, pib.gov.in, thehindu.com,
+britannica.com, archive.org, doi.org, ndma.gov.in, bbc.com; WebFetch DNS fails). No claims added; queue writing stays paused
+because the audit must pass first.
