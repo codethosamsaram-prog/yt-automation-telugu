@@ -59,3 +59,8 @@ added; queue writing stays paused.
 Run 2026-12-17 12:2x UTC: still blocked (curl 403 from proxy: en.wikipedia.org, britannica.com, pib.gov.in, thehindu.com,
 archive.org, doi.org, asi.nic.in, whc.unesco.org, bbc.com; WebFetch: "unable to fetch" britannica.com). No claims added;
 all 4 boards still INVALID for 0 claims; queue writing stays paused.
+
+Run 2026-12-17 15:2x UTC: still blocked (curl 403 from proxy: en.wikipedia.org, currentscience.ac.in, britannica.com, pib.gov.in,
+thehindu.com, archive.org, nhess.copernicus.org, e360.yale.edu, worldhistory.org; WebFetch: "unable to fetch" britannica.com).
+No claims added. kailasa/konark/ramappa now validate (audited from the owner's machine); boards/2026-11-30.json is the only
+INVALID board (0 claims), so queue writing stays paused.
