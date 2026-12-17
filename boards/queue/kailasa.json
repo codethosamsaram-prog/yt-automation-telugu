@@ -39,7 +39,7 @@
  "chapters": [
   "ఒకే రాయి గుడి?",
   "ఎల్లోరా, రాష్ట్రకూటులు",
-  "రాణి మొక్కు",
+  "గెలుపు గుర్తు",
   "పైనుంచి కిందికి",
   "రాతిలో కైలాసం",
   "రాగి రేకు సాక్ష్యం",
@@ -271,14 +271,13 @@
     "type": "document",
     "fact": {
      "title": "Kailasa temple, Ellora",
-     "source": "Wikipedia, 'Kailasa temple, Ellora' (CC BY-SA 4.0)",
+     "source": "World History Encyclopedia, 'Ellora Caves'",
      "headline": "ONE ROCK, ONE TEMPLE",
      "paragraphs": [
-      "Cave 16 is the largest single monolithic rock excavation in the world.",
-      "Kailasa temple lacks a dedicatory inscription, but there is no doubt that it was commissioned by a Rashtrakuta ruler."
+      "The Kailasa temple (structure no. 16) is one of the most spectacular monuments in the world and it is the largest rock-cut structure anywhere."
      ],
      "highlight": [
-      "the largest single monolithic rock excavation in the world"
+      "it is the largest rock-cut structure anywhere"
      ]
     }
    }
@@ -677,8 +676,8 @@
    ]
   },
   {
-   "narration": "కొత్త పరిశోధకులు ఇంకో మాట చెబుతారు... ఇది ఒక్క రాజు పని కాదు.",
-   "narration_roman": "Kottha parishodhakulu inko maata chebuthaaru... idhi okka raaju pani kaadhu.",
+   "narration": "కానీ గుడి మీద శాసనం లేదు... అందుకే పని ఎప్పుడు మొదలైందో చర్చ ఇంకా ఉంది.",
+   "narration_roman": "Kaani gudi meedha shaasanam ledhu... andhuke pani eppudu modhalaindho charcha inkaa undhi.",
    "chapter": 1,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
@@ -702,8 +701,8 @@
    ]
   },
   {
-   "narration": "దంతిదుర్గుడు, కృష్ణరాజు... ఇద్దరి కాలంలో దాదాపు ఇరవై ఏళ్ల పని అని.",
-   "narration_roman": "Dhanthidhurgudu, Krishnaraaju... iddhari kaalamlo dhaadhaapu iravai ella pani ani.",
+   "narration": "కానీ కృష్ణరాజు కాలంలోనే చెక్కించారని... ఒక రాగి శాసనం స్పష్టంగా చెబుతోంది.",
+   "narration_roman": "Kaani Krishnaraaju kaalamlone chekkinchaarani... oka raagi shaasanam spashtamgaa chebuthondhi.",
    "chapter": 1,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
@@ -735,434 +734,276 @@
    ]
   },
   {
-   "narration": "కానీ ప్రజల్లో మాత్రం... ఈ గుడి వెనక ఒక రాణి కథ ఉంది.",
-   "narration_roman": "Kaani prajallo maathram... ee gudi venaka oka raani katha undhi.",
+   "narration": "కానీ ఈ గుడి వెనక ఉన్న అసలు కథ... ఒక రాజ్యం గెలుపు కథ.",
+   "narration_roman": "Kaani ee gudi venaka unna asalu katha... oka raajyam gelupu katha.",
    "chapter": 1,
-   "search": "Kailasa temple Ellora",
+   "search": "Ellora Kailasa temple aerial",
    "visual_type": "ai_image",
-   "visual": "a queen in a red silk saree standing alone on a palace terrace at night",
+   "visual": "Ellora Kailasa temple aerial",
    "shots": [
     {
-     "still": {
-      "subject": "a queen in a red silk saree standing alone on a palace terrace at night",
-      "moment": "the legend begins",
-      "people": "an 8th-century Deccan queen in her 30s: deep red silk saree, gold jewellery, sindoor and kumkum, hair in a bun with jasmine, a determined calm face",
-      "setting": "an 8th-century Deccan palace terrace",
-      "weather": "still air indoors",
-      "light": "cold moonlight with a faint eerie glow, deep blue-black shadows",
-      "camera": "medium shot from behind, 50 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "a brass lamp in her hands, the dark hills beyond",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "Ellora Kailasa temple aerial",
      "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "కథ ప్రకారం... ఒక రాజుకు ఎవరూ తగ్గించలేని పెద్ద జబ్బు చేసింది.",
-   "narration_roman": "Katha prakaaram... oka raajuku evaroo thaggincheleni pedda jabbu chesindhi.",
+   "narration": "కృష్ణరాజు కంటే ముందు... దంతిదుర్గుడు అనే రాజు రాష్ట్రకూట రాజ్యాన్ని నిలబెట్టాడు.",
+   "narration_roman": "Krishnaraaju kante mundhu... Dhanthidhurgudu ane raaju Raashtrakoota raajyaanni nilabettaadu.",
    "chapter": 2,
-   "search": "Grishneshwar temple",
+   "search": "Ellora caves Dashavatara cave 15",
    "visual_type": "ai_image",
-   "visual": "a king lying ill on a carved bed, a vaidya checking his pulse",
+   "visual": "Ellora caves Dashavatara cave 15",
    "shots": [
     {
-     "still": {
-      "subject": "a king lying ill on a carved bed, a vaidya checking his pulse",
-      "moment": "the king fighting a fever",
-      "people": "an 8th-century Rashtrakuta king of the Deccan in his 40s: tall gold crown, heavy gold earrings and necklaces, rich silk dhoti and angavastram, Shaiva tripundra (three ash lines) on his forehead, pale and weak; with an old vaidya in a white dhoti",
-      "setting": "an 8th-century royal bedchamber",
-      "weather": "still air indoors",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "medium shot, 35 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "herbs in brass bowls, a wet cloth on his forehead, worried attendants",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
-     "motion": "zoom_in",
-     "label": "కథ"
+     "search": "Ellora caves Dashavatara cave 15",
+     "motion": "pan_left"
     }
    ]
   },
   {
-   "narration": "రాణి... ఎల్లోరా దగ్గర ఉన్న ఘృష్ణేశ్వర శివుడిని వేడుకుంది.",
-   "narration_roman": "Raani... Ellora dhaggara unna Ghrushneshwara Shivudini vedukundhi.",
+   "narration": "చాళుక్యుల మీద గెలిచి... ఆయన ఎల్లోరాను తన రాజధానిగా చేసుకున్నాడు.",
+   "narration_roman": "Chaalukyula meedha gelichi... aayana Ellora nu thana raajadhaanigaa chesukunnaadu.",
    "chapter": 2,
-   "search": "Grishneshwar temple",
+   "search": "Ellora caves panorama",
    "visual_type": "ai_image",
-   "visual": "a queen kneeling before a black stone Shiva linga with folded hands",
+   "visual": "Ellora caves panorama",
    "shots": [
     {
-     "still": {
-      "subject": "a queen kneeling before a black stone Shiva linga with folded hands",
-      "moment": "a desperate prayer",
-      "people": "an 8th-century Deccan queen in her 30s: deep red silk saree, gold jewellery, sindoor and kumkum, hair in a bun with jasmine, a determined calm face",
-      "setting": "a small ancient stone Shiva shrine at Ghrishneshwar near Ellora: a black stone linga, oil lamps, bel leaves, flowers, a carved doorway",
-      "weather": "still air indoors",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "medium close-up, 50 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "oil lamps, bel leaves, flowers, tears on her cheeks",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "the queen kneels with folded hands before the linga.",
-      "t1": "she pours water over it from a small brass pot.",
-      "t2": "the lamp flames flicker and lean toward her.",
-      "camera": "slow push in",
-      "physics": "real water flow and flame physics; her face stays the same",
-      "sound": "a temple bell, chanting, flowing water"
-     }
+     "search": "Ellora caves panorama",
+     "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "ఘృష్ణేశ్వరం ఈ రోజుకీ ఉంది. పన్నెండు జ్యోతిర్లింగాల్లో ఇది ఒకటి.",
-   "narration_roman": "Ghrushneshwaram ee rojukee undhi. Pannendu jyothirlingaallo idhi okati.",
+   "narration": "తర్వాత వచ్చిన కృష్ణరాజు... దక్షిణాన పల్లవుల మీద పెద్ద గెలుపు సాధించాడు.",
+   "narration_roman": "Tharvaatha vachchina Krishnaraaju... dhakshinaana Pallavula meedha pedda gelupu saadhinchaadu.",
    "chapter": 2,
-   "search": "Grishneshwar temple",
+   "search": "Kailasa temple Ellora vimana",
    "visual_type": "ai_image",
-   "visual": "map: Ghrishneshwar temple next to the Ellora caves",
+   "visual": "Kailasa temple Ellora vimana",
    "scene": {
     "type": "map",
     "map": {
      "pins": [
       {
        "lonlat": [
-        75.1697,
-        20.0247
-       ],
-       "label": "ఘృష్ణేశ్వరం",
-       "at": 1.0
-      },
-      {
-       "lonlat": [
         75.1771,
         20.0268
        ],
-       "label": "కైలాసం",
-       "at": 2.5
+       "label": "ఎల్లోరా",
+       "at": 0.8
+      },
+      {
+       "lonlat": [
+        79.7036,
+        12.8342
+       ],
+       "label": "కాంచీపురం (పల్లవులు)",
+       "at": 2.8
+      }
+     ],
+     "routes": [
+      {
+       "from": [
+        75.1771,
+        20.0268
+       ],
+       "to": [
+        79.7036,
+        12.8342
+       ],
+       "at": 2.0,
+       "color": "#F59E0B",
+       "dashed": true
       }
      ],
      "focus": [
       [
-       75.1,
-       19.98
+       73.5,
+       11.5
       ],
       [
-       75.25,
-       20.07
+       81.0,
+       21.0
       ]
      ]
     }
    }
   },
   {
-   "narration": "రాణి మొక్కుకుంది: రాజు బతికితే... శివుడికి ఒక గొప్ప గుడి కట్టిస్తా.",
-   "narration_roman": "Raani mokkukundhi: raaju bathikithe... Shivudiki oka goppa gudi kattisthaa.",
+   "narration": "ఆ గెలుపుకు గుర్తుగానే ఈ గుడిని చెక్కించాడని... కొందరు చరిత్రకారులు రాశారు.",
+   "narration_roman": "Aa gelupuku gurthugaane ee gudini chekkinchaadani... kondharu charithrakaarulu raasaaru.",
    "chapter": 2,
-   "search": "Kailasa temple Ellora",
+   "search": "Kailasa temple Ellora courtyard",
    "visual_type": "ai_image",
-   "visual": "the queen raising a lamp toward the linga as she makes her vow",
+   "visual": "Kailasa temple Ellora courtyard",
    "shots": [
     {
-     "still": {
-      "subject": "the queen raising a lamp toward the linga as she makes her vow",
-      "moment": "the vow spoken",
-      "people": "an 8th-century Deccan queen in her 30s: deep red silk saree, gold jewellery, sindoor and kumkum, hair in a bun with jasmine, a determined calm face",
-      "setting": "a small ancient stone Shiva shrine at Ghrishneshwar near Ellora: a black stone linga, oil lamps, bel leaves, flowers, a carved doorway",
-      "weather": "still air indoors",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "low angle, 35 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "the flame rising tall, ash and flowers on the linga",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "Kailasa temple Ellora courtyard",
      "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "ఇంకా... ఆ గుడి శిఖరం కళ్లతో చూసేవరకు ఉపవాసం ఉంటానని ప్రతిజ్ఞ చేసింది.",
-   "narration_roman": "Inkaa... aa gudi shikharam kallatho choosevaraku upavaasam untaanani prathignya chesindhi.",
+   "narration": "పల్లవుల రాజధాని కాంచీపురంలో... కైలాసనాథ అనే ఒక గొప్ప శివాలయం ఉంది.",
+   "narration_roman": "Pallavula raajadhaani Kaancheepuramlo... Kailaasanaatha ane oka goppa Shivaalayam undhi.",
    "chapter": 2,
-   "search": "Kailasa temple Ellora",
+   "search": "Kailasanathar temple Kanchipuram",
    "visual_type": "ai_image",
-   "visual": "the queen sitting before an untouched plate of food, eyes closed",
+   "visual": "Kailasanathar temple Kanchipuram",
    "shots": [
     {
-     "still": {
-      "subject": "the queen sitting before an untouched plate of food, eyes closed",
-      "moment": "the fast begins",
-      "people": "an 8th-century Deccan queen in her 30s: deep red silk saree, gold jewellery, sindoor and kumkum, hair in a bun with jasmine, a determined calm face",
-      "setting": "an 8th-century Deccan palace chamber",
-      "weather": "still air indoors",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "medium shot, 50 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "a silver plate of rice and fruit untouched, a lamp, a window to the dark hills",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "Kailasanathar temple Kanchipuram",
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "ఎల్లోరా కైలాసం... అచ్చం ఆ దక్షిణాది ద్రావిడ శైలిలోనే ఉంటుంది!",
+   "narration_roman": "Ellora Kailaasam... achcham aa dhakshinaadhi Dravida shaililoane untundhi!",
+   "chapter": 2,
+   "search": "Kailasa temple Ellora shikhara",
+   "visual_type": "ai_image",
+   "visual": "Kailasa temple Ellora shikhara",
+   "shots": [
+    {
+     "search": "Kailasa temple Ellora shikhara",
      "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "శివుడి దయతో రాజు నెమ్మదిగా కోలుకున్నాడు. కానీ ఇప్పుడు అసలు పెద్ద సమస్య మొదలైంది.",
-   "narration_roman": "Shivudi dhayatho raaju nemmadhigaa kolukunnaadu. Kaani ippudu asalu pedda samasya modhalaindhi.",
+   "narration": "ఉత్తరాన ఉన్న ద్రావిడ శైలి గుడుల్లో... ఇదే అన్నిటికంటే ఉత్తరాన ఉన్నది.",
+   "narration_roman": "Uttharaana unna Dravida shaili gudullo... idhe annitikante uttharaana unnadhi.",
    "chapter": 2,
-   "search": "Kailasa temple Ellora",
+   "search": "Kailasa temple Ellora side view",
    "visual_type": "ai_image",
-   "visual": "the recovered king standing at a palace window at sunrise",
+   "visual": "Kailasa temple Ellora side view",
    "shots": [
     {
-     "still": {
-      "subject": "the recovered king standing at a palace window at sunrise",
-      "moment": "relief, then worry",
-      "people": "an 8th-century Rashtrakuta king of the Deccan in his 40s: tall gold crown, heavy gold earrings and necklaces, rich silk dhoti and angavastram, Shaiva tripundra (three ash lines) on his forehead; with an 8th-century Deccan queen in her 30s: deep red silk saree, gold jewellery, sindoor and kumkum, hair in a bun with jasmine, a determined calm face",
-      "setting": "an 8th-century Deccan palace",
-      "weather": "still air indoors",
-      "light": "the first golden light of sunrise, long low shadows",
-      "camera": "medium-wide shot, 35 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "morning light, the queen thin and tired beside him",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "Kailasa temple Ellora side view",
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "ఈ గుడి మొత్తం... కైలాస పర్వతాన్నే భూమి మీదకు దించినట్టు కట్టారు.",
+   "narration_roman": "Ee gudi motham... Kailaasa parvathaanne bhoomi meedhaku dhinchinattu kattaaru.",
+   "chapter": 2,
+   "search": "Kailasa temple Ellora from above",
+   "visual_type": "ai_image",
+   "visual": "Kailasa temple Ellora from above",
+   "shots": [
+    {
+     "search": "Kailasa temple Ellora from above",
      "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "గుడి కట్టడానికి ఏళ్లు పడుతుంది. అప్పటిదాకా రాణి ఉపవాసం ఎలా?",
-   "narration_roman": "Gudi kattadaaniki ellu paduthundhi. Appatidhaakaa raani upavaasam elaa?",
+   "narration": "గుడి కిందే... కైలాసాన్ని కుదిపేస్తున్న రావణుడి శిల్పం ఆ ఆలోచనను చెబుతుంది.",
+   "narration_roman": "Gudi kindhe... Kailaasaanni kudhipesthunna Raavanudi shilpam aa aalochananu chebuthundhi.",
    "chapter": 2,
-   "search": "Kailasa temple Ellora",
+   "search": "Ravana shaking Mount Kailasa Ellora",
    "visual_type": "ai_image",
-   "visual": "royal architects shaking their heads before the king",
+   "visual": "Ravana shaking Mount Kailasa Ellora",
    "shots": [
     {
-     "still": {
-      "subject": "royal architects shaking their heads before the king",
-      "moment": "no one can do it in time",
-      "people": "8th-century court architects in white turbans and dhotis, bowing",
-      "setting": "an 8th-century Rashtrakuta royal court in the Deccan: carved basalt pillars, silk canopies, brass oil lamps, a raised throne platform, palm-leaf manuscripts",
-      "weather": "still air indoors",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "wide shot, 28 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "palm-leaf plans spread on the floor, worried faces",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "Ravana shaking Mount Kailasa Ellora",
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "గుడి మొత్తం ఎత్తైన వేదిక మీద ఉంటుంది... రెండు పెద్ద మెట్ల వరుసలు ఎక్కాలి.",
+   "narration_roman": "Gudi motham etthaina vedhika meedha untundhi... rendu pedda metla varusalu ekkaali.",
+   "chapter": 2,
+   "search": "Kailasa temple Ellora staircase",
+   "visual_type": "ai_image",
+   "visual": "Kailasa temple Ellora staircase",
+   "shots": [
+    {
+     "search": "Kailasa temple Ellora staircase",
      "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "అప్పుడు గోదావరి ఒడ్డున ఉన్న పైఠాన్ నుంచి... కోకస అనే గొప్ప శిల్పి వచ్చాడట.",
-   "narration_roman": "Appudu Godhaavari odduna unna Paithan nunchi... Kokasa ane goppa shilpi vacchaadata.",
+   "narration": "ఇది పంచాయతన గుడి... అంటే ఐదు గుడుల సమూహం.",
+   "narration_roman": "Idhi panchaayathana gudi... ante aidhu gudula samooham.",
    "chapter": 2,
-   "search": "Paithan",
+   "search": "Kailasa temple Ellora shrines",
    "visual_type": "ai_image",
-   "visual": "a master sculptor walking into the royal court carrying a bundle of chisels",
+   "visual": "Kailasa temple Ellora shrines",
    "shots": [
     {
-     "still": {
-      "subject": "a master sculptor walking into the royal court carrying a bundle of chisels",
-      "moment": "the hero arrives",
-      "people": "an 8th-century master sculptor-architect in his 50s: grey beard, white cloth turban, plain off-white dhoti, sacred thread, a palm-leaf plan and a measuring cord in his hands",
-      "setting": "an 8th-century Rashtrakuta royal court in the Deccan: carved basalt pillars, silk canopies, brass oil lamps, a raised throne platform, palm-leaf manuscripts",
-      "weather": "still air indoors",
-      "light": "golden-hour light, long shadows, warm glowing rim light",
-      "camera": "low angle tracking shot, 35 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "dusty feet, a cloth bundle of iron tools on his shoulder, courtiers turning to look",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
-     "motion": "zoom_in",
-     "label": "కోకస"
+     "search": "Kailasa temple Ellora shrines",
+     "motion": "pan_left"
     }
    ]
   },
   {
-   "narration": "ఆయన రాజుకు ఒక మాట ఇచ్చాడు... రాణి ఎక్కువ రోజులు ఆకలితో ఉండదు.",
-   "narration_roman": "Aayana raajuku oka maata icchaadu... raani ekkuva rojulu aakalitho undadhu.",
+   "narration": "ప్రధాన మండపంలో పదహారు స్తంభాలు... నాలుగు నాలుగుగా వరుసల్లో నిలబడి ఉంటాయి.",
+   "narration_roman": "Pradhaana mandapamlo padhahaaru sthambhaalu... naalugu naalugugaa varusallo nilabadi untaayi.",
    "chapter": 2,
-   "search": "Kailasa temple Ellora",
+   "search": "Kailasa temple Ellora mandapa pillars",
    "visual_type": "ai_image",
-   "visual": "the sculptor bowing with folded hands as he gives his promise to the king",
+   "visual": "Kailasa temple Ellora mandapa pillars",
    "shots": [
     {
-     "still": {
-      "subject": "the sculptor bowing with folded hands as he gives his promise to the king",
-      "moment": "the sculptor promising the king a quick end to the fast",
-      "people": "an 8th-century master sculptor-architect in his 50s: grey beard, white cloth turban, plain off-white dhoti, sacred thread, a palm-leaf plan and a measuring cord in his hands; with an 8th-century Rashtrakuta king of the Deccan in his 40s: tall gold crown, heavy gold earrings and necklaces, rich silk dhoti and angavastram, Shaiva tripundra (three ash lines) on his forehead",
-      "setting": "an 8th-century Rashtrakuta royal court in the Deccan: carved basalt pillars, silk canopies, brass oil lamps, a raised throne platform, palm-leaf manuscripts",
-      "weather": "still air indoors",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "medium shot, 50 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "the king leaning forward on his throne, the queen watching from behind a curtain",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "Kailasa temple Ellora mandapa pillars",
      "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "ఆయన ఒక తెలివైన మాట చెప్పాడు: కిందనుంచి కాదు... పైనుంచి చెక్కుదాం!",
-   "narration_roman": "Aayana oka thelivaina maata cheppaadu: kindhanunchi kaadhu... painunchi chekkudhaam!",
+   "narration": "ఇక ప్రజల్లో ఒక రాణి మొక్కు కథ కూడా చెప్పుకుంటారు.",
+   "narration_roman": "Ika prajallo oka raani mokku katha kooda cheppukuntaaru.",
    "chapter": 2,
-   "search": "Kailasa temple Ellora",
+   "search": "Kailasa temple Ellora sculpture",
    "visual_type": "ai_image",
-   "visual": "the sculptor pointing to the top of a rock hill while the king watches",
-   "reveal": true,
+   "visual": "Kailasa temple Ellora sculpture",
    "shots": [
     {
-     "still": {
-      "subject": "the sculptor pointing to the top of a rock hill while the king watches",
-      "moment": "the top-down idea explained to the king",
-      "people": "an 8th-century master sculptor-architect in his 50s: grey beard, white cloth turban, plain off-white dhoti, sacred thread, a palm-leaf plan and a measuring cord in his hands; with an 8th-century Rashtrakuta king of the Deccan in his 40s: tall gold crown, heavy gold earrings and necklaces, rich silk dhoti and angavastram, Shaiva tripundra (three ash lines) on his forehead",
-      "setting": "the uncut basalt hillside of the Charanandri hills at Ellora in the 8th century: a sloping dark rock scarp, dry golden grass, acacia trees, the flat Deccan plateau beyond",
-      "weather": "still air indoors",
-      "light": "the first golden light of sunrise, long low shadows",
-      "camera": "wide shot, 28 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "his hand pointing up, the hill glowing at sunrise, the queen watching from a palanquin",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "Kailasa temple Ellora sculpture",
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "కానీ ఆ కథకు ఏ పాత శాసనంలోనూ... గట్టి ఆధారం మాకు దొరకలేదు.",
+   "narration_roman": "Kaani aa kathaku e paatha shaasanamlonoo... gatti aadhaaram maaku dhorakaledhu.",
+   "chapter": 2,
+   "search": "Ellora caves inscription",
+   "visual_type": "ai_image",
+   "visual": "Ellora caves inscription",
+   "shots": [
+    {
+     "search": "Ellora caves inscription",
      "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "అలా చేస్తే ముందు శిఖరమే బయటకు వస్తుంది. రాణి త్వరగా చూడొచ్చు.",
-   "narration_roman": "Alaa chesthe mundhu shikharame bayataku vasthundhi. Raani thvaragaa choodochu.",
+   "narration": "అందుకే ఆ కథను పక్కన పెట్టి... రాతిలో దాగిన నిజాలనే చూద్దాం.",
+   "narration_roman": "Andhuke aa kathanu pakkana petti... raathilo dhaagina nijaalane choodhaam.",
    "chapter": 2,
-   "search": "Kailasa temple Ellora",
+   "search": "Kailasa temple Ellora carvings",
    "visual_type": "ai_image",
-   "visual": "the carved top of a temple tower emerging first from the hilltop",
-   "shots": [
-    {
-     "still": {
-      "subject": "the carved top of a temple tower emerging first from the hilltop",
-      "moment": "the shikhara appears first",
-      "people": "an 8th-century Deccan queen in her 30s: deep red silk saree, gold jewellery, sindoor and kumkum, hair in a bun with jasmine, a determined calm face",
-      "setting": "an 8th-century rock-cutting site at Ellora: three deep vertical trenches cut down into a basalt hill around a huge island of rock, wooden ladders, ropes, baskets of rock chips, iron chisels, rock dust",
-      "weather": "still air indoors",
-      "light": "the first golden light of sunrise, long low shadows",
-      "camera": "medium-wide shot, 35 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "the finial and top tier carved, the rest still solid rock below",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "the plain hilltop is covered in chisel marks.",
-      "t1": "rock is cleared away and a carved finial and the top tier of a tower appear.",
-      "t2": "sunlight hits the newly carved top.",
-      "camera": "slow crane down",
-      "physics": "only rock is removed; the carving stays solid",
-      "sound": "chisel taps, a temple bell"
-     }
-    }
-   ]
-  },
-  {
-   "narration": "రాణి ఆ శిఖరాన్ని చూసింది... ఉపవాసం విరమించింది. ఇదే ఆ కథ.",
-   "narration_roman": "Raani aa shikharaanni choosindhi... upavaasam viraminchindhi. Idhe aa katha.",
-   "chapter": 2,
-   "search": "Kailasa temple Ellora",
-   "visual_type": "ai_image",
-   "visual": "the queen with tears of joy looking at the carved shikhara on the hill",
-   "shots": [
-    {
-     "still": {
-      "subject": "the queen with tears of joy looking at the carved shikhara on the hill",
-      "moment": "the vow fulfilled",
-      "people": "an 8th-century Deccan queen in her 30s: deep red silk saree, gold jewellery, sindoor and kumkum, hair in a bun with jasmine, a determined calm face",
-      "setting": "the uncut basalt hillside of the Charanandri hills at Ellora in the 8th century: a sloping dark rock scarp, dry golden grass, acacia trees, the flat Deccan plateau beyond",
-      "weather": "still air indoors",
-      "light": "the first golden light of sunrise, long low shadows",
-      "camera": "medium close-up from the side, 85 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "folded hands, a lamp, the carved top glowing at dawn",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
-     "motion": "zoom_in"
-    }
-   ]
-  },
-  {
-   "narration": "అందుకే ఈ గుడిని కొన్ని పాత పుస్తకాల్లో... మాణికేశ్వరం అని కూడా పిలిచారు.",
-   "narration_roman": "Andhuke ee gudini konni paatha pusthakaallo... Maanikeshwaram ani kooda pilichaaru.",
-   "chapter": 2,
-   "search": "Kailasa temple Ellora",
-   "visual_type": "ai_image",
-   "visual": "an old palm-leaf manuscript open on a wooden stand with a lamp",
-   "shots": [
-    {
-     "still": {
-      "subject": "an old palm-leaf manuscript open on a wooden stand with a lamp",
-      "moment": "an old name in old books",
-      "people": "no people visible",
-      "setting": "a medieval Deccan scholar's room",
-      "weather": "still air indoors",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "close-up, 50 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "handwritten script, a peacock feather, a brass lamp",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text, readable text"
-     },
-     "motion": "zoom_in"
-    }
-   ]
-  },
-  {
-   "narration": "రాణి పేరు మాణికావతి అని ఆ కథనాలు చెబుతాయి.",
-   "narration_roman": "Raani peru Maanikaavathi ani aa kathanaalu chebuthaayi.",
-   "chapter": 2,
-   "search": "Kailasa temple Ellora",
-   "visual_type": "ai_image",
-   "visual": "a soft portrait of the legendary queen in profile, lamp light on her face",
-   "shots": [
-    {
-     "still": {
-      "subject": "a soft portrait of the legendary queen in profile, lamp light on her face",
-      "moment": "a name remembered",
-      "people": "an 8th-century Deccan queen in her 30s: deep red silk saree, gold jewellery, sindoor and kumkum, hair in a bun with jasmine, a determined calm face",
-      "setting": "a small ancient stone Shiva shrine at Ghrishneshwar near Ellora: a black stone linga, oil lamps, bel leaves, flowers, a carved doorway",
-      "weather": "still air indoors",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "close-up, 85 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "gold earrings, jasmine in her hair, a calm smile",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
-     "motion": "zoom_out"
-    }
-   ]
-  },
-  {
-   "narration": "కానీ గుర్తుంచుకోండి... ఇది జానపద కథ. శాసనాల్లో ఈ రాణి పేరు లేదు.",
-   "narration_roman": "Kaani gurthunchukondi... idhi jaanapadha katha. Shaasanaallo ee raani peru ledhu.",
-   "chapter": 2,
-   "search": "Kailasa temple Ellora",
-   "visual_type": "ai_image",
-   "visual": "checklist: what is legend and what is record",
+   "visual": "Kailasa temple Ellora carvings",
    "scene": {
     "type": "checklist",
     "checklist": {
-     "title": "రాణి కథ: నిజమా?",
+     "title": "రాణి కథ: రుజువు ఉందా?",
      "items": [
       {
-       "text": "పాత గ్రంథాల్లో కథ",
+       "text": "ప్రజల్లో చెప్పుకునే కథ",
        "ok": true,
        "at": 1.0
       },
       {
-       "text": "శాసనంలో రాణి పేరు",
+       "text": "పాత శాసనంలో ఆధారం",
        "ok": false,
        "at": 3.0
       },
@@ -1282,7 +1123,16 @@
       "details": "rough rock walls, ladders against it, a master marking lines on its face",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "clip": {
+      "t0": "a lone block of dark basalt stands inside three deep trenches, carvers small at its foot.",
+      "t1": "the camera rises slowly; chisel dust drifts off the top of the block in the morning light.",
+      "t2": "the full rock island and the trenches around it fill the frame.",
+      "camera": "slow crane up and back",
+      "physics": "the rock stays solid; only dust, light and tiny people move",
+      "sound": "distant chisel taps, wind in the pit"
+     },
+     "clip_from": "still"
     }
    ]
   },
@@ -1312,8 +1162,8 @@
    ]
   },
   {
-   "narration": "ఒక ప్రభుత్వ కథనం ప్రకారం... ఉలి, సుత్తి తప్ప వేరే పనిముట్లు లేవు.",
-   "narration_roman": "Oka prabhuthva kathanam prakaaram... uli, suththi thappa vere panimutlu levu.",
+   "narration": "ఉలి, సుత్తి లాంటి చేతి పనిముట్లతోనే... ఇదంతా చెక్కారని నిపుణులు అంటారు.",
+   "narration_roman": "Uli, suththi laanti chethi panimutlathone... idhanthaa chekkaarani nipunulu antaaru.",
    "chapter": 3,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
@@ -1393,7 +1243,16 @@
       "details": "the finished tier above, a new rough ledge under their feet, ropes",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "clip": {
+      "t0": "carvers finish a tier and climb down onto the fresh rock ledge below.",
+      "t1": "one sets his chisel on the new floor and taps; chips fly.",
+      "t2": "the camera pans along the ledge where the next tier will be cut.",
+      "camera": "slow lateral pan, eye level",
+      "physics": "rock never bends or melts; chips fall with gravity",
+      "sound": "mallet on chisel, small stones falling"
+     },
+     "clip_from": "still"
     }
    ]
   },
@@ -1457,8 +1316,8 @@
    ]
   },
   {
-   "narration": "ఎంత రాయి తీశారు? దాదాపు రెండు లక్షల టన్నులు అని అంచనా.",
-   "narration_roman": "Entha raayi theesaaru? Dhaadhaapu rendu lakshala tannulu ani anchanaa.",
+   "narration": "ఎంత రాయి తీశారు? లక్షన్నర నుంచి రెండు లక్షల టన్నులు అని అంచనా.",
+   "narration_roman": "Entha raayi theesaaru? Lakshannara nunchi rendu lakshala tannulu ani anchanaa.",
    "chapter": 3,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
@@ -1603,8 +1462,8 @@
    ]
   },
   {
-   "narration": "ఇన్ని పనులు ఎంత కాలంలో చేశారు? ఒక పండితుడి లెక్క చూద్దాం.",
-   "narration_roman": "Inni panulu entha kaalamlo chesaaru? Oka pandithudi lekka choodhaam.",
+   "narration": "ఇన్ని పనులు ఎంత కాలంలో చేశారు? దీనికి ఖచ్చితమైన రికార్డు లేదు.",
+   "narration_roman": "Inni panulu entha kaalamlo chesaaru? Dheeniki khachchithamaina record ledhu.",
    "chapter": 3,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
@@ -1628,8 +1487,8 @@
    ]
   },
   {
-   "narration": "చరిత్రకారుడు ఎం కే ధవళీకర్ అంచనా... రెండు వందల యాభై మంది పనివాళ్లు.",
-   "narration_roman": "Charithrakaarudu M K Dhavaleekar anchanaa... rendu vandhala yaabhai mandhi panivaallu.",
+   "narration": "కానీ ఒక విషయం స్పష్టం... ఈ పని కృష్ణరాజు పాలనలో మొదలైంది.",
+   "narration_roman": "Kaani oka vishayam spashtam... ee pani Krishnaraaju paalanalo modhalaindhi.",
    "chapter": 3,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
@@ -1659,8 +1518,8 @@
    }
   },
   {
-   "narration": "ఒక్కొక్కరు రోజుకు నాలుగు ఘనపుటడుగుల రాయి తొలిస్తే... ఐదున్నర ఏళ్లు చాలు!",
-   "narration_roman": "Okkokkaru rojuku naalugu ghanaputadugula raayi tholisthe... aidhunnara ellu chaalu!",
+   "narration": "ఆయన పాలన సుమారు పదిహేడేళ్లు మాత్రమే... ఆ లోపే ఈ పని ఎంత వేగంగా సాగిందో ఊహించండి!",
+   "narration_roman": "Aayana paalana sumaaru padhihedellu maathrame... aa lope ee pani entha vegamgaa saagindho oohinchandi!",
    "chapter": 3,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
@@ -1933,8 +1792,8 @@
    ]
   },
   {
-   "narration": "అందులో ఒకటి లంకేశ్వర హాలు. పదహారు స్తంభాలతో, పై అంతస్తులో ఉంటుంది.",
-   "narration_roman": "Andhulo okati Lankeshwara haalu. Padhahaaru sthambhaalatho, pai anthasthulo untundhi.",
+   "narration": "అందులో ఒకటి లంకేశ్వర హాలు. ఇరవై ఏడు భారీ స్తంభాలతో, పై అంతస్తులో ఉంటుంది.",
+   "narration_roman": "Andhulo okati Lankeshwara haalu. Iravai edu bhaaree sthambhaalatho, pai anthasthulo untundhi.",
    "chapter": 4,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
@@ -2155,8 +2014,8 @@
    ]
   },
   {
-   "narration": "పండితుల మాట ప్రకారం... దీనికి రంగ్ మహల్, అంటే రంగుల మహల్ అనే పేరు కూడా ఉంది.",
-   "narration_roman": "Pandithula maata prakaaram... dheeniki Rang Mahal, ante rangula mahal ane peru kooda undhi.",
+   "narration": "పాత పుస్తకాల్లో... దీనికి రంగ్ మహల్, అంటే రంగుల మహల్ అనే పేరు కూడా ఉంది.",
+   "narration_roman": "Paatha pusthakaallo... dheeniki Rang Mahal, ante rangula mahal ane peru kooda undhi.",
    "chapter": 4,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
@@ -2206,8 +2065,8 @@
    ]
   },
   {
-   "narration": "మూడు వేర్వేరు కాలాల పెయింటింగ్ పొరలు దొరికాయి. చివరిది అహల్యాబాయి హోల్కర్ కాలంది.",
-   "narration_roman": "Moodu vervaeru kaalaala painting poralu dhorikaayi. Chivaridhi Ahalyaabaayi Holkar kaalandhi.",
+   "narration": "ఆ రంగుల పూత... కాలక్రమంలో చాలా వరకు ఊడిపోయింది.",
+   "narration_roman": "Aa rangula pootha... kaalakramamlo chaalaa varaku oodipoyindhi.",
    "chapter": 4,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
@@ -2257,8 +2116,8 @@
    ]
   },
   {
-   "narration": "సమాధానం... గుజరాత్‌లోని బరోడాలో, ఇంటి పునాది తవ్వుతుంటే దొరికింది!",
-   "narration_roman": "Samaadhaanam... Gujarat loni Baroda lo, inti punaadhi thavvuthunte dhorikindhi!",
+   "narration": "సమాధానం... గుజరాత్‌లోని బరోడాలో దొరికిన ఒక రాగి శాసనం!",
+   "narration_roman": "Samaadhaanam... Gujarat loni Baroda lo dhorikina oka raagi shaasanam!",
    "chapter": 5,
    "search": "Rashtrakuta copper plate",
    "visual_type": "ai_image",
@@ -2372,8 +2231,8 @@
    }
   },
   {
-   "narration": "ఎనిమిది వందల పన్నెండు నాటి ఆ రాగి రేకులు... రాష్ట్రకూట శాఖ రాజు రెండో కర్కరాజువి.",
-   "narration_roman": "Enimidhi vandhala pannendu naati aa raagi rekulu... Raashtrakoota shaakha raaju rendo Karkaraajuvi.",
+   "narration": "ఎనిమిది వందల పన్నెండు నాటి ఆ రాగి రేకులు... రాష్ట్రకూట వంశానికి చెందిన కర్కరాజు ఇచ్చినవి.",
+   "narration_roman": "Enimidhi vandhala pannendu naati aa raagi rekulu... Raashtrakoota vamshaaniki chendhina Karkaraaju ichchinavi.",
    "chapter": 5,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
@@ -2678,8 +2537,8 @@
    ]
   },
   {
-   "narration": "ఒక ప్రచారంలో ఉన్న కథ... పదహారు వందల ఎనభై రెండులో ఔరంగజేబు దీన్ని కూల్చాలనుకున్నాడట.",
-   "narration_roman": "Oka prachaaramlo unna katha... padhahaaru vandhala enabhai rendulo Aurangazebu dheenni koolchaalanukunnaadata.",
+   "narration": "శతాబ్దాలు గడిచేకొద్దీ... ఎండలు, వానలు, యాత్రికుల మంటల పొగ ఈ గుడి మీద పడ్డాయి.",
+   "narration_roman": "Shathaabdhaalu gadichekoddhee... endalu, vaanalu, yaathrikula mantala poga ee gudi meedha paddaayi.",
    "chapter": 6,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
@@ -2703,8 +2562,8 @@
    ]
   },
   {
-   "narration": "వెయ్యి మందిని పంపాడని కొందరు, ఐదు వేల మంది అని కొందరు చెబుతారు.",
-   "narration_roman": "Veyyi mandhini pampaadani kondharu, aidhu vela mandhi ani kondharu chebuthaaru.",
+   "narration": "కొన్ని శిల్పాలు విరిగిపోయాయి... రెండు అంతస్తులను కలిపే రాతి వంతెన కూడా దెబ్బతింది.",
+   "narration_roman": "Konni shilpaalu virigipoyaayi... rendu anthasthulanu kalipe raathi vanthena kooda dhebbathindhi.",
    "chapter": 6,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
@@ -2734,8 +2593,8 @@
    }
   },
   {
-   "narration": "మూడేళ్లు ప్రయత్నించినా... కొన్ని శిల్పాలు మాత్రమే దెబ్బతిన్నాయని ఆ కథనాలు.",
-   "narration_roman": "Moodellu prayathninchinaa... konni shilpaalu maathrame dhebbathinnaayani aa kathanaalu.",
+   "narration": "అయినా ఆ పాత రంగుల పూతే... లోపలి రాయిని పొగ నుంచి కాపాడిందని బర్జెస్ రాశాడు.",
+   "narration_roman": "Ayinaa aa paatha rangula poothe... lopali raayini poga nunchi kaapaadindhani Burgess raasaadu.",
    "chapter": 6,
    "search": "Kailasa temple Ellora damaged sculpture",
    "visual_type": "ai_image",
@@ -2793,8 +2652,8 @@
    ]
   },
   {
-   "narration": "పదిహేడో శతాబ్దం నుంచి... యూరప్ యాత్రికులు ఈ అద్భుతం చూడటానికి రావడం మొదలైంది.",
-   "narration_roman": "Padhihedo shathaabdham nunchi... Europe yaathrikulu ee adbhutham choodataaniki raavadam modhalaindhi.",
+   "narration": "తర్వాత యూరప్ యాత్రికులు, చిత్రకారులు... ఈ అద్భుతం చూడటానికి రావడం మొదలుపెట్టారు.",
+   "narration_roman": "Tharvaatha Europe yaathrikulu, chithrakaarulu... ee adbhutham choodataaniki raavadam modhalupettaaru.",
    "chapter": 6,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
@@ -2818,8 +2677,8 @@
    ]
   },
   {
-   "narration": "ఫ్రెంచ్ యాత్రికుడు తెవెనో... పదహారు వందల అరవై ఆరులో ఇక్కడికి వచ్చాడు.",
-   "narration_roman": "French yaathrikudu Thevenot... padhahaaru vandhala aravai aarulo ikkadiki vacchaadu.",
+   "narration": "వాళ్లలో ఒకరు... జేమ్స్ వేల్స్ అనే ఇంగ్లీష్ చిత్రకారుడు.",
+   "narration_roman": "Vaallalo okaru... James Wales ane English chithrakaarudu.",
    "chapter": 6,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
@@ -3137,9 +2996,9 @@
  ],
  "shorts": [
   {
-   "from": 25,
-   "to": 31,
-   "title": "రాణి మొక్కు కోసం కొండనే చెక్కారా?! | The Kailasa legend"
+   "from": 37,
+   "to": 46,
+   "title": "పైనుంచి కిందికి చెక్కిన గుడి! | Carved top-down"
   },
   {
    "from": 79,
@@ -3147,5 +3006,272 @@
    "title": "ఈ గుడిని చూసి శిల్పే ఆశ్చర్యపోయాడు! | Kailasa's copper plate"
   }
  ],
- "category": "temple"
+ "category": "temple",
+ "claims": [
+  {
+   "claim": "Ellora has 34 rock-cut temples: 12 Buddhist, 17 Hindu and 5 Jain, cut from basalt cliffs; UNESCO listed it in 1983.",
+   "beats": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.britannica.com/place/Ellora-Caves",
+    "https://www.worldhistory.org/article/874/ellora-caves/"
+   ],
+   "quote": "a series of 34 magnificent rock-cut temples ... The 12 Buddhist caves ... the 17 Hindu temples ... and the 5 Jain temples ... The Ellora complex was designated a UNESCO World Heritage site in 1983. (Britannica)"
+  },
+  {
+   "claim": "Kailasa (cave 16) is the largest rock-cut structure in the world, cut downward from a basalt slope.",
+   "beats": [
+    1,
+    5,
+    14,
+    37,
+    38,
+    39,
+    40,
+    41
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.worldhistory.org/article/874/ellora-caves/",
+    "https://www.britannica.com/place/Ellora-Caves",
+    "https://news.artnet.com/art-world/huge-kailasa-cave-rock-cut-temple-india-2526073"
+   ],
+   "quote": "The Kailasa temple (structure no. 16) is one of the most spectacular monuments in the world and it is the largest rock-cut structure anywhere. (World History Encyclopedia)"
+  },
+  {
+   "claim": "It is a Shiva temple named after Mount Kailasa, Shiva's abode.",
+   "beats": [
+    15,
+    29
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.britannica.com/place/Ellora-Caves",
+    "https://www.worldhistory.org/article/874/ellora-caves/"
+   ],
+   "quote": "Kailasa (Kailasanatha; cave 16), named for the mountain in the Kailas Range of the Himalayas where the Hindu god Shiva resides (Britannica)"
+  },
+  {
+   "claim": "It was made in the 8th century under the Rashtrakuta king Krishna I (c. 756-773); the temple itself has no dedicatory inscription.",
+   "beats": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    53,
+    54,
+    75
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.britannica.com/place/Ellora-Caves",
+    "https://www.worldhistory.org/article/874/ellora-caves/",
+    "https://archive.org/details/qIwc_early-history-of-the-dekkan-by-ramkrishna-gopal-bhandarkar-english-1895-governme"
+   ],
+   "quote": "Construction of the temple in the 8th century, beginning in the reign of Krishna I (c. 756-773) (Britannica)"
+  },
+  {
+   "claim": "Dantidurga, Krishna's predecessor, made Ellora his capital after defeating the Chalukyas (c. 753); Krishna I built Kailasa to celebrate his victory over the Pallavas.",
+   "beats": [
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.worldhistory.org/article/874/ellora-caves/",
+    "https://archive.org/details/qIwc_early-history-of-the-dekkan-by-ramkrishna-gopal-bhandarkar-english-1895-governme"
+   ],
+   "quote": "Built by Krsna I (r. 756-773 CE) of the Rashtrakuta dynasty to celebrate his victory over the Pallavas, it increased even more the grandeur of Ellora, which had been made capital by Dantidurga, Krsna's predecessor, following his victory over the rival Chalukyas in c. 753 CE. (WHE)"
+  },
+  {
+   "claim": "Kailasa is the northernmost Dravida-style temple and resembles the Kailasanatha at Kanchipuram; it is a five-shrine (pancayatana) temple with a 16-pillar hall.",
+   "beats": [
+    26,
+    27,
+    28,
+    32,
+    33
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.worldhistory.org/article/874/ellora-caves/",
+    "https://www.britannica.com/place/Ellora-Caves"
+   ],
+   "quote": "The Kailasa is the most northern example of the southern Dravida temple style and is similar to the Kailasanatha at Kanchipuram. It is a pancayatana or five-shrine temple. (WHE)"
+  },
+  {
+   "claim": "The temple was cut from the hill by digging trenches around a central block, which was then carved, from the top down.",
+   "beats": [
+    31,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    45,
+    46
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.worldhistory.org/article/874/ellora-caves/",
+    "https://www.britannica.com/place/Ellora-Caves"
+   ],
+   "quote": "The temple was built by digging out from the sloping basalt hill two massive tranches, each 90 m long and joined with a connecting trench 53 m in length. The temple was then carved from the remaining central portion. (WHE)"
+  },
+  {
+   "claim": "Making it removed 150,000 to 200,000 tons of rock.",
+   "beats": [
+    47,
+    48,
+    103
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.britannica.com/place/Ellora-Caves",
+    "https://www.worldhistory.org/article/874/ellora-caves/"
+   ],
+   "quote": "involved the removal of 150,000 to 200,000 tons of solid rock (Britannica)"
+  },
+  {
+   "claim": "It stands in a court about 276 ft (84 m) long and 154 ft (47 m) wide; the temple is about 30 m high.",
+   "beats": [
+    49,
+    50,
+    51
+   ],
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.102084",
+    "https://www.britannica.com/place/Ellora-Caves",
+    "https://www.worldhistory.org/article/874/ellora-caves/"
+   ],
+   "quote": "It stands in a great court averaging 154 feet wide by 276 long at the level of the base, entirely cut out of the solid rock (Burgess); '100 feet (30 metres) high' (Britannica)"
+  },
+  {
+   "claim": "Life-size elephants line the base; a Nandi shrine joined by a rock bridge and two flag pillars stand in front.",
+   "beats": [
+    57,
+    58,
+    59,
+    60,
+    61
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.britannica.com/place/Ellora-Caves",
+    "https://archive.org/details/in.ernet.dli.2015.102084",
+    "https://www.worldhistory.org/article/874/ellora-caves/"
+   ],
+   "quote": "Along the walls of the temple, at the second-story level, are life-size sculptures of elephants and other animals. (Britannica); 'connected by a bridge is a mandapa for the Nandi, and on each side this mandapa stands a pillar or dhvajadanda' (Burgess)"
+  },
+  {
+   "claim": "A famous relief shows Ravana shaking Mount Kailasa while Shiva holds it down (Puranic story).",
+   "beats": [
+    30,
+    66,
+    67,
+    68
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.britannica.com/place/Ellora-Caves",
+    "https://www.worldhistory.org/article/874/ellora-caves/"
+   ],
+   "quote": "Among the depictions within the halls is that of the 10-headed demon king Ravana shaking Kailasa mountain in a show of strength. (Britannica)"
+  },
+  {
+   "claim": "The temple was once plastered and painted (said to be white like snowy Kailasa) and was called the Rang Mahal.",
+   "beats": [
+    70,
+    71,
+    72,
+    73,
+    74,
+    92
+   ],
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.102084",
+    "https://news.artnet.com/art-world/huge-kailasa-cave-rock-cut-temple-india-2526073"
+   ],
+   "quote": "The interior, and parts at least if not the whole, of the exterior, have been plastered over and painted (Burgess); 'CAVE XVI. Kailasa, or the Rang Mahal' (Burgess); 'was once painted white to mimic the Himalayan peak' (Artnet)"
+  },
+  {
+   "claim": "The Baroda copper-plate grant of Karka (Saka 734 = AD 812) says Krishnaraja built a wonderful temple on the hill at Elapura (Ellora); R.G. Bhandarkar identified it as Kailasa.",
+   "beats": [
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82
+   ],
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/qIwc_early-history-of-the-dekkan-by-ramkrishna-gopal-bhandarkar-english-1895-governme",
+    "https://www.worldhistory.org/article/874/ellora-caves/"
+   ],
+   "quote": "The Baroda grant was issued by Karka ... in Saka 734 or A.D. 812 ... Krishnaraja 'caused to be constructed a temple of a wonderful form on the mountain at Elapura' ... The Elapura of the inscription, therefore, is Elur ... perhaps the temple of Kailasa itself. (Bhandarkar 1895)"
+  },
+  {
+   "claim": "The grant says gods in their aerial cars were astonished, and the architect himself wondered how he could have built it.",
+   "beats": [
+    7,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88
+   ],
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/qIwc_early-history-of-the-dekkan-by-ramkrishna-gopal-bhandarkar-english-1895-governme",
+    "https://www.worldhistory.org/article/874/ellora-caves/"
+   ],
+   "quote": "When the gods moving in their aerial cars saw it they were struck with wonder ... Even the architect who constructed it was struck with wonder, saying ... 'Wonderful! I do not know how it was that I could construct it.' (Bhandarkar 1895)"
+  },
+  {
+   "claim": "Some features were damaged over the centuries, such as the rock footbridge between upper storeys; travellers' fires smoked the stone.",
+   "beats": [
+    89,
+    90,
+    91,
+    93
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.britannica.com/place/Ellora-Caves",
+    "https://archive.org/details/in.ernet.dli.2015.102084"
+   ],
+   "quote": "Some features have been damaged or destroyed over the centuries, such as a rock-hewn footbridge that once joined two upper-story thresholds. (Britannica)"
+  },
+  {
+   "claim": "James Wales drew the caves in the 1790s and Thomas Daniell published them as 'Hindoo Excavations in the Mountain of Ellora'.",
+   "beats": [
+    95,
+    96,
+    97
+   ],
+   "status": "fact",
+   "sources": [
+    "https://getty.edu/research/exhibitions_events/exhibitions/irresistible_decay/loss/daniell_kailasa.html",
+    "https://www.britannica.com/place/Ellora-Caves"
+   ],
+   "quote": "Thomas Daniell ... Kailasa Temple at Ellora, India. Aquatint print after a drawing by James Wales, 1790s. Hindoo Excavations in the Mountain of Ellora; near Aurungabad, in the Decan, in Twenty-Four Views (Getty Research Institute)"
+  }
+ ]
 }
