@@ -3,8 +3,9 @@
 GitHub's runners have no GPU (Seed-VC on CPU runs ~30x slower than real time), so this ships the takes to a private
 Kaggle notebook that has a GPU, waits for it and brings the converted takes back.
 
-To save model loading, all takes are joined into ONE file with 0.6 s of silence between them, converted in a single
-pass (--length-adjust 1.0 keeps the length) and cut back apart at the same sample offsets.
+The model is loaded once and every take is converted ON ITS OWN (ytauto/seedvc_batch.py, shipped in the dataset).
+Until 2026-12-17 all takes were joined into one long file: Seed-VC's 30 s chunk joins then landed mid-word and the
+split-back cut points drifted, so words broke and got clipped (owner: "breaking and incomplete words").
 
     python -m ytauto.kaggle_vc --zip takes.zip --out takes_vc.zip      # test by hand
 
@@ -19,6 +20,7 @@ import io
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -33,7 +35,6 @@ import numpy as np
 from . import settings
 
 SR = 22050                    # Seed-VC v1 speech model rate
-GAP = int(0.6 * SR)           # silence between takes (crossfades stay inside it)
 TARGET_DIR = settings.ROOT / "assets" / "vc_target"
 SEEDVC_COMMIT = "51383efd921027683c89e5348211d93ff12ac2a8"   # the commit tested locally on Telugu (2026-11-26)
 STEPS = int(os.getenv("VC_STEPS", "50"))   # owner picked "C" 2026-11-27: v1, 50 steps, cfg 0.7, f0 on + auto-f0 (keeps his intonation/pronunciation)
@@ -45,29 +46,19 @@ CPU_PARTS = int(os.getenv("VC_CPU_PARTS", "3"))
 CPU_TIMEOUT_S = int(os.getenv("VC_CPU_TIMEOUT_S", str(4 * 3600)))
 
 KERNEL_SCRIPT = r'''
-import json, os, re, subprocess, sys, glob
-import numpy as np, soundfile as sf
+import glob, os, shutil, subprocess
 COMMIT, STEPS, PART, FP16 = "{commit}", {steps}, {part}, "{fp16}"
-src = glob.glob(f"/kaggle/input/**/joined_{{PART}}.wav", recursive=True)[0]
 tgt = glob.glob("/kaggle/input/**/target.wav", recursive=True)[0]
-cuts = json.load(open(glob.glob(f"/kaggle/input/**/cuts_{{PART}}.json", recursive=True)[0]))
+runner = glob.glob("/kaggle/input/**/seedvc_batch.py", recursive=True)[0]
+src = "/tmp/src"
+os.makedirs(src, exist_ok=True)
+for f in glob.glob(f"/kaggle/input/**/p{{PART}}__beat_*.wav", recursive=True):
+    shutil.copy(f, os.path.join(src, os.path.basename(f).split("__", 1)[1]))
 run = lambda c: subprocess.run(c, shell=True, check=True)
 run("git clone -q https://github.com/Plachtaa/seed-vc.git /tmp/svc && cd /tmp/svc && git checkout -q " + COMMIT)
 run("pip install -q munch einops librosa soundfile hydra-core pydub descript-audio-codec 'transformers==4.46.3'")
-p = "/tmp/svc/inference.py"
-code = open(p).read()
-code = re.sub(r"torchaudio\.save\((.*), vc_wave\.cpu\(\), sr\)",
-              r"__import__('soundfile').write(\1, vc_wave.cpu().squeeze(0).numpy(), sr)", code)
-open(p, "w").write(code)
-run(f"cd /tmp/svc && USE_TF=0 TRANSFORMERS_NO_TF=1 USE_FLAX=0 python inference.py --source {{src}} --target {{tgt}} --output /tmp/out "
-    f"--diffusion-steps {{STEPS}} --length-adjust 1.0 --inference-cfg-rate 0.7 --f0-condition True --auto-f0-adjust True --fp16 {{FP16}}")
-y, sr = sf.read(glob.glob("/tmp/out/*.wav")[0])
-os.makedirs("/kaggle/working/vc", exist_ok=True)
-k = sr / {src_sr}   # cuts are in source samples; the f0 model writes 44.1 kHz
-for c in cuts:
-    a, b = int(c["start"] * k), min(int(c["end"] * k), len(y))
-    sf.write(f"/kaggle/working/vc/{{c['name']}}.wav", y[a:b], sr)
-print("converted", len(cuts), "takes;", len(y) / sr, "s")
+run(f"USE_TF=0 TRANSFORMERS_NO_TF=1 USE_FLAX=0 python {{runner}} --svc /tmp/svc --target {{tgt}} --src-dir {{src}} "
+    f"--out-dir /kaggle/working/vc --fp16 {{FP16}} --steps {{STEPS}}")
 '''
 
 
@@ -134,7 +125,8 @@ def _convert_hf(data: bytes) -> bytes:
     buf = io.BytesIO()
     with zipfile.ZipFile(io.BytesIO(data)) as z, tempfile.TemporaryDirectory() as tmp,             zipfile.ZipFile(buf, "w") as zout:
         tgt = Path(tmp, "target.wav")
-        _write(tgt, _load(_target())[: 25 * SR])
+        from .seedvc_batch import trim_reference
+        _write(tgt, trim_reference(_load(_target()), SR))
         names = sorted(n for n in z.namelist() if re.search(r"beat_\d+\.\w+$", n))
         for k, name in enumerate(names, 1):
             stem = re.search(r"(beat_\d+)", name).group(1)
@@ -183,14 +175,10 @@ def _convert_kaggle(data: bytes, gpu: bool = True) -> bytes:
         ds = Path(work, "ds")
         ds.mkdir()
         for k, group in enumerate(groups):
-            parts, cuts, pos = [np.zeros(GAP, np.float32)], [], GAP
-            for name, y in group:
-                cuts.append({"name": name, "start": pos, "end": pos + len(y)})
-                parts += [y, np.zeros(GAP, np.float32)]
-                pos += len(y) + GAP
-            _write(ds / f"joined_{k}.wav", np.concatenate(parts))
-            (ds / f"cuts_{k}.json").write_text(json.dumps(cuts))
-        _write(ds / "target.wav", _load(_target())[: 25 * SR])
+            for name, y in group:               # flat files: the CLI does not upload sub-folders as-is
+                _write(ds / f"p{k}__{name}.wav", y)
+        shutil.copy(Path(__file__).with_name("seedvc_batch.py"), ds / "seedvc_batch.py")
+        _write(ds / "target.wav", _load(_target()))
         ds_id = f"{user}/ytauto-vc-takes" + ("" if gpu else "-cpu")
         (ds / "dataset-metadata.json").write_text(json.dumps(
             {"title": ds_id.split("/")[1], "id": ds_id, "licenses": [{"name": "other"}]}))
@@ -209,7 +197,7 @@ def _convert_kaggle(data: bytes, gpu: bool = True) -> bytes:
             kid = f"{user}/ytauto-voice-change" + ("" if gpu else f"-cpu{k}")
             kn = Path(work, f"kn{k}")
             kn.mkdir()
-            (kn / "vc.py").write_text(KERNEL_SCRIPT.format(commit=SEEDVC_COMMIT, steps=STEPS, src_sr=SR, part=k,
+            (kn / "vc.py").write_text(KERNEL_SCRIPT.format(commit=SEEDVC_COMMIT, steps=STEPS, part=k,
                                                            fp16="True" if gpu else "False"))
             (kn / "kernel-metadata.json").write_text(json.dumps({
                 "id": kid, "title": kid.split("/")[1], "code_file": "vc.py", "language": "python",

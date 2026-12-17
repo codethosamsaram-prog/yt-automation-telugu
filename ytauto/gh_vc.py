@@ -64,7 +64,7 @@ def _groups(takes: list, parts: int) -> list[list]:
 
 
 def convert_part(data: bytes, part: int, parts: int) -> bytes:
-    """Run on a matrix runner: Seed-VC on this part's takes, joined into one file like the Kaggle kernel does."""
+    """Run on a matrix runner: Seed-VC on this part's takes, one take per pass, like the Kaggle kernel does."""
     groups = _groups(_takes(data), parts)
     buf = io.BytesIO()
     if part >= len(groups):
@@ -73,30 +73,20 @@ def convert_part(data: bytes, part: int, parts: int) -> bytes:
     group = groups[part]
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
-        chunks, cuts, pos = [np.zeros(kv.GAP, np.float32)], [], kv.GAP
+        (tmp / "src").mkdir()
         for name, y in group:
-            cuts.append({"name": name, "start": pos, "end": pos + len(y)})
-            chunks += [y, np.zeros(kv.GAP, np.float32)]
-            pos += len(y) + kv.GAP
-        kv._write(tmp / "joined.wav", np.concatenate(chunks))
-        kv._write(tmp / "target.wav", kv._load(kv._target())[: 25 * kv.SR])
-        print(f"[vc-gh] part {part}/{parts}: {len(group)} takes, {pos / kv.SR:.0f} s", flush=True)
+            kv._write(tmp / "src" / f"{name}.wav", y)
+        kv._write(tmp / "target.wav", kv._load(kv._target()))
+        print(f"[vc-gh] part {part}/{parts}: {len(group)} takes, {sum(len(y) for _, y in group) / kv.SR:.0f} s", flush=True)
         t0 = time.time()
-        subprocess.run(
-            [sys.executable, "inference.py", "--source", str(tmp / "joined.wav"), "--target", str(tmp / "target.wav"),
-             "--output", str(tmp / "out"), "--diffusion-steps", str(kv.STEPS), "--length-adjust", "1.0",
-             "--inference-cfg-rate", "0.7", "--f0-condition", "True", "--auto-f0-adjust", "True", "--fp16", "False"],
-            cwd=SVC, check=True, env={**os.environ, "USE_TF": "0", "TRANSFORMERS_NO_TF": "1", "USE_FLAX": "0"})
+        # one take per pass, model loaded once (ytauto/seedvc_batch.py: no mid-word chunk joins, no cut drift)
+        subprocess.run([sys.executable, str(Path(__file__).with_name("seedvc_batch.py")), "--svc", str(SVC),
+                        "--target", str(tmp / "target.wav"), "--src-dir", str(tmp / "src"), "--out-dir", str(tmp / "out"),
+                        "--fp16", "False", "--steps", str(kv.STEPS)], check=True)
         print(f"[vc-gh] part {part}: converted in {time.time() - t0:.0f} s", flush=True)
-        import soundfile as sf
-        y, sr = sf.read(next((tmp / "out").glob("*.wav")))
-        k = sr / kv.SR
         with zipfile.ZipFile(buf, "w") as z:
-            for c in cuts:
-                a, b = int(c["start"] * k), min(int(c["end"] * k), len(y))
-                wb = io.BytesIO()
-                sf.write(wb, y[a:b], sr, format="WAV")
-                z.writestr(f"{c['name']}.wav", wb.getvalue())
+            for name, _ in group:
+                z.write(tmp / "out" / f"{name}.wav", f"{name}.wav")
     return buf.getvalue()
 
 

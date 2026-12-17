@@ -134,34 +134,37 @@ def test(takes_url: str, targets: list[Path], out: Path, n: int = 3) -> None:
     out.mkdir(parents=True, exist_ok=True)
     z = zipfile.ZipFile(io.BytesIO(requests.get(takes_url, timeout=300).content))
     names = [x for x in sorted(z.namelist()) if re.search(r"beat_0[1-9]\.", x)][:n]
-    srcs = []
     for x in names:
         raw = out / Path(x).name
         raw.write_bytes(z.read(x))
-        wav = out / (Path(x).stem + ".src.wav")
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), "-af", "highpass=f=70,afftdn=nf=-28",
+        (out / "src").mkdir(exist_ok=True)
+        wav = out / "src" / (Path(x).stem + ".wav")
+        trim = "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.08:detection=rms"
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), "-af",
+                        f"highpass=f=70,afftdn=nf=-28,{trim},areverse,{trim},areverse",
                         "-ac", "1", "-ar", "44100", str(wav)], check=True)
-        srcs.append(wav)
+    runner = Path(__file__).with_name("seedvc_batch.py")
     for tgt in targets:
-        ref = out / f"ref_{tgt.stem}.wav"
-        kv._write(ref, kv._load(tgt)[: 25 * kv.SR])
-        for src in srcs:
-            o = out / f"o_{tgt.stem}_{src.stem}"
-            t0 = time.time()
-            subprocess.run([sys.executable, "inference.py", "--source", str(src), "--target", str(ref), "--output", str(o),
-                            "--diffusion-steps", str(kv.STEPS), "--length-adjust", "1.0", "--inference-cfg-rate", "0.7",
-                            "--f0-condition", "True", "--auto-f0-adjust", "True", "--fp16", "False"],
-                           cwd=svc, check=True, env={**os.environ, "USE_TF": "0", "TRANSFORMERS_NO_TF": "1", "USE_FLAX": "0"})
-            got = next(o.glob("*.wav"))
-            got.rename(out / f"{tgt.stem}_{src.stem.replace('.src', '')}.wav")
-            print(f"[voicegen] {tgt.stem} {src.stem}: {time.time() - t0:.0f}s", flush=True)
-    # one listening file per target: the n lines back to back
+        t0 = time.time()
+        conv = out / f"vc_{tgt.stem}"
+        subprocess.run([sys.executable, str(runner), "--svc", str(svc), "--target", str(tgt), "--src-dir",
+                        str(out / "src"), "--out-dir", str(conv), "--fp16", "False", "--steps", str(kv.STEPS)], check=True)
+        for f in conv.glob("*.wav"):
+            f.rename(out / f"{tgt.stem}_{f.stem}.wav")
+        print(f"[voicegen] {tgt.stem}: {time.time() - t0:.0f}s", flush=True)
+    # one listening file per target: the n lines with a natural 0.45 s pause (room tone, not digital silence)
+    import soundfile as sf
+    from .seedvc_batch import room_tone
     for tgt in targets:
         parts = sorted(out.glob(f"{tgt.stem}_beat_*.wav"))
-        lst = out / f"{tgt.stem}.txt"
-        lst.write_text("".join(f"file '{p.name}'\n" for p in parts), encoding="utf-8")
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst),
-                        "-c:a", "libmp3lame", "-q:a", "3", str(out / f"sample_{tgt.stem}.mp3")], check=True, cwd=out)
+        ys, sr = [], 44100
+        for p in parts:
+            y, sr = sf.read(str(p), dtype="float32")
+            ys += [y, room_tone(int(0.45 * sr), sr, seed=len(ys))]
+        joined = out / f"{tgt.stem}_joined.wav"
+        sf.write(str(joined), np.concatenate(ys), sr)
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(joined), "-c:a", "libmp3lame", "-q:a", "3",
+                        str(out / f"sample_{tgt.stem}.mp3")], check=True)
 
 
 def main() -> int:
