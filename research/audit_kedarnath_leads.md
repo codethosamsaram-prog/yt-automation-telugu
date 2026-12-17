@@ -68,3 +68,7 @@ INVALID board (0 claims), so queue writing stays paused.
 Run 2026-12-17 18:2x UTC: still blocked (curl 403 from proxy: en.wikipedia.org, britannica.com, pib.gov.in, thehindu.com,
 archive.org, currentscience.ac.in, doi.org, ndma.gov.in, bbc.com; WebFetch: "unable to fetch" britannica.com). No claims
 added; boards/2026-11-30.json is still the only INVALID board (0 claims), so queue writing stays paused.
+
+Run 2026-12-17 21:2x UTC: still blocked (curl 403 from proxy: en.wikipedia.org, currentscience.ac.in, britannica.com, pib.gov.in,
+archive.org, doi.org, thehindu.com, nhess.copernicus.org; WebFetch: DNS fails for currentscience.ac.in). No claims added;
+boards/2026-11-30.json is still the only INVALID board (0 claims), so queue writing stays paused.
