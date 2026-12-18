@@ -185,12 +185,18 @@ def _gemini(parts: list[dict], prompt: str) -> str | None:
     if not key:
         return None
     import requests
-    body = {"model": "gemini-2.5-flash", "temperature": 0.2,
-            "messages": [{"role": "user", "content": [{"type": "text", "text": prompt}] + parts}]}
-    for attempt in range(3):
+    from .council import GEMINI_MODELS
+    models = list(GEMINI_MODELS)
+    for attempt in range(3 + len(models) - 1):
+        body = {"model": models[0], "temperature": 0.2,
+                "messages": [{"role": "user", "content": [{"type": "text", "text": prompt}] + parts}]}
         try:
             r = requests.post("https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
                               headers={"Authorization": f"Bearer {key}"}, json=body, timeout=180)
+            if r.status_code == 404 and len(models) > 1:       # retired model name (2.5-flash, 2026-12-18): next one
+                print(f"[critic] {models[0]} answered 404, trying {models[1]}")
+                models = models[1:]
+                continue
             r.raise_for_status()
             return r.json()["choices"][0]["message"]["content"]
         except Exception as exc:  # noqa: BLE001

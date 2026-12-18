@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+import os
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -32,9 +33,14 @@ from . import settings
 
 OUT = settings.ROOT / "logs" / "council"
 
+# Google retires Gemini model names (gemini-2.5-flash -> 404 "no longer available", 2026-12-18): try these in order,
+# skipping one that answers 404. GEMINI_MODEL overrides the first choice.
+GEMINI_MODELS = [m for m in (os.getenv("GEMINI_MODEL", ""), "gemini-3.5-flash", "gemini-flash-latest",
+                             "gemini-3.5-flash-lite") if m]
+
 MEMBERS = {
     # name: (env key, base url, model, telugu_ok)
-    "gemini": ("GEMINI_API_KEY", "https://generativelanguage.googleapis.com/v1beta/openai", "gemini-2.5-flash", True),
+    "gemini": ("GEMINI_API_KEY", "https://generativelanguage.googleapis.com/v1beta/openai", GEMINI_MODELS[0], True),
     "kimi": ("NVIDIA_API_KEY", "https://integrate.api.nvidia.com/v1", "moonshotai/kimi-k3.1-pro", False),
     "mistral": ("NVIDIA_API_KEY", "https://integrate.api.nvidia.com/v1", "mistralai/mistral-large-4-1t-a52b", False),
     "groq": ("GROQ_API_KEY", "https://api.groq.com/openai/v1", "openai/gpt-oss-120b", False),
@@ -71,12 +77,18 @@ def ask(name: str, prompt: str, max_tokens: int = 3000) -> str:
     if not key:
         raise LookupError(f"{env} not set")
     last = ""
-    for attempt in range(2):
+    models = GEMINI_MODELS if name == "gemini" else [model]
+    for attempt in range(2 + len(models) - 1):
+        model = models[0]
         try:
             r = requests.post(f"{base}/chat/completions", timeout=300,
                               headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
                               json={"model": model, "max_tokens": max_tokens, "temperature": 0.7,
                                     "messages": [{"role": "user", "content": prompt}]})
+            if r.status_code == 404 and len(models) > 1:        # retired model name: next one
+                last = f"{model} 404"
+                models = models[1:]
+                continue
             if r.status_code == 429:
                 time.sleep(20)
                 last = "rate limited"
