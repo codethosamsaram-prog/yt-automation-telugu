@@ -122,10 +122,62 @@ def _fact_document(fact: dict, idx: int, dur: float, t_in: float) -> dict:
     return doc
 
 
+GRADE: dict = {}          # Lab mean/std of this video's AI stills (set in build); empty = no grading
+GRADE_STRENGTH = 0.6
+
+
+def _lab_stats(path: Path):
+    import cv2
+    import numpy as np
+    im = cv2.imread(str(path))
+    if im is None:
+        return None
+    im = cv2.resize(im, (320, 180), interpolation=cv2.INTER_AREA)
+    lab = cv2.cvtColor(im, cv2.COLOR_BGR2LAB).reshape(-1, 3).astype(np.float32)
+    return lab.mean(0), lab.std(0) + 1e-3
+
+
+def _grade_target(scenes: list[dict], base: Path) -> dict:
+    """The colour look of this video = the average Lab statistics of its AI stills."""
+    import numpy as np
+    files = [sh["image"] for sc in scenes for sh in (sc.get("shots") or []) if sh.get("image") and not sh.get("video")]
+    stats = [st for f in files[:60] if (st := _lab_stats((base / f) if not Path(f).is_absolute() else Path(f)))]
+    if len(stats) < 5:
+        return {}
+    return {"mean": np.mean([m for m, _ in stats], 0), "std": np.mean([s for _, s in stats], 0)}
+
+
+def _graded(path: str, base: Path) -> str:
+    """Reinhard et al. 2001 colour transfer, GRADE_STRENGTH of the way: a real photo takes the video's colour mood
+    (the AI stills' Lab mean/spread) so archive snapshots and AI scenes cut together like one film (Gemini polish 6/10,
+    2026-12-19). The file in the shared archive cache is never changed."""
+    import cv2
+    import numpy as np
+    src = (base / path).resolve() if not Path(path).is_absolute() else Path(path)
+    if not GRADE or not src.exists():
+        return path
+    im = cv2.imread(str(src))
+    if im is None:
+        return path
+    lab = cv2.cvtColor(im, cv2.COLOR_BGR2LAB).astype(np.float32)
+    m, s = lab.reshape(-1, 3).mean(0), lab.reshape(-1, 3).std(0) + 1e-3
+    ratio = np.clip(GRADE["std"] / s, 0.7, 1.4)                     # never flatten or blow out a photo
+    moved = (lab - m) * ratio + GRADE["mean"]
+    out = lab + GRADE_STRENGTH * (moved - lab)
+    res = cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR)
+    tag = __import__("hashlib").md5(str(src).encode()).hexdigest()[:6]
+    dst = RUN / f"graded_{src.stem}_{tag}.jpg"
+    cv2.imwrite(str(dst), res, [cv2.IMWRITE_JPEG_QUALITY, 93])
+    return str(dst)
+
+
 def _photo_spec(spec: dict, base: Path, used: set[str], credits: list[dict], parallax: bool = True) -> dict:
     """Image file (AI shot or archive search) -> public photo dict with depth planes."""
     photo = {"motion": spec.get("motion", "push_in"), "era": spec.get("era", "modern"), "frame": "full"}
-    photo["src"] = _asset(_photo_file(spec, base, used, credits), base)
+    f = _photo_file(spec, base, used, credits)
+    if not (spec.get("image") or spec.get("src")) and spec.get("era", "modern") != "archival":
+        f = _graded(f, base)                                        # real archive photo: match the video's look
+    photo["src"] = _asset(f, base)
     if spec.get("video"):  # hero clip: real motion, so no depth planes needed
         photo["video"] = _asset(spec["video"], base)
         photo["videoSeconds"] = float(spec.get("video_seconds") or 3.0)
@@ -298,6 +350,9 @@ def build(script_path: Path) -> Path:
     sfx_bank.ensure(PUBLIC / "sfx")
     scenes, credits, used = [], [], set()
     FALLBACKS[:] = list(dict.fromkeys(_searches(script["scenes"])))
+    GRADE.clear()
+    GRADE.update(_grade_target(script["scenes"], base))
+    print(f"[grade] real photos take the AI stills' look: {'on' if GRADE else 'off (under 5 AI stills)'}")
     for i, raw in enumerate(script["scenes"]):
         s = {k: v for k, v in raw.items() if k not in ("narration", "image", "search", "pick", "sources", "fact", "fallback_search", "fallback_more", "take", "shots")}
         s.setdefault("id", f"s{i:02d}")
