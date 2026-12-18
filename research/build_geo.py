@@ -12,7 +12,8 @@ import sys
 from pathlib import Path
 
 import requests
-from shapely.geometry import box, mapping, shape
+from shapely.geometry import MultiPolygon, Polygon, box, mapping, shape
+from shapely.geometry.polygon import orient
 
 NE = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/"
 BBOX = box(60.0, 4.0, 100.0, 38.0)          # South Asia: India + neighbours' edges, Sri Lanka, Bay of Bengal
@@ -30,8 +31,19 @@ def get(name: str) -> dict:
     raise SystemExit(f"could not download {name}")
 
 
+def cw(geom):
+    """d3-geo needs CLOCKWISE outer rings (RFC 7946 GeoJSON is the other way); a counter-clockwise state would be
+    read as 'the whole globe except this state' and fill the frame."""
+    if isinstance(geom, Polygon):
+        return orient(geom, sign=-1.0)
+    if isinstance(geom, MultiPolygon):
+        return MultiPolygon([orient(p, sign=-1.0) for p in geom.geoms])
+    return geom
+
+
 def rnd(geom, nd: int = 3):
-    """Round coordinates (3 decimals ~ 110 m) to keep the file small."""
+    """Round coordinates (3 decimals ~ 110 m) to keep the file small; polygons clockwise for d3."""
+    geom = cw(geom)
     def walk(c):
         return [walk(x) for x in c] if isinstance(c[0], (list, tuple)) else [round(c[0], nd), round(c[1], nd)]
     g = mapping(geom)
