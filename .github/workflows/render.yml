@@ -138,7 +138,8 @@ jobs:
           # owner 2026-12-17/18: the voice is fully AI (Kiran) and he no longer records, so no recorder email:
           # one retry (GitHub runner hiccups), then the run fails and shows in Actions.
           python -m ytauto.cloud_takes --storyboard "$STORYBOARD" --tts || {
-            echo "::warning::AI narration failed once; retrying"
+            echo "::warning::AI narration failed once; retrying in 4 min (2026-12-19: a GitHub network outage outlasted a 2-min retry)"
+            sleep 240
             python -m ytauto.cloud_takes --storyboard "$STORYBOARD" --tts; }
 
       - name: Render + QA (+ private upload)
