@@ -404,6 +404,14 @@ def build(script_path: Path) -> Path:
         scenes.append(s)
         print(f"[scene] {s['id']} {s['type']}: {s['durationInFrames'] / FPS:.1f}s")
     (RUN / "credits.json").write_text(json.dumps(credits, ensure_ascii=False, indent=1), encoding="utf-8")
+    # chapter cards preview the chapter: its first picture, blurred and dark, behind the title (Overlays.ChapterCard)
+    for i, sc in enumerate(scenes):
+        if sc.get("type") == "chapter" and sc.get("chapter"):
+            for nxt in scenes[i + 1:i + 3]:
+                src = ((nxt.get("shots") or [{}])[0].get("photo") or nxt.get("photo") or {}).get("src")
+                if src:
+                    sc["chapter"]["preview"] = src
+                    break
     music = script.get("music")
     if music is None:  # the project's generated warm piano bed
         music_src = audio.pick_music()

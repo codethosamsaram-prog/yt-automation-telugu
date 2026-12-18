@@ -57,6 +57,7 @@ export const Chapter = z.object({
   number: z.number().int().positive(),
   title: z.string(), // Telugu or English chapter title
   kicker: z.string().optional(), // small English line above, e.g. "THE ESCAPE"
+  preview: z.string().optional(), // public/ path: the chapter's first picture, blurred behind the card (build.py)
 });
 
 export const Shot = z.object({

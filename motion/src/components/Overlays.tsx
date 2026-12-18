@@ -122,10 +122,20 @@ export const ChapterCard: React.FC<{ chapter: z.infer<typeof ChapterS>; duration
   const inn = spring({ frame: frame - 4, fps, config: { damping: 20, stiffness: 110 } });
   const rule = interpolate(frame, [6, 6 + fps * 0.6], [0, 1], { easing: expoOut, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const out = interpolate(frame, [duration - fps * 0.35, duration], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const push = interpolate(frame, [0, duration], [1.12, 1.2]);
   return (
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", opacity: out }}>
-      <div style={{ fontFamily: oswald, fontWeight: 700, fontSize: 260, lineHeight: 1, color: "rgba(250,204,21,0.12)",
-        position: "absolute", transform: `scale(${0.9 + 0.1 * inn})` }}>{String(chapter.number).padStart(2, "0")}</div>
+      {chapter.preview && (
+        /* a glimpse of the chapter's first picture: blurred, dark, slowly pushing in (2026-12-19: plain black cards) */
+        <AbsoluteFill style={{ overflow: "hidden" }}>
+          <Img src={staticFile(chapter.preview)} style={{ width: "100%", height: "100%", objectFit: "cover",
+            transform: `scale(${push})`, filter: "blur(14px) brightness(0.32) saturate(0.8)" }} />
+          <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0) 30%, rgba(0,0,0,0.65) 100%)" }} />
+        </AbsoluteFill>
+      )}
+      <div style={{ fontFamily: oswald, fontWeight: 700, fontSize: 150, lineHeight: 1, color: "rgba(250,204,21,0.85)",
+        letterSpacing: 6, opacity: inn, transform: `translateY(${-210 + (1 - inn) * -30}px)`, position: "absolute",
+        textShadow: "0 6px 30px rgba(0,0,0,0.8)" }}>{String(chapter.number).padStart(2, "0")}</div>
       {chapter.kicker && (
         <div style={{ fontFamily: oswald, fontWeight: 600, fontSize: 38, letterSpacing: 10, color: C.badge,
           opacity: inn, transform: `translateY(${(1 - inn) * 20}px)`, marginBottom: 18 }}>{chapter.kicker.toUpperCase()}</div>
