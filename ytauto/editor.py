@@ -473,9 +473,30 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         w1, h1 = measure(setup, 100)
         small = int(100 * min(1100 / max(w1, 1), 0.5 * h0 * big / 100 / max(h1, 1))) if w1 else 70
     hb = h0 * big / 100
+
+    def ink(txt: str, size: int, y: int) -> tuple[int, int]:
+        """(top, bottom) px of the text's ink when anchored like the real line (\\an at y). Telugu fonts' line boxes
+        are far taller than the ink, so stacking by font size put the payoff over the setup (Ramappa test, 2026-12-19)."""
+        from PIL import ImageChops
+        probe = work / "thumb_probe.png"
+        render([f"Dialogue: 0,0:00:00.00,0:00:05.00,T,,0,0,0,,{{\\an{an}\\pos(640,{y})\\fs{size}\\bord0\\shad0"
+                f"\\c&H00FF00&}}{clean(txt)}"], probe)
+        diff = ImageChops.difference(Image.open(probe).convert("RGB"), Image.open(plate).convert("RGB")).convert("L")
+        box = diff.point(lambda v: 255 if v > 60 else 0).getbbox()
+        return (box[1], box[3]) if box else (y, y)
+
     if pos == "bottom":
         y_pay = 700
         y_set = int(y_pay - hb - 22)
+        if setup:
+            top_pay = ink(payoff, big, y_pay)[0] - 24 - 11           # payoff ink top, minus its outlines
+            _, bot_set = ink(setup, small, y_set)
+            y_set -= max(0, bot_set + 10 + 16 - top_pay)            # setup ink + its outline end 16 px above it
+        # the payoff's INK ends far above its anchor (descender space): drop the block so the ink ends ~44 px above
+        # the bottom edge and the subject keeps the top two thirds of the frame
+        drop = max(0, 720 - 44 - (ink(payoff, big, y_pay)[1] + 24))
+        y_pay += drop
+        y_set += drop
     else:
         y_set = 26
         y_pay = int(26 + (h1 * small / 100 + 26 if setup else 0))
