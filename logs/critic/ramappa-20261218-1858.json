@@ -1,0 +1,115 @@
+{
+ "board": "ramappa",
+ "topic": "TEST editing arc (not a real topic)",
+ "at": "20261218-1858",
+ "run": "50362655559",
+ "commit": "5776de84dd40fa8c87a8128dd12d0123771082c1",
+ "score": 71.8,
+ "metrics": {
+  "T1": {
+   "pass": true,
+   "failed": []
+  },
+  "T2": {
+   "pass": false,
+   "seconds": 78
+  },
+  "T3": {
+   "pass": true,
+   "median_shot_s": 3.13,
+   "long_share": 0.043
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 3.9,
+   "first_chapter_s": 42.1
+  },
+  "T6": {
+   "pass": false,
+   "rendered": 1,
+   "planned": 13
+  },
+  "T7": {
+   "pass": true,
+   "real_share": 0.316
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 3,
+   "longest_gap_beats": 6
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.077,
+   "back_to_back": 0
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 7,
+   "longest_s": 42
+  },
+  "T11": {
+   "pass": false,
+   "skipped": "no GEMINI_API_KEY or no answer"
+  },
+  "T12": {
+   "pass": false,
+   "score": 6.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T6",
+   "severity": "high",
+   "gap": "only 1/13 planned clips rendered (target 5-10)",
+   "evidence": {
+    "pass": false,
+    "rendered": 1,
+    "planned": 13
+   },
+   "next_step": "start the clip worker earlier (queue scripts days ahead), check Kaggle quota, lower steps/frames to fit 30 GPU h/week",
+   "where": "ytauto/kaggle_clips.py, gpu_worker/kaggle_kernel.py"
+  },
+  {
+   "target": "T2",
+   "severity": "high",
+   "gap": "length 1.3 min outside 10:00-13:30",
+   "evidence": 78,
+   "next_step": "adjust word count / beats in the writer rules (CLAUDE.md), or pause caps in build",
+   "where": "ytauto/writer.py, CLAUDE.md"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 6.0/10: Text overlays directly on top of the main focal visual; Smaller top-line text loses contrast and clarity at small screens",
+   "evidence": [
+    "Text overlays directly on top of the main focal visual",
+    "Smaller top-line text loses contrast and clarity at small screens"
+   ],
+   "next_step": "Shift text to the top or side to keep the floating brick visible, and simplify font outlines for clarity.",
+   "where": "ytauto/editor.py thumbnail(), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 8% of story beats, 0 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.077,
+    "back_to_back": 0
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "start the clip worker earlier (queue scripts days ahead), check Kaggle quota, lower steps/frames to fit 30 GPU h/week",
+  "adjust word count / beats in the writer rules (CLAUDE.md), or pause caps in build",
+  "Shift text to the top or side to keep the floating brick visible, and simplify font outlines for clarity."
+ ]
+}

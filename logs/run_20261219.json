@@ -1,0 +1,211 @@
+{
+  "date": "20261219",
+  "started": "2026-12-19T00:16:28+05:30",
+  "events": [
+    {
+      "t": "2026-12-19T00:17:01+05:30",
+      "step": "enhance",
+      "msg": "proof inset on beat 1: Ramappa Temple 8.jpg"
+    },
+    {
+      "t": "2026-12-19T00:17:01+05:30",
+      "step": "enhance",
+      "msg": "real photos: +6 second shots (wanted 9, 30 relevant Commons photos): b1, b5, b3, b8, b4, b2"
+    },
+    {
+      "t": "2026-12-19T00:17:01+05:30",
+      "step": "validate",
+      "msg": "16 beats, 158 words, visuals {'ai_video': 0, 'ai_image': 16, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-12-19T00:17:01+05:30",
+      "step": "validate",
+      "msg": "warning: beat 6: first proof scene (document/inset) starts at ~42 s; it must start before ~18 s (beat 1-3) so it lands before 0:25"
+    },
+    {
+      "t": "2026-12-19T00:17:01+05:30",
+      "step": "validate",
+      "msg": "warning: 158 words lands under 10:30 with the Kiran voice (render 15, 2026-12-18: 969 words = 8.3 min); write 1,300+"
+    },
+    {
+      "t": "2026-12-19T00:17:01+05:30",
+      "step": "validate",
+      "msg": "warning: 0/13 shots are real photos; aim for 40-50% real, rest AI scenes"
+    },
+    {
+      "t": "2026-12-19T00:17:01+05:30",
+      "step": "validate",
+      "msg": "warning: no callout cards: add 'callout' to the key stat/hook beats"
+    },
+    {
+      "t": "2026-12-19T00:17:01+05:30",
+      "step": "validate",
+      "msg": "warning: 0 shorts: write 4 (the rest are auto-cut around reveals)"
+    },
+    {
+      "t": "2026-12-19T00:17:06+05:30",
+      "step": "clips",
+      "msg": "uploaded 0 first-frame images for image+text clips"
+    },
+    {
+      "t": "2026-12-19T00:17:08+05:30",
+      "step": "clips",
+      "msg": "posted 1 clip jobs for the college GPU (board ramappa)"
+    },
+    {
+      "t": "2026-12-19T00:17:10+05:30",
+      "step": "clips",
+      "msg": "college GPU: 1/1 clips ready after 0 min"
+    },
+    {
+      "t": "2026-12-19T00:17:10+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 1/1 clips"
+    },
+    {
+      "t": "2026-12-19T00:17:15+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 16/16 beats"
+    },
+    {
+      "t": "2026-12-19T00:17:15+05:30",
+      "step": "motion",
+      "msg": "17 scenes: story=13, photo=0, map=2, document=1, checklist=0, split=0, chapter=1; AI shots {'generated': 0, 'cached': 0, 'failed': 24, 'providers': {}}; hero clips {'made': 1, 'cached': 0, 'failed': 0, 'by': {}}"
+    },
+    {
+      "t": "2026-12-19T00:17:15+05:30",
+      "step": "music",
+      "msg": "krishna_flute (krishna_flute.wav), volume 0.19, duck 0.5"
+    },
+    {
+      "t": "2026-12-19T00:21:47+05:30",
+      "step": "render",
+      "msg": "motion engine: 17 scenes, 33.8 MB, 20 archive credits, 1 AI images"
+    },
+    {
+      "t": "2026-12-19T00:21:47+05:30",
+      "step": "thumbnail",
+      "msg": "no AI thumbnail image (); using the hook photo"
+    },
+    {
+      "t": "2026-12-19T00:21:48+05:30",
+      "step": "thumbnail",
+      "msg": "thumbnail.jpg 203 KB, text 'నీటిలో తేలే / ఇటుక?!' (red, bottom)"
+    },
+    {
+      "t": "2026-12-19T00:21:48+05:30",
+      "step": "thumbnail",
+      "msg": "no AI thumbnail image (); using the hook photo"
+    },
+    {
+      "t": "2026-12-19T00:21:49+05:30",
+      "step": "thumbnail",
+      "msg": "thumb_b.jpg 199 KB, text '800 ఏళ్లుగా ఇసుక / మీద గుడి!' (yellow, bottom)"
+    },
+    {
+      "t": "2026-12-19T00:21:49+05:30",
+      "step": "thumbnail",
+      "msg": "no AI thumbnail image (); using the hook photo"
+    },
+    {
+      "t": "2026-12-19T00:21:50+05:30",
+      "step": "thumbnail",
+      "msg": "thumb_c.jpg 223 KB, text 'శిల్పి పేరుతో గుడి... / ఎవరు ఆయన?' (red, bottom)"
+    },
+    {
+      "t": "2026-12-19T00:21:55+05:30",
+      "step": "verify",
+      "msg": "ok: 77.57s, 33.8 MB, mean -16.6 dB",
+      "report": {
+        "duration": 77.57,
+        "size_mb": 33.8,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "3283440"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "191742"
+        },
+        "mean_volume_db": -16.6,
+        "problems": []
+      }
+    },
+    {
+      "t": "2026-12-19T00:22:04+05:30",
+      "step": "qa",
+      "msg": "PASSED: a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 16.9 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 77.57,
+        "scenes": {
+          "story": 13,
+          "photo": 0,
+          "map": 2,
+          "document": 1,
+          "checklist": 0,
+          "split": 0,
+          "chapter": 1
+        },
+        "checks": {
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 19,
+            "archive_credits": 20,
+            "ai_images": 1
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 1.7,
+            "true_peak_dbfs": -2.3
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.4,
+            "music_lufs": -31.3,
+            "voice_over_music_db": 16.9
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": true,
+        "frames": [
+          "qa_frame_1.png @ 6.5s",
+          "qa_frame_2.png @ 19.4s",
+          "qa_frame_3.png @ 32.3s",
+          "qa_frame_4.png @ 45.2s",
+          "qa_frame_5.png @ 58.2s",
+          "qa_frame_6.png @ 71.1s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2026-12-19T00:22:45+05:30",
+      "step": "publish",
+      "msg": "skipped (--no-upload); files are in output/"
+    }
+  ],
+  "status": "rendered",
+  "topic": "TEST editing arc (not a real topic)",
+  "title": "ఈ గుడి ఇటుకలు నీటిలో తేలుతాయా?! | Ramappa Temple's Floating Bricks"
+}
