@@ -178,12 +178,88 @@ def proof_inset(board: dict[str, Any], log=None, dry: bool = False) -> bool:
     return False
 
 
+MAX_RUN = 9                  # critic T8 / CLAUDE.md: a graphic at least every 9 beats
+HEADLINES = {"fact": "ON RECORD", "debunked": "THE REAL EXPLANATION", "disputed": "EXPERTS DISAGREE"}
+
+
+def _publisher(url: str) -> str:
+    host = re.sub(r"^https?://(www\.)?", "", url.strip()).split("/")[0]
+    return host
+
+
+def evidence_scenes(board: dict[str, Any], log=None, dry: bool = False) -> int:
+    """critic T8 (owner 2026-12-18 'focus more on editing'): break every run of more than MAX_RUN beats without a
+    map/document/checklist/split by turning one PROVEN beat into a document scene: the claims table's verbatim `quote`
+    from its STRONG source, highlighted, over that beat's own narration. Never a clip/hero beat, a chapter's first beat,
+    or a beat next to another document; legends are never shown as evidence. Returns how many were added."""
+    from .writer import source_tier
+    beats = board["beats"]
+    proof: dict[int, dict] = {}
+    for c in board.get("claims") or []:
+        q = (c.get("quote") or "").strip()
+        strong = [u for u in c.get("sources") or [] if source_tier(u) == "strong"]
+        if c.get("status") not in HEADLINES or not strong or not 40 <= len(q) <= 320:
+            continue
+        for i in c.get("beats") or []:
+            proof.setdefault(i, {**c, "_src": strong[0]})
+
+    def graphic(i: int) -> bool:
+        return (beats[i].get("scene") or {}).get("type") in ("map", "document", "checklist", "split")
+
+    def doc(i: int) -> bool:
+        return 0 <= i < len(beats) and (beats[i].get("scene") or {}).get("type") == "document"
+
+    def ok(i: int) -> bool:
+        bt = beats[i]
+        sh = bt.get("shots") or []
+        return (i in proof and not bt.get("scene") and i > 0 and bt.get("chapter") == beats[i - 1].get("chapter")
+                and not any(x.get("clip") or x.get("video") or x.get("hero") or x.get("inset") for x in sh)
+                and not doc(i - 1) and not doc(i + 1))
+
+    added, dead = [], set()
+    while True:
+        g = [-1] + [i for i in range(len(beats)) if graphic(i)] + [len(beats)]
+        runs = [(a, b) for a, b in zip(g, g[1:]) if b - a - 1 > MAX_RUN and (a, b) not in dead]
+        if not runs:
+            break
+        a, b = max(runs, key=lambda r: r[1] - r[0])
+        mid = (a + b) / 2
+        cand = sorted((i for i in range(a + 1, b) if ok(i)), key=lambda i: abs(i - mid))
+        if not cand:
+            dead.add((a, b))
+            continue
+        i = cand[0]
+        c = proof[i]
+        if not dry:
+            bt = beats[i]
+            bt["scene"] = {"type": "document", "fact": {
+                "title": _publisher(c["_src"]), "source": c["_src"], "headline": HEADLINES[c["status"]],
+                "paragraphs": [c["quote"]], "highlight": [c["quote"]]}}
+            bt["shots"] = []
+            bt["visual"] = f"document: {c['claim'][:120]}"
+        else:
+            beats[i] = {**beats[i], "scene": {"type": "document"}}     # so the next run sees it
+        added.append((i, c["claim"][:60]))
+    if log and added:
+        log.event("enhance", f"evidence scenes: +{len(added)} documents from the claims table (critic T8): "
+                             + ", ".join(f"b{i}" for i, _ in added))
+    if dry:
+        for i, t in added:
+            print(f"document beat {i:3d}: {t}")
+    return len(added)
+
+
 def apply(board: dict[str, Any], log=None) -> dict[str, Any]:
     try:
         proof_inset(board, log)
     except Exception as exc:  # noqa: BLE001
         if log:
             log.event("enhance", f"proof inset skipped: {type(exc).__name__} {exc}")
+    try:
+        evidence_scenes(board, log)      # before the photo top-up, so photos aren't spent on beats that become documents
+    except Exception as exc:  # noqa: BLE001
+        if log:
+            log.event("enhance", f"evidence scenes skipped: {type(exc).__name__} {exc}")
     try:
         real_photos(board, log)
     except Exception as exc:  # noqa: BLE001 - an enhancement must never stop a render
