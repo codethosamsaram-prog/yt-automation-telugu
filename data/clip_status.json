@@ -4,25 +4,16 @@
   "boards/queue/kailasa.json": {
    "board_id": "kailasa",
    "done": 0,
-   "total": 0,
+   "total": 10,
    "pct": 0,
-   "ready": false,
-   "invalid": "979 narration words, need 1250-1550"
+   "ready": false
   },
   "boards/queue/konark.json": {
    "board_id": "konark",
-   "done": 0,
-   "total": 0,
-   "pct": 0,
-   "ready": false,
-   "invalid": "1015 narration words, need 1250-1550"
-  },
-  "boards/queue/ramappa.json": {
-   "board_id": "ramappa",
-   "done": 1,
-   "total": 25,
-   "pct": 4,
-   "ready": false
+   "done": 10,
+   "total": 10,
+   "pct": 100,
+   "ready": true
   },
   "boards/queue/richest.json": {
    "board_id": "richest",
@@ -31,13 +22,6 @@
    "pct": 0,
    "ready": false,
    "invalid": "1000 narration words, need 1250-1550"
-  },
-  "boards/2026-12-14.json": {
-   "board_id": "lepakshi",
-   "done": 0,
-   "total": 25,
-   "pct": 0,
-   "ready": false
   }
  }
 }
