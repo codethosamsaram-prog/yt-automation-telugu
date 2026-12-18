@@ -33,7 +33,7 @@ from . import settings
 CACHE = settings.ROOT / "cache" / "clips"
 SECONDS = float(os.getenv("CLIP_SECONDS", "3.5"))
 MAX_CLIPS = int(os.getenv("MAX_CLIPS", "8"))            # free cloud GPUs (daily quotas)
-GPU_MAX_CLIPS = int(os.getenv("GPU_MAX_CLIPS", "18"))   # GPU worker clips per video (owner 2026-12-18: 18)
+GPU_MAX_CLIPS = int(os.getenv("GPU_MAX_CLIPS", "10"))   # GPU worker clips per video (owner 2026-12-18 evening: 5-10)
 MOTION_HINT = ("cinematic documentary shot, slow natural camera motion, realistic movement, consistent faces, "
                "no text, no morphing")
 

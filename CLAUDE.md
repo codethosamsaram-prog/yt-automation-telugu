@@ -155,15 +155,17 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
 1. **Length: 10+ minutes, always.** 1,300-1,500 Telugu words (owner 2026-12-18: the Kiran AI voice reads ~1.95 words/s incl. cards, 969 words rendered only 8.3 min; the writer refuses under 1,250 and warns under 1,300), 95-150 beats, 5-7 chapters (the writer refuses less).
 2. **Full details of the subject.** Cover it completely: origin/legend, history, names and meanings, the people
    who run it, unusual facts, the main event minute by minute, aftermath, open mystery. Every fact sourced.
-3. **Write exactly 18 AI video clip shots per video** (owner 2026-12-18, was 25-32; 6-8 of them `hero`), made on the Kaggle GPU worker. The writer refuses fewer.
+3. **Write only 5-10 AI video clip shots per video** (owner 2026-12-18 evening: "use only 5-10 AI clips, reduce the Modal GPU, focus more on editing"; was 18; 2-4 of them `hero`). Spend them on the moments that MUST move (beat 0, the biggest reveals, the ending); carry the rest with editing: real photos, maps, documents, labels, motion. The writer refuses fewer or more.
    **Clips first (owner 2026-12-18, replaces "best effort"): AI video beats publishing on schedule.** render.yml's gate
    (`ytauto/clip_status.py`) renders a board only when 90% of its clips are made; otherwise it is held in
    `data/pending_clips/` and pending-render.yml starts it once the free Kaggle worker catches up (after 48 h it renders
    with what exists). Free Kaggle time makes ~5 full-clip videos a week, so a day without a video is expected; keep the
    queue at 4+ scripts so their clips are made days ahead. Never add paid GPUs or other people's Kaggle accounts.
-   **Modal (owner 2026-12-18, his own $30/month free credit):** `.github/workflows/modalclips.yml` makes up to 10 pending clips
-   every 2 h on a Modal L40S (`gpu_worker/modal_clips.py`, ~97 s and ~Rs 5.5 a clip), stopping at $25 a month
-   (`data/modal_ledger.json`); his Modal usage limit is $30 with a $0.10 spend limit. Never raise those caps.
+   **Modal (owner 2026-12-18, his own $30/month free credit):** `.github/workflows/modalclips.yml` makes pending clips
+   every 2 h on a Modal L40S (`gpu_worker/modal_clips.py`, ~97 s and ~Rs 5.5 a clip), ONLY for boards that are due (dated
+   boards waiting to render; queued scripts wait for the free Kaggle worker). It STOPS at $10 a month
+   (`data/modal_ledger.json`, owner 2026-12-18 evening: "after 10 dollars take my permission"): never raise that without
+   the owner's explicit yes; his Modal usage limit is $30 with a $0.10 spend limit.
 3b. **Shorts-first growth** (owner 2026-12-16): write 4 `shorts` per board (missing ones are auto-cut around reveals);
    after "Yes, publish" they go public one a day at 18:00 IST. Every board may set `"comment"`: one Telugu question
    the channel posts under the video (default question otherwise). Videos join their category playlist automatically.
@@ -310,8 +312,8 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
 - Ending: resolve the main question, leave one open mystery, one closing thought, then ONE identity-based subscribe
   line ("ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం సబ్‌స్క్రైబ్ చేసుకోండి"), never "like, share, subscribe". Single-part videos
   only (owner, 2026-11-28): no "Episode 2", no series promises. Never ask to subscribe mid-video.
-- **Hero clips:** give a `clip` to exactly 18 AI shots (owner 2026-12-18: 18 per video, was 25; owner, 2026-11-28: the college A6000 makes
-  them, `gpu_worker/`), spread through the whole video, and ALSO `"hero": true` on the 6-8 most important of them
+- **Hero clips:** give a `clip` to only 5-10 AI shots (owner 2026-12-18 evening: 5-10 per video, was 18; owner, 2026-11-28: the college A6000 makes
+  them, `gpu_worker/`), spread through the whole video, and ALSO `"hero": true` on the 2-4 most important of them
   (beat 0 + the biggest reveals + the ending). When the college GPU is offline, only the `hero` ones are animated on the
   free cloud GPUs. The shot's AI image is animated into a real video clip (`ytauto/clips.py`). Pick shots with clear motion in the words (water rushing, a crowd
   running, a door opening). If no clip can be made, the shot stays an animated photo, so it never breaks the render.

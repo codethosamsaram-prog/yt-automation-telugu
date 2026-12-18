@@ -740,16 +740,7 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "హైదరాబాద్?",
-     "clip": {
-      "t0": "the Charminar stands in night mist with a warm glow.",
-      "t1": "the camera drifts closer and a dark silhouette appears on a nearby balcony.",
-      "t2": "the silhouette turns away into the shadow.",
-      "camera": "slow push in",
-      "physics": "the monument stays solid; only mist, light and the silhouette move",
-      "sound": "night wind, a distant azaan-free low hum, a single tabla hit"
-     },
-     "clip_from": "still"
+     "label": "హైదరాబాద్?"
     }
    ]
   },
@@ -1256,15 +1247,7 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "SOLIDUS",
-     "clip": {
-      "t0": "a bright gold coin spins on a dark marble table.",
-      "t1": "it slows, wobbles and rings as it falls flat.",
-      "t2": "lamplight glints across its rim.",
-      "camera": "macro, slow orbit",
-      "physics": "realistic spinning coin physics",
-      "sound": "a ringing coin, a soft choir"
-     }
+     "label": "SOLIDUS"
     }
    ]
   },
@@ -1737,17 +1720,7 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "కిరీటం కూడా",
-     "clip": {
-      "t0": "a king's hands lift a jewelled gold crown.",
-      "t1": "he lowers it with pearl necklaces into a monk's simple alms bowl.",
-      "t2": "the hands fold in a namaste.",
-      "camera": "slow push in",
-      "physics": "real weight of gold and pearls; hands move gently",
-      "sound": "a soft bell, a single flute note"
-     },
-     "clip_from": "still",
-     "hero": true
+     "label": "కిరీటం కూడా"
     }
    ]
   },
@@ -2180,15 +2153,7 @@
       "details": "elephants pulling sledges, bamboo scaffolds, a moat being dug",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "jungle surrounds a vast construction site.",
-      "t1": "elephants and workers haul sandstone blocks up ramps toward rising towers.",
-      "t2": "the five towers take shape in the golden light.",
-      "camera": "slow aerial orbit",
-      "physics": "heavy blocks move heavily; elephants walk realistically",
-      "sound": "drums, workers' chant, elephants"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2299,15 +2264,7 @@
       "details": "stacks of dark paper notes, red ink seals, bark strips",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "workers soak strips of mulberry bark in a vat.",
-      "t1": "the pulp is pressed into dark sheets and cut into notes.",
-      "t2": "an official stamps each note with a red seal.",
-      "camera": "slow tracking shot",
-      "physics": "realistic paper and water handling",
-      "sound": "water, stamping thuds, murmur"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2491,8 +2448,7 @@
       "camera": "aerial tracking then crane up",
       "physics": "real sand, wind and walking camels",
       "sound": "wind, camel bells, drums"
-     },
-     "hero": true
+     }
     }
    ]
   },
@@ -2765,15 +2721,7 @@
       "details": "quills, wax seals, an abacus, a window to Augsburg's roofs",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "candlelight falls on ledgers and stacks of gold coins.",
-      "t1": "clerks count coins into rows and write in ledgers.",
-      "t2": "a black-robed banker's hand seals a letter with red wax.",
-      "camera": "slow dolly along the desk",
-      "physics": "realistic coins and quills",
-      "sound": "coins, scratching quills, clock"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2858,8 +2806,7 @@
       "physics": "candles flicker; people move slowly",
       "sound": "choir, a closing book"
      },
-     "clip_from": "still",
-     "hero": true
+     "clip_from": "still"
     }
    ]
   },
@@ -3094,15 +3041,7 @@
       "details": "black smoke, iron wheels, crowds on the platform",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "a busy 19th-century station platform under grey smoke.",
-      "t1": "a black steam locomotive thunders out past the camera.",
-      "t2": "steamships sound their horns in the harbour behind.",
-      "camera": "low static wide then slight pan",
-      "physics": "real steam and smoke, heavy train",
-      "sound": "steam whistle, iron wheels"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -3590,16 +3529,7 @@
       "details": "the coin's glint, a dark vault fading",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_out",
-     "clip": {
-      "t0": "a single gold coin stands on its edge on a dark table.",
-      "t1": "it wobbles slowly and spins down.",
-      "t2": "it falls flat with a ring as the light fades.",
-      "camera": "macro static",
-      "physics": "real coin physics",
-      "sound": "a final ring, soft piano"
-     },
-     "hero": true
+     "motion": "zoom_out"
     }
    ]
   }

@@ -341,7 +341,7 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     n_clip, n_hero = sum(sh.video for sh in shots), sum(sh.video and sh.hero for sh in shots)
     lo, hi = lim["clips"]
     if not lo <= n_clip <= hi:
-        problems.append(f"{n_clip} video clips, need {lo}-{hi} (owner's rule 2026-12-18: 18 per full video)")
+        problems.append(f"{n_clip} video clips, need {lo}-{hi} (owner's rule 2026-12-18 evening: only 5-10 per video, focus on editing)")
     if n_clip and not min(lim["hero"][0], n_clip) <= n_hero <= lim["hero"][1]:
         problems.append(f"{n_hero} hero clips, need {lim['hero'][0]}-{lim['hero'][1]}")
     for i, b in enumerate(sb.beats):

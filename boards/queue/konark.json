@@ -181,15 +181,7 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "అయస్కాంతం?",
-     "clip": {
-      "t0": "the camera rises up the carved stone tiers of the tower.",
-      "t1": "a dark rough stone at the very top comes into view, pulsing with a faint blue glow.",
-      "t2": "lightning flashes behind it; the glow fades back.",
-      "camera": "slow tilt up, then hold",
-      "physics": "the tower stays solid; only light and clouds move",
-      "sound": "thunder, a deep magnetic hum"
-     }
+     "label": "అయస్కాంతం?"
     }
    ]
   },
@@ -350,16 +342,7 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "ఇసుక లోపల?",
-     "clip": {
-      "t0": "the camera faces the outer wall of the hall.",
-      "t1": "the wall seems to become transparent, showing the room packed with sand to the roof.",
-      "t2": "a few grains trickle down inside as the camera pushes closer.",
-      "camera": "slow push in",
-      "physics": "the stone stays solid; only the sand grains move",
-      "sound": "a deep rumble, a soft hiss of sand"
-     },
-     "hero": true
+     "label": "ఇసుక లోపల?"
     }
    ]
   },
@@ -906,15 +889,7 @@
       "details": "bundles on heads, chisels, bullock carts of tools, palm trees, the sea behind",
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
-     "motion": "pan_left",
-     "clip": {
-      "t0": "a long line of carvers walks along the beach carrying bundles.",
-      "t1": "bullock carts creak forward behind them in the sand.",
-      "t2": "the leaders stop and look at the empty dunes where the temple will rise.",
-      "camera": "slow pan left following the line",
-      "physics": "natural walking motion, sand kicked up by feet and wheels",
-      "sound": "waves, cart wheels, footsteps"
-     }
+     "motion": "pan_left"
     }
    ]
   },
@@ -1292,16 +1267,7 @@
       "details": "a sharp shadow line on the carved spokes, sunlight from the side",
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "the shadow of the axle lies on one thick spoke of the wheel.",
-      "t1": "time speeds up: the shadow sweeps slowly across to the next spokes.",
-      "t2": "it stops on a new spoke as the sunlight turns golden.",
-      "camera": "static locked-off shot, time-lapse",
-      "physics": "only the shadow and the light move; the stone stays still",
-      "sound": "a ticking clock, wind"
-     },
-     "hero": true
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1716,15 +1682,7 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "pan_left",
-     "label": "1200 శిల్పులు",
-     "clip": {
-      "t0": "the camera looks down on hundreds of carvers at work.",
-      "t1": "mallets rise and fall all across the site; dust drifts in the sun.",
-      "t2": "the camera glides over the half-built stone wheels.",
-      "camera": "slow aerial glide",
-      "physics": "many small natural working motions; the stone stays solid",
-      "sound": "a chorus of chisels, wind"
-     }
+     "label": "1200 శిల్పులు"
     }
    ]
   },
@@ -2247,16 +2205,7 @@
       "details": "the hull splitting, waves bursting, the temple silhouette on the shore",
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "a wooden ship is pushed by huge waves toward the shore.",
-      "t1": "it slams into rocks; the mast tilts and the sail tears.",
-      "t2": "lightning reveals the temple standing silent on the shore.",
-      "camera": "handheld wide shot",
-      "physics": "real wave and wood physics, spray, rain",
-      "sound": "storm, a crash of timber, thunder"
-     },
-     "hero": true
+     "motion": "zoom_in"
     }
    ]
   },
@@ -3279,16 +3228,7 @@
       "details": "streams of sand pouring down inside, dust, a ladder, ropes",
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "workers on the roof tip baskets of sand into a dark opening.",
-      "t1": "streams of sand pour down into the vast hall below.",
-      "t2": "the sand rises into a slope against the carved walls.",
-      "camera": "high-angle shot looking down",
-      "physics": "real falling sand and dust; the walls stay solid",
-      "sound": "hissing sand, voices, wind"
-     },
-     "hero": true
+     "motion": "zoom_in"
     }
    ]
   },
@@ -3784,15 +3724,7 @@
       "details": "the outline drawn in mist and light, the real jagamohana solid below",
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "the temple stands at dusk with mist around it.",
-      "t1": "a ghostly outline of the tall tower slowly forms above it in the mist.",
-      "t2": "it fades away again, leaving only the real temple.",
-      "camera": "slow drone pull back",
-      "physics": "the real temple stays solid; only mist and light change",
-      "sound": "wind, a haunting choir"
-     }
+     "motion": "zoom_in"
     }
    ]
   },

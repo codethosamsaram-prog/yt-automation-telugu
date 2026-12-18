@@ -1,7 +1,7 @@
 # Modal clip worker (owner 2026-12-18: "modal.com has $30 credit, use it"). Every 2 h: make up to MAX pending clips on
 # a Modal L40S (~97 s and ~Rs 5.5 a clip, tested 2026-12-18) and upload them to the clip store. Spend is capped three
 # ways: Modal usage limit $30 + spend limit $0.10 (owner set them), and data/modal_ledger.json stops at
-# MODAL_BUDGET_USD ($25) a month. No GitHub credential goes to Modal: this job uploads with github.token.
+# MODAL_BUDGET_USD ($10, owner 2026-12-18: past that ask him) a month. No GitHub credential goes to Modal: this job uploads with github.token.
 name: modal-clips
 
 on:
@@ -22,7 +22,7 @@ jobs:
     env:
       MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
       MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
-      MODAL_BUDGET_USD: ${{ vars.MODAL_BUDGET_USD || '25' }}
+      MODAL_BUDGET_USD: ${{ vars.MODAL_BUDGET_USD || '10' }}   # owner: past $10 ask him first
       CLIP_GH_TOKEN: ${{ github.token }}
       PYTHONIOENCODING: utf-8
     steps:

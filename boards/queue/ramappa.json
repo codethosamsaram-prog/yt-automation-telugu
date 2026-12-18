@@ -176,15 +176,7 @@
       "details": "horizontal tiers of brick, small niches, the sandstone sanctum below",
       "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "the camera starts at the stone base of the sanctum.",
-      "t1": "it tilts slowly up the tiers of pale brick of the tower.",
-      "t2": "it reaches the top of the tower against a glowing sky.",
-      "camera": "slow tilt up from base to top",
-      "physics": "nothing moves except the camera and a few birds",
-      "sound": "evening birds, a low drone"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -268,8 +260,7 @@
       "camera": "handheld shake, then steady",
       "physics": "the ground and dust move; the temple itself stays solid and unbroken",
       "sound": "a deep rumble, then silence"
-     },
-     "hero": true
+     }
     }
    ]
   },
@@ -406,16 +397,7 @@
       "details": "palm trees, paddy fields, a bullock cart, red-earth road",
       "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
      },
-     "motion": "pan_right",
-     "clip": {
-      "t0": "the camera moves along a quiet country road between paddy fields and green wooded hills.",
-      "t1": "morning mist lifts off the fields; a few birds fly across the road.",
-      "t2": "the stone tower of the temple appears above the trees ahead.",
-      "camera": "slow forward dolly along the road",
-      "physics": "mist and birds move; the hills and temple stay still",
-      "sound": "birds, a light breeze, a soft flute"
-     },
-     "clip_from": "text"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1021,15 +1003,7 @@
       "details": "a fisherman's small boat, herons, the earthen bund, reflections of the hills",
       "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
      },
-     "motion": "pan_left",
-     "clip": {
-      "t0": "the drone glides low over the calm lake at sunrise.",
-      "t1": "mist drifts off the water; herons take off.",
-      "t2": "a coracle slides slowly across the reflection of the hills.",
-      "camera": "smooth forward drone glide",
-      "physics": "natural water ripples and drifting mist",
-      "sound": "birds, gentle water lapping"
-     }
+     "motion": "pan_left"
     }
    ]
   },
@@ -2002,15 +1976,7 @@
       "details": "baskets of earth carried up ramps, iron spades, a foreman with a measuring rope",
       "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "workers swing spades in the deep rectangular pit.",
-      "t1": "baskets of earth pass hand to hand up a ramp.",
-      "t2": "the camera rises to show how deep and wide the pit is.",
-      "camera": "slow crane up",
-      "physics": "realistic digging, falling soil, dust",
-      "sound": "spades, voices, a work song"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2062,16 +2028,7 @@
       "details": "golden sand clouds, head-baskets, the pit filling",
       "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "women at the edge tip their baskets; golden sand pours into the pit.",
-      "t1": "more and more sand streams down from all sides.",
-      "t2": "the pit floor disappears under a smooth bed of sand.",
-      "camera": "slow push in from the pit edge",
-      "physics": "realistic falling sand, dust in the sunlight",
-      "sound": "sand hissing, voices"
-     },
-     "hero": true
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2642,8 +2599,7 @@
       "camera": "static macro view",
       "physics": "realistic fire glow; the brick keeps its shape, only the fibres vanish",
       "sound": "fire crackling"
-     },
-     "hero": true
+     }
     }
    ]
   },
@@ -2720,15 +2676,7 @@
       "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
      },
      "motion": "zoom_in",
-     "label": "1/3 WEIGHT",
-     "clip": {
-      "t0": "a chemist places an ordinary red brick on the left pan of a brass balance.",
-      "t1": "he places the pale temple brick of the same size on the right pan.",
-      "t2": "the balance tips heavily down on the side of the ordinary brick.",
-      "camera": "static medium close-up",
-      "physics": "realistic balance motion, pans swinging then settling",
-      "sound": "a soft clink, a ticking clock"
-     }
+     "label": "1/3 WEIGHT"
     }
    ]
   },
@@ -2956,16 +2904,7 @@
       "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
      },
      "motion": "zoom_in",
-     "label": "THE SECRET",
-     "clip": {
-      "t0": "the temple stands in a dark cross-section view.",
-      "t1": "the brick tower on top glows pale; the label of lightness appears as a soft light.",
-      "t2": "the sand box under the ground glows gold beneath it.",
-      "camera": "slow pull back to show the whole cross-section",
-      "physics": "only light changes; the structure is still",
-      "sound": "a resolving low chord"
-     },
-     "hero": true
+     "label": "THE SECRET"
     }
    ]
   },
@@ -3805,15 +3744,7 @@
       "details": "the lake shining, the brick tower glowing, mist over the hills",
       "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "sunrise light hits the brick tower of the temple.",
-      "t1": "the drone rises; the lake appears shining beyond the trees.",
-      "t2": "mist drifts over the green hills as birds fly across.",
-      "camera": "smooth drone rise and pull back",
-      "physics": "the light and mist move naturally; nothing changes shape",
-      "sound": "a conch, temple bells, rising music"
-     }
+     "motion": "zoom_in"
     }
    ]
   },

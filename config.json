@@ -18,7 +18,7 @@
     1750
    ]
   },
-  "words_note": "owner 2026-11-30: every video 10+ min. 2026-12-18: the Kiran AI voice reads ~1.95 words/s incl. chapter cards (969 words = 8.3 min, render 15), so 1250-1550 words = 10.5-13 min; 18 AI clips (owner 2026-12-18), rest AI stills + real photos",
+  "words_note": "owner 2026-11-30: every video 10+ min. 2026-12-18: the Kiran AI voice reads ~1.95 words/s incl. chapter cards (969 words = 8.3 min, render 15), so 1250-1550 words = 10.5-13 min; 5-10 AI clips (owner 2026-12-18 evening, was 18; save the Modal GPU), rest AI stills + real photos",
   "beats": [
    95,
    150
@@ -36,12 +36,12 @@
    30
   ],
   "clips": [
-   18,
-   18
+   5,
+   10
   ],
   "hero": [
-   6,
-   8
+   2,
+   4
   ]
  },
  "publish": {

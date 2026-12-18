@@ -152,15 +152,7 @@
       "details": "a red cotton cloth, jasmine in her hair, a brass pooja plate on the floor beside them",
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
      },
-     "motion": "pan_right",
-     "clip": {
-      "t0": "a woman in a green saree pushes one end of a red cloth under the pillar.",
-      "t1": "on the other side her husband takes the end and pulls it through slowly.",
-      "t2": "both look up at the pillar, then at each other, amazed.",
-      "camera": "static medium shot, slight push in",
-      "physics": "the cloth slides freely under the pillar; the pillar does not move",
-      "sound": "soft temple bells, murmurs"
-     }
+     "motion": "pan_right"
     }
    ]
   },
@@ -507,8 +499,7 @@
       "camera": "tracking pan following the chariot",
       "physics": "the chariot flies smoothly, cloth and hair blow backwards in the wind",
       "sound": "wind, a woman's cry, thunder"
-     },
-     "hero": true
+     }
     }
    ]
   },
@@ -533,15 +524,7 @@
       "details": "storm light on bronze feathers, the chariot's gold glare",
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "Jatayu appears high above, folds its huge wings and dives.",
-      "t1": "it slams into the side of the chariot, wings beating, talons striking.",
-      "t2": "the chariot lurches; feathers scatter in the wind.",
-      "camera": "fast tilt down following the dive, slight shake",
-      "physics": "the bird's wings beat with real weight; feathers drift in the wind",
-      "sound": "a piercing bird cry, wing beats, thunder"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -933,16 +916,7 @@
       "details": "a saffron banner, dust behind the horse, palmyra palms",
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
      },
-     "motion": "pan_right",
-     "clip": {
-      "t0": "a Vijayanagara horseman rides in from the left across the red-soil road, saffron banner streaming.",
-      "t1": "the horse gallops past the granite boulder hills, hooves kicking up a trail of red dust.",
-      "t2": "he rides on toward the right of frame, the dust hanging in the warm air behind him.",
-      "camera": "wide tracking shot moving with the rider, left to right",
-      "physics": "natural horse gallop, banner and turban cloth flap in the wind, dust rises and drifts; the hills stay still",
-      "sound": "galloping hooves, wind, a distant war drum"
-     },
-     "clip_from": "text"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1489,15 +1463,7 @@
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
      },
      "motion": "pan_right",
-     "label": "70 స్తంభాలు",
-     "clip": {
-      "t0": "the camera slides sideways past the first row of pillars.",
-      "t1": "row after row of carved pillars passes, light flickering between them.",
-      "t2": "the camera stops on a view deep into the hall.",
-      "camera": "slow lateral dolly right",
-      "physics": "parallax only; the pillars are solid and do not change",
-      "sound": "an echoing hall, soft wind"
-     }
+     "label": "70 స్తంభాలు"
     }
    ]
   },
@@ -2055,15 +2021,7 @@
       "details": "saffron cotton, the carved base above it, light on the floor",
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
      },
-     "motion": "pan_right",
-     "clip": {
-      "t0": "a saffron cloth enters the gap from the left.",
-      "t1": "it slides smoothly under the pillar without catching.",
-      "t2": "it comes out on the right and is lifted away.",
-      "camera": "static floor-level shot",
-      "physics": "the cloth moves freely, the pillar never moves",
-      "sound": "rustle of cloth, a gasp"
-     }
+     "motion": "pan_right"
     }
    ]
   },
@@ -2279,16 +2237,7 @@
       "details": "a crowbar, ropes, dust falling from the ceiling, shocked faces",
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "two assistants push a crowbar under the pillar's base and heave.",
-      "t1": "the pillar grinds and shifts slightly sideways; dust falls from the ceiling.",
-      "t2": "everyone freezes and steps back, staring up at the roof.",
-      "camera": "static low shot with a small jolt",
-      "physics": "the pillar moves only a little, with real weight; dust falls downward",
-      "sound": "a stone grinding sound, a gasp, silence"
-     },
-     "hero": true
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2768,8 +2717,7 @@
       "camera": "slow crane up",
       "physics": "the stone never moves; flowers and light move slightly",
       "sound": "a conch, a deep drone"
-     },
-     "hero": true
+     }
     }
    ]
   },
@@ -3216,15 +3164,7 @@
       "details": "the king's hand tightening on the throne, lamps flickering",
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "a courtier leans in and whispers into the king's ear.",
-      "t1": "the king's face hardens; his hand grips the arm of the throne.",
-      "t2": "he stares ahead in anger as lamps flicker.",
-      "camera": "slow push in on the king",
-      "physics": "small natural movements",
-      "sound": "a whisper, a low drum"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -3820,16 +3760,7 @@
       "details": "golden light on the granite, birds, palmyra palms",
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "sunrise light hits the top of the granite hill and the temple.",
-      "t1": "the drone rises; the Nandi appears in the foreground below.",
-      "t2": "the whole landscape glows as birds fly across.",
-      "camera": "smooth drone rise and pull back",
-      "physics": "the light moves naturally, nothing changes shape",
-      "sound": "a conch, temple bells, rising music"
-     },
-     "hero": true
+     "motion": "zoom_in"
     }
    ]
   },

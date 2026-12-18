@@ -164,15 +164,7 @@
       "details": "chisel marks, falling rock chips, the top tiers of the tower visible in the solid stone",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "a plain sloping basalt hill stands under a dark sky.",
-      "t1": "layers of rock peel away from the top, and the carved top of a temple tower appears inside.",
-      "t2": "more of the tower is revealed as rock dust drifts away.",
-      "camera": "static wide, slight push in",
-      "physics": "the rock is cut away layer by layer; the revealed carving stays solid",
-      "sound": "chisel taps, falling gravel, a rising drone"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -518,16 +510,7 @@
       "details": "a stupa being shaped, a Shiva pillar hall, a Jain shrine, all side by side in one rock",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
-     "motion": "pan_right",
-     "clip": {
-      "t0": "carvers swing iron chisels and hammers into the rock of three neighbouring caves.",
-      "t1": "chips of basalt fly and fine grey dust puffs out with each blow.",
-      "t2": "the dust drifts in the sunlight as they keep working in rhythm.",
-      "camera": "medium wide static shot, slight push in",
-      "physics": "real hammer strikes, flying stone chips, dust hangs in the light",
-      "sound": "the clink of chisels on stone, echoes"
-     },
-     "clip_from": "text"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1098,16 +1081,7 @@
       "details": "rough rock walls, ladders against it, a master marking lines on its face",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "a lone block of dark basalt stands inside three deep trenches, carvers small at its foot.",
-      "t1": "the camera rises slowly; chisel dust drifts off the top of the block in the morning light.",
-      "t2": "the full rock island and the trenches around it fill the frame.",
-      "camera": "slow crane up and back",
-      "physics": "the rock stays solid; only dust, light and tiny people move",
-      "sound": "distant chisel taps, wind in the pit"
-     },
-     "clip_from": "still"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1305,16 +1279,7 @@
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
      "motion": "zoom_in",
-     "label": "2 లక్షల టన్నులు",
-     "clip": {
-      "t0": "a long chain of workers carries baskets up a ramp out of the rock pit.",
-      "t1": "the camera rises, showing the chain stretching far across the hill.",
-      "t2": "heaps of rock chips grow beside the path as the dust drifts.",
-      "camera": "slow aerial rise",
-      "physics": "realistic walking and dust; the rock and temple stay solid",
-      "sound": "footsteps, chisels far away, a work song"
-     },
-     "hero": true
+     "label": "2 లక్షల టన్నులు"
     }
    ]
   },
@@ -1365,15 +1330,7 @@
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
      "motion": "zoom_out",
-     "label": "82m x 46m",
-     "clip": {
-      "t0": "the camera looks straight down at the rock courtyard.",
-      "t1": "it rises slowly, showing the whole rectangle cut into the hill.",
-      "t2": "the shadow of the temple moves across the courtyard floor.",
-      "camera": "slow vertical rise",
-      "physics": "only the camera and shadows move",
-      "sound": "wind, a hawk's cry"
-     }
+     "label": "82m x 46m"
     }
    ]
   },
@@ -1688,15 +1645,7 @@
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
      "motion": "pan_right",
-     "label": "ధ్వజస్తంభం",
-     "clip": {
-      "t0": "the camera looks up at the base of a tall carved pillar.",
-      "t1": "it tilts up along the carved bands toward the sky.",
-      "t2": "a bird flies past the top of the pillar.",
-      "camera": "slow tilt up",
-      "physics": "only the camera and the bird move",
-      "sound": "wind, a bird's wings"
-     }
+     "label": "ధ్వజస్తంభం"
     }
    ]
   },
@@ -1967,8 +1916,7 @@
       "camera": "slow push in",
       "physics": "the shape never changes; only the surface colour changes",
       "sound": "a soft wind, a rising choir"
-     },
-     "hero": true
+     }
     }
    ]
   },
@@ -2228,15 +2176,7 @@
       "details": "the engraved line glowing gold, a ghostly image of the temple in the background",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "a line of engraved script on the copper plate sits in shadow.",
-      "t1": "the letters glow gold one by one.",
-      "t2": "behind the plate, a faint image of the carved temple appears.",
-      "camera": "slow rack focus from plate to temple",
-      "physics": "the copper stays solid; only the glow and the ghost image appear",
-      "sound": "a soft metallic ring, a low choir"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2382,8 +2322,7 @@
       "camera": "slow push in on his face",
       "physics": "realistic hand and falling chisel; his face stays the same",
       "sound": "a chisel clinking on stone, a soft choir"
-     },
-     "hero": true
+     }
     }
    ]
   },
@@ -2849,15 +2788,7 @@
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
      "motion": "zoom_in",
-     "label": "రాయి ఎక్కడ?",
-     "clip": {
-      "t0": "a huge heap of rock chips stands beside the temple at dusk.",
-      "t1": "the heap slowly turns transparent and dissolves into the mist.",
-      "t2": "only the temple remains, glowing faintly.",
-      "camera": "slow orbit",
-      "physics": "the temple stays solid; only the heap and mist change",
-      "sound": "wind, a haunting hum"
-     }
+     "label": "రాయి ఎక్కడ?"
     }
    ]
   },

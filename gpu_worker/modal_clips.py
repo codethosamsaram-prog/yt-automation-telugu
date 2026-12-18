@@ -1,5 +1,6 @@
 """Modal clip worker (owner 2026-12-18: "modal.com has $30 credit, use it"; cap: Modal usage limit $30, spend limit
-$0.10, and our own ledger stops at MODAL_BUDGET_USD, default $25 a month).
+$0.10, and our own ledger stops at MODAL_BUDGET_USD, default $10 a month: owner 2026-12-18 "after 10 dollars
+take my permission"). Only DUE boards (dated, waiting to render) get Modal clips; queued scripts wait for Kaggle.
 
 Same clips as the Kaggle worker (gpu_worker/kaggle_kernel.py): Wan2.1-VACE-1.3B, 832x480 @16 fps, 20 steps, first-frame
 image when the job has one, RIFE -> 32 fps, Real-ESRGAN -> 1080p, H.264 < 4 MB. The GPU container only MAKES the clip
@@ -28,7 +29,7 @@ PRICE = {"T4": 0.000150, "L4": 0.000206, "A10": 0.000275, "L40S": 0.000553, "A10
          "A100-80GB": 0.000747, "H100": 0.001192, "H200": 0.001386}
 OVERHEAD = 1.2            # CPU + memory on top of the GPU price (generous)
 IDLE_S = 60               # scaledown window: an idle container is billed this long after its last clip
-BUDGET = float(os.getenv("MODAL_BUDGET_USD", "25"))
+BUDGET = float(os.getenv("MODAL_BUDGET_USD", "10"))   # owner 2026-12-18: past $10 ask him first
 LEDGER = ROOT / "data" / "modal_ledger.json"
 
 app = modal.App("ytauto-clips")
@@ -176,7 +177,8 @@ def todo(limit: int) -> list[dict]:
     except Exception:  # noqa: BLE001
         pass
     q = [b for b in clipstore.queue(limit=10)["queue"] if b["board"] not in invalid]
-    q.sort(key=lambda b: b["board"] not in due)
+    # owner 2026-12-18 evening "reduce Modal usage": only boards that are due to render (queued ones wait for Kaggle)
+    q = [b for b in q if b["board"] in due]
     out = []
     for b in q:
         for j in b["jobs"]:
@@ -195,7 +197,8 @@ def main(max_clips: int = 6, gpu: str = "L40S", save: str = ""):
     n = min(max_clips, int(left // est))
     print(f"[modal] {_month()}: spent ${spent():.2f} of ${BUDGET:.0f} (about Rs {spent() * 85:.0f}); room for {n} clips on {gpu}")
     if n <= 0:
-        print("[modal] monthly budget reached: nothing started")
+        print(f"[modal] ${BUDGET:.0f} monthly limit reached: nothing started. The owner must say yes before more "
+              "(repo variable MODAL_BUDGET_USD); Kaggle keeps making clips meanwhile")
         return
     jobs = todo(n)
     if not jobs:
