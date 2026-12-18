@@ -93,6 +93,8 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
             spec.update({"search": sh["search"], "fallback_search": b.get("search") or board["topic"]})
             if sh.get("pick"):
                 spec["pick"] = sh["pick"]
+            if sh.get("sources"):   # ytauto.enhance picks from a Wikimedia-only candidate list
+                spec["sources"] = sh["sources"]
         elif got:
             spec["image"] = got["file"]
             ai_credits.append({"provider": got["provider"], "ai": True, "file": Path(got["file"]).name,

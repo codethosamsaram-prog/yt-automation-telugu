@@ -1,0 +1,141 @@
+"""Board enhancer: measurable fixes applied to every board at render time, before the motion engine.
+
+    real_photos(board)  critic T7 (real archive photos 15-35% of shots) + T3 (median shot 2.5-4 s).
+        The writers make one AI shot per beat and no real photos (Lepakshi 2026-12-16: 0% real, median shot 5.6 s).
+        The longest non-hero beats get a SECOND shot: a real Wikimedia Commons photo of the place (free licences only,
+        credited in the description by the archive module). One photo per beat, never the same photo twice, and only
+        photos whose title names the place, so an unrelated "temple" never slips in. The AI shot (and its clip job:
+        job ids depend on the shot index, which doesn't change) stays first.
+
+Never fails a render: any error leaves the board as it was.
+
+    python -m ytauto.enhance boards/2026-12-14.json      # dry run: which beats would get which photo
+"""
+
+from __future__ import annotations
+
+import re
+import sys
+from typing import Any
+
+from . import settings
+
+sys.path.insert(0, str(settings.ROOT / "motion"))
+from pipeline import archive  # noqa: E402
+
+TARGET_SHARE = 0.22          # aim inside 15-35% (T7)
+MIN_CHARS = 55               # a beat shorter than this is ~4 s: one shot is enough
+SOURCES = ["wikimedia"]      # the history archive; NASA/Met/etc. rarely have Indian places
+GENERIC = {"temple", "temples", "the", "of", "and", "in", "at", "fort", "palace", "india", "indian", "old", "ancient",
+           "ruins", "village", "river", "statue", "museum", "sri", "shri", "a", "an", "photo", "real", "city", "cave",
+           "caves", "hill", "lake", "district", "state", "near", "inside", "outside", "view", "pillar", "pillars"}
+MOTIONS = ["pan_left", "zoom_out", "pan_right", "zoom_in"]
+
+
+def _queries(board: dict) -> tuple[list[str], set[str]]:
+    """Archive queries for the place + the distinctive words a photo title must contain."""
+    searches = [b.get("search", "").strip() for b in board["beats"] if b.get("search")]
+    searches += [sh.get("search", "").strip() for b in board["beats"] for sh in (b.get("shots") or []) if sh.get("search")]
+    searches = list(dict.fromkeys(s for s in searches if s))
+    tokens = {w.lower() for s in searches for w in re.findall(r"[A-Za-z]{4,}", s)} - GENERIC
+    if not tokens:   # no searches on the board: use the topic's proper nouns
+        tokens = {w.lower() for w in re.findall(r"\b[A-Z][a-z]{3,}", board.get("topic", ""))} - GENERIC
+    queries = searches + sorted(t.capitalize() for t in tokens)
+    return list(dict.fromkeys(queries))[:6], tokens
+
+
+def _pool(board: dict, used: set[str], log=None) -> list[tuple[str, int, str]]:
+    """(query, pick, title) for every usable, relevant, not-yet-used photo."""
+    queries, tokens = _queries(board)
+    pool, seen = [], set(used)
+    for q in queries:
+        try:
+            cands = archive.search(q, n=20, sources=SOURCES)
+        except Exception as exc:  # noqa: BLE001
+            if log:
+                log.event("enhance", f"archive search {q!r} failed: {exc}")
+            continue
+        for c in cands:
+            k = re.sub(r"\W+", "", re.sub(r"\.(jpe?g|png)$", "", c["title"].lower()))  # same file from 2 queries
+            if k in seen or not any(t in c["title"].lower() for t in tokens):
+                continue
+            try:
+                if not archive.full(c):     # full size too small / gone: build would refuse the pick
+                    continue
+            except Exception:  # noqa: BLE001
+                continue
+            seen.add(k)
+            pool.append((q, c["n"], c["title"]))
+    return pool
+
+
+def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
+    """Add real-photo second shots until real photos are ~TARGET_SHARE of all shots. Returns how many were added."""
+    beats = board["beats"]
+    shots = [sh for b in beats for sh in (b.get("shots") or [])]
+    if not shots:
+        return 0
+    real = sum(1 for sh in shots if sh.get("search") and not (sh.get("clip") or sh.get("video")))
+    want = int((TARGET_SHARE * len(shots) - real) / (1 - TARGET_SHARE) + 0.999)
+    if want <= 0:
+        return 0
+    used = set()
+    pool = _pool(board, used, log)
+    cands = [i for i, b in enumerate(beats)
+             if not b.get("scene") and len(b.get("shots") or []) == 1 and len(b["narration"]) >= MIN_CHARS
+             and not b["shots"][0].get("search") and not b["shots"][0].get("hero")]
+    # beats about the place (no people in the AI shot) first, then the longest lines; never two in a row
+    def people(i: int) -> bool:
+        p = ((beats[i]["shots"][0].get("still") or {}).get("people") or "").lower()
+        return bool(p) and "no people" not in p and "no one" not in p
+    cands.sort(key=lambda i: (people(i), -len(beats[i]["narration"])))
+    def words(t: str) -> set[str]:
+        return {w for w in re.findall(r"[a-z]{4,}", t.lower())} - GENERIC
+
+    def beat_words(i: int) -> set[str]:
+        st = beats[i]["shots"][0].get("still") or {}
+        return words(" ".join([beats[i].get("narration_roman", ""), st.get("subject", ""), st.get("setting", "")]))
+
+    _, tokens = _queries(board)
+    free = list(pool)
+    added, taken = [], set()
+    for i in cands:
+        if len(added) >= want or not free:
+            break
+        if i - 1 in taken or i + 1 in taken:
+            continue
+        bw = beat_words(i)
+        # the photo whose title shares the most words with this beat (hanging pillar -> the hanging-pillar photo)
+        best = max(range(len(free)), key=lambda j: (len((words(free[j][2]) - tokens) & bw), -j))
+        q, pick, title = free.pop(best)
+        shot = {"search": q, "pick": pick, "sources": SOURCES, "motion": MOTIONS[len(added) % len(MOTIONS)],
+                "prompt": "", "label": "", "quote": "", "video": False, "enhanced": "real_photo"}
+        if not dry:
+            beats[i]["shots"].append(shot)
+        taken.add(i)
+        added.append((i, title))
+    if log:
+        log.event("enhance", f"real photos: +{len(added)} second shots (wanted {want}, {len(pool)} relevant Commons "
+                             f"photos): " + ", ".join(f"b{i}" for i, _ in added))
+    if dry:
+        for i, t in added:
+            print(f"beat {i:3d}: {t}")
+    return len(added)
+
+
+def apply(board: dict[str, Any], log=None) -> dict[str, Any]:
+    try:
+        real_photos(board, log)
+    except Exception as exc:  # noqa: BLE001 - an enhancement must never stop a render
+        if log:
+            log.event("enhance", f"real photos skipped: {type(exc).__name__} {exc}")
+    return board
+
+
+if __name__ == "__main__":
+    if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
+        sys.stdout.reconfigure(encoding="utf-8")
+    from pathlib import Path
+    from . import writer
+    b = writer.load(Path(sys.argv[1]), None, check_history=False)
+    print("added", real_photos(b, dry=True))

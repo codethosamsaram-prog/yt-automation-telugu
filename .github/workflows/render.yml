@@ -112,10 +112,11 @@ jobs:
       - name: AI narration (no recording)
         if: env.TAKES_URL == '' && env.VOICE == 'tts'
         run: |
-          # Parler-TTS on GitHub runners failed -> the owner gets the phone recorder email instead, so the day isn't lost
+          # owner 2026-12-17/18: the voice is fully AI (Kiran) and he no longer records, so no recorder email:
+          # one retry (GitHub runner hiccups), then the run fails and shows in Actions.
           python -m ytauto.cloud_takes --storyboard "$STORYBOARD" --tts || {
-            echo "::warning::AI narration failed; emailing the recorder link"
-            python -m ytauto.notify record --board "$STORYBOARD"; exit 1; }
+            echo "::warning::AI narration failed once; retrying"
+            python -m ytauto.cloud_takes --storyboard "$STORYBOARD" --tts; }
 
       - name: Render + QA (+ private upload)
         run: |

@@ -70,6 +70,8 @@ def main() -> int:
         board = writer.load(args.storyboard, args.minutes, check_history=not args.force)
         from . import gpu_pull
         board["board_id"] = gpu_pull.board_id(args.storyboard)
+        from . import enhance
+        enhance.apply(board, log)   # critic T7/T3: real Commons photos as second shots on long beats
         log.event("validate", f"{len(board['beats'])} beats, {board['est_words']} words, visuals {board['visual_counts']}")
         for w in board["warnings"]:
             log.event("validate", f"warning: {w}")

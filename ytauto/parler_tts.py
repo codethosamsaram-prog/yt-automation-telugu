@@ -31,7 +31,7 @@ import numpy as np
 MODEL = "ai4bharat/indic-parler-tts"
 PARTS = int(os.getenv("TTS_GH_PARTS", "16"))
 TIMEOUT_S = int(os.getenv("TTS_GH_TIMEOUT_S", str(3 * 3600)))
-STYLE = os.getenv("TTS_STYLE", "kiran_young")  # owner pick 2026-12-18
+STYLE = os.getenv("TTS_STYLE") or "kiran_young"  # owner pick 2026-12-18 (an empty repo var must not blank it)
 # Owner 2026-12-18: the low-pitched styles sounded like an aged man; he wants a 22-25-year-old YouTuber's voice.
 # Parler has no age knob: a moderate (not low) pitch, a lively pace and "young" in the description are what move it.
 STYLES = {
