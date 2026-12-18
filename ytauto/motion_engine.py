@@ -31,6 +31,13 @@ MOTIONS = {"zoom_in": "push_in", "zoom_out": "pull_out", "pan_left": "pan_left",
 CHAPTER_SECONDS = 1.0  # + the two 0.3 s transitions = ~1.2 s on screen
 
 
+
+def _more_searches(board: dict[str, Any]) -> list[str]:
+    """Every distinct photo search of the board: the last fallback when a shot's own search and the main subject's are
+    used up (2026-12-18: the 40% real-photo top-up + an AI-image quota run-out exhausted 'Ramappa temple')."""
+    out = [b.get("search") for b in board["beats"]] + [sh.get("search") for b in board["beats"] for sh in b.get("shots") or []]
+    return list(dict.fromkeys(q for q in out if q))
+
 def _transition(i: int, scene: dict, prev: dict | None) -> str:
     """Transitions carry meaning: paper = new document, burn = into the archive, fade = reflective, whip = jump."""
     if i == 0:
@@ -90,7 +97,8 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
         if mine:
             pass
         elif sh.get("search"):  # a real archive photo, chosen on the contact sheet
-            spec.update({"search": sh["search"], "fallback_search": b.get("search") or board["topic"]})
+            spec.update({"search": sh["search"], "fallback_search": b.get("search") or board["topic"],
+                         "fallback_more": _more_searches(board)})
             if sh.get("pick"):
                 spec["pick"] = sh["pick"]
             if sh.get("sources"):   # ytauto.enhance picks from a Wikimedia-only candidate list
@@ -109,7 +117,8 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
                     spec["video"], spec["video_seconds"] = clip["file"], clip["seconds"]
         elif b.get("search") and not archive_used:
             archive_used = True
-            spec.update({"search": b["search"], "fallback_search": board["beats"][0].get("search") or board["topic"]})
+            spec.update({"search": b["search"], "fallback_search": board["beats"][0].get("search") or board["topic"],
+                         "fallback_more": _more_searches(board)})
             if b.get("pick"):
                 spec["pick"] = b["pick"]
         else:
@@ -172,6 +181,7 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
             else:
                 scene["search"] = b.get("search") or " ".join(b["visual"].split()[:5])
                 scene["fallback_search"] = board["beats"][0].get("search") or board["topic"]
+                scene["fallback_more"] = _more_searches(board)
                 if b.get("pick"):
                     scene["pick"] = b["pick"]
         scene["beat"] = i  # lets ytauto.shorts find each beat in the final video

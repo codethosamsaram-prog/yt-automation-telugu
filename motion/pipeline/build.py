@@ -71,8 +71,18 @@ def _photo_file(spec: dict, base: Path, used: set[str], credits: list[dict]) -> 
             # one missing photo must not kill a 4-minute render: fall back to the video's main subject
             if not spec.get("fallback_search"):
                 raise
-            print(f"[archive] nothing for {query!r}; falling back to {spec['fallback_search']!r}")
-            c = archive.fetch(spec["fallback_search"], used, spec.get("sources"))
+            c = None
+            for q in dict.fromkeys([spec["fallback_search"], *(spec.get("fallback_more") or [])]):
+                if q == query:
+                    continue
+                try:
+                    c = archive.fetch(q, used, spec.get("sources"))
+                    print(f"[archive] nothing left for {query!r}; used {q!r} instead")
+                    break
+                except LookupError:
+                    continue
+            if c is None:
+                raise LookupError(f"no unused archive photo for {query!r} or any of the board's other searches")
     credits.append({k: c[k] for k in ("title", "author", "license", "provider", "source_url")})
     print(f"[archive] {query!r} -> #{c['n']} {c['title'][:60]} ({c['license']})")
     return str(ROOT / c["file"])
@@ -242,7 +252,7 @@ def build(script_path: Path) -> Path:
     sfx_bank.ensure(PUBLIC / "sfx")
     scenes, credits, used = [], [], set()
     for i, raw in enumerate(script["scenes"]):
-        s = {k: v for k, v in raw.items() if k not in ("narration", "image", "search", "pick", "sources", "fact", "fallback_search", "take", "shots")}
+        s = {k: v for k, v in raw.items() if k not in ("narration", "image", "search", "pick", "sources", "fact", "fallback_search", "fallback_more", "take", "shots")}
         s.setdefault("id", f"s{i:02d}")
         t_in = 0 if i == 0 or s.get("transitionIn") == "cut" else T
         if raw.get("narration"):
