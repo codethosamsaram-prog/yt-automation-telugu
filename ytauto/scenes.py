@@ -302,10 +302,19 @@ def portrait(cid: str, spec: str | dict, errors: list[str]) -> Path | None:
     return dst
 
 
-def shot(prompt: str, characters: dict[str, str | dict], seed: int, errors: list[str]) -> dict | None:
-    """One graded 1920x1080 scene for `prompt`; None when every free provider is out (use the archive)."""
+THUMB_STYLE = (  # owner 2026-12-18 "more shocking thumbnails": the top Telugu channels' look (research/thumbs/FINDINGS.md)
+    "eye-catching YouTube thumbnail art, hyper-detailed photorealistic digital painting, ultra vivid saturated colours, "
+    "bright dramatic light with glowing highlights, strong contrast, sharp focus everywhere, the shocking subject LARGE "
+    "and filling the upper two thirds, faces showing strong emotion (shock, fear, awe) when people are in the scene, "
+    "the lower third a simpler darker area, 16:9, no text, no letters, no watermark, not dark, not blurry, not muddy")
+
+
+def shot(prompt: str, characters: dict[str, str | dict], seed: int, errors: list[str],
+         style: str | None = None) -> dict | None:
+    """One graded 1920x1080 scene for `prompt`; None when every free provider is out (use the archive).
+    style=THUMB_STYLE for thumbnails (bright and saturated instead of the video's moody film look)."""
     text, cids = expand(prompt, characters)
-    full = f"{text}. {STYLE}"
+    full = f"{text}. {style or STYLE}"
     refs = [p for p in (portrait(c, characters[c], errors) for c in cids[:3]) if p]
     key = _key(full, *[p.name for p in refs], str(seed))
     dst, meta = CACHE / f"{key}.jpg", CACHE / f"{key}.json"

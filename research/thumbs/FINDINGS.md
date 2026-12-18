@@ -35,3 +35,13 @@ and LifeOrama (median 102k). Contact sheets: `*_top.jpg`, `*_bottom.jpg` (views 
 - Optional `thumbnail_badge`: "DOCUMENTARY" / "నిజమైన కథ" etc., top-left.
 - Pick Indian topics with a famous name, a number, or a mystery at a holy place.
 - Test idea: render 2 variants and use YouTube's "Test & compare" when the channel has it.
+
+## Refresh 2026-12-18 (`research/thumb_study.py`, ThinkDeep latest 150 long videos, median 191k)
+- Top 24 (2.8-11x) and bottom 12 (0.1-0.3x) use the SAME design: bright full-frame scene, giant red/yellow payoff line
+  with white+black outline, white setup line, red circle/arrow. The flops are foreign/abstract (Mars, ozone, Kim,
+  "Type 5 civilisation"); the winners are Indian stakes + one impossible image (a buried Nandi, 1000 trucks of peel,
+  monkeys on power lines, Veerappan, Srisailam secrets). Topic + shock idea = views; design = entry ticket.
+- OUR thumbnails were far below the entry ticket: dark, a rembg cut-out on black, small 2-word text, no scene
+  (thumbs/4tJl9rQ2Q7k/a.jpg). Fixed 2026-12-18: own AI image in THUMB_STYLE (bright, saturated), cover-crop, measured
+  text fill (~90% width), Ramabhadra font (assets/fonts, OFL), optional pointer + badge. LifeOrama's handle didn't
+  resolve with yt-dlp (skipped).

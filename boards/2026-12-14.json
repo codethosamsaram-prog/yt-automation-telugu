@@ -2,16 +2,16 @@
  "topic": "Lepakshi Veerabhadra Temple: the hanging pillar",
  "angle": "the pillar that doesn't touch the floor, with the Jatayu and Virupanna legends, the Nandi and Naga Linga",
  "title": "ఈ స్తంభం గాల్లో ఎలా వేలాడుతోంది?! | Lepakshi's Hanging Pillar Mystery",
- "thumbnail_text": "గాల్లో స్తంభం?!",
- "thumbnail_visual": "a carved granite temple pillar hanging from a stone ceiling with a glowing gap under its base and a cloth passing beneath it, a faint shadow of a fierce many-armed figure on the wall behind, a red circle on the gap, eerie golden light, mysterious and suspicious mood",
+ "thumbnail_text": "లేపాక్షి గుడిలో|గాల్లో స్తంభం?!",
+ "thumbnail_visual": "a huge carved granite Vijayanagara temple pillar hanging a finger's width above a stone floor, a bright red cloth being pulled straight through the glowing gap under its base, a young Telugu man in a white shirt and an older woman in a green saree with sindoor crouched beside it staring in open-mouthed shock, warm golden sunlight raking across ornate carved mandapa pillars behind, the hanging pillar large in the upper two thirds, vivid saturated colours",
  "thumbnail_variants": [
   {
-   "text": "70లో ఒక్కటి నేలను తాకదు!",
-   "visual": "rows of carved temple pillars, one of them lifted a finger's width off the floor with light under it, a red arrow pointing at the gap, moody shaft of light"
+   "text": "70 స్తంభాల్లో|ఒక్కటి నేల తాకదు!",
+   "visual": "rows of carved temple pillars, one of them lifted a finger's width off the floor with light under it, a red arrow pointing at the gap, moody shaft of light, bright saturated golden light, a shocked young man pointing at the gap"
   },
   {
-   "text": "గోడపై కళ్ల మరకలు?",
-   "visual": "a dark temple wall with two faint reddish marks lit by an oil lamp, the silhouette of a turbaned man in shadow, eerie and suspicious"
+   "text": "గోడపై|కళ్ల మరకలు?",
+   "visual": "a dark temple wall with two faint reddish marks lit by an oil lamp, the silhouette of a turbaned man in shadow, eerie and suspicious, vivid red marks glowing in lamp light, high contrast, saturated"
   }
  ],
  "description": [
@@ -4529,5 +4529,6 @@
     131
    ]
   }
- ]
+ ],
+ "thumbnail_badge": "డాక్యుమెంటరీ"
 }

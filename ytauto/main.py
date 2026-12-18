@@ -21,16 +21,25 @@ from . import audio, editor, motion_engine, publish, qa, runlog, settings, short
 from . import scenes as ai_scenes
 
 
+def _thumb_image(board: dict, visual: str, seed: int, log) -> Path | None:
+    """The thumbnail's own bright AI scene (owner 2026-12-18 "more shocking thumbnails"); None = image quota is out."""
+    errs: list[str] = []
+    got = ai_scenes.shot(visual, board.get("characters") or {}, seed=seed, errors=errs, style=ai_scenes.THUMB_STYLE)
+    if not got:
+        log.event("thumbnail", f"no AI thumbnail image ({'; '.join(errs)[:160]}); using the hook photo")
+    return Path(got["file"]) if got else None
+
+
 def _thumb_variants(board: dict, base: Path, work: Path, log) -> list[Path]:
     """thumbnail_variants -> output/thumb_b.jpg, thumb_c.jpg (the 48 h swap candidates). Each gets its own AI image
     for its 'visual' when the image quota allows, else the main thumbnail's base image with the new text."""
     out = []
     for j, v in enumerate(board.get("thumbnail_variants") or []):
-        errs: list[str] = []
-        got = ai_scenes.shot(v["visual"], board.get("characters") or {}, seed=500 + j, errors=errs)
+        img = _thumb_image(board, v["visual"], 500 + j, log)
         dst = settings.OUTPUT / f"thumb_{'bc'[j]}.jpg"
         try:
-            editor.thumbnail(Path(got["file"]) if got else base, v["text"], work, dst, log, cutout=False)
+            editor.thumbnail(img or base, v["text"], work, dst, log, color=("yellow", "red")[j % 2],
+                             pos=board.get("thumbnail_pos", "bottom"))
             out.append(dst)
         except Exception as exc:  # noqa: BLE001 - a variant is a bonus
             log.event("thumbnail", f"variant {'bc'[j]} failed: {exc}")
@@ -83,8 +92,10 @@ def main() -> int:
             final = out / "final_video.mp4"
             info = motion_engine.render(board, work, final, log)
             credits = motion_engine.credits_for_publish(info)
-            thumb_base = motion_engine.thumbnail_base(info, work)
-            thumb = editor.thumbnail(thumb_base, board["thumbnail_text"], work, out / "thumbnail.jpg", log)
+            thumb_base = _thumb_image(board, board["thumbnail_visual"], 400, log) or motion_engine.thumbnail_base(info, work)
+            thumb = editor.thumbnail(thumb_base, board["thumbnail_text"], work, out / "thumbnail.jpg", log,
+                                     pos=board.get("thumbnail_pos", "bottom"), pointer=board.get("thumbnail_pointer"),
+                                     badge=board.get("thumbnail_badge", ""))
             variants = _thumb_variants(board, thumb_base, work, log)
             step = "verify"
             p = info["props"]

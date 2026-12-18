@@ -345,33 +345,92 @@ def _cutout_plate(src: Image.Image) -> Image.Image | None:
     return plate.convert("RGB")
 
 
-def thumbnail(base: Path, text: str, work: Path, out: Path, log, cutout: bool = True) -> Path:
-    """cutout=False keeps the whole scene (variants: the cut-out dropped the story, e.g. a boulder without its temple)."""
+THUMB_FONT = "Ramabhadra"   # heavy display Telugu (OFL, assets/fonts); libass falls back to CAPTION_FONT without it
+_COLORS = {"red": "&H1409E5&", "yellow": "&H00D4FF&"}   # ASS = BGR of #E50914 / #FFD400
+
+
+def split_thumb_text(text: str) -> tuple[str, str]:
+    """'setup|payoff' as written, else the last word(s) are the big payoff line, the rest the small setup line."""
+    if "|" in text:
+        a, b = text.split("|", 1)
+        return a.strip(), b.strip()
+    w = text.split()
+    if len(w) <= 1:
+        return "", text.strip()
+    k = 1 if len(w) <= 3 else 2
+    return " ".join(w[:-k]), " ".join(w[-k:])
+
+
+def _fit_size(line: str, want: int, max_w: int = 1180) -> int:
+    """Shrink the font until the line fits the width (estimated with the font file; Pillow's width is close enough)."""
+    from PIL import ImageFont
+    ttf = settings.FONTS / f"{THUMB_FONT}-Regular.ttf"
+    if not line or not ttf.exists():
+        return want if len(line) <= 9 else int(want * 9 / max(9, len(line)))
+    size = want
+    while size > 60:
+        if ImageFont.truetype(str(ttf), size).getlength(line) * 1.08 <= max_w:
+            break
+        size -= 6
+    return size
+
+
+def thumbnail(base: Path, text: str, work: Path, out: Path, log, cutout: bool = False, *,
+              color: str = "red", pos: str = "bottom", pointer: dict | None = None, badge: str = "") -> Path:
+    """Owner 2026-12-18 "more shocking thumbnails", learned from the top Telugu deep-dive channels
+    (research/thumbs/FINDINGS.md, research/thumb_study.py): the WHOLE bright story scene (no cut-out, no dark side),
+    a small white setup line + a HUGE red/yellow payoff line with a white and a black outline, an optional red circle
+    + arrow on the detail (`pointer`: {"x", "y", "r"} as 0-1 fractions of the frame) and a small badge."""
     src = Image.open(base).convert("RGB")
     im = None
-    try:
-        im = _cutout_plate(src) if cutout else None
-    except Exception as exc:  # noqa: BLE001 - the classic plate below is always available
-        log.event("thumbnail", f"cut-out failed ({type(exc).__name__}); classic plate")
-    style = "cut-out" if im is not None else "classic"
+    if cutout:
+        try:
+            im = _cutout_plate(src)
+        except Exception as exc:  # noqa: BLE001
+            log.event("thumbnail", f"cut-out failed ({type(exc).__name__}); full scene")
     if im is None:
-        im = src.resize((1280, 720), Image.LANCZOS)
-        im = ImageEnhance.Contrast(im).enhance(1.35)
-        im = ImageEnhance.Color(im).enhance(1.3)
-        im = ImageEnhance.Sharpness(im).enhance(1.6)
+        from PIL import ImageOps, ImageStat
+        im = ImageOps.fit(src, (1280, 720), Image.LANCZOS)          # cover-crop, never stretch
+        lum = ImageStat.Stat(im.convert("L")).mean[0]
+        if lum < 115:                                                # the top thumbnails are never dark
+            im = ImageEnhance.Brightness(im).enhance(min(1.6, 115 / max(lum, 40)))
+        im = ImageEnhance.Contrast(im).enhance(1.2)
+        im = ImageEnhance.Color(im).enhance(1.45)
+        im = ImageEnhance.Sharpness(im).enhance(1.5)
+    # a dark band only behind the text, so the scene stays bright
     shade = Image.new("L", (1280, 720), 0)
     d = ImageDraw.Draw(shade)
-    for x in range(1280):  # dark left side for the text, subject stays bright on the right
-        d.line([(x, 0), (x, 720)], fill=int(max(0, 200 - x * 0.28)))
-    im = Image.composite(Image.new("RGB", im.size, (0, 0, 0)), im, shade.filter(ImageFilter.GaussianBlur(20)))
+    for y in range(720):
+        t = (y - 400) / 320 if pos == "bottom" else (320 - y) / 320
+        d.line([(0, y), (1280, y)], fill=int(max(0.0, min(1.0, t)) * 190))
+    im = Image.composite(Image.new("RGB", im.size, (0, 0, 0)), im, shade.filter(ImageFilter.GaussianBlur(12)))
+    if pointer:
+        d = ImageDraw.Draw(im)
+        cx, cy, r = pointer["x"] * 1280, pointer["y"] * 720, pointer.get("r", 0.09) * 720
+        for width, col in ((18, "white"), (10, (229, 9, 20))):
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=col, width=width)
+        ax = cx + (r + 150) * (1 if cx < 640 else -1)                # arrow comes in from the open side
+        ay = cy - 110
+        ex, ey = cx + (r + 8) * (1 if cx < 640 else -1) * 0.7, cy - r * 0.7
+        for width, col in ((22, "white"), (12, (229, 9, 20))):
+            d.line([(ax, ay), (ex, ey)], fill=col, width=width)
+        ang = math.atan2(ey - ay, ex - ax)
+        head = [(ex, ey), (ex - 46 * math.cos(ang - 0.5), ey - 46 * math.sin(ang - 0.5)),
+                (ex - 46 * math.cos(ang + 0.5), ey - 46 * math.sin(ang + 0.5))]
+        d.polygon(head, fill=(229, 9, 20), outline="white")
     plate = work / "thumb_plate.png"
     im.save(plate)
-    words = text.split()
-    line1, line2 = (" ".join(words[:1]), " ".join(words[1:])) if len(words) > 1 else (text, "")
-    size = 150 if max(len(line1), len(line2)) <= 8 else 118
-    ass = work / "thumb.ass"
-    body = r"{\c&H00E5FF&}" + re.sub(r"[{}\\]", "", line1) + (r"\N{\c&HFFFFFF&}" + re.sub(r"[{}\\]", "", line2) if line2 else "")
-    ass.write_text(f"""[Script Info]
+
+    setup, payoff = split_thumb_text(text)
+    clean = lambda x: re.sub(r"[{}\\\\]", "", x)                     # noqa: E731
+    fill = _COLORS.get(color, _COLORS["red"])
+    an = 2 if pos == "bottom" else 8                                 # bottom-centre / top-centre
+    font = THUMB_FONT if (settings.FONTS / f"{THUMB_FONT}-Regular.ttf").exists() else settings.CAPTION_FONT
+    fonts = settings.FONTS.resolve()
+    fontsdir = f":fontsdir='{_ff_path(fonts)}'" if fonts.exists() and any(fonts.iterdir()) else ""
+
+    def render(ev: list[str], dst: Path, q: int = 2) -> None:
+        (work / "thumb.ass").write_text(f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: 1280
 PlayResY: 720
@@ -379,20 +438,55 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: T,{settings.CAPTION_FONT},{size},&H00FFFFFF,&H00FFFFFF,&H00000000,&HAA000000,1,0,0,0,100,100,0,0,1,9,6,1,55,40,60,1
+Style: T,{font},100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,9,6,2,40,40,30,1
+Style: B,{font},44,&H00FFFFFF,&H00FFFFFF,&H001409E5,&H001409E5,0,0,0,0,100,100,0,0,3,10,0,7,20,20,20,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:05.00,T,,0,0,0,,{body}
-""", encoding="utf-8")
-    fonts = settings.FONTS.resolve()
-    fontsdir = f":fontsdir='{_ff_path(fonts)}'" if any(fonts.iterdir()) else ""
-    for q in (2, 4, 7):
+""" + "\n".join(ev) + "\n", encoding="utf-8")
         _run([settings.binary("ffmpeg"), "-loglevel", "error", "-y", "-i", plate.name, "-vf", f"ass=thumb.ass{fontsdir}",
-              "-frames:v", "1", "-q:v", str(q), str(out.resolve())], cwd=work)
+              "-frames:v", "1", "-q:v", str(q), str(dst.resolve())], cwd=work)
+
+    def line(txt: str, size: int, y: int, col: str, outer: int, inner: int) -> list[str]:
+        head = f"{{\\an{an}\\pos(640,{y})\\fs{size}"
+        ev = [f"Dialogue: 0,0:00:00.00,0:00:05.00,T,,0,0,0,,{head}\\bord{outer}\\shad{outer // 2}\\c{col}\\3c&H000000&}}{clean(txt)}"]
+        if inner:
+            ev.append(f"Dialogue: 1,0:00:00.00,0:00:05.00,T,,0,0,0,,{head}\\bord{inner}\\shad0\\c{col}\\3c&HFFFFFF&}}{clean(txt)}")
+        return ev
+
+    def measure(txt: str, size: int) -> tuple[int, int]:
+        """(width, height) in px of the text as libass really draws it (Telugu fonts' tall line boxes make the font
+        size alone useless): render it alone at the centre and diff against the plate."""
+        from PIL import ImageChops
+        probe = work / "thumb_probe.png"
+        render([f"Dialogue: 0,0:00:00.00,0:00:05.00,T,,0,0,0,,{{\\an5\\pos(640,360)\\fs{size}\\bord0\\shad0"
+                f"\\c&H00FF00&}}{clean(txt)}"], probe)
+        diff = ImageChops.difference(Image.open(probe).convert("RGB"), Image.open(plate).convert("RGB")).convert("L")
+        box = diff.point(lambda v: 255 if v > 60 else 0).getbbox()
+        return (box[2] - box[0], box[3] - box[1]) if box else (0, 0)
+
+    # payoff: as wide as fits (<= 92% of the frame) but at most ~30% of the height; setup ~45% of that height
+    w0, h0 = measure(payoff, 100)
+    big = int(100 * min(1180 / max(w0, 1), 190 / max(h0, 1))) if w0 else 150
+    small = 0
+    if setup:
+        w1, h1 = measure(setup, 100)
+        small = int(100 * min(1100 / max(w1, 1), 0.5 * h0 * big / 100 / max(h1, 1))) if w1 else 70
+    hb = h0 * big / 100
+    if pos == "bottom":
+        y_pay = 700
+        y_set = int(y_pay - hb - 22)
+    else:
+        y_set = 26
+        y_pay = int(26 + (h1 * small / 100 + 26 if setup else 0))
+    ev = (line(setup, small, y_set, "&HFFFFFF&", 10, 0) if setup else []) + line(payoff, big, y_pay, fill, 24, 11)
+    if badge:
+        ev += [f"Dialogue: 2,0:00:00.00,0:00:05.00,B,,0,0,0,,{{\\an7\\pos(28,24)}}{clean(badge)}"]
+    for q in (2, 4, 7):
+        render(ev, out, q)
         if out.stat().st_size < 2_000_000:
             break
-    log.event("thumbnail", f"{out.name} {out.stat().st_size // 1024} KB, {style}, text '{text}'")
+    log.event("thumbnail", f"{out.name} {out.stat().st_size // 1024} KB, text '{setup} / {payoff}' ({color}, {pos})")
     return out
 
 

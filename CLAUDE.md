@@ -169,7 +169,16 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
 5. **No captions on real photos.** No `label` on a real-photo shot, no `inset.label` (the renderer drops them anyway).
 6. **Every prompt detailed (10+ lines).** Write shots with structured `still` fields (and `clip` for video shots);
    `ytauto/prompts.py` expands them into the 11-line image prompt and 13-line motion prompt. See "Shot format" below.
-7. **Suspicious thumbnail + title.** A question that makes people doubt and click: "శివుడే ఆ రాయిని పంపాడా?",
+7. **SHOCKING thumbnail (owner 2026-12-18 "more shocking thumbnails, learn from the top ones"; study: `research/thumbs/`,
+   `research/thumb_study.py`).** The renderer (`ytauto/editor.py thumbnail`) makes the thumbnail's OWN bright AI image from
+   `thumbnail_visual` and draws the top channels' layout: a small white setup line + a HUGE red payoff line (white and black
+   outline) across the bottom third. So write: `thumbnail_text` = `"<setup 1-3 words>|<payoff 1-3 words ending ?/!>"`
+   (e.g. `"లేపాక్షి గుడిలో|గాల్లో స్తంభం?!"`, `"1000 ట్రక్కుల|తొక్కలు పారేశారు!"`); `thumbnail_visual` = ONE huge, saturated
+   story moment (the impossible thing happening, a face in shock, a number of things, gold/fire/flood), subject in the
+   upper two thirds, never a calm postcard; optional `thumbnail_pointer` {x, y, r} (red circle + arrow, only where your
+   visual puts the detail), `thumbnail_badge` ("నిజమైన కథ"/"డాక్యుమెంటరీ"), `thumbnail_pos` "top" when the subject is low.
+   Their winners vs flops use the SAME design: the topic + the shocking idea decide; the design is just the entry ticket.
+   Older wording: **Suspicious thumbnail + title.** A question that makes people doubt and click: "శివుడే ఆ రాయిని పంపాడా?",
    "ఈ రాయి ఎక్కడి నుంచి వచ్చింది?". The visual shows the mystery object with an eerie hint (a glow, a shadow, a
    silhouette in the clouds). Beat 0-3 must raise the same question (the opening pays off the thumbnail).
 8. Remotion motion engine stays the renderer.

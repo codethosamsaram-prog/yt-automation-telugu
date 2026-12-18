@@ -245,8 +245,19 @@ class Storyboard(BaseModel):
     topic: str = Field(min_length=3, description="Short English topic name; checked against logs/history.json.")
     angle: str = ""
     title: str = Field(min_length=10, max_length=100, description="'<Telugu hook!> | <English title>'")
-    thumbnail_text: str = Field(min_length=2, max_length=40, description="2-3 word hook in the channel language.")
-    thumbnail_visual: str = Field(min_length=10, max_length=700)
+    thumbnail_text: str = Field(min_length=2, max_length=40, description=(
+        "2-5 Telugu words: 'small setup|HUGE PAYOFF' (e.g. 'ఆ గుడి కింద|ఏముంది?'); without '|' the last 1-2 words are "
+        "the big red payoff line."))
+    thumbnail_visual: str = Field(min_length=10, max_length=700, description=(
+        "The thumbnail's OWN AI image (not a video frame): the single most shocking moment, bright and saturated, "
+        "subject huge in the upper two thirds, Indian faces showing shock/awe when people fit the story; if a pointer "
+        "is used, say where the key detail sits (e.g. 'the glowing crack at the right-centre')."))
+    thumbnail_pos: Literal["bottom", "top"] = Field(default="bottom", description="Where the text goes.")
+    thumbnail_pointer: dict | None = Field(default=None, description=(
+        "Optional red circle + arrow on the detail: {'x': 0-1, 'y': 0-1, 'r': 0.05-0.15} (fractions of the frame). "
+        "Only where thumbnail_visual places that detail."))
+    thumbnail_badge: str = Field(default="", max_length=24, description="Optional small top-left badge, e.g. "
+                                 "'నిజమైన కథ' or 'డాక్యుమెంటరీ'.")
     description: list[str] = Field(min_length=3, max_length=3, description="3 keyword-rich paragraphs.")
     tags: list[str] = Field(min_length=10, max_length=20)
     chapters: list[str] = Field(min_length=4, max_length=8, description="Chapter titles; chapter 0 is the hook.")
