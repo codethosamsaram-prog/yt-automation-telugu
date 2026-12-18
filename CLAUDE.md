@@ -167,7 +167,7 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
 3b. **Shorts-first growth** (owner 2026-12-16): write 4 `shorts` per board (missing ones are auto-cut around reveals);
    after "Yes, publish" they go public one a day at 18:00 IST. Every board may set `"comment"`: one Telugu question
    the channel posts under the video (default question otherwise). Videos join their category playlist automatically.
-4. **Everything else = detailed AI images + real photos.** Aim for ~20-30 real archive photos (look at the contact
+4. **Everything else = detailed AI images + real photos; MORE real photos (owner 2026-12-18): ~40% of all shots.** `ytauto/enhance.py` tops a board up to 40% with matching Commons photos at render time (2nd shots, or replacing a beat's 2nd AI still), but pick your own first: aim for ~40-50 real archive photos (look at the contact
    sheets and set `pick`), the rest AI stills.
 5. **No captions on real photos.** No `label` on a real-photo shot, no `inset.label` (the renderer drops them anyway).
 6. **Every prompt detailed (10+ lines).** Write shots with structured `still` fields (and `clip` for video shots);

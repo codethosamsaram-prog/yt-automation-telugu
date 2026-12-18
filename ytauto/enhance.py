@@ -14,6 +14,7 @@ Never fails a render: any error leaves the board as it was.
 
 from __future__ import annotations
 
+import os
 import re
 import sys
 from typing import Any
@@ -23,12 +24,14 @@ from . import settings
 sys.path.insert(0, str(settings.ROOT / "motion"))
 from pipeline import archive  # noqa: E402
 
-TARGET_SHARE = 0.22          # aim inside 15-35% (T7)
+TARGET_SHARE = float(os.getenv("REAL_PHOTO_SHARE", "0.40"))   # owner 2026-12-18 "more real photos" (was 0.22); T7 30-55%
 MIN_CHARS = 55               # a beat shorter than this is ~4 s: one shot is enough
 SOURCES = ["wikimedia"]      # the history archive; NASA/Met/etc. rarely have Indian places
 GENERIC = {"temple", "temples", "the", "of", "and", "in", "at", "fort", "palace", "india", "indian", "old", "ancient",
            "ruins", "village", "river", "statue", "museum", "sri", "shri", "a", "an", "photo", "real", "city", "cave",
            "caves", "hill", "lake", "district", "state", "near", "inside", "outside", "view", "pillar", "pillars"}
+STATES = {"andhra", "pradesh", "telangana", "karnataka", "tamil", "nadu", "kerala", "odisha", "orissa", "maharashtra",
+          "gujarat", "rajasthan", "uttarakhand", "bengal", "rayalaseema", "india", "south", "north"}
 MOTIONS = ["pan_left", "zoom_out", "pan_right", "zoom_in"]
 
 
@@ -41,16 +44,33 @@ def _queries(board: dict) -> tuple[list[str], set[str]]:
     if not tokens:   # no searches on the board: use the topic's proper nouns
         tokens = {w.lower() for w in re.findall(r"\b[A-Z][a-z]{3,}", board.get("topic", ""))} - GENERIC
     queries = searches + sorted(t.capitalize() for t in tokens)
-    return list(dict.fromkeys(queries))[:6], tokens
+    # owner 2026-12-18 "more real photos": also "<place> <thing>" for the names in the shots' own descriptions
+    # (Lepakshi Nandi, Lepakshi Durga, Lepakshi mandapa ...); the title must still contain a place token
+    from collections import Counter
+    main = Counter(w.lower() for q in searches or [board.get("topic", "")] for w in re.findall(r"[A-Za-z]{4,}", q)
+                   if w.lower() in tokens).most_common(1)
+    if main:
+        things = Counter()
+        for bt in board["beats"]:
+            for sh in bt.get("shots") or []:
+                st = sh.get("still") or {}
+                for w in re.findall(r"\b[A-Z][a-z]{3,}\b", " ".join(str(st.get(k, "")) for k in ("subject", "setting"))):
+                    if w.lower() not in GENERIC and w.lower() not in tokens and w.lower() not in STATES:
+                        things[w] += 1
+        names = [w for w, _ in things.most_common(8)] + ["sculpture", "carving", "painting", "inscription"]
+        queries += [f"{main[0][0].capitalize()} {w}" for w in names]
+    return list(dict.fromkeys(queries))[:18], tokens
 
 
-def _pool(board: dict, used: set[str], log=None) -> list[tuple[str, int, str]]:
-    """(query, pick, title) for every usable, relevant, not-yet-used photo."""
+def _pool(board: dict, used: set[str], log=None, need: int = 10 ** 6) -> list[tuple[str, int, str]]:
+    """(query, pick, title) for usable, relevant, not-yet-used photos; stops once `need` are found."""
     queries, tokens = _queries(board)
     pool, seen = [], set(used)
     for q in queries:
         try:
-            cands = archive.search(q, n=20, sources=SOURCES)
+            if len(pool) >= need:
+                break
+            cands = archive.search(q, n=30, sources=SOURCES)
         except Exception as exc:  # noqa: BLE001
             if log:
                 log.event("enhance", f"archive search {q!r} failed: {exc}")
@@ -80,11 +100,17 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
     if want <= 0:
         return 0
     used = set()
-    pool = _pool(board, used, log)
+    pool = _pool(board, used, log, need=want + 8)
     pool = [x for x in pool if (x[0], x[1]) not in board.get("_enhance_used", set())]
+
+    def ai_still(sh: dict) -> bool:        # a plain AI still: no clip, no real photo, no evidence inset
+        return not (sh.get("search") or sh.get("clip") or sh.get("video") or sh.get("hero") or sh.get("inset"))
+    # 1-shot beats get a real photo as a 2nd shot; 2-shot beats get their 2nd AI still REPLACED (owner 2026-12-18:
+    # more real photos; it also saves the free AI image quota)
     cands = [i for i, b in enumerate(beats)
-             if not b.get("scene") and len(b.get("shots") or []) == 1 and len(b["narration"]) >= MIN_CHARS
-             and not b["shots"][0].get("search") and not b["shots"][0].get("hero")]
+             if not b.get("scene") and len(b["narration"]) >= MIN_CHARS and b.get("shots")
+             and not any(sh.get("search") for sh in b["shots"]) and not b["shots"][0].get("hero")
+             and (len(b["shots"]) == 1 or (len(b["shots"]) == 2 and ai_still(b["shots"][1])))]
     # beats about the place (no people in the AI shot) first, then the longest lines; never two in a row
     def people(i: int) -> bool:
         p = ((beats[i]["shots"][0].get("still") or {}).get("people") or "").lower()
@@ -100,10 +126,10 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
     _, tokens = _queries(board)
     free = list(pool)
     added, taken = [], set()
-    for i in cands:
+    for i in cands + cands:                # 2nd pass: neighbours allowed when the first left photos unused
         if len(added) >= want or not free:
             break
-        if i - 1 in taken or i + 1 in taken:
+        if i in taken or (len(added) < want // 2 and (i - 1 in taken or i + 1 in taken)):
             continue
         bw = beat_words(i)
         # the photo whose title shares the most words with this beat (hanging pillar -> the hanging-pillar photo)
@@ -112,7 +138,11 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
         shot = {"search": q, "pick": pick, "sources": SOURCES, "motion": MOTIONS[len(added) % len(MOTIONS)],
                 "prompt": "", "label": "", "quote": "", "video": False, "enhanced": "real_photo"}
         if not dry:
-            beats[i]["shots"].append(shot)
+            if len(beats[i]["shots"]) == 2:
+                shot["motion"] = beats[i]["shots"][1].get("motion") or shot["motion"]
+                beats[i]["shots"][1] = shot
+            else:
+                beats[i]["shots"].append(shot)
         taken.add(i)
         added.append((i, title))
     if log:

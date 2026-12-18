@@ -140,9 +140,10 @@ def measure(props: dict, board: dict, qa: dict) -> tuple[dict, list[dict]]:
     shots = [sh for b in board.get("beats", []) for sh in (b.get("shots") or [])]
     real = sum(1 for sh in shots if sh.get("search") and not ("clip" in sh or sh.get("video")))
     rs = real / len(shots) if shots else 0
-    m["T7"] = {"pass": 0.15 <= rs <= 0.35, "real_share": round(rs, 3)}
+    m["T7"] = {"pass": 0.30 <= rs <= 0.55,   # owner 2026-12-18 "more real photos" (was 15-35%)
+                 "real_share": round(rs, 3)}
     if not m["T7"]["pass"]:
-        gaps.append(_gap("T7", "medium", f"real photos {rs:.0%} of shots (target 15-35%)", m["T7"],
+        gaps.append(_gap("T7", "medium", f"real photos {rs:.0%} of shots (target 30-55%)", m["T7"],
                          "writer: pick more/fewer archive shots", "CLAUDE.md, research/build_*_board.py"))
 
     # T8 graphics rhythm
