@@ -15,6 +15,11 @@ HISTORY = settings.LOGS / "history.json"
 class RunLog:
     def __init__(self) -> None:
         self.path = settings.LOGS / f"run_{settings.today()}.json"
+        try:   # a held board can render on a day another video already went up: never overwrite that upload's log
+            if self.path.exists() and (json.loads(self.path.read_text(encoding="utf-8")).get("youtube") or {}).get("video_id"):
+                self.path = settings.LOGS / f"run_{settings.today()}_{datetime.now().strftime('%H%M%S')}.json"
+        except (ValueError, OSError):
+            pass
         self.data: dict[str, Any] = {"date": settings.today(), "started": _now(), "events": [], "status": "running"}
         self.save()
 
@@ -57,5 +62,8 @@ def add_history(entry: dict[str, Any]) -> None:
     HISTORY.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-def uploaded_today() -> dict[str, Any] | None:
-    return next((h for h in history() if h.get("date") == settings.today() and h.get("video_id")), None)
+def uploaded_today(topic: str | None = None) -> dict[str, Any] | None:
+    """Was a video uploaded today? With `topic`: was THIS script already uploaded today (clips-first, 2026-12-18: a
+    held board renders on a later day, so another board's upload today must not block this one)."""
+    return next((h for h in history() if h.get("date") == settings.today() and h.get("video_id")
+                 and (topic is None or h.get("topic") == topic)), None)

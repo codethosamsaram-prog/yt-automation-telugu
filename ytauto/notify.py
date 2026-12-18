@@ -114,7 +114,13 @@ def topics(path: Path) -> None:
 def review() -> None:
     # the newest run log that uploaded something (test renders upload too but never enter history.json)
     entry = None
-    for f in sorted(settings.LOGS.glob("run_*.json"), key=lambda f: f.stat().st_mtime, reverse=True):
+    logs = sorted(settings.LOGS.glob("run_*.json"), key=lambda f: f.stat().st_mtime, reverse=True)
+    if logs:   # 2026-12-18: a skipped render re-sent an old video's email; only THIS run's upload gets one
+        last = json.loads(logs[0].read_text(encoding="utf-8"))
+        if last.get("status") == "skipped" or not (last.get("youtube") or {}).get("video_id"):
+            print(f"[notify] {logs[0].name}: nothing uploaded in this run ({last.get('status')}); no review email")
+            return
+    for f in logs:
         run = json.loads(f.read_text(encoding="utf-8"))
         if (run.get("youtube") or {}).get("video_id"):
             entry = {"video_id": run["youtube"]["video_id"], "title": run.get("title", ""),

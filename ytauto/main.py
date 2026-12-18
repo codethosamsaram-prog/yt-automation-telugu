@@ -65,8 +65,12 @@ def main() -> int:
     args = ap.parse_args()
 
     log = runlog.RunLog()
-    if not args.force and not args.no_upload and (done := runlog.uploaded_today()):
-        log.event("run", f"today's video is already up ({done['video_id']}); nothing to do")
+    try:
+        topic = json.loads(Path(args.storyboard).read_text(encoding="utf-8")).get("topic")
+    except (OSError, ValueError):
+        topic = None
+    if not args.force and not args.no_upload and (done := runlog.uploaded_today(topic)):
+        log.event("run", f"this video is already up today ({done['video_id']}); nothing to do")
         log.set("status", "skipped")
         return 0
 
