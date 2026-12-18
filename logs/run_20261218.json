@@ -1,0 +1,14 @@
+{
+  "date": "20261218",
+  "started": "2026-12-18T09:42:42+05:30",
+  "events": [],
+  "status": "failed:validate",
+  "errors": [
+    {
+      "t": "2026-12-18T09:42:42+05:30",
+      "step": "validate",
+      "error": "ValueError: topic 'Lepakshi Veerabhadra Temple: the hanging pillar' is already in logs/history.json",
+      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/main.py\", line 70, in main\n    board = writer.load(args.storyboard, args.minutes, check_history=not args.force)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/writer.py\", line 460, in load\n    return validate(json.loads(path.read_text(encoding=\"utf-8\")), minutes, check_history)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/writer.py\", line 353, in validate\n    raise ValueError(\"; \".join(problems))\nValueError: topic 'Lepakshi Veerabhadra Temple: the hanging pillar' is already in logs/history.json\n"
+    }
+  ]
+}
