@@ -1,14 +1,16 @@
 {
  "board": "ramappa",
  "topic": "TEST editing arc (not a real topic)",
- "at": "20261218-1858",
- "run": "50362655559",
- "commit": "5776de84dd40fa8c87a8128dd12d0123771082c1",
- "score": 71.8,
+ "at": "20261218-2045",
+ "run": "50378358341",
+ "commit": "66f17efd09a0c1a0ff6b885767a61d13c8640a32",
+ "score": 41.0,
  "metrics": {
   "T1": {
-   "pass": true,
-   "failed": []
+   "pass": false,
+   "failed": [
+    "a_ai_images"
+   ]
   },
   "T2": {
    "pass": false,
@@ -55,14 +57,110 @@
   },
   "T11": {
    "pass": false,
-   "skipped": "no GEMINI_API_KEY or no answer"
+   "polish": 6.0,
+   "bad_frames": 5
   },
   "T12": {
    "pass": false,
-   "score": 6.0
+   "score": 7.0
   }
  },
  "gaps": [
+  {
+   "target": "T1",
+   "severity": "critical",
+   "gap": "QA check a_ai_images failed",
+   "evidence": {
+    "pass": false,
+    "made": 1,
+    "planned": 13,
+    "floor": 0.5
+   },
+   "next_step": "fix the cause in the audio/visual code, not the threshold",
+   "where": "ytauto/qa.py + the step it checks"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 0: Brick is submerged/unclear inside the water bowl.",
+   "evidence": {
+    "frame": 0,
+    "beat": 0
+   },
+   "next_step": "Adjust asset visual to clearly show a brick floating on water surface.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 8: Visual shows carved base instead of surrounding landscape mentioned.",
+   "evidence": {
+    "frame": 8,
+    "beat": 8
+   },
+   "next_step": "Use wide landscape shot of temple near hills and fields.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 11: Frame is overly dark and underexposed.",
+   "evidence": {
+    "frame": 11,
+    "beat": 11
+   },
+   "next_step": "Brighten image exposure and color grade to match series.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 13: Modern electric utility pole visible in background.",
+   "evidence": {
+    "frame": 13,
+    "beat": 13
+   },
+   "next_step": "Crop out modern background elements or use period-appropriate photo.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 15: Repeated Kakatiya arch motif for three consecutive shots.",
+   "evidence": {
+    "frame": 15,
+    "beat": 15
+   },
+   "next_step": "Replace with historic sculpture or relief representing a military commander.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "visual polish 6.0/10 (target 8+)",
+   "evidence": [
+    {
+     "frame": 0,
+     "ok": false,
+     "problem": "Brick is submerged/unclear inside the water bowl.",
+     "fix": "Adjust asset visual to clearly show a brick floating on water surface."
+    },
+    {
+     "frame": 1,
+     "ok": true,
+     "problem": "None",
+     "fix": ""
+    },
+    {
+     "frame": 2,
+     "ok": true,
+     "problem": "None",
+     "fix": ""
+    }
+   ],
+   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
+   "where": "ytauto/prompts.py, motion/"
+  },
   {
    "target": "T6",
    "severity": "high",
@@ -86,12 +184,12 @@
   {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 6.0/10: Text overlays directly on top of the main focal visual; Smaller top-line text loses contrast and clarity at small screens",
+   "gap": "thumbnail 7.0/10: The large red text 'ఇటుక?!' sits directly on top of the floating brick, obscuring the primary visual proof/hero subject; The magnifying circle cutout clutters the composition and reduces the eerie temple atmosphere, making it feel more like a science tutorial than a mystery documentary",
    "evidence": [
-    "Text overlays directly on top of the main focal visual",
-    "Smaller top-line text loses contrast and clarity at small screens"
+    "The large red text 'ఇటుక?!' sits directly on top of the floating brick, obscuring the primary visual proof/hero subject",
+    "The magnifying circle cutout clutters the composition and reduces the eerie temple atmosphere, making it feel more like a science tutorial than a mystery documentary"
    ],
-   "next_step": "Shift text to the top or side to keep the floating brick visible, and simplify font outlines for clarity.",
+   "next_step": "Move the floating brick bowl higher or reposition the text to the top corners so the floating brick in water is unobstructed, and replace the sterile zoom-in circle with an eerie glowing effect or an ancient temple silhouette to heighten suspense.",
    "where": "ytauto/editor.py thumbnail(), CLAUDE.md rule 7"
   },
   {
@@ -108,8 +206,8 @@
   }
  ],
  "next_steps": [
-  "start the clip worker earlier (queue scripts days ahead), check Kaggle quota, lower steps/frames to fit 30 GPU h/week",
-  "adjust word count / beats in the writer rules (CLAUDE.md), or pause caps in build",
-  "Shift text to the top or side to keep the floating brick visible, and simplify font outlines for clarity."
+  "fix the cause in the audio/visual code, not the threshold",
+  "Adjust asset visual to clearly show a brick floating on water surface.",
+  "Use wide landscape shot of temple near hills and fields."
  ]
 }
