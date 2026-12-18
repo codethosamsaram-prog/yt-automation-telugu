@@ -161,6 +161,9 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
    `data/pending_clips/` and pending-render.yml starts it once the free Kaggle worker catches up (after 48 h it renders
    with what exists). Free Kaggle time makes ~5 full-clip videos a week, so a day without a video is expected; keep the
    queue at 4+ scripts so their clips are made days ahead. Never add paid GPUs or other people's Kaggle accounts.
+   **Modal (owner 2026-12-18, his own $30/month free credit):** `.github/workflows/modalclips.yml` makes up to 10 pending clips
+   every 2 h on a Modal L40S (`gpu_worker/modal_clips.py`, ~97 s and ~Rs 5.5 a clip), stopping at $25 a month
+   (`data/modal_ledger.json`); his Modal usage limit is $30 with a $0.10 spend limit. Never raise those caps.
 3b. **Shorts-first growth** (owner 2026-12-16): write 4 `shorts` per board (missing ones are auto-cut around reveals);
    after "Yes, publish" they go public one a day at 18:00 IST. Every board may set `"comment"`: one Telugu question
    the channel posts under the video (default question otherwise). Videos join their category playlist automatically.

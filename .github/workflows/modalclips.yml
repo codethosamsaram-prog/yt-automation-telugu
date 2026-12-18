@@ -1,0 +1,45 @@
+# Modal clip worker (owner 2026-12-18: "modal.com has $30 credit, use it"). Every 2 h: make up to MAX pending clips on
+# a Modal L40S (~97 s and ~Rs 5.5 a clip, tested 2026-12-18) and upload them to the clip store. Spend is capped three
+# ways: Modal usage limit $30 + spend limit $0.10 (owner set them), and data/modal_ledger.json stops at
+# MODAL_BUDGET_USD ($25) a month. No GitHub credential goes to Modal: this job uploads with github.token.
+name: modal-clips
+
+on:
+  schedule:
+    - cron: "7 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      max_clips: { description: "clips this run", default: "10" }
+      gpu: { description: "Modal GPU", default: "L40S" }
+
+concurrency: { group: modal-clips, cancel-in-progress: false }
+
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions: { contents: write }
+    env:
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      MODAL_BUDGET_USD: ${{ vars.MODAL_BUDGET_USD || '25' }}
+      CLIP_GH_TOKEN: ${{ github.token }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Skip without Modal keys
+        id: k
+        run: '[ -n "$MODAL_TOKEN_ID" ] && echo "ok=1" >> "$GITHUB_OUTPUT" || echo "no MODAL_TOKEN_ID secret: nothing to do"'
+      - if: steps.k.outputs.ok == '1'
+        uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - if: steps.k.outputs.ok == '1'
+        run: pip install -q -r requirements.txt modal
+      - if: steps.k.outputs.ok == '1'
+        run: python -m modal run gpu_worker/modal_clips.py --max-clips "${{ github.event.inputs.max_clips || '10' }}" --gpu "${{ github.event.inputs.gpu || 'L40S' }}"
+      - name: Save the spend ledger
+        if: always() && steps.k.outputs.ok == '1'
+        run: |
+          git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
+          [ -e data/modal_ledger.json ] && git add data/modal_ledger.json
+          git commit -qm "chore(modal): clip ledger" && git pull -q --rebase && git push -q || true
