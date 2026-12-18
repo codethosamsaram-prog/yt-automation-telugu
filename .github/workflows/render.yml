@@ -144,6 +144,8 @@ jobs:
           [ -n "$MINUTES" ] && ARGS="$ARGS --minutes $MINUTES"
           [ "$UPLOAD" != "true" ] && ARGS="$ARGS --no-upload"
           [ "$FORCE" = "true" ] && ARGS="$ARGS --force"
+          # a held board marked "rerender" (e.g. Lepakshi 2026-12-18: lengthened after its first private upload)
+          [ "${{ steps.gate.outputs.rerender }}" = "1" ] && [ "$FORCE" != "true" ] && ARGS="$ARGS --force"
           python -m ytauto.main $ARGS
 
       # owner 2026-12-16: the critic scores every render against EXPECTED_OUTPUT.md -> logs/critic/latest.json,

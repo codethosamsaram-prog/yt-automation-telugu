@@ -74,6 +74,9 @@ def _hold_file(board_path) -> Path:
     return HOLD / f"{Path(board_path).stem}.json"
 
 
+RERENDER = False   # set by gate(): the hold file asked to re-render a topic already in logs/history.json
+
+
 def gate(board_path: str) -> bool:
     """True = render now. False = held (data/pending_clips/<stem>.json written for pending-render)."""
     if os.getenv("FORCE") == "true" or os.getenv("CLIP_GATE", "on") == "off":
@@ -86,9 +89,12 @@ def gate(board_path: str) -> bool:
         return True
     p = 100.0 if want == 0 else 100.0 * have / want
     hf = _hold_file(board_path)
-    since = time.time()
+    since, rerender = time.time(), False
     if hf.exists():
-        since = json.loads(hf.read_text(encoding="utf-8")).get("since", since)
+        held = json.loads(hf.read_text(encoding="utf-8"))
+        since, rerender = held.get("since", since), bool(held.get("rerender"))
+    global RERENDER
+    RERENDER = rerender
     waited_h = (time.time() - since) / 3600
     print(f"{board_path}: {have}/{want} clips ({p:.0f}%), need {READY_PCT:.0f}%; held {waited_h:.1f} h so far")
     if p >= READY_PCT or waited_h >= GIVE_UP_H:
@@ -98,7 +104,8 @@ def gate(board_path: str) -> bool:
         return True
     HOLD.mkdir(parents=True, exist_ok=True)
     hf.write_text(json.dumps({"storyboard": Path(board_path).as_posix(), "since": since,
-                              "clips": f"{have}/{want}"}) + "\n", encoding="utf-8")
+                              "clips": f"{have}/{want}", **({"rerender": True} if rerender else {})}) + "\n",
+                  encoding="utf-8")
     return False
 
 
@@ -115,7 +122,7 @@ def main(argv: list[str]) -> int:
         go = gate(argv[1])
         if os.getenv("GITHUB_OUTPUT"):
             with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
-                f.write(f"go={'1' if go else '0'}\n")
+                f.write(f"go={'1' if go else '0'}\nrerender={'1' if go and RERENDER else '0'}\n")
         return 0
     print(__doc__)
     return 2
