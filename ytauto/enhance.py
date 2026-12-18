@@ -104,7 +104,8 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
     pool = [x for x in pool if (x[0], x[1]) not in board.get("_enhance_used", set())]
 
     def ai_still(sh: dict) -> bool:        # a plain AI still: no clip, no real photo, no evidence inset
-        return not (sh.get("search") or sh.get("clip") or sh.get("video") or sh.get("hero") or sh.get("inset"))
+        return not (sh.get("search") or sh.get("clip") or sh.get("video") or sh.get("hero") or sh.get("inset")
+                    or sh.get("label") or sh.get("quote"))     # never drop a keyword label (signaling, critic T9)
     # 1-shot beats get a real photo as a 2nd shot; 2-shot beats get their 2nd AI still REPLACED (owner 2026-12-18:
     # more real photos; it also saves the free AI image quota)
     cands = [i for i, b in enumerate(beats)

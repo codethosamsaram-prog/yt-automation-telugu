@@ -1,0 +1,33 @@
+# Editing research (owner 2026-12-18: "editing should be peak... search all research papers")
+
+What the research says, what we changed because of it, and what is only practitioner advice. Every change below is
+deterministic code (no per-video manual work). Strength: **study** = peer-reviewed / large dataset; **advice** =
+creator/vendor guides (no controlled evidence; used only where it agrees with the studies).
+
+## Applied (2026-12-18)
+
+| Finding | Source | Strength | What the pipeline does now |
+|---|---|---|---|
+| Pace follows the story: motion falls through the setup and rises at the climax; the image darkens across the development and brightens across the climax | Cutting 2016, "The evolution of pace in popular movies", Cognitive Research 1:30 (180 films, 1930-2015); Cutting 2016, "Narrative theory and the dynamics of popular movies", Psychon Bull Rev | study | `motion_engine._arc`: every scene gets `energy` (camera move 0.8-1.4) and `tone` (brightness 0.92-1.06) by its position in the narration, peaking on the last reveal at 60-92 %. Remotion: `components/arc.ts`, `ParallaxPhoto`, `SceneView` |
+| Neighbouring shots are correlated in length (1/f), like human attention; not random, not uniform | Cutting, DeLong & Nothelfer 2010, Psychological Science (150 films) | study | the arc is a smooth curve, so neighbouring scenes move alike; cuts already land on the narration's pauses (`build._story`) |
+| Tense music alone creates suspense and the highest arousal (skin conductance) | Bente et al. 2022, Humanities & Social Sciences Communications 9:1461 | study | music drops to 20 % over the 0.7 s before each reveal (under the riser), back with the hit: `Documentary.tsx revealDip` |
+| A pause placed before key information raised recall; ~450 ms pauses helped comprehension; overall speech rate barely mattered | arXiv 2404.19119 (2024); ARELE 27 (2016); child cued-recall r = .34 for pause duration vs -.02 for speech rate (PMC12704921) | study (mixed) | 0.45 s of silence before every reveal line (`build.py`, the line before the reveal holds longer) |
+| Signaling (on-screen cues for the key information) improves retention, g ≈ 0.53 (103 studies) | Schneider, Beege, Nebel & Rey 2018, Educational Research Review 23; Alpizar et al. 2020 (d = .38, stronger when paired with visuals) | study | keyword `label`s kept: `enhance` never replaces a labelled/quoted shot; writer asks for a label on 1 beat in 3 |
+| Proof on screen keeps viewers (the "here's the evidence" beat) and graphics every 5-9 beats | critic T5/T8 measurements on our renders | own data | `enhance.evidence_scenes`: every run over 9 beats without a graphic gets a document scene with the claims table's verbatim strong-source quote |
+| Curiosity (an information gap) activates reward circuitry and improves memory, most for surprising answers; it peaks at moderate confidence | Kang et al. 2009, "The Wick in the Candle of Learning", Psychological Science | study | already in the script rules: a question label ("...?") before each reveal, chapters open on a mini-question; the thumbnail asks, beats 0-3 repeat the question |
+
+## Checked and NOT applied
+
+- **Faces in thumbnails**: the large dataset (1of10, 300k+ viral videos, 2025) found faces vs no faces perform about
+  the same on average; the big CTR lifts come from small vendor studies. We keep a face only when the story moment has
+  one (shock/awe), never a stock reaction face.
+- **"Cut every 3-7 s / interrupt every 30-60 s"**: practitioner advice without controlled evidence. Our measured
+  median shot is ~2.6 s (critic T3) and graphics every 5-9 beats, so we already sit inside it.
+- **Short videos engage more** (Guo, Kim & Rubin 2014, 6.9 M MOOC sessions: 1-3 min peak): education MOOCs, not
+  entertainment documentaries; the owner's 10+ min rule stands.
+
+## Next candidates (to measure with critic + YouTube retention before adopting)
+
+- Shot length shaped by the same arc (shorter at the climax), within the word-aligned cuts.
+- Most Replayed heatmap (YTMR500, arXiv 2309.06102) once our videos pass ~50k views: find the replayed moments and
+  copy their pattern.

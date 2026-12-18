@@ -291,6 +291,12 @@ def build(script_path: Path) -> Path:
         # breath after the line: 0.35 s for a recorded take; a synthetic line flows straight on (owner 2026-12-18:
         # "continuous like famous YouTubers"): gap to the next line = T (0.3 s) + its ~0.08 s of kept edges
         breath = (0.0 if raw.get("take") and human_voice.is_tts(raw["take"]) else 0.35) if raw.get("narration") else 0
+        # a held breath before every reveal line (owner 2026-12-18 "editing should be peak"): a correctly placed pause
+        # before key information raised recall (arXiv 2404.19119); ~450 ms pauses helped comprehension (ARELE 2016).
+        # It lands with the music drop of Documentary.tsx revealDip, so the reveal's first word comes out of silence.
+        nxt = script["scenes"][i + 1] if i + 1 < len(script["scenes"]) else {}
+        if raw.get("narration") and nxt.get("reveal") and nxt.get("narration"):
+            breath += 0.45
         frames = t_in + math.ceil((dur + breath) * FPS) + T
         if s["type"] == "story":
             pauses = _pauses(PUBLIC / s["voice"]) if raw.get("take") and s.get("voice") else None
