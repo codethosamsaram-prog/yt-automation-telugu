@@ -2,6 +2,9 @@
 
 Queued script (owner 2026-12-18: daily automatic release; the Kaggle GPU makes its clips ahead):
     python3.13 research/build_richest_board.py [queue_order]
+    python3.13 research/audits/trim_clips_10.py        # 10 clips, 4 hero (owner 2026-12-18 evening)
+    python3.13 research/audits/extend_richest.py       # +29 beats to 1,307 words for the Kiran voice (2026-12-18)
+A rebuild must run all three in this order: the trim and the extension edit the built board in place.
 
 PROOF FIRST (owner 2026-12-01). Every number and name below was taken from a page opened in the writing session
 (2026-12-18) and is listed in `claims` with its exact quote. britannica.com, worldhistory.org, unesco.org,

@@ -138,6 +138,18 @@
   {
    "title": "Forbes World's Billionaires 2025 (Forbes Australia)",
    "url": "https://www.forbes.com.au/?p=134235"
+  },
+  {
+   "title": "Res Gestae Divi Augusti, Loeb text on LacusCurtius (uchicago.edu)",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Augustus/Res_Gestae/4*.html"
+  },
+  {
+   "title": "Hwui Li, The Life of Hiuen-Tsiang, tr. S. Beal (1911), archive.org",
+   "url": "https://archive.org/download/b28983841/b28983841_djvu.txt"
+  },
+  {
+   "title": "Domingo Paes in R. Sewell, A Forgotten Empire (1900), archive.org",
+   "url": "https://archive.org/download/forgottenempire00robe/forgottenempire00robe_djvu.txt"
   }
  ],
  "music_mood": "mystery",
@@ -151,10 +163,10 @@
    "beats": [
     0,
     2,
-    66,
-    68,
-    70,
-    71
+    82,
+    84,
+    88,
+    89
    ],
    "status": "fact",
    "sources": [
@@ -166,7 +178,7 @@
   {
    "claim": "Al-Umari: Mansa Musa gave every court emir and royal office-holder a load of gold.",
    "beats": [
-    68
+    84
    ],
    "status": "fact",
    "sources": [
@@ -178,7 +190,7 @@
   {
    "claim": "Al-Umari: Mansa Musa at first refused to go up to the Citadel to meet the sultan, saying he came only for the Pilgrimage.",
    "beats": [
-    69
+    85
    ],
    "status": "fact",
    "sources": [
@@ -190,9 +202,9 @@
   {
    "claim": "Augustus says in the Res Gestae that he gave 170 million sesterces from his own patrimony to the military treasury.",
    "beats": [
-    10,
     11,
-    12
+    12,
+    13
    ],
    "status": "fact",
    "sources": [
@@ -204,8 +216,8 @@
   {
    "claim": "Augustus added Egypt to Roman rule and kept it under his control; senators could not enter it without his permission.",
    "beats": [
-    13,
-    14
+    16,
+    17
    ],
    "status": "fact",
    "sources": [
@@ -217,8 +229,8 @@
   {
    "claim": "Philostratus tells that Herodes Atticus' father found a vast treasure in his house (told as a story).",
    "beats": [
-    16,
-    17
+    19,
+    20
    ],
    "status": "legend",
    "sources": [
@@ -229,8 +241,8 @@
   {
    "claim": "Herodes Atticus built the white-marble Panathenaic stadium in Athens, finished within four years.",
    "beats": [
-    15,
-    18
+    18,
+    23
    ],
    "status": "fact",
    "sources": [
@@ -242,7 +254,7 @@
   {
    "claim": "Herodes built the Odeon in Athens in memory of his dead wife Regilla, roofed with cedar.",
    "beats": [
-    19
+    24
    ],
    "status": "fact",
    "sources": [
@@ -254,10 +266,10 @@
   {
    "claim": "In the third-century crisis Roman silver coins were debased until a radiate of Claudius II (268-270) was almost pure copper; the army's pay needs drove it.",
    "beats": [
-    20,
-    21,
-    22,
-    23
+    27,
+    28,
+    29,
+    30
    ],
    "status": "fact",
    "sources": [
@@ -269,8 +281,8 @@
   {
    "claim": "Constantine's gold solidus was struck at 72 to the Roman pound.",
    "beats": [
-    24,
-    25
+    31,
+    32
    ],
    "status": "fact",
    "sources": [
@@ -282,12 +294,12 @@
   {
    "claim": "Faxian (in India c. 399-414, the Gupta age) found Magadha's people rich and prosperous, with houses giving charity and medicines, and a king who fined rather than executed.",
    "beats": [
-    26,
-    27,
-    28,
-    29,
-    30,
-    31
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
    ],
    "status": "fact",
    "sources": [
@@ -299,8 +311,8 @@
   {
    "claim": "Procopius' Secret History says Anastasius left a full treasury of gold and Justinian spent all of it.",
    "beats": [
-    33,
-    34
+    40,
+    41
    ],
    "status": "fact",
    "sources": [
@@ -312,8 +324,8 @@
   {
    "claim": "Justinian's Hagia Sophia was built 532-537 and dedicated in 537.",
    "beats": [
-    35,
-    36
+    42,
+    43
    ],
    "status": "fact",
    "sources": [
@@ -326,11 +338,11 @@
    "claim": "Xuanzang records that Harsha (Siladitya) gave away the accumulated wealth of five years in one day at Prayag, even his jewels and diadem.",
    "beats": [
     1,
-    37,
-    38,
-    39,
-    40,
-    41
+    44,
+    45,
+    46,
+    47,
+    48
    ],
    "status": "fact",
    "sources": [
@@ -342,9 +354,9 @@
   {
    "claim": "Einhard: Harun ('Aaron, King of the Persians') ruled almost all the East except India and sent Charlemagne the only elephant he had.",
    "beats": [
-    43,
-    44,
-    45
+    54,
+    55,
+    56
    ],
    "status": "fact",
    "sources": [
@@ -356,9 +368,9 @@
   {
    "claim": "Sulaiman (851 AD) lists four great kings of the world: the Caliph, the emperor of China, the king of the Greeks/Romans, and the Balhara, the most eminent prince of India.",
    "beats": [
-    46,
-    47,
-    48
+    58,
+    59,
+    60
    ],
    "status": "fact",
    "sources": [
@@ -370,7 +382,7 @@
   {
    "claim": "Which dynasty the Balhara was is disputed (older scholars proposed Ballabhi; his capital is called Mankir).",
    "beats": [
-    49
+    61
    ],
    "status": "disputed",
    "sources": [
@@ -382,8 +394,8 @@
   {
    "claim": "Rajaraja Chola I's Brihadisvara temple at Thanjavur was completed around 1010, in his 25th regnal year (so his reign began in the late 10th century).",
    "beats": [
-    50,
-    51
+    62,
+    63
    ],
    "status": "fact",
    "sources": [
@@ -396,8 +408,8 @@
   {
    "claim": "Rajaraja's inscription orders the gifts of himself, his elder sister and his queens to be engraved on the temple, listing gold vessels and jewels by weight.",
    "beats": [
-    52,
-    53
+    64,
+    65
    ],
    "status": "fact",
    "sources": [
@@ -409,9 +421,9 @@
   {
    "claim": "Psellos says Basil II's treasury reached 200,000 talents, including wealth taken from defeated enemies.",
    "beats": [
-    54,
-    55,
-    56
+    66,
+    67,
+    68
    ],
    "status": "fact",
    "sources": [
@@ -423,9 +435,9 @@
   {
    "claim": "Angkor Wat was built under the Khmer king Suryavarman II in the 12th century as a temple of Vishnu and is one of the largest religious monuments ever built.",
    "beats": [
-    57,
-    58,
-    59
+    72,
+    73,
+    74
    ],
    "status": "fact",
    "sources": [
@@ -437,7 +449,7 @@
   {
    "claim": "The Mongol Empire was the largest contiguous land empire in history.",
    "beats": [
-    61
+    76
    ],
    "status": "fact",
    "sources": [
@@ -449,9 +461,9 @@
   {
    "claim": "Marco Polo describes Kublai Khan's paper money made from mulberry bark, saying he has the Secret of Alchemy.",
    "beats": [
-    60,
-    62,
-    63
+    75,
+    77,
+    78
    ],
    "status": "fact",
    "sources": [
@@ -463,11 +475,11 @@
   {
    "claim": "Abdur Razzaq (1443) wrote that the eye had never seen a city like Vijayanagara, with seven citadels, that the palace had cells filled with bullion, and that even bazaar artisans wore pearls and jewelled rings.",
    "beats": [
-    72,
-    73,
-    74,
-    75,
-    76
+    91,
+    92,
+    93,
+    94,
+    95
    ],
    "status": "fact",
    "sources": [
@@ -479,10 +491,10 @@
   {
    "claim": "Charles V's 1519 election cost loans of over 850,000 florins, of which Jakob Fugger's firm lent 543,000; without the Fugger cash the electors would not have chosen him.",
    "beats": [
-    77,
-    78,
-    79,
-    80
+    99,
+    100,
+    101,
+    102
    ],
    "status": "fact",
    "sources": [
@@ -495,10 +507,10 @@
   {
    "claim": "Tavernier, who saw Shah Jahan's Peacock Throne, counted about 108 large rubies on it; Nadir Shah carried the throne away from Delhi in 1739.",
    "beats": [
-    81,
-    82,
-    83,
-    84
+    106,
+    107,
+    108,
+    111
    ],
    "status": "fact",
    "sources": [
@@ -511,10 +523,10 @@
   {
    "claim": "Fateh Chand received the hereditary title Jagat Seth in 1722; the house was called the Rothschilds of India, compared with the Bank of England, and Orme called it the wealthiest in the Mughal Empire.",
    "beats": [
-    85,
-    86,
-    87,
-    88
+    112,
+    113,
+    114,
+    115
    ],
    "status": "fact",
    "sources": [
@@ -526,9 +538,9 @@
   {
    "claim": "Cornelius Vanderbilt died in 1877 leaving an estimated $100 million, the largest US fortune then; he gave $1 million to found Vanderbilt University.",
    "beats": [
-    89,
-    90,
-    91
+    118,
+    119,
+    120
    ],
    "status": "fact",
    "sources": [
@@ -541,8 +553,8 @@
   {
    "claim": "Newspapers in 1916 announced John D. Rockefeller of Standard Oil as the world's first billionaire.",
    "beats": [
-    92,
-    93
+    121,
+    122
    ],
    "status": "fact",
    "sources": [
@@ -555,11 +567,11 @@
    "claim": "TIME (22 Feb 1937) called the Nizam of Hyderabad, Mir Osman Ali Khan, 'The Richest Man in the World', put his jewels at about $150 million, and noted press stories of his care with money.",
    "beats": [
     5,
-    95,
-    96,
-    97,
-    98,
-    99
+    124,
+    125,
+    126,
+    127,
+    128
    ],
    "status": "fact",
    "sources": [
@@ -571,7 +583,7 @@
   {
    "claim": "On Forbes' 2025 World's Billionaires list Elon Musk was number one (net worths as of 7 March 2025).",
    "beats": [
-    100
+    129
    ],
    "status": "fact",
    "sources": [
@@ -579,6 +591,197 @@
     "https://www.opb.org/article/2025/04/01/forbes-unveils-the-2025-billionaires-list-here-are-the-top-10/"
    ],
    "quote": "Elon Musk remains number one on the Billionaires List. ... NET WORTHS ARE AS OF MARCH 7, 2025 1. Elon Musk (Forbes)"
+  },
+  {
+   "claim": "Augustus' Res Gestae was engraved on two bronze pillars set up in Rome (before his Mausoleum).",
+   "status": "fact",
+   "sources": [
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Augustus/Res_Gestae/1*.html",
+    "http://classics.mit.edu/Augustus/deeds.html"
+   ],
+   "quote": "as engraved upon two bronze columns which have been set up in Rome.",
+   "beats": [
+    10
+   ]
+  },
+  {
+   "claim": "Res Gestae 17 and 20: four times Augustus aided the treasury with his own money, 150 million sesterces; in his sixth consulship he rebuilt 82 temples.",
+   "status": "fact",
+   "sources": [
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Augustus/Res_Gestae/4*.html",
+    "http://classics.mit.edu/Augustus/deeds.html"
+   ],
+   "quote": "Four times I aided the public treasury with my own money, paying out in this manner to those in charge of the treasury one hundred and fifty million sesterces. / I rebuilt in the city eighty-two temples of the gods",
+   "beats": [
+    14,
+    15
+   ]
+  },
+  {
+   "claim": "Philostratus: when Atticus wrote that the treasure was beyond his station, Nerva replied 'Then misuse your windfall, for it is yours.'",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/stream/philostratuseuna00phil/philostratuseuna00phil_djvu.txt"
+   ],
+   "quote": "But Atticus did not abandon his caution and wrote that the extent of the treasure was beyond his station. \"Then misuse your windfall,\" replied the Emperor",
+   "beats": [
+    21,
+    22
+   ]
+  },
+  {
+   "claim": "Philostratus: Atticus' will left every Athenian citizen a mina a year, but Herodes set old family debts against it and some got little or nothing.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/stream/philostratuseuna00phil/philostratuseuna00phil_djvu.txt"
+   ],
+   "quote": "His will, moreover, in which he bequeathed to the people of Athens a mina annually for every citizen ... some received payment of only a small sum, others nothing at all",
+   "beats": [
+    25,
+    26
+   ]
+  },
+  {
+   "claim": "Harsha's Prayag distribution (644) lasted seventy-five days; 10,000 Buddhist monks each received 100 pieces of gold, a pearl and a cotton garment.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/download/b28983841/b28983841_djvu.txt",
+    "https://ibiblio.org/britishraj/Jackson2/chapter13.html"
+   ],
+   "quote": "10,000 of the religious community, arranged in a hundred ranks. Each received 100 pieces of gold, one pearl, one cotton garment",
+   "beats": [
+    49,
+    50
+   ]
+  },
+  {
+   "claim": "Having given everything away, Harsha begged an ordinary second-hand garment from his sister and rejoiced that his treasure went to religious merit.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/download/b28983841/b28983841_djvu.txt",
+    "https://ibiblio.org/britishraj/Jackson2/chapter13.html"
+   ],
+   "quote": "All being given away, he begged from his sister an ordinary second-hand garment, and having put it on he paid worship to the Buddhas of the ten regions",
+   "beats": [
+    51,
+    52
+   ]
+  },
+  {
+   "claim": "Einhard: Harun sent Charlemagne magnificent gifts, stuffs, perfumes and other rich products of the East.",
+   "status": "fact",
+   "sources": [
+    "https://sourcebooks.fordham.edu/basis/einhard.asp",
+    "https://archive.org/download/lifeofcharlemagn001594mbp/lifeofcharlemagn001594mbp_djvu.txt"
+   ],
+   "quote": "he dispatched his ambassadors with them, and sent magnificent gifts, besides stuffs, perfumes, and other rich products of the Eastern lands.",
+   "beats": [
+    57
+   ]
+  },
+  {
+   "claim": "Psellus: Basil II had spiral galleries dug underground for his treasure, hid pearls and gems there, and wore a plain dark purple robe.",
+   "status": "fact",
+   "sources": [
+    "https://sourcebooks.fordham.edu/basis/psellus-chrono01.asp",
+    "https://archive.org/download/michael-psellus-chronographia/Michael_Psellus_Chronographia_djvu.txt"
+   ],
+   "quote": "he had spiral galleries dug underground, after the Egyptian style, and there he kept safe a considerable proportion of his treasures.",
+   "beats": [
+    69,
+    70,
+    71
+   ]
+  },
+  {
+   "claim": "Marco Polo: nobody in Kublai's realm dared refuse the paper money, on pain of death.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/stream/bookofsermarcopo01polo_0/bookofsermarcopo01polo_0_djvu.txt",
+    "https://www.gutenberg.org/cache/epub/10636/pg10636.txt"
+   ],
+   "quote": "And nobody, however important he may think himself, dares to refuse them on pain of death.",
+   "beats": [
+    79
+   ]
+  },
+  {
+   "claim": "Al-Umari: told to kiss the ground before the sultan, Mansa Musa refused, then said 'I make obeisance to God who created me!' and prostrated.",
+   "status": "fact",
+   "sources": [
+    "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_mali",
+    "https://www.digitalhistory.uh.edu/active_learning/explorations/1492/mansa_musa_visit.cfm"
+   ],
+   "quote": "When we came in the sultan's presence we said to him: 'Kiss the ground!' but he refused outright saying: 'How may this be?' ... he said: 'I make obeisance to God who created me!' then he prostrated himself",
+   "beats": [
+    86,
+    87
+   ]
+  },
+  {
+   "claim": "Al-Umari: the gold mithqal had not gone below 25 dirhams; after 1324 it did not exceed 22 dirhams or less.",
+   "status": "fact",
+   "sources": [
+    "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_mali",
+    "https://www.digitalhistory.uh.edu/active_learning/explorations/1492/mansa_musa_visit.cfm"
+   ],
+   "quote": "The mithqal did not go below 25 dirhams and was generally above, but from that time its value fell ... The mithqal does not exceed 22 dirhams or less.",
+   "beats": [
+    90
+   ]
+  },
+  {
+   "claim": "Domingo Paes (c. 1520) said Vijayanagara seemed as large as Rome, crowded with people and elephants, 'the best provided city in the world'.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/download/forgottenempire00robe/forgottenempire00robe_djvu.txt",
+    "https://www.gutenberg.org/cache/epub/3310/pg3310.txt"
+   ],
+   "quote": "What I saw from thence seemed to me as large as Rome, and very beautiful to the sight ... This is the best provided city in the world",
+   "beats": [
+    96,
+    97,
+    98
+   ]
+  },
+  {
+   "claim": "In 1523 Jakob Fugger wrote to Charles V asking for repayment: 'It is well known that Your Imperial Majesty could not have gained the Roman Crown save with mine aid.'",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/download/capitalandfinanc037633mbp/capitalandfinanc037633mbp_djvu.txt",
+    "https://fhmagazine.org/financial-history-issue-114-summer-2015/0717636001440076157/p22"
+   ],
+   "quote": "It is well known that Your Imperial Majesty could not have gained the Roman Crown save with mine aid",
+   "beats": [
+    103,
+    104,
+    105
+   ]
+  },
+  {
+   "claim": "Tavernier was told by the keepers of the jewel accounts that the throne cost 107,000 lakhs (his editor reads 107,000,000) rupees; Bernier said 4 crores: estimates only.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/download/dli.ernet.381/381-Travels%20in%20India%20by%20Jean-baptiste%20Tavernier_djvu.txt"
+   ],
+   "quote": "those who keep the accounts of the King's jewels, and of the cost of this great work, have assured me that it amounts to 107,000 lakhs of rupees ... Bernier says 4 crores of rupees",
+   "beats": [
+    109,
+    110
+   ]
+  },
+  {
+   "claim": "Fateh Chand's house had the sole use of the Murshidabad mint (Calcutta Council: no other shroff dared coin a rupee's worth of silver).",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/download/dli.bengal.10689.12736/10689.12736_djvu.txt",
+    "https://en.banglapedia.org/index.php/Jagat_Sheth_Family"
+   ],
+   "quote": "he alone having the sole use of the mint, nor dare any other shroff buy or coin a rupee's worth of silver",
+   "beats": [
+    116,
+    117
+   ]
   }
  ],
  "beats": [
@@ -845,6 +1048,31 @@
    ]
   },
   {
+   "narration": "ఆ శాసనాన్ని రెండు కంచు స్తంభాల మీద చెక్కించి... రోమ్‌లో నిలబెట్టారు.",
+   "narration_roman": "Aa shaasanaanni rendu kanchu sthambhaala meedha chekkinchi... Romlo nilabettaaru.",
+   "chapter": 1,
+   "search": "Monumentum Ancyranum",
+   "visual_type": "ai_image",
+   "visual": "two tall bronze pillars engraved with Latin text before a round marble tomb",
+   "shots": [
+    {
+     "still": {
+      "subject": "two tall bronze pillars covered in engraved lines of Latin letters, standing before a huge round marble tomb",
+      "moment": "citizens stopping to read the emperor's own account",
+      "people": "Roman citizens in white togas and tunics, seen from behind",
+      "setting": "1st-century Rome: white marble temples with Corinthian columns, the Forum, red tiled roofs, bronze statues, Roman soldiers' standards",
+      "weather": "clear weather, deep blue sky",
+      "light": "warm golden oil-lamp light only, deep shadows",
+      "camera": "low-angle wide shot, 24 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "green-gold bronze, carved letters too small to read, cypress trees, marble steps",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face, readable text, readable text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
    "narration": "అందులో ఒక లెక్క ఉంది. తన సొంత ఆస్తి నుంచి సైన్యానికి ఇచ్చిన డబ్బు.",
    "narration_roman": "Andhulo oka lekka undhi. Thana sontha aasthi nunchi sainyaaniki icchina dabbu.",
    "chapter": 1,
@@ -917,6 +1145,62 @@
      "motion": "zoom_in"
     }
    ]
+  },
+  {
+   "narration": "అంతేకాదు... నాలుగుసార్లు ప్రభుత్వ ఖజానాకే తన సొంత డబ్బు ఇచ్చాడు.",
+   "narration_roman": "Anthekaadhu... naalugusaarlu prabhuthva khajaanaake thana sontha dabbu ichchaadu.",
+   "chapter": 1,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "an emperor's servants carrying chests of coins into a state treasury",
+   "shots": [
+    {
+     "still": {
+      "subject": "servants carrying heavy iron-bound chests of silver coins up the steps of a Roman temple treasury",
+      "moment": "the chests opened before officials",
+      "people": "Roman treasury officials in togas, slaves in plain tunics, faces in shadow",
+      "setting": "a Roman treasury vault under a marble temple: stacked wooden chests, sacks of silver and gold coins, wax tablets with accounts, oil lamps",
+      "weather": "clear weather, deep blue sky",
+      "light": "warm golden oil-lamp light only, deep shadows",
+      "camera": "medium-wide shot, 35 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "silver coins spilling, wax tablets, marble columns, guards with spears",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "మొత్తం నూట యాభై మిలియన్ సెస్టర్సెస్... ఒకే ఏడాదిలో ఎనభై రెండు గుడులు కూడా మళ్లీ కట్టించాడు!",
+   "narration_roman": "Mottham noota yaabhai million sestertses... oke edaadhilo enabhai rendu gudulu kooda malli kattinchaadu!",
+   "chapter": 1,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "checklist: what Augustus paid from his own purse",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "అగస్టస్ సొంత డబ్బుతో",
+     "items": [
+      {
+       "text": "సైన్యానికి: 170 మిలియన్",
+       "ok": true,
+       "at": 0.8
+      },
+      {
+       "text": "ఖజానాకు: 150 మిలియన్",
+       "ok": true,
+       "at": 2.2
+      },
+      {
+       "text": "82 గుడులు మళ్లీ కట్టడం",
+       "ok": true,
+       "at": 4.2
+      }
+     ]
+    }
+   }
   },
   {
    "narration": "ఈజిప్ట్‌ను రోమ్‌లో కలిపింది ఆయనే. ఆ ధాన్యపు దేశం ఆయన చేతుల్లోనే ఉంది.",
@@ -1076,6 +1360,54 @@
    ]
   },
   {
+   "narration": "కానీ అటికస్ భయపడ్డాడు... ఇది నా స్థాయికి మించిన నిధి అని మళ్లీ రాశాడట.",
+   "narration_roman": "Kaani Atticus bhayapaddaadu... idhi naa sthaayiki minchina nidhi ani malli raashaadata.",
+   "chapter": 1,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "a worried man writing a second letter by lamplight",
+   "shots": [
+    {
+     "still": {
+      "subject": "a worried Greek nobleman writing a second letter on a wax tablet by an oil lamp, gold glinting in the dark behind him",
+      "moment": "he hesitates before sealing it",
+      "people": "a Greek nobleman in his 50s in a white himation, face half in shadow",
+      "setting": "a 1st-century house in Athens",
+      "weather": "clear weather, deep blue sky",
+      "light": "warm golden oil-lamp light only, deep shadows",
+      "camera": "medium close shot, 50 mm lens",
+      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+      "details": "a stylus, a wax tablet, a seal ring, a half-open chest of gold",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face, readable text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "కథ ప్రకారం చక్రవర్తి జవాబు... అయితే దుర్వినియోగం చేసుకో! అది నీ అదృష్టం!",
+   "narration_roman": "Katha prakaaram chakravarthi javaabu... aithe dhurviniyogam chesuko! Adhi nee adhrushtam!",
+   "chapter": 1,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "quote card: Philostratus on Nerva's reply",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Philostratus, Lives of the Sophists II.1",
+     "source": "Philostratus, tr. W.C. Wright (Loeb, 1922), archive.org",
+     "headline": "'దుర్వినియోగం చేసుకో!'",
+     "paragraphs": [
+      "To which the Emperor (Nerva at that time was on the throne) replied: \"Use what you have found.\"",
+      "\"Then misuse your windfall,\" replied the Emperor"
+     ],
+     "highlight": [
+      "\"Then misuse your windfall,\" replied the Emperor"
+     ]
+    }
+   }
+  },
+  {
    "narration": "ఆ డబ్బుతో ఏథెన్స్‌లో పాలరాతి స్టేడియం కట్టించాడు... కేవలం నాలుగేళ్లలో!",
    "narration_roman": "Aa dabbutho Athens lo paalaraathi stadium kattinchaadu... kevalam naalugellalo!",
    "chapter": 1,
@@ -1120,6 +1452,56 @@
      "search": "Odeon of Herodes Atticus",
      "pick": 2,
      "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "తన వీలునామాలో... ప్రతి ఏథెన్స్ పౌరుడికీ ఏటా ఒక మినా ఇవ్వమని రాశాడని అంటారు.",
+   "narration_roman": "Thana veelunaamaalo... prathi Athens pourudikee etaa oka mina ivvamani raashaadani antaaru.",
+   "chapter": 1,
+   "search": "Odeon of Herodes Atticus",
+   "visual_type": "ai_image",
+   "visual": "a will being read aloud to a crowd in the Athenian agora",
+   "shots": [
+    {
+     "still": {
+      "subject": "a herald reading a long scroll aloud to a cheering crowd in a marble city square",
+      "moment": "the crowd hears they will each get money every year",
+      "people": "ancient Athenian citizens in tunics and himations, a herald on steps",
+      "setting": "the Agora of 2nd-century Athens: marble stoas, statues, the Acropolis on the hill behind",
+      "weather": "clear weather, deep blue sky",
+      "light": "hard midday sunlight, crisp shadows",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "the unrolled scroll, marble stoa columns, raised hands",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face, readable text"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "కానీ ట్విస్ట్... తాతల కాలం నాటి అప్పుల లెక్కలు చూపించి, చాలామందికి ఏమీ ఇవ్వలేదట!",
+   "narration_roman": "Kaani twist... thaathala kaalam naati appula lekkalu choopinchi, chaalaamandhiki emee ivvaledhata!",
+   "chapter": 1,
+   "search": "Odeon of Herodes Atticus",
+   "visual_type": "ai_image",
+   "visual": "a clerk unrolling old debt records in front of angry citizens at a bank table",
+   "shots": [
+    {
+     "still": {
+      "subject": "a bank clerk unrolling old debt records across a table while citizens stare in anger",
+      "moment": "the promised money vanishes",
+      "people": "Athenian citizens in tunics, a clerk with a stylus",
+      "setting": "a money-changer's hall in 2nd-century Athens",
+      "weather": "clear weather, deep blue sky",
+      "light": "hard midday sunlight, crisp shadows",
+      "camera": "medium shot, 35 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "piles of old scrolls, a few coins, an abacus, angry pointing hands",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
+     },
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1725,6 +2107,113 @@
    ]
   },
   {
+   "narration": "ఆ దాన సభ... మొత్తం డెబ్బై ఐదు రోజుల పాటు జరిగిందని హ్యుయెన్ త్సాంగ్ జీవిత చరిత్ర చెబుతుంది.",
+   "narration_roman": "Aa dhaana sabha... mottham debbai aidu rojula paatu jarigindhani Hiuen Tsang jeevitha charithra chebuthundhi.",
+   "chapter": 2,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "the vast gift camp on the sands at Prayag",
+   "shots": [
+    {
+     "still": {
+      "subject": "a vast camp of thatched pavilions on the sandy bank where two rivers meet, endless queues of people",
+      "moment": "the great distribution in full swing",
+      "people": "thousands of monks in saffron robes, Brahmins with tilak, poor families",
+      "setting": "7th-century Prayag: the sandy bank where the Ganga and Yamuna meet, huge cloth pavilions, thousands of monks, Brahmins and poor people waiting for gifts, heaps of gold, cloth and grain",
+      "weather": "warm dusty haze",
+      "light": "golden-hour light, long shadows, warm rim light",
+      "camera": "high wide shot, 24 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "heaps of cloth and grain, banners, smoke from cooking fires",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "పది వేల మంది బౌద్ధ భిక్షువులకు... ఒక్కొక్కరికీ వంద బంగారు నాణేలు, ఒక ముత్యం!",
+   "narration_roman": "Padhi vela mandhi Bouddha bhikshuvulaku... okkokkarikee vandha bangaaru naanelu, oka muthyam!",
+   "chapter": 2,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "checklist: one day of Harsha's gifts",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "ఒక్క రోజు దానం",
+     "items": [
+      {
+       "text": "10,000 మంది భిక్షువులు",
+       "ok": true,
+       "at": 0.8
+      },
+      {
+       "text": "ఒక్కొక్కరికి 100 బంగారు నాణేలు",
+       "ok": true,
+       "at": 2.4
+      },
+      {
+       "text": "ఒక ముత్యం, ఒక బట్ట",
+       "ok": true,
+       "at": 4.0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "అంతా ఇచ్చేశాక... తన సోదరి దగ్గర ఒక పాత బట్ట అడిగి కట్టుకున్నాడు!",
+   "narration_roman": "Anthaa ichchesaaka... thana sodhari dhaggara oka paatha batta adigi kattukunnaadu!",
+   "chapter": 2,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "a king in a plain worn cloth, his jewels gone",
+   "shots": [
+    {
+     "still": {
+      "subject": "a king standing in a plain, worn, second-hand cotton cloth on the empty sands, his jewels all gone",
+      "moment": "he wraps the old cloth around himself",
+      "people": "a 7th-century Indian king in his 50s, bare-chested under a faded cloth; a royal woman in a simple white saree handing it to him, faces soft in haze",
+      "setting": "7th-century Prayag: the sandy bank where the Ganga and Yamuna meet, huge cloth pavilions, thousands of monks, Brahmins and poor people waiting for gifts, heaps of gold, cloth and grain",
+      "weather": "warm dusty haze",
+      "light": "golden-hour light, long shadows, warm rim light",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "empty treasure chests, footprints in sand, a folded crown cloth",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
+     },
+     "motion": "zoom_in",
+     "label": "పాత బట్ట"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ తర్వాత చేతులు జోడించి... నా సంపదంతా పుణ్యంలోకి చేరింది అని సంతోషపడ్డాడట.",
+   "narration_roman": "Aa tharvaatha chethulu jodinchi... naa sampadhanthaa punyamloki cherindhi ani santhoshapaddaadata.",
+   "chapter": 2,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "the king with folded hands at sunset by the river",
+   "shots": [
+    {
+     "still": {
+      "subject": "a king in a plain cloth standing with folded hands on the river bank at sunset, smiling with joy",
+      "moment": "the moment after giving everything away",
+      "people": "a 7th-century Indian king in a faded cotton cloth, seen in silhouette",
+      "setting": "7th-century Prayag: the sandy bank where the Ganga and Yamuna meet, huge cloth pavilions, thousands of monks, Brahmins and poor people waiting for gifts, heaps of gold, cloth and grain",
+      "weather": "warm dusty haze",
+      "light": "red-gold sunset backlight",
+      "camera": "wide silhouette shot, 35 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "the meeting of two rivers, birds, the setting sun",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
    "narration": "సంపద దాచుకుంటే కాదు... ఇస్తే గొప్ప అని చూపించిన రాజు. ఇలాంటి రాజు చరిత్రలో అరుదు.",
    "narration_roman": "Sampadha dhaachukunte kaadhu... isthe goppa ani choopinchina raaju. Ilaanti raaju charithralo arudhu.",
    "chapter": 2,
@@ -1832,6 +2321,31 @@
       "sound": "elephant trumpet, gasps, church bell"
      },
      "hero": true
+    }
+   ]
+  },
+  {
+   "narration": "ఇంకా పట్టు బట్టలు, సుగంధ ద్రవ్యాలు... తూర్పు దేశాల ఖరీదైన కానుకలు కూడా పంపాడు.",
+   "narration_roman": "Inkaa pattu battalu, sugandha dhravyaalu... thoorpu dhesaala khareedhaina kaanukalu kooda pampaadu.",
+   "chapter": 2,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "Abbasid envoys unloading silks and perfumes before a Frankish court",
+   "shots": [
+    {
+     "still": {
+      "subject": "Abbasid envoys unrolling bright silks and opening carved boxes of perfumes before a Frankish king's court",
+      "moment": "the Franks stare at the gifts",
+      "people": "Abbasid envoys in turbans and long embroidered robes; Frankish nobles in wool tunics and cloaks",
+      "setting": "an 8th-9th century Frankish town: stone church, timber houses, muddy road, a crowd gathering",
+      "weather": "grey European sky",
+      "light": "soft overcast light",
+      "camera": "medium-wide shot, 35 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "silk bolts, incense smoke, brass caskets, a timber hall",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
+     },
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2133,29 +2647,121 @@
    ]
   },
   {
-   "narration": "పన్నెండో శతాబ్దం. కంబోడియాలో ఖ్మేర్ రాజు... రెండో సూర్యవర్మ.",
-   "narration_roman": "Pannendo shathaabdham. Cambodia lo Khmer raaju... rendo Sooryavarma.",
+   "narration": "ఖజానా గదులు సరిపోలేదు... అందుకే భూమి కింద సుడి తిరిగే సొరంగాలు తవ్వించాడు!",
+   "narration_roman": "Khajaanaa gadhulu saripoledhu... andhuke bhoomi kindha sudi thirige sorangaalu thavvinchaadu!",
    "chapter": 3,
-   "search": "Angkor Wat",
+   "search": "gold coins treasure",
    "visual_type": "ai_image",
-   "visual": "thousands of Khmer builders hauling sandstone blocks toward a rising temple in the jungle",
+   "visual": "a spiral tunnel cut deep underground, lit by torches, lined with treasure chests",
    "shots": [
     {
      "still": {
-      "subject": "thousands of Khmer builders hauling sandstone blocks toward a rising temple in the jungle",
-      "moment": "the great project",
-      "people": "12th-century Khmer builders and priests in sampot wraps, carrying sandstone blocks, seen far away",
-      "setting": "12th-century Angkor, Cambodia: the five lotus-bud towers of Angkor Wat rising over a wide moat, sandstone galleries carved with Vishnu stories, jungle around",
-      "weather": "clear weather, deep blue sky",
-      "light": "golden-hour light, long shadows, warm rim light",
-      "camera": "aerial wide shot, 24 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "elephants pulling sledges, bamboo scaffolds, a moat being dug",
+      "subject": "a spiral stone tunnel winding down deep underground, lined with iron-bound treasure chests, torches on the walls",
+      "moment": "the tunnel disappears into darkness",
+      "people": "no people visible",
+      "setting": "an 11th-century Byzantine imperial treasury under the Great Palace of Constantinople: stone vaults, iron-bound chests overflowing with gold coins, purple silk",
+      "weather": "still air indoors",
+      "light": "warm golden oil-lamp light only, deep shadows",
+      "camera": "high angle looking down the spiral, 24 mm lens",
+      "grade": "rich gold and deep black, warm amber highlights, cinematic documentary look",
+      "details": "rough-cut stone, torch smoke, gold glinting from half-open chests",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
+     },
+     "motion": "zoom_in",
+     "label": "భూగర్భ ఖజానా"
+    }
+   ]
+  },
+  {
+   "narration": "ముత్యాలు, రత్నాలు కిరీటాల్లో పెట్టుకోలేదు... అన్నీ ఆ భూగర్భ గదుల్లో దాచాడు.",
+   "narration_roman": "Muthyaalu, rathnaalu kireetaallo pettukoledhu... annee aa bhoogarbha gadhullo dhaachaadu.",
+   "chapter": 3,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "pearls and gems poured into a dark underground chest",
+   "shots": [
+    {
+     "still": {
+      "subject": "hands pouring pearls and coloured gems into a dark wooden chest deep underground",
+      "moment": "the lid about to close",
+      "people": "a Byzantine servant's hands only, no face",
+      "setting": "an 11th-century Byzantine imperial treasury under the Great Palace of Constantinople: stone vaults, iron-bound chests overflowing with gold coins, purple silk",
+      "weather": "still air indoors",
+      "light": "warm golden oil-lamp light only, deep shadows",
+      "camera": "macro close-up, 100 mm lens",
+      "grade": "rich gold and deep black, warm amber highlights, cinematic documentary look",
+      "details": "white pearls, red and green stones, iron hinges, torchlight",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in"
     }
    ]
+  },
+  {
+   "narration": "తను మాత్రం... ముదురు ఊదా రంగు సాదా బట్టలోనే దర్బారుకు వచ్చేవాడని ప్సెల్లోస్ రాశాడు.",
+   "narration_roman": "Thanu maathram... mudhuru oodhaa rangu saadhaa battalone dharbaaruku vachchevaadani Psellos raashaadu.",
+   "chapter": 3,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "an emperor in a plain dark purple robe receiving governors",
+   "shots": [
+    {
+     "still": {
+      "subject": "a stern Byzantine emperor in a plain dark purple robe with only a few gems, receiving kneeling governors",
+      "moment": "he listens, unsmiling",
+      "people": "an 11th-century Byzantine emperor in his 60s, grey beard, plain dark purple robe; governors in embroidered silk",
+      "setting": "an audience hall of the Great Palace, Constantinople",
+      "weather": "still air indoors",
+      "light": "warm golden oil-lamp light only, deep shadows",
+      "camera": "medium-wide shot, 35 mm lens",
+      "grade": "rich gold and deep black, warm amber highlights, cinematic documentary look",
+      "details": "a simple throne, mosaics on the walls, soldiers in mail",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "పన్నెండో శతాబ్దం. కంబోడియాలో ఖ్మేర్ రాజు... రెండో సూర్యవర్మ.",
+   "narration_roman": "Pannendo shathaabdham. Cambodia lo Khmer raaju... rendo Sooryavarma.",
+   "chapter": 3,
+   "search": "Angkor Wat",
+   "visual_type": "ai_image",
+   "visual": "map: from South India to Angkor, Cambodia",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        79.1318,
+        10.7828
+       ],
+       "label": "తంజావూరు",
+       "at": 0.6
+      },
+      {
+       "lonlat": [
+        103.8666,
+        13.4125
+       ],
+       "label": "అంకోర్, కంబోడియా",
+       "at": 1.8
+      }
+     ],
+     "focus": [
+      [
+       75.0,
+       5.0
+      ],
+      [
+       108.0,
+       20.0
+      ]
+     ]
+    }
+   }
   },
   {
    "narration": "ఆయన కట్టించింది అంకోర్ వాట్. ఇది మొదట... విష్ణువు గుడి!",
@@ -2291,6 +2897,31 @@
      ]
     }
    }
+  },
+  {
+   "narration": "ఆ కాగితం డబ్బును తీసుకోననే ధైర్యం ఎవరికీ లేదు... కాదంటే మరణశిక్ష అని పోలో రాశాడు!",
+   "narration_roman": "Aa kaagitham dabbunu theesukonane dhairyam evarikee ledhu... kaadhante maranashiksha ani Polo raashaadu!",
+   "chapter": 3,
+   "search": "Yuan dynasty banknote",
+   "visual_type": "ai_image",
+   "visual": "a merchant nervously accepting paper notes under the eyes of Mongol guards",
+   "shots": [
+    {
+     "still": {
+      "subject": "a nervous merchant accepting a stack of dark paper banknotes with red seals while Mongol guards watch",
+      "moment": "he takes the notes without a word",
+      "people": "a 13th-century Chinese merchant in a silk robe; Mongol guards in lamellar armour",
+      "setting": "13th-century Khanbaliq (Beijing) under the Mongol Yuan court: grand halls, red pillars, Mongol guards, a mint where paper notes are cut from mulberry bark",
+      "weather": "clear weather, deep blue sky",
+      "light": "warm golden oil-lamp light only, deep shadows",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "mulberry-bark paper notes, red vermilion seals, scales, bolts of silk",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face, readable text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
   },
   {
    "narration": "పద్నాలుగో శతాబ్దం. ఇప్పుడు... మొదట్లో చెప్పిన ఆ రాజు.",
@@ -2503,6 +3134,56 @@
    ]
   },
   {
+   "narration": "సుల్తాన్ ముందు నేలను ముద్దాడమంటే... అది ఎలా కుదురుతుంది? అని నిరాకరించాడట.",
+   "narration_roman": "Sultaan mundhu nelanu mudhdhaadamante... adhi elaa kudhuruthundhi? ani niraakarinchaadata.",
+   "chapter": 4,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "a king from Mali standing upright before a seated sultan",
+   "shots": [
+    {
+     "still": {
+      "subject": "a tall West African king in rich robes standing upright in a Mamluk throne hall while courtiers bow to the floor",
+      "moment": "he refuses to kneel",
+      "people": "a 14th-century Malian king in flowing white and gold robes and a turban; Mamluk courtiers in silk robes and turbans",
+      "setting": "the Citadel of Cairo, 1324",
+      "weather": "warm dusty haze",
+      "light": "golden-hour light, long shadows, warm rim light",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "rich gold and deep black, warm amber highlights, cinematic documentary look",
+      "details": "carpets, brass lamps, carved arches, the seated sultan far away",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "చివరికి... నన్ను సృష్టించిన దేవుడికే నమస్కరిస్తున్నా అంటూ సాష్టాంగపడ్డాడు!",
+   "narration_roman": "Chivariki... nannu srushtinchina dhevudike namaskaristhunnaa antu saashtaangapaddaadu!",
+   "chapter": 4,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "the king prostrating, saying he bows to God alone",
+   "shots": [
+    {
+     "still": {
+      "subject": "the Malian king bowing his forehead to a carpet in prayer while the sultan half rises from his throne",
+      "moment": "the bow is to God, not to the sultan",
+      "people": "a 14th-century Malian king in white and gold robes; a Mamluk sultan in a silk robe and turban",
+      "setting": "the Citadel of Cairo, 1324",
+      "weather": "warm dusty haze",
+      "light": "golden-hour light, long shadows, warm rim light",
+      "camera": "low-angle medium shot, 35 mm lens",
+      "grade": "rich gold and deep black, warm amber highlights, cinematic documentary look",
+      "details": "carpet patterns, lamp light, courtiers watching",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
    "narration": "అంత బంగారం మార్కెట్లో పడితే... దాని విలువే పడిపోయింది!",
    "narration_roman": "Antha bangaaram maarketlO padithe... dhaani viluve padipoyindhi!",
    "chapter": 4,
@@ -2553,6 +3234,32 @@
      "motion": "zoom_in"
     }
    ]
+  },
+  {
+   "narration": "ముందు ఒక మిత్కాల్ బంగారం... ఇరవై ఐదు దిర్హమ్‌లకు పైనే. తర్వాత ఇరవై రెండు కూడా దాటలేదు!",
+   "narration_roman": "Mundhu oka mithkaal bangaaram... iravai aidu dhirhamlaku paine. Tharvaatha iravai rendu kooda dhaataledhu!",
+   "chapter": 4,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "checklist: the price of gold in Cairo before and after",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "కైరోలో బంగారం ధర",
+     "items": [
+      {
+       "text": "ముందు: 25 దిర్హమ్‌లకు పైనే",
+       "ok": true,
+       "at": 1.2
+      },
+      {
+       "text": "తర్వాత: 22 లేదా తక్కువ",
+       "ok": false,
+       "at": 4.0
+      }
+     ]
+    }
+   }
   },
   {
    "narration": "పదిహేనో శతాబ్దం. మళ్లీ మన దక్షిణ భారతం... విజయనగరం!",
@@ -2701,6 +3408,79 @@
    ]
   },
   {
+   "narration": "దాదాపు ఎనభై ఏళ్ల తర్వాత... పోర్చుగీస్ వ్యాపారి డొమింగో పేస్ కూడా ఇక్కడికి వచ్చాడు.",
+   "narration_roman": "Dhaadhaapu enabhai ella tharvaatha... Portuguese vyaapaari Domingo Paes kooda ikkadiki vachchaadu.",
+   "chapter": 4,
+   "search": "Hampi bazaar",
+   "visual_type": "ai_image",
+   "visual": "a Portuguese traveller on a hill looking down at a vast stone city",
+   "shots": [
+    {
+     "still": {
+      "subject": "a Portuguese traveller on a granite boulder hill looking down at a vast walled city of temples and bazaars",
+      "moment": "his first sight of the city",
+      "people": "a 16th-century Portuguese merchant in a dark doublet, hat and boots, with a local guide in a dhoti",
+      "setting": "15th-century Vijayanagara (Hampi), Karnataka: granite boulder hills, stone temples, broad bazaar streets, seven rings of stone walls, a royal palace",
+      "weather": "clear weather, deep blue sky",
+      "light": "golden-hour light, long shadows, warm rim light",
+      "camera": "wide shot over his shoulder, 24 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "boulders, temple towers, groves, water tanks, haze",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "కొండ మీద నుంచి చూస్తే... ఈ నగరం రోమ్ అంత పెద్దదిగా కనిపించిందని రాశాడు!",
+   "narration_roman": "Kondaa meedha nunchi choosthe... ee nagaram Rome antha peddhadhigaa kanipinchindhani raashaadu!",
+   "chapter": 4,
+   "search": "Hampi bazaar",
+   "visual_type": "ai_image",
+   "visual": "document: Paes on the size of Vijayanagara",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Domingo Paes on Vijayanagara, c. 1520",
+     "source": "R. Sewell, A Forgotten Empire (1900), archive.org",
+     "headline": "'రోమ్ అంత పెద్దది'",
+     "paragraphs": [
+      "What I saw from thence seemed to me as large as Rome, and very beautiful to the sight",
+      "This is the best provided city in the world"
+     ],
+     "highlight": [
+      "seemed to me as large as Rome"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "జనం, ఏనుగులతో వీధుల్లో నడవడానికే దారి లేదు... ప్రపంచంలోనే అన్నీ దొరికే నగరం అన్నాడు.",
+   "narration_roman": "Janam, enugulatho veedhullo nadavadaanike dhaari ledhu... prapanchamlone annee dhorike nagaram annaadu.",
+   "chapter": 4,
+   "search": "Hampi bazaar",
+   "visual_type": "ai_image",
+   "visual": "a crowded bazaar street full of people and elephants",
+   "shots": [
+    {
+     "still": {
+      "subject": "a packed bazaar street with elephants, carts and crowds, sacks of rice and pulses piled high",
+      "moment": "an elephant pushes through the crowd",
+      "people": "16th-century South Indian traders in dhotis and turbans, women in bright cotton sarees, mahouts on elephants",
+      "setting": "15th-century Vijayanagara (Hampi), Karnataka: granite boulder hills, stone temples, broad bazaar streets, seven rings of stone walls, a royal palace",
+      "weather": "clear weather, deep blue sky",
+      "light": "golden-hour light, long shadows, warm rim light",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "grain sacks, flower garlands, stone mandapas, dust in the sun",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
    "narration": "పదహారో శతాబ్దం. జర్మనీలో ఒక వ్యాపారి... యాకోబ్ ఫుగ్గర్.",
    "narration_roman": "Padhahaaro shathaabdham. Germany lo oka vyaapaari... Jakob Fugger.",
    "chapter": 4,
@@ -2811,6 +3591,79 @@
    ]
   },
   {
+   "narration": "పదిహేను వందల ఇరవై మూడులో... ఫుగ్గర్ ఆ చక్రవర్తికే ఒక ఉత్తరం రాశాడు. బాకీ తీర్చమని!",
+   "narration_roman": "Padhihenu vandhala iravai moodulo... Fugger aa chakravarthike oka uttharam raashaadu. Baakee theerchamani!",
+   "chapter": 4,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "an old banker dictating a letter to a scribe",
+   "shots": [
+    {
+     "still": {
+      "subject": "an elderly German banker in a gold cap dictating a letter to a scribe at a heavy oak desk",
+      "moment": "he points firmly at the page",
+      "people": "a 16th-century Augsburg banker in his 60s in a dark fur-trimmed coat and gold cap; a young scribe with a quill",
+      "setting": "a 16th-century merchant's counting room in Augsburg, Germany",
+      "weather": "grey European sky",
+      "light": "candle light",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "rich gold and deep black, warm amber highlights, cinematic documentary look",
+      "details": "ledgers, coins, a wax seal, candle light",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face, readable text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "నా సాయం లేకుండా మీకు ఆ కిరీటం వచ్చేది కాదు... ఇది అందరికీ తెలుసు!",
+   "narration_roman": "Naa saayam lekundaa meeku aa kireetam vachchedhi kaadhu... idhi andharikee thelusu!",
+   "chapter": 4,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "document: Fugger's 1523 letter to Charles V",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Jakob Fugger to Charles V, 1523",
+     "source": "R. Ehrenberg, Capital and Finance in the Age of the Renaissance (1928), archive.org",
+     "headline": "'నా సాయం లేకుండా...'",
+     "paragraphs": [
+      "We have, moreover, advanced to Your Majesty's Agents for the same end a Great Sum of Money",
+      "It is well known that Your Imperial Majesty could not have gained the Roman Crown save with mine aid"
+     ],
+     "highlight": [
+      "could not have gained the Roman Crown save with mine aid"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఒక వ్యాపారి... ప్రపంచంలోనే శక్తిమంతుడైన చక్రవర్తికి ఇలా రాయడం! అదీ డబ్బు బలం.",
+   "narration_roman": "Oka vyaapaari... prapanchamlone shakthimanthudaina chakravarthiki ilaa raayadam! Adhee dabbu balam.",
+   "chapter": 4,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "a young emperor reading a letter, frowning",
+   "shots": [
+    {
+     "still": {
+      "subject": "a young emperor with a long jaw reading a sealed letter in a palace hall, frowning, courtiers watching",
+      "moment": "he lowers the letter slowly",
+      "people": "a 16th-century Habsburg emperor in his 20s in black velvet and a gold chain; courtiers in doublets",
+      "setting": "a 16th-century Spanish royal palace hall",
+      "weather": "grey European sky",
+      "light": "candle light",
+      "camera": "medium close shot, 85 mm lens",
+      "grade": "rich gold and deep black, warm amber highlights, cinematic documentary look",
+      "details": "a broken wax seal, tapestries, a crown on a cushion",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face, readable text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
    "narration": "పదిహేడో శతాబ్దం. ఢిల్లీలో మొఘల్ చక్రవర్తి... షాజహాన్.",
    "narration_roman": "Padhihedo shathaabdham. Dhillilo Moghal chakravarthi... Shaajahaan.",
    "chapter": 5,
@@ -2897,6 +3750,62 @@
      "label": "108"
     }
    ]
+  },
+  {
+   "narration": "దీని ఖర్చు కోట్ల రూపాయలు అని... రాజు నగల లెక్కలు రాసేవాళ్లు తవెర్నియర్‌కు చెప్పారని అంటారు.",
+   "narration_roman": "Dheeni kharchu kotla roopaayalu ani... raaju nagala lekkalu raasevaallu Tavernierku cheppaarani antaaru.",
+   "chapter": 5,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "Mughal accountants with ledgers beside the jewelled throne",
+   "shots": [
+    {
+     "still": {
+      "subject": "Mughal court accountants with thick ledgers beside a jewelled golden throne, a European traveller listening",
+      "moment": "they whisper the cost",
+      "people": "Mughal clerks in white jamas and turbans; a 17th-century French traveller in a long coat",
+      "setting": "17th-century Mughal Delhi: the Red Fort's white marble Diwan-i-Khas hall, carved arches, silk carpets, a jewelled throne under a canopy",
+      "weather": "still air indoors",
+      "light": "warm golden oil-lamp light only, deep shadows",
+      "camera": "medium-wide shot, 35 mm lens",
+      "grade": "rich gold and deep black, warm amber highlights, cinematic documentary look",
+      "details": "rubies, emeralds, pearls on the throne, open ledgers, oil lamps",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face, readable text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "కానీ బెర్నియర్ అనే ఇంకో యాత్రికుడి లెక్క చాలా తక్కువ... అందుకే ఇవన్నీ అంచనాలే!",
+   "narration_roman": "Kaani Bernier ane inko yaathrikudi lekka chaalaa thakkuva... andhuke ivannee anchanaale!",
+   "chapter": 5,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "checklist: two estimates of the Peacock Throne",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "నెమలి సింహాసనం విలువ?",
+     "items": [
+      {
+       "text": "తవెర్నియర్ విన్నది: ~10.7 కోట్ల రూపాయలు",
+       "ok": false,
+       "at": 1.2
+      },
+      {
+       "text": "బెర్నియర్: 4 కోట్లు",
+       "ok": false,
+       "at": 3.0
+      },
+      {
+       "text": "కచ్చితమైన లెక్క",
+       "ok": false,
+       "at": 4.6
+      }
+     ]
+    }
+   }
   },
   {
    "narration": "కానీ పదిహేడు వందల ముప్పై తొమ్మిదిలో... నాదిర్ షా దాన్ని ఎత్తుకెళ్లిపోయాడు.",
@@ -3014,6 +3923,56 @@
       "camera": "medium shot, 50 mm lens",
       "grade": "slightly desaturated period tones, soft film grain",
       "details": "quill, ink, papers",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face, readable text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ముర్షిదాబాద్ టంకశాలను... ఈ కుటుంబమే తన చేతుల్లో ఉంచుకుంది.",
+   "narration_roman": "Murshidaabaad tankashaalanu... ee kutumbame thana chethullo unchukundhi.",
+   "chapter": 5,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "silver bars being struck into rupee coins in a Bengal mint",
+   "shots": [
+    {
+     "still": {
+      "subject": "workers striking silver blanks into rupee coins with iron dies and hammers, a banker checking scales",
+      "moment": "a hammer comes down on the die",
+      "people": "18th-century Bengali mint workers in dhotis; a Marwari banker in a white angarkha and turban",
+      "setting": "the 18th-century Murshidabad mint, Bengal: brick arches, wooden benches",
+      "weather": "warm dusty haze",
+      "light": "warm golden oil-lamp light only, deep shadows",
+      "camera": "medium close shot, 50 mm lens",
+      "grade": "slightly desaturated period tones, soft film grain",
+      "details": "silver bars, fresh coins, brass scales, a furnace glow",
+      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face, readable text, readable text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "వాళ్లు కాకుండా ఇంకెవరూ... ఒక్క రూపాయి వెండిని కూడా నాణెంగా మార్చే ధైర్యం చేయలేదు!",
+   "narration_roman": "Vaallu kaakundaa inkevaroo... okka roopaayi vendini kooda naanemgaa maarche dhairyam cheyaledhu!",
+   "chapter": 5,
+   "search": "gold coins treasure",
+   "visual_type": "ai_image",
+   "visual": "English and Dutch traders turned away at the mint gate",
+   "shots": [
+    {
+     "still": {
+      "subject": "European traders with gift boxes being turned away at a guarded mint gate while a banker watches from a balcony",
+      "moment": "the gate stays shut",
+      "people": "18th-century English and Dutch merchants in tricorn hats and long coats; guards with spears",
+      "setting": "the gate of the Murshidabad mint, Bengal, 1720s",
+      "weather": "warm dusty haze",
+      "light": "warm golden oil-lamp light only, deep shadows",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "slightly desaturated period tones, soft film grain",
+      "details": "a carved wooden gate, gift caskets, a banker in a white turban above",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face, readable text"
      },
      "motion": "zoom_in"
@@ -3536,23 +4495,23 @@
  ],
  "shorts": [
   {
-   "from": 37,
-   "to": 43,
+   "from": 44,
+   "to": 52,
    "title": "సంపదంతా ఒక్క రోజులో దానం చేసిన రాజు! | Harsha's five-yearly gift"
   },
   {
-   "from": 64,
-   "to": 71,
+   "from": 80,
+   "to": 89,
    "title": "ఈ రాజు వల్ల బంగారం ధరే పడిపోయింది! | Mansa Musa in Cairo"
   },
   {
-   "from": 72,
-   "to": 77,
+   "from": 91,
+   "to": 99,
    "title": "బంగారంతో నిండిన గదులు... విజయనగరం! | Vijayanagara's gold"
   },
   {
-   "from": 94,
-   "to": 99,
+   "from": 123,
+   "to": 128,
    "title": "ప్రపంచ కుబేరుడు మన హైదరాబాద్ నిజాం! | TIME 1937"
   }
  ]
