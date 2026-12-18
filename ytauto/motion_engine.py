@@ -201,6 +201,7 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
         + f"; AI shots {ai_scenes.stats}; hero clips {clips.stats}")
     _arc(scenes)
     _ambience(scenes, board)
+    _thumb_echo(scenes, board, log)
     mood = audio.music_mood(board)
     track, vol, duck = audio.MOODS.get(mood, (mood, 0.14, 0.45))
     music = audio.ensure_assets().get(track) or audio.pick_music()
@@ -210,6 +211,23 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
         log.event("music", "acts: " + " -> ".join(f"{Path(c['src']).stem}@scene{c['scene']}" for c in cues))
     return {"title": board["title"], "scenes": scenes, "music": str(music), "musicVolume": vol, "musicDuck": duck,
             "musicCues": cues}, ai_credits
+
+
+def _thumb_echo(scenes: list[dict], board: dict, log=None) -> None:
+    """The click's promise on screen at once (owner 2026-12-19 "new techniques"): the thumbnail's big payoff words
+    (e.g. 'ఇటుక?!') become the keyword label of the opening shot, unless the writer already put one there. A viewer who
+    sees no sign of the thumbnail in the first seconds leaves."""
+    from .editor import split_thumb_text
+    payoff = split_thumb_text(board.get("thumbnail_text") or "")[1].strip()
+    first = next((s for s in scenes if s["type"] == "story"), None)
+    if not payoff or not first or scenes.index(first) > 1 or len(payoff) > 24:
+        return
+    shot = first["shots"][0]
+    if shot.get("label") or shot.get("quote") or shot.get("search"):   # never a caption on a real photo (rule 5)
+        return
+    shot["label"] = payoff
+    if log:
+        log.event("motion", f"opening shot echoes the thumbnail: label {payoff!r}")
 
 
 def _music_acts(scenes: list[dict], base: Path) -> list[dict]:
