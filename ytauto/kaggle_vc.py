@@ -70,7 +70,7 @@ def _kaggle(*args: str, check: bool = True) -> subprocess.CompletedProcess:
     if env.get("KAGGLE_TOKEN") and not env.get("KAGGLE_API_TOKEN"):   # new-style KGAT_ tokens
         env["KAGGLE_API_TOKEN"] = env["KAGGLE_TOKEN"]
     return subprocess.run([sys.executable, "-m", "kaggle", *args], capture_output=True, text=True, encoding="utf-8", errors="replace", check=check,
-                          env=env, cwd=_CWD)
+                          env=env, cwd=_CWD if _CWD and os.path.isdir(_CWD) else None)  # a finished temp dir is gone: don't crash
 
 
 def _load(path: Path) -> np.ndarray:
