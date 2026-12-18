@@ -189,6 +189,8 @@ def _nvidia(prompt: str, refs: list[Path], seed: int) -> bytes:
                          json={"prompt": prompt[:2000], "width": W, "height": H, "steps": 4})
     if resp.status_code in (401, 402, 403, 429):
         raise Quota(f"nvidia: HTTP {resp.status_code} (credits used up or key invalid)")
+    if resp.status_code in (404, 410):   # 2026-12-18: flux.1-schnell endpoint retired (410 Gone): skip, don't retry
+        raise Quota(f"nvidia: HTTP {resp.status_code} (endpoint retired)")
     if resp.status_code >= 400:
         raise RuntimeError(f"nvidia: HTTP {resp.status_code} {resp.text[:160]}")
     arts = resp.json().get("artifacts") or []
