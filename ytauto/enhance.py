@@ -89,6 +89,17 @@ def _pool(board: dict, used: set[str], log=None, need: int = 10 ** 6) -> list[tu
     return pool
 
 
+SERIES_MAX = 3
+STOP = {"the", "and", "with", "from", "that", "this", "near", "view", "photo", "real", "india", "indian", "telangana",
+        "andhra", "pradesh", "jpg", "png", "jpeg", "group", "file", "image", "century", "inside", "outside", "temple",
+        "temples"}
+
+
+def series(title: str) -> str:
+    """'Perini ... 2023-04-28 8037.jpg' and '... 8094.jpg' are one shoot: the title without numbers/extension."""
+    return re.sub(r"[\d\W_]+", " ", re.sub(r"\.\w+$", "", title.lower())).strip()
+
+
 def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
     """Add real-photo second shots until real photos are ~TARGET_SHARE of all shots. Returns how many were added."""
     beats = board["beats"]
@@ -118,14 +129,28 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
         return bool(p) and "no people" not in p and "no one" not in p
     cands.sort(key=lambda i: (people(i), -len(beats[i]["narration"])))
     def words(t: str) -> set[str]:
-        return {w for w in re.findall(r"[a-z]{4,}", t.lower())} - GENERIC
+        # matching a photo to a line: landscape nouns (lake, hill, fort, pillar) COUNT here, unlike GENERIC, which
+        # only keeps them out of the place-name tokens
+        return {w for w in re.findall(r"[a-z]{4,}", t.lower())} - STOP
 
     def beat_words(i: int) -> set[str]:
         st = beats[i]["shots"][0].get("still") or {}
         return words(" ".join([beats[i].get("narration_roman", ""), st.get("subject", ""), st.get("setting", "")]))
 
     _, tokens = _queries(board)
+    place_words = tokens | {"temple", "gudi", "mandapa", "mandapam", "shrine", "gopuram", "vimana", "shikhara"}
+
+    def shows_place(i: int) -> bool:       # the AI shot itself shows the place (its subject names it), no people
+        st = beats[i]["shots"][0].get("still") or {}
+        subj = {w for w in re.findall(r"[a-z]{4,}", str(st.get("subject") or beats[i]["shots"][0].get("prompt", ""))[:200].lower())}
+        return not people(i) and bool(subj & place_words)
     free = list(pool)
+    # the place's own name (Ramappa, Palampet): a photo without it (a Shiva linga in Nepal) must fit the line closely
+    from collections import Counter
+    main_words = {w for w, _ in Counter(w.lower() for b in beats for sh in (b.get("shots") or [b])
+                                        for w in re.findall(r"[A-Za-z]{4,}", sh.get("search") or "")
+                                        if w.lower() in tokens).most_common(2)}
+    per_series: dict[str, int] = {}
     added, taken = [], set()
     for i in cands + cands:                # 2nd pass: neighbours allowed when the first left photos unused
         if len(added) >= want or not free:
@@ -135,7 +160,19 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
         bw = beat_words(i)
         # the photo whose title shares the most words with this beat (hanging pillar -> the hanging-pillar photo)
         best = max(range(len(free)), key=lambda j: (len((words(free[j][2]) - tokens) & bw), -j))
+        fit = len((words(free[best][2]) - tokens) & bw)
+        local = bool(set(re.findall(r"[a-z]{4,}", free[best][2].lower())) & main_words)
+        if (not local and fit < 2) or (not fit and not shows_place(i)):
+            # no photo fits this line and the line isn't about the place itself: a generic temple photo on "the
+            # kingdom united" or "hills and fields" reads as wrong (critic T11, test render 2026-12-18)
+            continue
         q, pick, title = free.pop(best)
+        ser = series(title)
+        # the place's own photo sets (dozens of views of the temple) are fine; an outside series is capped
+        if not local and per_series.get(ser, 0) >= SERIES_MAX:     # 16 photos of one 2023 conference stage = one repeated look
+            free = [x for x in free if series(x[2]) != ser]
+            continue
+        per_series[ser] = per_series.get(ser, 0) + 1
         shot = {"search": q, "pick": pick, "sources": SOURCES, "motion": MOTIONS[len(added) % len(MOTIONS)],
                 "prompt": "", "label": "", "quote": "", "video": False, "enhanced": "real_photo"}
         if not dry:
