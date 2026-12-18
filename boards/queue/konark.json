@@ -101,6 +101,22 @@
   {
    "title": "Wrong information on Konark legend in CBSE book flayed - Daily Pioneer",
    "url": "https://www.dailypioneer.com/2014/india/wrong-information-on-konark--legend-in-cbse-book-flayed.html"
+  },
+  {
+   "title": "O'Malley, Bengal District Gazetteers: Puri (1908), archive.org",
+   "url": "https://archive.org/details/in.ernet.dli.2015.206884"
+  },
+  {
+   "title": "K.S. Behera, Konark: The Black Pagoda (Publications Division, 2005), archive.org",
+   "url": "https://archive.org/details/konarkblackpagod00behe"
+  },
+  {
+   "title": "Dhakla et al., Indian Journal of Traditional Knowledge 24(9), 2025",
+   "url": "https://doi.org/10.56042/ijtk.v24i9.17079"
+  },
+  {
+   "title": "OdishaTV: Union Steel Minister in awe of 800-year-old iron beams (2022)",
+   "url": "https://odishatv.in/news/miscellaneous/union-steel-minister-in-awe-of-800-year-old-iron-beams-in-konark-sun-temple-171421"
   }
  ],
  "music_mood": "temple",
@@ -537,6 +553,29 @@
    ]
   },
   {
+   "narration": "గంగ రాజుల శాసనాల్లో ఈ ఊరి పేరు... కోణకోణ అని కనిపిస్తుందని చరిత్రకారులు చెబుతారు.",
+   "narration_roman": "Ganga raajula shaasanaallo ee oori peru... Konakona ani kanipisthundhani charithrakaarulu chebuthaaru.",
+   "chapter": 1,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "document: the 1908 Puri gazetteer on the Konakona inscriptions",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Bengal District Gazetteers: Puri (1908), Konarak",
+     "source": "L.S.S. O'Malley, Bengal District Gazetteers: Puri (1908), p.272",
+     "headline": "శాసనాల్లో 'కోణకోణ'",
+     "paragraphs": [
+      "All records agree in ascribing the erection of the temple to king Narasinhadeva, who ruled from A. D. 1238 to 1264.",
+      "Inscriptions record the fact that he built a temple to the sun-god at Konakona"
+     ],
+     "highlight": [
+      "built a temple to the sun-god at Konakona"
+     ]
+    }
+   }
+  },
+  {
    "narration": "ఆ రాజు సూర్య భగవానుడి కోసం... ఒక అద్భుతమైన గుడి కట్టాలని నిర్ణయించాడు.",
    "narration_roman": "Aa raaju Surya Bhagavaanudi kosam... oka adbhuthamaina gudi kattaalani nirnayinchaadu.",
    "chapter": 1,
@@ -721,6 +760,132 @@
    ]
   },
   {
+   "narration": "మాదళ పాంజి అనే పూరీ ఆలయ చరిత్ర కథ ప్రకారం... పని బాధ్యత శివాయి సాంత్ర అనే అధికారిది.",
+   "narration_roman": "Maadhala Paanji ane Puri aalaya charithra katha prakaaram... pani baadhyatha Shivaayi Saanthra ane adhikaaridhi.",
+   "chapter": 1,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "the royal officer Sivai Santra receiving the king's order",
+   "shots": [
+    {
+     "still": {
+      "subject": "a royal officer bowing before the king and receiving a palm-leaf order",
+      "moment": "the king hands him the order to build the sun temple",
+      "people": "Sivai Santra: a 13th-century Odia royal officer in his 40s, white cotton turban, long white angarkha, gold ear studs, sandal tilak, a cloth sash; the king in a gold crown behind",
+      "setting": "a 13th-century Eastern Ganga royal court in Odisha: carved sandstone pillars, silk canopies, brass oil lamps, a raised throne platform",
+      "weather": "still air indoors",
+      "light": "warm golden oil-lamp light only, deep shadows",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "slightly desaturated period tones, soft film grain",
+      "details": "a palm-leaf scroll tied with red thread, brass lamps, silk canopies",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "కానీ నీళ్ల మడుగు మధ్యలో వేసిన రాళ్లన్నీ... మాయమైపోయేవట! పని ముందుకు కదల్లేదు.",
+   "narration_roman": "Kaani neella madugu madhyalo vesina raallanni... maayamaipoyevata! Pani mundhuku kadhalledhu.",
+   "chapter": 1,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "workers throwing big stones into the middle of a lotus pond",
+   "shots": [
+    {
+     "still": {
+      "subject": "workers heaving big cut stones into the middle of a wide lotus-covered pond",
+      "moment": "a stone splashing and sinking",
+      "people": "13th-century Odia stone carvers: lean bare-chested men in knee-length off-white dhotis, cloth headbands, iron chisels and wooden mallets",
+      "setting": "a marshy lotus pond near the Odisha coast in the 13th century, dunes and palms around it",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "warm late-morning sunlight, crisp shadows",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "warm ochre and dark stone tones, gentle contrast",
+      "details": "lotus leaves, ripples, ropes and rafts, a worried officer on the bank",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "ఒక రోజు ఒక ముసలావిడ వేడి పాయసం ఇచ్చింది... ఆయన మధ్యలో చేయి పెట్టి కాల్చుకున్నాడట.",
+   "narration_roman": "Oka roju oka musalaavida vedi paayasam ichchindhi... aayana madhyalo cheyi petti kaalchukunnaadata.",
+   "chapter": 1,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "checklist: the old woman's hot plate lesson",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "వేడి పాయసం పాఠం",
+     "items": [
+      {
+       "text": "మధ్యలో చేయి: చుర్రుమంది",
+       "ok": false,
+       "at": 2.2
+      },
+      {
+       "text": "అంచుల నుంచి: చల్లగా",
+       "ok": true,
+       "at": 4.2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "అప్పుడామె అందట... మధ్యలో కాదు నాయనా, అంచుల నుంచి మొదలుపెట్టు!",
+   "narration_roman": "Appudaame andhata... madhyalo kaadhu naayanaa, anchula nunchi modhalupettu!",
+   "chapter": 1,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "the old woman pointing to the edge of the plate",
+   "shots": [
+    {
+     "still": {
+      "subject": "the old woman pointing to the cool edge of the leaf plate, smiling knowingly",
+      "moment": "the officer suddenly understands",
+      "people": "an old Odia woman in a red-bordered cotton saree; Sivai Santra: a 13th-century Odia royal officer in his 40s, white cotton turban, long white angarkha, gold ear studs, sandal tilak, a cloth sash",
+      "setting": "a village hut doorway near Konark in the 13th century",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "warm evening lamp light",
+      "camera": "close-up on her face and hand, 85 mm lens",
+      "grade": "warm ochre and dark stone tones, gentle contrast",
+      "details": "the leaf plate, steam, lamp light on her wrinkles",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "అంచుల నుంచి రాళ్లు వేస్తే పునాది నిలిచిందని కథ... ఇదే కథ చంద్రగుప్తుడి గురించీ ఉందట!",
+   "narration_roman": "Anchula nunchi raallu vesthe punaadhi nilichindhani katha... idhe katha Chandhraguptudi gurinchee undhata!",
+   "chapter": 1,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "stones laid from the edges of the pond, a foundation rising",
+   "shots": [
+    {
+     "still": {
+      "subject": "rows of cut stones laid inward from the edges of a pond, a solid platform rising out of the water",
+      "moment": "the foundation finally holds",
+      "people": "13th-century Odia stone carvers: lean bare-chested men in knee-length off-white dhotis, cloth headbands, iron chisels and wooden mallets",
+      "setting": "a 13th-century temple construction site on the Odisha coast: huge cut stone blocks, earthen ramps, timber scaffolds, ropes, elephants hauling stone, the half-built stone chariot temple rising",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "warm late-morning sunlight, crisp shadows",
+      "camera": "high wide shot, 24 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "lotus leaves pushed aside, wet stones, ropes, men cheering",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
    "narration": "రాజు ఆజ్ఞతో... వందలాది మంది శిల్పులు ఈ సముద్రం ఒడ్డుకు చేరుకున్నారు.",
    "narration_roman": "Raaju aagnatho... vandhalaadhi mandhi shilpulu ee samudram odduku cherukunnaaru.",
    "chapter": 1,
@@ -870,25 +1035,30 @@
    "chapter": 2,
    "search": "Konark wheel",
    "visual_type": "ai_image",
-   "visual": "a row of twelve stone wheels along one side of the Konark plinth",
-   "shots": [
-    {
-     "still": {
-      "subject": "a row of twelve stone wheels along one side of the Konark plinth",
-      "moment": "the wheels counted",
-      "people": "no people visible",
-      "setting": "the Konark Sun Temple, Odisha: a colossal 13th-century Kalinga-style temple of dark weathered khondalite stone shaped as a giant chariot, the surviving pyramidal jagamohana (porch hall) with three tiers of horizontal roof slabs, a high carved plinth lined with huge stone wheels, stone horses at the front, the ruined base of the fallen main tower behind, green lawns, casuarina trees, the Bay of Bengal nearby",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "warm late-morning sunlight, crisp shadows",
-      "camera": "low wide shot along the wall, 24 mm",
-      "grade": "warm ochre and dark stone tones, gentle contrast",
-      "details": "wheels in perspective, carved elephants along the base below them",
-      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
-     },
-     "motion": "pan_left",
-     "label": "24 WHEELS"
+   "visual": "checklist: రాతి రథం",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "రాతి రథం",
+     "items": [
+      {
+       "text": "24 చక్రాలు",
+       "ok": true,
+       "at": 1.2
+      },
+      {
+       "text": "12 జతలు",
+       "ok": true,
+       "at": 3.0
+      },
+      {
+       "text": "7 గుర్రాలు",
+       "ok": true,
+       "at": 4.2
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "పన్నెండు జతలు అంటే... పన్నెండు నెలలని కొందరు, ఇరవై నాలుగు పక్షాలని కొందరు చెబుతారు.",
@@ -1324,6 +1494,156 @@
    ]
   },
   {
+   "narration": "కానీ ఈ రాళ్లను పట్టి ఉంచింది... సిమెంట్ కాదు, సున్నం కూడా కాదు!",
+   "narration_roman": "Kaani ee raallanu patti unchindhi... cement kaadhu, sunnam kooda kaadhu!",
+   "chapter": 2,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "two huge dressed stones meeting with a hairline joint",
+   "shots": [
+    {
+     "still": {
+      "subject": "two huge dressed khondalite blocks fitted together with a joint as thin as a hair",
+      "moment": "a carver runs his thumb along the invisible joint",
+      "people": "13th-century Odia stone carvers: lean bare-chested men in knee-length off-white dhotis, cloth headbands, iron chisels and wooden mallets",
+      "setting": "a 13th-century temple construction site on the Odisha coast: huge cut stone blocks, earthen ramps, timber scaffolds, ropes, elephants hauling stone, the half-built stone chariot temple rising",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "warm late-morning sunlight, crisp shadows",
+      "camera": "macro close-up, 100 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "no mortar at all, polished stone faces, chisel marks at the edges",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in",
+     "label": "NO MORTAR"
+    }
+   ]
+  },
+  {
+   "narration": "రాళ్లను ఎంత నున్నగా చెక్కారంటే అతుకులే కనిపించవు... మధ్యలో ఇనుప మేకులు మాత్రమే.",
+   "narration_roman": "Raallanu entha nunnagaa chekkaarante athukule kanipinchavu... madhyalo inupa mekulu maathrame.",
+   "chapter": 2,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "an iron dowel being set between two stones",
+   "shots": [
+    {
+     "still": {
+      "subject": "a blacksmith's iron dowel being hammered into a slot between two stone blocks",
+      "moment": "the mallet strikes the iron cramp",
+      "people": "13th-century Odia stone carvers: lean bare-chested men in knee-length off-white dhotis, cloth headbands, iron chisels and wooden mallets, a blacksmith with a leather apron",
+      "setting": "a 13th-century temple construction site on the Odisha coast: huge cut stone blocks, earthen ramps, timber scaffolds, ropes, elephants hauling stone, the half-built stone chariot temple rising",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "warm late-morning sunlight, crisp shadows",
+      "camera": "close-up, 50 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "a glowing forge behind, iron cramps, stone dust, sparks",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "పైకప్పుల కింద... దాదాపు పద్దెనిమిది నుంచి ఇరవై ఒక్క అడుగుల పొడవైన ఇనుప దూలాలు పెట్టారు!",
+   "narration_roman": "Paikappula kindha... dhaadhaapu paddhenimidhi nunchi iravai okka adugula podavaina inupa dhoolaalu pettaaru!",
+   "chapter": 2,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "a giant iron beam being lifted into place",
+   "shots": [
+    {
+     "still": {
+      "subject": "dozens of men hauling a giant dark iron beam up an earthen ramp on log rollers",
+      "moment": "the beam about to slide under a stone ceiling",
+      "people": "13th-century Odia stone carvers: lean bare-chested men in knee-length off-white dhotis, cloth headbands, iron chisels and wooden mallets",
+      "setting": "a 13th-century temple construction site on the Odisha coast: huge cut stone blocks, earthen ramps, timber scaffolds, ropes, elephants hauling stone, the half-built stone chariot temple rising",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "warm late-morning sunlight, crisp shadows",
+      "camera": "low-angle wide shot, 24 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "a long rectangular forged iron beam, ropes, log rollers, sweat, dust",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in",
+     "label": "IRON BEAMS"
+    }
+   ]
+  },
+  {
+   "narration": "రెండు వేల ఇరవై ఐదు నాటి ఒక పరిశోధన పత్రం చెబుతోంది... అది చేత ఇనుము.",
+   "narration_roman": "Rendu vela iravai aidu naati oka parishodhana pathram chebuthondhi... adhi chetha inumu.",
+   "chapter": 2,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "document: the 2025 journal paper on the Konark iron beams",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Historical footprints of iron metallurgy works in ancient India",
+     "source": "Indian Journal of Traditional Knowledge 24(9), 2025, doi:10.56042/ijtk.v24i9.17079",
+     "headline": "కోణార్క్ ఇనుప దూలాలు",
+     "paragraphs": [
+      "The iron beams are considerably large, measuring between 5.5 and 6.4 meters in length",
+      "The iron employed in the beams of the Konark Sun Temple has been conclusively identified as wrought iron."
+     ],
+     "highlight": [
+      "conclusively identified as wrought iron"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఎనిమిది వందల ఏళ్లు సముద్రపు ఉప్పు గాలిలో ఉన్నా... అవి పెద్దగా తుప్పు పట్టలేదు!",
+   "narration_roman": "Enimidhi vandhala ellu samudhrapu uppu gaalilo unnaa... avi peddhagaa thuppu pattaledhu!",
+   "chapter": 2,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "an old iron beam lying near the temple, only lightly rusted",
+   "shots": [
+    {
+     "still": {
+      "subject": "an 800-year-old forged iron beam lying on a stone platform near the temple, only a thin skin of rust",
+      "moment": "salt wind blowing sand across it",
+      "people": "no people visible",
+      "setting": "the Konark Sun Temple today: the great dark-stone pyramidal porch (jagamohana) on a high carved plinth with giant stone wheels, the ruined base of the fallen tower behind it, green lawns, casuarina trees",
+      "weather": "humid sea breeze, light haze",
+      "light": "warm late-morning sunlight, crisp shadows",
+      "camera": "low-angle close shot, 35 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "visible weld lines and hammer marks, thin brown surface rust, grey metal beneath",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "ఒక దూలం విరిగితే... లోపల చిన్న ఇనుప ముక్కల్ని ఇటుకల్లా పేర్చి అతికించారని తేలిందని పాత గెజెటీర్ అంటుంది.",
+   "narration_roman": "Oka dhoolam virigithe... lopala chinna inupa mukkalni itukallaa perchi athikinchaarani thelindhani paatha gazetteer antundhi.",
+   "chapter": 2,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "the broken end of an iron girder showing small pieces stacked like bricks",
+   "shots": [
+    {
+     "still": {
+      "subject": "the broken end of a huge iron girder: small square iron bars stacked like bricks, gaps between them",
+      "moment": "a British-era engineer peering into the fracture",
+      "people": "a 1900s British engineer in a khaki suit and sola topee",
+      "setting": "a 13th-century temple construction site on the Odisha coast: huge cut stone blocks, earthen ramps, timber scaffolds, ropes, elephants hauling stone, the half-built stone chariot temple rising",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "warm late-morning sunlight, crisp shadows",
+      "camera": "extreme close-up, 100 mm lens",
+      "grade": "slightly desaturated period tones, soft film grain",
+      "details": "a fractured iron cross-section, voids, polished outer skin",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
    "narration": "కానీ ఈ రథాన్ని కట్టడం... అంత సులువైన పని కాదు.",
    "narration_roman": "Kaani ee rathaanni kattadam... antha suluvaina pani kaadhu.",
    "chapter": 3,
@@ -1465,25 +1785,26 @@
    "chapter": 3,
    "search": "Konark Sun Temple",
    "visual_type": "ai_image",
-   "visual": "rows of frightened carvers kneeling in the evening light, heads bowed",
+   "visual": "checklist: రాజు ఆజ్ఞ",
    "reveal": true,
-   "shots": [
-    {
-     "still": {
-      "subject": "rows of frightened carvers kneeling in the evening light, heads bowed",
-      "moment": "fear and silence",
-      "people": "13th-century Odia stone carvers: lean bare-chested men in knee-length off-white dhotis, cloth headbands, iron chisels and wooden mallets, women carrying head-baskets in plain cotton sarees",
-      "setting": "a 13th-century temple construction site on the Odisha coast: huge cut stone blocks, earthen ramps, timber scaffolds, ropes, elephants hauling stone, the half-built stone chariot temple rising",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "wide shot, 28 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "tools laid on the ground, oil lamps, the dark tower above",
-      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
-     },
-     "motion": "zoom_in"
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "రాజు ఆజ్ఞ",
+     "items": [
+      {
+       "text": "గడువు: 3 రోజులు",
+       "ok": true,
+       "at": 0.6
+      },
+      {
+       "text": "లేకపోతే 1200 మంది ప్రాణాలు",
+       "ok": false,
+       "at": 2.0
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "అప్పుడే అక్కడికి ఒక పన్నెండేళ్ల అబ్బాయి వచ్చాడు... బిసు కొడుకు ధర్మపదుడు.",
@@ -1508,6 +1829,56 @@
      },
      "motion": "zoom_in",
      "label": "ధర్మపదుడు"
+    }
+   ]
+  },
+  {
+   "narration": "కథ ప్రకారం, తండ్రిని ఎప్పుడూ చూడని ఆ పిల్లాడికి... తల్లి ఒక బరకోలి పండు ఇచ్చిందట.",
+   "narration_roman": "Katha prakaaram, thandrini eppudoo choodani aa pillaadiki... thalli oka Barakoli pandu ichchindhata.",
+   "chapter": 3,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "a mother giving her son a small fruit at the courtyard tree",
+   "shots": [
+    {
+     "still": {
+      "subject": "a mother placing a small round barkoli (jujube) fruit in her 12-year-old son's hand under a tree",
+      "moment": "she sends him to find his father",
+      "people": "an Odia mother in her 30s in a plain cotton saree with sindoor; a thin 12-year-old boy in a short dhoti with a cloth bundle",
+      "setting": "a village courtyard in 13th-century Odisha",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "warm late-morning sunlight, crisp shadows",
+      "camera": "medium close shot, 50 mm lens",
+      "grade": "warm ochre and dark stone tones, gentle contrast",
+      "details": "a jujube tree in a mud-walled courtyard, a clay pot, morning light",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ పండు ఏ చెట్టుదో... మీ నాన్న ఒక్కడే గుర్తుపడతాడు అని చెప్పిందట.",
+   "narration_roman": "Aa pandu e chettudho... mee naanna okkade gurthupadathaadu ani cheppindhata.",
+   "chapter": 3,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "the boy holding up the fruit before the master craftsman",
+   "shots": [
+    {
+     "still": {
+      "subject": "a boy holding up a small fruit before a grey-bearded master craftsman at the temple site",
+      "moment": "the old man recognises it, eyes filling with tears",
+      "people": "Bisu Maharana: an Odia master carver in his 50s, grey beard, white headcloth, dhoti; the 12-year-old boy",
+      "setting": "a 13th-century temple construction site on the Odisha coast: huge cut stone blocks, earthen ramps, timber scaffolds, ropes, elephants hauling stone, the half-built stone chariot temple rising",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "warm late-morning sunlight, crisp shadows",
+      "camera": "medium two-shot, 50 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "stone dust, chisels, the half-built temple behind",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1622,29 +1993,55 @@
    ]
   },
   {
+   "narration": "ఇంకో పాత కథనం ప్రకారం... ఆ తర్వాత ఈ పని మీదే శాపం పడిందని కూడా అంటారు.",
+   "narration_roman": "Inko paatha kathanam prakaaram... aa tharvaatha ee pani meedhe shaapam padindhani kooda antaaru.",
+   "chapter": 3,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "dark storm clouds over the half-finished temple",
+   "shots": [
+    {
+     "still": {
+      "subject": "dark storm clouds gathering over the half-finished stone temple on the shore",
+      "moment": "the work site suddenly empty and silent",
+      "people": "no people visible",
+      "setting": "a 13th-century temple construction site on the Odisha coast: huge cut stone blocks, earthen ramps, timber scaffolds, ropes, elephants hauling stone, the half-built stone chariot temple rising",
+      "weather": "a gathering storm over the sea",
+      "light": "dim grey storm light",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "abandoned scaffolds, ropes flapping, a lone chisel on a stone",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
    "narration": "అయితే చరిత్రకారులు ఏమంటారంటే... పంతొమ్మిదో శతాబ్దానికి ముందు ఈ కథకు ఎక్కడా రికార్డు లేదు.",
    "narration_roman": "Ayithe charithrakaarulu emantaarante... panthommidho shathaabdhaaniki mundhu ee kathaku ekkadaa record ledhu.",
    "chapter": 3,
    "search": "Konark Sun Temple",
    "visual_type": "ai_image",
-   "visual": "an archive table with old palm-leaf records and a blank page",
-   "shots": [
-    {
-     "still": {
-      "subject": "an archive table with old palm-leaf records and a blank page",
-      "moment": "no record found",
-      "people": "no people visible",
-      "setting": "an old manuscript archive room",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "top-down close-up, 50 mm lens",
-      "grade": "slightly desaturated period tones, soft film grain",
-      "details": "a magnifying glass over empty palm leaves, an oil lamp",
-      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
-     },
-     "motion": "zoom_in"
+   "visual": "checklist: ధర్మపదుడి కథ: ఆధారం?",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "ధర్మపదుడి కథ: ఆధారం?",
+     "items": [
+      {
+       "text": "19వ శతాబ్దానికి ముందు రికార్డు",
+       "ok": false,
+       "at": 2.5
+      },
+      {
+       "text": "మొదటి రాత: 1876 ఒడియా పుస్తకం",
+       "ok": true,
+       "at": 4.5
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "ఈ కథ మొదటిసారి రాతలో కనిపించింది... పద్దెనిమిది వందల డెబ్బై ఆరులో, ఒక ఒడియా పుస్తకంలో.",
@@ -1753,25 +2150,22 @@
    "chapter": 4,
    "search": "Konark Sun Temple",
    "visual_type": "ai_image",
-   "visual": "European sailors on a ship's deck looking at the dark temple on the Odisha coast",
-   "shots": [
-    {
-     "still": {
-      "subject": "European sailors on a ship's deck looking at the dark temple on the Odisha coast",
-      "moment": "naming the temple",
-      "people": "17th-century European sailors seen from behind: rough linen shirts, wool caps, rope in hand, on the deck of a wooden ship; no faces in close-up",
-      "setting": "the Bay of Bengal at night off the Konark coast: heavy dark waves, wooden sailing ships with square sails, a black temple silhouette on the shore",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "grey morning light",
-      "camera": "over-the-shoulder shot, 50 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "a telescope, a logbook, the black temple far away on the shore",
-      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
-     },
-     "motion": "zoom_in",
-     "label": "1676"
+   "visual": "document: బ్లాక్ పగోడా",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Bengal District Gazetteers: Puri (1908), Konarak",
+     "source": "L.S.S. O'Malley, Bengal District Gazetteers: Puri (1908), pp.271, 283-284",
+     "headline": "బ్లాక్ పగోడా",
+     "paragraphs": [
+      "The temple is also known as the Black Pagoda, a name given to it by captains of coasting vessels, for whom it formed a prominent landmark.",
+      "Four leagues E. & N. of Jagrenath Pagoda is the Black Pagoda, which at a distance (like the former) resembles a large ship under sail"
+     ],
+     "highlight": [
+      "a name given to it by captains of coasting vessels"
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "సముద్రం మీద నుంచి చూస్తే... ఈ గుడి నల్లగా, భయంకరంగా కనిపించేది.",
@@ -1998,6 +2392,188 @@
    ]
   },
   {
+   "narration": "మరి ఈ అయస్కాంతం కథ అసలు ఎక్కడ పుట్టింది? దానికీ ఒక జాడ ఉంది.",
+   "narration_roman": "Mari ee ayaskaantham katha asalu ekkada puttindhi? Dhaanikee oka jaada undhi.",
+   "chapter": 4,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "an old travel book open on a desk",
+   "shots": [
+    {
+     "still": {
+      "subject": "an old Persian travel manuscript open on a wooden desk, a drawing of a temple tower in the margin",
+      "moment": "a candle flickers over the page",
+      "people": "no people visible",
+      "setting": "a 13th-century Eastern Ganga royal court in Odisha: carved sandstone pillars, silk canopies, brass oil lamps, a raised throne platform",
+      "weather": "still air indoors",
+      "light": "warm golden oil-lamp light only, deep shadows",
+      "camera": "top-down close-up, 50 mm lens",
+      "grade": "slightly desaturated period tones, soft film grain",
+      "details": "calligraphy, an ink pot, a reed pen, a brass astrolabe",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text, readable text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "పదహారు వందల ఇరవై ఆరులో... మహమూద్ బిన్ అమీర్ వలీ అనే యాత్రికుడు ఈ గుడికి వచ్చాడు.",
+   "narration_roman": "Padhahaaru vandhala iravai aarulo... Mahmood bin Ameer Wali ane yaathrikudu ee gudiki vachchaadu.",
+   "chapter": 4,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "a 17th-century traveller from Balkh arriving at the ruined temple",
+   "shots": [
+    {
+     "still": {
+      "subject": "a 17th-century Central Asian traveller on horseback stopping before the dark, partly ruined temple",
+      "moment": "he looks up at the tower in wonder",
+      "people": "a traveller in his 40s in a long robe, turban and riding boots, with a local Odia guide in a dhoti",
+      "setting": "the Konark temple in the 1620s: dark stone tower partly broken, sand dunes around it",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "warm late-morning sunlight, crisp shadows",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "warm ochre and dark stone tones, gentle contrast",
+      "details": "the horse, saddlebags, a palm tree",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "గుడి పైభాగంలో వంద మణుగుల అయస్కాంత రాయి ఉందని... తన పుస్తకంలో రాశాడని బెహెరా అంటారు.",
+   "narration_roman": "Gudi paibhaagamlo vandha manugula ayaskaantha raayi undhani... thana pusthakamlo raashaadani Behera antaaru.",
+   "chapter": 4,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "the traveller writing in his book by lamplight",
+   "shots": [
+    {
+     "still": {
+      "subject": "the traveller writing in his book by an oil lamp, glancing out at the dark tower",
+      "moment": "his pen pauses on the word for loadstone",
+      "people": "a 17th-century Central Asian traveller in a long robe and turban",
+      "setting": "a 17th-century travellers' rest house near Konark",
+      "weather": "still air indoors",
+      "light": "warm golden oil-lamp light only, deep shadows",
+      "camera": "medium close shot, 50 mm lens",
+      "grade": "slightly desaturated period tones, soft film grain",
+      "details": "an oil lamp, an ink pot, the night sky and tower through a window",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "పదహారు వందల ఇరవై ఎనిమిదిలో గుడిని కొలిచారు... అప్పుడు శిఖరం మీద ఏముంది?",
+   "narration_roman": "Padhahaaru vandhala iravai enimidhilo gudini kolichaaru... appudu shikharam meedha emundhi?",
+   "chapter": 4,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "checklist: what the 1628 measurement found on top",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "1628 కొలత: శిఖరం పైన",
+     "items": [
+      {
+       "text": "రాతి కలశం",
+       "ok": false,
+       "at": 1.2
+      },
+      {
+       "text": "తామర శిఖ",
+       "ok": false,
+       "at": 2.6
+      },
+      {
+       "text": "ఇనుప కడ్డీ",
+       "ok": true,
+       "at": 4.0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఆ ఇనుప కడ్డీ పేరే చుంబక లోహ ధారణ... అంటే అయస్కాంత ఇనుప కడ్డీ!",
+   "narration_roman": "Aa inupa kaddee pere Chumbaka Loha Dhaarana... ante ayaskaantha inupa kaddee!",
+   "chapter": 4,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "a tall iron rod rising from the broken top of the tower",
+   "shots": [
+    {
+     "still": {
+      "subject": "a tall dark iron rod sticking up from the broken stone top of a temple tower against the sky",
+      "moment": "seabirds circling it",
+      "people": "no people visible",
+      "setting": "the top of the ruined Konark tower in the 1620s",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "warm late-morning sunlight, crisp shadows",
+      "camera": "low-angle telephoto shot, 200 mm lens",
+      "grade": "warm ochre and dark stone tones, gentle contrast",
+      "details": "broken amalaka stones, the iron rod, clouds",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in",
+     "label": "IRON ROD"
+    }
+   ]
+  },
+  {
+   "narration": "కలశాన్ని పట్టి ఉంచిన ఆ కడ్డీని చూసే... జనం అయస్కాంతం కథ అల్లారని బెహెరా అంటారు.",
+   "narration_roman": "Kalashaanni patti unchina aa kaddeeni choose... janam ayaskaantham katha allaarani Behera antaaru.",
+   "chapter": 4,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "villagers looking up at the rod and whispering",
+   "shots": [
+    {
+     "still": {
+      "subject": "villagers at the foot of the ruined tower pointing up at the iron rod and whispering",
+      "moment": "a story being born",
+      "people": "17th-century Odia villagers: men in dhotis and shoulder cloths, a woman in a saree",
+      "setting": "the ruined Konark temple in the 1600s, sand dunes around it",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "warm late-morning sunlight, crisp shadows",
+      "camera": "low-angle medium-wide shot, 28 mm lens",
+      "grade": "warm ochre and dark stone tones, gentle contrast",
+      "details": "the iron rod far above, sand, broken stones",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఇన్ని ఇనుప దూలాలు ఉన్న గుడిలో... అంత పెద్ద అయస్కాంతం ఉండేదన్న కథ నిలవదని కూడా ఆయన అంటారు.",
+   "narration_roman": "Inni inupa dhoolaalu unna gudilo... antha peddha ayaskaantham undedhanna katha nilavadhani kooda aayana antaaru.",
+   "chapter": 4,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "the iron beams inside the temple",
+   "shots": [
+    {
+     "still": {
+      "subject": "long iron beams running under the stone ceiling of a dark temple hall",
+      "moment": "a shaft of light along them",
+      "people": "no people visible",
+      "setting": "inside the sealed jagamohana hall of the Konark Sun Temple: a vast dark stone chamber, carved walls, huge stone beams, a slope of pale river sand filling the room",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "harsh dramatic side light, high contrast",
+      "camera": "low-angle wide shot, 24 mm lens",
+      "grade": "slightly desaturated period tones, soft film grain",
+      "details": "rusted iron beams, carved stone, dust in the light",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
    "narration": "అంటే అయస్కాంతం ఒక జానపద కథ మాత్రమే. కానీ అసలు ప్రశ్న అలాగే మిగిలింది...",
    "narration_roman": "Ante ayaskaantham oka jaanapadha katha maathrame. Kaani asalu prashna alaage migilindhi...",
    "chapter": 4,
@@ -2114,25 +2690,25 @@
    "chapter": 5,
    "search": "Konark Sun Temple",
    "visual_type": "ai_image",
-   "visual": "the surviving jagamohana of Konark, a pyramid of stepped stone roofs",
-   "shots": [
-    {
-     "still": {
-      "subject": "the surviving jagamohana of Konark, a pyramid of stepped stone roofs",
-      "moment": "the hall that still stands",
-      "people": "no people visible",
-      "setting": "the Konark Sun Temple, Odisha: a colossal 13th-century Kalinga-style temple of dark weathered khondalite stone shaped as a giant chariot, the surviving pyramidal jagamohana (porch hall) with three tiers of horizontal roof slabs, a high carved plinth lined with huge stone wheels, stone horses at the front, the ruined base of the fallen main tower behind, green lawns, casuarina trees, the Bay of Bengal nearby",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "warm late-morning sunlight, crisp shadows",
-      "camera": "wide frontal shot, 24 mm lens",
-      "grade": "warm ochre and dark stone tones, gentle contrast",
-      "details": "three tiers of roof slabs, carved figures on each tier, the lawn in front",
-      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
-     },
-     "motion": "zoom_in",
-     "label": "128 FEET"
+   "visual": "checklist: ఎత్తులు",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "ఎత్తులు",
+     "items": [
+      {
+       "text": "ప్రధాన శిఖరం ~227 అడుగులు (అంచనా)",
+       "ok": false,
+       "at": 1.0
+      },
+      {
+       "text": "జగమోహనం 128 అడుగులు",
+       "ok": true,
+       "at": 3.4
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "పదహారో శతాబ్దంలో అక్బర్ కాలం నాటి ఐన్ ఎ అక్బరీ కూడా... ఈ గుడి గొప్పదనాన్ని రాసింది.",
@@ -2153,6 +2729,56 @@
       "camera": "top-down close-up, 50 mm",
       "grade": "slightly desaturated period tones, soft film grain",
       "details": "Persian script, a painted margin, an ink pot",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "దీని ఖర్చు ఒడిశాకు పన్నెండేళ్లు వచ్చిన ఆదాయం అని... ఐన్ ఎ అక్బరీ అంటుంది.",
+   "narration_roman": "Dheeni kharchu Odishaaku pannendellu vachchina aadhaayam ani... Ain e Akbari antundhi.",
+   "chapter": 5,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "a Mughal scribe writing the Ain-i-Akbari",
+   "shots": [
+    {
+     "still": {
+      "subject": "a Mughal court scribe writing in a large illuminated manuscript",
+      "moment": "gold coins heaped beside the page",
+      "people": "a Mughal scribe in his 50s in a white jama and turban",
+      "setting": "a 16th-century Mughal record office: arches, carpets, low desks",
+      "weather": "still air indoors",
+      "light": "warm golden oil-lamp light only, deep shadows",
+      "camera": "medium close shot, 50 mm lens",
+      "grade": "slightly desaturated period tones, soft film grain",
+      "details": "illuminated margins, an ink pot, heaps of gold coins, a reed pen",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text, readable text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఎంత పెద్ద విమర్శకులైనా దీన్ని చూసి... ఆశ్చర్యపోయి నిలబడిపోతారని కూడా అందులో రాశారు.",
+   "narration_roman": "Entha peddha vimarshakulainaa dheenni choosi... aashcharyapoyi nilabadipothaarani kooda andhulo raashaaru.",
+   "chapter": 5,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "16th-century visitors standing amazed before the full temple",
+   "shots": [
+    {
+     "still": {
+      "subject": "16th-century visitors standing frozen in awe before the complete towering sun temple",
+      "moment": "they look up, mouths open",
+      "people": "Mughal-era nobles in jamas and turbans with Odia guides in dhotis",
+      "setting": "the complete Konark Sun Temple in the 1500s, its tall curved tower intact",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "golden sunrise light on the dark stone",
+      "camera": "low-angle wide shot, 24 mm lens",
+      "grade": "warm ochre and dark stone tones, gentle contrast",
+      "details": "the tall curved tower, carved wheels, horses, crowds",
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in"
@@ -2190,25 +2816,30 @@
    "chapter": 5,
    "search": "Konark Sun Temple",
    "visual_type": "ai_image",
-   "visual": "horsemen riding along the beach toward the temple at dusk",
-   "shots": [
-    {
-     "still": {
-      "subject": "horsemen riding along the beach toward the temple at dusk",
-      "moment": "a raid approaching",
-      "people": "16th-century cavalry in silhouette, no faces",
-      "setting": "the Odisha coast near Konark in the 13th century: a wide golden beach, rolling waves of the Bay of Bengal, casuarina and palm trees, the dark temple rising behind the dunes",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "golden-hour light, long shadows, glowing rim light",
-      "camera": "wide tracking shot, 35 mm",
-      "grade": "slightly desaturated period tones, soft film grain",
-      "details": "dust and spray kicked up, the temple dark against a red sky, no violence shown",
-      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
-     },
-     "motion": "zoom_in",
-     "label": "1568"
+   "visual": "checklist: కాలాపహాడ్ కథ",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "కాలాపహాడ్ కథ",
+     "items": [
+      {
+       "text": "1568: ఒడిశా మీద దాడి",
+       "ok": true,
+       "at": 1.5
+      },
+      {
+       "text": "కోణార్క్‌ను పాడు చేశాడు?",
+       "ok": false,
+       "at": 5.0
+      },
+      {
+       "text": "గట్టి రుజువు",
+       "ok": false,
+       "at": 7.5
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "కొందరు చరిత్రకారులు ఇంకో మాట అంటారు... ఆ శిఖరం మొదటి నుంచీ బలహీనంగానే ఉండేది.",
@@ -2261,6 +2892,31 @@
    ]
   },
   {
+   "narration": "భూకంపం, పిడుగు, ఇసుక నేల, కట్టడంలో లోపం... ఇలా ఒక్కొక్కరు ఒక్కో కారణం చెబుతారు.",
+   "narration_roman": "Bhookampam, pidugu, isuka nela, kattadamlo lopam... ilaa okkokkaru okko kaaranam chebuthaaru.",
+   "chapter": 5,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "lightning striking the tall temple tower in a storm",
+   "shots": [
+    {
+     "still": {
+      "subject": "a bolt of lightning striking near the tall temple tower during a violent coastal storm",
+      "moment": "rain lashing the dark stone",
+      "people": "no people visible",
+      "setting": "the Odisha coast near Konark in the 13th century: a wide golden beach, rolling waves of the Bay of Bengal, casuarina and palm trees, the dark temple rising behind the dunes",
+      "weather": "a violent cyclone storm, lightning",
+      "light": "blue-white lightning flash",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "warm ochre and dark stone tones, gentle contrast",
+      "details": "lightning, sheets of rain, waves, palm trees bending",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
    "narration": "అసలు అది పూర్తిగా కట్టబడిందో లేదో కూడా... ఇప్పటికీ ఖచ్చితంగా ఎవరికీ తెలియదు.",
    "narration_roman": "Asalu adhi poorthigaa kattabadindho ledho kooda... ippatikee khachchithamgaa evarikee theliyadhu.",
    "chapter": 5,
@@ -2279,6 +2935,162 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
       "details": "empty scaffolds, ropes hanging, no workers, mist",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "పదహారు వందల ఇరవై ఏడు నాటికే... ఈ గుడి పాడుబడిపోయిందని పాత రికార్డులు చెబుతాయి.",
+   "narration_roman": "Padhahaaru vandhala iravai edu naatike... ee gudi paadubadipoyindhani paatha recordlu chebuthaayi.",
+   "chapter": 5,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "the deserted temple overgrown with plants",
+   "shots": [
+    {
+     "still": {
+      "subject": "the deserted dark temple with plants growing from its cracks, sand piling against its walls",
+      "moment": "no worshippers left",
+      "people": "no people visible",
+      "setting": "the deserted Konark temple in the 1600s",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "warm late-morning sunlight, crisp shadows",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "warm ochre and dark stone tones, gentle contrast",
+      "details": "creepers, banyan roots in the stones, drifting sand, broken sculptures",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "అప్పుడు ఖుర్దా రాజు... సూర్య విగ్రహాన్ని పూరీ జగన్నాథ ఆలయానికి తరలించాడని అంటారు.",
+   "narration_roman": "Appudu Khurdhaa raaju... Soorya vigrahaanni Puri Jagannaatha aalayaaniki tharalinchaadani antaaru.",
+   "chapter": 5,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "priests carrying the sun-god image away in a palanquin",
+   "shots": [
+    {
+     "still": {
+      "subject": "priests carrying a covered stone image of the sun god in a palanquin along a sandy road at dawn",
+      "moment": "the procession leaves the deserted temple",
+      "people": "Odia priests in white dhotis with sandal tilak, soldiers of the Khurda king with spears",
+      "setting": "a sandy coastal road from Konark toward Puri in the 1620s",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "pale dawn light",
+      "camera": "wide tracking shot, 35 mm lens",
+      "grade": "warm ochre and dark stone tones, gentle contrast",
+      "details": "a cloth-covered palanquin, conch shells, torches, the dark temple behind",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "గుడి ముందు ఉండే అరుణ స్తంభం కూడా... తర్వాత పూరీకి చేరింది.",
+   "narration_roman": "Gudi mundhu unde Aruna sthambham kooda... tharvaatha Puriki cherindhi.",
+   "chapter": 5,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "map: the sun pillar's journey from Konark to Puri",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        86.0945,
+        19.8876
+       ],
+       "label": "కోణార్క్",
+       "at": 0.6
+      },
+      {
+       "lonlat": [
+        85.8181,
+        19.8048
+       ],
+       "label": "పూరీ జగన్నాథ ఆలయం",
+       "at": 2.0
+      }
+     ],
+     "routes": [
+      {
+       "from": [
+        86.0945,
+        19.8876
+       ],
+       "to": [
+        85.8181,
+        19.8048
+       ],
+       "at": 2.4,
+       "color": "#F59E0B",
+       "dashed": true
+      }
+     ],
+     "focus": [
+      [
+       85.7,
+       19.7
+      ],
+      [
+       86.2,
+       20.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఇప్పటికీ పూరీ జగన్నాథ ఆలయం సింహద్వారం ముందు... ఆ స్తంభం నిలబడి ఉంది!",
+   "narration_roman": "Ippatikee Puri Jagannaatha aalayam simhadhvaaram mundhu... aa sthambham nilabadi undhi!",
+   "chapter": 5,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "the tall pillar before the Lion Gate of the Puri temple",
+   "shots": [
+    {
+     "still": {
+      "subject": "a tall slender sixteen-sided dark stone pillar standing before a temple's lion gate, crowds around it",
+      "moment": "pilgrims touching its base",
+      "people": "Odia pilgrims: women in bright cotton sarees, men in dhotis and shoulder cloths",
+      "setting": "the eastern Lion Gate of the Jagannath temple, Puri, Odisha: Kalinga-style gateway, Grand Road",
+      "weather": "clear weather",
+      "light": "bright midday sun",
+      "camera": "low-angle shot, 24 mm lens",
+      "grade": "warm ochre and dark stone tones, gentle contrast",
+      "details": "two stone lions at the gate, flags, flower sellers, a small figure on the pillar top",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "దాని పైన సూర్యుడి సారథి అరుణుడి బొమ్మ ఉంటుంది... ఒకే నల్ల రాతి స్తంభం అది.",
+   "narration_roman": "Dhaani paina Sooryudi saarathi Arunudi bomma untundhi... oke nalla raathi sthambham adhi.",
+   "chapter": 5,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "close-up of the small kneeling figure of Aruna on top of the pillar",
+   "shots": [
+    {
+     "still": {
+      "subject": "the small kneeling figure of Aruna, the sun's charioteer, carved on top of a dark stone pillar",
+      "moment": "the sun rising behind it",
+      "people": "no people visible",
+      "setting": "the top of the Aruna pillar at Puri",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "golden sunrise backlight",
+      "camera": "telephoto close-up, 200 mm lens",
+      "grade": "warm ochre and dark stone tones, gentle contrast",
+      "details": "polished dark chlorite stone, folded hands of the figure, a lotus capital",
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in"
@@ -2352,24 +3164,25 @@
    "chapter": 5,
    "search": "Konark Sun Temple",
    "visual_type": "ai_image",
-   "visual": "the lonely jagamohana among heaps of fallen stone around 1900",
-   "shots": [
-    {
-     "still": {
-      "subject": "the lonely jagamohana among heaps of fallen stone around 1900",
-      "moment": "the last survivor",
-      "people": "no people visible",
-      "setting": "the Konark temple ruins in about 1900: the stump of the fallen tower, heaps of fallen carved stones, wooden scaffolding on the jagamohana, sand dunes, a British-era survey tent",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "warm late-morning sunlight, crisp shadows",
-      "camera": "wide shot, 24 mm lens",
-      "grade": "slightly desaturated period tones, soft film grain",
-      "details": "cracks in the walls, fallen blocks everywhere, sand drifting",
-      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
-     },
-     "motion": "zoom_in"
+   "visual": "checklist: ఇప్పుడు ఏం మిగిలింది?",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "ఇప్పుడు ఏం మిగిలింది?",
+     "items": [
+      {
+       "text": "ప్రధాన శిఖరం",
+       "ok": false,
+       "at": 1.0
+      },
+      {
+       "text": "జగమోహనం (పగుళ్లతో)",
+       "ok": true,
+       "at": 2.6
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "అప్పుడు బ్రిటిష్ ప్రభుత్వం... ఎవరూ ఊహించని ఒక పని చేసింది.",
@@ -2427,25 +3240,22 @@
    "chapter": 5,
    "search": "Konark Sun Temple",
    "visual_type": "ai_image",
-   "visual": "an official order being stamped with a wax seal on a desk",
-   "shots": [
-    {
-     "still": {
-      "subject": "an official order being stamped with a wax seal on a desk",
-      "moment": "the official order of 1903",
-      "people": "a colonial official's hand in a white sleeve, no face",
-      "setting": "a colonial office",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "soft window light",
-      "camera": "extreme close-up, 85 mm lens",
-      "grade": "slightly desaturated period tones, soft film grain",
-      "details": "a red wax seal, an official letter, a quill pen",
-      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
-     },
-     "motion": "zoom_in",
-     "label": "1903"
+   "visual": "document: హాలు నిండా ఇసుక",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Bengal District Gazetteers: Puri (1908), Konarak",
+     "source": "L.S.S. O'Malley, Bengal District Gazetteers: Puri (1908), p.280",
+     "headline": "హాలు నిండా ఇసుక",
+     "paragraphs": [
+      "In 1901 Government directed its excavation from the sand in which it was buried, and the work of conservation was begun in 1902.",
+      "the porch has been filled inside with stone and sand"
+     ],
+     "highlight": [
+      "the porch has been filled inside with stone and sand"
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "జగమోహనం తలుపులన్నీ మూసేసి... లోపలంతా ఇసుకతో నింపేయండి!",
@@ -2572,25 +3382,25 @@
    "chapter": 6,
    "search": "Konark Sun Temple",
    "visual_type": "ai_image",
-   "visual": "workers removing sand from inside the hall through a small opening, with a trolley",
-   "shots": [
-    {
-     "still": {
-      "subject": "workers removing sand from inside the hall through a small opening, with a trolley",
-      "moment": "the sand coming out",
-      "people": "ASI conservation workers in hard hats and reflective vests, seen from behind or at a distance",
-      "setting": "the sealed hall of the Konark temple with a narrow work opening and a steel platform",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "harsh dramatic side light, high contrast",
-      "camera": "medium shot, 35 mm lens",
-      "grade": "warm ochre and dark stone tones, gentle contrast",
-      "details": "a narrow tunnel opening, a small rail trolley full of sand, lamps",
-      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
-     },
-     "motion": "zoom_in",
-     "label": "2022"
+   "visual": "checklist: జగమోహనం ఇసుక",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "జగమోహనం ఇసుక",
+     "items": [
+      {
+       "text": "1903: ఇసుకతో నింపారు",
+       "ok": true,
+       "at": 0.8
+      },
+      {
+       "text": "2022: తీయడం మొదలు",
+       "ok": true,
+       "at": 2.6
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "లోపలి రాతి గోడలు దెబ్బ తినకుండా... ఆ పని చాలా జాగ్రత్తగా జరుగుతోంది.",
@@ -2721,6 +3531,112 @@
    ]
   },
   {
+   "narration": "గుడి కట్టినప్పుడు సముద్రం దీని పక్కనే ఉండేది... ఇప్పుడు దాదాపు రెండున్నర కిలోమీటర్ల దూరం జరిగింది.",
+   "narration_roman": "Gudi kattinappudu samudhram dheeni pakkane undedhi... ippudu dhaadhaapu rendunnara kilometerla dhooram jarigindhi.",
+   "chapter": 6,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "aerial view: the temple and the distant sea beyond the casuarina belt",
+   "shots": [
+    {
+     "still": {
+      "subject": "an aerial view of the Konark temple with a wide belt of casuarina forest and sand between it and the sea",
+      "moment": "waves breaking far away on the shore",
+      "people": "no people visible",
+      "setting": "the Konark Sun Temple today: the great dark-stone pyramidal porch (jagamohana) on a high carved plinth with giant stone wheels, the ruined base of the fallen tower behind it, green lawns, casuarina trees",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "warm late-morning sunlight, crisp shadows",
+      "camera": "high aerial shot, 24 mm lens",
+      "grade": "warm ochre and dark stone tones, gentle contrast",
+      "details": "the dark porch, lawns, casuarina trees, a distant white surf line",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "ప్రతి ఏటా మాఘ మాసం సప్తమి రోజు... వేల మంది భక్తులు ఇక్కడికి వస్తారు.",
+   "narration_roman": "Prathi etaa Maagha maasam sapthami roju... vela mandhi bhakthulu ikkadiki vasthaaru.",
+   "chapter": 6,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "checklist: the Magha Saptami day at Konark",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "మాఘ సప్తమి, కోణార్క్",
+     "items": [
+      {
+       "text": "చంద్రభాగ కొలనులో స్నానం",
+       "ok": true,
+       "at": 1.0
+      },
+      {
+       "text": "సముద్రం మీద సూర్యోదయం",
+       "ok": true,
+       "at": 2.4
+      },
+      {
+       "text": "గుడి దగ్గర జాతర",
+       "ok": true,
+       "at": 3.8
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "తెల్లవారకముందే చంద్రభాగ కొలనులో స్నానం చేసి... సముద్రం మీద సూర్యోదయం చూస్తారు.",
+   "narration_roman": "Thellavaarakamundhe Chandhrabhaaga kolanulo snaanam chesi... samudhram meedha sooryodhayam choosthaaru.",
+   "chapter": 6,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "pilgrims bathing at dawn and watching the sun rise over the sea",
+   "shots": [
+    {
+     "still": {
+      "subject": "crowds of pilgrims standing waist-deep in a pool and on the beach, folded hands toward the rising sun",
+      "moment": "the first red sliver of the sun over the sea",
+      "people": "Odia pilgrims: women in wet cotton sarees with sindoor, men in white dhotis, children",
+      "setting": "the Chandrabhaga beach near Konark, Odisha, today",
+      "weather": "light dawn mist",
+      "light": "red-gold sunrise",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "warm ochre and dark stone tones, gentle contrast",
+      "details": "oil lamps floating, marigolds, mist over the water, a red sun on the horizon",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ రోజు సూర్యుడు తన రథంతో కనిపిస్తాడని... భక్తుల నమ్మకం.",
+   "narration_roman": "Aa roju Sooryudu thana rathamtho kanipisthaadani... bhakthula nammakam.",
+   "chapter": 6,
+   "search": "Konark Sun Temple",
+   "visual_type": "ai_image",
+   "visual": "the rising sun glowing like a chariot over the sea",
+   "shots": [
+    {
+     "still": {
+      "subject": "the huge rising sun over the sea, its glow shaped by clouds like a faint golden chariot with horses",
+      "moment": "the moment of sunrise",
+      "people": "silhouettes of pilgrims with raised folded hands in the foreground",
+      "setting": "the Bay of Bengal seen from the beach near Konark",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "blazing golden sunrise",
+      "camera": "wide telephoto shot, 135 mm lens",
+      "grade": "warm ochre and dark stone tones, gentle contrast",
+      "details": "golden rays, clouds, waves, birds",
+      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
    "narration": "మీ జేబులోని పది రూపాయల నోటు వెనక చూడండి... అక్కడ ఉన్నది ఈ కోణార్క్ గుడే!",
    "narration_roman": "Mee jebuloni padhi roopaayala notu venaka choodandi... akkada unnadhi ee Konark gude!",
    "chapter": 6,
@@ -2802,24 +3718,25 @@
    "chapter": 6,
    "search": "Konark Sun Temple",
    "visual_type": "ai_image",
-   "visual": "the compass on a ship's deck pointing steadily north, calm sea beyond",
-   "shots": [
-    {
-     "still": {
-      "subject": "the compass on a ship's deck pointing steadily north, calm sea beyond",
-      "moment": "the calm answer revealed",
-      "people": "no people visible",
-      "setting": "the deck of a wooden ship off the Odisha coast",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "warm late-morning sunlight, crisp shadows",
-      "camera": "close-up, 50 mm lens",
-      "grade": "warm ochre and dark stone tones, gentle contrast",
-      "details": "a brass compass needle still, sunlight on the glass",
-      "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
-     },
-     "motion": "zoom_in"
+   "visual": "checklist: అసలు సమాధానం",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "అసలు సమాధానం",
+     "items": [
+      {
+       "text": "అయస్కాంతం ఓడల్ని లాగింది",
+       "ok": false,
+       "at": 1.2
+      },
+      {
+       "text": "నావికుల జానపద కథ",
+       "ok": true,
+       "at": 3.4
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "కానీ అసలు అద్భుతం ఇదే... ఎనిమిది వందల ఏళ్ల క్రితం రాతితో సమయం చెప్పిన చక్రాలు.",
@@ -2932,13 +3849,13 @@
  ],
  "shorts": [
   {
-   "from": 61,
-   "to": 67,
+   "from": 76,
+   "to": 82,
    "title": "ఓడల్ని లాగిన గుడి?! | Konark's magnet legend"
   },
   {
-   "from": 46,
-   "to": 53,
+   "from": 58,
+   "to": 67,
    "title": "12 ఏళ్ల పిల్లాడు పూర్తి చేసిన గుడి! | The Dharmapada legend"
   }
  ],
@@ -2951,9 +3868,9 @@
     11,
     12,
     13,
-    14,
-    21,
-    99
+    15,
+    27,
+    133
    ],
    "status": "fact",
    "sources": [
@@ -2966,13 +3883,13 @@
    "claim": "The temple is the Sun god's chariot: 12 pairs of large wheels (24) and seven horses; only one horse is well preserved.",
    "beats": [
     8,
-    22,
-    23,
-    24,
-    25,
-    26,
+    28,
     29,
-    30
+    30,
+    31,
+    32,
+    35,
+    36
    ],
    "status": "fact",
    "sources": [
@@ -2984,7 +3901,7 @@
   {
    "claim": "Each wheel is about 2.9 m (9.5 ft) across.",
    "beats": [
-    28
+    34
    ],
    "status": "fact",
    "sources": [
@@ -2996,11 +3913,11 @@
   {
    "claim": "The 24 wheels are read as the fortnights/months of the year; each has eight major spokes for the eight divisions (3 hours each) of the day.",
    "beats": [
-    27,
-    32,
     33,
-    34,
-    36
+    38,
+    39,
+    40,
+    42
    ],
    "status": "fact",
    "sources": [
@@ -3012,10 +3929,10 @@
   {
    "claim": "The wheel works as a vertical sundial that can tell the time of day from its shadow.",
    "beats": [
-    31,
-    35,
     37,
-    99
+    41,
+    43,
+    133
    ],
    "status": "fact",
    "sources": [
@@ -3027,8 +3944,8 @@
   {
    "claim": "It is built of khondalite and chlorite stone; a separate dance hall stands in front.",
    "beats": [
-    39,
-    42
+    45,
+    48
    ],
    "status": "fact",
    "sources": [
@@ -3041,12 +3958,12 @@
   {
    "claim": "Samba Purana legend: Krishna's son Samba, cursed with leprosy, was cured by the Sun god; historians place Samba's first Sun temple at Multan; 'Konark' = Kona (corner) + Arka (Sun).",
    "beats": [
-    15,
     16,
     17,
     18,
     19,
-    20
+    20,
+    21
    ],
    "status": "legend",
    "sources": [
@@ -3058,21 +3975,21 @@
   {
    "claim": "Dharmapada legend: chief craftsman Bishu Maharana's 12-year-old son placed the last stone and jumped into the sea to save 1,200 craftsmen; first written down in 1876.",
    "beats": [
-    43,
-    44,
-    45,
-    46,
-    47,
-    48,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
     55,
     56,
-    57
+    57,
+    58,
+    59,
+    60,
+    61,
+    64,
+    65,
+    66,
+    67,
+    69,
+    70,
+    71,
+    72
    ],
    "status": "legend",
    "sources": [
@@ -3085,13 +4002,14 @@
    "claim": "The temple is also known as the Black Pagoda.",
    "beats": [
     3,
-    59,
-    60
+    74,
+    75
    ],
    "status": "fact",
    "sources": [
     "https://www.britannica.com/place/Surya-Deula",
-    "https://archive.org/details/konarkblackpagod00behe"
+    "https://archive.org/details/konarkblackpagod00behe",
+    "https://archive.org/details/in.ernet.dli.2015.206884"
    ],
    "quote": "Also known as: Black Pagoda, Surya Deul, Surya Deula (Britannica); book title 'Konark: The Black Pagoda' (Behera)"
   },
@@ -3101,10 +4019,10 @@
     0,
     1,
     2,
-    61,
-    62,
-    63,
-    64
+    76,
+    77,
+    78,
+    79
    ],
    "status": "legend",
    "sources": [
@@ -3117,12 +4035,12 @@
    "claim": "There is no evidence that a magnet at Konark pulled ships; it is a fable that has never been verified.",
    "beats": [
     4,
-    65,
-    66,
-    67,
-    68,
-    97,
-    98
+    80,
+    81,
+    82,
+    90,
+    131,
+    132
    ],
    "status": "debunked",
    "sources": [
@@ -3134,12 +4052,12 @@
   {
    "claim": "The main tower was about 227 ft tall; in 1837 only one fragment stood, and a gale brought the last of it down in October 1848.",
    "beats": [
-    69,
-    70,
-    71,
-    77,
-    79,
-    80
+    91,
+    92,
+    93,
+    101,
+    109,
+    110
    ],
    "status": "fact",
    "sources": [
@@ -3152,8 +4070,8 @@
   {
    "claim": "The surviving porch (Jagamohana) is about 39 m (128 ft) high.",
    "beats": [
-    72,
-    81
+    94,
+    111
    ],
    "status": "fact",
    "sources": [
@@ -3165,7 +4083,7 @@
   {
    "claim": "Abul Fazl's Ain-i-Akbari (16th century) wrote about the temple.",
    "beats": [
-    73
+    95
    ],
    "status": "fact",
    "sources": [
@@ -3177,10 +4095,10 @@
   {
    "claim": "Kalapahar raided Odisha in 1568; that he ruined Konark is only a tradition without reliable evidence; some think the tower was weak or never finished.",
    "beats": [
-    74,
-    75,
-    76,
-    78
+    98,
+    99,
+    100,
+    103
    ],
    "status": "legend",
    "sources": [
@@ -3193,30 +4111,31 @@
    "claim": "In 1903 the Jagamohana was filled with sand and its entrances closed on the Bengal government's order to stop it collapsing; engineer Bishan Swarup ran the work.",
    "beats": [
     7,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87
+    112,
+    113,
+    114,
+    115,
+    116,
+    117
    ],
    "status": "fact",
    "sources": [
     "https://archive.org/details/konarkblackpagod00behe",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12203308/",
-    "https://www.britannica.com/place/Surya-Deula"
+    "https://www.britannica.com/place/Surya-Deula",
+    "https://archive.org/details/in.ernet.dli.2015.206884"
    ],
    "quote": "filled with sand in 1903 by the order of J.A. Baurdillon, then Lieutenant governor of Bengal (Behera; the PMC review names Sir John Woodburn, so the video names neither) ... Bishan Swarup, Executive Engineer in charge of conservation work"
   },
   {
    "claim": "A project to remove the sand and restore the entrance hall began in 2022.",
    "beats": [
-    88,
-    89,
-    90,
-    91,
-    92,
-    93
+    118,
+    119,
+    120,
+    121,
+    122,
+    123
    ],
    "status": "fact",
    "sources": [
@@ -3228,7 +4147,7 @@
   {
    "claim": "UNESCO made the Sun Temple a World Heritage Site in 1984.",
    "beats": [
-    94
+    124
    ],
    "status": "fact",
    "sources": [
@@ -3240,7 +4159,7 @@
   {
    "claim": "The ₹10 banknote (Mahatma Gandhi New Series) shows the Sun Temple, Konark on its reverse.",
    "beats": [
-    95
+    129
    ],
    "status": "fact",
    "sources": [
@@ -3248,6 +4167,220 @@
     "https://www.business-standard.com/article/economy-policy/this-is-how-the-new-rs-10-note-looks-like-118010500728_1.html"
    ],
    "quote": "The new denomination has motif of Sun Temple, Konark on the reverse, depicting the country's cultural heritage. (RBI press release, Jan 2018)"
+  },
+  {
+   "claim": "Ganga inscriptions name the place Konakona (Konark = the Arka, sun, at Kona).",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.206884",
+    "https://archive.org/details/konarkblackpagod00behe"
+   ],
+   "quote": "Inscriptions record the fact that he built a temple to the sun-god at Konakona, from which it appears that the modern name stands for Konarka, meaning \"the arka (sun-god) at Kona.\"",
+   "beats": [
+    14
+   ]
+  },
+  {
+   "claim": "Madala Panji legend: officer Sivai Santra's stones vanished in the pool until an old woman's hot kheer taught him to build from the edges; the same story is told of Chandragupta.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/konarkblackpagod00behe",
+    "https://archive.org/details/in.ernet.dli.2015.206884"
+   ],
+   "quote": "You are behaving like Sivai Santra. He is throwing stones into the centre of water. Instead, he should start from the edges to build the temple ... A similar legend is associated with Chandragupta Maurya",
+   "beats": [
+    22,
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "claim": "The masonry is dry (no mortar); finely dressed stones are held by balance and iron dowels/cramps.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/konarkblackpagod00behe",
+    "https://sahapedia.org/konark-sun-temple-unique-marriage-of-form-and-concept"
+   ],
+   "quote": "The masonry is of the dry order, mortar has not been used in the joints ... At places iron dowels have been used to keep the stone slabs in position.",
+   "beats": [
+    49,
+    50
+   ]
+  },
+  {
+   "claim": "Huge wrought-iron beams, about 5.5-6.4 m (18-21 ft) long, support the ceilings.",
+   "status": "fact",
+   "sources": [
+    "https://doi.org/10.56042/ijtk.v24i9.17079",
+    "https://archive.org/details/in.ernet.dli.2015.206884"
+   ],
+   "quote": "The iron beams are considerably large, measuring between 5.5 and 6.4 meters in length ... The iron employed in the beams of the Konark Sun Temple has been conclusively identified as wrought iron.",
+   "beats": [
+    51,
+    52
+   ]
+  },
+  {
+   "claim": "Despite the sea air, the beams show only surface rust after about 800 years.",
+   "status": "fact",
+   "sources": [
+    "https://doi.org/10.56042/ijtk.v24i9.17079",
+    "https://odishatv.in/news/miscellaneous/union-steel-minister-in-awe-of-800-year-old-iron-beams-in-konark-sun-temple-171421"
+   ],
+   "quote": "Despite their proximity to the seacoast, the iron beams remain in remarkably good condition, exhibiting only surface-level rusting",
+   "beats": [
+    53
+   ]
+  },
+  {
+   "claim": "Engineer M.H. Arnott (quoted in the 1908 gazetteer): a broken girder showed small iron lengths stacked like bricks and welded.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.206884"
+   ],
+   "quote": "The iron was wrought into small lengths about 1 foot to 1½ feet in length and from 3 to 4 inches square, and these small lengths were placed end on, and side by side, somewhat in the same way as bricks are placed",
+   "beats": [
+    54
+   ]
+  },
+  {
+   "claim": "Dharmapada legend: his mother gave him a barkoli fruit that only his father could identify.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/konarkblackpagod00behe",
+    "https://archive.org/details/in.ernet.dli.2015.206884"
+   ],
+   "quote": "his mother gave him the fruit of barakoli tree that grew in their courtyard, telling him that only his father could identify it.",
+   "beats": [
+    62,
+    63
+   ]
+  },
+  {
+   "claim": "In one old version a curse fell on the work and the porch was left unfinished.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.206884"
+   ],
+   "quote": "But a curse fell on the work, and the porch was left unfinished up to the final vase.",
+   "beats": [
+    68
+   ]
+  },
+  {
+   "claim": "Behera: the traveller Mahmud bin Amir Wali (1626) wrote of a loadstone of about 100 maunds on top.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/konarkblackpagod00behe"
+   ],
+   "quote": "Mahmud Bin Amir Wali from Balkh, who visited the temple in 1626 records that \"at the top of the building there is a single piece of loadstone approximately 100 maunds in weight.\"",
+   "beats": [
+    83,
+    84,
+    85
+   ]
+  },
+  {
+   "claim": "In the 1628 measurement the kalasa and lotus finial were gone but an iron rod, 'chumbaka luha dharana', stood on top; Behera says the loadstone story grew from it, and iron beams contradict it.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/konarkblackpagod00behe"
+   ],
+   "quote": "In 1628 A.D. when measurement of the empty temple was taken, the Kalasa and lotus finial of the temple had been broken but chumbaka luha dharana, magnetic iron road, was still existing. It appears that the story of the loadstone gained currency when people failed to understand the device to hold the Kalasa in position.",
+   "beats": [
+    86,
+    87,
+    88,
+    89
+   ]
+  },
+  {
+   "claim": "The Ain-i-Akbari says its cost was twelve years' revenue of the province and that even critics stand astonished.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.206884",
+    "https://archive.org/details/konarkblackpagod00behe"
+   ],
+   "quote": "Its cost was defrayed by twelve years' revenue of the province. Even those whose judgment is critical, and who are difficult to please, stand astonished at its sight.",
+   "beats": [
+    96,
+    97
+   ]
+  },
+  {
+   "claim": "The tower's fall is variously blamed on earthquake, lightning, the sandy foundation or faulty construction.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.206884"
+   ],
+   "quote": "It is ascribed by some to earthquake or lightning, by others to the failure of the marshy or sandy foundation to support so enormous a mass, and by others again to faulty construction.",
+   "beats": [
+    102
+   ]
+  },
+  {
+   "claim": "By 1627 the temple was deserted; the Raja of Khurda is said to have moved the sun image to a shrine in the Jagannath temple, Puri.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.206884"
+   ],
+   "quote": "In 1627 the tower was so dilapidated, and the shrine so deserted ... that Narasinhadeva, Raja of Khurda, removed the presiding image of the sun-god to the temple of Indra in the inner enclosure of the Jagannath temple.",
+   "beats": [
+    104,
+    105
+   ]
+  },
+  {
+   "claim": "The Aruna Stambha, a single dark-stone column topped by Aruna, stood before the temple and now stands before the Lion Gate of the Puri Jagannath temple.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/konarkblackpagod00behe",
+    "https://sahapedia.org/konark-sun-temple-unique-marriage-of-form-and-concept"
+   ],
+   "quote": "the Aruna pillar was removed from Konark by the Marathaguru Brahamachari Gosain and placed it in front of the simha dvara (Lion's Gate) of Jagannath temple",
+   "beats": [
+    106,
+    107,
+    108
+   ]
+  },
+  {
+   "claim": "The temple was built on the shoreline; the sea is now about 1.5 miles (2.4 km) away.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.206884",
+    "https://sahapedia.org/konark-sun-temple-unique-marriage-of-form-and-concept"
+   ],
+   "quote": "Originally built on the shoreline of the Bay of Bengal, at a site also known as Arka Kshetra ('sun realm'), the temple is now far from the sea. (Sahapedia) / The sea is about a mile and a half to the south-east of the temple (O'Malley 1908)",
+   "beats": [
+    125
+   ]
+  },
+  {
+   "claim": "On the seventh day of Magha, crowds bathe before dawn in the Chandrabhaga pool and watch the sunrise; a fair is held.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.206884",
+    "https://sahapedia.org/konark-sun-temple-unique-marriage-of-form-and-concept"
+   ],
+   "quote": "On the seventh day of Magha (January–February) crowds of people descend on Konark to take pre-dawn purification dips in a pool, a vestige of the Chandrabhaga river. A fair accompanies this ritual congregation.",
+   "beats": [
+    126,
+    127
+   ]
+  },
+  {
+   "claim": "Pilgrims believe the sun god is seen with his chariot on that day.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.206884"
+   ],
+   "quote": "it is believed that on this day the sun-god is seen with his chariot.",
+   "beats": [
+    128
+   ]
   }
  ]
 }
