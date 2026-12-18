@@ -13,6 +13,7 @@ on:
       voice: { description: "'tts' = no takes, Indic Parler-TTS reads the script (GitHub runners)", required: false }
       minutes: { description: "length scale for short tests, e.g. 0.5", required: false }
       upload: { description: "upload to YouTube as private", type: boolean, default: true }
+      force: { description: "re-render a topic already in logs/history.json (e.g. an unpublished private upload)", type: boolean, default: false }
   repository_dispatch:
     types: [render]
 
@@ -29,6 +30,7 @@ jobs:
       VOICE: ${{ github.event.inputs.voice || github.event.client_payload.voice }}
       MINUTES: ${{ github.event.inputs.minutes || github.event.client_payload.minutes }}
       UPLOAD: ${{ github.event.inputs.upload || github.event.client_payload.upload || 'true' }}
+      FORCE: ${{ github.event.inputs.force || github.event.client_payload.force || 'false' }}
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
       CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
       CF_BACKUP_1_ACCOUNT_ID: ${{ secrets.CF_BACKUP_1_ACCOUNT_ID }}
@@ -125,6 +127,7 @@ jobs:
           ARGS="--storyboard $STORYBOARD"
           [ -n "$MINUTES" ] && ARGS="$ARGS --minutes $MINUTES"
           [ "$UPLOAD" != "true" ] && ARGS="$ARGS --no-upload"
+          [ "$FORCE" = "true" ] && ARGS="$ARGS --force"
           python -m ytauto.main $ARGS
 
       # owner 2026-12-16: the critic scores every render against EXPECTED_OUTPUT.md -> logs/critic/latest.json,
