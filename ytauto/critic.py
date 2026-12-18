@@ -187,7 +187,8 @@ def _gemini(parts: list[dict], prompt: str) -> str | None:
     import requests
     from .council import GEMINI_MODELS
     models = list(GEMINI_MODELS)
-    for attempt in range(3 + len(models) - 1):
+    fails = 0
+    for attempt in range(3 * len(models)):
         body = {"model": models[0], "temperature": 0.2,
                 "messages": [{"role": "user", "content": [{"type": "text", "text": prompt}] + parts}]}
         try:
@@ -200,7 +201,11 @@ def _gemini(parts: list[dict], prompt: str) -> str | None:
             r.raise_for_status()
             return r.json()["choices"][0]["message"]["content"]
         except Exception as exc:  # noqa: BLE001
-            print(f"[critic] gemini attempt {attempt + 1} failed: {str(exc)[:160]}")
+            print(f"[critic] gemini attempt {attempt + 1} ({models[0]}) failed: {str(exc)[:160]}")
+            fails += 1
+            if fails >= 2 and len(models) > 1:   # 503 overloaded / timeouts (test render 2026-12-19): next model
+                models, fails = models[1:], 0
+                continue
             time.sleep(15)
     return None
 
