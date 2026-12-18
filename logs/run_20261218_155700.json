@@ -1,0 +1,87 @@
+{
+  "date": "20261218",
+  "started": "2026-12-18T21:27:00+05:30",
+  "events": [
+    {
+      "t": "2026-12-18T21:28:22+05:30",
+      "step": "enhance",
+      "msg": "proof inset on beat 1: Kakatiya sapthaham.jpg"
+    },
+    {
+      "t": "2026-12-18T21:28:23+05:30",
+      "step": "enhance",
+      "msg": "real photos: +79 second shots (wanted 79, 102 relevant Commons photos): b44, b91, b109, b85, b96, b103, b62, b26, b36, b39, b65, b118, b125, b1, b5, b18, b20, b107, b3, b48, b80, b75, b54, b77, b111, b98, b57, b135, b130, b42, b59, b83, b24, b116, b114, b51, b30, b100, b13, b11, b55, b25, b132, b84, b29, b112, b8, b10, b88, b74, b87, b121, b16, b22, b32, b41, b71, b106, b34, b68, b46, b56, b117, b37, b14, b72, b120, b9, b94, b90, b122, b49, b101, b127, b31, b64, b67, b50, b69"
+    },
+    {
+      "t": "2026-12-18T21:28:23+05:30",
+      "step": "validate",
+      "msg": "136 beats, 1406 words, visuals {'ai_video': 0, 'ai_image': 136, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-12-18T21:28:23+05:30",
+      "step": "validate",
+      "msg": "warning: beat 6: first proof scene (document/inset) starts at ~42 s; it must start before ~18 s (beat 1-3) so it lands before 0:25"
+    },
+    {
+      "t": "2026-12-18T21:28:23+05:30",
+      "step": "validate",
+      "msg": "warning: 0/118 shots are real photos; aim for 40-50% real, rest AI scenes"
+    },
+    {
+      "t": "2026-12-18T21:28:23+05:30",
+      "step": "validate",
+      "msg": "warning: no callout cards: add 'callout' to the key stat/hook beats"
+    },
+    {
+      "t": "2026-12-18T21:28:23+05:30",
+      "step": "validate",
+      "msg": "warning: 2 shorts: write 4 (the rest are auto-cut around reveals)"
+    },
+    {
+      "t": "2026-12-18T21:34:48+05:30",
+      "step": "clips",
+      "msg": "uploaded 0 first-frame images for image+text clips"
+    },
+    {
+      "t": "2026-12-18T21:34:50+05:30",
+      "step": "clips",
+      "msg": "posted 10 clip jobs for the college GPU (board ramappa)"
+    },
+    {
+      "t": "2026-12-18T21:34:53+05:30",
+      "step": "clips",
+      "msg": "college GPU: 10/10 clips ready after 0 min"
+    },
+    {
+      "t": "2026-12-18T21:34:53+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 10/10 clips"
+    },
+    {
+      "t": "2026-12-18T21:35:53+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 136/136 beats"
+    },
+    {
+      "t": "2026-12-18T21:35:53+05:30",
+      "step": "motion",
+      "msg": "142 scenes: story=117, photo=0, map=3, document=8, checklist=7, split=1, chapter=6; AI shots {'generated': 107, 'cached': 107, 'failed': 0, 'providers': {'cf#2': 107, 'cf-flux2-klein': 107}}; hero clips {'made': 10, 'cached': 0, 'failed': 0, 'by': {}}"
+    },
+    {
+      "t": "2026-12-18T21:35:53+05:30",
+      "step": "music",
+      "msg": "krishna_flute (krishna_flute.wav), volume 0.19, duck 0.5"
+    }
+  ],
+  "status": "failed:render",
+  "topic": "Ramappa Temple: the floating bricks and sandbox foundation",
+  "title": "ఈ గుడి ఇటుకలు నీటిలో తేలుతాయా?! | Ramappa Temple's Floating Bricks",
+  "errors": [
+    {
+      "t": "2026-12-18T21:36:07+05:30",
+      "step": "render",
+      "error": "LookupError: no archive photo for 'Ramappa temple'",
+      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/main.py\", line 97, in main\n    info = motion_engine.render(board, work, final, log)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/motion_engine.py\", line 267, in render\n    props_path = mbuild.build(script_path)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/build.py\", line 293, in build\n    s[\"split\"][side] = {\"label\": spec[\"label\"], \"src\": _asset(_photo_file(spec, base, used, credits), base)}\n                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/build.py\", line 69, in _photo_file\n    c = archive.fetch(query, used, spec.get(\"sources\"))\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/archive.py\", line 338, in fetch\n    raise LookupError(f\"no archive photo for {query!r}\")\nLookupError: no archive photo for 'Ramappa temple'\n"
+    }
+  ]
+}
