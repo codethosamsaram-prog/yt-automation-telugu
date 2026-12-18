@@ -1,0 +1,749 @@
+{
+  "date": "20261218",
+  "started": "2026-12-18T21:55:02+05:30",
+  "events": [
+    {
+      "t": "2026-12-18T21:57:30+05:30",
+      "step": "enhance",
+      "msg": "proof inset on beat 1: Ramappa Temple 8.jpg"
+    },
+    {
+      "t": "2026-12-18T21:58:04+05:30",
+      "step": "enhance",
+      "msg": "real photos: +79 second shots (wanted 79, 96 relevant Commons photos): b44, b91, b109, b85, b96, b103, b62, b26, b36, b39, b65, b118, b125, b1, b5, b18, b20, b107, b3, b48, b80, b75, b54, b77, b111, b98, b57, b135, b130, b42, b59, b83, b24, b116, b114, b51, b30, b100, b13, b11, b55, b25, b132, b84, b29, b112, b8, b10, b88, b74, b87, b121, b16, b22, b32, b41, b71, b106, b34, b68, b46, b56, b117, b37, b14, b72, b120, b9, b94, b90, b122, b49, b101, b127, b31, b64, b67, b50, b69"
+    },
+    {
+      "t": "2026-12-18T21:58:04+05:30",
+      "step": "validate",
+      "msg": "136 beats, 1406 words, visuals {'ai_video': 0, 'ai_image': 136, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-12-18T21:58:04+05:30",
+      "step": "validate",
+      "msg": "warning: beat 6: first proof scene (document/inset) starts at ~42 s; it must start before ~18 s (beat 1-3) so it lands before 0:25"
+    },
+    {
+      "t": "2026-12-18T21:58:04+05:30",
+      "step": "validate",
+      "msg": "warning: 0/118 shots are real photos; aim for 40-50% real, rest AI scenes"
+    },
+    {
+      "t": "2026-12-18T21:58:04+05:30",
+      "step": "validate",
+      "msg": "warning: no callout cards: add 'callout' to the key stat/hook beats"
+    },
+    {
+      "t": "2026-12-18T21:58:04+05:30",
+      "step": "validate",
+      "msg": "warning: 2 shorts: write 4 (the rest are auto-cut around reveals)"
+    },
+    {
+      "t": "2026-12-18T21:58:16+05:30",
+      "step": "clips",
+      "msg": "uploaded 0 first-frame images for image+text clips"
+    },
+    {
+      "t": "2026-12-18T21:58:18+05:30",
+      "step": "clips",
+      "msg": "posted 10 clip jobs for the college GPU (board ramappa)"
+    },
+    {
+      "t": "2026-12-18T21:58:23+05:30",
+      "step": "clips",
+      "msg": "college GPU: 10/10 clips ready after 0 min"
+    },
+    {
+      "t": "2026-12-18T21:58:23+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 10/10 clips"
+    },
+    {
+      "t": "2026-12-18T21:58:28+05:30",
+      "step": "scenes",
+      "msg": "beat 1: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:28+05:30",
+      "step": "scenes",
+      "msg": "beat 2: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:28+05:30",
+      "step": "scenes",
+      "msg": "beat 3: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:32+05:30",
+      "step": "scenes",
+      "msg": "beat 5: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:32+05:30",
+      "step": "scenes",
+      "msg": "beat 8: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:32+05:30",
+      "step": "scenes",
+      "msg": "beat 9: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:32+05:30",
+      "step": "scenes",
+      "msg": "beat 10: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:32+05:30",
+      "step": "scenes",
+      "msg": "beat 11: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:32+05:30",
+      "step": "scenes",
+      "msg": "beat 13: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:32+05:30",
+      "step": "scenes",
+      "msg": "beat 14: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:32+05:30",
+      "step": "scenes",
+      "msg": "beat 15: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:33+05:30",
+      "step": "scenes",
+      "msg": "beat 16: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:33+05:30",
+      "step": "scenes",
+      "msg": "beat 17: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:33+05:30",
+      "step": "scenes",
+      "msg": "beat 18: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:33+05:30",
+      "step": "scenes",
+      "msg": "beat 19: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:33+05:30",
+      "step": "scenes",
+      "msg": "beat 20: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:33+05:30",
+      "step": "scenes",
+      "msg": "beat 22: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:33+05:30",
+      "step": "scenes",
+      "msg": "beat 23: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:33+05:30",
+      "step": "scenes",
+      "msg": "beat 24: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:33+05:30",
+      "step": "scenes",
+      "msg": "beat 25: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:33+05:30",
+      "step": "scenes",
+      "msg": "beat 26: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:33+05:30",
+      "step": "scenes",
+      "msg": "beat 27: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:38+05:30",
+      "step": "scenes",
+      "msg": "beat 30: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:38+05:30",
+      "step": "scenes",
+      "msg": "beat 31: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:38+05:30",
+      "step": "scenes",
+      "msg": "beat 32: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:39+05:30",
+      "step": "scenes",
+      "msg": "beat 33: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:39+05:30",
+      "step": "scenes",
+      "msg": "beat 34: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:39+05:30",
+      "step": "scenes",
+      "msg": "beat 36: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:39+05:30",
+      "step": "scenes",
+      "msg": "beat 37: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:39+05:30",
+      "step": "scenes",
+      "msg": "beat 39: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:43+05:30",
+      "step": "scenes",
+      "msg": "beat 41: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:48+05:30",
+      "step": "scenes",
+      "msg": "beat 43: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:48+05:30",
+      "step": "scenes",
+      "msg": "beat 44: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:48+05:30",
+      "step": "scenes",
+      "msg": "beat 46: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:49+05:30",
+      "step": "scenes",
+      "msg": "beat 47: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:49+05:30",
+      "step": "scenes",
+      "msg": "beat 48: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:49+05:30",
+      "step": "scenes",
+      "msg": "beat 49: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:49+05:30",
+      "step": "scenes",
+      "msg": "beat 50: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:49+05:30",
+      "step": "scenes",
+      "msg": "beat 51: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:49+05:30",
+      "step": "scenes",
+      "msg": "beat 53: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:49+05:30",
+      "step": "scenes",
+      "msg": "beat 54: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:49+05:30",
+      "step": "scenes",
+      "msg": "beat 55: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:49+05:30",
+      "step": "scenes",
+      "msg": "beat 56: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:49+05:30",
+      "step": "scenes",
+      "msg": "beat 57: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:49+05:30",
+      "step": "scenes",
+      "msg": "beat 58: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:49+05:30",
+      "step": "scenes",
+      "msg": "beat 59: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:50+05:30",
+      "step": "scenes",
+      "msg": "beat 61: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:50+05:30",
+      "step": "scenes",
+      "msg": "beat 62: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:50+05:30",
+      "step": "scenes",
+      "msg": "beat 63: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:50+05:30",
+      "step": "scenes",
+      "msg": "beat 64: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:50+05:30",
+      "step": "scenes",
+      "msg": "beat 65: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:50+05:30",
+      "step": "scenes",
+      "msg": "beat 66: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:50+05:30",
+      "step": "scenes",
+      "msg": "beat 67: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:50+05:30",
+      "step": "scenes",
+      "msg": "beat 68: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:50+05:30",
+      "step": "scenes",
+      "msg": "beat 69: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:50+05:30",
+      "step": "scenes",
+      "msg": "beat 71: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:50+05:30",
+      "step": "scenes",
+      "msg": "beat 72: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:50+05:30",
+      "step": "scenes",
+      "msg": "beat 74: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:50+05:30",
+      "step": "scenes",
+      "msg": "beat 75: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:55+05:30",
+      "step": "scenes",
+      "msg": "beat 77: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:55+05:30",
+      "step": "scenes",
+      "msg": "beat 78: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:55+05:30",
+      "step": "scenes",
+      "msg": "beat 79: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:55+05:30",
+      "step": "scenes",
+      "msg": "beat 80: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:55+05:30",
+      "step": "scenes",
+      "msg": "beat 82: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:55+05:30",
+      "step": "scenes",
+      "msg": "beat 83: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:55+05:30",
+      "step": "scenes",
+      "msg": "beat 84: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:55+05:30",
+      "step": "scenes",
+      "msg": "beat 85: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:55+05:30",
+      "step": "scenes",
+      "msg": "beat 86: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:55+05:30",
+      "step": "scenes",
+      "msg": "beat 87: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:55+05:30",
+      "step": "scenes",
+      "msg": "beat 88: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:55+05:30",
+      "step": "scenes",
+      "msg": "beat 90: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:59+05:30",
+      "step": "scenes",
+      "msg": "beat 92: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:59+05:30",
+      "step": "scenes",
+      "msg": "beat 93: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:58:59+05:30",
+      "step": "scenes",
+      "msg": "beat 94: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:03+05:30",
+      "step": "scenes",
+      "msg": "beat 96: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:04+05:30",
+      "step": "scenes",
+      "msg": "beat 98: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:04+05:30",
+      "step": "scenes",
+      "msg": "beat 99: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:04+05:30",
+      "step": "scenes",
+      "msg": "beat 100: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:09+05:30",
+      "step": "scenes",
+      "msg": "beat 102: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:09+05:30",
+      "step": "scenes",
+      "msg": "beat 103: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:10+05:30",
+      "step": "scenes",
+      "msg": "beat 104: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:10+05:30",
+      "step": "scenes",
+      "msg": "beat 106: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:10+05:30",
+      "step": "scenes",
+      "msg": "beat 107: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:10+05:30",
+      "step": "scenes",
+      "msg": "beat 108: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:15+05:30",
+      "step": "scenes",
+      "msg": "beat 110: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:15+05:30",
+      "step": "scenes",
+      "msg": "beat 111: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:15+05:30",
+      "step": "scenes",
+      "msg": "beat 112: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:15+05:30",
+      "step": "scenes",
+      "msg": "beat 113: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:15+05:30",
+      "step": "scenes",
+      "msg": "beat 114: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:15+05:30",
+      "step": "scenes",
+      "msg": "beat 116: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:15+05:30",
+      "step": "scenes",
+      "msg": "beat 117: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:15+05:30",
+      "step": "scenes",
+      "msg": "beat 118: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:15+05:30",
+      "step": "scenes",
+      "msg": "beat 119: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:15+05:30",
+      "step": "scenes",
+      "msg": "beat 120: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:15+05:30",
+      "step": "scenes",
+      "msg": "beat 121: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:15+05:30",
+      "step": "scenes",
+      "msg": "beat 122: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:16+05:30",
+      "step": "scenes",
+      "msg": "beat 124: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:16+05:30",
+      "step": "scenes",
+      "msg": "beat 125: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:16+05:30",
+      "step": "scenes",
+      "msg": "beat 127: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:16+05:30",
+      "step": "scenes",
+      "msg": "beat 128: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:16+05:30",
+      "step": "scenes",
+      "msg": "beat 129: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:16+05:30",
+      "step": "scenes",
+      "msg": "beat 130: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:16+05:30",
+      "step": "scenes",
+      "msg": "beat 131: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:16+05:30",
+      "step": "scenes",
+      "msg": "beat 132: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:16+05:30",
+      "step": "scenes",
+      "msg": "beat 133: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:16+05:30",
+      "step": "scenes",
+      "msg": "beat 134: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:16+05:30",
+      "step": "scenes",
+      "msg": "beat 135: nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o"
+    },
+    {
+      "t": "2026-12-18T21:59:16+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 136/136 beats"
+    },
+    {
+      "t": "2026-12-18T21:59:16+05:30",
+      "step": "motion",
+      "msg": "142 scenes: story=117, photo=0, map=3, document=8, checklist=7, split=1, chapter=6; AI shots {'generated': 0, 'cached': 0, 'failed': 214, 'providers': {}}; hero clips {'made': 10, 'cached': 0, 'failed': 0, 'by': {}}"
+    },
+    {
+      "t": "2026-12-18T21:59:16+05:30",
+      "step": "music",
+      "msg": "krishna_flute (krishna_flute.wav), volume 0.19, duck 0.5"
+    },
+    {
+      "t": "2026-12-18T22:55:48+05:30",
+      "step": "render",
+      "msg": "motion engine: 142 scenes, 358.4 MB, 197 archive credits, 10 AI images"
+    },
+    {
+      "t": "2026-12-18T22:55:48+05:30",
+      "step": "thumbnail",
+      "msg": "no AI thumbnail image (nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o); using the hook photo"
+    },
+    {
+      "t": "2026-12-18T22:55:49+05:30",
+      "step": "thumbnail",
+      "msg": "thumbnail.jpg 203 KB, text 'నీటిలో తేలే / ఇటుక?!' (red, bottom)"
+    },
+    {
+      "t": "2026-12-18T22:55:49+05:30",
+      "step": "thumbnail",
+      "msg": "no AI thumbnail image (nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o); using the hook photo"
+    },
+    {
+      "t": "2026-12-18T22:55:50+05:30",
+      "step": "thumbnail",
+      "msg": "thumb_b.jpg 199 KB, text '800 ఏళ్లుగా ఇసుక / మీద గుడి!' (yellow, bottom)"
+    },
+    {
+      "t": "2026-12-18T22:55:50+05:30",
+      "step": "thumbnail",
+      "msg": "no AI thumbnail image (nvidia-flux1-schnell: RuntimeError nvidia: HTTP 410 {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"This endpoint has reached its end of life o); using the hook photo"
+    },
+    {
+      "t": "2026-12-18T22:55:50+05:30",
+      "step": "thumbnail",
+      "msg": "thumb_c.jpg 223 KB, text 'శిల్పి పేరుతో గుడి... / ఎవరు ఆయన?' (red, bottom)"
+    },
+    {
+      "t": "2026-12-18T22:56:27+05:30",
+      "step": "verify",
+      "msg": "ok: 721.34s, 358.4 MB, mean -16.6 dB",
+      "report": {
+        "duration": 721.34,
+        "size_mb": 358.4,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "3775349"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "191627"
+        },
+        "mean_volume_db": -16.6,
+        "problems": []
+      }
+    },
+    {
+      "t": "2026-12-18T22:57:11+05:30",
+      "step": "qa",
+      "msg": "PASSED: a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 16.9 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 721.34,
+        "scenes": {
+          "story": 117,
+          "photo": 0,
+          "map": 3,
+          "document": 8,
+          "checklist": 7,
+          "split": 1,
+          "chapter": 6
+        },
+        "checks": {
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 196,
+            "archive_credits": 197,
+            "ai_images": 10
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 1.8,
+            "true_peak_dbfs": -2.3
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.4,
+            "music_lufs": -31.3,
+            "voice_over_music_db": 16.9
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": true,
+        "frames": [
+          "qa_frame_1.png @ 60.1s",
+          "qa_frame_2.png @ 180.3s",
+          "qa_frame_3.png @ 300.6s",
+          "qa_frame_4.png @ 420.8s",
+          "qa_frame_5.png @ 541.0s",
+          "qa_frame_6.png @ 661.2s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2026-12-18T22:59:49+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    }
+  ],
+  "status": "failed:publish",
+  "topic": "Ramappa Temple: the floating bricks and sandbox foundation",
+  "title": "ఈ గుడి ఇటుకలు నీటిలో తేలుతాయా?! | Ramappa Temple's Floating Bricks",
+  "errors": [
+    {
+      "t": "2026-12-18T22:59:49+05:30",
+      "step": "publish",
+      "error": "ResumableUploadError: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">",
+      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/main.py\", line 151, in main\n    pub = uploader.upload(final, thumb, title=board[\"title\"], description=desc, tags=board[\"tags\"],\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/uploader.py\", line 112, in upload\n    _, resp = req.next_chunk(num_retries=5)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/_helpers.py\", line 130, in positional_wrapper\n    return wrapped(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/http.py\", line 1136, in next_chunk\n    raise ResumableUploadError(resp, content)\ngoogleapiclient.errors.ResumableUploadError: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">\n"
+    }
+  ]
+}

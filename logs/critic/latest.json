@@ -1,10 +1,10 @@
 {
- "board": "lepakshi",
- "topic": "Lepakshi Veerabhadra Temple: the hanging pillar",
- "at": "20261218-1311",
- "run": "50290702133",
- "commit": "e4130f1c5e7e93a58c276cd96cdda4b6a76489ad",
- "score": 90.0,
+ "board": "ramappa",
+ "topic": "Ramappa Temple: the floating bricks and sandbox foundation",
+ "at": "20261218-1734",
+ "run": "50334366178",
+ "commit": "b0abb38ad86f640b17cc9b65ecbd7ebc959530fc",
+ "score": 59.0,
  "metrics": {
   "T1": {
    "pass": true,
@@ -12,76 +12,196 @@
   },
   "T2": {
    "pass": true,
-   "seconds": 680
+   "seconds": 721
   },
   "T3": {
-   "pass": true,
-   "median_shot_s": 2.57,
-   "long_share": 0.057
+   "pass": false,
+   "median_shot_s": 2.83,
+   "long_share": 0.121
   },
   "T4": {
-   "pass": true,
-   "static": []
+   "pass": false,
+   "static": [
+    [
+     82,
+     9.3
+    ]
+   ]
   },
   "T5": {
    "pass": true,
    "beat0_clip": true,
-   "proof_at_s": 5.5,
-   "first_chapter_s": 42.1
+   "proof_at_s": 3.9,
+   "first_chapter_s": 41.7
   },
   "T6": {
    "pass": true,
-   "rendered": 18,
-   "planned": 130
+   "rendered": 10,
+   "planned": 117
   },
   "T7": {
    "pass": true,
-   "real_share": 0.401
+   "real_share": 0.403
   },
   "T8": {
-   "pass": false,
-   "graphics": 11,
-   "longest_gap_beats": 27
+   "pass": true,
+   "graphics": 19,
+   "longest_gap_beats": 10
   },
   "T9": {
    "pass": false,
-   "label_share": 0.092,
+   "label_share": 0.034,
    "back_to_back": 0
   },
   "T10": {
    "pass": true,
    "chapters": 7,
-   "longest_s": 140
+   "longest_s": 133
   },
   "T11": {
    "pass": false,
-   "skipped": "no GEMINI_API_KEY or no answer"
+   "polish": 6.0,
+   "bad_frames": 4
   },
   "T12": {
    "pass": false,
-   "skipped": "no thumbnail"
+   "score": 6.0
   }
  },
  "gaps": [
   {
-   "target": "T8",
-   "severity": "medium",
-   "gap": "11 graphic scenes, longest run without one 27 beats",
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 99: Palm leaf text visually unrelated to brick weight comparison.",
    "evidence": {
-    "pass": false,
-    "graphics": 11,
-    "longest_gap_beats": 27
+    "frame": 11,
+    "beat": 99
    },
-   "next_step": "writer validation: a graphic every 5-9 beats",
-   "where": "ytauto/writer.py"
+   "next_step": "Show weight scale side-by-side graphic.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 108: Buddhist manuscript motif mismatches Kakatiya history.",
+   "evidence": {
+    "frame": 12,
+    "beat": 108
+   },
+   "next_step": "Use archive imagery of Warangal fort ruins.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 117: British fox hunt sketch mismatches Paris demonstration story.",
+   "evidence": {
+    "frame": 13,
+    "beat": 117
+   },
+   "next_step": "Replace with 19th-century Paris illustration or map.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 135: European arch sketch irrelevantly shown during call-to-action.",
+   "evidence": {
+    "frame": 15,
+    "beat": 135
+   },
+   "next_step": "Replace with standard subscribe overlay visual.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "visual polish 6.0/10 (target 8+)",
+   "evidence": [
+    {
+     "frame": 0,
+     "ok": true,
+     "problem": "None",
+     "fix": "None"
+    },
+    {
+     "frame": 1,
+     "ok": true,
+     "problem": "None",
+     "fix": "None"
+    },
+    {
+     "frame": 2,
+     "ok": true,
+     "problem": "None",
+     "fix": "None"
+    }
+   ],
+   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
+   "where": "ytauto/prompts.py, motion/"
+  },
+  {
+   "target": "T3",
+   "severity": "high",
+   "gap": "median shot 2.8 s, 12% of shots over 5.5 s",
+   "evidence": {
+    "longest(shot_s, beat)": [
+     [
+      9.3,
+      82
+     ],
+     [
+      8.5,
+      97
+     ],
+     [
+      7.5,
+      113
+     ],
+     [
+      7.3,
+      126
+     ],
+     [
+      7.3,
+      115
+     ]
+    ]
+   },
+   "next_step": "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
+   "where": "CLAUDE.md shots rule, ytauto/writer.py, ytauto/motion_engine.py"
+  },
+  {
+   "target": "T4",
+   "severity": "high",
+   "gap": "1 static stretches over 9 s",
+   "evidence": [
+    [
+     82,
+     9.3
+    ]
+   ],
+   "next_step": "add a second shot / inset / clip on those beats; teach the writer to never leave a beat on one still",
+   "where": "ytauto/writer.py validation"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 6.0/10: Large text blocks the central visual subject (the floating brick).; Composition feels cluttered at small screen size.",
+   "evidence": [
+    "Large text blocks the central visual subject (the floating brick).",
+    "Composition feels cluttered at small screen size."
+   ],
+   "next_step": "Move text to the top or side to keep the floating brick clearly visible.",
+   "where": "ytauto/editor.py thumbnail(), CLAUDE.md rule 7"
   },
   {
    "target": "T9",
    "severity": "low",
-   "gap": "labels on 9% of story beats, 0 back-to-back",
+   "gap": "labels on 3% of story beats, 0 back-to-back",
    "evidence": {
     "pass": false,
-    "label_share": 0.092,
+    "label_share": 0.034,
     "back_to_back": 0
    },
    "next_step": "writer: labels on 1 beat in 3, never two in a row",
@@ -89,7 +209,8 @@
   }
  ],
  "next_steps": [
-  "writer validation: a graphic every 5-9 beats",
-  "writer: labels on 1 beat in 3, never two in a row"
+  "Show weight scale side-by-side graphic.",
+  "Use archive imagery of Warangal fort ruins.",
+  "Replace with 19th-century Paris illustration or map."
  ]
 }

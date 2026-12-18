@@ -33,5 +33,12 @@
     "privacy": "private",
     "thumbnail_set": true,
     "synthetic": true
+  },
+  {
+    "date": "20261218",
+    "topic": "Ramappa Temple: the floating bricks and sandbox foundation",
+    "title": "ఈ గుడి ఇటుకలు నీటిలో తేలుతాయా?! | Ramappa Temple's Floating Bricks",
+    "status": "upload_failed",
+    "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
   }
 ]
