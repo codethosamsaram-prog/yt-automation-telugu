@@ -19,7 +19,7 @@ app = modal.App("ytauto-wan22-test")
 image = (modal.Image.debian_slim(python_version="3.11").apt_install("ffmpeg")
          .pip_install("torch", "diffusers", "transformers", "accelerate", "ftfy", "imageio", "imageio-ffmpeg",
                       "sentencepiece", "safetensors", "huggingface_hub", "numpy", "pillow")
-         .env({"HF_HOME": "/cache/hf"}))
+         .env({"HF_HOME": "/cache/hf", "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"}))
 cache = modal.Volume.from_name("ytauto-hf-cache", create_if_missing=True)
 
 
@@ -42,7 +42,9 @@ def make(j: dict) -> dict:
         img = ImageOps.fit(Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=120).read())).convert("RGB"),
                            (1280, 704), Image.LANCZOS)
     cls = WanImageToVideoPipeline if img is not None else WanPipeline
-    pipe = cls.from_pretrained(MID, vae=vae, torch_dtype=torch.bfloat16).to("cuda")
+    pipe = cls.from_pretrained(MID, vae=vae, torch_dtype=torch.bfloat16)
+    pipe.enable_model_cpu_offload()     # 1st try OOMed on 44 GB: text encoder + fp32 VAE decode of 85 frames at 720p
+    pipe.vae.enable_tiling()
     cache.commit()
     load_s = time.time() - t0
     t = time.time()
