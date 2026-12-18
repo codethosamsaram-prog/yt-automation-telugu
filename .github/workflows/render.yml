@@ -92,13 +92,17 @@ jobs:
         run: npm ci && npx remotion browser ensure
 
       # AI scenes, archive photos and the depth model are cached between runs: re-renders spend no quota
-      - uses: actions/cache@v4
+      # 2026-12-18: restore/save split. actions/cache only saved on SUCCESS and never overwrote an existing key, so
+      # two failed Ramappa runs threw away every AI image they made and the 3rd run found the free quota spent.
+      - uses: actions/cache/restore@v4
         with:
           path: |
             cache
             ~/.cache/huggingface
-          key: media-${{ hashFiles(env.STORYBOARD) }}
-          restore-keys: media-
+          key: media-${{ hashFiles(env.STORYBOARD) }}-${{ github.run_id }}
+          restore-keys: |
+            media-${{ hashFiles(env.STORYBOARD) }}-
+            media-
       # after the cache: image+text clips upload their first frame (AI still or archive photo), reusing cached images
       - name: Post clip jobs to the GPU queue (pull mode; it starts while we make the voice + stills)
         run: python -m ytauto.gpu_pull publish "$STORYBOARD" || true
@@ -155,6 +159,15 @@ jobs:
       - name: Critic
         if: always() && steps.gate.outputs.go == '1'
         run: python -m ytauto.critic render || true
+
+      - name: Save the media cache, also after a failure (the AI images cost free quota)
+        if: always() && steps.gate.outputs.go == '1'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            cache
+            ~/.cache/huggingface
+          key: media-${{ hashFiles(env.STORYBOARD) }}-${{ github.run_id }}
 
       - name: Keep the result for review
         if: always() && steps.gate.outputs.go == '1'
