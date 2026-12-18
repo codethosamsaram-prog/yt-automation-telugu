@@ -31,7 +31,7 @@ import requests
 
 from . import gpu_pull, kaggle_clips, kaggle_vc, settings
 
-STUCK_QUEUE_MIN = float(os.getenv("KAGGLE_STUCK_QUEUE_MIN", "60"))
+STUCK_QUEUE_MIN = float(os.getenv("KAGGLE_STUCK_QUEUE_MIN", "5"))   # owner 2026-12-18: "not accepted in 5 min -> cancel, start new"
 STALL_MIN = float(os.getenv("KAGGLE_STALL_MIN", "90"))
 VC_STALE_MIN = float(os.getenv("KAGGLE_VC_STALE_MIN", "25"))
 STATE = settings.ROOT / "data" / "kaggle_doctor.json"
@@ -150,7 +150,7 @@ def check(dry: bool = False) -> int:
         elif slug.startswith("ytauto-voice-change"):
             if (not render_on and age > 5) or (st == "queued" and age > VC_STALE_MIN) or age > 4 * 60 + 30:
                 _delete(slug, f"{st} {age:.0f} min; the render has moved on (render running: {render_on})", dry)
-        elif st == "queued" and age > STUCK_QUEUE_MIN:
+        elif st == "queued" and age > 60:
             _delete(slug, f"test kernel queued {age:.0f} min", dry)
 
     if not dry:
@@ -167,9 +167,31 @@ def check(dry: bool = False) -> int:
     return 0
 
 
+def watch(minutes: float, every_s: int = 60) -> int:
+    """Owner 2026-12-18: keep an eye on the clip worker between the 30-min doctor runs. Every minute: if it has been
+    QUEUED longer than STUCK_QUEUE_MIN, run check() (deletes it and pushes a fresh one). Stops once it is running,
+    finished, or nothing is waiting. Only Kaggle status calls in the loop (cheap); the full check runs on a restart."""
+    check()
+    end = time.time() + minutes * 60
+    while time.time() < end:
+        time.sleep(every_s)
+        st = _status(CLIP_SLUG)
+        if st != "queued":
+            print(f"[doctor] watch: clip worker is {st}: done watching")
+            return 0
+        pushed = _kernels().get(CLIP_SLUG)
+        age = (_now() - pushed).total_seconds() / 60 if pushed else 0
+        print(f"[doctor] watch: clip worker queued {age:.0f} min")
+        if age > STUCK_QUEUE_MIN:
+            check()
+    return 0
+
+
 if __name__ == "__main__":
     if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
         sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
-    sys.exit(check(ap.parse_args().dry_run))
+    ap.add_argument("--watch", type=float, default=0, help="minutes to keep checking the queued clip worker")
+    a = ap.parse_args()
+    sys.exit(watch(a.watch) if a.watch and not a.dry_run else check(a.dry_run))
