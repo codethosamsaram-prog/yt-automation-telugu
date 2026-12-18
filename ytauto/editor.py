@@ -500,6 +500,16 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     else:
         y_set = 26
         y_pay = int(26 + (h1 * small / 100 + 26 if setup else 0))
+        # same ink-based stacking as "bottom": the first line's ink starts ~34 px from the top edge, the payoff's
+        # outline starts 16 px below the setup's
+        first = setup or payoff
+        lift = ink(first, small if setup else big, y_set)[0] - (10 if setup else 35) - 34
+        y_set -= lift
+        y_pay -= lift
+        if setup:
+            bot_set = ink(setup, small, y_set)[1] + 10
+            top_pay = ink(payoff, big, y_pay)[0] - 35
+            y_pay += bot_set + 16 - top_pay
     ev = (line(setup, small, y_set, "&HFFFFFF&", 10, 0) if setup else []) + line(payoff, big, y_pay, fill, 24, 11)
     if badge:
         ev += [f"Dialogue: 2,0:00:00.00,0:00:05.00,B,,0,0,0,,{{\\an7\\pos(28,24)}}{clean(badge)}"]
