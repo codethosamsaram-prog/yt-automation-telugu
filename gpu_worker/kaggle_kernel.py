@@ -102,6 +102,9 @@ def queue():
         with urllib.request.urlopen(f"https://raw.githubusercontent.com/{REPO}/main/data/clip_status.json", timeout=30) as r:
             st = json.loads(r.read().decode())
         due = {v["board_id"] for k, v in st.get("boards", {}).items() if not k.startswith("boards/queue/")}
+        # boards failing the writer (too short) get lengthened, which moves their clip ids: skip them until fixed
+        invalid = {v["board_id"] for v in st.get("boards", {}).values() if v.get("invalid")}
+        rels = [r for r in rels if r["tag_name"][len("clips-"):] not in invalid]
     except Exception as e:                           # no status yet: plain oldest-first
         log("clip_status.json unavailable:", e)
     out = []
