@@ -18,10 +18,16 @@
   "boards/queue/richest.json": {
    "board_id": "richest",
    "done": 0,
-   "total": 0,
+   "total": 10,
    "pct": 0,
-   "ready": false,
-   "invalid": "1000 narration words, need 1250-1550"
+   "ready": false
+  },
+  "boards/2026-12-18.json": {
+   "board_id": "ramappa",
+   "done": 10,
+   "total": 10,
+   "pct": 100,
+   "ready": true
   }
  }
 }
