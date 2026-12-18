@@ -167,13 +167,15 @@ def todo(limit: int) -> list[dict]:
     """Pending jobs with a first-frame image: boards that are DUE (held dated boards) first, then the queue order."""
     sys.path.insert(0, str(ROOT))
     from ytauto import clipstore
-    due = set()
+    due, invalid = set(), set()
     try:
         st = json.loads((ROOT / "data" / "clip_status.json").read_text(encoding="utf-8"))
         due = {v["board_id"] for k, v in st.get("boards", {}).items() if not k.startswith("boards/queue/")}
+        # a board that fails the writer (e.g. too short) will be lengthened, which moves its clip ids: wait for it
+        invalid = {v["board_id"] for v in st.get("boards", {}).values() if v.get("invalid")}
     except Exception:  # noqa: BLE001
         pass
-    q = clipstore.queue(limit=10)["queue"]
+    q = [b for b in clipstore.queue(limit=10)["queue"] if b["board"] not in invalid]
     q.sort(key=lambda b: b["board"] not in due)
     out = []
     for b in q:
