@@ -4,6 +4,7 @@ import { z } from "zod";
 import { Photo } from "../schema";
 import { expoOut, inter, sineInOut } from "../theme";
 import { FilmGrain, useGateWeave } from "./Background";
+import { ArcCtx } from "./arc";
 
 type P = z.infer<typeof Photo>;
 
@@ -15,6 +16,7 @@ const OVERSCAN = 1.12;
 export const ParallaxPhoto: React.FC<{ photo: P; duration: number }> = ({ photo, duration }) => {
   const frame = useCurrentFrame();
   const { width, height, fps } = useVideoConfig();
+  const energy = React.useContext(ArcCtx);
   const p = interpolate(frame, [0, duration], [0, 1], {
     easing: photo.motion.startsWith("pan") ? sineInOut : expoOut,
     extrapolateRight: "clamp",
@@ -25,9 +27,9 @@ export const ParallaxPhoto: React.FC<{ photo: P; duration: number }> = ({ photo,
   const camera = (depth: number) => {
     const push = photo.motion === "push_in" ? p : photo.motion === "pull_out" ? 1 - p : 0.5;
     const pan = photo.motion === "pan_left" ? 1 - p : photo.motion === "pan_right" ? p : 0.5;
-    const scale = OVERSCAN + 0.1 * push * depth;
-    const tx = (pan - 0.5) * 70 * depth;
-    const ty = -push * 14 * depth;
+    const scale = OVERSCAN + 0.1 * push * depth * energy;      // OVERSCAN covers the edges up to energy 1.2
+    const tx = (pan - 0.5) * 70 * depth * Math.min(energy, 1.2);
+    const ty = -push * 14 * depth * energy;
     return `translate(${tx}px, ${ty}px) scale(${scale})`;
   };
 

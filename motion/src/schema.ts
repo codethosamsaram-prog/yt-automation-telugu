@@ -77,6 +77,8 @@ export const Scene = z.object({
   transitionIn: z.enum(["cut", "whip", "paper", "burn", "fade"]).default("whip"),
   badge: z.string().max(32).optional(), // 2-4 English words, uppercase
   reveal: z.boolean().default(false), // bass hit at the start
+  energy: z.number().min(0.5).max(1.6).default(1), // act-level camera-move strength (Cutting 2016), see components/arc.ts
+  tone: z.number().min(0.8).max(1.15).default(1), // act-level brightness: darker through the middle, brighter at the climax
   voice: z.string().optional(), // narration audio in public/
   words: z.array(Word).default([]), // caption timing, seconds from scene start
   photo: Photo.optional(),

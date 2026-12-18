@@ -199,12 +199,42 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
     log.event("motion", f"{len(scenes)} scenes: " + ", ".join(
         f"{k}={sum(s['type'] == k for s in scenes)}" for k in ("story", "photo", "map", "document", "checklist", "split", "chapter"))
         + f"; AI shots {ai_scenes.stats}; hero clips {clips.stats}")
+    _arc(scenes)
     mood = audio.music_mood(board)
     track, vol, duck = audio.MOODS.get(mood, (mood, 0.14, 0.45))
     music = audio.ensure_assets().get(track) or audio.pick_music()
     log.event("music", f"{mood} ({Path(music).name}), volume {vol}, duck {duck}")
     return {"title": board["title"], "scenes": scenes, "music": str(music), "musicVolume": vol, "musicDuck": duck}, ai_credits
 
+
+
+def _lerp(pts: list[tuple[float, float]], x: float) -> float:
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        if x <= x1:
+            return y0 + (y1 - y0) * (x - x0) / max(1e-9, x1 - x0)
+    return pts[-1][1]
+
+
+def _arc(scenes: list[dict]) -> None:
+    """Act-level pace and light (owner 2026-12-18 "editing should be peak"; research: Cutting 2016, 'The evolution of
+    pace in popular movies', Cognitive Research 1:30, 180 films: motion falls through the setup and rises at the climax,
+    the image darkens across the development and brightens across the climax; Cutting et al. 2010, Psychological
+    Science: neighbouring shots are correlated (1/f), so the curve is smooth, never random per shot).
+    Writes scene["energy"] (camera-move strength, motion/src/components/arc.ts) and scene["tone"] (brightness).
+    Position = share of the narration spoken so far; the climax peak sits on the last reveal at 60-92 %."""
+    total = sum(len(s.get("narration") or "") for s in scenes) or 1
+    pos, done = [], 0
+    for s in scenes:
+        pos.append((done + len(s.get("narration") or "") / 2) / total)
+        done += len(s.get("narration") or "")
+    peak = max([p for p, s in zip(pos, scenes) if s.get("reveal") and 0.6 <= p <= 0.92] or [0.8])
+    energy = [(0, 1.3), (0.06, 1.25), (0.13, 1.0), (0.3, 0.88), (peak - 0.18, 0.95), (peak, 1.3),
+              (min(0.95, peak + 0.07), 1.0), (1.0, 0.85)]
+    tone = [(0, 1.0), (0.25, 1.0), (0.5, 0.94), (peak - 0.12, 0.94), (peak, 1.05), (1.0, 1.0)]
+    for p, s in zip(pos, scenes):
+        e = _lerp(energy, p) + (0.1 if s.get("reveal") else 0)
+        s["energy"] = round(min(1.4, max(0.8, e)), 3)
+        s["tone"] = round(min(1.06, max(0.92, _lerp(tone, p))), 3)
 
 def _scene_starts(props: dict) -> list[int]:
     """Python twin of motion/src/timeline.ts sceneStarts()."""

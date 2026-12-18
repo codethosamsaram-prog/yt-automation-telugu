@@ -10,6 +10,7 @@ import { DocumentHighlight } from "./components/DocumentHighlight";
 import { RouteMap } from "./components/RouteMap";
 import { Story } from "./components/Story";
 import { AnchorBadge, Captions, ChapterCard, Checklist, SplitCompare } from "./components/Overlays";
+import { ArcCtx } from "./components/arc";
 
 /** Layers A (surface) -> B (hero media) -> C (vector telemetry) -> D (anchor badge) + captions. */
 const SceneView: React.FC<{ scene: SceneT; index: number; captions: boolean }> = ({ scene, index, captions }) => {
@@ -17,10 +18,11 @@ const SceneView: React.FC<{ scene: SceneT; index: number; captions: boolean }> =
   const frame = useCurrentFrame();
   const still = scene.type !== "story" && scene.type !== "photo";
   const k = interpolate(frame, [0, Math.max(1, d)], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const push = 1 + 0.06 * k;
+  const push = 1 + 0.06 * scene.energy * k;
   const dx = (index % 2 ? -1 : 1) * 18 * k, dy = -10 * k;
   return (
-    <AbsoluteFill>
+    <ArcCtx.Provider value={scene.energy}>
+    <AbsoluteFill style={{ filter: scene.tone !== 1 ? `brightness(${scene.tone})` : undefined }}>
       {/* QA b_motion (2026-12-16): graphic scenes held a still frame > 2 s after their build-in. A slow camera push
           (0 -> 6 % zoom + drift) over the whole scene keeps every frame moving; story/photo scenes move on their own. */}
       <AbsoluteFill style={{ transform: still ? `scale(${push}) translate(${dx}px, ${dy}px)` : undefined }}>
@@ -37,6 +39,7 @@ const SceneView: React.FC<{ scene: SceneT; index: number; captions: boolean }> =
       {scene.badge && scene.type !== "story" && scene.type !== "photo" && <AnchorBadge text={scene.badge} duration={d} />}
       {captions && <Captions words={scene.words} />}
     </AbsoluteFill>
+    </ArcCtx.Provider>
   );
 };
 
@@ -53,7 +56,23 @@ export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
     for (const [a, b] of speech) {
       inSpeech = Math.max(inSpeech, Math.min(1, (f - (a - ramp)) / ramp, ((b + ramp) - f) / ramp));
     }
-    return 1 - (1 - props.musicDuck) * Math.max(0, inSpeech);
+    return (1 - (1 - props.musicDuck) * Math.max(0, inSpeech)) * revealDip(f);
+  };
+  // "silence before the payoff": the music drops to 20 % over the 0.7 s before each reveal lands (under the riser),
+  // then returns over 0.4 s with the hit. Tense music drives suspense arousal (Bente et al. 2022, skin conductance);
+  // the drop makes the reveal's hit the loudest moment around it.
+  const reveals = props.scenes.flatMap((s, i) => (s.reveal && i > 0 ? [starts[i] + T] : []));
+  const revealDip = (f: number) => {
+    let m = 1;
+    for (const r of reveals) {
+      const pre = props.fps * 0.7, post = props.fps * 0.4;
+      if (f > r - pre - 6 && f < r + post) {
+        const down = Math.min(1, Math.max(0, (f - (r - pre - 6)) / 6));        // 0.1 s fade down
+        const up = f < r ? 0 : Math.min(1, (f - r) / post);                    // back up after the hit
+        m = Math.min(m, 1 - 0.8 * down * (1 - up));
+      }
+    }
+    return m;
   };
   return (
     <AbsoluteFill style={{ background: "#000" }}>

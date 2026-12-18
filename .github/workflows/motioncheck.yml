@@ -1,0 +1,20 @@
+# Type-check the Remotion renderer (motion/src) on every change, so a slip in the TSX fails here in ~1 min instead
+# of killing the next 1-hour render. Added 2026-12-18 with the act-arc + pre-reveal music drop editing changes.
+name: motion-check
+on:
+  push:
+    branches: [main]
+    paths: ["motion/src/**", "motion/package*.json", "motion/tsconfig.json"]
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  typecheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults: { run: { working-directory: motion } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20", cache: npm, cache-dependency-path: motion/package-lock.json }
+      - run: npm ci --no-audit --no-fund
+      - run: npx tsc --noEmit
