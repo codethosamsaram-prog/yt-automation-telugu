@@ -411,7 +411,10 @@ def build(script_path: Path) -> Path:
         music = "run/music.wav"
     elif music:
         music = _asset(music, base)
+    cues = [{"src": _asset(c["src"], base), "scene": int(c["scene"])} for c in (script.get("musicCues") or [])
+            if Path(c["src"]).exists()]
     props = {"fps": FPS, "transitionFrames": T, "music": music or None, "musicVolume": script.get("musicVolume", 0.14),
+             "musicCues": cues if len(cues) > 1 else [],
              "musicDuck": script.get("musicDuck", 0.45),
              "sfxVolume": script.get("sfxVolume", 0.4), "ambienceVolume": script.get("ambienceVolume", 0.03),
              "captionFont": "Noto Sans Telugu",

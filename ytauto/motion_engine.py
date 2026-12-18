@@ -205,7 +205,42 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
     track, vol, duck = audio.MOODS.get(mood, (mood, 0.14, 0.45))
     music = audio.ensure_assets().get(track) or audio.pick_music()
     log.event("music", f"{mood} ({Path(music).name}), volume {vol}, duck {duck}")
-    return {"title": board["title"], "scenes": scenes, "music": str(music), "musicVolume": vol, "musicDuck": duck}, ai_credits
+    cues = _music_acts(scenes, Path(music))
+    if len(cues) > 1:
+        log.event("music", "acts: " + " -> ".join(f"{Path(c['src']).stem}@scene{c['scene']}" for c in cues))
+    return {"title": board["title"], "scenes": scenes, "music": str(music), "musicVolume": vol, "musicDuck": duck,
+            "musicCues": cues}, ai_credits
+
+
+def _music_acts(scenes: list[dict], base: Path) -> list[dict]:
+    """Music that follows the story (owner 2026-12-19 "new techniques"; Bente et al. 2022: tense music drives
+    suspense; Cutting 2016 act structure): setup = the topic's own bed, investigation = mystery piano, climax = dark
+    tension, resolution = back to the opening bed. Switches only on a chapter card (the 2.5 s crossfade hides under
+    it), nearest to 33 %, peak-15 % and peak+6 % of the narration; a switch with no chapter card near is skipped."""
+    total = sum(len(s.get("narration") or "") for s in scenes) or 1
+    pos, done = [], 0
+    for s in scenes:
+        pos.append(done / total)
+        done += len(s.get("narration") or "")
+    peak = max([p for p, s in zip(pos, scenes) if s.get("reveal") and 0.6 <= p <= 0.92] or [0.8])
+    chapters = [i for i, s in enumerate(scenes) if s["type"] == "chapter"]
+    mystery = settings.MUSIC / ("warm_mystery_piano.wav" if base.stem != "warm_mystery_piano" else "pleasant_storytelling.wav")
+    tension = settings.MUSIC / "dark_tension.wav"
+    plan = [(0.33, mystery), (peak - 0.15, tension), (peak + 0.06, base)]
+    cues, last = [{"src": str(base), "scene": 0}], 0
+    for target, track in plan:
+        near = [i for i in chapters if i > last and abs(pos[i] - target) <= 0.12]
+        if not near or not track.exists():
+            continue
+        i = min(near, key=lambda c: abs(pos[c] - target))
+        if Path(cues[-1]["src"]) != track:
+            cues.append({"src": str(track), "scene": i})
+        last = i
+    if Path(cues[-1]["src"]) == tension:               # never end the video in tension: home at the last chapter card
+        late = [i for i in chapters if i > cues[-1]["scene"] and pos[i] >= 0.85]
+        if late:
+            cues.append({"src": str(base), "scene": late[-1]})
+    return cues
 
 
 

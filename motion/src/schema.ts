@@ -99,7 +99,9 @@ export const DocumentaryProps = z.object({
   musicVolume: z.number().default(0.12), // level in the pauses
   musicDuck: z.number().default(0.45), // multiplier while the narrator speaks
   sfxVolume: z.number().default(0.35),
-  ambienceVolume: z.number().default(0.03), // place sound far under the voice (motion_engine._ambience)
+  ambienceVolume: z.number().default(0.03),
+  // music per act (motion_engine._music_acts): track src from scene index; [] = the single "music" bed
+  musicCues: z.array(z.object({ src: z.string(), scene: z.number().int().nonnegative() })).default([]), // place sound far under the voice (motion_engine._ambience)
   captionFont: z.string().default("Noto Sans Telugu"),
   captions: z.boolean().default(false), // ThinkDeep/LifeOrama burn in none: a cleaner cinematic frame
   scenes: z.array(Scene),

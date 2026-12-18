@@ -115,10 +115,28 @@ export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
         ) : null,
       )}
 
-      {props.music && (
+      {props.music && props.musicCues.length < 2 && (
         <Audio src={staticFile(props.music)} loop
           volume={(f) => props.musicVolume * duck(f) * Math.min(1, f / (props.fps * 2.5), (total - f) / (props.fps * 2.5))} />
       )}
+      {props.musicCues.length > 1 && props.musicCues.map((c, k) => {
+        // each act's track crossfades over XF frames centred on its chapter card; duck/dip use the global frame
+        const XF = props.fps * 2.5;
+        const from = k === 0 ? 0 : Math.max(0, starts[c.scene] - XF / 2);
+        const to = k + 1 < props.musicCues.length ? starts[props.musicCues[k + 1].scene] + XF / 2 : total;
+        const len = Math.max(1, Math.round(to - from));
+        return (
+          <Sequence key={`m${k}`} from={Math.round(from)} durationInFrames={len}>
+            <Audio src={staticFile(c.src)} loop
+              volume={(f) => {
+                const g = f + from;
+                const fin = k === 0 ? Math.min(1, g / XF) : Math.min(1, f / XF);
+                const fout = k + 1 < props.musicCues.length ? Math.min(1, (len - f) / XF) : Math.min(1, (total - g) / XF);
+                return props.musicVolume * duck(g) * Math.max(0, Math.min(fin, fout));
+              }} />
+          </Sequence>
+        );
+      })}
 
       {ambienceRuns(props, starts).map((r) => (
         <Sequence key={`a${r.from}`} from={r.from} durationInFrames={r.len}>
