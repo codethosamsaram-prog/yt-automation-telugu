@@ -78,7 +78,7 @@ def ask(name: str, prompt: str, max_tokens: int = 3000) -> str:
         raise LookupError(f"{env} not set")
     last = ""
     models = GEMINI_MODELS if name == "gemini" else [model]
-    for attempt in range(2 + len(models) - 1):
+    for attempt in range(2 * len(models)):
         model = models[0]
         try:
             r = requests.post(f"{base}/chat/completions", timeout=300,
@@ -102,6 +102,8 @@ def ask(name: str, prompt: str, max_tokens: int = 3000) -> str:
             max_tokens *= 2
         except requests.RequestException as exc:
             last = f"{type(exc).__name__}: {str(exc)[:120]}"
+            if len(models) > 1:                               # 503 overloaded / timeout: next Gemini model
+                models = models[1:]
     raise RuntimeError(last)
 
 
