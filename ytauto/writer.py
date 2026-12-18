@@ -355,7 +355,7 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
             problems.append(f"shorts[{k}]: beats {sp.from_beat}-{sp.to_beat} are out of range")
     if max(b.chapter for b in sb.beats) >= len(sb.chapters):
         problems.append("a beat points at a chapter index that doesn't exist")
-    problems += proof_problems(sb)
+    problems += proof_problems(sb, minutes)
     if check_history:
         done = {_norm(h.get("topic", "")) for h in runlog.history() if not str(h.get("status", "")).startswith("failed")}
         if _norm(sb.topic) in done:
@@ -431,12 +431,14 @@ def pacing_problems(sb: "Storyboard") -> list[str]:
     return out
 
 
-def proof_problems(sb: "Storyboard") -> list[str]:
+def proof_problems(sb: "Storyboard", minutes: float | None = None) -> list[str]:
     """Owner 2026-12-01: strong proofs only. Errors, not warnings."""
     out: list[str] = []
     n = len(sb.beats)
-    if len(sb.claims) < 15:
-        out.append(f"only {len(sb.claims)} claims in the proof table; list every key fact (need 15+)")
+    # a short TEST render (--minutes 0.5-2) needs proportionally fewer claims; real boards always need 15+
+    test_need = max(4, round(15 * float(minutes) / settings.CFG["script"]["minutes"])) if minutes else 15
+    if len(sb.claims) < 15 and len(sb.claims) < test_need:
+        out.append(f"only {len(sb.claims)} claims in the proof table; list every key fact (need {test_need}+)")
     covered: set[int] = set()
     for k, c in enumerate(sb.claims):
         tiers = [source_tier(u) for u in c.sources]
