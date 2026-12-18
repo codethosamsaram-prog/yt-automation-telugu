@@ -1,6 +1,6 @@
 """Lengthen boards/queue/kailasa.json to 10+ min for the Kiran voice (owner 2026-12-18).
 
-The Kiran AI voice reads ~1.95 words/s incl. cards, so the 979-word script would render ~8.4 min. This adds 34 beats
+The Kiran AI voice reads ~1.95 words/s incl. cards, so the 979-word script would render ~8.4 min. This adds 35 beats
 built ONLY from sources opened in this session (2026-12-18), djvu text / page text copied into the quotes:
   - J. Burgess, Report on the Elura Cave Temples (Archaeological Survey of Western India vol. V, 1883), archive.org
     (STRONG): the resemblance to the Virupaksha temple at Pattadakal, the dating to Dantidurga.
@@ -48,14 +48,21 @@ SCULPT = ("the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-bro
           "8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters")
 
 
+CARVE_AVOID = ("living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, "
+               "plastic, phones, English text")
+
+
 def shot(base, subject, moment, camera, details, people="no people visible", motion="zoom_in", setting=None,
-         light=None, grade=None, avoid_extra="", label=None):
+         light=None, grade=None, avoid_extra="", label=None, avoid=None):
     s = copy.deepcopy(base)
     s.update({"subject": subject, "moment": moment, "people": people, "camera": camera, "details": details})
     for k, v in (("setting", setting), ("light", light), ("grade", grade)):
         if v:
             s[k] = v
-    s["avoid"] = AVOID + (", " + avoid_extra if avoid_extra else "")
+    s["avoid"] = (AVOID + (", " + avoid_extra if avoid_extra else ""))[:200].rsplit(",", 1)[0] \
+        if len(AVOID) + len(avoid_extra) + 2 > 200 else AVOID + (", " + avoid_extra if avoid_extra else "")
+    if avoid:
+        s["avoid"] = avoid
     out = {"still": s, "motion": motion}
     if label:
         out["label"] = label
@@ -65,7 +72,7 @@ def shot(base, subject, moment, camera, details, people="no people visible", mot
 def carving(subject, moment, camera, details, **kw):
     """A carved-stone close view (no living deities, no people)."""
     return shot(PANEL, subject, moment, camera, details, setting=SCULPT,
-                avoid_extra="living or painted-skin gods, cartoon style, modern idol, gore", **kw)
+                **kw, avoid=CARVE_AVOID)
 
 
 def photo(q, m="zoom_in"):
@@ -86,13 +93,10 @@ ADD = {
     27: [   # ch2: the Chalukya model and the southern carvers
         (beat("ఇంకో బలమైన పోలిక ఉంది... కర్ణాటకలోని పట్టదకల్‌లో చాళుక్యులు కట్టిన విరూపాక్ష గుడి!",
               "Inko balamaina polika undhi... Karnaatakaloni Pattadhakallo Chaalukyulu kattina Viroopaaksha gudi!", 2,
-              "map: Ellora and the Virupaksha temple at Pattadakal",
-              scene={"type": "map", "map": {
-                  "pins": [{"lonlat": [75.1771, 20.0268], "label": "ఎల్లోరా", "at": 0.6},
-                           {"lonlat": [75.8163, 15.9493], "label": "పట్టదకల్ (చాళుక్యులు)", "at": 2.6}],
-                  "routes": [{"from": [75.8163, 15.9493], "to": [75.1771, 20.0268], "at": 3.4,
-                              "color": "#F59E0B", "dashed": True}],
-                  "focus": [[73.0, 14.8], [78.0, 21.0]]}}), "pattadakal"),
+              "split: the Virupaksha temple at Pattadakal and the Kailasa at Ellora",
+              scene={"type": "split", "split": {
+                  "left": {"search": "Virupaksha temple Pattadakal", "label": "పట్టదకల్ (చాళుక్యులు)"},
+                  "right": {"search": "Kailasa temple Ellora", "label": "ఎల్లోరా కైలాసం"}}}), "pattadakal"),
         (beat("ఆ గుడి నమూనానే తీసుకుని... ఇక్కడ ఒకే కొండలో ఇంకా పెద్దగా చెక్కారని పరిశోధకులు అంటారు.",
               "Aa gudi namoonaane theesukuni... ikkada oke kondalo inkaa peddhagaa chekkaarani parishodhakulu antaaru.", 2,
               "the Virupaksha temple at Pattadakal",
@@ -200,12 +204,10 @@ ADD = {
                        label="ఉగ్రం / ప్రశాంతం")]), "bridge"),
         (beat("పక్కనే మెట్ల గోడల మీద... రామాయణ కథ మొత్తం వరుసలు వరుసలుగా చెక్కారు.",
               "Pakkane metla godala meedha... Raamaayana katha mottham varusalu varusalugaa chekkaaru.", 4,
-              "the Ramayana friezes on the stair wall",
-              [photo("Kailasa temple Ellora Ramayana panel", "pan_left"),
-               carving("rows of small carved figures telling the Ramayana in horizontal bands on a stair wall",
-                       "an epic in stone, row after row", "medium wide, 35 mm lens",
-                       "monkey warriors, archers, a chariot, a demon king with many heads, all small and worn",
-                       motion="pan_left")]), "epics"),
+              "split: the Ramayana and Mahabharata friezes",
+              scene={"type": "split", "split": {
+                  "left": {"search": "Kailasa temple Ellora Ramayana panel", "label": "రామాయణం"},
+                  "right": {"search": "Kailasa temple Ellora Mahabharata panel", "label": "మహాభారతం"}}}), "epics"),
         (beat("అవతలి వైపు గోడ మీద... మహాభారత ఘట్టాలు, పాండవులు కౌరవుల యుద్ధం కనిపిస్తాయి.",
               "Avathali vaipu goda meedha... Mahaabhaaratha ghattaalu, Paandavulu Kauravula yuddham kanipisthaayi.", 4,
               "the Mahabharata friezes on the other stair wall",
@@ -252,11 +254,15 @@ ADD = {
                        "many small carved figures, a many-armed warrior god above them, no blood shown")]), "blood"),
         (beat("అందుకే శిల్పంలో వీరభద్రుడు... ఆ రక్తం కింద పడకుండా ఒక గిన్నె పట్టుకుని ఉంటాడు.",
               "Andhuke shilpamlo Veerabhadhrudu... aa raktham kindha padakundaa oka ginne pattukuni untaadu.", 4,
-              "Virabhadra's carved hand holding the bowl",
-              [carving("a carved six-armed warrior god holding a drum, a trident and a small bowl",
-                       "the bowl that stops the demons", "close-up on the bowl hand, 85 mm lens",
-                       "the stone bowl, carved fingers, the trident shaft, worn basalt",
-                       label="ఒక గిన్నె!")]), "blood"),
+              "document: the Guide on Virabhadra's bowl",
+              scene={"type": "document", "fact": {
+                  "title": "A Guide to the Elura Cave Temples (1900), Kailasa, east corridor",
+                  "source": "A Guide to the Elura Cave Temples (Nizam's Government, 1900), archive.org",
+                  "headline": "రక్తం పడకుండా గిన్నె",
+                  "paragraphs": ["Virabhadra, six-armed, with damru, trisula, and bowl to catch the blood of "
+                                 "Ratnasura, for every drop of it that fell to the ground produced another demon "
+                                 "like himself"],
+                  "highlight": ["bowl to catch the blood"]}}), "blood"),
     ],
     68: [   # the Ravana panel, close up
         (beat("ఆ శిల్పాన్ని దగ్గరగా చూడండి... పార్వతి భయంతో శివుడిని గట్టిగా పట్టుకుంది.",
@@ -268,11 +274,11 @@ ADD = {
                        "her hand on his arm, her turned body, the mountain carved under them")]), "panel"),
         (beat("ఆమె చెలికత్తె అయితే... నేల కంపిస్తుంటే భయపడి పారిపోతూ కనిపిస్తుంది!",
               "Aame chelikaththe aithe... nela kampisthunte bhayapadi paaripothoo kanipisthundhi!", 4,
-              "the fleeing maid in the Ravana panel",
-              [carving("a small carved female attendant at the back of the panel, turning to run",
-                       "the maid fleeing the earthquake", "close-up, 85 mm lens",
-                       "her running legs, flying scarf carved in stone, the tilted mountain", motion="pan_left",
-                       label="పారిపోతోంది!")]), "panel"),
+              "checklist: who does what in the Ravana panel",
+              scene={"type": "checklist", "checklist": {"title": "రావణ శిల్పంలో", "items": [
+                  {"text": "రావణుడు: పర్వతం కుదుపు", "ok": True, "at": 0.4},
+                  {"text": "పార్వతి: శివుడిని పట్టుకుంది", "ok": True, "at": 1.4},
+                  {"text": "చెలికత్తె: పారిపోతోంది!", "ok": True, "at": 3.0}]}}), "panel"),
         (beat("పైన మేఘాల వెనక నుంచి... దేవతలు ఈ దృశ్యాన్ని తొంగి చూస్తుంటారు.",
               "Paina meghaala venaka nunchi... dhevathalu ee dhrushyaanni thongi choosthuntaaru.", 4,
               "carved gods peeping from carved clouds",
@@ -427,6 +433,40 @@ NEW_CLAIMS = {
                           "temples for recreational visits along with their courts; the Mughal emperor Aurangzeb "
                           "Alamgir visited it in the late seventeenth century"},
 }
+
+# pacing (writer warnings): a real-photo proof inset by beat 2 (was the document at ~31 s), and a graphic on the
+# clip-free beats 18, 33, 49 and 82 so no run of 10+ beats are not 10 in a row without one
+assert beats[2]["narration"].startswith("మనుషులు... కేవలం ఉలి") and not beats[2]["shots"][0].get("clip")
+beats[2]["shots"][0]["inset"] = {"search": "Kailasa temple Ellora"}
+bt = beats[18]
+assert bt["narration"].startswith("దాదాపు ఏడు వందల యాభైలు") and not any(x.get("clip") for x in bt["shots"])
+bt.pop("shots")
+bt["scene"] = {"type": "checklist", "checklist": {"title": "ఎప్పుడు చెక్కారు?", "items": [
+    {"text": "రాష్ట్రకూట రాజులు", "ok": True, "at": 0.6},
+    {"text": "క్రీ.శ. 750-760లు (అంచనా)", "ok": True, "at": 2.2},
+    {"text": "~1200 ఏళ్ల క్రితం", "ok": True, "at": 4.0}]}}
+bt["visual"] = "checklist: when was it carved?"
+bt = beats[33]     # the ch2 run after the new Pattadakal map would be 11 beats long without a graphic
+assert bt["narration"].startswith("ప్రధాన మండపంలో పదహారు") and not any(x.get("clip") for x in bt["shots"])
+bt.pop("shots")
+bt["scene"] = {"type": "checklist", "checklist": {"title": "ప్రధాన మండపం", "items": [
+    {"text": "16 స్తంభాలు", "ok": True, "at": 1.4},
+    {"text": "నాలుగు నాలుగు వరుసలు", "ok": True, "at": 3.2}]}}
+bt["visual"] = "checklist: the sixteen-pillar hall"
+bt = beats[49]     # ch3: beats 43-52 had no graphic
+assert bt["narration"].startswith("గుడి ఉన్న ప్రాంగణం") and not any(x.get("clip") for x in bt["shots"])
+bt.pop("shots")
+bt["scene"] = {"type": "checklist", "checklist": {"title": "రాతి ప్రాంగణం", "items": [
+    {"text": "పొడవు ~82 మీటర్లు", "ok": True, "at": 2.0},
+    {"text": "వెడల్పు ~46 మీటర్లు", "ok": True, "at": 4.0}]}}
+bt["visual"] = "checklist: the size of the rock court"
+bt = beats[82]     # ch5: Bhandarkar's identification (beats 79-90 had no graphic)
+assert bt["narration"].startswith("చరిత్రకారుడు ఆర్ జీ భండార్కర్") and not any(x.get("clip") for x in bt["shots"])
+bt.pop("shots")
+bt["scene"] = {"type": "checklist", "checklist": {"title": "భండార్కర్ గుర్తింపు", "items": [
+    {"text": "ఏలాపురం = ఎల్లోరా", "ok": True, "at": 1.6},
+    {"text": "కొండ మీద అద్భుత గుడి = కైలాసం", "ok": True, "at": 3.6}]}}
+bt["visual"] = "checklist: Bhandarkar's identification"
 
 new_beats, remap, tags = [], {}, {}
 for i, bt in enumerate(beats):

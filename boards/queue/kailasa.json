@@ -101,6 +101,14 @@
   {
    "title": "Grishneshwar Temple - Incredible India",
    "url": "https://www.incredibleindia.gov.in/en/maharashtra/chhatrapati-sambhaji-nagar/grishneshwar-temple"
+  },
+  {
+   "title": "J. Burgess, Report on the Elura Cave Temples (ASWI V, 1883), archive.org",
+   "url": "https://archive.org/details/in.ernet.dli.2015.57069"
+  },
+  {
+   "title": "A Guide to the Elura Cave Temples (Nizam's Government, 1900), archive.org",
+   "url": "https://archive.org/details/in.ernet.dli.2015.102084"
   }
  ],
  "music_mood": "temple",
@@ -189,7 +197,10 @@
       "details": "a worn iron chisel, a mallet with a split handle, rock chips, the carved temple far below",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "inset": {
+      "search": "Kailasa temple Ellora"
+     }
     }
    ]
   },
@@ -622,24 +633,30 @@
    "chapter": 1,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
-   "visual": "a timeline-like view: the bare hill in the 8th century under a big sun",
-   "shots": [
-    {
-     "still": {
-      "subject": "a timeline-like view: the bare hill in the 8th century under a big sun",
-      "moment": "time rewinding",
-      "people": "a lone 8th-century carver in a dhoti, seen from behind",
-      "setting": "the uncut basalt hillside of the Charanandri hills at Ellora in the 8th century: a sloping dark rock scarp, dry golden grass, acacia trees, the flat Deccan plateau beyond",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "golden-hour light, long shadows, warm glowing rim light",
-      "camera": "wide shot, 28 mm lens",
-      "grade": "slightly desaturated period tones, soft film grain",
-      "details": "the uncut hill, wild grass, a lone carver looking at it",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
-     "motion": "zoom_out"
+   "visual": "checklist: when was it carved?",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "ఎప్పుడు చెక్కారు?",
+     "items": [
+      {
+       "text": "రాష్ట్రకూట రాజులు",
+       "ok": true,
+       "at": 0.6
+      },
+      {
+       "text": "క్రీ.శ. 750-760లు (అంచనా)",
+       "ok": true,
+       "at": 2.2
+      },
+      {
+       "text": "~1200 ఏళ్ల క్రితం",
+       "ok": true,
+       "at": 4.0
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "కానీ గుడి మీద శాసనం లేదు... అందుకే పని ఎప్పుడు మొదలైందో చర్చ ఇంకా ఉంది.",
@@ -840,6 +857,106 @@
    ]
   },
   {
+   "narration": "ఇంకో బలమైన పోలిక ఉంది... కర్ణాటకలోని పట్టదకల్‌లో చాళుక్యులు కట్టిన విరూపాక్ష గుడి!",
+   "narration_roman": "Inko balamaina polika undhi... Karnaatakaloni Pattadhakallo Chaalukyulu kattina Viroopaaksha gudi!",
+   "chapter": 2,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "split: the Virupaksha temple at Pattadakal and the Kailasa at Ellora",
+   "scene": {
+    "type": "split",
+    "split": {
+     "left": {
+      "search": "Virupaksha temple Pattadakal",
+      "label": "పట్టదకల్ (చాళుక్యులు)"
+     },
+     "right": {
+      "search": "Kailasa temple Ellora",
+      "label": "ఎల్లోరా కైలాసం"
+     }
+    }
+   }
+  },
+  {
+   "narration": "ఆ గుడి నమూనానే తీసుకుని... ఇక్కడ ఒకే కొండలో ఇంకా పెద్దగా చెక్కారని పరిశోధకులు అంటారు.",
+   "narration_roman": "Aa gudi namoonaane theesukuni... ikkada oke kondalo inkaa peddhagaa chekkaarani parishodhakulu antaaru.",
+   "chapter": 2,
+   "search": "Virupaksha temple Pattadakal",
+   "visual_type": "ai_image",
+   "visual": "the Virupaksha temple at Pattadakal",
+   "shots": [
+    {
+     "search": "Virupaksha temple Pattadakal",
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "the Kailasa temple's tiered Dravida tower rising inside its rock pit, seen from the cliff rim",
+      "moment": "the copied plan grown into a giant",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "the first golden light of sunrise, long low shadows",
+      "camera": "high wide shot from the cliff rim, 24 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "the pyramidal tower, the flat-roofed hall, the Nandi pavilion and the bridge, all one rock",
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "ఓడించిన రాజుల గుడినే మించిపోయే గుడి... అదే అసలు గెలుపు ప్రకటన అని ఒక వాదన.",
+   "narration_roman": "Odinchina raajula gudine minchipoye gudi... adhe asalu gelupu prakatana ani oka vaadhana.",
+   "chapter": 2,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "a Rashtrakuta king looking down at the finished temple",
+   "shots": [
+    {
+     "still": {
+      "subject": "an 8th-century Deccan king seen from behind on the cliff rim, looking down at the new temple",
+      "moment": "victory carved in stone",
+      "people": "royal banners in the wind, the temple glowing far below",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "the first golden light of sunrise, long low shadows",
+      "camera": "an 8th-century Deccan king seen from behind: gold crown, silk dhoti, gold armlets, a white umbrella held by an attendant; no face visible",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "wide shot over the king's shoulder, 35 mm lens",
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "పల్లవ దేశం నుంచి శిల్పుల బృందాలు... ఇక్కడికి వచ్చి పనిచేసి ఉండొచ్చని కూడా అంటారు.",
+   "narration_roman": "Pallava dhesham nunchi shilpula brundhaalu... ikkadiki vachchi panichesi undochchani kooda antaaru.",
+   "chapter": 2,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "a guild of southern stone carvers walking north",
+   "shots": [
+    {
+     "still": {
+      "subject": "a guild of stone carvers walking along a dusty Deccan road with tools on their shoulders",
+      "moment": "the long walk north",
+      "people": "8th-century Deccan stone carvers: lean bare-chested men in knee-length off-white dhotis and cloth headbands, iron chisels and wooden mallets; women carrying head-baskets of rock chips in cotton sarees",
+      "setting": "a dusty 8th-century road across the Deccan plateau, dry grass, acacia trees, low hills",
+      "weather": "dry air, fine rock dust hanging in the sunbeams",
+      "light": "hard Deccan midday sunlight, crisp shadows",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "bundles of iron chisels, wooden mallets, bullock carts, a banner of the guild",
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
    "narration": "ఉత్తరాన ఉన్న ద్రావిడ శైలి గుడుల్లో... ఇదే అన్నిటికంటే ఉత్తరాన ఉన్నది.",
    "narration_roman": "Uttharaana unna Dravida shaili gudullo... idhe annitikante uttharaana unnadhi.",
    "chapter": 2,
@@ -915,13 +1032,25 @@
    "chapter": 2,
    "search": "Kailasa temple Ellora mandapa pillars",
    "visual_type": "ai_image",
-   "visual": "Kailasa temple Ellora mandapa pillars",
-   "shots": [
-    {
-     "search": "Kailasa temple Ellora mandapa pillars",
-     "motion": "zoom_in"
+   "visual": "checklist: the sixteen-pillar hall",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "ప్రధాన మండపం",
+     "items": [
+      {
+       "text": "16 స్తంభాలు",
+       "ok": true,
+       "at": 1.4
+      },
+      {
+       "text": "నాలుగు నాలుగు వరుసలు",
+       "ok": true,
+       "at": 3.2
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "ఇక ప్రజల్లో ఒక రాణి మొక్కు కథ కూడా చెప్పుకుంటారు.",
@@ -1314,25 +1443,25 @@
    "chapter": 3,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
-   "visual": "a top-down view of the rock courtyard with the temple inside",
-   "shots": [
-    {
-     "still": {
-      "subject": "a top-down view of the rock courtyard with the temple inside",
-      "moment": "the measured space",
-      "people": "no people visible",
-      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "hard Deccan midday sunlight, crisp shadows",
-      "camera": "straight top-down drone shot, 24 mm lens",
-      "grade": "warm ochre and dark basalt tones, gentle contrast",
-      "details": "the rectangle of the pit, the temple's star-shaped plan, the Nandi pavilion",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
-     "motion": "zoom_out",
-     "label": "82m x 46m"
+   "visual": "checklist: the size of the rock court",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "రాతి ప్రాంగణం",
+     "items": [
+      {
+       "text": "పొడవు ~82 మీటర్లు",
+       "ok": true,
+       "at": 2.0
+      },
+      {
+       "text": "వెడల్పు ~46 మీటర్లు",
+       "ok": true,
+       "at": 4.0
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "దాదాపు సగం ఫుట్‌బాల్ మైదానం అంత స్థలం... మొత్తం ఒకే రాయి లోంచి తొలిచారు!",
@@ -1407,6 +1536,80 @@
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text, readable text, numbers, any face"
      },
      "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "పద్దెనిమిది వందల ఎనభై మూడులో... బ్రిటిష్ సర్వేయర్ జేమ్స్ బర్జెస్ ఇది దంతిదుర్గుడి కాలం పని అన్నాడు.",
+   "narration_roman": "Paddhenimidhi vandhala enabhai moodulo... British surveyor James Burgess idhi Dhanthidhurgudi kaalam pani annaadu.",
+   "chapter": 3,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "document: Burgess's 1883 report on the date",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Report on the Elura Cave Temples (1883)",
+     "source": "J. Burgess, Archaeological Survey of Western India vol. V (1883), archive.org",
+     "headline": "దంతిదుర్గుడి కాలం?",
+     "paragraphs": [
+      "It is by far the most extensive and elaborate rock-cut temple in India",
+      "it was constructed in the reign of Dantidurga"
+     ],
+     "highlight": [
+      "it was constructed in the reign of Dantidurga"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఇంకొందరైతే... ఇది ఎన్నో తరాలు, ఎన్నో రాజవంశాలు కలిసి చేసిన పని అనుకున్నారు.",
+   "narration_roman": "Inkondharaithe... idhi enno tharaalu, enno raajavamshaalu kalisi chesina pani anukunnaaru.",
+   "chapter": 3,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "generations of carvers, old and young, at work",
+   "shots": [
+    {
+     "still": {
+      "subject": "an old master carver and a young apprentice chiselling the same wall side by side",
+      "moment": "generations passing the chisel",
+      "people": "an old Deccan master carver with a grey beard and a boy apprentice, both in off-white dhotis and cloth headbands",
+      "setting": "an 8th-century rock-cutting site at Ellora: three deep vertical trenches cut down into a basalt hill around a huge island of rock, wooden ladders, ropes, baskets of rock chips, iron chisels, rock dust",
+      "weather": "dry air, fine rock dust hanging in the sunbeams",
+      "light": "hard Deccan midday sunlight, crisp shadows",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "grey beard and a boy's hands on the same chisel line, rock dust in the light",
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "కానీ ఇప్పటి అంచనా ప్రకారం... ప్రధాన గుడి దాదాపు ఇరవై ఏళ్లలోనే చెక్కారు!",
+   "narration_roman": "Kaani ippati anchanaa prakaaram... pradhaana gudi dhaadhaapu iravai ellalone chekkaaru!",
+   "chapter": 3,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "the temple rising out of the rock over two decades",
+   "shots": [
+    {
+     "still": {
+      "subject": "the half-carved temple standing out of the rock, its upper tower finished and the base still rough",
+      "moment": "two decades of work frozen in one frame",
+      "people": "8th-century Deccan stone carvers: lean bare-chested men in knee-length off-white dhotis and cloth headbands, iron chisels and wooden mallets; women carrying head-baskets of rock chips in cotton sarees",
+      "setting": "an 8th-century rock-cutting site at Ellora: three deep vertical trenches cut down into a basalt hill around a huge island of rock, wooden ladders, ropes, baskets of rock chips, iron chisels, rock dust",
+      "weather": "dry air, fine rock dust hanging in the sunbeams",
+      "light": "hard Deccan midday sunlight, crisp shadows",
+      "camera": "high wide shot, 24 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "the finished tower top, rough lower walls, scaffolds of rope and ladders",
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+     },
+     "motion": "zoom_in",
+     "label": "~20 ఏళ్లు"
     }
    ]
   },
@@ -1519,6 +1722,89 @@
    ]
   },
   {
+   "narration": "గుడి ముఖద్వారం దాటగానే ఎదురుగా... తామర మీద కూర్చున్న గజలక్ష్మి కనిపిస్తుంది.",
+   "narration_roman": "Gudi mukhadhvaaram dhaataagaane edhurugaa... thaamara meedha koorchunna Gajalakshmi kanipisthundhi.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "the Gajalakshmi panel at the entrance",
+   "shots": [
+    {
+     "search": "Kailasa temple Ellora Gajalakshmi",
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a carved basalt panel of the goddess Lakshmi seated on a lotus, elephants on both sides",
+      "moment": "the first thing every visitor sees",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
+      "weather": "still air indoors",
+      "light": "golden-hour light, long shadows, warm glowing rim light",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "lotus petals, stone water-pots raised by the elephants' trunks, worn basalt",
+      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆమె పక్కన ఏనుగులు... ఈ బొమ్మను రాజరికానికి గుర్తుగా చూస్తారు.",
+   "narration_roman": "Aame pakkana enugulu... ee bommanu raajarikaaniki gurthugaa choosthaaru.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "the carved elephants beside Lakshmi",
+   "shots": [
+    {
+     "still": {
+      "subject": "carved stone elephants raising their trunks beside the seated goddess",
+      "moment": "a sign of kingship",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
+      "weather": "still air indoors",
+      "light": "golden-hour light, long shadows, warm glowing rim light",
+      "camera": "close-up, 85 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "trunk folds, carved jewellery on the elephants, chisel marks",
+      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "ప్రాంగణంలో రెండు వైపులా... రెండు భారీ రాతి ఏనుగులు కాపలా కాస్తున్నట్టు నిలబడి ఉంటాయి.",
+   "narration_roman": "Praanganamlo rendu vaipulaa... rendu bhaaree raathi enugulu kaapalaa kaasthunnattu nilabadi untaayi.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "the two free-standing stone elephants in the courtyard",
+   "shots": [
+    {
+     "search": "Kailasa temple Ellora elephant statue",
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a life-size free-standing stone elephant in the rock courtyard, the temple behind it",
+      "moment": "a stone guard at the gate",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "the first golden light of sunrise, long low shadows",
+      "camera": "low angle, 35 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "weathered trunk, a broken tusk, the tall dhvajastambha pillar beyond",
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
    "narration": "గుడి కింద ఎత్తైన వేదిక. దాని చుట్టూ ఏనుగులు, సింహాలు చెక్కారు.",
    "narration_roman": "Gudi kindha etthaina vedhika. Dhaani chuttoo enugulu, simhaalu chekkaaru.",
    "chapter": 4,
@@ -1573,6 +1859,35 @@
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
      "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ ఏనుగులు, సింహాలు ఒకేలా ఉండవు... కొన్ని మేస్తూ, కొన్ని ఒకదాన్నొకటి చీల్చుకుంటూ!",
+   "narration_roman": "Aa enugulu, simhaalu okelaa undavu... konni mesthoo, konni okadhaannokati cheelchukuntoo!",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "the plinth frieze of elephants and lions in every attitude",
+   "shots": [
+    {
+     "search": "Kailasa temple Ellora elephant frieze",
+     "motion": "pan_right"
+    },
+    {
+     "still": {
+      "subject": "a long carved frieze of elephants and lions along the temple plinth, each in a different pose",
+      "moment": "one elephant feeding, a lion fighting another beast",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
+      "weather": "still air indoors",
+      "light": "golden-hour light, long shadows, warm glowing rim light",
+      "camera": "medium wide, 35 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "curled trunks, lion manes, lotus mouldings above them",
+      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
+     },
+     "motion": "pan_right"
     }
    ]
   },
@@ -1650,6 +1965,132 @@
    ]
   },
   {
+   "narration": "ఆ రాతి వంతెన కిందే... రెండు భారీ శివ శిల్పాలు ఎదురెదురుగా ఉంటాయి.",
+   "narration_roman": "Aa raathi vanthena kindhe... rendu bhaaree Shiva shilpaalu edhuredhurugaa untaayi.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "the shadowy space under the rock bridge",
+   "shots": [
+    {
+     "still": {
+      "subject": "the dark space under the carved rock bridge between the Nandi pavilion and the hall",
+      "moment": "two giant carvings facing each other in the shadow",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "soft shafts of light into deep shadow",
+      "camera": "low angle, 24 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "the bridge's underside, shafts of light, huge carved figures on both walls",
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఒక వైపు ఉగ్ర రూపంలో మండే కళ్లతో శివుడు... ఇంకో వైపు ధ్యానంలో మహాయోగి.",
+   "narration_roman": "Oka vaipu ugra roopamlo mande kallatho Shivudu... inko vaipu dhyaanamlo Mahaayogi.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "the fierce Shiva and the meditating Shiva",
+   "shots": [
+    {
+     "search": "Kailasa temple Ellora Shiva sculpture",
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a calm carved basalt Shiva seated in meditation, eyes half closed, sages around him",
+      "moment": "stillness facing fury",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
+      "weather": "still air indoors",
+      "light": "golden-hour light, long shadows, warm glowing rim light",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "folded legs, matted hair, small carved hermits at his sides",
+      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "ఒకే దేవుడు, రెండు రూపాలు... ఒక వైపు ఉగ్రం, ఇంకో వైపు ప్రశాంతం.",
+   "narration_roman": "Oke dhevudu, rendu roopaalu... oka vaipu ugram, inko vaipu prashaantham.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "the two carvings in one frame",
+   "shots": [
+    {
+     "still": {
+      "subject": "two colossal carved Shiva figures on facing walls, one many-armed and fierce, one seated calm",
+      "moment": "one god, two moods",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
+      "weather": "still air indoors",
+      "light": "golden-hour light, long shadows, warm glowing rim light",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "the fierce figure's raised arms and weapons, the calm figure's folded hands",
+      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
+     },
+     "motion": "zoom_in",
+     "label": "ఉగ్రం / ప్రశాంతం"
+    }
+   ]
+  },
+  {
+   "narration": "పక్కనే మెట్ల గోడల మీద... రామాయణ కథ మొత్తం వరుసలు వరుసలుగా చెక్కారు.",
+   "narration_roman": "Pakkane metla godala meedha... Raamaayana katha mottham varusalu varusalugaa chekkaaru.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "split: the Ramayana and Mahabharata friezes",
+   "scene": {
+    "type": "split",
+    "split": {
+     "left": {
+      "search": "Kailasa temple Ellora Ramayana panel",
+      "label": "రామాయణం"
+     },
+     "right": {
+      "search": "Kailasa temple Ellora Mahabharata panel",
+      "label": "మహాభారతం"
+     }
+    }
+   }
+  },
+  {
+   "narration": "అవతలి వైపు గోడ మీద... మహాభారత ఘట్టాలు, పాండవులు కౌరవుల యుద్ధం కనిపిస్తాయి.",
+   "narration_roman": "Avathali vaipu goda meedha... Mahaabhaaratha ghattaalu, Paandavulu Kauravula yuddham kanipisthaayi.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "the Mahabharata friezes on the other stair wall",
+   "shots": [
+    {
+     "still": {
+      "subject": "carved bands of chariots, archers and elephants in battle on a basalt wall",
+      "moment": "the great war frozen in stone",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
+      "weather": "still air indoors",
+      "light": "golden-hour light, long shadows, warm glowing rim light",
+      "camera": "close-up tracking along the frieze, 50 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "chariot wheels, bows drawn, falling warriors, worn edges",
+      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
    "narration": "పక్కనే గంగ, యమున, సరస్వతి... మూడు నదీ దేవతల గుడి.",
    "narration_roman": "Pakkane Ganga, Yamuna, Saraswathi... moodu nadhee dhevathala gudi.",
    "chapter": 4,
@@ -1723,6 +2164,157 @@
      "motion": "zoom_in"
     }
    ]
+  },
+  {
+   "narration": "దక్షిణం వైపు కొండలో ఇంకో హాలు... దాన్ని యజ్ఞశాల అని పిలుస్తారు.",
+   "narration_roman": "Dhakshinam vaipu kondalo inko haalu... dhaanni yagnashaala ani pilusthaaru.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "the yajnashala hall cut into the south cliff",
+   "shots": [
+    {
+     "still": {
+      "subject": "a pillared hall cut into the sheer south cliff face of the temple court",
+      "moment": "a hidden hall in the cliff",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "soft shafts of light into deep shadow",
+      "camera": "medium wide, 35 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "two square pillars with tall carved female guardians, dark interior beyond",
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "అందులో వరుసగా మాతృదేవతల పెద్ద విగ్రహాలు... గోడకు అంటకుండా విడిగా చెక్కారు.",
+   "narration_roman": "Andhulo varusagaa maathrudhevathala peddha vigrahaalu... godaku antakundaa vidigaa chekkaaru.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "the row of mother-goddess sculptures",
+   "shots": [
+    {
+     "search": "Kailasa temple Ellora Matrikas",
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a row of large seated goddess sculptures carved almost free of the back wall",
+      "moment": "a gallery of mothers in stone",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
+      "weather": "still air indoors",
+      "light": "golden-hour light, long shadows, warm glowing rim light",
+      "camera": "wide shot tracking along the row, 35 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "seated figures with their mounts below them, some heads broken, deep shadow behind",
+      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "వాటి మధ్యలో ఎముకల గూడు లాంటి కాలుడి బొమ్మ... నవ్వుతూ చూస్తుంటుంది!",
+   "narration_roman": "Vaati madhyalo emukala goodu laanti Kaaludi bomma... navvuthoo choosthuntundhi!",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "the grinning skeletal Kal figure",
+   "shots": [
+    {
+     "still": {
+      "subject": "a gaunt skeletal carved figure with a grinning face and a cobra necklace, in dim light",
+      "moment": "an eerie grin in the dark",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
+      "weather": "still air indoors",
+      "light": "a single low warm side light, deep shadows",
+      "camera": "close-up, 85 mm lens",
+      "grade": "moody teal shadows with warm amber highlights, crushed blacks",
+      "details": "ribs carved in stone, a cobra girdle, worn basalt",
+      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "తూర్పు గ్యాలరీలో ఇంకో వింత కథ... రక్తం నుంచి పుట్టే రాక్షసుడి కథ!",
+   "narration_roman": "Thoorpu gyaalareelo inko vintha katha... raktham nunchi putte raakshasudi katha!",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "the long east gallery of carved panels",
+   "shots": [
+    {
+     "still": {
+      "subject": "a long pillared gallery cut into the back cliff, panel after panel of carvings",
+      "moment": "walking into the story gallery",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "soft shafts of light into deep shadow",
+      "camera": "one-point perspective down the gallery, 24 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "square pillars, deep carved panels, light falling in from the court",
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "కథ ప్రకారం, వాడి ప్రతి రక్తపు చుక్క నేల మీద పడితే... ఇంకో రాక్షసుడు పుడతాడు.",
+   "narration_roman": "Katha prakaaram, vaadi prathi rakthapu chukka nela meedha padithe... inko raakshasudu pudathaadu.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "a carved demon multiplying in the panel",
+   "shots": [
+    {
+     "still": {
+      "subject": "a carved panel where small demon figures seem to multiply around a large one",
+      "moment": "one becomes many",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
+      "weather": "still air indoors",
+      "light": "golden-hour light, long shadows, warm glowing rim light",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "many small carved figures, a many-armed warrior god above them, no blood shown",
+      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "అందుకే శిల్పంలో వీరభద్రుడు... ఆ రక్తం కింద పడకుండా ఒక గిన్నె పట్టుకుని ఉంటాడు.",
+   "narration_roman": "Andhuke shilpamlo Veerabhadhrudu... aa raktham kindha padakundaa oka ginne pattukuni untaadu.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "document: the Guide on Virabhadra's bowl",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "A Guide to the Elura Cave Temples (1900), Kailasa, east corridor",
+     "source": "A Guide to the Elura Cave Temples (Nizam's Government, 1900), archive.org",
+     "headline": "రక్తం పడకుండా గిన్నె",
+     "paragraphs": [
+      "Virabhadra, six-armed, with damru, trisula, and bowl to catch the blood of Ratnasura, for every drop of it that fell to the ground produced another demon like himself"
+     ],
+     "highlight": [
+      "bowl to catch the blood"
+     ]
+    }
+   }
   },
   {
    "narration": "కానీ ఇక్కడ అన్నిటికంటే పెద్ద కథ చెప్పే శిల్పం ఒకటుంది.",
@@ -1836,6 +2428,120 @@
    ]
   },
   {
+   "narration": "ఆ శిల్పాన్ని దగ్గరగా చూడండి... పార్వతి భయంతో శివుడిని గట్టిగా పట్టుకుంది.",
+   "narration_roman": "Aa shilpaanni dhaggaragaa choodandi... Paarvathi bhayamtho Shivudini gattigaa pattukundhi.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "Parvati clinging to Shiva in the Ravana panel",
+   "shots": [
+    {
+     "search": "Ravana shaking Mount Kailasa Ellora",
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "in the carved panel, the goddess turning and clinging to the seated god's arm",
+      "moment": "fear frozen in stone",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
+      "weather": "still air indoors",
+      "light": "golden-hour light, long shadows, warm glowing rim light",
+      "camera": "close-up, 85 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "her hand on his arm, her turned body, the mountain carved under them",
+      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆమె చెలికత్తె అయితే... నేల కంపిస్తుంటే భయపడి పారిపోతూ కనిపిస్తుంది!",
+   "narration_roman": "Aame chelikaththe aithe... nela kampisthunte bhayapadi paaripothoo kanipisthundhi!",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "checklist: who does what in the Ravana panel",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "రావణ శిల్పంలో",
+     "items": [
+      {
+       "text": "రావణుడు: పర్వతం కుదుపు",
+       "ok": true,
+       "at": 0.4
+      },
+      {
+       "text": "పార్వతి: శివుడిని పట్టుకుంది",
+       "ok": true,
+       "at": 1.4
+      },
+      {
+       "text": "చెలికత్తె: పారిపోతోంది!",
+       "ok": true,
+       "at": 3.0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "పైన మేఘాల వెనక నుంచి... దేవతలు ఈ దృశ్యాన్ని తొంగి చూస్తుంటారు.",
+   "narration_roman": "Paina meghaala venaka nunchi... dhevathalu ee dhrushyaanni thongi choosthuntaaru.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "carved gods peeping from carved clouds",
+   "shots": [
+    {
+     "still": {
+      "subject": "small carved divine figures peeping over carved clouds at the top of the panel",
+      "moment": "the heavens watching",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
+      "weather": "still air indoors",
+      "light": "golden-hour light, long shadows, warm glowing rim light",
+      "camera": "medium close-up, 50 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "scalloped stone clouds, crowned heads, folded hands",
+      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "కింద రావణుడి గిరగిరా కదలిక... పైన శివుడి నిశ్చలత. అదే ఈ శిల్పం మ్యాజిక్.",
+   "narration_roman": "Kindha Raavanudi giragiraa kadhalika... paina Shivudi nishchalatha. Adhe ee shilpam magic.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "the whole Ravana panel, motion below and stillness above",
+   "shots": [
+    {
+     "search": "Ravana shaking Mount Kailasa Ellora",
+     "motion": "zoom_out"
+    },
+    {
+     "still": {
+      "subject": "the whole carved panel: a many-armed demon king straining below, a calm seated god above",
+      "moment": "whirl against stillness",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
+      "weather": "still air indoors",
+      "light": "golden-hour light, long shadows, warm glowing rim light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "the demon's fan of arms, the god's still pose, attendants and clouds",
+      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
    "narration": "ఈ శిల్పం... ప్రధాన గుడి తర్వాత చెక్కినట్టు ఉందని పరిశోధకులు అంటారు.",
    "narration_roman": "Ee shilpam... pradhaana gudi tharvaatha chekkinattu undhani parishodhakulu antaaru.",
    "chapter": 4,
@@ -1855,6 +2561,78 @@
       "grade": "warm ochre and dark basalt tones, gentle contrast",
       "details": "the finished tower behind, scaffold-free rock ledges, chisels",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఉత్తరం గ్యాలరీలో మాత్రం... రావణుడి ఇంకో రూపం ఉంది. ఇది ఇంకా షాకింగ్.",
+   "narration_roman": "Uththaram gyaalareelo maathram... Raavanudi inko roopam undhi. Idhi inkaa shocking.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "the dark north gallery",
+   "shots": [
+    {
+     "still": {
+      "subject": "a dim pillared gallery on the north side of the court, one panel lit at the far end",
+      "moment": "something waiting in the dark",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "a single low warm side light, deep shadows",
+      "camera": "slow push down the gallery, 35 mm lens",
+      "grade": "moody teal shadows with warm amber highlights, crushed blacks",
+      "details": "square pillars, carved panels in shadow, a single shaft of light",
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "శివలింగం ముందు మోకాళ్ల మీద రావణుడు... చుట్టూ తనే నరుక్కున్న తొమ్మిది తలలు!",
+   "narration_roman": "Shivalingam mundhu mokaalla meedha Raavanudu... chuttoo thane narukkunna thommidhi thalalu!",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "document: the Guide's description of Ravana's nine heads",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "A Guide to the Elura Cave Temples (1900), Kailasa, north corridor",
+     "source": "A Guide to the Elura Cave Temples (Nizam's Government, 1900), archive.org",
+     "headline": "తొమ్మిది తలలు",
+     "paragraphs": [
+      "a kneeling figure of Ravana upholding the salunkha or altar on which is a linga, with nine of his heads, which he has already cut off, around it"
+     ],
+     "highlight": [
+      "with nine of his heads, which he has already cut off"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "పదో తల కూడా నరకబోతుంటే... శివుడే ప్రత్యక్షమై ఆపాడని పురాణ కథ.",
+   "narration_roman": "Padho thala kooda narakabothunte... Shivude prathyakshamai aapaadani puraana katha.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "the carved linga on its altar",
+   "shots": [
+    {
+     "still": {
+      "subject": "a carved Shiva linga on a raised altar with a ring of small carved crowned heads around it",
+      "moment": "the moment before the tenth",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
+      "weather": "still air indoors",
+      "light": "a single low warm side light, deep shadows",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "the linga, the ring of stone heads, a kneeling carved figure below; no blood, no gore",
+      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
      },
      "motion": "zoom_in"
     }
@@ -1968,6 +2746,117 @@
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
      "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "మండపం పైకప్పు మీద చూస్తే... రెండు మూడు పొరల రంగులు ఒకదాని మీద ఒకటి కనిపిస్తాయి.",
+   "narration_roman": "Mandapam paikappu meedha choosthe... rendu moodu poralu rangulu okadhaani meedha okati kanipisthaayi.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "old painted layers on the porch ceiling",
+   "shots": [
+    {
+     "search": "Kailasa temple Ellora ceiling painting",
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "faded painted fragments on a carved stone ceiling, layers of colour peeling over each other",
+      "moment": "three paintings on top of each other",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
+      "weather": "still air indoors",
+      "light": "golden-hour light, long shadows, warm glowing rim light",
+      "camera": "close-up looking up, 50 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "red ochre, faded green and white, flaking plaster edges",
+      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "అంటే ఈ రంగుల్ని శతాబ్దాల పాటు... మళ్లీ మళ్లీ వేస్తూ వచ్చారు.",
+   "narration_roman": "Ante ee rangulni shathaabdhaala paatu... malli malli vesthoo vachchaaru.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "checklist: the temple's paint history",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "రంగుల చరిత్ర",
+     "items": [
+      {
+       "text": "8వ శతాబ్దం: మొత్తం రంగులు",
+       "ok": true,
+       "at": 0.8
+      },
+      {
+       "text": "2-3 పొరలు, ఒకదానిపై ఒకటి",
+       "ok": true,
+       "at": 2.4
+      },
+      {
+       "text": "18వ శతాబ్దం: మళ్లీ రంగులు?",
+       "ok": true,
+       "at": 3.8
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "పద్దెనిమిదో శతాబ్దంలో మరాఠా రాణి అహల్యాబాయి హోల్కర్... కొన్ని భాగాలకు రంగులు వేయించిందని అంటారు.",
+   "narration_roman": "Paddhenimidho shathaabdhamlo Maraatha raani Ahalyaabaai Holkar... konni bhaagaalaku rangulu veyinchindhani antaaru.",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "painters repainting the temple walls by lamp light",
+   "shots": [
+    {
+     "still": {
+      "subject": "18th-century painters on bamboo scaffolds repainting a carved temple wall",
+      "moment": "fresh colour on old stone",
+      "people": "18th-century Maratha-era painters: men in white dhotis and red turbans, seen from behind",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "the first golden light of sunrise, long low shadows",
+      "camera": "medium wide, 35 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "clay pots of red ochre and lime, brushes, bamboo scaffolds, a carved wall",
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text, a queen's face or portrait"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "బర్జెస్ మాటల్లో... ఆ పాత ముక్కలు కొన్ని, అజంతా చిత్రాలతో కూడా పోటీ పడతాయట!",
+   "narration_roman": "Burgess maatallo... aa paatha mukkalu konni, Ajanthaa chithraalatho kooda poti padathaayata!",
+   "chapter": 4,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "a fine old painted fragment",
+   "shots": [
+    {
+     "still": {
+      "subject": "a fine faded painted fragment of a flying figure on a temple ceiling, delicate lines",
+      "moment": "beauty under the soot",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
+      "weather": "still air indoors",
+      "light": "golden-hour light, long shadows, warm glowing rim light",
+      "camera": "macro close-up, 100 mm lens",
+      "grade": "warm ochre and dark basalt tones, gentle contrast",
+      "details": "thin black outlines, ochre and green, cracked plaster",
+      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
+     },
+     "motion": "zoom_in",
+     "label": "అజంతా స్థాయి?"
     }
    ]
   },
@@ -2212,24 +3101,25 @@
    "chapter": 5,
    "search": "Kailasa temple Ellora",
    "visual_type": "ai_image",
-   "visual": "a 19th-century Indian scholar's desk with an epigraphy journal and a copper plate rubbing",
-   "shots": [
-    {
-     "still": {
-      "subject": "a 19th-century Indian scholar's desk with an epigraphy journal and a copper plate rubbing",
-      "moment": "a match made by scholarship",
-      "people": "no people visible",
-      "setting": "a 19th-century scholar's study in Bombay",
-      "weather": "still air indoors",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "top-down close-up, 50 mm lens",
-      "grade": "slightly desaturated period tones, soft film grain",
-      "details": "ink rubbings, an oil lamp, a magnifying glass",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text, readable text, any face"
-     },
-     "motion": "zoom_in"
+   "visual": "checklist: Bhandarkar's identification",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "భండార్కర్ గుర్తింపు",
+     "items": [
+      {
+       "text": "ఏలాపురం = ఎల్లోరా",
+       "ok": true,
+       "at": 1.6
+      },
+      {
+       "text": "కొండ మీద అద్భుత గుడి = కైలాసం",
+       "ok": true,
+       "at": 3.6
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "కానీ ఆ రాగి రేకులో... ఇప్పుడు వస్తోంది అసలు షాకింగ్ భాగం.",
@@ -2530,6 +3420,56 @@
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
      "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "రాష్ట్రకూటులు పోయాక కూడా... బహమనీ, నిజాంషాహీ సుల్తానులు తమ దర్బారుతో ఇక్కడికి వచ్చేవారని అంటారు.",
+   "narration_roman": "Raashtrakootulu poyaaka kooda... Bahamanee, Nizaamshaahee sulthaanulu thama dharbaarutho ikkadiki vachchevaarani antaaru.",
+   "chapter": 6,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "a sultan's court party arriving at the temple court",
+   "shots": [
+    {
+     "still": {
+      "subject": "a Deccan sultan's court party on horses and elephants arriving at the rim of the temple court",
+      "moment": "a royal picnic at a wonder",
+      "people": "15th-16th-century Deccan courtiers seen from far away: long jamas, turbans, sashes; no faces in close-up, no ruler shown",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "the first golden light of sunrise, long low shadows",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "silk canopies, horses, a howdah elephant, attendants with umbrellas; all seen from afar",
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "పదిహేడో శతాబ్దం చివర్లో... మొఘల్ చక్రవర్తి ఔరంగజేబ్ కూడా ఈ గుడిని చూశాడని చెబుతారు.",
+   "narration_roman": "Padhihedho shathaabdham chivarlo... Moghal chakravarthi Aurangazeb kooda ee gudini choosaadani chebuthaaru.",
+   "chapter": 6,
+   "search": "Kailasa temple Ellora",
+   "visual_type": "ai_image",
+   "visual": "a Mughal camp near Ellora",
+   "shots": [
+    {
+     "still": {
+      "subject": "a distant Mughal camp of white tents on the plateau above the Ellora cliffs at dusk",
+      "moment": "an emperor's visit",
+      "people": "no people visible",
+      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "golden-hour light, long shadows",
+      "camera": "high wide shot, 24 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "rows of white tents, banners, camp fires, the dark cliff and the temple pit below",
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text, the emperor's face or portrait"
+     },
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2870,13 +3810,13 @@
  ],
  "shorts": [
   {
-   "from": 37,
-   "to": 46,
+   "from": 41,
+   "to": 50,
    "title": "పైనుంచి కిందికి చెక్కిన గుడి! | Carved top-down"
   },
   {
-   "from": 79,
-   "to": 85,
+   "from": 112,
+   "to": 118,
    "title": "ఈ గుడిని చూసి శిల్పే ఆశ్చర్యపోయాడు! | Kailasa's copper plate"
   }
  ],
@@ -2905,11 +3845,11 @@
     1,
     5,
     14,
-    37,
-    38,
-    39,
-    40,
-    41
+    41,
+    42,
+    43,
+    44,
+    45
    ],
    "status": "fact",
    "sources": [
@@ -2923,7 +3863,7 @@
    "claim": "It is a Shiva temple named after Mount Kailasa, Shiva's abode.",
    "beats": [
     15,
-    29
+    33
    ],
    "status": "fact",
    "sources": [
@@ -2940,9 +3880,9 @@
     18,
     19,
     20,
-    53,
-    54,
-    75
+    60,
+    61,
+    108
    ],
    "status": "fact",
    "sources": [
@@ -2973,9 +3913,9 @@
    "beats": [
     26,
     27,
-    28,
     32,
-    33
+    36,
+    37
    ],
    "status": "fact",
    "sources": [
@@ -2987,15 +3927,15 @@
   {
    "claim": "The temple was cut from the hill by digging trenches around a central block, which was then carved, from the top down.",
    "beats": [
-    31,
-    38,
-    39,
-    40,
-    41,
+    35,
+    42,
     43,
     44,
     45,
-    46
+    47,
+    48,
+    49,
+    50
    ],
    "status": "fact",
    "sources": [
@@ -3007,9 +3947,9 @@
   {
    "claim": "Making it removed 150,000 to 200,000 tons of rock.",
    "beats": [
-    47,
-    48,
-    103
+    51,
+    52,
+    138
    ],
    "status": "fact",
    "sources": [
@@ -3021,9 +3961,9 @@
   {
    "claim": "It stands in a court about 276 ft (84 m) long and 154 ft (47 m) wide; the temple is about 30 m high.",
    "beats": [
-    49,
-    50,
-    51
+    53,
+    54,
+    55
    ],
    "status": "fact",
    "sources": [
@@ -3036,11 +3976,11 @@
   {
    "claim": "Life-size elephants line the base; a Nandi shrine joined by a rock bridge and two flag pillars stand in front.",
    "beats": [
-    57,
-    58,
-    59,
-    60,
-    61
+    67,
+    68,
+    70,
+    71,
+    72
    ],
    "status": "fact",
    "sources": [
@@ -3053,10 +3993,10 @@
   {
    "claim": "A famous relief shows Ravana shaking Mount Kailasa while Shiva holds it down (Puranic story).",
    "beats": [
-    30,
-    66,
-    67,
-    68
+    34,
+    88,
+    89,
+    90
    ],
    "status": "fact",
    "sources": [
@@ -3068,12 +4008,12 @@
   {
    "claim": "The temple was once plastered and painted (said to be white like snowy Kailasa) and was called the Rang Mahal.",
    "beats": [
-    70,
-    71,
-    72,
-    73,
-    74,
-    92
+    99,
+    100,
+    101,
+    102,
+    107,
+    125
    ],
    "status": "fact",
    "sources": [
@@ -3085,13 +4025,13 @@
   {
    "claim": "The Baroda copper-plate grant of Karka (Saka 734 = AD 812) says Krishnaraja built a wonderful temple on the hill at Elapura (Ellora); R.G. Bhandarkar identified it as Kailasa.",
    "beats": [
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
    ],
    "status": "fact",
    "sources": [
@@ -3104,12 +4044,12 @@
    "claim": "The grant says gods in their aerial cars were astonished, and the architect himself wondered how he could have built it.",
    "beats": [
     7,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88
+    116,
+    117,
+    118,
+    119,
+    120,
+    121
    ],
    "status": "fact",
    "sources": [
@@ -3121,10 +4061,10 @@
   {
    "claim": "Some features were damaged over the centuries, such as the rock footbridge between upper storeys; travellers' fires smoked the stone.",
    "beats": [
-    89,
-    90,
-    91,
-    93
+    122,
+    123,
+    124,
+    126
    ],
    "status": "fact",
    "sources": [
@@ -3136,9 +4076,9 @@
   {
    "claim": "James Wales drew the caves in the 1790s and Thomas Daniell published them as 'Hindoo Excavations in the Mountain of Ellora'.",
    "beats": [
-    95,
-    96,
-    97
+    130,
+    131,
+    132
    ],
    "status": "fact",
    "sources": [
@@ -3146,6 +4086,194 @@
     "https://www.britannica.com/place/Ellora-Caves"
    ],
    "quote": "Thomas Daniell ... Kailasa Temple at Ellora, India. Aquatint print after a drawing by James Wales, 1790s. Hindoo Excavations in the Mountain of Ellora; near Aurungabad, in the Decan, in Twenty-Four Views (Getty Research Institute)"
+  },
+  {
+   "claim": "Kailasa's plan and details closely resemble the Chalukya Virupaksha temple at Pattadakal; scholars read this as a statement of Rashtrakuta victory over the Chalukyas.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.57069",
+    "https://theprint.in/pageturner/excerpt/kailasanatha-temples-rock-cut-glory-even-attracted-aurangzeb-gopurams-to-ravana-sculptures/1785402"
+   ],
+   "quote": "the resemblances both in plan and details between this and the temple of Virupaksha at Pattadakal (Burgess 1883); Scholars have suggested that this is meant to represent the victory of its patrons, the Rashtrakuta Dynasty, over the Chalukyas (MAP Academy)",
+   "beats": [
+    28,
+    29,
+    30
+   ]
+  },
+  {
+   "claim": "It has been argued that sculptor guilds from Pallava territories came to Ellora under Rashtrakuta patronage.",
+   "status": "legend",
+   "sources": [
+    "https://theprint.in/pageturner/excerpt/kailasanatha-temples-rock-cut-glory-even-attracted-aurangzeb-gopurams-to-ravana-sculptures/1785402"
+   ],
+   "quote": "it has also been argued that sculptor guilds from Pallava territories may have been drawn to Ellora by Rashtrakuta patronage.",
+   "beats": [
+    31
+   ]
+  },
+  {
+   "claim": "Burgess (1883) dated it to Dantidurga's reign; it was once thought the work of many generations; the newer consensus is about two decades under Dantidurga and Krishna I.",
+   "status": "disputed",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.57069",
+    "https://theprint.in/pageturner/excerpt/kailasanatha-temples-rock-cut-glory-even-attracted-aurangzeb-gopurams-to-ravana-sculptures/1785402"
+   ],
+   "quote": "a new consensus attributing it to around two decades of activity under the Rashtrakuta kings Dantidurga and Krishna I in the late eighth century CE (MAP Academy)",
+   "beats": [
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "claim": "A Gajalakshmi (Lakshmi on lotuses with elephants), a sign of kingship, faces the entrance; two great free-standing stone elephants stand in the front court.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.102084",
+    "https://theprint.in/pageturner/excerpt/kailasanatha-temples-rock-cut-glory-even-attracted-aurangzeb-gopurams-to-ravana-sculptures/1785402"
+   ],
+   "quote": "the visitor is met by a large sculpture of Lakshmi over the lotuses, with her attendant elephants",
+   "beats": [
+    64,
+    65,
+    66
+   ]
+  },
+  {
+   "claim": "The plinth's elephants and lions are carved in every attitude, feeding or tearing one another.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.102084",
+    "https://theprint.in/pageturner/excerpt/kailasanatha-temples-rock-cut-glory-even-attracted-aurangzeb-gopurams-to-ravana-sculptures/1785402"
+   ],
+   "quote": "its row of huge elephants and sardulas or lions, griffins, etc., in every possible attitude, tearing one another or feeding",
+   "beats": [
+    69
+   ]
+  },
+  {
+   "claim": "Under the bridge, a fierce Shiva (Kal Bhairava / Gajasura-slayer) and a meditating Shiva (Mahayogi) face each other.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.102084",
+    "https://theprint.in/pageturner/excerpt/kailasanatha-temples-rock-cut-glory-even-attracted-aurangzeb-gopurams-to-ravana-sculptures/1785402"
+   ],
+   "quote": "on the lower exterior walls of the Nandi mandapa and the sabhamandapa, are large sculptures of Gajasurasamharamurti and a meditating Shiva facing each other (MAP Academy)",
+   "beats": [
+    73,
+    74,
+    75
+   ]
+  },
+  {
+   "claim": "Friezes on the stair walls tell the Ramayana and episodes of the Mahabharata war.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.102084",
+    "https://theprint.in/pageturner/excerpt/kailasanatha-temples-rock-cut-glory-even-attracted-aurangzeb-gopurams-to-ravana-sculptures/1785402"
+   ],
+   "quote": "On the outer wall of the south stair is carved, in a series of lines, the story of the Ramayana ... and on the north side some of the episodes from the other Hindu epic",
+   "beats": [
+    76,
+    77
+   ]
+  },
+  {
+   "claim": "A hall in the south cliff, called the yajnashala (sacrificial hall), holds a row of mother-goddess figures carved free of the wall, with a grinning skeletal Kal.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.102084",
+    "https://theprint.in/pageturner/excerpt/kailasanatha-temples-rock-cut-glory-even-attracted-aurangzeb-gopurams-to-ravana-sculptures/1785402",
+    "https://www.sahapedia.org/manifestation-unmanifested-shiva-sculptures-kailash-temple-ellora"
+   ],
+   "quote": "Kal, a grinning skeleton with cobra girdle and necklace ... All these figures are quite separate from the wall",
+   "beats": [
+    81,
+    82,
+    83
+   ]
+  },
+  {
+   "claim": "A gallery panel shows Virabhadra with a bowl to catch the blood of a demon, every drop of which would produce another demon (a Puranic story).",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.102084",
+    "https://www.sahapedia.org/manifestation-unmanifested-shiva-sculptures-kailash-temple-ellora"
+   ],
+   "quote": "Virabhadra, six-armed, with damru, trisula, and bowl to catch the blood of Ratnasura, for every drop of it that fell to the ground produced another demon like himself",
+   "beats": [
+    84,
+    85,
+    86
+   ]
+  },
+  {
+   "claim": "In the Ravana panel Parvati clings to Shiva, her maid flees, gods watch from the clouds; Ravana's whirl contrasts with Shiva's stillness.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.102084",
+    "https://www.sahapedia.org/manifestation-unmanifested-shiva-sculptures-kailash-temple-ellora",
+    "https://theprint.in/pageturner/excerpt/kailasanatha-temples-rock-cut-glory-even-attracted-aurangzeb-gopurams-to-ravana-sculptures/1785402"
+   ],
+   "quote": "Parvati is stretched out clinging to Siva; while her maid, in fright at the shaking of the ground under her feet, is represented in the background fleeing for safety.",
+   "beats": [
+    91,
+    92,
+    93,
+    94
+   ]
+  },
+  {
+   "claim": "A north-gallery panel shows Ravana kneeling before a linga with nine heads he has cut off around it; in the story Shiva stops him before the tenth.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.102084",
+    "https://www.sahapedia.org/manifestation-unmanifested-shiva-sculptures-kailash-temple-ellora"
+   ],
+   "quote": "a kneeling figure of Ravana upholding the salunkha or altar on which is a linga, with nine of his heads, which he has already cut off, around it, while he is in the act of cutting off the tenth",
+   "beats": [
+    96,
+    97,
+    98
+   ]
+  },
+  {
+   "claim": "The temple was painted and repainted: two or three successive coatings survive on the porch roof, some comparable to Ajanta paintings.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.102084",
+    "https://theprint.in/pageturner/excerpt/kailasanatha-temples-rock-cut-glory-even-attracted-aurangzeb-gopurams-to-ravana-sculptures/1785402"
+   ],
+   "quote": "there are still some bits in the roof of the porch, of two or three successive coatings, that would compare favourably even among many of the Ajanta paintings.",
+   "beats": [
+    103,
+    104,
+    106
+   ]
+  },
+  {
+   "claim": "In the 18th century the Maratha queen Ahilyabai Holkar sponsored repainting of some sections.",
+   "status": "legend",
+   "sources": [
+    "https://theprint.in/pageturner/excerpt/kailasanatha-temples-rock-cut-glory-even-attracted-aurangzeb-gopurams-to-ravana-sculptures/1785402"
+   ],
+   "quote": "in the eighteenth century, the Maratha queen Ahilyabai Holkar sponsored a renovation and the repainting of some sections of the temple.",
+   "beats": [
+    105
+   ]
+  },
+  {
+   "claim": "Bahmani and Nizam Shahi rulers visited with their courts; Aurangzeb visited in the late 17th century.",
+   "status": "legend",
+   "sources": [
+    "https://theprint.in/pageturner/excerpt/kailasanatha-temples-rock-cut-glory-even-attracted-aurangzeb-gopurams-to-ravana-sculptures/1785402"
+   ],
+   "quote": "These included various rulers of the Bahmani and Nizam Shahi dynasties, who visited the temples for recreational visits along with their courts; the Mughal emperor Aurangzeb Alamgir visited it in the late seventeenth century",
+   "beats": [
+    127,
+    128
+   ]
   }
  ]
 }
