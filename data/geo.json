@@ -14,5 +14,143 @@
     "name": "Machilipatnam, Machilipatnam Mandal, Krishna district, Andhra Pradesh, 521001, India"
    }
   ]
+ },
+ "Kedarnath Temple, Rudraprayag, Uttarakhand|in": {
+  "lonlat": [
+   79.067,
+   30.7349
+  ],
+  "name": "Kedarnath Temple Road, Kedarnath, Ukhimath, Rudraprayag, Uttarakhand, India",
+  "alternatives": []
+ },
+ "Konark Sun Temple, Odisha|in": {
+  "lonlat": [
+   86.0945,
+   19.8876
+  ],
+  "name": "Konark Sun Temple, NH316, Konark, Puri, Odisha, 752111, India",
+  "alternatives": []
+ },
+ "Kedarnath, Rudraprayag, Uttarakhand|in": {
+  "lonlat": [
+   79.0669,
+   30.7339
+  ],
+  "name": "Kedarnath, Ukhimath, Rudraprayag, Uttarakhand, India",
+  "alternatives": []
+ },
+ "Chorabari Tal, Rudraprayag, Uttarakhand|in": {
+  "lonlat": [
+   79.0621,
+   30.7427
+  ],
+  "name": "Chorabari Tal Road, Kedarnath, Ukhimath, Rudraprayag, Uttarakhand, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     79.0637,
+     30.734
+    ],
+    "name": "Chorabari Tal Road, Kedarnath, Ukhimath, Rudraprayag, Uttarakhand, India"
+   }
+  ]
+ },
+ "Gaurikund, Rudraprayag, Uttarakhand|in": {
+  "lonlat": [
+   79.0268,
+   30.6534
+  ],
+  "name": "Gaurikund, Ukhimath, Rudraprayag, Uttarakhand, 246471, India",
+  "alternatives": []
+ },
+ "Gandhi Sarovar, Uttarakhand|in": null,
+ "Ukhimath, Rudraprayag, Uttarakhand|in": {
+  "lonlat": [
+   79.1288,
+   30.5845
+  ],
+  "name": "Ukhimath, Rudraprayag, Uttarakhand, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     79.0948,
+     30.514
+    ],
+    "name": "Ukhimath, Rudraprayag, Uttarakhand, 246469, India"
+   }
+  ]
+ },
+ "Guptkashi, Rudraprayag, Uttarakhand|in": {
+  "lonlat": [
+   79.0818,
+   30.5283
+  ],
+  "name": "Guptkashi, Ukhimath, Rudraprayag, Uttarakhand, 246439, India",
+  "alternatives": []
+ },
+ "Tungnath, Rudraprayag, Uttarakhand|in": null,
+ "Rudranath, Chamoli, Uttarakhand|in": {
+  "lonlat": [
+   79.3182,
+   30.5186
+  ],
+  "name": "Rudranath, Dumak to Rudranath, Chamoli Tehsil, Chamoli, Uttarakhand, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     79.3613,
+     30.5176
+    ],
+    "name": "Dumak to Rudranath, Kanth, Dumak, Joshimath Tehsil, Chamoli, Uttarakhand, India"
+   },
+   {
+    "lonlat": [
+     79.348,
+     30.5258
+    ],
+    "name": "Dumak to Rudranath, Chamoli Tehsil, Chamoli, Uttarakhand, India"
+   }
+  ]
+ },
+ "Madhyamaheshwar, Rudraprayag, Uttarakhand|in": null,
+ "Kalpeshwar, Chamoli, Uttarakhand|in": {
+  "lonlat": [
+   79.4548,
+   30.5489
+  ],
+  "name": "Kalpeshwar, Urgam, Joshimath Tehsil, Chamoli, Uttarakhand, India",
+  "alternatives": []
+ },
+ "Rambara, Rudraprayag, Uttarakhand|in": {
+  "lonlat": [
+   79.0547,
+   30.6953
+  ],
+  "name": "Rambara, Ukhimath, Rudraprayag, Uttarakhand, India",
+  "alternatives": []
+ },
+ "Sonprayag, Rudraprayag, Uttarakhand|in": {
+  "lonlat": [
+   78.9987,
+   30.6317
+  ],
+  "name": "Sonprayag, Trijugi Nārāyan, Ukhimath, Rudraprayag, Uttarakhand, 246471, India",
+  "alternatives": []
+ },
+ "Lepakshi, Sri Sathya Sai, Andhra Pradesh|in": {
+  "lonlat": [
+   77.6097,
+   13.8032
+  ],
+  "name": "Lepakshi, Lepakshi Mandal, Sri Sathya Sai District, Andhra Pradesh, 515331, India",
+  "alternatives": []
+ },
+ "Madakasira, Sri Sathya Sai, Andhra Pradesh|in": {
+  "lonlat": [
+   77.2726,
+   13.9405
+  ],
+  "name": "Madakasira, Madakasira Mandal, Sri Sathya Sai District, Andhra Pradesh, 515301, India",
+  "alternatives": []
  }
 }
