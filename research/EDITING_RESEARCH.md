@@ -27,6 +27,18 @@ creator/vendor guides (no controlled evidence; used only where it agrees with th
 | Thumbnail payoff line covering the setup line, block over the subject | lines stacked by measured ink (libass anchors by the Telugu line box), block at the bottom edge |
 | A full video rendered with 10 AI images in 142 scenes (free quota spent by failed runs), all labels gone | media cache saved after every run; QA floor of 50 % planned AI stills, else held until 06:30 IST |
 
+## New techniques (2026-12-19 night, owner: "find new techniques and improve old ones")
+
+| Technique | Basis | Where |
+|---|---|---|
+| Real photos colour-matched to the AI stills (60 % Reinhard transfer in Lab) so the film has one look | Reinhard, Ashikhmin, Gooch & Shirley 2001, "Color Transfer between Images", IEEE CG&A | `build._graded` |
+| Ambience beds under the picture (wind, water, rain, fire, night, temple), chosen from the shot descriptions, smoothed | audio-visual congruence raises presence/immersion (e.g. Larsson et al., presence research) | `sfx_bank.AMBIENCE`, `motion_engine._ambience`, `Documentary.tsx` |
+| Music per act: setup bed -> mystery piano -> dark tension -> home, crossfaded under chapter cards | Bente et al. 2022 (tense music = suspense arousal); Cutting 2016 acts | `motion_engine._music_acts` |
+| Opening shot shows the thumbnail's payoff words | the opening must pay off the click (YouTube creator guidance on the first seconds) | `motion_engine._thumb_echo` |
+| Chapter cards preview the chapter (blurred first picture), number above the title | plain black cards were dead air | `Overlays.ChapterCard`, `build.py` |
+| Shorts: word-by-word captions (spoken word yellow) + 1.4x picture | Shorts are mostly watched muted; standard Shorts look | `shorts._captions`, `shorts.cut` |
+| Thumbnail: setup line on a black strip (2/3 the payoff height), Gemini finds the mystery detail, red circle + zoom lens + spotlight, text on the other half | owner 2026-12-19 "visible to all, suspicious"; red circle/arrow is the top Telugu channels' most-used device (research/thumbs) | `editor.thumbnail`, `_auto_pointer` |
+
 ## Checked and NOT applied
 
 - **Faces in thumbnails**: the large dataset (1of10, 300k+ viral videos, 2025) found faces vs no faces perform about
@@ -38,6 +50,9 @@ creator/vendor guides (no controlled evidence; used only where it agrees with th
   entertainment documentaries; the owner's 10+ min rule stands.
 
 ## Next candidates (to measure with critic + YouTube retention before adopting)
+
+- A more dramatic Parler description for reveal lines only (risk: the owner-approved Kiran timbre may drift; test with
+  voicegen.yml A/B before using).
 
 - Shot length shaped by the same arc (shorter at the climax), within the word-aligned cuts.
 - Most Replayed heatmap (YTMR500, arXiv 2309.06102) once our videos pass ~50k views: find the replayed moments and
