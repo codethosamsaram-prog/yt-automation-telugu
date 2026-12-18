@@ -16,6 +16,17 @@ creator/vendor guides (no controlled evidence; used only where it agrees with th
 | Proof on screen keeps viewers (the "here's the evidence" beat) and graphics every 5-9 beats | critic T5/T8 measurements on our renders | own data | `enhance.evidence_scenes`: every run over 9 beats without a graphic gets a document scene with the claims table's verbatim strong-source quote |
 | Curiosity (an information gap) activates reward circuitry and improves memory, most for surprising answers; it peaks at moderate confidence | Kang et al. 2009, "The Wick in the Candle of Learning", Psychological Science | study | already in the script rules: a question label ("...?") before each reveal, chapters open on a mini-question; the thumbnail asks, beats 0-3 repeat the question |
 
+## Applied later the same night (found by test renders + the Gemini frame critic)
+
+| Problem seen on screen | Fix |
+|---|---|
+| Climax shots no shorter than the setup (Cutting 2016: pace rises at the climax) | punch-ins: at energy >= 1.15 a still of 2.8 s+ is cut at a word into a 15 % tighter crop (`build._punch_ins`) |
+| The same Commons photo twice in a row (two picks, or one photo under two searches) | used-set also holds source URL + 64-bit dHash (<= 4 bits = same picture); a used pick takes the next photo |
+| Generic temple photos on lines about hills, kings, forts; 16 photos of one conference stage; a Nepal temple in a Ramappa video | real-photo top-up only where the title shares a word with the line or the AI shot shows the place; outside series capped at 3 |
+| State-level map = one pin on an empty dark frame | Natural Earth 10m states (pinned state tinted), rivers, India's own outline, state names (`motion/src/geo/india.json`) |
+| Thumbnail payoff line covering the setup line, block over the subject | lines stacked by measured ink (libass anchors by the Telugu line box), block at the bottom edge |
+| A full video rendered with 10 AI images in 142 scenes (free quota spent by failed runs), all labels gone | media cache saved after every run; QA floor of 50 % planned AI stills, else held until 06:30 IST |
+
 ## Checked and NOT applied
 
 - **Faces in thumbnails**: the large dataset (1of10, 300k+ viral videos, 2025) found faces vs no faces perform about
