@@ -368,8 +368,8 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
             tags.append(t)
     board["tags"] = tags[:15]
     board["est_words"] = words
-    board["warnings"] = pacing_problems(sb) + ([f"{words} words lands under 10:00 (render 2026-12-16 was 599 s at "
-                                                "this size); write 1,000+"] if words < 1000 else [])
+    board["warnings"] = pacing_problems(sb) + ([f"{words} words lands under 10:30 with the Kiran voice (render 15, "
+                                                "2026-12-18: 969 words = 8.3 min); write 1,300+"] if words < 1300 else [])
     board["visual_counts"] = counts
     classic = settings.CFG.get("engine", "motion") == "classic"  # the AI-visual mix only matters there
     board["warnings"] += [f"{t}: {counts[t]} beats (target {lim[t][0]}-{lim[t][1]})"

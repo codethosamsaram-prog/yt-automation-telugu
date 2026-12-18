@@ -152,7 +152,7 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
 
 ## OWNER'S STANDING RULES (2026-11-30): every video, until he changes them
 
-1. **Length: 10+ minutes, always.** 1,000-1,250 (950 renders 9:59; the writer warns under 1,000) Telugu words, 80-110 beats, 5-7 chapters (the writer refuses less).
+1. **Length: 10+ minutes, always.** 1,300-1,500 Telugu words (owner 2026-12-18: the Kiran AI voice reads ~1.95 words/s incl. cards, 969 words rendered only 8.3 min; the writer refuses under 1,250 and warns under 1,300), 95-150 beats, 5-7 chapters (the writer refuses less).
 2. **Full details of the subject.** Cover it completely: origin/legend, history, names and meanings, the people
    who run it, unusual facts, the main event minute by minute, aftermath, open mystery. Every fact sourced.
 3. **Write 25-32 AI video clip shots per video** (owner 2026-12-16; 6-8 of them `hero`), made on the Kaggle GPU worker. The writer refuses fewer.
@@ -200,7 +200,7 @@ English gloss, then write the Telugu.
 - **`research/thumbs/FINDINGS.md`**: what makes their thumbnails get clicked (one huge story scene, 2-line
   Telugu text with a red/yellow payoff line, a pointer on the key detail, Indian stakes and a number) and
   what flops (foreign or abstract topics, infographics, self-help).
-- Every video is full-length (owner, 2026-11-30): 10-13 min, 950-1,250 Telugu words for the TTS voice (~1.56 words/s).
+- Every video is full-length (owner, 2026-11-30): 10-13 min = 1,300-1,500 Telugu words for the Kiran voice (~1.95 words/s incl. cards, measured 2026-12-18).
 
 ## 0. Setup (the container is fresh every run)
 
@@ -282,7 +282,7 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
 - Every beat also gets `narration_roman`: the SAME line in English letters, the way it's spoken
   ("Kaani veyyi ella naati aa aalayam... chekku chedaraledu!"). The owner records the narration himself and reads this
   version in the recorder (`python -m ytauto.recorder`); it's display-only.
-- **950–1,250 Telugu words in total** (Telugu TTS speaks about 1.56 words/s, so this lands at 10–13 min). Never shorter.
+- **1,300–1,500 Telugu words in total** (the Kiran voice runs ~1.95 words/s incl. chapter cards, so this lands at 11–13 min). Never shorter.
 - **Opening = Promise + Proof + Path (0:00-0:25)**, owner-approved 2026-11-28. YouTube demotes videos whose opening
   doesn't pay off the title/thumbnail:
   - 0:00-0:05 (beat 0): a visual pattern interrupt that shows the EXACT mystery on the thumbnail. Make it a hero clip
@@ -328,7 +328,7 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   ideas besides `thumbnail_text`/`thumbnail_visual`, each a DIFFERENT angle: a number, a face/emotion, the object). After
   48 h the analytics job swaps in the next one if the click-through rate is low.
 
-**Storyboard: 80–110 beats, each 9–14 words (6–10 s spoken), 5-7 chapters.** The default engine is `motion`
+**Storyboard: 95–150 beats, each 9–14 words (4–7 s spoken), 5-7 chapters.** The default engine is `motion`
 (`config.json` → `"engine"`): a Remotion 2.5D documentary (`motion/`, design notes in `motion/MOTION_DESIGN.md`).
 Every beat becomes one scene; a chapter change inserts a 1.2 s chapter card automatically.
 
