@@ -24,6 +24,22 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - name: Python packages (same as the render)
         run: pip install -r requirements.txt -r requirements-cloud.txt --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: Real-ESRGAN weights + one 832x480 frame (CPU)
+        if: always()
+        run: |
+          mkdir -p lab
+          python - <<'EOF'
+          import time, numpy as np, subprocess
+          from PIL import Image
+          from ytauto import esrgan_net
+          subprocess.run(["ffmpeg","-loglevel","error","-y","-f","lavfi","-i","testsrc2=size=832x480","-frames:v","1","lab/f.png"], check=True)
+          f = np.asarray(Image.open("lab/f.png").convert("RGB"), np.float32) / 255
+          net = esrgan_net.load("cpu"); t = time.time()
+          y = esrgan_net.upscale_frames(net, [f], 1080, device="cpu", half=False)[0]
+          print("ESRGAN OK", f.shape, "->", y.shape, f"{time.time()-t:.1f}s on CPU", float(y.min()), float(y.max()))
+          assert y.shape == (1080, 1872, 3)
+          Image.fromarray((y * 255).astype("uint8")).save("lab/esrgan.jpg")
+          EOF
       - name: RIFE on a real Wan clip
         if: inputs.board != 'skip'
         run: |

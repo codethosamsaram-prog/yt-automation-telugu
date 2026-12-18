@@ -33,6 +33,7 @@ START = time.time()
 END = START + HOURS * 3600
 MID = "Wan-AI/Wan2.1-VACE-1.3B-diffusers"
 RIFE_NET = __RIFE_NET__             # ytauto/rife_net.py source, filled in by ytauto/kaggle_clips.py
+ESRGAN_NET = __ESRGAN_NET__         # ytauto/esrgan_net.py source (Real-ESRGAN compact x4), same way
 
 
 def log(*a):
@@ -71,6 +72,11 @@ try:   # RIFE (owner 2026-12-16): 16 -> 32 fps of real in-between frames, a few 
     rife = rife_net.load("cuda")
 except Exception:
     traceback.print_exc(); rife = None; log("RIFE unavailable: clips stay 16 fps")
+try:   # Real-ESRGAN (owner 2026-12-18 "more repos"): 832x480 -> 1080p with real detail, ~0.1 s/frame on a T4
+    import esrgan_net
+    sr = esrgan_net.load("cuda", half=True)
+except Exception:
+    traceback.print_exc(); sr = None; log("Real-ESRGAN unavailable: clips stay 832x480")
 
 def smooth(frames):
     """frames (n, h, w, 3) floats 0-1 -> 2n-1 frames with a RIFE frame between every pair."""
@@ -135,6 +141,13 @@ for j in jobs:
                 fr, out_fps = smooth(fr), fps * 2
             except Exception:
                 traceback.print_exc(); log(j["id"], "RIFE failed: keeping 16 fps")
+        if sr is not None:
+            try:
+                t_sr = time.time()
+                fr = esrgan_net.upscale_frames(sr, fr, 1080)
+                log(j["id"], "Real-ESRGAN", f"{fr[0].shape[1]}x{fr[0].shape[0]}", round(time.time() - t_sr), "s")
+            except Exception:
+                traceback.print_exc(); log(j["id"], "Real-ESRGAN failed: keeping 832x480"); torch.cuda.empty_cache()
         export_to_video(fr, raw, fps=out_fps)
         for crf in (18, 22, 26, 30):
             subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", raw, "-an", "-c:v", "libx264",
@@ -220,4 +233,5 @@ def main():
 os.makedirs(TMP, exist_ok=True)
 open(f"{TMP}/worker.py", "w").write(WORKER)
 open(f"{TMP}/rife_net.py", "w").write(RIFE_NET)
+open(f"{TMP}/esrgan_net.py", "w").write(ESRGAN_NET)
 main()
