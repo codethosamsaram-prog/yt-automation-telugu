@@ -305,8 +305,9 @@ def portrait(cid: str, spec: str | dict, errors: list[str]) -> Path | None:
 THUMB_STYLE = (  # owner 2026-12-18 "more shocking thumbnails": the top Telugu channels' look (research/thumbs/FINDINGS.md)
     "eye-catching YouTube thumbnail art, hyper-detailed photorealistic digital painting, ultra vivid saturated colours, "
     "bright dramatic light with glowing highlights, strong contrast, sharp focus everywhere, the shocking subject LARGE "
-    "and filling the upper two thirds, faces showing strong emotion (shock, fear, awe) when people are in the scene, "
-    "the lower third a simpler darker area, 16:9, no text, no letters, no watermark, not dark, not blurry, not muddy")
+    "in the UPPER HALF of the frame, the key detail and every face in the upper half, faces showing strong emotion "
+    "(shock, fear, awe) when people are in the scene, the lower third only floor or ground (big text goes there), "
+    "16:9, no text, no letters, no watermark, not dark, not blurry, not muddy")
 
 
 def shot(prompt: str, characters: dict[str, str | dict], seed: int, errors: list[str],
