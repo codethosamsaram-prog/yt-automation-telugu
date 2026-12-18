@@ -26,6 +26,12 @@ from ytauto import audio, human_voice, settings  # noqa: E402
 
 from . import archive, depth_layers, fact_sheet, sfx_bank  # noqa: E402
 
+# Owner 2026-12-18 "why are the photos splitting": the 3-plane depth parallax cut every still at fixed depth
+# quantiles, so one object (a pillar, the Nandi) landed in two planes that moved 0.35x vs 1.15x and visibly tore
+# along the cut, over a smeared inpainted background. Default now: the whole picture moves as ONE plane (Ken Burns
+# push/pan, nothing can tear). MOTION_PARALLAX=on brings the depth planes back (e.g. to test a better cutter).
+PARALLAX = __import__("os").getenv("MOTION_PARALLAX", "off").lower() == "on"
+
 PUBLIC = MOTION / "public"
 RUN = PUBLIC / "run"
 FPS = 30  # 30 fps: looks the same for documentary motion, renders ~2x faster than 60
@@ -93,7 +99,7 @@ def _photo_spec(spec: dict, base: Path, used: set[str], credits: list[dict], par
         photo["video"] = _asset(spec["video"], base)
         photo["videoSeconds"] = float(spec.get("video_seconds") or 3.0)
         return photo
-    if parallax:
+    if parallax and PARALLAX:
         info = depth_layers.make_planes(PUBLIC / photo["src"], RUN)
         photo["planes"] = [f"run/{p}" for p in info["planes"]]
     return photo
@@ -250,7 +256,7 @@ def build(script_path: Path) -> Path:
             photo = dict(s.get("photo", {}))
             img = _asset(_photo_file(raw, base, used, credits), base)
             photo["src"] = img
-            if photo.pop("parallax", True):
+            if photo.pop("parallax", True) and PARALLAX:
                 info = depth_layers.make_planes(PUBLIC / img, RUN)
                 photo["planes"] = [f"run/{p}" for p in info["planes"]]
             s["photo"] = photo

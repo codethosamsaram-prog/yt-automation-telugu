@@ -27,7 +27,7 @@ What holds viewers, layer by layer:
 - *Highlighter sweep*: ease-in-out over 0.45 s, the speed of a real marker stroke.
 - *Route draw-on*: expo-out over 1.2–1.8 s with a leading glow dot; a constant speed would look like a loading bar.
 
-**Z-space parallax.** One camera, three planes. Plane offset = camera move × depth factor:
+**Z-space parallax (OFF by default since 2026-12-18: planes tore apart along the depth cuts, visible as vertical seams; set MOTION_PARALLAX=on to test a better cutter).** One camera, three planes. Plane offset = camera move × depth factor:
 `far 0.35, mid 0.7, near 1.15`, with scale growing faster on the near plane during push-ins. Over
 3 s the near plane travels about 40 px more than the far plane at 1080p. That's enough for the brain to
 read depth, and not enough to expose the inpainted area behind the subject. Every plane is overscanned 8–12 % so no
