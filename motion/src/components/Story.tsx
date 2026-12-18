@@ -77,11 +77,18 @@ export const Story: React.FC<{ shots: ShotT[]; duration: number }> = ({ shots, d
       {shots.map((sh, k) => {
         const end = k + 1 < shots.length ? shots[k + 1].from + XF : duration;
         const len = Math.max(1, end - sh.from);
-        const fadeIn = k === 0 ? 1 : interpolate(frame - sh.from, [0, XF], [0, 1], { easing: expoOut, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+        const fadeIn = k === 0 || sh.punch ? 1 : interpolate(frame - sh.from, [0, XF], [0, 1], { easing: expoOut, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
         return (
           <Sequence key={k} from={sh.from} durationInFrames={len}>
             <AbsoluteFill style={{ opacity: fadeIn }}>
-              <ParallaxPhoto photo={sh.photo} duration={len} />
+              {sh.punch ? (
+                /* punch-in (build._punch_ins): same picture, hard cut, tighter crop framed a little above centre */
+                <AbsoluteFill style={{ transform: `scale(${sh.punch})`, transformOrigin: "50% 42%" }}>
+                  <ParallaxPhoto photo={sh.photo} duration={len} />
+                </AbsoluteFill>
+              ) : (
+                <ParallaxPhoto photo={sh.photo} duration={len} />
+              )}
               <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.35) 0%, transparent 28%, transparent 70%, rgba(0,0,0,0.35) 100%)" }} />
               {sh.inset && <InsetCard src={sh.inset.src} duration={len} />  /* owner: no captions on real photos */}
               {sh.label && <KeywordLabel text={sh.label} duration={len} />}

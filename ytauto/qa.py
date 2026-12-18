@@ -208,7 +208,9 @@ def run_motion(board: dict[str, Any], video: Path, info: dict[str, Any], log=Non
     duration = float(subprocess.run([settings.binary("ffprobe"), "-v", "error", "-show_entries", "format=duration",
                                      "-of", "csv=p=0", str(video)], capture_output=True, text=True).stdout)
     photos = [s["photo"]["src"] for s in props["scenes"] if s["type"] == "photo"]
-    photos += [sh["photo"]["src"] for s in props["scenes"] if s["type"] == "story" for sh in s["shots"]]
+    # a punch-in (build._punch_ins) re-uses the previous shot's picture on purpose: not a repeat
+    photos += [sh["photo"]["src"] for s in props["scenes"] if s["type"] == "story" for sh in s["shots"]
+               if not sh.get("punch")]
     dupes = sorted({p for p in photos if photos.count(p) > 1})
     frozen = freezes(video)
     loud = loudness(video)

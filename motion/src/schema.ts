@@ -65,6 +65,7 @@ export const Shot = z.object({
   label: z.string().optional(), // BIG keyword, e.g. "PROTOTYPE"
   quote: z.string().optional(),
   inset: z.object({ src: z.string(), label: z.string().optional() }).optional(), // real photo as evidence
+  punch: z.number().min(1).max(1.3).optional(), // punch-in: hard cut to a tighter crop of the previous shot's picture
 });
 
 export const Word = z.object({ w: z.string(), t: z.number(), e: z.number() });

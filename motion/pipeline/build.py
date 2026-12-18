@@ -194,7 +194,32 @@ def _story(raw: dict, words: list[dict], frames: int, t_in: int, base: Path, use
     keep = [shots[0]] + [b for a, b in zip(shots, shots[1:]) if b["from"] - a["from"] >= 36]
     keep = [a for a, b in zip(keep, keep[1:] + [{"from": frames}]) if b["from"] - a["from"] >= 36] or keep[:1]
     keep[0]["from"] = 0
-    return keep
+    return _punch_ins(keep, raw, words, frames, t_in)
+
+
+PUNCH_ENERGY, PUNCH_MIN_S, PUNCH_SCALE = 1.15, 2.8, 1.15
+
+
+def _punch_ins(shots: list[dict], raw: dict, words: list[dict], frames: int, t_in: int) -> list[dict]:
+    """Shorter shots where the story peaks (Cutting 2016: pace rises at the climax) without new images: in a
+    high-energy scene (motion_engine._arc, the hook and the climax), a still shot of PUNCH_MIN_S+ is split at the word
+    nearest its middle and the second half is a hard cut to a tighter crop of the same picture (the editor's punch-in).
+    Never on a hero clip (its video would restart). Labels/quotes/insets stay on the first half."""
+    if float(raw.get("energy") or 1) < PUNCH_ENERGY:
+        return shots
+    out = []
+    for k, sh in enumerate(shots):
+        out.append(sh)
+        end = shots[k + 1]["from"] if k + 1 < len(shots) else frames - T
+        if sh["photo"].get("video") or end - sh["from"] < PUNCH_MIN_S * FPS:
+            continue
+        lo, hi = sh["from"] + round(1.3 * FPS), end - round(1.2 * FPS)
+        mid = (sh["from"] + end) // 2
+        marks = [t_in + round(w["t"] * FPS) - 2 for w in words]
+        marks = [m for m in marks if lo <= m <= hi]
+        cut = min(marks, key=lambda m: abs(m - mid)) if marks else mid
+        out.append({"photo": sh["photo"], "from": cut, "punch": PUNCH_SCALE})
+    return out
 
 
 def _take_gain(wav: Path, target: float = -19.0) -> float:
