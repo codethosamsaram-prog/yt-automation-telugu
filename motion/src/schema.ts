@@ -78,6 +78,7 @@ export const Scene = z.object({
   transitionIn: z.enum(["cut", "whip", "paper", "burn", "fade"]).default("whip"),
   badge: z.string().max(32).optional(), // 2-4 English words, uppercase
   reveal: z.boolean().default(false), // bass hit at the start
+  ambience: z.enum(["wind", "water", "rain", "fire", "night", "temple"]).optional(), // bed under the scene (sfx/amb_*.wav)
   energy: z.number().min(0.5).max(1.6).default(1), // act-level camera-move strength (Cutting 2016), see components/arc.ts
   tone: z.number().min(0.8).max(1.15).default(1), // act-level brightness: darker through the middle, brighter at the climax
   voice: z.string().optional(), // narration audio in public/
@@ -98,6 +99,7 @@ export const DocumentaryProps = z.object({
   musicVolume: z.number().default(0.12), // level in the pauses
   musicDuck: z.number().default(0.45), // multiplier while the narrator speaks
   sfxVolume: z.number().default(0.35),
+  ambienceVolume: z.number().default(0.05), // place sound far under the voice (motion_engine._ambience)
   captionFont: z.string().default("Noto Sans Telugu"),
   captions: z.boolean().default(false), // ThinkDeep/LifeOrama burn in none: a cleaner cinematic frame
   scenes: z.array(Scene),

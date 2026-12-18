@@ -43,6 +43,22 @@ const SceneView: React.FC<{ scene: SceneT; index: number; captions: boolean }> =
   );
 };
 
+/** Consecutive scenes with the same ambience bed play as ONE looping track (no restart at every cut). */
+const AMB_GAIN: Record<string, number> = { fire: 2.4, temple: 0.9, water: 0.9 };
+const ambienceRuns = (props: DocumentaryPropsT, starts: number[]) => {
+  const runs: { bed: string; from: number; len: number }[] = [];
+  props.scenes.forEach((s, i) => {
+    const end = starts[i] + s.durationInFrames;
+    const last = runs[runs.length - 1];
+    if (s.ambience && last && last.bed === s.ambience && last.from + last.len >= starts[i] - 2) {
+      last.len = end - last.from;
+    } else if (s.ambience) {
+      runs.push({ bed: s.ambience, from: starts[i], len: s.durationInFrames });
+    }
+  });
+  return runs;
+};
+
 export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
   const starts = sceneStarts(props);
   const total = totalFrames(props);
@@ -103,6 +119,14 @@ export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
         <Audio src={staticFile(props.music)} loop
           volume={(f) => props.musicVolume * duck(f) * Math.min(1, f / (props.fps * 2.5), (total - f) / (props.fps * 2.5))} />
       )}
+
+      {ambienceRuns(props, starts).map((r) => (
+        <Sequence key={`a${r.from}`} from={r.from} durationInFrames={r.len}>
+          <Audio src={staticFile(`sfx/amb_${r.bed}.wav`)} loop
+            volume={(f) => props.ambienceVolume * (AMB_GAIN[r.bed] ?? 1) *
+              Math.min(1, f / (props.fps * 0.8), (r.len - f) / (props.fps * 0.8))} />
+        </Sequence>
+      ))}
 
       {sfxCues(props).map((c, i) => (
         <Sequence key={`s${i}`} from={c.frame} durationInFrames={props.fps * 3}>

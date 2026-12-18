@@ -413,7 +413,8 @@ def build(script_path: Path) -> Path:
         music = _asset(music, base)
     props = {"fps": FPS, "transitionFrames": T, "music": music or None, "musicVolume": script.get("musicVolume", 0.14),
              "musicDuck": script.get("musicDuck", 0.45),
-             "sfxVolume": script.get("sfxVolume", 0.4), "captionFont": "Noto Sans Telugu",
+             "sfxVolume": script.get("sfxVolume", 0.4), "ambienceVolume": script.get("ambienceVolume", 0.05),
+             "captionFont": "Noto Sans Telugu",
              "captions": bool(script.get("captions", settings.CFG.get("captions", {}).get("burn_in", False))), "scenes": scenes}
     if not props["music"]:
         props.pop("music")

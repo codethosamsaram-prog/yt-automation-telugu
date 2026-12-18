@@ -200,12 +200,58 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
         f"{k}={sum(s['type'] == k for s in scenes)}" for k in ("story", "photo", "map", "document", "checklist", "split", "chapter"))
         + f"; AI shots {ai_scenes.stats}; hero clips {clips.stats}")
     _arc(scenes)
+    _ambience(scenes, board)
     mood = audio.music_mood(board)
     track, vol, duck = audio.MOODS.get(mood, (mood, 0.14, 0.45))
     music = audio.ensure_assets().get(track) or audio.pick_music()
     log.event("music", f"{mood} ({Path(music).name}), volume {vol}, duck {duck}")
     return {"title": board["title"], "scenes": scenes, "music": str(music), "musicVolume": vol, "musicDuck": duck}, ai_credits
 
+
+
+AMBIENCE_KEYS = [   # priority order: the first bed whose words appear in the shot's English description wins
+    ("rain", ("rain", "raining", "rainy", "monsoon", "downpour", "drizzle", "thunderstorm", "rainfall")),
+    ("fire", ("fire", "flame", "torch", "burning", "blaze", "bonfire", "furnace", "pyre")),
+    ("water", ("river", "lake", "water", "waterfall", "sea ", "ocean", "flood", "stream", "pond", "waves", "tank",
+               "boat", "shore", "coast")),
+    ("night", ("night", "midnight", "moonlit", "moonlight", "starry", "stars")),
+    ("wind", ("mountain", "himalaya", "cliff", "desert", "snow", "peak", "wind", "dust storm", "plateau", "valley",
+              "glacier", "sand dunes", "ridge", "storm", "stormy", "gale")),
+    ("temple", ("temple", "sanctum", "shrine", "mandapa", "gopuram", "garbhagriha", "deity", "priest", "puja",
+                "pillared hall", "vimana")),
+]
+
+
+def _ambience(scenes: list[dict], board: dict) -> None:
+    """Place sound under the picture (owner 2026-12-19 "find new techniques"): each story/photo scene gets an
+    ambience bed (motion/pipeline/sfx_bank.py AMBIENCE) from its shots' English description; audio-visual congruence
+    raises presence. Smoothed so it never flickers: a 1-scene gap inside a bed is filled, a 1-scene bed is dropped.
+    Graphic scenes (maps, documents, chapter cards) stay dry."""
+    beats = board.get("beats") or []
+
+    def pick(sc: dict) -> str | None:
+        if sc["type"] not in ("story", "photo") or sc.get("beat") is None or sc["beat"] >= len(beats):
+            return None
+        b = beats[sc["beat"]]
+        txt = " ".join(" ".join(str(v) for k, v in (sh.get("still") or {}).items() if k != "avoid") + " " +
+                       str(sh.get("prompt") or "")[:400] + " " + str(sh.get("search") or "")
+                       for sh in (b.get("shots") or [b])).lower()
+        txt = re.sub(r"\b(no|without|not)\s+\w+", " ", txt)        # "no rain", "without fire"
+        have = set(re.findall(r"[a-z]+(?: [a-z]+)?", txt)) | set(re.findall(r"[a-z]+", txt))
+        for name, words in AMBIENCE_KEYS:
+            if any(w.strip() in have or (" " in w.strip() and w.strip() in txt) for w in words):   # whole words only
+                return name                                                                   # ("grain" != rain)
+        return None
+    amb = [pick(sc) for sc in scenes]
+    for i in range(1, len(amb) - 1):                      # A x A -> A A A (x = a graphic or unmatched scene)
+        if amb[i - 1] and amb[i - 1] == amb[i + 1] and amb[i] != amb[i - 1]:
+            amb[i] = amb[i - 1]
+    for i in range(len(amb)):                             # a lone 1-scene bed is noise, not a place
+        if amb[i] and (i == 0 or amb[i - 1] != amb[i]) and (i + 1 >= len(amb) or amb[i + 1] != amb[i]):
+            amb[i] = None
+    for sc, a in zip(scenes, amb):
+        if a:
+            sc["ambience"] = a
 
 
 def _lerp(pts: list[tuple[float, float]], x: float) -> float:

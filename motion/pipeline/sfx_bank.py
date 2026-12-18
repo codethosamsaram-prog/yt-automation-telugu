@@ -98,6 +98,96 @@ def riser() -> np.ndarray:
     return sig / np.abs(sig).max() * 0.7
 
 
+# ---- ambience beds (owner 2026-12-19 "find new techniques"): place sound under the picture. 12 s seamless loops,
+# chosen per scene by keywords in its shot description (build._ambience), played far under the voice.
+AMB_S = 12.0
+
+
+def _loop(sig: np.ndarray, fade: float = 1.5) -> np.ndarray:
+    """Seamless loop: the tail is crossfaded into the head (equal power)."""
+    n = int(fade * SR)
+    head, tail = sig[:n], sig[-n:]
+    w = np.linspace(0, 1, n)
+    out = sig[n:].copy()
+    out[-n:] = tail * np.cos(w * np.pi / 2) + head * np.sin(w * np.pi / 2)
+    return out
+
+
+def _slow(n: int, seed: int, rate: float) -> np.ndarray:
+    """A smooth random 0-1 curve (gusts, swells) with ~rate changes per second."""
+    rng = np.random.default_rng(seed)
+    k = max(4, int(n / SR * rate))
+    pts = rng.uniform(0, 1, k + 2)
+    return np.interp(np.arange(n), np.linspace(0, n, k + 2), pts)
+
+
+def amb_wind() -> np.ndarray:
+    n = int((AMB_S + 1.5) * SR)
+    x = _noise(n, 21)
+    low, whistle = _band(x, 120, 700), _band(x, 700, 2200) * 0.25
+    g = 0.35 + 0.65 * _slow(n, 22, 0.35) ** 1.5
+    return _loop((low + whistle * g) * g)
+
+
+def amb_water() -> np.ndarray:
+    n = int((AMB_S + 1.5) * SR)
+    x = _noise(n, 31)
+    bubbles = _band(x, 300, 2500) * (0.55 + 0.45 * np.abs(np.sin(2 * np.pi * _slow(n, 32, 6) * 3)))
+    return _loop(bubbles + _band(x, 60, 300) * 0.5)
+
+
+def amb_rain() -> np.ndarray:
+    n = int((AMB_S + 1.5) * SR)
+    x = _noise(n, 41)
+    hiss = _band(x, 2000, 9000) * 0.6
+    drops = np.zeros(n)
+    rng = np.random.default_rng(42)
+    for at in rng.integers(0, n - 2000, 260):
+        drops[at:at + 400] += rng.uniform(0.3, 1) * np.exp(-np.arange(400) / 60) * rng.choice([-1, 1])
+    return _loop(hiss + _band(drops, 800, 6000) * 2.5)
+
+
+def amb_fire() -> np.ndarray:
+    n = int((AMB_S + 1.5) * SR)
+    x = _noise(n, 51)
+    roar = _band(x, 60, 400) * (0.6 + 0.4 * _slow(n, 52, 1.2))
+    crack = np.zeros(n)
+    rng = np.random.default_rng(53)
+    for at in rng.integers(0, n - 800, 140):
+        crack[at:at + 600] += rng.uniform(0.2, 1) * _noise(600, int(at)) * np.exp(-np.arange(600) / 70)
+    return _loop(roar + _band(crack, 1500, 7000) * 1.6)
+
+
+def amb_night() -> np.ndarray:
+    n = int((AMB_S + 1.5) * SR)
+    t = np.arange(n) / SR
+    out = _band(_noise(n, 61), 100, 600) * 0.15                      # distant air
+    for k, (f, rate, ph) in enumerate(((4300, 7.0, 0), (5100, 5.5, 0.3), (3900, 8.5, 0.6))):
+        chirp = (np.sin(2 * np.pi * rate * t + ph * 6) > 0.6).astype(float)
+        out += np.sin(2 * np.pi * f * t) * _band(chirp, 1, 60) * (0.25 + 0.2 * _slow(n, 62 + k, 0.2))
+    return _loop(out)
+
+
+def amb_temple() -> np.ndarray:
+    n = int((AMB_S + 1.5) * SR)
+    t = np.arange(n) / SR
+    drone = sum(np.sin(2 * np.pi * f * t) * a for f, a in ((110, 0.5), (165, 0.25), (220, 0.15)))
+    drone = drone * (0.7 + 0.3 * _slow(n, 71, 0.15)) * 0.35 + _band(_noise(n, 72), 80, 500) * 0.15
+    bell = np.zeros(n)
+    for at_s in (1.2, 7.4):                                          # two distant bells per loop
+        at = int(at_s * SR)
+        m = n - at
+        tt = np.arange(m) / SR
+        strike = sum(np.sin(2 * np.pi * 620 * r * tt) * a * np.exp(-tt / d)
+                     for r, a, d in ((1.0, 1, 2.6), (2.76, 0.5, 1.4), (5.4, 0.25, 0.7), (8.93, 0.12, 0.4)))
+        bell[at:] += strike * 0.45
+    return _loop(drone + _band(bell, 200, 7000))
+
+
+AMBIENCE = {"wind": amb_wind, "water": amb_water, "rain": amb_rain, "fire": amb_fire, "night": amb_night,
+            "temple": amb_temple}
+
+
 BANK = {"riser": riser, "whoosh": lambda: whoosh(), "whoosh_soft": lambda: whoosh(True), "paper_slide": paper_slide, "shutter": shutter,
         "ui_pop": ui_pop, "marker": marker, "tick": lambda: tick(), "tick_low": lambda: tick(True), "bass_hit": bass_hit}
 
@@ -106,6 +196,10 @@ def ensure(out_dir: Path) -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
     for name, fn in BANK.items():
         p = out_dir / f"{name}.wav"
+        if not p.exists():
+            _write(p, fn())
+    for name, fn in AMBIENCE.items():
+        p = out_dir / f"amb_{name}.wav"
         if not p.exists():
             _write(p, fn())
 
