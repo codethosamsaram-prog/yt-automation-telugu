@@ -199,6 +199,9 @@ def _motion_sfx_times(props: dict[str, Any]) -> list[tuple[float, str]]:
     return out
 
 
+AI_FLOOR = 0.5
+
+
 def run_motion(board: dict[str, Any], video: Path, info: dict[str, Any], log=None) -> dict[str, Any]:
     """QA for the Remotion engine: real media, no freezes, loudness, music under (not over) the voice, clean TTS text."""
     QA.mkdir(parents=True, exist_ok=True)
@@ -217,7 +220,14 @@ def run_motion(board: dict[str, Any], video: Path, info: dict[str, Any], log=Non
     mus = stems(video, settings.OUTPUT / "voice.wav", {"sfx_cues": _motion_sfx_times(props)})
     leaks = [(i, m.group(0)) for i, s in enumerate(props["scenes"])
              for m in re.finditer(r"[0-9]|\b[A-Z]{2,}\b", s.get("spoken", ""))]
+    # 2026-12-18 Ramappa: the free image quota was spent by earlier failed runs, every AI still fell back to an
+    # archive photo (10 AI images in 142 scenes, all keyword labels gone) and it still passed. Half the planned AI
+    # stills is the floor; below it main.py holds the board until the quota resets.
+    planned_ai = sum(1 for b in board.get("beats", []) for sh in (b.get("shots") or []) if not sh.get("search"))
+    ai_ok = planned_ai == 0 or len(info["ai_credits"]) >= AI_FLOOR * planned_ai
     checks = {
+        "a_ai_images": {"pass": ai_ok, "made": len(info["ai_credits"]), "planned": planned_ai,
+                        "floor": AI_FLOOR},
         "a_photos_resolved": {"pass": len(photos) > 0, "photos": len(photos), "archive_credits": len(info["credits"]),
                               "ai_images": len(info["ai_credits"])},
         "a_no_repeated_photo": {"pass": not dupes, "repeated": dupes},

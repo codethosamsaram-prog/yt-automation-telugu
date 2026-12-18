@@ -15,10 +15,34 @@ import argparse
 import json
 import shutil
 import sys
+import time
 from pathlib import Path
 
 from . import audio, editor, motion_engine, publish, qa, runlog, settings, shorts, uploader, visuals, writer
 from . import scenes as ai_scenes
+
+
+def _hold_for_images(storyboard: str, ai: dict, log) -> None:
+    """The free image quota ran out mid-render: hold the board (pending-render.yml) until after the daily reset
+    (Cloudflare 05:30 IST), instead of publishing a photo slideshow."""
+    import calendar
+    import datetime as dt
+    now = dt.datetime.utcnow()
+    nxt = now.replace(hour=1, minute=0, second=0, microsecond=0)          # 06:30 IST
+    if nxt <= now:
+        nxt += dt.timedelta(days=1)
+    _hold(storyboard, calendar.timegm(nxt.timetuple()),
+          f"only {ai.get('made')}/{ai.get('planned')} AI images (free quota out)", log)
+
+
+def _hold(storyboard: str, not_before: float, why: str, log) -> None:
+    """data/pending_clips/<board>: pending-render.yml starts the render again once not_before has passed."""
+    hold = settings.ROOT / "data" / "pending_clips" / Path(storyboard).name
+    hold.parent.mkdir(parents=True, exist_ok=True)
+    hold.write_text(json.dumps({"storyboard": Path(storyboard).as_posix(), "since": time.time(),
+                                "not_before": not_before, "why": why}) + "\n", encoding="utf-8")
+    log.event("hold", f"held {storyboard}: {why}; pending-render retries after "
+                      f"{time.strftime('%Y-%m-%d %H:%M', time.gmtime(not_before + 19800))} IST")
 
 
 def _thumb_image(board: dict, visual: str, seed: int, log) -> Path | None:
@@ -136,6 +160,9 @@ def main() -> int:
             qa_report = qa.run(board, final, log)
         if not qa_report["passed"] and not args.skip_qa_gate:
             log.set("status", "qa_failed")
+            ai = (qa_report.get("checks") or {}).get("a_ai_images") or {}
+            if ai and not ai.get("pass") and not args.no_upload:
+                _hold_for_images(args.storyboard, ai, log)
             log.event("qa", "not uploading: fix what output/qa/report.json flags and re-run (see CLAUDE.md, QA loop)")
             return 2
         desc = publish.description(board, credits)
@@ -187,6 +214,9 @@ def main() -> int:
             # rendered fine: record the topic so tomorrow doesn't redo it; output/ keeps the files
             runlog.add_history({"date": settings.today(), "topic": board["topic"], "title": board["title"],
                                 "status": "upload_failed", "error": str(exc)[:300]})
+            if "uploadLimitExceeded" in str(exc) and not args.no_upload:
+                # 2026-12-18 Ramappa: YouTube's daily upload limit. Re-render + upload once 24 h have passed.
+                _hold(args.storyboard, time.time() + 24 * 3600, "YouTube uploadLimitExceeded", log)
         return 1
 
 
