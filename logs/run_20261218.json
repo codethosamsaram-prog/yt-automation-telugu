@@ -1,241 +1,151 @@
 {
   "date": "20261218",
-  "started": "2026-12-18T10:01:58+05:30",
+  "started": "2026-12-18T17:47:08+05:30",
   "events": [
     {
-      "t": "2026-12-18T10:02:24+05:30",
+      "t": "2026-12-18T17:48:20+05:30",
       "step": "enhance",
       "msg": "proof inset on beat 1: LEPAKSHI TEMPLE 02.jpg"
     },
     {
-      "t": "2026-12-18T10:02:24+05:30",
+      "t": "2026-12-18T17:48:54+05:30",
       "step": "enhance",
-      "msg": "real photos: +27 second shots (wanted 29, 27 relevant Commons photos): b81, b6, b63, b40, b61, b48, b67, b8, b3, b11, b43, b90, b100, b37, b95, b51, b19, b56, b77, b104, b21, b31, b92, b54, b75, b28, b88"
+      "msg": "real photos: +87 second shots (wanted 87, 105 relevant Commons photos): b58, b102, b6, b129, b53, b83, b109, b50, b81, b21, b68, b87, b8, b3, b11, b56, b63, b122, b136, b71, b105, b107, b19, b76, b98, b140, b120, b125, b24, b36, b44, b47, b61, b96, b65, b31, b94, b118, b41, b132, b34, b100, b115, b43, b93, b15, b33, b18, b38, b39, b26, b30, b17, b20, b78, b101, b104, b111, b1, b48, b60, b77, b67, b90, b130, b131, b114, b134, b14, b22, b103, b16, b25, b119, b59, b108, b52, b86, b55, b123, b128, b49, b57, b121, b135, b4, b99"
     },
     {
-      "t": "2026-12-18T10:02:24+05:30",
+      "t": "2026-12-18T17:48:54+05:30",
       "step": "validate",
-      "msg": "105 beats, 969 words, visuals {'ai_video': 0, 'ai_image': 105, 'stock_video': 0}"
+      "msg": "141 beats, 1322 words, visuals {'ai_video': 0, 'ai_image': 141, 'stock_video': 0}"
     },
     {
-      "t": "2026-12-18T10:02:24+05:30",
+      "t": "2026-12-18T17:48:54+05:30",
       "step": "validate",
       "msg": "warning: beat 5: first proof scene (document/inset) starts at ~35 s; it must start before ~18 s (beat 1-3) so it lands before 0:25"
     },
     {
-      "t": "2026-12-18T10:02:24+05:30",
+      "t": "2026-12-18T17:48:54+05:30",
       "step": "validate",
       "msg": "warning: beat 17: 10 beats in a row without a graphic scene (map/document/checklist/split); add one every 5-9 beats"
     },
     {
-      "t": "2026-12-18T10:02:24+05:30",
+      "t": "2026-12-18T17:48:54+05:30",
       "step": "validate",
-      "msg": "warning: 969 words lands under 10:00 (render 2026-12-16 was 599 s at this size); write 1,000+"
+      "msg": "warning: 0/130 shots are real photos; aim for 40-50% real, rest AI scenes"
     },
     {
-      "t": "2026-12-18T10:02:24+05:30",
-      "step": "validate",
-      "msg": "warning: 0/100 shots are real photos; aim for 40-50% real, rest AI scenes"
-    },
-    {
-      "t": "2026-12-18T10:02:24+05:30",
+      "t": "2026-12-18T17:48:54+05:30",
       "step": "validate",
       "msg": "warning: no callout cards: add 'callout' to the key stat/hook beats"
     },
     {
-      "t": "2026-12-18T10:02:24+05:30",
+      "t": "2026-12-18T17:48:54+05:30",
       "step": "validate",
       "msg": "warning: 2 shorts: write 4 (the rest are auto-cut around reveals)"
     },
     {
-      "t": "2026-12-18T10:02:33+05:30",
+      "t": "2026-12-18T17:54:41+05:30",
       "step": "clips",
-      "msg": "uploaded 0 first-frame images for image+text clips; 25 fall back to text: ['beat 0: 500 Server Error: Internal Server Error for url: https://yt-recorder.vercel.app/api/clips?board=lepakshi&id=7ea0', 'beat 1: 500 Server Error: Internal Server Error for url: https://yt-recorder.vercel.app/api/clips?board=lepakshi&id=8c28', 'beat 6: 500 Server Error: Internal Server Error for url: https://yt-recorder.vercel.app/api/clips?board=lepakshi&id=4fde']"
+      "msg": "uploaded 0 first-frame images for image+text clips"
     },
     {
-      "t": "2026-12-18T10:02:33+05:30",
+      "t": "2026-12-18T17:54:44+05:30",
       "step": "clips",
-      "msg": "could not post clip jobs: 500 Server Error: Internal Server Error for url: https://yt-recorder.vercel.app/api/clips"
+      "msg": "posted 18 clip jobs for the college GPU (board lepakshi)"
     },
     {
-      "t": "2026-12-18T10:02:33+05:30",
+      "t": "2026-12-18T17:54:52+05:30",
       "step": "clips",
-      "msg": "college GPU: 0/25 clips ready after 0 min"
+      "msg": "college GPU: 18/18 clips ready after 0 min"
     },
     {
-      "t": "2026-12-18T10:47:51+05:30",
+      "t": "2026-12-18T17:54:52+05:30",
       "step": "clips",
-      "msg": "college GPU delivered 0/25 clips"
+      "msg": "college GPU delivered 18/18 clips"
     },
     {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 1: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 6: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 14: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 16: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 18: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 25: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 28: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 33: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 36: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 39: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 47: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 51: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 58: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 77: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 85: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 86: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:47:52+05:30",
-      "step": "scenes",
-      "msg": "beat 100: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
-    },
-    {
-      "t": "2026-12-18T10:49:17+05:30",
+      "t": "2026-12-18T17:56:40+05:30",
       "step": "voice",
-      "msg": "narrator takes for 105/105 beats"
+      "msg": "narrator takes for 141/141 beats"
     },
     {
-      "t": "2026-12-18T10:49:17+05:30",
+      "t": "2026-12-18T17:56:40+05:30",
       "step": "motion",
-      "msg": "111 scenes: story=100, photo=0, map=1, document=1, checklist=3, split=0, chapter=6; AI shots {'generated': 0, 'cached': 200, 'failed': 0, 'providers': {}}; hero clips {'made': 1, 'cached': 7, 'failed': 0, 'by': {'wan22': 1}}"
+      "msg": "147 scenes: story=130, photo=0, map=2, document=3, checklist=6, split=0, chapter=6; AI shots {'generated': 98, 'cached': 126, 'failed': 0, 'providers': {'cf#1': 98, 'cf-flux2-klein': 98}}; hero clips {'made': 18, 'cached': 0, 'failed': 0, 'by': {}}"
     },
     {
-      "t": "2026-12-18T10:49:17+05:30",
+      "t": "2026-12-18T17:56:40+05:30",
       "step": "music",
       "msg": "krishna_flute (krishna_flute.wav), volume 0.19, duck 0.5"
     },
     {
-      "t": "2026-12-18T12:05:02+05:30",
+      "t": "2026-12-18T18:29:53+05:30",
       "step": "render",
-      "msg": "motion engine: 111 scenes, 146.7 MB, 29 archive credits, 100 AI images"
+      "msg": "motion engine: 147 scenes, 246.3 MB, 91 archive credits, 130 AI images"
     },
     {
-      "t": "2026-12-18T12:05:55+05:30",
+      "t": "2026-12-18T18:29:58+05:30",
       "step": "thumbnail",
-      "msg": "thumbnail.jpg 124 KB, cut-out, text 'గాల్లో స్తంభం?!'"
+      "msg": "thumbnail.jpg 417 KB, text 'లేపాక్షి గుడిలో / గాల్లో స్తంభం?!' (red, bottom)"
     },
     {
-      "t": "2026-12-18T12:05:56+05:30",
+      "t": "2026-12-18T18:30:04+05:30",
       "step": "thumbnail",
-      "msg": "thumb_b.jpg 194 KB, classic, text '70లో ఒక్కటి నేలను తాకదు!'"
+      "msg": "thumb_b.jpg 408 KB, text '70 స్తంభాల్లో / ఒక్కటి నేల తాకదు!' (yellow, bottom)"
     },
     {
-      "t": "2026-12-18T12:05:56+05:30",
+      "t": "2026-12-18T18:30:08+05:30",
       "step": "thumbnail",
-      "msg": "thumb_c.jpg 239 KB, classic, text 'గోడపై కళ్ల మరకలు?'"
+      "msg": "thumb_c.jpg 334 KB, text 'గోడపై / కళ్ల మరకలు?' (red, bottom)"
     },
     {
-      "t": "2026-12-18T12:06:49+05:30",
+      "t": "2026-12-18T18:30:51+05:30",
       "step": "verify",
-      "msg": "ok: 496.92s, 146.7 MB, mean -16.6 dB",
+      "msg": "ok: 679.85s, 246.3 MB, mean -16.7 dB",
       "report": {
-        "duration": 496.92,
-        "size_mb": 146.7,
+        "duration": 679.85,
+        "size_mb": 246.3,
         "video": {
           "codec_name": "h264",
           "codec_type": "video",
           "width": 1920,
           "height": 1080,
           "r_frame_rate": "30/1",
-          "bit_rate": "2162408"
+          "bit_rate": "2698591"
         },
         "audio": {
           "codec_name": "aac",
           "codec_type": "audio",
           "sample_rate": "48000",
           "r_frame_rate": "0/0",
-          "bit_rate": "191557"
+          "bit_rate": "191321"
         },
-        "mean_volume_db": -16.6,
+        "mean_volume_db": -16.7,
         "problems": []
       }
     },
     {
-      "t": "2026-12-18T12:07:53+05:30",
+      "t": "2026-12-18T18:31:41+05:30",
       "step": "qa",
-      "msg": "PASSED: a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 16.9 dB over music",
+      "msg": "PASSED: a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 16.8 dB over music",
       "report": {
         "video": "final_video.mp4",
         "engine": "motion",
-        "duration": 496.92,
+        "duration": 679.85,
         "scenes": {
-          "story": 100,
+          "story": 130,
           "photo": 0,
-          "map": 1,
-          "document": 1,
-          "checklist": 3,
+          "map": 2,
+          "document": 3,
+          "checklist": 6,
           "split": 0,
           "chapter": 6
         },
         "checks": {
           "a_photos_resolved": {
             "pass": true,
-            "photos": 127,
-            "archive_credits": 29,
-            "ai_images": 100
+            "photos": 217,
+            "archive_credits": 91,
+            "ai_images": 130
           },
           "a_no_repeated_photo": {
             "pass": true,
@@ -249,13 +159,13 @@
             "pass": true,
             "integrated_lufs": -14.0,
             "lra_lu": 1.9,
-            "true_peak_dbfs": -2.4
+            "true_peak_dbfs": -2.3
           },
           "c_music_present": {
             "pass": true,
             "voice_lufs": -14.5,
-            "music_lufs": -31.4,
-            "voice_over_music_db": 16.9
+            "music_lufs": -31.3,
+            "voice_over_music_db": 16.8
           },
           "d_tts_text_clean": {
             "pass": true,
@@ -264,131 +174,120 @@
         },
         "passed": true,
         "frames": [
-          "qa_frame_1.png @ 41.4s",
-          "qa_frame_2.png @ 124.2s",
-          "qa_frame_3.png @ 207.0s",
-          "qa_frame_4.png @ 289.9s",
-          "qa_frame_5.png @ 372.7s",
-          "qa_frame_6.png @ 455.5s"
+          "qa_frame_1.png @ 56.7s",
+          "qa_frame_2.png @ 170.0s",
+          "qa_frame_3.png @ 283.3s",
+          "qa_frame_4.png @ 396.6s",
+          "qa_frame_5.png @ 509.9s",
+          "qa_frame_6.png @ 623.2s"
         ],
         "spectrogram": "spectrogram.png"
       }
     },
     {
-      "t": "2026-12-18T12:12:34+05:30",
+      "t": "2026-12-18T18:34:35+05:30",
       "step": "publish",
       "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
     },
     {
-      "t": "2026-12-18T12:12:39+05:30",
+      "t": "2026-12-18T18:34:40+05:30",
       "step": "publish",
-      "msg": "uploaded https://youtu.be/4tJl9rQ2Q7k privacy=private"
+      "msg": "uploaded https://youtu.be/w8TLUgUTgDE privacy=private"
     },
     {
-      "t": "2026-12-18T12:17:35+05:30",
+      "t": "2026-12-18T18:39:42+05:30",
       "step": "captions",
-      "msg": "te track not uploaded: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned \"Request had insufficient authentication scopes.\". Details:"
+      "msg": "subtitle tracks ['te', 'en', 'hi']; localized title/description ['en', 'hi']"
     },
     {
-      "t": "2026-12-18T12:17:35+05:30",
-      "step": "captions",
-      "msg": "en track not uploaded: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned \"Request had insufficient authentication scopes.\". Details:"
-    },
-    {
-      "t": "2026-12-18T12:17:35+05:30",
-      "step": "captions",
-      "msg": "hi track not uploaded: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned \"Request had insufficient authentication scopes.\". Details:"
-    },
-    {
-      "t": "2026-12-18T12:18:56+05:30",
-      "step": "captions",
-      "msg": "subtitle tracks none; localized title/description ['en', 'hi']"
-    },
-    {
-      "t": "2026-12-18T12:18:57+05:30",
+      "t": "2026-12-18T18:39:43+05:30",
       "step": "growth",
-      "msg": "playlist skipped: <HttpError 409 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=snippet&alt=json returned \"Requested entity already exists\". Details: \"[{'message': 'Requested entity alread"
+      "msg": "added to playlist 'చరిత్ర రహస్యాలు | History Mysteries'"
     },
     {
-      "t": "2026-12-18T12:18:57+05:30",
+      "t": "2026-12-18T18:39:43+05:30",
       "step": "publish",
       "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
     },
     {
-      "t": "2026-12-18T12:18:59+05:30",
+      "t": "2026-12-18T18:39:45+05:30",
       "step": "publish",
-      "msg": "uploaded https://youtu.be/iJ8u9PTaUq0 privacy=private"
+      "msg": "uploaded https://youtu.be/5-Co2xfKSU8 privacy=private"
     },
     {
-      "t": "2026-12-18T12:18:59+05:30",
+      "t": "2026-12-18T18:39:45+05:30",
       "step": "publish",
       "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
     },
     {
-      "t": "2026-12-18T12:19:01+05:30",
+      "t": "2026-12-18T18:39:47+05:30",
       "step": "publish",
-      "msg": "uploaded https://youtu.be/NdmKqPFurj0 privacy=private"
+      "msg": "uploaded https://youtu.be/MUgNZkan_bA privacy=private"
     },
     {
-      "t": "2026-12-18T12:19:01+05:30",
+      "t": "2026-12-18T18:39:47+05:30",
       "step": "publish",
       "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
     },
     {
-      "t": "2026-12-18T12:19:04+05:30",
+      "t": "2026-12-18T18:39:49+05:30",
       "step": "publish",
-      "msg": "uploaded https://youtu.be/-XpLGyZnPCc privacy=private"
+      "msg": "uploaded https://youtu.be/RnQLXRXoHSY privacy=private"
     },
     {
-      "t": "2026-12-18T12:19:04+05:30",
+      "t": "2026-12-18T18:39:49+05:30",
       "step": "publish",
       "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
     },
     {
-      "t": "2026-12-18T12:19:06+05:30",
+      "t": "2026-12-18T18:39:50+05:30",
       "step": "publish",
-      "msg": "uploaded https://youtu.be/i94bSl2b7Nw privacy=private"
+      "msg": "uploaded https://youtu.be/VbGxJvgeaeQ privacy=private"
     }
   ],
   "status": "awaiting_review",
   "topic": "Lepakshi Veerabhadra Temple: the hanging pillar",
   "title": "ఈ స్తంభం గాల్లో ఎలా వేలాడుతోంది?! | Lepakshi's Hanging Pillar Mystery",
   "youtube": {
-    "video_id": "4tJl9rQ2Q7k",
-    "url": "https://youtu.be/4tJl9rQ2Q7k",
+    "video_id": "w8TLUgUTgDE",
+    "url": "https://youtu.be/w8TLUgUTgDE",
     "publish_at": null,
     "review": true,
     "privacy": "private",
     "thumbnail_set": true,
     "synthetic": true,
     "captions": {
-      "tracks": [],
+      "tracks": [
+        "te",
+        "en",
+        "hi"
+      ],
       "localized": [
         "en",
         "hi"
       ]
     },
-    "playlist": null,
+    "playlist": "PLduXU4nA5DDQ",
     "comment": "ఈ కథలో మిమ్మల్ని ఎక్కువగా ఆశ్చర్యపరిచిన నిజం ఏది? 👇 కామెంట్‌లో చెప్పండి. తర్వాత ఏ రహస్యం గురించి వీడియో చేయాలి?",
     "shorts": [
       {
-        "video_id": "iJ8u9PTaUq0",
-        "url": "https://youtu.be/iJ8u9PTaUq0",
+        "video_id": "5-Co2xfKSU8",
+        "url": "https://youtu.be/5-Co2xfKSU8",
         "title": "లే పక్షి! లేపాక్షి పేరు కథ | How Lepakshi got its name"
       },
       {
-        "video_id": "NdmKqPFurj0",
-        "url": "https://youtu.be/NdmKqPFurj0",
+        "video_id": "MUgNZkan_bA",
+        "url": "https://youtu.be/MUgNZkan_bA",
         "title": "ఈ స్తంభం ఎందుకు పడదు? | The hanging pillar & the British engineer"
       },
       {
-        "video_id": "-XpLGyZnPCc",
-        "url": "https://youtu.be/-XpLGyZnPCc",
+        "video_id": "RnQLXRXoHSY",
+        "url": "https://youtu.be/RnQLXRXoHSY",
         "title": "ఈ స్తంభం గాల్లో ఎలా వేలాడుతోంది?!"
       },
       {
-        "video_id": "i94bSl2b7Nw",
-        "url": "https://youtu.be/i94bSl2b7Nw",
+        "video_id": "VbGxJvgeaeQ",
+        "url": "https://youtu.be/VbGxJvgeaeQ",
         "title": "ఈ స్తంభం గాల్లో ఎలా వేలాడుతోంది?!"
       }
     ]

@@ -1,0 +1,95 @@
+{
+ "board": "lepakshi",
+ "topic": "Lepakshi Veerabhadra Temple: the hanging pillar",
+ "at": "20261218-1311",
+ "run": "50290702133",
+ "commit": "e4130f1c5e7e93a58c276cd96cdda4b6a76489ad",
+ "score": 90.0,
+ "metrics": {
+  "T1": {
+   "pass": true,
+   "failed": []
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 680
+  },
+  "T3": {
+   "pass": true,
+   "median_shot_s": 2.57,
+   "long_share": 0.057
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 5.5,
+   "first_chapter_s": 42.1
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 18,
+   "planned": 130
+  },
+  "T7": {
+   "pass": true,
+   "real_share": 0.401
+  },
+  "T8": {
+   "pass": false,
+   "graphics": 11,
+   "longest_gap_beats": 27
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.092,
+   "back_to_back": 0
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 7,
+   "longest_s": 140
+  },
+  "T11": {
+   "pass": false,
+   "skipped": "no GEMINI_API_KEY or no answer"
+  },
+  "T12": {
+   "pass": false,
+   "skipped": "no thumbnail"
+  }
+ },
+ "gaps": [
+  {
+   "target": "T8",
+   "severity": "medium",
+   "gap": "11 graphic scenes, longest run without one 27 beats",
+   "evidence": {
+    "pass": false,
+    "graphics": 11,
+    "longest_gap_beats": 27
+   },
+   "next_step": "writer validation: a graphic every 5-9 beats",
+   "where": "ytauto/writer.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 9% of story beats, 0 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.092,
+    "back_to_back": 0
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "writer validation: a graphic every 5-9 beats",
+  "writer: labels on 1 beat in 3, never two in a row"
+ ]
+}
