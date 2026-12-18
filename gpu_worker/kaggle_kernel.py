@@ -95,8 +95,17 @@ def queue():
         if len(got) < 100:
             break
         page += 1
+    # owner 2026-12-18 clips-first: a board that is already DUE (a dated board held by render.yml's gate, i.e. not under
+    # boards/queue/ in data/clip_status.json) goes before the scripts queued ahead, else it waits days behind them.
+    due = set()
+    try:
+        with urllib.request.urlopen(f"https://raw.githubusercontent.com/{REPO}/main/data/clip_status.json", timeout=30) as r:
+            st = json.loads(r.read().decode())
+        due = {v["board_id"] for k, v in st.get("boards", {}).items() if not k.startswith("boards/queue/")}
+    except Exception as e:                           # no status yet: plain oldest-first
+        log("clip_status.json unavailable:", e)
     out = []
-    for rel in sorted(rels, key=lambda r: r["created_at"]):
+    for rel in sorted(rels, key=lambda r: (r["tag_name"][len("clips-"):] not in due, r["created_at"])):
         jobs, done = [], {}
         for a in assets(rel["id"]):
             if a["name"] == "jobs.json":
