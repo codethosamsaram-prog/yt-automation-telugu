@@ -1,16 +1,23 @@
 import React, { useMemo } from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { geoGraticule10, geoInterpolate, geoNaturalEarth1, geoPath } from "d3-geo";
+import { geoContains, geoGraticule10, geoInterpolate, geoNaturalEarth1, geoPath } from "d3-geo";
 import { feature } from "topojson-client";
 import type { FeatureCollection } from "geojson";
 import world from "world-atlas/countries-110m.json";
+import india from "../geo/india.json"; // states, rivers, India outline (Natural Earth 10m; research/build_geo.py)
 import { z } from "zod";
 import { MapSpec } from "../schema";
 import { C, expoOut, inter, POP } from "../theme";
 
 type M = z.infer<typeof MapSpec>;
 
-const countries = feature(world as any, (world as any).objects.countries) as unknown as FeatureCollection;
+// India (id 356) is drawn from the 10m India-point-of-view outline instead of the coarse 110m world shape
+const countries = (feature(world as any, (world as any).objects.countries) as unknown as FeatureCollection).features
+  .filter((f) => String(f.id) !== "356");
+const IN = (india as unknown as FeatureCollection).features;
+const outline = IN.filter((f) => f.properties?.kind === "country");
+const states = IN.filter((f) => f.properties?.kind === "state");
+const rivers = IN.filter((f) => f.properties?.kind === "river");
 
 /** Layer C: real geography (Natural Earth), great-circle routes drawn on with a glow, crisp vector labels. */
 export const RouteMap: React.FC<{ map: M; duration: number }> = ({ map, duration }) => {
@@ -25,6 +32,24 @@ export const RouteMap: React.FC<{ map: M; duration: number }> = ({ map, duration
     return { path: geoPath(proj), project: proj };
   }, [map, width, height]);
 
+  // the state the story is in (first pin) and readable names for the states that fill enough of the frame
+  const { home, stateNames } = useMemo(() => {
+    const first = map.pins[0]?.lonlat ?? map.routes[0]?.from;
+    const home = first ? states.find((f) => geoContains(f as any, first as [number, number])) : undefined;
+    const pins = map.pins.map((p) => project(p.lonlat as [number, number]) ?? [-999, -999]);
+    const stateNames = states.flatMap((f) => {
+      const [[x0, y0], [x1, y1]] = path.bounds(f as any);
+      const w = x1 - x0, h = y1 - y0;
+      const [x, y] = path.centroid(f as any);
+      const name = String(f.properties?.name ?? "");
+      const size = Math.min(34, Math.max(18, w / (name.length * 0.9)));
+      const onScreen = x > 80 && x < width - 80 && y > 80 && y < height - 60;
+      const clear = pins.every(([px, py]) => Math.hypot(px - x, py - y) > 140);   // never under a pin label
+      return w > 220 && h > 120 && onScreen && clear && name ? [{ name, x, y, size }] : [];
+    });
+    return { home, stateNames };
+  }, [map, path, project, width, height]);
+
   // slow expo push toward the action
   const zoom = 1 + 0.08 * interpolate(frame, [0, duration], [0, 1], { easing: expoOut });
 
@@ -38,8 +63,25 @@ export const RouteMap: React.FC<{ map: M; duration: number }> = ({ map, duration
           </filter>
         </defs>
         <path d={path(geoGraticule10()) ?? ""} fill="none" stroke="rgba(148,163,184,0.08)" strokeWidth={1} />
-        {countries.features.map((f, i) => (
+        {countries.map((f, i) => (
           <path key={i} d={path(f) ?? ""} fill={C.land} stroke={C.landStroke} strokeWidth={0.8} />
+        ))}
+        {outline.map((f, i) => <path key={`o${i}`} d={path(f) ?? ""} fill={C.land} stroke="none" />)}
+        {/* state map (test render 2026-12-18: a Telangana map was an empty dark frame): borders, the pinned state
+            tinted, rivers, then the coast on top so it stays crisp */}
+        {states.map((f, i) => (
+          <path key={`s${i}`} d={path(f) ?? ""} fill={f === home ? "rgba(245,158,11,0.13)" : "rgba(255,255,255,0.025)"}
+            stroke={f === home ? "rgba(245,158,11,0.75)" : "rgba(148,163,184,0.32)"} strokeWidth={f === home ? 2.4 : 1.1}
+            strokeDasharray={f === home ? undefined : "6 5"} />
+        ))}
+        {rivers.map((f, i) => (
+          <path key={`r${i}`} d={path(f) ?? ""} fill="none" stroke="rgba(56,140,230,0.55)" strokeWidth={2.2}
+            strokeLinecap="round" />
+        ))}
+        {outline.map((f, i) => <path key={`c${i}`} d={path(f) ?? ""} fill="none" stroke="rgba(203,213,225,0.55)" strokeWidth={1.6} />)}
+        {stateNames.map((n) => (
+          <text key={n.name} x={n.x} y={n.y} textAnchor="middle" fill="rgba(203,213,225,0.38)" fontFamily={inter}
+            fontWeight={700} fontSize={n.size} letterSpacing={6}>{n.name.toUpperCase()}</text>
         ))}
         {map.routes.map((r, i) => {
           const prog = interpolate(t - r.at, [0, 1.5], [0, 1], { easing: expoOut, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
