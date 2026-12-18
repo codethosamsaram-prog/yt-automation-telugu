@@ -24,7 +24,7 @@ import requests
 
 from . import settings
 from .clips import NEGATIVE, SECONDS
-from . import scenes
+from . import clipstore, scenes
 from .scenes import expand
 
 CACHE = settings.ROOT / "cache" / "pulled"
@@ -151,10 +151,7 @@ def attach_images(board: dict, board_id: str, jobs: list[dict], log=None) -> Non
             src = _first_image(sh, seed, chars, errors)
             if not src:
                 raise RuntimeError("; ".join(errors) or "no image")
-            r = requests.put(f"{_site()}/api/clips", params={"board": board_id, "id": j["id"], "kind": "image"},
-                             headers={"x-gpu-key": _key(), "Content-Type": "image/jpeg"}, data=_frame(src), timeout=60)
-            r.raise_for_status()
-            j["image"] = r.json()["url"]
+            j["image"] = clipstore.put_image(board_id, j["id"], _frame(src))
             made += 1
         except Exception as exc:  # noqa: BLE001
             failed.append(f"beat {i}: {exc}"[:120])
@@ -165,14 +162,12 @@ def attach_images(board: dict, board_id: str, jobs: list[dict], log=None) -> Non
 
 def publish(board: dict, board_id: str, log=None) -> int:
     """Post this video's clip jobs; the college GPU picks them up within ~2 minutes."""
-    if not _key():
+    if not clipstore.token():
         return 0
     jobs = jobs_for(board)
     attach_images(board, board_id, jobs, log)
     try:
-        r = requests.post(f"{_site()}/api/clips", headers={"x-gpu-key": _key()},
-                          data=json.dumps({"board": board_id, "jobs": jobs}), timeout=30)
-        r.raise_for_status()
+        clipstore.post(board_id, jobs)
     except Exception as exc:  # noqa: BLE001 - the render still works with the free cloud GPUs
         if log:
             log.event("clips", f"could not post clip jobs: {exc}")
@@ -183,15 +178,13 @@ def publish(board: dict, board_id: str, log=None) -> int:
 
 
 def status(board_id: str) -> dict:
-    r = requests.get(f"{_site()}/api/clips", params={"board": board_id}, headers={"x-gpu-key": _key()}, timeout=30)
-    r.raise_for_status()
-    return r.json()
+    return clipstore.state(board_id)
 
 
 def wait(board: dict, board_id: str, log=None) -> int:
     """Block until every posted clip is back (or WAIT_MIN passed), download them. Returns how many arrived."""
     want = {j["id"] for j in jobs_for(board)}
-    if not want or not _key():
+    if not want or not clipstore.token():
         return 0
     CACHE.mkdir(parents=True, exist_ok=True)
     t0, last = time.time(), -1

@@ -1,0 +1,26 @@
+{
+ "ready_pct": 90.0,
+ "boards": {
+  "boards/queue/kailasa.json": {
+   "board_id": "kailasa",
+   "done": 0,
+   "total": 25,
+   "pct": 0,
+   "ready": false
+  },
+  "boards/queue/konark.json": {
+   "board_id": "konark",
+   "done": 0,
+   "total": 25,
+   "pct": 0,
+   "ready": false
+  },
+  "boards/queue/ramappa.json": {
+   "board_id": "ramappa",
+   "done": 0,
+   "total": 25,
+   "pct": 0,
+   "ready": false
+  }
+ }
+}

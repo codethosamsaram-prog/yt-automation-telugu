@@ -107,10 +107,9 @@ def _kid() -> str:
 
 
 def pending() -> int:
-    r = requests.get(f"{gpu_pull._site()}/api/clips", headers={"x-gpu-key": gpu_pull._key()}, timeout=60)
-    r.raise_for_status()
+    from . import clipstore
     n = 0
-    for q in r.json().get("queue") or []:
+    for q in clipstore.queue().get("queue") or []:
         done = q.get("done") or {}
         n += sum(1 for j in q.get("jobs") or [] if j["id"] not in done and j.get("image"))   # the worker skips the rest
     return n
@@ -121,9 +120,16 @@ def state() -> str:
     return (r.stdout + r.stderr).strip()
 
 
+def _worker_token() -> str:
+    """A LONG-LIVED repo token for the Kaggle kernel (the Actions GITHUB_TOKEN dies when the job ends): secret
+    KAGGLE_CLIP_TOKEN (fine-grained PAT, this repo only, contents read/write), locally GH_TOKEN from .env."""
+    import os
+    return (os.getenv("KAGGLE_CLIP_TOKEN") or settings.env("KAGGLE_CLIP_TOKEN") or settings.env("GH_TOKEN") or "").strip()
+
+
 def start(hours: float, force: bool = False) -> int:
-    if not gpu_pull._key():
-        print("[kaggle-clips] GPU_SECRET is not set")
+    if not _worker_token():
+        print("[kaggle-clips] no GitHub token for the clip store (KAGGLE_CLIP_TOKEN / GH_TOKEN)")
         return 1
     n = pending()
     if not n:
@@ -145,8 +151,9 @@ def start(hours: float, force: bool = False) -> int:
     if hours < MIN_SESSION_H:
         print("[kaggle-clips] not starting: the rest of the week's GPU is kept for the voice change")
         return 0
-    src = (KERNEL.read_text(encoding="utf-8").replace("__SITE__", gpu_pull._site())
-           .replace("__KEY__", gpu_pull._key()).replace("__HOURS__", str(hours))
+    from . import clipstore
+    src = (KERNEL.read_text(encoding="utf-8").replace("__REPO__", clipstore.repo())
+           .replace("__KEY__", _worker_token()).replace("__HOURS__", str(hours))
            .replace("__RIFE_NET__", repr((settings.ROOT / "ytauto" / "rife_net.py").read_text(encoding="utf-8")))
            .replace("__ESRGAN_NET__", repr((settings.ROOT / "ytauto" / "esrgan_net.py").read_text(encoding="utf-8"))))
     with tempfile.TemporaryDirectory() as work:

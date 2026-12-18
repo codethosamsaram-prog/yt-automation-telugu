@@ -1,0 +1,125 @@
+"""Clips-first (owner 2026-12-18: "I prefer AI videos", everything free).
+
+A video renders only when (almost) all of its AI clips are made, so Kaggle queue waits delay a video instead of
+turning its clips into stills. Free Kaggle T4 time makes ~5 full-clip videos a week; the clips of queued scripts are
+made days ahead (clipqueue.yml), so a long Kaggle wait eats the buffer, not today's video.
+
+    python -m ytauto.clip_status report               # data/clip_status.json: clips done per queued/pending board
+    python -m ytauto.clip_status ready boards/X.json  # exit 0 when READY_PCT of its clips are made
+    python -m ytauto.clip_status gate boards/X.json   # render.yml: go=1, or hold it in data/pending_clips/ (go=0)
+
+A held board is re-checked by pending-render.yml every 30 min and rendered once ready (or after GIVE_UP_H, with
+whatever clips exist, so one impossible clip never blocks the channel forever).
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import sys
+import time
+from pathlib import Path
+
+from . import gpu_pull, settings
+
+READY_PCT = float(os.getenv("CLIP_READY_PCT", "90"))
+GIVE_UP_H = float(os.getenv("CLIP_GIVE_UP_H", "48"))
+ROOT = settings.ROOT
+HOLD = ROOT / "data" / "pending_clips"
+REPORT = ROOT / "data" / "clip_status.json"
+
+
+def count(board_path: str | Path) -> tuple[int, int]:
+    """(clips made, clips wanted) for a board file."""
+    p = Path(board_path)
+    from . import writer   # expands structured still/clip fields into video_prompt, exactly as publish does
+    board = writer.load(p, None, check_history=False)
+    want = {j["id"] for j in gpu_pull.jobs_for(board)}
+    if not want:
+        return 0, 0
+    done = gpu_pull.status(gpu_pull.board_id(p)).get("done") or {}
+    return len(want & set(done)), len(want)
+
+
+def pct(board_path) -> float:
+    have, want = count(board_path)
+    return 100.0 if want == 0 else 100.0 * have / want
+
+
+def report() -> dict:
+    boards = sorted((ROOT / "boards" / "queue").glob("*.json"))
+    for h in sorted(HOLD.glob("*.json")) if HOLD.exists() else []:
+        sb = json.loads(h.read_text(encoding="utf-8")).get("storyboard")
+        if sb and (ROOT / sb).exists():
+            boards.append(ROOT / sb)
+    out = {}
+    for b in boards:
+        rel = b.relative_to(ROOT).as_posix()
+        try:
+            have, want = count(b)
+        except Exception as exc:  # noqa: BLE001
+            print(f"{rel}: {exc}")
+            continue
+        out[rel] = {"board_id": gpu_pull.board_id(b), "done": have, "total": want,
+                    "pct": round(100.0 if want == 0 else 100.0 * have / want), "ready": want == 0 or
+                    100.0 * have / want >= READY_PCT}
+        print(f"{rel}: {have}/{want} clips")
+    REPORT.parent.mkdir(parents=True, exist_ok=True)
+    REPORT.write_text(json.dumps({"ready_pct": READY_PCT, "boards": out}, indent=1, ensure_ascii=False) + "\n",
+                      encoding="utf-8")
+    return out
+
+
+def _hold_file(board_path) -> Path:
+    return HOLD / f"{Path(board_path).stem}.json"
+
+
+def gate(board_path: str) -> bool:
+    """True = render now. False = held (data/pending_clips/<stem>.json written for pending-render)."""
+    if os.getenv("FORCE") == "true" or os.getenv("CLIP_GATE", "on") == "off":
+        print("clip gate skipped (force / CLIP_GATE=off)")
+        return True
+    try:
+        have, want = count(board_path)
+    except Exception as exc:  # noqa: BLE001 - clip site down: don't block the channel on it
+        print(f"clip status unavailable ({exc}): render anyway")
+        return True
+    p = 100.0 if want == 0 else 100.0 * have / want
+    hf = _hold_file(board_path)
+    since = time.time()
+    if hf.exists():
+        since = json.loads(hf.read_text(encoding="utf-8")).get("since", since)
+    waited_h = (time.time() - since) / 3600
+    print(f"{board_path}: {have}/{want} clips ({p:.0f}%), need {READY_PCT:.0f}%; held {waited_h:.1f} h so far")
+    if p >= READY_PCT or waited_h >= GIVE_UP_H:
+        if waited_h >= GIVE_UP_H and p < READY_PCT:
+            print(f"::warning::waited {waited_h:.0f} h for clips: rendering with {have}/{want}")
+        hf.unlink(missing_ok=True)          # rendering now: pending-render must not start it again
+        return True
+    HOLD.mkdir(parents=True, exist_ok=True)
+    hf.write_text(json.dumps({"storyboard": Path(board_path).as_posix(), "since": since,
+                              "clips": f"{have}/{want}"}) + "\n", encoding="utf-8")
+    return False
+
+
+def main(argv: list[str]) -> int:
+    cmd = argv[0] if argv else ""
+    if cmd == "report":
+        report()
+        return 0
+    if cmd == "ready" and len(argv) > 1:
+        p = pct(argv[1])
+        print(f"{argv[1]}: {p:.0f}% of clips made (need {READY_PCT:.0f}%)")
+        return 0 if p >= READY_PCT else 1
+    if cmd == "gate" and len(argv) > 1:
+        go = gate(argv[1])
+        if os.getenv("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+                f.write(f"go={'1' if go else '0'}\n")
+        return 0
+    print(__doc__)
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

@@ -4,6 +4,7 @@
 name: script-ready
 on:
   push:
+    branches: [main]   # clip releases create clips-* tags: never react to those
     paths: ["boards/*.json"]
   workflow_dispatch:
     inputs:

@@ -14,6 +14,11 @@ jobs:
     runs-on: ubuntu-latest
     permissions: { contents: write, actions: write }
     env:
+      GPU_SECRET: ${{ secrets.GPU_SECRET }}
+      CLIP_GH_TOKEN: ${{ github.token }}
+      KAGGLE_CLIP_TOKEN: ${{ secrets.KAGGLE_CLIP_TOKEN }}
+      RECORDER_URL: ${{ vars.RECORDER_URL }}
+      PYTHONIOENCODING: utf-8
       KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
       KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_TOKEN }}
       GH_TOKEN: ${{ github.token }}
@@ -40,3 +45,26 @@ jobs:
           git rm -q data/pending_render.json
           git commit -qm "pending-render: started render for $sb"
           git push
+
+      # owner 2026-12-18 clips-first: boards held by render.yml's gate (data/pending_clips/*.json) render once 90% of
+      # their clips are made, or after 48 h. One at a time, and never while a render is running or queued.
+      - id: c
+        run: |
+          ls data/pending_clips/*.json >/dev/null 2>&1 && echo "has=1" >> "$GITHUB_OUTPUT" || echo "no held boards"
+      - if: steps.c.outputs.has == '1'
+        uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - if: steps.c.outputs.has == '1'
+        run: |
+          busy=$(gh run list -w render.yml -L 10 --json status --jq '[.[]|select(.status!="completed")]|length')
+          [ "$busy" = "0" ] || { echo "a render is running/queued: check again later"; exit 0; }
+          pip install -q -r requirements.txt
+          for h in $(jq -r '"\(.since) \(input_filename)"' data/pending_clips/*.json | sort -n | cut -d' ' -f2); do
+            sb=$(jq -r .storyboard "$h"); since=$(jq -r .since "$h")
+            age_h=$(python -c "import time,sys;print(int((time.time()-float(sys.argv[1]))/3600))" "$since")
+            if python -m ytauto.clip_status ready "$sb" || [ "$age_h" -ge 48 ]; then
+              echo "starting render for $sb (held ${age_h} h)"
+              gh workflow run render.yml -f storyboard="$sb" -f voice=tts
+              break
+            fi
+          done

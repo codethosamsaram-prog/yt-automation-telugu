@@ -22,8 +22,10 @@ files in `boards/` and do exactly ONE of these phases:
 day with no topic email and no pick. Each evening cycle (`<date>` as above), if `boards/<date>.json` doesn't exist yet:
 1. **His own pick first:** the newest `boards/<d>.choice.json` from the last 3 days that has no `boards/<d>.json` and was
    never written (e.g. Roopkund, 2026-12-17): `git mv` it to `boards/<date>.choice.json` and do Phase B with it.
-2. **Otherwise release a ready script:** from `boards/queue/*.json`, the lowest `queue_order` whose `"category"` differs
-   from the last released board's (lowest `queue_order` if all are the same category): `git mv boards/queue/<slug>.json
+2. **Otherwise release a ready script:** CLIPS FIRST (owner 2026-12-18 "I prefer AI videos"): read
+   `data/clip_status.json` (updated every 30 min) and choose only among queued boards with `"ready": true` (90%+ of their
+   AI clips made); if none is ready, choose the one with the highest `pct`. Among those, the lowest `queue_order` whose
+   `"category"` differs from the last released board's (lowest `queue_order` if all are the same category): `git mv boards/queue/<slug>.json
    boards/<date>.json`, audit it if it has under 15 `claims` or fails `python -m ytauto.writer`, commit
    "board: <date> <topic> (auto from queue)", push.
 3. **Queue empty:** write a new script yourself straight to `boards/<date>.json` (topic: the queue writer's list, or the
@@ -154,8 +156,11 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
 2. **Full details of the subject.** Cover it completely: origin/legend, history, names and meanings, the people
    who run it, unusual facts, the main event minute by minute, aftermath, open mystery. Every fact sourced.
 3. **Write 25-32 AI video clip shots per video** (owner 2026-12-16; 6-8 of them `hero`), made on the Kaggle GPU worker. The writer refuses fewer.
-   **Best effort at render time** (owner, same day, "do all the above"): the render never waits more than 45 min for
-   clips; a shot whose clip isn't ready stays a parallax still. Publishing on schedule beats waiting for the GPU.
+   **Clips first (owner 2026-12-18, replaces "best effort"): AI video beats publishing on schedule.** render.yml's gate
+   (`ytauto/clip_status.py`) renders a board only when 90% of its clips are made; otherwise it is held in
+   `data/pending_clips/` and pending-render.yml starts it once the free Kaggle worker catches up (after 48 h it renders
+   with what exists). Free Kaggle time makes ~5 full-clip videos a week, so a day without a video is expected; keep the
+   queue at 4+ scripts so their clips are made days ahead. Never add paid GPUs or other people's Kaggle accounts.
 3b. **Shorts-first growth** (owner 2026-12-16): write 4 `shorts` per board (missing ones are auto-cut around reveals);
    after "Yes, publish" they go public one a day at 18:00 IST. Every board may set `"comment"`: one Telugu question
    the channel posts under the video (default question otherwise). Videos join their category playlist automatically.

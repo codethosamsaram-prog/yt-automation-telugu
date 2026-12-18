@@ -63,7 +63,9 @@ jobs:
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
       NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
       LINK_SECRET: ${{ secrets.LINK_SECRET }}
-      GPU_SECRET: ${{ secrets.GPU_SECRET }}   # college A6000 worker (ytauto/gpu.py); offline = cloud GPUs
+      GPU_SECRET: ${{ secrets.GPU_SECRET }}
+      CLIP_GH_TOKEN: ${{ github.token }}
+      KAGGLE_CLIP_TOKEN: ${{ secrets.KAGGLE_CLIP_TOKEN }}   # college A6000 worker (ytauto/gpu.py); offline = cloud GPUs
       RECORDER_URL: ${{ vars.RECORDER_URL }}
       VOICE_CHANGE: ${{ vars.VOICE_CHANGE }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # critic.py vision review (frames + thumbnail)
@@ -105,14 +107,27 @@ jobs:
       - name: Start the Kaggle clip worker
         run: python -m ytauto.kaggle_clips start || true
 
+      # owner 2026-12-18 "I prefer AI videos", all free: render only when CLIP_READY_PCT (90%) of the clips are made.
+      # Otherwise hold the board in data/pending_clips/ and stop; pending-render.yml renders it once the Kaggle worker
+      # has caught up (or after 48 h with what exists). force=true skips the gate.
+      - name: Clips-first gate
+        id: gate
+        run: |
+          python -m ytauto.clip_status gate "$STORYBOARD"
+          if [ -n "$(git status --porcelain data/pending_clips)" ]; then
+            git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
+            git add data/pending_clips && git commit -qm "clips-first: hold $STORYBOARD until its clips are made" \
+              && git pull -q --rebase && git push -q || true
+          fi
+
       - name: Phone takes
-        if: env.TAKES_URL != ''
+        if: steps.gate.outputs.go == '1' && (env.TAKES_URL != '')
         run: |
           VC=""; [ "$VOICE_CHANGE" = "true" ] && VC="--voice-change"
           python -m ytauto.cloud_takes --storyboard "$STORYBOARD" --zip-url "$TAKES_URL" $VC
 
       - name: AI narration (no recording)
-        if: env.TAKES_URL == '' && env.VOICE == 'tts'
+        if: steps.gate.outputs.go == '1' && (env.TAKES_URL == '' && env.VOICE == 'tts')
         run: |
           # owner 2026-12-17/18: the voice is fully AI (Kiran) and he no longer records, so no recorder email:
           # one retry (GitHub runner hiccups), then the run fails and shows in Actions.
@@ -121,6 +136,7 @@ jobs:
             python -m ytauto.cloud_takes --storyboard "$STORYBOARD" --tts; }
 
       - name: Render + QA (+ private upload)
+        if: steps.gate.outputs.go == '1'
         run: |
           # a test board can carry "minutes": 0.5 (short render with scaled limits)
           [ -z "$MINUTES" ] && MINUTES=$(python -c "import json,sys;print(json.load(open(sys.argv[1],encoding='utf-8')).get('minutes') or '')" "$STORYBOARD")
@@ -133,11 +149,11 @@ jobs:
       # owner 2026-12-16: the critic scores every render against EXPECTED_OUTPUT.md -> logs/critic/latest.json,
       # which the improver routine reads (CLAUDE.md "Improver mode"). Runs even when QA failed; never fails the job.
       - name: Critic
-        if: always()
+        if: always() && steps.gate.outputs.go == '1'
         run: python -m ytauto.critic render || true
 
       - name: Keep the result for review
-        if: always()
+        if: always() && steps.gate.outputs.go == '1'
         uses: actions/upload-artifact@v4
         with:
           name: video-${{ github.run_number }}
@@ -162,7 +178,7 @@ jobs:
           git add logs/ thumbs/ data/gpu_ledger.json && git commit -qm "chore(render): run ${{ github.run_number }} log" && git pull -q --rebase && git push -q || true
 
       - name: Email - ready for review
-        if: success() && env.UPLOAD == 'true'
+        if: steps.gate.outputs.go == '1' && (success() && env.UPLOAD == 'true')
         run: python -m ytauto.notify review
 
       - name: Email - failed

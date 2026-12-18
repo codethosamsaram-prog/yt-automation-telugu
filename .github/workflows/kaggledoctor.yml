@@ -18,6 +18,8 @@ jobs:
     permissions: { contents: write, actions: read }
     env:
       GPU_SECRET: ${{ secrets.GPU_SECRET }}
+      CLIP_GH_TOKEN: ${{ github.token }}
+      KAGGLE_CLIP_TOKEN: ${{ secrets.KAGGLE_CLIP_TOKEN }}
       RECORDER_URL: ${{ vars.RECORDER_URL }}
       KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
       KAGGLE_TOKEN: ${{ secrets.KAGGLE_TOKEN }}
@@ -29,9 +31,12 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -q -r requirements.txt "kaggle>=1.7.4.5" six
       - run: python -m ytauto.kaggle_doctor ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}
+      - name: Clip progress per queued/held board (the daily routine releases a board whose clips are ready)
+        if: always()
+        run: python -m ytauto.clip_status report || true
       - name: Save the doctor log + GPU ledger
         if: always()
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
-          git add logs/kaggle_doctor.jsonl data/kaggle_doctor.json data/gpu_ledger.json 2>/dev/null
+          git add logs/kaggle_doctor.jsonl data/kaggle_doctor.json data/gpu_ledger.json data/clip_status.json 2>/dev/null
           git commit -qm "chore(kaggle): doctor" && git pull -q --rebase && git push -q || true

@@ -99,9 +99,8 @@ def _render_active() -> bool:
 
 def _done_total() -> int | None:
     try:
-        r = requests.get(f"{gpu_pull._site()}/api/clips", headers={"x-gpu-key": gpu_pull._key()}, timeout=60)
-        r.raise_for_status()
-        return sum(len(q.get("done") or {}) for q in r.json().get("queue") or [])
+        from . import clipstore
+        return sum(len(q.get("done") or {}) for q in clipstore.queue().get("queue") or [])
     except Exception as exc:  # noqa: BLE001
         print(f"[doctor] clip queue unreachable: {exc}")
         return None
@@ -112,7 +111,8 @@ def check(dry: bool = False) -> int:
     kernels = _kernels()
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     render_on = _render_active()
-    pending = kaggle_clips.pending() if gpu_pull._key() else 0
+    from . import clipstore
+    pending = kaggle_clips.pending() if clipstore.token() else 0
     print(f"[doctor] {now:%Y-%m-%d %H:%M} UTC; {len(kernels)} kernels; {pending} clips pending; render running: {render_on}")
 
     restart_clips = False

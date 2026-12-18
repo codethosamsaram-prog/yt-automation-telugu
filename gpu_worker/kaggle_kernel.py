@@ -1,8 +1,8 @@
 """Kaggle clip worker (owner 2026-12-15: the college GPU is gone, clips now come from Kaggle's free 2x T4).
 
-Runs ON Kaggle, pushed by ytauto/kaggle_clips.py (the site URL, the queue key and the hour budget are filled in
-there). It speaks the same pull protocol as the college worker (gpu_worker/pull.py): ask the recorder site for the
-queued videos' clip jobs, make each clip, PUT the mp4 back. Nothing connects in.
+Runs ON Kaggle, pushed by ytauto/kaggle_clips.py (the repo, a repo-only GitHub token and the hour budget are filled in
+there). Since 2026-12-18 the clip queue lives in GitHub Releases (ytauto/clipstore.py: one prerelease `clips-<board>`
+per video with jobs.json + <id>.mp4 + img-<id>.jpg): read the queued jobs, make each clip, upload the mp4 as an asset.
 
 Model = Wan 2.1 VACE 1.3B (won the 2026-12-14 T4 test): the job's "image" (the shot's Z-Image still, or a real
 archive photo) is frame 1 and the detailed prompt moves it. Keeps the still's correct Indian look; Wan text-only drew
@@ -23,7 +23,7 @@ import time
 import urllib.error
 import urllib.request
 
-SITE = "__SITE__".rstrip("/")
+REPO = "__REPO__"
 KEY = "__KEY__"
 HOURS = float("__HOURS__")
 CLIP_MIN = 27.0                     # one clip on a T4, minutes (measured 25.5) + upload
@@ -40,11 +40,64 @@ def log(*a):
     print(time.strftime("%H:%M:%S"), *a, flush=True)
 
 
-def call(method, path, data=None, ctype="application/json"):
-    req = urllib.request.Request(SITE + path, data=data, method=method,
-                                 headers={"x-gpu-key": KEY, "Content-Type": ctype, "User-Agent": "kaggle-gpu-worker"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        return json.loads(r.read().decode())
+
+def gh(method, url, data=None, ctype="application/json", raw=False):
+    """GitHub API call (clip store = release assets, ytauto/clipstore.py; Vercel Blob was suspended 2026-12-17)."""
+    if not url.startswith("http"):
+        url = "https://api.github.com" + url
+    h = {"Authorization": f"Bearer {KEY}", "Accept": "application/octet-stream" if raw else "application/vnd.github+json",
+         "User-Agent": "kaggle-gpu-worker", "Content-Type": ctype}
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, data=data, method=method, headers=h), timeout=300) as r:
+                b = r.read()
+                return b if raw else (json.loads(b.decode()) if b else {})
+        except urllib.error.HTTPError as e:
+            if e.code in (502, 503, 504) and attempt < 3:
+                time.sleep(5 * (attempt + 1)); continue
+            raise
+
+def assets(rel_id):
+    out, page = [], 1
+    while True:
+        got = gh("GET", f"/repos/{REPO}/releases/{rel_id}/assets?per_page=100&page={page}")
+        out += got
+        if len(got) < 100:
+            return out
+        page += 1
+
+def put_clip(board, jid, data):
+    rel = gh("GET", f"/repos/{REPO}/releases/tags/clips-{board}")
+    if any(a["name"] == f"{jid}.mp4" for a in assets(rel["id"])):
+        return                                       # already made by another session: fine
+    try:
+        gh("POST", f"https://uploads.github.com/repos/{REPO}/releases/{rel['id']}/assets?name={jid}.mp4", data, "video/mp4")
+    except urllib.error.HTTPError as e:
+        if e.code != 422:                            # 422 = name taken meanwhile
+            raise
+
+def queue():
+    """Videos with clips still to make, oldest release first (max 4), like the old GET /api/clips."""
+    rels, page = [], 1
+    while True:
+        got = gh("GET", f"/repos/{REPO}/releases?per_page=100&page={page}")
+        rels += [r for r in got if r["tag_name"].startswith("clips-")]
+        if len(got) < 100:
+            break
+        page += 1
+    out = []
+    for rel in sorted(rels, key=lambda r: r["created_at"]):
+        jobs, done = [], {}
+        for a in assets(rel["id"]):
+            if a["name"] == "jobs.json":
+                jobs = json.loads(gh("GET", a["url"], raw=True).decode())
+            elif a["name"].endswith(".mp4"):
+                done[a["name"][:-4]] = a["browser_download_url"]
+        if any(j["id"] not in done for j in jobs):
+            out.append({"board": rel["tag_name"][len("clips-"):], "jobs": jobs, "done": done})
+        if len(out) >= 4:
+            break
+    return {"queue": out}
 
 
 WORKER = r'''
@@ -56,7 +109,7 @@ from diffusers.schedulers import UniPCMultistepScheduler
 from diffusers.utils import export_to_video
 import imageio_ffmpeg
 
-g, B, SITE, KEY, END, CLIP_MIN, MID = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], float(sys.argv[5]), float(sys.argv[6]), sys.argv[7]
+g, B, REPO, KEY, END, CLIP_MIN, MID = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], float(sys.argv[5]), float(sys.argv[6]), sys.argv[7]
 def log(*a): print(time.strftime("%H:%M:%S"), f"gpu{g}", *a, flush=True)
 jobs = json.load(open(f"{B}/jobs.json"))
 embeds = torch.load(f"{B}/embeds.pt")
@@ -97,14 +150,43 @@ def first_frame(url):
     with urllib.request.urlopen(req, timeout=120) as r:
         return ImageOps.fit(Image.open(io.BytesIO(r.read())).convert("RGB"), (w, h), Image.LANCZOS)
 
-def put(board, jid, data):
-    req = urllib.request.Request(f"{SITE}/api/clips?board={board}&id={jid}", data=data, method="PUT",
-                                 headers={"x-gpu-key": KEY, "Content-Type": "video/mp4", "User-Agent": "kaggle-gpu-worker"})
-    try:
-        urllib.request.urlopen(req, timeout=180).read()
-    except urllib.error.HTTPError as e:
-        if e.code != 409:          # 409 = already made by another session: fine
+def gh(method, url, data=None, ctype="application/json", raw=False):
+    "GitHub API call (clip store = release assets, ytauto/clipstore.py; Vercel Blob was suspended 2026-12-17)."
+    if not url.startswith("http"):
+        url = "https://api.github.com" + url
+    h = {"Authorization": f"Bearer {KEY}", "Accept": "application/octet-stream" if raw else "application/vnd.github+json",
+         "User-Agent": "kaggle-gpu-worker", "Content-Type": ctype}
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, data=data, method=method, headers=h), timeout=300) as r:
+                b = r.read()
+                return b if raw else (json.loads(b.decode()) if b else {})
+        except urllib.error.HTTPError as e:
+            if e.code in (502, 503, 504) and attempt < 3:
+                time.sleep(5 * (attempt + 1)); continue
             raise
+
+def assets(rel_id):
+    out, page = [], 1
+    while True:
+        got = gh("GET", f"/repos/{REPO}/releases/{rel_id}/assets?per_page=100&page={page}")
+        out += got
+        if len(got) < 100:
+            return out
+        page += 1
+
+def put_clip(board, jid, data):
+    rel = gh("GET", f"/repos/{REPO}/releases/tags/clips-{board}")
+    if any(a["name"] == f"{jid}.mp4" for a in assets(rel["id"])):
+        return                                       # already made by another session: fine
+    try:
+        gh("POST", f"https://uploads.github.com/repos/{REPO}/releases/{rel['id']}/assets?name={jid}.mp4", data, "video/mp4")
+    except urllib.error.HTTPError as e:
+        if e.code != 422:                            # 422 = name taken meanwhile
+            raise
+
+def put(board, jid, data):
+    put_clip(board, jid, data)
 
 for j in jobs:
     try:
@@ -198,7 +280,7 @@ def main():
         left_min = (END - time.time()) / 60
         if left_min < CLIP_MIN + 15:            # +15: load + encode time of a new batch
             log("session budget used up"); break
-        st = call("GET", "/api/clips")
+        st = queue()
         todo = []
         for q in st.get("queue") or []:
             done = q.get("done") or {}
@@ -215,7 +297,7 @@ def main():
         json.dump(batch, open(f"{B}/jobs.json", "w"))
         log(f"batch {rnd}: {len(batch)} of {len(todo)} pending clips, {left_min:.0f} min left")
         encode(batch, B)
-        procs = [subprocess.Popen([sys.executable, f"{TMP}/worker.py", str(i), B, SITE, KEY, str(END), str(CLIP_MIN), MID],
+        procs = [subprocess.Popen([sys.executable, f"{TMP}/worker.py", str(i), B, REPO, KEY, str(END), str(CLIP_MIN), MID],
                                   env={**os.environ, "CUDA_VISIBLE_DEVICES": str(i)}) for i in range(min(ngpu, 2))]
         for p in procs:
             p.wait()

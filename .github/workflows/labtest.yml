@@ -14,6 +14,8 @@ jobs:
     timeout-minutes: 60
     env:
       GPU_SECRET: ${{ secrets.GPU_SECRET }}
+      CLIP_GH_TOKEN: ${{ github.token }}
+      KAGGLE_CLIP_TOKEN: ${{ secrets.KAGGLE_CLIP_TOKEN }}
       RECORDER_URL: ${{ vars.RECORDER_URL }}
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
       PYTHONIOENCODING: utf-8
@@ -50,7 +52,7 @@ jobs:
           from ytauto import gpu_pull, rife, clips
           done = gpu_pull.status("${{ inputs.board }}").get("done") or {}
           if not done:   # any board in the queue with a finished clip
-              for q in requests.get(f"{gpu_pull._site()}/api/clips", headers={"x-gpu-key": gpu_pull._key()}, timeout=30).json().get("queue") or []:
+              for q in __import__("ytauto.clipstore", fromlist=["x"]).queue().get("queue") or []:
                   done = dict(q.get("done") or {}) or done
                   if done: print("using board", q.get("board")); break
           print("clips done:", len(done))

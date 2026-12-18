@@ -21,6 +21,8 @@ jobs:
     permissions: { contents: write }
     env:
       GPU_SECRET: ${{ secrets.GPU_SECRET }}
+      CLIP_GH_TOKEN: ${{ github.token }}
+      KAGGLE_CLIP_TOKEN: ${{ secrets.KAGGLE_CLIP_TOKEN }}
       RECORDER_URL: ${{ vars.RECORDER_URL }}
       KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
       KAGGLE_TOKEN: ${{ secrets.KAGGLE_TOKEN }}

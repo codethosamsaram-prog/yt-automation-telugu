@@ -5,14 +5,20 @@ name: clip-queue
 
 on:
   push:
+    branches: [main]
     paths: ["boards/queue/*.json"]
   workflow_dispatch:
+    inputs:
+      board: { description: "one board file to post (default: every boards/queue/*.json)", default: "" }
 
 jobs:
   post:
     runs-on: ubuntu-latest
+    permissions: { contents: write }   # clip store = GitHub release assets (ytauto/clipstore.py)
     env:
       GPU_SECRET: ${{ secrets.GPU_SECRET }}
+      CLIP_GH_TOKEN: ${{ github.token }}
+      KAGGLE_CLIP_TOKEN: ${{ secrets.KAGGLE_CLIP_TOKEN }}
       RECORDER_URL: ${{ vars.RECORDER_URL }}
       PYTHONIOENCODING: utf-8
       # image+text clips (clip_from still/photo): their first frame is made here and uploaded with the job
@@ -49,7 +55,8 @@ jobs:
           restore-keys: media-
       - name: Post every queued script's clip jobs (already-made clips are skipped by id)
         run: |
-          for f in boards/queue/*.json; do
+          files="${{ github.event.inputs.board }}"; [ -n "$files" ] || files=$(ls boards/queue/*.json 2>/dev/null)
+          for f in $files; do
             [ -f "$f" ] || continue
             python -m ytauto.gpu_pull publish "$f" || echo "skipped $f (does not validate yet)"
           done
