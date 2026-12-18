@@ -45,8 +45,10 @@ def gh(method, url, data=None, ctype="application/json", raw=False):
     """GitHub API call (clip store = release assets, ytauto/clipstore.py; Vercel Blob was suspended 2026-12-17)."""
     if not url.startswith("http"):
         url = "https://api.github.com" + url
-    h = {"Authorization": f"Bearer {KEY}", "Accept": "application/octet-stream" if raw else "application/vnd.github+json",
+    h = {"Accept": "application/octet-stream" if raw else "application/vnd.github+json",
          "User-Agent": "kaggle-gpu-worker", "Content-Type": ctype}
+    if KEY:                                           # no key = read-only: the repo is public
+        h["Authorization"] = f"Bearer {KEY}"
     for attempt in range(4):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, data=data, method=method, headers=h), timeout=300) as r:
@@ -67,6 +69,14 @@ def assets(rel_id):
         page += 1
 
 def put_clip(board, jid, data):
+    if not KEY:
+        # no GitHub token on Kaggle (owner 2026-12-18): the clip goes into this session's OUTPUT; the Kaggle doctor
+        # (ytauto/kaggle_clips.py sync, on GitHub Actions) downloads the output and uploads it to the clip store.
+        d = f"/kaggle/working/clips/{board}"
+        os.makedirs(d, exist_ok=True)
+        open(f"{d}/{jid}.mp4.part", "wb").write(data)
+        os.replace(f"{d}/{jid}.mp4.part", f"{d}/{jid}.mp4")
+        return
     rel = gh("GET", f"/repos/{REPO}/releases/tags/clips-{board}")
     if any(a["name"] == f"{jid}.mp4" for a in assets(rel["id"])):
         return                                       # already made by another session: fine
@@ -93,6 +103,10 @@ def queue():
                 jobs = json.loads(gh("GET", a["url"], raw=True).decode())
             elif a["name"].endswith(".mp4"):
                 done[a["name"][:-4]] = a["browser_download_url"]
+        board = rel["tag_name"][len("clips-"):]
+        for j in jobs:                               # made earlier in THIS session, not uploaded yet (no-key mode)
+            if os.path.exists(f"/kaggle/working/clips/{board}/{j['id']}.mp4"):
+                done.setdefault(j["id"], "local")
         if any(j["id"] not in done for j in jobs):
             out.append({"board": rel["tag_name"][len("clips-"):], "jobs": jobs, "done": done})
         if len(out) >= 4:
@@ -154,8 +168,10 @@ def gh(method, url, data=None, ctype="application/json", raw=False):
     "GitHub API call (clip store = release assets, ytauto/clipstore.py; Vercel Blob was suspended 2026-12-17)."
     if not url.startswith("http"):
         url = "https://api.github.com" + url
-    h = {"Authorization": f"Bearer {KEY}", "Accept": "application/octet-stream" if raw else "application/vnd.github+json",
+    h = {"Accept": "application/octet-stream" if raw else "application/vnd.github+json",
          "User-Agent": "kaggle-gpu-worker", "Content-Type": ctype}
+    if KEY:                                           # no key = read-only: the repo is public
+        h["Authorization"] = f"Bearer {KEY}"
     for attempt in range(4):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, data=data, method=method, headers=h), timeout=300) as r:
@@ -176,6 +192,14 @@ def assets(rel_id):
         page += 1
 
 def put_clip(board, jid, data):
+    if not KEY:
+        # no GitHub token on Kaggle (owner 2026-12-18): the clip goes into this session's OUTPUT; the Kaggle doctor
+        # (ytauto/kaggle_clips.py sync, on GitHub Actions) downloads the output and uploads it to the clip store.
+        d = f"/kaggle/working/clips/{board}"
+        os.makedirs(d, exist_ok=True)
+        open(f"{d}/{jid}.mp4.part", "wb").write(data)
+        os.replace(f"{d}/{jid}.mp4.part", f"{d}/{jid}.mp4")
+        return
     rel = gh("GET", f"/repos/{REPO}/releases/tags/clips-{board}")
     if any(a["name"] == f"{jid}.mp4" for a in assets(rel["id"])):
         return                                       # already made by another session: fine

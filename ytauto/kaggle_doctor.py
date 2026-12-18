@@ -112,6 +112,12 @@ def check(dry: bool = False) -> int:
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     render_on = _render_active()
     from . import clipstore
+    try:
+        n = kaggle_clips.sync()     # a finished no-token session's clips -> clip store
+        if n:
+            _log("synced", CLIP_SLUG, f"uploaded {n} clips from the last session's output")
+    except Exception as exc:  # noqa: BLE001
+        print(f"[doctor] clip sync failed: {exc}")
     pending = kaggle_clips.pending() if clipstore.token() else 0
     print(f"[doctor] {now:%Y-%m-%d %H:%M} UTC; {len(kernels)} kernels; {pending} clips pending; render running: {render_on}")
 
@@ -128,6 +134,8 @@ def check(dry: bool = False) -> int:
             if st == "queued" and age > STUCK_QUEUE_MIN:
                 _delete(slug, f"queued {age:.0f} min (> {STUCK_QUEUE_MIN:.0f}) - pushing a fresh one", dry)
                 restart_clips = True
+            elif st == "running" and not kaggle_clips._worker_token():
+                pass    # no-token mode: clips reach the store only after the session, so progress can't be seen here
             elif st == "running":
                 done = _done_total()
                 if done is not None:

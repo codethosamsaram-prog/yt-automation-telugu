@@ -121,16 +121,57 @@ def state() -> str:
 
 
 def _worker_token() -> str:
-    """A LONG-LIVED repo token for the Kaggle kernel (the Actions GITHUB_TOKEN dies when the job ends): secret
-    KAGGLE_CLIP_TOKEN (fine-grained PAT, this repo only, contents read/write), locally GH_TOKEN from .env."""
+    """Optional repo token baked into the Kaggle kernel so it uploads each clip at once (secret KAGGLE_CLIP_TOKEN).
+    Empty (the default since 2026-12-18) = NO credential on Kaggle: the kernel reads the public clip queue and saves
+    clips to its own output; sync() below uploads them from GitHub Actions after the session ends."""
     import os
-    return (os.getenv("KAGGLE_CLIP_TOKEN") or settings.env("KAGGLE_CLIP_TOKEN") or settings.env("GH_TOKEN") or "").strip()
+    return (os.getenv("KAGGLE_CLIP_TOKEN") or settings.env("KAGGLE_CLIP_TOKEN") or "").strip()
+
+
+SYNC = settings.ROOT / "data" / "clip_sync.json"
+
+
+def sync() -> int:
+    """Upload the clips a FINISHED no-token session left in its output to the clip store (once per session).
+    Returns how many were uploaded (0 while a session is queued/running: its output can't be read yet)."""
+    from . import clipstore
+    st = state().lower()
+    if any(f"kernelworkerstatus.{k}" in st for k in ("running", "queued")):
+        return 0
+    if "complete" not in st and "error" not in st and "cancel" not in st:
+        return 0
+    run = _last_run()
+    done_runs = json.loads(SYNC.read_text(encoding="utf-8")).get("runs", []) if SYNC.exists() else []
+    if not run or run in done_runs:
+        return 0
+    n = skipped = 0
+    with tempfile.TemporaryDirectory() as work:
+        kaggle_vc._CWD = work
+        kaggle_vc._kaggle("kernels", "output", _kid(), "-p", ".", "--file-pattern", r".*clips/.*\.mp4$", check=False)
+        for f in sorted(Path(work).rglob("*.mp4")):
+            board, jid = f.parent.name, f.stem
+            try:
+                url = clipstore.put_clip(board, jid, f.read_bytes())
+            except Exception as exc:  # noqa: BLE001 - keep going, the next sync retries this session
+                print(f"[kaggle-clips] sync: {board}/{jid} failed: {exc}")
+                return n
+            if url:
+                n += 1
+            else:
+                skipped += 1
+    SYNC.parent.mkdir(parents=True, exist_ok=True)
+    SYNC.write_text(json.dumps({"runs": (done_runs + [run])[-50:]}, indent=1), encoding="utf-8")
+    print(f"[kaggle-clips] sync: session {run}: uploaded {n} clips ({skipped} were already in the store)")
+    return n
 
 
 def start(hours: float, force: bool = False) -> int:
+    try:
+        sync()                      # clips of the last finished session first, so they don't count as pending
+    except Exception as exc:  # noqa: BLE001
+        print(f"[kaggle-clips] sync failed: {exc}")
     if not _worker_token():
-        print("[kaggle-clips] no GitHub token for the clip store (KAGGLE_CLIP_TOKEN / GH_TOKEN)")
-        return 1
+        print("[kaggle-clips] no-token mode: the kernel reads the public queue and leaves clips in its output")
     n = pending()
     if not n:
         print("[kaggle-clips] no pending clips with a first-frame image: not starting a session")
