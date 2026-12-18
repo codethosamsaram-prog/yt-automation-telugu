@@ -26,6 +26,11 @@ def chapters(board: dict[str, Any]) -> list[tuple[str, str]]:
 
 def description(board: dict[str, Any], credits: list[dict]) -> str:
     parts = list(board["description"])
+    # the ~120 characters YouTube shows in search and under the video: the title's question + an open loop, not the
+    # answer (owner 2026-12-19 "new techniques"; the facts follow in the next paragraphs)
+    hook = (board.get("title") or "").split("|")[0].strip()
+    if hook and hook[-1] in "?!" and not parts[0].startswith(hook):
+        parts.insert(0, f"{hook} అసలు నిజం ఏమిటో ఈ వీడియోలో చూడండి.")
     ch = chapters(board)
     if ch:
         parts.append("⏱️ Chapters\n" + "\n".join(f"{t} {name}" for t, name in ch))
