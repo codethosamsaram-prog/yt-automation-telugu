@@ -155,7 +155,7 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
 1. **Length: 10+ minutes, always.** 1,300-1,500 Telugu words (owner 2026-12-18: the Kiran AI voice reads ~1.95 words/s incl. cards, 969 words rendered only 8.3 min; the writer refuses under 1,250 and warns under 1,300), 95-150 beats, 5-7 chapters (the writer refuses less).
 2. **Full details of the subject.** Cover it completely: origin/legend, history, names and meanings, the people
    who run it, unusual facts, the main event minute by minute, aftermath, open mystery. Every fact sourced.
-3. **Write 25-32 AI video clip shots per video** (owner 2026-12-16; 6-8 of them `hero`), made on the Kaggle GPU worker. The writer refuses fewer.
+3. **Write exactly 18 AI video clip shots per video** (owner 2026-12-18, was 25-32; 6-8 of them `hero`), made on the Kaggle GPU worker. The writer refuses fewer.
    **Clips first (owner 2026-12-18, replaces "best effort"): AI video beats publishing on schedule.** render.yml's gate
    (`ytauto/clip_status.py`) renders a board only when 90% of its clips are made; otherwise it is held in
    `data/pending_clips/` and pending-render.yml starts it once the free Kaggle worker catches up (after 48 h it renders
@@ -310,7 +310,7 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
 - Ending: resolve the main question, leave one open mystery, one closing thought, then ONE identity-based subscribe
   line ("ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం సబ్‌స్క్రైబ్ చేసుకోండి"), never "like, share, subscribe". Single-part videos
   only (owner, 2026-11-28): no "Episode 2", no series promises. Never ask to subscribe mid-video.
-- **Hero clips:** give a `clip` to 25-32 AI shots (owner 2026-12-16: minimum 25; owner, 2026-11-28: the college A6000 makes
+- **Hero clips:** give a `clip` to exactly 18 AI shots (owner 2026-12-18: 18 per video, was 25; owner, 2026-11-28: the college A6000 makes
   them, `gpu_worker/`), spread through the whole video, and ALSO `"hero": true` on the 6-8 most important of them
   (beat 0 + the biggest reveals + the ending). When the college GPU is offline, only the `hero` ones are animated on the
   free cloud GPUs. The shot's AI image is animated into a real video clip (`ytauto/clips.py`). Pick shots with clear motion in the words (water rushing, a crowd

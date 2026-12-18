@@ -284,15 +284,7 @@
       "details": "rough granite, two round reddish marks, soot above the lamp",
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, blood, gore, eyes"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "a single oil lamp flickers at the bottom of the frame; the wall is mostly dark.",
-      "t1": "the flame grows and light crawls up the wall, revealing two faint reddish marks.",
-      "t2": "the flame bends in a draught and the marks fall back into shadow.",
-      "camera": "very slow push in toward the marks",
-      "physics": "only the flame and the light move; the wall is solid stone",
-      "sound": "a low heartbeat drone, a distant bell"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -600,16 +592,7 @@
       "details": "torn feathers drifting, the bird's head lowered, the sky orange",
       "avoid": "blood, gore"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "the giant wounded bird glides down out of the orange dusk sky toward the bare granite hilltop, one wing dragging.",
-      "t1": "it lands heavily on the rock; a cloud of dust bursts up around its talons and loose feathers swirl.",
-      "t2": "the bird lowers its head and folds its wings as the dust settles and drifts away in the wind.",
-      "camera": "wide static shot, a slight push in as it lands",
-      "physics": "heavy body, real dust burst on impact, feathers drift slowly; the hill and sky stay still; no blood",
-      "sound": "wind, the deep thump of the landing, a mythic low choir"
-     },
-     "clip_from": "text"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1034,15 +1017,7 @@
       "details": "heaps of gold coins, brass scales, iron-bound wooden chests, oil lamp",
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "Virupanna lets a stream of gold coins pour from his hand onto a heap.",
-      "t1": "he places coins on a brass scale and reads a palm leaf.",
-      "t2": "he looks up, thinking, the lamp light on his face.",
-      "camera": "slow push in",
-      "physics": "coins fall and bounce with real weight; the scale tips gently",
-      "sound": "clinking coins, a quiet room"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1382,15 +1357,7 @@
       "details": "a worn granite threshold, a carved door frame, sunlit courtyard beyond",
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "the camera walks up worn granite steps toward the stone gateway.",
-      "t1": "it passes through the carved door frame into the courtyard.",
-      "t2": "the pillared hall appears ahead in sunlight.",
-      "camera": "smooth steadicam walk forward",
-      "physics": "steady natural movement, the stone does not change",
-      "sound": "footsteps on stone, distant bells"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1977,15 +1944,7 @@
       "details": "brass lamps, flower garlands, the fierce image in shadow, smoke",
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, gore"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "pilgrims stand with folded hands; lamp flames flicker before the dark image.",
-      "t1": "a priest waves a camphor flame in circles; faces glow.",
-      "t2": "everyone bows as the bell rings.",
-      "camera": "slow push in over the shoulders",
-      "physics": "small natural movements; flames flicker",
-      "sound": "a ringing bell, chanting"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2835,15 +2794,7 @@
       "details": "carved scales, the coils stacked, a garland across them",
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
      },
-     "motion": "pan_left",
-     "clip": {
-      "t0": "the camera circles slowly around the stone coils.",
-      "t1": "light slides across the carved scales.",
-      "t2": "it rises to the hoods above.",
-      "camera": "slow orbit left and up",
-      "physics": "the stone is solid; only light and camera move",
-      "sound": "temple bells"
-     }
+     "motion": "pan_left"
     }
    ]
   },
@@ -3298,15 +3249,7 @@
       "details": "soldiers' spears, the king's raised hand, Virupanna calm",
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, blood, gore"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "the king rises and points sharply.",
-      "t1": "two soldiers step forward and grip Virupanna's arms.",
-      "t2": "Virupanna lowers his head calmly; the court is silent.",
-      "camera": "static wide, slight push in",
-      "physics": "natural movement, no violence shown",
-      "sound": "a drum hit, silence"
-     }
+     "motion": "zoom_in"
     }
    ]
   },

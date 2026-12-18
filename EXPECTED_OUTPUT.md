@@ -21,7 +21,7 @@ playbook, never by hand-editing one video. Targets change only with data (retent
 | T3 cut_rate | median shot 2.5-4.0 s; under 10% of shots longer than 5.5 s | ThinkDeep measured: something changes every 2-3 s |
 | T4 static | no stretch over 9 s without a cut, a clip or a graphic animation | the classic drop-off point |
 | T5 hook | beat 0 is a moving clip; a proof scene (document/inset) starts before 0:25; first chapter card after 0:20 | Promise + Proof + Path |
-| T6 clips | 25+ video clips actually rendered (owner 2026-12-16) (not fallen back to stills), 6-8 hero | motion = retention |
+| T6 clips | 18 video clips actually rendered (owner 2026-12-18; was 25+ from 2026-12-16) (not fallen back to stills), 6-8 hero | motion = retention |
 | T7 ai_vs_real | real archive photos 15-35% of shots | credibility + variety |
 | T8 graphics | a map/document/checklist/split every 5-9 beats, never two of a type in a row | pattern interrupts |
 | T9 labels | big keyword labels on 25-40% of story beats, never two beats in a row | readability on phones |

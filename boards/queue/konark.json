@@ -224,16 +224,7 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "pan_right",
-     "label": "BLACK PAGODA",
-     "clip": {
-      "t0": "grey dawn sea; the dark temple stands over the sand dunes far beyond the waves.",
-      "t1": "waves roll in towards the shore and break white in the foreground.",
-      "t2": "a thin band of light opens in the clouds behind the dark temple.",
-      "camera": "slow push in from the sea toward the shore",
-      "physics": "only the waves, clouds and light move; the temple never moves",
-      "sound": "waves, wind, a low ominous drone"
-     },
-     "clip_from": "text"
+     "label": "BLACK PAGODA"
     }
    ]
   },
@@ -490,16 +481,7 @@
       "details": "decorated elephants, parasols, drummers, banners, a stone temple town behind",
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
-     "motion": "pan_right",
-     "clip": {
-      "t0": "a royal procession comes forward along a broad road with decorated elephants in front.",
-      "t1": "the elephants sway as they walk; banners and parasols flutter above the crowd.",
-      "t2": "the procession passes the camera as dust rises gently from the road.",
-      "camera": "low wide shot, slow sideways track",
-      "physics": "heavy natural elephant gait, cloth banners in the wind, dust drifts",
-      "sound": "drums, conch shells, elephant footsteps"
-     },
-     "clip_from": "text"
+     "motion": "pan_right"
     }
    ]
   },
@@ -853,15 +835,7 @@
       "details": "seven white horses galloping on clouds, the charioteer Aruna holding the reins, a blazing sun disc",
       "avoid": "cartoon look, modern clothes, text"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "seven horses gallop across golden clouds.",
-      "t1": "the golden chariot rolls forward, its wheels spinning.",
-      "t2": "the sun disc behind it blazes brighter.",
-      "camera": "tracking shot alongside",
-      "physics": "natural galloping motion, clouds streaming past",
-      "sound": "thunderous hooves, a choir"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1345,15 +1319,7 @@
       "details": "carved pillars of dancers and musicians around her, oil lamps",
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "the dancer stands still in a pose among the carved pillars.",
-      "t1": "she turns and strikes her foot; anklet bells flash in the lamp light.",
-      "t2": "she ends in a sculpture-like pose matching the carvings behind her.",
-      "camera": "slow dolly in",
-      "physics": "natural dance motion, the silk swirls",
-      "sound": "mardala drum, anklet bells"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1651,15 +1617,7 @@
       "details": "the footprints being washed away by a wave, the temple far behind",
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "small footprints lead across the moonlit sand into the sea.",
-      "t1": "a wave rolls in over them.",
-      "t2": "it pulls back and the footprints are gone.",
-      "camera": "static low shot",
-      "physics": "real wave physics on sand",
-      "sound": "waves, a single sad flute note"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2248,15 +2206,7 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "1568",
-     "clip": {
-      "t0": "horsemen gallop along the wet sand toward the temple.",
-      "t1": "spray and sand fly from the hooves.",
-      "t2": "the dark temple grows larger against the red sky.",
-      "camera": "tracking shot alongside",
-      "physics": "natural galloping motion, spray",
-      "sound": "hooves, war drums"
-     }
+     "label": "1568"
     }
    ]
   },
@@ -2740,15 +2690,7 @@
       "details": "a beam of light on carvings untouched for a century, dust floating",
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "darkness; a torch beam switches on inside the sand-filled hall.",
-      "t1": "the beam sweeps across the sand slope and up the wall.",
-      "t2": "it stops on a carved figure hidden for over a hundred years.",
-      "camera": "slow push in",
-      "physics": "only the light beam and floating dust move",
-      "sound": "breathing, an eerie drone"
-     }
+     "motion": "zoom_in"
     }
    ]
   },

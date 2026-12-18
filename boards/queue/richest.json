@@ -638,15 +638,7 @@
       "details": "endless lines of people, monks, heaps shrinking",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "huge heaps of gold, silk and grain stand on a river bank before a vast crowd.",
-      "t1": "servants carry the gifts into the crowd; the heaps shrink fast.",
-      "t2": "the king's silhouette stands alone beside the empty ground.",
-      "camera": "slow crane up and back",
-      "physics": "realistic crowd and cloth movement; the king's face never shown",
-      "sound": "crowd murmur, conch shells, a soft rising string"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -906,15 +898,7 @@
       "details": "chests bending wooden poles, coins spilling, a clerk counting on a wax tablet",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "soldiers carry heavy iron-bound chests into a torch-lit vault.",
-      "t1": "they set the chests down and one lid opens, coins spilling out.",
-      "t2": "a clerk scratches a number on a wax tablet.",
-      "camera": "tracking shot following the chests",
-      "physics": "heavy chests move heavily; coins tumble naturally",
-      "sound": "footsteps, clinking coins, torches crackling"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1169,15 +1153,7 @@
       "details": "campfires, raised spears, an empty pay chest tipped over",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "angry soldiers gather around an empty pay chest at dusk.",
-      "t1": "they raise spears and shout toward a tent.",
-      "t2": "the tent flap blows open in the wind; it is empty.",
-      "camera": "handheld push in",
-      "physics": "fire and cloth move in the wind; realistic crowd",
-      "sound": "shouting, wind, a war horn"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1444,15 +1420,7 @@
       "details": "clay pots of herbs, a mortar and pestle, people waiting on a veranda",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "poor people wait on the veranda of a charity house.",
-      "t1": "a physician grinds herbs and hands a bowl to an old man.",
-      "t2": "a woman receives rice and bows gratefully.",
-      "camera": "slow dolly sideways",
-      "physics": "realistic hands and cloth movement",
-      "sound": "soft voices, a pestle, birds"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1829,15 +1797,7 @@
       "details": "circular walls, green domes, boats with silk bales",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "the round walled city of Baghdad lies beside the Tigris at golden hour.",
-      "t1": "boats drift on the river as the camera glides toward the domes.",
-      "t2": "a palace gate opens in the distance.",
-      "camera": "slow aerial glide",
-      "physics": "water and boats move naturally",
-      "sound": "river, call of traders, an oud"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2070,16 +2030,7 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "1010",
-     "clip": {
-      "t0": "the granite tower of the great temple glows in golden light.",
-      "t1": "the camera rises slowly up the carved tiers toward the top.",
-      "t2": "birds circle the dome-shaped top stone.",
-      "camera": "slow crane up",
-      "physics": "the temple stays solid; birds and light move",
-      "sound": "temple bells, nadaswaram"
-     },
-     "clip_from": "still"
+     "label": "1010"
     }
    ]
   },
@@ -2129,15 +2080,7 @@
       "details": "a balance scale, palm-leaf ledger, lamps",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "gold plates and crowns lie before a lamp-lit shrine.",
-      "t1": "a temple scribe places a gold dish on a balance and notes its weight.",
-      "t2": "lamp flames flicker across the jewels.",
-      "camera": "slow push in",
-      "physics": "the scale tips realistically",
-      "sound": "a bell, chanting, metal clink"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2261,28 +2204,7 @@
     {
      "search": "Angkor Wat",
      "pick": 1,
-     "motion": "zoom_in",
-     "clip_from": "photo",
-     "still": {
-      "subject": "Angkor Wat's five towers reflected in its pond",
-      "moment": "the real place today, quiet and grand",
-      "people": "no people visible",
-      "setting": "Angkor Wat, Siem Reap, Cambodia: 12th-century Khmer temple with lotus-bud towers",
-      "weather": "clear weather, deep blue sky",
-      "light": "golden-hour light, long shadows, warm rim light",
-      "camera": "wide, eye level",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "real stone textures, real sky",
-      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
-     },
-     "clip": {
-      "t0": "Angkor Wat stands reflected in still water under a blue sky.",
-      "t1": "the camera glides slowly forward over the water.",
-      "t2": "clouds drift and the reflection ripples gently.",
-      "camera": "slow forward glide",
-      "physics": "the temple never moves; only water, clouds and camera",
-      "sound": "birds, soft water, a temple gong"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2647,15 +2569,7 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "ధర పతనం",
-     "clip": {
-      "t0": "a money-changer's scale holds a little gold.",
-      "t1": "more and more gold pours onto it until the scale tips and crashes.",
-      "t2": "the merchant stares at the worthless heap.",
-      "camera": "slow push in",
-      "physics": "real metal weight and falling gold",
-      "sound": "metal crash, a low boom"
-     }
+     "label": "ధర పతనం"
     }
    ]
   },
@@ -3083,15 +2997,7 @@
       "details": "chests of rupees, clerks with ledgers, the river",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "a riverside mansion glows at golden hour.",
-      "t1": "boats unload chests; clerks carry them inside.",
-      "t2": "a ledger opens on a low desk, full of numbers.",
-      "camera": "slow dolly in",
-      "physics": "boats and people move naturally",
-      "sound": "river, oars, coins"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -3297,15 +3203,7 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face, readable text"
      },
      "motion": "zoom_in",
-     "label": "1916",
-     "clip": {
-      "t0": "a large printing press spins in a dim hall.",
-      "t1": "newspapers fly off the rollers into stacks.",
-      "t2": "a newsboy grabs a bundle and runs out.",
-      "camera": "slow tracking shot",
-      "physics": "real paper motion",
-      "sound": "press clatter, a newsboy's shout"
-     }
+     "label": "1916"
     }
    ]
   },
@@ -3566,15 +3464,7 @@
       "details": "Roman, Indian, Arab coins and a modern card, dust in the light",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "an ancient bronze scale holds piles of coins from many ages.",
-      "t1": "the pans swing up and down and never come to rest.",
-      "t2": "a single coin slides off and rings on the floor.",
-      "camera": "slow orbit",
-      "physics": "real scale physics",
-      "sound": "a soft ring, low drone"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
