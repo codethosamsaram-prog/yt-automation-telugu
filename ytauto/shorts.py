@@ -66,7 +66,38 @@ def ranges(board: dict, props: dict) -> list[dict]:
 END_TEXT = "పూర్తి కథ ఛానెల్‌లో..."   # last 3 s: the cliffhanger points to the full video
 
 
-def _ass(title: str, path: Path, dur: float = 600.0) -> None:
+def words_in(props: dict, start: float, end: float) -> list[tuple[float, float, str]]:
+    """(t, e, word) in seconds from the Short's start, for every spoken word between start and end."""
+    from .motion_engine import _scene_starts
+    starts, fps, T = _scene_starts(props), props["fps"], props["transitionFrames"]
+    out = []
+    for i, sc in enumerate(props["scenes"]):
+        v0 = (starts[i] + (0 if i == 0 or sc.get("transitionIn") == "cut" else T)) / fps   # where its voice starts
+        for w in sc.get("words") or []:
+            t, e = v0 + float(w["t"]), v0 + float(w["e"])
+            if t >= start and e <= end:
+                out.append((t - start, e - start, str(w["w"])))
+    return out
+
+
+def _captions(words: list[tuple[float, float, str]], group: int = 3) -> list[str]:
+    """Owner 2026-12-19 "new techniques": Shorts are watched muted, so the narration is on screen: 3-word groups,
+    the spoken word yellow, the group pops in (the standard Shorts look)."""
+    ev = []
+    clean = lambda x: re.sub(r"[{}\\]", "", x)          # noqa: E731
+    for g in range(0, len(words), group):
+        chunk = words[g:g + group]
+        end_g = (words[g + group][0] if g + group < len(words) else chunk[-1][1] + 0.4)
+        for k, (t, e, _) in enumerate(chunk):
+            nxt = chunk[k + 1][0] if k + 1 < len(chunk) else end_g
+            txt = " ".join((r"{\c&H0000E5FF&}" + clean(w) + r"{\c&HFFFFFF&}") if j == k else clean(w)
+                           for j, (_, _, w) in enumerate(chunk))
+            pop = r"{\fscx112\fscy112\t(0,90,\fscx100\fscy100)}" if k == 0 else ""
+            ev.append(f"Dialogue: 1,{_t(t)},{_t(max(nxt, t + 0.05))},Cap,,0,0,0,,{pop}{txt}")
+    return ev
+
+
+def _ass(title: str, path: Path, dur: float = 600.0, caps: list[str] | None = None) -> None:
     hook = title.split("|")[0].strip()
     hook = re.sub(r"[{}\\]", "", hook)
     path.write_text(f"""[Script Info]
@@ -80,26 +111,30 @@ WrapStyle: 0
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Hook,Noto Sans Telugu,86,&H0000E5FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,3,8,70,70,250,1
 Style: End,Noto Sans Telugu,72,&H00FFFFFF,&H000000FF,&H00000000,&HAA000000,-1,0,0,0,100,100,0,0,3,18,0,2,70,70,330,1
+Style: Cap,Noto Sans Telugu,92,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,8,4,2,60,60,390,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.00,0:10:00.00,Hook,,0,0,0,,{hook}
 Dialogue: 0,{_t(max(0.0, dur - 3.0))},{_t(dur)},End,,0,0,0,,{{\\fad(250,0)}}{END_TEXT}
-""", encoding="utf-8")
+""" + "\n".join(caps or []) + "\n", encoding="utf-8")
 
 
 def _t(x: float) -> str:
     return f"{int(x // 3600)}:{int(x // 60 % 60):02d}:{x % 60:05.2f}"
 
 
-def cut(final: Path, r: dict, out: Path, work: Path) -> Path:
+def cut(final: Path, r: dict, out: Path, work: Path, props: dict | None = None) -> Path:
     ass = work / f"short_{r['n']}.ass"
     dur = r["end"] - r["start"]
-    _ass(r["title"], ass, dur)
+    # captions stop where the end card starts (last 3 s)
+    caps = _captions([w for w in words_in(props, r["start"], r["end"]) if w[1] <= dur - 3.0]) if props else []
+    _ass(r["title"], ass, dur, caps)
     sub = str(ass).replace("\\", "/").replace(":", "\\:")
     vf = ("[0:v]split[a][b];"
           "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:4,eq=brightness=-0.12[bg];"
-          "[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2,"
+          # the picture 1.4x with a centre crop: it fills ~44% of the phone screen instead of a thin 16:9 strip
+          "[b]scale=1512:-2,crop=1080:ih[fg];[bg][fg]overlay=0:(H-h)/2,"
           f"subtitles='{sub}',fade=t=in:st=0:d=0.25,fade=t=out:st={dur - 0.3:.2f}:d=0.3,format=yuv420p[v]")
     subprocess.run([settings.binary("ffmpeg"), "-loglevel", "error", "-y", "-ss", f"{r['start']:.2f}", "-t", f"{dur:.2f}",
                     "-i", str(final), "-filter_complex", vf, "-map", "[v]", "-map", "0:a",
@@ -114,7 +149,7 @@ def make(board: dict, props: dict, final: Path, work: Path) -> list[dict]:
     for r in ranges(board, props):
         out = settings.OUTPUT / f"short_{r['n']}.mp4"
         try:
-            cut(final, r, out, work)
+            cut(final, r, out, work, props)
             made.append({**r, "file": str(out)})
             print(f"[shorts] short_{r['n']}: {r['end'] - r['start']:.1f}s from {r['start']:.1f}s")
         except subprocess.CalledProcessError as exc:  # a Short is a bonus: never fail the long video
