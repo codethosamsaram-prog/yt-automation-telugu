@@ -57,8 +57,10 @@ def report() -> dict:
         rel = b.relative_to(ROOT).as_posix()
         try:
             have, want = count(b)
-        except Exception as exc:  # noqa: BLE001
+        except Exception as exc:  # noqa: BLE001 - an INVALID board (e.g. too short) stays listed, never ready
             print(f"{rel}: {exc}")
+            out[rel] = {"board_id": gpu_pull.board_id(b), "done": 0, "total": 0, "pct": 0, "ready": False,
+                        "invalid": str(exc)[:300]}
             continue
         out[rel] = {"board_id": gpu_pull.board_id(b), "done": have, "total": want,
                     "pct": round(100.0 if want == 0 else 100.0 * have / want), "ready": want == 0 or
