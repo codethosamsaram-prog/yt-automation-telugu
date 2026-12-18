@@ -165,6 +165,16 @@ def publish(board: dict, board_id: str, log=None) -> int:
     if not clipstore.token():
         return 0
     jobs = jobs_for(board)
+    from . import runlog
+    if runlog.already_made(board.get("topic")):
+        # owner 2026-12-18: an already-made video reuses its clips, never new ones: post only the made jobs, so no
+        # worker (Modal/Kaggle) ever sees a missing clip of this video as work
+        done = set((clipstore.state(board_id).get("done") or {}))
+        jobs = [j for j in jobs if j["id"] in done]
+        if log:
+            log.event("clips", f"already-made video: reusing its {len(jobs)} made clips, no new clips (owner rule)")
+        if not jobs:
+            return 0
     attach_images(board, board_id, jobs, log)
     try:
         clipstore.post(board_id, jobs)

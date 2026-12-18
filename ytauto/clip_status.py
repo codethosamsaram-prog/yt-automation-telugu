@@ -85,6 +85,14 @@ def gate(board_path: str) -> bool:
         print("clip gate skipped (force / CLIP_GATE=off)")
         return True
     try:
+        from . import runlog
+        if runlog.already_made(json.loads(Path(board_path).read_text(encoding="utf-8")).get("topic")):
+            print(f"{board_path}: an already-made video re-renders with the clips it has (no new clips, owner rule)")
+            _hold_file(board_path).unlink(missing_ok=True)
+            return True
+    except (OSError, ValueError):
+        pass
+    try:
         have, want = count(board_path)
     except Exception as exc:  # noqa: BLE001 - clip site down: don't block the channel on it
         print(f"clip status unavailable ({exc}): render anyway")

@@ -161,6 +161,10 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
    `data/pending_clips/` and pending-render.yml starts it once the free Kaggle worker catches up (after 48 h it renders
    with what exists). Free Kaggle time makes ~5 full-clip videos a week, so a day without a video is expected; keep the
    queue at 4+ scripts so their clips are made days ahead. Never add paid GPUs or other people's Kaggle accounts.
+   **Made videos reuse their clips (owner 2026-12-18 night: "don't create new clips for the already done videos, just
+   reuse them; generate new for new videos; for old videos just improve editing").** A video whose topic is in
+   logs/history.json with a video_id never gets new clips: a re-render posts only its made clips (`gpu_pull.publish`)
+   and the clips gate never holds it (`clip_status.gate`, `runlog.already_made`). Improve old videos with EDITING only.
    **Modal (owner 2026-12-18, his own $30/month free credit):** `.github/workflows/modalclips.yml` makes pending clips
    every 2 h on a Modal L40S (`gpu_worker/modal_clips.py`, ~97 s and ~Rs 5.5 a clip), ONLY for boards that are due (dated
    boards waiting to render; queued scripts wait for the free Kaggle worker). It STOPS at $10 a month
