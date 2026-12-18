@@ -186,6 +186,10 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
    story moment (the impossible thing happening, a face in shock, a number of things, gold/fire/flood), subject in the
    upper two thirds, never a calm postcard; optional `thumbnail_pointer` {x, y, r} (red circle + arrow, only where your
    visual puts the detail), `thumbnail_badge` ("నిజమైన కథ"/"డాక్యుమెంటరీ"), `thumbnail_pos` "top" when the subject is low.
+   **Owner 2026-12-19 "text visible to all, make everybody suspicious":** the setup line sits on a solid black strip
+   (2/3 the payoff's height); without a `thumbnail_pointer`, Gemini finds the mystery detail in the picture at render
+   time (`editor._auto_pointer`), circles it, adds a zoomed lens + a spotlight, and puts the text on the other half.
+   So write `thumbnail_visual` with ONE clear, nameable mystery detail. Keep both text lines short (2-3 words each).
    Their winners vs flops use the SAME design: the topic + the shocking idea decide; the design is just the entry ticket.
    Older wording: **Suspicious thumbnail + title.** A question that makes people doubt and click: "శివుడే ఆ రాయిని పంపాడా?",
    "ఈ రాయి ఎక్కడి నుంచి వచ్చింది?". The visual shows the mystery object with an eerie hint (a glow, a shadow, a

@@ -63,7 +63,7 @@ def _thumb_variants(board: dict, base: Path, work: Path, log) -> list[Path]:
         dst = settings.OUTPUT / f"thumb_{'bc'[j]}.jpg"
         try:
             editor.thumbnail(img or base, v["text"], work, dst, log, color=("yellow", "red")[j % 2],
-                             pos=board.get("thumbnail_pos", "bottom"))
+                             pos=board.get("thumbnail_pos", "bottom"), hint=v["visual"] if img else "")
             out.append(dst)
         except Exception as exc:  # noqa: BLE001 - a variant is a bonus
             log.event("thumbnail", f"variant {'bc'[j]} failed: {exc}")
@@ -123,7 +123,7 @@ def main() -> int:
             thumb_base = _thumb_image(board, board["thumbnail_visual"], 400, log) or motion_engine.thumbnail_base(info, work)
             thumb = editor.thumbnail(thumb_base, board["thumbnail_text"], work, out / "thumbnail.jpg", log,
                                      pos=board.get("thumbnail_pos", "bottom"), pointer=board.get("thumbnail_pointer"),
-                                     badge=board.get("thumbnail_badge", ""))
+                                     badge=board.get("thumbnail_badge", ""), hint=board.get("thumbnail_visual", ""))
             variants = _thumb_variants(board, thumb_base, work, log)
             step = "verify"
             p = info["props"]

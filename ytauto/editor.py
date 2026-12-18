@@ -375,8 +375,82 @@ def _fit_size(line: str, want: int, max_w: int = 1180) -> int:
     return size
 
 
+def _auto_pointer(img: Image.Image, hint: str) -> dict | None:
+    """Owner 2026-12-19 "make everybody feel suspicious": where is the mystery detail in this picture? Gemini vision
+    (free key, same as the critic) answers with a circle; None when there's no key or no single clear detail."""
+    import base64
+    import io
+    import os
+    key = os.getenv("GEMINI_API_KEY")
+    if not key or not hint:
+        return None
+    import requests
+    from .council import GEMINI_MODELS
+    buf = io.BytesIO()
+    img.convert("RGB").resize((640, 360)).save(buf, "JPEG", quality=85)
+    prompt = ("This is a YouTube thumbnail picture. The story's mystery is: " + hint[:600] + "\n"
+              "Find the ONE small detail a curious viewer should stare at (the mysterious object, mark, face or "
+              "thing). Reply ONLY JSON {\"x\": 0-1, \"y\": 0-1, \"r\": 0.05-0.16, \"sure\": true/false}: x,y = its "
+              "centre as fractions of width/height, r = radius as a fraction of the height. sure=false if no single "
+              "detail clearly matches.")
+    for model in GEMINI_MODELS:
+        try:
+            r = requests.post("https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", timeout=90,
+                              headers={"Authorization": f"Bearer {key}"},
+                              json={"model": model, "temperature": 0, "messages": [{"role": "user", "content": [
+                                  {"type": "text", "text": prompt},
+                                  {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," +
+                                                                      base64.b64encode(buf.getvalue()).decode()}}]}]})
+            if r.status_code != 200:
+                continue
+            m = re.search(r"\{.*\}", r.json()["choices"][0]["message"]["content"], re.S)
+            j = json.loads(m.group(0)) if m else {}
+            x, y, rad = float(j.get("x", -1)), float(j.get("y", -1)), float(j.get("r", 0.09))
+            if j.get("sure") and 0.08 < x < 0.92 and 0.08 < y < 0.92:
+                return {"x": x, "y": y, "r": max(0.06, min(0.15, rad))}
+            return None
+        except Exception:  # noqa: BLE001 - the thumbnail never fails on this
+            continue
+    return None
+
+
+def _spotlight(im: Image.Image, cx: float, cy: float) -> Image.Image:
+    """Edges darker, light on the detail: the 'someone is hiding something' look (owner 2026-12-19)."""
+    mask = Image.new("L", im.size, 0)
+    d = ImageDraw.Draw(mask)
+    for k in range(40, 0, -1):                                    # radial falloff, 0 at the detail, 150 at the edge
+        rr = 900 * k / 40
+        d.ellipse([cx - rr, cy - rr * 0.75, cx + rr, cy + rr * 0.75], fill=int(150 * (k / 40) ** 1.6))
+    return Image.composite(Image.new("RGB", im.size, (0, 0, 0)), im, mask.filter(ImageFilter.GaussianBlur(30)))
+
+
+def _magnifier(im: Image.Image, cx: float, cy: float, r: float, text_top: bool) -> Image.Image:
+    """A 2.2x close-up of the circled detail in a ringed lens on the open side, joined to the circle by a line."""
+    z = 1.8
+    rad = int(min(165, max(110, r * 1.8)))
+    src_r = rad / z
+    crop = im.crop((int(cx - src_r), int(cy - src_r), int(cx + src_r), int(cy + src_r))).resize((2 * rad, 2 * rad),
+                                                                                             Image.LANCZOS)
+    crop = ImageEnhance.Contrast(crop).enhance(1.15)
+    lx = 1280 - rad - 46 if cx < 640 else rad + 46
+    ly = (720 - rad - 60) if text_top else (rad + 40)
+    if abs(lx - cx) < rad + r + 40:                              # would cover the detail itself: skip the lens
+        return im
+    out = im.copy()
+    d = ImageDraw.Draw(out)
+    for w, col in ((16, "white"), (8, (229, 9, 20))):
+        d.line([(cx, cy), (lx, ly)], fill=col, width=w)
+    m = Image.new("L", (2 * rad, 2 * rad), 0)
+    ImageDraw.Draw(m).ellipse([0, 0, 2 * rad - 1, 2 * rad - 1], fill=255)
+    out.paste(crop, (lx - rad, ly - rad), m)
+    for w, col in ((16, "white"), (9, (229, 9, 20))):
+        d.ellipse([lx - rad, ly - rad, lx + rad, ly + rad], outline=col, width=w)
+    return out
+
+
 def thumbnail(base: Path, text: str, work: Path, out: Path, log, cutout: bool = False, *,
-              color: str = "red", pos: str = "bottom", pointer: dict | None = None, badge: str = "") -> Path:
+              color: str = "red", pos: str = "bottom", pointer: dict | None = None, badge: str = "",
+              hint: str = "") -> Path:
     """Owner 2026-12-18 "more shocking thumbnails", learned from the top Telugu deep-dive channels
     (research/thumbs/FINDINGS.md, research/thumb_study.py): the WHOLE bright story scene (no cut-out, no dark side),
     a small white setup line + a HUGE red/yellow payoff line with a white and a black outline, an optional red circle
@@ -397,6 +471,14 @@ def thumbnail(base: Path, text: str, work: Path, out: Path, log, cutout: bool = 
         im = ImageEnhance.Contrast(im).enhance(1.2)
         im = ImageEnhance.Color(im).enhance(1.45)
         im = ImageEnhance.Sharpness(im).enhance(1.5)
+    if not pointer and hint:
+        pointer = _auto_pointer(im, hint)
+        if pointer:
+            log.event("thumbnail", f"mystery detail found at {pointer['x']:.2f},{pointer['y']:.2f}: circled")
+    if pointer:
+        im = _spotlight(im, pointer["x"] * 1280, pointer["y"] * 720)
+        # the text goes on the other half from the detail: the circled thing must never sit under the words
+        pos = "bottom" if pointer["y"] < 0.5 else "top"
     # a dark band only behind the text, so the scene stays bright
     shade = Image.new("L", (1280, 720), 0)
     d = ImageDraw.Draw(shade)
@@ -405,19 +487,23 @@ def thumbnail(base: Path, text: str, work: Path, out: Path, log, cutout: bool = 
         d.line([(0, y), (1280, y)], fill=int(max(0.0, min(1.0, t)) * 190))
     im = Image.composite(Image.new("RGB", im.size, (0, 0, 0)), im, shade.filter(ImageFilter.GaussianBlur(12)))
     if pointer:
-        d = ImageDraw.Draw(im)
         cx, cy, r = pointer["x"] * 1280, pointer["y"] * 720, pointer.get("r", 0.09) * 720
+        lensed = _magnifier(im, cx, cy, r, text_top=(pos == "top"))
+        has_lens = lensed is not im
+        im = lensed
+        d = ImageDraw.Draw(im)
         for width, col in ((18, "white"), (10, (229, 9, 20))):
             d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=col, width=width)
-        ax = cx + (r + 150) * (1 if cx < 640 else -1)                # arrow comes in from the open side
-        ay = cy - 110
-        ex, ey = cx + (r + 8) * (1 if cx < 640 else -1) * 0.7, cy - r * 0.7
-        for width, col in ((22, "white"), (12, (229, 9, 20))):
-            d.line([(ax, ay), (ex, ey)], fill=col, width=width)
-        ang = math.atan2(ey - ay, ex - ax)
-        head = [(ex, ey), (ex - 46 * math.cos(ang - 0.5), ey - 46 * math.sin(ang - 0.5)),
-                (ex - 46 * math.cos(ang + 0.5), ey - 46 * math.sin(ang + 0.5))]
-        d.polygon(head, fill=(229, 9, 20), outline="white")
+        if not has_lens:                                            # the lens's line already points at it
+            ax = cx + (r + 150) * (1 if cx < 640 else -1)            # arrow comes in from the open side
+            ay = cy - 110
+            ex, ey = cx + (r + 8) * (1 if cx < 640 else -1) * 0.7, cy - r * 0.7
+            for width, col in ((22, "white"), (12, (229, 9, 20))):
+                d.line([(ax, ay), (ex, ey)], fill=col, width=width)
+            ang = math.atan2(ey - ay, ex - ax)
+            head = [(ex, ey), (ex - 46 * math.cos(ang - 0.5), ey - 46 * math.sin(ang - 0.5)),
+                    (ex - 46 * math.cos(ang + 0.5), ey - 46 * math.sin(ang + 0.5))]
+            d.polygon(head, fill=(229, 9, 20), outline="white")
     plate = work / "thumb_plate.png"
     im.save(plate)
 
@@ -471,7 +557,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     small = 0
     if setup:
         w1, h1 = measure(setup, 100)
-        small = int(100 * min(1100 / max(w1, 1), 0.5 * h0 * big / 100 / max(h1, 1))) if w1 else 70
+        # owner 2026-12-19 "text visible to all": the setup line is ~2/3 of the payoff's height (was 1/2), on a
+        # solid black strip, so it reads at phone size (a thumbnail shows ~250 px wide) over any picture
+        small = int(100 * min(1060 / max(w1, 1), 0.66 * h0 * big / 100 / max(h1, 1))) if w1 else 80
     hb = h0 * big / 100
 
     def ink(txt: str, size: int, y: int) -> tuple[int, int]:
@@ -483,6 +571,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 f"\\c&H00FF00&}}{clean(txt)}"], probe)
         diff = ImageChops.difference(Image.open(probe).convert("RGB"), Image.open(plate).convert("RGB")).convert("L")
         box = diff.point(lambda v: 255 if v > 60 else 0).getbbox()
+        ink.box = box
         return (box[1], box[3]) if box else (y, y)
 
     if pos == "bottom":
@@ -510,7 +599,15 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             bot_set = ink(setup, small, y_set)[1] + 10
             top_pay = ink(payoff, big, y_pay)[0] - 35
             y_pay += bot_set + 16 - top_pay
-    ev = (line(setup, small, y_set, "&HFFFFFF&", 10, 0) if setup else []) + line(payoff, big, y_pay, fill, 24, 11)
+    if setup:
+        ink(setup, small, y_set)
+        if getattr(ink, "box", None):                       # the black strip behind the setup line
+            x0, y0, x1, y1 = ink.box
+            pl = Image.open(plate).convert("RGB")
+            dd = ImageDraw.Draw(pl)
+            dd.rounded_rectangle([x0 - 26, y0 - 16, x1 + 26, y1 + 16], radius=14, fill=(8, 8, 10))
+            pl.save(plate)
+    ev = (line(setup, small, y_set, "&HFFFFFF&", 6, 0) if setup else []) + line(payoff, big, y_pay, fill, 24, 11)
     if badge:
         ev += [f"Dialogue: 2,0:00:00.00,0:00:05.00,B,,0,0,0,,{{\\an7\\pos(28,24)}}{clean(badge)}"]
     for q in (2, 4, 7):
