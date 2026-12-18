@@ -574,31 +574,50 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         ink.box = box
         return (box[1], box[3]) if box else (y, y)
 
-    if pos == "bottom":
-        y_pay = 700
-        y_set = int(y_pay - hb - 22)
-        if setup:
-            top_pay = ink(payoff, big, y_pay)[0] - 24 - 11           # payoff ink top, minus its outlines
-            _, bot_set = ink(setup, small, y_set)
-            y_set -= max(0, bot_set + 10 + 16 - top_pay)            # setup ink + its outline end 16 px above it
-        # the payoff's INK ends far above its anchor (descender space): drop the block so the ink ends ~44 px above
-        # the bottom edge and the subject keeps the top two thirds of the frame
-        drop = max(0, 720 - 44 - (ink(payoff, big, y_pay)[1] + 24))
-        y_pay += drop
-        y_set += drop
-    else:
-        y_set = 26
-        y_pay = int(26 + (h1 * small / 100 + 26 if setup else 0))
-        # same ink-based stacking as "bottom": the first line's ink starts ~34 px from the top edge, the payoff's
-        # outline starts 16 px below the setup's
-        first = setup or payoff
-        lift = ink(first, small if setup else big, y_set)[0] - (10 if setup else 35) - 34
-        y_set -= lift
-        y_pay -= lift
-        if setup:
-            bot_set = ink(setup, small, y_set)[1] + 10
-            top_pay = ink(payoff, big, y_pay)[0] - 35
-            y_pay += bot_set + 16 - top_pay
+    def place(big: int, small: int) -> tuple[int, int]:
+        hb = h0 * big / 100
+        if pos == "bottom":
+            y_pay = 700
+            y_set = int(y_pay - hb - 22)
+            if setup:
+                top_pay = ink(payoff, big, y_pay)[0] - 24 - 11           # payoff ink top, minus its outlines
+                _, bot_set = ink(setup, small, y_set)
+                y_set -= max(0, bot_set + 10 + 16 - top_pay)            # setup ink + its outline end 16 px above it
+            # the payoff's INK ends far above its anchor (descender space): drop the block so the ink ends ~44 px above
+            # the bottom edge and the subject keeps the top two thirds of the frame
+            drop = max(0, 720 - 44 - (ink(payoff, big, y_pay)[1] + 24))
+            y_pay += drop
+            y_set += drop
+        else:
+            y_set = 26
+            y_pay = int(26 + (h1 * small / 100 + 26 if setup else 0))
+            # same ink-based stacking as "bottom": the first line's ink starts ~34 px from the top edge, the payoff's
+            # outline starts 16 px below the setup's
+            first = setup or payoff
+            lift = ink(first, small if setup else big, y_set)[0] - (10 if setup else 35) - 34
+            y_set -= lift
+            y_pay -= lift
+            if setup:
+                bot_set = ink(setup, small, y_set)[1] + 10
+                top_pay = ink(payoff, big, y_pay)[0] - 35
+                y_pay += bot_set + 16 - top_pay
+        return y_set, y_pay
+
+    y_set, y_pay = place(big, small)
+    if pointer:
+        # the circled detail stays clear of the words (2026-12-19 test: the payoff covered the circle's top):
+        # shrink both lines up to 45 % until the block ends 20 px before the ring
+        ring_top = pointer["y"] * 720 - pointer.get("r", 0.09) * 720 - 20 - 18
+        ring_bot = pointer["y"] * 720 + pointer.get("r", 0.09) * 720 + 20 + 18
+        for _ in range(6):
+            if pos == "top":
+                clash = ink(payoff, big, y_pay)[1] + 35 > ring_top
+            else:
+                clash = (ink(setup, small, y_set)[0] - 16 if setup else ink(payoff, big, y_pay)[0] - 35) < ring_bot
+            if not clash:
+                break
+            big, small = int(big * 0.9), int(small * 0.9)
+            y_set, y_pay = place(big, small)
     if setup:
         ink(setup, small, y_set)
         if getattr(ink, "box", None):                       # the black strip behind the setup line
