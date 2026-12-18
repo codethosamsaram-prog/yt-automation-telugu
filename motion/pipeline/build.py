@@ -78,9 +78,13 @@ def _photo_file(spec: dict, base: Path, used: set[str], credits: list[dict]) -> 
         c = next((c for c in cands if c["n"] == pick), None)
         if not c:
             raise LookupError(f"pick {pick} not among {len(cands)} candidates for {query!r}")
+        if archive.is_used(c, used):
+            # the same photo was already shown (two shots picked it, or another search found it): never repeat it
+            print(f"[archive] pick {pick} for {query!r} is already in the video; taking the next unused photo")
+            return _photo_file({k: v for k, v in spec.items() if k != "pick"}, base, used, credits)
         if not archive.full(c):
             raise LookupError(f"pick {pick} for {query!r}: the full-size photo is too small or unavailable")
-        used.add(archive.key(c))
+        archive.mark(c, used)
     else:
         try:
             c = archive.fetch(query, used, spec.get("sources"))

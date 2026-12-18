@@ -267,6 +267,42 @@ def key(c: dict) -> str:
     return c.get("preview_file") or c["file"]
 
 
+def _same(c: dict) -> str:
+    """The photo itself, whatever search or source found it (2026-12-18 Ramappa: one Commons photo came back under two
+    searches and showed twice)."""
+    return "src:" + (c.get("source_url") or c.get("title") or key(c)).strip().lower()
+
+
+NEAR = 4   # dHash bits that may differ: only true near-copies (8 matched two different flood scenes with the same layout)
+
+
+def _dhash(c: dict) -> int | None:
+    """64-bit difference hash of the candidate's preview (cheap: a 9x8 greyscale thumbnail)."""
+    try:
+        from PIL import Image
+        p = ROOT / (c.get("preview_file") or c.get("file") or "")
+        with Image.open(p) as im:
+            g = list(im.convert("L").resize((9, 8)).getdata())
+        return sum(1 << i for i in range(64) if g[(i // 8) * 9 + i % 8] > g[(i // 8) * 9 + i % 8 + 1])
+    except Exception:  # noqa: BLE001 - no preview: rely on the name checks
+        return None
+
+
+def is_used(c: dict, used: set[str]) -> bool:
+    if key(c) in used or _same(c) in used:
+        return True
+    h = _dhash(c)
+    return h is not None and any(bin(h ^ int(u[2:], 16)).count("1") <= NEAR for u in used if u.startswith("h:"))
+
+
+def mark(c: dict, used: set[str]) -> None:
+    used.add(key(c))
+    used.add(_same(c))
+    h = _dhash(c)
+    if h is not None:
+        used.add(f"h:{h:x}")
+
+
 def full(c: dict) -> str | None:
     """Full-resolution file for a candidate: downloaded on first use, cached next to its preview.
     None if it's unavailable or too small for 1080p."""
@@ -332,8 +368,8 @@ def fetch(query: str, used: set[str] | None = None, sources: list[str] | None = 
     words = query.split()
     for q in dict.fromkeys([query, " ".join(words[:3]), " ".join(words[:2])]):
         for c in search(q, sources=sources):
-            if key(c) not in used and full(c):
-                used.add(key(c))
+            if not is_used(c, used) and full(c):
+                mark(c, used)
                 return c
     raise LookupError(f"no archive photo for {query!r}")
 
