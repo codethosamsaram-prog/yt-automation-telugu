@@ -51,6 +51,23 @@ def _asset(path: str, base: Path) -> str:
     return f"run/{dst.name}"
 
 
+FALLBACKS: list[str] = []   # every photo search in the script (set in build()): last resort for a used-up search
+
+
+def _searches(obj) -> list[str]:
+    """All "search" values anywhere in a scene/shot/inset/split structure, in order."""
+    out = []
+    if isinstance(obj, dict):
+        if isinstance(obj.get("search"), str):
+            out.append(obj["search"])
+        for v in obj.values():
+            out += _searches(v)
+    elif isinstance(obj, list):
+        for v in obj:
+            out += _searches(v)
+    return out
+
+
 def _photo_file(spec: dict, base: Path, used: set[str], credits: list[dict]) -> str:
     """A scene image: an explicit file ("image"/"src"), or an archive photo for "search" (candidate "pick", default best)."""
     if spec.get("image") or spec.get("src"):
@@ -68,11 +85,11 @@ def _photo_file(spec: dict, base: Path, used: set[str], credits: list[dict]) -> 
         try:
             c = archive.fetch(query, used, spec.get("sources"))
         except LookupError:
-            # one missing photo must not kill a 4-minute render: fall back to the video's main subject
-            if not spec.get("fallback_search"):
-                raise
+            # one missing photo must not kill a 4-minute render: fall back to the video's main subject, then to every
+            # other photo search of the video (insets and splits carry no fallback of their own; 2026-12-18 Ramappa)
             c = None
-            for q in dict.fromkeys([spec["fallback_search"], *(spec.get("fallback_more") or [])]):
+            for q in dict.fromkeys([q for q in (spec.get("fallback_search"), *(spec.get("fallback_more") or []),
+                                                 *FALLBACKS) if q]):
                 if q == query:
                     continue
                 try:
@@ -251,6 +268,7 @@ def build(script_path: Path) -> Path:
     work.mkdir(parents=True, exist_ok=True)
     sfx_bank.ensure(PUBLIC / "sfx")
     scenes, credits, used = [], [], set()
+    FALLBACKS[:] = list(dict.fromkeys(_searches(script["scenes"])))
     for i, raw in enumerate(script["scenes"]):
         s = {k: v for k, v in raw.items() if k not in ("narration", "image", "search", "pick", "sources", "fact", "fallback_search", "fallback_more", "take", "shots")}
         s.setdefault("id", f"s{i:02d}")
