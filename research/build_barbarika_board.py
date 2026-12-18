@@ -29,6 +29,7 @@ ORDER = int(sys.argv[1]) if len(sys.argv) > 1 else 6
 
 # ---------------------------------------------------------------- shared look
 BAR = ("@barbarika")
+KAMA = ("a proud Indian princess in her 20s from the north-east: sharp eyes, gold and jade jewellery, a deep purple silk saree, long black hair braided with gold")
 FIELD = ("the plain of Kurukshetra before the great war: two vast ancient Indian armies facing each other, war "
          "chariots with tall flags, elephants with armour, dust, conch shells, banners")
 COUNCIL = ("an ancient Indian war council in a huge open-sided tent of red and gold cloth near Kurukshetra: kings on "
@@ -84,6 +85,8 @@ CUR = dict(P=KINGS, S=FIELD, W=CLEAR, L=SUN, G=G_EPIC)
 
 def S(subject, moment, details, camera, P=None, Sx=None, W=None, L=None, G=None, avoid=AVOID,
       motion="zoom_in", label="", v=None, hero=False, frm=None):
+    if len(moment) < 10:
+        moment = f"the moment of {moment}"
     s = {"still": {"subject": subject, "moment": moment, "people": P or CUR["P"], "setting": Sx or CUR["S"],
                    "weather": W or CUR["W"], "light": L or CUR["L"], "camera": camera, "grade": G or CUR["G"],
                    "details": details, "avoid": avoid}, "motion": motion}
@@ -202,11 +205,10 @@ B("ఆ వీరుడి పేరు బర్బరీకుడు. రాజ
       Sx="a white marble Rajasthani temple interior", W=STILL, L=LAMP, G=G_WARM),
 ], search="Khatu Shyam temple")
 B("కానీ మీకు తెలిసిన కథ... ఆ పాత గ్రంథంలోని కథ... రెండూ ఒకటి కాదు!",
-  "Kaani meeku thelisina katha... aa paatha grantham loni katha... rendoo okati kaadhu!", 0, [
-    S("two glowing palm-leaf manuscripts side by side on a dark table, one lit warm, one lit cold",
-      "two versions of one story", "palm leaves, brass lamp, dust in the light", "top-down close shot, 50 mm lens",
-      P=NOBODY, Sx=TEXT, W=STILL, L=LAMP, G=G_MYST, label="రెండు కథలు"),
-], search="palm leaf manuscript Sanskrit")
+  "Kaani meeku thelisina katha... aa paatha grantham loni katha... rendoo okati kaadhu!", 0,
+  scene={"type": "split", "split": {"left": {"search": "Khatu Shyam temple", "label": "ప్రజల కథ"},
+                                    "right": {"search": "Skanda Purana manuscript", "label": "స్కాంద పురాణం"}}},
+  visual="split: the folk story vs the Skanda Purana", search="Khatu Shyam temple")
 B("తల తెగిన తర్వాత కూడా... అతను యుద్ధాన్ని ఎలా చూశాడు? ఏం చూశాడు?",
   "Thala thegina tharvaatha kooda... athanu yuddhaanni elaa choosaadu? Em choosaadu?", 0, [
     S("a giant stone-like warrior's head with open glowing eyes resting on a lonely hilltop, watching a battle "
@@ -361,9 +363,9 @@ B("నగరం బయట ఒక పెద్ద తోటలో... వెయ్
 ])
 B("అక్కడ ఉండేది ముర కూతురు... కామకటంకట అనే రాకుమారి.",
   "Akkada undedhi Mura koothuru... Kaamakatankata ane raakumaari.", 2, [
-    S("@kamakatankata seated on a jewelled golden swing, proud and dangerous", "the princess who killed her "
+    S("the princess Kamakatankata seated on a jewelled golden swing, proud and dangerous", "the princess who killed her "
       "suitors", "a sword resting by the swing, parrots on a golden chain", "medium shot, 50 mm lens",
-      P="@kamakatankata alone", L=LAMP, G=G_MYST),
+      P=KAMA, L=LAMP, G=G_MYST),
 ])
 B("ఆమె పెట్టిన షరతు భయంకరమైనది. ఓడిపోయిన ప్రేమికుడు ప్రాణాలు వదలాల్సిందే.",
   "Aame pettina sharathu bhayankaramainadhi. Odipoyina premikudu praanaalu vadhalaalsindhe.", 2,
@@ -386,8 +388,8 @@ B("ఘటోత్కచుడు నవ్వుతూ లోపలికి �
 ])
 B("ఆమె అంది... ఒక కథ చెప్పు. నన్ను సందేహంలో పడేస్తే నీదాన్ని అవుతాను.",
   "Aame andhi... oka katha cheppu. Nannu sandhehamlo padesthe needhaanni avuthaanu.", 2, [
-    S("@kamakatankata on her swing raising one finger in challenge", "the challenge", "the swing's golden "
-      "chain, silk curtains, an hourglass of sand", "medium close shot, 85 mm lens", P="@kamakatankata alone",
+    S("the princess Kamakatankata on her swing raising one finger in challenge", "the challenge", "the swing's golden "
+      "chain, silk curtains, an hourglass of sand", "medium close shot, 85 mm lens", P=KAMA,
       W=STILL, L=LAMP, G=G_MYST),
 ])
 B("ఘటోత్కచుడు కృష్ణుడిని తలుచుకుని... ఒక చిక్కు ప్రశ్న ఉన్న కథ చెప్పాడు.",
@@ -398,8 +400,8 @@ B("ఘటోత్కచుడు కృష్ణుడిని తలుచు
 ])
 B("ఆమె ఎంత ఆలోచించినా... ఆ ప్రశ్నకు జవాబు దొరకలేదు!",
   "Aame entha aalochinchinaa... aa prashnaku javaabu dhorakaledhu!", 2, [
-    S("@kamakatankata frozen in thought, eyes wide, one hand at her lips", "defeated by a question",
-      "the swing still, a parrot tilting its head", "close-up, 85 mm lens", P="@kamakatankata alone",
+    S("the princess Kamakatankata frozen in thought, eyes wide, one hand at her lips", "defeated by a question",
+      "the swing still, a parrot tilting its head", "close-up, 85 mm lens", P=KAMA,
       W=STILL, L=LAMP, G=G_MYST, label="ఓటమి?"),
 ])
 B("కోపంతో మాయ ప్రయోగించింది. కోట్ల రాక్షసులు, సింహాలు, పులులు బయటకు దూకాయి!",
@@ -432,20 +434,20 @@ B("ప్రశ్నలో, మాయలో, బలంలో... మూడు �
 B("ఘటోత్కచుడు అన్నాడు... రహస్య పెళ్లి వద్దు. పెద్దల అనుమతితోనే చేసుకుందాం.",
   "Ghatothkachudu annaadu... rahasya pelli vaddhu. Peddhala anumathitho ne chesukundhaam.", 2, [
     S("@ghatotkacha offering his hand to help the princess up", "a gentle turn", "lamp light, the golden hall "
-      "calm again", "medium shot, 50 mm lens", P="@ghatotkacha and @kamakatankata", W=STILL, L=LAMP,
+      "calm again", "medium shot, 50 mm lens", P="@ghatotkacha and the princess Kamakatankata", W=STILL, L=LAMP,
       G=G_WARM),
 ])
 B("మా వంశ ఆచారం ప్రకారం... భార్యే భర్తను మోసుకెళ్ళాలి అన్నాడు!",
   "Maa vamsha aachaaram prakaaram... bhaarye bharthanu mosukellaali annaadu!", 2, [
-    S("@kamakatankata laughing in surprise, hands on hips", "an unexpected custom", "the swing behind her, "
-      "parrots flying up", "medium close shot, 50 mm lens", P="@kamakatankata alone", W=STILL, L=GOLD,
+    S("the princess Kamakatankata laughing in surprise, hands on hips", "an unexpected custom", "the swing behind her, "
+      "parrots flying up", "medium close shot, 50 mm lens", P=KAMA, W=STILL, L=GOLD,
       G=G_WARM),
 ])
 B("ఆమె అతన్ని వీపు మీద మోసుకుని... ఇంద్రప్రస్థానికి ఎగిరి వచ్చింది!",
   "Aame athanni veepu meedha mosukuni... Indhraprasthaaniki egiri vacchindhi!", 2, [
     S("a princess flying through golden clouds carrying a giant on her back, a train of attendants behind",
       "the flight to Indraprastha", "silk scarves streaming, treasure chests carried by attendants, rivers below",
-      "wide aerial shot, 24 mm lens", P="@kamakatankata carrying @ghatotkacha", Sx="the sky over the Gangetic "
+      "wide aerial shot, 24 mm lens", P="the princess Kamakatankata carrying @ghatotkacha", Sx="the sky over the Gangetic "
       "plain", W=CLEAR, L=GOLD, G=G_EPIC, v=(
           "a princess rises from a golden palace with a giant warrior on her back.",
           "she flies through golden clouds, attendants carrying treasure behind her.",
@@ -458,14 +460,14 @@ B("కృష్ణుడు, పాండవుల సమక్షంలో... �
   "Krishnudu, Paandavula samakshamlo... shubha muhoorthaana vaalla pelli jarigindhi.", 2, [
     S("an ancient royal wedding: a sacred fire, garlands, a giant groom and a princess bride", "the wedding",
       "marigolds, a decorated canopy, gifts of gold", "wide shot, 35 mm lens", P="@ghatotkacha, "
-      "@kamakatankata and royal guests in silk", Sx="the royal palace of Indraprastha", W=STILL, L=GOLD,
+      "the princess Kamakatankata and royal guests in silk", Sx="the royal palace of Indraprastha", W=STILL, L=GOLD,
       G=G_WARM),
     P("Indian wedding miniature painting", "pan_left"),
 ])
 B("కొంత కాలానికి వాళ్ళకు ఒక కొడుకు పుట్టాడు... ఉదయించే సూర్యుడిలాంటి కాంతితో.",
   "Kontha kaalaaniki vaallaku oka koduku puttaadu... udhayinche sooryudilaanti kaanthitho.", 2, [
     S("a newborn glowing like the rising sun in a forest palace", "the birth", "golden light pouring out, the "
-      "parents amazed", "wide shot, 35 mm lens", P="@ghatotkacha and @kamakatankata", Sx="a wooden forest "
+      "parents amazed", "wide shot, 35 mm lens", P="@ghatotkacha and the princess Kamakatankata", Sx="a wooden forest "
       "palace in the woods of Hidimba", W=STILL, L=DIVINE, G=G_EPIC),
 ])
 B("పుట్టిన వెంటనే పెరిగిపోయాడు! ఒక్క క్షణంలో యువకుడు అయిపోయాడు!",
@@ -679,7 +681,7 @@ B("బర్బరీకుడు భీముడిని పైకెత్త
   "Barbareekudu Bheemudini paikeththi... samudhramloki visireyadaaniki theesukellaadu!", 4, [
     S(f"{BAR} carrying @bhima over his head towards stormy waves", "about to throw him into the sea",
       "crashing surf, wind, wet sand", "wide low angle, 24 mm lens", P=f"{BAR} and @bhima", Sx=SEA, W=STORM,
-      L=DRAMA, G=G_RED, hero=True, v=(
+      L=DRAMA, G=G_RED, v=(
           "a giant young warrior lifts an exhausted giant high above his head.",
           "he strides across the wet sand towards crashing waves.",
           "he stops at the edge of the surf, arms raised, as lightning flashes.",
@@ -889,11 +891,6 @@ B("బర్బరీకుడు అన్నాడు... చూశారా? �
       "behind, red specks glowing on distant armies", "medium low shot, 35 mm lens", Sx=FIELD, W=DUST, L=GOLD,
       G=G_RED),
 ])
-B("అందరూ ఆశ్చర్యంతో... భళా, భళా! అని పొగిడారు.",
-  "Andharoo aashcharyamtho... bhalaa, bhalaa! ani pogidaaru.", 5, [
-    S("ancient kings applauding with raised hands in a war tent", "praise", "smiles, raised arms, lamps",
-      "wide shot, 35 mm lens", G=G_WARM),
-])
 B("ఆ మాట పూర్తి కాకముందే... కృష్ణుడు కోపంతో తన పదునైన చక్రాన్ని వదిలాడు!",
   "Aa maata poorthi kaakamundhe... Krishnudu kopamtho thana padhunaina chakraanni vadhilaadu!", 5, [
     S("a blazing golden discus spinning off a divine finger across a war tent", "the strike",
@@ -906,11 +903,6 @@ B("ఆ మాట పూర్తి కాకముందే... కృష్ణ�
           "light and motion only; no blood, no wound shown",
           "a rising metallic whine, a sharp ring, sudden silence")),
 ], reveal=True, search="Sudarshana chakra")
-B("బర్బరీకుడి తల... నేల మీద పడింది.",
-  "Barbareekudi thala... nela meedha padindhi.", 5, [
-    S("an overturned golden crown rolling on a carpet in a silent war tent", "the fall", "a brass lamp knocked "
-      "over, smoke, no body shown", "low close shot, 35 mm lens", P=NOBODY, W=STILL, L=DRAMA, G=G_MYST),
-])
 B("రాజులందరూ భయపడ్డారు. ఇదేంటి? బర్బరీకుడిని ఎందుకు చంపావు? అని అడిగారు.",
   "Raajulandharoo bhayapaddaaru. Idhenti? Barbareekudini endhuku champaavu? ani adigaaru.", 5, [
     S("shocked kings staring at a calm divine figure in a war tent", "why?", "wide eyes, open mouths, lamp "
@@ -963,8 +955,8 @@ B("యుద్ధం మొదలయ్యే ముందే... కృష్�
       "red lightning, clouds swirling", "medium wide shot, 35 mm lens", P="a yaksha lord: golden skin, "
       "jewelled crown", L=DRAMA, G=G_RED),
 ], reveal=True)
-B("ఆ యక్షుడే బర్బరీకుడు! అదే గొప్ప మాట... అదే లాంటి సభలో... మళ్ళీ అన్నాడు!",
-  "Aa yakshude Barbareekudu! Adhe goppa maata... adhe laanti sabhalo... malli annaadu!", 6, [
+B("ఆ యక్షుడే బర్బరీకుడు! అవే గొప్పలు... మళ్ళీ పెద్దల సభలోనే చెప్పాడు!",
+  "Aa yakshude Barbareekudu! Ave goppalu... malli peddhala sabhalone cheppaadu!", 6, [
     S("a golden yaksha's silhouette dissolving into the face of a young giant warrior", "the twist",
       "two faces overlapping in light", "close-up, 85 mm lens", P=f"a yaksha lord fading into {BAR}",
       Sx=COUNCIL, L=DIVINE, G=G_MYST, label="అతనే!"),
@@ -1126,6 +1118,30 @@ B("పురాణాలు దాచిన ఇలాంటి అసలు క�
       L="starlight and warm lamp glow", G="deep blue night with warm lights", motion="zoom_out"),
 ])
 
+
+# more real archive photos (owner 2026-12-18: ~40% real): a second, real shot on AI-only beats (never a real person)
+PHOTO2 = {
+    "తల తెగిన తర్వాత": "Kurukshetra Jyotisar", "ఆ తల చివరికి": "Kurukshetra sunset",
+    "ఆ కథ ప్రకారం": "Shiva painting Metropolitan Museum", "బర్బరీకుడు సంతోషంగా": "Krishna painting Cleveland Museum",
+    "ఆ తలను కొండపై": "Khatu Shyam temple", "కానీ ఇక్కడే మొదటి": "Vyasa painting",
+    "ఆ అంజనపర్వుడిని": "Mahabharata battle painting", "అందులో మాహేశ్వర": "palm leaf manuscript",
+    "కృష్ణుడి సలహాతో": "Kamakhya temple Guwahati", "నగరం బయట": "Indian palace miniature painting",
+    "ఆమె అంది": "Indian princess miniature painting", "కోపంతో మాయ": "Indian demon painting museum",
+    "కొంత కాలానికి": "sunrise forest India", "నేను భీముడి": "Dwarka Gujarat coast",
+    "గుప్తక్షేత్రంలో మూడేళ్ళు": "goddess shrine Gujarat", "అతని పూజకు": "yajna fire ritual",
+    "విజయుడు సంతోషంతో": "Gulf of Khambhat", "పుట్టినప్పటి": "Gujarat coast temple",
+    "బాగా దాహం": "stepwell kund Gujarat", "అంతే": "Indian wrestling sculpture",
+    "సముద్రంలోకి": "Gulf of Khambhat waves", "దుర్యోధనుడు": "Mahabharata manuscript illustration",
+    "అప్పుడు రాజుల": "Mahabharata painting court", "బాణం వదిలాడు": "Kurukshetra battle painting",
+    "రాజులందరూ": "Krishna painting Met Museum", "పూర్వం భూదేవి": "Vishnu painting museum",
+    "ఆ యక్షుడే": "Yaksha sculpture museum", "కృష్ణుడు ఆ తలను": "Kurukshetra Jyotisar",
+    "భీముడు సిగ్గుపడ్డాడు": "Pandavas painting", "పురాణంలో భస్మం": "Khatu Shyam temple",
+}
+for pre, q in PHOTO2.items():
+    b = next(x for x in beats if x["narration"].startswith(pre))
+    if b.get("shots") and len(b["shots"]) < 2:
+        b["shots"].append(P(q, "pan_left"))
+
 # ---------------------------------------------------------------- proof table
 SK = "https://archive.org/details/the-skanda-purana-part-2-ancient-indian-tradition-and-mythology"
 WL = "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc{}.html"
@@ -1152,7 +1168,7 @@ claims = [
       "23. All of you stand by along with Arjuna and Kesava. Within one Muhurta I shall despatch everyone beginning "
       "with Bhisma to the abode of Yama."),
     C("In the Skanda Purana, Krishna cuts off Barbarika's head with his sharp discus while Barbarika is speaking.",
-      ["కానీ యుద్ధం", "ఆ మాట పూర్తి", "బర్బరీకుడి తల"], "fact", [SK, W66],
+      ["కానీ యుద్ధం", "ఆ మాట పూర్తి"], "fact", [SK, W66],
       "48. The infuriated son of Vasudeva cut off his head even as he was saying thus, by means of his sharp discus. "
       "It fell down."),
     C("Popular legend: Barbarika, Bhima's grandson, got three arrows from Shiva and a bow from Agni; Krishna asked "
@@ -1251,7 +1267,7 @@ claims = [
       "of Salya ... on the sole of the foot of Krsna ... But the ash did not touch the Pandavas, Krpa and Asvatthama."),
     C("Skanda Purana: everyone praises Barbarika; after the beheading the kings ask why, the Pandavas weep and "
       "Ghatotkacha swoons; fourteen goddesses appear and Chandika explains.",
-      ["బర్బరీకుడు అన్నాడు... చూశారా", "అందరూ ఆశ్చర్యంతో", "రాజులందరూ", "పాండవులు కన్నీళ్ళు", "అప్పుడు పద్నాలుగు"],
+      ["బర్బరీకుడు అన్నాడు... చూశారా", "రాజులందరూ", "పాండవులు కన్నీళ్ళు", "అప్పుడు పద్నాలుగు"],
       "fact", [SK, W66],
       "50. They said: \"What is this? Why was Barbarika killed?\" The Pandavas shed tears along with the kings. 51. "
       "... Ghatotkaca swooned and fell over his son."),
@@ -1343,8 +1359,6 @@ board = {
                      "huge bow and quivers on his back",
         "ghatotkacha": "a gigantic Indian warrior in his 30s: dark skin, bald head with a small top-knot, fierce "
                        "kind eyes, thick moustache, gold armour plates over a black dhoti, heavy gold necklaces",
-        "kamakatankata": "a proud Indian princess in her 20s from the north-east: sharp eyes, gold and jade "
-                         "jewellery, a deep purple silk saree, long black hair braided with gold",
         "bhima": "a massive muscular Indian prince in his 40s: dark skin, thick black beard, curly hair tied up, "
                  "plain ochre dhoti, gold armlets, a heavy mace",
     },
