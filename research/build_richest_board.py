@@ -505,15 +505,14 @@ B("ముందు చక్రవర్తి అనస్టేషియస్
       P="an old Byzantine treasury official, seen from behind", Sx=BASIL, L=LAMP, G=G_GOLD),
 ])
 B("రహస్య చరిత్రలో ప్రొకోపియస్ రాశాడు... జస్టీనియన్ ఆ బంగారమంతా ఖర్చు చేసేశాడని!",
-  "Rahasya charithralo Procopius raasaadu... Justinian aa bangaaramanthaa kharchu chesesaadani!", 2, [
-    S("the same treasury vault now empty, a single coin rolling across the floor", "all spent",
-      "empty chests with open lids, dust, a torch", "wide shot, 24 mm lens", P=NOBODY, Sx=BASIL, L=LAMP,
-      G=G_MYST, label="ఖాళీ!", v=(
-          "a vault stands full of gold chests.",
-          "the chests empty one by one in a time-lapse until the room is bare.",
-          "a single coin rolls across the floor and falls.",
-          "static wide time-lapse", "only the gold disappears; the room stays", "echo, a rolling coin")),
-], reveal=True)
+  "Rahasya charithralo Procopius raasaadu... Justinian aa bangaaramanthaa kharchu chesesaadani!", 2,
+  scene=DOC("The Secret History", "Procopius, Secret History (Fordham Medieval Sourcebook)", "NOTHING WAS LEFT",
+            ["For the treasurers and those in charge of the other imperial properties had been able, during "
+             "Anastasius's rule of more than twenty-seven years over the Romans, easily to accumulate 3,200 gold "
+             "centenaries; and of all these nothing at all was left, for it had been squandered by this man while "
+             "Justin still lived"],
+            ["of all these nothing at all was left"]),
+  visual="document: Procopius on Justinian spending Anastasius' gold", search="Justinian", reveal=True)
 B("ఆ ఖర్చుతో కట్టిన ఒక అద్భుతం ఈ రోజుకీ నిలబడే ఉంది... హాగియా సోఫియా!",
   "Aa kharchutho kattina oka adbhutham ee rojukee nilabade undhi... Hagia Sophia!", 2, [
     PHC("Hagia Sophia interior", 4, "the giant dome of Hagia Sophia from below",
@@ -526,6 +525,7 @@ B("ఆ ఖర్చుతో కట్టిన ఒక అద్భుతం ఈ
 ], search="Hagia Sophia interior")
 B("ఐదు వందల ముప్పై ఏడులో పూర్తయిన గుడి. ఐదేళ్లలోనే కట్టేశారు.",
   "Aidhu vandhala muppai edulo poorthaina gudi. Aidhellalone kattesaaru.", 2, [
+    PH("Hagia Sophia interior", 2, "zoom_out"),
     S("thousands of builders raising the great dome of Hagia Sophia on timber scaffolds", "the dome rising",
       "brick courses, timber cranes, ropes, mosaic workers", "wide low angle, 20 mm lens",
       P="6th-century Byzantine builders in tunics, at a distance", L=GOLD, G=G_EPIC),
@@ -733,6 +733,7 @@ B("ఆయన కట్టించింది అంకోర్ వాట్. 
 B("ప్రపంచంలోనే అతిపెద్ద మత కట్టడాల్లో ఒకటి... గోడలపై మన పురాణ కథలు.",
   "Prapanchamlone athipedda matha kattadaallo okati... godalapai mana puraana kathalu.", 3, [
     PH("Angkor Wat", 8, "pan_left"),
+    PH("Angkor Wat", 7, "zoom_in"),
 ], search="Angkor Wat")
 CUR.update(P=MONGOL, S=KHAN, W=CLEAR, L=GOLD, G=G_EPIC)
 B("పదమూడో శతాబ్దం. చైనాను ఏలిన మంగోల్ చక్రవర్తి... కుబ్లాయ్ ఖాన్.",
@@ -763,11 +764,13 @@ B("మార్కో పోలో ఆశ్చర్యపోయాడు... �
           "slow tracking shot", "realistic paper and water handling", "water, stamping thuds, murmur")),
 ], search="Yuan dynasty banknote")
 B("కాగితం డబ్బు! అందుకే... ఖాన్ దగ్గర రసవాద రహస్యం ఉందని రాశాడు పోలో.",
-  "Kaagitham dabbu! Andhuke... Khan dhaggara rasavaadha rahasyam undhani raasaadu Polo.", 3, [
-    S("a single paper banknote glowing gold in a dark room as if turning into gold", "the secret of alchemy",
-      "the note's red seals, sparks of gold light", "macro shot, 100 mm lens", P=NOBODY, L="magical gold glow",
-      G=G_MYST, label="రసవాదం?"),
-], reveal=True)
+  "Kaagitham dabbu! Andhuke... Khan dhaggara rasavaadha rahasyam undhani raasaadu Polo.", 3,
+  scene=DOC("The Book of Ser Marco Polo, Book II", "Marco Polo, tr. H. Yule (archive.org)", "THE SECRET OF ALCHEMY",
+            ["The Emperor's Mint then is in this same City of Cambaluc, and the way it is wrought is such that you "
+             "might say he hath the Secret of Alchemy in perfection, and you would be right!",
+             "He makes them take of the bark of a certain tree, in fact of the Mulberry Tree"],
+            ["he hath the Secret of Alchemy in perfection"]),
+  visual="document: Marco Polo on Kublai Khan's paper money", search="Yuan dynasty banknote", reveal=True)
 
 # ================================================================ 4 14th-16th CENTURY
 CUR.update(P=CARAVAN, S=MALI, W=DESERT, L=GOLD, G=G_GOLD)
@@ -854,6 +857,7 @@ B("పద్నాలుగు వందల నలభై మూడులో... �
   "Padhnaalugu vandhala nalabhai moodulo... Parshiyaa raayabaari Abdur Razzaq ikkadiki vacchaadu.", 4, [
     S("a Persian envoy on horseback arriving at a great stone city gate, guards saluting", "the envoy arrives",
       "his retinue with gifts, the gate's carved pillars", "wide shot from behind, 28 mm lens", L=GOLD),
+    PH("Vittala Temple Hampi", 2, "zoom_in"),
 ], search="Hampi")
 B("ఆయన రాశాడు... ఇలాంటి నగరాన్ని కన్ను ఎప్పుడూ చూడలేదు! ఏడు కోటలు, ఒకదాని లోపల ఒకటి.",
   "Aayana raasaadu... ilaanti nagaraanni kannu eppudoo choodaledhu! Edu kotalu, okadhaani lopala okati.", 4,
@@ -875,12 +879,13 @@ B("రాజభవనంలో... గుంటల్లాంటి గదుల
           "the glow reflects up onto the stone walls.",
           "slow overhead crane", "the gold is solid and still; only light moves", "torch crackle, low choir")),
 ], reveal=True)
-B("బజార్లో పనివాళ్లు కూడా... ముత్యాలు, రత్నాల ఉంగరాలు పెట్టుకునేవారట.",
-  "Bajaarlo panivaallu kooda... muthyaalu, rathnaala ungaraalu pettukunevaarata.", 4, [
+B("బజార్లో పనివాళ్లు కూడా... ముత్యాలు, రత్నాల ఉంగరాలు పెట్టుకునేవారట. అంత సంపన్నమైన నగరం అది!",
+  "Bajaarlo panivaallu kooda... muthyaalu, rathnaala ungaraalu pettukunevaarata. Antha sampannamaina nagaram adhi!", 4, [
     S("bazaar artisans in a Vijayanagara street wearing pearl earrings and jewelled rings while they work",
       "even workers wore jewels", "a potter, a weaver and a blacksmith, pearls on their ears",
       "medium shot, 35 mm lens", P="15th-century Karnataka artisans in white dhotis with pearl earrings",
       L=GOLD),
+    PH("Vittala Temple Hampi", 3, "pan_right"),
 ], search="Hampi bazaar")
 CUR.update(P=BANKERS, S=AUGS, W="grey European sky", L=LAMP, G=G_GOLD)
 B("పదహారో శతాబ్దం. జర్మనీలో ఒక వ్యాపారి... యాకోబ్ ఫుగ్గర్.",

@@ -1169,7 +1169,15 @@
       "details": "campfires, raised spears, an empty pay chest tipped over",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "clip": {
+      "t0": "angry soldiers gather around an empty pay chest at dusk.",
+      "t1": "they raise spears and shout toward a tent.",
+      "t2": "the tent flap blows open in the wind; it is empty.",
+      "camera": "handheld push in",
+      "physics": "fire and cloth move in the wind; realistic crowd",
+      "sound": "shouting, wind, a war horn"
+     }
     }
    ]
   },
@@ -1194,15 +1202,7 @@
       "details": "a glowing crucible, sparks, coin moulds, a pile of shiny coins turning dull",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "melted silver glows in a crucible.",
-      "t1": "a worker pours red molten copper into it; the silver turns dull and reddish.",
-      "t2": "the mix is poured into coin moulds.",
-      "camera": "static close-up",
-      "physics": "real molten-metal flow and sparks",
-      "sound": "furnace roar, hiss, hammer"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1560,28 +1560,24 @@
    "narration": "రహస్య చరిత్రలో ప్రొకోపియస్ రాశాడు... జస్టీనియన్ ఆ బంగారమంతా ఖర్చు చేసేశాడని!",
    "narration_roman": "Rahasya charithralo Procopius raasaadu... Justinian aa bangaaramanthaa kharchu chesesaadani!",
    "chapter": 2,
-   "search": "gold coins treasure",
+   "search": "Justinian",
    "visual_type": "ai_image",
-   "visual": "the same treasury vault now empty, a single coin rolling across the floor",
+   "visual": "document: Procopius on Justinian spending Anastasius' gold",
    "reveal": true,
-   "shots": [
-    {
-     "still": {
-      "subject": "the same treasury vault now empty, a single coin rolling across the floor",
-      "moment": "all spent, as the narration says",
-      "people": "no people visible",
-      "setting": "an 11th-century Byzantine imperial treasury under the Great Palace of Constantinople: stone vaults, iron-bound chests overflowing with gold coins, purple silk",
-      "weather": "clear weather, deep blue sky",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "wide shot, 24 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "empty chests with open lids, dust, a torch",
-      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
-     },
-     "motion": "zoom_in",
-     "label": "ఖాళీ!"
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "The Secret History",
+     "source": "Procopius, Secret History (Fordham Medieval Sourcebook)",
+     "headline": "NOTHING WAS LEFT",
+     "paragraphs": [
+      "For the treasurers and those in charge of the other imperial properties had been able, during Anastasius's rule of more than twenty-seven years over the Romans, easily to accumulate 3,200 gold centenaries; and of all these nothing at all was left, for it had been squandered by this man while Justin still lived"
+     ],
+     "highlight": [
+      "of all these nothing at all was left"
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "ఆ ఖర్చుతో కట్టిన ఒక అద్భుతం ఈ రోజుకీ నిలబడే ఉంది... హాగియా సోఫియా!",
@@ -1625,8 +1621,13 @@
    "chapter": 2,
    "search": "Hagia Sophia",
    "visual_type": "ai_image",
-   "visual": "thousands of builders raising the great dome of Hagia Sophia on timber scaffolds",
+   "visual": "Hagia Sophia",
    "shots": [
+    {
+     "search": "Hagia Sophia interior",
+     "pick": 2,
+     "motion": "zoom_out"
+    },
     {
      "still": {
       "subject": "thousands of builders raising the great dome of Hagia Sophia on timber scaffolds",
@@ -1716,15 +1717,7 @@
       "details": "two rivers of different colours meeting, flags, smoke, crowds",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "two rivers of different colours meet beside a vast camp of pavilions.",
-      "t1": "the camera glides over flags and crowds gathering on the sand.",
-      "t2": "conch smoke rises as the assembly begins.",
-      "camera": "slow aerial glide",
-      "physics": "rivers flow, flags wave; crowd moves naturally",
-      "sound": "conch shells, crowd, river"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1836,7 +1829,15 @@
       "details": "circular walls, green domes, boats with silk bales",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "clip": {
+      "t0": "the round walled city of Baghdad lies beside the Tigris at golden hour.",
+      "t1": "boats drift on the river as the camera glides toward the domes.",
+      "t2": "a palace gate opens in the distance.",
+      "camera": "slow aerial glide",
+      "physics": "water and boats move naturally",
+      "sound": "river, call of traders, an oud"
+     }
     }
    ]
   },
@@ -1922,15 +1923,7 @@
       "details": "a lateen sail, spice sacks, the Konkan coast's green hills",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "an Arab trading dhow sails along a green coast.",
-      "t1": "a merchant on deck writes quickly in his notebook.",
-      "t2": "he looks up at the coastline as gulls pass.",
-      "camera": "slow dolly in",
-      "physics": "sea and sail move naturally",
-      "sound": "waves, gulls, wind"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1993,7 +1986,15 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "బల్హారా"
+     "label": "బల్హారా",
+     "clip": {
+      "t0": "a stone city gate stands under a bright sky.",
+      "t1": "armoured war elephants and cavalry march through it in a long parade.",
+      "t2": "a royal parasol appears far behind them.",
+      "camera": "low tracking shot",
+      "physics": "heavy elephants move heavily, dust rises",
+      "sound": "drums, trumpets, hooves"
+     }
     }
    ]
   },
@@ -2043,15 +2044,7 @@
       "details": "brass lamps, flower garlands, conch blowers",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "priests raise a gold crown in a lamp-lit stone hall.",
-      "t1": "they lower it onto the king's head as conches are blown.",
-      "t2": "flower petals fall around him.",
-      "camera": "slow push in from behind",
-      "physics": "petals fall softly; the king's face never shown",
-      "sound": "conch shells, nadaswaram, chanting"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2077,7 +2070,16 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "1010"
+     "label": "1010",
+     "clip": {
+      "t0": "the granite tower of the great temple glows in golden light.",
+      "t1": "the camera rises slowly up the carved tiers toward the top.",
+      "t2": "birds circle the dome-shaped top stone.",
+      "camera": "slow crane up",
+      "physics": "the temple stays solid; birds and light move",
+      "sound": "temple bells, nadaswaram"
+     },
+     "clip_from": "still"
     }
    ]
   },
@@ -2296,6 +2298,11 @@
      "search": "Angkor Wat",
      "pick": 8,
      "motion": "pan_left"
+    },
+    {
+     "search": "Angkor Wat",
+     "pick": 7,
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2386,28 +2393,25 @@
    "narration": "కాగితం డబ్బు! అందుకే... ఖాన్ దగ్గర రసవాద రహస్యం ఉందని రాశాడు పోలో.",
    "narration_roman": "Kaagitham dabbu! Andhuke... Khan dhaggara rasavaadha rahasyam undhani raasaadu Polo.",
    "chapter": 3,
-   "search": "gold coins treasure",
+   "search": "Yuan dynasty banknote",
    "visual_type": "ai_image",
-   "visual": "a single paper banknote glowing gold in a dark room as if turning into gold",
+   "visual": "document: Marco Polo on Kublai Khan's paper money",
    "reveal": true,
-   "shots": [
-    {
-     "still": {
-      "subject": "a single paper banknote glowing gold in a dark room as if turning into gold",
-      "moment": "the secret of alchemy",
-      "people": "no people visible",
-      "setting": "13th-century Khanbaliq (Beijing) under the Mongol Yuan court: grand halls, red pillars, Mongol guards, a mint where paper notes are cut from mulberry bark",
-      "weather": "clear weather, deep blue sky",
-      "light": "magical gold glow",
-      "camera": "macro shot, 100 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "the note's red seals, sparks of gold light",
-      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
-     },
-     "motion": "zoom_in",
-     "label": "రసవాదం?"
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "The Book of Ser Marco Polo, Book II",
+     "source": "Marco Polo, tr. H. Yule (archive.org)",
+     "headline": "THE SECRET OF ALCHEMY",
+     "paragraphs": [
+      "The Emperor's Mint then is in this same City of Cambaluc, and the way it is wrought is such that you might say he hath the Secret of Alchemy in perfection, and you would be right!",
+      "He makes them take of the bark of a certain tree, in fact of the Mulberry Tree"
+     ],
+     "highlight": [
+      "he hath the Secret of Alchemy in perfection"
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "పద్నాలుగో శతాబ్దం. ఇప్పుడు... మొదట్లో చెప్పిన ఆ రాజు.",
@@ -2736,6 +2740,11 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "Vittala Temple Hampi",
+     "pick": 2,
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2792,8 +2801,8 @@
    ]
   },
   {
-   "narration": "బజార్లో పనివాళ్లు కూడా... ముత్యాలు, రత్నాల ఉంగరాలు పెట్టుకునేవారట.",
-   "narration_roman": "Bajaarlo panivaallu kooda... muthyaalu, rathnaala ungaraalu pettukunevaarata.",
+   "narration": "బజార్లో పనివాళ్లు కూడా... ముత్యాలు, రత్నాల ఉంగరాలు పెట్టుకునేవారట. అంత సంపన్నమైన నగరం అది!",
+   "narration_roman": "Bajaarlo panivaallu kooda... muthyaalu, rathnaala ungaraalu pettukunevaarata. Antha sampannamaina nagaram adhi!",
    "chapter": 4,
    "search": "Hampi bazaar",
    "visual_type": "ai_image",
@@ -2813,6 +2822,11 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "Vittala Temple Hampi",
+     "pick": 3,
+     "motion": "pan_right"
     }
    ]
   },
@@ -3044,15 +3058,7 @@
       "details": "torches, smoke, an empty platform left behind",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "torches light a marble hall at night.",
-      "t1": "soldiers lift the jewelled throne on poles and carry it out.",
-      "t2": "the empty platform remains in the smoke.",
-      "camera": "static wide shot",
-      "physics": "heavy throne moves heavily; smoke drifts",
-      "sound": "footsteps, torches, a war drum"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -3077,7 +3083,15 @@
       "details": "chests of rupees, clerks with ledgers, the river",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "clip": {
+      "t0": "a riverside mansion glows at golden hour.",
+      "t1": "boats unload chests; clerks carry them inside.",
+      "t2": "a ledger opens on a low desk, full of numbers.",
+      "camera": "slow dolly in",
+      "physics": "boats and people move naturally",
+      "sound": "river, oars, coins"
+     }
     }
    ]
   },
