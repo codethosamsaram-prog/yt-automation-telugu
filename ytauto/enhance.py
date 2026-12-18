@@ -81,6 +81,7 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
         return 0
     used = set()
     pool = _pool(board, used, log)
+    pool = [x for x in pool if (x[0], x[1]) not in board.get("_enhance_used", set())]
     cands = [i for i, b in enumerate(beats)
              if not b.get("scene") and len(b.get("shots") or []) == 1 and len(b["narration"]) >= MIN_CHARS
              and not b["shots"][0].get("search") and not b["shots"][0].get("hero")]
@@ -123,12 +124,42 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
     return len(added)
 
 
+def proof_inset(board: dict[str, Any], log=None, dry: bool = False) -> bool:
+    """critic T5: real proof on screen before 0:25. If beats 0-3 have no document scene and no inset, the first AI shot
+    of beat 1 (or 2) gets a real Commons photo of the place as an evidence inset (no caption: owner rule 5)."""
+    beats = board["beats"][:4]
+    if any((b.get("scene") or {}).get("type") == "document" or any(sh.get("inset") for sh in b.get("shots") or [])
+           for b in beats):
+        return False
+    pool = _pool(board, set(), log)
+    if not pool:
+        return False
+    for i in (1, 2, 3):
+        if i < len(beats) and beats[i].get("shots") and not beats[i]["shots"][0].get("search"):
+            q, pick, title = pool[0]
+            if not dry:
+                beats[i]["shots"][0]["inset"] = {"search": q, "pick": pick, "sources": SOURCES}
+            board.setdefault("_enhance_used", set()).add((q, pick))
+            if log:
+                log.event("enhance", f"proof inset on beat {i}: {title}")
+            if dry:
+                print(f"proof inset beat {i}: {title}")
+            return True
+    return False
+
+
 def apply(board: dict[str, Any], log=None) -> dict[str, Any]:
+    try:
+        proof_inset(board, log)
+    except Exception as exc:  # noqa: BLE001
+        if log:
+            log.event("enhance", f"proof inset skipped: {type(exc).__name__} {exc}")
     try:
         real_photos(board, log)
     except Exception as exc:  # noqa: BLE001 - an enhancement must never stop a render
         if log:
             log.event("enhance", f"real photos skipped: {type(exc).__name__} {exc}")
+    board.pop("_enhance_used", None)   # storyboard.built.json is json-dumped
     return board
 
 
@@ -138,4 +169,5 @@ if __name__ == "__main__":
     from pathlib import Path
     from . import writer
     b = writer.load(Path(sys.argv[1]), None, check_history=False)
+    proof_inset(b, dry=True)
     print("added", real_photos(b, dry=True))
