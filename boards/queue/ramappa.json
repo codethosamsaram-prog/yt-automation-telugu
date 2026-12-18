@@ -89,6 +89,30 @@
   {
    "title": "Triveni Journal: the Ramappa temple bracket figures",
    "url": "https://de.wisdomlib.org/history/compilation/triveni-journal/d/doc72803.html"
+  },
+  {
+   "title": "ASI: Rudreshwara (Ramappa) Temple, UNESCO nomination dossier, ch. 2 (archive.org)",
+   "url": "https://archive.org/details/kakatiya-rudreshwara-temple"
+  },
+  {
+   "title": "Inscriptions at Palampet and Uparpalli, Hyderabad Archaeological Series 3 (1919, archive.org)",
+   "url": "https://archive.org/details/dli.csl.8681"
+  },
+  {
+   "title": "PIB: India gets its 39th World Heritage Site, Rudreswara (Ramappa) Temple",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1738864"
+  },
+  {
+   "title": "BBC: Ramappa temple, the Indian shrine that is now a World Heritage site",
+   "url": "https://www.bbc.com/news/world-asia-india-58255574"
+  },
+  {
+   "title": "LiveHistoryIndia: Ramappa Temple, Legacy of the Kakatiyas",
+   "url": "https://livehistoryindia.com/story/monuments/ramappa-temple-legacy-of-the-kakatiyas"
+  },
+  {
+   "title": "Haig, Historic Landmarks of the Deccan (1907), ch. 4 (Wikisource)",
+   "url": "https://en.wikisource.org/wiki/Historic_Landmarks_of_the_Deccan/Chapter_4"
   }
  ],
  "music_mood": "temple",
@@ -455,6 +479,120 @@
    ]
   },
   {
+   "narration": "గణపతి దేవుడి కాలంలోనే... తెలుగు నేల మొత్తం మొదటిసారి ఒకే పాలన కిందకు వచ్చింది.",
+   "narration_roman": "Ganapathi Devudi kaalamlone... Telugu nela mottham modatisaari oke paalana kindaku vachchindi.",
+   "chapter": 1,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "King Ganapati Deva on his throne receiving tribute from many regions",
+   "shots": [
+    {
+     "still": {
+      "subject": "a 13th-century Kakatiya king on a carved stone throne receiving envoys from many regions",
+      "moment": "envoys bowing and laying gifts before him",
+      "people": "King Ganapati Deva in his 50s: gold crown, pearl necklaces, silk dhoti, vibhuti on the forehead; envoys in turbans and dhotis",
+      "setting": "the 13th-century Kakatiya royal court at Warangal: carved stone pillars, silk canopies, brass oil lamps, a raised throne platform, a great stone gateway (torana) visible outside",
+      "weather": "still air indoors",
+      "light": "warm golden oil-lamp light only, deep shadows",
+      "camera": "wide shot from the hall floor, 28 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "brass plates of gold coins, rolled palm-leaf letters, war elephants seen outside",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "ఆయన రాజ్యం ఓరుగల్లు నుంచి... తూర్పున సముద్ర తీరం దాకా విస్తరించింది.",
+   "narration_roman": "Aayana raajyam Orugallu nunchi... thoorpuna samudra theeram daakaa vistharinchindi.",
+   "chapter": 1,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "map: the Kakatiya kingdom from Warangal to the coast",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        79.5941,
+        17.9689
+       ],
+       "label": "ఓరుగల్లు",
+       "at": 0.8
+      },
+      {
+       "lonlat": [
+        79.943,
+        18.2593
+       ],
+       "label": "పాలంపేట",
+       "at": 1.8
+      },
+      {
+       "lonlat": [
+        81.1348,
+        16.1817
+       ],
+       "label": "సముద్ర తీరం",
+       "at": 3.4
+      }
+     ],
+     "routes": [
+      {
+       "from": [
+        79.5941,
+        17.9689
+       ],
+       "to": [
+        81.1348,
+        16.1817
+       ],
+       "at": 3.6,
+       "color": "#F59E0B",
+       "dashed": true
+      }
+     ],
+     "focus": [
+      [
+       78.8,
+       15.7
+      ],
+      [
+       81.8,
+       18.7
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఓరుగల్లు కోట లోపలి రాతి గోడను... పెద్ద పెద్ద బండలతో మళ్లీ కట్టించింది కూడా ఆయనే.",
+   "narration_roman": "Orugallu kota lopali raathi godanu... pedda pedda bandalatho malli kattinchindi kooda aayane.",
+   "chapter": 1,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "huge granite blocks being set into the inner wall of Warangal fort",
+   "shots": [
+    {
+     "still": {
+      "subject": "masons levering an enormous dressed granite block into place on a massive fort wall",
+      "moment": "the block sliding into its slot",
+      "people": "13th-century Telugu stonemasons: lean bare-chested men in knee-length off-white dhotis and cloth turbans, iron chisels and wooden mallets",
+      "setting": "the inner stone wall of 13th-century Warangal fort under construction: huge dressed grey granite blocks laid without mortar, earthen ramps, timber scaffolds",
+      "weather": "hot dry haze, pale sky",
+      "light": "warm late-afternoon sunlight, crisp long shadows",
+      "camera": "low-angle wide shot, 24 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "ropes, wooden levers, earthen ramps, the wall curving away into the distance",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
    "narration": "ఈ గణపతి దేవుడి కూతురే... తర్వాత రాజ్యాన్ని ఏలిన వీరనారి రుద్రమదేవి.",
    "narration_roman": "Ee Ganapathi Devudi koothure... tharvaatha raajyaanni elina veeranaari Rudhramadhevi.",
    "chapter": 1,
@@ -540,6 +678,31 @@
    ]
   },
   {
+   "narration": "ఇక్కడ అంతకు ముందే ఒక పాత గుడి ఉండేదని... అది శిథిలమైపోయిందని చరిత్రకారులు అంటారు.",
+   "narration_roman": "Ikkada anthaku mundhe oka paatha gudi undedani... adi shithilamaipoyindani charithrakaarulu antaaru.",
+   "chapter": 1,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "the ruins of an older small shrine overgrown with grass",
+   "shots": [
+    {
+     "still": {
+      "subject": "the tumbled stones of a small, older ruined shrine overgrown with grass and thorn bushes",
+      "moment": "a general looks at the ruins, deciding to build anew",
+      "people": "a Kakatiya army general in his 40s (red turban with a gold band, quilted cotton armour) seen from behind",
+      "setting": "a grassy rise beside a lake on the 13th-century Deccan plateau, low wooded hills, no new buildings yet",
+      "weather": "hot dry haze, pale sky",
+      "light": "warm late-afternoon sunlight, crisp long shadows",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "fallen carved stones, a broken linga pedestal, creepers, a lake glinting beyond",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
    "narration": "ఆ గుడి అసలు పేరు రుద్రేశ్వరాలయం. అంటే... రుద్రుడైన శివుడి గుడి అని అర్థం.",
    "narration_roman": "Aa gudi asalu peru Rudreshwaraalayam. Ante... Rudrudaina Shivudi gudi ani artham.",
    "chapter": 1,
@@ -609,6 +772,180 @@
       "camera": "medium shot, 50 mm lens",
       "grade": "warm ochre, terracotta and stone tones, gentle contrast",
       "details": "weathered letters, grass between the paving stones, the temple's tower beyond the wall",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ స్తంభం ఒక చిన్న మండపంలో ఉంది... దాని మీద రెండు వందలకు పైగా లైన్లు చెక్కారు.",
+   "narration_roman": "Aa sthambham oka chinna mandapamlo undi... daani meedha rendu vandalaku paigaa lainlu chekkaaru.",
+   "chapter": 1,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "document: the ASI dossier on the inscription pillar",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Rudreshwara (Ramappa) Temple, Palampet: Nomination Dossier",
+     "source": "ASI, UNESCO nomination dossier: Rudreshwara (Ramappa) Temple, ch. 2 (archive.org)",
+     "headline": "201-LINE INSCRIPTION",
+     "paragraphs": [
+      "A small Mandapa having four pillars supporting its flat roof houses a dolerite pillar on which is engraved 201 line inscription of the famous Recharla Rudra.",
+      "This pillar inscription is major source of information, which informs about the temple and other works of Recharla Rudra, the general who built the temple."
+     ],
+     "highlight": [
+      "engraved 201 line inscription of the famous Recharla Rudra"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "స్తంభం నాలుగు వైపులా ఉన్న ఆ అక్షరాలు... తెలుగు, కన్నడ లిపుల్లో ఉన్నాయి.",
+   "narration_roman": "Sthambham naalugu vaipulaa unna aa aksharaalu... Telugu, Kannada lipullo unnaayi.",
+   "chapter": 1,
+   "search": "Ramappa temple inscription",
+   "visual_type": "ai_image",
+   "visual": "close-up of the carved letters on the black inscription pillar",
+   "shots": [
+    {
+     "still": {
+      "subject": "dense rows of carved old Telugu-Kannada letters on a polished black stone pillar",
+      "moment": "a fingertip tracing one line of letters",
+      "people": "the hand of a Telugu man in his 60s with a silver ring, white sleeve",
+      "setting": "a small four-pillared stone mandapa in the Ramappa temple courtyard housing a tall black inscribed pillar",
+      "weather": "still air indoors",
+      "light": "a single shaft of daylight from the open side of the mandapa, deep shadows, dust in the beam",
+      "camera": "macro close-up, 100 mm lens",
+      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+      "details": "worn letter edges, dust in the grooves, the four sides of the pillar",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in",
+     "label": "1213"
+    }
+   ]
+  },
+  {
+   "narration": "పంతొమ్మిది వందల పదహారులో... గులాం యజ్దానీ అనే అధికారి ఆ అక్షరాలను కాగితం మీదకు అచ్చు తీశారు.",
+   "narration_roman": "Panthommidi vandala padahaarulo... Ghulam Yazdani ane adhikaari aa aksharaalanu kaagitham meedhaku achchu theesaaru.",
+   "chapter": 1,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "1916: an archaeologist taking an ink rubbing of the inscription",
+   "shots": [
+    {
+     "still": {
+      "subject": "a 1916 archaeologist pressing wet paper onto the carved pillar and dabbing it with ink",
+      "moment": "the letters appearing white on black paper",
+      "people": "a South Asian archaeologist in his 30s in a 1910s high-collared coat, round spectacles, a fez cap; an assistant in a dhoti",
+      "setting": "the small stone mandapa with the black inscribed pillar at Palampet in 1916, wild grass around it",
+      "weather": "still air indoors",
+      "light": "a single shaft of daylight from the open side of the mandapa, deep shadows, dust in the beam",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+      "details": "ink pads, sheets of paper, a wooden ladder, a kerosene lantern",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "లండన్ బ్రిటిష్ మ్యూజియంలోని పండితుడు బార్నెట్... వాటిని చదివి అనువదించాడని నిజాం ప్రభుత్వ పుస్తకం అంటుంది.",
+   "narration_roman": "London British Museum loni pandithudu Barnett... vaatini chadhivi anuvadhinchaadani Nizam prabhuthva pusthakam antundi.",
+   "chapter": 1,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "a scholar in a London library reading the ink rubbings",
+   "shots": [
+    {
+     "still": {
+      "subject": "a 1910s scholar at a wooden desk studying large black ink rubbings of an Indian inscription",
+      "moment": "he writes a translation by lamp light",
+      "people": "a British scholar in his 40s in a 1910s three-piece suit, moustache, reading glasses",
+      "setting": "a 1910s London museum reading room: tall wooden book shelves, a ladder, a large window with grey sky",
+      "weather": "still air indoors",
+      "light": "a green-shaded desk lamp, warm pool of light, dark shelves",
+      "camera": "medium close-up, 50 mm lens",
+      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+      "details": "a fountain pen, a Sanskrit dictionary, stacks of manuscripts",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ శాసనం ప్రకారం రుద్రుడు... ఇక్కడ ఒక పెద్ద చెరువు, ఒక పట్టణం కూడా కట్టించాడు.",
+   "narration_roman": "Aa shaasanam prakaaram Rudrudu... ikkada oka pedda cheruvu, oka pattanam kooda kattinchaadu.",
+   "chapter": 1,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "a 13th-century town rising beside a new lake",
+   "shots": [
+    {
+     "still": {
+      "subject": "a 13th-century Telugu town with tiled houses and a temple rising beside a newly built lake embankment",
+      "moment": "people walking along the new earthen bund at sunset",
+      "people": "13th-century Telugu townspeople: women in cotton sarees with water pots, men in dhotis and turbans, a bullock cart",
+      "setting": "the Kakatiya town at Palampet in the 13th century: tiled houses, a temple under construction, a wide new lake held by an earthen bund, wooded hills behind",
+      "weather": "hot dry haze, pale sky",
+      "light": "warm late-afternoon sunlight, crisp long shadows",
+      "camera": "high wide shot, 24 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "the long earthen tank bund, palm trees, the temple scaffolding in the middle",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "ప్రధాన గుడికి రెండు పక్కలా... కాటేశ్వర, కామేశ్వర అనే మరో రెండు గుడులు కట్టించాడు.",
+   "narration_roman": "Pradhaana gudiki rendu pakkalaa... Kaateshwara, Kaameshwara ane maro rendu gudulu kattinchaadu.",
+   "chapter": 1,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "the main temple with two smaller temples on either side",
+   "shots": [
+    {
+     "still": {
+      "subject": "the main Ramappa temple flanked by two smaller ruined stone temples to its north and south",
+      "moment": "a quiet morning in the temple compound",
+      "people": "no people visible",
+      "setting": "the Ramappa (Rudreshwara) Temple at Palampet, Telangana: a 13th-century Kakatiya-style Shiva temple of reddish-brown sandstone on a raised star-shaped platform, a stepped pyramidal brick vimana (tower) above the sanctum, a pillared mandapa with a sloping stone eave, black basalt bracket figures under the eave, green lawns and an outer compound, low wooded hills behind",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "golden-hour light, long shadows, glowing rim light",
+      "camera": "high wide aerial shot, 24 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "the smaller temples on star-shaped platforms, monolithic stone elephants at their steps, the Nandi pavilion in front",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "రుద్రుడి తండ్రి, తాతల జ్ఞాపకార్థమే... ఆ రెండు గుడులకు ఆ పేర్లు పెట్టారని పండితులు చెబుతారు.",
+   "narration_roman": "Rudrudi thandri, thaathala gnaapakaarthame... aa rendu gudulaku aa perlu pettaarani pandithulu chebuthaaru.",
+   "chapter": 1,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "an old general remembering his father and grandfather",
+   "shots": [
+    {
+     "still": {
+      "subject": "a Kakatiya general offering flowers before two small lamps lit in memory of his ancestors",
+      "moment": "he bows his head with folded hands",
+      "people": "a Kakatiya army general in his 40s: red turban with a gold band, silk dhoti, vibhuti on the forehead",
+      "setting": "a small stone shrine of the 13th century lit by oil lamps",
+      "weather": "still air indoors",
+      "light": "warm golden oil-lamp light only, deep shadows",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
+      "details": "two brass lamps, jasmine garlands, a carved stone wall behind",
       "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
      },
      "motion": "zoom_in"
@@ -902,24 +1239,30 @@
    "chapter": 2,
    "search": "palm leaf manuscript",
    "visual_type": "ai_image",
-   "visual": "an elderly historian reading old palm-leaf manuscripts and books by lamplight",
-   "shots": [
-    {
-     "still": {
-      "subject": "an elderly historian reading old palm-leaf manuscripts and books by lamplight",
-      "moment": "doubt on his face",
-      "people": "an elderly Indian scholar in a white kurta and spectacles with a cloth bag of files, beside a younger colleague in a checked shirt, both seen from behind or in profile",
-      "setting": "a cluttered study with old books",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "medium shot, 50 mm lens",
-      "grade": "slightly desaturated period tones, soft film grain",
-      "details": "palm-leaf bundles, a magnifying glass, a notebook",
-      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
-     },
-     "motion": "pan_right"
+   "visual": "checklist: names in the 1213 inscription",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "శాసనంలో ఉన్న పేర్లు",
+     "items": [
+      {
+       "text": "రాజు గణపతి దేవుడు",
+       "ok": true,
+       "at": 0.8
+      },
+      {
+       "text": "సేనాని రేచర్ల రుద్రుడు",
+       "ok": true,
+       "at": 2.0
+      },
+      {
+       "text": "శిల్పి రామప్ప?",
+       "ok": false,
+       "at": 3.4
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "ఇంకో వాదన ఉంది... రుద్రేశ్వర అనే పేరులో, ఆ సేనాని రుద్రుడి పేరు కూడా దాగి ఉంది.",
@@ -1105,6 +1448,54 @@
    ]
   },
   {
+   "narration": "ఈ బొమ్మలు అందం కోసమే కాదు... బయటికి వచ్చిన పైకప్పు అంచును మోసే రాతి దిమ్మెలు కూడా.",
+   "narration_roman": "Ee bommalu andham kosame kaadu... bayatiki vachchina paikappu anchunu mose raathi dhimmelu kooda.",
+   "chapter": 3,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "document: the ASI dossier on the bracket figures",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Rudreshwara (Ramappa) Temple: Bracket figures",
+     "source": "ASI, UNESCO nomination dossier: Rudreshwara (Ramappa) Temple, ch. 2 (archive.org)",
+     "headline": "THEY HOLD THE ROOF",
+     "paragraphs": [
+      "38 Bracket figures are installed along the exterior of the Sabha Mandapa to provide support to the overhanging Kapota.",
+      "The bracket figures of Madanikas are arranged in pairs under the eaves."
+     ],
+     "highlight": [
+      "to provide support to the overhanging Kapota."
+     ]
+    }
+   }
+  },
+  {
+   "narration": "దాదాపు మనిషి ఎత్తు ఉండే ఈ బొమ్మలను... పాలంపేట మదనికలు అని పిలుస్తారు.",
+   "narration_roman": "Dhaadhaapu manishi etthu unde ee bommalanu... Paalampeta Madanikalu ani pilusthaaru.",
+   "chapter": 3,
+   "search": "Ramappa madanika",
+   "visual_type": "ai_image",
+   "visual": "a visitor standing beside a life-size bracket figure for scale",
+   "shots": [
+    {
+     "still": {
+      "subject": "a life-size black stone dancer bracket figure beside a woman visitor of the same height",
+      "moment": "the visitor looks up at the figure's face",
+      "people": "Telugu visitors: a woman in her 40s in a cotton saree with sindoor and glass bangles, a grey-haired man in a white dhoti and shoulder towel",
+      "setting": "the Ramappa (Rudreshwara) Temple at Palampet, Telangana: a 13th-century Kakatiya-style Shiva temple of reddish-brown sandstone on a raised star-shaped platform, a stepped pyramidal brick vimana (tower) above the sanctum, a pillared mandapa with a sloping stone eave, black basalt bracket figures under the eave, green lawns and an outer compound, low wooded hills behind",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "golden-hour light, long shadows, glowing rim light",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "the figure's jewellery, the visitor's saree, the temple porch steps",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
    "narration": "ఎనిమిది వందల ఏళ్లు గడిచినా... ఆ రాతి మెరుపు ఇంకా తగ్గలేదు.",
    "narration_roman": "Enimidi vandala ellu gadichinaa... aa raathi merupu inkaa thaggaledu.",
    "chapter": 3,
@@ -1177,6 +1568,113 @@
      },
      "motion": "pan_right",
      "label": "MIRROR STONE"
+    }
+   ]
+  },
+  {
+   "narration": "ఈ నల్లరాయి పేరు డోలరైట్... చెక్కడానికి ఇది చాలా గట్టి రాయి.",
+   "narration_roman": "Ee nallaraayi peru dolerite... chekkadaaniki idi chaalaa gatti raayi.",
+   "chapter": 3,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "a sculptor struggling to cut hard black stone",
+   "shots": [
+    {
+     "still": {
+      "subject": "a sculptor's iron chisel striking a block of hard black dolerite, sparks flying",
+      "moment": "the chisel bounces, only a tiny chip comes off",
+      "people": "13th-century Telugu stonemasons: lean bare-chested men in knee-length off-white dhotis and cloth turbans, iron chisels and wooden mallets",
+      "setting": "a 13th-century temple construction site on the Deccan plateau: a deep rectangular foundation pit, earthen ramps, baskets of sand, stacked sandstone blocks, wooden scaffolds and a timber crane",
+      "weather": "hot dry haze, pale sky",
+      "light": "hard midday sun, harsh shadows",
+      "camera": "extreme close-up, 100 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "black stone dust, sparks, a worn wooden mallet, calloused hands",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "కానీ ఒక్కసారి చెక్కి రుద్దితే... అది అద్దంలా మెరుస్తుంది, శతాబ్దాల పాటు నిలుస్తుంది.",
+   "narration_roman": "Kaani okkasaari chekki ruddhithe... adi addhamlaa merusthundi, shathaabdhaala paatu nilusthundi.",
+   "chapter": 3,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "a craftsman polishing a black pillar until it shines",
+   "shots": [
+    {
+     "still": {
+      "subject": "a craftsman rubbing a black dolerite pillar with sand and a cloth until his face reflects in it",
+      "moment": "his reflection appearing in the stone",
+      "people": "13th-century Telugu stonemasons: lean bare-chested men in knee-length off-white dhotis and cloth turbans, iron chisels and wooden mallets",
+      "setting": "inside the mandapa of the Ramappa temple: black basalt pillars polished to a mirror shine, lathe-turned rings and dense carved friezes of dancers and musicians, a carved stone ceiling, dim and cool",
+      "weather": "still air indoors",
+      "light": "a single shaft of daylight from the open side of the mandapa, deep shadows, dust in the beam",
+      "camera": "medium close-up, 50 mm lens",
+      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+      "details": "wet sand, a cloth pad, a mirror-like black surface",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "గోడలు, పైకప్పులు మాత్రం... దగ్గర్లోనే దొరికే గులాబీ రంగు ఇసుకరాయితో కట్టారు.",
+   "narration_roman": "Godalu, paikappulu maathram... dhaggarlone dhorike gulaabi rangu isukaraayitho kattaaru.",
+   "chapter": 3,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "checklist: the three stones of Ramappa",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "మూడు రాళ్లు",
+     "items": [
+      {
+       "text": "ఇసుకరాయి: గోడలు",
+       "ok": true,
+       "at": 1.2
+      },
+      {
+       "text": "డోలరైట్: స్తంభాలు, బొమ్మలు",
+       "ok": true,
+       "at": 2.8
+      },
+      {
+       "text": "గ్రానైట్: దూలాలు",
+       "ok": true,
+       "at": 4.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "కొన్ని స్తంభాల మీద చెక్కడం ఎంత సన్నగా ఉంటుందంటే... వాటిలోంచి దారం దూరుతుందని అంటారు.",
+   "narration_roman": "Konni sthambhaala meedha chekkadam entha sannagaa untundante... vaatilonchi dhaaram dhoorutundani antaaru.",
+   "chapter": 3,
+   "search": "Ramappa temple pillar carving",
+   "visual_type": "ai_image",
+   "visual": "a thread passing through a tiny carved gap in a pillar",
+   "shots": [
+    {
+     "still": {
+      "subject": "a fine cotton thread being passed through a tiny hole in a lace-like stone carving on a black pillar",
+      "moment": "the thread slipping through the stone",
+      "people": "the fingers of a Telugu guide in his 50s",
+      "setting": "inside the mandapa of the Ramappa temple: black basalt pillars polished to a mirror shine, lathe-turned rings and dense carved friezes of dancers and musicians, a carved stone ceiling, dim and cool",
+      "weather": "still air indoors",
+      "light": "a single shaft of daylight from the open side of the mandapa, deep shadows, dust in the beam",
+      "camera": "macro close-up, 100 mm lens",
+      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+      "details": "lace-like carved stone, a red cotton thread, soft dust",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in",
+     "label": "THREAD"
     }
    ]
   },
@@ -1257,6 +1755,31 @@
    ]
   },
   {
+   "narration": "ఒక మదనిక భంగిమ... జాయప గ్రంథంలో చెప్పిన నాట్య భంగిమే అని చెబుతారు.",
+   "narration_roman": "Oka madhanika bhangima... Jaayapa granthamlo cheppina naatya bhangime ani chebuthaaru.",
+   "chapter": 3,
+   "search": "Ramappa madanika",
+   "visual_type": "ai_image",
+   "visual": "a dancer figure in the pose described in the Nritta Ratnavali",
+   "shots": [
+    {
+     "still": {
+      "subject": "a black stone bracket figure of a dancer, head tilted, one hand raised above her head, legs crossed",
+      "moment": "frozen mid-dance",
+      "people": "no people visible",
+      "setting": "the Ramappa (Rudreshwara) Temple at Palampet, Telangana: a 13th-century Kakatiya-style Shiva temple of reddish-brown sandstone on a raised star-shaped platform, a stepped pyramidal brick vimana (tower) above the sanctum, a pillared mandapa with a sloping stone eave, black basalt bracket figures under the eave, green lawns and an outer compound, low wooded hills behind",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "golden-hour light, long shadows, glowing rim light",
+      "camera": "close-up, 85 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "carved anklets, circular earrings, a crescent-shaped hand at the waist",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
    "narration": "శతాబ్దాల తర్వాత... డాక్టర్ నటరాజ రామకృష్ణ ఈ శిల్పాలను చూసి, పేరిణిని మళ్లీ బతికించారని అంటారు.",
    "narration_roman": "Shathaabdhaala tharvaatha... Doctor Nataraaja Raamakrishna ee shilpaalanu choosi, Perinini malli bathikinchaarani antaaru.",
    "chapter": 3,
@@ -1314,6 +1837,80 @@
      },
      "motion": "zoom_in",
      "label": "NANDI"
+    }
+   ]
+  },
+  {
+   "narration": "ఈ నందిని... ఒకే పెద్ద నల్లరాతి బండ నుంచి చెక్కారని అంటారు.",
+   "narration_roman": "Ee Nandhini... oke pedda nallaraathi banda nunchi chekkaarani antaaru.",
+   "chapter": 3,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "document: the ASI dossier on the monolithic Nandi",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Rudreshwara (Ramappa) Temple: Nandi Mandapa",
+     "source": "ASI, UNESCO nomination dossier: Rudreshwara (Ramappa) Temple, ch. 2 (archive.org)",
+     "headline": "ONE BLACK ROCK",
+     "paragraphs": [
+      "The Nandi is cut out of a huge monolith rock of dolerite.",
+      "A unique feature of this Nandi is that from which every angle you look at its face; it appears to be looking at the on-looker."
+     ],
+     "highlight": [
+      "cut out of a huge monolith rock of dolerite."
+     ]
+    }
+   }
+  },
+  {
+   "narration": "దాని చర్మం కింద నరాలు కూడా కనిపించేలా... శిల్పులు దాన్ని మలిచారు.",
+   "narration_roman": "Daani charmam kindha naraalu kooda kanipinchelaa... shilpulu dhaanni malichaaru.",
+   "chapter": 3,
+   "search": "Ramappa temple Nandi",
+   "visual_type": "ai_image",
+   "visual": "close-up of the Nandi's carved veins and bells",
+   "shots": [
+    {
+     "still": {
+      "subject": "extreme close-up of the polished black stone Nandi's neck and leg: carved veins under the skin, chains of bells",
+      "moment": "light gliding over the stone",
+      "people": "no people visible",
+      "setting": "the Ramappa (Rudreshwara) Temple at Palampet, Telangana: a 13th-century Kakatiya-style Shiva temple of reddish-brown sandstone on a raised star-shaped platform, a stepped pyramidal brick vimana (tower) above the sanctum, a pillared mandapa with a sloping stone eave, black basalt bracket figures under the eave, green lawns and an outer compound, low wooded hills behind",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "golden-hour light, long shadows, glowing rim light",
+      "camera": "macro close-up, 100 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "polished black stone, carved bell chains, garland flowers",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "ఇంకో విచిత్రం... ఏ వైపు నుంచి చూసినా, ఆ నంది మనవైపే చూస్తున్నట్టు ఉంటుందని అంటారు.",
+   "narration_roman": "Inko vichithram... ae vaipu nunchi choosinaa, aa Nandhi manavaipe choosthunnattu untundani antaaru.",
+   "chapter": 3,
+   "search": "Ramappa temple Nandi",
+   "visual_type": "ai_image",
+   "visual": "the Nandi's face seeming to watch the viewer",
+   "shots": [
+    {
+     "still": {
+      "subject": "the face of the black stone Nandi looking straight into the lens",
+      "moment": "an eerie stillness, as if it is watching",
+      "people": "no people visible",
+      "setting": "the Ramappa (Rudreshwara) Temple at Palampet, Telangana: a 13th-century Kakatiya-style Shiva temple of reddish-brown sandstone on a raised star-shaped platform, a stepped pyramidal brick vimana (tower) above the sanctum, a pillared mandapa with a sloping stone eave, black basalt bracket figures under the eave, green lawns and an outer compound, low wooded hills behind",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "low golden light from the side, deep shadow on one half",
+      "camera": "close-up, 85 mm lens, eye level",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "its calm eyes, carved forehead ornament, bells",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in",
+     "label": "WATCHING?"
     }
    ]
   },
@@ -1451,12 +2048,12 @@
    ]
   },
   {
-   "narration": "ఆ గోతి లోతు ఎంతో... ఎనిమిది వందల ఏళ్ల తర్వాత ఇప్పటికీ ఖచ్చితంగా ఎవరికీ తెలియదు.",
-   "narration_roman": "Aa gothi lothu entho... enimidhi vandala ella tharvaatha ippatikee khachchithamgaa evarikee theliyadhu.",
+   "narration": "ఆ గొయ్యి లోతు రెండు నుంచి మూడు మీటర్లు అని... ఏ ఎస్ ఐ నివేదిక అంటుంది.",
+   "narration_roman": "Aa goyyi lothu rendu nunchi moodu meetarlu ani... A S I nivedhika antundi.",
    "chapter": 4,
    "search": "Ramappa temple",
    "visual_type": "ai_image",
-   "visual": "a worker standing at the bottom of the deep pit next to a tall measuring pole",
+   "visual": "the foundation pit being measured with a rope, 2 to 3 metres deep",
    "shots": [
     {
      "still": {
@@ -1581,6 +2178,79 @@
    ]
   },
   {
+   "narration": "తర్వాత చుట్టూ సున్నం లేని రాతి గోడ కట్టి... లోపల ఇంకా ఇసుక నింపారు.",
+   "narration_roman": "Tharvaatha chuttoo sunnam leni raathi goda katti... lopala inkaa isuka nimpaaru.",
+   "chapter": 4,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "a dry-stone retaining wall around the sand-filled pit",
+   "shots": [
+    {
+     "still": {
+      "subject": "a low dry-stone wall without mortar rising around the edge of a sand-filled pit, workers pouring more sand inside",
+      "moment": "baskets of sand tipping into the enclosure",
+      "people": "13th-century Telugu stonemasons: lean bare-chested men in knee-length off-white dhotis and cloth turbans, iron chisels and wooden mallets; women carrying head-baskets of sand in cotton sarees",
+      "setting": "a 13th-century temple construction site on the Deccan plateau: a deep rectangular foundation pit, earthen ramps, baskets of sand, stacked sandstone blocks, wooden scaffolds and a timber crane",
+      "weather": "hot dry haze, pale sky",
+      "light": "warm late-afternoon sunlight, crisp long shadows",
+      "camera": "high wide shot, 24 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "stacked unmortared stones, wet compacted sand, wooden rammers",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "గోతి అడుగు నుంచి పైదాకా ఇసుక మందం... దాదాపు ఆరు మీటర్లు అని ఆ నివేదిక అంటుంది.",
+   "narration_roman": "Gothi adugu nunchi paidhaakaa isuka mandham... dhaadhaapu aaru meetarlu ani aa nivedhika antundi.",
+   "chapter": 4,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "document: the ASI dossier on the sand-box foundation",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Rudreshwara (Ramappa) Temple: Sand-box Technology",
+     "source": "ASI, UNESCO nomination dossier: Rudreshwara (Ramappa) Temple, ch. 2 (archive.org)",
+     "headline": "6 METRES OF SAND",
+     "paragraphs": [
+      "The method of construction of Kakatiya Temples was to excavate a wide foundation pit 2m to 3m deep below ground level and fill it with sand which acts as a “sand cushion” under the foundation",
+      "Thus the total sand thickness from the bottom of the foundation pit to the top of the second retaining wall was about 6.00 m."
+     ],
+     "highlight": [
+      "the total sand thickness from the bottom of the foundation pit to the top of the second retaining wall was about 6.00 m."
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఆ ఇసుక మీద పెద్ద ఇసుకరాతి పలకలు పరిచి... వాటి మీదే స్తంభాలు నిలబెట్టారు.",
+   "narration_roman": "Aa isuka meedha pedda isukaraathi palakalu parichi... vaati meedhe sthambhaalu nilabettaaru.",
+   "chapter": 4,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "workers laying big sandstone slabs on the sand bed and raising pillars",
+   "shots": [
+    {
+     "still": {
+      "subject": "workers sliding huge flat sandstone slabs onto a levelled sand bed while a black pillar is raised on top with ropes",
+      "moment": "the first pillar standing upright",
+      "people": "13th-century Telugu stonemasons: lean bare-chested men in knee-length off-white dhotis and cloth turbans, iron chisels and wooden mallets",
+      "setting": "a 13th-century temple construction site on the Deccan plateau: a deep rectangular foundation pit, earthen ramps, baskets of sand, stacked sandstone blocks, wooden scaffolds and a timber crane",
+      "weather": "hot dry haze, pale sky",
+      "light": "warm late-afternoon sunlight, crisp long shadows",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "a timber tripod crane, thick ropes, sand under the slabs, no mortar",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
    "narration": "దీన్నే సాండ్ బాక్స్ టెక్నిక్ అంటారు. మరి ఇసుక మీద గుడి ఎందుకు కట్టారు?",
    "narration_roman": "Deenne sand box technique antaaru. Mari isuka meedha gudi enduku kattaaru?",
    "chapter": 4,
@@ -1691,6 +2361,56 @@
    ]
   },
   {
+   "narration": "ఇంకో తెలివి... రాతి దిమ్మెలను ఇనుప కడ్డీలతో ఒకదానికొకటి బిగించారని నిపుణులు చెబుతారు.",
+   "narration_roman": "Inko thelivi... raathi dhimmelanu inupa kaddeelatho okadhaanikokati biginchaarani nipunulu chebuthaaru.",
+   "chapter": 4,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "iron dowels joining two stone blocks",
+   "shots": [
+    {
+     "still": {
+      "subject": "a cut-away view of two carved stone blocks joined by a short iron dowel set in drilled holes",
+      "moment": "a mason hammering the dowel home",
+      "people": "13th-century Telugu stonemasons: lean bare-chested men in knee-length off-white dhotis and cloth turbans, iron chisels and wooden mallets",
+      "setting": "a 13th-century temple construction site on the Deccan plateau: a deep rectangular foundation pit, earthen ramps, baskets of sand, stacked sandstone blocks, wooden scaffolds and a timber crane",
+      "weather": "hot dry haze, pale sky",
+      "light": "warm late-afternoon sunlight, crisp long shadows",
+      "camera": "macro close-up, 100 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "a dark iron rod, drilled sockets, a tongue-and-groove joint",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "అందుకే భూకంపం వచ్చినా... గుడి మొత్తం ఒకే బండలా కలిసి కదులుతుందని అంటారు.",
+   "narration_roman": "Anduke bhookampam vachchinaa... gudi mottham oke bandalaa kalisi kadhuluthundani antaaru.",
+   "chapter": 4,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "the temple shaking as one piece in an earthquake",
+   "shots": [
+    {
+     "still": {
+      "subject": "the whole temple swaying slightly as one solid block while dust rises from the ground around it",
+      "moment": "the ground ripples, the temple stays whole",
+      "people": "no people visible",
+      "setting": "the Ramappa (Rudreshwara) Temple at Palampet, Telangana: a 13th-century Kakatiya-style Shiva temple of reddish-brown sandstone on a raised star-shaped platform, a stepped pyramidal brick vimana (tower) above the sanctum, a pillared mandapa with a sloping stone eave, black basalt bracket figures under the eave, green lawns and an outer compound, low wooded hills behind",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "stormy grey light, dust haze",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "dust clouds at ground level, birds flying off, trees bending",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
    "narration": "ఇప్పటి ఇంజనీర్లు వాడే బేస్ ఐసోలేషన్ ఆలోచన... దాదాపు ఇలాంటిదే!",
    "narration_roman": "Ippati engineerlu vaade base isolation aalochana... daadaapu ilaantidhe!",
    "chapter": 4,
@@ -1730,6 +2450,81 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "warm ochre, terracotta and stone tones, gentle contrast",
       "details": "lines in the sand, a sand-box sketch under a temple shape, palm shade",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "పదిహేడు, పద్దెనిమిదో శతాబ్దాల్లో భూకంపాలు వచ్చాయని... ఎన్ ఐ టీ వరంగల్ మాజీ ప్రొఫెసర్ పాండురంగారావు చెబుతారు.",
+   "narration_roman": "Padhihedu, padhdhenimidho shathaabdhaallo bhookampaalu vachchaayani... N I T Warangal maajee professor Paandurangaraavu chebuthaaru.",
+   "chapter": 4,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "an old village shaken by an earthquake, the temple behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "an 18th-century Telangana village shaking in an earthquake, mud walls cracking, the stone temple standing behind",
+      "moment": "villagers running out of their houses",
+      "people": "18th-century Telugu villagers: men in dhotis and turbans, women in cotton sarees carrying children",
+      "setting": "Palampet village in the 18th century: mud-walled tiled houses, the old stone temple behind, palm trees",
+      "weather": "hot dry haze, pale sky",
+      "light": "dusty dawn light",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "falling roof tiles, dust, a frightened bullock",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ కుదుపులకు చుట్టూ ఉన్న ఇళ్లు కూలిపోయాయి... కానీ గుడి నిలిచిందని ఆయన అంటారు.",
+   "narration_roman": "Aa kudhupulaku chuttoo unna illu koolipoyaayi... kaani gudi nilichindhani aayana antaaru.",
+   "chapter": 4,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "collapsed houses and the temple still standing",
+   "shots": [
+    {
+     "still": {
+      "subject": "rubble of collapsed mud houses in the foreground, the stone temple standing whole behind them",
+      "moment": "dust settling after the quake",
+      "people": "villagers in dhotis and sarees staring at the temple",
+      "setting": "the Ramappa (Rudreshwara) Temple at Palampet, Telangana: a 13th-century Kakatiya-style Shiva temple of reddish-brown sandstone on a raised star-shaped platform, a stepped pyramidal brick vimana (tower) above the sanctum, a pillared mandapa with a sloping stone eave, black basalt bracket figures under the eave, green lawns and an outer compound, low wooded hills behind",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "pale dawn light through settling dust",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "broken roof tiles, fallen beams, the intact temple tower",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "కాలక్రమంలో నేల కింది రాతి దూలాలు కొన్ని పగిలి పైకి లేచాయి... అయినా గుడి చెక్కుచెదరలేదు.",
+   "narration_roman": "Kaalakramamlo nela kindhi raathi dhoolaalu konni pagili paiki lechaayi... ayinaa gudi chekkuchedharaledhu.",
+   "chapter": 4,
+   "search": "Ramappa temple interior",
+   "visual_type": "ai_image",
+   "visual": "a cracked, uneven stone floor inside the temple",
+   "shots": [
+    {
+     "still": {
+      "subject": "the stone floor beams of the mandapa cracked and pushed up unevenly, the pillars above still upright",
+      "moment": "a beam of light falling on the crack",
+      "people": "no people visible",
+      "setting": "inside the mandapa of the Ramappa temple: black basalt pillars polished to a mirror shine, lathe-turned rings and dense carved friezes of dancers and musicians, a carved stone ceiling, dim and cool",
+      "weather": "still air indoors",
+      "light": "a single shaft of daylight from the open side of the mandapa, deep shadows, dust in the beam",
+      "camera": "low-angle wide shot, 24 mm lens",
+      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+      "details": "uneven floor slabs, a long crack, upright black pillars",
       "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
      },
      "motion": "zoom_in"
@@ -1806,6 +2601,53 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "warm ochre, terracotta and stone tones, gentle contrast",
       "details": "acacia wood shavings, rice husk, dried roots, wet red clay",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ మట్టిలో వరి పొట్టు, కరక్కాయ, చెక్క ముక్కలు లాంటివి కలిపారని... నిపుణులు చెబుతారు.",
+   "narration_roman": "Aa mattilo vari pottu, karakkaaya, chekka mukkalu laantivi kalipaarani... nipunulu chebuthaaru.",
+   "chapter": 5,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "document: what went into the floating bricks",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "'Floating' bricks, sandbox tech: engineering skill behind 13th C Telangana temple's UNESCO tag",
+     "source": "ThePrint, 2021 (Prof. M. Panduranga Rao)",
+     "headline": "CLAY + HUSK + MYROBALAN",
+     "paragraphs": [
+      "The bricks were made of clay mixed with acacia wood, chaff, and myrobalan (a tree), making it sponge-like and allowing it to float on water."
+     ],
+     "highlight": [
+      "clay mixed with acacia wood, chaff, and myrobalan"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఆ మట్టిని పక్కనే ఉన్న చెరువు అడుగు నుంచే తెచ్చి ఉంటారని అంటారు.",
+   "narration_roman": "Aa mattini pakkane unna cheruvu adugu nunche thechchi untaarani antaaru.",
+   "chapter": 5,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "workers digging clay from the dry lake bed",
+   "shots": [
+    {
+     "still": {
+      "subject": "workers digging grey clay from a dried lake bed and carrying it away in baskets",
+      "moment": "a basket of wet clay lifted onto a head",
+      "people": "13th-century Telugu labourers in dhotis and turbans, women in cotton sarees",
+      "setting": "the shallow edge of the Kakatiya lake at Palampet in the dry season, low wooded hills",
+      "weather": "hot dry haze, pale sky",
+      "light": "orange kiln fire glow",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+      "details": "cracked lake-bed mud, baskets, the temple scaffolding on the horizon",
       "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
      },
      "motion": "zoom_in"
@@ -2022,6 +2864,82 @@
      ]
     }
    }
+  },
+  {
+   "narration": "మనం ఈ రోజు ఇళ్లకు వాడే మామూలు ఇటుక సాంద్రత... దాదాపు టూ పాయింట్ టూ.",
+   "narration_roman": "Manam ee roju illaku vaade maamoolu ituka saandratha... dhaadhaapu two point two.",
+   "chapter": 5,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "a modern red brick sinking in water beside a floating Ramappa brick",
+   "shots": [
+    {
+     "still": {
+      "subject": "a glass tank of water: a modern red brick sinking to the bottom, an old brown porous brick floating on top",
+      "moment": "the red brick hits the bottom",
+      "people": "no people visible",
+      "setting": "a restoration workyard beside the Ramappa temple",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "clean soft daylight",
+      "camera": "medium close-up, 50 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "rising bubbles, the floating brick's pitted surface",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in",
+     "label": "2.2"
+    }
+   ]
+  },
+  {
+   "narration": "అంటే రామప్ప ఇటుక బరువు... మామూలు ఇటుకలో సగం కూడా ఉండదు!",
+   "narration_roman": "Ante Raamappa ituka baruvu... maamoolu itukalo sagam kooda undadhu!",
+   "chapter": 5,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "two bricks on an old balance scale",
+   "shots": [
+    {
+     "still": {
+      "subject": "an old brass balance scale: one modern red brick on one pan, two light brown porous bricks on the other",
+      "moment": "the scale tipping toward the single red brick",
+      "people": "no people visible",
+      "setting": "a restoration workyard beside the Ramappa temple",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "warm late-afternoon sunlight, crisp long shadows",
+      "camera": "close-up, 85 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "brass pans, worn wooden base, the porous bricks' holes",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "అయినా అవి బలహీనం కాదు... మామూలు ఇటుక కంటే ఎక్కువ బరువు మోస్తాయని ఆ నివేదిక అంటుంది.",
+   "narration_roman": "Ayinaa avi balaheenam kaadhu... maamoolu ituka kante ekkuva baruvu mosthaayani aa nivedhika antundi.",
+   "chapter": 5,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "a porous brick bearing a heavy load in a test",
+   "shots": [
+    {
+     "still": {
+      "subject": "a porous brown brick under a steel testing press in a university lab, a gauge needle rising",
+      "moment": "the brick holding firm",
+      "people": "a Telugu engineer in his 50s in a white lab coat and spectacles",
+      "setting": "a civil engineering materials-testing lab at NIT Warangal",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "cool white lab light",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "a steel press, a pressure gauge, lab notebooks",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
   },
   {
    "narration": "ఆ తేలికపాటి ఇటుకలతోనే... గర్భగుడి మీద ఉన్న గోపురాన్ని కట్టారు.",
@@ -2426,6 +3344,62 @@
    ]
   },
   {
+   "narration": "ఈ పోరాటం పంతొమ్మిది వందల ఎనభైలలోనే మొదలైంది... ఆయన బృందం ఈ ఇటుకల్ని అప్పుడే గుర్తించిందని అంటారు.",
+   "narration_roman": "Ee poraatam panthommidhi vandala enabhailalone modhalaindhi... aayana brundham ee itukalni appude gurthinchindani antaaru.",
+   "chapter": 6,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "1980s engineers studying the temple's bricks",
+   "shots": [
+    {
+     "still": {
+      "subject": "a team of 1980s Indian engineering professors measuring a brown porous brick beside the temple",
+      "moment": "one drops the brick into a bucket and it floats",
+      "people": "Telugu professors in their 40s in 1980s half-sleeve shirts, trousers and spectacles",
+      "setting": "a restoration workyard beside the Ramappa temple",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "warm late-afternoon sunlight, crisp long shadows",
+      "camera": "medium wide shot, 35 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "a bucket of water, notebooks, a measuring tape, a 1980s scooter",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "రెండు వేల తొమ్మిదిలో... ఆయన, రిటైర్డ్ అధికారి పాపారావు కలిసి కాకతీయ హెరిటేజ్ ట్రస్ట్ పెట్టారని చెబుతారు.",
+   "narration_roman": "Rendu vela thommidhilo... aayana, retired adhikaari Paapaaraavu kalisi Kaakatheeya Heritage Trust pettaarani chebuthaaru.",
+   "chapter": 6,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "checklist: the long road to the UNESCO tag",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "గుర్తింపు కోసం పోరాటం",
+     "items": [
+      {
+       "text": "1980లు: ఇటుకలపై పరిశోధన",
+       "ok": true,
+       "at": 0.8
+      },
+      {
+       "text": "2009: హెరిటేజ్ ట్రస్ట్",
+       "ok": true,
+       "at": 2.4
+      },
+      {
+       "text": "2019: యునెస్కో నిపుణుల పరిశీలన",
+       "ok": true,
+       "at": 4.4
+      }
+     ]
+    }
+   }
+  },
+  {
    "narration": "ఆ తేలే ఇటుకల్ని... రెండు వేల పందొమ్మిదిలో గుడిని చూడటానికి వచ్చిన యునెస్కో అధికారులకు కూడా చూపించారు.",
    "narration_roman": "Aa thele itukalni... rendu vela pandhommidhilo gudini choodataaniki vachchina UNESCO adhikaarulaku kooda choopinchaaru.",
    "chapter": 6,
@@ -2444,6 +3418,31 @@
       "camera": "medium shot, 50 mm lens",
       "grade": "warm ochre, terracotta and stone tones, gentle contrast",
       "details": "a wooden mould, a clay-and-husk mix, rows of new bricks",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "పారిస్‌లో కూడా ఆయన... ఆ ఇటుకల్ని నీటిలో వేసి తేలడం చూపించారని అంటారు.",
+   "narration_roman": "Paris lo kooda aayana... aa itukalni neetilo vesi theladam choopinchaarani antaaru.",
+   "chapter": 6,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "a floating brick demonstrated in a glass bowl at a meeting in Paris",
+   "shots": [
+    {
+     "still": {
+      "subject": "a brown porous brick floating in a glass bowl of water on a conference table, experts leaning in",
+      "moment": "the brick bobbing on the water",
+      "people": "international heritage experts in suits, an elderly Indian professor beside the bowl, no real likenesses",
+      "setting": "a meeting room in Paris: tall windows, grey sky, rooftops outside",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "soft grey daylight",
+      "camera": "medium close-up, 50 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "a glass bowl, papers, name cards without text",
       "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
      },
      "motion": "zoom_in"
@@ -2497,6 +3496,57 @@
       "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
      },
      "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "చైనాలోని ఫుజౌ నుంచి నడిచిన ఆ సమావేశంలో... ఇరవై ఒక్క దేశాలు సభ్యులు.",
+   "narration_roman": "Chinaaloni Fuzhou nunchi nadichina aa samaavesamlo... iravai okka dheshaalu sabhyulu.",
+   "chapter": 6,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "an online committee meeting on many screens",
+   "shots": [
+    {
+     "still": {
+      "subject": "a large video-call screen showing many small windows of delegates, a chairperson's window in the centre",
+      "moment": "the session begins",
+      "people": "no recognisable faces, small blurred delegates",
+      "setting": "a dim room in Warangal at night, a laptop and a big monitor",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "cool screen glow in a dark room",
+      "camera": "medium shot of the screen, 35 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "a laptop, a cup of tea, a notepad with a temple sketch",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in",
+     "label": "21"
+    }
+   ]
+  },
+  {
+   "narration": "ఒక దేశం అభ్యంతరం చెప్పినా... చాలా దేశాలు మన గుడికే మద్దతిచ్చాయని అంటారు.",
+   "narration_roman": "Oka dhesham abhyantharam cheppinaa... chaalaa dheshaalu mana gudike madhdhathichchaayani antaaru.",
+   "chapter": 6,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "anxious faces watching the vote on a screen",
+   "shots": [
+    {
+     "still": {
+      "subject": "a small group of Telugu heritage volunteers watching a laptop screen, holding their breath",
+      "moment": "one clasps his hands in prayer",
+      "people": "Telugu men and women in their 50s and 60s, shirts and sarees",
+      "setting": "a restoration workyard beside the Ramappa temple",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "cool screen glow, dark room",
+      "camera": "medium close-up, 50 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "screen glow on their faces, a photo of the temple on the wall",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2583,6 +3633,63 @@
      }
     }
    ]
+  },
+  {
+   "narration": "రెండు వేల పందొమ్మిది కోసం భారత్ పంపిన... ఒకే ఒక్క నామినేషన్ ఈ రామప్ప గుడే.",
+   "narration_roman": "Rendu vela pandhommidhi kosam Bhaarath pampina... oke okka naamineshan ee Raamappa gude.",
+   "chapter": 6,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "the temple glowing at dusk, a lone nomination",
+   "shots": [
+    {
+     "still": {
+      "subject": "the Ramappa temple alone at dusk under a vast sky, a thin crescent moon above",
+      "moment": "lamps lit on its steps",
+      "people": "no people visible",
+      "setting": "the Ramappa (Rudreshwara) Temple at Palampet, Telangana: a 13th-century Kakatiya-style Shiva temple of reddish-brown sandstone on a raised star-shaped platform, a stepped pyramidal brick vimana (tower) above the sanctum, a pillared mandapa with a sloping stone eave, black basalt bracket figures under the eave, green lawns and an outer compound, low wooded hills behind",
+      "weather": "clear weather, deep blue sky, a few white clouds",
+      "light": "blue-hour dusk, warm lamp glow",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+      "details": "a few oil lamps on the steps, first stars appearing",
+      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+     },
+     "motion": "zoom_out",
+     "label": "ONLY ONE"
+    }
+   ]
+  },
+  {
+   "narration": "యునెస్కో జాబితాలో దీని పేరు... కాకతీయ రుద్రేశ్వర ఆలయం. రామప్ప పేరు బ్రాకెట్‌లో ఉంటుంది.",
+   "narration_roman": "UNESCO jaabithaalo dheeni peru... Kaakatheeya Rudreshwara aalayam. Raamappa peru bracket lo untundhi.",
+   "chapter": 6,
+   "search": "Ramappa temple",
+   "visual_type": "ai_image",
+   "visual": "checklist: the temple's name on the UNESCO list",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "యునెస్కో జాబితాలో పేరు",
+     "items": [
+      {
+       "text": "కాకతీయ",
+       "ok": true,
+       "at": 1.4
+      },
+      {
+       "text": "రుద్రేశ్వర ఆలయం",
+       "ok": true,
+       "at": 2.6
+      },
+      {
+       "text": "(రామప్ప)",
+       "ok": true,
+       "at": 4.2
+      }
+     ]
+    }
+   }
   },
   {
    "narration": "ఇంకో విషయం... మార్కో పోలో ఈ గుడిని పొగిడాడని ఒక ప్రచారం ఉంది.",
@@ -2820,13 +3927,13 @@
  ],
  "shorts": [
   {
-   "from": 59,
-   "to": 64,
+   "from": 88,
+   "to": 95,
    "title": "నీటిలో తేలే ఇటుకలు! | Ramappa's floating bricks explained"
   },
   {
-   "from": 46,
-   "to": 52,
+   "from": 69,
+   "to": 76,
    "title": "ఇసుక మీద 800 ఏళ్ల గుడి! | Ramappa's sandbox foundation"
   }
  ],
@@ -2836,19 +3943,20 @@
    "claim": "The tower (vimana) is built of lightweight porous 'floating bricks' that reduce the load on the roof structures.",
    "beats": [
     6,
-    57,
-    58,
-    61,
-    62,
-    65,
-    67,
-    68,
-    89
+    86,
+    87,
+    92,
+    93,
+    96,
+    101,
+    102,
+    130
    ],
    "status": "fact",
    "sources": [
     "https://www.incredibleindia.gov.in/en/telangana/warangal/ramappa-temple",
-    "https://telanganatoday.com/floating-bricks-sandbox-technology-bag-unesco-tag-for-ramappa-temple"
+    "https://telanganatoday.com/floating-bricks-sandbox-technology-bag-unesco-tag-for-ramappa-temple",
+    "https://archive.org/details/kakatiya-rudreshwara-temple"
    ],
    "quote": "This tower is made of lightweight porous bricks known as 'floating bricks', which help alleviate the load on the roof structures. (Incredible India, Govt of India)"
   },
@@ -2856,42 +3964,44 @@
    "claim": "Prof M. Panduranga Rao says the bricks' density is about 0.9 g/cc against water's 1 g/cc, so they float.",
    "beats": [
     0,
-    64,
-    66,
-    80,
-    88
+    95,
+    97,
+    116,
+    129
    ],
    "status": "fact",
    "sources": [
     "https://telanganatoday.com/floating-bricks-sandbox-technology-bag-unesco-tag-for-ramappa-temple",
-    "https://www.incredibleindia.gov.in/en/telangana/warangal/ramappa-temple"
+    "https://www.incredibleindia.gov.in/en/telangana/warangal/ramappa-temple",
+    "https://archive.org/details/kakatiya-rudreshwara-temple"
    ],
    "quote": "The lightweight or floating bricks' density is 0.9 gms/cc whereas the density of water is 1 gm/cc. Those bricks are lighter than water. Hence, they float on water. (Telangana Today)"
   },
   {
    "claim": "Experts say light materials mixed into the clay burnt away in the kiln, leaving pores that make the bricks very light.",
    "beats": [
-    59,
-    60,
-    63
+    88,
+    91,
+    94
    ],
    "status": "legend",
    "sources": [
     "https://www.incredibleindia.gov.in/en/telangana/warangal/ramappa-temple",
-    "https://telanganatoday.com/floating-bricks-sandbox-technology-bag-unesco-tag-for-ramappa-temple"
+    "https://telanganatoday.com/floating-bricks-sandbox-technology-bag-unesco-tag-for-ramappa-temple",
+    "https://archive.org/details/kakatiya-rudreshwara-temple"
    ],
    "quote": "lightweight porous bricks known as 'floating bricks' (Incredible India). The exact recipe is not proved by a published test, so the video says 'experts say'."
   },
   {
    "claim": "The temple stands on a 'sandbox' foundation: a pit filled with a sand mixture instead of resting on hard rock, a Kakatiya technique.",
    "beats": [
-    44,
-    45,
-    46,
-    48,
-    49,
-    50,
-    51
+    65,
+    66,
+    67,
+    69,
+    70,
+    71,
+    75
    ],
    "status": "fact",
    "sources": [
@@ -2904,11 +4014,11 @@
   {
    "claim": "The sand-box foundation and light tower helped the temple resist earthquakes.",
    "beats": [
-    52,
-    53,
-    54,
-    69,
-    76
+    76,
+    77,
+    78,
+    103,
+    110
    ],
    "status": "fact",
    "sources": [
@@ -2925,14 +4035,14 @@
     3,
     9,
     10,
-    12,
-    13,
-    14,
     15,
     16,
-    17,
-    25,
-    56
+    18,
+    19,
+    20,
+    28,
+    36,
+    82
    ],
    "status": "fact",
    "sources": [
@@ -2945,10 +4055,10 @@
   {
    "claim": "The temple is named after its sculptor Ramappa, who worked on it for 40 years; rare because temples are usually named after the deity.",
    "beats": [
-    18,
-    22,
-    24,
-    30
+    29,
+    33,
+    35,
+    41
    ],
    "status": "fact",
    "sources": [
@@ -2961,10 +4071,10 @@
   {
    "claim": "Who Ramappa was is known only from tradition; the 1213 inscription credits the general Rudra.",
    "beats": [
-    23,
-    26,
-    27,
-    29
+    34,
+    37,
+    38,
+    40
    ],
    "status": "legend",
    "sources": [
@@ -2976,8 +4086,8 @@
   {
    "claim": "Beside the temple is Ramappa Cheruvu, a reservoir built during the Kakatiya reign.",
    "beats": [
-    19,
-    20
+    30,
+    31
    ],
    "status": "fact",
    "sources": [
@@ -3002,10 +4112,10 @@
   {
    "claim": "Its sculptures and bracket figures show the dances and culture of the Kakatiya period.",
    "beats": [
-    31,
-    32,
-    33,
-    37
+    42,
+    43,
+    44,
+    54
    ],
    "status": "fact",
    "sources": [
@@ -3018,8 +4128,8 @@
   {
    "claim": "Jaya (Jayapa) Senapati, a general of King Ganapati, wrote the dance text Nrttaratnavali (AD 1253-4), which describes the Perani dance.",
    "beats": [
-    38,
-    39
+    55,
+    56
    ],
    "status": "fact",
    "sources": [
@@ -3031,8 +4141,8 @@
   {
    "claim": "Dr Nataraja Ramakrishna revived the Perini dance by studying the Ramappa sculptures and Jayapa's text.",
    "beats": [
-    40,
-    43
+    58,
+    64
    ],
    "status": "legend",
    "sources": [
@@ -3045,9 +4155,9 @@
   {
    "claim": "Delhi Sultanate armies attacked Warangal; Ulugh Khan took Prataparudra prisoner and Kakatiya rule ended in 1323.",
    "beats": [
-    71,
-    72,
-    73
+    105,
+    106,
+    107
    ],
    "status": "fact",
    "sources": [
@@ -3059,10 +4169,10 @@
   {
    "claim": "UNESCO inscribed the temple as a World Heritage Site on 25 July 2021 at the 44th session, India's 39th.",
    "beats": [
-    83,
-    84,
-    85,
-    82
+    122,
+    123,
+    124,
+    119
    ],
    "status": "fact",
    "sources": [
@@ -3074,8 +4184,8 @@
   {
    "claim": "The story that Marco Polo praised this temple has no proof: he praised Queen Rudrama Devi's rule; the 'brightest star' line is from an unnamed traveller.",
    "beats": [
-    86,
-    87
+    127,
+    128
    ],
    "status": "debunked",
    "sources": [
@@ -3083,6 +4193,361 @@
     "https://pib.gov.in/PressReleasePage.aspx?PRID=1738864"
    ],
    "quote": "Marco Polo, who visited South India during the reign of Queen Rudrama Devi (1269-89) paid rich tributes to her administration (Kakatiya University); PIB: 'one such traveler had remarked that the temple was the brightest star'."
+  },
+  {
+   "claim": "Under Ganapatideva the Telugu-speaking region was united under one rule for the first time; his kingdom reached the sea in the east (coastal Andhra).",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/kakatiya-rudreshwara-temple",
+    "https://livehistoryindia.com/story/monuments/ramappa-temple-legacy-of-the-kakatiyas"
+   ],
+   "quote": "Ganapatideva (1199-1261 CE.) was a great conqueror. By his prowess, he enlarged the frontiers of his kingdom up to the River Kaveri in the South and up to the sea in the east. ... For the first time the Telugu speaking region got united under one unified rule.",
+   "beats": [
+    11,
+    12
+   ]
+  },
+  {
+   "claim": "Ganapati (re)built the inner stone wall of Warangal fort with enormous granite blocks.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/kakatiya-rudreshwara-temple",
+    "https://en.wikisource.org/wiki/Historic_Landmarks_of_the_Deccan/Chapter_4"
+   ],
+   "quote": "Ganapati appears to have been responsible for rebuilding the city's inner wall, using enormous blocks of dressed granite.",
+   "beats": [
+    13
+   ]
+  },
+  {
+   "claim": "Historians believe the temple was built on the site of an older temple that had become dilapidated.",
+   "status": "legend",
+   "sources": [
+    "https://www.bbc.com/news/world-asia-india-58255574"
+   ],
+   "quote": "Historians believe that it was built on the site of an older temple that had since become dilapidated.",
+   "beats": [
+    17
+   ]
+  },
+  {
+   "claim": "A small four-pillared mandapa houses a dolerite pillar engraved on four sides with Recharla Rudra's ~200-line inscription in Telugu and Kannada scripts.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/kakatiya-rudreshwara-temple",
+    "https://theprint.in/india/floating-bricks-sandbox-tech-engineering-skill-behind-13th-c-telangana-temples-unesco-tag/706524"
+   ],
+   "quote": "A small Mandapa having four pillars supporting its flat roof houses a dolerite pillar on which is engraved 201 line inscription of the famous Recharla Rudra. (ThePrint: a basalt pillar that has about 204 lines (in Telugu and Kannada scripts) engraved on the four sides of it)",
+   "beats": [
+    21,
+    22
+   ]
+  },
+  {
+   "claim": "In December 1916 G. Yazdani took ink estampages of the Palampet inscriptions; L. D. Barnett of the British Museum edited and translated them (Nizam's Government, 1919).",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/dli.csl.8681"
+   ],
+   "quote": "In December 1916, Mr. G. Yazdani visited the temples at Palampet and Uparpalli and obtained ink estampages of all the inscriptions there, later on he approached Dr. L. D. Barnett, M.A., Litt.D., Keeper of Oriental Printed Books and MSS. in the British Museum, in connection with the editing of the epigraphs.",
+   "beats": [
+    23,
+    24
+   ]
+  },
+  {
+   "claim": "According to the inscription, Recharla Rudra built a big tank and a town here along with the Rudreswara temple.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/kakatiya-rudreshwara-temple",
+    "https://archive.org/details/dli.csl.8681",
+    "https://www.incredibleindia.gov.in/en/telangana/warangal/ramappa-temple"
+   ],
+   "quote": "According to the inscription of the four sides of the slab setup in the madapa of the courtyard of the main temple, Recharla Rudra constructed a big tank and a town named Akunuru on the tank bund and the Temple of Rudreshwara in the town.",
+   "beats": [
+    25
+   ]
+  },
+  {
+   "claim": "Rudra also built the Katesvara and Kamesvara temples on either side of the main temple.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/kakatiya-rudreshwara-temple",
+    "https://archive.org/details/dli.csl.8681",
+    "https://livehistoryindia.com/story/monuments/ramappa-temple-legacy-of-the-kakatiyas"
+   ],
+   "quote": "He also constructed Katesvara and Kamesvara Temples on the either side of the Rudreshwara Temple, which is popularly known as Ramappa Temple.",
+   "beats": [
+    26
+   ]
+  },
+  {
+   "claim": "Scholars read the names as memorials: Katesvara for Rudra's father and great-grandfather, Kamesvara for his grandfather.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/dli.csl.8681"
+   ],
+   "quote": "The name of Rudresvara commemorates Rudra himself; that of Katesvara commemorates Rudra's father and great-grandfather, and that of Kamesvara, his grandfather.",
+   "beats": [
+    27
+   ]
+  },
+  {
+   "claim": "The figures are bracket figures that support the overhanging stone eaves of the hall.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/kakatiya-rudreshwara-temple",
+    "https://livehistoryindia.com/story/monuments/ramappa-temple-legacy-of-the-kakatiyas"
+   ],
+   "quote": "38 Bracket figures are installed along the exterior of the Sabha Mandapa to provide support to the overhanging Kapota.",
+   "beats": [
+    45
+   ]
+  },
+  {
+   "claim": "The maiden bracket figures (Madanikas) are almost life-size.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/kakatiya-rudreshwara-temple",
+    "https://livehistoryindia.com/story/monuments/ramappa-temple-legacy-of-the-kakatiyas"
+   ],
+   "quote": "North and south the temple has porticoes with beautiful, almost life size figures of maidens (Madanikas) on either side of the doors of these porticoes.",
+   "beats": [
+    46
+   ]
+  },
+  {
+   "claim": "The black stone is dolerite: very hard to carve, but once cut and polished it takes a mirror-like polish and endures.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/kakatiya-rudreshwara-temple",
+    "https://www.incredibleindia.gov.in/en/telangana/warangal/ramappa-temple"
+   ],
+   "quote": "Dolerite is an extremely tough stone to carve, but once cut and polished, endures for all time, hence used in making the bracket figures and columns, which were very exquisitely carved and have taken mirror like polish",
+   "beats": [
+    50,
+    51
+   ]
+  },
+  {
+   "claim": "The temple is built mainly of local pink Chelvai sandstone, with granite, dolerite and sandstone beams.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/kakatiya-rudreshwara-temple",
+    "https://www.incredibleindia.gov.in/en/telangana/warangal/ramappa-temple",
+    "https://www.bbc.com/news/world-asia-india-58255574"
+   ],
+   "quote": "Pink Chelvai sandstone is mainly used in the construction of the temple. The Kakatiyas used sandstone for the main temple, but the beams of the temple are carved out of Granite, Dolerite and sandstone.",
+   "beats": [
+    52
+   ]
+  },
+  {
+   "claim": "Some pillar carvings are said to be so fine that a thread (or needle) can pass through them.",
+   "status": "legend",
+   "sources": [
+    "https://theprint.in/india/floating-bricks-sandbox-tech-engineering-skill-behind-13th-c-telangana-temples-unesco-tag/706524",
+    "https://archive.org/details/kakatiya-rudreshwara-temple"
+   ],
+   "quote": "One of the pillars has such fine, intricate carvings that a thread can be passed through them.",
+   "beats": [
+    53
+   ]
+  },
+  {
+   "claim": "One Madanika is said to dance in a pose described in Jaya Senapati's Nritta Ratnavali.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/kakatiya-rudreshwara-temple"
+   ],
+   "quote": "This Madanika is dancing in a pose as described by Jaya senapati in this book Nritta Ratnavali",
+   "beats": [
+    57
+   ]
+  },
+  {
+   "claim": "The Nandi is described as cut from one huge dolerite monolith, with veins carved under the skin, and seems to look at the onlooker from every angle.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/kakatiya-rudreshwara-temple"
+   ],
+   "quote": "The Nandi is cut out of a huge monolith rock of dolerite. ... A unique feature of this Nandi is that from which every angle you look at its face; it appears to be looking at the on-looker.",
+   "beats": [
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "claim": "ASI dossier: the foundation pit is 2-3 m deep, filled with sand, enclosed by dry-stone retaining walls without mortar and filled further; total sand ~6 m; floor slabs and columns rest on the sand bed.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/kakatiya-rudreshwara-temple"
+   ],
+   "quote": "excavate a wide foundation pit 2m to 3m deep below ground level and fill it with sand ... a retaining (basement) wall of dry stone masonry without any cementing mortar was constructed over the sand cushion ... Thus the total sand thickness from the bottom of the foundation pit to the top of the second retaining wall was about 6.00 m.",
+   "beats": [
+    68,
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "claim": "Experts say the stone members were tied with iron dowels so the temple vibrates as one monolithic unit in an earthquake.",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/kakatiya-rudreshwara-temple"
+   ],
+   "quote": "the Kakatiya engineers had integrated all the rock elements with iron dowels, thus creating stability even during earthquakes of moderate intensity. ... The structure vibrates as a monolithic member",
+   "beats": [
+    79,
+    80
+   ]
+  },
+  {
+   "claim": "Prof. Panduranga Rao says the temple survived earthquakes in the 17th and 18th centuries while houses around it collapsed.",
+   "status": "legend",
+   "sources": [
+    "https://theprint.in/india/floating-bricks-sandbox-tech-engineering-skill-behind-13th-c-telangana-temples-unesco-tag/706524"
+   ],
+   "quote": "According to him, the temple survived earthquakes in the 17th and 18th centuries even as the houses around it collapsed.",
+   "beats": [
+    83,
+    84
+   ]
+  },
+  {
+   "claim": "Some floor beams have failed and heaved up, yet the structure remains intact.",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/kakatiya-rudreshwara-temple",
+    "https://theprint.in/india/floating-bricks-sandbox-tech-engineering-skill-behind-13th-c-telangana-temples-unesco-tag/706524"
+   ],
+   "quote": "the floor beams have failed viloently creating upheavels to the tune of 10cm to 20cm have created differential settements in the structure and yet, the entire structure is intact. (ThePrint: The temple's pillars have sunk into the ground but despite this, the structure remains intact.)",
+   "beats": [
+    85
+   ]
+  },
+  {
+   "claim": "Experts say the brick clay (possibly from the tank bed) was mixed with organic matter such as husk/chaff, myrobalan and wood.",
+   "status": "legend",
+   "sources": [
+    "https://theprint.in/india/floating-bricks-sandbox-tech-engineering-skill-behind-13th-c-telangana-temples-unesco-tag/706524",
+    "https://archive.org/details/kakatiya-rudreshwara-temple"
+   ],
+   "quote": "The bricks were made of clay mixed with acacia wood, chaff, and myrobalan (a tree), making it sponge-like and allowing it to float on water. (ASI dossier: presumably using locally available clay from the tank beds (Kaolinite clay) mixed with organic resigns like gum Karea ... along with jute and rise husk)",
+   "beats": [
+    89,
+    90
+   ]
+  },
+  {
+   "claim": "A normal brick has a density of about 2.2 g/cc, against 0.85-0.90 g/cc for the floating bricks (less than half).",
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/kakatiya-rudreshwara-temple",
+    "https://theprint.in/india/floating-bricks-sandbox-tech-engineering-skill-behind-13th-c-telangana-temples-unesco-tag/706524",
+    "https://telanganatoday.com/floating-bricks-sandbox-technology-bag-unesco-tag-for-ramappa-temple"
+   ],
+   "quote": "These bricks float on water with a density ranging from 0.85gm./cc to 0.90gm/cc ... unlike the normal brick which takes about 20kg/cm2 with a density of about of 2.2gm/cc.",
+   "beats": [
+    98,
+    99
+   ]
+  },
+  {
+   "claim": "The ASI dossier says the floating bricks take higher strengths (over 30 kg/cm2) than a normal brick (~20 kg/cm2).",
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/kakatiya-rudreshwara-temple"
+   ],
+   "quote": "highly porous and with very low permeability and take higher strengths exceeding 30kg/cm2 unlike the normal brick which takes about 20kg/cm2",
+   "beats": [
+    100
+   ]
+  },
+  {
+   "claim": "Prof. Panduranga Rao's REC (NIT) Warangal team researched the temple from the 1980s and came upon the bricks.",
+   "status": "legend",
+   "sources": [
+    "https://theprint.in/india/floating-bricks-sandbox-tech-engineering-skill-behind-13th-c-telangana-temples-unesco-tag/706524",
+    "https://telanganatoday.com/the-crusaders-behind-ramappa-temple-unesco-tag"
+   ],
+   "quote": "It was his research back in the 1980s, along with a group of professors at the civil engineering department of the then Regional Engineering College (now National Institute of Technology), Warangal, that stumbled upon the bricks.",
+   "beats": [
+    114
+   ]
+  },
+  {
+   "claim": "In 2009 Panduranga Rao and retired IAS officer B.V. Papa Rao set up the Kakatiya Heritage Trust to win the heritage tag.",
+   "status": "legend",
+   "sources": [
+    "https://theprint.in/india/floating-bricks-sandbox-tech-engineering-skill-behind-13th-c-telangana-temples-unesco-tag/706524",
+    "https://telanganatoday.com/the-crusaders-behind-ramappa-temple-unesco-tag"
+   ],
+   "quote": "In 2009, Rao and B.V. Papa Rao, a retired civil servant of the Assam cadre, set up the Kakatiya Heritage Trust to secure the heritage tag.",
+   "beats": [
+    115
+   ]
+  },
+  {
+   "claim": "Rao is said to have given a live demonstration of the floating bricks to ICOMOS in Paris in 2019.",
+   "status": "legend",
+   "sources": [
+    "https://theprint.in/india/floating-bricks-sandbox-tech-engineering-skill-behind-13th-c-telangana-temples-unesco-tag/706524"
+   ],
+   "quote": "Ranga Rao had in fact provided a live demonstration of the floating bricks to the ICOMOS in Paris in 2019.",
+   "beats": [
+    117
+   ]
+  },
+  {
+   "claim": "The 2021 session met online (hosted from Fuzhou, China); the World Heritage Committee had 21 members.",
+   "status": "fact",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1738864",
+    "https://theprint.in/india/floating-bricks-sandbox-tech-engineering-skill-behind-13th-c-telangana-temples-unesco-tag/706524",
+    "https://telanganatoday.com/floating-bricks-sandbox-technology-bag-unesco-tag-for-ramappa-temple"
+   ],
+   "quote": "ShReddy stated that there were 21 Members in the World Heritage Committee with China currently as the Chair of the Committee (Telangana Today: the extended 44th session of the World Heritage Committee held online from Fuzhou in China)",
+   "beats": [
+    120
+   ]
+  },
+  {
+   "claim": "One country objected (citing ICOMOS), but most committee members backed the inscription (reported by ThePrint, citing The Hindu).",
+   "status": "legend",
+   "sources": [
+    "https://theprint.in/india/floating-bricks-sandbox-tech-engineering-skill-behind-13th-c-telangana-temples-unesco-tag/706524"
+   ],
+   "quote": "This led Norway to oppose the inscription of the temple, at the World Heritage Committee (WHC) in Fuzhou, China, on 25 July, before Russia got 17 other countries to back India's efforts",
+   "beats": [
+    121
+   ]
+  },
+  {
+   "claim": "Ramappa was the Indian government's only nomination for the World Heritage tag for 2019.",
+   "status": "fact",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1738864",
+    "https://telanganatoday.com/the-crusaders-behind-ramappa-temple-unesco-tag"
+   ],
+   "quote": "Ramappa temple, a 13th century engineering marvel named after its architect, Ramappa, was proposed by the government as its only nomination for the UNESCO World Heritage site tag for the year 2019.",
+   "beats": [
+    125
+   ]
+  },
+  {
+   "claim": "UNESCO lists it as 'Kakatiya Rudreshwara (Ramappa) Temple, Telangana'.",
+   "status": "fact",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1738864",
+    "https://telanganatoday.com/the-crusaders-behind-ramappa-temple-unesco-tag"
+   ],
+   "quote": "Just inscribed as @UNESCO #WorldHeritage site: Kakatiya Rudreshwara (Ramappa) Temple, Telangana, in #India",
+   "beats": [
+    126
+   ]
   }
  ]
 }

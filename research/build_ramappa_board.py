@@ -3,6 +3,9 @@
 Queued script (owner 2026-11-30): the college GPU makes its clips in the weekly session; the evening Phase 0 releases
 it as boards/<date>.json (it keeps "clip_board": "ramappa").
     python3.13 research/build_ramappa_board.py [queue_order]
+    python3.13 research/audits/audit_ramappa.py      # proof table (2026-12-17)
+    python3.13 research/audits/extend_ramappa.py     # +41 beats to 1,406 words for the Kiran voice (2026-12-18)
+A rebuild must run all three in this order: the audit and the extension edit the built board in place.
 
 Facts: Wikipedia, the photo archives (Wikimedia, Met, AIC) and OpenStreetMap were unreachable from the writing session
 (2026-12-01), so every fact comes from web-search results (UNESCO WHC 1570, indianculture.gov.in, Telangana Tourism,
