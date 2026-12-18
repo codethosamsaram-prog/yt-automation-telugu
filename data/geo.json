@@ -152,5 +152,22 @@
   ],
   "name": "Madakasira, Madakasira Mandal, Sri Sathya Sai District, Andhra Pradesh, 515301, India",
   "alternatives": []
+ },
+ "Pattadakal, Bagalkot, Karnataka|in": null,
+ "Pattadakal|in": {
+  "lonlat": [
+   75.816,
+   15.9484
+  ],
+  "name": "Pattadakallu, Badami taluku, Bagalkote, Karnataka, 587201, India",
+  "alternatives": []
+ },
+ "Virupaksha Temple, Pattadakal|in": {
+  "lonlat": [
+   75.8163,
+   15.9493
+  ],
+  "name": "Virupaksha temple, SH14, Bachinagudda, Badami taluku, Bagalkote, Karnataka, India",
+  "alternatives": []
  }
 }
