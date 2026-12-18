@@ -209,6 +209,7 @@ def main(max_clips: int = 6, gpu: str = "L40S", save: str = ""):
             continue
         cost = (r["secs"] + r["load_s"]) * price
         usd += cost
+        _add(cost, 1, gpu)                    # booked per clip: a run cut off midway still counts what it spent
         url = clipstore.put_clip(r["board"], r["id"], r["mp4"])
         made += 1
         if save:
@@ -217,6 +218,7 @@ def main(max_clips: int = 6, gpu: str = "L40S", save: str = ""):
         print(f"[modal] CLIP {r['board']}/{r['id']} {r['mode']} on {r['gpu']}: gen {r['gen_s']:.0f}s, total "
               f"{r['secs']:.0f}s (+load {r['load_s']:.0f}s) = ${cost:.3f} (Rs {cost * 85:.1f}); "
               f"{'uploaded' if url else 'already in the store'}")
-    usd += IDLE_S * price * min(len(jobs), 3)                          # containers idle until scale-down
-    _add(usd, made, gpu)
+    idle = IDLE_S * price * min(len(jobs), 3)                          # containers idle until scale-down
+    usd += idle
+    _add(idle, 0, gpu)
     print(f"[modal] made {made}/{len(jobs)} clips for ${usd:.2f} (about Rs {usd * 85:.0f}); month ${spent():.2f}")
