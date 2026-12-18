@@ -12,21 +12,33 @@ The work is split into two stages:
 
 ## Cloud mode (the default since 2026-11-26): the owner records, the cloud renders
 
-The owner narrates every video himself on his phone, **and he picks the topic** (owner's rule, 2026-11-27: never
-choose the topic or write a script before he has chosen). `<date>` = the EVENING CYCLE date in IST, YYYY-MM-DD:
+Since 2026-12-17 the voice is fully AI (Kiran) and since 2026-12-18 topics are AUTOMATIC (below); the older rules
+(he recorded, he picked the topic) are kept further down for reference only. `<date>` = the EVENING CYCLE date in IST, YYYY-MM-DD:
 `TZ=Asia/Kolkata date -d '-14 hours' +%F` (owner 2026-11-30: the cycle starts at 20:00 IST, so a run after midnight
 still belongs to the evening before). Each run, check the
 files in `boards/` and do exactly ONE of these phases:
 
-**No automatic release (owner 2026-12-15).** `boards/queue/*.json` holds ready scripts written ahead of time (their
-clips get made early on the Kaggle GPU). They are NEVER released on their own: the owner chooses each day between the
-ready scripts, the 5 new ideas and his own topic on the pick page (`web/public/pick.html` lists the queue for him).
+**DAILY AUTOMATIC (owner 2026-12-18, replaces "the owner picks every day").** The owner said "automatic": one video a
+day with no topic email and no pick. Each evening cycle (`<date>` as above), if `boards/<date>.json` doesn't exist yet:
+1. **His own pick first:** the newest `boards/<d>.choice.json` from the last 3 days that has no `boards/<d>.json` and was
+   never written (e.g. Roopkund, 2026-12-17): `git mv` it to `boards/<date>.choice.json` and do Phase B with it.
+2. **Otherwise release a ready script:** from `boards/queue/*.json`, the lowest `queue_order` whose `"category"` differs
+   from the last released board's (lowest `queue_order` if all are the same category): `git mv boards/queue/<slug>.json
+   boards/<date>.json`, audit it if it has under 15 `claims` or fails `python -m ytauto.writer`, commit
+   "board: <date> <topic> (auto from queue)", push.
+3. **Queue empty:** write a new script yourself straight to `boards/<date>.json` (topic: the queue writer's list, or the
+   least-used TOPIC MIX category), Phase B rules.
+The push starts the AI-voice render (`VOICE_MODE=tts`, Kiran); he only gets the review email with "Yes, publish".
+No Phase A topic email any more (old Phase A below is kept only for when he asks for picks again).
+`boards/queue/*.json` = ready scripts written ahead of time (their clips get made early on the Kaggle GPU).
+
+Older rule (owner 2026-12-15, replaced 2026-12-18): no automatic release; the owner chose each day on the pick page.
 
 **Queue writer** (a one-off writer told to "write a QUEUED script on <topic>"): same rules as Phase B, but write
 `boards/queue/<slug>.json` with top-level `"clip_board": "<slug>"` and `"queue_order": <n>`, validate, commit, push
 (`.github/workflows/clipqueue.yml` posts its clips to the GPU queue). Never write boards/<date>.json.
 
-**Phase A: propose topics** (no `boards/<date>.topics.json` yet; ALWAYS, even when the queue has scripts)
+**Phase A: propose topics** (OFF since 2026-12-18 "automatic"; only if the owner asks for topic picks again)
 1. Do steps 0-1 below (research), plus what's trending TODAY (owner's request 2026-11-28):
    - `python -m ytauto.trends`: Google Trends India, Telugu Google News, YouTube's India trending chart, most-read
      Telugu + India Wikipedia pages (digest printed, saved to data/trends.json).
