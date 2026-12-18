@@ -1,11 +1,12 @@
 {
  "2026-12": {
-  "usd": 3.8916,
-  "clips": 45,
+  "usd": 4.7416,
+  "clips": 54,
   "per_clip": {
    "L40S": 0.0812,
    "L40S-wan22-test-oom": 0.4,
-   "L40S-wan22-test": 0.2178
+   "L40S-wan22-test": 0.2178,
+   "L40S-unlogged-run": 0.0944
   }
  }
 }
