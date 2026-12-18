@@ -61,6 +61,9 @@ jobs:
           pip install -q -r requirements.txt
           for h in $(jq -r '"\(.since) \(input_filename)"' data/pending_clips/*.json | sort -n | cut -d' ' -f2); do
             sb=$(jq -r .storyboard "$h"); since=$(jq -r .since "$h")
+            # "not_before" (epoch s): e.g. YouTube's upload limit was hit, wait until it has cleared (2026-12-18)
+            nb=$(jq -r '.not_before // 0' "$h")
+            [ "$(date +%s)" -ge "${nb%.*}" ] || { echo "$sb waits until $(date -d @${nb%.*} -u +%FT%TZ)"; continue; }
             age_h=$(python -c "import time,sys;print(int((time.time()-float(sys.argv[1]))/3600))" "$since")
             if python -m ytauto.clip_status ready "$sb" || [ "$age_h" -ge 48 ]; then
               echo "starting render for $sb (held ${age_h} h)"
