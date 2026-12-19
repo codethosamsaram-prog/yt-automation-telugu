@@ -169,5 +169,115 @@
   ],
   "name": "Virupaksha temple, SH14, Bachinagudda, Badami taluku, Bagalkote, Karnataka, India",
   "alternatives": []
+ },
+ "Khatu, Sikar, Rajasthan|in": {
+  "lonlat": [
+   75.5551,
+   27.3695
+  ],
+  "name": "Khatu Road, Ringas, Sri Madhopur Tehsil, Sikar, Rajasthan, 332404, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     75.4786,
+     27.3722
+    ],
+    "name": "KHATU ROAD, Bhawanipura, Santoshpura, Sri Madhopur Tehsil, Sikar, Rajasthan, 332404, India"
+   },
+   {
+    "lonlat": [
+     75.4035,
+     27.3713
+    ],
+    "name": "Khatu Shyam Mandir Road, Khatoo, Danta Ramgarh Tehsil, Sikar, Rajasthan, 332602, India"
+   }
+  ]
+ },
+ "Kurukshetra, Haryana|in": {
+  "lonlat": [
+   76.8483,
+   29.9694
+  ],
+  "name": "Kurukshetra, Thanesar, Kurukshetra, Haryana, 136118, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     76.7631,
+     30.0607
+    ],
+    "name": "Kurukshetra, Haryana, India"
+   },
+   {
+    "lonlat": [
+     76.75,
+     30.0
+    ],
+    "name": "Kurukshetra, Haryana, India"
+   }
+  ]
+ },
+ "Dwarka, Devbhumi Dwarka, Gujarat|in": {
+  "lonlat": [
+   68.9802,
+   22.2505
+  ],
+  "name": "Dwarka, Sanskar, Dwarka, Okhamandal Taluka, Devbhumi Dwaraka, Gujarat, 361335, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     68.9601,
+     22.2501
+    ],
+    "name": "Dwarka, Hanuman Temple Road, Radhe, Dwarka, Okhamandal Taluka, Devbhumi Dwaraka, Gujarat, 361335, India"
+   }
+  ]
+ },
+ "Guwahati, Assam|in": {
+  "lonlat": [
+   91.7539,
+   26.1806
+  ],
+  "name": "Guwahati, Kamrup Metropolitan, Assam, 781001, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     91.6916,
+     26.1579
+    ],
+    "name": "Guwahati, Kamrup Metropolitan, Assam, India"
+   }
+  ]
+ },
+ "Khambhat, Gujarat|in": {
+  "lonlat": [
+   72.6243,
+   22.3167
+  ],
+  "name": "Khambhat, Khambhat Taluka, Anand, Gujarat, 388620, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     72.3938,
+     21.7201
+    ],
+    "name": "Gulf of Khambhat, Gujarat, India"
+   }
+  ]
+ },
+ "Delhi|in": {
+  "lonlat": [
+   77.2198,
+   28.6328
+  ],
+  "name": "Delhi, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     77.217,
+     28.6665
+    ],
+    "name": "Delhi, Old Delhi, Delhi, India"
+   }
+  ]
  }
 }
