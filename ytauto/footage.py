@@ -77,10 +77,14 @@ def relevant(query: str, text: str, every: bool) -> bool:
 def commons(query: str) -> list[dict]:
     """Wikimedia Commons videos whose TITLE shares a word with the query (its full-text search is noisy:
     'Hampi' returned clinical-trial explainers)."""
-    js = _get("https://commons.wikimedia.org/w/api.php", params={
-        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
-        "gsrsearch": f"{query} filetype:video", "gsrlimit": 20, "prop": "videoinfo",
-        "viprop": "url|size|mediatype|extmetadata"}).json()
+    for k in range(4):   # 'cirrussearch-too-busy-error' hits GitHub's shared runners now and then (2026-12-19)
+        js = _get("https://commons.wikimedia.org/w/api.php", params={
+            "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+            "gsrsearch": f"{query} filetype:video", "gsrlimit": 20, "prop": "videoinfo",
+            "viprop": "url|size|mediatype|extmetadata"}).json()
+        if "too-busy" not in str((js.get("error") or {}).get("code", "")):
+            break
+        time.sleep(5 * 2 ** k)
     if "error" in js or "query" not in js:
         print(f"[footage] commons {query!r}: {str(js.get('error') or 'no results')[:120]}", flush=True)
     out = []
