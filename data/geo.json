@@ -429,5 +429,61 @@
   ],
   "name": "Rajamahendravaram, Rajamahendravaram Urban Mandal, East Godavari, Andhra Pradesh, 533101, India",
   "alternatives": []
+ },
+ "Sohra, East Khasi Hills, Meghalaya|in": {
+  "lonlat": [
+   91.7292,
+   25.2777
+  ],
+  "name": "Sohra (Cherrapunji), Shella Bholaganj, East Khasi Hills, Meghalaya, 793108, India",
+  "alternatives": []
+ },
+ "Shillong, Meghalaya|in": {
+  "lonlat": [
+   91.8828,
+   25.576
+  ],
+  "name": "Shillong, East Khasi Hills, Meghalaya, 793001, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     91.8495,
+     25.5308
+    ],
+    "name": "Shillong, East Khasi Hills, Meghalaya, 793001, India"
+   }
+  ]
+ },
+ "Nongriat, East Khasi Hills, Meghalaya|in": {
+  "lonlat": [
+   91.6714,
+   25.251
+  ],
+  "name": "Nongriat, Shella Bholaganj, East Khasi Hills, Meghalaya, 793112, India",
+  "alternatives": []
+ },
+ "Mawsynram, Meghalaya|in": {
+  "lonlat": [
+   91.5825,
+   25.2988
+  ],
+  "name": "Mawsynram, East Khasi Hills, Meghalaya, India",
+  "alternatives": []
+ },
+ "Umsning, Ri-Bhoi, Meghalaya|in": {
+  "lonlat": [
+   92.0784,
+   25.856
+  ],
+  "name": "Umsning, Ri-Bhoi, Meghalaya, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     91.8873,
+     25.7455
+    ],
+    "name": "Umsning, Ri-Bhoi, Meghalaya, 793105, India"
+   }
+  ]
  }
 }

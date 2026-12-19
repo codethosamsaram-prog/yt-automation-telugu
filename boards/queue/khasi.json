@@ -319,6 +319,7 @@
   {
    "claim": "A living bridge takes decades if not centuries to complete; one studied bridge (#50, Siej) was still not fully functional after 66 years of growth.",
    "beats": [
+    1,
     51,
     52,
     53
@@ -690,8 +691,8 @@
    ]
   },
   {
-   "narration": "చెట్టు వేర్లు నదిని దాటి, అవతలి ఒడ్డున నేలలోకి దిగాయి.",
-   "narration_roman": "Chettu verlu nadhini daati, avathali odduna nelaloki dhigaayi.",
+   "narration": "ఇలాంటి వంతెన మొదలుపెడితే... సిక్స్టీ సిక్స్ ఏళ్ళైనా పూర్తి కాకపోవచ్చు! దాటేది మీ మనవళ్ళే!",
+   "narration_roman": "Ilaanti vanthena modhalupedithe... sixty six ellainaa poorthi kaakapovachhu! Dhaatedhi mee manavallee!",
    "chapter": 0,
    "search": "living root bridge Meghalaya",
    "visual_type": "ai_image",

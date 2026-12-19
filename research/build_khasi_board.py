@@ -198,13 +198,13 @@ B("ఈ వంతెనను ఎవరూ కట్టలేదు... ఇది 
           "realistic time-lapse plant growth, bark texture, flowing water; no people",
           "rushing river, dripping water, a deep organic creak")),
 ], tag=["grow", "stronger"])
-B("చెట్టు వేర్లు నదిని దాటి, అవతలి ఒడ్డున నేలలోకి దిగాయి.",
-  "Chettu verlu nadhini daati, avathali odduna nelaloki dhigaayi.", 0, [
+B("ఇలాంటి వంతెన మొదలుపెడితే... సిక్స్టీ సిక్స్ ఏళ్ళైనా పూర్తి కాకపోవచ్చు! దాటేది మీ మనవళ్ళే!",
+  "Ilaanti vanthena modhalupedithe... sixty six ellainaa poorthi kaakapovachhu! Dhaatedhi mee manavallee!", 0, [
     S("the end of a living root bridge where the thick roots dive into the soil of the far bank",
       "the roots gripping the earth like fingers", "wet black soil, stones clasped by roots, ferns, drops of water",
       "close-up at ground level, 35 mm lens", motion="pan_left"),
     P("Living root bridge Meghalaya"),
-], tag="grow")
+], tag=["grow", "decades"])
 B("ఇది కట్టుకథ కాదు. ఎయిటీన్ ఫార్టీ ఫోర్‌లో ఒక బ్రిటిష్ ఇంజనీర్ ఇలా రాశాడు.",
   "Idhi kattukatha kaadhu. Eighteen forty fourlo oka British engineer ilaa raashaadu.", 0,
   scene=DOC("Notes on the Kasia Hills, and People", YULE_SRC, "A LIVING BRIDGE",
