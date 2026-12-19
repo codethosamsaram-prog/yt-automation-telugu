@@ -5,7 +5,7 @@ import { DocumentaryProps, DocumentaryPropsT } from "./schema";
 import { totalFrames } from "./timeline";
 
 const empty: DocumentaryPropsT = {
-  fps: 60, transitionFrames: 18, musicVolume: 0.12, musicDuck: 0.45, sfxVolume: 0.35, ambienceVolume: 0.03, musicCues: [], captionFont: "Noto Sans Telugu", captions: false, scenes: [],
+  fps: 60, transitionFrames: 18, musicVolume: 0.12, musicDuck: 0.45, sfxVolume: 0.35, ambienceVolume: 0.03, musicCues: [], captionFont: "Noto Sans Telugu", captions: false, romanCaptions: false, scenes: [],
 };
 
 /** Always rendered with --props=<file> (pipeline/build.py writes it); duration comes from the scenes. */

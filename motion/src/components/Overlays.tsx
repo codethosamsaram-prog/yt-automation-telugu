@@ -123,7 +123,7 @@ export const RomanCaptions: React.FC<{ roman: string; words: z.infer<typeof Word
   const t = frame / fps;
   const rw = roman.replace(/\.\.\.|…/g, " ").split(/\s+/).filter(Boolean);
   if (!words.length || !rw.length) return null;
-  const timed = rw.map((w, i) => ({ w, ...words[Math.min(words.length - 1, Math.floor((i * words.length) / rw.length))] }));
+  const timed = rw.map((w, i) => ({ ...words[Math.min(words.length - 1, Math.floor((i * words.length) / rw.length))], w }));
   const chunks: typeof timed[] = [];
   for (const w of timed) {
     const cur = chunks[chunks.length - 1];
