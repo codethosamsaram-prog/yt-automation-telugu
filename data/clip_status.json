@@ -22,12 +22,19 @@
    "pct": 0,
    "ready": false
   },
-  "boards/queue/konark.json": {
-   "board_id": "konark",
+  "boards/queue/khasi.json": {
+   "board_id": "khasi",
    "done": 0,
-   "total": 10,
+   "total": 9,
    "pct": 0,
    "ready": false
+  },
+  "boards/queue/konark.json": {
+   "board_id": "konark",
+   "done": 10,
+   "total": 10,
+   "pct": 100,
+   "ready": true
   },
   "boards/queue/richest.json": {
    "board_id": "richest",
@@ -43,10 +50,10 @@
    "pct": 0,
    "ready": false
   },
-  "boards/2026-12-18.json": {
-   "board_id": "ramappa",
+  "boards/2026-12-19.json": {
+   "board_id": "2026-12-19",
    "done": 0,
-   "total": 10,
+   "total": 5,
    "pct": 0,
    "ready": false
   }
