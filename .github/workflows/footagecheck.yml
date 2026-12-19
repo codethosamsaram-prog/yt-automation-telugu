@@ -1,0 +1,33 @@
+# Real-footage smoke test (ytauto/footage.py, owner 2026-12-19 "add real video also"): search, download and cut 3
+# real clips on GitHub's runner (never on the owner's laptop), so a broken source shows here, not in a 1-hour render.
+name: footage-check
+on:
+  push:
+    branches: [main]
+    paths: ["ytauto/footage.py"]
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  footage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q requests python-dotenv
+      - name: Fetch 3 real clips
+        run: |
+          python - <<'PY'
+          from ytauto import footage
+          used, ok = set(), 0
+          for q in ("konark sun temple", "varanasi ganges", "himalaya snow"):
+              got = footage.fetch(q, 1, used)
+              print(q, "->", got and {k: got[k] for k in ("provider", "title", "license", "seconds")})
+              ok += bool(got and got["seconds"] >= 2)
+          assert ok == 3, f"only {ok}/3 footage clips"
+          PY
