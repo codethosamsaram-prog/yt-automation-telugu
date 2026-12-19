@@ -29,6 +29,13 @@
    "pct": 0,
    "ready": false
   },
+  "boards/queue/salarjung.json": {
+   "board_id": "salarjung",
+   "done": 0,
+   "total": 7,
+   "pct": 0,
+   "ready": false
+  },
   "boards/2026-12-18.json": {
    "board_id": "ramappa",
    "done": 10,
