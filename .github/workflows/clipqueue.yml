@@ -4,6 +4,8 @@
 name: clip-queue
 
 on:
+  schedule:
+    - cron: "20 0 * * *"    # 2026-12-19: just after the free image quotas reset, retry first-frame images that failed
   push:
     branches: [main]
     paths: ["boards/queue/*.json", "data/pending_clips/*.json"]
