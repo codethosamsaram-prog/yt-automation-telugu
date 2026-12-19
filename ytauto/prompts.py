@@ -14,6 +14,14 @@ AVOID = ("pagoda roofs, South Indian gopurams on North Indian temples, Western o
          "text, logo or watermark, CGI or cartoon look, deformed faces, extra limbs, water flowing uphill, "
          "modern electric poles, wires, cars, signboards or concrete in a historic scene, underexposed muddy shadows")
 
+# Clip ids hash the clip prompt. These are the boilerplate texts the first clips were hashed with: gpu_pull swaps the
+# current STYLE_VID / AVOID back to them before hashing, so editing the two lines above (the improve loop does) never
+# orphans clips already made. 2026-12-19: 702b3c9 added to AVOID and Ramappa's 10 made clips counted 0/10, holding its
+# re-render for hours. NEVER EDIT THESE TWO: edit STYLE_VID / AVOID instead.
+STYLE_VID_ID = "STYLE: photoreal Indian documentary reconstruction, natural physics, 24 fps motion blur."
+AVOID_ID = ("pagoda roofs, South Indian gopurams on North Indian temples, Western or Central Asian clothes or hats, any "
+            "text, logo or watermark, CGI or cartoon look, deformed faces, extra limbs, water flowing uphill")
+
 
 def still(s: dict) -> str:
     extra = f", {s['avoid']}" if s.get("avoid") else ""

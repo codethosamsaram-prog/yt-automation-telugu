@@ -77,8 +77,22 @@ def _source(sh: dict) -> str:
     return ""
 
 
-def shot_job_id(sh: dict, seed: int) -> str:
+def _raw_job_id(sh: dict, seed: int) -> str:
     return job_id((sh.get("video_prompt") or "").strip(), seed, sh.get("clip_from") or "text", _source(sh))
+
+
+def shot_job_id(sh: dict, seed: int) -> str:
+    """The clip's id, hashed with the original shared STYLE/AVOID text (prompts.*_ID) in place of the current one, so
+    a later edit of that shared text keeps every made clip valid. The worker still gets the current prompt."""
+    from . import prompts
+    vp = (sh.get("video_prompt") or "").strip()
+    vp = vp.replace(prompts.STYLE_VID, prompts.STYLE_VID_ID).replace(prompts.AVOID, prompts.AVOID_ID)
+    return job_id(vp, seed, sh.get("clip_from") or "text", _source(sh))
+
+
+def made_url(done: dict, job: dict) -> str | None:
+    """The made clip of a job, by its id or (clips made 2026-12-19 06:31-today under the edited AVOID) its raw id."""
+    return done.get(job["id"]) or (done.get(job["alt"]) if job.get("alt") else None)
 
 
 def _clip_shots(board: dict):
@@ -94,9 +108,10 @@ def jobs_for(board: dict) -> list[dict]:
     for i, k, sh, seed in _clip_shots(board):
         vp = sh["video_prompt"].strip()
         neg = ", ".join(x for x in (NEGATIVE, sh.get("negative") or "") if x)
-        out.append({"id": shot_job_id(sh, seed), "prompt": expand(vp, chars)[0], "negative": neg,
+        jid, raw = shot_job_id(sh, seed), _raw_job_id(sh, seed)
+        out.append({"id": jid, "prompt": expand(vp, chars)[0], "negative": neg,
                     "seconds": SECONDS, "seed": seed, "hero": bool(sh.get("hero")), "beat": i,
-                    "mode": sh.get("clip_from") or "text"})
+                    "mode": sh.get("clip_from") or "text", **({"alt": raw} if raw != jid else {})})
     out.sort(key=lambda j: (not j["hero"], j["beat"]))   # hero clips first
     return out
 
@@ -144,7 +159,7 @@ def attach_images(board: dict, board_id: str, jobs: list[dict], log=None) -> Non
     made, failed = 0, []
     for i, k, sh, seed in _clip_shots(board):
         j = want.get(shot_job_id(sh, seed))
-        if not j or j["id"] in done:
+        if not j or made_url(done, j):
             continue
         errors: list[str] = []
         try:
@@ -169,15 +184,15 @@ def publish(board: dict, board_id: str, log=None) -> int:
     if runlog.already_made(board.get("topic")):
         # owner 2026-12-18: an already-made video reuses its clips, never new ones: post only the made jobs, so no
         # worker (Modal/Kaggle) ever sees a missing clip of this video as work
-        done = set((clipstore.state(board_id).get("done") or {}))
-        jobs = [j for j in jobs if j["id"] in done]
+        done = clipstore.state(board_id).get("done") or {}
+        jobs = [j for j in jobs if made_url(done, j)]
         if log:
             log.event("clips", f"already-made video: reusing its {len(jobs)} made clips, no new clips (owner rule)")
         if not jobs:
             return 0
     attach_images(board, board_id, jobs, log)
     try:
-        clipstore.post(board_id, jobs)
+        clipstore.post(board_id, [{k: v for k, v in j.items() if k != "alt"} for j in jobs])
     except Exception as exc:  # noqa: BLE001 - the render still works with the free cloud GPUs
         if log:
             log.event("clips", f"could not post clip jobs: {exc}")
@@ -193,7 +208,8 @@ def status(board_id: str) -> dict:
 
 def wait(board: dict, board_id: str, log=None) -> int:
     """Block until every posted clip is back (or WAIT_MIN passed), download them. Returns how many arrived."""
-    want = {j["id"] for j in jobs_for(board)}
+    jobs = jobs_for(board)
+    want = {j["id"] for j in jobs}
     if not want or not clipstore.token():
         return 0
     CACHE.mkdir(parents=True, exist_ok=True)
@@ -206,8 +222,9 @@ def wait(board: dict, board_id: str, log=None) -> int:
             done = {}
             if log:
                 log.event("clips", f"clip status failed: {exc}")
-        for jid, url in done.items():
-            if jid in want and jid not in _got:
+        for j in jobs:
+            jid, url = j["id"], made_url(done, j)
+            if url and jid not in _got:
                 dst = CACHE / f"{jid}.mp4"
                 if not dst.exists():
                     dst.write_bytes(requests.get(url, timeout=120).content)

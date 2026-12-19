@@ -34,11 +34,11 @@ def count(board_path: str | Path) -> tuple[int, int]:
     p = Path(board_path)
     from . import writer   # expands structured still/clip fields into video_prompt, exactly as publish does
     board = writer.load(p, None, check_history=False)
-    want = {j["id"] for j in gpu_pull.jobs_for(board)}
-    if not want:
+    jobs = gpu_pull.jobs_for(board)
+    if not jobs:
         return 0, 0
     done = gpu_pull.status(gpu_pull.board_id(p)).get("done") or {}
-    return len(want & set(done)), len(want)
+    return sum(1 for j in jobs if gpu_pull.made_url(done, j)), len(jobs)
 
 
 def pct(board_path) -> float:
