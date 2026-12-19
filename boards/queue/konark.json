@@ -146,7 +146,7 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "ఓడల్ని లాగిందా?",
+     "label": "PULLED SHIPS?",
      "clip": {
       "t0": "two wooden ships ride the dark waves; a faint glow pulses on top of the temple on the shore.",
       "t1": "both ships slowly turn and drift toward the shore, sails straining against the wind.",
@@ -155,7 +155,8 @@
       "physics": "real wave and ship physics; the temple stays solid; only the glow and the ships move",
       "sound": "storm wind, creaking wood, an eerie low drone"
      },
-     "hero": true
+     "hero": true,
+     "label_te": "ఓడల్ని లాగిందా?"
     }
    ]
   },
@@ -181,7 +182,8 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "అయస్కాంతం?"
+     "label": "A MAGNET?",
+     "label_te": "అయస్కాంతమా?"
     }
    ]
   },
@@ -342,7 +344,8 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "ఇసుక లోపల?"
+     "label": "SAND INSIDE?",
+     "label_te": "లోపల ఇసుక?"
     }
    ]
   },
@@ -455,7 +458,7 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "1250"
+     "label": "1250 AD"
     }
    ]
   },
@@ -506,7 +509,8 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "నరసింహ దేవుడు"
+     "label": "NARASIMHA DEVA I",
+     "label_te": "మొదటి నరసింహ దేవుడు"
     }
    ]
   },
@@ -714,7 +718,8 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "ARKA = SUN"
+     "label": "ARKA = SUN",
+     "label_te": "అర్క అంటే సూర్యుడు"
     }
    ]
   },
@@ -926,7 +931,8 @@
       "physics": "nothing changes shape; only the camera and the light move",
       "sound": "a conch, rising drums"
      },
-     "hero": true
+     "hero": true,
+     "label_te": "రాతి రథం"
     }
    ]
   },
@@ -1084,7 +1090,7 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "12 FEET"
+     "label": "9.5 FEET"
     }
    ],
    "callout": "2.9 మీటర్లు"
@@ -1333,7 +1339,8 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "SUNDIAL"
+     "label": "SUNDIAL",
+     "label_te": "సూర్య గడియారం"
     }
    ]
   },
@@ -1485,7 +1492,8 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "NO MORTAR"
+     "label": "NO MORTAR",
+     "label_te": "సిమెంట్ లేదు"
     }
    ]
   },
@@ -1536,7 +1544,8 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "IRON BEAMS"
+     "label": "IRON BEAMS",
+     "label_te": "ఇనుప దూలాలు"
     }
    ]
   },
@@ -1660,7 +1669,8 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "బిసు మహారాణా"
+     "label": "BISU MAHARANA",
+     "label_te": "ప్రధాన శిల్పి"
     }
    ]
   },
@@ -1686,7 +1696,8 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "pan_left",
-     "label": "1200 శిల్పులు"
+     "label": "1200 SCULPTORS",
+     "label_te": "పన్నెండు వందల మంది"
     }
    ]
   },
@@ -1737,7 +1748,8 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "3 రోజులు"
+     "label": "3 DAYS",
+     "label_te": "అదే గడువు"
     }
    ]
   },
@@ -1790,7 +1802,8 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "ధర్మపదుడు"
+     "label": "DHARMAPADA",
+     "label_te": "బిసు కొడుకు"
     }
    ]
   },
@@ -2184,7 +2197,8 @@
       "camera": "static macro shot",
       "physics": "real magnetic pull, nails slide and click",
       "sound": "metal clicks, a low hum"
-     }
+     },
+     "label_te": "సహజ అయస్కాంతం"
     }
    ]
   },
@@ -2472,7 +2486,8 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "IRON ROD"
+     "label": "IRON ROD",
+     "label_te": "ఇనుప కడ్డీ"
     }
    ]
   },
@@ -2574,7 +2589,8 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "ఎలా కూలింది?"
+     "label": "HOW DID IT FALL?",
+     "label_te": "ఎలా కూలింది?"
     }
    ]
   },
@@ -2600,7 +2616,7 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "zoom_in",
-     "label": "229 FEET",
+     "label": "~227 FEET",
      "clip": {
       "t0": "the camera starts at the stone wheels at the base.",
       "t1": "it tilts up the soaring carved tower.",
@@ -3395,7 +3411,8 @@
       "avoid": "South Indian gopuram, white-washed or painted temple, marble, tiles, tube lights, plastic, phones, pagoda roof, English text"
      },
      "motion": "pan_right",
-     "label": "3 YEARS?"
+     "label": "STILL GOING",
+     "label_te": "ఇంకా సాగుతోంది"
     }
    ]
   },
