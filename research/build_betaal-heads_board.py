@@ -88,8 +88,8 @@ G_WARM = "warm saffron and earth tones, gentle contrast"
 G_DARK = "near-monochrome blue-black with ember-orange highlights, eerie folk-horror mood"
 G_EPIC = "painterly epic realism, warm amber against deep blue, cinematic haze"
 
-AVOID = ("modern buildings, cars, phones, plastic, cement, tube lights, Western vampire clichés (fangs, capes, coffins), "
-         "Chinese or Japanese style, English text, gore, blood, wounds, severed body parts shown graphically")
+AVOID = ("modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, "
+         "English text, gore, blood, wounds, severed body parts")
 
 CUR = dict(P=COURTIERS, S=COURT, W=STILL, L=LAMP, G=G_MYST)
 
@@ -184,8 +184,8 @@ B("అన్న తలను భర్త శరీరానికి... ఇద�
       "Durga idol and the bell behind", "medium two-shot, 35 mm lens", P=YOUTHS),
     P("Durga Slaying the Buffalo Demon sculpture"),
 ], reveal=True, tag="swap")
-B("ఇప్పుడు చెప్పండి... ఆమె భర్త ఎవరు? తల ఉన్నవాడా? శరీరం ఉన్నవాడా?",
-  "Ippudu cheppandi... aame bhartha evaru? Thala unnavaadaa? Shareeram unnavaadaa?", 0, [
+B("ఆమె భర్త ఎవరు? తల ఉన్నవాడా? శరీరం ఉన్నవాడా?",
+  "Aame bhartha evaru? Thala unnavaadaa? Shareeram unnavaadaa?", 0, [
     S(f"{MAD} standing frozen between the two young men, looking from one to the other", "her impossible choice",
       "both men reaching a hand towards her, a lamp between them, deep shadows", "over-the-shoulder shot, 50 mm",
       label="భర్త ఎవరు?"),
@@ -207,8 +207,8 @@ B("ఈ ప్రశ్న అడిగింది ఒక మనిషి కా
       "close two-shot, 35 mm lens, low angle"),
     P("Indian painting cremation ground night"),
 ], tag="frame")
-B("జవాబు తెలిసీ చెప్పకపోతే... ఆ రాజు తల వంద ముక్కలవుతుందని శాపం!",
-  "Javaabu thelisee cheppakapothe... aa raaju thala vandha mukkalavuthundhani shaapam!", 0, [
+B("జవాబు తెలిసీ చెప్పకపోతే... ఆ రాజు తల వంద ముక్కలవుతుందని కథలో శాపం!",
+  "Javaabu thelisee cheppakapothe... aa raaju thala vandha mukkalavuthundhani kathalo shaapam!", 0, [
     S(f"{KING} walking grim-faced through the cremation ground, cracks of red light drawn faintly around his head "
       "like a warning", "the curse hanging over him", "a red glow, swirling ash, the corpse on his shoulder",
       "medium close-up, 50 mm lens", label="వంద ముక్కలు"),
@@ -316,9 +316,24 @@ B("ఈ రోజు దాని పేరు పైఠాన్. ఈ రాజ�
       P="distant figures in dhotis and sarees at the ghats", Sx="Pratishthana on the Godavari, ancient Deccan",
       W=CLEAR, L=DAWN, G=G_WARM),
 ], tag="andhra")
+B("పద్దెనిమిదో శతాబ్దంలో, జైపూర్ రాజు జైసింగ్ ఆజ్ఞతో... ఈ కథలు బ్రజ్ భాషలోకి వచ్చాయి.",
+  "Padhdhenimidho shathaabdhamlo, Jaipur raaju Jaisingh aagnatho... ee kathalu Braj bhaashaloki vachhaayi.", 1, [
+    P("Jaipur painting Rajput court"),
+    S("an 18th-century Rajput court scholar copying a manuscript under a carved marble arch, a king listening",
+      "the first translation", "miniature-painting colours, a hookah, cushions, a peacock fan", "medium shot, "
+      "50 mm lens", P="an 18th-century Rajput king in a turban and jama, and a scholar in white",
+      Sx="an 18th-century Jaipur palace hall"),
+], tag="translations")
+B("తర్వాత హిందీలో బైతాల్ పచీసీ అయ్యాయి. తెలుగు, తమిళం, కన్నడ, బెంగాలీ... ఎన్నో భాషల్లోకి వెళ్ళాయి.",
+  "Tharvaatha Hindilo Baithaal Pacheesee ayyaayi. Telugu, Thamilam, Kannada, Bengali... enno bhaashalloki vellaayi.",
+  1, [
+    S("a pile of old printed storybooks in many Indian scripts on a wooden table, the same king-and-spirit "
+      "picture on every cover", "one story, many languages", "Telugu, Tamil, Kannada, Bengali and Devanagari "
+      "letters blurred, a brass lamp", "top-down, 35 mm lens", P=NOBODY, Sx=LIB, avoid="readable logos, English"),
+], tag="translations")
 CUR.update(P=f"{KING} on his throne", S=COURT, W=STILL, L=LAMP, G=G_MYST)
-B("ఆ రాజు పేరు త్రివిక్రమసేనుడు. ప్రతి రోజూ అతని సభకు ఒక సన్యాసి వచ్చేవాడు.",
-  "Aa raaju peru Thrivikramasenudu. Prathi roju athani sabhaku oka sanyaasi vachhevaadu.", 1, [
+B("కథలో ఆ రాజు పేరు త్రివిక్రమసేనుడు. రోజూ అతని సభకు ఒక సన్యాసి వచ్చేవాడు.",
+  "Kathalo aa raaju peru Thrivikramasenudu. Roju athani sabhaku oka sanyaasi vachhevaadu.", 1, [
     S(f"{KING} seated on a lion throne in a pillared hall as a thin ash-smeared mendicant bows before him",
       "the daily visit", "courtiers watching, brass lamps, a carved canopy", "wide shot, 35 mm lens",
       P="a thin ascetic in his 50s with matted hair, rudraksha beads and an ochre cloth, bowing"),
@@ -356,6 +371,12 @@ B("ఖజానా తెరిస్తే, పండ్లన్నీ కు�
   scene=CHECK("పదేళ్ళ కానుకల రహస్యం", [("పండ్లు: కుళ్ళిపోయాయి", False, 1.0), ("లోపల: రత్నాల కుప్ప", True, 3.0),
                                         ("సన్యాసి: ఏం కావాలి?", False, 5.0)]),
   visual="checklist: the treasury secret", search="ruby gemstone", tag="fruit")
+B("సంతోషంతో రాజు ఆ రత్నాలన్నీ... ఖజానా అధికారికే బహుమతిగా ఇచ్చేశాడు!",
+  "Santhoshamtho raaju aa rathnaalannee... khajaanaa adhikaarike bahumathigaa ichhesaadu!", 1, [
+    S("a king pouring a heap of glowing jewels into the trembling hands of an astonished old treasurer",
+      "the generous king", "rubies and emeralds sparkling, courtiers gasping", "medium close-up, 50 mm lens",
+      P=f"{KING} and an elderly treasurer in a white turban"),
+], tag="fruit")
 B("సన్యాసి రహస్యంగా చెప్పాడు... నా మంత్ర సాధనకు ఒక వీరుడి సాయం కావాలి.",
   "Sanyaasi rahasyamgaa cheppaadu... naa manthra saadhanaku oka veerudi saayam kaavaali.", 1, [
     S("the mendicant whispering into the king's ear in an empty side chamber of the palace", "the secret request",
@@ -370,8 +391,8 @@ B("కృష్ణపక్షం రాత్రి... శ్మశానంల
     P("banyan tree night"),
 ], tag="fruit")
 CUR.update(P=f"{KING} in a black cloak, sword in hand", S=GROUND, W=NIGHT, L=PYRE, G=G_DARK)
-B("ఆ రాత్రి రాజు నల్లని వస్త్రం కప్పుకుని, కత్తి పట్టుకుని... ఒంటరిగా బయలుదేరాడు.",
-  "Aa raathri raaju nallani vasthram kappukuni, katthi pattukuni... ontarigaa bayaludheraadu.", 1, [
+B("కథ ప్రకారం, ఆ రాత్రి రాజు నల్లని వస్త్రం కప్పుకుని... కత్తితో ఒంటరిగా బయలుదేరాడు.",
+  "Katha prakaaram, aa raathri raaju nallani vasthram kappukuni... katthitho ontarigaa bayaludheraadu.", 1, [
     S(f"{KING} slipping out of a palace side gate at night, head wrapped in black cloth, sword drawn", "leaving "
       "alone", "torches far away, a sleeping guard", "medium wide, 35 mm lens", Sx="an ancient palace side gate"),
 ], tag="ground")
@@ -408,6 +429,12 @@ B("అప్పుడు రాజుకు అర్థమైంది... ఆ �
     S(f"{VET} as a ghostly grey shape inside the shrouded corpse, visible like smoke", "the spirit inside",
       "faint glow, mist, the tree behind", "medium close-up, 50 mm lens", P=VET, Sx=TREE, L=MOON),
 ], tag="ground")
+B("ఈ భేతాళుడు యూరప్ రక్తపిశాచి కాదు... ధైర్యాన్ని మెచ్చుకునే చిలిపి ఆత్మ అని పెంజర్ అంటారు.",
+  "Ee Bhethaaludu Europe rakthapishaachi kaadhu... dhairyaanni mechhukune chilipi aathma ani Penzer antaaru.", 1, [
+    S(f"{VET} sitting cross-legged on a branch of the twisted tree, chin on hand, watching the king with amused "
+      "eyes", "a mischievous spirit, not a monster", "mist, moonlight, a jackal below", "medium shot, 50 mm lens",
+      P=VET, Sx=TREE, L=MOON),
+], tag="vetala_nature")
 B("శవం మళ్ళీ చెట్టుకే వేలాడింది. రాజు మళ్ళీ ఎక్కి, భుజాన వేసుకుని, మౌనంగా నడిచాడు.",
   "Shavam malli chettuke vrelaadindhi. Raaju malli ekki, bhujaana vesukuni, mounamgaa nadichaadu.", 1, [
     S(f"{KING} walking silently through mist with the shrouded corpse over his shoulder", "the silent walk",
@@ -494,8 +521,8 @@ B("చూసిన క్షణమే ఆమె కూడా అతన్ని 
       "flat washing stones, a donkey, sunlit river", "wide shot, 35 mm lens",
       P=f"{MAD} and her young husband in a white dhoti"),
 ], tag="tale_open")
-B("ఒక రోజు మదనసుందరి అన్నయ్య వచ్చాడు. చెల్లెలు ఆనందంగా ఎదురెళ్ళింది.",
-  "Oka roju Madhanasundhari annayya vachhaadu. Chellelu aanandhamgaa edhurellindhi.", 2, [
+B("కథలో ఒక రోజు మదనసుందరి అన్నయ్య వచ్చాడు. చెల్లెలు ఆనందంగా ఎదురెళ్ళింది.",
+  "Kathalo oka roju Madhanasundhari annayya vachhaadu. Chellelu aanandhamgaa edhurellindhi.", 2, [
     S(f"{MAD} running to greet her elder brother arriving at the village gate", "the brother arrives",
       "dust on the road, a cloth bag on his shoulder", "medium wide, 35 mm lens",
       P=f"{MAD} and her brother, a young man of 22 in a white dhoti and red shawl"),
@@ -626,8 +653,8 @@ B("నీ ధైర్యం నాకు నచ్చింది. తలలన
       "eighteen arms faint in the light, a lotus, divine haze", "wide dreamy shot, 35 mm lens",
       P="the goddess Durga as divine light in the clouds", Sx="golden clouds above a temple", L=DIVINE, G=G_EPIC),
 ], tag="boon")
-B("ఇది దేవి వరం. ఆ గ్రంథంలో దేవి మాటలు... సరిగ్గా ఇలాగే ఉన్నాయి.",
-  "Idhi dhevi varam. Aa granthamlo dhevi maatalu... sariggaa ilaage unnaayi.", 3,
+B("కథలో ఇది దేవి వరం. ఆ గ్రంథంలో దేవి మాటలు... సరిగ్గా ఇలాగే ఉన్నాయి.",
+  "Kathalo idhi dhevi varam. Aa granthamlo dhevi maatalu... sariggaa ilaage unnaayi.", 3,
   scene=DOC("The Changed Heads", OS6 + ", ch. LXXX", "THE BOON",
             ["Do not act rashly, my daughter! I am pleased with the exceeding courage which thou hast displayed, "
              "though a mere girl: join the heads of thy husband and thy brother to their bodies, and by virtue "
@@ -695,7 +722,7 @@ B("భేతాళుడు అడిగాడు... రాజా, ఈ ఇద్
 B("మీరైతే ఏం చెప్తారు? ఒక్క క్షణం వీడియో ఆపి... ఆలోచించండి.",
   "Meeraithe em chepthaaru? Okka kshanam video aapi... aalochinchandi.", 4, [
     S("a single oil lamp flame burning steadily in total darkness", "a pause to think",
-      "smoke curling slowly, nothing else", "extreme close-up, 85 mm lens", P=NOBODY, Sx="pure darkness",
+      "smoke curling slowly, nothing else", "extreme close-up, 85 mm lens", P=NOBODY, Sx="a pure black void with nothing in it",
       L="a single small flame", G=G_MYST),
 ], tag="riddle")
 B("రాజు ఒక్క క్షణం కూడా ఆగలేదు. ఆయన జవాబు...",
@@ -751,6 +778,13 @@ B("భార్య తలది కాదు... శరీరానిది అ�
       "argument", "mist, a soft spotlight", "symbolic medium shot, 50 mm lens", Sx="a dark symbolic void",
       L=DIVINE, G=G_MYST),
 ], tag="burton")
+B("బర్టన్ కథలో గుడే లేదు. అడవి దొంగలు తలలు నరికితే... భర్త నేర్పిన మంత్రంతో భార్య బతికిస్తుంది.",
+  "Burton kathalo gude ledhu. Adavi dhongalu thalalu narikithe... bhartha nerpina manthramtho bhaarya bathikisthundhi.",
+  4, [
+    S("a young woman in a forest at dusk tying a magic thread around a sleeping man's neck, whispering a mantra",
+      "Burton's version", "a hollow tree, dropped bows and arrows, fading light, no blood", "medium shot, 50 mm",
+      P="a young Indian woman in a simple saree", Sx="a dark ancient Indian forest at dusk", L=GOLD, G=G_MYST),
+], tag="burton")
 B("పెంజర్ ప్రకారం బర్టన్ పుస్తకం అనువాదం కాదు... సొంత కల్పనలు కలిపిన స్వేచ్ఛా రూపం.",
   "Penzer prakaaram Burton pusthakam anuvaadham kaadhu... sontha kalpanalu kalipina swechhaa roopam.", 4, [
     S("a Victorian explorer's writing desk with a quill, an oil lamp, a map of India and a stack of manuscripts",
@@ -795,6 +829,19 @@ B("ఈ తలల కథ భారతదేశం దాటి... యూరప్
       "the story travels", "sailing ships, caravans drawn in the margins", "top-down, 35 mm lens", P=NOBODY,
       Sx="an antique world map on a table", L=LAMP, G=G_WARM),
 ], tag="mann")
+B("జర్మన్ మహాకవి గోథే కూడా... తన లెజెండ్ కవితలో ఈ కథను వాడుకున్నాడని పెంజర్ అంటారు.",
+  "German mahaakavi Goethe kooda... thana Legende kavithalo ee kathanu vaadukunnaadani Penzer antaaru.", 5, [
+    S("a quill pen and an open leather-bound book of German verse beside a candle in a dark study",
+      "the poet's borrowing", "ink pot, dried flowers, an old map of India pinned to the wall", "close-up, 50 mm",
+      P=NOBODY, avoid="readable text, real faces, portraits"),
+], tag="goethe")
+B("అందులో ఒక కొడుకు తొందరలో... తల్లి తలను ఇంకో స్త్రీ శరీరానికి అతికిస్తాడు!",
+  "Andhulo oka koduku thondharalo... thalli thalanu inko sthree shareeraaniki athikisthaadu!", 5, [
+    S("a young Indian man by the Ganges at dusk, frozen in horror as a woman rises before him, divine light "
+      "around her", "Goethe's version of the mistake", "the river, a fallen water pitcher, temple silhouettes, "
+      "no blood", "medium wide, 35 mm lens", P="a young Brahmin man in a dhoti and a woman in a white saree",
+      Sx="the banks of the Ganges at dusk", L=GOLD, G=G_MYST),
+], tag="goethe")
 B("జర్మన్ రచయిత థామస్ మాన్... దీని మీద ఒక పూర్తి నవల రాశాడు.",
   "German rachayitha Thomas Mann... dheeni meedha oka poorthi navala raasaadu.", 5, [
     S("a writer seen from behind at a desk, typing under a lamp, an Indian bronze figure on the shelf",
@@ -812,7 +859,7 @@ B("నైంటీన్ ఫార్టీ వన్‌లో దాని ఇ�
   "Nineteen forty one lo dhaani English anuvaadham... London, Americaallo vidudhalaindhi.", 5, [
     S("a 1940s bookshop window with stacks of new hardback novels, rain outside", "the book arrives",
       "a bicycle, umbrellas, warm light inside", "medium wide, 35 mm lens", P="1940s passers-by, from behind",
-      Sx="a 1940s London street bookshop", W="rain", L="warm shop light", avoid="readable signs, logos"),
+      Sx="a 1940s London street bookshop", W="steady evening rain", L="warm shop light", avoid="readable signs, logos"),
 ], tag="mann")
 B("మొదటి పేజీలో అంకితం... భారత విద్యల పండితుడు హైన్రిచ్ జిమ్మర్‌కు.",
   "Modhati pejeelo ankitham... Bhaaratha vidhyala pandithudu Heinrich Zimmerku.", 5,
@@ -994,6 +1041,12 @@ B("రాజు కోరిన వరం ఒక్కటే... ఈ ఇరవై
   scene=CHECK("రాజు కోరిన వరం", [("ఇరవై నాలుగు ప్రశ్నలు, జవాబులు", True, 1.0),
                                   ("ఇరవై ఐదో ముగింపు కథ", True, 2.6), ("భూమి మీద ఎప్పటికీ ప్రసిద్ధి", True, 4.2)]),
   visual="checklist: the king's boon", search="Kathasaritsagara", tag="ending")
+B("కథ ప్రకారం భేతాళుడు ఇంకో మాట అన్నాడు... ఈ కథలు చదివే చోట, దెయ్యాలకు శక్తి ఉండదు!",
+  "Katha prakaaram Bhethaaludu inko maata annaadu... ee kathalu chadhive chota, dheyyaalaku shakthi undadhu!", 6, [
+    S(f"{VET} rising out of the corpse as a ribbon of white mist and fading into the dawn sky, smiling",
+      "the spirit's farewell", "pyres dying out, first light, birds", "wide low angle, 24 mm lens", P=VET,
+      Sx=GROUND, W=CLEAR, L=DAWN, G=G_WARM),
+], tag="ending")
 B("వెయ్యేళ్ళ తర్వాత... చందమామ నుంచి మన ఫోన్ల దాకా, ఆ కథలు ఇంకా బతికే ఉన్నాయి!",
   "Veyyella tharvaatha... Chandamaama nunchi mana phonla dhaakaa, aa kathalu inkaa bathike unnaayi!", 6, [
     S("a glowing old storybook open on a table, painted figures of a king and a spirit rising out of it as light",
@@ -1054,7 +1107,7 @@ claims = [
       "That one of the two, on whom her husband's head was fixed, was her husband, for the head is the chief of the "
       "limbs, and personal identity depends upon it."),
     C("The Vetala's threat: if the king knows the answer and does not tell, his head will split into a hundred "
-      "pieces.", ["curse"], "fact", [PZ6, PZ6T],
+      "pieces.", ["curse"], "legend", [PZ6],
       "And if, King, you do not tell me the truth, though you know it, this head of yours shall certainly split in a "
       "hundred pieces."),
     C("When the king answers, the Vetala leaves his shoulder and returns to its tree (Burton: the Baital returns to "
@@ -1076,9 +1129,22 @@ claims = [
       "He places the hero of the Vetala tales in Pratishthana on the banks of the Godavari ... and so was probably "
       "connected with the Andhras (or Telugus), who under Satakarni had pushed northwards from their capital, "
       "Pratishthana"),
+    C("The Vetala tales were first translated from Sanskrit into Braj-bhasha (by Surati Misar, under orders from Jai "
+      "Singh of Jaipur), then into Hindi as the Baital Pachisi, and also into Bengali, Kannada, Telugu, Tamil and "
+      "other languages.", ["translations"], "fact", [PZ6, BUR],
+      "The first translation from the Sanskrit was into Braj-bhasha ... made by Surati Misar, under orders from Jai "
+      "Singh Sawai, Raja of Jaipur ... There are also translations in Bengali, Kanarese, Telugu, Gujarati, Tamil, "
+      "Marathi"),
+    C("Penzer describes the Vetala of Hindu fiction as a mischievous, 'sporting' goblin who admires bravery, by no "
+      "means an exact counterpart of the East European blood-sucking vampire.", ["vetala_nature"], "legend", [PZ6],
+      "the Vetala of Hindu fiction is by no means an exact counterpart of the blood-sucking vampire of Eastern Europe"),
+    C("Penzer notes (after Benfey) that Goethe took part of his Legende from this tale: a son hastily puts his "
+      "mother's head on the trunk of another woman.", ["goethe"], "legend", [PZ6],
+      "Benfey has already shown that Goethe took that part of his Legende ... which is based on this tale ... puts "
+      "her head by mistake on the trunk of a female criminal"),
     C("The story says the mendicant Kshantishila gave King Trivikramasena a fruit every day for ten years; a pet "
       "monkey bit one open and found a priceless jewel; the treasury held a heap of jewels where the fruits had "
-      "rotted.", ["fruit"], "legend", [PZ6],
+      "rotted; the king gave those jewels to the treasurer.", ["fruit"], "legend", [PZ6],
       "In this way ten years passed. ... While the monkey was eating that fruit it burst open, and there came out of "
       "it a splendid priceless jewel."),
     C("The story says the king went alone at night to the cremation ground, was sent south to a simsapa tree with a "
@@ -1106,7 +1172,8 @@ claims = [
     C("In the story a voice from the air says: do not act rashly, join the heads to the bodies and both shall rise "
       "up alive.", ["boon"], "legend", [PZ6],
       "Do not act rashly, my daughter! I am pleased with the exceeding courage which thou hast displayed"),
-    C("In Burton's Vikram and the Vampire the Baital argues the wife belongs to the body, not the head; Penzer says "
+    C("In Burton's Vikram and the Vampire the heads are cut off by forest robbers and the wife revives the men with "
+      "the husband's thread and mantra; the Baital argues the wife belongs to the body, not the head; Penzer says "
       "Burton's work was not a translation but a very free adaptation.", ["burton"], "fact", [BUR, PZ6],
       "Burton's work was not a translation, but an adaptation, and a very free adaptation too."),
     C("In the Tamil version the king answers that whichever man first treats the girl as his wife is her husband.",
@@ -1141,7 +1208,8 @@ claims = [
       "Then the mendicant threw himself on the ground, to show the king what he was to do, and then the king cut off "
       "his head with a stroke of his sword."),
     C("The story says Shiva appears and tells the king he was created from a portion of Shiva as Vikramaditya; the "
-      "king's boon is that the twenty-five tales become famous on the earth.", ["ending"], "legend", [PZ7],
+      "king's boon is that the twenty-five tales become famous on the earth; the Vetala adds that Vetalas and other "
+      "such creatures shall have no power where they are recited.", ["ending"], "legend", [PZ7],
       "I originally created thee out of a portion of myself, as Vikramaditya ... may these first twenty-four "
       "questions and answers ... and this conclusion, the twenty-fifth of the series, be all famous and honoured on "
       "the earth!"),
@@ -1221,7 +1289,7 @@ board = {
 fr, sw, an, ft = TAGS["fruit"][0], TAGS["boon"][0], TAGS["riddle"][-2], TAGS["feet"][0]
 board["shorts"] = [
     {"from": fr, "to": fr + 7, "title": "పండులో రత్నం... పదేళ్ళ రహస్యం! | The jewel in the fruit"},
-    {"from": sw - 1, "to": sw + 7, "title": "దేవి వరం... ఒక్క పొరపాటు! | The swapped heads"},
+    {"from": sw, "to": sw + 8, "title": "దేవి వరం... ఒక్క పొరపాటు! | The swapped heads"},
     {"from": an, "to": an + 7, "title": "భర్త ఎవరు? రాజు జవాబు! | Vikram's answer"},
     {"from": ft, "to": ft + 7, "title": "రాజు జవాబు చెప్పలేని ప్రశ్న! | The riddle Vikram couldn't answer"},
 ]
