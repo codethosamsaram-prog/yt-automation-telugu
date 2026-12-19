@@ -1,0 +1,188 @@
+{
+ "board": "konark",
+ "topic": "PREVIEW Konark: text on the picture, roman captions, footage (2026-12-19 look test)",
+ "at": "20261219-1915",
+ "run": "50523464333",
+ "commit": "9acce987a3c72b586028163b13c0c50b5faeb233",
+ "score": 61.0,
+ "metrics": {
+  "T1": {
+   "pass": true,
+   "failed": []
+  },
+  "T2": {
+   "pass": false,
+   "seconds": 113
+  },
+  "T3": {
+   "pass": true,
+   "median_shot_s": 2.73,
+   "long_share": 0.028
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 4.2,
+   "first_chapter_s": 49.7
+  },
+  "T6": {
+   "pass": false,
+   "rendered": 4,
+   "planned": 20
+  },
+  "T7": {
+   "pass": true,
+   "real_share": 0.333
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 4,
+   "longest_gap_beats": 8
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.444,
+   "back_to_back": 3
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 7,
+   "longest_s": 50
+  },
+  "T11": {
+   "pass": false,
+   "polish": 6.5,
+   "bad_frames": 4
+  },
+  "T12": {
+   "pass": false,
+   "score": 6.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 1: Carved wheel detail does not match narration about temple magnet.",
+   "evidence": {
+    "frame": 1,
+    "beat": 1
+   },
+   "next_step": "Use graphic rendering of temple spire or magnetic toppiece.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 7: Close-up wheel hub carving does not show sand-filled interior hall.",
+   "evidence": {
+    "frame": 5,
+    "beat": 7
+   },
+   "next_step": "Replace with interior cross-section diagram or sand scene.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 13: Falling debris physics look artificial and synthetic.",
+   "evidence": {
+    "frame": 9,
+    "beat": 13
+   },
+   "next_step": "Adjust AI destruction prompt and overlay realistic dust motion.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 21: Visual framing is repetitive with frame 14; fails to show coastline change.",
+   "evidence": {
+    "frame": 15,
+    "beat": 21
+   },
+   "next_step": "Replace with split map comparison showing historical vs current shorelines.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "visual polish 6.5/10 (target 8+)",
+   "evidence": [
+    {
+     "frame": 0,
+     "ok": true,
+     "problem": "Minor AI stylization on coastal background structure.",
+     "fix": "Enhance prompt realism for historical shoreline elements."
+    },
+    {
+     "frame": 1,
+     "ok": false,
+     "problem": "Carved wheel detail does not match narration about temple magnet.",
+     "fix": "Use graphic rendering of temple spire or magnetic toppiece."
+    },
+    {
+     "frame": 2,
+     "ok": true,
+     "problem": "Modern security personnel visible on temple ledge.",
+     "fix": "Crop frame or paint out modern personnel."
+    }
+   ],
+   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
+   "where": "ytauto/prompts.py, motion/"
+  },
+  {
+   "target": "T6",
+   "severity": "high",
+   "gap": "only 4/20 planned clips rendered (target 5-10)",
+   "evidence": {
+    "pass": false,
+    "rendered": 4,
+    "planned": 20
+   },
+   "next_step": "start the clip worker earlier (queue scripts days ahead), check Kaggle quota, lower steps/frames to fit 30 GPU h/week",
+   "where": "ytauto/kaggle_clips.py, gpu_worker/kaggle_kernel.py"
+  },
+  {
+   "target": "T2",
+   "severity": "high",
+   "gap": "length 1.9 min outside 10:00-13:30",
+   "evidence": 113,
+   "next_step": "adjust word count / beats in the writer rules (CLAUDE.md), or pause caps in build",
+   "where": "ytauto/writer.py, CLAUDE.md"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 6.0/10: Red pointer line and magnifier circle create visual clutter; Top text line is slightly small for 160px viewing; Competing subjects (ship vs. temple)",
+   "evidence": [
+    "Red pointer line and magnifier circle create visual clutter",
+    "Top text line is slightly small for 160px viewing",
+    "Competing subjects (ship vs. temple)"
+   ],
+   "next_step": "Remove the red line and magnifier icon, enlarge the Telugu text, and focus visually on a single glowing interaction between temple and ship.",
+   "where": "ytauto/editor.py thumbnail(), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 44% of story beats, 3 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.444,
+    "back_to_back": 3
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "Use graphic rendering of temple spire or magnetic toppiece.",
+  "Replace with interior cross-section diagram or sand scene.",
+  "Adjust AI destruction prompt and overlay realistic dust motion."
+ ]
+}

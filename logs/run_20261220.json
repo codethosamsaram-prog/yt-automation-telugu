@@ -1,0 +1,217 @@
+{
+  "date": "20261220",
+  "started": "2026-12-20T00:25:30+05:30",
+  "events": [
+    {
+      "t": "2026-12-20T00:26:32+05:30",
+      "step": "enhance",
+      "msg": "proof inset on beat 1: Konark Sun Temple - PXL 20210911 083046246.jpg"
+    },
+    {
+      "t": "2026-12-20T00:26:32+05:30",
+      "step": "enhance",
+      "msg": "real photos: +10 second shots (wanted 10, 17 relevant Commons photos): b13, b3, b6, b1, b10, b11, b12, b7, b5, b4"
+    },
+    {
+      "t": "2026-12-20T00:26:32+05:30",
+      "step": "validate",
+      "msg": "22 beats, 210 words, visuals {'ai_video': 0, 'ai_image': 22, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-12-20T00:26:32+05:30",
+      "step": "validate",
+      "msg": "warning: beat 8: first proof scene (document/inset) starts at ~54 s; it must start before ~18 s (beat 1-3) so it lands before 0:25"
+    },
+    {
+      "t": "2026-12-20T00:26:32+05:30",
+      "step": "validate",
+      "msg": "warning: 210 words lands under 10:30 with the Kiran voice (render 15, 2026-12-18: 969 words = 8.3 min); write 1,300+"
+    },
+    {
+      "t": "2026-12-20T00:26:32+05:30",
+      "step": "validate",
+      "msg": "warning: 2/20 shots are real photos; aim for 40-50% real, rest AI scenes"
+    },
+    {
+      "t": "2026-12-20T00:26:32+05:30",
+      "step": "validate",
+      "msg": "warning: 0 shorts: write 4 (the rest are auto-cut around reveals)"
+    },
+    {
+      "t": "2026-12-20T00:27:29+05:30",
+      "step": "clips",
+      "msg": "uploaded 0 first-frame images for image+text clips"
+    },
+    {
+      "t": "2026-12-20T00:27:31+05:30",
+      "step": "clips",
+      "msg": "posted 2 clip jobs for the college GPU (board konark)"
+    },
+    {
+      "t": "2026-12-20T00:27:32+05:30",
+      "step": "clips",
+      "msg": "college GPU: 2/2 clips ready after 0 min"
+    },
+    {
+      "t": "2026-12-20T00:27:32+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 2/2 clips"
+    },
+    {
+      "t": "2026-12-20T00:28:31+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 22/22 beats"
+    },
+    {
+      "t": "2026-12-20T00:28:31+05:30",
+      "step": "motion",
+      "msg": "25 scenes: story=18, photo=0, map=1, document=2, checklist=1, split=0, chapter=3; AI shots {'generated': 16, 'cached': 16, 'failed': 0, 'providers': {'cf#2': 16, 'cf-flux2-klein': 16}}; hero clips {'made': 2, 'cached': 0, 'failed': 0, 'by': {}}"
+    },
+    {
+      "t": "2026-12-20T00:28:31+05:30",
+      "step": "music",
+      "msg": "krishna_flute (krishna_flute.wav), volume 0.19, duck 0.5"
+    },
+    {
+      "t": "2026-12-20T00:28:31+05:30",
+      "step": "music",
+      "msg": "acts: krishna_flute@scene0 -> warm_mystery_piano@scene10 -> dark_tension@scene14 -> krishna_flute@scene22"
+    },
+    {
+      "t": "2026-12-20T00:33:23+05:30",
+      "step": "render",
+      "msg": "motion engine: 25 scenes, 56.7 MB, 13 archive credits, 20 AI images"
+    },
+    {
+      "t": "2026-12-20T00:35:55+05:30",
+      "step": "thumbnail",
+      "msg": "mystery detail found at 0.58,0.54: circled"
+    },
+    {
+      "t": "2026-12-20T00:36:05+05:30",
+      "step": "thumbnail",
+      "msg": "thumbnail.jpg 350 KB, text 'ఓడల్ని లాగిన / గుడి?!' (red, top)"
+    },
+    {
+      "t": "2026-12-20T00:39:10+05:30",
+      "step": "thumbnail",
+      "msg": "mystery detail found at 0.49,0.41: circled"
+    },
+    {
+      "t": "2026-12-20T00:39:19+05:30",
+      "step": "thumbnail",
+      "msg": "thumb_b.jpg 435 KB, text 'ఈ చక్రం / టైమ్ చెబుతుందా?' (yellow, bottom)"
+    },
+    {
+      "t": "2026-12-20T00:40:17+05:30",
+      "step": "thumbnail",
+      "msg": "mystery detail found at 0.52,0.48: circled"
+    },
+    {
+      "t": "2026-12-20T00:40:27+05:30",
+      "step": "thumbnail",
+      "msg": "thumb_c.jpg 476 KB, text '120 ఏళ్లుగా / లోపల ఇసుక!' (red, bottom)"
+    },
+    {
+      "t": "2026-12-20T00:40:33+05:30",
+      "step": "verify",
+      "msg": "ok: 113.11s, 56.7 MB, mean -16.6 dB",
+      "report": {
+        "duration": 113.11,
+        "size_mb": 56.7,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "3813821"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "191393"
+        },
+        "mean_volume_db": -16.6,
+        "problems": []
+      }
+    },
+    {
+      "t": "2026-12-20T00:40:43+05:30",
+      "step": "qa",
+      "msg": "PASSED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 17.0 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 113.11,
+        "scenes": {
+          "story": 18,
+          "photo": 0,
+          "map": 1,
+          "document": 2,
+          "checklist": 1,
+          "split": 0,
+          "chapter": 3
+        },
+        "checks": {
+          "a_ai_images": {
+            "pass": true,
+            "made": 20,
+            "planned": 18,
+            "floor": 0.5
+          },
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 30,
+            "archive_credits": 13,
+            "ai_images": 20
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 2.0,
+            "true_peak_dbfs": -2.5
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.7,
+            "music_lufs": -31.7,
+            "voice_over_music_db": 17.0
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": true,
+        "frames": [
+          "qa_frame_1.png @ 9.4s",
+          "qa_frame_2.png @ 28.3s",
+          "qa_frame_3.png @ 47.1s",
+          "qa_frame_4.png @ 66.0s",
+          "qa_frame_5.png @ 84.8s",
+          "qa_frame_6.png @ 103.7s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2026-12-20T00:42:24+05:30",
+      "step": "publish",
+      "msg": "skipped (--no-upload); files are in output/"
+    }
+  ],
+  "status": "rendered",
+  "topic": "PREVIEW Konark: text on the picture, roman captions, footage (2026-12-19 look test)",
+  "title": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple's Magnet Mystery"
+}
