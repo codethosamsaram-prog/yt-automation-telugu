@@ -36,6 +36,13 @@
    "pct": 100,
    "ready": true
   },
+  "boards/queue/padmanabhaswamy.json": {
+   "board_id": "padmanabhaswamy",
+   "done": 0,
+   "total": 8,
+   "pct": 0,
+   "ready": false
+  },
   "boards/queue/richest.json": {
    "board_id": "richest",
    "done": 0,
