@@ -7,10 +7,12 @@ both, so the still is always the clip's first frame. No model is called.
 
 from __future__ import annotations
 
-STYLE_IMG = "STYLE: photoreal cinematic film still, documentary reconstruction, 16:9, razor-sharp detail, real textures."
+STYLE_IMG = ("STYLE: photoreal cinematic film still, documentary reconstruction, 16:9, razor-sharp detail, real textures, "
+             "well-exposed with readable shadow detail, the key subject clearly lit and fully visible.")
 STYLE_VID = "STYLE: photoreal Indian documentary reconstruction, natural physics, 24 fps motion blur."
 AVOID = ("pagoda roofs, South Indian gopurams on North Indian temples, Western or Central Asian clothes or hats, any "
-         "text, logo or watermark, CGI or cartoon look, deformed faces, extra limbs, water flowing uphill")
+         "text, logo or watermark, CGI or cartoon look, deformed faces, extra limbs, water flowing uphill, "
+         "modern electric poles, wires, cars, signboards or concrete in a historic scene, underexposed muddy shadows")
 
 
 def still(s: dict) -> str:
