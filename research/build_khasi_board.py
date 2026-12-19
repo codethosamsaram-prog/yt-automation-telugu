@@ -30,6 +30,8 @@ PROOF FIRST, every source opened in the writing session (2026-12-19):
   from the mother only, the husband a stranger in his wife's home with no part in her family rites, the youngest
   daughter holds the religion and the largest share, Siemship to the eldest sister's sons, sacred groves taboo,
   the Sohpet Byneng legend, Nongjri named after a large rubber tree.
+- Gazette of Meghalaya, 11 Nov 2024 (megpns.gov.in), Khyrim Syiemship Act, 2024: the Deputy Syiem is "the maternal
+  nephew of the Syiem or son of the eldest sister of the Syiemsad". (khadc.nic.in did not answer from this session.)
 - Khasi Hills Autonomous District (Khasi Social Custom of Lineage) Act, 1997, Gazette of Meghalaya 25 Feb 2005
   (meghalaya.gov.in PDF): "shall be a Khasi of the Kur, Jait or Clan of the mother".
 - NLIU Law Review vol. XIII issue 2 (nliu.ac.in): children take the mother's clan, the youngest daughter inherits,
@@ -178,6 +180,7 @@ GURDON_SRC = "P. R. T. Gurdon, The Khasis (Govt. of Eastern Bengal and Assam; 19
 HYD, SOHRA, SHILLONG = [78.4867, 17.385], [91.7292, 25.2777], [91.8828, 25.576]
 NONGRIAT, MAWSYNRAM, UMSNING, GUWAHATI = [91.6714, 25.251], [91.5825, 25.2988], [91.8873, 25.7455], [91.7539, 26.1806]
 # from the UNESCO tentative-list table (25 deg 12' N, 91 deg 40' E etc.)
+NONGJRI = [91.8, 25.1833]
 SIEJ, MAWLYNNONG, RIWAI, NONGBAREH = [91.6667, 25.2], [91.9, 25.1833], [91.8833, 25.2], [92.0, 25.2167]
 
 # ================================================================ 0 HOOK
@@ -232,16 +235,16 @@ B("పెళ్ళయ్యాక అమ్మాయి అత్తారిం
       "medium wide from behind the groom, 35 mm lens", P=FAMILY, Sx=VILLAGE, W=CLEAR, L=GOLD, G=G_WARM),
     P("Khasi house Meghalaya"),
 ], reveal=True, tag="husband")
-B("పూర్వీకుల ఇల్లు... ఇంట్లో అందరికంటే చిన్న కూతురికే దక్కుతుంది.",
-  "Poorveekula illu... intlo andharikante chinna koothurikee dhakkuthundhi.", 0, [
+B("పూర్వీకుల ఇల్లు, ఆస్తి... ఇంట్లో అందరికంటే చిన్న కూతురికే దక్కుతాయి, కొడుకులకు కాదు.",
+  "Poorveekula illu, aasthi... intlo andharikante chinna koothurikee dhakkuthaayi, kodukulaku kaadhu.", 0, [
     S(f"{GIRL} standing at the hearth of an old family house, holding a brass key on a cord", "the keeper of the home",
       "smoke curling to the thatch, cane baskets, an old wooden chest", "medium close-up, 50 mm lens",
       P=GIRL, Sx=HOME, W=STILL, L=FIRE, G=G_MYST),
 ], tag="khadduh")
 B("ఇది ఏ విదేశంలోనో కాదు... మన దేశంలోనే, మేఘాలయ కొండల్లో!",
   "Idhi e videshamlono kaadhu... mana dheshamlone, Meghaalaya kondallo!", 0,
-  scene=MAP([(HYD, "హైదరాబాద్", 0.4), (SOHRA, "ఖాసీ కొండలు", 2.0)], [[76.5, 15.5], [94.0, 27.5]],
-            [(HYD, SOHRA, 1.0)]))
+  scene=MAP([(HYD, "హైదరాబాద్", 0.4), (SHILLONG, "షిల్లాంగ్", 2.0), (SOHRA, "చిరపుంజి", 2.6)],
+            [[76.5, 15.5], [94.0, 27.5]], [(HYD, SOHRA, 1.0)]))
 B("ఖాసీలు వేర్లతో వంతెనలు ఎలా పెంచారు? వంశానికి తల్లి పేరే ఎందుకు?",
   "Khaaseelu verlatho vanthenalu elaa penchaaru? Vamshaaniki thalli peree endhuku?", 0, [
     S("a living root bridge glowing in a shaft of light, a Khasi elder's hand resting on the root railing",
@@ -264,8 +267,8 @@ B("ముందు... ఈ వంతెనలు అసలు ఎందుకు 
       "dozens of waterfalls, wet grass bending in the wind", "aerial wide shot, 24 mm lens", motion="pan_right"),
     P("Cherrapunji monsoon clouds"),
 ])
-B("మేఘాలయ అంటే సంస్కృతంలో... మేఘాలకు నిలయం అని అర్థం.",
-  "Meghaalaya ante samskruthamlo... meghaalaku nilayam ani artham.", 1, [
+B("మేఘాలయ అనే పేరుకు సంస్కృతంలో... మేఘాలకు నిలయం, అంటే మేఘాల ఇల్లు అని అర్థం.",
+  "Meghaalaya ane peruku samskruthamlo... meghaalaku nilayam, ante meghaala illu ani artham.", 1, [
     S("clouds resting on green hilltops like a white sea, a lone village on a ridge", "the abode of clouds",
       "rolling clouds, pine trees poking through, soft morning sun", "aerial wide shot, 35 mm lens",
       W=MIST, L=GOLD, G=G_GREEN, label="మేఘాలయ"),
@@ -280,16 +283,20 @@ B("ఇక్కడ మేఘాలు నిజంగానే... కొండ�
 ])
 B("ఖాసీ కొండల్లో ఒక చిన్న ఊరు ఉంది... దాని పేరు చిరపుంజి.",
   "Khaasee kondallo oka chinna ooru undhi... dhaani peru Chirapunji.", 1,
-  scene=MAP([(SHILLONG, "షిల్లాంగ్", 0.4), (SOHRA, "చిరపుంజి", 1.4), (MAWSYNRAM, "మాసిన్‌రామ్", 2.4),
-             (NONGRIAT, "నోంగ్రియాట్", 3.2)], [[91.35, 25.05], [92.15, 25.7]]))
+ [
+    S("the small hill town of Cherrapunji on the edge of the plateau, wrapped in rain clouds", "Cherrapunji",
+      "tin roofs, a church spire, green slopes, clouds pouring over the cliff", "aerial wide shot, 24 mm lens",
+      P=NOBODY, Sx=PLATEAU, W=RAIN, L=STORM, G=G_MYST, label="చిరపుంజి"),
+    P("Cherrapunji town"),
+])
 B("ఎయిటీన్ సిక్స్టీ ఆగస్టు నుంచి... ఎయిటీన్ సిక్స్టీ వన్ జులై వరకూ...",
   "Eighteen sixty August nunchi... eighteen sixty one July varakoo...", 1, [
     S("an old 19th-century brass rain gauge on a wooden post overflowing in a downpour", "the record year begins",
       "a hand-written ledger under a dripping wooden shelter, an inkwell", "close-up, 50 mm lens", W=RAIN,
       L=STORM, G=G_MYST),
 ], tag="rain")
-B("అక్కడ కురిసిన వర్షం... ఇరవై ఆరు మీటర్లకు పైగా!",
-  "Akkada kurisina varsham... iravai aaru meetarlaku paigaa!", 1, [
+B("ఆ పన్నెండు నెలల్లో అక్కడ కురిసిన వర్షం... ఇరవై ఆరు మీటర్లకు పైగా!",
+  "Aa pannendu nelallo akkada kurisina varsham... iravai aaru meetarlaku paigaa!", 1, [
     S("a tall measuring pole in a valley with water marks rising past the height of an eight-storey building",
       "the scale of the rain made visible", "rain sheets, a tiny human-sized marker at the bottom for scale",
       "low angle looking up, 24 mm lens", label="26 మీటర్లు"),
@@ -301,8 +308,14 @@ B("ఒక్క ఏడాదిలో ఇంత వర్షం... ప్రప�
                              "Record date/period 08 Aug 1860 – 07 Jul 1861", "Cherrapunji India"],
             "Greatest 12-Month Rainfall 26.47 m (1042.0\"; 86.8')"),
   callout="26,461 మి.మీ.", sub="ఆగ 1860 - జులై 1861", tag="rain")
-B("అంటే ఎనిమిది అంతస్తుల భవనం... పూర్తిగా మునిగేంత నీళ్ళు!",
-  "Ante enimidhi anthasthula bhavanam... poorthigaa munigeintha neellu!", 1, [
+B("ఈ రికార్డు ఈ రోజుకీ... ప్రపంచ వాతావరణ సంస్థ జాబితాలో అలాగే ఉంది.",
+  "Ee record ee rojukee... prapancha vaathaavarana samstha jaabithaalo alaage undhi.", 1, [
+    S("an old leather-bound weather ledger open on a desk beside a 19th-century rain gauge, rain at the window",
+      "the record stands", "faded ink columns, a brass gauge, a candle", "close-up, 50 mm lens", W=RAIN, L=STORM,
+      G=G_MYST, avoid="readable words, English text, phones, gore"),
+], tag="rain")
+B("అంటే ఒక ఎనిమిది అంతస్తుల భవనం... నిలువునా పూర్తిగా మునిగేంత నీళ్ళు!",
+  "Ante oka enimidhi anthasthula bhavanam... niluvunaa poorthigaa munigeintha neellu!", 1, [
     S("a translucent column of rainwater as tall as an eight-storey building standing on the plateau",
       "a surreal measure of one year of rain", "clouds above, a lone tree for scale, sheets of rain",
       "wide low angle, 24 mm lens"),
@@ -319,8 +332,8 @@ B("ఈ వర్షం అంతా... కొండల మీద నుంచి
       "spray, rainbows in the mist, wet green ledges", "wide shot, 35 mm lens", motion="pan_left"),
     P("Seven Sisters Falls Meghalaya"),
 ])
-B("చిన్న వాగులు... ఒక్క రాత్రిలో ఉగ్రమైన నదులుగా మారిపోతాయి.",
-  "Chinna vaagulu... okka raathrilo ugramaina nadhulugaa maaripothaayi.", 1, [
+B("కొండల మీద చిన్న చిన్న వాగులు... ఒక్క రాత్రిలో ఉగ్రమైన నదులుగా మారిపోతాయి.",
+  "Kondala meedha chinna chinna vaagulu... okka raathrilo ugramaina nadhulugaa maaripothaayi.", 1, [
     S("a calm jungle stream turning into a roaring brown torrent in a gorge", "the flash flood",
       "boulders, uprooted bamboo tumbling, spray", "low wide angle at the water, 24 mm lens", Sx=GORGE, W=RAIN,
       L=STORM, G=G_MYST, v=(
@@ -338,8 +351,15 @@ B("అవతలి ఒడ్డున పొలం, మార్కెట్, �
       P="a Khasi farmer in his 40s in a shirt, sleeveless jacket and cloth turban, a cane basket on his back",
       Sx=GORGE, W=RAIN, L=STORM, G=G_MYST),
 ], tag="monsoon")
-B("చెక్క వంతెన కుళ్ళిపోతుంది. వెదురు వంతెన వరదలో కొట్టుకుపోతుంది.",
-  "Chekka vanthena kullipothundhi. Vedhuru vanthena varadhalo kottukupothundhi.", 1,
+B("ఈ కొండల లోతైన లోయలన్నీ... కిందికి బంగ్లాదేశ్ మైదానాల వైపు దిగుతాయి.",
+  "Ee kondala lothaina loyalannee... kindhiki Bangladesh maidhaanaala vaipu dhiguthaayi.", 1, [
+    S("deep forested ravines falling from the Meghalaya plateau towards flat green plains far below", "down to the plains",
+      "rivers glinting in the valleys, clouds below the ridges", "aerial wide shot, 24 mm lens", Sx=PLATEAU,
+      W=MIST, L=GOLD, G=G_GREEN),
+    P("Meghalaya plateau Bangladesh plains view"),
+], tag="monsoon")
+B("చెక్క వంతెన ఈ తేమకు కుళ్ళిపోతుంది. వెదురు వంతెన వరదలో కొట్టుకుపోతుంది.",
+  "Chekka vanthena ee themaku kullipothundhi. Vedhuru vanthena varadhalo kottukupothundhi.", 1,
   scene=CHECK("వంతెన ఏది?", [("చెక్క: కుళ్ళిపోతుంది", False, 0.6), ("వెదురు: కొట్టుకుపోతుంది", False, 2.2),
                              ("ఇనుము: తుప్పు పడుతుంది", False, 3.6)]), tag="rot")
 B("ఇనుము, సిమెంట్ ఖరీదు... పైగా ఈ తేమలో త్వరగా తుప్పు పడుతుంది.",
@@ -348,16 +368,16 @@ B("ఇనుము, సిమెంట్ ఖరీదు... పైగా ఈ �
       "orange rust flakes, a snapped cable, moss", "medium shot, 50 mm lens", Sx=GORGE, W=MIST, L=SOFT,
       G=G_GREEN, avoid="people, cars, English text, gore"),
 ], tag="rot")
-B("అప్పుడు ఖాసీ పూర్వీకులు... ఒక అద్భుతమైన ఆలోచన చేశారు.",
-  "Appudu Khaasee poorveekulu... oka adhbhuthamaina aalochana chesaaru.", 1, [
+B("అప్పుడు ఖాసీ పూర్వీకులు... ప్రకృతినే చూసి, ఒక అద్భుతమైన ఆలోచన చేశారు.",
+  "Appudu Khaasee poorveekulu... prakruthine choosi, oka adhbhuthamaina aalochana chesaaru.", 1, [
     S("Khasi ancestors of long ago studying a giant rubber tree whose roots grip a boulder by a river",
       "the idea is born", "firelight on faces, the river glinting, roots like ropes", "medium wide, 35 mm lens",
       P="three Khasi men and a woman of long ago in plain hand-woven cloths and shawls", Sx=GORGE, W=MIST, L=GOLD,
       G=G_EPIC),
     P("Ficus elastica aerial roots"),
 ])
-B("చనిపోయిన చెక్కతో కాదు... బతికున్న చెట్టుతోనే వంతెన పెంచితే?",
-  "Chanipoyina chekkatho kaadhu... brathikunna chettuthone vanthena penchithe?", 1, [
+B("చనిపోయిన చెక్కతో కాదు... బతికున్న చెట్టుతోనే, అదే చెట్టు వేర్లతో వంతెన పెంచితే?",
+  "Chanipoyina chekkatho kaadhu... brathikunna chettuthone, adhe chettu verlatho vanthena penchithe?", 1, [
     S("a huge living rubber tree on a riverbank, its long aerial roots dangling over the water", "the living idea",
       "sunlight through the leaves, glossy dark-green Ficus leaves, roots swaying", "low angle, 24 mm lens",
       Sx=GORGE, W=MIST, L=GOLD, G=G_GREEN, label="బతికున్న వంతెన"),
@@ -417,13 +437,13 @@ B("చిన్న వేరు నెమ్మదిగా... ఆ దారి�
     S("a pale young root tip creeping along a bamboo guide towards the far bank", "slowly, year by year",
       "dew on the root tip, the far bank blurred", "macro tracking shot, 100 mm lens", motion="pan_left"),
 ])
-B("అవతలి ఒడ్డు చేరగానే... దాన్ని మట్టిలోకి గట్టిగా నాటేస్తారు.",
-  "Avathali oddu cheragaane... dhaanni mattiloki gattigaa naatesthaaru.", 2, [
+B("కొన్నేళ్ళకు అవతలి ఒడ్డు చేరగానే... ఆ వేరు చివరను మట్టిలోకి గట్టిగా నాటేస్తారు.",
+  "Konnellaku avathali oddu cheragaane... aa veru chivaranu mattiloki gattigaa naatesthaaru.", 2, [
     S("a Khasi builder pushing the end of a long root into the soil of the far bank", "planting the root",
       "wet earth, stones placed around the root, a cane basket nearby", "close-up, 35 mm lens", P=BUILDERS),
 ], tag="train")
-B("అప్పుడే... అసలు మ్యాజిక్ మొదలవుతుంది.",
-  "Appude... asalu magic modhalavuthundhi.", 2, [
+B("అప్పుడే... ప్రకృతి తనంతట తానే చేసే అసలు మ్యాజిక్ మొదలవుతుంది.",
+  "Appude... prakruthi thanantha thaane chese asalu magic modhalavuthundhi.", 2, [
     S("a young root bridge glowing faintly in a shaft of sunlight in the mist", "the magic starts",
       "light rays, floating spores, dew", "wide shot, 35 mm lens", L=GOLD, G=G_EPIC),
     P("Meghalaya root bridge"),
@@ -433,14 +453,19 @@ B("నేలలో పట్టుకున్న వేరు... బిగు�
     S("a root anchored in the ground pulling taut and thick, small daughter roots sprouting from it", "tightening",
       "fresh pale root branches, bark texture", "close-up, 85 mm lens"),
 ], tag="inosc")
-B("సైంటిస్టులు ఇలా రాశారు... వేర్లు కుంచించుకుపోయి, లావెక్కుతాయి.",
-  "Scientistulu ilaa raashaaru... verlu kunchinchukupoyi, laavekkuthaayi.", 2,
+B("టూ థౌజండ్ నైంటీన్‌లో సైంటిస్టులు ఇలా రాశారు... వేర్లు కుంచించుకుపోయి, లావెక్కుతాయి.",
+  "Two thousand nineteenlo scientistulu ilaa raashaaru... verlu kunchinchukupoyi, laavekkuthaayi.", 2,
   scene=DOC("Living bridges using aerial roots of Ficus elastica", "Scientific Reports 9:12226 (2019)",
             "ROOTS THAT TIGHTEN",
             ["When they reach the opposite bank, the roots are implanted.",
              "They then shorten, start to thicken and produce daughter roots, which are trained (wound and "
              "directed) similarly."],
             "They then shorten, start to thicken and produce daughter roots"), tag="inosc")
+B("టెన్షన్ వుడ్ అనే గట్టి కలప... పక్క వేర్లను ఒకదానికొకటి బలంగా నొక్కి ఉంచుతుంది.",
+  "Tension wood ane gatti kalapa... pakka verlanu okadhaanikokati balangaa nokki unchuthundhi.", 2, [
+    S("two parallel roots pressed tightly together along their length, bark squeezed at the contact line",
+      "the squeeze", "bark ridges, moss, droplets, a cane tie", "macro shot, 100 mm lens", Sx=BRIDGE),
+], tag="inosc")
 B("రెండు వేర్లను కలిపి ముడేస్తే... కొన్నేళ్ళకు అవి ఒక్కటిగా అతుక్కుపోతాయి!",
   "Rendu verlanu kalipi mudesthe... konnellaku avi okkatigaa athukkupothaayi!", 2, [
     S("two living roots twisted into a knot slowly fusing into one smooth joint", "two become one",
@@ -452,8 +477,8 @@ B("రెండు వేర్లను కలిపి ముడేస్త�
          "realistic time-lapse bark growth; no hands, no people",
          "a soft creak of wood, forest ambience"), frm="still"),
 ], reveal=True, tag="inosc")
-B("దీన్ని ఇనాస్క్యులేషన్ అంటారు... అంటే సహజంగా జరిగే అంటుకట్టు.",
-  "Dheenni inosculation antaaru... ante sahajangaa jarige antukattu.", 2, [
+B("దీన్ని సైన్స్‌లో ఇనాస్క్యులేషన్ అంటారు... అంటే చెట్లలో సహజంగా జరిగే అంటుకట్టు.",
+  "Dheenni sciencelo inosculation antaaru... ante chetlalo sahajangaa jarige antukattu.", 2, [
     S("a fully fused node where four roots grew into one solid knot on a root bridge", "natural grafting",
       "smooth bark, moss rings, the river below", "close-up, 50 mm lens", Sx=BRIDGE),
     P("inosculation roots"),
@@ -463,8 +488,8 @@ B("చెట్టుకు గాయం మానినట్టే... రె�
     S("a healed scar on a root where two roots met, the bark grown over like a healed wound", "the wound heals",
       "callus ridges, wet bark, a beetle", "macro shot, 100 mm lens", Sx=BRIDGE),
 ], tag="inosc")
-B("కొన్నాళ్ళకు ఏ వేరు ఎక్కడ మొదలైందో... కనిపెట్టడమే కష్టం.",
-  "Konnaallaku e veru ekkada modhalaindho... kanipettadame kashtam.", 2, [
+B("కొన్నాళ్ళకు ఏ వేరు ఎక్కడ మొదలైందో... సైంటిస్టులు కూడా కనిపెట్టలేనంతగా కలిసిపోతాయి.",
+  "Konnaallaku e veru ekkada modhalaindho... scientistulu koodaa kanipettalenanthagaa kalisipothaayi.", 2, [
     S("a dense lattice of fused roots under a bridge's walkway, impossible to tell one root from another",
       "one living web", "light through the gaps, mosses, ferns", "low angle from below the bridge, 24 mm lens",
       Sx=BRIDGE),
@@ -475,12 +500,24 @@ B("అలా అల్లుకున్న వేర్లు... ఒక వల 
       "stones laid into the deck, roots as handrails", "wide side view, 35 mm lens", Sx=BRIDGE),
     P("living root bridge Nongriat"),
 ], tag="inosc")
-B("చేతితో పట్టుకునే రెయిలింగ్ కూడా... అదే వేర్లతో పెంచుతారు.",
-  "Chethitho pattukune railing koodaa... adhe verlatho penchuthaaru.", 2, [
+B("నడిచేటప్పుడు చేతితో పట్టుకునే రెయిలింగ్ కూడా... అదే వేర్లతోనే పెంచుతారు.",
+  "Nadichetappudu chethitho pattukune railing koodaa... adhe verlathone penchuthaaru.", 2, [
     S("a hand sliding along a smooth living-root handrail on a bridge", "the living railing",
       "polished bark where hands touch, moss elsewhere", "close-up tracking, 50 mm lens", Sx=BRIDGE,
       P="a Khasi woman's hand with a silver ring, a shawl sleeve", motion="pan_right"),
 ], tag="rail")
+B("ఊరివాళ్ళు వంతెన మీద నాచు, పరాన్న మొక్కలు తీసేసి... కొత్త వేర్లు కడుతుంటారు.",
+  "Oorivaallu vanthena meedha naachu, paraanna mokkalu theesesi... kottha verlu kaduthuntaaru.", 2, [
+    S("Khasi villagers scraping moss off a root bridge and tying a young root onto the railing", "maintenance day",
+      "cane ties, a small knife, a basket of moss, stones laid on the path", "medium shot, 50 mm lens",
+      P=BUILDERS, Sx=BRIDGE),
+], tag="maint")
+B("కొన్నిసార్లు రెండు ఊళ్ళ ప్రజలంతా కలిసి... ఒకే వంతెనను కాపాడుకుంటారు.",
+  "Konnisaarlu rendu oolla prajalanthaa kalisi... oke vanthenanu kaapaadukuntaaru.", 2, [
+    S("villagers from both banks meeting in the middle of a root bridge carrying stones and cane", "two villages, one bridge",
+      "smiles, baskets, mist over the river", "wide shot, 35 mm lens", P=VILLAGERS, Sx=BRIDGE),
+    P("Khasi villagers root bridge"),
+], tag="maint")
 B("కానీ ఒక్క విషయం... ఇది ఒక్క ఏడాదిలో అయ్యే పని కాదు.",
   "Kaani okka vishayam... idhi okka edaadhilo ayye pani kaadhu.", 2,
   scene=CHECK("ఒక వంతెన పెంచాలంటే", [("మొక్క నాటాలి", True, 0.5), ("వేర్లకు దారి చూపాలి", True, 1.6),
@@ -495,8 +532,8 @@ B("సైంటిస్టులు చూసిన ఒక వంతెన... �
     S("an unfinished living root bridge: thick roots reaching only two thirds across a stream", "still growing",
       "bamboo supports still in place, mist", "wide shot, 35 mm lens", Sx=GORGE, label="66 ఏళ్ళు"),
 ], reveal=True, tag="decades")
-B("అంటే వంతెన మొదలుపెట్టిన తాత... దాని మీద నడవకపోవచ్చు.",
-  "Ante vanthena modhalupettina thaatha... dhaani meedha nadavakapovachhu.", 2, [
+B("అంటే ఒక వంతెన మొదలుపెట్టిన తాత... బహుశా దాని మీద ఎప్పుడూ నడవకపోవచ్చు.",
+  "Ante oka vanthena modhalupettina thaatha... bahushaa dhaani meedha eppudoo nadavakapovachhu.", 2, [
     S(f"{ELDER} sitting on a rock beside a half-grown root bridge, looking at it quietly", "he may never cross it",
       "his walking stick, mist, the roots reaching out", "medium shot, 50 mm lens", P=ELDER, L=GOLD, G=G_WARM),
 ], tag="gen")
@@ -515,8 +552,8 @@ B("ఇంకో విచిత్రం... ఈ వంతెనలు పాత�
 B("ఇనుప వంతెన ఏళ్ళు గడిచే కొద్దీ బలహీనం అవుతుంది... ఇది మాత్రం రివర్స్.",
   "Inupa vanthena ellu gadiche koddhee balaheenam avuthundhi... idhi maathram reverse.", 2,
   scene=SPLIT("rusted iron bridge", "ఇనుము", "living root bridge Meghalaya", "వేర్లు"), tag="stronger")
-B("ఈ వంతెనల్ని ప్రపంచానికి మొదట చెప్పిన వ్యక్తి ఎవరు?",
-  "Ee vanthenalni prapanchaaniki modhata cheppina vyakthi evaru?", 2, [
+B("మరి ఈ వంతెనల గురించి ప్రపంచానికి... మొదట రాసి చెప్పిన వ్యక్తి ఎవరు?",
+  "Mari ee vanthenala gurinchi prapanchaaniki... modhata raasi cheppina vyakthi evaru?", 2, [
     S("an old leather notebook lying open on a mossy root, a pencil sketch of a root bridge on the page",
       "the first record", "ink, rain drops on paper, a brass compass", "close-up, 50 mm lens", Sx=BRIDGE),
 ])
@@ -530,8 +567,8 @@ B("ఎయిటీన్ ఫార్టీ ఫోర్... ఒక యువ బ
       P=f"{OFF} and two Khasi porters in hand-woven cloths"),
     P("Henry Yule"),
 ], tag="yule")
-B("అతని పేరు హెన్రీ యూల్. బెంగాల్ ఇంజనీర్స్‌లో లెఫ్టినెంట్.",
-  "Athani peru Henry Yule. Bengal Engineerslo Lieutenant.", 3, [
+B("అతని పేరు హెన్రీ యూల్. బెంగాల్ ఇంజనీర్స్‌లో ఒక యువ లెఫ్టినెంట్.",
+  "Athani peru Henry Yule. Bengal Engineerslo oka yuva Lieutenant.", 3, [
     S(f"{OFF} writing in a leather notebook at a folding desk in a canvas tent", "the engineer's notes",
       "a brass telescope, an oil lamp, a map of the hills", "medium shot, 50 mm lens", Sx=CAMP, L=FIRE),
 ], tag="yule")
@@ -557,8 +594,8 @@ B("దాని వేర్లు ఆ రాయిని... వందల చే
          "realistic leaves and mist; the man moves only slightly; the tree does not move",
          "river, birds, wind in leaves"), frm="still"),
 ], tag="yule")
-B("ఆ వేర్లు నదిని దాటి... అవతలి ఒడ్డులో పాతుకుపోయాయి.",
-  "Aa verlu nadhini daati... avathali odduloo paathukupoyaayi.", 3, [
+B("ఆ వేర్లు నది మీదుగా సాగి... అవతలి ఒడ్డులో లోతుగా పాతుకుపోయాయి.",
+  "Aa verlu nadhi meedhugaa saagi... avathali odduloo lothugaa paathukupoyaayi.", 3, [
     S("long roots spanning a river and plunging into the far bank", "anchored", "stones, mud, ferns, river",
       "wide side view, 35 mm lens", P=NOBODY, Sx=BRIDGE),
 ], tag="yule")
@@ -581,8 +618,8 @@ B("ఈ వంతెన ఎవరు కట్టారని అడిగిత�
       "cane baskets, betel leaves, the bridge behind", "medium wide, 35 mm lens",
       P=f"{OFF}, {ELDER} and villagers", Sx=BRIDGE),
 ], tag="yule")
-B("మా తాతలు పెంచారు అంటారు!",
-  "Maa thaathalu penchaaru antaaru!", 3, [
+B("ఈ వంతెనను మా తాతలు పెంచారు... అని ఆ ఊరి వాళ్ళు అంటారు!",
+  "Ee vanthenanu maa thaathalu penchaaru... ani aa oori vaallu antaaru!", 3, [
     S(f"{ELDER} smiling and pointing back at the old root bridge with pride", "our grandfathers made it",
       "the bridge glowing in the light, children peeking", "medium close-up, 50 mm lens", P=ELDER, L=GOLD,
       label="తాతల వంతెన", v=(
@@ -593,8 +630,8 @@ B("మా తాతలు పెంచారు అంటారు!",
           "natural face and hand motion, the bridge stays still",
           "river, a soft laugh, birds"), frm="still"),
 ], reveal=True, tag="grand")
-B("యూల్ మొదట... ఇది ఒక్కటే, అనుకోకుండా జరిగింది అనుకున్నాడు.",
-  "Yule modhata... idhi okkate, anukokundaa jarigindhi anukunnaadu.", 3, [
+B("యూల్ మొదట... ఇలాంటి వంతెన ఇదొక్కటే, అనుకోకుండా జరిగింది అనుకున్నాడు.",
+  "Yule modhata... ilaanti vanthena idhokkate, anukokundaa jarigindhi anukunnaadu.", 3, [
     S(f"{OFF} sketching the bridge in his notebook by lamplight, frowning in thought", "just an accident?",
       "the sketch, a pencil, rain on the tent", "close-up, 50 mm lens", Sx=CAMP, L=FIRE),
 ], tag="yule3")
@@ -605,11 +642,10 @@ B("కానీ తర్వాత... చిరపుంజి చుట్ట�
     P("root bridges Cherrapunji"),
 ], tag="yule3")
 B("ఒకటి... తొంభై అడుగుల పొడవు! రెండు చెట్లను ఎదురెదురుగా కావాలనే నాటారు.",
-  "Okati... thombhai adugula podavu! Rendu chetlanu edhurrdhurugaa kaavaalane naataaru.", 3, [
-    S("two rubber trees on opposite banks whose roots meet and are bound together in the middle of the river",
-      "two trees, one bridge", "the knot in the middle, mist", "wide symmetrical shot, 24 mm lens", P=NOBODY,
-      Sx=BRIDGE, label="90 అడుగులు"),
-], tag="yule3")
+  "Okati... thombhai adugula podavu! Rendu chetlanu edhurrdhurugaa kaavaalane naataaru.", 3,
+  scene=CHECK("యూల్ నోట్‌బుక్, 1844", [("80 అడుగులకు పైగా వంతెన", True, 0.5), ("చిరపుంజి దగ్గర ఆరు వంతెనలు", True, 1.8),
+                                    ("90 అడుగుల స్పాన్", True, 3.0)]),
+  callout="90 అడుగులు", tag="yule3")
 B("ఇంకో విషయం యూల్ రాశాడు... ఖాసీలు ఈ చెట్టు పాలతో రబ్బర్ చేసేవారు.",
   "Inko vishayam Yule raashaadu... Khaaseelu ee chettu paalatho rubber chesevaaru.", 3, [
     S("white latex dripping from a cut in rubber-tree bark into a bamboo cup", "the tree's milk",
@@ -621,8 +657,8 @@ B("ఆ రబ్బర్‌తో... తేనె బుట్టలకు ప�
     S("a Khasi woman smearing latex over a woven cane honey basket", "waterproofing", "honeycomb, cane weave",
       "close-up, 50 mm lens", P="a Khasi woman in her 50s in a jainsem and shawl", Sx=HOME, W=STILL, L=FIRE),
 ], tag="latex")
-B("అందుకే ఈ వంతెనల ఖాసీ పేరు... జింగ్‌కియెంగ్ జ్రి.",
-  "Andhuke ee vanthenala Khaasee peru... Jingkieng Jri.", 3, [
+B("అందుకే ఈ జీవ వంతెనలకు ఖాసీ భాషలో పేరు... జింగ్‌కియెంగ్ జ్రి.",
+  "Andhuke ee jeeva vanthenalaku Khaasee bhaashalo peru... Jingkieng Jri.", 3, [
     S("a living root bridge at dawn with mist rising, the full span visible", "Jingkieng Jri",
       "the stream, stones, ferns", "wide shot, 35 mm lens", P=NOBODY, Sx=BRIDGE, label="జింగ్‌కియెంగ్ జ్రి"),
 ], tag="name")
@@ -642,14 +678,19 @@ B("జర్మనీ సైంటిస్టులు మూడు ఏళ్�
       "notebooks, a camera on a tripod, a Khasi guide", "medium wide, 35 mm lens",
       P="two researchers in rain jackets and a Khasi guide in a turban, faces not in focus", Sx=BRIDGE),
 ], tag="study")
+B("వాళ్ళు గుర్తించిన సెవెంటీ వన్ వంతెనల్లో సిక్స్టీ ఎయిట్... వర్షారణ్య లోయల్లోనే ఉన్నాయి.",
+  "Vaallu gurthinchina seventy one vanthenallo sixty eight... varshaaranya loyallone unnaayi.", 3, [
+    S("a deep rainforest valley with several root bridges visible along a river far below", "the valleys",
+      "layers of mist, waterfalls, dense canopy", "aerial wide shot, 24 mm lens", P=NOBODY, Sx=GORGE),
+], tag="study")
 B("పొడవు రెండు మీటర్ల నుంచి... దాదాపు ఫిఫ్టీ త్రీ మీటర్ల వరకూ!",
   "Podavu rendu meetarla nunchi... dhaadhaapu fifty three meetarla varakoo!", 3, [
     S("an extremely long living root bridge spanning a wide river gorge", "the longest bridges",
       "the far end lost in mist, waterfalls", "aerial wide shot, 24 mm lens", P=NOBODY, label="53 మీటర్లు"),
     P("long root bridge Meghalaya"),
 ], tag="length")
-B("కొన్ని వంతెనల వయసు... వందల ఏళ్ళు అని అంచనా.",
-  "Konni vanthenala vayasu... vandhala ellu ani anchanaa.", 3, [
+B("సైంటిస్టుల అంచనా ప్రకారం... కొన్ని వంతెనల వయసు వందల ఏళ్ళు ఉంటుంది.",
+  "Scientistula anchanaa prakaaram... konni vanthenala vayasu vandhala ellu untundhi.", 3, [
     S("an ancient root bridge with roots as thick as pillars, covered in moss and ferns", "centuries old",
       "fallen leaves, mist", "low wide angle, 24 mm lens", P=NOBODY, Sx=BRIDGE),
 ], tag="hundreds")
@@ -679,8 +720,8 @@ B("ఖాసీలకు ఒక పాత సామెత ఉంది... లా
       "firelight, a cup of tea, woven baskets", "medium close-up, 50 mm lens",
       P=f"a Khasi grandmother in her 70s in a dark jainsem and shawl, and {GIRL}", Sx=HOME, W=STILL, L=FIRE),
 ], tag="clan")
-B("అంటే... స్త్రీ నుంచే వంశం పుట్టింది.",
-  "Ante... sthree nunche vamsham puttindhi.", 4, [
+B("అంటే అర్థం... స్త్రీ నుంచే వంశం పుట్టింది. ఆమే మూలం.",
+  "Ante artham... sthree nunche vamsham puttindhi. Aame moolam.", 4, [
     S("a family tree drawn as roots growing from a single woman at the base", "from the woman, the clan",
       "the roots spreading into many branches of children and grandchildren, painted style", "wide, 35 mm lens",
       P=NOBODY, Sx=HOME, L=FIRE, G=G_EPIC, label="స్త్రీ నుంచే వంశం"),
@@ -691,12 +732,10 @@ B("వంద ఏళ్ళ క్రితం ఒక బ్రిటిష్ అ
             ["The Khasi saying is, \" long jaid na ka kynthei \" (from the woman sprang the clan).",
              "The Khasis, when reckoning descent, count from the mother only."],
             "The Khasis, when reckoning descent, count from the mother only."), tag="clan")
-B("ఖాసీలు వంశాన్ని... తల్లి వైపు నుంచి మాత్రమే లెక్కపెడతారు.",
-  "Khaaseelu vamshaanni... thalli vaipu nunchi maathrame lekkapedathaaru.", 4, [
-    S("three generations of Khasi women standing together in a doorway: grandmother, mother, daughter",
-      "the line of mothers", "warm light, shawls, a child in front", "medium shot, 50 mm lens",
-      P="a Khasi grandmother, her daughter and granddaughter in jainsem cloths and shawls"),
-], tag="clan")
+B("ఖాసీలు తమ వంశాన్ని... తండ్రి వైపు నుంచి కాదు, తల్లి వైపు నుంచి మాత్రమే లెక్కపెడతారు.",
+  "Khaaseelu thama vamshaanni... thandri vaipu nunchi kaadhu, thalli vaipu nunchi maathrame lekkapedathaaru.", 4,
+  scene=SPLIT("Telugu family portrait", "మన దగ్గర: తండ్రి వంశం", "Khasi women Meghalaya", "ఖాసీలు: తల్లి వంశం"),
+  tag="clan")
 B("ఒకే ముత్తవ్వ సంతానం అంతా... ఒకే గర్భం అని పిలుచుకుంటారు.",
   "Oke mutthavva santhaanam anthaa... oke garbham ani piluchukuntaaru.", 4, [
     S("a big Khasi clan gathering of many relatives around an old grandmother in a village courtyard",
@@ -708,8 +747,8 @@ B("పిల్లలకు తండ్రి ఇంటి పేరు కా�
       "a wooden table, a pencil, the child watching", "close-up, 50 mm lens",
       P=f"{GIRL} and a small Khasi child", Sx=HOME, W=STILL, L=SOFT, avoid="concrete, cars, phones, English text, readable words, Chinese or Japanese style, gore"),
 ], tag="mothername")
-B("ఇది ఆచారం మాత్రమే కాదు... చట్టం కూడా!",
-  "Idhi aachaaram maathrame kaadhu... chattam koodaa!", 4,
+B("ఇది కేవలం ఒక పాత ఆచారం మాత్రమే కాదు... ఒక చట్టం కూడా!",
+  "Idhi kevalam oka paatha aachaaram maathrame kaadhu... oka chattam koodaa!", 4,
   scene=DOC("Khasi Social Custom of Lineage Act, 1997", "Gazette of Meghalaya, 25 February 2005",
             "CLAN OF THE MOTHER",
             ["every person born of a legal marriage – (a) whose parents are or were both Khasi, shall be a Khasi "
@@ -722,21 +761,21 @@ B("నైంటీన్ నైంటీ సెవెన్ ఖాసీ హి�
       "paper texture, a seal, soft window light", "close-up, 50 mm lens", P=NOBODY, Sx=HOME, W=STILL, L=SOFT,
       avoid="concrete, cars, phones, English text, readable words, Chinese or Japanese style, gore"),
 ], tag="act")
-B("మరి పెళ్ళి? ఇక్కడే అసలు ట్విస్ట్ ఉంది.",
-  "Mari pelli? Ikkade asalu twist undhi.", 4, [
+B("మరి పెళ్ళి సంగతి ఏంటి? ఇక్కడే అసలు ట్విస్ట్ ఉంది.",
+  "Mari pelli sangathi enti? Ikkade asalu twist undhi.", 4, [
     S("a Khasi wedding procession on a hill path, families in their best clothes", "the wedding",
       "silver and gold ornaments, flowers, a drum", "wide shot, 35 mm lens", P=VILLAGERS),
     P("Khasi wedding"),
 ])
-B("మన దగ్గర కొత్త కోడలు... అత్తారింటికి వెళ్తుంది కదా?",
-  "Mana dhaggara kottha kodalu... atthaarintiki velthundhi kadhaa?", 4, [
+B("మన తెలుగు ఇళ్ళలో పెళ్ళయ్యాక కొత్త కోడలు... అత్తారింటికి వెళ్తుంది కదా?",
+  "Mana Telugu illalo pellayyaaka kottha kodalu... atthaarintiki velthundhi kadhaa?", 4, [
     S("a Telugu bride in a silk saree with jasmine stepping into her in-laws' house over a rice pot",
       "our custom", "a kalasham of rice at the threshold, turmeric on the steps, relatives", "medium shot, 50 mm",
       P="a Telugu bride in a red silk saree, jasmine in her hair, relatives in sarees and dhotis",
       Sx="a South Indian house threshold with a carved wooden door, rangoli, mango leaves", W=STILL, L=GOLD),
 ])
-B("ఖాసీల్లో... కొత్త అల్లుడే భార్య ఇంటికి వెళ్తాడు!",
-  "Khaaseello... kottha alludee bhaarya intiki velthaadu!", 4, [
+B("కానీ ఖాసీల్లో... కొత్త అల్లుడే తన సామాను సర్దుకుని భార్య ఇంటికి వెళ్తాడు!",
+  "Kaani Khaaseello... kottha alludee thana saamaanu sardhukuni bhaarya intiki velthaadu!", 4, [
     S("a young Khasi groom being welcomed into his bride's family house by her mother and grandmother",
       "the groom moves in", "a doorway, warm faces, his small bundle of belongings", "medium wide, 35 mm lens",
       label="అల్లుడే వస్తాడు", v=(
@@ -758,14 +797,14 @@ B("గర్డన్ రాశాడు... కనీసం సిద్ధా�
       "the outsider", "the family around the hearth, his quiet smile", "medium wide, 35 mm lens", Sx=HOME,
       W=STILL, L=FIRE),
 ], tag="husband")
-B("భార్య కుటుంబ పూజల్లో కూడా... అతనికి పాత్ర ఉండదు.",
-  "Bhaarya kutumba poojallo koodaa... athaniki paathra undadhu.", 4, [
+B("భార్య కుటుంబం చేసే పూజల్లో కూడా... అతనికి ఎలాంటి పాత్ర ఉండదు అని రాశాడు.",
+  "Bhaarya kutumbam chese poojallo koodaa... athaniki elaanti paathra undadhu ani raashaadu.", 4, [
     S("women of a Khasi family performing a small household rite with rice and a rooster feather",
       "the women's rites", "a woven tray, rice grains, betel leaves", "close-up, 50 mm lens",
       P="Khasi women of a family in jainsem cloths", Sx=HOME, W=STILL, L=FIRE, G=G_MYST),
 ], tag="husband")
-B("మరి ఆస్తి ఎవరికి? కొడుకుకా? కాదు.",
-  "Mari aasthi evariki? Kodukukaa? Kaadhu.", 4, [
+B("మరి ఇంటి ఆస్తి ఎవరికి దక్కుతుంది? పెద్ద కొడుకుకా? కాదు.",
+  "Mari inti aasthi evariki dhakkuthundhi? Peddha kodukukaa? Kaadhu.", 4, [
     S("an old wooden family chest and a hillside house seen through a window", "who inherits?",
       "the chest's brass lock, sunlight", "close-up, 50 mm lens", P=NOBODY, Sx=HOME, W=STILL, L=SOFT),
 ])
@@ -775,17 +814,17 @@ B("ఇంట్లో అందరికంటే చిన్న కూతు�
       "the house behind her, a shawl over her shoulders, mist below", "medium shot, 50 mm lens", P=GIRL,
       label="కా ఖాద్దుహ్"),
 ], tag="khadduh")
-B("పూర్వీకుల ఇల్లు, ఆస్తిలో పెద్ద భాగం... ఆమెకే!",
-  "Poorveekula illu, aasthilo peddha bhaagam... aamekee!", 4,
+B("పూర్వీకుల ఇల్లు, కుటుంబ ఆస్తిలో అందరికంటే పెద్ద భాగం... ఆమెకే!",
+  "Poorveekula illu, kutumba aasthilo andharikante peddha bhaagam... aamekee!", 4,
   scene=CHECK("ఖాసీ కుటుంబం", [("పిల్లలకు తల్లి వంశం", True, 0.4), ("భర్త భార్య ఇంటికి", True, 1.4),
                                ("చిన్న కూతురికి ఇల్లు", True, 2.4)]), tag=["khadduh", "mothername", "husband"])
-B("కానీ అది సుఖం కాదు... పెద్ద బాధ్యత.",
-  "Kaani adhi sukham kaadhu... peddha baadhyatha.", 4, [
+B("కానీ అది కేవలం సుఖం కాదు... దానితో పాటు ఒక పెద్ద బాధ్యత.",
+  "Kaani adhi kevalam sukham kaadhu... dhaanitho paatu oka peddha baadhyatha.", 4, [
     S(f"{GIRL} carrying firewood and a water pot up the steps of her house", "the weight of duty",
       "steep stone steps, mist, a basket", "medium wide, 35 mm lens", P=GIRL),
 ])
-B("ముసలి తల్లిదండ్రుల్ని చూసుకోవాలి. పెళ్ళికాని తోబుట్టువులకు ఆశ్రయం ఇవ్వాలి.",
-  "Musali thallidhandrulni choosukovaali. Pellikaani thobuttuvulaku aashrayam ivvaali.", 4, [
+B("ఆమె ముసలి తల్లిదండ్రుల్ని చూసుకోవాలి. పెళ్ళికాని అన్నదమ్ములు, అక్కచెల్లెళ్ళకు ఆశ్రయం ఇవ్వాలి.",
+  "Aame musali thallidhandrulni choosukovaali. Pellikaani annadhammulu, akkachellellaku aashrayam ivvaali.", 4, [
     S(f"{GIRL} serving food to her elderly parents and an unmarried brother at the hearth", "caring for all",
       "rice, a pot of stew, steam, smiles", "medium shot, 50 mm lens",
       P=f"{GIRL}, her parents in their 70s and a brother of 30", Sx=HOME, W=STILL, L=FIRE),
@@ -796,14 +835,20 @@ B("కుటుంబ పూజలు, ఆచారాలు... ఆమె ఇం
       "a woven tray, rice, an oil lamp", "medium close-up, 50 mm lens", P=f"{GIRL} and relatives", Sx=HOME,
       W=STILL, L=FIRE, G=G_MYST),
 ], tag="khadduh")
+B("గర్డన్ రాశాడు... కుటుంబ పూజలు చేసే బాధ్యత ఆమెదే, అందుకే ఆస్తిలో పెద్ద వాటా.",
+  "Gurdon raashaadu... kutumba poojalu chese baadhyatha aamedhe, andhuke aasthilo peddha vaataa.", 4, [
+    S(f"{GIRL} lighting an oil lamp in the family house as relatives gather", "the duty and the share",
+      "brass lamp, woven tray, warm faces", "medium close-up, 50 mm lens", P=f"{GIRL} and relatives", Sx=HOME,
+      W=STILL, L=FIRE, G=G_MYST),
+], tag="khadduh")
 B("ఎవరికి కష్టం వచ్చినా... కుటుంబం మొత్తం పరిగెత్తేది ఖాద్దుహ్ ఇంటికే.",
   "Evariki kashtam vachhinaa... kutumbam mottham parigetthedhi Khadduh intike.", 4, [
     S("relatives arriving in the rain at a lit Khasi house, the youngest daughter opening the door",
       "the family's shelter", "umbrellas, lantern light, a warm doorway", "wide shot, 35 mm lens",
       P=f"{GIRL} and relatives", W=RAIN, L=FIRE, G=G_MYST),
 ], tag="khadduh")
-B("ఇంకా షాకింగ్ విషయం... రాజుల వారసత్వం!",
-  "Inkaa shocking vishayam... raajula vaarasathvam!", 4, [
+B("ఇంకా షాకింగ్ విషయం ఒకటి ఉంది... అది రాజుల వారసత్వం!",
+  "Inkaa shocking vishayam okati undhi... adhi raajula vaarasathvam!", 4, [
     S("an old Khasi chief's ceremonial gathering with a silver-ornamented headdress on a wooden seat",
       "the chief's seat", "drums, a stone platform, elders", "wide shot, 35 mm lens",
       P="Khasi elders of long ago in ceremonial turbans and silk cloths", Sx=VILLAGE, G=G_EPIC),
@@ -815,8 +860,8 @@ B("ఖాసీ రాజును సియెమ్ అంటారు. రా
       "the chief's own son", "a cane basket on his back, the ceremony behind him", "medium shot, 50 mm lens",
       P="a Khasi man of 25 of long ago in a plain cloth and turban", Sx=VILLAGE, G=G_EPIC, label="సియెమ్"),
 ], tag="sister")
-B("సింహాసనం... రాజు సోదరి కొడుకుకు వెళ్తుంది!",
-  "Simhaasanam... raaju sodhari kodukuku velthundhi!", 4, [
+B("ఆ సింహాసనం... రాజు సోదరి కొడుకుకు, అంటే మేనల్లుడికి వెళ్తుంది!",
+  "Aa simhaasanam... raaju sodhari kodukuku, ante menalludiki velthundhi!", 4, [
     S("a young Khasi nephew being given the ceremonial turban by elders while his mother watches",
       "the sister's son becomes chief", "drums, a silver ornament, the crowd", "medium wide, 35 mm lens",
       P="Khasi elders of long ago, a young man and his mother in silk cloths", Sx=VILLAGE, G=G_EPIC),
@@ -835,16 +880,23 @@ B("అయితే ఖాసీలది స్త్రీలు పాలి�
       P="Khasi village elders, men in their 50s-70s in shirts, jackets and cloth turbans"),
     P("Khasi dorbar"),
 ], tag="notmatri")
-B("సంప్రదాయ గ్రామ సభల్లో... పురుషులే నాయకులు.",
-  "Sampradhaaya graama sabhallo... purushule naayakulu.", 4, [
+B("ఊరి సంప్రదాయ సభల్లో, కౌన్సిల్స్‌లో... ఈ రోజుకీ పురుషులే నాయకులు.",
+  "Oori sampradhaaya sabhallo, councilslo... ee rojukee purushule naayakulu.", 4, [
     S("close-up of an elder speaking at the village council, other men listening", "men lead the councils",
       "hands gesturing, a walking stick, mist", "close-up, 85 mm lens",
       P="Khasi village elders, men in their 50s-70s in cloth turbans"),
 ], tag="notmatri")
-B("అందుకే నిపుణులు అంటారు... ఇది మాతృస్వామ్యం కాదు, మాతృవంశం.",
-  "Andhuke nipunulu antaaru... idhi maathrusvaamyam kaadhu, maathruvamsham.", 4,
+B("అందుకే నిపుణులు అంటారు... ఖాసీ సమాజం మాతృస్వామ్యం కాదు, మాతృవంశం.",
+  "Andhuke nipunulu antaaru... Khaasee samaajam maathrusvaamyam kaadhu, maathruvamsham.", 4,
   scene=SPLIT("Khasi woman Meghalaya market", "వంశం: తల్లిది", "Khasi village council", "సభ: పురుషులది"),
   tag="notmatri")
+B("ప్రపంచంలో ఇంకా మిగిలి ఉన్న... అతి కొద్ది మాతృవంశ సమాజాల్లో ఖాసీలు ఒకరు.",
+  "Prapanchamlo inkaa migili unna... athi koddhi maathruvamsha samaajaallo Khaaseelu okaru.", 4, [
+    S("a Khasi market street with women running the stalls, baskets of oranges and betel leaves", "a rare society",
+      "colourful jainsem cloths, cane baskets, mist on the hills", "wide shot, 35 mm lens", P=VILLAGERS,
+      Sx=VILLAGE),
+    P("Khasi market women Meghalaya"),
+], tag="last")
 B("వంశం తల్లిది... మరి ఈ నమ్మకాలు ఎక్కడి నుంచి వచ్చాయి?",
   "Vamsham thallidhi... mari ee nammakaalu ekkadi nunchi vachhaayi?", 4, [
     S("a misty hilltop at dusk with a lone standing stone", "where did it begin?", "clouds, the last light",
@@ -853,8 +905,8 @@ B("వంశం తల్లిది... మరి ఈ నమ్మకాలు 
 
 # ================================================================ 5 HEAVEN'S NAVEL AND THE SACRED FORESTS
 CUR.update(P=NOBODY, S=SKY, W=MIST, L=DIVINE, G=G_EPIC)
-B("ఖాసీల పాత కథల్లో... ఒక వింత కథ ఉంది.",
-  "Khaaseela paatha kathallo... oka vintha katha undhi.", 5, [
+B("ఖాసీల పాత జానపద కథల్లో... ఆకాశం గురించి ఒక వింత కథ ఉంది.",
+  "Khaaseela paatha jaanapadha kathallo... aakaasham gurinchi oka vintha katha undhi.", 5, [
     S(f"{ELDER} telling a story to children around a fire at night", "the old story",
       "sparks rising, wide-eyed children, a dog", "medium wide, 35 mm lens",
       P=f"{ELDER} and Khasi children", Sx=HOME, W=STILL, L=FIRE, G=G_MYST),
@@ -886,8 +938,8 @@ B("షిల్లాంగ్ నుంచి గువాహాటి వె�
   "Shillong nunchi Guwahati velle dhaarilo... Umsning dhaggara untundhi aa konda.", 5,
   scene=MAP([(SHILLONG, "షిల్లాంగ్", 0.4), (UMSNING, "ఉమ్స్నింగ్", 1.6), (GUWAHATI, "గువాహాటి", 2.8)],
             [[91.4, 25.4], [92.2, 26.35]], [(SHILLONG, GUWAHATI, 1.0)]), tag="sohpet")
-B("కథ ప్రకారం... ప్రజలంతా కలిసి ఆ తాడును తెంపేశారు.",
-  "Katha prakaaram... prajalanthaa kalisi aa thaadunu thempesaaru.", 5, [
+B("కథ ప్రకారం... ఒక రోజు రాజ్యంలోని ప్రజలంతా కలిసి ఆ తాడును తెంపేశారు.",
+  "Katha prakaaram... oka roju raajyamloni prajalanthaa kalisi aa thaadunu thempesaaru.", 5, [
     S("ancient Khasi people on a hilltop cutting the glowing cord with a blade", "the cord is cut",
       "sparks of light, wind, cloaks flying", "medium wide, 35 mm lens",
       P="Khasi people of the mythic past in hand-woven cloths and shawls, seen from behind"),
@@ -911,14 +963,12 @@ B("ఖాసీల నమ్మకం ప్రకారం... దేవుడ�
             ["Various indigenous stories, songs and practices celebrate a unified vision of reality -where God, "
              "nature and humans are an indivisible whole."],
             "where God, nature and humans are an indivisible whole"), tag="oneness")
-B("అందుకే ఖాసీ ఊళ్ళ దగ్గర... పవిత్ర అడవులు ఉంటాయి.",
-  "Andhuke Khaasee oolla dhaggara... pavithra adavulu untaayi.", 5, [
-    S("a dark ancient sacred grove just below a hill brow next to a village", "the sacred forest",
-      "huge mossy trees, standing stones, ferns", "wide shot, 35 mm lens", Sx=GROVE, W=MIST, L=SOFT, G=G_GREEN),
-    P("Mawphlang sacred forest"),
-], tag="grove")
-B("ఆ అడవిలో చెట్లు నరకడం... నిషిద్ధం.",
-  "Aa adavilo chetlu narakadam... nishiddham.", 5, [
+B("అందుకే ఖాసీ ఊళ్ళ దగ్గర, కొండ అంచుల కింద... పవిత్ర అడవులు ఉంటాయి.",
+  "Andhuke Khaasee oolla dhaggara, konda anchula kindha... pavithra adavulu untaayi.", 5,
+  scene=SPLIT("Mawphlang sacred forest", "పవిత్ర అడవి", "deforested hill slope", "నరికిన కొండ"),
+  tag="grove")
+B("ఆ పవిత్ర అడవిలో ఒక్క చెట్టును కూడా నరకడం... పూర్తిగా నిషిద్ధం.",
+  "Aa pavithra adavilo okka chettunu koodaa narakadam... poorthigaa nishiddham.", 5, [
     S("an axe left untouched, leaning against a stone at the edge of a sacred grove", "forbidden",
       "moss on the stone, dark trees beyond, a shaft of light", "close-up, 50 mm lens", Sx=GROVE, W=MIST,
       L=SOFT, G=G_MYST, label="నిషిద్ధం"),
@@ -932,20 +982,29 @@ B("అంత్యక్రియలకు తప్ప... అక్కడ చ�
              "performing funeral obsequies."],
             "it is an offence to cut trees therein for any purpose other than for performing funeral obsequies"),
   tag="grove")
-B("ఊరి దేవత అక్కడే ఉంటాడని... వాళ్ళ నమ్మకం.",
-  "Oori dhevatha akkade untaadani... vaalla nammakam.", 5, [
+B("ఊరిని కాపాడే దేవత అక్కడే ఉంటాడని... వాళ్ళ గట్టి నమ్మకం.",
+  "Oorini kaapaade dhevatha akkade untaadani... vaalla gatti nammakam.", 5, [
     S("deep inside a sacred grove: an old stone slab under giant roots, a few flower offerings", "the village deity",
       "orchids, moss, a beam of light", "medium shot, 50 mm lens", Sx=GROVE, W=MIST, L=DIVINE, G=G_MYST),
 ], tag="grove")
+B("గర్డన్ ప్రకారం ఆ అడవులు... ఊరి నుంచి కొన్ని వందల గజాల దూరంలోనే ఉంటాయి.",
+  "Gurdon prakaaram aa adavulu... oori nunchi konni vandhala gajaala dhooramlone untaayi.", 5, [
+    S("a Khasi village on a ridge with a dark sacred grove just below it", "the grove beside the village",
+      "houses, smoke, the dark wood, terraces", "wide shot, 35 mm lens", P=NOBODY, Sx=VILLAGE, W=MIST, L=SOFT,
+      G=G_GREEN),
+], tag="grove")
+B("ఆ అడవుల్లో ఎక్కువగా... ఓక్, రోడోడెండ్రాన్ లాంటి పెద్ద చెట్లు ఉంటాయి.",
+  "Aa adavullo ekkuvagaa... oak, rhododendron laanti peddha chetlu untaayi.", 5, [
+    S("red rhododendron flowers and old oak trunks inside a misty sacred grove", "oak and rhododendron",
+      "red blossoms, mossy bark, ferns", "medium shot, 50 mm lens", P=NOBODY, Sx=GROVE, W=MIST, L=SOFT, G=G_GREEN),
+    P("Mawphlang sacred grove trees"),
+], tag="grove")
 B("నోంగ్‌జ్రి ఊళ్ళో అయితే... పెద్ద రబ్బర్ చెట్టు వేర్ల కిందే ఊరి పూజ!",
-  "Nongjri oollo ayithe... peddha rubber chettu verla kindhe oori pooja!", 5, [
-    S("a village priest performing a ceremony under the roots of a huge rubber tree with sacred stones",
-      "worship under the roots", "villagers at a distance, smoke of incense, mist", "wide shot, 35 mm lens",
-      P="a Khasi village priest in his 60s in a white cloth and turban, villagers behind", Sx=VILLAGE,
-      W=MIST, L=GOLD, G=G_MYST),
-], tag="name")
-B("చెట్టును దేవుడిలా చూసేవాళ్ళే... చెట్టుతో వంతెన పెంచగలరు.",
-  "Chettunu dhevudilaa choosevaalle... chettutho vanthena penchagalaru.", 5, [
+  "Nongjri oollo ayithe... peddha rubber chettu verla kindhe oori pooja!", 5,
+  scene=MAP([(SOHRA, "చిరపుంజి", 0.4), (NONGJRI, "నోంగ్‌జ్రి", 1.6)], [[91.55, 25.05], [92.0, 25.4]]),
+  tag="name")
+B("చెట్టును దేవుడిలా గౌరవించే వాళ్ళే... అదే చెట్టుతో వంతెన పెంచగలరు.",
+  "Chettunu dhevudilaa gouravinche vaalle... adhe chettutho vanthena penchagalaru.", 5, [
     S(f"{ELDER} touching the trunk of a rubber tree with his forehead, a root bridge behind", "respect",
       "eyes closed, moss, the river glinting", "medium close-up, 50 mm lens", P=ELDER, Sx=BRIDGE, W=MIST,
       L=GOLD, G=G_WARM),
@@ -976,10 +1035,15 @@ B("యునెస్కో పేజీ ఇలా చెప్తుంది..
              "wettest region on Earth."],
             "these structural ecosystems have performed in extreme climatic conditions for centuries"),
   callout="2022", sub="యునెస్కో టెంటేటివ్ లిస్ట్", tag=["unesco", "villages"])
-B("ప్రపంచ వారసత్వ హోదా వైపు... ఇది మొదటి అడుగు.",
-  "Prapancha vaarasathva hodhaa vaipu... idhi modhati adugu.", 6, [
+B("ప్రపంచ వారసత్వ హోదా వైపు... ఇది ఒక ముఖ్యమైన మొదటి అడుగు.",
+  "Prapancha vaarasathva hodhaa vaipu... idhi oka mukhyamaina modhati adugu.", 6, [
     S("a single footstep on the stones of a root bridge walkway, mist ahead", "the first step",
       "moss, wet stones, roots", "close-up, 35 mm lens", P="a Khasi girl's bare feet, no face"),
+], tag="unesco")
+B("మేఘాలయ ఈ గుర్తింపు కోసం... చాలా కాలంగా ఎదురుచూస్తోంది.",
+  "Meghaalaya ee gurthimpu kosam... chaalaa kaalangaa edhuruchoosthondhi.", 6, [
+    S("a Khasi family standing on a hillside looking at a root bridge valley at sunrise", "a long wait",
+      "mist, golden light, shawls", "wide shot from behind, 35 mm lens", P=FAMILY, Sx=PLATEAU, W=MIST, L=GOLD),
 ], tag="unesco")
 B("జర్మనీ ఆర్కిటెక్ట్ ఫెర్డినాండ్ లుడ్విగ్... ఈ టెక్నిక్‌ను నగరాల్లో వాడాలంటున్నారు.",
   "Germany architect Ferdinand Ludwig... ee techniquenu nagaraallo vaadaalantunnaaru.", 6, [
@@ -988,18 +1052,22 @@ B("జర్మనీ ఆర్కిటెక్ట్ ఫెర్డినా
       P="pedestrians far away, no faces"),
 ], tag="cities")
 B("చెట్లతో పెరిగే భవనాలు... నగరాల వేడిని తగ్గిస్తాయి అని ఆయన ఆలోచన.",
-  "Chetlatho perige bhavanaalu... nagaraala vedini thaggisthaayi ani aayana aalochana.", 6, [
-    S("a shaded street under a canopy of trained living trees between buildings on a hot day", "a cooler city",
-      "dappled shade, heat haze beyond", "eye-level wide shot, 35 mm lens", Sx=CITY, W=CLEAR, L=GOLD,
-      P="pedestrians far away, no faces"),
+  "Chetlatho perige bhavanaalu... nagaraala vedini thaggisthaayi ani aayana aalochana.", 6,
+  scene=SPLIT("living root bridge Meghalaya", "ఖాసీ వంతెన", "vertical forest building", "రేపటి నగరం"),
+  tag="cities")
+B("లుడ్విగ్ మాటల్లో... ఈ సమస్యల్ని మనం ఖాసీల్లాగే ఆలోచించి ఎదుర్కోవాలి.",
+  "Ludwig maatallo... ee samasyalni manam Khaaseellaage aalochinchi edhurkovaali.", 6, [
+    S("a young tree sapling being planted at the foot of a city building with a living root bridge above",
+      "learning from the Khasi", "soil, a small fence, green shade", "medium shot, 50 mm lens", Sx=CITY, W=CLEAR,
+      L=GOLD, P="a gardener's hands only, no face"),
 ], tag="cities")
-B("కానీ అసలు ప్రశ్న... ఇంకా మిగిలే ఉంది.",
-  "Kaani asalu prashna... inkaa migile undhi.", 6, [
+B("కానీ ఈ కథలో అసలు ప్రశ్న... ఇంకా జవాబు లేకుండా మిగిలే ఉంది.",
+  "Kaani ee kathalo asalu prashna... inkaa javaabu lekundaa migile undhi.", 6, [
     S("a single old root bridge in deep fog, its far end lost", "the open question",
       "dark roots, white fog, silence", "wide static shot, 35 mm lens", G=G_MYST, W=MIST, L=SOFT),
 ])
-B("మొదటి వంతెన ఎవరు పెంచారు? ఎప్పుడు? ఎవరికీ తెలియదు.",
-  "Modhati vanthena evaru penchaaru? Eppudu? Evarikee theliyadhu.", 6, [
+B("మొదటి వంతెనను ఎవరు పెంచారు? ఎప్పుడు? ఈ రోజుకీ ఎవరికీ తెలియదు.",
+  "Modhati vanthenanu evaru penchaaru? Eppudu? Ee rojukee evarikee theliyadhu.", 6, [
     S("an ancient root bridge glowing faintly in fog, roots older than memory", "nobody knows",
       "lichen, fog, a single drop falling", "close-up, 85 mm lens", G=G_MYST, label="ఎవరు?"),
 ], tag="written")
@@ -1011,10 +1079,9 @@ B("ఖాసీల జ్ఞానం... కాగితాల మీద కా�
     P("root bridge Khasi building"),
 ], tag="written")
 B("ఎయిటీన్ ఫార్టీ ఫోర్‌లోనే తాతల నాటివి అంటే... ఇంకెంత పాతవో?",
-  "Eighteen forty fourlone thaathala naativi ante... inkentha paathavo?", 6, [
-    S("layers of roots of different ages on one bridge: thin new roots over massive ancient ones",
-      "how old?", "moss, ferns, river below", "macro to wide, 50 mm lens", G=G_MYST),
-], tag="grand")
+  "Eighteen forty fourlone thaathala naativi ante... inkentha paathavo?", 6,
+  scene=CHECK("మొదటి వంతెన", [("1844: అప్పటికే తాతల నాటిది", True, 0.6), ("ఎవరు పెంచారు?", False, 2.0), ("ఎప్పుడు?", False, 3.0)]),
+  tag="grand")
 B("ఒక్కటి మాత్రం నిజం... ఈ వంతెనలు ఇంకా పెరుగుతూనే ఉన్నాయి.",
   "Okkati maathram nijam... ee vanthenalu inkaa peruguthoone unnaayi.", 6, [
     S("a fresh pale root tip being tied onto an old root bridge, new leaves above", "still growing",
@@ -1068,6 +1135,7 @@ WMO = "https://wmo.int/asu-map?map=Rain_043"
 BOM = "https://www.bom.gov.au/water/designRainfalls/rainfallEvents/worldRecRainfall.shtml"
 NWS = "https://www.weather.gov/owp/hdsc_world_record"
 INDIA = "https://incredibleindia.gov.in/en/meghalaya"
+GAZ = "https://megpns.gov.in/gazette/2024/11/11-11-24-X.pdf"   # Khyrim Syiemship Act, 2024
 DH = ("https://www.deccanherald.com/india/the-living-root-bridge-of-meghalaya-in-unescos-tentative-list-for-world-"
       "heritage-site-1096176.html")
 
@@ -1109,8 +1177,9 @@ claims = [
       "12 26,461 Cherrapunji, India Aug 1860 - Jul 1861"),
     C("In July 1861 alone Cherrapunji recorded 9,300 mm of rain (the one-month world record).", ["july"], "fact",
       [BOM, NWS], "31 9,300 Cherrapunji, India 1-31 Jul 1861"),
-    C("In the monsoon the mountain streams swell into torrential rivers; the bridges link villages, croplands and "
-      "markets.", ["monsoon"], "fact", [SCIREP, TUM],
+    C("In the monsoon the mountain streams swell into torrential rivers; the valleys lead down from the plateau to "
+      "the plains of Bangladesh; the bridges link villages, croplands and markets.", ["monsoon"], "fact",
+      [SCIREP, TUM],
       "All bridges documented here were grown as part of a river crossing path between villages or from a village "
       "to cropland or to markets."),
     C("Wood and bamboo bridges rot or are swept away; steel and concrete are expensive and rust quickly in this "
@@ -1152,12 +1221,19 @@ claims = [
       ["villages", "unesco"], "fact", [UNESCO, DH],
       "Facilitating connectivity and disaster resilience in more than 75 remote villages in and near the wettest "
       "region on Earth"),
-    C("A TUM-led team analysed 74 living root bridges in three expeditions (2015-2017).", ["study"], "fact",
+    C("A TUM-led team analysed 74 living root bridges in three expeditions (2015-2017); 68 of the 71 geo-located "
+      "bridges are in the rainforest valleys.", ["study"], "fact",
       [TUM, SCIREP, CNN],
       "He analyzed 74 such living bridges together with Thomas Speck, Professor for Botanics at the University of "
       "Freiburg."),
     C("Documented bridges range from 2 m to 52.7 m in length (more than 50 m).", ["length"], "fact", [SCIREP, TUM],
       "They cover an altitude range of 57–1211 m a.m.s.l. and display a length of 2 to 52.7 m."),
+    C("Maintenance means removing mosses and epiphytes and pruning and tying roots; bridges are kept by individuals, "
+      "families, a village, or several communities together.", ["maint"], "fact", [SCIREP, TUM, CNN],
+      "Maintenance consists of a variety of techniques: removal of mosses and epiphytes, pruning and tying of roots, "
+      "laying of material (stones, soil) on the path, clearing of the associated path."),
+    C("The Khasi are one of the last matrilineal societies in the world.", ["last"], "fact", [NLIU, JSTOR],
+      "The Khasis and the Garos of Meghalaya are some of the last existing matrilineal societies in the world."),
     C("Some bridges are several hundred years old.", ["hundreds"], "fact", [SCIREP, TUM],
       "Stable bridges like these made of closely intertwined roots can reach more than 50 meters in length and "
       "exist for several hundreds of years"),
@@ -1182,8 +1258,9 @@ claims = [
       "rites, and looks after parents and unmarried siblings.", ["khadduh"], "fact", [GURDON, JSTOR, NLIU, AJ],
       "The youngest daughter in a family, the Khadduh, inherits the largest share of family property and the "
       "ancestral home, which she uses to support her parents, her sisters, and their families."),
-    C("A Khasi chief's (Siem's) son does not succeed him; the succession goes to his sister's son.", ["sister"],
-      "fact", [YULE, GURDON],
+    C("A Khasi chief's (Siem's) son does not succeed him; the succession goes to his sister's son (the Khyrim "
+      "Syiemship Act, 2024 still names the Syiem's maternal nephew as Deputy Syiem).", ["sister"],
+      "fact", [YULE, GURDON, GAZ],
       "The son has no claim to succeed his father, whether it be in the chief- ship or in private property. The "
       "sister's son has the inheritance."),
     C("Khasi society is matrilineal, not matriarchal: men lead the traditional councils.", ["notmatri"], "fact",
@@ -1199,8 +1276,9 @@ claims = [
       "legend", [UNESCO],
       "Various indigenous stories, songs and practices celebrate a unified vision of reality -where God, nature and "
       "humans are an indivisible whole."),
-    C("Khasi villages keep sacred groves; cutting trees in them is an offence except for funeral rites; the village "
-      "deity is worshipped there.", ["grove"], "fact", [GURDON, UNESCO],
+    C("Khasi villages keep sacred groves, generally a few hundred yards from the village, mainly of oak and "
+      "rhododendron; cutting trees in them is an offence except for funeral rites; the village deity is worshipped "
+      "there.", ["grove"], "fact", [GURDON, UNESCO],
       "These groves are taboo, and it is an offence to cut trees therein for any purpose other than for performing "
       "funeral obsequies."),
     C("Ferdinand Ludwig (TUM) proposes using the technique in modern architecture; living buildings can cool "
