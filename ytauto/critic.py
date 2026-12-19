@@ -306,6 +306,9 @@ def render() -> int:
     except Exception as exc:  # noqa: BLE001 - vision is a bonus; never break the render job
         m.update({"T11": {"pass": False, "skipped": str(exc)[:200]}, "T12": {"pass": False, "skipped": "vision error"}})
     gaps.sort(key=lambda g: (SEV[g["severity"]], -WEIGHTS.get(g["target"], 0)))
+    if board.get("preview"):   # a look-test of new editing (research/preview/): never what the improver judges
+        print(f"[critic] preview board: score {score(m)}/100, not recorded")
+        return 0
     stamp = time.strftime("%Y%m%d-%H%M")
     bid = board.get("board_id") or board.get("clip_board") or re.sub(r"\W+", "-", board.get("topic", "board"))[:40]
     rep = {"board": bid, "topic": board.get("topic"), "at": stamp, "run": os.getenv("GITHUB_RUN_ID"),

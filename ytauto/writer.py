@@ -401,6 +401,11 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
             if len(sent.split()) > 13:
                 board["warnings"].append(f"beat {i}: a {len(sent.split())}-word sentence; keep sentences to 7-11 words")
     board["warnings"] += spoken_problems([b["narration"] for b in board["beats"]])
+    te_labels = [sh["label"] for b in board["beats"] for sh in b["shots"]
+                 if sh.get("label") and re.search(r"[\u0c00-\u0c7f]", sh["label"])]
+    if te_labels:   # owner 2026-12-19: important words on screen in ENGLISH, the Telugu meaning small under it
+        board["warnings"].append(f"{len(te_labels)} labels in Telugu script ({', '.join(te_labels[:3])}...): write the "
+                                 "label in ENGLISH and put the Telugu in label_te")
     all_shots = [sh for b in board["beats"] for sh in b["shots"]]
     real = sum(bool(sh["search"]) for sh in all_shots)
     if all_shots and not 0.3 <= real / len(all_shots) <= 0.6:
