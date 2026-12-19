@@ -54,10 +54,10 @@ jobs:
           p=$(jq -r '.pending // 0' data/kaggle_doctor.json 2>/dev/null || echo 0)
           [ "${p:-0}" -gt 0 ] || { echo "no clips pending: no chain"; exit 0; }
           left=$(( T0 + 25*60 - $(date +%s) )); if [ "$left" -gt 0 ]; then sleep "$left"; fi
-          waiting=0
-          for wf in kaggledoctor.yml kaggleclips.yml; do
-            n=$(gh run list -w "$wf" -L 10 --json status --jq '[.[]|select(.status=="queued" or .status=="pending" or .status=="waiting")]|length')
-            waiting=$(( waiting + n ))
-          done
-          [ "$waiting" = "0" ] || { echo "a run is already waiting: no chain"; exit 0; }
+          q='[.[]|select(.status=="queued" or .status=="pending" or .status=="waiting")]|length'
+          [ "$(gh run list -w kaggledoctor.yml -L 10 --json status --jq "$q")" = "0" ] || { echo "a doctor run is already waiting: no chain"; exit 0; }
+          # A kaggle-clips run waiting in our concurrency group would be CANCELLED by a new pending doctor run (one
+          # pending run per group). It hands the chain back when it ends (kaggleclips.yml). 2026-12-19: before this,
+          # the chain died whenever kaggle-clips was waiting (09:03 and 11:55 UTC runs).
+          [ "$(gh run list -w kaggleclips.yml -L 10 --json status --jq "$q")" = "0" ] || { echo "kaggle-clips is waiting: it re-starts the doctor"; exit 0; }
           gh workflow run kaggledoctor.yml && echo "chained the next doctor run ($p clips pending)"

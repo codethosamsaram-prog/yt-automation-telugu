@@ -18,8 +18,9 @@ concurrency: { group: kaggle-clips, cancel-in-progress: false }
 jobs:
   start:
     runs-on: ubuntu-latest
-    permissions: { contents: write }
+    permissions: { contents: write, actions: write }
     env:
+      GH_TOKEN: ${{ github.token }}
       GPU_SECRET: ${{ secrets.GPU_SECRET }}
       CLIP_GH_TOKEN: ${{ github.token }}
       KAGGLE_CLIP_TOKEN: ${{ secrets.KAGGLE_CLIP_TOKEN }}
@@ -39,3 +40,13 @@ jobs:
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
           git add data/gpu_ledger.json 2>/dev/null && git commit -qm "chore(gpu): ledger" && git pull -q --rebase && git push -q || true
+      # 2026-12-19: the doctor's self-chain skips while this run waits in the shared concurrency group; hand it back
+      # here, so a pending clip never sits for hours until the next (3-5 h late) cron.
+      - name: Re-start the doctor chain while clips are pending
+        if: always()
+        run: |
+          p=$(python -c "from ytauto import kaggle_clips; print(kaggle_clips.pending())" 2>/dev/null || echo 0)
+          [ "${p:-0}" -gt 0 ] || { echo "no clips pending"; exit 0; }
+          q='[.[]|select(.status!="completed")]|length'
+          [ "$(gh run list -w kaggledoctor.yml -L 10 --json status --jq "$q")" = "0" ] || { echo "a doctor run is active"; exit 0; }
+          gh workflow run kaggledoctor.yml && echo "re-started the doctor chain ($p clips pending)"
