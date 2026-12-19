@@ -28,7 +28,7 @@ day with no topic email and no pick. Each evening cycle (`<date>` as above), if 
    `"category"` differs from the last released board's (lowest `queue_order` if all are the same category): `git mv boards/queue/<slug>.json
    boards/<date>.json`, audit it if it has under 15 `claims` or fails `python -m ytauto.writer`, commit
    "board: <date> <topic> (auto from queue)", push.
-3. **Queue empty:** write a new script yourself straight to `boards/<date>.json` (topic: the queue writer's list, or the
+3. **Queue empty:** write a new script yourself straight to `boards/<date>.json` (topic: `research/TOPIC_IDEAS.md` first, then the queue writer's list, or the
    least-used TOPIC MIX category), Phase B rules.
 The push starts the AI-voice render (`VOICE_MODE=tts`, Kiran); he only gets the review email with "Yes, publish".
 No Phase A topic email any more (old Phase A below is kept only for when he asks for picks again).
