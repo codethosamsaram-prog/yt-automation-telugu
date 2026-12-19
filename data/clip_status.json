@@ -56,13 +56,6 @@
    "total": 7,
    "pct": 0,
    "ready": false
-  },
-  "boards/2026-12-19.json": {
-   "board_id": "2026-12-19",
-   "done": 0,
-   "total": 5,
-   "pct": 0,
-   "ready": false
   }
  }
 }
