@@ -297,6 +297,12 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   way Telugu YouTubers say them, written in Telugu script (మిసైల్, శాటిలైట్, నాసా). Talk to the viewer.
   **Sentences of 7–11 words**, zero filler, and dramatic punctuation for pauses: `...` before a reveal,
   `,` for breath, `?` for questions.
+- **Sound like a person, not a textbook (owner 2026-12-19 "more perfect slang"): follow `research/SPOKEN_TELUGU.md`.**
+  Measured vs ThinkDeep: our lines had `...` on 95% of beats (theirs ~0), 26 "అంటారు/చెబుతారు" hedges (theirs 2), no
+  spoken punch phrases. So: `...` on at most 1 beat in 3 (reveals and turns only; `,` elsewhere), proven facts said
+  flatly, each legend hedged once, 8-15 punch phrases from its bank (లెక్క తప్పింది, కథ అడ్డం తిరిగింది, చుక్కలు
+  చూపించారు...), spoken words instead of newspaper words, every big number followed by "అంటే..." in a picture the viewer
+  knows. Open on a named person at an exact date/place/moment when the story has one. `ytauto/writer.py` warns on all of it.
 - Numbers, years and acronyms: write them **phonetically in Telugu script** the way they're spoken
   (నైంటీన్ సిక్స్టీలలో, ఎస్ ఆర్ సెవెంటీ వన్, మాక్ త్రీ పాయింట్ టూ, ఎయిటీ ఫైవ్ థౌజండ్ అడుగులు). Digits and Latin
   acronyms are also auto-converted before TTS as a safety net (`ytauto/audio.py: normalize`), but phonetic text
@@ -343,6 +349,15 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
     flickering lamps, moving clouds; never make the building move). Places, temples, objects and art ONLY, **never a
     photo of a real person**. Pick a sharp, wide, landscape photo on the contact sheet.
   - Aim for about 1/3 each. Image+text clips move less, so give them gentle camera moves, not big physical action.
+- **Real video footage (owner 2026-12-19 "add real video also"): 6-12 `footage` shots per video**, besides the AI clips.
+  `{"footage": "<English query>", "footage_pick": N, "search": "<fallback photo>", "motion": ...}` plays a REAL,
+  free-licensed clip (Wikimedia Commons first, then Pexels, then Pixabay; `ytauto/footage.py`, credited in the
+  description). List the candidates with `python -m ytauto.footage "<query>"` and pick by number; stock results need
+  every query word in their tags, so name the place ("varanasi ganges", "konark", "himalaya snow", "india village
+  farmer", "diya lamp"). Use them for establishing shots of the REAL place, today's life around it, nature, weather and
+  rituals: the moments where real beats AI. Never footage of a person the story is about, never another place passed
+  off as this one (no Nepal/Japan temples for an Indian temple), never news channels' or YouTubers' footage. No
+  `label` on them (real media). Nothing found = the `search` photo, so it never breaks a render.
 - **Shorts:** set top-level `"shorts": [{"from": <beat>, "to": <beat>, "title": "<Telugu hook | English>"}, ...]`, 2 of
   them, each 35-50 s of narration: a self-contained mini-story that opens on its own hook and whose last line loops back
   into its first line. They're cut from the finished video in the cloud (`ytauto/shorts.py`).
@@ -449,7 +464,7 @@ After every render (pass or fail):
    storytelling warmth (calm and intriguing, music present but never over the voice, unhurried but tight).
    Check: a wrong or off-topic image, a muddy or too-bright frame, an unreadable or clipped callout,
    caption collisions, music too loud or inaudible (`voice_over_music_db` between 13 and 30 dB; the louder Krishna-flute bed sits near 14-15),
-   loudness outside -15..-13 LUFS, robotic flat delivery (beats with no `...` or `?` rhythm).
+   loudness outside -15..-13 LUFS, robotic delivery (flat with no `?`/`,` rhythm, or stop-start with `...` on every line).
 3. **Fix the cause**, not the symptom: rewrite the beat's `visual` prompt (describe shapes, lighting,
    era), split long sentences, add `...` before reveals, adjust `config.json` audio levels, or fix code.
 4. Re-run Stage 2. **Stop after 3 iterations**, or as soon as every check passes and the frames hold up.

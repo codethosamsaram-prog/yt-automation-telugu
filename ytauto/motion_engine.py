@@ -21,13 +21,14 @@ from typing import Any
 
 import numpy as np
 
-from . import gpu_pull, audio, clips, human_voice, scenes as ai_scenes, settings, visuals
+from . import gpu_pull, audio, clips, footage, human_voice, scenes as ai_scenes, settings, visuals
 
 MOTION = settings.ROOT / "motion"
 sys.path.insert(0, str(MOTION))
 from pipeline import build as mbuild  # noqa: E402
 
 MOTIONS = {"zoom_in": "push_in", "zoom_out": "pull_out", "pan_left": "pan_left", "pan_right": "pan_right"}
+FOOTAGE_USED: set[str] = set()   # one real clip is never shown twice in a video (reset per board in to_script)
 CHAPTER_SECONDS = 1.0  # + the two 0.3 s transitions = ~1.2 s on screen
 
 
@@ -69,6 +70,21 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
     for k, sh in enumerate(b["shots"]):
         spec = {"motion": MOTIONS[sh["motion"]], "era": b.get("era", "modern")}
         seed = 1000 + i * 10 + k
+        if sh.get("footage"):   # a REAL video clip (owner 2026-12-19); none found = the shot's own photo below
+            try:
+                real = footage.fetch(sh["footage"], sh.get("footage_pick"), FOOTAGE_USED)
+            except Exception as exc:  # noqa: BLE001 - footage must never break a render
+                real, errors = None, errors + [f"footage: {type(exc).__name__} {str(exc)[:80]}"]
+            if real:
+                spec.update({"image": gpu_pull.first_frame(real["file"]), "video": real["file"],
+                             "video_seconds": real["seconds"]})
+                ai_credits.append({"provider": real["provider"], "ai": False, "file": real["title"],
+                                   "license": real["license"], "author": real["author"], "source": real["page"]})
+                if sh.get("inset"):
+                    spec["inset"] = {k2: v for k2, v in sh["inset"].items() if v}
+                out.append(spec)
+                continue
+            errors.append(f"no footage for {sh['footage']!r}: photo instead")
         mine = gpu_pull.pulled(sh, seed) if sh.get("video") and sh.get("video_prompt") else None
         if mine:  # made by the college GPU from the detailed prompt (pull mode): no still needed
             norm = str(Path(mine).with_name(Path(mine).stem + ".norm.mp4"))
@@ -148,6 +164,7 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
         gpu_pull.publish(board, bid, log)        # again, in case the early post failed
         got = gpu_pull.wait(board, bid, log)
         log.event("clips", f"college GPU delivered {got}/{len(gpu_pull.jobs_for(board))} clips")
+    FOOTAGE_USED.clear()
     scenes: list[dict] = []
     ai_credits: list[dict] = []
     last_ch = 0

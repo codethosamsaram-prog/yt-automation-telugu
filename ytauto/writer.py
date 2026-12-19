@@ -71,6 +71,11 @@ class Shot(BaseModel):
     search: str = Field(default="", max_length=80, description="REAL archive photo for this shot instead of AI "
                         "(pick the number from the contact sheet). Use real photos for real people, places, objects.")
     pick: int | None = Field(default=None, ge=1, le=12)
+    footage: str = Field(default="", max_length=80, description=(
+        "REAL VIDEO for this shot (owner 2026-12-19): a free-licensed clip from Wikimedia Commons / Pexels / Pixabay "
+        "found by this English query (`python -m ytauto.footage \"<query>\"` lists them). Needs 'search' too: the photo "
+        "used if no footage is found. Real places and everyday Indian life only, never a person the story is about."))
+    footage_pick: int | None = Field(default=None, ge=1, le=20, description="Number from the footage list.")
     motion: Motion = "zoom_in"
     label: str = Field(default="", max_length=26, description="Optional BIG keyword on screen, 1-3 UPPERCASE words.")
     quote: str = Field(default="", max_length=80, description="Optional on-screen quote card (a real, sourced quote).")
@@ -119,6 +124,8 @@ class Shot(BaseModel):
                 self.video_prompt = prompts.clip(self.still.model_dump(), self.clip.model_dump())
         if self.clip_from != "text" and not self.video:
             raise ValueError(f"clip_from '{self.clip_from}' is only for clip shots (give 'clip')")
+        if self.footage and (self.video or self.prompt or not self.search):
+            raise ValueError("a 'footage' shot needs 'search' (its fallback photo) and no prompt/still/clip")
         if not (self.prompt or self.search):
             raise ValueError("a shot needs 'prompt' (AI scene) or 'search' (real photo)")
         if self.prompt and self.search:
@@ -390,6 +397,7 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
         for sent in re.split(r"[.!?…]+", b["narration"]):
             if len(sent.split()) > 13:
                 board["warnings"].append(f"beat {i}: a {len(sent.split())}-word sentence; keep sentences to 7-11 words")
+    board["warnings"] += spoken_problems([b["narration"] for b in board["beats"]])
     all_shots = [sh for b in board["beats"] for sh in b["shots"]]
     real = sum(bool(sh["search"]) for sh in all_shots)
     if all_shots and not 0.3 <= real / len(all_shots) <= 0.6:
@@ -399,6 +407,38 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     if len(board.get("shorts") or []) < 4:
         board["warnings"].append(f"{len(board.get('shorts') or [])} shorts: write 4 (the rest are auto-cut around reveals)")
     return board
+
+
+# research/SPOKEN_TELUGU.md (owner 2026-12-19 "more perfect slang"; measured vs ThinkDeep's Greyhounds video)
+BOOKISH = {"పేర్కొన్నారు": "చెప్పారు", "ప్రారంభించారు": "మొదలుపెట్టారు", "నిర్మించారు": "కట్టారు",
+           "మరణించారు": "చనిపోయారు", "తదనంతరం": "తర్వాత", "అయినప్పటికీ": "అయినా", "కారణంగా": "వల్ల",
+           "సుమారు": "దాదాపు", "వెల్లడించారు": "బయటపెట్టారు", "ఆశ్చర్యకరంగా": "షాకింగ్ ఏంటంటే", "కావున": "అందుకే",
+           "ఈ నేపథ్యంలో": "(cut it)", "విశేషమేమిటంటే": "అసలు విషయం ఏంటంటే"}
+PUNCH = ("అసలు కథ", "అడ్డం తిరిగ", "రివర్స్", "ఇక్కడితో ఆగలేదు", "అసలు ట్విస్ట్", "షాకింగ్", "లెక్క తప్ప",
+         "ఉత్త చేతుల", "చుక్కలు చూపి", "ముచ్చెమట", "తల పట్టుకు", "నోరెళ్లబెట్ట", "అడ్డంగా దొరికి", "కుప్పకూలి",
+         "బూడిదై", "మామూలు విషయం కాదు", "దిమ్మతిరిగే", "కళ్లు తిరిగే", "ఒక్క దెబ్బతో", "బద్దలు", "తేల్చి చెప్ప",
+         "పక్కా", "ఒక్క మాటలో", "ఊహించండి", "నమ్మలేకపోతున్నారా", "మీరైతే")
+HEDGES = ("అంటారు", "చెబుతారు", "చెప్తారు", "అని అంటారు")
+
+
+def spoken_problems(lines: list[str]) -> list[str]:
+    """Warnings (not refusals) for robotic or bookish narration: '...' on every line, a hedge on every fact,
+    newspaper words, no spoken punch. Our 2026-12-18 scripts: '...' on 95% of beats, 26 hedges; ThinkDeep: ~0 and 2."""
+    out, text = [], " ".join(lines)
+    dots = sum("..." in ln or "…" in ln for ln in lines)
+    if lines and dots / len(lines) > 0.4:
+        out.append(f"'...' on {dots}/{len(lines)} beats: keep it for reveals and turns, at most 1 beat in 3 "
+                   "(research/SPOKEN_TELUGU.md rule 1)")
+    hedges = sum(text.count(h) for h in HEDGES) - text.count("అని అంటారు")
+    if hedges > 8:
+        out.append(f"{hedges} hedges (అంటారు/చెబుతారు): state proven facts flatly, hedge each legend once (rule 2)")
+    found = [f"{w} -> {r}" for w, r in BOOKISH.items() if w in text]
+    if found:
+        out.append("bookish words, say them the spoken way: " + "; ".join(found))
+    punch = sum(1 for p in PUNCH if p in text)
+    if len(lines) >= 40 and punch < 8:
+        out.append(f"only {punch} spoken punch phrases: use 8-15 from research/SPOKEN_TELUGU.md rule 4")
+    return out
 
 
 LEGEND_MARKERS = ("అంటారు", "అని నమ్మ", "నమ్మకం", "ఐతిహ్యం", "పురాణ", "కథ", "చెబుతారు", "చెప్తారు", "legend", "అంటుంది")

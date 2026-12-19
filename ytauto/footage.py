@@ -1,0 +1,186 @@
+"""Real video footage for a shot (owner 2026-12-19: "add real video also", after comparing with ThinkDeep).
+
+A storyboard shot {"footage": "varanasi ghat evening aarti", "footage_pick": 2, "search": "<photo fallback>"} plays a
+REAL, freely licensed video clip instead of an AI image: Wikimedia Commons first (the exact place, CC/PD), then Pexels
+(if PEXELS_API_KEY), then Pixabay. Only free licences that allow reuse with credit; never news channels' or other
+YouTubers' footage. Every clip is credited in the description like the archive photos. Any failure returns None and
+the shot falls back to its `search` photo, so footage never breaks a render.
+
+    python -m ytauto.footage "konark sun temple"     # list the candidates (number = footage_pick)
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+import requests
+
+from . import settings
+
+CACHE = settings.ROOT / "cache" / "footage"
+UA = {"User-Agent": "ytauto-footage/1.0 (documentary b-roll; Wikimedia API etiquette)"}
+MAX_SECONDS = 8.0          # one shot is 2.5-4 s; keep a little slack for slow beats
+MIN_SECONDS = 4.0
+STOP = {"the", "and", "of", "in", "at", "temple", "india", "indian", "a", "with", "evening", "morning", "night"}
+
+
+def _get(url: str, **kw) -> requests.Response:
+    for k in range(3):
+        try:
+            r = requests.get(url, timeout=40, headers={**UA, **kw.pop("headers", {})}, **kw)
+            r.raise_for_status()
+            return r
+        except Exception:  # noqa: BLE001 - network / rate limit: back off
+            if k == 2:
+                raise
+            time.sleep(2 * 2 ** k)
+    raise RuntimeError("unreachable")
+
+
+BANNED = re.compile(r"japan|kyoto|china|chinese|pagoda|thailand|bangkok|nepal|tibet|bali|cambodia|angkor|vietnam|korea|"
+                    r"usa|america|europe|desert|saguaro|christmas|church|mosque", re.I)   # wrong-country b-roll (AVOID list)
+
+
+def _words(q: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z]{3,}", q.lower()) if w not in STOP}
+
+
+def _has(word: str, text: str) -> bool:
+    """'konark' matches 'Konarka', 'ghat' matches 'ghats'."""
+    return any(t.startswith(word) or word.startswith(t) and len(t) >= 4 for t in re.findall(r"[a-z]{3,}", text.lower()))
+
+
+def relevant(query: str, text: str, every: bool) -> bool:
+    """Stock sites return anything for a rare word (Pixabay gave Kyoto pagodas for 'konark'): stock needs EVERY query
+    word in its tags; a Commons file title needs one. Wrong-country tags never pass."""
+    want = _words(query)
+    if not want or BANNED.search(text):
+        return False
+    hits = [w for w in want if _has(w, text)]
+    return len(hits) == len(want) if every else bool(hits)
+
+
+def commons(query: str) -> list[dict]:
+    """Wikimedia Commons videos whose TITLE shares a word with the query (its full-text search is noisy:
+    'Hampi' returned clinical-trial explainers)."""
+    js = _get("https://commons.wikimedia.org/w/api.php", params={
+        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+        "gsrsearch": f"{query} filetype:video", "gsrlimit": 20, "prop": "videoinfo",
+        "viprop": "url|size|mediatype|extmetadata"}).json()
+    out = []
+    for p in sorted((js.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0)):
+        vi = (p.get("videoinfo") or [{}])[0]
+        meta = vi.get("extmetadata") or {}
+        lic = (meta.get("LicenseShortName") or {}).get("value", "")
+        w, h, dur = vi.get("width") or 0, vi.get("height") or 0, vi.get("duration") or 0
+        if not relevant(query, p["title"], every=False) or w < 960 or w < h or dur < MIN_SECONDS:
+            continue
+        if not re.search(r"CC|Public domain|PD", lic, re.I) or re.search(r"\bNC\b|\bND\b", lic):
+            continue
+        author = re.sub(r"<[^>]+>", "", (meta.get("Artist") or {}).get("value", ""))[:80]
+        out.append({"provider": "wikimedia", "url": vi["url"], "page": vi.get("descriptionurl", ""), "title": p["title"],
+                    "author": author, "license": lic, "seconds": dur, "width": w})
+    return out
+
+
+def pexels(query: str) -> list[dict]:
+    if not settings.PEXELS_API_KEY:
+        return []
+    js = _get("https://api.pexels.com/videos/search", headers={"Authorization": settings.PEXELS_API_KEY},
+              params={"query": query, "orientation": "landscape", "per_page": 15}).json()
+    out = []
+    for v in js.get("videos", []):
+        files = [f for f in v.get("video_files", []) if (f.get("width") or 0) >= 1280 and f.get("file_type") == "video/mp4"]
+        slug = v.get("url", "").rstrip("/").split("/")[-1].replace("-", " ")
+        if v.get("duration", 0) < MIN_SECONDS or not files or not relevant(query, slug, every=True):
+            continue
+        f = min(files, key=lambda f: abs(f["width"] - 1920))
+        out.append({"provider": "pexels", "url": f["link"], "page": v.get("url", ""), "title": v.get("url", "").rstrip("/").split("/")[-1],
+                    "author": (v.get("user") or {}).get("name", ""), "license": "Pexels License",
+                    "seconds": v["duration"], "width": f["width"]})
+    return out
+
+
+def pixabay(query: str) -> list[dict]:
+    if not settings.PIXABAY_API_KEY:
+        return []
+    js = _get("https://pixabay.com/api/videos/", params={"key": settings.PIXABAY_API_KEY, "q": query[:100],
+                                                         "per_page": 15, "safesearch": "true"}).json()
+    out = []
+    for hit in js.get("hits", []):
+        vids = hit.get("videos", {})
+        f = next((vids[k] for k in ("large", "medium") if (vids.get(k) or {}).get("url") and vids[k].get("width", 0) >= 1280), None)
+        if f and hit.get("duration", 0) >= MIN_SECONDS and relevant(query, hit.get("tags", ""), every=True):
+            out.append({"provider": "pixabay", "url": f["url"], "page": hit.get("pageURL", ""), "title": hit.get("tags", ""),
+                        "author": hit.get("user", ""), "license": "Pixabay Content License",
+                        "seconds": hit["duration"], "width": f["width"]})
+    return out
+
+
+def candidates(query: str) -> list[dict]:
+    """All candidates in a fixed order (Commons, Pexels, Pixabay), so a footage_pick number stays stable."""
+    out: list[dict] = []
+    for fn in (commons, pexels, pixabay):
+        try:
+            out += fn(query)
+        except Exception as exc:  # noqa: BLE001 - one source down must not hide the others
+            print(f"[footage] {fn.__name__}: {type(exc).__name__} {str(exc)[:80]}", flush=True)
+    return out
+
+
+def fetch(query: str, pick: int | None, used: set[str]) -> dict | None:
+    """{"file": 1920x1080 30 fps mp4 (<= 8 s, no audio), "seconds", credit fields} or None."""
+    CACHE.mkdir(parents=True, exist_ok=True)
+    key = hashlib.sha1(f"{query}|{pick or 1}".encode()).hexdigest()[:16]
+    dst, meta_f = CACHE / f"{key}.mp4", CACHE / f"{key}.json"
+    if dst.exists() and meta_f.exists():
+        meta = json.loads(meta_f.read_text(encoding="utf-8"))
+        if meta["url"] not in used:
+            used.add(meta["url"])
+            return {"file": str(dst), **meta}
+    cands = [c for c in candidates(query) if c["url"] not in used]
+    if not cands:
+        return None
+    order = ([cands[pick - 1]] if pick and pick <= len(cands) else []) + cands
+    for c in order[:3]:
+        raw = CACHE / f"{key}.src"
+        try:
+            with requests.get(c["url"], timeout=180, stream=True, headers=UA) as r:
+                r.raise_for_status()
+                with raw.open("wb") as fh:
+                    for chunk in r.iter_content(1 << 20):
+                        fh.write(chunk)
+            start = 1.0 if c["seconds"] >= MIN_SECONDS + 2 else 0.0      # skip a shaky first second
+            subprocess.run([settings.binary("ffmpeg"), "-loglevel", "error", "-y", "-ss", f"{start}", "-i", str(raw),
+                            "-t", f"{MAX_SECONDS}", "-an", "-vf",
+                            "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p",
+                            "-c:v", "libx264", "-preset", "medium", "-crf", "19", str(dst)], check=True, timeout=300)
+            secs = float(subprocess.run([settings.binary("ffprobe"), "-v", "error", "-show_entries", "format=duration",
+                                         "-of", "csv=p=0", str(dst)], capture_output=True, text=True,
+                                        check=True).stdout.strip() or 0)
+            if secs < 2.0:
+                raise ValueError(f"only {secs:.1f}s")
+        except Exception as exc:  # noqa: BLE001 - try the next candidate
+            print(f"[footage] {c['provider']} {c['title'][:50]}: {type(exc).__name__} {str(exc)[:80]}", flush=True)
+            continue
+        finally:
+            raw.unlink(missing_ok=True)
+        meta = {k: c[k] for k in ("provider", "url", "page", "title", "author", "license")} | {"seconds": secs}
+        meta_f.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+        used.add(c["url"])
+        return {"file": str(dst), **meta}
+    return None
+
+
+if __name__ == "__main__":
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    q = " ".join(sys.argv[1:]) or "varanasi ghat"
+    for n, c in enumerate(candidates(q), 1):
+        print(f"{n:2d}. [{c['provider']}] {c['seconds']:.0f}s {c['width']}px  {c['title'][:60]}  ({c['license']})  {c['page']}")
