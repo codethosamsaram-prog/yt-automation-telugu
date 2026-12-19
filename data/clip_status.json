@@ -8,6 +8,13 @@
    "pct": 0,
    "ready": false
   },
+  "boards/queue/betaal-heads.json": {
+   "board_id": "betaal-heads",
+   "done": 0,
+   "total": 8,
+   "pct": 0,
+   "ready": false
+  },
   "boards/queue/kailasa.json": {
    "board_id": "kailasa",
    "done": 0,
