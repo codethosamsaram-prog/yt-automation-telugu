@@ -279,5 +279,92 @@
     "name": "Delhi, Old Delhi, Delhi, India"
    }
   ]
+ },
+ "Salar Jung Museum, Hyderabad, Telangana|in": {
+  "lonlat": [
+   78.4801,
+   17.3714
+  ],
+  "name": "Salar Jung Museum, Darul Shifa Road, Dar-Ul-Shifa, Purani Haveli, Ward 32 Patthergatti, Greater Hyderabad Municipal Corp",
+  "alternatives": [
+   {
+    "lonlat": [
+     78.4823,
+     17.3718
+    ],
+    "name": "Salar Jung Museum (u/c), Darul Shifa Road, Dar-Ul-Shifa, Purani Haveli, Ward 32 Patthergatti, Greater Hyderabad Municipa"
+   }
+  ]
+ },
+ "Charminar, Hyderabad, Telangana|in": {
+  "lonlat": [
+   78.4746,
+   17.3616
+  ],
+  "name": "Charminar, Charminar Circle, Laad Bazaar, Khilwat, Ward 49 Ghansi Bazar, Greater Hyderabad Municipal Corporation South Z",
+  "alternatives": [
+   {
+    "lonlat": [
+     78.48,
+     17.3619
+    ],
+    "name": "Charminar (u/c), Darul Shifa Road, Alijah Kotla, Purani Haveli, Ward 32 Patthergatti, Greater Hyderabad Municipal Corpor"
+   }
+  ]
+ },
+ "Rome, Italy|world": {
+  "lonlat": [
+   12.4829,
+   41.8933
+  ],
+  "name": "Rome, Roma Capitale, Lazio, Italy",
+  "alternatives": [
+   {
+    "lonlat": [
+     12.6312,
+     41.852
+    ],
+    "name": "Roma Capitale, Lazio, Italy"
+   }
+  ]
+ },
+ "Paris, France|world": {
+  "lonlat": [
+   2.3484,
+   48.8535
+  ],
+  "name": "Paris, Ile-de-France, Metropolitan France, France",
+  "alternatives": [
+   {
+    "lonlat": [
+     2.32,
+     48.8589
+    ],
+    "name": "Paris, Ile-de-France, Metropolitan France, France"
+   },
+   {
+    "lonlat": [
+     2.32,
+     48.8589
+    ],
+    "name": "Paris, Ile-de-France, Metropolitan France, France"
+   }
+  ]
+ },
+ "London, United Kingdom|world": {
+  "lonlat": [
+   -0.1278,
+   51.5074
+  ],
+  "name": "Greater London, England, United Kingdom",
+  "alternatives": [
+   {
+    "lonlat": [
+     -0.092,
+     51.5156
+    ],
+    "name": "City of London, Greater London, England, United Kingdom"
+   }
+  ]
  }
 }

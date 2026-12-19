@@ -173,21 +173,8 @@ B("కానీ దగ్గరికెళ్ళి చూస్తే అద�
       "the illusion of transparency", "tiny chisel-smooth ripples, the eyelids and lips seen through the veil",
       "macro, 100 mm lens, shallow depth of field", motion="pan_right"),
 ], search="Veiled Rebecca")
-B("అదే మ్యూజియంలో, ప్రతి గంటకూ ఒక చిన్న బొమ్మ మనిషి తలుపు తెరుచుకుని బయటికొస్తాడు.",
-  "Adhe museum lo, prathi gantakoo oka chinna bomma manishi thalupu theruchukuni bayatikosthaadu.", 0, [
-    S("a tiny metal figure of a bearded blacksmith stepping out of a small door at the top of a giant gilded "
-      "clock", "the hourly show", "gilded ormolu mounts, a small bell, a carved miniature workshop scene",
-      "close-up from below, 70 mm lens", Sx=CLOCKHALL, L=LAMP, G=G_MUSE, v=(
-          "the small doorway at the top of the gilded clock is closed.",
-          "the door swings open and a tiny bearded figure glides out holding a hammer.",
-          "the figure lifts the hammer and strikes a small bell; it shivers.",
-          "static close-up from below, a slight push in",
-          "clockwork stiffness: the figure moves in small mechanical jerks; the clock body stays still",
-          "ticking, a clockwork whirr, a clear bell strike"), frm="still"),
-    P("Salar Jung Museum musical clock", "zoom_out"),
-], search="Salar Jung Museum musical clock")
-B("నమ్మలేకపోతున్నారా? మ్యూజియం సొంత లెక్క చూడండి.",
-  "Nammalekapothunnaaraa? Museum sontha lekka choodandi.", 0,
+B("ఇది కట్టుకథ కాదు. మ్యూజియం సొంత వెబ్‌సైట్‌లో రాసిన లెక్క ఒక్కసారి చూడండి.",
+  "Idhi kattukatha kaadhu. Museum sontha website lo raasina lekka okkasaari choodandi.", 0,
   scene=DOC("Collections", SJM_SITE, "48,000 ART OBJECTS",
             ["The collections of the Salar Jung Museum reflects human history from the 2nd century BCE to the 20th "
              "century.",
@@ -201,8 +188,21 @@ B("నలభై ఎనిమిది వేలకు పైగా కళా వ
       "symmetrical wide shot down the corridor, 24 mm lens", label="48,000+"),
     P("Salar Jung Museum gallery", "pan_left"),
 ])
-B("ఇవన్నీ ఒకే కుటుంబం పోగుచేసింది. ముఖ్యంగా... ఒకే ఒక్క మనిషి.",
-  "Ivanni oke kutumbam pogu chesindhi. Mukhyamgaa... oke okka manishi.", 0, [
+B("అదే మ్యూజియంలో, ప్రతి గంటకూ ఒక చిన్న బొమ్మ మనిషి తలుపు తెరుచుకుని బయటికొస్తాడు.",
+  "Adhe museum lo, prathi gantakoo oka chinna bomma manishi thalupu theruchukuni bayatikosthaadu.", 0, [
+    S("a tiny metal figure of a bearded blacksmith stepping out of a small door at the top of a giant gilded "
+      "clock", "the hourly show", "gilded ormolu mounts, a small bell, a carved miniature workshop scene",
+      "close-up from below, 70 mm lens", Sx=CLOCKHALL, L=LAMP, G=G_MUSE, v=(
+          "the small doorway at the top of the gilded clock is closed.",
+          "the door swings open and a tiny bearded figure glides out holding a hammer.",
+          "the figure lifts the hammer and strikes a small bell; it shivers.",
+          "static close-up from below, a slight push in",
+          "clockwork stiffness: the figure moves in small mechanical jerks; the clock body stays still",
+          "ticking, a clockwork whirr, a clear bell strike"), frm="still"),
+    P("Salar Jung Museum musical clock", "zoom_out"),
+], search="Salar Jung Museum musical clock")
+B("ఇవన్నీ ఒకే కుటుంబం పోగుచేసింది. ముఖ్యంగా... తన జీవితమంతా వీటికే ఇచ్చిన ఒకే ఒక్క మనిషి.",
+  "Ivanni oke kutumbam pogu chesindhi. Mukhyamgaa... thana jeevithamanthaa veetike ichchina oke okka manishi.", 0, [
     S("the silhouette of a nobleman standing alone in a vast palace hall crowded with statues and cabinets",
       "one man and his treasure", "chandeliers, statues, stacked frames, a long shadow on a carpet",
       "wide shot from behind him, 35 mm lens", P=NOBLE, Sx=PALACE, L=LAMP, G=G_WARM),
@@ -264,14 +264,14 @@ B("మొదటివాడు మీర్ తురాబ్ అలీ ఖా�
 B("ఇరవై నాలుగేళ్ళ వయసులో... నాలుగో నిజాం అతన్ని ప్రధాన మంత్రిని చేశాడు.",
   "Iravai naalugella vayasulo... naalugo Nizam athanni pradhaana manthrini chesaadu.", 1,
   callout="24 ఏళ్ళకే", callout_sub="ప్రధాన మంత్రి", search="Salar Jung I portrait")
-B("హైదరాబాద్ పాలనను ఆధునికంగా మార్చిన గొప్ప పాలకుడిగా అతనికి పేరుంది.",
-  "Hyderabad paalananu aadhunikamgaa maarchina goppa paalakudigaa athaniki perundhi.", 1, [
+B("హైదరాబాద్ పాలనను ఆధునికంగా మార్చిన గొప్ప పాలకుడిగా... ఈ రోజుకీ అతనికి మంచి పేరుంది.",
+  "Hyderabad paalananu aadhunikamgaa maarchina goppa paalakudigaa... ee rojukee athaniki manchi perundhi.", 1, [
     S("an 1870s Hyderabad office of state: clerks at long desks with ledgers, a new telegraph machine, maps on the "
       "wall", "modernising Hyderabad", "brass lamps, stacks of files, a map of the Deccan",
       "wide shot, 35 mm lens", P="Hyderabadi clerks in the 1870s in white kurtas and turbans, seen from the side"),
 ])
-B("అతనికి యూరప్ రాజకుటుంబాల జ్ఞాపిక వస్తువులంటే చాలా ఇష్టం.",
-  "Athaniki Europe raajakutumbaala gnaapika vasthuvulante chaalaa ishtam.", 1, [
+B("అతనికి యూరప్ రాజకుటుంబాల పట్టాభిషేకాల జ్ఞాపిక వస్తువులంటే చాలా చాలా ఇష్టం.",
+  "Athaniki Europe raajakutumbaala pattaabhishekaala gnaapika vasthuvulante chaalaa chaalaa ishtam.", 1, [
     S("a cabinet of European royal commemorative porcelain: coronation plates, cups with portraits, gilded rims",
       "the inspiration", "fine painted portraits on porcelain, crowns, gold leaf", "close-up, 85 mm lens",
       P=NOBODY, Sx=GALLERY, L=SPOT, G=G_MUSE),
@@ -282,8 +282,8 @@ B("ఎయిటీన్ సెవెంటీ సిక్స్‌లో అ�
   scene=MAP([(SJMUS, "హైదరాబాద్", 0.3), (ROME, "రోమ్", 1.4), (PARIS, "పారిస్", 2.2), (LONDON, "లండన్", 3.0)],
             [[-10.0, 8.0], [85.0, 56.0]], routes=[(SJMUS, ROME, 1.0), (ROME, PARIS, 1.9), (PARIS, LONDON, 2.7)]),
   visual="map: Salar Jung I's 1876 European journey", search="Salar Jung I Europe 1876")
-B("ఇంగ్లాండ్‌లో తన బొమ్మ ఉన్న పింగాణీ పాత్రలు ప్రత్యేకంగా చేయించుకున్నాడు.",
-  "England lo thana bomma unna pingaani paathralu prathyekamgaa cheyinchukunnaadu.", 1, [
+B("ఇంగ్లాండ్‌లో తన బొమ్మ ఉన్న పింగాణీ పాత్రలు ప్రత్యేకంగా చేయించుకున్నాడు... రాజుల లాగే!",
+  "England lo thana bomma unna pingaani paathralu prathyekamgaa cheyinchukunnaadu... raajula laage!", 1, [
     S("a blue-and-white Wedgwood-style jasperware huqqa base with white classical figures, on a velvet stand",
       "a gift made for him", "pale blue ceramic, white relief figures, trees and leaves", "close-up, 85 mm lens",
       P=NOBODY, Sx=GALLERY, L=SPOT, G=G_MUSE),
@@ -307,8 +307,8 @@ B("మీర్ లాయక్ అలీ ఖాన్. ఎయిటీన్ �
     S("a young prime minister in a black sherwani taking an oath before the court, seen from behind",
       "a new prime minister", "courtiers in turbans, a Persian scroll, chandeliers", "wide shot, 35 mm lens"),
 ], search="Salar Jung II")
-B("కానీ కేవలం ఇరవై ఆరేళ్ళ వయసులో... పూణేలో అతను చనిపోయాడు.",
-  "Kaani kevalam iravai aarella vayasulo... Poona lo athanu chanipoyaadu.", 1, [
+B("కానీ కేవలం ఇరవై ఆరేళ్ళ వయసులో... పూణేలో అతను చనిపోయాడు. అప్పుడు ఇంట్లో ఒక పసిబిడ్డ ఉన్నాడు.",
+  "Kaani kevalam iravai aarella vayasulo... Poona lo athanu chanipoyaadu. Appudu intlo oka pasibidda unnaadu.", 1, [
     S("a lonely 1880s colonial bungalow in Poona at night, one window lit, rain on the veranda",
       "a sudden loss", "a carriage waiting, a lantern, wet garden", "wide shot, 35 mm lens", P=NOBODY,
       Sx="an 1880s colonial bungalow in Poona", W="night rain", L="cold moonlight and one warm window",
@@ -322,21 +322,23 @@ B("అప్పుడు అతని కొడుకు వయసు ఎంత�
       label="24 రోజులు"),
 ], reveal=True, search="Salar Jung III")
 B("ఆ పసిబిడ్డే మీర్ యూసుఫ్ అలీ ఖాన్... తర్వాత సాలార్ జంగ్ త్రీ.",
-  "Aa pasibiddae Mir Yousuf Ali Khan... tharvaatha Saalar Jung three.", 1, [
-    P("Salar Jung III", "zoom_in"),
-    P("Founders Gallery Salar Jung Museum portrait", "pan_left"),
-], search="Salar Jung III")
+  "Aa pasibiddae Mir Yousuf Ali Khan... tharvaatha Saalar Jung three.", 1,
+  scene=CHECK("మూడు తరాలు", [("సాలార్ జంగ్ 1: మీర్ తురాబ్ అలీ ఖాన్", True, 0.3),
+                             ("సాలార్ జంగ్ 2: మీర్ లాయక్ అలీ ఖాన్", True, 1.2),
+                             ("సాలార్ జంగ్ 3: మీర్ యూసుఫ్ అలీ ఖాన్", True, 2.2)]),
+  visual="checklist: the three Salar Jungs", search="Salar Jung III")
 B("ఎయిటీన్ ఎయిటీ నైన్‌లో పుట్టిన ఆ పిల్లాడికి... తాత నగలు, కళా వస్తువులు దక్కాయి.",
   "Eighteen eighty nine lo puttina aa pillaadiki... thaatha nagalu, kalaa vasthuvulu dhakkaayi.", 1, [
     S("an open antique jewellery chest overflowing with pearls, emerald necklaces and a jewelled turban "
       "ornament", "the inheritance", "velvet trays, gold, carved wooden chest", "top-down close-up, 50 mm lens",
       P=NOBODY, Sx=PALACE),
 ])
-B("చిన్నప్పటి నుంచే అరుదైన వస్తువులు పోగుచేయడం అతని అలవాటు.",
-  "Chinnappati nunche arudhaina vasthuvulu pogucheyyadam athani alavaatu.", 1, [
-    S("a boy's collection: rows of painted toy soldiers, a tin train, porcelain dolls on a palace shelf",
-      "a collector in childhood", "toy cannons, little flags, a magnifying glass", "close-up, 50 mm lens",
-      P=NOBODY, Sx=PALACE),
+B("నిజాం పోషణలో ఆ పిల్లాడికి మంచి చదువు అందింది. పెరిగి పెద్ద కళా నిపుణుడయ్యాడు.",
+  "Nizam poshanalo aa pillaadiki manchi chadhuvu andhindhi. Perigi peddha kalaa nipunudayyaadu.", 1, [
+    S("a palace schoolroom of the 1900s: a boy in a small sherwani reading at a carved desk beside a tutor, "
+      "shelves of books and a few art objects", "an education under the Nizam's patronage", "a globe, an inkpot, "
+      "a jade cup on a shelf, afternoon light", "medium shot from behind the boy, 50 mm lens",
+      P="a Hyderabadi boy of about 12 and an elderly tutor in a turban, both seen from behind", Sx=PALACE),
     P("Salar Jung Museum toys", "zoom_out"),
 ])
 B("నైంటీన్ ట్వెల్వ్‌లో ఏడో నిజాం, మీర్ ఉస్మాన్ అలీ ఖాన్ అతన్ని ప్రధాన మంత్రిని చేశాడు.",
@@ -371,8 +373,8 @@ B("అతని ఇల్లు దివాన్ దేవడీ. పాత �
       "the treasure house", "a fountain, carriages, lamps in arches", "wide establishing shot, 24 mm lens",
       P=NOBODY, Sx=PALACE, W=DUSK, L=GOLD),
 ], search="Dewan Deodi")
-B("ప్రపంచం నలుమూలల నుంచి వ్యాపారులు ఆ రాజభవనం గుమ్మానికి వచ్చేవాళ్ళు.",
-  "Prapancham nalumoolala nunchi vyaapaarulu aa raajabhavanam gummaaniki vachchevaallu.", 1, [
+B("ప్రపంచం నలుమూలల నుంచి వ్యాపారులు... తమ వస్తువులు అమ్మడానికి ఆ రాజభవనం గుమ్మానికి వచ్చేవాళ్ళు.",
+  "Prapancham nalumoolala nunchi vyaapaarulu... thama vasthuvulu ammadaaniki aa raajabhavanam gummaaniki vachchevaallu.", 1, [
     S("a line of foreign merchants carrying crates and rolled carpets through the arched gate of a Hyderabad "
       "palace", "the world comes to his door", "camels' shadows, wooden crates, a Persian carpet roll, a "
       "porter's handcart", "wide shot, 35 mm lens", P=MERCHANTS, Sx=PALACE, W=CLEAR, L=GOLD, v=(
@@ -383,8 +385,8 @@ B("ప్రపంచం నలుమూలల నుంచి వ్యాప�
           "natural walking, cloth and dust moving; the palace stays solid",
           "footsteps, voices in many languages, a cart creaking")),
 ])
-B("విదేశాల్లో అతని ఏజెంట్లు, పెద్ద డీలర్ల కేటలాగ్‌లు, జాబితాలు పంపేవాళ్ళు.",
-  "Videshaallo athani agentlu, peddha dealerla catalogue lu, jaabithaalu pampevaallu.", 1, [
+B("విదేశాల్లో అతని ఏజెంట్లు ఉండేవాళ్ళు. పెద్ద డీలర్ల కేటలాగ్‌లు, జాబితాలు పోస్ట్‌లో పంపేవాళ్ళు.",
+  "Videshaallo athani agentlu undevaallu. Peddha dealerla catalogue lu, jaabithaalu post lo pampevaallu.", 1, [
     S("a desk covered with 1920s antique-dealer catalogues, letters with foreign stamps and photographs of "
       "statues", "orders from across the world", "Paris and London letterheads, a magnifying glass, a fountain "
       "pen", "top-down shot, 35 mm lens", P=NOBODY, Sx=PALACE),
@@ -402,8 +404,8 @@ B("అతని బంధువు ఒకరు చెప్పారు... అ�
       "art", "no parties, only art", "dust sheets, an unlit chandelier, a doorway glowing with statues",
       "wide shot, 35 mm lens", P=NOBODY, Sx=PALACE, L=DRAMA),
 ])
-B("ప్రతి రూపాయి కళా వస్తువులకే. చివరికి రాజభవనంలో చోటే మిగల్లేదట!",
-  "Prathi roopaayi kalaa vasthuvulake. Chivariki raajabhavanamlo chote migalledhata!", 1, [
+B("ప్రతి రూపాయి కళా వస్తువులకే. ఏళ్ళు గడిచేకొద్దీ... చివరికి రాజభవనంలో చోటే మిగల్లేదట!",
+  "Prathi roopaayi kalaa vasthuvulake. Ellu gadichekoddhee... chivariki raajabhavanamlo chote migalledhata!", 1, [
     S("a palace storeroom crammed to the ceiling: clocks, statues, swords, porcelain and crates in every corner",
       "no room left", "narrow paths between stacks, a ladder, lamps", "wide shot, 24 mm lens", P=NOBODY,
       Sx=VAULT, label="చోటే లేదు!"),
@@ -415,8 +417,8 @@ B("ఇలా దాదాపు నలభై ఏళ్ళలో... నలభై 
       "forty years of collecting", "calendars on the wall, cabinets multiplying", "wide locked-off shot, 24 mm "
       "lens", P=NOBODY, Sx=PALACE),
 ])
-B("పెయింటింగ్‌లు, శిల్పాలు, గడియారాలు, ఆయుధాలు... చేతిరాత గ్రంథాలు కూడా.",
-  "Paintinglu, shilpaalu, gadiyaaraalu, aayudhaalu... chethiraatha granthaalu kooda.", 1,
+B("పెయింటింగ్‌లు, శిల్పాలు, గడియారాలు, ఆయుధాలు... చేతిరాత గ్రంథాలు కూడా. ఒక్కో గది ఒక్కో ప్రపంచం.",
+  "Paintinglu, shilpaalu, gadiyaaraalu, aayudhaalu... chethiraatha granthaalu kooda. Okko gadhi okko prapancham.", 1,
   scene=CHECK("సేకరణలో ఏమున్నాయి?", [("పెయింటింగ్‌లు", True, 0.4), ("శిల్పాలు", True, 1.1),
                                      ("గడియారాలు", True, 1.8), ("ఆయుధాలు", True, 2.5)]),
   visual="checklist: what the collection holds", search="Salar Jung Museum")
@@ -449,8 +451,8 @@ B("సరిగ్గా ఆ క్షణాన్నే ఈ శిల్పం�
     S(f"{REBECCA}, her bowed head and lowered eyes beneath the veil", "modesty frozen in stone",
       "her left hand open at her side, fine folds", "medium close-up, 85 mm lens", motion="pan_left"),
 ])
-B("చెక్కిన శిల్పి ఇటలీలోని మిలాన్‌కి చెందిన జియోవానీ మారియా బెంజోనీ.",
-  "Chekkina shilpi Italy loni Milan ki chendhina Giovanni Maria Benzoni.", 2, [
+B("చెక్కిన శిల్పి ఇటలీలోని మిలాన్‌కి చెందిన ప్రఖ్యాత శిల్పి... జియోవానీ మారియా బెంజోనీ.",
+  "Chekkina shilpi Italy loni Milan ki chendhina prakhyaatha shilpi... Giovanni Maria Benzoni.", 2, [
     S("a 19th-century Italian sculptor's workshop: a half-finished veiled marble figure under a skylight",
       "the sculptor's studio", "chisels, mallets, rasps, a plaster model, marble chips on the floor",
       "wide shot, 35 mm lens", P="an Italian sculptor of the 1860s in a white smock, seen from behind",
@@ -459,8 +461,8 @@ B("చెక్కిన శిల్పి ఇటలీలోని మిల�
 B("సంవత్సరం ఎయిటీన్ సిక్స్టీ త్రీ. అంటే ఇప్పటికి నూట అరవై మూడేళ్ళ క్రితం.",
   "Samvathsaram eighteen sixty three. Ante ippatiki noota aravai moodella kritham.", 2,
   callout="1863", callout_sub="జి. ఎం. బెంజోనీ", search="Veiled Rebecca Benzoni")
-B("ఇప్పుడు అసలు షాక్ చూడండి. మ్యూజియం మాటల్లోనే...",
-  "Ippudu asalu shock choodandi. Museum maatallone...", 2,
+B("ఇప్పుడు అసలు షాక్ చూడండి. ఈ శిల్పం గురించి మ్యూజియం మాటల్లోనే...",
+  "Ippudu asalu shock choodandi. Ee shilpam gurinchi museum maatallone...", 2,
   scene=DOC("Veiled Rebecca Gallery", SJM_SITE, "ONE BLOCK OF MARBLE",
             ["Among the Museum's greatest treasures is the original marble sculpture Veiled Rebecca, created in "
              "1863 by the Italian sculptor Giovanni Maria Benzoni of Milan.",
@@ -497,8 +499,8 @@ B("విగ్రహాల పాలరాయి మీద పడ్డ కా�
       "light under the skin of stone", "a soft inner glow, fine crystal grain", "macro, 100 mm lens",
       Sx=STUDIO, L=SKY),
 ])
-B("అందుకే దానికి మెత్తని, ప్రాణం ఉన్నట్టు మెరుపు వస్తుంది.",
-  "Andhuke dhaaniki metthani, praanam unnattu merupu vasthundhi.", 2, [
+B("అందుకే దానికి మెత్తని, ప్రాణం ఉన్నట్టు మెరుపు వస్తుంది. చర్మంలా అనిపిస్తుంది.",
+  "Andhuke dhaaniki metthani, praanam unnattu merupu vasthundhi. Charmamlaa anipisthundhi.", 2, [
     P("Veiled Rebecca", "zoom_out"),
 ])
 B("ఆ పారదర్శకత నిజం కాదు... అది బెంజోనీ చేతి నైపుణ్యం సృష్టించిన భ్రమ!",
@@ -519,8 +521,8 @@ B("అంటే మ్యూజియం అతి పెద్ద ఖజాన�
       "decades later, double exposure", "the grandfather's treasure", "one statue, two eras, soft fog",
       "medium shot, 50 mm lens", P=NOBLE, Sx=PALACE, L=LAMP, G=G_WARM),
 ], reveal=True)
-B("మొదట అది దివాన్ దేవడీ రాజభవనంలోనే ఉండేది.",
-  "Modhata adhi Dewan Deodi raajabhavanamlone undedhi.", 2, [
+B("మొదట దాదాపు తొంభై ఏళ్ళు అది దివాన్ దేవడీ రాజభవనంలోనే ఉండేది.",
+  "Modhata dhaadhaapu thombhai ellu adhi Dewan Deodi raajabhavanamlone undedhi.", 2, [
     S("the veiled marble bride standing in a 1930s palace reception hall among mirrors and chandeliers",
       "the statue at home", "mirrored walls, glass lamps, Persian carpets", "wide shot, 35 mm lens",
       Sx=PALACE, L=LAMP, G=G_WARM),
@@ -544,8 +546,8 @@ B("ముందు నుంచి చూస్తే ఒక మగాడు. �
       "pedestal, a mirror behind", "the devil's agent", "polished sycamore grain, the cloak's folds",
       "medium shot, 50 mm lens", L=DRAMA),
 ], search="Mephistopheles and Margaretta")
-B("కానీ వెనుక అద్దంలో చూస్తే... ఒక అమాయకమైన అమ్మాయి!",
-  "Kaani venuka addhamlo chusthe... oka amaayakamaina ammaayi!", 2, [
+B("కానీ వెనుక ఉన్న అద్దంలో చూస్తే... అక్కడ ఒక అమాయకమైన అమ్మాయి!",
+  "Kaani venuka unna addhamlo chusthe... akkada oka amaayakamaina ammaayi!", 2, [
     S("a carved wooden double statue on a turntable-like pedestal, a gilt mirror behind showing a demure girl "
       "carved on its back", "the hidden second face", "the mirror reflection, the girl holding a prayer book",
       "medium shot, 50 mm lens", L=DRAMA, frm="still", v=(
@@ -562,14 +564,14 @@ B("చేతిలో ప్రార్థన పుస్తకం, కిం�
     S("a single sycamore log beside a sketch of two back-to-back figures, a carver's tools", "one log, two people",
       "wood shavings, the grain, a pencil sketch", "close-up, 50 mm lens", Sx=STUDIO, L=SKY, label="ఒకే దుంగ"),
 ])
-B("వాళ్ళు జర్మన్ రచయిత గొయెతే నాటకం... 'ఫాస్ట్'లోని పాత్రలు.",
-  "Vaallu German rachayitha Goethe naatakam... 'Faust' loni paathralu.", 2, [
+B("వాళ్ళిద్దరూ జర్మన్ రచయిత గొయెతే రాసిన ప్రసిద్ధ నాటకం... 'ఫాస్ట్'లోని పాత్రలు.",
+  "Vaalliddharoo German rachayitha Goethe raasina prasiddha naatakam... 'Faust' loni paathralu.", 2, [
     S("an old leather-bound book of Goethe's Faust open on a desk, a quill, candle light", "the story behind",
       "German blackletter type, a woodcut of a hooded figure", "close-up, 50 mm lens", Sx=STUDIO, L=LAMP,
       G=G_WARM),
 ])
-B("అతను మెఫిస్టోఫిలిస్, దెయ్యం దూత. ఆమె మార్గరెట్టా, మంచితనానికి గుర్తు.",
-  "Athanu Mephistopheles, dheyyam dhootha. Aame Margaretta, manchithanaaniki gurthu.", 2, [
+B("అతను మెఫిస్టోఫిలిస్, దెయ్యం దూత, చెడుకు గుర్తు. ఆమె మార్గరెట్టా, మంచితనానికి గుర్తు.",
+  "Athanu Mephistopheles, dheyyam dhootha, chedduku gurthu. Aame Margaretta, manchithanaaniki gurthu.", 2, [
     S("split lighting on the wooden double statue: red light on the hooded man's side, soft white on the girl's",
       "evil and good", "the two faces back to back, the grain continuous", "medium shot, 50 mm lens", L=DRAMA,
       G=G_MUSE),
@@ -587,18 +589,18 @@ B("ఇప్పుడు ఆ గడియారం మనిషి దగ్గ�
     S("a dark clock hall with dozens of antique clocks ticking on the walls", "a daily show", "pendulums, gilded "
       "dials, glass domes", "wide shot, 24 mm lens", motion="pan_left"),
 ], search="Salar Jung Museum clocks")
-B("ప్రతి గంటకూ ముందు, క్లాక్ హాల్‌లో జనం గుంపులుగా చేరిపోతారు.",
-  "Prathi gantakoo mundhu, clock hall lo janam gumpulugaa cheripothaaru.", 3, [
+B("ప్రతి గంటకూ ముందు, క్లాక్ హాల్‌లో జనం గుంపులు గుంపులుగా వచ్చి చేరిపోతారు.",
+  "Prathi gantakoo mundhu, clock hall lo janam gumpulu gumpulugaa vachchi cheripothaaru.", 3, [
     S("a crowd of families gathering in front of a giant gilded clock, children lifted on shoulders",
       "waiting for the hour", "phones lowered, eyes up, a rope barrier", "wide shot from behind the crowd, 35 mm "
       "lens", P=VISITORS),
 ])
-B("పిల్లలు, పెద్దలు... అందరి కళ్ళూ ఒకే పెద్ద గడియారం మీద.",
-  "Pillalu, peddhalu... andhari kallu oke peddha gadiyaaram meedha.", 3, [
+B("పిల్లలు, పెద్దలు... అందరి కళ్ళూ ఒకే పెద్ద గడియారం మీద. అందరూ సెకన్లు లెక్కపెడుతున్నారు.",
+  "Pillalu, peddhalu... andhari kallu oke peddha gadiyaaram meedha. Andharoo secondlu lekkapeduthunnaaru.", 3, [
     P("Salar Jung Museum musical clock crowd", "zoom_out"),
 ], search="Salar Jung Museum musical clock")
-B("దాని పైభాగంలో ఒక చిన్న లోహపు పనిశాల దృశ్యం ఉంటుంది.",
-  "Dhaani paibhaagamlo oka chinna lohapu panishaala dhrushyam untundhi.", 3, [
+B("దాని పైభాగంలో ఒక చిన్న లోహపు పనిశాల దృశ్యం చెక్కి ఉంటుంది. అదే ఈ నాటకానికి స్టేజ్.",
+  "Dhaani paibhaagamlo oka chinna lohapu panishaala dhrushyam chekki untundhi. Adhe ee naatakaaniki stage.", 3, [
     S("a carved miniature metal-workshop scene at the top of a giant clock: an anvil, a tiny forge, a little door",
       "the stage of the show", "gilded details, a tiny bell on a frame", "close-up, 85 mm lens"),
 ])
@@ -620,8 +622,8 @@ B("లోపలి నుంచి ఒక చిన్న బొమ్మ మన
       "the strike", "the bell vibrating, motion streak on the hammer", "macro, 100 mm lens", label="ఠంగ్!"),
     P("Salar Jung musical clock figure", "zoom_in"),
 ], reveal=True, search="Salar Jung Museum musical clock")
-B("ఎన్ని గంటలైతే అన్నిసార్లు! పన్నెండు గంటలకు పన్నెండు దెబ్బలు.",
-  "Enni gantalaithe annisaarlu! Pannendu gantalaku pannendu dhebbalu.", 3, [
+B("ఎన్ని గంటలైతే అన్నిసార్లు కొడతాడు! పన్నెండు గంటలకు... సరిగ్గా పన్నెండు దెబ్బలు.",
+  "Enni gantalaithe annisaarlu kodathaadu! Pannendu gantalaku... sariggaa pannendu dhebbalu.", 3, [
     S("a gilded clock dial at twelve o'clock, twelve glowing marks appearing around it like sound waves",
       "twelve strikes", "Roman numerals, ormolu cherubs", "close-up, 50 mm lens"),
 ])
@@ -630,16 +632,16 @@ B("అతని పక్కన ఒక సహాయకుడి బొమ్మ 
     S("two tiny metal figures at a miniature anvil: a metalsmith with a hammer and a helper working bellows",
       "the helper counts seconds", "gilded miniature tools, a small forge glow", "macro, 100 mm lens"),
 ])
-B("పని అయిపోగానే ఆ బొమ్మలు మళ్ళీ తలుపు లోపలికి వెళ్ళిపోతాయి.",
-  "Pani aipogaane aa bommalu malli thalupu lopaliki vellipothaayi.", 3,
+B("పని అయిపోగానే ఆ బొమ్మలు మళ్ళీ తలుపు లోపలికి వెళ్ళిపోతాయి. మళ్ళీ గంట వరకూ.",
+  "Pani aipogaane aa bommalu malli thalupu lopaliki vellipothaayi. Malli ganta varakoo.", 3,
   scene=DOC("Musical Clock", GAC, "EVERY HOUR",
             ["A few seconds before the hour, tiny mechanised figures emerge through a door to strike the toy bell.",
              "While the hammer of the metalsmith strikes the hours, the movement of his assistant marks the passage "
              "of the seconds. Once done the tiny figures go back through the door."],
             "tiny mechanised figures emerge through a door to strike the toy bell."),
   visual="document: the museum's description of the musical clock", search="Salar Jung Museum musical clock")
-B("ఈ గడియారం రోజు, తేదీ, నెల కూడా చూపిస్తుంది.",
-  "Ee gadiyaaram roju, thedhee, nela kooda choopisthundhi.", 3, [
+B("ఈ గడియారం సమయం మాత్రమే కాదు... రోజు, తేదీ, నెల కూడా చూపిస్తుంది.",
+  "Ee gadiyaaram samayam maathrame kaadhu... roju, thedhee, nela kooda choopisthundhi.", 3, [
     S("small subsidiary dials on an ornate clock face showing day, date and month", "more than time",
       "enamel dials, blued steel hands, ormolu frame", "close-up, 85 mm lens"),
     P("Salar Jung Museum clock dial", "pan_right"),
@@ -669,8 +671,8 @@ B("ఆ హాల్‌లో ఇంకా ఎన్నో గడియారా�
       "more wonders", "cage bars, feathers of enamel, a pendulum", "medium shot, 50 mm lens"),
     P("Salar Jung Museum clock gallery", "zoom_out"),
 ])
-B("లోపలి చక్రాలన్నీ బయటికే కనిపించే స్కెలిటన్ గడియారాలు కూడా ఉన్నాయి.",
-  "Lopali chakraalanni bayatike kanipinche skeleton gadiyaaraalu kooda unnaayi.", 3, [
+B("లోపలి చక్రాలన్నీ బయటికే కనిపించే స్కెలిటన్ గడియారాలు కూడా ఇక్కడ ఉన్నాయి. అస్థిపంజరం లాగా!",
+  "Lopali chakraalanni bayatike kanipinche skeleton gadiyaaraalu kooda ikkada unnaayi. Asthipanjaram laagaa!", 3, [
     S("an English skeleton clock under a glass dome with all its gears and springs visible", "the clock's bones",
       "brass wheels, a fusee chain, spring coils", "close-up, 85 mm lens", label="స్కెలిటన్"),
 ])
@@ -718,8 +720,8 @@ B("ఒక బాకు జహంగీర్ చక్రవర్తిది �
       "an emperor's dagger and an empress's knife", "gemstone inlay, a painted court scene blurred",
       "close-up, 85 mm lens"),
 ])
-B("షాజహాన్, ఔరంగజేబులతో ముడిపడిన ఆయుధాలు కూడా ఇక్కడే ఉన్నాయి.",
-  "Shahjahan, Aurangzeb latho mudipadina aayudhaalu kooda ikkade unnaayi.", 4, [
+B("షాజహాన్, ఔరంగజేబులతో ముడిపడిన ఆయుధాలు కూడా... ఈ మ్యూజియంలోనే ఉన్నాయి.",
+  "Shahjahan, Aurangzeb latho mudipadina aayudhaalu kooda... ee museum lone unnaayi.", 4, [
     P("Salar Jung Museum arms and armour", "zoom_in"),
     S("a museum wall of Mughal swords, shields and a jade archer's ring in a showcase", "imperial weapons",
       "damascus steel patterns, gold koftgari, a round shield", "medium shot, 50 mm lens", motion="pan_left"),
@@ -729,8 +731,8 @@ B("కానీ అన్నిటికంటే పాతది... ఒక చ�
     S("a small folding book-stand (rehal) of white jade on black velvet, a faint inscription along its edge",
       "the oldest piece", "creamy translucent jade, delicate carving", "close-up, 85 mm lens"),
 ])
-B("దానిపై ఢిల్లీ సుల్తాన్ షంసుద్దీన్ ఇల్తుత్మిష్ పేరు చెక్కి ఉంది.",
-  "Dhaanipai Delhi Sultan Shamsuddin Iltutmish peru chekki undhi.", 4, [
+B("దానిపై ఢిల్లీ సుల్తాన్ షంసుద్దీన్ ఇల్తుత్మిష్ పేరు... అందంగా చెక్కి ఉంది.",
+  "Dhaanipai Delhi Sultan Shamsuddin Iltutmish peru... andhamgaa chekki undhi.", 4, [
     S("macro of an Arabic inscription carved into white jade, light raking across the letters",
       "a sultan's name", "fine calligraphy, polished stone", "macro, 100 mm lens", label="ఇల్తుత్మిష్"),
 ])
@@ -742,8 +744,8 @@ B("పన్నెండు వందల తొమ్మిది నాటి�
              "It is the earliest and therefore most precious example of Islamic jade in India."],
             "It is the earliest and therefore most precious example of Islamic jade in India."),
   reveal=True, visual="document: the Iltutmish jade Quran stand", search="Iltutmish jade")
-B("చేతిరాత గ్రంథాల గదిలో... ఇంకా పెద్ద ఆశ్చర్యాలు ఉన్నాయి.",
-  "Chethiraatha granthaala gadhilo... inkaa peddha aashcharyaalu unnaayi.", 4, [
+B("చేతిరాత గ్రంథాల గదిలో... ఇంకా పెద్ద ఆశ్చర్యాలు మన కోసం ఎదురుచూస్తున్నాయి.",
+  "Chethiraatha granthaala gadhilo... inkaa peddha aashcharyaalu mana kosam edhuruchoosthunnaayi.", 4, [
     P("Salar Jung Museum manuscripts", "zoom_in"),
     S("a dim manuscript room: illuminated Persian and Arabic books open under glass, gold borders shining",
       "the book treasures", "gold leaf, lapis blue, calligraphy", "wide shot, 35 mm lens", motion="pan_right"),
@@ -774,8 +776,8 @@ B("ఆయుధాల గ్యాలరీలో, టిప్పు సుల�
     S("an antique revolver engraved with a tiger-stripe pattern in a museum showcase", "the tiger's gun",
       "engraved steel, a carved grip, a brass label", "close-up, 85 mm lens"),
 ])
-B("టిప్పు అంటే గుర్తొచ్చింది... ఇక్కడ రెండు దంతపు కుర్చీలు ఉన్నాయి.",
-  "Tippu ante gurthochchindhi... ikkada rendu dhanthapu kurchilu unnaayi.", 4, [
+B("టిప్పు అంటే గుర్తొచ్చింది... ఇక్కడ చాలా అందమైన రెండు దంతపు కుర్చీలు ఉన్నాయి.",
+  "Tippu ante gurthochchindhi... ikkada chaalaa andhamaina rendu dhanthapu kurchilu unnaayi.", 4, [
     P("Ivory chair Tipu Sultan Salar Jung Museum", "zoom_in"),
 ], search="Ivory chair Tipu Sultan")
 B("ఫ్రాన్స్ రాజు పదహారో లూయీ... టిప్పు సుల్తాన్‌కి ఇచ్చిన కానుక అని చెబుతారు.",
@@ -785,13 +787,13 @@ B("ఫ్రాన్స్ రాజు పదహారో లూయీ... ట�
       "wide shot, 35 mm lens", P="18th-century French courtiers in wigs, seen from behind",
       Sx="an 18th-century French palace salon", L=LAMP, G=G_WARM),
 ])
-B("చేతులు పులి తలల్లా, కాళ్ళు జంతువుల పాదాల్లా చెక్కారు.",
-  "Chethulu puli thalallaa, kaallu janthuvula paadhaallaa chekkaaru.", 4, [
+B("ఆ కుర్చీ చేతులు పులి తలల్లా, కాళ్ళు జంతువుల పాదాల్లా చెక్కారు.",
+  "Aa kurchee chethulu puli thalallaa, kaallu janthuvula paadhaallaa chekkaaru.", 4, [
     S("close-up of an ivory chair's armrest carved as a tiger's head, lattice work behind",
       "the tiger arms", "fine ivory lattice, animal-paw feet", "macro, 100 mm lens", label="పులి తల"),
 ])
-B("ఇనుప మేకులు లేవు. జాయింట్లన్నింటికీ దంతపు మేకులే వాడారు!",
-  "Inupa mekulu levu. Jointlannintikee dhanthapu mekule vaadaaru!", 4, [
+B("ఇనుప మేకులు ఒక్కటీ లేవు. జాయింట్లన్నింటికీ దంతపు మేకులే వాడారు! అందం చెడకూడదని.",
+  "Inupa mekulu okkatee levu. Jointlannintikee dhanthapu mekule vaadaaru! Andham chedakoodadhani.", 4, [
     S("extreme close-up of an ivory chair joint fixed with tiny ivory pegs instead of metal nails",
       "no metal anywhere", "ivory grain, peg heads, smooth joints", "macro, 100 mm lens"),
 ])
@@ -806,8 +808,8 @@ B("కానీ ఇక్కడ ఒక నిజాయితీ ట్విస�
     S("an ivory chair under a museum spotlight with a large question mark of light projected behind it",
       "a doubt", "a brass label, the tiger arm in shadow", "medium shot, 50 mm lens", L=DRAMA, label="నిజమా?"),
 ])
-B("మ్యూజియం సొంత వెబ్‌సైట్ ఏం రాసిందో చూడండి.",
-  "Museum sontha website em raasindho choodandi.", 4,
+B("మ్యూజియం సొంత వెబ్‌సైట్ ఈ కుర్చీల గురించి ఏం రాసిందో చూడండి.",
+  "Museum sontha website ee kurchila gurinchi em raasindho choodandi.", 4,
   scene=DOC("Ivory Carvings Gallery", SJM_SITE, "SHOULD BE VERIFIED",
             ["Another notable exhibit is a pair of ivory-inlaid chairs believed to have belonged to Tipu Sultan "
              "and traditionally said to have been presented to him by King Louis XVI of France. (This attribution "
@@ -831,8 +833,8 @@ B("ఇప్పుడు అసలు ప్రశ్న. ఇంత ఖజాన
 B("నైంటీన్ ఫోర్టీ నైన్, మార్చి రెండో తేదీ. సాలార్ జంగ్ త్రీ కన్నుమూశాడు.",
   "Nineteen forty nine, March rendo thedhee. Saalar Jung three kannumoosaadu.", 5,
   callout="2 మార్చి 1949", search="Salar Jung III")
-B("అతను జీవితాంతం పెళ్లి చేసుకోలేదు. పిల్లలు లేరు.",
-  "Athanu jeevithaantham pelli chesukoledhu. Pillalu leru.", 5, [
+B("అతను జీవితాంతం పెళ్లి చేసుకోలేదు. భార్య లేదు, పిల్లలు లేరు.",
+  "Athanu jeevithaantham pelli chesukoledhu. Bhaarya ledhu, pillalu leru.", 5, [
     S("an empty carved chair with a folded black sherwani and a red Rumi cap on it, lamp light",
       "he left no child", "a closed book, prayer beads, silence", "medium shot, 50 mm lens", P=NOBODY),
 ])
@@ -847,8 +849,8 @@ B("అతనికి వాటిని ఇంకో పెద్ద భవన�
     S("an unrolled architect's plan of a large palace on a desk, weighted by a clock and a dagger",
       "the plan he never finished", "faded blue lines, a dried-up inkpot", "top-down shot, 35 mm lens", P=NOBODY),
 ])
-B("ఇప్పుడు కుటుంబం ముందు రెండు దారులు. పంచుకోవడమా? దేశానికి ఇవ్వడమా?",
-  "Ippudu kutumbam mundhu rendu dhaarulu. Panchukovadamaa? Dheshaaniki ivvadamaa?", 5,
+B("ఇప్పుడు కుటుంబం ముందు రెండు దారులు. అందరూ పంచుకోవడమా? లేక దేశానికి ఇవ్వడమా?",
+  "Ippudu kutumbam mundhu rendu dhaarulu. Andharoo panchukovadamaa? Leka dheshaaniki ivvadamaa?", 5,
   scene=SPLIT("Dewan Deodi Hyderabad", "పంచుకోవడమా?", "Salar Jung Museum building", "దేశానికా?"),
   visual="split: divide it or give it to the nation", search="Dewan Deodi")
 B("పంచుకుంటే ఏమయ్యేది? ఆ కుటుంబ వారసుడు ఒకరు తర్వాత చెప్పిన మాట వినండి.",
@@ -878,8 +880,8 @@ B("కానీ కుటుంబ సభ్యులు కలిసి ఒక 
 B("నైంటీన్ ఫిఫ్టీ వన్, డిసెంబర్ పదహారు. దివాన్ దేవడీలోనే మ్యూజియం తెరుచుకుంది.",
   "Nineteen fifty one, December padhahaaru. Dewan Deodi lone museum theruchukundhi.", 5,
   callout="16 డిసెంబర్ 1951", search="Inauguration of the Salar Jung Museum by Prime Minister Jawaharlal Nehru")
-B("దాన్ని ప్రారంభించింది... దేశ మొదటి ప్రధాని జవహర్‌లాల్ నెహ్రూ.",
-  "Dhaanni praarambhinchindhi... dhesha modhati pradhaani Jawaharlal Nehru.", 5, [
+B("దాన్ని ప్రారంభించింది ఎవరో తెలుసా? దేశ మొదటి ప్రధాని జవహర్‌లాల్ నెహ్రూ.",
+  "Dhaanni praarambhinchindhi evaro thelusaa? Dhesha modhati pradhaani Jawaharlal Nehru.", 5, [
     P("Inauguration of the Salar Jung Museum by Prime Minister Jawaharlal Nehru", "zoom_in"),
 ], search="Inauguration of the Salar Jung Museum Nehru")
 B("నైంటీన్ ఫిఫ్టీ ఎయిట్‌లో... కుటుంబం మొత్తం సేకరణను భారత ప్రభుత్వానికి ఇచ్చేసింది.",
@@ -888,8 +890,8 @@ B("నైంటీన్ ఫిఫ్టీ ఎయిట్‌లో... కు�
       "the formal gift", "a fountain pen, stamp paper, files tied with red tape", "close-up, 50 mm lens",
       P="only hands in 1950s sleeves", Sx="a 1950s Government of India office", L=LAMP),
 ])
-B("నైంటీన్ సిక్స్టీ వన్‌లో పార్లమెంట్ ఒక చట్టం చేసింది.",
-  "Nineteen sixty one lo Parliament oka chattam chesindhi.", 5,
+B("నైంటీన్ సిక్స్టీ వన్‌లో పార్లమెంట్ ఈ మ్యూజియం కోసమే ఒక ప్రత్యేక చట్టం చేసింది.",
+  "Nineteen sixty one lo Parliament ee museum kosame oka prathyeka chattam chesindhi.", 5,
   scene=DOC("History of SJM", SJM_SITE, "NATIONAL IMPORTANCE",
             ["Finally, in 1961, through an Act of Parliament, the Salar Jung Museum, along with its library, was "
              "declared an 'Institution of National Importance' by the Government of India."],
@@ -909,16 +911,22 @@ B("నైంటీన్ సిక్స్టీ ఎయిట్‌లో స�
       P="museum workers of 1968 in khaki shirts and dhotis, seen from behind", Sx=OLDCITY, W=CLEAR, L=GOLD),
     P("Musi river Salar Jung Museum", "pan_left"),
 ])
-B("ఆ భవనాన్ని అప్పటి రాష్ట్రపతి డాక్టర్ జాకిర్ హుస్సేన్ ప్రారంభించారు.",
-  "Aa bhavanaanni appati raashtrapathi Doctor Zakir Hussain praarambhinchaaru.", 5, [
+B("ఆ కొత్త భవనాన్ని అప్పటి రాష్ట్రపతి డాక్టర్ జాకిర్ హుస్సేన్ ప్రారంభించారు.",
+  "Aa kotha bhavanaanni appati raashtrapathi Doctor Zakir Hussain praarambhinchaaru.", 5, [
     P("Salar Jung Museum front view", "zoom_in"),
 ], search="Salar Jung Museum front view")
-B("ఈ రోజు ఇది భారతదేశంలో మూడో అతి పెద్ద మ్యూజియం.",
-  "Ee roju idhi Bhaarathadheshamlo moodo athi peddha museum.", 5,
+B("టూ థౌజండ్‌లో పడమర, తూర్పు బ్లాకులు వచ్చాయి. వాటికి తాత, తండ్రి పేర్లు పెట్టారు.",
+  "Two thousand lo padamara, thoorpu blockulu vachchaayi. Vaatiki thaatha, thandri perlu pettaaru.", 5, [
+    S("a modern museum campus by a river: a semicircular central building flanked by two newer wings, gardens and "
+      "fountains", "three blocks today", "name boards in Telugu, Urdu and English blurred, palm trees",
+      "aerial wide shot, 24 mm lens", P=VISITORS, Sx=OLDCITY, W=CLEAR, L=GOLD, G=G_MUSE),
+])
+B("ఈ రోజు ఇది భారతదేశంలో మూడో అతి పెద్ద మ్యూజియం. మన హైదరాబాద్‌లోనే!",
+  "Ee roju idhi Bhaarathadheshamlo moodo athi peddha museum. Mana Hyderabad lone!", 5,
   scene=MAP([(CHAR, "చార్మినార్", 0.4), (SJMUS, "భారత్‌లో 3వ పెద్ద మ్యూజియం", 1.2)], HYD_FOCUS),
   visual="map: the museum today", search="Salar Jung Museum")
-B("నలభై గ్యాలరీలు. ప్రదర్శనలో దాదాపు పదహారు వేల వస్తువులు.",
-  "Nalabhai gallerylu. Pradharshanalo dhaadhaapu padhahaaru vela vasthuvulu.", 5, [
+B("నలభై గ్యాలరీలు. ప్రదర్శనలో దాదాపు పదహారు వేల వస్తువులు. మిగతావి స్టోర్‌లో.",
+  "Nalabhai gallerylu. Pradharshanalo dhaadhaapu padhahaaru vela vasthuvulu. Migathaavi store lo.", 5, [
     S("visitors walking through a long bright museum gallery full of showcases and statues", "forty galleries",
       "families, school children, polished floors", "wide shot, 24 mm lens", P=VISITORS, Sx=GALLERY, L=GOLD,
       G=G_MUSE, label="40 గ్యాలరీలు"),
@@ -939,8 +947,8 @@ B("మరి మొదటి ప్రశ్నకు జవాబు? ఇది
     S("the veiled marble bride and a giant gilded clock in one dark hall, light from above", "the answer",
       "reflections on the floor, silence", "wide shot, 35 mm lens"),
 ])
-B("కాదు. తాత రోమ్‌లో కొన్న రెబెక్కాతో ఈ కథ మొదలైంది.",
-  "Kaadhu. Thaatha Rome lo konna Rebecca tho ee katha modhalaindhi.", 6, [
+B("కాదు. తాత రోమ్‌లో కొన్న రెబెక్కాతో ఈ కథ ఎయిటీన్ సెవెంటీ సిక్స్‌లోనే మొదలైంది.",
+  "Kaadhu. Thaatha Rome lo konna Rebecca tho ee katha eighteen seventy six lone modhalaindhi.", 6, [
     P("Veiled Rebecca", "zoom_in"),
 ])
 B("కానీ దాన్ని నలభై వేల వస్తువుల ఖజానాగా మార్చింది... ఆ మనవడే.",
@@ -959,8 +967,8 @@ B("ఒక లెక్క నలభై మూడు వేలు. ఇంకొ�
   scene=CHECK("ఎన్ని వస్తువులు?", [("43,000 (IANS, 2019)", True, 0.5), ("46,000 (పర్యాటక శాఖ)", True, 1.6),
                                   ("48,000 (మ్యూజియం)", True, 2.8)]),
   visual="checklist: the collection count differs by source", search="Salar Jung Museum")
-B("ఎందుకీ తేడా? ఎవరూ స్పష్టంగా చెప్పలేదు. మీకు ఏమనిపిస్తుంది?",
-  "Endhukee thedaa? Evaroo spashtamgaa cheppaledhu. Meeku emanipisthundhi?", 6, [
+B("ఎందుకీ తేడా? ఎవరూ స్పష్టంగా చెప్పలేదు. మీకు ఏమనిపిస్తుంది? కామెంట్‌లో చెప్పండి.",
+  "Endhukee thedaa? Evaroo spashtamgaa cheppaledhu. Meeku emanipisthundhi? Comment lo cheppandi.", 6, [
     S("a dark storeroom of the museum with numbered crates and shelves fading into darkness", "the open question",
       "inventory tags, dust, a single bulb", "wide shot, 24 mm lens", Sx=VAULT, L=DRAMA, G=G_MUSE),
 ])
@@ -970,8 +978,8 @@ B("ఒక మనిషి డబ్బును విందులకు కా�
       "glowing jade, his reflection in the glass", "medium close-up from behind, 50 mm lens", P=NOBLE, Sx=PALACE,
       L=LAMP, G=G_WARM),
 ])
-B("అతని కుటుంబం దాన్ని అమ్ముకోకుండా... మనందరికీ ఇచ్చేసింది.",
-  "Athani kutumbam dhaanni ammukokundaa... manandharikee ichchesindhi.", 6, [
+B("అతని కుటుంబం దాన్ని అమ్ముకోకుండా, పంచుకోకుండా... మనందరికీ ఇచ్చేసింది.",
+  "Athani kutumbam dhaanni ammukokundaa, panchukokundaa... manandharikee ichchesindhi.", 6, [
     S("school children in uniforms looking up at the veiled marble bride in wonder", "a gift to all of us",
       "soft spotlight, reflections, a teacher's hand pointing", "medium wide shot from behind the children, "
       "35 mm lens", P=VISITORS),
@@ -1039,7 +1047,7 @@ def C(claim, starts, status, sources, quote):
 claims = [
     C("The museum lists over 48,000 art objects, 8,000 manuscripts and 60,000 printed books; other counts are "
       "43,000 (IANS 2019) and over 46,000 (Ministry of Tourism).",
-      ["నమ్మలేకపోతున్నారా", "నలభై ఎనిమిది వేలకు", "కానీ ఒక మిస్టరీ", "ఒక లెక్క నలభై", "ఎందుకీ తేడా"], "fact",
+      ["ఇది కట్టుకథ కాదు", "నలభై ఎనిమిది వేలకు", "కానీ ఒక మిస్టరీ", "ఒక లెక్క నలభై", "ఎందుకీ తేడా"], "fact",
       [SJC, II, BS],
       "The Museum houses over 48,000 art objects, 8,000 manuscripts, and 60,000 printed books."),
     C("Salar Jung III collected over 40,000 objects over about forty years, displayed in Dewan Deodi; he is "
@@ -1076,11 +1084,11 @@ claims = [
       [SJH, BS, GA_H],
       "When he was 26 years old he died at Poona leaving behind a 24-day old infant, Abdul Qasim Mir Yousuf Ali "
       "Khan."),
-    C("From an early age Salar Jung III collected rare objects; the Children's Gallery shows objects he kept from "
-      "his childhood, including toy soldiers.",
-      ["చిన్నప్పటి నుంచే"], "fact", [SJH, SJCH, SJC],
-      "From an early age he showed his inclination for collecting rare pieces of art objects from all over the "
-      "world."),
+    C("Under the Nizam's patronage Salar Jung III received a sound education (great care was taken in his "
+      "upbringing) and became a renowned art connoisseur.",
+      ["నిజాం పోషణలో"], "fact", [SJH, GA_H, BS],
+      "Under the patronage of the Nizam, he received a sound education. He also inherited a priceless collection "
+      "of jewellery and innumerable objects of art and became a renowned art connoisseur."),
     C("Nizam VII Mir Osman Ali Khan made Salar Jung III prime minister in 1912; he resigned in November 1914 on "
       "health grounds and devoted his life to collecting.",
       ["నైంటీన్ ట్వెల్వ్", "కానీ రెండేళ్ళు", "ఆరోగ్యం కారణంగా", "మ్యూజియం మాటల్లోనే... తన"], "fact",
@@ -1111,13 +1119,13 @@ claims = [
       "sculptures a lifelike softness"),
     C("Salar Jung I (the grandfather), not Salar Jung III, bought the Veiled Rebecca in Rome in 1876; it stood in "
       "Dewan Deodi and has been in the new building since 1968.",
-      ["ఈ శిల్పాన్ని", "అంటే మ్యూజియం అతి", "మొదట అది", "నైంటీన్ సిక్స్టీ ఎయిట్ నుంచి", "కాదు. తాత"], "fact",
+      ["ఈ శిల్పాన్ని", "అంటే మ్యూజియం అతి", "మొదట దాదాపు", "నైంటీన్ సిక్స్టీ ఎయిట్ నుంచి", "కాదు. తాత"], "fact",
       [SJV, SJC, GA_R, BS, TO],
       "The sculpture was acquired by Salar Jung I during his visit to Rome in 1876."),
     C("The Double Statue (Mephistopheles and Margaretta from Goethe's Faust) was carved from a single log of "
       "sycamore by an unknown 19th-century French artist and acquired by Salar Jung I in Europe in 1876.",
-      ["ఆ ప్రయాణంలోనే", "కానీ అదే ప్రయాణంలో", "ముందు నుంచి", "కానీ వెనుక అద్దంలో", "చేతిలో ప్రార్థన",
-       "వాళ్ళు జర్మన్", "అతను మెఫిస్టో", "చెక్కిన ఫ్రెంచ్"], "fact", [II, GA_D, LHI, GA_T],
+      ["ఆ ప్రయాణంలోనే", "కానీ అదే ప్రయాణంలో", "ముందు నుంచి", "కానీ వెనుక ఉన్న", "చేతిలో ప్రార్థన",
+       "వాళ్ళిద్దరూ", "అతను మెఫిస్టో", "చెక్కిన ఫ్రెంచ్"], "fact", [II, GA_D, LHI, GA_T],
       "Carved out of a single log of Sycamore wood, this 'Double Statue' is one of the most photographed exhibits "
       "at the Salar Jung Museum. ... Sculpted in the 19th century by an unknown French artist"),
     C("The musical clock, a 19th-century British clock bought by Salar Jung III from Cooke and Kelvey of England: "
@@ -1130,7 +1138,7 @@ claims = [
     C("At the top of the clock is a miniature metal-workshop scene: seconds before the hour figures come out of a "
       "door, the metalsmith strikes the hours, his assistant marks the seconds, then they go back; the clock "
       "also shows day, date and month and has ormolu mounts (a European curio-clock fashion).",
-      ["దాని పైభాగంలో", "గంట కావడానికి", "అతని పక్కన", "పని అయిపోగానే", "ఈ గడియారం రోజు", "ఆ రోజుల్లో"], "fact",
+      ["దాని పైభాగంలో", "గంట కావడానికి", "అతని పక్కన", "పని అయిపోగానే", "ఈ గడియారం సమయం", "ఆ రోజుల్లో"], "fact",
       [SJCL, GA_T, GA_CL, BS],
       "A few seconds before the hour, tiny mechanised figures emerge through a door to strike the toy bell. While "
       "the hammer of the metalsmith strikes the hours, the movement of his assistant marks the passage of the "
@@ -1161,7 +1169,7 @@ claims = [
     C("Tipu Sultan items: a revolver bearing his name (arms gallery) and a pair of ivory chairs traditionally said "
       "to be Louis XVI's gift to him, said to be Salar Jung III's last acquisition, with tiger-head arms and ivory "
       "nails; the museum itself says the attribution should be verified.",
-      ["ఆయుధాల గ్యాలరీలో", "టిప్పు అంటే", "ఫ్రాన్స్ రాజు", "చేతులు పులి", "ఇనుప మేకులు", "సాలార్ జంగ్ త్రీ చనిపోయే",
+      ["ఆయుధాల గ్యాలరీలో", "టిప్పు అంటే", "ఫ్రాన్స్ రాజు", "ఆ కుర్చీ చేతులు", "ఇనుప మేకులు", "సాలార్ జంగ్ త్రీ చనిపోయే",
        "కానీ ఇక్కడ ఒక నిజాయితీ", "మ్యూజియం సొంత వెబ్‌సైట్", "అంటే లూయీ"], "disputed",
       [SJI, SJA, GA_T, BS, II],
       "a pair of ivory-inlaid chairs believed to have belonged to Tipu Sultan and traditionally said to have been "
@@ -1182,8 +1190,9 @@ claims = [
       ["నైంటీన్ సిక్స్టీ వన్", "అప్పటి నుంచి"], "fact", [SJH, II, BS],
       "Finally, in 1961, through an Act of Parliament, the Salar Jung Museum, along with its library, was declared "
       "an 'Institution of National Importance' by the Government of India."),
-    C("In 1968 the museum moved to its new building on the Musi, inaugurated by President Dr. Zakir Hussain.",
-      ["నైంటీన్ సిక్స్టీ ఎయిట్‌లో సేకరణ", "ఆ భవనాన్ని"], "fact", [II, GA_H, BS, TO],
+    C("In 1968 the museum moved to its new building on the Musi, inaugurated by President Dr. Zakir Hussain; the "
+      "Western (Mir Turab Ali Khan) and Eastern (Mir Laiq Ali Khan) blocks came up in 2000.",
+      ["నైంటీన్ సిక్స్టీ ఎయిట్‌లో సేకరణ", "ఆ కొత్త భవనాన్ని", "టూ థౌజండ్‌లో"], "fact", [II, GA_H, BS, TO, SJGAL],
       "In 1968, the museum was transferred to its present building, and inaugurated by Dr. Zakir Hussain, "
       "President of India."),
     C("It is the third-largest museum in India, with 40 galleries and nearly 16,000 objects on display; it turned "
@@ -1255,7 +1264,7 @@ board = {
         {"title": "Salar Jung Museum's 'Double Statue' (Live History India)", "url": LHI},
     ],
     "comment": "సాలార్ జంగ్ మ్యూజియంలో మీకు ఏది ఎక్కువ నచ్చింది? రాతి ముసుగా, గంట కొట్టే గడియారమా?",
-    "music": "mystery",
+    "music": "warm_mystery_piano",
     "clip_board": "salarjung",
     "queue_order": ORDER,
     "claims": claims,
@@ -1267,7 +1276,7 @@ vl, ds, ck, tp = (idx("ఇప్పుడు ఆ రాతి ముసుగు
                   idx("టిప్పు అంటే"))
 board["shorts"] = [
     {"from": vl, "to": vl + 9, "title": "రాతితో పారదర్శక ముసుగు?! | The Veiled Rebecca"},
-    {"from": ds, "to": ds + 7, "title": "ఒకే దుంగలో ఇద్దరు! | The Double Statue"},
+    {"from": ds, "to": ds + 6, "title": "ఒకే దుంగలో ఇద్దరు! | The Double Statue"},
     {"from": ck, "to": ck + 8, "title": "ప్రతి గంటకూ బయటికొచ్చే బొమ్మ! | Salar Jung musical clock"},
     {"from": tp, "to": tp + 8, "title": "రాజు కానుక... నిజమేనా? | Tipu's ivory chairs"},
 ]
