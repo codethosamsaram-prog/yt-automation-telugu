@@ -220,6 +220,12 @@ B("కానీ ఈ ఒక్క తలుపు మాత్రం... ఈ ర�
              "We deem it appropriate to leave this issue to the best judgement and discretion of the Committees."],
             "Kallara B was not opened"),
   callout="సుప్రీం కోర్టు", sub="13 జులై 2020", tag=["b_unopened", "b_committee"])
+B("ఆ గుడి కింద మొత్తం ఆరు గదులు. ఏ నుంచి ఎఫ్ వరకూ పేర్లు పెట్టారు.",
+  "Aa gudi kinda mottham aaru gadhulu. A nunchi F varakoo perlu pettaaru.", 0, [
+    S("a cut-away view under a Kerala temple showing six stone chambers around the sanctum, one of them dark",
+      "six vaults", "granite walls, steps, faint gold glow in five chambers, the sixth black", "isometric wide, 35 mm lens",
+      Sx=STEPS, L=TORCH, G=G_MYST, label="ఆరు గదులు"),
+], tag="bdoor")
 B("ఇది కేరళ రాజధాని తిరువనంతపురంలో ఉన్న... శ్రీ పద్మనాభస్వామి ఆలయం.",
   "Idhi Kerala raajadhaani Thiruvananthapuramlo unna... Sree Padmanabhaswamy aalayam.", 0, [
     S("the seven-tier stone gopuram of the Sree Padmanabhaswamy temple reflected in the Padma Theertham tank at dusk",
@@ -227,8 +233,8 @@ B("ఇది కేరళ రాజధాని తిరువనంతపు�
       "wide establishing shot, 24 mm lens", Sx=TEMPLE, W=HUMID, L=GOLD, G=G_WARM),
     P("Sree Padmanabhaswamy Temple gopuram"),
 ])
-B("హైదరాబాద్ నుంచి దక్షిణంగా... భారతదేశం చివరి అంచు దగ్గర.",
-  "Hyderabad nunchi dhakshinangaa... Bhaarathadhesham chivari anchu dhaggara.", 0,
+B("హైదరాబాద్ నుంచి దక్షిణంగా వెళ్తే... భారతదేశం చివరి అంచు దగ్గర, సముద్రం పక్కనే.",
+  "Hyderabad nunchi dhakshinangaa velthe... Bhaarathadhesham chivari anchu dhaggara, samudhram pakkane.", 0,
   scene=MAP([(HYD, "హైదరాబాద్", 0.4), (TVM, "తిరువనంతపురం", 2.0), (KANYAKUMARI, "కన్యాకుమారి", 2.8)],
             [[73.5, 7.5], [81.5, 18.5]], [(HYD, TVM, 1.0)]))
 B("ఆ గదిలో ఏముందో... ఎవరికీ ఖచ్చితంగా తెలియదు. కోర్టుకు కూడా!",
@@ -237,8 +243,8 @@ B("ఆ గదిలో ఏముందో... ఎవరికీ ఖచ్చి�
       "the court waiting for an answer", "a red wax seal on the file, dust in a sunbeam, a brass bell",
       "medium shot, 50 mm lens", Sx=COURT, W=DRY, L=COLD, G=G_COOL, avoid=AVOID + ", real faces"),
 ], tag="b_unopened")
-B("తెరిస్తే అపశకునం అని... తరతరాలుగా నమ్మకం.",
-  "Theristhe apashakunam ani... tharatharaalugaa nammakam.", 0, [
+B("ఆ తలుపు తెరిస్తే పెద్ద అపశకునం అని... అక్కడ తరతరాలుగా నమ్మకం.",
+  "Aa thalupu theristhe peddha apashakunam ani... akkada tharatharaalugaa nammakam.", 0, [
     S(f"{PRIEST} standing before the cobra-carved vault door, one hand raised in warning", "a warning",
       "oil lamp in the other hand, the carved cobras behind him, sandal paste on his forehead",
       "medium close-up, 85 mm lens", P=PRIEST, label="నమ్మకం"),
@@ -265,9 +271,17 @@ B("తిరువనంతపురం అంటే... శ్రీ అనం�
       "Anantha, the serpent bed of Vishnu", "milky waves, hoods spread like an umbrella, lotus petals floating",
       "wide low angle, 24 mm lens", Sx="a mythic cosmic ocean of milk under a starry sky", W="calm sea",
       L=DIVINE, G=G_EPIC, label="అనంతుడు"),
+    P("Anantashayana Vishnu sculpture"),
 ], tag="name")
-B("లోపల విష్ణువు... ఆదిశేషుడి మీద పడుకున్న రూపంలో ఉంటాడు.",
-  "Lopala Vishnuvu... Aadhisheshudi meedha padukunna roopamlo untaadu.", 1, [
+B("ఈ ఆలయం ఏడు ఎకరాల ప్రాంగణం. పాత కోట గోడల లోపల... ఎనిమిది ద్వారాలతో ఉంటుంది.",
+  "Ee aalayam edu ekaraala praanganam. Paatha kota godala lopala... enimidhi dhvaaraalatho untundhi.", 1,
+  scene=DOC("Plaint 'A' schedule, O.S. 625/2007 (quoted by the Supreme Court)", SC_SRC, "7.04 ACRES, 8 ENTRANCES",
+            ["Sree Padmanabhaswamy Temple situated inside the Fort Area with eight entrances spread over a "
+             "sprawling 7.04 acres of land"],
+            "inside the Fort Area with eight entrances spread over a sprawling 7.04 acres of land"),
+  tag="complex")
+B("గర్భగుడి లోపల విష్ణువు... వెయ్యి పడగల ఆదిశేషుడి మీద పడుకున్న రూపంలో ఉంటాడు.",
+  "Garbhagudi lopala Vishnuvu... veyyi padagala Aadhisheshudi meedha padukunna roopamlo untaadu.", 1, [
     S("the great reclining Vishnu idol on the coiled serpent seen through a gold-framed temple doorway",
       "the reclining Lord", "lamp flames reflected on dark polished stone, flowers, a brass bell",
       "medium wide through the doorway, 35 mm lens", P=PRIESTS),
@@ -312,6 +326,28 @@ B("ఆ చోటే ఈ గుడి కట్టారని... తాళపత
       "incised Malayalam letters on brown leaves (unreadable), string ties, a brass lamp", "close-up, 50 mm lens",
       Sx=ARCHIVE, L=LAMP, G=G_WARM, avoid=AVOID + ", readable words"),
 ], tag="child")
+B("ఇంకో కథ కూడా ఉంది. పొలంలో పనిచేసే ఒక పులయ మహిళకు... అడవిలో ఒక పసిబిడ్డ దొరికిందట.",
+  "Inko katha kooda undhi. Polamlo panichese oka Pulaya mahilaku... adavilo oka pasibidda dhorikindhata.", 1, [
+    S("a Kerala farm woman of long ago kneeling in a paddy field beside a glowing baby lying on banana leaves",
+      "the woman finds the child", "green paddy, a sickle laid down, palms at the field's edge", "medium wide, 35 mm lens",
+      P="a Kerala farm woman of long ago in a plain white cloth and a palm-leaf hat, seen from the side",
+      Sx="green paddy fields at the edge of a Kerala forest", W=HUMID, L=GOLD, G=G_EPIC),
+], tag="pulaya")
+B("ఆమె వెళ్ళగానే, ఐదు తలల నాగుపాము... పడగ విప్పి ఆ బిడ్డకు నీడ పట్టిందని కథ.",
+  "Aame vellagaane, aidhu thalala naagupaamu... padaga vippi aa biddaku needa pattindhani katha.", 1, [
+    S("a five-hooded cobra rising over a glowing baby in the hollow of a great tree, shading him from the sun",
+      "the cobra's shade", "spread hoods like an umbrella, sunbeams, leaves", "low angle, 35 mm lens",
+      Sx=FOREST, W=HUMID, L=DIVINE, G=G_EPIC, label="ఐదు పడగలు"),
+    P("Indian cobra hood"),
+], tag="pulaya")
+B("ఆ బిడ్డే విష్ణువని రాజుకు తెలిసి... అదే చోట గుడి కట్టించాడని ఆ కథ చెబుతుంది.",
+  "Aa bidde Vishnuvani raajuku thelisi... adhe chota gudi kattinchaadani aa katha chebuthundhi.", 1,
+  scene=DOC("Travancore: a guide book for the visitor (1933)", HATCH_SRC, "THE COBRA AND THE CHILD",
+            ["As soon as she left, a five-headed cobra put the child in a hole in the tree and spread his hood to "
+             "provide shelter from the sun.",
+             "The ruler of Travancore heard of this and immediately had a temple built at the very place."],
+            "a five-headed cobra put the child in a hole in the tree"),
+  tag="pulaya")
 B("ఈ గుడి ప్రస్తావన... తొమ్మిదో శతాబ్దపు తమిళ ఆళ్వారు నమ్మాళ్వారు పాటల్లోనే ఉంది.",
   "Ee gudi prasthaavana... thommidho shathaabdhapu Thamila Aalvaaru Nammaalvaaru paatallone undhi.", 1, [
     S("a Tamil Vaishnava poet-saint of the 9th century singing with cymbals before a temple", "the old hymns",
@@ -320,13 +356,19 @@ B("ఈ గుడి ప్రస్తావన... తొమ్మిదో శ�
         "devotees around him", Sx=TEMPLE, W=DRY, L=GOLD, G=G_EPIC),
     P("Nammalvar bronze"),
 ], tag="ancient")
-B("అందుకే ఇది... విష్ణువు నూట ఎనిమిది దివ్యదేశాల్లో ఒకటి.",
-  "Andhuke idhi... Vishnuvu noota enimidhi dhivyadheshaallo okati.", 1,
+B("అంతకంటే ముందే, ఐదో శతాబ్దపు తమిళ కావ్యం శిలప్పదికారంలో కూడా... ఈ గుడి ప్రస్తావన ఉంది అంటారు.",
+  "Anthakante mundhe, aidho shathaabdhapu Thamila kaavyam Shilappadhikaaramlo kooda... ee gudi prasthaavana undhi antaaru.", 1, [
+    S("an ancient Tamil palm-leaf manuscript of an epic poem open on a carved stand beside a lamp", "the old epic",
+      "incised letters (unreadable), a peacock feather, flowers", "close-up, 50 mm lens", Sx=ARCHIVE, L=LAMP,
+      G=G_WARM, avoid=AVOID + ", readable words"),
+], tag="silap")
+B("అందుకే ఇది... ఆళ్వారులు పాడిన విష్ణువు నూట ఎనిమిది దివ్యదేశాల్లో ఒకటి.",
+  "Andhuke idhi... Aalvaarulu paadina Vishnuvu noota enimidhi dhivyadheshaallo okati.", 1,
   scene=CHECK("శ్రీ పద్మనాభస్వామి ఆలయం", [("108 దివ్యదేశాల్లో ఒకటి", True, 0.6),
                                          ("నమ్మాళ్వారు పాటల్లో", True, 1.8), ("ఏడు ఎకరాల ప్రాంగణం", True, 3.0)]),
   tag="ancient")
-B("ఇప్పుడు లోపల ఉన్న విగ్రహం... పద్దెనిమిది అడుగుల పొడవు!",
-  "Ippudu lopala unna vigraham... paddhenimidhi adugula podavu!", 1, [
+B("ఇప్పుడు గర్భగుడిలో ఉన్న ఆ విగ్రహం... ఏకంగా పద్దెనిమిది అడుగుల పొడవు!",
+  "Ippudu garbhagudilo unna aa vigraham... ekangaa paddhenimidhi adugula podavu!", 1, [
     S("the full length of a colossal dark reclining Vishnu idol in a narrow lamp-lit sanctum, priests tiny beside it",
       "the scale of the idol", "gold ornaments, a lotus, oil lamps in rows", "wide low angle, 24 mm lens",
       P=PRIESTS, label="18 అడుగులు"),
@@ -341,8 +383,8 @@ B("మొదటి దాంట్లో తల, రెండో దాంట్
   "Modhati dhaantlo thala, rendo dhaantlo naabhi, moodo dhaantlo paadhaalu.", 1,
   scene=CHECK("మూడు ద్వారాలు", [("1: తల", True, 0.5), ("2: నాభి", True, 1.6), ("3: పాదాలు", True, 2.7)]),
   tag="doors")
-B("ఆ విగ్రహం లోపల... పన్నెండు వేల ఎనిమిది సాలగ్రామాలు ఉన్నాయి!",
-  "Aa vigraham lopala... pannendu vela enimidhi saalagraamaalu unnaayi!", 1, [
+B("అసలు రహస్యం ఏంటంటే, ఆ విగ్రహం లోపల... పన్నెండు వేల ఎనిమిది సాలగ్రామాలు ఉన్నాయి!",
+  "Asalu rahasyam entante, aa vigraham lopala... pannendu vela enimidhi saalagraamaalu unnaayi!", 1, [
     S("thousands of smooth black fossil salagrama stones piled in a glowing heap", "twelve thousand sacred stones",
       "ammonite spirals on the black stones, a few marked with sandal paste, lamplight", "macro shot, 100 mm lens",
       label="12,008"),
@@ -398,8 +440,8 @@ B("కానీ ఆ యుద్ధాల్లో చనిపోయిన వ�
       "a darkening sky, smoke far on the horizon, an unlit lamp", "medium close-up, 85 mm lens", P=KING,
       L=GOLD, G=G_MYST),
 ], tag="danam")
-B("అప్పుడు ఆయన చేసిన పని... ప్రపంచంలో ఏ రాజూ చేసి ఉండడు.",
-  "Appudu aayana chesina pani... prapanchamlo e raajoo chesi undadu.", 2, [
+B("అప్పుడు ఆయన చేసిన పని... చరిత్రలోనే చాలా అరుదైనది.",
+  "Appudu aayana chesina pani... charithralone chaalaa arudhainadhi.", 2, [
     S(f"{KING} walking barefoot through a lamp-lit temple corridor towards the sanctum", "the walk",
       "rows of pillars, lamps on both sides, priests bowing", "wide symmetrical shot, 35 mm lens",
       P=f"{KING} and Kerala priests in white mundu", Sx=CORRIDOR, L=LAMP, G=G_GOLD),
@@ -431,6 +473,20 @@ B("ఆ తర్వాత వచ్చిన ప్రతి రాజు పే
       Sx=PALACE, L=LAMP, G=G_WARM, motion="pan_left", avoid=AVOID + ", real faces, readable names"),
     P("Travancore royal palace Kuthiramalika"),
 ], tag="danam")
+B("అప్పటి నుంచి రాజ్యం ఆస్తిని... పండారవక, అంటే దేవుడి సొత్తు అని పిలిచేవారు.",
+  "Appati nunchi raajyam aasthini... Pandaaravaka, ante dhevudi sotthu ani pilichevaaru.", 2, [
+    S("a Travancore royal seal stamping a palm-leaf deed on a teak desk", "the god's property",
+      "red seal wax, a brass stamp with a conch emblem, a lamp", "macro shot, 100 mm lens", Sx=PALACE, L=LAMP,
+      G=G_WARM, avoid=AVOID + ", readable words"),
+], tag="pandaravaka")
+B("ఉద్యోగులకు వచ్చే జీతాన్ని కూడా... పద్మనాభుడి పణం, అంటే దేవుడిచ్చిన డబ్బు అనేవారని చరిత్రకారులు రాశారు.",
+  "Udhyogulaku vachche jeethaanni kooda... Padmanaabhudi panam, ante dhevudichchina dabbu anevaarani charithrakaarulu raashaaru.", 2, [
+    S("18th-century Travancore clerks counting out small silver coins to waiting palace staff", "god's salary",
+      "a low wooden counter, brass trays of coins, palm-leaf registers", "medium shot, 50 mm lens",
+      P="Travancore palace clerks and staff of the 1750s in white mundu, faces in soft shadow", Sx=PALACE,
+      L=GOLD, G=G_WARM),
+    P("Travancore coins silver chuckram"),
+], tag="pandaravaka")
 B("రాజులు, భక్తులు ఇచ్చిన కానుకలు... శతాబ్దాల పాటు ఆ గుడి నేలమాళిగల్లోకి చేరాయి.",
   "Raajulu, bhakthulu ichchina kaanukalu... shathaabdhaala paatu aa gudi nelamaaligalloki cheraayi.", 2, [
     S("a long line of devotees and courtiers offering gold coins, lamps and jewels at a temple across the centuries",
@@ -445,8 +501,8 @@ B("ఈ లెక్కలన్నీ... మతిలకం అనే తాళ�
       Sx=ARCHIVE, L=COLD, G=G_COOL, avoid=AVOID + ", readable words"),
     P("palm leaf manuscripts Kerala archives"),
 ], tag="mathilakam")
-B("ఫోర్టీన్త్ సెంచరీ నుంచి... ఇరవై లక్షలకు పైగా తాళపత్రాలు!",
-  "Fourteenth century nunchi... iravai lakshalaku paigaa thaalapathraalu!", 2,
+B("ఫోర్టీన్త్ సెంచరీ నుంచి రాసిన... ఇరవై లక్షలకు పైగా తాళపత్రాలు! ఊహించండి!",
+  "Fourteenth century nunchi raasina... iravai lakshalaku paigaa thaalapathraalu! Oohinchandi!", 2,
   scene=DOC("God's Wealth, Monetized Gold, and Cultural Policy", IIMA_SRC, "TWO MILLION PALM LEAVES",
             ["Since the 14th century CE, the temple history and the history of the region of Travancore have been "
              "recorded in over two million palm leaf scrolls referred to as Mathilakam,",
@@ -473,8 +529,8 @@ B("అందులో గుడి కానుకల పెట్టెల గ�
       "iron bands, coins being dropped in, a brass lamp", "close-up, 50 mm lens", P=DEVOTEES, Sx=CORRIDOR,
       L=LAMP, G=G_GOLD),
 ], tag="hatch")
-B("ఆ పెట్టెలు నిండగానే... కిందున్న నేలమాళిగల్లోకి దించేవారట.",
-  "Aa pettelu nindagaane... kindhunna nelamaaligalloki dhinchevaarata.", 3, [
+B("పైన చిన్న రంధ్రం మాత్రమే ఉన్న ఆ పెట్టెలు నిండగానే... కిందున్న నేలమాళిగల్లోకి దించేవారట.",
+  "Paina chinna randhram maathrame unna aa pettelu nindagaane... kindhunna nelamaaligalloki dhinchevaarata.", 3, [
     S("an old wooden chest lowered on ropes into a dark stone pit below a temple floor", "down into the vault",
       "ropes over a wooden beam, torchlight on the chest, dust", "high angle looking down, 24 mm lens",
       P="Kerala temple workers of the 1800s in white mundu, seen from above", Sx=STEPS, L=TORCH),
@@ -485,12 +541,14 @@ B("ఆ పుస్తకం రాయడానికి... సుమారు �
       "an empty treasury chest, a ledger, a hanging lamp", "medium shot, 50 mm lens", P=WORKERS.replace(
           "carrying flaming cloth torches, seen from behind", "around a table, faces in shadow"),
       Sx=PALACE, L=LAMP, G=G_WARM),
+    P("Travancore old photograph palace"),
 ], tag="hatch")
-B("కాగడాలు పట్టుకుని కొంతమంది... ఆ చీకటి గదుల్లోకి దిగారు.",
-  "Kaagadaalu pattukuni konthamandhi... aa cheekati gadhulloki dhigaaru.", 3, [
+B("ఆ పెట్టెలు తెరవాలని, కాగడాలు పట్టుకుని కొంతమంది... ఆ చీకటి గదుల్లోకి దిగారు.",
+  "Aa pettelu theravaalani, kaagadaalu pattukuni konthamandhi... aa cheekati gadhulloki dhigaaru.", 3, [
     S("men with flaming cloth torches going down narrow granite steps into total darkness", "the descent",
       "smoke from the torches, wet stone, their long shadows", "from behind, low angle, 24 mm lens",
       P=WORKERS, Sx=STEPS),
+    P("ancient stone steps underground India"),
 ], tag="hatch")
 B("అక్కడ కనిపించింది... నాగుపాములు! గదుల నిండా నాగుపాములు!",
   "Akkada kanipinchindhi... naagupaamulu! Gadhula nindaa naagupaamulu!", 3, [
@@ -504,8 +562,8 @@ B("అక్కడ కనిపించింది... నాగుపాము
           "realistic snakes and fire; the men only as shadows; no bites, no gore",
           "hissing, a dropped torch clattering, running feet")),
 ], reveal=True, tag="hatch_cobras")
-B("వాళ్ళు ప్రాణభయంతో పారిపోయారు. ఆ సంపదకు దేవతలే పాములను కాపలా పెట్టారని... అన్నారట.",
-  "Vaallu praanabhayamtho paaripoyaaru. Aa sampadhaku dhevathale paamulanu kaapalaa pettaarani... annaarata.", 3,
+B("వాళ్ళు ప్రాణభయంతో పారిపోయారు. ఆ సంపదకు దేవతలే పాములను కాపలా పెట్టారని... వాళ్ళ నమ్మకం.",
+  "Vaallu praanabhayamtho paaripoyaaru. Aa sampadhaku dhevathale paamulanu kaapalaa pettaarani... vaalla nammakam.", 3,
   scene=DOC("Travancore: a guide book for the visitor (1933)", HATCH_SRC, "THE COBRAS IN THE VAULTS",
             ["The men, much to their surprise and horror, found the vaults infested with cobras, and quite naturally "
              "they fled for their lives.",
@@ -513,14 +571,14 @@ B("వాళ్ళు ప్రాణభయంతో పారిపోయార
              "it."],
             "found the vaults infested with cobras"),
   tag="hatch_cobras")
-B("అలా ఆ నిధిని... చాలా ఏళ్ళు ఎవరూ ముట్టుకోలేదు.",
-  "Alaa aa nidhini... chaalaa ellu evaroo muttukoledhu.", 3, [
+B("అలా ఆ నిధిని... ఆ తర్వాత చాలా ఏళ్ళు ఎవరూ ముట్టుకోలేదని హాచ్ రాశారు.",
+  "Alaa aa nidhini... aa tharvaatha chaalaa ellu evaroo muttukoledhani Hatch raasaaru.", 3, [
     S("an untouched underground vault with chests covered in thick dust and cobwebs, one cobra coiled on a lid",
       "years of silence", "dust layers, a spider web catching a thin beam of light", "wide shot, 28 mm lens",
       L="a single thin beam of daylight through a crack", G=G_MYST),
 ], tag="hatch_cobras")
-B("కానీ అదే పుస్తకం... ఇంకో విషయం కూడా చెబుతుంది.",
-  "Kaani adhe pusthakam... inko vishayam kooda chebuthundhi.", 3, [
+B("కానీ అదే పుస్తకం... ఇంకో ముఖ్యమైన విషయం కూడా చెబుతుంది. వినండి.",
+  "Kaani adhe pusthakam... inko mukhyamaina vishayam kooda chebuthundhi. Vinandi.", 3, [
     S("the old 1930s book's page turning in lamplight", "the next page",
       "a finger turning the yellowed page, dust motes", "macro shot, 100 mm lens", Sx=PALACE, L=LAMP, G=G_WARM,
       avoid=AVOID + ", readable words"),
@@ -542,8 +600,8 @@ B("అంటే... ఈ నేలమాళిగలు ఎప్పుడూ ప�
     S("a granite vault doorway half open with light spilling out onto dark steps", "never fully sealed",
       "dust in the light, footprints on the steps", "low angle, 35 mm lens", Sx=STEPS, L=GOLD, G=G_MYST),
 ], tag="hatch1931")
-B("నైన్టీన్ ఫార్టీ నైన్‌లో రాజ్యం భారతదేశంలో కలిసింది.",
-  "Nineteen forty ninelo raajyam Bhaarathadheshamlo kalisindhi.", 3, [
+B("స్వాతంత్ర్యం తర్వాత, నైన్టీన్ ఫార్టీ నైన్‌లో ఈ రాజ్యం భారతదేశంలో కలిసింది.",
+  "Svaathanthryam tharvaatha, nineteen forty ninelo ee raajyam Bhaarathadheshamlo kalisindhi.", 3, [
     S("a 1949 signing table with fountain pens, a seal and a printed covenant in a palace hall", "the merger",
       "two flags folded on the table, a brass inkstand, sunlight", "close-up, 50 mm lens", Sx=PALACE, L=COLD,
       G=G_COOL, avoid=AVOID + ", readable words, real faces"),
@@ -556,6 +614,18 @@ B("మిగతా గుడులన్నీ దేవస్వం బోర�
              "Travancore"],
             "now vested in trust in the Ruler of the covenanting State of Travancore"),
   tag="covenant")
+B("గుడి ఖర్చుల కోసం... ప్రభుత్వం ఏటా అయిదు లక్షల రూపాయలు ఇవ్వాలని కూడా ఆ ఒప్పందంలో రాశారు.",
+  "Gudi kharchula kosam... prabhuthvam etaa aidhu lakshala roopaayalu ivvaalani kooda aa oppandhamlo raasaaru.", 3, [
+    S("an old government treasury ledger with a column of rupee figures and a stack of 1950s rupee notes",
+      "the yearly grant", "a brass paperweight, an ink pot, a ceiling fan's shadow", "close-up, 50 mm lens",
+      Sx=PALACE, L=COLD, G=G_COOL, avoid=AVOID + ", readable words, readable numbers"),
+], tag=["covenant", "covenant5"])
+B("నైన్టీన్ సెవెంటీ వన్‌లో రాజుల భరణాలు, ప్రత్యేక హక్కులు... రాజ్యాంగ సవరణతో రద్దయ్యాయి.",
+  "Nineteen seventy onelo raajula bharanaalu, prathyeka hakkulu... raajyaanga savaranatho radhdhayyaayi.", 3, [
+    S("an old palace gate with its royal crest half in shadow, a lock on the gate and dry leaves", "the end of privileges",
+      "faded crest, rust on the hinges, sunset light", "medium wide, 35 mm lens", Sx=PALACE, L=GOLD, G=G_MYST,
+      avoid=AVOID + ", readable words"),
+], tag="privy")
 B("నైన్టీన్ నైన్టీ వన్‌లో చివరి రాజు చనిపోయాక... ఆయన తమ్ముడు గుడి బాధ్యత చూశారు.",
   "Nineteen ninety onelo chivari raaju chanipoyaaka... aayana thammudu gudi baadhyatha choosaaru.", 3, [
     S("an old palace doorway with a garland-draped empty chair and a lit lamp", "the passing of the last ruler",
@@ -585,13 +655,20 @@ B("గుడి పక్కనే ఉండేవారు. రోజూ తె
       L=LAMP, G=G_GOLD),
     P("Padmanabhaswamy temple lamps"),
 ], tag="petition")
-B("ఆ సంపదకు సరైన భద్రత లేదని... ఆయన భయపడ్డారు.",
-  "Aa sampadhaku saraina bhadhratha ledhani... aayana bhayapaddaaru.", 4, [
+B("రోజూ తెల్లవారుజామున రెండున్నరకే లేచి... సుమారు ఎనిమిది గంటలు గుడిలోనే ఉండేవారట.",
+  "Roju thellavaarujaamuna rendunnarake lechi... sumaaru enimidhi gantalu gudilone undevaarata.", 4, [
+    S("a Kerala temple gate in the dark at half past two in the morning, a lone lamp burning, a figure in white from behind",
+      "before dawn", "a wall clock glow far away, wet stone, mist", "wide from behind, 35 mm lens",
+      P="an elderly Kerala man in a white mundu and shawl, seen only from behind", Sx=FORT, W=HUMID,
+      L="deep blue night with one warm lamp", G=G_MYST),
+], tag="petition")
+B("ఇంత పెద్ద సంపదకు సరైన భద్రత లేదని... ఆయన చాలా భయపడ్డారు.",
+  "Intha peddha sampadhaku saraina bhadhratha ledhani... aayana chaalaa bhayapaddaaru.", 4, [
     S("a dusty old padlock on a temple storeroom door, a crack in the wooden frame", "the fear",
       "rust, a cobweb, lamplight", "close-up, 85 mm lens", Sx=STEPS, L=LAMP, G=G_MYST),
 ], tag="petition")
-B("టూ థౌజండ్ నైన్‌లో... కేరళ హైకోర్టులో కేసు వేశారు.",
-  "Two thousand ninelo... Kerala High Courtlo case vesaaru.", 4, [
+B("అందుకే టూ థౌజండ్ నైన్‌లో... గుడి నిర్వహణపై కేరళ హైకోర్టులో కేసు వేశారు.",
+  "Andhuke two thousand ninelo... gudi nirvahanapai Kerala High Courtlo case vesaaru.", 4, [
     S("a thick bundle of petition papers tied with red tape placed on a court clerk's desk", "the petition is filed",
       "a stamp, a fountain pen, a fan turning above", "close-up, 50 mm lens", Sx=COURT, L=COLD, G=G_COOL,
       avoid=AVOID + ", real faces, readable words"),
@@ -611,14 +688,26 @@ B("గుడిని ప్రభుత్వం తీసుకోవాలి
       "spotlights, glass, a temple pillar in the background", "wide shot, 35 mm lens",
       Sx="a modern museum gallery built in Kerala temple style", L="clean white museum light", G=G_COOL),
 ], tag="hc2011")
-B("రాజ కుటుంబం దీనిపై... సుప్రీం కోర్టుకు వెళ్ళింది.",
-  "Raaja kutumbam dheenipai... Supreme Courtku vellindhi.", 4, [
+B("కోర్టు లాజిక్ ఏంటి? చివరి రాజు చనిపోయాక... ఆ హక్కులూ ముగిశాయని.",
+  "Court logic enti? Chivari raaju chanipoyaaka... aa hakkuloo mugishaayani.", 4, [
+    S("an empty carved royal throne in a dim palace hall with a single beam of light on it", "no king any more",
+      "dust on the velvet, a folded umbrella of state, a brass lamp gone out", "wide shot, 35 mm lens",
+      Sx=PALACE, L="a single cold beam of daylight", G=G_MYST, label="రాజు లేడు"),
+], tag="hc_reason")
+B("ఈ తీర్పును సవాల్ చేస్తూ రాజ కుటుంబం... ఢిల్లీలోని సుప్రీం కోర్టుకు వెళ్ళింది.",
+  "Ee theerpunu savaal chesthoo raaja kutumbam... Dhillee loni Supreme Courtku vellindhi.", 4, [
     S("the white dome and colonnade of a grand Indian court building in Delhi at morning", "to the Supreme Court",
       "lawyers' black coats on the steps far away, pigeons, a flag", "wide shot, 35 mm lens",
       P="lawyers in black coats far away, no faces", Sx="the Supreme Court of India building, New Delhi",
       W=DRY, L=GOLD, G=G_COOL),
     P("Supreme Court of India building"),
 ], tag="sc_inventory")
+B("సుప్రీం కోర్టు ఆ ప్రభుత్వ స్వాధీనాన్ని నిలిపివేసింది. కానీ ఒక షరతు పెట్టింది.",
+  "Supreme Court aa prabhuthva svaadheenaanni nilipivesindhi. Kaani oka sharathu pettindhi.", 4, [
+    S("a court order sheet with an official seal being signed with a fountain pen", "the stay, with a condition",
+      "a round seal, a blotter, a ceiling fan's shadow", "macro shot, 100 mm lens", Sx=COURT, L=COLD, G=G_COOL,
+      avoid=AVOID + ", readable words, real faces"),
+], tag="sc_stay")
 B("ట్వెంటీ ఎలెవెన్ మేలో సుప్రీం కోర్టు చెప్పింది... ముందు ప్రతి గదిలో ఏముందో లెక్క తీయండి.",
   "Twenty eleven Maylo Supreme Court cheppindhi... mundhu prathi gadhilo emundho lekka theeyandi.", 4,
   scene=MAP([(DELHI, "సుప్రీం కోర్టు", 0.4), (TVM, "పద్మనాభస్వామి ఆలయం", 2.0)], [[70.0, 6.0], [86.0, 31.0]],
@@ -634,8 +723,8 @@ B("అందులో రెండు గదులు... ఏ, బి... వం�
       "brass locks gone green, cobwebs, a torch beam", "wide frontal, 28 mm lens", Sx=STEPS, L=TORCH, G=G_MYST,
       label="ఏ, బి"),
 ], tag="ab_century")
-B("సుందరరాజన్ కూడా... ఆ లెక్కలు చూసే బృందంలో ఒకరు.",
-  "Sundararajan kooda... aa lekkalu choose brundhamlo okaru.", 4, [
+B("కేసు వేసిన సుందరరాజన్ కూడా... ఆ లెక్కలు చూసే బృందంలో ఒకరు అయ్యారు.",
+  "Case vesina Sundararajan kooda... aa lekkalu choose brundhamlo okaru ayyaaru.", 4, [
     S("an inventory team in white mundu gathering at a temple door at dawn, seen from behind", "the team assembles",
       "notebooks, torches, a video camera on a tripod, police at the gate", "wide from behind, 35 mm lens",
       P=TEAM, Sx=CORRIDOR, L=GOLD),
@@ -649,8 +738,8 @@ B("ట్వెంటీ ఎలెవెన్ జూన్ ట్వెంట�
       "rust flakes falling, a torch beam, a hand in a white shawl sleeve", "macro shot, 100 mm lens",
       label="జూన్ 27"),
 ], tag="sc_inventory")
-B("ఒక్కో పెట్టె తెరుస్తుంటే... కళ్ళు చెదిరే బంగారం!",
-  "Okko pette therusthunte... kallu chedhire bangaaram!", 5, [
+B("ఒక్కో పెట్టె తెరుస్తుంటే... టార్చ్ వెలుగులో కళ్ళు చెదిరే బంగారం!",
+  "Okko pette therusthunte... torch velugulo kallu chedhire bangaaram!", 5, [
     S("an old wooden chest opened in a dark vault, gold coins and jewels glowing in the torch beams",
       "the chest opens", "hands lifting the lid, coins sliding, dust rising", "close-up, 35 mm lens", Sx=VAULT,
       hero=True, v=(
@@ -668,6 +757,19 @@ B("బంగారు నాణేలు, వజ్రాలు, రత్నా
       label="కిరీటాలు"),
     P("gold crown jewels India museum"),
 ], tag="vaultA")
+B("చెక్క పెట్టెల్లో బంగారు నాణేలు, బస్తాల నిండా రత్నాలు ఉన్నాయని... పర్యాటక శాఖ కూడా రాసింది.",
+  "Chekka pettello bangaaru naanelu, basthaala nindaa rathnaalu unnaayani... paryaataka shaakha kooda raasindhi.", 5, [
+    S("old cloth sacks split open on a vault floor spilling rubies, emeralds and diamonds next to wooden boxes",
+      "sacks of gems", "gems catching torchlight, a frayed rope tie, coins under them", "low close-up, 35 mm lens",
+      Sx=VAULT, P=NOBODY, motion="pan_left"),
+], tag="vaultA")
+B("బంగారు తామర పువ్వులు, బంగారు దీపాలు, హారాలు, పతకాలు... లెక్కలు, పరిశీలనకే చాలా కాలం పట్టింది.",
+  "Bangaaru thaamara puvvulu, bangaaru dheepaalu, haaraalu, pathakaalu... lekkalu, pareesheelanake chaalaa kaalam pattindhi.", 5, [
+    S("golden lotus flowers, tiered gold lamps and long gold necklaces laid out in rows on white cloth for counting",
+      "the long count", "numbered tags, a weighing scale, a ledger", "high angle, 35 mm lens", Sx=VAULT, P=TEAM,
+      L="clean white work lamps", G=G_GOLD, label="బంగారు తామరలు"),
+    P("gold lotus temple ornament India"),
+], tag=["vaultA", "longcount"])
 B("విజయనగర సామ్రాజ్యం నాణేలు... యూరప్ దేశాల నాణేలు కూడా దొరికాయి.",
   "Vijayanagara saamraajyam naanelu... Europe dheshaala naanelu kooda dhorikaayi.", 5,
   scene=SPLIT("Vijayanagara gold coin", "విజయనగర నాణెం", "European gold coin 18th century", "యూరప్ నాణెం"),
@@ -679,6 +781,11 @@ B("ఇవన్నీ శతాబ్దాలుగా... దేవుడిక
       Sx=ARCHIVE, L=LAMP, G=G_WARM, avoid=AVOID + ", readable words"),
     P("Travancore coin"),
 ], tag="mathilakam")
+B("మిగతా గదులు సి, డి, ఇ, ఎఫ్... పూజలకు, ఉత్సవాలకు తరచూ తెరిచేవే.",
+  "Migathaa gadhulu C, D, E, F... poojalaku, uthsavaalaku tharachoo theriche.", 5,
+  scene=CHECK("ఆరు గదులు", [("ఏ: అపారమైన నిధి", True, 0.4), ("సి, డి: పూజల వస్తువులు", True, 1.4),
+                           ("ఇ, ఎఫ్: దేవుడి ఆభరణాలు", True, 2.4), ("బి: మూసే ఉంది", False, 3.4)]),
+  tag="cdef")
 B("రాజ కుటుంబం కోర్టుకు ఇచ్చిన అఫిడవిట్‌లో ఒకటే మాట... ఇవన్నీ దేవుడివే.",
   "Raaja kutumbam Courtku ichchina affidavitlo okate maata... ivannee dhevudive.", 5,
   scene=DOC("Affidavit of 14.7.2011 (quoted by the Supreme Court)", SC_SRC, "IT ALL BELONGS TO THE DEITY",
@@ -694,8 +801,8 @@ B("మరి విలువ ఎంత? వార్తా పత్రికల
       Sx="a small Kerala tea shop with a wooden bench", W=HUMID, L=GOLD, G=G_WARM,
       avoid=AVOID + ", readable headlines"),
 ], tag="estimate")
-B("ముందు తొంభై వేల కోట్లు. తర్వాత లక్ష కోట్ల రూపాయలు!",
-  "Mundhu thombhai vela kotlu. Tharvaatha laksha kotla roopaayalu!", 5, [
+B("ముందు తొంభై వేల కోట్లు అన్నారు. కొన్ని రోజుల్లోనే లక్ష కోట్ల రూపాయలు!",
+  "Mundhu thombhai vela kotlu annaaru. Konni rojullone laksha kotla roopaayalu!", 5, [
     S("an endless heap of gold coins and ornaments filling a dark vault from wall to wall", "the number grows",
       "torchlight on gold, chests buried in coins", "wide high angle, 24 mm lens", P=NOBODY, Sx=VAULT,
       label="₹1 లక్ష కోట్లు"),
@@ -716,6 +823,7 @@ B("సుప్రీం కోర్టు కూడా... లెక్క చ�
     S("an inventory officer writing in a thick ledger by torchlight beside opened chests", "counting, not selling",
       "a weighing scale with small gold items, a camera on a tripod", "medium shot, 50 mm lens", Sx=VAULT,
       avoid=AVOID + ", readable words, real faces"),
+    P("gold coins hoard museum India"),
 ], tag="novalue")
 B("గుడి చుట్టూ కమాండోలు. గేట్ల దగ్గర ఇరవై నాలుగు గంటల కాపలా.",
   "Gudi chuttoo commandolu. Gaetla dhaggara iravai naalugu gantala kaapalaa.", 5, [
@@ -725,6 +833,12 @@ B("గుడి చుట్టూ కమాండోలు. గేట్ల ద
       L="harsh white floodlight and orange temple lamps", G=G_COOL),
     P("Padmanabhaswamy temple police security"),
 ], tag="security")
+B("తర్వాత ఐదు అంచెల భద్రత వచ్చింది. యాభైకి పైగా కెమెరాలు, మెటల్ డిటెక్టర్లు.",
+  "Tharvaatha aidhu anchela bhadhratha vachchindhi. Yaabhaiki paigaa camerelu, metal detectorlu.", 5, [
+    S("security cameras and a metal detector gate at a Kerala temple entrance, devotees passing through",
+      "five-tier security", "CCTV domes on old stone, a baggage scanner, police at a desk", "medium wide, 35 mm lens",
+      P=DEVOTEES, Sx=TEMPLE, W=DRY, L=GOLD, G=G_COOL),
+], tag="fivetier")
 B("నేషనల్ మ్యూజియం డైరెక్టర్ నేతృత్వంలో... ఒక నిపుణుల కమిటీ వచ్చింది.",
   "National Museum director nethruthvamlo... oka nipunula committee vachchindhi.", 5, [
     S("conservation experts in gloves examining an antique gold lamp under a magnifying lamp", "the experts",
@@ -732,6 +846,10 @@ B("నేషనల్ మ్యూజియం డైరెక్టర్ న�
       P="Indian conservation experts in white coats and gloves, faces out of frame", Sx=VAULT,
       L="clean white work lamp", G=G_COOL),
 ], tag="experts")
+B("ప్రతి వస్తువును మూడు రకాలుగా విడదీయాలి. చారిత్రక విలువ, పూజకు అవసరం, కేవలం డబ్బు విలువ.",
+  "Prathi vasthuvunu moodu rakaalugaa vidadheeyaali. Chaarithraka viluva, poojaku avasaram, kevalam dabbu viluva.", 5,
+  scene=CHECK("నిపుణుల కమిటీ: మూడు రకాలు", [("చారిత్రక, కళా విలువ", True, 0.6), ("పూజలకు అవసరం", True, 2.0),
+                                          ("కేవలం డబ్బు విలువ", True, 3.4)]), tag="experts")
 B("వాళ్ళ పనుల్లో ఒకటి... బి గదిని ఇప్పుడు తెరవాలా వద్దా? అని సలహా చెప్పడం.",
   "Vaalla panullo okati... B gadhini ippudu theravaalaa vaddhaa? Ani salahaa cheppadam.", 5,
   scene=DOC("Supreme Court order on the Expert Committee (quoted in 2020)", SC_SRC, "SHOULD B BE OPENED?",
@@ -754,8 +872,8 @@ B("బి గది... గర్భగుడికి చాలా దగ్గ�
              "Kallaras 'E' and 'F' are close to the sanctum."],
             "Kallara 'A' adjoined by Kallara 'B'"),
   tag="bplace")
-B("బృందం ప్రయత్నించింది. కానీ లోపలి తలుపు లివర్... జామ్ అయిపోయింది.",
-  "Brundham prayathninchindhi. Kaani lopali thalupu lever... jaam aipoyindhi.", 6, [
+B("బృందం దాన్ని తెరవడానికి ప్రయత్నించింది. కానీ లోపలి తలుపు లివర్... జామ్ అయిపోయింది.",
+  "Brundham dhaanni theravadaaniki prayathninchindhi. Kaani lopali thalupu lever... jaam aipoyindhi.", 6, [
     S("gloved hands straining at a rusted iron lever on an ancient vault door that will not move", "the lever is stuck",
       "rust dust falling, a crowbar leaning on the wall, torch beams", "close-up, 50 mm lens",
       P="hands of the inventory team in white shawl sleeves, no faces", v=(
@@ -776,6 +894,7 @@ B("రాజ కుటుంబం అఫిడవిట్ ఏం చెప్�
     S("the carved cobra emblem on the old vault door lit by one oil lamp", "the serpent sign",
       "flower offering at the door's foot, sandal paste marks on the stone", "macro shot, 100 mm lens",
       L=LAMP, label="సర్ప చిహ్నం"),
+    P("naga stone carving Kerala"),
 ], tag="serpent_sign")
 B("ఆ గది తెరవడం శుభం కాదని సూచిస్తోందట. తెరిస్తే దేవుడి ఆగ్రహం వస్తుందని... భక్తుల నమ్మకం.",
   "Aa gadhi theravadam shubham kaadhani soochisthondhata. Theristhe dhevudi aagraham vasthundhani... bhakthula "
@@ -790,6 +909,12 @@ B("ముందు దేవప్రశ్నం అనే జ్యోతి�
       "the deva prashnam", "cowrie shells, a palm-leaf chart, a brass lamp, flowers", "high angle, 35 mm lens",
       P="elderly Kerala astrologers in white mundu with sacred thread, seen from above", Sx=CORRIDOR, L=LAMP,
       G=G_GOLD),
+    P("Kerala astrology cowrie shells"),
+], tag="serpent_sign")
+B("ఆ గది గర్భగుడికి దగ్గర కాబట్టి... తెరిస్తే కట్టడానికీ ప్రమాదమని కూడా వాళ్ళు అంటారు.",
+  "Aa gadhi garbhagudiki dhaggara kaabatti... theristhe kattadaanikee pramaadhamani kooda vaallu antaaru.", 6, [
+    S("a crack line in old granite blocks near a sanctum wall, lamplight raking across the stone", "fear for the stone",
+      "ancient joints, soot, a small brass lamp", "close-up, 50 mm lens", L=LAMP, G=G_MYST),
 ], tag="serpent_sign")
 B("ఆ తర్వాత ట్వెంటీ ఎలెవెన్ జులైలో... ఒక షాకింగ్ వార్త వచ్చింది.",
   "Aa tharvaatha twenty eleven Julylo... oka shocking vaartha vachchindhi.", 6, [
@@ -803,8 +928,8 @@ B("కేసు వేసిన సుందరరాజన్... సెవె�
       "white flowers, a garland, rain light from a window", "close-up, 85 mm lens",
       Sx="an old tiled Kerala house room", L=LAMP, G=G_MYST, avoid=AVOID + ", real faces, bodies"),
 ], tag="sundar_death")
-B("అది దేవుడి ఆగ్రహమే అని చాలామంది నమ్మారు. కానీ కుటుంబం మాత్రం... అనారోగ్యమే అంది.",
-  "Adhi dhevudi aagrahame ani chaalaamandhi nammaaru. Kaani kutumbam maathram... anaarogyame andhi.", 6,
+B("అది దేవుడి ఆగ్రహమే అని నమ్మారు చాలామంది. కానీ కుటుంబం మాత్రం... అనారోగ్యమే అంది.",
+  "Adhi dhevudi aagrahame ani nammaaru chaalaamandhi. Kaani kutumbam maathram... anaarogyame andhi.", 6,
   scene=CHECK("ఆగ్రహమా? అనారోగ్యమా?", [("ప్రజల నమ్మకం: దేవుడి ఆగ్రహం", False, 0.6),
                                       ("కుటుంబం: జ్వరం, అనారోగ్యం", True, 2.2)]), tag="sundar_death")
 B("ఇంకో కథ కూడా చెబుతారు. ఆ తలుపు తెరిస్తే... పాముల గుంపు బయటకు వస్తుందని!",
@@ -838,6 +963,13 @@ B("కోర్టు నియమించిన మాజీ సి ఏ జి
       P="auditors in white shirts seen from behind", Sx="a temple office with wooden cupboards", L=COLD,
       G=G_COOL, avoid=AVOID + ", real faces, readable words"),
 ], tag="rai")
+B("ట్వెంటీ ఫోర్టీన్‌లో కోర్టు ఒక కొత్త కమిటీ, ప్రత్యేక ఆడిట్ ఆదేశించింది. అమికస్ క్యూరీ గోపాల్ సుబ్రమణియం సలహాతో.",
+  "Twenty fourteenlo Court oka kottha committee, prathyeka audit aadheshinchindhi. Amicus curiae Gopal Subramaniam salahaatho.", 6, [
+    S("a court-appointed audit team's sealed boxes of temple registers being carried into an office", "the 2014 audit",
+      "cardboard boxes with seals, a trolley, ledgers", "medium wide, 35 mm lens",
+      P="office staff in white shirts carrying boxes, faces not visible", Sx="a temple office corridor", L=COLD,
+      G=G_COOL, avoid=AVOID + ", readable words, real faces"),
+], tag="audit2014")
 B("ఆ రిపోర్టు ప్రకారం... బి గదిని నైన్టీన్ నైన్టీలో, టూ థౌజండ్ టూలో తెరిచారట!",
   "Aa report prakaaram... B gadhini nineteen ninetylo, two thousand twolo therichaarata!", 6,
   scene=DOC("God's Wealth, Monetized Gold, and Cultural Policy", IIMA_SRC, "WAS B OPENED BEFORE?",
@@ -858,6 +990,10 @@ B("అంటే నిజంగా తెరిచారా? తెరిస్�
       "a handprint, scratches near the lock, torchlight", "macro shot, 100 mm lens", label="శాపమా?"),
 ], tag="rai")
 
+B("గుర్తుందా? వందేళ్ళ క్రితమే... కాగడాలతో, కరెంటు లైట్లతో ఈ గదుల్లోకి మనుషులు దిగారు.",
+  "Gurthundhaa? Vandhella kritame... kaagadaalatho, current lightlatho ee gadhulloki manushulu dhigaaru.", 6,
+  scene=SPLIT("torch light dark corridor", "కాగడాలు", "vintage electric bulb", "కరెంటు లైట్లు"),
+  tag=["hatch", "hatch1931"])
 # ================================================================ 7 THE VERDICT AND THE OPEN QUESTION
 CUR.update(P=NOBODY, S=COURT, W=DRY, L=COLD, G=G_COOL)
 B("ట్వెంటీ ట్వెంటీ జులై థర్టీన్. సుప్రీం కోర్టు తుది తీర్పు ఇచ్చింది.",
@@ -866,8 +1002,8 @@ B("ట్వెంటీ ట్వెంటీ జులై థర్టీన�
       "a gavel-less Indian bench, brass name boards (unreadable), papers", "medium shot, 50 mm lens",
       avoid=AVOID + ", real faces, readable words"),
 ], tag="verdict2020", callout="13 జులై 2020", sub="తుది తీర్పు")
-B("గుడి నిర్వహణలో రాజ కుటుంబం హక్కులను... కోర్టు సమర్థించింది.",
-  "Gudi nirvahanalo raaja kutumbam hakkulanu... court samarthinchindhi.", 6, [
+B("హైకోర్టు తీర్పును పక్కన పెట్టి... గుడి నిర్వహణలో రాజ కుటుంబం హక్కులను కోర్టు సమర్థించింది.",
+  "High Court theerpunu pakkana petti... gudi nirvahanalo raaja kutumbam hakkulanu court samarthinchindhi.", 6, [
     S("the temple gopuram at sunrise with a royal umbrella procession entering the gate", "the royal role stays",
       "a ceremonial silk umbrella, drums, lamps", "wide shot, 35 mm lens",
       P="a temple procession of Kerala men in white mundu with drums, seen from behind", Sx=TEMPLE, L=GOLD,
@@ -887,24 +1023,38 @@ B("బి గది లెక్కలు ఇంకా తయారు కాల
       "a pen resting on the empty page, dust", "close-up, 50 mm lens", Sx=ARCHIVE, L=LAMP, G=G_MYST,
       avoid=AVOID + ", readable words"),
 ], tag="b_noinventory")
-B("ఈ రోజుకీ... ఆ తలుపు మూసే ఉంది.",
-  "Ee rojukee... aa thalupu moose undhi.", 6, [
+B("ఈ రోజుకీ... ఆ రెండు పాముల ఇనుప తలుపు మూసే ఉంది.",
+  "Ee rojukee... aa rendu paamula inupa thalupu moose undhi.", 6, [
     S("the cobra-carved vault door in silence with a single fresh flower on its step", "still closed",
       "a jasmine flower, dust undisturbed, a thin lamp flame", "slow push in, 50 mm lens", Sx=STEPS, L=LAMP,
       G=G_MYST, label="ఇంకా మూసే"),
+    P("Padmanabhaswamy temple entrance"),
 ], tag="b_unopened")
+B("ఎవరి కోసం ఈ సంపద? రాజులదా, ప్రభుత్వానిదా, ప్రజలదా? కోర్టుల్లో పదేళ్ళ పోరాటం నడిచింది.",
+  "Evari kosam ee sampadha? Raajulaadhaa, prabhuthvaanidhaa, prajaladhaa? Courtullo padhella poraatam nadichindhi.", 6, [
+    S("stacks of case files from many years piled high in a court record room, light through a high window",
+      "a decade in court", "dust, red tape, file numbers (unreadable), a ladder", "wide low angle, 28 mm lens",
+      Sx=COURT, L=COLD, G=G_COOL, avoid=AVOID + ", readable words"),
+], tag="verdict2020")
 B("మరి మనకు ఏం తెలుసు? ఏం తెలియదు? ఒకసారి చూద్దాం.",
   "Mari manaku em thelusu? Em theliyadhu? Okasaari chooddhaam.", 6, [
     S("the temple gopuram reflected in the still tank at blue hour", "taking stock",
       "a single lamp on the water steps, bats in the sky", "wide shot, 24 mm lens", Sx=TEMPLE, W=HUMID,
       L="blue hour with warm lamps", G=G_MYST),
+    P("Padma Theertham Thiruvananthapuram"),
 ])
-B("తెలిసింది: ఐదు గదుల్లో... శతాబ్దాల కానుకల అపారమైన సంపద.",
-  "Thelisindhi: aidhu gadhullo... shathaabdhaala kaanukala apaaramaina sampadha.", 6,
+B("ఈ కథలో అసలు నిధి బంగారం మాత్రమే కాదు. ఆ ఇరవై లక్షల తాళపత్రాల్లో... ఆరు వందల ఏళ్ళ చరిత్ర ఉంది.",
+  "Ee kathalo asalu nidhi bangaaram maathrame kaadhu. Aa iravai lakshala thaalapathraallo... aaru vandhala ella charithra undhi.", 6, [
+    S("an archivist's gloved hands lifting one fragile palm leaf from a bundle under a soft lamp", "the real treasure",
+      "incised letters (unreadable), dust motes, a magnifier", "macro shot, 100 mm lens", Sx=ARCHIVE, L=LAMP,
+      G=G_WARM, avoid=AVOID + ", readable words"),
+], tag="mathilakam")
+B("తెలిసింది: తెరిచిన ఐదు గదుల్లో... శతాబ్దాల కానుకలతో అపారమైన సంపద ఉంది.",
+  "Thelisindhi: therichina aidhu gadhullo... shathaabdhaala kaanukalatho apaaramaina sampadha undhi.", 6,
   scene=CHECK("తెలిసినవి", [("ఐదు గదులు తెరిచారు", True, 0.6), ("అపారమైన కానుకల సంపద", True, 1.8),
                            ("అంతా దేవుడిదే అని అఫిడవిట్", True, 3.0)]), tag=["fiveopen", "deity_owns"])
-B("తెలియనిది: బి గదిలో ఏముందో. అసలు విలువ ఎంతో.",
-  "Theliyanidhi: B gadhilo emundho. Asalu viluva entho.", 6,
+B("తెలియనిది: బి గదిలో ఏముందో. ఆ సంపద అసలు విలువ ఎంతో. గతంలో తెరిచారో లేదో.",
+  "Theliyanidhi: B gadhilo emundho. Aa sampadha asalu viluva entho. Gathamlo therichaaro ledho.", 6,
   scene=CHECK("తెలియనివి", [("బి గదిలో ఏముంది?", False, 0.6), ("అధికారిక విలువ?", False, 1.8),
                            ("గతంలో తెరిచారా?", False, 3.0)]), tag=["b_noinventory", "novalue", "rai"])
 B("నాగుపాముల శాపం నిజమా, లేక తరతరాల భయమా... అది మీరే నిర్ణయించుకోండి.",
@@ -913,6 +1063,11 @@ B("నాగుపాముల శాపం నిజమా, లేక తరత
       "the carved cobras, the real shadow fading, dust in the light", "medium shot, 50 mm lens", Sx=STEPS,
       L="first grey dawn light", G=G_MYST),
 ], tag="badluck")
+B("మీరైతే ఏం చేస్తారు? ఆ తలుపు తెరవాలా, మూసే ఉంచాలా? కామెంట్‌లో చెప్పండి.",
+  "Meeraithe em chesthaaru? Aa thalupu theravaalaa, moose unchaalaa? Commentlo cheppandi.", 6, [
+    S("the cobra-carved vault door split by light: one half glowing gold, one half in deep shadow", "your choice",
+      "the carved cobras, dust in the split light", "frontal medium shot, 50 mm lens", Sx=STEPS, L=TORCH, G=G_MYST),
+])
 B("కానీ ఒక్కటి మాత్రం నిజం. ఒక రాజు తన రాజ్యాన్నే దేవుడికి ఇచ్చేశాడు.",
   "Kaani okkati maathram nijam. Oka raaju thana raajyaanne dhevudiki ichcheshaadu.", 6, [
     S(f"{KING} seen from behind walking away down the lamp-lit corridor, his sword left at the sanctum", "the true legacy",
@@ -1058,13 +1213,58 @@ claims = [
       ["ab_century"], "fact", [SC, GULF],
       "As far as Kallaras (a) and (b), which is reportedly not opened for more than a century"),
     C("Vault A held gold coins, precious stones, stone-studded crowns, idols and ornaments, incl. Vijayanagara and "
-      "European coins.", ["vaultA"], "fact", [IIMA, SC, HINDU2, BS, AJ],
+      "European coins.", ["vaultA"], "fact", [IIMA, INCRED, SC, HINDU2, BS, AJ],
       "Reports state that Vault A supposedly contains antique gold coins of historical and cultural value, precious "
       "stones, and several other valuables."),
     C("The royal family's affidavit: everything in the Kallaras belongs to the deity, and the family has no claim.",
       ["deity_owns"], "fact", [SC, BS],
       "All articles, ornaments, valuables, precious stones, antiques without exception found in the Kallaras belong "
       "to the Presiding Deity of Shree Padmanabhaswamy Temple"),
+    C("The temple complex covers about seven acres inside the Fort area, with eight entrances.", ["complex"], "fact",
+      [SC, IIMA, HINDU2],
+      "Sree Padmanabhaswamy Temple situated inside the Fort Area with eight entrances spread over a sprawling 7.04 "
+      "acres of land"),
+    C("Second legend: a Pulaya woman found a divine child; a five-headed cobra shaded him; the ruler built the "
+      "temple on that spot (a legend recorded by Hatch, 1933).", ["pulaya"], "legend", [HATCH, SC],
+      "As soon as she left, a five- headed cobra put the child in a hole in the tree and spread his hood to provide "
+      "shelter from the sun."),
+    C("The temple is said to be referred to in the 5th-century Tamil epic Silappathikaram.", ["silap"], "legend",
+      [IIMA, TNM],
+      "The temple has been referenced in the 5th century CE in one of Tamil's legendary epics, Silappathikaram."),
+    C("After 1750 the kingdom was called Pandaravaka (belonging to the deity) and state salaries 'Padmanabhante "
+      "Panam', money given by the deity.", ["pandaravaka"], "fact", [IIMA, SC],
+      "After 1750 CE, the kingdom was referred to as Pandaravaka (belonging to the Devaswom), and the state employee "
+      "salary was referred to as Padmanabhante Panam – money given by the deity."),
+    C("The High Court's reasoning: the family's rights ended with the death of the last Ruler in 1991.",
+      ["hc_reason"], "fact", [SC, TNM2, TRIB],
+      "after the death of the last Ruler on 20.7.1991"),
+    C("The Supreme Court stayed the High Court's takeover direction and ordered an inventory instead (2 May 2011).",
+      ["sc_stay"], "fact", [SC, TRIB],
+      "Interim stay of direction (i) of the 2 impugned judgment which directs taking over the assets and management "
+      "of Sree Padmanabhaswamy Temple"),
+    C("Vaults C to F hold articles used for regular rituals and festivals and the deity's ornaments, and are opened "
+      "periodically.", ["cdef"], "fact", [SC, INCRED, IIMA],
+      "In regard to the articles in Kallaras (c) and (d) used for regular rituals and the ornaments etc. in Kallaras "
+      "(e) and (f) said to be in the custody of Periya Nambi and Thekkedom Nambi"),
+    C("A five-tier security system with over fifty cameras, metal detectors and scanners was put in place.",
+      ["fivetier"], "fact", [IIMA, HINDU2],
+      "the temple security includes a five-tier security blanket with over fifty cameras, roadblocks, metal "
+      "detectors, baggage scanners"),
+    C("The inventory and the expert evaluation of the vaults went on for years after 2011.", ["longcount"],
+      "fact", [SC, IIMA, HINDU2],
+      "The Expert Committee has also substantially completed its task."),
+    C("The 1949 Covenant also provided Rs 5 lakh a year towards the temple's expenditure.", ["covenant5"], "fact",
+      [SC, OUTLOOK],
+      "the sum of five lakhs of Rupees contributed from year to year towards the expenditure in the Sree "
+      "Padamanabhaswamy Temple"),
+    C("In 1971 the 26th Amendment abolished the privy purses and privileges of the former rulers.", ["privy"],
+      "fact", [IIMA, SC, GULF],
+      "in 1971 the Constitution's Twenty-Sixth Amendment Act abolished the privy purses, privileges, and other "
+      "special rights of the erstwhile rulers of the Indian States"),
+    C("In 2014, on the amicus curiae Gopal Subramanium's suggestions, the Supreme Court set up an administrative "
+      "committee and ordered a special audit by former CAG Vinod Rai.", ["audit2014"], "fact", [SC, TNM],
+      "An Administrative Committee came to be constituted as reflected in the Order dated 24.04.2014. The Order also "
+      "directed special audit of the Temple to be conducted."),
     C("Media estimates ranged from Rs 90,000 crore to Rs 1 lakh crore and more ($22 billion to $1 trillion); these "
       "are estimates, not an official valuation.", ["estimate"], "disputed", [IIMA, BS, DH, TRIB],
       "estimated at anywhere between 22 billion to one trillion dollars (and counting)"),
@@ -1086,7 +1286,7 @@ claims = [
       "Vault B was kept in abeyance"),
     C("The royal family's affidavit said the serpent sign at B's entrance shows it is not auspicious to open; it "
       "asked for a deva prashnam; devotees believe opening it invites the Lord's wrath.", ["serpent_sign"],
-      "legend", [INCRED, INDIATV, TRIB],
+      "legend", [INCRED, INDIATV, TRIB, DH],
       "the sign of the ‘serpent' visible at the entrance indicates that it is not auspicious to open it"),
     C("Petitioner Sundararajan, 70, died in July 2011 after a fever; many believed it was divine wrath, his family "
       "said it was illness.", ["sundar_death"], "legend", [INCRED, GULF, TNM],
@@ -1184,11 +1384,11 @@ board = {
 }
 
 # shorts: the cobras of 1933, the king who gave away his kingdom, the treasure count, the audit twist
-hc, dn, va, ra = TAGS["hatch"][0], TAGS["danam"][1], TAGS["vaultA"][1], TAGS["serpent_sign"][0]
+hc, dn, va, ra = TAGS["hatch"][0], TAGS["danam"][0], TAGS["vaultA"][1], TAGS["serpent_sign"][0]
 board["shorts"] = [
     {"from": hc, "to": hc + 7, "title": "నిధి గదిలో నాగుపాములు! | The cobras in the temple vault (1933)"},
     {"from": dn, "to": dn + 5, "title": "రాజ్యాన్నే దేవుడికి ఇచ్చిన రాజు! | The king who gave his kingdom to God"},
-    {"from": va - 2, "to": va + 6, "title": "ఆ గదుల్లో ఏం దొరికింది? | What was inside the five vaults"},
+    {"from": va - 1, "to": va + 6, "title": "ఆ గదుల్లో ఏం దొరికింది? | What was inside the five vaults"},
     {"from": ra, "to": ra + 6, "title": "ఆ తలుపు ఎందుకు తెరవరు? | Why Vault B stays shut"},
 ]
 
