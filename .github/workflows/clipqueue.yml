@@ -6,7 +6,7 @@ name: clip-queue
 on:
   push:
     branches: [main]
-    paths: ["boards/queue/*.json"]
+    paths: ["boards/queue/*.json", "data/pending_clips/*.json"]
   workflow_dispatch:
     inputs:
       board: { description: "one board file to post (default: every boards/queue/*.json)", default: "" }
@@ -56,6 +56,10 @@ jobs:
       - name: Post every queued script's clip jobs (already-made clips are skipped by id)
         run: |
           files="${{ github.event.inputs.board }}"; [ -n "$files" ] || files=$(ls boards/queue/*.json 2>/dev/null)
+          # 2026-12-19: boards held by render.yml's clips-first gate too. Their first-frame images can fail at gate
+          # time (free image quota out) and the Kaggle worker skips a job without one, so a held board waited the
+          # full 48 h for clips that were never made (Roopkund). Re-posting retries the images (cached stills).
+          [ -n "${{ github.event.inputs.board }}" ] || files="$files $(jq -r .storyboard data/pending_clips/*.json 2>/dev/null)"
           for f in $files; do
             [ -f "$f" ] || continue
             python -m ytauto.gpu_pull publish "$f" || echo "skipped $f (does not validate yet)"
