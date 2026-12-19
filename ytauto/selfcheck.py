@@ -95,6 +95,11 @@ def main() -> int:
         bad.append("writer.py lost the 15-claim proof rule")
     if "notify review" not in text(".github/workflows/render.yml"):
         bad.append("render.yml lost the review email (owner approves every video)")
+    import hashlib
+    from . import prompts
+    if hashlib.sha1((prompts.STYLE_VID_ID + "|" + prompts.AVOID_ID).encode()).hexdigest()[:16] != "3c76a41cb6c88db1":
+        bad.append("prompts.STYLE_VID_ID / AVOID_ID were edited: every made clip would be orphaned (edit STYLE_VID / "
+                   "AVOID instead)")
 
     for b in bad:
         print("FAIL", b)
