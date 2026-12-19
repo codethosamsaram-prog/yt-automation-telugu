@@ -40,5 +40,19 @@
     "title": "ఈ గుడి ఇటుకలు నీటిలో తేలుతాయా?! | Ramappa Temple's Floating Bricks",
     "status": "upload_failed",
     "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+  },
+  {
+    "date": "20261219",
+    "topic": "Ramappa Temple: the floating bricks and sandbox foundation",
+    "title": "ఈ గుడి ఇటుకలు నీటిలో తేలుతాయా?! | Ramappa Temple's Floating Bricks",
+    "duration": 724.31,
+    "status": "awaiting_review",
+    "video_id": "6Cmi8vSwKQ8",
+    "url": "https://youtu.be/6Cmi8vSwKQ8",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true
   }
 ]
