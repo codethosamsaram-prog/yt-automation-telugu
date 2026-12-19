@@ -17,10 +17,10 @@
   },
   "boards/queue/konark.json": {
    "board_id": "konark",
-   "done": 10,
+   "done": 0,
    "total": 10,
-   "pct": 100,
-   "ready": true
+   "pct": 0,
+   "ready": false
   },
   "boards/queue/richest.json": {
    "board_id": "richest",
@@ -38,10 +38,10 @@
   },
   "boards/2026-12-18.json": {
    "board_id": "ramappa",
-   "done": 10,
+   "done": 0,
    "total": 10,
-   "pct": 100,
-   "ready": true
+   "pct": 0,
+   "ready": false
   }
  }
 }
