@@ -485,5 +485,51 @@
     "name": "Umsning, Ri-Bhoi, Meghalaya, 793105, India"
    }
   ]
+ },
+ "Sree Padmanabhaswamy Temple, Thiruvananthapuram, Kerala|in": {
+  "lonlat": [
+   76.9467,
+   8.4829
+  ],
+  "name": "Kerala Bank ATM, Sree Padmanabhaswamy Temple Street, Pazhavangadi, East Fort, Fort, Thiruvananthapuram, Kerala, 695001, ",
+  "alternatives": [
+   {
+    "lonlat": [
+     76.9467,
+     8.4829
+    ],
+    "name": "Kerala Bank - Kerala state cooperative bank, Sree Padmanabhaswamy Temple Street, Pazhavangadi, East Fort, Fort, Thiruvan"
+   },
+   {
+    "lonlat": [
+     76.9467,
+     8.4829
+    ],
+    "name": "Kerala State Co-operative Bank, Sree Padmanabhaswamy Temple Street, Pazhavangadi, East Fort, Fort, Thiruvananthapuram, K"
+   }
+  ]
+ },
+ "Muktinath, Mustang, Nepal|world": {
+  "lonlat": [
+   83.8713,
+   28.8167
+  ],
+  "name": "Muktinath, Barhagaun Muktikhsetra-01, Ranipauwa, Barhagaun Muktikhsetra, Mustang, Gandaki Province, Nepal",
+  "alternatives": [
+   {
+    "lonlat": [
+     83.8715,
+     28.8169
+    ],
+    "name": "Muktinath, Barhagaun Muktikhsetra-01, Ranipauwa, Barhagaun Muktikhsetra, Mustang, Gandaki Province, 33100, Nepal"
+   },
+   {
+    "lonlat": [
+     83.8636,
+     28.8156
+    ],
+    "name": "Muktinath, Old Muktinath, Barhagaun Muktikhsetra-01, Ranipauwa, Barhagaun Muktikhsetra, Mustang, Gandaki Province, Nepal"
+   }
+  ]
  }
 }
