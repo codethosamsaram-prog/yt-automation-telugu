@@ -81,6 +81,8 @@ def commons(query: str) -> list[dict]:
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
         "gsrsearch": f"{query} filetype:video", "gsrlimit": 20, "prop": "videoinfo",
         "viprop": "url|size|mediatype|extmetadata"}).json()
+    if "error" in js or "query" not in js:
+        print(f"[footage] commons {query!r}: {str(js.get('error') or 'no results')[:120]}", flush=True)
     out = []
     for p in sorted((js.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0)):
         vi = (p.get("videoinfo") or [{}])[0]

@@ -27,7 +27,7 @@ jobs:
           used, ok = set(), 0
           for q in ("konark sun temple", "varanasi ganges", "himalaya snow"):
               got = footage.fetch(q, 1, used)
-              print(q, "->", got and {k: got[k] for k in ("provider", "title", "license", "seconds")})
+              print(q, "->", [c["title"][:40] for c in footage.candidates(q)][:3], got and {k: got[k] for k in ("provider", "title", "license", "seconds")})
               ok += bool(got and got["seconds"] >= 2)
           assert ok == 3, f"only {ok}/3 footage clips"
           PY
