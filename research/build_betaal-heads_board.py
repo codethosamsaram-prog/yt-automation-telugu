@@ -1222,7 +1222,7 @@ board = {
              "Kathasaritsagara): the temple, the self-sacrifice, the goddess's boon, the swapped heads, the king's "
              "answer, the other versions' different answers, Mann and Karnad's retellings, and the one riddle the "
              "king could not answer that saved his life",
-    "title": "తలలు మారిపోయాయి... ఆమె భర్త ఎవరు?! | Vikram-Betaal: The Swapped Heads",
+    "title": "భేతాళుడి ప్రశ్న... మీరు జవాబు చెప్పగలరా?! | Vikram-Betaal: A 1,000-Year-Old Riddle",
     "thumbnail_text": "తలలు మారాయి|భర్త ఎవరు?!",
     "thumbnail_visual": "a young Indian woman in a red saree kneeling in a dark lamp-lit Durga temple, staring in "
                         "shock at two young men rising from the floor; one clear mystery detail: a glowing golden "
