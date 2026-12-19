@@ -357,7 +357,7 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
         problems.append("a beat points at a chapter index that doesn't exist")
     problems += proof_problems(sb, minutes)
     if check_history:
-        done = {_norm(h.get("topic", "")) for h in runlog.history() if not str(h.get("status", "")).startswith("failed")}
+        done = {_norm(h.get("topic", "")) for h in runlog.history() if "failed" not in str(h.get("status", ""))}   # upload_failed (e.g. YouTube upload limit) = not made yet
         if _norm(sb.topic) in done:
             problems.append(f"topic '{sb.topic}' is already in logs/history.json")
     if problems:
