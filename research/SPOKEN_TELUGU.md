@@ -39,3 +39,19 @@ WAY they talk, never copy their sentences or their story.
 
    Open on a person at an exact date, place and moment, then the twist inside 20 s. Number the middle when the topic
    allows it ("దీని వెనక మూడు రహస్యాలు ఉన్నాయి. మొదటిది...") so viewers feel progress and stay for number three.
+
+## Never sound like AI (owner 2026-12-19: "so perfect that no one can find out it is AI"; `writer.ai_tells` warns)
+
+ThinkDeep's Greyhounds script passes all of these checks. Our Ramappa script failed two.
+
+- **Vary how lines start.** Ramappa started 22 lines with "ఆ", 3 in a row. No word may start more than 12% of the
+  lines, and never 3 lines in a row.
+- **`!` on at most 1 line in 4, rhetorical `?` on at most 1 in 5.** When everything shocks, nothing does.
+- **No pet words.** At most: అసలు 12, రహస్యం 8, అద్భుతం 4, ఊహించండి 2, మీకు తెలుసా 1, ఈ వీడియో చివర్లో 1.
+- **Short-long rhythm.** At least 1 sentence in 12 is a 3-5-word punch ("లెక్క తప్పింది.", "అదే జరిగింది.",
+  "కానీ కాదు."), between longer flowing lines.
+- **Local, physical comparisons** a Telugu viewer has touched: an RTC bus, a ₹10 note, a coconut, a Charminar
+  minaret, a paddy field in August.
+- **Small spoken fillers, used rarely (2-4 per video):** "చూడండి,", "నిజం చెప్పాలంటే,", "ఇంకో విషయం,", "సరే,".
+  They're how people breathe in speech.
+- **Never "In this video we will see", "Let's dive in", or "Interestingly".** Those are translated-English tells.

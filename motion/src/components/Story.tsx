@@ -9,7 +9,7 @@ type ShotT = z.infer<typeof Shot>;
 const XF = 6; // frames of cross-dissolve between shots inside one beat (a soft cut)
 
 /** Big ThinkDeep-style keyword ("PROTOTYPE"): pops in top-centre, warm gradient, deep shadow. */
-export const KeywordLabel: React.FC<{ text: string; duration: number }> = ({ text, duration }) => {
+export const KeywordLabel: React.FC<{ text: string; sub?: string; duration: number }> = ({ text, sub, duration }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const s = spring({ frame: frame - 6, fps, config: POP });
@@ -23,9 +23,21 @@ export const KeywordLabel: React.FC<{ text: string; duration: number }> = ({ tex
         WebkitBackgroundClip: "text", backgroundClip: "text", color: "transparent",
         filter: "drop-shadow(0 6px 0 rgba(0,0,0,0.85)) drop-shadow(0 0 28px rgba(0,0,0,0.75))",
       }}>{text}</span>
+      {sub && (
+        /* the Telugu meaning under the English keyword (owner 2026-12-19) */
+        <div style={{ marginTop: 10, fontFamily: `${telugu}, ${inter}`, fontWeight: 700, fontSize: 46, color: "#fff",
+          textShadow: "0 3px 0 #000, 0 0 18px rgba(0,0,0,0.9)", opacity: interpolate(frame, [12, 22], [0, 1],
+            { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }}>{sub}</div>
+      )}
     </div>
   );
 };
+
+/** ThinkDeep's base: a tiny "REPRESENTATIONAL" tag top-right on AI pictures. */
+const RepTag: React.FC = () => (
+  <div style={{ position: "absolute", top: 34, right: 44, fontFamily: inter, fontWeight: 600, fontSize: 17,
+    letterSpacing: 3, color: "rgba(255,255,255,0.62)", textShadow: "0 1px 3px rgba(0,0,0,0.9)" }}>REPRESENTATIONAL</div>
+);
 
 /** Quote card: big yellow quote marks, the line rising in beside the speaker. */
 export const QuoteCard: React.FC<{ text: string; duration: number }> = ({ text, duration }) => {
@@ -91,7 +103,8 @@ export const Story: React.FC<{ shots: ShotT[]; duration: number }> = ({ shots, d
               )}
               <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.35) 0%, transparent 28%, transparent 70%, rgba(0,0,0,0.35) 100%)" }} />
               {sh.inset && <InsetCard src={sh.inset.src} duration={len} />  /* owner: no captions on real photos */}
-              {sh.label && <KeywordLabel text={sh.label} duration={len} />}
+              {sh.label && <KeywordLabel text={sh.label} sub={sh.labelSub} duration={len} />}
+              {sh.ai && !sh.punch && <RepTag />}
               {sh.quote && <QuoteCard text={sh.quote} duration={len} />}
             </AbsoluteFill>
           </Sequence>

@@ -17,6 +17,7 @@ PLAYLISTS = {
     "moral": ("షాకింగ్ నీతి కథలు | Shocking Moral Stories", "Old stories with twists, and the moral of each."),
     "culture": ("అద్భుత సంస్కృతులు | Hidden Cultures", "Little-known human cultures and customs."),
     "history": ("చరిత్ర రహస్యాలు | History Mysteries", "Wars, lost cities and mysteries of history, in Telugu."),
+    "heroes": ("వీరుల కథలు | Real Heroes & Operations", "India's real forces, heroes and operations, in Telugu."),
 }
 DEFAULT_COMMENT = ("ఈ కథలో మిమ్మల్ని ఎక్కువగా ఆశ్చర్యపరిచిన నిజం ఏది? 👇 కామెంట్‌లో చెప్పండి. "
                    "తర్వాత ఏ రహస్యం గురించి వీడియో చేయాలి?")

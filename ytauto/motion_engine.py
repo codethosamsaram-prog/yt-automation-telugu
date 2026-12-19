@@ -72,7 +72,8 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
         seed = 1000 + i * 10 + k
         if sh.get("footage"):   # a REAL video clip (owner 2026-12-19); none found = the shot's own photo below
             try:
-                real = footage.fetch(sh["footage"], sh.get("footage_pick"), FOOTAGE_USED)
+                real = footage.fetch(sh["footage"], sh.get("footage_pick"), FOOTAGE_USED,
+                                     hint=f"{b.get('visual', '')} {sh.get('search', '')}")
             except Exception as exc:  # noqa: BLE001 - footage must never break a render
                 real, errors = None, errors + [f"footage: {type(exc).__name__} {str(exc)[:80]}"]
             if real:
@@ -95,7 +96,7 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
             if secs < 1.5:          # broken/blank/too short (shared lab PC): don't trust it
                 mine = None
         if mine:
-            spec.update({"image": gpu_pull.first_frame(norm), "video": norm, "video_seconds": secs})
+            spec.update({"image": gpu_pull.first_frame(norm), "video": norm, "video_seconds": secs, "ai": True})
             ai_credits.append({"provider": "GPU clip worker (Wan)", "ai": True, "file": Path(norm).name,
                                "license": "AI-generated", "author": "", "source": ""})
             if sh.get("clip_from") == "photo":   # an animated archive photo: its author is still credited
@@ -121,6 +122,7 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
                 spec["sources"] = sh["sources"]
         elif got:
             spec["image"] = got["file"]
+            spec["ai"] = True        # a small "REPRESENTATIONAL" tag, like ThinkDeep (owner 2026-12-19 "their base")
             ai_credits.append({"provider": got["provider"], "ai": True, "file": Path(got["file"]).name,
                                "license": "AI-generated", "author": "", "source": ""})
             if sh.get("video"):  # hero clip: animate this exact image (same faces/places as the stills)
@@ -139,7 +141,7 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
                 spec["pick"] = b["pick"]
         else:
             continue
-        for f in ("label", "quote"):
+        for f in ("label", "quote", "label_te"):
             if sh.get(f) and not spec.get("search") and sh.get("clip_from") != "photo":  # owner 2026-11-30: no caption text on real photos
                 spec[f] = sh[f]
         if sh.get("inset"):
@@ -174,7 +176,7 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
             scenes.append({"type": "chapter", "background": "grid", "seconds": CHAPTER_SECONDS,
                            "chapter": {"number": b["chapter"], "title": board["chapters"][b["chapter"]]}})
         last_ch = b["chapter"]
-        base = {"narration": b["narration"], "reveal": b["reveal"]}
+        base = {"narration": b["narration"], "reveal": b["reveal"], "roman": b.get("narration_roman") or ""}
         if b.get("badge") or b.get("callout"):
             base["badge"] = (b.get("badge") or b["callout"])[:32]
         story = _story_shots(board, b, i, ai_credits, log) if b.get("shots") and not b.get("scene") else None

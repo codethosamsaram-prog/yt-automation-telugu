@@ -64,6 +64,8 @@ export const Shot = z.object({
   photo: Photo, // the AI scene (or archive fallback) with its own parallax planes and camera move
   from: z.number().int().nonnegative(), // frame offset inside the scene (cut lands on a word boundary)
   label: z.string().optional(), // BIG keyword, e.g. "PROTOTYPE"
+  labelSub: z.string().optional(), // its Telugu meaning, small under it (owner 2026-12-19)
+  ai: z.boolean().optional(), // AI picture: small "REPRESENTATIONAL" tag (ThinkDeep's base)
   quote: z.string().optional(),
   inset: z.object({ src: z.string(), label: z.string().optional() }).optional(), // real photo as evidence
   punch: z.number().min(1).max(1.3).optional(), // punch-in: hard cut to a tighter crop of the previous shot's picture
@@ -91,6 +93,8 @@ export const Scene = z.object({
   split: Split.optional(),
   checklist: Checklist.optional(),
   chapter: Chapter.optional(),
+  backdrop: z.string().optional(), // public/ path: picture behind a document/checklist card (no text on a blank screen)
+  roman: z.string().optional(), // the line in English letters, for RomanCaptions
 });
 
 export const DocumentaryProps = z.object({
@@ -105,6 +109,7 @@ export const DocumentaryProps = z.object({
   musicCues: z.array(z.object({ src: z.string(), scene: z.number().int().nonnegative() })).default([]), // place sound far under the voice (motion_engine._ambience)
   captionFont: z.string().default("Noto Sans Telugu"),
   captions: z.boolean().default(false), // ThinkDeep/LifeOrama burn in none: a cleaner cinematic frame
+  romanCaptions: z.boolean().default(false), // ThinkDeep 2026-12: the line in English letters on some beats
   scenes: z.array(Scene),
 });
 

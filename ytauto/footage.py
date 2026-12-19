@@ -52,11 +52,15 @@ def _get(url: str, stream: bool = False, timeout: int = 40, **kw) -> requests.Re
 
 
 BANNED = re.compile(r"japan|kyoto|china|chinese|pagoda|thailand|bangkok|nepal|tibet|bali|cambodia|angkor|vietnam|korea|"
-                    r"usa|america|europe|desert|saguaro|christmas|church|mosque", re.I)   # wrong-country b-roll (AVOID list)
+                    r"usa|america|europe|desert|saguaro|christmas|church|mosque|buddhis|buddha|monk|myanmar|sri ?lanka|"
+                    r"indonesia|malaysia|singapore|dubai|arab|egypt|mexico|peru|ital|france|spain|greece|turk|africa|"
+                    r"brazil|cambod|laos|bhutan", re.I)   # wrong-country b-roll (AVOID list)
 
 
 def _words(q: str) -> set[str]:
-    return {w for w in re.findall(r"[a-z]{3,}", q.lower()) if w not in STOP}
+    """The query's meaningful words; a query of only generic words ('india temple') keeps them all."""
+    allw = {w for w in re.findall(r"[a-z]{3,}", q.lower()) if w not in {"the", "and", "with"}}
+    return {w for w in allw if w not in STOP} or allw
 
 
 def _has(word: str, text: str) -> bool:
@@ -148,8 +152,43 @@ def candidates(query: str) -> list[dict]:
     return out
 
 
-def fetch(query: str, pick: int | None, used: set[str]) -> dict | None:
-    """{"file": 1920x1080 30 fps mp4 (<= 8 s, no audio), "seconds", credit fields} or None."""
+# owner 2026-12-19: "if exact real video is not available take some random related video of it". A word in the query
+# (or the line's English gloss) -> a broad Indian b-roll search that stock sites DO have.
+RELATED = [(r"temple|shrine|mandir|gudi|god|deity|puja|pooja", "india temple"), (r"lamp|diya|deepam|aarti", "diya lamp"),
+           (r"river|ganga|ganges|godavari|krishna", "india river"), (r"sea|coast|beach|ocean|ship|bay", "india beach"),
+           (r"mountain|himalaya|peak|snow|glacier", "himalaya"), (r"forest|jungle|tiger|adivasi|tribal", "india forest"),
+           (r"rain|monsoon|storm|flood|cloud", "india monsoon"), (r"village|farm|farmer|field|paddy", "india village"),
+           (r"fort|palace|king|raja|empire|army|war|battle", "rajasthan fort"), (r"market|bazaar|trade|money|gold", "india market"),
+           (r"city|hyderabad|delhi|mumbai|street|traffic", "india city"), (r"lake|pond|water", "india lake"),
+           (r"sun|sunrise|sunset|dawn|sky", "sunrise india"), (r"fire|flame|burn", "fire flames"),
+           (r"stone|rock|carving|sculpture|statue", "stone carving india")]
+
+
+def related_queries(query: str, hint: str = "") -> list[str]:
+    """The exact query first, then shorter versions of it (drop the leading place word), then broad related b-roll."""
+    words = query.split()
+    generic = STOP | {"lake", "river", "hill", "hills", "fort", "palace", "city", "village", "mountain", "forest", "sea",
+                      "beach", "cave", "caves", "tower", "wall", "garden", "statue", "ruins", "old", "ancient", "sun"}
+    specific = lambda q: {w for w in re.findall(r"[a-z]{3,}", q.lower())} - generic   # noqa: E731
+    out = [query] + [" ".join(words[k:]) for k in range(1, len(words)) if specific(" ".join(words[k:]))]
+    text = f"{query} {hint}".lower()
+    out += [q for pat, q in RELATED if re.search(pat, text)]
+    return list(dict.fromkeys(out))
+
+
+def fetch(query: str, pick: int | None, used: set[str], hint: str = "") -> dict | None:
+    """{"file": 1920x1080 30 fps mp4 (<= 8 s, no audio), "seconds", credit fields, "related": bool} or None.
+    No exact clip -> a related one (owner 2026-12-19); `hint` = the line's English gloss for picking the related kind."""
+    for n, q in enumerate(related_queries(query, hint)):
+        got = _fetch(q, pick if n == 0 else None, used)
+        if got:
+            if n:
+                print(f"[footage] no exact clip for {query!r}: related {q!r}", flush=True)
+            return {**got, "related": bool(n)}
+    return None
+
+
+def _fetch(query: str, pick: int | None, used: set[str]) -> dict | None:
     CACHE.mkdir(parents=True, exist_ok=True)
     key = hashlib.sha1(f"{query}|{pick or 1}".encode()).hexdigest()[:16]
     dst, meta_f = CACHE / f"{key}.mp4", CACHE / f"{key}.json"
@@ -169,7 +208,8 @@ def fetch(query: str, pick: int | None, used: set[str]) -> dict | None:
                 with raw.open("wb") as fh:
                     for chunk in r.iter_content(1 << 20):
                         fh.write(chunk)
-            start = 1.0 if c["seconds"] >= MIN_SECONDS + 2 else 0.0      # skip a shaky first second
+            # skip a shaky first second; a long film starts with titles/intro, so take its middle part
+            start = c["seconds"] * 0.3 if c["seconds"] > 40 else (1.0 if c["seconds"] >= MIN_SECONDS + 2 else 0.0)
             subprocess.run([settings.binary("ffmpeg"), "-loglevel", "error", "-y", "-ss", f"{start}", "-i", str(raw),
                             "-t", f"{MAX_SECONDS}", "-an", "-vf",
                             "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p",

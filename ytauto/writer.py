@@ -78,6 +78,9 @@ class Shot(BaseModel):
     footage_pick: int | None = Field(default=None, ge=1, le=20, description="Number from the footage list.")
     motion: Motion = "zoom_in"
     label: str = Field(default="", max_length=26, description="Optional BIG keyword on screen, 1-3 UPPERCASE words.")
+    label_te: str = Field(default="", max_length=30, description=(
+        "Optional Telugu meaning shown small under the English label (owner 2026-12-19: important words in English, "
+        "some with the Telugu meaning, some English only), e.g. label 'HIT LIST' + label_te 'చంపాల్సిన వాళ్ల జాబితా'."))
     quote: str = Field(default="", max_length=80, description="Optional on-screen quote card (a real, sourced quote).")
     inset: Inset | None = Field(default=None, description="Optional real archive photo that pops in as evidence.")
     video: bool = Field(default=False, description=(
@@ -102,7 +105,7 @@ class Shot(BaseModel):
         "Top-priority clip (with video: true): the 6-8 most important (hook, biggest reveals, ending). Only these "
         "are animated when the college GPU is offline."))
 
-    @field_validator("prompt", "label", "quote", "search", "negative")
+    @field_validator("prompt", "label", "label_te", "quote", "search", "negative")
     @classmethod
     def _squash(cls, v: str) -> str:
         return re.sub(r"\s+", " ", v).strip()
@@ -438,6 +441,46 @@ def spoken_problems(lines: list[str]) -> list[str]:
     punch = sum(1 for p in PUNCH if p in text)
     if len(lines) >= 40 and punch < 8:
         out.append(f"only {punch} spoken punch phrases: use 8-15 from research/SPOKEN_TELUGU.md rule 4")
+    out += ai_tells(lines)
+    return out
+
+
+def ai_tells(lines: list[str]) -> list[str]:
+    """Patterns that give a script away as machine-written (owner 2026-12-19: "so perfect that no one can find out it is
+    AI"; research/SPOKEN_TELUGU.md "Never sound like AI"): the same opener again and again, every line a '!' or '?',
+    pet words, and lines all the same length (people speak in short-long-short)."""
+    out: list[str] = []
+    n = len(lines)
+    if n < 40:
+        return out
+    firsts = [(ln.split() or [""])[0].strip(",.!?…") for ln in lines]
+    for w in set(firsts):
+        if w and firsts.count(w) / n > 0.12:
+            out.append(f"{firsts.count(w)} lines start with '{w}': vary the openers (AI tell)")
+    run = 1
+    for a, b in zip(firsts, firsts[1:]):
+        run = run + 1 if a and a == b else 1
+        if run == 3:
+            out.append(f"3 lines in a row start with '{a}' (AI tell)")
+            break
+    bang, ques = sum("!" in ln for ln in lines), sum("?" in ln for ln in lines)
+    if bang / n > 0.25:
+        out.append(f"'!' on {bang}/{n} lines: keep it for real shocks, at most 1 line in 4 (AI tell)")
+    if ques / n > 0.22:
+        out.append(f"'?' on {ques}/{n} lines: too many rhetorical questions (AI tell)")
+    text = " ".join(lines)
+    for w, cap in (("అసలు", 12), ("రహస్యం", 8), ("మీకు తెలుసా", 1), ("ఊహించండి", 2), ("ఈ వీడియో చివర్లో", 1),
+                   ("అద్భుతం", 4), ("నమ్మశక్యం", 1)):
+        if text.count(w) > cap:
+            out.append(f"'{w}' {text.count(w)} times (max {cap}): a pet word is an AI tell")
+    sents = [x for ln in lines for x in re.split(r"(?<!\.)[.!?](?!\.)", ln) if x.strip()]
+    lens = [len(x.split()) for x in sents]
+    mean = sum(lens) / len(lens)
+    sd = (sum((x - mean) ** 2 for x in lens) / len(lens)) ** 0.5
+    short = sum(x <= 5 for x in lens)
+    if sd < 2.2 or short < len(lens) * 0.08:
+        out.append(f"sentences all ~{mean:.0f} words (spread {sd:.1f}, {short} short ones): mix punches of 3-5 words "
+                   "('లెక్క తప్పింది.') with longer lines, the way people talk (AI tell)")
     return out
 
 

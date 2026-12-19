@@ -62,7 +62,7 @@ export const Checklist: React.FC<{ list: z.infer<typeof ChecklistS> }> = ({ list
   const card = spring({ frame, fps, config: { damping: 18, stiffness: 120 } });
   return (
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
-      <div style={{ minWidth: 960, maxWidth: 1500, marginBottom: 120, background: "rgba(12,14,18,0.92)", border: "1px solid rgba(255,255,255,0.08)", borderRadius: 18,
+      <div style={{ minWidth: 960, maxWidth: 1500, marginBottom: 120, background: "rgba(10,12,16,0.6)", backdropFilter: "blur(8px)", border: "1px solid rgba(255,255,255,0.12)", borderRadius: 18,
         padding: "60px 76px", transform: `translateY(${(1 - card) * 60}px)`, opacity: card, boxShadow: "0 40px 90px rgba(0,0,0,0.6)" }}>
         <div style={{ fontFamily: oswald, fontWeight: 700, fontSize: 76, color: C.badge, textTransform: "uppercase",
           letterSpacing: 2, marginBottom: 26 }}>{list.title}</div>
@@ -115,6 +115,36 @@ export const Captions: React.FC<{ words: z.infer<typeof Word>[] }> = ({ words })
   );
 };
 
+/** ThinkDeep's base (2026-12-19): the line in English letters at the bottom, the word being spoken on a yellow block.
+ *  The romanized line maps onto the Telugu word timings by position (same count = 1:1, else proportional). */
+export const RomanCaptions: React.FC<{ roman: string; words: z.infer<typeof Word>[] }> = ({ roman, words }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = frame / fps;
+  const rw = roman.replace(/\.\.\.|…/g, " ").split(/\s+/).filter(Boolean);
+  if (!words.length || !rw.length) return null;
+  const timed = rw.map((w, i) => ({ w, ...words[Math.min(words.length - 1, Math.floor((i * words.length) / rw.length))] }));
+  const chunks: typeof timed[] = [];
+  for (const w of timed) {
+    const cur = chunks[chunks.length - 1];
+    if (cur && cur.length < 4 && !/[.?!,]$/.test(cur[cur.length - 1].w)) cur.push(w);
+    else chunks.push([w]);
+  }
+  const k = chunks.findIndex((c, i) => t >= c[0].t && t < (chunks[i + 1]?.[0].t ?? c[c.length - 1].e + 0.4));
+  if (k < 0) return null;
+  const chunk = chunks[k];
+  const active = chunk.findIndex((w, i) => t >= w.t && t < (chunk[i + 1]?.t ?? w.e + 0.05));
+  return (
+    <div style={{ position: "absolute", bottom: 58, width: "100%", textAlign: "center", fontFamily: inter, fontWeight: 700,
+      fontSize: 50, color: "#fff", textShadow: "0 3px 0 #000, 0 0 16px rgba(0,0,0,0.9)" }}>
+      {chunk.map((w, i) => (
+        <span key={i} style={i === active ? { background: C.badge, color: C.ink, textShadow: "none", padding: "0 8px",
+          margin: "0 4px", borderRadius: 4 } : { margin: "0 8px" }}>{w.w.replace(/[.,!?]+$/, "")}</span>
+      ))}
+    </div>
+  );
+};
+
 /** Chapter break: big number, a yellow rule that draws on, the title rising in. ~2 s, no voice. */
 export const ChapterCard: React.FC<{ chapter: z.infer<typeof ChapterS>; duration: number }> = ({ chapter, duration }) => {
   const frame = useCurrentFrame();
@@ -129,17 +159,14 @@ export const ChapterCard: React.FC<{ chapter: z.infer<typeof ChapterS>; duration
         /* a glimpse of the chapter's first picture: blurred, dark, slowly pushing in (2026-12-19: plain black cards) */
         <AbsoluteFill style={{ overflow: "hidden" }}>
           <Img src={staticFile(chapter.preview)} style={{ width: "100%", height: "100%", objectFit: "cover",
-            transform: `scale(${push})`, filter: "blur(14px) brightness(0.32) saturate(0.8)" }} />
+            transform: `scale(${push})`, filter: "brightness(0.5) saturate(0.95)" }} />
           <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0) 30%, rgba(0,0,0,0.65) 100%)" }} />
         </AbsoluteFill>
       )}
-      <div style={{ fontFamily: oswald, fontWeight: 700, fontSize: 150, lineHeight: 1, color: "rgba(250,204,21,0.85)",
-        letterSpacing: 6, opacity: inn, transform: `translateY(${-210 + (1 - inn) * -30}px)`, position: "absolute",
-        textShadow: "0 6px 30px rgba(0,0,0,0.8)" }}>{String(chapter.number).padStart(2, "0")}</div>
-      {chapter.kicker && (
-        <div style={{ fontFamily: oswald, fontWeight: 600, fontSize: 38, letterSpacing: 10, color: C.badge,
-          opacity: inn, transform: `translateY(${(1 - inn) * 20}px)`, marginBottom: 18 }}>{chapter.kicker.toUpperCase()}</div>
-      )}
+      {/* ThinkDeep-style: a small "CHAPTER 01" pill over the chapter's own picture, then the title (2026-12-19) */}
+      <div style={{ fontFamily: oswald, fontWeight: 600, fontSize: 36, letterSpacing: 8, color: C.ink, background: C.badge,
+        padding: "4px 22px", borderRadius: 6, opacity: inn, transform: `translateY(${(1 - inn) * 20}px)`, marginBottom: 22 }}>
+        {(chapter.kicker || `CHAPTER ${String(chapter.number).padStart(2, "0")}`).toUpperCase()}</div>
       <div style={{ width: 520 * rule, height: 5, background: C.badge, borderRadius: 3, marginBottom: 30 }} />
       <div style={{ fontFamily: `${telugu}, ${oswald}`, fontWeight: 700, fontSize: 92, color: "#F8FAFC", textAlign: "center",
         maxWidth: 1500, opacity: inn, transform: `translateY(${(1 - inn) * 40}px)` }}>{chapter.title}</div>

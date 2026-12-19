@@ -108,7 +108,8 @@
   "timing": "edge",
   "whisper_model": "small",
   "min_match": 0.35,
-  "burn_in": false
+  "burn_in": false,
+  "roman": true
  },
  "audio": {
   "music_db": -19,

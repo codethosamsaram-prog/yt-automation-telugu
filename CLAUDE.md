@@ -143,6 +143,11 @@ top-level `"category"`: one of the ids below. Phase A's 5 topic ideas must span 
 | `moral` | Hidden moral stories that shock | Vikram-Betaal riddles (the swapped heads), Jataka and Panchatantra stories with dark twists, Puranic stories few know | name the source text; the twist is the hook; end with the moral in one line |
 | `culture` | Hidden human cultures & customs | Khasi living-root bridges + matrilineal families, Toda people of the Nilgiris, Mayan/Egyptian daily life, strange old Indian customs | respectful, never mocking; no gore; uncontacted tribes only from documented sources, no photos of them |
 | `history` | Wars, rise-and-fall, lost civilisations, mysteries | Longewala 1971, Roopkund lake, Vijayanagara's fall, Indus cities | as before |
+| `heroes` | Real forces, heroes & big operations, told because of TODAY's news (owner 2026-12-19: "suggest this kind of topics", after ThinkDeep's Greyhounds video, 144K views day 1) | Operation Cocoon (the STF that ended Veerappan, 2004), Operation Meghdoot (Siachen 1984), Operation Cactus (Maldives 1988), NSG's Operation Black Tornado (26/11), AP's OCTOPUS force, Kargil's Tololing | a NEWS PEG in beats 0-3 (an anniversary, a verdict, a new unit, a retirement, a recent event) = why now; a named hero with age/village/family facts at the centre; NO AI face of a real person (a role in uniform; their real photo only as an archive inset); "encounters" the other side disputes are said to be disputed; no gore, no glorifying killing; living people: public facts only |
+
+**Every category gets a "why now" when one exists** (owner 2026-12-19): an anniversary this week, a news story, a
+discovery, a court verdict, a film or series about it. Say it in beats 1-3 ("ఈ వారమే ..."). It's what made ThinkDeep's
+Greyhounds video feel urgent.
 
 **No multi-part videos (owner 2026-12-01) until the channel has reach:** every video is complete on its own; never
 "Part 1/2", never "to be continued". A big subject gets one tight 10+ min video, not a series.
@@ -303,6 +308,13 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   flatly, each legend hedged once, 8-15 punch phrases from its bank (లెక్క తప్పింది, కథ అడ్డం తిరిగింది, చుక్కలు
   చూపించారు...), spoken words instead of newspaper words, every big number followed by "అంటే..." in a picture the viewer
   knows. Open on a named person at an exact date/place/moment when the story has one. `ytauto/writer.py` warns on all of it.
+- **Nobody may be able to tell a machine wrote it (owner 2026-12-19).** `research/SPOKEN_TELUGU.md` "Never sound like
+  AI": vary line openers, '!' on at most 1 line in 4, rhetorical '?' on at most 1 in 5, no pet words (అసలు, రహస్యం,
+  మీకు తెలుసా), short 3-5-word punch sentences mixed with long ones, local comparisons (a Hyderabad bus, a ₹10 note,
+  a coconut). The writer warns on each (`ai_tells`). Then ask the council, in Telugu: `python -m ytauto.council
+  critique --board <board>` with the brief "mark every line that sounds translated, bookish or machine-written and
+  give the way a Telugu friend would say it"; take Gemini's Telugu fixes. Read the whole script aloud in your head as
+  a Hyderabad 25-year-old telling a friend: any line he wouldn't say, rewrite.
 - Numbers, years and acronyms: write them **phonetically in Telugu script** the way they're spoken
   (నైంటీన్ సిక్స్టీలలో, ఎస్ ఆర్ సెవెంటీ వన్, మాక్ త్రీ పాయింట్ టూ, ఎయిటీ ఫైవ్ థౌజండ్ అడుగులు). Digits and Latin
   acronyms are also auto-converted before TTS as a safety net (`ytauto/audio.py: normalize`), but phonetic text
@@ -357,7 +369,10 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   farmer", "diya lamp"). Use them for establishing shots of the REAL place, today's life around it, nature, weather and
   rituals: the moments where real beats AI. Never footage of a person the story is about, never another place passed
   off as this one (no Nepal/Japan temples for an Indian temple), never news channels' or YouTubers' footage. No
-  `label` on them (real media). Nothing found = the `search` photo, so it never breaks a render.
+  `label` on them (real media). **No exact clip = a RELATED real clip** (owner 2026-12-19 "take some random related
+  video"): shorter queries, then broad Indian b-roll matched to the line (temple, river, forest, monsoon, village,
+  fort, lamps, sunrise...; `footage.related_queries`). Nothing at all = the `search` photo, so it never breaks a render.
+  ThinkDeep's own real footage is a framed news clip over a blurred picture; ours plays full-screen.
 - **Shorts:** set top-level `"shorts": [{"from": <beat>, "to": <beat>, "title": "<Telugu hook | English>"}, ...]`, 2 of
   them, each 35-50 s of narration: a self-contained mini-story that opens on its own hook and whose last line loops back
   into its first line. They're cut from the finished video in the cloud (`ytauto/shorts.py`).
@@ -389,6 +404,14 @@ changing on screen every 2-3 s.
     SAY: the emotion, the moment, the place. Mix wide establishing, medium and close-up shots. For an object, try a
     showcase: `"SR-71 Blackbird on a glowing circular display platform in a dark studio, blue rim light"`.
   - `label`: a BIG 1-3 word UPPERCASE keyword (`"MACH 3.2"`, `"PROTOTYPE"`). Use it on 1 beat in 3, never two in a row.
+    **On-screen text (owner 2026-12-19): important words in ENGLISH, written ON the picture** (ThinkDeep: VANISHED,
+    HIT LIST: NO. 1, 60 COMMANDOS, ONE BOAT, 38 LIVES LOST, SHADNAGAR | TELANGANA). About half of them get
+    `label_te`, the Telugu meaning shown small under it (`"label": "HIT LIST", "label_te": "చంపాల్సిన వాళ్ల జాబితా"`);
+    the rest stay English only (names, places, numbers: `"K. S. VYAS"`, `"1984"`, `"24 WHEELS"`). Text never sits on a
+    blank screen: chapter cards show the chapter's own picture, document/checklist cards sit on the nearby picture
+    (`motion/pipeline/build.py`), and every AI picture carries a tiny "REPRESENTATIONAL" tag like ThinkDeep's. The
+    line in English letters (`narration_roman`) shows at the bottom on every 3rd beat and every reveal, the spoken
+    word on a yellow block (`config.json` captions.roman), so write `narration_roman` cleanly: it is on screen now.
   - `quote`: an on-screen quote card. Use only a real, sourced quote.
   - `inset`: `{"search": "Francis Gary Powers", "pick": 2, "label": "REAL PHOTO, 1960"}`, a real archive photo that
     pops in as evidence over the AI scene. Use one every 4-6 beats for the key real people, documents and objects. Pick it

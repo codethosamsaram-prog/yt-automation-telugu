@@ -237,6 +237,10 @@ def _story(raw: dict, words: list[dict], frames: int, t_in: int, base: Path, use
         for f in ("label", "quote"):
             if spec.get(f):
                 shot[f] = spec[f]
+        if spec.get("label") and spec.get("label_te"):
+            shot["labelSub"] = spec["label_te"]       # Telugu meaning under the English keyword (owner 2026-12-19)
+        if spec.get("ai"):
+            shot["ai"] = True
         if spec.get("inset"):
             ins = spec["inset"]
             try:  # evidence is a bonus: a missing archive photo must not stop the render
@@ -404,7 +408,17 @@ def build(script_path: Path) -> Path:
         scenes.append(s)
         print(f"[scene] {s['id']} {s['type']}: {s['durationInFrames'] / FPS:.1f}s")
     (RUN / "credits.json").write_text(json.dumps(credits, ensure_ascii=False, indent=1), encoding="utf-8")
-    # chapter cards preview the chapter: its first picture, blurred and dark, behind the title (Overlays.ChapterCard)
+    # no text on a blank screen (owner 2026-12-19, like ThinkDeep's news cards): document and checklist scenes sit on
+    # the nearest story picture (dimmed), not on a grid/desk; chapter cards show their chapter's first picture.
+    def _pic(sc: dict) -> str | None:
+        return ((sc.get("shots") or [{}])[0].get("photo") or sc.get("photo") or {}).get("src")
+    for i, sc in enumerate(scenes):
+        if sc.get("type") in ("document", "checklist"):
+            near = [scenes[j] for j in (i - 1, i + 1, i - 2, i + 2) if 0 <= j < len(scenes)]
+            src = next((_pic(n) for n in near if n.get("type") in ("story", "photo") and _pic(n)), None)
+            if src:
+                sc["backdrop"] = src
+    # chapter cards preview the chapter: its first picture behind the title (Overlays.ChapterCard)
     for i, sc in enumerate(scenes):
         if sc.get("type") == "chapter" and sc.get("chapter"):
             for nxt in scenes[i + 1:i + 3]:
@@ -426,7 +440,10 @@ def build(script_path: Path) -> Path:
              "musicDuck": script.get("musicDuck", 0.45),
              "sfxVolume": script.get("sfxVolume", 0.4), "ambienceVolume": script.get("ambienceVolume", 0.03),
              "captionFont": "Noto Sans Telugu",
-             "captions": bool(script.get("captions", settings.CFG.get("captions", {}).get("burn_in", False))), "scenes": scenes}
+             "captions": bool(script.get("captions", settings.CFG.get("captions", {}).get("burn_in", False))),
+             # ThinkDeep's base (2026-12-19): the line in English letters at the bottom on some beats, the spoken
+             # word highlighted (Overlays.RomanCaptions)
+             "romanCaptions": bool(settings.CFG.get("captions", {}).get("roman", True)), "scenes": scenes}
     if not props["music"]:
         props.pop("music")
     out = RUN / "props.json"

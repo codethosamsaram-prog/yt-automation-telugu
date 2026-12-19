@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, Img, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
 import { DocumentaryPropsT, SceneT } from "./schema";
 import { sceneStarts, sfxCues, totalFrames, transitionOf } from "./timeline";
@@ -9,11 +9,11 @@ import { ParallaxPhoto } from "./components/ParallaxPhoto";
 import { DocumentHighlight } from "./components/DocumentHighlight";
 import { RouteMap } from "./components/RouteMap";
 import { Story } from "./components/Story";
-import { AnchorBadge, Captions, ChapterCard, Checklist, SplitCompare } from "./components/Overlays";
+import { AnchorBadge, Captions, ChapterCard, Checklist, RomanCaptions, SplitCompare } from "./components/Overlays";
 import { ArcCtx } from "./components/arc";
 
 /** Layers A (surface) -> B (hero media) -> C (vector telemetry) -> D (anchor badge) + captions. */
-const SceneView: React.FC<{ scene: SceneT; index: number; captions: boolean }> = ({ scene, index, captions }) => {
+const SceneView: React.FC<{ scene: SceneT; index: number; captions: boolean; roman: boolean }> = ({ scene, index, captions, roman }) => {
   const d = scene.durationInFrames;
   const frame = useCurrentFrame();
   const still = scene.type !== "story" && scene.type !== "photo";
@@ -26,7 +26,15 @@ const SceneView: React.FC<{ scene: SceneT; index: number; captions: boolean }> =
       {/* QA b_motion (2026-12-16): graphic scenes held a still frame > 2 s after their build-in. A slow camera push
           (0 -> 6 % zoom + drift) over the whole scene keeps every frame moving; story/photo scenes move on their own. */}
       <AbsoluteFill style={{ transform: still ? `scale(${push}) translate(${dx}px, ${dy}px)` : undefined }}>
-        <Background kind={scene.type === "map" || scene.type === "story" || scene.photo?.frame === "full" ? "none" : scene.background} seed={index + 3} />
+        {scene.backdrop ? (
+          /* no text on a blank screen (owner 2026-12-19): the card sits on the story's own picture */
+          <AbsoluteFill style={{ overflow: "hidden" }}>
+            <Img src={staticFile(scene.backdrop)} style={{ width: "100%", height: "100%", objectFit: "cover",
+              filter: "brightness(0.42) saturate(0.9)" }} />
+          </AbsoluteFill>
+        ) : (
+          <Background kind={scene.type === "map" || scene.type === "story" || scene.photo?.frame === "full" ? "none" : scene.background} seed={index + 3} />
+        )}
         {scene.type === "story" && scene.shots && <Story shots={scene.shots} duration={d} />}
         {scene.type === "photo" && scene.photo && <ParallaxPhoto photo={scene.photo} duration={d} />}
         {scene.type === "document" && scene.document && <DocumentHighlight doc={scene.document} duration={d} />}
@@ -38,6 +46,9 @@ const SceneView: React.FC<{ scene: SceneT; index: number; captions: boolean }> =
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(0,0,0,0.55) 100%)" }} />
       {scene.badge && scene.type !== "story" && scene.type !== "photo" && <AnchorBadge text={scene.badge} duration={d} />}
       {captions && <Captions words={scene.words} />}
+      {/* ThinkDeep shows the English-letter line on some beats, not all: every 3rd story/photo beat + every reveal */}
+      {!captions && roman && scene.roman && (scene.type === "story" || scene.type === "photo") && (scene.reveal || index % 3 === 0)
+        && <RomanCaptions roman={scene.roman} words={scene.words} />}
     </AbsoluteFill>
     </ArcCtx.Provider>
   );
@@ -99,7 +110,7 @@ export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
             <React.Fragment key={s.id}>
               {tr > 0 && <TransitionSeries.Transition presentation={presentationFor(s.transitionIn)} timing={linearTiming({ durationInFrames: tr })} />}
               <TransitionSeries.Sequence durationInFrames={s.durationInFrames}>
-                <SceneView scene={s} index={i} captions={props.captions} />
+                <SceneView scene={s} index={i} captions={props.captions} roman={props.romanCaptions} />
               </TransitionSeries.Sequence>
             </React.Fragment>
           );
