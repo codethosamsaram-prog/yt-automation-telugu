@@ -85,3 +85,15 @@
 {"t": "2026-12-19T05:15:39+00:00", "action": "started", "kernel": "ytauto-clip-worker", "why": "12 clips pending"}
 {"t": "2026-12-19T05:20:53+00:00", "action": "deleted", "kernel": "ytauto-clip-worker", "why": "queued 5 min (> 5) - pushing a fresh one"}
 {"t": "2026-12-19T05:21:07+00:00", "action": "started", "kernel": "ytauto-clip-worker", "why": "12 clips pending"}
+{"t": "2026-12-19T05:43:54+00:00", "action": "deleted", "kernel": "ytauto-clip-worker", "why": "queued 23 min (> 5) - pushing a fresh one"}
+{"t": "2026-12-19T05:44:09+00:00", "action": "started", "kernel": "ytauto-clip-worker", "why": "12 clips pending"}
+{"t": "2026-12-19T05:49:24+00:00", "action": "deleted", "kernel": "ytauto-clip-worker", "why": "queued 5 min (> 5) - pushing a fresh one"}
+{"t": "2026-12-19T05:49:39+00:00", "action": "started", "kernel": "ytauto-clip-worker", "why": "12 clips pending"}
+{"t": "2026-12-19T05:54:54+00:00", "action": "deleted", "kernel": "ytauto-clip-worker", "why": "queued 5 min (> 5) - pushing a fresh one"}
+{"t": "2026-12-19T05:55:09+00:00", "action": "started", "kernel": "ytauto-clip-worker", "why": "12 clips pending"}
+{"t": "2026-12-19T06:00:24+00:00", "action": "deleted", "kernel": "ytauto-clip-worker", "why": "queued 5 min (> 5) - pushing a fresh one"}
+{"t": "2026-12-19T06:00:41+00:00", "action": "started", "kernel": "ytauto-clip-worker", "why": "12 clips pending"}
+{"t": "2026-12-19T06:05:56+00:00", "action": "deleted", "kernel": "ytauto-clip-worker", "why": "queued 5 min (> 5) - pushing a fresh one"}
+{"t": "2026-12-19T06:06:11+00:00", "action": "started", "kernel": "ytauto-clip-worker", "why": "12 clips pending"}
+{"t": "2026-12-19T06:11:26+00:00", "action": "deleted", "kernel": "ytauto-clip-worker", "why": "queued 5 min (> 5) - pushing a fresh one"}
+{"t": "2026-12-19T06:11:41+00:00", "action": "started", "kernel": "ytauto-clip-worker", "why": "12 clips pending"}
