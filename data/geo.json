@@ -366,5 +366,68 @@
     "name": "City of London, Greater London, England, United Kingdom"
    }
   ]
+ },
+ "Paithan, Chhatrapati Sambhajinagar, Maharashtra|in": {
+  "lonlat": [
+   75.4303,
+   19.5836
+  ],
+  "name": "Paithan, Chhatrapati Sambhajinagar District, Maharashtra, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     75.3868,
+     19.4734
+    ],
+    "name": "Paithan, Chhatrapati Sambhajinagar District, Maharashtra, 431107, India"
+   }
+  ]
+ },
+ "Srinagar, Jammu and Kashmir|in": {
+  "lonlat": [
+   74.8204,
+   34.0747
+  ],
+  "name": "Srinagar, Srinagar (South), Srinagar, Jammu and Kashmir, 190008, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     74.9659,
+     34.1179
+    ],
+    "name": "Srinagar, Jammu and Kashmir, India"
+   },
+   {
+    "lonlat": [
+     74.8831,
+     34.1879
+    ],
+    "name": "Srinagar (North), Srinagar, Jammu and Kashmir, 191123, India"
+   }
+  ]
+ },
+ "Ujjain, Madhya Pradesh|in": {
+  "lonlat": [
+   75.7717,
+   23.1885
+  ],
+  "name": "Ujjain, Ujjain NagarTahsil, Ujjain, Madhya Pradesh, 456001, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     75.6263,
+     23.2933
+    ],
+    "name": "Ujjain, Madhya Pradesh, India"
+   }
+  ]
+ },
+ "Rajamahendravaram, Andhra Pradesh|in": {
+  "lonlat": [
+   81.7805,
+   17.005
+  ],
+  "name": "Rajamahendravaram, Rajamahendravaram Urban Mandal, East Godavari, Andhra Pradesh, 533101, India",
+  "alternatives": []
  }
 }
