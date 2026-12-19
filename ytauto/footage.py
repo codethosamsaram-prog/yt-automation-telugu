@@ -24,20 +24,28 @@ import requests
 from . import settings
 
 CACHE = settings.ROOT / "cache" / "footage"
-UA = {"User-Agent": "ytauto-footage/1.0 (documentary b-roll; Wikimedia API etiquette)"}
+UA = {"User-Agent": settings.USER_AGENT}   # Wikimedia answers 429 to an unknown agent on GitHub's runners (2026-12-19)
 MAX_SECONDS = 8.0          # one shot is 2.5-4 s; keep a little slack for slow beats
 MIN_SECONDS = 4.0
 STOP = {"the", "and", "of", "in", "at", "temple", "india", "indian", "a", "with", "evening", "morning", "night"}
 
 
-def _get(url: str, **kw) -> requests.Response:
-    for k in range(3):
+def _get(url: str, stream: bool = False, timeout: int = 40, **kw) -> requests.Response:
+    """GET with 4 tries; a 429 waits for its Retry-After (max 30 s)."""
+    headers = {**UA, **kw.pop("headers", {})}
+    for k in range(4):
         try:
-            r = requests.get(url, timeout=40, headers={**UA, **kw.pop("headers", {})}, **kw)
+            r = requests.get(url, timeout=timeout, headers=headers, stream=stream, **kw)
+            if r.status_code == 429 and k < 3:
+                wait = r.headers.get("Retry-After", "")
+                time.sleep(min(30, int(wait) if wait.isdigit() else 5 * 2 ** k))
+                continue
             r.raise_for_status()
             return r
-        except Exception:  # noqa: BLE001 - network / rate limit: back off
-            if k == 2:
+        except requests.HTTPError:
+            raise
+        except Exception:  # noqa: BLE001 - network: back off
+            if k == 3:
                 raise
             time.sleep(2 * 2 ** k)
     raise RuntimeError("unreachable")
@@ -151,8 +159,7 @@ def fetch(query: str, pick: int | None, used: set[str]) -> dict | None:
     for c in order[:3]:
         raw = CACHE / f"{key}.src"
         try:
-            with requests.get(c["url"], timeout=180, stream=True, headers=UA) as r:
-                r.raise_for_status()
+            with _get(c["url"], stream=True, timeout=180) as r:
                 with raw.open("wb") as fh:
                     for chunk in r.iter_content(1 << 20):
                         fh.write(chunk)
