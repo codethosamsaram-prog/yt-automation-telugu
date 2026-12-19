@@ -153,6 +153,7 @@ def check(dry: bool = False) -> int:
         elif st == "queued" and age > 60:
             _delete(slug, f"test kernel queued {age:.0f} min", dry)
 
+    state["pending"] = pending   # kaggledoctor.yml chains the next run while clips wait (GitHub's cron runs every 3-5 h)
     if not dry:
         STATE.parent.mkdir(parents=True, exist_ok=True)
         STATE.write_text(json.dumps(state, indent=1))

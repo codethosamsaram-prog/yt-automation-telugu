@@ -15,7 +15,7 @@ concurrency: { group: kaggle-clips, cancel-in-progress: false }
 jobs:
   check:
     runs-on: ubuntu-latest
-    permissions: { contents: write, actions: read }
+    permissions: { contents: write, actions: write }
     env:
       GPU_SECRET: ${{ secrets.GPU_SECRET }}
       CLIP_GH_TOKEN: ${{ github.token }}
@@ -26,6 +26,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       PYTHONIOENCODING: utf-8
     steps:
+      - run: echo "T0=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
@@ -44,3 +45,19 @@ jobs:
             [ -e "$f" ] && git add "$f"     # a missing file (clip_sync.json before the first sync) must not fail the step
           done
           git commit -qm "chore(kaggle): doctor" && git pull -q --rebase && git push -q || true
+      # 2026-12-19: GitHub runs the "every 30 min" cron only every 3-5 h, so a queued Kaggle worker sat for hours.
+      # While clips are pending, start the next doctor run ourselves (workflow_dispatch by github.token is allowed),
+      # at least 25 min after this run began; skip if a doctor/kaggle-clips run is already waiting.
+      - name: Chain the next doctor run while clips are pending
+        if: always() && github.event.inputs.dry_run != 'true'
+        run: |
+          p=$(jq -r '.pending // 0' data/kaggle_doctor.json 2>/dev/null || echo 0)
+          [ "${p:-0}" -gt 0 ] || { echo "no clips pending: no chain"; exit 0; }
+          left=$(( T0 + 25*60 - $(date +%s) )); if [ "$left" -gt 0 ]; then sleep "$left"; fi
+          waiting=0
+          for wf in kaggledoctor.yml kaggleclips.yml; do
+            n=$(gh run list -w "$wf" -L 10 --json status --jq '[.[]|select(.status=="queued" or .status=="pending" or .status=="waiting")]|length')
+            waiting=$(( waiting + n ))
+          done
+          [ "$waiting" = "0" ] || { echo "a run is already waiting: no chain"; exit 0; }
+          gh workflow run kaggledoctor.yml && echo "chained the next doctor run ($p clips pending)"
