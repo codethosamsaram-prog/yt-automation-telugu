@@ -23,6 +23,7 @@ jobs:
       KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_TOKEN }}
       GH_TOKEN: ${{ github.token }}
     steps:
+      - run: echo "T0=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
       - id: p
         run: |
@@ -71,3 +72,15 @@ jobs:
               break
             fi
           done
+
+      # 2026-12-19: GitHub runs these crons only every 3-5 h, so a held board (e.g. Ramappa's not_before 13:00 IST) could
+      # start hours late. While a board is held, start the next check ourselves (workflow_dispatch by github.token is
+      # allowed), at least 25 min after this run began; skip if a pending-render run is already waiting.
+      - name: Chain the next check while boards are held
+        if: always()
+        run: |
+          { ls data/pending_clips/*.json >/dev/null 2>&1 || [ -f data/pending_render.json ]; } || { echo "nothing held: no chain"; exit 0; }
+          left=$(( T0 + 25*60 - $(date +%s) )); if [ "$left" -gt 0 ]; then sleep "$left"; fi
+          n=$(gh run list -w pendingrender.yml -L 10 --json status --jq '[.[]|select(.status=="queued" or .status=="pending" or .status=="waiting")]|length')
+          [ "$n" = "0" ] || { echo "a check is already waiting: no chain"; exit 0; }
+          gh workflow run pendingrender.yml && echo "chained the next pending-render check"
