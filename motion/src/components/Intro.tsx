@@ -69,8 +69,8 @@ const Sting: React.FC<{ logo: string; len: number }> = ({ logo, len }) => {
           <Img src={staticFile(logo)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
           {/* light sweep across the emblem */}
           <div style={{ position: "absolute", inset: 0,
-            background: "linear-gradient(105deg, transparent 40%, rgba(255,240,200,0.55) 50%, transparent 60%)",
-            transform: `translateX(${sweep * size}px)`, mixBlendMode: "screen" }} />
+            background: "linear-gradient(105deg, transparent 35%, rgba(255,244,214,0.0) 38%, rgba(255,244,214,0.75) 50%, rgba(255,244,214,0.0) 62%, transparent 65%)",
+            transform: `translateX(${sweep * size}px)` }} />
         </div>
       </AbsoluteFill>
     </AbsoluteFill>
