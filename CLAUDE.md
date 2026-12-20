@@ -171,8 +171,8 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
    logs/history.json with a video_id never gets new clips: a re-render posts only its made clips (`gpu_pull.publish`)
    and the clips gate never holds it (`clip_status.gate`, `runlog.already_made`). Improve old videos with EDITING only.
    **Modal (owner 2026-12-18, his own $30/month free credit):** `.github/workflows/modalclips.yml` makes pending clips
-   every 2 h on a Modal L40S (`gpu_worker/modal_clips.py`, ~97 s and ~Rs 5.5 a clip), ONLY for boards that are due (dated
-   boards waiting to render; queued scripts wait for the free Kaggle worker). It STOPS at $10 a month
+   every 2 h on a Modal L40S (`gpu_worker/modal_clips.py`, ~97 s and ~Rs 5.5 a clip), for boards that are due (dated
+   boards waiting to render) plus the NEXT queued script (owner 2026-12-20: never wait on Kaggle). It STOPS at $10 a month
    (`data/modal_ledger.json`, owner 2026-12-18 evening: "after 10 dollars take my permission"): never raise that without
    the owner's explicit yes; his Modal usage limit is $30 with a $0.10 spend limit.
 3b. **Shorts-first growth** (owner 2026-12-16): write 4 `shorts` per board (missing ones are auto-cut around reveals);
