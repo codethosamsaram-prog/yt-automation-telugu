@@ -95,7 +95,9 @@ export const Story: React.FC<{ shots: ShotT[]; duration: number }> = ({ shots, d
             <AbsoluteFill style={{ opacity: fadeIn }}>
               {sh.punch ? (
                 /* punch-in (build._punch_ins): same picture, hard cut, tighter crop framed a little above centre */
-                <AbsoluteFill style={{ transform: `scale(${sh.punch})`, transformOrigin: "50% 42%" }}>
+                <AbsoluteFill style={{ transform: `scale(${sh.punch})`,
+                  // tighter on the subject (pipeline/saliency.py), else a little above centre
+                  transformOrigin: sh.photo.focus ? `${sh.photo.focus[0] * 100}% ${sh.photo.focus[1] * 100}%` : "50% 42%" }}>
                   <ParallaxPhoto photo={sh.photo} duration={len} />
                 </AbsoluteFill>
               ) : (
