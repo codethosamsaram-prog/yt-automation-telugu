@@ -1,176 +1,201 @@
 {
   "date": "20261220",
-  "started": "2026-12-20T21:30:09+05:30",
+  "started": "2026-12-20T23:11:31+05:30",
   "events": [
     {
-      "t": "2026-12-20T21:30:09+05:30",
+      "t": "2026-12-20T23:11:45+05:30",
       "step": "enhance",
       "msg": "evidence scenes: +8 documents from the claims table (critic T8): b102, b38, b132, b72, b96, b108, b43, b84"
     },
     {
-      "t": "2026-12-20T21:32:42+05:30",
+      "t": "2026-12-20T23:11:46+05:30",
       "step": "enhance",
-      "msg": "footage: +6 real video shots (had 0, want 6): b15 'himalaya', b42 'diya lamp', b99 'himalaya', b121 'Lucknow', b2 'himalaya', b9 'himalaya'"
+      "msg": "real photos: +24 second shots (wanted 76, 88 relevant Commons photos): b46, b101, b33, b44, b92, b3, b133, b53, b104, b39, b29, b20, b108, b82, b16, b68, b6, b122, b136, b87, b1, b41, b64, b70"
     },
     {
-      "t": "2026-12-20T21:32:42+05:30",
+      "t": "2026-12-20T23:14:20+05:30",
+      "step": "enhance",
+      "msg": "footage: +8 real video shots (had 2, want 10): b29 'Konark Sun Temple', b92 'india beach', b3 'india beach', b16 'Konark Sun Temple', b20 'Konark Sun Temple', b33 'Konark Sun Temple', b39 'india monsoon', b44 'india monsoon'"
+    },
+    {
+      "t": "2026-12-20T23:14:20+05:30",
       "step": "validate",
-      "msg": "141 beats, 1300 words, visuals {'ai_video': 0, 'ai_image': 141, 'stock_video': 0}"
+      "msg": "137 beats, 1409 words, visuals {'ai_video': 0, 'ai_image': 137, 'stock_video': 0}"
     },
     {
-      "t": "2026-12-20T21:32:42+05:30",
+      "t": "2026-12-20T23:14:20+05:30",
       "step": "validate",
       "msg": "warning: beat 38: 10 beats in a row without a graphic scene (map/document/checklist/split); add one every 5-9 beats"
     },
     {
-      "t": "2026-12-20T21:32:42+05:30",
+      "t": "2026-12-20T23:14:20+05:30",
       "step": "validate",
-      "msg": "warning: '...' on 96/141 beats: keep it for reveals and turns, at most 1 beat in 3 (research/SPOKEN_TELUGU.md rule 1)"
+      "msg": "warning: beat 22: a 14-word sentence; keep sentences to 7-11 words"
     },
     {
-      "t": "2026-12-20T21:32:42+05:30",
+      "t": "2026-12-20T23:14:20+05:30",
       "step": "validate",
-      "msg": "warning: bookish words, say them the spoken way: సుమారు -> దాదాపు"
+      "msg": "warning: beat 46: a 14-word sentence; keep sentences to 7-11 words"
     },
     {
-      "t": "2026-12-20T21:32:42+05:30",
+      "t": "2026-12-20T23:14:20+05:30",
       "step": "validate",
-      "msg": "warning: only 0 spoken punch phrases: use 8-15 from research/SPOKEN_TELUGU.md rule 4"
+      "msg": "warning: beat 54: a 14-word sentence; keep sentences to 7-11 words"
     },
     {
-      "t": "2026-12-20T21:32:42+05:30",
+      "t": "2026-12-20T23:14:20+05:30",
       "step": "validate",
-      "msg": "warning: 19 labels in Telugu script (5,000 మీ+, డీఎన్ఏ, నందాదేవి...): write the label in ENGLISH and put the Telugu in label_te"
+      "msg": "warning: beat 89: a 14-word sentence; keep sentences to 7-11 words"
     },
     {
-      "t": "2026-12-20T21:32:43+05:30",
+      "t": "2026-12-20T23:14:20+05:30",
+      "step": "validate",
+      "msg": "warning: beat 99: a 15-word sentence; keep sentences to 7-11 words"
+    },
+    {
+      "t": "2026-12-20T23:14:20+05:30",
+      "step": "validate",
+      "msg": "warning: 14 hedges (అంటారు/చెబుతారు): state proven facts flatly, hedge each legend once (rule 2)"
+    },
+    {
+      "t": "2026-12-20T23:14:20+05:30",
+      "step": "validate",
+      "msg": "warning: thinned 3 on-screen labels (target: 25-35% of story beats, never two beats in a row)"
+    },
+    {
+      "t": "2026-12-20T23:14:20+05:30",
+      "step": "validate",
+      "msg": "warning: 2/119 shots are real photos; aim for 40-50% real, rest AI scenes"
+    },
+    {
+      "t": "2026-12-20T23:16:49+05:30",
       "step": "clips",
       "msg": "uploaded 0 first-frame images for image+text clips"
     },
     {
-      "t": "2026-12-20T21:32:44+05:30",
+      "t": "2026-12-20T23:16:51+05:30",
       "step": "clips",
-      "msg": "posted 5 clip jobs for the college GPU (board 2026-12-19)"
+      "msg": "posted 10 clip jobs for the college GPU (board konark)"
     },
     {
-      "t": "2026-12-20T21:32:45+05:30",
+      "t": "2026-12-20T23:16:52+05:30",
       "step": "clips",
-      "msg": "college GPU: 5/5 clips ready after 0 min"
+      "msg": "college GPU: 10/10 clips ready after 0 min"
     },
     {
-      "t": "2026-12-20T21:32:45+05:30",
+      "t": "2026-12-20T23:16:52+05:30",
       "step": "clips",
-      "msg": "college GPU delivered 5/5 clips"
+      "msg": "college GPU delivered 10/10 clips"
     },
     {
-      "t": "2026-12-20T21:35:11+05:30",
+      "t": "2026-12-20T23:18:02+05:30",
+      "step": "scenes",
+      "msg": "beat 29: no footage for 'Konark Sun Temple': photo instead"
+    },
+    {
+      "t": "2026-12-20T23:20:28+05:30",
       "step": "voice",
-      "msg": "narrator takes for 141/141 beats"
+      "msg": "narrator takes for 137/137 beats"
     },
     {
-      "t": "2026-12-20T21:35:11+05:30",
+      "t": "2026-12-20T23:20:28+05:30",
       "step": "motion",
-      "msg": "146 scenes: story=120, photo=0, map=2, document=14, checklist=3, split=2, chapter=5; AI shots {'generated': 0, 'cached': 230, 'failed': 0, 'providers': {}}; hero clips {'made': 5, 'cached': 0, 'failed': 0, 'by': {}}"
+      "msg": "143 scenes: story=117, photo=0, map=2, document=5, checklist=13, split=0, chapter=6; AI shots {'generated': 45, 'cached': 169, 'failed': 0, 'providers': {'cf#2': 45, 'cf-flux2-klein': 45}}; hero clips {'made': 10, 'cached': 0, 'failed': 0, 'by': {}}"
     },
     {
-      "t": "2026-12-20T21:35:11+05:30",
-      "step": "motion",
-      "msg": "opening shot echoes the thumbnail: label 'గ్రీకులు?!'"
-    },
-    {
-      "t": "2026-12-20T21:35:11+05:30",
+      "t": "2026-12-20T23:20:28+05:30",
       "step": "music",
       "msg": "warm_mystery_piano (warm_mystery_piano.wav), volume 0.14, duck 0.45"
     },
     {
-      "t": "2026-12-20T21:35:11+05:30",
+      "t": "2026-12-20T23:20:28+05:30",
       "step": "music",
-      "msg": "acts: warm_mystery_piano@scene0 -> pleasant_storytelling@scene43 -> dark_tension@scene102 -> warm_mystery_piano@scene125"
+      "msg": "acts: krishna_flute@scene0 -> warm_mystery_piano@scene57 -> dark_tension@scene96 -> krishna_flute@scene123"
     },
     {
-      "t": "2026-12-20T22:45:18+05:30",
+      "t": "2026-12-21T00:03:21+05:30",
       "step": "render",
-      "msg": "motion engine: 146 scenes, 255.4 MB, 125 archive credits, 126 AI images"
+      "msg": "motion engine: 143 scenes, 235.2 MB, 23 archive credits, 126 AI images"
     },
     {
-      "t": "2026-12-20T22:46:29+05:30",
+      "t": "2026-12-21T00:04:59+05:30",
       "step": "thumbnail",
-      "msg": "mystery detail found at 0.52,0.70: circled"
+      "msg": "thumbnail.jpg 282 KB, text 'ఓడల్ని లాగిన / గుడి?!' (red, bottom)"
     },
     {
-      "t": "2026-12-20T22:46:37+05:30",
+      "t": "2026-12-21T00:07:04+05:30",
       "step": "thumbnail",
-      "msg": "thumbnail.jpg 458 KB, text 'రూప్‌కుండ్ సరస్సులో / గ్రీకులు?!' (red, top)"
+      "msg": "mystery detail found at 0.49,0.44: circled"
     },
     {
-      "t": "2026-12-20T22:47:19+05:30",
-      "step": "thumbnail",
-      "msg": "thumb_b.jpg 415 KB, text 'వెయ్యేళ్ళ తేడా / ఒకే సరస్సు?!' (yellow, bottom)"
-    },
-    {
-      "t": "2026-12-20T22:47:53+05:30",
+      "t": "2026-12-21T00:07:16+05:30",
       "step": "thumbnail",
       "msg": "mystery detail found at 0.51,0.36: circled"
     },
     {
-      "t": "2026-12-20T22:48:05+05:30",
+      "t": "2026-12-21T00:07:55+05:30",
       "step": "thumbnail",
-      "msg": "thumb_c.jpg 368 KB, text '800 మంది / ఎవరు?!' (red, bottom)"
+      "msg": "mystery detail found at 0.51,0.47: circled"
     },
     {
-      "t": "2026-12-20T22:48:50+05:30",
+      "t": "2026-12-21T00:08:08+05:30",
+      "step": "thumbnail",
+      "msg": "thumb_c.jpg 474 KB, text '120 ఏళ్లుగా / లోపల ఇసుక!' (red, bottom)"
+    },
+    {
+      "t": "2026-12-21T00:08:53+05:30",
       "step": "verify",
-      "msg": "ok: 697.45s, 255.4 MB, mean -16.7 dB",
+      "msg": "ok: 700.44s, 235.2 MB, mean -16.6 dB",
       "report": {
-        "duration": 697.45,
-        "size_mb": 255.4,
+        "duration": 700.44,
+        "size_mb": 235.2,
         "video": {
           "codec_name": "h264",
           "codec_type": "video",
           "width": 1920,
           "height": 1080,
           "r_frame_rate": "30/1",
-          "bit_rate": "2729396"
+          "bit_rate": "2486568"
         },
         "audio": {
           "codec_name": "aac",
           "codec_type": "audio",
           "sample_rate": "48000",
           "r_frame_rate": "0/0",
-          "bit_rate": "191631"
+          "bit_rate": "191337"
         },
         "mean_volume_db": -16.7,
         "problems": []
       }
     },
     {
-      "t": "2026-12-20T22:49:43+05:30",
+      "t": "2026-12-21T00:09:47+05:30",
       "step": "qa",
       "msg": "FAILED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=FAIL, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 20.5 dB over music",
       "report": {
         "video": "final_video.mp4",
         "engine": "motion",
-        "duration": 697.45,
+        "duration": 700.44,
         "scenes": {
-          "story": 120,
+          "story": 117,
           "photo": 0,
           "map": 2,
-          "document": 14,
-          "checklist": 3,
-          "split": 2,
-          "chapter": 5
+          "document": 5,
+          "checklist": 13,
+          "split": 0,
+          "chapter": 6
         },
         "checks": {
           "a_ai_images": {
             "pass": true,
             "made": 126,
-            "planned": 120,
+            "planned": 117,
             "floor": 0.5
           },
           "a_photos_resolved": {
             "pass": true,
-            "photos": 230,
-            "archive_credits": 125,
+            "photos": 143,
+            "archive_credits": 23,
             "ai_images": 126
           },
           "a_no_repeated_photo": {
@@ -186,14 +211,14 @@
           "c_loudness": {
             "pass": true,
             "integrated_lufs": -14.0,
-            "lra_lu": 1.8,
-            "true_peak_dbfs": -2.2
+            "lra_lu": 2.0,
+            "true_peak_dbfs": -1.6
           },
           "c_music_present": {
             "pass": true,
-            "voice_lufs": -14.5,
-            "music_lufs": -35.0,
-            "voice_over_music_db": 20.5
+            "voice_lufs": -14.6,
+            "music_lufs": -31.6,
+            "voice_over_music_db": 17.0
           },
           "d_tts_text_clean": {
             "pass": true,
@@ -202,23 +227,122 @@
         },
         "passed": false,
         "frames": [
-          "qa_frame_1.png @ 58.1s",
-          "qa_frame_2.png @ 174.4s",
-          "qa_frame_3.png @ 290.6s",
-          "qa_frame_4.png @ 406.8s",
-          "qa_frame_5.png @ 523.1s",
-          "qa_frame_6.png @ 639.3s"
+          "qa_frame_1.png @ 58.4s",
+          "qa_frame_2.png @ 175.1s",
+          "qa_frame_3.png @ 291.8s",
+          "qa_frame_4.png @ 408.6s",
+          "qa_frame_5.png @ 525.3s",
+          "qa_frame_6.png @ 642.1s"
         ],
         "spectrogram": "spectrogram.png"
       }
     },
     {
-      "t": "2026-12-20T22:49:43+05:30",
-      "step": "qa",
-      "msg": "not uploading: fix what output/qa/report.json flags and re-run (see CLAUDE.md, QA loop)"
+      "t": "2026-12-21T00:13:28+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-21T00:13:35+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/hH5OpLvRrX4 privacy=private"
+    },
+    {
+      "t": "2026-12-21T00:19:56+05:30",
+      "step": "captions",
+      "msg": "subtitle tracks ['te', 'en', 'hi']; localized title/description ['en', 'hi']"
+    },
+    {
+      "t": "2026-12-21T00:19:57+05:30",
+      "step": "growth",
+      "msg": "added to playlist 'చరిత్ర రహస్యాలు | History Mysteries'"
+    },
+    {
+      "t": "2026-12-21T00:19:57+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-21T00:19:58+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/9WzC9UcdTOk privacy=private"
+    },
+    {
+      "t": "2026-12-21T00:19:58+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-21T00:20:00+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/RlUqNawPh8I privacy=private"
+    },
+    {
+      "t": "2026-12-21T00:20:00+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-21T00:20:02+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/Tvra35FN6Vw privacy=private"
+    },
+    {
+      "t": "2026-12-21T00:20:02+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-21T00:20:04+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/gD6yCGMzL3c privacy=private"
     }
   ],
-  "status": "qa_failed",
-  "topic": "Roopkund Skeleton Lake: Himalayan skeletons, the 2019 DNA study and the Mediterranean mystery",
-  "title": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | Roopkund Skeleton Lake DNA Mystery"
+  "status": "awaiting_review",
+  "topic": "Konark Sun Temple: stone chariot, sundial wheels and the magnet legend",
+  "title": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple's Magnet Mystery",
+  "youtube": {
+    "video_id": "hH5OpLvRrX4",
+    "url": "https://youtu.be/hH5OpLvRrX4",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true,
+    "captions": {
+      "tracks": [
+        "te",
+        "en",
+        "hi"
+      ],
+      "localized": [
+        "en",
+        "hi"
+      ]
+    },
+    "playlist": "PLduXU4nA5DDQ",
+    "comment": "ఈ కథలో మిమ్మల్ని ఎక్కువగా ఆశ్చర్యపరిచిన నిజం ఏది? 👇 కామెంట్‌లో చెప్పండి. తర్వాత ఏ రహస్యం గురించి వీడియో చేయాలి?",
+    "shorts": [
+      {
+        "video_id": "9WzC9UcdTOk",
+        "url": "https://youtu.be/9WzC9UcdTOk",
+        "title": "ఓడల్ని లాగిన గుడి?! | Konark's magnet legend"
+      },
+      {
+        "video_id": "RlUqNawPh8I",
+        "url": "https://youtu.be/RlUqNawPh8I",
+        "title": "12 ఏళ్ల పిల్లాడు పూర్తి చేసిన గుడి! | The Dharmapada legend"
+      },
+      {
+        "video_id": "Tvra35FN6Vw",
+        "url": "https://youtu.be/Tvra35FN6Vw",
+        "title": "రాతి చక్రమే గడియారం! | Konark's stone sundial"
+      },
+      {
+        "video_id": "gD6yCGMzL3c",
+        "url": "https://youtu.be/gD6yCGMzL3c",
+        "title": "గుడిని ఇసుకతో నింపేశారు! | Why Konark was filled with sand"
+      }
+    ]
+  }
 }

@@ -1,0 +1,229 @@
+{
+ "board": "konark",
+ "topic": "Konark Sun Temple: stone chariot, sundial wheels and the magnet legend",
+ "at": "20261220-1853",
+ "run": "50646830117",
+ "commit": "56ea6ffc0c463ea8b9e17927b8f2a9a64f00f469",
+ "score": 73.0,
+ "metrics": {
+  "T1": {
+   "pass": true,
+   "failed": []
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 700
+  },
+  "T3": {
+   "pass": true,
+   "median_shot_s": 2.77,
+   "long_share": 0.032
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 4.2,
+   "first_chapter_s": 48.2
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 10,
+   "planned": 119
+  },
+  "T13": {
+   "pass": false,
+   "real_videos": 9,
+   "target": 10
+  },
+  "T7": {
+   "pass": false,
+   "real_share": 0.168
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 20,
+   "longest_gap_beats": 10
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.214,
+   "back_to_back": 2
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 7,
+   "longest_s": 129
+  },
+  "T11": {
+   "pass": false,
+   "polish": 6.0,
+   "bad_frames": 7
+  },
+  "T12": {
+   "pass": false,
+   "score": 7.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 9: Map lacks location pins, routes, and regional labels.",
+   "evidence": {
+    "frame": 1,
+    "beat": 9
+   },
+   "next_step": "Add animated callout pins for Konark, Puri, and Bay of Bengal.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 36: Visual shows sundial wheel while narration discusses the surviving horses.",
+   "evidence": {
+    "frame": 4,
+    "beat": 36
+   },
+   "next_step": "Cut to an archival or generated shot of the stone chariot horse.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 45: Frame focuses on tourists at the wheel rather than stone types (Khondalite/Chlorite).",
+   "evidence": {
+    "frame": 5,
+    "beat": 45
+   },
+   "next_step": "Show stone texture macro shots or temple wall masonry.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 73: Modern spiral notebook and pencil conflict with historical narration.",
+   "evidence": {
+    "frame": 8,
+    "beat": 73
+   },
+   "next_step": "Replace with traditional palm-leaf manuscript (Talapatra) sketch.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 82: Shows 19th-century European naval officer rather than regional context.",
+   "evidence": {
+    "frame": 9,
+    "beat": 82
+   },
+   "next_step": "Use period-accurate maritime or regional documentation visuals.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 127: Laboratory scientist mismatches narration about Chandrabhaga sunrise dip.",
+   "evidence": {
+    "frame": 14,
+    "beat": 127
+   },
+   "next_step": "Show Chandrabhaga beach devotees at sunrise.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 136: Currency note contains garbled AI text and inaccurate artwork.",
+   "evidence": {
+    "frame": 15,
+    "beat": 136
+   },
+   "next_step": "Use authentic photo of the Indian 10-rupee note showing the Konark wheel.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "visual polish 6.0/10 (target 8+)",
+   "evidence": [
+    {
+     "frame": 0,
+     "ok": true,
+     "problem": "Vessels appear somewhat European rather than ancient Indian merchant ships.",
+     "fix": "Prompt for ancient Kalinga trading ships (Boita)."
+    },
+    {
+     "frame": 1,
+     "ok": false,
+     "problem": "Map lacks location pins, routes, and regional labels.",
+     "fix": "Add animated callout pins for Konark, Puri, and Bay of Bengal."
+    },
+    {
+     "frame": 2,
+     "ok": true,
+     "problem": "Setting is indoors instead of riverside woods (Mitravanam).",
+     "fix": "Place character outdoors near a riverbank under natural light."
+    }
+   ],
+   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
+   "where": "ytauto/prompts.py, motion/"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 7.0/10: Huge centered text covers the direct visual connection between the temple and the ship; The solid red laser line looks like an artificial sticker rather than a mysterious magnetic force; Lacks one dominant focal point as the ship and background temple compete for attention",
+   "evidence": [
+    "Huge centered text covers the direct visual connection between the temple and the ship",
+    "The solid red laser line looks like an artificial sticker rather than a mysterious magnetic force",
+    "Lacks one dominant focal point as the ship and background temple compete for attention"
+   ],
+   "next_step": "Shift the text to the left side and replace the flat red beam with a cinematic magnetic distortion or lightning arc pulling the ship, making the ship the clear, dramatic foreground subject.",
+   "where": "ytauto/editor.py thumbnail(), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T7",
+   "severity": "medium",
+   "gap": "real photos 17% of shots (target 30-55%)",
+   "evidence": {
+    "pass": false,
+    "real_share": 0.168
+   },
+   "next_step": "writer: pick more/fewer archive shots",
+   "where": "CLAUDE.md, research/build_*_board.py"
+  },
+  {
+   "target": "T13",
+   "severity": "medium",
+   "gap": "only 9 real video clips (target 10+)",
+   "evidence": {
+    "pass": false,
+    "real_videos": 9,
+    "target": 10
+   },
+   "next_step": "writer: 6-12 footage shots; check footage-check workflow / Commons + Pexels keys",
+   "where": "ytauto/enhance.py footage_shots, ytauto/footage.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 21% of story beats, 2 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.214,
+    "back_to_back": 2
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "Add animated callout pins for Konark, Puri, and Bay of Bengal.",
+  "Cut to an archival or generated shot of the stone chariot horse.",
+  "Show stone texture macro shots or temple wall masonry."
+ ]
+}
