@@ -23,8 +23,26 @@ AVOID_ID = ("pagoda roofs, South Indian gopurams on North Indian temples, Wester
             "text, logo or watermark, CGI or cartoon look, deformed faces, extra limbs, water flowing uphill")
 
 
+_OLD_ERA = __import__("re").compile(
+    r"\b(1[0-8]\d\d|19[0-4]\d)s?\b|\b\d{1,2}(st|nd|rd|th)[- ]century\b|\bcentury (BCE?|AD|CE)\b|\b(BCE?|AD)\b|"
+    r"\b(ancient|medieval|mughal|vijayanagara|kakatiya|chola|maurya|gupta|british raj|colonial|victorian|vedic|"
+    r"epic|mahabharata|ramayana|stone age|bronze age|king|queen|emperor|nizam|sultan|maharaja)\b", 2)  # 2 = IGNORECASE
+PERIOD = ("modern clothes on people of the past: business suits, neckties, jeans, T-shirts, hoodies, sneakers, "
+          "wristwatches, modern eyeglasses, zips, plastic, phones")
+
+
+def period_avoid(s: dict) -> str:
+    """Extra AVOID for a shot set before ~1950 with people in it (critic T11, 2026-12-19: '1890s Paris' got modern
+    business suits). Stills only: clip prompts are hashed into clip ids (see AVOID_ID), so they never change here."""
+    people = str(s.get("people", "")).lower()
+    if not people or people.startswith("no people") or "no people visible" in people:
+        return ""
+    text = " ".join(str(s.get(k, "")) for k in ("subject", "moment", "people", "setting", "details"))
+    return f", {PERIOD}" if _OLD_ERA.search(text) else ""
+
+
 def still(s: dict) -> str:
-    extra = f", {s['avoid']}" if s.get("avoid") else ""
+    extra = (f", {s['avoid']}" if s.get("avoid") else "") + period_avoid(s)
     return "\n".join([
         f"SUBJECT: {s['subject']}.",
         f"MOMENT: {s['moment']}.",
