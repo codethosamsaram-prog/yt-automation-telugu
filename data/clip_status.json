@@ -1,5 +1,5 @@
 {
- "ready_pct": 90.0,
+ "ready_pct": 60.0,
  "boards": {
   "boards/queue/barbarika.json": {
    "board_id": "barbarika",
