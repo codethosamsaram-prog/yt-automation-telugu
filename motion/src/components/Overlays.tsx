@@ -170,8 +170,52 @@ export const ChapterCard: React.FC<{ chapter: z.infer<typeof ChapterS>; duration
         padding: "4px 22px", borderRadius: 6, opacity: inn, transform: `translateY(${(1 - inn) * 20}px)`, marginBottom: 22 }}>
         {(chapter.kicker || `CHAPTER ${String(chapter.number).padStart(2, "0")}`).toUpperCase()}</div>
       <div style={{ width: 520 * rule, height: 5, background: C.badge, borderRadius: 3, marginBottom: 30 }} />
+      {/* typewriter title (Johnny Harris's "retro typer"): grapheme by grapheme, so Telugu clusters never split */}
       <div style={{ fontFamily: `${telugu}, ${oswald}`, fontWeight: 700, fontSize: 92, color: "#F8FAFC", textAlign: "center",
-        maxWidth: 1500, opacity: inn, transform: `translateY(${(1 - inn) * 40}px)` }}>{chapter.title}</div>
+        maxWidth: 1500, opacity: inn, position: "relative" }}>
+        <span style={{ visibility: "hidden" }}>{chapter.title}</span>
+        <span style={{ position: "absolute", left: 0, right: 0, top: 0 }}>
+          {typed(chapter.title, frame, fps)}<span style={{ opacity: Math.floor(frame / (fps * 0.27)) % 2 ? 0 : 0.9,
+            color: C.badge }}>|</span>
+        </span>
+      </div>
+      {chapter.of && chapter.of > 1 && (
+        /* progress (James Jani: puzzle pieces / countdowns give "a sense of progression"): one segment per chapter,
+           the done ones solid, this one filling */
+        <div style={{ display: "flex", gap: 10, marginTop: 44, opacity: inn }}>
+          {Array.from({ length: chapter.of }, (_, k) => {
+            const fill = k < chapter.number - 1 ? 1 : k === chapter.number - 1
+              ? interpolate(frame, [fps * 0.3, fps * 1.1], [0, 1], { easing: expoOut, extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 0;
+            return (
+              <div key={k} style={{ width: 86, height: 8, borderRadius: 4, background: "rgba(255,255,255,0.22)", overflow: "hidden" }}>
+                <div style={{ width: `${fill * 100}%`, height: "100%", background: C.badge }} />
+              </div>
+            );
+          })}
+        </div>
+      )}
+      <FilmDust frame={frame} />
     </AbsoluteFill>
   );
 };
+
+/** The first part of `text` typed by `frame`: ~0.55 s for any title, by grapheme (Intl.Segmenter: Telugu-safe). */
+const typed = (text: string, frame: number, fps: number): string => {
+  const seg = (Intl as any).Segmenter ? Array.from(new (Intl as any).Segmenter("te", { granularity: "grapheme" }).segment(text), (g: any) => g.segment as string)
+    : Array.from(text);
+  const n = Math.round(interpolate(frame, [fps * 0.15, fps * 0.7], [0, seg.length], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
+  return seg.slice(0, n).join("");
+};
+
+/** Film dust + grain (Johnny Harris's texture overlay), chapter cards only: SVG noise re-seeded every 2 frames. */
+const FilmDust: React.FC<{ frame: number }> = ({ frame }) => (
+  <AbsoluteFill style={{ pointerEvents: "none", mixBlendMode: "overlay", opacity: 0.22 }}>
+    <svg width="100%" height="100%">
+      <filter id="dust">
+        <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed={Math.floor(frame / 2) % 97} />
+        <feColorMatrix type="saturate" values="0" />
+      </filter>
+      <rect width="100%" height="100%" filter="url(#dust)" />
+    </svg>
+  </AbsoluteFill>
+);

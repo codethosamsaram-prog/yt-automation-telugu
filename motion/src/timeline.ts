@@ -42,7 +42,7 @@ export const sfxCues = (props: DocumentaryPropsT): Cue[] => {
     // the "wait for it" swell builds into every reveal after the hook and ends exactly on the bass hit
     if (s.reveal && i > 0) cues.push({ frame: Math.max(0, t0 + props.transitionFrames - Math.round(1.6 * fps)), sfx: "riser", volume: 0.45 });
     s.shots?.forEach((sh, k) => {
-      if (sh.label) cues.push({ frame: t0 + sh.from + 6, sfx: "ui_pop", volume: 0.6 });
+      if (sh.label) cues.push({ frame: t0 + sh.from + (sh.labelAt ?? 6), sfx: "ui_pop", volume: 0.6 }); // on its spoken word (build._sync_labels)
       if (sh.inset) cues.push({ frame: t0 + sh.from + 10, sfx: "paper_slide", volume: 0.5 });
     });
     if (s.badge && s.type !== "story") cues.push({ frame: t0 + 8, sfx: "ui_pop", volume: 0.6 });

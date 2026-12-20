@@ -598,7 +598,10 @@ def build(script_path: Path) -> Path:
             if src:
                 sc["backdrop"] = src
     # chapter cards preview the chapter: its first picture behind the title (Overlays.ChapterCard)
+    n_ch = sum(1 for sc in scenes if sc.get("type") == "chapter" and sc.get("chapter"))
     for i, sc in enumerate(scenes):
+        if sc.get("type") == "chapter" and sc.get("chapter") and n_ch > 1:
+            sc["chapter"]["of"] = n_ch     # the progress bar (James Jani's "sense of progression")
         if sc.get("type") == "chapter" and sc.get("chapter"):
             for nxt in scenes[i + 1:i + 3]:
                 src = ((nxt.get("shots") or [{}])[0].get("photo") or nxt.get("photo") or {}).get("src")
