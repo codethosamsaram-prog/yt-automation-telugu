@@ -1,188 +1,167 @@
 {
- "board": "konark",
- "topic": "PREVIEW Konark: text on the picture, roman captions, footage (2026-12-19 look test)",
- "at": "20261219-1915",
- "run": "50523464333",
- "commit": "9acce987a3c72b586028163b13c0c50b5faeb233",
- "score": 61.0,
+ "board": "ramappa",
+ "topic": "Ramappa Temple: the floating bricks and sandbox foundation",
+ "at": "20261219-1444",
+ "run": "50492139129",
+ "commit": "853ed4349714ace403c958ba9db73063555cd7e6",
+ "score": 70.0,
  "metrics": {
   "T1": {
    "pass": true,
    "failed": []
   },
   "T2": {
-   "pass": false,
-   "seconds": 113
+   "pass": true,
+   "seconds": 724
   },
   "T3": {
-   "pass": true,
-   "median_shot_s": 2.73,
-   "long_share": 0.028
+   "pass": false,
+   "median_shot_s": 3.67,
+   "long_share": 0.143
   },
   "T4": {
-   "pass": true,
-   "static": []
+   "pass": false,
+   "static": [
+    [
+     82,
+     9.3
+    ]
+   ]
   },
   "T5": {
    "pass": true,
    "beat0_clip": true,
-   "proof_at_s": 4.2,
-   "first_chapter_s": 49.7
+   "proof_at_s": 3.9,
+   "first_chapter_s": 41.7
   },
   "T6": {
-   "pass": false,
-   "rendered": 4,
-   "planned": 20
+   "pass": true,
+   "rendered": 10,
+   "planned": 117
   },
   "T7": {
-   "pass": true,
-   "real_share": 0.333
+   "pass": false,
+   "real_share": 0.23
   },
   "T8": {
    "pass": true,
-   "graphics": 4,
-   "longest_gap_beats": 8
+   "graphics": 19,
+   "longest_gap_beats": 10
   },
   "T9": {
    "pass": false,
-   "label_share": 0.444,
-   "back_to_back": 3
+   "label_share": 0.256,
+   "back_to_back": 5
   },
   "T10": {
    "pass": true,
    "chapters": 7,
-   "longest_s": 50
+   "longest_s": 134
   },
   "T11": {
-   "pass": false,
-   "polish": 6.5,
-   "bad_frames": 4
+   "pass": true,
+   "polish": 8.0,
+   "bad_frames": 1
   },
   "T12": {
    "pass": false,
-   "score": 6.0
+   "score": 7.0
   }
  },
  "gaps": [
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 1: Carved wheel detail does not match narration about temple magnet.",
+   "gap": "beat 117: Modern business suits look out of place for a historical anecdote set in Paris.",
    "evidence": {
-    "frame": 1,
-    "beat": 1
+    "frame": 13,
+    "beat": 117
    },
-   "next_step": "Use graphic rendering of temple spire or magnetic toppiece.",
+   "next_step": "Adjust prompt to feature 19th-century or historical attire instead of modern western business suits.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
-   "target": "T11",
+   "target": "T3",
    "severity": "high",
-   "gap": "beat 7: Close-up wheel hub carving does not show sand-filled interior hall.",
+   "gap": "median shot 3.7 s, 14% of shots over 5.5 s",
    "evidence": {
-    "frame": 5,
-    "beat": 7
+    "longest(shot_s, beat)": [
+     [
+      9.3,
+      82
+     ],
+     [
+      8.5,
+      97
+     ],
+     [
+      7.3,
+      126
+     ],
+     [
+      7.3,
+      115
+     ],
+     [
+      7.1,
+      119
+     ]
+    ]
    },
-   "next_step": "Replace with interior cross-section diagram or sand scene.",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+   "next_step": "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
+   "where": "CLAUDE.md shots rule, ytauto/writer.py, ytauto/motion_engine.py"
   },
   {
-   "target": "T11",
+   "target": "T4",
    "severity": "high",
-   "gap": "beat 13: Falling debris physics look artificial and synthetic.",
-   "evidence": {
-    "frame": 9,
-    "beat": 13
-   },
-   "next_step": "Adjust AI destruction prompt and overlay realistic dust motion.",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "beat 21: Visual framing is repetitive with frame 14; fails to show coastline change.",
-   "evidence": {
-    "frame": 15,
-    "beat": 21
-   },
-   "next_step": "Replace with split map comparison showing historical vs current shorelines.",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "visual polish 6.5/10 (target 8+)",
+   "gap": "1 static stretches over 9 s",
    "evidence": [
-    {
-     "frame": 0,
-     "ok": true,
-     "problem": "Minor AI stylization on coastal background structure.",
-     "fix": "Enhance prompt realism for historical shoreline elements."
-    },
-    {
-     "frame": 1,
-     "ok": false,
-     "problem": "Carved wheel detail does not match narration about temple magnet.",
-     "fix": "Use graphic rendering of temple spire or magnetic toppiece."
-    },
-    {
-     "frame": 2,
-     "ok": true,
-     "problem": "Modern security personnel visible on temple ledge.",
-     "fix": "Crop frame or paint out modern personnel."
-    }
+    [
+     82,
+     9.3
+    ]
    ],
-   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
-   "where": "ytauto/prompts.py, motion/"
-  },
-  {
-   "target": "T6",
-   "severity": "high",
-   "gap": "only 4/20 planned clips rendered (target 5-10)",
-   "evidence": {
-    "pass": false,
-    "rendered": 4,
-    "planned": 20
-   },
-   "next_step": "start the clip worker earlier (queue scripts days ahead), check Kaggle quota, lower steps/frames to fit 30 GPU h/week",
-   "where": "ytauto/kaggle_clips.py, gpu_worker/kaggle_kernel.py"
-  },
-  {
-   "target": "T2",
-   "severity": "high",
-   "gap": "length 1.9 min outside 10:00-13:30",
-   "evidence": 113,
-   "next_step": "adjust word count / beats in the writer rules (CLAUDE.md), or pause caps in build",
-   "where": "ytauto/writer.py, CLAUDE.md"
+   "next_step": "add a second shot / inset / clip on those beats; teach the writer to never leave a beat on one still",
+   "where": "ytauto/writer.py validation"
   },
   {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 6.0/10: Red pointer line and magnifier circle create visual clutter; Top text line is slightly small for 160px viewing; Competing subjects (ship vs. temple)",
+   "gap": "thumbnail 7.0/10: Callout circle creates slight visual clutter at small sizes; Background pillars are somewhat dark",
    "evidence": [
-    "Red pointer line and magnifier circle create visual clutter",
-    "Top text line is slightly small for 160px viewing",
-    "Competing subjects (ship vs. temple)"
+    "Callout circle creates slight visual clutter at small sizes",
+    "Background pillars are somewhat dark"
    ],
-   "next_step": "Remove the red line and magnifier icon, enlarge the Telugu text, and focus visually on a single glowing interaction between temple and ship.",
+   "next_step": "Remove the connecting line on the zoom graphic and slightly brighten the background pillars.",
    "where": "ytauto/editor.py thumbnail(), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T7",
+   "severity": "medium",
+   "gap": "real photos 23% of shots (target 30-55%)",
+   "evidence": {
+    "pass": false,
+    "real_share": 0.23
+   },
+   "next_step": "writer: pick more/fewer archive shots",
+   "where": "CLAUDE.md, research/build_*_board.py"
   },
   {
    "target": "T9",
    "severity": "low",
-   "gap": "labels on 44% of story beats, 3 back-to-back",
+   "gap": "labels on 26% of story beats, 5 back-to-back",
    "evidence": {
     "pass": false,
-    "label_share": 0.444,
-    "back_to_back": 3
+    "label_share": 0.256,
+    "back_to_back": 5
    },
    "next_step": "writer: labels on 1 beat in 3, never two in a row",
    "where": "CLAUDE.md, ytauto/writer.py"
   }
  ],
  "next_steps": [
-  "Use graphic rendering of temple spire or magnetic toppiece.",
-  "Replace with interior cross-section diagram or sand scene.",
-  "Adjust AI destruction prompt and overlay realistic dust motion."
+  "Adjust prompt to feature 19th-century or historical attire instead of modern western business suits.",
+  "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
+  "add a second shot / inset / clip on those beats; teach the writer to never leave a beat on one still"
  ]
 }

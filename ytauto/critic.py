@@ -306,8 +306,13 @@ def render() -> int:
     except Exception as exc:  # noqa: BLE001 - vision is a bonus; never break the render job
         m.update({"T11": {"pass": False, "skipped": str(exc)[:200]}, "T12": {"pass": False, "skipped": "vision error"}})
     gaps.sort(key=lambda g: (SEV[g["severity"]], -WEIGHTS.get(g["target"], 0)))
-    if board.get("preview"):   # a look-test of new editing (research/preview/): never what the improver judges
-        print(f"[critic] preview board: score {score(m)}/100, not recorded")
+    # a look-test (research/preview/, boards/test_*, a --minutes cut, an upload=false run) is never what the improver
+    # judges. board.get("preview") alone missed: the BUILT board drops unknown fields, so the 1.9-min Konark preview
+    # (2026-12-19) became latest.json and the improver changed label rules from it (ac84bde).
+    sb = os.getenv("STORYBOARD", "")
+    if board.get("preview") or sb.startswith("research/") or "/test_" in sb or os.getenv("MINUTES") \
+            or os.getenv("UPLOAD", "true") != "true":
+        print(f"[critic] test render ({sb or 'preview'}): score {score(m)}/100, not recorded")
         return 0
     stamp = time.strftime("%Y%m%d-%H%M")
     bid = board.get("board_id") or board.get("clip_board") or re.sub(r"\W+", "-", board.get("topic", "board"))[:40]
