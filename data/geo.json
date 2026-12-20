@@ -531,5 +531,69 @@
     "name": "Muktinath, Old Muktinath, Barhagaun Muktikhsetra-01, Ranipauwa, Barhagaun Muktikhsetra, Mustang, Gandaki Province, Nepal"
    }
   ]
+ },
+ "King Koti, Hyderabad, Telangana|in": {
+  "lonlat": [
+   78.4824,
+   17.3937
+  ],
+  "name": "King Koti, Ramkote, Narayanguda, Ward 79 Himayath Nagar, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad",
+  "alternatives": []
+ },
+ "Osman Sagar, Telangana|in": {
+  "lonlat": [
+   78.2997,
+   17.3747
+  ],
+  "name": "Osman Sagar, Khanapur, Gandipet mandal, Ranga Reddy, Telangana, India",
+  "alternatives": []
+ },
+ "Himayat Sagar, Telangana|in": {
+  "lonlat": [
+   78.3572,
+   17.3136
+  ],
+  "name": "Himayat Sagar, Nagireddyguda, Moinabad mandal, Ranga Reddy, Telangana, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     78.3613,
+     17.2823
+    ],
+    "name": "Himayat Sagar, Moinabad mandal, Ranga Reddy, Telangana, India"
+   }
+  ]
+ },
+ "Golconda Fort, Hyderabad, Telangana|in": {
+  "lonlat": [
+   78.4011,
+   17.3834
+  ],
+  "name": "Golconda Fort, Commoner Stairs, Bada Bazaar, Golconda, Ward 66 Langar Houz, Greater Hyderabad Municipal Corporation Cent",
+  "alternatives": [
+   {
+    "lonlat": [
+     78.4034,
+     17.385
+    ],
+    "name": "Golconda Fort, Commoner Stairs, Bada Bazaar, Golconda, Ward 66 Langar Houz, Greater Hyderabad Municipal Corporation Cent"
+   }
+  ]
+ },
+ "Chowmahalla Palace, Hyderabad, Telangana|in": {
+  "lonlat": [
+   78.4717,
+   17.3576
+  ],
+  "name": "Chowmahalla Palace, Khilwat road, Khilwat, Ward 49 Ghansi Bazar, Greater Hyderabad Municipal Corporation South Zone, Hyd",
+  "alternatives": [
+   {
+    "lonlat": [
+     78.4717,
+     17.3578
+    ],
+    "name": "Chowmahalla Palace, 20-4-236, Khilwat Road, Ghansi Bazaar, Khilwat, Ward 49 Ghansi Bazar, Greater Hyderabad Municipal Co"
+   }
+  ]
  }
 }
