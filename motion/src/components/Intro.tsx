@@ -64,7 +64,7 @@ const Cut: React.FC<{ g: GlimpseT; i: number }> = ({ g, i }) => {
 const Sting: React.FC<{ logo: string; len: number }> = ({ logo, len }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const land = spring({ frame, fps, config: { damping: 9, stiffness: 210, mass: 0.7 } });
+  const land = spring({ frame, fps, config: { damping: 15, stiffness: 240, mass: 0.6 } });   // a firm slam, small overshoot
   const size = 660;
   const shake = Math.max(0, 1 - frame / 9) * 26;
   const sx = (random(`sx${frame}`) - 0.5) * shake, sy = (random(`sy${frame}`) - 0.5) * shake;
