@@ -11,8 +11,9 @@ export const DocumentHighlight: React.FC<{ doc: D; duration: number }> = ({ doc,
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const t = frame / fps;
-  const W = width * 0.5;
-  const H = height * 0.82;
+  // the card has the page's own shape (highlight boxes are fractions of the image), at most 62% wide / 82% high
+  const W = doc.aspect ? Math.min(width * 0.62, height * 0.82 * doc.aspect) : width * 0.5;
+  const H = doc.aspect ? W / doc.aspect : height * 0.82;
 
   // camera target: the newest highlight that has started (else the page centre)
   const active = [...doc.highlights].reverse().find((h) => t >= h.at);

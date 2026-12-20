@@ -68,6 +68,66 @@
      "punch": 1.15
     }
    ]
+  },
+  {
+   "id": "m1",
+   "type": "map",
+   "durationInFrames": 90,
+   "transitionIn": "cut",
+   "map": {
+    "pins": [
+     {
+      "lonlat": [
+       86.0945,
+       19.8876
+      ],
+      "label": "Konark",
+      "at": 1.2
+     }
+    ],
+    "routes": [],
+    "focus": [
+     [
+      86.0945,
+      19.8876
+     ],
+     [
+      85.8245,
+      20.2961
+     ],
+     [
+      84.0,
+      21.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "d1",
+   "type": "document",
+   "durationInFrames": 90,
+   "transitionIn": "cut",
+   "backdrop": "test/photo.jpg",
+   "document": {
+    "src": "test/news.jpg",
+    "aspect": 2.0,
+    "highlights": [
+     {
+      "x": 0.058,
+      "y": 0.532,
+      "w": 0.655,
+      "h": 0.068,
+      "at": 0.8
+     },
+     {
+      "x": 0.058,
+      "y": 0.606,
+      "w": 0.383,
+      "h": 0.068,
+      "at": 1.2
+     }
+    ]
+   }
   }
  ]
 }

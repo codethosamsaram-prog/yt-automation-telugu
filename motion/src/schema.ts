@@ -29,6 +29,7 @@ export const Document = z.object({
   src: z.string(),
   highlights: z.array(Highlight).default([]),
   headline: z.string().optional(), // crisp vector headline cut-out above the scan
+  aspect: z.number().positive().optional(), // width/height of the page image (a news clipping is wide): the card follows it
 });
 
 export const Route = z.object({

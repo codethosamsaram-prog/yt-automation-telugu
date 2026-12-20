@@ -120,12 +120,22 @@ def _photo_file(spec: dict, base: Path, used: set[str], credits: list[dict]) -> 
 def _fact_document(fact: dict, idx: int, dur: float, t_in: float) -> dict:
     """A generated fact sheet; highlight sweeps spread over the first ~70% of the narration."""
     out = RUN / f"fact_{idx:02d}.jpg"
-    boxes = fact_sheet.make(fact["title"], fact["source"], fact["paragraphs"], fact.get("highlight", []), out)
+    if fact.get("style") == "news" and fact.get("outlet"):    # a real news report: the "why now" peg (2026-12-20)
+        boxes = fact_sheet.news(fact["title"], fact["source"], fact["paragraphs"], fact.get("highlight", []), out,
+                                fact["outlet"], fact.get("date", ""))
+    else:
+        boxes = fact_sheet.make(fact["title"], fact["source"], fact["paragraphs"], fact.get("highlight", []), out)
     start, span = t_in + 0.9, max(0.6, dur * 0.7 - 0.9)
     for i, b in enumerate(boxes):
         b["at"] = round(start + span * i / max(1, len(boxes)), 2)
     doc = {"src": f"run/{out.name}", "highlights": boxes}
-    if fact.get("headline"):
+    try:
+        from PIL import Image
+        with Image.open(out) as im:
+            doc["aspect"] = round(im.width / im.height, 4)
+    except Exception:  # noqa: BLE001
+        pass
+    if fact.get("headline") and fact.get("style") != "news":   # a clipping already has its own headline
         doc["headline"] = fact["headline"]
     return doc
 

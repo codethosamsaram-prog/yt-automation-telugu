@@ -50,6 +50,21 @@ export const RouteMap: React.FC<{ map: M; duration: number }> = ({ map, duration
     return { home, stateNames };
   }, [map, path, project, width, height]);
 
+  // the highlighted region: the pinned Indian state, or the pinned foreign country (world 110m)
+  const region = useMemo(() => {
+    if (home) return home;
+    const first = map.pins[0]?.lonlat ?? map.routes[0]?.from;
+    return first ? countries.find((f) => geoContains(f as any, first as [number, number])) : undefined;
+  }, [home, map]);
+  const wipeBox = useMemo(() => {
+    if (!region) return [0, 0];
+    const [[x0], [x1]] = path.bounds(region as any);
+    return [x0 - 4, x1 + 4];
+  }, [region, path]);
+  const t0 = Math.max(0.15, (map.pins[0]?.at ?? map.routes[0]?.at ?? 0.6) - 0.55);   // seconds
+  const regionDraw = interpolate(t, [t0, t0 + 0.6], [0, 1], { easing: expoOut, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const regionFill = interpolate(t, [t0 + 0.25, t0 + 0.85], [0, 1], { easing: expoOut, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+
   // slow expo push toward the action
   const zoom = 1 + 0.08 * interpolate(frame, [0, duration], [0, 1], { easing: expoOut });
 
@@ -69,11 +84,22 @@ export const RouteMap: React.FC<{ map: M; duration: number }> = ({ map, duration
         {outline.map((f, i) => <path key={`o${i}`} d={path(f) ?? ""} fill={C.land} stroke="none" />)}
         {/* state map (test render 2026-12-18: a Telangana map was an empty dark frame): borders, the pinned state
             tinted, rivers, then the coast on top so it stays crisp */}
-        {states.map((f, i) => (
-          <path key={`s${i}`} d={path(f) ?? ""} fill={f === home ? "rgba(245,158,11,0.13)" : "rgba(255,255,255,0.025)"}
-            stroke={f === home ? "rgba(245,158,11,0.75)" : "rgba(148,163,184,0.32)"} strokeWidth={f === home ? 2.4 : 1.1}
-            strokeDasharray={f === home ? undefined : "6 5"} />
+        {states.map((f, i) => f === home ? null : (
+          <path key={`s${i}`} d={path(f) ?? ""} fill="rgba(255,255,255,0.025)"
+            stroke="rgba(148,163,184,0.32)" strokeWidth={1.1} strokeDasharray="6 5" />
         ))}
+        {region && (
+          /* Johnny Harris-style region highlight: the border draws itself on, then the fill wipes in left to right,
+             landing just before the first pin (which drops on the spoken place name, build._sync_pins) */
+          <g>
+            <clipPath id="regionWipe">
+              <rect x={wipeBox[0]} y={0} height={height} width={Math.max(0, (wipeBox[1] - wipeBox[0]) * regionFill)} />
+            </clipPath>
+            <path d={path(region) ?? ""} fill="rgba(245,158,11,0.26)" stroke="none" clipPath="url(#regionWipe)" />
+            <path d={path(region) ?? ""} fill="none" stroke="rgba(245,158,11,0.9)" strokeWidth={3}
+              pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - regionDraw} filter="url(#glow)" />
+          </g>
+        )}
         {rivers.map((f, i) => (
           <path key={`r${i}`} d={path(f) ?? ""} fill="none" stroke="rgba(56,140,230,0.55)" strokeWidth={2.2}
             strokeLinecap="round" />
