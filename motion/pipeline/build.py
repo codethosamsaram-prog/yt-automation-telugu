@@ -79,7 +79,10 @@ def _photo_file(spec: dict, base: Path, used: set[str], credits: list[dict]) -> 
         cands = archive.search(query, sources=spec.get("sources"))
         c = next((c for c in cands if c["n"] == pick), None)
         if not c:
-            raise LookupError(f"pick {pick} not among {len(cands)} candidates for {query!r}")
+            # the search came back short (Openverse 429 rate limit on runners, a photo deleted on Commons): the plain
+            # search below has the board's fallback searches; never kill the render (2026-12-20 Roopkund 'Nanda Devi')
+            print(f"[archive] pick {pick} not among {len(cands)} candidates for {query!r}; searching without the pick")
+            return _photo_file({k: v for k, v in spec.items() if k != "pick"}, base, used, credits)
         if archive.is_used(c, used):
             # the same photo was already shown (two shots picked it, or another search found it): never repeat it
             print(f"[archive] pick {pick} for {query!r} is already in the video; taking the next unused photo")
@@ -264,7 +267,14 @@ def _story(raw: dict, words: list[dict], frames: int, t_in: int, base: Path, use
             start = max(t_in + 6, round(w["t"] * FPS) - 3)
         else:
             start = round(frames * k / n)
-        shot = {"photo": _photo_spec(spec, base, used, credits), "from": start}
+        try:
+            shot = {"photo": _photo_spec(spec, base, used, credits), "from": start}
+        except LookupError as exc:
+            # every photo search failed (sources down/rate-limited): the beat's other shots cover its time
+            if n > 1 and (shots or k < n - 1):
+                print(f"[story] shot {k} dropped: {exc}")
+                continue
+            raise
         for f in ("label", "quote"):
             if spec.get(f):
                 shot[f] = spec[f]
@@ -281,6 +291,8 @@ def _story(raw: dict, words: list[dict], frames: int, t_in: int, base: Path, use
             except (LookupError, OSError) as exc:
                 print(f"[inset] skipped {ins.get('search')!r}: {exc}")
         shots.append(shot)
+    if not shots:
+        raise LookupError("no shot of this beat could get a picture")
     # a shot squeezed under ~1.2 s by word timing reads as a glitch: drop it
     keep = [shots[0]] + [b for a, b in zip(shots, shots[1:]) if b["from"] - a["from"] >= 36]
     keep = [a for a, b in zip(keep, keep[1:] + [{"from": frames}]) if b["from"] - a["from"] >= 36] or keep[:1]
