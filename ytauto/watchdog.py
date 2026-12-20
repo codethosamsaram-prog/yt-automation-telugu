@@ -1,0 +1,219 @@
+"""Silent-failure watchdog (owner 2026-12-20: "for silent failure plan something").
+
+Failures used to sit unseen: the Roopkund render died on one photo (2026-12-19 run 50523060510) and nothing ever
+retried it; the Kaggle doctor chain died twice; the daily writer can fail inside Claude's cloud with no trace here.
+Failure emails are OFF (NOTIFY_FAILURES), so this job FIXES what it can and emails only what it can't, once per
+problem. Runs every hour from .github/workflows/watchdog.yml (and chains itself, GitHub skips crons under load).
+
+Checks, in order:
+1. A dated board (last 3 days) with no uploaded video, not held for clips, no render running, its board file older
+   than 40 min and its last watchdog retry over 30 min ago -> start render.yml (at most RETRIES times per board).
+   After that: one email with the last render's error lines.
+2. Failed runs of the pipeline's workflows in the last 24 h -> one digest email per new failure (doctor/check noise
+   excluded), with each run's error lines.
+3. Dead chains: boards held in data/pending_clips but no pending-render run for 90 min -> start it.
+4. No board for last night's cycle by 09:00 IST -> email (checked 09:00-14:00 IST) (the daily writer runs in Claude's cloud: we can't see it).
+
+State: data/watchdog.json (retries per board, failure run ids already reported, alerts already sent).
+
+    python -m ytauto.watchdog            # check + fix + email (needs gh + GH_TOKEN; GMAIL_* for email)
+    python -m ytauto.watchdog --dry      # print what it would do
+"""
+from __future__ import annotations
+
+import argparse
+import glob
+import html
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+from datetime import datetime, timedelta
+from pathlib import Path
+
+from . import runlog, settings
+
+ROOT = settings.ROOT
+STATE = ROOT / "data" / "watchdog.json"
+RETRIES = 2
+# render failures are handled by check 1 (re-render, then one email), not mailed on the first failure
+WATCH = ["clip-queue", "modal-clips", "kaggle-clips", "analytics", "improve", "script-ready", "tts-github",
+         "pending-render", "footage-check", "motion-check"]
+
+
+def _gh(*args: str) -> str:
+    for attempt in range(3):           # the GitHub API drops connections now and then
+        r = subprocess.run(["gh", *args], capture_output=True, text=True, encoding="utf-8", errors="replace",
+                           timeout=120)
+        if not r.returncode:
+            return r.stdout
+        time.sleep(5 * (attempt + 1))
+    raise RuntimeError(f"gh {' '.join(args[:3])}: {r.stderr.strip()[:200]}")
+
+
+def _runs(workflow: str | None = None, limit: int = 40) -> list[dict]:
+    args = ["run", "list", "-L", str(limit), "--json", "databaseId,name,status,conclusion,createdAt,updatedAt,event,url"]
+    if workflow:
+        args += ["-w", workflow]
+    return json.loads(_gh(*args) or "[]")
+
+
+def _ts(s: str) -> float:
+    return datetime.fromisoformat(s.replace("Z", "+00:00")).timestamp()
+
+
+def _errors(run_id: int, n: int = 4) -> list[str]:
+    try:
+        log = _gh("run", "view", str(run_id), "--log-failed")
+    except Exception as exc:  # noqa: BLE001
+        return [f"(log unavailable: {exc})"]
+    keep = []
+    for line in log.splitlines():
+        msg = line.split("Z ", 1)[-1].strip()
+        if re.search(r"error|Traceback|failed|Exception|exit code [1-9]", msg, re.I) and "::warning" not in msg \
+                and "DeprecationWarning" not in msg and msg not in keep:
+            keep.append(msg[:220])
+    return keep[-n:] or ["(no error line in the log)"]
+
+
+def load() -> dict:
+    try:
+        return json.loads(STATE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {"retries": {}, "reported": [], "alerts": []}
+
+
+def _cycle_date(now: datetime) -> str:
+    return (now - timedelta(hours=14)).strftime("%Y-%m-%d")   # CLAUDE.md: the cycle starts at 20:00 IST
+
+
+def _held() -> set[str]:
+    out = set()
+    for f in glob.glob(str(ROOT / "data" / "pending_clips" / "*.json")):
+        try:
+            out.add(json.loads(Path(f).read_text(encoding="utf-8")).get("storyboard", ""))
+        except (OSError, ValueError):
+            pass
+    return out
+
+
+def _committed_at(path: str) -> float:
+    out = subprocess.run(["git", "log", "-1", "--format=%ct", "--", path], capture_output=True, text=True,
+                         cwd=ROOT).stdout.strip()
+    return float(out or 0)
+
+
+def check(dry: bool = False) -> dict:
+    st = load()
+    st.setdefault("retries", {}), st.setdefault("reported", []), st.setdefault("alerts", [])
+    now = time.time()
+    ist = datetime.now(settings.TZ)
+    actions, alerts = [], []
+    renders = _runs("render.yml", 20)
+    busy = any(r["status"] != "completed" for r in renders)
+    last_render_end = max((_ts(r["updatedAt"]) for r in renders), default=0)
+    held = _held()
+
+    # 1. dated boards that never became a video
+    for path in sorted(glob.glob(str(ROOT / "boards" / "20??-??-??.json"))):
+        rel = os.path.relpath(path, ROOT).replace("\\", "/")
+        day = Path(path).stem
+        if (ist.date() - datetime.strptime(day, "%Y-%m-%d").date()).days > 3:
+            continue
+        try:
+            board = json.loads(Path(path).read_text(encoding="utf-8"))
+        except (OSError, ValueError) as exc:
+            alerts.append((f"board:{rel}:json", f"{rel} is not valid JSON ({exc}); it can never render."))
+            continue
+        if board.get("preview") or runlog.already_made(board.get("topic")) or rel in held:
+            continue
+        if now - _committed_at(rel) < 40 * 60:
+            continue                       # just pushed: script-ready starts its render
+        if busy:
+            continue                       # a render is running or queued (maybe this one): look next hour
+        rec = st["retries"].get(rel, {"n": 0, "at": 0})
+        if now - max(rec["at"], last_render_end) < 30 * 60:
+            continue
+        if rec["n"] < RETRIES:
+            actions.append(f"render {rel} (retry {rec['n'] + 1}/{RETRIES}: no video, not held, no render running)")
+            if not dry:
+                _gh("workflow", "run", "render.yml", "-f", f"storyboard={rel}", "-f", "voice=tts")
+                st["retries"][rel] = {"n": rec["n"] + 1, "at": now}
+                busy = True                # one render at a time (render.yml's concurrency group)
+        else:
+            last = next((r for r in renders if r["conclusion"] == "failure"), None)
+            errs = _errors(last["databaseId"]) if last else []
+            alerts.append((f"board:{rel}:gaveup",
+                           f"<b>{html.escape(board.get('topic', rel))}</b> ({rel}) still has no video after {RETRIES} "
+                           f"automatic re-renders.<br>Last failed render: "
+                           f"{last['url'] if last else '-'}<br><code>{'<br>'.join(map(html.escape, errs))}</code>"))
+
+    # 2. failed workflow runs (new ones only)
+    for r in _runs(None, 80):
+        if r["conclusion"] != "failure" or r["name"] not in WATCH or now - _ts(r["createdAt"]) > 24 * 3600:
+            continue
+        if str(r["databaseId"]) in st["reported"]:
+            continue
+        errs = _errors(r["databaseId"])
+        alerts.append((f"run:{r['databaseId']}",
+                       f"<b>{html.escape(r['name'])}</b> failed {r['createdAt'][:16].replace('T', ' ')} UTC "
+                       f"({r['url']})<br><code>{'<br>'.join(map(html.escape, errs))}</code>"))
+        st["reported"].append(str(r["databaseId"]))
+
+    # 3. dead chains
+    if held:
+        pr = _runs("pendingrender.yml", 5)
+        if not any(p["status"] != "completed" for p in pr) and \
+                now - max((_ts(p["createdAt"]) for p in pr), default=0) > 90 * 60:
+            actions.append("pending-render: no check for 90+ min while boards are held -> started one")
+            if not dry:
+                _gh("workflow", "run", "pendingrender.yml")
+
+    # 4. the daily writer (Claude cloud routine) left no board for last night's cycle
+    if 9 <= ist.hour < 14:
+        cyc = _cycle_date(ist)             # 09:00-14:00 IST: last night's cycle (the date formula rolls over at 14:00)
+        if not (ROOT / "boards" / f"{cyc}.json").exists():
+            alerts.append((f"daily:{cyc}", f"No script for the {cyc} cycle: the daily writer (Claude routine, 20:00 IST "
+                                           f"onwards) didn't release or write a board. Check the routine's runs on "
+                                           f"claude.ai/code; the queue has {len(glob.glob(str(ROOT / 'boards/queue/*.json')))} scripts."))
+
+    first = not STATE.exists()
+    new = [(k, body) for k, body in alerts if k not in st["alerts"]]
+    if first and new:   # the first run only records what was already broken (summarised in the report, not mailed)
+        print(f"[watchdog] first run: {len(new)} existing problems recorded, not mailed")
+        st["alerts"] += [k for k, _ in new]
+        new = []
+    st["reported"] = st["reported"][-300:]
+    st["alerts"] = (st["alerts"] + [k for k, _ in new])[-300:]
+    if actions:   # no timestamp in the file: an unchanged state makes no commit
+        st["last_actions"] = [f"{datetime.now(settings.TZ):%Y-%m-%d %H:%M} IST {a}" for a in actions]
+    for a in actions:
+        print(f"[watchdog] FIX: {a}")
+    for k, body in new:
+        print(f"[watchdog] ALERT {k}: {re.sub('<[^>]+>', ' ', body)[:300]}")
+    if new and not dry and os.getenv("GMAIL_USER") and os.getenv("WATCHDOG_EMAIL", "true") != "false":
+        from . import notify
+        notify.send(f"🛠️ YT robot: {len(new)} problem{'s' if len(new) > 1 else ''} it couldn't fix",
+                    "<p>The watchdog fixes what it can by itself (re-renders, restarts). These need a look:</p>"
+                    + "".join(f"<p>{b}</p>" for _, b in new)
+                    + (f"<p>Fixed by itself this hour: {html.escape('; '.join(actions))}</p>" if actions else ""))
+    if not dry:
+        STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
+    if not actions and not new:
+        print("[watchdog] nothing new to fix or report")
+    return st
+
+
+def main() -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry", action="store_true")
+    check(ap.parse_args().dry)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

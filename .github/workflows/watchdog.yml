@@ -1,0 +1,44 @@
+# Silent-failure watchdog (owner 2026-12-20). Every hour: re-render a dated board that never became a video (max 2
+# tries), restart a dead pending-render chain, and email ONLY what it couldn't fix (each problem once):
+# new workflow failures, a board that still fails after 2 re-renders, no script from the daily writer by 09:00 IST.
+# GitHub runs hourly crons late or not at all under load, so each run also starts the next one ~55 min later.
+name: watchdog
+on:
+  schedule: [{ cron: "43 * * * *" }]
+  workflow_dispatch:
+concurrency: { group: watchdog, cancel-in-progress: false }
+permissions: { contents: write, actions: write }
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
+      WATCHDOG_EMAIL: ${{ vars.WATCHDOG_EMAIL }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - run: echo "T0=$(date +%s)" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 50 }   # board commit times
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Check, fix, report
+        run: python -m ytauto.watchdog
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/watchdog.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "chore(watchdog): state"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done
+      - name: Chain the next check
+        if: always()
+        run: |
+          waiting=$(gh run list -w watchdog.yml -L 5 --json status --jq '[.[]|select(.status=="queued" or .status=="waiting" or .status=="pending")]|length')
+          [ "$waiting" = "0" ] || { echo "a watchdog run is already waiting"; exit 0; }
+          left=$(( 55*60 - ($(date +%s) - T0) )); [ $left -gt 0 ] && sleep $left
+          gh workflow run watchdog.yml
