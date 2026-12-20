@@ -106,7 +106,7 @@ export const Captions: React.FC<{ words: z.infer<typeof Word>[] }> = ({ words })
   const chunk = chunks.find((c, i) => t >= c[0].t && t < (chunks[i + 1]?.[0].t ?? c[c.length - 1].e + 0.4));
   if (!chunk) return null;
   return (
-    <div style={{ position: "absolute", bottom: 64, width: "100%", textAlign: "center", fontFamily: telugu, fontWeight: 700,
+    <div style={{ position: "absolute", bottom: 120, width: "100%", textAlign: "center", fontFamily: telugu, fontWeight: 700,
       fontSize: 54, color: "#fff", textShadow: "0 3px 0 #000, 0 0 18px rgba(0,0,0,0.9)" }}>
       {chunk.map((w, i) => (
         <span key={i} style={{ color: t >= w.t && t < w.e + 0.05 ? C.badge : "#fff", margin: "0 10px" }}>{w.w}</span>
@@ -135,7 +135,9 @@ export const RomanCaptions: React.FC<{ roman: string; words: z.infer<typeof Word
   const chunk = chunks[k];
   const active = chunk.findIndex((w, i) => t >= w.t && t < (chunk[i + 1]?.t ?? w.e + 0.05));
   return (
-    <div style={{ position: "absolute", bottom: 58, width: "100%", textAlign: "center", fontFamily: inter, fontWeight: 700,
+    // 120 px (11 %) up: YouTube's progress bar + buttons cover the bottom ~11 % on hover/pause, and broadcast
+    // title-safe keeps text in the central 90 % (EBU R95). It sat at 58 px, under the controls.
+    <div style={{ position: "absolute", bottom: 120, width: "100%", textAlign: "center", fontFamily: inter, fontWeight: 700,
       fontSize: 50, color: "#fff", textShadow: "0 3px 0 #000, 0 0 16px rgba(0,0,0,0.9)" }}>
       {chunk.map((w, i) => (
         <span key={i} style={i === active ? { background: C.badge, color: C.ink, textShadow: "none", padding: "0 8px",
