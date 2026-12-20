@@ -170,15 +170,21 @@ export const ChapterCard: React.FC<{ chapter: z.infer<typeof ChapterS>; duration
         padding: "4px 22px", borderRadius: 6, opacity: inn, transform: `translateY(${(1 - inn) * 20}px)`, marginBottom: 22 }}>
         {(chapter.kicker || `CHAPTER ${String(chapter.number).padStart(2, "0")}`).toUpperCase()}</div>
       <div style={{ width: 520 * rule, height: 5, background: C.badge, borderRadius: 3, marginBottom: 30 }} />
-      {/* typewriter title (Johnny Harris's "retro typer"): grapheme by grapheme, so Telugu clusters never split */}
-      <div style={{ fontFamily: `${telugu}, ${oswald}`, fontWeight: 700, fontSize: 92, color: "#F8FAFC", textAlign: "center",
-        maxWidth: 1500, opacity: inn, position: "relative" }}>
-        <span style={{ visibility: "hidden" }}>{chapter.title}</span>
-        <span style={{ position: "absolute", left: 0, right: 0, top: 0 }}>
-          {typed(chapter.title, frame, fps)}<span style={{ opacity: Math.floor(frame / (fps * 0.27)) % 2 ? 0 : 0.9,
-            color: C.badge }}>|</span>
-        </span>
-      </div>
+      {/* typewriter title (Johnny Harris's "retro typer"): grapheme by grapheme, so Telugu clusters never split; it
+          types left to right inside the finished title's box (no re-centring jitter). Long titles just rise in. */}
+      {graphemes(chapter.title).length <= 30 ? (
+        <div style={{ fontFamily: `${telugu}, ${oswald}`, fontWeight: 700, fontSize: 92, color: "#F8FAFC", opacity: inn,
+          position: "relative", whiteSpace: "nowrap" }}>
+          <span style={{ visibility: "hidden" }}>{chapter.title}</span>
+          <span style={{ position: "absolute", left: 0, top: 0 }}>
+            {typed(chapter.title, frame, fps)}
+            {frame < fps * 0.85 && <span style={{ color: C.badge, opacity: Math.floor(frame / (fps * 0.12)) % 2 ? 0.2 : 1 }}>|</span>}
+          </span>
+        </div>
+      ) : (
+        <div style={{ fontFamily: `${telugu}, ${oswald}`, fontWeight: 700, fontSize: 92, color: "#F8FAFC", textAlign: "center",
+          maxWidth: 1500, opacity: inn, transform: `translateY(${(1 - inn) * 40}px)` }}>{chapter.title}</div>
+      )}
       {chapter.of && chapter.of > 1 && (
         /* progress (James Jani: puzzle pieces / countdowns give "a sense of progression"): one segment per chapter,
            the done ones solid, this one filling */
@@ -200,9 +206,12 @@ export const ChapterCard: React.FC<{ chapter: z.infer<typeof ChapterS>; duration
 };
 
 /** The first part of `text` typed by `frame`: ~0.55 s for any title, by grapheme (Intl.Segmenter: Telugu-safe). */
+const graphemes = (text: string): string[] => (Intl as any).Segmenter
+  ? Array.from(new (Intl as any).Segmenter("te", { granularity: "grapheme" }).segment(text), (g: any) => g.segment as string)
+  : Array.from(text);
+
 const typed = (text: string, frame: number, fps: number): string => {
-  const seg = (Intl as any).Segmenter ? Array.from(new (Intl as any).Segmenter("te", { granularity: "grapheme" }).segment(text), (g: any) => g.segment as string)
-    : Array.from(text);
+  const seg = graphemes(text);
   const n = Math.round(interpolate(frame, [fps * 0.15, fps * 0.7], [0, seg.length], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
   return seg.slice(0, n).join("");
 };
