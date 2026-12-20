@@ -17,10 +17,10 @@
   },
   "boards/queue/kailasa.json": {
    "board_id": "kailasa",
-   "done": 0,
+   "done": 8,
    "total": 10,
-   "pct": 0,
-   "ready": false
+   "pct": 80,
+   "ready": true
   },
   "boards/queue/khasi.json": {
    "board_id": "khasi",
