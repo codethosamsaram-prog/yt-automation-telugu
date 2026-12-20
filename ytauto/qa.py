@@ -215,6 +215,8 @@ def run_motion(board: dict[str, Any], video: Path, info: dict[str, Any], log=Non
     photos += [sh["photo"]["src"] for s in props["scenes"] if s["type"] == "story" for sh in s["shots"]
                if not sh.get("punch")]
     dupes = sorted({p for p in photos if photos.count(p) > 1})
+    if dupes:   # name them in the run log: the report file is only in the (large) artifact
+        print(f"[qa] repeated pictures: {[(Path(d).name, photos.count(d)) for d in dupes][:12]}", flush=True)
     frozen = freezes(video)
     loud = loudness(video)
     mus = stems(video, settings.OUTPUT / "voice.wav", {"sfx_cues": _motion_sfx_times(props)})
