@@ -303,6 +303,25 @@ def _story(raw: dict, words: list[dict], frames: int, t_in: int, base: Path, use
 PUNCH_ENERGY, PUNCH_MIN_S, PUNCH_SCALE = 1.15, 2.8, 1.15
 
 
+def _sync_items(items: list[dict], words: list[dict]) -> None:
+    """Each checklist tick lands 0.1 s before the narration word it names (Mayer's temporal contiguity principle:
+    words and their picture at the same moment, d ~ 1.2 across studies; Mayer 2009, Multimedia Learning). Was the
+    writer's guess at ~1.56 words/s. Items are matched in order; an item with no matching word keeps its 'at'."""
+    strip = " .,!?…'\"‘’“”:;()-"
+    toks = [w["w"].strip(strip) for w in words]
+    j, prev = 0, None
+    for it in items:
+        keys = [k.strip(strip) for k in str(it.get("text", "")).split() if len(k.strip(strip)) >= 2]
+        hit = next((n for n in range(j, len(toks))
+                    if any(toks[n].startswith(k[:max(2, len(k) - 2)]) for k in keys)), None)
+        if hit is not None:
+            it["at"] = round(max(0.2, words[hit]["t"] - 0.1), 2)
+            j = hit + 1
+        elif prev is not None:
+            it["at"] = round(max(float(it.get("at") or 0), prev + 0.6), 2)   # unmatched: keep the order
+        prev = float(it.get("at") or 0)
+
+
 def _max_shot_s(energy: float) -> float:
     """Longest a still may hold before a punch-in, by the act's energy (motion_engine._arc): 2.8 s at the hook and
     climax (energy 1.15+), 4.2 s at normal energy, 5.2 s in the calm middle. Cutting 2016: shots shorten toward the
@@ -453,6 +472,8 @@ def build(script_path: Path) -> Path:
                                 "source_url": raw["fact"]["source"]})
             else:
                 s["document"] = {**s["document"], "src": _asset(s["document"]["src"], base)}
+        if s["type"] == "checklist" and s.get("words"):
+            _sync_items(s["checklist"].get("items") or [], s["words"])
         if s["type"] == "split":
             for side in ("left", "right"):
                 spec = s["split"][side]
