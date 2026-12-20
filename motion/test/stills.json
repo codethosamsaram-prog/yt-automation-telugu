@@ -1,0 +1,15 @@
+{
+ "fps": 30, "transitionFrames": 9, "captions": false, "romanCaptions": true,
+ "scenes": [
+  {"id": "c1", "type": "chapter", "durationInFrames": 48, "transitionIn": "cut",
+   "chapter": {"number": 3, "of": 6, "title": "సూర్యుడి రథం ఎలా కట్టారు?", "kicker": "THE CHARIOT", "preview": "test/photo.jpg"}},
+  {"id": "s1", "type": "story", "durationInFrames": 150, "transitionIn": "cut",
+   "roman": "Aa gudi oka pedda raathi ratham la kattaaru",
+   "words": [{"w": "ఆ", "t": 0.2, "e": 0.4}, {"w": "గుడి", "t": 0.45, "e": 0.8}, {"w": "రథం", "t": 1.0, "e": 1.5}],
+   "shots": [
+     {"photo": {"src": "test/photo.jpg", "motion": "push_in", "focus": [0.55, 0.45]}, "from": 0,
+      "label": "STONE CHARIOT", "labelSub": "రాతి రథం", "labelAt": 20},
+     {"photo": {"src": "test/photo.jpg", "motion": "push_in", "focus": [0.55, 0.45]}, "from": 80, "punch": 1.15}
+   ]}
+ ]
+}
