@@ -401,6 +401,9 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
             if len(sent.split()) > 13:
                 board["warnings"].append(f"beat {i}: a {len(sent.split())}-word sentence; keep sentences to 7-11 words")
     board["warnings"] += spoken_problems([b["narration"] for b in board["beats"]])
+    thinned = thin_labels(board["beats"])   # critic T9 (render 2026-12-19: 44% labelled, 3 back-to-back)
+    if thinned:
+        board["warnings"].append(f"thinned {thinned} on-screen labels (target: 25-35% of story beats, never two beats in a row)")
     te_labels = [sh["label"] for b in board["beats"] for sh in b["shots"]
                  if sh.get("label") and re.search(r"[\u0c00-\u0c7f]", sh["label"])]
     if te_labels:   # owner 2026-12-19: important words on screen in ENGLISH, the Telugu meaning small under it
@@ -427,6 +430,44 @@ PUNCH = ("అసలు కథ", "అడ్డం తిరిగ", "రివర
          "బూడిదై", "మామూలు విషయం కాదు", "దిమ్మతిరిగే", "కళ్లు తిరిగే", "ఒక్క దెబ్బతో", "బద్దలు", "తేల్చి చెప్ప",
          "పక్కా", "ఒక్క మాటలో", "ఊహించండి", "నమ్మలేకపోతున్నారా", "మీరైతే")
 HEDGES = ("అంటారు", "చెబుతారు", "చెప్తారు", "అని అంటారు")
+
+
+def thin_labels(beats: list[dict], max_share: float = 0.35) -> int:
+    """Enforce the T9 label rhythm at the source: drop the label (and label_te) on the 2nd of two labelled beats in a
+    row, then on every other labelled beat that is not a reveal until at most `max_share` of the shot beats carry one.
+    Returns how many labels were removed."""
+    def has(b: dict) -> bool:
+        return any(sh.get("label") for sh in b.get("shots") or [])
+
+    def strip(b: dict) -> None:
+        for sh in b["shots"]:
+            sh["label"] = ""
+            sh["label_te"] = ""
+
+    shot_beats = [b for b in beats if b.get("shots")]
+    removed = 0
+    prev = False
+    for b in beats:
+        cur = has(b)
+        if cur and prev:
+            strip(b)
+            removed += 1
+            cur = False
+        prev = cur
+    cap = int(max_share * len(shot_beats))
+    labelled = [b for b in shot_beats if has(b)]
+    for b in labelled[1::2]:
+        if len(labelled) - removed_extra(labelled, b) <= cap:
+            break
+        if not b.get("reveal"):
+            strip(b)
+            removed += 1
+    return removed
+
+
+def removed_extra(labelled: list[dict], upto: dict) -> int:
+    """How many of `labelled` have already lost their label (cheap recount for the cap loop)."""
+    return sum(not any(sh.get("label") for sh in b["shots"]) for b in labelled)
 
 
 def spoken_problems(lines: list[str]) -> list[str]:
