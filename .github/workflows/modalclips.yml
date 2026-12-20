@@ -42,4 +42,6 @@ jobs:
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
           [ -e data/modal_ledger.json ] && git add data/modal_ledger.json
-          git commit -qm "chore(modal): clip ledger" && git pull -q --rebase && git push -q || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "chore(modal): clip ledger"
+          bash tools/push_retry.sh   # the $10 cap is counted from this file: never lose an entry silently

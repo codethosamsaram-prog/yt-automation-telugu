@@ -122,8 +122,8 @@ jobs:
             git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
             msg="clips-first: hold $STORYBOARD until its clips are made"
             [ -e "data/pending_clips/$(basename "$STORYBOARD")" ] || msg="clips-first: $STORYBOARD released (clips ready or waited 48 h)"
-            git add -A data/pending_clips && git commit -qm "$msg" \
-              && git pull -q --rebase && git push -q || true
+            git add -A data/pending_clips && git commit -qm "$msg"
+            bash tools/push_retry.sh || true   # the render must go on; push_retry leaves an ::error:: annotation
           fi
 
       - name: Phone takes
@@ -193,7 +193,13 @@ jobs:
         if: always()
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
-          git add logs/ thumbs/ data/gpu_ledger.json; git add -A data/pending_clips 2>/dev/null; git commit -qm "chore(render): run ${{ github.run_number }} log" && git pull -q --rebase && git push -q || true
+          # 2026-12-20: a missing path made `git add` exit 128 before the commit, and `|| true` hid a lost push. The
+          # history entry (video_id) lives here: losing it makes the watchdog re-render an uploaded video.
+          for p in logs thumbs data/gpu_ledger.json data/pending_clips; do [ -e "$p" ] && git add -A "$p"; done
+          git diff --cached --quiet && { echo "nothing to save"; exit 0; }
+          git commit -qm "chore(render): run ${{ github.run_number }} log"
+          # never exit 1 here: the review email below needs success() (the video may already be uploaded)
+          bash tools/push_retry.sh || echo "::error::run log NOT saved (logs/history.json may miss this upload)"
 
       - name: Email - ready for review
         if: steps.gate.outputs.go == '1' && (success() && env.UPLOAD == 'true')
