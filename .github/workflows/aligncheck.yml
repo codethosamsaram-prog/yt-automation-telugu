@@ -37,7 +37,7 @@ jobs:
               toks = line.split()
               if len(truth) != len(toks):
                   print(f"line {k}: edge gave {len(truth)} boundaries for {len(toks)} tokens; skipped"); continue
-              t0 = time.time(); got = align.align(wav, toks); dt = time.time() - t0
+              import os; os.environ["ALIGN"] = "on"; t0 = time.time(); got = align.align(wav, toks); dt = time.time() - t0
               import os; os.environ["ALIGN"] = "off"; prop = human_voice.word_times(toks, wav); os.environ["ALIGN"] = "on"
               assert got, "aligner returned None"
               ea = [abs(g[0] - t["t"]) for g, t in zip(got, truth)]; ep = [abs(p[0] - t["t"]) for p, t in zip(prop, truth)]

@@ -84,7 +84,7 @@ def _viterbi(logp, targets: list[int], blank: int):
 
 def align(wav: Path, tokens: list[str]) -> list[tuple[float, float]] | None:
     """(start, end) seconds per token, or None when the aligner isn't available or the result looks wrong."""
-    if os.getenv("ALIGN", "on") == "off" or not tokens:
+    if os.getenv("ALIGN", "off") != "on" or not tokens:   # on after align-check proves it
         return None
     try:
         import numpy as np
