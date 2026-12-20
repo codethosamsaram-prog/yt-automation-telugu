@@ -361,7 +361,7 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
     flickering lamps, moving clouds; never make the building move). Places, temples, objects and art ONLY, **never a
     photo of a real person**. Pick a sharp, wide, landscape photo on the contact sheet.
   - Aim for about 1/3 each. Image+text clips move less, so give them gentle camera moves, not big physical action.
-- **Real video footage (owner 2026-12-19 "add real video also"): 6-12 `footage` shots per video**, besides the AI clips.
+- **Real video footage (owner 2026-12-19 "add real video also", 2026-12-20 "add more"): 10-15 `footage` shots per video**, besides the AI clips.
   `{"footage": "<English query>", "footage_pick": N, "search": "<fallback photo>", "motion": ...}` plays a REAL,
   free-licensed clip (Wikimedia Commons first, then Pexels, then Pixabay; `ytauto/footage.py`, credited in the
   description). List the candidates with `python -m ytauto.footage "<query>"` and pick by number; stock results need
@@ -374,7 +374,7 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   fort, lamps, sunrise...; `footage.related_queries`). Nothing at all = the `search` photo, so it never breaks a render.
   ThinkDeep's own real footage is a framed news clip over a blurred picture; ours plays full-screen.
   **Auto top-up (owner 2026-12-20 "include real or related videos"):** at render time `enhance.footage_shots` turns
-  real-photo shots into footage until the video has 6 (`FOOTAGE_MIN`), one per ~6 beats, chapter openings first,
+  real-photo shots into footage until the video has 10 (`FOOTAGE_MIN`; owner 2026-12-20 "add more real videos"), one per ~4 beats, chapter openings first,
   only where a clip exists right now; related fallback there is nature/weather/daily life only, never another
   building. Stock montages are cut to their longest single shot (PySceneDetect). Your own footage shots still come first.
 - **Shorts:** set top-level `"shorts": [{"from": <beat>, "to": <beat>, "title": "<Telugu hook | English>"}, ...]`, 2 of

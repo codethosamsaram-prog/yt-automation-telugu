@@ -146,7 +146,7 @@ def measure(props: dict, board: dict, qa: dict) -> tuple[dict, list[dict]]:
     # T13 real video footage (owner 2026-12-20 "include real or related videos"); measured, not in the score (WEIGHTS)
     # so history.jsonl scores stay comparable
     real = sum(1 for t in content for sh in t["shots"] if _real_vid(sh))
-    want = int(os.getenv("FOOTAGE_MIN") or 6)
+    want = int(os.getenv("FOOTAGE_MIN") or 10)
     m["T13"] = {"pass": real >= want, "real_videos": real, "target": want}
     if not m["T13"]["pass"]:
         gaps.append(_gap("T13", "medium", f"only {real} real video clips (target {want}+)", m["T13"],

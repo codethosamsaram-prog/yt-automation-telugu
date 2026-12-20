@@ -287,8 +287,8 @@ def evidence_scenes(board: dict[str, Any], log=None, dry: bool = False) -> int:
     return len(added)
 
 
-FOOTAGE_MIN = int(os.getenv("FOOTAGE_MIN", "6"))     # owner 2026-12-19/20: "include real or related videos"
-FOOTAGE_GAP = 6                                        # beats between auto footage shots (spread through the film)
+FOOTAGE_MIN = int(os.getenv("FOOTAGE_MIN", "10"))    # owner 2026-12-20 "add more real videos" (was 6)
+FOOTAGE_GAP = 4                                        # beats between auto footage shots (spread through the film)
 # related stock kinds that show ANOTHER building: never on an auto top-up (a Rajasthan fort on a Konark line);
 # nature, weather and daily life are fine as related footage
 PLACE_KINDS = {"india temple", "rajasthan fort", "stone carving india"}
@@ -307,7 +307,7 @@ def footage_shots(board: dict[str, Any], log=None, dry: bool = False, probe=None
         return 0
     known: dict[str, bool] = {}
     import time
-    t_end = time.time() + float(os.getenv("FOOTAGE_PROBE_S", "150"))   # searches are slow when Commons is busy
+    t_end = time.time() + float(os.getenv("FOOTAGE_PROBE_S", "300"))   # searches are slow when Commons is busy
 
     def ok(q: str) -> bool:
         if q not in known:
