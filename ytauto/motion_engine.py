@@ -232,6 +232,7 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
     _cuts(scenes)
     _ambience(scenes, board)
     _thumb_echo(scenes, board, log)
+    _space_labels(scenes, log)
     mood = audio.music_mood(board)
     track, vol, duck = audio.MOODS.get(mood, (mood, 0.14, 0.45))
     music = audio.ensure_assets().get(track) or audio.pick_music()
@@ -368,6 +369,30 @@ def _lerp(pts: list[tuple[float, float]], x: float) -> float:
 
 
 WHIP_GAP = 4   # scenes between two whips
+
+
+def _space_labels(scenes: list[dict], log) -> None:
+    """Keyword labels stay rare enough to signal (Mayer's signaling principle loses its effect when everything is
+    cued; critic T9 Ramappa: 26% of beats, 5 back-to-back). A story beat right after a labelled story beat loses its
+    labels, unless it is a reveal or a chapter's first beat. Quotes are kept (sourced text, written on purpose)."""
+    dropped, prev = 0, False
+    for sc in scenes:
+        if sc.get("type") == "chapter":
+            prev = False
+            continue
+        if sc.get("type") != "story":
+            prev = False
+            continue
+        has = any(sh.get("label") for sh in sc.get("shots") or [])
+        if has and prev and not sc.get("reveal"):
+            for sh in sc["shots"]:
+                if sh.pop("label", None):
+                    sh.pop("label_te", None)
+                    dropped += 1
+            has = False
+        prev = has
+    if dropped:
+        log.event("motion", f"labels: dropped {dropped} on back-to-back beats (critic T9)")
 
 
 def _cuts(scenes: list[dict]) -> None:
