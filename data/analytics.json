@@ -1,5 +1,5 @@
 {
- "week_ending": "2026-12-13",
+ "week_ending": "2026-12-20",
  "videos": [
   {
    "video": "t9N5DjG73rw",
@@ -8,6 +8,7 @@
    "averageViewDuration": 63,
    "averageViewPercentage": 199.26,
    "subscribersGained": 0,
+   "likes": 0,
    "title": "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood"
   },
   {
@@ -17,7 +18,28 @@
    "averageViewDuration": 24,
    "averageViewPercentage": 98.64,
    "subscribersGained": 0,
+   "likes": 0,
    "title": "వరదలో కూడా కూలని ఆలయం! | Kedarnath #Shorts"
+  },
+  {
+   "video": "4tJl9rQ2Q7k",
+   "views": 1,
+   "estimatedMinutesWatched": 8,
+   "averageViewDuration": 496,
+   "averageViewPercentage": 99.86,
+   "subscribersGained": 0,
+   "likes": 0,
+   "title": "ఈ స్తంభం గాల్లో ఎలా వేలాడుతోంది?! | Lepakshi's Hanging Pillar Mystery"
+  },
+  {
+   "video": "ViEIYWBCC9U",
+   "views": 1,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 126,
+   "averageViewPercentage": 21.09,
+   "subscribersGained": 0,
+   "likes": 0,
+   "title": "ఈ స్తంభం గాల్లో ఎలా వేలాడుతోంది?! | Lepakshi's Hanging Pillar Mystery"
   },
   {
    "video": "nWrRw06kTPE",
@@ -26,17 +48,22 @@
    "averageViewDuration": 31,
    "averageViewPercentage": 97.57,
    "subscribersGained": 0,
+   "likes": 0,
    "title": "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood"
   }
  ],
  "best_retention": [
   "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood",
+  "ఈ స్తంభం గాల్లో ఎలా వేలాడుతోంది?! | Lepakshi's Hanging Pillar Mystery",
   "వరదలో కూడా కూలని ఆలయం! | Kedarnath #Shorts",
-  "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood"
+  "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood",
+  "ఈ స్తంభం గాల్లో ఎలా వేలాడుతోంది?! | Lepakshi's Hanging Pillar Mystery"
  ],
  "most_subscribers": [
   "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood",
   "వరదలో కూడా కూలని ఆలయం! | Kedarnath #Shorts",
+  "ఈ స్తంభం గాల్లో ఎలా వేలాడుతోంది?! | Lepakshi's Hanging Pillar Mystery",
+  "ఈ స్తంభం గాల్లో ఎలా వేలాడుతోంది?! | Lepakshi's Hanging Pillar Mystery",
   "వరదలో కూడా కూలని ఆలయం! | How Kedarnath Survived the 2013 Flood"
  ],
  "weakest_retention": []
