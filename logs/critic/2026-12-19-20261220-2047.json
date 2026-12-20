@@ -1,0 +1,204 @@
+{
+ "board": "2026-12-19",
+ "topic": "Roopkund Skeleton Lake: Himalayan skeletons, the 2019 DNA study and the Mediterranean mystery",
+ "at": "20261220-2047",
+ "run": "50669614786",
+ "commit": "c56165dbb2b826221c9a04fad76f8e4aefa24cd1",
+ "score": 63.0,
+ "metrics": {
+  "T1": {
+   "pass": true,
+   "failed": []
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 706
+  },
+  "T3": {
+   "pass": false,
+   "median_shot_s": 2.27,
+   "long_share": 0.019
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 5.8,
+   "first_chapter_s": 72.2
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 5,
+   "planned": 233
+  },
+  "T13": {
+   "pass": true,
+   "real_videos": 10,
+   "target": 10
+  },
+  "T7": {
+   "pass": false,
+   "real_share": 0.0
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 21,
+   "longest_gap_beats": 10
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.167,
+   "back_to_back": 1
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 6,
+   "longest_s": 143
+  },
+  "T11": {
+   "pass": false,
+   "polish": 7.0,
+   "bad_frames": 3
+  },
+  "T12": {
+   "pass": false,
+   "score": 5.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 9: Garbled Telugu text in overlay 'డీఎస్‌ఎ'",
+   "evidence": {
+    "frame": 1,
+    "beat": 9
+   },
+   "next_step": "regenerate text overlay with correct spelling 'డీఎన్‌ఏ'",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 84: Garbled English watermark text 'REPRESENTATIONAL' and slightly blurry lab equipment",
+   "evidence": {
+    "frame": 9,
+    "beat": 84
+   },
+   "next_step": "remove AI watermarks in post-processing and enhance prompt for sharper lab machinery",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 93: Subtitle text cuts off awkwardly ('daanni eeemes')",
+   "evidence": {
+    "frame": 10,
+    "beat": 93
+   },
+   "next_step": "re-time and edit caption break in subtitle config",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "visual polish 7.0/10 (target 8+)",
+   "evidence": [
+    {
+     "frame": 0,
+     "ok": true,
+     "problem": "",
+     "fix": ""
+    },
+    {
+     "frame": 1,
+     "ok": false,
+     "problem": "Garbled Telugu text in overlay 'డీఎస్‌ఎ'",
+     "fix": "regenerate text overlay with correct spelling 'డీఎన్‌ఏ'"
+    },
+    {
+     "frame": 2,
+     "ok": true,
+     "problem": "",
+     "fix": ""
+    }
+   ],
+   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
+   "where": "ytauto/prompts.py, motion/"
+  },
+  {
+   "target": "T3",
+   "severity": "high",
+   "gap": "median shot 2.3 s, 2% of shots over 5.5 s",
+   "evidence": {
+    "longest(shot_s, beat)": [
+     [
+      8.0,
+      49
+     ],
+     [
+      6.9,
+      72
+     ],
+     [
+      6.6,
+      132
+     ],
+     [
+      6.1,
+      38
+     ],
+     [
+      5.8,
+      90
+     ]
+    ]
+   },
+   "next_step": "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
+   "where": "CLAUDE.md shots rule, ytauto/writer.py, ytauto/motion_engine.py"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 5.0/10: Multiple focal points (DNA zoom, red circles, floating text blocks) create visual clutter at mobile scale.; Red circles with connecting lines are unnecessary and confusing.; Text is split awkwardly into two separate black boxes/regions, hurting readability.",
+   "evidence": [
+    "Multiple focal points (DNA zoom, red circles, floating text blocks) create visual clutter at mobile scale.",
+    "Red circles with connecting lines are unnecessary and confusing.",
+    "Text is split awkwardly into two separate black boxes/regions, hurting readability."
+   ],
+   "next_step": "Remove the red zoom-in circles and lines. Consolidate the Telugu text into one punchy, large 2-line phrase with high contrast (e.g., 'రూప్‌కుండ్ సరస్సులో గ్రీకులు?!'), placed cleanly against the dark background, and let the creepy lake full of skeletons be the single clear focal point.",
+   "where": "ytauto/editor.py thumbnail(), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T7",
+   "severity": "medium",
+   "gap": "real photos 0% of shots (target 30-55%)",
+   "evidence": {
+    "pass": false,
+    "real_share": 0.0
+   },
+   "next_step": "writer: pick more/fewer archive shots",
+   "where": "CLAUDE.md, research/build_*_board.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 17% of story beats, 1 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.167,
+    "back_to_back": 1
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "regenerate text overlay with correct spelling 'డీఎన్‌ఏ'",
+  "remove AI watermarks in post-processing and enhance prompt for sharper lab machinery",
+  "re-time and edit caption break in subtitle config"
+ ]
+}
