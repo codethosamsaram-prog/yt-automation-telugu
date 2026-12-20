@@ -107,7 +107,8 @@ export const DocumentaryProps = z.object({
   sfxVolume: z.number().default(0.35),
   ambienceVolume: z.number().default(0.03),
   // music per act (motion_engine._music_acts): track src from scene index; [] = the single "music" bed
-  musicCues: z.array(z.object({ src: z.string(), scene: z.number().int().nonnegative() })).default([]), // place sound far under the voice (motion_engine._ambience)
+  musicCues: z.array(z.object({ src: z.string(), scene: z.number().int().nonnegative(),
+    onset: z.number().nonnegative().default(0) })).default([]), // onset: s of the track's first strong hit (motion_engine._first_hit) // place sound far under the voice (motion_engine._ambience)
   captionFont: z.string().default("Noto Sans Telugu"),
   captions: z.boolean().default(false), // ThinkDeep/LifeOrama burn in none: a cleaner cinematic frame
   romanCaptions: z.boolean().default(false), // ThinkDeep 2026-12: the line in English letters on some beats

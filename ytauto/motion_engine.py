@@ -282,13 +282,36 @@ def _music_acts(scenes: list[dict], base: Path) -> list[dict]:
             continue
         i = min(near, key=lambda c: abs(pos[c] - target))
         if Path(cues[-1]["src"]) != track:
-            cues.append({"src": str(track), "scene": i})
+            cues.append({"src": str(track), "scene": i, "onset": _first_hit(track)})
         last = i
     if Path(cues[-1]["src"]) == tension:               # never end the video in tension: home at the last chapter card
         late = [i for i in chapters if i > cues[-1]["scene"] and pos[i] >= 0.85]
         if late:
-            cues.append({"src": str(base), "scene": late[-1]})
+            cues.append({"src": str(base), "scene": late[-1], "onset": _first_hit(base)})
     return cues
+
+
+def _first_hit(track: Path, lo: float = 1.6, hi: float = 12.0) -> float:
+    """Seconds into `track` of its first strong onset after `lo` (spectral flux > mean + 2.5 sd). build.py trims the
+    act's track so this hit lands as the chapter title appears: "cut to the beat on hard cuts" (AIR long-form
+    study); picture events locked to musical beats read as intended (Davis & Agrawala 2018, "Visual Rhythm and
+    Beat", SIGGRAPH). 0 = no clear hit: the track just crossfades in as before."""
+    try:
+        import numpy as np
+        sig = audio._read(track)
+        sr = audio.SR
+        sig = sig[: int(sr * hi)]
+        hop, win = 512, 2048
+        frames = [sig[k:k + win] * np.hanning(win) for k in range(0, len(sig) - win, hop)]
+        mag = np.abs(np.fft.rfft(np.array(frames), axis=1))
+        flux = np.maximum(0, np.diff(mag, axis=0)).sum(axis=1)
+        t = (np.arange(len(flux)) + 1) * hop / sr
+        ok = t >= lo
+        thr = flux[ok].mean() + 2.5 * flux[ok].std()
+        hits = np.nonzero(ok & (flux > thr))[0]
+        return round(float(t[hits[0]]), 3) if len(hits) else 0.0
+    except Exception:  # noqa: BLE001 - alignment is a bonus
+        return 0.0
 
 
 

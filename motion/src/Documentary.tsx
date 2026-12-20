@@ -148,7 +148,10 @@ export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
         const len = Math.max(1, Math.round(to - from));
         return (
           <Sequence key={`m${k}`} from={Math.round(from)} durationInFrames={len}>
+            {/* the act's first strong hit lands as the chapter title appears (card start + transition) */}
             <Audio src={staticFile(c.src)} loop
+              trimBefore={k > 0 && c.onset > 0
+                ? Math.max(0, Math.round(c.onset * props.fps - (starts[c.scene] + T - from))) : undefined}
               volume={(f) => {
                 const g = f + from;
                 const fin = k === 0 ? Math.min(1, g / XF) : Math.min(1, f / XF);
