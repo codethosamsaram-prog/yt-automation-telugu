@@ -170,7 +170,16 @@ RELATED = [(r"temple|shrine|mandir|gudi|god|deity|puja|pooja", "india temple"), 
            (r"fort|palace|king|raja|empire|army|war|battle", "rajasthan fort"), (r"market|bazaar|trade|money|gold", "india market"),
            (r"city|hyderabad|delhi|mumbai|street|traffic", "india city"), (r"lake|pond|water", "india lake"),
            (r"sun|sunrise|sunset|dawn|sky", "sunrise india"), (r"fire|flame|burn", "fire flames"),
-           (r"stone|rock|carving|sculpture|statue", "stone carving india")]
+           (r"stone|rock|carving|sculpture|statue", "stone carving india"),
+           # 2026-12-20 "add more real videos" (Pexels gone): atmosphere b-roll that Commons/Pixabay have plenty of and
+           # that sits under almost any line of its kind (documentaries use it between story beats)
+           (r"night|dark|star|moon|mystery|secret|curse|ghost", "night sky stars"), (r"waterfall|falls", "waterfall"),
+           (r"wave|tide|ocean|storm|sea", "ocean waves"), (r"cloud|sky|weather|wind|heaven", "clouds timelapse"),
+           (r"fog|mist|haze|unknown|vanish|disappear", "fog forest"),
+           (r"book|manuscript|scripture|palm leaf|inscription|record|text|history|story", "old book"),
+           (r"incense|smoke|ritual|prayer|worship|puja|pooja", "incense smoke"), (r"candle|lamp|light|flame", "candle flame"),
+           (r"sand|desert|dune", "desert sand"), (r"bird|crow|eagle|parrot|vulture", "birds flying"),
+           (r"horse|chariot|cavalry", "horse running"), (r"cow|cattle|bull|nandi", "cow india")]
 
 
 def related_queries(query: str, hint: str = "") -> list[str]:
