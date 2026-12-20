@@ -267,18 +267,24 @@ B("ఇప్పటి కోహినూర్ కంటే దాదాపు �
           "realistic paper flutter in a breeze, the diamond does not move",
           "a soft breeze, paper rustle, a faint crystal shimmer")),
 ], reveal=True, tag=["paperweight", "jacob_size"])
-B("ప్రపంచ కుబేరుడు, ఒక పిసినారిలా ఎందుకు బతికాడు?",
-  "Prapancha kuberudu, oka pisinaarilaa endhuku bathikaadu?", 0, [
+B("ప్రపంచ కుబేరుడు అని పేరున్న మనిషి, ఒక పిసినారిలా ఎందుకు బతికాడు?",
+  "Prapancha kuberudu ani perunna manishi, oka pisinaarilaa endhuku bathikaadu?", 0, [
     S("a lonely silhouette of an elderly man in a Rumi cap at a tall palace window looking down at a busy street",
       "the richest man alone", "a plain sherwani, an empty room, a single chair", "wide from behind, 35 mm lens",
       P=NIZAM_BACK, Sx=PALACE, L=SUN, G=G_SEPIA),
 ])
-B("ఆ కోట్ల సంపద... చివరికి ఎక్కడికి వెళ్లింది?",
-  "Aa kotla sampadha... chivariki ekkadiki vellindhi?", 0, [
+B("ఆ కోట్ల సంపద, ఆ నగలు, ఆ బంగారం... చివరికి ఎక్కడికి వెళ్లాయి?",
+  "Aa kotla sampadha, aa nagalu, aa bangaaram... chivariki ekkadiki vellaayi?", 0, [
     S("an open empty iron treasury safe in a dark vault, a single gold coin left on the shelf",
       "the empty safe", "dust, cobwebs, a rusted key in the lock", "slow push in, 35 mm lens", Sx=VAULTR,
       L=LAMP, G=G_DARK),
     P("Nizam jewellery collection", cue="సంపద"),
+])
+B("ఈ రెండు ప్రశ్నలకు జవాబులు, పాత పత్రికల్లో, పార్లమెంట్ రికార్డుల్లో, కోర్టు తీర్పుల్లో దొరికాయి.",
+  "Ee rendu prashnalaku javaabulu, paatha pathrikallo, Parliament recordullo, court theerpullo dhorikaayi.", 0, [
+    S("stacks of old yellowed magazines, parliament record books and a thick court judgment on a library table",
+      "the evidence laid out", "a reading lamp, a magnifying glass, ribbon bookmarks, no readable text",
+      "top-down, 35 mm lens", P=NOBODY, Sx="a quiet old library reading room", W=INDOOR, L=LAMP, G=G_SEPIA),
 ])
 B("గత నెలే ఒక వార్త వచ్చింది. ఆ నగలు మళ్లీ బయటకు రాబోతున్నాయి.",
   "Gatha nelane oka vaartha vachchindhi. Aa nagalu malli bayataku raabothunnaayi.", 0,
@@ -318,8 +324,8 @@ B("ఆ సిల్వర్ జూబ్లీ వేడుకల మీదే 
       "the story reaching America", "coffee cup, folded newspaper, a typewriter in the background, no readable text",
       "top-down close-up, 50 mm lens", P=NOBODY, Sx="a 1930s New York café table", L=WINDOW, G=G_COOL),
 ], tag="time_cover")
-B("అప్పటి హైదరాబాద్ రాజ్యం, దాదాపు బ్రిటన్ దేశమంత పెద్దది.",
-  "Appati Hyderabad raajyam, dhaadhaapu Britain dheshamantha peddhadhi.", 1,
+B("అప్పట్లో నిజాం పాలించిన హైదరాబాద్ రాజ్యం, దాదాపు బ్రిటన్ దేశమంత పెద్దది.",
+  "Appatlo Nizam paalinchina Hyderabad raajyam, dhaadhaapu Britain dheshamantha peddhadhi.", 1,
   scene=MAP([(HYD, "హైదరాబాద్", 0.4), (GOLCONDA, "గోల్కొండ", 1.4), (MUMBAI, "బొంబాయి", 2.2),
              (CALCUTTA, "కలకత్తా", 2.8)], [[72.0, 12.0], [89.0, 24.0]]),
   tag="size")
@@ -331,8 +337,8 @@ B("అందులో కోటిన్నర మంది ప్రజలు. 
       "wide establishing shot, 28 mm lens", P="Telugu farmers in dhotis and turbans, women in cotton saris",
       Sx=DECCAN, W=HAZE, L=SUN, G=G_SEPIA, label="15 MILLION", te="కోటిన్నర మంది", cue="తొంభై"),
 ], tag="size")
-B("ఇప్పుడు ఆ పత్రిక వేసిన లెక్క వినండి.",
-  "Ippudu aa pathrika vesina lekka vinandi.", 1, [
+B("ఇప్పుడు ఆ అమెరికా పత్రిక వేసిన లెక్క, ఒక్కొక్కటిగా వినండి.",
+  "Ippudu aa America pathrika vesina lekka, okkokkatigaa vinandi.", 1, [
     S("an old brass abacus and a ledger with columns of numbers under a lamp", "the count beginning",
       "ink, a blotter, stacks of silver rupee coins", "close-up, 85 mm lens", P=NOBODY, Sx=PALACE),
 ])
@@ -380,6 +386,13 @@ B("మరి ఇంత డబ్బు ఎక్కడిది? గోల్క
       P="Deccan labourers in loincloths and turbans, seen at a distance", Sx=DECCAN, W=HAZE, L=SUN, G=G_SEPIA,
       cue="గనుల"),
 ], tag="golconda")
+B("పాత ఇంగ్లీష్ కవితల్లో అయితే, గోల్కొండ గనుల నుంచి వజ్రాలు ఆగకుండా ప్రవహిస్తాయి.",
+  "Paatha English kavithallo aithe, Golconda ganula nunchi vajraalu aagakundaa pravahisthaayi.", 1, [
+    S("a dreamlike river of sparkling diamonds pouring out of a rocky hillside cave under moonlight",
+      "the poets' dream of Golconda", "glittering stones, mist, a crumbling fort wall above",
+      "wide painterly shot, 35 mm lens", P=NOBODY, Sx=DECCAN, W="night mist", L="silver moonlight",
+      G=G_ROYAL, label="GOLCONDA"),
+], tag="golconda")
 B("కానీ కథ అడ్డం తిరిగింది. ఆ గనులు ఎప్పుడో ఖాళీ అయిపోయాయని టైమ్ పత్రికే రాసింది.",
   "Kaani katha addam thirigindhi. Aa ganulu eppudo khaali aipoyaayani Time pathrike raasindhi.", 1, [
     S("an abandoned dry diamond pit overgrown with thorn scrub under a harsh sky", "the mines exhausted",
@@ -415,6 +428,12 @@ B("కానీ నిజాం ఆ వేడుకల బడ్జెట్‌�
       "red ink lines, an inkwell, a pile of bills", "top-down close-up, 85 mm lens", P=NIZAM_BACK, Sx=PALACE,
       W=INDOOR, L=LAMP, label="BUDGET CUT", te="ఖర్చు కోత"),
 ], tag="budget")
+B("అలంకరణల మీద డబ్బు వృథా చేయొద్దని, ప్రజలకు కూడా ఆయన ఆదేశం ఇచ్చారు.",
+  "Alankaranala meedha dabbu vrudhaa cheyoddhani, prajalaku kooda aayana aadhesham ichchaaru.", 2, [
+    S("a plain old Hyderabad street with hardly any decorations, one shopkeeper hesitantly hanging a single string "
+      "of bulbs", "a jubilee without decorations", "bare arches, a ladder, a few paper flags",
+      "medium wide, 35 mm lens", P="a Hyderabadi shopkeeper in a kurta and Rumi cap, seen from behind"),
+], tag="budget")
 B("వేరే రాజులు ఏనుగుల గుంపుతో ఊరేగుతారు. నిజాంకు ఒక్క ఏనుగు చాలు.",
   "Vere raajulu enugula gumputho ooregutharu. Nizamku okka enugu chaalu.", 2, [
     S("one decorated elephant with a silver howdah standing alone in a wide palace courtyard", "a single elephant",
@@ -427,8 +446,8 @@ B("వేరే రాజులు ఏనుగుల గుంపుతో ఊ�
           "realistic elephant gait, dust kicked up, cloth swaying",
           "heavy footsteps, a bell on the elephant, birds")),
 ], tag="elephant")
-B("తర్వాత, ఆ ఒక్క ఏనుగు కూడా అవసరమా అని ఆలోచించారట.",
-  "Tharvaatha, aa okka enugu kooda avasaramaa ani aalochinchaarata.", 2, [
+B("తర్వాత, ఆ ఒక్క ఏనుగు కూడా అసలు అవసరమా అని ఆలోచించారని టైమ్ అంటుంది.",
+  "Tharvaatha, aa okka enugu kooda asalu avasaramaa ani aalochinchaarani Time antundhi.", 2, [
     P("Hyderabad elephant procession 1930s"),
 ], tag="elephant")
 B("అప్పుడు హైదరాబాద్ రైల్వే వర్క్‌షాప్‌కు, ఒక అర్జెంట్ ఆర్డర్ వెళ్లింది.",
@@ -443,6 +462,11 @@ B("పాత రోల్స్ రాయిస్‌కు కొత్త హ�
   scene=CHECK("THE JUBILEE ROLLS-ROYCE", [("కారు వయసు: 26 ఏళ్లు", True, 0.6), ("తిరిగింది: 300 మైళ్లు", True, 1.8),
                                          ("రిపేర్ లిమిట్: $500", True, 3.0)]),
   callout="$500", sub="TIME, 1937", tag="rolls")
+B("ఆ కారు ఒక గ్యాలన్ పెట్రోల్‌కు, కేవలం ఎనిమిది మైళ్లే వెళ్తుంది. అందుకే బయటకు తీసేవారే కాదు.",
+  "Aa kaaru oka gallon petrolku, kevalam enimidhi maile velthundhi. Andhuke bayataku theesevaare kaadhu.", 2, [
+    S("an old Rolls-Royce under a dust sheet in a dim palace garage, only a headlamp showing", "the car kept hidden",
+      "dust sheet, cobwebs, a fuel can", "medium shot, 50 mm lens", P=NOBODY, Sx=GARAGE, W=INDOOR, L=WINDOW),
+], tag="rolls")
 B("ఆ కారు ఇరవై ఆరేళ్లలో తిరిగింది... కేవలం మూడు వందల మైళ్లు.",
   "Aa kaaru iravai aarellalo thirigindhi... kevalam moodu vandhala mailu.", 2, [
     S("an old Rolls-Royce odometer close-up showing very few miles, dust on the glass", "the tiny mileage",
@@ -460,6 +484,14 @@ B("దాని మీద బంగారు గుమ్మటం పెట్�
       P="Indian mechanics in khaki", Sx=GARAGE, W=INDOOR, L=WINDOW, G=G_ROYAL),
     P("Rolls-Royce 1911 Silver Ghost", cue="సింహాసనంలా"),
 ], tag="rolls")
+B("దాని వెనక ముప్పై ఏళ్ల పాత రోల్స్ రాయిస్‌లు ఇంకో రెండు. రోడ్డుకు రెండు వైపులా ప్రజలు మోకరిల్లి ప్రార్థించారు.",
+  "Dhaani venaka muppai ella paatha Rolls Roycelu inko rendu. Roddku rendu vaipulaa prajalu mokarilli praarthinchaaru.",
+  2, [
+    P("Hyderabad 1930s procession"),
+    S("three old Rolls-Royces in a slow procession with cavalry escort, people kneeling in prayer at the roadside",
+      "the parade passes", "cavalry pennants, dust, garlands on the cars", "high wide shot, 28 mm lens",
+      P=CROWD, cue="మోకరిల్లి"),
+], tag=["rolls", "plain"])
 B("ఊరేగింపు రోజు, ఆయన ఒంటి మీద ఒక్క నగ కూడా లేదు.",
   "Ooregimpu roju, aayana onti meedha okka naga kooda ledhu.", 2, [
     S("a plain grey sleeve and a bare wrist resting on the door of an old car, no rings, no jewels",
@@ -481,8 +513,8 @@ B("మసీదులో ప్రజలతో పాటే, నేల మీద
       "high wide shot, 24 mm lens", P="Hyderabadi men in white kurtas and caps, all seen from behind",
       Sx="the courtyard of Hyderabad's great mosque, granite arches", L=SUN),
 ], tag="plain")
-B("ఇక ఆయన పిసినారితనం మీద కథలకు లెక్కే లేదు.",
-  "Ika aayana pisinaarithanam meedha kathalaku lekke ledhu.", 2,
+B("ఇక ఆయన పిసినారితనం మీద, పత్రికల్లో వచ్చిన కథలకు లెక్కే లేదు.",
+  "Ika aayana pisinaarithanam meedha, pathrikallo vachchina kathalaku lekke ledhu.", 2,
   scene=DOC("HYDERABAD: Silver Jubilee Durbar (2 of 5)", TIME_SRC, "STORIES OF A TIGHT FIST",
             ["The Nizam of Hyderabad is supposed to have once refused to pay 6¢ for a dab of ice cream, rebuking "
              "the vendor for asking this \"high price.\"",
@@ -516,8 +548,8 @@ B("ఆయన రాక్‌ఫెల్లర్ అంత పొదుపు, 
       "the balance", "brass scale, dark wood, soft shadows", "close-up, 50 mm lens", P=NOBODY, Sx=PALACE,
       L=LAMP, G=G_ROYAL, cue="ఖర్చు"),
 ], tag="rockefeller")
-B("ఇంకో అలవాటు ఉంది. ఆయన్ని కలవాలంటే, ఎంత పేదవాడైనా కానుక తేవాలి.",
-  "Inko alavaatu undhi. Aayanni kalavaalante, entha pedhavaadainaa kaanuka thevaali.", 2, [
+B("ఇంకో అలవాటు కూడా ఉంది. ఆయన్ని కలవాలంటే, ఎంత పేదవాడైనా కానుక తేవాలని టైమ్ అంటుంది.",
+  "Inko alavaatu kooda undhi. Aayanni kalavaalante, entha pedhavaadainaa kaanuka thevaalani Time antundhi.", 2, [
     S("a poor farmer bowing at a palace door holding out a single silver coin on his palm", "the gift at the door",
       "a guard's boots, marble steps, the coin shining", "low angle close-up, 50 mm lens",
       P="a thin Telugu farmer in a dhoti and turban, in his 50s, seen in profile", Sx=PALACE, L=SUN,
@@ -553,8 +585,8 @@ B("అప్పట్లో దాని పేరు ఇంపీరియల�
       "sharp facets, a rainbow fire, a tiny brass scale beside it", "macro close-up, 100 mm lens",
       Sx=MUSEUM, L=SPOT, G=G_DARK, label="184.75 CARATS", cue="క్యారెట్లు"),
 ], tag="jacob_size")
-B("ఇప్పుడున్న కోహినూర్ కంటే ఇది దాదాపు రెండింతలు పెద్దది.",
-  "Ippudunna Kohinoor kante idhi dhaadhaapu rendinthalu peddhadhi.", 3,
+B("ఇప్పుడున్న ఆకారంలో కోహినూర్ కంటే, ఇది దాదాపు రెండింతలు పెద్దది.",
+  "Ippudunna aakaaramlo Kohinoor kante, idhi dhaadhaapu rendinthalu peddhadhi.", 3,
   scene=SPLIT("Koh-i-Noor diamond", "KOHINOOR", "Jacob Diamond", "JACOB: 184.75 ct"),
   callout="2x కోహినూర్", sub="PIB, 2019", tag="jacob_size")
 B("కానీ ఈ బేరం కోర్టుకెక్కింది. జాకబ్ మోసం చేశాడని నిజాం కేసు పెట్టారని కథ.",
@@ -569,6 +601,12 @@ B("కలకత్తాలో పెద్ద కేసు నడిచిం�
     S("@jeweller sitting alone on a bench outside a courtroom, head in his hands", "a ruined man",
       "a crumpled newspaper, a closed velvet box, long corridor shadows", "medium shot, 50 mm lens",
       P="@jeweller", L=WINDOW, G=G_SEPIA),
+], tag="jacob_story")
+B("రాజులతో వ్యాపారం చేయకుండా, బ్రిటిష్ ప్రభుత్వం జాకబ్ మీద నిషేధం కూడా పెట్టిందని కథ.",
+  "Raajulatho vyaapaaram cheyakundaa, British prabhuthvam Jacob meedha nishedham kooda pettindhani katha.", 3, [
+    S("an official letter with a government seal lying on a jeweller's empty shop counter", "the ban",
+      "an empty velvet tray, a closed shutter, dust", "close-up, 50 mm lens", Sx="an empty 1890s jeweller's shop",
+      L=WINDOW, G=G_SEPIA),
 ], tag="jacob_story")
 B("ఆ వజ్రం దురదృష్టం తెచ్చిందని, ఆరో నిజాం నమ్మారని చెబుతారు.",
   "Aa vajram dhuradhrushtam thechchindhani, aaro Nizam nammaarani chebuthaaru.", 3, [
@@ -612,14 +650,21 @@ B("ఇది ఇక్కడితో ఆగలేదు. నిజాం దగ
                                      ("కొలంబియా పచ్చలు", True, 1.6), ("బసరా ముత్యాలు", True, 2.6),
                                      ("మొత్తం: 173 నగలు", True, 3.6)]),
   tag="jewels173")
+B("ఈ నగలు పద్దెనిమిదో శతాబ్దం నుంచి, ఇరవయ్యో శతాబ్దం మొదటి వరకూ తయారైనవి.",
+  "Ee nagalu paddhenimidho shathaabdham nunchi, iravayyo shathaabdham modhati varakoo thayaarainavi.", 3, [
+    P("Nizam jewellery turban ornament sarpech"),
+    S("a goldsmith's workbench of old Hyderabad with an unfinished emerald turban ornament and tiny tools",
+      "jewels being made", "a blowpipe flame, gold wire, uncut stones in a dish", "close-up, 50 mm lens",
+      P="an old Hyderabadi goldsmith's hands", Sx=PALACE, L=LAMP, G=G_ROYAL, cue="తయారైనవి"),
+], tag="jewels_age")
 B("నైన్టీన్ ఫిఫ్టీ వన్, ఫిఫ్టీ టూలో, వాటి కోసం ఆయన రెండు ట్రస్టులు పెట్టారు.",
   "Nineteen fifty one, fifty twolo, vaati kosam aayana rendu trustlu pettaaru.", 3, [
     S("old legal trust deeds with wax seals and ribbons on a lawyer's desk", "the trusts signed",
       "a fountain pen, a seal stamp, two thick documents", "top-down, 50 mm lens", Sx=PALACE, L=WINDOW,
       G=G_SEPIA, label="1951-52"),
 ], tag="trusts")
-B("ఆ నగలన్నీ హాంకాంగ్ బ్యాంక్ లాకర్లలో భద్రంగా ఉండేవి.",
-  "Aa nagalanni Hong Kong bank lockerlalo bhadhrangaa undevi.", 3, [
+B("ఆ నగలన్నీ ఏళ్ల తరబడి, హాంకాంగ్ బ్యాంక్ లాకర్లలో భద్రంగా ఉండేవి.",
+  "Aa nagalanni ella tharabadi, Hong Kong bank lockerlalo bhadhrangaa undevi.", 3, [
     S("rows of steel safe-deposit boxes in a bank vault, one drawer half open with a glint of gold",
       "the jewels locked away", "a heavy round vault door, brass numbers without text", "slow dolly, 35 mm lens",
       Sx="a mid-century bank vault", L=LAMP, G=G_COOL),
@@ -629,8 +674,8 @@ B("తర్వాత పెద్ద కోర్టు పోరాటం. చ
   3, [
     P("Reserve Bank of India Mumbai"),
 ], tag="bought1995")
-B("ధర... రెండు వందల పద్దెనిమిది కోట్ల రూపాయలు.",
-  "Dhara... rendu vandhala paddhenimidhi kotla roopaayalu.", 3,
+B("దాని కోసం ప్రభుత్వం కట్టిన ధర... రెండు వందల పద్దెనిమిది కోట్ల రూపాయలు.",
+  "Dhaani kosam prabhuthvam kattina dhara... rendu vandhala paddhenimidhi kotla roopaayalu.", 3,
   scene=DOC("Exhibition of Nizam's jewels at National Museum", "PIB, Ministry of Culture, 18 Feb 2019",
             "BOUGHT IN 1995: RS 218 CRORE",
             ["The Nizams' Jewellery is one of largest and rich collection of Jewels that was purchased in 1995 by "
@@ -644,8 +689,8 @@ B("మొత్తం నూట డెబ్బై మూడు నగలు. �
       "steel, keypads without text, cold light", "symmetrical dolly in, 24 mm lens", Sx="a modern bank vault",
       L="cold white light", G=G_COOL, label="173 JEWELS", te="నూట డెబ్బై మూడు నగలు"),
 ], tag="jewels173")
-B("ప్రజలు వీటిని చూడాలని, సుప్రీం కోర్టే అభిప్రాయపడింది.",
-  "Prajalu veetini choodaalani, Supreme Courte abhipraayapadindhi.", 3, [
+B("ఆ కేసు నడుస్తున్నప్పుడే, ప్రజలు వీటిని చూడాలని సుప్రీం కోర్టు అభిప్రాయపడింది.",
+  "Aa case nadusthunnappude, prajalu veetini choodaalani Supreme Court abhipraayapadindhi.", 3, [
     P("Supreme Court of India building"),
 ], tag="sc_view")
 B("అయినా దిల్లీ నేషనల్ మ్యూజియంలో, టూ థౌజండ్ వన్, సెవెన్, నైన్టీన్‌లో మాత్రమే బయట పెట్టారు.",
@@ -694,6 +739,13 @@ B("నగరాన్ని కాపాడే ప్లాన్ కోసం, 
       "pencils, a slide rule, a rolled blueprint", "top-down, 35 mm lens", Sx=PALACE, W=INDOOR, L=LAMP,
       G=G_SEPIA, cue="విశ్వేశ్వరయ్య"),
 ], tag="visvesvaraya")
+B("అప్పుడు ఆయన బొంబాయి ప్రభుత్వ ఇంజినీర్. తర్వాత మైసూర్ దీవాన్ అయ్యారు.",
+  "Appudu aayana Bombay prabhuthva engineer. Tharvaatha Mysore Dheewaan ayyaaru.", 4, [
+    S("an engineer in a 1900s turban and long coat surveying a dry riverbed with a theodolite, seen from behind",
+      "the survey", "a measuring chain, an assistant with a flag pole, boulders", "wide shot, 35 mm lens",
+      P="an Indian engineer of 1909 in a Mysore turban and long coat, seen from behind", Sx=RIVER, W=DRY, L=SUN,
+      G=G_SEPIA, label="M. VISVESVARAYA"),
+], tag="visvesvaraya")
 B("నది పైభాగంలో, రెండు పెద్ద రిజర్వాయర్లు కట్టాలని ఆయన సూచించారు.",
   "Nadhi paibhaagamlo, rendu peddha reservoirlu kattaalani aayana soochinchaaru.", 4,
   scene=SPLIT("Musi river flood 1908", "1908", "Osman Sagar lake", "RESERVOIR"), tag="visvesvaraya")
@@ -712,6 +764,12 @@ B("ఆ రిజర్వాయర్‌కు ఇకపై నా పేరే 
              "which by the Almighty's favour will shortly be completed, be called hereafter by my name."],
             "be called hereafter by my name"),
   tag="foundation")
+B("నా పాలనలో మొదలైన మొదటి పని, ప్రజలకు శాశ్వత మేలు చేసేదే కావాలని కూడా అన్నారు.",
+  "Naa paalanalo modhalaina modhati pani, prajalaku shaashvatha melu chesedhe kaavaalani kooda annaaru.", 4, [
+    S("a crowd of officials and villagers watching the first stones of a great dam rise in a dry valley",
+      "the work begins", "scaffolding of wood, bullock carts of granite, workers in turbans", "wide, 24 mm lens",
+      P="Deccan labourers and officials of 1913, seen at a distance", Sx=LAKE, W=DRY, L=SUN, G=G_SEPIA),
+], tag="foundation")
 B("అదే ఈ రోజు మనం గండిపేట అని పిలిచే, ఉస్మాన్ సాగర్.",
   "Adhe ee roju manam Gandipet ani piliche, Osman Sagar.", 4, [
     F("lake reservoir india", "Osman Sagar Gandipet"),
@@ -733,8 +791,8 @@ B("నైన్టీన్ సెవెంటీన్, ఏప్రిల్ �
       "the decree", "a seal, a quill, a velvet cloth", "top-down, 50 mm lens", Sx=PALACE, W=INDOOR, L=LAMP,
       G=G_ROYAL, label="FIRMAN, 1917", te="రాజ ఆజ్ఞ"),
 ], tag="osmania")
-B("ఉస్మానియా యూనివర్సిటీ పుట్టింది. ఆయన పేరు మీదే.",
-  "Osmania University puttindhi. Aayana peru meedhe.", 4, [
+B("అలా ఉస్మానియా యూనివర్సిటీ పుట్టింది. ఆయన పేరు మీదే, మన హైదరాబాద్‌లో.",
+  "Alaa Osmania University puttindhi. Aayana peru meedhe, mana Hyderabadlo.", 4, [
     P("Osmania University Arts College"),
     F("osmania university", "Osmania University Hyderabad"),
 ], reveal=True, tag="osmania")
@@ -770,13 +828,13 @@ B("అందుకే బ్రిటిష్ రాజు ఆయనకు, ఫ
   "Andhuke British raaju aayanaku, Faithful Ally ane birudhu ichchaadu.", 4, [
     P("British Residency Hyderabad Koti"),
 ], tag="ally")
-B("ఠాగూర్ విద్యాసంస్థకు, క్వెట్టా భూకంప బాధితులకూ కూడా విరాళాలు వెళ్లాయి.",
-  "Tagore vidhyaasamsthaku, Quetta bhookampa baadhithulakoo kooda viraalaalu vellaayi.", 4, [
+B("రవీంద్రనాథ్ ఠాగూర్ విద్యాసంస్థకు, క్వెట్టా భూకంప బాధితులకూ విరాళాలు వెళ్లాయని టైమ్ అంటుంది.",
+  "Rabindranath Tagore vidhyaasamsthaku, Quetta bhookampa baadhithulakoo viraalaalu vellaayani Time antundhi.", 4, [
     P("Visva-Bharati Santiniketan"),
     P("Quetta earthquake 1935", cue="క్వెట్టా"),
 ], tag="donations")
-B("కానీ కొన్నేళ్లకే, సీన్ మొత్తం రివర్స్ అయ్యింది.",
-  "Kaani konnellake, scene mottham reverse ayyindhi.", 4, [
+B("కానీ కొన్నేళ్లకే, దేశం మారింది. సీన్ మొత్తం రివర్స్ అయ్యింది.",
+  "Kaani konnellake, dhesham maarindhi. Scene mottham reverse ayyindhi.", 4, [
     S("storm clouds gathering over Golconda fort at dusk, a lone flag snapping in the wind", "a storm coming",
       "dark clouds, granite walls, the last red light", "wide shot, 24 mm lens", Sx=DECCAN, W="rising wind",
       L=STORM, G=G_DARK),
@@ -798,6 +856,10 @@ B("హైదరాబాద్ వేరే దేశంలా ఉండాల�
       "a tense night", "a map of the Deccan, a cold cup of tea, an ashtray", "wide from behind, 35 mm lens",
       P=NIZAM_BACK, Sx=PALACE, W=INDOOR, L=LAMP, G=G_DARK),
 ], tag="refused")
+B("ఆగస్ట్ నైన్టీన్ ఫార్టీ ఎయిట్‌లో, హైదరాబాద్ తన గొడవను ఐక్యరాజ్యసమితి దాకా తీసుకెళ్లింది.",
+  "August nineteen forty eightlo, Hyderabad thana godavanu Aikyaraajyasamithi dhaakaa theesukellindhi.", 5, [
+    P("United Nations Security Council 1948"),
+], tag="un")
 B("నైన్టీన్ ఫార్టీ ఎయిట్, సెప్టెంబర్ థర్టీన్త్. భారత సైన్యం హైదరాబాద్ సరిహద్దు దాటింది.",
   "Nineteen forty eight, September thirteenth. Bhaaratha sainyam Hyderabad sarihaddhu dhaatindhi.", 5, [
     S("a long column of 1948 Indian Army trucks and jeeps moving along a dusty Deccan road at dawn",
@@ -814,14 +876,14 @@ B("దీని పేరు ఆపరేషన్ పోలో. ప్రభు
   "Dheeni peru Operation Polo. Prabhuthvam dheenni police action andhi.", 5, [
     P("Operation Polo 1948"),
 ], tag="polo")
-B("అంతా ముగియడానికి పట్టింది... కేవలం నాలుగున్నర రోజులు.",
-  "Anthaa mugiyadaaniki pattindhi... kevalam naalugunnara rojulu.", 5,
+B("అంతా ముగియడానికి పట్టింది... కేవలం నాలుగున్నర రోజులు. అంతే.",
+  "Anthaa mugiyadaaniki pattindhi... kevalam naalugunnara rojulu. Anthe.", 5,
   scene=CHECK("OPERATION POLO, 1948", [("13 సెప్టెంబర్: సైన్యం ప్రవేశం", True, 0.6),
                                        ("17 సెప్టెంబర్: కాల్పుల విరమణ", True, 1.8),
                                        ("నాలుగున్నర రోజులు", True, 3.0)]),
   callout="4½ రోజులు", sub="1948", tag="polo")
-B("సెప్టెంబర్ సెవెన్టీన్త్ సాయంత్రం, నిజాం రేడియోలో మాట్లాడారు.",
-  "September seventeenth saayanthram, Nizam radiolo maatlaadaaru.", 5, [
+B("సెప్టెంబర్ సెవెన్టీన్త్ సాయంత్రం, నిజాం స్వయంగా రేడియోలో ప్రజలతో మాట్లాడారు.",
+  "September seventeenth saayanthram, Nizam swayangaa radiolo prajalatho maatlaadaaru.", 5, [
     S("an old studio microphone on a table in a dim palace room, a red ON AIR lamp glowing", "the broadcast",
       "a valve radio transmitter, papers, a glass of water", "close-up, 50 mm lens", Sx=PALACE, W=INDOOR,
       L=LAMP, G=G_DARK, avoid=AVOID + ", readable ON AIR text"),
@@ -834,6 +896,13 @@ B("నా సైన్యానికి కాల్పులు ఆపమన�
              "the Indian Union to occupy Bolarum and Secunderabad tomorrow."],
             "I have ordered a cease fire to my troops"),
   reveal=True, tag="broadcast")
+B("ఇండియాతో స్నేహం అనే కొత్త అధ్యాయం మొదలుపెడుతున్నానని కూడా, అదే ప్రసంగంలో అన్నారు.",
+  "Indiatho sneham ane kotha adhyaayam modhalupeduthunnaanani kooda, adhe prasangamlo annaaru.", 5, [
+    S("an old valve radio on a shelf in a humble Hyderabad home, a family listening in silence", "the news heard",
+      "a kerosene lamp, a brass tumbler, a calendar without text", "medium shot, 50 mm lens",
+      P="a Hyderabadi family of 1948 seen from behind", Sx="a small 1940s Hyderabad home", W=INDOOR, L=LAMP,
+      G=G_SEPIA),
+], tag="broadcast")
 B("ప్రపంచ కుబేరుడి రాజ్యం, ఒక్క రేడియో ప్రసంగంతో కుప్పకూలిపోయింది.",
   "Prapancha kuberudi raajyam, okka radio prasangamtho kuppakoolipoyindhi.", 5, [
     S("a palace flag being slowly lowered at dusk over a quiet Hyderabad courtyard", "the end of a kingdom",
@@ -863,8 +932,8 @@ B("సెప్టెంబర్ ట్వెంటీయత్. అందు�
           "realistic pen and stamp movement, paper texture",
           "pen scratching, a heavy stamp thud, rain on glass")),
 ], tag="london")
-B("ఆ డబ్బు వెళ్లింది... పాకిస్తాన్ హైకమిషనర్ ఖాతాలోకి.",
-  "Aa dabbu vellindhi... Pakistan High Commissioner khaathaaloki.", 5, [
+B("ఆ డబ్బు వెళ్లింది... అదే బ్యాంక్‌లోని పాకిస్తాన్ హైకమిషనర్ ఖాతాలోకి.",
+  "Aa dabbu vellindhi... adhe banklooni Pakistan High Commissioner khaathaaloki.", 5, [
     S("two old bank ledgers side by side, an arrow of red ink running from one to the other", "the money moves",
       "brass paper clips, a clerk's spectacles", "top-down, 50 mm lens", Sx=LONDON, W=INDOOR, L=LAMP, G=G_COOL,
       label="PAKISTAN HIGH COMMISSIONER", te="పాకిస్తాన్ ఖాతా"),
@@ -874,8 +943,8 @@ B("నిజాం ప్రభుత్వం అనుమతి లేకు�
   5, [
     P("Parliament House New Delhi"),
 ], tag="london")
-B("ఆ డబ్బు కోసం, ఏడు దశాబ్దాలు కేసు నడిచింది.",
-  "Aa dabbu kosam, edu dhashaabdhaalu case nadichindhi.", 5,
+B("ఆ డబ్బు కోసం లండన్ కోర్టుల్లో, దాదాపు ఏడు దశాబ్దాలు కేసు నడిచింది.",
+  "Aa dabbu kosam London courtullo, dhaadhaapu edu dhashaabdhaalu case nadichindhi.", 5,
   scene=MAP([(HYD, "హైదరాబాద్", 0.4), (LONDON_LL, "లండన్", 1.8)], [[-12.0, 5.0], [92.0, 58.0]],
             [(HYD, LONDON_LL, 1.0)]), tag="case")
 B("వడ్డీతో పెరిగి, టూ థౌజండ్ ఎయిట్ నాటికి అది ముప్పై రెట్లకు పైగా అయింది.",
@@ -884,6 +953,13 @@ B("వడ్డీతో పెరిగి, టూ థౌజండ్ ఎయి
       "the money grows", "banknotes without readable text, coin bags, ledgers", "slow crane up, 35 mm lens",
       Sx=LONDON, W=INDOOR, L=LAMP, G=G_COOL, label="30X", te="ముప్పై రెట్లు"),
 ], tag="case")
+B("అది హైదరాబాద్‌కు ఆయుధాల కోసం ఇచ్చిన డబ్బు అని, పాకిస్తాన్ కోర్టులో వాదించింది.",
+  "Adhi Hyderabadku aayudhaala kosam ichchina dabbu ani, Pakistan courtlo vaadhinchindhi.", 5, [
+    S("a barrister in a wig and black gown standing to argue in a London courtroom, seen from behind",
+      "the argument", "stacks of files, a lectern, green leather benches", "medium shot, 50 mm lens",
+      P="an English barrister in wig and gown, seen from behind", Sx="a modern London High Court room",
+      W=INDOOR, L=WINDOW, G=G_COOL, label="ARMS FOR MONEY?", te="ఆయుధాల డబ్బా?"),
+], tag="arms_arg")
 B("చివరికి టూ థౌజండ్ నైన్టీన్‌లో, లండన్ హైకోర్టు తీర్పు ఇచ్చింది.",
   "Chivariki two thousand nineteenlo, London High Court theerpu ichchindhi.", 5, [
     P("Rolls Building London High Court"),
@@ -904,8 +980,8 @@ B("మరి నిజాం దగ్గర మిగిలిన బంగా�
 
 # ================================================================ 6 THE GOLD MYTH AND THE END
 CUR.update(P=NOBODY, S=PALACE, W=INDOOR, L=LAMP, G=G_SEPIA)
-B("సోషల్ మీడియాలో ఒక కథ తరచూ కనిపిస్తుంది.",
-  "Social medialo oka katha tharachoo kanipisthundhi.", 6, [
+B("సోషల్ మీడియాలో నిజాం గురించి, ఒక కథ తరచూ కనిపిస్తుంది.",
+  "Social medialo Nizam gurinchi, oka katha tharachoo kanipisthundhi.", 6, [
     S("a smartphone screen glowing in the dark with a viral post of gold coins, likes and shares rising",
       "a viral story", "blurred hearts and share icons, no readable text, a hand holding the phone",
       "close-up, 50 mm lens", P="a young Indian man's hand", Sx="a dark bedroom at night", L="phone glow",
@@ -956,6 +1032,14 @@ B("అంటే ఐదు వేలు కాదు, అందులో పన�
   "Ante aidhu velu kaadhu, andhulo pannendo vanthu maathrame.", 6, [
     S("one small heap of gold coins beside a much larger empty outline chalked on a dark floor", "the real share",
       "chalk outline, a lamp, shadows", "high angle, 35 mm lens", Sx=VAULTR, L=LAMP, G=G_DARK),
+], tag="goldmyth")
+B("నైన్టీన్ సిక్స్టీ ఫైవ్ డిసెంబర్‌లో ప్రధాని లాల్ బహదూర్ శాస్త్రి హైదరాబాద్ వచ్చారు. ఆ పెట్టుబడికి నిజాంను మెచ్చుకున్నారు.",
+  "Nineteen sixty five Decemberlo Pradhaani Lal Bahadur Shastri Hyderabad vachchaaru. Aa pettubadiki Nizamnu mechchukunnaaru.",
+  6, [
+    S("a 1960s airport tarmac in Hyderabad, a small crowd and officials greeting a visiting dignitary, seen from afar",
+      "the Prime Minister arrives", "a propeller plane, garlands, white caps", "wide shot, 35 mm lens",
+      P="1960s Indian officials in white kurtas and Gandhi caps, at a distance, no faces",
+      Sx="Begumpet airport in the 1960s", W=DRY, L=SUN, G=G_SEPIA),
 ], tag="goldmyth")
 B("అప్పట్లో దాని విలువ, దాదాపు యాభై లక్షల రూపాయలు.",
   "Appatlo dhaani viluva, dhaadhaapu yaabhai lakshala roopaayalu.", 6, [
@@ -1168,6 +1252,17 @@ claims = [
       "legend", [TIME1],
       "$12,000 to victims of the Quetta earthquake and an additional $9,000 to the academy named after Indian Poet "
       "Sir Rabindranath Tagore"),
+    C("The jewels date from the 18th to the early 20th century (PIB).", ["jewels_age"], "fact", [PIB, BS],
+      "rare and precious gems and jewels belonging to the period ranging from 18th century to the early 20th "
+      "century"),
+    C("In August 1948 Hyderabad took its dispute with India to the UN Security Council.", ["un"], "fact",
+      [EWHC, IRISH],
+      "On 24 August 1948, the Secretary-General of the United Nations passed on to the Security Council of the "
+      "United Nations a communication he (the Secretary-General) had received from Zahir Ahmed"),
+    C("Pakistan argued in the London case that the money was payment for arms for Hyderabad (the 'Arms for Money "
+      "Argument'); the court rejected its claim.", ["arms_arg"], "fact", [EWHC, IRISH],
+      "it was suggested that the circumstances in which the Hyderabad Government Account and the Second Account "
+      "were set up and operated suggested a close connection with the clandestine supply of arms to Hyderabad"),
     C("India became independent in August 1947; the Nizam resisted joining India and wanted Hyderabad independent.",
       ["indep", "refused"], "fact", [EWHC, IRISH],
       "from the appointed day (15 August 1947) to the end of Operation Polo, when the Nizam submitted to Indian "
@@ -1273,13 +1368,47 @@ board = {
 }
 
 # shorts: the paperweight diamond, the 26-year-old Rolls, the London money, the gold myth
-pw, rl, ld, gm = TAGS["jacob_story"][0], TAGS["rolls"][2], TAGS["london"][0], TAGS["goldmyth"][0]
+def span(start, lo=72, hi=96):
+    """A short = a hook beat plus the beats after it, ~37-49 s of narration (1.95 words/s)."""
+    end, w = start, 0
+    while end < len(beats) and w + len(beats[end]["narration"].split()) <= hi:
+        w += len(beats[end]["narration"].split())
+        end += 1
+        if w >= lo:
+            break
+    return {"from": start, "to": end - 1}
+
+
+def span_to(end, lo=72, hi=96):
+    """A short that ENDS on a payoff beat: walk back from it to ~37-49 s of narration."""
+    start, w = end, 0
+    while start >= 0 and w + len(beats[start]["narration"].split()) <= hi:
+        w += len(beats[start]["narration"].split())
+        start -= 1
+        if w >= lo:
+            break
+    return {"from": start + 1, "to": end}
+
+
+pw = next(i for i in TAGS["paperweight"] if "ఊహించండి" in beats[i]["narration"])
+verdict = next(i for i in TAGS["case"] if "ఉత్త చేతులతో" in beats[i]["narration"])
+rl, gm = TAGS["rolls"][2], TAGS["goldmyth"][0]
 board["shorts"] = [
-    {"from": pw, "to": pw + 10, "title": "చెప్పులో దాచిన వజ్రం! | The diamond hidden in a shoe"},
-    {"from": rl - 1, "to": rl + 7, "title": "ప్రపంచ కుబేరుడి పాత కారు! | The richest man's 26-year-old Rolls"},
-    {"from": ld - 2, "to": ld + 8, "title": "లండన్ బ్యాంక్‌లో నిజాం డబ్బు! | The Nizam's money in a London bank"},
-    {"from": gm, "to": gm + 8, "title": "5000 కిలోల బంగారం నిజమేనా? | The Nizam's 5,000 kg gold myth"},
+    {**span_to(pw), "title": "చెప్పులో దాచిన వజ్రం! | The diamond hidden in a shoe"},
+    {**span(rl), "title": "ప్రపంచ కుబేరుడి పాత కారు! | The richest man's 26-year-old Rolls"},
+    {**span_to(verdict), "title": "లండన్ బ్యాంక్‌లో నిజాం డబ్బు! | The Nizam's money in a London bank"},
+    {**span(gm), "title": "5000 కిలోల బంగారం నిజమేనా? | The Nizam's 5,000 kg gold myth"},
 ]
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from ytauto.writer import thin_labels  # noqa: E402  (critic T9: labels on 25-35% of beats, never two in a row)
+
+thin_labels(beats)
+for b in beats:   # drop the empty label fields thin_labels leaves behind
+    for sh in b.get("shots", []):
+        if sh.get("label") == "":
+            sh.pop("label", None)
+            sh.pop("label_te", None)
 
 out = Path(__file__).resolve().parents[1] / "boards" / "queue" / "nizam.json"
 out.parent.mkdir(parents=True, exist_ok=True)
