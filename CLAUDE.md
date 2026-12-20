@@ -373,6 +373,10 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   video"): shorter queries, then broad Indian b-roll matched to the line (temple, river, forest, monsoon, village,
   fort, lamps, sunrise...; `footage.related_queries`). Nothing at all = the `search` photo, so it never breaks a render.
   ThinkDeep's own real footage is a framed news clip over a blurred picture; ours plays full-screen.
+  **Auto top-up (owner 2026-12-20 "include real or related videos"):** at render time `enhance.footage_shots` turns
+  real-photo shots into footage until the video has 6 (`FOOTAGE_MIN`), one per ~6 beats, chapter openings first,
+  only where a clip exists right now; related fallback there is nature/weather/daily life only, never another
+  building. Stock montages are cut to their longest single shot (PySceneDetect). Your own footage shots still come first.
 - **Shorts:** set top-level `"shorts": [{"from": <beat>, "to": <beat>, "title": "<Telugu hook | English>"}, ...]`, 2 of
   them, each 35-50 s of narration: a self-contained mini-story that opens on its own hook and whose last line loops back
   into its first line. They're cut from the finished video in the cloud (`ytauto/shorts.py`).

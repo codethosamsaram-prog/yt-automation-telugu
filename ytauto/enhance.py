@@ -287,6 +287,81 @@ def evidence_scenes(board: dict[str, Any], log=None, dry: bool = False) -> int:
     return len(added)
 
 
+FOOTAGE_MIN = int(os.getenv("FOOTAGE_MIN", "6"))     # owner 2026-12-19/20: "include real or related videos"
+FOOTAGE_GAP = 6                                        # beats between auto footage shots (spread through the film)
+# related stock kinds that show ANOTHER building: never on an auto top-up (a Rajasthan fort on a Konark line);
+# nature, weather and daily life are fine as related footage
+PLACE_KINDS = {"india temple", "rajasthan fort", "stone carving india"}
+
+
+def footage_shots(board: dict[str, Any], log=None, dry: bool = False, probe=None) -> int:
+    """Every video gets at least FOOTAGE_MIN real video shots: real-photo shots (the script's own or real_photos')
+    become `footage` shots, query = the photo's own search (the place) with the line as the related-kind hint, so a
+    shot with no exact clip gets related nature/daily-life footage, and no clip at all = the same photo as before.
+    Only queries that return candidates right now are used (`probe`: query -> bool, default footage.candidates)."""
+    from . import footage
+    beats = board["beats"]
+    have = [i for i, b in enumerate(beats) for sh in (b.get("shots") or []) if sh.get("footage")]
+    want = FOOTAGE_MIN - len(have)
+    if want <= 0:
+        return 0
+    known: dict[str, bool] = {}
+    import time
+    t_end = time.time() + float(os.getenv("FOOTAGE_PROBE_S", "150"))   # searches are slow when Commons is busy
+
+    def ok(q: str) -> bool:
+        if q not in known:
+            if time.time() > t_end:
+                return False
+            try:
+                known[q] = bool(probe(q) if probe else footage.candidates(q))
+            except Exception:  # noqa: BLE001 - a search outage = no footage for this query
+                known[q] = False
+        return known[q]
+
+    def hint(b: dict) -> str:
+        st = (b.get("shots") or [{}])[0].get("still") or {}
+        return " ".join(str(st.get(k, "")) for k in ("subject", "setting", "weather", "moment"))
+
+    cands = []
+    for i, b in enumerate(beats):
+        if i < 2 or b.get("scene") or b.get("reveal") or not b.get("shots"):
+            continue
+        for k, sh in enumerate(b["shots"]):
+            if sh.get("search") and not (sh.get("clip") or sh.get("video") or sh.get("inset") or sh.get("footage")
+                                         or sh.get("clip_from") == "photo"):
+                cands.append((i, k))
+                break
+    # spread: one per stretch of FOOTAGE_GAP beats, chapter openings first (establishing shots of the real place)
+    opens = {i for i, b in enumerate(beats) if i and b.get("chapter") != beats[i - 1].get("chapter")}
+    cands.sort(key=lambda ik: (not any(o <= ik[0] <= o + 2 for o in opens), ik[0]))
+    taken = list(have)
+    added = []
+    for i, k in cands:
+        if len(added) >= want:
+            break
+        if any(abs(i - t) < FOOTAGE_GAP for t in taken):
+            continue
+        sh = beats[i]["shots"][k]
+        qs = [q for q in footage.related_queries(sh["search"], hint(beats[i])) if q not in PLACE_KINDS]
+        q = next((q for q in qs[:4] if ok(q)), None)
+        if not q:
+            continue
+        if not dry:
+            sh["footage"] = q
+            sh["footage_related"] = q != sh["search"]
+            sh["enhanced"] = "footage"
+        taken.append(i)
+        added.append((i, q))
+    if log:
+        log.event("enhance", f"footage: +{len(added)} real video shots (had {len(have)}, want {FOOTAGE_MIN}): "
+                             + ", ".join(f"b{i} {q!r}" for i, q in added))
+    if dry:
+        for i, q in added:
+            print(f"beat {i:3d}: footage {q!r}")
+    return len(added)
+
+
 def apply(board: dict[str, Any], log=None) -> dict[str, Any]:
     try:
         proof_inset(board, log)
@@ -303,6 +378,11 @@ def apply(board: dict[str, Any], log=None) -> dict[str, Any]:
     except Exception as exc:  # noqa: BLE001 - an enhancement must never stop a render
         if log:
             log.event("enhance", f"real photos skipped: {type(exc).__name__} {exc}")
+    try:
+        footage_shots(board, log)        # after the photo top-up: its photos become real video where clips exist
+    except Exception as exc:  # noqa: BLE001
+        if log:
+            log.event("enhance", f"footage skipped: {type(exc).__name__} {exc}")
     board.pop("_enhance_used", None)   # storyboard.built.json is json-dumped
     return board
 

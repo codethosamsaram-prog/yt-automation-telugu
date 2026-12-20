@@ -62,6 +62,11 @@ def _ai_image(beat: dict, idx: int, work: Path, errors: list[str]) -> tuple[str,
     return str(out), meta
 
 
+def enhance_place_kinds() -> set[str]:
+    from .enhance import PLACE_KINDS
+    return PLACE_KINDS
+
+
 def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> list[dict] | None:
     """AI shots for one beat. A shot the free quota can't make is replaced by the beat's archive photo
     (once); None when no shot could be made at all, so the beat falls back to a plain photo scene."""
@@ -72,8 +77,10 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
         seed = 1000 + i * 10 + k
         if sh.get("footage"):   # a REAL video clip (owner 2026-12-19); none found = the shot's own photo below
             try:
+                # auto top-ups (enhance.footage_shots) never fall back to another building's footage
                 real = footage.fetch(sh["footage"], sh.get("footage_pick"), FOOTAGE_USED,
-                                     hint=f"{b.get('visual', '')} {sh.get('search', '')}")
+                                     hint=f"{b.get('visual', '')} {sh.get('search', '')}",
+                                     exclude=enhance_place_kinds() if sh.get("enhanced") == "footage" else frozenset())
             except Exception as exc:  # noqa: BLE001 - footage must never break a render
                 real, errors = None, errors + [f"footage: {type(exc).__name__} {str(exc)[:80]}"]
             if real:

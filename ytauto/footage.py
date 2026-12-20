@@ -170,22 +170,52 @@ def related_queries(query: str, hint: str = "") -> list[str]:
     generic = STOP | {"lake", "river", "hill", "hills", "fort", "palace", "city", "village", "mountain", "forest", "sea",
                       "beach", "cave", "caves", "tower", "wall", "garden", "statue", "ruins", "old", "ancient", "sun"}
     specific = lambda q: {w for w in re.findall(r"[a-z]{3,}", q.lower())} - generic   # noqa: E731
-    out = [query] + [" ".join(words[k:]) for k in range(1, len(words)) if specific(" ".join(words[k:]))]
+    # a shorter query must keep a proper noun of the original (a place or name: 'Ellora', 'Lucknow'); dropping words
+    # from 'radiocarbon dating' or 'Nanda Devi peak' gave 'dating' / 'peak' = unrelated stock (probe 2026-12-20)
+    proper = {w for w in words[1:] if w[:1].isupper() and w.lower() not in generic}
+    out = [query] + [" ".join(words[k:]) for k in range(1, len(words))
+                     if specific(" ".join(words[k:])) and proper & set(words[k:])]
     text = f"{query} {hint}".lower()
     out += [q for pat, q in RELATED if re.search(pat, text)]
     return list(dict.fromkeys(out))
 
 
-def fetch(query: str, pick: int | None, used: set[str], hint: str = "") -> dict | None:
+def fetch(query: str, pick: int | None, used: set[str], hint: str = "", exclude: set[str] | frozenset = frozenset()) -> dict | None:
     """{"file": 1920x1080 30 fps mp4 (<= 8 s, no audio), "seconds", credit fields, "related": bool} or None.
     No exact clip -> a related one (owner 2026-12-19); `hint` = the line's English gloss for picking the related kind."""
-    for n, q in enumerate(related_queries(query, hint)):
+    for n, q in enumerate(q for q in related_queries(query, hint) if q == query or q not in exclude):
         got = _fetch(q, pick if n == 0 else None, used)
         if got:
             if n:
                 print(f"[footage] no exact clip for {query!r}: related {q!r}", flush=True)
             return {**got, "related": bool(n)}
     return None
+
+
+def _one_shot(path: Path, start: float, total: float) -> tuple[float, float]:
+    """(start, seconds) of the longest single shot in the window we would use. Stock and Commons clips are often
+    edited montages; a hard cut INSIDE our 8 s piece reads as a glitch on top of our own cuts. PySceneDetect's
+    ContentDetector (HSV frame difference, threshold 27 = its default) finds the cuts; without it, the old window."""
+    try:
+        from scenedetect import ContentDetector, detect
+    except ImportError:
+        return start, MAX_SECONDS
+    end = min(total, start + 40.0) if total else start + 40.0
+    try:
+        scenes = detect(str(path), ContentDetector(threshold=27.0), start_time=start, end_time=end,
+                        start_in_scene=True)
+    except Exception as exc:  # noqa: BLE001 - a codec PySceneDetect can't read: keep the plain window
+        print(f"[footage] scene detection skipped: {type(exc).__name__} {str(exc)[:60]}", flush=True)
+        return start, MAX_SECONDS
+    if len(scenes) <= 1:
+        return start, MAX_SECONDS
+    a, b = max(((s.get_seconds(), e.get_seconds()) for s, e in scenes), key=lambda se: se[1] - se[0])
+    if b - a < 2.5:
+        return start, MAX_SECONDS          # all tiny shots (a montage): nothing better to pick
+    mid = (a + b) / 2                      # the middle of the shot, away from both cuts
+    span = min(MAX_SECONDS, b - a - 0.2)
+    print(f"[footage] {len(scenes)} shots in the clip; using the longest ({b - a:.1f}s)", flush=True)
+    return max(a + 0.1, mid - span / 2), span
 
 
 def _fetch(query: str, pick: int | None, used: set[str]) -> dict | None:
@@ -210,8 +240,9 @@ def _fetch(query: str, pick: int | None, used: set[str]) -> dict | None:
                         fh.write(chunk)
             # skip a shaky first second; a long film starts with titles/intro, so take its middle part
             start = c["seconds"] * 0.3 if c["seconds"] > 40 else (1.0 if c["seconds"] >= MIN_SECONDS + 2 else 0.0)
+            start, span = _one_shot(raw, start, c["seconds"])
             subprocess.run([settings.binary("ffmpeg"), "-loglevel", "error", "-y", "-ss", f"{start}", "-i", str(raw),
-                            "-t", f"{MAX_SECONDS}", "-an", "-vf",
+                            "-t", f"{span}", "-an", "-vf",
                             "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p",
                             "-c:v", "libx264", "-preset", "medium", "-crf", "19", str(dst)], check=True, timeout=300)
             secs = float(subprocess.run([settings.binary("ffprobe"), "-v", "error", "-show_entries", "format=duration",
