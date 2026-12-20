@@ -82,13 +82,23 @@ def _clean(html: str) -> str:
 # ---------- sources: each returns [{url, w, h, title, license, author, source_url, provider}] ----------
 
 def wikimedia(query: str, n: int) -> list[dict]:
-    r = _get("https://commons.wikimedia.org/w/api.php", params={
-        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
-        "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": 30, "prop": "imageinfo",
-        "iiprop": "url|size|extmetadata|mime", "iiurlwidth": 2400})
-    r.raise_for_status()
+    import time
+    # Commons answers HTTP 200 + {"error": {"code": "cirrussearch-too-busy-error"}} under load (3 of 4 searches on
+    # 2026-12-20). That used to read as "no photos": picks vanished and renders died. Retry, then FAIL the source
+    # (so search() doesn't cache an empty list and the board's fallbacks take over).
+    for attempt in range(5):
+        r = _get("https://commons.wikimedia.org/w/api.php", params={
+            "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+            "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": 30, "prop": "imageinfo",
+            "iiprop": "url|size|extmetadata|mime", "iiurlwidth": 1920})   # a standard thumb width; 1080p
+        js = r.json()
+        if "error" not in js:
+            break
+        time.sleep(1.5 * 2 ** attempt)
+    else:
+        raise RuntimeError(f"Commons search error: {js['error'].get('code')}")
     out = []
-    for p in sorted(r.json().get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99)):
+    for p in sorted(js.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99)):
         ii = (p.get("imageinfo") or [{}])[0]
         meta = ii.get("extmetadata", {})
         lic = _clean(meta.get("LicenseShortName", {}).get("value", ""))
@@ -99,7 +109,9 @@ def wikimedia(query: str, n: int) -> list[dict]:
                 or "nd" in low.replace(" ", "-").split("-"):
             continue
         full = ii.get("thumburl") or ii["url"]
-        out.append({"url": full, "preview": full.replace("/2400px-", "/480px-"),
+        # Wikimedia serves thumbnails only at standard widths now (2400 -> a /3840px- URL, 2026-12-20), so the old
+        # "/2400px-" -> "/480px-" swap stopped matching and every contact-sheet preview pulled the full file
+        out.append({"url": full, "preview": re.sub(r"/\d+px-", "/500px-", full) if "/thumb/" in full else full,
                     "w": ii.get("width", 0), "h": ii.get("height", 0),
                     "title": p["title"].removeprefix("File:"), "license": lic,
                     "author": _clean(meta.get("Artist", {}).get("value", ""))[:80] or "Unknown",
@@ -316,22 +328,36 @@ def full(c: dict) -> str | None:
     return None
 
 
+_DOWN: dict[str, float] = {}   # source -> time it may be asked again (circuit breaker)
+DOWN_S = 600
+
+
 def search(query: str, n: int = 8, sources: list[str] | None = None) -> list[dict]:
     """Up to n candidates as small previews, best-scored first across sources. Cached per query."""
+    import time
     sources = sources or list(SOURCES)
-    folder = CACHE / _slug(query, "+".join(sources))
+    # a source that answered 429 after all retries is rate-limiting this runner: skip it for 10 min instead of
+    # spending ~30 s of retries on every search (2026-12-20 Roopkund render: Openverse 429 on ~40 searches in a row)
+    folder = CACHE / _slug(query, "+".join(sources))   # cache key = the sources ASKED FOR, not the live ones
     index = folder / "candidates.json"
     if index.exists():
         return json.loads(index.read_text(encoding="utf-8"))
     folder.mkdir(parents=True, exist_ok=True)
+    live = [s for s in sources if _DOWN.get(s, 0) <= time.time()]
+    if live != sources and live:
+        print(f"[archive] skipping rate-limited {sorted(set(sources) - set(live))} for {query!r}")
+    skipped = set(sources) - set(live) if live else set()
     with ThreadPoolExecutor(len(sources)) as ex:
         results = {}
-        for name, fut in [(s, ex.submit(SOURCES[s], query, n)) for s in sources]:
+        for name, fut in [(s, ex.submit((lambda q, k: None) if s in skipped else SOURCES[s], query, n))
+                          for s in sources]:
             try:
                 results[name] = fut.result()
             except Exception as exc:  # noqa: BLE001
                 print(f"[archive] {name}: {type(exc).__name__} {str(exc)[:100]}")
                 results[name] = None
+                if "429" in str(exc):
+                    _DOWN[name] = time.time() + DOWN_S
     failed = [name for name in sources if results[name] is None]
     for name in sources:
         for rank, c in enumerate(results[name] or []):
