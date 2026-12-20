@@ -35,11 +35,12 @@ export const ParallaxPhoto: React.FC<{ photo: P; duration: number }> = ({ photo,
 
   // hero clip: the AI image animated into real motion. Slowed (never sped up) to fill the shot, with a gentle push
   // so the frame keeps breathing; the first frame is the same still, so the cut from a still shot stays seamless.
-  const rate = photo.video && photo.videoSeconds
-    ? Math.max(0.5, Math.min(1, (photo.videoSeconds * fps - 2) / Math.max(1, duration))) : 1;
+  const rate = photo.videoRate ?? (photo.video && photo.videoSeconds
+    ? Math.max(0.5, Math.min(1, (photo.videoSeconds * fps - 2) / Math.max(1, duration))) : 1);
   const stack = photo.video ? (
     <AbsoluteFill style={{ transform: `${weave} scale(${1.03 + 0.05 * p})` }}>
       <OffthreadVideo src={staticFile(photo.video)} muted playbackRate={rate}
+        trimBefore={photo.videoFrom ? Math.round(photo.videoFrom * fps) : undefined}
         style={{ width: "100%", height: "100%", objectFit: "cover", filter: photo.look }} />
       {photo.era === "archival" && (
         <AbsoluteFill style={{ filter: "none", background: "rgba(80,60,30,0.18)", mixBlendMode: "multiply" }} />

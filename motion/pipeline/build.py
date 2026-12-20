@@ -430,7 +430,10 @@ def _punch_ins(shots: list[dict], raw: dict, words: list[dict], frames: int, t_i
     for k, sh in enumerate(shots):
         out.append(sh)
         end = shots[k + 1]["from"] if k + 1 < len(shots) else frames - T
-        if sh["photo"].get("video") or sh.get("punch") or end - sh["from"] < limit * FPS:
+        # a clip is split too (critic T4, Ramappa: a 9.3 s hero clip): the second half continues the SAME video
+        # from where the cut leaves it (videoFrom), at the rate the whole span needs, so nothing restarts
+        vid = sh["photo"].get("video")
+        if sh.get("punch") or end - sh["from"] < (max(limit, 4.5) if vid else limit) * FPS:
             continue
         lo, hi = sh["from"] + round(1.3 * FPS), end - round(1.2 * FPS)
         mid = (sh["from"] + end) // 2
@@ -442,6 +445,13 @@ def _punch_ins(shots: list[dict], raw: dict, words: list[dict], frames: int, t_i
         else:   # a breath between words (>= 0.12 s) within ~0.6 s of the middle beats the exact middle
             pauses = [m for m, gap in marks if gap >= 0.12 and abs(m - mid) <= 0.6 * FPS]
             cut = min(pauses or [m for m, _ in marks], key=lambda m: abs(m - mid))
+        if vid:
+            secs = float(sh["photo"].get("videoSeconds") or 3.0)
+            rate = max(0.5, min(1.0, (secs * FPS - 2) / max(1, end - sh["from"])))
+            sh["photo"] = {**sh["photo"], "videoRate": round(rate, 3)}
+            second = {**sh["photo"], "videoFrom": round((cut - sh["from"]) * rate / FPS, 3)}
+            out.append({"photo": second, "from": cut, "punch": PUNCH_SCALE})
+            continue
         out.append({"photo": sh["photo"], "from": cut, "punch": PUNCH_SCALE})
     return out
 

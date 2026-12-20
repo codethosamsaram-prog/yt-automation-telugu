@@ -14,6 +14,8 @@ export const Photo = z.object({
   video: z.string().optional(), // hero clip (public/ path): real motion instead of parallax planes
   videoSeconds: z.number().optional(),
   focus: z.tuple([z.number(), z.number()]).optional(), // subject point 0-1 (pipeline/saliency.py): push-ins zoom toward it
+  videoRate: z.number().min(0.25).max(1).optional(), // fixed playback rate when a clip is split by a punch-in
+  videoFrom: z.number().nonnegative().optional(), // seconds into the clip where this half starts
   look: z.string().max(80).optional(), // CSS filter matching a real clip to the video's colour mood (build._video_look)
 });
 
