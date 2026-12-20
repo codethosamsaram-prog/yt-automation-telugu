@@ -9,8 +9,8 @@ type ShotT = z.infer<typeof Shot>;
 const XF = 6; // frames of cross-dissolve between shots inside one beat (a soft cut)
 
 /** Big ThinkDeep-style keyword ("PROTOTYPE"): pops in top-centre, warm gradient, deep shadow. */
-export const KeywordLabel: React.FC<{ text: string; sub?: string; duration: number }> = ({ text, sub, duration }) => {
-  const frame = useCurrentFrame();
+export const KeywordLabel: React.FC<{ text: string; sub?: string; duration: number; at?: number }> = ({ text, sub, duration, at = 6 }) => {
+  const frame = useCurrentFrame() - (at - 6);   // `at`: pops on its spoken word (build._sync_labels)
   const { fps } = useVideoConfig();
   const s = spring({ frame: frame - 6, fps, config: POP });
   const out = interpolate(frame, [duration - 8, duration], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
@@ -105,7 +105,7 @@ export const Story: React.FC<{ shots: ShotT[]; duration: number }> = ({ shots, d
               )}
               <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.35) 0%, transparent 28%, transparent 70%, rgba(0,0,0,0.35) 100%)" }} />
               {sh.inset && <InsetCard src={sh.inset.src} duration={len} />  /* owner: no captions on real photos */}
-              {sh.label && <KeywordLabel text={sh.label} sub={sh.labelSub} duration={len} />}
+              {sh.label && <KeywordLabel text={sh.label} sub={sh.labelSub} duration={len - (sh.labelAt ?? 6) + 6} at={sh.labelAt} />}
               {sh.ai && !sh.punch && <RepTag />}
               {sh.quote && <QuoteCard text={sh.quote} duration={len} />}
             </AbsoluteFill>

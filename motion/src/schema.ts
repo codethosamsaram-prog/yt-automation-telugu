@@ -66,6 +66,7 @@ export const Shot = z.object({
   from: z.number().int().nonnegative(), // frame offset inside the scene (cut lands on a word boundary)
   label: z.string().optional(), // BIG keyword, e.g. "PROTOTYPE"
   labelSub: z.string().optional(), // its Telugu meaning, small under it (owner 2026-12-19)
+  labelAt: z.number().int().nonnegative().optional(), // frames into the shot when the label pops (on its spoken word)
   ai: z.boolean().optional(), // AI picture: small "REPRESENTATIONAL" tag (ThinkDeep's base)
   quote: z.string().optional(),
   inset: z.object({ src: z.string(), label: z.string().optional() }).optional(), // real photo as evidence

@@ -297,7 +297,39 @@ def _story(raw: dict, words: list[dict], frames: int, t_in: int, base: Path, use
     keep = [shots[0]] + [b for a, b in zip(shots, shots[1:]) if b["from"] - a["from"] >= 36]
     keep = [a for a, b in zip(keep, keep[1:] + [{"from": frames}]) if b["from"] - a["from"] >= 36] or keep[:1]
     keep[0]["from"] = 0
-    return _punch_ins(keep, raw, words, frames, t_in)
+    out = _punch_ins(keep, raw, words, frames, t_in)
+    _sync_labels(out, words, frames)
+    return out
+
+
+def _sync_labels(shots: list[dict], words: list[dict], frames: int) -> None:
+    """A keyword label pops 0.13 s before its word is spoken inside its shot (temporal contiguity + signaling:
+    the cue and the narration at once), matched on the Telugu meaning (label_te) or, for names, on the romanised
+    word. Default: 6 frames into the shot, as before."""
+    strip = " .,!?…'\"‘’“”:;()-"
+    for k, sh in enumerate(shots):
+        if not sh.get("label"):
+            continue
+        a, b = sh["from"], (shots[k + 1]["from"] if k + 1 < len(shots) else frames) - 30
+        te = [t.strip(strip) for t in (sh.get("labelSub") or "").split() if len(t.strip(strip)) >= 2]
+        en = _place_key(sh["label"])[:6]
+        for w in words:
+            f = round(w["t"] * FPS)
+            if not a + 4 <= f <= b:
+                continue
+            tok = w["w"].strip(strip)
+            hit = any(tok.startswith(t[:max(2, len(t) - 2)]) for t in te)
+            if not hit and len(en) >= 4:
+                try:
+                    from difflib import SequenceMatcher
+                    from ytauto.align import romanize
+                    key = _place_key(romanize(tok))
+                    hit = bool(key) and SequenceMatcher(None, en, key[:len(en)]).ratio() >= 0.8
+                except Exception:  # noqa: BLE001
+                    hit = False
+            if hit:
+                sh["labelAt"] = max(0, f - a - 4)
+                break
 
 
 PUNCH_ENERGY, PUNCH_MIN_S, PUNCH_SCALE = 1.15, 2.8, 1.15
