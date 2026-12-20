@@ -1,0 +1,164 @@
+{
+ "board": "2026-12-19",
+ "topic": "Roopkund Skeleton Lake: Himalayan skeletons, the 2019 DNA study and the Mediterranean mystery",
+ "at": "20261220-1725",
+ "run": "50638633620",
+ "commit": "7f39d75f09e4cf7103ba11fa7903a7242cf53f7d",
+ "score": 58.0,
+ "metrics": {
+  "T1": {
+   "pass": false,
+   "failed": [
+    "a_no_repeated_photo"
+   ]
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 697
+  },
+  "T3": {
+   "pass": false,
+   "median_shot_s": 2.27,
+   "long_share": 0.027
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 5.8,
+   "first_chapter_s": 72.8
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 11,
+   "planned": 233
+  },
+  "T7": {
+   "pass": false,
+   "real_share": 0.0
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 21,
+   "longest_gap_beats": 10
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.167,
+   "back_to_back": 1
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 6,
+   "longest_s": 143
+  },
+  "T11": {
+   "pass": true,
+   "polish": 8.0,
+   "bad_frames": 1
+  },
+  "T12": {
+   "pass": false,
+   "score": 6.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T1",
+   "severity": "critical",
+   "gap": "QA check a_no_repeated_photo failed",
+   "evidence": {
+    "pass": false,
+    "repeated": [
+     "run/abe8d1198e4c76d4_548d5d.jpg"
+    ]
+   },
+   "next_step": "fix the cause in the audio/visual code, not the threshold",
+   "where": "ytauto/qa.py + the step it checks"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 28: Unrelated amusement park ride image used for an ancient folklore/disaster narration ('okee bhayamkara samghatanaloo amdaroo chanipooyaarani').",
+   "evidence": {
+    "frame": 3,
+    "beat": 28
+   },
+   "next_step": "Replace prompt with historical folklore or avalanche illustration in Himalayan style.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T3",
+   "severity": "high",
+   "gap": "median shot 2.3 s, 3% of shots over 5.5 s",
+   "evidence": {
+    "longest(shot_s, beat)": [
+     [
+      8.0,
+      49
+     ],
+     [
+      6.9,
+      72
+     ],
+     [
+      6.6,
+      132
+     ],
+     [
+      6.1,
+      38
+     ],
+     [
+      5.8,
+      90
+     ]
+    ]
+   },
+   "next_step": "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
+   "where": "CLAUDE.md shots rule, ytauto/writer.py, ytauto/motion_engine.py"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 6.0/10: Visual clutter from zoom circle overlay and scattered skulls; Top-left badge text too small to read at mobile size",
+   "evidence": [
+    "Visual clutter from zoom circle overlay and scattered skulls",
+    "Top-left badge text too small to read at mobile size"
+   ],
+   "next_step": "Remove the zoom graphic and badge, focusing on a single large foreground skull with prominent text.",
+   "where": "ytauto/editor.py thumbnail(), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T7",
+   "severity": "medium",
+   "gap": "real photos 0% of shots (target 30-55%)",
+   "evidence": {
+    "pass": false,
+    "real_share": 0.0
+   },
+   "next_step": "writer: pick more/fewer archive shots",
+   "where": "CLAUDE.md, research/build_*_board.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 17% of story beats, 1 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.167,
+    "back_to_back": 1
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "fix the cause in the audio/visual code, not the threshold",
+  "Replace prompt with historical folklore or avalanche illustration in Himalayan style.",
+  "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes"
+ ]
+}

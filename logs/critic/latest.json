@@ -1,62 +1,59 @@
 {
- "board": "ramappa",
- "topic": "Ramappa Temple: the floating bricks and sandbox foundation",
- "at": "20261219-1444",
- "run": "50492139129",
- "commit": "853ed4349714ace403c958ba9db73063555cd7e6",
- "score": 70.0,
+ "board": "2026-12-19",
+ "topic": "Roopkund Skeleton Lake: Himalayan skeletons, the 2019 DNA study and the Mediterranean mystery",
+ "at": "20261220-1725",
+ "run": "50638633620",
+ "commit": "7f39d75f09e4cf7103ba11fa7903a7242cf53f7d",
+ "score": 58.0,
  "metrics": {
   "T1": {
-   "pass": true,
-   "failed": []
+   "pass": false,
+   "failed": [
+    "a_no_repeated_photo"
+   ]
   },
   "T2": {
    "pass": true,
-   "seconds": 724
+   "seconds": 697
   },
   "T3": {
    "pass": false,
-   "median_shot_s": 3.67,
-   "long_share": 0.143
+   "median_shot_s": 2.27,
+   "long_share": 0.027
   },
   "T4": {
-   "pass": false,
-   "static": [
-    [
-     82,
-     9.3
-    ]
-   ]
+   "pass": true,
+   "static": []
   },
   "T5": {
    "pass": true,
    "beat0_clip": true,
-   "proof_at_s": 3.9,
-   "first_chapter_s": 41.7
+   "proof_at_s": 5.8,
+   "first_chapter_s": 72.8
   },
   "T6": {
    "pass": true,
-   "rendered": 10,
-   "planned": 117
+   "rendered": 11,
+   "planned": 233
   },
   "T7": {
    "pass": false,
-   "real_share": 0.23
+   "real_share": 0.0
   },
   "T8": {
    "pass": true,
-   "graphics": 19,
+   "graphics": 21,
    "longest_gap_beats": 10
   },
   "T9": {
    "pass": false,
-   "label_share": 0.256,
-   "back_to_back": 5
+   "label_share": 0.167,
+   "back_to_back": 1
   },
   "T10": {
    "pass": true,
-   "chapters": 7,
-   "longest_s": 134
+   "chapters": 6,
+   "longest_s": 143
   },
   "T11": {
    "pass": true,
@@ -65,46 +62,59 @@
   },
   "T12": {
    "pass": false,
-   "score": 7.0
+   "score": 6.0
   }
  },
  "gaps": [
   {
+   "target": "T1",
+   "severity": "critical",
+   "gap": "QA check a_no_repeated_photo failed",
+   "evidence": {
+    "pass": false,
+    "repeated": [
+     "run/abe8d1198e4c76d4_548d5d.jpg"
+    ]
+   },
+   "next_step": "fix the cause in the audio/visual code, not the threshold",
+   "where": "ytauto/qa.py + the step it checks"
+  },
+  {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 117: Modern business suits look out of place for a historical anecdote set in Paris.",
+   "gap": "beat 28: Unrelated amusement park ride image used for an ancient folklore/disaster narration ('okee bhayamkara samghatanaloo amdaroo chanipooyaarani').",
    "evidence": {
-    "frame": 13,
-    "beat": 117
+    "frame": 3,
+    "beat": 28
    },
-   "next_step": "Adjust prompt to feature 19th-century or historical attire instead of modern western business suits.",
+   "next_step": "Replace prompt with historical folklore or avalanche illustration in Himalayan style.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T3",
    "severity": "high",
-   "gap": "median shot 3.7 s, 14% of shots over 5.5 s",
+   "gap": "median shot 2.3 s, 3% of shots over 5.5 s",
    "evidence": {
     "longest(shot_s, beat)": [
      [
-      9.3,
-      82
+      8.0,
+      49
      ],
      [
-      8.5,
-      97
+      6.9,
+      72
      ],
      [
-      7.3,
-      126
+      6.6,
+      132
      ],
      [
-      7.3,
-      115
+      6.1,
+      38
      ],
      [
-      7.1,
-      119
+      5.8,
+      90
      ]
     ]
    },
@@ -112,36 +122,23 @@
    "where": "CLAUDE.md shots rule, ytauto/writer.py, ytauto/motion_engine.py"
   },
   {
-   "target": "T4",
-   "severity": "high",
-   "gap": "1 static stretches over 9 s",
-   "evidence": [
-    [
-     82,
-     9.3
-    ]
-   ],
-   "next_step": "add a second shot / inset / clip on those beats; teach the writer to never leave a beat on one still",
-   "where": "ytauto/writer.py validation"
-  },
-  {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 7.0/10: Callout circle creates slight visual clutter at small sizes; Background pillars are somewhat dark",
+   "gap": "thumbnail 6.0/10: Visual clutter from zoom circle overlay and scattered skulls; Top-left badge text too small to read at mobile size",
    "evidence": [
-    "Callout circle creates slight visual clutter at small sizes",
-    "Background pillars are somewhat dark"
+    "Visual clutter from zoom circle overlay and scattered skulls",
+    "Top-left badge text too small to read at mobile size"
    ],
-   "next_step": "Remove the connecting line on the zoom graphic and slightly brighten the background pillars.",
+   "next_step": "Remove the zoom graphic and badge, focusing on a single large foreground skull with prominent text.",
    "where": "ytauto/editor.py thumbnail(), CLAUDE.md rule 7"
   },
   {
    "target": "T7",
    "severity": "medium",
-   "gap": "real photos 23% of shots (target 30-55%)",
+   "gap": "real photos 0% of shots (target 30-55%)",
    "evidence": {
     "pass": false,
-    "real_share": 0.23
+    "real_share": 0.0
    },
    "next_step": "writer: pick more/fewer archive shots",
    "where": "CLAUDE.md, research/build_*_board.py"
@@ -149,19 +146,19 @@
   {
    "target": "T9",
    "severity": "low",
-   "gap": "labels on 26% of story beats, 5 back-to-back",
+   "gap": "labels on 17% of story beats, 1 back-to-back",
    "evidence": {
     "pass": false,
-    "label_share": 0.256,
-    "back_to_back": 5
+    "label_share": 0.167,
+    "back_to_back": 1
    },
    "next_step": "writer: labels on 1 beat in 3, never two in a row",
    "where": "CLAUDE.md, ytauto/writer.py"
   }
  ],
  "next_steps": [
-  "Adjust prompt to feature 19th-century or historical attire instead of modern western business suits.",
-  "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
-  "add a second shot / inset / clip on those beats; teach the writer to never leave a beat on one still"
+  "fix the cause in the audio/visual code, not the threshold",
+  "Replace prompt with historical folklore or avalanche illustration in Himalayan style.",
+  "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes"
  ]
 }
