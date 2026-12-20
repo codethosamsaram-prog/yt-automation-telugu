@@ -31,3 +31,18 @@ jobs:
               ok += bool(got and got["seconds"] >= 2)
           assert ok == 3, f"only {ok}/3 footage clips"
           PY
+      - name: Same query twice = two different clips (2026-12-20 Konark QA repeat)
+        run: |
+          python - <<'PY'
+          from ytauto import footage
+          used = set()
+          a = footage.fetch("himalaya snow", None, used)
+          b = footage.fetch("himalaya snow", None, used)
+          print("a:", a and (a["file"], a["title"][:40]), "\nb:", b and (b["file"], b["title"][:40]))
+          assert a and b, "two clips expected"
+          assert a["file"] != b["file"] and a["url"] != b["url"], "the second fetch reused/overwrote the first clip"
+          used2 = set()
+          c = footage.fetch("himalaya snow", None, used2)   # a later video: the query's FIRST clip again, from cache
+          assert c["file"] == a["file"], (c["file"], a["file"])
+          print("ok")
+          PY

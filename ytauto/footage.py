@@ -228,18 +228,30 @@ def _one_shot(path: Path, start: float, total: float) -> tuple[float, float]:
 
 def _fetch(query: str, pick: int | None, used: set[str]) -> dict | None:
     CACHE.mkdir(parents=True, exist_ok=True)
+    # The query key only REMEMBERS which clip this query gave; the clip file itself is named by its source URL.
+    # 2026-12-20 Konark (run 50637983414, QA a_no_repeated_photo): with the file named by the query, a second shot
+    # with the same query downloaded the next candidate INTO THE SAME FILE, so both shots showed one clip.
     key = hashlib.sha1(f"{query}|{pick or 1}".encode()).hexdigest()[:16]
-    dst, meta_f = CACHE / f"{key}.mp4", CACHE / f"{key}.json"
-    if dst.exists() and meta_f.exists():
+    meta_f = CACHE / f"{key}.json"
+    if meta_f.exists():
         meta = json.loads(meta_f.read_text(encoding="utf-8"))
-        if meta["url"] not in used:
+        hit = CACHE / meta.get("file", f"{key}.mp4")
+        if meta["url"] not in used and hit.exists():
             used.add(meta["url"])
-            return {"file": str(dst), **meta}
+            return {**meta, "file": str(hit)}
     cands = [c for c in candidates(query) if c["url"] not in used]
     if not cands:
         return None
     order = ([cands[pick - 1]] if pick and pick <= len(cands) else []) + cands
     for c in order[:3]:
+        dst = CACHE / f"u{hashlib.sha1(c['url'].encode()).hexdigest()[:16]}.mp4"
+        if dst.exists():      # this clip was cut before (another query found it): reuse the file
+            meta = json.loads(dst.with_suffix(".json").read_text(encoding="utf-8")) if dst.with_suffix(".json").exists() else None
+            if meta:
+                used.add(c["url"])
+                if not meta_f.exists():
+                    meta_f.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+                return {**meta, "file": str(dst)}
         raw = CACHE / f"{key}.src"
         try:
             with _get(c["url"], stream=True, timeout=180) as r:
@@ -263,10 +275,13 @@ def _fetch(query: str, pick: int | None, used: set[str]) -> dict | None:
             continue
         finally:
             raw.unlink(missing_ok=True)
-        meta = {k: c[k] for k in ("provider", "url", "page", "title", "author", "license")} | {"seconds": secs}
-        meta_f.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+        meta = {k: c[k] for k in ("provider", "url", "page", "title", "author", "license")} | {"seconds": secs,
+                                                                                               "file": dst.name}
+        dst.with_suffix(".json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+        if not meta_f.exists():       # the query's default stays its FIRST clip
+            meta_f.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
         used.add(c["url"])
-        return {"file": str(dst), **meta}
+        return {**meta, "file": str(dst)}
     return None
 
 
