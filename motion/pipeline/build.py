@@ -189,6 +189,18 @@ def _graded(path: str, base: Path) -> str:
     return str(dst)
 
 
+def _is_mono(path: Path) -> bool:
+    """True for a black-and-white or faded old photo (Lab chroma spread tiny). Johnny Harris shows archive photos of
+    historical figures fully b/w on a paper print: a half-coloured scan looks like a mistake, a clean b/w one looks
+    like evidence."""
+    st = _lab_stats(path)
+    if not st:
+        return False
+    m, s = st
+    import numpy as np
+    return float(np.hypot(m[1] - 128, m[2] - 128)) < 5 and float(max(s[1], s[2])) < 4
+
+
 def _video_look(frame: Path) -> str | None:
     """CSS filter that moves a real stock/Commons clip toward the video's colour mood, from its first frame: the
     video counterpart of _graded (Reinhard 2001 can't run per frame in Remotion, so brightness/contrast/saturation
@@ -322,6 +334,8 @@ def _story(raw: dict, words: list[dict], frames: int, t_in: int, base: Path, use
             ins = spec["inset"]
             try:  # evidence is a bonus: a missing archive photo must not stop the render
                 shot["inset"] = {"src": _asset(_photo_file(ins, base, used, credits), base)}
+                if _is_mono(PUBLIC / shot["inset"]["src"]):
+                    shot["inset"]["mono"] = True   # an old b/w or faded photo: shown fully b/w, like an archive print
                 if ins.get("label"):
                     shot["inset"]["label"] = ins["label"]
             except (LookupError, OSError) as exc:

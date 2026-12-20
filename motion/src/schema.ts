@@ -75,7 +75,7 @@ export const Shot = z.object({
   labelAt: z.number().int().nonnegative().optional(), // frames into the shot when the label pops (on its spoken word)
   ai: z.boolean().optional(), // AI picture: small "REPRESENTATIONAL" tag (ThinkDeep's base)
   quote: z.string().optional(),
-  inset: z.object({ src: z.string(), label: z.string().optional() }).optional(), // real photo as evidence
+  inset: z.object({ src: z.string(), label: z.string().optional(), mono: z.boolean().optional() }).optional(), // real photo as evidence
   punch: z.number().min(1).max(1.3).optional(), // punch-in: hard cut to a tighter crop of the previous shot's picture
 });
 

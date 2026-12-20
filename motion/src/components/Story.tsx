@@ -57,7 +57,7 @@ export const QuoteCard: React.FC<{ text: string; duration: number }> = ({ text, 
 };
 
 /** Evidence inset: a real archive photo in a white print frame that springs in on the right. */
-export const InsetCard: React.FC<{ src: string; label?: string; duration: number }> = ({ src, label, duration }) => {
+export const InsetCard: React.FC<{ src: string; label?: string; mono?: boolean; duration: number }> = ({ src, label, mono, duration }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const at = Math.min(Math.round(duration * 0.15), 12);
@@ -70,7 +70,9 @@ export const InsetCard: React.FC<{ src: string; label?: string; duration: number
       <div style={{ background: "#F4EFE3", padding: 14, paddingBottom: label ? 10 : 14,
         boxShadow: "0 30px 70px rgba(0,0,0,0.7), 0 0 0 1px rgba(0,0,0,0.3)" }}>
         <div style={{ width: "100%", height: 400, overflow: "hidden" }}>
-          <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${drift})` }} />
+          <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${drift})`,
+            // archive print look: old photos fully b/w, colour photos slightly aged so they read as evidence
+            filter: mono ? "grayscale(1) contrast(1.12) brightness(1.02)" : "saturate(0.85) contrast(1.04) sepia(0.08)" }} />
         </div>
         {label && (
           <div style={{ fontFamily: oswald, fontWeight: 700, fontSize: 30, color: "#1F1F1F", letterSpacing: 2,
@@ -104,7 +106,7 @@ export const Story: React.FC<{ shots: ShotT[]; duration: number }> = ({ shots, d
                 <ParallaxPhoto photo={sh.photo} duration={len} />
               )}
               <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.35) 0%, transparent 28%, transparent 70%, rgba(0,0,0,0.35) 100%)" }} />
-              {sh.inset && <InsetCard src={sh.inset.src} duration={len} />  /* owner: no captions on real photos */}
+              {sh.inset && <InsetCard src={sh.inset.src} mono={sh.inset.mono} duration={len} />  /* owner: no captions on real photos */}
               {sh.label && <KeywordLabel text={sh.label} sub={sh.labelSub} duration={len - (sh.labelAt ?? 6) + 6} at={sh.labelAt} />}
               {sh.ai && !sh.punch && <RepTag />}
               {sh.quote && <QuoteCard text={sh.quote} duration={len} />}
