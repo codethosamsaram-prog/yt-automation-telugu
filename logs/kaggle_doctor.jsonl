@@ -395,3 +395,8 @@
 {"t": "2026-12-20T22:24:54+00:00", "action": "started", "kernel": "ytauto-clip-worker", "why": "28 clips pending"}
 {"t": "2026-12-20T22:30:07+00:00", "action": "deleted", "kernel": "ytauto-clip-worker", "why": "queued 5 min (> 5) - pushing a fresh one"}
 {"t": "2026-12-20T22:30:20+00:00", "action": "start-failed", "kernel": "ytauto-clip-worker", "why": "28 clips pending"}
+{"t": "2026-12-20T23:15:18+00:00", "action": "started", "kernel": "ytauto-clip-worker", "why": "28 clips pending"}
+{"t": "2026-12-20T23:20:35+00:00", "action": "deleted", "kernel": "ytauto-clip-worker", "why": "queued 5 min (> 5) - pushing a fresh one"}
+{"t": "2026-12-20T23:20:50+00:00", "action": "started", "kernel": "ytauto-clip-worker", "why": "28 clips pending"}
+{"t": "2026-12-20T23:26:07+00:00", "action": "deleted", "kernel": "ytauto-clip-worker", "why": "queued 5 min (> 5) - pushing a fresh one"}
+{"t": "2026-12-20T23:26:21+00:00", "action": "start-failed", "kernel": "ytauto-clip-worker", "why": "28 clips pending"}
