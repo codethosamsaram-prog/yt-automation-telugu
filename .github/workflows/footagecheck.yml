@@ -19,14 +19,14 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -q requests python-dotenv
+      - run: pip install -q requests python-dotenv "scenedetect>=0.6.4" opencv-python-headless
       - name: Fetch 3 real clips
         run: |
           python - <<'PY'
           from ytauto import footage
           used, ok = set(), 0
           for q in ("konark sun temple", "varanasi ganges", "himalaya snow"):
-              got = footage.fetch(q, 1, used)
+              got = footage.fetch(q, 1, used, exclude={"india temple", "rajasthan fort", "stone carving india"})   # as in production
               print(q, "->", [c["title"][:40] for c in footage.candidates(q)][:3], got and {k: got[k] for k in ("provider", "title", "license", "seconds")})
               ok += bool(got and got["seconds"] >= 2)
           assert ok == 3, f"only {ok}/3 footage clips"
