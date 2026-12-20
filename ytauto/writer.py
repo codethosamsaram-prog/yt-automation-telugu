@@ -81,6 +81,10 @@ class Shot(BaseModel):
     label_te: str = Field(default="", max_length=30, description=(
         "Optional Telugu meaning shown small under the English label (owner 2026-12-19: important words in English, "
         "some with the Telugu meaning, some English only), e.g. label 'HIT LIST' + label_te 'చంపాల్సిన వాళ్ల జాబితా'."))
+    cue: str = Field(default="", max_length=30, description=(
+        "Optional, 2nd/3rd shot of a beat: the Telugu word in this beat's narration that this shot SHOWS; the cut "
+        "lands 0.2 s before that word is spoken (B-Script, CHI 2019: experts start b-roll on the word it illustrates). "
+        "Use the word as written in 'narration' (a prefix is fine: 'రథం' matches 'రథంలా')."))
     quote: str = Field(default="", max_length=80, description="Optional on-screen quote card (a real, sourced quote).")
     inset: Inset | None = Field(default=None, description="Optional real archive photo that pops in as evidence.")
     video: bool = Field(default=False, description=(
@@ -105,7 +109,7 @@ class Shot(BaseModel):
         "Top-priority clip (with video: true): the 6-8 most important (hook, biggest reveals, ending). Only these "
         "are animated when the college GPU is offline."))
 
-    @field_validator("prompt", "label", "label_te", "quote", "search", "negative")
+    @field_validator("prompt", "label", "label_te", "cue", "quote", "search", "negative")
     @classmethod
     def _squash(cls, v: str) -> str:
         return re.sub(r"\s+", " ", v).strip()
@@ -409,6 +413,13 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     if te_labels:   # owner 2026-12-19: important words on screen in ENGLISH, the Telugu meaning small under it
         board["warnings"].append(f"{len(te_labels)} labels in Telugu script ({', '.join(te_labels[:3])}...): write the "
                                  "label in ENGLISH and put the Telugu in label_te")
+    for i, b in enumerate(board["beats"]):   # cue words must be in the line, else the cut falls back to the split
+        toks = [t.strip(" .,!?…'\"‘’“”") for t in b["narration"].split()]
+        for sh in b["shots"][1:]:
+            c = (sh.get("cue") or "").strip(" .,!?…'\"")
+            if c and not any(t.startswith(c) or (len(c) >= 3 and c in t) for t in toks):
+                board["warnings"].append(f"beat {i}: cue {c!r} is not a word of the narration; the cut falls back "
+                                         "to the even split")
     all_shots = [sh for b in board["beats"] for sh in b["shots"]]
     real = sum(bool(sh["search"]) for sh in all_shots)
     if all_shots and not 0.3 <= real / len(all_shots) <= 0.6:

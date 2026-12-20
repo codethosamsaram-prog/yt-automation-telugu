@@ -144,6 +144,8 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
         for f in ("label", "quote", "label_te"):
             if sh.get(f) and not spec.get("search") and sh.get("clip_from") != "photo":  # owner 2026-11-30: no caption text on real photos
                 spec[f] = sh[f]
+        if sh.get("cue"):
+            spec["cue"] = sh["cue"]   # the word this shot shows: build._cue_frame cuts on it (B-Script, CHI 2019)
         if sh.get("inset"):
             spec["inset"] = {k2: v for k2, v in sh["inset"].items() if v}
         out.append(spec)

@@ -78,12 +78,22 @@ export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
   const speech = props.scenes.flatMap((s, i) =>
     s.words.length ? [[starts[i] + s.words[0].t * props.fps, starts[i] + s.words[s.words.length - 1].e * props.fps]] : []);
   const ramp = props.fps * 0.3;
+  const energyAt = (f: number) => {
+    let e = 1;
+    for (let i = 0; i < starts.length && starts[i] <= f; i++) e = props.scenes[i].energy ?? 1;
+    return e;
+  };
   const duck = (f: number) => {
     let inSpeech = 0;
     for (const [a, b] of speech) {
       inSpeech = Math.max(inSpeech, Math.min(1, (f - (a - ramp)) / ramp, ((b + ramp) - f) / ramp));
     }
-    return (1 - (1 - props.musicDuck) * Math.max(0, inSpeech)) * revealDip(f);
+    const talk = Math.max(0, inSpeech);
+    // the pauses of high-energy scenes (hook, climax: motion_engine._arc >= 1) swell up to +2.5 dB; under the voice
+    // the level never changes, so voice-over-music QA holds. Calm stretches keep the low bed (AIR Media-Tech's
+    // long-form study: calm sections low, builds louder; Cutting 2016: intensity rises with the climax)
+    const lift = 1 + 0.33 * Math.max(0, Math.min(1, (energyAt(f) - 1) / 0.4)) * (1 - talk);
+    return (1 - (1 - props.musicDuck) * talk) * lift * revealDip(f);
   };
   // "silence before the payoff": the music drops to 20 % over the 0.7 s before each reveal lands (under the riser),
   // then returns over 0.4 s with the hit. Tense music drives suspense arousal (Bente et al. 2022, skin conductance);
@@ -150,7 +160,10 @@ export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
       })}
 
       {ambienceRuns(props, starts).map((r) => (
-        <Sequence key={`a${r.from}`} from={r.from} durationInFrames={r.len}>
+        /* J-cut: the bed starts 0.4 s before its picture, so the sound leads the cut (Smith & Martin-Portugues
+           Santacreu 2017: edit blindness mostly disappeared without audio; continuous sound carries the cut) */
+        <Sequence key={`a${r.from}`} from={Math.max(0, r.from - Math.round(props.fps * 0.4))}
+          durationInFrames={r.len + Math.min(r.from, Math.round(props.fps * 0.4))}>
           <Audio src={staticFile(`sfx/amb_${r.bed}.wav`)} loop
             volume={(f) => props.ambienceVolume * (AMB_GAIN[r.bed] ?? 1) *
               Math.min(1, f / (props.fps * 0.8), (r.len - f) / (props.fps * 0.8))} />

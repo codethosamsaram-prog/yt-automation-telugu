@@ -213,14 +213,36 @@ def _pauses(wav: Path, min_gap: float = 0.12) -> list[tuple[float, float]]:
     return out
 
 
+def _cue_frame(spec: dict, words: list[dict], shots: list[dict], frames: int, t_in: int) -> int | None:
+    """The shot's own cue word: the picture changes 0.2 s before the word it shows is spoken. B-Script (Huber et al.,
+    CHI 2019, 115 expert editors): the word a b-roll shot illustrates is spoken within 1 s of the shot's start in 73 %
+    of expert insertions, a stronger signal than pauses or sentence ends. None (= the old even split) when the beat has
+    no such word or the cut would leave a neighbour under 1.2 s."""
+    cue = (spec.get("cue") or "").strip(" .,!?…'\"")
+    if not cue or not words:
+        return None
+    prev = shots[-1]["from"] if shots else 0
+    for w in words:
+        tok = w["w"].strip(" .,!?…'\"‘’“”")
+        if tok.startswith(cue) or (len(cue) >= 3 and cue in tok):
+            f = round(w["t"] * FPS) - round(0.2 * FPS)
+            if f - prev >= 36 and frames - f >= 36 + T:
+                return max(t_in + 6, f)
+            return None
+    return None
+
+
 def _story(raw: dict, words: list[dict], frames: int, t_in: int, base: Path, used: set[str], credits: list[dict],
            pauses: list[tuple[float, float]] | None = None) -> list[dict]:
     """1-3 shots splitting one beat. With a recorded take each cut lands in the narrator's real pause nearest the
     even split (the picture turns when the sentence turns); with TTS, just before the word at the split."""
     shots, n = [], len(raw["shots"])
     for k, spec in enumerate(raw["shots"]):
+        cue = _cue_frame(spec, words, shots, frames, t_in) if k else None
         if k == 0:
             start = 0
+        elif cue is not None:
+            start = cue
         elif pauses:
             voiced = (frames - t_in - T) / FPS
             goal = voiced * k / n

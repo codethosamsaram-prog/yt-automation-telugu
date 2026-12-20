@@ -412,6 +412,11 @@ changing on screen every 2-3 s.
     (`motion/pipeline/build.py`), and every AI picture carries a tiny "REPRESENTATIONAL" tag like ThinkDeep's. The
     line in English letters (`narration_roman`) shows at the bottom on every 3rd beat and every reveal, the spoken
     word on a yellow block (`config.json` captions.roman), so write `narration_roman` cleanly: it is on screen now.
+  - `cue` (2nd/3rd shot of a beat, 2026-12-20): the Telugu word of this beat's `narration` that the shot SHOWS (as
+    written, a prefix is fine). The cut lands 0.2 s before that word is spoken, so the picture changes WITH the word
+    (B-Script, CHI 2019: expert editors start b-roll on the word it illustrates). Set it whenever the shot shows a
+    named thing in the line (the chariot, the skeletons, the king); leave it out and the cut falls back to the pause
+    nearest the even split. The writer warns when the word isn't in the line.
   - `quote`: an on-screen quote card. Use only a real, sourced quote.
   - `inset`: `{"search": "Francis Gary Powers", "pick": 2, "label": "REAL PHOTO, 1960"}`, a real archive photo that
     pops in as evidence over the AI scene. Use one every 4-6 beats for the key real people, documents and objects. Pick it

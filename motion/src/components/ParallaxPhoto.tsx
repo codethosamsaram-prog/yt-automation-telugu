@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, Img, interpolate, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { z } from "zod";
 import { Photo } from "../schema";
-import { expoOut, inter, sineInOut } from "../theme";
+import { expoOut, inter, panOut } from "../theme";
 import { FilmGrain, useGateWeave } from "./Background";
 import { ArcCtx } from "./arc";
 
@@ -18,7 +18,7 @@ export const ParallaxPhoto: React.FC<{ photo: P; duration: number }> = ({ photo,
   const { width, height, fps } = useVideoConfig();
   const energy = React.useContext(ArcCtx);
   const p = interpolate(frame, [0, duration], [0, 1], {
-    easing: photo.motion.startsWith("pan") ? sineInOut : expoOut,
+    easing: photo.motion.startsWith("pan") ? panOut : expoOut,
     extrapolateRight: "clamp",
   });
   const weave = useGateWeave(photo.era === "archival");

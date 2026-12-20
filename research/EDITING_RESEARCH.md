@@ -39,6 +39,29 @@ creator/vendor guides (no controlled evidence; used only where it agrees with th
 | Shorts: word-by-word captions (spoken word yellow) + 1.4x picture | Shorts are mostly watched muted; standard Shorts look | `shorts._captions`, `shorts.cut` |
 | Thumbnail: setup line on a black strip (2/3 the payoff height), Gemini finds the mystery detail, red circle + zoom lens + spotlight, text on the other half | owner 2026-12-19 "visible to all, suspicious"; red circle/arrow is the top Telugu channels' most-used device (research/thumbs) | `editor.thumbnail`, `_auto_pointer` |
 
+## Round 3 (2026-12-20, owner: "use more repos, research papers, internet and social media to improve editing")
+
+| Technique | Basis | Strength | Where |
+|---|---|---|---|
+| Shots cut ON the word they show: a shot's `cue` word starts the shot 0.2 s before it is spoken | B-Script (Huber, Shin, Russell, Wang & Mysore, CHI 2019, arXiv 1902.11216): 115 expert editors; the illustrated word is spoken within 1 s of the b-roll start in 73 % of insertions, a stronger predictor than pauses or sentence ends | study | `build._cue_frame`, writer `cue` field + warning, CLAUDE.md |
+| Pans already moving on the cut (fast start, soft settle) instead of starting from a standstill | Smith & Henderson 2008, "Edit Blindness", JEMR 2(2) (a quarter of same-scene cuts unnoticed, a third when the cut meets a motion onset); Smith & Martin-Portugues Santacreu 2017, Media Psychology 20 (removing motion AFTER the cut made cuts detected faster) | study | `theme.panOut`, `ParallaxPhoto` |
+| J-cut ambience: each bed starts 0.4 s before its picture | Smith 2017: edit blindness largely disappeared without audio (continuous sound carries cuts); J/L-cuts are the standard documentary device (PremiumBeat documentary guide) | study + advice | `Documentary.tsx` ambience sequences |
+| Music swells (up to +2.5 dB) in the pauses of high-energy scenes; the level under the voice is unchanged | AIR Media-Tech long-form analysis (100 channels, method unpublished): calm sections -20..-25 dB under voice, builds -8..-12 dB; agrees with Cutting 2016 (intensity rises at the climax) | advice + study | `Documentary.tsx duck()` via scene `energy` |
+| Render must never die on one photo: a picked photo that vanished/shrank takes the next one | own incident: Roopkund render 50523060510 died on 'Himalaya trekking trail' pick 1 | own data | `build._photo_file` |
+
+Read but not adopted:
+- **Cut every few seconds** (Opus Clip blog, "13.5 M clips"): those are short-form prevalence counts, not retention
+  effects. AIR's long-form data says the opposite (calm 15-25 s holds with bursts). Our ~2.6-3.7 s shots come from the
+  AI-scene style of ThinkDeep, which the critic measures; unchanged.
+- **Beat-snapped cuts** (Davis & Agrawala 2018 "Visual Rhythm and Beat"; MVAA arXiv 2506.18881 monotonic peak-to-beat
+  matching; OpenCut `beatsToFrames`): built for music-led edits. Ours are narration-led and the music sits under the
+  voice, so snapping cuts to beats would move them off words. Candidate only for chapter cards and Shorts.
+- **Montage AI / OpenMontage / OpenCut repos**: no documentary pacing numbers in their docs (ducking -12 dB,
+  -14 LUFS: we already sit at -14 LUFS and ~17 dB voice-over-music). OpenMontage's "slideshow risk" check (repetition,
+  weak motion, decorative visuals) matches our critic's T3/T8.
+- Reddit r/editors threads were not reachable from search; creator advice came from AIR, Opus, PremiumBeat and
+  Descript's editor interviews instead.
+
 ## Checked and NOT applied
 
 - **Faces in thumbnails**: the large dataset (1of10, 300k+ viral videos, 2025) found faces vs no faces perform about

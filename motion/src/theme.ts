@@ -26,6 +26,10 @@ export const C = {
 export const expoOut = Easing.bezier(0.16, 1, 0.3, 1);
 /** Lateral pans: no jolt at either end. */
 export const sineInOut = Easing.bezier(0.45, 0, 0.55, 1);
+/** Lateral pans that are already moving on the cut, settling at the end. Smith & Henderson 2008 (JEMR 2:2) and
+ *  Smith & Martin-Portugues Santacreu 2017 (Media Psychology 20): motion right AFTER a cut makes the cut go unnoticed;
+ *  removing it made cuts detected faster. sineInOut started every pan from a standstill. */
+export const panOut = Easing.bezier(0.3, 0.45, 0.5, 1);
 /** Marker strokes. */
 export const marker = Easing.bezier(0.65, 0, 0.35, 1);
 
