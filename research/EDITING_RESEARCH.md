@@ -53,6 +53,13 @@ creator/vendor guides (no controlled evidence; used only where it agrees with th
 | Push-ins zoom toward the subject instead of the frame centre: U2-Net-p salient-object mask (rembg, ~0.25 s a still), point = mask centre across, 40 % down from its top; clamped 0.3-0.7 so no edge shows | Niklaus, Mai, Yang & Liu 2019 "3D Ken Burns Effect from a Single Image" (ACM TOG 38(6)): aim the camera at the salient region; Qin et al. 2020 U^2-Net. Spectral-residual saliency (Hou & Zhang 2007) tested and REJECTED: locked onto pillar texture, not people | study | `motion/pipeline/saliency.py`, `ParallaxPhoto` transformOrigin |
 | 6+ real/related video shots in every video at render time (real-photo shots become footage where a clip exists); stock montages cut to their longest single shot | owner 2026-12-20; PySceneDetect ContentDetector (open source) | owner rule + tool | `enhance.footage_shots`, `footage._one_shot` |
 
+| Measured word times for the AI voice: MMS-300M forced aligner (Pratap et al. 2023, JMLR) on the uroman romanisation, our own CTC Viterbi; drives cue cuts, roman-caption word highlight, punch-ins | align-check vs edge-tts's exact word boundaries: 101 ms mean start error raw, 31 ms after removing the measured 80 ms CTC lag (~1 frame); ~1 s a line on a runner | own measurement | `ytauto/align.py`, `human_voice.word_times`, `aligncheck.yml` (ALIGN=off reverts) |
+| Each music act's first strong hit (spectral-flux onset, numpy) lands as its chapter title appears | Davis & Agrawala 2018 (picture events on musical beats read as intended); AIR: cut to the beat on hard cuts | study + advice | `motion_engine._first_hit`, `Documentary.tsx` trimBefore |
+
+Also not adopted tonight: **film grain on every shot** (hides the AI "plastic" look per colourists' practice): SVG grain on
+every 1080p frame would slow every render a lot, grain in the final ffmpeg pass needs a full re-encode, and YouTube's
+encoder turns fine grain into blocky noise at typical bitrates. Grain stays on archival shots only.
+
 Silent failures found and fixed the same night (all were turning into "no photos" or dead renders):
 - Commons search answers HTTP 200 + `cirrussearch-too-busy-error` (3 of 4 searches on 2026-12-20): read as zero results.
 - Wikimedia now serves thumbnails only at standard widths, so the `/2400px-` -> `/480px-` preview swap stopped matching
