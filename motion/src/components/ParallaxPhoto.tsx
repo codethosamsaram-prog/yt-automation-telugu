@@ -48,7 +48,10 @@ export const ParallaxPhoto: React.FC<{ photo: P; duration: number }> = ({ photo,
   ) : (
     <AbsoluteFill style={{ transform: weave }}>
       {planes.map((src, i) => (
-        <AbsoluteFill key={src} style={{ transform: camera(planes.length === 1 ? 1 : DEPTH[i]) }}>
+        <AbsoluteFill key={src} style={{ transform: camera(planes.length === 1 ? 1 : DEPTH[i]),
+          // push-in / pull-out scale around the subject (saliency.py), not the frame centre (Niklaus et al. 2019)
+          transformOrigin: photo.focus && !photo.motion.startsWith("pan")
+            ? `${photo.focus[0] * 100}% ${photo.focus[1] * 100}%` : "50% 50%" }}>
           <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
         </AbsoluteFill>
       ))}

@@ -13,6 +13,7 @@ export const Photo = z.object({
   caption: z.string().optional(), // small vector caption under a print, e.g. "Okinawa, 1968"
   video: z.string().optional(), // hero clip (public/ path): real motion instead of parallax planes
   videoSeconds: z.number().optional(),
+  focus: z.tuple([z.number(), z.number()]).optional(), // subject point 0-1 (pipeline/saliency.py): push-ins zoom toward it
 });
 
 export const Highlight = z.object({
