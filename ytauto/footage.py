@@ -1,8 +1,8 @@
 """Real video footage for a shot (owner 2026-12-19: "add real video also", after comparing with ThinkDeep).
 
 A storyboard shot {"footage": "varanasi ghat evening aarti", "footage_pick": 2, "search": "<photo fallback>"} plays a
-REAL, freely licensed video clip instead of an AI image: Wikimedia Commons first (the exact place, CC/PD), then Pexels
-(if PEXELS_API_KEY), then Pixabay. Only free licences that allow reuse with credit; never news channels' or other
+REAL, freely licensed video clip instead of an AI image: Wikimedia Commons first (the exact place, CC/PD), then
+Pixabay (Pexels off since 2026-12-20: no API keys any more). Only free licences that allow reuse with credit; never news channels' or other
 YouTubers' footage. Every clip is credited in the description like the archive photos. Any failure returns None and
 the shot falls back to its `search` photo, so footage never breaks a render.
 
@@ -150,9 +150,10 @@ def pixabay(query: str) -> list[dict]:
 
 
 def candidates(query: str) -> list[dict]:
-    """All candidates in a fixed order (Commons, Pexels, Pixabay), so a footage_pick number stays stable."""
+    """All candidates in a fixed order (Commons, Pixabay), so a footage_pick number stays stable. Pexels is OFF (owner
+    2026-12-20: Pexels stopped giving API keys); pexels() is kept but never called."""
     out: list[dict] = []
-    for fn in (commons, pexels, pixabay):
+    for fn in (commons, pixabay):
         try:
             out += fn(query)
         except Exception as exc:  # noqa: BLE001 - one source down must not hide the others

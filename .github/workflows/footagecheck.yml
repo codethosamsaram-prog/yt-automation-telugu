@@ -13,7 +13,6 @@ jobs:
     timeout-minutes: 10
     env:
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

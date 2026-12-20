@@ -227,7 +227,7 @@ def pixabay(query: str, used: set[str]) -> tuple[str, dict]:
 
 def stock(query: str, out: Path, used: set[str], errors: list[str]) -> dict | None:
     queries = [q for q in dict.fromkeys([query, " ".join(query.split()[:2])]) if q.strip()]
-    for name, fn in (("pexels", pexels), ("pixabay", pixabay)):
+    for name, fn in (("pixabay", pixabay),):   # Pexels off (owner 2026-12-20: Pexels stopped giving API keys)
         for q in queries:
             try:
                 url, meta = _retry(lambda: fn(q, used))

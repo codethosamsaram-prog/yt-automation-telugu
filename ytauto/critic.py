@@ -150,7 +150,7 @@ def measure(props: dict, board: dict, qa: dict) -> tuple[dict, list[dict]]:
     m["T13"] = {"pass": real >= want, "real_videos": real, "target": want}
     if not m["T13"]["pass"]:
         gaps.append(_gap("T13", "medium", f"only {real} real video clips (target {want}+)", m["T13"],
-                         "writer: 6-12 footage shots; check footage-check workflow / Commons + Pexels keys",
+                         "writer: 6-12 footage shots; check footage-check workflow / Commons + Pixabay",
                          "ytauto/enhance.py footage_shots, ytauto/footage.py"))
 
     # T7 real photo share

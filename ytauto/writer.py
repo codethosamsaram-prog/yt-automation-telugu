@@ -72,7 +72,7 @@ class Shot(BaseModel):
                         "(pick the number from the contact sheet). Use real photos for real people, places, objects.")
     pick: int | None = Field(default=None, ge=1, le=12)
     footage: str = Field(default="", max_length=80, description=(
-        "REAL VIDEO for this shot (owner 2026-12-19): a free-licensed clip from Wikimedia Commons / Pexels / Pixabay "
+        "REAL VIDEO for this shot (owner 2026-12-19): a free-licensed clip from Wikimedia Commons / Pixabay "
         "found by this English query (`python -m ytauto.footage \"<query>\"` lists them). Needs 'search' too: the photo "
         "used if no footage is found. Real places and everyday Indian life only, never a person the story is about."))
     footage_pick: int | None = Field(default=None, ge=1, le=20, description="Number from the footage list.")

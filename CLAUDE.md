@@ -363,7 +363,7 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   - Aim for about 1/3 each. Image+text clips move less, so give them gentle camera moves, not big physical action.
 - **Real video footage (owner 2026-12-19 "add real video also", 2026-12-20 "add more"): 10-15 `footage` shots per video**, besides the AI clips.
   `{"footage": "<English query>", "footage_pick": N, "search": "<fallback photo>", "motion": ...}` plays a REAL,
-  free-licensed clip (Wikimedia Commons first, then Pexels, then Pixabay; `ytauto/footage.py`, credited in the
+  free-licensed clip (Wikimedia Commons first, then Pixabay; Pexels is off, owner 2026-12-20: no API keys any more; `ytauto/footage.py`, credited in the
   description). List the candidates with `python -m ytauto.footage "<query>"` and pick by number; stock results need
   every query word in their tags, so name the place ("varanasi ganges", "konark", "himalaya snow", "india village
   farmer", "diya lamp"). Use them for establishing shots of the REAL place, today's life around it, nature, weather and
