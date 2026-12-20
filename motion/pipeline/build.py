@@ -211,6 +211,7 @@ def _photo_spec(spec: dict, base: Path, used: set[str], credits: list[dict], par
         photo["video"] = _asset(spec["video"], base)
         photo["videoSeconds"] = float(spec.get("video_seconds") or 3.0)
         if spec.get("real_video"):
+            photo["realVideo"] = True                       # critic T13 counts these apart from AI clips (T6)
             look = _video_look(base / spec["image"] if not Path(spec["image"]).is_absolute() else Path(spec["image"]))
             if look:
                 photo["look"] = look

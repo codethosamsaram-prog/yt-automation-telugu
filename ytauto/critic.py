@@ -66,7 +66,14 @@ def _timeline(props: dict) -> list[dict]:
 
 
 def _vid(sh: dict) -> bool:
-    return bool((sh.get("photo") or {}).get("video") or sh.get("video"))
+    """An AI clip (T6). Real footage (photo.realVideo, 2026-12-20) is counted by T13 instead; a punch-in half of a
+    split clip is the same clip."""
+    ph = sh.get("photo") or {}
+    return bool((ph.get("video") or sh.get("video")) and not ph.get("realVideo") and not sh.get("punch"))
+
+
+def _real_vid(sh: dict) -> bool:
+    return bool((sh.get("photo") or {}).get("realVideo") and not sh.get("punch"))
 
 
 def measure(props: dict, board: dict, qa: dict) -> tuple[dict, list[dict]]:
@@ -135,6 +142,16 @@ def measure(props: dict, board: dict, qa: dict) -> tuple[dict, list[dict]]:
         gaps.append(_gap("T6", "high", f"only {vids}/{wanted} planned clips rendered (target 5-10)", m["T6"],
                          "start the clip worker earlier (queue scripts days ahead), check Kaggle quota, "
                          "lower steps/frames to fit 30 GPU h/week", "ytauto/kaggle_clips.py, gpu_worker/kaggle_kernel.py"))
+
+    # T13 real video footage (owner 2026-12-20 "include real or related videos"); measured, not in the score (WEIGHTS)
+    # so history.jsonl scores stay comparable
+    real = sum(1 for t in content for sh in t["shots"] if _real_vid(sh))
+    want = int(os.getenv("FOOTAGE_MIN") or 6)
+    m["T13"] = {"pass": real >= want, "real_videos": real, "target": want}
+    if not m["T13"]["pass"]:
+        gaps.append(_gap("T13", "medium", f"only {real} real video clips (target {want}+)", m["T13"],
+                         "writer: 6-12 footage shots; check footage-check workflow / Commons + Pexels keys",
+                         "ytauto/enhance.py footage_shots, ytauto/footage.py"))
 
     # T7 real photo share
     shots = [sh for b in board.get("beats", []) for sh in (b.get("shots") or [])]
