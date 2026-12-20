@@ -27,7 +27,7 @@ def _model():
     import torch
     from transformers import AutoModelForCTC, AutoTokenizer
     tok = AutoTokenizer.from_pretrained(MODEL)
-    model = AutoModelForCTC.from_pretrained(MODEL, torch_dtype=torch.float32).eval()
+    model = AutoModelForCTC.from_pretrained(MODEL, dtype=torch.float32).eval()
     return model, tok
 
 
@@ -71,7 +71,7 @@ def _viterbi(logp, targets: list[int], blank: int):
     path = np.zeros(T, dtype=int)
     for t in range(T - 1, -1, -1):
         path[t] = s
-        s -= bp[t, s]
+        s -= int(bp[t, s])   # int8 back-pointers: keep the state index a Python int
     first, last = [-1] * L, [-1] * L
     for t, st in enumerate(path):
         if st % 2:

@@ -72,10 +72,18 @@ def relevant(query: str, text: str, every: bool) -> bool:
     """Stock sites return anything for a rare word (Pixabay gave Kyoto pagodas for 'konark'): stock needs EVERY query
     word in its tags; a Commons file title needs one. Wrong-country tags never pass."""
     want = _words(query)
+    if query in _generic_queries():
+        # a broad related query ('sunrise india') must match ALL its words, 'india' included: 'sunrise' alone gave a
+        # 1927 Hollywood film on a Konark line (footage-check 2026-12-20)
+        want, every = {w for w in re.findall(r"[a-z]{3,}", query.lower())}, True
     if not want or BANNED.search(text):
         return False
     hits = [w for w in want if _has(w, text)]
     return len(hits) == len(want) if every else bool(hits)
+
+
+def _generic_queries() -> set[str]:
+    return {q for _, q in RELATED}
 
 
 def commons(query: str) -> list[dict]:
