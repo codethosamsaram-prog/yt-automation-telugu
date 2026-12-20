@@ -162,9 +162,9 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
    who run it, unusual facts, the main event minute by minute, aftermath, open mystery. Every fact sourced.
 3. **Write only 5-10 AI video clip shots per video** (owner 2026-12-18 evening: "use only 5-10 AI clips, reduce the Modal GPU, focus more on editing"; was 18; 2-4 of them `hero`). Spend them on the moments that MUST move (beat 0, the biggest reveals, the ending); carry the rest with editing: real photos, maps, documents, labels, motion. The writer refuses fewer or more.
    **Clips first (owner 2026-12-18, replaces "best effort"): AI video beats publishing on schedule.** render.yml's gate
-   (`ytauto/clip_status.py`) renders a board only when 90% of its clips are made; otherwise it is held in
-   `data/pending_clips/` and pending-render.yml starts it once the free Kaggle worker catches up (after 48 h it renders
-   with what exists). Free Kaggle time makes ~5 full-clip videos a week, so a day without a video is expected; keep the
+   (`ytauto/clip_status.py`) renders a board once 60% of its clips are made (owner 2026-12-20 "never trust Kaggle; use
+   GitHub, Modal or anything": was 90%); otherwise it is held in `data/pending_clips/` and pending-render.yml starts it
+   once Modal (or Kaggle, a bonus when it works) catches up; after 24 h (was 48) it renders with what exists. Free Kaggle time makes ~5 full-clip videos a week, so a day without a video is expected; keep the
    queue at 4+ scripts so their clips are made days ahead. Never add paid GPUs or other people's Kaggle accounts.
    **Made videos reuse their clips (owner 2026-12-18 night: "don't create new clips for the already done videos, just
    reuse them; generate new for new videos; for old videos just improve editing").** A video whose topic is in

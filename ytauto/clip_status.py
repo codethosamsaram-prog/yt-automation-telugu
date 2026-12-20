@@ -22,8 +22,10 @@ from pathlib import Path
 
 from . import gpu_pull, settings
 
-READY_PCT = float(os.getenv("CLIP_READY_PCT", "90"))
-GIVE_UP_H = float(os.getenv("CLIP_GIVE_UP_H", "48"))
+# owner 2026-12-20 "never trust Kaggle; use GitHub, Modal or anything": a video never waits long for clips. 60% made
+# (Modal makes a held board's clips in ~2-4 h) or 24 h held = render with what exists. Was 90% / 48 h.
+READY_PCT = float(os.getenv("CLIP_READY_PCT", "60"))
+GIVE_UP_H = float(os.getenv("CLIP_GIVE_UP_H", "24"))
 ROOT = settings.ROOT
 HOLD = ROOT / "data" / "pending_clips"
 REPORT = ROOT / "data" / "clip_status.json"

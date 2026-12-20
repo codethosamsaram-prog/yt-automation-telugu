@@ -164,6 +164,20 @@ def _add(usd: float, clips: int, gpu: str) -> None:
     LEDGER.write_text(json.dumps(led, indent=1), encoding="utf-8")
 
 
+def _next_queued() -> str | None:
+    """board id of the queued script that is released next (lowest queue_order)."""
+    best = None
+    for f in sorted((ROOT / "boards" / "queue").glob("*.json")):
+        try:
+            b = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        k = (float(b.get("queue_order") or 999), f.stem)
+        if best is None or k < best[0]:
+            best = (k, b.get("clip_board") or f.stem)
+    return best[1] if best else None
+
+
 def todo(limit: int) -> list[dict]:
     """Pending jobs with a first-frame image: boards that are DUE (held dated boards) first, then the queue order."""
     sys.path.insert(0, str(ROOT))
@@ -177,8 +191,12 @@ def todo(limit: int) -> list[dict]:
     except Exception:  # noqa: BLE001
         pass
     q = [b for b in clipstore.queue(limit=10)["queue"] if b["board"] not in invalid]
-    # owner 2026-12-18 evening "reduce Modal usage": only boards that are due to render (queued ones wait for Kaggle)
-    q = [b for b in q if b["board"] in due]
+    # owner 2026-12-18 evening "reduce Modal usage": boards that are due to render; owner 2026-12-20 "never trust
+    # Kaggle": plus the NEXT queued script (lowest queue_order), so the next release renders at once. The monthly
+    # $ cap (BUDGET) still stops everything.
+    nxt = _next_queued()
+    q = [b for b in q if b["board"] in due or b["board"] == nxt]
+    q.sort(key=lambda b: b["board"] not in due)   # due boards first (stable sort keeps the queue order)
     out = []
     for b in q:
         for j in b["jobs"]:
