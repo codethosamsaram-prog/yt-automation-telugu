@@ -444,6 +444,11 @@ the real photo IS the point.
 - `{"type": "document", "fact": {"title": ..., "source": "Wikipedia, '<page>' (CC BY-SA 4.0)", "headline": "<3-5 words>",
   "paragraphs": ["<verbatim source sentences>", ...], "highlight": ["<the one sentence the line is about>"]}}`: a fact
   sheet with highlighter sweeps. Quote the source **verbatim**; this is the "here's the evidence" beat.
+  **News clipping (2026-12-20, James Jani's "internet sequences"):** for the "why now" peg in beats 1-3, add
+  `"style": "news", "outlet": "The Hindu", "date": "18 Dec 2026"` to the `fact`; `title` = the report's headline
+  VERBATIM, `paragraphs` = its lead sentence(s) verbatim, `source` = the article URL. It renders as a plain typeset
+  clipping (outlet name, date, headline, lead, source line; never the outlet's logo) with the key line highlighted.
+  Only a report you opened yourself; the claim goes in `claims` like any other.
 - `{"type": "checklist", "checklist": {"title": "...", "items": [{"text": "32 విమానాలు", "ok": true, "at": 0.8}, ...]}}`:
   2–4 ticks or crosses timed to the narration (Telugu speaks ~1.56 words/s).
 - `{"type": "split", "split": {"left": {"search": "...", "label": "U-2"}, "right": {"search": "...", "label": "SR-71"}}}`:
