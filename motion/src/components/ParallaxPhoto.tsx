@@ -40,7 +40,7 @@ export const ParallaxPhoto: React.FC<{ photo: P; duration: number }> = ({ photo,
   const stack = photo.video ? (
     <AbsoluteFill style={{ transform: `${weave} scale(${1.03 + 0.05 * p})` }}>
       <OffthreadVideo src={staticFile(photo.video)} muted playbackRate={rate}
-        style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        style={{ width: "100%", height: "100%", objectFit: "cover", filter: photo.look }} />
       {photo.era === "archival" && (
         <AbsoluteFill style={{ filter: "none", background: "rgba(80,60,30,0.18)", mixBlendMode: "multiply" }} />
       )}

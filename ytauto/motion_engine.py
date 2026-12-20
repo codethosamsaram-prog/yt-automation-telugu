@@ -86,7 +86,7 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
                 real, errors = None, errors + [f"footage: {type(exc).__name__} {str(exc)[:80]}"]
             if real:
                 spec.update({"image": gpu_pull.first_frame(real["file"]), "video": real["file"],
-                             "video_seconds": real["seconds"]})
+                             "video_seconds": real["seconds"], "real_video": True})
                 ai_credits.append({"provider": real["provider"], "ai": False, "file": real["title"],
                                    "license": real["license"], "author": real["author"], "source": real["page"]})
                 if sh.get("inset"):

@@ -179,6 +179,27 @@ def _graded(path: str, base: Path) -> str:
     return str(dst)
 
 
+def _video_look(frame: Path) -> str | None:
+    """CSS filter that moves a real stock/Commons clip toward the video's colour mood, from its first frame: the
+    video counterpart of _graded (Reinhard 2001 can't run per frame in Remotion, so brightness/contrast/saturation
+    follow the Lab mean/spread ratios, GRADE_STRENGTH of the way, clamped). Saturated stock timelapses were the
+    loudest cut in the Konark preview (2026-12-20)."""
+    import numpy as np
+    if not GRADE or not frame.exists():
+        return None
+    st = _lab_stats(frame)
+    if not st:
+        return None
+    (m, s), k = st, GRADE_STRENGTH
+    chroma = lambda mm, ss: float(np.hypot(ss[1], ss[2]) + 0.5 * np.hypot(mm[1] - 128, mm[2] - 128))
+    b = 1 + k * (float(np.clip(GRADE["mean"][0] / max(m[0], 1), 0.75, 1.25)) - 1)
+    c = 1 + k * (float(np.clip(GRADE["std"][0] / s[0], 0.8, 1.25)) - 1)
+    sat = 1 + k * (float(np.clip(chroma(GRADE["mean"], GRADE["std"]) / max(chroma(m, s), 1), 0.6, 1.3)) - 1)
+    if max(abs(b - 1), abs(c - 1), abs(sat - 1)) < 0.03:
+        return None
+    return f"brightness({b:.2f}) contrast({c:.2f}) saturate({sat:.2f})"
+
+
 def _photo_spec(spec: dict, base: Path, used: set[str], credits: list[dict], parallax: bool = True) -> dict:
     """Image file (AI shot or archive search) -> public photo dict with depth planes."""
     photo = {"motion": spec.get("motion", "push_in"), "era": spec.get("era", "modern"), "frame": "full"}
@@ -189,6 +210,10 @@ def _photo_spec(spec: dict, base: Path, used: set[str], credits: list[dict], par
     if spec.get("video"):  # hero clip: real motion, so no depth planes needed
         photo["video"] = _asset(spec["video"], base)
         photo["videoSeconds"] = float(spec.get("video_seconds") or 3.0)
+        if spec.get("real_video"):
+            look = _video_look(base / spec["image"] if not Path(spec["image"]).is_absolute() else Path(spec["image"]))
+            if look:
+                photo["look"] = look
         return photo
     if not photo["motion"].startswith("pan") and SALIENCY:
         fc = saliency.focus(PUBLIC / photo["src"])   # the push-in moves toward the subject

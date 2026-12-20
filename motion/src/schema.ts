@@ -14,6 +14,7 @@ export const Photo = z.object({
   video: z.string().optional(), // hero clip (public/ path): real motion instead of parallax planes
   videoSeconds: z.number().optional(),
   focus: z.tuple([z.number(), z.number()]).optional(), // subject point 0-1 (pipeline/saliency.py): push-ins zoom toward it
+  look: z.string().max(80).optional(), // CSS filter matching a real clip to the video's colour mood (build._video_look)
 });
 
 export const Highlight = z.object({
