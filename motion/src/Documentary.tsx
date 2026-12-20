@@ -2,7 +2,8 @@ import React from "react";
 import { AbsoluteFill, Audio, Img, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
 import { DocumentaryPropsT, SceneT } from "./schema";
-import { sceneStarts, sfxCues, totalFrames, transitionOf } from "./timeline";
+import { introFrames, mainFrames, sceneStarts, sfxCues, transitionOf } from "./timeline";
+import { Intro } from "./components/Intro";
 import { presentationFor } from "./transitions";
 import { Background } from "./components/Background";
 import { ParallaxPhoto } from "./components/ParallaxPhoto";
@@ -72,7 +73,8 @@ const ambienceRuns = (props: DocumentaryPropsT, starts: number[]) => {
 
 export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
   const starts = sceneStarts(props);
-  const total = totalFrames(props);
+  const total = mainFrames(props);   // local frames: everything below plays inside the intro offset
+  const I = introFrames(props);
   const T = props.transitionFrames;
   // music ducks under the narration and swells back in the pauses (0.3 s ramps)
   const speech = props.scenes.flatMap((s, i) =>
@@ -113,6 +115,13 @@ export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
   };
   return (
     <AbsoluteFill style={{ background: "#000" }}>
+      {props.intro && I > 0 && (
+        <Sequence durationInFrames={I}>
+          <Intro intro={props.intro} music={props.music ?? props.musicCues[0]?.src} musicVolume={props.musicVolume}
+            sfxVolume={props.sfxVolume} />
+        </Sequence>
+      )}
+      <Sequence from={I}>
       <TransitionSeries>
         {props.scenes.map((s, i) => {
           const tr = transitionOf(s, i, T);
@@ -178,6 +187,7 @@ export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
           <Audio src={staticFile(`sfx/${c.sfx}.wav`)} volume={props.sfxVolume * c.volume} />
         </Sequence>
       ))}
+      </Sequence>
     </AbsoluteFill>
   );
 };

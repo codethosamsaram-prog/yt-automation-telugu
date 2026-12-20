@@ -15,11 +15,18 @@ export const sceneStarts = (props: DocumentaryPropsT): number[] => {
   return starts;
 };
 
-export const totalFrames = (props: DocumentaryPropsT): number => {
+/** Frames of the main timeline (scene 0 .. end), WITHOUT the intro: sceneStarts/sfxCues are relative to scene 0
+ *  because Documentary plays the whole timeline inside <Sequence from={introFrames}>. */
+export const mainFrames = (props: DocumentaryPropsT): number => {
   const starts = sceneStarts(props);
   const last = props.scenes.length - 1;
   return last < 0 ? 1 : starts[last] + props.scenes[last].durationInFrames;
 };
+
+export const introFrames = (props: DocumentaryPropsT): number => props.intro?.frames ?? 0;
+
+/** The whole video: intro (glimpse + sting) + main timeline. Python twin: motion_engine._scene_starts adds the intro. */
+export const totalFrames = (props: DocumentaryPropsT): number => introFrames(props) + mainFrames(props);
 
 export type Cue = { frame: number; sfx: string; volume: number };
 

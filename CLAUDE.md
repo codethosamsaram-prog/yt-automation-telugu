@@ -326,7 +326,14 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
 - **Opening = Promise + Proof + Path (0:00-0:25)**, owner-approved 2026-11-28. YouTube demotes videos whose opening
   doesn't pay off the title/thumbnail:
   - 0:00-0:05 (beat 0): a visual pattern interrupt that shows the EXACT mystery on the thumbnail. Make it a hero clip
-    (`"video": true` on its first shot). No greeting, no channel name, no logo.
+    (`"video": true` on its first shot). No greeting, no channel name, no logo in the beats themselves.
+  - **Before beat 0 (owner 2026-12-20 "show a glimpse of the video, then the intro, then the real video"):** the
+    renderer adds an 8.6 s opening automatically: a 5.6 s GLIMPSE (4 of the video's best moving shots from 20-92 %
+    of it, reveal clips first, fast cuts with whooshes and their labels; `build._glimpse`) and a 3 s channel STING
+    (the TeluguHidden Knowledge emblem lands with a bass hit and a light sweep; `motion/src/components/Intro.tsx`,
+    logo `motion/public/brand/emblem.jpg`, `config.json` "intro"). Nothing to write for it; `"intro": false` on a
+    board turns it off. Every timestamp (chapters, Shorts cuts, QA) shifts with it (`motion_engine._scene_starts`).
+    The times below count from beat 0.
   - 0:05-0:15: the specific curiosity promise ("ఆ గుడి ఎలా నిలబడిందో... ఈ వీడియో చివర్లో తెలుస్తుంది").
   - 0:15-0:25: credible PROOF on screen (a `document` scene with the verbatim source line, or a real archive `inset`),
     then one line on the twist ahead.

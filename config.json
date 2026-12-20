@@ -1,5 +1,13 @@
 {
  "engine": "motion",
+ "intro": {
+  "enabled": true,
+  "logo": "brand/emblem.jpg",
+  "glimpse_shots": 4,
+  "glimpse_s": 1.4,
+  "sting_s": 3.0,
+  "note": "owner 2026-12-20: every video opens with a glimpse of its best clips, then the channel sting, then beat 0"
+ },
  "channel_name": "Deep Telugu Explained",
  "language": "te",
  "voice": "te-IN-MohanNeural",

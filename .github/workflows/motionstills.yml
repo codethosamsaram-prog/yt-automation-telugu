@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["motion/src/components/**", "motion/test/stills.json"]
+    paths: ["motion/src/**", "motion/test/**"]
 permissions: { contents: read }
 jobs:
   stills:
@@ -30,6 +30,9 @@ jobs:
           mkdir -p stills
           for f in 250 330 360; do
             npx remotion still src/index.ts Documentary "stills/f$f.png" --props=test/stills.json --frame=$f --log=error
+          done
+          for f in 3 30 60 92 112 135 168 180; do   # intro: glimpse cuts, the sting landing + light sweep, scene 0
+            npx remotion still src/index.ts Documentary "stills/intro$f.png" --props=test/intro.json --frame=$f --log=error
           done
       - uses: actions/upload-artifact@v4
         with: { name: stills, path: motion/stills/ }

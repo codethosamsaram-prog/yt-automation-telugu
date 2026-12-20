@@ -440,11 +440,14 @@ def _arc(scenes: list[dict]) -> None:
         s["tone"] = round(min(1.06, max(0.92, _lerp(tone, p))), 3)
 
 def _scene_starts(props: dict) -> list[int]:
-    """Python twin of motion/src/timeline.ts sceneStarts()."""
+    """ABSOLUTE start frame of every scene in the rendered file: timeline.ts sceneStarts() (relative to scene 0)
+    plus the intro (glimpse + channel sting, owner 2026-12-20), which Documentary plays before scene 0. Chapters,
+    Shorts cuts, QA frames and the voice stem all come from here, so they all shift with the intro."""
+    intro = int((props.get("intro") or {}).get("frames") or 0)
     starts, clock, T = [], 0, props["transitionFrames"]
     for i, s in enumerate(props["scenes"]):
         clock -= 0 if i == 0 or s.get("transitionIn") == "cut" else T
-        starts.append(max(0, clock))
+        starts.append(intro + max(0, clock))
         clock += s["durationInFrames"]
     return starts
 

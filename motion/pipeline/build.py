@@ -189,6 +189,51 @@ def _graded(path: str, base: Path) -> str:
     return str(dst)
 
 
+def _glimpse(scenes: list[dict], n: int) -> list[dict]:
+    """The video's best MOVING moments for the cold-open glimpse (owner 2026-12-20 "at the start of every video show
+    a glimpse"): AI clips and real footage from reveal beats first, then any clip, spread over 20-92 % of the video
+    (beat 0 plays right after the sting; the ending stays unspoiled), at most one per scene, in story order."""
+    m = len(scenes)
+    pool = []
+    for i, sc in enumerate(scenes):
+        if not (0.2 * m <= i <= 0.92 * m):
+            continue
+        for sh in sc.get("shots") or []:
+            ph = sh.get("photo") or {}
+            if ph.get("video") and not sh.get("punch"):
+                rank = (0 if sc.get("reveal") else 1, 0 if not ph.get("realVideo") else 1)
+                pool.append((rank, i, {"src": ph["src"], "video": ph["video"],
+                                       **({"videoFrom": ph["videoFrom"]} if ph.get("videoFrom") else {}),
+                                       **({"label": sh["label"]} if sh.get("label") and not ph.get("realVideo") else {})}))
+                break
+    if len(pool) < n:   # too few clips: the strongest stills (reveals) fill in
+        have = {i for _, i, _ in pool}
+        for i, sc in enumerate(scenes):
+            sh = (sc.get("shots") or [{}])[0]
+            ph = sh.get("photo") or {}
+            if sc.get("reveal") and i not in have and ph.get("src") and 0.2 * m <= i <= 0.92 * m:
+                pool.append(((2, 0), i, {"src": ph["src"], **({"label": sh["label"]} if sh.get("label") else {})}))
+    pool.sort(key=lambda r: r[0])
+    picked = sorted(pool[:n], key=lambda r: r[1])
+    return [g for _, _, g in picked]
+
+
+def _intro(scenes: list[dict], script: dict) -> dict | None:
+    """Glimpse + channel sting before scene 0 (config.json "intro"; a board may set "intro": false)."""
+    cfg = settings.CFG.get("intro", {})
+    if not cfg.get("enabled", True) or script.get("intro") is False:
+        return None
+    logo = PUBLIC / cfg.get("logo", "brand/emblem.jpg")
+    if not logo.exists():
+        return None
+    glimpse = _glimpse(scenes, int(cfg.get("glimpse_shots", 4)))
+    g = round(float(cfg.get("glimpse_s", 1.4)) * FPS) * len(glimpse) if len(glimpse) >= 2 else 0
+    if g == 0:
+        glimpse = []
+    sting = round(float(cfg.get("sting_s", 3.0)) * FPS)
+    return {"frames": g + sting, "glimpseFrames": g, "logo": logo.relative_to(PUBLIC).as_posix(), "glimpse": glimpse}
+
+
 def _is_mono(path: Path) -> bool:
     """True for a black-and-white or faded old photo (Lab chroma spread tiny). Johnny Harris shows archive photos of
     historical figures fully b/w on a paper print: a half-coloured scan looks like a mistake, a clean b/w one looks
@@ -651,6 +696,9 @@ def build(script_path: Path) -> Path:
              # ThinkDeep's base (2026-12-19): the line in English letters at the bottom on some beats, the spoken
              # word highlighted (Overlays.RomanCaptions)
              "romanCaptions": bool(settings.CFG.get("captions", {}).get("roman", True)), "scenes": scenes}
+    intro = _intro(scenes, script)
+    if intro:
+        props["intro"] = intro
     if not props["music"]:
         props.pop("music")
     out = RUN / "props.json"

@@ -119,6 +119,15 @@ export const DocumentaryProps = z.object({
   captionFont: z.string().default("Noto Sans Telugu"),
   captions: z.boolean().default(false), // ThinkDeep/LifeOrama burn in none: a cleaner cinematic frame
   romanCaptions: z.boolean().default(false), // ThinkDeep 2026-12: the line in English letters on some beats
+  // channel opening (owner 2026-12-20): a fast "glimpse" of the video's best moving shots, then the logo sting,
+  // then scene 0. Every scene plays `frames` later (Documentary wraps the timeline; motion_engine._scene_starts adds it)
+  intro: z.object({
+    frames: z.number().int().nonnegative(),
+    glimpseFrames: z.number().int().nonnegative(),
+    logo: z.string(),
+    glimpse: z.array(z.object({ src: z.string(), video: z.string().optional(), videoFrom: z.number().nonnegative().optional(),
+      label: z.string().optional() })),
+  }).optional(),
   scenes: z.array(Scene),
 });
 
