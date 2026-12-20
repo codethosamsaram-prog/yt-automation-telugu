@@ -31,7 +31,7 @@ jobs:
           for f in 250 330 360; do
             npx remotion still src/index.ts Documentary "stills/f$f.png" --props=test/stills.json --frame=$f --log=error
           done
-          for f in 3 30 60 92 120 135 168 180; do   # intro: glimpse cuts, the sting landing + light sweep, scene 0
+          for f in 0 4 62 66 130 160 177 180 186 200 290; do   # intro: glimpse cuts, the sting landing + light sweep, scene 0
             npx remotion still src/index.ts Documentary "stills/intro$f.png" --props=test/intro.json --frame=$f --log=error
           done
       - name: Intro preview video (glimpse + sting with sound, test pictures only)

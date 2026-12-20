@@ -189,49 +189,74 @@ def _graded(path: str, base: Path) -> str:
     return str(dst)
 
 
+# The cold-open montage's beat grid (owner 2026-12-20 "next level: swap many clips in milliseconds, like the strong
+# intros of top channels"). 120 BPM at 30 fps = 15 frames a beat: 4 cuts on the beat, 8 on the 8th, 8 on the 16th,
+# then 8 flash frames of 2 (the classic accelerating trailer build), a 0.27 s black + silent DROP, then the logo lands
+# on the BRAAM. motion/pipeline/intro_bgm.py writes the music from this same grid, so every cut has its hit.
+GLIMPSE_GRID = [15, 15, 15, 15, 8, 7, 8, 7, 8, 7, 8, 7, 4, 4, 4, 3, 4, 4, 4, 3, 2, 2, 2, 2, 2, 2, 2, 2]
+GLIMPSE_DROP = 8
+STING_FRAMES = 96
+
+
 def _glimpse(scenes: list[dict], n: int) -> list[dict]:
-    """The video's best MOVING moments for the cold-open glimpse (owner 2026-12-20 "at the start of every video show
-    a glimpse"): AI clips and real footage from reveal beats first, then any clip, spread over 20-92 % of the video
-    (beat 0 plays right after the sting; the ending stays unspoiled), at most one per scene, in story order."""
+    """n moments for the cold-open montage: every AI clip and real clip of the video (each moment its own part of
+    the clip), then reveal and AI stills, from 8-92 % of the video (the ending stays unspoiled), in story order.
+    Fewer sources than cuts = the same clip again from another second (trailers do this too)."""
     m = len(scenes)
-    pool = []
+    clips, stills = [], []
     for i, sc in enumerate(scenes):
-        if not (0.2 * m <= i <= 0.92 * m):
+        if not (0.08 * m <= i <= 0.92 * m):
             continue
         for sh in sc.get("shots") or []:
             ph = sh.get("photo") or {}
-            if ph.get("video") and not sh.get("punch"):
-                rank = (0 if sc.get("reveal") else 1, 0 if not ph.get("realVideo") else 1)
-                pool.append((rank, i, {"src": ph["src"], "video": ph["video"],
-                                       **({"videoFrom": ph["videoFrom"]} if ph.get("videoFrom") else {}),
-                                       **({"label": sh["label"]} if sh.get("label") and not ph.get("realVideo") else {})}))
-                break
-    if len(pool) < n:   # too few clips: the strongest stills (reveals) fill in
-        have = {i for _, i, _ in pool}
-        for i, sc in enumerate(scenes):
-            sh = (sc.get("shots") or [{}])[0]
-            ph = sh.get("photo") or {}
-            if sc.get("reveal") and i not in have and ph.get("src") and 0.2 * m <= i <= 0.92 * m:
-                pool.append(((2, 0), i, {"src": ph["src"], **({"label": sh["label"]} if sh.get("label") else {})}))
-    pool.sort(key=lambda r: r[0])
-    picked = sorted(pool[:n], key=lambda r: r[1])
-    return [g for _, _, g in picked]
+            if not ph.get("src") or sh.get("punch"):
+                continue
+            lab = sh.get("label") if sh.get("label") and not ph.get("realVideo") else None
+            item = {"src": ph["src"], **({"label": lab} if lab else {})}
+            if ph.get("video"):
+                clips.append((i, {**item, "video": ph["video"], "videoFrom": float(ph.get("videoFrom") or 0),
+                                  "_len": float(ph.get("videoSeconds") or 4)}))
+            elif sc.get("reveal") or not ph.get("realVideo"):
+                stills.append((0 if sc.get("reveal") else 1, i, item))
+    stills.sort(key=lambda r: r[0])
+    pool = [c for _, c in clips] + [it for _, _, it in stills[: max(0, n - len(clips))]]
+    if not pool:
+        return []
+    order = sorted(range(len(pool)), key=lambda k: k)          # story order as collected
+    out, used = [], {}
+    for k in range(n):
+        it = dict(pool[order[k % len(pool)]])
+        rep = used.get(it["src"], 0)
+        used[it["src"]] = rep + 1
+        if it.get("video") and rep:
+            it["videoFrom"] = round((it["videoFrom"] + 1.3 * rep) % max(0.5, it["_len"] - 1.0), 2)
+        if rep:
+            it.pop("label", None)
+        it.pop("_len", None)
+        if not it.get("videoFrom"):
+            it.pop("videoFrom", None)
+        out.append(it)
+    return out
 
 
 def _intro(scenes: list[dict], script: dict) -> dict | None:
-    """Glimpse + channel sting before scene 0 (config.json "intro"; a board may set "intro": false)."""
+    """Cold-open montage + channel sting before scene 0 (config.json "intro"; a board may set "intro": false)."""
     cfg = settings.CFG.get("intro", {})
     if not cfg.get("enabled", True) or script.get("intro") is False:
         return None
     logo = PUBLIC / cfg.get("logo", "brand/emblem.jpg")
     if not logo.exists():
         return None
-    glimpse = _glimpse(scenes, int(cfg.get("glimpse_shots", 4)))
-    g = round(float(cfg.get("glimpse_s", 1.4)) * FPS) * len(glimpse) if len(glimpse) >= 2 else 0
-    if g == 0:
-        glimpse = []
-    sting = round(float(cfg.get("sting_s", 3.0)) * FPS)
-    return {"frames": g + sting, "glimpseFrames": g, "logo": logo.relative_to(PUBLIC).as_posix(), "glimpse": glimpse}
+    k = FPS / 30
+    grid = [max(1, round(f * k)) for f in GLIMPSE_GRID]
+    glimpse = _glimpse(scenes, len(grid))
+    for g, f in zip(glimpse, grid):
+        g["len"] = f
+    gl = sum(grid) + round(GLIMPSE_DROP * k) if glimpse else 0
+    bgm = PUBLIC / "brand/intro_bgm.wav"
+    return {"frames": gl + round(STING_FRAMES * k), "glimpseFrames": gl, "logo": logo.relative_to(PUBLIC).as_posix(),
+            "glimpse": glimpse, **({"bgm": "brand/intro_bgm.wav"} if bgm.exists() else {}),
+            "bgmSkip": 0 if glimpse else round((sum(GLIMPSE_GRID) + GLIMPSE_DROP) * k)}
 
 
 def _is_mono(path: Path) -> bool:

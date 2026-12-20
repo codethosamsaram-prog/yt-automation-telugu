@@ -328,10 +328,11 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   - 0:00-0:05 (beat 0): a visual pattern interrupt that shows the EXACT mystery on the thumbnail. Make it a hero clip
     (`"video": true` on its first shot). No greeting, no channel name, no logo in the beats themselves.
   - **Before beat 0 (owner 2026-12-20 "show a glimpse of the video, then the intro, then the real video"):** the
-    renderer adds an 8.6 s opening automatically: a 5.6 s GLIMPSE (4 of the video's best moving shots from 20-92 %
-    of it, reveal clips first, fast cuts with whooshes and their labels; `build._glimpse`) and a 3 s channel STING
-    (the TeluguHidden Knowledge emblem lands with a bass hit and a light sweep; `motion/src/components/Intro.tsx`,
-    logo `motion/public/brand/emblem.jpg`, `config.json` "intro"). Nothing to write for it; `"intro": false` on a
+    renderer adds a 9 s opening automatically: a 5.5 s cold-open MONTAGE (28 cuts of the video's own AI + real clips,
+    accelerating from 0.5 s to 2-frame flashes on a 120 BPM grid, zoom punches, shake, RGB split, keyword slams;
+    `build._glimpse`, `GLIMPSE_GRID`), a 0.27 s black drop, and a 3.2 s channel STING (the TeluguHidden Knowledge emblem
+    slams in on a BRAAM with a shockwave, sparks and a light sweep; `motion/src/components/Intro.tsx`), all on the
+    channel's own synthesised track (`motion/pipeline/intro_bgm.py` -> `public/brand/intro_bgm.wav`). Nothing to write for it; `"intro": false` on a
     board turns it off. Every timestamp (chapters, Shorts cuts, QA) shifts with it (`motion_engine._scene_starts`).
     The times below count from beat 0.
   - 0:05-0:15: the specific curiosity promise ("ఆ గుడి ఎలా నిలబడిందో... ఈ వీడియో చివర్లో తెలుస్తుంది").

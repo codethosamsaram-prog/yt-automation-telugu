@@ -126,7 +126,9 @@ export const DocumentaryProps = z.object({
     glimpseFrames: z.number().int().nonnegative(),
     logo: z.string(),
     glimpse: z.array(z.object({ src: z.string(), video: z.string().optional(), videoFrom: z.number().nonnegative().optional(),
-      label: z.string().optional() })),
+      label: z.string().optional(), len: z.number().int().positive().optional() })),   // len: frames, build.GLIMPSE_GRID
+    bgm: z.string().optional(),                     // the channel's own montage + sting track (pipeline/intro_bgm.py)
+    bgmSkip: z.number().int().nonnegative().optional(),   // no montage: start the track at its BRAAM
   }).optional(),
   scenes: z.array(Scene),
 });

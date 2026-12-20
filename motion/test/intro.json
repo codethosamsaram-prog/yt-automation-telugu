@@ -4,18 +4,128 @@
  "captions": false,
  "romanCaptions": false,
  "intro": {
-  "frames": 174,
-  "glimpseFrames": 84,
+  "frames": 270,
+  "glimpseFrames": 174,
   "logo": "brand/emblem.jpg",
   "glimpse": [
    {
     "src": "test/photo.jpg",
+    "len": 15,
     "label": "STONE CHARIOT"
    },
    {
-    "src": "test/photo.jpg"
+    "src": "test/news.jpg",
+    "len": 15
+   },
+   {
+    "src": "test/photo.jpg",
+    "len": 15
+   },
+   {
+    "src": "test/news.jpg",
+    "len": 15
+   },
+   {
+    "src": "test/photo.jpg",
+    "len": 8,
+    "label": "24 WHEELS"
+   },
+   {
+    "src": "test/news.jpg",
+    "len": 7
+   },
+   {
+    "src": "test/photo.jpg",
+    "len": 8
+   },
+   {
+    "src": "test/news.jpg",
+    "len": 7
+   },
+   {
+    "src": "test/photo.jpg",
+    "len": 8,
+    "label": "1250 AD"
+   },
+   {
+    "src": "test/news.jpg",
+    "len": 7
+   },
+   {
+    "src": "test/photo.jpg",
+    "len": 8
+   },
+   {
+    "src": "test/news.jpg",
+    "len": 7
+   },
+   {
+    "src": "test/photo.jpg",
+    "len": 4
+   },
+   {
+    "src": "test/news.jpg",
+    "len": 4
+   },
+   {
+    "src": "test/photo.jpg",
+    "len": 4
+   },
+   {
+    "src": "test/news.jpg",
+    "len": 3
+   },
+   {
+    "src": "test/photo.jpg",
+    "len": 4
+   },
+   {
+    "src": "test/news.jpg",
+    "len": 4
+   },
+   {
+    "src": "test/photo.jpg",
+    "len": 4
+   },
+   {
+    "src": "test/news.jpg",
+    "len": 3
+   },
+   {
+    "src": "test/photo.jpg",
+    "len": 2
+   },
+   {
+    "src": "test/news.jpg",
+    "len": 2
+   },
+   {
+    "src": "test/photo.jpg",
+    "len": 2
+   },
+   {
+    "src": "test/news.jpg",
+    "len": 2
+   },
+   {
+    "src": "test/photo.jpg",
+    "len": 2
+   },
+   {
+    "src": "test/news.jpg",
+    "len": 2
+   },
+   {
+    "src": "test/photo.jpg",
+    "len": 2
+   },
+   {
+    "src": "test/news.jpg",
+    "len": 2
    }
-  ]
+  ],
+  "bgm": "brand/intro_bgm.wav",
+  "bgmSkip": 0
  },
  "scenes": [
   {

@@ -117,8 +117,7 @@ export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
     <AbsoluteFill style={{ background: "#000" }}>
       {props.intro && I > 0 && (
         <Sequence durationInFrames={I}>
-          <Intro intro={props.intro} music={props.music ?? props.musicCues[0]?.src} musicVolume={props.musicVolume}
-            sfxVolume={props.sfxVolume} />
+          <Intro intro={props.intro} />
         </Sequence>
       )}
       <Sequence from={I}>

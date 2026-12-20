@@ -6,107 +6,135 @@ import { inter } from "../theme";
 type IntroT = NonNullable<DocumentaryPropsT["intro"]>;
 type GlimpseT = IntroT["glimpse"][number];
 
-/** One glimpse shot: a fast push-in, a white flash on the cut, its keyword slammed on (trailer grammar). */
-const GlimpseShot: React.FC<{ g: GlimpseT; len: number; i: number }> = ({ g, len, i }) => {
+/** One montage cut (owner 2026-12-20 "next level: many clips swapped in milliseconds"). Trailer grammar on a beat grid
+ *  (build.GLIMPSE_GRID, the music hits on every cut): a zoom PUNCH that eases out, a camera shake on the big hits, an
+ *  RGB split + over-exposed first frame on the fast ones, a slammed keyword on the bar starts. */
+const Cut: React.FC<{ g: GlimpseT; i: number }> = ({ g, i }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const k = frame / Math.max(1, len);
-  const scale = 1.06 + 0.12 * k;
-  const dx = (i % 2 ? -1 : 1) * 30 * k;
-  const flash = interpolate(frame, [0, 4], [0.85, 0], { extrapolateRight: "clamp" });
-  const pop = spring({ frame: frame - 4, fps, config: { damping: 11, stiffness: 220, mass: 0.5 } });
+  const len = g.len ?? 8;
+  const big = len >= 12;
+  const fast = len <= 4;
+  const k = Math.min(1, frame / Math.max(1, len));
+  const punch = (big ? 1.28 : 1.18) - (big ? 0.16 : 0.1) * (1 - Math.pow(1 - k, 3));
+  const dir = i % 2 ? -1 : 1;
+  const shakeAmt = big ? Math.max(0, 1 - frame / 6) * 22 : fast ? 8 : 4;
+  const sx = (random(`x${i}-${frame}`) - 0.5) * shakeAmt, sy = (random(`y${i}-${frame}`) - 0.5) * shakeAmt;
+  const rot = big ? dir * 1.2 * (1 - k) : 0;
+  const exposure = frame === 0 ? (big ? 2.2 : 1.6) : frame === 1 ? 1.25 : 1;
+  const split = fast || frame < 2 ? (fast ? 14 : 10) : 0;
+  const media = (style: React.CSSProperties) => g.video ? (
+    <OffthreadVideo src={staticFile(g.video)} muted playbackRate={big ? 1 : 1.5}
+      trimBefore={g.videoFrom ? Math.round(g.videoFrom * fps) : undefined}
+      style={{ width: "100%", height: "100%", objectFit: "cover", ...style }} />
+  ) : (
+    <Img src={staticFile(g.src)} style={{ width: "100%", height: "100%", objectFit: "cover", ...style }} />
+  );
+  const pop = spring({ frame, fps, config: { damping: 10, stiffness: 260, mass: 0.45 } });
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: "#000" }}>
-      <AbsoluteFill style={{ transform: `scale(${scale}) translateX(${dx}px)` }}>
-        {g.video ? (
-          <OffthreadVideo src={staticFile(g.video)} muted
-            trimBefore={g.videoFrom ? Math.round(g.videoFrom * fps) : undefined}
-            style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-        ) : (
-          <Img src={staticFile(g.src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+      <AbsoluteFill style={{ transform: `translate(${sx + dir * 24 * k}px, ${sy}px) scale(${punch}) rotate(${rot}deg)`,
+        filter: `brightness(${exposure}) contrast(1.18) saturate(1.15)` }}>
+        {media({})}
+        {/* RGB split: a red and a cyan copy pushed apart (stills only: three video decodes are too slow) */}
+        {split > 0 && !g.video && (
+          <>
+            <AbsoluteFill style={{ mixBlendMode: "screen", opacity: 0.55, transform: `translateX(${split}px)`,
+              filter: "sepia(1) saturate(8) hue-rotate(-50deg)" }}>{media({})}</AbsoluteFill>
+            <AbsoluteFill style={{ mixBlendMode: "screen", opacity: 0.55, transform: `translateX(${-split}px)`,
+              filter: "sepia(1) saturate(8) hue-rotate(150deg)" }}>{media({})}</AbsoluteFill>
+          </>
         )}
       </AbsoluteFill>
-      {/* teaser grade: crushed, slightly desaturated, heavy vignette */}
-      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, transparent 35%, rgba(0,0,0,0.78) 100%)" }} />
-      {g.label && (
-        <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 170 }}>
-          <div style={{ fontFamily: inter, fontWeight: 800, fontSize: 104, letterSpacing: 6, color: "#fff",
-            textShadow: "0 6px 30px rgba(0,0,0,0.9)", transform: `scale(${1.5 - 0.5 * pop})`, opacity: pop }}>
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, transparent 30%, rgba(0,0,0,0.8) 100%)" }} />
+      {g.label && big && (
+        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center" }}>
+          <div style={{ fontFamily: inter, fontWeight: 800, fontSize: 150, letterSpacing: 10 - 6 * pop, color: "#fff",
+            textShadow: "0 0 40px rgba(245,158,11,0.65), 0 8px 30px rgba(0,0,0,0.95)",
+            transform: `scale(${2.2 - 1.2 * pop})`, opacity: Math.min(1, pop * 1.4) }}>
             {g.label}
           </div>
         </AbsoluteFill>
       )}
+    </AbsoluteFill>
+  );
+};
+
+/** The channel sting: the emblem SLAMS in on the BRAAM: shockwave ring, spark burst, shake, glow, light sweep. */
+const Sting: React.FC<{ logo: string; len: number }> = ({ logo, len }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const land = spring({ frame, fps, config: { damping: 9, stiffness: 210, mass: 0.7 } });
+  const size = 660;
+  const shake = Math.max(0, 1 - frame / 9) * 26;
+  const sx = (random(`sx${frame}`) - 0.5) * shake, sy = (random(`sy${frame}`) - 0.5) * shake;
+  const flash = interpolate(frame, [0, 5], [0.9, 0], { extrapolateRight: "clamp" });
+  const ring = interpolate(frame, [0, 22], [0.6, 2.6], { extrapolateRight: "clamp" });
+  const ringO = interpolate(frame, [0, 22], [0.9, 0], { extrapolateRight: "clamp" });
+  const sweep = interpolate(frame, [fps * 0.9, fps * 1.7], [-1.2, 1.4], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const glow = 0.6 + 0.4 * Math.sin((frame / fps) * Math.PI * 1.6);
+  const push = 1 + 0.05 * (frame / len);
+  const out = interpolate(frame, [len - 10, len], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const sparks = Array.from({ length: 70 }, (_, n) => ({ a: random(`a${n}`) * Math.PI * 2, v: 9 + random(`v${n}`) * 26,
+    r: 1.5 + random(`r${n}`) * 3.5 }));
+  const stars = Array.from({ length: 110 }, (_, n) => ({ x: random(`stx${n}`) * 1920, y: random(`sty${n}`) * 1080,
+    r: 0.6 + random(`str${n}`) * 1.6, tw: random(`stw${n}`) * 6 }));
+  return (
+    <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, #24170a 0%, #050505 68%)", opacity: out }}>
+      <svg width={1920} height={1080} style={{ position: "absolute" }}>
+        {stars.map((s, n) => (
+          <circle key={n} cx={960 + (s.x - 960) * push} cy={540 + (s.y - 540) * push} r={s.r} fill="#fde68a"
+            opacity={0.2 + 0.35 * Math.abs(Math.sin(frame / 10 + s.tw))} />
+        ))}
+        {sparks.map((p, n) => {
+          const d = p.v * frame * (1 - Math.min(1, frame / 40) * 0.5);
+          return <circle key={`p${n}`} cx={960 + Math.cos(p.a) * (size / 2 * 0.9 + d)} cy={540 + Math.sin(p.a) * (size / 2 * 0.9 + d)}
+            r={p.r} fill="#fbbf24" opacity={Math.max(0, 1 - frame / 34)} />;
+        })}
+        <circle cx={960} cy={540} r={(size / 2) * ring} fill="none" stroke="#fcd34d" strokeWidth={10 * ringO + 1} opacity={ringO} />
+      </svg>
+      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", transform: `translate(${sx}px, ${sy}px) scale(${push})` }}>
+        <div style={{ width: size, height: size, borderRadius: "50%", position: "relative", overflow: "hidden",
+          transform: `scale(${1.9 - 0.9 * land})`, opacity: Math.min(1, frame / 2),
+          boxShadow: `0 0 ${70 + 60 * glow}px ${14 + 14 * glow}px rgba(245,158,11,${0.38 + 0.25 * glow})` }}>
+          <Img src={staticFile(logo)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+          <div style={{ position: "absolute", inset: 0,
+            background: "linear-gradient(105deg, transparent 35%, rgba(255,244,214,0) 38%, rgba(255,244,214,0.75) 50%, rgba(255,244,214,0) 62%, transparent 65%)",
+            transform: `translateX(${sweep * size}px)` }} />
+        </div>
+      </AbsoluteFill>
       <AbsoluteFill style={{ background: "#fff", opacity: flash }} />
     </AbsoluteFill>
   );
 };
 
-/** The channel sting: the emblem lands out of a star field with a bass hit, a light sweep crosses it, then black. */
-const Sting: React.FC<{ logo: string; len: number }> = ({ logo, len }) => {
+/** Cold-open montage (beat grid) -> black DROP -> channel sting, all on the channel's own track (intro_bgm.py). */
+export const Intro: React.FC<{ intro: IntroT }> = ({ intro }) => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  const land = spring({ frame, fps, config: { damping: 13, stiffness: 120, mass: 0.8 } });
-  const size = 640;
-  const sweep = interpolate(frame, [fps * 0.7, fps * 1.6], [-1.2, 1.4], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const glow = 0.55 + 0.45 * Math.sin((frame / fps) * Math.PI * 1.4);
-  const out = interpolate(frame, [len - 10, len], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const stars = Array.from({ length: 90 }, (_, n) => ({
-    x: random(`sx${n}`) * 1920, y: random(`sy${n}`) * 1080, r: 0.6 + random(`sr${n}`) * 1.8, tw: random(`st${n}`) * 6,
-  }));
-  return (
-    <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, #1a1208 0%, #050505 70%)", opacity: out }}>
-      <svg width={1920} height={1080} style={{ position: "absolute" }}>
-        {stars.map((s, n) => (
-          <circle key={n} cx={s.x} cy={s.y - frame * 0.25 * s.r} r={s.r} fill="#fde68a"
-            opacity={0.25 + 0.35 * Math.abs(Math.sin(frame / 12 + s.tw))} />
-        ))}
-      </svg>
-      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center" }}>
-        <div style={{ width: size, height: size, borderRadius: "50%", position: "relative", overflow: "hidden",
-          transform: `scale(${0.55 + 0.45 * land}) rotate(${(1 - land) * -8}deg)`,
-          filter: `blur(${(1 - land) * 14}px)`, opacity: Math.min(1, land * 1.6),
-          boxShadow: `0 0 ${60 + 50 * glow}px ${10 + 12 * glow}px rgba(245,158,11,${0.35 + 0.25 * glow})` }}>
-          <Img src={staticFile(logo)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-          {/* light sweep across the emblem */}
-          <div style={{ position: "absolute", inset: 0,
-            background: "linear-gradient(105deg, transparent 35%, rgba(255,244,214,0.0) 38%, rgba(255,244,214,0.75) 50%, rgba(255,244,214,0.0) 62%, transparent 65%)",
-            transform: `translateX(${sweep * size}px)` }} />
-        </div>
-      </AbsoluteFill>
-    </AbsoluteFill>
-  );
-};
-
-/** Glimpse (a few of the video's best moving shots, fast) -> channel sting. Sound: whooshes on the cuts, a riser
- *  into the logo, the bass hit as it lands, the music bed under it all. */
-export const Intro: React.FC<{ intro: IntroT; music?: string; musicVolume: number; sfxVolume: number }> = ({ intro, music, musicVolume, sfxVolume }) => {
-  const { fps } = useVideoConfig();
-  const n = intro.glimpse.length;
-  const G = n ? intro.glimpseFrames : 0;
-  const per = n ? Math.floor(G / n) : 0;
+  const starts: number[] = [];
+  intro.glimpse.reduce((at, g) => { starts.push(at); return at + (g.len ?? 8); }, 0);
+  const G = intro.glimpseFrames;
   const stingLen = intro.frames - G;
+  // cinematic 2.39:1 bars during the montage, opening as the logo lands
+  const bar = G > 0 ? interpolate(frame, [G - 2, G + 6], [138, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 0;
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       {intro.glimpse.map((g, i) => (
-        <Sequence key={i} from={i * per} durationInFrames={i === n - 1 ? G - i * per : per}>
-          <GlimpseShot g={g} len={per} i={i} />
-          <Audio src={staticFile("sfx/whoosh_soft.wav")} volume={sfxVolume * 0.8} />
+        <Sequence key={i} from={starts[i]} durationInFrames={g.len ?? 8}>
+          <Cut g={g} i={i} />
         </Sequence>
       ))}
-      {G > fps * 1.6 && (
-        <Sequence from={G - Math.round(fps * 1.6)} durationInFrames={fps * 3}>
-          <Audio src={staticFile("sfx/riser.wav")} volume={sfxVolume * 0.6} />
-        </Sequence>
-      )}
       <Sequence from={G} durationInFrames={stingLen}>
         <Sting logo={intro.logo} len={stingLen} />
-        <Audio src={staticFile("sfx/bass_hit.wav")} volume={sfxVolume * 1.1} />
-        <Audio src={staticFile("sfx/whoosh.wav")} volume={sfxVolume * 0.6} />
       </Sequence>
-      {music && (
+      <AbsoluteFill style={{ pointerEvents: "none" }}>
+        <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: bar, background: "#000" }} />
+        <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: bar, background: "#000" }} />
+      </AbsoluteFill>
+      {intro.bgm && (
         <Sequence durationInFrames={intro.frames}>
-          <Audio src={staticFile(music)} volume={(f) => musicVolume * 1.8 *
-            Math.max(0, Math.min(1, f / (fps * 0.4), (intro.frames - f) / (fps * 0.6)))} />
+          <Audio src={staticFile(intro.bgm)} trimBefore={intro.bgmSkip || undefined}
+            volume={(f) => 0.95 * Math.max(0, Math.min(1, (intro.frames - f) / 12))} />
         </Sequence>
       )}
     </AbsoluteFill>
