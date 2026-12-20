@@ -413,6 +413,18 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     if te_labels:   # owner 2026-12-19: important words on screen in ENGLISH, the Telugu meaning small under it
         board["warnings"].append(f"{len(te_labels)} labels in Telugu script ({', '.join(te_labels[:3])}...): write the "
                                  "label in ENGLISH and put the Telugu in label_te")
+    # re-hook rhythm (AIR long-form study 2026: top channels re-hook about every 2 min): a reveal, a chapter opening or
+    # a question at least every ~300 words (~2.5 min of the Kiran voice)
+    since, start = 0, 0
+    for i, b in enumerate(board["beats"]):
+        hook = b.get("reveal") or (i and b.get("chapter") != board["beats"][i - 1].get("chapter")) \
+            or b["narration"].rstrip().endswith("?")
+        if hook:
+            if since > 300:
+                board["warnings"].append(f"beats {start}-{i}: {since} words (~{since / 1.95 / 60:.1f} min) with no "
+                                         "reveal, chapter opening or question: add a re-hook")
+            since, start = 0, i
+        since += len(b["narration"].split())
     for i, b in enumerate(board["beats"]):   # cue words must be in the line, else the cut falls back to the split
         toks = [t.strip(" .,!?…'\"‘’“”") for t in b["narration"].split()]
         for sh in b["shots"][1:]:
