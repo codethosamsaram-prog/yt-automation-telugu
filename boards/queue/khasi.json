@@ -676,7 +676,7 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "పెరిగిన వంతెన",
+     "label": "GROWN, NOT BUILT",
      "clip": {
       "t0": "a few thin aerial roots hang from a huge rubber tree over a misty river; water flows below.",
       "t1": "in time-lapse the roots stretch across the river, twist around each other and thicken.",
@@ -686,7 +686,8 @@
       "sound": "rushing river, dripping water, a deep organic creak"
      },
      "clip_from": "text",
-     "hero": true
+     "hero": true,
+     "label_te": "పెరిగిన వంతెన"
     }
    ]
   },
@@ -795,7 +796,8 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "తల్లి పేరు!"
+     "label": "MOTHER'S NAME!",
+     "label_te": "తల్లి పేరు!"
     }
    ]
   },
@@ -940,7 +942,8 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "రెండు రహస్యాలు"
+     "label": "TWO SECRETS",
+     "label_te": "రెండు రహస్యాలు"
     }
    ]
   },
@@ -1024,7 +1027,7 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "మేఘాలయ"
+     "label": "MEGHALAYA"
     },
     {
      "search": "Meghalaya clouds hills",
@@ -1083,7 +1086,7 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "చిరపుంజి"
+     "label": "CHERRAPUNJI"
     },
     {
      "search": "Cherrapunji town",
@@ -1139,7 +1142,7 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "26 మీటర్లు"
+     "label": "26 METRES"
     }
    ]
   },
@@ -1473,7 +1476,8 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "బతికున్న వంతెన"
+     "label": "LIVING BRIDGE",
+     "label_te": "బతికున్న వంతెన"
     }
    ]
   },
@@ -1528,7 +1532,7 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "ఫైకస్ ఎలాస్టికా"
+     "label": "FICUS ELASTICA"
     },
     {
      "search": "Ficus elastica tree",
@@ -1890,7 +1894,7 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "అతుక్కున్న వేర్లు",
+     "label": "FUSED ROOTS",
      "clip": {
       "t0": "two separate roots are twisted around each other in a loose knot.",
       "t1": "in time-lapse the roots swell and press together; the bark around the knot smooths.",
@@ -1899,7 +1903,8 @@
       "physics": "realistic time-lapse bark growth; no hands, no people",
       "sound": "a soft creak of wood, forest ambience"
      },
-     "clip_from": "still"
+     "clip_from": "still",
+     "label_te": "అతుక్కున్న వేర్లు"
     }
    ]
   },
@@ -2169,7 +2174,7 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "66 ఏళ్ళు"
+     "label": "66 YEARS"
     }
    ]
   },
@@ -2249,7 +2254,8 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "ఇంకా బలంగా"
+     "label": "STRONGER EVERY YEAR",
+     "label_te": "ఇంకా బలంగా"
     }
    ]
   },
@@ -2510,7 +2516,7 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "80 అడుగులు"
+     "label": "80 FEET"
     }
    ]
   },
@@ -2562,7 +2568,7 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "తాతల వంతెన",
+     "label": "GRANDFATHERS' BRIDGE",
      "clip": {
       "t0": "the old man listens, then smiles slowly.",
       "t1": "he turns and points at the root bridge behind him.",
@@ -2571,7 +2577,8 @@
       "physics": "natural face and hand motion, the bridge stays still",
       "sound": "river, a soft laugh, birds"
      },
-     "clip_from": "still"
+     "clip_from": "still",
+     "label_te": "తాతల వంతెన"
     }
    ]
   },
@@ -2737,7 +2744,7 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "జింగ్‌కియెంగ్ జ్రి"
+     "label": "JINGKIENG JRI"
     }
    ]
   },
@@ -2905,7 +2912,7 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "53 మీటర్లు"
+     "label": "53 METRES"
     },
     {
      "search": "long root bridge Meghalaya",
@@ -3068,7 +3075,8 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "స్త్రీ నుంచే వంశం"
+     "label": "LINEAGE FROM MOTHERS",
+     "label_te": "స్త్రీ నుంచే వంశం"
     }
    ]
   },
@@ -3291,7 +3299,7 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "అల్లుడే వస్తాడు",
+     "label": "THE GROOM MOVES IN",
      "clip": {
       "t0": "a young man with a cloth bundle stands at the gate of a hillside house.",
       "t1": "the bride's mother opens the door and gestures him in with a smile.",
@@ -3300,7 +3308,8 @@
       "physics": "natural walking and gestures; faces stay consistent",
       "sound": "birds, soft voices, a door creak"
      },
-     "clip_from": "still"
+     "clip_from": "still",
+     "label_te": "అల్లుడే వస్తాడు"
     }
    ]
   },
@@ -3426,7 +3435,7 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "కా ఖాద్దుహ్"
+     "label": "KA KHADDUH"
     }
    ]
   },
@@ -3637,7 +3646,7 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "సియెమ్"
+     "label": "SYIEM"
     }
    ]
   },
@@ -3891,7 +3900,7 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "స్వర్గపు బొడ్డుతాడు",
+     "label": "HEAVEN'S NAVEL CORD",
      "clip": {
       "t0": "a glowing cord stretches from a hilltop up into low clouds.",
       "t1": "light pulses slowly along the cord; clouds swirl around it.",
@@ -3900,7 +3909,8 @@
       "physics": "soft volumetric light, flowing clouds; no people",
       "sound": "a deep hum, wind"
      },
-     "clip_from": "text"
+     "clip_from": "text",
+     "label_te": "స్వర్గపు బొడ్డుతాడు"
     }
    ]
   },
@@ -4123,7 +4133,8 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "నిషిద్ధం"
+     "label": "FORBIDDEN",
+     "label_te": "నిషిద్ధం"
     }
    ]
   },
@@ -4547,7 +4558,8 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "ఎవరు?"
+     "label": "WHO?",
+     "label_te": "ఎవరు?"
     }
    ]
   },
@@ -4693,7 +4705,8 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
-     "label": "తరాల కోసం"
+     "label": "FOR GENERATIONS",
+     "label_te": "తరాల కోసం"
     }
    ]
   },

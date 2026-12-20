@@ -823,7 +823,7 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "వాల్ట్ బి",
+     "label": "VAULT B",
      "clip": {
       "t0": "a torch beam finds an iron-bound door at the bottom of dark granite steps; dust floats.",
       "t1": "the beam slides over two carved cobras on the door; a thin line of gold light glows under it.",
@@ -914,7 +914,8 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "ఆరు గదులు"
+     "label": "SIX VAULTS",
+     "label_te": "ఆరు గదులు"
     }
    ]
   },
@@ -1058,7 +1059,8 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "నమ్మకం"
+     "label": "BELIEF",
+     "label_te": "నమ్మకం"
     }
    ]
   },
@@ -1142,7 +1144,7 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "అనంతుడు"
+     "label": "ANANTA"
     },
     {
      "search": "Anantashayana Vishnu sculpture",
@@ -1299,7 +1301,7 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "దివ్య దర్శనం",
+     "label": "DIVINE VISION",
      "clip": {
       "t0": "a giant old tree stands in a misty forest clearing; a sage kneels before it.",
       "t1": "the tree falls slowly in a shower of leaves and golden dust.",
@@ -1308,7 +1310,8 @@
       "physics": "realistic falling tree, leaves and dust; soft divine glow; respectful, no gore",
       "sound": "a deep creak, a soft crash, temple bells far away"
      },
-     "clip_from": "text"
+     "clip_from": "text",
+     "label_te": "దివ్య దర్శనం"
     }
    ]
   },
@@ -1384,7 +1387,8 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "ఐదు పడగలు"
+     "label": "FIVE HOODS",
+     "label_te": "ఐదు పడగలు"
     },
     {
      "search": "Indian cobra hood",
@@ -1522,7 +1526,7 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "18 అడుగులు"
+     "label": "18 FEET"
     }
    ],
    "callout": "18 అడుగులు",
@@ -1923,7 +1927,7 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "త్రిప్పడిదానం",
+     "label": "THRIPPADIDANAM",
      "clip": {
       "t0": "a king in white and gold kneels at the sanctum threshold holding his sword flat.",
       "t1": "he lays the sword on the stone step and bows his head; lamp flames flicker.",
@@ -2304,7 +2308,7 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "నాగుపాములు!",
+     "label": "COBRAS!",
      "clip": {
       "t0": "torchlight swings into a dark vault full of old chests and pots.",
       "t1": "cobras rise one after another between the chests, hoods spreading.",
@@ -2314,7 +2318,8 @@
       "sound": "hissing, a dropped torch clattering, running feet"
      },
      "clip_from": "text",
-     "hero": true
+     "hero": true,
+     "label_te": "నాగుపాములు!"
     }
    ]
   },
@@ -2617,7 +2622,8 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "ఒక్కడు"
+     "label": "ONE MAN",
+     "label_te": "ఒక్కడు"
     }
    ]
   },
@@ -2822,7 +2828,8 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "రాజు లేడు"
+     "label": "NO KING",
+     "label_te": "రాజు లేడు"
     }
    ]
   },
@@ -2989,7 +2996,7 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "ఏ, బి"
+     "label": "A, B"
     }
    ]
   },
@@ -3040,7 +3047,7 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "జూన్ 27"
+     "label": "JUNE 27"
     }
    ]
   },
@@ -3102,7 +3109,8 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "కిరీటాలు"
+     "label": "CROWNS",
+     "label_te": "కిరీటాలు"
     },
     {
      "search": "gold crown jewels India museum",
@@ -3157,7 +3165,8 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "బంగారు తామరలు"
+     "label": "GOLDEN LOTUSES",
+     "label_te": "బంగారు తామరలు"
     },
     {
      "search": "gold lotus temple ornament India",
@@ -3322,7 +3331,7 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "₹1 లక్ష కోట్లు"
+     "label": "₹1 LAKH CRORE"
     }
    ],
    "callout": "₹1 లక్ష కోట్లు",
@@ -3674,7 +3683,8 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "సర్ప చిహ్నం"
+     "label": "SERPENT SIGN",
+     "label_te": "సర్ప చిహ్నం"
     },
     {
      "search": "naga stone carving Kerala",
@@ -3913,7 +3923,8 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "రహస్య నిధి?"
+     "label": "SECRET TREASURE?",
+     "label_te": "రహస్య నిధి?"
     }
    ]
   },
@@ -4065,7 +4076,8 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "శాపమా?"
+     "label": "A CURSE?",
+     "label_te": "శాపమా?"
     }
    ]
   },
@@ -4216,7 +4228,8 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "ఇంకా మూసే"
+     "label": "STILL SHUT",
+     "label_te": "ఇంకా మూసే"
     },
     {
      "search": "Padmanabhaswamy temple entrance",
@@ -4487,7 +4500,7 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "తెరుచుకుంటుందా?",
+     "label": "WILL IT OPEN?",
      "clip": {
       "t0": "a thin line of gold light glows around the edges of the cobra-carved vault door.",
       "t1": "the glow brightens slowly; dust drifts in the beams; the carved cobras seem to watch.",
@@ -4497,7 +4510,8 @@
       "sound": "a deep drone, a single temple bell, silence"
      },
      "clip_from": "text",
-     "hero": true
+     "hero": true,
+     "label_te": "తెరుచుకుంటుందా?"
     }
    ]
   },

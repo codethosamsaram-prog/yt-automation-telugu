@@ -625,7 +625,7 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "ముసుగు = రాయి?",
+     "label": "VEIL = STONE?",
      "clip": {
       "t0": "a dark gallery; only the marble statue's veiled face is faintly lit.",
       "t1": "a spotlight slowly grows brighter and the thin stone veil seems to glow like cloth.",
@@ -635,7 +635,8 @@
       "sound": "a low hum, a soft piano note, a hush"
      },
      "clip_from": "still",
-     "hero": true
+     "hero": true,
+     "label_te": "ముసుగు = రాయి?"
     }
    ]
   },
@@ -860,7 +861,8 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "మొఘల్ కత్తులు"
+     "label": "MUGHAL DAGGERS",
+     "label_te": "మొఘల్ కత్తులు"
     },
     {
      "search": "Salar Jung Museum jade dagger",
@@ -962,7 +964,8 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "3 తరాలు"
+     "label": "3 GENERATIONS",
+     "label_te": "3 తరాలు"
     }
    ]
   },
@@ -1342,7 +1345,7 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "24 రోజులు"
+     "label": "24 DAYS"
     }
    ]
   },
@@ -1697,7 +1700,8 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "చోటే లేదు!"
+     "label": "NO ROOM LEFT!",
+     "label_te": "చోటే లేదు!"
     }
    ]
   },
@@ -1955,7 +1959,8 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "ఒకే రాయి!"
+     "label": "ONE STONE!",
+     "label_te": "ఒకే రాయి!"
     }
    ]
   },
@@ -2099,7 +2104,8 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "భ్రమ"
+     "label": "ILLUSION",
+     "label_te": "భ్రమ"
     }
    ]
   },
@@ -2343,7 +2349,8 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "ఒకే దుంగ"
+     "label": "ONE LOG",
+     "label_te": "ఒకే దుంగ"
     }
    ]
   },
@@ -2569,7 +2576,8 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "ఠంగ్!"
+     "label": "DONG!",
+     "label_te": "ఠంగ్!"
     },
     {
      "search": "Salar Jung musical clock figure",
@@ -2809,7 +2817,8 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "స్కెలిటన్"
+     "label": "SKELETON",
+     "label_te": "స్కెలిటన్"
     }
    ]
   },
@@ -2950,7 +2959,8 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "జేడ్"
+     "label": "JADE",
+     "label_te": "జేడ్"
     }
    ]
   },
@@ -3084,7 +3094,7 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "ఇల్తుత్మిష్"
+     "label": "ILTUTMISH"
     }
    ]
   },
@@ -3163,7 +3173,7 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "9వ శతాబ్దం"
+     "label": "9TH CENTURY"
     }
    ]
   },
@@ -3343,7 +3353,8 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "పులి తల"
+     "label": "TIGER HEAD",
+     "label_te": "పులి తల"
     }
    ]
   },
@@ -3419,7 +3430,8 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "నిజమా?"
+     "label": "TRUE?",
+     "label_te": "నిజమా?"
     }
    ]
   },
@@ -3556,7 +3568,8 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "వారసుడు?"
+     "label": "AN HEIR?",
+     "label_te": "వారసుడు?"
     }
    ]
   },
@@ -3679,7 +3692,7 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "దేశానికే!",
+     "label": "TO THE NATION!",
      "clip": {
       "t0": "the tall carved palace doors are shut; dust sheets cover the treasures in darkness.",
       "t1": "the doors swing open and warm morning light floods across the hall.",
@@ -3689,7 +3702,8 @@
       "sound": "a door creak, a rising string swell, birds outside"
      },
      "clip_from": "text",
-     "hero": true
+     "hero": true,
+     "label_te": "దేశానికే!"
     }
    ]
   },
@@ -3924,7 +3938,7 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "40 గ్యాలరీలు"
+     "label": "40 GALLERIES"
     },
     {
      "search": "Salar Jung Museum gallery hall",
@@ -4047,7 +4061,8 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "ఎన్ని?"
+     "label": "HOW MANY?",
+     "label_te": "ఎన్ని?"
     }
    ]
   },

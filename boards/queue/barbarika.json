@@ -535,7 +535,7 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "ఒక్క క్షణం?",
+     "label": "ONE MOMENT?",
      "clip": {
       "t0": "a lone giant warrior stands between two vast armies, his bow lowered.",
       "t1": "he raises the bow and draws a glowing saffron arrow; dust swirls around him.",
@@ -545,7 +545,8 @@
       "sound": "wind, a deep war drum, a rising conch"
      },
      "clip_from": "text",
-     "hero": true
+     "hero": true,
+     "label_te": "ఒక్క క్షణం?"
     }
    ]
   },
@@ -572,7 +573,8 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "ఎందుకు?"
+     "label": "WHY?",
+     "label_te": "ఎందుకు?"
     }
    ]
   },
@@ -801,7 +803,8 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "మూడు బాణాలు"
+     "label": "THREE ARROWS",
+     "label_te": "మూడు బాణాలు"
     },
     {
      "search": "Shiva painting Metropolitan Museum",
@@ -1038,7 +1041,8 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "పేరే లేదు!"
+     "label": "NOT EVEN NAMED!",
+     "label_te": "పేరే లేదు!"
     },
     {
      "search": "Vyasa painting",
@@ -1396,7 +1400,7 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "1000 అంతస్తులు"
+     "label": "1000 FLOORS"
     },
     {
      "search": "Indian palace miniature painting",
@@ -1577,7 +1581,8 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "ఓటమి?"
+     "label": "DEFEAT?",
+     "label_te": "ఓటమి?"
     }
    ]
   },
@@ -1864,7 +1869,8 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "క్షణంలో యువకుడు"
+     "label": "GROWN IN A MOMENT",
+     "label_te": "క్షణంలో యువకుడు"
     }
    ]
   },
@@ -2219,7 +2225,7 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "సుహృదయుడు"
+     "label": "SUHRIDAYA"
     }
    ]
   },
@@ -2277,7 +2283,7 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "అరుదైన శక్తి",
+     "label": "RARE POWER",
      "clip": {
       "t0": "a warrior kneels at a small seaside shrine at dawn.",
       "t1": "a ring of golden light opens in the sky and radiant goddesses appear inside it.",
@@ -2286,7 +2292,8 @@
       "physics": "divine light and petals; the warrior's face stays the same",
       "sound": "a rising choir, bells, the sea"
      },
-     "clip_from": "still"
+     "clip_from": "still",
+     "label_te": "అరుదైన శక్తి"
     }
    ]
   },
@@ -2439,7 +2446,8 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "మాయ భస్మం"
+     "label": "MAGIC ASH",
+     "label_te": "మాయ భస్మం"
     }
    ]
   },
@@ -2540,7 +2548,8 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "తాత vs మనవడు"
+     "label": "GRANDFATHER VS GRANDSON",
+     "label_te": "తాత vs మనవడు"
     }
    ]
   },
@@ -3520,7 +3529,8 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "అదే భస్మం!"
+     "label": "SAME ASH!",
+     "label_te": "అదే భస్మం!"
     }
    ]
   },
@@ -3586,7 +3596,8 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "మర్మస్థానం"
+     "label": "WEAK SPOT",
+     "label_te": "మర్మస్థానం"
     }
    ]
   },
@@ -3747,7 +3758,7 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "చక్రం!",
+     "label": "THE CHAKRA!",
      "clip": {
       "t0": "kings applaud in a war tent as a giant warrior speaks.",
       "t1": "a blazing golden discus leaves a divine finger and streaks across the tent.",
@@ -3757,7 +3768,8 @@
       "sound": "a rising metallic whine, a sharp ring, sudden silence"
      },
      "clip_from": "text",
-     "hero": true
+     "hero": true,
+     "label_te": "చక్రం!"
     }
    ]
   },
@@ -3999,7 +4011,8 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "అతనే!"
+     "label": "HIM!",
+     "label_te": "అతనే!"
     },
     {
      "search": "Yaksha sculpture museum",
@@ -4353,7 +4366,7 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "హరిహరుడు",
+     "label": "HARIHARA",
      "clip": {
       "t0": "battle smoke hangs over a dark field.",
       "t1": "a towering divine figure steps out of the smoke: one half Shiva with a trident, one half Vishnu with a discus.",
@@ -4560,7 +4573,8 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
-     "label": "ఎక్కడిది?"
+     "label": "FROM WHERE?",
+     "label_te": "ఎక్కడిది?"
     }
    ]
   },

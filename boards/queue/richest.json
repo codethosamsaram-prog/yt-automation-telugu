@@ -807,7 +807,7 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "బంగారం?",
+     "label": "GOLD?",
      "clip": {
       "t0": "a busy medieval Cairo market street in golden haze.",
       "t1": "a torrent of gold dust and bars pours down onto the stalls; merchants step back astonished.",
@@ -816,7 +816,8 @@
       "physics": "heavy gold falls heavily and piles up; cloth and dust move naturally",
       "sound": "rushing metal, a crowd gasp, a deep drum"
      },
-     "hero": true
+     "hero": true,
+     "label_te": "బంగారం?"
     }
    ]
   },
@@ -917,7 +918,8 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "pan_right",
-     "label": "ఎవరు?"
+     "label": "WHO?",
+     "label_te": "ఎవరు?"
     }
    ]
   },
@@ -943,7 +945,7 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "హైదరాబాద్?"
+     "label": "HYDERABAD?"
     }
    ]
   },
@@ -1330,7 +1332,8 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "నిధి"
+     "label": "TREASURE",
+     "label_te": "నిధి"
     }
    ]
   },
@@ -2000,7 +2003,7 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "హర్షుడు"
+     "label": "HARSHA"
     }
    ]
   },
@@ -2102,7 +2105,8 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "కిరీటం కూడా"
+     "label": "EVEN THE CROWN",
+     "label_te": "కిరీటం కూడా"
     }
    ]
   },
@@ -2184,7 +2188,8 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "పాత బట్ట"
+     "label": "OLD CLOTH",
+     "label_te": "పాత బట్ట"
     }
    ]
   },
@@ -2311,7 +2316,7 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "ఒకే ఏనుగు",
+     "label": "ONE ELEPHANT",
      "clip": {
       "t0": "a muddy Frankish town street under a grey sky.",
       "t1": "a huge elephant walks in with its handler; people stop and stare, children run.",
@@ -2320,7 +2325,8 @@
       "physics": "heavy elephant steps, mud splashes, crowd reacts",
       "sound": "elephant trumpet, gasps, church bell"
      },
-     "hero": true
+     "hero": true,
+     "label_te": "ఒకే ఏనుగు"
     }
    ]
   },
@@ -2433,7 +2439,7 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "బల్హారా",
+     "label": "BALHARA",
      "clip": {
       "t0": "a stone city gate stands under a bright sky.",
       "t1": "armoured war elephants and cavalry march through it in a long parade.",
@@ -2668,7 +2674,8 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "భూగర్భ ఖజానా"
+     "label": "UNDERGROUND TREASURY",
+     "label_te": "భూగర్భ ఖజానా"
     }
    ]
   },
@@ -3206,7 +3213,8 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "ధర పతనం"
+     "label": "PRICE CRASH",
+     "label_te": "ధర పతనం"
     }
    ]
   },
@@ -3373,7 +3381,8 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "బంగారు గదులు"
+     "label": "ROOMS OF GOLD",
+     "label_te": "బంగారు గదులు"
     }
    ]
   },
@@ -3577,7 +3586,7 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "కింగ్ మేకర్",
+     "label": "KING MAKER",
      "clip": {
       "t0": "bishops lower a crown in a candle-lit cathedral.",
       "t1": "the camera slides past them to a banker standing in the shadows.",
@@ -3586,7 +3595,8 @@
       "physics": "candles flicker; people move slowly",
       "sound": "choir, a closing book"
      },
-     "clip_from": "still"
+     "clip_from": "still",
+     "label_te": "కింగ్ మేకర్"
     }
    ]
   },
@@ -3710,7 +3720,7 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "నెమలి సింహాసనం",
+     "label": "PEACOCK THRONE",
      "clip": {
       "t0": "a French traveller stands before a glittering throne.",
       "t1": "the camera moves past his shoulder toward the jewelled peacock on top.",
@@ -3720,7 +3730,8 @@
       "sound": "a soft sitar, a gasp"
      },
      "clip_from": "still",
-     "hero": true
+     "hero": true,
+     "label_te": "నెమలి సింహాసనం"
     }
    ]
   },
@@ -4127,7 +4138,8 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "ఎవరు?"
+     "label": "WHO?",
+     "label_te": "ఎవరు?"
     }
    ]
   },
@@ -4179,7 +4191,7 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "ఏడో నిజాం"
+     "label": "THE 7TH NIZAM"
     }
    ]
   },

@@ -523,7 +523,7 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "తలలు మారాయి!",
+     "label": "HEADS SWAPPED!",
      "clip": {
       "t0": "a young woman kneels between two still young men on a temple floor; lamps flicker.",
       "t1": "a ring of golden light glows around both their necks and spreads over their bodies.",
@@ -533,7 +533,8 @@
       "sound": "a deep temple bell, a soft divine hum, a gasp"
      },
      "clip_from": "text",
-     "hero": true
+     "hero": true,
+     "label_te": "తలలు మారాయి!"
     }
    ]
   },
@@ -589,7 +590,8 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "భర్త ఎవరు?"
+     "label": "WHO'S THE HUSBAND?",
+     "label_te": "భర్త ఎవరు?"
     }
    ]
   },
@@ -667,7 +669,8 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "వంద ముక్కలు"
+     "label": "100 PIECES",
+     "label_te": "వంద ముక్కలు"
     }
    ]
   },
@@ -979,7 +982,7 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "25 కథలు"
+     "label": "25 STORIES"
     }
    ]
   },
@@ -1231,7 +1234,7 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "10 ఏళ్ళు"
+     "label": "10 YEARS"
     }
    ]
   },
@@ -1694,7 +1697,7 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "6వ కథ"
+     "label": "STORY NO. 6"
     }
    ]
   },
@@ -2210,7 +2213,8 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "బలి"
+     "label": "SACRIFICE",
+     "label_te": "బలి"
     }
    ]
   },
@@ -2583,7 +2587,8 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "పొరపాటు!"
+     "label": "MISTAKE!",
+     "label_te": "పొరపాటు!"
     }
    ]
   },
@@ -2609,7 +2614,7 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "ప్రాణం!",
+     "label": "LIFE!",
      "clip": {
       "t0": "two young men lie still on a lamp-lit temple floor in a ring of golden light.",
       "t1": "the light flares and both men take a sharp breath and sit up.",
@@ -2619,7 +2624,8 @@
       "sound": "a rising divine hum, a gasp, a temple bell"
      },
      "clip_from": "still",
-     "hero": true
+     "hero": true,
+     "label_te": "ప్రాణం!"
     }
    ]
   },
@@ -2767,7 +2773,8 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "భర్త ఎవరు?"
+     "label": "WHO'S THE HUSBAND?",
+     "label_te": "భర్త ఎవరు?"
     }
    ]
   },
@@ -2844,7 +2851,8 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "తలే ముఖ్యం"
+     "label": "THE HEAD RULES",
+     "label_te": "తలే ముఖ్యం"
     }
    ]
   },
@@ -2952,7 +2960,8 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "ట్విస్ట్"
+     "label": "TWIST",
+     "label_te": "ట్విస్ట్"
     },
     {
      "search": "Persian manuscript Tutinama",
@@ -3444,7 +3453,7 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "హయవదన"
+     "label": "HAYAVADANA"
     }
    ]
   },
@@ -3643,7 +3652,7 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "24 సార్లు"
+     "label": "24 TIMES"
     }
    ]
   },
@@ -3795,7 +3804,8 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "చివరి ప్రశ్న"
+     "label": "LAST QUESTION",
+     "label_te": "చివరి ప్రశ్న"
     }
    ]
   },
@@ -3895,7 +3905,8 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "కుట్ర!"
+     "label": "CONSPIRACY!",
+     "label_te": "కుట్ర!"
     }
    ]
   },
@@ -4173,7 +4184,8 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "మౌనం"
+     "label": "SILENCE",
+     "label_te": "మౌనం"
     }
    ]
   },
