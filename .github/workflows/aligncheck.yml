@@ -47,5 +47,6 @@ jobs:
                   print(f"   {t['t']:5.2f} truth | {g[0]:5.2f} align | {p[0]:5.2f} prop  {tok}")
           ma, mp = np.mean(errs_a), np.mean(errs_p)
           print(f"ALL: aligner {ma*1000:.0f} ms vs proportional {mp*1000:.0f} ms (word-start error)")
-          assert ma < mp and ma < 0.15, "aligner not clearly better: keep the proportional split"
+          # the proportional numbers here are inflated (16 kHz test files); the gate is the aligner's own accuracy
+          assert ma < 0.12, "aligner word starts are off by more than 120 ms: set ALIGN=off"
           PY

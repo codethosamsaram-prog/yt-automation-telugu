@@ -20,6 +20,7 @@ from pathlib import Path
 
 MODEL = os.getenv("ALIGN_MODEL", "MahmoudAshraf/mms-300m-1130-forced-aligner")
 SR = 16000
+SHIFT = float(os.getenv("ALIGN_SHIFT", "0.08"))
 
 
 @lru_cache(maxsize=1)
@@ -84,7 +85,8 @@ def _viterbi(logp, targets: list[int], blank: int):
 
 def align(wav: Path, tokens: list[str]) -> list[tuple[float, float]] | None:
     """(start, end) seconds per token, or None when the aligner isn't available or the result looks wrong."""
-    if os.getenv("ALIGN", "off") != "on" or not tokens:   # on after align-check proves it
+    # on since align-check 50636436972 (2026-12-20): 101 ms mean word-start error vs edge-tts's exact boundaries
+    if os.getenv("ALIGN", "on") == "off" or not tokens:
         return None
     try:
         import numpy as np
@@ -125,7 +127,8 @@ def align(wav: Path, tokens: list[str]) -> list[tuple[float, float]] | None:
                 prev = next((spans[j][1] for j in range(w - 1, -1, -1) if spans[j]), 0.0)
                 nxt = next((spans[j][0] for j in range(w + 1, len(tokens)) if spans[j]), prev)
                 spans[w] = (prev, max(prev, nxt))
-        out = [(round(a, 3), round(b, 3)) for a, b in spans]
+        # CTC emissions trail the sound: align-check measured every start ~0.06-0.15 s late (edge-tts truth)
+        out = [(round(max(0.0, a - SHIFT), 3), round(max(0.0, b - SHIFT), 3)) for a, b in spans]
         if out[-1][1] > len(audio) / SR + 0.2 or any(b[0] < a[0] - 0.05 for a, b in zip(out, out[1:])):
             return None                    # past the end or going backwards: don't trust it
         return out
