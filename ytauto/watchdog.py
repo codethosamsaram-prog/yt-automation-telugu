@@ -105,6 +105,29 @@ def _committed_at(path: str) -> float:
     return float(out or 0)
 
 
+def _youtube_token() -> str | None:
+    """None when the refresh token still works (or isn't configured here); else Google's error text."""
+    import requests
+    raw, tok = os.getenv("YOUTUBE_CLIENT_SECRET", ""), os.getenv("YOUTUBE_REFRESH_TOKEN", "")
+    if not raw or not tok:
+        return None
+    try:
+        info = json.loads(raw)
+        info = info.get("installed") or info.get("web") or info
+        r = requests.post("https://oauth2.googleapis.com/token", timeout=30, data={
+            "client_id": info["client_id"], "client_secret": info["client_secret"],
+            "refresh_token": tok, "grant_type": "refresh_token"})
+    except Exception:  # noqa: BLE001 - a network blip is not a broken login
+        return None
+    if r.status_code == 200:
+        return None
+    try:
+        err = r.json()
+        return f"{err.get('error')}: {err.get('error_description', '')}"[:200]
+    except ValueError:
+        return None if r.status_code >= 500 else f"HTTP {r.status_code}"
+
+
 def check(dry: bool = False) -> dict:
     st = load()
     st.setdefault("retries", {}), st.setdefault("reported", []), st.setdefault("alerts", [])
@@ -180,6 +203,28 @@ def check(dry: bool = False) -> dict:
                                            f"claude.ai/code; the queue has {len(glob.glob(str(ROOT / 'boards/queue/*.json')))} scripts."))
 
     first = not STATE.exists()
+    # 5. credentials that fail only at the END of an hour-long render: the YouTube refresh token (revoked/expired ->
+    # every upload fails) -- checked by a plain token refresh, no upload
+    yt = _youtube_token()
+    if yt:
+        alerts.append((f"youtube:{yt[:40]}", f"<b>YouTube login is broken</b>: {html.escape(yt)}. Every upload will fail "
+                                             "until it's renewed: run <code>python -m ytauto.uploader login</code> and put "
+                                             "the new YOUTUBE_REFRESH_TOKEN in the repo secrets."))
+
+    # 6. Modal spend near the owner's $10 cap (past it, clips stop until he says yes)
+    try:
+        led = json.loads((ROOT / "data" / "modal_ledger.json").read_text(encoding="utf-8"))
+        month = datetime.now(settings.TZ).strftime("%Y-%m")
+        usd, cap = float(led.get(month, {}).get("usd", 0)), float(os.getenv("MODAL_BUDGET_USD") or 10)
+        for frac in (0.8, 1.0):
+            if usd >= frac * cap:
+                alerts.append((f"modal:{month}:{frac}", f"Modal clip spend this month: <b>${usd:.2f} of the ${cap:.0f} "
+                                                        f"cap ({usd / cap:.0%})</b>."
+                               + (" Clips have STOPPED for due videos until you allow more (reply with a new cap)."
+                                  if frac == 1.0 else " At the cap, AI clips stop until you allow more.")))
+    except (OSError, ValueError):
+        pass
+
     new = [(k, body) for k, body in alerts if k not in st["alerts"]]
     if first and new:   # the first run only records what was already broken (summarised in the report, not mailed)
         print(f"[watchdog] first run: {len(new)} existing problems recorded, not mailed")

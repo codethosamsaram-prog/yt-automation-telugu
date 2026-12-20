@@ -18,6 +18,9 @@ jobs:
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
       NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
       WATCHDOG_EMAIL: ${{ vars.WATCHDOG_EMAIL }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      MODAL_BUDGET_USD: ${{ vars.MODAL_BUDGET_USD }}
       PYTHONIOENCODING: utf-8
     steps:
       - run: echo "T0=$(date +%s)" >> "$GITHUB_ENV"
@@ -25,6 +28,7 @@ jobs:
         with: { fetch-depth: 50 }   # board commit times
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - run: pip install -q requests
       - name: Check, fix, report
         run: python -m ytauto.watchdog
       - name: Save state
