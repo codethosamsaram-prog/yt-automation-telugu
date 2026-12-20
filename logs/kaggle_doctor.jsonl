@@ -336,3 +336,6 @@
 {"t": "2026-12-20T12:02:46+00:00", "action": "start-failed", "kernel": "ytauto-clip-worker", "why": "36 clips pending"}
 {"t": "2026-12-20T12:27:57+00:00", "action": "deleted", "kernel": "ytauto-clip-worker", "why": "queued 5 min (> 5) - pushing a fresh one"}
 {"t": "2026-12-20T12:28:11+00:00", "action": "start-failed", "kernel": "ytauto-clip-worker", "why": "36 clips pending"}
+{"t": "2026-12-20T12:49:10+00:00", "action": "started", "kernel": "ytauto-clip-worker", "why": "36 clips pending"}
+{"t": "2026-12-20T12:54:27+00:00", "action": "deleted", "kernel": "ytauto-clip-worker", "why": "queued 5 min (> 5) - pushing a fresh one"}
+{"t": "2026-12-20T12:54:41+00:00", "action": "start-failed", "kernel": "ytauto-clip-worker", "why": "36 clips pending"}
