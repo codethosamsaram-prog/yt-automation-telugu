@@ -239,8 +239,8 @@ B("కానీ అదే పత్రిక ఇంకో విషయం రా
       "scratched paint, a patched leather seat, a brass horn, an old number plate blurred",
       "macro close-up, 85 mm lens", P=NOBODY, label="26 YEARS OLD", te="ఇరవై ఆరేళ్ల కారు"),
 ], tag="rolls")
-B("ఆరు సెంట్ల ఐస్‌క్రీమ్‌కు కూడా ఆయన బేరమాడారని ఒక కథ ఉంది.",
-  "Aaru centla icecreamku kooda aayana beramaadaarani oka katha undhi.", 0, [
+B("ఆరు సెంట్ల ఐస్‌క్రీమ్‌కు కూడా ఆయన డబ్బులివ్వనన్నారని ఒక కథ ఉంది.",
+  "Aaru centla icecreamku kooda aayana dabbulivvanannaarani oka katha undhi.", 0, [
     S("a 1930s ice-cream vendor's brass cart on a Hyderabad street, one small cup of ice cream held out",
       "a vendor waiting to be paid", "a brass bell, a hand-painted cart, a tiny paper cup, coins on the counter",
       "medium shot, 50 mm lens", P="a street vendor in a white kurta and cap, in his 40s, puzzled look",
@@ -568,8 +568,8 @@ B("మరి ఆ వజ్రం సంగతేంటి? దాని కథ �
 
 # ================================================================ 3 THE DIAMOND IN THE SHOE
 CUR.update(P=NOBODY, S=COURT, W=INDOOR, L=WINDOW, G=G_SEPIA)
-B("ఈ కథ మొదలైంది ఆయన తండ్రి, ఆరో నిజాం మహబూబ్ అలీ ఖాన్ కాలంలో.",
-  "Ee katha modhalaindhi aayana thandri, aaro Nizam Mahboob Ali Khan kaalamlo.", 3,
+B("వజ్రం కథ మొదలైంది ఆయన తండ్రి, ఆరో నిజాం మహబూబ్ అలీ ఖాన్ కాలంలో.",
+  "Vajram katha modhalaindhi aayana thandri, aaro Nizam Mahboob Ali Khan kaalamlo.", 3,
   scene=MAP([(HYD, "హైదరాబాద్", 0.4), (CALCUTTA, "కలకత్తా", 1.6)], [[76.0, 15.0], [90.0, 25.0]],
             [(HYD, CALCUTTA, 1.0)]), tag="jacob_story")
 B("అలెగ్జాండర్ జాకబ్ అనే విదేశీ నగల వ్యాపారి, ఒక పెద్ద వజ్రం తెచ్చాడు.",
@@ -824,8 +824,8 @@ B("మొదటి ప్రపంచ యుద్ధంలో బ్రిట�
       P="British and Indian ground crew of 1918, seen at a distance", Sx="a 1918 grass airfield",
       W="grey sky", L="flat light", G=G_SEPIA, label="$100 MILLION"),
 ], tag="war_gift")
-B("అందుకే బ్రిటిష్ రాజు ఆయనకు, ఫెయిత్‌ఫుల్ అలై అనే బిరుదు ఇచ్చాడు.",
-  "Andhuke British raaju aayanaku, Faithful Ally ane birudhu ichchaadu.", 4, [
+B("బ్రిటిష్ ప్రభుత్వం దగ్గర ఆయన అధికారిక హోదా, ఫెయిత్‌ఫుల్ అలై. అంటే నమ్మకమైన మిత్రుడు.",
+  "British prabhuthvam dhaggara aayana adhikaarika hodhaa, Faithful Ally. Ante nammakamaina mithrudu.", 4, [
     P("British Residency Hyderabad Koti"),
 ], tag="ally")
 B("రవీంద్రనాథ్ ఠాగూర్ విద్యాసంస్థకు, క్వెట్టా భూకంప బాధితులకూ విరాళాలు వెళ్లాయని టైమ్ అంటుంది.",
