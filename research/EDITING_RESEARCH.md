@@ -49,6 +49,19 @@ creator/vendor guides (no controlled evidence; used only where it agrees with th
 | Music swells (up to +2.5 dB) in the pauses of high-energy scenes; the level under the voice is unchanged | AIR Media-Tech long-form analysis (100 channels, method unpublished): calm sections -20..-25 dB under voice, builds -8..-12 dB; agrees with Cutting 2016 (intensity rises at the climax) | advice + study | `Documentary.tsx duck()` via scene `energy` |
 | Render must never die on one photo: a picked photo that vanished/shrank takes the next one | own incident: Roopkund render 50523060510 died on 'Himalaya trekking trail' pick 1 | own data | `build._photo_file` |
 
+| Hard cuts between beats; whips only in high-energy scenes (hook/climax, 4+ scenes apart), fades only into chapter cards and the closing 2 scenes. Was: whip on 2 of 3 beat changes + fade on the rest (~100 animated transitions a video) | Cutting, DeLong & Brunick 2011 (Psychology of Aesthetics, Creativity, and the Arts 5(2)): modern films are nearly all cuts, dissolves/fades kept for time jumps; Smith & Henderson 2008 (cuts on continuing sound go unnoticed); over-editing warnings (AIR, Descript editor interviews) | study + advice | `motion_engine._cuts` (MOTION_TRANSITIONS=classic restores) |
+| Push-ins zoom toward the subject instead of the frame centre: U2-Net-p salient-object mask (rembg, ~0.25 s a still), point = mask centre across, 40 % down from its top; clamped 0.3-0.7 so no edge shows | Niklaus, Mai, Yang & Liu 2019 "3D Ken Burns Effect from a Single Image" (ACM TOG 38(6)): aim the camera at the salient region; Qin et al. 2020 U^2-Net. Spectral-residual saliency (Hou & Zhang 2007) tested and REJECTED: locked onto pillar texture, not people | study | `motion/pipeline/saliency.py`, `ParallaxPhoto` transformOrigin |
+| 6+ real/related video shots in every video at render time (real-photo shots become footage where a clip exists); stock montages cut to their longest single shot | owner 2026-12-20; PySceneDetect ContentDetector (open source) | owner rule + tool | `enhance.footage_shots`, `footage._one_shot` |
+
+Silent failures found and fixed the same night (all were turning into "no photos" or dead renders):
+- Commons search answers HTTP 200 + `cirrussearch-too-busy-error` (3 of 4 searches on 2026-12-20): read as zero results.
+- Wikimedia now serves thumbnails only at standard widths, so the `/2400px-` -> `/480px-` preview swap stopped matching
+  and every contact-sheet preview downloaded a 3840 px original.
+- clip-queue failed (exit 2) every time no board was held: `jq` on an empty glob under `set -e`.
+- A `pick` that a short search no longer returned killed the render (Roopkund, twice).
+- New `ytauto/watchdog.py` + `watchdog.yml`: hourly; re-renders a dated board that never became a video (2 tries),
+  restarts the pending-render chain, emails only what it can't fix, once.
+
 Read but not adopted:
 - **Cut every few seconds** (Opus Clip blog, "13.5 M clips"): those are short-form prevalence counts, not retention
   effects. AIR's long-form data says the opposite (calm 15-25 s holds with bursts). Our ~2.6-3.7 s shots come from the

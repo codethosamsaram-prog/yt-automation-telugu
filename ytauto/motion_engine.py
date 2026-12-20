@@ -229,6 +229,7 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
         f"{k}={sum(s['type'] == k for s in scenes)}" for k in ("story", "photo", "map", "document", "checklist", "split", "chapter"))
         + f"; AI shots {ai_scenes.stats}; hero clips {clips.stats}")
     _arc(scenes)
+    _cuts(scenes)
     _ambience(scenes, board)
     _thumb_echo(scenes, board, log)
     mood = audio.music_mood(board)
@@ -341,6 +342,32 @@ def _lerp(pts: list[tuple[float, float]], x: float) -> float:
         if x <= x1:
             return y0 + (y1 - y0) * (x - x0) / max(1e-9, x1 - x0)
     return pts[-1][1]
+
+
+WHIP_GAP = 4   # scenes between two whips
+
+
+def _cuts(scenes: list[dict]) -> None:
+    """Hard cuts between beats by default (2026-12-20). Before: 2 of 3 beat changes were whip pans and the rest
+    fades, ~100 animated transitions a video, the "template" look editors warn about. Modern films are nearly all
+    hard cuts and keep dissolves/fades for time jumps (Cutting, DeLong & Brunick 2011, Psychology of Aesthetics,
+    Creativity, and the Arts 5(2)); a plain cut on continuing sound goes unnoticed (Smith & Henderson 2008).
+    Kept: chapter fade, document paper, archive burn; a whip only where energy is high (hook, climax), WHIP_GAP
+    apart; a fade into the last 2 scenes (the closing thought). MOTION_TRANSITIONS=classic restores the old mix."""
+    import os
+    if os.getenv("MOTION_TRANSITIONS", "cuts") == "classic":
+        return
+    last_whip = -WHIP_GAP
+    for i, s in enumerate(scenes):
+        if i == 0 or s.get("transitionIn") not in ("whip", "fade") or s["type"] == "chapter":
+            continue
+        if i >= len(scenes) - 2:
+            s["transitionIn"] = "fade"
+        elif s.get("energy", 1) >= 1.15 and i - last_whip >= WHIP_GAP:
+            s["transitionIn"] = "whip"
+            last_whip = i
+        else:
+            s["transitionIn"] = "cut"
 
 
 def _arc(scenes: list[dict]) -> None:
