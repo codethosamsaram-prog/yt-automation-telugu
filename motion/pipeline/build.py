@@ -322,6 +322,40 @@ def _sync_items(items: list[dict], words: list[dict]) -> None:
         prev = float(it.get("at") or 0)
 
 
+def _place_key(text: str) -> str:
+    """Loose spelling key so an English place label and a romanised Telugu word meet: 'Roopkund' ~ 'ruupkumdd'."""
+    import re as _re
+    t = text.lower().replace("oo", "u").replace("ee", "i").replace("ck", "k").replace("c", "k").replace("w", "v")
+    t = _re.sub(r"[^a-z]", "", t).replace("h", "").replace("v", "b")
+    t = _re.sub(r"m(?=[kgcjtdpb])", "n", t)
+    return _re.sub(r"(.)\1+", r"\1", t)
+
+
+def _sync_pins(spec: dict, words: list[dict]) -> int:
+    """Map pins / labelled routes appear 0.1 s before the narration names the place (temporal contiguity), matched
+    through the uroman romanisation of the Telugu words (ytauto.align.romanize). Returns how many were moved."""
+    try:
+        from ytauto.align import romanize
+    except Exception:  # noqa: BLE001
+        return 0
+    from difflib import SequenceMatcher
+    try:
+        keys = [_place_key(romanize(w["w"])) for w in words]
+    except Exception:  # noqa: BLE001 - no uroman on this machine
+        return 0
+    moved = 0
+    for item in [*(spec.get("pins") or []), *(r for r in spec.get("routes") or [] if r.get("label"))]:
+        want = _place_key(item["label"].split(",")[0].split("|")[0])[:6]
+        if len(want) < 3:
+            continue
+        hit = next((n for n, k in enumerate(keys) if k and SequenceMatcher(None, want, k[:len(want)]).ratio() >= 0.75),
+                   None)
+        if hit is not None:
+            item["at"] = round(max(0.2, words[hit]["t"] - 0.1), 2)
+            moved += 1
+    return moved
+
+
 def _max_shot_s(energy: float) -> float:
     """Longest a still may hold before a punch-in, by the act's energy (motion_engine._arc): 2.8 s at the hook and
     climax (energy 1.15+), 4.2 s at normal energy, 5.2 s in the calm middle. Cutting 2016: shots shorten toward the
@@ -472,6 +506,8 @@ def build(script_path: Path) -> Path:
                                 "source_url": raw["fact"]["source"]})
             else:
                 s["document"] = {**s["document"], "src": _asset(s["document"]["src"], base)}
+        if s["type"] == "map" and s.get("words") and s.get("map"):
+            _sync_pins(s["map"], s["words"])
         if s["type"] == "checklist" and s.get("words"):
             _sync_items(s["checklist"].get("items") or [], s["words"])
         if s["type"] == "split":
