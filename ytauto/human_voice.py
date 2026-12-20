@@ -132,7 +132,12 @@ def speech_segments(wav: Path, min_pause: float = 0.16) -> list[tuple[float, flo
 
 
 def word_times(tokens: list[str], wav: Path) -> list[tuple[float, float]]:
-    """Each token gets a slice of the speech-only time axis proportional to its length, mapped back to real time."""
+    """Measured word times by forced alignment (ytauto/align.py, MMS aligner) when it works; otherwise each token
+    gets a slice of the speech-only time axis proportional to its length, mapped back to real time."""
+    from . import align
+    got = align.align(wav, tokens)
+    if got:
+        return got
     segs = speech_segments(wav)
     total = sum(e - s for s, e in segs)
     weights = [len(re.sub(r"[^\w]", "", t)) + 1 for t in tokens]
