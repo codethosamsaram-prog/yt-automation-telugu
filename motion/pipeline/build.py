@@ -83,7 +83,10 @@ def _photo_file(spec: dict, base: Path, used: set[str], credits: list[dict]) -> 
             print(f"[archive] pick {pick} for {query!r} is already in the video; taking the next unused photo")
             return _photo_file({k: v for k, v in spec.items() if k != "pick"}, base, used, credits)
         if not archive.full(c):
-            raise LookupError(f"pick {pick} for {query!r}: the full-size photo is too small or unavailable")
+            # a picked photo can vanish or shrink on Commons between writing and rendering (2026-12-19 Roopkund render
+            # died on 'Himalaya trekking trail' pick 1): take the next good photo, never kill the render
+            print(f"[archive] pick {pick} for {query!r}: full-size photo too small or unavailable; taking the next photo")
+            return _photo_file({k: v for k, v in spec.items() if k != "pick"}, base, used, credits)
         archive.mark(c, used)
     else:
         try:
