@@ -28,7 +28,7 @@ jobs:
       - name: Stills
         run: |
           mkdir -p stills
-          for f in 24 100 200 215 235 290 305; do
+          for f in 250 330 360; do
             npx remotion still src/index.ts Documentary "stills/f$f.png" --props=test/stills.json --frame=$f --log=error
           done
       - uses: actions/upload-artifact@v4
