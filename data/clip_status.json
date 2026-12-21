@@ -1,6 +1,13 @@
 {
  "ready_pct": 60.0,
  "boards": {
+  "boards/queue/ashwatthama.json": {
+   "board_id": "ashwatthama",
+   "done": 0,
+   "total": 10,
+   "pct": 0,
+   "ready": false
+  },
   "boards/queue/barbarika.json": {
    "board_id": "barbarika",
    "done": 0,
