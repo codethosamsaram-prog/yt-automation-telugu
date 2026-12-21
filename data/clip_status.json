@@ -49,6 +49,13 @@
    "total": 7,
    "pct": 0,
    "ready": false
+  },
+  "boards/2026-12-21.json": {
+   "board_id": "kailasa",
+   "done": 10,
+   "total": 10,
+   "pct": 100,
+   "ready": true
   }
  }
 }
