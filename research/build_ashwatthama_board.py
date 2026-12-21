@@ -122,7 +122,8 @@ beats = []
 K = {}
 
 
-def B(key, te, ro, ch, shots=None, scene=None, reveal=False, visual="", search="Mahabharata painting"):
+def B(key, te, ro, ch, shots=None, scene=None, reveal=False, visual="", search="Mahabharata painting",
+      callout="", callout_sub=""):
     b = {"narration": te, "narration_roman": ro, "chapter": ch, "search": search, "visual_type": "ai_image",
          "visual": visual or (shots[0].get("still", {}).get("subject", shots[0].get("search", ""))[:120] if shots
                               else f"{scene['type']} graphic")}
@@ -132,6 +133,10 @@ def B(key, te, ro, ch, shots=None, scene=None, reveal=False, visual="", search="
         b["shots"] = shots
     if scene:
         b["scene"] = scene
+    if callout:
+        b["callout"] = callout
+        if callout_sub:
+            b["callout_sub"] = callout_sub
     assert key not in K, key
     K[key] = len(beats)
     beats.append(b)
@@ -164,8 +169,8 @@ KURU, ASIR, HAST, DEL, BHOP = ([76.8483, 29.9694], [76.2939, 21.4706], [78.0063,
 
 # ================================================================ 0 HOOK
 CUR.update(S=FORT, W=NIGHT, L=MOON, G=G_MYST, P=NOBODY)
-B("fort", "మధ్యప్రదేశ్ అసీర్‌గఢ్ కోటలో ఒక పాత శివాలయం ఉంది. దాని చుట్టూ ఒక వింత నమ్మకం.",
-  "Madhyapradesh Aseergarh kotalo oka paatha Shivaalayam undhi. Dhaani chuttoo oka vintha nammakam.", 0, [
+B("fort", "మధ్యప్రదేశ్‌లోని అసీర్‌గఢ్ కోట శివాలయం చుట్టూ ఒక వింత నమ్మకం ఉంది.",
+  "Madhyapradesh loni Aseergarh kota Shivaalayam chuttoo oka vintha nammakam undhi.", 0, [
     S("a tall cloaked figure walking alone through the dark stone gateway of a ruined hill fort towards a small "
       "lamp-lit Shiva shrine, a glowing blue-white light on his forehead", "the unseen visitor arriving before dawn",
       "massive stone ramparts, an oil lamp at the shrine door, fresh white flowers in his hand, his face hidden in "
@@ -178,15 +183,15 @@ B("fort", "మధ్యప్రదేశ్ అసీర్‌గఢ్ కో�
           "realistic mist, cloth and lamp flame; the figure never shows his face",
           "wind, crickets, a far temple bell")),
 ], search="Asirgarh fort")
-B("belief", "తెల్లవారకముందే ఎవరో వచ్చి శివుడికి పూలు పెట్టి వెళ్తారని స్థానికుల నమ్మకం.",
-  "Thellavaarakamundhe evaro vachchi Shivudiki poolu petti velthaarani sthaanikula nammakam.", 0, [
+B("belief", "తెల్లవారకముందే ఎవరో వచ్చి శివుడికి పూలు పెట్టి వెళ్తారట.",
+  "Thellavaarakamundhe evaro vachchi Shivudiki poolu petti velthaarata.", 0, [
     S("a black stone Shiva lingam in a tiny ancient shrine with fresh white flowers on it, no one around",
       "the flowers found at dawn", "a cold stone floor, a brass lamp just lit, a bell, dew on the petals",
       "close-up, 85 mm lens", L=DAWN, G=G_MYST, cue="పూలు"),
     F("diya lamp", "Shiva lingam flowers temple", "zoom_out"),
 ], search="Shiva lingam flowers temple")
-B("name", "ఆ వచ్చేవాడి పేరు... అశ్వత్థామ! కురుక్షేత్రంలో పోరాడిన ద్రోణాచార్యుడి కొడుకు.",
-  "Aa vachchevaadi peru... Ashwatthaama! Kurukshethramlo poraadina Dhronaachaaryudi koduku.", 0, [
+B("name", "వచ్చేది ఎవరో తెలుసా... అశ్వత్థామ! కురుక్షేత్రంలో పోరాడిన ద్రోణాచార్యుడి కొడుకు.",
+  "Vachchedhi evaro thelusaa... Ashwatthaama! Kurukshethramlo poraadina Dhronaachaaryudi koduku.", 0, [
     S(f"{ASH} standing still in a dark forest, the jewel on his forehead glowing blue-white", "the name revealed",
       "mist between the trees, his eyes sharp and tired, a long sword at his waist", "medium close-up, 50 mm lens",
       P="one ancient Indian warrior", Sx=WILD, W="night mist", L=MOON, label="ASHWATTHAMA", te="ద్రోణుడి కొడుకు"),
@@ -219,21 +224,18 @@ B("kalki", "కల్కి సినిమా కూడా అశ్వత్�
       avoid="any film poster, any actor's face, logos, English text, modern brand names"),
 ], search="Indian cinema hall")
 B("text_q", "కానీ ఒక్క నిమిషం. వ్యాసుడు రాసిన మహాభారతం ఈ శాపం గురించి ఏం చెబుతుంది?",
-  "Kaani okka nimisham. Vyaasudu raasina Mahaabhaaratham ee shaapam gurinchi em chebuthundhi?", 0, [
-    S("an ancient sage writing on palm leaves by lamp light, a huge stack of manuscripts behind him",
-      "the original text", "palm leaves, an iron stylus, a brass lamp, a deer skin seat", "medium shot, 50 mm lens",
-      P="an ancient Indian sage in his 70s, dark skin, long matted hair, white beard, seen in profile",
-      Sx=TEXT, W=STILL, L=LAMP, G=G_WARM),
-    P("Mahabharata manuscript illustration", "pan_right"),
-], search="Mahabharata manuscript")
+  "Kaani okka nimisham. Vyaasudu raasina Mahaabhaaratham ee shaapam gurinchi em chebuthundhi?", 0,
+  scene={"type": "split", "split": {"left": {"search": "Asirgarh fort", "label": "BELIEF: FOREVER"},
+                                    "right": {"search": "Mahabharata manuscript", "label": "VYASA'S TEXT: ?"}}},
+  visual="split: the belief vs Vyasa's text", search="Mahabharata manuscript")
 B("number", "అక్కడ ఒక సంఖ్య ఉంది. ఆ ఒక్క సంఖ్య మనం విన్న కథనే మార్చేస్తుంది.",
   "Akkada oka sankhya undhi. Aa okka sankhya manam vinna kathane maarchesthundhi.", 0, [
     S("a single palm-leaf page under a magnifying lens, one line of Sanskrit glowing gold", "the number hidden in "
       "the curse", "dust in the lamp beam, the rest of the page in shadow", "macro close-up, 100 mm lens",
       P=NOBODY, Sx=TEXT, W=STILL, L=LAMP, G=G_MYST, label="ONE NUMBER", te="ఒక్క సంఖ్య"),
 ], search="palm leaf manuscript")
-B("promise", "ఆ సంఖ్య ఏంటో, అది ఎవరి నోట వచ్చిందో... ఈ వీడియో చివర్లో తెలుస్తుంది.",
-  "Aa sankhya ento, adhi evari nota vachchindho... ee video chivarlo thelusthundhi.", 0, [
+B("promise", "అది ఏ సంఖ్యో, ఎవరి నోట వచ్చిందో... ఈ వీడియో చివర్లో తెలుస్తుంది.",
+  "Adhi e sankhyo, evari nota vachchindho... ee video chivarlo thelusthundhi.", 0, [
     P("Kurukshetra Jyotisar", "zoom_out"),
 ], search="Kurukshetra Jyotisar")
 B("why", "అంతకంటే ముందు, గురువు కొడుకు అంత ఘోరానికి ఎందుకు దిగాడో తెలియాలి.",
@@ -242,8 +244,8 @@ B("why", "అంతకంటే ముందు, గురువు కొడు
       "the night that made him a legend", "smoke, flying sparks, torn tent cloth, no bodies shown",
       "low angle medium shot, 35 mm lens", P="one ancient Indian warrior", Sx=CAMP, W=NIGHT, L=FIRE, G=G_RED),
 ], search="Mahabharata battle painting")
-B("milk_hook", "ఆ కథ ఒక గ్లాసు పాలతో మొదలవుతుంది. నమ్మలేకపోతున్నారా? కానీ ఇదే నిజం.",
-  "Aa katha oka glaasu paalatho modhalavuthundhi. Nammalekapothunnaaraa? Kaani idhe nijam.", 0, [
+B("milk_hook", "ఈ కథంతా ఒక గ్లాసు పాలతో మొదలవుతుంది. నమ్మలేకపోతున్నారా? కానీ ఇదే నిజం.",
+  "Ee kathanthaa oka glaasu paalatho modhalavuthundhi. Nammalekapothunnaaraa? Kaani idhe nijam.", 0, [
     S("a small clay cup of milky white liquid on a mud floor in a poor hut", "a cup of 'milk'",
       "cracked clay, a beam of light through a thatched roof, flies of dust", "close-up, 85 mm lens",
       P=NOBODY, Sx=HUT, W=STILL, L="a single beam of morning light", G=G_WARM, label="MILK?", te="పాలు?"),
@@ -259,8 +261,8 @@ B("parents", "అశ్వత్థామ తండ్రి ద్రోణు�
         "short hair, seen from the side", label="DRONA & KRIPI"),
     P("Indian ashram hut painting", "pan_left"),
 ], search="Indian ashram painting")
-B("neigh", "ఆ బిడ్డ పుట్టగానే మామూలుగా ఏడవలేదు. గుర్రంలా సకిలించాడు!",
-  "Aa bidda puttagaane maamoolugaa edavaledhu. Gurramlaa sakilinchaadu!", 1, [
+B("neigh", "పుట్టిన వెంటనే ఆ బిడ్డ మామూలుగా ఏడవలేదు. గుర్రంలా సకిలించాడు!",
+  "Puttina ventane aa bidda maamoolugaa edavaledhu. Gurramlaa sakilinchaadu!", 1, [
     S("a newborn baby in the arms of a midwife in a lamp-lit hut, the baby's cry shown as a ripple of light "
       "through the room", "the first cry that sounded like a horse", "a clay lamp, a cloth cradle, startled faces",
       "medium shot, 50 mm lens", P="an old village midwife in a plain saree holding a newborn, no clear face",
@@ -320,8 +322,8 @@ B("ricewater", "అప్పుడు అశ్వత్థామ స్నే�
       "the trick with rice-water", "a sack of rice flour, white powder in the air, grinning faces",
       "medium close-up, 50 mm lens", L=SUN, cue="బియ్యప్పిండి"),
 ], search="rice flour India")
-B("dance", "ఆ పిల్లాడు తాగేసి... నేను పాలు తాగాను అని ఎగిరి గంతులేశాడు!",
-  "Aa pillaadu thaagesi... nenu paalu thaagaanu ani egiri ganthulesaadu!", 1, [
+B("dance", "పిల్లాడు గటగటా తాగేసి... నేను పాలు తాగాను అని ఎగిరి గంతులేశాడు!",
+  "Pillaadu gatagataa thaagesi... nenu paalu thaagaanu ani egiri ganthulesaadu!", 1, [
     S("a thin Brahmin boy of 6 dancing with joy in a dusty courtyard holding an empty clay cup up high",
       "the boy who thought it was milk", "white rice-water on his lips, other boys laughing around him",
       "low angle medium shot, 35 mm lens", L=SUN, G=G_WARM, label="I DRANK MILK!", v=(
@@ -347,8 +349,8 @@ B("droname", "ఈ మాటలు ద్రోణుడే స్వయంగా
              "deceived into the belief that he had taken milk, and began to dance in joy"],
             "Some of my son's playmates gave him water mixed with powdered rice."),
   visual="document: Adi Parva, Drona's own account of the rice-water", search="Mahabharata manuscript")
-B("vow", "ఆ రోజు ద్రోణుడు ఒక ఒట్టు పెట్టుకున్నాడు. డబ్బు కోసం ఎవరికీ దాసుడిని కాను అని.",
-  "Aa roju Dhronudu oka ottu pettukunnaadu. Dabbu kosam evarikee dhaasudini kaanu ani.", 1, [
+B("vow", "అదే రోజు ద్రోణుడు ఒక ఒట్టు పెట్టుకున్నాడు. డబ్బు కోసం ఎవరికీ దాసుడిని కాను అని.",
+  "Adhe roju Dhronudu oka ottu pettukunnaadu. Dabbu kosam evarikee dhaasudini kaanu ani.", 1, [
     S(f"{DRO} as a young man standing alone at night, gripping his bow, jaw set, the hut behind him",
       "a father's resolve", "stars, a cold wind, his son asleep inside on a mat", "medium shot, 50 mm lens",
       P="a young Brahmin man in his 30s with a black beard", W=NIGHT, L=MOON, G=G_MYST),
@@ -477,12 +479,15 @@ B("seized", "అప్పుడే ధృష్టద్యుమ్నుడు
       L=DRAMA, G=G_RED),
 ], search="Mahabharata battle painting")
 B("arjuna", "అర్జునుడు రథం దిగి పరిగెత్తాడు. గురువును చంపకు, ప్రాణాలతో తీసుకురా అని అరిచాడు.",
-  "Arjunudu ratham dhigi parigeththaadu. Guruvunu champaku, praanaalatho theesukuraa ani arichaadu.", 2, [
-    S("an archer prince jumping down from his chariot and running with both arms raised, shouting",
-      "Arjuna begging for the teacher's life", "dust trailing his feet, a great bow left on the chariot",
-      "wide tracking shot, 35 mm lens", P=PANDAVAS, L=DRAMA, G=G_RED, motion="pan_right",
-      label="DON'T KILL HIM!", te="చంపకు!"),
-], search="Arjuna painting")
+  "Arjunudu ratham dhigi parigeththaadu. Guruvunu champaku, praanaalatho theesukuraa ani arichaadu.", 2,
+  scene=DOC("Drona Parva, Section CXCIV", GAN + " (archive.org, wisdomlib)", "BRING HIM ALIVE",
+            ["Then Prishata's son, seizing Drona's head with his left hand and disregarding the loud admonitions of "
+             "all the heroes, cut off that head.",
+             "Arjuna also, jumping down from his car, quickly ran towards Prishata's son, with arms upraised and "
+             "repeatedly saying, 'O thou that art acquainted with the ways of morality, do not slay the preceptor "
+             "but bring him alive.'"],
+            "do not slay the preceptor but bring him alive."),
+  visual="document: Drona Parva CXCIV, Arjuna's cry", search="Arjuna painting")
 B("beheaded", "ఎవరి మాటా వినలేదు. ధృష్టద్యుమ్నుడు ఆ గురువు తల నరికేశాడు.",
   "Evari maataa vinaledhu. Dhrushtadhyumnudu aa guruvu thala narikeshaadu.", 2, [
     S("a sword raised against the sun above a chariot, seen only as a silhouette", "the moment before the blow",
@@ -502,8 +507,8 @@ B("snake", "పాములా బుసలు కొడుతూ పళ్ళ�
       P="one ancient Indian warrior", L=GOLD, G=G_RED, motion="zoom_out"),
 ], search="Ashwatthama painting")
 
-B("narayana", "ఆ కోపంలో అశ్వత్థామ తండ్రి నేర్పిన నారాయణాస్త్రం వదిలాడు. ఆకాశం నిండా మండే బాణాలు.",
-  "Aa kopamlo Ashwatthaama thandri nerpina Naaraayanaasthram vadhilaadu. Aakaasham nindaa mande baanaalu.", 2, [
+B("narayana", "రగిలిపోయిన అశ్వత్థామ తండ్రి నేర్పిన నారాయణాస్త్రం వదిలాడు. ఆకాశం నిండా మండే బాణాలు.",
+  "Ragilipoyina Ashwatthaama thandri nerpina Naaraayanaasthram vadhilaadu. Aakaasham nindaa mande baanaalu.", 2, [
     S(f"{ASH} on a chariot raising his bow to the sky as thousands of burning arrows pour down over an army",
       "the Narayana weapon is released", "the sky turning orange, soldiers looking up in fear, smoke",
       "low wide angle, 24 mm lens", P=SOLDIERS, L=FIRE, G=G_RED, label="NARAYANASTRA", te="నారాయణాస్త్రం"),
@@ -590,8 +595,8 @@ B("nosleep", "మిగతా ఇద్దరూ నేల మీదే ని�
       "bare ground", "the one who could not sleep", "moonlight in patches, a sword across his knees",
       "medium shot, 35 mm lens"),
 ], search="banyan tree night")
-B("crows", "ఆ మర్రిచెట్టు మీద వేల కాకులు హాయిగా నిద్రపోతున్నాయి.",
-  "Aa marrichettu meedha vela kaakulu haayigaa nidhrapothunnaayi.", 3, [
+B("crows", "చెట్టు కొమ్మల మీద వేల కాకులు హాయిగా నిద్రపోతున్నాయి.",
+  "Chettu kommala meedha vela kaakulu haayigaa nidhrapothunnaayi.", 3, [
     S("thousands of crows sleeping on the branches of a giant banyan in moonlight", "a tree full of sleeping crows",
       "black feathers, still leaves, hanging roots", "low angle looking up, 24 mm lens", P=NOBODY,
       label="1000s OF CROWS", te="వేల కాకులు"),
@@ -726,8 +731,8 @@ B("noweapon", "గురువును చంపినవాడికి ఆయ
       "smoke curling, a silk sheet on the floor, no body shown", "low close-up, 50 mm lens", P=NOBODY, Sx=TENT,
       W=STILL, L="a dying lamp flame", G=G_RED, motion="zoom_out"),
 ], search="oil lamp smoke")
-B("woke", "ఆ అరుపులకు శిబిరం మొత్తం లేచింది. కానీ అప్పటికే లెక్క తప్పింది.",
-  "Aa arupulaku shibiram moththam lechindhi. Kaani appatike lekka thappindhi.", 3, [
+B("woke", "అరుపులకు శిబిరం మొత్తం ఉలిక్కిపడి లేచింది. కానీ అప్పటికే లెక్క తప్పింది.",
+  "Arupulaku shibiram moththam ulikkipadi lechindhi. Kaani appatike lekka thappindhi.", 3, [
     S("men stumbling out of tents in the dark, half asleep, grabbing for weapons", "the camp wakes too late",
       "torches lit in panic, tent flaps flying", "wide handheld shot, 24 mm lens", P=SOLDIERS, Sx=CAMP),
 ], search="ancient camp night")
@@ -757,8 +762,8 @@ B("fire", "తర్వాత వాళ్ళిద్దరూ శిబిర�
           "roaring fire, crackling, distant shouts")),
     F("fire flames night", "fire night", "zoom_out"),
 ], search="fire night")
-B("yama", "ఆ మంటల వెలుగులో, కత్తి పట్టుకుని అశ్వత్థామ యముడిలా తిరిగాడు.",
-  "Aa mantala velugulo, kaththi pattukuni Ashwatthaama yamudilaa thirigaadu.", 3, [
+B("yama", "మంటల వెలుగులో, కత్తి పట్టుకుని అశ్వత్థామ యముడిలా తిరిగాడు.",
+  "Mantala velugulo, kaththi pattukuni Ashwatthaama yamudilaa thirigaadu.", 3, [
     S(f"{ASH} walking through burning tents with a long sword, his shadow huge on the smoke", "like Yama himself",
       "embers falling, his jewel glowing, nothing graphic", "low angle, 24 mm lens", P="one ancient Indian warrior",
       Sx=CAMP, L=FIRE, G=G_RED, cue="యముడిలా"),
@@ -767,7 +772,16 @@ B("seven", "తెల్లారేసరికి పాండవుల వై
   "Thellaaresariki Paandavula vaipu edugure migilaaru. Aidhuguru annadhammulu, Krishnudu, Saathyaki.", 3,
   scene=CHECK("ఆ రాత్రి తర్వాత", [("ఐదుగురు పాండవులు", True, 2.0), ("కృష్ణుడు, సాత్యకి", True, 3.4),
                                  ("ద్రౌపది కొడుకులు", False, 4.6), ("ధృష్టద్యుమ్నుడు", False, 5.4)]),
+  callout="7 vs 3", callout_sub="మిగిలింది ఇంతమందే",
   visual="checklist: seven left alive on the Pandava side", search="Kurukshetra")
+B("bus", "అంటే ఒక్క ఆర్టీసీ బస్సులో సగం సీట్లు కూడా నిండనంత మంది.",
+  "Ante okka RTC bassulo sagam seetlu kooda nindanantha mandhi.", 3, [
+    S("an empty red Indian state transport bus seat row in dim light, only a few seats taken by shadows",
+      "how few were left", "worn seats, a dusty window, evening light", "medium shot down the aisle, 35 mm lens",
+      P="no clear people, only a few dark shapes", Sx="inside an old Indian state transport bus", W=STILL,
+      L="dim evening light through dusty windows", G=G_MYST,
+      avoid="logos, readable text, modern faces, English text"),
+], search="APSRTC bus")
 B("duryo", "ఈ వార్త విన్న దుర్యోధనుడు సంతోషంగా అన్నాడు... స్వర్గంలో కలుద్దాం. అంతే, ప్రాణం వదిలాడు.",
   "Ee vaartha vinna Dhuryodhanudu santhoshamgaa annaadu... swargamlo kaluddhaam. Anthe, praanam vadhilaadu.", 3, [
     S("three warriors kneeling around a fallen king at dawn by a lake, one of them bowing his head",
@@ -878,7 +892,8 @@ B("drought", "వ్యాసుడు ఒక భయంకర నిజం చ�
             ["That region where the weapon called brahmashira is baffled by another high weapon suffers a drought "
              "for twelve years, for the clouds do not pour a drop of water there for this period."],
             "suffers a drought for twelve years"),
-  reveal=True, visual="document: Sauptika Parva XV, the twelve-year drought", search="drought India")
+  reveal=True, callout="12 ఏళ్ళు", callout_sub="వాన పడదు",
+  visual="document: Sauptika Parva XV, the twelve-year drought", search="drought India")
 B("monsoon", "అంటే పన్నెండు వర్షాకాలాలు. పొలాల మీద ఒక్క చుక్క కూడా పడదు.",
   "Ante pannendu varshaakaalaalu. Polaala meedha okka chukka kooda padadhu.", 4, [
     S("cracked dry paddy fields stretching to the horizon under a white sky, a lone farmer looking up",
@@ -915,8 +930,8 @@ B("gem_ask", "వ్యాసుడు అడిగాడు. నీ తల మ�
       "dust on his skin, the jewel's light on his eyebrows, the sage's hand pointing", "extreme close-up, 100 mm lens",
       P="one ancient Indian warrior", label="THE GEM", te="మణి"),
 ], search="gem jewel")
-B("gem_worth", "ఆ మణి పాండవుల, కౌరవుల సంపద మొత్తం కంటే విలువైనదని అశ్వత్థామే చెప్పాడు.",
-  "Aa mani Paandavula, Kauravula sampadha moththam kante viluvainadhani Ashwatthaame cheppaadu.", 4, [
+B("gem_worth", "ఈ మణి పాండవుల, కౌరవుల సంపద మొత్తం కంటే విలువైనదని అశ్వత్థామే చెప్పాడు.",
+  "Ee mani Paandavula, Kauravula sampadha moththam kante viluvainadhani Ashwatthaame cheppaadu.", 4, [
     S("a glowing gem floating above two huge heaps of gold coins and jewels", "worth more than both kingdoms",
       "gold coins spilling, crowns, pearls, dark background", "medium shot, 50 mm lens", P=NOBODY,
       Sx="a dark treasure vault", W=STILL, L="a glow from the gem only", G=G_EPIC),
@@ -963,6 +978,13 @@ B("sixty", "అరవై ఏళ్ళు ఈ భూమిని ఏలుతా�
       P="an ancient Indian king and courtiers, no clear faces", Sx="a great royal court of ancient Hastinapura",
       W=STILL, L=GOLD, G=G_WARM, label="60 YEARS", te="అరవై ఏళ్ళు"),
 ], search="Indian king court painting")
+B("eyes", "అంటే శత్రువుల వంశం మళ్ళీ పెరగడం, అశ్వత్థామ కళ్ళారా చూస్తూ బతకాలి.",
+  "Ante shathruvula vamsham mallee peragadam, Ashwatthaama kallaaraa choosthoo bathakaali.", 5, [
+    S(f"{ASH} as a ragged wanderer watching from a far hilltop as a royal procession with banners passes below",
+      "watching his enemies' line grow", "dust, elephants with parasols, music far away", "wide shot from behind "
+      "him, 35 mm lens", P="one ragged wanderer seen from behind", Sx="a hill above an ancient royal road",
+      W=DUST, L=GOLD, G=G_MYST),
+], search="Indian royal procession painting")
 B("sin", "తర్వాత ఆ శాపం వచ్చింది. పిల్లల్ని చంపినవాడా, నీ పాపం ఫలితం నువ్వే అనుభవించాలి.",
   "Tharvaatha aa shaapam vachchindhi. Pillalni champinavaadaa, nee paapam phalitham nuvve anubhavinchaali.", 5, [
     S(f"{ASH} kneeling on wet sand, head bowed, as a shadow of a tall divine figure falls over him",
@@ -977,7 +999,8 @@ B("curse3000", "మూడు వేల సంవత్సరాలు... ను�
              "The stench of pus and blood shall emanate from thee, and inaccessible forests and dreary moors shall "
              "be thy abode!"],
             "For 3,000 years thou shalt wander over this earth"),
-  reveal=True, visual="document: Sauptika Parva XVI, the curse", search="Mahabharata manuscript")
+  reveal=True, callout="3,000 ఏళ్ళు", callout_sub="కృష్ణుడి శాపం, సౌప్తిక పర్వం",
+  visual="document: Sauptika Parva XVI, the curse", search="Mahabharata manuscript")
 B("alone", "తోడుగా ఎవరూ ఉండరు. ఎవరితోనూ మాట్లాడలేవు. మనుషుల మధ్య నీకు చోటు ఉండదు.",
   "Thodugaa evaroo undaru. Evarithonoo maatlaadalevu. Manushula madhya neeku chotu undadhu.", 5, [
     S(f"{ASH} standing at the edge of a village at night, villagers' doors closing one by one",
@@ -1007,11 +1030,12 @@ B("generations", "మూడు వేల ఏళ్ళు అంటే... దా�
       label="100 GENERATIONS", te="వంద తరాలు"),
 ], search="diya lamps row")
 B("vyasa_ok", "వ్యాసుడు కూడా ఈ శాపానికి ఒప్పుకున్నాడు. కృష్ణుడి మాట పక్కాగా జరుగుతుందన్నాడు.",
-  "Vyaasudu kooda ee shaapaaniki oppukunnaadu. Krishnudi maata pakkaagaa jaruguthundhannaadu.", 5, [
-    S("an old dark-skinned sage with matted hair nodding gravely on a river bank, his hand raised", "Vyasa agrees",
-      "mist, the river, other sages silent", "medium shot, 50 mm lens",
-      P="an ancient Indian sage in his 70s, dark skin, long matted hair, white beard", cue="వ్యాసుడు"),
-], search="Vyasa painting")
+  "Vyaasudu kooda ee shaapaaniki oppukunnaadu. Krishnudi maata pakkaagaa jaruguthundhannaadu.", 5,
+  scene=DOC("Sauptika Parva, Section XVI (Vyasa)", GAN + " (archive.org, wisdomlib)", "VYASA AGREES",
+            ["Since, disregarding us, thou hast perpetrated this exceedingly cruel act ... those excellent words "
+             "that Devaki's son has said, will, without doubt, be realised in thy case"],
+            "those excellent words that Devaki's son has said, will, without doubt, be realised in thy case"),
+  visual="document: Sauptika Parva XVI, Vyasa confirms the curse", search="Vyasa painting")
 B("reply", "అశ్వత్థామ ఒక్కటే అన్నాడు. మహర్షీ, మనుషుల్లో నీతోనే నేను బతుకుతాను.",
   "Ashwatthaama okkate annaadu. Maharshee, manushullo neethone nenu bathukuthaanu.", 5, [
     S(f"{ASH} bowing his head before an old sage on the river bank, his hand on the jewel", "his last words there",
@@ -1030,8 +1054,8 @@ B("walk", "అశ్వత్థామ మణిని ఇచ్చేసి, �
           "realistic mist, cloth and footsteps on sand; his figure stays the same",
           "wind, river water, a single crow"), frm="still"),
 ], reveal=True, search="forest mist")
-B("toDraupadi", "ఆ మణిని భీముడు ద్రౌపదికి ఇచ్చాడు. హంతకుడు ఓడిపోయాడు, లేచి నిలబడు అన్నాడు.",
-  "Aa manini Bheemudu Dhraupadhiki ichchaadu. Hanthakudu odipoyaadu, lechi nilabadu annaadu.", 5, [
+B("toDraupadi", "భీముడు ఆ మణిని ద్రౌపదికి ఇచ్చాడు. హంతకుడు ఓడిపోయాడు, లేచి నిలబడు అన్నాడు.",
+  "Bheemudu aa manini Dhraupadhiki ichchaadu. Hanthakudu odipoyaadu, lechi nilabadu annaadu.", 5, [
     S("a giant warrior holding out a glowing jewel to a grieving queen seated on the ground", "the gem reaches "
       "Draupadi", "a tent with lamps, warriors around in silence", "medium shot, 50 mm lens",
       P="an ancient Indian queen in a red saree and a massive bearded warrior, faces in soft shadow", Sx=TENT,
@@ -1083,6 +1107,12 @@ B("kaliyuga", "కలియుగం అంతం దాకా బతికే �
       "checking the text", "an old printed English book, a brass lamp, reading glasses", "top-down close-up, 50 mm "
       "lens", P="only an old scholar's hand", Sx=TEXT, W=STILL, L=LAMP),
 ], search="old book reading lamp")
+B("witness", "ఇంకో విషయం, శాపం ఇచ్చింది కృష్ణుడు, సాక్షి వ్యాసుడు. ఇద్దరి లెక్కా మూడు వేలే.",
+  "Inko vishayam, shaapam ichchindhi Krishnudu, saakshi Vyaasudu. Iddhari lekkaa moodu vele.", 6, [
+    S("two old palm leaves side by side under a lamp, the same number glowing gold on both", "two voices, one "
+      "number", "a brass lamp, dust in the beam", "top-down close-up, 50 mm lens", P=NOBODY, Sx=TEXT, W=STILL,
+      L=LAMP, G=G_MYST),
+], search="palm leaf manuscript")
 B("belief_vs", "ఇంకా బతికే ఉన్నాడనేది ప్రజల నమ్మకం. గ్రంథంలోని ఆ శ్లోకం చెప్పిన మాట కాదు.",
   "Inkaa bathike unnaadanedhi prajala nammakam. Granthamloni aa shlokam cheppina maata kaadhu.", 6,
   scene={"type": "split", "split": {"left": {"search": "Asirgarh fort", "label": "BELIEF"},
@@ -1093,8 +1123,8 @@ B("map_asir", "అందుకే మనం మొదలుపెట్టిన
   scene=MAP([(KURU, "Kurukshetra", 0.4), (BHOP, "Bhopal", 1.2), (ASIR, "Asirgarh", 2.0)],
             [[74.5, 20.5], [79.5, 30.8]], [(KURU, ASIR, 2.6)]),
   visual="map: Kurukshetra to Asirgarh", search="Asirgarh fort")
-B("asir_temple", "ఆ కోటలోని శివాలయానికి అశ్వత్థామ పూజకు వస్తాడని అక్కడి వాళ్ళ నమ్మకం.",
-  "Aa kotaloni Shivaalayaaniki Ashwatthaama poojaku vasthaadani akkadi vaalla nammakam.", 6, [
+B("asir_temple", "కోటలోని శివాలయానికి అశ్వత్థామ పూజకు వస్తాడని అక్కడి వాళ్ళ నమ్మకం.",
+  "Kotaloni Shivaalayaaniki Ashwatthaama poojaku vasthaadani akkadi vaalla nammakam.", 6, [
     P("Asirgarh fort"),
     S("a small old stone Shiva temple inside massive fort walls at golden hour, a lingam with white flowers seen "
       "through the door", "the temple of the legend", "pigeons on the walls, a bell, worn stone steps",
@@ -1151,6 +1181,40 @@ B("subscribe", "పురాణాలు దాచిన ఇలాంటి అ�
       "walks on", "mist in the valleys, birds, golden light", "extreme wide shot, 20 mm lens",
       P="one tiny figure seen from behind", Sx=WILD, W=MIST, L=DAWN, G=G_WARM, motion="zoom_out"),
 ], search="sunrise hills India")
+
+# more real archive photos (owner 2026-12-18: ~40% real): a second, real shot on AI-only beats (never a real person)
+PHOTO2 = {
+    "name": "Ashwatthama sculpture", "number": "palm leaf manuscript Sanskrit", "why": "Mahabharata painting museum",
+    "milk_hook": "Indian village hut", "neigh": "Indian miniature painting horse", "voice": "Indian village dawn",
+    "poor": "Indian clay pots", "richkids": "Indian village painting cows", "cried": "Indian cow calf village",
+    "ricewater": "rice flour", "dance": "Indian village children", "vow": "Drona painting", "love_end":
+    "Kurukshetra Jyotisar", "plan": "Krishna Arjuna chariot painting", "asked": "Mahabharata painting Met Museum",
+    "truthful": "Yudhishthira painting", "fingers": "Konark chariot wheel", "laiddown": "Mahabharata manuscript "
+    "illustration", "seized": "Mahabharata battle painting", "beheaded": "Mahabharata painting British Museum",
+    "redeyes": "Mahabharata warrior painting", "laydown": "Mahabharata army painting", "bhima_no": "Bhima painting",
+    "thighs": "Duryodhana Bhima painting", "commander": "kalash water pot", "nosleep": "banyan tree night",
+    "crows": "crows tree India", "killed": "owl Indian painting", "sleeping": "night forest India", "kripa":
+    "Kripacharya", "dharma": "Mahabharata painting court", "bridge": "Mahabharata chariot painting", "morning":
+    "Mahabharata painting night", "gate": "ancient Indian fort gate", "inside": "army camp tents painting",
+    "tent": "Indian tent miniature painting", "kick": "oil lamp", "sons": "Draupadi painting", "gatekill":
+    "ancient fort gate India", "yama": "Yama painting museum", "duryo": "Duryodhana painting", "grass_tease":
+    "kusha grass", "draupadi": "Draupadi painting museum", "wait": "Ganga river bank", "blade": "darbha grass",
+    "threeworlds": "Ganga sunrise", "counter": "Krishna Arjuna painting", "bless": "Arjuna painting museum",
+    "clash": "Mahabharata painting Brahmastra", "sages": "Narada painting", "withdrew": "Arjuna bow painting",
+    "rule": "Mahabharata painting", "excuse": "Vyasa painting", "gem_ask": "gemstone", "gem_worth": "gold coins",
+    "wombs": "Mahabharata painting fire", "uttara": "Indian princess miniature painting", "revive":
+    "Parikshit painting", "sixty": "Indian king court miniature painting", "sin": "Krishna painting", "alone":
+    "Indian village night", "stench": "dark forest", "generations": "diya lamps", "vyasa_ok": "Vyasa painting",
+    "reply": "Vyasa Ganesha painting", "fame": "Bhima painting", "respect": "Draupadi painting", "owl_end":
+    "owl India", "back": "palm leaf manuscript", "not_forever": "hourglass", "kaliyuga": "old book",
+    "kalki2": "desert ruins India", "noproof": "Shiva lingam flowers", "two_warriors": "Ganga river dawn",
+    "pair": "sky clouds sunset", "difference": "bow arrow", "question": "Asirgarh fort", "subscribe":
+    "sunrise hills India",
+}
+for key, q in PHOTO2.items():
+    b = beats[K[key]]
+    if b.get("shots") and len(b["shots"]) < 2:
+        b["shots"].append(P(q, "pan_left"))
 
 # ---------------------------------------------------------------- proof table
 AR1 = "https://archive.org/details/mahabharata-book-1"
@@ -1252,7 +1316,7 @@ claims = [
       "Those men that sought to fly away from their camp for saving their lives, were slain by Kritavarma and Kripa "
       "at the gate. ... those two set fire to the Pandava camp in three places."),
     C("Afterwards only seven were alive on the Pandava side (the five brothers, Krishna and Satyaki); Duryodhana, "
-      "hearing it, said they would meet in heaven and gave up his life.", ["seven", "duryo"], "fact", [AR8, WM_S[9]],
+      "hearing it, said they would meet in heaven and gave up his life.", ["seven", "bus", "duryo"], "fact", [AR8, WM_S[9]],
       "On the side of the Pandavas, only seven are alive, and among the Dhartarashtras, only we three! The seven on "
       "their side are the five brothers and Vasudeva and Satyaki"),
     C("Draupadi sat in praya and asked for the gem born with Ashwatthama; Bhima set out with Nakula as charioteer, "
@@ -1286,14 +1350,14 @@ claims = [
       "This my gem is more valuable than all the wealth that has ever been earned by the Pandavas and the Kauravas. "
       "If this gem is worn, the wearer ceases to have any fear from weapons or disease or hunger!"),
     C("Krishna: the foetus will die but he will revive it; Parikshit will rule the earth for sixty years before "
-      "Ashwatthama's eyes.", ["nomercy", "revive", "sixty"], "fact", [AR8, WM_S[16]],
+      "Ashwatthama's eyes.", ["nomercy", "revive", "sixty", "eyes"], "fact", [AR8, WM_S[16]],
       "The foetus will die. But being dead, it will live again and have a long life! ... that righteous-souled king "
       "shall rule the earth for sixty years."),
     C("Krishna's curse: for 3,000 years Ashwatthama shall wander the earth without a companion, unable to talk with "
       "anyone, with no place among men, smelling of pus and blood, with forests and moors for abode and the weight "
       "of all diseases; Vyasa confirms Krishna's words.",
       ["number", "promise", "text_q", "sin", "curse3000", "alone", "stench", "forests", "generations", "vyasa_ok",
-       "back", "not_forever", "question"], "fact", [AR8, WM_S[16]],
+       "back", "not_forever", "witness", "question"], "fact", [AR8, WM_S[16]],
       "For 3,000 years thou shalt wander over this earth, without a companion and without being able to talk with "
       "anyone."),
     C("The curse passage gives 3,000 years and says nothing of living until the end of the Kali Yuga; belief that he "
