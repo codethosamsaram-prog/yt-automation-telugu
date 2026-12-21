@@ -9,118 +9,119 @@
   "logo": "brand/emblem.jpg",
   "glimpse": [
    {
-    "src": "test/photo.jpg",
-    "len": 15,
-    "label": "STONE CHARIOT"
-   },
-   {
-    "src": "test/news.jpg",
+    "src": "brand/intro/11_temple.jpg",
+    "label": "TEMPLES",
     "len": 15
    },
    {
-    "src": "test/photo.jpg",
+    "src": "brand/intro/00_space.jpg",
+    "label": "SPACE",
     "len": 15
    },
    {
-    "src": "test/news.jpg",
+    "src": "brand/intro/16_mahabharata.jpg",
+    "label": "LEGENDS",
     "len": 15
    },
    {
-    "src": "test/photo.jpg",
-    "len": 8,
-    "label": "24 WHEELS"
+    "src": "brand/intro/07_news.jpg",
+    "label": "NEWS",
+    "len": 15
    },
    {
-    "src": "test/news.jpg",
-    "len": 7
-   },
-   {
-    "src": "test/photo.jpg",
+    "src": "brand/intro/21_history.jpg",
     "len": 8
    },
    {
-    "src": "test/news.jpg",
+    "src": "brand/intro/05_space.jpg",
     "len": 7
    },
    {
-    "src": "test/photo.jpg",
-    "len": 8,
-    "label": "1250 AD"
-   },
-   {
-    "src": "test/news.jpg",
-    "len": 7
-   },
-   {
-    "src": "test/photo.jpg",
+    "src": "brand/intro/17_richest.jpg",
     "len": 8
    },
    {
-    "src": "test/news.jpg",
+    "src": "brand/intro/13_temple.jpg",
     "len": 7
    },
    {
-    "src": "test/photo.jpg",
+    "src": "brand/intro/01_space.jpg",
+    "len": 8
+   },
+   {
+    "src": "brand/intro/09_news.jpg",
+    "len": 7
+   },
+   {
+    "src": "brand/intro/22_history.jpg",
+    "len": 8
+   },
+   {
+    "src": "brand/intro/15_mahabharata.jpg",
+    "len": 7
+   },
+   {
+    "src": "brand/intro/14_temple.jpg",
     "len": 4
    },
    {
-    "src": "test/news.jpg",
+    "src": "brand/intro/02_space.jpg",
     "len": 4
    },
    {
-    "src": "test/photo.jpg",
+    "src": "brand/intro/24_heroes.jpg",
     "len": 4
    },
    {
-    "src": "test/news.jpg",
+    "src": "brand/intro/19_museum.jpg",
     "len": 3
    },
    {
-    "src": "test/photo.jpg",
+    "src": "brand/intro/06_space.jpg",
     "len": 4
    },
    {
-    "src": "test/news.jpg",
+    "src": "brand/intro/26_culture.jpg",
     "len": 4
    },
    {
-    "src": "test/photo.jpg",
+    "src": "brand/intro/12_temple.jpg",
     "len": 4
    },
    {
-    "src": "test/news.jpg",
+    "src": "brand/intro/04_space.jpg",
     "len": 3
    },
    {
-    "src": "test/photo.jpg",
+    "src": "brand/intro/03_space.jpg",
     "len": 2
    },
    {
-    "src": "test/news.jpg",
+    "src": "brand/intro/23_history.jpg",
     "len": 2
    },
    {
-    "src": "test/photo.jpg",
+    "src": "brand/intro/00_space.jpg",
     "len": 2
    },
    {
-    "src": "test/news.jpg",
+    "src": "brand/intro/11_temple.jpg",
     "len": 2
    },
    {
-    "src": "test/photo.jpg",
+    "src": "brand/intro/16_mahabharata.jpg",
     "len": 2
    },
    {
-    "src": "test/news.jpg",
+    "src": "brand/intro/05_space.jpg",
     "len": 2
    },
    {
-    "src": "test/photo.jpg",
+    "src": "brand/intro/07_news.jpg",
     "len": 2
    },
    {
-    "src": "test/news.jpg",
+    "src": "brand/intro/01_space.jpg",
     "len": 2
    }
   ],

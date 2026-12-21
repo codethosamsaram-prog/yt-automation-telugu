@@ -138,12 +138,14 @@ top-level `"category"`: one of the ids below. Phase A's 5 topic ideas must span 
 |---|---|---|---|
 | `temple` | Temples & holy-place mysteries | Padmanabhaswamy vaults, Hampi musical pillars, Lepakshi | legend clearly labelled as legend |
 | `museum` | Great museums & their treasures | Salar Jung Museum (Hyderabad), Amaravati Marbles in the British Museum, Louvre, Indian Museum Kolkata | lead with the Indian/Telugu link; real objects, real catalogue facts |
-| `richest` | Rich-list stories | ONE video: the richest person of every century, 1st century AD to now (Augustus ... Mansa Musa ... Nizam Osman Ali Khan, Rockefeller, today) | wealth figures are historians' ESTIMATES: say so, give the basis, never invent a number; living people: public facts only, no AI likeness |
+| `richest` | Rich-list stories | ONE video: the richest person of every century, 1st century AD to now (Augustus ... Mansa Musa ... Rockefeller, today; NO Nizam) | wealth figures are historians' ESTIMATES: say so, give the basis, never invent a number; living people: public facts only, no AI likeness |
 | `mahabharata` | Untold Mahabharata stories | Barbarika (Khatu Shyam), Ashwatthama's curse, Eklavya, Karna's secrets, Yayati's bargain, Shikhandi | respectful; it is an epic, not "proved history"; say which text a story is from (Vyasa Mahabharata vs Skanda Purana / folk versions) |
 | `moral` | Hidden moral stories that shock | Vikram-Betaal riddles (the swapped heads), Jataka and Panchatantra stories with dark twists, Puranic stories few know | name the source text; the twist is the hook; end with the moral in one line |
 | `culture` | Hidden human cultures & customs | Khasi living-root bridges + matrilineal families, Toda people of the Nilgiris, Mayan/Egyptian daily life, strange old Indian customs | respectful, never mocking; no gore; uncontacted tribes only from documented sources, no photos of them |
 | `history` | Wars, rise-and-fall, lost civilisations, mysteries | Longewala 1971, Roopkund lake, Vijayanagara's fall, Indus cities | as before |
 | `heroes` | Real forces, heroes & big operations, told because of TODAY's news (owner 2026-12-19: "suggest this kind of topics", after ThinkDeep's Greyhounds video, 144K views day 1) | Operation Cocoon (the STF that ended Veerappan, 2004), Operation Meghdoot (Siachen 1984), Operation Cactus (Maldives 1988), NSG's Operation Black Tornado (26/11), AP's OCTOPUS force, Kargil's Tololing | a NEWS PEG in beats 0-3 (an anniversary, a verdict, a new unit, a retirement, a recent event) = why now; a named hero with age/village/family facts at the centre; NO AI face of a real person (a role in uniform; their real photo only as an archive inset); "encounters" the other side disputes are said to be disputed; no gore, no glorifying killing; living people: public facts only |
+
+**NEVER glorify the Nizams (owner 2026-12-21: "never ever glory nizam in my content, i hate them").** No video, chapter, hero shot, thumbnail or intro picture about a Nizam's wealth, jewels, palaces or greatness; no Nizam as a hero, a "richest man" or a wonder. Don't pick Nizam topics (boards/rejected/nizam.json was pulled for this). If a story only touches the Nizam era as plain fact (a date, who ruled), keep it to one neutral line, never admiring.
 
 **Every category gets a "why now" when one exists** (owner 2026-12-19): an anniversary this week, a news story, a
 discovery, a court verdict, a film or series about it. Say it in beats 1-3 ("ఈ వారమే ..."). It's what made ThinkDeep's
@@ -328,9 +330,7 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   - 0:00-0:05 (beat 0): a visual pattern interrupt that shows the EXACT mystery on the thumbnail. Make it a hero clip
     (`"video": true` on its first shot). No greeting, no channel name, no logo in the beats themselves.
   - **Before beat 0 (owner 2026-12-20 "show a glimpse of the video, then the intro, then the real video"):** the
-    renderer adds a 9 s opening automatically: a 5.5 s cold-open MONTAGE (28 cuts of the video's own AI + real clips,
-    accelerating from 0.5 s to 2-frame flashes on a 120 BPM grid, zoom punches, shake, RGB split, keyword slams;
-    `build._glimpse`, `GLIMPSE_GRID`), a 0.27 s black drop, and a 3.2 s channel STING (the TeluguHidden Knowledge emblem
+    renderer adds a 9 s opening automatically: a 5.5 s cold-open MONTAGE, the SAME channel intro in every video (owner 2026-12-21 "no glimpse of every video, one channel intro of our topics, space and news too": 28 cuts of the channel's topic pictures in motion/public/brand/intro, TEMPLES / SPACE / LEGENDS / NEWS slams then every topic, accelerating from 0.5 s to 2-frame flashes on a 120 BPM grid, zoom punches, shake, RGB split; `build.CHANNEL_MONTAGE`, `GLIMPSE_GRID`; credited in every description from brand/intro/credits.json), a 0.27 s black drop, and a 3.2 s channel STING (the TeluguHidden Knowledge emblem
     slams in on a BRAAM with a shockwave, sparks and a light sweep; `motion/src/components/Intro.tsx`), all on the
     channel's own synthesised track (`motion/pipeline/intro_bgm.py` -> `public/brand/intro_bgm.wav`). Nothing to write for it; `"intro": false` on a
     board turns it off. Every timestamp (chapters, Shorts cuts, QA) shifts with it (`motion_engine._scene_starts`).

@@ -239,6 +239,27 @@ def _glimpse(scenes: list[dict], n: int) -> list[dict]:
     return out
 
 
+# The channel's ONE intro (owner 2026-12-21: "no glimpse of every video; one channel intro of the topics we cover,
+# space and news too; good pictures, it opens every video"). Same 28 cuts in every video, on GLIMPSE_GRID: the first
+# four (the 0.5 s cuts) slam a topic word, then the build runs through every topic. Pictures: public/brand/intro/
+# (free Commons/NASA/ISRO pictures, credited in every description from credits.json). Never a Nizam (owner rule).
+CHANNEL_MONTAGE = [("11_temple", "TEMPLES"), ("00_space", "SPACE"), ("16_mahabharata", "LEGENDS"), ("07_news", "NEWS"),
+                   "21_history", "05_space", "17_richest", "13_temple", "01_space", "09_news", "22_history",
+                   "15_mahabharata", "14_temple", "02_space", "24_heroes", "19_museum", "06_space", "26_culture",
+                   "12_temple", "04_space", "03_space", "23_history", "00_space", "11_temple", "16_mahabharata",
+                   "05_space", "07_news", "01_space"]
+
+
+def _channel_montage(n: int) -> list[dict]:
+    out = []
+    for item in CHANNEL_MONTAGE[:n]:
+        name, label = item if isinstance(item, tuple) else (item, None)
+        src = f"brand/intro/{name}.jpg"
+        if (PUBLIC / src).exists():
+            out.append({"src": src, **({"label": label} if label else {})})
+    return out if len(out) == n else []
+
+
 def _intro(scenes: list[dict], script: dict) -> dict | None:
     """Cold-open montage + channel sting before scene 0 (config.json "intro"; a board may set "intro": false)."""
     cfg = settings.CFG.get("intro", {})
@@ -249,7 +270,7 @@ def _intro(scenes: list[dict], script: dict) -> dict | None:
         return None
     k = FPS / 30
     grid = [max(1, round(f * k)) for f in GLIMPSE_GRID]
-    glimpse = _glimpse(scenes, len(grid))
+    glimpse = _channel_montage(len(grid)) if cfg.get("montage", "channel") == "channel" else _glimpse(scenes, len(grid))
     for g, f in zip(glimpse, grid):
         g["len"] = f
     gl = sum(grid) + round(GLIMPSE_DROP * k) if glimpse else 0

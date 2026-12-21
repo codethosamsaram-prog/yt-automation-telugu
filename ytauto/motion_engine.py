@@ -527,7 +527,13 @@ def credits_for_publish(info: dict) -> list[dict]:
     """Shape the archive credits like visuals.fetch_all() credits so publish.description() can list them."""
     out = [{"provider": c["provider"], "ai": False, "file": c["title"], "license": c["license"], "author": c["author"],
             "source": c["source_url"]} for c in info["credits"] if c["provider"] != "text"]
-    return out + [{**c, "ai": c.get("ai", True)} for c in info["ai_credits"]]
+    intro = []
+    if (info.get("props") or {}).get("intro"):    # the channel intro's pictures (motion/public/brand/intro)
+        cj = MOTION / "public/brand/intro/credits.json"
+        if cj.exists():
+            intro = [{k: c[k] for k in ("provider", "file", "author", "license", "source")} | {"ai": False}
+                     for c in json.loads(cj.read_text(encoding="utf-8"))]
+    return out + [{**c, "ai": c.get("ai", True)} for c in info["ai_credits"]] + intro
 
 
 def thumbnail_base(info: dict, work: Path) -> Path:
