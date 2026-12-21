@@ -17,9 +17,9 @@
   },
   "boards/queue/kailasa.json": {
    "board_id": "kailasa",
-   "done": 8,
+   "done": 10,
    "total": 10,
-   "pct": 80,
+   "pct": 100,
    "ready": true
   },
   "boards/queue/khasi.json": {
