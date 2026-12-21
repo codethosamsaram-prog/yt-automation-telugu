@@ -430,3 +430,4 @@
 {"t": "2026-12-21T03:58:05+00:00", "action": "started", "kernel": "ytauto-clip-worker", "why": "34 clips pending"}
 {"t": "2026-12-21T04:03:21+00:00", "action": "deleted", "kernel": "ytauto-clip-worker", "why": "queued 5 min (> 5) - pushing a fresh one"}
 {"t": "2026-12-21T04:03:36+00:00", "action": "start-failed", "kernel": "ytauto-clip-worker", "why": "34 clips pending"}
+{"t": "2026-12-21T04:17:56+00:00", "action": "start-failed", "kernel": "ytauto-clip-worker", "why": "34 clips pending"}
