@@ -1,10 +1,10 @@
 {
- "board": "2026-12-19",
- "topic": "Roopkund Skeleton Lake: Himalayan skeletons, the 2019 DNA study and the Mediterranean mystery",
- "at": "20261220-2047",
- "run": "50669614786",
- "commit": "c56165dbb2b826221c9a04fad76f8e4aefa24cd1",
- "score": 63.0,
+ "board": "kailasa",
+ "topic": "Kailasa temple, Ellora Cave 16: a whole temple carved top-down from one rock",
+ "at": "20261221-1559",
+ "run": "50823282664",
+ "commit": "e099c921b38beefed00b7a42b8ab5ec890b6b6d9",
+ "score": 69.0,
  "metrics": {
   "T1": {
    "pass": true,
@@ -12,12 +12,12 @@
   },
   "T2": {
    "pass": true,
-   "seconds": 706
+   "seconds": 714
   },
   "T3": {
-   "pass": false,
-   "median_shot_s": 2.27,
-   "long_share": 0.019
+   "pass": true,
+   "median_shot_s": 2.63,
+   "long_share": 0.03
   },
   "T4": {
    "pass": true,
@@ -26,13 +26,13 @@
   "T5": {
    "pass": true,
    "beat0_clip": true,
-   "proof_at_s": 5.8,
-   "first_chapter_s": 72.2
+   "proof_at_s": 8.4,
+   "first_chapter_s": 35.4
   },
   "T6": {
    "pass": true,
-   "rendered": 5,
-   "planned": 233
+   "rendered": 10,
+   "planned": 129
   },
   "T13": {
    "pass": true,
@@ -41,22 +41,22 @@
   },
   "T7": {
    "pass": false,
-   "real_share": 0.0
+   "real_share": 0.218
   },
   "T8": {
    "pass": true,
-   "graphics": 21,
+   "graphics": 22,
    "longest_gap_beats": 10
   },
   "T9": {
    "pass": false,
-   "label_share": 0.167,
-   "back_to_back": 1
+   "label_share": 0.2,
+   "back_to_back": 0
   },
   "T10": {
-   "pass": true,
-   "chapters": 6,
-   "longest_s": 143
+   "pass": false,
+   "chapters": 7,
+   "longest_s": 211
   },
   "T11": {
    "pass": false,
@@ -65,41 +65,41 @@
   },
   "T12": {
    "pass": false,
-   "score": 5.0
+   "score": 4.0
   }
  },
  "gaps": [
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 9: Garbled Telugu text in overlay 'డీఎస్‌ఎ'",
+   "gap": "beat 0: Shows a massive fort near a water body (Amber Fort/Jaipur style) instead of a rock-cut monolithic temple.",
    "evidence": {
-    "frame": 1,
-    "beat": 9
+    "frame": 0,
+    "beat": 0
    },
-   "next_step": "regenerate text overlay with correct spelling 'డీఎన్‌ఏ'",
+   "next_step": "Update prompt to generate an establishing shot of a massive monolithic rock-cut cliff face representing the initial state of the Kailasa temple excavation.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 84: Garbled English watermark text 'REPRESENTATIONAL' and slightly blurry lab equipment",
+   "gap": "beat 47: Environment looks like an African savannah with acacia trees instead of the Indian basalt plateau.",
    "evidence": {
-    "frame": 9,
-    "beat": 84
+    "frame": 5,
+    "beat": 47
    },
-   "next_step": "remove AI watermarks in post-processing and enhance prompt for sharper lab machinery",
+   "next_step": "Adjust background prompt to depict rocky Indian basalt terrain and scrubland instead of African savannah trees.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 93: Subtitle text cuts off awkwardly ('daanni eeemes')",
+   "gap": "beat 122: Text on the copper plates/scrolls is garbled AI glyphs instead of legible historical Telugu/Brahmi script.",
    "evidence": {
-    "frame": 10,
-    "beat": 93
+    "frame": 13,
+    "beat": 122
    },
-   "next_step": "re-time and edit caption break in subtitle config",
+   "next_step": "Regenerate image with a prompt constraint specifying clean, authentic ancient Indian script carvings.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
@@ -109,15 +109,15 @@
    "evidence": [
     {
      "frame": 0,
-     "ok": true,
-     "problem": "",
-     "fix": ""
+     "ok": false,
+     "problem": "Shows a massive fort near a water body (Amber Fort/Jaipur style) instead of a rock-cut monolithic temple.",
+     "fix": "Update prompt to generate an establishing shot of a massive monolithic rock-cut cliff face representing the initial state of the Kailasa temple excavation."
     },
     {
      "frame": 1,
-     "ok": false,
-     "problem": "Garbled Telugu text in overlay 'డీఎస్‌ఎ'",
-     "fix": "regenerate text overlay with correct spelling 'డీఎన్‌ఏ'"
+     "ok": true,
+     "problem": "",
+     "fix": ""
     },
     {
      "frame": 2,
@@ -130,75 +130,56 @@
    "where": "ytauto/prompts.py, motion/"
   },
   {
-   "target": "T3",
-   "severity": "high",
-   "gap": "median shot 2.3 s, 2% of shots over 5.5 s",
-   "evidence": {
-    "longest(shot_s, beat)": [
-     [
-      8.0,
-      49
-     ],
-     [
-      6.9,
-      72
-     ],
-     [
-      6.6,
-      132
-     ],
-     [
-      6.1,
-      38
-     ],
-     [
-      5.8,
-      90
-     ]
-    ]
-   },
-   "next_step": "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
-   "where": "CLAUDE.md shots rule, ytauto/writer.py, ytauto/motion_engine.py"
-  },
-  {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 5.0/10: Multiple focal points (DNA zoom, red circles, floating text blocks) create visual clutter at mobile scale.; Red circles with connecting lines are unnecessary and confusing.; Text is split awkwardly into two separate black boxes/regions, hurting readability.",
+   "gap": "thumbnail 4.0/10: Background is extremely busy, repetitive, and lacks clear contrast, making the overall scene confusing at 160px size.; The text is split into two completely different styles (one inside a black box, one floating with a white outline), which looks disjointed and amateur.; Lacks a strong focal point or eerie visual hook (like mysterious scale figures or dramatic lighting) to emphasize the 'carved from one rock' mystery.",
    "evidence": [
-    "Multiple focal points (DNA zoom, red circles, floating text blocks) create visual clutter at mobile scale.",
-    "Red circles with connecting lines are unnecessary and confusing.",
-    "Text is split awkwardly into two separate black boxes/regions, hurting readability."
+    "Background is extremely busy, repetitive, and lacks clear contrast, making the overall scene confusing at 160px size.",
+    "The text is split into two completely different styles (one inside a black box, one floating with a white outline), which looks disjointed and amateur.",
+    "Lacks a strong focal point or eerie visual hook (like mysterious scale figures or dramatic lighting) to emphasize the 'carved from one rock' mystery."
    ],
-   "next_step": "Remove the red zoom-in circles and lines. Consolidate the Telugu text into one punchy, large 2-line phrase with high contrast (e.g., 'రూప్‌కుండ్ సరస్సులో గ్రీకులు?!'), placed cleanly against the dark background, and let the creepy lake full of skeletons be the single clear focal point.",
+   "next_step": "Use a dramatic, high-contrast photo of the Kailasa Temple from an angle that emphasizes its massive scale against a dark, moody sky. Place all the Telugu text together in a unified style (e.g., bold white text with a red drop shadow) on one side, and add a glowing question mark or an alien/human scale comparison for curiosity.",
    "where": "ytauto/editor.py thumbnail(), CLAUDE.md rule 7"
   },
   {
    "target": "T7",
    "severity": "medium",
-   "gap": "real photos 0% of shots (target 30-55%)",
+   "gap": "real photos 22% of shots (target 30-55%)",
    "evidence": {
     "pass": false,
-    "real_share": 0.0
+    "real_share": 0.218
    },
    "next_step": "writer: pick more/fewer archive shots",
    "where": "CLAUDE.md, research/build_*_board.py"
   },
   {
-   "target": "T9",
-   "severity": "low",
-   "gap": "labels on 17% of story beats, 1 back-to-back",
+   "target": "T10",
+   "severity": "medium",
+   "gap": "7 chapters, longest 3.5 min",
    "evidence": {
     "pass": false,
-    "label_share": 0.167,
-    "back_to_back": 1
+    "chapters": 7,
+    "longest_s": 211
+   },
+   "next_step": "writer: 5-7 chapters, each under 3 min, each opening on a mini-question",
+   "where": "CLAUDE.md"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 20% of story beats, 0 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.2,
+    "back_to_back": 0
    },
    "next_step": "writer: labels on 1 beat in 3, never two in a row",
    "where": "CLAUDE.md, ytauto/writer.py"
   }
  ],
  "next_steps": [
-  "regenerate text overlay with correct spelling 'డీఎన్‌ఏ'",
-  "remove AI watermarks in post-processing and enhance prompt for sharper lab machinery",
-  "re-time and edit caption break in subtitle config"
+  "Update prompt to generate an establishing shot of a massive monolithic rock-cut cliff face representing the initial state of the Kailasa temple excavation.",
+  "Adjust background prompt to depict rocky Indian basalt terrain and scrubland instead of African savannah trees.",
+  "Regenerate image with a prompt constraint specifying clean, authentic ancient Indian script carvings."
  ]
 }

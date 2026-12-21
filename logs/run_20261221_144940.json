@@ -1,0 +1,240 @@
+{
+  "date": "20261221",
+  "started": "2026-12-21T20:19:40+05:30",
+  "events": [
+    {
+      "t": "2026-12-21T20:23:03+05:30",
+      "step": "enhance",
+      "msg": "real photos: +36 second shots (wanted 50, 70 relevant Commons photos): b128, b12, b85, b89, b108, b125, b71, b77, b106, b80, b138, b100, b113, b52, b96, b83, b8, b73, b102, b68, b141, b1, b4, b14, b56, b67, b75, b93, b99, b15, b65, b98, b139, b3, b62, b13"
+    },
+    {
+      "t": "2026-12-21T20:28:40+05:30",
+      "step": "enhance",
+      "msg": "footage: +10 real video shots (had 0, want 10): b8 'india monsoon', b65 'india beach', b108 'night sky stars', b3 'night sky stars', b12 'india monsoon', b71 'india monsoon', b75 'india beach', b83 'night sky stars', b89 'india beach', b93 'india monsoon'"
+    },
+    {
+      "t": "2026-12-21T20:28:40+05:30",
+      "step": "validate",
+      "msg": "142 beats, 1336 words, visuals {'ai_video': 0, 'ai_image': 142, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-12-21T20:28:40+05:30",
+      "step": "validate",
+      "msg": "warning: '...' on 113/142 beats: keep it for reveals and turns, at most 1 beat in 3 (research/SPOKEN_TELUGU.md rule 1)"
+    },
+    {
+      "t": "2026-12-21T20:28:40+05:30",
+      "step": "validate",
+      "msg": "warning: bookish words, say them the spoken way: సుమారు -> దాదాపు"
+    },
+    {
+      "t": "2026-12-21T20:28:40+05:30",
+      "step": "validate",
+      "msg": "warning: only 5 spoken punch phrases: use 8-15 from research/SPOKEN_TELUGU.md rule 4"
+    },
+    {
+      "t": "2026-12-21T20:28:40+05:30",
+      "step": "validate",
+      "msg": "warning: 3 lines in a row start with 'కానీ' (AI tell)"
+    },
+    {
+      "t": "2026-12-21T20:28:40+05:30",
+      "step": "validate",
+      "msg": "warning: thinned 1 on-screen labels (target: 25-35% of story beats, never two beats in a row)"
+    },
+    {
+      "t": "2026-12-21T20:28:40+05:30",
+      "step": "validate",
+      "msg": "warning: 22/129 shots are real photos; aim for 40-50% real, rest AI scenes"
+    },
+    {
+      "t": "2026-12-21T20:39:14+05:30",
+      "step": "clips",
+      "msg": "uploaded 0 first-frame images for image+text clips"
+    },
+    {
+      "t": "2026-12-21T20:39:16+05:30",
+      "step": "clips",
+      "msg": "posted 10 clip jobs for the college GPU (board kailasa)"
+    },
+    {
+      "t": "2026-12-21T20:39:22+05:30",
+      "step": "clips",
+      "msg": "college GPU: 10/10 clips ready after 0 min"
+    },
+    {
+      "t": "2026-12-21T20:39:22+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 10/10 clips"
+    },
+    {
+      "t": "2026-12-21T20:41:18+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 142/142 beats"
+    },
+    {
+      "t": "2026-12-21T20:41:18+05:30",
+      "step": "motion",
+      "msg": "148 scenes: story=120, photo=0, map=3, document=5, checklist=11, split=3, chapter=6; AI shots {'generated': 97, 'cached': 97, 'failed': 0, 'providers': {'zimage-turbo': 8, 'cf#2': 89, 'cf-flux2-klein': 89}}; hero clips {'made': 10, 'cached': 0, 'failed': 0, 'by': {}}"
+    },
+    {
+      "t": "2026-12-21T20:41:18+05:30",
+      "step": "music",
+      "msg": "krishna_flute (krishna_flute.wav), volume 0.19, duck 0.5"
+    },
+    {
+      "t": "2026-12-21T20:41:18+05:30",
+      "step": "music",
+      "msg": "acts: krishna_flute@scene0 -> warm_mystery_piano@scene43 -> dark_tension@scene112 -> krishna_flute@scene127"
+    },
+    {
+      "t": "2026-12-21T21:19:30+05:30",
+      "step": "render",
+      "msg": "motion engine: 148 scenes, 288.5 MB, 60 archive credits, 117 AI images"
+    },
+    {
+      "t": "2026-12-21T21:19:32+05:30",
+      "step": "thumbnail",
+      "msg": "no AI thumbnail image (cf-flux2-klein: all 3 cloudflare account(s) used up or not configured; nvidia-flux1-schnell: nvidia: HTTP 410 (endpoint retired); hf-flux2-klein: ZeroGPU quota ); using the hook photo"
+    },
+    {
+      "t": "2026-12-21T21:20:16+05:30",
+      "step": "thumbnail",
+      "msg": "thumbnail.jpg 243 KB, text 'మనుషులే / చెక్కారా?!' (red, bottom)"
+    },
+    {
+      "t": "2026-12-21T21:20:16+05:30",
+      "step": "thumbnail",
+      "msg": "no AI thumbnail image (); using the hook photo"
+    },
+    {
+      "t": "2026-12-21T21:20:18+05:30",
+      "step": "thumbnail",
+      "msg": "thumb_b.jpg 241 KB, text '2 లక్షల టన్నుల / రాయి ఎక్కడ?' (yellow, bottom)"
+    },
+    {
+      "t": "2026-12-21T21:20:18+05:30",
+      "step": "thumbnail",
+      "msg": "no AI thumbnail image (); using the hook photo"
+    },
+    {
+      "t": "2026-12-21T21:20:21+05:30",
+      "step": "thumbnail",
+      "msg": "thumb_c.jpg 268 KB, text 'శిల్పే / ఆశ్చర్యపోయాడు!' (red, bottom)"
+    },
+    {
+      "t": "2026-12-21T21:21:00+05:30",
+      "step": "verify",
+      "msg": "ok: 714.41s, 288.5 MB, mean -16.6 dB",
+      "report": {
+        "duration": 714.41,
+        "size_mb": 288.5,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "3030540"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "191620"
+        },
+        "mean_volume_db": -16.6,
+        "problems": []
+      }
+    },
+    {
+      "t": "2026-12-21T21:21:47+05:30",
+      "step": "qa",
+      "msg": "PASSED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 14.1 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 714.41,
+        "scenes": {
+          "story": 120,
+          "photo": 0,
+          "map": 3,
+          "document": 5,
+          "checklist": 11,
+          "split": 3,
+          "chapter": 6
+        },
+        "checks": {
+          "a_ai_images": {
+            "pass": true,
+            "made": 117,
+            "planned": 107,
+            "floor": 0.5
+          },
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 165,
+            "archive_credits": 60,
+            "ai_images": 117
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 1.7,
+            "true_peak_dbfs": -0.7
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.5,
+            "music_lufs": -28.6,
+            "voice_over_music_db": 14.1
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": true,
+        "frames": [
+          "qa_frame_1.png @ 59.5s",
+          "qa_frame_2.png @ 178.6s",
+          "qa_frame_3.png @ 297.7s",
+          "qa_frame_4.png @ 416.7s",
+          "qa_frame_5.png @ 535.8s",
+          "qa_frame_6.png @ 654.9s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2026-12-21T21:24:53+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-21T21:24:54+05:30",
+      "step": "hold",
+      "msg": "held boards/2026-12-21.json: YouTube uploadLimitExceeded; pending-render retries after 2026-12-22 21:24 IST"
+    }
+  ],
+  "status": "failed:publish",
+  "topic": "Kailasa temple, Ellora Cave 16: a whole temple carved top-down from one rock",
+  "title": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple: Carved From One Rock",
+  "errors": [
+    {
+      "t": "2026-12-21T21:24:54+05:30",
+      "step": "publish",
+      "error": "ResumableUploadError: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">",
+      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/main.py\", line 178, in main\n    pub = uploader.upload(final, thumb, title=board[\"title\"], description=desc, tags=board[\"tags\"],\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/uploader.py\", line 112, in upload\n    _, resp = req.next_chunk(num_retries=5)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/_helpers.py\", line 130, in positional_wrapper\n    return wrapped(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/http.py\", line 1136, in next_chunk\n    raise ResumableUploadError(resp, content)\ngoogleapiclient.errors.ResumableUploadError: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">\n"
+    }
+  ]
+}
