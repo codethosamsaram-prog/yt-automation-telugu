@@ -15,13 +15,6 @@
    "pct": 0,
    "ready": false
   },
-  "boards/queue/kailasa.json": {
-   "board_id": "kailasa",
-   "done": 10,
-   "total": 10,
-   "pct": 100,
-   "ready": true
-  },
   "boards/queue/khasi.json": {
    "board_id": "khasi",
    "done": 0,
