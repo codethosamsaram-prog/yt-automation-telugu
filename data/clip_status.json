@@ -38,10 +38,10 @@
   },
   "boards/queue/richest.json": {
    "board_id": "richest",
-   "done": 0,
+   "done": 6,
    "total": 9,
-   "pct": 0,
-   "ready": false
+   "pct": 67,
+   "ready": true
   },
   "boards/queue/salarjung.json": {
    "board_id": "salarjung",
