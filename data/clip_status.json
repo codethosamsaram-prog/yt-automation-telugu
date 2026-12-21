@@ -29,13 +29,6 @@
    "pct": 0,
    "ready": false
   },
-  "boards/queue/nizam.json": {
-   "board_id": "nizam",
-   "done": 0,
-   "total": 9,
-   "pct": 0,
-   "ready": false
-  },
   "boards/queue/padmanabhaswamy.json": {
    "board_id": "padmanabhaswamy",
    "done": 0,
