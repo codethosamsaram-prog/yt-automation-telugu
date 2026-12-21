@@ -408,6 +408,9 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     thinned = thin_labels(board["beats"])   # critic T9 (render 2026-12-19: 44% labelled, 3 back-to-back)
     if thinned:
         board["warnings"].append(f"thinned {thinned} on-screen labels (target: 25-35% of story beats, never two beats in a row)")
+    cut = thin_cuts(board["beats"])
+    if cut:
+        board["warnings"].append(f"dropped {cut} plain 2nd shots on the shortest beats (median shot was under 2.6 s; critic T3)")
     te_labels = [sh["label"] for b in board["beats"] for sh in b["shots"]
                  if sh.get("label") and re.search(r"[\u0c00-\u0c7f]", sh["label"])]
     if te_labels:   # owner 2026-12-19: important words on screen in ENGLISH, the Telugu meaning small under it
@@ -486,6 +489,31 @@ def thin_labels(beats: list[dict], max_share: float = 0.35) -> int:
             strip(b)
             removed += 1
     return removed
+
+
+def thin_cuts(beats: list[dict], min_median: float = 2.6, wps: float = 1.95, max_share: float = 0.2) -> int:
+    """Critic T3 (render 2026-12-19: median shot 2.3 s, 121 of 141 beats had 2 shots): when the estimated median shot is
+    under `min_median` s, drop the plain 2nd shot (no clip, label, inset, cue, footage) of the shortest 2-shot beats.
+    Returns how many shots were dropped."""
+    import statistics
+
+    def est(b: dict) -> float:
+        n = len(b.get("shots") or [])
+        return len(b["narration"].split()) / wps / n if n else 99
+
+    def plain(sh: dict) -> bool:
+        return not any(sh.get(k) for k in ("clip", "video", "label", "label_te", "inset", "cue", "footage", "quote", "hero"))
+
+    cand = sorted((b for b in beats if len(b.get("shots") or []) == 2 and plain(b["shots"][1])), key=est)
+    dropped = 0
+    limit = int(max_share * len(beats))
+    for b in cand:
+        lens = [est(x) for x in beats if x.get("shots")]
+        if not lens or statistics.median(lens) >= min_median or dropped >= limit:
+            break
+        b["shots"] = b["shots"][:1]
+        dropped += 1
+    return dropped
 
 
 def removed_extra(labelled: list[dict], upto: dict) -> int:
