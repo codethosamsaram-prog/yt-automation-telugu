@@ -40,6 +40,15 @@ WAY they talk, never copy their sentences or their story.
    Open on a person at an exact date, place and moment, then the twist inside 20 s. Number the middle when the topic
    allows it ("దీని వెనక మూడు రహస్యాలు ఉన్నాయి. మొదటిది...") so viewers feel progress and stay for number three.
 
+7. **Modern Telugu with a few English words (owner 2026-12-21).** Not every word Telugu: say the English word where
+   today's Telugu speaker says it in English (ప్లాన్, సీక్రెట్, మిషన్, టెక్నాలజీ, సైంటిస్ట్స్, రీసెర్చ్, ప్రూఫ్, టైమ్,
+   రిస్క్, ఫైనల్‌గా, ఎగ్జాక్ట్‌గా, సింపుల్‌గా), in Telugu script. Drop the old words nobody uses (writer warns):
+   శాస్త్రవేత్తలు → సైంటిస్ట్స్ · ప్రణాళిక → ప్లాన్ · సాంకేతికత → టెక్నాలజీ · పరిశోధన → రీసెర్చ్ ·
+   ప్రయోగం → ఎక్స్‌పెరిమెంట్ · సమాచారం → డీటెయిల్స్ · ఖచ్చితంగా → పక్కాగా / ఎగ్జాక్ట్‌గా ·
+   అంతరిక్ష నౌక → స్పేస్‌క్రాఫ్ట్ · ఉపగ్రహం → శాటిలైట్ · వార్తాపత్రిక → న్యూస్‌పేపర్ ·
+   రహస్య కార్యకలాపం → సీక్రెట్ ఆపరేషన్. Keep it FEW (about one English word every 2-3 lines) and only where
+   it's the natural word: the line stays a Telugu sentence, never Tanglish or a whole English phrase.
+
 ## Never sound like AI (owner 2026-12-19: "so perfect that no one can find out it is AI"; `writer.ai_tells` warns)
 
 ThinkDeep's Greyhounds script passes all of these checks. Our Ramappa script failed two.

@@ -107,7 +107,7 @@
    "url": "https://archive.org/details/in.ernet.dli.2015.57069"
   },
   {
-   "title": "A Guide to the Elura Cave Temples (Nizam's Government, 1900), archive.org",
+   "title": "A Guide to the Elura Cave Temples (Hyderabad, 1900), archive.org",
    "url": "https://archive.org/details/in.ernet.dli.2015.102084"
   }
  ],
@@ -2318,7 +2318,7 @@
     "type": "document",
     "fact": {
      "title": "A Guide to the Elura Cave Temples (1900), Kailasa, east corridor",
-     "source": "A Guide to the Elura Cave Temples (Nizam's Government, 1900), archive.org",
+     "source": "A Guide to the Elura Cave Temples (Hyderabad, 1900), archive.org",
      "headline": "రక్తం పడకుండా గిన్నె",
      "paragraphs": [
       "Virabhadra, six-armed, with damru, trisula, and bowl to catch the blood of Ratnasura, for every drop of it that fell to the ground produced another demon like himself"
@@ -2615,7 +2615,7 @@
     "type": "document",
     "fact": {
      "title": "A Guide to the Elura Cave Temples (1900), Kailasa, north corridor",
-     "source": "A Guide to the Elura Cave Temples (Nizam's Government, 1900), archive.org",
+     "source": "A Guide to the Elura Cave Temples (Hyderabad, 1900), archive.org",
      "headline": "తొమ్మిది తలలు",
      "paragraphs": [
       "a kneeling figure of Ravana upholding the salunkha or altar on which is a linga, with nine of his heads, which he has already cut off, around it"
@@ -3444,7 +3444,7 @@
    ]
   },
   {
-   "narration": "రాష్ట్రకూటులు పోయాక కూడా... బహమనీ, నిజాంషాహీ సుల్తానులు తమ దర్బారుతో ఇక్కడికి వచ్చేవారని అంటారు.",
+   "narration": "రాష్ట్రకూటులు పోయాక కూడా... బహమనీ సుల్తానులు తమ దర్బారుతో ఇక్కడికి వచ్చేవారని అంటారు.",
    "narration_roman": "Raashtrakootulu poyaaka kooda... Bahamanee, Nizaamshaahee sulthaanulu thama dharbaarutho ikkadiki vachchevaarani antaaru.",
    "chapter": 6,
    "search": "Kailasa temple Ellora",
@@ -4296,12 +4296,12 @@
    ]
   },
   {
-   "claim": "Bahmani and Nizam Shahi rulers visited with their courts; Aurangzeb visited in the late 17th century.",
+   "claim": "Bahmani rulers visited with their courts; Aurangzeb visited in the late 17th century.",
    "status": "legend",
    "sources": [
     "https://theprint.in/pageturner/excerpt/kailasanatha-temples-rock-cut-glory-even-attracted-aurangzeb-gopurams-to-ravana-sculptures/1785402"
    ],
-   "quote": "These included various rulers of the Bahmani and Nizam Shahi dynasties, who visited the temples for recreational visits along with their courts; the Mughal emperor Aurangzeb Alamgir visited it in the late seventeenth century",
+   "quote": "the Mughal emperor Aurangzeb Alamgir visited it in the late seventeenth century",
    "beats": [
     127,
     128

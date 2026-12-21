@@ -32,7 +32,6 @@
   "Double statue",
   "Telugu documentary",
   "Hyderabad history",
-  "Nizam Hyderabad",
   "museum secrets Telugu",
   "Tipu Sultan ivory chair",
   "Mughal jade",
@@ -178,7 +177,7 @@
    "quote": "situated on the southern bank of the River Musi in the Darulshifa area of Hyderabad ( only a few minutes from the Char Minar)"
   },
   {
-   "claim": "Popularly called the world's largest one-man collection, it is really the collection of three generations of the Salar Jung family, prime ministers to the Nizams.",
+   "claim": "Popularly called the world's largest one-man collection, it is really the collection of three generations of the Salar Jung family, prime ministers of Hyderabad State.",
    "beats": [
     10,
     11,
@@ -194,7 +193,7 @@
    "quote": "His penchant for art manifested into a zeal for collecting, a tradition continued by the Salar Jung family for three generations."
   },
   {
-   "claim": "Salar Jung I (Mir Turab Ali Khan) got the title at 13, became prime minister at 24 under Nizam IV, modernized Hyderabad's administration, and died in 1883.",
+   "claim": "Salar Jung I (Mir Turab Ali Khan) got the title at 13, became prime minister at 24, modernized Hyderabad's administration, and died in 1883.",
    "beats": [
     13,
     14,
@@ -206,7 +205,7 @@
     "https://salarjungmuseum.in/history-of-sjm/",
     "https://artsandculture.google.com/story/tgUxSoU8YB1YLg"
    ],
-   "quote": "Nawab Mir Turab Ali Khan, Salar Jung I, was awarded the title of Salar Jung Bahadur at the age of 13 and was later appointed Prime Minister at the age of 24 by Nizam IV"
+   "quote": "Nawab Mir Turab Ali Khan, Salar Jung I, was awarded the title of Salar Jung Bahadur at the age of 13 and was later appointed Prime Minister at the age of 24"
   },
   {
    "claim": "Inspired by European royal mementos, Salar Jung I visited England in 1876 and ordered ceramics bearing his portraits; a Wedgwood huqqa base was made for him then.",
@@ -241,7 +240,7 @@
    "quote": "When he was 26 years old he died at Poona leaving behind a 24-day old infant, Abdul Qasim Mir Yousuf Ali Khan."
   },
   {
-   "claim": "Under the Nizam's patronage Salar Jung III received a sound education (great care was taken in his upbringing) and became a renowned art connoisseur.",
+   "claim": "Salar Jung III received a sound education and became a renowned art connoisseur.",
    "beats": [
     26
    ],
@@ -251,10 +250,10 @@
     "https://artsandculture.google.com/story/tgUxSoU8YB1YLg",
     "https://www.business-standard.com/article/current-affairs/salar-jung-museum-how-one-man-s-art-collection-became-a-national-treasure-119012000161_1.html"
    ],
-   "quote": "Under the patronage of the Nizam, he received a sound education. He also inherited a priceless collection of jewellery and innumerable objects of art and became a renowned art connoisseur."
+   "quote": "He also inherited a priceless collection of jewellery and innumerable objects of art and became a renowned art connoisseur."
   },
   {
-   "claim": "Nizam VII Mir Osman Ali Khan made Salar Jung III prime minister in 1912; he resigned in November 1914 on health grounds and devoted his life to collecting.",
+   "claim": "Salar Jung III became prime minister in 1912; he resigned in November 1914 on health grounds and devoted his life to collecting.",
    "beats": [
     27,
     28,
@@ -970,19 +969,19 @@
    ]
   },
   {
-   "narration": "ఆ కుటుంబం పేరు సాలార్ జంగ్. వాళ్ళు నిజాం నవాబులకు ప్రధాన మంత్రులు.",
-   "narration_roman": "Aa kutumbam peru Saalar Jung. Vaallu Nizam navaabulaku pradhaana manthrulu.",
+   "narration": "ఆ కుటుంబం పేరు సాలార్ జంగ్. మూడు తరాలు... హైదరాబాద్ రాజ్యానికి ప్రధాన మంత్రులు.",
+   "narration_roman": "Aa kutumbam peru Saalar Jung. Moodu tharaalu... Hyderabad raajyaaniki pradhaana manthrulu.",
    "chapter": 1,
    "search": "Salar Jung Museum Hyderabad",
    "visual_type": "ai_image",
-   "visual": "a Nizam-era durbar: a prime minister in a long coat bowing before an ornate royal seat, courtiers around",
+   "visual": "a 19th-century Hyderabad state office: a young prime minister in a long coat reading state papers at a carved desk, clerks around",
    "shots": [
     {
      "still": {
-      "subject": "a Nizam-era durbar: a prime minister in a long coat bowing before an ornate royal seat, courtiers around",
+      "subject": "a 19th-century Hyderabad state office: a young prime minister in a long coat reading state papers at a carved desk, clerks around",
       "moment": "the family's power",
       "people": "a Hyderabadi nobleman in a long black sherwani and a red Rumi cap, seen from behind or in silhouette, face not visible",
-      "setting": "a Hyderabad Nizam-era durbar hall of the 1880s-1910s: carved arches, chandeliers, nobles in long sherwanis and turbans",
+      "setting": "a Hyderabad state office hall of the 1880s-1910s: carved arches, chandeliers, nobles in long sherwanis and turbans",
       "weather": "still air indoors",
       "light": "warm golden lamp and chandelier light, deep shadows",
       "camera": "wide shot, 35 mm lens",
@@ -1015,7 +1014,7 @@
       "subject": "a 13-year-old boy in a brocade sherwani and turban receiving a title scroll in a durbar hall, seen from behind",
       "moment": "a title at thirteen",
       "people": "a 13-year-old Hyderabadi boy seen from behind, and nobles in sherwanis and turbans",
-      "setting": "a Hyderabad Nizam-era durbar hall of the 1880s-1910s: carved arches, chandeliers, nobles in long sherwanis and turbans",
+      "setting": "a Hyderabad state office hall of the 1880s-1910s: carved arches, chandeliers, nobles in long sherwanis and turbans",
       "weather": "still air indoors",
       "light": "warm golden lamp and chandelier light, deep shadows",
       "camera": "medium shot from behind the boy, 50 mm lens",
@@ -1028,8 +1027,8 @@
    ]
   },
   {
-   "narration": "ఇరవై నాలుగేళ్ళ వయసులో... నాలుగో నిజాం అతన్ని ప్రధాన మంత్రిని చేశాడు.",
-   "narration_roman": "Iravai naalugella vayasulo... naalugo Nizam athanni pradhaana manthrini chesaadu.",
+   "narration": "ఇరవై నాలుగేళ్ళ వయసుకే... అతను హైదరాబాద్ ప్రధాన మంత్రి అయ్యాడు.",
+   "narration_roman": "Iravai naalugella vayasuke... athanu Hyderabad pradhaana manthri ayyaadu.",
    "chapter": 1,
    "search": "Salar Jung I portrait",
    "visual_type": "ai_image",
@@ -1050,7 +1049,7 @@
       "subject": "an 1870s Hyderabad office of state: clerks at long desks with ledgers, a new telegraph machine, maps on the wall",
       "moment": "modernising Hyderabad",
       "people": "Hyderabadi clerks in the 1870s in white kurtas and turbans, seen from the side",
-      "setting": "a Hyderabad Nizam-era durbar hall of the 1880s-1910s: carved arches, chandeliers, nobles in long sherwanis and turbans",
+      "setting": "a Hyderabad state office hall of the 1880s-1910s: carved arches, chandeliers, nobles in long sherwanis and turbans",
       "weather": "still air indoors",
       "light": "warm golden lamp and chandelier light, deep shadows",
       "camera": "wide shot, 35 mm lens",
@@ -1256,7 +1255,7 @@
       "subject": "an empty carved prime minister's chair in a dim durbar hall, a black mourning cloth over it",
       "moment": "an empty seat",
       "people": "no people visible",
-      "setting": "a Hyderabad Nizam-era durbar hall of the 1880s-1910s: carved arches, chandeliers, nobles in long sherwanis and turbans",
+      "setting": "a Hyderabad state office hall of the 1880s-1910s: carved arches, chandeliers, nobles in long sherwanis and turbans",
       "weather": "still air indoors",
       "light": "warm golden lamp and chandelier light, deep shadows",
       "camera": "medium shot, 50 mm lens",
@@ -1285,7 +1284,7 @@
       "subject": "a young prime minister in a black sherwani taking an oath before the court, seen from behind",
       "moment": "a new prime minister",
       "people": "a Hyderabadi nobleman in a long black sherwani and a red Rumi cap, seen from behind or in silhouette, face not visible",
-      "setting": "a Hyderabad Nizam-era durbar hall of the 1880s-1910s: carved arches, chandeliers, nobles in long sherwanis and turbans",
+      "setting": "a Hyderabad state office hall of the 1880s-1910s: carved arches, chandeliers, nobles in long sherwanis and turbans",
       "weather": "still air indoors",
       "light": "warm golden lamp and chandelier light, deep shadows",
       "camera": "wide shot, 35 mm lens",
@@ -1406,8 +1405,8 @@
    ]
   },
   {
-   "narration": "నిజాం పోషణలో ఆ పిల్లాడికి మంచి చదువు అందింది. పెరిగి పెద్ద కళా నిపుణుడయ్యాడు.",
-   "narration_roman": "Nizam poshanalo aa pillaadiki manchi chadhuvu andhindhi. Perigi peddha kalaa nipunudayyaadu.",
+   "narration": "ఆ పిల్లాడికి మంచి చదువు అందింది. పెరిగి పెద్ద కళా నిపుణుడయ్యాడు.",
+   "narration_roman": "Aa pillaadiki manchi chadhuvu andhindhi. Perigi peddha kalaa nipunudayyaadu.",
    "chapter": 1,
    "search": "Salar Jung Museum Hyderabad",
    "visual_type": "ai_image",
@@ -1416,7 +1415,7 @@
     {
      "still": {
       "subject": "a palace schoolroom of the 1900s: a boy in a small sherwani reading at a carved desk beside a tutor, shelves of books and a few art objects",
-      "moment": "an education under the Nizam's patronage",
+      "moment": "a boy's education with tutors and books",
       "people": "a Hyderabadi boy of about 12 and an elderly tutor in a turban, both seen from behind",
       "setting": "Dewan Deodi, a grand 1930s Hyderabadi nobleman's palace in the Old City: Indo-Islamic arches, carved wooden balconies, crystal chandeliers, Persian carpets, glass cabinets crowded with art objects",
       "weather": "still air indoors",
@@ -1435,8 +1434,8 @@
    ]
   },
   {
-   "narration": "నైంటీన్ ట్వెల్వ్‌లో ఏడో నిజాం, మీర్ ఉస్మాన్ అలీ ఖాన్ అతన్ని ప్రధాన మంత్రిని చేశాడు.",
-   "narration_roman": "Nineteen twelve lo edo Nizam, Mir Osman Ali Khan athanni pradhaana manthrini chesaadu.",
+   "narration": "నైంటీన్ ట్వెల్వ్‌లో... అతను కూడా ప్రధాన మంత్రి అయ్యాడు.",
+   "narration_roman": "Nineteen twelve lo... athanu kooda pradhaana manthri ayyaadu.",
    "chapter": 1,
    "search": "Salar Jung Museum Hyderabad",
    "visual_type": "ai_image",
@@ -1447,7 +1446,7 @@
       "subject": "a 1912 durbar: a young prime minister in a black sherwani bowing in a grand hall, courtiers watching",
       "moment": "a new prime minister",
       "people": "a Hyderabadi nobleman in a long black sherwani and a red Rumi cap, seen from behind or in silhouette, face not visible",
-      "setting": "a Hyderabad Nizam-era durbar hall of the 1880s-1910s: carved arches, chandeliers, nobles in long sherwanis and turbans",
+      "setting": "a Hyderabad state office hall of the 1880s-1910s: carved arches, chandeliers, nobles in long sherwanis and turbans",
       "weather": "still air indoors",
       "light": "warm golden lamp and chandelier light, deep shadows",
       "camera": "wide shot, 35 mm lens",
@@ -1476,7 +1475,7 @@
       "subject": "a nobleman's hand setting down a seal of office and a sealed resignation letter on a desk",
       "moment": "walking away from power",
       "people": "a Hyderabadi nobleman in a long black sherwani and a red Rumi cap, seen from behind or in silhouette, face not visible",
-      "setting": "a Hyderabad Nizam-era durbar hall of the 1880s-1910s: carved arches, chandeliers, nobles in long sherwanis and turbans",
+      "setting": "a Hyderabad state office hall of the 1880s-1910s: carved arches, chandeliers, nobles in long sherwanis and turbans",
       "weather": "still air indoors",
       "light": "warm golden lamp and chandelier light, deep shadows",
       "camera": "close-up, 85 mm lens",

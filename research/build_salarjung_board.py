@@ -26,6 +26,12 @@ PROOF FIRST, every source opened in the writing session (2026-12-19):
 Map coordinates: python -m ytauto.geo (OpenStreetMap). Real photos: shot `search` only (contact sheets not checked in
 this session); AI shots never show a real person's face (the Salar Jungs appear only as silhouettes or from behind).
 """
+
+import sys as _sys
+if "--force-old" not in _sys.argv:  # owner 2026-12-21: never glorify the Nizams
+    raise SystemExit("STOP: this builder still has the Nizam parts. The board in boards/queue/ was hand-edited "
+                     "on 2026-12-21 to remove them (CLAUDE.md rule); edit that board, don't re-run this.")
+
 import json
 import sys
 from pathlib import Path

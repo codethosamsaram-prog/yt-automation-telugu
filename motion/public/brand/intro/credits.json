@@ -162,15 +162,6 @@
   "source": "https://commons.wikimedia.org/wiki/File:Jaipur_03-2016_02_Amber_Fort.jpg"
  },
  {
-  "src": "brand/intro/22_history.jpg",
-  "category": "history",
-  "provider": "wikimedia",
-  "file": "Taj Mahal, Agra, India edit2.jpg",
-  "author": "Yann; edited by King of Hearts",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit2.jpg"
- },
- {
   "src": "brand/intro/23_history.jpg",
   "category": "history",
   "provider": "wikimedia",
@@ -196,5 +187,14 @@
   "author": "Paulrudd",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Sikh_pilgrim_at_the_Golden_Temple_(Harmandir_Sahib)_in_Amritsar,_India.jpg"
+ },
+ {
+  "src": "brand/intro/31_history.jpg",
+  "category": "history",
+  "provider": "wikimedia",
+  "file": "Iconic Stone Chariot @ Vittala Temple, Hampi, Karnataka.jpg",
+  "author": "Ram Nagesh Thota",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Iconic_Stone_Chariot_@_Vittala_Temple,_Hampi,_Karnataka.jpg"
  }
 ]

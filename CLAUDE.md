@@ -304,6 +304,13 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   way Telugu YouTubers say them, written in Telugu script (మిసైల్, శాటిలైట్, నాసా). Talk to the viewer.
   **Sentences of 7–11 words**, zero filler, and dramatic punctuation for pauses: `...` before a reveal,
   `,` for breath, `?` for questions.
+- **Modern Telugu, not pure Telugu (owner 2026-12-21 "don't keep all words Telugu; use modern Telugu mixed with a few
+  English words, only if needed").** Write the way people in Hyderabad/Vijayawada talk today: Telugu sentences with the
+  odd English word that everyone actually says in English (ప్లాన్, సీక్రెట్, మిషన్, టెక్నాలజీ, సైంటిస్ట్స్,
+  రీసెర్చ్, ప్రూఫ్, టైమ్, రిస్క్, ఫైనల్‌గా, ఎగ్జాక్ట్‌గా, టోటల్‌గా, సింపుల్‌గా), written in Telugu script. Never a
+  pure-Telugu word nobody says any more (శాస్త్రవేత్తలు, ప్రణాళిక, సాంకేతికత, పరిశోధన, ప్రయోగం...). But FEW: about one
+  English word every 2-3 lines, only where it's the natural word; the sentence stays Telugu (no Tanglish, no whole
+  English phrases). `ytauto/writer.py` (OLD_WORDS) warns on the old words. research/SPOKEN_TELUGU.md rule 7.
 - **Sound like a person, not a textbook (owner 2026-12-19 "more perfect slang"): follow `research/SPOKEN_TELUGU.md`.**
   Measured vs ThinkDeep: our lines had `...` on 95% of beats (theirs ~0), 26 "అంటారు/చెబుతారు" hedges (theirs 2), no
   spoken punch phrases. So: `...` on at most 1 beat in 3 (reveals and turns only; `,` elsewhere), proven facts said
@@ -330,7 +337,7 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   - 0:00-0:05 (beat 0): a visual pattern interrupt that shows the EXACT mystery on the thumbnail. Make it a hero clip
     (`"video": true` on its first shot). No greeting, no channel name, no logo in the beats themselves.
   - **Before beat 0 (owner 2026-12-20 "show a glimpse of the video, then the intro, then the real video"):** the
-    renderer adds a 9 s opening automatically: a 5.5 s cold-open MONTAGE, the SAME channel intro in every video (owner 2026-12-21 "no glimpse of every video, one channel intro of our topics, space and news too": 28 cuts of the channel's topic pictures in motion/public/brand/intro, TEMPLES / SPACE / LEGENDS / NEWS slams then every topic, accelerating from 0.5 s to 2-frame flashes on a 120 BPM grid, zoom punches, shake, RGB split; `build.CHANNEL_MONTAGE`, `GLIMPSE_GRID`; credited in every description from brand/intro/credits.json), a 0.27 s black drop, and a 3.2 s channel STING (the TeluguHidden Knowledge emblem
+    renderer adds a 9 s opening automatically: a 5.5 s cold-open MONTAGE, the SAME channel intro in every video (owner 2026-12-21 "no glimpse of every video, one channel intro of our topics, space and news too": 28 cuts of the channel's topic pictures in motion/public/brand/intro, ARCHITECTURE / SPACE / LEGENDS / NEWS slams then every topic, accelerating from 0.5 s to 2-frame flashes on a 120 BPM grid, zoom punches, shake, RGB split; `build.CHANNEL_MONTAGE`, `GLIMPSE_GRID`; credited in every description from brand/intro/credits.json), a 0.27 s black drop, and a 3.2 s channel STING (the TeluguHidden Knowledge emblem
     slams in on a BRAAM with a shockwave, sparks and a light sweep; `motion/src/components/Intro.tsx`), all on the
     channel's own synthesised track (`motion/pipeline/intro_bgm.py` -> `public/brand/intro_bgm.wav`). Nothing to write for it; `"intro": false` on a
     board turns it off. Every timestamp (chapters, Shorts cuts, QA) shifts with it (`motion_engine._scene_starts`).

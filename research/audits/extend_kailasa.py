@@ -351,7 +351,7 @@ ADD = {
                        "thin black outlines, ochre and green, cracked plaster", label="అజంతా స్థాయి?")]), "paint"),
     ],
     93: [   # ch6: later visitors
-        (beat("రాష్ట్రకూటులు పోయాక కూడా... బహమనీ, నిజాంషాహీ సుల్తానులు తమ దర్బారుతో ఇక్కడికి వచ్చేవారని అంటారు.",
+        (beat("రాష్ట్రకూటులు పోయాక కూడా... బహమనీ సుల్తానులు తమ దర్బారుతో ఇక్కడికి వచ్చేవారని అంటారు.",
               "Raashtrakootulu poyaaka kooda... Bahamanee, Nizaamshaahee sulthaanulu thama dharbaarutho ikkadiki vachchevaarani antaaru.", 6,
               "a sultan's court party arriving at the temple court",
               [shot(TEMPLE, "a Deccan sultan's court party on horses and elephants arriving at the rim of the temple court",

@@ -455,6 +455,11 @@ PUNCH = ("అసలు కథ", "అడ్డం తిరిగ", "రివర
          "ఉత్త చేతుల", "చుక్కలు చూపి", "ముచ్చెమట", "తల పట్టుకు", "నోరెళ్లబెట్ట", "అడ్డంగా దొరికి", "కుప్పకూలి",
          "బూడిదై", "మామూలు విషయం కాదు", "దిమ్మతిరిగే", "కళ్లు తిరిగే", "ఒక్క దెబ్బతో", "బద్దలు", "తేల్చి చెప్ప",
          "పక్కా", "ఒక్క మాటలో", "ఊహించండి", "నమ్మలేకపోతున్నారా", "మీరైతే")
+# owner 2026-12-21: modern Telugu with a few English words where people say them in English (SPOKEN_TELUGU rule 7)
+OLD_WORDS = {"శాస్త్రవేత్త": "సైంటిస్ట్", "ప్రణాళిక": "ప్లాన్", "సాంకేతికత": "టెక్నాలజీ", "పరిశోధన": "రీసెర్చ్",
+             "ప్రయోగం": "ఎక్స్‌పెరిమెంట్", "సమాచారం": "డీటెయిల్స్", "ఖచ్చితంగా": "పక్కాగా / ఎగ్జాక్ట్‌గా",
+             "అంతరిక్ష నౌక": "స్పేస్‌క్రాఫ్ట్", "ఉపగ్రహం": "శాటిలైట్", "వార్తాపత్రిక": "న్యూస్‌పేపర్",
+             "కార్యకలాప": "ఆపరేషన్ / పని"}
 HEDGES = ("అంటారు", "చెబుతారు", "చెప్తారు", "అని అంటారు")
 
 
@@ -535,6 +540,10 @@ def spoken_problems(lines: list[str]) -> list[str]:
     found = [f"{w} -> {r}" for w, r in BOOKISH.items() if w in text]
     if found:
         out.append("bookish words, say them the spoken way: " + "; ".join(found))
+    old = [f"{w} -> {r}" for w, r in OLD_WORDS.items() if w in text]
+    if old:
+        out.append("old pure-Telugu words, say the modern (English) word people use: " + "; ".join(old)
+                   + " (research/SPOKEN_TELUGU.md rule 7; keep English words few)")
     punch = sum(1 for p in PUNCH if p in text)
     if len(lines) >= 40 and punch < 8:
         out.append(f"only {punch} spoken punch phrases: use 8-15 from research/SPOKEN_TELUGU.md rule 4")

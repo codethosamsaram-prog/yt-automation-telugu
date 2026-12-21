@@ -25,6 +25,12 @@ Forbes' own syndicated list (forbes.com.au). Rules kept:
 - 21st century (living person): public Forbes facts only, no AI likeness (shots show screens and rockets, no face).
 Real photos: Wikimedia contact sheets looked at in the session (Hagia Sophia, Angkor Wat, Odeon of Herodes Atticus).
 """
+
+import sys as _sys
+if "--force-old" not in _sys.argv:  # owner 2026-12-21: never glorify the Nizams
+    raise SystemExit("STOP: this builder still has the Nizam parts. The board in boards/queue/ was hand-edited "
+                     "on 2026-12-21 to remove them (CLAUDE.md rule); edit that board, don't re-run this.")
+
 import json
 import sys
 from pathlib import Path
