@@ -356,7 +356,7 @@ B("vow", "అదే రోజు ద్రోణుడు ఒక ఒట్టు
       P="a young Brahmin man in his 30s with a black beard", W=NIGHT, L=MOON, G=G_MYST),
 ], search="Drona painting")
 B("weapons", "తర్వాత తనకు తెలిసిన దివ్యాస్త్రాలన్నీ కొడుకుకు నేర్పాడు. కొడుకే ద్రోణుడి ప్రాణం.",
-  "Tharvaatha thanaku thelisina dhivyaasthraalannee kodukuku nerpaadu. Kodukeh Dhronudi praanam.", 1, [
+  "Tharvaatha thanaku thelisina dhivyaasthraalannee kodukuku nerpaadu. Koduke Dhronudi praanam.", 1, [
     S(f"{DRO} as an old teacher guiding the arms of {ASH} as a young man drawing a bow at an archery ground",
       "the father teaching every celestial weapon", "a target of straw far away, arrows in the grass, sunrise",
       "medium wide shot, 35 mm lens", P="an old Brahmin teacher and his young son", Sx="an ancient Indian "
@@ -1438,10 +1438,10 @@ board = {
 }
 
 board["shorts"] = [
-    {"from": K["milk_hook"], "to": K["droname"] - 1,
+    {"from": K["poor"], "to": K["droname"],
      "title": "పిండినీళ్ళనే పాలనుకున్న పిల్లాడు! | Ashwatthama's childhood"},
-    {"from": K["elephant"], "to": K["touched"], "title": "ఒక్క అర్ధసత్యం... ఏనుగు పేరు! | Ashwatthama is dead?"},
-    {"from": K["crows"], "to": K["sleeping"], "title": "గుడ్లగూబ నేర్పిన భయంకర పాఠం | The owl's lesson"},
+    {"from": K["plan"], "to": K["touched"], "title": "ఒక్క అర్ధసత్యం... ఏనుగు పేరు! | Ashwatthama is dead?"},
+    {"from": K["nosleep"], "to": K["redspot"], "title": "గుడ్లగూబ నేర్పిన భయంకర పాఠం | The owl's lesson"},
     {"from": K["curse3000"], "to": K["walk"], "title": "3000 ఏళ్ళ శాపం! | Krishna's curse on Ashwatthama"},
 ]
 
