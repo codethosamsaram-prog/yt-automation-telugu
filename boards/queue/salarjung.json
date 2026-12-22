@@ -4267,5 +4267,48 @@
    "to": 104,
    "title": "రాజు కానుక... నిజమేనా? | Tipu's ivory chairs"
   }
- ]
+ ],
+ "thumbnail_design": {
+  "subject": "close-up photograph of a white marble statue of a young bride, her face showing clearly through a thin see-through veil carved from the same stone, fine polished marble, one golden spotlight from the left, whole inside the frame with empty space above and on both sides, plain dark background",
+  "scene": "real photograph of a dark grand old Indian museum hall at night, tall arches, rows of glass cases, a large antique golden clock, one golden spotlight on an empty marble floor, wide angle",
+  "big": [
+   [
+    "STONE",
+    "white"
+   ],
+   [
+    " VEIL?",
+    "yellow"
+   ]
+  ],
+  "label": "రాతి ముసుగు ఎలా సాధ్యం?",
+  "tag": "SALAR JUNG  |  HYDERABAD",
+  "chips": [
+   [
+    "1863",
+    "CARVED IN MARBLE"
+   ],
+   [
+    "48,000",
+    "ART OBJECTS"
+   ]
+  ],
+  "glow": [
+   230,
+   200,
+   130
+  ],
+  "photos": [
+   {
+    "search": "Veiled Rebecca Salar Jung Museum",
+    "title_has": "Rebecca",
+    "caption": "REAL: VEILED REBECCA"
+   },
+   {
+    "search": "Salar Jung Museum",
+    "title_has": "Salar Jung Museum",
+    "caption": "REAL MUSEUM, HYDERABAD"
+   }
+  ]
+ }
 }

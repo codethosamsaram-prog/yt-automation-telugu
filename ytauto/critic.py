@@ -297,7 +297,7 @@ def vision(video: Path, props: dict, board: dict) -> tuple[dict, list[dict]]:
             m12 = {"pass": sc >= 8, "score": sc}
             if sc < 8:
                 gaps.append(_gap("T12", "high", f"thumbnail {sc}/10: " + "; ".join(t.get("problems", [])[:3]),
-                                 t.get("problems"), t.get("fix", ""), "ytauto/editor.py thumbnail(), CLAUDE.md rule 7"))
+                                 t.get("problems"), t.get("fix", ""), "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"))
     return {"T11": m11, "T12": m12}, gaps
 
 

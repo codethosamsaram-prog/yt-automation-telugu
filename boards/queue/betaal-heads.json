@@ -4261,5 +4261,44 @@
    "to": 126,
    "title": "రాజు జవాబు చెప్పలేని ప్రశ్న! | The riddle Vikram couldn't answer"
   }
- ]
+ ],
+ "thumbnail_design": {
+  "subject": "an ancient Indian vetala spirit, gaunt ash-grey corpse-like being with long matted white hair, glowing pale green eyes, a sly thin closed-mouth smile, cracked dry skin, old rudraksha beads, head and chest portrait facing the camera, cold green light from below, whole inside the frame with empty space above and on both sides, plain dark background",
+  "subject_style": "creature",
+  "scene": "real night photograph of an old Indian cremation ground by a river, one huge bare twisted tree against the moon, low mist, glowing embers, a small ancient stone Durga temple with one oil lamp in the distance, wide angle",
+  "big": [
+   [
+    "VIKRAM",
+    "white"
+   ],
+   [
+    " BETAAL",
+    "yellow"
+   ]
+  ],
+  "label": "తలలు మారాయి... భర్త ఎవరు?",
+  "tag": "1,000 YEAR OLD RIDDLE",
+  "chips": [
+   [
+    "2",
+    "HEADS SWAPPED"
+   ],
+   [
+    "25",
+    "TALES OF A VETALA"
+   ]
+  ],
+  "glow": [
+   120,
+   220,
+   140
+  ],
+  "photos": [
+   {
+    "search": "Durga Mahishasura sculpture",
+    "title_has": "Durga",
+    "caption": "GODDESS DURGA, STATUE"
+   }
+  ]
+ }
 }

@@ -199,6 +199,38 @@ class ThumbVariant(BaseModel):
     visual: str = Field(min_length=10, max_length=700)
 
 
+class ThumbPhoto(BaseModel):
+    search: str = Field(min_length=3, description="Archive search (python -m pipeline.archive).")
+    title_has: str = Field(min_length=3, description="Part of the chosen photo's exact title; no match = no card.")
+    caption: str = Field(min_length=3, max_length=24, description="ENGLISH, only what the photo really shows.")
+
+
+class ThumbDesign(BaseModel):
+    """The owner-approved thumbnail (2026-12-22, ytauto/thumb_v3.py)."""
+    subject: str = Field(min_length=60, max_length=900, description=(
+        "ONE huge close-up on the left (statue head, creature, skull, cobra, object), whole inside the frame with empty "
+        "space around it, plain dark background. No shocked human faces, never a real person's likeness."))
+    subject_style: Literal["photo", "creature", "figure"] = "photo"
+    scene: str = Field(min_length=60, max_length=900, description="The real place as a realistic photo, wide, open sky on the right.")
+    big: list[tuple[str, Literal["white", "yellow"]]] = Field(min_length=1, max_length=3, description=(
+        "The place's / hero's NAME in English, up to ~18 letters: [['KAILASA','white'],[' TEMPLE','yellow']]."))
+    label: str = Field(min_length=4, max_length=34, description="The curiosity question (Telugu, English words welcome), ends in ?")
+    tag: str = Field(default="", max_length=28, description="Yellow tag: place | century.")
+    chips: list[tuple[str, str]] = Field(min_length=1, max_length=2, description="[[number, 'WORDS']], each proven by `claims`.")
+    photos: list[ThumbPhoto] = Field(min_length=1, max_length=2, description="Real evidence photos.")
+    glow: tuple[int, int, int] = (130, 180, 215)
+
+    @model_validator(mode="after")
+    def _fits(self) -> "ThumbDesign":
+        if not self.label.rstrip().endswith("?"):
+            raise ValueError("label must be a question ending in '?'")
+        if sum(len(t) for t, _ in self.big) > 20:
+            raise ValueError("big: at most 20 letters in all")
+        if any(len(n) + len(t) > 28 for n, t in self.chips):
+            raise ValueError("chips: number + words at most 28 letters")
+        return self
+
+
 class Source(BaseModel):
     title: str
     url: str
@@ -266,6 +298,8 @@ class Storyboard(BaseModel):
         "The thumbnail's OWN AI image (not a video frame): the single most shocking moment, bright and saturated, "
         "subject huge in the upper two thirds, Indian faces showing shock/awe when people fit the story; if a pointer "
         "is used, say where the key detail sits (e.g. 'the glowing crack at the right-centre')."))
+    thumbnail_design: ThumbDesign | None = Field(default=None, description=(
+        "REQUIRED for every new board (owner 2026-12-22): the thumbnail. thumbnail_text/_visual are only the fallback."))
     thumbnail_pos: Literal["bottom", "top"] = Field(default="bottom", description="Where the text goes.")
     thumbnail_pointer: dict | None = Field(default=None, description=(
         "Optional red circle + arrow on the detail: {'x': 0-1, 'y': 0-1, 'r': 0.05-0.15} (fractions of the frame). "
@@ -672,6 +706,9 @@ if __name__ == "__main__":
         b = load(Path(args[0]), mins)
     except (ValueError, OSError, IndexError) as exc:
         print(f"INVALID: {exc}")
+        sys.exit(1)
+    if not b.get("thumbnail_design"):   # owner 2026-12-22; only here, so re-rendering an old board still works
+        print("INVALID: thumbnail_design is missing (CLAUDE.md rule 7: the owner-approved thumbnail)")
         sys.exit(1)
     print(f"OK: {len(b['beats'])} beats, {b['est_words']} words, visuals {b['visual_counts']}")
     for w in b["warnings"]:

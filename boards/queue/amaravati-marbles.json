@@ -4727,5 +4727,48 @@
    "to": 115,
    "title": "లండన్‌లో చెత్త కింద మన శిల్పాలు! | Under the Rubbish"
   }
- ]
+ ],
+ "thumbnail_design": {
+  "subject": "close-up photograph of an ancient greyish-white limestone Buddha statue head from Amaravati, calm closed eyes, tight curled hair, chipped nose, fine cracks, old dust in the carving, soft window light from the left, whole inside the frame with empty space above and on both sides, plain dark background",
+  "scene": "real photograph of a dark wet brick back yard in Victorian London at night, a large greyish-white carved ancient Indian limestone slab leaning against the wall, one gas lamp, fog, puddles, chimneys against a dim sky, wide angle",
+  "big": [
+   [
+    "AMARAVATI",
+    "yellow"
+   ],
+   [
+    " STONES",
+    "white"
+   ]
+  ],
+  "label": "LONDON కి ఎలా వెళ్ళాయి?",
+  "tag": "ANDHRA  |  2,000 YEARS OLD",
+  "chips": [
+   [
+    "120",
+    "SCULPTURES SHIPPED"
+   ],
+   [
+    "1859",
+    "MADRAS TO LONDON"
+   ]
+  ],
+  "glow": [
+   200,
+   190,
+   160
+  ],
+  "photos": [
+   {
+    "search": "Amaravati Marbles British Museum",
+    "title_has": "British Museum - Room 33",
+    "caption": "BRITISH MUSEUM, LONDON"
+   },
+   {
+    "search": "Amaravati stupa",
+    "title_has": "Partial Side View of Maha Stupa",
+    "caption": "AMARAVATI STUPA TODAY"
+   }
+  ]
+ }
 }

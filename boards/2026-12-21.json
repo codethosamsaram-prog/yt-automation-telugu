@@ -4307,5 +4307,49 @@
     128
    ]
   }
- ]
+ ],
+ "thumbnail_design": {
+  "subject": "an ancient menacing alien being, tall elongated bald skull with cracked bony plates and a ridge down the middle of the forehead, huge slanted glossy black eyes with glowing blue starry reflections inside, small pointed ears, tiny nose, thin closed mouth, long sinewy neck, bare shoulders and chest of twisted root-like tendons and bone, weathered grey-beige skin, facing the camera straight on, staring at the viewer, head and chest portrait, whole head inside the frame with empty space above and on both sides, cold teal light from the left and warm light from the right, plain dark background",
+  "subject_style": "creature",
+  "scene": "real photograph of the Kailasa temple at Ellora, Maharashtra, carved from one dark basalt cliff, at blue hour, a large metallic disc-shaped craft hanging low in the cloudy sky above the cliff, a faint green light beam with dust in the air, wet stone, real scale and perspective, wide angle from the cave court",
+  "big": [
+   [
+    "KAILASA",
+    "white"
+   ],
+   [
+    " TEMPLE",
+    "yellow"
+   ]
+  ],
+  "label": "ALIENS కట్టారా?",
+  "tag": "ELLORA  |  8TH CENTURY",
+  "chips": [
+   [
+    "2 LAKH",
+    "TONS OF ROCK CUT"
+   ],
+   [
+    "0",
+    "MISTAKES?"
+   ]
+  ],
+  "glow": [
+   110,
+   170,
+   220
+  ],
+  "photos": [
+   {
+    "search": "Kailasa temple Ellora",
+    "title_has": "Courtyard and Mahabharata Reliefs",
+    "caption": "REAL: ELLORA CAVE 16"
+   },
+   {
+    "search": "Kailasa temple Ellora elephant",
+    "title_has": "multiple elephants at base",
+    "caption": "REAL: STONE ELEPHANTS"
+   }
+  ]
+ }
 }

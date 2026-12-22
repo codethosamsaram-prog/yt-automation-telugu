@@ -15,7 +15,10 @@ So: background story scene (full frame) + a BIG close-up subject cut out (rembg)
 alien face, a skull: our "face" without a human avatar) + on the RIGHT 1-3 huge English words, a red label box with
 the Telugu question, an optional yellow tag; a red ring + arrow on the detail in the scene.
 
-    python -m ytauto.thumb_v3 samples --out thumbs_v3      # the owner's 3 samples (cloud only)
+APPROVED by the owner 2026-12-22 ("from future create this kind of interesting thumbnails"): main.py makes every video's
+thumbnail here from the board's `thumbnail_design` (schema: writer.ThumbDesign).
+
+    python -m ytauto.thumb_v3 samples --boards boards/queue/barbarika.json --out thumbs_v3      # cloud only
 """
 from __future__ import annotations
 
@@ -241,103 +244,86 @@ def render(base: Path, big: list[tuple[str, str]], label: str, tag: str, work: P
 ALIEN_STYLE = ("dark cinematic science-fiction creature portrait, highly detailed realistic skin and bone texture, "
                "film still, moody teal and amber light, sharp focus on the eyes, no text, no letters, no watermark, 16:9")
 
-SAMPLES = [
-    {"name": "1_kailasa_aliens",
-     "subject": "an ancient menacing alien being, tall elongated bald skull with cracked bony plates and a ridge down the "
-                "middle of the forehead, huge slanted glossy black eyes with glowing blue starry reflections inside, "
-                "small pointed ears, tiny nose, thin closed mouth, long sinewy neck, bare shoulders and chest of "
-                "twisted root-like tendons and bone, weathered grey-beige skin, facing the camera straight on, staring at the "
-                "viewer, head and chest portrait, whole head inside the frame with empty space above and on both "
-                "sides, cold teal light from the left and warm light from the right, plain dark background",
-     "subject_style": ALIEN_STYLE,
-     "bg": "real photograph of the Kailasa temple at Ellora, Maharashtra, carved from one dark basalt cliff, at blue "
-           "hour, a large metallic disc-shaped craft hanging low in the cloudy sky above the cliff, a faint green "
-           "light beam with dust in the air, wet stone, real scale and perspective, wide angle from the cave court",
-     "glow": (110, 170, 220), "ring_hint": "the light beam on the temple",
-     "big": [("KAILASA", "white"), (" TEMPLE", "yellow")], "label": "ALIENS కట్టారా?", "tag": "ELLORA  |  8TH CENTURY",
-     "photos": [("Kailasa temple Ellora", "REAL: ELLORA CAVE 16"), ("Kailasa temple Ellora elephant", "REAL: STONE ELEPHANTS")],
-     "chips": [("2 LAKH", "TONS OF ROCK CUT"), ("0", "MISTAKES?")]},
-    {"name": "2_aliens_among_us",
-     "subject": "an ancient menacing alien being, tall elongated bald skull with cracked bony plates and a ridge down the "
-                "middle of the forehead, huge slanted glossy black eyes with glowing blue starry reflections inside, "
-                "small pointed ears, tiny nose, thin closed mouth, long sinewy neck, bare shoulders and chest of "
-                "twisted root-like tendons and bone, weathered grey-beige skin, head turned slightly to the right, eyes on the "
-                "viewer, head and chest portrait, whole head inside the frame with empty space above and on both "
-                "sides, cold cyan light from below, plain dark background",
-     "subject_style": ALIEN_STYLE,
-     "bg": "real night photograph of a sleeping village in Andhra Pradesh, paddy fields with standing water, "
-           "coconut palms, small tiled-roof houses with all lights off, a huge dark triangular craft with three "
-           "dim white lights low over the fields, a soft bluish light on the water, stars, long exposure, tripod",
-     "glow": (100, 200, 200), "ring_hint": "the triangular craft",
-     "big": [("ALIENS", "yellow"), (" IN INDIA?", "white")], "label": "మనకు తెలియకుండా వస్తున్నారా?", "tag": "",
-     "photos": [("Giant Metrewave Radio Telescope", "GMRT, PUNE: LISTENING"), ("Bhimbetka rock shelters paintings", "BHIMBETKA ROCK ART")],
-     "chips": [("10,000", "YEAR OLD PAINTINGS"), ("30", "DISHES LISTENING")]},
-    {"name": "3_roopkund_skull",
-     "subject": "photograph of a real old human skull, weathered brown-yellow bone with cracks, a thin layer of frost "
-                "and ice crystals, front three-quarter view, cold daylight from the side, plain dark background",
-     "bg": "real photograph of Roopkund lake in Uttarakhand at 5,000 m, a small half-frozen glacial lake among "
-           "snowy Himalayan ridges, old bones and skulls among the grey rocks on the shore and under clear ice, "
-           "overcast storm sky, hail on the ground, cold light, wide angle",
-     "glow": (150, 180, 210), "ring_hint": "the bones on the shore",
-     "big": [("ROOPKUND", "yellow"), (" LAKE", "white")], "label": "300 SKELETONS ఎలా వచ్చాయి?", "tag": "5,000 METRES UP",
-     "photos": [("Human skeletons Roopkund", "BONES FOUND IN 1942"), ("Roopkund lake Uttarakhand", "ROOPKUND, UTTARAKHAND")],
-     "chips": [("1,200", "YEARS OLD"), ("1", "NIGHT?")]},
-    {**{}, "name": "4_kailasa_7wonders", "same_as": 0,
-     "big": [("KAILASA", "white"), (" > ", "yellow"), ("7 WONDERS?", "white")], "label": "ప్రపంచ వింతల కంటే గొప్పదా?",
-     "tag": "ONE ROCK  |  ELLORA"},
-]
+PHOTO_STYLE = (  # owner 2026-12-22 "create more realistic thumbnails": a real PHOTOGRAPH look, not digital art / CGI
+    "RAW photograph, shot on a full-frame camera with a 35mm lens at f/2.8, real location, natural light with "
+    "one strong real light source, true-to-life colours, realistic textures and imperfections, fine film "
+    "grain, documentary news photo, National Geographic style, NOT digital art, NOT illustration, NOT CGI, "
+    "NOT 3D render, NOT painting, no cartoon look, no oversaturation, no humans, no text, no letters, "
+    "no watermark, 16:9")
+FIGURE_STYLE = ("dark cinematic film still, one mythic figure, face hidden in deep shadow, realistic cloth, metal and skin "
+                "texture, moody teal and amber light, sharp focus, no text, no letters, no watermark, 16:9")
+STYLES = {"photo": PHOTO_STYLE, "creature": ALIEN_STYLE, "figure": FIGURE_STYLE}
 
 
-def samples(out: Path) -> None:
-    from . import editor
-    from . import scenes as ai_scenes
-    out.mkdir(parents=True, exist_ok=True)
-    work = out / "work"
-    work.mkdir(exist_ok=True)
-    # owner 2026-12-22 "create more realistic thumbnails": a real PHOTOGRAPH look, not digital art / CGI
-    style = ("RAW photograph, shot on a full-frame camera with a 35mm lens at f/2.8, real location, natural light with "
-             "one strong real light source, true-to-life colours, realistic textures and imperfections, fine film "
-             "grain, documentary news photo, National Geographic style, NOT digital art, NOT illustration, NOT CGI, "
-             "NOT 3D render, NOT painting, no cartoon look, no oversaturation, no humans, no text, no letters, "
-             "no watermark, 16:9")
-    made = []
-    for i, s in enumerate(SAMPLES):
-        if "same_as" in s:                              # a text variant on another sample's pictures
-            i, s = s["same_as"], {**SAMPLES[s["same_as"]], **{k: v for k, v in s.items() if k != "same_as"}}
-        errs: list[str] = []
-        bg = ai_scenes.shot(s["bg"], {}, seed=1700 + i, errors=errs, style=style)
-        sub = ai_scenes.shot(s["subject"], {}, seed=1800 + i, errors=errs, style=s.get("subject_style", style))
-        if not bg:
-            print(f"[v3] {s['name']}: no background image ({'; '.join(errs)[:200]})", flush=True)
-            continue
-        subject = None
-        if sub:
-            try:
-                subject = cutout(Path(sub["file"]))
-            except Exception as exc:  # noqa: BLE001
-                print(f"[v3] cut-out failed: {exc}", flush=True)
-        ring = None
+def _evidence(photos: list[dict]) -> tuple[list[tuple[Path, str]], list[dict]]:
+    """[{"search", "title_has", "caption"}] -> ([(file, caption)], credits). `title_has` names the exact photo: the
+    search order changes when a source is busy, and a caption on the wrong photo is a false claim. No match = no card."""
+    from . import settings
+    sys.path.insert(0, str(settings.ROOT / "motion"))
+    from pipeline import archive
+    cards, credits = [], []
+    for ph in photos[:2]:
         try:
-            ring = editor._auto_pointer(_grade(ImageOps.fit(_open(Path(bg["file"])), (W, H), Image.LANCZOS)), s["ring_hint"])
+            want = (ph.get("title_has") or "").lower()
+            for c in archive.search(ph["search"], n=8):
+                if want not in (c.get("title") or "").lower():
+                    continue
+                f = archive.full(c)
+                if not f:
+                    continue
+                cards.append((Path(f) if Path(f).is_absolute() else settings.ROOT / f, ph["caption"]))
+                credits.append({"provider": c["provider"], "ai": False, "file": c["title"], "license": c["license"],
+                                "author": c["author"], "source": c["source_url"]})
+                print(f"[v3] card '{ph['caption']}' <- {c['title'][:80]}", flush=True)
+                break
+            else:
+                print(f"[v3] no photo matching {want!r} for '{ph['search']}': card skipped", flush=True)
+        except Exception as exc:  # noqa: BLE001 - a card is a bonus
+            print(f"[v3] card '{ph.get('search')}' failed: {exc}", flush=True)
+    return cards, credits
+
+
+def make(design: dict, work: Path, out: Path, labels: list[tuple[str, Path]] = ()) -> list[dict]:
+    """A board's `thumbnail_design` -> the approved thumbnail at `out`; returns the real photos' credits.
+    labels = [(other question, other file)]: the 48 h swap candidates, same pictures with another question.
+    Raises RuntimeError when no AI image is available (the caller falls back to editor.thumbnail)."""
+    from . import scenes as ai_scenes
+    work.mkdir(parents=True, exist_ok=True)
+    errs: list[str] = []
+    bg = ai_scenes.shot(design["scene"], {}, seed=1700, errors=errs, style=PHOTO_STYLE)
+    sub = ai_scenes.shot(design["subject"], {}, seed=1800, errors=errs, style=STYLES[design.get("subject_style", "photo")])
+    if not bg or not sub:
+        raise RuntimeError(f"no AI image for the thumbnail ({'; '.join(errs)[:200]})")
+    subject = cutout(Path(sub["file"]))
+    if subject is None:
+        raise RuntimeError("the subject could not be cut out")
+    cards, credits = _evidence(design.get("photos") or [])
+    pl = plate(Path(bg["file"]), subject, tuple(design.get("glow") or (130, 180, 215)), None, work / "v3_plate.jpg",
+               cards=cards or None, chips=[tuple(c) for c in design.get("chips") or []])
+    big = [tuple(x) for x in design["big"]]
+    for label, dst in [(design["label"], out), *labels]:
+        render(pl, big, label, design.get("tag", ""), work, dst, compact=bool(cards))
+    print(f"[v3] {out.name}: {len(cards)} real photos, {out.stat().st_size // 1024} KB", flush=True)
+    return credits
+
+
+def samples(out: Path, boards: list[Path]) -> None:
+    """Try the thumbnails of real boards without rendering a video (cloud only)."""
+    out.mkdir(parents=True, exist_ok=True)
+    made = []
+    for b in boards:
+        board = json.loads(b.read_text(encoding="utf-8"))
+        if not board.get("thumbnail_design"):
+            print(f"[v3] {b.name}: no thumbnail_design", flush=True)
+            continue
+        try:
+            make(board["thumbnail_design"], out / "work" / b.stem, out / f"{b.stem}.jpg")
+            made.append(f"{b.stem}.jpg")
         except Exception as exc:  # noqa: BLE001
-            print(f"[v3] ring finder failed: {exc}", flush=True)
-        # the ring must be in the visible scene: not under the subject (left 45%) and not under the words (top right)
-        if ring and (ring["x"] < 0.47 or (ring["x"] > 0.5 and ring["y"] < 0.5)):
-            print(f"[v3] {s['name']}: ring {ring} hidden by the subject/text, dropped", flush=True)
-            ring = None
-        from .thumb_collage import _photos
-        cards = []                                      # one search per card, so a failed search never shifts captions
-        for q, cap in s.get("photos", []):
-            got = [f for f in _photos([q]) if f not in [c[0] for c in cards]]
-            if got:
-                cards.append((got[0], cap))
-        pl = plate(Path(bg["file"]), subject, s["glow"], ring, work / f"{s['name']}_plate.jpg",
-                   cards=cards or None, chips=s.get("chips"))
-        dst = out / f"{s['name']}.jpg"
-        render(pl, s["big"], s["label"], s["tag"], work, dst, compact=bool(cards))
-        made.append(dst.name)
-        print(f"[v3] {dst.name} {dst.stat().st_size // 1024} KB (subject {'yes' if subject is not None else 'NO'}, ring {ring})", flush=True)
+            print(f"[v3] {b.name} FAILED: {exc}", flush=True)
     (out / "made.json").write_text(json.dumps(made, indent=1), encoding="utf-8")
+    if not made:
+        raise SystemExit("no thumbnail was made")
 
 
 def main() -> int:
@@ -345,9 +331,10 @@ def main() -> int:
         sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["samples"])
+    ap.add_argument("--boards", nargs="+", type=Path, required=True)
     ap.add_argument("--out", type=Path, default=Path("thumbs_v3"))
     a = ap.parse_args()
-    samples(a.out)
+    samples(a.out, a.boards)
     return 0
 
 

@@ -54,6 +54,24 @@ def _thumb_image(board: dict, visual: str, seed: int, log) -> Path | None:
     return Path(got["file"]) if got else None
 
 
+def _design_thumbnail(board: dict, work: Path, dst: Path, log) -> tuple[list[Path], list[dict]] | None:
+    """The owner-approved design (2026-12-22, ytauto/thumb_v3.py) -> ([48 h swap variants], [photo credits]).
+    None = no design on the board, or it failed: the older thumbnail is made instead, so a video never waits for it."""
+    if not board.get("thumbnail_design"):
+        log.event("thumbnail", "warning: the board has no thumbnail_design; making the older style")
+        return None
+    from . import thumb_v3
+    labels = [(v["text"].replace("|", " "), settings.OUTPUT / f"thumb_{'bcd'[j]}.jpg")
+              for j, v in enumerate(board.get("thumbnail_variants") or [])]
+    try:
+        credits = thumb_v3.make(board["thumbnail_design"], work / "thumb_v3", dst, labels)
+    except Exception as exc:  # noqa: BLE001
+        log.event("thumbnail", f"warning: thumbnail_design failed ({type(exc).__name__}: {exc}); making the older style")
+        return None
+    log.event("thumbnail", f"owner-approved design, {len(credits)} real photos, {len(labels)} variants")
+    return [f for _, f in labels], credits
+
+
 def _thumb_variants(board: dict, base: Path, work: Path, log) -> list[Path]:
     """thumbnail_variants -> output/thumb_b.jpg, thumb_c.jpg (the 48 h swap candidates). Each gets its own AI image
     for its 'visual' when the image quota allows, else the main thumbnail's base image with the new text."""
@@ -120,11 +138,16 @@ def main() -> int:
             final = out / "final_video.mp4"
             info = motion_engine.render(board, work, final, log)
             credits = motion_engine.credits_for_publish(info)
-            thumb_base = _thumb_image(board, board["thumbnail_visual"], 400, log) or motion_engine.thumbnail_base(info, work)
-            thumb = editor.thumbnail(thumb_base, board["thumbnail_text"], work, out / "thumbnail.jpg", log,
-                                     pos=board.get("thumbnail_pos", "bottom"), pointer=board.get("thumbnail_pointer"),
-                                     badge=board.get("thumbnail_badge", ""), hint=board.get("thumbnail_visual", ""))
-            variants = _thumb_variants(board, thumb_base, work, log)
+            made = _design_thumbnail(board, work, out / "thumbnail.jpg", log)
+            if made:
+                thumb, variants = out / "thumbnail.jpg", made[0]
+                credits = made[1] + credits
+            else:
+                thumb_base = _thumb_image(board, board["thumbnail_visual"], 400, log) or motion_engine.thumbnail_base(info, work)
+                thumb = editor.thumbnail(thumb_base, board["thumbnail_text"], work, out / "thumbnail.jpg", log,
+                                         pos=board.get("thumbnail_pos", "bottom"), pointer=board.get("thumbnail_pointer"),
+                                         badge=board.get("thumbnail_badge", ""), hint=board.get("thumbnail_visual", ""))
+                variants = _thumb_variants(board, thumb_base, work, log)
             step = "verify"
             p = info["props"]
             expected = (motion_engine._scene_starts(p)[-1] + p["scenes"][-1]["durationInFrames"]) / p["fps"]

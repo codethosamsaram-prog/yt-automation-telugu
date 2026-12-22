@@ -4905,5 +4905,48 @@
    "to": 120,
    "title": "ఆ 14 మంది ఎవరు? | Who were the 14?"
   }
- ]
+ ],
+ "thumbnail_design": {
+  "subject": "photograph of a real old human skull, weathered brown-yellow bone with cracks, a thin layer of frost and ice crystals, front three-quarter view, cold daylight from the side, plain dark background",
+  "scene": "real photograph of Roopkund lake in Uttarakhand at 5,000 m, a small half-frozen glacial lake among snowy Himalayan ridges, old bones and skulls among the grey rocks on the shore and under clear ice, overcast storm sky, hail on the ground, cold light, wide angle",
+  "big": [
+   [
+    "ROOPKUND",
+    "yellow"
+   ],
+   [
+    " LAKE",
+    "white"
+   ]
+  ],
+  "label": "ఈ SKELETONS ఎలా వచ్చాయి?",
+  "tag": "5,000 METRES UP",
+  "chips": [
+   [
+    "1,000",
+    "YEARS APART"
+   ],
+   [
+    "38",
+    "SKELETONS DNA TESTED"
+   ]
+  ],
+  "glow": [
+   150,
+   180,
+   210
+  ],
+  "photos": [
+   {
+    "search": "Human skeletons Roopkund",
+    "title_has": "Human Skeletons in Roopkund",
+    "caption": "REAL BONES, ROOPKUND"
+   },
+   {
+    "search": "Roopkund lake Uttarakhand",
+    "title_has": "Roopkund",
+    "caption": "ROOPKUND, UTTARAKHAND"
+   }
+  ]
+ }
 }

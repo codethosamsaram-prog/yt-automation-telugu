@@ -4693,5 +4693,45 @@
    "to": 141,
    "title": "తెగిన తల చూసిన దేవుడు! | What Barbarika's head saw"
   }
- ]
+ ],
+ "thumbnail_design": {
+  "subject": "a giant young ancient Indian warrior with wild upright hair, face completely lost in deep shadow, bronze armour and a huge carved bow over his shoulder, one arrow tip glowing saffron red, head and chest portrait facing the camera, whole inside the frame with empty space above and on both sides, plain dark background",
+  "subject_style": "figure",
+  "scene": "real photograph of a vast dusty plain in north India at blood-red dusk seen from a rocky hilltop, thousands of tiny camp fires and war banners of two huge armies in the far distance, storm clouds, wide angle",
+  "big": [
+   [
+    "BARBARIKA",
+    "yellow"
+   ]
+  ],
+  "label": "కృష్ణుడే తల నరికాడా?",
+  "tag": "BHIMA'S GRANDSON",
+  "chips": [
+   [
+    "1",
+    "WARRIOR VS ALL"
+   ],
+   [
+    "18",
+    "DAYS THE HEAD WATCHED"
+   ]
+  ],
+  "glow": [
+   240,
+   140,
+   70
+  ],
+  "photos": [
+   {
+    "search": "Khatu Shyam temple",
+    "title_has": "Khatu Shyam Ji",
+    "caption": "KHATU SHYAM TEMPLE"
+   },
+   {
+    "search": "Kurukshetra Mahabharata painting",
+    "title_has": "Battle Scene at Kurukshetra",
+    "caption": "KURUKSHETRA, OLD ART"
+   }
+  ]
+ }
 }

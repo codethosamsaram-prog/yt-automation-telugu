@@ -190,7 +190,24 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
 5. **No captions on real photos.** No `label` on a real-photo shot, no `inset.label` (the renderer drops them anyway).
 6. **Every prompt detailed (10+ lines).** Write shots with structured `still` fields (and `clip` for video shots);
    `ytauto/prompts.py` expands them into the 11-line image prompt and 13-line motion prompt. See "Shot format" below.
-7. **SHOCKING thumbnail (owner 2026-12-18 "more shocking thumbnails, learn from the top ones"; study: `research/thumbs/`,
+7. **THUMBNAIL = `thumbnail_design`, the style the owner APPROVED (2026-12-22 "now they look fine, from future create this
+   kind of interesting thumbnails"; `ytauto/thumb_v3.py`, schema `ThumbDesign`). REQUIRED on every new board** (the
+   validator refuses a board without it). Copy the shape from `boards/2026-12-21.json` or any `boards/queue/*.json`:
+   - `subject`: ONE huge realistic close-up for the left side (creature, statue head, skull, cobra, veiled statue, the key
+     object), whole inside its frame, plain dark background. `subject_style`: `photo` | `creature` (aliens, spirits: bony
+     cracked skull, glowing eyes; copy the alien wording from the Kailasa board) | `figure` (a mythic hero, face lost in
+     shadow). If the question is about aliens, SHOW the alien. No shocked human faces/avatars, no real person's likeness.
+   - `scene`: the real place as a realistic photograph, wide, calm sky on the right (the words go there).
+   - `big`: the temple's/place's/hero's NAME in English, max 20 letters (`KAILASA TEMPLE`, `VAULT B`), one part yellow.
+   - `label`: the curiosity QUESTION in the red box, Telugu mixed with English, ends in `?` (`ALIENS కట్టారా?`).
+     Sensational questions are welcome, but a question only, never a false statement, and **the script must answer it**.
+   - `tag` (place | century), `chips` (2 x number + words; every number proven by `claims`), `photos` (2 REAL photos:
+     `search` + `title_has` = part of the exact title you saw in `python -m pipeline.archive` + an English `caption` that
+     says only what the photo shows).
+   `thumbnail_text`/`thumbnail_visual` stay required as the fallback when the image quota is out. `thumbnail_variants[].text`
+   become the other questions tried after 48 h on the same pictures (their `visual` is only used by the fallback).
+   Never use stock/watermarked pictures. Try one without rendering: `gh workflow run thumbsample.yml -f boards="<board>"`.
+   Older rule, now only the fallback: **SHOCKING thumbnail (owner 2026-12-18 "more shocking thumbnails, learn from the top ones"; study: `research/thumbs/`,
    `research/thumb_study.py`).** The renderer (`ytauto/editor.py thumbnail`) makes the thumbnail's OWN bright AI image from
    `thumbnail_visual` and draws the top channels' layout: a small white setup line + a HUGE red payoff line (white and black
    outline) across the bottom third. So write: `thumbnail_text` = `"<setup 1-3 words>|<payoff 1-3 words ending ?/!>"`

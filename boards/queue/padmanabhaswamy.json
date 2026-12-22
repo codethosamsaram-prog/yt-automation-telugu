@@ -4566,5 +4566,44 @@
    "to": 106,
    "title": "ఆ తలుపు ఎందుకు తెరవరు? | Why Vault B stays shut"
   }
- ]
+ ],
+ "thumbnail_design": {
+  "subject": "close-up photograph of a huge king cobra rearing up with its hood fully open, wet dark scales, sharp golden eyes on the viewer, mouth closed, one warm golden light from behind, whole inside the frame with empty space above and on both sides, plain dark background",
+  "scene": "real photograph of a massive ancient iron-bound vault door deep in a granite passage under a Kerala temple, two carved stone serpents across the door, thin blazing golden light leaking around its edges, burning oil lamps, dust in the air, wide angle",
+  "big": [
+   [
+    "VAULT B",
+    "yellow"
+   ]
+  ],
+  "label": "ఎందుకు తెరవరు?",
+  "tag": "PADMANABHASWAMY TEMPLE",
+  "chips": [
+   [
+    "6",
+    "TEMPLE VAULTS"
+   ],
+   [
+    "1",
+    "STILL UNOPENED"
+   ]
+  ],
+  "glow": [
+   240,
+   190,
+   90
+  ],
+  "photos": [
+   {
+    "search": "Padmanabhaswamy Temple gopuram",
+    "title_has": "Shri Padmanabhaswamy Temple in Tri",
+    "caption": "REAL TEMPLE, KERALA"
+   },
+   {
+    "search": "Padmanabhaswamy Temple",
+    "title_has": "Sree Padmanabhaswamy Temple night",
+    "caption": "THE TEMPLE AT NIGHT"
+   }
+  ]
+ }
 }

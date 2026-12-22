@@ -4327,5 +4327,48 @@
    "to": 99,
    "title": "బంగారంతో నిండిన గదులు... విజయనగరం! | Vijayanagara's gold"
   }
- ]
+ ],
+ "thumbnail_design": {
+  "subject": "close-up photograph of an ancient solid gold royal statue head of an unknown king with a tall jewelled crown, worn and scratched gold, empty dark eyes, deep shadows, one hard warm light from the left, whole inside the frame with empty space above and on both sides, plain dark background",
+  "scene": "real photograph of a dark ancient stone treasure vault filled with a mountain of old gold coins, open wooden chests, dust in one beam of light from a small high window, wide angle",
+  "big": [
+   [
+    "RICHEST",
+    "yellow"
+   ],
+   [
+    " EVER?",
+    "white"
+   ]
+  ],
+  "label": "అసలు కుబేరుడు ఎవరు?",
+  "tag": "1ST CENTURY TO NOW",
+  "chips": [
+   [
+    "1324",
+    "GOLD PRICE FELL"
+   ],
+   [
+    "1916",
+    "FIRST BILLIONAIRE"
+   ]
+  ],
+  "glow": [
+   240,
+   190,
+   80
+  ],
+  "photos": [
+   {
+    "search": "Roman gold coin aureus Augustus",
+    "title_has": "Gold aureus of Augustus",
+    "caption": "REAL: AUGUSTUS COIN"
+   },
+   {
+    "search": "Catalan Atlas Mansa Musa",
+    "title_has": "Catalan Atlas",
+    "caption": "OLD MAP: MANSA MUSA"
+   }
+  ]
+ }
 }

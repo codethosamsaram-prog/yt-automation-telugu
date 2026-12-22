@@ -4360,5 +4360,48 @@
     128
    ]
   }
- ]
+ ],
+ "thumbnail_design": {
+  "subject": "close-up photograph of a huge ancient carved stone war horse head from a 13th century Odisha temple, dark weathered khondalite stone with cracks and lichen, carved bridle, fierce open mouth, one hard blue side light, whole inside the frame with empty space above and on both sides, plain dark background",
+  "scene": "real photograph of the ruined Konark Sun Temple in Odisha on a stormy sea shore at night, huge carved stone chariot wheels on its base, an old wooden sailing ship tilting toward the beach, a faint blue glow above the temple top, dark clouds, wet sand, wide angle",
+  "big": [
+   [
+    "KONARK",
+    "white"
+   ],
+   [
+    " TEMPLE",
+    "yellow"
+   ]
+  ],
+  "label": "ఓడల్ని లాగేసిందా?",
+  "tag": "ODISHA  |  13TH CENTURY",
+  "chips": [
+   [
+    "24",
+    "GIANT STONE WHEELS"
+   ],
+   [
+    "0",
+    "PROOF OF A MAGNET?"
+   ]
+  ],
+  "glow": [
+   110,
+   170,
+   230
+  ],
+  "photos": [
+   {
+    "search": "Konark Sun Temple",
+    "title_has": "Wheel engraved in the 13th century",
+    "caption": "REAL: STONE WHEEL"
+   },
+   {
+    "search": "Konark Sun Temple",
+    "title_has": "Puri district, Odisha, India 3",
+    "caption": "REAL: KONARK TODAY"
+   }
+  ]
+ }
 }

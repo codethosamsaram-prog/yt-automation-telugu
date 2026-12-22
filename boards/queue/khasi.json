@@ -4782,5 +4782,48 @@
    "to": 122,
    "title": "ఆకాశం ఎందుకు దూరం అయింది? | Heaven's navel-string"
   }
- ]
+ ],
+ "thumbnail_design": {
+  "subject": "close-up photograph of one thick ancient rubber tree trunk with dozens of twisted aerial roots braided together like giant ropes, wet bark, bright green moss, water drops, soft jungle light, whole inside the frame with empty space above and on both sides, plain dark background",
+  "scene": "real photograph of a long living root bridge woven from tree roots across a turquoise river in a misty Meghalaya rainforest gorge, wet boulders, hanging vines, heavy monsoon mist, soft light, wide angle",
+  "big": [
+   [
+    "LIVING",
+    "yellow"
+   ],
+   [
+    " BRIDGE",
+    "white"
+   ]
+  ],
+  "label": "కట్టలేదు... పెరిగిందా?",
+  "tag": "KHASI HILLS  |  MEGHALAYA",
+  "chips": [
+   [
+    "50+",
+    "METRES LONG"
+   ],
+   [
+    "74",
+    "BRIDGES STUDIED"
+   ]
+  ],
+  "glow": [
+   140,
+   210,
+   150
+  ],
+  "photos": [
+   {
+    "search": "Living root bridge Meghalaya",
+    "title_has": "Living Root Bridge, Meghalaya",
+    "caption": "REAL BRIDGE, MEGHALAYA"
+   },
+   {
+    "search": "Living root bridge Nongriat double decker",
+    "title_has": "Double Decker Living Tree",
+    "caption": "REAL: DOUBLE DECKER"
+   }
+  ]
+ }
 }

@@ -4767,5 +4767,45 @@
    "to": 121,
    "title": "3000 ఏళ్ళ శాపం! | Krishna's curse on Ashwatthama"
   }
- ]
+ ],
+ "thumbnail_design": {
+  "subject": "a tall ancient Indian warrior in a torn dark hooded cloak and battered bronze armour, his face completely lost in black shadow, only a blazing blue-white wound glowing in the middle of his forehead, head and chest portrait facing the camera, whole inside the frame with empty space above and on both sides, plain dark background",
+  "subject_style": "figure",
+  "scene": "real night photograph of a ruined black stone hill fort in Madhya Pradesh, a broken arched gateway, wild grass, fresh flowers and one burning oil lamp on the old stone steps, moonlit mist, stars, wide angle, long exposure",
+  "big": [
+   [
+    "ASHWATTHAMA",
+    "yellow"
+   ]
+  ],
+  "label": "ఇంకా బతికే ఉన్నాడా?",
+  "tag": "MAHABHARATA CURSE",
+  "chips": [
+   [
+    "3,000",
+    "YEARS OF WANDERING"
+   ],
+   [
+    "1",
+    "GEM TAKEN"
+   ]
+  ],
+  "glow": [
+   110,
+   170,
+   240
+  ],
+  "photos": [
+   {
+    "search": "Asirgarh fort",
+    "title_has": "Asirgarh-Burhanpur-(Madhya Pradesh",
+    "caption": "REAL: ASIRGARH FORT"
+   },
+   {
+    "search": "Kurukshetra Mahabharata painting",
+    "title_has": "Battle Scene at Kurukshetra",
+    "caption": "KURUKSHETRA, OLD ART"
+   }
+  ]
+ }
 }
