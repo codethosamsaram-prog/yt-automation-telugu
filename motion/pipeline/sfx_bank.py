@@ -1,4 +1,4 @@
-"""Foley bank, synthesized (royalty-free): whoosh, whoosh_soft, paper_slide, shutter, ui_pop, marker, tick,
+"""Foley bank. Since 2026-12-22 the 10 committed wavs in motion/public/sfx are REAL recordings from wyzowl/sfx-kit (CC0, research/sfx_kit_import.py); the synth functions below only fill in a missing file. Originally synthesized (royalty-free): whoosh, whoosh_soft, paper_slide, shutter, ui_pop, marker, tick,
 tick_low, bass_hit. Written to motion/public/sfx/*.wav once; Remotion's timeline.ts places them."""
 
 from __future__ import annotations
