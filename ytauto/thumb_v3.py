@@ -124,7 +124,8 @@ def _chip(im: Image.Image, xy: tuple[int, int], text: str, num: str = "") -> Non
 
 
 def plate(bg: Path, subject: Image.Image | None, glow: tuple[int, int, int], ring: dict | None, out: Path,
-          cards: list[tuple[Path, str]] | None = None, chips: list[tuple[str, str]] | None = None) -> Path:
+          cards: list[tuple[Path, str]] | None = None, chips: list[tuple[str, str]] | None = None,
+          story: bool = False) -> Path:
     im = _vignette(_grade(ImageOps.fit(_open(bg), (W, H), Image.LANCZOS)), 0.25)
     # the text side (right) a little darker so the words pop; the scene stays visible
     shade = Image.new("L", (W, H), 0)
@@ -167,7 +168,7 @@ def plate(bg: Path, subject: Image.Image | None, glow: tuple[int, int, int], rin
         _arrow(ImageDraw.Draw(im), (sx, sy), tip, bend=0.3)
     if cards:                                          # 2 real evidence prints, bottom right, tilted apart
         ring = None
-        slots = [(640, 440, -4.0), (955, 452, 3.5)] if len(cards) > 1 else [(800, 440, -3.0)]
+        slots = [(640, 440, -4.0), (955, 452, 3.5)] if len(cards) > 1 else [(560, 470, -3.0) if story else (800, 440, -3.0)]
         for (photo, cap), (x, y, ang) in zip(cards, slots):
             c = _card(photo, 270, 172, cap, ang)
             im.alpha_composite(c, (x, y))
@@ -202,17 +203,17 @@ def _ev(body: str, size: int, cx: float, cy: float, bord: int, shadow: int, tilt
 
 
 def render(base: Path, big: list[tuple[str, str]], label: str, tag: str, work: Path, out: Path,
-           compact: bool = False) -> Path:
+           compact: bool = False, story: bool = False) -> Path:
     """Right side: the 1-3 BIG words (top), a red label box with the Telugu question under them, a yellow tag."""
     work.mkdir(parents=True, exist_ok=True)
     side_cx = W * 0.745                                # centre of the right half (the subject has the left)
     bb = _segs(big)
     x0, y0, x1, y1 = _ink(base, bb, 100, work)
-    bsize = int(100 * min(590 / max(x1 - x0, 1), (150 if compact else 210) / max(y1 - y0, 1)))
+    bsize = int(100 * min((500 if story else 590) / max(x1 - x0, 1), (150 if compact else 210) / max(y1 - y0, 1)))
     bx0, by0, bx1, by1 = _ink(base, bb, bsize, work)
     lb = _segs([(label, "white")])
     x0, y0, x1, y1 = _ink(base, lb, 100, work)
-    lsize = int(100 * min(540 / max(x1 - x0, 1), (54 if compact else 64) / max(y1 - y0, 1)))
+    lsize = int(100 * min((580 if story else 540) / max(x1 - x0, 1), (88 if story else 54 if compact else 64) / max(y1 - y0, 1)))
     lx0, ly0, lx1, ly1 = _ink(base, lb, lsize, work)
     b_off = ((bx0 + bx1) / 2 - 640, (by0 + by1) / 2 - 360)
     l_off = ((lx0 + lx1) / 2 - 640, (ly0 + ly1) / 2 - 360)
@@ -294,31 +295,34 @@ def _evidence(photos: list[dict]) -> tuple[list[tuple[Path, str]], list[dict]]:
     return cards, credits
 
 
-def make(design: dict, work: Path, out: Path, labels: list[tuple[str, Path]] = ()) -> list[dict]:
+def make(design: dict, work: Path, out: Path, labels: list[tuple[str, Path]] = (), scene_seed: int | None = None) -> list[dict]:
     """A board's `thumbnail_design` -> the approved thumbnail at `out`; returns the real photos' credits.
     labels = [(other question, other file)]: the 48 h swap candidates, same pictures with another question.
+    Optional design["layout"] = "story" (Konark, owner 2026-12-22): bigger question, smaller name, one card beside the
+    subject so the scene on the right stays open; design["scene_seed"] picks the scene.
     Raises RuntimeError when no AI image is available (the caller falls back to editor.thumbnail)."""
     from . import scenes as ai_scenes
     work.mkdir(parents=True, exist_ok=True)
     errs: list[str] = []
-    bg = ai_scenes.shot(design["scene"], {}, seed=1700, errors=errs, style=PHOTO_STYLE)
+    bg = ai_scenes.shot(design["scene"], {}, seed=scene_seed or design.get("scene_seed", 1700), errors=errs, style=PHOTO_STYLE)
     sub = ai_scenes.shot(design["subject"], {}, seed=1800, errors=errs, style=STYLES[design.get("subject_style", "photo")])
     if not bg or not sub:
         raise RuntimeError(f"no AI image for the thumbnail ({'; '.join(errs)[:200]})")
     subject = cutout(Path(sub["file"]))
     if subject is None:
         raise RuntimeError("the subject could not be cut out")
+    story = design.get("layout") == "story"
     cards, credits = _evidence(design.get("photos") or [])
     pl = plate(Path(bg["file"]), subject, tuple(design.get("glow") or (130, 180, 215)), None, work / "v3_plate.jpg",
-               cards=cards or None, chips=[tuple(c) for c in design.get("chips") or []])
+               cards=cards or None, chips=[tuple(c) for c in design.get("chips") or []], story=story)
     big = [tuple(x) for x in design["big"]]
     for label, dst in [(design["label"], out), *labels]:
-        render(pl, big, label, design.get("tag", ""), work, dst, compact=bool(cards))
+        render(pl, big, label, design.get("tag", ""), work, dst, compact=bool(cards), story=story)
     print(f"[v3] {out.name}: {len(cards)} real photos, {out.stat().st_size // 1024} KB", flush=True)
     return credits
 
 
-def samples(out: Path, boards: list[Path]) -> None:
+def samples(out: Path, boards: list[Path], seeds: list[int] = ()) -> None:
     """Try the thumbnails of real boards without rendering a video (cloud only)."""
     out.mkdir(parents=True, exist_ok=True)
     made = []
@@ -327,11 +331,13 @@ def samples(out: Path, boards: list[Path]) -> None:
         if not board.get("thumbnail_design"):
             print(f"[v3] {b.name}: no thumbnail_design", flush=True)
             continue
-        try:
-            make(board["thumbnail_design"], out / "work" / b.stem, out / f"{b.stem}.jpg")
-            made.append(f"{b.stem}.jpg")
-        except Exception as exc:  # noqa: BLE001
-            print(f"[v3] {b.name} FAILED: {exc}", flush=True)
+        for seed in seeds or [None]:                   # --seeds: the same design over several scenes, to pick from
+            name = f"{b.stem}_s{seed}" if seed else b.stem
+            try:
+                make(board["thumbnail_design"], out / "work" / name, out / f"{name}.jpg", scene_seed=seed)
+                made.append(f"{name}.jpg")
+            except Exception as exc:  # noqa: BLE001
+                print(f"[v3] {name} FAILED: {exc}", flush=True)
     (out / "made.json").write_text(json.dumps(made, indent=1), encoding="utf-8")
     if not made:
         raise SystemExit("no thumbnail was made")
@@ -344,8 +350,9 @@ def main() -> int:
     ap.add_argument("cmd", choices=["samples"])
     ap.add_argument("--boards", nargs="+", type=Path, required=True)
     ap.add_argument("--out", type=Path, default=Path("thumbs_v3"))
+    ap.add_argument("--seeds", nargs="*", type=int, default=[])
     a = ap.parse_args()
-    samples(a.out, a.boards)
+    samples(a.out, a.boards, a.seeds)
     return 0
 
 

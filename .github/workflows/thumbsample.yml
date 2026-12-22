@@ -7,6 +7,8 @@ on:
     inputs:
       kind: { description: "v3, v2 or collage", default: "v3" }
       boards: { description: "v3: board files, space separated", default: "boards/queue/barbarika.json" }
+      seeds: { description: "v3: scene seeds to try, space separated", default: "" }
+      email: { description: "email the samples (true/false)", default: "true" }
 jobs:
   sample:
     runs-on: ubuntu-latest
@@ -14,6 +16,7 @@ jobs:
     env:
       PYTHONIOENCODING: utf-8
       BOARDS: ${{ inputs.boards }}
+      SEEDS: ${{ inputs.seeds }}
       GMAIL_USER: ${{ secrets.GMAIL_USER }}
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
       NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
@@ -53,7 +56,7 @@ jobs:
       - run: |
           if [ "${{ inputs.kind }}" = "collage" ]; then python -m ytauto.thumb_collage samples --out thumbs_sample
           elif [ "${{ inputs.kind }}" = "v2" ]; then python -m ytauto.thumb_v2 samples --out thumbs_sample
-          else python -m ytauto.thumb_v3 samples --out thumbs_sample --boards $BOARDS; fi
+          else python -m ytauto.thumb_v3 samples --out thumbs_sample --boards $BOARDS --seeds $SEEDS; fi
       - uses: actions/cache/save@v4
         if: always()
         with:
@@ -63,6 +66,7 @@ jobs:
         if: always()
         with: { name: thumb-sample, path: "thumbs_sample/*.jpg", retention-days: 14 }
       - name: Email the samples
+        if: inputs.email != 'false'
         run: |
           python - <<'PY'
           from pathlib import Path

@@ -4363,7 +4363,7 @@
  ],
  "thumbnail_design": {
   "subject": "close-up photograph of the head and arched neck of a carved stone horse from the 13th century Konark Sun Temple in Odisha, natural horse anatomy, long noble face in three-quarter view, closed mouth, alert ears, flared nostrils, large calm eye, carved beaded bridle and a band of small stone bells around the neck, short carved mane, weathered brown-grey khondalite stone, fine chisel marks, a few thin cracks, sharp stone texture, one hard cool blue light from the left and a weak warm light from the right, one solid sculpture with clear clean edges, the whole head and ears inside the frame with empty space on every side, plain smooth black background with nothing else in it",
-  "scene": "real wide-angle photograph of the Konark Sun Temple in Odisha as a stone chariot on a sea shore at dusk before a storm, tall stepped pyramid roof of dark weathered stone, huge carved stone wheels along its base, carved bands of figures on the walls, a faint blue glow in the clouds above the temple top, an old wooden Indian sailing ship with torn sails leaning toward the shore on the right, rough grey waves, clean bare wet sand reflecting the sky, an empty untouched medieval beach, heavy dark clouds with open sky at the upper right, low camera, deep focus, temple in the middle of the frame",
+  "scene": "real wide-angle photograph at dusk before a storm: the Konark Sun Temple in Odisha, a tall stepped pyramid of dark weathered stone with huge carved stone wheels, standing in the centre of the frame in the middle distance, its top blazing with an intense bright electric-blue light, a strong glowing blue beam of light stretching from the temple top down to an old wooden Indian sailing ship, the whole ship visible from hull to masts in the lower right corner of the frame, tilting and dragged across rough waves toward the temple, torn sails, blue light on its deck, clean bare wet sand and sea in front reflecting the blue light, empty medieval shore, dark cloudy sky filling the upper right, low camera, deep focus",
   "big": [
    [
     "KONARK",
@@ -4382,8 +4382,8 @@
     "GIANT STONE WHEELS"
    ],
    [
-    "7",
-    "STONE HORSES"
+    "",
+    "MAGNET LEGEND"
    ]
   ],
   "glow": [
@@ -4396,12 +4396,8 @@
     "search": "Konark Sun Temple",
     "title_has": "Wheel engraved in the 13th century",
     "caption": "REAL: STONE WHEEL"
-   },
-   {
-    "search": "Konark Sun Temple",
-    "title_has": "Puri district, Odisha, India 3",
-    "caption": "REAL: KONARK TODAY"
    }
-  ]
+  ],
+  "layout": "story"
  }
 }
