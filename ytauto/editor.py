@@ -450,8 +450,9 @@ def _magnifier(im: Image.Image, cx: float, cy: float, r: float, text_top: bool) 
 
 def thumbnail(base: Path, text: str, work: Path, out: Path, log, cutout: bool = False, *,
               color: str = "red", pos: str = "bottom", pointer: dict | None = None, badge: str = "",
-              hint: str = "") -> Path:
-    """Owner 2026-12-18 "more shocking thumbnails", learned from the top Telugu deep-dive channels
+              hint: str = "", enhance: bool = True) -> Path:
+    """enhance=False: the plate is already graded (a collage from ytauto/thumb_collage.py).
+    Owner 2026-12-18 "more shocking thumbnails", learned from the top Telugu deep-dive channels
     (research/thumbs/FINDINGS.md, research/thumb_study.py): the WHOLE bright story scene (no cut-out, no dark side),
     a small white setup line + a HUGE red/yellow payoff line with a white and a black outline, an optional red circle
     + arrow on the detail (`pointer`: {"x", "y", "r"} as 0-1 fractions of the frame) and a small badge."""
@@ -462,6 +463,9 @@ def thumbnail(base: Path, text: str, work: Path, out: Path, log, cutout: bool = 
             im = _cutout_plate(src)
         except Exception as exc:  # noqa: BLE001
             log.event("thumbnail", f"cut-out failed ({type(exc).__name__}); full scene")
+    if im is None and not enhance:
+        from PIL import ImageOps
+        im = ImageOps.fit(src, (1280, 720), Image.LANCZOS)
     if im is None:
         from PIL import ImageOps, ImageStat
         im = ImageOps.fit(src, (1280, 720), Image.LANCZOS)          # cover-crop, never stretch

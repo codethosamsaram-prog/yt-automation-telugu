@@ -304,11 +304,11 @@ def portrait(cid: str, spec: str | dict, errors: list[str]) -> Path | None:
     return dst
 
 
-THUMB_STYLE = (  # owner 2026-12-18 "more shocking thumbnails": the top Telugu channels' look (research/thumbs/FINDINGS.md)
+THUMB_STYLE = (  # owner 2026-12-18 "more shocking thumbnails"; 2026-12-22 "remove the shocking avatars": NO people
     "eye-catching YouTube thumbnail art, hyper-detailed photorealistic digital painting, ultra vivid saturated colours, "
-    "bright dramatic light with glowing highlights, strong contrast, sharp focus everywhere, the shocking subject LARGE "
-    "in the UPPER HALF of the frame, the key detail and every face in the upper half, faces showing strong emotion "
-    "(shock, fear, awe) when people are in the scene, the lower third only floor or ground (big text goes there), "
+    "bright dramatic light with glowing highlights, strong contrast, sharp focus everywhere, the mysterious subject LARGE "
+    "in the UPPER TWO THIRDS of the frame with one clear glowing mystery detail, NO people, no faces, no human figures, "
+    "no characters, no avatars, the lower third only floor, ground or water (big text goes there), "
     "16:9, no text, no letters, no watermark, not dark, not blurry, not muddy")
 
 

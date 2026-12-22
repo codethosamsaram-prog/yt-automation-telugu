@@ -1,0 +1,57 @@
+# Owner 2026-12-22: sample COLLAGE thumbnails to judge (5 topics x 2 layouts), emailed. Uses ~5 free AI images.
+#   gh workflow run thumbsample.yml
+name: thumb-sample
+on: { workflow_dispatch: {} }
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PYTHONIOENCODING: utf-8
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      CF_BACKUP_1_ACCOUNT_ID: ${{ secrets.CF_BACKUP_1_ACCOUNT_ID }}
+      CF_BACKUP_1_API_TOKEN: ${{ secrets.CF_BACKUP_1_API_TOKEN }}
+      CF_BACKUP_2_ACCOUNT_ID: ${{ secrets.CF_BACKUP_2_ACCOUNT_ID }}
+      CF_BACKUP_2_API_TOKEN: ${{ secrets.CF_BACKUP_2_API_TOKEN }}
+      CF_BACKUP_3_ACCOUNT_ID: ${{ secrets.CF_BACKUP_3_ACCOUNT_ID }}
+      CF_BACKUP_3_API_TOKEN: ${{ secrets.CF_BACKUP_3_API_TOKEN }}
+      NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+      POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      FRIEND_1_HUGGING_KEY: ${{ secrets.FRIEND_1_HUGGING_KEY }}
+      FRIEND_2_HUGGING_KEY: ${{ secrets.FRIEND_2_HUGGING_KEY }}
+      FRIEND_3_HUGGING_KEY: ${{ secrets.FRIEND_3_HUGGING_KEY }}
+      FRIEND_4_HUGGING_KEY: ${{ secrets.FRIEND_4_HUGGING_KEY }}
+      FRIEND_5_HUGGING_KEY: ${{ secrets.FRIEND_5_HUGGING_KEY }}
+      FRIEND_6_HUGGING_KEY: ${{ secrets.FRIEND_6_HUGGING_KEY }}
+      FRIEND_7_HUGGING_KEY: ${{ secrets.FRIEND_7_HUGGING_KEY }}
+      FRIEND_8_HUGGING_KEY: ${{ secrets.FRIEND_8_HUGGING_KEY }}
+      FRIEND_9_HUGGING_KEY: ${{ secrets.FRIEND_9_HUGGING_KEY }}
+      FRIEND_10_HUGGING_KEY: ${{ secrets.FRIEND_10_HUGGING_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-extra > /dev/null
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - run: python -m ytauto.thumb_collage samples --out thumbs_sample
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: thumb-sample, path: "thumbs_sample/*.jpg", retention-days: 14 }
+      - name: Email the samples
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from ytauto import notify
+          files = sorted(Path("thumbs_sample").glob("*.jpg"))
+          notify.send("🖼️ New collage thumbnails: pick your favourite",
+              "<p>Two new layouts, no faces, the text ends in a curiosity question:</p>"
+              "<p><b>A_evidence</b>: big AI mystery scene + 2 real photos pinned like evidence + red arrow<br>"
+              "<b>B_triptych</b>: real photo | AI mystery scene | real photo</p>"
+              "<p>" + "<br>".join(f.stem for f in files) + "</p>"
+              "<p>Tell Claude which layout (A or B) and which ones you like.</p>", attach=files)
+          PY
