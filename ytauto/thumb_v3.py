@@ -26,7 +26,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps
 
-from .thumb_v2 import ASS_COL, H, RED, W, _arrow, _grade, _ink, _open, _render, _segs, _vignette
+from .thumb_v2 import ASS_COL, H, RED, W, _arrow, _ink, _open, _render, _segs, _vignette
 
 
 def cutout(src: Path) -> Image.Image | None:
@@ -41,6 +41,17 @@ def cutout(src: Path) -> Image.Image | None:
     if not box or not 0.06 <= area <= 0.85:
         return None
     return rgba.crop(box)
+
+
+def _grade(im: Image.Image) -> Image.Image:
+    """Light grade only: realistic photos must stay real (v2's +35% colour made everything look painted)."""
+    from PIL import ImageStat
+    lum = ImageStat.Stat(im.convert("L")).mean[0]
+    if lum < 95:
+        im = ImageEnhance.Brightness(im).enhance(min(1.3, 95 / max(lum, 40)))
+    im = ImageEnhance.Contrast(im).enhance(1.08)
+    im = ImageEnhance.Color(im).enhance(1.06)
+    return ImageEnhance.Sharpness(im).enhance(1.2)
 
 
 def _soft_edges(a: Image.Image, fade: int = 70) -> Image.Image:
@@ -64,7 +75,7 @@ def _soft_edges(a: Image.Image, fade: int = 70) -> Image.Image:
 
 
 def plate(bg: Path, subject: Image.Image | None, glow: tuple[int, int, int], ring: dict | None, out: Path) -> Path:
-    im = _vignette(_grade(ImageOps.fit(_open(bg), (W, H), Image.LANCZOS)), 0.35)
+    im = _vignette(_grade(ImageOps.fit(_open(bg), (W, H), Image.LANCZOS)), 0.25)
     # the text side (right) a little darker so the words pop; the scene stays visible
     shade = Image.new("L", (W, H), 0)
     ImageDraw.Draw(shade).rectangle([int(W * 0.5), 0, W, H], fill=70)
@@ -74,7 +85,7 @@ def plate(bg: Path, subject: Image.Image | None, glow: tuple[int, int, int], rin
     if subject is not None:
         sc = min(H * 0.98 / subject.height, W * 0.50 / subject.width)
         sub = subject.resize((max(1, round(subject.width * sc)), max(1, round(subject.height * sc))), Image.LANCZOS)
-        sub = ImageEnhance.Contrast(ImageEnhance.Sharpness(sub).enhance(1.4)).enhance(1.12)
+        sub = ImageEnhance.Contrast(ImageEnhance.Sharpness(sub).enhance(1.15)).enhance(1.05)
         a = _soft_edges(sub.getchannel("A"))
         sub.putalpha(a)
         pad = 50                                       # room for the glow, so it is never cut square
@@ -83,10 +94,10 @@ def plate(bg: Path, subject: Image.Image | None, glow: tuple[int, int, int], rin
         x, y = 10, H - sub.height
         sub_box = (x, y, x + sub.width, H)
         halo = Image.new("RGBA", big.size, (*glow, 255))
-        halo.putalpha(big.filter(ImageFilter.MaxFilter(25)).filter(ImageFilter.GaussianBlur(22)))
+        halo.putalpha(big.filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.GaussianBlur(30)).point(lambda v: v * 0.55))
         im.alpha_composite(halo, (x - pad, y - pad)) if x - pad >= 0 else im.paste(halo, (x - pad, y - pad), halo)
         rim = Image.new("RGBA", sub.size, (255, 255, 255, 255))
-        rim.putalpha(_soft_edges(a.filter(ImageFilter.MaxFilter(7))))
+        rim.putalpha(_soft_edges(a.filter(ImageFilter.MaxFilter(3))).point(lambda v: v * 0.5))
         im.alpha_composite(rim, (x, y))
         im.alpha_composite(sub, (x, y))
     if ring:                                           # the ring must sit on open scene: not on the subject or words
@@ -174,28 +185,30 @@ def render(base: Path, big: list[tuple[str, str]], label: str, tag: str, work: P
 
 SAMPLES = [
     {"name": "1_kailasa_aliens",
-     "subject": "extreme close-up portrait of a calm grey alien with a large smooth head and huge glossy black almond "
-                "eyes, looking slightly to the right with a curious, intelligent expression, soft blue rim light, "
-                "head and shoulders only, isolated on a plain dark background",
-     "bg": "the giant Kailasa temple of Ellora carved out of one black basalt cliff at dusk, a huge glowing alien "
-           "mothership hovering in the purple sky above it with a bright green beam cutting into the rock, sparks and "
-           "dust where the beam touches the temple",
-     "glow": (90, 200, 255), "ring_hint": "the point where the beam touches the temple",
+     "subject": "close-up photograph of a realistic grey alien made like a museum-grade silicone sculpture, wet "
+                "wrinkled skin with pores and veins, large dark almond eyes with real reflections, calm curious look "
+                "to the right, head and shoulders, lit by one soft blue window light, plain dark grey background",
+     "bg": "real photograph of the Kailasa temple at Ellora, Maharashtra, carved from one dark basalt cliff, at blue "
+           "hour, a large metallic disc-shaped craft hanging low in the cloudy sky above the cliff, a faint green "
+           "light beam with dust in the air, wet stone, real scale and perspective, wide angle from the cave court",
+     "glow": (110, 170, 220), "ring_hint": "the light beam on the temple",
      "big": [("ALIENS", "yellow"), ("?", "white")], "label": "ఈ గుడిని చెక్కారా", "tag": "8TH CENTURY"},
     {"name": "2_aliens_among_us",
-     "subject": "close-up of a calm grey alien face with huge black almond eyes peeking from the left edge, half of "
-                "the face visible, a soft cyan glow on its skin, isolated on a plain dark background",
-     "bg": "night over a sleeping Indian village with paddy fields, coconut palms and tiled-roof houses with all lights "
-           "off, a huge black triangular UFO with three white lights hovering low over the fields, a blue beam onto "
-           "the flooded paddy, milky way overhead",
-     "glow": (90, 255, 200), "ring_hint": "the triangular UFO",
+     "subject": "close-up photograph of a realistic grey alien made like a museum-grade silicone sculpture, half "
+                "of its face seen from the left edge, real skin texture with pores, large dark eyes reflecting a "
+                "cold light, lit by one hard cyan light from below, plain dark background",
+     "bg": "real night photograph of a sleeping village in Andhra Pradesh, paddy fields with standing water, "
+           "coconut palms, small tiled-roof houses with all lights off, a huge dark triangular craft with three "
+           "dim white lights low over the fields, a soft bluish light on the water, stars, long exposure, tripod",
+     "glow": (100, 200, 200), "ring_hint": "the triangular craft",
      "big": [("ALIENS", "yellow"), (" HERE", "white"), ("?", "white")], "label": "మనకు తెలియకుండానే", "tag": ""},
     {"name": "3_roopkund_skull",
-     "subject": "a single ancient human skull covered in frost and ice crystals, front three-quarter view, dramatic "
-                "cold blue light, isolated on a plain dark background",
-     "bg": "a small frozen Himalayan lake high among snowy peaks, ancient bones scattered on the rocky shore and under "
-           "the clear blue ice, a violent storm with huge round hailstones falling, lightning in dark clouds",
-     "glow": (140, 200, 255), "ring_hint": "the bones under the ice",
+     "subject": "photograph of a real old human skull, weathered brown-yellow bone with cracks, a thin layer of frost "
+                "and ice crystals, front three-quarter view, cold daylight from the side, plain dark background",
+     "bg": "real photograph of Roopkund lake in Uttarakhand at 5,000 m, a small half-frozen glacial lake among "
+           "snowy Himalayan ridges, old bones and skulls among the grey rocks on the shore and under clear ice, "
+           "overcast storm sky, hail on the ground, cold light, wide angle",
+     "glow": (150, 180, 210), "ring_hint": "the bones on the shore",
      "big": [("300", "yellow"), (" SKELETONS", "white")], "label": "ఎలా చనిపోయారు?", "tag": "5,000 METRES UP"},
 ]
 
@@ -206,13 +219,17 @@ def samples(out: Path) -> None:
     out.mkdir(parents=True, exist_ok=True)
     work = out / "work"
     work.mkdir(exist_ok=True)
-    style = ("eye-catching YouTube thumbnail art, hyper-detailed photorealistic digital painting, vivid saturated "
-             "colours, dramatic light, strong contrast, sharp focus, no humans, no text, no letters, no watermark, 16:9")
+    # owner 2026-12-22 "create more realistic thumbnails": a real PHOTOGRAPH look, not digital art / CGI
+    style = ("RAW photograph, shot on a full-frame camera with a 35mm lens at f/2.8, real location, natural light with "
+             "one strong real light source, true-to-life colours, realistic textures and imperfections, fine film "
+             "grain, documentary news photo, National Geographic style, NOT digital art, NOT illustration, NOT CGI, "
+             "NOT 3D render, NOT painting, no cartoon look, no oversaturation, no humans, no text, no letters, "
+             "no watermark, 16:9")
     made = []
     for i, s in enumerate(SAMPLES):
         errs: list[str] = []
-        bg = ai_scenes.shot(s["bg"], {}, seed=1500 + i, errors=errs, style=style)
-        sub = ai_scenes.shot(s["subject"], {}, seed=1600 + i, errors=errs, style=style)
+        bg = ai_scenes.shot(s["bg"], {}, seed=1700 + i, errors=errs, style=style)
+        sub = ai_scenes.shot(s["subject"], {}, seed=1800 + i, errors=errs, style=style)
         if not bg:
             print(f"[v3] {s['name']}: no background image ({'; '.join(errs)[:200]})", flush=True)
             continue
