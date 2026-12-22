@@ -27,6 +27,11 @@ W, H = 1280, 720
 RED = (229, 9, 20)
 
 
+def _open(p: Path) -> Image.Image:
+    """Photo upright (phone/camera EXIF rotation applied: a Lepakshi print came out sideways, 2026-12-22)."""
+    return ImageOps.exif_transpose(Image.open(p)).convert("RGB")
+
+
 def _grade(im: Image.Image, colour: float = 1.4) -> Image.Image:
     lum = ImageStat.Stat(im.convert("L")).mean[0]
     if lum < 115:
@@ -70,17 +75,17 @@ def _arrow(d: ImageDraw.ImageDraw, a: tuple[float, float], b: tuple[float, float
 
 
 def evidence(hero: Path, photos: list[Path], out: Path) -> Path:
-    bg = _grade(ImageOps.fit(Image.open(hero).convert("RGB"), (W, H), Image.LANCZOS)).convert("RGBA")
+    bg = _grade(ImageOps.fit(_open(hero), (W, H), Image.LANCZOS)).convert("RGBA")
     spots = [((28, 26), -5.0), ((W - 400, 40), 4.0)]          # top-left and top-right; the text keeps the bottom
     targets = []
     for (xy, ang), ph in zip(spots, photos[:2]):
-        card = _print(Image.open(ph).convert("RGB"), 330, 220, ang)
+        card = _print(_open(ph), 330, 220, ang)
         bg.alpha_composite(card, xy)
         targets.append((xy[0] + card.width / 2, xy[1] + card.height - 40))
     d = ImageDraw.Draw(bg)
     if targets:                                                # from the first print toward the mystery in the middle
         sx, sy = targets[0]
-        _arrow(d, (sx + 60, sy), (W * 0.47, H * 0.40))
+        _arrow(d, (sx + 40, sy - 20), (W * 0.45, H * 0.24), bend=-0.3)
     bg.convert("RGB").save(out, quality=95)
     return out
 
@@ -96,7 +101,7 @@ def triptych(hero: Path, photos: list[Path], out: Path) -> Path:
     for poly, src, colour, box in ((left, photos[0], 1.15, (0, 0, 370, H)), (right, photos[1], 1.15, (930, 0, W, H)),
                                    (mid, hero, 1.4, (300, 0, 1000, H))):
         bw, bh = box[2] - box[0], box[3] - box[1]
-        pic = _grade(ImageOps.fit(Image.open(src).convert("RGB"), (bw, bh), Image.LANCZOS), colour)
+        pic = _grade(ImageOps.fit(_open(src), (bw, bh), Image.LANCZOS), colour)
         layer = Image.new("RGB", (W, H))
         layer.paste(pic, box[:2])
         mask = Image.new("L", (W, H), 0)
@@ -141,12 +146,15 @@ SAMPLES = [
 def _photos(queries: list[str]) -> list[Path]:
     sys.path.insert(0, str(settings.ROOT / "motion"))
     from pipeline import archive  # noqa: E402
-    got = []
+    got, seen = [], set()
     for q in queries:
         try:
             for c in archive.search(q, n=8)[:6]:
+                if archive.key(c) in seen or c.get("title") in seen:
+                    continue
                 f = archive.full(c)
                 if f:
+                    seen |= {archive.key(c), c.get("title")}
                     got.append(Path(f) if Path(f).is_absolute() else settings.ROOT / f)
                     print(f"[collage] '{q}' -> {c.get('title', '')[:70]}", flush=True)
                     break
@@ -178,7 +186,8 @@ def samples(out: Path) -> None:
             plate = work / f"{s['name']}_{layout}_plate.jpg"
             fn(hero, photos, plate)
             dst = out / f"{s['name']}_{layout}.jpg"
-            editor.thumbnail(plate, s["text"], work, dst, log, color=("red", "yellow")[i % 2], enhance=False)
+            editor.thumbnail(plate, s["text"], work, dst, log, color=("red", "yellow")[i % 2], enhance=False,
+                             text_h=135, setup_ratio=0.55)
             made.append(dst.name)
     (out / "made.json").write_text(json.dumps(made, indent=1), encoding="utf-8")
     print(f"[collage] {len(made)} thumbnails in {out}", flush=True)

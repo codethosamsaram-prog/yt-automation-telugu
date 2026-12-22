@@ -450,8 +450,10 @@ def _magnifier(im: Image.Image, cx: float, cy: float, r: float, text_top: bool) 
 
 def thumbnail(base: Path, text: str, work: Path, out: Path, log, cutout: bool = False, *,
               color: str = "red", pos: str = "bottom", pointer: dict | None = None, badge: str = "",
-              hint: str = "", enhance: bool = True) -> Path:
-    """enhance=False: the plate is already graded (a collage from ytauto/thumb_collage.py).
+              hint: str = "", enhance: bool = True, text_h: int = 190, setup_ratio: float = 0.66) -> Path:
+    """enhance=False: the plate is already graded (a collage from ytauto/thumb_collage.py). text_h = max ink height of
+    the payoff line in px, setup_ratio = setup line height / payoff height (collages use smaller text so the
+    mystery in the picture stays visible, owner sample review 2026-12-22).
     Owner 2026-12-18 "more shocking thumbnails", learned from the top Telugu deep-dive channels
     (research/thumbs/FINDINGS.md, research/thumb_study.py): the WHOLE bright story scene (no cut-out, no dark side),
     a small white setup line + a HUGE red/yellow payoff line with a white and a black outline, an optional red circle
@@ -557,13 +559,13 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
     # payoff: as wide as fits (<= 92% of the frame) but at most ~30% of the height; setup ~45% of that height
     w0, h0 = measure(payoff, 100)
-    big = int(100 * min(1180 / max(w0, 1), 190 / max(h0, 1))) if w0 else 150
+    big = int(100 * min(1180 / max(w0, 1), text_h / max(h0, 1))) if w0 else 150
     small = 0
     if setup:
         w1, h1 = measure(setup, 100)
         # owner 2026-12-19 "text visible to all": the setup line is ~2/3 of the payoff's height (was 1/2), on a
         # solid black strip, so it reads at phone size (a thumbnail shows ~250 px wide) over any picture
-        small = int(100 * min(1060 / max(w1, 1), 0.66 * h0 * big / 100 / max(h1, 1))) if w1 else 80
+        small = int(100 * min(1060 / max(w1, 1), setup_ratio * h0 * big / 100 / max(h1, 1))) if w1 else 80
     hb = h0 * big / 100
 
     def ink(txt: str, size: int, y: int) -> tuple[int, int]:
