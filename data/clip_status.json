@@ -1,6 +1,13 @@
 {
  "ready_pct": 60.0,
  "boards": {
+  "boards/queue/amaravati-marbles.json": {
+   "board_id": "amaravati-marbles",
+   "done": 0,
+   "total": 9,
+   "pct": 0,
+   "ready": false
+  },
   "boards/queue/ashwatthama.json": {
    "board_id": "ashwatthama",
    "done": 0,
