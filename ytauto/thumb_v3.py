@@ -1,0 +1,221 @@
+"""Thumbnail v3 (owner 2026-12-22: "study the latest research, internet, GitHub and the top channels getting millions
+of views, and do it properly"). Evidence (research/thumbs/FINDINGS.md "v3"):
+
+* vidIQ Research, 500 breakout thumbnails (June 2026): a face in 69% (80% of the top 50) but an EXAGGERATED face in
+  only 5%; most use 3 words or fewer; the most common top-50 layout = one subject filling ~1/3 of the frame + a short
+  bold hook; avoid YouTube's own red/white/black as the main colours; bright subject on a darker background.
+* YTShorts-92K (arXiv 2611.13002): thumbnail features correlate only weakly with views: topic/title decide, the
+  thumbnail must just be clear.
+* Top-16 sheets of Dhruv Rathee (median 13M), Nitish Rajput (8M), Johnny Harris (3.6M), MagnatesMedia (0.76M),
+  ThinkDeep, VR Raja Facts (research/thumbs/*_top.jpg): 1-3 BIG English words + a small coloured label box
+  (Dhruv: "NORTH KOREA" + red "EXPOSED"); ONE huge close-up subject on one side (his alien video = a giant calm alien
+  face); a red circle + arrow on a tiny detail; small year/number tags (Nitish: "1528 | 2024").
+
+So: background story scene (full frame) + a BIG close-up subject cut out (rembg) on the LEFT with a rim glow (a calm
+alien face, a skull: our "face" without a human avatar) + on the RIGHT 1-3 huge English words, a red label box with
+the Telugu question, an optional yellow tag; a red ring + arrow on the detail in the scene.
+
+    python -m ytauto.thumb_v3 samples --out thumbs_v3      # the owner's 3 samples (cloud only)
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps
+
+from .thumb_v2 import ASS_COL, H, RED, W, _arrow, _grade, _ink, _open, _render, _segs, _vignette
+
+
+def cutout(src: Path) -> Image.Image | None:
+    """The close-up subject without its background (RGBA, cropped to the subject); None if the mask looks wrong."""
+    from rembg import new_session, remove
+    im = _open(src)
+    rgba = remove(im, session=new_session("isnet-general-use"))
+    a = rgba.getchannel("A")
+    box = a.point(lambda v: 255 if v > 100 else 0).getbbox()
+    area = sum(a.point(lambda v: 1 if v > 100 else 0).getdata()) / (im.width * im.height)
+    print(f"[v3] cut-out area {area:.2f}", flush=True)
+    if not box or not 0.06 <= area <= 0.85:
+        return None
+    return rgba.crop(box)
+
+
+def plate(bg: Path, subject: Image.Image | None, glow: tuple[int, int, int], ring: dict | None, out: Path) -> Path:
+    im = _vignette(_grade(ImageOps.fit(_open(bg), (W, H), Image.LANCZOS)), 0.35)
+    # the text side (right) a little darker so the words pop; the scene stays visible
+    shade = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(shade).rectangle([int(W * 0.5), 0, W, H], fill=70)
+    im = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), im, shade.filter(ImageFilter.GaussianBlur(120)))
+    im = im.convert("RGBA")
+    d = ImageDraw.Draw(im)
+    if ring:
+        cx, cy, r = ring["x"] * W, ring["y"] * H, max(ring.get("r", 0.07), 0.055) * H
+        for width, col in ((15, "white"), (9, RED)):
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=col, width=width)
+    if subject is not None:
+        sc = min(H * 0.98 / subject.height, W * 0.50 / subject.width)
+        sub = subject.resize((max(1, round(subject.width * sc)), max(1, round(subject.height * sc))), Image.LANCZOS)
+        sub = ImageEnhance.Contrast(ImageEnhance.Sharpness(sub).enhance(1.4)).enhance(1.12)
+        x, y = 10, H - sub.height
+        a = sub.getchannel("A")
+        halo = Image.new("RGBA", sub.size, (*glow, 255))
+        halo.putalpha(a.filter(ImageFilter.MaxFilter(25)).filter(ImageFilter.GaussianBlur(22)))
+        im.alpha_composite(halo, (x, y))
+        rim = Image.new("RGBA", sub.size, (255, 255, 255, 255))
+        rim.putalpha(a.filter(ImageFilter.MaxFilter(7)))
+        im.alpha_composite(rim, (x, y))
+        im.alpha_composite(sub, (x, y))
+    if ring:                                           # arrow from the text side down to the ring
+        _arrow(ImageDraw.Draw(im), (W * 0.80, H * 0.62), (cx + r * 0.75, cy - r * 0.75) if cx < W * 0.8 else
+               (cx - r * 0.9, cy - r * 0.4), bend=0.3)
+    im.convert("RGB").save(out, quality=95)
+    return out
+
+
+def _box(base: Path, xywh: tuple[float, float, float, float], fill, out: Path, angle: float = 0) -> Path:
+    pl = Image.open(base).convert("RGB")
+    x, y, w, h = xywh
+    b = Image.new("RGBA", (int(w), int(h)), (0, 0, 0, 0))
+    ImageDraw.Draw(b).rounded_rectangle([0, 0, int(w) - 1, int(h) - 1], radius=12, fill=(*fill, 255))
+    if angle:
+        b = b.rotate(angle, resample=Image.BICUBIC, expand=True)
+    pl.paste(b, (int(x + w / 2 - b.width / 2), int(y + h / 2 - b.height / 2)), b)
+    pl.save(out, quality=95)
+    return out
+
+
+def _ev(body: str, size: int, cx: float, cy: float, bord: int, shadow: int, tilt: float = 0) -> list[str]:
+    h = lambda x, y, extra: f"{{\\an5\\pos({x:.0f},{y:.0f})\\org({cx:.0f},{cy:.0f})\\frz{tilt}\\fs{size}\\shad0{extra}}}"  # noqa: E731
+    import re
+    plain = re.sub(r"\\c&H[0-9A-F]+&", "", body)
+    ev = []
+    if shadow:
+        ev.append(f"Dialogue: 0,0:00:00.00,0:00:05.00,T,,0,0,0,,{h(cx + shadow, cy + shadow, f'\\bord{bord}\\blur3\\c&H000000&\\3c&H000000&\\1a&H40&\\3a&H40&')}{plain}")
+    ev.append(f"Dialogue: 1,0:00:00.00,0:00:05.00,T,,0,0,0,,{h(cx, cy, f'\\bord{bord}\\3c&H000000&')}{body}")
+    return ev
+
+
+def render(base: Path, big: list[tuple[str, str]], label: str, tag: str, work: Path, out: Path) -> Path:
+    """Right side: the 1-3 BIG words (top), a red label box with the Telugu question under them, a yellow tag."""
+    work.mkdir(parents=True, exist_ok=True)
+    side_cx = W * 0.745                                # centre of the right half (the subject has the left)
+    bb = _segs(big)
+    x0, y0, x1, y1 = _ink(base, bb, 100, work)
+    bsize = int(100 * min(590 / max(x1 - x0, 1), 210 / max(y1 - y0, 1)))
+    bx0, by0, bx1, by1 = _ink(base, bb, bsize, work)
+    lb = _segs([(label, "white")])
+    x0, y0, x1, y1 = _ink(base, lb, 100, work)
+    lsize = int(100 * min(540 / max(x1 - x0, 1), 64 / max(y1 - y0, 1)))
+    lx0, ly0, lx1, ly1 = _ink(base, lb, lsize, work)
+    b_off = ((bx0 + bx1) / 2 - 640, (by0 + by1) / 2 - 360)
+    l_off = ((lx0 + lx1) / 2 - 640, (ly0 + ly1) / 2 - 360)
+    bh, lh = by1 - by0, ly1 - ly0
+    top = 40 if not tag else 112
+    bcy = top + bh / 2
+    lcy = top + bh + 34 + lh / 2 + 16
+    # red label box behind the Telugu line (Dhruv's "EXPOSED" box)
+    lw = lx1 - lx0
+    pl = _box(base, (side_cx - lw / 2 - 26, lcy - lh / 2 - 18, lw + 52, lh + 36), RED, work / "v3_label.jpg", angle=-2)
+    ev = []
+    if tag:
+        tb = _segs([(tag, "black")])
+        x0, y0, x1, y1 = _ink(pl, tb, 100, work)
+        tsize = int(100 * min(360 / max(x1 - x0, 1), 40 / max(y1 - y0, 1)))
+        tx0, ty0, tx1, ty1 = _ink(pl, tb, tsize, work)
+        tw, th = tx1 - tx0, ty1 - ty0
+        pl = _box(pl, (side_cx - tw / 2 - 16, 40, tw + 32, th + 24), (255, 212, 0), work / "v3_tag.jpg")
+        t_off = ((tx0 + tx1) / 2 - 640, (ty0 + ty1) / 2 - 360)
+        ev += [f"Dialogue: 2,0:00:00.00,0:00:05.00,T,,0,0,0,,{{\\an5\\pos({side_cx - t_off[0]:.0f},{40 + 12 + th / 2 - t_off[1]:.0f})"
+               f"\\fs{tsize}\\bord0\\shad0}}{tb}"]
+    ev += _ev(bb, bsize, side_cx - b_off[0], bcy - b_off[1], 10, 8, tilt=-2)
+    ev += _ev(lb, lsize, side_cx - l_off[0], lcy - l_off[1], 0, 0, tilt=-2)
+    for q in (2, 4, 7):
+        _render(pl, ev, work, out, q)
+        if out.stat().st_size < 2_000_000:
+            break
+    return out
+
+
+SAMPLES = [
+    {"name": "1_kailasa_aliens",
+     "subject": "extreme close-up portrait of a calm grey alien with a large smooth head and huge glossy black almond "
+                "eyes, looking slightly to the right with a curious, intelligent expression, soft blue rim light, "
+                "head and shoulders only, isolated on a plain dark background",
+     "bg": "the giant Kailasa temple of Ellora carved out of one black basalt cliff at dusk, a huge glowing alien "
+           "mothership hovering in the purple sky above it with a bright green beam cutting into the rock, sparks and "
+           "dust where the beam touches the temple",
+     "glow": (90, 200, 255), "ring_hint": "the point where the beam touches the temple",
+     "big": [("ALIENS", "yellow"), ("?", "white")], "label": "ఈ గుడిని చెక్కారా", "tag": "8TH CENTURY"},
+    {"name": "2_aliens_among_us",
+     "subject": "close-up of a calm grey alien face with huge black almond eyes peeking from the left edge, half of "
+                "the face visible, a soft cyan glow on its skin, isolated on a plain dark background",
+     "bg": "night over a sleeping Indian village with paddy fields, coconut palms and tiled-roof houses with all lights "
+           "off, a huge black triangular UFO with three white lights hovering low over the fields, a blue beam onto "
+           "the flooded paddy, milky way overhead",
+     "glow": (90, 255, 200), "ring_hint": "the triangular UFO",
+     "big": [("ALIENS", "yellow"), (" HERE", "white"), ("?", "white")], "label": "మనకు తెలియకుండానే", "tag": ""},
+    {"name": "3_roopkund_skull",
+     "subject": "a single ancient human skull covered in frost and ice crystals, front three-quarter view, dramatic "
+                "cold blue light, isolated on a plain dark background",
+     "bg": "a small frozen Himalayan lake high among snowy peaks, ancient bones scattered on the rocky shore and under "
+           "the clear blue ice, a violent storm with huge round hailstones falling, lightning in dark clouds",
+     "glow": (140, 200, 255), "ring_hint": "the bones under the ice",
+     "big": [("300", "yellow"), (" SKELETONS", "white")], "label": "ఎలా చనిపోయారు?", "tag": "5,000 METRES UP"},
+]
+
+
+def samples(out: Path) -> None:
+    from . import editor
+    from . import scenes as ai_scenes
+    out.mkdir(parents=True, exist_ok=True)
+    work = out / "work"
+    work.mkdir(exist_ok=True)
+    style = ("eye-catching YouTube thumbnail art, hyper-detailed photorealistic digital painting, vivid saturated "
+             "colours, dramatic light, strong contrast, sharp focus, no humans, no text, no letters, no watermark, 16:9")
+    made = []
+    for i, s in enumerate(SAMPLES):
+        errs: list[str] = []
+        bg = ai_scenes.shot(s["bg"], {}, seed=1500 + i, errors=errs, style=style)
+        sub = ai_scenes.shot(s["subject"], {}, seed=1600 + i, errors=errs, style=style)
+        if not bg:
+            print(f"[v3] {s['name']}: no background image ({'; '.join(errs)[:200]})", flush=True)
+            continue
+        subject = None
+        if sub:
+            try:
+                subject = cutout(Path(sub["file"]))
+            except Exception as exc:  # noqa: BLE001
+                print(f"[v3] cut-out failed: {exc}", flush=True)
+        ring = None
+        try:
+            ring = editor._auto_pointer(_grade(ImageOps.fit(_open(Path(bg["file"])), (W, H), Image.LANCZOS)), s["ring_hint"])
+        except Exception as exc:  # noqa: BLE001
+            print(f"[v3] ring finder failed: {exc}", flush=True)
+        # the ring must be in the visible scene: not under the subject (left 45%) and not under the words (top right)
+        if ring and (ring["x"] < 0.47 or (ring["x"] > 0.5 and ring["y"] < 0.5)):
+            print(f"[v3] {s['name']}: ring {ring} hidden by the subject/text, dropped", flush=True)
+            ring = None
+        pl = plate(Path(bg["file"]), subject, s["glow"], ring, work / f"{s['name']}_plate.jpg")
+        dst = out / f"{s['name']}.jpg"
+        render(pl, s["big"], s["label"], s["tag"], work, dst)
+        made.append(dst.name)
+        print(f"[v3] {dst.name} {dst.stat().st_size // 1024} KB (subject {'yes' if subject is not None else 'NO'}, ring {ring})", flush=True)
+    (out / "made.json").write_text(json.dumps(made, indent=1), encoding="utf-8")
+
+
+def main() -> int:
+    if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
+        sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cmd", choices=["samples"])
+    ap.add_argument("--out", type=Path, default=Path("thumbs_v3"))
+    a = ap.parse_args()
+    samples(a.out)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

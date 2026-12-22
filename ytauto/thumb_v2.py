@@ -155,7 +155,12 @@ def _ink(base: Path, body: str, size: int, work: Path) -> tuple[int, int, int, i
     flat = re.sub(r"\\c&H[0-9A-F]+&", r"\\c&H00FF00&", body)
     _render(base, [f"Dialogue: 0,0:00:00.00,0:00:05.00,T,,0,0,0,,{{\\an5\\pos(640,360)\\fs{size}\\bord0\\shad0}}{flat}"],
             work, probe)
-    diff = ImageChops.difference(Image.open(probe).convert("RGB"), Image.open(base).convert("RGB")).convert("L")
+    # compare with the SAME ffmpeg path and no text: decoding the jpg in Pillow instead differs by >60 on saturated
+    # neon areas (cyan beam, red ring) and the whole area counted as "ink" -> tiny text (samples 2+3, 2026-12-22)
+    blank = work / f"blank_{base.stem}.png"
+    if not blank.exists() or blank.stat().st_mtime < base.stat().st_mtime:
+        _render(base, [], work, blank)
+    diff = ImageChops.difference(Image.open(probe).convert("RGB"), Image.open(blank).convert("RGB")).convert("L")
     box = diff.point(lambda v: 255 if v > 60 else 0).getbbox()
     return box or (640, 360, 640, 360)
 
@@ -175,8 +180,9 @@ def _line(body: str, size: int, cx: float, cy: float, tilt: float, bord: int, de
 
 
 def render(base_plate: Path, top: list[tuple[str, str]], bottom: list[tuple[str, str]], work: Path, out: Path,
-           banner: bool = False) -> Path:
-    """top = small line framing the subject from above, bottom = the big payoff; both as [(text, colour)]."""
+           banner: bool = False, flip: bool = False) -> Path:
+    """top = small line framing the subject from above, bottom = the big payoff; both as [(text, colour)].
+    flip=True (the key subject sits low in the picture): the big payoff goes to the TOP, the small line to the bottom."""
     work.mkdir(parents=True, exist_ok=True)
     tb, bb = _segs(top), _segs(bottom)
     # fit: bottom ink <= 1190 px wide and <= 150 px tall; top <= 1000 wide and <= 78 tall
@@ -190,6 +196,9 @@ def render(base_plate: Path, top: list[tuple[str, str]], bottom: list[tuple[str,
     # place lines by where their INK should be: top ink starts 30 px from the top, bottom ink ends 34 px above the edge
     tcy = 30 + (ty1 - ty0) / 2                           # wanted ink centres
     bcy = H - 34 - (by1 - by0) / 2
+    if flip:
+        bcy = 28 + (by1 - by0) / 2
+        tcy = H - 32 - (ty1 - ty0) / 2
     t_off = ((tx0 + tx1) / 2 - 640, (ty0 + ty1) / 2 - 360)
     b_off = ((bx0 + bx1) / 2 - 640, (by0 + by1) / 2 - 360)
     ev = []
@@ -268,11 +277,14 @@ def samples(out: Path) -> None:
             ring = editor._auto_pointer(_grade(ImageOps.fit(_open(hero), (W, H), Image.LANCZOS)), s["ring_hint"])
         except Exception as exc:  # noqa: BLE001
             print(f"[v2] ring finder failed: {exc}", flush=True)
-        print(f"[v2] {s['name']}: ring {ring}", flush=True)
+        flip = bool(ring and ring["y"] > 0.58)              # subject low -> big text on top, it stays visible
+        if ring and (ring["y"] < 0.16 or ring["y"] > 0.86):   # inside a text band either way: no ring
+            ring = None
+        print(f"[v2] {s['name']}: ring {ring} flip {flip}", flush=True)
         proofs = _photos([s["proof"]])
         pl = plate(hero, proofs[0] if proofs else None, ring, s["side"], work / f"{s['name']}_plate.jpg")
         dst = out / f"{s['name']}.jpg"
-        render(pl, s["top"], s["bottom"], work, dst, banner=s["banner"])
+        render(pl, s["top"], s["bottom"], work, dst, banner=s["banner"], flip=flip)
         made.append(dst.name)
         print(f"[v2] {dst.name} {dst.stat().st_size // 1024} KB", flush=True)
     (out / "made.json").write_text(json.dumps(made, indent=1), encoding="utf-8")

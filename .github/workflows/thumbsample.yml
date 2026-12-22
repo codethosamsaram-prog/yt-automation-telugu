@@ -5,7 +5,7 @@ name: thumb-sample
 on:
   workflow_dispatch:
     inputs:
-      kind: { description: "v2 or collage", default: "v2" }
+      kind: { description: "v3, v2 or collage", default: "v3" }
 jobs:
   sample:
     runs-on: ubuntu-latest
@@ -50,7 +50,8 @@ jobs:
           restore-keys: thumbsample-
       - run: |
           if [ "${{ inputs.kind }}" = "collage" ]; then python -m ytauto.thumb_collage samples --out thumbs_sample
-          else python -m ytauto.thumb_v2 samples --out thumbs_sample; fi
+          elif [ "${{ inputs.kind }}" = "v2" ]; then python -m ytauto.thumb_v2 samples --out thumbs_sample
+          else python -m ytauto.thumb_v3 samples --out thumbs_sample; fi
       - uses: actions/cache/save@v4
         if: always()
         with:
