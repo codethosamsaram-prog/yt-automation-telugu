@@ -236,11 +236,20 @@ def render(base: Path, big: list[tuple[str, str]], label: str, tag: str, work: P
     return out
 
 
+# owner 2026-12-22: sent a stock picture as the alien look he wants (bony cracked skull, glowing blue eyes, tendons).
+# Our own generated alien in that mood; the stock picture itself is never used (watermarked, not licensed).
+ALIEN_STYLE = ("dark cinematic science-fiction creature portrait, highly detailed realistic skin and bone texture, "
+               "film still, moody teal and amber light, sharp focus on the eyes, no text, no letters, no watermark, 16:9")
+
 SAMPLES = [
     {"name": "1_kailasa_aliens",
-     "subject": "close-up photograph of a realistic grey alien made like a museum-grade silicone sculpture, wet "
-                "wrinkled skin with pores and veins, large dark almond eyes with real reflections, calm curious look "
-                "to the right, head and shoulders, lit by one soft blue window light, plain dark grey background",
+     "subject": "an ancient menacing alien being, tall elongated bald skull with cracked bony plates and a ridge down the "
+                "middle of the forehead, huge slanted glossy black eyes with glowing blue starry reflections inside, "
+                "small pointed ears, tiny nose, thin closed mouth, long sinewy neck, bare shoulders and chest of "
+                "twisted root-like tendons and bone, weathered grey-beige skin, facing the camera straight on, staring at the "
+                "viewer, head and chest portrait, whole head inside the frame with empty space above and on both "
+                "sides, cold teal light from the left and warm light from the right, plain dark background",
+     "subject_style": ALIEN_STYLE,
      "bg": "real photograph of the Kailasa temple at Ellora, Maharashtra, carved from one dark basalt cliff, at blue "
            "hour, a large metallic disc-shaped craft hanging low in the cloudy sky above the cliff, a faint green "
            "light beam with dust in the air, wet stone, real scale and perspective, wide angle from the cave court",
@@ -249,9 +258,13 @@ SAMPLES = [
      "photos": [("Kailasa temple Ellora", "REAL: ELLORA CAVE 16"), ("Kailasa temple Ellora elephant", "REAL: STONE ELEPHANTS")],
      "chips": [("2 LAKH", "TONS OF ROCK CUT"), ("0", "MISTAKES?")]},
     {"name": "2_aliens_among_us",
-     "subject": "close-up photograph of a realistic grey alien made like a museum-grade silicone sculpture, half "
-                "of its face seen from the left edge, real skin texture with pores, large dark eyes reflecting a "
-                "cold light, lit by one hard cyan light from below, plain dark background",
+     "subject": "an ancient menacing alien being, tall elongated bald skull with cracked bony plates and a ridge down the "
+                "middle of the forehead, huge slanted glossy black eyes with glowing blue starry reflections inside, "
+                "small pointed ears, tiny nose, thin closed mouth, long sinewy neck, bare shoulders and chest of "
+                "twisted root-like tendons and bone, weathered grey-beige skin, head turned slightly to the right, eyes on the "
+                "viewer, head and chest portrait, whole head inside the frame with empty space above and on both "
+                "sides, cold cyan light from below, plain dark background",
+     "subject_style": ALIEN_STYLE,
      "bg": "real night photograph of a sleeping village in Andhra Pradesh, paddy fields with standing water, "
            "coconut palms, small tiled-roof houses with all lights off, a huge dark triangular craft with three "
            "dim white lights low over the fields, a soft bluish light on the water, stars, long exposure, tripod",
@@ -293,7 +306,7 @@ def samples(out: Path) -> None:
             i, s = s["same_as"], {**SAMPLES[s["same_as"]], **{k: v for k, v in s.items() if k != "same_as"}}
         errs: list[str] = []
         bg = ai_scenes.shot(s["bg"], {}, seed=1700 + i, errors=errs, style=style)
-        sub = ai_scenes.shot(s["subject"], {}, seed=1800 + i, errors=errs, style=style)
+        sub = ai_scenes.shot(s["subject"], {}, seed=1800 + i, errors=errs, style=s.get("subject_style", style))
         if not bg:
             print(f"[v3] {s['name']}: no background image ({'; '.join(errs)[:200]})", flush=True)
             continue
