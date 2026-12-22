@@ -1,185 +1,314 @@
 {
- "board": "kailasa",
- "topic": "Kailasa temple, Ellora Cave 16: a whole temple carved top-down from one rock",
- "at": "20261221-1559",
- "run": "50823282664",
- "commit": "e099c921b38beefed00b7a42b8ab5ec890b6b6d9",
- "score": 69.0,
+ "board": "konark",
+ "topic": "Konark Sun Temple: stone chariot, sundial wheels and the magnet legend",
+ "at": "20261222-0504",
+ "run": "50965443662",
+ "commit": "8aa89b76af870d3853b1b9440de7abca926450c1",
+ "score": 29.0,
  "metrics": {
   "T1": {
-   "pass": true,
-   "failed": []
+   "pass": false,
+   "failed": [
+    "b_motion"
+   ]
   },
   "T2": {
-   "pass": true,
-   "seconds": 714
+   "pass": false,
+   "seconds": 854
   },
   "T3": {
    "pass": true,
-   "median_shot_s": 2.63,
-   "long_share": 0.03
+   "median_shot_s": 2.82,
+   "long_share": 0.095
   },
   "T4": {
-   "pass": true,
-   "static": []
+   "pass": false,
+   "static": [
+    [
+     10,
+     18.4
+    ],
+    [
+     29,
+     10.1
+    ],
+    [
+     55,
+     15.2
+    ],
+    [
+     73,
+     15.2
+    ],
+    [
+     118,
+     12.0
+    ]
+   ]
   },
   "T5": {
-   "pass": true,
+   "pass": false,
    "beat0_clip": true,
-   "proof_at_s": 8.4,
-   "first_chapter_s": 35.4
+   "proof_at_s": 29.1,
+   "first_chapter_s": 71.0
   },
   "T6": {
    "pass": true,
    "rendered": 10,
-   "planned": 129
+   "planned": 119
   },
   "T13": {
-   "pass": true,
-   "real_videos": 10,
+   "pass": false,
+   "real_videos": 9,
    "target": 10
   },
   "T7": {
    "pass": false,
-   "real_share": 0.218
+   "real_share": 0.168
   },
   "T8": {
    "pass": true,
-   "graphics": 22,
+   "graphics": 20,
    "longest_gap_beats": 10
   },
   "T9": {
    "pass": false,
-   "label_share": 0.2,
-   "back_to_back": 0
+   "label_share": 0.214,
+   "back_to_back": 2
   },
   "T10": {
-   "pass": false,
+   "pass": true,
    "chapters": 7,
-   "longest_s": 211
+   "longest_s": 155
   },
   "T11": {
    "pass": false,
-   "polish": 7.0,
-   "bad_frames": 3
+   "polish": 7.4,
+   "bad_frames": 6
   },
   "T12": {
    "pass": false,
-   "score": 4.0
+   "score": 7.0
   }
  },
  "gaps": [
   {
+   "target": "T1",
+   "severity": "critical",
+   "gap": "QA check b_motion failed",
+   "evidence": {
+    "pass": false,
+    "frozen_at_s": [
+     "18.333333",
+     "25.666667",
+     "28.966667",
+     "111.266667",
+     "342.3",
+     "365.5",
+     "378.366667",
+     "380.4",
+     "477.033333",
+     "490.833333",
+     "591.666667"
+    ]
+   },
+   "next_step": "fix the cause in the audio/visual code, not the threshold",
+   "where": "ytauto/qa.py + the step it checks"
+  },
+  {
+   "target": "T5",
+   "severity": "critical",
+   "gap": "opening misses Promise+Proof+Path",
+   "evidence": {
+    "pass": false,
+    "beat0_clip": true,
+    "proof_at_s": 29.1,
+    "first_chapter_s": 71.0
+   },
+   "next_step": "beat 0 must be a hero clip that rendered (priority in kaggle clip worker); a document/inset before 0:25",
+   "where": "gpu_pull/kaggle_clips priority, CLAUDE.md opening rule"
+  },
+  {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 0: Shows a massive fort near a water body (Amber Fort/Jaipur style) instead of a rock-cut monolithic temple.",
+   "gap": "beat 9: English subtitle 'SAND INSIDE?' clashes with Telugu documentary format.",
    "evidence": {
-    "frame": 0,
-    "beat": 0
+    "frame": 1,
+    "beat": 9
    },
-   "next_step": "Update prompt to generate an establishing shot of a massive monolithic rock-cut cliff face representing the initial state of the Kailasa temple excavation.",
+   "next_step": "Replace English text overlay with Telugu keywords or pure graphic illustration.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 47: Environment looks like an African savannah with acacia trees instead of the Indian basalt plateau.",
+   "gap": "beat 27: Dark gradient box covering lower-middle area obscure the scene completely with garbled Telugu subtitle.",
    "evidence": {
-    "frame": 5,
-    "beat": 47
+    "frame": 3,
+    "beat": 27
    },
-   "next_step": "Adjust background prompt to depict rocky Indian basalt terrain and scrubland instead of African savannah trees.",
+   "next_step": "Remove large dark overlay box; use clean outline subtitles.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 122: Text on the copper plates/scrolls is garbled AI glyphs instead of legible historical Telugu/Brahmi script.",
+   "gap": "beat 36: Floating UI card with mixed English and Telugu overlay ('24 chakralu') feels like a UI glitch.",
    "evidence": {
-    "frame": 13,
-    "beat": 122
+    "frame": 4,
+    "beat": 36
    },
-   "next_step": "Regenerate image with a prompt constraint specifying clean, authentic ancient Indian script carvings.",
+   "next_step": "Standardize lower thirds to consistent Telugu-only documentary cards.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T11",
    "severity": "high",
-   "gap": "visual polish 7.0/10 (target 8+)",
+   "gap": "beat 91: Oversized English title 'LODESTONE' at the top disrupts the native Telugu immersion.",
+   "evidence": {
+    "frame": 10,
+    "beat": 91
+   },
+   "next_step": "Remove English title cards; rely fully on Telugu text.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 109: Temple structure and sky look underexposed and muddy.",
+   "evidence": {
+    "frame": 12,
+    "beat": 109
+   },
+   "next_step": "Boost contrast and lift midtones in color grading.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 127: Modern safety vests and survey tripods on workers near historical temple ruins break historical immersion.",
+   "evidence": {
+    "frame": 14,
+    "beat": 127
+   },
+   "next_step": "Prompt gen for period-appropriate attire and equipment (wooden measuring tools instead of modern tripods).",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "visual polish 7.4/10 (target 8+)",
    "evidence": [
     {
      "frame": 0,
-     "ok": false,
-     "problem": "Shows a massive fort near a water body (Amber Fort/Jaipur style) instead of a rock-cut monolithic temple.",
-     "fix": "Update prompt to generate an establishing shot of a massive monolithic rock-cut cliff face representing the initial state of the Kailasa temple excavation."
+     "ok": true,
+     "problem": "None",
+     "fix": "None"
     },
     {
      "frame": 1,
-     "ok": true,
-     "problem": "",
-     "fix": ""
+     "ok": false,
+     "problem": "English subtitle 'SAND INSIDE?' clashes with Telugu documentary format.",
+     "fix": "Replace English text overlay with Telugu keywords or pure graphic illustration."
     },
     {
      "frame": 2,
      "ok": true,
-     "problem": "",
-     "fix": ""
+     "problem": "None",
+     "fix": "None"
     }
    ],
    "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
    "where": "ytauto/prompts.py, motion/"
   },
   {
+   "target": "T4",
+   "severity": "high",
+   "gap": "5 static stretches over 9 s",
+   "evidence": [
+    [
+     10,
+     18.4
+    ],
+    [
+     29,
+     10.1
+    ],
+    [
+     55,
+     15.2
+    ],
+    [
+     73,
+     15.2
+    ],
+    [
+     118,
+     12.0
+    ]
+   ],
+   "next_step": "add a second shot / inset / clip on those beats; teach the writer to never leave a beat on one still",
+   "where": "ytauto/writer.py validation"
+  },
+  {
+   "target": "T2",
+   "severity": "high",
+   "gap": "length 14.2 min outside 10:00-13:30",
+   "evidence": 854,
+   "next_step": "adjust word count / beats in the writer rules (CLAUDE.md), or pause caps in build",
+   "where": "ytauto/writer.py, CLAUDE.md"
+  },
+  {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 4.0/10: Background is extremely busy, repetitive, and lacks clear contrast, making the overall scene confusing at 160px size.; The text is split into two completely different styles (one inside a black box, one floating with a white outline), which looks disjointed and amateur.; Lacks a strong focal point or eerie visual hook (like mysterious scale figures or dramatic lighting) to emphasize the 'carved from one rock' mystery.",
+   "gap": "thumbnail 7.0/10: The Telugu text is split across two completely separated visual blocks, disrupting the reading flow ('ఓడల్ని లాగిన' on top, 'గుడి?!' at the bottom).; Red text on dark/black backdrop at the bottom lacks punch compared to bright yellow or neon accents.; The ship and temple elements compete for visual weight instead of having one unmistakable focal point.",
    "evidence": [
-    "Background is extremely busy, repetitive, and lacks clear contrast, making the overall scene confusing at 160px size.",
-    "The text is split into two completely different styles (one inside a black box, one floating with a white outline), which looks disjointed and amateur.",
-    "Lacks a strong focal point or eerie visual hook (like mysterious scale figures or dramatic lighting) to emphasize the 'carved from one rock' mystery."
+    "The Telugu text is split across two completely separated visual blocks, disrupting the reading flow ('ఓడల్ని లాగిన' on top, 'గుడి?!' at the bottom).",
+    "Red text on dark/black backdrop at the bottom lacks punch compared to bright yellow or neon accents.",
+    "The ship and temple elements compete for visual weight instead of having one unmistakable focal point."
    ],
-   "next_step": "Use a dramatic, high-contrast photo of the Kailasa Temple from an angle that emphasizes its massive scale against a dark, moody sky. Place all the Telugu text together in a unified style (e.g., bold white text with a red drop shadow) on one side, and add a glowing question mark or an alien/human scale comparison for curiosity.",
+   "next_step": "Combine the text into one clean, 2-line stacked block ('ఓడల్ని లాగిన గుడి?!') using bright yellow or glowing white text with a strong dark outline. Make either the magnet force pulling the ship or the glowing temple idol the single massive focal point.",
    "where": "ytauto/editor.py thumbnail(), CLAUDE.md rule 7"
   },
   {
    "target": "T7",
    "severity": "medium",
-   "gap": "real photos 22% of shots (target 30-55%)",
+   "gap": "real photos 17% of shots (target 30-55%)",
    "evidence": {
     "pass": false,
-    "real_share": 0.218
+    "real_share": 0.168
    },
    "next_step": "writer: pick more/fewer archive shots",
    "where": "CLAUDE.md, research/build_*_board.py"
   },
   {
-   "target": "T10",
+   "target": "T13",
    "severity": "medium",
-   "gap": "7 chapters, longest 3.5 min",
+   "gap": "only 9 real video clips (target 10+)",
    "evidence": {
     "pass": false,
-    "chapters": 7,
-    "longest_s": 211
+    "real_videos": 9,
+    "target": 10
    },
-   "next_step": "writer: 5-7 chapters, each under 3 min, each opening on a mini-question",
-   "where": "CLAUDE.md"
+   "next_step": "writer: 6-12 footage shots; check footage-check workflow / Commons + Pixabay",
+   "where": "ytauto/enhance.py footage_shots, ytauto/footage.py"
   },
   {
    "target": "T9",
    "severity": "low",
-   "gap": "labels on 20% of story beats, 0 back-to-back",
+   "gap": "labels on 21% of story beats, 2 back-to-back",
    "evidence": {
     "pass": false,
-    "label_share": 0.2,
-    "back_to_back": 0
+    "label_share": 0.214,
+    "back_to_back": 2
    },
    "next_step": "writer: labels on 1 beat in 3, never two in a row",
    "where": "CLAUDE.md, ytauto/writer.py"
   }
  ],
  "next_steps": [
-  "Update prompt to generate an establishing shot of a massive monolithic rock-cut cliff face representing the initial state of the Kailasa temple excavation.",
-  "Adjust background prompt to depict rocky Indian basalt terrain and scrubland instead of African savannah trees.",
-  "Regenerate image with a prompt constraint specifying clean, authentic ancient Indian script carvings."
+  "fix the cause in the audio/visual code, not the threshold",
+  "beat 0 must be a hero clip that rendered (priority in kaggle clip worker); a document/inset before 0:25",
+  "Replace English text overlay with Telugu keywords or pure graphic illustration."
  ]
 }

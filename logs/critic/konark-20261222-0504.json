@@ -1,0 +1,314 @@
+{
+ "board": "konark",
+ "topic": "Konark Sun Temple: stone chariot, sundial wheels and the magnet legend",
+ "at": "20261222-0504",
+ "run": "50965443662",
+ "commit": "8aa89b76af870d3853b1b9440de7abca926450c1",
+ "score": 29.0,
+ "metrics": {
+  "T1": {
+   "pass": false,
+   "failed": [
+    "b_motion"
+   ]
+  },
+  "T2": {
+   "pass": false,
+   "seconds": 854
+  },
+  "T3": {
+   "pass": true,
+   "median_shot_s": 2.82,
+   "long_share": 0.095
+  },
+  "T4": {
+   "pass": false,
+   "static": [
+    [
+     10,
+     18.4
+    ],
+    [
+     29,
+     10.1
+    ],
+    [
+     55,
+     15.2
+    ],
+    [
+     73,
+     15.2
+    ],
+    [
+     118,
+     12.0
+    ]
+   ]
+  },
+  "T5": {
+   "pass": false,
+   "beat0_clip": true,
+   "proof_at_s": 29.1,
+   "first_chapter_s": 71.0
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 10,
+   "planned": 119
+  },
+  "T13": {
+   "pass": false,
+   "real_videos": 9,
+   "target": 10
+  },
+  "T7": {
+   "pass": false,
+   "real_share": 0.168
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 20,
+   "longest_gap_beats": 10
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.214,
+   "back_to_back": 2
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 7,
+   "longest_s": 155
+  },
+  "T11": {
+   "pass": false,
+   "polish": 7.4,
+   "bad_frames": 6
+  },
+  "T12": {
+   "pass": false,
+   "score": 7.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T1",
+   "severity": "critical",
+   "gap": "QA check b_motion failed",
+   "evidence": {
+    "pass": false,
+    "frozen_at_s": [
+     "18.333333",
+     "25.666667",
+     "28.966667",
+     "111.266667",
+     "342.3",
+     "365.5",
+     "378.366667",
+     "380.4",
+     "477.033333",
+     "490.833333",
+     "591.666667"
+    ]
+   },
+   "next_step": "fix the cause in the audio/visual code, not the threshold",
+   "where": "ytauto/qa.py + the step it checks"
+  },
+  {
+   "target": "T5",
+   "severity": "critical",
+   "gap": "opening misses Promise+Proof+Path",
+   "evidence": {
+    "pass": false,
+    "beat0_clip": true,
+    "proof_at_s": 29.1,
+    "first_chapter_s": 71.0
+   },
+   "next_step": "beat 0 must be a hero clip that rendered (priority in kaggle clip worker); a document/inset before 0:25",
+   "where": "gpu_pull/kaggle_clips priority, CLAUDE.md opening rule"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 9: English subtitle 'SAND INSIDE?' clashes with Telugu documentary format.",
+   "evidence": {
+    "frame": 1,
+    "beat": 9
+   },
+   "next_step": "Replace English text overlay with Telugu keywords or pure graphic illustration.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 27: Dark gradient box covering lower-middle area obscure the scene completely with garbled Telugu subtitle.",
+   "evidence": {
+    "frame": 3,
+    "beat": 27
+   },
+   "next_step": "Remove large dark overlay box; use clean outline subtitles.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 36: Floating UI card with mixed English and Telugu overlay ('24 chakralu') feels like a UI glitch.",
+   "evidence": {
+    "frame": 4,
+    "beat": 36
+   },
+   "next_step": "Standardize lower thirds to consistent Telugu-only documentary cards.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 91: Oversized English title 'LODESTONE' at the top disrupts the native Telugu immersion.",
+   "evidence": {
+    "frame": 10,
+    "beat": 91
+   },
+   "next_step": "Remove English title cards; rely fully on Telugu text.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 109: Temple structure and sky look underexposed and muddy.",
+   "evidence": {
+    "frame": 12,
+    "beat": 109
+   },
+   "next_step": "Boost contrast and lift midtones in color grading.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 127: Modern safety vests and survey tripods on workers near historical temple ruins break historical immersion.",
+   "evidence": {
+    "frame": 14,
+    "beat": 127
+   },
+   "next_step": "Prompt gen for period-appropriate attire and equipment (wooden measuring tools instead of modern tripods).",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "visual polish 7.4/10 (target 8+)",
+   "evidence": [
+    {
+     "frame": 0,
+     "ok": true,
+     "problem": "None",
+     "fix": "None"
+    },
+    {
+     "frame": 1,
+     "ok": false,
+     "problem": "English subtitle 'SAND INSIDE?' clashes with Telugu documentary format.",
+     "fix": "Replace English text overlay with Telugu keywords or pure graphic illustration."
+    },
+    {
+     "frame": 2,
+     "ok": true,
+     "problem": "None",
+     "fix": "None"
+    }
+   ],
+   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
+   "where": "ytauto/prompts.py, motion/"
+  },
+  {
+   "target": "T4",
+   "severity": "high",
+   "gap": "5 static stretches over 9 s",
+   "evidence": [
+    [
+     10,
+     18.4
+    ],
+    [
+     29,
+     10.1
+    ],
+    [
+     55,
+     15.2
+    ],
+    [
+     73,
+     15.2
+    ],
+    [
+     118,
+     12.0
+    ]
+   ],
+   "next_step": "add a second shot / inset / clip on those beats; teach the writer to never leave a beat on one still",
+   "where": "ytauto/writer.py validation"
+  },
+  {
+   "target": "T2",
+   "severity": "high",
+   "gap": "length 14.2 min outside 10:00-13:30",
+   "evidence": 854,
+   "next_step": "adjust word count / beats in the writer rules (CLAUDE.md), or pause caps in build",
+   "where": "ytauto/writer.py, CLAUDE.md"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 7.0/10: The Telugu text is split across two completely separated visual blocks, disrupting the reading flow ('ఓడల్ని లాగిన' on top, 'గుడి?!' at the bottom).; Red text on dark/black backdrop at the bottom lacks punch compared to bright yellow or neon accents.; The ship and temple elements compete for visual weight instead of having one unmistakable focal point.",
+   "evidence": [
+    "The Telugu text is split across two completely separated visual blocks, disrupting the reading flow ('ఓడల్ని లాగిన' on top, 'గుడి?!' at the bottom).",
+    "Red text on dark/black backdrop at the bottom lacks punch compared to bright yellow or neon accents.",
+    "The ship and temple elements compete for visual weight instead of having one unmistakable focal point."
+   ],
+   "next_step": "Combine the text into one clean, 2-line stacked block ('ఓడల్ని లాగిన గుడి?!') using bright yellow or glowing white text with a strong dark outline. Make either the magnet force pulling the ship or the glowing temple idol the single massive focal point.",
+   "where": "ytauto/editor.py thumbnail(), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T7",
+   "severity": "medium",
+   "gap": "real photos 17% of shots (target 30-55%)",
+   "evidence": {
+    "pass": false,
+    "real_share": 0.168
+   },
+   "next_step": "writer: pick more/fewer archive shots",
+   "where": "CLAUDE.md, research/build_*_board.py"
+  },
+  {
+   "target": "T13",
+   "severity": "medium",
+   "gap": "only 9 real video clips (target 10+)",
+   "evidence": {
+    "pass": false,
+    "real_videos": 9,
+    "target": 10
+   },
+   "next_step": "writer: 6-12 footage shots; check footage-check workflow / Commons + Pixabay",
+   "where": "ytauto/enhance.py footage_shots, ytauto/footage.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 21% of story beats, 2 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.214,
+    "back_to_back": 2
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "fix the cause in the audio/visual code, not the threshold",
+  "beat 0 must be a hero clip that rendered (priority in kaggle clip worker); a document/inset before 0:25",
+  "Replace English text overlay with Telugu keywords or pure graphic illustration."
+ ]
+}
