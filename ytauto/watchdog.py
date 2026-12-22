@@ -194,6 +194,19 @@ def check(dry: bool = False) -> dict:
             if not dry:
                 _gh("workflow", "run", "pendingrender.yml")
 
+    # 3b. the Charon voice is down for days (owner 2026-12-22: no other voice stands in, so videos wait): tell him once
+    for f in glob.glob(str(ROOT / "data" / "pending_clips" / "*.json")):
+        try:
+            h = json.loads(Path(f).read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        stem = Path(f).stem
+        dated = re.match(r"\d{4}-\d\d-\d\d$", stem)
+        if "Charon voice:" in h.get("why", "") and dated and \
+                (ist.date() - datetime.strptime(stem, "%Y-%m-%d").date()).days >= 3:
+            alerts.append((f"voice:{stem}", f"{html.escape(h['storyboard'])} is still {html.escape(h['why'])}. "
+                                                    "It is not published in another voice; the voice service needs a look."))
+
     # 4. the daily writer (Claude cloud routine) left no board for last night's cycle
     if 9 <= ist.hour < 14:
         cyc = _cycle_date(ist)             # 09:00-14:00 IST: last night's cycle (the date formula rolls over at 14:00)

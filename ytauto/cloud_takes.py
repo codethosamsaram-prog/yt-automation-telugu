@@ -19,6 +19,7 @@ import json
 import re
 import sys
 import tempfile
+import time
 import zipfile
 from pathlib import Path
 
@@ -67,6 +68,28 @@ def install(board: dict, data: bytes, converted: bool = False, tts: bool = False
     return done
 
 
+VOICE_HELD = 75     # exit code: Charon isn't available now, the board is held (render.yml stops without a failure)
+
+
+def hold_for_voice(storyboard: Path, exc: Exception) -> int:
+    """No other narrator ever stands in for Charon (owner 2026-12-22, after Roopkund came out in the Kiran voice):
+    data/pending_clips/<board> makes pending-render.yml try again after the free quota resets, or in an hour."""
+    from . import gemini_tts
+    daily = "daily quota" in str(exc)
+    at = gemini_tts.next_reset() if daily else time.time() + 3600
+    hold = settings.ROOT / "data" / "pending_clips" / Path(storyboard).name
+    hold.parent.mkdir(parents=True, exist_ok=True)
+    rec = {"storyboard": f"boards/{Path(storyboard).name}" if Path(storyboard).is_absolute() else Path(storyboard).as_posix(),
+           "since": time.time() - 49 * 3600,            # its clips already passed the clips-first gate: don't wait again
+           "not_before": at, "why": f"waiting for the Charon voice: {str(exc)[:200]}"}
+    if os.getenv("RERENDER") == "1" or os.getenv("FORCE") == "true":
+        rec["rerender"] = True
+    hold.write_text(json.dumps(rec) + "\n", encoding="utf-8")
+    print(f"::warning::Charon voice not available ({str(exc)[:200]}); the video waits until "
+          f"{time.strftime('%d %b %H:%M', time.gmtime(at + 19800))} IST, no other voice is used", flush=True)
+    return VOICE_HELD
+
+
 def main() -> int:
     if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
         sys.stdout.reconfigure(encoding="utf-8")
@@ -87,11 +110,8 @@ def main() -> int:
             from . import gemini_tts
             try:
                 data = gemini_tts.synthesize_zip(board)
-            except Exception as exc:  # noqa: BLE001 - quota/network: one voice per video, so redo it all with Parler
-                print(f"::warning::Gemini Charon voice failed ({exc}); this video uses the Parler Kiran voice", flush=True)
-                engine = "parler"
-        if data is not None:
-            pass
+            except Exception as exc:  # noqa: BLE001 - owner 2026-12-22: one voice on every video, never another one
+                return hold_for_voice(a.storyboard, exc)
         elif engine == "parler":   # owner 2026-12-17: fully synthetic, none of his voice
             from . import parler_tts
             data = parler_tts.synthesize_zip(board)

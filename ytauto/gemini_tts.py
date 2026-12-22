@@ -8,7 +8,7 @@ Free tier is small (about 3 requests/min and ~10 requests/day PER MODEL), so:
   * one request reads a whole chapter (up to PASSAGE_CHARS characters): ~6-7 requests per 12-min video, and the
     delivery stays continuous across lines,
   * every passage is cached in cache/gemini_tts/ by (model, voice, style, text) -> a re-render costs no quota,
-  * models are tried in MODELS order; a model whose daily quota is spent is skipped for the rest of the run.
+  * one fixed model (MODELS); when it can't finish, cloud_takes holds the board and the next try reuses the cache.
 The passage is cut back into beat_NN.wav with the MMS forced aligner (ytauto.align); if alignment fails, at the
 pauses nearest the character-proportional boundaries.
 
@@ -34,9 +34,9 @@ import numpy as np
 from . import settings
 
 VOICE = os.getenv("GEMINI_TTS_VOICE") or "Charon"
-MODELS = [m.strip() for m in (os.getenv("GEMINI_TTS_MODELS") or
-          "gemini-2.5-flash-preview-tts,gemini-3.8-flash-tts,gemini-3.1-flash-tts-preview,"
-          "gemini-3.8-flash-lite-tts").split(",") if m.strip()]
+# owner 2026-12-22: "for every video keep same voice as Konark". The public Konark (Vv2Vh7ycSKE) was read start to end by
+# this model; the other Gemini models read "Charon" differently, so there is NO second model: no audio = the video waits.
+MODELS = [m.strip() for m in (os.getenv("GEMINI_TTS_MODELS") or "gemini-3.8-flash-tts").split(",") if m.strip()]
 SR = 24000
 PASSAGE_CHARS = int(os.getenv("GEMINI_TTS_PASSAGE_CHARS", "2600"))
 MIN_GAP_S = 21.0                     # 3 requests/min on the free tier
@@ -78,6 +78,15 @@ _dead: set[str] = set()              # models whose daily quota is used up in th
 
 class QuotaGone(RuntimeError):
     pass
+
+
+def next_reset(now: float | None = None) -> float:
+    """Epoch of the next free-quota reset (midnight Pacific = 13:30 IST in winter, 12:30 in summer) + 10 min."""
+    from datetime import datetime, timedelta
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("America/Los_Angeles")
+    day = datetime.fromtimestamp(now or time.time(), tz).date() + timedelta(days=1)
+    return datetime(day.year, day.month, day.day, 0, 10, tzinfo=tz).timestamp()
 
 
 def passages(board: dict) -> list[list[tuple[str, str]]]:
@@ -289,7 +298,7 @@ def synthesize_zip(board: dict) -> bytes:
     """beat_NN.wav for every narration line (the same zip the other TTS engines hand to cloud_takes.install).
     ONE model per video (owner 2026-12-22: one voice everywhere): if a model runs out partway, the whole video starts
     again on the next model (its own cache entries are reused)."""
-    todo = passages(board)
+    todo, why = passages(board), []
     print(f"[gemini-tts] {sum(len(p) for p in todo)} lines in {len(todo)} passages, voice {VOICE}", flush=True)
     for model in MODELS:
         if model in _dead:
@@ -307,13 +316,15 @@ def synthesize_zip(board: dict) -> bytes:
                           f"{time.time() - t0:.0f} s)", flush=True)
             return buf.getvalue()
         except QuotaGone as exc:
-            print(f"[gemini-tts] {exc}; the whole video restarts on the next model", flush=True)
+            print(f"[gemini-tts] {exc}", flush=True)
+            why.append(str(exc))
             _dead.add(model)
         except Exception as exc:  # noqa: BLE001 - 2026-12-22 Roopkund: model 3 gave no audio 4 times and the video fell
             # back to Kiran without ever trying model 4; any model failure now moves on to the next Charon model
-            print(f"[gemini-tts] {type(exc).__name__}: {exc}; the whole video restarts on the next model", flush=True)
+            print(f"[gemini-tts] {type(exc).__name__}: {exc}", flush=True)
+            why.append(f"{type(exc).__name__}: {exc}")
             _dead.add(model)
-    raise QuotaGone("every Gemini TTS model failed or is out of quota for today")
+    raise QuotaGone("; ".join(why) or "no Gemini TTS model left")
 
 
 def sample(board_path: Path, out: Path, n: int = 1) -> None:

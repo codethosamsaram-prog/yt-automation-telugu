@@ -12,7 +12,7 @@ The work is split into two stages:
 
 ## Cloud mode (the default since 2026-11-26): the owner records, the cloud renders
 
-Since 2026-12-17 the voice is fully AI (Kiran) and since 2026-12-18 topics are AUTOMATIC (below); the older rules
+Since 2026-12-17 the voice is fully AI (Gemini Charon since 2026-12-22) and since 2026-12-18 topics are AUTOMATIC (below); the older rules
 (he recorded, he picked the topic) are kept further down for reference only. `<date>` = the EVENING CYCLE date in IST, YYYY-MM-DD:
 `TZ=Asia/Kolkata date -d '-14 hours' +%F` (owner 2026-11-30: the cycle starts at 20:00 IST, so a run after midnight
 still belongs to the evening before). Each run, check the
@@ -30,7 +30,7 @@ day with no topic email and no pick. Each evening cycle (`<date>` as above), if 
    "board: <date> <topic> (auto from queue)", push.
 3. **Queue empty:** write a new script yourself straight to `boards/<date>.json` (topic: `research/TOPIC_IDEAS.md` first, then the queue writer's list, or the
    least-used TOPIC MIX category), Phase B rules.
-The push starts the AI-voice render (`VOICE_MODE=tts`, Kiran); he only gets the review email with "Yes, publish".
+The push starts the AI-voice render (`VOICE_MODE=tts`, Charon); he only gets the review email with "Yes, publish".
 No Phase A topic email any more (old Phase A below is kept only for when he asks for picks again).
 `boards/queue/*.json` = ready scripts written ahead of time (their clips get made early on the Kaggle GPU).
 
@@ -82,7 +82,7 @@ Older rule (owner 2026-12-15, replaced 2026-12-18): no automatic release; the ow
 
 **Nothing to do:** topics proposed but no choice yet (he hasn't picked; just stop), or `boards/<date>.json` exists.
 
-**Voice (owner 2026-12-22): Google Gemini TTS prebuilt voice "Charon"** (deep, warm, casual chai-storyteller style; `ytauto/gemini_tts.py`, default `TTS_ENGINE=gemini`). One request reads a whole chapter (free tier ~10 requests/day per model, cached in cache/gemini_tts/), then the MMS aligner cuts it back into lines. If every Gemini TTS model is out of quota, that ONE video falls back to Parler Kiran (below), never a mix of voices. Write `narration` for a natural reader: modern spoken Telugu, `,` and `...` for pauses.
+**Voice (owner 2026-12-22): Google Gemini TTS prebuilt voice "Charon"** (deep, warm, casual chai-storyteller style; `ytauto/gemini_tts.py`, default `TTS_ENGINE=gemini`). One request reads a whole chapter (free tier ~10 requests/day per model, cached in cache/gemini_tts/), then the MMS aligner cuts it back into lines. **Every video has the same voice as the public Konark video (owner 2026-12-22): one fixed model, `gemini-3.8-flash-tts`, voice Charon. There is NO fallback voice:** if it is out of quota or down, `cloud_takes` holds the board in `data/pending_clips/` and pending-render tries again after the reset (13:30 IST). Never add Kiran, edge-tts or another Gemini model as a stand-in. Write `narration` for a natural reader: modern spoken Telugu, `,` and `...` for pauses.
 
 Older (2026-12-17 to 12-21): **Voice (owner 2026-12-17, every video): FULLY SYNTHETIC, nothing of the owner's voice.** Repo variable `VOICE_MODE=tts`: the board push starts render.yml, and AI4Bharat Indic Parler-TTS (style `TTS_STYLE`, default `kiran_young` = speaker Kiran, young, moderate pitch: owner's pick 2026-12-18; consecutive lines of a chapter are read as one passage so the delivery flows) reads every `narration` line on GitHub's CPU runners (`ytauto/parler_tts.py`, `.github/workflows/ttsgh.yml`). Never clone a real person's voice (no creator, celebrity or 'famous storyteller'): the storytelling delivery is asked for in the style description. So write `narration` for a TTS reader: numbers and English words spelled phonetically in Telugu script, `...` and `,` for pauses, `?` for questions. `TTS_ENGINE=omnivoice` switches back to the old Kaggle OmniVoice path.
 

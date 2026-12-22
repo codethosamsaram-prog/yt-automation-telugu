@@ -10,7 +10,7 @@ on:
     inputs:
       storyboard: { description: "storyboard JSON in the repo", default: "output/storyboard.json" }
       takes_url: { description: "zip of the phone takes (beat_00..NN)", required: false }
-      voice: { description: "'tts' = no takes, Indic Parler-TTS reads the script (GitHub runners)", required: false }
+      voice: { description: "'tts' = no takes, Gemini Charon reads the script", required: false }
       minutes: { description: "length scale for short tests, e.g. 0.5", required: false }
       upload: { description: "upload to YouTube as private", type: boolean, default: true }
       force: { description: "re-render a topic already in logs/history.json (e.g. an unpublished private upload)", type: boolean, default: false }
@@ -131,18 +131,25 @@ jobs:
           VC=""; [ "$VOICE_CHANGE" = "true" ] && VC="--voice-change"
           python -m ytauto.cloud_takes --storyboard "$STORYBOARD" --zip-url "$TAKES_URL" $VC
 
-      - name: AI narration (no recording)
+      # owner 2026-12-22: "for every video keep same voice as Konark" = Gemini Charon, never a stand-in. Exit code 75 =
+      # Charon isn't available: the board is already held for pending-render, everything below is skipped, no failure.
+      - name: AI narration (Charon only)
+        id: tts
         if: steps.gate.outputs.go == '1' && (env.TAKES_URL == '' && env.VOICE == 'tts')
+        env:
+          RERENDER: ${{ steps.gate.outputs.rerender }}
         run: |
-          # owner 2026-12-17/18: the voice is fully AI (Kiran) and he no longer records, so no recorder email:
-          # one retry (GitHub runner hiccups), then the run fails and shows in Actions.
-          python -m ytauto.cloud_takes --storyboard "$STORYBOARD" --tts || {
+          say() { rc=0; python -m ytauto.cloud_takes --storyboard "$STORYBOARD" --tts || rc=$?; }
+          say
+          if [ "$rc" != 0 ] && [ "$rc" != 75 ]; then
             echo "::warning::AI narration failed once; retrying in 4 min (2026-12-19: a GitHub network outage outlasted a 2-min retry)"
-            sleep 240
-            python -m ytauto.cloud_takes --storyboard "$STORYBOARD" --tts; }
+            sleep 240; say
+          fi
+          if [ "$rc" = 75 ]; then echo "held=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          exit "$rc"
 
       - name: Render + QA (+ private upload)
-        if: steps.gate.outputs.go == '1'
+        if: steps.gate.outputs.go == '1' && steps.tts.outputs.held != '1'
         run: |
           # a test board can carry "minutes": 0.5 (short render with scaled limits)
           [ -z "$MINUTES" ] && MINUTES=$(python -c "import json,sys;print(json.load(open(sys.argv[1],encoding='utf-8')).get('minutes') or '')" "$STORYBOARD")
@@ -157,7 +164,7 @@ jobs:
       # owner 2026-12-16: the critic scores every render against EXPECTED_OUTPUT.md -> logs/critic/latest.json,
       # which the improver routine reads (CLAUDE.md "Improver mode"). Runs even when QA failed; never fails the job.
       - name: Critic
-        if: always() && steps.gate.outputs.go == '1'
+        if: always() && steps.gate.outputs.go == '1' && steps.tts.outputs.held != '1'
         run: python -m ytauto.critic render || true
 
       - name: Save the media cache, also after a failure (the AI images cost free quota)
@@ -170,7 +177,7 @@ jobs:
           key: media-${{ hashFiles(env.STORYBOARD) }}-${{ github.run_id }}
 
       - name: Keep the result for review
-        if: always() && steps.gate.outputs.go == '1'
+        if: always() && steps.gate.outputs.go == '1' && steps.tts.outputs.held != '1'
         uses: actions/upload-artifact@v4
         with:
           name: video-${{ github.run_number }}
@@ -201,7 +208,7 @@ jobs:
           bash tools/push_retry.sh || echo "::error::run log NOT saved (logs/history.json may miss this upload)"
 
       - name: Email - ready for review
-        if: steps.gate.outputs.go == '1' && (success() && env.UPLOAD == 'true')
+        if: steps.gate.outputs.go == '1' && steps.tts.outputs.held != '1' && (success() && env.UPLOAD == 'true')
         run: python -m ytauto.notify review
 
       - name: Email - failed
