@@ -1,0 +1,3806 @@
+{
+ "topic": "Chandrayaan-3: the plan for failure, the hop and the lander that still answers",
+ "category": "space",
+ "angle": "India landed four days after Russia crashed because ISRO designed for failure; Namakkal's Moon soil, the ocean of fire, the secret hop, and a dead lander that still answers NASA's laser",
+ "title": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan-3 Untold Story",
+ "thumbnail_text": "రష్యా కూలింది|మనం దిగాం!",
+ "thumbnail_visual": "a gold-foil Indian lunar lander standing proudly on the grey Moon in hard sunlight, behind it a fresh smoking-hot crater with scattered silver wreckage, a small blue Earth in the black sky, one thin green laser beam from space touching the lander",
+ "thumbnail_badge": "నిజమైన కథ",
+ "thumbnail_variants": [
+  {
+   "text": "చనిపోయినా|జవాబిస్తోంది!",
+   "visual": "a dark frozen gold-foil lander in the lunar night, a brilliant green laser beam from space hitting a tiny mirror on its top and bouncing back, black hills"
+  },
+  {
+   "text": "చంద్రుడి మీద|నిప్పుల సముద్రం!",
+   "visual": "the young Moon covered by a glowing orange ocean of molten rock, white crust plates floating, a tiny gold rover silhouette on the edge"
+  }
+ ],
+ "thumbnail_design": {
+  "subject": "close-up photograph of an Indian lunar lander, a boxy four-legged spacecraft wrapped in crinkled bright gold foil with dark solar panels on its sides, four landing legs with round feet, engine nozzles underneath, one hard white sunlight from the left, sharp foil texture, the whole lander inside the frame with empty space on every side, plain smooth black background with nothing else in it",
+  "scene": "real wide-angle photograph of the grey cratered surface of the Moon near the south pole under a black sky, in the middle a fresh dark crater with scattered torn silver metal wreckage of a crashed spacecraft, long razor-sharp shadows, a small bright blue Earth high in the sky at the centre, low rounded hills, empty black sky at the upper right, low camera, deep focus",
+  "big": [
+   [
+    "CHANDRAYAAN",
+    "white"
+   ],
+   [
+    " 3",
+    "yellow"
+   ]
+  ],
+  "label": "రష్యా FAIL! మనం ఎలా దిగాం?",
+  "tag": "ISRO  |  23 AUG 2023",
+  "chips": [
+   [
+    "19",
+    "MINUTES OF TERROR"
+   ],
+   [
+    "4",
+    "DAYS AFTER RUSSIA"
+   ]
+  ],
+  "glow": [
+   230,
+   190,
+   110
+  ],
+  "photos": [
+   {
+    "search": "Vikram lander Moon surface",
+    "title_has": "Image of Vikram lander on lunar surface",
+    "caption": "REAL: VIKRAM ON MOON"
+   },
+   {
+    "search": "Luna 25 crater",
+    "title_has": "Luna",
+    "caption": "REAL: LUNA 25 CRATER"
+   }
+  ]
+ },
+ "description": [
+  "చంద్రయాన్ టూ కూలిపోయిన రాత్రి నుంచి చంద్రయాన్ త్రీ దిగిన సాయంత్రం దాకా: ఇస్రో ఓటమికే ప్లాన్ ఎందుకు వేసింది, రష్యా లూనా ట్వంటీ ఫైవ్ నాలుగు రోజుల ముందే ఎలా కూలిపోయింది, తమిళనాడు నామక్కల్ రాయి చంద్రుడి మట్టిగా ఎలా మారింది.",
+  "ప్రజ్ఞాన్ కనిపెట్టిన సల్ఫర్, చంద్రుడి మీద ఒకప్పటి నిప్పుల సముద్రానికి ప్రూఫ్, విక్రమ్ చేసిన చిన్న జంప్, నిద్రపోయిన విక్రమ్ నాసా లేజర్‌కి ఇచ్చిన జవాబు, చంద్రయాన్ ఫోర్ ప్లాన్: అన్నీ ఇస్రో, నాసా, నేచర్ జర్నల్ ఆధారాలతో.",
+  "How Chandrayaan-3 landed near the Moon's south pole on 23 August 2023, four days after Russia's Luna 25 crashed: ISRO's failure-based design, the Namakkal anorthosite Moon soil, the 19-minute autonomous descent, sulphur and the lunar magma ocean, the 40 cm hop, NASA's laser ping of the silent Vikram lander, and Chandrayaan-4's plan to bring lunar soil home. Main sources: ISRO; NASA LRO; Nature (2024) APXS paper; Communications Earth & Environment (2025) ChaSTE paper; Scientific American; Press Information Bureau."
+ ],
+ "tags": [
+  "Chandrayaan 3",
+  "Chandrayaan-3 Telugu",
+  "ISRO Telugu",
+  "Vikram lander",
+  "Pragyan rover",
+  "Luna 25 crash",
+  "Chandrayaan 2 failure",
+  "Chandrayaan 4",
+  "Moon south pole",
+  "Lunar magma ocean",
+  "Vikram hop experiment",
+  "NASA laser Vikram",
+  "Space Telugu",
+  "Telugu documentary",
+  "Telugu facts"
+ ],
+ "chapters": [
+  "చివరి రెండు కిలోమీటర్లు",
+  "ఓటమి రాత్రి",
+  "ఓటమికే ప్లాన్",
+  "పంతొమ్మిది నిమిషాలు",
+  "పద్నాలుగు రోజుల రేస్",
+  "చనిపోయాక వచ్చిన జవాబు",
+  "తర్వాత ఏంటి?"
+ ],
+ "sources": [
+  {
+   "title": "Chandrayaan-3 details - ISRO",
+   "url": "https://www.isro.gov.in/Chandrayaan3_Details.html"
+  },
+  {
+   "title": "Laser instrument on LRO pings Indian Moon lander - NASA",
+   "url": "https://science.nasa.gov/missions/lro/laser-instrument-on-nasas-lro-successfully-pings-indian-moon-lander/"
+  },
+  {
+   "title": "Luna 25 impact crater - NASA",
+   "url": "https://www.nasa.gov/missions/lro/nasas-lro-observes-crater-likely-from-luna-25-impact/"
+  },
+  {
+   "title": "Vikram impact site - LROC, Arizona State University",
+   "url": "https://www.lroc.asu.edu/images/1131"
+  },
+  {
+   "title": "APXS elemental abundance at lunar high latitude - Nature (2024)",
+   "url": "https://www.nature.com/articles/s41586-024-07870-7"
+  },
+  {
+   "title": "ChaSTE temperatures - Communications Earth & Environment",
+   "url": "https://www.nature.com/articles/s43247-025-02114-6"
+  },
+  {
+   "title": "Chandrayaan-3 makes historic touchdown - Scientific American",
+   "url": "https://www.scientificamerican.com/article/chandrayaan-3-makes-historic-touchdown-on-the-moon/"
+  },
+  {
+   "title": "Failure lessons, S. Somanath - NYU Tandon",
+   "url": "https://engineering.nyu.edu/news/when-all-windows-align-former-isro-chairman-shares-how-india-engineered-its-successful-moon"
+  },
+  {
+   "title": "Failure-based design - Deccan Herald",
+   "url": "https://www.deccanherald.com/science/with-more-fuel-fail-safe-measures-for-smooth-touchdown-chandrayaan-3-to-leap-towards-moon-on-july-14-1235691.html"
+  },
+  {
+   "title": "LSS-ISAC-1 lunar soil simulant - Icarus (2021)",
+   "url": "https://doi.org/10.1016/j.icarus.2021.114511"
+  },
+  {
+   "title": "Propulsion Module returns - ISRO",
+   "url": "https://www.isro.gov.in/Ch3_Propulsion_Module_moved_from_Lunar_orbit_to_Earth_orbit.html"
+  },
+  {
+   "title": "Cabinet approves Chandrayaan-4 - PIB",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2055983"
+  }
+ ],
+ "comment": "చంద్రుడి సౌత్ పోల్ దగ్గర మంచు నిజంగా ఉందని మీరు నమ్ముతున్నారా? కామెంట్‌లో చెప్పండి.",
+ "music": "warm_mystery_piano",
+ "queue_order": 3,
+ "claims": [
+  {
+   "claim": "Chandrayaan-2's Vikram was nominal down to 2.1 km altitude, then contact was lost (7 September 2019 IST).",
+   "beats": [
+    0,
+    1,
+    12,
+    9,
+    10
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.planetary.org/articles/vikram-apparently-crash-lands",
+    "https://www.lroc.asu.edu/images/1131"
+   ],
+   "quote": "Vikram's descent was nominal until an altitude of 2.1 kilometers, and communications were lost shortly thereafter."
+  },
+  {
+   "claim": "Last telemetry: about 60 m/s vertical speed about 1 km from the site.",
+   "beats": [
+    11,
+    12
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.planetary.org/articles/vikram-apparently-crash-lands",
+    "https://www.scientificamerican.com/article/chandrayaan-3-makes-historic-touchdown-on-the-moon/",
+    "https://engineering.nyu.edu/news/when-all-windows-align-former-isro-chairman-shares-how-india-engineered-its-successful-moon"
+   ],
+   "quote": "a horizontal speed of about 48 meters per second and a vertical speed of about 60 meters per second, just over 1 kilometer from the landing site"
+  },
+  {
+   "claim": "Luna 25 hit the Moon on 19 August 2023, about 400 km short of its target, leaving a crater about 10 m wide.",
+   "beats": [
+    2,
+    3,
+    4,
+    50,
+    51,
+    52
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.nasa.gov/missions/lro/nasas-lro-observes-crater-likely-from-luna-25-impact/",
+    "https://www.lroc.asu.edu/images/1311",
+    "https://www.scientificamerican.com/article/chandrayaan-3-makes-historic-touchdown-on-the-moon/"
+   ],
+   "quote": "The new crater is about 10 meters in diameter ... about 400 kilometers short of Luna 25's intended landing point"
+  },
+  {
+   "claim": "ISRO chose a failure-based design for Chandrayaan-3.",
+   "beats": [
+    5,
+    26,
+    27,
+    28,
+    45,
+    122,
+    123
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.deccanherald.com/science/with-more-fuel-fail-safe-measures-for-smooth-touchdown-chandrayaan-3-to-leap-towards-moon-on-july-14-1235691.html",
+    "https://engineering.nyu.edu/news/when-all-windows-align-former-isro-chairman-shares-how-india-engineered-its-successful-moon",
+    "https://www.scientificamerican.com/article/chandrayaan-3-makes-historic-touchdown-on-the-moon/"
+   ],
+   "quote": "Instead of doing a success-based design like the Chandrayaan-2, we opted for a failure-based design in Chandrayaan-3."
+  },
+  {
+   "claim": "Shanmuga Subramanian spotted Vikram's debris as a single bright pixel; the LROC team confirmed it.",
+   "beats": [
+    13,
+    14,
+    15,
+    16
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.lroc.asu.edu/images/1131",
+    "https://www.nasa.gov/image-article/vikram-lander-found/"
+   ],
+   "quote": "Shanmuga Subramanian contacted the LRO project with a positive identification of debris."
+  },
+  {
+   "claim": "Chandrayaan-2's engines gave slightly more thrust than expected, errors piled up, and software limited how fast it could turn.",
+   "beats": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    59
+   ],
+   "status": "fact",
+   "sources": [
+    "https://engineering.nyu.edu/news/when-all-windows-align-former-isro-chairman-shares-how-india-engineered-its-successful-moon",
+    "https://www.scientificamerican.com/article/chandrayaan-3-makes-historic-touchdown-on-the-moon/",
+    "https://www.deccanherald.com/science/with-more-fuel-fail-safe-measures-for-smooth-touchdown-chandrayaan-3-to-leap-towards-moon-on-july-14-1235691.html"
+   ],
+   "quote": "software constraints on rotation rates, stepper motors that couldn't respond quickly enough to commands, and differential thrust between multiple engines"
+  },
+  {
+   "claim": "21 subsystems were improved, with helicopter and crane tests, a laser Doppler velocimeter, more fuel and legs for 3 m/s.",
+   "beats": [
+    29,
+    32,
+    33,
+    34,
+    39
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.scientificamerican.com/article/chandrayaan-3-makes-historic-touchdown-on-the-moon/",
+    "https://www.isro.gov.in/Chandrayaan3_Details.html",
+    "https://www.deccanherald.com/science/with-more-fuel-fail-safe-measures-for-smooth-touchdown-chandrayaan-3-to-leap-towards-moon-on-july-14-1235691.html"
+   ],
+   "quote": "There were improvements to 21 subsystems for Chandrayaan-3."
+  },
+  {
+   "claim": "The landing zone was 4 km x 2.5 km, 40 times larger than Chandrayaan-2's 500 m x 500 m.",
+   "beats": [
+    30,
+    31,
+    22
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.deccanherald.com/science/with-more-fuel-fail-safe-measures-for-smooth-touchdown-chandrayaan-3-to-leap-towards-moon-on-july-14-1235691.html",
+    "https://www.scientificamerican.com/article/chandrayaan-3-makes-historic-touchdown-on-the-moon/",
+    "https://engineering.nyu.edu/news/when-all-windows-align-former-isro-chairman-shares-how-india-engineered-its-successful-moon",
+    "https://www.isro.gov.in/Chandrayaan3_Details.html"
+   ],
+   "quote": "Feeding the coordinates of an area that is 40 times larger than the landing zone of Chandrayaan-2"
+  },
+  {
+   "claim": "ISRO's highland soil simulant was made from anorthosite of the Sittampundi complex, Namakkal; about 50 tonnes were powdered and sent.",
+   "beats": [
+    40,
+    42,
+    43,
+    44,
+    83
+   ],
+   "status": "fact",
+   "sources": [
+    "https://doi.org/10.1016/j.icarus.2021.114511",
+    "https://www.deccanchronicle.com/nation/current-affairs/150719/anorthosite-rocks-from-namakkal-sent-for-isro-tests.html",
+    "https://www.etvbharat.com/english/national/state/tamil-nadu/lunar-soil-from-tn-used-to-test-chandrayan-2-lander/na20190714071558135"
+   ],
+   "quote": "about 50 tonnes of 'Anorthosite' rock mined from Sitthampoondi-Kunnamalai village in Namakkal district"
+  },
+  {
+   "claim": "Simulant from the US cost about 150 USD (about Rs 10,000 in 2019) a kilo; the test facility needed at least 60-70 tonnes.",
+   "beats": [
+    41
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.etvbharat.com/english/national/state/tamil-nadu/lunar-soil-from-tn-used-to-test-chandrayan-2-lander/na20190714071558135",
+    "https://doi.org/10.1016/j.icarus.2021.114511"
+   ],
+   "quote": "the simulated Lunar Terrain Test Facility (LTTF) required at least 60-70 tonnes"
+  },
+  {
+   "claim": "Launched 14 July 2023 on LVM3 from Sriharikota; landed 40 days later, 23 August.",
+   "beats": [
+    46,
+    49,
+    53
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Chandrayaan3.html",
+    "https://www.isro.gov.in/Ch3_Propulsion_Module_moved_from_Lunar_orbit_to_Earth_orbit.html",
+    "https://www.scientificamerican.com/article/chandrayaan-3-makes-historic-touchdown-on-the-moon/"
+   ],
+   "quote": "The launch is scheduled for July 14, 2023, at 14:35 Hrs. IST from the Second Launch Pad, SDSC-SHAR, Sriharikota."
+  },
+  {
+   "claim": "The descent took about 19 minutes and was fully autonomous; signals take about three seconds to go and return.",
+   "beats": [
+    53,
+    54,
+    55,
+    64,
+    63,
+    65,
+    66
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.scientificamerican.com/article/chandrayaan-3-makes-historic-touchdown-on-the-moon/",
+    "https://www.isro.gov.in/Chandrayaan3_Details.html"
+   ],
+   "quote": "Chandrayaan-3's entire lunar descent had to be fully autonomous."
+  },
+  {
+   "claim": "Braking began at 30 km at about 1.7 km/s; four engines burned about 12 minutes and cut some 80% of the speed by 7 km; then a 10-second attitude hold, the phase where Chandrayaan-2 faltered.",
+   "beats": [
+    56,
+    57,
+    58,
+    59,
+    61,
+    62
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.scientificamerican.com/article/chandrayaan-3-makes-historic-touchdown-on-the-moon/",
+    "https://www.isro.gov.in/Chandrayaan3_Details.html",
+    "https://www.bbc.com/news/world-asia-india-66594520"
+   ],
+   "quote": "It was during the attitude hold phase that Chandrayaan-2 faltered."
+  },
+  {
+   "claim": "Vikram landed at 18:04 IST on 23 August 2023; India is the fourth country to land and the first near the south pole.",
+   "beats": [
+    67,
+    71,
+    70
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/media_isro/pdf/APXS_CH3.pdf",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2047363",
+    "https://www.bbc.com/news/world-asia-india-66594520"
+   ],
+   "quote": "India became the fourth country to land on the moon and the first to reach its southern polar region"
+  },
+  {
+   "claim": "Vikram and Pragyan were built to work for one lunar day (about 14 Earth days).",
+   "beats": [
+    8,
+    72,
+    73,
+    74,
+    95
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Ch3_Propulsion_Module_moved_from_Lunar_orbit_to_Earth_orbit.html",
+    "https://www.scientificamerican.com/article/chandrayaan-3-makes-historic-touchdown-on-the-moon/"
+   ],
+   "quote": "The scientific instruments in Lander and Rover were operated continuously for 1 lunar day as per the defined mission life."
+  },
+  {
+   "claim": "The 26 kg Pragyan rover travelled about 103 metres in ten days.",
+   "beats": [
+    75,
+    78
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/media_isro/pdf/APXS_CH3.pdf",
+    "https://www.isro.gov.in/Chandrayaan3_Details.html",
+    "https://www.bbc.com/news/world-asia-india-66594520"
+   ],
+   "quote": "explored the near-by area by traversing about 103 meters over the next ten days"
+  },
+  {
+   "claim": "LIBS confirmed sulphur near the south pole, which orbiters could not do.",
+   "beats": [
+    79,
+    80
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/LIBSResults.html",
+    "https://www.nature.com/articles/s41586-024-07870-7"
+   ],
+   "quote": "These in-situ measurements confirm the presence of Sulphur (S) in the region unambiguously"
+  },
+  {
+   "claim": "23 APXS measurements show uniform ferroan anorthosite, supporting the lunar magma ocean hypothesis.",
+   "beats": [
+    81,
+    82,
+    86,
+    83,
+    84,
+    85,
+    87,
+    94
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.nature.com/articles/s41586-024-07870-7",
+    "https://www.isro.gov.in/media_isro/pdf/APXS_CH3.pdf",
+    "https://science.nasa.gov/moon/facts/"
+   ],
+   "quote": "primarily composed of ferroan anorthosite (FAN), a product of the lunar magma ocean (LMO) crystallization"
+  },
+  {
+   "claim": "ChaSTE measured a peak surface temperature of 355 K (82 C) against an expected 330 K (57 C), because of a 6 degree sunward slope.",
+   "beats": [
+    88,
+    89,
+    90,
+    91,
+    94
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.nature.com/articles/s43247-025-02114-6",
+    "https://www.isro.gov.in/Chandrayaan3_Details.html"
+   ],
+   "quote": "The surface peak temperature of 355 K from ChaSTE is higher than expected(330 K) owing to its deployment on a sunward illuminated local slope region of 6°."
+  },
+  {
+   "claim": "Poleward slopes steeper than about 14 degrees could harbour water ice (a model result, not a discovery).",
+   "beats": [
+    92,
+    93,
+    124
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.nature.com/articles/s43247-025-02114-6",
+    "https://science.nasa.gov/moon/facts/"
+   ],
+   "quote": "larger poleward facing slopes(>14°) at high latitudes can harbour water-ice"
+  },
+  {
+   "claim": "The hop: Vikram rose about 40 cm and landed 30-40 cm away; put to sleep on 4 September 2023.",
+   "beats": [
+    96,
+    97,
+    98,
+    99,
+    100
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.newsonair.gov.in/vikram-lander-of-chandrayan-3-put-into-sleep-mode-hopes-for-its-awakening-on-22nd-september-isro",
+    "https://scroll.in/latest/1055384/chandrayaan-3-lander-makes-another-soft-landing-on-lunar-surface",
+    "https://engineering.nyu.edu/news/when-all-windows-align-former-isro-chairman-shares-how-india-engineered-its-successful-moon"
+   ],
+   "quote": "Vikram Lander fired the engines, elevated itself by about 40 cm as expected, and landed safely at a distance of 30- 40 cm away."
+  },
+  {
+   "claim": "ISRO tried to contact the lander and rover from 22 September 2023; no signal came.",
+   "beats": [
+    101,
+    102
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Chandrayaan3.html",
+    "https://www.deccanherald.com/science/space/no-signal-yet-from-vikram-pragyan-isro-2697635",
+    "https://www.tribuneindia.com/news/india/isro-makes-attempt-to-wake-up-chandrayaan-3s-lander-rover-no-signals-from-them-so-far-546808"
+   ],
+   "quote": "As of now, no signals have been received from them. Efforts to establish contact will continue"
+  },
+  {
+   "claim": "On 12 December 2023 NASA's LRO, 100 km away, got a laser return from the 5 cm retroreflector on Vikram, on the eighth try; it needs no power and can last for decades.",
+   "beats": [
+    6,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "status": "fact",
+   "sources": [
+    "https://science.nasa.gov/missions/lro/laser-instrument-on-nasas-lro-successfully-pings-indian-moon-lander/",
+    "https://www.isro.gov.in/Chandrayaan-3_lander_Instrument.html"
+   ],
+   "quote": "It took the altimeter eight tries to contact Vikram's retroreflector."
+  },
+  {
+   "claim": "The propulsion module was moved from lunar orbit to Earth orbit.",
+   "beats": [
+    110,
+    111,
+    112,
+    113,
+    114
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Ch3_Propulsion_Module_moved_from_Lunar_orbit_to_Earth_orbit.html",
+    "https://www.scientificamerican.com/article/chandrayaan-3-makes-historic-touchdown-on-the-moon/"
+   ],
+   "quote": "was moved from an orbit around Moon to an orbit around Earth"
+  },
+  {
+   "claim": "On 9 December 2026 ISRO's Chandrayaan-4 sample arm demonstration was reported; about 500-600 cubic centimetres of soil are planned; the Cabinet approved Rs 2,104.06 crore and an Indian Moon landing is planned by 2040.",
+   "beats": [
+    7,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "status": "fact",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2055983",
+    "https://www.indiandefensenews.in/2026/12/isro-showcases-chandrayaan-4-lunar.html"
+   ],
+   "quote": "The total fund requirement for the technology demonstration mission \"Chandrayaan-4\" is Rs. 2104.06 Crore."
+  },
+  {
+   "claim": "Chandrayaan-3 used a laser and a microwave altimeter; ispace's lander rejected a correct 3 km altitude jump in April 2023, ran out of fuel and crashed.",
+   "beats": [
+    34,
+    35,
+    36,
+    37,
+    38
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.scientificamerican.com/article/chandrayaan-3-makes-historic-touchdown-on-the-moon/",
+    "https://spacenews.com/software-problem-blamed-for-ispace-lunar-lander-crash/",
+    "https://www.isro.gov.in/Chandrayaan3_Details.html"
+   ],
+   "quote": "Chandrayaan-3 relied on two altimeters, one using lasers and the other using microwaves."
+  },
+  {
+   "claim": "The legs' sensors shut the engines; touchdown was below 2 m/s.",
+   "beats": [
+    68,
+    69
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.scientificamerican.com/article/chandrayaan-3-makes-historic-touchdown-on-the-moon/",
+    "https://www.isro.gov.in/Chandrayaan3_Details.html"
+   ],
+   "quote": "The touchdown was smooth; the vertical velocity was notably less than even the nominal upper bound of 2 meters per second"
+  },
+  {
+   "claim": "The rover talks only to the lander; the Chandrayaan-2 orbiter is a contingency link.",
+   "beats": [
+    76,
+    77
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Chandrayaan3_Details.html",
+    "https://www.bbc.com/news/world-asia-india-66594520"
+   ],
+   "quote": "Rover: Communicates only with Lander. ... Chandrayaan-2 Orbiter is also planned for contingency link."
+  },
+  {
+   "claim": "ISRO raises the orbit in steps on an existing rocket instead of building a more powerful one.",
+   "beats": [
+    47,
+    48
+   ],
+   "status": "fact",
+   "sources": [
+    "https://engineering.nyu.edu/news/when-all-windows-align-former-isro-chairman-shares-how-india-engineered-its-successful-moon",
+    "https://www.isro.gov.in/Ch3_Propulsion_Module_moved_from_Lunar_orbit_to_Earth_orbit.html"
+   ],
+   "quote": "using existing rockets with efficient orbital maneuvering rather than building more powerful launch vehicles"
+  },
+  {
+   "claim": "The minister's figures: Russia's mission Rs 16,000 crore, Chandrayaan-3 about Rs 600 crore.",
+   "beats": [
+    121
+   ],
+   "status": "fact",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1952448",
+    "https://www.globalsecurity.org/space/library/news/2023/space-230826-india-pib01.htm"
+   ],
+   "quote": "The Russian moon mission, that was unsuccessful, cost Rs.16,000 crore, and our (Chandrayaan-3) mission cost just around Rs.600 crore."
+  }
+ ],
+ "shorts": [
+  {
+   "from": 13,
+   "to": 19,
+   "title": "ఒక్క పిక్సెల్‌తో విక్రమ్ దొరికింది! | The Man Who Found Vikram"
+  },
+  {
+   "from": 40,
+   "to": 44,
+   "title": "చంద్రుడి మట్టి తమిళనాడులో?! | Moon Soil from Namakkal"
+  },
+  {
+   "from": 84,
+   "to": 91,
+   "title": "చంద్రుడి మీద నిప్పుల సముద్రం! | Moon's Magma Ocean"
+  },
+  {
+   "from": 101,
+   "to": 109,
+   "title": "చనిపోయిన విక్రమ్ జవాబిచ్చింది! | NASA Pings Vikram"
+  }
+ ],
+ "clip_board": "chandrayaan3",
+ "beats": [
+  {
+   "narration": "చంద్రుడి నేలకి ఇంకా రెండు కిలోమీటర్లు. అంతే... విక్రమ్ మౌనంగా మారిపోయింది.",
+   "narration_roman": "Chandrudi nelaki inkaa rendu kilometerlu. Anthe... Vikram mounamgaa maaripoyindhi.",
+   "chapter": 0,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath, tilting as it falls towards the cratered Moon",
+      "moment": "the lander loses control just above the surface",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "low angle looking up, 24 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "the grey ground rushing closer, gold foil catching the hard sun, one side in black shadow",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_right",
+     "label": "2 KM TO GO",
+     "label_te": "ఇంకా రెండు కిలోమీటర్లే",
+     "clip": {
+      "t0": "the gold-foil lander descends steadily above grey craters in hard sunlight.",
+      "t1": "it begins to tilt and swing sideways as the cratered ground rises quickly towards it.",
+      "t2": "it turns past the horizontal and drops out of the bottom of the frame towards a dark crater.",
+      "camera": "camera falls with the lander, slight shake",
+      "physics": "vacuum: no smoke, no flame trails; a heavy craft rotating slowly",
+      "sound": "a low rumble that suddenly cuts to silence"
+     },
+     "clip_from": "text",
+     "hero": true
+    }
+   ]
+  },
+  {
+   "narration": "అది ట్వంటీ నైన్టీన్, సెప్టెంబర్ ఏడు అర్ధరాత్రి. బెంగళూరు కంట్రోల్ రూమ్ గడ్డకట్టింది.",
+   "narration_roman": "Adhi twenty nineteen, September edu ardharaathri. Bengaluru control room gaddakattindhi.",
+   "chapter": 0,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "rows of Indian space engineers staring at a wall screen where a green line has stopped",
+   "shots": [
+    {
+     "still": {
+      "subject": "rows of Indian space engineers staring at a wall screen where a green line has stopped",
+      "moment": "the signal line freezes",
+      "people": "Indian engineers, men and women in their 30s-50s, shirts, sarees and ID cards, seen from behind, faces not visible",
+      "setting": "an Indian space mission control room at night: rows of desks, computer monitors, large wall screens with curves",
+      "weather": "still air indoors",
+      "light": "blue monitor glow with small warm desk lamps",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "teal shadows, warm highlights, tense documentary look",
+      "details": "a green dotted curve that ends in mid-air, hands on heads, cold tea cups",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out"
+    },
+    {
+     "search": "Chandrayaan-2 Vikram lander",
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "నాలుగేళ్ల తర్వాత మళ్ళీ బయల్దేరాం. దిగడానికి నాలుగు రోజుల ముందు, రష్యా ల్యాండర్ కూలిపోయింది!",
+   "narration_roman": "Naalugella tharvaatha malli bayaldheraam. Dhigadaaniki naalugu rojula mundhu, Russia lander koolipoyindhi!",
+   "chapter": 0,
+   "search": "Luna 25 crater",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "NASA's LRO Observes Crater Likely from Luna 25 Impact",
+     "source": "NASA: https://www.nasa.gov/missions/lro/nasas-lro-observes-crater-likely-from-luna-25-impact/",
+     "headline": "LUNA 25 CRASHES",
+     "paragraphs": [
+      "During its descent, Luna 25 experienced an anomaly that caused it to impact the surface of the Moon on Aug. 19.",
+      "The new crater is about 10 meters in diameter."
+     ],
+     "highlight": [
+      "During its descent, Luna 25 experienced an anomaly that caused it to impact the surface of the Moon on Aug. 19."
+     ],
+     "style": "news",
+     "outlet": "NASA",
+     "date": "31 Aug 2023"
+    }
+   }
+  },
+  {
+   "narration": "అంత అనుభవం ఉన్న రష్యానే ఫెయిలైంది. మరి మనం ఎలా దిగాం?",
+   "narration_roman": "Antha anubhavam unna Russia ne fail ayindhi. Mari manam elaa dhigaam?",
+   "chapter": 0,
+   "search": "Luna-25 impact crater",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Luna-25 impact crater",
+   "shots": [
+    {
+     "search": "Luna-25 impact crater",
+     "motion": "pan_left"
+    },
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath standing safely on the Moon",
+      "moment": "the lander that made it",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "dust settled around four feet, a long black shadow, hills behind",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in",
+     "cue": "మనం"
+    }
+   ]
+  },
+  {
+   "narration": "అప్పటికి అయిదేళ్లలో ఆరు ల్యాండర్లు ట్రై చేస్తే, నాలుగు నేలకి గుద్దుకున్నాయి.",
+   "narration_roman": "Appatiki ayidhellalo aaru landerlu try chesthe, naalugu nelaki guddhukunnaayi.",
+   "chapter": 0,
+   "search": "Full moon",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Full moon",
+   "shots": [
+    {
+     "footage": "moon",
+     "search": "Full moon",
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "దీని వెనక ఒక వింత ప్లాన్ ఉంది. గెలవడం ఎలా అని కాదు, మనం ఎన్ని రకాలుగా ఓడిపోవచ్చు అని వేసిన ప్లాన్.",
+   "narration_roman": "Dheeni venaka oka vintha plan undhi. Gelavadam elaa ani kaadhu, manam enni rakaalugaa odipovachu ani vesina plan.",
+   "chapter": 0,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "an engineering whiteboard covered with failure trees and crossed-out boxes beside a small lander model",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "an engineering whiteboard covered with failure trees and crossed-out boxes beside a small lander model",
+      "moment": "a plan built around failure",
+      "people": "Indian engineers, men and women in their 30s-50s, shirts, sarees and ID cards, seen from behind, faces not visible",
+      "setting": "a large Indian spacecraft test hall: white walls, yellow cranes, gold-foil spacecraft, engineers in white coats",
+      "weather": "still air indoors",
+      "light": "bright white hall lights, soft reflections on gold foil",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "clean neutral whites with gold accents, documentary look",
+      "details": "red marker crosses, arrows, sticky notes, one gold foil model",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_right",
+     "label": "PLAN: FAILURE",
+     "label_te": "ఓటమికే ప్లాన్"
+    }
+   ]
+  },
+  {
+   "narration": "ఇంకో విషయం, ఇప్పుడు విక్రమ్ చనిపోయింది. అయినా నాసా పిలిస్తే, ఇంకా జవాబిస్తోంది!",
+   "narration_roman": "Inko vishayam, ippudu Vikram chanipoyindhi. Ayinaa NASA pilisthe, inkaa javaabisthondhi!",
+   "chapter": 0,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath dark and frozen in the lunar night, a thin green laser beam from the sky touching a tiny dome on its top",
+      "moment": "a dead lander answers a laser",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "almost total darkness, one thin green beam",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "frost-cold metal, one bright green glint, black hills",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out",
+     "label": "IT STILL ANSWERS"
+    }
+   ]
+  },
+  {
+   "narration": "ఈ డిసెంబర్‌లోనే ఇస్రో, చంద్రుడి మట్టిని తెచ్చే రోబో చేతిని చూపించింది.",
+   "narration_roman": "Ee December lone ISRO, chandrudi mattini theche robo chethini choopinchindhi.",
+   "chapter": 0,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "ISRO Showcases Chandrayaan-4 Lunar Sample Collection And Transfer Technology",
+     "source": "https://www.indiandefensenews.in/2026/12/isro-showcases-chandrayaan-4-lunar.html",
+     "headline": "CHANDRAYAAN-4 ARM",
+     "paragraphs": [
+      "During the demonstration, the system successfully dug into a simulated lunar surface, gathered material and deposited it into a dedicated storage container before preparing it for transfer to another module."
+     ],
+     "highlight": [
+      "the system successfully dug into a simulated lunar surface"
+     ],
+     "style": "news",
+     "outlet": "Indian Defence News",
+     "date": "9 Dec 2026"
+    }
+   }
+  },
+  {
+   "narration": "ఆ చేతికి దారి చూపింది చంద్రయాన్ త్రీ. ఆ పద్నాలుగు రోజుల కథ, ఇస్రో రికార్డులతో చూద్దాం.",
+   "narration_roman": "Aa chethiki dhaari choopindhi Chandrayaan three. Aa padhnaalugu rojula katha, ISRO recordulatho choodhdhaam.",
+   "chapter": 0,
+   "search": "LVM3 M4 Chandrayaan-3",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: LVM3 M4 Chandrayaan-3",
+   "shots": [
+    {
+     "search": "LVM3 M4 Chandrayaan-3",
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "ముందు ఆ ఓటమి రాత్రికి వెళ్దాం. అసలు ఏం తప్పు జరిగింది?",
+   "narration_roman": "Mundhu aa otami raathriki veldhaam. Asalu em thappu jarigindhi?",
+   "chapter": 1,
+   "search": "GSLV Mk III M1, Chandrayaan-2 Lifting off",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: GSLV Mk III M1, Chandrayaan-2 Lifting off",
+   "shots": [
+    {
+     "search": "GSLV Mk III M1, Chandrayaan-2 Lifting off",
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "చంద్రయాన్ టూ బాగానే వెళ్ళింది. ముప్పై కిలోమీటర్ల నుంచి రెండు కిలోమీటర్ల దాకా అంతా ఓకే.",
+   "narration_roman": "Chandrayaan two baagaane vellindhi. Muppai kilometerla nunchi rendu kilometerla dhaakaa anthaa okay.",
+   "chapter": 1,
+   "search": "GSLV Mk III M1 vehicle at the Second Launch Pad",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: GSLV Mk III M1 vehicle at the Second Launch Pad",
+   "shots": [
+    {
+     "search": "GSLV Mk III M1 vehicle at the Second Launch Pad",
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "స్క్రీన్ మీద చివరి లెక్క, కిందికి సెకనుకి దాదాపు అరవై మీటర్ల వేగం.",
+   "narration_roman": "Screen meedha chivari lekka, kindhiki second ki dhaadhaapu aravai meterla vegam.",
+   "chapter": 1,
+   "search": "Chandrayaan-2 launch GSLV",
+   "visual_type": "ai_image",
+   "visual": "a close view of a control screen with a falling curve reflected in a pair of spectacles",
+   "shots": [
+    {
+     "still": {
+      "subject": "a close view of a control screen with a falling curve reflected in a pair of spectacles",
+      "moment": "the last numbers arrive",
+      "people": "Indian engineers, men and women in their 30s-50s, shirts, sarees and ID cards, seen from behind, faces not visible",
+      "setting": "an Indian space mission control room at night: rows of desks, computer monitors, large wall screens with curves",
+      "weather": "still air indoors",
+      "light": "blue monitor glow with small warm desk lamps",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "teal shadows, warm highlights, tense documentary look",
+      "details": "reflected green line, sweat, dark room",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_right",
+     "label": "60 M/S"
+    }
+   ],
+   "callout": "60 m/s"
+  },
+  {
+   "narration": "అంటే హైవే మీద కారు కంటే రెండు రెట్లు స్పీడ్‌గా, నేల వైపు దూసుకెళ్తోంది.",
+   "narration_roman": "Ante highway meedha car kante rendu retlu speed gaa, nela vaipu dhoosukelthondhi.",
+   "chapter": 1,
+   "search": "Chandrayaan-2 launch GSLV",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath streaking low over a field of craters",
+      "moment": "the lander falls far too fast",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "blurred craters below, tilted horizon",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "తర్వాతి వారాల్లో నాసా ఫోటోలు తీసింది. కానీ విక్రమ్ ఎక్కడ పడిందో తెలియలేదు.",
+   "narration_roman": "Tharvaathi vaaraallo NASA photolu theesindhi. Kaani Vikram ekkada padindho theliyaledhu.",
+   "chapter": 1,
+   "search": "Lunar Reconnaissance Orbiter",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Lunar Reconnaissance Orbiter",
+   "shots": [
+    {
+     "search": "Lunar Reconnaissance Orbiter",
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ ఫోటోలని పబ్లిక్‌లో పెడితే, షణ్ముగ సుబ్రమణ్యన్ అనే ఆయన ఒక్కో చుక్కా వెతికారు.",
+   "narration_roman": "Aa photolani public lo pedithe, Shanmuga Subramanian ane aayana okko chukkaa vethikaaru.",
+   "chapter": 1,
+   "search": "Chandrayaan-2 launch GSLV",
+   "visual_type": "ai_image",
+   "visual": "a small Indian bedroom desk at midnight, a laptop showing a grey cratered map being zoomed in",
+   "shots": [
+    {
+     "still": {
+      "subject": "a small Indian bedroom desk at midnight, a laptop showing a grey cratered map being zoomed in",
+      "moment": "one man searches the Moon",
+      "people": "one Indian man seen only from behind, face not visible",
+      "setting": "a modest Indian apartment room at night",
+      "weather": "warm still night",
+      "light": "laptop glow only",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "a steel coffee tumbler, a notebook full of coordinates, a ceiling fan",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆయనకి దొరికింది ఒకే ఒక్క తెల్ల పిక్సెల్. అదే విక్రమ్ ముక్క!",
+   "narration_roman": "Aayanaki dhorikindhi oke okka thella pixel. Adhe Vikram mukka!",
+   "chapter": 1,
+   "search": "Chandrayaan-2 Vikram lander Impact",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "reveal": true,
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Vikram Lander Found",
+     "source": "LROC, Arizona State University: https://www.lroc.asu.edu/images/1131",
+     "headline": "ONE BRIGHT PIXEL",
+     "paragraphs": [
+      "Shanmuga Subramanian contacted the LRO project with a positive identification of debris.",
+      "The debris first located by Shanmuga is about 750 meters northwest of the main crash site and was a single bright pixel identification in that first mosaic."
+     ],
+     "highlight": [
+      "Shanmuga Subramanian contacted the LRO project with a positive identification of debris."
+     ]
+    }
+   }
+  },
+  {
+   "narration": "నాసా కూడా చెక్ చేసి, అవును ఇదే అని తేల్చి చెప్పింది.",
+   "narration_roman": "NASA kooda check chesi, avunu idhe ani thelchi cheppindhi.",
+   "chapter": 1,
+   "search": "Vikram lander impact",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Vikram lander impact",
+   "shots": [
+    {
+     "search": "Vikram lander impact",
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "ఇప్పుడు అసలు కారణం. కిందికి దిగేటప్పుడు ఇంజన్లు అనుకున్నదాని కంటే కాస్త ఎక్కువ బలం ఇచ్చాయి.",
+   "narration_roman": "Ippudu asalu kaaranam. Kindhiki dhigetappudu enginelu anukunnadhaani kante kaastha ekkuva balam ichaayi.",
+   "chapter": 1,
+   "search": "Chandrayaan-2 launch GSLV",
+   "visual_type": "ai_image",
+   "visual": "the underside of a gold-foil lunar lander with its engine nozzles glowing faint orange",
+   "shots": [
+    {
+     "still": {
+      "subject": "the underside of a gold-foil lunar lander with its engine nozzles glowing faint orange",
+      "moment": "the engines push a little too hard",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "extreme close-up from below, 35 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "metal nozzles, faint glow, grey Moon far below",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "ఒక చిన్న వాల్వ్ సరిగ్గా పనిచేయలేదు. లెక్క తప్పింది.",
+   "narration_roman": "Oka chinna valve sariggaa panicheyaledhu. Lekka thappindhi.",
+   "chapter": 1,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "a small metal fuel valve with thin pipes under a gold-foil spacecraft, one drop of frost on it",
+   "shots": [
+    {
+     "still": {
+      "subject": "a small metal fuel valve with thin pipes under a gold-foil spacecraft, one drop of frost on it",
+      "moment": "one small valve misbehaves",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "macro close-up, 100 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "steel pipes, tiny bolts, gold foil",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ చిన్న తేడా సెకను సెకనుకీ పెరిగింది. కంప్యూటర్ దాన్ని వెంటనే సరిచేయలేదు.",
+   "narration_roman": "Aa chinna thedaa second second kee perigindhi. Computer dhaanni ventane saricheyaledhu.",
+   "chapter": 1,
+   "search": "Chandrayaan-2 launch GSLV",
+   "visual_type": "ai_image",
+   "visual": "two glowing flight paths over the Moon, a planned one and a real one drifting apart",
+   "shots": [
+    {
+     "still": {
+      "subject": "two glowing flight paths over the Moon, a planned one and a real one drifting apart",
+      "moment": "a tiny error keeps growing",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "thin blue and red lines separating over the craters",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "దాన్ని ఆ స్టేజ్ అయ్యాకే సరిచేయాలని కోడ్‌లో రాసి ఉంది. అప్పటికే ఆలస్యం అయిపోయింది.",
+   "narration_roman": "Dhaanni aa stage ayyaake saricheyaalani code lo raasi undhi. Appatike aalasyam ayipoyindhi.",
+   "chapter": 1,
+   "search": "GSLV Mk III M1, Chandrayaan-2 Pragyan rover mounted on the ramp of Vikram lander",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: GSLV Mk III M1, Chandrayaan-2 Pragyan rover mounted on the ramp of Vikram lander",
+   "shots": [
+    {
+     "search": "GSLV Mk III M1, Chandrayaan-2 Pragyan rover mounted on the ramp of Vikram lander",
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "తప్పు తెలిసి విక్రమ్ వేగంగా తిరగబోయింది. సాఫ్ట్‌వేర్ మాత్రం అంత వేగానికి ఒప్పుకోలేదు.",
+   "narration_roman": "Thappu thelisi Vikram vegamgaa thiragaboyindhi. Software maathram antha vegaaniki oppukoledhu.",
+   "chapter": 1,
+   "search": "Chandrayaan-2 launch GSLV",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath trying to swing upright, small side thrusters firing",
+      "moment": "it turns, but not fast enough",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "tiny white puffs from side thrusters, tilted horizon",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in",
+     "cue": "తిరగబోయింది"
+    }
+   ]
+  },
+  {
+   "narration": "పైగా దిగాల్సిన చోటు కూడా చిన్నదే, అర కిలోమీటర్ పొడవు, అర కిలోమీటర్ వెడల్పు.",
+   "narration_roman": "Paigaa dhigaalsina chotu kooda chinnadhe, ara kilometer podavu, ara kilometer vedalpu.",
+   "chapter": 1,
+   "search": "Chandrayaan-2 launch GSLV",
+   "visual_type": "ai_image",
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "CHANDRAYAAN-2: WHAT WENT WRONG",
+     "items": [
+      {
+       "text": "Extra engine thrust",
+       "ok": false,
+       "at": 0.5
+      },
+      {
+       "text": "Errors piled up",
+       "ok": false,
+       "at": 2.0
+      },
+      {
+       "text": "Turn speed limit",
+       "ok": false,
+       "at": 3.5
+      },
+      {
+       "text": "500 m x 500 m target",
+       "ok": false,
+       "at": 5.0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "అప్పటి ఇస్రో చీఫ్ సోమనాథ్ దీన్ని కిటికీలతో పోల్చారు. అన్ని కిటికీలూ ఒకే లైన్‌లోకి వచ్చాయి.",
+   "narration_roman": "Appati ISRO chief Somanath dheenni kitikeelatho polchaaru. Anni kitikeeloo oke line loki vachaayi.",
+   "chapter": 1,
+   "search": "Chandrayaan-2 launch GSLV",
+   "visual_type": "ai_image",
+   "visual": "a row of old Indian rooms seen straight through, every window open and lined up to a point of light",
+   "shots": [
+    {
+     "still": {
+      "subject": "a row of old Indian rooms seen straight through, every window open and lined up to a point of light",
+      "moment": "all the windows line up",
+      "people": "no people visible",
+      "setting": "a long corridor of old Indian rooms, wooden windows",
+      "weather": "still dusty air",
+      "light": "one beam of sunlight through all the windows",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "wooden shutters, dust in the light beam",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "ఒక్కో తప్పు విడిగా ఉంటే ఏం కాదు. అన్నీ ఒకే రాత్రి, ఒకే నిమిషంలో కలిశాయి, విక్రమ్ కుప్పకూలింది.",
+   "narration_roman": "Okko thappu vidigaa unte em kaadhu. Anni oke raathri, oke nimishamlo kalisaayi, Vikram kuppakoolindhi.",
+   "chapter": 1,
+   "search": "Chandrayaan-2 launch GSLV",
+   "visual_type": "ai_image",
+   "visual": "a fresh small impact scar on the grey Moon with scattered gold foil fragments",
+   "shots": [
+    {
+     "still": {
+      "subject": "a fresh small impact scar on the grey Moon with scattered gold foil fragments",
+      "moment": "the crash site in silence",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "tiny shining fragments, streaks of disturbed dust",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "ఇస్రో ఈ నిజాలని చంద్రుడి మీదకి వెళ్ళి తెలుసుకోలేదు. ఏళ్ళ తరబడి కంప్యూటర్‌లో మళ్ళీ మళ్ళీ కూల్చి చూసింది.",
+   "narration_roman": "ISRO ee nijaalani chandrudi meedhaki velli thelusukoledhu. Ella tharabadi computer lo malli malli koolchi choosindhi.",
+   "chapter": 1,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "a wall of old computer monitors each showing the same lander crashing in a different way",
+   "shots": [
+    {
+     "still": {
+      "subject": "a wall of old computer monitors each showing the same lander crashing in a different way",
+      "moment": "the crash is replayed again and again",
+      "people": "Indian engineers, men and women in their 30s-50s, shirts, sarees and ID cards, seen from behind, faces not visible",
+      "setting": "an Indian space mission control room at night: rows of desks, computer monitors, large wall screens with curves",
+      "weather": "still air indoors",
+      "light": "blue monitor glow with small warm desk lamps",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "teal shadows, warm highlights, tense documentary look",
+      "details": "blue screens, a tired engineer's shoulder, tea cups",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "అప్పుడే కథ అడ్డం తిరిగింది. ఇస్రో తన ఆలోచననే తలకిందులు చేసింది.",
+   "narration_roman": "Appude katha addam thirigindhi. ISRO thana aalochanane thalakindhulu chesindhi.",
+   "chapter": 2,
+   "search": "Chandrayaan-3 lander in clean-room",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Chandrayaan-3 lander in clean-room",
+   "shots": [
+    {
+     "search": "Chandrayaan-3 lander in clean-room",
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "ఓడిపోయిన టీమే మళ్ళీ కూర్చుంది. ఈసారి తమ డిజైన్‌కి తామే శత్రువులయ్యారు.",
+   "narration_roman": "Odipoyina teame malli koorchundhi. Eesaari thama design ki thaame sathruvulayyaaru.",
+   "chapter": 2,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "a long meeting table seen from above, engineers leaning over a big lander drawing with red pens",
+   "shots": [
+    {
+     "still": {
+      "subject": "a long meeting table seen from above, engineers leaning over a big lander drawing with red pens",
+      "moment": "the team attacks its own design",
+      "people": "Indian engineers, men and women in their 30s-50s, shirts, sarees and ID cards, seen from behind, faces not visible",
+      "setting": "a large Indian spacecraft test hall: white walls, yellow cranes, gold-foil spacecraft, engineers in white coats",
+      "weather": "still air indoors",
+      "light": "bright white hall lights, soft reflections on gold foil",
+      "camera": "top-down, 35 mm lens",
+      "grade": "clean neutral whites with gold accents, documentary look",
+      "details": "red circles on paper, coffee stains, rolled drawings",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "ఏది గెలిపిస్తుంది అని కాదు, ఏవేవి ఫెయిల్ కావచ్చు అని లిస్ట్ రాశారు.",
+   "narration_roman": "Edhi gelipisthundhi ani kaadhu, evevi fail kaavachu ani list raasaaru.",
+   "chapter": 2,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "With more fuel, fail-safe measures for smooth touchdown, Chandrayaan-3 to leap towards moon on July 14",
+     "source": "Deccan Herald: https://www.deccanherald.com/science/with-more-fuel-fail-safe-measures-for-smooth-touchdown-chandrayaan-3-to-leap-towards-moon-on-july-14-1235691.html",
+     "headline": "FAILURE-BASED DESIGN",
+     "paragraphs": [
+      "“Instead of doing a success-based design like the Chandrayaan-2, we opted for a failure-based design in Chandrayaan-3. We extensively looked at the things that can fail and how to protect them,” Isro Chairman Somanath said."
+     ],
+     "highlight": [
+      "We extensively looked at the things that can fail and how to protect them"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ల్యాండర్‌లో ఏకంగా ఇరవై ఒక్క సిస్టమ్స్‌ని మెరుగుపరిచారు.",
+   "narration_roman": "Lander lo ekamgaa iravai okka systems ni meruguparichaaru.",
+   "chapter": 2,
+   "search": "Chandrayaan-3 lander clean room",
+   "visual_type": "ai_image",
+   "visual": "engineers in white coats fitting sensors to a gold-foil lander on a stand",
+   "shots": [
+    {
+     "still": {
+      "subject": "engineers in white coats fitting sensors to a gold-foil lander on a stand",
+      "moment": "every system is reworked",
+      "people": "Indian engineers, men and women in their 30s-50s, shirts, sarees and ID cards, seen from behind, faces not visible",
+      "setting": "a large Indian spacecraft test hall: white walls, yellow cranes, gold-foil spacecraft, engineers in white coats",
+      "weather": "still air indoors",
+      "light": "bright white hall lights, soft reflections on gold foil",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "clean neutral whites with gold accents, documentary look",
+      "details": "cables, torque tools, gold foil, a red warning tag",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in",
+     "label": "21 UPGRADES",
+     "label_te": "ఇరవై ఒక్క మార్పులు"
+    }
+   ],
+   "callout": "21"
+  },
+  {
+   "narration": "దిగే చోటు నలభై రెట్లు పెద్దది చేశారు. అంటే గల్లీ క్రికెట్ నుంచి పెద్ద స్టేడియంకి మారినట్టు.",
+   "narration_roman": "Dhige chotu nalabhai retlu peddhadhi chesaaru. Ante galli cricket nunchi peddha stadium ki maarinattu.",
+   "chapter": 2,
+   "search": "Chandrayaan-3 lander clean room",
+   "visual_type": "ai_image",
+   "visual": "a glowing rectangle far larger than a small square drawn on grey lunar highlands",
+   "shots": [
+    {
+     "still": {
+      "subject": "a glowing rectangle far larger than a small square drawn on grey lunar highlands",
+      "moment": "the landing zone grows forty times",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "top-down aerial view, 50 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "two outlines over craters, one tiny and one huge",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ స్థలాన్ని మూడు వేల తొమ్మిది వందల గళ్ళుగా కోశారు. ఒక్కో గడి ఎంత సేఫో ముందే లెక్కేశారు.",
+   "narration_roman": "Aa sthalaanni moodu vela thommidhi vandhala gallugaa kosaaru. Okko gadi entha safe o mundhe lekkesaaru.",
+   "chapter": 2,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "a chessboard-like glowing grid laid over grey lunar craters, some squares green and some red",
+   "shots": [
+    {
+     "still": {
+      "subject": "a chessboard-like glowing grid laid over grey lunar craters, some squares green and some red",
+      "moment": "the landing zone becomes a grid",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "top-down aerial view, 50 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "thin light lines, green and red squares, craters",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in"
+    }
+   ],
+   "callout": "3,900",
+   "callout_sub": "గళ్ళు"
+  },
+  {
+   "narration": "ఇంధనం పెంచారు. దిగబోయే చోటు బాగోలేదనిపిస్తే, తొందరపడకుండా పక్కకి వెళ్ళి ఇంకో చోటు వెతుక్కోవచ్చు.",
+   "narration_roman": "Indhanam penchaaru. Dhigaboye chotu baagoledhanipisthe, thondharapadakundaa pakkaki velli inko chotu vethukkovachu.",
+   "chapter": 2,
+   "search": "Chandrayaan-3 lander clean room",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath hovering and sliding sideways above a boulder field",
+      "moment": "it moves to a safer spot",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "boulders below, a smooth patch ahead",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "కాళ్ళని ఇంకా గట్టిగా చేశారు. సెకనుకి మూడు మీటర్ల వేగంతో గుద్దినా తట్టుకోవాలి.",
+   "narration_roman": "Kaallani inkaa gattigaa chesaaru. Second ki moodu meterla vegamtho guddhinaa thattukovaali.",
+   "chapter": 2,
+   "search": "Chandrayaan-3 lander clean room",
+   "visual_type": "ai_image",
+   "visual": "the shock-absorbing metal leg of a lunar lander slamming into a bed of grey powder in a test hall",
+   "shots": [
+    {
+     "still": {
+      "subject": "the shock-absorbing metal leg of a lunar lander slamming into a bed of grey powder in a test hall",
+      "moment": "the leg takes the hit",
+      "people": "Indian engineers, men and women in their 30s-50s, shirts, sarees and ID cards, seen from behind, faces not visible",
+      "setting": "a large Indian spacecraft test hall: white walls, yellow cranes, gold-foil spacecraft, engineers in white coats",
+      "weather": "still air indoors",
+      "light": "bright white hall lights, soft reflections on gold foil",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "clean neutral whites with gold accents, documentary look",
+      "details": "powder spraying, hydraulic strut compressing",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_left",
+     "clip": {
+      "t0": "a gold-foil lander leg hangs above a deep bed of grey powder in a white test hall.",
+      "t1": "it drops and hits the powder hard, the metal strut compresses and grey powder bursts outwards.",
+      "t2": "the leg settles, still upright, while powder falls back around the round foot.",
+      "camera": "locked low close-up, slight shake on impact",
+      "physics": "heavy metal weight, powder falling with Earth gravity",
+      "sound": "a heavy metal thud, falling grit"
+     },
+     "clip_from": "text"
+    },
+    {
+     "search": "Chandrayaan-3 lander in clean-room",
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "నేలతో పోలిస్తే ఎంత వేగంలో ఉన్నామో నేరుగా చెప్పే కొత్త లేజర్ పెట్టారు.",
+   "narration_roman": "Nelatho polisthe entha vegamlo unnaamo nerugaa cheppe kottha laser pettaaru.",
+   "chapter": 2,
+   "search": "Chandrayaan-3 lander clean room",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath sending four thin laser beams down to the surface",
+      "moment": "a laser measures the speed",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "four thin red beams on grey dust",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఎత్తు కొలవడానికి ఒకటి కాదు, రెండు యంత్రాలు. ఒకటి లేజర్, ఇంకోటి మైక్రోవేవ్.",
+   "narration_roman": "Eththu kolavadaaniki okati kaadhu, rendu yanthraalu. Okati laser, inkoti microwave.",
+   "chapter": 2,
+   "search": "Chandrayaan-3 Lander Module Views",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Chandrayaan-3 Lander Module Views",
+   "shots": [
+    {
+     "search": "Chandrayaan-3 Lander Module Views",
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "ఇది ఎంత ముఖ్యమో జపాన్ ల్యాండర్‌ని అడగండి. అదే ఏడాది ఏప్రిల్‌లో దానికి చుక్కలు కనిపించాయి.",
+   "narration_roman": "Idhi entha mukhyamo Japan lander ni adagandi. Adhe edaadhi April lo dhaaniki chukkalu kanipinchaayi.",
+   "chapter": 2,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "a small white private lunar lander crossing over the sharp rim of a huge deep crater",
+   "shots": [
+    {
+     "still": {
+      "subject": "a small white private lunar lander crossing over the sharp rim of a huge deep crater",
+      "moment": "the ground suddenly drops away",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "a sheer crater wall, black depth, tiny white craft",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "ఒక గోతి అంచు దాటగానే ఎత్తు మూడు కిలోమీటర్లు పెరిగింది. కంప్యూటర్ అది నమ్మలేదు.",
+   "narration_roman": "Oka gothi anchu dhaatagaane eththu moodu kilometerlu perigindhi. Computer adhi nammaledhu.",
+   "chapter": 2,
+   "search": "Hakuto-R lunar lander",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Software problem blamed for ispace lunar lander crash",
+     "source": "SpaceNews: https://spacenews.com/software-problem-blamed-for-ispace-lunar-lander-crash/",
+     "headline": "FOOLED BY A CRATER RIM",
+     "paragraphs": [
+      "the onboard computer disregarded altitude information from a laser rangefinder on the lander as it passed over a crater rim, leading the lander to conclude it was on the surface when it was still five kilometers above it."
+     ],
+     "highlight": [
+      "it was still five kilometers above it"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "నేల దగ్గరే ఉందనుకుని నెమ్మదిగా దిగింది. కానీ నేల ఇంకా అయిదు కిలోమీటర్ల కింద ఉంది. ఇంధనం అయిపోయింది, కుప్పకూలింది.",
+   "narration_roman": "Nela dhaggare undhanukuni nemmadhigaa dhigindhi. Kaani nela inkaa ayidhu kilometerla kindha undhi. Indhanam ayipoyindhi, kuppakoolindhi.",
+   "chapter": 2,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "a small white lunar lander hanging high above a crater floor, its engines going dark",
+   "shots": [
+    {
+     "still": {
+      "subject": "a small white lunar lander hanging high above a crater floor, its engines going dark",
+      "moment": "the fuel runs out",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "engine glow fading, the crater floor far below",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "హెలికాప్టర్‌కి కట్టి ఎగరేశారు. క్రేన్‌కి వేలాడదీసి ఇంజన్లు మండించారు.",
+   "narration_roman": "Helicopter ki katti egaresaaru. Crane ki velaadadheesi enginelu mandinchaaru.",
+   "chapter": 2,
+   "search": "Chandrayaan-3 lander clean room",
+   "visual_type": "ai_image",
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "CHANDRAYAAN-3: PLAN FOR FAILURE",
+     "items": [
+      {
+       "text": "40x bigger landing zone",
+       "ok": true,
+       "at": 0.5
+      },
+      {
+       "text": "More fuel",
+       "ok": true,
+       "at": 1.8
+      },
+      {
+       "text": "Stronger legs",
+       "ok": true,
+       "at": 3.0
+      },
+      {
+       "text": "Helicopter + crane tests",
+       "ok": true,
+       "at": 4.2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "సరే, కానీ చంద్రుడి మట్టి మీద టెస్ట్ చేయాలి కదా. ఆ మట్టి ఎక్కడి నుంచి తేవాలి?",
+   "narration_roman": "Sare, kaani chandrudi matti meedha test cheyaali kadhaa. Aa matti ekkadi nunchi thevaali?",
+   "chapter": 2,
+   "search": "Lunar Ferroan Anorthosite 60025",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Lunar Ferroan Anorthosite 60025",
+   "shots": [
+    {
+     "search": "Lunar Ferroan Anorthosite 60025",
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "అమెరికా నుంచి కొంటే కిలోకి దాదాపు పదివేల రూపాయలు. కావాల్సింది అరవై, డెబ్బై టన్నులు!",
+   "narration_roman": "America nunchi konte kilo ki dhaadhaapu padhivela roopaayalu. Kaavaalsindhi aravai, debbai tonnulu!",
+   "chapter": 2,
+   "search": "Lunar anorthosite",
+   "visual_type": "ai_image",
+   "visual": "a glass jar of fine grey simulated Moon dust on a weighing scale beside bundles of rupee notes",
+   "shots": [
+    {
+     "still": {
+      "subject": "a glass jar of fine grey simulated Moon dust on a weighing scale beside bundles of rupee notes",
+      "moment": "Moon dust at a shocking price",
+      "people": "no people visible",
+      "setting": "a laboratory table with a dark background",
+      "weather": "still air",
+      "light": "one spotlight",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "warm earth tones, natural contrast",
+      "details": "grey powder, brass weights, Indian rupee bundles",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out",
+     "label": "Rs 10,000 / KG"
+    }
+   ]
+  },
+  {
+   "narration": "జవాబు మన పక్క రాష్ట్రంలోనే ఉంది. తమిళనాడు నామక్కల్ జిల్లా, సీతంపూండి, కున్నమలై ఊళ్ళు.",
+   "narration_roman": "Javaabu mana pakka raashtramlone undhi. Tamil Nadu Namakkal jilla, Sittampundi, Kunnamalai oollu.",
+   "chapter": 2,
+   "search": "Lunar anorthosite",
+   "visual_type": "ai_image",
+   "visual": "map graphic scene",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        78.17,
+        11.22
+       ],
+       "label": "Namakkal",
+       "at": 0.6
+      },
+      {
+       "lonlat": [
+        77.59,
+        12.97
+       ],
+       "label": "Bengaluru",
+       "at": 3.0
+      }
+     ],
+     "routes": [
+      {
+       "from": [
+        78.17,
+        11.22
+       ],
+       "to": [
+        77.59,
+        12.97
+       ],
+       "at": 3.2,
+       "color": "#F59E0B",
+       "dashed": true
+      }
+     ],
+     "focus": [
+      [
+       78.17,
+       11.22
+      ],
+      [
+       77.59,
+       12.97
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "narration": "అక్కడి తెల్ల రాయి పేరు అనార్థోసైట్. చంద్రుడి ఎత్తైన ప్రాంతాల్లో ఉండే రాయి కూడా అదే రకం.",
+   "narration_roman": "Akkadi thella raayi peru anorthosite. Chandrudi eththaina praanthaallo unde raayi kooda adhe rakam.",
+   "chapter": 2,
+   "search": "Lunar anorthosite",
+   "visual_type": "ai_image",
+   "visual": "a quarry worker's hands holding a broken whitish crystalline rock against a full Moon in the evening sky",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "a quarry worker's hands holding a broken whitish crystalline rock against a full Moon in the evening sky",
+      "moment": "the same rock as the Moon",
+      "people": "Tamil village quarry workers in shirts and lungis, seen from behind",
+      "setting": "a dry rocky village edge in Namakkal district, Tamil Nadu: whitish rock outcrops, palmyra palms, red soil",
+      "weather": "hot clear day, light dust",
+      "light": "strong morning sunlight, crisp shadows",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "warm earth tones, natural contrast",
+      "details": "white crystals, dust on fingers, a pale Moon",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_left",
+     "clip": {
+      "t0": "dusty hands lift a freshly broken whitish rock in an Indian village quarry at dusk.",
+      "t1": "the hands slowly raise the rock until it sits beside the pale full Moon in the sky.",
+      "t2": "the rock and the Moon glow with the same soft white as dust drifts past.",
+      "camera": "slow tilt up following the hands",
+      "physics": "real hand weight, light dust drifting in a breeze",
+      "sound": "quiet wind, a distant hammer"
+     },
+     "clip_from": "still"
+    }
+   ]
+  },
+  {
+   "narration": "దాదాపు యాభై టన్నుల రాయిని పొడి చేసి బెంగళూరు పంపారు. దాని మీదే విక్రమ్ అడుగులు నేర్చుకుంది.",
+   "narration_roman": "Dhaadhaapu yaabhai tonnula raayini podi chesi Bengaluru pampaaru. Dhaani meedhe Vikram adugulu nerchukundhi.",
+   "chapter": 2,
+   "search": "Pragyan rover mounted on the ramp",
+   "visual_type": "ai_image",
+   "visual": "a hall floor covered with grey-white powder shaped into craters, a lander model standing on it",
+   "shots": [
+    {
+     "still": {
+      "subject": "a hall floor covered with grey-white powder shaped into craters, a lander model standing on it",
+      "moment": "a small Moon built on Earth",
+      "people": "Indian engineers, men and women in their 30s-50s, shirts, sarees and ID cards, seen from behind, faces not visible",
+      "setting": "a large Indian spacecraft test hall: white walls, yellow cranes, gold-foil spacecraft, engineers in white coats",
+      "weather": "still air indoors",
+      "light": "bright white hall lights, soft reflections on gold foil",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "clean neutral whites with gold accents, documentary look",
+      "details": "sculpted craters, black curtains, one hard lamp",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "Pragyan rover mounted on the ramp",
+     "motion": "pan_right",
+     "cue": "విక్రమ్"
+    }
+   ]
+  },
+  {
+   "narration": "ఇలా నాలుగేళ్లు. ఒక్క ల్యాండింగ్ కోసం ఎన్నో రకాల ఓటముల్ని ముందే చూసేశారు.",
+   "narration_roman": "Ilaa naalugellu. Okka landing kosam enno rakaala otamulni mundhe choosesaaru.",
+   "chapter": 2,
+   "search": "Chandrayaan-3 Integrated Module Views",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Chandrayaan-3 Integrated Module Views",
+   "shots": [
+    {
+     "search": "Chandrayaan-3 Integrated Module Views",
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ట్వంటీ ట్వంటీ త్రీ, జూలై పద్నాలుగు. మన ఆంధ్రా శ్రీహరికోట నుంచి రాకెట్ లేచింది.",
+   "narration_roman": "Twenty twenty three, July padhnaalugu. Mana Andhra Sriharikota nunchi rocket lechindhi.",
+   "chapter": 3,
+   "search": "LVM3 M4 Chandrayaan-3",
+   "visual_type": "ai_image",
+   "visual": "map graphic scene",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        80.2304,
+        13.7199
+       ],
+       "label": "Sriharikota",
+       "at": 0.8
+      },
+      {
+       "lonlat": [
+        77.59,
+        12.97
+       ],
+       "label": "ISRO, Bengaluru",
+       "at": 3.2
+      }
+     ],
+     "routes": [],
+     "focus": [
+      [
+       80.2304,
+       13.7199
+      ],
+      [
+       77.59,
+       12.97
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "narration": "మన రాకెట్ చిన్నది. నేరుగా చంద్రుడి దాకా విసిరేంత బలం దానికి లేదు.",
+   "narration_roman": "Mana rocket chinnadhi. Nerugaa chandrudi dhaakaa visirentha balam dhaaniki ledhu.",
+   "chapter": 3,
+   "search": "LVM3 M4 Chandrayaan-3 Launch vehicle at the Second Launch Pad",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: LVM3 M4 Chandrayaan-3 Launch vehicle at the Second Launch Pad",
+   "shots": [
+    {
+     "footage": "rocket launch",
+     "search": "LVM3 M4 Chandrayaan-3 Launch vehicle at the Second Launch Pad",
+     "motion": "pan_right"
+    },
+    {
+     "search": "Chandrayaan-3, LVM3 M4 lifting off",
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "అందుకే ఒడిసెలలా తిప్పారు. ప్రతి చుట్టుకీ కాస్త కాస్త ఎత్తు పెంచుతూ, చివరికి చంద్రుడి వైపు విసిరారు.",
+   "narration_roman": "Andhuke odiselalaa thippaaru. Prathi chuttuki kaastha kaastha eththu penchuthoo, chivariki chandrudi vaipu visiraaru.",
+   "chapter": 3,
+   "search": "Chandrayaan-3 Mission Profile",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Chandrayaan-3 Mission Profile",
+   "shots": [
+    {
+     "search": "Chandrayaan-3 Mission Profile",
+     "motion": "zoom_out"
+    },
+    {
+     "footage": "satellite orbit",
+     "search": "Chandrayaan-3 Integrated Module",
+     "motion": "pan_left",
+     "cue": "చుట్టుకీ"
+    }
+   ]
+  },
+  {
+   "narration": "భూమి చుట్టూ తిరుగుతూ, చంద్రుడి చుట్టూ తిరుగుతూ, నలభై రోజుల ప్రయాణం.",
+   "narration_roman": "Bhoomi chuttoo thiruguthoo, chandrudi chuttoo thiruguthoo, nalabhai rojula prayaanam.",
+   "chapter": 3,
+   "search": "Chandrayaan-3 Integrated Module",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Chandrayaan-3 Integrated Module",
+   "shots": [
+    {
+     "footage": "earth from space",
+     "search": "Chandrayaan-3 Integrated Module",
+     "motion": "zoom_out"
+    },
+    {
+     "search": "Chandrayaan-3 Integrated Module",
+     "motion": "pan_left",
+     "cue": "చంద్రుడి"
+    }
+   ]
+  },
+  {
+   "narration": "ఇంతలో ఆగస్టు పంతొమ్మిదిన ఆ వార్త వచ్చింది. రష్యా లూనా ట్వంటీ ఫైవ్ నేలని గుద్దేసింది.",
+   "narration_roman": "Inthalo August panthommidhina aa vaartha vachindhi. Russia Luna twenty five nelani guddhesindhi.",
+   "chapter": 3,
+   "search": "LVM3 M4 Chandrayaan-3",
+   "visual_type": "ai_image",
+   "visual": "an unmanned four-legged silver lander hitting the steep inner slope of a lunar crater, dust thrown up in a clean fan",
+   "shots": [
+    {
+     "still": {
+      "subject": "an unmanned four-legged silver lander hitting the steep inner slope of a lunar crater, dust thrown up in a clean fan",
+      "moment": "Luna 25 strikes the crater wall",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "a sharp fan of grey dust, black sky",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in",
+     "label": "19 AUG 2023",
+     "clip": {
+      "t0": "a silver unmanned lander dives low over the rim of a grey lunar crater.",
+      "t1": "it strikes the steep inner slope and a clean fan of grey dust and rock shoots outwards.",
+      "t2": "the dust falls straight back down in long arcs, leaving a small dark new crater.",
+      "camera": "wide locked shot, slow push in",
+      "physics": "vacuum: dust flies in perfect arcs, no smoke, no fire, no clouds",
+      "sound": "silence, then one deep bass hit"
+     },
+     "clip_from": "text"
+    }
+   ]
+  },
+  {
+   "narration": "దిగాల్సిన చోటుకి నాలుగు వందల కిలోమీటర్ల ముందే పడింది. పది మీటర్ల గొయ్యి మిగిలింది.",
+   "narration_roman": "Dhigaalsina chotuki naalugu vandhala kilometerla mundhe padindhi. Padhi meterla goyyi migilindhi.",
+   "chapter": 3,
+   "search": "Luna 25 Impact Site",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Luna 25 Impact Site",
+   "shots": [
+    {
+     "search": "Luna 25 Impact Site",
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "లెక్క తప్పింది. ఇక ప్రపంచం మొత్తం మన వైపే చూస్తోంది.",
+   "narration_roman": "Lekka thappindhi. Ika prapancham motham mana vaipe choosthondhi.",
+   "chapter": 3,
+   "search": "LVM3 M4 Chandrayaan-3",
+   "visual_type": "ai_image",
+   "visual": "crowds in an Indian city square at dusk watching a huge outdoor screen that shows the Moon",
+   "shots": [
+    {
+     "still": {
+      "subject": "crowds in an Indian city square at dusk watching a huge outdoor screen that shows the Moon",
+      "moment": "a whole country watches",
+      "people": "a large Indian crowd of all ages seen from behind",
+      "setting": "an Indian city square at dusk",
+      "weather": "warm humid evening",
+      "light": "screen glow and street lamps",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "phones raised, children on shoulders, tricolour ribbons",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out"
+    },
+    {
+     "footage": "india crowd city",
+     "search": "Indian crowd street evening",
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆగస్టు ఇరవై మూడు, సాయంత్రం. ఇక పంతొమ్మిది నిమిషాల అగ్ని పరీక్ష.",
+   "narration_roman": "August iravai moodu, saayanthram. Ika panthommidhi nimishaala agni pareeksha.",
+   "chapter": 3,
+   "search": "LVM3 M4 Chandrayaan-3",
+   "visual_type": "ai_image",
+   "visual": "an Indian mission control room from behind the desks, a giant Moon image on the wall screen",
+   "shots": [
+    {
+     "still": {
+      "subject": "an Indian mission control room from behind the desks, a giant Moon image on the wall screen",
+      "moment": "the descent is about to begin",
+      "people": "Indian engineers, men and women in their 30s-50s, shirts, sarees and ID cards, seen from behind, faces not visible",
+      "setting": "an Indian space mission control room at night: rows of desks, computer monitors, large wall screens with curves",
+      "weather": "still air indoors",
+      "light": "blue monitor glow with small warm desk lamps",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "teal shadows, warm highlights, tense documentary look",
+      "details": "a countdown glow, folded hands, headsets",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_left",
+     "label": "19 MINUTES",
+     "label_te": "పంతొమ్మిది నిమిషాలు"
+    },
+    {
+     "search": "Chandrayaan-3 Lander",
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "భూమికి సిగ్నల్ వెళ్ళి రావడానికి మూడు సెకన్లు. అందుకే ఇక్కడి నుంచి నడపడం కుదరదు.",
+   "narration_roman": "Bhoomiki signal velli raavadaaniki moodu secondlu. Andhuke ikkadi nunchi nadapadam kudharadhu.",
+   "chapter": 3,
+   "search": "Chandrayaan-3 Mission Profile",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Chandrayaan-3 Makes Historic Touchdown on the Moon",
+     "source": "Scientific American: https://www.scientificamerican.com/article/chandrayaan-3-makes-historic-touchdown-on-the-moon/",
+     "headline": "FULLY AUTONOMOUS",
+     "paragraphs": [
+      "Chandrayaan-3's entire lunar descent had to be fully autonomous. During this crucial stage of the mission, signals take about three seconds to go from the lander to Earth and back again."
+     ],
+     "highlight": [
+      "Chandrayaan-3's entire lunar descent had to be fully autonomous."
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఇక్కడ మీరైతే ఏం చేస్తారు? విక్రమ్ ఒంటరి. ప్రతి నిర్ణయం తనదే.",
+   "narration_roman": "Ikkada meeraithe em chesthaaru? Vikram ontari. Prathi nirnayam thanadhe.",
+   "chapter": 3,
+   "search": "LVM3 M4 Chandrayaan-3",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath alone above the curved grey Moon, Earth tiny and blue far away",
+      "moment": "alone, deciding for itself",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "very wide shot, 24 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "a small blue Earth, black sky, long shadows below",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ముప్పై కిలోమీటర్ల ఎత్తు. సెకనుకి ఒకటిన్నర కిలోమీటర్‌ పైనే వేగం.",
+   "narration_roman": "Muppai kilometerla eththu. Second ki okatinnara kilometer paine vegam.",
+   "chapter": 3,
+   "search": "LVM3 M4 Chandrayaan-3",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath flying sideways at great speed high above the lunar highlands, engines firing",
+      "moment": "the braking begins",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "craters streaking below, faint engine glow",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_right",
+     "label": "1.7 KM/S"
+    }
+   ],
+   "callout": "1.7 km/s"
+  },
+  {
+   "narration": "అంటే హైదరాబాద్ నుంచి విజయవాడకి మూడు నిమిషాల లోపే చేరిపోయే స్పీడ్!",
+   "narration_roman": "Ante Hyderabad nunchi Vijayawada ki moodu nimishaala lope cheripoye speed!",
+   "chapter": 3,
+   "search": "LVM3 M4 Chandrayaan-3",
+   "visual_type": "ai_image",
+   "visual": "map graphic scene",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        78.4867,
+        17.385
+       ],
+       "label": "Hyderabad",
+       "at": 0.4
+      },
+      {
+       "lonlat": [
+        80.648,
+        16.5062
+       ],
+       "label": "Vijayawada",
+       "at": 2.0
+      }
+     ],
+     "routes": [
+      {
+       "from": [
+        78.4867,
+        17.385
+       ],
+       "to": [
+        80.648,
+        16.5062
+       ],
+       "at": 1.0,
+       "color": "#F59E0B",
+       "dashed": true
+      }
+     ],
+     "focus": [
+      [
+       78.4867,
+       17.385
+      ],
+      [
+       80.648,
+       16.5062
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "narration": "నాలుగు ఇంజన్లూ పన్నెండు నిమిషాలు మండాయి. వేగంలో దాదాపు ఎనభై శాతం తగ్గిపోయింది.",
+   "narration_roman": "Naalugu engineloo pannendu nimishaalu mandaayi. Vegamlo dhaadhaapu enabhai saatham thaggipoyindhi.",
+   "chapter": 3,
+   "search": "LVM3 M4 Chandrayaan-3",
+   "visual_type": "ai_image",
+   "visual": "four engine nozzles under a gold-foil lander glowing in the dark, the Moon curving below",
+   "shots": [
+    {
+     "still": {
+      "subject": "four engine nozzles under a gold-foil lander glowing in the dark, the Moon curving below",
+      "moment": "four engines burn together",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "extreme close-up from below, 35 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "heat glow on metal, gold foil trembling",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out",
+     "cue": "ఇంజన్లూ"
+    }
+   ]
+  },
+  {
+   "narration": "ఎత్తు ఏడు కిలోమీటర్లు. ఇప్పుడు పది సెకన్ల స్టేజ్... పోయినసారి విక్రమ్ దారి తప్పింది ఇక్కడే.",
+   "narration_roman": "Eththu edu kilometerlu. Ippudu padhi secondla stage... poyinasaari Vikram dhaari thappindhi ikkade.",
+   "chapter": 3,
+   "search": "LVM3 M4 Chandrayaan-3",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath holding perfectly steady, small thrusters puffing",
+      "moment": "the ten seconds that killed the last mission",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "tiny white puffs, a level horizon",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_left",
+     "label": "10 SECONDS",
+     "label_te": "గతంలో ఓడిన క్షణం"
+    }
+   ]
+  },
+  {
+   "narration": "కంట్రోల్ రూమ్‌లో ఊపిరి బిగబట్టారు. ముచ్చెమటలు పడుతున్నాయి. ఒక్కరూ మాట్లాడట్లేదు.",
+   "narration_roman": "Control room lo oopiri bigabattaaru. Muchematalu paduthunnaayi. Okkaroo maatlaadatledhu.",
+   "chapter": 3,
+   "search": "LVM3 M4 Chandrayaan-3",
+   "visual_type": "ai_image",
+   "visual": "clenched hands resting on a desk beside a headset in a dark control room",
+   "shots": [
+    {
+     "still": {
+      "subject": "clenched hands resting on a desk beside a headset in a dark control room",
+      "moment": "nobody dares to breathe",
+      "people": "Indian engineers, men and women in their 30s-50s, shirts, sarees and ID cards, seen from behind, faces not visible",
+      "setting": "an Indian space mission control room at night: rows of desks, computer monitors, large wall screens with curves",
+      "weather": "still air indoors",
+      "light": "blue monitor glow with small warm desk lamps",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "teal shadows, warm highlights, tense documentary look",
+      "details": "white knuckles, a glowing button, a rudraksha bracelet",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఈసారి గ్రాఫ్ లైన్ పక్కాగా గీత మీదే వెళ్తోంది. ఆ స్టేజ్ దాటేసింది!",
+   "narration_roman": "Eesaari graph line pakkaagaa geetha meedhe velthondhi. Aa stage dhaatesindhi!",
+   "chapter": 3,
+   "search": "LVM3 M4 Chandrayaan-3",
+   "visual_type": "ai_image",
+   "visual": "a wall screen where a green flight line keeps moving exactly along its planned curve",
+   "shots": [
+    {
+     "still": {
+      "subject": "a wall screen where a green flight line keeps moving exactly along its planned curve",
+      "moment": "the line stays on the curve",
+      "people": "Indian engineers, men and women in their 30s-50s, shirts, sarees and ID cards, seen from behind, faces not visible",
+      "setting": "an Indian space mission control room at night: rows of desks, computer monitors, large wall screens with curves",
+      "weather": "still air indoors",
+      "light": "blue monitor glow with small warm desk lamps",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "teal shadows, warm highlights, tense documentary look",
+      "details": "a green line, dark heads in front",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "తర్వాత మూడు నిమిషాలు రెండు ఇంజన్లే. ఎనిమిది వందల యాభై మీటర్ల దగ్గర అలా నిలబడింది.",
+   "narration_roman": "Tharvaatha moodu nimishaalu rendu enginele. Enimidhi vandhala yaabhai meterla dhaggara alaa nilabadindhi.",
+   "chapter": 3,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath hovering upright high over a wide plain of craters",
+      "moment": "the lander stops in mid-descent",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "two engines faintly glowing, long shadows on hills",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "కెమెరాతో ఫోటోలు తీసి, తన దగ్గరున్న మ్యాప్‌తో పోల్చుకుంది. కరెక్ట్ చోటుకే వచ్చిందా అని!",
+   "narration_roman": "Camera tho photolu theesi, thana dhaggarunna map tho polchukundhi. Correct chotuke vachindhaa ani!",
+   "chapter": 3,
+   "search": "Chandrayaan-3 lunar surface lander camera",
+   "visual_type": "ai_image",
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "VIKRAM ASKS ITSELF",
+     "items": [
+      {
+       "text": "Right place?",
+       "ok": true,
+       "at": 0.8
+      },
+      {
+       "text": "Matches my map?",
+       "ok": true,
+       "at": 2.4
+      },
+      {
+       "text": "Safe to land?",
+       "ok": false,
+       "at": 4.2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "కిందికి చూసింది. బండలున్నాయా, గోతులున్నాయా అని తనే వెతుక్కుంది.",
+   "narration_roman": "Kindhiki choosindhi. Bandalunnaayaa, gothulunnaayaa ani thane vethukkundhi.",
+   "chapter": 3,
+   "search": "LVM3 M4 Chandrayaan-3",
+   "visual_type": "ai_image",
+   "visual": "a view straight down from a lunar lander: boulders, pits, and one smooth safe patch",
+   "shots": [
+    {
+     "still": {
+      "subject": "a view straight down from a lunar lander: boulders, pits, and one smooth safe patch",
+      "moment": "it picks a safe patch",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "top-down, 35 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "shadows of boulders, the lander's own shadow",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "నూట యాభై మీటర్లు. కింద చోటు బాగోలేదని విక్రమ్‌కి అర్థమైంది.",
+   "narration_roman": "Noota yaabhai meterlu. Kindha chotu baagoledhani Vikram ki arthamaindhi.",
+   "chapter": 3,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "a lander's-eye view of a rough patch of Moon with boulders and a pit straight below",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "a lander's-eye view of a rough patch of Moon with boulders and a pit straight below",
+      "moment": "not safe to land here",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "top-down, 35 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "red-lit boulders, a deep pit, the lander's shadow",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_right",
+     "label": "NOT SAFE",
+     "label_te": "ఇక్కడ దిగకూడదు"
+    }
+   ]
+  },
+  {
+   "narration": "ఎవ్వరూ చెప్పలేదు. తనంతట తనే పక్కకి జరిగింది.",
+   "narration_roman": "Evvaroo cheppaledhu. Thananthata thane pakkaki jarigindhi.",
+   "chapter": 3,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath sliding sideways low over boulders towards a smooth patch",
+      "moment": "it moves aside by itself",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "side thrusters puffing, smooth grey patch ahead",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "సాయంత్రం ఆరు గంటల నాలుగు నిమిషాలు... విక్రమ్ నేలని తాకింది!",
+   "narration_roman": "Saayanthram aaru gantala naalugu nimishaalu... Vikram nelani thaakindhi!",
+   "chapter": 3,
+   "search": "LVM3 M4 Chandrayaan-3",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath touching down on the Moon, a thin sheet of dust racing outward",
+      "moment": "the four feet touch the Moon",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "dust spreading flat in all directions, long shadow",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_left",
+     "label": "6:04 PM",
+     "clip": {
+      "t0": "the gold-foil lander hangs a few metres above grey dust, engines glowing faintly.",
+      "t1": "it sinks gently, a thin flat sheet of grey dust races outward in every direction.",
+      "t2": "all four feet press into the soil, the engines go dark and the dust drops at once.",
+      "camera": "low locked shot near the ground, slow push in",
+      "physics": "vacuum: dust moves in flat straight lines and never billows",
+      "sound": "a low engine hum that stops, then deep silence"
+     },
+     "clip_from": "still",
+     "hero": true
+    }
+   ]
+  },
+  {
+   "narration": "కాళ్ళు నేలని తాకగానే ఇంజన్లు ఆగిపోయాయి. వేగం సెకనుకి రెండు మీటర్ల కంటే తక్కువే.",
+   "narration_roman": "Kaallu nelani thaakagaane enginelu aagipoyaayi. Vegam second ki rendu meterla kante thakkuve.",
+   "chapter": 3,
+   "search": "Vikram lander stereo",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Vikram lander stereo",
+   "shots": [
+    {
+     "search": "Vikram lander stereo",
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "అంటే మీరు ఒక మెట్టు దిగినంత మెత్తగా!",
+   "narration_roman": "Ante meeru oka mettu dhiginantha meththagaa!",
+   "chapter": 3,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "a round lander foot resting in soft grey dust with only a shallow print",
+   "shots": [
+    {
+     "still": {
+      "subject": "a round lander foot resting in soft grey dust with only a shallow print",
+      "moment": "a perfectly gentle landing",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "extreme close-up at ground level, 85 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "a thin ring of dust, crinkled gold foil",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఇస్రోలో కేకలు, కన్నీళ్ళు. ఇళ్ళల్లో, టీ కొట్టుల్లో టపాసులు.",
+   "narration_roman": "ISRO lo kekalu, kanneellu. Illallo, tea kottullo tapaasulu.",
+   "chapter": 3,
+   "search": "LVM3 M4 Chandrayaan-3",
+   "visual_type": "ai_image",
+   "visual": "a small Indian tea stall at dusk erupting in joy around an old television",
+   "shots": [
+    {
+     "still": {
+      "subject": "a small Indian tea stall at dusk erupting in joy around an old television",
+      "moment": "a tea stall celebrates",
+      "people": "Telugu men and women of all ages cheering, seen from behind",
+      "setting": "a roadside tea stall in a small Andhra town",
+      "weather": "warm evening",
+      "light": "tube light and firecracker flashes",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "raised glasses of tea, firecracker light, a TV glow",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "footage": "fireworks india",
+     "search": "Diwali fireworks India",
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "చంద్రుడి మీద దిగిన నాలుగో దేశం మనం. సౌత్ పోల్ దగ్గర దిగిన మొట్టమొదటి దేశం.",
+   "narration_roman": "Chandrudi meedha dhigina naalugo dhesam manam. South pole dhaggara dhigina mottamodhati dhesam.",
+   "chapter": 3,
+   "search": "Chandrayaan-3 Vikram lander on lunar surface",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "reveal": true,
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "1st National Space Day",
+     "source": "Press Information Bureau, Government of India: https://pib.gov.in/PressReleasePage.aspx?PRID=2047363",
+     "headline": "FIRST NEAR THE SOUTH POLE",
+     "paragraphs": [
+      "India became the fourth country to land on the moon and the first to reach its southern polar region on August 23, 2023."
+     ],
+     "highlight": [
+      "the first to reach its southern polar region"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "కానీ అసలు రేస్ ఇప్పుడే మొదలైంది. విక్రమ్ బ్యాటరీకి టైమ్ ఒక్క చంద్రుడి పగలు మాత్రమే.",
+   "narration_roman": "Kaani asalu race ippude modhalaindhi. Vikram battery ki time okka chandrudi pagalu maathrame.",
+   "chapter": 4,
+   "search": "Vikram lander on lunar surface taken by Pragyan rover",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Vikram lander on lunar surface taken by Pragyan rover",
+   "shots": [
+    {
+     "search": "Vikram lander on lunar surface taken by Pragyan rover",
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "అందుకే సూర్యుడు ఉదయించగానే దిగింది. ఒక్క గంట పగలు కూడా వేస్ట్ కాకూడదని.",
+   "narration_roman": "Andhuke sooryudu udhayinchagaane dhigindhi. Okka ganta pagalu kooda waste kaakoodadhani.",
+   "chapter": 4,
+   "search": "Moon south pole",
+   "visual_type": "ai_image",
+   "visual": "the first sunlight touching the solar panels of a gold-foil lander on the Moon",
+   "shots": [
+    {
+     "still": {
+      "subject": "the first sunlight touching the solar panels of a gold-foil lander on the Moon",
+      "moment": "sunrise on the lander",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "glittering panel cells, a long shadow",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_right"
+    },
+    {
+     "footage": "moon surface",
+     "search": "Moon south pole",
+     "motion": "zoom_out",
+     "cue": "పగలు"
+    }
+   ]
+  },
+  {
+   "narration": "అంటే మనకి దాదాపు పద్నాలుగు రోజులు. ఆ తర్వాత వచ్చేది ఇంకో పద్నాలుగు రోజుల గడ్డకట్టే రాత్రి.",
+   "narration_roman": "Ante manaki dhaadhaapu padhnaalugu rojulu. Aa tharvaatha vachedhi inko padhnaalugu rojula gaddakatte raathri.",
+   "chapter": 4,
+   "search": "Pragyan rover",
+   "visual_type": "ai_image",
+   "visual": "the edge of night creeping across grey lunar hills towards a small gold lander",
+   "shots": [
+    {
+     "still": {
+      "subject": "the edge of night creeping across grey lunar hills towards a small gold lander",
+      "moment": "the long night approaches",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "a hard line between light and black",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out",
+     "label": "14 DAYS"
+    }
+   ]
+  },
+  {
+   "narration": "ర్యాంప్ మీదుగా ప్రజ్ఞాన్ కిందికి దిగింది. బరువు ఇరవై ఆరు కిలోలు, ఒక బియ్యం బస్తా అంత.",
+   "narration_roman": "Ramp meedhugaa Pragyan kindhiki dhigindhi. Baruvu iravai aaru kilolu, oka biyyam basthaa antha.",
+   "chapter": 4,
+   "search": "Pragyan rover rolling out of Vikram lander via ramp",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Pragyan rover rolling out of Vikram lander via ramp",
+   "shots": [
+    {
+     "search": "Pragyan rover rolling out of Vikram lander via ramp",
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "ప్రజ్ఞాన్ నేరుగా భూమితో మాట్లాడలేదు. విక్రమ్‌కి చెప్తే, విక్రమ్ మనకి చెప్తుంది.",
+   "narration_roman": "Pragyan nerugaa bhoomitho maatlaadaledhu. Vikram ki chepthe, Vikram manaki chepthundhi.",
+   "chapter": 4,
+   "search": "Chandrayaan-3 Rover Views",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Chandrayaan-3 Rover Views",
+   "shots": [
+    {
+     "search": "Chandrayaan-3 Rover Views",
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "ఓడిపోయిన చంద్రయాన్ టూ గుర్తుందా? దాని ఆర్బిటర్ మాత్రం బతికే ఉంది. అదే ఇప్పుడు పైనుంచి తమ్ముడికి బ్యాకప్ లింక్!",
+   "narration_roman": "Odipoyina Chandrayaan two gurthundhaa? Dhaani orbiter maathram bathike undhi. Adhe ippudu painunchi thammudiki backup link!",
+   "chapter": 4,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "a box-shaped gold orbiter with one solar wing gliding over the Moon, a small lander glinting far below",
+   "shots": [
+    {
+     "still": {
+      "subject": "a box-shaped gold orbiter with one solar wing gliding over the Moon, a small lander glinting far below",
+      "moment": "the old mission helps the new one",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "solar wing, gold foil, a tiny glint on the surface",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "పది రోజుల్లో నడిచింది నూట మూడు మీటర్లు. దూరం చిన్నదే, పని మామూలు విషయం కాదు.",
+   "narration_roman": "Padhi rojullo nadichindhi noota moodu meterlu. Dhooram chinnadhe, pani maamoolu vishayam kaadhu.",
+   "chapter": 4,
+   "search": "Pragyan rover",
+   "visual_type": "ai_image",
+   "visual": "the small six-wheeled Pragyan lunar rover with one upright solar panel and gold foil sides rolling slowly across grey du",
+   "shots": [
+    {
+     "still": {
+      "subject": "the small six-wheeled Pragyan lunar rover with one upright solar panel and gold foil sides rolling slowly across grey dust, leaving two neat tracks",
+      "moment": "the first Indian tracks near the pole",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "crisp wheel tracks, small stones, the lander far behind",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in",
+     "clip": {
+      "t0": "a small six-wheeled gold rover stands on untouched grey lunar dust, a lander far behind it.",
+      "t1": "it rolls slowly forward, wheels turning, pressing two crisp tracks into the soft dust.",
+      "t2": "it stops beside a small rock, its tracks stretching back to the distant lander.",
+      "camera": "low side tracking shot",
+      "physics": "slow heavy wheels, dust drops instantly without floating",
+      "sound": "a soft electric motor hum"
+     },
+     "clip_from": "text"
+    }
+   ]
+  },
+  {
+   "narration": "లేజర్‌తో మట్టిని కొట్టి చూసింది. దొరికింది సల్ఫర్, అంటే మన గంధకం!",
+   "narration_roman": "Laser tho mattini kotti choosindhi. Dhorikindhi sulphur, ante mana gandhakam!",
+   "chapter": 4,
+   "search": "Pragyan rover",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "reveal": true,
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "LIBS confirms the presence of Sulphur (S) on the lunar surface",
+     "source": "ISRO: https://www.isro.gov.in/LIBSResults.html",
+     "headline": "SULPHUR FOUND",
+     "paragraphs": [
+      "These in-situ measurements confirm the presence of Sulphur (S) in the region unambiguously, something that was not feasible by the instruments onboard the orbiters."
+     ],
+     "highlight": [
+      "These in-situ measurements confirm the presence of Sulphur (S) in the region unambiguously"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "పైనుంచి తిరిగే శాటిలైట్స్ దీన్ని అంత స్పష్టంగా చెప్పలేకపోయాయి. నేల మీద దిగితేనే తెలిసింది.",
+   "narration_roman": "Painunchi thirige satellites dheenni antha spashtamgaa cheppalekapoyaayi. Nela meedha dhigithene thelisindhi.",
+   "chapter": 4,
+   "search": "Pragyan rover",
+   "visual_type": "ai_image",
+   "visual": "the small six-wheeled Pragyan lunar rover with one upright solar panel and gold foil sides firing a tiny bright laser fl",
+   "shots": [
+    {
+     "still": {
+      "subject": "the small six-wheeled Pragyan lunar rover with one upright solar panel and gold foil sides firing a tiny bright laser flash at the soil in front of it",
+      "moment": "a laser spark on Moon soil",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "a pin-sharp white spark, glowing dust",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_right",
+     "cue": "నేల"
+    }
+   ]
+  },
+  {
+   "narration": "తర్వాత ఇరవై మూడు చోట్ల మట్టిని పరీక్షించింది. వింత ఏంటంటే, అన్ని చోట్లా దొరికింది దాదాపు ఒకే రకం రాయి.",
+   "narration_roman": "Tharvaatha iravai moodu chotla mattini pareekshinchindhi. Vintha entante, anni chotlaa dhorikindhi dhaadhaapu oke rakam raayi.",
+   "chapter": 4,
+   "search": "Pragyan rover deployed on the moon",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Pragyan rover deployed on the moon",
+   "shots": [
+    {
+     "search": "Pragyan rover deployed on the moon",
+     "motion": "zoom_out"
+    }
+   ],
+   "callout": "23",
+   "callout_sub": "మట్టి పరీక్షలు"
+  },
+  {
+   "narration": "ఒక్కో చోట ఇరవై నిమిషాల నుంచి మూడు గంటల దాకా. మొత్తం ముప్పై ఒక్క గంటల టెస్ట్.",
+   "narration_roman": "Okko chota iravai nimishaala nunchi moodu gantala dhaakaa. Motham muppai okka gantala test.",
+   "chapter": 4,
+   "search": "4 meter crater encountered by Pragyan rover",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: 4 meter crater encountered by Pragyan rover",
+   "shots": [
+    {
+     "search": "4 meter crater encountered by Pragyan rover",
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ రాయి ఏంటో గుర్తుపట్టారా? అనార్థోసైట్. నమ్మలేకపోతున్నారా? నామక్కల్ ఊళ్ళో మనం చూసిన అదే రాయి కుటుంబం.",
+   "narration_roman": "Aa raayi ento gurthupattaaraa? Anorthosite. Nammalekapothunnaaraa? Namakkal oollo manam choosina adhe raayi kutumbam.",
+   "chapter": 4,
+   "search": "Pragyan rover",
+   "visual_type": "ai_image",
+   "visual": "split graphic scene",
+   "scene": {
+    "type": "split",
+    "split": {
+     "left": {
+      "search": "Lunar Ferroan Anorthosite",
+      "label": "MOON ROCK"
+     },
+     "right": {
+      "search": "Anorthosite rock",
+      "label": "EARTH ROCK"
+     }
+    }
+   }
+  },
+  {
+   "narration": "ఈ రాయి తేలికది. కరిగిన లావా మీద మీగడలా పైకి తేలుతుంది.",
+   "narration_roman": "Ee raayi thelikadhi. Karigina lava meedha meegadalaa paiki theluthundhi.",
+   "chapter": 4,
+   "search": "Pragyan rover",
+   "visual_type": "ai_image",
+   "visual": "pale crystals floating up through glowing orange molten rock and gathering as a white crust",
+   "shots": [
+    {
+     "still": {
+      "subject": "pale crystals floating up through glowing orange molten rock and gathering as a white crust",
+      "moment": "light crystals rise like cream",
+      "people": "no people visible",
+      "setting": "the surface of the newborn Moon, an endless sea of glowing molten rock under a black sky",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "orange glow from below",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "fiery orange against black",
+      "details": "glowing cracks between white plates",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "అంటే ఒకప్పుడు చంద్రుడి మీద నీళ్ళ సముద్రం కాదు... నిప్పుల సముద్రం ఉండేది!",
+   "narration_roman": "Ante okappudu chandrudi meedha neella samudhram kaadhu... nippula samudhram undedhi!",
+   "chapter": 4,
+   "search": "Pragyan rover",
+   "visual_type": "ai_image",
+   "visual": "the young Moon covered from edge to edge by a glowing ocean of molten rock",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "the young Moon covered from edge to edge by a glowing ocean of molten rock",
+      "moment": "the Moon's ocean of fire",
+      "people": "no people visible",
+      "setting": "the newborn Moon seen from space, the whole surface molten",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "fierce orange glow",
+      "camera": "wide shot from orbit, 24 mm lens",
+      "grade": "fiery orange against black",
+      "details": "cracked dark crust drifting on orange lava",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in",
+     "label": "MAGMA OCEAN",
+     "label_te": "నిప్పుల సముద్రం",
+     "clip": {
+      "t0": "the whole surface of a young Moon glows orange, covered by a slow sea of molten rock.",
+      "t1": "dark crust plates drift and crack while pale rock rises and spreads between them.",
+      "t2": "a white crust slowly closes over the glowing sea as sparks fade.",
+      "camera": "slow orbit around the curved horizon",
+      "physics": "thick heavy lava moving slowly, no smoke",
+      "sound": "a deep burning rumble"
+     },
+     "clip_from": "text",
+     "hero": true
+    }
+   ]
+  },
+  {
+   "narration": "అది చల్లారేటప్పుడు తేలికైన తెల్ల రాయి పైకి వచ్చి గడ్డకట్టింది. అదే ఇప్పుడు మనం చూసే తెల్ల చంద్రుడు.",
+   "narration_roman": "Adhi challaaretappudu thelikaina thella raayi paiki vachi gaddakattindhi. Adhe ippudu manam choose thella chandrudu.",
+   "chapter": 4,
+   "search": "Full moon",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Full moon",
+   "shots": [
+    {
+     "footage": "moon",
+     "search": "Full moon",
+     "motion": "zoom_out"
+    },
+    {
+     "search": "Lunar anorthosite descartes highlands",
+     "motion": "pan_left",
+     "cue": "రాయి"
+    }
+   ]
+  },
+  {
+   "narration": "ఈ ఐడియా అపోలో కాలం నుంచి ఉంది. సౌత్ పోల్ వైపు నేల మీద ప్రూఫ్ ఇచ్చింది మాత్రం ప్రజ్ఞాన్.",
+   "narration_roman": "Ee idea Apollo kaalam nunchi undhi. South pole vaipu nela meedha proof ichindhi maathram Pragyan.",
+   "chapter": 4,
+   "search": "Pragyan rover",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Chandrayaan-3 APXS elemental abundance measurements at lunar high latitude",
+     "source": "Nature (2024): https://www.nature.com/articles/s41586-024-07870-7",
+     "headline": "PUBLISHED IN NATURE",
+     "paragraphs": [
+      "The 23 measurements in the vicinity of the Chandrayaan-3 landing site show that the local lunar terrain in this region is fairly uniform and primarily composed of ferroan anorthosite (FAN), a product of the lunar magma ocean (LMO) crystallization."
+     ],
+     "highlight": [
+      "a product of the lunar magma ocean (LMO) crystallization"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "విక్రమ్ ఇంకో పని చేసింది. నేలలోకి పది సెంటీమీటర్లు ఒక థర్మామీటర్ దింపింది.",
+   "narration_roman": "Vikram inko pani chesindhi. Nelaloki padhi centimeterlu oka thermometer dhimpindhi.",
+   "chapter": 4,
+   "search": "Pragyan rover",
+   "visual_type": "ai_image",
+   "visual": "a thin metal probe under a gold-foil lander pushing into soft grey lunar soil",
+   "shots": [
+    {
+     "still": {
+      "subject": "a thin metal probe under a gold-foil lander pushing into soft grey lunar soil",
+      "moment": "a thermometer enters the Moon",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "extreme close-up at ground level, 85 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "the probe's rings, a small collar of raised dust",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "పైన వేడి ఎనభై రెండు డిగ్రీలు. సైంటిస్ట్స్ అనుకున్నది యాభై ఏడు మాత్రమే.",
+   "narration_roman": "Paina vedi enabhai rendu degreelu. Scientists anukunnadhi yaabhai edu maathrame.",
+   "chapter": 4,
+   "search": "Pragyan rover",
+   "visual_type": "ai_image",
+   "visual": "the sunlit side of a small lunar slope shimmering bright beside a black shadow",
+   "shots": [
+    {
+     "still": {
+      "subject": "the sunlit side of a small lunar slope shimmering bright beside a black shadow",
+      "moment": "hotter than anyone expected",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "bright dust, a lander leg, a razor-sharp shadow edge",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out",
+     "label": "82°C"
+    }
+   ],
+   "callout": "82°C"
+  },
+  {
+   "narration": "ఇంకా వింత ఏంటంటే, ఒక్క మీటర్ పక్కకి జరిగితే ఇరవై మూడు డిగ్రీలు చల్లగా ఉంటుంది.",
+   "narration_roman": "Inkaa vintha entante, okka meter pakkaki jarigithe iravai moodu degreelu challagaa untundhi.",
+   "chapter": 4,
+   "search": "Vikram lander on lunar surface taken by Pragyan rover",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Vikram lander on lunar surface taken by Pragyan rover",
+   "shots": [
+    {
+     "search": "Vikram lander on lunar surface taken by Pragyan rover",
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఒక్క మాటలో కారణం చెప్పాలంటే, వాలు. విక్రమ్ దిగిన చోటు సూర్యుడి వైపు ఆరు డిగ్రీలు వంగి ఉంది.",
+   "narration_roman": "Okka maatalo kaaranam cheppaalante, vaalu. Vikram dhigina chotu sooryudi vaipu aaru degreelu vangi undhi.",
+   "chapter": 4,
+   "search": "Chandrayaan-3 lander Vikram stereo",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Chandrayaan-3 lander Vikram stereo",
+   "shots": [
+    {
+     "search": "Chandrayaan-3 lander Vikram stereo",
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "అదే పెద్ద క్లూ అయ్యింది. ధ్రువం వైపు వంగిన వాలుల్లో, మట్టి కింద మంచు దాగి ఉండొచ్చట.",
+   "narration_roman": "Adhe peddha clue ayyindhi. Dhruvam vaipu vangina vaalullo, matti kindha manchu dhaagi undochata.",
+   "chapter": 4,
+   "search": "Pragyan rover",
+   "visual_type": "ai_image",
+   "visual": "a cutaway of a shaded lunar slope with pale blue ice hidden a little below the grey dust",
+   "shots": [
+    {
+     "still": {
+      "subject": "a cutaway of a shaded lunar slope with pale blue ice hidden a little below the grey dust",
+      "moment": "ice may hide in the shade",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "thin blue ice layers, grey dust above, a black shadow",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in",
+     "label": "HIDDEN ICE?",
+     "label_te": "దాగి ఉన్న మంచు?"
+    }
+   ]
+  },
+  {
+   "narration": "ఇది ఇంకా లెక్క మాత్రమే, ఎవరూ మంచుని చూడలేదు. కానీ వెతకాల్సిన చోటు తెలిసింది.",
+   "narration_roman": "Idhi inkaa lekka maathrame, evaroo manchuni choodaledhu. Kaani vethakaalsina chotu thelisindhi.",
+   "chapter": 4,
+   "search": "Moon south pole Lunar Reconnaissance Orbiter",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Moon south pole Lunar Reconnaissance Orbiter",
+   "shots": [
+    {
+     "search": "Moon south pole Lunar Reconnaissance Orbiter",
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "నీళ్ళుంటే తాగొచ్చు, ఇంధనం చేసుకోవచ్చు. రేపటి మనుషుల స్థావరానికి అదే ప్రాణం.",
+   "narration_roman": "Neellunte thaagochu, indhanam chesukovachu. Repati manushula sthaavaraaniki adhe praanam.",
+   "chapter": 4,
+   "search": "Pragyan rover",
+   "visual_type": "ai_image",
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "WHAT INDIA FOUND",
+     "items": [
+      {
+       "text": "Sulphur near the south pole",
+       "ok": true,
+       "at": 0.5
+      },
+      {
+       "text": "Proof of a magma ocean",
+       "ok": true,
+       "at": 2.2
+      },
+      {
+       "text": "Hotter ground: 82°C",
+       "ok": true,
+       "at": 3.8
+      },
+      {
+       "text": "Places ice can hide",
+       "ok": true,
+       "at": 5.2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "సెప్టెంబర్ మొదటి వారం. అనుకున్న పని అంతా అయిపోయింది, రాత్రి దగ్గరపడింది.",
+   "narration_roman": "September modhati vaaram. Anukunna pani anthaa ayipoyindhi, raathri dhaggarapadindhi.",
+   "chapter": 5,
+   "search": "Chandrayaan-3 Vikram lander on lunar surface",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath with a very long shadow as the sun touches the horizon",
+      "moment": "the last light on the lander",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "shadows stretching for hundreds of metres",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "అప్పుడు ఇస్రో ఒక పిచ్చి సాహసం చేసింది. దిగిన ల్యాండర్‌ని మళ్ళీ పైకి లేపింది!",
+   "narration_roman": "Appudu ISRO oka pichi saahasam chesindhi. Dhigina lander ni malli paiki lepindhi!",
+   "chapter": 5,
+   "search": "Chandrayaan-3 Vikram lander on lunar surface",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath lifting a little off the ground, feet just clear of the dust",
+      "moment": "the lander jumps",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "dust racing outward under it, foot marks left behind",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out",
+     "label": "THE HOP",
+     "label_te": "ఎగిరిన విక్రమ్",
+     "clip": {
+      "t0": "the gold-foil lander stands still on the grey Moon in very low sunlight.",
+      "t1": "its engines glow and it rises less than half a metre as flat dust streaks away beneath it.",
+      "t2": "it slides slightly sideways and settles again, four feet pressing fresh marks.",
+      "camera": "low locked shot at foot level",
+      "physics": "a small controlled hop, vacuum dust in straight lines, no smoke",
+      "sound": "a short engine hum, then silence"
+     },
+     "clip_from": "still",
+     "hero": true
+    }
+   ]
+  },
+  {
+   "narration": "లేచింది నలభై సెంటీమీటర్లే, అంటే ఒక కుర్చీ ఎత్తు. దిగింది కాస్త పక్కన.",
+   "narration_roman": "Lechindhi nalabhai centimeterle, ante oka kurchee eththu. Dhigindhi kaastha pakkana.",
+   "chapter": 5,
+   "search": "Chandrayaan-3 Vikram lander on lunar surface",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Vikram lander of Chandrayan-3 put into 'sleep mode'",
+     "source": "News On AIR (Government of India): https://www.newsonair.gov.in/vikram-lander-of-chandrayan-3-put-into-sleep-mode-hopes-for-its-awakening-on-22nd-september-isro",
+     "headline": "40 CM HOP",
+     "paragraphs": [
+      "The ISRO said, on command, Vikram Lander fired the engines, elevated itself by about 40 cm as expected, and landed safely at a distance of 30- 40 cm away."
+     ],
+     "highlight": [
+      "elevated itself by about 40 cm as expected"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఇంత చిన్న జంప్ ఎందుకు? చంద్రుడి మీద నుంచి తిరిగి లేవగలమా అని చూడటానికి.",
+   "narration_roman": "Intha chinna jump endhuku? Chandrudi meedha nunchi thirigi levagalamaa ani choodataaniki.",
+   "chapter": 5,
+   "search": "Chandrayaan-3 Vikram lander on lunar surface",
+   "visual_type": "ai_image",
+   "visual": "footprints of a lander's four round feet beside the lander's new position",
+   "shots": [
+    {
+     "still": {
+      "subject": "footprints of a lander's four round feet beside the lander's new position",
+      "moment": "two sets of marks, side by side",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "high angle, 35 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "four round dents in the dust, the lander just beside them",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "ఎందుకంటే మట్టి తీసుకుని ఇంటికి రావాలంటే, ముందు అక్కడి నుంచి లేవడం రావాలి.",
+   "narration_roman": "Endhukante matti theesukuni intiki raavaalante, mundhu akkadi nunchi levadam raavaali.",
+   "chapter": 5,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "a small ascent rocket stage rising from a lander on the Moon towards a tiny blue Earth",
+   "shots": [
+    {
+     "still": {
+      "subject": "a small ascent rocket stage rising from a lander on the Moon towards a tiny blue Earth",
+      "moment": "the way back home",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "a faint engine glow, blue Earth, black sky",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "సెప్టెంబర్ నాలుగున విక్రమ్‌ని నిద్రపుచ్చారు. ఇరవై రెండున సూర్యుడు మళ్ళీ వచ్చాడు.",
+   "narration_roman": "September naalugunaa Vikram ni nidhrapuchaaru. Iravai rendunaa sooryudu malli vachaadu.",
+   "chapter": 5,
+   "search": "Full moon",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath standing dark in the lunar night under a sky full of stars",
+      "moment": "the lander sleeps",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "faint starlight only",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "starlight on cold foil, black hills",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "footage": "moon",
+     "search": "Full moon",
+     "motion": "pan_right",
+     "cue": "సూర్యుడు"
+    },
+    {
+     "search": "Moon south pole",
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "ఇస్రో పిలిచింది. మళ్ళీ పిలిచింది. ఆ రోజు ఏ జవాబూ రాలేదు.",
+   "narration_roman": "ISRO pilichindhi. Malli pilichindhi. Aa roju e javaaboo raaledhu.",
+   "chapter": 5,
+   "search": "Chandrayaan-3 Vikram lander on lunar surface",
+   "visual_type": "ai_image",
+   "visual": "a giant white dish antenna pointing at a pale Moon at dawn",
+   "shots": [
+    {
+     "still": {
+      "subject": "a giant white dish antenna pointing at a pale Moon at dawn",
+      "moment": "a call with no answer",
+      "people": "no people visible",
+      "setting": "an Indian deep space antenna station near Bengaluru, scrubland",
+      "weather": "cool misty dawn",
+      "light": "blue dawn light",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "dew on the steel, birds on the rim",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out"
+    },
+    {
+     "footage": "moon",
+     "search": "Full moon",
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "అందరూ ఇక కథ అయిపోయిందనుకున్నారు. కానీ ఇది ఇక్కడితో ఆగలేదు.",
+   "narration_roman": "Andharoo ika katha ayipoyindhanukunnaaru. Kaani idhi ikkaditho aagaledhu.",
+   "chapter": 5,
+   "search": "Vikram lander on lunar surface taken by Pragyan rover navcam",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Vikram lander on lunar surface taken by Pragyan rover navcam",
+   "shots": [
+    {
+     "search": "Vikram lander on lunar surface taken by Pragyan rover navcam",
+     "motion": "pan_left"
+    },
+    {
+     "footage": "stars night sky",
+     "search": "Full moon",
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "విక్రమ్ పైన ఒక చిన్న వస్తువు ఉంది. అయిదు సెంటీమీటర్లే, ఒక బిస్కెట్ అంత.",
+   "narration_roman": "Vikram paina oka chinna vasthuvu undhi. Ayidhu centimeterle, oka biscuit antha.",
+   "chapter": 5,
+   "search": "Chandrayaan-3 Vikram lander on lunar surface",
+   "visual_type": "ai_image",
+   "visual": "a tiny dome-shaped aluminium device with eight small glass prisms fixed on gold foil",
+   "shots": [
+    {
+     "still": {
+      "subject": "a tiny dome-shaped aluminium device with eight small glass prisms fixed on gold foil",
+      "moment": "the biscuit-sized mirror",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "macro close-up, 100 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "eight glass prisms sparkling, gold foil around",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in",
+     "label": "5 CM"
+    }
+   ]
+  },
+  {
+   "narration": "నాసా ఇచ్చిన అద్దాల పెట్టె అది. బ్యాటరీ అక్కర్లేదు, కరెంట్ అక్కర్లేదు.",
+   "narration_roman": "NASA ichina addhaala pette adhi. Battery akkarledhu, current akkarledhu.",
+   "chapter": 5,
+   "search": "Laser Ranging Retro-Reflector Apollo",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Laser Ranging Retro-Reflector Apollo",
+   "shots": [
+    {
+     "search": "Laser Ranging Retro-Reflector Apollo",
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "డిసెంబర్ పన్నెండున, వంద కిలోమీటర్ల పైనుంచి నాసా ఒక లేజర్ కొట్టింది.",
+   "narration_roman": "December pannenduna, vandha kilometerla painunchi NASA oka laser kottindhi.",
+   "chapter": 5,
+   "search": "Chandrayaan-3 Vikram lander on lunar surface",
+   "visual_type": "ai_image",
+   "visual": "a spacecraft high above the dark Moon sending a thin green beam down to the night side",
+   "shots": [
+    {
+     "still": {
+      "subject": "a spacecraft high above the dark Moon sending a thin green beam down to the night side",
+      "moment": "a laser searches the dark",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "faint starlight and one green beam",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "solar panel glinting, a hair-thin green beam",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out",
+     "clip": {
+      "t0": "a spacecraft glides high above the dark night side of the Moon.",
+      "t1": "it sends a thin green laser beam down into the darkness, sweeping over black hills.",
+      "t2": "a tiny green spark flashes back from one point on the ground.",
+      "camera": "slow drift alongside the spacecraft",
+      "physics": "smooth orbital motion, no shake",
+      "sound": "a faint electronic pulse"
+     },
+     "clip_from": "text"
+    }
+   ]
+  },
+  {
+   "narration": "అంత పైనుంచి ఒక బిస్కెట్‌ని కొట్టాలి. ఒకసారి కాదు, రెండుసార్లు కాదు, ఏడు సార్లు గురి తప్పింది.",
+   "narration_roman": "Antha painunchi oka biscuit ni kottaali. Okasaari kaadhu, rendusaarlu kaadhu, edu saarlu guri thappindhi.",
+   "chapter": 5,
+   "search": "Lunar Reconnaissance Orbiter",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Lunar Reconnaissance Orbiter",
+   "shots": [
+    {
+     "search": "Lunar Reconnaissance Orbiter",
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "అంటే హైదరాబాద్‌లో నిలబడి, వరంగల్ దారిలో వంద కిలోమీటర్ల అవతల ఉన్న బిస్కెట్‌ని టార్చ్‌తో వెతికినట్టు.",
+   "narration_roman": "Ante Hyderabad lo nilabadi, Warangal dhaarilo vandha kilometerla avathala unna biscuit ni torch tho vethikinattu.",
+   "chapter": 5,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "map graphic scene",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        78.4867,
+        17.385
+       ],
+       "label": "Hyderabad",
+       "at": 0.4
+      },
+      {
+       "lonlat": [
+        79.5941,
+        17.9689
+       ],
+       "label": "Warangal",
+       "at": 2.2
+      }
+     ],
+     "routes": [
+      {
+       "from": [
+        78.4867,
+        17.385
+       ],
+       "to": [
+        79.5941,
+        17.9689
+       ],
+       "at": 1.2,
+       "color": "#F59E0B",
+       "dashed": true
+      }
+     ],
+     "focus": [
+      [
+       78.4867,
+       17.385
+      ],
+      [
+       79.5941,
+       17.9689
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఎనిమిదోసారి... చీకట్లోంచి ఒక మెరుపు వచ్చింది. విక్రమ్ జవాబిచ్చింది!",
+   "narration_roman": "Enimidhosaari... cheekatlonchi oka merupu vachindhi. Vikram javaabichindhi!",
+   "chapter": 5,
+   "search": "Chandrayaan-3 Vikram lander on lunar surface",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "reveal": true,
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Laser Instrument on NASA's LRO Successfully 'Pings' Indian Moon Lander",
+     "source": "NASA: https://science.nasa.gov/missions/lro/laser-instrument-on-nasas-lro-successfully-pings-indian-moon-lander/",
+     "headline": "VIKRAM ANSWERS",
+     "paragraphs": [
+      "For the first time at the Moon, a laser beam was transmitted and reflected between an orbiting NASA spacecraft and an Oreo-sized device on ISRO's (Indian Space Research Organisation) Vikram lander on the lunar surface."
+     ],
+     "highlight": [
+      "a laser beam was transmitted and reflected"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఈ అద్దం దశాబ్దాల పాటు పనిచేస్తుంది. వచ్చే స్పేస్‌క్రాఫ్ట్‌లకి విక్రమ్ ఇప్పుడు ఒక లైట్‌హౌస్.",
+   "narration_roman": "Ee addham dhasaabdhaala paatu panichesthundhi. Vache spacecraft laki Vikram ippudu oka lighthouse.",
+   "chapter": 5,
+   "search": "Chandrayaan-3 Vikram lander on lunar surface",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath as a small glint of light on a vast dark lunar plain, a new spacecraft passing overhead",
+      "moment": "a lighthouse on the Moon",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "one bright glint, far hills, a moving star above",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in",
+     "label": "MOON LIGHTHOUSE",
+     "label_te": "చంద్రుడి మీద లైట్‌హౌస్"
+    }
+   ]
+  },
+  {
+   "narration": "ఇంకో సర్‌ప్రైజ్ కూడా ఉంది. విక్రమ్‌ని మోసుకెళ్ళిన వాహనాన్ని ఇస్రో తిరిగి భూమి వైపు తెచ్చింది.",
+   "narration_roman": "Inko surprise kooda undhi. Vikram ni mosukellina vaahanaanni ISRO thirigi bhoomi vaipu thechindhi.",
+   "chapter": 5,
+   "search": "Chandrayaan-3 Propulsion Module",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Chandrayaan-3 Propulsion Module",
+   "shots": [
+    {
+     "search": "Chandrayaan-3 Propulsion Module",
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "దాంట్లో వంద కిలోలకి పైగా ఇంధనం మిగిలిపోయింది. వేస్ట్ చేయకుండా ఒక కొత్త ఎక్స్‌పెరిమెంట్ చేశారు.",
+   "narration_roman": "Dhaantlo vandha kilolaki paigaa indhanam migilipoyindhi. Waste cheyakundaa oka kottha experiment chesaaru.",
+   "chapter": 5,
+   "search": "Chandrayaan-3 Propulsion Module",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Chandrayaan-3 Propulsion Module",
+   "shots": [
+    {
+     "footage": "satellite orbit",
+     "search": "Chandrayaan-3 Propulsion Module",
+     "motion": "pan_left"
+    },
+    {
+     "search": "Chandrayaan-3 Propulsion Module Views",
+     "motion": "zoom_in",
+     "cue": "ఎక్స్‌పెరిమెంట్"
+    }
+   ]
+  },
+  {
+   "narration": "నాలుగు సార్లు చంద్రుడి పక్కనుంచి దూసుకెళ్ళి, నవంబర్‌లో భూమి దగ్గరికి చేరింది.",
+   "narration_roman": "Naalugu saarlu chandrudi pakkanunchi dhoosukelli, November lo bhoomi dhaggariki cherindhi.",
+   "chapter": 5,
+   "search": "Earth from Moon orbit",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Earth from Moon orbit",
+   "shots": [
+    {
+     "footage": "earth from space",
+     "search": "Earth from Moon orbit",
+     "motion": "pan_right"
+    },
+    {
+     "still": {
+      "subject": "a gold boxy spacecraft with one solar wing flying from the Moon towards a blue Earth",
+      "moment": "the carrier comes home",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "blue Earth growing, solar wing glinting",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out",
+     "cue": "భూమి"
+    }
+   ]
+  },
+  {
+   "narration": "ఎగరడం ఒకటి, తిరిగి రావడం మరొకటి. రెండూ ఒకే మిషన్‌లో ట్రై చేసేశారు.",
+   "narration_roman": "Egaradam okati, thirigi raavadam marokati. Rendoo oke mission lo try chesesaaru.",
+   "chapter": 5,
+   "search": "Chandrayaan-3 Vikram lander on lunar surface",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Returns to home Earth: Chandrayaan-3 Propulsion Module moved from Lunar orbit to Earth's orbit",
+     "source": "ISRO: https://www.isro.gov.in/Ch3_Propulsion_Module_moved_from_Lunar_orbit_to_Earth_orbit.html",
+     "headline": "BACK TO EARTH ORBIT",
+     "paragraphs": [
+      "In another unique experiment, like the hop experiment on the Vikram Lander, the Propulsion Module (PM) of Chandrayaan-3 was moved from an orbit around Moon to an orbit around Earth."
+     ],
+     "highlight": [
+      "was moved from an orbit around Moon to an orbit around Earth"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఇప్పుడు ముక్కలన్నీ కలపండి. దిగాం, లేచాం, తిరిగొచ్చాం. తర్వాత ఏంటి?",
+   "narration_roman": "Ippudu mukkalanni kalapandi. Dhigaam, lechaam, thirigochaam. Tharvaatha enti?",
+   "chapter": 6,
+   "search": "Chandrayaan-3 Elements",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Chandrayaan-3 Elements",
+   "shots": [
+    {
+     "search": "Chandrayaan-3 Elements",
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "చంద్రయాన్ ఫోర్. చంద్రుడి మట్టిని తవ్వి, డబ్బాలో పెట్టి, భూమికి తేవాలి.",
+   "narration_roman": "Chandrayaan four. Chandrudi mattini thavvi, dabbaalo petti, bhoomiki thevaali.",
+   "chapter": 6,
+   "search": "Chandrayaan-3 lander clean room",
+   "visual_type": "ai_image",
+   "visual": "a robotic arm on a gold-foil lander scooping grey lunar soil into a small steel container",
+   "shots": [
+    {
+     "still": {
+      "subject": "a robotic arm on a gold-foil lander scooping grey lunar soil into a small steel container",
+      "moment": "digging up the Moon",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "a metal scoop, soil trickling, a steel canister",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_left",
+     "label": "CHANDRAYAAN-4"
+    }
+   ]
+  },
+  {
+   "narration": "అందుకే ఆ రోబో చేయి. తవ్వడం, మూత పెట్టడం, అందించడం... అన్నీ ఒకే మోటార్‌తో.",
+   "narration_roman": "Andhuke aa robo cheyi. Thavvadam, mootha pettadam, andhinchadam... anni oke motor tho.",
+   "chapter": 6,
+   "search": "Chandrayaan-3 lander",
+   "visual_type": "ai_image",
+   "visual": "a jointed metal robot arm with a scoop closing the lid of a small steel container on a test bed",
+   "shots": [
+    {
+     "still": {
+      "subject": "a jointed metal robot arm with a scoop closing the lid of a small steel container on a test bed",
+      "moment": "one motor does every job",
+      "people": "Indian engineers, men and women in their 30s-50s, shirts, sarees and ID cards, seen from behind, faces not visible",
+      "setting": "a large Indian spacecraft test hall: white walls, yellow cranes, gold-foil spacecraft, engineers in white coats",
+      "weather": "still air indoors",
+      "light": "bright white hall lights, soft reflections on gold foil",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "clean neutral whites with gold accents, documentary look",
+      "details": "silver joints, white silica beads, a steel lid",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "తెచ్చేది అర లీటర్ మట్టి. ఒక చిన్న వాటర్ బాటిల్ అంత!",
+   "narration_roman": "Thechedhi ara litre matti. Oka chinna water bottle antha!",
+   "chapter": 6,
+   "search": "Chandrayaan-3 lander clean room",
+   "visual_type": "ai_image",
+   "visual": "a clear half-litre bottle filled with grey Moon-like dust under a spotlight",
+   "shots": [
+    {
+     "still": {
+      "subject": "a clear half-litre bottle filled with grey Moon-like dust under a spotlight",
+      "moment": "half a litre of the Moon",
+      "people": "no people visible",
+      "setting": "a dark laboratory table",
+      "weather": "still air indoors",
+      "light": "bright white hall lights, soft reflections on gold foil",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "clean neutral whites with gold accents, documentary look",
+      "details": "fine grey dust, glass reflections",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in",
+     "label": "500 ML"
+    }
+   ]
+  },
+  {
+   "narration": "దానికి కేబినెట్ ఇచ్చింది రెండు వేల నూట నాలుగు కోట్లు.",
+   "narration_roman": "Dhaaniki cabinet ichindhi rendu vela noota naalugu kotlu.",
+   "chapter": 6,
+   "search": "Chandrayaan-3 lander clean room",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Cabinet gave approval for CHANDRAYAAN-4 Mission",
+     "source": "Press Information Bureau, Government of India: https://pib.gov.in/PressReleasePage.aspx?PRID=2055983",
+     "headline": "Rs 2,104 CRORE",
+     "paragraphs": [
+      "The total fund requirement for the technology demonstration mission \"Chandrayaan-4\" is Rs. 2104.06 Crore."
+     ],
+     "highlight": [
+      "Rs. 2104.06 Crore"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "అసలు టార్గెట్ ఇంకా పెద్దది. ట్వంటీ ఫార్టీ కల్లా ఒక ఇండియన్ చంద్రుడి మీద నడవాలి.",
+   "narration_roman": "Asalu target inkaa peddhadhi. Twenty forty kallaa oka Indian chandrudi meedha nadavaali.",
+   "chapter": 6,
+   "search": "Chandrayaan-3 lander clean room",
+   "visual_type": "ai_image",
+   "visual": "a single fresh boot print in grey lunar dust beside a lander's foot",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "a single fresh boot print in grey lunar dust beside a lander's foot",
+      "moment": "the footprint still to come",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "sharp ridges of a boot sole, long shadow",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_right",
+     "label": "2040"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ ఇండియన్ ఇప్పుడు ఏ స్కూల్లోనో, ఏ బెంచీ మీదో కూర్చుని ఉండొచ్చు.",
+   "narration_roman": "Aa Indian ippudu e school lono, e benchee meedho koorchuni undochu.",
+   "chapter": 6,
+   "search": "Indian village school children",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Indian village school children",
+   "shots": [
+    {
+     "footage": "india school children",
+     "search": "Indian village school children",
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "మంత్రి చెప్పిన లెక్క ప్రకారం, రష్యా మిషన్ ఖర్చు పదహారు వేల కోట్లు. మనది దాదాపు ఆరు వందల కోట్లు.",
+   "narration_roman": "Manthri cheppina lekka prakaaram, Russia mission kharchu padhahaaru vela kotlu. Manadhi dhaadhaapu aaru vandhala kotlu.",
+   "chapter": 6,
+   "search": "Chandrayaan-3 lander clean room",
+   "visual_type": "ai_image",
+   "visual": "split graphic scene",
+   "scene": {
+    "type": "split",
+    "split": {
+     "left": {
+      "search": "Luna 25",
+      "label": "Rs 16,000 CR"
+     },
+     "right": {
+      "search": "Chandrayaan-3 lander",
+      "label": "Rs 600 CR"
+     }
+    }
+   }
+  },
+  {
+   "narration": "మరి మనం ఎలా దిగాం? డబ్బుతో కాదు. ఓటమిని దాచకుండా, దాన్నే పాఠంగా మార్చుకుని.",
+   "narration_roman": "Mari manam elaa dhigaam? Dabbutho kaadhu. Otamini dhaachakundaa, dhaanne paatamgaa maarchukuni.",
+   "chapter": 6,
+   "search": "Chandrayaan-3 lander clean room",
+   "visual_type": "ai_image",
+   "visual": "an engineer's hand placing a small burnt piece of gold foil beside a new lander model",
+   "shots": [
+    {
+     "still": {
+      "subject": "an engineer's hand placing a small burnt piece of gold foil beside a new lander model",
+      "moment": "the lesson kept on the desk",
+      "people": "Indian engineers, men and women in their 30s-50s, shirts, sarees and ID cards, seen from behind, faces not visible",
+      "setting": "a large Indian spacecraft test hall: white walls, yellow cranes, gold-foil spacecraft, engineers in white coats",
+      "weather": "still air indoors",
+      "light": "bright white hall lights, soft reflections on gold foil",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "clean neutral whites with gold accents, documentary look",
+      "details": "crumpled foil, a shining model, handwritten notes",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "గెలుపు గురించి కాదు, తప్పుల గురించి ఆలోచించిన వాళ్ళే చంద్రుడిని గెలిచారు.",
+   "narration_roman": "Gelupu gurinchi kaadhu, thappula gurinchi aalochinchina vaalle chandrudini gelichaaru.",
+   "chapter": 6,
+   "search": "Chandrayaan-3, LVM3 M4 lifting off",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Chandrayaan-3, LVM3 M4 lifting off",
+   "shots": [
+    {
+     "search": "Chandrayaan-3, LVM3 M4 lifting off",
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "ఒక్క ప్రశ్న మాత్రం మిగిలింది. విక్రమ్ కాళ్ళ దగ్గర్లో ఎక్కడో మంచు నిజంగా ఉందా?",
+   "narration_roman": "Okka prashna maathram migilindhi. Vikram kaalla dhaggarlo ekkado manchu nijamgaa undhaa?",
+   "chapter": 6,
+   "search": "Chandrayaan-3 lander clean room",
+   "visual_type": "ai_image",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
+   "shots": [
+    {
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath beside a black shadowed crater, a faint blue shimmer deep inside",
+      "moment": "the question left behind",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "blue glint in the dark, a long shadow",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "ఈ రాత్రి చంద్రుడిని చూడండి. అక్కడ చీకట్లో మన విక్రమ్ నిలబడే ఉంది.",
+   "narration_roman": "Ee raathri chandrudini choodandi. Akkada cheekatlo mana Vikram nilabade undhi.",
+   "chapter": 6,
+   "search": "Chandrayaan-3 lander clean room",
+   "visual_type": "ai_image",
+   "visual": "a grandfather and a child on a village terrace looking up at a bright full Moon",
+   "shots": [
+    {
+     "still": {
+      "subject": "a grandfather and a child on a village terrace looking up at a bright full Moon",
+      "moment": "looking up at Vikram's home",
+      "people": "a Telugu grandfather in a white dhoti and a small girl, seen from behind",
+      "setting": "a flat terrace of a village house in Andhra",
+      "weather": "clear calm night",
+      "light": "bright moonlight",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "deep blue night with silver moonlight",
+      "details": "a cot, a steel tumbler, palm trees",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
+     "motion": "zoom_in",
+     "clip": {
+      "t0": "a grandfather and a small girl sit on a village terrace under a bright full Moon.",
+      "t1": "the girl slowly raises her hand and points at the Moon as a light breeze moves the palms.",
+      "t2": "the camera rises past them until the Moon fills the sky.",
+      "camera": "slow crane up",
+      "physics": "gentle natural movement, light breeze",
+      "sound": "crickets, a soft flute note"
+     },
+     "clip_from": "text"
+    }
+   ]
+  },
+  {
+   "narration": "ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
+   "narration_roman": "Prapancham dhaachina ilaanti asalu nijaala kosam, subscribe chesukondi.",
+   "chapter": 6,
+   "search": "Full moon",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Full moon",
+   "shots": [
+    {
+     "footage": "moon",
+     "search": "Full moon",
+     "motion": "pan_right"
+    }
+   ]
+  }
+ ]
+}

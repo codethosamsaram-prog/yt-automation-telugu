@@ -132,7 +132,7 @@ and likes; one agent builds, another says the gaps and next steps". **Never ask 
 
 ## TOPIC MIX (owner 2026-12-01): not only temples
 
-The owner said: "why only temples?" Rotate through these 7 categories. **Never two scripts in a row from the same
+The owner said: "why only temples?" Rotate through these categories (table below). **Never two scripts in a row from the same
 category** (check the last 2 boards in `boards/` and `boards/queue/`, field `"category"`). Every board JSON gets a
 top-level `"category"`: one of the ids below. Phase A's 5 topic ideas must span at least 4 categories.
 
@@ -146,6 +146,8 @@ top-level `"category"`: one of the ids below. Phase A's 5 topic ideas must span 
 | `culture` | Hidden human cultures & customs | Khasi living-root bridges + matrilineal families, Toda people of the Nilgiris, Mayan/Egyptian daily life, strange old Indian customs | respectful, never mocking; no gore; uncontacted tribes only from documented sources, no photos of them |
 | `history` | Wars, rise-and-fall, lost civilisations, mysteries | Longewala 1971, Roopkund lake, Vijayanagara's fall, Indus cities | as before |
 | `heroes` | Real forces, heroes & big operations, told because of TODAY's news (owner 2026-12-19: "suggest this kind of topics", after ThinkDeep's Greyhounds video, 144K views day 1) | Operation Cocoon (the STF that ended Veerappan, 2004), Operation Meghdoot (Siachen 1984), Operation Cactus (Maldives 1988), NSG's Operation Black Tornado (26/11), AP's OCTOPUS force, Kargil's Tololing | a NEWS PEG in beats 0-3 (an anniversary, a verdict, a new unit, a retirement, a recent event) = why now; a named hero with age/village/family facts at the centre; NO AI face of a real person (a role in uniform; their real photo only as an archive inset); "encounters" the other side disputes are said to be disputed; no gore, no glorifying killing; living people: public facts only |
+| `space` | Space & ISRO stories (owner 2026-12-22 "why are you doing only temple videos", yes to space + news) | Chandrayaan-3, the Wow! signal, Aditya-L1, Gaganyaan | ISRO/NASA/journal sources; an Indian hook in beats 0-3; no AI likeness of real scientists or astronauts |
+| `news` | The deep story behind a recent news event | Matsya 6000's 503 m trial (Dec 2026) and the 6,000 m dive | a news clipping in beats 1-3; date every status line, facts age; no ongoing court cases, no politics |
 
 **NEVER glorify the Nizams (owner 2026-12-21: "never ever glory nizam in my content, i hate them").** No video, chapter, hero shot, thumbnail or intro picture about a Nizam's wealth, jewels, palaces or greatness; no Nizam as a hero, a "richest man" or a wonder. Don't pick Nizam topics (boards/rejected/nizam.json was pulled for this). Owner, same day: "remove the nizam wherever it appears": NO Nizam at all, not even a neutral mention (say "Hyderabad State" or leave the ruler out; cite sources without the word).
 
