@@ -246,7 +246,7 @@ SAMPLES = [
            "light beam with dust in the air, wet stone, real scale and perspective, wide angle from the cave court",
      "glow": (110, 170, 220), "ring_hint": "the light beam on the temple",
      "big": [("KAILASA", "white"), (" TEMPLE", "yellow")], "label": "ALIENS కట్టారా?", "tag": "ELLORA  |  8TH CENTURY",
-     "photos": [("Kailasa temple Ellora", "REAL: ELLORA CAVE 16"), ("Kailasa temple Ellora carving", "ONE ROCK, TOP DOWN")],
+     "photos": [("Kailasa temple Ellora", "REAL: ELLORA CAVE 16"), ("Kailasa temple Ellora elephant", "REAL: STONE ELEPHANTS")],
      "chips": [("2 LAKH", "TONS OF ROCK CUT"), ("0", "MISTAKES?")]},
     {"name": "2_aliens_among_us",
      "subject": "close-up photograph of a realistic grey alien made like a museum-grade silicone sculpture, half "
@@ -267,7 +267,7 @@ SAMPLES = [
            "overcast storm sky, hail on the ground, cold light, wide angle",
      "glow": (150, 180, 210), "ring_hint": "the bones on the shore",
      "big": [("ROOPKUND", "yellow"), (" LAKE", "white")], "label": "300 SKELETONS ఎలా వచ్చాయి?", "tag": "5,000 METRES UP",
-     "photos": [("Roopkund skeletons", "FOUND IN 1942"), ("Roopkund lake", "ROOPKUND, UTTARAKHAND")],
+     "photos": [("Human skeletons Roopkund", "BONES FOUND IN 1942"), ("Roopkund lake Uttarakhand", "ROOPKUND, UTTARAKHAND")],
      "chips": [("1,200", "YEARS OLD"), ("1", "NIGHT?")]},
     {**{}, "name": "4_kailasa_7wonders", "same_as": 0,
      "big": [("KAILASA", "white"), (" > ", "yellow"), ("7 WONDERS?", "white")], "label": "ప్రపంచ వింతల కంటే గొప్పదా?",
@@ -313,8 +313,11 @@ def samples(out: Path) -> None:
             print(f"[v3] {s['name']}: ring {ring} hidden by the subject/text, dropped", flush=True)
             ring = None
         from .thumb_collage import _photos
-        pics = _photos([q for q, _ in s.get("photos", [])])
-        cards = [(f, cap) for f, (_, cap) in zip(pics, s.get("photos", []))]
+        cards = []                                      # one search per card, so a failed search never shifts captions
+        for q, cap in s.get("photos", []):
+            got = [f for f in _photos([q]) if f not in [c[0] for c in cards]]
+            if got:
+                cards.append((got[0], cap))
         pl = plate(Path(bg["file"]), subject, s["glow"], ring, work / f"{s['name']}_plate.jpg",
                    cards=cards or None, chips=s.get("chips"))
         dst = out / f"{s['name']}.jpg"
