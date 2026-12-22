@@ -22,7 +22,7 @@ jobs:
     env:
       MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
       MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
-      MODAL_BUDGET_USD: ${{ vars.MODAL_BUDGET_USD || '10' }}   # owner: past $10 ask him first
+      MODAL_BUDGET_USD: ${{ vars.MODAL_BUDGET_USD || '15' }}   # owner 2026-12-22: up to $15; past that ask him
       CLIP_GH_TOKEN: ${{ github.token }}
       PYTHONIOENCODING: utf-8
     steps:

@@ -215,7 +215,7 @@ def check(dry: bool = False) -> dict:
     try:
         led = json.loads((ROOT / "data" / "modal_ledger.json").read_text(encoding="utf-8"))
         month = datetime.now(settings.TZ).strftime("%Y-%m")
-        usd, cap = float(led.get(month, {}).get("usd", 0)), float(os.getenv("MODAL_BUDGET_USD") or 10)
+        usd, cap = float(led.get(month, {}).get("usd", 0)), float(os.getenv("MODAL_BUDGET_USD") or 15)
         for frac in (0.8, 1.0):
             if usd >= frac * cap:
                 alerts.append((f"modal:{month}:{frac}", f"Modal clip spend this month: <b>${usd:.2f} of the ${cap:.0f} "
