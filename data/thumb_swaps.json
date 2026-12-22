@@ -28,7 +28,14 @@
   "history": []
  },
  "Vv2Vh7ycSKE": {
-  "current": "a",
-  "history": []
+  "current": "story",
+  "history": [
+   {
+    "from": "a",
+    "to": "story",
+    "at": "2026-12-22T12:20+00:00",
+    "why": "owner approved: CTR 1.9% on 1.6K impressions"
+   }
+  ]
  }
 }

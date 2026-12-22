@@ -4398,6 +4398,7 @@
     "caption": "REAL: STONE WHEEL"
    }
   ],
-  "layout": "story"
+  "layout": "story",
+  "scene_seed": 1701
  }
 }
