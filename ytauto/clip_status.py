@@ -83,6 +83,7 @@ RERENDER = False   # set by gate(): the hold file asked to re-render a topic alr
 
 def gate(board_path: str) -> bool:
     """True = render now. False = held (data/pending_clips/<stem>.json written for pending-render)."""
+    global RERENDER
     if os.getenv("FORCE") == "true" or os.getenv("CLIP_GATE", "on") == "off":
         print("clip gate skipped (force / CLIP_GATE=off)")
         return True
@@ -90,7 +91,10 @@ def gate(board_path: str) -> bool:
         from . import runlog
         if runlog.already_made(json.loads(Path(board_path).read_text(encoding="utf-8")).get("topic")):
             print(f"{board_path}: an already-made video re-renders with the clips it has (no new clips, owner rule)")
-            _hold_file(board_path).unlink(missing_ok=True)
+            hf = _hold_file(board_path)
+            if hf.exists():   # a held re-render the owner asked for: main.py needs --force past logs/history.json
+                RERENDER = bool(json.loads(hf.read_text(encoding="utf-8")).get("rerender"))
+            hf.unlink(missing_ok=True)
             return True
     except (OSError, ValueError):
         pass
@@ -105,7 +109,6 @@ def gate(board_path: str) -> bool:
     if hf.exists():
         held = json.loads(hf.read_text(encoding="utf-8"))
         since, rerender = held.get("since", since), bool(held.get("rerender"))
-    global RERENDER
     RERENDER = rerender
     waited_h = (time.time() - since) / 3600
     print(f"{board_path}: {have}/{want} clips ({p:.0f}%), need {READY_PCT:.0f}%; held {waited_h:.1f} h so far")

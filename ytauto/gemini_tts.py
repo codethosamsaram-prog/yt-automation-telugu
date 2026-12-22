@@ -191,7 +191,7 @@ def speak(texts: list[str]) -> tuple[list[np.ndarray], str]:
         except QuotaGone as exc:
             print(f"[gemini-tts] {exc}; next model", flush=True)
             _dead.add(model)
-    raise QuotaGone("every Gemini TTS model is out of quota for today")
+    raise QuotaGone("every Gemini TTS model failed or is out of quota for today")
 
 
 def _trim(y: np.ndarray, keep_s: float = 0.06, below: float = 40.0) -> np.ndarray:
@@ -309,7 +309,11 @@ def synthesize_zip(board: dict) -> bytes:
         except QuotaGone as exc:
             print(f"[gemini-tts] {exc}; the whole video restarts on the next model", flush=True)
             _dead.add(model)
-    raise QuotaGone("every Gemini TTS model is out of quota for today")
+        except Exception as exc:  # noqa: BLE001 - 2026-12-22 Roopkund: model 3 gave no audio 4 times and the video fell
+            # back to Kiran without ever trying model 4; any model failure now moves on to the next Charon model
+            print(f"[gemini-tts] {type(exc).__name__}: {exc}; the whole video restarts on the next model", flush=True)
+            _dead.add(model)
+    raise QuotaGone("every Gemini TTS model failed or is out of quota for today")
 
 
 def sample(board_path: Path, out: Path, n: int = 1) -> None:
