@@ -152,7 +152,11 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
                                         if w.lower() in tokens).most_common(2)}
     per_series: dict[str, int] = {}
     added, taken = [], set()
-    for i in cands + cands:                # 2nd pass: neighbours allowed when the first left photos unused
+    # critic T7 (render 2026-12-22: wanted 76 photos, strict fit gave 24 = 17% of shots vs the 30-55% target): the 3rd
+    # pass lets the place's OWN photos (title shares the place name) go on beats whose AI shot has no people, even with
+    # no word overlap; an outside photo still needs a real fit
+    for k, i in enumerate(cands + cands + cands):
+        relax = k >= 2 * len(cands)
         if len(added) >= want or not free:
             break
         if i in taken or (len(added) < want // 2 and (i - 1 in taken or i + 1 in taken)):
@@ -162,7 +166,9 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
         best = max(range(len(free)), key=lambda j: (len((words(free[j][2]) - tokens) & bw), -j))
         fit = len((words(free[best][2]) - tokens) & bw)
         local = bool(set(re.findall(r"[a-z]{4,}", free[best][2].lower())) & main_words)
-        if (not local and fit < 2) or (not fit and not shows_place(i)):
+        if relax and local and not people(i) and fit == 0:
+            pass
+        elif (not local and fit < 2) or (not fit and not shows_place(i)):
             # no photo fits this line and the line isn't about the place itself: a generic temple photo on "the
             # kingdom united" or "hills and fields" reads as wrong (critic T11, test render 2026-12-18)
             continue
