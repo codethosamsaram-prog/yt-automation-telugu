@@ -26,7 +26,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps
 
-from .thumb_v2 import ASS_COL, H, RED, W, _arrow, _ink, _open, _render, _segs, _vignette
+from .thumb_v2 import ASS_COL, FONTS, H, RED, W, _arrow, _ink, _open, _render, _segs, _vignette
 
 
 def cutout(src: Path) -> Image.Image | None:
@@ -74,7 +74,50 @@ def _soft_edges(a: Image.Image, fade: int = 70) -> Image.Image:
     return Image.fromarray(m.astype("uint8"), "L")
 
 
-def plate(bg: Path, subject: Image.Image | None, glow: tuple[int, int, int], ring: dict | None, out: Path) -> Path:
+def _font(size: int):
+    from PIL import ImageFont
+    return ImageFont.truetype(str(FONTS / "Anton-Regular.ttf"), size)
+
+
+def _card(photo: Path, w: int, h: int, caption: str, angle: float) -> Image.Image:
+    """A real photo as a pinned evidence print: white border, English caption strip, slight tilt, drop shadow
+    (owner 2026-12-22 "more info and more images in the thumbnail"; Johnny Harris / MagnatesMedia evidence prints)."""
+    ph = ImageOps.fit(_open(photo), (w, h), Image.LANCZOS)
+    ph = ImageEnhance.Contrast(ph).enhance(1.06)
+    b, cap = 9, 40
+    card = Image.new("RGBA", (w + 2 * b, h + b + cap), (250, 250, 246, 255))
+    card.paste(ph, (b, b))
+    d = ImageDraw.Draw(card)
+    f = _font(28)
+    tw = d.textlength(caption, font=f)
+    while tw > w and f.size > 16:
+        f = _font(f.size - 2)
+        tw = d.textlength(caption, font=f)
+    d.text(((card.width - tw) / 2, h + b + 3), caption, font=f, fill=(20, 20, 20))
+    card = card.rotate(angle, resample=Image.BICUBIC, expand=True)
+    out = Image.new("RGBA", (card.width + 24, card.height + 24), (0, 0, 0, 0))
+    sh = Image.new("RGBA", card.size, (0, 0, 0, 170))
+    sh.putalpha(card.getchannel("A").point(lambda v: v * 0.65).filter(ImageFilter.GaussianBlur(8)))
+    out.alpha_composite(sh, (14, 16))
+    out.alpha_composite(card, (4, 4))
+    return out
+
+
+def _chip(im: Image.Image, xy: tuple[int, int], text: str, num: str = "") -> None:
+    """A small black info pill: yellow number + white words ("2,00,000 TONS  ONE ROCK")."""
+    d = ImageDraw.Draw(im)
+    f = _font(34)
+    nw = d.textlength(num + "  ", font=f) if num else 0
+    tw = d.textlength(text, font=f)
+    x, y = xy
+    d.rounded_rectangle([x, y, x + nw + tw + 36, y + 54], radius=14, fill=(10, 10, 10, 235), outline=(255, 212, 0, 255), width=3)
+    if num:
+        d.text((x + 18, y + 4), num, font=f, fill=(255, 212, 0))
+    d.text((x + 18 + nw, y + 4), text, font=f, fill=(255, 255, 255))
+
+
+def plate(bg: Path, subject: Image.Image | None, glow: tuple[int, int, int], ring: dict | None, out: Path,
+          cards: list[tuple[Path, str]] | None = None, chips: list[tuple[str, str]] | None = None) -> Path:
     im = _vignette(_grade(ImageOps.fit(_open(bg), (W, H), Image.LANCZOS)), 0.25)
     # the text side (right) a little darker so the words pop; the scene stays visible
     shade = Image.new("L", (W, H), 0)
@@ -83,7 +126,7 @@ def plate(bg: Path, subject: Image.Image | None, glow: tuple[int, int, int], rin
     im = im.convert("RGBA")
     sub_box = None
     if subject is not None:
-        sc = min(H * 0.98 / subject.height, W * 0.50 / subject.width)
+        sc = min(H * (0.86 if cards else 0.98) / subject.height, W * (0.44 if cards else 0.50) / subject.width)
         sub = subject.resize((max(1, round(subject.width * sc)), max(1, round(subject.height * sc))), Image.LANCZOS)
         sub = ImageEnhance.Contrast(ImageEnhance.Sharpness(sub).enhance(1.15)).enhance(1.05)
         a = _soft_edges(sub.getchannel("A"))
@@ -115,6 +158,15 @@ def plate(bg: Path, subject: Image.Image | None, glow: tuple[int, int, int], rin
         sy = max(cy - 190, H * 0.64)
         tip = (cx + r * 0.8 if sx > cx else cx - r * 0.8, cy - r * 0.6)
         _arrow(ImageDraw.Draw(im), (sx, sy), tip, bend=0.3)
+    if cards:                                          # 2 real evidence prints, bottom right, tilted apart
+        ring = None
+        slots = [(640, 440, -4.0), (955, 452, 3.5)] if len(cards) > 1 else [(800, 440, -3.0)]
+        for (photo, cap), (x, y, ang) in zip(cards, slots):
+            c = _card(photo, 270, 172, cap, ang)
+            im.alpha_composite(c, (x, y))
+    if chips:                                          # info pills, top left over the sky
+        for k, (num, text) in enumerate(chips[:2]):
+            _chip(im, (22, 22 + k * 66), text, num)
     im.convert("RGB").save(out, quality=95)
     return out
 
@@ -142,22 +194,23 @@ def _ev(body: str, size: int, cx: float, cy: float, bord: int, shadow: int, tilt
     return ev
 
 
-def render(base: Path, big: list[tuple[str, str]], label: str, tag: str, work: Path, out: Path) -> Path:
+def render(base: Path, big: list[tuple[str, str]], label: str, tag: str, work: Path, out: Path,
+           compact: bool = False) -> Path:
     """Right side: the 1-3 BIG words (top), a red label box with the Telugu question under them, a yellow tag."""
     work.mkdir(parents=True, exist_ok=True)
     side_cx = W * 0.745                                # centre of the right half (the subject has the left)
     bb = _segs(big)
     x0, y0, x1, y1 = _ink(base, bb, 100, work)
-    bsize = int(100 * min(590 / max(x1 - x0, 1), 210 / max(y1 - y0, 1)))
+    bsize = int(100 * min(590 / max(x1 - x0, 1), (150 if compact else 210) / max(y1 - y0, 1)))
     bx0, by0, bx1, by1 = _ink(base, bb, bsize, work)
     lb = _segs([(label, "white")])
     x0, y0, x1, y1 = _ink(base, lb, 100, work)
-    lsize = int(100 * min(540 / max(x1 - x0, 1), 64 / max(y1 - y0, 1)))
+    lsize = int(100 * min(540 / max(x1 - x0, 1), (54 if compact else 64) / max(y1 - y0, 1)))
     lx0, ly0, lx1, ly1 = _ink(base, lb, lsize, work)
     b_off = ((bx0 + bx1) / 2 - 640, (by0 + by1) / 2 - 360)
     l_off = ((lx0 + lx1) / 2 - 640, (ly0 + ly1) / 2 - 360)
     bh, lh = by1 - by0, ly1 - ly0
-    top = 40 if not tag else 112
+    top = (40 if not tag else 112) - (12 if compact else 0)
     bcy = top + bh / 2
     lcy = top + bh + 34 + lh / 2 + 16
     # red label box behind the Telugu line (Dhruv's "EXPOSED" box)
@@ -192,7 +245,9 @@ SAMPLES = [
            "hour, a large metallic disc-shaped craft hanging low in the cloudy sky above the cliff, a faint green "
            "light beam with dust in the air, wet stone, real scale and perspective, wide angle from the cave court",
      "glow": (110, 170, 220), "ring_hint": "the light beam on the temple",
-     "big": [("ALIENS", "yellow"), ("?", "white")], "label": "ఈ గుడిని చెక్కారా", "tag": "8TH CENTURY"},
+     "big": [("ALIENS", "yellow"), ("?", "white")], "label": "ఈ గుడిని చెక్కారా", "tag": "8TH CENTURY",
+     "photos": [("Kailasa temple Ellora", "REAL: ELLORA CAVE 16"), ("Kailasa temple Ellora carving", "ONE ROCK, TOP DOWN")],
+     "chips": [("2 LAKH", "TONS OF ROCK CUT"), ("0", "MISTAKES?")]},
     {"name": "2_aliens_among_us",
      "subject": "close-up photograph of a realistic grey alien made like a museum-grade silicone sculpture, half "
                 "of its face seen from the left edge, real skin texture with pores, large dark eyes reflecting a "
@@ -201,7 +256,9 @@ SAMPLES = [
            "coconut palms, small tiled-roof houses with all lights off, a huge dark triangular craft with three "
            "dim white lights low over the fields, a soft bluish light on the water, stars, long exposure, tripod",
      "glow": (100, 200, 200), "ring_hint": "the triangular craft",
-     "big": [("ALIENS", "yellow"), (" HERE", "white"), ("?", "white")], "label": "మనకు తెలియకుండానే", "tag": ""},
+     "big": [("ALIENS", "yellow"), (" HERE", "white"), ("?", "white")], "label": "మనకు తెలియకుండానే", "tag": "",
+     "photos": [("Giant Metrewave Radio Telescope", "GMRT, PUNE: LISTENING"), ("Bhimbetka rock shelters paintings", "BHIMBETKA ROCK ART")],
+     "chips": [("10,000", "YEAR OLD PAINTINGS"), ("30", "DISHES LISTENING")]},
     {"name": "3_roopkund_skull",
      "subject": "photograph of a real old human skull, weathered brown-yellow bone with cracks, a thin layer of frost "
                 "and ice crystals, front three-quarter view, cold daylight from the side, plain dark background",
@@ -209,7 +266,9 @@ SAMPLES = [
            "snowy Himalayan ridges, old bones and skulls among the grey rocks on the shore and under clear ice, "
            "overcast storm sky, hail on the ground, cold light, wide angle",
      "glow": (150, 180, 210), "ring_hint": "the bones on the shore",
-     "big": [("300", "yellow"), (" SKELETONS", "white")], "label": "ఎలా చనిపోయారు?", "tag": "5,000 METRES UP"},
+     "big": [("300", "yellow"), (" SKELETONS", "white")], "label": "ఎలా చనిపోయారు?", "tag": "5,000 METRES UP",
+     "photos": [("Roopkund skeletons", "FOUND IN 1942"), ("Roopkund lake", "ROOPKUND, UTTARAKHAND")],
+     "chips": [("1,200", "YEARS OLD"), ("1", "NIGHT?")]},
 ]
 
 
@@ -248,9 +307,13 @@ def samples(out: Path) -> None:
         if ring and (ring["x"] < 0.47 or (ring["x"] > 0.5 and ring["y"] < 0.5)):
             print(f"[v3] {s['name']}: ring {ring} hidden by the subject/text, dropped", flush=True)
             ring = None
-        pl = plate(Path(bg["file"]), subject, s["glow"], ring, work / f"{s['name']}_plate.jpg")
+        from .thumb_collage import _photos
+        pics = _photos([q for q, _ in s.get("photos", [])])
+        cards = [(f, cap) for f, (_, cap) in zip(pics, s.get("photos", []))]
+        pl = plate(Path(bg["file"]), subject, s["glow"], ring, work / f"{s['name']}_plate.jpg",
+                   cards=cards or None, chips=s.get("chips"))
         dst = out / f"{s['name']}.jpg"
-        render(pl, s["big"], s["label"], s["tag"], work, dst)
+        render(pl, s["big"], s["label"], s["tag"], work, dst, compact=bool(cards))
         made.append(dst.name)
         print(f"[v3] {dst.name} {dst.stat().st_size // 1024} KB (subject {'yes' if subject is not None else 'NO'}, ring {ring})", flush=True)
     (out / "made.json").write_text(json.dumps(made, indent=1), encoding="utf-8")
