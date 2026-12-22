@@ -37,7 +37,7 @@ TEMPLE = ("the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-centu
           "carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square "
           "carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard")
 CLIFF = ("the uncut basalt hillside of the Charanandri hills at Ellora in the 8th century: a sloping dark rock scarp, "
-         "dry golden grass, acacia trees, the flat Deccan plateau beyond")
+         "dry golden grass, low thorny scrub and small leafy neem trees, the flat Deccan plateau beyond")
 SITE = ("an 8th-century rock-cutting site at Ellora: three deep vertical trenches cut down into a basalt hill around "
         "a huge island of rock, wooden ladders, ropes, baskets of rock chips, iron chisels, rock dust")
 COURT = ("an 8th-century Rashtrakuta royal court in the Deccan: carved basalt pillars, silk canopies, brass oil "

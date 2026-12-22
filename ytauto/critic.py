@@ -249,9 +249,13 @@ def vision(video: Path, props: dict, board: dict) -> tuple[dict, list[dict]]:
     pick = [tl[round(k * (len(tl) - 1) / 15)] for k in range(16)]
     fdir = O / "critic_frames"
     fdir.mkdir(parents=True, exist_ok=True)
+    # where the scene really is in the file: _timeline() leaves out the 9 s channel intro and treats hard cuts as
+    # overlaps, so until 2026-12-23 every frame was judged against the wrong beat
+    from .motion_engine import _scene_starts
+    starts = _scene_starts({"transitionFrames": 0, **props})
     parts, notes = [], []
     for n, t in enumerate(pick):
-        sec = t["start"] + t["dur"] * 0.55
+        sec = starts[t["i"]] / props.get("fps", 30) + t["dur"] * 0.55
         f = fdir / f"f{n:02d}.jpg"
         subprocess.run([settings.binary("ffmpeg"), "-v", "error", "-y", "-ss", f"{sec:.2f}", "-i", str(video),
                         "-frames:v", "1", "-vf", "scale=768:-2", "-q:v", "4", str(f)], check=False)
