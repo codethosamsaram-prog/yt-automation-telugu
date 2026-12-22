@@ -39,7 +39,9 @@ def cutout(src: Path) -> Image.Image | None:
     from rembg import new_session, remove
     im = _open(src)
     rgba = remove(im, session=new_session("isnet-general-use"))
-    a = rgba.getchannel("A")
+    # faint leftovers of the background (alpha < 70) showed as ghost smears beside the subject (Konark sample 2026-12-22)
+    a = rgba.getchannel("A").point(lambda v: 0 if v < 70 else min(255, (v - 70) * 255 // 150))
+    rgba.putalpha(a)
     box = a.point(lambda v: 255 if v > 100 else 0).getbbox()
     area = sum(a.point(lambda v: 1 if v > 100 else 0).getdata()) / (im.width * im.height)
     print(f"[v3] cut-out area {area:.2f}", flush=True)
