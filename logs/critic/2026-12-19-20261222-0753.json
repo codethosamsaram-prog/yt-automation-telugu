@@ -1,0 +1,155 @@
+{
+ "board": "2026-12-19",
+ "topic": "Roopkund Skeleton Lake: Himalayan skeletons, the 2019 DNA study and the Mediterranean mystery",
+ "at": "20261222-0753",
+ "run": "50990485790",
+ "commit": "34fb975604ced478e092d5c821627272656d8268",
+ "score": 78.0,
+ "metrics": {
+  "T1": {
+   "pass": true,
+   "failed": []
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 706
+  },
+  "T3": {
+   "pass": false,
+   "median_shot_s": 2.45,
+   "long_share": 0.02
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 5.8,
+   "first_chapter_s": 72.2
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 5,
+   "planned": 207
+  },
+  "T13": {
+   "pass": true,
+   "real_videos": 10,
+   "target": 10
+  },
+  "T7": {
+   "pass": false,
+   "real_share": 0.0
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 21,
+   "longest_gap_beats": 10
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.167,
+   "back_to_back": 1
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 6,
+   "longest_s": 143
+  },
+  "T11": {
+   "pass": true,
+   "polish": 8.0,
+   "bad_frames": 1
+  },
+  "T12": {
+   "pass": false,
+   "score": 4.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 9: Text overlay in English ('REPRESENTATIONAL') is unnecessary and breaks immersion.",
+   "evidence": {
+    "frame": 1,
+    "beat": 9
+   },
+   "next_step": "Remove the top-right watermark text from the generated asset.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T3",
+   "severity": "high",
+   "gap": "median shot 2.5 s, 2% of shots over 5.5 s",
+   "evidence": {
+    "longest(shot_s, beat)": [
+     [
+      8.0,
+      49
+     ],
+     [
+      6.9,
+      72
+     ],
+     [
+      6.6,
+      132
+     ],
+     [
+      6.1,
+      38
+     ],
+     [
+      5.8,
+      90
+     ]
+    ]
+   },
+   "next_step": "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
+   "where": "CLAUDE.md shots rule, ytauto/writer.py, ytauto/motion_engine.py"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 4.0/10: Cluttered visual elements: multiple circled DNA strands and scattered skulls distract from a central focal point.; The red and white Telugu text ('గ్రీకులు?!') lacks a solid background container, making it hard to read against the complex background at 160px.; Too much text overall split across two different styles, violating the 1-2 line simple rule for mobile.",
+   "evidence": [
+    "Cluttered visual elements: multiple circled DNA strands and scattered skulls distract from a central focal point.",
+    "The red and white Telugu text ('గ్రీకులు?!') lacks a solid background container, making it hard to read against the complex background at 160px.",
+    "Too much text overall split across two different styles, violating the 1-2 line simple rule for mobile."
+   ],
+   "next_step": "Remove the upper circled DNA graphics and floating text box. Use ONE massive, eerie human skull partially submerged in icy blue water as the focal subject, and place a single, highly legible 2-line Telugu text block with a solid dark backing (e.g., 'రూప్‌కుండ్ సరస్సులో గ్రీకులు?!').",
+   "where": "ytauto/editor.py thumbnail(), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T7",
+   "severity": "medium",
+   "gap": "real photos 0% of shots (target 30-55%)",
+   "evidence": {
+    "pass": false,
+    "real_share": 0.0
+   },
+   "next_step": "writer: pick more/fewer archive shots",
+   "where": "CLAUDE.md, research/build_*_board.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 17% of story beats, 1 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.167,
+    "back_to_back": 1
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "Remove the top-right watermark text from the generated asset.",
+  "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
+  "Remove the upper circled DNA graphics and floating text box. Use ONE massive, eerie human skull partially submerged in icy blue water as the focal subject, and place a single, highly legible 2-line Telugu text block with a solid dark backing (e.g., 'రూప్‌కుండ్ సరస్సులో గ్రీకులు?!')."
+ ]
+}

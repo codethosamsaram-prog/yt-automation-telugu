@@ -1,0 +1,341 @@
+{
+  "date": "20261222",
+  "started": "2026-12-22T12:28:37+05:30",
+  "events": [
+    {
+      "t": "2026-12-22T12:28:37+05:30",
+      "step": "enhance",
+      "msg": "evidence scenes: +8 documents from the claims table (critic T8): b102, b38, b132, b72, b96, b108, b43, b84"
+    },
+    {
+      "t": "2026-12-22T12:33:48+05:30",
+      "step": "enhance",
+      "msg": "footage: +10 real video shots (had 0, want 10): b15 'himalaya', b42 'diya lamp', b68 'fog forest', b99 'himalaya', b121 'Lucknow', b2 'peak Himalaya', b9 'india beach', b20 'himalaya', b24 'himalaya', b29 'himalaya'"
+    },
+    {
+      "t": "2026-12-22T12:33:48+05:30",
+      "step": "validate",
+      "msg": "141 beats, 1300 words, visuals {'ai_video': 0, 'ai_image': 141, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-12-22T12:33:48+05:30",
+      "step": "validate",
+      "msg": "warning: beat 38: 10 beats in a row without a graphic scene (map/document/checklist/split); add one every 5-9 beats"
+    },
+    {
+      "t": "2026-12-22T12:33:48+05:30",
+      "step": "validate",
+      "msg": "warning: '...' on 96/141 beats: keep it for reveals and turns, at most 1 beat in 3 (research/SPOKEN_TELUGU.md rule 1)"
+    },
+    {
+      "t": "2026-12-22T12:33:48+05:30",
+      "step": "validate",
+      "msg": "warning: bookish words, say them the spoken way: సుమారు -> దాదాపు"
+    },
+    {
+      "t": "2026-12-22T12:33:48+05:30",
+      "step": "validate",
+      "msg": "warning: old pure-Telugu words, say the modern (English) word people use: శాస్త్రవేత్త -> సైంటిస్ట్; పరిశోధన -> రీసెర్చ్; సమాచారం -> డీటెయిల్స్; ఖచ్చితంగా -> పక్కాగా / ఎగ్జాక్ట్‌గా (research/SPOKEN_TELUGU.md rule 7; keep English words few)"
+    },
+    {
+      "t": "2026-12-22T12:33:48+05:30",
+      "step": "validate",
+      "msg": "warning: only 0 spoken punch phrases: use 8-15 from research/SPOKEN_TELUGU.md rule 4"
+    },
+    {
+      "t": "2026-12-22T12:33:48+05:30",
+      "step": "validate",
+      "msg": "warning: dropped 28 plain 2nd shots on the shortest beats (median shot was under 2.6 s; critic T3)"
+    },
+    {
+      "t": "2026-12-22T12:33:48+05:30",
+      "step": "validate",
+      "msg": "warning: 19 labels in Telugu script (5,000 మీ+, డీఎన్ఏ, నందాదేవి...): write the label in ENGLISH and put the Telugu in label_te"
+    },
+    {
+      "t": "2026-12-22T12:33:49+05:30",
+      "step": "clips",
+      "msg": "already-made video: reusing its 5 made clips, no new clips (owner rule)"
+    },
+    {
+      "t": "2026-12-22T12:33:50+05:30",
+      "step": "clips",
+      "msg": "uploaded 0 first-frame images for image+text clips"
+    },
+    {
+      "t": "2026-12-22T12:33:52+05:30",
+      "step": "clips",
+      "msg": "posted 5 clip jobs for the college GPU (board 2026-12-19)"
+    },
+    {
+      "t": "2026-12-22T12:33:53+05:30",
+      "step": "clips",
+      "msg": "college GPU: 5/5 clips ready after 0 min"
+    },
+    {
+      "t": "2026-12-22T12:33:53+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 5/5 clips"
+    },
+    {
+      "t": "2026-12-22T12:34:44+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 141/141 beats"
+    },
+    {
+      "t": "2026-12-22T12:34:44+05:30",
+      "step": "motion",
+      "msg": "146 scenes: story=120, photo=0, map=2, document=14, checklist=3, split=2, chapter=5; AI shots {'generated': 0, 'cached': 230, 'failed': 0, 'providers': {}}; hero clips {'made': 5, 'cached': 0, 'failed': 0, 'by': {}}"
+    },
+    {
+      "t": "2026-12-22T12:34:44+05:30",
+      "step": "motion",
+      "msg": "opening shot echoes the thumbnail: label 'గ్రీకులు?!'"
+    },
+    {
+      "t": "2026-12-22T12:34:44+05:30",
+      "step": "music",
+      "msg": "warm_mystery_piano (warm_mystery_piano.wav), volume 0.14, duck 0.45"
+    },
+    {
+      "t": "2026-12-22T12:34:45+05:30",
+      "step": "music",
+      "msg": "acts: warm_mystery_piano@scene0 -> pleasant_storytelling@scene43 -> dark_tension@scene102 -> warm_mystery_piano@scene125"
+    },
+    {
+      "t": "2026-12-22T13:08:12+05:30",
+      "step": "render",
+      "msg": "motion engine: 146 scenes, 273.6 MB, 95 archive credits, 130 AI images"
+    },
+    {
+      "t": "2026-12-22T13:08:21+05:30",
+      "step": "thumbnail",
+      "msg": "mystery detail found at 0.50,0.17: circled"
+    },
+    {
+      "t": "2026-12-22T13:08:25+05:30",
+      "step": "thumbnail",
+      "msg": "thumbnail.jpg 373 KB, text 'రూప్‌కుండ్ సరస్సులో / గ్రీకులు?!' (red, bottom)"
+    },
+    {
+      "t": "2026-12-22T13:09:39+05:30",
+      "step": "thumbnail",
+      "msg": "mystery detail found at 0.50,0.28: circled"
+    },
+    {
+      "t": "2026-12-22T13:09:46+05:30",
+      "step": "thumbnail",
+      "msg": "thumb_b.jpg 380 KB, text 'వెయ్యేళ్ళ తేడా / ఒకే సరస్సు?!' (yellow, bottom)"
+    },
+    {
+      "t": "2026-12-22T13:09:57+05:30",
+      "step": "thumbnail",
+      "msg": "mystery detail found at 0.51,0.35: circled"
+    },
+    {
+      "t": "2026-12-22T13:10:06+05:30",
+      "step": "thumbnail",
+      "msg": "thumb_c.jpg 337 KB, text '800 మంది / ఎవరు?!' (red, bottom)"
+    },
+    {
+      "t": "2026-12-22T13:10:44+05:30",
+      "step": "verify",
+      "msg": "ok: 706.45s, 273.6 MB, mean -16.7 dB",
+      "report": {
+        "duration": 706.45,
+        "size_mb": 273.6,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "2898561"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "191831"
+        },
+        "mean_volume_db": -16.7,
+        "problems": []
+      }
+    },
+    {
+      "t": "2026-12-22T13:11:30+05:30",
+      "step": "qa",
+      "msg": "PASSED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 14.8 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 706.45,
+        "scenes": {
+          "story": 120,
+          "photo": 0,
+          "map": 2,
+          "document": 14,
+          "checklist": 3,
+          "split": 2,
+          "chapter": 5
+        },
+        "checks": {
+          "a_ai_images": {
+            "pass": true,
+            "made": 130,
+            "planned": 120,
+            "floor": 0.5
+          },
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 206,
+            "archive_credits": 95,
+            "ai_images": 130
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 1.9,
+            "true_peak_dbfs": -1.6
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.6,
+            "music_lufs": -29.4,
+            "voice_over_music_db": 14.8
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": true,
+        "frames": [
+          "qa_frame_1.png @ 58.9s",
+          "qa_frame_2.png @ 176.6s",
+          "qa_frame_3.png @ 294.4s",
+          "qa_frame_4.png @ 412.1s",
+          "qa_frame_5.png @ 529.8s",
+          "qa_frame_6.png @ 647.6s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2026-12-22T13:16:06+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-22T13:16:11+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/ocoD1-HoqD4 privacy=private"
+    },
+    {
+      "t": "2026-12-22T13:21:06+05:30",
+      "step": "captions",
+      "msg": "subtitle tracks ['te', 'en', 'hi']; localized title/description ['en', 'hi']"
+    },
+    {
+      "t": "2026-12-22T13:21:07+05:30",
+      "step": "growth",
+      "msg": "added to playlist 'చరిత్ర రహస్యాలు | History Mysteries'"
+    },
+    {
+      "t": "2026-12-22T13:21:07+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-22T13:21:09+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/zP3_9vjdGgI privacy=private"
+    },
+    {
+      "t": "2026-12-22T13:21:09+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-22T13:21:12+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/wpdfF1f7024 privacy=private"
+    },
+    {
+      "t": "2026-12-22T13:21:12+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-22T13:21:14+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/PHlpn4lnpRc privacy=private"
+    },
+    {
+      "t": "2026-12-22T13:21:14+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-22T13:21:15+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/2GPf7fVcD0Y privacy=private"
+    }
+  ],
+  "status": "awaiting_review",
+  "topic": "Roopkund Skeleton Lake: Himalayan skeletons, the 2019 DNA study and the Mediterranean mystery",
+  "title": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | Roopkund Skeleton Lake DNA Mystery",
+  "youtube": {
+    "video_id": "ocoD1-HoqD4",
+    "url": "https://youtu.be/ocoD1-HoqD4",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true,
+    "captions": {
+      "tracks": [
+        "te",
+        "en",
+        "hi"
+      ],
+      "localized": [
+        "en",
+        "hi"
+      ]
+    },
+    "playlist": "PLduXU4nA5DDQ",
+    "comment": "రూప్‌కుండ్‌లో ఆ గ్రీకు గుంపు ఎందుకు వచ్చి ఉంటుందని మీ అభిప్రాయం?",
+    "shorts": [
+      {
+        "video_id": "zP3_9vjdGgI",
+        "url": "https://youtu.be/zP3_9vjdGgI",
+        "title": "నందాదేవి కోపం కథ | The legend of Roopkund"
+      },
+      {
+        "video_id": "wpdfF1f7024",
+        "url": "https://youtu.be/wpdfF1f7024",
+        "title": "ఒకే విపత్తు కాదు... రెండు! | Two events, 1000 years apart"
+      },
+      {
+        "video_id": "PHlpn4lnpRc",
+        "url": "https://youtu.be/PHlpn4lnpRc",
+        "title": "హిమాలయాల్లో గ్రీకు DNA?! | Greek DNA in the Himalaya"
+      },
+      {
+        "video_id": "2GPf7fVcD0Y",
+        "url": "https://youtu.be/2GPf7fVcD0Y",
+        "title": "ఆ 14 మంది ఎవరు? | Who were the 14?"
+      }
+    ]
+  }
+}
