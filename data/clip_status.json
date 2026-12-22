@@ -29,10 +29,24 @@
    "pct": 0,
    "ready": false
   },
+  "boards/queue/chandrayaan3.json": {
+   "board_id": "chandrayaan3",
+   "done": 0,
+   "total": 10,
+   "pct": 0,
+   "ready": false
+  },
   "boards/queue/khasi.json": {
    "board_id": "khasi",
    "done": 0,
    "total": 9,
+   "pct": 0,
+   "ready": false
+  },
+  "boards/queue/matsya6000.json": {
+   "board_id": "matsya6000",
+   "done": 0,
+   "total": 8,
    "pct": 0,
    "ready": false
   },
