@@ -43,6 +43,26 @@ def cutout(src: Path) -> Image.Image | None:
     return rgba.crop(box)
 
 
+def _soft_edges(a: Image.Image, fade: int = 70) -> Image.Image:
+    """Where the subject was cut by its own image frame (a straight edge of solid alpha), fade it out instead of a
+    hard square edge (v3 samples 1-2, 2026-12-22). The bottom edge stays: the subject stands on the frame there."""
+    import numpy as np
+    m = np.asarray(a, dtype=np.float32)
+    h, w = m.shape
+    for side in ("top", "left", "right"):
+        edge = {"top": m[0, :], "left": m[:, 0], "right": m[:, -1]}[side]
+        if (edge > 128).mean() < 0.15:
+            continue
+        ramp = np.clip(np.arange(fade, dtype=np.float32) / fade, 0, 1)
+        if side == "top":
+            m[:fade, :] *= ramp[:, None][: min(fade, h)]
+        elif side == "left":
+            m[:, :fade] *= ramp[None, :][:, : min(fade, w)]
+        else:
+            m[:, -fade:] *= ramp[::-1][None, :][:, : min(fade, w)]
+    return Image.fromarray(m.astype("uint8"), "L")
+
+
 def plate(bg: Path, subject: Image.Image | None, glow: tuple[int, int, int], ring: dict | None, out: Path) -> Path:
     im = _vignette(_grade(ImageOps.fit(_open(bg), (W, H), Image.LANCZOS)), 0.35)
     # the text side (right) a little darker so the words pop; the scene stays visible
@@ -50,27 +70,40 @@ def plate(bg: Path, subject: Image.Image | None, glow: tuple[int, int, int], rin
     ImageDraw.Draw(shade).rectangle([int(W * 0.5), 0, W, H], fill=70)
     im = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), im, shade.filter(ImageFilter.GaussianBlur(120)))
     im = im.convert("RGBA")
-    d = ImageDraw.Draw(im)
-    if ring:
-        cx, cy, r = ring["x"] * W, ring["y"] * H, max(ring.get("r", 0.07), 0.055) * H
-        for width, col in ((15, "white"), (9, RED)):
-            d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=col, width=width)
+    sub_box = None
     if subject is not None:
         sc = min(H * 0.98 / subject.height, W * 0.50 / subject.width)
         sub = subject.resize((max(1, round(subject.width * sc)), max(1, round(subject.height * sc))), Image.LANCZOS)
         sub = ImageEnhance.Contrast(ImageEnhance.Sharpness(sub).enhance(1.4)).enhance(1.12)
+        a = _soft_edges(sub.getchannel("A"))
+        sub.putalpha(a)
+        pad = 50                                       # room for the glow, so it is never cut square
+        big = Image.new("L", (sub.width + 2 * pad, sub.height + 2 * pad), 0)
+        big.paste(a, (pad, pad))
         x, y = 10, H - sub.height
-        a = sub.getchannel("A")
-        halo = Image.new("RGBA", sub.size, (*glow, 255))
-        halo.putalpha(a.filter(ImageFilter.MaxFilter(25)).filter(ImageFilter.GaussianBlur(22)))
-        im.alpha_composite(halo, (x, y))
+        sub_box = (x, y, x + sub.width, H)
+        halo = Image.new("RGBA", big.size, (*glow, 255))
+        halo.putalpha(big.filter(ImageFilter.MaxFilter(25)).filter(ImageFilter.GaussianBlur(22)))
+        im.alpha_composite(halo, (x - pad, y - pad)) if x - pad >= 0 else im.paste(halo, (x - pad, y - pad), halo)
         rim = Image.new("RGBA", sub.size, (255, 255, 255, 255))
-        rim.putalpha(a.filter(ImageFilter.MaxFilter(7)))
+        rim.putalpha(_soft_edges(a.filter(ImageFilter.MaxFilter(7))))
         im.alpha_composite(rim, (x, y))
         im.alpha_composite(sub, (x, y))
-    if ring:                                           # arrow from the text side down to the ring
-        _arrow(ImageDraw.Draw(im), (W * 0.80, H * 0.62), (cx + r * 0.75, cy - r * 0.75) if cx < W * 0.8 else
-               (cx - r * 0.9, cy - r * 0.4), bend=0.3)
+    if ring:                                           # the ring must sit on open scene: not on the subject or words
+        cx, cy, r = ring["x"] * W, ring["y"] * H, max(ring.get("r", 0.07), 0.055) * H
+        hits_sub = sub_box and cx + r > sub_box[0] and cx - r < sub_box[2] + 20 and cy + r > sub_box[1]
+        hits_text = cx + r > W * 0.5 and cy - r < H * 0.62
+        if hits_sub or hits_text or cy + r > H - 8:
+            print(f"[v3] ring {ring} would be hidden, dropped", flush=True)
+            ring = None
+    if ring:
+        d = ImageDraw.Draw(im)
+        for width, col in ((15, "white"), (9, RED)):
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=col, width=width)
+        sx = cx + 230 if cx + 230 < W - 30 else cx - 230          # always a long, visible arrow from open sky
+        sy = max(cy - 190, H * 0.64)
+        tip = (cx + r * 0.8 if sx > cx else cx - r * 0.8, cy - r * 0.6)
+        _arrow(ImageDraw.Draw(im), (sx, sy), tip, bend=0.3)
     im.convert("RGB").save(out, quality=95)
     return out
 
