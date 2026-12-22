@@ -414,7 +414,7 @@
       "camera": "close-up, 50 mm lens",
       "grade": "warm ochre and dark basalt tones, gentle contrast",
       "details": "grainy dark basalt, lichen, chisel lines, a carved doorway edge",
-      "avoid": "African savannah, flat-topped umbrella trees, free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
      "motion": "zoom_in"
     }
@@ -954,7 +954,7 @@
       "camera": "wide shot, 35 mm lens",
       "grade": "warm ochre and dark basalt tones, gentle contrast",
       "details": "bundles of iron chisels, wooden mallets, bullock carts, a banner of the guild",
-      "avoid": "African savannah, flat-topped umbrella trees, free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
      "motion": "pan_left"
     }
@@ -1161,7 +1161,7 @@
       "camera": "high-angle shot, 28 mm lens",
       "grade": "warm ochre and dark basalt tones, gentle contrast",
       "details": "a straight line marked with red ochre, rows of men with chisels, dust",
-      "avoid": "African savannah, flat-topped umbrella trees, free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
      "motion": "zoom_in"
     }
@@ -3721,7 +3721,7 @@
       "camera": "wide shot, 24 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
       "details": "scattered stones, dry grass, the cliff on the horizon",
-      "avoid": "African savannah, flat-topped umbrella trees, free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
      "motion": "zoom_out"
     }
