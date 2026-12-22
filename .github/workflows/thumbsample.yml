@@ -1,7 +1,11 @@
-# Owner 2026-12-22: sample COLLAGE thumbnails to judge (5 topics x 2 layouts), emailed. Uses ~5 free AI images.
+# Owner 2026-12-22: sample thumbnails to judge, emailed. v2 (default) = 3 samples in the style learned from VR Raja
+# Facts + ThinkDeep (ytauto/thumb_v2.py); collage = the older 5x2 sheet (ytauto/thumb_collage.py).
 #   gh workflow run thumbsample.yml
 name: thumb-sample
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs:
+      kind: { description: "v2 or collage", default: "v2" }
 jobs:
   sample:
     runs-on: ubuntu-latest
@@ -11,6 +15,7 @@ jobs:
       GMAIL_USER: ${{ secrets.GMAIL_USER }}
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
       NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
       CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
       CF_BACKUP_1_ACCOUNT_ID: ${{ secrets.CF_BACKUP_1_ACCOUNT_ID }}
@@ -40,7 +45,9 @@ jobs:
       - run: pip install -q -r requirements.txt
       - uses: actions/cache/restore@v4      # the AI images of the last sample run: a re-run costs no image quota
         with: { path: cache, key: thumbsample-${{ github.run_id }}, restore-keys: thumbsample- }
-      - run: python -m ytauto.thumb_collage samples --out thumbs_sample
+      - run: |
+          if [ "${{ inputs.kind }}" = "collage" ]; then python -m ytauto.thumb_collage samples --out thumbs_sample
+          else python -m ytauto.thumb_v2 samples --out thumbs_sample; fi
       - uses: actions/cache/save@v4
         if: always()
         with: { path: cache, key: thumbsample-${{ github.run_id }} }
@@ -53,10 +60,10 @@ jobs:
           from pathlib import Path
           from ytauto import notify
           files = sorted(Path("thumbs_sample").glob("*.jpg"))
-          notify.send("🖼️ New collage thumbnails: pick your favourite",
-              "<p>Two new layouts, no faces, the text ends in a curiosity question:</p>"
-              "<p><b>A_evidence</b>: big AI mystery scene + 2 real photos pinned like evidence + red arrow<br>"
-              "<b>B_triptych</b>: real photo | AI mystery scene | real photo</p>"
+          notify.send("🖼️ New thumbnails (learned from VR Raja Facts + ThinkDeep): judge them",
+              "<p>Text frames the picture (small line on top, big payoff at the bottom), English + Telugu mixed, "
+              "3D outlined letters, no boxes over the picture, aliens shown when the video is about aliens, "
+              "a real proof photo + red ring + arrow.</p>"
               "<p>" + "<br>".join(f.stem for f in files) + "</p>"
-              "<p>Tell Claude which layout (A or B) and which ones you like.</p>", attach=files)
+              "<p>Tell Claude what you like or want changed.</p>", attach=files)
           PY

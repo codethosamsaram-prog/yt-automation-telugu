@@ -21,7 +21,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 OUT = Path(__file__).resolve().parent / "thumbs"
-CHANNELS = {"thinkdeep": "https://www.youtube.com/channel/UCfPUSRpnCWPgWv3CEIoYf4A/videos",
+CHANNELS = {"vrrajafacts": "https://www.youtube.com/@VRRajaFacts/videos", "thinkdeep": "https://www.youtube.com/channel/UCfPUSRpnCWPgWv3CEIoYf4A/videos",
             "lifeorama": "https://www.youtube.com/@LifeOrama/videos"}
 N, TOP = 150, 24
 
