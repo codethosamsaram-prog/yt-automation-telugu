@@ -1,0 +1,185 @@
+{
+ "board": "kailasa",
+ "topic": "Kailasa temple, Ellora Cave 16: a whole temple carved top-down from one rock",
+ "at": "20261222-1722",
+ "run": "51107350578",
+ "commit": "3d80138d5cf65893003c1a9b041b5a5828263138",
+ "score": 69.0,
+ "metrics": {
+  "T1": {
+   "pass": true,
+   "failed": []
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 691
+  },
+  "T3": {
+   "pass": true,
+   "median_shot_s": 2.5,
+   "long_share": 0.013
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 9.6,
+   "first_chapter_s": 37.3
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 10,
+   "planned": 129
+  },
+  "T13": {
+   "pass": false,
+   "real_videos": 8,
+   "target": 10
+  },
+  "T7": {
+   "pass": false,
+   "real_share": 0.279
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 22,
+   "longest_gap_beats": 10
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.2,
+   "back_to_back": 0
+  },
+  "T10": {
+   "pass": false,
+   "chapters": 7,
+   "longest_s": 202
+  },
+  "T11": {
+   "pass": false,
+   "polish": 7.0,
+   "bad_frames": 2
+  },
+  "T12": {
+   "pass": false,
+   "score": 4.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 0: Extreme overexposure and chromatic aberration/glitch filter applied, obscuring temple architecture details completely.",
+   "evidence": {
+    "frame": 0,
+    "beat": 0
+   },
+   "next_step": "Remove heavy white blowout and chromatic aberration filter; use clean architectural footage of Ellora Cave 16.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 47: AI-generated look feels too generic with African savannah-style background trees instead of Indian Deccan plateau landscape.",
+   "evidence": {
+    "frame": 5,
+    "beat": 47
+   },
+   "next_step": "Adjust image generation prompt to specify rocky Deccan terrain with scrub vegetation typical of Maharashtra.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "visual polish 7.0/10 (target 8+)",
+   "evidence": [
+    {
+     "frame": 0,
+     "ok": false,
+     "problem": "Extreme overexposure and chromatic aberration/glitch filter applied, obscuring temple architecture details completely.",
+     "fix": "Remove heavy white blowout and chromatic aberration filter; use clean architectural footage of Ellora Cave 16."
+    },
+    {
+     "frame": 1,
+     "ok": true,
+     "problem": "",
+     "fix": ""
+    },
+    {
+     "frame": 2,
+     "ok": true,
+     "problem": "",
+     "fix": ""
+    }
+   ],
+   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
+   "where": "ytauto/prompts.py, motion/"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 4.0/10: Too many competing visual elements (alien, UFO, temple, inset photos) ruin clarity at 160px.; Excessive English text clutter makes the small Telugu text hard to read on mobile.",
+   "evidence": [
+    "Too many competing visual elements (alien, UFO, temple, inset photos) ruin clarity at 160px.",
+    "Excessive English text clutter makes the small Telugu text hard to read on mobile."
+   ],
+   "next_step": "Remove inset photos and extra English text; feature one main subject with large, high-contrast Telugu text.",
+   "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T7",
+   "severity": "medium",
+   "gap": "real photos 28% of shots (target 30-55%)",
+   "evidence": {
+    "pass": false,
+    "real_share": 0.279
+   },
+   "next_step": "writer: pick more/fewer archive shots",
+   "where": "CLAUDE.md, research/build_*_board.py"
+  },
+  {
+   "target": "T10",
+   "severity": "medium",
+   "gap": "7 chapters, longest 3.4 min",
+   "evidence": {
+    "pass": false,
+    "chapters": 7,
+    "longest_s": 202
+   },
+   "next_step": "writer: 5-7 chapters, each under 3 min, each opening on a mini-question",
+   "where": "CLAUDE.md"
+  },
+  {
+   "target": "T13",
+   "severity": "medium",
+   "gap": "only 8 real video clips (target 10+)",
+   "evidence": {
+    "pass": false,
+    "real_videos": 8,
+    "target": 10
+   },
+   "next_step": "writer: 6-12 footage shots; check footage-check workflow / Commons + Pixabay",
+   "where": "ytauto/enhance.py footage_shots, ytauto/footage.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 20% of story beats, 0 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.2,
+    "back_to_back": 0
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "Remove heavy white blowout and chromatic aberration filter; use clean architectural footage of Ellora Cave 16.",
+  "Adjust image generation prompt to specify rocky Deccan terrain with scrub vegetation typical of Maharashtra.",
+  "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)"
+ ]
+}

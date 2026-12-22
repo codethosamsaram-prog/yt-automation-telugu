@@ -1,0 +1,220 @@
+{
+  "date": "20261222",
+  "started": "2026-12-22T21:59:53+05:30",
+  "events": [
+    {
+      "t": "2026-12-22T22:00:11+05:30",
+      "step": "enhance",
+      "msg": "real photos: +50 second shots (wanted 50, 59 relevant Commons photos): b128, b12, b85, b89, b108, b125, b71, b77, b106, b80, b138, b100, b113, b52, b96, b83, b8, b73, b102, b68, b141, b1, b4, b14, b56, b67, b75, b93, b99, b15, b65, b98, b139, b3, b79, b114, b122, b119, b116, b120, b72, b63, b130, b137, b62, b13, b11, b90, b101, b126"
+    },
+    {
+      "t": "2026-12-22T22:05:26+05:30",
+      "step": "enhance",
+      "msg": "footage: +10 real video shots (had 0, want 10): b8 'india monsoon', b63 'india monsoon', b108 'night sky stars', b122 'india beach', b4 'night sky stars', b12 'india monsoon', b67 'india monsoon', b71 'india monsoon', b75 'india beach', b79 'india monsoon'"
+    },
+    {
+      "t": "2026-12-22T22:05:26+05:30",
+      "step": "validate",
+      "msg": "142 beats, 1336 words, visuals {'ai_video': 0, 'ai_image': 142, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-12-22T22:05:26+05:30",
+      "step": "validate",
+      "msg": "warning: '...' on 113/142 beats: keep it for reveals and turns, at most 1 beat in 3 (research/SPOKEN_TELUGU.md rule 1)"
+    },
+    {
+      "t": "2026-12-22T22:05:26+05:30",
+      "step": "validate",
+      "msg": "warning: bookish words, say them the spoken way: సుమారు -> దాదాపు"
+    },
+    {
+      "t": "2026-12-22T22:05:26+05:30",
+      "step": "validate",
+      "msg": "warning: only 5 spoken punch phrases: use 8-15 from research/SPOKEN_TELUGU.md rule 4"
+    },
+    {
+      "t": "2026-12-22T22:05:26+05:30",
+      "step": "validate",
+      "msg": "warning: 3 lines in a row start with 'కానీ' (AI tell)"
+    },
+    {
+      "t": "2026-12-22T22:05:26+05:30",
+      "step": "validate",
+      "msg": "warning: thinned 1 on-screen labels (target: 25-35% of story beats, never two beats in a row)"
+    },
+    {
+      "t": "2026-12-22T22:05:26+05:30",
+      "step": "validate",
+      "msg": "warning: 22/129 shots are real photos; aim for 40-50% real, rest AI scenes"
+    },
+    {
+      "t": "2026-12-22T22:05:27+05:30",
+      "step": "clips",
+      "msg": "uploaded 0 first-frame images for image+text clips"
+    },
+    {
+      "t": "2026-12-22T22:05:30+05:30",
+      "step": "clips",
+      "msg": "posted 10 clip jobs for the college GPU (board kailasa)"
+    },
+    {
+      "t": "2026-12-22T22:05:31+05:30",
+      "step": "clips",
+      "msg": "college GPU: 10/10 clips ready after 0 min"
+    },
+    {
+      "t": "2026-12-22T22:05:31+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 10/10 clips"
+    },
+    {
+      "t": "2026-12-22T22:06:34+05:30",
+      "step": "scenes",
+      "msg": "beat 79: no footage for 'india monsoon': photo instead"
+    },
+    {
+      "t": "2026-12-22T22:06:59+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 142/142 beats"
+    },
+    {
+      "t": "2026-12-22T22:06:59+05:30",
+      "step": "motion",
+      "msg": "148 scenes: story=120, photo=0, map=3, document=5, checklist=11, split=3, chapter=6; AI shots {'generated': 0, 'cached': 194, 'failed': 0, 'providers': {}}; hero clips {'made': 10, 'cached': 0, 'failed': 0, 'by': {}}"
+    },
+    {
+      "t": "2026-12-22T22:06:59+05:30",
+      "step": "music",
+      "msg": "krishna_flute (krishna_flute.wav), volume 0.19, duck 0.5"
+    },
+    {
+      "t": "2026-12-22T22:06:59+05:30",
+      "step": "music",
+      "msg": "acts: krishna_flute@scene0 -> warm_mystery_piano@scene43 -> dark_tension@scene112 -> krishna_flute@scene127"
+    },
+    {
+      "t": "2026-12-22T22:42:45+05:30",
+      "step": "render",
+      "msg": "motion engine: 148 scenes, 294.0 MB, 75 archive credits, 116 AI images"
+    },
+    {
+      "t": "2026-12-22T22:43:34+05:30",
+      "step": "thumbnail",
+      "msg": "owner-approved design, 2 real photos, 2 variants"
+    },
+    {
+      "t": "2026-12-22T22:44:13+05:30",
+      "step": "verify",
+      "msg": "ok: 691.28s, 294.0 MB, mean -16.7 dB",
+      "report": {
+        "duration": 691.28,
+        "size_mb": 294.0,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "3201203"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "193279"
+        },
+        "mean_volume_db": -16.7,
+        "problems": []
+      }
+    },
+    {
+      "t": "2026-12-22T22:44:59+05:30",
+      "step": "qa",
+      "msg": "PASSED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 13.0 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 691.28,
+        "scenes": {
+          "story": 120,
+          "photo": 0,
+          "map": 3,
+          "document": 5,
+          "checklist": 11,
+          "split": 3,
+          "chapter": 6
+        },
+        "checks": {
+          "a_ai_images": {
+            "pass": true,
+            "made": 116,
+            "planned": 107,
+            "floor": 0.5
+          },
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 178,
+            "archive_credits": 75,
+            "ai_images": 116
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 2.1,
+            "true_peak_dbfs": -1.2
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.7,
+            "music_lufs": -27.7,
+            "voice_over_music_db": 13.0
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": true,
+        "frames": [
+          "qa_frame_1.png @ 57.6s",
+          "qa_frame_2.png @ 172.8s",
+          "qa_frame_3.png @ 288.0s",
+          "qa_frame_4.png @ 403.2s",
+          "qa_frame_5.png @ 518.5s",
+          "qa_frame_6.png @ 633.7s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2026-12-22T22:48:01+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-22T22:48:01+05:30",
+      "step": "hold",
+      "msg": "held boards/2026-12-21.json: YouTube uploadLimitExceeded; pending-render retries after 2026-12-23 22:48 IST"
+    }
+  ],
+  "status": "failed:publish",
+  "topic": "Kailasa temple, Ellora Cave 16: a whole temple carved top-down from one rock",
+  "title": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple: Carved From One Rock",
+  "errors": [
+    {
+      "t": "2026-12-22T22:48:01+05:30",
+      "step": "publish",
+      "error": "ResumableUploadError: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">",
+      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/main.py\", line 201, in main\n    pub = uploader.upload(final, thumb, title=board[\"title\"], description=desc, tags=board[\"tags\"],\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/uploader.py\", line 112, in upload\n    _, resp = req.next_chunk(num_retries=5)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/_helpers.py\", line 130, in positional_wrapper\n    return wrapped(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/http.py\", line 1136, in next_chunk\n    raise ResumableUploadError(resp, content)\ngoogleapiclient.errors.ResumableUploadError: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">\n"
+    }
+  ]
+}
