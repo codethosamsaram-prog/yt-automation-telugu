@@ -210,6 +210,10 @@ def start(hours: float, force: bool = False) -> int:
         r = kaggle_vc._kaggle("kernels", "push", "-p", "kn", check=False)
     out = (r.stdout + r.stderr).strip()
     print(out[-400:])
+    if "429" in out or "too many requests" in out.lower():
+        # Kaggle API rate limit (2026-12-22): the doctor/next run retries; not worth a failure email
+        print("::warning::Kaggle rate-limited the push (429); the next scheduled run retries")
+        return 0
     if r.returncode != 0 or "error" in out.lower():
         print("[kaggle-clips] Kaggle refused the session (weekly GPU quota used up?)")
         return 1

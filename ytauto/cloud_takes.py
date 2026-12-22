@@ -81,7 +81,18 @@ def main() -> int:
     a = ap.parse_args()
     board = json.loads(a.storyboard.read_text(encoding="utf-8"))
     if a.tts:
-        if os.getenv("TTS_ENGINE", "parler") == "parler":   # owner 2026-12-17: fully synthetic, none of his voice
+        engine = os.getenv("TTS_ENGINE") or "gemini"     # owner 2026-12-22: "use the deep Charon voice everywhere"
+        data = None
+        if engine == "gemini":
+            from . import gemini_tts
+            try:
+                data = gemini_tts.synthesize_zip(board)
+            except Exception as exc:  # noqa: BLE001 - quota/network: one voice per video, so redo it all with Parler
+                print(f"::warning::Gemini Charon voice failed ({exc}); this video uses the Parler Kiran voice", flush=True)
+                engine = "parler"
+        if data is not None:
+            pass
+        elif engine == "parler":   # owner 2026-12-17: fully synthetic, none of his voice
             from . import parler_tts
             data = parler_tts.synthesize_zip(board)
         else:
