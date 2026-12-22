@@ -38,10 +38,10 @@
   },
   "boards/queue/matsya6000.json": {
    "board_id": "matsya6000",
-   "done": 0,
+   "done": 8,
    "total": 8,
-   "pct": 0,
-   "ready": false
+   "pct": 100,
+   "ready": true
   },
   "boards/queue/padmanabhaswamy.json": {
    "board_id": "padmanabhaswamy",
