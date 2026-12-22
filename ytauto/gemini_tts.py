@@ -5,7 +5,7 @@ gemini-2.5-flash-preview-tts, chai-storyteller style prompt) -> he picked Charon
 not a clone of any real person.
 
 Free tier is small (about 3 requests/min and ~10 requests/day PER MODEL), so:
-  * one request reads a whole chapter (up to PASSAGE_CHARS characters): ~6-9 requests per 12-min video, and the
+  * one request reads a whole chapter (up to PASSAGE_CHARS characters): ~6-7 requests per 12-min video, and the
     delivery stays continuous across lines,
   * every passage is cached in cache/gemini_tts/ by (model, voice, style, text) -> a re-render costs no quota,
   * models are tried in MODELS order; a model whose daily quota is spent is skipped for the rest of the run.
@@ -38,7 +38,7 @@ MODELS = [m.strip() for m in (os.getenv("GEMINI_TTS_MODELS") or
           "gemini-2.5-flash-preview-tts,gemini-3.8-flash-tts,gemini-3.1-flash-tts-preview,"
           "gemini-3.8-flash-lite-tts").split(",") if m.strip()]
 SR = 24000
-PASSAGE_CHARS = int(os.getenv("GEMINI_TTS_PASSAGE_CHARS", "1500"))
+PASSAGE_CHARS = int(os.getenv("GEMINI_TTS_PASSAGE_CHARS", "2600"))
 MIN_GAP_S = 21.0                     # 3 requests/min on the free tier
 CACHE = settings.ROOT / "cache" / "gemini_tts"
 # the style the owner approved in the 2026-12-21 sample (B), plus a clear pause between lines so the cut is clean
@@ -127,28 +127,31 @@ def _cache_path(model: str, text: str) -> Path:
     return CACHE / f"{h}.npy"
 
 
-def speak(text: str, prefer: str | None = None) -> tuple[np.ndarray, str]:
-    """Audio for one passage, from the cache or the first model with quota left (prefer first)."""
-    order = ([prefer] if prefer else []) + [m for m in MODELS if m != prefer]
-    for model in order:
-        p = _cache_path(model, text)
-        if p.exists():
-            return np.load(p), model
-    for model in order:
+def speak_with(model: str, text: str) -> np.ndarray:
+    """Audio for one passage from this model only (cache first). QuotaGone = switch the whole video to another model."""
+    p = _cache_path(model, text)
+    if p.exists():
+        return np.load(p)
+    for _ in range(2):
+        y = _call(model, text)
+        if len(y) >= SR * 0.04 * len(text) * 0.5:        # far too short for the text = a broken answer
+            CACHE.mkdir(parents=True, exist_ok=True)
+            np.save(p, y)
+            return y
+        print(f"[gemini-tts] {model}: {len(y) / SR:.1f} s for {len(text)} chars looks wrong; retry", flush=True)
+    raise QuotaGone(f"{model}: broken audio twice")
+
+
+def speak(text: str) -> tuple[np.ndarray, str]:
+    """One passage from the first model that works (used by sample())."""
+    for model in MODELS:
         if model in _dead:
             continue
         try:
-            y = _call(model, text)
+            return speak_with(model, text), model
         except QuotaGone as exc:
             print(f"[gemini-tts] {exc}; next model", flush=True)
             _dead.add(model)
-            continue
-        if len(y) < SR * 0.04 * len(text) * 0.5:          # far too short for the text: a broken answer
-            print(f"[gemini-tts] {model}: {len(y) / SR:.1f} s for {len(text)} chars looks wrong; next model", flush=True)
-            continue
-        CACHE.mkdir(parents=True, exist_ok=True)
-        np.save(_cache_path(model, text), y)
-        return y, model
     raise QuotaGone("every Gemini TTS model is out of quota for today")
 
 
@@ -244,20 +247,30 @@ def _wav(y: np.ndarray) -> bytes:
 
 
 def synthesize_zip(board: dict) -> bytes:
-    """beat_NN.wav for every narration line (the same zip the other TTS engines hand to cloud_takes.install)."""
+    """beat_NN.wav for every narration line (the same zip the other TTS engines hand to cloud_takes.install).
+    ONE model per video (owner 2026-12-22: one voice everywhere): if a model runs out partway, the whole video starts
+    again on the next model (its own cache entries are reused)."""
     todo = passages(board)
     print(f"[gemini-tts] {sum(len(p) for p in todo)} lines in {len(todo)} passages, voice {VOICE}", flush=True)
-    buf, model = io.BytesIO(), None
-    with zipfile.ZipFile(buf, "w") as z:
-        for ps in todo:
-            t0 = time.time()
-            texts = [t for _, t in ps]
-            y, model = speak("\n".join(texts), prefer=model)   # stick to one model so the voice stays the same
-            for (name, _), piece in zip(ps, split(y, texts)):
-                z.writestr(f"{name}.wav", _wav(piece))
-            print(f"[gemini-tts] {ps[0][0]}..{ps[-1][0]} ({model}, {len(y) / SR:.0f} s audio, {time.time() - t0:.0f} s)",
-                  flush=True)
-    return buf.getvalue()
+    for model in MODELS:
+        if model in _dead:
+            continue
+        try:
+            buf = io.BytesIO()
+            with zipfile.ZipFile(buf, "w") as z:
+                for ps in todo:
+                    t0 = time.time()
+                    texts = [t for _, t in ps]
+                    y = speak_with(model, "\n".join(texts))
+                    for (name, _), piece in zip(ps, split(y, texts)):
+                        z.writestr(f"{name}.wav", _wav(piece))
+                    print(f"[gemini-tts] {ps[0][0]}..{ps[-1][0]} ({model}, {len(y) / SR:.0f} s audio, "
+                          f"{time.time() - t0:.0f} s)", flush=True)
+            return buf.getvalue()
+        except QuotaGone as exc:
+            print(f"[gemini-tts] {exc}; the whole video restarts on the next model", flush=True)
+            _dead.add(model)
+    raise QuotaGone("every Gemini TTS model is out of quota for today")
 
 
 def sample(board_path: Path, out: Path, n: int = 1) -> None:
