@@ -245,7 +245,7 @@ SAMPLES = [
            "hour, a large metallic disc-shaped craft hanging low in the cloudy sky above the cliff, a faint green "
            "light beam with dust in the air, wet stone, real scale and perspective, wide angle from the cave court",
      "glow": (110, 170, 220), "ring_hint": "the light beam on the temple",
-     "big": [("ALIENS", "yellow"), ("?", "white")], "label": "ఈ గుడిని చెక్కారా", "tag": "8TH CENTURY",
+     "big": [("KAILASA", "white"), (" TEMPLE", "yellow")], "label": "ALIENS కట్టారా?", "tag": "ELLORA  |  8TH CENTURY",
      "photos": [("Kailasa temple Ellora", "REAL: ELLORA CAVE 16"), ("Kailasa temple Ellora carving", "ONE ROCK, TOP DOWN")],
      "chips": [("2 LAKH", "TONS OF ROCK CUT"), ("0", "MISTAKES?")]},
     {"name": "2_aliens_among_us",
@@ -256,7 +256,7 @@ SAMPLES = [
            "coconut palms, small tiled-roof houses with all lights off, a huge dark triangular craft with three "
            "dim white lights low over the fields, a soft bluish light on the water, stars, long exposure, tripod",
      "glow": (100, 200, 200), "ring_hint": "the triangular craft",
-     "big": [("ALIENS", "yellow"), (" HERE", "white"), ("?", "white")], "label": "మనకు తెలియకుండానే", "tag": "",
+     "big": [("ALIENS", "yellow"), (" IN INDIA?", "white")], "label": "మనకు తెలియకుండా వస్తున్నారా?", "tag": "",
      "photos": [("Giant Metrewave Radio Telescope", "GMRT, PUNE: LISTENING"), ("Bhimbetka rock shelters paintings", "BHIMBETKA ROCK ART")],
      "chips": [("10,000", "YEAR OLD PAINTINGS"), ("30", "DISHES LISTENING")]},
     {"name": "3_roopkund_skull",
@@ -266,9 +266,12 @@ SAMPLES = [
            "snowy Himalayan ridges, old bones and skulls among the grey rocks on the shore and under clear ice, "
            "overcast storm sky, hail on the ground, cold light, wide angle",
      "glow": (150, 180, 210), "ring_hint": "the bones on the shore",
-     "big": [("300", "yellow"), (" SKELETONS", "white")], "label": "ఎలా చనిపోయారు?", "tag": "5,000 METRES UP",
+     "big": [("ROOPKUND", "yellow"), (" LAKE", "white")], "label": "300 SKELETONS ఎలా వచ్చాయి?", "tag": "5,000 METRES UP",
      "photos": [("Roopkund skeletons", "FOUND IN 1942"), ("Roopkund lake", "ROOPKUND, UTTARAKHAND")],
      "chips": [("1,200", "YEARS OLD"), ("1", "NIGHT?")]},
+    {**{}, "name": "4_kailasa_7wonders", "same_as": 0,
+     "big": [("KAILASA", "white"), (" > ", "yellow"), ("7 WONDERS?", "white")], "label": "ప్రపంచ వింతల కంటే గొప్పదా?",
+     "tag": "ONE ROCK  |  ELLORA"},
 ]
 
 
@@ -286,6 +289,8 @@ def samples(out: Path) -> None:
              "no watermark, 16:9")
     made = []
     for i, s in enumerate(SAMPLES):
+        if "same_as" in s:                              # a text variant on another sample's pictures
+            i, s = s["same_as"], {**SAMPLES[s["same_as"]], **{k: v for k, v in s.items() if k != "same_as"}}
         errs: list[str] = []
         bg = ai_scenes.shot(s["bg"], {}, seed=1700 + i, errors=errs, style=style)
         sub = ai_scenes.shot(s["subject"], {}, seed=1800 + i, errors=errs, style=style)
