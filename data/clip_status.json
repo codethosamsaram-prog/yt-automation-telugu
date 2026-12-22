@@ -45,9 +45,9 @@
   },
   "boards/queue/richest.json": {
    "board_id": "richest",
-   "done": 6,
+   "done": 9,
    "total": 9,
-   "pct": 67,
+   "pct": 100,
    "ready": true
   },
   "boards/queue/salarjung.json": {
