@@ -213,6 +213,7 @@ PRINT = ("https://theprint.in/india/pm-modi-launches-projects-worth-rs-58k-crore
          "states-development/2612969")
 MET = "https://www.metmuseum.org/art/collection/search/282072"
 
+SWK, WHL, LMB, SKN = [-0.0996, 51.5057], [-0.1260, 51.5028], [-0.1163, 51.4952], [-0.1831, 51.4956]
 AMR, DHK, MCH, CHN, LDN = ([80.3580, 16.5753], [80.3420, 16.5850], [81.1431, 16.1747], [80.2565, 13.0694],
                            [-0.1267, 51.5193])
 
@@ -231,8 +232,8 @@ B("yard", "లండన్‌లో ఒక బార్బర్ షాప్ �
           "realistic rain, water drops and fog; the stone stays still and solid",
           "rain on cobbles, a far horse cart, a dripping gutter")),
 ], search="Amaravati drum slab British Museum")
-B("ours", "ఆ రాయి ఎక్కడిదో తెలుసా... ఇప్పుడు మళ్ళీ రాజధానిగా కడుతున్న మన అమరావతిది!",
-  "Aa raayi ekkadidho thelusaa... ippudu malli raajadhaanigaa kaduthunna mana Amaraavathidhi!", 0, [
+B("ours", "ఆ రాయి ఎక్కడిదో తెలుసా... కృష్ణా నది ఒడ్డున ఉన్న మన అమరావతిది!",
+  "Aa raayi ekkadidho thelusaa... Krishnaa nadhi odduna unna mana Amaraavathidhi!", 0, [
     S("a glowing outline map of Andhra Pradesh with a bright gold dot on Amaravati by the Krishna river, and a "
       "carved white stone slab floating above it", "the stone traced back home to Andhra",
       "a thin gold line arcing from London to Amaravati across a dark globe", "top-down graphic shot, 50 mm",
@@ -460,6 +461,17 @@ B("house", "అంటే మన ఊళ్ళో రెండంతస్తు�
       "the secret inside", "darkness, a faint glow from the stone box", "side cut-away, 35 mm lens",
       G=G_MYST, cue="లోపల"),
 ], search="Amaravati relic casket")
+B("dibbadoc", "బర్జెస్ పుస్తకంలో, ఆ దిబ్బ గురించి ఉన్న పాత వర్ణన ఇదే.",
+  "Burgess pusthakamlo, aa dhibba gurinchi unna paatha varnana idhe.", 1,
+  scene=DOC("The Buddhist Stupas of Amaravati and Jaggayyapeta",
+            "James Burgess, Archaeological Survey of Southern India, 1887 (archive.org): " + BURGESS,
+            "HILL OF LIGHTS",
+            ["To the south of the town, just beyond the outer huts of the lower castes, is the now famous mound "
+             "which, before 1796, presented the appearance of a very large low tumulus, crowned by a smaller one "
+             "about thirty yards in diameter and twenty feet high, which had been cased with brick, and was locally "
+             "known as Dipaldinne or \"Hill of Lights.\""],
+            "locally known as Dipaldinne or \"Hill of Lights.\""),
+  visual="document: Burgess describes the Hill of Lights mound", search="Amaravati stupa mound")
 
 # ================================================================ 2 BRICKS AND TREASURE
 CUR.update(S=TOWN, W=CLEAR, L=GOLD, G=G_WARM, P=RAJA)
@@ -645,6 +657,16 @@ B("1798", "సెవెంటీన్ నైంటీ ఎయిట్‌లో,
       "the first visit", "workers pausing to look, broken slabs in the trench", "wide shot, 35 mm lens",
       P=f"{SAHIB} and two Telugu assistants in white turbans"),
 ], search="Amaravati stupa 1816 drawing")
+B("brick16", "అక్కడ ఆయన చూసిన ఇటుక ఒక్కొక్కటీ, పదహారు అంగుళాల చతురస్రం, నాలుగు అంగుళాల మందం.",
+  "Akkada aayana choosina ituka okkokkatee, padhahaaru angulaala chathurasram, naalugu angulaala mandham.", 3, [
+    S(f"{SAHIB} kneeling in a trench and measuring one huge ancient brick with a folding ruler",
+      "measuring the giant bricks", "a wall of the same huge bricks behind him, a notebook on his knee",
+      "close-up, 50 mm lens", Sx=DIG, label="16 INCHES", te="పదహారు అంగుళాలు"),
+], search="ancient brick India")
+B("brick8", "అంటే ఒక్క పాత ఇటుకలో, మన మామూలు ఇటుకలు దాదాపు ఎనిమిది పడతాయి.",
+  "Ante okka paatha itukalo, mana maamoolu itukalu dhaadhaapu enimidhi padathaayi.", 3,
+  scene=SPLIT("ancient brick India stupa", "16 x 16 x 4", "red brick", "9 x 4.5 x 3"),
+  visual="split: the stupa's giant brick vs an ordinary brick", search="old brick India")
 B("couldnot", "చూశాడు, కొన్ని స్కెచ్‌లు వేయించాడు. కానీ శక్తివంతమైన జమీందారును ఆపలేకపోయాడు.",
   "Choosaadu, konni sketches veyinchaadu. Kaani shakthivanthamaina jameendhaarunu aapalekapoyaadu.", 3, [
     S(f"{SAHIB} watching helplessly as the raja's men keep digging and carrying slabs away",
@@ -739,11 +761,16 @@ B("adam", "ఎయిటీన్ థర్టీస్‌లో మద్రా�
       P="a British colonial governor of the 1830s in his 50s and his aides; no famous face"),
 ], search="Madras Presidency governor 1830s")
 B("20yrs", "కానీ ఆ ఆర్డర్ అమలు కావడానికి, ఇరవై ఏళ్ళకు పైనే పట్టింది.",
-  "Kaani aa order amalu kaavadaaniki, iravai ellaku paine pattindhi.", 3, [
-    S("the same carved mound years later, weathered and cracked, weeds growing out of it, a stack of unanswered "
-      "letters on a clerk's desk in the corner", "twenty years of waiting", "faded paint, broken carvings",
-      "wide shot, 28 mm lens", P=NOBODY, W=RAIN, L=GREY, G=G_COLD, label="20+ YEARS", te="ఇరవై ఏళ్ళకు పైనే"),
-], search="Masulipatam old town")
+  "Kaani aa order amalu kaavadaaniki, iravai ellaku paine pattindhi.", 3,
+  scene=DOC("The Buddhist Stupas of Amaravati and Jaggayyapeta",
+            "James Burgess, Archaeological Survey of Southern India, 1887 (archive.org): " + BURGESS,
+            "MORE THAN TWENTY YEARS",
+            ["Fortunately they were seen by Sir Frederick Adam, Governor of Madras, when on tour in 1835, and, struck "
+             "by their extreme interest, he ordered them to be sent to Madras, to be better cared for in the Museum of "
+             "the Literary Society.",
+             "This order, however, was not carried out for more than twenty years after."],
+            "This order, however, was not carried out for more than twenty years after."),
+  visual="document: Burgess on the governor's order delayed twenty years", search="Masulipatam old town")
 B("garden", "ఈలోగా కొన్ని మంచి రాళ్ళు, ఆఫీసర్ల ఇళ్ళ తోటల్లోకి చేరిపోయాయి.",
   "Eelogaa konni manchi raallu, officerla illa thotalloki cheripoyaayi.", 3, [
     S("a carved Buddhist slab used as a garden ornament in a colonial bungalow garden, a teacup on it",
@@ -916,12 +943,15 @@ B("twist", "ఇప్పుడు మొదట్లో చెప్పిన �
       "a gas lamp flickering, scissors on the counter", "slow push towards the door, 35 mm lens"),
 ], search="Victorian barber shop")
 B("monti", "ఫెర్గూసన్ ఆ రాయిని అంతకుముందే, అదే వీధిలో మాంటీ అనే శిల్పి ఇంట్లో చూశాడు.",
-  "Fergusson aa raayini anthakumundhe, adhe veedhilo Monti ane shilpi intlo choosaadu.", 5, [
-    S("a cluttered Victorian sculptor's studio, plaster casts everywhere, and the carved Amaravati slab on a stand",
-      "Fergusson sees it first", "a candle, chisels, a half-made marble bust", "medium wide shot, 35 mm lens",
-      P="two Victorian men in their 50s, a sculptor in an apron and a scholar in a frock coat, seen from behind",
-      Sx="a Victorian sculptor's studio in Great Marlborough Street, London"),
-], search="Victorian sculptor studio")
+  "Fergusson aa raayini anthakumundhe, adhe veedhilo Monti ane shilpi intlo choosaadu.", 5,
+  scene=DOC("Tree and Serpent Worship", "James Fergusson, Tree and Serpent Worship, 2nd ed. (archive.org): " + FERG,
+            "THE HISTORY OF THIS SLAB",
+            ["The history of this slab is so curious that it may be worth recording.",
+             "When I was at the Crystal Palace, Monti the sculptor one day asked me to come to his place in Great "
+             "Marlborough Street to see a piece of Indian sculpture which belonged to a friend of his, and had been "
+             "left in his charge."],
+            "Monti the sculptor one day asked me to come to his place in Great Marlborough Street"),
+  visual="document: Fergusson on the history of the barber's slab", search="Victorian sculptor studio")
 B("casts", "ఎంత నచ్చిందంటే, దానికి మూడు అచ్చులు పోయించాడు.",
   "Entha nachchindhante, dhaaniki moodu achchulu poyinchaadu.", 5, [
     S("three white plaster casts of the same carved slab drying in a row on a workshop table",
@@ -1046,11 +1076,12 @@ B("moves", "ఇది ఇక్కడితో ఆగలేదు. ఎయిట�
       "a tired porter, a list of numbers", "wide shot, 28 mm lens", Sx=WHARF, P=LONDONERS),
 ], search="London horse wagon 1860s")
 B("kens", "తర్వాత సౌత్ కెన్సింగ్టన్. ఇరవై ఏళ్ళలో ఎన్ని చోట్లు మారాయో లెక్కే లేదు.",
-  "Tharvaatha South Kensington. Iravai ellalo enni chotlu maaraayo lekke ledhu.", 5, [
-    S("an animated map of London with a dotted line hopping between warehouses, a coach house and galleries",
-      "twenty years of moves", "small crate icons at each stop", "top-down graphic, 50 mm",
-      Sx="an old Victorian map of London on a desk", L=SPOT, P=NOBODY, label="20 YEARS", te="ఇరవై ఏళ్ళు"),
-], search="Victorian map of London")
+  "Tharvaatha South Kensington. Iravai ellalo enni chotlu maaraayo lekke ledhu.", 5,
+  scene=MAP([(SWK, "BEALE'S WHARF 1860", 0.3), (WHL, "FIFE HOUSE 1861", 1.0), (LMB, "LAMBETH 1869", 1.7),
+             (SKN, "SOUTH KENSINGTON 1875", 2.4), (LDN, "BRITISH MUSEUM 1880", 3.1)],
+            [[-0.20, 51.485], [-0.08, 51.525]],
+            routes=[(SWK, WHL, 0.7), (WHL, LMB, 1.4), (LMB, SKN, 2.1), (SKN, LDN, 2.8)]),
+  visual="map: the stones' moves around London, 1860-1880", search="Victorian map of London")
 CUR.update(S=STAIR, P=LONDONERS, W=STILL, L="soft daylight from high windows", G=G_EPIC)
 B("1880", "ఎయిటీన్ ఎయిటీలో ఫైనల్‌గా, బ్రిటిష్ మ్యూజియం వాటికి శాశ్వత ఇల్లయింది.",
   "Eighteen eighty lo finalgaa, British Museum vaatiki shaashvatha illaindhi.", 5, [
@@ -1088,6 +1119,49 @@ B("chennai", "ఎలియట్ తవ్విన రాళ్ళలో చా
     P("Government Museum Chennai", "zoom_out"),
     P("Amaravati sculpture Chennai museum", "zoom_in"),
 ], search="Government Museum Chennai")
+CUR.update(S=DIG, P=BRITS, L=SUN, G=G_WARM)
+B("fight", "చెన్నైకి రాళ్ళు వెళ్ళడం కూడా, ఒక పెద్ద గొడవతోనే జరిగింది.",
+  "Chennai ki raallu velladam koodaa, oka peddha godavathone jarigindhi.", 6, [
+    S("two Victorian officials arguing over a carved slab in the dusty Amaravati pit, papers waving",
+      "the quarrel", "workers waiting with ropes, a cart half loaded", "medium wide shot, 35 mm lens"),
+], search="Amaravati stupa 1880 excavation")
+B("burg81", "ఎయిటీన్ ఎయిటీ వన్ డిసెంబర్‌లో, ఆర్కియాలజికల్ సర్వే తరఫున జేమ్స్ బర్జెస్ అమరావతి వచ్చాడు.",
+  "Eighteen eighty one December lo, Archaeological Survey tharaphuna James Burgess Amaraavathi vachchaadu.", 6, [
+    S("a bearded Victorian archaeologist with a notebook walking to the edge of a huge empty pit where the stupa was",
+      "Burgess arrives", "scattered numbered slabs, a few palms", "wide shot from behind, 28 mm lens",
+      P="a Scottish scholar of the 1880s in his 40s with a big beard, seen from behind", label="1881"),
+], search="James Burgess archaeologist")
+B("pit", "చూస్తే స్తూపం ఉన్న చోట, ఒక పెద్ద గొయ్యి మాత్రమే మిగిలింది.",
+  "Choosthe sthoopam unna chota, oka peddha goyyi maathrame migilindhi.", 6, [
+    P("Amaravati stupa excavation 1880", "zoom_out"),
+], search="Amaravati stupa excavation 1880")
+B("175", "అక్కడి నుంచి నూట డెబ్బై ఐదు మంచి శిల్పాలు ఏరి, మద్రాస్ పంపాలనుకున్నాడు.",
+  "Akkadi nunchi noota debbai aidhu manchi shilpaalu eri, Madras pampaalanukunnaadu.", 6, [
+    S("rows of carved slabs with chalked numbers being sorted in the sun, the best ones marked with a red cross",
+      "picking the best", "a ledger, a pencil, workers lifting one slab", "high angle, 28 mm lens", P=VILLAGERS,
+      label="175"),
+], search="Amaravati sculptures numbered", callout="175", callout_sub="మద్రాస్‌కి ఎంచిన శిల్పాలు")
+B("cole", "కానీ కొత్త క్యూరేటర్ కోల్ అడ్డుపడ్డాడు. బర్జెస్ సైట్‌ని దోచేశాడని రాశాడు.",
+  "Kaani kottha curator Cole addupaddaadu. Burgess site ni dhochesaadani raasaadu.", 6,
+  scene=DOC("Early Buddhist Architecture in Context: The Great Stupa at Amaravati",
+            "Akira Shimada, Brill 2013 (open access, OAPEN): " + SHIM, "RANSACKED THE PLACE",
+            ["He selected 175 fine pieces and arranged to send them to Madras immediately.",
+             "He also criticized Burgess's work, saying he had ‘ransacked the place’ and ‘monopolized the ground "
+             "peculiarly important to my department.’"],
+            "saying he had ‘ransacked the place’"),
+  visual="document: Cole accuses Burgess of ransacking Amaravati", search="Amaravati")
+B("won", "రెండు ప్రభుత్వ ఆఫీసుల మధ్య పొలిటికల్ గొడవ. ఫైనల్‌గా రాళ్ళు మద్రాస్ మ్యూజియంకే వెళ్ళాయి.",
+  "Rendu prabhuthva officela madhya political godava. Finalgaa raallu Madras museum ke vellaayi.", 6, [
+    P("Government Museum Chennai Amaravati gallery", "zoom_in"),
+], search="Government Museum Chennai Amaravati gallery")
+B("gudivada", "అదే కాలంలో గుడివాడలోని ఒక పాత స్తూపాన్ని, రోడ్ల కోసం ప్రభుత్వ శాఖే కూల్చేసింది.",
+  "Adhe kaalamlo Gudivaada loni oka paatha sthoopaanni, rodla kosam prabhuthva shaakhe koolchesindhi.", 6, [
+    S("labourers breaking an ancient brick stupa mound into rubble and loading it onto carts for a new road",
+      "a stupa turned into a road", "a road roller far away, a British engineer with a map", "wide shot, 28 mm lens",
+      Sx="an ancient brick stupa mound beside a dusty new road near Gudivada, Krishna district, 1871",
+      P="Telugu labourers in dhotis and a British engineer, seen from the side"),
+], search="Gudivada")
+CUR.update(S=SITE, P=NOBODY, W=CLEAR, L=GOLD, G=G_WARM)
 B("question", "ఇప్పుడు అసలు ప్రశ్న. ఈ రాళ్ళను ఎవరు కాపాడారు, ఎవరు నాశనం చేశారు?",
   "Ippudu asalu prashna. Ee raallanu evaru kaapaadaaru, evaru naasanam chesaaru?", 6, [
     S("a carved slab split down the middle by light: one half glowing in a museum, the other half crumbling in a "
@@ -1100,12 +1174,10 @@ B("blame1", "ఇటుకల కోసం తవ్విన జమీందా�
       "the destroyers at home", "dust and smoke", "wide shot, 28 mm lens", Sx=DIG, P=RAJA, cue="సున్నం"),
 ], search="Amaravati stupa ruins")
 B("blame2", "ఎండలో వదిలేసిన మద్రాస్ ఆఫీసర్లు, చెత్తలో పడేసిన లండన్ ఆఫీసర్లు.",
-  "Endalo vadhilesina Madras officerlu, chetthalo padesina London officerlu.", 6, [
-    S("colonial officers turning their backs on slabs lying in the sun, and London clerks walking past crates under "
-      "rubbish", "neglect on two continents", "split composition, warm left and cold right",
-      "wide shot, 28 mm lens", Sx="a split scene: a Madras lawn on the left, a London coach house on the right",
-      P=BRITS),
-], search="Elliot Marbles Madras")
+  "Endalo vadhilesina Madras officerlu, chetthalo padesina London officerlu.", 6,
+  scene=CHECK("నష్టం ఎక్కడెక్కడ?", [("ఇటుకల కోసం తవ్వకం", False, 0.3), ("సున్నం బట్టీలు", False, 1.0),
+                                    ("మద్రాస్ పచ్చిక, 14 ఏళ్ళు", False, 1.9), ("లండన్ బండ్ల షెడ్డు", False, 2.8)]),
+  visual="checklist: every place the sculptures were harmed", search="Elliot Marbles Madras")
 B("miracle", "ఒక్క మాటలో చెప్పాలంటే, ఇవి ఈరోజు మిగిలి ఉండటమే ఒక అద్భుతం.",
   "Okka maatalo cheppaalante, ivi eeroju migili undatame oka adhbhutham.", 6, [
     P("Amaravati sculpture British Museum relief", "zoom_in"),
@@ -1175,7 +1247,7 @@ claims = [
       "These sculptures (79-2+37+6=120 pieces), named by Taylor as the 'Elliot Marbles', were shipped to London "
       "in 1859."),
     C("On 2 May 2025 the Prime Minister relaunched the building of the capital Amaravati with projects worth over "
-      "Rs 58,000 crore and spoke of its Buddhist heritage.", ["ours", "news", "heritage", "capital2"], "fact",
+      "Rs 58,000 crore and spoke of its Buddhist heritage.", ["news", "heritage", "capital2"], "fact",
       [PMO, PRINT],
       "Amaravati is a land where tradition and progress go hand in hand, embracing both the peace of its Buddhist "
       "heritage and the energy of building a developed India"),
@@ -1193,7 +1265,7 @@ claims = [
       "carved with sculptures"),
     C("Locally the mound was called Dipaldinne, 'Hill of Lights/Lamps'; before 1796 it was a large low mound crowned "
       "by a smaller one about thirty yards across and twenty feet high.",
-      ["lamps", "mound", "height", "house", "buried"], "fact", [BURGESS, SHIM, BL],
+      ["lamps", "mound", "height", "house", "buried", "dibbadoc"], "fact", [BURGESS, SHIM, BL],
       "was locally known as Dipaldinne or \"Hill of Lights.\" ... crowned by a smaller one about thirty yards in "
       "diameter and twenty feet high"),
     C("The Chinese pilgrim Xuanzang (Hiuen Thsang) visited Dhanakataka near Amaravati in the 7th century (about "
@@ -1294,7 +1366,34 @@ claims = [
       ["unknown", "method", "unident", "stories2", "miracle", "question"], "fact", [BMVOL, SHIM],
       "Since there was no standard method for surveying and recording the sites ... the primary aim of the "
       "excavations was often to find treasures."),
+    C("Mackenzie found the mound's masonry made of bricks sixteen inches square and four inches thick.",
+      ["brick16", "brick8"], "fact", [BURGESS, SHIM],
+      "I found a circular trench about ten feet wide, dug about twelve feet deep, into a mass of masonry, composed of "
+      "bricks of sixteen inches square and four inches thick."),
+    C("In December 1881 James Burgess (ASI) found the stupa site turned into a large pit and chose 175 fine pieces "
+      "for Madras; H. H. Cole, the new Curator of Ancient Monuments, objected that he had 'ransacked the place'; the "
+      "sculptures went to the Madras Central Museum.",
+      ["fight", "burg81", "pit", "175", "cole", "won"], "fact", [SHIM, BMVOL],
+      "He selected 175 fine pieces and arranged to send them to Madras immediately ... He also criticized Burgess's "
+      "work, saying he had 'ransacked the place'"),
+    C("In 1871 the Public Works Department destroyed an early stupa at Gudivada for its materials (road-making).",
+      ["gudivada"], "fact", [BMVOL, SHIM],
+      "In 1871, the Public Works Department of the government even destroyed an early stūpa at Gudivada to use the "
+      "materials for road-making"),
 ]
+
+for k, q in [("age", "Amaravati stupa model"), ("600", "Amaravati railing pillar"),
+             ("height", "Amaravati stupa mound"), ("start", "Amareswara temple gopuram"),
+             ("raja", "Amaravati town Andhra Pradesh"), ("treasure", "Amaravati stupa ruins"),
+             ("tank", "Amaravati stupa excavation"), ("square", "Amaravati stupa plan"),
+             ("1816", "Colin Mackenzie"), ("gone", "Amaravati stupa ruins"), ("79", "Amaravati sculpture slab"),
+             ("lawn", "Government Museum Chennai"), ("worthy", "Elliot Marbles"), ("tripe", "Linnaeus Tripe"),
+             ("stair", "British Museum Amaravati"), ("1992", "Amaravati Gallery British Museum"),
+             ("method", "Amaravati excavation"), ("ask", "Amaravati sculpture British Museum"),
+             ("burg81", "Amaravati stupa site"), ("175", "Amaravati sculpture Chennai")]:
+    sh = beats[K[k]]["shots"]
+    assert len(sh) == 1 and "still" in sh[0], k
+    sh.append(P(q, "zoom_out"))
 
 board = {
     "topic": "Amaravati Marbles: how Andhra's Buddhist stupa sculptures reached London",
@@ -1369,7 +1468,7 @@ board = {
 
 board["shorts"] = [
     {"from": K["twist"], "to": K["path"], "title": "బార్బర్ పెరట్లో మన అమరావతి శిల్పం! | The Barber's Slab"},
-    {"from": K["carved"], "to": K["empty"], "title": "నిధి కోసం స్తూపం తవ్వేశాడు! | The Raja's Treasure Hunt"},
+    {"from": K["careless"], "to": K["empty"], "title": "నిధి కోసం స్తూపం తవ్వేశాడు! | The Raja's Treasure Hunt"},
     {"from": K["elliot"], "to": K["lost2"], "title": "పద్నాలుగేళ్ళు ఎండలో, వానలో! | The Elliot Marbles"},
     {"from": K["arrive"], "to": K["1867"], "title": "లండన్‌లో చెత్త కింద మన శిల్పాలు! | Under the Rubbish"},
 ]
