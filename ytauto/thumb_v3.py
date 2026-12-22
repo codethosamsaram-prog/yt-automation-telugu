@@ -24,7 +24,9 @@ from __future__ import annotations
 
 import argparse
 import json
+import shutil
 import sys
+import time
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps
@@ -265,7 +267,14 @@ def _evidence(photos: list[dict]) -> tuple[list[tuple[Path, str]], list[dict]]:
     for ph in photos[:2]:
         try:
             want = (ph.get("title_has") or "").lower()
-            for c in archive.search(ph["search"], n=8):
+            found = archive.search(ph["search"], n=8)
+            for wait in (15, 40):                       # Commons answers "too busy" at times and the miss gets cached
+                if any(want in (c.get("title") or "").lower() for c in found):
+                    break
+                shutil.rmtree(archive.CACHE / archive._slug(ph["search"], "+".join(archive.SOURCES)), ignore_errors=True)
+                time.sleep(wait)
+                found = archive.search(ph["search"], n=8)
+            for c in found:
                 if want not in (c.get("title") or "").lower():
                     continue
                 f = archive.full(c)
