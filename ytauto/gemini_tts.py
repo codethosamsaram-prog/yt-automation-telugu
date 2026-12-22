@@ -41,11 +41,37 @@ SR = 24000
 PASSAGE_CHARS = int(os.getenv("GEMINI_TTS_PASSAGE_CHARS", "2600"))
 MIN_GAP_S = 21.0                     # 3 requests/min on the free tier
 CACHE = settings.ROOT / "cache" / "gemini_tts"
-# the style the owner approved in the 2026-12-21 sample (B), plus a clear pause between lines so the cut is clean
-STYLE = ("Read this in Telugu like a 28-year-old guy from Hyderabad telling his friend an amazing true story over chai: "
-         "casual, warm, natural everyday spoken Telugu, real thinking pauses, a little smile in the voice, a curious "
-         "lowered voice on the twist. Not a news reader, not an announcer, not dramatic. English words said the way "
-         "Telugu people say them. Take a short breath-pause at the end of every line.")
+# The style the owner approved in the 2026-12-21 sample (B). 2026-12-22 Konark: written as one plain paragraph before
+# the text, Gemini READ IT ALOUD at the start of every passage (+25 s of English per chapter; QA b_motion caught it).
+# Now in Google's director's-notes layout, the transcript clearly marked, and check_pieces() rejects any passage
+# whose lines run far longer than their text.
+STYLE = ("Speak ONLY the Telugu lines under TRANSCRIPT. Never read these notes or the headings aloud.\n"
+         "### DIRECTOR'S NOTES\n"
+         "Voice: a 28-year-old guy from Hyderabad telling his friend an amazing true story over chai.\n"
+         "Style: casual, warm, natural everyday spoken Telugu, real thinking pauses, a little smile in the voice, "
+         "a curious lowered voice on the twist. Not a news reader, not an announcer, not dramatic.\n"
+         "Pronunciation: English words said the way Telugu people say them.\n"
+         "Pacing: a short breath-pause at the end of every line.\n"
+         "#### TRANSCRIPT")
+REF_S_PER_CHAR = 0.085               # Charon, measured 2026-12-22 (Konark lines ~5 s for ~60 characters)
+
+
+class BadAudio(RuntimeError):
+    pass
+
+
+def check_pieces(pieces: list[np.ndarray], texts: list[str]) -> None:
+    """Raise BadAudio when a line is far longer than its text (the notes read aloud, a repeat, a long hum)."""
+    rates = [len(p) / SR / max(len(t), 1) for p, t in zip(pieces, texts)]
+    ref = float(np.median(rates)) if len(rates) >= 3 else REF_S_PER_CHAR
+    ref = min(max(ref, 0.05), 0.12)
+    for k, (p, t) in enumerate(zip(pieces, texts)):
+        want = ref * max(len(t), 1)
+        dur = len(p) / SR
+        if dur > 2.2 * want + 3.0:
+            raise BadAudio(f"line {k + 1} of the passage is {dur:.1f} s for {len(t)} chars (expected ~{want:.1f} s)")
+
+
 _last_call = 0.0
 _dead: set[str] = set()              # models whose daily quota is used up in this run
 
@@ -85,7 +111,7 @@ def _call(model: str, text: str) -> np.ndarray:
     wait = MIN_GAP_S - (time.time() - _last_call)
     if wait > 0:
         time.sleep(wait)
-    body = {"contents": [{"parts": [{"text": STYLE + "\n\n" + text}]}],
+    body = {"contents": [{"parts": [{"text": STYLE + "\n" + text}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
     for attempt in range(4):
@@ -127,28 +153,41 @@ def _cache_path(model: str, text: str) -> Path:
     return CACHE / f"{h}.npy"
 
 
-def speak_with(model: str, text: str) -> np.ndarray:
-    """Audio for one passage from this model only (cache first). QuotaGone = switch the whole video to another model."""
+def pieces_with(model: str, texts: list[str]) -> list[np.ndarray]:
+    """One passage from this model only, cut into its lines and checked (cache first; only good audio is cached).
+    QuotaGone = switch the whole video to another model."""
+    text = "\n".join(texts)
     p = _cache_path(model, text)
     if p.exists():
-        return np.load(p)
-    for _ in range(2):
+        y = np.load(p)
+        try:
+            pieces = split(y, texts)
+            check_pieces(pieces, texts)
+            return pieces
+        except BadAudio as exc:
+            print(f"[gemini-tts] cached audio rejected ({exc}); asking again", flush=True)
+            p.unlink()
+    for _ in range(3):
         y = _call(model, text)
-        if len(y) >= SR * 0.04 * len(text) * 0.5:        # far too short for the text = a broken answer
-            CACHE.mkdir(parents=True, exist_ok=True)
-            np.save(p, y)
-            return y
-        print(f"[gemini-tts] {model}: {len(y) / SR:.1f} s for {len(text)} chars looks wrong; retry", flush=True)
-    raise QuotaGone(f"{model}: broken audio twice")
+        pieces = split(y, texts)
+        try:
+            check_pieces(pieces, texts)
+        except BadAudio as exc:
+            print(f"[gemini-tts] {model}: {exc}; asking again", flush=True)
+            continue
+        CACHE.mkdir(parents=True, exist_ok=True)
+        np.save(p, y)
+        return pieces
+    raise QuotaGone(f"{model}: bad audio three times")
 
 
-def speak(text: str) -> tuple[np.ndarray, str]:
-    """One passage from the first model that works (used by sample())."""
+def speak(texts: list[str]) -> tuple[list[np.ndarray], str]:
+    """One passage, cut and checked, from the first model that works (used by sample())."""
     for model in MODELS:
         if model in _dead:
             continue
         try:
-            return speak_with(model, text), model
+            return pieces_with(model, texts), model
         except QuotaGone as exc:
             print(f"[gemini-tts] {exc}; next model", flush=True)
             _dead.add(model)
@@ -261,10 +300,10 @@ def synthesize_zip(board: dict) -> bytes:
                 for ps in todo:
                     t0 = time.time()
                     texts = [t for _, t in ps]
-                    y = speak_with(model, "\n".join(texts))
-                    for (name, _), piece in zip(ps, split(y, texts)):
+                    pieces = pieces_with(model, texts)
+                    for (name, _), piece in zip(ps, pieces):
                         z.writestr(f"{name}.wav", _wav(piece))
-                    print(f"[gemini-tts] {ps[0][0]}..{ps[-1][0]} ({model}, {len(y) / SR:.0f} s audio, "
+                    print(f"[gemini-tts] {ps[0][0]}..{ps[-1][0]} ({model}, {sum(len(x) for x in pieces) / SR:.0f} s audio, "
                           f"{time.time() - t0:.0f} s)", flush=True)
             return buf.getvalue()
         except QuotaGone as exc:
@@ -280,8 +319,8 @@ def sample(board_path: Path, out: Path, n: int = 1) -> None:
     parts = []
     for ps in passages(json.loads(board_path.read_text(encoding="utf-8")))[:n]:
         texts = [t for _, t in ps]
-        y, _ = speak("\n".join(texts))
-        for piece in split(y, texts):
+        pieces, _ = speak(texts)
+        for piece in pieces:
             parts += [piece, gap]
     dst = out / f"sample_gemini_{VOICE}.wav"
     dst.write_bytes(_wav(np.concatenate(parts)))
