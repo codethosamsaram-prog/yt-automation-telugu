@@ -71,6 +71,9 @@ class Shot(BaseModel):
     search: str = Field(default="", max_length=80, description="REAL archive photo for this shot instead of AI "
                         "(pick the number from the contact sheet). Use real photos for real people, places, objects.")
     pick: int | None = Field(default=None, ge=1, le=12)
+    sources: list[str] | None = Field(default=None, description=(
+        "Optional: only these photo sources, e.g. ['wikimedia']. Use it when the photos were checked by eye there: museum "
+        "sites answer a space or science search with unrelated art."))
     footage: str = Field(default="", max_length=80, description=(
         "REAL VIDEO for this shot (owner 2026-12-19): a free-licensed clip from Wikimedia Commons / Pixabay "
         "found by this English query (`python -m ytauto.footage \"<query>\"` lists them). Needs 'search' too: the photo "

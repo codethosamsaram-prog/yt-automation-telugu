@@ -707,6 +707,9 @@
     },
     {
      "search": "Chandrayaan-2 Vikram lander",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ]
@@ -789,6 +792,9 @@
     {
      "footage": "moon",
      "search": "Full moon",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -883,6 +889,9 @@
    "shots": [
     {
      "search": "LVM3 M4 Chandrayaan-3",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ]
@@ -897,6 +906,9 @@
    "shots": [
     {
      "search": "GSLV Mk III M1, Chandrayaan-2 Lifting off",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -911,6 +923,9 @@
    "shots": [
     {
      "search": "GSLV Mk III M1 vehicle at the Second Launch Pad",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ]
@@ -971,12 +986,15 @@
    "narration": "తర్వాతి వారాల్లో నాసా ఫోటోలు తీసింది. కానీ విక్రమ్ ఎక్కడ పడిందో తెలియలేదు.",
    "narration_roman": "Tharvaathi vaaraallo NASA photolu theesindhi. Kaani Vikram ekkada padindho theliyaledhu.",
    "chapter": 1,
-   "search": "Lunar Reconnaissance Orbiter",
+   "search": "Lunar Reconnaissance Orbiter 001",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Lunar Reconnaissance Orbiter",
+   "visual": "real archive picture: Lunar Reconnaissance Orbiter 001",
    "shots": [
     {
-     "search": "Lunar Reconnaissance Orbiter",
+     "search": "Lunar Reconnaissance Orbiter 001",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ]
@@ -1034,12 +1052,15 @@
    "narration": "నాసా కూడా చెక్ చేసి, అవును ఇదే అని తేల్చి చెప్పింది.",
    "narration_roman": "NASA kooda check chesi, avunu idhe ani thelchi cheppindhi.",
    "chapter": 1,
-   "search": "Lunar Reconnaissance Orbiter",
+   "search": "Lunar Reconnaissance Orbiter INTEGRATION GODDARD",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Lunar Reconnaissance Orbiter",
+   "visual": "real archive picture: Lunar Reconnaissance Orbiter INTEGRATION GODDARD",
    "shots": [
     {
-     "search": "Lunar Reconnaissance Orbiter",
+     "search": "Lunar Reconnaissance Orbiter INTEGRATION GODDARD",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -1129,6 +1150,9 @@
    "shots": [
     {
      "search": "GSLV Mk III M1, Chandrayaan-2 Pragyan rover mounted on the ramp of Vikram lander",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -1280,6 +1304,9 @@
    "shots": [
     {
      "search": "Chandrayaan-3 lander in clean-room",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ]
@@ -1470,6 +1497,9 @@
     },
     {
      "search": "Chandrayaan-3 lander in clean-room",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -1509,6 +1539,9 @@
    "shots": [
     {
      "search": "Chandrayaan-3 lander in clean-room",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -1631,6 +1664,9 @@
    "shots": [
     {
      "search": "Lunar anorthosite descartes highlands",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -1777,6 +1813,9 @@
     },
     {
      "search": "Pragyan rover mounted on the ramp",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right",
      "cue": "విక్రమ్"
     }
@@ -1792,6 +1831,9 @@
    "shots": [
     {
      "search": "Chandrayaan-3 Integrated Module going through Dynamic Testing",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1849,10 +1891,16 @@
     {
      "footage": "rocket launch",
      "search": "LVM3 M4 Chandrayaan-3 Launch vehicle at the Second Launch Pad",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     },
     {
      "search": "Chandrayaan-3, LVM3 M4 lifting off",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -1867,11 +1915,17 @@
    "shots": [
     {
      "search": "Chandrayaan-3 Integrated Module",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     },
     {
      "footage": "satellite orbit",
-     "search": "Chandrayaan-3 Integrated Module",
+     "search": "The Earth from the Moon LROC192",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left",
      "cue": "చుట్టుకీ"
     }
@@ -1881,17 +1935,23 @@
    "narration": "భూమి చుట్టూ తిరుగుతూ, చంద్రుడి చుట్టూ తిరుగుతూ, నలభై రోజుల ప్రయాణం.",
    "narration_roman": "Bhoomi chuttoo thiruguthoo, chandrudi chuttoo thiruguthoo, nalabhai rojula prayaanam.",
    "chapter": 3,
-   "search": "Chandrayaan-3 Integrated Module",
+   "search": "The Earth from the Moon LROC192",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Chandrayaan-3 Integrated Module",
+   "visual": "real archive picture: The Earth from the Moon LROC192",
    "shots": [
     {
      "footage": "earth from space",
-     "search": "Chandrayaan-3 Integrated Module",
+     "search": "The Earth from the Moon LROC192",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     },
     {
-     "search": "Chandrayaan-3 Integrated Module",
+     "search": "Full moon",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left",
      "cue": "చంద్రుడి"
     }
@@ -1983,6 +2043,9 @@
     {
      "footage": "india crowd city",
      "search": "Crowd of people on Bandra station platforms",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2014,6 +2077,9 @@
     },
     {
      "search": "Chandrayaan-3 Lander",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2433,6 +2499,9 @@
    "shots": [
     {
      "search": "Vikram lander stereo",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ]
@@ -2488,6 +2557,9 @@
     {
      "footage": "fireworks india",
      "search": "Diwali fireworks India",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -2525,6 +2597,9 @@
    "shots": [
     {
      "search": "Vikram lander on lunar surface taken by Pragyan rover",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -2555,6 +2630,9 @@
     {
      "footage": "moon surface",
      "search": "Moon south pole",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out",
      "cue": "పగలు"
     }
@@ -2596,6 +2674,9 @@
    "shots": [
     {
      "search": "Pragyan rover rolling out of Vikram lander via ramp",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ]
@@ -2604,12 +2685,23 @@
    "narration": "ప్రజ్ఞాన్ నేరుగా భూమితో మాట్లాడలేదు. విక్రమ్‌కి చెప్తే, విక్రమ్ మనకి చెప్తుంది.",
    "narration_roman": "Pragyan nerugaa bhoomitho maatlaadaledhu. Vikram ki chepthe, Vikram manaki chepthundhi.",
    "chapter": 4,
-   "search": "Pragyan rover in-place turn after rolling out",
+   "search": "Chandrayaan-3 lander",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Pragyan rover in-place turn after rolling out",
+   "visual": "the small six-wheeled Pragyan lunar rover with one upright solar panel and gold foil sides facing the tall gold lander a",
    "shots": [
     {
-     "search": "Pragyan rover in-place turn after rolling out",
+     "still": {
+      "subject": "the small six-wheeled Pragyan lunar rover with one upright solar panel and gold foil sides facing the tall gold lander across a few metres of grey dust",
+      "moment": "the rover talks only to the lander",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "small antennas on both, long black shadows, black sky",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
      "motion": "pan_left"
     }
    ]
@@ -2732,6 +2824,9 @@
    "shots": [
     {
      "search": "Pragyan rover",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ],
@@ -2742,12 +2837,23 @@
    "narration": "ఒక్కో చోట ఇరవై నిమిషాల నుంచి మూడు గంటల దాకా. మొత్తం ముప్పై ఒక్క గంటల టెస్ట్.",
    "narration_roman": "Okko chota iravai nimishaala nunchi moodu gantala dhaakaa. Motham muppai okka gantala test.",
    "chapter": 4,
-   "search": "Pragyan rover",
+   "search": "Chandrayaan-3 lander",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Pragyan rover",
+   "visual": "the small six-wheeled Pragyan lunar rover with one upright solar panel and gold foil sides stopped with its nose close t",
    "shots": [
     {
-     "search": "Pragyan rover",
+     "still": {
+      "subject": "the small six-wheeled Pragyan lunar rover with one upright solar panel and gold foil sides stopped with its nose close to a grey boulder",
+      "moment": "a slow test, up to three hours at one spot",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "wheel tracks behind it, fine dust on gold foil, long shadow",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
      "motion": "pan_right"
     }
    ]
@@ -2763,7 +2869,7 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "Lunar anorthosite descartes highlands",
+      "search": "The Closest Apollo 16 Moon Rock Match Gadamis 004",
       "label": "MOON ROCK"
      },
      "right": {
@@ -2847,10 +2953,24 @@
     {
      "footage": "moon",
      "search": "Full moon",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     },
     {
-     "search": "Lunar anorthosite descartes highlands",
+     "still": {
+      "subject": "the young Moon half covered by a pale solid crust over a glowing orange ocean of melted rock",
+      "moment": "white rock floats up and hardens",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "cracks of orange light between pale plates, steam-free black space",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
      "motion": "pan_left",
      "cue": "రాయి"
     }
@@ -2934,12 +3054,23 @@
    "narration": "ఇంకా వింత ఏంటంటే, ఒక్క మీటర్ పక్కకి జరిగితే ఇరవై మూడు డిగ్రీలు చల్లగా ఉంటుంది.",
    "narration_roman": "Inkaa vintha entante, okka meter pakkaki jarigithe iravai moodu degreelu challagaa untundhi.",
    "chapter": 4,
-   "search": "Vikram lander on lunar surface taken by Pragyan rover",
+   "search": "Chandrayaan-3 lander",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Vikram lander on lunar surface taken by Pragyan rover",
+   "visual": "a patch of grey Moon soil, one side in hard sunlight and one metre away in deep black shadow",
    "shots": [
     {
-     "search": "Vikram lander on lunar surface taken by Pragyan rover",
+     "still": {
+      "subject": "a patch of grey Moon soil, one side in hard sunlight and one metre away in deep black shadow",
+      "moment": "warm here, cold one step away",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "a sharp straight line between light and shadow, tiny stones, fine dust",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
      "motion": "zoom_in"
     }
    ]
@@ -2948,12 +3079,23 @@
    "narration": "ఒక్క మాటలో కారణం చెప్పాలంటే, వాలు. విక్రమ్ దిగిన చోటు సూర్యుడి వైపు ఆరు డిగ్రీలు వంగి ఉంది.",
    "narration_roman": "Okka maatalo kaaranam cheppaalante, vaalu. Vikram dhigina chotu sooryudi vaipu aaru degreelu vangi undhi.",
    "chapter": 4,
-   "search": "Chandrayaan-3 lander Vikram stereo",
+   "search": "Pragyan rover",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Chandrayaan-3 lander Vikram stereo",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
    "shots": [
     {
-     "search": "Chandrayaan-3 lander Vikram stereo",
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath standing on a gentle slope that tilts towards a low Sun",
+      "moment": "the slope decides the heat",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "a slightly tilted horizon, long shadows falling away from the Sun",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
      "motion": "pan_left"
     }
    ]
@@ -2995,6 +3137,9 @@
    "shots": [
     {
      "search": "Moon south pole Lunar Reconnaissance Orbiter",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -3196,11 +3341,17 @@
     {
      "footage": "moon",
      "search": "Full moon",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right",
      "cue": "సూర్యుడు"
     },
     {
      "search": "Moon south pole",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -3231,6 +3382,9 @@
     {
      "footage": "moon",
      "search": "Full moon",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -3239,17 +3393,31 @@
    "narration": "అందరూ ఇక కథ అయిపోయిందనుకున్నారు. కానీ ఇది ఇక్కడితో ఆగలేదు.",
    "narration_roman": "Andharoo ika katha ayipoyindhanukunnaaru. Kaani idhi ikkaditho aagaledhu.",
    "chapter": 5,
-   "search": "Vikram lander on lunar surface taken by Pragyan rover",
+   "search": "Chandrayaan-3 Vikram lander on lunar surface",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Vikram lander on lunar surface taken by Pragyan rover",
+   "visual": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its si",
    "shots": [
     {
-     "search": "Vikram lander on lunar surface taken by Pragyan rover",
+     "still": {
+      "subject": "the Vikram lunar lander: a boxy four-legged Indian spacecraft wrapped in crinkled gold foil, dark solar panels on its sides, four engine nozzles underneath standing dark and silent in the freezing lunar night",
+      "moment": "everyone thought the story was over",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "only a thin rim of starlight on the gold foil, black sky full of stars",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
      "motion": "pan_left"
     },
     {
      "footage": "stars night sky",
      "search": "Full moon",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ]
@@ -3290,6 +3458,9 @@
    "shots": [
     {
      "search": "Laser Ranging Retro-Reflector Apollo",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -3332,12 +3503,15 @@
    "narration": "అంత పైనుంచి ఒక బిస్కెట్‌ని కొట్టాలి. ఒకసారి కాదు, రెండుసార్లు కాదు, ఏడు సార్లు గురి తప్పింది.",
    "narration_roman": "Antha painunchi oka biscuit ni kottaali. Okasaari kaadhu, rendusaarlu kaadhu, edu saarlu guri thappindhi.",
    "chapter": 5,
-   "search": "Lunar Reconnaissance Orbiter",
+   "search": "Lunar Reconnaissance Orbiter spacecraft model 1",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Lunar Reconnaissance Orbiter",
+   "visual": "real archive picture: Lunar Reconnaissance Orbiter spacecraft model 1",
    "shots": [
     {
-     "search": "Lunar Reconnaissance Orbiter",
+     "search": "Lunar Reconnaissance Orbiter spacecraft model 1",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ]
@@ -3452,12 +3626,23 @@
    "narration": "ఇంకో సర్‌ప్రైజ్ కూడా ఉంది. విక్రమ్‌ని మోసుకెళ్ళిన వాహనాన్ని ఇస్రో తిరిగి భూమి వైపు తెచ్చింది.",
    "narration_roman": "Inko surprise kooda undhi. Vikram ni mosukellina vaahanaanni ISRO thirigi bhoomi vaipu thechindhi.",
    "chapter": 5,
-   "search": "Chandrayaan-3 Propulsion Module",
+   "search": "Chandrayaan-3 Vikram lander on lunar surface",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Chandrayaan-3 Propulsion Module",
+   "visual": "a gold boxy carrier spacecraft with one solar wing firing a small engine above the grey Moon",
    "shots": [
     {
-     "search": "Chandrayaan-3 Propulsion Module",
+     "still": {
+      "subject": "a gold boxy carrier spacecraft with one solar wing firing a small engine above the grey Moon",
+      "moment": "the carrier turns back for home",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "a thin blue-white flame, craters far below, a small blue Earth in the distance",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
      "motion": "pan_right"
     }
    ]
@@ -3466,17 +3651,23 @@
    "narration": "దాంట్లో వంద కిలోలకి పైగా ఇంధనం మిగిలిపోయింది. వేస్ట్ చేయకుండా ఒక కొత్త ఎక్స్‌పెరిమెంట్ చేశారు.",
    "narration_roman": "Dhaantlo vandha kilolaki paigaa indhanam migilipoyindhi. Waste cheyakundaa oka kottha experiment chesaaru.",
    "chapter": 5,
-   "search": "Chandrayaan-3 Propulsion Module",
+   "search": "The Earth from the Moon LROC192",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Chandrayaan-3 Propulsion Module",
+   "visual": "real archive picture: The Earth from the Moon LROC192",
    "shots": [
     {
      "footage": "satellite orbit",
-     "search": "Chandrayaan-3 Propulsion Module",
+     "search": "The Earth from the Moon LROC192",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     },
     {
-     "search": "Chandrayaan-3 Integrated Module",
+     "search": "Chandrayaan-3 lander in clean-room 04",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in",
      "cue": "ఎక్స్‌పెరిమెంట్"
     }
@@ -3486,13 +3677,16 @@
    "narration": "నాలుగు సార్లు చంద్రుడి పక్కనుంచి దూసుకెళ్ళి, నవంబర్‌లో భూమి దగ్గరికి చేరింది.",
    "narration_roman": "Naalugu saarlu chandrudi pakkanunchi dhoosukelli, November lo bhoomi dhaggariki cherindhi.",
    "chapter": 5,
-   "search": "Earth from Moon orbit",
+   "search": "The Earth from the Moon LROC192",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Earth from Moon orbit",
+   "visual": "real archive picture: The Earth from the Moon LROC192",
    "shots": [
     {
      "footage": "earth from space",
-     "search": "Earth from Moon orbit",
+     "search": "The Earth from the Moon LROC192",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     },
     {
@@ -3545,6 +3739,9 @@
    "shots": [
     {
      "search": "LVM3 M4 Chandrayaan-3",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -3761,6 +3958,9 @@
    "shots": [
     {
      "search": "Chandrayaan-3, LVM3 M4 lifting off",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -3835,6 +4035,9 @@
     {
      "footage": "moon",
      "search": "Full moon",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]

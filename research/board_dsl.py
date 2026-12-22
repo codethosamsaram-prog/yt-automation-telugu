@@ -42,10 +42,10 @@ class Board:
         return s
 
     def photo(self, q, cue=""):
-        return {"search": q, "motion": self._move(), **({"cue": cue} if cue else {})}
+        return {"search": q, "sources": ["wikimedia"], "motion": self._move(), **({"cue": cue} if cue else {})}
 
     def film(self, q, fallback, cue=""):
-        return {"footage": q, "search": fallback, "motion": self._move(), **({"cue": cue} if cue else {})}
+        return {"footage": q, "search": fallback, "sources": ["wikimedia"], "motion": self._move(), **({"cue": cue} if cue else {})}
 
     def beat(self, key, te, ro, ch, shots=None, scene=None, search="", reveal=False, callout="", callout_sub=""):
         assert key not in self.keys, key

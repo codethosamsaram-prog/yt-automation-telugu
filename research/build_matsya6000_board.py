@@ -122,7 +122,7 @@ B("ten", "ప్రతి పది మీటర్లకి, మీ మీద �
             ["For every 33 feet (10.06 meters) you go down, the pressure increases by one atmosphere ."],
             "the pressure increases by one atmosphere"))
 B("200", "రెండు వందల మీటర్లు. సూర్యుడి వెలుగు దాదాపు ఆగిపోయింది.", "Rendu vandhala meterlu. Sooryudi velugu dhaadhaapu aagipoyindhi.", 1, [
-    F("underwater ocean", "underwater sunlight deep blue")])
+    F("underwater ocean", "Sperm whale pod recolored")])
 B("503", "అయిదు వందల మూడు మీటర్లు. మొన్న మత్స్య దిగింది ఇక్కడి దాకానే. బరువు యాభై రెట్లు!",
   "Ayidhu vandhala moodu meterlu. Monna Matsya dhigindhi ikkadi dhaakaane. Baruvu yaabhai retlu!", 1, [
     S(SUB + " hovering in dark blue-black water, its lamps on", "the depth reached in December", "last trace of blue far above", label="503 M")],
@@ -206,7 +206,8 @@ B("t80b", "కానీ కంపెనీ లెక్క తప్పింద
   "Kaani company lekka thappindhi. Danger ani artham chesukoledhu. Malli malli dhinchindhi.", 2, [
     S("a graph on a screen with one sudden sharp jump, nobody looking at it", "the warning nobody read", "a single spike on a green line, an empty chair",
       people=NOBODY, setting="a small ship control cabin at night", weather="slight sway", light="green screen glow")])
-B("t88", "ఎనభై ఎనిమిదో డైవ్. అదే చివరిది.", "Enabhai enimidho dive. Adhe chivaridhi.", 2, [P("Wreckage of Titan submersible aft section")],
+B("t88", "ఎనభై ఎనిమిదో డైవ్. అదే చివరిది.", "Enabhai enimidho dive. Adhe chivaridhi.", 2, [S("a small private submersible shaped like a long white tube with a grey metal dome and one round window at the front, on a simple steel frame", "the last dive",
+      "sinking away into dark water, one weak lamp, a trail of bubbles")],
   callout="DIVE 88")
 B("ttest", "అసలు దాన్ని సరిగ్గా టెస్టే చేయలేదని రిపోర్ట్ తేల్చి చెప్పింది.", "Asalu dhaanni sariggaa teste cheyaledhani report thelchi cheppindhi.", 2,
   scene=check("WHY TITAN FAILED", ("Carbon fibre layers", False, 0.5), ("Not tested enough", False, 1.8), ("Warning data misread", False, 3.0)))
@@ -385,7 +386,7 @@ B("varaha", "అయినా ట్రయల్స్ ఆగలేదు. వర
       label="VARAHA")])
 B("vishnu", "పేర్లు గమనించారా? మత్స్య, వరాహ. నీళ్ళల్లోంచి లోకాన్ని కాపాడిన విష్ణువు అవతారాలు!",
   "Perlu gamaninchaaraa? Matsya, Varaha. Purana katha prakaaram neellallonchi lokaanni kaapaadina Vishnuvu avathaaraalu!", 5, [
-    P("Matsya avatar Vishnu painting"), P("Varaha avatar sculpture", cue="వరాహ")])
+    P("Matsya Avatar ca 1870"), P("Varaha avatar sculpture", cue="వరాహ")])
 b.beats[b.keys["vishnu"]]["narration"] = "పేర్లు గమనించారా? మత్స్య, వరాహ. పురాణ కథ ప్రకారం, నీళ్ళల్లోంచి లోకాన్ని కాపాడిన విష్ణువు అవతారాలు!"
 B("pause", "కానీ ఇంకో వైపు కూడా ఉంది. తొమ్మిది వందల మందికి పైగా సైంటిస్ట్స్, నిపుణులు ఆగండి అంటున్నారు.",
   "Kaani inko vaipu kooda undhi. Thommidhi vandhala mandhiki paigaa scientists, nipunulu aagandi antunnaaru.", 5,
@@ -400,7 +401,7 @@ B("pause2", "కోటి ఏళ్ళు పట్టి పుట్టిన�
 b.look(search="black smoker", **DEEP)
 B("vent", "ఆ జీవుల కథ ఇంకా వింత. నైన్టీన్ సెవెంటీ సెవెన్ దాకా ఈ చీకట్లో ఇంత ప్రాణం ఉంటుందని ఎవరూ అనుకోలేదు.",
   "Aa jeevula katha inkaa vintha. Nineteen seventy seven dhaakaa ee cheekatlo intha praanam untundhani evaroo anukoledhu.", 6, [
-    P("Alvin submersible")])
+    P("Alvin DSV-2 and Atlantis II 2")])
 B("smoke", "అప్పుడు కనిపించాయి, సముద్రం అడుగున నల్లటి పొగ గొట్టాలు!", "Appudu kanipinchaayi, samudhram aduguna nallati poga gottaalu!", 6, [
     P("Expl1373 NOAA Photo Library black smoker"), F("hydrothermal vent", "MARUM Schwarzer Raucher", cue="నల్లటి")], reveal=True)
 B("350", "ఆ నీళ్ళ వేడి మూడు వందల డెబ్బై డిగ్రీలు దాటుతుంది. మన వంటింట్లో నీళ్ళు వందకే మరుగుతాయి.",
@@ -420,7 +421,8 @@ B("bactq", "సూర్యుడు అక్కర్లేని ప్రా
     F("deep sea", "MARUM Schwarzer Raucher")])
 B("trieste", "ఇంత లోతుకి మనిషి వెళ్ళడం కొత్త కాదు. నైన్టీన్ సిక్స్టీలో ఇద్దరు, భూమ్మీద అన్నిటికంటే లోతైన చోటుకి వెళ్ళొచ్చారు.",
   "Intha lothuki manishi velladam kottha kaadhu. Nineteen sixty lo iddharu, bhoommeedha annitikante lothaina chotuki vellochaaru.", 6, [
-    P("Bathyscaphe Trieste"), P("Bathyscaphe Trieste hoisted", cue="ఇద్దరు")])
+    P("USN 1044871 Bathyscaphe Trieste"), S("two explorers squeezed side by side inside a tiny round steel cabin", "two men in a steel ball, 1960",
+      "old dials, one small round window, breath on cold metal", people="two men in 1960s work clothes, seen from behind", cue="ఇద్దరు")])
 B("club", "కొత్తది ఏంటంటే, సొంతంగా తయారు చేసుకుని వెళ్ళడం. అలాంటి దేశాలు వేళ్ళ మీద లెక్కపెట్టేన్ని.",
   "Kotthadhi entante, sonthamgaa thayaaru chesukuni velladam. Alaanti dhesaalu vella meedha lekkapettenni.", 6,
   scene=doc("Union Minister Dr Jitendra Singh launches India's First and Unique Manned Ocean Mission Samudrayan at Chennai",
@@ -471,7 +473,7 @@ I("1000", "whale", "ఈ లోతుల్లోనే స్పెర్మ్ 
     P("Sperm whale underwater", cue="వేల్స్")])
 I("whale", "whale2", "వాటి ఊపిరితిత్తులు బరువుకి ముడుచుకుంటాయి, మళ్ళీ తెరుచుకుంటాయి. మనిషికి ఆ వరం లేదు.",
   "Vaati oopirithiththulu baruvuki muduchukuntaayi, malli theruchukuntaayi. Manishiki aa varam ledhu.", [
-    F("whale", "Sperm whale")])
+    F("whale", "Pod of sperm whales engage in socialization")])
 I("whale2", "metal1", "అందుకే మనిషి లోపల కూర్చుని ఉండాలంటే, బయట బరువుని ఆపే గోడ కావాలి. ఒక్క చీలిక వచ్చినా కథ ముగిసినట్టే.",
   "Andhuke manishi lopala koorchuni undaalante, bayata baruvuni aape goda kaavaali. Okka cheelika vachinaa katha mugisinatte.", [
     S(BALL + " alone in black water with lamp light on its curve", "one wall between life and the sea", "thick rim, one round window, tiny specks")])
@@ -507,7 +509,7 @@ I("refuse", "secret", "ఎందుకంటే ఈ టెక్నాలజీ 
       setting="a dark meeting room table", light="one low lamp")])
 I("hours", "arm", "కింద ఖాళీగా కూర్చోలేదు. రోబో చేతితో అడుగున ఉన్న మట్టి, రాళ్ళు ఏరారు.", "Kindha khaaleegaa koorcholedhu. Robo chethitho aduguna unna matti, raallu eraaru.", [
     S("a steel robot arm picking a small rock from pale seabed mud into a basket", "samples from the bottom", "steel claw, wire basket, mud puff"),
-    P("Alvin submersible", cue="రాళ్ళు")])
+    P("Johnson-Sea-Link submersible", cue="రాళ్ళు")])
 I("potato", "depthn", "ఇవి ఎక్కువగా దొరికేది నాలుగు నుంచి ఆరు వేల మీటర్ల లోతులో. మత్స్యని ఆరు వేలకి తయారు చేసింది ఇందుకే అర్థమవుతోందా?".replace("మత్స్యని ఆరు వేలకి తయారు చేసింది ఇందుకే అర్థమవుతోందా?", "మత్స్య వెళ్ళాల్సిన లోతు కూడా సరిగ్గా అదే!"),
   "Ivi ekkuvagaa dhorikedhi naalugu nunchi aaru vela meterla lothulo. Matsya vellaalsina lothu kooda sariggaa adhe!", [P("Manganese-nodule")])
 I("tooth", "tooth2", "కొన్నిసార్లు చిన్న గవ్వ ముక్క, లేదా ఒక రాతి ముక్క. అక్కడి నుంచి కథ మొదలవుతుంది.",
@@ -519,7 +521,7 @@ I("noboil", "bact", "అక్కడ వంట చేసేది బ్యా�
     S("a mat of white threads covering warm black rock beside a vent, shimmering water", "bacteria making food from poison", "white filaments, black rock",
       "macro close-up, 100 mm lens")])
 I("trieste", "trieste2", "వాళ్ళు కూడా ఇలాంటి లోహపు గోళంలోనే కూర్చున్నారు. దిగడానికి గంటలు పట్టింది, కానీ తిరిగొచ్చారు.",
-  "Vaallu kooda ilaanti lohapu golamlone koorchunnaaru. Dhigadaaniki gantalu pattindhi, kaani thirigochaaru.", [P("Bathyscaphe Trieste")])
+  "Vaallu kooda ilaanti lohapu golamlone koorchunnaaru. Dhigadaaniki gantalu pattindhi, kaani thirigochaaru.", [P("USN 1044872 Bathyscaphe Trieste")])
 I("12x", "team", "చెన్నైలో ఆ టీమ్ ఇప్పుడు ఆ దారిలోనే ఉంది. కరెంట్, బ్యాటరీ, ఆక్సిజన్, ఒక్కోటీ మళ్ళీ మళ్ళీ చెక్ చేస్తోంది.",
   "Chennai lo aa team ippudu aa dhaarilone undhi. Current, battery, oxygen, okkotee malli malli check chesthondhi.", [
     S("engineers around an opened white and orange submersible under work lights at night", "checking everything again", "open panels, coloured cables, laptops", **SHOP),
@@ -531,7 +533,8 @@ I("tboom", "tinst", "అయిదుగురూ ఆ క్షణంలోనే
       light="five small candle flames and a fading blue sky"), F("ocean waves", "North Atlantic ocean", cue="టైమ్")])
 I("egg", "tube", "నైన్టీన్ సిక్స్టీలో లోతుకి వెళ్ళిన ట్రియెస్ట్ కూడా గోళమే. టైటాన్ మాత్రం ఒక పొడవాటి గొట్టంలా ఉండేది.",
   "Nineteen sixty lo lothuki vellina Trieste kooda golame. Titan maathram oka podavaati gottamlaa undedhi.", [
-    P("Bathyscaphe Trieste"), P("Titan submersible", cue="గొట్టంలా")])
+    P("Bathyscaphe Trieste"), S("a small private submersible shaped like a long white tube with a grey metal dome and one round window at the front, on a simple steel frame", "a tube, not a ball",
+      "seen from the side in clear blue water so its long shape is easy to see", cue="గొట్టంలా")])
 I("tg", "delhi", "ఢిల్లీ లాంటి నగరాలు యాభై దాకా అందులో పడతాయి. అంత చోటు, అంత లోతులో!", "Delhi laanti nagaraalu yaabhai dhaakaa andhulo padathaayi. Antha chotu, antha lothulo!", [
     S("a lamp beam crossing an endless pale seabed plain dotted with black lumps", "a plain with no end", "black lumps, soft hills of mud", "very wide shot, 24 mm lens")])
 I("flag", "flag2", "చుట్టూ చీకటి, చలి, బరువు. మధ్యలో మన మూడు రంగులు.", "Chuttoo cheekati, chali, baruvu. Madhyalo mana moodu rangulu.", [

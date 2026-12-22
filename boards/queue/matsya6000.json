@@ -713,6 +713,9 @@
     {
      "footage": "ocean waves",
      "search": "Bay of Bengal sea",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -753,6 +756,9 @@
    "shots": [
     {
      "search": "Wreckage of Titan submersible aft section",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -767,6 +773,9 @@
    "shots": [
     {
      "search": "Manganese-nodule",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     },
     {
@@ -823,6 +832,9 @@
     {
      "footage": "ocean waves",
      "search": "Bay of Bengal sea",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -853,13 +865,16 @@
    "narration": "రెండు వందల మీటర్లు. సూర్యుడి వెలుగు దాదాపు ఆగిపోయింది.",
    "narration_roman": "Rendu vandhala meterlu. Sooryudi velugu dhaadhaapu aagipoyindhi.",
    "chapter": 1,
-   "search": "underwater sunlight deep blue",
+   "search": "Sperm whale pod recolored",
    "visual_type": "ai_image",
-   "visual": "real archive picture: underwater sunlight deep blue",
+   "visual": "real archive picture: Sperm whale pod recolored",
    "shots": [
     {
      "footage": "underwater ocean",
-     "search": "underwater sunlight deep blue",
+     "search": "Sperm whale pod recolored",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ]
@@ -941,6 +956,9 @@
     },
     {
      "search": "Sperm whale underwater",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out",
      "cue": "వేల్స్"
     }
@@ -950,13 +968,16 @@
    "narration": "వాటి ఊపిరితిత్తులు బరువుకి ముడుచుకుంటాయి, మళ్ళీ తెరుచుకుంటాయి. మనిషికి ఆ వరం లేదు.",
    "narration_roman": "Vaati oopirithiththulu baruvuki muduchukuntaayi, malli theruchukuntaayi. Manishiki aa varam ledhu.",
    "chapter": 1,
-   "search": "Sperm whale",
+   "search": "Pod of sperm whales engage in socialization",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Sperm whale",
+   "visual": "real archive picture: Pod of sperm whales engage in socialization",
    "shots": [
     {
      "footage": "whale",
-     "search": "Sperm whale",
+     "search": "Pod of sperm whales engage in socialization",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ]
@@ -996,11 +1017,17 @@
    "shots": [
     {
      "search": "Humpback anglerfish",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     },
     {
      "footage": "jellyfish",
      "search": "deep sea jellyfish",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left",
      "cue": "జీవులు"
     }
@@ -1137,10 +1164,16 @@
    "shots": [
     {
      "search": "Alvin submersible",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     },
     {
      "search": "Embarquement du Nautile",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left",
      "cue": "దేశాలే"
     }
@@ -1273,6 +1306,9 @@
    "shots": [
     {
      "search": "Titan submersible on the ocean floor",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1343,6 +1379,9 @@
    "shots": [
     {
      "search": "Titanic wreck bow",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -1436,6 +1475,9 @@
     {
      "footage": "ocean waves",
      "search": "North Atlantic ocean",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right",
      "cue": "టైమ్"
     }
@@ -1451,6 +1493,9 @@
    "shots": [
     {
      "search": "Coast Guard marine safety engineers survey aft titanium endcap Titan",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1558,12 +1603,23 @@
    "narration": "ఎనభై ఎనిమిదో డైవ్. అదే చివరిది.",
    "narration_roman": "Enabhai enimidho dive. Adhe chivaridhi.",
    "chapter": 2,
-   "search": "Wreckage of Titan submersible aft section",
+   "search": "Titan submersible",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Wreckage of Titan submersible aft section",
+   "visual": "a small private submersible shaped like a long white tube with a grey metal dome and one round window at the front, on a",
    "shots": [
     {
-     "search": "Wreckage of Titan submersible aft section",
+     "still": {
+      "subject": "a small private submersible shaped like a long white tube with a grey metal dome and one round window at the front, on a simple steel frame",
+      "moment": "the last dive",
+      "people": "no people visible",
+      "setting": "the deep Indian Ocean far below any sunlight, pale grey mud plain at the bottom",
+      "weather": "still, freezing water with slow drifting white specks",
+      "light": "only the craft's own white lamps, fading into total black",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
+      "details": "sinking away into dark water, one weak lamp, a trail of bubbles",
+      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
+     },
      "motion": "zoom_in"
     }
    ],
@@ -1579,11 +1635,17 @@
    "shots": [
     {
      "search": "Titan submersible search pattern",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     },
     {
      "footage": "ship ocean",
      "search": "Coast Guard ship Atlantic",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left",
      "cue": "కాపాడటం"
     }
@@ -1695,6 +1757,9 @@
     },
     {
      "search": "Bathyscaphe Trieste",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left",
      "cue": "ఆకారం"
     }
@@ -1735,10 +1800,24 @@
    "shots": [
     {
      "search": "Bathyscaphe Trieste",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     },
     {
-     "search": "Titan submersible",
+     "still": {
+      "subject": "a small private submersible shaped like a long white tube with a grey metal dome and one round window at the front, on a simple steel frame",
+      "moment": "a tube, not a ball",
+      "people": "no people visible",
+      "setting": "the deep Indian Ocean far below any sunlight, pale grey mud plain at the bottom",
+      "weather": "still, freezing water with slow drifting white specks",
+      "light": "only the craft's own white lamps, fading into total black",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
+      "details": "seen from the side in clear blue water so its long shape is easy to see",
+      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
+     },
      "motion": "pan_left",
      "cue": "గొట్టంలా"
     }
@@ -1803,11 +1882,17 @@
    "shots": [
     {
      "search": "LVM3 M4 Chandrayaan-3",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     },
     {
      "footage": "rocket launch",
      "search": "ISRO LVM3 rocket launch",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left",
      "cue": "ఇస్రో"
     }
@@ -2162,6 +2247,9 @@
     {
      "footage": "auto rickshaw india",
      "search": "auto rickshaw Hyderabad",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -2349,10 +2437,16 @@
    "shots": [
     {
      "search": "Embarquement du Nautile",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     },
     {
      "search": "L'hélice du Nautile",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right",
      "cue": "వారం"
     }
@@ -2368,6 +2462,9 @@
    "shots": [
     {
      "search": "Embarquement du Nautile à bord du Pourquoi pas",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -2510,7 +2607,7 @@
    "narration": "కింద ఖాళీగా కూర్చోలేదు. రోబో చేతితో అడుగున ఉన్న మట్టి, రాళ్ళు ఏరారు.",
    "narration_roman": "Kindha khaaleegaa koorcholedhu. Robo chethitho aduguna unna matti, raallu eraaru.",
    "chapter": 4,
-   "search": "Alvin submersible",
+   "search": "Johnson-Sea-Link submersible",
    "visual_type": "ai_image",
    "visual": "a steel robot arm picking a small rock from pale seabed mud into a basket",
    "shots": [
@@ -2530,7 +2627,10 @@
      "motion": "pan_left"
     },
     {
-     "search": "Alvin submersible",
+     "search": "Johnson-Sea-Link submersible",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in",
      "cue": "రాళ్ళు"
     }
@@ -2632,6 +2732,9 @@
    "shots": [
     {
      "search": "Manganese-nodule",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -2672,6 +2775,9 @@
    "shots": [
     {
      "search": "Manganese-nodule",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -2686,6 +2792,9 @@
    "shots": [
     {
      "search": "Manganese-nodule",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     },
     {
@@ -2750,6 +2859,9 @@
    "shots": [
     {
      "search": "Manganese-nodule",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -2803,6 +2915,9 @@
     },
     {
      "search": "Manganese-nodule",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ]
@@ -2875,6 +2990,9 @@
     {
      "footage": "ocean waves",
      "search": "Indian Ocean",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2936,6 +3054,9 @@
    "shots": [
     {
      "search": "Indian research vessel ship",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ],
@@ -3021,16 +3142,22 @@
    "narration": "పేర్లు గమనించారా? మత్స్య, వరాహ. పురాణ కథ ప్రకారం, నీళ్ళల్లోంచి లోకాన్ని కాపాడిన విష్ణువు అవతారాలు!",
    "narration_roman": "Perlu gamaninchaaraa? Matsya, Varaha. Purana katha prakaaram neellallonchi lokaanni kaapaadina Vishnuvu avathaaraalu!",
    "chapter": 5,
-   "search": "Matsya avatar Vishnu painting",
+   "search": "Matsya Avatar ca 1870",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Matsya avatar Vishnu painting",
+   "visual": "real archive picture: Matsya Avatar ca 1870",
    "shots": [
     {
-     "search": "Matsya avatar Vishnu painting",
+     "search": "Matsya Avatar ca 1870",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     },
     {
      "search": "Varaha avatar sculpture",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right",
      "cue": "వరాహ"
     }
@@ -3069,10 +3196,16 @@
     {
      "footage": "deep sea",
      "search": "deep sea octopus",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     },
     {
      "search": "Dumbo octopus deep sea",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left",
      "cue": "జీవుల"
     }
@@ -3082,12 +3215,15 @@
    "narration": "ఆ జీవుల కథ ఇంకా వింత. నైన్టీన్ సెవెంటీ సెవెన్ దాకా ఈ చీకట్లో ఇంత ప్రాణం ఉంటుందని ఎవరూ అనుకోలేదు.",
    "narration_roman": "Aa jeevula katha inkaa vintha. Nineteen seventy seven dhaakaa ee cheekatlo intha praanam untundhani evaroo anukoledhu.",
    "chapter": 6,
-   "search": "Alvin submersible",
+   "search": "Alvin DSV-2 and Atlantis II 2",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Alvin submersible",
+   "visual": "real archive picture: Alvin DSV-2 and Atlantis II 2",
    "shots": [
     {
-     "search": "Alvin submersible",
+     "search": "Alvin DSV-2 and Atlantis II 2",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -3103,11 +3239,17 @@
    "shots": [
     {
      "search": "Expl1373 NOAA Photo Library black smoker",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     },
     {
      "footage": "hydrothermal vent",
      "search": "MARUM Schwarzer Raucher",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out",
      "cue": "నల్లటి"
     }
@@ -3150,6 +3292,9 @@
    "shots": [
     {
      "search": "MARUM Schwarzer Raucher",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -3213,6 +3358,9 @@
     {
      "footage": "deep sea",
      "search": "MARUM Schwarzer Raucher",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -3221,16 +3369,30 @@
    "narration": "ఇంత లోతుకి మనిషి వెళ్ళడం కొత్త కాదు. నైన్టీన్ సిక్స్టీలో ఇద్దరు, భూమ్మీద అన్నిటికంటే లోతైన చోటుకి వెళ్ళొచ్చారు.",
    "narration_roman": "Intha lothuki manishi velladam kottha kaadhu. Nineteen sixty lo iddharu, bhoommeedha annitikante lothaina chotuki vellochaaru.",
    "chapter": 6,
-   "search": "Bathyscaphe Trieste",
+   "search": "USN 1044871 Bathyscaphe Trieste",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Bathyscaphe Trieste",
+   "visual": "real archive picture: USN 1044871 Bathyscaphe Trieste",
    "shots": [
     {
-     "search": "Bathyscaphe Trieste",
+     "search": "USN 1044871 Bathyscaphe Trieste",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     },
     {
-     "search": "Bathyscaphe Trieste hoisted",
+     "still": {
+      "subject": "two explorers squeezed side by side inside a tiny round steel cabin",
+      "moment": "two men in a steel ball, 1960",
+      "people": "two men in 1960s work clothes, seen from behind",
+      "setting": "the deep Indian Ocean far below any sunlight, pale grey mud plain at the bottom",
+      "weather": "still, freezing water with slow drifting white specks",
+      "light": "only the craft's own white lamps, fading into total black",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
+      "details": "old dials, one small round window, breath on cold metal",
+      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
+     },
      "motion": "pan_left",
      "cue": "ఇద్దరు"
     }
@@ -3240,12 +3402,15 @@
    "narration": "వాళ్ళు కూడా ఇలాంటి లోహపు గోళంలోనే కూర్చున్నారు. దిగడానికి గంటలు పట్టింది, కానీ తిరిగొచ్చారు.",
    "narration_roman": "Vaallu kooda ilaanti lohapu golamlone koorchunnaaru. Dhigadaaniki gantalu pattindhi, kaani thirigochaaru.",
    "chapter": 6,
-   "search": "Bathyscaphe Trieste",
+   "search": "USN 1044872 Bathyscaphe Trieste",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Bathyscaphe Trieste",
+   "visual": "real archive picture: USN 1044872 Bathyscaphe Trieste",
    "shots": [
     {
-     "search": "Bathyscaphe Trieste",
+     "search": "USN 1044872 Bathyscaphe Trieste",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -3430,6 +3595,9 @@
     {
      "footage": "chennai beach",
      "search": "Chennai Marina beach",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left",
      "cue": "దారిలోనే"
     }
@@ -3531,6 +3699,9 @@
     {
      "footage": "chennai beach",
      "search": "Chennai Marina beach",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     },
     {
@@ -3562,6 +3733,9 @@
     {
      "footage": "ocean waves",
      "search": "Bay of Bengal sea",
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]

@@ -136,7 +136,7 @@ B("lost", "అంటే హైవే మీద కారు కంటే రె�
     S(LANDER + " streaking low over a field of craters", "the lander falls far too fast", "blurred craters below, tilted horizon")])
 B("search", "తర్వాతి వారాల్లో నాసా ఫోటోలు తీసింది. కానీ విక్రమ్ ఎక్కడ పడిందో తెలియలేదు.",
   "Tharvaathi vaaraallo NASA photolu theesindhi. Kaani Vikram ekkada padindho theliyaledhu.", 1, [
-    P("Lunar Reconnaissance Orbiter")])
+    P("Lunar Reconnaissance Orbiter 001")])
 B("shan", "ఆ ఫోటోలని పబ్లిక్‌లో పెడితే, షణ్ముగ సుబ్రమణ్యన్ అనే ఆయన ఒక్కో చుక్కా వెతికారు.",
   "Aa photolani public lo pedithe, Shanmuga Subramanian ane aayana okko chukkaa vethikaaru.", 1, [
     S("a small Indian bedroom desk at midnight, a laptop showing a grey cratered map being zoomed in", "one man searches the Moon",
@@ -151,7 +151,7 @@ B("pixel", "ఆయనకి దొరికింది ఒకే ఒక్క �
             "Shanmuga Subramanian contacted the LRO project with a positive identification of debris."),
   search="Chandrayaan-2 Vikram lander Impact", reveal=True)
 B("nasaok", "నాసా కూడా చెక్ చేసి, అవును ఇదే అని తేల్చి చెప్పింది.",
-  "NASA kooda check chesi, avunu idhe ani thelchi cheppindhi.", 1, [P("Lunar Reconnaissance Orbiter")])
+  "NASA kooda check chesi, avunu idhe ani thelchi cheppindhi.", 1, [P("Lunar Reconnaissance Orbiter INTEGRATION GODDARD")])
 B("engines", "ఇప్పుడు అసలు కారణం. కిందికి దిగేటప్పుడు ఇంజన్లు అనుకున్నదాని కంటే కాస్త ఎక్కువ బలం ఇచ్చాయి.",
   "Ippudu asalu kaaranam. Kindhiki dhigetappudu enginelu anukunnadhaani kante kaastha ekkuva balam ichaayi.", 1, [
     S("the underside of a gold-foil lunar lander with its engine nozzles glowing faint orange", "the engines push a little too hard",
@@ -252,7 +252,7 @@ B("launch", "ట్వంటీ ట్వంటీ త్రీ, జూలై �
   scene=geomap([([80.2304, 13.7199], "Sriharikota", 0.8), ([77.59, 12.97], "ISRO, Bengaluru", 3.2)]))
 B("40d", "భూమి చుట్టూ తిరుగుతూ, చంద్రుడి చుట్టూ తిరుగుతూ, నలభై రోజుల ప్రయాణం.",
   "Bhoomi chuttoo thiruguthoo, chandrudi chuttoo thiruguthoo, nalabhai rojula prayaanam.", 3, [
-    F("earth from space", "Chandrayaan-3 Integrated Module"), P("Chandrayaan-3 Integrated Module", cue="చంద్రుడి")])
+    F("earth from space", "The Earth from the Moon LROC192"), P("Full moon", cue="చంద్రుడి")])
 B("lunaagain", "ఇంతలో ఆగస్టు పంతొమ్మిదిన ఆ వార్త వచ్చింది. రష్యా లూనా ట్వంటీ ఫైవ్ నేలని గుద్దేసింది.",
   "Inthalo August panthommidhina aa vaartha vachindhi. Russia Luna twenty five nelani guddhesindhi.", 3, [
     S("an unmanned four-legged silver lander hitting the steep inner slope of a lunar crater, dust thrown up in a clean fan",
@@ -367,7 +367,7 @@ B("23sp", "తర్వాత ఇరవై మూడు చోట్ల మట�
     P("Pragyan rover")], callout="23", callout_sub="మట్టి పరీక్షలు")
 B("samerock", "ఆ రాయి ఏంటో గుర్తుపట్టారా? అనార్థోసైట్. నమ్మలేకపోతున్నారా? నామక్కల్ ఊళ్ళో మనం చూసిన అదే రాయి కుటుంబం.",
   "Aa raayi ento gurthupattaaraa? Anorthosite. Nammalekapothunnaaraa? Namakkal oollo manam choosina adhe raayi kutumbam.", 4,
-  scene=split("Lunar anorthosite descartes highlands", "MOON ROCK", "Anorthosite rock", "EARTH ROCK"))
+  scene=split("The Closest Apollo 16 Moon Rock Match Gadamis 004", "MOON ROCK", "Anorthosite rock", "EARTH ROCK"))
 B("float", "ఈ రాయి తేలికది. కరిగిన లావా మీద మీగడలా పైకి తేలుతుంది.",
   "Ee raayi thelikadhi. Karigina lava meedha meegadalaa paiki theluthundhi.", 4, [
     S("pale crystals floating up through glowing orange molten rock and gathering as a white crust", "light crystals rise like cream",
@@ -400,7 +400,8 @@ B("82", "పైన వేడి ఎనభై రెండు డిగ్రీ�
       "bright dust, a lander leg, a razor-sharp shadow edge", label="82°C")], callout="82°C")
 B("slope", "ఒక్క మాటలో కారణం చెప్పాలంటే, వాలు. విక్రమ్ దిగిన చోటు సూర్యుడి వైపు ఆరు డిగ్రీలు వంగి ఉంది.",
   "Okka maatalo kaaranam cheppaalante, vaalu. Vikram dhigina chotu sooryudi vaipu aaru degreelu vangi undhi.", 4, [
-    P("Chandrayaan-3 lander Vikram stereo")])
+    S(LANDER + " standing on a gentle slope that tilts towards a low Sun", "the slope decides the heat",
+      "a slightly tilted horizon, long shadows falling away from the Sun")])
 B("ice", "అదే పెద్ద క్లూ అయ్యింది. ధ్రువం వైపు వంగిన వాలుల్లో, మట్టి కింద మంచు దాగి ఉండొచ్చట.",
   "Adhe peddha clue ayyindhi. Dhruvam vaipu vangina vaalullo, matti kindha manchu dhaagi undochata.", 4, [
     S("a cutaway of a shaded lunar slope with pale blue ice hidden a little below the grey dust", "ice may hide in the shade",
@@ -445,7 +446,8 @@ B("noreply", "ఇస్రో పిలిచింది. మళ్ళీ ప�
       setting="an Indian deep space antenna station near Bengaluru, scrubland", weather="cool misty dawn", light="blue dawn light")])
 B("isitover", "అందరూ ఇక కథ అయిపోయిందనుకున్నారు. కానీ ఇది ఇక్కడితో ఆగలేదు.",
   "Andharoo ika katha ayipoyindhanukunnaaru. Kaani idhi ikkaditho aagaledhu.", 5, [
-    P("Vikram lander on lunar surface taken by Pragyan rover")])
+    S(LANDER + " standing dark and silent in the freezing lunar night", "everyone thought the story was over",
+      "only a thin rim of starlight on the gold foil, black sky full of stars")])
 B("lra", "విక్రమ్ పైన ఒక చిన్న వస్తువు ఉంది. అయిదు సెంటీమీటర్లే, ఒక బిస్కెట్ అంత.",
   "Vikram paina oka chinna vasthuvu undhi. Ayidhu centimeterle, oka biscuit antha.", 5, [
     S("a tiny dome-shaped aluminium device with eight small glass prisms fixed on gold foil", "the biscuit-sized mirror",
@@ -461,7 +463,7 @@ B("dec12", "డిసెంబర్ పన్నెండున, వంద క�
           "a tiny green spark flashes back from one point on the ground.",
           "slow drift alongside the spacecraft", "smooth orbital motion, no shake", "a faint electronic pulse"))])
 B("8try", "అంత పైనుంచి ఒక బిస్కెట్‌ని కొట్టాలి. ఒకసారి కాదు, రెండుసార్లు కాదు, ఏడు సార్లు గురి తప్పింది.",
-  "Antha painunchi oka biscuit ni kottaali. Okasaari kaadhu, rendusaarlu kaadhu, edu saarlu guri thappindhi.", 5, [P("Lunar Reconnaissance Orbiter")])
+  "Antha painunchi oka biscuit ni kottaali. Okasaari kaadhu, rendusaarlu kaadhu, edu saarlu guri thappindhi.", 5, [P("Lunar Reconnaissance Orbiter spacecraft model 1")])
 B("ping", "ఎనిమిదోసారి... చీకట్లోంచి ఒక మెరుపు వచ్చింది. విక్రమ్ జవాబిచ్చింది!",
   "Enimidhosaari... cheekatlonchi oka merupu vachindhi. Vikram javaabichindhi!", 5,
   scene=doc("Laser Instrument on NASA's LRO Successfully 'Pings' Indian Moon Lander", "NASA: " + LASER, "VIKRAM ANSWERS",
@@ -474,7 +476,8 @@ B("decades", "ఈ అద్దం దశాబ్దాల పాటు పన�
       "one bright glint, far hills, a moving star above", label="MOON LIGHTHOUSE", te="చంద్రుడి మీద లైట్‌హౌస్")])
 B("pm", "ఇంకో సర్‌ప్రైజ్ కూడా ఉంది. విక్రమ్‌ని మోసుకెళ్ళిన వాహనాన్ని ఇస్రో తిరిగి భూమి వైపు తెచ్చింది.",
   "Inko surprise kooda undhi. Vikram ni mosukellina vaahanaanni ISRO thirigi bhoomi vaipu thechindhi.", 5, [
-    P("Chandrayaan-3 Propulsion Module")])
+    S("a gold boxy carrier spacecraft with one solar wing firing a small engine above the grey Moon", "the carrier turns back for home",
+      "a thin blue-white flame, craters far below, a small blue Earth in the distance")])
 B("both", "ఎగరడం ఒకటి, తిరిగి రావడం మరొకటి. రెండూ ఒకే మిషన్‌లో ట్రై చేసేశారు.",
   "Egaradam okati, thirigi raavadam marokati. Rendoo oke mission lo try chesesaaru.", 5,
   scene=doc("Returns to home Earth: Chandrayaan-3 Propulsion Module moved from Lunar orbit to Earth's orbit", "ISRO: " + PM,
@@ -582,7 +585,7 @@ I("launch", "slingq", "మన రాకెట్ చిన్నది. నే�
     F("rocket launch", "LVM3 M4 Chandrayaan-3 Launch vehicle at the Second Launch Pad")])
 I("slingq", "sling", "అందుకే ఒడిసెలలా తిప్పారు. ప్రతి చుట్టుకీ కాస్త కాస్త ఎత్తు పెంచుతూ, చివరికి చంద్రుడి వైపు విసిరారు.",
   "Andhuke odiselalaa thippaaru. Prathi chuttuki kaastha kaastha eththu penchuthoo, chivariki chandrudi vaipu visiraaru.", [
-    P("Chandrayaan-3 Integrated Module"), F("satellite orbit", "Chandrayaan-3 Integrated Module", cue="చుట్టుకీ")])
+    P("Chandrayaan-3 Integrated Module"), F("satellite orbit", "The Earth from the Moon LROC192", cue="చుట్టుకీ")])
 I("passed", "2eng", "తర్వాత మూడు నిమిషాలు రెండు ఇంజన్లే. ఎనిమిది వందల యాభై మీటర్ల దగ్గర గాల్లో ఆగింది.".replace("గాల్లో ఆగింది", "అలా నిలబడింది"),
   "Tharvaatha moodu nimishaalu rendu enginele. Enimidhi vandhala yaabhai meterla dhaggara alaa nilabadindhi.", [
     S(LANDER + " hovering upright high over a wide plain of craters", "the lander stops in mid-descent",
@@ -611,20 +614,24 @@ I("clock", "sun", "అందుకే సూర్యుడు ఉదయిం�
       "glittering panel cells, a long shadow"), F("moon surface", "Moon south pole", cue="పగలు")])
 I("ramp", "rwatch", "ప్రజ్ఞాన్ నేరుగా భూమితో మాట్లాడలేదు. విక్రమ్‌కి చెప్తే, విక్రమ్ మనకి చెప్తుంది.",
   "Pragyan nerugaa bhoomitho maatlaadaledhu. Vikram ki chepthe, Vikram manaki chepthundhi.", [
-    P("Pragyan rover in-place turn after rolling out")])
+    S(ROVER + " facing the tall gold lander across a few metres of grey dust", "the rover talks only to the lander",
+      "small antennas on both, long black shadows, black sky")])
 I("rwatch", "c2link", "ఓడిపోయిన చంద్రయాన్ టూ గుర్తుందా? దాని ఆర్బిటర్ మాత్రం బతికే ఉంది. అదే ఇప్పుడు పైనుంచి తమ్ముడికి బ్యాకప్ లింక్!",
   "Odipoyina Chandrayaan two gurthundhaa? Dhaani orbiter maathram bathike undhi. Adhe ippudu painunchi thammudiki backup link!", [
     S("a box-shaped gold orbiter with one solar wing gliding over the Moon, a small lander glinting far below",
       "the old mission helps the new one", "solar wing, gold foil, a tiny glint on the surface")])
 I("23sp", "sun31", "ఒక్కో చోట ఇరవై నిమిషాల నుంచి మూడు గంటల దాకా. మొత్తం ముప్పై ఒక్క గంటల టెస్ట్.",
   "Okko chota iravai nimishaala nunchi moodu gantala dhaakaa. Motham muppai okka gantala test.", [
-    P("Pragyan rover")])
+    S(ROVER + " stopped with its nose close to a grey boulder", "a slow test, up to three hours at one spot",
+      "wheel tracks behind it, fine dust on gold foil, long shadow")])
 I("magma", "magma2", "అది చల్లారేటప్పుడు తేలికైన తెల్ల రాయి పైకి వచ్చి గడ్డకట్టింది. అదే ఇప్పుడు మనం చూసే తెల్ల చంద్రుడు.",
   "Adhi challaaretappudu thelikaina thella raayi paiki vachi gaddakattindhi. Adhe ippudu manam choose thella chandrudu.", [
-    F("moon", "Full moon"), P("Lunar anorthosite descartes highlands", cue="రాయి")])
+    F("moon", "Full moon"), S("the young Moon half covered by a pale solid crust over a glowing orange ocean of melted rock", "white rock floats up and hardens",
+      "cracks of orange light between pale plates, steam-free black space", cue="రాయి")])
 I("82", "1m", "ఇంకా వింత ఏంటంటే, ఒక్క మీటర్ పక్కకి జరిగితే ఇరవై మూడు డిగ్రీలు చల్లగా ఉంటుంది.",
   "Inkaa vintha entante, okka meter pakkaki jarigithe iravai moodu degreelu challagaa untundhi.", [
-    P("Vikram lander on lunar surface taken by Pragyan rover")])
+    S("a patch of grey Moon soil, one side in hard sunlight and one metre away in deep black shadow", "warm here, cold one step away",
+      "a sharp straight line between light and shadow, tiny stones, fine dust")])
 I("ice", "icemodel", "ఇది ఇంకా లెక్క మాత్రమే, ఎవరూ మంచుని చూడలేదు. కానీ వెతకాల్సిన చోటు తెలిసింది.",
   "Idhi inkaa lekka maathrame, evaroo manchuni choodaledhu. Kaani vethakaalsina chotu thelisindhi.", [
     P("Moon south pole Lunar Reconnaissance Orbiter")])
@@ -638,10 +645,10 @@ I("8try", "8cmp", "అంటే హైదరాబాద్‌లో నిల�
                [([78.4867, 17.385], [79.5941, 17.9689], 1.2)]))
 I("pm", "pm100", "దాంట్లో వంద కిలోలకి పైగా ఇంధనం మిగిలిపోయింది. వేస్ట్ చేయకుండా ఒక కొత్త ఎక్స్‌పెరిమెంట్ చేశారు.",
   "Dhaantlo vandha kilolaki paigaa indhanam migilipoyindhi. Waste cheyakundaa oka kottha experiment chesaaru.", [
-    F("satellite orbit", "Chandrayaan-3 Propulsion Module"), P("Chandrayaan-3 Integrated Module", cue="ఎక్స్‌పెరిమెంట్")])
+    F("satellite orbit", "The Earth from the Moon LROC192"), P("Chandrayaan-3 lander in clean-room 04", cue="ఎక్స్‌పెరిమెంట్")])
 I("pm100", "pmfly", "నాలుగు సార్లు చంద్రుడి పక్కనుంచి దూసుకెళ్ళి, నవంబర్‌లో భూమి దగ్గరికి చేరింది.",
   "Naalugu saarlu chandrudi pakkanunchi dhoosukelli, November lo bhoomi dhaggariki cherindhi.", [
-    F("earth from space", "Earth from Moon orbit"), S("a gold boxy spacecraft with one solar wing flying from the Moon towards a blue Earth",
+    F("earth from space", "The Earth from the Moon LROC192"), S("a gold boxy spacecraft with one solar wing flying from the Moon towards a blue Earth",
       "the carrier comes home", "blue Earth growing, solar wing glinting", cue="భూమి")])
 I("ch4", "arm", "అందుకే ఆ రోబో చేయి. తవ్వడం, మూత పెట్టడం, అందించడం... అన్నీ ఒకే మోటార్‌తో.",
   "Andhuke aa robo cheyi. Thavvadam, mootha pettadam, andhinchadam... anni oke motor tho.", [
