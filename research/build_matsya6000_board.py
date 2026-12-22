@@ -11,7 +11,7 @@ Real people are only named: no AI likeness (aquanauts are shown from behind, fac
 """
 import sys
 
-from board_dsl import Board, check, doc, geomap, split
+from board_dsl import Board, check, doc, geomap
 
 ORDER = int(sys.argv[1]) if len(sys.argv) > 1 else 4
 b = Board(avoid="sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, "
@@ -156,7 +156,7 @@ B("seen", "ఇక్కడ అసలు షాకింగ్ విషయం �
             ["explorers have seen less than 0.001% of the deep ocean seafloor"], "less than 0.001% of the deep ocean seafloor"), reveal=True)
 B("five", "పైగా ఇప్పటిదాకా లెక్కల్లో ఉన్న డైవ్స్‌లో, తొంభై ఏడు శాతం చేసింది అయిదు దేశాలే.",
   "Paigaa ippatidhaakaa lekkallo unna dives lo, thombhai edu saatham chesindhi ayidhu dhesaale.", 1, [
-    P("Alvin submerged"), P("Embarquement du Nautile", cue="దేశాలే")], callout="97%", callout_sub="అయిదు దేశాలే")
+    P("Alvin submersible"), P("Embarquement du Nautile", cue="దేశాలే")], callout="97%", callout_sub="అయిదు దేశాలే")
 B("fivew", "అమెరికా, జపాన్, న్యూజిలాండ్, ఫ్రాన్స్, జర్మనీ. ఆ లిస్ట్‌లో ఇండియా పేరు లేదు.",
   "America, Japan, New Zealand, France, Germany. Aa list lo India peru ledhu.", 1,
   scene=geomap([([-98.0, 39.0], "USA", 0.4), ([138.0, 36.0], "Japan", 1.1), ([172.0, -41.0], "New Zealand", 1.8), ([2.0, 47.0], "France", 2.6),
@@ -219,7 +219,7 @@ B("tq", "ఇప్పుడు మీరైతే ఇంకో సబ్‌మ�
 b.look(search="titanium sphere submersible", **SHOP)
 B("ball", "మరి మన గోళంలో తేడా ఏంటి? ముందు దాని ఆకారం చూడండి.", "Mari mana golamlo thedaa enti? Mundhu dhaani aakaaram choodandi.", 3, [
     S(BALL + " hanging from a yellow crane", "the sphere hangs in the hall", "crane chains, brushed metal, tiny reflections"),
-    P("Bathyscaphe Trieste sphere", cue="ఆకారం")])
+    P("Bathyscaphe Trieste", cue="ఆకారం")])
 B("egg", "కోడిగుడ్డుని అరచేతిలో పెట్టి గట్టిగా నొక్కండి. అంత తేలిగ్గా పగలదు. గుండ్రటి ఆకారం బరువుని అన్ని వైపులా పంచేస్తుంది.",
   "Kodiguddu ni arachethilo petti gattigaa nokkandi. Antha theliggaa pagaladhu. Gundrati aakaaram baruvuni anni vaipulaa panchesthundhi.", 3, [
     S("an Indian hand squeezing a whole white egg inside a closed fist without breaking it", "the egg does not break", "knuckles tight, smooth white shell",
@@ -235,7 +235,7 @@ B("phone", "అంటే మీ ఫోన్ వెడల్పు అంత మ
       "raw silver edge, machining lines", "macro close-up, 100 mm lens", label="80 MM", people="only an Indian person's hand visible")])
 B("who", "ఈ గోళాన్ని చేసింది ఎవరో తెలుసా? మనల్ని చంద్రుడికి తీసుకెళ్ళిన ఇస్రో!",
   "Ee golaanni chesindhi evaro thelusaa? Manalni chandrudiki theesukellina ISRO!", 3, [
-    P("Vikram Sarabhai Space Centre"), F("rocket launch", "ISRO LVM3 rocket launch", cue="ఇస్రో")], reveal=True)
+    P("LVM3 M4 Chandrayaan-3"), F("rocket launch", "ISRO LVM3 rocket launch", cue="ఇస్రో")], reveal=True)
 B("weld", "కానీ ఒక సమస్య. రెండు అర్ధ గోళాల్ని కలపాలి. అంత మందం లోహాన్ని దేశంలో ఎవరూ అతికించలేదు.",
   "Kaani oka samasya. Rendu ardha golaalni kalapaali. Antha mandham lohaanni dhesamlo evaroo athikinchaledhu.", 3, [
     S("two heavy grey titanium half-spheres facing each other on a machine, a thin gap between them", "two halves waiting to be one",
@@ -267,7 +267,7 @@ B("720", "ఇప్పుడు టైటాన్ పాఠం గుర్త�
             ["the personnel sphere spherical pressure hull is tested to bear 720 bars of pressure, which is 1.2 times more than the pressure expected at "
              "6000 meters."], "tested to bear 720 bars of pressure"))
 B("cert", "పగల్లేదు. అదీ అసలు తేడా.".replace("పగల్లేదు. అదీ అసలు తేడా.", "గోళం తట్టుకుంది. టైటాన్‌కి, మత్స్యకి అదీ అసలు తేడా."),
-  "Golam thattukundhi. Titan ki, Matsya ki adhee asalu thedaa.", 3, scene=split("Titan submersible", "TITAN", "Samudrayaan Diagram", "MATSYA 6000"))
+  "Golam thattukundhi. Titan ki, Matsya ki adhee asalu thedaa.", 3, scene=check("TITAN vs MATSYA", ("Titan: carbon fibre tube", False, 0.5), ("Matsya: titanium sphere", True, 2.4)))
 
 # ================================================================ 4 INSIDE + TWO INDIANS
 b.look(search="submersible inside cabin", **IN)
@@ -321,7 +321,7 @@ B("hours", "దిగడానికే దాదాపు రెండున్
       "a thin mat, elbows, blue screen light")])
 B("lie", "ఆ ఫ్రెంచ్ గోళంలో కూర్చునేది ఒక్కరే. మిగతా ఇద్దరూ పడుకునే ఉండాలి. మన మత్స్యలో ముగ్గురూ కూర్చోవచ్చు.",
   "Aa French golamlo koorchunedhi okkare. Migathaa iddharoo padukune undaali. Mana Matsya lo mugguroo koorchovachu.", 4,
-  scene=split("Nautile submersible", "NAUTILE: 1 SEAT", "Samudrayaan Diagram", "MATSYA: 3 SEATS"))
+  scene=check("WHO GETS TO SIT?", ("Nautile: 1 sits, 2 lie down", False, 0.8), ("Matsya: all 3 sit", True, 4.6)))
 B("flag", "ఆ లోతులో, రోబో చేతితో మన వాళ్ళు జెండా కూడా పెట్టారు.", "Aa lothulo, robo chethitho mana vaallu jendaa kooda pettaaru.", 4, [
     S("a metal robot arm placing a small saffron, white and green Indian flag into pale deep-sea mud", "the tricolour on the seabed",
       "a small stiff tricolour flag with the blue wheel, steel claw, pale mud", clip=(
@@ -341,7 +341,7 @@ B("potato", "సముద్రం అడుగున నల్లటి బం�
       "rough black lumps, pale mud, darkness beyond", "low angle, 24 mm lens", label="NODULES")])
 B("metal", "వాటి లోపల నికెల్, రాగి, కోబాల్ట్, మాంగనీస్ ఉన్నాయి. మీ ఫోన్ బ్యాటరీకి, ఎలక్ట్రిక్ కార్‌కి కావాల్సినవి ఇవే.",
   "Vaati lopala nickel, raagi, cobalt, manganese unnaayi. Mee phone battery ki, electric car ki kaavaalsinavi ive.", 5, [
-    P("Manganese-nodule cut section"), S("a cut black nodule beside an opened phone battery and a coil of copper on dark cloth", "metals of modern life",
+    P("Manganese-nodule"), S("a cut black nodule beside an opened phone battery and a coil of copper on dark cloth", "metals of modern life",
                                         "growth rings, shining copper, battery foil", setting="a dark display table", weather="still air",
                                         light="one soft spotlight", cue="ఫోన్")])
 B("tooth", "ఇవి ఎలా పుడతాయో తెలిస్తే నోరెళ్లబెట్టాల్సిందే. ఒక షార్క్ పన్ను రాలి కింద పడుతుంది.",
@@ -402,22 +402,22 @@ B("vent", "ఆ జీవుల కథ ఇంకా వింత. నైన్ట
   "Aa jeevula katha inkaa vintha. Nineteen seventy seven dhaakaa ee cheekatlo intha praanam untundhani evaroo anukoledhu.", 6, [
     P("Alvin submersible")])
 B("smoke", "అప్పుడు కనిపించాయి, సముద్రం అడుగున నల్లటి పొగ గొట్టాలు!", "Appudu kanipinchaayi, samudhram aduguna nallati poga gottaalu!", 6, [
-    P("Expl1373 NOAA Photo Library black smoker"), F("hydrothermal vent", "Black smoker hydrothermal vent", cue="నల్లటి")], reveal=True)
+    P("Expl1373 NOAA Photo Library black smoker"), F("hydrothermal vent", "MARUM Schwarzer Raucher", cue="నల్లటి")], reveal=True)
 B("350", "ఆ నీళ్ళ వేడి మూడు వందల డెబ్బై డిగ్రీలు దాటుతుంది. మన వంటింట్లో నీళ్ళు వందకే మరుగుతాయి.",
   "Aa neella vedi moodu vandhala debbai degreelu dhaatuthundhi. Mana vantintlo neellu vandhake maruguthaayi.", 6, [
     S("a tall rocky chimney on the seabed pouring thick black fluid upward in lamp light", "a chimney of black water", "crusted rock, black billowing fluid, shimmer",
       label="370°C")], callout="370°C")
 B("noboil", "మరి ఇక్కడ మరగవా? మరగవు. పైనున్న బరువు నీళ్ళని ఆవిరి కానివ్వదు.", "Mari ikkada maragavaa? Maragavu. Painunna baruvu neellani aaviri kaanivvadhu.", 6, [
-    P("Brothers blacksmoker")])
+    P("MARUM Schwarzer Raucher")])
 B("life", "ఆ గొట్టాల చుట్టూ వందల కొత్త జీవులు. సూర్యుడు లేకుండా, విషం లాంటి రసాయనాల మీద బతుకుతున్నాయి!",
   "Aa gottaala chuttoo vandhala kottha jeevulu. Sooryudu lekundaa, visham laanti rasaayanaala meedha brathukuthunnaayi!", 6, 
   scene=doc("Deep Sea Hydrothermal Vents", "National Geographic Education: " + NATGEO, "LIFE WITHOUT THE SUN",
             ["They also realized that an entirely unique ecosystem, including hundreds of new species, existed around the vents.",
              "Despite the extreme temperatures and pressures, toxic minerals, and lack of sunlight that characterized the deep-sea vent ecosystem, the "
-             "species living there were thriving."], "including hundreds of new species"), search="tube worms hydrothermal vent")
+             "species living there were thriving."], "including hundreds of new species"), search="MARUM Schwarzer Raucher")
 B("bactq", "సూర్యుడు అక్కర్లేని ప్రాణం. అంటే ప్రాణం మొదలైంది ఇలాంటి చోటేనా? సైంటిస్ట్స్ ఇంకా వెతుకుతున్నారు.",
   "Sooryudu akkarleni praanam. Ante praanam modhalaindhi ilaanti chotenaa? Scientists inkaa vethukuthunnaaru.", 6, [
-    F("deep sea", "hydrothermal vent life")])
+    F("deep sea", "MARUM Schwarzer Raucher")])
 B("trieste", "ఇంత లోతుకి మనిషి వెళ్ళడం కొత్త కాదు. నైన్టీన్ సిక్స్టీలో ఇద్దరు, భూమ్మీద అన్నిటికంటే లోతైన చోటుకి వెళ్ళొచ్చారు.",
   "Intha lothuki manishi velladam kottha kaadhu. Nineteen sixty lo iddharu, bhoommeedha annitikante lothaina chotuki vellochaaru.", 6, [
     P("Bathyscaphe Trieste"), P("Bathyscaphe Trieste hoisted", cue="ఇద్దరు")])
@@ -444,7 +444,7 @@ B("answer", "మరి అందులో మనుషులు ఎందుక�
     S("three empty seats inside a metal ball, a checklist clipped beside each one", "the seats wait for proof", "checklists, straps, a round window",
       **{**IN, "people": NOBODY})])
 B("answer2", "ముందు మెషిన్ నిరూపించుకోవాలి. ఆ తర్వాతే మనిషి.", "Mundhu machine niroopinchukovaali. Aa tharvaathe manishi.", 6, [
-    P("Samudrayaan Diagram")])
+    S(SUB + " strapped on a ship deck at dawn, ready for its next dive", "the machine goes first", "dew on orange paint, chains, a pale sky", **SEA)])
 B("open", "ఒక్క ప్రశ్న మిగిలింది. ఎవరూ చూడని ఆ తొంభై తొమ్మిది శాతం చీకట్లో... ఇంకా ఏం దాగి ఉంది?",
   "Okka prashna migilindhi. Evaroo choodani aa thombhai thommidhi saatham cheekatlo... inkaa em dhaagi undhi?", 6, [
     S("a lone lamp beam ending in darkness where a huge vague shape could be a hill", "something beyond the light", "pale mud, the edge of the beam, black",
@@ -507,7 +507,7 @@ I("refuse", "secret", "ఎందుకంటే ఈ టెక్నాలజీ 
       setting="a dark meeting room table", light="one low lamp")])
 I("hours", "arm", "కింద ఖాళీగా కూర్చోలేదు. రోబో చేతితో అడుగున ఉన్న మట్టి, రాళ్ళు ఏరారు.", "Kindha khaaleegaa koorcholedhu. Robo chethitho aduguna unna matti, raallu eraaru.", [
     S("a steel robot arm picking a small rock from pale seabed mud into a basket", "samples from the bottom", "steel claw, wire basket, mud puff"),
-    P("Alvin submersible manipulator arm", cue="రాళ్ళు")])
+    P("Alvin submersible", cue="రాళ్ళు")])
 I("potato", "depthn", "ఇవి ఎక్కువగా దొరికేది నాలుగు నుంచి ఆరు వేల మీటర్ల లోతులో. మత్స్యని ఆరు వేలకి తయారు చేసింది ఇందుకే అర్థమవుతోందా?".replace("మత్స్యని ఆరు వేలకి తయారు చేసింది ఇందుకే అర్థమవుతోందా?", "మత్స్య వెళ్ళాల్సిన లోతు కూడా సరిగ్గా అదే!"),
   "Ivi ekkuvagaa dhorikedhi naalugu nunchi aaru vela meterla lothulo. Matsya vellaalsina lothu kooda sariggaa adhe!", [P("Manganese-nodule")])
 I("tooth", "tooth2", "కొన్నిసార్లు చిన్న గవ్వ ముక్క, లేదా ఒక రాతి ముక్క. అక్కడి నుంచి కథ మొదలవుతుంది.",
@@ -519,7 +519,7 @@ I("noboil", "bact", "అక్కడ వంట చేసేది బ్యా�
     S("a mat of white threads covering warm black rock beside a vent, shimmering water", "bacteria making food from poison", "white filaments, black rock",
       "macro close-up, 100 mm lens")])
 I("trieste", "trieste2", "వాళ్ళు కూడా ఇలాంటి లోహపు గోళంలోనే కూర్చున్నారు. దిగడానికి గంటలు పట్టింది, కానీ తిరిగొచ్చారు.",
-  "Vaallu kooda ilaanti lohapu golamlone koorchunnaaru. Dhigadaaniki gantalu pattindhi, kaani thirigochaaru.", [P("Bathyscaphe Trieste sphere")])
+  "Vaallu kooda ilaanti lohapu golamlone koorchunnaaru. Dhigadaaniki gantalu pattindhi, kaani thirigochaaru.", [P("Bathyscaphe Trieste")])
 I("12x", "team", "చెన్నైలో ఆ టీమ్ ఇప్పుడు ఆ దారిలోనే ఉంది. కరెంట్, బ్యాటరీ, ఆక్సిజన్, ఒక్కోటీ మళ్ళీ మళ్ళీ చెక్ చేస్తోంది.",
   "Chennai lo aa team ippudu aa dhaarilone undhi. Current, battery, oxygen, okkotee malli malli check chesthondhi.", [
     S("engineers around an opened white and orange submersible under work lights at night", "checking everything again", "open panels, coloured cables, laptops", **SHOP),
@@ -531,7 +531,7 @@ I("tboom", "tinst", "అయిదుగురూ ఆ క్షణంలోనే
       light="five small candle flames and a fading blue sky"), F("ocean waves", "North Atlantic ocean", cue="టైమ్")])
 I("egg", "tube", "నైన్టీన్ సిక్స్టీలో లోతుకి వెళ్ళిన ట్రియెస్ట్ కూడా గోళమే. టైటాన్ మాత్రం ఒక పొడవాటి గొట్టంలా ఉండేది.",
   "Nineteen sixty lo lothuki vellina Trieste kooda golame. Titan maathram oka podavaati gottamlaa undedhi.", [
-    P("Bathyscaphe Trieste sphere"), P("Titan submersible", cue="గొట్టంలా")])
+    P("Bathyscaphe Trieste"), P("Titan submersible", cue="గొట్టంలా")])
 I("tg", "delhi", "ఢిల్లీ లాంటి నగరాలు యాభై దాకా అందులో పడతాయి. అంత చోటు, అంత లోతులో!", "Delhi laanti nagaraalu yaabhai dhaakaa andhulo padathaayi. Antha chotu, antha lothulo!", [
     S("a lamp beam crossing an endless pale seabed plain dotted with black lumps", "a plain with no end", "black lumps, soft hills of mud", "very wide shot, 24 mm lens")])
 I("flag", "flag2", "చుట్టూ చీకటి, చలి, బరువు. మధ్యలో మన మూడు రంగులు.", "Chuttoo cheekati, chali, baruvu. Madhyalo mana moodu rangulu.", [

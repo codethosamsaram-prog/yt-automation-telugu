@@ -38,6 +38,9 @@ CACHE = ROOT / "cache" / "archive"
 UA = {"User-Agent": settings.USER_AGENT}
 MIN_W, MIN_H = 1100, 600
 OK_LICENSES = ("public domain", "pd", "cc0", "cc by", "cc-by", "no restrictions", "by", "by-sa")
+# ISRO's own photos on Commons are GODL-India (free reuse with credit, commercial too) and mostly WebP. Both were dropped, so
+# "Vikram lander" returned other Moon pictures (2026-12-22). Only for ISRO searches: elsewhere it would shift boards' `pick`s.
+ISRO_QUERY = re.compile(r"chandrayaan|vikram lander|pragyan|lvm3|gslv|pslv|isro|aditya-l1|gaganyaan|samudrayaan|sriharikota", re.I)
 
 
 def _get(url: str, **kw) -> requests.Response:
@@ -103,9 +106,10 @@ def wikimedia(query: str, n: int) -> list[dict]:
         meta = ii.get("extmetadata", {})
         lic = _clean(meta.get("LicenseShortName", {}).get("value", ""))
         low = lic.lower()
-        if ii.get("mime") not in ("image/jpeg", "image/png"):
+        isro = bool(ISRO_QUERY.search(query))
+        if ii.get("mime") not in ("image/jpeg", "image/png") and not (isro and ii.get("mime") == "image/webp"):
             continue
-        if not any(low.startswith(ok) for ok in OK_LICENSES[:5]) or "nc" in low.replace(" ", "-").split("-") \
+        if not (any(low.startswith(ok) for ok in OK_LICENSES[:5]) or (isro and low.startswith("godl"))) or "nc" in low.replace(" ", "-").split("-") \
                 or "nd" in low.replace(" ", "-").split("-"):
             continue
         full = ii.get("thumburl") or ii["url"]

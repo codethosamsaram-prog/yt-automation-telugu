@@ -96,10 +96,10 @@ B("luna", "నాలుగేళ్ల తర్వాత మళ్ళీ బయ
             ["During its descent, Luna 25 experienced an anomaly that caused it to impact the surface of the Moon on Aug. 19.",
              "The new crater is about 10 meters in diameter."],
             "During its descent, Luna 25 experienced an anomaly that caused it to impact the surface of the Moon on Aug. 19.",
-            style="news", outlet="NASA", date="31 Aug 2023"), search="Luna 25 crater")
+            style="news", outlet="NASA", date="31 Aug 2023"), search="Full moon")
 B("howwe", "అంత అనుభవం ఉన్న రష్యానే ఫెయిలైంది. మరి మనం ఎలా దిగాం?",
   "Antha anubhavam unna Russia ne fail ayindhi. Mari manam elaa dhigaam?", 0, [
-    P("Luna-25 impact crater"), S(LANDER + " standing safely on the Moon", "the lander that made it",
+    S("a fresh small crater on the grey Moon with torn silver metal scraps around it", "what is left of Luna 25", "scattered foil and struts, streaks of dark dust, long shadows"), S(LANDER + " standing safely on the Moon", "the lander that made it",
                                 "dust settled around four feet, a long black shadow, hills behind", cue="మనం")])
 B("failplan", "దీని వెనక ఒక వింత ప్లాన్ ఉంది. గెలవడం ఎలా అని కాదు, మనం ఎన్ని రకాలుగా ఓడిపోవచ్చు అని వేసిన ప్లాన్.",
   "Dheeni venaka oka vintha plan undhi. Gelavadam elaa ani kaadhu, manam enni rakaalugaa odipovachu ani vesina plan.", 0, [
@@ -151,7 +151,7 @@ B("pixel", "ఆయనకి దొరికింది ఒకే ఒక్క �
             "Shanmuga Subramanian contacted the LRO project with a positive identification of debris."),
   search="Chandrayaan-2 Vikram lander Impact", reveal=True)
 B("nasaok", "నాసా కూడా చెక్ చేసి, అవును ఇదే అని తేల్చి చెప్పింది.",
-  "NASA kooda check chesi, avunu idhe ani thelchi cheppindhi.", 1, [P("Vikram lander impact")])
+  "NASA kooda check chesi, avunu idhe ani thelchi cheppindhi.", 1, [P("Lunar Reconnaissance Orbiter")])
 B("engines", "ఇప్పుడు అసలు కారణం. కిందికి దిగేటప్పుడు ఇంజన్లు అనుకున్నదాని కంటే కాస్త ఎక్కువ బలం ఇచ్చాయి.",
   "Ippudu asalu kaaranam. Kindhiki dhigetappudu enginelu anukunnadhaani kante kaastha ekkuva balam ichaayi.", 1, [
     S("the underside of a gold-foil lunar lander with its engine nozzles glowing faint orange", "the engines push a little too hard",
@@ -222,7 +222,7 @@ B("tests", "హెలికాప్టర్‌కి కట్టి ఎగర
 b.look(search="Lunar anorthosite", **FIELD)
 B("soilq", "సరే, కానీ చంద్రుడి మట్టి మీద టెస్ట్ చేయాలి కదా. ఆ మట్టి ఎక్కడి నుంచి తేవాలి?",
   "Sare, kaani chandrudi matti meedha test cheyaali kadhaa. Aa matti ekkadi nunchi thevaali?", 2, [
-    P("Lunar Ferroan Anorthosite 60025")])
+    P("Lunar anorthosite descartes highlands")])
 B("price", "అమెరికా నుంచి కొంటే కిలోకి దాదాపు పదివేల రూపాయలు. కావాల్సింది అరవై, డెబ్బై టన్నులు!",
   "America nunchi konte kilo ki dhaadhaapu padhivela roopaayalu. Kaavaalsindhi aravai, debbai tonnulu!", 2, [
     S("a glass jar of fine grey simulated Moon dust on a weighing scale beside bundles of rupee notes", "Moon dust at a shocking price",
@@ -264,7 +264,7 @@ B("lunaagain", "ఇంతలో ఆగస్టు పంతొమ్మిద�
           "silence, then one deep bass hit"))])
 B("400km", "దిగాల్సిన చోటుకి నాలుగు వందల కిలోమీటర్ల ముందే పడింది. పది మీటర్ల గొయ్యి మిగిలింది.",
   "Dhigaalsina chotuki naalugu vandhala kilometerla mundhe padindhi. Padhi meterla goyyi migilindhi.", 3, [
-    P("Luna 25 Impact Site")])
+    S("a ten-metre-wide fresh crater seen from above on the grey Moon with torn silver metal scraps around it", "what is left of Luna 25", "scattered foil and struts, streaks of dark dust, long shadows")])
 B("lunaT", "లెక్క తప్పింది. ఇక ప్రపంచం మొత్తం మన వైపే చూస్తోంది.",
   "Lekka thappindhi. Ika prapancham motham mana vaipe choosthondhi.", 3, [
     S("crowds in an Indian city square at dusk watching a huge outdoor screen that shows the Moon", "a whole country watches",
@@ -364,10 +364,10 @@ B("sulph2", "పైనుంచి తిరిగే శాటిలైట్�
       "a pin-sharp white spark, glowing dust", cue="నేల")])
 B("23sp", "తర్వాత ఇరవై మూడు చోట్ల మట్టిని పరీక్షించింది. వింత ఏంటంటే, అన్ని చోట్లా దొరికింది దాదాపు ఒకే రకం రాయి.",
   "Tharvaatha iravai moodu chotla mattini pareekshinchindhi. Vintha entante, anni chotlaa dhorikindhi dhaadhaapu oke rakam raayi.", 4, [
-    P("Pragyan rover deployed on the moon")], callout="23", callout_sub="మట్టి పరీక్షలు")
+    P("Pragyan rover")], callout="23", callout_sub="మట్టి పరీక్షలు")
 B("samerock", "ఆ రాయి ఏంటో గుర్తుపట్టారా? అనార్థోసైట్. నమ్మలేకపోతున్నారా? నామక్కల్ ఊళ్ళో మనం చూసిన అదే రాయి కుటుంబం.",
   "Aa raayi ento gurthupattaaraa? Anorthosite. Nammalekapothunnaaraa? Namakkal oollo manam choosina adhe raayi kutumbam.", 4,
-  scene=split("Lunar Ferroan Anorthosite", "MOON ROCK", "Anorthosite rock", "EARTH ROCK"))
+  scene=split("Lunar anorthosite descartes highlands", "MOON ROCK", "Anorthosite rock", "EARTH ROCK"))
 B("float", "ఈ రాయి తేలికది. కరిగిన లావా మీద మీగడలా పైకి తేలుతుంది.",
   "Ee raayi thelikadhi. Karigina lava meedha meegadalaa paiki theluthundhi.", 4, [
     S("pale crystals floating up through glowing orange molten rock and gathering as a white crust", "light crystals rise like cream",
@@ -445,7 +445,7 @@ B("noreply", "ఇస్రో పిలిచింది. మళ్ళీ ప�
       setting="an Indian deep space antenna station near Bengaluru, scrubland", weather="cool misty dawn", light="blue dawn light")])
 B("isitover", "అందరూ ఇక కథ అయిపోయిందనుకున్నారు. కానీ ఇది ఇక్కడితో ఆగలేదు.",
   "Andharoo ika katha ayipoyindhanukunnaaru. Kaani idhi ikkaditho aagaledhu.", 5, [
-    P("Vikram lander on lunar surface taken by Pragyan rover navcam")])
+    P("Vikram lander on lunar surface taken by Pragyan rover")])
 B("lra", "విక్రమ్ పైన ఒక చిన్న వస్తువు ఉంది. అయిదు సెంటీమీటర్లే, ఒక బిస్కెట్ అంత.",
   "Vikram paina oka chinna vasthuvu undhi. Ayidhu centimeterle, oka biscuit antha.", 5, [
     S("a tiny dome-shaped aluminium device with eight small glass prisms fixed on gold foil", "the biscuit-sized mirror",
@@ -487,7 +487,7 @@ B("both", "ఎగరడం ఒకటి, తిరిగి రావడం మ�
 b.look(search="Chandrayaan-3 lander clean room", **HALL)
 B("puzzle", "ఇప్పుడు ముక్కలన్నీ కలపండి. దిగాం, లేచాం, తిరిగొచ్చాం. తర్వాత ఏంటి?",
   "Ippudu mukkalanni kalapandi. Dhigaam, lechaam, thirigochaam. Tharvaatha enti?", 6, [
-    P("Chandrayaan-3 Elements")])
+    P("LVM3 M4 Chandrayaan-3")])
 B("ch4", "చంద్రయాన్ ఫోర్. చంద్రుడి మట్టిని తవ్వి, డబ్బాలో పెట్టి, భూమికి తేవాలి.",
   "Chandrayaan four. Chandrudi mattini thavvi, dabbaalo petti, bhoomiki thevaali.", 6, [
     S("a robotic arm on a gold-foil lander scooping grey lunar soil into a small steel container", "digging up the Moon",
@@ -507,7 +507,8 @@ B("2040", "అసలు టార్గెట్ ఇంకా పెద్దద
       "sharp ridges of a boot sole, long shadow", label="2040", **VAC)], reveal=True)
 B("cost", "మంత్రి చెప్పిన లెక్క ప్రకారం, రష్యా మిషన్ ఖర్చు పదహారు వేల కోట్లు. మనది దాదాపు ఆరు వందల కోట్లు.",
   "Manthri cheppina lekka prakaaram, Russia mission kharchu padhahaaru vela kotlu. Manadhi dhaadhaapu aaru vandhala kotlu.", 6,
-  scene=split("Luna 25", "Rs 16,000 CR", "Chandrayaan-3 lander", "Rs 600 CR"))
+  scene=check("THE MINISTER'S FIGURES", ("Russia: Rs 16,000 crore", False, 1.2), ("India: about Rs 600 crore", True, 4.4)),
+  search="Chandrayaan-3 lander")
 B("answer", "మరి మనం ఎలా దిగాం? డబ్బుతో కాదు. ఓటమిని దాచకుండా, దాన్నే పాఠంగా మార్చుకుని.",
   "Mari manam elaa dhigaam? Dabbutho kaadhu. Otamini dhaachakundaa, dhaanne paatamgaa maarchukuni.", 6, [
     S("an engineer's hand placing a small burnt piece of gold foil beside a new lander model", "the lesson kept on the desk",
@@ -559,7 +560,7 @@ I("area", "3900", "ఆ స్థలాన్ని మూడు వేల తొ
       "thin light lines, green and red squares, craters", "top-down aerial view, 50 mm lens")], callout="3,900", callout_sub="గళ్ళు")
 I("ldv", "alt2", "ఎత్తు కొలవడానికి ఒకటి కాదు, రెండు యంత్రాలు. ఒకటి లేజర్, ఇంకోటి మైక్రోవేవ్.",
   "Eththu kolavadaaniki okati kaadhu, rendu yanthraalu. Okati laser, inkoti microwave.", [
-    P("Chandrayaan-3 Lander Module Views")])
+    P("Chandrayaan-3 lander in clean-room")])
 I("alt2", "japan", "ఇది ఎంత ముఖ్యమో జపాన్ ల్యాండర్‌ని అడగండి. అదే ఏడాది ఏప్రిల్‌లో దానికి చుక్కలు కనిపించాయి.",
   "Idhi entha mukhyamo Japan lander ni adagandi. Adhe edaadhi April lo dhaaniki chukkalu kanipinchaayi.", [
     S("a small white private lunar lander crossing over the sharp rim of a huge deep crater", "the ground suddenly drops away",
@@ -575,13 +576,13 @@ I("japan2", "japan3", "నేల దగ్గరే ఉందనుకుని 
     S("a small white lunar lander hanging high above a crater floor, its engines going dark", "the fuel runs out",
       "engine glow fading, the crater floor far below")])
 I("50t", "ready", "ఇలా నాలుగేళ్లు. ఒక్క ల్యాండింగ్ కోసం వెయ్యి రకాల ఓటముల్ని ముందే చూసేశారు.".replace("వెయ్యి రకాల ఓటముల్ని", "ఎన్నో రకాల ఓటముల్ని"),
-  "Ilaa naalugellu. Okka landing kosam enno rakaala otamulni mundhe choosesaaru.", [P("Chandrayaan-3 Integrated Module Views")])
+  "Ilaa naalugellu. Okka landing kosam enno rakaala otamulni mundhe choosesaaru.", [P("Chandrayaan-3 Integrated Module going through Dynamic Testing")])
 I("launch", "slingq", "మన రాకెట్ చిన్నది. నేరుగా చంద్రుడి దాకా విసిరేంత బలం దానికి లేదు.",
   "Mana rocket chinnadhi. Nerugaa chandrudi dhaakaa visirentha balam dhaaniki ledhu.", [
     F("rocket launch", "LVM3 M4 Chandrayaan-3 Launch vehicle at the Second Launch Pad")])
 I("slingq", "sling", "అందుకే ఒడిసెలలా తిప్పారు. ప్రతి చుట్టుకీ కాస్త కాస్త ఎత్తు పెంచుతూ, చివరికి చంద్రుడి వైపు విసిరారు.",
   "Andhuke odiselalaa thippaaru. Prathi chuttuki kaastha kaastha eththu penchuthoo, chivariki chandrudi vaipu visiraaru.", [
-    P("Chandrayaan-3 Mission Profile"), F("satellite orbit", "Chandrayaan-3 Integrated Module", cue="చుట్టుకీ")])
+    P("Chandrayaan-3 Integrated Module"), F("satellite orbit", "Chandrayaan-3 Integrated Module", cue="చుట్టుకీ")])
 I("passed", "2eng", "తర్వాత మూడు నిమిషాలు రెండు ఇంజన్లే. ఎనిమిది వందల యాభై మీటర్ల దగ్గర గాల్లో ఆగింది.".replace("గాల్లో ఆగింది", "అలా నిలబడింది"),
   "Tharvaatha moodu nimishaalu rendu enginele. Enimidhi vandhala yaabhai meterla dhaggara alaa nilabadindhi.", [
     S(LANDER + " hovering upright high over a wide plain of craters", "the lander stops in mid-descent",
@@ -610,14 +611,14 @@ I("clock", "sun", "అందుకే సూర్యుడు ఉదయిం�
       "glittering panel cells, a long shadow"), F("moon surface", "Moon south pole", cue="పగలు")])
 I("ramp", "rwatch", "ప్రజ్ఞాన్ నేరుగా భూమితో మాట్లాడలేదు. విక్రమ్‌కి చెప్తే, విక్రమ్ మనకి చెప్తుంది.",
   "Pragyan nerugaa bhoomitho maatlaadaledhu. Vikram ki chepthe, Vikram manaki chepthundhi.", [
-    P("Chandrayaan-3 Rover Views")])
+    P("Pragyan rover in-place turn after rolling out")])
 I("rwatch", "c2link", "ఓడిపోయిన చంద్రయాన్ టూ గుర్తుందా? దాని ఆర్బిటర్ మాత్రం బతికే ఉంది. అదే ఇప్పుడు పైనుంచి తమ్ముడికి బ్యాకప్ లింక్!",
   "Odipoyina Chandrayaan two gurthundhaa? Dhaani orbiter maathram bathike undhi. Adhe ippudu painunchi thammudiki backup link!", [
     S("a box-shaped gold orbiter with one solar wing gliding over the Moon, a small lander glinting far below",
       "the old mission helps the new one", "solar wing, gold foil, a tiny glint on the surface")])
 I("23sp", "sun31", "ఒక్కో చోట ఇరవై నిమిషాల నుంచి మూడు గంటల దాకా. మొత్తం ముప్పై ఒక్క గంటల టెస్ట్.",
   "Okko chota iravai nimishaala nunchi moodu gantala dhaakaa. Motham muppai okka gantala test.", [
-    P("4 meter crater encountered by Pragyan rover")])
+    P("Pragyan rover")])
 I("magma", "magma2", "అది చల్లారేటప్పుడు తేలికైన తెల్ల రాయి పైకి వచ్చి గడ్డకట్టింది. అదే ఇప్పుడు మనం చూసే తెల్ల చంద్రుడు.",
   "Adhi challaaretappudu thelikaina thella raayi paiki vachi gaddakattindhi. Adhe ippudu manam choose thella chandrudu.", [
     F("moon", "Full moon"), P("Lunar anorthosite descartes highlands", cue="రాయి")])
@@ -637,7 +638,7 @@ I("8try", "8cmp", "అంటే హైదరాబాద్‌లో నిల�
                [([78.4867, 17.385], [79.5941, 17.9689], 1.2)]))
 I("pm", "pm100", "దాంట్లో వంద కిలోలకి పైగా ఇంధనం మిగిలిపోయింది. వేస్ట్ చేయకుండా ఒక కొత్త ఎక్స్‌పెరిమెంట్ చేశారు.",
   "Dhaantlo vandha kilolaki paigaa indhanam migilipoyindhi. Waste cheyakundaa oka kottha experiment chesaaru.", [
-    F("satellite orbit", "Chandrayaan-3 Propulsion Module"), P("Chandrayaan-3 Propulsion Module Views", cue="ఎక్స్‌పెరిమెంట్")])
+    F("satellite orbit", "Chandrayaan-3 Propulsion Module"), P("Chandrayaan-3 Integrated Module", cue="ఎక్స్‌పెరిమెంట్")])
 I("pm100", "pmfly", "నాలుగు సార్లు చంద్రుడి పక్కనుంచి దూసుకెళ్ళి, నవంబర్‌లో భూమి దగ్గరికి చేరింది.",
   "Naalugu saarlu chandrudi pakkanunchi dhoosukelli, November lo bhoomi dhaggariki cherindhi.", [
     F("earth from space", "Earth from Moon orbit"), S("a gold boxy spacecraft with one solar wing flying from the Moon towards a blue Earth",
@@ -648,7 +649,8 @@ I("ch4", "arm", "అందుకే ఆ రోబో చేయి. తవ్వ�
       "silver joints, white silica beads, a steel lid", **HALL)])
 I("2040", "boy", "ఆ ఇండియన్ ఇప్పుడు ఏ స్కూల్లోనో, ఏ బెంచీ మీదో కూర్చుని ఉండొచ్చు.",
   "Aa Indian ippudu e school lono, e benchee meedho koorchuni undochu.", [
-    F("india school children", "Indian village school children")])
+    S("a small Indian girl in a school uniform drawing a rocket on a slate at a wooden bench", "the one who may walk there", "chalk dust, a steel lunch box, plaits with ribbons",
+      people="one Indian schoolgirl about ten, seen from behind", setting="a simple village school classroom in Andhra", weather="warm morning", light="soft window light")])
 I("answer", "answer2", "గెలుపు గురించి కాదు, తప్పుల గురించి ఆలోచించిన వాళ్ళే చంద్రుడిని గెలిచారు.",
   "Gelupu gurinchi kaadhu, thappula gurinchi aalochinchina vaalle chandrudini gelichaaru.", [P("Chandrayaan-3, LVM3 M4 lifting off")])
 b.add("slingq", P("Chandrayaan-3, LVM3 M4 lifting off"))
@@ -657,7 +659,7 @@ b.add("23", P("Chandrayaan-3 Lander"))
 b.add("sleep", P("Moon south pole"))
 b.add("legs", P("Chandrayaan-3 lander in clean-room"))
 b.add("isitover", F("stars night sky", "Full moon"))
-b.add("lunaT", F("india crowd city", "Indian crowd street evening"))
+b.add("lunaT", F("india crowd city", "Crowd of people on Bandra station platforms"))
 b.add("cheer", F("fireworks india", "Diwali fireworks India"))
 b.add("noreply", F("moon", "Full moon"))
 
@@ -758,8 +760,8 @@ b.write("chandrayaan3", {
                  "sky at the centre, low rounded hills, empty black sky at the upper right, low camera, deep focus",
         "big": [["CHANDRAYAAN", "white"], [" 3", "yellow"]], "label": "రష్యా FAIL! మనం ఎలా దిగాం?", "tag": "ISRO  |  23 AUG 2023",
         "chips": [["19", "MINUTES OF TERROR"], ["4", "DAYS AFTER RUSSIA"]], "glow": [230, 190, 110],
-        "photos": [{"search": "Vikram lander Moon surface", "title_has": "Image of Vikram lander on lunar surface", "caption": "REAL: VIKRAM ON MOON"},
-                   {"search": "Luna 25 crater", "title_has": "Luna", "caption": "REAL: LUNA 25 CRATER"}]},
+        "photos": [{"search": "Vikram lander on lunar surface taken by Pragyan rover", "title_has": "Image of Vikram lander on lunar surface", "caption": "REAL: VIKRAM ON MOON"},
+                   {"search": "LVM3 M4 Chandrayaan-3", "title_has": "lifting off from SDSC SHAR", "caption": "REAL: 14 JULY 2023"}]},
     "description": [
         "చంద్రయాన్ టూ కూలిపోయిన రాత్రి నుంచి చంద్రయాన్ త్రీ దిగిన సాయంత్రం దాకా: ఇస్రో ఓటమికే ప్లాన్ ఎందుకు వేసింది, రష్యా లూనా ట్వంటీ ఫైవ్ నాలుగు రోజుల "
         "ముందే ఎలా కూలిపోయింది, తమిళనాడు నామక్కల్ రాయి చంద్రుడి మట్టిగా ఎలా మారింది.",

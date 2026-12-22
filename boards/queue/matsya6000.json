@@ -1131,12 +1131,12 @@
    "narration": "పైగా ఇప్పటిదాకా లెక్కల్లో ఉన్న డైవ్స్‌లో, తొంభై ఏడు శాతం చేసింది అయిదు దేశాలే.",
    "narration_roman": "Paigaa ippatidhaakaa lekkallo unna dives lo, thombhai edu saatham chesindhi ayidhu dhesaale.",
    "chapter": 1,
-   "search": "Alvin submerged",
+   "search": "Alvin submersible",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Alvin submerged",
+   "visual": "real archive picture: Alvin submersible",
    "shots": [
     {
-     "search": "Alvin submerged",
+     "search": "Alvin submersible",
      "motion": "zoom_out"
     },
     {
@@ -1674,7 +1674,7 @@
    "narration": "మరి మన గోళంలో తేడా ఏంటి? ముందు దాని ఆకారం చూడండి.",
    "narration_roman": "Mari mana golamlo thedaa enti? Mundhu dhaani aakaaram choodandi.",
    "chapter": 3,
-   "search": "Bathyscaphe Trieste sphere",
+   "search": "Bathyscaphe Trieste",
    "visual_type": "ai_image",
    "visual": "a grey titanium sphere just over two metres wide with one round thick window and a heavy round hatch hanging from a yell",
    "shots": [
@@ -1694,7 +1694,7 @@
      "motion": "zoom_out"
     },
     {
-     "search": "Bathyscaphe Trieste sphere",
+     "search": "Bathyscaphe Trieste",
      "motion": "pan_left",
      "cue": "ఆకారం"
     }
@@ -1729,12 +1729,12 @@
    "narration": "నైన్టీన్ సిక్స్టీలో లోతుకి వెళ్ళిన ట్రియెస్ట్ కూడా గోళమే. టైటాన్ మాత్రం ఒక పొడవాటి గొట్టంలా ఉండేది.",
    "narration_roman": "Nineteen sixty lo lothuki vellina Trieste kooda golame. Titan maathram oka podavaati gottamlaa undedhi.",
    "chapter": 3,
-   "search": "Bathyscaphe Trieste sphere",
+   "search": "Bathyscaphe Trieste",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Bathyscaphe Trieste sphere",
+   "visual": "real archive picture: Bathyscaphe Trieste",
    "shots": [
     {
-     "search": "Bathyscaphe Trieste sphere",
+     "search": "Bathyscaphe Trieste",
      "motion": "zoom_out"
     },
     {
@@ -1796,13 +1796,13 @@
    "narration": "ఈ గోళాన్ని చేసింది ఎవరో తెలుసా? మనల్ని చంద్రుడికి తీసుకెళ్ళిన ఇస్రో!",
    "narration_roman": "Ee golaanni chesindhi evaro thelusaa? Manalni chandrudiki theesukellina ISRO!",
    "chapter": 3,
-   "search": "Vikram Sarabhai Space Centre",
+   "search": "LVM3 M4 Chandrayaan-3",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Vikram Sarabhai Space Centre",
+   "visual": "real archive picture: LVM3 M4 Chandrayaan-3",
    "reveal": true,
    "shots": [
     {
-     "search": "Vikram Sarabhai Space Centre",
+     "search": "LVM3 M4 Chandrayaan-3",
      "motion": "zoom_out"
     },
     {
@@ -2081,18 +2081,23 @@
    "chapter": 3,
    "search": "titanium sphere submersible",
    "visual_type": "ai_image",
-   "visual": "split graphic scene",
+   "visual": "checklist graphic scene",
    "scene": {
-    "type": "split",
-    "split": {
-     "left": {
-      "search": "Titan submersible",
-      "label": "TITAN"
-     },
-     "right": {
-      "search": "Samudrayaan Diagram",
-      "label": "MATSYA 6000"
-     }
+    "type": "checklist",
+    "checklist": {
+     "title": "TITAN vs MATSYA",
+     "items": [
+      {
+       "text": "Titan: carbon fibre tube",
+       "ok": false,
+       "at": 0.5
+      },
+      {
+       "text": "Matsya: titanium sphere",
+       "ok": true,
+       "at": 2.4
+      }
+     ]
     }
    }
   },
@@ -2505,7 +2510,7 @@
    "narration": "కింద ఖాళీగా కూర్చోలేదు. రోబో చేతితో అడుగున ఉన్న మట్టి, రాళ్ళు ఏరారు.",
    "narration_roman": "Kindha khaaleegaa koorcholedhu. Robo chethitho aduguna unna matti, raallu eraaru.",
    "chapter": 4,
-   "search": "Alvin submersible manipulator arm",
+   "search": "Alvin submersible",
    "visual_type": "ai_image",
    "visual": "a steel robot arm picking a small rock from pale seabed mud into a basket",
    "shots": [
@@ -2525,7 +2530,7 @@
      "motion": "pan_left"
     },
     {
-     "search": "Alvin submersible manipulator arm",
+     "search": "Alvin submersible",
      "motion": "zoom_in",
      "cue": "రాళ్ళు"
     }
@@ -2537,18 +2542,23 @@
    "chapter": 4,
    "search": "submersible inside cabin",
    "visual_type": "ai_image",
-   "visual": "split graphic scene",
+   "visual": "checklist graphic scene",
    "scene": {
-    "type": "split",
-    "split": {
-     "left": {
-      "search": "Nautile submersible",
-      "label": "NAUTILE: 1 SEAT"
-     },
-     "right": {
-      "search": "Samudrayaan Diagram",
-      "label": "MATSYA: 3 SEATS"
-     }
+    "type": "checklist",
+    "checklist": {
+     "title": "WHO GETS TO SIT?",
+     "items": [
+      {
+       "text": "Nautile: 1 sits, 2 lie down",
+       "ok": false,
+       "at": 0.8
+      },
+      {
+       "text": "Matsya: all 3 sit",
+       "ok": true,
+       "at": 4.6
+      }
+     ]
     }
    }
   },
@@ -2670,12 +2680,12 @@
    "narration": "వాటి లోపల నికెల్, రాగి, కోబాల్ట్, మాంగనీస్ ఉన్నాయి. మీ ఫోన్ బ్యాటరీకి, ఎలక్ట్రిక్ కార్‌కి కావాల్సినవి ఇవే.",
    "narration_roman": "Vaati lopala nickel, raagi, cobalt, manganese unnaayi. Mee phone battery ki, electric car ki kaavaalsinavi ive.",
    "chapter": 5,
-   "search": "Manganese-nodule cut section",
+   "search": "Manganese-nodule",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Manganese-nodule cut section",
+   "visual": "real archive picture: Manganese-nodule",
    "shots": [
     {
-     "search": "Manganese-nodule cut section",
+     "search": "Manganese-nodule",
      "motion": "pan_left"
     },
     {
@@ -3097,7 +3107,7 @@
     },
     {
      "footage": "hydrothermal vent",
-     "search": "Black smoker hydrothermal vent",
+     "search": "MARUM Schwarzer Raucher",
      "motion": "zoom_out",
      "cue": "నల్లటి"
     }
@@ -3134,12 +3144,12 @@
    "narration": "మరి ఇక్కడ మరగవా? మరగవు. పైనున్న బరువు నీళ్ళని ఆవిరి కానివ్వదు.",
    "narration_roman": "Mari ikkada maragavaa? Maragavu. Painunna baruvu neellani aaviri kaanivvadhu.",
    "chapter": 6,
-   "search": "Brothers blacksmoker",
+   "search": "MARUM Schwarzer Raucher",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Brothers blacksmoker",
+   "visual": "real archive picture: MARUM Schwarzer Raucher",
    "shots": [
     {
-     "search": "Brothers blacksmoker",
+     "search": "MARUM Schwarzer Raucher",
      "motion": "zoom_in"
     }
    ]
@@ -3173,7 +3183,7 @@
    "narration": "ఆ గొట్టాల చుట్టూ వందల కొత్త జీవులు. సూర్యుడు లేకుండా, విషం లాంటి రసాయనాల మీద బతుకుతున్నాయి!",
    "narration_roman": "Aa gottaala chuttoo vandhala kottha jeevulu. Sooryudu lekundaa, visham laanti rasaayanaala meedha brathukuthunnaayi!",
    "chapter": 6,
-   "search": "tube worms hydrothermal vent",
+   "search": "MARUM Schwarzer Raucher",
    "visual_type": "ai_image",
    "visual": "document graphic scene",
    "scene": {
@@ -3196,13 +3206,13 @@
    "narration": "సూర్యుడు అక్కర్లేని ప్రాణం. అంటే ప్రాణం మొదలైంది ఇలాంటి చోటేనా? సైంటిస్ట్స్ ఇంకా వెతుకుతున్నారు.",
    "narration_roman": "Sooryudu akkarleni praanam. Ante praanam modhalaindhi ilaanti chotenaa? Scientists inkaa vethukuthunnaaru.",
    "chapter": 6,
-   "search": "hydrothermal vent life",
+   "search": "MARUM Schwarzer Raucher",
    "visual_type": "ai_image",
-   "visual": "real archive picture: hydrothermal vent life",
+   "visual": "real archive picture: MARUM Schwarzer Raucher",
    "shots": [
     {
      "footage": "deep sea",
-     "search": "hydrothermal vent life",
+     "search": "MARUM Schwarzer Raucher",
      "motion": "pan_right"
     }
    ]
@@ -3230,12 +3240,12 @@
    "narration": "వాళ్ళు కూడా ఇలాంటి లోహపు గోళంలోనే కూర్చున్నారు. దిగడానికి గంటలు పట్టింది, కానీ తిరిగొచ్చారు.",
    "narration_roman": "Vaallu kooda ilaanti lohapu golamlone koorchunnaaru. Dhigadaaniki gantalu pattindhi, kaani thirigochaaru.",
    "chapter": 6,
-   "search": "Bathyscaphe Trieste sphere",
+   "search": "Bathyscaphe Trieste",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Bathyscaphe Trieste sphere",
+   "visual": "real archive picture: Bathyscaphe Trieste",
    "shots": [
     {
-     "search": "Bathyscaphe Trieste sphere",
+     "search": "Bathyscaphe Trieste",
      "motion": "pan_right"
     }
    ]
@@ -3454,12 +3464,23 @@
    "narration": "ముందు మెషిన్ నిరూపించుకోవాలి. ఆ తర్వాతే మనిషి.",
    "narration_roman": "Mundhu machine niroopinchukovaali. Aa tharvaathe manishi.",
    "chapter": 6,
-   "search": "Samudrayaan Diagram",
+   "search": "black smoker",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Samudrayaan Diagram",
+   "visual": "the Matsya 6000 submersible: a small white and orange Indian deep-sea craft with a round crew sphere at the front, one t",
    "shots": [
     {
-     "search": "Samudrayaan Diagram",
+     "still": {
+      "subject": "the Matsya 6000 submersible: a small white and orange Indian deep-sea craft with a round crew sphere at the front, one thick round window, bright lamps, side thrusters and two robot arms strapped on a ship deck at dawn, ready for its next dive",
+      "moment": "the machine goes first",
+      "people": "Indian engineers, men and women in their 30s-50s, helmets and blue coats, seen from behind, faces not visible",
+      "setting": "the open Bay of Bengal off Chennai, a white and blue Indian research ship with a large stern crane",
+      "weather": "light swell, sea breeze",
+      "light": "soft morning sunlight on water",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "natural blues with warm highlights",
+      "details": "dew on orange paint, chains, a pale sky",
+      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
+     },
      "motion": "zoom_in"
     }
    ]

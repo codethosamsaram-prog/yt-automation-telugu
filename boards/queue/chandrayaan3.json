@@ -48,14 +48,14 @@
   ],
   "photos": [
    {
-    "search": "Vikram lander Moon surface",
+    "search": "Vikram lander on lunar surface taken by Pragyan rover",
     "title_has": "Image of Vikram lander on lunar surface",
     "caption": "REAL: VIKRAM ON MOON"
    },
    {
-    "search": "Luna 25 crater",
-    "title_has": "Luna",
-    "caption": "REAL: LUNA 25 CRATER"
+    "search": "LVM3 M4 Chandrayaan-3",
+    "title_has": "lifting off from SDSC SHAR",
+    "caption": "REAL: 14 JULY 2023"
    }
   ]
  },
@@ -715,7 +715,7 @@
    "narration": "నాలుగేళ్ల తర్వాత మళ్ళీ బయల్దేరాం. దిగడానికి నాలుగు రోజుల ముందు, రష్యా ల్యాండర్ కూలిపోయింది!",
    "narration_roman": "Naalugella tharvaatha malli bayaldheraam. Dhigadaaniki naalugu rojula mundhu, Russia lander koolipoyindhi!",
    "chapter": 0,
-   "search": "Luna 25 crater",
+   "search": "Full moon",
    "visual_type": "ai_image",
    "visual": "document graphic scene",
    "scene": {
@@ -741,12 +741,23 @@
    "narration": "అంత అనుభవం ఉన్న రష్యానే ఫెయిలైంది. మరి మనం ఎలా దిగాం?",
    "narration_roman": "Antha anubhavam unna Russia ne fail ayindhi. Mari manam elaa dhigaam?",
    "chapter": 0,
-   "search": "Luna-25 impact crater",
+   "search": "Chandrayaan-3 lander",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Luna-25 impact crater",
+   "visual": "a fresh small crater on the grey Moon with torn silver metal scraps around it",
    "shots": [
     {
-     "search": "Luna-25 impact crater",
+     "still": {
+      "subject": "a fresh small crater on the grey Moon with torn silver metal scraps around it",
+      "moment": "what is left of Luna 25",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "scattered foil and struts, streaks of dark dust, long shadows",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
      "motion": "pan_left"
     },
     {
@@ -1023,12 +1034,12 @@
    "narration": "నాసా కూడా చెక్ చేసి, అవును ఇదే అని తేల్చి చెప్పింది.",
    "narration_roman": "NASA kooda check chesi, avunu idhe ani thelchi cheppindhi.",
    "chapter": 1,
-   "search": "Vikram lander impact",
+   "search": "Lunar Reconnaissance Orbiter",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Vikram lander impact",
+   "visual": "real archive picture: Lunar Reconnaissance Orbiter",
    "shots": [
     {
-     "search": "Vikram lander impact",
+     "search": "Lunar Reconnaissance Orbiter",
      "motion": "pan_right"
     }
    ]
@@ -1492,12 +1503,12 @@
    "narration": "ఎత్తు కొలవడానికి ఒకటి కాదు, రెండు యంత్రాలు. ఒకటి లేజర్, ఇంకోటి మైక్రోవేవ్.",
    "narration_roman": "Eththu kolavadaaniki okati kaadhu, rendu yanthraalu. Okati laser, inkoti microwave.",
    "chapter": 2,
-   "search": "Chandrayaan-3 Lander Module Views",
+   "search": "Chandrayaan-3 lander in clean-room",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Chandrayaan-3 Lander Module Views",
+   "visual": "real archive picture: Chandrayaan-3 lander in clean-room",
    "shots": [
     {
-     "search": "Chandrayaan-3 Lander Module Views",
+     "search": "Chandrayaan-3 lander in clean-room",
      "motion": "pan_right"
     }
    ]
@@ -1614,12 +1625,12 @@
    "narration": "సరే, కానీ చంద్రుడి మట్టి మీద టెస్ట్ చేయాలి కదా. ఆ మట్టి ఎక్కడి నుంచి తేవాలి?",
    "narration_roman": "Sare, kaani chandrudi matti meedha test cheyaali kadhaa. Aa matti ekkadi nunchi thevaali?",
    "chapter": 2,
-   "search": "Lunar Ferroan Anorthosite 60025",
+   "search": "Lunar anorthosite descartes highlands",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Lunar Ferroan Anorthosite 60025",
+   "visual": "real archive picture: Lunar anorthosite descartes highlands",
    "shots": [
     {
-     "search": "Lunar Ferroan Anorthosite 60025",
+     "search": "Lunar anorthosite descartes highlands",
      "motion": "pan_right"
     }
    ]
@@ -1775,12 +1786,12 @@
    "narration": "ఇలా నాలుగేళ్లు. ఒక్క ల్యాండింగ్ కోసం ఎన్నో రకాల ఓటముల్ని ముందే చూసేశారు.",
    "narration_roman": "Ilaa naalugellu. Okka landing kosam enno rakaala otamulni mundhe choosesaaru.",
    "chapter": 2,
-   "search": "Chandrayaan-3 Integrated Module Views",
+   "search": "Chandrayaan-3 Integrated Module going through Dynamic Testing",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Chandrayaan-3 Integrated Module Views",
+   "visual": "real archive picture: Chandrayaan-3 Integrated Module going through Dynamic Testing",
    "shots": [
     {
-     "search": "Chandrayaan-3 Integrated Module Views",
+     "search": "Chandrayaan-3 Integrated Module going through Dynamic Testing",
      "motion": "zoom_in"
     }
    ]
@@ -1850,12 +1861,12 @@
    "narration": "అందుకే ఒడిసెలలా తిప్పారు. ప్రతి చుట్టుకీ కాస్త కాస్త ఎత్తు పెంచుతూ, చివరికి చంద్రుడి వైపు విసిరారు.",
    "narration_roman": "Andhuke odiselalaa thippaaru. Prathi chuttuki kaastha kaastha eththu penchuthoo, chivariki chandrudi vaipu visiraaru.",
    "chapter": 3,
-   "search": "Chandrayaan-3 Mission Profile",
+   "search": "Chandrayaan-3 Integrated Module",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Chandrayaan-3 Mission Profile",
+   "visual": "real archive picture: Chandrayaan-3 Integrated Module",
    "shots": [
     {
-     "search": "Chandrayaan-3 Mission Profile",
+     "search": "Chandrayaan-3 Integrated Module",
      "motion": "zoom_out"
     },
     {
@@ -1925,12 +1936,23 @@
    "narration": "దిగాల్సిన చోటుకి నాలుగు వందల కిలోమీటర్ల ముందే పడింది. పది మీటర్ల గొయ్యి మిగిలింది.",
    "narration_roman": "Dhigaalsina chotuki naalugu vandhala kilometerla mundhe padindhi. Padhi meterla goyyi migilindhi.",
    "chapter": 3,
-   "search": "Luna 25 Impact Site",
+   "search": "LVM3 M4 Chandrayaan-3",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Luna 25 Impact Site",
+   "visual": "a ten-metre-wide fresh crater seen from above on the grey Moon with torn silver metal scraps around it",
    "shots": [
     {
-     "search": "Luna 25 Impact Site",
+     "still": {
+      "subject": "a ten-metre-wide fresh crater seen from above on the grey Moon with torn silver metal scraps around it",
+      "moment": "what is left of Luna 25",
+      "people": "no people visible",
+      "setting": "the grey dusty highlands near the Moon's south pole: rounded hills, countless craters and small boulders, a black airless sky, the sun very low on the horizon",
+      "weather": "no air, no weather, perfectly still vacuum",
+      "light": "hard low sunlight, long razor-sharp black shadows",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "scattered foil and struts, streaks of dark dust, long shadows",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
      "motion": "pan_right"
     }
    ]
@@ -1960,7 +1982,7 @@
     },
     {
      "footage": "india crowd city",
-     "search": "Indian crowd street evening",
+     "search": "Crowd of people on Bandra station platforms",
      "motion": "zoom_in"
     }
    ]
@@ -2582,12 +2604,12 @@
    "narration": "ప్రజ్ఞాన్ నేరుగా భూమితో మాట్లాడలేదు. విక్రమ్‌కి చెప్తే, విక్రమ్ మనకి చెప్తుంది.",
    "narration_roman": "Pragyan nerugaa bhoomitho maatlaadaledhu. Vikram ki chepthe, Vikram manaki chepthundhi.",
    "chapter": 4,
-   "search": "Chandrayaan-3 Rover Views",
+   "search": "Pragyan rover in-place turn after rolling out",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Chandrayaan-3 Rover Views",
+   "visual": "real archive picture: Pragyan rover in-place turn after rolling out",
    "shots": [
     {
-     "search": "Chandrayaan-3 Rover Views",
+     "search": "Pragyan rover in-place turn after rolling out",
      "motion": "pan_left"
     }
    ]
@@ -2704,12 +2726,12 @@
    "narration": "తర్వాత ఇరవై మూడు చోట్ల మట్టిని పరీక్షించింది. వింత ఏంటంటే, అన్ని చోట్లా దొరికింది దాదాపు ఒకే రకం రాయి.",
    "narration_roman": "Tharvaatha iravai moodu chotla mattini pareekshinchindhi. Vintha entante, anni chotlaa dhorikindhi dhaadhaapu oke rakam raayi.",
    "chapter": 4,
-   "search": "Pragyan rover deployed on the moon",
+   "search": "Pragyan rover",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Pragyan rover deployed on the moon",
+   "visual": "real archive picture: Pragyan rover",
    "shots": [
     {
-     "search": "Pragyan rover deployed on the moon",
+     "search": "Pragyan rover",
      "motion": "zoom_out"
     }
    ],
@@ -2720,12 +2742,12 @@
    "narration": "ఒక్కో చోట ఇరవై నిమిషాల నుంచి మూడు గంటల దాకా. మొత్తం ముప్పై ఒక్క గంటల టెస్ట్.",
    "narration_roman": "Okko chota iravai nimishaala nunchi moodu gantala dhaakaa. Motham muppai okka gantala test.",
    "chapter": 4,
-   "search": "4 meter crater encountered by Pragyan rover",
+   "search": "Pragyan rover",
    "visual_type": "ai_image",
-   "visual": "real archive picture: 4 meter crater encountered by Pragyan rover",
+   "visual": "real archive picture: Pragyan rover",
    "shots": [
     {
-     "search": "4 meter crater encountered by Pragyan rover",
+     "search": "Pragyan rover",
      "motion": "pan_right"
     }
    ]
@@ -2741,7 +2763,7 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "Lunar Ferroan Anorthosite",
+      "search": "Lunar anorthosite descartes highlands",
       "label": "MOON ROCK"
      },
      "right": {
@@ -3217,12 +3239,12 @@
    "narration": "అందరూ ఇక కథ అయిపోయిందనుకున్నారు. కానీ ఇది ఇక్కడితో ఆగలేదు.",
    "narration_roman": "Andharoo ika katha ayipoyindhanukunnaaru. Kaani idhi ikkaditho aagaledhu.",
    "chapter": 5,
-   "search": "Vikram lander on lunar surface taken by Pragyan rover navcam",
+   "search": "Vikram lander on lunar surface taken by Pragyan rover",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Vikram lander on lunar surface taken by Pragyan rover navcam",
+   "visual": "real archive picture: Vikram lander on lunar surface taken by Pragyan rover",
    "shots": [
     {
-     "search": "Vikram lander on lunar surface taken by Pragyan rover navcam",
+     "search": "Vikram lander on lunar surface taken by Pragyan rover",
      "motion": "pan_left"
     },
     {
@@ -3454,7 +3476,7 @@
      "motion": "pan_left"
     },
     {
-     "search": "Chandrayaan-3 Propulsion Module Views",
+     "search": "Chandrayaan-3 Integrated Module",
      "motion": "zoom_in",
      "cue": "ఎక్స్‌పెరిమెంట్"
     }
@@ -3517,12 +3539,12 @@
    "narration": "ఇప్పుడు ముక్కలన్నీ కలపండి. దిగాం, లేచాం, తిరిగొచ్చాం. తర్వాత ఏంటి?",
    "narration_roman": "Ippudu mukkalanni kalapandi. Dhigaam, lechaam, thirigochaam. Tharvaatha enti?",
    "chapter": 6,
-   "search": "Chandrayaan-3 Elements",
+   "search": "LVM3 M4 Chandrayaan-3",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Chandrayaan-3 Elements",
+   "visual": "real archive picture: LVM3 M4 Chandrayaan-3",
    "shots": [
     {
-     "search": "Chandrayaan-3 Elements",
+     "search": "LVM3 M4 Chandrayaan-3",
      "motion": "zoom_out"
     }
    ]
@@ -3657,13 +3679,23 @@
    "narration": "ఆ ఇండియన్ ఇప్పుడు ఏ స్కూల్లోనో, ఏ బెంచీ మీదో కూర్చుని ఉండొచ్చు.",
    "narration_roman": "Aa Indian ippudu e school lono, e benchee meedho koorchuni undochu.",
    "chapter": 6,
-   "search": "Indian village school children",
+   "search": "Chandrayaan-3 lander",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Indian village school children",
+   "visual": "a small Indian girl in a school uniform drawing a rocket on a slate at a wooden bench",
    "shots": [
     {
-     "footage": "india school children",
-     "search": "Indian village school children",
+     "still": {
+      "subject": "a small Indian girl in a school uniform drawing a rocket on a slate at a wooden bench",
+      "moment": "the one who may walk there",
+      "people": "one Indian schoolgirl about ten, seen from behind",
+      "setting": "a simple village school classroom in Andhra",
+      "weather": "warm morning",
+      "light": "soft window light",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "neutral greys with gold highlights, deep blacks, realistic space documentary look",
+      "details": "chalk dust, a steel lunch box, plaits with ribbons",
+      "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
+     },
      "motion": "zoom_in"
     }
    ]
@@ -3672,20 +3704,25 @@
    "narration": "మంత్రి చెప్పిన లెక్క ప్రకారం, రష్యా మిషన్ ఖర్చు పదహారు వేల కోట్లు. మనది దాదాపు ఆరు వందల కోట్లు.",
    "narration_roman": "Manthri cheppina lekka prakaaram, Russia mission kharchu padhahaaru vela kotlu. Manadhi dhaadhaapu aaru vandhala kotlu.",
    "chapter": 6,
-   "search": "Chandrayaan-3 lander clean room",
+   "search": "Chandrayaan-3 lander",
    "visual_type": "ai_image",
-   "visual": "split graphic scene",
+   "visual": "checklist graphic scene",
    "scene": {
-    "type": "split",
-    "split": {
-     "left": {
-      "search": "Luna 25",
-      "label": "Rs 16,000 CR"
-     },
-     "right": {
-      "search": "Chandrayaan-3 lander",
-      "label": "Rs 600 CR"
-     }
+    "type": "checklist",
+    "checklist": {
+     "title": "THE MINISTER'S FIGURES",
+     "items": [
+      {
+       "text": "Russia: Rs 16,000 crore",
+       "ok": false,
+       "at": 1.2
+      },
+      {
+       "text": "India: about Rs 600 crore",
+       "ok": true,
+       "at": 4.4
+      }
+     ]
     }
    }
   },
