@@ -94,8 +94,22 @@ def _photo_file(spec: dict, base: Path, used: set[str], credits: list[dict]) -> 
             return _photo_file({k: v for k, v in spec.items() if k != "pick"}, base, used, credits)
         archive.mark(c, used)
     else:
+        # on the subject first (this search, then the board's other searches, title must match), and only then anything
+        # at all: 2026-12-23 Chandrayaan-3 showed a palm-leaf museum and rice fields for a used-up "lander" search
+        about = archive.subject_words(query, spec.get("fallback_search"))
+        others = [q for q in dict.fromkeys([spec.get("fallback_search"), *(spec.get("fallback_more") or []), *FALLBACKS])
+                  if q and q != query and archive.subject_words(q) & about]
+        c = None
+        for q in ([query] + others) if about else []:
+            try:
+                c = archive.fetch(q, used, spec.get("sources"), about=about)
+                if q != query:
+                    print(f"[archive] nothing left for {query!r}; same subject from {q!r}")
+                break
+            except LookupError:
+                continue
         try:
-            c = archive.fetch(query, used, spec.get("sources"))
+            c = c or archive.fetch(query, used, spec.get("sources"))
         except LookupError:
             # one missing photo must not kill a 4-minute render: fall back to the video's main subject, then to every
             # other photo search of the video (insets and splits carry no fallback of their own; 2026-12-18 Ramappa)

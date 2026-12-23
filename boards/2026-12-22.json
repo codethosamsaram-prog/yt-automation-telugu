@@ -670,14 +670,14 @@
      "label": "2 KM TO GO",
      "label_te": "ఇంకా రెండు కిలోమీటర్లే",
      "clip": {
-      "t0": "the gold-foil lander descends steadily above grey craters in hard sunlight.",
-      "t1": "it begins to tilt and swing sideways as the cratered ground rises quickly towards it.",
-      "t2": "it turns past the horizontal and drops out of the bottom of the frame towards a dark crater.",
-      "camera": "camera falls with the lander, slight shake",
-      "physics": "vacuum: no smoke, no flame trails; a heavy craft rotating slowly",
+      "t0": "the gold-foil lander hangs above the grey craters in hard low sunlight, complete and solid.",
+      "t1": "it sinks slowly and steadily straight down, keeping exactly the same shape, legs and panels.",
+      "t2": "it is a little lower and leans over very slightly, its black shadow sliding closer across the craters.",
+      "camera": "locked camera with one very slow smooth push-in, no shake",
+      "physics": "vacuum: no smoke, no dust, no flame; one rigid heavy craft whose parts never bend, change or separate",
       "sound": "a low rumble that suddenly cuts to silence"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     }
    ]
@@ -1484,16 +1484,7 @@
       "details": "powder spraying, hydraulic strut compressing",
       "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
      },
-     "motion": "pan_left",
-     "clip": {
-      "t0": "a gold-foil lander leg hangs above a deep bed of grey powder in a white test hall.",
-      "t1": "it drops and hits the powder hard, the metal strut compresses and grey powder bursts outwards.",
-      "t2": "the leg settles, still upright, while powder falls back around the round foot.",
-      "camera": "locked low close-up, slight shake on impact",
-      "physics": "heavy metal weight, powder falling with Earth gravity",
-      "sound": "a heavy metal thud, falling grit"
-     },
-     "clip_from": "text"
+     "motion": "pan_left"
     },
     {
      "search": "Chandrayaan-3 lander in clean-room",
@@ -2475,17 +2466,7 @@
       "avoid": "astronauts, humans on the Moon, clouds or blue sky on the Moon, flames or smoke trails in vacuum, stars in daylight, text, logos, flags of other countries, cartoon look, famous faces"
      },
      "motion": "pan_left",
-     "label": "6:04 PM",
-     "clip": {
-      "t0": "the gold-foil lander hangs a few metres above grey dust, engines glowing faintly.",
-      "t1": "it sinks gently, a thin flat sheet of grey dust races outward in every direction.",
-      "t2": "all four feet press into the soil, the engines go dark and the dust drops at once.",
-      "camera": "low locked shot near the ground, slow push in",
-      "physics": "vacuum: dust moves in flat straight lines and never billows",
-      "sound": "a low engine hum that stops, then deep silence"
-     },
-     "clip_from": "still",
-     "hero": true
+     "label": "6:04 PM"
     }
    ]
   },

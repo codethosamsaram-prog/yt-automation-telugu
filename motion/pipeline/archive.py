@@ -391,13 +391,32 @@ def search(query: str, n: int = 8, sources: list[str] | None = None) -> list[dic
     return picked
 
 
-def fetch(query: str, used: set[str] | None = None, sources: list[str] | None = None) -> dict:
+# a contact sheet of many events is never a picture OF the subject (2026-12-23 Chandrayaan-3: "Vikram lander" gave
+# "2023 Events montage 16-grid version": King Charles, a bombed tower, an earthquake)
+COLLAGE = re.compile(r"montage|collage|\bgrid\b|contact sheet", re.I)
+COMMON = STOP | {"full", "view", "photo", "image", "picture", "old", "india", "indian", "launch", "vehicle", "model",
+                 "one", "two", "surface", "taken", "temple", "ancient"}
+
+
+def subject_words(*queries: str | None) -> set[str]:
+    """The words that say WHAT a search is about; a photo title must share one to count as the same subject."""
+    return {w for q in queries for w in re.findall(r"[a-z]{4,}", (q or "").lower())} - COMMON
+
+
+def on_subject(c: dict, words: set[str]) -> bool:
+    return not words or any(w in c["title"].lower() for w in words)
+
+
+def fetch(query: str, used: set[str] | None = None, sources: list[str] | None = None,
+          about: set[str] | None = None) -> dict:
     """The best candidate not yet used in this video whose full-size photo passes the size check.
-    Tries a shorter query before giving up."""
+    Tries a shorter query before giving up. `about`: only photos whose title shares one of these words."""
     used = used if used is not None else set()
     words = query.split()
     for q in dict.fromkeys([query, " ".join(words[:3]), " ".join(words[:2])]):
         for c in search(q, sources=sources):
+            if COLLAGE.search(c["title"]) or not on_subject(c, about or set()):
+                continue
             if not is_used(c, used) and full(c):
                 mark(c, used)
                 return c
