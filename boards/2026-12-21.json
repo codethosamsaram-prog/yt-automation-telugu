@@ -126,13 +126,13 @@
    "shots": [
     {
      "still": {
-      "subject": "a huge carved temple rising out of a solid rock hillside, seen from the cliff edge above",
+      "subject": "the monolithic Kailasa temple of Ellora seen from the cliff top above, its carved tiered tower rising out of a deep rectangular pit cut into dark basalt",
       "moment": "the impossible view: a whole temple inside a hole cut into one rock, a faint glow on its top",
       "people": "no people visible",
       "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
-      "weather": "dry air, fine rock dust hanging in the sunbeams",
-      "light": "cold moonlight with a faint eerie glow, deep blue-black shadows",
-      "camera": "high-angle drone shot from the cliff edge, 24 mm lens, the temple centred in the rock pit",
+      "weather": "clear dry night, no fog",
+      "light": "clear full-moon light from the right, crisp shadows, one small warm oil lamp glowing in a doorway",
+      "camera": "high three-quarter view from the cliff edge, 28 mm lens, the tower in the centre of the frame",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
       "details": "the dark shikhara glowing faintly, sheer cut cliff walls, chisel marks, no joints in the stone",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
@@ -140,9 +140,9 @@
      "motion": "zoom_in",
      "label": "ONE ROCK?",
      "clip": {
-      "t0": "the whole rock-cut temple stands inside its deep pit under a night sky, rock walls on both sides.",
-      "t1": "the small warm light in the tower glows a little brighter.",
-      "t2": "the walls and the temple stay exactly as they are as the camera edges closer.",
+      "t0": "the carved temple stands in its deep rock pit under clear moonlight, one small lamp glowing in a doorway.",
+      "t1": "the lamp flickers and glows a little brighter.",
+      "t2": "a thin cloud shadow slides slowly across the tower.",
       "camera": "almost still, a very slight push-in",
       "physics": "solid rock, solid temple; only the light changes",
       "sound": "wind, a deep low drone, a soft bell"
@@ -3366,16 +3366,7 @@
      },
      "motion": "zoom_in",
      "label": "DID I BUILD THIS?",
-     "clip": {
-      "t0": "the old sculptor stands before the finished temple.",
-      "t1": "he slowly lifts his head to look up at the tower.",
-      "t2": "the edge of his cloth moves a little in the breeze.",
-      "camera": "one very slow push-in",
-      "physics": "everything stone stays solid and keeps its exact shape; one small natural head movement; his face, hands and clothes stay the same",
-      "sound": "a chisel clinking on stone, a soft choir"
-     },
-     "label_te": "నేనే కట్టానా?",
-     "clip_from": "still"
+     "label_te": "నేనే కట్టానా?"
     }
    ],
    "seed_beat": 118
@@ -3824,17 +3815,7 @@
      },
      "motion": "zoom_in",
      "label": "OUR SCULPTORS",
-     "clip": {
-      "t0": "the carvers stand together in the temple courtyard, dust on their skin.",
-      "t1": "they breathe and look towards the camera with quiet pride.",
-      "t2": "fine dust drifts in the sunlight around them, all else is still.",
-      "camera": "one very slow push-in",
-      "physics": "everything stone stays solid and keeps its exact shape; the same few people stay in place with the same faces; only dust and cloth move",
-      "sound": "a rising drum, a temple bell"
-     },
-     "hero": true,
-     "label_te": "మన శిల్పులు",
-     "clip_from": "still"
+     "label_te": "మన శిల్పులు"
     }
    ],
    "seed_beat": 135

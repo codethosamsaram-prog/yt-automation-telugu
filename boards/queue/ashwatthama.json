@@ -545,14 +545,14 @@
      "motion": "zoom_in",
      "label": "ASIRGARH",
      "clip": {
-      "t0": "a dark stone gateway of an old hill fort at night, mist drifting, a lamp glowing far inside.",
-      "t1": "a tall cloaked figure steps through the gateway and walks towards the small lamp-lit shrine.",
-      "t2": "a faint blue-white glow flickers on his forehead as he disappears into the shrine door.",
-      "camera": "slow push in from behind, slightly low",
-      "physics": "realistic mist, cloth and lamp flame; the figure never shows his face",
+      "t0": "the tall cloaked figure stands in the dark stone gateway, a small lamp-lit shrine far ahead.",
+      "t1": "he takes two slow steps forward.",
+      "t2": "mist drifts over the stones.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "wind, crickets, a far temple bell"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     }
    ]
@@ -1142,11 +1142,11 @@
      "motion": "zoom_in",
      "label": "I DRANK MILK!",
      "clip": {
-      "t0": "a thin boy lifts a clay cup and drinks the white rice-water in one go.",
-      "t1": "he lowers the cup, beams, and starts dancing in circles in the dusty courtyard.",
-      "t2": "the other boys burst out laughing while he keeps dancing, holding the cup high.",
-      "camera": "slow orbit around the boy, low angle",
-      "physics": "real dust, cloth and hair movement; the boy's face stays the same",
+      "t0": "the thin boy dances in the dusty courtyard, the empty clay cup held high.",
+      "t1": "he sways and hops lightly, beaming.",
+      "t2": "dust rises gently around his feet.",
+      "camera": "locked shot, very slow push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "children's laughter, bare feet on dust, a crow"
      },
      "clip_from": "still"
@@ -1323,11 +1323,11 @@
      "motion": "zoom_in",
      "label": "KURUKSHETRA",
      "clip": {
-      "t0": "an old white-bearded archer stands on a chariot as dust swirls across the plain.",
-      "t1": "he draws and releases a volley of glowing arrows that arc over the battlefield.",
-      "t2": "the line of soldiers ahead breaks and falls back in the dust.",
-      "camera": "slow push in, low angle",
-      "physics": "realistic dust, cloth and banners; his face and bow stay the same",
+      "t0": "the old white-bearded archer stands on his chariot with his bow drawn, arrows glowing.",
+      "t1": "he holds the bow steady as his beard and cloth blow.",
+      "t2": "dust sweeps across the plain behind him.",
+      "camera": "slow push-in, low angle",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "war drums, arrows whistling, horses"
      },
      "clip_from": "still"
@@ -1451,14 +1451,14 @@
      "label": "ELEPHANT",
      "label_te": "ఏనుగు పేరు అశ్వత్థామ",
      "clip": {
-      "t0": "a huge armoured war elephant stands on the battlefield, trumpeting, dust around its legs.",
-      "t1": "a giant warrior swings a mace and the elephant staggers and drops to its knees.",
-      "t2": "the elephant crashes onto its side and a cloud of dust rolls over the field.",
-      "camera": "static wide shot, slight shake on the impact",
-      "physics": "heavy realistic weight, dust and armour plates; no blood",
+      "t0": "the giant armoured war elephant lies fallen on the battlefield, the warrior with the mace beside it.",
+      "t1": "a cloud of dust rolls slowly over the field.",
+      "t2": "the warrior's cloth moves in the wind.",
+      "camera": "locked shot, very slow push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "an elephant's trumpet, a huge thud, rolling dust"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     }
    ]
@@ -1658,14 +1658,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a carved chariot wheel hangs four finger-widths above the dust, a thin glow under it.",
-      "t1": "the glow fades and the wheel drops straight down onto the ground.",
-      "t2": "a small cloud of dust bursts outwards as the wheel settles heavily in the dirt.",
-      "camera": "static ground-level shot",
-      "physics": "realistic dust and weight; the wheel keeps its exact carved shape",
+      "t0": "the carved chariot wheel stands on the ground in a small cloud of dust.",
+      "t1": "the dust rolls outward and thins.",
+      "t2": "small grains settle around the rim.",
+      "camera": "locked ground-level shot",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a deep thud, wind, a far conch"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ]
   },
@@ -2252,14 +2252,14 @@
      "label": "THE OWL",
      "label_te": "గుడ్లగూబ",
      "clip": {
-      "t0": "a huge tawny owl with green eyes glides silently between the banyan branches in the moonlight.",
-      "t1": "it lands on a branch among rows of sleeping crows and folds its wings.",
-      "t2": "it turns its head slowly towards the crows, eyes glowing green.",
-      "camera": "slow push in on the owl",
-      "physics": "realistic feathers and wing motion; no blood shown",
+      "t0": "the huge tawny owl sits on a banyan branch above the sleeping crows.",
+      "t1": "it slowly turns its head, green eyes glowing.",
+      "t2": "leaves move in the moonlight.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a soft wing whoosh, crickets, silence"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ]
   },
@@ -2872,14 +2872,14 @@
      "motion": "zoom_in",
      "label": "FIRE",
      "clip": {
-      "t0": "a dark sleeping war camp of cloth tents lies under the stars.",
-      "t1": "fire bursts up in three places at once and races along the lines of tents.",
-      "t2": "the whole camp glows orange as sparks and black smoke rise into the night sky.",
-      "camera": "slow aerial drift forward",
-      "physics": "realistic fire, smoke and cloth; no people visible",
+      "t0": "cloth tents of the war camp burn in three places at night.",
+      "t1": "the flames flicker and climb.",
+      "t2": "sparks and black smoke rise into the sky.",
+      "camera": "locked wide shot, very slow drift forward",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "roaring fire, crackling, distant shouts"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     },
     {
      "footage": "fire flames night",
@@ -3365,11 +3365,11 @@
      "label": "BRAHMASHIRA",
      "label_te": "బ్రహ్మశిర అస్త్రం",
      "clip": {
-      "t0": "a warrior on a misty river bank holds a single blade of grass up in his left hand.",
-      "t1": "the grass ignites and a column of blazing fire spirals up from it into the sky.",
-      "t2": "the fire roars outward over the river as sages shield their faces and the water glows orange.",
-      "camera": "slow push in from a low angle",
-      "physics": "realistic fire, heat shimmer and mist; the warrior's face and the jewel stay the same",
+      "t0": "the warrior holds up a blade of grass blazing with celestial fire.",
+      "t1": "the fire burns brighter above his hand.",
+      "t2": "orange light ripples on the river and his cloth blows.",
+      "camera": "slow push-in, low angle",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a rising roar, crackling fire, a deep rumble"
      },
      "clip_from": "still",
@@ -3495,14 +3495,14 @@
      "label": "2 WEAPONS",
      "label_te": "రెండు అస్త్రాలు",
      "clip": {
-      "t0": "two columns of celestial fire rise from opposite banks of a misty river.",
-      "t1": "they rush towards each other across the sky, trailing sparks and smoke.",
-      "t2": "they stop just short of each other, blazing, as a shock wave ripples through the clouds.",
-      "camera": "slow wide pan across the sky",
-      "physics": "realistic fire, smoke and cloud motion",
+      "t0": "two blazing weapons of fire face each other in the sky over the river.",
+      "t1": "both flames flicker and glow brighter.",
+      "t2": "sparks and smoke drift and the water shines orange.",
+      "camera": "locked wide shot",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "two roars meeting, thunder, wind"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     },
     {
      "search": "Mahabharata painting Brahmastra",
@@ -4248,11 +4248,11 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a warrior hands a glowing jewel to a sage on a misty river bank and turns away.",
-      "t1": "he walks alone towards a dark forest as the others watch in silence.",
-      "t2": "the mist closes around him and he disappears between the trees.",
-      "camera": "slow pull back from behind the watchers",
-      "physics": "realistic mist, cloth and footsteps on sand; his figure stays the same",
+      "t0": "the warrior walks away alone towards the dark forest, others watching from the bank.",
+      "t1": "he takes a few slow steps.",
+      "t2": "mist drifts slowly around him.",
+      "camera": "locked shot, very slow push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "wind, river water, a single crow"
      },
      "clip_from": "still",

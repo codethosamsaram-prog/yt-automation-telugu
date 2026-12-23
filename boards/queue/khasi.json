@@ -678,14 +678,14 @@
      "motion": "zoom_in",
      "label": "GROWN, NOT BUILT",
      "clip": {
-      "t0": "a few thin aerial roots hang from a huge rubber tree over a misty river; water flows below.",
-      "t1": "in time-lapse the roots stretch across the river, twist around each other and thicken.",
-      "t2": "the roots fuse into a solid living bridge with handrails; mist rolls over it.",
-      "camera": "slow push in from the bank, slight rise",
-      "physics": "realistic time-lapse plant growth, bark texture, flowing water; no people",
+      "t0": "a living root bridge spans the misty jungle river.",
+      "t1": "mist rolls slowly under and over it.",
+      "t2": "leaves move and the water flows below.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "rushing river, dripping water, a deep organic creak"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true,
      "label_te": "పెరిగిన వంతెన"
     }
@@ -1303,14 +1303,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a small clear stream trickles between mossy boulders in heavy rain.",
-      "t1": "brown flood water surges round the bend and swallows the stones.",
-      "t2": "the torrent roars past, carrying broken bamboo poles downstream.",
-      "camera": "static low camera, slight shake",
-      "physics": "realistic water physics, spray and foam; no people",
+      "t0": "a brown flood roars between the rocks of the gorge.",
+      "t1": "the water surges and foams around the boulders.",
+      "t2": "spray and rain blow across the frame.",
+      "camera": "locked low shot, slight shake",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "rain, a rising roar of water, knocking stones"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ]
   },
@@ -1896,11 +1896,11 @@
      "motion": "zoom_in",
      "label": "FUSED ROOTS",
      "clip": {
-      "t0": "two separate roots are twisted around each other in a loose knot.",
-      "t1": "in time-lapse the roots swell and press together; the bark around the knot smooths.",
-      "t2": "the knot becomes one seamless joint as if it had always been one root.",
-      "camera": "slow macro push in",
-      "physics": "realistic time-lapse bark growth; no hands, no people",
+      "t0": "two living roots are twisted together in one tight knot, wet with rain.",
+      "t1": "a drop of water slides along the bark.",
+      "t2": "soft light moves across the joint.",
+      "camera": "very slow macro push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a soft creak of wood, forest ambience"
      },
      "clip_from": "still",
@@ -2436,11 +2436,11 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the officer stands at the foot of the boulder looking up; leaves move in the breeze.",
-      "t1": "the camera rises past the roots clasping the stone up to the tree's crown.",
-      "t2": "it reveals the long roots stretching out across the river like a bridge.",
-      "camera": "slow crane up and tilt",
-      "physics": "realistic leaves and mist; the man moves only slightly; the tree does not move",
+      "t0": "the officer stands looking up at the tree whose roots clasp the giant boulder.",
+      "t1": "leaves move and light shifts on the roots.",
+      "t2": "he slowly tilts his head back.",
+      "camera": "very slow tilt up",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "river, birds, wind in leaves"
      },
      "clip_from": "still"
@@ -2570,11 +2570,11 @@
      "motion": "zoom_in",
      "label": "GRANDFATHERS' BRIDGE",
      "clip": {
-      "t0": "the old man listens, then smiles slowly.",
-      "t1": "he turns and points at the root bridge behind him.",
-      "t2": "the camera follows his hand to the bridge in golden mist.",
-      "camera": "gentle pan from face to bridge",
-      "physics": "natural face and hand motion, the bridge stays still",
+      "t0": "the old man smiles, pointing back at the root bridge.",
+      "t1": "his smile widens a little and he nods.",
+      "t2": "mist drifts behind him.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "river, a soft laugh, birds"
      },
      "clip_from": "still",
@@ -3395,11 +3395,11 @@
      "motion": "zoom_in",
      "label": "THE GROOM MOVES IN",
      "clip": {
-      "t0": "a young man with a cloth bundle stands at the gate of a hillside house.",
-      "t1": "the bride's mother opens the door and gestures him in with a smile.",
-      "t2": "he steps inside; the family gathers around him.",
-      "camera": "slow push in from the gate",
-      "physics": "natural walking and gestures; faces stay consistent",
+      "t0": "the young groom stands at the door as the mother and grandmother welcome him.",
+      "t1": "the mother nods and smiles.",
+      "t2": "smoke from the hearth and their shawls move gently.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "birds, soft voices, a door creak"
      },
      "clip_from": "still",
@@ -4019,14 +4019,14 @@
      "motion": "zoom_in",
      "label": "HEAVEN'S NAVEL CORD",
      "clip": {
-      "t0": "a glowing cord stretches from a hilltop up into low clouds.",
-      "t1": "light pulses slowly along the cord; clouds swirl around it.",
-      "t2": "the camera rises along the cord into the glowing sky.",
-      "camera": "slow crane up along the cord",
-      "physics": "soft volumetric light, flowing clouds; no people",
+      "t0": "a glowing cord links the hilltop to the low clouds.",
+      "t1": "light pulses slowly up the cord.",
+      "t2": "clouds drift around it.",
+      "camera": "very slow tilt up",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a deep hum, wind"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "label_te": "స్వర్గపు బొడ్డుతాడు"
     }
    ],
@@ -4177,14 +4177,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the glowing cord snaps in a burst of light at the hilltop.",
-      "t1": "the low sky lifts away upward fast; clouds stream up with it.",
-      "t2": "the hills are left under a vast high blue sky; birds scatter.",
-      "camera": "wide static, slight tilt up",
-      "physics": "epic volumetric clouds and light; no people in close-up",
+      "t0": "green hills lie under a vast high sky, the last golden light far above.",
+      "t1": "the clouds drift slowly upward and away.",
+      "t2": "wind moves through the grass.",
+      "camera": "locked wide shot, very slow tilt up",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a snap, a deep rushing wind, then silence"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     }
    ],
@@ -4815,11 +4815,11 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the old man stands on the bank leaning on his stick, smiling.",
-      "t1": "a child runs across the living root bridge, arms out for balance.",
-      "t2": "the child reaches the far side and waves back; mist glows gold.",
-      "camera": "slow lateral track along the bank",
-      "physics": "natural running motion; the bridge does not sway unnaturally",
+      "t0": "the child walks on the living root bridge while the old man watches from the bank.",
+      "t1": "the child takes a few light steps, arms out for balance.",
+      "t2": "golden mist drifts under the bridge.",
+      "camera": "slow lateral track",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a child's laugh, the river, birds"
      },
      "clip_from": "still",

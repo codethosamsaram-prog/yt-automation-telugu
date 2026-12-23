@@ -825,14 +825,14 @@
      "motion": "zoom_in",
      "label": "VAULT B",
      "clip": {
-      "t0": "a torch beam finds an iron-bound door at the bottom of dark granite steps; dust floats.",
-      "t1": "the beam slides over two carved cobras on the door; a thin line of gold light glows under it.",
-      "t2": "the camera stops at the crack; the gold glow pulses once; the torch flickers.",
-      "camera": "slow push in down the steps, slight handheld sway",
-      "physics": "realistic torchlight, floating dust; the door stays shut; no people",
+      "t0": "the iron-bound vault door with two carved cobras stands at the bottom of dark steps.",
+      "t1": "the thin gold line under it glows a little brighter.",
+      "t2": "dust floats through the torch beam.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a low drone, dripping water, a faint metallic creak"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     }
    ]
@@ -1303,14 +1303,14 @@
      "motion": "zoom_in",
      "label": "DIVINE VISION",
      "clip": {
-      "t0": "a giant old tree stands in a misty forest clearing; a sage kneels before it.",
-      "t1": "the tree falls slowly in a shower of leaves and golden dust.",
-      "t2": "on the ground its trunk glows into the outline of a reclining Lord on a coiled serpent.",
-      "camera": "slow crane down from the treetops to the kneeling sage",
-      "physics": "realistic falling tree, leaves and dust; soft divine glow; respectful, no gore",
+      "t0": "the sage kneels before the great fallen tree whose glow shows the reclining Lord.",
+      "t1": "the golden glow pulses softly.",
+      "t2": "leaves and golden dust drift down.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a deep creak, a soft crash, temple bells far away"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "label_te": "దివ్య దర్శనం"
     }
    ]
@@ -1750,14 +1750,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "flames lick the wooden roof of an old Kerala temple at night.",
-      "t1": "the fire spreads along the tiled roofs; sparks swirl into the dark sky.",
-      "t2": "a roof section collapses in a burst of embers behind the stone walls.",
-      "camera": "slow push in from the temple tank",
-      "physics": "realistic fire, smoke and embers; distant small figures only; no injuries shown",
+      "t0": "flames burn along the wooden roofs of the old temple at night.",
+      "t1": "the fire flickers and climbs a little.",
+      "t2": "sparks and smoke rise into the dark sky.",
+      "camera": "locked shot, very slow push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "roaring fire, cracking wood, distant shouts, a temple bell"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ]
   },
@@ -1929,14 +1929,14 @@
      "motion": "zoom_in",
      "label": "THRIPPADIDANAM",
      "clip": {
-      "t0": "a king in white and gold kneels at the sanctum threshold holding his sword flat.",
-      "t1": "he lays the sword on the stone step and bows his head; lamp flames flicker.",
-      "t2": "priests behind him raise their hands; flower petals fall around the sword.",
-      "camera": "slow push in at floor level",
-      "physics": "realistic cloth, flames and falling petals; respectful, the idol only glimpsed",
+      "t0": "the king kneels at the sanctum threshold, his sword laid on the stone.",
+      "t1": "he slowly bows his head.",
+      "t2": "lamp flames flicker beside him.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "chanting, a conch, temple bells"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ]
   },
@@ -2310,14 +2310,14 @@
      "motion": "zoom_in",
      "label": "COBRAS!",
      "clip": {
-      "t0": "torchlight swings into a dark vault full of old chests and pots.",
-      "t1": "cobras rise one after another between the chests, hoods spreading.",
-      "t2": "a torch drops to the floor; the cobras sway in its light; shadows of fleeing men on the wall.",
-      "camera": "handheld push forward, then a quick stop",
-      "physics": "realistic snakes and fire; the men only as shadows; no bites, no gore",
+      "t0": "hooded cobras stand among old chests and pots in the torchlit vault.",
+      "t1": "they sway slowly from side to side.",
+      "t2": "the torchlight flickers on the wall.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "hissing, a dropped torch clattering, running feet"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true,
      "label_te": "నాగుపాములు!"
     }
@@ -3159,14 +3159,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "torch beams fall on an old wooden chest in a dark stone vault.",
-      "t1": "hands lift the heavy lid; dust rises; a gold glow spreads over their faces' shadows.",
-      "t2": "gold coins and gem-studded ornaments shine inside as the beams sweep over them.",
-      "camera": "slow push in over the shoulders",
-      "physics": "realistic dust, torchlight and metal reflections; faces stay in shadow",
+      "t0": "the old wooden chest stands open, gold coins and jewels shining inside.",
+      "t1": "a torch beam slides slowly over the gold.",
+      "t2": "dust drifts through the light.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a wooden creak, coins clinking, a gasp"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     }
    ],
@@ -3729,14 +3729,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "hands grip a rusted iron lever on an old iron-bound door under a temple.",
-      "t1": "they pull hard; rust dust falls but the lever does not move.",
-      "t2": "the hands let go; the torch beam settles on the carved cobra above the lever.",
-      "camera": "static close-up, then a slow tilt up",
-      "physics": "realistic strain, rust dust, torchlight; the door stays shut",
+      "t0": "gloved hands grip the rusted iron lever on the old door.",
+      "t1": "they pull hard and rust dust falls.",
+      "t2": "the lever does not move at all.",
+      "camera": "locked close-up",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "metal grinding, heavy breathing, a low drone"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ],
    "seed_beat": 98
@@ -4639,14 +4639,14 @@
      "motion": "zoom_in",
      "label": "WILL IT OPEN?",
      "clip": {
-      "t0": "a thin line of gold light glows around the edges of the cobra-carved vault door.",
-      "t1": "the glow brightens slowly; dust drifts in the beams; the carved cobras seem to watch.",
-      "t2": "the camera pulls back up the dark steps until the door is a small glowing shape below.",
-      "camera": "slow pull back and rise up the stairs",
-      "physics": "realistic light and dust; the door never opens; no people",
+      "t0": "the cobra-carved iron door glows with thin gold light at its edges.",
+      "t1": "the glow brightens slowly.",
+      "t2": "dust drifts in the beams.",
+      "camera": "very slow pull back",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a deep drone, a single temple bell, silence"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true,
      "label_te": "తెరుచుకుంటుందా?"
     }

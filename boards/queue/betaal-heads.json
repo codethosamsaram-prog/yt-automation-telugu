@@ -525,14 +525,14 @@
      "motion": "zoom_in",
      "label": "HEADS SWAPPED!",
      "clip": {
-      "t0": "a young woman kneels between two still young men on a temple floor; lamps flicker.",
-      "t1": "a ring of golden light glows around both their necks and spreads over their bodies.",
-      "t2": "both men slowly sit up, alive; the woman gasps and pulls back her hands.",
-      "camera": "slow push in at floor level, then a slight rise",
-      "physics": "realistic cloth, hair and flame; faces stay the same; no wounds, no blood",
+      "t0": "the young woman kneels between two still young men on the temple floor, a golden glow around them.",
+      "t1": "the golden glow pulses softly.",
+      "t2": "lamp flames flicker and she draws a slow breath.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a deep temple bell, a soft divine hum, a gasp"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true,
      "label_te": "తలలు మారాయి!"
     }
@@ -1287,11 +1287,11 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a small monkey holds a golden fruit in both paws and bites it.",
-      "t1": "the fruit cracks open and a brilliant red jewel inside catches the lamplight.",
-      "t2": "the jewel falls to the floor, glowing; the monkey jumps back startled.",
-      "camera": "slow push in on the fruit",
-      "physics": "realistic fur and fruit pulp; the jewel glows softly",
+      "t0": "the monkey holds the split golden fruit, a blazing red jewel inside.",
+      "t1": "the jewel glitters as the monkey tilts its head.",
+      "t2": "lamplight flickers on the fruit.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a crunch, a chime, gasps of courtiers"
      },
      "clip_from": "still"
@@ -1533,14 +1533,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a king kneels beside a shrouded body on the ash and rubs its arm.",
-      "t1": "the body's eyes snap open, glowing white, and it throws its head back laughing.",
-      "t2": "the king jumps back, sword up, as ash swirls around the laughing figure.",
-      "camera": "handheld push in, then a quick pull back",
-      "physics": "realistic cloth and ash; no gore; faces stay the same",
+      "t0": "the shrouded spirit laughs with its head back as the king leans away, sword in hand.",
+      "t1": "its shoulders shake with laughter.",
+      "t2": "fine ash swirls around them in the night wind.",
+      "camera": "locked shot, very slow push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a wild echoing laugh, jackals howling, fire crackle"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ]
   },
@@ -2481,11 +2481,11 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a young woman stands with bowed head in a temple courtyard at dusk.",
-      "t1": "the clouds part and a shaft of golden light pours down around her; petals rise.",
-      "t2": "she lifts her face to the light, eyes wide, hands opening.",
-      "camera": "slow tilt up from her to the sky",
-      "physics": "realistic light rays, cloth and petals; her face stays the same",
+      "t0": "the young woman stands in a shaft of golden light in the temple courtyard.",
+      "t1": "she slowly lifts her face to the light.",
+      "t2": "golden dust drifts down around her.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a deep divine hum, wind, a single bell"
      },
      "clip_from": "still"
@@ -2616,11 +2616,11 @@
      "motion": "zoom_in",
      "label": "LIFE!",
      "clip": {
-      "t0": "two young men lie still on a lamp-lit temple floor in a ring of golden light.",
-      "t1": "the light flares and both men take a sharp breath and sit up.",
-      "t2": "they stand and look at each other, confused, as the light fades.",
-      "camera": "slow orbit around the two men",
-      "physics": "realistic bodies, cloth and light; no wounds; faces stay the same",
+      "t0": "two young men sit up on the temple floor in a swirl of golden light.",
+      "t1": "they breathe and slowly turn their heads.",
+      "t2": "the golden light drifts and fades a little.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a rising divine hum, a gasp, a temple bell"
      },
      "clip_from": "still",
@@ -2990,14 +2990,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a king walks with a shrouded corpse over his shoulder through mist.",
-      "t1": "the corpse suddenly lifts off his shoulder and flies up into the dark.",
-      "t2": "it swoops to a twisted tree far away and hangs from a branch again.",
-      "camera": "camera whips up following the corpse, then holds wide",
-      "physics": "realistic cloth, mist and embers; no gore",
+      "t0": "the shrouded spirit floats in the night air above the king, near the twisted tree.",
+      "t1": "its shroud ripples as it drifts slowly away from him.",
+      "t2": "mist rolls low over the ground.",
+      "camera": "locked wide shot",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a whoosh, a fading laugh, an owl"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ],
    "seed_beat": 88
@@ -4140,14 +4140,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a king stands still beside a ritual fire, sword lowered.",
-      "t1": "he raises the sword high and swings it down in one bright arc.",
-      "t2": "sparks burst from the fire as the blade passes; the flames leap up.",
-      "camera": "low angle, slight slow motion",
-      "physics": "realistic sword, fire and embers; nothing graphic, no blood",
+      "t0": "the king stands beside the ritual fire with his sword raised.",
+      "t1": "the flames leap a little higher.",
+      "t2": "sparks rise and firelight moves along the blade.",
+      "camera": "locked low shot, very slow push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a ring of steel, a roar of fire"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ],
    "seed_beat": 131
@@ -4176,11 +4176,11 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a king kneels in a dark cremation ground with his head bowed.",
-      "t1": "a column of golden light descends and Lord Shiva appears within it, trident in hand.",
-      "t2": "the king looks up as the light spreads and the night turns gold around them.",
-      "camera": "slow tilt up from the king to the divine figure",
-      "physics": "realistic light, smoke and cloth; faces stay the same",
+      "t0": "Lord Shiva stands in blazing golden light before the kneeling king.",
+      "t1": "the light pulses softly around him.",
+      "t2": "embers and mist drift slowly upward.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a deep conch, a damaru drum, a rising choir"
      },
      "clip_from": "still",

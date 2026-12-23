@@ -626,11 +626,11 @@
      "motion": "zoom_in",
      "label": "VEIL = STONE?",
      "clip": {
-      "t0": "a dark gallery; only the marble statue's veiled face is faintly lit.",
-      "t1": "a spotlight slowly grows brighter and the thin stone veil seems to glow like cloth.",
-      "t2": "the light settles on the face under the veil; dust motes drift in the beam.",
-      "camera": "slow push in on the veiled face, slight rise",
-      "physics": "the statue never moves or changes shape; only light and dust move",
+      "t0": "the veiled marble bride stands in a dark gallery, a dim beam on her face.",
+      "t1": "the beam slowly grows brighter.",
+      "t2": "dust motes drift through the light.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a low hum, a soft piano note, a hush"
      },
      "clip_from": "still",
@@ -744,11 +744,11 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the small doorway at the top of the gilded clock is closed.",
-      "t1": "the door swings open and a tiny bearded figure glides out holding a hammer.",
-      "t2": "the figure lifts the hammer and strikes a small bell; it shivers.",
-      "camera": "static close-up from below, a slight push in",
-      "physics": "clockwork stiffness: the figure moves in small mechanical jerks; the clock body stays still",
+      "t0": "the tiny bearded metal figure stands in the open doorway of the gilded clock, hammer in hand.",
+      "t1": "his arm lifts the hammer a little.",
+      "t2": "light glints along the gold.",
+      "camera": "locked shot, very slow push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "ticking, a clockwork whirr, a clear bell strike"
      },
      "clip_from": "still"
@@ -1587,14 +1587,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the arched palace gate is open; the courtyard is quiet.",
-      "t1": "a line of merchants walks in through the gate, carrying crates and rolled carpets.",
-      "t2": "porters set the crates down and a lid is lifted; gold glints inside.",
-      "camera": "slow crane down from the arch to the courtyard",
-      "physics": "natural walking, cloth and dust moving; the palace stays solid",
+      "t0": "merchants with crates and rolled carpets walk through the arched palace gate.",
+      "t1": "they take a few slow steps into the courtyard.",
+      "t2": "dust drifts in the sunlight behind them.",
+      "camera": "locked shot, very slow push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "footsteps, voices in many languages, a cart creaking"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ]
   },
@@ -2311,11 +2311,11 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the wooden statue of the hooded man faces us; a mirror stands behind it.",
-      "t1": "the camera slowly arcs around the statue towards the mirror.",
-      "t2": "the mirror and then the back reveal a shy girl with a prayer book carved in the same wood.",
-      "camera": "slow 90-degree orbit around the statue",
-      "physics": "the statue is solid and unchanging; only the camera moves",
+      "t0": "the carved wooden statue stands on its pedestal, the mirror behind showing the girl on its back.",
+      "t1": "warm light slides slowly over the wood.",
+      "t2": "dust motes drift in the beam.",
+      "camera": "very slow slide to the right",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a soft creak, a low string note"
      },
      "clip_from": "still"
@@ -2540,11 +2540,11 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the minute hand clicks onto twelve; the little door is shut.",
-      "t1": "the door swings open and a tiny bearded metalsmith figure slides out with a hammer.",
-      "t2": "his helper figure beside him starts moving; the hammer rises.",
-      "camera": "slow push in from below",
-      "physics": "clockwork motion only: small jerky mechanical moves; the clock case stays still",
+      "t0": "the little door of the gilded clock is open and the small metalsmith stands inside it.",
+      "t1": "he lifts his hammer a little.",
+      "t2": "light glints on the gold around him.",
+      "camera": "slow push-in from below",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "loud ticking, a clockwork whirr, a hush in the crowd"
      },
      "clip_from": "still",
@@ -3807,14 +3807,14 @@
      "motion": "zoom_in",
      "label": "TO THE NATION!",
      "clip": {
-      "t0": "the tall carved palace doors are shut; dust sheets cover the treasures in darkness.",
-      "t1": "the doors swing open and warm morning light floods across the hall.",
-      "t2": "the dust sheets lift in the breeze, revealing statues and clocks glowing in the light.",
-      "camera": "slow dolly forward through the opening doors",
-      "physics": "realistic cloth and dust motion; the statues and the room stay solid",
+      "t0": "the great palace doors stand open and morning light falls into a hall of statues and clocks.",
+      "t1": "the sunbeams grow a little warmer.",
+      "t2": "dust drifts through the light.",
+      "camera": "very slow dolly forward",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a door creak, a rising string swell, birds outside"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true,
      "label_te": "దేశానికే!"
     }
@@ -4329,10 +4329,10 @@
      "motion": "zoom_in",
      "clip": {
       "t0": "the veiled marble bride stands in a soft pool of light.",
-      "t1": "the camera slowly circles her; the light turns warm gold.",
-      "t2": "the light settles on the veiled face; the gallery fades to black around her.",
-      "camera": "slow half orbit around the statue",
-      "physics": "the statue never moves; only light, dust and the camera move",
+      "t1": "the light slowly turns warm gold.",
+      "t2": "dust motes drift around her.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a soft piano phrase, a fading hum"
      },
      "clip_from": "still",

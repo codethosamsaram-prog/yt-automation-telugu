@@ -623,14 +623,14 @@
      "motion": "zoom_in",
      "label": "LONDON, 1860",
      "clip": {
-      "t0": "a foggy wet brick back yard in Victorian London, rain dripping from a drainpipe into puddles.",
-      "t1": "the camera glides low over the puddles towards a pale carved stone slab leaning on the black wall.",
-      "t2": "rain runs over hundreds of tiny carved figures on the slab as a faint warm glow catches them.",
-      "camera": "slow push in, low, steady",
-      "physics": "realistic rain, water drops and fog; the stone stays still and solid",
+      "t0": "the carved white slab leans on the black brick wall in the rain.",
+      "t1": "rain runs down over the tiny figures.",
+      "t2": "drops ripple in the puddles.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "rain on cobbles, a far horse cart, a dripping gutter"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     }
    ]
@@ -1422,14 +1422,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the white carved stupa stands in sunlight by the river.",
-      "t1": "seasons pass quickly: dust, rain and grass creep up over the carved slabs and the dome.",
-      "t2": "only a green-brown mound with a few pale stone corners is left, palms growing around it.",
-      "camera": "locked-off wide shot, very slow push in",
-      "physics": "time-lapse of grass, earth and shadows; the mound shape stays the same",
+      "t0": "the old stupa mound stands half covered by earth and grass, white stones showing.",
+      "t1": "wind moves the grass and bushes.",
+      "t2": "cloud shadows slide over the mound.",
+      "camera": "locked shot, very slow push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "wind, birds, a soft low drone"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ]
   },
@@ -1775,11 +1775,11 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a worker's hands dig into the brown earth of the mound.",
-      "t1": "the hands brush the soil away and a carved white stone with tiny figures appears.",
-      "t2": "the worker freezes, then calls out, other hands reaching in to clear more of the carving.",
-      "camera": "slow push in, close",
-      "physics": "realistic soil falling away; the carving stays sharp and still",
+      "t0": "a worker's hands rest on the carved white stone in the brown earth.",
+      "t1": "the fingers gently brush loose soil off one small figure.",
+      "t2": "dust drifts in the sunlight.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "scraping soil, a sharp intake of breath, distant voices"
      },
      "clip_from": "still"
@@ -2163,14 +2163,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a carved white stone fragment with a small seated figure rests on the rim of a glowing lime kiln.",
-      "t1": "a wooden pole pushes it; it tips and slides into the orange fire.",
-      "t2": "white smoke bursts up and the carving disappears into the glow.",
-      "camera": "slow push in, slightly high",
-      "physics": "real fire, embers and smoke; the stone falls naturally, no explosions",
+      "t0": "the carved white stone rests at the glowing mouth of the lime kiln.",
+      "t1": "the orange fire flickers behind it.",
+      "t2": "white smoke curls slowly upward.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "crackling fire, a heavy thud, wind"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ]
   },
@@ -3132,11 +3132,11 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "carved white slabs lie on a lawn in harsh sunlight, the grass dry.",
-      "t1": "the light darkens and heavy monsoon rain starts beating down on the carvings.",
-      "t2": "water floods the carved grooves, green moss creeping over the edges as the rain keeps falling.",
-      "camera": "slow push in, low",
-      "physics": "real rain, splashes and running water; the stones stay still",
+      "t0": "carved white slabs lie on the grass in heavy monsoon rain.",
+      "t1": "rain beats on the stone and splashes.",
+      "t2": "water runs along the carved grooves.",
+      "camera": "locked shot, very slow push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "heavy rain, thunder far away"
      },
      "clip_from": "still"
@@ -3496,14 +3496,14 @@
      "motion": "zoom_in",
      "label": "1859",
      "clip": {
-      "t0": "a three-masted cargo ship sails out over grey waves, crates lashed on its deck.",
-      "t1": "a big wave lifts the bow and spray bursts over the crates.",
-      "t2": "the ship heels and carries on towards a dark horizon.",
-      "camera": "slow tracking shot alongside, then drifting back",
-      "physics": "realistic ocean waves, spray and sails in wind",
+      "t0": "the three-masted cargo ship sails through grey waves, crates on its deck.",
+      "t1": "the bow lifts slowly over a wave.",
+      "t2": "spray blows across the deck.",
+      "camera": "slow tracking shot alongside",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "waves, creaking wood, wind in the rigging"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     },
     {
      "footage": "sea waves",
@@ -3721,11 +3721,11 @@
      "label": "FOUND",
      "label_te": "దొరికింది",
      "clip": {
-      "t0": "darkness in a brick cellar; a lantern swings into frame.",
-      "t1": "the lantern light sweeps across crates and lands on a pale carved stone slab.",
-      "t2": "the carvings of tiny figures glow gold in the beam as the lantern stops still in front of it.",
-      "camera": "slow push in towards the slab",
-      "physics": "realistic lantern flame, dust motes in the beam; the slab stays still",
+      "t0": "a hand holds a lantern before the pale carved slab in the dark cellar.",
+      "t1": "the lantern sways a little and its light moves over the figures.",
+      "t2": "dust drifts in the glow.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "footsteps on stone, a creak, a low swell of music"
      },
      "clip_from": "still",
@@ -3976,11 +3976,11 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a dark coach house full of sacks, broken furniture and rubbish, a thin beam of light from the door.",
-      "t1": "dust drifts through the beam; the camera moves slowly over the heaps.",
-      "t2": "a carved lotus medallion and tiny figures show between the sacks, grey with dust.",
-      "camera": "slow push in, slightly low",
-      "physics": "dust motes drifting, no moving objects",
+      "t0": "carved white slabs lie under sacks and broken chairs in the dark coach house.",
+      "t1": "the thin beam of light brightens a little.",
+      "t2": "dust drifts slowly through it.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "silence, a drip, a distant cart"
      },
      "clip_from": "still"
@@ -4795,14 +4795,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "dusk at the ruined Amaravati stupa, broken carved pillars in front, the river behind.",
-      "t1": "one by one small oil lamps flicker alight around the old pillars.",
-      "t2": "far away on the horizon the lights of construction cranes switch on as the lamps glow brighter.",
-      "camera": "slow crane up and back",
-      "physics": "real lamp flames and evening haze; nothing in the ruins moves",
+      "t0": "small oil lamps burn around the old Amaravati pillars at dusk, the river behind.",
+      "t1": "the flames flicker softly.",
+      "t2": "the far lights shimmer on the river.",
+      "camera": "very slow pull back",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "evening birds, river water, a soft temple-like bell"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     }
    ],

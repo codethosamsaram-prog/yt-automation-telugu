@@ -537,14 +537,14 @@
      "motion": "zoom_in",
      "label": "ONE MOMENT?",
      "clip": {
-      "t0": "a lone giant warrior stands between two vast armies, his bow lowered.",
-      "t1": "he raises the bow and draws a glowing saffron arrow; dust swirls around him.",
-      "t2": "the arrow-tip flares bright red as both armies freeze and look at him.",
-      "camera": "slow push in from behind his shoulder, then a slight rise",
-      "physics": "realistic cloth, hair and dust; the warrior's face and bow stay the same",
+      "t0": "the lone giant warrior stands on the rise with his bow drawn, both armies far below.",
+      "t1": "the arrow-tip glows a little brighter saffron red.",
+      "t2": "his cloth and the dust move in the wind.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "wind, a deep war drum, a rising conch"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true,
      "label_te": "ఒక్క క్షణం?"
     }
@@ -1609,14 +1609,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a princess strikes the golden chain of her swing.",
-      "t1": "lions, tigers, boars and shadowy demons burst out of the glowing chain and leap forward.",
-      "t2": "the giant guest in the centre laughs as they rush at him.",
-      "camera": "fast push in, slight shake",
-      "physics": "magical beasts made of shadow and light; the giant's face stays the same",
+      "t0": "the golden chain glows as lions, tigers and boars stand around the calm giant guest.",
+      "t1": "the nearest lion takes one step and roars.",
+      "t2": "golden sparks and dust drift through the hall.",
+      "camera": "locked shot, very slow push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "roars, a metallic clang, a deep whoosh"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     },
     {
      "search": "Indian demon painting museum",
@@ -1778,14 +1778,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a princess rises from a golden palace with a giant warrior on her back.",
-      "t1": "she flies through golden clouds, attendants carrying treasure behind her.",
-      "t2": "the walls of a great city appear below as she descends.",
-      "camera": "tracking shot alongside, then tilt down",
-      "physics": "realistic cloth and hair in the wind; faces stay the same",
+      "t0": "the princess glides through golden clouds with the giant warrior on her back.",
+      "t1": "clouds slide slowly past them.",
+      "t2": "her silk and hair stream in the wind.",
+      "camera": "slow tracking shot alongside",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "wind, a soft choir, temple bells far below"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ]
   },
@@ -2285,11 +2285,11 @@
      "motion": "zoom_in",
      "label": "RARE POWER",
      "clip": {
-      "t0": "a warrior kneels at a small seaside shrine at dawn.",
-      "t1": "a ring of golden light opens in the sky and radiant goddesses appear inside it.",
-      "t2": "light pours down onto the warrior as petals fall around him.",
-      "camera": "slow crane up and tilt",
-      "physics": "divine light and petals; the warrior's face stays the same",
+      "t0": "the warrior kneels before radiant goddesses in a ring of light above the shrine.",
+      "t1": "the ring of light pulses softly.",
+      "t2": "a few petals fall slowly around him.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a rising choir, bells, the sea"
      },
      "clip_from": "still",
@@ -2908,14 +2908,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a giant young warrior lifts an exhausted giant high above his head.",
-      "t1": "he strides across the wet sand towards crashing waves.",
-      "t2": "he stops at the edge of the surf, arms raised, as lightning flashes.",
-      "camera": "tracking shot from the side, then low angle",
-      "physics": "realistic weight and wind; both faces stay the same",
+      "t0": "the young giant warrior stands on wet sand holding the other giant above his head.",
+      "t1": "he takes one slow heavy step towards the waves.",
+      "t2": "a wave breaks and foam runs past his feet.",
+      "camera": "locked low shot",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "crashing waves, thunder, heavy footsteps"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ],
    "seed_beat": 82
@@ -3678,14 +3678,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a glowing arrow shoots high into the sky above two vast armies.",
-      "t1": "it bursts and a shower of glowing red ash rains down over both armies.",
-      "t2": "red specks settle on helmets and shoulders as warriors look up in fear.",
-      "camera": "wide static, slight tilt down",
-      "physics": "fine glowing ash drifting realistically in the wind",
+      "t0": "glowing red ash fills the sky above two vast armies.",
+      "t1": "the red specks fall slowly like rain.",
+      "t2": "warriors in front stand still, looking up.",
+      "camera": "locked wide shot, very slow tilt down",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a whoosh, a soft burst, murmurs of fear"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     },
     {
@@ -3888,14 +3888,14 @@
      "motion": "zoom_in",
      "label": "THE CHAKRA!",
      "clip": {
-      "t0": "kings applaud in a war tent as a giant warrior speaks.",
-      "t1": "a blazing golden discus leaves a divine finger and streaks across the tent.",
-      "t2": "the light flashes white and the applause freezes; the warrior is hidden by the glare.",
-      "camera": "fast whip pan following the discus",
-      "physics": "light and motion only; no blood, no wound shown",
+      "t0": "the blazing golden discus spins above the divine finger in the war tent.",
+      "t1": "its light grows brighter and flickers on the tent cloth.",
+      "t2": "kings in the background stand frozen in shock.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a rising metallic whine, a sharp ring, sudden silence"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true,
      "label_te": "చక్రం!"
     }
@@ -4287,11 +4287,11 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a calm giant head rests on a rocky peak at dawn, eyes closed.",
-      "t1": "the eyes open as far below two vast armies charge into each other.",
-      "t2": "dust rises over the battlefield and the head watches without blinking.",
-      "camera": "slow push past the head towards the battlefield",
-      "physics": "the head stays still and calm; only dust, banners and armies move",
+      "t0": "the calm giant head rests on the rocky peak at dawn, eyes open, looking down.",
+      "t1": "dust drifts slowly over the far battlefield.",
+      "t2": "the dawn light warms the side of his face.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "wind, distant war drums, a low choir"
      },
      "clip_from": "still"
@@ -4518,11 +4518,11 @@
      "motion": "zoom_in",
      "label": "HARIHARA",
      "clip": {
-      "t0": "battle smoke hangs over a dark field.",
-      "t1": "a towering divine figure steps out of the smoke: one half Shiva with a trident, one half Vishnu with a discus.",
-      "t2": "both halves glow, silver on the left and gold on the right, as the smoke parts.",
-      "camera": "slow low push in, slight tilt up",
-      "physics": "a calm divine figure; smoke and light move, the figure stays the same",
+      "t0": "the towering divine warrior, half Shiva and half Vishnu, stands in battle smoke.",
+      "t1": "he takes one slow step forward.",
+      "t2": "smoke drifts past as both halves glow softly, silver and gold.",
+      "camera": "slow low push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a deep drone, a conch and a damaru together"
      },
      "clip_from": "still",
