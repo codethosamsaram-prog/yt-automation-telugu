@@ -73,9 +73,16 @@
   },
   "boards/2026-12-21.json": {
    "board_id": "kailasa",
-   "done": 9,
+   "done": 6,
    "total": 10,
-   "pct": 90,
+   "pct": 60,
+   "ready": true
+  },
+  "boards/2026-12-22.json": {
+   "board_id": "chandrayaan3",
+   "done": 7,
+   "total": 8,
+   "pct": 88,
    "ready": true
   }
  }
