@@ -5,7 +5,7 @@
  "title": "ఈ తలుపు ఎందుకు తెరవరు?! | Padmanabhaswamy Temple Vault B Mystery Telugu",
  "title_b": "తెరవని గది వెనుక ఏముంది?! | Anantha Padmanabhaswamy Temple Secret Telugu",
  "thumbnail_text": "పాముల తలుపు|ఎందుకు తెరవరు?!",
- "thumbnail_visual": "a massive ancient iron-bound vault door deep under a Kerala temple with two huge carved cobras rearing across it; one clear mystery detail: blazing gold light pouring out through the crack under the sealed door onto heaps of gold coins on the granite steps; torchlight, saturated gold and deep teal shadows, eerie and forbidden",
+ "thumbnail_visual": "a massive ancient iron-bound vault door deep under a Kerala temple with one huge carved cobra rearing at its centre; one clear mystery detail: blazing gold light pouring out through the crack under the sealed door onto heaps of gold coins on the granite steps; torchlight, saturated gold and deep teal shadows, eerie and forbidden",
  "thumbnail_badge": "నిజమైన కథ",
  "thumbnail_variants": [
   {
@@ -18,7 +18,7 @@
   }
  ],
  "description": [
-  "తిరువనంతపురం శ్రీ పద్మనాభస్వామి ఆలయం కింద ఆరు నేలమాళిగలు. ట్వెంటీ ఎలెవెన్‌లో సుప్రీం కోర్టు ఆదేశంతో ఐదు తెరిచారు, బంగారు నాణేలు, కిరీటాలు, రత్నాలు బయటపడ్డాయి. కానీ రెండు నాగుపాముల చిహ్నం ఉన్న బి గది మాత్రం ఈ రోజుకీ మూసే ఉంది. ఎందుకు?",
+  "తిరువనంతపురం శ్రీ పద్మనాభస్వామి ఆలయం కింద ఆరు నేలమాళిగలు. ట్వెంటీ ఎలెవెన్‌లో సుప్రీం కోర్టు ఆదేశంతో ఐదు తెరిచారు, బంగారు నాణేలు, కిరీటాలు, రత్నాలు బయటపడ్డాయి. కానీ నాగుపాము చిహ్నం ఉన్న బి గది మాత్రం ఈ రోజుకీ మూసే ఉంది. ఎందుకు?",
   "పన్నెండు వేల ఎనిమిది సాలగ్రామాల విగ్రహం, రాజ్యాన్నే దేవుడికి ఇచ్చిన మార్తాండ వర్మ, నైన్టీన్ థర్టీ త్రీ పుస్తకంలోని నాగుపాముల కథ, ఒక్క మనిషి వేసిన కేసు, ఆడిట్ రిపోర్టు ట్విస్ట్, ట్వెంటీ ట్వెంటీ తీర్పు... అన్నీ కోర్టు రికార్డులు, పుస్తకాల ఆధారాలతో. అంచనాలను అంచనాలుగా, నమ్మకాలను నమ్మకాలుగా చెప్పాం.",
   "The Sree Padmanabhaswamy Temple in Thiruvananthapuram has six vaults. In 2011 a Supreme Court-ordered inventory opened five and found gold coins, gem-set crowns and idols that the media estimated at Rs 1 lakh crore or more (no official valuation exists). Vault B, with a serpent sign on its door, was never inventoried, and in 2020 the Supreme Court left the decision to the temple committees. Strongest sources: Supreme Court of India, Sri Marthanda Varma vs. State of Kerala (13 July 2020); Chakrabarti & Venkatraman, God's Wealth, Monetized Gold, and Cultural Policy (IIM Ahmedabad); E. G. Hatch, Travancore (1933); Incredible India (Ministry of Tourism); The Hindu (2011)."
  ],
@@ -803,30 +803,30 @@
  ],
  "beats": [
   {
-   "narration": "ఒక గుడి కింద... ఒక ఇనుప తలుపు ఉంది. దాని మీద రెండు నాగుపాములు!",
-   "narration_roman": "Oka gudi kinda... oka inupa thalupu undhi. Dhaani meedha rendu naagupaamulu!",
+   "narration": "ఒక గుడి కింద... ఒక ఇనుప తలుపు ఉంది. దాని మీద ఒక నాగుపాము గుర్తు!",
+   "narration_roman": "Oka gudi kinda... oka inupa thalupu undhi. Dhaani meedha oka naagupaamu gurthu!",
    "chapter": 0,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
-   "visual": "a massive iron-bound vault door deep under a Kerala temple with two huge cobras carved across it",
+   "visual": "a massive iron-bound vault door deep under a Kerala temple with one large carved cobra emblem at its centre",
    "shots": [
     {
      "still": {
-      "subject": "a massive iron-bound vault door deep under a Kerala temple with two huge cobras carved across it",
+      "subject": "a massive iron-bound vault door deep under a Kerala temple with one large carved cobra emblem at its centre",
       "moment": "the impossible moment: a thin line of gold light glows through the crack under the sealed door",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "orange torchlight in total darkness, hard shadows",
       "camera": "slow low-angle push from the bottom step, 24 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "rust, old brass rivets, carved cobra hoods with stone eyes, dust in the torch beam, granite steps",
+      "details": "rust, old brass rivets, a carved cobra hood with stone eyes, dust in the torch beam, granite steps",
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
      "label": "VAULT B",
      "clip": {
-      "t0": "the iron-bound vault door with two carved cobras stands at the bottom of dark steps.",
+      "t0": "the iron-bound vault door with one carved cobra emblem stands at the bottom of dark steps.",
       "t1": "the thin gold line under it glows a little brighter.",
       "t2": "dust floats through the torch beam.",
       "camera": "very slow smooth push-in",
@@ -906,7 +906,7 @@
       "subject": "a cut-away view under a Kerala temple showing six stone chambers around the sanctum, one of them dark",
       "moment": "six vaults",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "orange torchlight in total darkness, hard shadows",
       "camera": "isometric wide, 35 mm lens",
@@ -921,8 +921,8 @@
    ]
   },
   {
-   "narration": "ఇది కేరళ రాజధాని తిరువనంతపురంలో ఉన్న... శ్రీ పద్మనాభస్వామి ఆలయం.",
-   "narration_roman": "Idhi Kerala raajadhaani Thiruvananthapuramlo unna... Sree Padmanabhaswamy aalayam.",
+   "narration": "ఇది కేరళ రాజధాని తిరువనంతపురంలో ఉన్న, శ్రీ పద్మనాభస్వామి ఆలయం.",
+   "narration_roman": "Idhi Kerala raajadhaani Thiruvananthapuramlo unna, Sree Padmanabhaswamy aalayam.",
    "chapter": 0,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -950,8 +950,8 @@
    ]
   },
   {
-   "narration": "హైదరాబాద్ నుంచి దక్షిణంగా వెళ్తే... భారతదేశం చివరి అంచు దగ్గర, సముద్రం పక్కనే.",
-   "narration_roman": "Hyderabad nunchi dhakshinangaa velthe... Bhaarathadhesham chivari anchu dhaggara, samudhram pakkane.",
+   "narration": "హైదరాబాద్ నుంచి దక్షిణంగా వెళ్తే భారతదేశం చివరి అంచు దగ్గర, సముద్రం పక్కనే.",
+   "narration_roman": "Hyderabad nunchi dhakshinangaa velthe Bhaarathadhesham chivari anchu dhaggara, samudhram pakkane.",
    "chapter": 0,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1014,8 +1014,8 @@
    }
   },
   {
-   "narration": "ఆ గదిలో ఏముందో... ఎవరికీ ఖచ్చితంగా తెలియదు. కోర్టుకు కూడా!",
-   "narration_roman": "Aa gadhilo emundho... evarikee khachchithangaa theliyadhu. Courtku kooda!",
+   "narration": "ఆ గదిలో ఏముందో ఎవరికీ పక్కాగా తెలియదు. కోర్టుకు కూడా!",
+   "narration_roman": "Aa gadhilo emundho evarikee pakkaagaa theliyadhu. Courtku kooda!",
    "chapter": 0,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1039,8 +1039,8 @@
    ]
   },
   {
-   "narration": "ఆ తలుపు తెరిస్తే పెద్ద అపశకునం అని... అక్కడ తరతరాలుగా నమ్మకం.",
-   "narration_roman": "Aa thalupu theristhe peddha apashakunam ani... akkada tharatharaalugaa nammakam.",
+   "narration": "తలుపు తెరిస్తే పెద్ద అపశకునం అని, అక్కడ తరతరాలుగా నమ్మకం.",
+   "narration_roman": "Thalupu theristhe peddha apashakunam ani, akkada tharatharaalugaa nammakam.",
    "chapter": 0,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1051,12 +1051,12 @@
       "subject": "@priest standing before the cobra-carved vault door, one hand raised in warning",
       "moment": "the moment of a warning",
       "people": "@priest",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "orange torchlight in total darkness, hard shadows",
       "camera": "medium close-up, 85 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "oil lamp in the other hand, the carved cobras behind him, sandal paste on his forehead",
+      "details": "oil lamp in the other hand, the carved cobra emblem behind him, sandal paste on his forehead",
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
@@ -1066,8 +1066,8 @@
    ]
   },
   {
-   "narration": "ఆ రెండు పాముల తలుపు వెనుక... అసలు కథ ఏంటి? చివరి వరకూ చూడండి.",
-   "narration_roman": "Aa rendu paamula thalupu venuka... asalu katha enti? Chivari varakoo choodandi.",
+   "narration": "మరి ఆ పాము గుర్తు ఉన్న తలుపు వెనుక... అసలు కథ ఏంటి? చివరి వరకూ చూడండి.",
+   "narration_roman": "Mari aa paamu gurthu unna thalupu venuka... asalu katha enti? Chivari varakoo choodandi.",
    "chapter": 0,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1078,7 +1078,7 @@
       "subject": "extreme close-up of a carved stone cobra eye on the old vault door, torchlight sliding across it",
       "moment": "the question",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "orange torchlight in total darkness, hard shadows",
       "camera": "macro shot, 100 mm lens",
@@ -1124,8 +1124,8 @@
    ]
   },
   {
-   "narration": "తిరువనంతపురం అంటే... శ్రీ అనంత పద్మనాభస్వామి నేల అని అర్థం.",
-   "narration_roman": "Thiruvananthapuram ante... Sree Anantha Padmanabhaswamy nela ani artham.",
+   "narration": "తిరువనంతపురం అంటే శ్రీ అనంత పద్మనాభస్వామి నేల అని అర్థం.",
+   "narration_roman": "Thiruvananthapuram ante Sree Anantha Padmanabhaswamy nela ani artham.",
    "chapter": 1,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1154,8 +1154,8 @@
    ]
   },
   {
-   "narration": "ఈ ఆలయం ఏడు ఎకరాల ప్రాంగణం. పాత కోట గోడల లోపల... ఎనిమిది ద్వారాలతో ఉంటుంది.",
-   "narration_roman": "Ee aalayam edu ekaraala praanganam. Paatha kota godala lopala... enimidhi dhvaaraalatho untundhi.",
+   "narration": "ఈ ఆలయం ఏడు ఎకరాల ప్రాంగణం. పాత కోట గోడల లోపల, ఎనిమిది ద్వారాలతో ఉంటుంది.",
+   "narration_roman": "Ee aalayam edu ekaraala praanganam. Paatha kota godala lopala, enimidhi dhvaaraalatho untundhi.",
    "chapter": 1,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1176,8 +1176,8 @@
    }
   },
   {
-   "narration": "గర్భగుడి లోపల విష్ణువు... వెయ్యి పడగల ఆదిశేషుడి మీద పడుకున్న రూపంలో ఉంటాడు.",
-   "narration_roman": "Garbhagudi lopala Vishnuvu... veyyi padagala Aadhisheshudi meedha padukunna roopamlo untaadu.",
+   "narration": "గర్భగుడి లోపల విష్ణువు వెయ్యి పడగల ఆదిశేషుడి మీద పడుకున్న రూపంలో ఉంటాడు.",
+   "narration_roman": "Garbhagudi lopala Vishnuvu veyyi padagala Aadhisheshudi meedha padukunna roopamlo untaadu.",
    "chapter": 1,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1230,8 +1230,8 @@
    ]
   },
   {
-   "narration": "కథ ప్రకారం, విల్వమంగళం స్వామి పూజ చేస్తుంటే... ఒక చిన్న పిల్లాడు అల్లరి చేసేవాడు.",
-   "narration_roman": "Katha prakaaram, Vilvamangalam Swami pooja chesthunte... oka chinna pillaadu allari chesevaadu.",
+   "narration": "కథ ప్రకారం, విల్వమంగళం స్వామి పూజ చేస్తుంటే, ఒక చిన్న పిల్లాడు అల్లరి చేసేవాడు.",
+   "narration_roman": "Katha prakaaram, Vilvamangalam Swami pooja chesthunte, oka chinna pillaadu allari chesevaadu.",
    "chapter": 1,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1255,8 +1255,8 @@
    ]
   },
   {
-   "narration": "స్వామి కోపంగా తోసేశాడు. ఆ పిల్లాడు... అనంతన్‌కాడుకు రా అని చెప్పి మాయమయ్యాడట.",
-   "narration_roman": "Swami kopangaa thosheshaadu. Aa pillaadu... Ananthankaaduku raa ani cheppi maayamayyaadata.",
+   "narration": "స్వామి కోపంగా తోసేశాడు. ఆ పిల్లాడు, అనంతన్‌కాడుకు రా అని చెప్పి మాయమయ్యాడట.",
+   "narration_roman": "Swami kopangaa thosheshaadu. Aa pillaadu, Ananthankaaduku raa ani cheppi maayamayyaadata.",
    "chapter": 1,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1317,8 +1317,8 @@
    ]
   },
   {
-   "narration": "ఆ చోటే ఈ గుడి కట్టారని... తాళపత్రాల్లో రాసి ఉందని చెబుతారు.",
-   "narration_roman": "Aa chote ee gudi kattaarani... thaalapathraallo raasi undhani chebuthaaru.",
+   "narration": "ఆ చోటే ఈ గుడి కట్టారని తాళపత్రాల్లో రాసి ఉందని చెబుతారు.",
+   "narration_roman": "Aa chote ee gudi kattaarani thaalapathraallo raasi undhani chebuthaaru.",
    "chapter": 1,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1342,8 +1342,8 @@
    ]
   },
   {
-   "narration": "ఇంకో కథ కూడా ఉంది. పొలంలో పనిచేసే ఒక పులయ మహిళకు... అడవిలో ఒక పసిబిడ్డ దొరికిందట.",
-   "narration_roman": "Inko katha kooda undhi. Polamlo panichese oka Pulaya mahilaku... adavilo oka pasibidda dhorikindhata.",
+   "narration": "ఇంకో కథ కూడా ఉంది. పొలంలో పనిచేసే ఒక పులయ మహిళకు అడవిలో ఒక పసిబిడ్డ దొరికిందట.",
+   "narration_roman": "Inko katha kooda undhi. Polamlo panichese oka Pulaya mahilaku adavilo oka pasibidda dhorikindhata.",
    "chapter": 1,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1398,8 +1398,8 @@
    ]
   },
   {
-   "narration": "ఆ బిడ్డే విష్ణువని రాజుకు తెలిసి... అదే చోట గుడి కట్టించాడని ఆ కథ చెబుతుంది.",
-   "narration_roman": "Aa bidde Vishnuvani raajuku thelisi... adhe chota gudi kattinchaadani aa katha chebuthundhi.",
+   "narration": "ఆ బిడ్డే విష్ణువని రాజుకు తెలిసి అదే చోట గుడి కట్టించాడని ఆ కథ చెబుతుంది.",
+   "narration_roman": "Aa bidde Vishnuvani raajuku thelisi adhe chota gudi kattinchaadani aa katha chebuthundhi.",
    "chapter": 1,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1421,8 +1421,8 @@
    }
   },
   {
-   "narration": "ఈ గుడి ప్రస్తావన... తొమ్మిదో శతాబ్దపు తమిళ ఆళ్వారు నమ్మాళ్వారు పాటల్లోనే ఉంది.",
-   "narration_roman": "Ee gudi prasthaavana... thommidho shathaabdhapu Thamila Aalvaaru Nammaalvaaru paatallone undhi.",
+   "narration": "ఈ గుడి ప్రస్తావన తొమ్మిదో శతాబ్దపు తమిళ ఆళ్వారు నమ్మాళ్వారు పాటల్లోనే ఉంది.",
+   "narration_roman": "Ee gudi prasthaavana thommidho shathaabdhapu Thamila Aalvaaru Nammaalvaaru paatallone undhi.",
    "chapter": 1,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1450,8 +1450,8 @@
    ]
   },
   {
-   "narration": "అంతకంటే ముందే, ఐదో శతాబ్దపు తమిళ కావ్యం శిలప్పదికారంలో కూడా... ఈ గుడి ప్రస్తావన ఉంది అంటారు.",
-   "narration_roman": "Anthakante mundhe, aidho shathaabdhapu Thamila kaavyam Shilappadhikaaramlo kooda... ee gudi prasthaavana undhi antaaru.",
+   "narration": "అంతకంటే ముందే, ఐదో శతాబ్దపు తమిళ కావ్యం శిలప్పదికారంలో కూడా ఈ గుడి ప్రస్తావన ఉంది అంటారు.",
+   "narration_roman": "Anthakante mundhe, aidho shathaabdhapu Thamila kaavyam Shilappadhikaaramlo kooda ee gudi prasthaavana undhi antaaru.",
    "chapter": 1,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1475,8 +1475,8 @@
    ]
   },
   {
-   "narration": "అందుకే ఇది... ఆళ్వారులు పాడిన విష్ణువు నూట ఎనిమిది దివ్యదేశాల్లో ఒకటి.",
-   "narration_roman": "Andhuke idhi... Aalvaarulu paadina Vishnuvu noota enimidhi dhivyadheshaallo okati.",
+   "narration": "అందుకే ఇది ఆళ్వారులు పాడిన విష్ణువు నూట ఎనిమిది దివ్యదేశాల్లో ఒకటి.",
+   "narration_roman": "Andhuke idhi Aalvaarulu paadina Vishnuvu noota enimidhi dhivyadheshaallo okati.",
    "chapter": 1,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1534,8 +1534,8 @@
    "callout_sub": "అనంతశయన విగ్రహం"
   },
   {
-   "narration": "అంత పెద్దది కాబట్టి... ఒకేసారి కనిపించదు. మూడు ద్వారాల్లోంచి చూడాలి.",
-   "narration_roman": "Antha peddhadhi kaabatti... okesaari kanipinchadhu. Moodu dhvaaraallonchi choodaali.",
+   "narration": "అంత పెద్దది కాబట్టి ఒకేసారి కనిపించదు. మూడు ద్వారాల్లోంచి చూడాలి.",
+   "narration_roman": "Antha peddhadhi kaabatti okesaari kanipinchadhu. Moodu dhvaaraallonchi choodaali.",
    "chapter": 1,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1623,8 +1623,8 @@
    "callout_sub": "సాలగ్రామాలు"
   },
   {
-   "narration": "అవి నేపాల్‌లోని గండకి నది నుంచి వచ్చిన... పవిత్రమైన నల్ల రాళ్ళు.",
-   "narration_roman": "Avi Nepaallo Gandaki nadhi nunchi vachchina... pavithramaina nalla raallu.",
+   "narration": "అవి నేపాల్‌లోని గండకి నది నుంచి వచ్చిన పవిత్రమైన నల్ల రాళ్ళు.",
+   "narration_roman": "Avi Nepaallo Gandaki nadhi nunchi vachchina pavithramaina nalla raallu.",
    "chapter": 1,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1679,8 +1679,8 @@
    }
   },
   {
-   "narration": "సెవెన్టీన్ థర్టీ నైన్‌లో వాటిని కటుశర్కర యోగం అనే మూలికల మిశ్రమంతో కలిపి... విగ్రహం చేశారు.",
-   "narration_roman": "Seventeen thirty ninelo vaatini Katusharkara Yogam ane moolikala mishramantho kalipi... vigraham chesaaru.",
+   "narration": "సెవెన్టీన్ థర్టీ నైన్‌లో వాటిని కటుశర్కర యోగం అనే మూలికల మిశ్రమంతో కలిపి, విగ్రహం చేశారు.",
+   "narration_roman": "Seventeen thirty ninelo vaatini Katusharkara Yogam ane moolikala mishramantho kalipi, vigraham chesaaru.",
    "chapter": 1,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1763,8 +1763,8 @@
    ]
   },
   {
-   "narration": "సెవెన్టీన్ ట్వెంటీ నైన్‌లో రాజైన మార్తాండ వర్మ... ఆ గుడిని మళ్ళీ కట్టించాడు.",
-   "narration_roman": "Seventeen twenty ninelo raajaina Maarthaanda Varma... aa gudini malli kattinchaadu.",
+   "narration": "సెవెన్టీన్ ట్వెంటీ నైన్‌లో రాజైన మార్తాండ వర్మ, ఆ గుడిని మళ్ళీ కట్టించాడు.",
+   "narration_roman": "Seventeen twenty ninelo raajaina Maarthaanda Varma, aa gudini malli kattinchaadu.",
    "chapter": 2,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1792,8 +1792,8 @@
    ]
   },
   {
-   "narration": "ఆయన యుద్ధాలతో... కన్యాకుమారి నుంచి కొచ్చి వరకూ ఒక పెద్ద రాజ్యం కట్టాడు.",
-   "narration_roman": "Aayana yuddhaalatho... Kanyaakumaari nunchi Kochchi varakoo oka peddha raajyam kattaadu.",
+   "narration": "ఆయన యుద్ధాలతో కన్యాకుమారి నుంచి కొచ్చి వరకూ ఒక పెద్ద రాజ్యం కట్టాడు.",
+   "narration_roman": "Aayana yuddhaalatho Kanyaakumaari nunchi Kochchi varakoo oka peddha raajyam kattaadu.",
    "chapter": 2,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1856,8 +1856,8 @@
    }
   },
   {
-   "narration": "కానీ ఆ యుద్ధాల్లో చనిపోయిన వేలమంది... ఆయన్ని బాగా కలచివేశారని చెబుతారు.",
-   "narration_roman": "Kaani aa yuddhaallo chanipoyina velamandhi... aayanni baagaa kalachivesaarani chebuthaaru.",
+   "narration": "కానీ ఆ యుద్ధాల్లో చనిపోయిన వేలమంది ఆయన్ని బాగా కలచివేశారని చెబుతారు.",
+   "narration_roman": "Kaani aa yuddhaallo chanipoyina velamandhi aayanni baagaa kalachivesaarani chebuthaaru.",
    "chapter": 2,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1881,8 +1881,8 @@
    ]
   },
   {
-   "narration": "అప్పుడు ఆయన చేసిన పని... చరిత్రలోనే చాలా అరుదైనది.",
-   "narration_roman": "Appudu aayana chesina pani... charithralone chaalaa arudhainadhi.",
+   "narration": "అప్పుడు ఆయన చేసిన పని మామూలు విషయం కాదు. చరిత్రలోనే చాలా అరుదైనది.",
+   "narration_roman": "Appudu aayana chesina pani maamoolu vishayam kaadhu. Charithralone chaalaa arudhainadhi.",
    "chapter": 2,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1942,8 +1942,8 @@
    ]
   },
   {
-   "narration": "దాన్ని త్రిప్పడిదానం అంటారు. అప్పటి నుంచి రాజు... పద్మనాభ దాసుడు, అంటే దేవుడి సేవకుడు.",
-   "narration_roman": "Dhaanni Thrippadidhaanam antaaru. Appati nunchi raaju... Padmanaabha Dhaasudu, ante dhevudi sevakudu.",
+   "narration": "దాన్ని త్రిప్పడిదానం అంటారు. అప్పటి నుంచి రాజు పద్మనాభ దాసుడు, అంటే దేవుడి సేవకుడు.",
+   "narration_roman": "Dhaanni Thrippadidhaanam antaaru. Appati nunchi raaju Padmanaabha Dhaasudu, ante dhevudi sevakudu.",
    "chapter": 2,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1967,8 +1967,8 @@
    "callout_sub": "రాజ్యమే దానం"
   },
   {
-   "narration": "ఆ తర్వాత వచ్చిన ప్రతి రాజు పేరు ముందూ... ఆ బిరుదు ఉండేది.",
-   "narration_roman": "Aa tharvaatha vachchina prathi raaju peru mundhoo... aa birudhu undedhi.",
+   "narration": "ఆ తర్వాత వచ్చిన ప్రతి రాజు పేరు ముందూ ఆ బిరుదు ఉండేది.",
+   "narration_roman": "Aa tharvaatha vachchina prathi raaju peru mundhoo aa birudhu undedhi.",
    "chapter": 2,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -1996,8 +1996,8 @@
    ]
   },
   {
-   "narration": "అప్పటి నుంచి రాజ్యం ఆస్తిని... పండారవక, అంటే దేవుడి సొత్తు అని పిలిచేవారు.",
-   "narration_roman": "Appati nunchi raajyam aasthini... Pandaaravaka, ante dhevudi sotthu ani pilichevaaru.",
+   "narration": "అప్పటి నుంచి రాజ్యం ఆస్తిని పండారవక, అంటే దేవుడి సొత్తు అని పిలిచేవారు.",
+   "narration_roman": "Appati nunchi raajyam aasthini Pandaaravaka, ante dhevudi sotthu ani pilichevaaru.",
    "chapter": 2,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2021,8 +2021,8 @@
    ]
   },
   {
-   "narration": "ఉద్యోగులకు వచ్చే జీతాన్ని కూడా... పద్మనాభుడి పణం, అంటే దేవుడిచ్చిన డబ్బు అనేవారని చరిత్రకారులు రాశారు.",
-   "narration_roman": "Udhyogulaku vachche jeethaanni kooda... Padmanaabhudi panam, ante dhevudichchina dabbu anevaarani charithrakaarulu raashaaru.",
+   "narration": "ఉద్యోగులకు వచ్చే జీతాన్ని కూడా, పద్మనాభుడి పణం, అంటే దేవుడిచ్చిన డబ్బు అనేవారని చరిత్రకారులు రాశారు.",
+   "narration_roman": "Udhyogulaku vachche jeethaanni kooda, Padmanaabhudi panam, ante dhevudichchina dabbu anevaarani charithrakaarulu raashaaru.",
    "chapter": 2,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2050,8 +2050,8 @@
    ]
   },
   {
-   "narration": "రాజులు, భక్తులు ఇచ్చిన కానుకలు... శతాబ్దాల పాటు ఆ గుడి నేలమాళిగల్లోకి చేరాయి.",
-   "narration_roman": "Raajulu, bhakthulu ichchina kaanukalu... shathaabdhaala paatu aa gudi nelamaaligalloki cheraayi.",
+   "narration": "రాజులు, భక్తులు ఇచ్చిన కానుకలు శతాబ్దాల పాటు ఆ గుడి నేలమాళిగల్లోకి చేరాయి.",
+   "narration_roman": "Raajulu, bhakthulu ichchina kaanukalu shathaabdhaala paatu aa gudi nelamaaligalloki cheraayi.",
    "chapter": 2,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2075,8 +2075,8 @@
    ]
   },
   {
-   "narration": "ఈ లెక్కలన్నీ... మతిలకం అనే తాళపత్ర రికార్డుల్లో రాసి ఉన్నాయి.",
-   "narration_roman": "Ee lekkalannee... Mathilakam ane thaalapathra recordullo raasi unnaayi.",
+   "narration": "ఈ లెక్కలన్నీ మతిలకం అనే తాళపత్ర రికార్డుల్లో రాసి ఉన్నాయి.",
+   "narration_roman": "Ee lekkalannee Mathilakam ane thaalapathra recordullo raasi unnaayi.",
    "chapter": 2,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2104,8 +2104,8 @@
    ]
   },
   {
-   "narration": "ఫోర్టీన్త్ సెంచరీ నుంచి రాసిన... ఇరవై లక్షలకు పైగా తాళపత్రాలు! ఊహించండి!",
-   "narration_roman": "Fourteenth century nunchi raasina... iravai lakshalaku paigaa thaalapathraalu! Oohinchandi!",
+   "narration": "ఫోర్టీన్త్ సెంచరీ నుంచి రాసిన, ఇరవై లక్షలకు పైగా తాళపత్రాలు! ఊహించండి!",
+   "narration_roman": "Fourteenth century nunchi raasina, iravai lakshalaku paigaa thaalapathraalu! Oohinchandi!",
    "chapter": 2,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2141,7 +2141,7 @@
       "subject": "a closed granite trapdoor in a temple floor with an iron ring, a lamp burning beside it",
       "moment": "the secret below",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still dry tropical air",
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "high angle, 35 mm lens",
@@ -2154,8 +2154,8 @@
    ]
   },
   {
-   "narration": "నైన్టీన్ థర్టీ త్రీలో... ఎమిలీ హాచ్ అనే రచయిత్రి ఒక పుస్తకం రాశారు.",
-   "narration_roman": "Nineteen thirty threelo... Emily Hatch ane rachayithri oka pusthakam raasaaru.",
+   "narration": "నైన్టీన్ థర్టీ త్రీలో ఎమిలీ హాచ్ అనే రచయిత్రి ఒక పుస్తకం రాశారు.",
+   "narration_roman": "Nineteen thirty threelo Emily Hatch ane rachayithri oka pusthakam raasaaru.",
    "chapter": 3,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2179,8 +2179,8 @@
    ]
   },
   {
-   "narration": "అందులో గుడి కానుకల పెట్టెల గురించి... ఒక వింత విషయం రాశారు.",
-   "narration_roman": "Andhulo gudi kaanukala pettela gurinchi... oka vintha vishayam raasaaru.",
+   "narration": "అందులో గుడి కానుకల పెట్టెల గురించి ఒక వింత విషయం రాశారు.",
+   "narration_roman": "Andhulo gudi kaanukala pettela gurinchi oka vintha vishayam raasaaru.",
    "chapter": 3,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2204,8 +2204,8 @@
    ]
   },
   {
-   "narration": "పైన చిన్న రంధ్రం మాత్రమే ఉన్న ఆ పెట్టెలు నిండగానే... కిందున్న నేలమాళిగల్లోకి దించేవారట.",
-   "narration_roman": "Paina chinna randhram maathrame unna aa pettelu nindagaane... kindhunna nelamaaligalloki dhinchevaarata.",
+   "narration": "పైన చిన్న రంధ్రం మాత్రమే ఉన్న ఆ పెట్టెలు నిండగానే, కిందున్న నేలమాళిగల్లోకి దించేవారట.",
+   "narration_roman": "Paina chinna randhram maathrame unna aa pettelu nindagaane, kindhunna nelamaaligalloki dhinchevaarata.",
    "chapter": 3,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2216,7 +2216,7 @@
       "subject": "an old wooden chest lowered on ropes into a dark stone pit below a temple floor",
       "moment": "down into the vault",
       "people": "Kerala temple workers of the 1800s in white mundu, seen from above",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "orange torchlight in total darkness, hard shadows",
       "camera": "high angle looking down, 24 mm lens",
@@ -2229,8 +2229,8 @@
    ]
   },
   {
-   "narration": "ఆ పుస్తకం రాయడానికి... సుమారు ఇరవై అయిదేళ్ళ ముందు, రాజ్యానికి డబ్బు అవసరం అయింది.",
-   "narration_roman": "Aa pusthakam raayadaaniki... sumaaru iravai aidhella mundhu, raajyaaniki dabbu avasaram ayindhi.",
+   "narration": "ఆ పుస్తకం రాయడానికి దాదాపు ఇరవై అయిదేళ్ళ ముందు, రాజ్యానికి డబ్బు అవసరం అయింది.",
+   "narration_roman": "Aa pusthakam raayadaaniki dhaadhaapu iravai aidhella mundhu, raajyaaniki dabbu avasaram ayindhi.",
    "chapter": 3,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2258,8 +2258,8 @@
    ]
   },
   {
-   "narration": "ఆ పెట్టెలు తెరవాలని, కాగడాలు పట్టుకుని కొంతమంది... ఆ చీకటి గదుల్లోకి దిగారు.",
-   "narration_roman": "Aa pettelu theravaalani, kaagadaalu pattukuni konthamandhi... aa cheekati gadhulloki dhigaaru.",
+   "narration": "ఆ పెట్టెలు తెరవాలని, కాగడాలు పట్టుకుని కొంతమంది, ఆ చీకటి గదుల్లోకి దిగారు.",
+   "narration_roman": "Aa pettelu theravaalani, kaagadaalu pattukuni konthamandhi, aa cheekati gadhulloki dhigaaru.",
    "chapter": 3,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2270,7 +2270,7 @@
       "subject": "men with flaming cloth torches going down narrow granite steps into total darkness",
       "moment": "the descent",
       "people": "Travancore state officials and workers of the early 1900s in white mundu and small turbans, carrying flaming cloth torches, seen from behind",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "orange torchlight in total darkness, hard shadows",
       "camera": "from behind, low angle, 24 mm lens",
@@ -2325,8 +2325,8 @@
    ]
   },
   {
-   "narration": "వాళ్ళు ప్రాణభయంతో పారిపోయారు. ఆ సంపదకు దేవతలే పాములను కాపలా పెట్టారని... వాళ్ళ నమ్మకం.",
-   "narration_roman": "Vaallu praanabhayamtho paaripoyaaru. Aa sampadhaku dhevathale paamulanu kaapalaa pettaarani... vaalla nammakam.",
+   "narration": "వాళ్ళకు ముచ్చెమటలు పట్టాయి. ప్రాణభయంతో పారిపోయారు. ఆ సంపదకు దేవతలే పాములను కాపలా పెట్టారని వాళ్ళ నమ్మకం.",
+   "narration_roman": "Vaallaku muchchematalu pattaayi. Praanabhayamtho paaripoyaaru. Aa sampadhaku dhevathale paamulanu kaapalaa pettaarani vaalla nammakam.",
    "chapter": 3,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2348,8 +2348,8 @@
    }
   },
   {
-   "narration": "అలా ఆ నిధిని... ఆ తర్వాత చాలా ఏళ్ళు ఎవరూ ముట్టుకోలేదని హాచ్ రాశారు.",
-   "narration_roman": "Alaa aa nidhini... aa tharvaatha chaalaa ellu evaroo muttukoledhani Hatch raasaaru.",
+   "narration": "అలా ఆ నిధిని ఆ తర్వాత చాలా ఏళ్ళు ఎవరూ ముట్టుకోలేదని హాచ్ రాశారు.",
+   "narration_roman": "Alaa aa nidhini aa tharvaatha chaalaa ellu evaroo muttukoledhani Hatch raasaaru.",
    "chapter": 3,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2373,8 +2373,8 @@
    ]
   },
   {
-   "narration": "కానీ అదే పుస్తకం... ఇంకో ముఖ్యమైన విషయం కూడా చెబుతుంది. వినండి.",
-   "narration_roman": "Kaani adhe pusthakam... inko mukhyamaina vishayam kooda chebuthundhi. Vinandi.",
+   "narration": "కానీ ఇది ఇక్కడితో ఆగలేదు. అదే పుస్తకం ఇంకో ముఖ్యమైన విషయం కూడా చెబుతుంది.",
+   "narration_roman": "Kaani idhi ikkaditho aagaledhu. Adhe pusthakam inko mukhyamaina vishayam kooda chebuthundhi.",
    "chapter": 3,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2424,8 +2424,8 @@
    ]
   },
   {
-   "narration": "ఈసారి కరెంటు లైట్లు, గాలి కోసం ఫ్యాన్లు పెట్టి... కొంత నిధిని బయటకు తీశారని రాశారు.",
-   "narration_roman": "Eesaari current lightlu, gaali kosam fanlu petti... kontha nidhini bayataku theesaarani raasaaru.",
+   "narration": "ఈసారి కరెంటు లైట్లు, గాలి కోసం ఫ్యాన్లు పెట్టి కొంత నిధిని బయటకు తీశారని రాశారు.",
+   "narration_roman": "Eesaari current lightlu, gaali kosam fanlu petti kontha nidhini bayataku theesaarani raasaaru.",
    "chapter": 3,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2467,7 +2467,7 @@
       "subject": "a granite vault doorway half open with light spilling out onto dark steps",
       "moment": "never fully sealed",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "golden-hour light, warm rim light",
       "camera": "low angle, 35 mm lens",
@@ -2505,8 +2505,8 @@
    ]
   },
   {
-   "narration": "మిగతా గుడులన్నీ దేవస్వం బోర్డుకు వెళ్ళాయి. కానీ ఈ గుడి మాత్రం... రాజు ట్రస్టులోనే ఉండిపోయింది.",
-   "narration_roman": "Migathaa gudulannee Dhevasvam Boardku vellaayi. Kaani ee gudi maathram... raaju trustlone undipoyindhi.",
+   "narration": "మిగతా గుడులన్నీ దేవస్వం బోర్డుకు వెళ్ళాయి. కానీ ఈ గుడి మాత్రం రాజు ట్రస్టులోనే ఉండిపోయింది.",
+   "narration_roman": "Migathaa gudulannee Dhevasvam Boardku vellaayi. Kaani ee gudi maathram raaju trustlone undipoyindhi.",
    "chapter": 3,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2527,8 +2527,8 @@
    }
   },
   {
-   "narration": "గుడి ఖర్చుల కోసం... ప్రభుత్వం ఏటా అయిదు లక్షల రూపాయలు ఇవ్వాలని కూడా ఆ ఒప్పందంలో రాశారు.",
-   "narration_roman": "Gudi kharchula kosam... prabhuthvam etaa aidhu lakshala roopaayalu ivvaalani kooda aa oppandhamlo raasaaru.",
+   "narration": "గుడి ఖర్చుల కోసం ప్రభుత్వం ఏటా అయిదు లక్షల రూపాయలు ఇవ్వాలని కూడా ఆ ఒప్పందంలో రాశారు.",
+   "narration_roman": "Gudi kharchula kosam prabhuthvam etaa aidhu lakshala roopaayalu ivvaalani kooda aa oppandhamlo raasaaru.",
    "chapter": 3,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2552,8 +2552,8 @@
    ]
   },
   {
-   "narration": "నైన్టీన్ సెవెంటీ వన్‌లో రాజుల భరణాలు, ప్రత్యేక హక్కులు... రాజ్యాంగ సవరణతో రద్దయ్యాయి.",
-   "narration_roman": "Nineteen seventy onelo raajula bharanaalu, prathyeka hakkulu... raajyaanga savaranatho radhdhayyaayi.",
+   "narration": "నైన్టీన్ సెవెంటీ వన్‌లో రాజుల భరణాలు, ప్రత్యేక హక్కులు, రాజ్యాంగ సవరణతో రద్దయ్యాయి.",
+   "narration_roman": "Nineteen seventy onelo raajula bharanaalu, prathyeka hakkulu, raajyaanga savaranatho radhdhayyaayi.",
    "chapter": 3,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2577,8 +2577,8 @@
    ]
   },
   {
-   "narration": "నైన్టీన్ నైన్టీ వన్‌లో చివరి రాజు చనిపోయాక... ఆయన తమ్ముడు గుడి బాధ్యత చూశారు.",
-   "narration_roman": "Nineteen ninety onelo chivari raaju chanipoyaaka... aayana thammudu gudi baadhyatha choosaaru.",
+   "narration": "నైన్టీన్ నైన్టీ వన్‌లో చివరి రాజు చనిపోయాక ఆయన తమ్ముడు గుడి బాధ్యత చూశారు.",
+   "narration_roman": "Nineteen ninety onelo chivari raaju chanipoyaaka aayana thammudu gudi baadhyatha choosaaru.",
    "chapter": 3,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2654,8 +2654,8 @@
    ]
   },
   {
-   "narration": "గుడి పక్కనే ఉండేవారు. రోజూ తెల్లవారుజామునే... గంటలకొద్దీ గుడిలోనే గడిపేవారు.",
-   "narration_roman": "Gudi pakkane undevaaru. Roju thellavaarujaamune... gantalakodhdhee gudilone gadipevaaru.",
+   "narration": "గుడి పక్కనే ఉండేవారు. రోజూ గంటలకొద్దీ గుడిలోనే గడిపేవారు.",
+   "narration_roman": "Gudi pakkane undevaaru. Roju gantalakodhdhee gudilone gadipevaaru.",
    "chapter": 4,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2683,8 +2683,8 @@
    ]
   },
   {
-   "narration": "రోజూ తెల్లవారుజామున రెండున్నరకే లేచి... సుమారు ఎనిమిది గంటలు గుడిలోనే ఉండేవారట.",
-   "narration_roman": "Roju thellavaarujaamuna rendunnarake lechi... sumaaru enimidhi gantalu gudilone undevaarata.",
+   "narration": "రోజూ తెల్లవారుజామున రెండున్నరకే లేచి, దాదాపు ఎనిమిది గంటలు గుడిలోనే ఉండేవారట.",
+   "narration_roman": "Roju thellavaarujaamuna rendunnarake lechi, dhaadhaapu enimidhi gantalu gudilone undevaarata.",
    "chapter": 4,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2708,8 +2708,8 @@
    ]
   },
   {
-   "narration": "ఇంత పెద్ద సంపదకు సరైన భద్రత లేదని... ఆయన చాలా భయపడ్డారు.",
-   "narration_roman": "Intha peddha sampadhaku saraina bhadhratha ledhani... aayana chaalaa bhayapaddaaru.",
+   "narration": "ఇంత పెద్ద సంపదకు సరైన భద్రత లేదని ఆయన చాలా భయపడ్డారు.",
+   "narration_roman": "Intha peddha sampadhaku saraina bhadhratha ledhani aayana chaalaa bhayapaddaaru.",
    "chapter": 4,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2720,7 +2720,7 @@
       "subject": "a dusty old padlock on a temple storeroom door, a crack in the wooden frame",
       "moment": "the moment of the fear",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "warm humid evening, a little mist",
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "close-up, 85 mm lens",
@@ -2733,8 +2733,8 @@
    ]
   },
   {
-   "narration": "అందుకే టూ థౌజండ్ నైన్‌లో... గుడి నిర్వహణపై కేరళ హైకోర్టులో కేసు వేశారు.",
-   "narration_roman": "Andhuke two thousand ninelo... gudi nirvahanapai Kerala High Courtlo case vesaaru.",
+   "narration": "అందుకే టూ థౌజండ్ నైన్‌లో గుడి నిర్వహణపై కేరళ హైకోర్టులో కేసు వేశారు.",
+   "narration_roman": "Andhuke two thousand ninelo gudi nirvahanapai Kerala High Courtlo case vesaaru.",
    "chapter": 4,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2808,8 +2808,8 @@
    ]
   },
   {
-   "narration": "కోర్టు లాజిక్ ఏంటి? చివరి రాజు చనిపోయాక... ఆ హక్కులూ ముగిశాయని.",
-   "narration_roman": "Court logic enti? Chivari raaju chanipoyaaka... aa hakkuloo mugishaayani.",
+   "narration": "కోర్టు లాజిక్ ఏంటి? చివరి రాజు చనిపోయాక, ఆ హక్కులూ ముగిశాయని.",
+   "narration_roman": "Court logic enti? Chivari raaju chanipoyaaka, aa hakkuloo mugishaayani.",
    "chapter": 4,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2835,8 +2835,8 @@
    ]
   },
   {
-   "narration": "ఈ తీర్పును సవాల్ చేస్తూ రాజ కుటుంబం... ఢిల్లీలోని సుప్రీం కోర్టుకు వెళ్ళింది.",
-   "narration_roman": "Ee theerpunu savaal chesthoo raaja kutumbam... Dhillee loni Supreme Courtku vellindhi.",
+   "narration": "ఈ తీర్పును సవాల్ చేస్తూ రాజ కుటుంబం ఢిల్లీలోని సుప్రీం కోర్టుకు వెళ్ళింది.",
+   "narration_roman": "Ee theerpunu savaal chesthoo raaja kutumbam Dhillee loni Supreme Courtku vellindhi.",
    "chapter": 4,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2889,8 +2889,8 @@
    ]
   },
   {
-   "narration": "ట్వెంటీ ఎలెవెన్ మేలో సుప్రీం కోర్టు చెప్పింది... ముందు ప్రతి గదిలో ఏముందో లెక్క తీయండి.",
-   "narration_roman": "Twenty eleven Maylo Supreme Court cheppindhi... mundhu prathi gadhilo emundho lekka theeyandi.",
+   "narration": "ట్వెంటీ ఎలెవెన్ మేలో సుప్రీం కోర్టు చెప్పింది, ముందు ప్రతి గదిలో ఏముందో లెక్క తీయండి.",
+   "narration_roman": "Twenty eleven Maylo Supreme Court cheppindhi, mundhu prathi gadhilo emundho lekka theeyandi.",
    "chapter": 4,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2945,8 +2945,8 @@
    }
   },
   {
-   "narration": "ఇద్దరు రిటైర్డ్ జడ్జిలు, పురావస్తు శాఖ అధికారి... అందరి ముందే లెక్కలు.",
-   "narration_roman": "Iddharu retired judgelu, puraavasthu shaakha adhikaari... andhari mundhe lekkalu.",
+   "narration": "ఇద్దరు రిటైర్డ్ జడ్జిలు, పురావస్తు శాఖ అధికారి, అందరి ముందే లెక్కలు.",
+   "narration_roman": "Iddharu retired judgelu, puraavasthu shaakha adhikaari, andhari mundhe lekkalu.",
    "chapter": 4,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2976,8 +2976,8 @@
    }
   },
   {
-   "narration": "అందులో రెండు గదులు... ఏ, బి... వంద ఏళ్ళకు పైగా తెరవలేదని అప్పుడు చెప్పారు.",
-   "narration_roman": "Andhulo rendu gadhulu... A, B... vandha ellaku paigaa theravaledhani appudu cheppaaru.",
+   "narration": "అందులో రెండు గదులు ఏ, బి వంద ఏళ్ళకు పైగా తెరవలేదని అప్పుడు చెప్పారు.",
+   "narration_roman": "Andhulo rendu gadhulu A, B vandha ellaku paigaa theravaledhani appudu cheppaaru.",
    "chapter": 4,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2988,7 +2988,7 @@
       "subject": "two ancient vault doors side by side under a temple, sealed with old locks and thick dust",
       "moment": "the moment of A and B",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "warm humid evening, a little mist",
       "light": "orange torchlight in total darkness, hard shadows",
       "camera": "wide frontal, 28 mm lens",
@@ -3002,8 +3002,8 @@
    ]
   },
   {
-   "narration": "కేసు వేసిన సుందరరాజన్ కూడా... ఆ లెక్కలు చూసే బృందంలో ఒకరు అయ్యారు.",
-   "narration_roman": "Case vesina Sundararajan kooda... aa lekkalu choose brundhamlo okaru ayyaaru.",
+   "narration": "కేసు వేసిన సుందరరాజన్ కూడా ఆ లెక్కలు చూసే బృందంలో ఒకరు అయ్యారు.",
+   "narration_roman": "Case vesina Sundararajan kooda aa lekkalu choose brundhamlo okaru ayyaaru.",
    "chapter": 4,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3122,7 +3122,7 @@
       "subject": "an old brass key turning in a huge rusted lock on an iron grille under a temple",
       "moment": "the first lock opens",
       "people": "an Indian inventory team of 2011 seen from behind: older men in white mundu and shawls (temple dress code, no shirts), notebooks, torches and a video camera; armed police commandos in khaki at the gate",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "orange torchlight in total darkness, hard shadows",
       "camera": "macro shot, 100 mm lens",
@@ -3206,8 +3206,8 @@
    "seed_beat": 79
   },
   {
-   "narration": "చెక్క పెట్టెల్లో బంగారు నాణేలు, బస్తాల నిండా రత్నాలు ఉన్నాయని... పర్యాటక శాఖ కూడా రాసింది.",
-   "narration_roman": "Chekka pettello bangaaru naanelu, basthaala nindaa rathnaalu unnaayani... paryaataka shaakha kooda raasindhi.",
+   "narration": "చెక్క పెట్టెల్లో బంగారు నాణేలు, బస్తాల నిండా రత్నాలు ఉన్నాయని పర్యాటక శాఖ కూడా రాసింది.",
+   "narration_roman": "Chekka pettello bangaaru naanelu, basthaala nindaa rathnaalu unnaayani paryaataka shaakha kooda raasindhi.",
    "chapter": 5,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3232,8 +3232,8 @@
    "seed_beat": 80
   },
   {
-   "narration": "బంగారు తామర పువ్వులు, బంగారు దీపాలు, హారాలు, పతకాలు... లెక్కలు, పరిశీలనకే చాలా కాలం పట్టింది.",
-   "narration_roman": "Bangaaru thaamara puvvulu, bangaaru dheepaalu, haaraalu, pathakaalu... lekkalu, pareesheelanake chaalaa kaalam pattindhi.",
+   "narration": "బంగారు తామర పువ్వులు, బంగారు దీపాలు, హారాలు, పతకాలు. లెక్కలు, పరిశీలనకే చాలా కాలం పట్టింది.",
+   "narration_roman": "Bangaaru thaamara puvvulu, bangaaru dheepaalu, haaraalu, pathakaalu. Lekkalu, pareesheelanake chaalaa kaalam pattindhi.",
    "chapter": 5,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3264,8 +3264,8 @@
    "seed_beat": 81
   },
   {
-   "narration": "విజయనగర సామ్రాజ్యం నాణేలు... యూరప్ దేశాల నాణేలు కూడా దొరికాయి.",
-   "narration_roman": "Vijayanagara saamraajyam naanelu... Europe dheshaala naanelu kooda dhorikaayi.",
+   "narration": "విజయనగర సామ్రాజ్యం నాణేలు, యూరప్ దేశాల నాణేలు కూడా దొరికాయి.",
+   "narration_roman": "Vijayanagara saamraajyam naanelu, Europe dheshaala naanelu kooda dhorikaayi.",
    "chapter": 5,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3286,8 +3286,8 @@
    "seed_beat": 82
   },
   {
-   "narration": "ఇవన్నీ శతాబ్దాలుగా... దేవుడికి వచ్చిన కానుకలే అని చరిత్రకారులు చెబుతారు.",
-   "narration_roman": "Ivannee shathaabdhaalugaa... dhevudiki vachchina kaanukale ani charithrakaarulu chebuthaaru.",
+   "narration": "ఇవన్నీ శతాబ్దాలుగా దేవుడికి వచ్చిన కానుకలే అని చరిత్రకారులు చెబుతారు.",
+   "narration_roman": "Ivannee shathaabdhaalugaa dhevudiki vachchina kaanukale ani charithrakaarulu chebuthaaru.",
    "chapter": 5,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3316,8 +3316,8 @@
    "seed_beat": 83
   },
   {
-   "narration": "మిగతా గదులు సి, డి, ఇ, ఎఫ్... పూజలకు, ఉత్సవాలకు తరచూ తెరిచేవే.",
-   "narration_roman": "Migathaa gadhulu C, D, E, F... poojalaku, uthsavaalaku tharachoo theriche.",
+   "narration": "మిగతా గదులు సి, డి, ఇ, ఎఫ్, పూజలకు, ఉత్సవాలకు తరచూ తెరిచేవే.",
+   "narration_roman": "Migathaa gadhulu C, D, E, F, poojalaku, uthsavaalaku tharachoo theriche.",
    "chapter": 5,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3403,8 +3403,8 @@
    "seed_beat": 86
   },
   {
-   "narration": "ముందు తొంభై వేల కోట్లు అన్నారు. కొన్ని రోజుల్లోనే లక్ష కోట్ల రూపాయలు!",
-   "narration_roman": "Mundhu thombhai vela kotlu annaaru. Konni rojullone laksha kotla roopaayalu!",
+   "narration": "ముందు తొంభై వేల కోట్లు అన్నారు. కొన్ని రోజుల్లోనే లక్ష కోట్ల రూపాయలు! కళ్లు తిరిగే లెక్క.",
+   "narration_roman": "Mundhu thombhai vela kotlu annaaru. Konni rojullone laksha kotla roopaayalu! Kallu thirige lekka.",
    "chapter": 5,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3490,8 +3490,8 @@
    "seed_beat": 89
   },
   {
-   "narration": "సుప్రీం కోర్టు కూడా... లెక్క చూడండి, అమ్మడానికి కాదు అని చెప్పింది.",
-   "narration_roman": "Supreme Court kooda... lekka choodandi, ammadaaniki kaadhu ani cheppindhi.",
+   "narration": "సుప్రీం కోర్టు కూడా, లెక్క చూడండి, అమ్మడానికి కాదు అని చెప్పింది.",
+   "narration_roman": "Supreme Court kooda, lekka choodandi, ammadaaniki kaadhu ani cheppindhi.",
    "chapter": 5,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3576,8 +3576,8 @@
    "seed_beat": 92
   },
   {
-   "narration": "నేషనల్ మ్యూజియం డైరెక్టర్ నేతృత్వంలో... ఒక నిపుణుల కమిటీ వచ్చింది.",
-   "narration_roman": "National Museum director nethruthvamlo... oka nipunula committee vachchindhi.",
+   "narration": "నేషనల్ మ్యూజియం డైరెక్టర్ నేతృత్వంలో ఒక నిపుణుల కమిటీ వచ్చింది.",
+   "narration_roman": "National Museum director nethruthvamlo oka nipunula committee vachchindhi.",
    "chapter": 5,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3634,8 +3634,8 @@
    "seed_beat": 94
   },
   {
-   "narration": "వాళ్ళ పనుల్లో ఒకటి... బి గదిని ఇప్పుడు తెరవాలా వద్దా? అని సలహా చెప్పడం.",
-   "narration_roman": "Vaalla panullo okati... B gadhini ippudu theravaalaa vaddhaa? Ani salahaa cheppadam.",
+   "narration": "వాళ్ళ పనుల్లో ఒకటి, బి గదిని ఇప్పుడు తెరవాలా వద్దా? అని సలహా చెప్పడం.",
+   "narration_roman": "Vaalla panullo okati, B gadhini ippudu theravaalaa vaddhaa? Ani salahaa cheppadam.",
    "chapter": 5,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3669,7 +3669,7 @@
       "subject": "five open vault doorways glowing gold in a row and one dark sealed door at the end",
       "moment": "five open, one shut",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "orange torchlight in total darkness, hard shadows",
       "camera": "long corridor shot, 35 mm lens",
@@ -3684,8 +3684,8 @@
    "seed_beat": 96
   },
   {
-   "narration": "బి గది... గర్భగుడికి చాలా దగ్గరగా, ఏ గది పక్కనే ఉంది.",
-   "narration_roman": "B gadhi... garbhagudiki chaalaa dhaggaragaa, A gadhi pakkane undhi.",
+   "narration": "బి గది గర్భగుడికి చాలా దగ్గరగా, ఏ గది పక్కనే ఉంది.",
+   "narration_roman": "B gadhi garbhagudiki chaalaa dhaggaragaa, A gadhi pakkane undhi.",
    "chapter": 6,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3720,7 +3720,7 @@
       "subject": "gloved hands straining at a rusted iron lever on an ancient vault door that will not move",
       "moment": "the lever is stuck",
       "people": "hands of the inventory team in white shawl sleeves, no faces",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "orange torchlight in total darkness, hard shadows",
       "camera": "close-up, 50 mm lens",
@@ -3743,8 +3743,8 @@
    "seed_beat": 98
   },
   {
-   "narration": "ఏ తాళం చెవికీ ఆ ఇనుప తలుపు తెరుచుకోలేదని... అప్పటి వార్తలు చెప్పాయి.",
-   "narration_roman": "E thaalam chevikee aa inupa thalupu therachukoledhani... appati vaarthalu cheppaayi.",
+   "narration": "ఏ తాళం చెవికీ ఆ ఇనుప తలుపు తెరుచుకోలేదని అప్పటి వార్తలు చెప్పాయి.",
+   "narration_roman": "E thaalam chevikee aa inupa thalupu therachukoledhani appati vaarthalu cheppaayi.",
    "chapter": 6,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3755,7 +3755,7 @@
       "subject": "a ring of old iron keys hanging from a nail beside the sealed cobra door",
       "moment": "no key fits",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "orange torchlight in total darkness, hard shadows",
       "camera": "close-up, 85 mm lens",
@@ -3781,7 +3781,7 @@
       "subject": "the carved cobra emblem on the old vault door lit by one oil lamp",
       "moment": "the serpent sign",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "macro shot, 100 mm lens",
@@ -3801,8 +3801,8 @@
    "seed_beat": 100
   },
   {
-   "narration": "ఆ గది తెరవడం శుభం కాదని సూచిస్తోందట. తెరిస్తే దేవుడి ఆగ్రహం వస్తుందని... భక్తుల నమ్మకం.",
-   "narration_roman": "Aa gadhi theravadam shubham kaadhani soochisthondhata. Theristhe dhevudi aagraham vasthundhani... bhakthula nammakam.",
+   "narration": "ఆ గది తెరవడం శుభం కాదని సూచిస్తోందట. తెరిస్తే దేవుడి ఆగ్రహం వస్తుందని భక్తుల నమ్మకం.",
+   "narration_roman": "Aa gadhi theravadam shubham kaadhani soochisthondhata. Theristhe dhevudi aagraham vasthundhani bhakthula nammakam.",
    "chapter": 6,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3813,12 +3813,12 @@
       "subject": "@priest performing an anxious prayer with a lamp before the sealed door, devotees behind",
       "moment": "fear of the Lord's anger",
       "people": "@priest and Kerala devotees seen from behind",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "medium wide, 35 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "camphor flame, folded hands, the carved cobras",
+      "details": "camphor flame, folded hands, the carved cobra emblem",
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in"
@@ -3827,8 +3827,8 @@
    "seed_beat": 101
   },
   {
-   "narration": "ముందు దేవప్రశ్నం అనే జ్యోతిష ఆచారం చేయాలని... వాళ్ళు కోరారు.",
-   "narration_roman": "Mundhu Dhevaprashnam ane jyothisha aachaaram cheyaalani... vaallu koraaru.",
+   "narration": "ముందు దేవప్రశ్నం అనే జ్యోతిష ఆచారం చేయాలని వాళ్ళు కోరారు.",
+   "narration_roman": "Mundhu Dhevaprashnam ane jyothisha aachaaram cheyaalani vaallu koraaru.",
    "chapter": 6,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3857,8 +3857,8 @@
    "seed_beat": 102
   },
   {
-   "narration": "ఆ గది గర్భగుడికి దగ్గర కాబట్టి... తెరిస్తే కట్టడానికీ ప్రమాదమని కూడా వాళ్ళు అంటారు.",
-   "narration_roman": "Aa gadhi garbhagudiki dhaggara kaabatti... theristhe kattadaanikee pramaadhamani kooda vaallu antaaru.",
+   "narration": "ఆ గది గర్భగుడికి దగ్గర కాబట్టి తెరిస్తే కట్టడానికీ ప్రమాదమని కూడా వాళ్ళు అంటారు.",
+   "narration_roman": "Aa gadhi garbhagudiki dhaggara kaabatti theristhe kattadaanikee pramaadhamani kooda vaallu antaaru.",
    "chapter": 6,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3869,7 +3869,7 @@
       "subject": "a crack line in old granite blocks near a sanctum wall, lamplight raking across the stone",
       "moment": "fear for the stone",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "close-up, 50 mm lens",
@@ -3909,8 +3909,8 @@
    "seed_beat": 104
   },
   {
-   "narration": "కేసు వేసిన సుందరరాజన్... సెవెంటీ ఏళ్ళ వయసులో జ్వరంతో చనిపోయారు.",
-   "narration_roman": "Case vesina Sundararajan... seventy ella vayasulo jvaramtho chanipoyaaru.",
+   "narration": "కేసు వేసిన సుందరరాజన్ సెవెంటీ ఏళ్ళ వయసులో జ్వరంతో చనిపోయారు.",
+   "narration_roman": "Case vesina Sundararajan seventy ella vayasulo jvaramtho chanipoyaaru.",
    "chapter": 6,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3974,7 +3974,7 @@
       "subject": "a crack of darkness under the cobra door with the shadows of many snakes moving behind it",
       "moment": "the snake story",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "low angle at the floor, 24 mm lens",
@@ -3988,8 +3988,8 @@
    "seed_beat": 107
   },
   {
-   "narration": "నరసింహుడే ఆ గదికి కాపలా అని కూడా... అక్కడి వాళ్ళు నమ్ముతారు.",
-   "narration_roman": "Narasimhude aa gadhiki kaapalaa ani kooda... akkadi vaallu nammuthaaru.",
+   "narration": "నరసింహుడే ఆ గదికి కాపలా అని కూడా అక్కడి వాళ్ళు నమ్ముతారు.",
+   "narration_roman": "Narasimhude aa gadhiki kaapalaa ani kooda akkadi vaallu nammuthaaru.",
    "chapter": 6,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -4000,7 +4000,7 @@
       "subject": "a fierce carved stone Narasimha guarding a dark temple passage, lamp smoke curling around it",
       "moment": "the guardian",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "low angle, 35 mm lens",
@@ -4018,8 +4018,8 @@
    "seed_beat": 108
   },
   {
-   "narration": "అసలు బి గదిలో... రాజులు కష్టకాలం కోసం దాచిన రిజర్వ్ సంపద ఉందని ఇంకో నమ్మకం.",
-   "narration_roman": "Asalu B gadhilo... raajulu kashtakaalam kosam dhaachina reserve sampadha undhani inko nammakam.",
+   "narration": "అసలు బి గదిలో రాజులు కష్టకాలం కోసం దాచిన రిజర్వ్ సంపద ఉందని ఇంకో నమ్మకం.",
+   "narration_roman": "Asalu B gadhilo raajulu kashtakaalam kosam dhaachina reserve sampadha undhani inko nammakam.",
    "chapter": 6,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -4072,8 +4072,8 @@
    "seed_beat": 110
   },
   {
-   "narration": "కోర్టు నియమించిన మాజీ సి ఏ జి వినోద్ రాయ్... గుడి లెక్కలు ఆడిట్ చేశారు.",
-   "narration_roman": "Court niyaminchina maajee C A G Vinod Rai... gudi lekkalu audit chesaaru.",
+   "narration": "కోర్టు నియమించిన మాజీ సి ఏ జి వినోద్ రాయ్ గుడి లెక్కలు ఆడిట్ చేశారు.",
+   "narration_roman": "Court niyaminchina maajee C A G Vinod Rai gudi lekkalu audit chesaaru.",
    "chapter": 6,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -4189,7 +4189,7 @@
       "subject": "the cobra-carved vault door with a faint old handprint in the dust on it",
       "moment": "the question",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still air underground, dust in the light",
       "light": "orange torchlight in total darkness, hard shadows",
       "camera": "macro shot, 100 mm lens",
@@ -4205,8 +4205,8 @@
    "seed_beat": 115
   },
   {
-   "narration": "గుర్తుందా? వందేళ్ళ క్రితమే... కాగడాలతో, కరెంటు లైట్లతో ఈ గదుల్లోకి మనుషులు దిగారు.",
-   "narration_roman": "Gurthundhaa? Vandhella kritame... kaagadaalatho, current lightlatho ee gadhulloki manushulu dhigaaru.",
+   "narration": "గుర్తుందా? వందేళ్ళ క్రితమే కాగడాలతో, కరెంటు లైట్లతో ఈ గదుల్లోకి మనుషులు దిగారు.",
+   "narration_roman": "Gurthundhaa? Vandhella kritame kaagadaalatho, current lightlatho ee gadhulloki manushulu dhigaaru.",
    "chapter": 6,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -4255,8 +4255,8 @@
    "seed_beat": 117
   },
   {
-   "narration": "హైకోర్టు తీర్పును పక్కన పెట్టి... గుడి నిర్వహణలో రాజ కుటుంబం హక్కులను కోర్టు సమర్థించింది.",
-   "narration_roman": "High Court theerpunu pakkana petti... gudi nirvahanalo raaja kutumbam hakkulanu court samarthinchindhi.",
+   "narration": "ఇక్కడ సీన్ రివర్స్ అయ్యింది. హైకోర్టు తీర్పును పక్కన పెట్టి, గుడి నిర్వహణలో రాజ కుటుంబం హక్కులను కోర్టు సమర్థించింది.",
+   "narration_roman": "Ikkada scene reverse ayyindhi. High Court theerpunu pakkana petti, gudi nirvahanalo raaja kutumbam hakkulanu court samarthinchindhi.",
    "chapter": 6,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -4309,8 +4309,8 @@
    "seed_beat": 119
   },
   {
-   "narration": "బి గది లెక్కలు ఇంకా తయారు కాలేదని... కోర్టు రికార్డుల్లోనే ఉంది.",
-   "narration_roman": "B gadhi lekkalu inkaa thayaaru kaaledhani... Court recordullone undhi.",
+   "narration": "బి గది లెక్కలు ఇంకా తయారు కాలేదని కోర్టు రికార్డుల్లోనే ఉంది.",
+   "narration_roman": "B gadhi lekkalu inkaa thayaaru kaaledhani Court recordullone undhi.",
    "chapter": 6,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -4335,8 +4335,8 @@
    "seed_beat": 120
   },
   {
-   "narration": "ఈ రోజుకీ... ఆ రెండు పాముల ఇనుప తలుపు మూసే ఉంది.",
-   "narration_roman": "Ee rojukee... aa rendu paamula inupa thalupu moose undhi.",
+   "narration": "ఈ రోజుకీ, పాము గుర్తు ఉన్న ఆ ఇనుప తలుపు మూసే ఉంది.",
+   "narration_roman": "Ee rojukee, paamu gurthu unna aa inupa thalupu moose undhi.",
    "chapter": 6,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -4347,7 +4347,7 @@
       "subject": "the cobra-carved vault door in silence with a single fresh flower on its step",
       "moment": "still closed",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still dry tropical air",
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "slow push in, 50 mm lens",
@@ -4423,8 +4423,8 @@
    "seed_beat": 123
   },
   {
-   "narration": "ఈ కథలో అసలు నిధి బంగారం మాత్రమే కాదు. ఆ ఇరవై లక్షల తాళపత్రాల్లో... ఆరు వందల ఏళ్ళ చరిత్ర ఉంది.",
-   "narration_roman": "Ee kathalo asalu nidhi bangaaram maathrame kaadhu. Aa iravai lakshala thaalapathraallo... aaru vandhala ella charithra undhi.",
+   "narration": "ఈ కథలో అసలు నిధి బంగారం మాత్రమే కాదు. ఆ ఇరవై లక్షల తాళపత్రాల్లో, ఆరు వందల ఏళ్ళ చరిత్ర ఉంది.",
+   "narration_roman": "Ee kathalo asalu nidhi bangaaram maathrame kaadhu. Aa iravai lakshala thaalapathraallo, aaru vandhala ella charithra undhi.",
    "chapter": 6,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -4525,12 +4525,12 @@
       "subject": "a cobra's shadow on the vault door slowly fading as dawn light enters the passage",
       "moment": "belief or fear",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still dry tropical air",
       "light": "first grey dawn light",
       "camera": "medium shot, 50 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "the carved cobras, the real shadow fading, dust in the light",
+      "details": "the carved cobra emblem, the real shadow fading, dust in the light",
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in"
@@ -4551,12 +4551,12 @@
       "subject": "the cobra-carved vault door split by light: one half glowing gold, one half in deep shadow",
       "moment": "your choice",
       "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with two large cobras carved on it",
+      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
       "weather": "still dry tropical air",
       "light": "orange torchlight in total darkness, hard shadows",
       "camera": "frontal medium shot, 50 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "the carved cobras, dust in the split light",
+      "details": "the carved cobra emblem, dust in the split light",
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in"
@@ -4626,7 +4626,7 @@
    "shots": [
     {
      "still": {
-      "subject": "a massive old iron-bound door carved with two large cobras, closed, thin gold light showing at its edges",
+      "subject": "a massive old iron-bound door carved with one large cobra, closed, thin gold light showing at its edges",
       "moment": "the final image",
       "people": "no people visible",
       "setting": "the end of a narrow dark granite passage deep under a Kerala temple, bare stone walls and a worn stone floor",
@@ -4634,7 +4634,7 @@
       "light": "darkness with only the thin gold glow around the door",
       "camera": "straight on, 35 mm lens",
       "grade": "deep black and warm gold, mysterious documentary look",
-      "details": "the carved cobras, dust in the gold glow, darkness around",
+      "details": "the carved cobra emblem, dust in the gold glow, darkness around",
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
@@ -4709,7 +4709,7 @@
  ],
  "thumbnail_design": {
   "subject": "close-up photograph of a huge king cobra rearing up with its hood fully open, wet dark scales, sharp golden eyes on the viewer, mouth closed, one warm golden light from behind, whole inside the frame with empty space above and on both sides, plain dark background",
-  "scene": "real photograph of a massive ancient iron-bound vault door deep in a granite passage under a Kerala temple, two carved stone serpents across the door, thin blazing golden light leaking around its edges, burning oil lamps, dust in the air, wide angle",
+  "scene": "real photograph of a massive ancient iron-bound vault door deep in a granite passage under a Kerala temple, one large carved serpent emblem on the door, thin blazing golden light leaking around its edges, burning oil lamps, dust in the air, wide angle",
   "big": [
    [
     "VAULT B",
@@ -4745,5 +4745,6 @@
     "caption": "THE TEMPLE AT NIGHT"
    }
   ]
- }
+ },
+ "search_te": "పద్మనాభస్వామి గుడి, బి గది రహస్యం"
 }
