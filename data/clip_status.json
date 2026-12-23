@@ -39,8 +39,8 @@
   "boards/queue/matsya6000.json": {
    "board_id": "matsya6000",
    "done": 7,
-   "total": 8,
-   "pct": 88,
+   "total": 7,
+   "pct": 100,
    "ready": true
   },
   "boards/queue/padmanabhaswamy.json": {
@@ -52,10 +52,10 @@
   },
   "boards/queue/richest.json": {
    "board_id": "richest",
-   "done": 7,
-   "total": 9,
-   "pct": 78,
-   "ready": true
+   "done": 4,
+   "total": 8,
+   "pct": 50,
+   "ready": false
   },
   "boards/queue/salarjung.json": {
    "board_id": "salarjung",
@@ -73,16 +73,9 @@
   },
   "boards/2026-12-21.json": {
    "board_id": "kailasa",
-   "done": 6,
-   "total": 10,
-   "pct": 60,
-   "ready": true
-  },
-  "boards/2026-12-22.json": {
-   "board_id": "chandrayaan3",
-   "done": 7,
+   "done": 8,
    "total": 8,
-   "pct": 88,
+   "pct": 100,
    "ready": true
   }
  }
