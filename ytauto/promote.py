@@ -73,10 +73,12 @@ def related(title: str, tags: list[str], videos: list[dict], skip: str = "", n: 
     return out[:n]
 
 
-def with_related(desc: str, rel: list[dict]) -> str:
-    """The description with one fresh "watch next" block (before the chapters); unchanged if it would get too long."""
+def with_related(desc: str, rel: list[dict], page: str = "") -> str:
+    """The description with one fresh "watch next" block (before the chapters); unchanged if it would get too long.
+    `page`: this video's story on our website, so Google finds the site (it follows links)."""
     base = re.sub(r"\n*" + re.escape(MARK) + r"\n(?:[^\n]+\n?)*", "\n\n", desc).strip()
-    block = "\n".join([MARK, *(f"• {v['title'].split('|')[0].strip()} https://youtu.be/{v['id']}" for v in rel), SUB])
+    block = "\n".join([MARK, *(f"• {v['title'].split('|')[0].strip()} https://youtu.be/{v['id']}" for v in rel), SUB,
+                       *([f"📖 ఈ కథ చదవండి | Read: {page}"] if page else [])])
     head, sep, tail = base.partition("⏱️ Chapters")
     new = f"{head.rstrip()}\n\n{block}\n\n{sep}{tail}" if sep else f"{base}\n\n{block}"
     if len(new) > LIMIT:        # shorter file names in the credits (author + licence stay)
@@ -127,11 +129,13 @@ def daily(dry: bool = False) -> int:
     from . import uploader
     yt = uploader.service()
     stats, vids = channel(yt)
+    from . import site
+    pages = site.links()
     for v in vids:
         if v["short"] or not v["public"]:
             continue
         s = v["snippet"]
-        desc = scrub(with_related(s["description"], related(v["title"], v["tags"], vids, v["id"])))
+        desc = scrub(with_related(s["description"], related(v["title"], v["tags"], vids, v["id"]), pages.get(v["id"], "")))
         if desc.strip() == s["description"].strip():
             continue
         print(f"[promote] {v['id']}: watch-next links {'would be ' if dry else ''}updated ({len(desc)} letters)")
@@ -162,7 +166,6 @@ def daily(dry: bool = False) -> int:
                               "videos": sum(v["public"] for v in vids)}
     DAYS.write_text(json.dumps(dict(sorted(days.items())[-120:]), indent=1), encoding="utf-8")
     try:   # outside YouTube: the website's story pages
-        from . import site
         site.build(vids)
     except Exception as exc:  # noqa: BLE001
         print(f"[site] not updated: {str(exc)[:200]}")

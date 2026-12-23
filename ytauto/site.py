@@ -74,6 +74,14 @@ def pages(videos: list[dict], old: dict | None = None) -> list[dict]:
     return out
 
 
+def links() -> dict[str, str]:
+    """video id -> its story page, for pages that are already online."""
+    if not OUT.exists():
+        return {}
+    d = json.loads(OUT.read_text(encoding="utf-8"))
+    return {p["id"]: f"https://{HOST}/{p['slug']}" for p in d.get("pages", []) if p["slug"] in d.get("announced", [])}
+
+
 def announce(slugs: list[str]) -> None:
     urls = [f"https://{HOST}/", *(f"https://{HOST}/{s}" for s in slugs)]
     body = json.dumps({"host": HOST, "key": KEY, "keyLocation": f"https://{HOST}/{KEY}.txt", "urlList": urls}).encode()

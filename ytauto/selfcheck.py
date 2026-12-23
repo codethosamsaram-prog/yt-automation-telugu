@@ -98,8 +98,8 @@ def main() -> int:
     from . import promote
     d = "hook\n\n⏱️ Chapters\n0:00 a\n\ncall 98765 43210\nCredits x@y.in\nhttps://a.in/9876543210"
     rel = [{"id": "aaaaaaaaaaa", "title": "కథ | Story"}]
-    once = promote.scrub(promote.with_related(d, rel))
-    if once != promote.scrub(promote.with_related(once, rel)) or once.count(promote.MARK) != 1:
+    once = promote.scrub(promote.with_related(d, rel, "https://a.in/x"))
+    if once != promote.scrub(promote.with_related(once, rel, "https://a.in/x")) or once.count(promote.MARK) != 1:
         bad.append("promote.with_related adds its block again every day")
     from datetime import datetime, timedelta
     from ytauto import facebook   # Reels: public only, never twice, 3 h apart, 4 a day, daytime
