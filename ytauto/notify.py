@@ -46,6 +46,11 @@ def publish_link(video_id: str, shorts: list[str] | None = None, comment: str = 
             f"&s={sign(f'pub:{video_id}:{sh}:{comment}')}")
 
 
+def studio_link(video_id: str) -> str:
+    """The Studio edit page, where a Short's Related video (the tappable link to the full video) is set."""
+    return f"https://studio.youtube.com/video/{video_id}/edit"
+
+
 def _button(url: str, text: str, color: str = "#E5484D") -> str:
     return (f'<a href="{html.escape(url)}" style="display:inline-block;background:{color};color:#fff;'
             f'padding:16px 28px;border-radius:12px;font:600 18px sans-serif;text-decoration:none">{text}</a>')
@@ -139,8 +144,13 @@ def review() -> None:
          + (", and the channel posts a question comment under it (pin it in YouTube Studio)" if entry.get("comment") else "")
          + f":</p><p>{_button(publish_link(vid, [s['video_id'] for s in shorts], entry.get('comment', '')), '✅ Yes, publish')}</p>"
          + "".join(f"<hr><p><b>Short {n}:</b> {html.escape(sh.get('title', ''))}</p>"
-                   f"<p>{_button(sh['url'], '▶ Watch', '#3E63DD')} {_button(publish_link(sh['video_id']), 'Publish now')}</p>"
+                   f"<p>{_button(sh['url'], '▶ Watch', '#3E63DD')} {_button(publish_link(sh['video_id']), 'Publish now')} "
+                   f"{_button(studio_link(sh['video_id']), '🔗 Connect to full video', '#6E56CF')}</p>"
                    for n, sh in enumerate(shorts, 1))
+         # owner 2026-12-23: YouTube has no API for a Short's "Related video", so he sets it in Studio
+         + (f"<p style='color:#666;font-size:14px'>🔗 <b>Connect each Short</b> (on a computer, after the full video is "
+            f"public): open it, Show more → <b>Related video</b> → pick <b>{html.escape(entry.get('title', ''))}</b> → Save.</p>"
+            if shorts else "")
          + (f"<hr><p><b>3 thumbnails attached.</b> For more views: YouTube Studio → this video → Thumbnail → "
             f"<b>Test &amp; Compare</b> → add all 3. YouTube keeps the one people click most.</p>" if len(thumbs) > 1 else "")
          + f"<p style='color:#888;font-size:13px'>Not happy? Do nothing — it stays private.</p>",
