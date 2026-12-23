@@ -541,3 +541,176 @@ B("మొత్తం గుడిని ఊడదీసి, వేరే చో
       "the temple coming apart course by course", "rows of carved blocks, a hoist, chalk numbers on stones",
       "high-angle wide shot, 24 mm lens", label="MOVE IT", label_te="తరలించాలి")], reveal=True, tag="decide",
   search=T_ALAM)
+
+# ================================================================ 3 STONE BY STONE
+B("వినడానికి సింపుల్‌గా ఉంది. కానీ ఇది పన్నెండు వందల ఏళ్ళకు పైగా పాత గుడి.",
+  "Vinadaaniki simple gaa undhi. Kaani idhi pannendu vandhala ellaku paigaa paatha gudi.", 3, [
+    S("kuda", "the curved stone tower of an early Chalukyan temple, every course of carved stone visible",
+      "the old tower in full detail before it is touched", "horseshoe-arch window motifs, an amalaka, weathered "
+      "sandstone", "low-angle close-up of the tower, 50 mm lens", motion="pan_left")], tag="age_line",
+  search=T_ALAM)
+B("ముందు గోపురం మీద ఉన్న మందపాటి ప్లాస్టర్ పొరను జాగ్రత్తగా తీశారు.",
+  "Mundhu gopuram meedha unna mandhapaati plaster poranu jaagratthagaa theesaaru.", 3, [
+    S("camp", "a worker on bamboo scaffolding chipping old white plaster off a carved temple tower",
+      "a slab of plaster coming away", "bamboo poles tied with rope, a small chisel, white dust",
+      "medium shot from below, 50 mm lens"),
+    S("camp", "a carved stone figure appearing under broken white plaster", "the hidden carving uncovered",
+      "fine chisel marks, a dancing figure, plaster flakes", "close-up, 85 mm lens", P=NOBODY, cue="ప్లాస్టర్")],
+  tag="plaster", search=T_ALAM)
+B("ప్లాస్టర్ కింద నుంచి, అసలు చెక్కిన బొమ్మలు మళ్ళీ కళ్ళముందుకు వచ్చాయి.",
+  "Plaster kindha nunchi, asalu chekkina bommalu mallii kallamundhuku vachaayi.", 3, [
+    P(T_ALAM), S("alam", "carved panels of gods and dancers on the outer wall of an early Chalukyan temple",
+                 "the carvings in clean light", "pilasters, small shrine motifs, a river goddess figure",
+                 "medium close-up, 50 mm lens", motion="pan_right")], tag="plaster", search=T_ALAM)
+B("ప్రతి భాగానికి స్కేల్ డ్రాయింగ్స్ గీశారు. ఏ రాయి ఎక్కడుందో, పక్కా రికార్డ్.",
+  "Prathi bhaagaaniki scale drawings geesaaru. Ae raayi ekkadundho, pakkaa record.", 3, [
+    S("office", "a draughtsman's hand inking a precise elevation drawing of a temple tower, stone courses numbered",
+      "a number written on one stone in the drawing", "a fine nib pen, a scale ruler, tracing paper",
+      "top-down close-up, 50 mm lens", P="a draughtsman of 1979, only his hands visible", v=(
+          "a hand holds an ink pen over a precise drawing of a temple tower.",
+          "the pen writes a small number inside one stone course of the drawing.",
+          "the hand lifts the pen; the lamp light flickers slightly on the paper.",
+          "locked top-down shot, very slow push", "small hand movement only", "pen scratching, a clock ticking"),
+      frm="still")], tag="drawings", search=T_ALAM)
+B("ఈ లైన్ చూడండి. డ్రై స్టోన్ మేసనరీ... అంటే సిమెంట్ కాదు, సున్నం కూడా లేదు!",
+  "Ee line choodandi. Dry stone masonry... ante cement kaadhu, sunnam kuudaa ledhu!", 3,
+  scene=DOC(f"{IAR_SRC} 1979-80, p. 145", IAR80, "DRY STONE MASONRY",
+            ["the original sculptural decorations were exposed by removing thick plaster coating over the sikhara "
+             "and mukha-mandapa.",
+             "After exposition the detailed architectural drawings to scale were prepared to transplant the temple "
+             "built in dry stone masonry."],
+            "to transplant the temple built in dry stone masonry."), reveal=True, tag=["drawings", "dry"],
+  search=T_ALAM)
+B("రాళ్ళను ఒకదానిపై ఒకటి పేర్చారు. లోపల ఇనుప బిగింపులతో పట్టి ఉంచారు.",
+  "Raallanu okadhaanipai okati perchaaru. Lopala inupa bigimpulatho patti unchaaru.", 3, [
+    S("camp", "two carved stone blocks pulled apart, showing a rusted iron clamp slot cut across both",
+      "the hidden metal tie between the stones", "a dovetail slot, rust stains, chisel marks, no mortar at all",
+      "macro close-up, 85 mm lens", P=NOBODY, label="NO MORTAR", label_te="సున్నం లేదు")], tag="dry",
+  search=T_ALAM)
+B("అంటే ఒక పెద్ద లెగో సెట్ లాంటిది. విప్పొచ్చు, మళ్ళీ కట్టొచ్చు.",
+  "Ante oka peddha Lego set laantidhi. Vippochu, mallii kattochu.", 3, [
+    S("camp", "rows of carved temple stones laid out on the ground in exact order like a giant puzzle",
+      "the whole temple lying flat in pieces", "chalk numbers, string lines between rows, a measuring tape",
+      "high top-down wide shot, 24 mm lens", motion="zoom_out")], tag="dry", search=T_ALAM)
+B("కానీ ఒక్క రాయి తప్పు చోట పడినా, మొత్తం లెక్క తప్పుతుంది.",
+  "Kaani okka raayi thappu chota padinaa, mottham lekka thapputhundhi.", 3, [
+    S("camp", "a carved stone hanging on a chain, two workers guiding it by hand towards its place",
+      "the careful last few centimetres", "taut chains, a wooden lever, chalk marks lining up",
+      "medium shot, 50 mm lens")], search=T_ALAM)
+B("అందుకే వాళ్ళు ఫోటోలు తీసి, పొరపొరగా... రాయి రాయిగా విప్పారు.",
+  "Andhuke vaallu photolu theesi, poraporagaa... raayi raayigaa vippaaru.", 3, [
+    S("camp", "an old box camera on a tripod photographing a half-dismantled temple", "a photo before each layer",
+      "a black cloth over the camera, a numbered board, stones stacked behind", "medium-wide shot, 35 mm lens"),
+    S("camp", "a stone course lifted off the top of a half-dismantled temple wall",
+      "one layer comes off", "a hoist chain, ropes, dust in the sun", "low-angle shot, 35 mm lens", v=(
+          "a carved stone block hangs from a chain just above a half-dismantled temple wall.",
+          "the block sways very slightly as the chain takes its weight; dust drifts in the sun.",
+          "the block holds still in the air; the chain stops moving.",
+          "locked low-angle shot, very slow push", "slight sway of the chain, drifting dust",
+          "chain creak, wind"), frm="still", cue="రాయి")], tag="layers", search=T_ALAM)
+B("నైంటీన్ ఎయిటీ, ఎయిటీ వన్ నాటికి... ప్రాకారంతో సహా గుడి మొత్తం విప్పేశారు.",
+  "Nineteen eighty, eighty one naatiki... praakaaramtho sahaa gudi mottham vippeshaaru.", 3, [
+    S("camp", "an empty stone platform where a temple stood, rows of stones loaded on a lorry nearby",
+      "the place where the temple was, now empty", "a bare plinth, tyre tracks, a loaded flatbed lorry",
+      "wide shot, 28 mm lens")], tag="shift", search=T_ALAM)
+B("ఆ రాళ్ళన్నీ, ఇరవై ఐదు కిలోమీటర్ల దూరంలో ఉన్న అలంపూర్‌కి ప్రయాణం చేశాయి.",
+  "Aa raallannee, iravai aidhu kilometerla dhooramlo unna Alampur ki prayaanam chesaayi.", 3,
+  scene=DOC(f"{IAR_SRC} 1980-81, p. 145", IAR81, "SHIFTED TO ALAMPUR",
+            ["SANGAMESVARASVAMI TEMPLE, KUDAVALLI, DISTRICT MAHBUBNAGAR.",
+             "The entire temple with its prakara has been dismantled and shifted to Alampur, which is 25 km away "
+             "from the original temple site, for its reconstruction."],
+            "which is 25 km away from the original temple site"), tag="shift", callout="25 KM",
+  sub="కూడవెల్లి నుంచి అలంపూర్", search=T_ALAM)
+B("అలంపూర్, తుంగభద్ర ఒడ్డున ఉన్న పాత గుళ్ళ ఊరు. ఇప్పుడు తెలంగాణాలోని జోగులాంబ గద్వాల్ జిల్లా.",
+  "Alampur, Thungabhadhra odduna unna paatha gulla ooru. Ippudu Telangana loni Jogulaamba Gadhwaal jillaa.", 3,
+  scene=MAP([(ALAMPUR_LL, "ALAMPUR", 0.4), (KURNOOL, "KURNOOL", 1.2), (SANGAM, "SANGAMESWARAM", 2.0),
+             (HYD, "HYDERABAD", 2.8)], [[77.7, 15.6], [78.9, 17.6]]), tag="alampur", search=T_ALAM)
+B("కానీ కొత్త చోట కట్టే ముందు, ఇంకో పెద్ద సవాల్ ఎదురైంది.",
+  "Kaani kottha chota katte mundhu, inko peddha savaal edhuraindhi.", 3, [
+    S("alam", "an empty high piece of land near a small town, pegged out with string for a new temple",
+      "the bare new site waiting", "wooden pegs, a lime line on the ground, a pile of stones under tarpaulin",
+      "wide shot, 28 mm lens", P=ASI)], tag="foundation", search=T_ALAM)
+B("పాత గుడి పునాది ఎంత లోతులో ఉంది? అది తెలియకపోతే, కొత్తగా కట్టలేరు.",
+  "Paatha gudi punaadhi entha lothulo undhi? Adhi theliyakapothe, kotthagaa kattaleru.", 3, [
+    S("dig", "a deep narrow trench cut down beside the old foundation where a temple's sanctum once stood",
+      "looking down into the deep cut", "a long wooden ladder, layered soil and stone, a measuring staff",
+      "high-angle shot looking down, 24 mm lens")], tag="foundation", search=T_ALAM)
+B("ఏ ఎస్ ఐ రిపోర్ట్ ప్రకారం, గర్భగుడి కింద ఏడు పాయింట్ నాలుగు ఐదు మీటర్ల లోతులో, మొదటి లెవెల్ దొరికింది.",
+  "A S I report prakaaram, garbhagudi kindha edu point naalugu aidhu meterla lothulo, modhati level dhorikindhi.",
+  3, [S("dig", "the bottom of a very deep archaeological trench with layers of brown earth and flat stone slabs",
+        "the deepest layer reached", "alternating layers of packed earth and rough stone slabs, a ladder",
+        "low-angle shot from the trench floor, 20 mm lens", label="7.45 M")], tag="foundation", search=T_ALAM)
+B("అంటే, దాదాపు రెండు అంతస్తుల బిల్డింగ్ అంత లోతు.",
+  "Ante, dhaadhaapu rendu anthasthula building antha lothu.", 3, [
+    S("river", "a two-storey Andhra town house beside a deep trench of the same depth, for scale",
+      "the house and the trench side by side", "a balcony, a water tank on the roof, the trench edge",
+      "wide eye-level shot, 28 mm lens", P=NOBODY)], tag="foundation", search=T_ALAM)
+B("అక్కడ చీమల పుట్ట మట్టి, రాతి పలకలు... పొరలు పొరలుగా పేర్చిన గట్టి పునాది.",
+  "Akkada cheemala putta matti, raathi palakalu... poralu poralugaa perchina gatti punaadhi.", 3, [
+    S("dig", "a cut section through a temple foundation showing stone slabs alternating with packed brown earth",
+      "the layered foundation in section", "flat grey slabs, compact anthill earth, a trowel for scale",
+      "close-up, 50 mm lens", P=NOBODY)], tag="foundation", search=T_ALAM)
+B("ఆ మట్టిలో ఒక రాతి ముక్క. దాని మీద చెక్కిన ఆరు అక్షరాలు.",
+  "Aa mattilo oka raathi mukka. Dhaani meedha chekkina aaru aksharaalu.", 3, [
+    S("dig", "a small stone slab with six old carved letters, held up in two hands",
+      "the inscribed slab out of the soil", "worn Chalukyan letters, soil on the edges, a brush",
+      "close-up, 85 mm lens", P="an archaeology worker, only his hands visible")], tag="agadi", search=T_ALAM)
+B("అగడికోల శ్రీ... ఆరో శతాబ్దం మొదటి నాటి చాళుక్యుల లిపి అని రిపోర్ట్.",
+  "Agadikola Sri... aaro shathaabdham modhati naati Chaalukyula lipi ani report.", 3, [
+    S("office", "a rubbing of six carved letters pinned on a board beside a magnifying glass",
+      "the letters being studied", "black-and-white rubbing paper, a lens, notes", "close-up, 50 mm lens",
+      P=NOBODY, label="AGADIKOLA SRI")], tag="agadi", search=T_ALAM)
+B("అలా పాత గుడి, కొత్త ఊరిలో రాయి రాయిగా మళ్ళీ లేచి నిలబడింది.",
+  "Alaa paatha gudi, kottha oorilo raayi raayigaa mallii lechi nilabadindhi.", 3, [
+    P(T_ALAM, "zoom_out"),
+    S("alam", "the rebuilt early-Chalukyan temple at sunrise on its new high ground", "the temple whole again",
+      "dew on the lawn, the curved tower, a lone tree", "wide shot, 24 mm lens", motion="zoom_out")],
+  tag="rebuilt", search=T_ALAM)
+B("అదే సమయంలో, దగ్గర్లోని పాపనాశి గుళ్ళకీ అదే గతి పట్టింది.",
+  "Adhe samayamlo, dhaggarloni Paapanaashi gullakee adhe gathi pattindhi.", 3, [
+    P("Papanasi temples Alampur"),
+    S("kuda", "a cluster of small stone temples with stepped pyramidal roofs near a river", "the Papanasi group",
+      "plain walls, square towers, one apsidal shrine, a stone gateway", "wide shot, 28 mm lens")],
+  tag="papanasi", search="Papanasi temples Alampur")
+B("ఇరవై మూడు గుళ్ళు! వాటినీ విప్పి, కొంచెం ఎత్తైన చోటికి మార్చారు.",
+  "Iravai moodu gullu! Vaatinee vippi, konchem etthaina chotiki maarchaaru.", 3,
+  scene=SPLIT(T_ALAM, "SANGAMESVARA", "Papanasi temples Alampur", "PAPANASI: 23 TEMPLES"), tag="papanasi",
+  callout="23", sub="పాపనాశి గుళ్ళు", search="Papanasi temples Alampur")
+B("ఇక్కడితో ఆగలేదు. ఈ గుడి వయసు మీదే పెద్ద గొడవ ఉంది.",
+  "Ikkaditho aagaledhu. Ee gudi vayasu meedhe peddha godava undhi.", 3, [
+    S("office", "two old reports lying open side by side on a desk, different dates circled in pencil",
+      "two answers to one question", "faded paper, pencil circles, a magnifying glass",
+      "top-down shot, 35 mm lens", P=NOBODY)], tag="date", search=T_ALAM)
+B("ఒకే గవర్నమెంట్ డాక్యుమెంట్‌లో, పైన ఏడు వందల నలభై, పులకేశి టూ కట్టాడని ఉంది.",
+  "Oke Government document lo, paina edu vandhala nalabhai, Pulakeshi Two kattaadani undhi.", 3,
+  scene=DOC("National Culture Fund, Ministry of Culture: Monuments of Telangana under Hyderabad Circle", NCF,
+            "ONE PAGE, TWO DATES",
+            ["It was built by Chalukya ruler Pulakesin II in 740 AD",
+             "On the basis of a label inscription found in the temple, the temple is dated to pre-Pulakesin-II "
+             "(r. 610-642 CE) time period and is the oldest of all the Chalukyan temples at Alampur."],
+            "the temple is dated to pre-Pulakesin-II (r. 610-642 CE) time period"), tag="date", search=T_ALAM)
+B("కింద అదే పేజీలో, పులకేశి టూ కంటే ముందే కట్టిన గుడి అని ఉంది.",
+  "Kindha adhe pejeelo, Pulakeshi Two kante mundhe kattina gudi ani undhi.", 3, [
+    S("office", "a finger pointing at a printed line lower on a government page", "the second date on the page",
+      "a printed paragraph, a pencil underline", "close-up, 50 mm lens", P=NOBODY)], tag="date", search=T_ALAM)
+B("కానీ పులకేశి టూ పాలన, ఆరు వందల నలభై రెండులోనే ముగిసింది. కథ అడ్డం తిరిగింది!",
+  "Kaani Pulakeshi Two paalana, aaru vandhala nalabhai rendulone mugisindhi. Katha addam thirigindhi!", 3,
+  scene=CHECK("ఈ గుడి ఎప్పటిది?", [("740 AD, పులకేశి II (NCF హెడ్డింగ్)", False, 0.6),
+                                  ("610-642 కంటే ముందు (అదే NCF)", True, 1.6),
+                                  ("8వ శతాబ్దం (ASI, 1979)", True, 2.6),
+                                  ("విక్రమాదిత్య I, 655-681 (గుడి బోర్డ్)", True, 3.6)]), reveal=True,
+  tag="date", search=T_ALAM)
+B("ఏ ఎస్ ఐ తవ్వకాల రిపోర్ట్ ఎనిమిదో శతాబ్దం అంది. గుడి బోర్డ్ ఇంకో రాజు పేరు చెబుతుంది.",
+  "A S I thavvakaala report enimidho shathaabdham andhi. Gudi board inko raaju peru chebuthundhi.", 3, [
+    P(T_ALAM, "pan_left")], tag="date", search=T_ALAM)
+B("ఒక్క మాటలో, ఎగ్జాక్ట్ డేట్ మీద ఎక్స్‌పర్ట్స్ ఇంకా ఒక్క మాట మీదకి రాలేదు.",
+  "Okka maatalo, exact date meedha experts inkaa okka maata meedhaki raaledhu.", 3, [
+    S("alam", "the old temple's tower against a cloudy sky, half in shadow", "the unanswered date",
+      "weathered stone, a crow on the amalaka, moving cloud shadow", "low-angle shot, 35 mm lens")],
+  tag="date", search=T_ALAM)
+B("కానీ ఒక్క విషయం తేల్చి చెప్పింది. అలంపూర్ చాళుక్యుల గుళ్ళలో, ఇదే అన్నిటికంటే పాతది.",
+  "Kaani okka vishayam thelchi cheppindhi. Alampur Chaalukyula gullalo, idhe annitikante paathadhi.", 3, [
+    S("alam", "a row of old Chalukyan temples at Alampur with the rebuilt Sangamesvara temple in front",
+      "the oldest one in front of the others", "curved towers in a line, a lawn, the river plain",
+      "wide telephoto shot, 85 mm lens", label="OLDEST", label_te="అన్నిటికంటే పాతది")], tag="oldest",
+  search="Alampur Navabrahma temples")
