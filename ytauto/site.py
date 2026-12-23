@@ -54,6 +54,8 @@ def pages(videos: list[dict], old: dict | None = None) -> list[dict]:
     from .promote import scrub
     from .runlog import history
     topics = {h.get("video_id"): h.get("topic") for h in history() if h.get("video_id")}
+    f = settings.ROOT / "data" / "search_te.json"      # boards written before the field existed
+    names = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
     boards, keep = _boards(), {p["id"]: p["slug"] for p in (old or {}).get("pages", [])}
     out, used = [], set(keep.values())
     for v in sorted(videos, key=lambda v: v["age_h"]):
@@ -67,6 +69,7 @@ def pages(videos: list[dict], old: dict | None = None) -> list[dict]:
         paras = [p for p in v["snippet"]["description"].split("\n\n") if p and p[0] not in "⏱📚📷▶🔔#•"]
         out.append({"id": v["id"], "slug": s, "title": v["title"], "published": v["snippet"]["publishedAt"],
                     "seconds": v.get("seconds", 0), "category": b.get("category", ""),
+                    "search": b.get("search_te") or names.get(b.get("topic"), ""),
                     "intro": [scrub(p) for p in paras[1:3]], "english": scrub(paras[3]) if len(paras) > 3 else "",
                     "chapters": [{"title": c["title"], "paras": [scrub(p) for p in c["paras"]]} for c in article(b)],
                     "sources": [{"title": x["title"], "url": x["url"]} for x in b.get("sources", [])

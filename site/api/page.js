@@ -20,7 +20,7 @@ a{color:var(--gold)}header,main,footer{max-width:760px;margin:auto;padding:0 18p
 .logo{font-weight:700;color:var(--ink);text-decoration:none;font-size:17px}.btn{display:inline-block;background:#d62828;color:#fff;text-decoration:none;font-weight:700;padding:8px 16px;border-radius:8px;font-size:16px;line-height:1.5}
 .btn.alt{background:#1f7a4d}h1{font:400 34px/1.45 Ramabhadra,"Noto Sans Telugu",sans-serif;margin:10px 0 4px}h2{font:400 26px/1.5 Ramabhadra,"Noto Sans Telugu",sans-serif;color:var(--gold);margin:38px 0 6px}
 .en{color:var(--dim);font-size:16px;line-height:1.6}.v{position:relative;aspect-ratio:16/9;margin:18px 0;border-radius:12px;overflow:hidden;background:#000}.v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.act{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));margin:18px 0}
+.k{color:var(--gold);margin:4px 0 0}.act{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));margin:18px 0}
 .c{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--ink)}.c img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}.c div{padding:12px 14px 14px;line-height:1.55}.c span{display:block;color:var(--dim);font-size:14px;margin-top:4px}
 ul{padding-left:20px}li{overflow-wrap:anywhere;margin:4px 0}.small{font-size:15px;line-height:1.6}footer{border-top:1px solid var(--line);margin-top:48px;padding-top:18px;padding-bottom:40px;color:var(--dim);font-size:15px}
 @media(max-width:480px){h1{font-size:28px}h2{font-size:23px}}`;
@@ -49,12 +49,12 @@ export function story(d, p) {
   const share = "https://wa.me/?text=" + encodeURIComponent(`${te(p.title)} ${url}`);
   const more = d.pages.filter((x) => x.id !== p.id).sort((a, b) => (b.category === p.category) - (a.category === p.category)).slice(0, 4);
   const act = `<div class="act"><a class="btn" href="${SUB}">YouTube లో Subscribe చేయండి</a><a class="btn alt" href="${esc(share)}">WhatsApp లో పంపండి</a></div>`;
-  return shell({ title: p.title, desc, path: "/" + p.slug, image: thumb(p.id, true), type: "article",
+  return shell({ title: p.search ? `${p.search} | ${te(p.title)}` : p.title, desc, path: "/" + p.slug, image: thumb(p.id, true), type: "article",
     ld: [{ "@context": "https://schema.org", "@type": "VideoObject", name: p.title, description: p.intro.join(" ") || te(p.title), thumbnailUrl: [thumb(p.id, true)],
       uploadDate: p.published, ...(p.seconds ? { duration: iso(p.seconds) } : {}), embedUrl: `https://www.youtube.com/embed/${p.id}`, inLanguage: "te" },
-    { "@context": "https://schema.org", "@type": "Article", headline: te(p.title).slice(0, 110), image: [thumb(p.id, true)], datePublished: p.published, inLanguage: "te",
+    { "@context": "https://schema.org", "@type": "Article", headline: te(p.title).slice(0, 110), ...(p.search ? { alternativeHeadline: p.search, keywords: p.search } : {}), image: [thumb(p.id, true)], datePublished: p.published, inLanguage: "te",
       mainEntityOfPage: url, author: { "@type": "Organization", name: NAME, url: HOST + "/" }, publisher: { "@type": "Organization", name: NAME } }],
-    body: `<h1>${esc(te(p.title))}</h1><p class="en">${esc(en(p.title))}</p>
+    body: `<h1>${esc(te(p.title))}</h1>${p.search ? `<p class="k">${esc(p.search)}</p>` : ""}<p class="en">${esc(en(p.title))}</p>
 <div class="v"><iframe src="https://www.youtube.com/embed/${p.id}" title="${esc(p.title)}" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 ${p.intro.map((x) => `<p>${esc(x)}</p>`).join("")}${act}
 ${p.chapters.map((c) => `<h2>${esc(c.title)}</h2>${c.paras.map((x) => `<p>${esc(x)}</p>`).join("")}`).join("")}

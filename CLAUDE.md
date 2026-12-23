@@ -148,6 +148,9 @@ categories get a lower `queue_order` than the others.
 - Every new board has `"title_b"`: a second true title from another angle with the searched words (e.g. "... | Barbarik
   Story in Telugu"). `analytics.py` tries it once when few people click and no thumbnail is left. The first `title` too
   must hold the main searched name in English.
+- Every new board has `"search_te"`: the words Telugu people type into Google for this story, max 60 letters, the name first
+  (e.g. "గండికోట చరిత్ర, రహస్యం"). Our website's page is titled with it (`ytauto/site.py`,
+  telugu-hidden-knowledge.vercel.app); only words the story really answers.
 - Every Short ends on an open question that the full video answers.
 - **The owner is anonymous:** no name, phone number, private e-mail, face, voice, city or personal account in scripts,
   descriptions, comments, logs or commit messages. Only the channel name and telugufiles07@gmail.com are public.
