@@ -165,7 +165,12 @@ def sync() -> int:
     return n
 
 
+OUTCOME = "not-started"   # what the last start() did: started / rate-limited / not-started (the doctor logs it)
+
+
 def start(hours: float, force: bool = False) -> int:
+    global OUTCOME
+    OUTCOME = "not-started"
     try:
         sync()                      # clips of the last finished session first, so they don't count as pending
     except Exception as exc:  # noqa: BLE001
@@ -213,11 +218,13 @@ def start(hours: float, force: bool = False) -> int:
     if "429" in out or "too many requests" in out.lower():
         # Kaggle API rate limit (2026-12-22): the doctor/next run retries; not worth a failure email
         print("::warning::Kaggle rate-limited the push (429); the next scheduled run retries")
+        OUTCOME = "rate-limited"
         return 0
     if r.returncode != 0 or "error" in out.lower():
         print("[kaggle-clips] Kaggle refused the session (weekly GPU quota used up?)")
         return 1
     print(f"[kaggle-clips] started {_kid()} for {n} pending clips, budget {hours} h")
+    OUTCOME = "started"
     return 0
 
 

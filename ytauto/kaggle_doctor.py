@@ -6,7 +6,7 @@ stuck remove it automatically"). Runs every 30 min from .github/workflows/kaggle
    push a fresh one.
 3. Voice-change kernels (GPU / CPU) still queued or running after the render that pushed them gave up on them
    (VC_STALE_MIN, or no render running at all) -> delete (they are re-created on every render).
-4. Other ytauto-* test kernels queued longer than STUCK_QUEUE_MIN -> delete.
+4. Other ytauto-* test kernels queued longer than 60 min -> delete.
 5. Clips pending and no clip worker queued/running -> start one (kaggle_clips.start keeps the GPU reserve).
 
 Every action goes to logs/kaggle_doctor.jsonl; progress memory in data/kaggle_doctor.json.
@@ -31,7 +31,7 @@ import requests
 
 from . import gpu_pull, kaggle_clips, kaggle_vc, settings
 
-STUCK_QUEUE_MIN = float(os.getenv("KAGGLE_STUCK_QUEUE_MIN", "5"))   # owner 2026-12-18: "not accepted in 5 min -> cancel, start new"
+STUCK_QUEUE_MIN = float(os.getenv("KAGGLE_STUCK_QUEUE_MIN", "180"))   # owner 2026-12-23: 3 h (5 min since 12-18 lost our queue place each time, then 429)
 STALL_MIN = float(os.getenv("KAGGLE_STALL_MIN", "90"))
 VC_STALE_MIN = float(os.getenv("KAGGLE_VC_STALE_MIN", "25"))
 STATE = settings.ROOT / "data" / "kaggle_doctor.json"
@@ -164,7 +164,7 @@ def check(dry: bool = False) -> int:
             return 0
         time.sleep(5 if restart_clips else 0)
         rc = kaggle_clips.start(11.3, force=restart_clips)
-        _log("started" if rc == 0 else "start-failed", CLIP_SLUG, f"{pending} clips pending")
+        _log("start-failed" if rc else kaggle_clips.OUTCOME, CLIP_SLUG, f"{pending} clips pending")
     return 0
 
 

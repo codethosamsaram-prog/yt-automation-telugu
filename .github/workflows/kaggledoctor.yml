@@ -1,4 +1,4 @@
-# Kaggle doctor (owner 2026-12-16): every 30 min, remove Kaggle jobs that are stuck (queued > 5 min, owner 2026-12-18; or running
+# Kaggle doctor (owner 2026-12-16): every 30 min, remove Kaggle jobs that are stuck (queued > 3 h, owner 2026-12-23; or running
 # with no new clip for 90 min, or voice-change jobs the render already gave up on), and start the clip worker
 # whenever clips are waiting, so the GPU is used as soon as Kaggle gives one. See ytauto/kaggle_doctor.py.
 name: kaggle-doctor
@@ -31,7 +31,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q -r requirements.txt "kaggle>=1.7.4.5" six
-      # owner 2026-12-18: queued > 5 min -> cancel and start a new one; --watch checks every minute until the next run
+      # owner 2026-12-23: queued > 3 h -> cancel and start a new one (was 5 min); --watch checks every minute until the next run
       - run: python -m ytauto.kaggle_doctor ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '--watch 27' }}
         timeout-minutes: 32
       - name: Clip progress per queued/held board (the daily routine releases a board whose clips are ready)
