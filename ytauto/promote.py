@@ -165,6 +165,11 @@ def daily(dry: bool = False) -> int:
         site.build(vids)
     except Exception as exc:  # noqa: BLE001
         print(f"[site] not updated: {str(exc)[:200]}")
+    try:   # YouTube Music: every public full video is an episode
+        from . import podcast
+        podcast.sync(yt, vids)
+    except Exception as exc:  # noqa: BLE001
+        print(f"[podcast] not updated: {str(exc)[:300]}")
     print(f"[promote] {data['subscribers']} subscribers, winners: {[w['title'] for w in data['winners']]}")
     return 0
 

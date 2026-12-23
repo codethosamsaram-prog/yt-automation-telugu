@@ -101,6 +101,11 @@ def main() -> int:
     once = promote.scrub(promote.with_related(d, rel))
     if once != promote.scrub(promote.with_related(once, rel)) or once.count(promote.MARK) != 1:
         bad.append("promote.with_related adds its block again every day")
+    from ytauto import podcast   # YouTube Music: only public full videos, each one once
+    pv = [{"id": "a", "public": True, "short": False, "seconds": 700, "age_h": 5}, {"id": "b", "public": True, "short": True, "seconds": 40, "age_h": 9},
+          {"id": "c", "public": False, "short": False, "seconds": 700, "age_h": 1}, {"id": "d", "public": True, "short": False, "seconds": 700, "age_h": 50}]
+    if [v["id"] for v in podcast.missing(pv, set())] != ["d", "a"] or podcast.missing(pv, {"a", "d"}) or not podcast.COVER.exists():
+        bad.append("podcast.missing picks the wrong videos or the cover is missing")
     if "98765 43210" in once or "x@y.in" in once or "https://a.in/9876543210" not in once:
         bad.append("promote.scrub: the owner's anonymity check is broken")
     import hashlib
