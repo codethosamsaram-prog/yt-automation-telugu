@@ -77,13 +77,6 @@
    "total": 10,
    "pct": 90,
    "ready": true
-  },
-  "boards/2026-12-22.json": {
-   "board_id": "chandrayaan3",
-   "done": 10,
-   "total": 10,
-   "pct": 100,
-   "ready": true
   }
  }
 }
