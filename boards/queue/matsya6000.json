@@ -1437,14 +1437,14 @@
      "label": "IMPLOSION",
      "label_te": "లోపలికి నలిగిపోవడం",
      "clip": {
-      "t0": "an empty dark cylinder with metal end caps hangs in black water.",
-      "t1": "its middle suddenly buckles inward and a white ring of bubbles bursts out.",
-      "t2": "broken black fibre pieces drift down slowly through the clearing water.",
-      "camera": "locked wide shot, one sharp shake",
-      "physics": "instant inward collapse, then slow underwater drift; no fire, no people",
+      "t0": "an empty dark cylinder with metal end caps rests in black water.",
+      "t1": "a ring of small white bubbles rises from its seam.",
+      "t2": "the bubbles thin out and drift upward.",
+      "camera": "locked wide shot, very slow push-in",
+      "physics": "the cylinder is rigid and keeps its shape; only bubbles and specks move; no people",
       "sound": "a single deep crack, then silence"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     }
    ]
@@ -2049,11 +2049,11 @@
      },
      "motion": "zoom_out",
      "clip": {
-      "t0": "a grey titanium sphere sits inside a dark vacuum chamber, a thin seam around its middle.",
-      "t1": "a needle-thin blue-white beam hits the seam and the sphere turns slowly, leaving a glowing orange line.",
-      "t2": "the glowing line closes into a full ring and fades from orange to dull red.",
-      "camera": "slow push in towards the seam",
-      "physics": "slow steady rotation, metal glows and cools, no sparks flying",
+      "t0": "a grey titanium sphere stands in a dark chamber, a glowing line around its middle.",
+      "t1": "a needle-thin blue-white beam holds steady on the seam.",
+      "t2": "the orange glow of the seam grows and fades a little.",
+      "camera": "very slow push-in towards the seam",
+      "physics": "the sphere is rigid, stays in place and never disappears; only the glow changes",
       "sound": "a deep electric hum"
      },
      "clip_from": "still",
@@ -2786,11 +2786,11 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a steel robot arm holds a small Indian tricolour flag above pale mud in lamp light.",
-      "t1": "the arm lowers slowly and pushes the flag's thin pole into the soft mud.",
-      "t2": "the claw opens and pulls back, leaving the small flag standing in the beam.",
-      "camera": "slow push in at seabed level",
-      "physics": "slow precise machine motion, a small mud puff",
+      "t0": "a steel robot arm holds a small Indian tricolour flag standing in pale mud in lamp light.",
+      "t1": "the flag cloth ripples slowly in the water.",
+      "t2": "white specks drift through the lamp beam.",
+      "camera": "locked shot at seabed level, very slow push-in",
+      "physics": "the arm and the flagpole stay still; only the cloth and specks move",
       "sound": "a soft motor whine, deep drone"
      },
      "clip_from": "still"

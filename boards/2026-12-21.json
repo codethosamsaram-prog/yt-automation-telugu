@@ -140,15 +140,16 @@
      "motion": "zoom_in",
      "label": "ONE ROCK?",
      "clip": {
-      "t0": "the camera floats over a plain rocky hilltop at night.",
-      "t1": "it moves past the cliff edge and a deep rock pit opens below, a whole temple standing inside it.",
-      "t2": "a faint glow pulses on the temple's top as the camera tilts down.",
-      "camera": "slow drone push forward, then tilt down",
-      "physics": "the rock and the temple stay solid; only the camera and the glow move",
-      "sound": "wind, a deep low drone, a single temple bell"
+      "t0": "the whole rock-cut temple stands inside its deep pit under a night sky.",
+      "t1": "thin mist drifts slowly between the temple and the rock walls.",
+      "t2": "a faint warm glow on the tower grows a little brighter.",
+      "camera": "one very slow smooth push-in",
+      "physics": "everything stone stays solid and keeps its exact shape; only mist and light move",
+      "sound": "wind, a deep low drone, a soft bell"
      },
      "hero": true,
-     "label_te": "ఒకే రాయి?"
+     "label_te": "ఒకే రాయి?",
+     "clip_from": "still"
     }
    ]
   },
@@ -697,8 +698,8 @@
    "shots": [
     {
      "still": {
-      "subject": "the half-carved temple with seasons changing over it",
-      "moment": "two decades of work",
+      "subject": "the half-carved Kailasa temple tower standing in its deep rock pit, still joined to the living rock",
+      "moment": "two decades of patient work",
       "people": "8th-century Deccan stone carvers: lean bare-chested men in knee-length off-white dhotis and cloth headbands, iron chisels and wooden mallets; women carrying head-baskets of rock chips in cotton sarees",
       "setting": "an 8th-century rock-cutting site at Ellora: three deep vertical trenches cut down into a basalt hill around a huge island of rock, wooden ladders, ropes, baskets of rock chips, iron chisels, rock dust",
       "weather": "dry air, fine rock dust hanging in the sunbeams",
@@ -710,13 +711,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the half-carved temple stands in a green monsoon landscape.",
-      "t1": "the grass turns dry and gold as more of the tower appears in the rock.",
-      "t2": "the light shifts to a new season, and the temple is nearly finished.",
-      "camera": "static wide time-lapse",
-      "physics": "only the season, light and the revealed rock change",
-      "sound": "wind, chisel taps sped up, a soft drum"
-     }
+      "t0": "the half-carved tower stands in the rock pit, carvers small at its foot.",
+      "t1": "fine stone dust drifts through the sunbeams.",
+      "t2": "a cloud shadow slides slowly across the tower.",
+      "camera": "locked wide shot, very slow push-in",
+      "physics": "everything stone stays solid and keeps its exact shape; only dust and light move; no new objects appear",
+      "sound": "wind, chisel taps, a soft drum"
+     },
+     "clip_from": "still"
     }
    ]
   },
@@ -1329,11 +1331,11 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "carvers finish a tier and climb down onto the fresh rock ledge below.",
-      "t1": "one sets his chisel on the new floor and taps; chips fly.",
-      "t2": "the camera pans along the ledge where the next tier will be cut.",
-      "camera": "slow lateral pan, eye level",
-      "physics": "rock never bends or melts; chips fall with gravity",
+      "t0": "ancient carvers work with chisels on the rock ledge.",
+      "t1": "one man taps his chisel twice and small chips fall.",
+      "t2": "dust drifts in the sunbeam above them.",
+      "camera": "locked shot, very slow push-in",
+      "physics": "everything stone stays solid and keeps its exact shape; only hands, chips and dust move; the same people stay in place",
       "sound": "mallet on chisel, small stones falling"
      },
      "clip_from": "still"
@@ -2488,13 +2490,14 @@
      "label": "RAVANA",
      "clip": {
       "t0": "the carved relief of Ravana under the mountain is lit from below.",
-      "t1": "dust falls from the mountain as if it trembles; Ravana's arms seem to strain.",
-      "t2": "the light shifts up to Shiva and Parvati sitting calmly above.",
-      "camera": "slow tilt up from Ravana to Shiva",
-      "physics": "the stone stays solid; only dust and light move",
+      "t1": "a little fine dust falls past the carving.",
+      "t2": "the warm light moves slowly up the relief.",
+      "camera": "one very slow tilt up",
+      "physics": "everything stone stays solid and keeps its exact shape; every carved arm stays in place; only dust and light move",
       "sound": "a deep rumble, then a calm temple bell"
      },
-     "hero": true
+     "hero": true,
+     "clip_from": "still"
     }
    ],
    "seed_beat": 88
@@ -2821,14 +2824,15 @@
      "motion": "zoom_in",
      "label": "WHITE KAILASA?",
      "clip": {
-      "t0": "the dark weathered temple stands in morning light.",
-      "t1": "a wave of white plaster spreads over it from top to bottom, like snow falling on a peak.",
-      "t2": "the white temple glows in the sunrise like Mount Kailash.",
-      "camera": "slow push in",
-      "physics": "the shape never changes; only the surface colour changes",
+      "t0": "the snow-white plastered temple stands in soft morning light.",
+      "t1": "thin mist drifts past its base.",
+      "t2": "sunrise light slowly warms the white walls.",
+      "camera": "one very slow push-in",
+      "physics": "everything stone stays solid and keeps its exact shape; only mist and light move; no vehicles, no new objects",
       "sound": "a soft wind, a rising choir"
      },
-     "label_te": "తెల్ల కైలాసం?"
+     "label_te": "తెల్ల కైలాసం?",
+     "clip_from": "still"
     }
    ],
    "seed_beat": 100
@@ -3363,14 +3367,15 @@
      "motion": "zoom_in",
      "label": "DID I BUILD THIS?",
      "clip": {
-      "t0": "the old sculptor stares up at the finished temple.",
-      "t1": "his hand trembles and the chisel slips from his fingers.",
-      "t2": "the chisel falls onto the stone floor as he folds his hands.",
-      "camera": "slow push in on his face",
-      "physics": "realistic hand and falling chisel; his face stays the same",
+      "t0": "the old sculptor stands before the finished temple.",
+      "t1": "he slowly lifts his head to look up at the tower.",
+      "t2": "his cloth moves a little in the breeze.",
+      "camera": "one very slow push-in",
+      "physics": "everything stone stays solid and keeps its exact shape; one small natural head movement; his face, hands and clothes stay the same",
       "sound": "a chisel clinking on stone, a soft choir"
      },
-     "label_te": "నేనే కట్టానా?"
+     "label_te": "నేనే కట్టానా?",
+     "clip_from": "still"
     }
    ],
    "seed_beat": 118
@@ -3820,15 +3825,16 @@
      "motion": "zoom_in",
      "label": "OUR SCULPTORS",
      "clip": {
-      "t0": "dozens of carvers stand in the courtyard, dust on their skin.",
-      "t1": "they raise their chisels and mallets proudly together.",
-      "t2": "the camera rises above them, revealing the finished temple behind.",
-      "camera": "slow crane up",
-      "physics": "realistic people and dust; faces stay the same; the temple stays solid",
-      "sound": "a rising drum, cheers, a temple bell"
+      "t0": "the carvers stand together in the temple courtyard, dust on their skin.",
+      "t1": "they breathe and look towards the camera with quiet pride.",
+      "t2": "fine dust drifts in the sunlight around them.",
+      "camera": "one very slow push-in",
+      "physics": "everything stone stays solid and keeps its exact shape; the same few people stay in place with the same faces; only dust and cloth move",
+      "sound": "a rising drum, a temple bell"
      },
      "hero": true,
-     "label_te": "మన శిల్పులు"
+     "label_te": "మన శిల్పులు",
+     "clip_from": "still"
     }
    ],
    "seed_beat": 135

@@ -1393,8 +1393,8 @@
    "shots": [
     {
      "still": {
-      "subject": "a white marble stadium being completed in Athens, workers fitting the last marble seats",
-      "moment": "the stadium rising",
+      "subject": "the finished white marble stadium of ancient Athens lying between two green hills",
+      "moment": "the stadium gleams in the sun",
       "people": "Greek and Roman stone workers in short tunics",
       "setting": "2nd-century Athens under Roman rule: the Acropolis on its rock, white marble buildings, olive trees, a new marble stadium and a stone theatre",
       "weather": "clear weather, deep blue sky",
@@ -1406,13 +1406,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "rough ground lies between two hills in ancient Athens.",
-      "t1": "rows of white marble seats rise quickly around a long track.",
-      "t2": "the finished stadium gleams in the sun.",
-      "camera": "slow aerial orbit, time-lapse",
-      "physics": "only construction progress changes; hills stay put",
-      "sound": "hammering sped up, a crowd cheer"
-     }
+      "t0": "the white marble stadium of ancient Athens lies between two green hills.",
+      "t1": "small groups of men in tunics walk slowly on the track.",
+      "t2": "sunlight glides along the marble seats.",
+      "camera": "one very slow aerial push-in",
+      "physics": "everything stone stays solid and keeps its exact shape; no machines, no cranes, nothing is built or falls",
+      "sound": "hammering far away, a crowd cheer"
+     },
+     "clip_from": "still"
     }
    ]
   },
@@ -1899,28 +1900,7 @@
     {
      "search": "Hagia Sophia interior",
      "pick": 4,
-     "motion": "zoom_in",
-     "clip_from": "photo",
-     "still": {
-      "subject": "the giant dome of Hagia Sophia from below",
-      "moment": "the real place today, quiet and grand",
-      "people": "no people visible",
-      "setting": "Hagia Sophia, Istanbul: the 6th-century dome with rings of windows",
-      "weather": "clear weather, deep blue sky",
-      "light": "golden-hour light, long shadows, warm rim light",
-      "camera": "wide, eye level",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "real stone textures, real sky",
-      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
-     },
-     "clip": {
-      "t0": "the great dome of Hagia Sophia seen from below, light pouring through its windows.",
-      "t1": "the camera slowly rotates looking straight up into the dome.",
-      "t2": "sunbeams shift gently across the gold surfaces.",
-      "camera": "slow upward rotation",
-      "physics": "the building never moves; only light and camera",
-      "sound": "a deep choir echo"
-     }
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2414,13 +2394,14 @@
      "motion": "zoom_in",
      "label": "BALHARA",
      "clip": {
-      "t0": "a stone city gate stands under a bright sky.",
-      "t1": "armoured war elephants and cavalry march through it in a long parade.",
-      "t2": "a royal parasol appears far behind them.",
-      "camera": "low tracking shot",
-      "physics": "heavy elephants move heavily, dust rises",
+      "t0": "war elephants and riders stand in line before a stone city gate.",
+      "t1": "the front elephant takes two slow heavy steps.",
+      "t2": "flags ripple and dust drifts low over the road.",
+      "camera": "locked low shot, very slow push-in",
+      "physics": "everything stone stays solid and keeps its exact shape; the same riders and elephants stay in the frame; heavy slow steps",
       "sound": "drums, trumpets, hooves"
-     }
+     },
+     "clip_from": "still"
     }
    ]
   },
