@@ -33,6 +33,8 @@ def add_to_playlist(yt, video_id: str, board: dict, log) -> str | None:
     """Put the video in its category playlist (created if missing). Never raises."""
     cat = board.get("category") or "history"
     title, desc = PLAYLISTS.get(cat, PLAYLISTS["history"])
+    te, en = (x.strip() for x in title.split("|"))   # the words people search stand in the playlist's own text
+    desc = f"తెలుగులో {te}: ఆధారాలతో, ఒక్కో వీడియోలో ఒక పూర్తి కథ.\n{en} in Telugu. {desc} One full story per video."
     try:
         pid = None
         req = yt.playlists().list(part="snippet", mine=True, maxResults=50)

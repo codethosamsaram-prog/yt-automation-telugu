@@ -228,7 +228,7 @@ def main() -> int:
                 pub["shorts"] = []
                 for r in made_shorts:
                     try:
-                        sp = uploader.upload(Path(r["file"]), None, title=f"{r['title'][:88]} #Shorts",
+                        sp = uploader.upload(Path(r["file"]), None, title=shorts.upload_title(r, board),
                                              description=shorts.description(r, board, pub["url"]),
                                              tags=board["tags"][:10] + ["Shorts"],
                                              synthetic=any(c.get("ai") for c in credits), log=log)

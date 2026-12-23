@@ -197,9 +197,29 @@ def make(board: dict, props: dict, final: Path, work: Path) -> list[dict]:
     return made
 
 
+def upload_title(r: dict, board: dict) -> str:
+    """"<Telugu hook> | <English>, <subject> Telugu #Shorts": people type "<name> telugu" into the search (measured
+    2026-12-23), and our Shorts had neither the word nor, often, the name. Never over YouTube's 100 letters."""
+    te, _, en = (x.strip() for x in r["title"].partition("|"))
+    subject = (board.get("tags") or [""])[0].replace("Telugu", "").strip()
+    known = {w for w in re.findall(r"[a-z0-9]{4,}", en.lower())}
+    names = [w for w in re.findall(r"[a-z0-9]{4,}", subject.lower()) if w not in ("temple", "museum", "story")]
+    parts = [en] if en else []
+    if subject and not any(n[:5] == k[:5] for n in names for k in known):
+        parts.append(subject)
+    for body in (", ".join(parts), en, ""):
+        body = body if "telugu" in body.lower() else f"{body} Telugu".strip()
+        title = f"{te} | {body} #Shorts"
+        if len(title) <= 100:
+            return title
+    return f"{te[:91]} #Shorts"
+
+
 def description(r: dict, board: dict, main_url: str | None) -> str:
     full = f"పూర్తి కథ ఇక్కడ చూడండి 👉 {main_url}\nFull story: {main_url}\n\n" if main_url else ""
-    return f"{full}{board['title']}\n\n#Shorts #Telugu #TeluguFacts"
+    tag = re.sub(r"[^A-Za-z0-9]", "", (board.get("tags") or [""])[0].title())
+    words = f"\n{board['search_te']}" if board.get("search_te") else ""
+    return f"{full}{board['title']}{words}\n\n#Shorts #Telugu {'#' + tag + ' ' if tag else ''}#TeluguFacts"
 
 
 def main() -> int:
