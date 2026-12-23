@@ -398,6 +398,7 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   **One small movement per clip (2026-12-23):** t0, t1 and t2 stay in ONE scene with the same objects; move only light,
   dust, mist, cloth, a hand or a slow camera. Never ask for time-lapse, building, collapsing, transforming, appearing or
   a camera that travels to a new place: 13 of 37 clips broke that way. `ytauto/clip_judge.py` drops broken clips.
+  Keep the `setting` of a clip shot under 190 letters: a long list of carvings gives a grid pattern.
 - **How each clip starts: `clip_from` (owner 2026-12-13, mixed mode).** Set it on every `clip` shot:
   - `"text"` (default): text-to-video from the motion prompt. Use for BIG ACTION where the motion matters more than
     exact looks: floods, crowds running, battles, storms, fire.

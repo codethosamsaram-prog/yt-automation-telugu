@@ -14,6 +14,7 @@ is uploaded next to the job (1280x704 jpg) and the job gets its URL.
 from __future__ import annotations
 
 import hashlib
+import re
 import json
 import subprocess
 import sys
@@ -107,6 +108,23 @@ def _clip_shots(board: dict):
                 yield i, k, sh, 1000 + seed_beat(b, i) * 10 + k
 
 
+SETTING_MAX = 190
+
+
+def _short_setting(prompt: str) -> str:
+    """Cut a long SETTING line at a comma. 2026-12-23 Kailasa: only the clips whose prompt carried the 490-letter list of
+    repeated carvings came out with a grid pattern (4 pictures, 5 seeds); a short line gave a clean clip. The first
+    picture already shows the place. Ids are hashed from the full prompt, so they don't change."""
+    def cut(m: re.Match) -> str:
+        s = m.group(2)
+        if len(s) <= SETTING_MAX:
+            return m.group(0)
+        head = s[:SETTING_MAX]
+        k = max(head.rfind(c) for c in ",;")
+        return m.group(1) + head[:k if k > 60 else head.rfind(" ")].rstrip(" ,;:") + "."
+    return re.sub(r"(?m)^(SETTING: )(.*)$", cut, prompt)
+
+
 def jobs_for(board: dict) -> list[dict]:
     chars = board.get("characters") or {}
     out = []
@@ -114,7 +132,7 @@ def jobs_for(board: dict) -> list[dict]:
         vp = sh["video_prompt"].strip()
         neg = ", ".join(x for x in (NEGATIVE, sh.get("negative") or "") if x)
         jid, raw = shot_job_id(sh, seed), _raw_job_id(sh, seed)
-        out.append({"id": jid, "prompt": expand(vp, chars)[0], "negative": neg,
+        out.append({"id": jid, "prompt": _short_setting(expand(vp, chars)[0]), "negative": neg,
                     "seconds": SECONDS, "seed": seed, "hero": bool(sh.get("hero")), "beat": i,
                     "mode": sh.get("clip_from") or "text", **({"alt": raw} if raw != jid else {})})
     out.sort(key=lambda j: (not j["hero"], j["beat"]))   # hero clips first
