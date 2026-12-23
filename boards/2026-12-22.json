@@ -18,7 +18,7 @@
  ],
  "thumbnail_design": {
   "subject": "close-up photograph of an Indian lunar lander, a boxy four-legged spacecraft wrapped in crinkled bright gold foil with dark solar panels on its sides, four landing legs with round feet, engine nozzles underneath, one hard white sunlight from the left, sharp foil texture, the whole lander inside the frame with empty space on every side, plain smooth black background with nothing else in it",
-  "scene": "real wide-angle photograph of the grey cratered surface of the Moon near the south pole under a black sky, in the middle a fresh dark crater with scattered torn silver metal wreckage of a crashed spacecraft, long razor-sharp shadows, a small bright blue Earth high in the sky at the centre, low rounded hills, empty black sky at the upper right, low camera, deep focus",
+  "scene": "real wide-angle photograph of the grey cratered surface of the Moon near the south pole under a black starry sky, three wide soft ribbons of light sweeping across the upper sky side by side, the top ribbon deep saffron orange, the middle ribbon pure white, the bottom ribbon deep green, a small bright blue Earth above the horizon at the centre, clean smooth lunar ground with small craters, low rounded hills, warm proud sunrise light, long shadows, low camera, deep focus",
   "big": [
    [
     "CHANDRAYAAN",
@@ -29,22 +29,22 @@
     "yellow"
    ]
   ],
-  "label": "రష్యా FAIL! మనం ఎలా దిగాం?",
-  "tag": "ISRO  |  23 AUG 2023",
+  "label": "మొత్తం WORLD నే SHOCK చేసిన PROJECT!",
+  "tag": "FULL DETAILS  |  ISRO",
   "chips": [
    [
-    "19",
-    "MINUTES OF TERROR"
+    "1st",
+    "NEAR MOON SOUTH POLE"
    ],
    [
-    "4",
-    "DAYS AFTER RUSSIA"
+    "4th",
+    "COUNTRY TO SOFT-LAND"
    ]
   ],
   "glow": [
-   230,
-   190,
-   110
+   255,
+   170,
+   70
   ],
   "photos": [
    {
@@ -57,7 +57,8 @@
     "title_has": "lifting off from SDSC SHAR",
     "caption": "REAL: 14 JULY 2023"
    }
-  ]
+  ],
+  "layout": "story"
  },
  "description": [
   "చంద్రయాన్ టూ కూలిపోయిన రాత్రి నుంచి చంద్రయాన్ త్రీ దిగిన సాయంత్రం దాకా: ఇస్రో ఓటమికే ప్లాన్ ఎందుకు వేసింది, రష్యా లూనా ట్వంటీ ఫైవ్ నాలుగు రోజుల ముందే ఎలా కూలిపోయింది, తమిళనాడు నామక్కల్ రాయి చంద్రుడి మట్టిగా ఎలా మారింది.",

@@ -220,7 +220,7 @@ class ThumbDesign(BaseModel):
     scene: str = Field(min_length=60, max_length=900, description="The real place as a realistic photo, wide, open sky on the right.")
     big: list[tuple[str, Literal["white", "yellow"]]] = Field(min_length=1, max_length=3, description=(
         "The place's / hero's NAME in English, up to ~18 letters: [['KAILASA','white'],[' TEMPLE','yellow']]."))
-    label: str = Field(min_length=4, max_length=34, description="The curiosity question (Telugu, English words welcome), ends in ?")
+    label: str = Field(min_length=4, max_length=40, description="The curiosity question (Telugu, English words welcome), ends in ? (or a proud ! line, owner 2026-12-23)")
     tag: str = Field(default="", max_length=28, description="Yellow tag: place | century.")
     chips: list[tuple[str, str]] = Field(min_length=1, max_length=2, description="[[number, 'WORDS']], each proven by `claims`.")
     photos: list[ThumbPhoto] = Field(min_length=1, max_length=2, description="Real evidence photos.")
@@ -228,8 +228,8 @@ class ThumbDesign(BaseModel):
 
     @model_validator(mode="after")
     def _fits(self) -> "ThumbDesign":
-        if not self.label.rstrip().endswith("?"):
-            raise ValueError("label must be a question ending in '?'")
+        if not self.label.rstrip().endswith(("?", "!")):
+            raise ValueError("label must end in '?' or '!'")
         if sum(len(t) for t, _ in self.big) > 20:
             raise ValueError("big: at most 20 letters in all")
         if any(len(n) + len(t) > 28 for n, t in self.chips):
