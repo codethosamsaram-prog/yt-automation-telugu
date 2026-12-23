@@ -30,6 +30,8 @@ day with no topic email and no pick. Each evening cycle (`<date>` as above), if 
    "board: <date> <topic> (auto from queue)", push.
 3. **Queue empty:** write a new script yourself straight to `boards/<date>.json` (topic: `research/TOPIC_IDEAS.md` first, then the queue writer's list, or the
    least-used TOPIC MIX category), Phase B rules.
+If other videos already wait in `data/pending_clips/`, the new one gets the next free day by itself (one video a day,
+`clip_status line_up`, 2026-12-23); still release exactly one script per cycle, never touch the waiting ones.
 The push starts the AI-voice render (`VOICE_MODE=tts`, Charon); he only gets the review email with "Yes, publish".
 No Phase A topic email any more (old Phase A below is kept only for when he asks for picks again).
 `boards/queue/*.json` = ready scripts written ahead of time (their clips get made early on the Kaggle GPU).

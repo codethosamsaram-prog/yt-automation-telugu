@@ -78,6 +78,23 @@ def _hold_file(board_path) -> Path:
     return HOLD / f"{Path(board_path).stem}.json"
 
 
+def line_up(board_path: str, now: float | None = None) -> float | None:
+    """One video a day (owner 2026-12-23): a newly released board waits 24 h behind the last dated board already
+    waiting. Returns its start time, or None = nobody waits, render now. Only not_before of real daily slots counts."""
+    now = now or time.time()
+    slots = [float(json.loads(h.read_text(encoding="utf-8")).get("not_before") or 0)
+             for h in (HOLD.glob("*.json") if HOLD.exists() else []) if h != _hold_file(board_path)]
+    at = max(slots, default=0) + 86400
+    if not slots or max(slots) <= 0 or at <= now:
+        return None
+    HOLD.mkdir(parents=True, exist_ok=True)
+    _hold_file(board_path).write_text(json.dumps({
+        "storyboard": Path(board_path).as_posix(), "since": now, "not_before": at,
+        "why": "one video a day: next free slot (YouTube upload limit)"}) + "\n", encoding="utf-8")
+    print(f"{board_path} waits until {time.strftime('%Y-%m-%d %H:%M', time.gmtime(at + 19800))} IST")
+    return at
+
+
 RERENDER = False   # set by gate(): the hold file asked to re-render a topic already in logs/history.json
 
 
@@ -133,6 +150,9 @@ def main(argv: list[str]) -> int:
         p = pct(argv[1])
         print(f"{argv[1]}: {p:.0f}% of clips made (need {READY_PCT:.0f}%)")
         return 0 if p >= READY_PCT else 1
+    if cmd == "line_up" and len(argv) > 1:
+        line_up(argv[1])
+        return 0
     if cmd == "gate" and len(argv) > 1:
         go = gate(argv[1])
         if os.getenv("GITHUB_OUTPUT"):

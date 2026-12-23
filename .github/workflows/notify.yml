@@ -13,7 +13,7 @@ on:
 jobs:
   email:
     runs-on: ubuntu-latest
-    permissions: { contents: read, actions: write }
+    permissions: { contents: write, actions: write }
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }   # see every commit of the push
@@ -48,6 +48,21 @@ jobs:
           case "$BOARD" in *.topics.json) python -m ytauto.notify topics --file "$BOARD"; exit 0;; esac
           [ -z "$BOARD" ] && { echo "no new script in this push"; exit 0; }
           if [ "$VOICE_MODE" = "tts" ]; then
+            # one video a day (owner 2026-12-23): if other videos already wait, this one takes the next free day.
+            # A manual run of this workflow (input board) still renders at once.
+            if [ -z "${{ github.event.inputs.board }}" ] && ls data/pending_clips/*.json >/dev/null 2>&1; then
+              git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
+              git pull -q --rebase
+              pip install -q -r requirements.txt
+              python -m ytauto.clip_status line_up "$BOARD"
+              if [ -n "$(git status --porcelain data/pending_clips)" ]; then
+                git add data/pending_clips && git commit -qm "one a day: $BOARD waits for its slot"
+                for i in 1 2 3 4 5; do git push -q && break; sleep 5; git pull -q --rebase; done
+                [ -z "$(git log origin/main..HEAD --oneline)" ] || { echo "::error::could not save the slot"; exit 1; }
+                gh workflow run pendingrender.yml || true
+                exit 0
+              fi
+            fi
             gh workflow run render.yml --repo "${{ github.repository }}" -f storyboard="$BOARD" -f voice=tts
             echo "render started with AI narration for $BOARD"
           else
