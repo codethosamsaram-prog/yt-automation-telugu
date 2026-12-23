@@ -311,3 +311,233 @@ B("ఆ రెండో గుడి కింద తవ్వితే, ఒక �
 B("ఇది ఎలా జరిగిందో, ఒక్కో ఆధారంతో చూద్దాం. ముందు ఆ మునిగే గుడి దగ్గరికి వెళ్దాం.",
   "Idhi elaa jarigindho, okko aadhaaramtho chooddhaam. Mundhu aa munige gudi dhaggariki veldhaam.", 0, [
     F("krishna river boat", T_RIVER, "pan_right")], search=T_RIVER)
+
+# ================================================================ 1 SEVEN RIVERS
+B("నంద్యాల జిల్లా, కొత్తపల్లి మండలం. నల్లమల కొండల మధ్య ఒక చిన్న ఊరు.",
+  "Nandhyaala jillaa, Kotthapalli mandalam. Nallamala kondala madhya oka chinna ooru.", 1, [
+    S("river", "a small Andhra village of tiled houses on a hill slope above a wide river among rocky hills",
+      "a quiet morning view of the village above the water",
+      "neem trees, a dirt road, cattle, smoke from one kitchen, the river beyond",
+      "wide high-angle shot, 24 mm lens", P=DEVOTEES, motion="pan_right"),
+    F("india village", T_RIVER)], tag="place", search=T_RIVER)
+B("ఆ ఊరి పేరే సంగమేశ్వరం. సంగమం అంటే, నదులు కలిసే చోటు.",
+  "Aa oori pere Sangameshwaram. Sangamam ante, nadhulu kalise chotu.", 1, [
+    S("river", "two rivers of slightly different colours meeting in one wide bed between rocky hills",
+      "the line where the two waters join", "a darker stream and a lighter stream, sandbanks, a few boulders",
+      "aerial wide shot, 24 mm lens", label="SANGAMAM", label_te="నదులు కలిసే చోటు")], tag="place",
+  search=T_RIVER)
+B("ఈ చోటుకి ఇంకో పేరుంది. సప్తనది సంగమం... అంటే ఏడు నదుల కలయిక.",
+  "Ee chotuki inko perundhi. Sapthanadhi sangamam... ante edu nadhula kalayika.", 1, [
+    S("myth", "seven streams of water flowing together into one wide river in an ancient forest valley",
+      "the seven streams joining as one", "sunlight on each stream, huge old trees, sandbanks between the streams",
+      "aerial wide shot, 20 mm lens", P=NOBODY, motion="zoom_out")], tag="seven", search=T_RIVER)
+B("గవర్నమెంట్ లిస్ట్ ప్రకారం, కృష్ణలో కలిసే ఆ ఆరు నదులు ఇవే.",
+  "Government list prakaaram, Krishna lo kalise aa aaru nadhulu ive.", 1,
+  scene=CHECK("సప్తనది సంగమం", [("తుంగ, భద్ర", True, 0.6), ("వేణి, భీమరథి", True, 1.4), ("మలప్రభ", True, 2.2),
+                                ("భవనాశి + కృష్ణ", True, 3.0)]), tag="seven", search=T_RIVER)
+B("వీటిలో భవనాశి అనే చిన్న నది, సరిగ్గా ఇక్కడే కృష్ణలో కలుస్తుంది.",
+  "Veetilo Bhavanaashi ane chinna nadhi, sariggaa ikkade Krishna lo kalusthundhi.", 1, [
+    S("river", "a narrow river flowing out of a forested gorge into the wide Krishna",
+      "the small river pouring into the big one", "rocks, ferns, a shallow ford, light ripples",
+      "medium-wide shot, 35 mm lens"),
+    P(T_RIVER)], tag="bhavanasi", search=T_RIVER)
+B("ఆ కలయిక ఒడ్డునే, రాతితో కట్టిన ఒక పాత శివాలయం.",
+  "Aa kalayika odduné, raathitho kattina oka paatha Shivaalayam.", 1, [
+    S("emer", "an old stone Shiva temple on the bank where two rivers meet, seen in the dry season",
+      "the temple at the meeting point of the waters", "a nandi in front, stone steps down to the water",
+      "wide eye-level shot, 28 mm lens"),
+    P(T_SUB, "pan_right")], tag="bhavanasi", search=T_SUB)
+B("ఇక్కడి లింగాన్ని ప్రతిష్ఠించింది ఎవరో తెలుసా? కథ ప్రకారం, పాండవుల్లో పెద్దవాడు ధర్మరాజు!",
+  "Ikkadi lingaanni prathishtinchindhi evaro thelusaa? Katha prakaaram, Paandavullo peddhavaadu Dharmaraaju!", 1, [
+    S("myth", "a prince of the epic age kneeling at a river confluence, setting a linga on a stone pedestal, seen "
+              "from behind", "the moment the linga is set in place at dawn",
+      "flowers on the sand, a small clay lamp, mist over the meeting waters",
+      "medium shot from behind, 35 mm lens", v=(
+          "dawn mist drifts over the meeting rivers; a prince kneels on the sand, seen from behind.",
+          "his hands lower a dark linga onto a stone pedestal; a small clay lamp flickers beside it.",
+          "he bows his head; the lamp flame steadies; mist keeps drifting.",
+          "slow push in from behind, steady", "gentle mist, a small flame, cloth moving slightly",
+          "river water, a soft temple bell"), frm="text")], tag="legend", search=T_SUB)
+B("ఈ నమ్మకాన్ని నంద్యాల జిల్లా సైట్ కూడా రాసింది. కానీ ఇది నమ్మకం మాత్రమే, చరిత్ర కాదు.",
+  "Ee nammakaanni Nandhyaala jillaa site kuudaa raasindhi. Kaani idhi nammakam maathrame, charithra kaadhu.", 1,
+  scene=DOC("Nandyal District, Govt. of Andhra Pradesh: Temple Tourism", NANDYAL, "THE PANDAVA LEGEND",
+            ["The river Veni, Tunga, Bhadra, Bheeravathi, Malyaprabha, Bhavanasi joins Krishna.",
+             "It was known that Darmaraja of Pandawas established sivalingam at the junction of the rivers."],
+            "It was known that Darmaraja of Pandawas established sivalingam at the junction of the rivers."),
+  tag=["legend", "seven"], search=T_SUB)
+B("ఇంకో షాకింగ్ నమ్మకం... ఈ లింగం రాయి కాదు, వేప చెక్క అని భక్తుల మాట.",
+  "Inko shocking nammakam... ee lingam raayi kaadhu, vepa chekka ani bhakthula maata.", 1, [
+    S("sanc", "a dark polished wooden Shiva linga with visible wood grain on a stone pedestal, lit by oil lamps",
+      "the lamp light shows the grain of the wood on the linga",
+      "fine wood grain, vibhuti lines, a marigold garland, brass lamps, wet stone",
+      "close-up, 85 mm lens", P=NOBODY, label="NEEM WOOD", label_te="వేప చెక్క", v=(
+          "oil lamps flicker around a dark wooden linga on a stone pedestal.",
+          "the warm light slides across the wood grain; a marigold petal settles on the pedestal.",
+          "the flames steady; a faint wisp of lamp smoke rises.",
+          "very slow push in, steady", "flickering flames, a light falling petal, thin smoke",
+          "a soft bell, lamp crackle"), frm="still")], reveal=True, tag="neem", search=T_SUB)
+B("అంటే, మన ఇంటి ముందు ఉండే వేప చెట్టు కర్ర లాంటిదే.",
+  "Ante, mana inti mundhu unde vepa chettu karra laantidhe.", 1, [
+    S("river", "a big neem tree in front of a village house in Andhra, its branches over the doorway",
+      "an ordinary neem tree on an ordinary morning", "small serrated neem leaves, a rangoli at the door, a broom",
+      "medium shot, 35 mm lens", P=NOBODY),
+    F("neem tree", "Neem tree India")], tag="neem", search="Neem tree India")
+B("చెక్క నెలల తరబడి నీళ్ళలో నానితే, కుళ్ళిపోవాలి కదా?",
+  "Chekka nelala tharabadi neellalo naanithe, kullipovaali kadhaa?", 1, [
+    S("sub", "an old wooden log rotting at the bottom of a lake, seen underwater",
+      "soft rotten wood falling apart in green water", "flaking wood, silt, algae, small bubbles",
+      "underwater close-up, 35 mm lens")], tag="neem", search=T_SUB)
+B("కానీ ఆ లింగం చెక్కుచెదరలేదని, పూజారులు భక్తులు తరతరాలుగా చెప్పుకుంటారు.",
+  "Kaani aa lingam chekkuchedharaledhani, poojaarulu bhakthulu tharatharaalugaa cheppukuntaaru.", 1, [
+    S("sanc", "an elderly priest pouring water over a dark linga in a lamp-lit stone sanctum, seen from behind",
+      "abhishekam water running down the linga", "a brass vessel, flowers, vibhuti, lamps, water on the floor",
+      "medium shot from behind, 50 mm lens")], tag="neem", search=T_SUB)
+B("అందుకే దీన్ని ఇక్కడ వేపదారు శివలింగం అని పిలుస్తారు.",
+  "Andhuke dheenni ikkada Vepadhaaru Shivalingam ani pilusthaaru.", 1, [
+    P(T_SUB), S("sanc", "devotees' hands joined in prayer at the doorway of a small stone sanctum",
+                "prayer at the threshold", "bangles, flowers, a brass bell rope", "close-up, 50 mm lens",
+                P=DEVOTEES)], tag="neem", search=T_SUB)
+B("ఇదే కృష్ణ, ఇక్కడి నుంచి నల్లమల అడవుల్లోకి శ్రీశైలం వైపు వెళ్తుంది.",
+  "Idhe Krishna, ikkadi nunchi Nallamala adavulloki Srisailam vaipu velthundhi.", 1, [
+    F("nallamala forest", T_RIVER, "pan_right"),
+    S("river", "the Krishna river winding through deep green forested hills", "the river heading into the forest",
+      "a long bend, steep green slopes, low clouds", "aerial wide shot, 24 mm lens", motion="pan_right")],
+  tag="srisailam", search=T_RIVER)
+B("శ్రీశైలం మల్లికార్జునుడు... పన్నెండు జ్యోతిర్లింగాల్లో ఒకడు అని భక్తుల నమ్మకం.",
+  "Srisailam Mallikaarjunudu... pannendu jyothirlingaallo okadu ani bhakthula nammakam.", 1, [
+    P("Srisailam Mallikarjuna temple"),
+    S("river", "a large South Indian temple complex with tall gopurams on a forested hilltop above a river gorge",
+      "the hill temple at sunset", "gopurams, lamps lit along the walls, the gorge below",
+      "wide telephoto shot, 85 mm lens", P=DEVOTEES)], tag="jyotir", search="Srisailam Mallikarjuna temple")
+B("కానీ అక్కడే, నదికి అడ్డంగా ఒక భారీ గోడ లేచింది. అసలు కథ అక్కడే మొదలైంది.",
+  "Kaani akkade, nadhiki addangaa oka bhaaree goda lechindhi. Asalu katha akkade modhalaindhi.", 1, [
+    S("dam", "a colossal concrete dam wall across a river gorge, seen from below", "the wall that stops the river",
+      "spillway gates, water stains, tiny figures on the top road for scale", "low-angle wide shot, 20 mm lens",
+      label="SRISAILAM DAM")], tag="dam", search=T_DAM)
+
+# ================================================================ 2 THE WATER IS COMING
+B("దాని పేరు, శ్రీశైలం ఇరిగేషన్ హైడల్ ప్రాజెక్ట్. కరెంట్, సాగునీళ్ళ కోసం కట్టిన డ్యామ్.",
+  "Dhaani peru, Srisailam Irrigation Hydel Project. Current, saagu neella kosam kattina dam.", 2, [
+    F("srisailam dam", T_DAM), P(T_DAM, "zoom_out")], tag="dam", search=T_DAM)
+B("డ్యామ్ కడితే, వెనకాల నది నీళ్ళు పైకి లేచి, ఊళ్ళ మీదకి ఎక్కుతాయి.",
+  "Dam kadithe, venakaala nadhi neellu paiki lechi, oolla meedhaki ekkuthaayi.", 2, [
+    S("dam", "brown flood water spreading over fields and the edge of a village behind a new dam",
+      "water covering the low ground", "half-drowned palm trees, a cart track disappearing under water",
+      "aerial wide shot, 28 mm lens", v=(
+          "brown water lies over flat fields; half-drowned palm trees stand in it.",
+          "small waves move slowly across the water towards a line of village roofs.",
+          "the camera holds; the waves lap at the first mud wall.",
+          "slow drone drift forward, steady", "slow small waves, no splashing", "wind, water lapping"),
+      frm="text")], tag="dam", search=T_DAM)
+B("ఆ నీళ్ళ దారిలో ఊళ్ళు, పొలాలు, వందల ఏళ్ల పాత గుళ్ళు ఉన్నాయి.",
+  "Aa neella dhaarilo oollu, polaalu, vandhala ella paatha gullu unnaayi.", 2, [
+    S("kuda", "a group of small old stone temples on a river bank among fields", "the old temples before the flood",
+      "mossy stone, a banyan tree, a footpath, the river close by", "wide shot, 35 mm lens", motion="pan_left")],
+  tag="survey", search=T_ALAM)
+B("అప్పుడు ఆర్కియాలజికల్ సర్వే ఆఫ్ ఇండియా... అంటే ఏ ఎస్ ఐ, టైమ్‌తో పోటీ పడింది.",
+  "Appudu Archaeological Survey of India... ante A S I, time tho potee padindhi.", 2, [
+    S("dig", "Indian archaeologists of 1978 measuring an old temple wall with tapes, seen from behind",
+      "the team racing to record everything", "a plumb line, a clipboard, a theodolite on a tripod",
+      "medium shot from behind, 35 mm lens", label="ASI")], tag="survey", search=T_ALAM)
+B("వాళ్ళ టీమ్స్, మునిగిపోయే ప్రతి పెద్ద గుడిని కొలిచి, డీటెయిల్‌గా డాక్యుమెంట్ చేశాయి.",
+  "Vaalla teams, munigipoye prathi peddha gudini kolichi, detail gaa document chesaayi.", 2, [
+    S("office", "ink drawings of a temple plan and elevation spread on a drafting table under a lamp",
+      "a drawing of the temple growing line by line", "set squares, a scale ruler, pencils, a black-and-white "
+      "photo of the temple pinned up", "top-down close-up, 50 mm lens", P=NOBODY)], tag="survey", search=T_ALAM)
+B("అలా వాళ్ళు వెళ్ళిన ఒక ఊరు... కూడవెల్లి.",
+  "Alaa vaallu vellina oka ooru... Kuudavelli.", 2, [
+    S("kuda", "an early Chalukyan stone temple on a high bank where two big rivers meet", "the first arrival",
+      "a jeep parked on a dirt track, dry grass, the two rivers below", "wide shot, 24 mm lens",
+      label="KUDAVELLI")], tag="kuda", search=T_ALAM)
+B("అప్పటి మహబూబ్‌నగర్ జిల్లా. కృష్ణ, తుంగభద్ర కలిసే చోటు.",
+  "Appati Mahaboobnagar jillaa. Krishna, Thungabhadhra kalise chotu.", 2, [
+    S("river", "two very wide rivers meeting under a big sky in the Deccan plain", "the confluence from above",
+      "sandbanks, a ferry boat, palm groves", "aerial wide shot, 24 mm lens", motion="zoom_out"),
+    F("tungabhadra river", T_RIVER)], tag="kuda", search=T_RIVER)
+B("కూడలి అంటే కలయిక. అక్కడి దేవుడి పేరు కూడా సంగమేశ్వరుడే.",
+  "Kuudali ante kalayika. Akkadi dhevudi peru kuudaa Sangameshwarude.", 2, [
+    S("kuda", "a dark stone linga inside a small Chalukyan sanctum with a carved doorframe",
+      "lamp light on the linga of the old temple", "river-goddess figures on the doorframe, a lamp, flowers",
+      "medium shot, 35 mm lens", P=PRIESTS)], tag="name", search=T_ALAM)
+B("ఏ ఎస్ ఐ సొంత రిపోర్ట్‌లో ఈ లైన్ ఉంది. మునిగిపోయేలోపే తవ్వాలి.",
+  "A S I sontha report lo ee line undhi. Munigipoyelope thavvaali.", 2,
+  scene=DOC(f"{IAR_SRC} 1978-79, p. 37", IAR79, "BEFORE THE WATER",
+            ["carried out excavation at Kudavelli, situated at the confluence of the rivers Krishna and "
+             "Tungabhadra, with a view to establishing the cultural sequence of the site before its submergence due "
+             "to the Srisailam Irrigation Hydel Project."],
+            "before its submergence due to the Srisailam Irrigation Hydel Project."), tag=["kuda", "dig"],
+  search=T_ALAM)
+B("నైంటీన్ సెవెంటీ ఎయిట్ ప్రాంతంలో, గుడి చుట్టూ గుంటలు తవ్వడం మొదలుపెట్టారు.",
+  "Nineteen seventy eight praanthamlo, gudi chuttoo guntalu thavvadam modhalupettaaru.", 2, [
+    S("dig", "square excavation trenches being dug beside an old stone temple wall", "the first trenches opening",
+      "wooden pegs and string, cane baskets of soil, a sieve on a stand", "high-angle wide shot, 28 mm lens"),
+    S("dig", "a worker's hands brushing soil from an old brick wall at the bottom of a trench",
+      "old bricks appearing", "a soft brush, a trowel, crumbling soil", "close-up, 50 mm lens", cue="గుంటలు")],
+  tag="dig", search=T_ALAM)
+B("గుడి కిందే, ఇంకా పాత గోడలు, ఇటుకలతో కట్టిన చిన్న గుడులు బయటపడ్డాయి.",
+  "Gudi kindhe, inkaa paatha godalu, itukalatho kattina chinna gudulu bayatapaddaayi.", 2, [
+    S("dig", "the base of a small ancient brick shrine exposed at the bottom of a trench under a stone temple",
+      "an older shrine found under the temple", "large baked bricks, a brick pedestal, stone slab floor",
+      "high-angle close shot, 35 mm lens", P=NOBODY)], tag="dig", search=T_ALAM)
+B("అప్పుడే లెక్క తప్పింది. మట్టిలో ఏదో మెరిసింది.",
+  "Appude lekka thappindhi. Mattilo edho merisindhi.", 2, [
+    S("dig", "a glint of gold in dark trench soil under a worker's brush", "the first glint",
+      "a brush, crumbs of soil, a tiny bright curve of metal", "macro close-up, 100 mm lens", P=NOBODY, v=(
+          "a soft brush sweeps dark soil at the bottom of a trench.",
+          "a small curve of gold appears and catches the sunlight.",
+          "the brush stops; a few soil crumbs roll away from the gold.",
+          "locked macro shot, very slight push", "small soil crumbs moving, no big motion",
+          "brush strokes, a quiet breath"), frm="still")], tag="coin", search="Roman gold coin")
+B("రెండు బంగారు నాణేలు! ఒకటి రోమన్ చక్రవర్తి కాన్స్టాన్షియస్ ద సెకండ్‌ది.",
+  "Rendu bangaaru naanelu! Okati Roman chakravarthi Constantius the Second dhi.", 2, [
+    S("dig", "an ancient Roman gold coin with an emperor's profile on a white tray beside a ruler",
+      "the coin cleaned and laid out", "a profile head, Latin letters worn smooth, two small holes at the top",
+      "top-down macro shot, 100 mm lens", P=NOBODY, label="CONSTANTIUS II"),
+    P("Constantius II gold solidus")], reveal=True, tag="coin", search="Constantius II gold solidus")
+B("ఆయన రోమ్‌ని పాలించింది, త్రీ థర్టీ సెవెన్ నుంచి త్రీ సిక్స్టీ వన్ వరకు.",
+  "Aayana Rome ni paalinchindhi, three thirty seven nunchi three sixty one varaku.", 2,
+  scene=CHECK("కూడవెల్లి బంగారం", [("రోమన్: కాన్స్టాన్షియస్ II (337-361)", True, 0.8),
+                                   ("బైజాంటైన్: అనస్టాసియస్ (491-518)", True, 2.0),
+                                   ("రెండిటికీ పైన చిల్లులు", True, 3.0)]),
+  tag="coin", search="Roman gold coin")
+B("రెండోది సగం కోసిన నాణెం. అది బైజాంటైన్ చక్రవర్తి అనస్టాసియస్‌ది.",
+  "Rendodhi sagam kosina naanem. Adhi Byzantine chakravarthi Anastasius dhi.", 2, [
+    S("dig", "half of a cut ancient gold coin beside a whole one on an excavation tray",
+      "the half coin beside the whole one", "a straight cut edge, worn letters, a label card without writing",
+      "top-down macro shot, 100 mm lens", P=NOBODY), P("Anastasius gold solidus")], tag="coin",
+  search="Anastasius gold solidus")
+B("అంటే, పదహారు వందల ఏళ్ళ క్రితమే, రోమ్ బంగారం మన కృష్ణా ఒడ్డుకి వచ్చింది.",
+  "Ante, padhahaaru vandhala ella krithame, Rome bangaaram mana Krishna odduki vachindhi.", 2,
+  scene=MAP([([12.4964, 41.9028], "ROME", 0.3), ([28.9784, 41.0082], "CONSTANTINOPLE", 1.2),
+             ([78.25, 16.0], "KUDAVELLI", 2.4)], [[10.0, 5.0], [82.0, 45.0]],
+            routes=[([12.4964, 41.9028], [78.25, 16.0], 1.6)]), tag="coin", search="Roman gold coin")
+B("ఆ నాణేలకు పైన రెండు చిల్లులు. మెడలో లాకెట్‌లా వేసుకునేవారు.",
+  "Aa naanelaku paina rendu chillulu. Medalo locket laa vesukunevaaru.", 2, [
+    S("kuda", "a gold coin pendant on a thread around the neck of a merchant's wife of the 5th century Deccan, "
+              "seen from the side without her face", "the coin worn as jewellery",
+      "a cotton saree border, black beads, the gold coin on a red thread", "close-up, 85 mm lens",
+      P="a Deccan woman of the 5th century in a simple cotton saree, face out of frame")], tag="coin",
+  search="Roman gold coin")
+B("మామూలు విషయం కాదు. ఆ రోజుల్లోనే ఈ ఊరికి, రోమ్‌తో ట్రేడ్ లింక్ ఉంది.",
+  "Maamoolu vishayam kaadhu. Aa rojullone ee ooriki, Rome tho trade link undhi.", 2, [
+    S("river", "an ancient river port on the Krishna with wooden boats, sacks and traders", "a busy trading day",
+      "clay jars, bales of cloth, a boat with a square sail, palm trees", "wide shot, 28 mm lens",
+      P="Deccan traders of the 4th-5th century in dhotis and turbans, seen at a distance")], tag="coin",
+  search=T_RIVER)
+B("అలాంటి చోటుని నీళ్ళకి వదిలేయాలా? లేక గుడినైనా కాపాడాలా?",
+  "Alaanti chotuni neellaki vadhileyaalaa? Leka gudinainaa kaapaadaalaa?", 2, [
+    S("kuda", "the old Chalukyan temple alone on its bank under a dark monsoon sky", "the temple waiting",
+      "storm clouds, wind in the palms, the river rising at the bank", "wide shot, 24 mm lens",
+      motion="zoom_out")], search=T_ALAM)
+B("అప్పుడు ఏ ఎస్ ఐ ఒక దిమ్మతిరిగే నిర్ణయం తీసుకుంది.",
+  "Appudu A S I oka dhimmathirige nirnayam theesukundhi.", 2, [
+    S("office", "an officer's hand signing a file order on a desk, a temple drawing beside it",
+      "the decision is signed", "a fountain pen, a rubber stamp, a cup of tea, the temple elevation drawing",
+      "close-up, 50 mm lens", P="an Indian government officer of 1978, only his hand and shirt cuff visible")],
+  search=T_ALAM)
+B("మొత్తం గుడిని ఊడదీసి, వేరే చోట మళ్ళీ కట్టాలి!",
+  "Mottham gudini oodadheesi, vere chota mallii kattaali!", 2, [
+    S("camp", "a whole old stone temple half taken apart, its tower already removed, stones in rows around it",
+      "the temple coming apart course by course", "rows of carved blocks, a hoist, chalk numbers on stones",
+      "high-angle wide shot, 24 mm lens", label="MOVE IT", label_te="తరలించాలి")], reveal=True, tag="decide",
+  search=T_ALAM)
