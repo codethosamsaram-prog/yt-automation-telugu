@@ -1,86 +1,91 @@
 {
   "date": "20261223",
-  "started": "2026-12-23T13:58:31+05:30",
+  "started": "2026-12-23T16:07:10+05:30",
   "events": [
     {
-      "t": "2026-12-23T14:00:23+05:30",
+      "t": "2026-12-23T16:07:11+05:30",
       "step": "enhance",
-      "msg": "real photos: +14 second shots (wanted 14, 22 relevant Commons photos): b72, b38, b79, b32, b24, b112, b17, b30, b59, b93, b111, b23, b76, b82"
+      "msg": "real photos: +12 second shots (wanted 14, 28 relevant Commons photos): b72, b38, b79, b32, b24, b112, b17, b30, b59, b19, b14, b61"
     },
     {
-      "t": "2026-12-23T14:00:23+05:30",
+      "t": "2026-12-23T16:07:11+05:30",
       "step": "validate",
       "msg": "129 beats, 1373 words, visuals {'ai_video': 0, 'ai_image': 129, 'stock_video': 0}"
     },
     {
-      "t": "2026-12-23T14:00:23+05:30",
+      "t": "2026-12-23T16:07:11+05:30",
       "step": "validate",
       "msg": "warning: thinned 1 on-screen labels (target: 25-35% of story beats, never two beats in a row)"
     },
     {
-      "t": "2026-12-23T14:04:05+05:30",
+      "t": "2026-12-23T16:07:21+05:30",
       "step": "clips",
       "msg": "uploaded 0 first-frame images for image+text clips"
     },
     {
-      "t": "2026-12-23T14:04:07+05:30",
+      "t": "2026-12-23T16:07:23+05:30",
       "step": "clips",
-      "msg": "posted 10 clip jobs for the college GPU (board chandrayaan3)"
+      "msg": "posted 8 clip jobs for the college GPU (board chandrayaan3)"
     },
     {
-      "t": "2026-12-23T14:04:11+05:30",
+      "t": "2026-12-23T16:07:24+05:30",
       "step": "clips",
-      "msg": "college GPU: 10/10 clips ready after 0 min"
+      "msg": "college GPU: 8/8 clips ready after 0 min"
     },
     {
-      "t": "2026-12-23T14:04:11+05:30",
+      "t": "2026-12-23T16:07:35+05:30",
       "step": "clips",
-      "msg": "college GPU delivered 10/10 clips"
+      "msg": "clip check: no broken clips"
     },
     {
-      "t": "2026-12-23T14:14:26+05:30",
+      "t": "2026-12-23T16:07:35+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 8/8 clips"
+    },
+    {
+      "t": "2026-12-23T16:14:25+05:30",
       "step": "voice",
       "msg": "narrator takes for 129/129 beats"
     },
     {
-      "t": "2026-12-23T14:14:26+05:30",
+      "t": "2026-12-23T16:14:25+05:30",
       "step": "motion",
-      "msg": "135 scenes: story=106, photo=0, map=4, document=13, checklist=5, split=1, chapter=6; AI shots {'generated': 73, 'cached': 73, 'failed': 0, 'providers': {'cf#0': 73, 'cf-flux2-klein': 73}}; hero clips {'made': 10, 'cached': 0, 'failed': 0, 'by': {}}"
+      "msg": "135 scenes: story=106, photo=0, map=4, document=13, checklist=5, split=1, chapter=6; AI shots {'generated': 2, 'cached': 148, 'failed': 0, 'providers': {'cf#2': 2, 'cf-flux2-klein': 2}}; hero clips {'made': 8, 'cached': 0, 'failed': 0, 'by': {}}"
     },
     {
-      "t": "2026-12-23T14:14:26+05:30",
+      "t": "2026-12-23T16:14:25+05:30",
       "step": "music",
       "msg": "warm_mystery_piano (warm_mystery_piano.wav), volume 0.14, duck 0.45"
     },
     {
-      "t": "2026-12-23T14:14:27+05:30",
+      "t": "2026-12-23T16:14:25+05:30",
       "step": "music",
       "msg": "acts: warm_mystery_piano@scene0 -> pleasant_storytelling@scene48 -> dark_tension@scene101 -> warm_mystery_piano@scene121"
     },
     {
-      "t": "2026-12-23T15:10:09+05:30",
+      "t": "2026-12-23T16:57:07+05:30",
       "step": "render",
-      "msg": "motion engine: 135 scenes, 209.8 MB, 57 archive credits, 97 AI images"
+      "msg": "motion engine: 135 scenes, 207.1 MB, 55 archive credits, 97 AI images"
     },
     {
-      "t": "2026-12-23T15:10:54+05:30",
+      "t": "2026-12-23T16:57:18+05:30",
       "step": "thumbnail",
       "msg": "owner-approved design, 2 real photos, 2 variants"
     },
     {
-      "t": "2026-12-23T15:11:35+05:30",
+      "t": "2026-12-23T16:57:59+05:30",
       "step": "verify",
-      "msg": "ok: 688.7s, 209.8 MB, mean -16.8 dB",
+      "msg": "ok: 688.7s, 207.1 MB, mean -16.8 dB",
       "report": {
         "duration": 688.7,
-        "size_mb": 209.8,
+        "size_mb": 207.1,
         "video": {
           "codec_name": "h264",
           "codec_type": "video",
           "width": 1920,
           "height": 1080,
           "r_frame_rate": "30/1",
-          "bit_rate": "2235505"
+          "bit_rate": "2203330"
         },
         "audio": {
           "codec_name": "aac",
@@ -94,9 +99,9 @@
       }
     },
     {
-      "t": "2026-12-23T15:12:24+05:30",
+      "t": "2026-12-23T16:58:49+05:30",
       "step": "qa",
-      "msg": "FAILED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=FAIL, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 14.2 dB over music",
+      "msg": "PASSED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 14.2 dB over music",
       "report": {
         "video": "final_video.mp4",
         "engine": "motion",
@@ -119,8 +124,8 @@
           },
           "a_photos_resolved": {
             "pass": true,
-            "photos": 138,
-            "archive_credits": 57,
+            "photos": 136,
+            "archive_credits": 55,
             "ai_images": 97
           },
           "a_no_repeated_photo": {
@@ -128,10 +133,8 @@
             "repeated": []
           },
           "b_motion": {
-            "pass": false,
-            "frozen_at_s": [
-              "560.2"
-            ]
+            "pass": true,
+            "frozen_at_s": []
           },
           "c_loudness": {
             "pass": true,
@@ -150,7 +153,7 @@
             "leaks": []
           }
         },
-        "passed": false,
+        "passed": true,
         "frames": [
           "qa_frame_1.png @ 57.4s",
           "qa_frame_2.png @ 172.2s",
@@ -163,12 +166,111 @@
       }
     },
     {
-      "t": "2026-12-23T15:12:24+05:30",
-      "step": "qa",
-      "msg": "not uploading: fix what output/qa/report.json flags and re-run (see CLAUDE.md, QA loop)"
+      "t": "2026-12-23T17:02:28+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-23T17:02:34+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/1oVyFUIoeDE privacy=private"
+    },
+    {
+      "t": "2026-12-23T17:08:23+05:30",
+      "step": "captions",
+      "msg": "subtitle tracks ['te', 'en', 'hi']; localized title/description ['en', 'hi']"
+    },
+    {
+      "t": "2026-12-23T17:08:24+05:30",
+      "step": "growth",
+      "msg": "added to playlist 'చరిత్ర రహస్యాలు | History Mysteries'"
+    },
+    {
+      "t": "2026-12-23T17:08:24+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-23T17:08:26+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/ZNqzkdieigg privacy=private"
+    },
+    {
+      "t": "2026-12-23T17:08:26+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-23T17:08:28+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/gYJh3MkCdL8 privacy=private"
+    },
+    {
+      "t": "2026-12-23T17:08:28+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-23T17:08:30+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/mxeiwPF98oo privacy=private"
+    },
+    {
+      "t": "2026-12-23T17:08:30+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-23T17:08:32+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/0-998s2LpII privacy=private"
     }
   ],
-  "status": "qa_failed",
+  "status": "awaiting_review",
   "topic": "Chandrayaan-3: the plan for failure, the hop and the lander that still answers",
-  "title": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan-3 Untold Story"
+  "title": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan-3 Untold Story",
+  "youtube": {
+    "video_id": "1oVyFUIoeDE",
+    "url": "https://youtu.be/1oVyFUIoeDE",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true,
+    "captions": {
+      "tracks": [
+        "te",
+        "en",
+        "hi"
+      ],
+      "localized": [
+        "en",
+        "hi"
+      ]
+    },
+    "playlist": "PLduXU4nA5DDQ",
+    "comment": "చంద్రుడి సౌత్ పోల్ దగ్గర మంచు నిజంగా ఉందని మీరు నమ్ముతున్నారా? కామెంట్‌లో చెప్పండి.",
+    "shorts": [
+      {
+        "video_id": "ZNqzkdieigg",
+        "url": "https://youtu.be/ZNqzkdieigg",
+        "title": "ఒక్క పిక్సెల్‌తో విక్రమ్ దొరికింది! | The Man Who Found Vikram"
+      },
+      {
+        "video_id": "gYJh3MkCdL8",
+        "url": "https://youtu.be/gYJh3MkCdL8",
+        "title": "చంద్రుడి మట్టి తమిళనాడులో?! | Moon Soil from Namakkal"
+      },
+      {
+        "video_id": "mxeiwPF98oo",
+        "url": "https://youtu.be/mxeiwPF98oo",
+        "title": "చంద్రుడి మీద నిప్పుల సముద్రం! | Moon's Magma Ocean"
+      },
+      {
+        "video_id": "0-998s2LpII",
+        "url": "https://youtu.be/0-998s2LpII",
+        "title": "చనిపోయిన విక్రమ్ జవాబిచ్చింది! | NASA Pings Vikram"
+      }
+    ]
+  }
 }

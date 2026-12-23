@@ -1,16 +1,14 @@
 {
  "board": "chandrayaan3",
  "topic": "Chandrayaan-3: the plan for failure, the hop and the lander that still answers",
- "at": "20261223-0945",
- "run": "51284925650",
- "commit": "8ffab4631779e8f99ec1dab5f7f1a37b36c3c5e8",
- "score": 53.0,
+ "at": "20261223-1141",
+ "run": "51309342334",
+ "commit": "95363ff29826b52dfad2b61409b569cef6ff5ad5",
+ "score": 88.0,
  "metrics": {
   "T1": {
-   "pass": false,
-   "failed": [
-    "b_motion"
-   ]
+   "pass": true,
+   "failed": []
   },
   "T2": {
    "pass": true,
@@ -33,7 +31,7 @@
   },
   "T6": {
    "pass": true,
-   "rendered": 10,
+   "rendered": 8,
    "planned": 125
   },
   "T13": {
@@ -43,7 +41,7 @@
   },
   "T7": {
    "pass": false,
-   "real_share": 0.101
+   "real_share": 0.088
   },
   "T8": {
    "pass": true,
@@ -61,9 +59,9 @@
    "longest_s": 130
   },
   "T11": {
-   "pass": false,
+   "pass": true,
    "polish": 8.0,
-   "bad_frames": 3
+   "bad_frames": 1
   },
   "T12": {
    "pass": false,
@@ -72,70 +70,36 @@
  },
  "gaps": [
   {
-   "target": "T1",
-   "severity": "critical",
-   "gap": "QA check b_motion failed",
-   "evidence": {
-    "pass": false,
-    "frozen_at_s": [
-     "560.2"
-    ]
-   },
-   "next_step": "fix the cause in the audio/visual code, not the threshold",
-   "where": "ytauto/qa.py + the step it checks"
-  },
-  {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 0: AI-generated looking lander descent shot is very blurry and artifacted, looks like a cheap render.",
-   "evidence": {
-    "frame": 0,
-    "beat": 0
-   },
-   "next_step": "Replace with a higher-fidelity 3D render of the Vikram lander near the lunar surface with sharper textures.",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "beat 43: Anorthosite rock demonstration has AI-hallucinated figures in the background with melted limbs and generic clothing.",
+   "gap": "beat 43: AI-generated looking figures in Indian dhotis holding a white mineral crystal under palm trees look slightly surreal and painterly.",
    "evidence": {
     "frame": 5,
     "beat": 43
    },
-   "next_step": "Regenerate the prompt to exclude background figures or use a clean close-up shot of the rock sample held by a single realistic Indian geologist.",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "beat 68: The grid-collage image insertion (middle) breaks the visual style entirely, showing unrelated archive and political photos.",
-   "evidence": {
-    "frame": 8,
-    "beat": 68
-   },
-   "next_step": "Remove the multi-image collage overlay and replace it with a single consistent cinematic b-roll or graphic.",
+   "next_step": "Refine prompt for more photorealistic lighting and realistic traditional Indian attire.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 4.0/10: Cluttered layout with too many competing elements (multiple small images, text boxes, and overlays).; Telugu text inside the red banner ('రష్యా FAIL! మనం ఎలా దిగాం?') is mixed with English and will be extremely hard to read at 160px phone size.; Lacks a single, powerful focal point—the eye wanders between the lander, debris, and multiple text blocks.",
+   "gap": "thumbnail 4.0/10: Too many focal points: lander model, moon crater, multiple English/Telugu text elements, and two inset photos create visual clutter.; The Telugu text ('రష్యా FAIL! మనం ఎలా దిగాం?') is on a red background block that feels cluttered and lacks immediate punch at 160px size.; English text dominates ('CHANDRAYAAN 3', '19 MINUTES OF TERROR') instead of targeting the native Telugu audience with local script.",
    "evidence": [
-    "Cluttered layout with too many competing elements (multiple small images, text boxes, and overlays).",
-    "Telugu text inside the red banner ('రష్యా FAIL! మనం ఎలా దిగాం?') is mixed with English and will be extremely hard to read at 160px phone size.",
-    "Lacks a single, powerful focal point—the eye wanders between the lander, debris, and multiple text blocks."
+    "Too many focal points: lander model, moon crater, multiple English/Telugu text elements, and two inset photos create visual clutter.",
+    "The Telugu text ('రష్యా FAIL! మనం ఎలా దిగాం?') is on a red background block that feels cluttered and lacks immediate punch at 160px size.",
+    "English text dominates ('CHANDRAYAAN 3', '19 MINUTES OF TERROR') instead of targeting the native Telugu audience with local script.",
+    "Lacks a strong single emotional anchor or 'eerie mystery' hook."
    ],
-   "next_step": "Remove the clutter, smaller photo inserts, and English badges. Keep only the dramatic gold lander on the moon's surface, and replace the red box with clean, massive Telugu text like 'రష్యా కూలింది... మనం ఎలా దిగాం?' directly on a high-contrast background.",
+   "next_step": "Remove the inset photos and extra English text boxes. Keep only the bold Telugu text 'రష్యా కూలిపోయింది... మనం ఎలా దిగాం?' in large, clean yellow font directly on the dark background for high contrast. Feature just one dramatic, high-contrast image (like the crashed Russian lander or a mysterious shadow on the moon) alongside the Chandrayaan lander to drive curiosity.",
    "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
   },
   {
    "target": "T7",
    "severity": "medium",
-   "gap": "real photos 10% of shots (target 30-55%)",
+   "gap": "real photos 9% of shots (target 30-55%)",
    "evidence": {
     "pass": false,
-    "real_share": 0.101
+    "real_share": 0.088
    },
    "next_step": "writer: pick more/fewer archive shots",
    "where": "CLAUDE.md, research/build_*_board.py"
@@ -154,8 +118,8 @@
   }
  ],
  "next_steps": [
-  "fix the cause in the audio/visual code, not the threshold",
-  "Replace with a higher-fidelity 3D render of the Vikram lander near the lunar surface with sharper textures.",
-  "Regenerate the prompt to exclude background figures or use a clean close-up shot of the rock sample held by a single realistic Indian geologist."
+  "Refine prompt for more photorealistic lighting and realistic traditional Indian attire.",
+  "Remove the inset photos and extra English text boxes. Keep only the bold Telugu text 'రష్యా కూలిపోయింది... మనం ఎలా దిగాం?' in large, clean yellow font directly on the dark background for high contrast. Feature just one dramatic, high-contrast image (like the crashed Russian lander or a mysterious shadow on the moon) alongside the Chandrayaan lander to drive curiosity.",
+  "writer: pick more/fewer archive shots"
  ]
 }

@@ -1,0 +1,125 @@
+{
+ "board": "chandrayaan3",
+ "topic": "Chandrayaan-3: the plan for failure, the hop and the lander that still answers",
+ "at": "20261223-1141",
+ "run": "51309342334",
+ "commit": "95363ff29826b52dfad2b61409b569cef6ff5ad5",
+ "score": 88.0,
+ "metrics": {
+  "T1": {
+   "pass": true,
+   "failed": []
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 689
+  },
+  "T3": {
+   "pass": true,
+   "median_shot_s": 2.77,
+   "long_share": 0.038
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 11.0,
+   "first_chapter_s": 49.4
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 8,
+   "planned": 125
+  },
+  "T13": {
+   "pass": true,
+   "real_videos": 14,
+   "target": 10
+  },
+  "T7": {
+   "pass": false,
+   "real_share": 0.088
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 23,
+   "longest_gap_beats": 10
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.208,
+   "back_to_back": 1
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 7,
+   "longest_s": 130
+  },
+  "T11": {
+   "pass": true,
+   "polish": 8.0,
+   "bad_frames": 1
+  },
+  "T12": {
+   "pass": false,
+   "score": 4.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 43: AI-generated looking figures in Indian dhotis holding a white mineral crystal under palm trees look slightly surreal and painterly.",
+   "evidence": {
+    "frame": 5,
+    "beat": 43
+   },
+   "next_step": "Refine prompt for more photorealistic lighting and realistic traditional Indian attire.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 4.0/10: Too many focal points: lander model, moon crater, multiple English/Telugu text elements, and two inset photos create visual clutter.; The Telugu text ('రష్యా FAIL! మనం ఎలా దిగాం?') is on a red background block that feels cluttered and lacks immediate punch at 160px size.; English text dominates ('CHANDRAYAAN 3', '19 MINUTES OF TERROR') instead of targeting the native Telugu audience with local script.",
+   "evidence": [
+    "Too many focal points: lander model, moon crater, multiple English/Telugu text elements, and two inset photos create visual clutter.",
+    "The Telugu text ('రష్యా FAIL! మనం ఎలా దిగాం?') is on a red background block that feels cluttered and lacks immediate punch at 160px size.",
+    "English text dominates ('CHANDRAYAAN 3', '19 MINUTES OF TERROR') instead of targeting the native Telugu audience with local script.",
+    "Lacks a strong single emotional anchor or 'eerie mystery' hook."
+   ],
+   "next_step": "Remove the inset photos and extra English text boxes. Keep only the bold Telugu text 'రష్యా కూలిపోయింది... మనం ఎలా దిగాం?' in large, clean yellow font directly on the dark background for high contrast. Feature just one dramatic, high-contrast image (like the crashed Russian lander or a mysterious shadow on the moon) alongside the Chandrayaan lander to drive curiosity.",
+   "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T7",
+   "severity": "medium",
+   "gap": "real photos 9% of shots (target 30-55%)",
+   "evidence": {
+    "pass": false,
+    "real_share": 0.088
+   },
+   "next_step": "writer: pick more/fewer archive shots",
+   "where": "CLAUDE.md, research/build_*_board.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 21% of story beats, 1 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.208,
+    "back_to_back": 1
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "Refine prompt for more photorealistic lighting and realistic traditional Indian attire.",
+  "Remove the inset photos and extra English text boxes. Keep only the bold Telugu text 'రష్యా కూలిపోయింది... మనం ఎలా దిగాం?' in large, clean yellow font directly on the dark background for high contrast. Feature just one dramatic, high-contrast image (like the crashed Russian lander or a mysterious shadow on the moon) alongside the Chandrayaan lander to drive curiosity.",
+  "writer: pick more/fewer archive shots"
+ ]
+}

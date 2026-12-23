@@ -124,5 +124,19 @@
     "title": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple: Carved From One Rock",
     "status": "upload_failed",
     "error": "<HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+  },
+  {
+    "date": "20261223",
+    "topic": "Chandrayaan-3: the plan for failure, the hop and the lander that still answers",
+    "title": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan-3 Untold Story",
+    "duration": 688.7,
+    "status": "awaiting_review",
+    "video_id": "1oVyFUIoeDE",
+    "url": "https://youtu.be/1oVyFUIoeDE",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true
   }
 ]
