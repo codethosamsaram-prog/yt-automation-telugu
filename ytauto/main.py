@@ -189,6 +189,14 @@ def main() -> int:
             log.event("qa", "not uploading: fix what output/qa/report.json flags and re-run (see CLAUDE.md, QA loop)")
             return 2
         desc = publish.description(board, credits)
+        if not args.no_upload:
+            try:   # free promotion (owner 2026-12-23): links to our closest public videos, nothing private in the text
+                from . import promote
+                vids = promote.channel(uploader.service())[1]
+                desc = promote.with_related(desc, promote.related(board["title"], board["tags"], vids))
+                desc = promote.scrub(desc)
+            except Exception as exc:  # noqa: BLE001 - a bonus, never fails the upload
+                log.event("growth", f"watch-next links skipped: {str(exc)[:160]}")
         (out / "description.txt").write_text(f"{board['title']}\n\n{desc}\n\nTAGS: {', '.join(board['tags'])}",
                                              encoding="utf-8")
         entry = {"date": settings.today(), "topic": board["topic"], "title": board["title"],
@@ -213,6 +221,8 @@ def main() -> int:
                 tdir = settings.ROOT / "thumbs" / pub["video_id"]
                 tdir.mkdir(parents=True, exist_ok=True)
                 shutil.copy(thumb, tdir / "a.jpg")
+                if board.get("title_b"):   # tried by analytics.py when few people click and no thumbnail is left
+                    (tdir / "title_b.txt").write_text(board["title_b"], encoding="utf-8")
                 for v in variants:
                     shutil.copy(v, tdir / f"{v.stem[-1]}.jpg")
                 pub["shorts"] = []

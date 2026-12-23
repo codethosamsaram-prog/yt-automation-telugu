@@ -139,6 +139,20 @@ and likes; one agent builds, another says the gaps and next steps". **Never ask 
 rest from the other categories. `museum` scripts wait at the end of the queue. New queue scripts in the three focus
 categories get a lower `queue_order` than the others.
 
+**PROMOTION (owner 2026-12-23: "keep on promoting my channel 24/7", free, anonymous; tool `ytauto/promote.py`, daily in
+`analytics.yml`):**
+- Before choosing a NEW queue topic, read `data/promote.json` (updated every morning): `winners` = the Shorts strangers
+  watched most. At least one of every three new scripts is a follow-up on a winner's subject (same legend, place or
+  person, a NEW story; never a repeat). `search_ideas` = what people type into YouTube; prefer a topic found there when
+  it fits the FOCUS, and use those words in the English half of the title.
+- Every new board has `"title_b"`: a second true title from another angle with the searched words (e.g. "... | Barbarik
+  Story in Telugu"). `analytics.py` tries it once when few people click and no thumbnail is left. The first `title` too
+  must hold the main searched name in English.
+- Every Short ends on an open question that the full video answers.
+- **The owner is anonymous:** no name, phone number, private e-mail, face, voice, city or personal account in scripts,
+  descriptions, comments, logs or commit messages. Only the channel name and telugufiles07@gmail.com are public.
+- Never: view bots, sub-for-sub, comments or links on other channels.
+
 The owner said: "why only temples?" Rotate through these categories (table below). **Never two scripts in a row from the same
 category** (check the last 2 boards in `boards/` and `boards/queue/`, field `"category"`). Every board JSON gets a
 top-level `"category"`: one of the ids below. Phase A's 5 topic ideas must span at least 4 categories.

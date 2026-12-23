@@ -95,6 +95,14 @@ def main() -> int:
         bad.append("writer.py lost the 15-claim proof rule")
     if "notify review" not in text(".github/workflows/render.yml"):
         bad.append("render.yml lost the review email (owner approves every video)")
+    from . import promote
+    d = "hook\n\n⏱️ Chapters\n0:00 a\n\ncall 98765 43210\nCredits x@y.in\nhttps://a.in/9876543210"
+    rel = [{"id": "aaaaaaaaaaa", "title": "కథ | Story"}]
+    once = promote.scrub(promote.with_related(d, rel))
+    if once != promote.scrub(promote.with_related(once, rel)) or once.count(promote.MARK) != 1:
+        bad.append("promote.with_related adds its block again every day")
+    if "98765 43210" in once or "x@y.in" in once or "https://a.in/9876543210" not in once:
+        bad.append("promote.scrub: the owner's anonymity check is broken")
     import hashlib
     from . import prompts
     if hashlib.sha1((prompts.STYLE_VID_ID + "|" + prompts.AVOID_ID).encode()).hexdigest()[:16] != "3c76a41cb6c88db1":

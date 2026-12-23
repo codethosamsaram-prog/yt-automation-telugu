@@ -1,0 +1,193 @@
+"""Free 24/7 promotion of the channel (owner 2026-12-23: "it should keep on promoting my channel 24/7", ₹0, anonymous).
+
+Runs every morning in .github/workflows/analytics.yml:
+* `daily`: public full videos get "watch next" links to our closest other public videos; data/promote.json gets the Shorts that strangers liked (winners) and fresh search phrases, which the
+  script writers read (CLAUDE.md, PROMOTION).
+* `mail`: the weekly numbers, in plain words.
+main.py uses with_related() + scrub() before every upload. Search suggestions are for choosing topics and titles, never
+added as tags by code (2026-12-23 trial: "black pagoda lipstick plant" for Konark).
+Never here: bots, sub-for-sub, comments or links on other channels (YouTube closes channels for that).
+"""
+
+from __future__ import annotations
+
+import html
+import json
+import re
+import sys
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
+
+from . import settings
+
+OUT = settings.ROOT / "data" / "promote.json"
+DAYS = settings.ROOT / "data" / "promote_days.json"
+MARK = "▶️ మరిన్ని కథలు | Watch next"
+CHANNEL_MAIL = "telugufiles07@gmail.com"          # already public on the website; any other address is private
+# searches that are not for a story: films, other languages, jobs, live news
+OFF_TOPIC = re.compile(r"movie|cinema|film|serial|song|trailer|scene|live|news|update|status|download|kannada|tamil|hindi|"
+                       r"jobs|recruitment|notification|channel|malayalam|marathi|bengali|yakshagana|drama|game|ringtone|kalki|సినిమా|సీరియల్|పాట|న్యూస్|లైవ్", re.I)
+LIMIT = 4900
+SEEDS = ["mahabharata telugu", "మహాభారతం", "temple mystery telugu", "ఆలయ రహస్యాలు", "isro telugu", "space telugu",
+         "ancient mystery telugu", "telugu facts", "చరిత్ర రహస్యాలు", "karna story telugu", "krishna story telugu"]
+
+
+def suggest(query: str) -> list[str]:
+    """What people type into YouTube's search box after `query` (India, Telugu); [] when it does not answer."""
+    url = "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=te&gl=in&q=" + urllib.parse.quote(query)
+    try:
+        return [s for s in json.loads(urllib.request.urlopen(url, timeout=12).read().decode("utf-8", "replace"))[1] if s]
+    except Exception:  # noqa: BLE001 - a bonus, never fatal
+        return []
+
+
+def _words(*texts: str) -> set[str]:
+    return {w for t in texts for w in re.findall(r"[\w\u0c00-\u0c7f]{5,}", t.lower())} - {"telugu", "story", "facts", "mystery",
+                                                                                       "temple", "history", "india"}
+
+
+def scrub(text: str) -> str:
+    """The owner is anonymous: drop any line with a private e-mail address or an Indian mobile number."""
+    keep = []
+    for line in text.split("\n"):
+        bare = re.sub(r"https?://\S+", "", line)
+        mails = [m for m in re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", bare) if m.lower().rstrip(".") != CHANNEL_MAIL]
+        if mails or re.search(r"(?<!\d)(?:\+?91[\s-]?)?[6-9]\d{4}[\s-]?\d{5}(?!\d)", bare):
+            print("[promote] dropped a line with a private address or number")
+            continue
+        keep.append(line)
+    return "\n".join(keep)
+
+
+def related(title: str, tags: list[str], videos: list[dict], skip: str = "", n: int = 3) -> list[dict]:
+    """Our closest other public full videos: shared words first, then views. One per title (remakes share one)."""
+    me, seen, out = _words(title, *tags), {title}, []
+    for v in sorted(videos, key=lambda v: (-len(me & _words(v["title"], *v["tags"])), -v["views"])):
+        if v["id"] != skip and v["public"] and not v["short"] and v["title"] not in seen:
+            seen.add(v["title"])
+            out.append(v)
+    return out[:n]
+
+
+def with_related(desc: str, rel: list[dict]) -> str:
+    """The description with one fresh "watch next" block (before the chapters); unchanged if it would get too long."""
+    base = re.sub(r"\n*" + re.escape(MARK) + r"\n(?:[^\n]+\n?)*", "\n\n", desc).strip()
+    if not rel:
+        return base
+    block = MARK + "\n" + "\n".join(f"• {v['title'].split('|')[0].strip()} https://youtu.be/{v['id']}" for v in rel)
+    head, sep, tail = base.partition("⏱️ Chapters")
+    new = f"{head.rstrip()}\n\n{block}\n\n{sep}{tail}" if sep else f"{base}\n\n{block}"
+    if len(new) > LIMIT:        # shorter file names in the credits (author + licence stay)
+        new = re.sub(r"(?m)^• (.{48})[^\n]*?( - [^\n]{1,60} \([^()\n]*(?:\([^()\n]*\))?[^()\n]*\))$", r"• \1…\2", new)
+    lines = new.split("\n")
+    while len("\n".join(lines)) > LIMIT:   # then credits that need no credit at all
+        k = next((k for k in range(len(lines) - 1, -1, -1) if re.search(r"\((?:Public domain|CC0)", lines[k])), None)
+        if k is None:
+            return desc
+        del lines[k]
+    return "\n".join(lines)
+
+
+def channel(yt) -> tuple[dict, list[dict]]:
+    """Channel numbers + every upload."""
+    ch = yt.channels().list(part="contentDetails,statistics", mine=True).execute()["items"][0]
+    ids, token = [], None
+    while True:
+        r = yt.playlistItems().list(part="contentDetails", maxResults=50, pageToken=token,
+                                    playlistId=ch["contentDetails"]["relatedPlaylists"]["uploads"]).execute()
+        ids += [x["contentDetails"]["videoId"] for x in r["items"]]
+        token = r.get("nextPageToken")
+        if not token:
+            break
+    now, out = datetime.now(timezone.utc), []
+    for k in range(0, len(ids), 50):
+        for v in yt.videos().list(part="snippet,status,statistics", id=",".join(ids[k:k + 50])).execute()["items"]:
+            s = v["snippet"]
+            out.append({"id": v["id"], "title": s["title"], "tags": s.get("tags", []), "snippet": s,
+                        "public": v["status"]["privacyStatus"] == "public", "short": "#shorts" in s["title"].lower(),
+                        "views": int(v["statistics"].get("viewCount", 0)),
+                        "age_h": round((now - datetime.fromisoformat(s["publishedAt"].replace("Z", "+00:00"))).total_seconds() / 3600)})
+    return ch["statistics"], out
+
+
+def winners(videos: list[dict]) -> list[dict]:
+    """Shorts strangers liked: 1.5 times our average Short and at least 500 views."""
+    sh = sorted((v for v in videos if v["public"] and v["short"]), key=lambda v: -v["views"])
+    if len(sh) < 4:
+        return []
+    mean = sum(v["views"] for v in sh) / len(sh)
+    return [v for v in sh if v["views"] >= max(500, 1.5 * mean)][:8]
+
+
+def daily(dry: bool = False) -> int:
+    from . import uploader
+    yt = uploader.service()
+    stats, vids = channel(yt)
+    for v in vids:
+        if v["short"] or not v["public"]:
+            continue
+        s = v["snippet"]
+        desc = scrub(with_related(s["description"], related(v["title"], v["tags"], vids, v["id"])))
+        if desc.strip() == s["description"].strip():
+            continue
+        print(f"[promote] {v['id']}: watch-next links {'would be ' if dry else ''}updated ({len(desc)} letters)")
+        if dry:
+            print(desc[desc.find(MARK):desc.find(MARK) + 420], "\n...\n", desc[-900:], "\n")
+            continue
+        body = {k: s[k] for k in ("title", "categoryId", "defaultLanguage", "defaultAudioLanguage") if k in s}
+        try:
+            yt.videos().update(part="snippet", body={"id": v["id"], "snippet": {**body, "description": desc, "tags": v["tags"]}}).execute()
+        except Exception as exc:  # noqa: BLE001 - one video never stops the rest
+            print(f"[promote] {v['id']} not updated: {str(exc)[:200]}")
+    row = lambda v: {k: v[k] for k in ("id", "title", "views", "age_h")}  # noqa: E731
+    data = {"at": datetime.now(settings.TZ).isoformat(timespec="minutes"), "subscribers": int(stats.get("subscriberCount", 0)),
+            "winners": [row(v) for v in winners(vids)],
+            "shorts": [row(v) for v in sorted(vids, key=lambda v: -v["views"]) if v["public"] and v["short"]][:40],
+            "videos": [row(v) for v in sorted(vids, key=lambda v: -v["views"]) if v["public"] and not v["short"]][:40],
+            "search_ideas": {q: got for q in SEEDS if (got := [s for s in suggest(q) if s != q and not OFF_TOPIC.search(s)])}}
+    if dry:
+        print(json.dumps({k: data[k] for k in ("winners", "search_ideas")}, ensure_ascii=False, indent=1))
+        return 0
+    OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    days = json.loads(DAYS.read_text(encoding="utf-8")) if DAYS.exists() else {}
+    days[settings.today()] = {"subscribers": data["subscribers"], "views": sum(v["views"] for v in vids if v["public"]),
+                              "videos": sum(v["public"] for v in vids)}
+    DAYS.write_text(json.dumps(dict(sorted(days.items())[-120:]), indent=1), encoding="utf-8")
+    print(f"[promote] {data['subscribers']} subscribers, winners: {[w['title'] for w in data['winners']]}")
+    return 0
+
+
+def mail(send=None) -> int:
+    """Sunday: the week in plain words."""
+    if send is None:
+        from .notify import send
+    d = json.loads(OUT.read_text(encoding="utf-8"))
+    days = json.loads(DAYS.read_text(encoding="utf-8")) if DAYS.exists() else {}
+    keys = sorted(days)
+    now, old = days[keys[-1]], days[keys[max(0, len(keys) - 8)]]
+    sw = settings.ROOT / "data" / "thumb_swaps.json"
+    week = [(v, h) for v, s in (json.loads(sw.read_text(encoding="utf-8")) if sw.exists() else {}).items() for h in s["history"]
+            if (datetime.now(timezone.utc) - datetime.fromisoformat(h["at"])).days < 7]
+    li = lambda rows: "".join(f"<li>{html.escape(r['title'])}: <b>{r['views']:,}</b> views</li>" for r in rows) or "<li>none yet</li>"  # noqa: E731
+    send(f"📈 Your channel this week: {now['subscribers']} subscribers",
+         f"<h2>This week</h2><p>Subscribers: <b>{now['subscribers']}</b> ({now['subscribers'] - old['subscribers']:+d}). "
+         f"Views: <b>{now['views']:,}</b> ({now['views'] - old['views']:+,}).</p>"
+         f"<h3>Shorts strangers liked most</h3><ul>{li(d['winners'][:5])}</ul><p>New scripts will follow these subjects.</p>"
+         f"<h3>Full videos</h3><ul>{li(d['videos'][:7])}</ul><h3>Changes I made to weak videos</h3><ul>"
+         + ("".join(f"<li>youtu.be/{v}: {html.escape(h['from'])} → {html.escape(h['to'])} ({html.escape(h['why'])})</li>" for v, h in week)
+            or "<li>none</li>") + "</ul>")
+    return 0
+
+
+def main() -> int:
+    cmd = (sys.argv[1:] or ["daily"])[0]
+    if cmd == "suggest":
+        for q in sys.argv[2:]:
+            print(q, "->", suggest(q))
+        return 0
+    return mail() if cmd == "mail" else daily(dry="--dry" in sys.argv)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -46,7 +46,7 @@
       "t": "2026-11-25T23:42:23+05:30",
       "step": "verify",
       "error": "RuntimeError: ffprobe checks failed: duration 25.9s < 45s",
-      "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\bobbi\\Desktop\\yt automation\\ytauto\\main.py\", line 65, in main\n    report = editor.verify(final, expected)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\bobbi\\Desktop\\yt automation\\ytauto\\editor.py\", line 434, in verify\n    raise RuntimeError(\"ffprobe checks failed: \" + \"; \".join(problems))\nRuntimeError: ffprobe checks failed: duration 25.9s < 45s\n"
+      "trace": "Traceback (most recent call last):\n  File \"~\\Desktop\\yt automation\\ytauto\\main.py\", line 65, in main\n    report = editor.verify(final, expected)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"~\\Desktop\\yt automation\\ytauto\\editor.py\", line 434, in verify\n    raise RuntimeError(\"ffprobe checks failed: \" + \"; \".join(problems))\nRuntimeError: ffprobe checks failed: duration 25.9s < 45s\n"
     }
   ]
 }

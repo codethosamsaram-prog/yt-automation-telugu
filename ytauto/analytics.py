@@ -47,8 +47,9 @@ def _svc(name: str, ver: str):
 
 # ---------- reach (CTR) from the Reporting API ----------
 
-def reach_ctr() -> dict[str, dict]:
-    """{video_id: {"impressions": n, "ctr": %}} summed over every downloaded reach report; {} if none yet."""
+def reach_ctr(since: dict[str, str] | None = None) -> dict[str, dict]:
+    """{video_id: {"impressions": n, "ctr": %}} summed over every downloaded reach report; {} if none yet.
+    since = {video_id: "YYYYMMDD"}: only days after that one, so a new thumbnail is not judged by the old one's clicks."""
     rep = _svc("youtubereporting", "v1")
     types = rep.reportTypes().list().execute().get("reportTypes", [])
     reach = next((t["id"] for t in types if "reach" in t["id"] and "basic" in t["id"]), None)
@@ -76,7 +77,7 @@ def reach_ctr() -> dict[str, dict]:
             vid = row.get("video_id")
             imp = float(row.get("video_thumbnail_impressions") or 0)
             ctr = float(row.get("video_thumbnail_impressions_ctr") or 0)
-            if not vid:
+            if not vid or (row.get("date") or "99999999").replace("-", "") <= (since or {}).get(vid, ""):
                 continue
             a = agg.setdefault(vid, {"impressions": 0.0, "clicks": 0.0})
             a["impressions"] += imp
@@ -107,7 +108,7 @@ def swap() -> int:
         return 0
     info = views_since_publish(ids)
     try:
-        ctr = reach_ctr()
+        ctr = reach_ctr({v: s["history"][-1]["at"][:10].replace("-", "") for v, s in state.items() if s["history"]})
     except Exception as exc:  # noqa: BLE001 - scope missing or API not enabled: views fallback only
         print(f"[analytics] reach report unavailable ({str(exc)[:160]}); using views only")
         ctr = {}
@@ -129,7 +130,19 @@ def swap() -> int:
         elif median and len(early) >= 3:
             weak, why = i["views"] < 0.5 * median, f"{i['views']} views vs channel median {median}"
         nxt = {"a": "b", "b": "c"}.get(st["current"])
-        if not weak or not nxt or not (THUMBS / vid / f"{nxt}.jpg").exists():
+        if not weak:
+            continue
+        if not nxt or not (THUMBS / vid / f"{nxt}.jpg").exists():
+            # no thumbnail left to try: the second title, once, and only on real click numbers (owner 2026-12-23)
+            tf = THUMBS / vid / "title_b.txt"
+            if tf.exists() and c and c["impressions"] >= MIN_IMPRESSIONS and not st.get("title"):
+                new = tf.read_text(encoding="utf-8").strip()[:100]
+                sn = yt.videos().list(part="snippet", id=vid).execute()["items"][0]["snippet"]
+                body = {k: sn[k] for k in ("description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage") if k in sn}
+                yt.videos().update(part="snippet", body={"id": vid, "snippet": {**body, "title": new}}).execute()
+                st["title"] = new
+                st["history"].append({"from": sn["title"], "to": new, "at": now.isoformat(timespec="minutes"), "why": why})
+                print(f"[analytics] {vid}: title -> {new} ({why})")
             continue
         yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(THUMBS / vid / f"{nxt}.jpg"),
                                                                      mimetype="image/jpeg")).execute()

@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import traceback
 from datetime import datetime
+from pathlib import Path
 from typing import Any
 
 from . import settings
@@ -35,7 +36,7 @@ class RunLog:
 
     def fail(self, step: str, exc: BaseException) -> None:
         self.data.setdefault("errors", []).append(
-            {"t": _now(), "step": step, "error": f"{type(exc).__name__}: {exc}", "trace": traceback.format_exc()})
+            {"t": _now(), "step": step, "error": f"{type(exc).__name__}: {exc}", "trace": traceback.format_exc().replace(str(Path.home()), "~")})   # public repo: no user name
         print(f"[{step}] ERROR {type(exc).__name__}: {exc}", flush=True)
         self.save()
 
