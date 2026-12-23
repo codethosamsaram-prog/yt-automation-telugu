@@ -39,7 +39,8 @@ image = (modal.Image.debian_slim(python_version="3.11")
                       "sentencepiece", "safetensors", "huggingface_hub", "numpy", "pillow")
          .env({"HF_HOME": "/cache/hf"})
          .add_local_file(str(ROOT / "ytauto" / "rife_net.py"), "/root/rife_net.py")
-         .add_local_file(str(ROOT / "ytauto" / "esrgan_net.py"), "/root/esrgan_net.py"))
+         .add_local_file(str(ROOT / "ytauto" / "esrgan_net.py"), "/root/esrgan_net.py")
+         .add_local_file(str(ROOT / "ytauto" / "grid_check.py"), "/root/grid_check.py"))
 cache = modal.Volume.from_name("ytauto-hf-cache", create_if_missing=True)
 
 
@@ -112,6 +113,23 @@ class Clipper:
             except Exception as exc:  # noqa: BLE001
                 print(j["id"], "first frame unreadable, text only:", exc)
         fr = self.pipe(**kw).frames[0]
+        try:                      # a checked pattern over the clip (Kailasa 2026-12-23): try up to 2 other seeds
+            import grid_check
+            import numpy as np
+            grid = lambda f: grid_check.strength(np.stack([np.asarray(x) for x in f[::14]]).mean(-1) * 255)  # noqa: E731
+            best = grid(fr)
+            print(j["id"], f"grid {best:.1f}")
+            for k in (1, 2):
+                if best < grid_check.LIMIT:
+                    break
+                kw["generator"] = torch.Generator("cuda").manual_seed(int(j.get("seed", 7)) + 7919 * k)
+                alt = self.pipe(**kw).frames[0]
+                g = grid(alt)
+                print(j["id"], f"grid {g:.1f} with seed {k + 1}")
+                if g < best:
+                    fr, best = alt, g
+        except Exception as exc:  # noqa: BLE001
+            print("grid check failed:", exc)
         gen_s = time.time() - t
         out_fps = fps
         if self.rife is not None:

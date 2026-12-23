@@ -2784,16 +2784,7 @@
       "details": "a small stiff tricolour flag with the blue wheel, steel claw, pale mud",
       "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "a steel robot arm holds a small Indian tricolour flag standing in pale mud in lamp light.",
-      "t1": "the flag cloth ripples slowly in the water.",
-      "t2": "white specks drift through the lamp beam.",
-      "camera": "locked shot at seabed level, very slow push-in",
-      "physics": "the arm and the flagpole stay still; only the cloth and specks move",
-      "sound": "a soft motor whine, deep drone"
-     },
-     "clip_from": "still"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 74

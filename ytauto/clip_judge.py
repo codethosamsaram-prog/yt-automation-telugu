@@ -18,7 +18,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from . import settings
+from . import grid_check, settings
 
 MODELS = ("gemini-3.5-flash-lite", "gemini-3.5-flash")     # lite answers while the big ones say 503
 DROP_AT = 3          # score 0-3 = dropped; 4-5 only when a grid pattern covers the picture too
@@ -41,6 +41,8 @@ def _strip(mp4: str, out: Path) -> bool:
 
 
 def _ask(strip: Path, about: str) -> dict | None:
+    if not os.getenv("GEMINI_API_KEY"):
+        return None
     import requests
     from .critic import _img, _json_block
     body = {"temperature": 0, "messages": [{"role": "user", "content": [
@@ -61,10 +63,17 @@ def _ask(strip: Path, about: str) -> dict | None:
 def judge(clips: dict[str, str], about: dict[str, str] | None = None) -> dict[str, str]:
     """{clip id: why} of the broken clips. `about` = what each clip should show."""
     if not os.getenv("GEMINI_API_KEY"):
-        raise RuntimeError("no GEMINI_API_KEY")
+        print("[clip-judge] no GEMINI_API_KEY: only the grid check runs", flush=True)
 
     def one(item: tuple[str, str]) -> tuple[str, str | None]:
         jid, mp4 = item
+        try:
+            g = grid_check.of_file(mp4, settings.binary("ffmpeg"))
+            if g >= grid_check.LIMIT:
+                print(f"[clip-judge] {jid}: grid pattern {g:.1f}", flush=True)
+                return jid, f"grid pattern {g:.1f}"
+        except Exception as exc:  # noqa: BLE001
+            print(f"[clip-judge] {jid}: grid check {type(exc).__name__}", flush=True)
         try:
             f = Path(td) / f"{jid}.jpg"
             v = _ask(f, (about or {}).get(jid, "a documentary scene")) if _strip(mp4, f) else None

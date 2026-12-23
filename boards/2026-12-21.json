@@ -140,11 +140,11 @@
      "motion": "zoom_in",
      "label": "ONE ROCK?",
      "clip": {
-      "t0": "the whole rock-cut temple stands inside its deep pit under a night sky.",
-      "t1": "thin mist drifts slowly between the temple and the rock walls.",
-      "t2": "a faint warm glow on the tower grows a little brighter.",
-      "camera": "one very slow smooth push-in",
-      "physics": "everything stone stays solid and keeps its exact shape; only mist and light move",
+      "t0": "the whole rock-cut temple stands inside its deep pit under a night sky, rock walls on both sides.",
+      "t1": "the small warm light in the tower glows a little brighter.",
+      "t2": "the walls and the temple stay exactly as they are as the camera edges closer.",
+      "camera": "almost still, a very slight push-in",
+      "physics": "solid rock, solid temple; only the light changes",
       "sound": "wind, a deep low drone, a soft bell"
      },
      "hero": true,
@@ -3369,7 +3369,7 @@
      "clip": {
       "t0": "the old sculptor stands before the finished temple.",
       "t1": "he slowly lifts his head to look up at the tower.",
-      "t2": "his cloth moves a little in the breeze.",
+      "t2": "the edge of his cloth moves a little in the breeze.",
       "camera": "one very slow push-in",
       "physics": "everything stone stays solid and keeps its exact shape; one small natural head movement; his face, hands and clothes stay the same",
       "sound": "a chisel clinking on stone, a soft choir"
@@ -3827,7 +3827,7 @@
      "clip": {
       "t0": "the carvers stand together in the temple courtyard, dust on their skin.",
       "t1": "they breathe and look towards the camera with quiet pride.",
-      "t2": "fine dust drifts in the sunlight around them.",
+      "t2": "fine dust drifts in the sunlight around them, all else is still.",
       "camera": "one very slow push-in",
       "physics": "everything stone stays solid and keeps its exact shape; the same few people stay in place with the same faces; only dust and cloth move",
       "sound": "a rising drum, a temple bell"
