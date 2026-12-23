@@ -117,9 +117,9 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Hook,Ramabhadra,112,&H0000E5FF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,9,4,8,60,60,250,1
-Style: End,Ramabhadra,88,&H00FFFFFF,&H000000FF,&H00000000,&HAA000000,0,0,0,0,100,100,0,0,3,18,0,2,70,70,330,1
-Style: Cap,Ramabhadra,108,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,8,4,2,60,60,390,1
+Style: Hook,Ramabhadra,142,&H0000E5FF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,9,4,8,60,60,250,1
+Style: End,Ramabhadra,104,&H00FFFFFF,&H000000FF,&H00000000,&HAA000000,0,0,0,0,100,100,0,0,3,18,0,2,70,70,330,1
+Style: Cap,Ramabhadra,136,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,8,4,2,60,60,390,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
