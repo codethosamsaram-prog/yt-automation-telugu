@@ -1882,7 +1882,7 @@
    "shots": [
     {
      "still": {
-      "subject": "two living roots twisted into a knot slowly fusing into one smooth joint",
+      "subject": "two thick living tree roots crossing and wrapped around each other, grown together into one smooth joint, both roots long and unbroken, running out of the frame on both sides",
       "moment": "two become one",
       "people": "no people visible",
       "setting": "a deep rainforest gorge in the Khasi Hills of Meghalaya: a boulder-strewn river, giant mossy rocks, ferns, betel-nut palms and huge Indian rubber trees (Ficus elastica) on both banks, waterfalls in the mist",
@@ -1890,13 +1890,13 @@
       "light": "soft diffused light through the forest canopy, green bounce light",
       "camera": "macro shot, 100 mm lens",
       "grade": "lush emerald greens and wet stone greys, soft contrast, natural documentary look",
-      "details": "bark merging, a seam disappearing, moss, drops of water",
+      "details": "grey-brown living bark, green moss, drops of water, no cut ends, no logs",
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
      "label": "FUSED ROOTS",
      "clip": {
-      "t0": "two living roots are twisted together in one tight knot, wet with rain.",
+      "t0": "two long living roots are grown together in one joint, wet with rain.",
       "t1": "a drop of water slides along the bark.",
       "t2": "soft light moves across the joint.",
       "camera": "very slow macro push-in",

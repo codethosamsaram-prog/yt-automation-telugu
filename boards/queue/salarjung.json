@@ -2298,20 +2298,20 @@
    "shots": [
     {
      "still": {
-      "subject": "a carved wooden double statue on a turntable-like pedestal, a gilt mirror behind showing a demure girl carved on its back",
+      "subject": "the back of a 19th-century European carved wooden statue: a shy young woman in a long medieval European gown and head scarf, eyes lowered, holding a small prayer book, seen in a tall gilt mirror",
       "moment": "the hidden second face",
       "people": "no people visible",
       "setting": "a museum gallery in Hyderabad at night: dark walls, spotlit glass showcases, polished stone floor, brass name plates",
       "weather": "still air indoors",
       "light": "harsh dramatic side light, high contrast",
-      "camera": "medium shot, 50 mm lens",
+      "camera": "medium shot of the mirror, 50 mm lens",
       "grade": "cool marble whites against deep blue-black, elegant and mysterious",
-      "details": "the mirror reflection, the girl holding a prayer book",
+      "details": "smooth brown sycamore wood, the gilt mirror frame, the small prayer book",
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the carved wooden statue stands on its pedestal, the mirror behind showing the girl on its back.",
+      "t0": "the carved wooden young woman stands still in the tall mirror.",
       "t1": "warm light slides slowly over the wood.",
       "t2": "dust motes drift in the beam.",
       "camera": "very slow slide to the right",

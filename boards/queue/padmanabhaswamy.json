@@ -1915,10 +1915,10 @@
    "shots": [
     {
      "still": {
-      "subject": "@king laying his royal sword at the threshold of the sanctum before the reclining Lord",
+      "subject": "@king kneeling with his sword laid on the stone step, and beyond the door a long dark stone idol of Vishnu lying down on his side, asleep at full length on a coiled serpent",
       "moment": "the gift of a kingdom",
-      "people": "@king kneeling, Kerala priests behind",
-      "setting": "a dim Kerala temple sanctum of carved granite: rows of flickering brass oil lamps, a gold-plated door frame, through three doorways a huge dark idol of Vishnu reclining on a many-hooded serpent",
+      "people": "@king kneeling, seen from behind, two Kerala priests at the side",
+      "setting": "a dim Kerala temple sanctum of carved granite with rows of brass oil lamps; the idol lies flat from left to right, as long as the whole room",
       "weather": "still dry tropical air",
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "low angle, 35 mm lens",
@@ -4625,21 +4625,21 @@
    "shots": [
     {
      "still": {
-      "subject": "the cobra-carved iron door with gold light leaking from its edges as the camera slowly pulls away",
+      "subject": "a massive old iron-bound door carved with two large cobras, closed, thin gold light showing at its edges",
       "moment": "the final image",
       "people": "no people visible",
-      "setting": "a wood-panelled Indian courtroom: a high judges' bench, stacks of case files tied with red tape, brass ceiling fans, tall windows",
+      "setting": "the end of a narrow dark granite passage deep under a Kerala temple, bare stone walls and a worn stone floor",
       "weather": "still dry tropical air",
-      "light": "cold blue daylight from high windows",
-      "camera": "slow pull back, 35 mm lens",
-      "grade": "cool neutral greys, crisp contrast, modern documentary look",
+      "light": "darkness with only the thin gold glow around the door",
+      "camera": "straight on, 35 mm lens",
+      "grade": "deep black and warm gold, mysterious documentary look",
       "details": "the carved cobras, dust in the gold glow, darkness around",
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
      "label": "WILL IT OPEN?",
      "clip": {
-      "t0": "a tall door with two cobra shapes glows at the end of a dark hall.",
+      "t0": "the closed cobra door stands at the end of the dark stone passage.",
       "t1": "the light at its edges brightens slowly.",
       "t2": "dust drifts in the glow.",
       "camera": "very slow pull back",
