@@ -154,7 +154,8 @@ categories get a lower `queue_order` than the others.
 - Every new board has `"search_te"`: the words Telugu people type into Google for this story, max 60 letters, the name first
   (e.g. "గండికోట చరిత్ర, రహస్యం"). Our website's page is titled with it (`ytauto/site.py`,
   telugu-hidden-knowledge.vercel.app); only words the story really answers.
-- Every Short ends on an open question that the full video answers.
+- Every Short ends on an open question that the full video answers. Give each one a `"comment"` too: one question about THAT
+  Short, which the channel posts under it once (`promote.py ask_under_shorts`; no `"comment"` = nothing is posted).
 - **Every Short's FIRST line must make sense to a stranger** (47% swiped ours away, YouTube Studio 2026-12-23): start `from`
   on a named person, a question or something happening, never on "this/that/he/then/now back to..."; the writer warns.
   A Short cannot use beats 0-3 (the channel logo sits there).

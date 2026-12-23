@@ -202,6 +202,7 @@ class ShortSpec(BaseModel):
     from_beat: int = Field(alias="from", ge=0)
     to_beat: int = Field(alias="to", ge=0)
     title: str = Field(min_length=5, max_length=95)
+    comment: str = Field(default="", max_length=300, description="One Telugu question about THIS Short; the channel posts it under it.")
 
     model_config = {"populate_by_name": True}
 

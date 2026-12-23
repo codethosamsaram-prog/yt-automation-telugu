@@ -125,6 +125,49 @@ def winners(videos: list[dict]) -> list[dict]:
     return [v for v in sh if v["views"] >= max(500, 1.5 * mean)][:8]
 
 
+def short_question(title: str, boards: list[dict]) -> str:
+    """The question WRITTEN for this Short (its `comment` in the board, or data/short_questions.json); "" = post nothing.
+    Never one picked out of the narration: tried 2026-12-24, it read like a robot."""
+    hook = title.split("|")[0].replace("#Shorts", "").strip()
+    for b in boards:
+        for s in b.get("shorts") or []:
+            if s.get("title", "").split("|")[0].strip() == hook and s.get("comment"):
+                return s["comment"].strip()[:300]
+    f = settings.ROOT / "data" / "short_questions.json"
+    return json.loads(f.read_text(encoding="utf-8")).get(hook, "") if f.exists() else ""
+
+
+def ask_under_shorts(yt, vids: list[dict], dry: bool = False) -> int:
+    """One question from the channel under each of OUR new public Shorts (2026-12-24: 1,400 views, 0 comments). Never twice."""
+    boards = []
+    for f in sorted((settings.ROOT / "boards").glob("20*.json"), reverse=True):
+        try:
+            b = json.loads(f.read_text(encoding="utf-8"))
+        except ValueError:
+            continue
+        if b.get("beats"):
+            boards.append(b)
+    n, me = 0, None
+    for v in vids:
+        if not (v["short"] and v["public"] and v["age_h"] <= 72) or not (q := short_question(v["title"], boards)):
+            continue
+        if dry:
+            print(f"[promote] {v['id']} would be asked: {q}")
+            continue
+        try:
+            me = me or yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+            have = yt.commentThreads().list(part="snippet", videoId=v["id"], maxResults=100).execute()["items"]
+            if any(c["snippet"]["topLevelComment"]["snippet"].get("authorChannelId", {}).get("value") == me for c in have):
+                continue
+            yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": v["id"], "topLevelComment": {
+                "snippet": {"textOriginal": q}}}}).execute()
+            n += 1
+        except Exception as exc:  # noqa: BLE001 - a bonus, never stops the rest
+            print(f"[promote] {v['id']} question not posted: {str(exc)[:160]}")
+    print(f"[promote] {n} questions posted under Shorts")
+    return n
+
+
 def daily(dry: bool = False) -> int:
     from . import uploader
     yt = uploader.service()
@@ -147,6 +190,7 @@ def daily(dry: bool = False) -> int:
             yt.videos().update(part="snippet", body={"id": v["id"], "snippet": {**body, "description": desc, "tags": v["tags"]}}).execute()
         except Exception as exc:  # noqa: BLE001 - one video never stops the rest
             print(f"[promote] {v['id']} not updated: {str(exc)[:200]}")
+    ask_under_shorts(yt, vids, dry)
     row = lambda v: {k: v[k] for k in ("id", "title", "views", "age_h")}  # noqa: E731
     data = {"at": datetime.now(settings.TZ).isoformat(timespec="minutes"), "subscribers": int(stats.get("subscriberCount", 0)),
             "winners": [row(v) for v in winners(vids)],
