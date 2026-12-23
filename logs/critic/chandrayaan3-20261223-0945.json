@@ -1,0 +1,161 @@
+{
+ "board": "chandrayaan3",
+ "topic": "Chandrayaan-3: the plan for failure, the hop and the lander that still answers",
+ "at": "20261223-0945",
+ "run": "51284925650",
+ "commit": "8ffab4631779e8f99ec1dab5f7f1a37b36c3c5e8",
+ "score": 53.0,
+ "metrics": {
+  "T1": {
+   "pass": false,
+   "failed": [
+    "b_motion"
+   ]
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 689
+  },
+  "T3": {
+   "pass": true,
+   "median_shot_s": 2.77,
+   "long_share": 0.038
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 11.0,
+   "first_chapter_s": 49.4
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 10,
+   "planned": 125
+  },
+  "T13": {
+   "pass": true,
+   "real_videos": 14,
+   "target": 10
+  },
+  "T7": {
+   "pass": false,
+   "real_share": 0.101
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 23,
+   "longest_gap_beats": 10
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.208,
+   "back_to_back": 1
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 7,
+   "longest_s": 130
+  },
+  "T11": {
+   "pass": false,
+   "polish": 8.0,
+   "bad_frames": 3
+  },
+  "T12": {
+   "pass": false,
+   "score": 4.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T1",
+   "severity": "critical",
+   "gap": "QA check b_motion failed",
+   "evidence": {
+    "pass": false,
+    "frozen_at_s": [
+     "560.2"
+    ]
+   },
+   "next_step": "fix the cause in the audio/visual code, not the threshold",
+   "where": "ytauto/qa.py + the step it checks"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 0: AI-generated looking lander descent shot is very blurry and artifacted, looks like a cheap render.",
+   "evidence": {
+    "frame": 0,
+    "beat": 0
+   },
+   "next_step": "Replace with a higher-fidelity 3D render of the Vikram lander near the lunar surface with sharper textures.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 43: Anorthosite rock demonstration has AI-hallucinated figures in the background with melted limbs and generic clothing.",
+   "evidence": {
+    "frame": 5,
+    "beat": 43
+   },
+   "next_step": "Regenerate the prompt to exclude background figures or use a clean close-up shot of the rock sample held by a single realistic Indian geologist.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 68: The grid-collage image insertion (middle) breaks the visual style entirely, showing unrelated archive and political photos.",
+   "evidence": {
+    "frame": 8,
+    "beat": 68
+   },
+   "next_step": "Remove the multi-image collage overlay and replace it with a single consistent cinematic b-roll or graphic.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 4.0/10: Cluttered layout with too many competing elements (multiple small images, text boxes, and overlays).; Telugu text inside the red banner ('రష్యా FAIL! మనం ఎలా దిగాం?') is mixed with English and will be extremely hard to read at 160px phone size.; Lacks a single, powerful focal point—the eye wanders between the lander, debris, and multiple text blocks.",
+   "evidence": [
+    "Cluttered layout with too many competing elements (multiple small images, text boxes, and overlays).",
+    "Telugu text inside the red banner ('రష్యా FAIL! మనం ఎలా దిగాం?') is mixed with English and will be extremely hard to read at 160px phone size.",
+    "Lacks a single, powerful focal point—the eye wanders between the lander, debris, and multiple text blocks."
+   ],
+   "next_step": "Remove the clutter, smaller photo inserts, and English badges. Keep only the dramatic gold lander on the moon's surface, and replace the red box with clean, massive Telugu text like 'రష్యా కూలింది... మనం ఎలా దిగాం?' directly on a high-contrast background.",
+   "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T7",
+   "severity": "medium",
+   "gap": "real photos 10% of shots (target 30-55%)",
+   "evidence": {
+    "pass": false,
+    "real_share": 0.101
+   },
+   "next_step": "writer: pick more/fewer archive shots",
+   "where": "CLAUDE.md, research/build_*_board.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 21% of story beats, 1 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.208,
+    "back_to_back": 1
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "fix the cause in the audio/visual code, not the threshold",
+  "Replace with a higher-fidelity 3D render of the Vikram lander near the lunar surface with sharper textures.",
+  "Regenerate the prompt to exclude background figures or use a clean close-up shot of the rock sample held by a single realistic Indian geologist."
+ ]
+}
