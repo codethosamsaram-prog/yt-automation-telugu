@@ -117,9 +117,9 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Hook,Noto Sans Telugu,86,&H0000E5FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,3,8,70,70,250,1
-Style: End,Noto Sans Telugu,72,&H00FFFFFF,&H000000FF,&H00000000,&HAA000000,-1,0,0,0,100,100,0,0,3,18,0,2,70,70,330,1
-Style: Cap,Noto Sans Telugu,92,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,8,4,2,60,60,390,1
+Style: Hook,Ramabhadra,112,&H0000E5FF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,9,4,8,60,60,250,1
+Style: End,Ramabhadra,88,&H00FFFFFF,&H000000FF,&H00000000,&HAA000000,0,0,0,0,100,100,0,0,3,18,0,2,70,70,330,1
+Style: Cap,Ramabhadra,108,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,8,4,2,60,60,390,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -154,21 +154,23 @@ def cut(final: Path, r: dict, out: Path, work: Path, props: dict | None = None, 
     # captions stop where the end card starts (last 3 s)
     caps = _captions([w for w in words_in(props, r["start"], r["end"]) if w[1] <= dur - 3.0]) if props else []
     _ass(r["title"], ass, dur, caps)
-    sub = str(ass).replace("\\", "/").replace(":", "\\:")
+    # Ramabhadra from assets/fonts, like the thumbnails: with the runner's Noto Sans Telugu every joined letter fell
+    # apart in all Shorts until 2026-12-23
+    esc = lambda x: str(x).replace("\\", "/").replace(":", "\\:")          # noqa: E731
+    text = f"ass='{esc(ass)}':fontsdir='{esc((settings.ROOT / 'assets' / 'fonts').resolve())}'"
     sound = ["-af", f"afade=t=in:st=0:d=0.2,afade=t=out:st={dur - 0.3:.2f}:d=0.3", "-c:v", "libx264", "-preset", "medium",
              "-crf", "20", "-r", "30", "-c:a", "aac", "-b:a", "160k"]
     if tall:
-        shade = "drawbox=x=0:y=200:w=iw:h=330:color=black@0.32:t=fill,"      # the hook stays readable on bright pictures
         subprocess.run([settings.binary("ffmpeg"), "-loglevel", "error", "-y", "-i", str(tall), "-ss", f"{r['start']:.2f}",
                         "-t", f"{dur:.2f}", "-i", str(final), "-filter_complex",
-                        f"[0:v]{shade}subtitles='{sub}',fade=t=in:st=0:d=0.15,fade=t=out:st={dur - 0.3:.2f}:d=0.3,format=yuv420p[v]",
+                        f"[0:v]{text},fade=t=in:st=0:d=0.15,fade=t=out:st={dur - 0.3:.2f}:d=0.3,format=yuv420p[v]",
                         "-map", "[v]", "-map", "1:a", "-t", f"{dur:.2f}", *sound, str(out)], check=True)
         return out
     vf = ("[0:v]split[a][b];"
           "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:4,eq=brightness=-0.12[bg];"
           # the picture 1.4x with a centre crop: it fills ~44% of the phone screen instead of a thin 16:9 strip
           "[b]scale=1512:-2,crop=1080:ih[fg];[bg][fg]overlay=0:(H-h)/2,"
-          f"subtitles='{sub}',fade=t=in:st=0:d=0.25,fade=t=out:st={dur - 0.3:.2f}:d=0.3,format=yuv420p[v]")
+          f"{text},fade=t=in:st=0:d=0.25,fade=t=out:st={dur - 0.3:.2f}:d=0.3,format=yuv420p[v]")
     subprocess.run([settings.binary("ffmpeg"), "-loglevel", "error", "-y", "-ss", f"{r['start']:.2f}", "-t", f"{dur:.2f}",
                     "-i", str(final), "-filter_complex", vf, "-map", "[v]", "-map", "0:a", *sound, str(out)], check=True)
     return out
