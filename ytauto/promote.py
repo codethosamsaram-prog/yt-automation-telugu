@@ -1,8 +1,8 @@
 """Free 24/7 promotion of the channel (owner 2026-12-23: "it should keep on promoting my channel 24/7", ₹0, anonymous).
 
 Runs every morning in .github/workflows/analytics.yml:
-* `daily`: public full videos get "watch next" links to our closest other public videos; data/promote.json gets the Shorts that strangers liked (winners) and fresh search phrases, which the
-  script writers read (CLAUDE.md, PROMOTION).
+* `daily`: public full videos get "watch next" links to our closest other public videos; data/promote.json gets fresh search phrases for the script writers (CLAUDE.md, PROMOTION) and the most
+  watched Shorts, for the weekly mail only (owner 2026-12-23: no scripts from liked Shorts).
 * `mail`: the weekly numbers, in plain words.
 main.py uses with_related() + scrub() before every upload. Search suggestions are for choosing topics and titles, never
 added as tags by code (2026-12-23 trial: "black pagoda lipstick plant" for Konark).
@@ -173,7 +173,7 @@ def mail(send=None) -> int:
     send(f"📈 Your channel this week: {now['subscribers']} subscribers",
          f"<h2>This week</h2><p>Subscribers: <b>{now['subscribers']}</b> ({now['subscribers'] - old['subscribers']:+d}). "
          f"Views: <b>{now['views']:,}</b> ({now['views'] - old['views']:+,}).</p>"
-         f"<h3>Shorts strangers liked most</h3><ul>{li(d['winners'][:5])}</ul><p>New scripts will follow these subjects.</p>"
+         f"<h3>Shorts strangers liked most</h3><ul>{li(d['winners'][:5])}</ul>"
          f"<h3>Full videos</h3><ul>{li(d['videos'][:7])}</ul><h3>Changes I made to weak videos</h3><ul>"
          + ("".join(f"<li>youtu.be/{v}: {html.escape(h['from'])} → {html.escape(h['to'])} ({html.escape(h['why'])})</li>" for v, h in week)
             or "<li>none</li>") + "</ul>")

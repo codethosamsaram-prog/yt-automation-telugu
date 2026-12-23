@@ -141,10 +141,10 @@ categories get a lower `queue_order` than the others.
 
 **PROMOTION (owner 2026-12-23: "keep on promoting my channel 24/7", free, anonymous; tool `ytauto/promote.py`, daily in
 `analytics.yml`):**
-- Before choosing a NEW queue topic, read `data/promote.json` (updated every morning): `winners` = the Shorts strangers
-  watched most. At least one of every three new scripts is a follow-up on a winner's subject (same legend, place or
-  person, a NEW story; never a repeat). `search_ideas` = what people type into YouTube; prefer a topic found there when
-  it fits the FOCUS, and use those words in the English half of the title.
+- Before choosing a NEW queue topic, read `search_ideas` in `data/promote.json` (updated every morning) = what people type
+  into YouTube; prefer a topic found there when it fits the FOCUS, and use those words in the English half of the title.
+- **Never choose or write a script because a Short was liked** (owner 2026-12-23: "dont write scripts from the most liked
+  shorts"). `winners` in that file is only for the owner's weekly mail. Topics come from the FOCUS and TOPIC MIX.
 - Every new board has `"title_b"`: a second true title from another angle with the searched words (e.g. "... | Barbarik
   Story in Telugu"). `analytics.py` tries it once when few people click and no thumbnail is left. The first `title` too
   must hold the main searched name in English.
