@@ -376,8 +376,8 @@ B("అప్పుడు ఖాసీ పూర్వీకులు... ప్�
       G=G_EPIC),
     P("Ficus elastica aerial roots"),
 ])
-B("చనిపోయిన చెక్కతో కాదు... బతికున్న చెట్టుతోనే, అదే చెట్టు వేర్లతో వంతెన పెంచితే?",
-  "Chanipoyina chekkatho kaadhu... brathikunna chettuthone, adhe chettu verlatho vanthena penchithe?", 1, [
+B("బతికున్న చెట్టు వేర్లతోనే ఒక వంతెన పెంచితే? చనిపోయిన చెక్కతో కాదు!",
+  "Brathikunna chettu verlathone oka vanthena penchithe? Chanipoyina chekkatho kaadhu!", 1, [
     S("a huge living rubber tree on a riverbank, its long aerial roots dangling over the water", "the living idea",
       "sunlight through the leaves, glossy dark-green Ficus leaves, roots swaying", "low angle, 24 mm lens",
       Sx=GORGE, W=MIST, L=GOLD, G=G_GREEN, label="బతికున్న వంతెన"),
@@ -572,8 +572,8 @@ B("అతని పేరు హెన్రీ యూల్. బెంగాల
     S(f"{OFF} writing in a leather notebook at a folding desk in a canvas tent", "the engineer's notes",
       "a brass telescope, an oil lamp, a map of the hills", "medium shot, 50 mm lens", Sx=CAMP, L=FIRE),
 ], tag="yule")
-B("చిరపుంజి కింద లోయలో... అతను ఒక నదిని దాటాల్సి వచ్చింది.",
-  "Chirapunji kindha loyalo... athanu oka nadhini dhaataalsi vachhindhi.", 3, [
+B("చిరపుంజి కింద లోయలో, హెన్రీ యూల్ ఒక నదిని దాటాల్సి వచ్చింది.",
+  "Chirapunji kindha loyalo, Henry Yule oka nadhini dhaataalsi vachhindhi.", 3, [
     S(f"{OFF} standing on a riverbank in a deep valley, orange and citron trees around, looking at the water",
       "a river to cross", "betel palms, a huge rubber tree upstream, mist", "wide shot from behind, 35 mm lens"),
 ], tag="yule")

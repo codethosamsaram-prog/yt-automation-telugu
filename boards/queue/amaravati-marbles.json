@@ -1787,8 +1787,8 @@
    ]
   },
   {
-   "narration": "వార్త రాజా దాకా వెళ్ళింది. ఈ దిబ్బ కింద ఏదో నిధి ఉండే ఉంటుందనుకున్నాడు.",
-   "narration_roman": "Vaartha Raajaa dhaakaa vellindhi. Ee dhibba kindha edho nidhi unde untundhanukunnaadu.",
+   "narration": "అమరావతి దిబ్బ కింద ఏదో నిధి ఉండే ఉంటుందని, రాజా అనుకున్నాడు. వార్త ఆయన దాకా వెళ్ళింది.",
+   "narration_roman": "Amaraavathi dhibba kindha edho nidhi unde untundhani, Raajaa anukunnaadu. Vaartha aayana dhaakaa vellindhi.",
    "chapter": 2,
    "search": "Amaravati stupa",
    "visual_type": "ai_image",
@@ -3566,8 +3566,8 @@
    "seed_beat": 100
   },
   {
-   "narration": "ఇప్పుడు మొదట్లో చెప్పిన బార్బర్ కథకి వద్దాం. అసలు ట్విస్ట్ ఇక్కడే ఉంది.",
-   "narration_roman": "Ippudu modhatlo cheppina barber kathaki vadhdhaam. Asalu twist ikkade undhi.",
+   "narration": "ఒక బార్బర్ పెరట్లో పడి ఉన్న రాయి, మన అమరావతి శిల్పమే! ఆ కథ ఇదే.",
+   "narration_roman": "Oka barber peratlo padi unna raayi, mana Amaraavathi shilpame! Aa katha idhe.",
    "chapter": 5,
    "search": "Victorian barber shop",
    "visual_type": "ai_image",
@@ -3870,8 +3870,8 @@
    "seed_beat": 110
   },
   {
-   "narration": "కంపెనీ మ్యూజియం మూతపడింది. నూట ఇరవై రాళ్ళు పెట్టడానికి చోటే లేదు.",
-   "narration_roman": "Company museum moothapadindhi. Noota iravai raallu pettadaaniki chote ledhu.",
+   "narration": "అమరావతి రాళ్ళు నూట ఇరవై లండన్ చేరాయి. కానీ కంపెనీ మ్యూజియం మూతపడింది, పెట్టడానికి చోటే లేదు.",
+   "narration_roman": "Amaraavathi raallu noota iravai London cheraayi. Kaani Company museum moothapadindhi, pettadaaniki chote ledhu.",
    "chapter": 5,
    "search": "London 1860 street",
    "visual_type": "ai_image",

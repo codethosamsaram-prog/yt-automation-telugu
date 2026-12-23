@@ -1454,8 +1454,8 @@
    ]
   },
   {
-   "narration": "చనిపోయిన చెక్కతో కాదు... బతికున్న చెట్టుతోనే, అదే చెట్టు వేర్లతో వంతెన పెంచితే?",
-   "narration_roman": "Chanipoyina chekkatho kaadhu... brathikunna chettuthone, adhe chettu verlatho vanthena penchithe?",
+   "narration": "బతికున్న చెట్టు వేర్లతోనే ఒక వంతెన పెంచితే? చనిపోయిన చెక్కతో కాదు!",
+   "narration_roman": "Brathikunna chettu verlathone oka vanthena penchithe? Chanipoyina chekkatho kaadhu!",
    "chapter": 1,
    "search": "living root bridge Meghalaya",
    "visual_type": "ai_image",
@@ -2360,8 +2360,8 @@
    ]
   },
   {
-   "narration": "చిరపుంజి కింద లోయలో... అతను ఒక నదిని దాటాల్సి వచ్చింది.",
-   "narration_roman": "Chirapunji kindha loyalo... athanu oka nadhini dhaataalsi vachhindhi.",
+   "narration": "చిరపుంజి కింద లోయలో, హెన్రీ యూల్ ఒక నదిని దాటాల్సి వచ్చింది.",
+   "narration_roman": "Chirapunji kindha loyalo, Henry Yule oka nadhini dhaataalsi vachhindhi.",
    "chapter": 3,
    "search": "living root bridge Meghalaya",
    "visual_type": "ai_image",
@@ -4927,7 +4927,7 @@
   },
   {
    "from": 117,
-   "to": 124,
+   "to": 123,
    "title": "ఆకాశం ఎందుకు దూరం అయింది? | Heaven's navel-string"
   }
  ],

@@ -1770,8 +1770,8 @@
    }
   },
   {
-   "narration": "ఇప్పుడు ఆ రాతి ముసుగు రహస్యానికి వద్దాం. ఆ పాలరాతి అమ్మాయి ఎవరు?",
-   "narration_roman": "Ippudu aa raathi musugu rahasyaaniki vadhdhaam. Aa paalaraathi ammaayi evaru?",
+   "narration": "రాతితో చెక్కిన ఈ ముసుగు చూడండి. దీని వెనక ఉన్న పాలరాతి అమ్మాయి ఎవరు?",
+   "narration_roman": "Raathitho chekkina ee musugu choodandi. Dheeni venaka unna paalaraathi ammaayi evaru?",
    "chapter": 2,
    "search": "Veiled Rebecca",
    "visual_type": "ai_image",
@@ -2259,8 +2259,8 @@
    ]
   },
   {
-   "narration": "ముందు నుంచి చూస్తే ఒక మగాడు. తలపై ముసుగు ఉన్న కోటు, పెదవులపై వంకర నవ్వు.",
-   "narration_roman": "Mundhu nunchi chusthe oka magaadu. Thalapai musugu unna kotu, pedhavulapai vankara navvu.",
+   "narration": "ఒకే చెక్క బొమ్మ. ముందు నుంచి చూస్తే ఒక మగాడు, తలపై ముసుగు ఉన్న కోటు, పెదవులపై వంకర నవ్వు.",
+   "narration_roman": "Oke chekka bomma. Mundhu nunchi chusthe oka magaadu, thalapai musugu unna kotu, pedhavulapai vankara navvu.",
    "chapter": 2,
    "search": "Mephistopheles and Margaretta",
    "visual_type": "ai_image",
@@ -2454,8 +2454,8 @@
    ]
   },
   {
-   "narration": "ప్రతి గంటకూ ముందు, క్లాక్ హాల్‌లో జనం గుంపులు గుంపులుగా వచ్చి చేరిపోతారు.",
-   "narration_roman": "Prathi gantakoo mundhu, clock hall lo janam gumpulu gumpulugaa vachchi cheripothaaru.",
+   "narration": "ప్రతి గంటకూ ముందు, సాలార్ జంగ్ మ్యూజియం క్లాక్ హాల్‌లో జనం గుంపులు గుంపులుగా చేరిపోతారు.",
+   "narration_roman": "Prathi gantaku mundhu, Salar Jung Museum clock halllo janam gumpulu gumpulugaa cheripothaaru.",
    "chapter": 3,
    "search": "Salar Jung Museum Hyderabad",
    "visual_type": "ai_image",
@@ -3390,8 +3390,8 @@
    "seed_beat": 95
   },
   {
-   "narration": "టిప్పు అంటే గుర్తొచ్చింది... ఇక్కడ చాలా అందమైన రెండు దంతపు కుర్చీలు ఉన్నాయి.",
-   "narration_roman": "Tippu ante gurthochchindhi... ikkada chaalaa andhamaina rendu dhanthapu kurchilu unnaayi.",
+   "narration": "టిప్పు సుల్తాన్‌వి అని చెప్పే రెండు దంతపు కుర్చీలు, సాలార్ జంగ్ మ్యూజియంలో ఉన్నాయి.",
+   "narration_roman": "Tipu Sultanvi ani cheppe rendu dhanthapu kurchilu, Salar Jung Museumlo unnaayi.",
    "chapter": 4,
    "search": "Ivory chair Tipu Sultan",
    "visual_type": "ai_image",
@@ -4401,7 +4401,7 @@
   },
   {
    "from": 98,
-   "to": 106,
+   "to": 105,
    "title": "రాజు కానుక... నిజమేనా? | Tipu's ivory chairs"
   }
  ],

@@ -540,8 +540,8 @@ B("ఐదు వందల ముప్పై ఏడులో పూర్తయ�
       P="6th-century Byzantine builders in tunics, at a distance", L=GOLD, G=G_EPIC),
 ], search="Hagia Sophia")
 CUR.update(P=KING7, S=PRAYAG, W=HAZE, L=GOLD, G=G_EPIC)
-B("ఏడో శతాబ్దం. ఇది నాకు బాగా నచ్చిన కథ... హర్షవర్ధనుడు.",
-  "Edo shathaabdham. Idhi naaku baagaa nacchina katha... Harshavardhanudu.", 2, [
+B("ఏడో శతాబ్దం. సంపదంతా దానం చేసిన రాజు, హర్షవర్ధనుడు. ఇది నాకు బాగా నచ్చిన కథ.",
+  "Edo shathaabdham. Sampadhanthaa dhaanam chesina raaju, Harshavardhanudu. Idhi naaku baagaa nacchina katha.", 2, [
     S("a 7th-century North Indian emperor in silhouette on a balcony above a river at dawn", "the giving king",
       "a gold crown's outline, river mist, temple spires", "low angle, 35 mm lens", L="dawn light",
       label="హర్షుడు"),
@@ -783,8 +783,8 @@ B("కాగితం డబ్బు! అందుకే... ఖాన్ దగ
 
 # ================================================================ 4 14th-16th CENTURY
 CUR.update(P=CARAVAN, S=MALI, W=DESERT, L=GOLD, G=G_GOLD)
-B("పద్నాలుగో శతాబ్దం. ఇప్పుడు... మొదట్లో చెప్పిన ఆ రాజు.",
-  "Padhnaalugo shathaabdham. Ippudu... modhatlo cheppina aa raaju.", 4, [
+B("పద్నాలుగో శతాబ్దం. ఒక్క రాజు వల్ల, కైరోలో బంగారం ధరే పడిపోయింది!",
+  "Padhnaalugo shathaabdham. Okka raaju valla, Cairolo bangaaram dhare padipoyindhi!", 4, [
     S("a West African king's royal parasol seen from far away above a crowd, gold glinting", "the king returns",
       "a huge silk parasol, gold staffs, mud-brick walls", "telephoto, 200 mm lens",
       Sx="the 14th-century Mali Empire: mud-brick mosques and royal compounds", L=GOLD),
@@ -1476,6 +1476,8 @@ board["shorts"] = [
 
 out = Path(__file__).resolve().parents[1] / "boards" / "queue" / "richest.json"
 out.parent.mkdir(parents=True, exist_ok=True)
+if "nizam" in json.dumps(board, ensure_ascii=False).lower() or "నిజాం" in json.dumps(board, ensure_ascii=False):
+    raise SystemExit("This old builder still has content the owner removed; edit the queue JSON instead.")
 out.write_text(json.dumps(board, ensure_ascii=False, indent=1), encoding="utf-8")
 shots = [s for b in beats for s in b.get("shots", [])]
 vids = [s for s in shots if s.get("clip")]

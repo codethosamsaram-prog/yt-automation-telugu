@@ -1935,8 +1935,8 @@
    ]
   },
   {
-   "narration": "ఏడో శతాబ్దం. ఇది నాకు బాగా నచ్చిన కథ... హర్షవర్ధనుడు.",
-   "narration_roman": "Edo shathaabdham. Idhi naaku baagaa nacchina katha... Harshavardhanudu.",
+   "narration": "ఏడో శతాబ్దం. సంపదంతా దానం చేసిన రాజు, హర్షవర్ధనుడు. ఇది నాకు బాగా నచ్చిన కథ.",
+   "narration_roman": "Edo shathaabdham. Sampadhanthaa dhaanam chesina raaju, Harshavardhanudu. Idhi naaku baagaa nacchina katha.",
    "chapter": 2,
    "search": "Harsha",
    "visual_type": "ai_image",
@@ -2968,8 +2968,8 @@
    "cta": true
   },
   {
-   "narration": "పద్నాలుగో శతాబ్దం. ఇప్పుడు... మొదట్లో చెప్పిన ఆ రాజు.",
-   "narration_roman": "Padhnaalugo shathaabdham. Ippudu... modhatlo cheppina aa raaju.",
+   "narration": "పద్నాలుగో శతాబ్దం. ఒక్క రాజు వల్ల, కైరోలో బంగారం ధరే పడిపోయింది!",
+   "narration_roman": "Padhnaalugo shathaabdham. Okka raaju valla, Cairolo bangaaram dhare padipoyindhi!",
    "chapter": 4,
    "search": "Mali Empire",
    "visual_type": "ai_image",
@@ -4439,7 +4439,7 @@
   },
   {
    "from": 93,
-   "to": 101,
+   "to": 100,
    "title": "బంగారంతో నిండిన గదులు... విజయనగరం! | Vijayanagara's gold"
   }
  ],

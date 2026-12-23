@@ -1163,8 +1163,8 @@
    ]
   },
   {
-   "narration": "కథలో ఆ రాజు పేరు త్రివిక్రమసేనుడు. రోజూ అతని సభకు ఒక సన్యాసి వచ్చేవాడు.",
-   "narration_roman": "Kathalo aa raaju peru Thrivikramasenudu. Roju athani sabhaku oka sanyaasi vachhevaadu.",
+   "narration": "విక్రమ్ భేతాళ్ కథలో రాజు పేరు త్రివిక్రమసేనుడు. రోజూ అతని సభకు ఒక సన్యాసి వచ్చేవాడు.",
+   "narration_roman": "Vikram Bhethaal kathalo raaju peru Thrivikramasenudu. Roju athani sabhaku oka sanyaasi vachhevaadu.",
    "chapter": 1,
    "search": "Indian miniature painting goddess",
    "visual_type": "ai_image",
@@ -2458,8 +2458,8 @@
    ]
   },
   {
-   "narration": "ఆకాశం నుంచి ఒక గొంతు వినిపించింది... తొందరపడకు బిడ్డా!",
-   "narration_roman": "Aakaasham nunchi oka gonthu vinipinchindhi... thondharapadaku biddaa!",
+   "narration": "మదనసుందరికి ఆకాశం నుంచి ఒక గొంతు వినిపించింది, తొందరపడకు బిడ్డా!",
+   "narration_roman": "Madhanasundhariki aakaasham nunchi oka gonthu vinipinchindhi, thondharapadaku biddaa!",
    "chapter": 3,
    "search": "Indian miniature painting goddess",
    "visual_type": "ai_image",
@@ -2835,8 +2835,8 @@
    "cta": true
   },
   {
-   "narration": "భేతాళుడు అడిగాడు... రాజా, ఈ ఇద్దరిలో ఆమె భర్త ఎవరు? తెలిసీ చెప్పకపోతే శాపం!",
-   "narration_roman": "Bhethaaludu adigaadu... Raajaa, ee iddharilo aame bhartha evaru? Thelisee cheppakapothe shaapam!",
+   "narration": "భేతాళుడు అడిగాడు, రాజా, తలలు మారిన ఈ ఇద్దరిలో ఆమె భర్త ఎవరు? తెలిసీ చెప్పకపోతే శాపం!",
+   "narration_roman": "Bhethaaludu adigaadu, raajaa, thalalu maarina ee iddharilo aame bhartha evaru? Thelisee cheppakapothe shaapam!",
    "chapter": 4,
    "search": "Indian miniature painting goddess",
    "visual_type": "ai_image",
@@ -3801,8 +3801,8 @@
    "seed_beat": 118
   },
   {
-   "narration": "చివరి కథలో... ఒక తండ్రీ కొడుకులు అడవిలో రెండు జతల పాదముద్రలు చూశారు.",
-   "narration_roman": "Chivari kathalo... oka thandree kodukulu adavilo rendu jathala paadhamudhralu choosaaru.",
+   "narration": "విక్రమ్ భేతాళ్ చివరి కథలో, ఒక తండ్రీ కొడుకులు అడవిలో రెండు జతల పాదముద్రలు చూశారు.",
+   "narration_roman": "Vikram Bhethaal chivari kathalo, oka thandree kodukulu adavilo rendu jathala paadhamudhralu choosaaru.",
    "chapter": 6,
    "search": "Indian miniature painting goddess",
    "visual_type": "ai_image",
@@ -4388,12 +4388,12 @@
   },
   {
    "from": 72,
-   "to": 80,
+   "to": 81,
    "title": "దేవి వరం... ఒక్క పొరపాటు! | The swapped heads"
   },
   {
-   "from": 86,
-   "to": 93,
+   "from": 85,
+   "to": 92,
    "title": "భర్త ఎవరు? రాజు జవాబు! | Vikram's answer"
   },
   {

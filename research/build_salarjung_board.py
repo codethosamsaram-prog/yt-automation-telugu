@@ -431,8 +431,8 @@ B("పెయింటింగ్‌లు, శిల్పాలు, గడి�
 
 # ================================================================ 2 THE VEIL
 CUR.update(S=GALLERY, P=NOBODY, L=SPOT, G=G_COLD)
-B("ఇప్పుడు ఆ రాతి ముసుగు రహస్యానికి వద్దాం. ఆ పాలరాతి అమ్మాయి ఎవరు?",
-  "Ippudu aa raathi musugu rahasyaaniki vadhdhaam. Aa paalaraathi ammaayi evaru?", 2, [
+B("రాతితో చెక్కిన ఈ ముసుగు చూడండి. దీని వెనక ఉన్న పాలరాతి అమ్మాయి ఎవరు?",
+  "Raathitho chekkina ee musugu choodandi. Dheeni venaka unna paalaraathi ammaayi evaru?", 2, [
     S(f"{REBECCA}, seen from the side in a pool of light", "a question in marble",
       "her bowed head, the veil's edge, the dark empty gallery", "profile medium shot, 85 mm lens"),
     P("Veiled Rebecca Salar Jung Museum", "zoom_in"),
@@ -545,8 +545,8 @@ B("కానీ అదే ప్రయాణంలో అతను ఇంకో 
       P="a Paris art dealer of the 1870s in a frock coat, seen from behind",
       Sx="a Paris antique shop of the 1870s", L=LAMP, G=G_WARM),
 ])
-B("ముందు నుంచి చూస్తే ఒక మగాడు. తలపై ముసుగు ఉన్న కోటు, పెదవులపై వంకర నవ్వు.",
-  "Mundhu nunchi chusthe oka magaadu. Thalapai musugu unna kotu, pedhavulapai vankara navvu.", 2, [
+B("ఒకే చెక్క బొమ్మ. ముందు నుంచి చూస్తే ఒక మగాడు, తలపై ముసుగు ఉన్న కోటు, పెదవులపై వంకర నవ్వు.",
+  "Oke chekka bomma. Mundhu nunchi chusthe oka magaadu, thalapai musugu unna kotu, pedhavulapai vankara navvu.", 2, [
     P("Mephistopheles and Margaretta Salar Jung", "zoom_in"),
     S("a carved wooden figure of a gaunt man in a hooded cloak and heeled boots with a sly smile, on a dark "
       "pedestal, a mirror behind", "the devil's agent", "polished sycamore grain, the cloak's folds",
@@ -595,8 +595,8 @@ B("ఇప్పుడు ఆ గడియారం మనిషి దగ్గ�
     S("a dark clock hall with dozens of antique clocks ticking on the walls", "a daily show", "pendulums, gilded "
       "dials, glass domes", "wide shot, 24 mm lens", motion="pan_left"),
 ], search="Salar Jung Museum clocks")
-B("ప్రతి గంటకూ ముందు, క్లాక్ హాల్‌లో జనం గుంపులు గుంపులుగా వచ్చి చేరిపోతారు.",
-  "Prathi gantakoo mundhu, clock hall lo janam gumpulu gumpulugaa vachchi cheripothaaru.", 3, [
+B("ప్రతి గంటకూ ముందు, సాలార్ జంగ్ మ్యూజియం క్లాక్ హాల్‌లో జనం గుంపులు గుంపులుగా చేరిపోతారు.",
+  "Prathi gantaku mundhu, Salar Jung Museum clock halllo janam gumpulu gumpulugaa cheripothaaru.", 3, [
     S("a crowd of families gathering in front of a giant gilded clock, children lifted on shoulders",
       "waiting for the hour", "phones lowered, eyes up, a rope barrier", "wide shot from behind the crowd, 35 mm "
       "lens", P=VISITORS),
@@ -782,8 +782,8 @@ B("ఆయుధాల గ్యాలరీలో, టిప్పు సుల�
     S("an antique revolver engraved with a tiger-stripe pattern in a museum showcase", "the tiger's gun",
       "engraved steel, a carved grip, a brass label", "close-up, 85 mm lens"),
 ])
-B("టిప్పు అంటే గుర్తొచ్చింది... ఇక్కడ చాలా అందమైన రెండు దంతపు కుర్చీలు ఉన్నాయి.",
-  "Tippu ante gurthochchindhi... ikkada chaalaa andhamaina rendu dhanthapu kurchilu unnaayi.", 4, [
+B("టిప్పు సుల్తాన్‌వి అని చెప్పే రెండు దంతపు కుర్చీలు, సాలార్ జంగ్ మ్యూజియంలో ఉన్నాయి.",
+  "Tipu Sultanvi ani cheppe rendu dhanthapu kurchilu, Salar Jung Museumlo unnaayi.", 4, [
     P("Ivory chair Tipu Sultan Salar Jung Museum", "zoom_in"),
 ], search="Ivory chair Tipu Sultan")
 B("ఫ్రాన్స్ రాజు పదహారో లూయీ... టిప్పు సుల్తాన్‌కి ఇచ్చిన కానుక అని చెబుతారు.",
@@ -1289,6 +1289,8 @@ board["shorts"] = [
 
 out = Path(__file__).resolve().parents[1] / "boards" / "queue" / "salarjung.json"
 out.parent.mkdir(parents=True, exist_ok=True)
+if "nizam" in json.dumps(board, ensure_ascii=False).lower() or "నిజాం" in json.dumps(board, ensure_ascii=False):
+    raise SystemExit("This old builder still has content the owner removed; edit the queue JSON instead.")
 out.write_text(json.dumps(board, ensure_ascii=False, indent=1), encoding="utf-8")
 shots = [s for b in beats for s in b.get("shots", [])]
 vids = [s for s in shots if s.get("clip")]
