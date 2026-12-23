@@ -159,19 +159,20 @@ def cut(final: Path, r: dict, out: Path, work: Path, props: dict | None = None, 
     # apart in all Shorts until 2026-12-23
     esc = lambda x: str(x).replace("\\", "/").replace(":", "\\:")          # noqa: E731
     text = f"ass='{esc(ass)}':fontsdir='{esc((settings.ROOT / 'assets' / 'fonts').resolve())}'"
-    sound = ["-af", f"afade=t=in:st=0:d=0.2,afade=t=out:st={dur - 0.3:.2f}:d=0.3", "-c:v", "libx264", "-preset", "medium",
+    # no fade from black: the first frame is what stops the thumb (47% swiped away, 2026-12-23)
+    sound = ["-af", f"afade=t=in:st=0:d=0.05,afade=t=out:st={dur - 0.3:.2f}:d=0.3", "-c:v", "libx264", "-preset", "medium",
              "-crf", "20", "-r", "30", "-c:a", "aac", "-b:a", "160k"]
     if tall:
         subprocess.run([settings.binary("ffmpeg"), "-loglevel", "error", "-y", "-i", str(tall), "-ss", f"{r['start']:.2f}",
                         "-t", f"{dur:.2f}", "-i", str(final), "-filter_complex",
-                        f"[0:v]{text},fade=t=in:st=0:d=0.15,fade=t=out:st={dur - 0.3:.2f}:d=0.3,format=yuv420p[v]",
+                        f"[0:v]{text},fade=t=out:st={dur - 0.3:.2f}:d=0.3,format=yuv420p[v]",
                         "-map", "[v]", "-map", "1:a", "-t", f"{dur:.2f}", *sound, str(out)], check=True)
         return out
     vf = ("[0:v]split[a][b];"
           "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:4,eq=brightness=-0.12[bg];"
           # the picture 1.4x with a centre crop: it fills ~44% of the phone screen instead of a thin 16:9 strip
           "[b]scale=1512:-2,crop=1080:ih[fg];[bg][fg]overlay=0:(H-h)/2,"
-          f"{text},fade=t=in:st=0:d=0.25,fade=t=out:st={dur - 0.3:.2f}:d=0.3,format=yuv420p[v]")
+          f"{text},fade=t=out:st={dur - 0.3:.2f}:d=0.3,format=yuv420p[v]")
     subprocess.run([settings.binary("ffmpeg"), "-loglevel", "error", "-y", "-ss", f"{r['start']:.2f}", "-t", f"{dur:.2f}",
                     "-i", str(final), "-filter_complex", vf, "-map", "[v]", "-map", "0:a", *sound, str(out)], check=True)
     return out

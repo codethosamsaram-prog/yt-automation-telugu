@@ -6,6 +6,7 @@ and every fact must be proved with the PROOF RULES before it goes in a script.
 
 | Category | Idea | Why now (peg) | Telugu hook angle |
 |---|---|---|---|
+| space | **Next `space` script.** Voyager 1 is one light-day away (18 November 2026, first human-made object ever), and its Golden Record carries a greeting in Telugu | NASA/JPL news "Voyager 1 makes history reaching one light-day from Earth"; Telugu news clips on it got 70-100 times their channels' usual views (YouTube Studio Research, 23 Dec 2026) | 2,600 కోట్ల కిలోమీటర్ల దూరంలో మన తెలుగు మాట |
 | heroes | Colonel Santosh Babu and Galwan, June 2020 (Suryapet's son, Maha Vir Chakra) | anniversaries, China border news | మన సూర్యాపేట బిడ్డ, చేతులతో పోరాడిన రాత్రి |
 | heroes | Major Padmapani Acharya, Kargil 1999 (Hyderabad, Maha Vir Chakra) | Kargil Vijay Diwas 26 July; his family's public interviews | హైదరాబాద్ నుంచి టోలోలింగ్ దాకా |
 | heroes | Operation Vijay: Goa freed in 36 hours, 1961 | Goa Liberation Day, 19 December | 450 ఏళ్ల పాలన 36 గంటల్లో ముగిసింది |

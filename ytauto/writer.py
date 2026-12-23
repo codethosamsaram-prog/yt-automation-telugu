@@ -192,6 +192,12 @@ class Beat(BaseModel):
         return re.sub(r"\s+", " ", v).strip()
 
 
+# A Short is seen by strangers: 47% swiped ours away (YouTube Studio, 2026-12-23), and many were cut to open mid-story on
+# "this stone...", "the other two...", "now let's go back to..."
+VAGUE_START = re.compile(r"(?:ఈ|ఆ|ఆమె|ఆయన|అతను|వాళ్ళు|అది|ఇది|అదే|మిగతా|సరే|ఇప్పుడు|అప్పుడే|తర్వాత|ఆ తర్వాత|ఇక్కడే|రెండో|అందులో|అంటే)"
+                         r"(?=[\s,.])")
+
+
 class ShortSpec(BaseModel):
     from_beat: int = Field(alias="from", ge=0)
     to_beat: int = Field(alias="to", ge=0)
@@ -345,7 +351,8 @@ class Storyboard(BaseModel):
     shorts: list[ShortSpec] = Field(default_factory=list, max_length=4, description=(
         "4 Shorts cut from the finished video (owner 2026-12-16: Shorts-first growth, one goes public per day): "
         "{from, to (beat indexes, inclusive), title}. 35-50 s each, a self-contained mini-story that opens on its own "
-        "hook and ends on a cliffhanger the full video pays off. Missing ones are auto-cut around reveal beats."))
+        "hook and ends on a cliffhanger the full video pays off. Its FIRST line must make sense to a stranger: a named "
+        "person, a question or something happening, never 'this/that/then/the other two'. Missing ones are auto-cut around reveal beats."))
     comment: str = Field("", max_length=500, description=(
         "Optional: ONE Telugu question the channel posts under the video when it goes public (owner 2026-12-16), "
         "about this video's open mystery, so viewers answer in the comments."))
@@ -490,6 +497,11 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
         board["warnings"].append(f"{real}/{len(all_shots)} shots are real photos; aim for 40-50% real, rest AI scenes")
     if not any(b["callout"] for b in board["beats"]):
         board["warnings"].append("no callout cards: add 'callout' to the key stat/hook beats")
+    for k, sp in enumerate(board.get("shorts") or []):
+        first = board["beats"][sp["from"]]["narration"]
+        if VAGUE_START.match(first.strip()):
+            board["warnings"].append(f"shorts[{k}] opens on a line a stranger can't follow: \"{first[:60]}\"; start it a few "
+                                     "beats earlier or later, on a named person, a question or something happening")
     if len(board.get("shorts") or []) < 4:
         board["warnings"].append(f"{len(board.get('shorts') or [])} shorts: write 4 (the rest are auto-cut around reveals)")
     return board

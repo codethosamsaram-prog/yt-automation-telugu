@@ -155,6 +155,9 @@ categories get a lower `queue_order` than the others.
   (e.g. "గండికోట చరిత్ర, రహస్యం"). Our website's page is titled with it (`ytauto/site.py`,
   telugu-hidden-knowledge.vercel.app); only words the story really answers.
 - Every Short ends on an open question that the full video answers.
+- **Every Short's FIRST line must make sense to a stranger** (47% swiped ours away, YouTube Studio 2026-12-23): start `from`
+  on a named person, a question or something happening, never on "this/that/he/then/now back to..."; the writer warns.
+  A Short cannot use beats 0-3 (the channel logo sits there).
 - **The owner is anonymous:** no name, phone number, private e-mail, face, voice, city or personal account in scripts,
   descriptions, comments, logs or commit messages. Only the channel name and telugufiles07@gmail.com are public.
 - Never: view bots, sub-for-sub, comments or links on other channels.
