@@ -3,8 +3,8 @@
  "intro": {
   "enabled": true,
   "logo": "brand/emblem.jpg",
-  "note": "owner 2026-12-21: every video opens with the SAME channel intro: a 5.5 s beat-synced montage of the channel's topics (temples, space, legends, news, history, heroes...; motion/public/brand/intro, build.CHANNEL_MONTAGE, 28 cuts on build.GLIMPSE_GRID), a black drop, then the 3.2 s logo sting on the channel's own track. montage: 'video' brings back the per-video glimpse of its own clips",
-  "montage": "channel"
+  "note": "owner 2026-12-23 (more views): the story starts at once; after the hook (~13 s, build._hook_end) a 2.5 s logo sting plays, then the story goes on. montage: \"none\" = this; \"channel\" = the old 9 s opening with the topic montage; \"video\" = a glimpse of its own clips",
+  "montage": "none", "sting_frames": 75
  },
  "channel_name": "Deep Telugu Explained",
  "language": "te",

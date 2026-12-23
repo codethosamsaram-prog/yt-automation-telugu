@@ -1,0 +1,30 @@
+# Draws the new opening (hook, 2.5 s logo, story) and one full-screen Short from made-up scenes on a GitHub runner, so a
+# mistake shows here in minutes and not in the next real render. Runs by itself when the drawing code changes.
+name: shorts-check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["motion/src/**", "ytauto/shorts.py", "tools/shorts_check.py", ".github/workflows/shortscheck.yml"]
+permissions: { contents: read }
+concurrency: { group: shorts-check, cancel-in-progress: true }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { PYTHONIOENCODING: utf-8 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20", cache: npm, cache-dependency-path: motion/package-lock.json }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: |
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-extra > /dev/null) & a=$!
+          (cd motion && npm ci --no-audit --no-fund) & b=$!
+          pip install -q -r requirements.txt & c=$!
+          wait $a; wait $b; wait $c
+      - run: python -m tools.shorts_check
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: shorts-check, path: "shorts_check/*.*", retention-days: 7 }

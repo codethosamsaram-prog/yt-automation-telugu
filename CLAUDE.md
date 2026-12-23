@@ -134,6 +134,11 @@ and likes; one agent builds, another says the gaps and next steps". **Never ask 
 
 ## TOPIC MIX (owner 2026-12-01): not only temples
 
+**FOCUS for the next 30 videos (owner 2026-12-23, "more views and subscribers"):** about 8 of 10 new scripts from
+`mahabharata`, `temple` and `space` (ISRO first), alternating between them, so YouTube learns who the channel is for; the
+rest from the other categories. `museum` scripts wait at the end of the queue. New queue scripts in the three focus
+categories get a lower `queue_order` than the others.
+
 The owner said: "why only temples?" Rotate through these categories (table below). **Never two scripts in a row from the same
 category** (check the last 2 boards in `boards/` and `boards/queue/`, field `"category"`). Every board JSON gets a
 top-level `"category"`: one of the ids below. Phase A's 5 topic ideas must span at least 4 categories.
@@ -187,7 +192,9 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
    boards + the NEXT queued script, never deeper into the queue), never re-makes clips of a made video, and is never
    used for model tests or experiments (the Wan2.2 tests cost $0.22-0.40 a clip); test on GitHub CPU or Kaggle.
 3b. **Shorts-first growth** (owner 2026-12-16): write 4 `shorts` per board (missing ones are auto-cut around reveals);
-   after "Yes, publish" they go public one a day at 18:00 IST. Every board may set `"comment"`: one Telugu question
+   after "Yes, publish" they take the next free 8 AM / 1 PM / 6 PM / 9 PM IST slots (owner 2026-12-23). **Pick STORIES,
+   not explanations** (first public numbers, 2026-12-23: legends and mysteries 900-1,300 views, a "how the sundial works"
+   Short 98): a person, god or curse, something strange happens, and a twist or an open question at the end. Every board may set `"comment"`: one Telugu question
    the channel posts under the video (default question otherwise). Videos join their category playlist automatically.
 4. **Everything else = detailed AI images + real photos; MORE real photos (owner 2026-12-18): ~40% of all shots.** `ytauto/enhance.py` tops a board up to 40% with matching Commons photos at render time (2nd shots, or replacing a beat's 2nd AI still), but pick your own first: aim for ~40-50 real archive photos (look at the contact
    sheets and set `pick`), the rest AI stills.
@@ -362,11 +369,11 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   doesn't pay off the title/thumbnail:
   - 0:00-0:05 (beat 0): a visual pattern interrupt that shows the EXACT mystery on the thumbnail. Make it a hero clip
     (`"video": true` on its first shot). No greeting, no channel name, no logo in the beats themselves.
-  - **Before beat 0 (owner 2026-12-20 "show a glimpse of the video, then the intro, then the real video"):** the
-    renderer adds a 9 s opening automatically: a 5.5 s cold-open MONTAGE, the SAME channel intro in every video (owner 2026-12-21 "no glimpse of every video, one channel intro of our topics, space and news too": 28 cuts of the channel's topic pictures in motion/public/brand/intro, ARCHITECTURE / SPACE / LEGENDS / NEWS slams then every topic, accelerating from 0.5 s to 2-frame flashes on a 120 BPM grid, zoom punches, shake, RGB split; `build.CHANNEL_MONTAGE`, `GLIMPSE_GRID`; credited in every description from brand/intro/credits.json), a 0.27 s black drop, and a 3.2 s channel STING (the TeluguHidden Knowledge emblem
-    slams in on a BRAAM with a shockwave, sparks and a light sweep; `motion/src/components/Intro.tsx`), all on the
-    channel's own synthesised track (`motion/pipeline/intro_bgm.py` -> `public/brand/intro_bgm.wav`). Nothing to write for it; `"intro": false` on a
-    board turns it off. Every timestamp (chapters, Shorts cuts, QA) shifts with it (`motion_engine._scene_starts`).
+  - **The opening (owner 2026-12-23, "more views": the story starts at once):** no intro before beat 0. The first ~13 s
+    (beats 0-3) ARE the hook: open on the strangest moment, promise the answer, no greeting. Then the renderer plays a 2.5 s
+    channel logo by itself (`build._hook_end`: the hard cut or chapter card nearest 13 s) and the story goes on. Nothing to
+    write for it; `"intro": false` turns it off. The old 9 s topic montage is still there (config.json intro.montage
+    "channel"). Every timestamp (chapters, Shorts, QA) follows it (`motion_engine._scene_starts`).
     The times below count from beat 0.
   - 0:05-0:15: the specific curiosity promise ("ఆ గుడి ఎలా నిలబడిందో... ఈ వీడియో చివర్లో తెలుస్తుంది").
   - 0:15-0:25: credible PROOF on screen (a `document` scene with the verbatim source line, or a real archive `inset`),

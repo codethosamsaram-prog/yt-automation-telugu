@@ -123,6 +123,7 @@ export const DocumentaryProps = z.object({
   // then scene 0. Every scene plays `frames` later (Documentary wraps the timeline; motion_engine._scene_starts adds it)
   intro: z.object({
     frames: z.number().int().nonnegative(),
+    at: z.number().int().nonnegative().default(0),   // main-timeline frame where it plays (2026-12-23: after the hook)
     glimpseFrames: z.number().int().nonnegative(),
     logo: z.string(),
     glimpse: z.array(z.object({ src: z.string(), video: z.string().optional(), videoFrom: z.number().nonnegative().optional(),
@@ -131,6 +132,8 @@ export const DocumentaryProps = z.object({
     bgmSkip: z.number().int().nonnegative().optional(),   // no montage: start the track at its BRAAM
   }).optional(),
   scenes: z.array(Scene),
+  // ShortView only (ytauto/shorts.py): the part of the main timeline (no intro) drawn as a full-screen 9:16 Short
+  short: z.object({ from: z.number().int().nonnegative(), len: z.number().int().positive() }).optional(),
 });
 
 export type SceneT = z.infer<typeof Scene>;

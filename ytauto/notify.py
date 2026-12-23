@@ -36,7 +36,7 @@ def recorder_link(day: str) -> str:
 
 
 def publish_link(video_id: str, shorts: list[str] | None = None, comment: str = "") -> str:
-    """The "Yes, publish" link. With shorts: they go public one a day after it (18:00 IST, day 1, 2, ...);
+    """The "Yes, publish" link. With shorts: they take the next free 8 AM / 1 PM / 6 PM / 9 PM IST slots;
     with comment: the channel posts it under the video once it is public (owner 2026-12-16)."""
     if not shorts and not comment:
         return f"{_base()}/api/publish?v={video_id}&s={sign('pub:' + video_id)}"
@@ -140,13 +140,16 @@ def review() -> None:
          f"<p>Uploaded as <b>private</b>. Watch it first (you're signed in to YouTube on your phone):</p>"
          f"<p>{_button(f'https://youtu.be/{vid}', '▶ Watch the video', '#3E63DD')}</p>"
          f"<p>Happy with it? One tap makes it public"
-         + (f", then its {len(shorts)} Shorts go public <b>one a day</b> at 6 PM" if shorts else "")
+         + (f", then its {len(shorts)} Shorts go public by themselves at the next free times (<b>8 AM, 1 PM, 6 PM, 9 PM</b>)" if shorts else "")
          + (", and the channel posts a question comment under it (pin it in YouTube Studio)" if entry.get("comment") else "")
          + f":</p><p>{_button(publish_link(vid, [s['video_id'] for s in shorts], entry.get('comment', '')), '✅ Yes, publish')}</p>"
          + "".join(f"<hr><p><b>Short {n}:</b> {html.escape(sh.get('title', ''))}</p>"
-                   f"<p>{_button(sh['url'], '▶ Watch', '#3E63DD')} {_button(publish_link(sh['video_id']), 'Publish now')} "
+                   f"<p>{_button(sh['url'], '▶ Watch', '#3E63DD')} "
                    f"{_button(studio_link(sh['video_id']), '🔗 Connect to full video', '#6E56CF')}</p>"
                    for n, sh in enumerate(shorts, 1))
+         + ("<p style='color:#666;font-size:14px'>⏰ No need to publish Shorts one by one: spread out, each gets its own "
+            "push. If you make the video public in YouTube Studio, still tap “Yes, publish” once to schedule them.</p>"
+            if shorts else "")
          # owner 2026-12-23: YouTube has no API for a Short's "Related video", so he sets it in Studio
          + (f"<p style='color:#666;font-size:14px'>🔗 <b>Connect each Short</b> (on a computer, after the full video is "
             f"public): open it, Show more → <b>Related video</b> → pick <b>{html.escape(entry.get('title', ''))}</b> → Save.</p>"

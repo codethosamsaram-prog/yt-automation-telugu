@@ -210,6 +210,31 @@ def _graded(path: str, base: Path) -> str:
 GLIMPSE_GRID = [15, 15, 15, 15, 8, 7, 8, 7, 8, 7, 8, 7, 4, 4, 4, 3, 4, 4, 4, 3, 2, 2, 2, 2, 2, 2, 2, 2]
 GLIMPSE_DROP = 8
 STING_FRAMES = 96
+HOOK_S = (8.0, 13.0, 20.0)   # the logo comes after the hook: earliest, ideal, latest second (owner 2026-12-23)
+
+
+def _hook_end(scenes: list[dict]) -> int:
+    """Main-timeline frame where the hook ends and the short logo plays: the scene start nearest 13 s (a chapter card
+    in the window wins). Only scenes that already open on a hard cut (their word and shot times are built for it) or
+    voiceless chapter cards. 0 = no fitting scene: the logo opens the video."""
+    lo, ideal, hi = (x * FPS for x in HOOK_S)
+    clock, best = 0, None
+    for i, s in enumerate(scenes):
+        ok = s.get("transitionIn", "whip") == "cut" or (s.get("type") == "chapter" and not s.get("voice"))
+        if i and ok and lo <= clock <= hi and not s.get("reveal"):   # a reveal's riser must not be split by the logo
+            rank = (s.get("type") != "chapter", abs(clock - ideal))
+            if best is None or rank < best[0]:
+                best = (rank, i, clock)
+        clock += s["durationInFrames"]
+        if i + 1 < len(scenes) and scenes[i + 1].get("transitionIn", "whip") != "cut":
+            clock -= T
+    if not best:
+        return 0
+    _, i, clock = best
+    if scenes[i].get("transitionIn", "whip") != "cut":
+        clock += T
+        scenes[i]["transitionIn"] = "cut"
+    return clock
 
 
 def _glimpse(scenes: list[dict], n: int) -> list[dict]:
@@ -284,12 +309,14 @@ def _intro(scenes: list[dict], script: dict) -> dict | None:
         return None
     k = FPS / 30
     grid = [max(1, round(f * k)) for f in GLIMPSE_GRID]
-    glimpse = _channel_montage(len(grid)) if cfg.get("montage", "channel") == "channel" else _glimpse(scenes, len(grid))
+    mode = cfg.get("montage", "none")
+    glimpse = _channel_montage(len(grid)) if mode == "channel" else _glimpse(scenes, len(grid)) if mode == "video" else []
     for g, f in zip(glimpse, grid):
         g["len"] = f
     gl = sum(grid) + round(GLIMPSE_DROP * k) if glimpse else 0
     bgm = PUBLIC / "brand/intro_bgm.wav"
-    return {"frames": gl + round(STING_FRAMES * k), "glimpseFrames": gl, "logo": logo.relative_to(PUBLIC).as_posix(),
+    sting = STING_FRAMES if glimpse else int(cfg.get("sting_frames", 75))
+    return {"frames": gl + round(sting * k), "glimpseFrames": gl, "at": 0 if glimpse else _hook_end(scenes), "logo": logo.relative_to(PUBLIC).as_posix(),
             "glimpse": glimpse, **({"bgm": "brand/intro_bgm.wav"} if bgm.exists() else {}),
             "bgmSkip": 0 if glimpse else round((sum(GLIMPSE_GRID) + GLIMPSE_DROP) * k)}
 

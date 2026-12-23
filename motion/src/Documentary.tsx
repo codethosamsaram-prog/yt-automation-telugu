@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Audio, Img, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, Img, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
 import { DocumentaryPropsT, SceneT } from "./schema";
 import { introFrames, mainFrames, sceneStarts, sfxCues, transitionOf } from "./timeline";
@@ -18,6 +18,9 @@ const SceneView: React.FC<{ scene: SceneT; index: number; captions: boolean; rom
   const d = scene.durationInFrames;
   const frame = useCurrentFrame();
   const still = scene.type !== "story" && scene.type !== "photo";
+  const { width, height } = useVideoConfig();
+  const tall = height > width;   // a Short: cards drawn for 1920 px are scaled to fit, story pictures fill the screen
+  const fit = !tall ? 1 : scene.type === "checklist" ? 0.68 : scene.type === "chapter" ? 0.62 : scene.type === "document" ? 1.35 : 1;
   const k = interpolate(frame, [0, Math.max(1, d)], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const push = 1 + 0.06 * scene.energy * k;
   const dx = (index % 2 ? -1 : 1) * 18 * k, dy = -10 * k;
@@ -38,11 +41,19 @@ const SceneView: React.FC<{ scene: SceneT; index: number; captions: boolean; rom
         )}
         {scene.type === "story" && scene.shots && <Story shots={scene.shots} duration={d} />}
         {scene.type === "photo" && scene.photo && <ParallaxPhoto photo={scene.photo} duration={d} />}
-        {scene.type === "document" && scene.document && <DocumentHighlight doc={scene.document} duration={d} />}
+        {scene.type === "document" && scene.document && (
+          <AbsoluteFill style={{ transform: fit !== 1 ? `scale(${fit})` : undefined }}><DocumentHighlight doc={scene.document} duration={d} /></AbsoluteFill>
+        )}
         {scene.type === "map" && scene.map && <RouteMap map={scene.map} duration={d} />}
         {scene.type === "split" && scene.split && <SplitCompare split={scene.split} duration={d} />}
-        {scene.type === "checklist" && scene.checklist && <Checklist list={scene.checklist} />}
-        {scene.type === "chapter" && scene.chapter && <ChapterCard chapter={scene.chapter} duration={d} />}
+        {scene.type === "checklist" && scene.checklist && (
+          /* laid out 1500 px wide, then scaled: the card is wider than a phone screen */
+          <div style={{ position: "absolute", top: 0, height: "100%", width: tall ? 1560 : "100%", left: tall ? (width - 1560) / 2 : 0,
+            transform: fit !== 1 ? `scale(${fit})` : undefined }}><Checklist list={scene.checklist} /></div>
+        )}
+        {scene.type === "chapter" && scene.chapter && (
+          <AbsoluteFill style={{ transform: fit !== 1 ? `scale(${fit})` : undefined }}><ChapterCard chapter={scene.chapter} duration={d} /></AbsoluteFill>
+        )}
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(0,0,0,0.55) 100%)" }} />
       {scene.badge && scene.type !== "story" && scene.type !== "photo" && <AnchorBadge text={scene.badge} duration={d} />}
@@ -70,6 +81,33 @@ const ambienceRuns = (props: DocumentaryPropsT, starts: number[]) => {
   });
   return runs;
 };
+
+/** All scenes with their transitions, no sound. */
+const Scenes: React.FC<{ p: DocumentaryPropsT; captions: boolean; roman: boolean }> = ({ p, captions, roman }) => (
+  <TransitionSeries>
+    {p.scenes.map((s, i) => {
+      const tr = transitionOf(s, i, p.transitionFrames);
+      return (
+        <React.Fragment key={s.id}>
+          {tr > 0 && <TransitionSeries.Transition presentation={presentationFor(s.transitionIn)} timing={linearTiming({ durationInFrames: tr })} />}
+          <TransitionSeries.Sequence durationInFrames={s.durationInFrames}>
+            <SceneView scene={s} index={i} captions={captions} roman={roman} />
+          </TransitionSeries.Sequence>
+        </React.Fragment>
+      );
+    })}
+  </TransitionSeries>
+);
+
+/** A full-screen 9:16 Short (owner 2026-12-23): the same scenes drawn natively at 1080x1920, silent and without text;
+ *  ytauto/shorts.py adds the hook, the captions and the finished video's own sound. */
+export const ShortView: React.FC<DocumentaryPropsT> = (props) => (
+  <AbsoluteFill style={{ background: "#000" }}>
+    <Sequence from={-(props.short?.from ?? 0)}>
+      <Scenes p={props} captions={false} roman={false} />
+    </Sequence>
+  </AbsoluteFill>
+);
 
 export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
   const starts = sceneStarts(props);
@@ -113,27 +151,10 @@ export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
     }
     return m;
   };
-  return (
-    <AbsoluteFill style={{ background: "#000" }}>
-      {props.intro && I > 0 && (
-        <Sequence durationInFrames={I}>
-          <Intro intro={props.intro} />
-        </Sequence>
-      )}
-      <Sequence from={I}>
-      <TransitionSeries>
-        {props.scenes.map((s, i) => {
-          const tr = transitionOf(s, i, T);
-          return (
-            <React.Fragment key={s.id}>
-              {tr > 0 && <TransitionSeries.Transition presentation={presentationFor(s.transitionIn)} timing={linearTiming({ durationInFrames: tr })} />}
-              <TransitionSeries.Sequence durationInFrames={s.durationInFrames}>
-                <SceneView scene={s} index={i} captions={props.captions} roman={props.romanCaptions} />
-              </TransitionSeries.Sequence>
-            </React.Fragment>
-          );
-        })}
-      </TransitionSeries>
+  const at = I > 0 ? props.intro?.at ?? 0 : 0;   // the story's first seconds play before the logo (owner 2026-12-23)
+  const body = (
+    <>
+      <Scenes p={props} captions={props.captions} roman={props.romanCaptions} />
 
       {/* narration: each scene's voice starts once its transition has landed */}
       {props.scenes.map((s, i) =>
@@ -186,6 +207,22 @@ export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
           <Audio src={staticFile(`sfx/${c.sfx}.wav`)} volume={props.sfxVolume * c.volume} />
         </Sequence>
       ))}
+    </>
+  );
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      {at > 0 && <Sequence durationInFrames={at}>{body}</Sequence>}
+      {props.intro && I > 0 && (
+        <Sequence from={at} durationInFrames={I}>
+          <Intro intro={props.intro} />
+        </Sequence>
+      )}
+      {/* the rest of the same timeline, continuing at frame `at`. The inner from={0} keeps Remotion's volume(f) of a
+          bare <Audio> on timeline frames (it adds the parent's negative offset otherwise) */}
+      <Sequence from={at + I}>
+        <Sequence from={-at}>
+          <Sequence from={0}>{body}</Sequence>
+        </Sequence>
       </Sequence>
     </AbsoluteFill>
   );

@@ -1,6 +1,8 @@
 """Shorts from the finished long video (owner-approved 2026-11-28): the storyboard's "shorts" ranges
 [{"from": beat, "to": beat, "title": ...}] are cut out of output/final_video.mp4 and re-framed to 9:16:
-blurred full-bleed background, the 16:9 picture in the middle, the Short's Telugu hook title on top. No re-render.
+drawn again full-screen (owner 2026-12-23): Remotion's ShortView renders the same scenes natively at 1080x1920, each
+picture centred on its subject, then ffmpeg adds the Telugu hook, the captions and the finished video's own sound.
+If that render fails, the old cut (16:9 picture over a blurred background) is used, so a Short is never lost.
 
     python -m ytauto.shorts output/storyboard.built.json      # after a render: writes output/short_1.mp4, short_2.mp4
 
@@ -12,6 +14,7 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -21,7 +24,8 @@ from . import settings
 MAX_S = 59.0  # stay a classic Short (< 60 s) everywhere
 
 
-WANT = 4   # owner 2026-12-16: 4 Shorts per video, released one a day (YouTube quota: 5 uploads/day incl. the long one)
+WANT = 4   # 4 Shorts per video (YouTube quota: 5 uploads/day incl. the long one); the publish button spreads them over
+# the next free 8 AM / 1 PM / 6 PM / 9 PM slots (owner 2026-12-23, web/api/publish.js)
 
 
 def _auto(board: dict) -> list[dict]:
@@ -49,6 +53,8 @@ def ranges(board: dict, props: dict) -> list[dict]:
     from .motion_engine import _scene_starts
     starts, fps, T = _scene_starts(props), props["fps"], props["transitionFrames"]
     out = []
+    logo = props.get("intro") or {}
+    l0, l1 = int(logo.get("at") or 0) / fps, (int(logo.get("at") or 0) + int(logo.get("frames") or 0)) / fps
     specs = list(board.get("shorts") or [])[:WANT]
     specs += _auto(board) if len(specs) < WANT else []
     for k, sp in enumerate(specs):
@@ -57,6 +63,8 @@ def ranges(board: dict, props: dict) -> list[dict]:
             continue
         a = (starts[idx[0]] + (T if idx[0] else 0)) / fps          # after the incoming transition
         b = (starts[idx[-1]] + props["scenes"][idx[-1]]["durationInFrames"] - T) / fps
+        if a < l1 and b > l0:                                      # never the channel logo inside a Short
+            a = l1
         b = min(b, a + MAX_S)
         if b - a >= 15:
             out.append({"n": k + 1, "start": round(a, 2), "end": round(b, 2), "title": sp["title"]})
@@ -124,23 +132,45 @@ def _t(x: float) -> str:
     return f"{int(x // 3600)}:{int(x // 60 % 60):02d}:{x % 60:05.2f}"
 
 
-def cut(final: Path, r: dict, out: Path, work: Path, props: dict | None = None) -> Path:
+def _vertical(r: dict, work: Path, props: dict) -> Path:
+    """The Short's picture drawn natively at 1080x1920 (motion/src/Documentary.tsx ShortView), silent, no text."""
+    fps, logo = props["fps"], props.get("intro") or {}
+    f0, at, n = round(r["start"] * fps), int(logo.get("at") or 0), int(logo.get("frames") or 0)
+    f0 -= n if f0 >= at + n else 0                                 # file time -> the story's own timeline
+    pj = work / f"short_{r['n']}.props.json"
+    pj.write_text(json.dumps({**props, "short": {"from": f0, "len": round((r["end"] - r["start"]) * fps)}},
+                             ensure_ascii=False), encoding="utf-8")
+    out = work / f"short_{r['n']}.tall.mp4"
+    npx = shutil.which("npx") or shutil.which("npx.cmd")
+    subprocess.run([npx, "remotion", "render", "src/index.ts", "ShortView", str(out.resolve()), f"--props={pj.resolve()}",
+                    "--concurrency=50%", "--crf=18", "--muted", "--log=warn"], cwd=settings.ROOT / "motion", check=True,
+                   timeout=1500)
+    return out
+
+
+def cut(final: Path, r: dict, out: Path, work: Path, props: dict | None = None, tall: Path | None = None) -> Path:
     ass = work / f"short_{r['n']}.ass"
     dur = r["end"] - r["start"]
     # captions stop where the end card starts (last 3 s)
     caps = _captions([w for w in words_in(props, r["start"], r["end"]) if w[1] <= dur - 3.0]) if props else []
     _ass(r["title"], ass, dur, caps)
     sub = str(ass).replace("\\", "/").replace(":", "\\:")
+    sound = ["-af", f"afade=t=in:st=0:d=0.2,afade=t=out:st={dur - 0.3:.2f}:d=0.3", "-c:v", "libx264", "-preset", "medium",
+             "-crf", "20", "-r", "30", "-c:a", "aac", "-b:a", "160k"]
+    if tall:
+        shade = "drawbox=x=0:y=200:w=iw:h=330:color=black@0.32:t=fill,"      # the hook stays readable on bright pictures
+        subprocess.run([settings.binary("ffmpeg"), "-loglevel", "error", "-y", "-i", str(tall), "-ss", f"{r['start']:.2f}",
+                        "-t", f"{dur:.2f}", "-i", str(final), "-filter_complex",
+                        f"[0:v]{shade}subtitles='{sub}',fade=t=in:st=0:d=0.15,fade=t=out:st={dur - 0.3:.2f}:d=0.3,format=yuv420p[v]",
+                        "-map", "[v]", "-map", "1:a", "-t", f"{dur:.2f}", *sound, str(out)], check=True)
+        return out
     vf = ("[0:v]split[a][b];"
           "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:4,eq=brightness=-0.12[bg];"
           # the picture 1.4x with a centre crop: it fills ~44% of the phone screen instead of a thin 16:9 strip
           "[b]scale=1512:-2,crop=1080:ih[fg];[bg][fg]overlay=0:(H-h)/2,"
           f"subtitles='{sub}',fade=t=in:st=0:d=0.25,fade=t=out:st={dur - 0.3:.2f}:d=0.3,format=yuv420p[v]")
     subprocess.run([settings.binary("ffmpeg"), "-loglevel", "error", "-y", "-ss", f"{r['start']:.2f}", "-t", f"{dur:.2f}",
-                    "-i", str(final), "-filter_complex", vf, "-map", "[v]", "-map", "0:a",
-                    "-af", f"afade=t=in:st=0:d=0.2,afade=t=out:st={dur - 0.3:.2f}:d=0.3",
-                    "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-r", "30", "-c:a", "aac", "-b:a", "160k",
-                    str(out)], check=True)
+                    "-i", str(final), "-filter_complex", vf, "-map", "[v]", "-map", "0:a", *sound, str(out)], check=True)
     return out
 
 
@@ -149,9 +179,15 @@ def make(board: dict, props: dict, final: Path, work: Path) -> list[dict]:
     for r in ranges(board, props):
         out = settings.OUTPUT / f"short_{r['n']}.mp4"
         try:
-            cut(final, r, out, work, props)
+            tall = None
+            try:
+                tall = _vertical(r, work, props)
+            except Exception as exc:  # noqa: BLE001 - old layout instead
+                print(f"[shorts] short_{r['n']}: full-screen render failed ({str(exc)[:200]}), using the old layout")
+            cut(final, r, out, work, props, tall)
             made.append({**r, "file": str(out)})
-            print(f"[shorts] short_{r['n']}: {r['end'] - r['start']:.1f}s from {r['start']:.1f}s")
+            print(f"[shorts] short_{r['n']}: {r['end'] - r['start']:.1f}s from {r['start']:.1f}s, "
+                  f"{'full screen' if tall else 'old layout'}")
         except subprocess.CalledProcessError as exc:  # a Short is a bonus: never fail the long video
             print(f"[shorts] short_{r['n']} failed: {exc}")
     return made

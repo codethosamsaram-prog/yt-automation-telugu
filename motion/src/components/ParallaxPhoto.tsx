@@ -23,6 +23,11 @@ export const ParallaxPhoto: React.FC<{ photo: P; duration: number }> = ({ photo,
   });
   const weave = useGateWeave(photo.era === "archival");
   const planes = photo.planes?.length ? photo.planes : [photo.src];
+  // a full-screen Short shows a 9:16 window of the 16:9 picture: centre it on the subject (saliency.py)
+  const tall = height > width && photo.frame === "full";
+  const wide = height * (16 / 9);
+  const objectPosition = tall
+    ? `${(100 * Math.min(1, Math.max(0, ((photo.focus?.[0] ?? 0.5) * wide - width / 2) / (wide - width)))).toFixed(1)}% 50%` : undefined;
 
   const camera = (depth: number) => {
     const push = photo.motion === "push_in" ? p : photo.motion === "pull_out" ? 1 - p : 0.5;
@@ -41,7 +46,7 @@ export const ParallaxPhoto: React.FC<{ photo: P; duration: number }> = ({ photo,
     <AbsoluteFill style={{ transform: `${weave} scale(${1.03 + 0.05 * p})` }}>
       <OffthreadVideo src={staticFile(photo.video)} muted playbackRate={rate}
         trimBefore={photo.videoFrom ? Math.round(photo.videoFrom * fps) : undefined}
-        style={{ width: "100%", height: "100%", objectFit: "cover", filter: photo.look }} />
+        style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition, filter: photo.look }} />
       {photo.era === "archival" && (
         <AbsoluteFill style={{ filter: "none", background: "rgba(80,60,30,0.18)", mixBlendMode: "multiply" }} />
       )}
@@ -52,8 +57,8 @@ export const ParallaxPhoto: React.FC<{ photo: P; duration: number }> = ({ photo,
         <AbsoluteFill key={src} style={{ transform: camera(planes.length === 1 ? 1 : DEPTH[i]),
           // push-in / pull-out scale around the subject (saliency.py), not the frame centre (Niklaus et al. 2019)
           transformOrigin: photo.focus && !photo.motion.startsWith("pan")
-            ? `${photo.focus[0] * 100}% ${photo.focus[1] * 100}%` : "50% 50%" }}>
-          <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+            ? `${tall ? 50 : photo.focus[0] * 100}% ${photo.focus[1] * 100}%` : "50% 50%" }}>
+          <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition }} />
         </AbsoluteFill>
       ))}
       {photo.era === "archival" && (

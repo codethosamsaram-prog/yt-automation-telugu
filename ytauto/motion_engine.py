@@ -445,10 +445,12 @@ def _scene_starts(props: dict) -> list[int]:
     plus the intro (glimpse + channel sting, owner 2026-12-20), which Documentary plays before scene 0. Chapters,
     Shorts cuts, QA frames and the voice stem all come from here, so they all shift with the intro."""
     intro = int((props.get("intro") or {}).get("frames") or 0)
+    at = int((props.get("intro") or {}).get("at") or 0)      # 2026-12-23: the hook plays first, then the logo
     starts, clock, T = [], 0, props["transitionFrames"]
     for i, s in enumerate(props["scenes"]):
         clock -= 0 if i == 0 or s.get("transitionIn") == "cut" else T
-        starts.append(intro + max(0, clock))
+        m = max(0, clock)
+        starts.append(m + (intro if m >= at else 0))
         clock += s["durationInFrames"]
     return starts
 
@@ -529,7 +531,7 @@ def credits_for_publish(info: dict) -> list[dict]:
     out = [{"provider": c["provider"], "ai": False, "file": c["title"], "license": c["license"], "author": c["author"],
             "source": c["source_url"]} for c in info["credits"] if c["provider"] != "text"]
     intro = []
-    if (info.get("props") or {}).get("intro"):    # the channel intro's pictures (motion/public/brand/intro)
+    if ((info.get("props") or {}).get("intro") or {}).get("glimpse"):    # the channel intro's pictures (motion/public/brand/intro)
         cj = MOTION / "public/brand/intro/credits.json"
         if cj.exists():
             intro = [{k: c[k] for k in ("provider", "file", "author", "license", "source")} | {"ai": False}

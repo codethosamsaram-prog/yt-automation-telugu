@@ -64,8 +64,10 @@ export const InsetCard: React.FC<{ src: string; label?: string; mono?: boolean; 
   const s = spring({ frame: frame - at, fps, config: POP });
   const out = interpolate(frame, [duration - 8, duration], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const drift = interpolate(frame, [at, duration], [1, 1.06], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const { width, height } = useVideoConfig();
+  const tall = height > width;
   return (
-    <div style={{ position: "absolute", right: 96, top: 170, width: 660, opacity: Math.min(s, out),
+    <div style={{ position: "absolute", right: tall ? 190 : 96, top: tall ? 600 : 170, width: tall ? 700 : 660, opacity: Math.min(s, out),
       transform: `rotate(${2.2 - s}deg) scale(${0.6 + 0.4 * s})`, transformOrigin: "80% 20%" }}>
       <div style={{ background: "#F4EFE3", padding: 14, paddingBottom: label ? 10 : 14,
         boxShadow: "0 30px 70px rgba(0,0,0,0.7), 0 0 0 1px rgba(0,0,0,0.3)" }}>
@@ -86,6 +88,8 @@ export const InsetCard: React.FC<{ src: string; label?: string; mono?: boolean; 
 /** One narration beat told with 1-3 AI shots: each shot gets its own parallax move and overlays. */
 export const Story: React.FC<{ shots: ShotT[]; duration: number }> = ({ shots, duration }) => {
   const frame = useCurrentFrame();
+  const { width, height } = useVideoConfig();
+  const tall = height > width;   // a Short: only the picture and the evidence photo; the hook + captions come later
   return (
     <AbsoluteFill>
       {shots.map((sh, k) => {
@@ -107,9 +111,9 @@ export const Story: React.FC<{ shots: ShotT[]; duration: number }> = ({ shots, d
               )}
               <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.35) 0%, transparent 28%, transparent 70%, rgba(0,0,0,0.35) 100%)" }} />
               {sh.inset && <InsetCard src={sh.inset.src} mono={sh.inset.mono} duration={len} />  /* owner: no captions on real photos */}
-              {sh.label && <KeywordLabel text={sh.label} sub={sh.labelSub} duration={len - (sh.labelAt ?? 6) + 6} at={sh.labelAt} />}
+              {sh.label && !tall && <KeywordLabel text={sh.label} sub={sh.labelSub} duration={len - (sh.labelAt ?? 6) + 6} at={sh.labelAt} />}
               {sh.ai && !sh.punch && <RepTag />}
-              {sh.quote && <QuoteCard text={sh.quote} duration={len} />}
+              {sh.quote && !tall && <QuoteCard text={sh.quote} duration={len} />}
             </AbsoluteFill>
           </Sequence>
         );

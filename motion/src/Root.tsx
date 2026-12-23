@@ -1,6 +1,6 @@
 import React from "react";
 import { Composition } from "remotion";
-import { Documentary } from "./Documentary";
+import { Documentary, ShortView } from "./Documentary";
 import { DocumentaryProps, DocumentaryPropsT } from "./schema";
 import { totalFrames } from "./timeline";
 
@@ -10,6 +10,21 @@ const empty: DocumentaryPropsT = {
 
 /** Always rendered with --props=<file> (pipeline/build.py writes it); duration comes from the scenes. */
 export const Root: React.FC = () => (
+  <>
+    <Composition
+      id="ShortView"
+      component={ShortView}
+      schema={DocumentaryProps}
+      defaultProps={empty}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={60}
+      calculateMetadata={({ props: raw }) => {
+        const props = DocumentaryProps.parse(raw);
+        return { props, durationInFrames: Math.max(1, props.short?.len ?? 1), fps: props.fps };
+      }}
+    />
   <Composition
     id="Documentary"
     component={Documentary}
@@ -26,4 +41,5 @@ export const Root: React.FC = () => (
       return { props, durationInFrames: Math.max(1, totalFrames(props)), fps: props.fps };
     }}
   />
+  </>
 );
