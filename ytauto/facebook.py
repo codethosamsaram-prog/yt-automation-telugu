@@ -1,0 +1,146 @@
+"""Facebook Reels: our own Shorts for people who are not on YouTube (outside-YouTube research, 2026-12-23).
+
+Facebook recommends Reels to people who do not follow a Page, so this is the free place with the most new viewers.
+Nothing happens until the owner has made a Page and saved the secrets FB_PAGE_ID + FB_PAGE_TOKEN:
+
+    python -m ytauto.facebook setup     # the owner runs this once: asks for the keys, saves them on GitHub, prints none
+    python -m ytauto.facebook post      # promote.yml, every hour: at most one Reel per run
+    python -m ytauto.facebook check     # is the key fine, which Page is it?
+
+Only Shorts that are already PUBLIC on YouTube (the owner's "Yes, publish" stays the gate), only from renders since
+2026-12-24 (artifact "shorts-<run>"; older Shorts had broken Telugu letters), 4 a day at most, 3 hours apart, 08-22 IST.
+Every Reel carries Facebook's own "made with AI" mark.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import subprocess
+import sys
+import tempfile
+from datetime import datetime, timedelta
+from pathlib import Path
+
+from . import settings
+
+API = "https://graph.facebook.com/v27.0"
+STATE = settings.ROOT / "data" / "facebook.json"
+REPO = os.getenv("GITHUB_REPOSITORY", "codethosamsaram-prog/yt-automation-telugu")
+PER_DAY, GAP_H, HOURS = 4, 3, range(8, 22)
+
+
+def text(title: str, full_url: str) -> str:
+    te = title.replace("#Shorts", "").split("|")[0].strip()
+    en = title.replace("#Shorts", "").split("|")[1].strip() if "|" in title else ""
+    return f"{te}\n{en}\n\nపూర్తి కథ YouTube లో, ఛానెల్: TeluguHiddenKnowledge\n{full_url}\n\n#Telugu #TeluguStories #TeluguFacts".replace("\n\n\n", "\n\n")
+
+
+def pick(files: list[dict], public: set[str], state: dict, now: datetime) -> dict | None:
+    """The next Short to post, or None. `files` = every Short with a stored file, newest render first."""
+    posted = state.get("posted", {})
+    times = [datetime.fromisoformat(p["at"]) for p in posted.values()]
+    if now.hour not in HOURS or sum(t.date() == now.date() for t in times) >= PER_DAY:
+        return None
+    if times and now - max(times) < timedelta(hours=GAP_H):
+        return None
+    return next((f for f in files if f["video_id"] in public and f["video_id"] not in posted), None)
+
+
+def _gh(*args: str) -> str:
+    return subprocess.run(["gh", *args], check=True, capture_output=True, text=True, encoding="utf-8").stdout
+
+
+def _files(limit: int = 12) -> list[dict]:
+    """Shorts files kept by render.yml. The list (shorts.json) sits in its own tiny artifact, so nothing big is loaded."""
+    arts = json.loads(_gh("api", f"repos/{REPO}/actions/artifacts?per_page=100"))["artifacts"]
+    lists = [a for a in arts if a["name"].startswith("shortslist-") and not a["expired"]][:limit]
+    out = []
+    for a in lists:
+        with tempfile.TemporaryDirectory() as d:
+            _gh("run", "download", str(a["workflow_run"]["id"]), "-R", REPO, "-n", a["name"], "-D", d)
+            for s in json.loads((Path(d) / "shorts.json").read_text(encoding="utf-8")):
+                out.append({**s, "run": a["workflow_run"]["id"], "artifact": a["name"].replace("shortslist-", "shorts-")})
+    return out
+
+
+def _call(method: str, url: str, **kw) -> dict:
+    import requests
+    r = requests.request(method, url, timeout=180, **kw)
+    d = r.json() if r.content else {}
+    if r.status_code >= 400 or "error" in d:
+        e = d.get("error", {})
+        raise RuntimeError(f"Facebook said {r.status_code}: {e.get('message', '')[:200]} (code {e.get('code')})")
+    return d
+
+
+def upload(path: Path, page: str, token: str, title: str, desc: str, before_publish=lambda reel: None) -> str:
+    """The three steps of the Reels API: start, send the file, publish. Returns the Reel's id."""
+    head = {"Authorization": f"OAuth {token}"}
+    vid = _call("POST", f"{API}/{page}/video_reels", headers=head, json={"upload_phase": "start"})["video_id"]
+    data = path.read_bytes()
+    _call("POST", f"https://rupload.facebook.com/video-upload/v27.0/{vid}", data=data,
+          headers={**head, "offset": "0", "file_size": str(len(data)), "Content-Type": "application/octet-stream"})
+    before_publish(vid)
+    _call("POST", f"{API}/{page}/video_reels", headers=head, data={
+        "video_id": vid, "upload_phase": "finish", "video_state": "PUBLISHED", "title": title[:90], "description": desc,
+        "is_ai_generated": "true"})
+    return vid
+
+
+def post() -> int:
+    page, token = os.getenv("FB_PAGE_ID", "").strip(), os.getenv("FB_PAGE_TOKEN", "").strip()
+    if not page or not token:
+        print("[facebook] no Page key yet: nothing to do")
+        return 0
+    state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+    promo = json.loads((settings.ROOT / "data" / "promote.json").read_text(encoding="utf-8"))
+    now = datetime.now(settings.TZ)
+    s = pick(_files(), set(promo.get("public_shorts") or []), state, now)
+    if not s:
+        print("[facebook] nothing to post now")
+        return 0
+
+    def note(reel: str) -> None:   # saved BEFORE publishing: a lost answer must never post the same Reel twice
+        state.setdefault("posted", {})[s["video_id"]] = {"reel": reel, "at": now.isoformat(timespec="minutes")}
+        STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    with tempfile.TemporaryDirectory() as d:
+        _gh("run", "download", str(s["run"]), "-R", REPO, "-n", s["artifact"], "-D", d)
+        reel = upload(Path(d) / s["file"], page, token, s["title"].split("|")[0].strip(), text(s["title"], s["full_url"]), note)
+    print(f"[facebook] Reel {reel} posted ({s['title'][:50]})")
+    return 0
+
+
+def check(page: str = "", token: str = "") -> int:
+    page, token = page or os.getenv("FB_PAGE_ID", ""), token or os.getenv("FB_PAGE_TOKEN", "")
+    d = _call("GET", f"{API}/{page}", params={"fields": "name,followers_count"}, headers={"Authorization": f"OAuth {token}"})
+    print(f"[facebook] Page: {d.get('name')}, followers: {d.get('followers_count')}")
+    return 0
+
+
+def setup() -> int:
+    """The owner types the keys in their own window. They go straight to GitHub's secret store and are never printed."""
+    from getpass import getpass
+    app = input("App ID: ").strip()
+    secret = getpass("App secret (you will not see it while typing): ").strip()
+    short = getpass("User token from the Graph API Explorer (hidden too): ").strip()
+    long_ = _call("GET", f"{API}/oauth/access_token", params={"grant_type": "fb_exchange_token", "client_id": app,
+                                                            "client_secret": secret, "fb_exchange_token": short})["access_token"]
+    pages = _call("GET", f"{API}/me/accounts", params={"fields": "id,name,access_token"},
+                  headers={"Authorization": f"OAuth {long_}"}).get("data", [])
+    if not pages:
+        print("No Page found for this token. Tick your Page when Facebook asks, then try again.")
+        return 1
+    for k, p in enumerate(pages):
+        print(f"  {k + 1}. {p['name']}")
+    p = pages[int(input("Which Page (number)? ").strip() or 1) - 1]
+    check(p["id"], p["access_token"])
+    for name, value in (("FB_PAGE_ID", p["id"]), ("FB_PAGE_TOKEN", p["access_token"])):
+        subprocess.run(["gh", "secret", "set", name, "-R", REPO], input=value, text=True, check=True)
+    print("Done. The robot posts the next public Short within a few hours.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit({"post": post, "check": check, "setup": setup}[sys.argv[1] if len(sys.argv) > 1 else "post"]())

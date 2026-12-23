@@ -146,6 +146,7 @@ def daily(dry: bool = False) -> int:
     row = lambda v: {k: v[k] for k in ("id", "title", "views", "age_h")}  # noqa: E731
     data = {"at": datetime.now(settings.TZ).isoformat(timespec="minutes"), "subscribers": int(stats.get("subscriberCount", 0)),
             "winners": [row(v) for v in winners(vids)],
+            "public_shorts": [v["id"] for v in vids if v["public"] and v["short"]],   # all of them (Facebook poster)
             "shorts": [row(v) for v in sorted(vids, key=lambda v: -v["views"]) if v["public"] and v["short"]][:40],
             "videos": [row(v) for v in sorted(vids, key=lambda v: -v["views"]) if v["public"] and not v["short"]][:40],
             "search_ideas": {q: got for q in SEEDS if (got := [s for s in suggest(q) if s != q and not OFF_TOPIC.search(s)])}}

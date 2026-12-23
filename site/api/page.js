@@ -33,7 +33,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}"><meta name="twitter
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;700&family=Ramabhadra&display=swap" rel="stylesheet">
 <style>${CSS}</style>${(ld || []).map((o) => `<script type="application/ld+json">${json(o)}</script>`).join("")}</head><body>
 <header><a class="logo" href="/">${NAME}</a><a class="btn" href="${SUB}">Subscribe</a></header><main>${body}</main>
-<footer>${NAME} · ${esc(TAG)}<br><a href="/about">About us and how we use AI</a></footer></body></html>`;
+<footer>${NAME} · ${esc(TAG)}<br><a href="/about">About us and how we use AI</a> · <a href="/privacy">Privacy</a></footer></body></html>`;
 
 const card = (p) => `<a class="c" href="/${p.slug}"><img loading="lazy" src="${thumb(p.id)}" alt="${esc(te(p.title))}"><div>${esc(te(p.title))}<span>${esc(en(p.title))}</span></div></a>`;
 
@@ -68,6 +68,12 @@ export const about = () => shell({ title: `About ${NAME}`, desc: "Who makes thes
 <h2>AI ఎలా వాడతాం</h2><p>రీసెర్చ్, స్క్రిప్ట్, వాయిస్, కొన్ని బొమ్మలు AI సహాయంతో తయారవుతాయి. తప్పు కనిపిస్తే మాకు రాయండి, సరిచేస్తాం.</p>
 <h2>In English</h2><p class="en">${NAME} is a Telugu YouTube channel about temples, epics, history and space. Research, scripts, narration and some pictures are made with the help of AI. The narrator is an AI voice. Legends are told as legends, and the sources are listed on each page. Found a mistake? Write to telugufiles07@gmail.com and we will correct it.</p>` });
 
+export const privacy = () => shell({ title: `Privacy | ${NAME}`, desc: "This website collects nothing about you.", path: "/privacy", body: `<h1>Privacy</h1>
+<div class="en"><p>This website has no accounts, no forms, no cookies of its own and no tracking. We do not collect, store or sell personal data.</p>
+<p>Story pages show videos with the YouTube player and use Google Fonts. When a page loads them, Google may receive technical data such as your IP address and may set cookies in the player. Google's own privacy policy applies to that. Our web host keeps short technical logs to run the site.</p>
+<p>Our posting tool only publishes our own videos to our own Facebook Page. It does not read, collect or store data about Facebook users, so there is no user data to delete.</p>
+<p>Questions: telugufiles07@gmail.com</p></div>` });
+
 export const sitemap = (d) => `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${HOST}/</loc></url><url><loc>${HOST}/about</loc></url>${d.pages.map((p) => `<url><loc>${HOST}/${p.slug}</loc><lastmod>${p.published.slice(0, 10)}</lastmod></url>`).join("")}</urlset>`;
 export const rss = (d) => `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${NAME}</title><link>${HOST}/</link><description>${esc(TAG)}</description><language>te</language>${d.pages.slice(0, 20).map((p) => `<item><title>${esc(p.title)}</title><link>${HOST}/${p.slug}</link><guid>${HOST}/${p.slug}</guid><pubDate>${new Date(p.published).toUTCString()}</pubDate><description>${esc(p.intro[0] || "")}</description></item>`).join("")}</channel></rss>`;
 
@@ -81,6 +87,7 @@ export default async function handler(req, res) {
   if (path === `/${KEY}.txt`) return send("text/plain", KEY);
   if (path === "/robots.txt") return send("text/plain", `User-agent: *\nAllow: /\nSitemap: ${HOST}/sitemap.xml\n`);
   if (path === "/about") return send("text/html", about());
+  if (path === "/privacy") return send("text/html", privacy());
   let d;
   try {
     const r = await fetch(DATA);

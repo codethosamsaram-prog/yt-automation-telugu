@@ -195,6 +195,18 @@ jobs:
             voice_takes/
             logs/
 
+      # for Facebook Reels (ytauto/facebook.py): the Shorts alone, so nobody has to load the 300 MB result
+      - name: Keep the Shorts
+        if: success() && steps.gate.outputs.go == '1' && steps.tts.outputs.held != '1' && env.UPLOAD == 'true'
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with: { name: "shorts-${{ github.run_number }}", retention-days: 45, path: "output/short_*.mp4", if-no-files-found: ignore }
+      - name: Keep the list of Shorts
+        if: success() && steps.gate.outputs.go == '1' && steps.tts.outputs.held != '1' && env.UPLOAD == 'true'
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with: { name: "shortslist-${{ github.run_number }}", retention-days: 45, path: output/shorts.json, if-no-files-found: ignore }
+
       - name: Save the run log
         if: always()
         run: |

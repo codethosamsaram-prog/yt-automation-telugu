@@ -232,9 +232,12 @@ def main() -> int:
                                              description=shorts.description(r, board, pub["url"]),
                                              tags=board["tags"][:10] + ["Shorts"],
                                              synthetic=any(c.get("ai") for c in credits), log=log)
-                        pub["shorts"].append({"video_id": sp["video_id"], "url": sp["url"], "title": r["title"]})
+                        pub["shorts"].append({"video_id": sp["video_id"], "url": sp["url"], "title": r["title"],
+                                              "file": Path(r["file"]).name, "full_url": pub["url"]})
                     except Exception as exc:  # noqa: BLE001 - a Short never fails the long video
                         log.event("shorts", f"short {r['n']} upload failed: {exc}")
+                # which file is which Short: the Facebook poster needs it (ytauto/facebook.py)
+                (settings.OUTPUT / "shorts.json").write_text(json.dumps(pub["shorts"], ensure_ascii=False), encoding="utf-8")
             log.set("youtube", pub)
         if not args.minutes:  # test renders don't use up a topic
             runlog.add_history(entry)

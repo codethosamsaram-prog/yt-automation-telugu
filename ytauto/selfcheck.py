@@ -101,6 +101,14 @@ def main() -> int:
     once = promote.scrub(promote.with_related(d, rel))
     if once != promote.scrub(promote.with_related(once, rel)) or once.count(promote.MARK) != 1:
         bad.append("promote.with_related adds its block again every day")
+    from datetime import datetime, timedelta
+    from ytauto import facebook   # Reels: public only, never twice, 3 h apart, 4 a day, daytime
+    n0 = datetime(2026, 12, 25, 12, 0, tzinfo=settings.TZ)
+    fs, done = [{"video_id": "x"}, {"video_id": "y"}], lambda h: {"posted": {"x": {"at": (n0 - timedelta(hours=h)).isoformat()}}}  # noqa: E731
+    got = [facebook.pick(fs, {"x", "y"}, {}, n0), facebook.pick(fs, {"y"}, {}, n0), facebook.pick(fs, {"x", "y"}, done(4), n0),
+           facebook.pick(fs, {"x", "y"}, done(1), n0), facebook.pick(fs, set(), {}, n0), facebook.pick(fs, {"x"}, {}, n0.replace(hour=2))]
+    if [g and g["video_id"] for g in got] != ["x", "y", "y", None, None, None]:
+        bad.append("facebook.pick breaks its rules")
     from ytauto import podcast   # YouTube Music: only public full videos, each one once
     pv = [{"id": "a", "public": True, "short": False, "seconds": 700, "age_h": 5}, {"id": "b", "public": True, "short": True, "seconds": 40, "age_h": 9},
           {"id": "c", "public": False, "short": False, "seconds": 700, "age_h": 1}, {"id": "d", "public": True, "short": False, "seconds": 700, "age_h": 50}]
