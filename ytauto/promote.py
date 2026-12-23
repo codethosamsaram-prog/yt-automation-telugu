@@ -201,6 +201,22 @@ def comments(send=None) -> int:
     return 0
 
 
+SOURCES = {"SHORTS": "Shorts feed", "YT_SEARCH": "YouTube search", "RELATED_VIDEO": "suggested next to other videos", "SUBSCRIBER": "home page and subscribers",
+           "EXT_URL": "OTHER WEBSITES AND APPS", "NO_LINK_OTHER": "direct or unknown", "YT_CHANNEL": "our channel page", "PLAYLIST": "playlists",
+           "NOTIFICATION": "notifications", "YT_OTHER_PAGE": "other YouTube pages", "END_SCREEN": "end screens"}
+
+
+def sources(days: int = 9) -> tuple[list, list]:
+    """Where the views came from (YouTube is ~2 days late): [(name, views)], and the outside sites [(site, views)]."""
+    from datetime import timedelta
+    from .analytics import _svc
+    end = datetime.now(timezone.utc).date()
+    q = lambda **k: _svc("youtubeAnalytics", "v2").reports().query(ids="channel==MINE", startDate=str(end - timedelta(days=days)),  # noqa: E731
+                                                                   endDate=str(end), metrics="views", sort="-views", **k).execute().get("rows") or []
+    return ([(SOURCES.get(a, a.replace("_", " ").lower()), n) for a, n in q(dimensions="insightTrafficSourceType")],
+            q(dimensions="insightTrafficSourceDetail", filters="insightTrafficSourceType==EXT_URL", maxResults=10))
+
+
 def mail(send=None) -> int:
     """Sunday: the week in plain words."""
     if send is None:
@@ -213,11 +229,19 @@ def mail(send=None) -> int:
     week = [(v, h) for v, s in (json.loads(sw.read_text(encoding="utf-8")) if sw.exists() else {}).items() for h in s["history"]
             if (datetime.now(timezone.utc) - datetime.fromisoformat(h["at"])).days < 7]
     li = lambda rows: "".join(f"<li>{html.escape(r['title'])}: <b>{r['views']:,}</b> views</li>" for r in rows) or "<li>none yet</li>"  # noqa: E731
+    try:
+        kinds, sites = sources()
+    except Exception as exc:  # noqa: BLE001 - the mail goes out without this part
+        print(f"[promote] no traffic sources: {str(exc)[:160]}")
+        kinds, sites = [], []
+    came = "".join(f"<li>{html.escape(a)}: <b>{n:,}</b></li>" for a, n in kinds) or "<li>no numbers yet</li>"
+    came_from = "".join(f"<li>{html.escape(str(a))}: <b>{n:,}</b></li>" for a, n in sites) or "<li>nobody yet</li>"
     send(f"📈 Your channel this week: {now['subscribers']} subscribers",
          f"<h2>This week</h2><p>Subscribers: <b>{now['subscribers']}</b> ({now['subscribers'] - old['subscribers']:+d}). "
          f"Views: <b>{now['views']:,}</b> ({now['views'] - old['views']:+,}).</p>"
          f"<h3>Shorts strangers liked most</h3><ul>{li(d['winners'][:5])}</ul>"
-         f"<h3>Full videos</h3><ul>{li(d['videos'][:7])}</ul><h3>Changes I made to weak videos</h3><ul>"
+         f"<h3>Full videos</h3><ul>{li(d['videos'][:7])}</ul><h3>Where viewers came from</h3><ul>{came}</ul>"
+         f"<h3>From outside YouTube</h3><ul>{came_from}</ul><h3>Changes I made to weak videos</h3><ul>"
          + ("".join(f"<li>youtu.be/{v}: {html.escape(h['from'])} → {html.escape(h['to'])} ({html.escape(h['why'])})</li>" for v, h in week)
             or "<li>none</li>") + "</ul>")
     return 0
