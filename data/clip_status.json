@@ -17,10 +17,10 @@
   },
   "boards/queue/barbarika.json": {
    "board_id": "barbarika",
-   "done": 0,
+   "done": 7,
    "total": 9,
-   "pct": 0,
-   "ready": false
+   "pct": 78,
+   "ready": true
   },
   "boards/queue/betaal-heads.json": {
    "board_id": "betaal-heads",
