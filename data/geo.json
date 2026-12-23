@@ -595,5 +595,102 @@
     "name": "Chowmahalla Palace, 20-4-236, Khilwat Road, Ghansi Bazaar, Khilwat, Ward 49 Ghansi Bazar, Greater Hyderabad Municipal Co"
    }
   ]
+ },
+ "Sangameswaram, Nandyal, Andhra Pradesh|in": {
+  "lonlat": [
+   78.3307,
+   16.0237
+  ],
+  "name": "Sangameswaram, Kothapalle Mandal, Nandyal District, Andhra Pradesh, India",
+  "alternatives": []
+ },
+ "Alampur, Jogulamba Gadwal, Telangana|in": {
+  "lonlat": [
+   78.1351,
+   15.88
+  ],
+  "name": "Alampur, Alampur mandal, Jogulamba Gadwal, Telangana, 509152, India",
+  "alternatives": []
+ },
+ "Kudavelli, Jogulamba Gadwal, Telangana|in": null,
+ "Srisailam Dam, Andhra Pradesh|in": {
+  "lonlat": [
+   78.897,
+   16.0868
+  ],
+  "name": "Srisailam Dam, Sundipenta, Srisailam Mandal, Nandyal District, Andhra Pradesh, India",
+  "alternatives": []
+ },
+ "Kurnool, Andhra Pradesh|in": {
+  "lonlat": [
+   78.0425,
+   15.8309
+  ],
+  "name": "Kurnool, Kurnool Mandal, Kurnool District, Andhra Pradesh, 518001, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     77.5543,
+     15.5479
+    ],
+    "name": "Kurnool District, Andhra Pradesh, India"
+   },
+   {
+    "lonlat": [
+     77.8901,
+     15.8198
+    ],
+    "name": "Kurnool Mandal, Kurnool District, Andhra Pradesh, India"
+   }
+  ]
+ },
+ "Srisailam, Nandyal, Andhra Pradesh|in": {
+  "lonlat": [
+   78.8726,
+   16.075
+  ],
+  "name": "Srisailam, Srisailam Mandal, Nandyal District, Andhra Pradesh, 518101, India",
+  "alternatives": []
+ },
+ "Hyderabad, Telangana|in": {
+  "lonlat": [
+   78.4741,
+   17.3606
+  ],
+  "name": "Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     78.4611,
+     17.3888
+    ],
+    "name": "Hyderabad, Telangana, India"
+   }
+  ]
+ },
+ "Kudavelly, Telangana|in": {
+  "lonlat": [
+   78.594,
+   18.1431
+  ],
+  "name": "Kudavelly, NH765DG, Kudavelle, Akberpet, Mirdoddi mandal, Siddipet, Telangana, 502108, India",
+  "alternatives": []
+ },
+ "Kudavalli, Alampur, Telangana|in": null,
+ "Muchumarri, Nandyal, Andhra Pradesh|in": {
+  "lonlat": [
+   78.3061,
+   15.9704
+  ],
+  "name": "Muchumarri, Pagidyala Mandal, Nandyal District, Andhra Pradesh, India",
+  "alternatives": []
+ },
+ "Gondimalla, Alampur, Telangana|in": {
+  "lonlat": [
+   78.0699,
+   15.8437
+  ],
+  "name": "SubCentre, Gondimalla, MDR090, Doddipadu, Alampur, Kurnool Mandal, Jogulamba Gadwal, Andhra Pradesh, 518001, India",
+  "alternatives": []
  }
 }

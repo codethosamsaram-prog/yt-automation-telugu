@@ -24,7 +24,7 @@ Never retell a video a reference channel already made (ThinkDeep: Greyhounds). T
 In this order. Strike a line through a topic once it has a board. The hook is only a direction: prove everything with the
 PROOF RULES, label legends as legends, and drop a topic when strong sources are missing. No Nizam or Qutb Shahi glory.
 
-1. Sangameshwaram (Nandyal district): the temple that goes under the Srisailam reservoir and comes back
+1. ~~Sangameshwaram (Nandyal district): the temple that goes under the Srisailam reservoir and comes back~~ (boards/queue/sangameswaram.json, 2026-12-24)
 2. Gandikota fort: the gorge, the granary, the fall of the fort
 3. Mopidevi: Subrahmanya worshipped as a serpent-shaped linga
 4. Kondaveedu fort: the Reddi kings' capital and its legends

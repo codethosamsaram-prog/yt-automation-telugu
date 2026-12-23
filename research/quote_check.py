@@ -34,10 +34,12 @@ def page(u: str) -> set | None:
         m = re.search(r"archive\.org/details/([^/?#]+)", u)
         if m:
             files = requests.get(f"https://archive.org/metadata/{m[1]}/files", timeout=15, headers=H).json().get("result", [])
-            txt = [f["name"] for f in files if f["name"].endswith("_djvu.txt")]
-            if not txt:
-                return None
-            u = f"https://archive.org/download/{m[1]}/{txt[0]}"
+            # the scan's own text is garbage on some items while the PDF's is good: read both
+            txt = [f["name"] for f in files if f["name"].endswith("_djvu.txt")][:1]
+            txt += [f["name"] for f in sorted(files, key=lambda f: int(f.get("size", 0))) if f["name"].lower().endswith(".pdf")
+                    and int(f.get("size", 0)) < 60_000_000][:1]
+            parts = [page(f"https://archive.org/download/{m[1]}/{requests.utils.quote(n)}") for n in txt]
+            return set().union(*[x for x in parts if x]) or None
         r = requests.get(u, timeout=40, headers=H)
         if r.status_code != 200:
             return None
@@ -58,10 +60,16 @@ def page(u: str) -> set | None:
 
 def main(name: str) -> None:
     path = Path(name) if name.endswith(".json") else Path(__file__).resolve().parents[1] / "boards" / "queue" / f"{name}.json"
-    claims = json.loads(path.read_text(encoding="utf-8")).get("claims", [])
+    board = json.loads(path.read_text(encoding="utf-8"))
+    claims = board.get("claims", [])
     urls = {u for c in claims for u in c["sources"]}
+    # document / news cards show a source's words on screen: every line must stand on one of the board's pages
+    claims += [{"quote": q, "sources": sorted(urls), "at": f"screen text, beat {n}"} for n, b in enumerate(board.get("beats", []))
+               for q in ((b.get("scene") or {}).get("fact") or {}).get("paragraphs", [])]
     with cf.ThreadPoolExecutor(6) as ex:
         pages = dict(zip(urls, ex.map(page, urls)))
+        again = [u for u in pages if pages[u] is None]   # big book downloads make small pages time out: one more try
+        pages.update(zip(again, ex.map(page, again)))
     count = {"OK": 0, "CHECK": 0, "UNREADABLE": 0, "no quote": 0}
     for i, c in enumerate(claims):
         g = groups(words(c.get("quote", "")))
@@ -73,7 +81,7 @@ def main(name: str) -> None:
         count[state] += 1
         if state != "OK":
             missed = sum(pages[u] is None for u in c["sources"])
-            print(f"{state} [{i}] {'' if best is None else f'{best:.0%} '}({missed}/{len(c['sources'])} sources unread) {c['quote'][:120]}")
+            print(f"{state} [{c.get('at', i)}] {'' if best is None else f'{best:.0%} '}({missed}/{len(c['sources'])} sources unread) {c['quote'][:120]}")
     print("==", path.stem, count)
 
 
