@@ -52,11 +52,10 @@
   },
   "boards/queue/richest.json": {
    "board_id": "richest",
-   "done": 0,
-   "total": 0,
-   "pct": 0,
-   "ready": false,
-   "invalid": "404 Client Error: Not Found for url: https://api.github.com/repos/codethosamsaram-prog/yt-automation-telugu/releases/assets/928078120"
+   "done": 4,
+   "total": 8,
+   "pct": 50,
+   "ready": false
   },
   "boards/queue/salarjung.json": {
    "board_id": "salarjung",
