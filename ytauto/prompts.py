@@ -41,8 +41,24 @@ def period_avoid(s: dict) -> str:
     return f", {PERIOD}" if _OLD_ERA.search(text) else ""
 
 
+_FOREIGN = __import__("re").compile(
+    r"\b(africa|kenya|egypt|sahara|savann?ah|australia|america|texas|arizona|europe|paris|london|rome|greece|peru|mexico|"
+    r"china|japan|russia|arctic|antarctic|moon|mars|space|ocean|underwater|nepal|tibet|cambodia|angkor|persia|iran)\w*\b", 2)
+INDIA_LAND = ("African savanna look, flat-topped acacia trees, baobabs, palm-fringed tropical beach, European or American "
+              "countryside, generic fantasy landscape")
+
+
+def land_avoid(s: dict) -> str:
+    """Critic T11 (kailasa, 2026-12-22): a Deccan beat got 'African savannah' background trees. Stills of an Indian
+    setting get the foreign landscapes in AVOID plus a hint to name real local vegetation. Stills only (clip ids)."""
+    text = " ".join(str(s.get(k, "")) for k in ("subject", "moment", "setting", "details"))
+    if _FOREIGN.search(text) or not str(s.get("setting", "")).strip():
+        return ""
+    return f", {INDIA_LAND}"
+
+
 def still(s: dict) -> str:
-    extra = (f", {s['avoid']}" if s.get("avoid") else "") + period_avoid(s)
+    extra = (f", {s['avoid']}" if s.get("avoid") else "") + period_avoid(s) + land_avoid(s)
     return "\n".join([
         f"SUBJECT: {s['subject']}.",
         f"MOMENT: {s['moment']}.",
