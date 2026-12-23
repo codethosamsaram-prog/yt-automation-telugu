@@ -1,0 +1,37 @@
+# The free 24/7 promoter (owner 2026-12-23: "the promoter should run 24/7"): ytauto/promote.py.
+# GitHub starts crons late (often every 2-5 h), which is fine here: links, numbers and comment mails are not urgent.
+name: promote
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch:
+concurrency: { group: promote, cancel-in-progress: false }
+
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions: { contents: write }
+    env:
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q google-api-python-client google-auth requests numpy
+      - name: Links between videos + numbers
+        run: python -m ytauto.promote daily
+      - name: New comments
+        if: ${{ !cancelled() }}
+        run: python -m ytauto.promote comments
+      - name: Save
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
+          for f in data/promote.json data/promote_days.json data/promote_seen.json; do git add "$f" 2>/dev/null || true; done
+          git commit -qm "chore(promote): $(TZ=Asia/Kolkata date +'%F %H:%M') [skip ci]" && git pull -q --rebase && git push -q || true

@@ -17,3 +17,19 @@ and every fact must be proved with the PROOF RULES before it goes in a script.
 | history | Operation Meghdoot, Siachen 1984 | 13 April anniversary; soldiers' winter stories | ప్రపంచంలోనే ఎత్తైన యుద్ధభూమి |
 
 Never retell a video a reference channel already made (ThinkDeep: Greyhounds). Take a fresh story or a neighbouring one.
+
+## LOCAL TELUGU PLACES (first choice for `temple` and fort scripts, 2026-12-23)
+
+In this order. Strike a line through a topic once it has a board. The hook is only a direction: prove everything with the
+PROOF RULES, label legends as legends, and drop a topic when strong sources are missing. No Nizam or Qutb Shahi glory.
+
+1. Sangameshwaram (Nandyal district): the temple that goes under the Srisailam reservoir and comes back
+2. Gandikota fort: the gorge, the granary, the fall of the fort
+3. Mopidevi: Subrahmanya worshipped as a serpent-shaped linga
+4. Kondaveedu fort: the Reddi kings' capital and its legends
+5. Ahobilam: nine Narasimha shrines in the Nallamala forest
+6. Srisailam: Jyotirlinga and Shakti Peetha in one place
+7. Undavalli caves: a four-storey rock-cut temple and its giant reclining Vishnu
+8. Alampur Jogulamba: temples shifted because of a dam
+9. Yaganti: does the Nandi really grow? (what ASI says)
+10. Mahanandi: the spring that keeps the same level

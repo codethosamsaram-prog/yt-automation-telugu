@@ -153,6 +153,14 @@ categories get a lower `queue_order` than the others.
   descriptions, comments, logs or commit messages. Only the channel name and telugufiles07@gmail.com are public.
 - Never: view bots, sub-for-sub, comments or links on other channels.
 
+**LOCAL FIRST (measured 2026-12-23, `research/growth_study.md`):** for Telugu channels under 5,000 subscribers, full
+videos on Andhra/Telangana temples and forts got about twice the views of far-away ones. So a new `temple` script (and
+a `history` one about a fort) takes the next open topic from "LOCAL TELUGU PLACES" in `research/TOPIC_IDEAS.md`. That
+list and the `mahabharata` row come BEFORE any topic list inside a routine's own prompt (that list still names a Nizam
+video: **never write it**, see the Nizam rule below). Until 3 local scripts wait in `boards/queue/`, the writer may go
+up to 11 queued scripts instead of 8. A new local script gets the lowest free `queue_order` from 8 up.
+The searched place name stands in the title in Telugu AND English ("... | Gandikota Fort Mystery Telugu").
+
 The owner said: "why only temples?" Rotate through these categories (table below). **Never two scripts in a row from the same
 category** (check the last 2 boards in `boards/` and `boards/queue/`, field `"category"`). Every board JSON gets a
 top-level `"category"`: one of the ids below. Phase A's 5 topic ideas must span at least 4 categories.

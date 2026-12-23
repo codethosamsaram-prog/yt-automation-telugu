@@ -1,6 +1,7 @@
 """Free 24/7 promotion of the channel (owner 2026-12-23: "it should keep on promoting my channel 24/7", ₹0, anonymous).
 
-Runs every morning in .github/workflows/analytics.yml:
+Runs all day in .github/workflows/promote.yml (and every morning in analytics.yml):
+* `comments`: a mail as soon as a viewer writes a comment (a quick personal reply wins subscribers; the owner answers).
 * `daily`: public full videos get "watch next" links to our closest other public videos; data/promote.json gets fresh search phrases for the script writers (CLAUDE.md, PROMOTION) and the most
   watched Shorts, for the weekly mail only (owner 2026-12-23: no scripts from liked Shorts).
 * `mail`: the weekly numbers, in plain words.
@@ -29,6 +30,8 @@ CHANNEL_MAIL = "telugufiles07@gmail.com"          # already public on the websit
 OFF_TOPIC = re.compile(r"movie|cinema|film|serial|song|trailer|scene|live|news|update|status|download|kannada|tamil|hindi|"
                        r"jobs|recruitment|notification|channel|malayalam|marathi|bengali|yakshagana|drama|game|ringtone|kalki|సినిమా|సీరియల్|పాట|న్యూస్|లైవ్", re.I)
 LIMIT = 4900
+SEEN = settings.ROOT / "data" / "promote_seen.json"
+SUB = "🔔 Subscribe: https://www.youtube.com/channel/UCXIdEeUI2WZHloizHIJRRIQ?sub_confirmation=1"
 SEEDS = ["mahabharata telugu", "మహాభారతం", "temple mystery telugu", "ఆలయ రహస్యాలు", "isro telugu", "space telugu",
          "ancient mystery telugu", "telugu facts", "చరిత్ర రహస్యాలు", "karna story telugu", "krishna story telugu"]
 
@@ -73,9 +76,7 @@ def related(title: str, tags: list[str], videos: list[dict], skip: str = "", n: 
 def with_related(desc: str, rel: list[dict]) -> str:
     """The description with one fresh "watch next" block (before the chapters); unchanged if it would get too long."""
     base = re.sub(r"\n*" + re.escape(MARK) + r"\n(?:[^\n]+\n?)*", "\n\n", desc).strip()
-    if not rel:
-        return base
-    block = MARK + "\n" + "\n".join(f"• {v['title'].split('|')[0].strip()} https://youtu.be/{v['id']}" for v in rel)
+    block = "\n".join([MARK, *(f"• {v['title'].split('|')[0].strip()} https://youtu.be/{v['id']}" for v in rel), SUB])
     head, sep, tail = base.partition("⏱️ Chapters")
     new = f"{head.rstrip()}\n\n{block}\n\n{sep}{tail}" if sep else f"{base}\n\n{block}"
     if len(new) > LIMIT:        # shorter file names in the credits (author + licence stay)
@@ -149,12 +150,38 @@ def daily(dry: bool = False) -> int:
     if dry:
         print(json.dumps({k: data[k] for k in ("winners", "search_ideas")}, ensure_ascii=False, indent=1))
         return 0
+    old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+    if not data["search_ideas"]:
+        data["search_ideas"] = old.get("search_ideas", {})
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     days = json.loads(DAYS.read_text(encoding="utf-8")) if DAYS.exists() else {}
     days[settings.today()] = {"subscribers": data["subscribers"], "views": sum(v["views"] for v in vids if v["public"]),
                               "videos": sum(v["public"] for v in vids)}
     DAYS.write_text(json.dumps(dict(sorted(days.items())[-120:]), indent=1), encoding="utf-8")
     print(f"[promote] {data['subscribers']} subscribers, winners: {[w['title'] for w in data['winners']]}")
+    return 0
+
+
+def comments(send=None) -> int:
+    """New viewer comments -> one mail with a direct link to each. Only comment ids are stored (public repo)."""
+    from . import uploader
+    if send is None:
+        from .notify import send
+    yt = uploader.service()
+    me = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+    got = yt.commentThreads().list(part="snippet", allThreadsRelatedToChannelId=me, order="time", maxResults=50).execute()["items"]
+    seen = json.loads(SEEN.read_text(encoding="utf-8")) if SEEN.exists() else []
+    new = [t for t in got if t["id"] not in seen
+           and t["snippet"]["topLevelComment"]["snippet"].get("authorChannelId", {}).get("value") != me]
+    if new:
+        li = "".join(f'<li style="margin-bottom:14px">{html.escape(t["snippet"]["topLevelComment"]["snippet"]["textOriginal"][:400])}<br>'
+                     f'<a href="https://www.youtube.com/watch?v={t["snippet"].get("videoId", "")}&lc={t["id"]}">Open and reply</a></li>'
+                     for t in new)
+        send(f"💬 {len(new)} new comment{'s' if len(new) > 1 else ''} on your channel",
+             f"<h2>Viewers wrote to you</h2><ul>{li}</ul><p>A quick reply from the channel helps people subscribe. "
+             "Reply as the channel, never with your own name.</p>")
+        SEEN.write_text(json.dumps([t["id"] for t in new] + seen[:500], indent=0), encoding="utf-8")   # after the mail went out
+    print(f"[promote] {len(new)} new comments")
     return 0
 
 
@@ -186,6 +213,8 @@ def main() -> int:
         for q in sys.argv[2:]:
             print(q, "->", suggest(q))
         return 0
+    if cmd == "comments":
+        return comments()
     return mail() if cmd == "mail" else daily(dry="--dry" in sys.argv)
 
 

@@ -297,6 +297,8 @@ class Storyboard(BaseModel):
     topic: str = Field(min_length=3, description="Short English topic name; checked against logs/history.json.")
     angle: str = ""
     title: str = Field(min_length=10, max_length=100, description="'<Telugu hook!> | <English title>'")
+    category: str = Field(default="", description="Topic mix id; also picks the YouTube playlist (it was lost here until "
+                          "2026-12-23, so every video landed in History).")
     title_b: str = Field(default="", max_length=100, description=(
         "Second title, tried once when few people click (ytauto/analytics.py): the same true story from another angle, "
         "with the words people type in YouTube search in the English half, e.g. '... | Barbarik Story in Telugu'."))
