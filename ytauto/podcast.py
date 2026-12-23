@@ -62,7 +62,7 @@ def sync(yt, videos: list[dict]) -> str:
         from googleapiclient.http import MediaFileUpload
         if not yt.playlistImages().list(part="snippet", parent=pid).execute().get("items"):
             yt.playlistImages().insert(part="snippet", body={"snippet": {
-                "playlistId": pid, "type": "hero", "width": 1280, "height": 1280}},
+                "playlistId": pid, "type": "hero"}},   # width and height are refused
                 media_body=MediaFileUpload(str(COVER), mimetype="image/jpeg")).execute()
             print("[podcast] cover set")
         r = yt.playlists().update(part="snippet,status", body={
