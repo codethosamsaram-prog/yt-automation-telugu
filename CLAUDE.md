@@ -346,6 +346,9 @@ sentence from the strongest source). The writer REFUSES the board when:
 **Before committing a board run `python research/quote_check.py <slug>`** (2026-12-24): it looks for every `quote` on its cited pages, PDFs
 and archive.org books. Anything marked CHECK is read by hand; a `quote` is one passage copied from ONE page, never lines joined from
 several pages, and a page nobody opened is never cited.
+It also checks every `document` / news card: those lines are on screen as the source's own words, so they are copied, never reworded.
+**Same name, other place:** many temples share a name (Commons' "Sangam sangameswaramTemple.jpg" is in Srikakulam, not Nandyal). Before a photo
+`search` is used, open the contact sheet and the photo's own page; no photo of THIS place = the river, the hills or an AI still, never a namesake.
 
 How to research: fetch the source page yourself and copy the exact sentence into `quote`; never cite a page you didn't
 open. If strong proof isn't found, CUT the claim or mark it `disputed` / `legend` and say so on screen. When a popular
