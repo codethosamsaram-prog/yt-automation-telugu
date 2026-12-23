@@ -1410,8 +1410,8 @@
    ]
   },
   {
-   "narration": "అక్కడ ఉండేది ముర కూతురు, కామకటంకట అనే రాకుమారి.",
-   "narration_roman": "Akkada undedhi Mura koothuru, Kaamakatankata ane raakumaari.",
+   "narration": "ఘటోత్కచుడు పెళ్లి కోసం వెళ్ళింది, కామకటంకట అనే రాకుమారి దగ్గరికి. ఆమె ముర కూతురు.",
+   "narration_roman": "Ghatotkachudu pelli kosam vellindhi, Kaamakatankata ane raakumaari dhaggariki. Aame Mura koothuru.",
    "chapter": 2,
    "search": "Krishna Mahabharata painting",
    "visual_type": "ai_image",
@@ -2611,8 +2611,8 @@
    "cta": true
   },
   {
-   "narration": "కానీ ఇక్కడే కథ అడ్డం తిరిగింది... తాతా మనవళ్ళ మధ్య యుద్ధం!",
-   "narration_roman": "Kaani ikkade katha addam thirigindhi... thaathaa manavalla madhya yuddham!",
+   "narration": "భీముడికీ, సొంత మనవడు బర్బరీకుడికీ యుద్ధం! ఇక్కడే కథ అడ్డం తిరిగింది.",
+   "narration_roman": "Bheemudikee, sontha manavadu Barbareekudikee yuddham! Ikkade katha addam thirigindhi.",
    "chapter": 4,
    "search": "Krishna Mahabharata painting",
    "visual_type": "ai_image",
@@ -4364,8 +4364,8 @@
    "seed_beat": 132
   },
   {
-   "narration": "అప్పుడు భీముడు గర్వంగా అన్నాడు, కౌరవులను చంపింది నేనే, కృష్ణుడు కాదు!",
-   "narration_roman": "Appudu Bheemudu garvamgaa annaadu, Kauravulanu champindhi nene, Krishnudu kaadhu!",
+   "narration": "కురుక్షేత్రం అయ్యాక భీముడు గర్వంగా అన్నాడు, కౌరవులను చంపింది నేనే, కృష్ణుడు కాదు!",
+   "narration_roman": "Kurukshethram ayyaaka Bheemudu garvamgaa annaadu, Kauravulanu champindhi nene, Krishnudu kaadhu!",
    "chapter": 6,
    "search": "Krishna Mahabharata painting",
    "visual_type": "ai_image",
@@ -4879,7 +4879,7 @@
   },
   {
    "from": 135,
-   "to": 143,
+   "to": 142,
    "title": "తెగిన తల చూసిన దేవుడు! | What Barbarika's head saw"
   }
  ],

@@ -405,8 +405,8 @@ B("సెవెన్టీన్ థర్టీ నైన్‌లో వా�
 
 # ================================================================ 2 THE KING WHO GAVE AWAY HIS KINGDOM
 CUR.update(P=NOBODY, S=PALACE, W=DRY, L=LAMP, G=G_GOLD)
-B("మరి ఈ గుడిలో అంత బంగారం... ఎలా పోగైంది? దానికి ఒక రాజే కారణం.",
-  "Mari ee gudilo antha bangaaram... elaa pogaindhi? Dhaaniki oka raaje kaaranam.", 2, [
+B("పద్మనాభస్వామి గుడిలో అంత బంగారం ఎలా పోగైంది? దానికి ఒక రాజే కారణం.",
+  "Padmanabhaswamy gudilo antha bangaaram elaa pogaindhi? Dhaaniki oka raaje kaaranam.", 2, [
     S(f"{KING} standing alone in a lamp-lit teak hall, looking at a map of his kingdom", "a king deciding",
       "a palm-leaf map, a sheathed sword on the table, brass lamps", "medium wide, 35 mm lens", P=KING),
 ])
@@ -732,8 +732,8 @@ B("కేసు వేసిన సుందరరాజన్ కూడా... �
 
 # ================================================================ 5 WHAT THEY FOUND
 CUR.update(P=TEAM, S=STEPS, W=INDOOR, L=TORCH, G=G_GOLD)
-B("ట్వెంటీ ఎలెవెన్ జూన్ ట్వెంటీ సెవెన్. మొదటి నేలమాళిగ తాళం తీశారు.",
-  "Twenty eleven June twenty seven. Modhati nelamaaliga thaalam theesaaru.", 5, [
+B("ట్వెంటీ ఎలెవెన్ జూన్ ట్వెంటీ సెవెన్. పద్మనాభస్వామి గుడి మొదటి నేలమాళిగ తాళం తీశారు.",
+  "Twenty eleven June twenty seven. Padmanabhaswamy gudi modhati nelamaaliga thaalam theesaaru.", 5, [
     S("an old brass key turning in a huge rusted lock on an iron grille under a temple", "the first lock opens",
       "rust flakes falling, a torch beam, a hand in a white shawl sleeve", "macro shot, 100 mm lens",
       label="జూన్ 27"),

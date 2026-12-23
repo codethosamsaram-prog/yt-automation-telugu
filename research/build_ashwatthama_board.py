@@ -595,8 +595,8 @@ B("nosleep", "మిగతా ఇద్దరూ నేల మీదే ని�
       "bare ground", "the one who could not sleep", "moonlight in patches, a sword across his knees",
       "medium shot, 35 mm lens"),
 ], search="banyan tree night")
-B("crows", "చెట్టు కొమ్మల మీద వేల కాకులు హాయిగా నిద్రపోతున్నాయి.",
-  "Chettu kommala meedha vela kaakulu haayigaa nidhrapothunnaayi.", 3, [
+B("crows", "అశ్వత్థామ పైకి చూశాడు. చెట్టు కొమ్మల మీద వేల కాకులు హాయిగా నిద్రపోతున్నాయి.",
+  "Ashwatthaama paiki choosaadu. Chettu kommala meedha vela kaakulu haayigaa nidhrapothunnaayi.", 3, [
     S("thousands of crows sleeping on the branches of a giant banyan in moonlight", "a tree full of sleeping crows",
       "black feathers, still leaves, hanging roots", "low angle looking up, 24 mm lens", P=NOBODY,
       label="1000s OF CROWS", te="వేల కాకులు"),
@@ -991,8 +991,8 @@ B("sin", "తర్వాత ఆ శాపం వచ్చింది. పి�
       "the curse begins", "mist, the jewel on his forehead dimming", "high angle, 35 mm lens",
       P="one ancient Indian warrior", G=G_RED),
 ], search="Ashwatthama painting")
-B("curse3000", "మూడు వేల సంవత్సరాలు... నువ్వు ఈ భూమి మీద తిరుగుతూనే ఉంటావు.",
-  "Moodu vela samvathsaraalu... nuvvu ee bhoomi meedha thiruguthoone untaavu.", 5,
+B("curse3000", "అశ్వత్థామకి కృష్ణుడి శాపం ఇదే. మూడు వేల సంవత్సరాలు, నువ్వు ఈ భూమి మీద తిరుగుతూనే ఉంటావు.",
+  "Ashwatthaamaki Krishnudi shaapam idhe. Moodu vela samvathsaraalu, nuvvu ee bhoomi meedha thiruguthoone untaavu.", 5,
   scene=DOC("Sauptika Parva, Section XVI (Krishna)", GAN + " (archive.org, wisdomlib)", "FOR 3,000 YEARS",
             ["For 3,000 years thou shalt wander over this earth, without a companion and without being able to talk "
              "with anyone.",
