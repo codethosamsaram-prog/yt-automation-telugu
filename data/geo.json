@@ -692,5 +692,69 @@
   ],
   "name": "SubCentre, Gondimalla, MDR090, Doddipadu, Alampur, Kurnool Mandal, Jogulamba Gadwal, Andhra Pradesh, 518001, India",
   "alternatives": []
+ },
+ "Yaganti, Banaganapalle, Nandyal, Andhra Pradesh|in": {
+  "lonlat": [
+   78.2215,
+   15.3212
+  ],
+  "name": "Peapully - Yaganti - Baganapalle Road, Banaganapalle, Banaganapalle Mandal, Nandyal District, Andhra Pradesh, 518124, In",
+  "alternatives": [
+   {
+    "lonlat": [
+     78.1413,
+     15.3503
+    ],
+    "name": "Yaganti, Banaganapalle Mandal, Nandyal District, Andhra Pradesh, India"
+   }
+  ]
+ },
+ "Banaganapalle, Nandyal, Andhra Pradesh|in": {
+  "lonlat": [
+   78.225,
+   15.3206
+  ],
+  "name": "Banaganapalle, Banaganapalle Mandal, Nandyal District, Andhra Pradesh, 518124, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     78.2315,
+     15.3518
+    ],
+    "name": "Banaganapalle Mandal, Nandyal District, Andhra Pradesh, India"
+   }
+  ]
+ },
+ "Nandyal, Andhra Pradesh|in": {
+  "lonlat": [
+   78.4807,
+   15.4736
+  ],
+  "name": "Nandyal, Nandyal Mandal, Nandyal District, Andhra Pradesh, 518501, India",
+  "alternatives": []
+ },
+ "Belum Caves, Kolimigundla, Nandyal, Andhra Pradesh|in": {
+  "lonlat": [
+   78.1117,
+   15.1022
+  ],
+  "name": "Belum Caves, NH544D, Kolimigundla, Kolimigundla Mandal, Nandyal District, Andhra Pradesh, 518123, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     78.1114,
+     15.104
+    ],
+    "name": "Belum Caves, NH544D, Kolimigundla, Kolimigundla Mandal, Nandyal District, Andhra Pradesh, 518123, India"
+   }
+  ]
+ },
+ "Jwalapuram, Nandyal, Andhra Pradesh|in": {
+  "lonlat": [
+   78.1395,
+   15.3208
+  ],
+  "name": "Jwalapuram, Banaganapalle Mandal, Nandyal District, Andhra Pradesh, India",
+  "alternatives": []
  }
 }
