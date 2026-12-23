@@ -103,9 +103,11 @@ def channel(yt) -> tuple[dict, list[dict]]:
             break
     now, out = datetime.now(timezone.utc), []
     for k in range(0, len(ids), 50):
-        for v in yt.videos().list(part="snippet,status,statistics", id=",".join(ids[k:k + 50])).execute()["items"]:
+        for v in yt.videos().list(part="snippet,status,statistics,contentDetails", id=",".join(ids[k:k + 50])).execute()["items"]:
             s = v["snippet"]
-            out.append({"id": v["id"], "title": s["title"], "tags": s.get("tags", []), "snippet": s,
+            m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", v.get("contentDetails", {}).get("duration", ""))
+            secs = sum(int(x or 0) * k for x, k in zip(m.groups(), (3600, 60, 1))) if m else 0
+            out.append({"id": v["id"], "seconds": secs, "title": s["title"], "tags": s.get("tags", []), "snippet": s,
                         "public": v["status"]["privacyStatus"] == "public", "short": "#shorts" in s["title"].lower(),
                         "views": int(v["statistics"].get("viewCount", 0)),
                         "age_h": round((now - datetime.fromisoformat(s["publishedAt"].replace("Z", "+00:00"))).total_seconds() / 3600)})
@@ -158,6 +160,11 @@ def daily(dry: bool = False) -> int:
     days[settings.today()] = {"subscribers": data["subscribers"], "views": sum(v["views"] for v in vids if v["public"]),
                               "videos": sum(v["public"] for v in vids)}
     DAYS.write_text(json.dumps(dict(sorted(days.items())[-120:]), indent=1), encoding="utf-8")
+    try:   # outside YouTube: the website's story pages
+        from . import site
+        site.build(vids)
+    except Exception as exc:  # noqa: BLE001
+        print(f"[site] not updated: {str(exc)[:200]}")
     print(f"[promote] {data['subscribers']} subscribers, winners: {[w['title'] for w in data['winners']]}")
     return 0
 

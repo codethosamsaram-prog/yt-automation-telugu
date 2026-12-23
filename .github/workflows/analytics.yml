@@ -45,5 +45,5 @@ jobs:
         if: always()
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
-          for f in data/thumb_swaps.json data/analytics.json data/promote.json data/promote_days.json logs/critic; do git add "$f" 2>/dev/null || true; done
+          for f in data/thumb_swaps.json data/analytics.json data/promote.json data/promote_days.json data/site.json logs/critic; do git add "$f" 2>/dev/null || true; done
           git commit -qm "chore(analytics): $(date -u +%F)" && git pull -q --rebase && git push -q || true

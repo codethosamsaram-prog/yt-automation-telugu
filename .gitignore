@@ -36,3 +36,4 @@ gpu_worker/hf_cache/
 gpu_worker/cloudflared*
 gpu_worker/voice_ref.wav
 research/my_voice_out/
+site/.vercel/
