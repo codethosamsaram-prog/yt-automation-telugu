@@ -148,6 +148,9 @@ categories get a lower `queue_order` than the others.
 - Every new board has `"title_b"`: a second true title from another angle with the searched words (e.g. "... | Barbarik
   Story in Telugu"). `analytics.py` tries it once when few people click and no thumbnail is left. The first `title` too
   must hold the main searched name in English.
+- **The word "Telugu" stands in the English half of every `title`** ("... | Konark Sun Temple Magnet Mystery Telugu"): measured
+  2026-12-23, people search "<name> telugu" and our titles without it were not found. YouTube gets no separate English title
+  (`ytauto/captions.py`): it hid the Telugu hook from everyone whose phone is in English.
 - Every new board has `"search_te"`: the words Telugu people type into Google for this story, max 60 letters, the name first
   (e.g. "గండికోట చరిత్ర, రహస్యం"). Our website's page is titled with it (`ytauto/site.py`,
   telugu-hidden-knowledge.vercel.app); only words the story really answers.

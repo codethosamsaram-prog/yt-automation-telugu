@@ -451,6 +451,8 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
         for sent in re.split(r"[.!?…]+", b["narration"]):
             if len(sent.split()) > 13:
                 board["warnings"].append(f"beat {i}: a {len(sent.split())}-word sentence; keep sentences to 7-11 words")
+    if "telugu" not in board["title"].lower():   # people search "<name> telugu" (2026-12-23)
+        board["warnings"].append('title: put the word "Telugu" in its English half, that is how people search')
     board["warnings"] += spoken_problems([b["narration"] for b in board["beats"]])
     thinned = thin_labels(board["beats"])   # critic T9 (render 2026-12-19: 44% labelled, 3 back-to-back)
     if thinned:
