@@ -71,7 +71,8 @@ def ranges(board: dict, props: dict) -> list[dict]:
     return out
 
 
-END_TEXT = "పూర్తి కథ ఛానెల్‌లో..."   # last 3 s: the cliffhanger points to the full video
+# last 3 s: the cliffhanger points to the full video + a small subscribe request (Shorts bring the strangers; 2026-12-23)
+END_TEXT = r"పూర్తి కథ ఛానెల్‌లో...\N{\fs78\c&H00E5FF&}ఇలాంటి కథల కోసం SUBSCRIBE చేయండి"
 
 
 def words_in(props: dict, start: float, end: float) -> list[tuple[float, float, str]]:
