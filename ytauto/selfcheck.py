@@ -109,6 +109,13 @@ def main() -> int:
            facebook.pick(fs, {"x", "y"}, done(1), n0), facebook.pick(fs, set(), {}, n0), facebook.pick(fs, {"x"}, {}, n0.replace(hour=2))]
     if [g and g["video_id"] for g in got] != ["x", "y", "y", None, None, None]:
         bad.append("facebook.pick breaks its rules")
+    from ytauto import captions, translate   # an "en" title hid the Telugu one from English phones (2026-12-23)
+    _batch, translate.batch = translate.batch, (lambda texts, lang, **k: [f"{lang}:{x}" for x in texts])
+    try:
+        if set(captions.localizations({"title": "తెలుగు | English"}, "a\n\nb\n\nc")) != {"hi"}:
+            bad.append("captions.localizations must give Hindi only, never an English title")
+    finally:
+        translate.batch = _batch
     from ytauto import podcast   # YouTube Music: only public full videos, each one once
     pv = [{"id": "a", "public": True, "short": False, "seconds": 700, "age_h": 5}, {"id": "b", "public": True, "short": True, "seconds": 40, "age_h": 9},
           {"id": "c", "public": False, "short": False, "seconds": 700, "age_h": 1}, {"id": "d", "public": True, "short": False, "seconds": 700, "age_h": 50}]

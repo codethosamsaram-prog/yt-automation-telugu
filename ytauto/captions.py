@@ -3,9 +3,10 @@
 Nothing is burned into the picture (config captions.burn_in stays false). Instead YouTube gets:
   * a Telugu subtitle track (te) timed from the render's own word timings (motion.props.json scene words),
   * English (en) and Hindi (hi) subtitle tracks translated by IndicTrans2 (ytauto.translate), one cue per spoken line,
-  * localized title + description: en = the English half of the title + the English paragraph; hi = IndicTrans2.
-Viewers whose YouTube is in English/Hindi see the title in their language and can follow with subtitles, and search
-indexes the caption text. Every step is optional: a failure is logged and never touches the upload itself.
+  * localized title + description: hi only (IndicTrans2). NEVER en (found 2026-12-23): most Telugu viewers keep the phone
+    in English, so an "en" title replaced our Telugu hook with "Chandrayaan-3 Untold Story" for them, and its description
+    missed the watch-next + website links. Without it they get the full "<Telugu hook> | <English>" title.
+Search indexes the caption text. Every step is optional: a failure is logged and never touches the upload itself.
 
     python -m ytauto.captions srt output/motion.props.json te   # print the Telugu SRT (no upload)
 """
@@ -82,22 +83,18 @@ def srt(cues: list[tuple[float, float, str]]) -> str:
 
 
 def localizations(board: dict, desc: str) -> dict:
+    """Hindi only; an English entry would hide the Telugu title from Telugu people with an English phone (see top)."""
     from . import translate
     paras = desc.split("\n\n")
     tel, eng, rest = paras[:2], paras[2] if len(paras) > 2 else "", paras[3:]
-    hook, _, en_title = board["title"].partition("|")
-    out = {}
-    en_t = en_title.strip() or (translate.batch([hook.strip()], "en") or [""])[0]
-    if en_t:
-        out["en"] = {"title": en_t[:100], "description": "\n\n".join([eng, *rest])[:4900]}
-    hi = translate.batch([hook.strip(), *tel], "hi")
-    if hi:
-        out["hi"] = {"title": hi[0][:100], "description": "\n\n".join([*hi[1:], eng, *rest])[:4900]}
-    return out
+    hi = translate.batch([board["title"].partition("|")[0].strip(), *tel], "hi")
+    if not hi:
+        return {}
+    return {"hi": {"title": hi[0][:100], "description": "\n\n".join([*hi[1:], eng, *rest])[:4900]}}
 
 
 def publish(video_id: str, board: dict, props: dict, desc: str, log) -> dict:
-    """Upload the te/en/hi subtitle tracks and the en/hi title + description. Never raises."""
+    """Upload the te/en/hi subtitle tracks and the hi title + description. Never raises."""
     from googleapiclient.http import MediaIoBaseUpload
     from . import translate, uploader
     done: dict = {"tracks": [], "localized": []}
