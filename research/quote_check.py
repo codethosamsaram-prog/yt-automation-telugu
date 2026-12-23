@@ -1,0 +1,81 @@
+"""Does every `quote` in a script's proof table really stand on one of its source pages? (2026-12-24)
+
+    python research/quote_check.py barbarika        (a name in boards/queue/, or a path to a board)
+
+Reads web pages, PDFs and the full text of archive.org books. Per quote: the share of its 3-word groups found on the best
+single source. OK = 75%+; CHECK = look by hand (old-book scan spelling and "..." cuts give 50-74%; a quote stitched from
+several pages scores low too); UNREADABLE = no source could be opened by a program. Read-only: it changes no board.
+"""
+import concurrent.futures as cf
+import html
+import json
+import re
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+import requests
+
+H = {"User-Agent": "Mozilla/5.0"}
+
+
+def words(s: str) -> list[str]:
+    s = re.sub(r"(?<=\w)[-\u00ac\xad]\s+(?=[a-z])", "", s)   # words cut at a line end in scans
+    return re.sub(r"[\W_]+", " ", html.unescape(s).replace("\xad", "").replace("\u00ac", "").lower()).split()
+
+
+def groups(w: list[str]) -> list[tuple]:
+    return [tuple(w[i:i + 3]) for i in range(len(w) - 2)]
+
+
+def page(u: str) -> set | None:
+    try:
+        m = re.search(r"archive\.org/details/([^/?#]+)", u)
+        if m:
+            files = requests.get(f"https://archive.org/metadata/{m[1]}/files", timeout=15, headers=H).json().get("result", [])
+            txt = [f["name"] for f in files if f["name"].endswith("_djvu.txt")]
+            if not txt:
+                return None
+            u = f"https://archive.org/download/{m[1]}/{txt[0]}"
+        r = requests.get(u, timeout=40, headers=H)
+        if r.status_code != 200:
+            return None
+        if r.content[:4] == b"%PDF":
+            with tempfile.TemporaryDirectory() as d:   # pdftotext ships with Git for Windows and poppler-utils
+                pdf = Path(d) / "a.pdf"
+                pdf.write_bytes(r.content)
+                text = subprocess.run(["pdftotext", "-enc", "UTF-8", str(pdf), "-"], capture_output=True, timeout=50).stdout.decode("utf-8", "ignore")
+        else:
+            r.encoding = r.apparent_encoding if "charset" not in r.headers.get("content-type", "") and len(r.content) < 2_000_000 else r.encoding
+            text = r.text
+            if "<html" in text[:3000].lower():   # never on plain book text: a stray "<" in a scan would eat whole pages
+                text = re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", text))
+        return set(groups(words(text))) or None
+    except Exception:   # a page that can't be read is reported, never counted as proof
+        return None
+
+
+def main(name: str) -> None:
+    path = Path(name) if name.endswith(".json") else Path(__file__).resolve().parents[1] / "boards" / "queue" / f"{name}.json"
+    claims = json.loads(path.read_text(encoding="utf-8")).get("claims", [])
+    urls = {u for c in claims for u in c["sources"]}
+    with cf.ThreadPoolExecutor(6) as ex:
+        pages = dict(zip(urls, ex.map(page, urls)))
+    count = {"OK": 0, "CHECK": 0, "UNREADABLE": 0, "no quote": 0}
+    for i, c in enumerate(claims):
+        g = groups(words(c.get("quote", "")))
+        if not g:
+            count["no quote"] += 1
+            continue
+        best = max((sum(x in pages[u] for x in g) / len(g) for u in c["sources"] if pages[u]), default=None)
+        state = "UNREADABLE" if best is None else "OK" if best >= .75 else "CHECK"
+        count[state] += 1
+        if state != "OK":
+            missed = sum(pages[u] is None for u in c["sources"])
+            print(f"{state} [{i}] {'' if best is None else f'{best:.0%} '}({missed}/{len(c['sources'])} sources unread) {c['quote'][:120]}")
+    print("==", path.stem, count)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])

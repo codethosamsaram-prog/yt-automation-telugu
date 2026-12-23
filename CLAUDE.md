@@ -343,6 +343,10 @@ sentence from the strongest source). The writer REFUSES the board when:
   or news source that records the belief.
 - a beat has a `callout` stat card that no claim covers.
 
+**Before committing a board run `python research/quote_check.py <slug>`** (2026-12-24): it looks for every `quote` on its cited pages, PDFs
+and archive.org books. Anything marked CHECK is read by hand; a `quote` is one passage copied from ONE page, never lines joined from
+several pages, and a page nobody opened is never cited.
+
 How to research: fetch the source page yourself and copy the exact sentence into `quote`; never cite a page you didn't
 open. If strong proof isn't found, CUT the claim or mark it `disputed` / `legend` and say so on screen. When a popular
 "mystery" has a known explanation (e.g. the Konark magnet story, "floating" bricks = light porous bricks), the video
