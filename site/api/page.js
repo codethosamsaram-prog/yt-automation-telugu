@@ -85,6 +85,8 @@ export default async function handler(req, res) {
     return res.status(code).send(body);
   };
   if (path === `/${KEY}.txt`) return send("text/plain", KEY);
+  // Google Search Console: proof that the site is ours; must stay
+  if (path === "/google6a2c85d2a51db829.html") return send("text/html", "google-site-verification: google6a2c85d2a51db829.html");
   if (path === "/robots.txt") return send("text/plain", `User-agent: *\nAllow: /\nSitemap: ${HOST}/sitemap.xml\n`);
   if (path === "/about") return send("text/html", about());
   if (path === "/privacy") return send("text/html", privacy());
