@@ -21,7 +21,7 @@ from typing import Any
 
 import numpy as np
 
-from . import gpu_pull, audio, clips, footage, human_voice, scenes as ai_scenes, settings, visuals
+from . import clip_judge, gpu_pull, audio, clips, footage, human_voice, scenes as ai_scenes, settings, visuals
 
 MOTION = settings.ROOT / "motion"
 sys.path.insert(0, str(MOTION))
@@ -175,6 +175,7 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
         bid = board.get("board_id") or "board"
         gpu_pull.publish(board, bid, log)        # again, in case the early post failed
         got = gpu_pull.wait(board, bid, log)
+        got -= clip_judge.drop_broken(gpu_pull._got, gpu_pull.jobs_for(board), board, log)
         log.event("clips", f"college GPU delivered {got}/{len(gpu_pull.jobs_for(board))} clips")
     FOOTAGE_USED.clear()
     scenes: list[dict] = []

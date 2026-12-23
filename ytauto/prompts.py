@@ -9,7 +9,11 @@ from __future__ import annotations
 
 STYLE_IMG = ("STYLE: photoreal cinematic film still, documentary reconstruction, 16:9, razor-sharp detail, real textures, "
              "well-exposed with readable shadow detail, the key subject clearly lit and fully visible.")
-STYLE_VID = "STYLE: photoreal Indian documentary reconstruction, natural physics, 24 fps motion blur."
+# 2026-12-23: 13 of 37 finished clips had drifted into another scene (a motorbike and power poles in Kailasa, a lander
+# falling apart), all from prompts asking for three big changes in 3.5 s. Hence the ONE SCENE line (ids don't change).
+STYLE_VID = ("STYLE: photoreal Indian documentary reconstruction, natural physics, 24 fps motion blur. ONE SCENE: the "
+             "place, people and objects of the first frame stay the same to the end; one small slow movement; solid "
+             "things keep their exact shape; nothing new enters.")
 AVOID = ("pagoda roofs, South Indian gopurams on North Indian temples, Western or Central Asian clothes or hats, any "
          "text, logo or watermark, CGI or cartoon look, deformed faces, extra limbs, water flowing uphill, "
          "modern electric poles, wires, cars, signboards or concrete in a historic scene, underexposed muddy shadows")
