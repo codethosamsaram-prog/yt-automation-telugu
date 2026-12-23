@@ -36,13 +36,6 @@
    "pct": 0,
    "ready": false
   },
-  "boards/queue/matsya6000.json": {
-   "board_id": "matsya6000",
-   "done": 7,
-   "total": 7,
-   "pct": 100,
-   "ready": true
-  },
   "boards/queue/padmanabhaswamy.json": {
    "board_id": "padmanabhaswamy",
    "done": 0,
@@ -75,6 +68,13 @@
    "board_id": "kailasa",
    "done": 8,
    "total": 8,
+   "pct": 100,
+   "ready": true
+  },
+  "boards/2026-12-23.json": {
+   "board_id": "matsya6000",
+   "done": 7,
+   "total": 7,
    "pct": 100,
    "ready": true
   }
