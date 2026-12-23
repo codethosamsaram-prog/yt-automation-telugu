@@ -43,12 +43,12 @@ LINES = [
      "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki."),
 ]
 
-_AVOID = "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+_AVOID = "people, family, faces, hands, text, letters, logos, app icons, watermarks"
 
 
 def _shot(subject: str, moment: str, people: str, setting: str, details: str, motion: str, label: str = "") -> dict:
     s = {"still": {"subject": subject, "moment": moment, "people": people, "setting": setting,
-                   "weather": "calm evening indoors", "light": "warm lamp light with a soft glow from the screen",
+                   "weather": "calm clear night", "light": "warm lamp light with soft shadows",
                    "camera": "eye level, 35 mm lens, shallow depth of field", "grade": "warm amber, cosy documentary look",
                    "details": details, "avoid": _AVOID}, "motion": motion}
     if label:
@@ -56,25 +56,25 @@ def _shot(subject: str, moment: str, people: str, setting: str, details: str, mo
     return s
 
 
-HOME = "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants"
+# owner 2026-12-23: never show a family (or any people) here, "it looks weird"; the words stay, the pictures are objects
 DESK = "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind"
+HILL = "a quiet rocky hilltop in Andhra Pradesh at night, an old South Indian stone temple on the next hill"
 SHOTS = [
-    [_shot("an Indian family of three generations sitting close together on a sofa, watching a glowing television",
-           "everyone leans in, absorbed in the story", "grandmother in a cotton saree, parents in simple home clothes, "
-           "two children, all seen from behind", HOME, "steel tumblers of tea, a shawl over the sofa, soft rim light", "zoom_in",
-           "JOIN OUR FAMILY"),
-     _shot("a brass telescope, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+    [_shot("a brass telescope on a tripod pointing at a sky full of stars above an old stone temple",
+           "the Milky Way glows over the temple tower", "no people visible", HILL,
+           "fine brass scratches, weathered granite, tiny oil lamps glowing at the temple", "zoom_in", "JOIN OUR FAMILY"),
+     _shot("a brass compass, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
            "the lamp lights them one beside the other", "no people visible", DESK,
            "fine brass scratches, dry palm-leaf edges, dust in the lamp light", "pan_right")],
-    [_shot("close view of two hands holding a phone and typing a message with both thumbs",
-           "someone shares a thought about the story", "an Indian adult's hands with a simple thread bracelet, face not visible",
-           HOME, "the phone screen is a plain soft glow, a tea glass on the table", "zoom_in"),
+    [_shot("a phone lying on a desk beside a glass of tea, its screen a plain soft glow",
+           "the phone lights up in the quiet room", "no people visible", DESK,
+           "steam rising from the tea, a closed notebook, warm reflections on the wood", "zoom_in"),
      _shot("a stack of old books, research papers and an open notebook with a pen on a desk",
            "the evidence behind the story lies ready to read", "no people visible", DESK,
            "worn book spines without readable words, paper clips, a magnifying glass", "pan_left")],
 ]
-VISUAL = ["an Indian family on a sofa watching a glowing television, seen from behind",
-          "hands typing on a phone, then a desk with books and research papers"]
+VISUAL = ["a brass telescope under a starry sky near an old stone temple, no people",
+          "a glowing phone beside a glass of tea, then a desk with books and research papers, no people"]
 SEARCH = ["Palm-leaf manuscript", "Old books library"]
 
 

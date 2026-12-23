@@ -2805,36 +2805,36 @@
    "chapter": 3,
    "search": "Palm-leaf manuscript",
    "visual_type": "ai_image",
-   "visual": "an Indian family on a sofa watching a glowing television, seen from behind",
+   "visual": "a brass telescope under a starry sky near an old stone temple, no people",
    "shots": [
     {
      "still": {
-      "subject": "an Indian family of three generations sitting close together on a sofa, watching a glowing television",
-      "moment": "everyone leans in, absorbed in the story",
-      "people": "grandmother in a cotton saree, parents in simple home clothes, two children, all seen from behind",
-      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
-      "weather": "calm evening indoors",
-      "light": "warm lamp light with a soft glow from the screen",
+      "subject": "a brass telescope on a tripod pointing at a sky full of stars above an old stone temple",
+      "moment": "the Milky Way glows over the temple tower",
+      "people": "no people visible",
+      "setting": "a quiet rocky hilltop in Andhra Pradesh at night, an old South Indian stone temple on the next hill",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
       "camera": "eye level, 35 mm lens, shallow depth of field",
       "grade": "warm amber, cosy documentary look",
-      "details": "steel tumblers of tea, a shawl over the sofa, soft rim light",
-      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+      "details": "fine brass scratches, weathered granite, tiny oil lamps glowing at the temple",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
      },
      "motion": "zoom_in",
      "label": "JOIN OUR FAMILY"
     },
     {
      "still": {
-      "subject": "a brass telescope, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "subject": "a brass compass, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
       "moment": "the lamp lights them one beside the other",
       "people": "no people visible",
       "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
-      "weather": "calm evening indoors",
-      "light": "warm lamp light with a soft glow from the screen",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
       "camera": "eye level, 35 mm lens, shallow depth of field",
       "grade": "warm amber, cosy documentary look",
       "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
-      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
      },
      "motion": "pan_right"
     }
@@ -2847,20 +2847,20 @@
    "chapter": 3,
    "search": "Old books library",
    "visual_type": "ai_image",
-   "visual": "hands typing on a phone, then a desk with books and research papers",
+   "visual": "a glowing phone beside a glass of tea, then a desk with books and research papers, no people",
    "shots": [
     {
      "still": {
-      "subject": "close view of two hands holding a phone and typing a message with both thumbs",
-      "moment": "someone shares a thought about the story",
-      "people": "an Indian adult's hands with a simple thread bracelet, face not visible",
-      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
-      "weather": "calm evening indoors",
-      "light": "warm lamp light with a soft glow from the screen",
+      "subject": "a phone lying on a desk beside a glass of tea, its screen a plain soft glow",
+      "moment": "the phone lights up in the quiet room",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
       "camera": "eye level, 35 mm lens, shallow depth of field",
       "grade": "warm amber, cosy documentary look",
-      "details": "the phone screen is a plain soft glow, a tea glass on the table",
-      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+      "details": "steam rising from the tea, a closed notebook, warm reflections on the wood",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
      },
      "motion": "zoom_in"
     },
@@ -2870,12 +2870,12 @@
       "moment": "the evidence behind the story lies ready to read",
       "people": "no people visible",
       "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
-      "weather": "calm evening indoors",
-      "light": "warm lamp light with a soft glow from the screen",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
       "camera": "eye level, 35 mm lens, shallow depth of field",
       "grade": "warm amber, cosy documentary look",
       "details": "worn book spines without readable words, paper clips, a magnifying glass",
-      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
      },
      "motion": "pan_left"
     }
