@@ -325,12 +325,9 @@ B("ఈ కథలో ప్రతి లైన్ వెనక, ఏ ఎస్ ఐ
       "the evidence on the table", "cloth-bound volumes, page markers, a magnifying glass",
       "medium shot, 50 mm lens", P=NOBODY)], search=T_ALAM)
 B("నంద్యాల జిల్లా, కొత్తపల్లి మండలం. నల్లమల కొండల మధ్య ఒక చిన్న ఊరు.",
-  "Nandhyaala jillaa, Kotthapalli mandalam. Nallamala kondala madhya oka chinna ooru.", 1, [
-    S("river", "a small Andhra village of tiled houses on a hill slope above a wide river among rocky hills",
-      "a quiet morning view of the village above the water",
-      "neem trees, a dirt road, cattle, smoke from one kitchen, the river beyond",
-      "wide high-angle shot, 24 mm lens", P=DEVOTEES, motion="pan_right"),
-    F("india village", T_RIVER)], tag="place", search=T_RIVER)
+  "Nandhyaala jillaa, Kotthapalli mandalam. Nallamala kondala madhya oka chinna ooru.", 1,
+  scene=MAP([(KURNOOL, "KURNOOL", 0.3), (MUCHUMARRI, "MUCHUMARRI", 1.1), (SANGAM, "SANGAMESWARAM", 1.9),
+             (SRISAILAM, "SRISAILAM", 2.8)], [[77.9, 15.75], [79.0, 16.2]]), tag="place", search=T_RIVER)
 B("ఆ ఊరి పేరే సంగమేశ్వరం. సంగమం అంటే, నదులు కలిసే చోటు.",
   "Aa oori pere Sangameshwaram. Sangamam ante, nadhulu kalise chotu.", 1, [
     S("river", "two rivers of slightly different colours meeting in one wide bed between rocky hills",
@@ -429,11 +426,9 @@ B("అందుకే దీన్ని ఇక్కడ వేపదారు �
                 "prayer at the threshold", "bangles, flowers, a brass bell rope", "close-up, 50 mm lens",
                 P=DEVOTEES)], tag="neem", search=T_SUB)
 B("ఇదే కృష్ణ, ఇక్కడి నుంచి నల్లమల అడవుల్లోకి శ్రీశైలం వైపు వెళ్తుంది.",
-  "Idhe Krishna, ikkadi nunchi Nallamala adavulloki Srisailam vaipu velthundhi.", 1, [
-    F("nallamala forest", T_RIVER, "pan_right"),
-    S("river", "the Krishna river winding through deep green forested hills", "the river heading into the forest",
-      "a long bend, steep green slopes, low clouds", "aerial wide shot, 24 mm lens", motion="pan_right")],
-  tag="srisailam", search=T_RIVER)
+  "Idhe Krishna, ikkadi nunchi Nallamala adavulloki Srisailam vaipu velthundhi.", 1,
+  scene=MAP([(SANGAM, "SANGAMESWARAM", 0.3), (SRISAILAM, "SRISAILAM", 2.0)], [[78.1, 15.85], [79.05, 16.25]],
+            routes=[(SANGAM, SRISAILAM, 0.9)]), tag="srisailam", search=T_RIVER)
 B("శ్రీశైలం మల్లికార్జునుడు... పన్నెండు జ్యోతిర్లింగాల్లో ఒకడు అని భక్తుల నమ్మకం.",
   "Srisailam Mallikaarjunudu... pannendu jyothirlingaallo okadu ani bhakthula nammakam.", 1, [
     P("Srisailam Mallikarjuna temple"),
@@ -461,10 +456,12 @@ B("డ్యామ్ కడితే, వెనకాల నది నీళ్
           "slow drone drift forward, steady", "slow small waves, no splashing", "wind, water lapping"),
       frm="text")], tag="dam", search=T_DAM)
 B("ఆ నీళ్ళ దారిలో ఊళ్ళు, పొలాలు, వందల ఏళ్ల పాత గుళ్ళు ఉన్నాయి.",
-  "Aa neella dhaarilo oollu, polaalu, vandhala ella paatha gullu unnaayi.", 2, [
-    S("kuda", "a group of small old stone temples on a river bank among fields", "the old temples before the flood",
-      "mossy stone, a banyan tree, a footpath, the river close by", "wide shot, 35 mm lens", motion="pan_left")],
-  tag="survey", search=T_ALAM)
+  "Aa neella dhaarilo oollu, polaalu, vandhala ella paatha gullu unnaayi.", 2,
+  scene=DOC(f"{IAR_SRC} 1978-79, p. 116", IAR79, "TEMPLES IN THE WATER'S PATH",
+            ["DOCUMENTATION OF TEMPLES SUBMERSIBLE UNDER SRISAILAM PROJECT.",
+             "The Temple Survey Project (Southern Region) has also undertaken the detailed documentation of major "
+             "temple-complexes getting submerged under the Srisailam, Project."],
+            "temple-complexes getting submerged under the Srisailam, Project."), tag="survey", search=T_ALAM)
 B("అప్పుడు ఆర్కియాలజికల్ సర్వే ఆఫ్ ఇండియా... అంటే ఏ ఎస్ ఐ, టైమ్‌తో పోటీ పడింది.",
   "Appudu Archaeological Survey of India... ante A S I, time tho potee padindhi.", 2, [
     S("dig", "Indian archaeologists of 1978 measuring an old temple wall with tapes, seen from behind",
@@ -533,8 +530,8 @@ B("అప్పుడే కట్టారు, మనం చూస్తున�
       "the tower being built", "wooden scaffolds, ropes, carved blocks, chisels",
       "wide shot, 28 mm lens", P="Chalukya-age masons in dhotis and head cloths, seen at a distance")],
   tag="periods", search=T_ALAM)
-B("ఒక రోజు టీమ్ లెక్క తప్పింది. గుంట అడుగున, మట్టిలో ఏదో మెరిసింది.",
-  "Oka roju team lekka thappindhi. Gunta aduguna, mattilo edho merisindhi.", 2, [
+B("ఒక రోజు ఎవరూ ఊహించనిది జరిగింది. గుంట అడుగున, మట్టిలో ఏదో మెరిసింది.",
+  "Oka roju evaruu oohinchanidhi jarigindhi. Gunta aduguna, mattilo edho merisindhi.", 2, [
     S("dig", "a glint of gold in dark trench soil under a worker's brush", "the first glint",
       "a brush, crumbs of soil, a tiny bright curve of metal", "macro close-up, 100 mm lens", P=NOBODY, v=(
           "a soft brush sweeps dark soil at the bottom of a trench.",
@@ -594,10 +591,14 @@ B("అలాంటి చోటుని నీళ్ళకి వదిలే�
       "storm clouds, wind in the palms, the river rising at the bank", "wide shot, 24 mm lens",
       motion="zoom_out")], search=T_ALAM)
 B("అప్పుడు ఏ ఎస్ ఐ ఒక దిమ్మతిరిగే నిర్ణయం తీసుకుంది.",
-  "Appudu A S I oka dhimmathirige nirnayam theesukundhi.", 2, [
-    S("office", "an officer's hand signing a file order on a desk, a temple drawing beside it",
-      "the decision is signed", "a fountain pen, a rubber stamp, a cup of tea, the temple elevation drawing",
-      "close-up, 50 mm lens", P="an Indian government officer of 1978, only his hand and shirt cuff visible")],
+  "Appudu A S I oka dhimmathirige nirnayam theesukundhi.", 2,
+  scene=DOC("National Culture Fund, Ministry of Culture: Monuments of Telangana under Hyderabad Circle", NCF,
+            "THE DECISION",
+            ["The Kudavelly Sangameswara temple was originally located at the meeting point of Tungabhadra and "
+             "Krishna river, 20 km (12 mi) north east from the current site at Kudavelly village.",
+             "It was shifted to Alampur in 1979 when the original site got submerged due to the construction of "
+             "Srisailam dam."],
+            "It was shifted to Alampur in 1979 when the original site got submerged"), tag="decide",
   search=T_ALAM)
 B("మొత్తం గుడిని ఊడదీసి, వేరే చోట మళ్ళీ కట్టాలి!",
   "Mottham gudini oodadheesi, vere chota mallii kattaali!", 2, [
@@ -709,8 +710,8 @@ B("పాత గుడి పునాది ఎంత లోతులో ఉం
     S("dig", "a deep narrow trench cut down beside the old foundation where a temple's sanctum once stood",
       "looking down into the deep cut", "a long wooden ladder, layered soil and stone, a measuring staff",
       "high-angle shot looking down, 24 mm lens")], tag="foundation", search=T_ALAM)
-B("ఏ ఎస్ ఐ రిపోర్ట్ ప్రకారం, గర్భగుడి కింద ఏడు పాయింట్ నాలుగు ఐదు మీటర్ల లోతులో, మొదటి లెవెల్ దొరికింది.",
-  "A S I report prakaaram, garbhagudi kindha edu point naalugu aidhu meterla lothulo, modhati level dhorikindhi.",
+B("ఏ ఎస్ ఐ రిపోర్ట్ చూడండి. గర్భగుడి కింద, ఏడు పాయింట్ నాలుగు ఐదు మీటర్ల లోతులో మొదటి లెవెల్!",
+  "A S I report choodandi. Garbhagudi kindha, edu point naalugu aidhu meterla lothulo modhati level!",
   3, [S("dig", "the bottom of a very deep archaeological trench with layers of brown earth and flat stone slabs",
         "the deepest layer reached", "alternating layers of packed earth and rough stone slabs, a ladder",
         "low-angle shot from the trench floor, 20 mm lens", label="7.45 M")], tag="foundation", search=T_ALAM)
@@ -730,10 +731,13 @@ B("ఆ మట్టిలో ఒక రాతి ముక్క. దాని �
       "the inscribed slab out of the soil", "worn Chalukyan letters, soil on the edges, a brush",
       "close-up, 85 mm lens", P="an archaeology worker, only his hands visible")], tag="agadi", search=T_ALAM)
 B("అగడికోల శ్రీ... ఆరో శతాబ్దం మొదటి నాటి చాళుక్యుల లిపి అని రిపోర్ట్.",
-  "Agadikola Sri... aaro shathaabdham modhati naati Chaalukyula lipi ani report.", 3, [
-    S("office", "a rubbing of six carved letters pinned on a board beside a magnifying glass",
-      "the letters being studied", "black-and-white rubbing paper, a lens, notes", "close-up, 50 mm lens",
-      P=NOBODY, label="AGADIKOLA SRI")], tag="agadi", search=T_ALAM)
+  "Agadikola Sri... aaro shathaabdham modhati naati Chaalukyula lipi ani report.", 3,
+  scene=DOC(f"{IAR_SRC} 1982-83, p. 9", IAR83, "SIX LETTERS IN THE FOUNDATION",
+            ["These details were necessary for reconstructing the complex at a new site.",
+             "in phase - III an inscribed slab containing six letters \u201cAgadikola Sri\u201d in Chalukyan "
+             "characters dateable to early sixth century AD was found."],
+            "six letters \u201cAgadikola Sri\u201d in Chalukyan characters dateable to early sixth century AD"),
+  tag="agadi", search=T_ALAM)
 B("అలా పాత గుడి, కొత్త ఊరిలో రాయి రాయిగా మళ్ళీ లేచి నిలబడింది.",
   "Alaa paatha gudi, kottha oorilo raayi raayigaa mallii lechi nilabadindhi.", 3, [
     P(T_ALAM, "zoom_out"),
@@ -750,8 +754,8 @@ B("ఇరవై మూడు గుళ్ళు! వాటినీ విప్
   "Iravai moodu gullu! Vaatinee vippi, konchem etthaina chotiki maarchaaru.", 3,
   scene=SPLIT(T_ALAM, "SANGAMESVARA", "Papanasi temples Alampur", "PAPANASI: 23 TEMPLES"), tag="papanasi",
   callout="23", sub="పాపనాశి గుళ్ళు", search="Papanasi temples Alampur")
-B("ఇక్కడితో ఆగలేదు. ఈ గుడి వయసు మీదే పెద్ద గొడవ ఉంది.",
-  "Ikkaditho aagaledhu. Ee gudi vayasu meedhe peddha godava undhi.", 3, [
+B("ఇక్కడితో ఆగలేదు. ఇంత పెద్ద ప్రాజెక్ట్ తర్వాత కూడా, ఈ గుడి వయసు మీదే పెద్ద గొడవ ఉంది.",
+  "Ikkaditho aagaledhu. Intha peddha project tharvaatha kuudaa, ee gudi vayasu meedhe peddha godava undhi.", 3, [
     S("office", "two old reports lying open side by side on a desk, different dates circled in pencil",
       "two answers to one question", "faded paper, pencil circles, a magnifying glass",
       "top-down shot, 35 mm lens", P=NOBODY)], tag="date", search=T_ALAM)
@@ -767,11 +771,6 @@ B("కింద అదే పేజీలో, పులకేశి టూ క�
   "Kindha adhe pejeelo, Pulakeshi Two kante mundhe kattina gudi ani undhi.", 3, [
     S("office", "a finger pointing at a printed line lower on a government page", "the second date on the page",
       "a printed paragraph, a pencil underline", "close-up, 50 mm lens", P=NOBODY)], tag="date", search=T_ALAM)
-B("ఒకే పేజీ, రెండు జవాబులు. ఇందులో ఏది నిజం?",
-  "Oke pejee, rendu javaabulu. Indhulo edhi nijam?", 3, [
-    S("office", "two pencil circles on one printed page, one crossed out", "the clash on one page",
-      "a pencil, an eraser, the printed page", "top-down close-up, 50 mm lens", P=NOBODY)], tag="date",
-  search=T_ALAM)
 B("కానీ పులకేశి టూ పాలన, ఆరు వందల నలభై రెండులోనే ముగిసింది. కథ అడ్డం తిరిగింది!",
   "Kaani Pulakeshi Two paalana, aaru vandhala nalabhai rendulone mugisindhi. Katha addam thirigindhi!", 3,
   scene=CHECK("ఈ గుడి ఎప్పటిది?", [("740 AD, పులకేశి II (NCF హెడ్డింగ్)", False, 0.6),
@@ -782,6 +781,11 @@ B("కానీ పులకేశి టూ పాలన, ఆరు వంద�
 B("ఏ ఎస్ ఐ తవ్వకాల రిపోర్ట్ ఎనిమిదో శతాబ్దం అంది. గుడి బోర్డ్ ఇంకో రాజు పేరు చెబుతుంది.",
   "A S I thavvakaala report enimidho shathaabdham andhi. Gudi board inko raaju peru chebuthundhi.", 3, [
     P(T_ALAM, "pan_left")], tag="date", search=T_ALAM)
+B("నాలుగు ఆధారాలు, నాలుగు జవాబులు. ఇందులో ఏది నిజం?",
+  "Naalugu aadhaaraalu, naalugu javaabulu. Indhulo edhi nijam?", 3, [
+    S("office", "four pencil circles on printed pages laid side by side, one crossed out", "four answers at once",
+      "a pencil, an eraser, printed pages, a magnifying glass", "top-down close-up, 50 mm lens", P=NOBODY)],
+  tag="date", search=T_ALAM)
 B("ఒక్క మాటలో, ఎగ్జాక్ట్ డేట్ మీద ఎక్స్‌పర్ట్స్ ఇంకా ఒక్క మాట మీదకి రాలేదు.",
   "Okka maatalo, exact date meedha experts inkaa okka maata meedhaki raaledhu.", 3, [
     S("alam", "the old temple's tower against a cloudy sky, half in shadow", "the unanswered date",
@@ -800,10 +804,9 @@ B("సరే. మరి నీళ్ళలో మునిగే ఆ మొద�
     S("sub", "the stone tower of the temple in the reservoir at noon, glare on the water", "back to the first temple",
       "heat haze, a dragonfly, the hills pale", "wide shot, 35 mm lens", motion="pan_right")], search=T_SUB)
 B("దాన్ని ఎవరూ తరలించలేదు. డ్యామ్ నీళ్ళు వచ్చాయి, గుడి అక్కడే మునిగింది.",
-  "Dhaanni evaruu tharalinchaledhu. Dam neellu vachaayi, gudi akkade munigindhi.", 4, [
-    S("emer", "an old stone Shiva temple at the edge of rising water, the first waves at its steps",
-      "the water reaching the steps", "a stone nandi half in water, wet steps, a dark sky",
-      "medium-wide shot, 35 mm lens")], tag="stayed", search=T_SUB)
+  "Dhaanni evaruu tharalinchaledhu. Dam neellu vachaayi, gudi akkade munigindhi.", 4,
+  scene=MAP([(SANGAM, "SANGAMESWARAM: STAYED", 0.4), (DAM_LL, "SRISAILAM DAM", 1.6)],
+            [[78.1, 15.85], [79.05, 16.25]], routes=[(DAM_LL, SANGAM, 2.2)]), tag="stayed", search=T_SUB)
 B("ప్రతి ఏడాది వానలు పడితే, శ్రీశైలం రిజర్వాయర్ నిండుతుంది.",
   "Prathi edaadhi vaanalu padithe, Srisailam reservoir nindu thundhi.", 4, [
     F("monsoon rain river", T_DAM), S("dam", "monsoon rain falling on a huge reservoir among hills",
@@ -825,11 +828,10 @@ B("చివరికి శిఖరం కూడా కనిపించద�
       "nothing left above the water", "a ring of marigolds floating, faint ripples, hills",
       "wide shot, 35 mm lens", motion="zoom_out")], tag="cycle", search=T_SUB)
 B("న్యూస్ రిపోర్ట్స్ ప్రకారం, ఆరు నుంచి ఎనిమిది నెలలు... గుడి నీళ్ళలోనే.",
-  "News reports prakaaram, aaru nunchi enimidhi nelalu... gudi neellalone.", 4, [
-    S("sub", "a calendar of months drawn as water marks rising and falling on the temple tower's stone",
-      "the high water line on the tower", "dark wet bands on the stone, algae lines, a dry upper part",
-      "close-up of the tower stone, 50 mm lens", label="6-8 MONTHS", label_te="నీళ్ళ కింద")], tag="months",
-  search=T_SUB)
+  "News reports prakaaram, aaru nunchi enimidhi nelalu... gudi neellalone.", 4,
+  scene=CHECK("ప్రతి ఏడాది జలాధివాసం", [("నీళ్ళు మెట్ల మీదకి", True, 0.5), ("గర్భగుడిలోకి నీళ్ళు", True, 1.3),
+                                        ("శిఖరం కూడా మునక", True, 2.1), ("6-8 నెలలు నీళ్ళ కిందే", True, 3.0)]),
+  tag="months", search=T_SUB)
 B("అంటే, ఏడాదిలో సగానికి పైగా ఈ దేవుడు నీళ్ళ కిందే ఉంటాడు.",
   "Ante, edaadhilo sagaaniki paigaa ee dhevudu neella kindhe untaadu.", 4, [
     S("sanc", "a stone linga seen through clear green water inside a flooded sanctum, a fish passing",
@@ -927,10 +929,14 @@ B("ఒకటి ఎనిమిదో శతాబ్దం నాటి తె�
       "black rubbing paper, chalk, a ruler", "top-down shot, 50 mm lens", P=NOBODY, label="8TH CENTURY")],
   tag="inscr", search=T_ALAM)
 B("ఇంకోటి సెవెంటీన్ ట్వెంటీ ఫోర్ నాటిది. సంగమేశ్వరుడికి భూమి దానం చేసిన రికార్డ్.",
-  "Inkoti seventeen twenty four naatidhi. Sangameshwaruduki bhoomi dhaanam chesina record.", 5, [
-    S("kuda", "a carved temple doorway with a long inscription on its frame, a lamp below", "the grant record",
-      "Telugu letters on the door frame, flowers, a lamp", "medium close-up, 50 mm lens", P=NOBODY)],
-  tag="inscr", search=T_ALAM)
+  "Inkoti seventeen twenty four naatidhi. Sangameshwaruduki bhoomi dhaanam chesina record.", 5,
+  scene=DOC(f"{IAR_SRC} 1978-79, pp. 76-77", IAR79, "TWO INSCRIPTIONS, KUDAVELLI",
+            ["One of the two inscriptions engraved on the wall of the central shrine of the Kudali-Sangamesvara "
+             "temple and written in Telugu-Kannada characters of the eighth century A.D.",
+             "The other one, in Telugu language and characters, engraved on the doorway of the mukhamandapa, is "
+             "dated in Saka 1646 (A.D. 1724); it records the grant of land ... and also the gifts to the principal "
+             "deity Sangamesvara."],
+            "the gifts to the principal deity Sangamesvara."), tag="inscr", search=T_ALAM)
 B("అంటే, పదిహేను వందల ఏళ్ళకు పైగా, ఈ సంగమం దగ్గర మనుషులు దేవుణ్ణి కొలుస్తూనే ఉన్నారు.",
   "Ante, padhihenu vandhala ellaku paigaa, ee sangamam dhaggara manushulu dhevunni kolusthoone unnaaru.", 5, [
     S("myth", "generations of worshippers' oil lamps glowing along the steps of a river confluence at night",
@@ -965,9 +971,10 @@ B("నెలల తరబడి నీళ్ళలో ఉన్నా, ఆ వ�
           "very slow push in at floor level", "trembling reflections, one water drop, small flame",
           "a water drop, a faint bell"), frm="still")], tag=["open", "neem"], search=T_SUB)
 B("అది నిజంగా చెక్కేనా? ఎవరైనా సైంటిఫిక్‌గా టెస్ట్ చేసిన రికార్డ్ మాకు దొరకలేదు.",
-  "Adhi nijamgaa chekkenaa? Evarainaa scientific gaa test chesina record maaku dhorakaledhu.", 5, [
-    S("office", "an empty laboratory table with a microscope and a blank sample tray", "the test nobody has done",
-      "a microscope, an empty tray, a notebook with a question mark", "medium shot, 50 mm lens", P=NOBODY)],
+  "Adhi nijamgaa chekkenaa? Evarainaa scientific gaa test chesina record maaku dhorakaledhu.", 5,
+  scene=CHECK("వేప లింగం: మనకు తెలిసింది", [("భక్తుల నమ్మకం: వేప చెక్క", True, 0.6),
+                                          ("నెలల తరబడి నీళ్ళ కింద", True, 1.6),
+                                          ("సైంటిఫిక్ టెస్ట్ రికార్డ్", False, 2.8)]),
   tag=["open", "neem"], search=T_SUB)
 B("నమ్మేవాళ్ళకి అది దేవుడి మహిమ. ప్రశ్నించేవాళ్ళకి, ఇంకా జవాబు దొరకని పజిల్.",
   "Nammevaallaki adhi dhevudi mahima. Prashninchevaallaki, inkaa javaabu dhorakani puzzle.", 5, [
@@ -1191,13 +1198,13 @@ def at(prefix):
 
 
 board["shorts"] = [
-    {"from": at("ఒక రోజు టీమ్"), "to": at("అలాంటి చోటుని"),
+    {"from": at("ఒక రోజు ఎవరూ"), "to": at("అలాంటి చోటుని"),
      "title": "గుడి కింద రోమన్ బంగారం! | Roman Gold Under a Telugu Temple"},
-    {"from": at("ఇక్కడి లింగాన్ని"), "to": at("చెక్క నెలల తరబడి"),
+    {"from": at("ఆ కలయిక ఒడ్డునే"), "to": at("చెక్క నెలల తరబడి"),
      "title": "వేప చెక్క శివలింగం?! | Sangameswaram Neem Linga Telugu"},
-    {"from": at("ఇక్కడితో ఆగలేదు"), "to": at("ఒక్క మాటలో"),
+    {"from": at("ఇక్కడితో ఆగలేదు"), "to": at("నాలుగు ఆధారాలు"),
      "title": "ఒకే పేజీలో రెండు డేట్లు?! | Alampur Temple Date Mystery Telugu"},
-    {"from": at("ఇప్పుడు ఒకసారి"), "to": at("ఏది కరెక్ట్"),
+    {"from": at("మళ్ళీ దర్శనం"), "to": at("ఏది కరెక్ట్"),
      "title": "గుడిని తరలించాలా, వదిలేయాలా? | Two Sangameswara Temples Telugu"},
 ]
 
