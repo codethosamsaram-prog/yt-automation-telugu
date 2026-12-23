@@ -113,21 +113,11 @@ class Clipper:
             except Exception as exc:  # noqa: BLE001
                 print(j["id"], "first frame unreadable, text only:", exc)
         fr = self.pipe(**kw).frames[0]
-        try:                      # a checked pattern over the clip (Kailasa 2026-12-23): try up to 2 other seeds
+        try:       # a checked pattern over the clip (Kailasa 2026-12-23). Only reported: 9 tries with other seeds gave the
+            # same grid (Rs 58 wasted), the first picture causes it. ytauto/clip_judge.py drops such a clip.
             import grid_check
             import numpy as np
-            grid = lambda f: grid_check.strength(np.stack([np.asarray(x) for x in f[::14]]).mean(-1) * 255)  # noqa: E731
-            best = grid(fr)
-            print(j["id"], f"grid {best:.1f}")
-            for k in (1, 2):
-                if best < grid_check.LIMIT:
-                    break
-                kw["generator"] = torch.Generator("cuda").manual_seed(int(j.get("seed", 7)) + 7919 * k)
-                alt = self.pipe(**kw).frames[0]
-                g = grid(alt)
-                print(j["id"], f"grid {g:.1f} with seed {k + 1}")
-                if g < best:
-                    fr, best = alt, g
+            print(j["id"], f"grid {grid_check.strength(np.stack([np.asarray(x) for x in fr[::14]]).mean(-1) * 255):.1f}")
         except Exception as exc:  # noqa: BLE001
             print("grid check failed:", exc)
         gen_s = time.time() - t
