@@ -2908,9 +2908,9 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the young giant warrior stands on wet sand holding the other giant above his head.",
-      "t1": "he takes one slow heavy step towards the waves.",
-      "t2": "a wave breaks and foam runs past his feet.",
+      "t0": "two giant warriors grip each other on the wet sand under a stormy sky.",
+      "t1": "they strain against each other, almost still.",
+      "t2": "waves break slowly behind them and their cloth blows.",
       "camera": "locked low shot",
       "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "crashing waves, thunder, heavy footsteps"
@@ -4287,9 +4287,9 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the calm giant head rests on the rocky peak at dawn, eyes open, looking down.",
-      "t1": "dust drifts slowly over the far battlefield.",
-      "t2": "the dawn light warms the side of his face.",
+      "t0": "the young warrior looks down from the rocky peak at the vast battlefield, seen from behind.",
+      "t1": "dust drifts slowly over the far armies.",
+      "t2": "his hair and cloth move in the dawn wind.",
       "camera": "very slow smooth push-in",
       "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "wind, distant war drums, a low choir"

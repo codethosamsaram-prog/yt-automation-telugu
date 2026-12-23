@@ -4639,9 +4639,9 @@
      "motion": "zoom_in",
      "label": "WILL IT OPEN?",
      "clip": {
-      "t0": "the cobra-carved iron door glows with thin gold light at its edges.",
-      "t1": "the glow brightens slowly.",
-      "t2": "dust drifts in the beams.",
+      "t0": "a tall door with two cobra shapes glows at the end of a dark hall.",
+      "t1": "the light at its edges brightens slowly.",
+      "t2": "dust drifts in the glow.",
       "camera": "very slow pull back",
       "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a deep drone, a single temple bell, silence"

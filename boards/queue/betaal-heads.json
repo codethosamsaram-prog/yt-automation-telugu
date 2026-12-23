@@ -525,9 +525,9 @@
      "motion": "zoom_in",
      "label": "HEADS SWAPPED!",
      "clip": {
-      "t0": "the young woman kneels between two still young men on the temple floor, a golden glow around them.",
-      "t1": "the golden glow pulses softly.",
-      "t2": "lamp flames flicker and she draws a slow breath.",
+      "t0": "the young woman in red kneels in the dark temple before the great goddess.",
+      "t1": "lamp flames flicker around her.",
+      "t2": "she draws a slow breath as soft light grows on the goddess.",
       "camera": "very slow smooth push-in",
       "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a deep temple bell, a soft divine hum, a gasp"
@@ -2616,9 +2616,9 @@
      "motion": "zoom_in",
      "label": "LIFE!",
      "clip": {
-      "t0": "two young men sit up on the temple floor in a swirl of golden light.",
-      "t1": "they breathe and slowly turn their heads.",
-      "t2": "the golden light drifts and fades a little.",
+      "t0": "two young men in white kneel in the lamp-lit temple, seen from behind.",
+      "t1": "they slowly raise their heads.",
+      "t2": "a golden glow grows softly in front of them.",
       "camera": "very slow smooth push-in",
       "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a rising divine hum, a gasp, a temple bell"
@@ -2990,9 +2990,9 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the shrouded spirit floats in the night air above the king, near the twisted tree.",
-      "t1": "its shroud ripples as it drifts slowly away from him.",
-      "t2": "mist rolls low over the ground.",
+      "t0": "the king stands in the burning ground with the shrouded body over his shoulder.",
+      "t1": "mist rolls slowly past his feet.",
+      "t2": "embers drift up from the fires.",
       "camera": "locked wide shot",
       "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a whoosh, a fading laugh, an owl"
@@ -4140,9 +4140,9 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the king stands beside the ritual fire with his sword raised.",
+      "t0": "the king leans over the ritual fire, his sword held out in a bright line.",
       "t1": "the flames leap a little higher.",
-      "t2": "sparks rise and firelight moves along the blade.",
+      "t2": "sparks stream past the still blade.",
       "camera": "locked low shot, very slow push-in",
       "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a ring of steel, a roar of fire"
