@@ -200,8 +200,8 @@
     27,
     28,
     45,
-    122,
-    123
+    124,
+    125
    ],
    "status": "fact",
    "sources": [
@@ -288,7 +288,7 @@
     42,
     43,
     44,
-    83
+    85
    ],
    "status": "fact",
    "sources": [
@@ -380,10 +380,10 @@
    "claim": "Vikram and Pragyan were built to work for one lunar day (about 14 Earth days).",
    "beats": [
     8,
-    72,
-    73,
     74,
-    95
+    75,
+    76,
+    97
    ],
    "status": "fact",
    "sources": [
@@ -395,8 +395,8 @@
   {
    "claim": "The 26 kg Pragyan rover travelled about 103 metres in ten days.",
    "beats": [
-    75,
-    78
+    77,
+    80
    ],
    "status": "fact",
    "sources": [
@@ -409,8 +409,8 @@
   {
    "claim": "LIBS confirmed sulphur near the south pole, which orbiters could not do.",
    "beats": [
-    79,
-    80
+    81,
+    82
    ],
    "status": "fact",
    "sources": [
@@ -422,14 +422,14 @@
   {
    "claim": "23 APXS measurements show uniform ferroan anorthosite, supporting the lunar magma ocean hypothesis.",
    "beats": [
-    81,
-    82,
-    86,
     83,
     84,
+    88,
     85,
+    86,
     87,
-    94
+    89,
+    96
    ],
    "status": "fact",
    "sources": [
@@ -442,11 +442,11 @@
   {
    "claim": "ChaSTE measured a peak surface temperature of 355 K (82 C) against an expected 330 K (57 C), because of a 6 degree sunward slope.",
    "beats": [
-    88,
-    89,
     90,
     91,
-    94
+    92,
+    93,
+    96
    ],
    "status": "fact",
    "sources": [
@@ -458,9 +458,9 @@
   {
    "claim": "Poleward slopes steeper than about 14 degrees could harbour water ice (a model result, not a discovery).",
    "beats": [
-    92,
-    93,
-    124
+    94,
+    95,
+    126
    ],
    "status": "fact",
    "sources": [
@@ -472,11 +472,11 @@
   {
    "claim": "The hop: Vikram rose about 40 cm and landed 30-40 cm away; put to sleep on 4 September 2023.",
    "beats": [
-    96,
-    97,
     98,
     99,
-    100
+    100,
+    101,
+    102
    ],
    "status": "fact",
    "sources": [
@@ -489,8 +489,8 @@
   {
    "claim": "ISRO tried to contact the lander and rover from 22 September 2023; no signal came.",
    "beats": [
-    101,
-    102
+    103,
+    104
    ],
    "status": "fact",
    "sources": [
@@ -504,13 +504,13 @@
    "claim": "On 12 December 2023 NASA's LRO, 100 km away, got a laser return from the 5 cm retroreflector on Vikram, on the eighth try; it needs no power and can last for decades.",
    "beats": [
     6,
-    103,
-    104,
     105,
     106,
     107,
     108,
-    109
+    109,
+    110,
+    111
    ],
    "status": "fact",
    "sources": [
@@ -522,11 +522,11 @@
   {
    "claim": "The propulsion module was moved from lunar orbit to Earth orbit.",
    "beats": [
-    110,
-    111,
     112,
     113,
-    114
+    114,
+    115,
+    116
    ],
    "status": "fact",
    "sources": [
@@ -539,11 +539,11 @@
    "claim": "On 9 December 2026 ISRO's Chandrayaan-4 sample arm demonstration was reported; about 500-600 cubic centimetres of soil are planned; the Cabinet approved Rs 2,104.06 crore and an Indian Moon landing is planned by 2040.",
    "beats": [
     7,
-    115,
-    116,
     117,
     118,
-    119
+    119,
+    120,
+    121
    ],
    "status": "fact",
    "sources": [
@@ -585,8 +585,8 @@
   {
    "claim": "The rover talks only to the lander; the Chandrayaan-2 orbiter is a contingency link.",
    "beats": [
-    76,
-    77
+    78,
+    79
    ],
    "status": "fact",
    "sources": [
@@ -611,7 +611,7 @@
   {
    "claim": "The minister's figures: Russia's mission Rs 16,000 crore, Chandrayaan-3 about Rs 600 crore.",
    "beats": [
-    121
+    123
    ],
    "status": "fact",
    "sources": [
@@ -633,13 +633,13 @@
    "title": "చంద్రుడి మట్టి తమిళనాడులో?! | Moon Soil from Namakkal"
   },
   {
-   "from": 84,
-   "to": 91,
+   "from": 86,
+   "to": 93,
    "title": "చంద్రుడి మీద నిప్పుల సముద్రం! | Moon's Magma Ocean"
   },
   {
-   "from": 101,
-   "to": 109,
+   "from": 103,
+   "to": 111,
    "title": "చనిపోయిన విక్రమ్ జవాబిచ్చింది! | NASA Pings Vikram"
   }
  ],
@@ -2588,6 +2588,89 @@
    }
   },
   {
+   "narration": "ఇక్కడిదాకా చూశారంటే, మీరు మా ఫ్యామిలీనే. స్పేస్, హిస్టరీ, సైన్స్, మన గుడులు... రోజూ కలిసి నాలెడ్జ్ పెంచుకుందాం. దయచేసి లైక్ చేసి, సబ్‌స్క్రైబ్ చేసుకోండి.",
+   "narration_roman": "Ikkadidaakaa choosaarante, meeru maa family ne. Space, History, Science, Mana gudulu... rojuu kalisi knowledge penchukundaam. Dayachesi like chesi, subscribe chesukondi.",
+   "chapter": 3,
+   "search": "Palm-leaf manuscript",
+   "visual_type": "ai_image",
+   "visual": "an Indian family on a sofa watching a glowing television, seen from behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "an Indian family of three generations sitting close together on a sofa, watching a glowing television",
+      "moment": "everyone leans in, absorbed in the story",
+      "people": "grandmother in a cotton saree, parents in simple home clothes, two children, all seen from behind",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "steel tumblers of tea, a shawl over the sofa, soft rim light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in",
+     "label": "JOIN OUR FAMILY"
+    },
+    {
+     "still": {
+      "subject": "a brass telescope, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "moment": "the lamp lights them one beside the other",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "మీకేం అనిపిస్తుందో కామెంట్ చేయండి. ప్రతి ఒక్కటీ నేనే చదువుతాను. ఆధారాలన్నీ డిస్క్రిప్షన్‌లో ఇచ్చాను. సరే, మళ్ళీ కథలోకి.",
+   "narration_roman": "Meekem anipisthundo comment cheyandi. Prathi okkatii nene chaduvuthaanu. Aadhaaraalannii description lo ichaanu. Sare, mallii kathaloki.",
+   "chapter": 3,
+   "search": "Old books library",
+   "visual_type": "ai_image",
+   "visual": "hands typing on a phone, then a desk with books and research papers",
+   "shots": [
+    {
+     "still": {
+      "subject": "close view of two hands holding a phone and typing a message with both thumbs",
+      "moment": "someone shares a thought about the story",
+      "people": "an Indian adult's hands with a simple thread bracelet, face not visible",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "the phone screen is a plain soft glow, a tea glass on the table",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a stack of old books, research papers and an open notebook with a pen on a desk",
+      "moment": "the evidence behind the story lies ready to read",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "worn book spines without readable words, paper clips, a magnifying glass",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "కానీ అసలు రేస్ ఇప్పుడే మొదలైంది. విక్రమ్ బ్యాటరీకి టైమ్ ఒక్క చంద్రుడి పగలు మాత్రమే.",
    "narration_roman": "Kaani asalu race ippude modhalaindhi. Vikram battery ki time okka chandrudi pagalu maathrame.",
    "chapter": 4,
@@ -2602,7 +2685,8 @@
      ],
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 72
   },
   {
    "narration": "అందుకే సూర్యుడు ఉదయించగానే దిగింది. ఒక్క గంట పగలు కూడా వేస్ట్ కాకూడదని.",
@@ -2636,7 +2720,8 @@
      "motion": "zoom_out",
      "cue": "పగలు"
     }
-   ]
+   ],
+   "seed_beat": 73
   },
   {
    "narration": "అంటే మనకి దాదాపు పద్నాలుగు రోజులు. ఆ తర్వాత వచ్చేది ఇంకో పద్నాలుగు రోజుల గడ్డకట్టే రాత్రి.",
@@ -2662,7 +2747,8 @@
      "motion": "zoom_out",
      "label": "14 DAYS"
     }
-   ]
+   ],
+   "seed_beat": 74
   },
   {
    "narration": "ర్యాంప్ మీదుగా ప్రజ్ఞాన్ కిందికి దిగింది. బరువు ఇరవై ఆరు కిలోలు, ఒక బియ్యం బస్తా అంత.",
@@ -2679,7 +2765,8 @@
      ],
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 75
   },
   {
    "narration": "ప్రజ్ఞాన్ నేరుగా భూమితో మాట్లాడలేదు. విక్రమ్‌కి చెప్తే, విక్రమ్ మనకి చెప్తుంది.",
@@ -2704,7 +2791,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 76
   },
   {
    "narration": "ఓడిపోయిన చంద్రయాన్ టూ గుర్తుందా? దాని ఆర్బిటర్ మాత్రం బతికే ఉంది. అదే ఇప్పుడు పైనుంచి తమ్ముడికి బ్యాకప్ లింక్!",
@@ -2729,7 +2817,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 77
   },
   {
    "narration": "పది రోజుల్లో నడిచింది నూట మూడు మీటర్లు. దూరం చిన్నదే, పని మామూలు విషయం కాదు.",
@@ -2763,7 +2852,8 @@
      },
      "clip_from": "text"
     }
-   ]
+   ],
+   "seed_beat": 78
   },
   {
    "narration": "లేజర్‌తో మట్టిని కొట్టి చూసింది. దొరికింది సల్ఫర్, అంటే మన గంధకం!",
@@ -2786,7 +2876,8 @@
       "These in-situ measurements confirm the presence of Sulphur (S) in the region unambiguously"
      ]
     }
-   }
+   },
+   "seed_beat": 79
   },
   {
    "narration": "పైనుంచి తిరిగే శాటిలైట్స్ దీన్ని అంత స్పష్టంగా చెప్పలేకపోయాయి. నేల మీద దిగితేనే తెలిసింది.",
@@ -2812,7 +2903,8 @@
      "motion": "pan_right",
      "cue": "నేల"
     }
-   ]
+   ],
+   "seed_beat": 80
   },
   {
    "narration": "తర్వాత ఇరవై మూడు చోట్ల మట్టిని పరీక్షించింది. వింత ఏంటంటే, అన్ని చోట్లా దొరికింది దాదాపు ఒకే రకం రాయి.",
@@ -2831,7 +2923,8 @@
     }
    ],
    "callout": "23",
-   "callout_sub": "మట్టి పరీక్షలు"
+   "callout_sub": "మట్టి పరీక్షలు",
+   "seed_beat": 81
   },
   {
    "narration": "ఒక్కో చోట ఇరవై నిమిషాల నుంచి మూడు గంటల దాకా. మొత్తం ముప్పై ఒక్క గంటల టెస్ట్.",
@@ -2856,7 +2949,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 82
   },
   {
    "narration": "ఆ రాయి ఏంటో గుర్తుపట్టారా? అనార్థోసైట్. నమ్మలేకపోతున్నారా? నామక్కల్ ఊళ్ళో మనం చూసిన అదే రాయి కుటుంబం.",
@@ -2877,7 +2971,8 @@
       "label": "EARTH ROCK"
      }
     }
-   }
+   },
+   "seed_beat": 83
   },
   {
    "narration": "ఈ రాయి తేలికది. కరిగిన లావా మీద మీగడలా పైకి తేలుతుంది.",
@@ -2902,7 +2997,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 84
   },
   {
    "narration": "అంటే ఒకప్పుడు చంద్రుడి మీద నీళ్ళ సముద్రం కాదు... నిప్పుల సముద్రం ఉండేది!",
@@ -2940,7 +3036,8 @@
      "clip_from": "text",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 85
   },
   {
    "narration": "అది చల్లారేటప్పుడు తేలికైన తెల్ల రాయి పైకి వచ్చి గడ్డకట్టింది. అదే ఇప్పుడు మనం చూసే తెల్ల చంద్రుడు.",
@@ -2974,7 +3071,8 @@
      "motion": "pan_left",
      "cue": "రాయి"
     }
-   ]
+   ],
+   "seed_beat": 86
   },
   {
    "narration": "ఈ ఐడియా అపోలో కాలం నుంచి ఉంది. సౌత్ పోల్ వైపు నేల మీద ప్రూఫ్ ఇచ్చింది మాత్రం ప్రజ్ఞాన్.",
@@ -2996,7 +3094,8 @@
       "a product of the lunar magma ocean (LMO) crystallization"
      ]
     }
-   }
+   },
+   "seed_beat": 87
   },
   {
    "narration": "విక్రమ్ ఇంకో పని చేసింది. నేలలోకి పది సెంటీమీటర్లు ఒక థర్మామీటర్ దింపింది.",
@@ -3021,7 +3120,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 88
   },
   {
    "narration": "పైన వేడి ఎనభై రెండు డిగ్రీలు. సైంటిస్ట్స్ అనుకున్నది యాభై ఏడు మాత్రమే.",
@@ -3048,7 +3148,8 @@
      "label": "82°C"
     }
    ],
-   "callout": "82°C"
+   "callout": "82°C",
+   "seed_beat": 89
   },
   {
    "narration": "ఇంకా వింత ఏంటంటే, ఒక్క మీటర్ పక్కకి జరిగితే ఇరవై మూడు డిగ్రీలు చల్లగా ఉంటుంది.",
@@ -3073,7 +3174,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 90
   },
   {
    "narration": "ఒక్క మాటలో కారణం చెప్పాలంటే, వాలు. విక్రమ్ దిగిన చోటు సూర్యుడి వైపు ఆరు డిగ్రీలు వంగి ఉంది.",
@@ -3098,7 +3200,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 91
   },
   {
    "narration": "అదే పెద్ద క్లూ అయ్యింది. ధ్రువం వైపు వంగిన వాలుల్లో, మట్టి కింద మంచు దాగి ఉండొచ్చట.",
@@ -3125,7 +3228,8 @@
      "label": "HIDDEN ICE?",
      "label_te": "దాగి ఉన్న మంచు?"
     }
-   ]
+   ],
+   "seed_beat": 92
   },
   {
    "narration": "ఇది ఇంకా లెక్క మాత్రమే, ఎవరూ మంచుని చూడలేదు. కానీ వెతకాల్సిన చోటు తెలిసింది.",
@@ -3142,7 +3246,8 @@
      ],
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 93
   },
   {
    "narration": "నీళ్ళుంటే తాగొచ్చు, ఇంధనం చేసుకోవచ్చు. రేపటి మనుషుల స్థావరానికి అదే ప్రాణం.",
@@ -3178,7 +3283,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 94
   },
   {
    "narration": "సెప్టెంబర్ మొదటి వారం. అనుకున్న పని అంతా అయిపోయింది, రాత్రి దగ్గరపడింది.",
@@ -3203,7 +3309,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 95
   },
   {
    "narration": "అప్పుడు ఇస్రో ఒక పిచ్చి సాహసం చేసింది. దిగిన ల్యాండర్‌ని మళ్ళీ పైకి లేపింది!",
@@ -3241,7 +3348,8 @@
      "clip_from": "still",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 96
   },
   {
    "narration": "లేచింది నలభై సెంటీమీటర్లే, అంటే ఒక కుర్చీ ఎత్తు. దిగింది కాస్త పక్కన.",
@@ -3263,7 +3371,8 @@
       "elevated itself by about 40 cm as expected"
      ]
     }
-   }
+   },
+   "seed_beat": 97
   },
   {
    "narration": "ఇంత చిన్న జంప్ ఎందుకు? చంద్రుడి మీద నుంచి తిరిగి లేవగలమా అని చూడటానికి.",
@@ -3288,7 +3397,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 98
   },
   {
    "narration": "ఎందుకంటే మట్టి తీసుకుని ఇంటికి రావాలంటే, ముందు అక్కడి నుంచి లేవడం రావాలి.",
@@ -3313,7 +3423,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 99
   },
   {
    "narration": "సెప్టెంబర్ నాలుగున విక్రమ్‌ని నిద్రపుచ్చారు. ఇరవై రెండున సూర్యుడు మళ్ళీ వచ్చాడు.",
@@ -3354,7 +3465,8 @@
      ],
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 100
   },
   {
    "narration": "ఇస్రో పిలిచింది. మళ్ళీ పిలిచింది. ఆ రోజు ఏ జవాబూ రాలేదు.",
@@ -3387,7 +3499,8 @@
      ],
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 101
   },
   {
    "narration": "అందరూ ఇక కథ అయిపోయిందనుకున్నారు. కానీ ఇది ఇక్కడితో ఆగలేదు.",
@@ -3420,7 +3533,8 @@
      ],
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 102
   },
   {
    "narration": "విక్రమ్ పైన ఒక చిన్న వస్తువు ఉంది. అయిదు సెంటీమీటర్లే, ఒక బిస్కెట్ అంత.",
@@ -3446,7 +3560,8 @@
      "motion": "zoom_in",
      "label": "5 CM"
     }
-   ]
+   ],
+   "seed_beat": 103
   },
   {
    "narration": "నాసా ఇచ్చిన అద్దాల పెట్టె అది. బ్యాటరీ అక్కర్లేదు, కరెంట్ అక్కర్లేదు.",
@@ -3463,7 +3578,8 @@
      ],
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 104
   },
   {
    "narration": "డిసెంబర్ పన్నెండున, వంద కిలోమీటర్ల పైనుంచి నాసా ఒక లేజర్ కొట్టింది.",
@@ -3497,7 +3613,8 @@
      },
      "clip_from": "text"
     }
-   ]
+   ],
+   "seed_beat": 105
   },
   {
    "narration": "అంత పైనుంచి ఒక బిస్కెట్‌ని కొట్టాలి. ఒకసారి కాదు, రెండుసార్లు కాదు, ఏడు సార్లు గురి తప్పింది.",
@@ -3514,7 +3631,8 @@
      ],
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 106
   },
   {
    "narration": "అంటే హైదరాబాద్‌లో నిలబడి, వరంగల్ దారిలో వంద కిలోమీటర్ల అవతల ఉన్న బిస్కెట్‌ని టార్చ్‌తో వెతికినట్టు.",
@@ -3570,7 +3688,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 107
   },
   {
    "narration": "ఎనిమిదోసారి... చీకట్లోంచి ఒక మెరుపు వచ్చింది. విక్రమ్ జవాబిచ్చింది!",
@@ -3593,7 +3712,8 @@
       "a laser beam was transmitted and reflected"
      ]
     }
-   }
+   },
+   "seed_beat": 108
   },
   {
    "narration": "ఈ అద్దం దశాబ్దాల పాటు పనిచేస్తుంది. వచ్చే స్పేస్‌క్రాఫ్ట్‌లకి విక్రమ్ ఇప్పుడు ఒక లైట్‌హౌస్.",
@@ -3620,7 +3740,8 @@
      "label": "MOON LIGHTHOUSE",
      "label_te": "చంద్రుడి మీద లైట్‌హౌస్"
     }
-   ]
+   ],
+   "seed_beat": 109
   },
   {
    "narration": "ఇంకో సర్‌ప్రైజ్ కూడా ఉంది. విక్రమ్‌ని మోసుకెళ్ళిన వాహనాన్ని ఇస్రో తిరిగి భూమి వైపు తెచ్చింది.",
@@ -3645,7 +3766,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 110
   },
   {
    "narration": "దాంట్లో వంద కిలోలకి పైగా ఇంధనం మిగిలిపోయింది. వేస్ట్ చేయకుండా ఒక కొత్త ఎక్స్‌పెరిమెంట్ చేశారు.",
@@ -3671,7 +3793,8 @@
      "motion": "zoom_in",
      "cue": "ఎక్స్‌పెరిమెంట్"
     }
-   ]
+   ],
+   "seed_beat": 111
   },
   {
    "narration": "నాలుగు సార్లు చంద్రుడి పక్కనుంచి దూసుకెళ్ళి, నవంబర్‌లో భూమి దగ్గరికి చేరింది.",
@@ -3705,7 +3828,8 @@
      "motion": "zoom_out",
      "cue": "భూమి"
     }
-   ]
+   ],
+   "seed_beat": 112
   },
   {
    "narration": "ఎగరడం ఒకటి, తిరిగి రావడం మరొకటి. రెండూ ఒకే మిషన్‌లో ట్రై చేసేశారు.",
@@ -3727,7 +3851,8 @@
       "was moved from an orbit around Moon to an orbit around Earth"
      ]
     }
-   }
+   },
+   "seed_beat": 113
   },
   {
    "narration": "ఇప్పుడు ముక్కలన్నీ కలపండి. దిగాం, లేచాం, తిరిగొచ్చాం. తర్వాత ఏంటి?",
@@ -3744,7 +3869,8 @@
      ],
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 114
   },
   {
    "narration": "చంద్రయాన్ ఫోర్. చంద్రుడి మట్టిని తవ్వి, డబ్బాలో పెట్టి, భూమికి తేవాలి.",
@@ -3770,7 +3896,8 @@
      "motion": "pan_left",
      "label": "CHANDRAYAAN-4"
     }
-   ]
+   ],
+   "seed_beat": 115
   },
   {
    "narration": "అందుకే ఆ రోబో చేయి. తవ్వడం, మూత పెట్టడం, అందించడం... అన్నీ ఒకే మోటార్‌తో.",
@@ -3795,7 +3922,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 116
   },
   {
    "narration": "తెచ్చేది అర లీటర్ మట్టి. ఒక చిన్న వాటర్ బాటిల్ అంత!",
@@ -3821,7 +3949,8 @@
      "motion": "zoom_in",
      "label": "500 ML"
     }
-   ]
+   ],
+   "seed_beat": 117
   },
   {
    "narration": "దానికి కేబినెట్ ఇచ్చింది రెండు వేల నూట నాలుగు కోట్లు.",
@@ -3843,7 +3972,8 @@
       "Rs. 2104.06 Crore"
      ]
     }
-   }
+   },
+   "seed_beat": 118
   },
   {
    "narration": "అసలు టార్గెట్ ఇంకా పెద్దది. ట్వంటీ ఫార్టీ కల్లా ఒక ఇండియన్ చంద్రుడి మీద నడవాలి.",
@@ -3870,7 +4000,8 @@
      "motion": "pan_right",
      "label": "2040"
     }
-   ]
+   ],
+   "seed_beat": 119
   },
   {
    "narration": "ఆ ఇండియన్ ఇప్పుడు ఏ స్కూల్లోనో, ఏ బెంచీ మీదో కూర్చుని ఉండొచ్చు.",
@@ -3895,7 +4026,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 120
   },
   {
    "narration": "మంత్రి చెప్పిన లెక్క ప్రకారం, రష్యా మిషన్ ఖర్చు పదహారు వేల కోట్లు. మనది దాదాపు ఆరు వందల కోట్లు.",
@@ -3921,7 +4053,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 121
   },
   {
    "narration": "మరి మనం ఎలా దిగాం? డబ్బుతో కాదు. ఓటమిని దాచకుండా, దాన్నే పాఠంగా మార్చుకుని.",
@@ -3946,7 +4079,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 122
   },
   {
    "narration": "గెలుపు గురించి కాదు, తప్పుల గురించి ఆలోచించిన వాళ్ళే చంద్రుడిని గెలిచారు.",
@@ -3963,7 +4097,8 @@
      ],
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 123
   },
   {
    "narration": "ఒక్క ప్రశ్న మాత్రం మిగిలింది. విక్రమ్ కాళ్ళ దగ్గర్లో ఎక్కడో మంచు నిజంగా ఉందా?",
@@ -3988,7 +4123,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 124
   },
   {
    "narration": "ఈ రాత్రి చంద్రుడిని చూడండి. అక్కడ చీకట్లో మన విక్రమ్ నిలబడే ఉంది.",
@@ -4022,7 +4158,8 @@
      },
      "clip_from": "text"
     }
-   ]
+   ],
+   "seed_beat": 125
   },
   {
    "narration": "ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -4040,7 +4177,8 @@
      ],
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 126
   }
  ]
 }

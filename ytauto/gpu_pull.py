@@ -95,11 +95,16 @@ def made_url(done: dict, job: dict) -> str | None:
     return done.get(job["id"]) or (done.get(job["alt"]) if job.get("alt") else None)
 
 
+def seed_beat(b: dict, i: int) -> int:
+    """The beat number a shot's seed (and so its clip id) comes from: ytauto.cta inserts beats without changing it."""
+    return i if b.get("seed_beat") is None else b["seed_beat"]
+
+
 def _clip_shots(board: dict):
     for i, b in enumerate(board["beats"]):
         for k, sh in enumerate(b.get("shots") or []):
             if sh.get("video") and (sh.get("video_prompt") or "").strip():
-                yield i, k, sh, 1000 + i * 10 + k
+                yield i, k, sh, 1000 + seed_beat(b, i) * 10 + k
 
 
 def jobs_for(board: dict) -> list[dict]:

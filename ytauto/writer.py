@@ -174,6 +174,9 @@ class Beat(BaseModel):
         "AI-scene-first: 1-3 cinematic AI shots that split this beat's narration evenly. `search` stays the "
         "archive fallback when the free image quota is used up."))
 
+    cta: bool = Field(default=False, description="The mid-video request; added by `python -m ytauto.cta <board>`, not by hand.")
+    seed_beat: int | None = Field(default=None, ge=0, description="Set by ytauto.cta: the beat number clip ids are hashed from.")
+
     @field_validator("scene")
     @classmethod
     def _scene(cls, v: dict | None) -> dict | None:
@@ -712,6 +715,9 @@ if __name__ == "__main__":
         sys.exit(1)
     if not b.get("thumbnail_design"):   # owner 2026-12-22; only here, so re-rendering an old board still works
         print("INVALID: thumbnail_design is missing (CLAUDE.md rule 7: the owner-approved thumbnail)")
+        sys.exit(1)
+    if not mins and not any(x.get("cta") for x in b["beats"]):   # owner 2026-12-23: in every video
+        print(f"INVALID: the mid-video subscribe request is missing: run python -m ytauto.cta {args[0]}")
         sys.exit(1)
     print(f"OK: {len(b['beats'])} beats, {b['est_words']} words, visuals {b['visual_counts']}")
     for w in b["warnings"]:

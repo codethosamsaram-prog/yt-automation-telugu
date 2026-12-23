@@ -376,7 +376,12 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   concrete payoff + the next cliffhanger, so the middle never sags. The biggest reveal comes at about 75%.
 - Ending: resolve the main question, leave one open mystery, one closing thought, then ONE identity-based subscribe
   line ("ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం సబ్‌స్క్రైబ్ చేసుకోండి"), never "like, share, subscribe". Single-part videos
-  only (owner, 2026-11-28): no "Episode 2", no series promises. Never ask to subscribe mid-video.
+  only (owner, 2026-11-28): no "Episode 2", no series promises.
+- **Mid-video request in EVERY video (owner 2026-12-23, replaces "never ask to subscribe mid-video"):** a warm, humble ask
+  about halfway, right after a payoff: like + subscribe, "join our family", comment ("I read every comment"), the fields of
+  knowledge we cover, all sources in the description. It never mentions image or video credits. Do not write it by hand:
+  when the script is final and BEFORE committing the board, run `python -m ytauto.cta boards/<file>.json` (`--before N`
+  picks the beat). `python -m ytauto.writer` says INVALID without it. Leave 40 words / 2 beats of room.
 - **Hero clips:** give a `clip` to only 5-10 AI shots (owner 2026-12-18 evening: 5-10 per video, was 18; owner, 2026-11-28: the college A6000 makes
   them, `gpu_worker/`), spread through the whole video, and ALSO `"hero": true` on the 2-4 most important of them
   (beat 0 + the biggest reveals + the ending). When the college GPU is offline, only the `hero` ones are animated on the

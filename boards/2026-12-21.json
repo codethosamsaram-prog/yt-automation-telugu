@@ -1706,6 +1706,89 @@
    ]
   },
   {
+   "narration": "ఒక చిన్న రిక్వెస్ట్. మన గుడులు, స్పేస్, హిస్టరీ, సైన్స్... ఈ నాలెడ్జ్ ఇంకా కావాలంటే, సబ్‌స్క్రైబ్ చేసుకోండి. మీ ఒక్క లైక్ మాకు ఎంతో ధైర్యం. మన ఫ్యామిలీలో మీరూ ఒకరు అవ్వండి.",
+   "narration_roman": "Oka chinna request. Mana gudulu, Space, History, Science... ee knowledge inkaa kaavaalante, subscribe chesukondi. Mee okka like maaku entho dhairyam. Mana family lo meeruu okaru avvandi.",
+   "chapter": 3,
+   "search": "Palm-leaf manuscript",
+   "visual_type": "ai_image",
+   "visual": "an Indian family on a sofa watching a glowing television, seen from behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "an Indian family of three generations sitting close together on a sofa, watching a glowing television",
+      "moment": "everyone leans in, absorbed in the story",
+      "people": "grandmother in a cotton saree, parents in simple home clothes, two children, all seen from behind",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "steel tumblers of tea, a shawl over the sofa, soft rim light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in",
+     "label": "JOIN OUR FAMILY"
+    },
+    {
+     "still": {
+      "subject": "a brass telescope, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "moment": "the lamp lights them one beside the other",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
+   "narration_roman": "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki.",
+   "chapter": 3,
+   "search": "Old books library",
+   "visual_type": "ai_image",
+   "visual": "hands typing on a phone, then a desk with books and research papers",
+   "shots": [
+    {
+     "still": {
+      "subject": "close view of two hands holding a phone and typing a message with both thumbs",
+      "moment": "someone shares a thought about the story",
+      "people": "an Indian adult's hands with a simple thread bracelet, face not visible",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "the phone screen is a plain soft glow, a tea glass on the table",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a stack of old books, research papers and an open notebook with a pen on a desk",
+      "moment": "the evidence behind the story lies ready to read",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "worn book spines without readable words, paper clips, a magnifying glass",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "ఇప్పుడు ఆ రాయి లోపల ఏం దాగుందో... ఒక్కొక్కటిగా చూద్దాం.",
    "narration_roman": "Ippudu aa raayi lopala em dhaagundho... okkokkatigaa choodhaam.",
    "chapter": 4,
@@ -1730,7 +1813,8 @@
      "label": "INSIDE",
      "label_te": "లోపల"
     }
-   ]
+   ],
+   "seed_beat": 63
   },
   {
    "narration": "గుడి ముఖద్వారం దాటగానే ఎదురుగా... తామర మీద కూర్చున్న గజలక్ష్మి కనిపిస్తుంది.",
@@ -1759,7 +1843,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 64
   },
   {
    "narration": "ఆమె పక్కన ఏనుగులు... ఈ బొమ్మను రాజరికానికి గుర్తుగా చూస్తారు.",
@@ -1784,7 +1869,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 65
   },
   {
    "narration": "ప్రాంగణంలో రెండు వైపులా... రెండు భారీ రాతి ఏనుగులు కాపలా కాస్తున్నట్టు నిలబడి ఉంటాయి.",
@@ -1813,7 +1899,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 66
   },
   {
    "narration": "గుడి కింద ఎత్తైన వేదిక. దాని చుట్టూ ఏనుగులు, సింహాలు చెక్కారు.",
@@ -1846,7 +1933,8 @@
       "sound": "soft wind, a distant trumpet-like horn"
      }
     }
-   ]
+   ],
+   "seed_beat": 67
   },
   {
    "narration": "అది చూస్తే... ఏనుగులే ఆ గుడిని భుజాల మీద మోస్తున్నట్టు ఉంటుంది.",
@@ -1871,7 +1959,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 68
   },
   {
    "narration": "ఆ ఏనుగులు, సింహాలు ఒకేలా ఉండవు... కొన్ని మేస్తూ, కొన్ని ఒకదాన్నొకటి చీల్చుకుంటూ!",
@@ -1900,7 +1989,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 69
   },
   {
    "narration": "ఈ గోడలపై జీవ పరిమాణంలో... నిజమైన సైజులో ఏనుగుల శిల్పాలు ఉన్నాయి.",
@@ -1922,7 +2012,8 @@
       "life-size sculptures of elephants"
      ]
     }
-   }
+   },
+   "seed_beat": 70
   },
   {
    "narration": "గుడికి ఎదురుగా నంది మండపం. గుడికీ దానికీ మధ్య ఒక రాతి వంతెన కూడా చెక్కారు.",
@@ -1947,7 +2038,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 71
   },
   {
    "narration": "రెండు వైపులా రెండు పొడవైన రాతి స్తంభాలు... ధ్వజస్తంభాలు.",
@@ -1974,7 +2066,8 @@
      "label": "FLAG PILLAR",
      "label_te": "ధ్వజస్తంభం"
     }
-   ]
+   ],
+   "seed_beat": 72
   },
   {
    "narration": "ఆ రాతి వంతెన కిందే... రెండు భారీ శివ శిల్పాలు ఎదురెదురుగా ఉంటాయి.",
@@ -1999,7 +2092,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 73
   },
   {
    "narration": "ఒక వైపు ఉగ్ర రూపంలో మండే కళ్లతో శివుడు... ఇంకో వైపు ధ్యానంలో మహాయోగి.",
@@ -2028,7 +2122,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 74
   },
   {
    "narration": "ఒకే దేవుడు, రెండు రూపాలు... ఒక వైపు ఉగ్రం, ఇంకో వైపు ప్రశాంతం.",
@@ -2055,7 +2150,8 @@
      "label": "FIERCE / CALM",
      "label_te": "ఉగ్రం / ప్రశాంతం"
     }
-   ]
+   ],
+   "seed_beat": 75
   },
   {
    "narration": "పక్కనే మెట్ల గోడల మీద... రామాయణ కథ మొత్తం వరుసలు వరుసలుగా చెక్కారు.",
@@ -2076,7 +2172,8 @@
       "label": "మహాభారతం"
      }
     }
-   }
+   },
+   "seed_beat": 76
   },
   {
    "narration": "అవతలి వైపు గోడ మీద... మహాభారత ఘట్టాలు, పాండవులు కౌరవుల యుద్ధం కనిపిస్తాయి.",
@@ -2101,7 +2198,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 77
   },
   {
    "narration": "పక్కనే గంగ, యమున, సరస్వతి... మూడు నదీ దేవతల గుడి.",
@@ -2126,7 +2224,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 78
   },
   {
    "narration": "కొండ గోడల్లో రెండు అంతస్తుల స్తంభాల గ్యాలరీలు కూడా చెక్కారు.",
@@ -2151,7 +2250,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 79
   },
   {
    "narration": "అందులో ఒకటి లంకేశ్వర హాలు. ఇరవై ఏడు భారీ స్తంభాలతో, పై అంతస్తులో ఉంటుంది.",
@@ -2176,7 +2276,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 80
   },
   {
    "narration": "దక్షిణం వైపు కొండలో ఇంకో హాలు... దాన్ని యజ్ఞశాల అని పిలుస్తారు.",
@@ -2201,7 +2302,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 81
   },
   {
    "narration": "అందులో వరుసగా మాతృదేవతల పెద్ద విగ్రహాలు... గోడకు అంటకుండా విడిగా చెక్కారు.",
@@ -2230,7 +2332,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 82
   },
   {
    "narration": "వాటి మధ్యలో ఎముకల గూడు లాంటి కాలుడి బొమ్మ... నవ్వుతూ చూస్తుంటుంది!",
@@ -2255,7 +2358,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 83
   },
   {
    "narration": "తూర్పు గ్యాలరీలో ఇంకో వింత కథ... రక్తం నుంచి పుట్టే రాక్షసుడి కథ!",
@@ -2280,7 +2384,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 84
   },
   {
    "narration": "కథ ప్రకారం, వాడి ప్రతి రక్తపు చుక్క నేల మీద పడితే... ఇంకో రాక్షసుడు పుడతాడు.",
@@ -2305,7 +2410,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 85
   },
   {
    "narration": "అందుకే శిల్పంలో వీరభద్రుడు... ఆ రక్తం కింద పడకుండా ఒక గిన్నె పట్టుకుని ఉంటాడు.",
@@ -2327,7 +2433,8 @@
       "bowl to catch the blood"
      ]
     }
-   }
+   },
+   "seed_beat": 86
   },
   {
    "narration": "కానీ ఇక్కడ అన్నిటికంటే పెద్ద కథ చెప్పే శిల్పం ఒకటుంది.",
@@ -2352,7 +2459,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 87
   },
   {
    "narration": "రావణుడు... కైలాస పర్వతాన్నే ఎత్తి కుదిపేస్తున్న దృశ్యం!",
@@ -2388,7 +2496,8 @@
      },
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 88
   },
   {
    "narration": "పైన శివపార్వతులు ప్రశాంతంగా కూర్చున్నారు. శివుడు కాలి వేలితో నొక్కితే చాలు.",
@@ -2413,7 +2522,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 89
   },
   {
    "narration": "గర్వంతో వచ్చిన రావణుడు... ఆ పర్వతం కిందే ఇరుక్కుపోయాడని పురాణం చెబుతుంది.",
@@ -2438,7 +2548,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 90
   },
   {
    "narration": "ఆ శిల్పాన్ని దగ్గరగా చూడండి... పార్వతి భయంతో శివుడిని గట్టిగా పట్టుకుంది.",
@@ -2467,7 +2578,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 91
   },
   {
    "narration": "ఆమె చెలికత్తె అయితే... నేల కంపిస్తుంటే భయపడి పారిపోతూ కనిపిస్తుంది!",
@@ -2498,7 +2610,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 92
   },
   {
    "narration": "పైన మేఘాల వెనక నుంచి... దేవతలు ఈ దృశ్యాన్ని తొంగి చూస్తుంటారు.",
@@ -2523,7 +2636,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 93
   },
   {
    "narration": "కింద రావణుడి గిరగిరా కదలిక... పైన శివుడి నిశ్చలత. అదే ఈ శిల్పం మ్యాజిక్.",
@@ -2552,7 +2666,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 94
   },
   {
    "narration": "ఈ శిల్పం... ప్రధాన గుడి తర్వాత చెక్కినట్టు ఉందని పరిశోధకులు అంటారు.",
@@ -2577,7 +2692,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 95
   },
   {
    "narration": "ఉత్తరం గ్యాలరీలో మాత్రం... రావణుడి ఇంకో రూపం ఉంది. ఇది ఇంకా షాకింగ్.",
@@ -2602,7 +2718,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 96
   },
   {
    "narration": "శివలింగం ముందు మోకాళ్ల మీద రావణుడు... చుట్టూ తనే నరుక్కున్న తొమ్మిది తలలు!",
@@ -2624,7 +2741,8 @@
       "with nine of his heads, which he has already cut off"
      ]
     }
-   }
+   },
+   "seed_beat": 97
   },
   {
    "narration": "పదో తల కూడా నరకబోతుంటే... శివుడే ప్రత్యక్షమై ఆపాడని పురాణ కథ.",
@@ -2649,7 +2767,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 98
   },
   {
    "narration": "ఇంకో ఆశ్చర్యం... ఈ గుడి ఒకప్పుడు ఇలా నల్లగా కనిపించేది కాదేమో.",
@@ -2674,7 +2793,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 99
   },
   {
    "narration": "ఒక సిద్ధాంతం ప్రకారం... మొత్తం తెల్లటి సున్నం పూత ఉండేది. మంచు కైలాసంలా!",
@@ -2710,7 +2830,8 @@
      },
      "label_te": "తెల్ల కైలాసం?"
     }
-   ]
+   ],
+   "seed_beat": 100
   },
   {
    "narration": "పాత పుస్తకాల్లో... దీనికి రంగ్ మహల్, అంటే రంగుల మహల్ అనే పేరు కూడా ఉంది.",
@@ -2736,7 +2857,8 @@
      "motion": "zoom_in",
      "label": "RANG MAHAL"
     }
-   ]
+   ],
+   "seed_beat": 101
   },
   {
    "narration": "గోడల మీద రంగుల చిత్రాలు ఉండేవి. ఈ రోజుకీ కొన్ని ముక్కలు మిగిలాయి.",
@@ -2761,7 +2883,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 102
   },
   {
    "narration": "మండపం పైకప్పు మీద చూస్తే... రెండు మూడు పొరల రంగులు ఒకదాని మీద ఒకటి కనిపిస్తాయి.",
@@ -2790,7 +2913,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 103
   },
   {
    "narration": "అంటే ఈ రంగుల్ని శతాబ్దాల పాటు... మళ్లీ మళ్లీ వేస్తూ వచ్చారు.",
@@ -2821,7 +2945,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 104
   },
   {
    "narration": "పద్దెనిమిదో శతాబ్దంలో మరాఠా రాణి అహల్యాబాయి హోల్కర్... కొన్ని భాగాలకు రంగులు వేయించిందని అంటారు.",
@@ -2846,7 +2971,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 105
   },
   {
    "narration": "బర్జెస్ మాటల్లో... ఆ పాత ముక్కలు కొన్ని, అజంతా చిత్రాలతో కూడా పోటీ పడతాయట!",
@@ -2873,7 +2999,8 @@
      "label": "AJANTA LEVEL?",
      "label_te": "అజంతా స్థాయి?"
     }
-   ]
+   ],
+   "seed_beat": 106
   },
   {
    "narration": "ఆ రంగుల పూత... కాలక్రమంలో చాలా వరకు ఊడిపోయింది.",
@@ -2898,7 +3025,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 107
   },
   {
    "narration": "ఇప్పుడు పెద్ద ప్రశ్న. గుడి మీద శాసనమే లేనప్పుడు... ఎవరు కట్టారో ఎలా తెలుసు?",
@@ -2925,7 +3053,8 @@
      "label": "PROOF?",
      "label_te": "సాక్ష్యం?"
     }
-   ]
+   ],
+   "seed_beat": 108
   },
   {
    "narration": "సమాధానం... గుజరాత్‌లోని బరోడాలో దొరికిన ఒక రాగి శాసనం!",
@@ -2950,7 +3079,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 109
   },
   {
    "narration": "మూడు రాగి రేకులు. దాని మీద సంస్కృతంలో చెక్కిన దాన శాసనం.",
@@ -2977,7 +3107,8 @@
      "label": "COPPER PLATES",
      "label_te": "రాగి రేకులు"
     }
-   ]
+   ],
+   "seed_beat": 110
   },
   {
    "narration": "శక సంవత్సరం ఏడు వందల ముప్పై నాలుగు. అంటే ఎనిమిది వందల పన్నెండు ప్రాంతం.",
@@ -3033,7 +3164,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 111
   },
   {
    "narration": "ఎనిమిది వందల పన్నెండు నాటి ఆ రాగి రేకులు... రాష్ట్రకూట వంశానికి చెందిన కర్కరాజు ఇచ్చినవి.",
@@ -3059,7 +3191,8 @@
      "motion": "zoom_in"
     }
    ],
-   "callout": "క్రీ.శ. 812"
+   "callout": "క్రీ.శ. 812",
+   "seed_beat": 112
   },
   {
    "narration": "అందులో కృష్ణరాజు... ఏలాపురంలో కొండ మీద ఒక అద్భుత గుడి కట్టించాడని ఉంది.",
@@ -3085,7 +3218,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 113
   },
   {
    "narration": "ఏలాపురం అంటే... ఇప్పుడు మనం పిలిచే ఎల్లోరా. సరిగ్గా అదే ఊరు!",
@@ -3112,7 +3246,8 @@
      "label": "ELAPURA = ELLORA",
      "label_te": "ఏలాపురం = ఎల్లోరా"
     }
-   ]
+   ],
+   "seed_beat": 114
   },
   {
    "narration": "చరిత్రకారుడు ఆర్ జీ భండార్కర్... ఇది కైలాస దేవాలయమే అని గుర్తించాడు.",
@@ -3138,7 +3273,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 115
   },
   {
    "narration": "కానీ ఆ రాగి రేకులో... ఇప్పుడు వస్తోంది అసలు షాకింగ్ భాగం.",
@@ -3163,7 +3299,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 116
   },
   {
    "narration": "ఆకాశంలో వెళ్లే దేవతలు కూడా... ఆ గుడిని చూసి ఆశ్చర్యపోయారట.",
@@ -3198,7 +3335,8 @@
      },
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 117
   },
   {
    "narration": "ఆ శిల్పే ఆశ్చర్యంతో అన్నాడట... ఇది నేనే కట్టానా? ఎలా కట్టాను?",
@@ -3234,7 +3372,8 @@
      },
      "label_te": "నేనే కట్టానా?"
     }
-   ]
+   ],
+   "seed_beat": 118
   },
   {
    "narration": "ఇది ఒక అనువాదం ప్రకారం. అనువాదాల్లో మాటలు కొంచెం మారుతాయి.",
@@ -3259,7 +3398,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 119
   },
   {
    "narration": "కానీ అర్థం ఒక్కటే. ఈ గుడి... మనుషులకే నమ్మశక్యం కాని పని.",
@@ -3284,7 +3424,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 120
   },
   {
    "narration": "అంటే ఆ కాలంలోనే... ఈ గుడి ఒక అద్భుతంగా పేరుపొందింది.",
@@ -3309,7 +3450,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 121
   },
   {
    "narration": "తర్వాత వందల ఏళ్లు గడిచాయి. ఈ గుడికి ఎన్నో పరీక్షలు వచ్చాయి.",
@@ -3334,7 +3476,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 122
   },
   {
    "narration": "శతాబ్దాలు గడిచేకొద్దీ... ఎండలు, వానలు, యాత్రికుల మంటల పొగ ఈ గుడి మీద పడ్డాయి.",
@@ -3359,7 +3502,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 123
   },
   {
    "narration": "కొన్ని శిల్పాలు విరిగిపోయాయి... రెండు అంతస్తులను కలిపే రాతి వంతెన కూడా దెబ్బతింది.",
@@ -3390,7 +3534,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 124
   },
   {
    "narration": "అయినా ఆ పాత రంగుల పూతే... లోపలి రాయిని పొగ నుంచి కాపాడిందని బర్జెస్ రాశాడు.",
@@ -3415,7 +3560,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 125
   },
   {
    "narration": "గుడి మాత్రం నిలిచింది. ఒకే రాయి కాబట్టి... కూల్చడానికి కీళ్లే లేవు!",
@@ -3441,7 +3587,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 126
   },
   {
    "narration": "రాష్ట్రకూటులు పోయాక కూడా... బహమనీ సుల్తానులు తమ దర్బారుతో ఇక్కడికి వచ్చేవారని అంటారు.",
@@ -3466,7 +3613,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 127
   },
   {
    "narration": "పదిహేడో శతాబ్దం చివర్లో... మొఘల్ చక్రవర్తి ఔరంగజేబ్ కూడా ఈ గుడిని చూశాడని చెబుతారు.",
@@ -3491,7 +3639,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 128
   },
   {
    "narration": "తర్వాత యూరప్ యాత్రికులు, చిత్రకారులు... ఈ అద్భుతం చూడటానికి రావడం మొదలుపెట్టారు.",
@@ -3516,7 +3665,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 129
   },
   {
    "narration": "వాళ్లలో ఒకరు... జేమ్స్ వేల్స్ అనే ఇంగ్లీష్ చిత్రకారుడు.",
@@ -3542,7 +3692,8 @@
      "motion": "zoom_in",
      "label": "1666"
     }
-   ]
+   ],
+   "seed_beat": 130
   },
   {
    "narration": "పదిహేడు వందల తొంభైల్లో చిత్రకారుడు జేమ్స్ వేల్స్ ఈ గుహల బొమ్మలు గీశాడు.",
@@ -3567,7 +3718,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 131
   },
   {
    "narration": "తర్వాత థామస్ డానియల్ వాటిని పుస్తకంగా ప్రచురించాడు. ప్రపంచం నోరెళ్లబెట్టింది.",
@@ -3588,7 +3740,8 @@
       "label": "ఈ రోజు"
      }
     }
-   }
+   },
+   "seed_beat": 132
   },
   {
    "narration": "ఈ రోజు ప్రపంచం నలుమూలల నుంచి... ఈ ఒక్క రాయిని చూడటానికి జనం వస్తున్నారు.",
@@ -3613,7 +3766,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 133
   },
   {
    "narration": "ఇప్పుడు మొదటి ప్రశ్నకు సమాధానం... ఈ గుడిని ఎవరు చెక్కారు?",
@@ -3638,7 +3792,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 134
   },
   {
    "narration": "దేవతలు కాదు, ఏలియన్లు కాదు. మన దక్కన్ శిల్పులే!",
@@ -3675,7 +3830,8 @@
      "hero": true,
      "label_te": "మన శిల్పులు"
     }
-   ]
+   ],
+   "seed_beat": 135
   },
   {
    "narration": "రాష్ట్రకూట రాజుల ఆజ్ఞతో... వందల మంది ఉలితో, ఓపికతో, లెక్కతో చేసిన పని.",
@@ -3700,7 +3856,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 136
   },
   {
    "narration": "కానీ ఇంత తెలిసినా... ఒక రహస్యం మాత్రం ఇంకా మిగిలే ఉంది.",
@@ -3725,7 +3882,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 137
   },
   {
    "narration": "తీసిన లక్షల టన్నుల రాయి ఎక్కడికి పోయింది? దానికి స్పష్టమైన రికార్డు లేదు.",
@@ -3752,7 +3910,8 @@
      "label": "WHERE'S THE ROCK?",
      "label_te": "రాయి ఎక్కడ?"
     }
-   ]
+   ],
+   "seed_beat": 138
   },
   {
    "narration": "ఉలి, సుత్తి, ఓపిక ఉంటే... మనిషి కొండను కూడా గుడిగా మార్చగలడు.",
@@ -3777,7 +3936,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 139
   },
   {
    "narration": "మీరేమంటారు? ఆ రాయి ఏమైంది? మీ ఆలోచన కామెంట్‌లో చెప్పండి.",
@@ -3802,7 +3962,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 140
   },
   {
    "narration": "ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం... సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -3827,7 +3988,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 141
   }
  ],
  "shorts": [
@@ -3837,13 +3999,13 @@
    "title": "పైనుంచి కిందికి చెక్కిన గుడి! | Carved top-down"
   },
   {
-   "from": 112,
-   "to": 118,
+   "from": 114,
+   "to": 120,
    "title": "ఈ గుడిని చూసి శిల్పే ఆశ్చర్యపోయాడు! | Kailasa's copper plate"
   },
   {
-   "from": 88,
-   "to": 94,
+   "from": 90,
+   "to": 96,
    "title": "కైలాసాన్నే ఎత్తిన రావణుడు! | Ravana lifts Kailasa"
   },
   {
@@ -3914,7 +4076,7 @@
     20,
     60,
     61,
-    108
+    110
    ],
    "status": "fact",
    "sources": [
@@ -3981,7 +4143,7 @@
    "beats": [
     51,
     52,
-    138
+    140
    ],
    "status": "fact",
    "sources": [
@@ -4008,11 +4170,11 @@
   {
    "claim": "Life-size elephants line the base; a Nandi shrine joined by a rock bridge and two flag pillars stand in front.",
    "beats": [
-    67,
-    68,
+    69,
     70,
-    71,
-    72
+    72,
+    73,
+    74
    ],
    "status": "fact",
    "sources": [
@@ -4026,9 +4188,9 @@
    "claim": "A famous relief shows Ravana shaking Mount Kailasa while Shiva holds it down (Puranic story).",
    "beats": [
     34,
-    88,
-    89,
-    90
+    90,
+    91,
+    92
    ],
    "status": "fact",
    "sources": [
@@ -4040,12 +4202,12 @@
   {
    "claim": "The temple was once plastered and painted (said to be white like snowy Kailasa) and was called the Rang Mahal.",
    "beats": [
-    99,
-    100,
     101,
     102,
-    107,
-    125
+    103,
+    104,
+    109,
+    127
    ],
    "status": "fact",
    "sources": [
@@ -4057,13 +4219,13 @@
   {
    "claim": "The Baroda copper-plate grant of Karka (Saka 734 = AD 812) says Krishnaraja built a wonderful temple on the hill at Elapura (Ellora); R.G. Bhandarkar identified it as Kailasa.",
    "beats": [
-    109,
-    110,
     111,
     112,
     113,
     114,
-    115
+    115,
+    116,
+    117
    ],
    "status": "fact",
    "sources": [
@@ -4076,12 +4238,12 @@
    "claim": "The grant says gods in their aerial cars were astonished, and the architect himself wondered how he could have built it.",
    "beats": [
     7,
-    116,
-    117,
     118,
     119,
     120,
-    121
+    121,
+    122,
+    123
    ],
    "status": "fact",
    "sources": [
@@ -4093,10 +4255,10 @@
   {
    "claim": "Some features were damaged over the centuries, such as the rock footbridge between upper storeys; travellers' fires smoked the stone.",
    "beats": [
-    122,
-    123,
     124,
-    126
+    125,
+    126,
+    128
    ],
    "status": "fact",
    "sources": [
@@ -4108,9 +4270,9 @@
   {
    "claim": "James Wales drew the caves in the 1790s and Thomas Daniell published them as 'Hindoo Excavations in the Mountain of Ellora'.",
    "beats": [
-    130,
-    131,
-    132
+    132,
+    133,
+    134
    ],
    "status": "fact",
    "sources": [
@@ -4167,9 +4329,9 @@
    ],
    "quote": "the visitor is met by a large sculpture of Lakshmi over the lotuses, with her attendant elephants",
    "beats": [
-    64,
-    65,
-    66
+    66,
+    67,
+    68
    ]
   },
   {
@@ -4181,7 +4343,7 @@
    ],
    "quote": "its row of huge elephants and sardulas or lions, griffins, etc., in every possible attitude, tearing one another or feeding",
    "beats": [
-    69
+    71
    ]
   },
   {
@@ -4193,9 +4355,9 @@
    ],
    "quote": "on the lower exterior walls of the Nandi mandapa and the sabhamandapa, are large sculptures of Gajasurasamharamurti and a meditating Shiva facing each other (MAP Academy)",
    "beats": [
-    73,
-    74,
-    75
+    75,
+    76,
+    77
    ]
   },
   {
@@ -4207,8 +4369,8 @@
    ],
    "quote": "On the outer wall of the south stair is carved, in a series of lines, the story of the Ramayana ... and on the north side some of the episodes from the other Hindu epic",
    "beats": [
-    76,
-    77
+    78,
+    79
    ]
   },
   {
@@ -4221,9 +4383,9 @@
    ],
    "quote": "Kal, a grinning skeleton with cobra girdle and necklace ... All these figures are quite separate from the wall",
    "beats": [
-    81,
-    82,
-    83
+    83,
+    84,
+    85
    ]
   },
   {
@@ -4235,9 +4397,9 @@
    ],
    "quote": "Virabhadra, six-armed, with damru, trisula, and bowl to catch the blood of Ratnasura, for every drop of it that fell to the ground produced another demon like himself",
    "beats": [
-    84,
-    85,
-    86
+    86,
+    87,
+    88
    ]
   },
   {
@@ -4250,10 +4412,10 @@
    ],
    "quote": "Parvati is stretched out clinging to Siva; while her maid, in fright at the shaking of the ground under her feet, is represented in the background fleeing for safety.",
    "beats": [
-    91,
-    92,
     93,
-    94
+    94,
+    95,
+    96
    ]
   },
   {
@@ -4265,9 +4427,9 @@
    ],
    "quote": "a kneeling figure of Ravana upholding the salunkha or altar on which is a linga, with nine of his heads, which he has already cut off, around it, while he is in the act of cutting off the tenth",
    "beats": [
-    96,
-    97,
-    98
+    98,
+    99,
+    100
    ]
   },
   {
@@ -4279,9 +4441,9 @@
    ],
    "quote": "there are still some bits in the roof of the porch, of two or three successive coatings, that would compare favourably even among many of the Ajanta paintings.",
    "beats": [
-    103,
-    104,
-    106
+    105,
+    106,
+    108
    ]
   },
   {
@@ -4292,7 +4454,7 @@
    ],
    "quote": "in the eighteenth century, the Maratha queen Ahilyabai Holkar sponsored a renovation and the repainting of some sections of the temple.",
    "beats": [
-    105
+    107
    ]
   },
   {
@@ -4303,8 +4465,8 @@
    ],
    "quote": "the Mughal emperor Aurangzeb Alamgir visited it in the late seventeenth century",
    "beats": [
-    127,
-    128
+    129,
+    130
    ]
   }
  ],

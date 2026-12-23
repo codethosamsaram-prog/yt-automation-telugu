@@ -106,9 +106,9 @@
     80,
     81,
     82,
-    83,
-    84,
-    138
+    85,
+    86,
+    140
    ],
    "status": "fact",
    "sources": [
@@ -120,10 +120,10 @@
   {
    "claim": "The king answers: the one with the husband's head is the husband, because the head is the chief of the limbs (Burton's version: the head is the best and most excellent of limbs).",
    "beats": [
-    85,
-    86,
     87,
-    99
+    88,
+    89,
+    101
    ],
    "status": "fact",
    "sources": [
@@ -149,8 +149,8 @@
    "beats": [
     6,
     41,
-    88,
-    89
+    90,
+    91
    ],
    "status": "fact",
    "sources": [
@@ -185,7 +185,7 @@
     12,
     13,
     14,
-    135
+    137
    ],
    "status": "fact",
    "sources": [
@@ -234,8 +234,8 @@
   {
    "claim": "Penzer notes (after Benfey) that Goethe took part of his Legende from this tale: a son hastily puts his mother's head on the trunk of another woman.",
    "beats": [
-    101,
-    102
+    103,
+    104
    ],
    "status": "legend",
    "sources": [
@@ -364,11 +364,11 @@
   {
    "claim": "In Burton's Vikram and the Vampire the heads are cut off by forest robbers and the wife revives the men with the husband's thread and mantra; the Baital argues the wife belongs to the body, not the head; Penzer says Burton's work was not a translation but a very free adaptation.",
    "beats": [
-    91,
-    92,
     93,
     94,
-    99
+    95,
+    96,
+    101
    ],
    "status": "fact",
    "sources": [
@@ -380,8 +380,8 @@
   {
    "claim": "In the Tamil version the king answers that whichever man first treats the girl as his wife is her husband.",
    "beats": [
-    95,
-    99
+    97,
+    101
    ],
    "status": "legend",
    "sources": [
@@ -392,8 +392,8 @@
   {
    "claim": "In the Hindi version a friend (not a brother) goes in and kills himself fearing people will say he killed the husband to get his beautiful wife.",
    "beats": [
-    96,
-    97
+    98,
+    99
    ],
    "status": "legend",
    "sources": [
@@ -404,7 +404,7 @@
   {
    "claim": "In the Persian and Turkish Tuti-nama versions the hero is a prince instead of a washerman and the second suicide a priest.",
    "beats": [
-    98
+    100
    ],
    "status": "legend",
    "sources": [
@@ -415,12 +415,12 @@
   {
    "claim": "Thomas Mann retold the tale as The Transposed Heads (subtitle 'A Legend of India'); the English translation was published in the USA (June 6, 1941) and England (July 1941), dedicated to Heinrich Zimmer; its friends are Nanda and Shridaman and the girl Sita.",
    "beats": [
-    100,
-    103,
-    104,
+    102,
     105,
     106,
-    107
+    107,
+    108,
+    109
    ],
    "status": "fact",
    "sources": [
@@ -432,15 +432,15 @@
   {
    "claim": "Girish Karnad's Kannada play Hayavadana takes its Devadatta-Kapila-Padmini plot from the Vetala tale through Mann's retelling; Padmini transposes the heads; the Bhagavata recalls King Vikrama being asked the same question by the Vetala.",
    "beats": [
-    108,
-    109,
     110,
     111,
     112,
     113,
     114,
     115,
-    116
+    116,
+    117,
+    118
    ],
    "status": "fact",
    "sources": [
@@ -454,15 +454,15 @@
    "beats": [
     9,
     10,
-    117,
-    118,
     119,
     120,
     121,
     122,
     123,
     124,
-    125
+    125,
+    126,
+    127
    ],
    "status": "legend",
    "sources": [
@@ -473,12 +473,12 @@
   {
    "claim": "The story says the Vetala warns the king that the mendicant will offer him as a victim to win the sovereignty of the Vidyadharas, tells him to ask the mendicant to show the prostration first, and the king beheads the mendicant in the bone-powder circle.",
    "beats": [
-    126,
-    127,
     128,
     129,
     130,
-    131
+    131,
+    132,
+    133
    ],
    "status": "legend",
    "sources": [
@@ -489,9 +489,9 @@
   {
    "claim": "The story says Shiva appears and tells the king he was created from a portion of Shiva as Vikramaditya; the king's boon is that the twenty-five tales become famous on the earth; the Vetala adds that Vetalas and other such creatures shall have no power where they are recited.",
    "beats": [
-    132,
-    133,
-    134
+    134,
+    135,
+    136
    ],
    "status": "legend",
    "sources": [
@@ -2752,6 +2752,89 @@
    }
   },
   {
+   "narration": "మీతో ఒక్క చిన్న మాట. పురాణాలు, స్పేస్, హిస్టరీ, సైన్స్... ఇలాంటి నాలెడ్జ్ మీకూ, మీ పిల్లలకీ ఉపయోగపడుతుంది. నచ్చితే ప్లీజ్, ఒక లైక్ చేయండి. సబ్‌స్క్రైబ్ చేసుకుని మన ఫ్యామిలీలోకి రండి.",
+   "narration_roman": "Meetho okka chinna maata. Puraanaalu, Space, History, Science... ilaanti knowledge meekuu, mee pillalakii upayogapaduthundi. Nachithe please, oka like cheyandi. Subscribe chesukuni mana family loki randi.",
+   "chapter": 3,
+   "search": "Palm-leaf manuscript",
+   "visual_type": "ai_image",
+   "visual": "an Indian family on a sofa watching a glowing television, seen from behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "an Indian family of three generations sitting close together on a sofa, watching a glowing television",
+      "moment": "everyone leans in, absorbed in the story",
+      "people": "grandmother in a cotton saree, parents in simple home clothes, two children, all seen from behind",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "steel tumblers of tea, a shawl over the sofa, soft rim light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in",
+     "label": "JOIN OUR FAMILY"
+    },
+    {
+     "still": {
+      "subject": "a brass telescope, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "moment": "the lamp lights them one beside the other",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "మీ మనసులో మాట కామెంట్‌లో రాయండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలన్నీ డిస్క్రిప్షన్‌లో ఉన్నాయి. ఇక కథలోకి వెళ్దాం.",
+   "narration_roman": "Mee manasulo maata comment lo raayandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalannii description lo unnaayi. Ika kathaloki veldaam.",
+   "chapter": 3,
+   "search": "Old books library",
+   "visual_type": "ai_image",
+   "visual": "hands typing on a phone, then a desk with books and research papers",
+   "shots": [
+    {
+     "still": {
+      "subject": "close view of two hands holding a phone and typing a message with both thumbs",
+      "moment": "someone shares a thought about the story",
+      "people": "an Indian adult's hands with a simple thread bracelet, face not visible",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "the phone screen is a plain soft glow, a tea glass on the table",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a stack of old books, research papers and an open notebook with a pen on a desk",
+      "moment": "the evidence behind the story lies ready to read",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "worn book spines without readable words, paper clips, a magnifying glass",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "భేతాళుడు అడిగాడు... రాజా, ఈ ఇద్దరిలో ఆమె భర్త ఎవరు? తెలిసీ చెప్పకపోతే శాపం!",
    "narration_roman": "Bhethaaludu adigaadu... Raajaa, ee iddharilo aame bhartha evaru? Thelisee cheppakapothe shaapam!",
    "chapter": 4,
@@ -2776,7 +2859,8 @@
      "label": "WHO'S THE HUSBAND?",
      "label_te": "భర్త ఎవరు?"
     }
-   ]
+   ],
+   "seed_beat": 83
   },
   {
    "narration": "మీరైతే ఏం చెప్తారు? ఒక్క క్షణం వీడియో ఆపి... ఆలోచించండి.",
@@ -2801,7 +2885,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 84
   },
   {
    "narration": "రాజు ఒక్క క్షణం కూడా ఆగలేదు. ఆయన జవాబు...",
@@ -2826,7 +2911,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 85
   },
   {
    "narration": "భర్త తల ఎవరి మీద ఉందో... అతనే ఆమె భర్త!",
@@ -2854,7 +2940,8 @@
      "label": "THE HEAD RULES",
      "label_te": "తలే ముఖ్యం"
     }
-   ]
+   ],
+   "seed_beat": 86
   },
   {
    "narration": "ఎందుకంటే... శరీర భాగాల్లో తలే ప్రధానం. మనిషి గుర్తింపు తలలోనే ఉంది.",
@@ -2876,7 +2963,8 @@
       "for the head is the chief of the limbs, and personal identity depends upon it."
      ]
     }
-   }
+   },
+   "seed_beat": 87
   },
   {
    "narration": "జవాబు సరైనదే. కానీ రాజు నోరు విప్పాడు... అంతే, భేతాళుడు మాయం!",
@@ -2911,7 +2999,8 @@
      },
      "clip_from": "text"
     }
-   ]
+   ],
+   "seed_beat": 88
   },
   {
    "narration": "మళ్ళీ ఆ శింశుపా చెట్టుకే వేలాడాడు. రాజు విసుగు లేకుండా మళ్ళీ వెనక్కి నడిచాడు.",
@@ -2936,7 +3025,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 89
   },
   {
    "narration": "కానీ ఇక్కడే అసలు ట్విస్ట్... ఈ కథకు అన్ని పుస్తకాల్లో ఒకే జవాబు లేదు!",
@@ -2967,7 +3057,8 @@
      "search": "Persian manuscript Tutinama",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 90
   },
   {
    "narration": "రిచర్డ్ బర్టన్ ఇంగ్లీష్‌లో రాసిన వెర్షన్‌లో... భేతాళుడే రాజుతో వాదిస్తాడు.",
@@ -2992,7 +3083,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 91
   },
   {
    "narration": "భార్య తలది కాదు... శరీరానిది అంటాడు ఆ భేతాళుడు. ఆత్మ కడుపులో ఉంటుందట!",
@@ -3017,7 +3109,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 92
   },
   {
    "narration": "బర్టన్ కథలో గుడే లేదు. అడవి దొంగలు తలలు నరికితే... భర్త నేర్పిన మంత్రంతో భార్య బతికిస్తుంది.",
@@ -3042,7 +3135,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 93
   },
   {
    "narration": "పెంజర్ ప్రకారం బర్టన్ పుస్తకం అనువాదం కాదు... సొంత కల్పనలు కలిపిన స్వేచ్ఛా రూపం.",
@@ -3067,7 +3161,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 94
   },
   {
    "narration": "తమిళ వెర్షన్‌లో జవాబే మారిపోతుంది. ఆమెను చూడగానే భార్యలా చూసుకున్నవాడే భర్త!",
@@ -3088,7 +3183,8 @@
       "label": "తమిళం: ప్రేమ చూపినవాడు"
      }
     }
-   }
+   },
+   "seed_beat": 95
   },
   {
    "narration": "హిందీ వెర్షన్‌లో అన్న బదులు స్నేహితుడు. అతను ఎందుకు ప్రాణం తీసుకున్నాడో వింటే షాక్!",
@@ -3113,7 +3209,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 96
   },
   {
    "narration": "అతని భార్య కోసం నేనే చంపానని లోకం అంటుంది. ఆ అవమానం కంటే... చావే మేలు.",
@@ -3138,7 +3235,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 97
   },
   {
    "narration": "పర్షియన్, టర్కిష్ తూతీనామా కథల్లో... చాకలి బదులు యువరాజు, అన్న బదులు పూజారి!",
@@ -3167,7 +3265,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 98
   },
   {
    "narration": "ఒకే కథ... కానీ ప్రతి భాషలో ఒక కొత్త జవాబు, ఒక కొత్త నైతిక ప్రశ్న!",
@@ -3198,7 +3297,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 99
   },
   {
    "narration": "ఈ తలల కథ భారతదేశం దాటి... యూరప్ దాకా ప్రయాణించింది.",
@@ -3223,7 +3323,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 100
   },
   {
    "narration": "జర్మన్ మహాకవి గోథే కూడా... తన లెజెండ్ కవితలో ఈ కథను వాడుకున్నాడని పెంజర్ అంటారు.",
@@ -3248,7 +3349,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 101
   },
   {
    "narration": "అందులో ఒక కొడుకు తొందరలో... తల్లి తలను ఇంకో స్త్రీ శరీరానికి అతికిస్తాడు!",
@@ -3273,7 +3375,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 102
   },
   {
    "narration": "జర్మన్ రచయిత థామస్ మాన్... దీని మీద ఒక పూర్తి నవల రాశాడు.",
@@ -3298,7 +3401,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 103
   },
   {
    "narration": "పేరు... ది ట్రాన్స్‌పోజ్డ్ హెడ్స్. అంటే మారిన తలలు. ఉపశీర్షిక... ఒక భారతీయ ఐతిహ్యం.",
@@ -3327,7 +3431,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 104
   },
   {
    "narration": "నైంటీన్ ఫార్టీ వన్‌లో దాని ఇంగ్లీష్ అనువాదం... లండన్, అమెరికాల్లో విడుదలైంది.",
@@ -3352,7 +3457,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 105
   },
   {
    "narration": "మొదటి పేజీలో అంకితం... భారత విద్యల పండితుడు హైన్రిచ్ జిమ్మర్‌కు.",
@@ -3375,7 +3481,8 @@
       "To HEINRICH ZIMMER, THE GREAT INDIAN SCHOLAR, Returned with thanks"
      ]
     }
-   }
+   },
+   "seed_beat": 106
   },
   {
    "narration": "మాన్ కథలో ఇద్దరు స్నేహితులు... నందుడు, శ్రీదామన్. అమ్మాయి పేరు సీత.",
@@ -3400,7 +3507,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 107
   },
   {
    "narration": "ఆ తర్వాత ఈ కథ మళ్ళీ భారతదేశానికి తిరిగొచ్చింది... ఒక కన్నడ నాటకంగా!",
@@ -3429,7 +3537,8 @@
      "search": "Indian folk theatre Yakshagana",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 108
   },
   {
    "narration": "గిరీష్ కర్నాడ్ రాసిన ప్రసిద్ధ నాటకం... హయవదన.",
@@ -3455,7 +3564,8 @@
      "motion": "zoom_in",
      "label": "HAYAVADANA"
     }
-   ]
+   ],
+   "seed_beat": 109
   },
   {
    "narration": "ఆయనే రాశారు... ఈ కథ వేతాళ పంచవింశతిది, మాన్ నవల నుంచి చాలా తీసుకున్నానని.",
@@ -3480,7 +3590,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 110
   },
   {
    "narration": "అందులో దేవదత్తుడు మేధావి, కపిలుడు బలశాలి. ఇద్దరి మధ్య... పద్మిని.",
@@ -3505,7 +3616,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 111
   },
   {
    "narration": "పద్మిని తలలు మార్చాక... దేవదత్తుడి తలకు కపిలుడి శరీరం వచ్చింది.",
@@ -3530,7 +3642,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 112
   },
   {
    "narration": "మొదట ఆమెకు ఇద్దరిలోని బెస్ట్ దొరికిందనిపించింది. కానీ నెమ్మదిగా...",
@@ -3555,7 +3668,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 113
   },
   {
    "narration": "తలలు మళ్ళీ పాత స్వభావానికే మారాయి. శరీరాలు గతాన్ని గుర్తుంచుకున్నాయి!",
@@ -3581,7 +3695,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 114
   },
   {
    "narration": "ఆ నాటకంలో భాగవతుడే చెప్తాడు... ఇదే ప్రశ్నను విక్రమ రాజును భేతాళుడు అడిగాడని.",
@@ -3603,7 +3718,8 @@
       "he was asked the same question by the demon Vetala."
      ]
     }
-   }
+   },
+   "seed_beat": 115
   },
   {
    "narration": "వెయ్యేళ్ళైనా అదే ప్రశ్న... మనిషి అంటే తలా? శరీరమా? జవాబు ఇంకా తేలలేదు.",
@@ -3628,7 +3744,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 116
   },
   {
    "narration": "ఇప్పుడు అసలు క్లైమాక్స్. రాజు ఆ శవాన్ని ఇరవై నాలుగు సార్లు మోశాడు.",
@@ -3654,7 +3771,8 @@
      "motion": "zoom_in",
      "label": "24 TIMES"
     }
-   ]
+   ],
+   "seed_beat": 117
   },
   {
    "narration": "ప్రతిసారీ కథ, ప్రశ్న, సరైన జవాబు... ప్రతిసారీ భేతాళుడు మళ్ళీ చెట్టుపైకి.",
@@ -3679,7 +3797,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 118
   },
   {
    "narration": "చివరి కథలో... ఒక తండ్రీ కొడుకులు అడవిలో రెండు జతల పాదముద్రలు చూశారు.",
@@ -3704,7 +3823,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 119
   },
   {
    "narration": "చిన్న పాదాల ఆమెను కొడుకు, పెద్ద పాదాల ఆమెను తండ్రి... పెళ్ళి చేసుకోవాలని ఒప్పందం.",
@@ -3729,7 +3849,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 120
   },
   {
    "narration": "కానీ చిన్న పాదాలు తల్లివి... పెద్ద పాదాలు కూతురివి!",
@@ -3755,7 +3876,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 121
   },
   {
    "narration": "అలా కూతురు తండ్రికి భార్య అయింది. తల్లి కొడుకుకు భార్య అయింది.",
@@ -3780,7 +3902,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 122
   },
   {
    "narration": "వాళ్ళకు పుట్టిన పిల్లలు ఒకరికొకరు ఏమవుతారు? ఇదే భేతాళుడి చివరి ప్రశ్న.",
@@ -3807,7 +3930,8 @@
      "label": "LAST QUESTION",
      "label_te": "చివరి ప్రశ్న"
     }
-   ]
+   ],
+   "seed_beat": 123
   },
   {
    "narration": "రాజు ఎంత ఆలోచించినా జవాబు తెలియలేదు. అందుకే... మౌనంగా నడిచాడు.",
@@ -3833,7 +3957,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 124
   },
   {
    "narration": "తెలిసీ చెప్పకపోవడం కాదు... నిజంగా తెలియదు. అందుకే శాపం తగల్లేదు.",
@@ -3855,7 +3980,8 @@
       "he could not find out, so he went on his way in silence."
      ]
     }
-   }
+   },
+   "seed_beat": 125
   },
   {
    "narration": "భేతాళుడు ఆ రాజు ధైర్యానికి మెచ్చాడు. ఒక భయంకర రహస్యం చెప్పాడు.",
@@ -3880,7 +4006,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 126
   },
   {
    "narration": "ఆ సన్యాసి నిన్ను బలి ఇవ్వాలనుకుంటున్నాడు! అతనికి కావాల్సింది విద్యాధరుల సామ్రాజ్యం.",
@@ -3908,7 +4035,8 @@
      "label": "CONSPIRACY!",
      "label_te": "కుట్ర!"
     }
-   ]
+   ],
+   "seed_beat": 127
   },
   {
    "narration": "సాష్టాంగ నమస్కారం చేయమంటాడు. ముందు నువ్వు చేసి చూపించు అని అడుగు.",
@@ -3933,7 +4061,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 128
   },
   {
    "narration": "కథ ప్రకారం, సన్యాసి ఎముకల పొడితో ముగ్గు వేసి... దీపాలు, అగ్ని, అన్నీ సిద్ధం చేశాడు.",
@@ -3958,7 +4087,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 129
   },
   {
    "narration": "రాజా, సాష్టాంగ పడు అన్నాడు. రాజు అన్నాడు... ఎలాగో తెలియదు, మీరే చూపించండి.",
@@ -3983,7 +4113,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 130
   },
   {
    "narration": "సన్యాసి నేలపై పడగానే... రాజు ఒక్క వేటుతో అతని తల నరికాడు!",
@@ -4018,7 +4149,8 @@
      },
      "clip_from": "text"
     }
-   ]
+   ],
+   "seed_beat": 131
   },
   {
    "narration": "కథ ప్రకారం శివుడే ప్రత్యక్షమై అన్నాడు... నువ్వు నా అంశతో పుట్టిన విక్రమాదిత్యుడివి!",
@@ -4054,7 +4186,8 @@
      "clip_from": "still",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 132
   },
   {
    "narration": "రాజు కోరిన వరం ఒక్కటే... ఈ ఇరవై ఐదు కథలు భూమి మీద ప్రసిద్ధి చెందాలని.",
@@ -4085,7 +4218,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 133
   },
   {
    "narration": "కథ ప్రకారం భేతాళుడు ఇంకో మాట అన్నాడు... ఈ కథలు చదివే చోట, దెయ్యాలకు శక్తి ఉండదు!",
@@ -4110,7 +4244,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 134
   },
   {
    "narration": "వెయ్యేళ్ళ తర్వాత... చందమామ నుంచి మన ఫోన్ల దాకా, ఆ కథలు ఇంకా బతికే ఉన్నాయి!",
@@ -4135,7 +4270,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 135
   },
   {
    "narration": "తలలు మారిన కథ నీతి... ఒక్క క్షణం తొందరపాటు, జీవితాన్నే తలకిందులు చేస్తుంది.",
@@ -4160,7 +4296,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 136
   },
   {
    "narration": "రాజు కథ నీతి ఇంకా గొప్పది... తెలియనప్పుడు మౌనమే నిజమైన తెలివి.",
@@ -4187,7 +4324,8 @@
      "label": "SILENCE",
      "label_te": "మౌనం"
     }
-   ]
+   ],
+   "seed_beat": 137
   },
   {
    "narration": "మీరైతే ఏం చెప్తారు? తల ఉన్నవాడా, శరీరం ఉన్నవాడా? కామెంట్‌లో రాయండి.",
@@ -4212,7 +4350,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 138
   },
   {
    "narration": "ప్రపంచం మర్చిపోయిన ఇలాంటి షాకింగ్ కథల కోసం... సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -4237,7 +4376,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 139
   }
  ],
  "shorts": [
@@ -4252,13 +4392,13 @@
    "title": "దేవి వరం... ఒక్క పొరపాటు! | The swapped heads"
   },
   {
-   "from": 84,
-   "to": 91,
+   "from": 86,
+   "to": 93,
    "title": "భర్త ఎవరు? రాజు జవాబు! | Vikram's answer"
   },
   {
-   "from": 119,
-   "to": 126,
+   "from": 121,
+   "to": 128,
    "title": "రాజు జవాబు చెప్పలేని ప్రశ్న! | The riddle Vikram couldn't answer"
   }
  ],

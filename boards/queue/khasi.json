@@ -177,7 +177,7 @@
    "beats": [
     68,
     82,
-    142
+    144
    ],
    "status": "legend",
    "sources": [
@@ -337,8 +337,8 @@
    "beats": [
     54,
     55,
-    143,
-    144
+    145,
+    146
    ],
    "status": "fact",
    "sources": [
@@ -366,7 +366,7 @@
    "beats": [
     74,
     75,
-    129
+    131
    ],
    "status": "fact",
    "sources": [
@@ -379,10 +379,10 @@
    "claim": "Living root bridges serve more than 75 villages; the UNESCO tentative list was submitted in 2022.",
    "beats": [
     76,
-    132,
-    133,
     134,
-    135
+    135,
+    136,
+    137
    ],
    "status": "fact",
    "sources": [
@@ -434,7 +434,7 @@
   {
    "claim": "The Khasi are one of the last matrilineal societies in the world.",
    "beats": [
-    113
+    115
    ],
    "status": "fact",
    "sources": [
@@ -469,11 +469,11 @@
   {
    "claim": "Khasi saying 'long jaid na ka kynthei' (from the woman sprang the clan); descent is counted from the mother only; clans trace their origin to a female ancestor.",
    "beats": [
-    84,
-    85,
     86,
     87,
-    88
+    88,
+    89,
+    90
    ],
    "status": "fact",
    "sources": [
@@ -487,8 +487,8 @@
    "claim": "Khasi children take their mother's clan name.",
    "beats": [
     4,
-    89,
-    100
+    91,
+    102
    ],
    "status": "fact",
    "sources": [
@@ -502,8 +502,8 @@
   {
    "claim": "The Khasi Social Custom of Lineage Act, 1997 says a child of two Khasi parents is a Khasi of the clan of the mother.",
    "beats": [
-    90,
-    91
+    92,
+    93
    ],
    "status": "fact",
    "sources": [
@@ -516,11 +516,11 @@
    "claim": "The husband moves into his wife's household; in theory he is a stranger there and takes no part in her family's rites.",
    "beats": [
     5,
-    94,
-    95,
     96,
     97,
-    100
+    98,
+    99,
+    102
    ],
    "status": "fact",
    "sources": [
@@ -535,12 +535,12 @@
    "claim": "The youngest daughter (Ka Khadduh) inherits the ancestral home and the largest share, performs the family rites, and looks after parents and unmarried siblings.",
    "beats": [
     6,
-    99,
-    100,
+    101,
     102,
-    103,
     104,
-    105
+    105,
+    106,
+    107
    ],
    "status": "fact",
    "sources": [
@@ -554,9 +554,9 @@
   {
    "claim": "A Khasi chief's (Siem's) son does not succeed him; the succession goes to his sister's son (the Khyrim Syiemship Act, 2024 still names the Syiem's maternal nephew as Deputy Syiem).",
    "beats": [
-    107,
-    108,
-    109
+    109,
+    110,
+    111
    ],
    "status": "fact",
    "sources": [
@@ -569,9 +569,9 @@
   {
    "claim": "Khasi society is matrilineal, not matriarchal: men lead the traditional councils.",
    "beats": [
-    110,
-    111,
-    112
+    112,
+    113,
+    114
    ],
    "status": "fact",
    "sources": [
@@ -583,13 +583,13 @@
   {
    "claim": "Khasi legend: heaven and earth were once close, linked by the navel-string of heaven to the hill U Sohpet Byneng near Sumer/Umsning on the Gauhati-Shillong road; when people cut it, heaven rose high.",
    "beats": [
-    115,
-    116,
     117,
     118,
     119,
     120,
-    121
+    121,
+    122,
+    123
    ],
    "status": "legend",
    "sources": [
@@ -600,7 +600,7 @@
   {
    "claim": "Khasi belief celebrates a vision in which God, nature and humans are an indivisible whole.",
    "beats": [
-    122
+    124
    ],
    "status": "legend",
    "sources": [
@@ -611,12 +611,12 @@
   {
    "claim": "Khasi villages keep sacred groves, generally a few hundred yards from the village, mainly of oak and rhododendron; cutting trees in them is an offence except for funeral rites; the village deity is worshipped there.",
    "beats": [
-    123,
-    124,
     125,
     126,
     127,
-    128
+    128,
+    129,
+    130
    ],
    "status": "fact",
    "sources": [
@@ -628,9 +628,9 @@
   {
    "claim": "Ferdinand Ludwig (TUM) proposes using the technique in modern architecture; living buildings can cool cities.",
    "beats": [
-    136,
-    137,
-    138
+    138,
+    139,
+    140
    ],
    "status": "fact",
    "sources": [
@@ -642,8 +642,8 @@
   {
    "claim": "Khasi bridge-building knowledge was hardly ever written down; the bridges were only fragmentarily documented.",
    "beats": [
-    140,
-    141
+    142,
+    143
    ],
    "status": "fact",
    "sources": [
@@ -3000,6 +3000,89 @@
    ]
   },
   {
+   "narration": "ఒక చిన్న రిక్వెస్ట్. హిస్టరీ, స్పేస్, సైన్స్, మన గుడులు... ఈ నాలెడ్జ్ ఇంకా కావాలంటే, సబ్‌స్క్రైబ్ చేసుకోండి. మీ ఒక్క లైక్ మాకు ఎంతో ధైర్యం. మన ఫ్యామిలీలో మీరూ ఒకరు అవ్వండి.",
+   "narration_roman": "Oka chinna request. History, Space, Science, Mana gudulu... ee knowledge inkaa kaavaalante, subscribe chesukondi. Mee okka like maaku entho dhairyam. Mana family lo meeruu okaru avvandi.",
+   "chapter": 3,
+   "search": "Palm-leaf manuscript",
+   "visual_type": "ai_image",
+   "visual": "an Indian family on a sofa watching a glowing television, seen from behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "an Indian family of three generations sitting close together on a sofa, watching a glowing television",
+      "moment": "everyone leans in, absorbed in the story",
+      "people": "grandmother in a cotton saree, parents in simple home clothes, two children, all seen from behind",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "steel tumblers of tea, a shawl over the sofa, soft rim light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in",
+     "label": "JOIN OUR FAMILY"
+    },
+    {
+     "still": {
+      "subject": "a brass telescope, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "moment": "the lamp lights them one beside the other",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
+   "narration_roman": "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki.",
+   "chapter": 3,
+   "search": "Old books library",
+   "visual_type": "ai_image",
+   "visual": "hands typing on a phone, then a desk with books and research papers",
+   "shots": [
+    {
+     "still": {
+      "subject": "close view of two hands holding a phone and typing a message with both thumbs",
+      "moment": "someone shares a thought about the story",
+      "people": "an Indian adult's hands with a simple thread bracelet, face not visible",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "the phone screen is a plain soft glow, a tea glass on the table",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a stack of old books, research papers and an open notebook with a pen on a desk",
+      "moment": "the evidence behind the story lies ready to read",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "worn book spines without readable words, paper clips, a magnifying glass",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "ఇప్పుడు ఈ వంతెనల్ని పెంచిన ప్రజల ఇంటికి వెళ్దాం... ఖాసీల ఇంటికి.",
    "narration_roman": "Ippudu ee vanthenalni penchina prajala intiki veldhaam... Khaaseela intiki.",
    "chapter": 4,
@@ -3026,7 +3109,8 @@
      "search": "Khasi traditional house",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 83
   },
   {
    "narration": "ఖాసీలకు ఒక పాత సామెత ఉంది... లాంగ్ జైద్ నా కా కింథెయి.",
@@ -3051,7 +3135,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 84
   },
   {
    "narration": "అంటే అర్థం... స్త్రీ నుంచే వంశం పుట్టింది. ఆమే మూలం.",
@@ -3078,7 +3163,8 @@
      "label": "LINEAGE FROM MOTHERS",
      "label_te": "స్త్రీ నుంచే వంశం"
     }
-   ]
+   ],
+   "seed_beat": 85
   },
   {
    "narration": "వంద ఏళ్ళ క్రితం ఒక బ్రిటిష్ అధికారి... తన పుస్తకంలో ఇలా రాశాడు.",
@@ -3101,7 +3187,8 @@
       "The Khasis, when reckoning descent, count from the mother only."
      ]
     }
-   }
+   },
+   "seed_beat": 86
   },
   {
    "narration": "ఖాసీలు తమ వంశాన్ని... తండ్రి వైపు నుంచి కాదు, తల్లి వైపు నుంచి మాత్రమే లెక్కపెడతారు.",
@@ -3122,7 +3209,8 @@
       "label": "ఖాసీలు: తల్లి వంశం"
      }
     }
-   }
+   },
+   "seed_beat": 87
   },
   {
    "narration": "ఒకే ముత్తవ్వ సంతానం అంతా... ఒకే గర్భం అని పిలుచుకుంటారు.",
@@ -3147,7 +3235,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 88
   },
   {
    "narration": "పిల్లలకు తండ్రి ఇంటి పేరు కాదు... తల్లి వంశం పేరే వస్తుంది.",
@@ -3172,7 +3261,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 89
   },
   {
    "narration": "ఇది కేవలం ఒక పాత ఆచారం మాత్రమే కాదు... ఒక చట్టం కూడా!",
@@ -3195,7 +3285,8 @@
      ]
     }
    },
-   "callout": "1997 చట్టం"
+   "callout": "1997 చట్టం",
+   "seed_beat": 90
   },
   {
    "narration": "నైంటీన్ నైంటీ సెవెన్ ఖాసీ హిల్స్ కౌన్సిల్ చట్టం... తల్లి వంశమే బిడ్డ వంశం అంటుంది.",
@@ -3220,7 +3311,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 91
   },
   {
    "narration": "మరి పెళ్ళి సంగతి ఏంటి? ఇక్కడే అసలు ట్విస్ట్ ఉంది.",
@@ -3249,7 +3341,8 @@
      "search": "Khasi wedding",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 92
   },
   {
    "narration": "మన తెలుగు ఇళ్ళలో పెళ్ళయ్యాక కొత్త కోడలు... అత్తారింటికి వెళ్తుంది కదా?",
@@ -3274,7 +3367,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 93
   },
   {
    "narration": "కానీ ఖాసీల్లో... కొత్త అల్లుడే తన సామాను సర్దుకుని భార్య ఇంటికి వెళ్తాడు!",
@@ -3311,7 +3405,8 @@
      "clip_from": "still",
      "label_te": "అల్లుడే వస్తాడు"
     }
-   ]
+   ],
+   "seed_beat": 94
   },
   {
    "narration": "యూల్ కూడా ఎయిటీన్ ఫార్టీ ఫోర్‌లోనే రాశాడు... భర్త భార్య ఇంట్లోకే చేరతాడని.",
@@ -3336,7 +3431,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 95
   },
   {
    "narration": "గర్డన్ రాశాడు... కనీసం సిద్ధాంతంలో, భార్య ఇంట్లో భర్త ఒక పరాయివాడు.",
@@ -3361,7 +3457,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 96
   },
   {
    "narration": "భార్య కుటుంబం చేసే పూజల్లో కూడా... అతనికి ఎలాంటి పాత్ర ఉండదు అని రాశాడు.",
@@ -3386,7 +3483,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 97
   },
   {
    "narration": "మరి ఇంటి ఆస్తి ఎవరికి దక్కుతుంది? పెద్ద కొడుకుకా? కాదు.",
@@ -3411,7 +3509,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 98
   },
   {
    "narration": "ఇంట్లో అందరికంటే చిన్న కూతురికి... కా ఖాద్దుహ్ అని పేరు.",
@@ -3437,7 +3536,8 @@
      "motion": "zoom_in",
      "label": "KA KHADDUH"
     }
-   ]
+   ],
+   "seed_beat": 99
   },
   {
    "narration": "పూర్వీకుల ఇల్లు, కుటుంబ ఆస్తిలో అందరికంటే పెద్ద భాగం... ఆమెకే!",
@@ -3468,7 +3568,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 100
   },
   {
    "narration": "కానీ అది కేవలం సుఖం కాదు... దానితో పాటు ఒక పెద్ద బాధ్యత.",
@@ -3493,7 +3594,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 101
   },
   {
    "narration": "ఆమె ముసలి తల్లిదండ్రుల్ని చూసుకోవాలి. పెళ్ళికాని అన్నదమ్ములు, అక్కచెల్లెళ్ళకు ఆశ్రయం ఇవ్వాలి.",
@@ -3518,7 +3620,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 102
   },
   {
    "narration": "కుటుంబ పూజలు, ఆచారాలు... ఆమె ఇంట్లోనే, ఆమె చేతుల మీదుగా.",
@@ -3543,7 +3646,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 103
   },
   {
    "narration": "గర్డన్ రాశాడు... కుటుంబ పూజలు చేసే బాధ్యత ఆమెదే, అందుకే ఆస్తిలో పెద్ద వాటా.",
@@ -3568,7 +3672,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 104
   },
   {
    "narration": "ఎవరికి కష్టం వచ్చినా... కుటుంబం మొత్తం పరిగెత్తేది ఖాద్దుహ్ ఇంటికే.",
@@ -3593,7 +3698,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 105
   },
   {
    "narration": "ఇంకా షాకింగ్ విషయం ఒకటి ఉంది... అది రాజుల వారసత్వం!",
@@ -3622,7 +3728,8 @@
      "search": "Khasi Siem ceremony",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 106
   },
   {
    "narration": "ఖాసీ రాజును సియెమ్ అంటారు. రాజు కొడుకు... రాజు కాలేడు!",
@@ -3648,7 +3755,8 @@
      "motion": "zoom_in",
      "label": "SYIEM"
     }
-   ]
+   ],
+   "seed_beat": 107
   },
   {
    "narration": "ఆ సింహాసనం... రాజు సోదరి కొడుకుకు, అంటే మేనల్లుడికి వెళ్తుంది!",
@@ -3674,7 +3782,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 108
   },
   {
    "narration": "యూల్ రాశాడు... రాజు కొడుకు కూలీగా బతకొచ్చు, మేనల్లుడు రాజవుతాడు.",
@@ -3697,7 +3806,8 @@
       "The sister's son has the inheritance."
      ]
     }
-   }
+   },
+   "seed_beat": 109
   },
   {
    "narration": "అయితే ఖాసీలది స్త్రీలు పాలించే సమాజమా? కాదు... ఇక్కడే ట్విస్ట్.",
@@ -3726,7 +3836,8 @@
      "search": "Khasi dorbar",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 110
   },
   {
    "narration": "ఊరి సంప్రదాయ సభల్లో, కౌన్సిల్స్‌లో... ఈ రోజుకీ పురుషులే నాయకులు.",
@@ -3751,7 +3862,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 111
   },
   {
    "narration": "అందుకే నిపుణులు అంటారు... ఖాసీ సమాజం మాతృస్వామ్యం కాదు, మాతృవంశం.",
@@ -3772,7 +3884,8 @@
       "label": "సభ: పురుషులది"
      }
     }
-   }
+   },
+   "seed_beat": 112
   },
   {
    "narration": "ప్రపంచంలో ఇంకా మిగిలి ఉన్న... అతి కొద్ది మాతృవంశ సమాజాల్లో ఖాసీలు ఒకరు.",
@@ -3801,7 +3914,8 @@
      "search": "Khasi market women Meghalaya",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 113
   },
   {
    "narration": "వంశం తల్లిది... మరి ఈ నమ్మకాలు ఎక్కడి నుంచి వచ్చాయి?",
@@ -3826,7 +3940,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 114
   },
   {
    "narration": "ఖాసీల పాత జానపద కథల్లో... ఆకాశం గురించి ఒక వింత కథ ఉంది.",
@@ -3851,7 +3966,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 115
   },
   {
    "narration": "కథ ప్రకారం... ఒకప్పుడు ఆకాశం, భూమి చాలా దగ్గరగా ఉండేవి.",
@@ -3876,7 +3992,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 116
   },
   {
    "narration": "ఆకాశానికి ఒక బొడ్డుతాడు ఉండేదట... అది ఒక కొండకు అతుక్కుని ఉండేది.",
@@ -3912,7 +4029,8 @@
      "clip_from": "text",
      "label_te": "స్వర్గపు బొడ్డుతాడు"
     }
-   ]
+   ],
+   "seed_beat": 117
   },
   {
    "narration": "ఆ కొండ పేరు... ఊ సోపెట్ బ్నెంగ్. అంటే స్వర్గపు బొడ్డు.",
@@ -3941,7 +4059,8 @@
      "search": "Sohpetbneng peak",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 118
   },
   {
    "narration": "షిల్లాంగ్ నుంచి గువాహాటి వెళ్ళే దారిలో... ఉమ్స్నింగ్ దగ్గర ఉంటుంది ఆ కొండ.",
@@ -4005,7 +4124,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 119
   },
   {
    "narration": "కథ ప్రకారం... ఒక రోజు రాజ్యంలోని ప్రజలంతా కలిసి ఆ తాడును తెంపేశారు.",
@@ -4030,7 +4150,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 120
   },
   {
    "narration": "తాడు తెగగానే... ఆకాశం పైకి, చాలా దూరం వెళ్ళిపోయింది అంటారు!",
@@ -4066,7 +4187,8 @@
      "clip_from": "text",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 121
   },
   {
    "narration": "ఖాసీల నమ్మకం ప్రకారం... దేవుడు, ప్రకృతి, మనిషి వేరు కాదు, ఒక్కటే.",
@@ -4088,7 +4210,8 @@
       "where God, nature and humans are an indivisible whole"
      ]
     }
-   }
+   },
+   "seed_beat": 122
   },
   {
    "narration": "అందుకే ఖాసీ ఊళ్ళ దగ్గర, కొండ అంచుల కింద... పవిత్ర అడవులు ఉంటాయి.",
@@ -4109,7 +4232,8 @@
       "label": "నరికిన కొండ"
      }
     }
-   }
+   },
+   "seed_beat": 123
   },
   {
    "narration": "ఆ పవిత్ర అడవిలో ఒక్క చెట్టును కూడా నరకడం... పూర్తిగా నిషిద్ధం.",
@@ -4136,7 +4260,8 @@
      "label": "FORBIDDEN",
      "label_te": "నిషిద్ధం"
     }
-   ]
+   ],
+   "seed_beat": 124
   },
   {
    "narration": "అంత్యక్రియలకు తప్ప... అక్కడ చెట్టు నరకడం నేరం అని గర్డన్ రాశాడు.",
@@ -4159,7 +4284,8 @@
       "it is an offence to cut trees therein for any purpose other than for performing funeral obsequies"
      ]
     }
-   }
+   },
+   "seed_beat": 125
   },
   {
    "narration": "ఊరిని కాపాడే దేవత అక్కడే ఉంటాడని... వాళ్ళ గట్టి నమ్మకం.",
@@ -4184,7 +4310,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 126
   },
   {
    "narration": "గర్డన్ ప్రకారం ఆ అడవులు... ఊరి నుంచి కొన్ని వందల గజాల దూరంలోనే ఉంటాయి.",
@@ -4209,7 +4336,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 127
   },
   {
    "narration": "ఆ అడవుల్లో ఎక్కువగా... ఓక్, రోడోడెండ్రాన్ లాంటి పెద్ద చెట్లు ఉంటాయి.",
@@ -4238,7 +4366,8 @@
      "search": "Mawphlang sacred grove trees",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 128
   },
   {
    "narration": "నోంగ్‌జ్రి ఊళ్ళో అయితే... పెద్ద రబ్బర్ చెట్టు వేర్ల కిందే ఊరి పూజ!",
@@ -4280,7 +4409,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 129
   },
   {
    "narration": "చెట్టును దేవుడిలా గౌరవించే వాళ్ళే... అదే చెట్టుతో వంతెన పెంచగలరు.",
@@ -4305,7 +4435,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 130
   },
   {
    "narration": "కానీ ఇప్పుడు ఈ వంతెనలకు... ఒక కొత్త గుర్తింపు వచ్చింది.",
@@ -4334,7 +4465,8 @@
      "search": "living root bridge tourists",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 131
   },
   {
    "narration": "టూ థౌజండ్ ట్వంటీ టూలో... యునెస్కో టెంటేటివ్ లిస్టులో ఈ వంతెనలు చేరాయి.",
@@ -4363,7 +4495,8 @@
      "search": "Meghalaya valley aerial",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 132
   },
   {
    "narration": "యునెస్కో పేజీ ఇలా చెప్తుంది... శతాబ్దాలుగా ఈ వంతెనలు నిలబడ్డాయి.",
@@ -4388,7 +4521,8 @@
     }
    },
    "callout": "2022",
-   "callout_sub": "యునెస్కో టెంటేటివ్ లిస్ట్"
+   "callout_sub": "యునెస్కో టెంటేటివ్ లిస్ట్",
+   "seed_beat": 133
   },
   {
    "narration": "ప్రపంచ వారసత్వ హోదా వైపు... ఇది ఒక ముఖ్యమైన మొదటి అడుగు.",
@@ -4413,7 +4547,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 134
   },
   {
    "narration": "మేఘాలయ ఈ గుర్తింపు కోసం... చాలా కాలంగా ఎదురుచూస్తోంది.",
@@ -4438,7 +4573,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 135
   },
   {
    "narration": "జర్మనీ ఆర్కిటెక్ట్ ఫెర్డినాండ్ లుడ్విగ్... ఈ టెక్నిక్‌ను నగరాల్లో వాడాలంటున్నారు.",
@@ -4463,7 +4599,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 136
   },
   {
    "narration": "చెట్లతో పెరిగే భవనాలు... నగరాల వేడిని తగ్గిస్తాయి అని ఆయన ఆలోచన.",
@@ -4484,7 +4621,8 @@
       "label": "రేపటి నగరం"
      }
     }
-   }
+   },
+   "seed_beat": 137
   },
   {
    "narration": "లుడ్విగ్ మాటల్లో... ఈ సమస్యల్ని మనం ఖాసీల్లాగే ఆలోచించి ఎదుర్కోవాలి.",
@@ -4509,7 +4647,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 138
   },
   {
    "narration": "కానీ ఈ కథలో అసలు ప్రశ్న... ఇంకా జవాబు లేకుండా మిగిలే ఉంది.",
@@ -4534,7 +4673,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 139
   },
   {
    "narration": "మొదటి వంతెనను ఎవరు పెంచారు? ఎప్పుడు? ఈ రోజుకీ ఎవరికీ తెలియదు.",
@@ -4561,7 +4701,8 @@
      "label": "WHO?",
      "label_te": "ఎవరు?"
     }
-   ]
+   ],
+   "seed_beat": 140
   },
   {
    "narration": "ఖాసీల జ్ఞానం... కాగితాల మీద కాదు, తరతరాల మాటల్లో బతికింది.",
@@ -4590,7 +4731,8 @@
      "search": "root bridge Khasi building",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 141
   },
   {
    "narration": "ఎయిటీన్ ఫార్టీ ఫోర్‌లోనే తాతల నాటివి అంటే... ఇంకెంత పాతవో?",
@@ -4621,7 +4763,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 142
   },
   {
    "narration": "ఒక్కటి మాత్రం నిజం... ఈ వంతెనలు ఇంకా పెరుగుతూనే ఉన్నాయి.",
@@ -4646,7 +4789,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 143
   },
   {
    "narration": "ఈ రోజు నాటిన వేరు మీద... రేపు మీ మనవళ్ళు నడుస్తారు.",
@@ -4681,7 +4825,8 @@
      "clip_from": "still",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 144
   },
   {
    "narration": "ఖాసీల పాఠం ఇదే... మన కోసం కాదు, రాబోయే తరాల కోసం కట్టాలి.",
@@ -4708,7 +4853,8 @@
      "label": "FOR GENERATIONS",
      "label_te": "తరాల కోసం"
     }
-   ]
+   ],
+   "seed_beat": 145
   },
   {
    "narration": "మీ ఊళ్ళో కూడా తరతరాల నాటి చెట్టు ఉందా? కామెంట్‌లో రాయండి.",
@@ -4733,7 +4879,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 146
   },
   {
    "narration": "ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం... సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -4758,7 +4905,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 147
   }
  ],
  "shorts": [
@@ -4773,13 +4921,13 @@
    "title": "1844లో ఇంజనీర్ చూసిన వింత! | The bridge Yule found"
   },
   {
-   "from": 85,
-   "to": 93,
+   "from": 87,
+   "to": 95,
    "title": "పిల్లలకు తల్లి పేరు! | The Khasi mother's clan"
   },
   {
-   "from": 115,
-   "to": 122,
+   "from": 117,
+   "to": 124,
    "title": "ఆకాశం ఎందుకు దూరం అయింది? | Heaven's navel-string"
   }
  ],

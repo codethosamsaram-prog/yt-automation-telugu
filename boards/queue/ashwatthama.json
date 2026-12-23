@@ -101,9 +101,9 @@
     1,
     2,
     3,
-    133,
     135,
-    132
+    137,
+    134
    ],
    "status": "legend",
    "sources": [
@@ -116,8 +116,8 @@
    "beats": [
     4,
     5,
-    131,
-    134
+    133,
+    136
    ],
    "status": "legend",
    "sources": [
@@ -156,7 +156,7 @@
     22,
     23,
     24,
-    139
+    141
    ],
    "status": "fact",
    "sources": [
@@ -274,7 +274,7 @@
     60,
     61,
     62,
-    126
+    128
    ],
    "status": "fact",
    "sources": [
@@ -366,11 +366,11 @@
   {
    "claim": "Draupadi sat in praya and asked for the gem born with Ashwatthama; Bhima set out with Nakula as charioteer, Krishna followed with Arjuna and Yudhishthira, and they found Ashwatthama with Vyasa by the river brought down by Bhagiratha (the Ganga), covered in dust, in kusha-grass cloth, smeared with ghee.",
    "beats": [
-    86,
-    87,
     88,
     89,
-    90
+    90,
+    91,
+    92
    ],
    "status": "fact",
    "sources": [
@@ -384,14 +384,14 @@
    "claim": "Ashwatthama took up a blade of grass in his left hand, turned it into the Brahmashira weapon 'for the destruction of the Pandavas', and fire capable of consuming the three worlds was born; Arjuna answered with his own weapon on Krishna's word, and the Rishis (Vyasa and Narada) stood between the two weapons.",
    "beats": [
     85,
-    91,
-    92,
     93,
     94,
     95,
     96,
     97,
-    136
+    98,
+    99,
+    138
    ],
    "status": "fact",
    "sources": [
@@ -404,8 +404,8 @@
   {
    "claim": "Vyasa: a region where the Brahmashira is baffled by another high weapon suffers a drought for twelve years.",
    "beats": [
-    98,
-    99
+    100,
+    101
    ],
    "status": "fact",
    "sources": [
@@ -417,12 +417,12 @@
   {
    "claim": "Arjuna, a brahmachari, withdrew his weapon; Ashwatthama could not withdraw his.",
    "beats": [
-    100,
-    101,
     102,
     103,
-    137,
-    138
+    104,
+    105,
+    139,
+    140
    ],
    "status": "fact",
    "sources": [
@@ -434,11 +434,11 @@
   {
    "claim": "Vyasa asked for the gem on Ashwatthama's head; Ashwatthama said it was worth more than all the wealth of the Pandavas and Kauravas and protects its wearer from weapons, disease and hunger; he gave it but sent the weapon into the wombs of the Pandava women, onto the foetus in the womb of Virata's daughter (Uttara), Arjuna's daughter-in-law.",
    "beats": [
-    104,
-    105,
     106,
     107,
-    108
+    108,
+    109,
+    110
    ],
    "status": "fact",
    "sources": [
@@ -451,10 +451,10 @@
   {
    "claim": "Krishna: the foetus will die but he will revive it; Parikshit will rule the earth for sixty years before Ashwatthama's eyes.",
    "beats": [
-    109,
-    110,
     111,
-    112
+    112,
+    113,
+    114
    ],
    "status": "fact",
    "sources": [
@@ -469,17 +469,17 @@
     7,
     8,
     6,
-    113,
-    114,
     115,
     116,
     117,
     118,
     119,
-    127,
-    128,
+    120,
+    121,
+    129,
     130,
-    140
+    132,
+    142
    ],
    "status": "fact",
    "sources": [
@@ -491,9 +491,9 @@
   {
    "claim": "The curse passage gives 3,000 years and says nothing of living until the end of the Kali Yuga; belief that he still lives is popular tradition.",
    "beats": [
-    129,
-    128,
-    131
+    131,
+    130,
+    133
    ],
    "status": "fact",
    "sources": [
@@ -505,12 +505,12 @@
   {
    "claim": "Ashwatthama gave his gem and went to the forest; Bhima gave the gem to Draupadi; she said the preceptor's son deserved reverence and asked that the king wear it, and Yudhishthira placed it on his head.",
    "beats": [
-    120,
-    121,
     122,
     123,
     124,
-    125
+    125,
+    126,
+    127
    ],
    "status": "fact",
    "sources": [
@@ -3043,6 +3043,89 @@
    ]
   },
   {
+   "narration": "ఒక చిన్న రిక్వెస్ట్. పురాణాలు, స్పేస్, హిస్టరీ, సైన్స్... ఈ నాలెడ్జ్ ఇంకా కావాలంటే, సబ్‌స్క్రైబ్ చేసుకోండి. మీ ఒక్క లైక్ మాకు ఎంతో ధైర్యం. మన ఫ్యామిలీలో మీరూ ఒకరు అవ్వండి.",
+   "narration_roman": "Oka chinna request. Puraanaalu, Space, History, Science... ee knowledge inkaa kaavaalante, subscribe chesukondi. Mee okka like maaku entho dhairyam. Mana family lo meeruu okaru avvandi.",
+   "chapter": 3,
+   "search": "Palm-leaf manuscript",
+   "visual_type": "ai_image",
+   "visual": "an Indian family on a sofa watching a glowing television, seen from behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "an Indian family of three generations sitting close together on a sofa, watching a glowing television",
+      "moment": "everyone leans in, absorbed in the story",
+      "people": "grandmother in a cotton saree, parents in simple home clothes, two children, all seen from behind",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "steel tumblers of tea, a shawl over the sofa, soft rim light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in",
+     "label": "JOIN OUR FAMILY"
+    },
+    {
+     "still": {
+      "subject": "a brass telescope, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "moment": "the lamp lights them one beside the other",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
+   "narration_roman": "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki.",
+   "chapter": 3,
+   "search": "Old books library",
+   "visual_type": "ai_image",
+   "visual": "hands typing on a phone, then a desk with books and research papers",
+   "shots": [
+    {
+     "still": {
+      "subject": "close view of two hands holding a phone and typing a message with both thumbs",
+      "moment": "someone shares a thought about the story",
+      "people": "an Indian adult's hands with a simple thread bracelet, face not visible",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "the phone screen is a plain soft glow, a tea glass on the table",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a stack of old books, research papers and an open notebook with a pen on a desk",
+      "moment": "the evidence behind the story lies ready to read",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "worn book spines without readable words, paper clips, a magnifying glass",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "కొడుకుల చావు విని ద్రౌపది ఆమరణ దీక్షకు కూర్చుంది. అశ్వత్థామ తల మీది మణి కావాలంది.",
    "narration_roman": "Kodukula chaavu vini Dhraupadhi aamarana dheekshaku koorchundhi. Ashwatthaama thala meedhi mani kaavaalandhi.",
    "chapter": 4,
@@ -3070,7 +3153,8 @@
      "search": "Draupadi painting museum",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 86
   },
   {
    "narration": "భీముడు రథం ఎక్కి బయలుదేరాడు. నకులుడు సారథి. వెనకే కృష్ణుడి రథం వచ్చింది.",
@@ -3100,7 +3184,8 @@
      "search": "horses galloping India",
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 87
   },
   {
    "narration": "వాళ్ళు గంగ ఒడ్డుకు చేరుకున్నారు. అక్కడ ఋషుల మధ్య వ్యాసుడు కూర్చుని ఉన్నాడు.",
@@ -3156,7 +3241,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 88
   },
   {
    "narration": "ఆ ఋషుల పక్కనే, ఒంటికి నెయ్యి పూసుకుని, దర్భ బట్ట కట్టుకుని అశ్వత్థామ కూర్చున్నాడు.",
@@ -3187,7 +3273,8 @@
      "search": "Ganga river dawn",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 89
   },
   {
    "narration": "భీముడు బాణం ఎక్కుపెట్టి పరిగెత్తుకొచ్చాడు. ఆగు, ఆగు అని అరిచాడు.",
@@ -3218,7 +3305,8 @@
      "search": "Ganga river bank",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 90
   },
   {
    "narration": "చావు దగ్గరపడిందనుకున్న అశ్వత్థామ, ఎడమ చేత్తో ఒక గడ్డిపరక తీసుకున్నాడు.",
@@ -3248,7 +3336,8 @@
      "search": "darbha grass",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 91
   },
   {
    "narration": "మంత్రం చదివి దాన్ని బ్రహ్మశిర అస్త్రంగా మార్చాడు. పాండవుల నాశనం కోసం అని వదిలాడు!",
@@ -3286,7 +3375,8 @@
      "clip_from": "still",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 92
   },
   {
    "narration": "ఆ గడ్డిపరకలోంచి మూడు లోకాలనూ కాల్చేంత మంట పుట్టింది.",
@@ -3315,7 +3405,8 @@
      "search": "Ganga sunrise",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 93
   },
   {
    "narration": "కృష్ణుడు వెంటనే అర్జునుడికి చెప్పాడు. ద్రోణుడు నేర్పిన అస్త్రం ఇప్పుడే వేయి.",
@@ -3344,7 +3435,8 @@
      "search": "Krishna Arjuna painting",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 94
   },
   {
    "narration": "అస్త్రం వదిలే ముందు అర్జునుడు, గురువు కొడుకుకు కూడా మంచి జరగాలని మనసులో కోరుకున్నాడు.",
@@ -3375,7 +3467,8 @@
      "search": "Arjuna painting museum",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 95
   },
   {
    "narration": "అర్జునుడు కూడా అదే అస్త్రం వదిలాడు. రెండు మహా అస్త్రాలు గాల్లో ఎదురెదురుగా!",
@@ -3415,7 +3508,8 @@
      "search": "Mahabharata painting Brahmastra",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 96
   },
   {
    "narration": "అప్పుడే వ్యాసుడు, నారదుడు ఆ రెండు అస్త్రాల మధ్యలో నిలబడ్డారు.",
@@ -3445,7 +3539,8 @@
      "search": "Narada painting",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 97
   },
   {
    "narration": "వ్యాసుడు ఒక భయంకర నిజం చెప్పాడు. ఈ అస్త్రాలు ఢీకొన్న చోట పన్నెండేళ్ళు వాన పడదు.",
@@ -3470,7 +3565,8 @@
     }
    },
    "callout": "12 ఏళ్ళు",
-   "callout_sub": "వాన పడదు"
+   "callout_sub": "వాన పడదు",
+   "seed_beat": 98
   },
   {
    "narration": "అంటే పన్నెండు వర్షాకాలాలు. పొలాల మీద ఒక్క చుక్క కూడా పడదు.",
@@ -3502,7 +3598,8 @@
      "search": "drought India fields",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 99
   },
   {
    "narration": "అర్జునుడు తన అస్త్రాన్ని వెనక్కి తీసుకున్నాడు. బ్రహ్మచర్యం పాటించేవాడికే అది సాధ్యం.",
@@ -3531,7 +3628,8 @@
      "search": "Arjuna bow painting",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 100
   },
   {
    "narration": "బ్రహ్మచర్యం లేనివాడు దాన్ని వెనక్కి లాగబోతే, ఆ అస్త్రం వాడి తలనే నరికేస్తుంది.",
@@ -3560,7 +3658,8 @@
      "search": "Mahabharata painting",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 101
   },
   {
    "narration": "కానీ అశ్వత్థామ తన అస్త్రాన్ని వెనక్కి తీసుకోలేకపోయాడు. అదే అతని జీవితాన్ని మార్చేసింది.",
@@ -3582,7 +3681,8 @@
       "label": "ASHWATTHAMA: COULD NOT"
      }
     }
-   }
+   },
+   "seed_beat": 102
   },
   {
    "narration": "అశ్వత్థామ చెప్పిన కారణం ఏంటంటే, భీముడి భయంతోనే ఈ అస్త్రం వదిలాను అని.",
@@ -3611,7 +3711,8 @@
      "search": "Vyasa painting",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 103
   },
   {
    "narration": "వ్యాసుడు అడిగాడు. నీ తల మీద ఉన్న మణిని ఇచ్చేయి, ప్రాణం దక్కుతుంది.",
@@ -3642,7 +3743,8 @@
      "search": "gemstone",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 104
   },
   {
    "narration": "ఈ మణి పాండవుల, కౌరవుల సంపద మొత్తం కంటే విలువైనదని అశ్వత్థామే చెప్పాడు.",
@@ -3671,7 +3773,8 @@
      "search": "gold coins",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 105
   },
   {
    "narration": "అది తల మీద ఉంటే ఆయుధాలు, రోగాలు, ఆకలి... ఏదీ దగ్గరికి రాదు.",
@@ -3702,7 +3805,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 106
   },
   {
    "narration": "మణి ఇస్తాను. కానీ ఈ అస్త్రం మాత్రం పాండవ స్త్రీల గర్భాల మీద పడుతుంది అన్నాడు.",
@@ -3732,7 +3836,8 @@
      "search": "Mahabharata painting fire",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 107
   },
   {
    "narration": "అర్జునుడి కోడలు ఉత్తర గర్భంలోని బిడ్డ మీదకు ఆ అస్త్రం దూసుకెళ్ళింది.",
@@ -3762,7 +3867,8 @@
      "search": "Indian princess miniature painting",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 108
   },
   {
    "narration": "ఇప్పుడు కృష్ణుడు మాట్లాడాడు. ఈసారి అతని గొంతులో జాలి లేదు.",
@@ -3791,7 +3897,8 @@
      "search": "Krishna painting Cleveland Museum",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 109
   },
   {
    "narration": "ఆ బిడ్డ చనిపోతాడు. కానీ నేను మళ్ళీ బతికిస్తాను. అతనే పరీక్షిత్తు.",
@@ -3821,7 +3928,8 @@
      "search": "Parikshit painting",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 110
   },
   {
    "narration": "అరవై ఏళ్ళు ఈ భూమిని ఏలుతాడు... నీ కళ్ళ ముందే.",
@@ -3852,7 +3960,8 @@
      "search": "Indian king court miniature painting",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 111
   },
   {
    "narration": "అంటే శత్రువుల వంశం మళ్ళీ పెరగడం, అశ్వత్థామ కళ్ళారా చూస్తూ బతకాలి.",
@@ -3877,7 +3986,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 112
   },
   {
    "narration": "తర్వాత ఆ శాపం వచ్చింది. పిల్లల్ని చంపినవాడా, నీ పాపం ఫలితం నువ్వే అనుభవించాలి.",
@@ -3906,7 +4016,8 @@
      "search": "Krishna painting",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 113
   },
   {
    "narration": "మూడు వేల సంవత్సరాలు... నువ్వు ఈ భూమి మీద తిరుగుతూనే ఉంటావు.",
@@ -3932,7 +4043,8 @@
     }
    },
    "callout": "3,000 ఏళ్ళు",
-   "callout_sub": "కృష్ణుడి శాపం, సౌప్తిక పర్వం"
+   "callout_sub": "కృష్ణుడి శాపం, సౌప్తిక పర్వం",
+   "seed_beat": 114
   },
   {
    "narration": "తోడుగా ఎవరూ ఉండరు. ఎవరితోనూ మాట్లాడలేవు. మనుషుల మధ్య నీకు చోటు ఉండదు.",
@@ -3963,7 +4075,8 @@
      "search": "Indian village night",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 115
   },
   {
    "narration": "నీ ఒంటి నుంచి చీము, రక్తం కంపు వస్తుంది. రోగాలన్నీ నీ మీదే.",
@@ -3992,7 +4105,8 @@
      "search": "dark forest",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 116
   },
   {
    "narration": "దట్టమైన అడవులు, బీడు నేలలే నీ ఇల్లు అని కృష్ణుడు తేల్చి చెప్పాడు.",
@@ -4022,7 +4136,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 117
   },
   {
    "narration": "మూడు వేల ఏళ్ళు అంటే... దాదాపు వంద తరాలు పుట్టి గిట్టేంత కాలం.",
@@ -4053,7 +4168,8 @@
      "search": "diya lamps",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 118
   },
   {
    "narration": "వ్యాసుడు కూడా ఈ శాపానికి ఒప్పుకున్నాడు. కృష్ణుడి మాట పక్కాగా జరుగుతుందన్నాడు.",
@@ -4075,7 +4191,8 @@
       "those excellent words that Devaki's son has said, will, without doubt, be realised in thy case"
      ]
     }
-   }
+   },
+   "seed_beat": 119
   },
   {
    "narration": "అశ్వత్థామ ఒక్కటే అన్నాడు. మహర్షీ, మనుషుల్లో నీతోనే నేను బతుకుతాను.",
@@ -4104,7 +4221,8 @@
      "search": "Vyasa Ganesha painting",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 120
   },
   {
    "narration": "అశ్వత్థామ మణిని ఇచ్చేసి, అందరి కళ్ళ ముందే ఒంటరిగా అడవిలోకి నడిచి వెళ్ళిపోయాడు.",
@@ -4140,7 +4258,8 @@
      "clip_from": "still",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 121
   },
   {
    "narration": "భీముడు ఆ మణిని ద్రౌపదికి ఇచ్చాడు. హంతకుడు ఓడిపోయాడు, లేచి నిలబడు అన్నాడు.",
@@ -4165,7 +4284,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 122
   },
   {
    "narration": "భీముడు అన్నాడు... అతని కీర్తి పోయింది. మిగిలింది శరీరం ఒక్కటే.",
@@ -4194,7 +4314,8 @@
      "search": "Bhima painting",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 123
   },
   {
    "narration": "కానీ ద్రౌపది అంది... గురువు కొడుకు గురువుతో సమానం. ఈ మణి రాజు తల మీద ఉండాలి.",
@@ -4223,7 +4344,8 @@
      "search": "Draupadi painting",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 124
   },
   {
    "narration": "ఆమె కోరిక మేరకు ధర్మరాజు ఆ మణిని తన తల మీద పెట్టుకున్నాడు.",
@@ -4246,7 +4368,8 @@
       "The king then, taking that gem, placed it on his head"
      ]
     }
-   }
+   },
+   "seed_beat": 125
   },
   {
    "narration": "ఒక్క మాటలో చెప్పాలంటే, గుడ్లగూబ పాఠం గెలుపు ఇవ్వలేదు. శాపం ఇచ్చింది.",
@@ -4275,7 +4398,8 @@
      "search": "owl India",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 126
   },
   {
    "narration": "ఇప్పుడు మొదట్లో చెప్పిన సంఖ్యకు వద్దాం. మూడు వేలు.",
@@ -4305,7 +4429,8 @@
      "search": "palm leaf manuscript",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 127
   },
   {
    "narration": "వ్యాసుడి గ్రంథంలో కృష్ణుడు చెప్పింది మూడు వేల సంవత్సరాలు. ఎప్పటికీ కాదు.",
@@ -4337,7 +4462,8 @@
      "search": "hourglass",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 128
   },
   {
    "narration": "కలియుగం అంతం దాకా బతికే ఉంటాడనే మాట... ఆ శాపం వాక్యాల్లో లేదు.",
@@ -4366,7 +4492,8 @@
      "search": "old book",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 129
   },
   {
    "narration": "ఇంకో విషయం, శాపం ఇచ్చింది కృష్ణుడు, సాక్షి వ్యాసుడు. ఇద్దరి లెక్కా మూడు వేలే.",
@@ -4391,7 +4518,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 130
   },
   {
    "narration": "ఇంకా బతికే ఉన్నాడనేది ప్రజల నమ్మకం. గ్రంథంలోని ఆ శ్లోకం చెప్పిన మాట కాదు.",
@@ -4412,7 +4540,8 @@
       "label": "THE TEXT: 3,000 YEARS"
      }
     }
-   }
+   },
+   "seed_beat": 131
   },
   {
    "narration": "అందుకే మనం మొదలుపెట్టిన అసీర్‌గఢ్ కోట దగ్గరకు మళ్ళీ వెళ్దాం.",
@@ -4476,7 +4605,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 132
   },
   {
    "narration": "కోటలోని శివాలయానికి అశ్వత్థామ పూజకు వస్తాడని అక్కడి వాళ్ళ నమ్మకం.",
@@ -4506,7 +4636,8 @@
      "motion": "zoom_in",
      "cue": "శివాలయానికి"
     }
-   ]
+   ],
+   "seed_beat": 133
   },
   {
    "narration": "కల్కి సినిమాలో ఎనిమిది అడుగుల అశ్వత్థామ కూడా ఆ నమ్మకం నుంచే పుట్టాడు.",
@@ -4535,7 +4666,8 @@
      "search": "desert ruins India",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 134
   },
   {
    "narration": "కానీ నిజం చెప్పాలంటే, ఆ పూలు పెట్టేది అశ్వత్థామే అని చూపే ఒక్క ప్రూఫ్ కూడా లేదు.",
@@ -4565,7 +4697,8 @@
      "search": "Shiva lingam flowers",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 135
   },
   {
    "narration": "ఇప్పుడు ఒక్కసారి ఊహించండి. ఒకే రోజు, ఇద్దరు యోధులు, ఒకే అస్త్రం వదిలారు.",
@@ -4594,7 +4727,8 @@
      "search": "Ganga river dawn",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 136
   },
   {
    "narration": "ఒకరు లోకం కోసం దాన్ని వెనక్కి తీసుకున్నారు. మరొకరు పుట్టని బిడ్డ మీదకు తిప్పారు.",
@@ -4623,7 +4757,8 @@
      "search": "sky clouds sunset",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 137
   },
   {
    "narration": "తేడా బలం కాదు. తేడా... కోపాన్ని ఆపుకోగలగడం.",
@@ -4655,7 +4790,8 @@
      "search": "bow arrow",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 138
   },
   {
    "narration": "పిండినీళ్ళకే మురిసిపోయిన ఆ చిన్న పిల్లాడు... చివరికి ఒంటరి శాపంగా మిగిలిపోయాడు.",
@@ -4685,7 +4821,8 @@
      "search": "Indian village sunset",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 139
   },
   {
    "narration": "మీరైతే ఏం చేసేవాళ్ళు? మూడు వేల ఏళ్ళ శాపం న్యాయమేనా? కామెంట్‌లో చెప్పండి.",
@@ -4714,7 +4851,8 @@
      "search": "Asirgarh fort",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 140
   },
   {
    "narration": "పురాణాలు దాచిన ఇలాంటి అసలు కథల కోసం సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -4743,7 +4881,8 @@
      "search": "sunrise hills India",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 141
   }
  ],
  "shorts": [
@@ -4763,8 +4902,8 @@
    "title": "గుడ్లగూబ నేర్పిన భయంకర పాఠం | The owl's lesson"
   },
   {
-   "from": 114,
-   "to": 121,
+   "from": 116,
+   "to": 123,
    "title": "3000 ఏళ్ళ శాపం! | Krishna's curse on Ashwatthama"
   }
  ],

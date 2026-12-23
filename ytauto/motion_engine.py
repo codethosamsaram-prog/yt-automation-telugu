@@ -74,7 +74,7 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
     chars = board.get("characters") or {}
     for k, sh in enumerate(b["shots"]):
         spec = {"motion": MOTIONS[sh["motion"]], "era": b.get("era", "modern")}
-        seed = 1000 + i * 10 + k
+        seed = 1000 + gpu_pull.seed_beat(b, i) * 10 + k
         if sh.get("footage"):   # a REAL video clip (owner 2026-12-19); none found = the shot's own photo below
             try:
                 # a related fallback is never another building (2026-12-20 footage-check: Commons 'too busy' for
@@ -136,7 +136,7 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
             if sh.get("video"):  # hero clip: animate this exact image (same faces/places as the stills)
                 has_hero = any(s2.get("hero") for b2 in board["beats"] for s2 in (b2.get("shots") or []))
                 vp = (sh.get("video_prompt") or "").strip()
-                clip = clips.animate(got["file"], ai_scenes.expand(vp or sh["prompt"], chars)[0], seed=1000 + i * 10 + k,
+                clip = clips.animate(got["file"], ai_scenes.expand(vp or sh["prompt"], chars)[0], seed=1000 + gpu_pull.seed_beat(b, i) * 10 + k,
                                      errors=errors, priority=bool(sh.get("hero")) or not has_hero,
                                      negative=sh.get("negative") or "", detailed=bool(vp))
                 if clip:
@@ -171,7 +171,7 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
         for i, b in enumerate(board["beats"]):
             for k, sh in enumerate(b.get("shots") or []):
                 if not sh.get("search") and not (sh.get("video") and sh.get("video_prompt")):
-                    ai_scenes.shot(sh["prompt"], chars, seed=1000 + i * 10 + k, errors=[])
+                    ai_scenes.shot(sh["prompt"], chars, seed=1000 + gpu_pull.seed_beat(b, i) * 10 + k, errors=[])
         bid = board.get("board_id") or "board"
         gpu_pull.publish(board, bid, log)        # again, in case the early post failed
         got = gpu_pull.wait(board, bid, log)

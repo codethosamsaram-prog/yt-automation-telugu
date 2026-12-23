@@ -10,6 +10,7 @@ retell the same video. YouTube treats that as reused content, and it's their wor
   For our first full-length: **10-12 min ≈ 1,400-1,700 words**, 110-140 beats.
 - One story told chronologically after the hook, not a list of facts.
 - Subscribe ask **only at the very end** (99% of the runtime), one or two lines. Nothing mid-video, no intro.
+  (That is what the studied channels do. OUR videos also ask about halfway: owner 2026-12-23, `ytauto/cta.py`.)
 
 ## Hooks (first 20-30 s). Every top video uses one of these four:
 1. **Cinematic cold open**: an exact date + place + sensory detail, as if the viewer is standing there

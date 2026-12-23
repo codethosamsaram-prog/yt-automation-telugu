@@ -176,10 +176,10 @@
     3,
     4,
     11,
-    105,
-    109,
+    107,
     111,
-    112
+    113,
+    114
    ],
    "status": "fact",
    "sources": [
@@ -241,7 +241,7 @@
    "claim": "Humans have seen less than 0.001% of the deep seafloor.",
    "beats": [
     20,
-    113
+    115
    ],
    "status": "fact",
    "sources": [
@@ -351,11 +351,11 @@
   {
    "claim": "Three crew in a 2.1 m sphere at 1 atmosphere; 12 hours of work, 96 hours in an emergency; oxygen kept at 20%.",
    "beats": [
-    57,
-    58,
     59,
     60,
-    61
+    61,
+    62,
+    63
    ],
    "status": "fact",
    "sources": [
@@ -368,9 +368,9 @@
   {
    "claim": "It floats unless ballast tanks are filled, has three ways to drop weights and calls the ship every 30 minutes by acoustic phone.",
    "beats": [
-    62,
-    63,
-    64
+    64,
+    65,
+    66
    ],
    "status": "fact",
    "sources": [
@@ -382,11 +382,11 @@
   {
    "claim": "On 5 and 6 August 2025 Raju Ramesh (4,025 m) and Cdr Jatinder Pal Singh (Retd) (5,002 m) dived in France's Nautile; over nine hours each.",
    "beats": [
-    65,
-    69,
-    70,
+    67,
     71,
-    72
+    72,
+    73,
+    74
    ],
    "status": "fact",
    "sources": [
@@ -399,10 +399,10 @@
   {
    "claim": "Talks with France took two years and the team got one week's notice; in Nautile only one person sits.",
    "beats": [
-    66,
-    67,
     68,
-    73
+    69,
+    70,
+    75
    ],
    "status": "fact",
    "sources": [
@@ -414,8 +414,8 @@
   {
    "claim": "The aquanauts practised placing a flag with the robot arm.",
    "beats": [
-    74,
-    75
+    76,
+    77
    ],
    "status": "fact",
    "sources": [
@@ -428,12 +428,12 @@
    "claim": "Nodules hold nickel, copper, cobalt and manganese and start around a nucleus such as a shark tooth.",
    "beats": [
     6,
-    76,
-    77,
     78,
     79,
     80,
-    81
+    81,
+    82,
+    83
    ],
    "status": "fact",
    "sources": [
@@ -447,9 +447,9 @@
   {
    "claim": "Nodules grow only a few millimetres in a million years; large ones are millions of years old.",
    "beats": [
-    82,
-    83,
-    94
+    84,
+    85,
+    96
    ],
    "status": "fact",
    "sources": [
@@ -461,12 +461,12 @@
   {
    "claim": "India has exploration rights over 75,000 sq km in the Central Indian Ocean Basin, with an estimated 380 million tonnes; first pioneer investor in 1987; extraction was not yet economically viable (2017).",
    "beats": [
-    84,
-    85,
     86,
     87,
     88,
-    89
+    89,
+    90,
+    91
    ],
    "status": "fact",
    "sources": [
@@ -479,8 +479,8 @@
   {
    "claim": "Varaha collected over 100 kg of nodules in the Andaman Sea in 2024.",
    "beats": [
-    90,
-    91
+    92,
+    93
    ],
    "status": "fact",
    "sources": [
@@ -492,7 +492,7 @@
   {
    "claim": "Matsya is named after an avatar of Vishnu.",
    "beats": [
-    92
+    94
    ],
    "status": "legend",
    "sources": [
@@ -503,7 +503,7 @@
   {
    "claim": "More than 900 scientists and policy experts have asked for a pause on deep-sea mining.",
    "beats": [
-    93
+    95
    ],
    "status": "fact",
    "sources": [
@@ -516,13 +516,13 @@
   {
    "claim": "Vents were found in 1977; the water passes 370 C but does not boil because of the pressure; the life there does not need sunlight.",
    "beats": [
-    95,
-    96,
     97,
     98,
     99,
     100,
-    101
+    101,
+    102,
+    103
    ],
    "status": "fact",
    "sources": [
@@ -534,8 +534,8 @@
   {
    "claim": "On 23 January 1960 Don Walsh and Jacques Piccard reached the bottom of the Challenger Deep, the ocean's deepest point, in Trieste.",
    "beats": [
-    102,
-    103
+    104,
+    105
    ],
    "status": "fact",
    "sources": [
@@ -547,7 +547,7 @@
   {
    "claim": "India joins a small group with crewed deep-sea craft: USA, Russia, Japan, France, China.",
    "beats": [
-    104
+    106
    ],
    "status": "fact",
    "sources": [
@@ -559,11 +559,11 @@
   {
    "claim": "Harbour tests were done at Kattupalli in January-February 2025; the 500 m dive waited for foam from France; the 6 km dive was planned for December 2027 (ministry secretary, August 2025).",
    "beats": [
-    105,
-    106,
     107,
     108,
-    110
+    109,
+    110,
+    112
    ],
    "status": "fact",
    "sources": [
@@ -586,13 +586,13 @@
    "title": "ఇస్రో 700 సార్లు ట్రై చేసింది! | ISRO's Titanium Ball"
   },
   {
-   "from": 77,
-   "to": 83,
+   "from": 79,
+   "to": 85,
    "title": "షార్క్ పన్ను నుంచి నిధి?! | Metal Nodules"
   },
   {
-   "from": 96,
-   "to": 101,
+   "from": 98,
+   "to": 103,
    "title": "సూర్యుడు లేని చోట ప్రాణం! | Black Smokers"
   }
  ],
@@ -2187,6 +2187,89 @@
    }
   },
   {
+   "narration": "ఒక చిన్న రిక్వెస్ట్. సైన్స్, స్పేస్, హిస్టరీ, మన గుడులు... ఈ నాలెడ్జ్ ఇంకా కావాలంటే, సబ్‌స్క్రైబ్ చేసుకోండి. మీ ఒక్క లైక్ మాకు ఎంతో ధైర్యం. మన ఫ్యామిలీలో మీరూ ఒకరు అవ్వండి.",
+   "narration_roman": "Oka chinna request. Science, Space, History, Mana gudulu... ee knowledge inkaa kaavaalante, subscribe chesukondi. Mee okka like maaku entho dhairyam. Mana family lo meeruu okaru avvandi.",
+   "chapter": 3,
+   "search": "Palm-leaf manuscript",
+   "visual_type": "ai_image",
+   "visual": "an Indian family on a sofa watching a glowing television, seen from behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "an Indian family of three generations sitting close together on a sofa, watching a glowing television",
+      "moment": "everyone leans in, absorbed in the story",
+      "people": "grandmother in a cotton saree, parents in simple home clothes, two children, all seen from behind",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "steel tumblers of tea, a shawl over the sofa, soft rim light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in",
+     "label": "JOIN OUR FAMILY"
+    },
+    {
+     "still": {
+      "subject": "a brass telescope, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "moment": "the lamp lights them one beside the other",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
+   "narration_roman": "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki.",
+   "chapter": 3,
+   "search": "Old books library",
+   "visual_type": "ai_image",
+   "visual": "hands typing on a phone, then a desk with books and research papers",
+   "shots": [
+    {
+     "still": {
+      "subject": "close view of two hands holding a phone and typing a message with both thumbs",
+      "moment": "someone shares a thought about the story",
+      "people": "an Indian adult's hands with a simple thread bracelet, face not visible",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "the phone screen is a plain soft glow, a tea glass on the table",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a stack of old books, research papers and an open notebook with a pen on a desk",
+      "moment": "the evidence behind the story lies ready to read",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "worn book spines without readable words, paper clips, a magnifying glass",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "ఇప్పుడు లోపలికి వెళ్దాం. లోపల వెడల్పు రెండు మీటర్లే. మనుషులు ముగ్గురు.",
    "narration_roman": "Ippudu lopaliki veldhaam. Lopala vedalpu rendu meterle. Manushulu mugguru.",
    "chapter": 4,
@@ -2209,7 +2292,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 57
   },
   {
    "narration": "మత్స్యలో ముగ్గురికీ సీట్లున్నాయి. కిటికీలోంచి బయటికి చూడొచ్చు. కదలడానికి మాత్రం చోటు లేదు.",
@@ -2234,7 +2318,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 58
   },
   {
    "narration": "అంటే ఒక ఆటోలో కూర్చున్నట్టు. కాకపోతే ఈ ఆటో పన్నెండు గంటలు ఆగదు!",
@@ -2252,7 +2337,8 @@
      ],
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 59
   },
   {
    "narration": "లోపల గాలి మన ఇంట్లో ఉన్నట్టే ఉంటుంది. ఆక్సిజన్ ఇరవై శాతం, మెషిన్లే చూసుకుంటాయి.",
@@ -2277,7 +2363,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 60
   },
   {
    "narration": "ఏదైనా తేడా జరిగితే? తొంభై ఆరు గంటల దాకా బతకడానికి ఏర్పాటు ఉంది. అంటే నాలుగు రోజులు.",
@@ -2305,7 +2392,8 @@
      "label_te": "నాలుగు రోజుల ప్రాణం"
     }
    ],
-   "callout": "96"
+   "callout": "96",
+   "seed_beat": 61
   },
   {
    "narration": "ఇంకో తెలివైన ట్రిక్ ఉంది. మత్స్య సహజంగా తేలుతుంది. మునగాలంటేనే నీళ్ళు నింపాలి.",
@@ -2330,7 +2418,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 62
   },
   {
    "narration": "కింద చిక్కుకుంటే, బరువులు వదిలేస్తుంది. దానికి ఒకటి కాదు, మూడు దారులు.",
@@ -2364,7 +2453,8 @@
      },
      "clip_from": "text"
     }
-   ]
+   ],
+   "seed_beat": 63
   },
   {
    "narration": "పైనున్న షిప్‌తో ప్రతి ముప్పై నిమిషాలకి ఒకసారి మాట్లాడాలి. అది కూడా శబ్ద తరంగాలతో.",
@@ -2400,7 +2490,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 64
   },
   {
    "narration": "ఇవన్నీ పేపర్ మీద బాగుంటాయి. కానీ లోతు అంటే ఏంటో మన వాళ్ళకి తెలియాలి కదా?",
@@ -2425,7 +2516,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 65
   },
   {
    "narration": "అక్కడే ఫ్రాన్స్ సాయం చేసింది. రెండేళ్లు మాటలు నడిచాయి. చివరికి ఒకే ఒక్క వారం ముందు కబురు వచ్చింది, రండి అని!",
@@ -2450,7 +2542,8 @@
      "motion": "pan_right",
      "cue": "వారం"
     }
-   ]
+   ],
+   "seed_beat": 66
   },
   {
    "narration": "అంతకుముందు అమెరికాని, జపాన్‌ని, రష్యాని కూడా అడిగారు. ఒప్పుకుంది ఫ్రాన్స్ ఒక్కటే.",
@@ -2467,7 +2560,8 @@
      ],
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 67
   },
   {
    "narration": "ఎందుకంటే ఈ టెక్నాలజీ గురించి ఏ దేశమూ నోరు విప్పదు. కావాలంటే సొంతంగా నేర్చుకోవాల్సిందే.",
@@ -2492,7 +2586,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 68
   },
   {
    "narration": "ట్వంటీ ట్వంటీ ఫైవ్, ఆగస్టు అయిదు. రాజు రమేష్ నాలుగు వేల ఇరవై అయిదు మీటర్లు దిగారు.",
@@ -2548,7 +2643,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 69
   },
   {
    "narration": "మర్నాడు ఇండియన్ నేవీ మాజీ కమాండర్ జతిందర్ పాల్ సింగ్. లోతు, అయిదు వేల రెండు మీటర్లు!",
@@ -2576,7 +2672,8 @@
      "label": "5,002 M"
     }
    ],
-   "callout": "5,002 m"
+   "callout": "5,002 m",
+   "seed_beat": 70
   },
   {
    "narration": "దిగడానికే దాదాపు రెండున్నర గంటలు. కింద నాలుగు గంటలు. మొత్తం తొమ్మిది గంటలకి పైగా ఆ చిన్న గోళంలోనే.",
@@ -2601,7 +2698,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 71
   },
   {
    "narration": "కింద ఖాళీగా కూర్చోలేదు. రోబో చేతితో అడుగున ఉన్న మట్టి, రాళ్ళు ఏరారు.",
@@ -2634,7 +2732,8 @@
      "motion": "zoom_in",
      "cue": "రాళ్ళు"
     }
-   ]
+   ],
+   "seed_beat": 72
   },
   {
    "narration": "ఆ ఫ్రెంచ్ గోళంలో కూర్చునేది ఒక్కరే. మిగతా ఇద్దరూ పడుకునే ఉండాలి. మన మత్స్యలో ముగ్గురూ కూర్చోవచ్చు.",
@@ -2660,7 +2759,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 73
   },
   {
    "narration": "ఆ లోతులో, రోబో చేతితో మన వాళ్ళు జెండా కూడా పెట్టారు.",
@@ -2695,7 +2795,8 @@
      },
      "clip_from": "still"
     }
-   ]
+   ],
+   "seed_beat": 74
   },
   {
    "narration": "చుట్టూ చీకటి, చలి, బరువు. మధ్యలో మన మూడు రంగులు.",
@@ -2720,7 +2821,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 75
   },
   {
    "narration": "ఇప్పుడు అసలు ట్విస్ట్. ఇంత కష్టపడి కిందికి వెళ్ళేది జెండా కోసం కాదు.",
@@ -2737,7 +2839,8 @@
      ],
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 76
   },
   {
    "narration": "సముద్రం అడుగున నల్లటి బంగాళాదుంపల్లా రాళ్ళు పరుచుకుని ఉంటాయి. పేరు, నాడ్యూల్స్.",
@@ -2763,7 +2866,8 @@
      "motion": "zoom_out",
      "label": "NODULES"
     }
-   ]
+   ],
+   "seed_beat": 77
   },
   {
    "narration": "ఇవి ఎక్కువగా దొరికేది నాలుగు నుంచి ఆరు వేల మీటర్ల లోతులో. మత్స్య వెళ్ళాల్సిన లోతు కూడా సరిగ్గా అదే!",
@@ -2780,7 +2884,8 @@
      ],
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 78
   },
   {
    "narration": "వాటి లోపల నికెల్, రాగి, కోబాల్ట్, మాంగనీస్ ఉన్నాయి. మీ ఫోన్ బ్యాటరీకి, ఎలక్ట్రిక్ కార్‌కి కావాల్సినవి ఇవే.",
@@ -2813,7 +2918,8 @@
      "motion": "zoom_in",
      "cue": "ఫోన్"
     }
-   ]
+   ],
+   "seed_beat": 79
   },
   {
    "narration": "ఇవి ఎలా పుడతాయో తెలిస్తే నోరెళ్లబెట్టాల్సిందే. ఒక షార్క్ పన్ను రాలి కింద పడుతుంది.",
@@ -2847,7 +2953,8 @@
      },
      "clip_from": "text"
     }
-   ]
+   ],
+   "seed_beat": 80
   },
   {
    "narration": "కొన్నిసార్లు చిన్న గవ్వ ముక్క, లేదా ఒక రాతి ముక్క. అక్కడి నుంచి కథ మొదలవుతుంది.",
@@ -2864,7 +2971,8 @@
      ],
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 81
   },
   {
    "narration": "నీళ్ళల్లోని లోహం దాని చుట్టూ పొరలుగా అంటుకుంటుంది. పది లక్షల ఏళ్ళకి... కొన్ని మిల్లీమీటర్లు మాత్రమే!",
@@ -2888,7 +2996,8 @@
       "Their growth rate is only a few millimetres in a million years"
      ]
     }
-   }
+   },
+   "seed_beat": 82
   },
   {
    "narration": "మీ చేతిలో ఒక పెద్ద నాడ్యూల్ పెట్టుకోండి. మనిషి పుట్టక ముందు నుంచే అది అక్కడ పెరుగుతోంది.",
@@ -2920,7 +3029,8 @@
      ],
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 83
   },
   {
    "narration": "ఇప్పుడు వినండి. హిందూ మహాసముద్రం మధ్యలో డెబ్బై అయిదు వేల చదరపు కిలోమీటర్లలో, వీటిని వెతికే హక్కు ఇండియాదే!",
@@ -2977,7 +3087,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 84
   },
   {
    "narration": "అంటే తెలంగాణలో మూడింట రెండు వంతుల అంత స్థలం, సముద్రం అడుగున.",
@@ -2995,7 +3106,8 @@
      ],
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 85
   },
   {
    "narration": "ఢిల్లీ లాంటి నగరాలు యాభై దాకా అందులో పడతాయి. అంత చోటు, అంత లోతులో!",
@@ -3020,7 +3132,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 86
   },
   {
    "narration": "అక్కడ ముప్పై ఎనిమిది కోట్ల టన్నుల నాడ్యూల్స్ ఉన్నాయని ప్రభుత్వం అంచనా.",
@@ -3042,7 +3155,8 @@
       "The estimated polymetallic nodule resource potential is 380 million tonnes"
      ]
     }
-   }
+   },
+   "seed_beat": 87
   },
   {
    "narration": "నైన్టీన్ ఎయిటీ సెవెన్‌లోనే మనం ఆ హక్కు సంపాదించాం. ఈ లిస్ట్‌లో మొదటి దేశం మనదే.",
@@ -3060,7 +3174,8 @@
      "motion": "pan_right"
     }
    ],
-   "callout": "1987"
+   "callout": "1987",
+   "seed_beat": 88
   },
   {
    "narration": "అయితే అది రేపే చేతికొచ్చే డబ్బు కాదు. తవ్వి పైకి తేవడం ఇంకా లాభం కాదని ఆ రిపోర్టే చెప్పింది.",
@@ -3085,7 +3200,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 89
   },
   {
    "narration": "అయినా ట్రయల్స్ ఆగలేదు. వరాహ అనే మెషిన్ అండమాన్ సముద్రంలో వంద కిలోలకి పైగా నాడ్యూల్స్ ఏరింది.",
@@ -3111,7 +3227,8 @@
      "motion": "pan_left",
      "label": "VARAHA"
     }
-   ]
+   ],
+   "seed_beat": 90
   },
   {
    "narration": "అంతకుముందు ఇంకో వరాహ, హిందూ మహాసముద్రంలో అయిదు వేల రెండు వందల మీటర్ల లోతులో కూడా తిరిగింది.",
@@ -3136,7 +3253,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 91
   },
   {
    "narration": "పేర్లు గమనించారా? మత్స్య, వరాహ. పురాణ కథ ప్రకారం, నీళ్ళల్లోంచి లోకాన్ని కాపాడిన విష్ణువు అవతారాలు!",
@@ -3161,7 +3279,8 @@
      "motion": "pan_right",
      "cue": "వరాహ"
     }
-   ]
+   ],
+   "seed_beat": 92
   },
   {
    "narration": "కానీ ఇంకో వైపు కూడా ఉంది. తొమ్మిది వందల మందికి పైగా సైంటిస్ట్స్, నిపుణులు ఆగండి అంటున్నారు.",
@@ -3183,7 +3302,8 @@
       "have recommended a pause on deep-sea mining"
      ]
     }
-   }
+   },
+   "seed_beat": 93
   },
   {
    "narration": "కోటి ఏళ్ళు పట్టి పుట్టినదాన్ని ఒక్క రోజులో తవ్వేస్తే, అక్కడి జీవుల పరిస్థితి ఏంటి?",
@@ -3209,7 +3329,8 @@
      "motion": "pan_left",
      "cue": "జీవుల"
     }
-   ]
+   ],
+   "seed_beat": 94
   },
   {
    "narration": "ఆ జీవుల కథ ఇంకా వింత. నైన్టీన్ సెవెంటీ సెవెన్ దాకా ఈ చీకట్లో ఇంత ప్రాణం ఉంటుందని ఎవరూ అనుకోలేదు.",
@@ -3226,7 +3347,8 @@
      ],
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 95
   },
   {
    "narration": "అప్పుడు కనిపించాయి, సముద్రం అడుగున నల్లటి పొగ గొట్టాలు!",
@@ -3253,7 +3375,8 @@
      "motion": "zoom_out",
      "cue": "నల్లటి"
     }
-   ]
+   ],
+   "seed_beat": 96
   },
   {
    "narration": "ఆ నీళ్ళ వేడి మూడు వందల డెబ్బై డిగ్రీలు దాటుతుంది. మన వంటింట్లో నీళ్ళు వందకే మరుగుతాయి.",
@@ -3280,7 +3403,8 @@
      "label": "370°C"
     }
    ],
-   "callout": "370°C"
+   "callout": "370°C",
+   "seed_beat": 97
   },
   {
    "narration": "మరి ఇక్కడ మరగవా? మరగవు. పైనున్న బరువు నీళ్ళని ఆవిరి కానివ్వదు.",
@@ -3297,7 +3421,8 @@
      ],
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 98
   },
   {
    "narration": "అక్కడ వంట చేసేది బ్యాక్టీరియా. విషపు రసాయనాల్ని తిండిగా మార్చేస్తాయి.",
@@ -3322,7 +3447,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 99
   },
   {
    "narration": "ఆ గొట్టాల చుట్టూ వందల కొత్త జీవులు. సూర్యుడు లేకుండా, విషం లాంటి రసాయనాల మీద బతుకుతున్నాయి!",
@@ -3345,7 +3471,8 @@
       "including hundreds of new species"
      ]
     }
-   }
+   },
+   "seed_beat": 100
   },
   {
    "narration": "సూర్యుడు అక్కర్లేని ప్రాణం. అంటే ప్రాణం మొదలైంది ఇలాంటి చోటేనా? సైంటిస్ట్స్ ఇంకా వెతుకుతున్నారు.",
@@ -3363,7 +3490,8 @@
      ],
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 101
   },
   {
    "narration": "ఇంత లోతుకి మనిషి వెళ్ళడం కొత్త కాదు. నైన్టీన్ సిక్స్టీలో ఇద్దరు, భూమ్మీద అన్నిటికంటే లోతైన చోటుకి వెళ్ళొచ్చారు.",
@@ -3396,7 +3524,8 @@
      "motion": "pan_left",
      "cue": "ఇద్దరు"
     }
-   ]
+   ],
+   "seed_beat": 102
   },
   {
    "narration": "వాళ్ళు కూడా ఇలాంటి లోహపు గోళంలోనే కూర్చున్నారు. దిగడానికి గంటలు పట్టింది, కానీ తిరిగొచ్చారు.",
@@ -3413,7 +3542,8 @@
      ],
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 103
   },
   {
    "narration": "కొత్తది ఏంటంటే, సొంతంగా తయారు చేసుకుని వెళ్ళడం. అలాంటి దేశాలు వేళ్ళ మీద లెక్కపెట్టేన్ని.",
@@ -3435,7 +3565,8 @@
       "USA, Russia, Japan, France and China"
      ]
     }
-   }
+   },
+   "seed_beat": 104
   },
   {
    "narration": "మత్స్య ఒక్కో మెట్టే దిగుతోంది. ముందు చెన్నై దగ్గర హార్బర్‌లో, ఇప్పుడు ఖాళీగా అయిదు వందల మీటర్లు.",
@@ -3460,7 +3591,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 105
   },
   {
    "narration": "ప్రతి మెట్టులో ఒకటే ప్రశ్న. ఎక్కడైనా నీళ్ళు లీకయ్యాయా? ఏదైనా నలిగిందా? లేదంటేనే తర్వాతి మెట్టు.",
@@ -3485,7 +3617,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 106
   },
   {
    "narration": "ఆ అయిదు వందలకి కూడా ఆలస్యం అయ్యింది. ఎందుకో తెలుసా? ఫ్రాన్స్ నుంచి రావాల్సిన ఒక ఫోమ్ కోసం!",
@@ -3510,7 +3643,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 107
   },
   {
    "narration": "ట్వంటీ ట్వంటీ ఫైవ్‌లో చెప్పిన ప్లాన్ ప్రకారం, ఆరు కిలోమీటర్ల డైవ్ ట్వంటీ ట్వంటీ సెవెన్ డిసెంబర్‌లో.",
@@ -3541,7 +3675,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 108
   },
   {
    "narration": "అంటే మొన్న దిగినదానికి పన్నెండు రెట్లు లోతు. ఇంకా ముచ్చెమటలు పట్టే దారి చాలా ఉంది.",
@@ -3567,7 +3702,8 @@
      "motion": "zoom_out",
      "label": "12x DEEPER"
     }
-   ]
+   ],
+   "seed_beat": 109
   },
   {
    "narration": "చెన్నైలో ఆ టీమ్ ఇప్పుడు ఆ దారిలోనే ఉంది. కరెంట్, బ్యాటరీ, ఆక్సిజన్, ఒక్కోటీ మళ్ళీ మళ్ళీ చెక్ చేస్తోంది.",
@@ -3601,7 +3737,8 @@
      "motion": "pan_left",
      "cue": "దారిలోనే"
     }
-   ]
+   ],
+   "seed_beat": 110
   },
   {
    "narration": "మరి అందులో మనుషులు ఎందుకు లేరు? లోపలి సిస్టమ్స్ అన్నీ పనిచేస్తాయని ముందు తేలాలి. టైటాన్ కథ నేర్పే పాఠం కూడా అదే.",
@@ -3626,7 +3763,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 111
   },
   {
    "narration": "ముందు మెషిన్ నిరూపించుకోవాలి. ఆ తర్వాతే మనిషి.",
@@ -3651,7 +3789,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 112
   },
   {
    "narration": "ఒక్క ప్రశ్న మిగిలింది. ఎవరూ చూడని ఆ తొంభై తొమ్మిది శాతం చీకట్లో... ఇంకా ఏం దాగి ఉంది?",
@@ -3686,7 +3825,8 @@
      "clip_from": "text",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 113
   },
   {
    "narration": "ఇన్నాళ్ళూ ఇతరుల కిటికీలోంచి చూశాం. రేపు సముద్రం అడుగుని మన సొంత కిటికీలోంచి చూస్తాం.",
@@ -3720,7 +3860,8 @@
      "motion": "pan_left",
      "cue": "కిటికీలోంచి"
     }
-   ]
+   ],
+   "seed_beat": 114
   },
   {
    "narration": "ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -3738,7 +3879,8 @@
      ],
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 115
   }
  ]
 }

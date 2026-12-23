@@ -153,10 +153,10 @@
    "beats": [
     0,
     2,
-    82,
     84,
-    88,
-    89
+    86,
+    90,
+    91
    ],
    "status": "fact",
    "sources": [
@@ -168,7 +168,7 @@
   {
    "claim": "Al-Umari: Mansa Musa gave every court emir and royal office-holder a load of gold.",
    "beats": [
-    84
+    86
    ],
    "status": "fact",
    "sources": [
@@ -180,7 +180,7 @@
   {
    "claim": "Al-Umari: Mansa Musa at first refused to go up to the Citadel to meet the sultan, saying he came only for the Pilgrimage.",
    "beats": [
-    85
+    87
    ],
    "status": "fact",
    "sources": [
@@ -465,11 +465,11 @@
   {
    "claim": "Abdur Razzaq (1443) wrote that the eye had never seen a city like Vijayanagara, with seven citadels, that the palace had cells filled with bullion, and that even bazaar artisans wore pearls and jewelled rings.",
    "beats": [
-    91,
-    92,
     93,
     94,
-    95
+    95,
+    96,
+    97
    ],
    "status": "fact",
    "sources": [
@@ -481,10 +481,10 @@
   {
    "claim": "Charles V's 1519 election cost loans of over 850,000 florins, of which Jakob Fugger's firm lent 543,000; without the Fugger cash the electors would not have chosen him.",
    "beats": [
-    99,
-    100,
     101,
-    102
+    102,
+    103,
+    104
    ],
    "status": "fact",
    "sources": [
@@ -497,10 +497,10 @@
   {
    "claim": "Tavernier, who saw Shah Jahan's Peacock Throne, counted about 108 large rubies on it; Nadir Shah carried the throne away from Delhi in 1739.",
    "beats": [
-    106,
-    107,
     108,
-    111
+    109,
+    110,
+    113
    ],
    "status": "fact",
    "sources": [
@@ -513,10 +513,10 @@
   {
    "claim": "Fateh Chand received the hereditary title Jagat Seth in 1722; the house was called the Rothschilds of India, compared with the Bank of England, and Orme called it the wealthiest in the Mughal Empire.",
    "beats": [
-    112,
-    113,
     114,
-    115
+    115,
+    116,
+    117
    ],
    "status": "fact",
    "sources": [
@@ -528,9 +528,9 @@
   {
    "claim": "Cornelius Vanderbilt died in 1877 leaving an estimated $100 million, the largest US fortune then; he gave $1 million to found Vanderbilt University.",
    "beats": [
-    118,
-    119,
-    120
+    120,
+    121,
+    122
    ],
    "status": "fact",
    "sources": [
@@ -543,8 +543,8 @@
   {
    "claim": "Newspapers in 1916 announced John D. Rockefeller of Standard Oil as the world's first billionaire.",
    "beats": [
-    121,
-    122
+    123,
+    124
    ],
    "status": "fact",
    "sources": [
@@ -556,7 +556,7 @@
   {
    "claim": "On Forbes' 2025 World's Billionaires list Elon Musk was number one (net worths as of 7 March 2025).",
    "beats": [
-    129
+    131
    ],
    "status": "fact",
    "sources": [
@@ -687,8 +687,8 @@
    ],
    "quote": "When we came in the sultan's presence we said to him: 'Kiss the ground!' but he refused outright saying: 'How may this be?' ... he said: 'I make obeisance to God who created me!' then he prostrated himself",
    "beats": [
-    86,
-    87
+    88,
+    89
    ]
   },
   {
@@ -700,7 +700,7 @@
    ],
    "quote": "The mithqal did not go below 25 dirhams and was generally above, but from that time its value fell ... The mithqal does not exceed 22 dirhams or less.",
    "beats": [
-    90
+    92
    ]
   },
   {
@@ -712,9 +712,9 @@
    ],
    "quote": "What I saw from thence seemed to me as large as Rome, and very beautiful to the sight ... This is the best provided city in the world",
    "beats": [
-    96,
-    97,
-    98
+    98,
+    99,
+    100
    ]
   },
   {
@@ -726,9 +726,9 @@
    ],
    "quote": "It is well known that Your Imperial Majesty could not have gained the Roman Crown save with mine aid",
    "beats": [
-    103,
-    104,
-    105
+    105,
+    106,
+    107
    ]
   },
   {
@@ -739,8 +739,8 @@
    ],
    "quote": "those who keep the accounts of the King's jewels, and of the cost of this great work, have assured me that it amounts to 107,000 lakhs of rupees ... Bernier says 4 crores of rupees",
    "beats": [
-    109,
-    110
+    111,
+    112
    ]
   },
   {
@@ -752,8 +752,8 @@
    ],
    "quote": "he alone having the sole use of the mint, nor dare any other shroff buy or coin a rupee's worth of silver",
    "beats": [
-    116,
-    117
+    118,
+    119
    ]
   }
  ],
@@ -2904,6 +2904,89 @@
    ]
   },
   {
+   "narration": "ఇక్కడిదాకా చూశారంటే, మీరు మా ఫ్యామిలీనే. హిస్టరీ, స్పేస్, సైన్స్, మన గుడులు... రోజూ కలిసి నాలెడ్జ్ పెంచుకుందాం. దయచేసి లైక్ చేసి, సబ్‌స్క్రైబ్ చేసుకోండి.",
+   "narration_roman": "Ikkadidaakaa choosaarante, meeru maa family ne. History, Space, Science, Mana gudulu... rojuu kalisi knowledge penchukundaam. Dayachesi like chesi, subscribe chesukondi.",
+   "chapter": 3,
+   "search": "Palm-leaf manuscript",
+   "visual_type": "ai_image",
+   "visual": "an Indian family on a sofa watching a glowing television, seen from behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "an Indian family of three generations sitting close together on a sofa, watching a glowing television",
+      "moment": "everyone leans in, absorbed in the story",
+      "people": "grandmother in a cotton saree, parents in simple home clothes, two children, all seen from behind",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "steel tumblers of tea, a shawl over the sofa, soft rim light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in",
+     "label": "JOIN OUR FAMILY"
+    },
+    {
+     "still": {
+      "subject": "a brass telescope, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "moment": "the lamp lights them one beside the other",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "మీకేం అనిపిస్తుందో కామెంట్ చేయండి. ప్రతి ఒక్కటీ నేనే చదువుతాను. ఆధారాలన్నీ డిస్క్రిప్షన్‌లో ఇచ్చాను. సరే, మళ్ళీ కథలోకి.",
+   "narration_roman": "Meekem anipisthundo comment cheyandi. Prathi okkatii nene chaduvuthaanu. Aadhaaraalannii description lo ichaanu. Sare, mallii kathaloki.",
+   "chapter": 3,
+   "search": "Old books library",
+   "visual_type": "ai_image",
+   "visual": "hands typing on a phone, then a desk with books and research papers",
+   "shots": [
+    {
+     "still": {
+      "subject": "close view of two hands holding a phone and typing a message with both thumbs",
+      "moment": "someone shares a thought about the story",
+      "people": "an Indian adult's hands with a simple thread bracelet, face not visible",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "the phone screen is a plain soft glow, a tea glass on the table",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a stack of old books, research papers and an open notebook with a pen on a desk",
+      "moment": "the evidence behind the story lies ready to read",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "worn book spines without readable words, paper clips, a magnifying glass",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "పద్నాలుగో శతాబ్దం. ఇప్పుడు... మొదట్లో చెప్పిన ఆ రాజు.",
    "narration_roman": "Padhnaalugo shathaabdham. Ippudu... modhatlo cheppina aa raaju.",
    "chapter": 4,
@@ -2926,7 +3009,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 80
   },
   {
    "narration": "పశ్చిమ ఆఫ్రికాలోని మాలి సామ్రాజ్యం రాజు... మాన్సా మూసా. బంగారు గనుల దేశం.",
@@ -2951,7 +3035,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 81
   },
   {
    "narration": "పదమూడు వందల ఇరవై నాలుగులో... మక్కా యాత్రకు బయలుదేరాడు.",
@@ -3028,7 +3113,8 @@
     }
    },
    "callout": "1324",
-   "callout_sub": "మాలి నుంచి మక్కాకు"
+   "callout_sub": "మాలి నుంచి మక్కాకు",
+   "seed_beat": 82
   },
   {
    "narration": "ఎడారి దాటుతూ వేల మంది, ఒంటెల మీద బంగారం... ఒక నగరమే కదిలినట్టు.",
@@ -3061,7 +3147,8 @@
       "sound": "wind, camel bells, drums"
      }
     }
-   ]
+   ],
+   "seed_beat": 83
   },
   {
    "narration": "కైరోలో ప్రతి అధికారికీ... ఒక మోపు బంగారం బహుమతిగా ఇచ్చాడట.",
@@ -3086,7 +3173,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 84
   },
   {
    "narration": "కైరో సుల్తాన్‌ను కలవమంటే... 'నేను యాత్ర కోసమే వచ్చాను' అని ఆయన మొదట ఒప్పుకోలేదట.",
@@ -3111,7 +3199,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 85
   },
   {
    "narration": "సుల్తాన్ ముందు నేలను ముద్దాడమంటే... అది ఎలా కుదురుతుంది? అని నిరాకరించాడట.",
@@ -3136,7 +3225,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 86
   },
   {
    "narration": "చివరికి... నన్ను సృష్టించిన దేవుడికే నమస్కరిస్తున్నా అంటూ సాష్టాంగపడ్డాడు!",
@@ -3161,7 +3251,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 87
   },
   {
    "narration": "అంత బంగారం మార్కెట్లో పడితే... దాని విలువే పడిపోయింది!",
@@ -3189,7 +3280,8 @@
      "label": "PRICE CRASH",
      "label_te": "ధర పతనం"
     }
-   ]
+   ],
+   "seed_beat": 88
   },
   {
    "narration": "అల్ ఉమరీ రాశాడు... పన్నెండేళ్ల తర్వాత కూడా ఆ ధర పూర్తిగా కోలుకోలేదని.",
@@ -3214,7 +3306,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 89
   },
   {
    "narration": "ముందు ఒక మిత్కాల్ బంగారం... ఇరవై ఐదు దిర్హమ్‌లకు పైనే. తర్వాత ఇరవై రెండు కూడా దాటలేదు!",
@@ -3240,7 +3333,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 90
   },
   {
    "narration": "పదిహేనో శతాబ్దం. మళ్లీ మన దక్షిణ భారతం... విజయనగరం!",
@@ -3274,7 +3368,8 @@
      },
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 91
   },
   {
    "narration": "పద్నాలుగు వందల నలభై మూడులో... పర్షియా రాయబారి అబ్దుర్ రజాక్ ఇక్కడికి వచ్చాడు.",
@@ -3304,7 +3399,8 @@
      "pick": 2,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 92
   },
   {
    "narration": "ఆయన రాశాడు... ఇలాంటి నగరాన్ని కన్ను ఎప్పుడూ చూడలేదు! ఏడు కోటలు, ఒకదాని లోపల ఒకటి.",
@@ -3329,7 +3425,8 @@
     }
    },
    "callout": "1443",
-   "callout_sub": "అబ్దుర్ రజాక్ సాక్ష్యం"
+   "callout_sub": "అబ్దుర్ రజాక్ సాక్ష్యం",
+   "seed_beat": 93
   },
   {
    "narration": "రాజభవనంలో... గుంటల్లాంటి గదుల్లో బంగారం ముద్దగా నిండి ఉందట!",
@@ -3357,7 +3454,8 @@
      "label": "ROOMS OF GOLD",
      "label_te": "బంగారు గదులు"
     }
-   ]
+   ],
+   "seed_beat": 94
   },
   {
    "narration": "బజార్లో పనివాళ్లు కూడా... ముత్యాలు, రత్నాల ఉంగరాలు పెట్టుకునేవారట. అంత సంపన్నమైన నగరం అది!",
@@ -3387,7 +3485,8 @@
      "pick": 3,
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 95
   },
   {
    "narration": "దాదాపు ఎనభై ఏళ్ల తర్వాత... పోర్చుగీస్ వ్యాపారి డొమింగో పేస్ కూడా ఇక్కడికి వచ్చాడు.",
@@ -3412,7 +3511,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 96
   },
   {
    "narration": "కొండ మీద నుంచి చూస్తే... ఈ నగరం రోమ్ అంత పెద్దదిగా కనిపించిందని రాశాడు!",
@@ -3435,7 +3535,8 @@
       "seemed to me as large as Rome"
      ]
     }
-   }
+   },
+   "seed_beat": 97
   },
   {
    "narration": "జనం, ఏనుగులతో వీధుల్లో నడవడానికే దారి లేదు... ప్రపంచంలోనే అన్నీ దొరికే నగరం అన్నాడు.",
@@ -3460,7 +3561,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 98
   },
   {
    "narration": "పదహారో శతాబ్దం. జర్మనీలో ఒక వ్యాపారి... యాకోబ్ ఫుగ్గర్.",
@@ -3485,7 +3587,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 99
   },
   {
    "narration": "పదిహేను వందల పందొమ్మిదిలో... ఎవరు చక్రవర్తి కావాలో డబ్బే నిర్ణయించింది.",
@@ -3510,7 +3613,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 100
   },
   {
    "narration": "చార్లెస్ ఎన్నికకు అయిన అప్పు... ఎనిమిది లక్షల యాభై వేల ఫ్లోరిన్లకు పైనే.",
@@ -3534,7 +3638,8 @@
     }
    },
    "callout": "5,43,000",
-   "callout_sub": "ఫుగ్గర్ ఒక్కడే ఇచ్చిన ఫ్లోరిన్లు"
+   "callout_sub": "ఫుగ్గర్ ఒక్కడే ఇచ్చిన ఫ్లోరిన్లు",
+   "seed_beat": 101
   },
   {
    "narration": "అందులో సగానికి పైగా ఫుగ్గర్ ఒక్కడే ఇచ్చాడు. ఆ డబ్బు లేకపోతే చార్లెస్ చక్రవర్తి అయ్యేవాడు కాదు!",
@@ -3571,7 +3676,8 @@
      "clip_from": "still",
      "label_te": "కింగ్ మేకర్"
     }
-   ]
+   ],
+   "seed_beat": 102
   },
   {
    "narration": "పదిహేను వందల ఇరవై మూడులో... ఫుగ్గర్ ఆ చక్రవర్తికే ఒక ఉత్తరం రాశాడు. బాకీ తీర్చమని!",
@@ -3596,7 +3702,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 103
   },
   {
    "narration": "నా సాయం లేకుండా మీకు ఆ కిరీటం వచ్చేది కాదు... ఇది అందరికీ తెలుసు!",
@@ -3619,7 +3726,8 @@
       "could not have gained the Roman Crown save with mine aid"
      ]
     }
-   }
+   },
+   "seed_beat": 104
   },
   {
    "narration": "ఒక వ్యాపారి... ప్రపంచంలోనే శక్తిమంతుడైన చక్రవర్తికి ఇలా రాయడం! అదీ డబ్బు బలం.",
@@ -3644,7 +3752,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 105
   },
   {
    "narration": "పదిహేడో శతాబ్దం. ఢిల్లీలో మొఘల్ చక్రవర్తి... షాజహాన్.",
@@ -3669,7 +3778,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 106
   },
   {
    "narration": "ఆయన నెమలి సింహాసనాన్ని... ఫ్రెంచ్ వజ్రాల వ్యాపారి తవెర్నియర్ కళ్లారా చూశాడు.",
@@ -3706,7 +3816,8 @@
      "hero": true,
      "label_te": "నెమలి సింహాసనం"
     }
-   ]
+   ],
+   "seed_beat": 107
   },
   {
    "narration": "దాని మీద పెద్ద కెంపులే... దాదాపు నూట ఎనిమిది లెక్కపెట్టాడు!",
@@ -3733,7 +3844,8 @@
      "motion": "pan_right",
      "label": "108"
     }
-   ]
+   ],
+   "seed_beat": 108
   },
   {
    "narration": "దీని ఖర్చు కోట్ల రూపాయలు అని... రాజు నగల లెక్కలు రాసేవాళ్లు తవెర్నియర్‌కు చెప్పారని అంటారు.",
@@ -3758,7 +3870,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 109
   },
   {
    "narration": "కానీ బెర్నియర్ అనే ఇంకో యాత్రికుడి లెక్క చాలా తక్కువ... అందుకే ఇవన్నీ అంచనాలే!",
@@ -3789,7 +3902,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 110
   },
   {
    "narration": "కానీ పదిహేడు వందల ముప్పై తొమ్మిదిలో... నాదిర్ షా దాన్ని ఎత్తుకెళ్లిపోయాడు.",
@@ -3814,7 +3928,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 111
   },
   {
    "narration": "పద్దెనిమిదో శతాబ్దం. బెంగాల్ ముర్షిదాబాద్‌లో... జగత్ సేఠ్ కుటుంబం.",
@@ -3839,7 +3954,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 112
   },
   {
    "narration": "పదిహేడు వందల ఇరవై రెండులో ఫతే చంద్‌కు 'జగత్ సేఠ్' అనే బిరుదు వచ్చింది.",
@@ -3864,7 +3980,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 113
   },
   {
    "narration": "పుస్తకాల్లో వాళ్లను 'భారత రాత్‌షైల్డ్స్' అన్నారు. బ్యాంక్ ఆఫ్ ఇంగ్లాండ్‌తో పోల్చారు!",
@@ -3886,7 +4003,8 @@
       "label": "BANK OF ENGLAND"
      }
     }
-   }
+   },
+   "seed_beat": 114
   },
   {
    "narration": "మొఘల్ సామ్రాజ్యంలోనే అత్యంత ధనిక కుటుంబం అని... ఆ కాలం రచయిత ఓర్మ్ రాశాడు.",
@@ -3911,7 +4029,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 115
   },
   {
    "narration": "ముర్షిదాబాద్ టంకశాలను... ఈ కుటుంబమే తన చేతుల్లో ఉంచుకుంది.",
@@ -3936,7 +4055,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 116
   },
   {
    "narration": "వాళ్లు కాకుండా ఇంకెవరూ... ఒక్క రూపాయి వెండిని కూడా నాణెంగా మార్చే ధైర్యం చేయలేదు!",
@@ -3961,7 +4081,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 117
   },
   {
    "narration": "పంతొమ్మిదో శతాబ్దం. అమెరికాలో ఓడలు, రైళ్లతో... కార్నీలియస్ వాండర్‌బిల్ట్.",
@@ -3986,7 +4107,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 118
   },
   {
    "narration": "పద్దెనిమిది వందల డెబ్బై ఏడులో చనిపోయేసరికి... దాదాపు వంద మిలియన్ డాలర్ల ఆస్తి అని అంచనా!",
@@ -4011,7 +4133,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 119
   },
   {
    "narration": "చనిపోయే ముందు ఒక యూనివర్సిటీకి... ఒక మిలియన్ డాలర్లు ఇచ్చాడు. అదే వాండర్‌బిల్ట్ యూనివర్సిటీ.",
@@ -4036,7 +4159,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 120
   },
   {
    "narration": "ఇరవయ్యో శతాబ్దం. స్టాండర్డ్ ఆయిల్ యజమాని... జాన్ డి రాక్‌ఫెల్లర్.",
@@ -4061,7 +4185,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 121
   },
   {
    "narration": "పంతొమ్మిది వందల పదహారులో... ప్రపంచపు మొదటి బిలియనీర్ అని పత్రికలు రాశాయి.",
@@ -4087,7 +4212,8 @@
      "motion": "zoom_in",
      "label": "1916"
     }
-   ]
+   ],
+   "seed_beat": 122
   },
   {
    "narration": "ఇరవై ఒకటో శతాబ్దం. ఫోర్బ్స్ రెండు వేల ఇరవై ఐదు లిస్ట్‌లో... ఎలాన్ మస్క్ నంబర్ వన్.",
@@ -4112,7 +4238,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 123
   },
   {
    "narration": "కానీ గుర్తుంచుకోండి... ఈ రోజు కుబేరుల సంపద, షేర్ల ధరతో రోజూ మారుతుంది.",
@@ -4137,7 +4264,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 124
   },
   {
    "narration": "ఇప్పుడు మొదటి ప్రశ్న... రెండు వేల ఏళ్లలో అసలు కుబేరుడు ఎవరు?",
@@ -4162,7 +4290,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 125
   },
   {
    "narration": "నిజం ఏంటంటే... వేర్వేరు కాలాల సంపదను పోల్చడానికి సరైన త్రాసు లేదు. ఏ అంకె చెప్పినా అది అంచనానే.",
@@ -4187,7 +4316,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 126
   },
   {
    "narration": "కానీ ఈ లిస్ట్‌లో మన దేశం పేరు... మళ్లీ మళ్లీ వచ్చింది.",
@@ -4233,7 +4363,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 127
   },
   {
    "narration": "మూసా బంగారం ఒక దేశం ధరలను కుదిపింది. హర్షుడి దానం లక్షల మంది కడుపు నింపింది.",
@@ -4258,7 +4389,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 128
   },
   {
    "narration": "మీ దృష్టిలో అసలు కుబేరుడు ఎవరు? బంగారం పంచిన మూసానా... అంతా దానం చేసిన హర్షుడా?",
@@ -4283,7 +4415,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 129
   },
   {
    "narration": "కామెంట్‌లో చెప్పండి. ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం... సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -4308,7 +4441,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 130
   }
  ],
  "shorts": [
@@ -4318,13 +4452,13 @@
    "title": "సంపదంతా ఒక్క రోజులో దానం చేసిన రాజు! | Harsha's five-yearly gift"
   },
   {
-   "from": 80,
-   "to": 89,
+   "from": 82,
+   "to": 91,
    "title": "ఈ రాజు వల్ల బంగారం ధరే పడిపోయింది! | Mansa Musa in Cairo"
   },
   {
-   "from": 91,
-   "to": 99,
+   "from": 93,
+   "to": 101,
    "title": "బంగారంతో నిండిన గదులు... విజయనగరం! | Vijayanagara's gold"
   }
  ],

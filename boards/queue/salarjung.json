@@ -119,9 +119,9 @@
    "beats": [
     2,
     3,
-    127,
-    128,
-    129
+    129,
+    130,
+    131
    ],
    "status": "fact",
    "sources": [
@@ -136,8 +136,8 @@
    "beats": [
     5,
     37,
-    126,
-    107
+    128,
+    109
    ],
    "status": "fact",
    "sources": [
@@ -151,8 +151,8 @@
    "claim": "Salar Jung III died a bachelor on 2 March 1949, leaving the collection without an inheritor.",
    "beats": [
     6,
-    105,
-    106
+    107,
+    108
    ],
    "status": "fact",
    "sources": [
@@ -291,7 +291,7 @@
    "beats": [
     35,
     36,
-    108
+    110
    ],
    "status": "fact",
    "sources": [
@@ -348,7 +348,7 @@
     54,
     55,
     56,
-    125
+    127
    ],
    "status": "fact",
    "sources": [
@@ -393,7 +393,7 @@
     70,
     74,
     75,
-    133
+    135
    ],
    "status": "fact",
    "sources": [
@@ -444,12 +444,12 @@
    "beats": [
     8,
     80,
-    81,
-    82,
     83,
     84,
     85,
-    86
+    86,
+    87,
+    88
    ],
    "status": "fact",
    "sources": [
@@ -463,9 +463,9 @@
   {
    "claim": "A white jade Quran stand inscribed with the name of Shamsuddin Iltutmish, dated 607 AH (AD 1209-10), is the earliest example of Islamic jade in India.",
    "beats": [
-    87,
-    88,
-    89
+    89,
+    90,
+    91
    ],
    "status": "fact",
    "sources": [
@@ -478,11 +478,11 @@
   {
    "claim": "The manuscripts include a 9th-century Qur'an in Naskh on indigo parchment, a Qur'an bearing inscriptions of Jahangir, Shah Jahan and Aurangzeb, manuscripts with seals/signatures of Akbar, Aurangzeb and Jahanara Begum, and a Hafiz noted by Jahangir as presented to Akbar.",
    "beats": [
-    90,
-    91,
     92,
     93,
-    94
+    94,
+    95,
+    96
    ],
    "status": "fact",
    "sources": [
@@ -496,15 +496,15 @@
   {
    "claim": "Tipu Sultan items: a revolver bearing his name (arms gallery) and a pair of ivory chairs traditionally said to be Louis XVI's gift to him, said to be Salar Jung III's last acquisition, with tiger-head arms and ivory nails; the museum itself says the attribution should be verified.",
    "beats": [
-    95,
-    96,
     97,
     98,
     99,
     100,
     101,
     102,
-    103
+    103,
+    104,
+    105
    ],
    "status": "disputed",
    "sources": [
@@ -519,13 +519,13 @@
   {
    "claim": "A descendant said that if the collection had been divided among claimants it might have been sold off or left India; the family gave it to the nation instead.",
    "beats": [
-    104,
-    109,
-    110,
+    106,
     111,
     112,
-    130,
-    131
+    113,
+    114,
+    132,
+    133
    ],
    "status": "fact",
    "sources": [
@@ -538,9 +538,9 @@
   {
    "claim": "Jawaharlal Nehru opened the museum at Dewan Deodi on 16 December 1951; in 1958 the family donated the collection to the Government of India.",
    "beats": [
-    113,
-    114,
-    115
+    115,
+    116,
+    117
    ],
    "status": "fact",
    "sources": [
@@ -554,8 +554,8 @@
   {
    "claim": "In 1961 an Act of Parliament declared it an Institution of National Importance; its board is chaired by the Governor of Telangana.",
    "beats": [
-    116,
-    117
+    118,
+    119
    ],
    "status": "fact",
    "sources": [
@@ -568,9 +568,9 @@
   {
    "claim": "In 1968 the museum moved to its new building on the Musi, inaugurated by President Dr. Zakir Hussain; the Western (Mir Turab Ali Khan) and Eastern (Mir Laiq Ali Khan) blocks came up in 2000.",
    "beats": [
-    118,
-    119,
-    120
+    120,
+    121,
+    122
    ],
    "status": "fact",
    "sources": [
@@ -585,9 +585,9 @@
   {
    "claim": "It is the third-largest museum in India, with 40 galleries and nearly 16,000 objects on display; it turned 75 in 2026.",
    "beats": [
-    121,
-    122,
-    123
+    123,
+    124,
+    125
    ],
    "status": "fact",
    "sources": [
@@ -2883,6 +2883,89 @@
    ]
   },
   {
+   "narration": "ఒక చిన్న రిక్వెస్ట్. హిస్టరీ, స్పేస్, సైన్స్, మన గుడులు... ఈ నాలెడ్జ్ ఇంకా కావాలంటే, సబ్‌స్క్రైబ్ చేసుకోండి. మీ ఒక్క లైక్ మాకు ఎంతో ధైర్యం. మన ఫ్యామిలీలో మీరూ ఒకరు అవ్వండి.",
+   "narration_roman": "Oka chinna request. History, Space, Science, Mana gudulu... ee knowledge inkaa kaavaalante, subscribe chesukondi. Mee okka like maaku entho dhairyam. Mana family lo meeruu okaru avvandi.",
+   "chapter": 3,
+   "search": "Palm-leaf manuscript",
+   "visual_type": "ai_image",
+   "visual": "an Indian family on a sofa watching a glowing television, seen from behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "an Indian family of three generations sitting close together on a sofa, watching a glowing television",
+      "moment": "everyone leans in, absorbed in the story",
+      "people": "grandmother in a cotton saree, parents in simple home clothes, two children, all seen from behind",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "steel tumblers of tea, a shawl over the sofa, soft rim light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in",
+     "label": "JOIN OUR FAMILY"
+    },
+    {
+     "still": {
+      "subject": "a brass telescope, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "moment": "the lamp lights them one beside the other",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
+   "narration_roman": "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki.",
+   "chapter": 3,
+   "search": "Old books library",
+   "visual_type": "ai_image",
+   "visual": "hands typing on a phone, then a desk with books and research papers",
+   "shots": [
+    {
+     "still": {
+      "subject": "close view of two hands holding a phone and typing a message with both thumbs",
+      "moment": "someone shares a thought about the story",
+      "people": "an Indian adult's hands with a simple thread bracelet, face not visible",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "the phone screen is a plain soft glow, a tea glass on the table",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a stack of old books, research papers and an open notebook with a pen on a desk",
+      "moment": "the evidence behind the story lies ready to read",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "worn book spines without readable words, paper clips, a magnifying glass",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "ఇప్పుడు ఇంకో ప్రశ్న. మొఘల్ చక్రవర్తుల గుర్తులు హైదరాబాద్‌లో ఎలా ఉన్నాయి?",
    "narration_roman": "Ippudu inko prashna. Mughal chakravarthula gurthulu Hyderabad lo elaa unnaayi?",
    "chapter": 4,
@@ -2905,7 +2988,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 81
   },
   {
    "narration": "మ్యూజియంలో ఒక జేడ్ గ్యాలరీ ఉంది. జేడ్ అంటే ఆకుపచ్చని గట్టి రాయి.",
@@ -2934,7 +3018,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 82
   },
   {
    "narration": "మ్యూజియం ప్రకారం, ప్రపంచంలోని పెద్ద జేడ్ సేకరణల్లో ఇదీ ఒకటి కావచ్చు.",
@@ -2961,7 +3046,8 @@
      "label": "JADE",
      "label_te": "జేడ్"
     }
-   ]
+   ],
+   "seed_beat": 83
   },
   {
    "narration": "ఇక్కడ దాదాపు నూట ముప్పై జేడ్ పిడి బాకులు ఉన్నాయి. చాలావాటిలో రత్నాలు పొదిగారు.",
@@ -2990,7 +3076,8 @@
      "search": "jade hilted dagger Mughal",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 84
   },
   {
    "narration": "ఒక బాకు జహంగీర్ చక్రవర్తిది అని చెబుతారు. ఇంకొకటి నూర్జహాన్ పండ్ల కత్తి.",
@@ -3015,7 +3102,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 85
   },
   {
    "narration": "షాజహాన్, ఔరంగజేబులతో ముడిపడిన ఆయుధాలు కూడా... ఈ మ్యూజియంలోనే ఉన్నాయి.",
@@ -3044,7 +3132,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 86
   },
   {
    "narration": "కానీ అన్నిటికంటే పాతది... ఒక చిన్న తెల్లని జేడ్ ఖురాన్ స్టాండ్.",
@@ -3069,7 +3158,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 87
   },
   {
    "narration": "దానిపై ఢిల్లీ సుల్తాన్ షంసుద్దీన్ ఇల్తుత్మిష్ పేరు... అందంగా చెక్కి ఉంది.",
@@ -3095,7 +3185,8 @@
      "motion": "zoom_in",
      "label": "ILTUTMISH"
     }
-   ]
+   ],
+   "seed_beat": 88
   },
   {
    "narration": "పన్నెండు వందల తొమ్మిది నాటిది. భారత్‌లో ఇస్లామిక్ జేడ్‌కి ఇదే అతి పాత ఉదాహరణ!",
@@ -3119,7 +3210,8 @@
       "It is the earliest and therefore most precious example of Islamic jade in India."
      ]
     }
-   }
+   },
+   "seed_beat": 89
   },
   {
    "narration": "చేతిరాత గ్రంథాల గదిలో... ఇంకా పెద్ద ఆశ్చర్యాలు మన కోసం ఎదురుచూస్తున్నాయి.",
@@ -3148,7 +3240,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 90
   },
   {
    "narration": "తొమ్మిదో శతాబ్దం నాటి ఖురాన్... నీలిమందు రంగు చర్మపత్రంపై రాసింది.",
@@ -3174,7 +3267,8 @@
      "motion": "zoom_in",
      "label": "9TH CENTURY"
     }
-   ]
+   ],
+   "seed_beat": 91
   },
   {
    "narration": "ఇంకో ఖురాన్ మీద జహంగీర్, షాజహాన్, ఔరంగజేబు... ముగ్గురి రాతలూ ఉన్నాయి.",
@@ -3199,7 +3293,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 92
   },
   {
    "narration": "అక్బర్, ఔరంగజేబు, జహనారా బేగం ముద్రలు, సంతకాలు ఉన్న ప్రతులు కూడా ఉన్నాయి.",
@@ -3235,7 +3330,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 93
   },
   {
    "narration": "ఒక హాఫిజ్ కవితల పుస్తకం... అది అక్బర్‌కి కానుకగా వచ్చిందని జహంగీర్ స్వయంగా రాశాడు.",
@@ -3264,7 +3360,8 @@
      "search": "Diwan of Hafiz manuscript",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 94
   },
   {
    "narration": "ఆయుధాల గ్యాలరీలో, టిప్పు సుల్తాన్ పేరున్న ఒక రివాల్వర్ కూడా ఉంది.",
@@ -3289,7 +3386,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 95
   },
   {
    "narration": "టిప్పు అంటే గుర్తొచ్చింది... ఇక్కడ చాలా అందమైన రెండు దంతపు కుర్చీలు ఉన్నాయి.",
@@ -3303,7 +3401,8 @@
      "search": "Ivory chair Tipu Sultan Salar Jung Museum",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 96
   },
   {
    "narration": "ఫ్రాన్స్ రాజు పదహారో లూయీ... టిప్పు సుల్తాన్‌కి ఇచ్చిన కానుక అని చెబుతారు.",
@@ -3328,7 +3427,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 97
   },
   {
    "narration": "ఆ కుర్చీ చేతులు పులి తలల్లా, కాళ్ళు జంతువుల పాదాల్లా చెక్కారు.",
@@ -3355,7 +3455,8 @@
      "label": "TIGER HEAD",
      "label_te": "పులి తల"
     }
-   ]
+   ],
+   "seed_beat": 98
   },
   {
    "narration": "ఇనుప మేకులు ఒక్కటీ లేవు. జాయింట్లన్నింటికీ దంతపు మేకులే వాడారు! అందం చెడకూడదని.",
@@ -3380,7 +3481,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 99
   },
   {
    "narration": "సాలార్ జంగ్ త్రీ చనిపోయే ముందు కొన్న ఆఖరి వస్తువు ఇదే అని కూడా అంటారు.",
@@ -3405,7 +3507,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 100
   },
   {
    "narration": "కానీ ఇక్కడ ఒక నిజాయితీ ట్విస్ట్ ఉంది. ఈ కథను మ్యూజియం కూడా పూర్తిగా ఒప్పుకోలేదు!",
@@ -3432,7 +3535,8 @@
      "label": "TRUE?",
      "label_te": "నిజమా?"
     }
-   ]
+   ],
+   "seed_beat": 101
   },
   {
    "narration": "మ్యూజియం సొంత వెబ్‌సైట్ ఈ కుర్చీల గురించి ఏం రాసిందో చూడండి.",
@@ -3455,7 +3559,8 @@
       "(This attribution should be verified.)"
      ]
     }
-   }
+   },
+   "seed_beat": 102
   },
   {
    "narration": "అంటే లూయీ కానుక అనేది ఒక నమ్మకం మాత్రమే. గట్టి రుజువు ఇంకా దొరకలేదు.",
@@ -3484,7 +3589,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 103
   },
   {
    "narration": "ఇప్పుడు అసలు ప్రశ్న. ఇంత ఖజానా ఉన్న మనిషికి... వారసుడు ఎవరు?",
@@ -3509,7 +3615,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 104
   },
   {
    "narration": "నైంటీన్ ఫోర్టీ నైన్, మార్చి రెండో తేదీ. సాలార్ జంగ్ త్రీ కన్నుమూశాడు.",
@@ -3518,7 +3625,8 @@
    "search": "Salar Jung III",
    "visual_type": "ai_image",
    "visual": "real photo: Salar Jung III",
-   "callout": "2 మార్చి 1949"
+   "callout": "2 మార్చి 1949",
+   "seed_beat": 105
   },
   {
    "narration": "అతను జీవితాంతం పెళ్లి చేసుకోలేదు. భార్య లేదు, పిల్లలు లేరు.",
@@ -3543,7 +3651,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 106
   },
   {
    "narration": "నలభై వేలకు పైగా వస్తువులు... ఒక్క వారసుడు కూడా లేకుండా మిగిలిపోయాయి.",
@@ -3570,7 +3679,8 @@
      "label": "AN HEIR?",
      "label_te": "వారసుడు?"
     }
-   ]
+   ],
+   "seed_beat": 107
   },
   {
    "narration": "అతనికి వాటిని ఇంకో పెద్ద భవనంలోకి మార్చే ప్లాన్ ఉండేదట. కానీ ఆ లోపే వెళ్ళిపోయాడు.",
@@ -3595,7 +3705,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 108
   },
   {
    "narration": "ఇప్పుడు కుటుంబం ముందు రెండు దారులు. అందరూ పంచుకోవడమా? లేక దేశానికి ఇవ్వడమా?",
@@ -3616,7 +3727,8 @@
       "label": "దేశానికా?"
      }
     }
-   }
+   },
+   "seed_beat": 109
   },
   {
    "narration": "పంచుకుంటే ఏమయ్యేది? ఆ కుటుంబ వారసుడు ఒకరు తర్వాత చెప్పిన మాట వినండి.",
@@ -3641,7 +3753,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 110
   },
   {
    "narration": "ఏదో ఒక రోజు అవి అమ్ముడుపోయేవి... బహుశా దేశం దాటి వెళ్ళిపోయేవి కూడా.",
@@ -3666,7 +3779,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 111
   },
   {
    "narration": "కానీ కుటుంబ సభ్యులు కలిసి ఒక నిర్ణయం తీసుకున్నారు... మొత్తం ఖజానా దేశానికే!",
@@ -3704,7 +3818,8 @@
      "hero": true,
      "label_te": "దేశానికే!"
     }
-   ]
+   ],
+   "seed_beat": 112
   },
   {
    "narration": "నైంటీన్ ఫిఫ్టీ వన్, డిసెంబర్ పదహారు. దివాన్ దేవడీలోనే మ్యూజియం తెరుచుకుంది.",
@@ -3713,7 +3828,8 @@
    "search": "Inauguration of the Salar Jung Museum by Prime Minister Jawaharlal Nehru",
    "visual_type": "ai_image",
    "visual": "real photo: Inauguration of the Salar Jung Museum by Prime Minister Jawaharlal Nehru",
-   "callout": "16 డిసెంబర్ 1951"
+   "callout": "16 డిసెంబర్ 1951",
+   "seed_beat": 113
   },
   {
    "narration": "దాన్ని ప్రారంభించింది ఎవరో తెలుసా? దేశ మొదటి ప్రధాని జవహర్‌లాల్ నెహ్రూ.",
@@ -3727,7 +3843,8 @@
      "search": "Inauguration of the Salar Jung Museum by Prime Minister Jawaharlal Nehru",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 114
   },
   {
    "narration": "నైంటీన్ ఫిఫ్టీ ఎయిట్‌లో... కుటుంబం మొత్తం సేకరణను భారత ప్రభుత్వానికి ఇచ్చేసింది.",
@@ -3752,7 +3869,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 115
   },
   {
    "narration": "నైంటీన్ సిక్స్టీ వన్‌లో పార్లమెంట్ ఈ మ్యూజియం కోసమే ఒక ప్రత్యేక చట్టం చేసింది.",
@@ -3774,7 +3892,8 @@
       "declared an 'Institution of National Importance' by the Government of India."
      ]
     }
-   }
+   },
+   "seed_beat": 116
   },
   {
    "narration": "అప్పటి నుంచి ఇది జాతీయ ప్రాముఖ్యత ఉన్న సంస్థ. బోర్డుకు తెలంగాణ గవర్నర్ చైర్మన్.",
@@ -3803,7 +3922,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 117
   },
   {
    "narration": "నైంటీన్ సిక్స్టీ ఎయిట్‌లో సేకరణ మొత్తం... మూసీ ఒడ్డున కొత్త భవనంలోకి మారింది.",
@@ -3832,7 +3952,8 @@
      "search": "Musi river Salar Jung Museum",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 118
   },
   {
    "narration": "ఆ కొత్త భవనాన్ని అప్పటి రాష్ట్రపతి డాక్టర్ జాకిర్ హుస్సేన్ ప్రారంభించారు.",
@@ -3846,7 +3967,8 @@
      "search": "Salar Jung Museum front view",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 119
   },
   {
    "narration": "టూ థౌజండ్‌లో పడమర, తూర్పు బ్లాకులు వచ్చాయి. వాటికి తాత, తండ్రి పేర్లు పెట్టారు.",
@@ -3871,7 +3993,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 120
   },
   {
    "narration": "ఈ రోజు ఇది భారతదేశంలో మూడో అతి పెద్ద మ్యూజియం. మన హైదరాబాద్‌లోనే!",
@@ -3913,7 +4036,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 121
   },
   {
    "narration": "నలభై గ్యాలరీలు. ప్రదర్శనలో దాదాపు పదహారు వేల వస్తువులు. మిగతావి స్టోర్‌లో.",
@@ -3943,7 +4067,8 @@
      "search": "Salar Jung Museum gallery hall",
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 122
   },
   {
    "narration": "ట్వెంటీ ట్వెంటీ సిక్స్‌లో ఈ మ్యూజియం డెబ్బై ఐదేళ్ళు పూర్తి చేసుకుంది.",
@@ -3968,7 +4093,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 123
   },
   {
    "narration": "మరి మొదటి ప్రశ్నకు జవాబు? ఇది నిజంగా ఒక్క మనిషి సేకరణేనా?",
@@ -3997,7 +4123,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 124
   },
   {
    "narration": "కాదు. తాత రోమ్‌లో కొన్న రెబెక్కాతో ఈ కథ ఎయిటీన్ సెవెంటీ సిక్స్‌లోనే మొదలైంది.",
@@ -4011,7 +4138,8 @@
      "search": "Veiled Rebecca",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 125
   },
   {
    "narration": "కానీ దాన్ని నలభై వేల వస్తువుల ఖజానాగా మార్చింది... ఆ మనవడే.",
@@ -4036,7 +4164,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 126
   },
   {
    "narration": "కానీ ఒక మిస్టరీ మాత్రం ఇంకా మిగిలే ఉంది. అసలు ఎన్ని వస్తువులు?",
@@ -4063,7 +4192,8 @@
      "label": "HOW MANY?",
      "label_te": "ఎన్ని?"
     }
-   ]
+   ],
+   "seed_beat": 127
   },
   {
    "narration": "ఒక లెక్క నలభై మూడు వేలు. ఇంకొకటి నలభై ఆరు వేలు. మ్యూజియం లెక్క నలభై ఎనిమిది వేలు!",
@@ -4094,7 +4224,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 128
   },
   {
    "narration": "ఎందుకీ తేడా? ఎవరూ స్పష్టంగా చెప్పలేదు. మీకు ఏమనిపిస్తుంది? కామెంట్‌లో చెప్పండి.",
@@ -4119,7 +4250,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 129
   },
   {
    "narration": "ఒక మనిషి డబ్బును విందులకు కాకుండా... అందమైన వస్తువుల కోసం ఖర్చు పెట్టాడు.",
@@ -4144,7 +4276,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 130
   },
   {
    "narration": "అతని కుటుంబం దాన్ని అమ్ముకోకుండా, పంచుకోకుండా... మనందరికీ ఇచ్చేసింది.",
@@ -4169,7 +4302,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 131
   },
   {
    "narration": "అందుకే ఈ రోజు ఎవరైనా టికెట్ కొని... ఆ రాతి ముసుగును దగ్గరగా చూడొచ్చు.",
@@ -4204,7 +4338,8 @@
      "clip_from": "still",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 132
   },
   {
    "narration": "తర్వాతి సారి హైదరాబాద్ వెళ్తే... ఆ గడియారం గంట కొట్టే క్షణం మిస్ అవ్వకండి.",
@@ -4218,7 +4353,8 @@
      "search": "Salar Jung Museum musical clock",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 133
   },
   {
    "narration": "ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -4243,7 +4379,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 134
   }
  ],
  "shorts": [
@@ -4263,8 +4400,8 @@
    "title": "ప్రతి గంటకూ బయటికొచ్చే బొమ్మ! | Salar Jung musical clock"
   },
   {
-   "from": 96,
-   "to": 104,
+   "from": 98,
+   "to": 106,
    "title": "రాజు కానుక... నిజమేనా? | Tipu's ivory chairs"
   }
  ],

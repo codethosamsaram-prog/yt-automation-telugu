@@ -109,7 +109,7 @@
     0,
     2,
     3,
-    104
+    106
    ],
    "status": "fact",
    "sources": [
@@ -122,7 +122,7 @@
    "claim": "In the Skanda Purana, Krishna cuts off Barbarika's head with his sharp discus while Barbarika is speaking.",
    "beats": [
     1,
-    117
+    119
    ],
    "status": "fact",
    "sources": [
@@ -143,7 +143,7 @@
     15,
     16,
     17,
-    144
+    146
    ],
    "status": "legend",
    "sources": [
@@ -319,8 +319,6 @@
   {
    "claim": "Skanda Purana: the Pandavas on pilgrimage reach Guptakshetra; neither side knows the other; Bhima washes in the goddess's kunda, Barbarika throws a brick, defeats Bhima and carries him to the sea until Rudra says 'let go of Bhima, your grandfather'.",
    "beats": [
-    72,
-    73,
     74,
     75,
     76,
@@ -330,7 +328,9 @@
     80,
     81,
     82,
-    83
+    83,
+    84,
+    85
    ],
    "status": "fact",
    "sources": [
@@ -342,14 +342,14 @@
   {
    "claim": "Skanda Purana: in remorse Barbarika leaps into the sea; the goddesses stop him and say his death is destined soon at Krishna's hands; Bhima installs the Bhimeshvara linga there.",
    "beats": [
-    84,
-    85,
     86,
     87,
     88,
     89,
     90,
-    91
+    91,
+    92,
+    93
    ],
    "status": "fact",
    "sources": [
@@ -361,14 +361,14 @@
   {
    "claim": "Skanda Purana ch. 66: after the 13th year, before Kurukshetra, Bhishma says a month, Drona a fortnight, Ashwatthama ten days, Karna six days; Arjuna says he alone can do it in a single day.",
    "beats": [
-    92,
-    93,
     94,
     95,
     96,
-    100,
-    101,
-    102
+    97,
+    98,
+    102,
+    103,
+    104
    ],
    "status": "fact",
    "sources": [
@@ -380,9 +380,9 @@
   {
    "claim": "Vyasa's Mahabharata (Udyoga Parva CXCVI): Bhishma a month, Drona about a month, Kripa two months, Ashwatthama ten nights, Karna five days.",
    "beats": [
-    97,
-    98,
-    99
+    99,
+    100,
+    101
    ],
    "status": "fact",
    "sources": [
@@ -394,13 +394,13 @@
   {
    "claim": "Skanda Purana: Barbarika forbids anyone to take up weapons, Arjuna looks at Krishna ashamed, and Krishna asks how he would kill an army Shiva could not conquer; Barbarika fires an arrow filled with saffron ash.",
    "beats": [
-    103,
     105,
-    106,
     107,
     108,
     109,
-    110
+    110,
+    111,
+    112
    ],
    "status": "fact",
    "sources": [
@@ -412,11 +412,11 @@
   {
    "claim": "Skanda Purana: the ash fell on Bhishma's hair, Karna's and Drona's necks, Duryodhana's thigh, Shalya's chest, Shikhandin's hip, Krishna's sole, but not on the Pandavas, Kripa and Ashwatthama; Tagare notes these are the vulnerable points mentioned in the Mahabharata.",
    "beats": [
-    111,
-    112,
     113,
     114,
-    115
+    115,
+    116,
+    117
    ],
    "status": "fact",
    "sources": [
@@ -428,10 +428,10 @@
   {
    "claim": "Skanda Purana: everyone praises Barbarika; after the beheading the kings ask why, the Pandavas weep and Ghatotkacha swoons; fourteen goddesses appear and Chandika explains.",
    "beats": [
-    116,
     118,
-    119,
-    120
+    120,
+    121,
+    122
    ],
    "status": "fact",
    "sources": [
@@ -443,14 +443,14 @@
   {
    "claim": "Skanda Purana: Barbarika was the yaksha Suryavarcas, who boasted on Meru that he alone would remove the Earth's burden; Brahma cursed him to die at Krishna's hands at the start of the war, and Vishnu granted that people would worship his head; Krishna says he killed him so Brahma's word would not be false.",
    "beats": [
-    121,
-    122,
     123,
     124,
     125,
     126,
     127,
-    128
+    128,
+    129,
+    130
    ],
    "status": "fact",
    "sources": [
@@ -462,10 +462,10 @@
   {
    "claim": "Skanda Purana: Chandika makes the head immortal like Rahu's; it asks to see the battle and watches from a mountain peak; the war lasts eighteen days.",
    "beats": [
-    129,
-    130,
     131,
-    132
+    132,
+    133,
+    134
    ],
    "status": "fact",
    "sources": [
@@ -477,8 +477,6 @@
   {
    "claim": "Skanda Purana: Bhima claims he killed the Kauravas, Arjuna says he saw a man at the front killing them, and the head describes one figure with five faces, ten arms and a trident on the left, one face, four arms and a discus on the right; Tagare calls it an attempt to synthesize Vaishnavism and Shaivism.",
    "beats": [
-    133,
-    134,
     135,
     136,
     137,
@@ -487,7 +485,9 @@
     140,
     141,
     142,
-    143
+    143,
+    144,
+    145
    ],
    "status": "fact",
    "sources": [
@@ -500,8 +500,8 @@
    "claim": "The three arrows of the popular telling are not in the Skanda Purana version, where the weapon is the saffron ash and 'the arrows that the goddess granted me'.",
    "beats": [
     6,
-    145,
-    146
+    147,
+    148
    ],
    "status": "fact",
    "sources": [
@@ -2527,6 +2527,89 @@
    ]
   },
   {
+   "narration": "ఒక చిన్న రిక్వెస్ట్. పురాణాలు, స్పేస్, హిస్టరీ, సైన్స్... ఈ నాలెడ్జ్ ఇంకా కావాలంటే, సబ్‌స్క్రైబ్ చేసుకోండి. మీ ఒక్క లైక్ మాకు ఎంతో ధైర్యం. మన ఫ్యామిలీలో మీరూ ఒకరు అవ్వండి.",
+   "narration_roman": "Oka chinna request. Puraanaalu, Space, History, Science... ee knowledge inkaa kaavaalante, subscribe chesukondi. Mee okka like maaku entho dhairyam. Mana family lo meeruu okaru avvandi.",
+   "chapter": 3,
+   "search": "Palm-leaf manuscript",
+   "visual_type": "ai_image",
+   "visual": "an Indian family on a sofa watching a glowing television, seen from behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "an Indian family of three generations sitting close together on a sofa, watching a glowing television",
+      "moment": "everyone leans in, absorbed in the story",
+      "people": "grandmother in a cotton saree, parents in simple home clothes, two children, all seen from behind",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "steel tumblers of tea, a shawl over the sofa, soft rim light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in",
+     "label": "JOIN OUR FAMILY"
+    },
+    {
+     "still": {
+      "subject": "a brass telescope, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "moment": "the lamp lights them one beside the other",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
+   "narration_roman": "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki.",
+   "chapter": 3,
+   "search": "Old books library",
+   "visual_type": "ai_image",
+   "visual": "hands typing on a phone, then a desk with books and research papers",
+   "shots": [
+    {
+     "still": {
+      "subject": "close view of two hands holding a phone and typing a message with both thumbs",
+      "moment": "someone shares a thought about the story",
+      "people": "an Indian adult's hands with a simple thread bracelet, face not visible",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "the phone screen is a plain soft glow, a tea glass on the table",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a stack of old books, research papers and an open notebook with a pen on a desk",
+      "moment": "the evidence behind the story lies ready to read",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "worn book spines without readable words, paper clips, a magnifying glass",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "కానీ ఇప్పుడు ఎవరూ ఊహించని మలుపు... తాతా మనవళ్ళ మధ్య యుద్ధం!",
    "narration_roman": "Kaani ippudu evaroo oohinchani malupu... thaathaa manavalla madhya yuddham!",
    "chapter": 4,
@@ -2551,7 +2634,8 @@
      "label": "GRANDFATHER VS GRANDSON",
      "label_te": "తాత vs మనవడు"
     }
-   ]
+   ],
+   "seed_beat": 72
   },
   {
    "narration": "జూదంలో ఓడిపోయిన పాండవులు... తీర్థయాత్రలో ఆ గుప్తక్షేత్రానికి వచ్చారు.",
@@ -2580,7 +2664,8 @@
      "search": "Pandavas painting",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 73
   },
   {
    "narration": "పుట్టినప్పటి నుంచి వాళ్ళు ఒకరినొకరు చూడలేదు. బర్బరీకుడికి వాళ్ళెవరో తెలియదు.",
@@ -2609,7 +2694,8 @@
      "search": "Gujarat coast temple",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 74
   },
   {
    "narration": "బాగా దాహం వేసిన భీముడు... దేవి పూజకు వాడే కుండంలోకి నేరుగా దిగాడు.",
@@ -2638,7 +2724,8 @@
      "search": "stepwell kund Gujarat",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 75
   },
   {
    "narration": "అక్కడే నీళ్ళలో... ముఖం, కాళ్ళు, చేతులు కడుక్కోవడం మొదలుపెట్టాడు.",
@@ -2660,7 +2747,8 @@
       "You are washing your face, hands and feet in the Kunda"
      ]
     }
-   }
+   },
+   "seed_beat": 76
   },
   {
    "narration": "పైనుంచి బర్బరీకుడు అరిచాడు... ఈ నీళ్ళతో నేను దేవికి అభిషేకం చేస్తాను! బయటకు రా!",
@@ -2685,7 +2773,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 77
   },
   {
    "narration": "భీముడు వినలేదు. నీ అరుపులకు నా చెవులు మూసుకుపోయాయి... ఇక్కడే తాగుతా అన్నాడు.",
@@ -2710,7 +2799,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 78
   },
   {
    "narration": "బర్బరీకుడు ఒక ఇటుక తీసి... భీముడి తల మీదకు విసిరాడు!",
@@ -2735,7 +2825,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 79
   },
   {
    "narration": "అంతే... ఇద్దరు మహాబలుల మధ్య భయంకరమైన కుస్తీ మొదలైంది!",
@@ -2764,7 +2855,8 @@
      "search": "Bhima wrestling sculpture",
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 80
   },
   {
    "narration": "పిడికిళ్ళు, మోకాళ్ళు, మడమలు... కొంతసేపటికే భీముడు అలసిపోయాడు.",
@@ -2789,7 +2881,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 81
   },
   {
    "narration": "బర్బరీకుడు భీముడిని పైకెత్తి... సముద్రంలోకి విసిరేయడానికి తీసుకెళ్ళాడు!",
@@ -2824,7 +2917,8 @@
      },
      "clip_from": "text"
     }
-   ]
+   ],
+   "seed_beat": 82
   },
   {
    "narration": "అప్పుడు ఆకాశం నుంచి రుద్రుడి గొంతు వినిపించింది... ఆగు! అతను నీ తాత!",
@@ -2846,7 +2940,8 @@
       "let go off this Bhima, your grandfather"
      ]
     }
-   }
+   },
+   "seed_beat": 83
   },
   {
    "narration": "బర్బరీకుడు వెంటనే భీముడి కాళ్ళ మీద పడ్డాడు. తల బాదుకుంటూ ఏడ్చాడు.",
@@ -2871,7 +2966,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 84
   },
   {
    "narration": "భీముడు అతన్ని కౌగిలించుకుని అన్నాడు... తప్పు నీది కాదు నాయనా.",
@@ -2896,7 +2992,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 85
   },
   {
    "narration": "కానీ బర్బరీకుడు ఒప్పుకోలేదు. తాతను బాధపెట్టిన ఈ శరీరం నాకు వద్దు అన్నాడు.",
@@ -2921,7 +3018,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 86
   },
   {
    "narration": "సముద్రంలోకి దూకేశాడు! సముద్రమే వణికిపోయిందని పురాణం చెబుతుంది.",
@@ -2950,7 +3048,8 @@
      "search": "Gulf of Khambhat waves",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 87
   },
   {
    "narration": "దేవతలు అతన్ని పట్టుకుని ఆపారు. తెలియక చేసిన పనికి పాపం లేదన్నారు.",
@@ -2975,7 +3074,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 88
   },
   {
    "narration": "ఆపై ఒక భయంకరమైన రహస్యం చెప్పారు... నీ మరణం త్వరలో కృష్ణుడి చేతిలో రాసి ఉంది!",
@@ -2998,7 +3098,8 @@
       "your death will take place in a short while at the hands of Krsna"
      ]
     }
-   }
+   },
+   "seed_beat": 89
   },
   {
    "narration": "అది విన్న బర్బరీకుడు... నిరాశగానే వెనక్కి తిరిగి వచ్చాడు.",
@@ -3023,7 +3124,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 90
   },
   {
    "narration": "భీముడు విడిపించబడిన చోట... భీమేశ్వర లింగాన్ని ప్రతిష్ఠించాడని పురాణం చెబుతుంది.",
@@ -3041,7 +3143,8 @@
      "search": "Shiva lingam stone sculpture museum",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 91
   },
   {
    "narration": "ఇప్పుడు అసలు క్లైమాక్స్. పదమూడేళ్ళ వనవాసం, అజ్ఞాతవాసం ముగిశాయి.",
@@ -3066,7 +3169,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 92
   },
   {
    "narration": "రెండు సైన్యాలు... కురుక్షేత్రంలో ఎదురెదురుగా నిలబడ్డాయి.",
@@ -3122,7 +3226,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 93
   },
   {
    "narration": "దుర్యోధనుడు తన వీరులను అడిగాడు... పాండవులను ఎన్ని రోజుల్లో చంపగలరు?",
@@ -3151,7 +3256,8 @@
      "search": "Duryodhana painting",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 94
   },
   {
    "narration": "స్కాంద పురాణం ప్రకారం... భీష్ముడు ఒక నెల అన్నాడు. ద్రోణుడు పదిహేను రోజులు.",
@@ -3187,7 +3293,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 95
   },
   {
    "narration": "అశ్వత్థామ పది రోజులు. కర్ణుడు ఆరు రోజులు చాలన్నాడు.",
@@ -3212,7 +3319,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 96
   },
   {
    "narration": "ఆసక్తికరమైన విషయం... వ్యాసుడి మహాభారతంలో కూడా ఇలాంటి సభ ఉంది!",
@@ -3226,7 +3334,8 @@
      "search": "Mahabharata manuscript illustration",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 97
   },
   {
    "narration": "అక్కడ భీష్ముడు, ద్రోణుడు ఒక్కొక్కరు ఒక నెల అన్నారు. కృపుడు రెండు నెలలు.",
@@ -3248,7 +3357,8 @@
       "pledged himself to annihilate the Pandava army in ten nights"
      ]
     }
-   }
+   },
+   "seed_beat": 98
   },
   {
    "narration": "అశ్వత్థామ పది రాత్రులు, కర్ణుడు ఐదు రోజులు. లెక్కలు కొంచెం మారాయి అంతే!",
@@ -3273,7 +3383,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 99
   },
   {
    "narration": "స్కాంద పురాణంలో... ధర్మరాజు తన వీరులనూ అదే ప్రశ్న అడిగాడు.",
@@ -3298,7 +3409,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 100
   },
   {
    "narration": "అర్జునుడు అన్నాడు... నేను ఒక్కడినే, ఒక్క రోజులో కౌరవులందరినీ చంపుతాను!",
@@ -3327,7 +3439,8 @@
      "search": "Arjuna painting",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 101
   },
   {
    "narration": "కృష్ణుడు నవ్వి... అర్జునుడి మాట నిజమే అన్నాడు. శంఖాలు మోగాయి.",
@@ -3352,7 +3465,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 102
   },
   {
    "narration": "అప్పుడు రాజుల మధ్య కూర్చున్న బర్బరీకుడు లేచి... అందరినీ ఆపాడు.",
@@ -3381,7 +3495,8 @@
      "search": "Mahabharata painting court",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 103
   },
   {
    "narration": "ఒక్క రోజా? అది కాలం వృథా! నేను ఒక్క ముహూర్తంలో అందరినీ యముడి దగ్గరకు పంపుతాను!",
@@ -3405,7 +3520,8 @@
     }
    },
    "callout": "ఒక్క ముహూర్తం",
-   "callout_sub": "స్కాంద పురాణం, అధ్యాయం 66"
+   "callout_sub": "స్కాంద పురాణం, అధ్యాయం 66",
+   "seed_beat": 104
   },
   {
    "narration": "నేను నిలబడి ఉన్నంత సేపు... మీలో ఎవరూ ఆయుధం పట్టకూడదు అన్నాడు.",
@@ -3430,7 +3546,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 105
   },
   {
    "narration": "అర్జునుడు సిగ్గుపడి... కృష్ణుడి వైపు ఓరగా చూశాడు.",
@@ -3455,7 +3572,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 106
   },
   {
    "narration": "కృష్ణుడు అడిగాడు... శివుడు కూడా గెలవలేని ఈ సైన్యాన్ని క్షణంలో ఎలా చంపుతావు?",
@@ -3480,7 +3598,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 107
   },
   {
    "narration": "బర్బరీకుడు అన్నాడు... చూపిస్తాను, అందరూ చూడండి. విల్లు ఎక్కుపెట్టాడు.",
@@ -3505,7 +3624,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 108
   },
   {
    "narration": "ఆ బాణం నిండా... కుంకుమ రంగు భస్మం! విజయుడు ఇచ్చిన అదే భస్మం!",
@@ -3532,7 +3652,8 @@
      "label": "SAME ASH!",
      "label_te": "అదే భస్మం!"
     }
-   ]
+   ],
+   "seed_beat": 109
   },
   {
    "narration": "బాణం వదిలాడు. ఆ ఎర్రటి భస్మం రెండు సైన్యాల మీదా వర్షంలా కురిసింది.",
@@ -3571,7 +3692,8 @@
      "search": "Kurukshetra battle painting",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 110
   },
   {
    "narration": "అది ఎక్కడ పడిందో చూస్తే ఒళ్ళు జలదరిస్తుంది... ప్రతి వీరుడి మర్మస్థానం మీద!",
@@ -3599,7 +3721,8 @@
      "label": "WEAK SPOT",
      "label_te": "మర్మస్థానం"
     }
-   ]
+   ],
+   "seed_beat": 111
   },
   {
    "narration": "భీష్ముడి జుట్టు మీద, కర్ణుడు ద్రోణుల మెడ మీద, దుర్యోధనుడి తొడ మీద పడింది.",
@@ -3635,7 +3758,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 112
   },
   {
    "narration": "శల్యుడి ఛాతీ మీద, శిఖండి నడుము మీద... చివరికి కృష్ణుడి అరికాలి మీద కూడా!",
@@ -3660,7 +3784,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 113
   },
   {
    "narration": "కానీ పాండవుల మీద, కృపుడు, అశ్వత్థామల మీద... ఒక్క రేణువు కూడా పడలేదు!",
@@ -3685,7 +3810,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 114
   },
   {
    "narration": "ఆ భస్మం పడిన చోట్లే... మహాభారతంలో వాళ్ళ మర్మస్థానాలు అని అనువాదకుడు రాశాడు.",
@@ -3708,7 +3834,8 @@
       "The actual vulnerable points mentioned in Mbh are enumerated here in a prophetic vein."
      ]
     }
-   }
+   },
+   "seed_beat": 115
   },
   {
    "narration": "బర్బరీకుడు అన్నాడు... చూశారా? ఇప్పుడు దేవి ఇచ్చిన బాణాలతో అదే చోట కొడతాను.",
@@ -3733,7 +3860,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 116
   },
   {
    "narration": "ఆ మాట పూర్తి కాకముందే... కృష్ణుడు కోపంతో తన పదునైన చక్రాన్ని వదిలాడు!",
@@ -3771,7 +3899,8 @@
      "hero": true,
      "label_te": "చక్రం!"
     }
-   ]
+   ],
+   "seed_beat": 117
   },
   {
    "narration": "రాజులందరూ భయపడ్డారు. ఇదేంటి? బర్బరీకుడిని ఎందుకు చంపావు? అని అడిగారు.",
@@ -3800,7 +3929,8 @@
      "search": "Krishna painting Met Museum",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 118
   },
   {
    "narration": "పాండవులు కన్నీళ్ళు పెట్టారు. ఘటోత్కచుడు... నా కొడుకా! అంటూ స్పృహ తప్పి పడిపోయాడు.",
@@ -3825,7 +3955,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 119
   },
   {
    "narration": "అప్పుడు పద్నాలుగు మంది దేవతలు ప్రత్యక్షమయ్యారు. చండిక అసలు రహస్యం చెప్పింది.",
@@ -3854,7 +3985,8 @@
      "search": "Devi goddess painting museum",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 120
   },
   {
    "narration": "పూర్వం భూదేవి భారం తగ్గించమని... దేవతలు మేరు పర్వతం మీద సమావేశమయ్యారు.",
@@ -3883,7 +4015,8 @@
      "search": "Vishnu painting museum",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 121
   },
   {
    "narration": "విష్ణువు అవతారం ఎత్తుతానని ఒప్పుకున్నాడు. అప్పుడు సూర్యవర్చస్సు అనే యక్షుడు చేయి ఎత్తాడు.",
@@ -3908,7 +4041,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 122
   },
   {
    "narration": "నేను ఒక్కడినే వెళ్ళి వాళ్ళందరినీ చంపుతాను. మీరెవరూ పుట్టాల్సిన పనిలేదు అన్నాడు!",
@@ -3931,7 +4065,8 @@
       "I alone shall incarnate and kill these people who become burden to the Earth."
      ]
     }
-   }
+   },
+   "seed_beat": 123
   },
   {
    "narration": "బ్రహ్మకు కోపం వచ్చింది... పెద్దల సభలో బలాబలాలు చూడకుండా మాట్లాడావని శపించాడు.",
@@ -3960,7 +4095,8 @@
      "search": "Brahma sculpture museum",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 124
   },
   {
    "narration": "యుద్ధం మొదలయ్యే ముందే... కృష్ణుడి చేతిలో నీ శరీరం నాశనం అవుతుంది!",
@@ -3986,7 +4122,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 125
   },
   {
    "narration": "ఆ యక్షుడే బర్బరీకుడు! అవే గొప్పలు... మళ్ళీ పెద్దల సభలోనే చెప్పాడు!",
@@ -4018,7 +4155,8 @@
      "search": "Yaksha sculpture museum",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 126
   },
   {
    "narration": "కృష్ణుడు అన్నాడు... బ్రహ్మ మాట అబద్ధం కాకూడదు. అందుకే నేను చంపాను.",
@@ -4043,7 +4181,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 127
   },
   {
    "narration": "కానీ పూర్వం విష్ణువు ఒక వరం కూడా ఇచ్చాడు... ప్రజలు నీ తలనే పూజిస్తారు!",
@@ -4072,7 +4211,8 @@
      "search": "Vishnu sculpture Metropolitan Museum",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 128
   },
   {
    "narration": "చండిక ఆ తలపై అమృతం చల్లింది. రాహువు తలలా అది చావు లేనిదైంది.",
@@ -4095,7 +4235,8 @@
       "I wish to see the battle. Let it be permitted."
      ]
     }
-   }
+   },
+   "seed_beat": 129
   },
   {
    "narration": "ఆ తల నమస్కరించి అడిగింది... నాకు యుద్ధం చూడాలని ఉంది.",
@@ -4120,7 +4261,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 130
   },
   {
    "narration": "కృష్ణుడు ఆ తలను... కొండ శిఖరం మీదకు ఎక్కి యుద్ధం చూడమన్నాడు.",
@@ -4158,7 +4300,8 @@
      "search": "Kurukshetra Jyotisar",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 131
   },
   {
    "narration": "పద్దెనిమిది రోజుల యుద్ధం జరిగింది. చివరికి దుర్యోధనుడు కూడా పడిపోయాడు.",
@@ -4189,7 +4332,8 @@
     }
    ],
    "callout": "18 రోజులు",
-   "callout_sub": "కురుక్షేత్ర యుద్ధం"
+   "callout_sub": "కురుక్షేత్ర యుద్ధం",
+   "seed_beat": 132
   },
   {
    "narration": "అప్పుడు భీముడు గర్వంగా అన్నాడు... కౌరవులను చంపింది నేనే, కృష్ణుడు కాదు!",
@@ -4214,7 +4358,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 133
   },
   {
    "narration": "అర్జునుడు అన్నాడు... యుద్ధంలో ఎప్పుడూ ముందు ఎవరో ఒకరు శత్రువులను చంపడం చూశాను.",
@@ -4239,7 +4384,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 134
   },
   {
    "narration": "తేల్చుకోవడానికి భీముడు... కొండ మీది మనవడి తలనే అడిగాడు. అసలు చంపింది ఎవరు?",
@@ -4264,7 +4410,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 135
   },
   {
    "narration": "ఆ తల చెప్పిన సమాధానమే... ఈ కథకు అసలు ముగింపు.",
@@ -4289,7 +4436,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 136
   },
   {
    "narration": "నాకు ఒక్కడే కనిపించాడు. ఎడమవైపు ఐదు ముఖాలు, పది చేతుల్లో త్రిశూలం...",
@@ -4312,7 +4460,8 @@
       "On the left side he had five faces and on the right side he had only one face."
      ]
     }
-   }
+   },
+   "seed_beat": 137
   },
   {
    "narration": "జటాజూటం, విభూతి, చంద్రవంక... అంటే సగం శివుడు!",
@@ -4341,7 +4490,8 @@
      "search": "Shiva sculpture Cleveland Museum of Art",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 138
   },
   {
    "narration": "కుడివైపు ఒక ముఖం, చేతిలో చక్రం, కిరీటం, కౌస్తుభం... సగం విష్ణువు!",
@@ -4378,7 +4528,8 @@
      "clip_from": "still",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 139
   },
   {
    "narration": "అతన్ని చూసి నేను కూడా భయపడ్డాను. శత్రువులను చంపింది అతనే!",
@@ -4396,7 +4547,8 @@
      "search": "Harihara stone sculpture",
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 140
   },
   {
    "narration": "ఈ వర్ణన శైవాన్నీ, వైష్ణవాన్నీ కలిపే ప్రయత్నం అని తగారే రాశాడు.",
@@ -4418,7 +4570,8 @@
       "an attempt to synthesize Vaisnavism and Saivism by combining Hari and Hara in one person."
      ]
     }
-   }
+   },
+   "seed_beat": 141
   },
   {
    "narration": "భీముడు సిగ్గుపడ్డాడు. ఆకాశం నుంచి పూలవాన కురిసింది.",
@@ -4447,7 +4600,8 @@
      "search": "Pandavas painting",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 142
   },
   {
    "narration": "చివరికి కృష్ణుడు సుహృదయుడిని... లోకాలన్నీ తిరగమని దీవించి పంపాడు.",
@@ -4472,7 +4626,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 143
   },
   {
    "narration": "ఈ రోజు ఖాటూలో ఆ తలనే శ్యామ్ బాబాగా పూజిస్తారని భక్తుల నమ్మకం.",
@@ -4549,7 +4704,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 144
   },
   {
    "narration": "కానీ ఒక ప్రశ్న మిగిలే ఉంది... ఆ మూడు బాణాల కథ ఎప్పుడు, ఎక్కడ పుట్టింది?",
@@ -4576,7 +4732,8 @@
      "label": "FROM WHERE?",
      "label_te": "ఎక్కడిది?"
     }
-   ]
+   ],
+   "seed_beat": 145
   },
   {
    "narration": "పురాణంలో భస్మం, ప్రజల కథలో మూడు బాణాలు... ఏది ముందో స్పష్టంగా తెలియదు.",
@@ -4605,7 +4762,8 @@
      "search": "Khatu Shyam temple",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 146
   },
   {
    "narration": "అపారమైన శక్తి ఉన్నా... పెద్దల సభలో ఒక్క అహంకారపు మాట చాలు, అంతా పోవడానికి.",
@@ -4630,7 +4788,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 147
   },
   {
    "narration": "మీరేమంటారు? కృష్ణుడు చేసింది న్యాయమేనా? మీ అభిప్రాయం కామెంట్‌లో చెప్పండి.",
@@ -4644,7 +4803,8 @@
      "search": "Khatu Shyam temple night",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 148
   },
   {
    "narration": "పురాణాలు దాచిన ఇలాంటి అసలు కథల కోసం... సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -4669,7 +4829,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 149
   }
  ],
  "shorts": [
@@ -4679,18 +4840,18 @@
    "title": "చిక్కు ప్రశ్నతో పెళ్లి గెలిచాడు! | Ghatotkacha's riddle wedding"
   },
   {
-   "from": 75,
-   "to": 83,
+   "from": 77,
+   "to": 85,
    "title": "మనవడితోనే ఓడిన భీముడు?! | Bhima vs Barbarika"
   },
   {
-   "from": 108,
-   "to": 115,
+   "from": 110,
+   "to": 117,
    "title": "ఒక్క బాణం... అందరి మర్మస్థానాలు! | Barbarika's ash arrow"
   },
   {
-   "from": 133,
-   "to": 141,
+   "from": 135,
+   "to": 143,
    "title": "తెగిన తల చూసిన దేవుడు! | What Barbarika's head saw"
   }
  ],

@@ -47,6 +47,6 @@ never shouts). No "దైవ శక్తి proven" style claims about faith.
 - Faceless documentary: AI cinematic scenes + real archive photos + maps and fact sheets, no burned captions.
 - Long videos 10-12 min (1,400-1,700 words) when the owner asks; the daily short format is 3.5-4.5 min.
 - No intro, no channel name in the first minute. Hook in the first 8 s (one of the 4 playbook hook types).
-- One subscribe line, only at the very end.
+- One warm like/subscribe/comment request about halfway (`python -m ytauto.cta`, owner 2026-12-23) and one subscribe line at the end.
 - Title: "<Telugu curiosity hook ending in ! or ?> | <short English title>". Thumbnail: 2-3 Telugu words,
   one huge story scene, red/yellow payoff line (`research/thumbs/FINDINGS.md`).

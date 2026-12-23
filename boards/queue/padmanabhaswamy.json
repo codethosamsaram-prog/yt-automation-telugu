@@ -98,8 +98,8 @@
    "beats": [
     0,
     3,
-    96,
-    125
+    98,
+    127
    ],
    "status": "fact",
    "sources": [
@@ -114,7 +114,7 @@
    "beats": [
     2,
     6,
-    121
+    123
    ],
    "status": "fact",
    "sources": [
@@ -128,7 +128,7 @@
    "claim": "In its 13 July 2020 judgment the Supreme Court left the decision on opening Kallara B to the temple committees.",
    "beats": [
     2,
-    119
+    121
    ],
    "status": "fact",
    "sources": [
@@ -141,8 +141,8 @@
   {
    "claim": "An inventory of Kallara B has not been prepared; it was to be prepared only after an express direction of the court.",
    "beats": [
-    120,
-    126
+    122,
+    128
    ],
    "status": "fact",
    "sources": [
@@ -155,8 +155,8 @@
    "claim": "Opening Vault B is believed to bring bad fortune (a belief, not a fact).",
    "beats": [
     7,
-    101,
-    127
+    103,
+    129
    ],
    "status": "legend",
    "sources": [
@@ -276,7 +276,7 @@
     36,
     37,
     38,
-    129
+    131
    ],
    "status": "fact",
    "sources": [
@@ -293,8 +293,8 @@
     41,
     42,
     43,
-    83,
-    124
+    85,
+    126
    ],
    "status": "fact",
    "sources": [
@@ -312,7 +312,7 @@
     47,
     48,
     49,
-    116
+    118
    ],
    "status": "fact",
    "sources": [
@@ -341,7 +341,7 @@
     54,
     55,
     56,
-    116
+    118
    ],
    "status": "fact",
    "sources": [
@@ -418,7 +418,7 @@
     71,
     73,
     74,
-    77
+    79
    ],
    "status": "fact",
    "sources": [
@@ -444,11 +444,11 @@
    "claim": "Vault A held gold coins, precious stones, stone-studded crowns, idols and ornaments, incl. Vijayanagara and European coins.",
    "beats": [
     1,
-    78,
-    79,
     80,
     81,
-    82
+    82,
+    83,
+    84
    ],
    "status": "fact",
    "sources": [
@@ -464,9 +464,9 @@
   {
    "claim": "The royal family's affidavit: everything in the Kallaras belongs to the deity, and the family has no claim.",
    "beats": [
-    85,
-    125,
-    130
+    87,
+    127,
+    132
    ],
    "status": "fact",
    "sources": [
@@ -555,7 +555,7 @@
   {
    "claim": "Vaults C to F hold articles used for regular rituals and festivals and the deity's ornaments, and are opened periodically.",
    "beats": [
-    84
+    86
    ],
    "status": "fact",
    "sources": [
@@ -568,7 +568,7 @@
   {
    "claim": "A five-tier security system with over fifty cameras, metal detectors and scanners was put in place.",
    "beats": [
-    92
+    94
    ],
    "status": "fact",
    "sources": [
@@ -580,7 +580,7 @@
   {
    "claim": "The inventory and the expert evaluation of the vaults went on for years after 2011.",
    "beats": [
-    81
+    83
    ],
    "status": "fact",
    "sources": [
@@ -618,7 +618,7 @@
   {
    "claim": "In 2014, on the amicus curiae Gopal Subramanium's suggestions, the Supreme Court set up an administrative committee and ordered a special audit by former CAG Vinod Rai.",
    "beats": [
-    112
+    114
    ],
    "status": "fact",
    "sources": [
@@ -630,10 +630,10 @@
   {
    "claim": "Media estimates ranged from Rs 90,000 crore to Rs 1 lakh crore and more ($22 billion to $1 trillion); these are estimates, not an official valuation.",
    "beats": [
-    86,
-    87,
     88,
-    89
+    89,
+    90,
+    91
    ],
    "status": "disputed",
    "sources": [
@@ -647,9 +647,9 @@
   {
    "claim": "No official valuation was made: the inventory's object was to ascertain what is available, not disposal or sale.",
    "beats": [
-    89,
-    90,
-    126
+    91,
+    92,
+    128
    ],
    "status": "fact",
    "sources": [
@@ -661,7 +661,7 @@
   {
    "claim": "Security was raised: commandos posted at the gates, round-the-clock guard.",
    "beats": [
-    91
+    93
    ],
    "status": "fact",
    "sources": [
@@ -673,9 +673,9 @@
   {
    "claim": "An Expert Committee led by the Director General of the National Museum was set up and asked whether it was necessary to open Kallara B.",
    "beats": [
-    93,
-    94,
-    95
+    95,
+    96,
+    97
    ],
    "status": "fact",
    "sources": [
@@ -687,7 +687,7 @@
   {
    "claim": "Kallara B adjoins Kallara A, beside the Narasimha shrine near the sanctum.",
    "beats": [
-    97
+    99
    ],
    "status": "fact",
    "sources": [
@@ -699,8 +699,8 @@
   {
    "claim": "The lever of Vault B was jammed; the iron door did not yield to any key.",
    "beats": [
-    98,
-    99
+    100,
+    101
    ],
    "status": "fact",
    "sources": [
@@ -712,10 +712,10 @@
   {
    "claim": "The royal family's affidavit said the serpent sign at B's entrance shows it is not auspicious to open; it asked for a deva prashnam; devotees believe opening it invites the Lord's wrath.",
    "beats": [
-    100,
-    101,
     102,
-    103
+    103,
+    104,
+    105
    ],
    "status": "legend",
    "sources": [
@@ -729,9 +729,9 @@
   {
    "claim": "Petitioner Sundararajan, 70, died in July 2011 after a fever; many believed it was divine wrath, his family said it was illness.",
    "beats": [
-    104,
-    105,
-    106
+    106,
+    107,
+    108
    ],
    "status": "legend",
    "sources": [
@@ -744,8 +744,8 @@
   {
    "claim": "Stories say a swarm of cobras would come out if B is opened, and that Narasimha guards it (beliefs).",
    "beats": [
-    107,
-    108
+    109,
+    110
    ],
    "status": "legend",
    "sources": [
@@ -757,7 +757,7 @@
   {
    "claim": "Some believe Vault B holds a reserve the Travancore rulers kept for a financial crisis (a belief).",
    "beats": [
-    109
+    111
    ],
    "status": "legend",
    "sources": [
@@ -768,12 +768,12 @@
   {
    "claim": "Former CAG Vinod Rai's audit (2014 status report) said the vaults had been opened in 1990 and 2002 (at least seven times per press reports); never proved, the royal family opposes opening B.",
    "beats": [
-    110,
-    111,
+    112,
     113,
-    114,
     115,
-    126
+    116,
+    117,
+    128
    ],
    "status": "disputed",
    "sources": [
@@ -787,9 +787,9 @@
   {
    "claim": "On 13 July 2020 the Supreme Court upheld the Travancore royal family's shebait rights in running the temple.",
    "beats": [
-    117,
-    118,
-    122
+    119,
+    120,
+    124
    ],
    "status": "fact",
    "sources": [
@@ -3026,6 +3026,89 @@
    ]
   },
   {
+   "narration": "ఒక చిన్న రిక్వెస్ట్. మన గుడులు, స్పేస్, హిస్టరీ, సైన్స్... ఈ నాలెడ్జ్ ఇంకా కావాలంటే, సబ్‌స్క్రైబ్ చేసుకోండి. మీ ఒక్క లైక్ మాకు ఎంతో ధైర్యం. మన ఫ్యామిలీలో మీరూ ఒకరు అవ్వండి.",
+   "narration_roman": "Oka chinna request. Mana gudulu, Space, History, Science... ee knowledge inkaa kaavaalante, subscribe chesukondi. Mee okka like maaku entho dhairyam. Mana family lo meeruu okaru avvandi.",
+   "chapter": 4,
+   "search": "Palm-leaf manuscript",
+   "visual_type": "ai_image",
+   "visual": "an Indian family on a sofa watching a glowing television, seen from behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "an Indian family of three generations sitting close together on a sofa, watching a glowing television",
+      "moment": "everyone leans in, absorbed in the story",
+      "people": "grandmother in a cotton saree, parents in simple home clothes, two children, all seen from behind",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "steel tumblers of tea, a shawl over the sofa, soft rim light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in",
+     "label": "JOIN OUR FAMILY"
+    },
+    {
+     "still": {
+      "subject": "a brass telescope, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "moment": "the lamp lights them one beside the other",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
+   "narration_roman": "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki.",
+   "chapter": 4,
+   "search": "Old books library",
+   "visual_type": "ai_image",
+   "visual": "hands typing on a phone, then a desk with books and research papers",
+   "shots": [
+    {
+     "still": {
+      "subject": "close view of two hands holding a phone and typing a message with both thumbs",
+      "moment": "someone shares a thought about the story",
+      "people": "an Indian adult's hands with a simple thread bracelet, face not visible",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "the phone screen is a plain soft glow, a tea glass on the table",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a stack of old books, research papers and an open notebook with a pen on a desk",
+      "moment": "the evidence behind the story lies ready to read",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "worn book spines without readable words, paper clips, a magnifying glass",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "ట్వెంటీ ఎలెవెన్ జూన్ ట్వెంటీ సెవెన్. మొదటి నేలమాళిగ తాళం తీశారు.",
    "narration_roman": "Twenty eleven June twenty seven. Modhati nelamaaliga thaalam theesaaru.",
    "chapter": 5,
@@ -3049,7 +3132,8 @@
      "motion": "zoom_in",
      "label": "JUNE 27"
     }
-   ]
+   ],
+   "seed_beat": 77
   },
   {
    "narration": "ఒక్కో పెట్టె తెరుస్తుంటే... టార్చ్ వెలుగులో కళ్ళు చెదిరే బంగారం!",
@@ -3085,7 +3169,8 @@
      "clip_from": "text",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 78
   },
   {
    "narration": "బంగారు నాణేలు, వజ్రాలు, రత్నాలు పొదిగిన కిరీటాలు, విగ్రహాలు...",
@@ -3116,7 +3201,8 @@
      "search": "gold crown jewels India museum",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 79
   },
   {
    "narration": "చెక్క పెట్టెల్లో బంగారు నాణేలు, బస్తాల నిండా రత్నాలు ఉన్నాయని... పర్యాటక శాఖ కూడా రాసింది.",
@@ -3141,7 +3227,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 80
   },
   {
    "narration": "బంగారు తామర పువ్వులు, బంగారు దీపాలు, హారాలు, పతకాలు... లెక్కలు, పరిశీలనకే చాలా కాలం పట్టింది.",
@@ -3172,7 +3259,8 @@
      "search": "gold lotus temple ornament India",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 81
   },
   {
    "narration": "విజయనగర సామ్రాజ్యం నాణేలు... యూరప్ దేశాల నాణేలు కూడా దొరికాయి.",
@@ -3193,7 +3281,8 @@
       "label": "యూరప్ నాణెం"
      }
     }
-   }
+   },
+   "seed_beat": 82
   },
   {
    "narration": "ఇవన్నీ శతాబ్దాలుగా... దేవుడికి వచ్చిన కానుకలే అని చరిత్రకారులు చెబుతారు.",
@@ -3222,7 +3311,8 @@
      "search": "Travancore coin",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 83
   },
   {
    "narration": "మిగతా గదులు సి, డి, ఇ, ఎఫ్... పూజలకు, ఉత్సవాలకు తరచూ తెరిచేవే.",
@@ -3258,7 +3348,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 84
   },
   {
    "narration": "రాజ కుటుంబం కోర్టుకు ఇచ్చిన అఫిడవిట్‌లో ఒకటే మాట... ఇవన్నీ దేవుడివే.",
@@ -3281,7 +3372,8 @@
       "belong to the Presiding Deity of Shree Padmanabhaswamy Temple"
      ]
     }
-   }
+   },
+   "seed_beat": 85
   },
   {
    "narration": "మరి విలువ ఎంత? వార్తా పత్రికలు అంచనాలు వేయడం మొదలుపెట్టాయి.",
@@ -3306,7 +3398,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 86
   },
   {
    "narration": "ముందు తొంభై వేల కోట్లు అన్నారు. కొన్ని రోజుల్లోనే లక్ష కోట్ల రూపాయలు!",
@@ -3335,7 +3428,8 @@
     }
    ],
    "callout": "₹1 లక్ష కోట్లు",
-   "callout_sub": "మీడియా అంచనా, 2011"
+   "callout_sub": "మీడియా అంచనా, 2011",
+   "seed_beat": 87
   },
   {
    "narration": "కొందరు ట్వెంటీ టూ బిలియన్ డాలర్లు అన్నారు. ఇంకొందరు... ఒక ట్రిలియన్ డాలర్లు అని కూడా!",
@@ -3359,7 +3453,8 @@
     }
    },
    "callout": "$22 బిలియన్?",
-   "callout_sub": "అంచనాలు మాత్రమే"
+   "callout_sub": "అంచనాలు మాత్రమే",
+   "seed_beat": 88
   },
   {
    "narration": "కానీ ఒక్క నిజం గుర్తుంచుకోండి. ఇవన్నీ ఊహాగానాలే... ఎవరూ అధికారికంగా విలువ కట్టలేదు.",
@@ -3390,7 +3485,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 89
   },
   {
    "narration": "సుప్రీం కోర్టు కూడా... లెక్క చూడండి, అమ్మడానికి కాదు అని చెప్పింది.",
@@ -3419,7 +3515,8 @@
      "search": "gold coins hoard museum India",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 90
   },
   {
    "narration": "గుడి చుట్టూ కమాండోలు. గేట్ల దగ్గర ఇరవై నాలుగు గంటల కాపలా.",
@@ -3448,7 +3545,8 @@
      "search": "Padmanabhaswamy temple police security",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 91
   },
   {
    "narration": "తర్వాత ఐదు అంచెల భద్రత వచ్చింది. యాభైకి పైగా కెమెరాలు, మెటల్ డిటెక్టర్లు.",
@@ -3473,7 +3571,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 92
   },
   {
    "narration": "నేషనల్ మ్యూజియం డైరెక్టర్ నేతృత్వంలో... ఒక నిపుణుల కమిటీ వచ్చింది.",
@@ -3498,7 +3597,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 93
   },
   {
    "narration": "ప్రతి వస్తువును మూడు రకాలుగా విడదీయాలి. చారిత్రక విలువ, పూజకు అవసరం, కేవలం డబ్బు విలువ.",
@@ -3529,7 +3629,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 94
   },
   {
    "narration": "వాళ్ళ పనుల్లో ఒకటి... బి గదిని ఇప్పుడు తెరవాలా వద్దా? అని సలహా చెప్పడం.",
@@ -3551,7 +3652,8 @@
       "whether it is necessary to open Kallara 'B' at this stage"
      ]
     }
-   }
+   },
+   "seed_beat": 95
   },
   {
    "narration": "ఐదు గదులు తెరిచారు. మరి బి గది దగ్గర... ఏం జరిగింది?",
@@ -3577,7 +3679,8 @@
      "motion": "zoom_in",
      "label": "5 + 1"
     }
-   ]
+   ],
+   "seed_beat": 96
   },
   {
    "narration": "బి గది... గర్భగుడికి చాలా దగ్గరగా, ఏ గది పక్కనే ఉంది.",
@@ -3600,7 +3703,8 @@
       "Kallara 'A' adjoined by Kallara 'B'"
      ]
     }
-   }
+   },
+   "seed_beat": 97
   },
   {
    "narration": "బృందం దాన్ని తెరవడానికి ప్రయత్నించింది. కానీ లోపలి తలుపు లివర్... జామ్ అయిపోయింది.",
@@ -3634,7 +3738,8 @@
      },
      "clip_from": "text"
     }
-   ]
+   ],
+   "seed_beat": 98
   },
   {
    "narration": "ఏ తాళం చెవికీ ఆ ఇనుప తలుపు తెరుచుకోలేదని... అప్పటి వార్తలు చెప్పాయి.",
@@ -3659,7 +3764,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 99
   },
   {
    "narration": "రాజ కుటుంబం అఫిడవిట్ ఏం చెప్పింది? తలుపు మీద ఉన్న సర్ప చిహ్నం...",
@@ -3690,7 +3796,8 @@
      "search": "naga stone carving Kerala",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 100
   },
   {
    "narration": "ఆ గది తెరవడం శుభం కాదని సూచిస్తోందట. తెరిస్తే దేవుడి ఆగ్రహం వస్తుందని... భక్తుల నమ్మకం.",
@@ -3715,7 +3822,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 101
   },
   {
    "narration": "ముందు దేవప్రశ్నం అనే జ్యోతిష ఆచారం చేయాలని... వాళ్ళు కోరారు.",
@@ -3744,7 +3852,8 @@
      "search": "Kerala astrology cowrie shells",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 102
   },
   {
    "narration": "ఆ గది గర్భగుడికి దగ్గర కాబట్టి... తెరిస్తే కట్టడానికీ ప్రమాదమని కూడా వాళ్ళు అంటారు.",
@@ -3769,7 +3878,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 103
   },
   {
    "narration": "ఆ తర్వాత ట్వెంటీ ఎలెవెన్ జులైలో... ఒక షాకింగ్ వార్త వచ్చింది.",
@@ -3794,7 +3904,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 104
   },
   {
    "narration": "కేసు వేసిన సుందరరాజన్... సెవెంటీ ఏళ్ళ వయసులో జ్వరంతో చనిపోయారు.",
@@ -3819,7 +3930,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 105
   },
   {
    "narration": "అది దేవుడి ఆగ్రహమే అని నమ్మారు చాలామంది. కానీ కుటుంబం మాత్రం... అనారోగ్యమే అంది.",
@@ -3845,7 +3957,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 106
   },
   {
    "narration": "ఇంకో కథ కూడా చెబుతారు. ఆ తలుపు తెరిస్తే... పాముల గుంపు బయటకు వస్తుందని!",
@@ -3870,7 +3983,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 107
   },
   {
    "narration": "నరసింహుడే ఆ గదికి కాపలా అని కూడా... అక్కడి వాళ్ళు నమ్ముతారు.",
@@ -3899,7 +4013,8 @@
      "search": "Narasimha stone sculpture Kerala",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 108
   },
   {
    "narration": "అసలు బి గదిలో... రాజులు కష్టకాలం కోసం దాచిన రిజర్వ్ సంపద ఉందని ఇంకో నమ్మకం.",
@@ -3926,7 +4041,8 @@
      "label": "SECRET TREASURE?",
      "label_te": "రహస్య నిధి?"
     }
-   ]
+   ],
+   "seed_beat": 109
   },
   {
    "narration": "కానీ ఇక్కడే అసలు ట్విస్ట్... ఒక ఆడిట్ రిపోర్టు వచ్చింది.",
@@ -3951,7 +4067,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 110
   },
   {
    "narration": "కోర్టు నియమించిన మాజీ సి ఏ జి వినోద్ రాయ్... గుడి లెక్కలు ఆడిట్ చేశారు.",
@@ -3976,7 +4093,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 111
   },
   {
    "narration": "ట్వెంటీ ఫోర్టీన్‌లో కోర్టు ఒక కొత్త కమిటీ, ప్రత్యేక ఆడిట్ ఆదేశించింది. అమికస్ క్యూరీ గోపాల్ సుబ్రమణియం సలహాతో.",
@@ -4001,7 +4119,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 112
   },
   {
    "narration": "ఆ రిపోర్టు ప్రకారం... బి గదిని నైన్టీన్ నైన్టీలో, టూ థౌజండ్ టూలో తెరిచారట!",
@@ -4027,7 +4146,8 @@
     }
    },
    "callout": "1990, 2002?",
-   "callout_sub": "ఆడిట్ వాదన"
+   "callout_sub": "ఆడిట్ వాదన",
+   "seed_beat": 113
   },
   {
    "narration": "కనీసం ఏడు సార్లు అని కొన్ని పత్రికలు రాశాయి. దీన్ని ఎవరూ పూర్తిగా నిరూపించలేదు.",
@@ -4052,7 +4172,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 114
   },
   {
    "narration": "అంటే నిజంగా తెరిచారా? తెరిస్తే... ఆ శాపం ఎటు పోయింది?",
@@ -4079,7 +4200,8 @@
      "label": "A CURSE?",
      "label_te": "శాపమా?"
     }
-   ]
+   ],
+   "seed_beat": 115
   },
   {
    "narration": "గుర్తుందా? వందేళ్ళ క్రితమే... కాగడాలతో, కరెంటు లైట్లతో ఈ గదుల్లోకి మనుషులు దిగారు.",
@@ -4100,7 +4222,8 @@
       "label": "కరెంటు లైట్లు"
      }
     }
-   }
+   },
+   "seed_beat": 116
   },
   {
    "narration": "ట్వెంటీ ట్వెంటీ జులై థర్టీన్. సుప్రీం కోర్టు తుది తీర్పు ఇచ్చింది.",
@@ -4127,7 +4250,8 @@
     }
    ],
    "callout": "13 జులై 2020",
-   "callout_sub": "తుది తీర్పు"
+   "callout_sub": "తుది తీర్పు",
+   "seed_beat": 117
   },
   {
    "narration": "హైకోర్టు తీర్పును పక్కన పెట్టి... గుడి నిర్వహణలో రాజ కుటుంబం హక్కులను కోర్టు సమర్థించింది.",
@@ -4156,7 +4280,8 @@
      "search": "Padmanabhaswamy temple procession Arattu",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 118
   },
   {
    "narration": "మరి బి గది సంగతి? ఆ నిర్ణయం... గుడి కమిటీలకే వదిలేసింది.",
@@ -4179,7 +4304,8 @@
       "leave this issue to the best judgement and discretion of the Committees"
      ]
     }
-   }
+   },
+   "seed_beat": 119
   },
   {
    "narration": "బి గది లెక్కలు ఇంకా తయారు కాలేదని... కోర్టు రికార్డుల్లోనే ఉంది.",
@@ -4204,7 +4330,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 120
   },
   {
    "narration": "ఈ రోజుకీ... ఆ రెండు పాముల ఇనుప తలుపు మూసే ఉంది.",
@@ -4235,7 +4362,8 @@
      "search": "Padmanabhaswamy temple entrance",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 121
   },
   {
    "narration": "ఎవరి కోసం ఈ సంపద? రాజులదా, ప్రభుత్వానిదా, ప్రజలదా? కోర్టుల్లో పదేళ్ళ పోరాటం నడిచింది.",
@@ -4260,7 +4388,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 122
   },
   {
    "narration": "మరి మనకు ఏం తెలుసు? ఏం తెలియదు? ఒకసారి చూద్దాం.",
@@ -4289,7 +4418,8 @@
      "search": "Padma Theertham Thiruvananthapuram",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 123
   },
   {
    "narration": "ఈ కథలో అసలు నిధి బంగారం మాత్రమే కాదు. ఆ ఇరవై లక్షల తాళపత్రాల్లో... ఆరు వందల ఏళ్ళ చరిత్ర ఉంది.",
@@ -4314,7 +4444,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 124
   },
   {
    "narration": "తెలిసింది: తెరిచిన ఐదు గదుల్లో... శతాబ్దాల కానుకలతో అపారమైన సంపద ఉంది.",
@@ -4345,7 +4476,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 125
   },
   {
    "narration": "తెలియనిది: బి గదిలో ఏముందో. ఆ సంపద అసలు విలువ ఎంతో. గతంలో తెరిచారో లేదో.",
@@ -4376,7 +4508,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 126
   },
   {
    "narration": "నాగుపాముల శాపం నిజమా, లేక తరతరాల భయమా... అది మీరే నిర్ణయించుకోండి.",
@@ -4401,7 +4534,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 127
   },
   {
    "narration": "మీరైతే ఏం చేస్తారు? ఆ తలుపు తెరవాలా, మూసే ఉంచాలా? కామెంట్‌లో చెప్పండి.",
@@ -4426,7 +4560,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 128
   },
   {
    "narration": "కానీ ఒక్కటి మాత్రం నిజం. ఒక రాజు తన రాజ్యాన్నే దేవుడికి ఇచ్చేశాడు.",
@@ -4451,7 +4586,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 129
   },
   {
    "narration": "ఆ తర్వాత వందల ఏళ్ళు... ఆ సంపదను ఎవరూ పూర్తిగా ఖాళీ చేయలేదు.",
@@ -4476,7 +4612,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 130
   },
   {
    "narration": "ఆ తలుపు ఎప్పుడైనా తెరుచుకుంటే... ఈ కథకు చివరి అధ్యాయం రాస్తాం.",
@@ -4513,7 +4650,8 @@
      "hero": true,
      "label_te": "తెరుచుకుంటుందా?"
     }
-   ]
+   ],
+   "seed_beat": 131
   },
   {
    "narration": "ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం... సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -4542,7 +4680,8 @@
      "search": "Padmanabhaswamy temple night lamps",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 132
   }
  ],
  "shorts": [
@@ -4557,13 +4696,13 @@
    "title": "రాజ్యాన్నే దేవుడికి ఇచ్చిన రాజు! | The king who gave his kingdom to God"
   },
   {
-   "from": 77,
-   "to": 84,
+   "from": 79,
+   "to": 86,
    "title": "ఆ గదుల్లో ఏం దొరికింది? | What was inside the five vaults"
   },
   {
-   "from": 100,
-   "to": 106,
+   "from": 102,
+   "to": 108,
    "title": "ఆ తలుపు ఎందుకు తెరవరు? | Why Vault B stays shut"
   }
  ],

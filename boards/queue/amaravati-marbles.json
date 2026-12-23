@@ -105,7 +105,7 @@
     2,
     3,
     4,
-    101
+    103
    ],
    "status": "fact",
    "sources": [
@@ -118,12 +118,12 @@
   {
    "claim": "Fergusson had first seen the slab at the sculptor Monti's place in Great Marlborough Street, had three casts made, two were destroyed in the December 1866 fire, and he later found the slab in the British Museum cellars.",
    "beats": [
-    102,
-    103,
     104,
     105,
     106,
-    107
+    107,
+    108,
+    109
    ],
    "status": "fact",
    "sources": [
@@ -137,10 +137,10 @@
    "claim": "About 120 Amaravati sculptures (Elliot's 79 less 2 lost, 37 from Robertson's Mound, 6 more) were shipped from Madras to London in 1859; Scroll/Howes count 121.",
    "beats": [
     5,
-    97,
-    98,
     99,
-    111
+    100,
+    101,
+    113
    ],
    "status": "fact",
    "sources": [
@@ -155,7 +155,7 @@
    "beats": [
     6,
     7,
-    142
+    144
    ],
    "status": "fact",
    "sources": [
@@ -314,7 +314,7 @@
     53,
     54,
     8,
-    136
+    138
    ],
    "status": "fact",
    "sources": [
@@ -396,11 +396,11 @@
    "claim": "In 1845 Walter Elliot, Commissioner of Guntur, dug near the west gate (first find: a fallen lion), collected 79 sculptures in a few months and sent them to Madras via Machilipatnam.",
    "beats": [
     78,
-    79,
-    80,
     81,
     82,
-    83
+    83,
+    84,
+    85
    ],
    "status": "fact",
    "sources": [
@@ -414,10 +414,10 @@
    "claim": "In Madras the slabs lay exposed on the green in front of the College for about fourteen years; two of the 79 were lost.",
    "beats": [
     9,
-    84,
-    85,
     86,
-    137
+    87,
+    88,
+    139
    ],
    "status": "fact",
    "sources": [
@@ -430,9 +430,9 @@
   {
    "claim": "In 1853 the Court of Directors enquired; in 1854 drawings were made to decide whether the marbles were worthy of transmission to England.",
    "beats": [
-    87,
-    88,
-    89
+    89,
+    90,
+    91
    ],
    "status": "fact",
    "sources": [
@@ -444,11 +444,11 @@
   {
    "claim": "Rev. William Taylor named them the 'Elliot Marbles' after the Elgin Marbles, read their Brahmi inscriptions as Greek letters and published a translation; Burgess called his transcriptions nonsensical.",
    "beats": [
-    90,
-    91,
     92,
     93,
-    94
+    94,
+    95,
+    96
    ],
    "status": "fact",
    "sources": [
@@ -461,8 +461,8 @@
   {
    "claim": "Linnaeus Tripe photographed the Amaravati sculptures in Madras in 1858; his prints are in The Met's collection.",
    "beats": [
-    95,
-    96
+    97,
+    98
    ],
    "status": "fact",
    "sources": [
@@ -475,13 +475,13 @@
   {
    "claim": "The sculptures reached London in April 1860 after the 1857 rebellion ended the East India Company; they lay a year at Beale's Wharf, then in the Fife House coach house under rubbish until Fergusson heard of them in January 1867.",
    "beats": [
-    100,
-    109,
-    110,
+    102,
+    111,
     112,
-    113,
     114,
-    115
+    115,
+    116,
+    117
    ],
    "status": "fact",
    "sources": [
@@ -494,10 +494,10 @@
   {
    "claim": "Fergusson had every piece photographed to one scale and used the photos to reconstruct the stupa; dust, polluted air and frost damaged the stones, and those on the outer wall were almost worn smooth.",
    "beats": [
-    116,
-    117,
     118,
-    119
+    119,
+    120,
+    121
    ],
    "status": "fact",
    "sources": [
@@ -509,11 +509,11 @@
   {
    "claim": "The sculptures moved to a Lambeth store in 1869 and South Kensington in 1875, reached the British Museum in 1880 and were set along its grand staircase; a dedicated gallery opened in 1992.",
    "beats": [
-    120,
-    121,
     122,
     123,
-    124
+    124,
+    125,
+    126
    ],
    "status": "fact",
    "sources": [
@@ -526,9 +526,9 @@
   {
    "claim": "Amaravati sculptures are today held mainly in the British Museum, the Government Museum Chennai (Egmore) and the Archaeological Museum at Amaravati.",
    "beats": [
-    125,
-    126,
-    127
+    127,
+    128,
+    129
    ],
    "status": "fact",
    "sources": [
@@ -541,12 +541,12 @@
   {
    "claim": "Early surveys had no standard method and often aimed at finding treasure; many relief scenes are still unidentified, and the fate of many pieces is unrecorded.",
    "beats": [
-    108,
-    139,
-    140,
+    110,
     141,
-    138,
-    135
+    142,
+    143,
+    140,
+    137
    ],
    "status": "fact",
    "sources": [
@@ -571,12 +571,12 @@
   {
    "claim": "In December 1881 James Burgess (ASI) found the stupa site turned into a large pit and chose 175 fine pieces for Madras; H. H. Cole, the new Curator of Ancient Monuments, objected that he had 'ransacked the place'; the sculptures went to the Madras Central Museum.",
    "beats": [
-    128,
-    129,
     130,
     131,
     132,
-    133
+    133,
+    134,
+    135
    ],
    "status": "fact",
    "sources": [
@@ -588,7 +588,7 @@
   {
    "claim": "In 1871 the Public Works Department destroyed an early stupa at Gudivada for its materials (road-making).",
    "beats": [
-    134
+    136
    ],
    "status": "fact",
    "sources": [
@@ -2800,6 +2800,89 @@
    ]
   },
   {
+   "narration": "ఒక చిన్న రిక్వెస్ట్. హిస్టరీ, స్పేస్, సైన్స్, మన గుడులు... ఈ నాలెడ్జ్ ఇంకా కావాలంటే, సబ్‌స్క్రైబ్ చేసుకోండి. మీ ఒక్క లైక్ మాకు ఎంతో ధైర్యం. మన ఫ్యామిలీలో మీరూ ఒకరు అవ్వండి.",
+   "narration_roman": "Oka chinna request. History, Space, Science, Mana gudulu... ee knowledge inkaa kaavaalante, subscribe chesukondi. Mee okka like maaku entho dhairyam. Mana family lo meeruu okaru avvandi.",
+   "chapter": 3,
+   "search": "Palm-leaf manuscript",
+   "visual_type": "ai_image",
+   "visual": "an Indian family on a sofa watching a glowing television, seen from behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "an Indian family of three generations sitting close together on a sofa, watching a glowing television",
+      "moment": "everyone leans in, absorbed in the story",
+      "people": "grandmother in a cotton saree, parents in simple home clothes, two children, all seen from behind",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "steel tumblers of tea, a shawl over the sofa, soft rim light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in",
+     "label": "JOIN OUR FAMILY"
+    },
+    {
+     "still": {
+      "subject": "a brass telescope, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "moment": "the lamp lights them one beside the other",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
+   "narration_roman": "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki.",
+   "chapter": 3,
+   "search": "Old books library",
+   "visual_type": "ai_image",
+   "visual": "hands typing on a phone, then a desk with books and research papers",
+   "shots": [
+    {
+     "still": {
+      "subject": "close view of two hands holding a phone and typing a message with both thumbs",
+      "moment": "someone shares a thought about the story",
+      "people": "an Indian adult's hands with a simple thread bracelet, face not visible",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "the phone screen is a plain soft glow, a tea glass on the table",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a stack of old books, research papers and an open notebook with a pen on a desk",
+      "moment": "the evidence behind the story lies ready to read",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "worn book spines without readable words, paper clips, a magnifying glass",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "ఎయిటీన్ ఫార్టీ ఫైవ్. గుంటూరు కమిషనర్ వాల్టర్ ఎలియట్ అమరావతి వచ్చాడు.",
    "narration_roman": "Eighteen forty five. Guntur Commissioner Walter Elliot Amaraavathi vachchaadu.",
    "chapter": 4,
@@ -2823,7 +2906,8 @@
      "motion": "zoom_in",
      "label": "1845"
     }
-   ]
+   ],
+   "seed_beat": 79
   },
   {
    "narration": "మెకంజీ రిపోర్ట్ చదివి వచ్చాడు. కానీ నేల మీద ఒక్క రాయి కూడా కనిపించలేదు.",
@@ -2849,7 +2933,8 @@
      "motion": "zoom_in",
      "cue": "నేల"
     }
-   ]
+   ],
+   "seed_beat": 80
   },
   {
    "narration": "పశ్చిమ గేటు దగ్గర ఊరికే తవ్వడం మొదలుపెట్టాడు. మొదట దొరికింది... ఒక రాతి సింహం!",
@@ -2879,7 +2964,8 @@
      "search": "Amaravati lion sculpture",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 81
   },
   {
    "narration": "కొన్ని నెలల్లోనే, డెబ్బై తొమ్మిది శిల్పాలు తవ్వి మద్రాస్‌కి పంపేశాడు.",
@@ -2912,7 +2998,8 @@
     }
    ],
    "callout": "79",
-   "callout_sub": "ఎలియట్ తవ్విన శిల్పాలు"
+   "callout_sub": "ఎలియట్ తవ్విన శిల్పాలు",
+   "seed_beat": 82
   },
   {
    "narration": "మచిలీపట్నం రేవు నుంచి, ఆ రాళ్ళు మద్రాస్ చేరాయి.",
@@ -2989,7 +3076,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 83
   },
   {
    "narration": "మద్రాస్‌లో వాటిని కాలేజీ ముందు, పచ్చిక మీద పడేశారు.",
@@ -3018,7 +3106,8 @@
      "search": "Government Museum Chennai",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 84
   },
   {
    "narration": "ఎండకు ఎండాయి, వానకు తడిశాయి. ఒకటి రెండు కాదు, పద్నాలుగేళ్ళు!",
@@ -3059,7 +3148,8 @@
     }
    ],
    "callout": "14 ఏళ్ళు",
-   "callout_sub": "ఎండలో, వానలో"
+   "callout_sub": "ఎండలో, వానలో",
+   "seed_beat": 85
   },
   {
    "narration": "ఎవరూ పట్టించుకోలేదు. ఈలోగా రెండు శిల్పాలు ఏకంగా మాయమైపోయాయి.",
@@ -3086,7 +3176,8 @@
      "label": "MISSING",
      "label_te": "మాయం"
     }
-   ]
+   ],
+   "seed_beat": 86
   },
   {
    "narration": "ఎయిటీన్ ఫిఫ్టీ త్రీలో, లండన్‌లోని కంపెనీ డైరెక్టర్లు వీటి గురించి ఆరా తీశారు.",
@@ -3111,7 +3202,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 87
   },
   {
    "narration": "ఇవి ఇంగ్లాండ్‌కి పంపేంత విలువైనవా కాదా అని తేల్చడానికి, బొమ్మలు గీయించారు.",
@@ -3140,7 +3232,8 @@
      "search": "Elliot Marbles",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 88
   },
   {
    "narration": "ఆ రికార్డ్‌లో రాసిన మాట, అక్షరాలా ఇదే.",
@@ -3162,7 +3255,8 @@
       "whether the marbles are worthy of transmission to England or not"
      ]
     }
-   }
+   },
+   "seed_beat": 89
   },
   {
    "narration": "ఇక్కడ ఇంకో కామెడీ జరిగింది. విలియం టేలర్ అనే రెవరెండ్, వీటికి లిస్ట్ రాశాడు.",
@@ -3187,7 +3281,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 90
   },
   {
    "narration": "గ్రీస్ ఎల్జిన్ మార్బుల్స్ లాగే, వీటికి ఎలియట్ మార్బుల్స్ అని పేరు పెట్టాడు.",
@@ -3208,7 +3303,8 @@
       "label": "ELLIOT"
      }
     }
-   }
+   },
+   "seed_beat": 91
   },
   {
    "narration": "రాళ్ళ మీద ఉన్న బ్రాహ్మీ అక్షరాలను, గ్రీకు అక్షరాలు అనుకున్నాడు.",
@@ -3235,7 +3331,8 @@
      "label": "BRAHMI ≠ GREEK",
      "label_te": "బ్రాహ్మీ లిపి"
     }
-   ]
+   ],
+   "seed_beat": 92
   },
   {
    "narration": "పైగా వాటికి ఒక సొంత అనువాదం రాసి, పబ్లిష్ కూడా చేశాడు!",
@@ -3260,7 +3357,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 93
   },
   {
    "narration": "బర్జెస్ తర్వాత ఆ అనువాదాన్ని, సింపుల్‌గా అర్థం లేనిదని తేల్చి చెప్పాడు.",
@@ -3285,7 +3383,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 94
   },
   {
    "narration": "ఎయిటీన్ ఫిఫ్టీ ఎయిట్‌లో, లినియస్ ట్రైప్ అనే ఫోటోగ్రాఫర్ వీటిని ఫోటోలు తీశాడు.",
@@ -3315,7 +3414,8 @@
      "search": "Linnaeus Tripe",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 95
   },
   {
    "narration": "ఆ పాత ఫోటోలు ఇప్పటికీ, న్యూయార్క్‌లోని మెట్ మ్యూజియం కలెక్షన్‌లో ఉన్నాయి.",
@@ -3329,7 +3429,8 @@
      "search": "Linnaeus Tripe Central Museum Madras",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 96
   },
   {
    "narration": "ఫైనల్‌గా లెక్క తేలింది. మొత్తం నూట ఇరవై శిల్పాలు.",
@@ -3367,7 +3468,8 @@
     }
    },
    "callout": "120",
-   "callout_sub": "శిల్పాలు"
+   "callout_sub": "శిల్పాలు",
+   "seed_beat": 97
   },
   {
    "narration": "ఎయిటీన్ ఫిఫ్టీ నైన్‌లో, ఆ నూట ఇరవై రాళ్ళు ఓడ ఎక్కాయి... లండన్‌కి.",
@@ -3408,7 +3510,8 @@
      "search": "sailing ship sea",
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 98
   },
   {
    "narration": "మన ఆంధ్రా శిల్పాలు, ఇంగ్లాండ్ ప్రయాణం మొదలుపెట్టాయి.",
@@ -3433,7 +3536,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 99
   },
   {
    "narration": "కానీ లండన్‌లో వాటి కోసం ఎదురుచూసింది, ఇంకో పెద్ద అవమానం.",
@@ -3458,7 +3562,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 100
   },
   {
    "narration": "ఇప్పుడు మొదట్లో చెప్పిన బార్బర్ కథకి వద్దాం. అసలు ట్విస్ట్ ఇక్కడే ఉంది.",
@@ -3483,7 +3588,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 101
   },
   {
    "narration": "ఫెర్గూసన్ ఆ రాయిని అంతకుముందే, అదే వీధిలో మాంటీ అనే శిల్పి ఇంట్లో చూశాడు.",
@@ -3506,7 +3612,8 @@
       "Monti the sculptor one day asked me to come to his place in Great Marlborough Street"
      ]
     }
-   }
+   },
+   "seed_beat": 102
   },
   {
    "narration": "ఎంత నచ్చిందంటే, దానికి మూడు అచ్చులు పోయించాడు.",
@@ -3533,7 +3640,8 @@
      "label": "3 CASTS",
      "label_te": "మూడు అచ్చులు"
     }
-   ]
+   ],
+   "seed_beat": 103
   },
   {
    "narration": "రెండు అచ్చులు ఒక అగ్నిప్రమాదంలో బూడిదైపోయాయి. అసలు రాయి ఏమైందో తెలీలేదు.",
@@ -3558,7 +3666,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 104
   },
   {
    "narration": "ఏళ్ళ తర్వాత బ్రిటిష్ మ్యూజియం ఆఫీసర్ అన్నాడు, మా సెల్లార్‌లో ఒక పలక ఉంది.",
@@ -3583,7 +3692,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 105
   },
   {
    "narration": "వెళ్ళి చూస్తే... అదే రాయి! బార్బర్ పెరట్లో దొరికిన అదే అమరావతి శిల్పం.",
@@ -3621,7 +3731,8 @@
      "clip_from": "still",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 106
   },
   {
    "narration": "శిల్పి ఇల్లు, బార్బర్ పెరడు, మ్యూజియం సెల్లార్. ఒక్క రాయికి ఎన్ని మలుపులో!",
@@ -3646,7 +3757,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 107
   },
   {
    "narration": "ఇది ఒక్క రాయి కథ మాత్రమే. మిగతా ముక్కలు ఏ దారుల్లో వెళ్ళాయో, రికార్డులే లేవు.",
@@ -3671,7 +3783,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 108
   },
   {
    "narration": "అదే ఎయిటీన్ సిక్స్టీ ఏప్రిల్‌లో, మద్రాస్ ఓడ కూడా లండన్ చేరింది.",
@@ -3727,7 +3840,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 109
   },
   {
    "narration": "కానీ టైమింగ్ అస్సలు బాలేదు. తిరుగుబాటు తర్వాత ఈస్ట్ ఇండియా కంపెనీయే రద్దయిపోయింది.",
@@ -3752,7 +3866,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 110
   },
   {
    "narration": "కంపెనీ మ్యూజియం మూతపడింది. నూట ఇరవై రాళ్ళు పెట్టడానికి చోటే లేదు.",
@@ -3777,7 +3892,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 111
   },
   {
    "narration": "ఏడాది పాటు, థేమ్స్ ఒడ్డున బీల్స్ వార్ఫ్ అనే రేవు గోడౌన్‌లో పడి ఉన్నాయి.",
@@ -3807,7 +3923,8 @@
      "search": "Thames river London",
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 112
   },
   {
    "narration": "తర్వాత ఫైఫ్ హౌస్ అనే బిల్డింగ్ వెనక, గుర్రపు బండ్ల షెడ్డులోకి తోసేశారు.",
@@ -3833,7 +3950,8 @@
      "motion": "zoom_in",
      "label": "FIFE HOUSE"
     }
-   ]
+   ],
+   "seed_beat": 113
   },
   {
    "narration": "అక్కడ రకరకాల చెత్త కింద, ఏళ్ళ తరబడి ఎవరికీ కనిపించకుండా పడి ఉన్నాయి.",
@@ -3867,7 +3985,8 @@
      },
      "clip_from": "still"
     }
-   ]
+   ],
+   "seed_beat": 114
   },
   {
    "narration": "ఎయిటీన్ సిక్స్టీ సెవెన్ జనవరిలో, ఫెర్గూసన్‌కి అనుకోకుండా వీటి సంగతి తెలిసింది.",
@@ -3889,7 +4008,8 @@
       "buried under rubbish of all sorts"
      ]
     }
-   }
+   },
+   "seed_beat": 115
   },
   {
    "narration": "అన్నిటినీ బయటికి తీయించి, ఒక్కొక్కటీ ఒకే స్కేల్‌లో ఫోటో తీయించాడు.",
@@ -3914,7 +4034,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 116
   },
   {
    "narration": "ఆ ఫోటోలను జిగ్సా పజిల్‌లా కలిపి, స్తూపం ఎలా ఉండేదో గీశాడు.",
@@ -3944,7 +4065,8 @@
      "search": "Fergusson Tree and Serpent Worship Amaravati plate",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 117
   },
   {
    "narration": "కానీ అప్పటికే లండన్ పొగ, దుమ్ము, మంచు కలిసి రాళ్ళను దెబ్బతీశాయి.",
@@ -3969,7 +4091,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 118
   },
   {
    "narration": "బయట గోడకు పెట్టిన కొన్ని రాళ్ళ మీద, బొమ్మలు దాదాపు చెరిగిపోయాయి.",
@@ -3994,7 +4117,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 119
   },
   {
    "narration": "ఇది ఇక్కడితో ఆగలేదు. ఎయిటీన్ సిక్స్టీ నైన్‌లో మళ్ళీ లాంబెత్‌లోని ఒక స్టోర్‌కి.",
@@ -4019,7 +4143,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 120
   },
   {
    "narration": "తర్వాత సౌత్ కెన్సింగ్టన్. ఇరవై ఏళ్ళలో ఎన్ని చోట్లు మారాయో లెక్కే లేదు.",
@@ -4138,7 +4263,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 121
   },
   {
    "narration": "ఎయిటీన్ ఎయిటీలో ఫైనల్‌గా, బ్రిటిష్ మ్యూజియం వాటికి శాశ్వత ఇల్లయింది.",
@@ -4152,7 +4278,8 @@
      "search": "British Museum building",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 122
   },
   {
    "narration": "మ్యూజియం పెద్ద మెట్ల గోడల వెంట, వాటిని వరుసగా అమర్చారు.",
@@ -4181,7 +4308,8 @@
      "search": "British Museum Amaravati",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 123
   },
   {
    "narration": "నైంటీన్ నైంటీ టూలో, వాటి కోసమే ఒక స్పెషల్ గ్యాలరీ తెరిచారు.",
@@ -4211,7 +4339,8 @@
      "search": "Amaravati Gallery British Museum",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 124
   },
   {
    "narration": "ఇప్పుడు మన అమరావతి శిల్పాలు ఎక్కడెక్కడ ఉన్నాయి? మూడు ముఖ్యమైన చోట్ల.",
@@ -4236,7 +4365,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 125
   },
   {
    "narration": "ఒకటి లండన్ బ్రిటిష్ మ్యూజియం, రెండు చెన్నై ఎగ్మోర్ మ్యూజియం, మూడు అమరావతి మ్యూజియం.",
@@ -4267,7 +4397,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 126
   },
   {
    "narration": "ఎలియట్ తవ్విన రాళ్ళలో చాలావి, ఇప్పటికీ చెన్నై మ్యూజియంలోనే ఉన్నాయి.",
@@ -4285,7 +4416,8 @@
      "search": "Amaravati sculpture Chennai museum",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 127
   },
   {
    "narration": "చెన్నైకి రాళ్ళు వెళ్ళడం కూడా, ఒక పెద్ద గొడవతోనే జరిగింది.",
@@ -4310,7 +4442,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 128
   },
   {
    "narration": "ఎయిటీన్ ఎయిటీ వన్ డిసెంబర్‌లో, ఆర్కియాలజికల్ సర్వే తరఫున జేమ్స్ బర్జెస్ అమరావతి వచ్చాడు.",
@@ -4340,7 +4473,8 @@
      "search": "Amaravati stupa site",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 129
   },
   {
    "narration": "చూస్తే స్తూపం ఉన్న చోట, ఒక పెద్ద గొయ్యి మాత్రమే మిగిలింది.",
@@ -4354,7 +4488,8 @@
      "search": "Amaravati stupa excavation 1880",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 130
   },
   {
    "narration": "అక్కడి నుంచి నూట డెబ్బై ఐదు మంచి శిల్పాలు ఏరి, మద్రాస్ పంపాలనుకున్నాడు.",
@@ -4386,7 +4521,8 @@
     }
    ],
    "callout": "175",
-   "callout_sub": "మద్రాస్‌కి ఎంచిన శిల్పాలు"
+   "callout_sub": "మద్రాస్‌కి ఎంచిన శిల్పాలు",
+   "seed_beat": 131
   },
   {
    "narration": "కానీ కొత్త క్యూరేటర్ కోల్ అడ్డుపడ్డాడు. బర్జెస్ సైట్‌ని దోచేశాడని రాశాడు.",
@@ -4409,7 +4545,8 @@
       "saying he had ‘ransacked the place’"
      ]
     }
-   }
+   },
+   "seed_beat": 132
   },
   {
    "narration": "రెండు ప్రభుత్వ ఆఫీసుల మధ్య పొలిటికల్ గొడవ. ఫైనల్‌గా రాళ్ళు మద్రాస్ మ్యూజియంకే వెళ్ళాయి.",
@@ -4423,7 +4560,8 @@
      "search": "Government Museum Chennai Amaravati gallery",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 133
   },
   {
    "narration": "అదే కాలంలో గుడివాడలోని ఒక పాత స్తూపాన్ని, రోడ్ల కోసం ప్రభుత్వ శాఖే కూల్చేసింది.",
@@ -4448,7 +4586,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 134
   },
   {
    "narration": "ఇప్పుడు అసలు ప్రశ్న. ఈ రాళ్ళను ఎవరు కాపాడారు, ఎవరు నాశనం చేశారు?",
@@ -4473,7 +4612,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 135
   },
   {
    "narration": "ఇటుకల కోసం తవ్విన జమీందారు ఒకవైపు, సున్నం కోసం కాల్చిన జనం ఇంకోవైపు.",
@@ -4499,7 +4639,8 @@
      "motion": "zoom_in",
      "cue": "సున్నం"
     }
-   ]
+   ],
+   "seed_beat": 136
   },
   {
    "narration": "ఎండలో వదిలేసిన మద్రాస్ ఆఫీసర్లు, చెత్తలో పడేసిన లండన్ ఆఫీసర్లు.",
@@ -4535,7 +4676,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 137
   },
   {
    "narration": "ఒక్క మాటలో చెప్పాలంటే, ఇవి ఈరోజు మిగిలి ఉండటమే ఒక అద్భుతం.",
@@ -4550,7 +4692,8 @@
      "search": "Amaravati sculpture British Museum relief",
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 138
   },
   {
    "narration": "ఆ రోజుల్లో తవ్వకాలకు ఒక పద్ధతి లేదు. చాలామందికి కావాల్సింది నిధులే.",
@@ -4579,7 +4722,8 @@
      "search": "Amaravati excavation",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 139
   },
   {
    "narration": "ఇప్పటికీ చాలా పలకల మీద ఉన్న దృశ్యాలు ఏ కథవో, ఎవరూ గుర్తుపట్టలేకపోయారు.",
@@ -4609,7 +4753,8 @@
      "motion": "zoom_in",
      "cue": "గుర్తుపట్టలేకపోయారు"
     }
-   ]
+   ],
+   "seed_beat": 140
   },
   {
    "narration": "తెలియని దారులు, తెలియని దృశ్యాలు. ఈ రాళ్ళు చెప్పని కథలు ఇంకా చాలా ఉన్నాయి.",
@@ -4624,7 +4769,8 @@
      "search": "Buddha statue Amaravati",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 141
   },
   {
    "narration": "అమరావతి మళ్ళీ రాజధానిగా పెరుగుతోంది. దాని పాత కళ మాత్రం సముద్రాలకు అవతల ఉంది.",
@@ -4659,7 +4805,8 @@
      "clip_from": "text",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 142
   },
   {
    "narration": "ఆ శిల్పాలు ఎప్పటికైనా అమరావతికి తిరిగి రావాలా? కామెంట్‌లో మీ మాట చెప్పండి.",
@@ -4688,7 +4835,8 @@
      "search": "Amaravati sculpture British Museum",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 143
   },
   {
    "narration": "ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -4703,13 +4851,14 @@
      "search": "Krishna river sunset",
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 144
   }
  ],
  "shorts": [
   {
-   "from": 101,
-   "to": 107,
+   "from": 103,
+   "to": 109,
    "title": "బార్బర్ పెరట్లో మన అమరావతి శిల్పం! | The Barber's Slab"
   },
   {
@@ -4718,13 +4867,13 @@
    "title": "నిధి కోసం స్తూపం తవ్వేశాడు! | The Raja's Treasure Hunt"
   },
   {
-   "from": 79,
-   "to": 86,
+   "from": 81,
+   "to": 88,
    "title": "పద్నాలుగేళ్ళు ఎండలో, వానలో! | The Elliot Marbles"
   },
   {
-   "from": 109,
-   "to": 115,
+   "from": 111,
+   "to": 117,
    "title": "లండన్‌లో చెత్త కింద మన శిల్పాలు! | Under the Rubbish"
   }
  ],

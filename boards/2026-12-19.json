@@ -256,7 +256,7 @@
    "beats": [
     51,
     52,
-    89
+    91
    ],
    "status": "fact",
    "sources": [
@@ -339,11 +339,11 @@
   {
    "claim": "Group A dates to the 7th-10th centuries CE (about 1,100-1,400 years ago); Group B and C to the 17th-20th centuries (100-400 years ago).",
    "beats": [
-    79,
-    80,
     81,
+    82,
     83,
-    84
+    85,
+    86
    ],
    "status": "fact",
    "sources": [
@@ -357,13 +357,13 @@
   {
    "claim": "The two main groups are about 1,000 years apart, so the skeletons come from at least two separate events.",
    "beats": [
-    75,
-    78,
-    85,
-    86,
+    77,
+    80,
     87,
-    90,
-    95
+    88,
+    89,
+    92,
+    97
    ],
    "status": "fact",
    "sources": [
@@ -376,16 +376,16 @@
   {
    "claim": "Radiocarbon dating was done at the Penn State lab; the lab scientist only had code numbers, and the first results surprised Reich, who asked for a re-check that found nothing wrong.",
    "beats": [
-    68,
-    69,
     70,
     71,
     72,
     73,
     74,
+    75,
     76,
-    77,
-    88
+    78,
+    79,
+    90
    ],
    "status": "fact",
    "sources": [
@@ -397,7 +397,7 @@
   {
    "claim": "Even within Group A, some individuals' 95% date ranges do not overlap (675-769 CE vs 894-985 CE).",
    "beats": [
-    89
+    91
    ],
    "status": "fact",
    "sources": [
@@ -409,9 +409,9 @@
   {
    "claim": "An osteological report found three individuals with unhealed compression fractures and suggested a hailstorm; some skulls show unhealed fractures.",
    "beats": [
-    91,
-    92,
-    93
+    93,
+    94,
+    95
    ],
    "status": "fact",
    "sources": [
@@ -423,10 +423,10 @@
   {
    "claim": "The authors view a mass death during a pilgrimage as a plausible explanation for at least some Group A individuals; nearby inscriptions of the 8th-10th centuries suggest an early pilgrimage.",
    "beats": [
-    94,
     96,
-    97,
-    98
+    98,
+    99,
+    100
    ],
    "status": "fact",
    "sources": [
@@ -438,15 +438,15 @@
   {
    "claim": "Diet isotopes: Group A varied (C3 and C4, millet); Group B ate C3 crops like wheat, barley and rice with very little millet; the difference is significant (p = 0.00022); femur collagen reflects the last 10-20 years of life.",
    "beats": [
-    82,
-    100,
-    101,
+    84,
     102,
     103,
     104,
     105,
     106,
-    115
+    107,
+    108,
+    117
    ],
    "status": "fact",
    "sources": [
@@ -459,8 +459,8 @@
   {
    "claim": "Group B is consistent with forming a clade only with present-day Crete, but this does not mean they came from Crete itself.",
    "beats": [
-    107,
-    108
+    109,
+    110
    ],
    "status": "fact",
    "sources": [
@@ -473,11 +473,11 @@
   {
    "claim": "The authors considered Indo-Greek descendants of Alexander but judged it unlikely; they suggest unrelated men and women born in the eastern Mediterranean under Ottoman control, perhaps living inland.",
    "beats": [
-    109,
-    110,
-    113,
-    114,
-    115
+    111,
+    112,
+    115,
+    116,
+    117
    ],
    "status": "disputed",
    "sources": [
@@ -490,11 +490,11 @@
   {
    "claim": "Heidelberg anthropologist William Sax says a pilgrimage explanation for the Mediterranean group 'wouldn't make any sense'; pilgrims give the lake little attention.",
    "beats": [
-    111,
-    112,
-    117,
-    118,
-    119
+    113,
+    114,
+    119,
+    120,
+    121
    ],
    "status": "fact",
    "sources": [
@@ -507,8 +507,6 @@
    "claim": "Researchers do not know why the Mediterranean group was at the lake or how they died; archival research on foreign travellers is suggested.",
    "beats": [
     67,
-    120,
-    121,
     122,
     123,
     124,
@@ -517,7 +515,9 @@
     127,
     128,
     129,
-    138
+    130,
+    131,
+    140
    ],
    "status": "fact",
    "sources": [
@@ -530,8 +530,8 @@
   {
    "claim": "Bones are being removed by visitors; most skeletons were stolen over the years according to local officials (2009).",
    "beats": [
-    136,
-    137
+    138,
+    139
    ],
    "status": "fact",
    "sources": [
@@ -544,10 +544,10 @@
   {
    "claim": "The single-catastrophe story is refuted: the skeletons come from at least two periods and different origins.",
    "beats": [
-    130,
-    131,
     132,
-    133
+    133,
+    134,
+    135
    ],
    "status": "fact",
    "sources": [
@@ -2686,6 +2686,89 @@
    "reveal": true
   },
   {
+   "narration": "మీతో ఒక్క చిన్న మాట. హిస్టరీ, స్పేస్, సైన్స్, మన గుడులు... ఇలాంటి నాలెడ్జ్ మీకూ, మీ పిల్లలకీ ఉపయోగపడుతుంది. నచ్చితే ప్లీజ్, ఒక లైక్ చేయండి. సబ్‌స్క్రైబ్ చేసుకుని మన ఫ్యామిలీలోకి రండి.",
+   "narration_roman": "Meetho okka chinna maata. History, Space, Science, Mana gudulu... ilaanti knowledge meekuu, mee pillalakii upayogapaduthundi. Nachithe please, oka like cheyandi. Subscribe chesukuni mana family loki randi.",
+   "chapter": 2,
+   "search": "Palm-leaf manuscript",
+   "visual_type": "ai_image",
+   "visual": "an Indian family on a sofa watching a glowing television, seen from behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "an Indian family of three generations sitting close together on a sofa, watching a glowing television",
+      "moment": "everyone leans in, absorbed in the story",
+      "people": "grandmother in a cotton saree, parents in simple home clothes, two children, all seen from behind",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "steel tumblers of tea, a shawl over the sofa, soft rim light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in",
+     "label": "JOIN OUR FAMILY"
+    },
+    {
+     "still": {
+      "subject": "a brass telescope, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "moment": "the lamp lights them one beside the other",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "మీ మనసులో మాట కామెంట్‌లో రాయండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలన్నీ డిస్క్రిప్షన్‌లో ఉన్నాయి. ఇక కథలోకి వెళ్దాం.",
+   "narration_roman": "Mee manasulo maata comment lo raayandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalannii description lo unnaayi. Ika kathaloki veldaam.",
+   "chapter": 2,
+   "search": "Old books library",
+   "visual_type": "ai_image",
+   "visual": "hands typing on a phone, then a desk with books and research papers",
+   "shots": [
+    {
+     "still": {
+      "subject": "close view of two hands holding a phone and typing a message with both thumbs",
+      "moment": "someone shares a thought about the story",
+      "people": "an Indian adult's hands with a simple thread bracelet, face not visible",
+      "setting": "a modest modern Telugu home in Andhra Pradesh, present day: living room with a cloth sofa and framed plants",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "the phone screen is a plain soft glow, a tea glass on the table",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a stack of old books, research papers and an open notebook with a pen on a desk",
+      "moment": "the evidence behind the story lies ready to read",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm evening indoors",
+      "light": "warm lamp light with a soft glow from the screen",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "worn book spines without readable words, paper clips, a magnifying glass",
+      "avoid": "text, letters, logos, app icons, watermarks, faces looking at the camera, distorted hands"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "ఈ ప్రశ్నకు జవాబు ఇచ్చింది ఒక యంత్రం... రేడియో కార్బన్ డేటింగ్!",
    "narration_roman": "Ee prashnaku javaabu ichchimdi oka yamthram... reediyoo kaarban deetimg!",
    "chapter": 3,
@@ -2714,7 +2797,8 @@
      "motion": "zoom_in"
     }
    ],
-   "visual": "radiocarbon machine"
+   "visual": "radiocarbon machine",
+   "seed_beat": 68
   },
   {
    "narration": "యంత్రం ఎముకలోని కార్బన్ పరమాణువులను ఒక్కొక్కటిగా లెక్కపెడుతుంది... దాన్ని ఏఎంఎస్ అంటారు.",
@@ -2744,7 +2828,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "counting atoms one by one"
+   "visual": "counting atoms one by one",
+   "seed_beat": 69
   },
   {
    "narration": "ఎముకలో కార్బన్ ఎంత మిగిలిందో కొలిస్తే... చనిపోయి ఎన్ని ఏళ్ళయిందో తెలుస్తుంది.",
@@ -2774,7 +2859,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "decay readout"
+   "visual": "decay readout",
+   "seed_beat": 70
   },
   {
    "narration": "అమెరికాలోని పెన్ స్టేట్ యూనివర్సిటీ ల్యాబ్‌లో ఈ పరీక్షలు చేశారు.",
@@ -2804,7 +2890,8 @@
      "motion": "zoom_out"
     }
    ],
-   "visual": "Penn State lab"
+   "visual": "Penn State lab",
+   "seed_beat": 71
   },
   {
    "narration": "ఈ పరీక్ష ముప్పై ఏడు అస్థిపంజరాలకు జరిగింది... అదే ఎముక పొడిలో డీఎన్ఏ, వయసు రెండూ చూశారు.",
@@ -2836,7 +2923,8 @@
    ],
    "visual": "the same powder, two tests",
    "callout": "37",
-   "callout_sub": "తేదీలు"
+   "callout_sub": "తేదీలు",
+   "seed_beat": 72
   },
   {
    "narration": "అక్కడి శాస్త్రవేత్తకు ఈ సరస్సు గురించే తెలియదు... కేవలం కోడ్ నంబర్లే!",
@@ -2866,7 +2954,8 @@
      "motion": "zoom_in"
     }
    ],
-   "visual": "mystery sample codes"
+   "visual": "mystery sample codes",
+   "seed_beat": 73
   },
   {
    "narration": "ఆ ఫలితం చూసి హార్వర్డ్ ప్రొఫెసర్ డేవిడ్ రైక్ అనుమానపడ్డారు.",
@@ -2896,7 +2985,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "professor doubts"
+   "visual": "professor doubts",
+   "seed_beat": 74
   },
   {
    "narration": "ఎందుకంటే అన్నీ ఒకే కాలానివి కావాలి... కానీ వచ్చినవి వెయ్యేళ్ళ తేడాతో!",
@@ -2927,7 +3017,8 @@
     }
    ],
    "visual": "dates a thousand years apart",
-   "reveal": true
+   "reveal": true,
+   "seed_beat": 75
   },
   {
    "narration": "అందుకే రైక్ మరిన్ని నమూనాలు పంపారు... ఫలితం మళ్ళీ అదే వచ్చింది, వెయ్యేళ్ళ తేడా!",
@@ -2957,7 +3048,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "a second round of tests"
+   "visual": "a second round of tests",
+   "seed_beat": 76
   },
   {
    "narration": "మళ్ళీ మళ్ళీ చూశారు... ఏ తప్పూ లేదు, నమూనాలు కలవలేదు.",
@@ -2987,7 +3079,8 @@
      "motion": "zoom_in"
     }
    ],
-   "visual": "rechecking"
+   "visual": "rechecking",
+   "seed_beat": 77
   },
   {
    "narration": "అప్పుడు తేలింది... ఇది ఒకే విపత్తు కాదు, కనీసం రెండు!",
@@ -3024,7 +3117,8 @@
    ],
    "visual": "two layers beneath the lake",
    "reveal": true,
-   "label": "కనీసం రెండు"
+   "label": "కనీసం రెండు",
+   "seed_beat": 78
   },
   {
    "narration": "పేపర్‌లో సైంటిస్టులు రాసింది ఇదే... చూడండి.",
@@ -3046,7 +3140,8 @@
       "all other individuals date to ~1800 CE"
      ]
     }
-   }
+   },
+   "seed_beat": 79
   },
   {
    "narration": "మొదటి గుంపు ఏడో శతాబ్దం నుంచి పదో శతాబ్దం మధ్య చనిపోయింది.",
@@ -3079,7 +3174,8 @@
    ],
    "visual": "7th-10th century",
    "callout": "7-10 శతాబ్దం",
-   "callout_sub": "గుంపు ఏ"
+   "callout_sub": "గుంపు ఏ",
+   "seed_beat": 80
   },
   {
    "narration": "అంటే సుమారు పన్నెండు వందల ఏళ్ళ క్రితం.",
@@ -3109,7 +3205,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "twelve centuries ago"
+   "visual": "twelve centuries ago",
+   "seed_beat": 81
   },
   {
    "narration": "ఆ గుంపు ఆహారంలో చాలా రకాలు ఉన్నాయి... వాళ్ళు చాలా సామాజిక వర్గాల నుంచి వచ్చారని సైంటిస్టులు రాశారు.",
@@ -3139,7 +3236,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "many walks of life"
+   "visual": "many walks of life",
+   "seed_beat": 82
   },
   {
    "narration": "రెండో గుంపు పదిహేడో శతాబ్దం నుంచి ఇరవయ్యో శతాబ్దం మధ్య చనిపోయింది.",
@@ -3172,7 +3270,8 @@
    ],
    "visual": "17th-20th century",
    "callout": "17-20 శతాబ్దం",
-   "callout_sub": "గుంపు బి"
+   "callout_sub": "గుంపు బి",
+   "seed_beat": 83
   },
   {
    "narration": "అంటే వీళ్ళు చనిపోయి కేవలం కొన్ని వందల ఏళ్ళే అయింది.",
@@ -3202,7 +3301,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "a few centuries ago"
+   "visual": "a few centuries ago",
+   "seed_beat": 84
   },
   {
    "narration": "రెండో గుంపు తేదీలు ఒకదానితో ఒకటి కలుస్తున్నాయి... అంటే వాళ్ళు బహుశా ఒకేసారి చనిపోయారు.",
@@ -3232,7 +3332,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "likely one event"
+   "visual": "likely one event",
+   "seed_beat": 85
   },
   {
    "narration": "రెండు గుంపుల మధ్య తేడా... దాదాపు వెయ్యి సంవత్సరాలు!",
@@ -3266,7 +3367,8 @@
    "visual": "thousand-year gap",
    "reveal": true,
    "callout": "1000 ఏళ్ళు",
-   "callout_sub": "తేడా"
+   "callout_sub": "తేడా",
+   "seed_beat": 86
   },
   {
    "narration": "కాబట్టి ఒకే సంఘటన అన్న పాత కథ... పూర్తిగా కూలిపోయింది.",
@@ -3296,7 +3398,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "old theory collapses"
+   "visual": "old theory collapses",
+   "seed_beat": 87
   },
   {
    "narration": "ఇది రేడియో కార్బన్ శక్తి అని ఒక పరిశోధకుడు అన్నారు... ఒకే విపత్తు అని అందరూ అనుకున్నారు కదా!",
@@ -3326,7 +3429,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "the one-event story breaks"
+   "visual": "the one-event story breaks",
+   "seed_beat": 88
   },
   {
    "narration": "ఇంకా విచిత్రం... మొదటి గుంపులోనే కొందరి మధ్య వందల ఏళ్ళ తేడా ఉంది!",
@@ -3356,7 +3460,8 @@
      "motion": "pan_right"
     }
    ],
-   "visual": "first group split"
+   "visual": "first group split",
+   "seed_beat": 89
   },
   {
    "narration": "అంటే ఇక్కడ మనుషులు ఒక్కసారి కాదు... చాలాసార్లు చనిపోయారు.",
@@ -3377,7 +3482,8 @@
       "label": "పదిహేడు-ఇరవై శతాబ్దాలు"
      }
     }
-   }
+   },
+   "seed_beat": 90
   },
   {
    "narration": "మరి మొదటి గుంపు చనిపోయింది వడగండ్లలోనా? దానికి ఆధారం ఏంటి?",
@@ -3407,7 +3513,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "hail evidence?"
+   "visual": "hail evidence?",
+   "seed_beat": 91
   },
   {
    "narration": "ఎముకలను పరిశీలించిన ఒక పాత నివేదిక... ముగ్గురికి మానని పగుళ్ళు ఉన్నాయని చెప్పింది.",
@@ -3439,7 +3546,8 @@
    ],
    "visual": "skull fractures",
    "callout": "3",
-   "callout_sub": "మానని పగుళ్ళు"
+   "callout_sub": "మానని పగుళ్ళు",
+   "seed_beat": 92
   },
   {
    "narration": "అవి పెద్ద వడగండ్ల దెబ్బలు కావచ్చని ఆ నివేదిక ఊహించింది.",
@@ -3469,7 +3577,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "giant hailstone"
+   "visual": "giant hailstone",
+   "seed_beat": 93
   },
   {
    "narration": "అందుకే కొందరు యాత్రికులు రాజ్ జాత్‌లో బలయ్యారన్నది నమ్మదగిన ఊహే.",
@@ -3499,7 +3608,8 @@
      "motion": "zoom_in"
     }
    ],
-   "visual": "pilgrims in storm"
+   "visual": "pilgrims in storm",
+   "seed_beat": 94
   },
   {
    "narration": "ఈ తేడా చిన్నది కాదు... అంటే ఒక సహస్రాబ్ది, వెయ్యి సంవత్సరాల కాలం.",
@@ -3529,7 +3639,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "a whole millennium"
+   "visual": "a whole millennium",
+   "seed_beat": 95
   },
   {
    "narration": "ఆ యాత్ర కథ చాలా పాతదే అనడానికి ఇది ఒక సూచన.",
@@ -3559,7 +3670,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "an old tradition"
+   "visual": "an old tradition",
+   "seed_beat": 96
   },
   {
    "narration": "ఎనిమిది నుంచి పది శతాబ్దాల నాటి గుడి శాసనాలు, ఆ యాత్ర పాతదే అని సూచిస్తాయి.",
@@ -3589,7 +3701,8 @@
      "motion": "zoom_out"
     }
    ],
-   "visual": "old temples"
+   "visual": "old temples",
+   "seed_beat": 97
   },
   {
    "narration": "అంటే జానపద పాటలో కొంత నిజం ఉండవచ్చు... కానీ రెండో గుంపు ఎవరు?",
@@ -3620,7 +3733,8 @@
     }
    ],
    "visual": "who were the others",
-   "reveal": true
+   "reveal": true,
+   "seed_beat": 98
   },
   {
    "narration": "ఇప్పుడు అసలు పెద్ద రహస్యం... ఆ పద్నాలుగు మంది విదేశీయులు.",
@@ -3651,7 +3765,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "fourteen strangers"
+   "visual": "fourteen strangers",
+   "seed_beat": 99
   },
   {
    "narration": "వాళ్ళ ఆహారం కూడా వేరు... ఎముకల్లోని కార్బన్ ఆ విషయం చెప్పింది.",
@@ -3681,7 +3796,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "isotope analysis"
+   "visual": "isotope analysis",
+   "seed_beat": 100
   },
   {
    "narration": "మన వాళ్ళు చిరుధాన్యాలు కూడా తినేవాళ్ళు... జొన్న, సజ్జ లాంటివి.",
@@ -3711,7 +3827,8 @@
      "motion": "zoom_in"
     }
    ],
-   "visual": "millet diet"
+   "visual": "millet diet",
+   "seed_beat": 101
   },
   {
    "narration": "కానీ ఆ విదేశీయుల్లో చిరుధాన్యాల గుర్తులు దాదాపు లేవు.",
@@ -3741,7 +3858,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "wheat not millet"
+   "visual": "wheat not millet",
+   "seed_beat": 102
   },
   {
    "narration": "వాళ్ళు గోధుమ, బార్లీ, బియ్యం లాంటి పంటలు తిన్నట్టు కనిపించింది.",
@@ -3771,7 +3889,8 @@
      "motion": "zoom_in"
     }
    ],
-   "visual": "their meals"
+   "visual": "their meals",
+   "seed_beat": 103
   },
   {
    "narration": "రెండు గుంపుల ఆహారంలో తేడా... కేవలం యాదృచ్ఛికం కాదని గణాంకాలు చెప్పాయి.",
@@ -3803,7 +3922,8 @@
    ],
    "visual": "two diet clusters",
    "callout": "p = 0.00022",
-   "callout_sub": "గణాంకాల పరీక్ష"
+   "callout_sub": "గణాంకాల పరీక్ష",
+   "seed_beat": 104
   },
   {
    "narration": "మధ్యధరా గుంపు ఆహార సంఖ్యలన్నీ ఒకే చిన్న పరిధిలో ఉన్నాయి... మన వాళ్ళవి మాత్రం చాలా విస్తృతంగా ఉన్నాయి.",
@@ -3833,7 +3953,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "narrow versus wide diets"
+   "visual": "narrow versus wide diets",
+   "seed_beat": 105
   },
   {
    "narration": "ఈ ఆహారపు గుర్తులు... వాళ్ళ చివరి పది, ఇరవై ఏళ్ళ జీవితాన్ని చెబుతాయి.",
@@ -3863,7 +3984,8 @@
      "motion": "pan_right"
     }
    ],
-   "visual": "bone collagen"
+   "visual": "bone collagen",
+   "seed_beat": 106
   },
   {
    "narration": "వాళ్ళ డీఎన్ఏ సరిపోయింది... ఇప్పటి క్రీట్ దీవి ప్రజలతోనే.",
@@ -3893,7 +4015,8 @@
      "motion": "zoom_in"
     }
    ],
-   "visual": "closest to Crete today"
+   "visual": "closest to Crete today",
+   "seed_beat": 107
   },
   {
    "narration": "కానీ క్రీట్‌లోనే పుట్టారని కాదు... దగ్గర ప్రాంతం నుంచి అయి ఉండవచ్చు.",
@@ -3923,7 +4046,8 @@
      "motion": "pan_right"
     }
    ],
-   "visual": "a region not a village"
+   "visual": "a region not a village",
+   "seed_beat": 108
   },
   {
    "narration": "వీళ్ళు అలెగ్జాండర్ సైన్యం వారసులా? అని సైంటిస్టులు ఆలోచించారు.",
@@ -3954,7 +4078,8 @@
      "motion": "zoom_in"
     }
    ],
-   "visual": "Alexander idea"
+   "visual": "Alexander idea",
+   "seed_beat": 109
   },
   {
    "narration": "కానీ కాదని తేలింది... అలా అయితే స్థానిక భారతీయ రక్తం కలిసి ఉండాలి.",
@@ -3984,7 +4109,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "no mixing visual"
+   "visual": "no mixing visual",
+   "seed_beat": 110
   },
   {
    "narration": "ఇంకో విషయం... ఆ గుంపు హిందూ యాత్రలో పాల్గొనడం చాలా ఆశ్చర్యం అని పేపర్ రాసింది.",
@@ -4014,7 +4140,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "an unlikely pilgrim"
+   "visual": "an unlikely pilgrim",
+   "seed_beat": 111
   },
   {
    "narration": "ఆగ్నేయాసియా వ్యక్తి అయితే హిందూ యాత్రలో ఉండడం కొంచెం నమ్మదగినదని కూడా సైంటిస్టులు రాశారు.",
@@ -4044,7 +4171,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "a more likely pilgrim"
+   "visual": "a more likely pilgrim",
+   "seed_beat": 112
   },
   {
    "narration": "పైగా వాళ్ళలో జన్యు వైవిధ్యం ఎక్కువ... బంధుత్వాలు లేని మనుషులు.",
@@ -4074,7 +4202,8 @@
      "motion": "zoom_in"
     }
    ],
-   "visual": "genetic diversity"
+   "visual": "genetic diversity",
+   "seed_beat": 113
   },
   {
    "narration": "సైంటిస్టులు ఇచ్చిన అంచనా ఇది... ఈ వాక్యం చూడండి.",
@@ -4096,7 +4225,8 @@
       "unrelated men and women who were born in the eastern Mediterranean during the period of Ottoman political control"
      ]
     }
-   }
+   },
+   "seed_beat": 114
   },
   {
    "narration": "వాళ్ళ ఆహారం సముద్రం కంటే నేల మీద పంటలదే... కాబట్టి లోపలి ప్రాంతంలో బతికి ఉండవచ్చు.",
@@ -4126,7 +4256,8 @@
      "motion": "zoom_in"
     }
    ],
-   "visual": "inland homeland"
+   "visual": "inland homeland",
+   "seed_beat": 115
   },
   {
    "narration": "మరి అంత దూరం వాళ్ళు ఎందుకు వచ్చారు? తీర్థయాత్రకా?",
@@ -4156,7 +4287,8 @@
      "motion": "pan_right"
     }
    ],
-   "visual": "why so far"
+   "visual": "why so far",
+   "seed_beat": 116
   },
   {
    "narration": "నందాదేవి యాత్రపై పుస్తకం రాసిన ప్రొఫెసర్ విలియం సాక్స్... అది అర్థం లేని మాట అన్నారు.",
@@ -4186,7 +4318,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "professor Sax"
+   "visual": "professor Sax",
+   "seed_beat": 117
   },
   {
    "narration": "ఎందుకంటే యాత్రికులు ఈ సరస్సు దగ్గర ఆగరు... నమస్కారం చేసి వెళ్ళిపోతారు.",
@@ -4216,7 +4349,8 @@
      "motion": "zoom_in"
     }
    ],
-   "visual": "pilgrims hurry past"
+   "visual": "pilgrims hurry past",
+   "seed_beat": 118
   },
   {
    "narration": "కాబట్టి ఆ విదేశీయులు యాత్ర కోసం వచ్చారనుకోవడం కష్టం.",
@@ -4246,7 +4380,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "not a pilgrimage"
+   "visual": "not a pilgrimage",
+   "seed_beat": 119
   },
   {
    "narration": "మరి వాళ్ళు ఎవరు? సాహసికులా? వ్యాపారులా? ఎవరికీ తెలియదు.",
@@ -4281,7 +4416,8 @@
     }
    ],
    "visual": "travellers vanishing",
-   "reveal": true
+   "reveal": true,
+   "seed_beat": 120
   },
   {
    "narration": "సైంటిస్టులు నిజాయితీగా ఒప్పుకున్నారు... వాళ్ళు ఎందుకు వచ్చారో మాకు తెలియదు.",
@@ -4311,7 +4447,8 @@
      "motion": "pan_right"
     }
    ],
-   "visual": "researchers admit"
+   "visual": "researchers admit",
+   "seed_beat": 121
   },
   {
    "narration": "డేవిడ్ రైక్ అన్నారు... ఇంత దూరం వచ్చిన మధ్యధరా మనుషులు... ఇక్కడ ఎలా చనిపోయారన్నది పెద్ద ప్రశ్న.",
@@ -4341,7 +4478,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "the biggest question"
+   "visual": "the biggest question",
+   "seed_beat": 122
   },
   {
    "narration": "ఈ సరస్సు స్థానికులకే కాదు, ప్రపంచం నలుమూలల నుంచి సందర్శకులను రప్పించిందని ఆ పరిశోధకులు భావిస్తున్నారు.",
@@ -4371,7 +4509,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "visitors from across the globe"
+   "visual": "visitors from across the globe",
+   "seed_beat": 123
   },
   {
    "narration": "డాక్టర్ నీరజ్ రాయ్ మాటలే ఇవి... ఈ వాక్యం చూడండి.",
@@ -4393,7 +4532,8 @@
       "failed to answer why Mediterranean people were traveling to this lake"
      ]
     }
-   }
+   },
+   "seed_beat": 124
   },
   {
    "narration": "వాళ్ళు ఎలా చనిపోయారో కూడా... ఇప్పటికీ తెలియదు.",
@@ -4423,7 +4563,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "how did they die"
+   "visual": "how did they die",
+   "seed_beat": 125
   },
   {
    "narration": "ఆ రోజుల్లో విదేశీ గుంపు ఇక్కడ చనిపోయినట్టు... ఎవరైనా రాసి ఉంటారేమో!",
@@ -4453,7 +4594,8 @@
      "motion": "pan_right"
     }
    ],
-   "visual": "old records"
+   "visual": "old records",
+   "seed_beat": 126
   },
   {
    "narration": "పాత రికార్డులు వెతకాలని... ఆ పేపర్ సూచించింది.",
@@ -4483,7 +4625,8 @@
      "motion": "zoom_in"
     }
    ],
-   "visual": "archive shelves"
+   "visual": "archive shelves",
+   "seed_beat": 127
   },
   {
    "narration": "ఇది ఇంకా మొదటి అడుగే... మరెన్నో పరిశోధనలు రావాలని ఆ సైంటిస్టులు ఆశిస్తున్నారు.",
@@ -4513,7 +4656,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "only the first step"
+   "visual": "only the first step",
+   "seed_beat": 128
   },
   {
    "narration": "ఈ ప్రపంచ రహస్యంలో... మన హైదరాబాద్ ల్యాబ్ పెద్ద పాత్ర పోషించింది.",
@@ -4543,7 +4687,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "Hyderabad's role"
+   "visual": "Hyderabad's role",
+   "seed_beat": 129
   },
   {
    "narration": "ఇలాంటి చోట్ల పాత పద్ధతులు పనిచేయవు... డీఎన్ఏ, ఆహారపు గుర్తులు, కార్బన్ తేదీలే చరిత్రను చెబుతాయి.",
@@ -4573,7 +4718,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "modern tools open old doors"
+   "visual": "modern tools open old doors",
+   "seed_beat": 130
   },
   {
    "narration": "మరి ఎనిమిది వందల మంది ఒకేసారి చనిపోయారన్న కథ... తప్పని తేలింది.",
@@ -4604,7 +4750,8 @@
     }
    ],
    "visual": "verdict visual",
-   "reveal": true
+   "reveal": true,
+   "seed_beat": 131
   },
   {
    "narration": "నిజం ఇది: కనీసం రెండు వేర్వేరు కాలాల్లో, వేర్వేరు ప్రాంతాల మనుషులు.",
@@ -4634,7 +4781,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "two times, two peoples"
+   "visual": "two times, two peoples",
+   "seed_beat": 132
   },
   {
    "narration": "ఒక మంచు సరస్సు... వెయ్యేళ్ళ తేడాతో రెండు కథలు దాచుకుంది.",
@@ -4664,7 +4812,8 @@
      "motion": "zoom_in"
     }
    ],
-   "visual": "two stories one lake"
+   "visual": "two stories one lake",
+   "seed_beat": 133
   },
   {
    "narration": "ఈ కథ ఒక పాఠం చెబుతుంది... అందరూ నమ్మే కథ కూడా తప్పు కావచ్చు, ఆధారాలే నిజం చెబుతాయి.",
@@ -4694,7 +4843,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "evidence over legend"
+   "visual": "evidence over legend",
+   "seed_beat": 134
   },
   {
    "narration": "మొత్తానికి ఈ ఎముకలు ఒక్కటే చెబుతున్నాయి... చరిత్ర మనం అనుకున్నంత సులభం కాదు.",
@@ -4724,7 +4874,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "history is never simple"
+   "visual": "history is never simple",
+   "seed_beat": 135
   },
   {
    "narration": "ఇప్పటికీ ఎముకలు అక్కడే ఉన్నాయి... కానీ ట్రెక్కర్ల చేతుల్లో మాయమవుతున్నాయి.",
@@ -4754,7 +4905,8 @@
      "motion": "pan_left"
     }
    ],
-   "visual": "bones disappearing"
+   "visual": "bones disappearing",
+   "seed_beat": 136
   },
   {
    "narration": "ఆ ఎముకలు పోతే... ఈ కథ చెప్పే సాక్ష్యం కూడా పోతుంది.",
@@ -4784,7 +4936,8 @@
      "motion": "zoom_in"
     }
    ],
-   "visual": "evidence disappearing"
+   "visual": "evidence disappearing",
+   "seed_beat": 137
   },
   {
    "narration": "కాబట్టి చివరి ప్రశ్న... హిమాలయాల్లో ఆ గ్రీకు గుంపు నిజంగా ఏం వెతుకుతూ వచ్చింది?",
@@ -4821,7 +4974,8 @@
    ],
    "visual": "silhouettes on the ridge",
    "reveal": true,
-   "label": "ఏం వెతికారు?"
+   "label": "ఏం వెతికారు?",
+   "seed_beat": 138
   },
   {
    "narration": "ఈ రహస్యం మీకు ఏమనిపించింది? వాళ్ళు ఎవరై ఉంటారు? కామెంట్‌లో చెప్పండి.",
@@ -4851,7 +5005,8 @@
      "motion": "pan_right"
     }
    ],
-   "visual": "last view of the lake"
+   "visual": "last view of the lake",
+   "seed_beat": 139
   },
   {
    "narration": "ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -4881,7 +5036,8 @@
      "motion": "zoom_in"
     }
    ],
-   "visual": "next secret"
+   "visual": "next secret",
+   "seed_beat": 140
   }
  ],
  "shorts": [
@@ -4891,8 +5047,8 @@
    "title": "నందాదేవి కోపం కథ | The legend of Roopkund"
   },
   {
-   "from": 68,
-   "to": 87,
+   "from": 70,
+   "to": 89,
    "title": "ఒకే విపత్తు కాదు... రెండు! | Two events, 1000 years apart"
   },
   {
@@ -4901,8 +5057,8 @@
    "title": "హిమాలయాల్లో గ్రీకు DNA?! | Greek DNA in the Himalaya"
   },
   {
-   "from": 99,
-   "to": 120,
+   "from": 101,
+   "to": 122,
    "title": "ఆ 14 మంది ఎవరు? | Who were the 14?"
   }
  ],
