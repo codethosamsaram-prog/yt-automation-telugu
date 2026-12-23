@@ -2,8 +2,9 @@
 
 2026-12-23: Kailasa was one day from upload with a motorbike, a red car and electric poles growing in an 8th-century
 temple, and Chandrayaan-3's "landing" clip showed the lander falling apart. Nothing had ever looked at the clips.
-One small Gemini call per clip (five frames in a strip). Tested on 37 clips marked by eye: all 14 it drops are really
-broken, it misses 4 milder ones; one call for ALL clips together called every clip fine. No key/answer = keep the clip.
+One small Gemini call per clip (five frames in a strip). Test on 37 clips
+marked by eye: it finds most of the badly broken ones, misses some (a lander that collapses scored 10/10), and rarely
+drops a usable one; one call for ALL clips together called every clip fine. No key/answer = keep the clip.
 
     python -m ytauto.clip_judge DIR      # judge every mp4 in a folder (prints the verdicts, changes nothing)
 """

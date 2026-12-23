@@ -31,7 +31,7 @@ import requests
 
 from . import gpu_pull, kaggle_clips, kaggle_vc, settings
 
-STUCK_QUEUE_MIN = float(os.getenv("KAGGLE_STUCK_QUEUE_MIN", "180"))   # owner 2026-12-23: 3 h (5 min since 12-18 lost our queue place each time, then 429)
+STUCK_QUEUE_MIN = float(os.getenv("KAGGLE_STUCK_QUEUE_MIN", "720"))   # 2026-12-23: 180 min was tried once and the job never left the queue; a restart loses our place, so wait 12 h
 STALL_MIN = float(os.getenv("KAGGLE_STALL_MIN", "90"))
 VC_STALE_MIN = float(os.getenv("KAGGLE_VC_STALE_MIN", "25"))
 STATE = settings.ROOT / "data" / "kaggle_doctor.json"
