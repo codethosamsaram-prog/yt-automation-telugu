@@ -236,6 +236,16 @@ def _one_shot(path: Path, start: float, total: float) -> tuple[float, float]:
     return max(a + 0.1, mid - span / 2), span
 
 
+def motionless(path: Path) -> bool:
+    """True when the clip stands still for 1.2 s or more. Chandrayaan-3 (render 43, 2026-12-23): a real night-sky clip
+    that hardly moved ran 2.5 s and QA b_motion (freezedetect -60 dB, 2 s) rejected the finished video. A bit stricter
+    than QA on purpose. Cached clips are tested too: the cache outlives a failed render."""
+    err = subprocess.run([settings.binary("ffmpeg"), "-hide_banner", "-i", str(path), "-vf",
+                          "freezedetect=n=-57dB:d=1.2", "-an", "-f", "null", "-"],
+                         capture_output=True, text=True, errors="replace", timeout=120).stderr
+    return "freeze_start" in err
+
+
 def _fetch(query: str, pick: int | None, used: set[str]) -> dict | None:
     CACHE.mkdir(parents=True, exist_ok=True)
     # The query key only REMEMBERS which clip this query gave; the clip file itself is named by its source URL.
@@ -246,17 +256,20 @@ def _fetch(query: str, pick: int | None, used: set[str]) -> dict | None:
     if meta_f.exists():
         meta = json.loads(meta_f.read_text(encoding="utf-8"))
         hit = CACHE / meta.get("file", f"{key}.mp4")
-        if meta["url"] not in used and hit.exists():
+        if meta["url"] not in used and hit.exists() and not motionless(hit):
             used.add(meta["url"])
             return {**meta, "file": str(hit)}
     cands = [c for c in candidates(query) if c["url"] not in used]
     if not cands:
         return None
     order = ([cands[pick - 1]] if pick and pick <= len(cands) else []) + cands
-    for c in order[:3]:
+    for c in order[:6]:
         dst = CACHE / f"u{hashlib.sha1(c['url'].encode()).hexdigest()[:16]}.mp4"
         if dst.exists():      # this clip was cut before (another query found it): reuse the file
             meta = json.loads(dst.with_suffix(".json").read_text(encoding="utf-8")) if dst.with_suffix(".json").exists() else None
+            if meta and motionless(dst):
+                print(f"[footage] {c['title'][:50]}: hardly moves, skipped", flush=True)
+                continue
             if meta:
                 used.add(c["url"])
                 if not meta_f.exists():
@@ -280,6 +293,9 @@ def _fetch(query: str, pick: int | None, used: set[str]) -> dict | None:
                                         check=True).stdout.strip() or 0)
             if secs < 2.0:
                 raise ValueError(f"only {secs:.1f}s")
+            if motionless(dst):
+                dst.unlink(missing_ok=True)
+                raise ValueError("hardly moves")
         except Exception as exc:  # noqa: BLE001 - try the next candidate
             print(f"[footage] {c['provider']} {c['title'][:50]}: {type(exc).__name__} {str(exc)[:80]}", flush=True)
             continue
