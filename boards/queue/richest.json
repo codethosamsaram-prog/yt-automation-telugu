@@ -1006,19 +1006,12 @@
    "visual": "bronze tablets with Latin inscriptions fixed on the wall of a Roman mausoleum",
    "shots": [
     {
-     "still": {
-      "subject": "bronze tablets with Latin inscriptions fixed on the wall of a Roman mausoleum",
-      "moment": "the emperor's own record",
-      "people": "no people visible",
-      "setting": "1st-century Rome: white marble temples with Corinthian columns, the Forum, red tiled roofs, bronze statues, Roman soldiers' standards",
-      "weather": "clear weather, deep blue sky",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "medium close-up, 50 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "lines of engraved Latin, a torch's reflection",
-      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face, readable text"
-     },
-     "motion": "zoom_in"
+     "search": "Monumentum Ancyranum",
+     "pick": 8,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1414,6 +1407,14 @@
       "sound": "hammering far away, a crowd cheer"
      },
      "clip_from": "still"
+    },
+    {
+     "search": "Panathenaic Stadium",
+     "pick": 8,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1511,23 +1512,16 @@
    "narration": "సైన్యానికి జీతాలు ఇవ్వలేక, చక్రవర్తులు నాణేల్లో వెండిని తగ్గించేశారు.",
    "narration_roman": "Sainyaaniki jeethaalu ivvaleka, chakravarthulu naanellO vendini thagginchesaaru.",
    "chapter": 1,
-   "search": "gold coins treasure",
+   "search": "antoninianus coin",
    "visual_type": "ai_image",
    "visual": "a mint worker pouring copper into a pot of melted silver",
    "shots": [
     {
-     "still": {
-      "subject": "a mint worker pouring copper into a pot of melted silver",
-      "moment": "silver mixed with copper",
-      "people": "ancient mint workers in short tunics, sweating at furnaces, seen from the side",
-      "setting": "an ancient Roman mint workshop: furnaces, anvils, coin dies, hammers, trays of small coins, smoke",
-      "weather": "clear weather, deep blue sky",
-      "light": "furnace glow",
-      "camera": "close-up, 50 mm lens",
-      "grade": "rich gold and deep black, warm amber highlights, cinematic documentary look",
-      "details": "a glowing crucible, sparks, coin moulds, a pile of shiny coins turning dull",
-      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
-     },
+     "search": "antoninianus coin",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1588,25 +1582,17 @@
    "narration": "నాలుగో శతాబ్దం. కాన్స్టంటైన్ చక్రవర్తి ఒక కొత్త బంగారు నాణెం తెచ్చాడు, సాలిడస్.",
    "narration_roman": "Naalugo shathaabdham. Constantine chakravarthi oka kottha bangaaru naanem thecchaadu, solidus.",
    "chapter": 1,
-   "search": "Constantine solidus",
+   "search": "Constantine I solidus",
    "visual_type": "ai_image",
    "visual": "a single new gold Roman coin spinning on a marble table in a palace hall",
    "shots": [
     {
-     "still": {
-      "subject": "a single new gold Roman coin spinning on a marble table in a palace hall",
-      "moment": "the new gold coin",
-      "people": "no people visible",
-      "setting": "4th-century Constantinople and Trier: grand Roman palace halls, purple banners, gold mosaics, marble",
-      "weather": "clear weather, deep blue sky",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "macro shot, 100 mm lens",
-      "grade": "rich gold and deep black, warm amber highlights, cinematic documentary look",
-      "details": "a crowned profile on the coin (no real face detail), purple silk, a lamp",
-      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
-     },
-     "motion": "zoom_in",
-     "label": "SOLIDUS"
+     "search": "Constantine I solidus",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1644,19 +1630,12 @@
    "visual": "a 5th-century Indian royal city at sunset with palaces, stupas and the Ganga",
    "shots": [
     {
-     "still": {
-      "subject": "a 5th-century Indian royal city at sunset with palaces, stupas and the Ganga",
-      "moment": "India's golden age",
-      "people": "townspeople far away",
-      "setting": "5th-century Pataliputra in Magadha under the Guptas: timber and brick palaces, stupas, busy streets, the Ganga beyond, a charity hall with herbs and rice",
-      "weather": "warm dusty haze",
-      "light": "golden-hour light, long shadows, warm rim light",
-      "camera": "aerial wide shot, 24 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "boats on the river, elephants at the gate, smoke from homes",
-      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
-     },
-     "motion": "zoom_in"
+     "search": "Gupta gold coin",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1820,24 +1799,17 @@
    "narration": "ఆరో శతాబ్దం. కాన్స్టాంటినోపుల్‌లో జస్టీనియన్ చక్రవర్తి.",
    "narration_roman": "Aaro shathaabdham. Constantinople lo Justinian chakravarthi.",
    "chapter": 2,
-   "search": "Constantinople",
+   "search": "Theodosian Walls Istanbul",
    "visual_type": "ai_image",
    "visual": "6th-century Constantinople by the sea with palaces and a giant new dome",
    "shots": [
     {
-     "still": {
-      "subject": "6th-century Constantinople by the sea with palaces and a giant new dome",
-      "moment": "the new Rome",
-      "people": "Byzantine courtiers in silk, guards in gold armour, at a distance",
-      "setting": "6th-century Constantinople: the great domed church of Hagia Sophia, marble streets, the Bosporus, Byzantine palace with gold mosaics",
-      "weather": "clear weather, deep blue sky",
-      "light": "golden-hour light, long shadows, warm rim light",
-      "camera": "aerial wide shot, 24 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "ships in the Bosporus, gold mosaics glinting",
-      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
-     },
-     "motion": "zoom_in"
+     "search": "Theodosian Walls Istanbul",
+     "pick": 4,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2007,6 +1979,14 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "Triveni Sangam Prayagraj",
+     "pick": 8,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2485,23 +2465,16 @@
    "narration": "ఆ గుడి గోడల మీదే, తాను, తన అక్క, రాణులు ఇచ్చిన కానుకల లెక్క చెక్కించాడు.",
    "narration_roman": "Aa gudi godala meedhe, thaanu, thana akka, raanulu icchina kaanukala lekka chekkinchaadu.",
    "chapter": 3,
-   "search": "gold coins treasure",
+   "search": "Brihadeeswara Temple inscription",
    "visual_type": "ai_image",
    "visual": "a stone carver engraving long lines of Tamil script on the granite base of a temple",
    "shots": [
     {
-     "still": {
-      "subject": "a stone carver engraving long lines of Tamil script on the granite base of a temple",
-      "moment": "the gift list",
-      "people": "an 11th-century Tamil stone carver in a white veshti",
-      "setting": "11th-century Thanjavur, Tamil Nadu: the tall granite vimana of the Brihadisvara temple, a stone Nandi, temple courtyard, Tamil inscriptions carved on granite walls",
-      "weather": "clear weather, deep blue sky",
-      "light": "golden-hour light, long shadows, warm rim light",
-      "camera": "close-up, 50 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "chisel, granite dust, lamp, rows of carved letters",
-      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face, readable text"
-     },
+     "search": "Brihadeeswara Temple inscription",
+     "pick": 6,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2510,7 +2483,7 @@
    "narration": "బంగారు పళ్లేలు, కిరీటాలు, రత్నాలు, ఒక్కొక్కటి బరువుతో సహా రాసి ఉన్నాయి.",
    "narration_roman": "Bangaaru pallelu, kireetaalu, rathnaalu, okkokkati baruvutho sahaa raasi unnaayi.",
    "chapter": 3,
-   "search": "gold coins treasure",
+   "search": "Brihadeeswara Temple inscription",
    "visual_type": "ai_image",
    "visual": "gold plates, jewelled crowns and necklaces laid before a temple shrine, a scribe weighing them",
    "shots": [
@@ -2528,6 +2501,14 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "Brihadeeswara Temple inscription",
+     "pick": 7,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2535,24 +2516,17 @@
    "narration": "పదకొండో శతాబ్దం. బైజాంటైన్ చక్రవర్తి, రెండో బేసిల్.",
    "narration_roman": "Padhakondo shathaabdham. Byzantine chakravarthi, rendo Basil.",
    "chapter": 3,
-   "search": "Basil II",
+   "search": "Basil II histamenon",
    "visual_type": "ai_image",
    "visual": "an armoured Byzantine emperor in silhouette riding at the head of an army",
    "shots": [
     {
-     "still": {
-      "subject": "an armoured Byzantine emperor in silhouette riding at the head of an army",
-      "moment": "the soldier-emperor",
-      "people": "11th-century Byzantine cavalry; the emperor seen from behind in gold armour, no face",
-      "setting": "11th-century Balkan mountains",
-      "weather": "cold wind",
-      "light": "golden-hour light, long shadows, warm rim light",
-      "camera": "wide shot, 28 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "lances, banners with crosses, mountains",
-      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
-     },
-     "motion": "zoom_in"
+     "search": "Basil II histamenon",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2832,6 +2806,14 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "Yuan dynasty banknote",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -3002,19 +2984,12 @@
    "visual": "a mud-brick mosque in West Africa at sunset with wooden beams sticking out",
    "shots": [
     {
-     "still": {
-      "subject": "a mud-brick mosque in West Africa at sunset with wooden beams sticking out",
-      "moment": "Mali's wealth",
-      "people": "West African traders in indigo and white robes, at a distance",
-      "setting": "14th-century Mali: Sudano-Sahelian mud-brick architecture",
-      "weather": "hot desert wind, blowing sand",
-      "light": "golden-hour light, long shadows, warm rim light",
-      "camera": "wide shot, 28 mm lens",
-      "grade": "rich gold and deep black, warm amber highlights, cinematic documentary look",
-      "details": "a market of gold dust and salt slabs in front",
-      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
-     },
-     "motion": "zoom_in"
+     "search": "Djinguereber Mosque",
+     "pick": 6,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 81
@@ -3473,7 +3448,7 @@
    "narration": "దాదాపు ఎనభై ఏళ్ల తర్వాత, పోర్చుగీస్ వ్యాపారి డొమింగో పేస్ కూడా ఇక్కడికి వచ్చాడు.",
    "narration_roman": "Dhaadhaapu enabhai ella tharvaatha, Portuguese vyaapaari Domingo Paes kooda ikkadiki vachchaadu.",
    "chapter": 4,
-   "search": "Hampi bazaar",
+   "search": "Hampi bazaar street",
    "visual_type": "ai_image",
    "visual": "a Portuguese traveller on a hill looking down at a vast stone city",
    "shots": [
@@ -3491,6 +3466,14 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "pan_left"
+    },
+    {
+     "search": "Hampi bazaar street",
+     "pick": 3,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 96
@@ -3523,7 +3506,7 @@
    "narration": "జనం, ఏనుగులతో వీధుల్లో నడవడానికే దారి లేదు, ప్రపంచంలోనే అన్నీ దొరికే నగరం అన్నాడు.",
    "narration_roman": "Janam, enugulatho veedhullo nadavadaanike dhaari ledhu, prapanchamlone annee dhorike nagaram annaadu.",
    "chapter": 4,
-   "search": "Hampi bazaar",
+   "search": "Hampi bazaar street",
    "visual_type": "ai_image",
    "visual": "a crowded bazaar street full of people and elephants",
    "shots": [
@@ -3541,6 +3524,14 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "pan_right"
+    },
+    {
+     "search": "Hampi bazaar street",
+     "pick": 4,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 98
@@ -3554,19 +3545,12 @@
    "visual": "a 16th-century counting house with ledgers, scales and stacks of gold florins",
    "shots": [
     {
-     "still": {
-      "subject": "a 16th-century counting house with ledgers, scales and stacks of gold florins",
-      "moment": "the banker's desk",
-      "people": "16th-century German merchant-bankers in black fur-trimmed robes and flat caps, clerks with quills; faces in shadow",
-      "setting": "16th-century Augsburg, Germany: half-timbered merchant houses, a counting house with ledgers, scales and stacks of gold florins",
-      "weather": "grey European sky",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "medium shot, 50 mm lens",
-      "grade": "rich gold and deep black, warm amber highlights, cinematic documentary look",
-      "details": "quills, wax seals, an abacus, a window to Augsburg's roofs",
-      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
-     },
-     "motion": "zoom_in"
+     "search": "Fuggerei Augsburg",
+     "pick": 5,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 99
@@ -3745,18 +3729,11 @@
    "visual": "the white marble hall of private audience in the Red Fort with carved arches and gold",
    "shots": [
     {
-     "still": {
-      "subject": "the white marble hall of private audience in the Red Fort with carved arches and gold",
-      "moment": "the Mughal court",
-      "people": "Mughal courtiers in white jamas and turbans, at a distance",
-      "setting": "17th-century Mughal Delhi: the Red Fort's white marble Diwan-i-Khas hall, carved arches, silk carpets, a jewelled throne under a canopy",
-      "weather": "still air indoors",
-      "light": "golden-hour light, long shadows, warm rim light",
-      "camera": "wide symmetric shot, 24 mm lens",
-      "grade": "rich gold and deep black, warm amber highlights, cinematic documentary look",
-      "details": "pietra dura flowers, silk carpets, a jewelled throne under a canopy",
-      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
-     },
+     "search": "Diwan-i-Khas Red Fort",
+     "pick": 2,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -4043,7 +4020,7 @@
    "narration": "వాళ్లు కాకుండా ఇంకెవరూ... ఒక్క రూపాయి వెండిని కూడా నాణెంగా మార్చే ధైర్యం చేయలేదు!",
    "narration_roman": "Vaallu kaakundaa inkevaroo... okka roopaayi vendini kooda naanemgaa maarche dhairyam cheyaledhu!",
    "chapter": 5,
-   "search": "gold coins treasure",
+   "search": "Mughal silver rupee",
    "visual_type": "ai_image",
    "visual": "English and Dutch traders turned away at the mint gate",
    "shots": [
@@ -4061,6 +4038,14 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face, readable text"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "Mughal silver rupee",
+     "pick": 3,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 117
@@ -4097,31 +4082,32 @@
    "chapter": 5,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
-   "visual": "a will and a ledger on a mahogany desk with stacks of railway bonds",
-   "shots": [
-    {
-     "still": {
-      "subject": "a will and a ledger on a mahogany desk with stacks of railway bonds",
-      "moment": "the fortune",
-      "people": "no people visible",
-      "setting": "a 19th-century New York study",
-      "weather": "grey sky, coal smoke",
-      "light": "gas lamp light",
-      "camera": "top-down shot, 50 mm lens",
-      "grade": "slightly desaturated period tones, soft film grain",
-      "details": "a fountain pen, wax seal, gas lamp",
-      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face, readable text"
-     },
-     "motion": "zoom_in"
+   "visual": "checklist: వాండర్‌బిల్ట్, 1877",
+   "seed_beat": 119,
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "వాండర్‌బిల్ట్, 1877",
+     "items": [
+      {
+       "text": "ఆస్తి అంచనా: 10 కోట్ల డాలర్లు",
+       "ok": true,
+       "at": 1.6
+      },
+      {
+       "text": "యూనివర్సిటీకి: 10 లక్షల డాలర్లు",
+       "ok": true,
+       "at": 3.2
+      }
+     ]
     }
-   ],
-   "seed_beat": 119
+   }
   },
   {
    "narration": "చనిపోయే ముందు ఒక యూనివర్సిటీకి ఒక మిలియన్ డాలర్లు ఇచ్చాడు. అదే వాండర్‌బిల్ట్ యూనివర్సిటీ.",
    "narration_roman": "Chanipoye mundhu oka university ki oka million dollarlu icchaadu. Adhe Vanderbilt University.",
    "chapter": 5,
-   "search": "Vanderbilt University Kirkland Hall",
+   "search": "Kirkland Hall Vanderbilt",
    "visual_type": "ai_image",
    "visual": "the first brick building of a new university in 1870s Nashville, students in frock coats",
    "shots": [
@@ -4139,6 +4125,14 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "Kirkland Hall Vanderbilt",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 120
@@ -4441,6 +4435,12 @@
    "from": 93,
    "to": 100,
    "title": "బంగారంతో నిండిన గదులు... విజయనగరం! | Vijayanagara's gold"
+  },
+  {
+   "from": 101,
+   "to": 107,
+   "title": "చక్రవర్తికే బాకీ ఉత్తరం రాశాడు! | Jakob Fugger Telugu",
+   "comment": "చక్రవర్తికే బాకీ తీర్చమని ఉత్తరం రాసే ధైర్యం మీకు ఉంటుందా? కామెంట్‌లో చెప్పండి."
   }
  ],
  "thumbnail_design": {

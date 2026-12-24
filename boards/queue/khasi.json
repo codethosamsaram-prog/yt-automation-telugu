@@ -2871,24 +2871,30 @@
    "chapter": 3,
    "search": "living root bridge Meghalaya",
    "visual_type": "ai_image",
-   "visual": "a deep rainforest valley with several root bridges visible along a river far below",
-   "shots": [
-    {
-     "still": {
-      "subject": "a deep rainforest valley with several root bridges visible along a river far below",
-      "moment": "the valleys",
-      "people": "no people visible",
-      "setting": "a deep rainforest gorge in the Khasi Hills of Meghalaya: a boulder-strewn river, giant mossy rocks, ferns, betel-nut palms and huge Indian rubber trees (Ficus elastica) on both banks, waterfalls in the mist",
-      "weather": "after the rain: thick drifting mist, dripping leaves",
-      "light": "soft diffused light through the forest canopy, green bounce light",
-      "camera": "aerial wide shot, 24 mm lens",
-      "grade": "warm earth tones and soft greens, gentle contrast",
-      "details": "layers of mist, waterfalls, dense canopy",
-      "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
-     },
-     "motion": "zoom_in"
+   "visual": "checklist: సైంటిస్టుల లెక్క",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "సైంటిస్టుల లెక్క",
+     "items": [
+      {
+       "text": "74 వంతెనల పరిశీలన",
+       "ok": true,
+       "at": 0.4
+      },
+      {
+       "text": "71 వంతెనల చోటు గుర్తించారు",
+       "ok": true,
+       "at": 1.3
+      },
+      {
+       "text": "68 వర్షారణ్య లోయల్లోనే",
+       "ok": true,
+       "at": 2.6
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "పొడవు రెండు మీటర్ల నుంచి... దాదాపు ఫిఫ్టీ త్రీ మీటర్ల వరకూ!",

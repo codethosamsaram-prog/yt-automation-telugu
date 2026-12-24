@@ -592,7 +592,7 @@
    "narration": "భక్తుల నమ్మకం ప్రకారం, దాని కోసం స్తంభాన్నే తీసేశారట.",
    "narration_roman": "Bhakthula nammakam prakaaram, dhaani kosam sthambhaanne theeseshaarata.",
    "chapter": 0,
-   "search": "Yaganti Nandi",
+   "search": "Yaganti Umamahesvara temple 105",
    "visual_type": "ai_image",
    "visual": "a gap in a row of granite pillars beside a huge stone Nandi",
    "shots": [
@@ -612,8 +612,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_in"
+     "search": "Yaganti Umamahesvara temple 105",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -621,7 +625,7 @@
    "narration": "కానీ రెండు వేల ఇరవై ఒకటిలో... నంది మీద దూలం విరిగింది!",
    "narration_roman": "Kaani rendu vela iravai okatilo... Nandi meedha dhoolam virigindhi!",
    "chapter": 0,
-   "search": "Yaganti Nandi",
+   "search": "Yaganti Umamahesvara temple 155",
    "visual_type": "ai_image",
    "visual": "a cracked granite ceiling beam right above a huge stone Nandi",
    "reveal": true,
@@ -644,8 +648,12 @@
      "cue": "దూలం"
     },
     {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_out"
+     "search": "Yaganti Umamahesvara temple 155",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -703,7 +711,7 @@
    "narration": "ఈ వీడియోలో ఒక్క పుకారు కూడా నమ్మకుండా, రికార్డులే చూద్దాం.",
    "narration_roman": "Ee videolo okka pukaaru kuudaa nammakundaa, recordule chooddhaam.",
    "chapter": 0,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Umamahesvara temple 09",
    "visual_type": "ai_image",
    "visual": "old government files and a steel measuring tape on a desk",
    "shots": [
@@ -723,7 +731,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Uma-Maheswaraswami Temple Yaganti",
+     "search": "Yaganti Umamahesvara temple 09",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -815,7 +827,7 @@
    "narration": "గుడిలో శివుడు లింగం కాదు, పార్వతితో కలిసి ఒకే రాతి విగ్రహం.",
    "narration_roman": "Gudilo Shivudu lingam kaadhu, Paarvathitho kalisi oke raathi vigraham.",
    "chapter": 0,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Umamahesvara temple 128",
    "visual_type": "ai_image",
    "visual": "one stone idol of Shiva and Parvati carved together from a single rock, lit by brass lamps",
    "shots": [
@@ -835,8 +847,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Uma-Maheswaraswami Temple Yaganti",
-     "motion": "zoom_out"
+     "search": "Yaganti Umamahesvara temple 128",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -844,7 +860,7 @@
    "narration": "కొండ నుంచి ఏడాది పొడవునా నీళ్ళు ఆగకుండా వస్తూనే ఉంటాయి.",
    "narration_roman": "Konda nunchi edaadhi podavunaa neellu aagakundaa vasthune untaayi.",
    "chapter": 0,
-   "search": "Yaganti pushkarini",
+   "search": "Yaganti Umamahesvara temple 86",
    "visual_type": "ai_image",
    "visual": "a stone Nandi-head spout pouring spring water into a stepped temple pond",
    "shots": [
@@ -864,9 +880,12 @@
      "motion": "zoom_in"
     },
     {
-     "footage": "temple pond india",
-     "search": "Yaganti pushkarini",
-     "motion": "zoom_in"
+     "search": "Yaganti Umamahesvara temple 86",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -926,14 +945,17 @@
    "narration": "నంది నిజంగా పెరుగుతోందా? చివరికి రికార్డులు ఒక షాకింగ్ ఆన్సర్ ఇస్తాయి.",
    "narration_roman": "Nandi nijamgaa perugutondhaa? Chivariki recordulu oka shocking answer isthaayi.",
    "chapter": 0,
-   "search": "Erramala hills Kurnool",
+   "search": "Yaganti Basavanna",
    "visual_type": "ai_image",
    "visual": "Erramala hills Kurnool",
    "shots": [
     {
-     "footage": "andhra pradesh hills",
-     "search": "Erramala hills Kurnool",
-     "motion": "pan_right"
+     "search": "Yaganti Basavanna",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -941,7 +963,7 @@
    "narration": "సరే, ముందు ఆ ప్రదేశాన్ని చూద్దాం. బనగానపల్లె నుంచి పదకొండు కిలోమీటర్లు.",
    "narration_roman": "Sare, mundhu aa pradheshaanni chooddhaam. Banaganapalle nunchi padhakondu kilometerlu.",
    "chapter": 1,
-   "search": "Erramala hills Kurnool",
+   "search": "Yaganti Umamahesvara temple 173",
    "visual_type": "ai_image",
    "visual": "a narrow road winding into rocky hills towards a temple tower at the foot of a cliff",
    "shots": [
@@ -961,8 +983,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Erramala hills Kurnool",
-     "motion": "zoom_in"
+     "search": "Yaganti Umamahesvara temple 173",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -970,14 +996,17 @@
    "narration": "గవర్నమెంట్ సైట్ చెప్పేది ఇదే: చుట్టూ గుహలు, జలపాతాలు, ప్రకృతి.",
    "narration_roman": "Government site cheppedhi idhe: chuttoo guhalu, jalapaathaalu, prakruthi.",
    "chapter": 1,
-   "search": "Erramala hills Kurnool",
+   "search": "Andhra's Yaganti caves",
    "visual_type": "ai_image",
    "visual": "Erramala hills Kurnool",
    "shots": [
     {
-     "footage": "waterfall india rocks",
-     "search": "Erramala hills Kurnool",
-     "motion": "zoom_in"
+     "search": "Andhra's Yaganti caves",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     },
     {
      "still": {
@@ -1082,14 +1111,17 @@
    "narration": "ఆ నీళ్ళతో మామిడి, కొబ్బరి తోటలు పండేవని, అప్పుడే రాశారు.",
    "narration_roman": "Aa neellatho maamidi, kobbari thotalu pandevani, appude raashaaru.",
    "chapter": 1,
-   "search": "Erramala hills Kurnool",
+   "search": "Yaganti Temple 6369268049",
    "visual_type": "ai_image",
    "visual": "Erramala hills Kurnool",
    "shots": [
     {
-     "footage": "mango orchard india",
-     "search": "Erramala hills Kurnool",
-     "motion": "zoom_in"
+     "search": "Yaganti Temple 6369268049",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     },
     {
      "still": {
@@ -1138,14 +1170,17 @@
    "narration": "చుట్టుపక్కల ఎన్నో తోటలకి, ఆ ఒక్క ఊటే నీళ్ళిచ్చేదని రాశారు.",
    "narration_roman": "Chuttupakkala enno thotalaki, aa okka oote neellicchedhani raashaaru.",
    "chapter": 1,
-   "search": "Erramala hills Kurnool",
+   "search": "Yaganti",
    "visual_type": "ai_image",
    "visual": "Erramala hills Kurnool",
    "shots": [
     {
-     "footage": "india village farm irrigation",
-     "search": "Erramala hills Kurnool",
-     "motion": "pan_right"
+     "search": "Yaganti",
+     "pick": 4,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1153,7 +1188,7 @@
    "narration": "ఆ ఊటే ఇప్పుడు అగస్త్య పుష్కరిణి. టూరిజం మినిస్ట్రీ రాసింది ఇదే.",
    "narration_roman": "Aa oote ippudu Agasthya Pushkarini. Tourism ministry raasindhi idhe.",
    "chapter": 1,
-   "search": "Yaganti pushkarini",
+   "search": "Yaganti Umamahesvara temple 87",
    "visual_type": "ai_image",
    "visual": "a square stepped stone pond under a cliff with clear green water",
    "shots": [
@@ -1173,8 +1208,12 @@
      "motion": "zoom_out"
     },
     {
-     "search": "Yaganti pushkarini",
-     "motion": "zoom_in"
+     "search": "Yaganti Umamahesvara temple 87",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1258,7 +1297,7 @@
    "narration": "లెక్క చూస్తే, ఈ నీళ్ళు ఎక్కడి నుంచి వస్తాయో... ఎవరూ పక్కాగా కొలవలేదు.",
    "narration_roman": "Lekka chusthe, ee neellu ekkadi nunchi vasthaayo... evaroo pakkaagaa kolavaledhu.",
    "chapter": 1,
-   "search": "Yaganti pushkarini",
+   "search": "Yaganti 10",
    "visual_type": "ai_image",
    "visual": "a dark crack in the limestone above the pond, water stains on the rock",
    "shots": [
@@ -1278,8 +1317,12 @@
      "motion": "zoom_out"
     },
     {
-     "search": "Yaganti pushkarini",
-     "motion": "zoom_out"
+     "search": "Yaganti 10",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1338,13 +1381,17 @@
    "narration": "ఒకటి ఉమామహేశ్వర గుడి. ఇంకోటి, కొండలో ఉన్న పాత గుహాలయం.",
    "narration_roman": "Okati Umaamaheshwara gudi. Inkoti, kondalo unna paatha guhaalayam.",
    "chapter": 1,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Umamahesvara temple 175",
    "visual_type": "ai_image",
    "visual": "Uma-Maheswaraswami Temple Yaganti",
    "shots": [
     {
-     "search": "Uma-Maheswaraswami Temple Yaganti",
-     "motion": "zoom_in"
+     "search": "Yaganti Umamahesvara temple 175",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     },
     {
      "still": {
@@ -1443,18 +1490,25 @@
    "narration": "మూడు వేల రెండు వందల ఇరవై తొమ్మిది మీటర్ల పొడవు. ఇండియాలో రెండో పెద్ద సహజ గుహలు అని జిల్లా సైట్ చెప్తుంది.",
    "narration_roman": "Moodu vela rendu vandhala iravai thommidhi meetarla podavu. Indialo rendo peddha sahaja guhalu ani jillaa site chepthundhi.",
    "chapter": 1,
-   "search": "Belum Caves",
+   "search": "Belum Caves S-AP-255",
    "visual_type": "ai_image",
    "visual": "Belum Caves",
    "shots": [
     {
-     "search": "Belum Caves",
-     "motion": "zoom_in"
+     "search": "Belum Caves S-AP-255",
+     "pick": 2,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     },
     {
-     "footage": "cave india",
-     "search": "Belum Caves",
-     "motion": "zoom_in"
+     "search": "Belum Caves Andhra Pradesh 001",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "callout": "3,229 m",
@@ -1489,13 +1543,17 @@
    "narration": "మొదటి ప్లేస్ మేఘాలయ గుహలది. రెండో ప్లేస్ మన బెలూం గుహలది.",
    "narration_roman": "Modhati place Meghaalaya guhaladhi. Rendo place mana Beloom guhaladhi.",
    "chapter": 1,
-   "search": "Belum Caves",
+   "search": "Belum caves entrance",
    "visual_type": "ai_image",
    "visual": "Belum Caves",
    "shots": [
     {
-     "search": "Belum Caves",
-     "motion": "pan_right"
+     "search": "Belum caves entrance",
+     "pick": 2,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1503,7 +1561,7 @@
    "narration": "ఇక్కడే మొదటి ప్రశ్న వస్తుంది. ఈ గుడి అసలు ఎంత పాతది?",
    "narration_roman": "Ikkade modhati prashna vasthundhi. Ee gudi asalu entha paathadhi?",
    "chapter": 1,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Umamahesvara temple 15",
    "visual_type": "ai_image",
    "visual": "the carved stone gopuram of the temple against a blue sky",
    "shots": [
@@ -1523,7 +1581,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Uma-Maheswaraswami Temple Yaganti",
+     "search": "Yaganti Umamahesvara temple 15",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -1532,13 +1594,17 @@
    "narration": "టూరిజం మినిస్ట్రీ సైట్ ఏమో, ఐదు ఆరు శతాబ్దాల నాటిదని రాసింది.",
    "narration_roman": "Tourism ministry site emo, aidhu aaru shathaabdhaala naatidhani raasindhi.",
    "chapter": 1,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Umamahesvara temple 03",
    "visual_type": "ai_image",
    "visual": "Uma-Maheswaraswami Temple Yaganti",
    "shots": [
     {
-     "search": "Uma-Maheswaraswami Temple Yaganti",
-     "motion": "pan_right"
+     "search": "Yaganti Umamahesvara temple 03",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1567,7 +1633,7 @@
    "narration": "రాక్ ఆర్ట్ మీద రాసిన ఒక జర్నల్ పేపర్ కూడా పదిహేనో శతాబ్దమనే అంటోంది.",
    "narration_roman": "Rock art meedha raasina oka journal paper kuudaa padhihēno shathaabdhamane antondhi.",
    "chapter": 1,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Umamahesvara temple 48",
    "visual_type": "ai_image",
    "visual": "an anthropology journal open at a page with a map of three valleys",
    "shots": [
@@ -1587,8 +1653,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Uma-Maheswaraswami Temple Yaganti",
-     "motion": "zoom_out"
+     "search": "Yaganti Umamahesvara temple 48",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1596,7 +1666,7 @@
    "narration": "విజయనగర రాజులు హరిహర బుక్కరాయల కాలంలో కట్టారని, పేపర్లు రాస్తాయి.",
    "narration_roman": "Vijayanagara raajulu Harihara Bukkaraayala kaalamlo kattaarani, paperlu raasthaayi.",
    "chapter": 1,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Umamahesvara temple 43",
    "visual_type": "ai_image",
    "visual": "a Vijayanagara-style carved pillar with a rearing yali and riders",
    "shots": [
@@ -1616,8 +1686,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Vijayanagara temple pillar",
-     "motion": "pan_left"
+     "search": "Yaganti Umamahesvara temple 43",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1650,7 +1724,7 @@
    "narration": "ఇప్పుడు గర్భగుడిలోకి వెళ్దాం. ఇక్కడే మొదటి షాక్ ఉంది.",
    "narration_roman": "Ippudu garbhagudiloki veldhaam. Ikkade modhati shock undhi.",
    "chapter": 2,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Umamahesvara temple 141",
    "visual_type": "ai_image",
    "visual": "a dark stone corridor leading to a lit sanctum doorway",
    "shots": [
@@ -1670,8 +1744,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Uma-Maheswaraswami Temple Yaganti",
-     "motion": "zoom_out"
+     "search": "Yaganti Umamahesvara temple 141",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1762,7 +1840,7 @@
    "narration": "అందుకే ఈ స్వామి పేరు, ఉమామహేశ్వరుడు. ఊరి వాళ్ళకి మాత్రం యాగంటి స్వామి.",
    "narration_roman": "Andhuke ee swaami peru, Umaamaheshwarudu. Oori vaallaki maathram Yaganti swaami.",
    "chapter": 2,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Umamahesvara temple 140",
    "visual_type": "ai_image",
    "visual": "pilgrims climbing worn stone steps to a temple gate at sunrise",
    "shots": [
@@ -1782,8 +1860,11 @@
      "motion": "zoom_in"
     },
     {
-     "footage": "hindu temple devotees india",
-     "search": "Uma-Maheswaraswami Temple Yaganti",
+     "search": "Yaganti Umamahesvara temple 140",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1792,18 +1873,25 @@
    "narration": "ఇక్కడ మహాశివరాత్రికి, చుట్టుపక్కల జిల్లాల నుంచి జనం పోటెత్తుతారు.",
    "narration_roman": "Ikkada Mahaashivaraathriki, chuttupakkala jillaala nunchi janam potetthuthaaru.",
    "chapter": 2,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Umamahesvara temple 71",
    "visual_type": "ai_image",
    "visual": "Uma-Maheswaraswami Temple Yaganti",
    "shots": [
     {
-     "footage": "maha shivaratri temple crowd",
-     "search": "Uma-Maheswaraswami Temple Yaganti",
+     "search": "Yaganti Umamahesvara temple 71",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     },
     {
-     "search": "Uma-Maheswaraswami Temple Yaganti",
-     "motion": "pan_left"
+     "search": "Yaganti Umamahesvara temple 196",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1847,14 +1935,17 @@
    "narration": "అందులో ఒక రోజు పేరే నందికోల ఉత్సవం. ఈ ఊరి కథ మొత్తం నంది చుట్టూనే.",
    "narration_roman": "Andhulo oka roju pere Nandikola uthsavam. Ee oori katha mottham Nandi chuttoone.",
    "chapter": 2,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Umamahesvara temple 134",
    "visual_type": "ai_image",
    "visual": "Uma-Maheswaraswami Temple Yaganti",
    "shots": [
     {
-     "footage": "temple festival chariot india",
-     "search": "Uma-Maheswaraswami Temple Yaganti",
-     "motion": "zoom_in"
+     "search": "Yaganti Umamahesvara temple 134",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     },
     {
      "still": {
@@ -1994,7 +2085,7 @@
    "narration": "ఆయన జీవిత కథ ప్రకారం, ఒకరోజు అచ్చమ్మని యాగంటి గుడికి తీసుకెళ్ళారు.",
    "narration_roman": "Aayana jeevitha katha prakaaram, okaroju Acchammani Yaganti gudiki theesukellaaru.",
    "chapter": 2,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Cave Temple Kurnool 002",
    "visual_type": "ai_image",
    "visual": "a saint and an elderly village woman in a cotton saree walking towards a temple under cliffs, seen from behind",
    "shots": [
@@ -2014,8 +2105,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Uma-Maheswaraswami Temple Yaganti",
-     "motion": "zoom_out"
+     "search": "Yaganti Cave Temple Kurnool 002",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2048,7 +2143,7 @@
    "narration": "ఆమె అడిగిన ప్రశ్న సింపుల్. దేవుడు ఆడా, మగా?",
    "narration_roman": "Aame adigina prashna simple. Dhevudu aadaa, magaa?",
    "chapter": 2,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Umamahesvara temple 137",
    "visual_type": "ai_image",
    "visual": "an elderly woman in a cotton saree with folded hands, seen from behind, before a seated saint",
    "shots": [
@@ -2068,7 +2163,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Uma-Maheswaraswami Temple Yaganti",
+     "search": "Yaganti Umamahesvara temple 137",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -2148,7 +2247,7 @@
    "narration": "కలియుగం చివర్లో, రాతి నంది కదిలి, రంకె వేసి కాలు దువ్వుతుందట.",
    "narration_roman": "Kaliyugam chivarlo, raathi Nandi kadhili, ranke vesi kaalu dhuvvuthundhata.",
    "chapter": 2,
-   "search": "Yaganti Nandi",
+   "search": "Yaganti Umamahesvara temple 118",
    "visual_type": "ai_image",
    "visual": "the huge stone Nandi in near darkness, one lamp flickering at its front hoof",
    "shots": [
@@ -2170,7 +2269,11 @@
      "label_te": "కలియుగం చివర"
     },
     {
-     "search": "Yaganti Nandi",
+     "search": "Yaganti Umamahesvara temple 118",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -2179,13 +2282,17 @@
    "narration": "ఆ రాతి నంది యాగంటి బసవన్నే అని, చాలామంది భక్తుల నమ్మకం.",
    "narration_roman": "Aa raathi Nandi Yaganti Basavanne ani, chaalaamandhi bhakthula nammakam.",
    "chapter": 2,
-   "search": "Yaganti Nandi",
+   "search": "Nandi at Yaganti Temple",
    "visual_type": "ai_image",
    "visual": "Yaganti Nandi",
    "shots": [
     {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_in"
+     "search": "Nandi at Yaganti Temple",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     },
     {
      "still": {
@@ -2234,7 +2341,7 @@
    "narration": "ఇక్కడే అసలు కథ మొదలైంది. ఈ నంది సైజ్ ఎంత?",
    "narration_roman": "Ikkade asalu katha modhalaindhi. Ee Nandi size entha?",
    "chapter": 3,
-   "search": "Yaganti Nandi",
+   "search": "Yaganti Umamahesvara temple 127",
    "visual_type": "ai_image",
    "visual": "a steel measuring tape stretched along the side of a huge stone Nandi",
    "shots": [
@@ -2256,8 +2363,12 @@
      "label_te": "ఎంత పెద్దది?"
     },
     {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_out"
+     "search": "Yaganti Umamahesvara temple 127",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2315,7 +2426,7 @@
    "narration": "పదిహేను అడుగులు అంటే, రెండు ఆటోలు వరసగా పెట్టినంత పొడవు.",
    "narration_roman": "Padhihēnu adugulu ante, rendu autolu varasagaa pettinantha podavu.",
    "chapter": 3,
-   "search": "Yaganti Nandi",
+   "search": "Yaganti Umamahesvara temple 117",
    "visual_type": "ai_image",
    "visual": "two yellow-and-black auto rickshaws parked one behind the other on a village road",
    "shots": [
@@ -2335,8 +2446,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_out"
+     "search": "Yaganti Umamahesvara temple 117",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2369,7 +2484,7 @@
    "narration": "ఇంకో చిన్న విషయం. ఒక పేజీ నంద్యాల నుంచి యాభై ఎనిమిది కిలోమీటర్లు అంటుంది.",
    "narration_roman": "Inko chinna vishayam. Oka page Nandhyaala nunchi yaabhai enimidhi kilometerlu antundhi.",
    "chapter": 3,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Umamahesvara temple 08",
    "visual_type": "ai_image",
    "visual": "two printed pages side by side with the same paragraph, one number circled on each",
    "shots": [
@@ -2389,7 +2504,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Uma-Maheswaraswami Temple Yaganti",
+     "search": "Yaganti Umamahesvara temple 08",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -2449,7 +2568,7 @@
    "narration": "కానీ ఒక్క విషయం గమనించండి. ఆ కొలత ఎప్పుడు తీశారో, తేదీ లేదు.",
    "narration_roman": "Kaani okka vishayam gamaninchandi. Aa kolatha eppudu theeshaaro, thedhee ledhu.",
    "chapter": 3,
-   "search": "Yaganti Nandi",
+   "search": "Yaganti Umamahesvara temple 130",
    "visual_type": "ai_image",
    "visual": "a measurement note on old paper with an empty space where the date should be",
    "reveal": true,
@@ -2470,8 +2589,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_out"
+     "search": "Yaganti Umamahesvara temple 130",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2522,10 +2645,6 @@
       "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore, a real person's face"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_in"
     }
    ]
   },
@@ -2533,7 +2652,7 @@
    "narration": "ఆ ఏ ఎస్ ఐ రిపోర్ట్ కోసం, మేం వెతికాం. ఎక్కడా దొరకలేదు.",
    "narration_roman": "Aa A S I report kosam, mem vethikaam. Ekkadaa dhorakaledhu.",
    "chapter": 3,
-   "search": "Yaganti Nandi",
+   "search": "Yaganti Umamahesvara temple 139",
    "visual_type": "ai_image",
    "visual": "an empty steel archive drawer pulled open, a few dusty folders",
    "shots": [
@@ -2553,8 +2672,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_out"
+     "search": "Yaganti Umamahesvara temple 139",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2618,7 +2741,7 @@
    "narration": "రెండు వేల నాలుగు నుంచి ఏడు మధ్య, గుడికి, మండపాలకి కెమికల్ ప్రిజర్వేషన్ చేశారు.",
    "narration_roman": "Rendu vela naalugu nunchi edu madhya, gudiki, mandapaalaki chemical preservation chesaaru.",
    "chapter": 3,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Umamahesvara temple 61",
    "visual_type": "ai_image",
    "visual": "a conservator's gloved hand cleaning carved stone with a soft brush",
    "shots": [
@@ -2638,8 +2761,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Uma-Maheswaraswami Temple Yaganti",
-     "motion": "zoom_out"
+     "search": "Yaganti Umamahesvara temple 61",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2672,7 +2799,7 @@
    "narration": "ఒక్క మాటలో చెప్పాలంటే, పెరుగుదల ఒక నమ్మకం. కొలత మాత్రం ఎక్కడా లేదు.",
    "narration_roman": "Okka maatalo cheppaalante, perugudhala oka nammakam. Kolatha maathram ekkadaa ledhu.",
    "chapter": 3,
-   "search": "Yaganti Nandi",
+   "search": "Yaganti Umamahesvara temple 191",
    "visual_type": "ai_image",
    "visual": "the stone Nandi's profile against a lit doorway",
    "shots": [
@@ -2692,8 +2819,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_out"
+     "search": "Yaganti Umamahesvara temple 191",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2810,7 +2941,7 @@
    "narration": "ఆ స్తంభం ఎప్పుడు, ఎవరు తీశారో... ఏ రికార్డూ చెప్పడం లేదు.",
    "narration_roman": "Aa sthambham eppudu, evaru theeshaaro... e recordoo cheppadam ledhu.",
    "chapter": 3,
-   "search": "Yaganti Nandi",
+   "search": "Yaganti Umamahesvara temple 62",
    "visual_type": "ai_image",
    "visual": "a thick register open at a blank page",
    "shots": [
@@ -2830,8 +2961,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_out"
+     "search": "Yaganti Umamahesvara temple 62",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 78
@@ -2868,7 +3003,7 @@
    "narration": "అది నంది పెరగడం కాదు. నంది నెత్తి మీద, దూలం విరగడం.",
    "narration_roman": "Adhi Nandi peragadam kaadhu. Nandi netthi meedha, dhoolam viragadam.",
    "chapter": 3,
-   "search": "Yaganti Nandi",
+   "search": "Yaganti Umamahesvara temple 165",
    "visual_type": "ai_image",
    "visual": "the broken end of a granite beam hanging over the bull's hump",
    "shots": [
@@ -2888,8 +3023,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_out"
+     "search": "Yaganti Umamahesvara temple 165",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 80
@@ -2993,7 +3132,7 @@
    "narration": "ఎవరికీ ఏమీ కాలేదు. ఒక్కరికీ దెబ్బ తగల్లేదు.",
    "narration_roman": "Evarikee emee kaaledhu. Okkarikee dhebba thagalledhu.",
    "chapter": 4,
-   "search": "Yaganti Nandi",
+   "search": "Yaganti Umamahesvara temple 53",
    "visual_type": "ai_image",
    "visual": "the stone bull and the empty mandapam floor after the beam cracked, nobody inside",
    "shots": [
@@ -3013,8 +3152,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_in"
+     "search": "Yaganti Umamahesvara temple 53",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 84
@@ -3023,7 +3166,7 @@
    "narration": "ఏ ఎస్ ఐ అధికారులు వెంటనే, ఇనప పైపులతో దూలానికి సపోర్ట్ పెట్టారు.",
    "narration_roman": "A S I adhikaarulu ventane, inapa paipulatho dhoolaaniki support pettaaru.",
    "chapter": 4,
-   "search": "Yaganti Nandi",
+   "search": "Yaganti Umamahesvara temple 59",
    "visual_type": "ai_image",
    "visual": "steel pipes wedged under a cracked stone beam as a temporary prop",
    "shots": [
@@ -3043,8 +3186,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_out"
+     "search": "Yaganti Umamahesvara temple 59",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 85
@@ -3079,7 +3226,7 @@
    "narration": "నంది సరిగ్గా ఆ దూలానికి కిందే ఉంది. అందుకే భక్తుల్ని రావద్దన్నారు.",
    "narration_roman": "Nandi sariggaa aa dhoolaaniki kindhe undhi. Andhuke bhakthulni raavaddhannaaru.",
    "chapter": 4,
-   "search": "Yaganti Nandi",
+   "search": "Yaganti Umamahesvara temple 58",
    "visual_type": "ai_image",
    "visual": "a rope barrier across a temple mandapam entrance, the stone bull visible behind",
    "shots": [
@@ -3099,8 +3246,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_in"
+     "search": "Yaganti Umamahesvara temple 58",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 87
@@ -3178,19 +3329,25 @@
    "narration": "ఐదు కిలోమీటర్లు అంటే, మామూలుగా నడిస్తే దాదాపు గంట దూరం. అంత దగ్గర్లో.",
    "narration_roman": "Aidhu kilometerlu ante, maamoolugaa nadisthe dhaadhaapu ganta dhooram. Antha dhaggarlo.",
    "chapter": 4,
-   "search": "Erramala hills Kurnool",
+   "search": "Yaganti Kurnool Andhra Pradesh N-AP-103",
    "visual_type": "ai_image",
    "visual": "Erramala hills Kurnool",
    "shots": [
     {
-     "footage": "india village road walking",
-     "search": "Erramala hills Kurnool",
+     "search": "Yaganti Kurnool Andhra Pradesh N-AP-103",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     },
     {
-     "footage": "india quarry stone",
-     "search": "Erramala hills Kurnool",
-     "motion": "pan_left"
+     "search": "Yaganti Umamahesvara temple 88",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 90
@@ -3260,7 +3417,7 @@
    "narration": "రంగు రాళ్ళు, మొజాయిక్ చిప్స్ కోసం ఇచ్చిన పన్నెండు లీజులు రద్దు చేశారు కూడా.",
    "narration_roman": "Rangu raallu, mosaic chips kosam icchina pannendu leejulu radhdhu chesaaru kuudaa.",
    "chapter": 4,
-   "search": "Erramala hills Kurnool",
+   "search": "Yaganti 6",
    "visual_type": "ai_image",
    "visual": "heaps of coloured stone chips beside an abandoned quarry pit",
    "shots": [
@@ -3280,8 +3437,11 @@
      "motion": "zoom_in"
     },
     {
-     "footage": "stone quarry",
-     "search": "Erramala hills Kurnool",
+     "search": "Yaganti 6",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -3319,7 +3479,7 @@
    "narration": "లేకపోతే, మన వారసత్వ కట్టడాన్ని కోల్పోతాం అని హెచ్చరించారు.",
    "narration_roman": "Lekapothe, mana vaarasathva kattadaanni kolpothaam ani hecchharinchaaru.",
    "chapter": 4,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Umamahesvara temple 64",
    "visual_type": "ai_image",
    "visual": "the temple tower seen through a haze of quarry dust",
    "shots": [
@@ -3339,7 +3499,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Uma-Maheswaraswami Temple Yaganti",
+     "search": "Yaganti Umamahesvara temple 64",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ],
@@ -3402,7 +3566,7 @@
    "narration": "ఒకే దూలం, రెండు డిపార్ట్‌మెంట్లు, రెండు మాటలు.",
    "narration_roman": "Oke dhoolam, rendu departmentlu, rendu maatalu.",
    "chapter": 4,
-   "search": "Yaganti Nandi",
+   "search": "Yaganti Umamahesvara temple 42",
    "visual_type": "ai_image",
    "visual": "the propped-up cracked beam above the bull, two shadows of officials on the wall",
    "shots": [
@@ -3422,8 +3586,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_out"
+     "search": "Yaganti Umamahesvara temple 42",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 98
@@ -3458,7 +3626,7 @@
    "narration": "దూలం విరిగిన వార్త రాగానే, ఊళ్ళో పాత జోస్యం మళ్ళీ గుర్తొచ్చింది.",
    "narration_roman": "Dhoolam virigina vaartha raagaane, oollo paatha josyam malli gurthocchindhi.",
    "chapter": 4,
-   "search": "Uma-Maheswaraswami Temple Yaganti",
+   "search": "Yaganti Umamahesvara temple 182",
    "visual_type": "ai_image",
    "visual": "village elders talking under a tree near the temple gate, seen from far",
    "shots": [
@@ -3478,8 +3646,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Uma-Maheswaraswami Temple Yaganti",
-     "motion": "zoom_out"
+     "search": "Yaganti Umamahesvara temple 182",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 100
@@ -3540,7 +3712,7 @@
    "narration": "ఐదు వందల ఏళ్ళు నిలబడిన దూలం. ఒక్క దెబ్బతో పగిలింది.",
    "narration_roman": "Aidhu vandhala ellu nilabadina dhoolam. Okka dhebbatho pagilindhi.",
    "chapter": 4,
-   "search": "Yaganti Nandi",
+   "search": "Yaganti Umamahesvara temple 47",
    "visual_type": "ai_image",
    "visual": "a close view of the fresh crack running through an ancient granite beam",
    "shots": [
@@ -3562,7 +3734,11 @@
      "label_te": "ఐదు వందల ఏళ్ళు"
     },
     {
-     "search": "Yaganti Nandi",
+     "search": "Yaganti Umamahesvara temple 47",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ],
@@ -4196,14 +4372,17 @@
    "narration": "ఆ తవ్వకాలు జరిగింది జుర్రేరు నది లోయలో. మన యాగంటికి పక్కనే.",
    "narration_roman": "Aa thavvakaalu jarigindhi Jurreru nadhi loyalo. Mana Yagantiki pakkane.",
    "chapter": 5,
-   "search": "Erramala hills Kurnool",
+   "search": "Yaganti Umamahesvara temple 77",
    "visual_type": "ai_image",
    "visual": "Erramala hills Kurnool",
    "shots": [
     {
-     "footage": "india river valley rocks",
-     "search": "Erramala hills Kurnool",
-     "motion": "pan_left"
+     "search": "Yaganti Umamahesvara temple 77",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 124
@@ -4296,14 +4475,17 @@
    "narration": "ఒకే రోడ్డు భక్తుల్ని తెచ్చింది. అదే రోడ్డు, పాత బొమ్మల్ని రిస్క్‌లో పెట్టింది.",
    "narration_roman": "Oke roddu bhakthulni tecchindhi. Adhe roddu, paatha bommalni risk lo pettindhi.",
    "chapter": 5,
-   "search": "Erramala hills Kurnool",
+   "search": "Yaganti cave temple view",
    "visual_type": "ai_image",
    "visual": "Erramala hills Kurnool",
    "shots": [
     {
-     "footage": "india road hills bus",
-     "search": "Erramala hills Kurnool",
-     "motion": "zoom_in"
+     "search": "Yaganti cave temple view",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 128
@@ -4330,10 +4512,6 @@
       "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore, a real person's face"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 129
@@ -4386,10 +4564,6 @@
       "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore, a real person's face"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Yaganti Nandi",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 131
@@ -4482,17 +4656,24 @@
    "narration": "మీరు యాగంటి వెళ్ళారా? ఆ నందిని దగ్గరగా చూశారా? కామెంట్‌లో చెప్పండి.",
    "narration_roman": "Meeru Yaganti vellaaraa? Aa Nandini dhaggaragaa choosaaraa? Comment lo cheppandi.",
    "chapter": 5,
-   "search": "Yaganti Nandi",
+   "search": "Yaganti Umamahesvara temple 56",
    "visual_type": "ai_image",
    "visual": "Uma-Maheswaraswami Temple Yaganti",
    "shots": [
     {
-     "footage": "diya lamp temple",
-     "search": "Uma-Maheswaraswami Temple Yaganti",
-     "motion": "zoom_in"
+     "search": "Yaganti Umamahesvara temple 56",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     },
     {
-     "search": "Yaganti Nandi",
+     "search": "Yaganti Gopuram",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ],

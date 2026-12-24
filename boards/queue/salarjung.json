@@ -3111,29 +3111,36 @@
    "chapter": 4,
    "search": "Salar Jung Museum arms",
    "visual_type": "ai_image",
-   "visual": "Salar Jung Museum arms and armour",
-   "shots": [
-    {
-     "search": "Salar Jung Museum arms and armour",
-     "motion": "zoom_in"
-    },
-    {
-     "still": {
-      "subject": "a museum wall of Mughal swords, shields and a jade archer's ring in a showcase",
-      "moment": "imperial weapons",
-      "people": "no people visible",
-      "setting": "a museum gallery in Hyderabad at night: dark walls, spotlit glass showcases, polished stone floor, brass name plates",
-      "weather": "still air indoors",
-      "light": "a single warm museum spotlight from above, deep shadows around",
-      "camera": "medium shot, 50 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, rich museum documentary look",
-      "details": "damascus steel patterns, gold koftgari, a round shield",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
-     "motion": "pan_left"
+   "visual": "checklist: మ్యూజియంలో మొఘల్ వస్తువులు",
+   "seed_beat": 86,
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "మ్యూజియంలో మొఘల్ వస్తువులు",
+     "items": [
+      {
+       "text": "జహంగీర్ బాకు (అని చెబుతారు)",
+       "ok": true,
+       "at": 0.4
+      },
+      {
+       "text": "నూర్జహాన్ పండ్ల కత్తి",
+       "ok": true,
+       "at": 1.1
+      },
+      {
+       "text": "షాజహాన్ పేరుతో ఆయుధాలు",
+       "ok": true,
+       "at": 1.8
+      },
+      {
+       "text": "ఔరంగజేబు పేరుతో ఆయుధాలు",
+       "ok": true,
+       "at": 2.5
+      }
+     ]
     }
-   ],
-   "seed_beat": 86
+   }
   },
   {
    "narration": "కానీ అన్నిటికంటే పాతది... ఒక చిన్న తెల్లని జేడ్ ఖురాన్ స్టాండ్.",

@@ -639,7 +639,7 @@
    "narration": "ఎనిమిది రోజుల ముందే, మూడు నెలల ముట్టడి తర్వాత ఆ కోట పడిపోయింది.",
    "narration_roman": "Enimidhi rojula mundhe, moodu nelala muttadi tharvaatha aa kota padipoyindhi.",
    "chapter": 0,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0044",
    "visual_type": "ai_image",
    "visual": "a half-battered fort gate with splintered wooden doors and fallen stones",
    "shots": [
@@ -661,7 +661,11 @@
      "label_te": "మూడు నెలల ముట్టడి"
     },
     {
-     "search": "Gandikota fort",
+     "search": "Gandikota Fort Cuddapah PIC 0044",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -717,7 +721,7 @@
    "narration": "ఇంకా షాకింగ్ విషయం... ఆ ఊరి గుడిలోని ఆరు రాగి విగ్రహాలు అస్సలు కరగలేదట.",
    "narration_roman": "Inkaa shocking vishayam... aa oori gudiloni aaru raagi vigrahaalu assalu karagaledhata.",
    "chapter": 0,
-   "search": "Madhavaraya temple Gandikota",
+   "search": "Temple Gandikota 172133",
    "visual_type": "ai_image",
    "visual": "large copper temple figures standing untouched in the shadows beside a glowing furnace",
    "reveal": true,
@@ -740,8 +744,12 @@
      "label_te": "ఆరు విగ్రహాలు"
     },
     {
-     "search": "Madhavaraya temple Gandikota",
-     "motion": "zoom_out"
+     "search": "Temple Gandikota 172133",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -802,7 +810,7 @@
    "narration": "కానీ ఆ పాత కోట అసలు కథ, మన రాయలసీమలో కూడా చాలామందికి తెలీదు.",
    "narration_roman": "Kaani aa paatha kota asalu katha, mana Raayalaseemalo kuudaa chaalaamandhiki theliidhu.",
    "chapter": 0,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0054",
    "visual_type": "ai_image",
    "visual": "an old leather-bound travel book open beside a colonial district gazetteer",
    "shots": [
@@ -822,8 +830,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0054",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -920,18 +932,25 @@
    "narration": "కోట ఎవరు కట్టారు, ఎలా పడింది, ఆ విగ్రహాలకి ఏమైంది. మూడూ చూద్దాం.",
    "narration_roman": "Kota evaru kattaaru, elaa padindhi, aa vigrahaalaki emaindhi. Mooduu chooddhaam.",
    "chapter": 0,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0153",
    "visual_type": "ai_image",
    "visual": "Gandikota fort",
    "shots": [
     {
-     "footage": "gandikota",
-     "search": "Gandikota fort",
-     "motion": "pan_right"
+     "search": "Gandikota Fort Cuddapah PIC 0153",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0056",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -964,7 +983,7 @@
    "narration": "ముందు ఆ పేరు చూద్దాం. గండి అంటే లోయ, కోట అంటే కోట.",
    "narration_roman": "Mundhu aa peru chooddhaam. Gandi ante loya, kota ante kota.",
    "chapter": 1,
-   "search": "Gandikota gorge Penna river",
+   "search": "Gandikota Fort Cuddapah PIC 0159",
    "visual_type": "ai_image",
    "visual": "a deep red-rock gorge with a fort wall on its rim",
    "shots": [
@@ -986,8 +1005,12 @@
      "label_te": "లోయ + కోట"
     },
     {
-     "search": "Gandikota gorge Penna river",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0159",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -995,7 +1018,7 @@
    "narration": "రెండు తెలుగు మాటలు కలిస్తే, గండికోట. పేరులోనే మొత్తం కథ ఉంది.",
    "narration_roman": "Rendu Telugu maatalu kalisthe, Gandikota. Perulone motham katha undhi.",
    "chapter": 1,
-   "search": "Gandikota gorge Penna river",
+   "search": "Gandikota Fort Cuddapah PIC 0161",
    "visual_type": "ai_image",
    "visual": "sheer layered cliffs of a gorge seen from the river level",
    "shots": [
@@ -1015,9 +1038,12 @@
      "motion": "zoom_in"
     },
     {
-     "footage": "gorge river india",
-     "search": "Gandikota gorge Penna river",
-     "motion": "zoom_in"
+     "search": "Gandikota Fort Cuddapah PIC 0161",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1109,7 +1135,7 @@
    "narration": "రెండు వైపులా రెండు, మూడు వందల అడుగుల ఎత్తైన రాతి గోడలు.",
    "narration_roman": "Rendu vaipulaa rendu, moodu vandala adugula etthaina raathi godalu.",
    "chapter": 1,
-   "search": "Gandikota gorge Penna river",
+   "search": "Gandikota Fort Cuddapah PIC 0163",
    "visual_type": "ai_image",
    "visual": "a sheer cliff face dropping straight into the river",
    "shots": [
@@ -1129,9 +1155,12 @@
      "motion": "zoom_in"
     },
     {
-     "footage": "canyon cliff",
-     "search": "Gandikota gorge Penna river",
-     "motion": "zoom_in"
+     "search": "Gandikota Fort Cuddapah PIC 0163",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1139,7 +1168,7 @@
    "narration": "అంటే ఇరవై, ముప్పై అంతస్తుల బిల్డింగ్ అంత ఎత్తు. కిందకి చూస్తే కళ్లు తిరిగే లోతు.",
    "narration_roman": "Ante iravai, muppai anthasthula building antha etthu. Kindhaki choosthe kallu thirige lothu.",
    "chapter": 1,
-   "search": "Gandikota gorge Penna river",
+   "search": "Gandikota Fort Cuddapah PIC 0168",
    "visual_type": "ai_image",
    "visual": "a lone person's legs at the edge of a sheer gorge, the river tiny far below",
    "shots": [
@@ -1159,8 +1188,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota gorge Penna river",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0168",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1168,7 +1201,7 @@
    "narration": "ఆ నది వెడల్పు దాదాపు రెండు వందల మీటర్లు, అని జిల్లా సైట్ రాసింది.",
    "narration_roman": "Aa nadhi vedalpu dhaadhaapu rendu vandala meterlu, ani jillaa site raasindhi.",
    "chapter": 1,
-   "search": "Gandikota gorge Penna river",
+   "search": "Gandikota Fort Cuddapah PIC 0167",
    "visual_type": "ai_image",
    "visual": "the gorge seen from directly above at noon, the river filling its floor",
    "shots": [
@@ -1188,7 +1221,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota gorge Penna river",
+     "search": "Gandikota Fort Cuddapah PIC 0167",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1218,7 +1255,7 @@
    "narration": "ఆ లోయకి దక్షిణ ఒడ్డున, కొండ కొన మీద కోట గోడలు ఉన్నాయి.",
    "narration_roman": "Aa loyaki dhakshina oddunaa, konda kona meedha kota godalu unnaayi.",
    "chapter": 1,
-   "search": "Gandikota fort",
+   "search": "Gandikota Canyon from Raghunatha Swamy Temple",
    "visual_type": "ai_image",
    "visual": "fort walls running along the very edge of the cliff above the gorge",
    "shots": [
@@ -1238,8 +1275,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_in"
+     "search": "Gandikota Canyon from Raghunatha Swamy Temple",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1273,7 +1314,7 @@
    "narration": "అంత ఎత్తు మీద శత్రువు ఎక్కి రావడం, మామూలు విషయం కాదు.",
    "narration_roman": "Antha etthu meedha shathruvu ekki raavadam, maamuulu vishayam kaadhu.",
    "chapter": 1,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0166",
    "visual_type": "ai_image",
    "visual": "a steep hillside path climbing towards fort walls",
    "shots": [
@@ -1293,8 +1334,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0166",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1302,7 +1347,7 @@
    "narration": "పాత కడప మాన్యువల్ కూడా తేల్చి చెప్పింది, ఒకప్పుడు దీన్ని ఎవరూ గెలవలేరని.",
    "narration_roman": "Paatha Kadapa manual kuudaa thelchi cheppindhi, okappudu dheenni evaruu gelavaleranee.",
    "chapter": 1,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0040",
    "visual_type": "ai_image",
    "visual": "an open 19th-century district manual beside a sketch map of a hill fort",
    "shots": [
@@ -1322,8 +1367,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0040",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1331,7 +1380,7 @@
    "narration": "కానీ పైకి వెళ్తే ఒక సర్‌ప్రైజ్. కొండ మీద ఒక చిన్న మైదానం.",
    "narration_roman": "Kaani paiki velthe oka surprise. Konda meedha oka chinna maidhaanam.",
    "chapter": 1,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0068",
    "visual_type": "ai_image",
    "visual": "a surprising flat green plateau inside fort walls on a hilltop",
    "shots": [
@@ -1351,9 +1400,12 @@
      "motion": "zoom_in"
     },
     {
-     "footage": "india village fields",
-     "search": "Gandikota fort",
-     "motion": "zoom_in"
+     "search": "Gandikota Fort Cuddapah PIC 0068",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1386,7 +1438,7 @@
    "narration": "కోట లోపల రాతి మెట్ల బావులు, రాయల చెరువు అనే కోనేరు కూడా ఉన్నాయి.",
    "narration_roman": "Kota lopala raathi metla baavulu, Raayala cheruvu ane koneru kuudaa unnaayi.",
    "chapter": 1,
-   "search": "Gandikota fort",
+   "search": "Gandikota Kalyani",
    "visual_type": "ai_image",
    "visual": "a deep stone step-well with revetted walls inside a fort",
    "shots": [
@@ -1406,7 +1458,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota Rayala Cheruvu",
+     "search": "Gandikota Kalyani",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1415,7 +1471,7 @@
    "narration": "ఆ కోనేరు ఊటలు ఎప్పుడూ ఎండవు, అని గెజిటీర్ రాసింది.",
    "narration_roman": "Aa koneru ootalu eppuduu endavu, ani gazetteer raasindhi.",
    "chapter": 1,
-   "search": "Gandikota fort",
+   "search": "Gandikota pond",
    "visual_type": "ai_image",
    "visual": "a square stone tank full of clear water under a dry summer sky",
    "shots": [
@@ -1435,8 +1491,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
+     "search": "Gandikota pond",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1502,7 +1562,7 @@
    "narration": "ఆ వజ్రాల కథ, దిమ్మతిరిగేలా ఉంటుంది. దాని దగ్గరికి తర్వాత వస్తాం.",
    "narration_roman": "Aa vajraala katha, dhimmathirigelaa untundhi. Dhaani dhaggariki tharvaatha vasthaam.",
    "chapter": 1,
-   "search": "Gandikota gorge Penna river",
+   "search": "Gandikota Fort Cuddapah PIC 0165",
    "visual_type": "ai_image",
    "visual": "hundreds of shallow pits on a dry riverbed stretching into haze",
    "shots": [
@@ -1522,8 +1582,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota gorge Penna river",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0165",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1556,7 +1620,7 @@
    "narration": "రికార్డుల్లో ఒకటి కాదు, మూడు వేర్వేరు సంవత్సరాలు ఉన్నాయి.",
    "narration_roman": "Recordullo okati kaadhu, moodu vervveru samvathsaraalu unnaayi.",
    "chapter": 2,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0037",
    "visual_type": "ai_image",
    "visual": "three old documents laid side by side, each with a different wax seal",
    "shots": [
@@ -1578,7 +1642,11 @@
      "label_te": "మూడు సంవత్సరాలు"
     },
     {
-     "search": "Gandikota fort",
+     "search": "Gandikota Fort Cuddapah PIC 0037",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -1635,7 +1703,7 @@
    "narration": "కథ ప్రకారం, ఆయన వేటకి వెళ్ళినప్పుడు ఈ కొండని చూశాడు.",
    "narration_roman": "Katha prakaaram, aayana vetaki vellinappudu ee kondani choosaadu.",
    "chapter": 2,
-   "search": "Gandikota gorge Penna river",
+   "search": "Gandikota Fort Cuddapah PIC 0156",
    "visual_type": "ai_image",
    "visual": "a royal hunting party on horses at the rim of a gorge, seen from behind",
    "shots": [
@@ -1655,8 +1723,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota gorge Penna river",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0156",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1664,7 +1736,7 @@
    "narration": "అక్కడి రెండు సెలయేళ్ళు చూసి, ఇది అగస్త్య మహాముని ఉండే చోటు అని విన్నాడట.",
    "narration_roman": "Akkadi rendu selayellu choosi, idhi Agasthya Mahaamuni unde chotu ani vinnaadata.",
    "chapter": 2,
-   "search": "Gandikota gorge Penna river",
+   "search": "Gandikota Fort Cuddapah PIC 0162",
    "visual_type": "ai_image",
    "visual": "two small streams falling down a rock face into the gorge",
    "shots": [
@@ -1684,9 +1756,12 @@
      "motion": "zoom_in"
     },
     {
-     "footage": "waterfall rocks india",
-     "search": "Gandikota gorge Penna river",
-     "motion": "zoom_in"
+     "search": "Gandikota Fort Cuddapah PIC 0162",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1719,7 +1794,7 @@
    "narration": "ఆ పురాణం ఇచ్చిన సంవత్సరం, శాలివాహన శకం పన్నెండు వందల పదమూడు.",
    "narration_roman": "Aa puraanam icchina samvathsaram, Shaalivaahana shakam pannendu vandala padhamoodu.",
    "chapter": 2,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0057",
    "visual_type": "ai_image",
    "visual": "an old palm-leaf with a line of Telugu numerals under a lamp",
    "shots": [
@@ -1739,8 +1814,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0057",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1774,7 +1853,7 @@
    "narration": "గెజిటీర్ ఇంకో పాయింట్ చెప్పింది. ఆ కాక మహారాజు, కాకతీయ రాజే కావచ్చు అని.",
    "narration_roman": "Gazetteer inko point cheppindhi. Aa Kaaka Mahaaraaju, Kaakatheeya raaje kaavacchu ani.",
    "chapter": 2,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0059",
    "visual_type": "ai_image",
    "visual": "a Kakatiya-style carved stone gateway arch standing alone in a field",
    "shots": [
@@ -1795,7 +1874,11 @@
      "label": "KAKATIYA?"
     },
     {
-     "search": "Gandikota fort",
+     "search": "Gandikota Fort Cuddapah PIC 0059",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -1829,7 +1912,7 @@
    "narration": "మూడోది ఇంకా దూరం. ఫెరిష్తా అనే చరిత్రకారుడి ప్రకారం, కోట కట్టింది పదిహేను వందల ఎనభై తొమ్మిదిలో.",
    "narration_roman": "Moododhi inkaa dhooram. Ferishta ane charithrakaarudi prakaaram, kota kattindhi padhihenu vandala enabhai thommidhilo.",
    "chapter": 2,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0065",
    "visual_type": "ai_image",
    "visual": "a Persian chronicle manuscript open beside a 19th-century English book",
    "shots": [
@@ -1850,8 +1933,12 @@
      "label": "1589"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0065",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1916,7 +2003,7 @@
    "narration": "ఇప్పటి పులివెందుల, ప్రొద్దుటూరు తాలూకాలు కూడా ఆ జిల్లాలోనే ఉండేవి.",
    "narration_roman": "Ippati Pulivendula, Proddhutooru thaalookaalu kuudaa aa jillaalone undevi.",
    "chapter": 2,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0069",
    "visual_type": "ai_image",
    "visual": "a wide Rayalaseema plain of fields and villages seen from a fort wall",
    "shots": [
@@ -1936,9 +2023,12 @@
      "motion": "zoom_in"
     },
     {
-     "footage": "andhra pradesh village",
-     "search": "Gandikota fort",
-     "motion": "zoom_in"
+     "search": "Gandikota Fort Cuddapah PIC 0069",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1946,7 +2036,7 @@
    "narration": "పురాణంలో ఇంకో కథ. హరిహర బుక్కరాయలు కాశీ నుంచి గంగాజలం తెస్తున్నారట.",
    "narration_roman": "Puraanamlo inko katha. Harihara Bukkaraayalu Kaashi nunchi Gangaajalam thesthunnaarata.",
    "chapter": 2,
-   "search": "Madhavaraya temple Gandikota",
+   "search": "Madhavaraya Swamy temple Gandikota ruins",
    "visual_type": "ai_image",
    "visual": "a royal procession with an elephant on a dusty road carrying sealed water pots",
    "shots": [
@@ -1966,8 +2056,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Madhavaraya temple Gandikota",
-     "motion": "zoom_out"
+     "search": "Madhavaraya Swamy temple Gandikota ruins",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2000,7 +2094,7 @@
    "narration": "గండికోటలో వేటాడుతుంటే, మాధవస్వామి కనిపించి గుడి కట్టమన్నాడని కథ.",
    "narration_roman": "Gandikotalo vetaadutunte, Maadhavaswaami kanipinchi gudi kattamannaadani katha.",
    "chapter": 2,
-   "search": "Madhavaraya temple Gandikota",
+   "search": "Madhavaraya Swamy Temple Gandikota Kadapa PIC 0091",
    "visual_type": "ai_image",
    "visual": "a soft glow inside an empty stone shrine on a hilltop at dusk",
    "shots": [
@@ -2020,8 +2114,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Madhavaraya temple Gandikota",
-     "motion": "zoom_out"
+     "search": "Madhavaraya Swamy Temple Gandikota Kadapa PIC 0091",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2029,7 +2127,7 @@
    "narration": "అదే గండికోట మాధవరాయ గుడి. దాని గోపురం ఇప్పటికీ నిలబడి ఉంది.",
    "narration_roman": "Adhe Gandikota Maadhavaraaya gudi. Dhaani gopuram ippatikee nilabadi undhi.",
    "chapter": 2,
-   "search": "Madhavaraya temple Gandikota",
+   "search": "Madhavaraya Swamy Temple Gandikota Kadapa PIC 0122",
    "visual_type": "ai_image",
    "visual": "a tall four-storeyed granite gopuram with its top missing, inside fort walls",
    "shots": [
@@ -2058,8 +2156,12 @@
      "clip_from": "still"
     },
     {
-     "search": "Madhavaraya temple Gandikota",
-     "motion": "zoom_in"
+     "search": "Madhavaraya Swamy Temple Gandikota Kadapa PIC 0122",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2090,7 +2192,7 @@
    "narration": "పైన శిఖరం మాత్రం కూలిపోయింది. మిగతా గోపురం నిండా దేవతల శిల్పాలు.",
    "narration_roman": "Paina shikharam maathram koolipoyindhi. Migathaa gopuram nindaa dhevathala shilpaalu.",
    "chapter": 2,
-   "search": "Madhavaraya temple Gandikota",
+   "search": "Gandikota Fort 22738",
    "visual_type": "ai_image",
    "visual": "carved deity figures and pilasters on a granite gopuram wall",
    "shots": [
@@ -2110,8 +2212,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Madhavaraya temple Gandikota",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort 22738",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2146,7 +2252,7 @@
    "narration": "పక్కనే రఘునాథ స్వామి గుడి. దాన్ని పెమ్మసాని నాయకులు కట్టారు.",
    "narration_roman": "Pakkane Raghunaatha Swaami gudi. Dhaanni Pemmasaani Naayakulu kattaaru.",
    "chapter": 2,
-   "search": "Madhavaraya temple Gandikota",
+   "search": "Raghunatha temple Gandikota",
    "visual_type": "ai_image",
    "visual": "a low temple on high ground with a pillared courtyard, no tall tower, the gorge behind it",
    "shots": [
@@ -2167,7 +2273,11 @@
     },
     {
      "search": "Raghunatha temple Gandikota",
-     "motion": "zoom_in"
+     "pick": 5,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2175,7 +2285,7 @@
    "narration": "ఆ గుడి విగ్రహం మాత్రం ఇప్పుడు అక్కడ లేదు. దగ్గర్లోని మైలవరం మ్యూజియంలో ఉంది.",
    "narration_roman": "Aa gudi vigraham maathram ippudu akkada ledhu. Dhaggarloni Mylavaram museumlo undhi.",
    "chapter": 2,
-   "search": "Madhavaraya temple Gandikota",
+   "search": "Raghunatha temple Gandikota sanctum reliefs",
    "visual_type": "ai_image",
    "visual": "an empty stone pedestal in a dim shrine, a museum gallery glimpsed in an inset frame",
    "shots": [
@@ -2195,8 +2305,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Madhavaraya temple Gandikota",
-     "motion": "zoom_out"
+     "search": "Raghunatha temple Gandikota sanctum reliefs",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2229,7 +2343,7 @@
    "narration": "కోట, గుళ్ళు, మైదానం, అన్నీ సెట్. కానీ పదహారు వందల యాభై రెండులో, కథ అడ్డం తిరిగింది.",
    "narration_roman": "Kota, gullu, maidhaanam, annee set. Kaani padahaaru vandala yaabhai rendulo, katha addam thirigindhi.",
    "chapter": 2,
-   "search": "Gandikota fort",
+   "search": "Gandikota 5",
    "visual_type": "ai_image",
    "visual": "an army camp spreading across the plain below the fort hill",
    "shots": [
@@ -2249,7 +2363,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
+     "search": "Gandikota 5",
+     "pick": 3,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -2301,10 +2419,6 @@
       "avoid": "English text, readable signs, Rajasthani or Mughal palaces, European castles, Thai or Chinese temples, modern vehicles, plastic, cartoon style, gore, blood, dead bodies, a real person's face"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
     }
    ]
   },
@@ -2422,7 +2536,7 @@
    "narration": "ఆయన అప్పుడు గండికోట ముట్టడిలో ఉన్నాడు. అందుకే నేరుగా అక్కడికే బయలుదేరాడు.",
    "narration_roman": "Aayana appudu Gandikota muttadilo unnaadu. Andhuke neragaa akkadike bayaludheraadu.",
    "chapter": 3,
-   "search": "Gandikota gorge Penna river",
+   "search": "Gandikota Fort Cuddapah PIC 0169",
    "visual_type": "ai_image",
    "visual": "a merchant on horseback with an ox cart on a dusty road along a river valley",
    "shots": [
@@ -2442,8 +2556,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota gorge Penna river",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0169",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2476,7 +2594,7 @@
    "narration": "గండికోటకి వెళ్ళే దారి ఒక్కటే. వెడల్పు ఇరవై, ఇరవై ఐదు అడుగులు.",
    "narration_roman": "Gandikotaki velle dhaari okkate. Vedalpu iravai, iravai aidhu adugulu.",
    "chapter": 3,
-   "search": "Gandikota fort",
+   "search": "Gandikota entrance",
    "visual_type": "ai_image",
    "visual": "a narrow road cut into a rock wall climbing to a fort",
    "shots": [
@@ -2496,9 +2614,12 @@
      "motion": "zoom_in"
     },
     {
-     "footage": "mountain road india",
-     "search": "Gandikota fort",
-     "motion": "zoom_in"
+     "search": "Gandikota entrance",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2506,7 +2627,7 @@
    "narration": "కొన్ని చోట్ల అయితే ఏడెనిమిది అడుగులే. అంటే ఒక కారు అతి కష్టం మీద పట్టేంత.",
    "narration_roman": "Konni chotla aithe edenimidhi adugule. Ante oka kaaru athi kashtam meedha pattentha.",
    "chapter": 3,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0039",
    "visual_type": "ai_image",
    "visual": "the narrowest stretch of a rock-cut road with a sheer drop beside it",
    "shots": [
@@ -2528,7 +2649,11 @@
      "label_te": "ఏడెనిమిది అడుగులు"
     },
     {
-     "search": "Gandikota fort",
+     "search": "Gandikota Fort Cuddapah PIC 0039",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -2596,7 +2721,7 @@
    "narration": "ఆ వైపు మూడు బలమైన రాతి గోడలు. వాటి కింద రాతి కందకాలు.",
    "narration_roman": "Aa vaipu moodu balamaina raathi godalu. Vaati kindha raathi kandhakaalu.",
    "chapter": 3,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0055",
    "visual_type": "ai_image",
    "visual": "three lines of cut-stone walls one behind another, a stone-faced ditch at each base",
    "shots": [
@@ -2616,8 +2741,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_in"
+     "search": "Gandikota Fort Cuddapah PIC 0055",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2678,7 +2807,7 @@
    "narration": "అయినా సరే, మూడు నెలల పాటు ఆ సైన్యానికి చుక్కలు చూపించారు.",
    "narration_roman": "Ainaa sare, moodu nelala paatu aa sainyaaniki chukkalu choopinchaaru.",
    "chapter": 3,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0045",
    "visual_type": "ai_image",
    "visual": "defenders on a fort wall behind a parapet, watching an army camp far below",
    "shots": [
@@ -2698,8 +2827,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0045",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2750,10 +2883,6 @@
       "avoid": "English text, readable signs, Rajasthani or Mughal palaces, European castles, Thai or Chinese temples, modern vehicles, plastic, cartoon style, gore, blood, dead bodies, a real person's face"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
     }
    ]
   },
@@ -2808,7 +2937,7 @@
    "narration": "మీర్ జుమ్లా అప్పుడు ఏం చేశాడు? ఇక్కడే అసలు ట్విస్ట్.",
    "narration_roman": "Meer Jumla appudu em chesaadu? Ikkade asalu twist.",
    "chapter": 3,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0066",
    "visual_type": "ai_image",
    "visual": "a general seen from behind pointing up at the heights above a fort",
    "shots": [
@@ -2828,8 +2957,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0066",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2864,7 +2997,7 @@
    "narration": "తుపాకుల్ని ఆ కొండ పైకి ఎక్కిస్తే, నాలుగు నెలల జీతం ఎక్స్‌ట్రా అని ఆఫర్.",
    "narration_roman": "Thupaakulni aa konda paiki ekkisthe, naalugu nelala jeetham extra ani offer.",
    "chapter": 3,
-   "search": "Gandikota fort",
+   "search": "Gandikota Hills6",
    "visual_type": "ai_image",
    "visual": "silver coins poured from a cloth bag onto a low table",
    "shots": [
@@ -2885,8 +3018,12 @@
      "label": "+4 MONTHS PAY"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
+     "search": "Gandikota Hills6",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2986,7 +3123,7 @@
    "narration": "కానీ గౌరవంగా, షరతులతోనే కోట ఖాళీ చేశారు అని రాశాడు.",
    "narration_roman": "Kaani gouravamgaa, sharathulathone kota khaalee chesaaru ani raashaadu.",
    "chapter": 3,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0041",
    "visual_type": "ai_image",
    "visual": "defenders walking out of a damaged gate in a calm line, carrying their shields",
    "shots": [
@@ -3006,8 +3143,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0041",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -3015,7 +3156,7 @@
    "narration": "ఎవరూ గెలవలేని కోట అనుకున్నదాన్ని, చివరికి కొండ ఎక్కిన తుపాకులు గెలిచాయి.",
    "narration_roman": "Evaruu gelavaleni kota anukunnadhaanni, chivariki konda ekkina thupaakulu gelichaayi.",
    "chapter": 3,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0074",
    "visual_type": "ai_image",
    "visual": "a silent fort on a cliff at sunset with smoke thinning above it",
    "shots": [
@@ -3035,7 +3176,11 @@
      "motion": "zoom_out"
     },
     {
-     "search": "Gandikota fort",
+     "search": "Gandikota Fort Cuddapah PIC 0074",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -3153,7 +3298,7 @@
    "narration": "సెప్టెంబర్ మూడున, కొండ మీద మీర్ జుమ్లా గుడారానికి వెళ్ళాడు.",
    "narration_roman": "September moodunaa, konda meedha Meer Jumla gudaaraaniki vellaadu.",
    "chapter": 4,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0155",
    "visual_type": "ai_image",
    "visual": "a large commander's tent pitched on the summit near a rock-cut road",
    "shots": [
@@ -3173,8 +3318,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0155",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 85
@@ -3261,10 +3410,6 @@
      "motion": "zoom_in",
      "label": "5 BAGS",
      "label_te": "ఐదు సంచులు"
-    },
-    {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 88
@@ -3352,10 +3497,6 @@
       "avoid": "English text, readable signs, Rajasthani or Mughal palaces, European castles, Thai or Chinese temples, modern vehicles, plastic, cartoon style, gore, blood, dead bodies, a real person's face"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 91
@@ -3410,10 +3551,6 @@
      "motion": "zoom_in",
      "label": "12,000 MEN",
      "label_te": "పన్నెండు వేల మంది"
-    },
-    {
-     "search": "Gandikota gorge Penna river",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 93
@@ -3474,7 +3611,7 @@
    "narration": "దాంతో తవ్వకం ఆపేసి, వాళ్ళందరినీ మళ్ళీ వ్యవసాయానికి పంపేశాడు.",
    "narration_roman": "Dhaantho thavvakam aapesi, vaallandharinee malli vyavasaayaaniki pampesaadu.",
    "chapter": 4,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0067",
    "visual_type": "ai_image",
    "visual": "labourers walking away from a dig towards green fields, carrying their baskets",
    "shots": [
@@ -3494,8 +3631,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0067",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 96
@@ -3548,10 +3689,6 @@
       "avoid": "English text, readable signs, Rajasthani or Mughal palaces, European castles, Thai or Chinese temples, modern vehicles, plastic, cartoon style, gore, blood, dead bodies, a real person's face"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 98
@@ -3604,10 +3741,6 @@
       "avoid": "English text, readable signs, Rajasthani or Mughal palaces, European castles, Thai or Chinese temples, modern vehicles, plastic, cartoon style, gore, blood, dead bodies, a real person's face"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 100
@@ -3674,7 +3807,7 @@
    "narration": "కోట లోపలికి ఫిరంగులు మోయడం కష్టం. అందుకే లోపలే పోత పోయమన్నాడు మీర్ జుమ్లా.",
    "narration_roman": "Kota lopaliki firangulu moyadam kashtam. Andhuke lopale potha poyamannaadu Meer Jumla.",
    "chapter": 4,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0049",
    "visual_type": "ai_image",
    "visual": "a cannon foundry being set up inside fort walls",
    "shots": [
@@ -3694,7 +3827,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
+     "search": "Gandikota Fort Cuddapah PIC 0049",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ],
@@ -3732,7 +3869,7 @@
    "narration": "అన్ని వైపుల నుంచి రాగి తెప్పించారు. సైన్యం వెళ్ళిన గుళ్ళ నుంచి విగ్రహాలు కూడా.",
    "narration_roman": "Anni vaipula nunchi raagi theppinchaaru. Sainyam vellina gulla nunchi vigrahaalu kuudaa.",
    "chapter": 4,
-   "search": "Gandikota fort",
+   "search": "Temple Gandikota 172136",
    "visual_type": "ai_image",
    "visual": "heaps of copper sheets and pots piled beside a furnace",
    "shots": [
@@ -3752,8 +3889,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
+     "search": "Temple Gandikota 172136",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 105
@@ -3788,7 +3929,7 @@
    "narration": "మూడు కూర్చున్న విగ్రహాలు. మిగతా మూడు, దాదాపు పది అడుగుల ఎత్తు.",
    "narration_roman": "Moodu koorchunna vigrahaalu. Migathaa moodu, dhaadhaapu padhi adugula etthu.",
    "chapter": 4,
-   "search": "Madhavaraya temple Gandikota",
+   "search": "Madhavaraya Swamy Temple Gandikota Kadapa PIC 0092",
    "visual_type": "ai_image",
    "visual": "three tall standing copper figures about ten feet high beside three seated ones",
    "shots": [
@@ -3810,7 +3951,11 @@
      "label_te": "పది అడుగులు"
     },
     {
-     "search": "Madhavaraya temple Gandikota",
+     "search": "Madhavaraya Swamy Temple Gandikota Kadapa PIC 0092",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ],
@@ -3909,7 +4054,7 @@
    "narration": "మెయీ ఆ పనంతా వదిలేశాడు. కొన్నాళ్ళకి ఉద్యోగమే మానేశాడు.",
    "narration_roman": "Maillé aa panantha vadhileshaadu. Konnaallaki udhyogame maaneshaadu.",
    "chapter": 4,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0032",
    "visual_type": "ai_image",
    "visual": "a lone craftsman with a bundle walking away down a rock-cut road",
    "shots": [
@@ -3929,7 +4074,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
+     "search": "Gandikota Fort Cuddapah PIC 0032",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ],
@@ -3965,7 +4114,7 @@
    "narration": "మరి ఆ తర్వాత గండికోట ఏమైంది? కోట చేతులు మారుతూనే ఉంది.",
    "narration_roman": "Mari aa tharvaatha Gandikota emaindhi? Kota chethulu maaruthune undhi.",
    "chapter": 5,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0129",
    "visual_type": "ai_image",
    "visual": "fort walls under shifting clouds, a different banner on each bastion",
    "shots": [
@@ -3985,8 +4134,11 @@
      "motion": "zoom_in"
     },
     {
-     "footage": "india fort ruins",
-     "search": "Gandikota fort",
+     "search": "Gandikota Fort Cuddapah PIC 0129",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -3996,7 +4148,7 @@
    "narration": "మీర్ జుమ్లా అక్కడ ఒక జామా మసీదు కట్టాడు, అని జిల్లా సైట్ రాసింది.",
    "narration_roman": "Meer Jumla akkada oka Jaamaa Maseedhu kattaadu, ani jillaa site raasindhi.",
    "chapter": 5,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0136",
    "visual_type": "ai_image",
    "visual": "a stone mosque with two corner minarets and triple arches inside fort walls",
    "shots": [
@@ -4016,8 +4168,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Jamia Masjid Gandikota",
-     "motion": "zoom_in"
+     "search": "Gandikota Fort Cuddapah PIC 0136",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 114
@@ -4063,7 +4219,7 @@
    "narration": "పైకప్పు వంపుగా, స్తంభాలు చాలా ఎత్తుగా ఉంటాయి.",
    "narration_roman": "Paikappu vampugaa, sthambhaalu chaalaa etthugaa untaayi.",
    "chapter": 5,
-   "search": "Gandikota granary",
+   "search": "Rice Granary Gandikota",
    "visual_type": "ai_image",
    "visual": "looking up at a high vaulted stone ceiling over tall pillars",
    "shots": [
@@ -4083,8 +4239,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota granary",
-     "motion": "zoom_in"
+     "search": "Rice Granary Gandikota",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 116
@@ -4093,7 +4253,7 @@
    "narration": "పందొమ్మిది వందల పదిహేను నాటికి, అదే ధాన్యాగారం ట్రావెలర్స్ బంగ్లా అయిపోయింది!",
    "narration_roman": "Pandhommidhi vandala padhihenu naatiki, adhe dhaanyaagaaram travellers bungalow aipoyindhi!",
    "chapter": 5,
-   "search": "Gandikota granary",
+   "search": "Granary at Gandikota",
    "visual_type": "ai_image",
    "visual": "a 1910s travellers' bungalow set up inside an old stone granary: a camp bed, a writing desk",
    "shots": [
@@ -4114,8 +4274,12 @@
      "label": "1915"
     },
     {
-     "search": "Gandikota granary",
-     "motion": "zoom_out"
+     "search": "Granary at Gandikota",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 117
@@ -4225,10 +4389,6 @@
       "avoid": "English text, readable signs, Rajasthani or Mughal palaces, European castles, Thai or Chinese temples, modern vehicles, plastic, cartoon style, gore, blood, dead bodies, a real person's face"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Gandikota fort",
-     "motion": "zoom_in"
     }
    ],
    "seed_beat": 120
@@ -4256,10 +4416,6 @@
      },
      "motion": "zoom_in",
      "label": "1791"
-    },
-    {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 121
@@ -4312,10 +4468,6 @@
       "avoid": "English text, readable signs, Rajasthani or Mughal palaces, European castles, Thai or Chinese temples, modern vehicles, plastic, cartoon style, gore, blood, dead bodies, a real person's face"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 123
@@ -4324,7 +4476,7 @@
    "narration": "ఇప్పుడు రెండు వేల ఇరవై ఆరుకి రండి.",
    "narration_roman": "Ippudu rendu vela iravai aaruki randi.",
    "chapter": 5,
-   "search": "Gandikota gorge Penna river",
+   "search": "Grand Canon of India Gandikota",
    "visual_type": "ai_image",
    "visual": "the gorge viewpoint at sunset with tourists far away on the rocks",
    "shots": [
@@ -4344,9 +4496,12 @@
      "motion": "zoom_in"
     },
     {
-     "footage": "gandikota",
-     "search": "Gandikota gorge Penna river",
-     "motion": "zoom_in"
+     "search": "Grand Canon of India Gandikota",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 124
@@ -4382,7 +4537,7 @@
    "narration": "టెంట్ సిటీ, బోటింగ్, రోప్‌వే, గ్లాస్ వాక్‌వే ప్లాన్‌లో ఉన్నాయి.",
    "narration_roman": "Tent city, boating, ropeway, glass walkway planlo unnaayi.",
    "chapter": 5,
-   "search": "Gandikota gorge Penna river",
+   "search": "Gandikota Canyon Cudappah district",
    "visual_type": "ai_image",
    "visual": "an eco tent camp on the plateau near the gorge at dusk",
    "shots": [
@@ -4402,9 +4557,12 @@
      "motion": "zoom_in"
     },
     {
-     "footage": "tent camping india",
-     "search": "Gandikota gorge Penna river",
-     "motion": "zoom_in"
+     "search": "Gandikota Canyon Cudappah district",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 126
@@ -4439,7 +4597,7 @@
    "narration": "అంటే ఒకప్పుడు తుపాకులు ఎక్కించిన ఆ కొండల మీద, ఇప్పుడు మనుషులు ఎగరబోతున్నారు.",
    "narration_roman": "Ante okappudu thupaakulu ekkinchina aa kondala meedha, ippudu manushulu egarabothunnaaru.",
    "chapter": 5,
-   "search": "Gandikota fort",
+   "search": "Gandikota Gorge 30755",
    "visual_type": "ai_image",
    "visual": "an old cannon on a rock ledge with a glider wing in the sky far above",
    "shots": [
@@ -4459,8 +4617,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
+     "search": "Gandikota Gorge 30755",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 128
@@ -4527,7 +4689,7 @@
    "narration": "ఒక్కటి మాత్రం పక్కా. ఈ కోటని బలంతో కాదు, బయటి గన్నర్ల టెక్నిక్‌తో గెలిచారు.",
    "narration_roman": "Okkati maathram pakkaa. Ee kotani balamtho kaadhu, bayati gunnerla technique tho gelichaaru.",
    "chapter": 5,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0148",
    "visual_type": "ai_image",
    "visual": "an old bronze cannon silhouetted on a height above the fort at dusk",
    "shots": [
@@ -4547,7 +4709,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Gandikota fort",
+     "search": "Gandikota Fort Cuddapah PIC 0148",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ],
@@ -4593,14 +4759,17 @@
    "narration": "మీరు గండికోట వెళ్ళారా? ఆ విగ్రహాల గురించి ఏదైనా కథ విన్నారా? కామెంట్‌లో చెప్పండి.",
    "narration_roman": "Meeru Gandikota vellaaraa? Aa vigrahaala gurinchi edhainaa katha vinnaaraa? Commentlo cheppandi.",
    "chapter": 5,
-   "search": "Gandikota gorge Penna river",
+   "search": "Gandikota Gorge 10882",
    "visual_type": "ai_image",
    "visual": "Gandikota gorge Penna river",
    "shots": [
     {
-     "footage": "river canyon sunset",
-     "search": "Gandikota gorge Penna river",
-     "motion": "zoom_out"
+     "search": "Gandikota Gorge 10882",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 133
@@ -4609,7 +4778,7 @@
    "narration": "మన నేల దాచిన ఇలాంటి అసలు నిజాల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
    "narration_roman": "Mana nela dhaachina ilaanti asalu nijaala kosam, subscribe chesukondi.",
    "chapter": 5,
-   "search": "Gandikota fort",
+   "search": "Gandikota Fort Cuddapah PIC 0164",
    "visual_type": "ai_image",
    "visual": "the fort walls on the cliff under a starry sky",
    "shots": [
@@ -4629,8 +4798,12 @@
      "motion": "zoom_out"
     },
     {
-     "search": "Gandikota fort",
-     "motion": "zoom_out"
+     "search": "Gandikota Fort Cuddapah PIC 0164",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 134
