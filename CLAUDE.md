@@ -139,7 +139,7 @@ themselves after the checks (AUTOMATIC PUBLISHING). A run started as "Improver m
 
 1. `git pull --rebase`. Read `EXPECTED_OUTPUT.md` (the targets), `logs/critic/latest.json` (the last render: score,
    ranked `gaps`, `next_steps`), `logs/critic/channel.json` (YouTube CTR/retention/subs/likes gaps),
-   `research/LESSONS.md` (what worked with real viewers: it beats the critic when they disagree), `logs/critic/history.jsonl` (score per render + commit) and `logs/critic/improver.jsonl` (your past changes).
+   `research/LESSONS.md` (what worked with real viewers: it beats the critic when they disagree), `research/DAILY_FINDS.md` (techniques to fix a gap with; its projects are never installed), `logs/critic/history.jsonl` (score per render + commit) and `logs/critic/improver.jsonl` (your past changes).
 2. **Judge your last change first.** For each merged improve/ change since the previous render, compare the critic
    targets it aimed at before vs after (history.jsonl). If that target or the total score got WORSE, revert it
    (`git revert <merge>` on an improve/ branch, same flow as step 4) and stop. If no render happened since, stop:
