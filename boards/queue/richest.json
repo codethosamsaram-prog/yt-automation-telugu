@@ -1430,9 +1430,12 @@
    "visual": "Odeon of Herodes Atticus",
    "shots": [
     {
-     "search": "Odeon of Herodes Atticus",
-     "pick": 2,
-     "motion": "pan_right"
+     "search": "File:Odeon of Herodes Atticus (34580450331).jpg",
+     "pick": 1,
+     "motion": "pan_right",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
@@ -1873,9 +1876,12 @@
    "visual": "the giant dome of Hagia Sophia from below",
    "shots": [
     {
-     "search": "Hagia Sophia interior",
-     "pick": 4,
-     "motion": "zoom_in"
+     "search": "File:Hagia Sophia central nave.jpg",
+     "pick": 1,
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
@@ -1888,9 +1894,12 @@
    "visual": "Hagia Sophia",
    "shots": [
     {
-     "search": "Hagia Sophia interior",
-     "pick": 2,
-     "motion": "zoom_out"
+     "search": "File:Interior of Hagia Sophia (6) - Istanbul (2022).jpg",
+     "pick": 1,
+     "motion": "zoom_out",
+     "sources": [
+      "wikimedia"
+     ]
     },
     {
      "still": {
@@ -2711,9 +2720,12 @@
    "reveal": true,
    "shots": [
     {
-     "search": "Angkor Wat",
+     "search": "File:Angkor Wat from Phnom Bakheng.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
@@ -2726,14 +2738,20 @@
    "visual": "Angkor Wat",
    "shots": [
     {
-     "search": "Angkor Wat",
-     "pick": 8,
-     "motion": "pan_left"
+     "search": "File:Angkor-Wat-from-the-air.JPG",
+     "pick": 1,
+     "motion": "pan_left",
+     "sources": [
+      "wikimedia"
+     ]
     },
     {
-     "search": "Angkor Wat",
-     "pick": 7,
-     "motion": "zoom_in"
+     "search": "File:Mahabharata bas relief Drona Angkor.jpg",
+     "pick": 1,
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
@@ -3354,9 +3372,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Vittala Temple Hampi",
-     "pick": 2,
-     "motion": "zoom_in"
+     "search": "File:Hampi Baazar overlooking Virupaksha Temple.jpg",
+     "pick": 1,
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 92
@@ -3440,9 +3461,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Vittala Temple Hampi",
-     "pick": 3,
-     "motion": "pan_right"
+     "search": "File:East End of Hampi Bazaar.jpg",
+     "pick": 1,
+     "motion": "pan_right",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 95
