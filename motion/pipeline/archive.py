@@ -51,6 +51,8 @@ def _get(url: str, **kw) -> requests.Response:
     for attempt in range(4):
         try:
             r = requests.get(url, timeout=timeout, headers=headers, **kw)
+        except requests.ConnectTimeout:       # a slow server is not a dropped connection: do not wait 4 times
+            raise
         except requests.ConnectionError:      # one dropped connection made a named photo "unavailable" (2026-12-24)
             if attempt == 3:
                 raise
