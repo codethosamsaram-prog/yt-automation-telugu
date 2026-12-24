@@ -229,7 +229,7 @@ def render(base: Path, big: list[tuple[str, str]], label: str, tag: str, work: P
     x0, y0, x1, y1 = _ink(base, bb, 100, work)
     bsize = int(100 * min((500 if story else 590) / max(x1 - x0, 1), (150 if compact else 210) / max(y1 - y0, 1)))
     bx0, by0, bx1, by1 = _ink(base, bb, bsize, work)
-    lines, lsize = _label_lines(base, label, work, 580 if story else 540, 88 if story else 54 if compact else 64,
+    lines, lsize = _label_lines(base, label, work, 580 if story else 540, 88 if story else 78 if compact else 88,
                                 wrap=story or not compact)
     inks = [_ink(base, x, lsize, work) for x in lines]
     b_off = ((bx0 + bx1) / 2 - 640, (by0 + by1) / 2 - 360)
