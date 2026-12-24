@@ -36,6 +36,8 @@ def description(board: dict[str, Any], credits: list[dict]) -> str:
         parts.append("⏱️ Chapters\n" + "\n".join(f"{t} {name}" for t, name in ch))
     if board.get("sources"):
         parts.append("📚 Sources\n" + "\n".join(f"• {s['title']}: {s['url']}" for s in board["sources"]))
+    if board.get("music_credit"):   # the licence asks for it: before the long list, so it is never cut off
+        parts.append(board["music_credit"])
     lines = []
     names = {"wikimedia": "Wikimedia Commons", "nasa": "NASA Image Library", "openverse": "Openverse"}
     for c in {c.get("file") + c["provider"]: c for c in credits if c["provider"] in names}.values():

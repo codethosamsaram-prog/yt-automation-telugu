@@ -344,9 +344,8 @@ class Storyboard(BaseModel):
     claims: list[Claim] = Field(default_factory=list, description=(
         "PROOF TABLE: every number, date, name, record, 'first/largest/richest' and mystery in the narration, each "
         "with its proof URLs. See CLAUDE.md 'PROOF RULES'."))
-    music: Literal["auto", "krishna_flute", "pleasant_storytelling", "warm_mystery_piano"] = Field(
-        default="auto", description="Background bed. auto = Krishna flute (bansuri + tanpura) for temple / Hindu "
-                                    "stories, otherwise the day's piano bed.")
+    music: str = Field(default="auto", description="Leave it out: every video gets its own music (ytauto/music.py). A track id "
+                                                  "from assets/music/library.json forces the home theme.")
     characters: dict[str, str | dict] = Field(default_factory=dict, description=(
         "Recurring people/places, {id: fixed English look} or {id: {'look': ..., 'photo': {'search', 'pick'}}}. "
         "People: a look string (the same generated face is kept). Real places/objects: add a public-domain archive "
@@ -522,6 +521,12 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
         if big and items and not set(big) & {*items, sum(items), len(card["items"])}:
             board["warnings"].append(f"beat {i}: the callout {b['callout']!r} and its checklist show different numbers "
                                      "on one screen; use the figures of the claim's source in both, and in the narration")
+    start = " ".join(b["narration"] for b in board["beats"][:7])   # owner 2026-12-24: interesting, humble, never the same line
+    if re.search(r"(?:కథ|కథలు)\s+కాదు", start):
+        board["warnings"].append("opening: 'this is not a made-up story' stood in 9 of 13 scripts; say it another way "
+                                 "(e.g. show the source and let the viewer read it)")
+    if not re.search(r"రండి|చూడండి|వినండి|మీతో|మనం|మీరే|ఆలోచించండి|గౌరవ|భక్తితో|నమ్మడం|కదా", start):
+        board["warnings"].append("opening: no humble, warm line to the viewer in beats 1-6 (CLAUDE.md, Opening)")
     for k, sp in enumerate(board.get("shorts") or []):
         first = board["beats"][sp["from"]]["narration"]
         n = sum(len(b["narration"].split()) for b in board["beats"][sp["from"]:sp["to"] + 1])

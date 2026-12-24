@@ -1,0 +1,26 @@
+# The clock (owner 2026-12-24 "trigger the cloud schedule from something"). GitHub's own timers run hours late; Claude's cloud
+# schedule keeps exact IST times. It pushes an empty branch clock/<job>-<anything>, which starts the job here at once.
+#   clock/learn-*  11:30 IST: lessons (learn.yml)      clock/check-*  14:00 IST and after a repair: renders + publishing
+name: clock
+on:
+  push:
+    branches: ["clock/**"]
+permissions: { contents: write, actions: write }
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
+    steps:
+      - name: Start the job
+        run: |
+          case "$GITHUB_REF_NAME" in
+            clock/learn*) gh workflow run learn.yml --ref main ;;
+            clock/check*) gh workflow run pendingrender.yml --ref main; gh workflow run promote.yml --ref main
+                          n=$(gh run list -w watchdog.yml -L 10 --json status --jq '[.[]|select(.status!="completed")]|length')
+                          [ "$n" != "0" ] || gh workflow run watchdog.yml --ref main ;;   # its hourly chain had died
+            *) echo "unknown job $GITHUB_REF_NAME" ;;
+          esac
+      - name: Remove the tick
+        if: always()
+        run: gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$GITHUB_REF_NAME" || true

@@ -268,7 +268,8 @@ def description(r: dict, board: dict, main_url: str | None) -> str:
     full = f"పూర్తి కథ ఇక్కడ చూడండి 👉 {main_url}\nFull story: {main_url}\n\n" if main_url else ""
     tag = re.sub(r"[^A-Za-z0-9]", "", (board.get("tags") or [""])[0].title())
     words = f"\n{board['search_te']}" if board.get("search_te") else ""
-    return f"{full}{board['title']}{words}\n\n#Shorts #Telugu {'#' + tag + ' ' if tag else ''}#TeluguFacts"
+    return f"{full}{board['title']}{words}\n\n#Shorts #Telugu {'#' + tag + ' ' if tag else ''}#TeluguFacts" \
+        + (f"\n\n{board['music_credit']}" if board.get("music_credit") else "")
 
 
 def main() -> int:

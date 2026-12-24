@@ -245,8 +245,12 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
     mood = audio.music_mood(board)
     track, vol, duck = audio.MOODS.get(mood, (mood, 0.14, 0.45))
     music = audio.ensure_assets().get(track) or audio.pick_music()
+    from . import music as library
+    trio = library.for_video(board, log)      # owner 2026-12-24: other music in every video
+    if trio:
+        mood, music, vol, duck = "library", trio["base"], library.VOLUME, library.DUCK
     log.event("music", f"{mood} ({Path(music).name}), volume {vol}, duck {duck}")
-    cues = _music_acts(scenes, Path(music))
+    cues = _music_acts(scenes, Path(music), *((trio["mystery"], trio["tension"]) if trio else ()))
     if len(cues) > 1:
         log.event("music", "acts: " + " -> ".join(f"{Path(c['src']).stem}@scene{c['scene']}" for c in cues))
     return {"title": board["title"], "scenes": scenes, "music": str(music), "musicVolume": vol, "musicDuck": duck,
@@ -270,7 +274,7 @@ def _thumb_echo(scenes: list[dict], board: dict, log=None) -> None:
         log.event("motion", f"opening shot echoes the thumbnail: label {payoff!r}")
 
 
-def _music_acts(scenes: list[dict], base: Path) -> list[dict]:
+def _music_acts(scenes: list[dict], base: Path, mystery: Path | None = None, tension: Path | None = None) -> list[dict]:
     """Music that follows the story (owner 2026-12-19 "new techniques"; Bente et al. 2022: tense music drives
     suspense; Cutting 2016 act structure): setup = the topic's own bed, investigation = mystery piano, climax = dark
     tension, resolution = back to the opening bed. Switches only on a chapter card (the 2.5 s crossfade hides under
@@ -282,8 +286,8 @@ def _music_acts(scenes: list[dict], base: Path) -> list[dict]:
         done += len(s.get("narration") or "")
     peak = max([p for p, s in zip(pos, scenes) if s.get("reveal") and 0.6 <= p <= 0.92] or [0.8])
     chapters = [i for i, s in enumerate(scenes) if s["type"] == "chapter"]
-    mystery = settings.MUSIC / ("warm_mystery_piano.wav" if base.stem != "warm_mystery_piano" else "pleasant_storytelling.wav")
-    tension = settings.MUSIC / "dark_tension.wav"
+    mystery = mystery or settings.MUSIC / ("warm_mystery_piano.wav" if base.stem != "warm_mystery_piano" else "pleasant_storytelling.wav")
+    tension = tension or settings.MUSIC / "dark_tension.wav"
     plan = [(0.33, mystery), (peak - 0.15, tension), (peak + 0.06, base)]
     cues, last = [{"src": str(base), "scene": 0}], 0
     for target, track in plan:

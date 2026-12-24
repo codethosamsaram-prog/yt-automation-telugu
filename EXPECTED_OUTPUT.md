@@ -2,7 +2,7 @@
 
 Owner 2026-12-16: "fully automated, editing should look peak, do whatever it takes for top subscribers and likes;
 one agent builds, another says the next steps and the gaps between the expected output and the real output."
-The owner is NOT asked about editing. He only presses "Yes, publish" in the review email.
+The owner is NOT asked about editing. Videos that pass every check publish themselves (2026-12-24).
 
 `ytauto/critic.py` measures the numbered targets below after every render and writes `logs/critic/latest.json`
 (score 0-100 + ranked gaps). The improver routine (CLAUDE.md "Improver mode") fixes the top gaps in code/config/
@@ -11,7 +11,7 @@ playbook, never by hand-editing one video. Targets change only with data (retent
 ## Hard rules (never traded for score)
 - The owner's raw voice is never published: the voice is always converted to the output voice (Seed-VC pick C).
 - PROOF RULES (CLAUDE.md): every fact sourced; legends labelled. No copying another creator's script, voice or video.
-- Review email + "Yes, publish" before anything goes public.
+- Nothing goes public before every check of `ytauto/autopublish.py` passed; a failed video stays private.
 
 ## Measured targets (critic.py)
 | id | target | why |

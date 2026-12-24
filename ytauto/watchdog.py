@@ -40,7 +40,7 @@ STATE = ROOT / "data" / "watchdog.json"
 RETRIES = 2
 # render failures are handled by check 1 (re-render, then one email), not mailed on the first failure
 WATCH = ["clip-queue", "modal-clips", "kaggle-clips", "analytics", "improve", "script-ready", "tts-github",
-         "pending-render", "footage-check", "motion-check"]
+         "pending-render", "publish", "learn", "clock", "footage-check", "motion-check"]
 
 
 def _gh(*args: str) -> str:
@@ -54,7 +54,7 @@ def _gh(*args: str) -> str:
 
 
 def _runs(workflow: str | None = None, limit: int = 40) -> list[dict]:
-    args = ["run", "list", "-L", str(limit), "--json", "databaseId,name,status,conclusion,createdAt,updatedAt,event,url"]
+    args = ["run", "list", "-L", str(limit), "--json", "databaseId,number,name,status,conclusion,createdAt,updatedAt,event,url"]
     if workflow:
         args += ["-w", workflow]
     return json.loads(_gh(*args) or "[]")
@@ -126,6 +126,29 @@ def _youtube_token() -> str | None:
         return f"{err.get('error')}: {err.get('error_description', '')}"[:200]
     except ValueError:
         return None if r.status_code >= 500 else f"HTTP {r.status_code}"
+
+
+def _publish(st: dict, renders: list[dict], now: float, dry: bool) -> list[str]:
+    from . import autopublish
+    if os.getenv("AUTO_PUBLISH") == "false" or any(r["status"] != "completed" for r in _runs("publish.yml", 10)):
+        return []
+    state, out, tries = autopublish.load(), [], st.setdefault("publish", {})
+    known = {str(r.get("run")): r for r in state.values()}
+    for r in renders:
+        run = str(r["databaseId"])
+        rec = known.get(run)
+        if r["conclusion"] != "success" or now - _ts(r["updatedAt"]) > 48 * 3600 or now - _ts(r["updatedAt"]) < 20 * 60 \
+                or (rec and rec["status"] != "unchecked") or tries.get(run, 0) >= 6:
+            continue
+        names = _gh("api", f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{run}/artifacts", "-q", ".artifacts[].name").split()
+        if f"shortslist-{r['number']}" not in names:       # nothing was uploaded in that run
+            continue
+        out.append(f"publish: render {r['number']} is not decided yet -> checked again")
+        if not dry:
+            tries[run] = tries.get(run, 0) + 1
+            _gh("workflow", "run", "publish.yml", "-f", f"run={run}", "-f", f"number={r['number']}")
+        break                                               # one an hour is enough
+    return out
 
 
 def check(dry: bool = False) -> dict:
@@ -215,6 +238,21 @@ def check(dry: bool = False) -> dict:
                                            f"onwards) didn't release or write a board. Check the routine's runs on "
                                            f"claude.ai/code; the queue has {len(glob.glob(str(ROOT / 'boards/queue/*.json')))} scripts."))
 
+    # 7. publishing without the owner (2026-12-24): a finished render whose check never ran, or could not look at the pictures
+    try:
+        actions += _publish(st, renders, now, dry)
+    except Exception as exc:  # noqa: BLE001 - the other checks still count
+        print(f"[watchdog] publish check skipped: {str(exc)[:200]}")
+    # 8. the daily lessons, when the 11:30 clock missed
+    try:
+        today = [r for r in _runs("learn.yml", 5) if datetime.fromtimestamp(_ts(r["createdAt"]), settings.TZ).date() == ist.date()]
+        if ist.hour >= 12 and not today:
+            actions.append("learn: no lessons run today -> started one")
+            if not dry:
+                _gh("workflow", "run", "learn.yml")
+    except Exception as exc:  # noqa: BLE001
+        print(f"[watchdog] lessons check skipped: {str(exc)[:200]}")
+
     first = not STATE.exists()
     # 5. credentials that fail only at the END of an hour-long render: the YouTube refresh token (revoked/expired ->
     # every upload fails) -- checked by a plain token refresh, no upload
@@ -243,6 +281,7 @@ def check(dry: bool = False) -> dict:
         print(f"[watchdog] first run: {len(new)} existing problems recorded, not mailed")
         st["alerts"] += [k for k, _ in new]
         new = []
+    st["publish"] = dict(list(st.get("publish", {}).items())[-30:])
     st["reported"] = st["reported"][-300:]
     st["alerts"] = (st["alerts"] + [k for k, _ in new])[-300:]
     if actions:   # no timestamp in the file: an unchanged state makes no commit

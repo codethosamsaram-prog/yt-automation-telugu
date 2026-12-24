@@ -53,6 +53,9 @@ STYLE = ("Speak ONLY the Telugu lines under TRANSCRIPT. Never read these notes o
          "Pronunciation: English words said the way Telugu people say them.\n"
          "Pacing: a short breath-pause at the end of every line.\n"
          "#### TRANSCRIPT")
+# owner 2026-12-24: the start should sound humble and warm. Only the first passage gets this extra note.
+STYLE_OPENING = STYLE.replace("Pronunciation:", "Opening: this is the start of the story. Speak softly and humbly, close to the listener, "
+                              "like sharing something precious with a friend; let the strange fact do the work.\nPronunciation:")
 REF_S_PER_CHAR = 0.085               # Charon, measured 2026-12-22 (Konark lines ~5 s for ~60 characters)
 
 
@@ -114,13 +117,13 @@ def _key() -> str:
     return k
 
 
-def _call(model: str, text: str) -> np.ndarray:
+def _call(model: str, text: str, style: str = STYLE) -> np.ndarray:
     import requests
     global _last_call
     wait = MIN_GAP_S - (time.time() - _last_call)
     if wait > 0:
         time.sleep(wait)
-    body = {"contents": [{"parts": [{"text": STYLE + "\n" + text}]}],
+    body = {"contents": [{"parts": [{"text": style + "\n" + text}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
     for attempt in range(4):
@@ -157,16 +160,16 @@ def _call(model: str, text: str) -> np.ndarray:
     raise RuntimeError(f"{model}: no audio after 4 tries")
 
 
-def _cache_path(model: str, text: str) -> Path:
-    h = hashlib.sha1(f"{model}|{VOICE}|{STYLE}|{text}".encode("utf-8")).hexdigest()[:20]
+def _cache_path(model: str, text: str, style: str = STYLE) -> Path:
+    h = hashlib.sha1(f"{model}|{VOICE}|{style}|{text}".encode("utf-8")).hexdigest()[:20]
     return CACHE / f"{h}.npy"
 
 
-def pieces_with(model: str, texts: list[str]) -> list[np.ndarray]:
+def pieces_with(model: str, texts: list[str], style: str = STYLE) -> list[np.ndarray]:
     """One passage from this model only, cut into its lines and checked (cache first; only good audio is cached).
     QuotaGone = switch the whole video to another model."""
     text = "\n".join(texts)
-    p = _cache_path(model, text)
+    p = _cache_path(model, text, style)
     if p.exists():
         y = np.load(p)
         try:
@@ -177,7 +180,7 @@ def pieces_with(model: str, texts: list[str]) -> list[np.ndarray]:
             print(f"[gemini-tts] cached audio rejected ({exc}); asking again", flush=True)
             p.unlink()
     for _ in range(3):
-        y = _call(model, text)
+        y = _call(model, text, style)
         pieces = split(y, texts)
         try:
             check_pieces(pieces, texts)
@@ -190,13 +193,13 @@ def pieces_with(model: str, texts: list[str]) -> list[np.ndarray]:
     raise QuotaGone(f"{model}: bad audio three times")
 
 
-def speak(texts: list[str]) -> tuple[list[np.ndarray], str]:
+def speak(texts: list[str], style: str = STYLE) -> tuple[list[np.ndarray], str]:
     """One passage, cut and checked, from the first model that works (used by sample())."""
     for model in MODELS:
         if model in _dead:
             continue
         try:
-            return pieces_with(model, texts), model
+            return pieces_with(model, texts, style), model
         except QuotaGone as exc:
             print(f"[gemini-tts] {exc}; next model", flush=True)
             _dead.add(model)
@@ -306,10 +309,10 @@ def synthesize_zip(board: dict) -> bytes:
         try:
             buf = io.BytesIO()
             with zipfile.ZipFile(buf, "w") as z:
-                for ps in todo:
+                for k, ps in enumerate(todo):
                     t0 = time.time()
                     texts = [t for _, t in ps]
-                    pieces = pieces_with(model, texts)
+                    pieces = pieces_with(model, texts, STYLE if k else STYLE_OPENING)
                     for (name, _), piece in zip(ps, pieces):
                         z.writestr(f"{name}.wav", _wav(piece))
                     print(f"[gemini-tts] {ps[0][0]}..{ps[-1][0]} ({model}, {sum(len(x) for x in pieces) / SR:.0f} s audio, "
@@ -332,9 +335,9 @@ def sample(board_path: Path, out: Path, n: int = 1) -> None:
     out.mkdir(parents=True, exist_ok=True)
     gap = np.zeros(int(0.36 * SR), dtype=np.float32)
     parts = []
-    for ps in passages(json.loads(board_path.read_text(encoding="utf-8")))[:n]:
+    for k, ps in enumerate(passages(json.loads(board_path.read_text(encoding="utf-8")))[:n]):
         texts = [t for _, t in ps]
-        pieces, _ = speak(texts)
+        pieces, _ = speak(texts, STYLE if k else STYLE_OPENING)
         for piece in pieces:
             parts += [piece, gap]
     dst = out / f"sample_gemini_{VOICE}.wav"

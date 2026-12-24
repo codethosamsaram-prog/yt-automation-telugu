@@ -208,7 +208,8 @@ def main() -> int:
         (out / "description.txt").write_text(f"{board['title']}\n\n{desc}\n\nTAGS: {', '.join(board['tags'])}",
                                              encoding="utf-8")
         entry = {"date": settings.today(), "topic": board["topic"], "title": board["title"],
-                 "duration": report["duration"], "status": "rendered"}
+                 "duration": report["duration"], "status": "rendered",
+                 **({"music": board["music_ids"]} if board.get("music_ids") else {})}
 
         if args.no_upload:
             log.event("publish", "skipped (--no-upload); files are in output/")

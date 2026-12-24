@@ -27,7 +27,7 @@ from pathlib import Path
 from . import settings
 
 STATE = settings.ROOT / "data" / "autopublish.json"
-FULL_AT = (18, 0)
+FULL_AT = (18, 0)            # learn.next_hour() tries 19:30 too after 6 videos
 SHORTS_AT = [(0, 19, 30), (0, 21, 0), (1, 13, 0), (1, 16, 0)]   # (days after the full video, hour, minute) IST
 MIN_SCORE = 70
 MAX_WRONG = 1            # confirmed wrong pictures allowed in ~60 looked at
@@ -45,14 +45,18 @@ def save(st: dict) -> None:
 
 # ---------- times ----------
 
-def plan(n: int, taken: list[datetime], now: datetime | None = None) -> tuple[datetime, list[datetime]]:
+def plan(n: int, taken: list[datetime], now: datetime | None = None, hour: tuple[int, int] = FULL_AT,
+         fulls: list[datetime] | None = None) -> tuple[datetime, list[datetime]]:
     """(full video, its n Shorts) in IST: the first 18:00 no other video has, then the Shorts' own free times."""
     now = (now or datetime.now(settings.TZ)).astimezone(settings.TZ)
     used = {t.astimezone(settings.TZ).replace(second=0, microsecond=0) for t in taken}
+    full_days = {t.astimezone(settings.TZ).replace(second=0, microsecond=0) for t in (taken if fulls is None else fulls)}
     day = now.replace(hour=0, minute=0, second=0, microsecond=0)
     at = lambda d, h, m: d.replace(hour=h, minute=m)  # noqa: E731
-    while at(day, *FULL_AT) < now + timedelta(minutes=20) or at(day, *FULL_AT) in used:
+    # one full video a day: no other video may sit on ANY of the hours on trial that day
+    while at(day, *hour) < now + timedelta(minutes=20) or any(at(day, *h) in full_days for h in ((18, 0), (19, 30))):
         day += timedelta(days=1)
+    used.add(at(day, *hour))
     out, k = [], 0
     while len(out) < n:
         d, h, m = SHORTS_AT[k % len(SHORTS_AT)]
@@ -60,7 +64,7 @@ def plan(n: int, taken: list[datetime], now: datetime | None = None) -> tuple[da
         if t not in used and t not in out:
             out.append(t)
         k += 1
-    return at(day, *FULL_AT), out
+    return at(day, *hour), out
 
 
 # ---------- checks ----------
@@ -133,7 +137,7 @@ ASK = ("You check a finished Telugu documentary video before it is published. To
 
 
 def look(video: Path, frames: list[tuple[float, str]], topic: str, work: Path) -> list[dict] | None:
-    """Wrong pictures, each confirmed by a second look at that frame alone and larger. None = the checker never answered."""
+    """Wrong pictures, each confirmed by a second, larger look. None = the checker never answered."""
     from . import critic
     work.mkdir(parents=True, exist_ok=True)
     wrong = []
@@ -152,19 +156,23 @@ def look(video: Path, frames: list[tuple[float, str]], topic: str, work: Path) -
         res = critic._json_block(critic._gemini(part, ASK.format(topic=topic, notes="\n".join(notes))))
         if res is None:
             return None
+        flagged = sorted({w["frame"] for w in res.get("wrong") or [] if isinstance(w.get("frame"), int) and 0 <= w["frame"] < len(kept)})
+        if not flagged:
+            continue
+        again = []                                   # one second look at all flagged frames of this batch, larger
+        for n in flagged:
+            big = work / f"{video.stem}_{kept[n][0]:.1f}_big.jpg"
+            _grab(video, kept[n][0], big, 1280)
+            again.append(critic._img(big))
+        res = critic._json_block(critic._gemini(again, ASK.format(topic=topic, notes="\n".join(
+            f"frame {i}: {kept[n][1]}" for i, n in enumerate(flagged)))))
+        if res is None:
+            return None
         for w in res.get("wrong") or []:
-            n = w.get("frame")
-            if not isinstance(n, int) or not 0 <= n < len(kept):
-                continue
-            sec, note = kept[n]
-            big = work / f"{video.stem}_{sec:.1f}_big.jpg"
-            _grab(video, sec, big, 1280)
-            again = critic._json_block(critic._gemini([critic._img(big)], ASK.format(topic=topic, notes=f"frame 0: {note}")))
-            if again is None:
-                return None
-            if again.get("wrong"):
-                a = again["wrong"][0]
-                wrong.append({"file": video.name, "sec": round(sec, 1), "line": note[:140], "kind": a.get("kind"), "why": str(a.get("why"))[:200]})
+            i = w.get("frame")
+            if isinstance(i, int) and 0 <= i < len(flagged):
+                sec, note = kept[flagged[i]]
+                wrong.append({"file": video.name, "sec": round(sec, 1), "line": note[:140], "kind": w.get("kind"), "why": str(w.get("why"))[:200]})
     return wrong
 
 
@@ -226,6 +234,9 @@ def problems(art: Path, run_id: str, pub: dict, title: str, vids: list[dict]) ->
     if twin := next((v for v in vids if v["public"] and not v["short"] and v["id"] != pub["video_id"]
                      and v["title"].split("|")[0].strip() == title.split("|")[0].strip()), None):
         out.append(f"this story is already public (youtu.be/{twin['id']}): a second copy would compete with it")
+    if twin := next((v for v, r in load().items() if v != pub["video_id"] and r["status"] == "scheduled"
+                     and r["title"].split("|")[0].strip() == title.split("|")[0].strip()), None):
+        out.append(f"another copy of this story is already scheduled ({twin})")
     if not pub.get("thumbnail_set"):
         out.append("the thumbnail was not set")
     if not pub.get("shorts"):
@@ -247,6 +258,17 @@ def problems(art: Path, run_id: str, pub: dict, title: str, vids: list[dict]) ->
 
 
 # ---------- doing it ----------
+
+def _board_of(topic: str) -> str:
+    """The script's file, for whoever has to repair it."""
+    for f in sorted((settings.ROOT / "boards").glob("20*.json"), reverse=True):
+        try:
+            if json.loads(f.read_text(encoding="utf-8")).get("topic") == topic:
+                return f"boards/{f.name}"
+        except (ValueError, AttributeError):
+            continue
+    return ""
+
 
 def _utc(t: datetime) -> str:
     return t.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -279,7 +301,7 @@ def check(art: Path, run_id: str, number: str, dry: bool = False, send=None) -> 
     run = max(runs, key=lambda r: r.get("started", ""))
     pub, title = run["youtube"], run.get("title", "")
     vid, st = pub["video_id"], load()
-    if st.get(vid, {}).get("status") in ("scheduled", "published") and not dry:
+    if st.get(vid, {}).get("status") in ("scheduled", "published", "rejected") and not dry:
         print(f"[publish] {vid} is already {st[vid]['status']}")
         return 0
     yt = uploader.service()
@@ -290,12 +312,15 @@ def check(art: Path, run_id: str, number: str, dry: bool = False, send=None) -> 
         print(f"[publish] PROBLEM: {b}")
     shorts = [s["video_id"] for s in pub.get("shorts") or []]
     taken = _taken(yt, vids)
-    full, times = plan(len(shorts), [t for v, t in taken.items() if v != vid and v not in shorts])
+    others = {v: t for v, t in taken.items() if v != vid and v not in shorts}
+    from . import learn
+    is_short = {v["id"]: v["short"] for v in vids}
+    full, times = plan(len(shorts), list(others.values()), hour=learn.next_hour(st), fulls=[t for v, t in others.items() if not is_short.get(v)])
     if dry:
         print(f"[publish] DRY: {'would stay private' if bad else 'would go public'} {full:%a %d %b %H:%M} IST, Shorts "
               + ", ".join(f"{t:%d %b %H:%M}" for t in times))
         return 0
-    rec = {**st.get(vid, {}), "title": title, "topic": info["topic"], "run": run_id, "number": number, "shorts": shorts,
+    rec = {**st.get(vid, {}), "title": title, "topic": info["topic"], "board": _board_of(info["topic"]), "run": run_id, "number": number, "shorts": shorts,
            "comment": info["comment"], "score": info["score"], "wrong_pictures": info["wrong_pictures"],
            "checked": datetime.now(settings.TZ).isoformat(timespec="minutes")}
     if bad:

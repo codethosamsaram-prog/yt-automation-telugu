@@ -32,7 +32,7 @@ day with no topic email and no pick. Each evening cycle (`<date>` as above), if 
    least-used TOPIC MIX category), Phase B rules.
 If other videos already wait in `data/pending_clips/`, the new one gets the next free day by itself (one video a day,
 `clip_status line_up`, 2026-12-23); still release exactly one script per cycle, never touch the waiting ones.
-The push starts the AI-voice render (`VOICE_MODE=tts`, Charon); he only gets the review email with "Yes, publish".
+The push starts the AI-voice render (`VOICE_MODE=tts`, Charon); the finished video publishes itself (AUTOMATIC PUBLISHING below).
 No Phase A topic email any more (old Phase A below is kept only for when he asks for picks again).
 `boards/queue/*.json` = ready scripts written ahead of time (their clips get made early on the Kaggle GPU).
 
@@ -41,6 +41,23 @@ Older rule (owner 2026-12-15, replaced 2026-12-18): no automatic release; the ow
 **Queue writer** (a one-off writer told to "write a QUEUED script on <topic>"): same rules as Phase B, but write
 `boards/queue/<slug>.json` with top-level `"clip_board": "<slug>"` and `"queue_order": <n>`, validate, commit, push
 (`.github/workflows/clipqueue.yml` posts its clips to the GPU queue). Never write boards/<date>.json.
+
+**AUTOMATIC PUBLISHING (owner 2026-12-24: "from tomorrow don't ask my permission to publish, only you publish"; `ytauto/autopublish.py`,
+`publish.yml`).** After every render the finished video is checked: QA, critic score 70+, no forbidden name, captions = voice, same
+numbers in badge and list, about 60 pictures + every Short looked at twice, story not already public. All fine = scheduled for the
+next free 18:00 IST, its 4 Shorts at 19:30, 21:00 and next day 13:00, 16:00 (YouTube keeps the times). Anything wrong = it stays
+private and `data/autopublish.json` says why (`status: failed`, `problems`). The 14:00 IST routine ("Publisher check") repairs the
+cause and renders once more; a second failure mails the owner and the channel goes on with the next video. Never publish around a
+failed check, never lower a check to get a video out, never publish the old Kailasa uploads zrCWZR-gFb8 and 1wJZg8MFvoY. Off switch: repo
+variable `AUTO_PUBLISH=false` (the review email comes back). `python -m ytauto.autopublish status` shows everything.
+
+**LESSONS (owner 2026-12-24: "analyse what is going wrong and what good and learn from mistakes"; `ytauto/learn.py`).** Every video's numbers
+are written down at 24 h, 48 h and 7 days; at 11:30 IST `research/LESSONS.md` is rebuilt. **Read it before writing or choosing a script:**
+follow the **Sure** lines, use **Hint** lines only to choose between two equal ideas, repeat what works in about 4 videos of 5 and try
+one new thing on purpose in the 5th (say which in the commit message). Hard rules here always win over a lesson.
+
+**MUSIC (owner 2026-12-24: "use different music every time").** `ytauto/music.py` gives every video three tracks from
+`assets/music/library.json`, none heard in the last 5 videos, and credits them. Leave the board's `music` field out.
 
 **Phase A: propose topics** (OFF since 2026-12-18 "automatic"; only if the owner asks for topic picks again)
 1. Do steps 0-1 below (research), plus what's trending TODAY (owner's request 2026-11-28):
@@ -107,12 +124,12 @@ Schedule (owner 2026-11-30): 20:00 IST (Phase A, the topic email) and again ever
 ## Improver mode (owner 2026-12-16): the builder fixes what the critic finds, without asking him
 
 The owner wants the channel to improve by itself: "editing should look peak, do whatever it takes for top subscribers
-and likes; one agent builds, another says the gaps and next steps". **Never ask him about editing.** He only presses
-"Yes, publish" in the review email (that stays). A run started as "Improver mode" does ONLY this:
+and likes; one agent builds, another says the gaps and next steps". **Never ask him about editing.** Videos publish
+themselves after the checks (AUTOMATIC PUBLISHING). A run started as "Improver mode" does ONLY this:
 
 1. `git pull --rebase`. Read `EXPECTED_OUTPUT.md` (the targets), `logs/critic/latest.json` (the last render: score,
    ranked `gaps`, `next_steps`), `logs/critic/channel.json` (YouTube CTR/retention/subs/likes gaps),
-   `logs/critic/history.jsonl` (score per render + commit) and `logs/critic/improver.jsonl` (your past changes).
+   `research/LESSONS.md` (what worked with real viewers: it beats the critic when they disagree), `logs/critic/history.jsonl` (score per render + commit) and `logs/critic/improver.jsonl` (your past changes).
 2. **Judge your last change first.** For each merged improve/ change since the previous render, compare the critic
    targets it aimed at before vs after (history.jsonl). If that target or the total score got WORSE, revert it
    (`git revert <merge>` on an improve/ branch, same flow as step 4) and stop. If no render happened since, stop:
@@ -127,7 +144,7 @@ and likes; one agent builds, another says the gaps and next steps". **Never ask 
    and push it. `.github/workflows/improve.yml` re-runs the self-check and merges into main (or logs the rejection).
    Never push improve work straight to main.
 5. Never trade away a hard rule for score: the owner's raw voice is never published (voice change stays on), PROOF
-   RULES, no copying other creators, the review email. Never lower a target in EXPECTED_OUTPUT.md to pass it; change a
+   RULES, no copying other creators, the publish checks. Never lower a target in EXPECTED_OUTPUT.md to pass it; change a
    target only with YouTube data in channel.json, and say so in the commit. Don't spend paid services. Don't render
    on the owner's laptop. A gap you can't fix in code (Kaggle quota, missing key): write it in your commit-free
    summary at the end, not in code.
@@ -231,7 +248,7 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
    boards + the NEXT queued script, never deeper into the queue), never re-makes clips of a made video, and is never
    used for model tests or experiments (the Wan2.2 tests cost $0.22-0.40 a clip); test on GitHub CPU or Kaggle.
 3b. **Shorts-first growth** (owner 2026-12-16): write 4 `shorts` per board (missing ones are auto-cut around reveals);
-   after "Yes, publish" they take the next free 8 AM / 1 PM / 6 PM / 9 PM IST slots (owner 2026-12-23). **Pick STORIES,
+   they go public by themselves after the full video (19:30, 21:00, next day 13:00, 16:00 IST). **Pick STORIES,
    not explanations** (first public numbers, 2026-12-23: legends and mysteries 900-1,300 views, a "how the sundial works"
    Short 98): a person, god or curse, something strange happens, and a twist or an open question at the end. Every board may set `"comment"`: one Telugu question
    the channel posts under the video (default question otherwise). Videos join their category playlist automatically.
@@ -425,6 +442,10 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
     directions, districts, dynasties, reign years, name meanings or "we have records and reports" there: each line there
     must raise a question or move the story. Tell those facts later, when the viewer wants them (`writer.opening_leaks`).
     No news with a date that can pass before the video goes out.
+  - **Humble and warm (owner 2026-12-24 "at starting keep the script very interesting and sound humble"):** beat 0 = the strangest TRUE
+    moment, told simply; then in beats 1-6 one line that takes the viewer along like a friend, different in every video ("రండి, మీతో కలిసి
+    నేనూ తెలుసుకుంటాను", "నమ్మడం కష్టమే... మీరే చూడండి", "భక్తుల నమ్మకాన్ని గౌరవిస్తూనే, ఒక చిన్న ప్రశ్న"). No boasting, no lecture, no "we will
+    prove". Never again "ఇది కట్టుకథ కాదు": it stood in 9 of 13 scripts. The writer warns on both.
   - 0:05-0:15: the specific curiosity promise ("ఆ గుడి ఎలా నిలబడిందో... ఈ వీడియో చివర్లో తెలుస్తుంది").
   - 0:15-0:25: credible PROOF on screen (a `document` scene with the verbatim source line, or a real archive `inset`),
     then one line on the twist ahead.

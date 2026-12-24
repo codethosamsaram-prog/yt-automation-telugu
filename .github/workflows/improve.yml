@@ -12,7 +12,7 @@ concurrency: { group: improve, cancel-in-progress: false }
 jobs:
   gate:
     runs-on: ubuntu-latest
-    permissions: { contents: write }
+    permissions: { contents: write, actions: write }
     env: { PYTHONIOENCODING: utf-8 }
     steps:
       - uses: actions/checkout@v4
@@ -45,4 +45,6 @@ jobs:
           git add logs/critic/improver.jsonl && git commit -qm "chore(improve): $BR $OK"
           git pull -q --rebase origin main && git push -q origin main
           [ "$OK" = merged ] && git push -q origin --delete "$BR" || true
+          # a repaired video waits in data/pending_clips/: render it now, not at the next timer (2026-12-24)
+          if [ "$OK" = merged ] && ls data/pending_clips/*.json >/dev/null 2>&1; then GH_TOKEN="${{ github.token }}" gh workflow run pendingrender.yml || true; fi
           echo "$BR -> $OK"

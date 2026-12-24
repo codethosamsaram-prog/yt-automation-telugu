@@ -523,8 +523,8 @@
  ],
  "beats": [
   {
-   "narration": "మధ్యప్రదేశ్‌లోని అసీర్‌గఢ్ కోట శివాలయం చుట్టూ ఒక వింత నమ్మకం ఉంది.",
-   "narration_roman": "Madhyapradesh loni Aseergarh kota Shivaalayam chuttoo oka vintha nammakam undhi.",
+   "narration": "అసీర్‌గఢ్ కోటలో ఒక పాత శివాలయం. తెల్లవారకముందే... అక్కడికి ఎవరో వస్తారట!",
+   "narration_roman": "Aseergarh kotalo oka paatha Shivaalayam. Thellavaarakamundhe... akkadiki evaro vasthaarata!",
    "chapter": 0,
    "search": "Asirgarh fort",
    "visual_type": "ai_image",
@@ -559,8 +559,8 @@
    ]
   },
   {
-   "narration": "తెల్లవారకముందే ఎవరో వచ్చి శివుడికి పూలు పెట్టి వెళ్తారట.",
-   "narration_roman": "Thellavaarakamundhe evaro vachchi Shivudiki poolu petti velthaarata.",
+   "narration": "శివుడికి పూలు పెట్టి, వెలుగు రాకముందే వెళ్ళిపోతారట.",
+   "narration_roman": "Shivudiki poolu petti, velugu raakamundhe vellipothaarata.",
    "chapter": 0,
    "search": "Shiva lingam flowers temple",
    "visual_type": "ai_image",
@@ -626,8 +626,8 @@
    ]
   },
   {
-   "narration": "ఇది నేను అల్లిన కథ కాదు. బుర్హాన్‌పూర్ జిల్లా ప్రభుత్వ సైట్‌లోనే ఈ నమ్మకం రాసి ఉంది.",
-   "narration_roman": "Idhi nenu allina katha kaadhu. Burhanpur jilla prabhuthva site lone ee nammakam raasi undhi.",
+   "narration": "ఇది నా మాట కాదు. బుర్హాన్‌పూర్ జిల్లా ప్రభుత్వ సైట్‌లోనే ఈ నమ్మకం రాసి ఉంది, చూడండి.",
+   "narration_roman": "Idhi naa maata kaadhu. Burhanpur jilla prabhuthva site lone ee nammakam raasi undhi, choodandi.",
    "chapter": 0,
    "search": "Asirgarh fort",
    "visual_type": "ai_image",

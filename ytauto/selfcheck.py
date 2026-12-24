@@ -101,6 +101,18 @@ def main() -> int:
     full, sh = ap.plan(4, [datetime(2026, 12, 25, 12, 30, tzinfo=timezone.utc)], datetime(2026, 12, 25, 4, 0, tzinfo=timezone.utc))
     if [f"{t:%d %H:%M}" for t in (full, *sh)] != ["26 18:00", "26 19:30", "26 21:00", "27 13:00", "27 16:00"]:
         bad.append(f"autopublish.plan gives wrong times: {full} {sh}")
+    from ytauto import learn, music
+    S = lambda n, h: {f"{h}{k}": {"status": "published", "publish_at": f"2026-12-{k + 1:02d}T{h}:00+05:30"} for k in range(n)}  # noqa: E731
+    R = {f"{h}{k}": {"marks": {"48h": {"views": v}}} for h, v in (("18:00", 100), ("19:30", 300)) for k in range(6)}
+    if [learn.next_hour(S(3, "18:00"), {}), learn.next_hour({**S(6, "18:00"), **S(3, "19:30")}, R)] != [(18, 0), (19, 30)]:
+        bad.append("learn.next_hour no longer picks the better publish hour")
+    lib = {f"t{k}": {"title": "x", "roles": ["base", "mystery", "tension"], "for": ["sacred"]} for k in range(20)}
+    seen: list[dict] = []
+    for k in range(5):
+        got = list(music.choose({"topic": f"v{k}", "category": "temple"}, lib, seen).values())
+        if len(set(got)) != 3 or any(t in h["music"] for h in seen for t in got):
+            bad.append("music.choose repeats a track within 5 videos")
+        seen.append({"topic": f"v{k}", "music": got})
     if not ap.stale_captions([{"narration": "సుల్తానులు వచ్చారు", "narration_roman": "Raashtrakootulu, sulthaanulu vachchaaru"}]) \
             or not ap.number_clashes([{"callout": "84", "scene": {"checklist": {"items": [{"text": "82 m"}]}}}]):
         bad.append("autopublish: the caption or number check no longer finds a mistake")

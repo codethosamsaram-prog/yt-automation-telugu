@@ -111,7 +111,7 @@ def channel(yt) -> tuple[dict, list[dict]]:
             secs = sum(int(x or 0) * k for x, k in zip(m.groups(), (3600, 60, 1))) if m else 0
             out.append({"id": v["id"], "seconds": secs, "title": s["title"], "tags": s.get("tags", []), "snippet": s,
                         "public": v["status"]["privacyStatus"] == "public", "short": "#shorts" in s["title"].lower(),
-                        "views": int(v["statistics"].get("viewCount", 0)),
+                        "views": int(v["statistics"].get("viewCount", 0)), "likes": int(v["statistics"].get("likeCount", 0)),
                         "age_h": round((now - datetime.fromisoformat(s["publishedAt"].replace("Z", "+00:00"))).total_seconds() / 3600)})
     return ch["statistics"], out
 
@@ -223,6 +223,12 @@ def daily(dry: bool = False) -> int:
             yt.videos().update(part="snippet", body={"id": v["id"], "snippet": {**body, "description": desc, "tags": v["tags"]}}).execute()
         except Exception as exc:  # noqa: BLE001 - one video never stops the rest
             print(f"[promote] {v['id']} not updated: {str(exc)[:200]}")
+    if not dry:
+        try:   # results at 24 h, 48 h and 7 days, for the lessons (ytauto/learn.py)
+            from . import learn
+            learn.snap(vids)
+        except Exception as exc:  # noqa: BLE001
+            print(f"[learn] not written: {str(exc)[:200]}")
     linked = ask_under_shorts(yt, vids, dry)
     try:   # each story's Shorts in one playlist, for YouTube's "watch series" button
         from . import series
