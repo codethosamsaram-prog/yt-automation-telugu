@@ -45,24 +45,26 @@ def snapshot(stats: dict, vids: list[dict], ana: dict, now: datetime) -> dict:
 
 
 def moved(old: dict, new: dict) -> list[dict]:
-    """What every public video gained between two snapshots; a video that was not there before starts at zero."""
+    """What every public video gained between two snapshots; a video that was not there before starts at zero.
+    YouTube's view counter can step back a little between two readings: that is not a loss."""
     out = []
     for vid, n in new["videos"].items():
         o = old["videos"].get(vid) or {"views": 0, "likes": 0, "subs": 0}
         late = (n["subs"] or 0) - (o["subs"] or 0) if n["subs"] is not None else 0
-        out.append({"id": vid, "views": n["views"] - o["views"], "likes": n["likes"] - o["likes"], "subs": late, "new": vid not in old["videos"]})
+        out.append({"id": vid, "views": max(0, n["views"] - o["views"]), "likes": n["likes"] - o["likes"], "subs": late, "new": vid not in old["videos"]})
     return out
 
 
 def changes(since: datetime, now: datetime, vids: list[dict]) -> tuple[list[str], list[str]]:
     """(what viewers could already see, what only the next videos will have)"""
+    from .notify import name
     seen, later = [], []
     for v in vids:
         t = datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
         if v["public"] and since <= t <= now:
-            seen.append(f"New {'Short' if v['short'] else 'full video'} public: {v['title'].split('|')[0].strip()}")
+            seen.append(f"New {'Short' if v['short'] else 'full video'} public: {name(v['title'])}")
     f = settings.ROOT / "data" / "thumb_swaps.json"
-    names = {v["id"]: v["title"].split("|")[0].strip() for v in vids}
+    names = {v["id"]: name(v["title"]) for v in vids}
     for vid, s in (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).items():
         for h in s.get("history", []):
             if since <= datetime.fromisoformat(h["at"]) <= now and vid in names:
@@ -98,7 +100,8 @@ def why(rows: list[dict]) -> list[str]:
 
 def write(old: dict | None, new: dict, vids: list[dict], rows: list[dict], seen: list[str], later: list[str]) -> tuple[str, str]:
     """(subject, html)"""
-    names = {v["id"]: (v["title"].split("|")[0].replace("#Shorts", "").strip(), v["short"]) for v in vids}
+    from .notify import name
+    names = {v["id"]: (name(v["title"]), v["short"]) for v in vids}
     e, ul = html.escape, lambda xs: "<ul>" + "".join(f"<li>{x}</li>" for x in xs) + "</ul>"
     likes = sum(v["likes"] for v in new["videos"].values())
     if not old:
@@ -148,6 +151,7 @@ def main() -> int:
     since = datetime.fromisoformat(old["at"]) if old else now - timedelta(hours=24)
     subject, body = write(old, new, vids, learn.rows(vids), *changes(since, now, vids))
     if dry:
+        subject, body = notify.english(subject), notify.english(body)
         print(subject, re.sub(r"<(?:/p|/li|/h\d|br)>", "\n", body), sep="\n")
         return 0
     notify.send(subject, body)

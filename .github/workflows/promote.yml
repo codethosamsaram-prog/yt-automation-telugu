@@ -35,6 +35,7 @@ jobs:
         run: python -m ytauto.report
       - name: New comments
         if: ${{ !cancelled() }}
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
         run: python -m ytauto.promote comments
       - name: Facebook Reels (does nothing until the Page key is saved)
         if: ${{ !cancelled() }}

@@ -58,6 +58,7 @@ one new thing on purpose in the 5th (say which in the commit message). Hard rule
 
 **6-HOUR MAIL (owner 2026-12-24: "send report what changes made likes and subscribers every 6 hours by mail"; `ytauto/report.py`, runs inside
 promote.yml):** 03, 09, 15, 21 IST. Commit subjects appear in it, so write them in plain words.
+**Every mail to the owner is in English only** (owner, same day): `notify.name(title)` for a video's name; `notify.send` drops any Telugu left.
 
 **MUSIC (owner 2026-12-24: "use different music every time").** `ytauto/music.py` gives every video three tracks from
 `assets/music/library.json`, none heard in the last 5 videos, and credits them. Leave the board's `music` field out.

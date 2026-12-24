@@ -15,6 +15,7 @@ import hmac
 import html
 import json
 import os
+import re
 import smtplib
 import sys
 from email.message import EmailMessage
@@ -54,7 +55,19 @@ def _button(url: str, text: str, color: str = "#E5484D") -> str:
             f'padding:16px 28px;border-radius:12px;font:600 18px sans-serif;text-decoration:none">{text}</a>')
 
 
+def english(text: str) -> str:
+    """Mails are in English only (owner 2026-12-24): "<Telugu hook> | <English title>" becomes the English title; other Telugu goes out."""
+    text = re.sub(r"(?:\d+ )?[\u0c00-\u0c7f][^<>|\n]*\|\s*", "", text)
+    return re.sub(r"[\u0c00-\u0c7f][\u0c00-\u0c7f\u200b-\u200d\s.,!?]*", "(Telugu text) ", text)
+
+
+def name(title: str) -> str:
+    """A video's short English name for a mail."""
+    return re.sub(r"\s*#Shorts|\s+Telugu(?=\s*(#|$))", "", english(title), flags=re.I).strip()
+
+
 def send(subject: str, body_html: str, attach: Path | list[Path] | None = None) -> None:
+    subject, body_html = english(subject), english(body_html)
     user = os.environ["GMAIL_USER"]
     msg = EmailMessage()
     msg["From"], msg["To"], msg["Subject"] = f"YT Robot <{user}>", os.getenv("NOTIFY_TO") or user, subject
@@ -75,7 +88,7 @@ def record(board_path: Path) -> None:
     day = board_path.stem
     words = sum(len(b["narration"].split()) for b in board["beats"])
     mins = words / 1.56 / 60
-    send(f"🎙️ Record today's video: {board['title'][:70]}",
+    send(f"🎙️ Record today's video: {name(board['title'])[:70]}",
          f"<h2>{html.escape(board['title'])}</h2>"
          f"<p>{len(board['beats'])} lines · about {mins:.0f} min of talking.</p>"
          f"<p>Open the link, press the red button, read the line, press again. When every line is done, "
@@ -133,7 +146,7 @@ def review() -> None:
     vid = entry["video_id"]
     shorts = entry.get("shorts") or []
     thumbs = [p for p in [settings.OUTPUT / "thumbnail.jpg", *sorted(settings.OUTPUT.glob("thumb_*.jpg"))] if p.exists()][:3]
-    send(f"✅ Video ready for review: {entry.get('title', vid)[:70]}",
+    send(f"✅ Video ready for review: {name(entry.get('title', vid))[:70]}",
          f"<h2>{html.escape(entry.get('title', ''))}</h2>"
          f"<p>Uploaded as <b>private</b>. Watch it first (you're signed in to YouTube on your phone):</p>"
          f"<p>{_button(f'https://youtu.be/{vid}', '▶ Watch the video', '#3E63DD')}</p>"

@@ -348,9 +348,10 @@ def check(art: Path, run_id: str, number: str, dry: bool = False, send=None) -> 
 
 
 def _mail_failed(rec: dict, vid: str, send=None) -> None:
+    from . import notify
     if send is None:
         from .notify import send
-    send(f"⚠️ Not published: {rec['title'][:60]}",
+    send(f"⚠️ Not published: {notify.name(rec['title'])[:60]}",
          f"<h2>{html.escape(rec['title'])}</h2><p>This video did not pass my checks, so it stays <b>private</b>. "
          f"The channel goes on with the next one.</p><ul>" + "".join(f"<li>{html.escape(p)}</li>" for p in rec["problems"][:8])
          + f'</ul><p><a href="https://youtu.be/{vid}">Watch it (private)</a></p>')
@@ -358,7 +359,7 @@ def _mail_failed(rec: dict, vid: str, send=None) -> None:
 
 def after(send=None) -> int:
     """Once a scheduled video is public: the question comment under it, then one short mail."""
-    from . import uploader
+    from . import notify, uploader
     st = load()
     due = {v: r for v, r in st.items() if r["status"] == "scheduled" and datetime.fromisoformat(r["publish_at"]) <= datetime.now(settings.TZ)}
     if not due:
@@ -384,7 +385,7 @@ def after(send=None) -> int:
                 print(f"[publish] comment not posted: {str(exc)[:160]}")
         r["status"] = "published"
         save(st)          # before the mail: a mail error must not send it again every hour
-        send(f"✅ Published: {r['title'][:70]}",
+        send(f"✅ Published: {notify.name(r['title'])[:70]}",
              f"<h2>{html.escape(r['title'])}</h2><p>Your new video is public. It passed every check; nothing to do.</p>"
              f'<p><a href="https://youtu.be/{vid}">Watch it</a></p><p>Its Shorts follow by themselves: '
              + ", ".join(f"{datetime.fromisoformat(t):%d %b %H:%M}" for t in r["shorts_at"]) + " IST.</p>")
