@@ -1,0 +1,217 @@
+{
+ "board": "kailasa",
+ "topic": "Kailasa temple, Ellora Cave 16: a whole temple carved top-down from one rock",
+ "at": "20261224-1817",
+ "run": "51633285701",
+ "commit": "9351e8acf797a32dbe0f287a3726a65e4ad05ea4",
+ "score": 59.0,
+ "metrics": {
+  "T1": {
+   "pass": true,
+   "failed": []
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 687
+  },
+  "T3": {
+   "pass": false,
+   "median_shot_s": 2.37,
+   "long_share": 0.021
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 8.5,
+   "first_chapter_s": 37.0
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 8,
+   "planned": 130
+  },
+  "T13": {
+   "pass": false,
+   "real_videos": 2,
+   "target": 10
+  },
+  "T7": {
+   "pass": false,
+   "real_share": 0.29
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 23,
+   "longest_gap_beats": 10
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.207,
+   "back_to_back": 0
+  },
+  "T10": {
+   "pass": false,
+   "chapters": 7,
+   "longest_s": 189
+  },
+  "T11": {
+   "pass": false,
+   "polish": 6.0,
+   "bad_frames": 2
+  },
+  "T12": {
+   "pass": false,
+   "score": 3.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 95: Modern tourists visible in historical scene context.",
+   "evidence": {
+    "frame": 10,
+    "beat": 95
+   },
+   "next_step": "Mask or clone out modern visitors on upper deck.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 114: Modern short-sleeved shirt visible on scribe character.",
+   "evidence": {
+    "frame": 12,
+    "beat": 114
+   },
+   "next_step": "Prompt traditional historical attire like dhoti or upper cloth.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "visual polish 6.0/10 (target 8+)",
+   "evidence": [
+    {
+     "frame": 0,
+     "ok": true,
+     "problem": "Slightly synthetic AI rendering on rock faces.",
+     "fix": "Enhance stone texture details in generator prompt."
+    },
+    {
+     "frame": 1,
+     "ok": true,
+     "problem": "Background stone texture is slightly dark.",
+     "fix": "Increase background image contrast and brightness."
+    },
+    {
+     "frame": 2,
+     "ok": true,
+     "problem": "Minor AI sheen on character facial features.",
+     "fix": "Add realistic skin texture parameters to prompt."
+    }
+   ],
+   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
+   "where": "ytauto/prompts.py, motion/"
+  },
+  {
+   "target": "T3",
+   "severity": "high",
+   "gap": "median shot 2.4 s, 2% of shots over 5.5 s",
+   "evidence": {
+    "longest(shot_s, beat)": [
+     [
+      6.5,
+      28
+     ],
+     [
+      6.5,
+      5
+     ],
+     [
+      6.2,
+      57
+     ],
+     [
+      6.0,
+      113
+     ],
+     [
+      5.7,
+      6
+     ]
+    ]
+   },
+   "next_step": "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
+   "where": "CLAUDE.md shots rule, ytauto/writer.py, ytauto/motion_engine.py"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 3.0/10: Too much clutter with multiple text boxes, polaroid photos, UFO, and alien.; Telugu text is small and hard to read at 160px size.; Lacks a single, clean visual focal point.",
+   "evidence": [
+    "Too much clutter with multiple text boxes, polaroid photos, UFO, and alien.",
+    "Telugu text is small and hard to read at 160px size.",
+    "Lacks a single, clean visual focal point."
+   ],
+   "next_step": "Remove polaroid images and extra English text blocks. Focus on the main temple visual, alien hint, and make the Telugu text much larger with higher contrast.",
+   "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T7",
+   "severity": "medium",
+   "gap": "real photos 29% of shots (target 30-55%)",
+   "evidence": {
+    "pass": false,
+    "real_share": 0.29
+   },
+   "next_step": "writer: pick more/fewer archive shots",
+   "where": "CLAUDE.md, research/build_*_board.py"
+  },
+  {
+   "target": "T10",
+   "severity": "medium",
+   "gap": "7 chapters, longest 3.2 min",
+   "evidence": {
+    "pass": false,
+    "chapters": 7,
+    "longest_s": 189
+   },
+   "next_step": "writer: 5-7 chapters, each under 3 min, each opening on a mini-question",
+   "where": "CLAUDE.md"
+  },
+  {
+   "target": "T13",
+   "severity": "medium",
+   "gap": "only 2 real video clips (target 10+)",
+   "evidence": {
+    "pass": false,
+    "real_videos": 2,
+    "target": 10
+   },
+   "next_step": "writer: 6-12 footage shots; check footage-check workflow / Commons + Pixabay",
+   "where": "ytauto/enhance.py footage_shots, ytauto/footage.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 21% of story beats, 0 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.207,
+    "back_to_back": 0
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "Mask or clone out modern visitors on upper deck.",
+  "Prompt traditional historical attire like dhoti or upper cloth.",
+  "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)"
+ ]
+}

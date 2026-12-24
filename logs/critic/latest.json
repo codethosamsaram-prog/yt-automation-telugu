@@ -1,10 +1,10 @@
 {
  "board": "kailasa",
  "topic": "Kailasa temple, Ellora Cave 16: a whole temple carved top-down from one rock",
- "at": "20261224-1550",
- "run": "51606861509",
- "commit": "208435149fa8043b341d20e050eb973042e97827",
- "score": 74.0,
+ "at": "20261224-1817",
+ "run": "51633285701",
+ "commit": "9351e8acf797a32dbe0f287a3726a65e4ad05ea4",
+ "score": 59.0,
  "metrics": {
   "T1": {
    "pass": true,
@@ -36,7 +36,7 @@
   },
   "T13": {
    "pass": false,
-   "real_videos": 0,
+   "real_videos": 2,
    "target": 10
   },
   "T7": {
@@ -59,26 +59,64 @@
    "longest_s": 189
   },
   "T11": {
-   "pass": true,
-   "polish": 8.5,
-   "bad_frames": 1
+   "pass": false,
+   "polish": 6.0,
+   "bad_frames": 2
   },
   "T12": {
    "pass": false,
-   "score": 4.0
+   "score": 3.0
   }
  },
  "gaps": [
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 86: Slight AI-hallucinated distortion on the left-most pillar base text/carvings and floating artifacts.",
+   "gap": "beat 95: Modern tourists visible in historical scene context.",
    "evidence": {
-    "frame": 9,
-    "beat": 86
+    "frame": 10,
+    "beat": 95
    },
-   "next_step": "Regenerate image with stricter negative prompt against artifacts and soft stone details.",
+   "next_step": "Mask or clone out modern visitors on upper deck.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 114: Modern short-sleeved shirt visible on scribe character.",
+   "evidence": {
+    "frame": 12,
+    "beat": 114
+   },
+   "next_step": "Prompt traditional historical attire like dhoti or upper cloth.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "visual polish 6.0/10 (target 8+)",
+   "evidence": [
+    {
+     "frame": 0,
+     "ok": true,
+     "problem": "Slightly synthetic AI rendering on rock faces.",
+     "fix": "Enhance stone texture details in generator prompt."
+    },
+    {
+     "frame": 1,
+     "ok": true,
+     "problem": "Background stone texture is slightly dark.",
+     "fix": "Increase background image contrast and brightness."
+    },
+    {
+     "frame": 2,
+     "ok": true,
+     "problem": "Minor AI sheen on character facial features.",
+     "fix": "Add realistic skin texture parameters to prompt."
+    }
+   ],
+   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
+   "where": "ytauto/prompts.py, motion/"
   },
   {
    "target": "T3",
@@ -114,13 +152,13 @@
   {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 4.0/10: Overcrowded visual hierarchy with alien, UFO, temple, and photo inserts.; Telugu text is too small and visually drowned out by excessive English text blocks.; Poor readability and high clutter when viewed at 160px size.",
+   "gap": "thumbnail 3.0/10: Too much clutter with multiple text boxes, polaroid photos, UFO, and alien.; Telugu text is small and hard to read at 160px size.; Lacks a single, clean visual focal point.",
    "evidence": [
-    "Overcrowded visual hierarchy with alien, UFO, temple, and photo inserts.",
-    "Telugu text is too small and visually drowned out by excessive English text blocks.",
-    "Poor readability and high clutter when viewed at 160px size."
+    "Too much clutter with multiple text boxes, polaroid photos, UFO, and alien.",
+    "Telugu text is small and hard to read at 160px size.",
+    "Lacks a single, clean visual focal point."
    ],
-   "next_step": "Remove photo cutouts and minor text. Keep one central focal subject with prominent, high-contrast Telugu text.",
+   "next_step": "Remove polaroid images and extra English text blocks. Focus on the main temple visual, alien hint, and make the Telugu text much larger with higher contrast.",
    "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
   },
   {
@@ -149,10 +187,10 @@
   {
    "target": "T13",
    "severity": "medium",
-   "gap": "only 0 real video clips (target 10+)",
+   "gap": "only 2 real video clips (target 10+)",
    "evidence": {
     "pass": false,
-    "real_videos": 0,
+    "real_videos": 2,
     "target": 10
    },
    "next_step": "writer: 6-12 footage shots; check footage-check workflow / Commons + Pixabay",
@@ -172,8 +210,8 @@
   }
  ],
  "next_steps": [
-  "Regenerate image with stricter negative prompt against artifacts and soft stone details.",
-  "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
-  "Remove photo cutouts and minor text. Keep one central focal subject with prominent, high-contrast Telugu text."
+  "Mask or clone out modern visitors on upper deck.",
+  "Prompt traditional historical attire like dhoti or upper cloth.",
+  "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)"
  ]
 }
