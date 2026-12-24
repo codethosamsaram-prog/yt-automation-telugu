@@ -662,12 +662,13 @@
      "label_te": "మన ఆంధ్రా"
     },
     {
+     "footage": "krishna river",
      "search": "File:Dhyana buddha ghat in Amaravathi.jpg",
+     "motion": "pan_right",
      "pick": 1,
      "sources": [
       "wikimedia"
-     ],
-     "motion": "zoom_in"
+     ]
     }
    ]
   },
@@ -1294,6 +1295,11 @@
      "motion": "zoom_in",
      "label": "DIPALDINNE",
      "label_te": "దీపాల దిబ్బ"
+    },
+    {
+     "footage": "diya lamp",
+     "search": "oil lamp India",
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1501,6 +1507,11 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
+    },
+    {
+     "footage": "india village",
+     "search": "Andhra village",
+     "motion": "pan_right"
     }
    ]
   },
@@ -2091,6 +2102,11 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
+    },
+    {
+     "footage": "bullock cart",
+     "search": "bullock cart India",
+     "motion": "pan_left"
     }
    ]
   },
@@ -3184,6 +3200,11 @@
       "sound": "heavy rain, thunder far away"
      },
      "clip_from": "still"
+    },
+    {
+     "footage": "monsoon rain",
+     "search": "monsoon rain India",
+     "motion": "zoom_in"
     }
    ],
    "callout": "14 ఏళ్ళు",
@@ -3555,6 +3576,11 @@
       "sound": "waves, creaking wood, wind in the rigging"
      },
      "clip_from": "still"
+    },
+    {
+     "footage": "sea waves",
+     "search": "sailing ship sea",
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 98
@@ -3979,6 +4005,11 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
+    },
+    {
+     "footage": "london thames",
+     "search": "Thames river London",
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 112
@@ -4995,12 +5026,13 @@
    "visual": "Krishna river sunset",
    "shots": [
     {
+     "footage": "krishna river sunset",
      "search": "File:Vedadri-Krishna River-Sunset.jpg",
+     "motion": "zoom_out",
      "pick": 1,
      "sources": [
       "wikimedia"
-     ],
-     "motion": "zoom_in"
+     ]
     }
    ],
    "seed_beat": 144

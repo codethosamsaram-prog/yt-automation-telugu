@@ -544,7 +544,7 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Srisailam Dam reservoir water",
+     "search": "File:Srisailam Dam reservoir water.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -764,7 +764,7 @@
    "visual": "Krishna river Andhra Pradesh",
    "shots": [
     {
-     "search": "Srisailam reservoir backside view",
+     "search": "File:A View of Srisailam Reservoir from the backside.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -772,7 +772,7 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Rear view Srisailam reservoir",
+     "search": "File:Rear view of the Srisailam reservoir.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -883,8 +883,8 @@
    "visual": "Krishna river Andhra Pradesh",
    "shots": [
     {
-     "search": "River Krishna at Srisailam Reservoir",
-     "pick": 2,
+     "search": "File:River Krishna at Srisailam Reservoir.jpg",
+     "pick": 1,
      "sources": [
       "wikimedia"
      ],
@@ -1036,8 +1036,8 @@
    "visual": "Krishna river Andhra Pradesh",
    "shots": [
     {
-     "search": "Srisailam Dam and River Krishna",
-     "pick": 3,
+     "search": "File:Srisailam Dam and River Krishna.jpg",
+     "pick": 1,
      "sources": [
       "wikimedia"
      ],
@@ -1130,7 +1130,7 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Backwaters of Srisailam",
+     "search": "File:Backwaters of Srisailam.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -1206,10 +1206,6 @@
    "visual_type": "ai_image",
    "visual": "Yudhishthira painting",
    "shots": [
-    {
-     "search": "Yudhishthira painting",
-     "motion": "zoom_in"
-    },
     {
      "still": {
       "subject": "five princes of the epic age walking along a forest river, seen from behind",
@@ -1312,8 +1308,12 @@
     },
     {
      "footage": "neem tree",
-     "search": "Neem tree India",
-     "motion": "zoom_in"
+     "search": "File:Flora of Viswanagar in Guntur district 10.jpg",
+     "motion": "zoom_in",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
@@ -1482,10 +1482,6 @@
    "visual": "Srisailam Mallikarjuna temple",
    "shots": [
     {
-     "search": "Srisailam Mallikarjuna temple",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "a large South Indian temple complex with tall gopurams on a forested hilltop above a river gorge",
       "moment": "the hill temple at sunset",
@@ -1499,6 +1495,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Mallikarjuna Temple, Sri Sailam.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1537,13 +1541,21 @@
    "visual": "Srisailam Dam",
    "shots": [
     {
-     "footage": "srisailam dam",
-     "search": "Srisailam Dam",
-     "motion": "zoom_in"
+     "search": "File:2025 Srisailam Dam view.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     },
     {
-     "search": "Srisailam Dam",
-     "motion": "zoom_out"
+     "footage": "srisailam dam",
+     "search": "File:Closeup at Crest Gates of Srisailam Dam.jpg",
+     "motion": "zoom_in",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
@@ -1730,7 +1742,7 @@
      "motion": "zoom_out"
     },
     {
-     "search": "River Krishna at Srisailam Project 2",
+     "search": "File:River Krishna at Srisailam Project 2.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -1987,8 +1999,12 @@
      "label": "CONSTANTIUS II"
     },
     {
-     "search": "Constantius II gold solidus",
-     "motion": "zoom_in"
+     "search": "File:Constantius II, RIC VIII 81.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2072,7 +2088,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Anastasius gold solidus",
+     "search": "File:Monete bizantine, anastasio, solido d'oro, con busto dell'imperatore, 507-517 ca.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2441,7 +2461,7 @@
      "cue": "ప్లాస్టర్"
     },
     {
-     "search": "7th century Sangameshwara Temple Alampur 33",
+     "search": "File:7th century Sangameshwara Temple, Alampur, Telangana India - 33.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -2460,7 +2480,7 @@
    "visual": "Sangameswara Temple Alampur",
    "shots": [
     {
-     "search": "7th century Sangameshwara Temple Alampur 63",
+     "search": "File:7th century Sangameshwara Temple, Alampur, Telangana India - 63.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -2571,7 +2591,7 @@
      "label_te": "సున్నం లేదు"
     },
     {
-     "search": "7th century Sangameshwara Temple Alampur 55",
+     "search": "File:7th century Sangameshwara Temple, Alampur, Telangana India - 55.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -2708,7 +2728,7 @@
      "motion": "zoom_in"
     },
     {
-     "search": "7th century Sangameshwara Temple Alampur 62",
+     "search": "File:7th century Sangameshwara Temple, Alampur, Telangana India - 62.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -3045,7 +3065,7 @@
    "visual": "Sangameswara Temple Alampur",
    "shots": [
     {
-     "search": "7th century Sangameshwara Temple Alampur 53",
+     "search": "File:7th century Sangameshwara Temple, Alampur, Telangana India - 53.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -3079,10 +3099,6 @@
    "visual": "Papanasi temples Alampur",
    "shots": [
     {
-     "search": "Papanasi temples Alampur",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "a cluster of small stone temples with stepped pyramidal roofs near a river",
       "moment": "the Papanasi group",
@@ -3096,6 +3112,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:9th to 11th century Alampur Papanasi Temples, Telangana India - 97.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 83
@@ -3148,7 +3172,7 @@
      "motion": "zoom_in"
     },
     {
-     "search": "7th century Sangameshwara Temple Alampur 54",
+     "search": "File:7th century Sangameshwara Temple, Alampur, Telangana India - 54.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -3255,7 +3279,7 @@
    "visual": "Sangameswara Temple Alampur",
    "shots": [
     {
-     "search": "7th century Sangameshwara Temple Alampur 1",
+     "search": "File:7th century Sangameshwara Temple, Alampur, Telangana India - 1.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -3315,7 +3339,7 @@
      "motion": "zoom_in"
     },
     {
-     "search": "7th century Sangameshwara Temple Alampur 59",
+     "search": "File:7th century Sangameshwara Temple, Alampur, Telangana India - 59.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -3351,7 +3375,7 @@
      "label_te": "అన్నిటికంటే పాతది"
     },
     {
-     "search": "7th century Sangameshwara Temple Alampur 2",
+     "search": "File:7th century Sangameshwara Temple, Alampur, Telangana India - 2.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -3453,11 +3477,6 @@
    "visual": "Srisailam Dam",
    "shots": [
     {
-     "footage": "monsoon rain river",
-     "search": "Srisailam Dam",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "monsoon rain falling on a huge reservoir among hills",
       "moment": "the reservoir filling in the rain",
@@ -3471,6 +3490,15 @@
       "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in"
+    },
+    {
+     "footage": "monsoon rain river",
+     "search": "File:Majestic View of Srisailam Dam Spillway Overflow During Monsoon.jpg",
+     "motion": "zoom_in",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 95
@@ -3770,7 +3798,7 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Round boats Krishna river Srisailam",
+     "search": "File:Round boats (Putti Teppalu) in Krishna river at Srisailam.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -4015,7 +4043,7 @@
    "visual": "Krishna river Andhra Pradesh",
    "shots": [
     {
-     "search": "Afternoon in Nallamalla forest Krishna River",
+     "search": "File:Afternoon in Nallamalla forest Krishna River.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -4205,7 +4233,7 @@
    "visual": "Krishna river Andhra Pradesh",
    "shots": [
     {
-     "search": "Nallamala Hills near Srisailam 02",
+     "search": "File:Nallamala Hills near Srisailam 02.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -4458,7 +4486,7 @@
    "visual": "Sangameswara Temple Alampur",
    "shots": [
     {
-     "search": "7th century Sangameshwara Temple Alampur 66",
+     "search": "File:7th century Sangameshwara Temple, Alampur, Telangana India - 66.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
