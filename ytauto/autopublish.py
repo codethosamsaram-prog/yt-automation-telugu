@@ -1,0 +1,387 @@
+"""Publishing without the owner (owner 2026-12-24: "from tomorrow don't ask my permission to publish, you only publish").
+
+    python -m ytauto.autopublish check --art DIR [--dry]   # publish.yml, after every render: check the video, then schedule it
+    python -m ytauto.autopublish after                     # promote.yml, hourly: question comment + "published" mail
+    python -m ytauto.autopublish status                    # what is planned, public, failed
+
+The full video goes public at 18:00 IST (best hour measured on 450 videos of 14 Telugu channels, 2026-12-24), its Shorts
+at 19:30, 21:00 and the next day 13:00, 16:00. YouTube's own scheduler (publishAt) keeps the times, so nothing of ours has
+to run at that moment. A video with a failed check is NOT scheduled: it stays private, data/autopublish.json says why, the
+14:00 IST routine repairs it and renders it once more; a second failure mails the owner.
+Off switch: repo variable AUTO_PUBLISH=false (the review email with "Yes, publish" comes back).
+"""
+
+from __future__ import annotations
+
+import argparse
+import difflib
+import html
+import json
+import os
+import re
+import subprocess
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+from . import settings
+
+STATE = settings.ROOT / "data" / "autopublish.json"
+FULL_AT = (18, 0)
+SHORTS_AT = [(0, 19, 30), (0, 21, 0), (1, 13, 0), (1, 16, 0)]   # (days after the full video, hour, minute) IST
+MIN_SCORE = 70
+MAX_WRONG = 1            # confirmed wrong pictures allowed in ~60 looked at
+LOOK_AT, BATCH = 60, 12
+FORBIDDEN = re.compile(r"n[ai]{1,2}za+m|నిజాం|నిజాము|నైజాం", re.I)   # owner 2026-12-21, as in writer.py
+
+
+def load() -> dict:
+    return json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+
+
+def save(st: dict) -> None:
+    STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+# ---------- times ----------
+
+def plan(n: int, taken: list[datetime], now: datetime | None = None) -> tuple[datetime, list[datetime]]:
+    """(full video, its n Shorts) in IST: the first 18:00 no other video has, then the Shorts' own free times."""
+    now = (now or datetime.now(settings.TZ)).astimezone(settings.TZ)
+    used = {t.astimezone(settings.TZ).replace(second=0, microsecond=0) for t in taken}
+    day = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    at = lambda d, h, m: d.replace(hour=h, minute=m)  # noqa: E731
+    while at(day, *FULL_AT) < now + timedelta(minutes=20) or at(day, *FULL_AT) in used:
+        day += timedelta(days=1)
+    out, k = [], 0
+    while len(out) < n:
+        d, h, m = SHORTS_AT[k % len(SHORTS_AT)]
+        t = at(day + timedelta(days=d + k // len(SHORTS_AT)), h, m)
+        if t not in used and t not in out:
+            out.append(t)
+        k += 1
+    return at(day, *FULL_AT), out
+
+
+# ---------- checks ----------
+
+_C = dict(zip("కఖగఘఙచఛజఝఞటఠడఢణతథదధనపఫబభమయరఱలళవశషసహం", "kkggnccjjnttddnttddnppbbmyrrllvssshn"))
+
+
+def _te(s: str) -> str:
+    return re.sub(r"(.)\1+", r"\1", "".join(_C.get(c, "") for c in s)).replace("m", "n")
+
+
+def _ro(s: str) -> str:
+    s = s.lower()
+    if s.startswith("archaeolog"):          # said "aarkiyaalaji"
+        s = "arkyaloj" + s[10:]
+    for a, b in (("ce", "se"), ("ci", "si"), ("cy", "si"), ("sh", "s"), ("ch", "c"), ("ph", "p"), ("f", "p"), ("w", "v"), ("q", "k"), ("x", "ks"), ("z", "j"),
+                 ("th", "t"), ("dh", "d"), ("kh", "k"), ("gh", "g"), ("bh", "b"), ("jh", "j")):
+        s = s.replace(a, b)
+    return re.sub(r"(.)\1+", r"\1", re.sub(r"[^kgcjtdnpbmyrlvsh]", "", s)).replace("m", "n")
+
+
+def stale_captions(beats: list[dict]) -> list[str]:
+    """Lines on screen that are no longer what the voice says (Kailasa 2026-12-24: a name cut from the narration was
+    still in the caption). Compares consonants, so spelling differences don't matter."""
+    out = []
+    for i, b in enumerate(beats):
+        rom = b.get("narration_roman")
+        if not rom:
+            continue
+        words = [_te(w) for w in re.findall(r"[\u0c00-\u0c7f]+", b["narration"])]
+        whole = "".join(words)
+        if difflib.SequenceMatcher(None, whole, _ro(rom), autojunk=False).ratio() < 0.7:
+            out.append(f"beat {i}: the caption is another sentence than the voice")
+            continue
+        for w in re.findall(r"[A-Za-z]+", rom):
+            k = _ro(w)
+            if len(k) >= 5 and k not in whole and \
+                    max((difflib.SequenceMatcher(None, k, t).ratio() for t in words), default=0) < 0.45:
+                out.append(f"beat {i}: caption word {w!r} is not spoken")
+    return out
+
+
+def number_clashes(beats: list[dict]) -> list[str]:
+    """A badge and the list under it with different figures on one screen."""
+    nums = lambda t: [float(n) for n in re.findall(r"\d+(?:\.\d+)?", str(t).replace(",", ""))]  # noqa: E731
+    out = []
+    for i, b in enumerate(beats):
+        card = ((b.get("scene") or {}).get("checklist") or {})
+        big, items = nums(b.get("callout") or ""), [n for it in card.get("items", []) for n in nums(it["text"])]
+        if big and items and not set(big) & {*items, sum(items), len(card["items"])}:
+            out.append(f"beat {i}: badge {b['callout']!r} and its list show different numbers")
+    return out
+
+
+def _grab(video: Path, sec: float, out: Path, width: int = 640) -> bool:
+    subprocess.run([settings.binary("ffmpeg"), "-v", "error", "-y", "-ss", f"{sec:.2f}", "-i", str(video), "-frames:v", "1",
+                    "-vf", f"scale={width}:-2", "-q:v", "4", str(out)], check=False)
+    return out.exists()
+
+
+ASK = ("You check a finished Telugu documentary video before it is published. Topic: {topic}. Frames, in order:\n{notes}\n\n"
+       "Flag a frame ONLY for a clear mistake a normal viewer would notice at once:\n"
+       "- unrelated: a stock picture with nothing to do with this story or this line (a foreign city, another religion's "
+       "building shown as this place, an office, a random animal)\n"
+       "- broken: melted faces or bodies, garbled fake writing, black or empty frame, a watermark\n"
+       "- cut: on-screen text or a card that runs off the edge or is unreadable\n"
+       "- unfit: nudity or gore\n"
+       "Mood pictures, symbolic pictures, imperfect likeness, maps, cards and a style you would not choose are fine: do NOT "
+       "flag them. Reply ONLY JSON: {{\"wrong\": [{{\"frame\": n, \"kind\": \"...\", \"why\": \"...\"}}]}} (empty list = all fine)")
+
+
+def look(video: Path, frames: list[tuple[float, str]], topic: str, work: Path) -> list[dict] | None:
+    """Wrong pictures, each confirmed by a second look at that frame alone and larger. None = the checker never answered."""
+    from . import critic
+    work.mkdir(parents=True, exist_ok=True)
+    wrong = []
+    for k in range(0, len(frames), BATCH):
+        part, notes, kept = [], [], []
+        for sec, note in frames[k:k + BATCH]:
+            f = work / f"{video.stem}_{sec:.1f}.jpg"
+            if not _grab(video, sec, f):
+                wrong.append({"file": video.name, "sec": round(sec, 1), "kind": "broken", "why": "no picture at this moment"})
+                continue
+            notes.append(f"frame {len(kept)}: {note}")
+            part.append(critic._img(f))
+            kept.append((sec, note))
+        if not kept:
+            continue
+        res = critic._json_block(critic._gemini(part, ASK.format(topic=topic, notes="\n".join(notes))))
+        if res is None:
+            return None
+        for w in res.get("wrong") or []:
+            n = w.get("frame")
+            if not isinstance(n, int) or not 0 <= n < len(kept):
+                continue
+            sec, note = kept[n]
+            big = work / f"{video.stem}_{sec:.1f}_big.jpg"
+            _grab(video, sec, big, 1280)
+            again = critic._json_block(critic._gemini([critic._img(big)], ASK.format(topic=topic, notes=f"frame 0: {note}")))
+            if again is None:
+                return None
+            if again.get("wrong"):
+                a = again["wrong"][0]
+                wrong.append({"file": video.name, "sec": round(sec, 1), "line": note[:140], "kind": a.get("kind"), "why": str(a.get("why"))[:200]})
+    return wrong
+
+
+def video_frames(props: dict, board: dict) -> list[tuple[float, str]]:
+    from .motion_engine import _scene_starts
+    starts, fps, out = _scene_starts({"transitionFrames": 0, **props}), props.get("fps", 30), []
+    for s, a in zip(props["scenes"], starts):
+        if s["type"] == "chapter":
+            continue
+        b = board["beats"][s["beat"]] if isinstance(s.get("beat"), int) and s["beat"] < len(board["beats"]) else {}
+        note = f"{s['type']} scene, narration \"{(b.get('narration_roman') or b.get('narration') or '')[:150]}\""
+        cuts = [sh.get("from", 0) for sh in s.get("shots") or []] or [0]
+        ends = cuts[1:] + [s["durationInFrames"]]
+        real = [((c + e) / 2, sh) for c, e, sh in zip(cuts, ends, s.get("shots") or [{}])
+                if (sh.get("photo") or {}).get("realVideo")]
+        out += [((a + mid) / fps, note + " (stock film)", 0) for mid, _ in real]      # always looked at: v1 of Kailasa failed here
+        out.append(((a + s["durationInFrames"] * 0.55) / fps, note, 1))
+    must, rest = [x for x in out if not x[2]], [x for x in out if x[2]]
+    room = max(LOOK_AT - len(must), 20)
+    if len(rest) > room:
+        rest = [rest[round(k * (len(rest) - 1) / (room - 1))] for k in range(room)]
+    return [(s, n) for s, n, _ in sorted(must + rest)]
+
+
+def _seconds(p: Path) -> float:
+    r = subprocess.run([settings.binary("ffprobe"), "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)],
+                       capture_output=True, text=True)
+    return float(r.stdout.strip() or 0)
+
+
+def problems(art: Path, run_id: str, pub: dict, title: str, vids: list[dict]) -> tuple[list[str], bool, dict]:
+    """(what is wrong, could every check run?, details). An empty list + True = publish."""
+    out, sure = [], True
+    o = art / "output"
+    board = json.loads((o / "storyboard.built.json").read_text(encoding="utf-8"))
+    props = json.loads((o / "motion.props.json").read_text(encoding="utf-8"))
+    qa = json.loads((o / "qa" / "report.json").read_text(encoding="utf-8"))
+    if not qa.get("passed"):
+        out.append("the sound and picture check (QA) did not pass")
+    f = art / "logs" / "critic" / "latest.json"
+    crit = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    score = crit.get("score") if str(crit.get("run")) == str(run_id) else None
+    if score is None:
+        out.append("the critic gave this render no score")
+    elif score < MIN_SCORE:
+        out.append(f"critic score {score:.0f}, the minimum is {MIN_SCORE}: " + "; ".join(g["gap"][:120] for g in crit.get("gaps", [])[:3]))
+    text = json.dumps({k: board.get(k) for k in board if k not in ("sources", "claims")}, ensure_ascii=False)
+    me = next((v for v in vids if v["id"] == pub["video_id"]), None)
+    for where, t in (("the script", text), ("the title or description", json.dumps((me or {}).get("snippet", {}), ensure_ascii=False)),
+                     *((f"Short {k}", json.dumps(next((v["snippet"] for v in vids if v["id"] == s["video_id"]), {}), ensure_ascii=False))
+                       for k, s in enumerate(pub.get("shorts") or [], 1))):
+        if hit := FORBIDDEN.search(t):
+            out.append(f"the forbidden name is in {where} ({hit[0]})")
+    out += stale_captions(board["beats"]) + number_clashes(board["beats"])
+    if me is None:
+        out.append("the uploaded video was not found on the channel")
+    elif me["public"]:
+        out.append("already public")
+    if twin := next((v for v in vids if v["public"] and not v["short"] and v["id"] != pub["video_id"]
+                     and v["title"].split("|")[0].strip() == title.split("|")[0].strip()), None):
+        out.append(f"this story is already public (youtu.be/{twin['id']}): a second copy would compete with it")
+    if not pub.get("thumbnail_set"):
+        out.append("the thumbnail was not set")
+    if not pub.get("shorts"):
+        out.append("no Shorts were uploaded")
+    topic, work = str(board.get("topic") or title), art / "look"
+    wrong = look(o / "final_video.mp4", video_frames(props, board), topic, work)
+    for s in sorted(o.glob("short_*.mp4")):
+        if wrong is None:
+            break
+        n = _seconds(s)
+        got = look(s, [(n * q, "a vertical Short cut from the video; a red banner stands on top") for q in (.03, .2, .4, .6, .8, .95)], topic, work)
+        wrong = None if got is None else wrong + got
+    if wrong is None:
+        sure = False
+        out.append("the pictures could not be checked (Gemini did not answer)")
+    elif len(wrong) > MAX_WRONG:
+        out += [f"wrong picture in {w['file']} at {w['sec']} s ({w['kind']}): {w['why']}" for w in wrong]
+    return out, sure, {"score": score, "wrong_pictures": wrong, "topic": topic, "comment": pub.get("comment") or ""}
+
+
+# ---------- doing it ----------
+
+def _utc(t: datetime) -> str:
+    return t.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def _schedule(yt, vid: str, at: datetime) -> None:
+    cur = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
+    if cur["privacyStatus"] == "public":
+        return
+    keep = {k: cur[k] for k in ("embeddable", "license", "selfDeclaredMadeForKids", "containsSyntheticMedia") if k in cur}
+    yt.videos().update(part="status", body={"id": vid, "status": {**keep, "privacyStatus": "private", "publishAt": _utc(at)}}).execute()
+
+
+def _taken(yt, vids: list[dict]) -> dict[str, datetime]:
+    out, ids = {}, [v["id"] for v in vids if not v["public"]]
+    for k in range(0, len(ids), 50):
+        for v in yt.videos().list(part="status", id=",".join(ids[k:k + 50])).execute()["items"]:
+            if v["status"].get("publishAt"):
+                out[v["id"]] = datetime.fromisoformat(v["status"]["publishAt"].replace("Z", "+00:00"))
+    return out
+
+
+def check(art: Path, run_id: str, number: str, dry: bool = False, send=None) -> int:
+    from . import promote, uploader
+    runs = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((art / "logs").glob("run_*.json"))]
+    runs = [r for r in runs if (r.get("youtube") or {}).get("video_id")]
+    if not runs:
+        print("[publish] this render uploaded nothing")
+        return 0
+    run = max(runs, key=lambda r: r.get("started", ""))
+    pub, title = run["youtube"], run.get("title", "")
+    vid, st = pub["video_id"], load()
+    if st.get(vid, {}).get("status") in ("scheduled", "published") and not dry:
+        print(f"[publish] {vid} is already {st[vid]['status']}")
+        return 0
+    yt = uploader.service()
+    vids = promote.channel(yt)[1]
+    bad, sure, info = problems(art, run_id, pub, title, vids)
+    print(f"[publish] {title}\n[publish] score {info['score']}, wrong pictures: {json.dumps(info['wrong_pictures'], ensure_ascii=False)}")
+    for b in bad:
+        print(f"[publish] PROBLEM: {b}")
+    shorts = [s["video_id"] for s in pub.get("shorts") or []]
+    taken = _taken(yt, vids)
+    full, times = plan(len(shorts), [t for v, t in taken.items() if v != vid and v not in shorts])
+    if dry:
+        print(f"[publish] DRY: {'would stay private' if bad else 'would go public'} {full:%a %d %b %H:%M} IST, Shorts "
+              + ", ".join(f"{t:%d %b %H:%M}" for t in times))
+        return 0
+    rec = {**st.get(vid, {}), "title": title, "topic": info["topic"], "run": run_id, "number": number, "shorts": shorts,
+           "comment": info["comment"], "score": info["score"], "wrong_pictures": info["wrong_pictures"],
+           "checked": datetime.now(settings.TZ).isoformat(timespec="minutes")}
+    if bad:
+        only_unsure = not sure and len(bad) == 1
+        rec.update(status="unchecked" if only_unsure else "failed", problems=bad, looks=rec.get("looks", 0) + 1)
+        st[vid] = rec
+        tries = sum(r["topic"] == rec["topic"] and r["status"] == "failed" for r in st.values())
+        save(st)
+        if (tries >= 2 or (only_unsure and rec["looks"] >= 6)) and not rec.get("mailed"):
+            _mail_failed(rec, vid, send)
+            rec["mailed"] = True
+            save(st)
+        return 0
+    # Shorts first: if one of these calls fails, the full video is not yet scheduled and the next run starts again
+    for s, t in zip(shorts, times):
+        _schedule(yt, s, t)
+    _schedule(yt, vid, full)
+    rec.update(status="scheduled", problems=[], publish_at=full.isoformat(), shorts_at=[t.isoformat() for t in times])
+    st[vid] = rec
+    save(st)
+    print(f"[publish] SCHEDULED {full:%a %d %b %H:%M} IST, Shorts " + ", ".join(f"{t:%d %b %H:%M}" for t in times))
+    return 0
+
+
+def _mail_failed(rec: dict, vid: str, send=None) -> None:
+    if send is None:
+        from .notify import send
+    send(f"⚠️ Not published: {rec['title'][:60]}",
+         f"<h2>{html.escape(rec['title'])}</h2><p>This video did not pass my checks, so it stays <b>private</b>. "
+         f"The channel goes on with the next one.</p><ul>" + "".join(f"<li>{html.escape(p)}</li>" for p in rec["problems"][:8])
+         + f'</ul><p><a href="https://youtu.be/{vid}">Watch it (private)</a></p>')
+
+
+def after(send=None) -> int:
+    """Once a scheduled video is public: the question comment under it, then one short mail."""
+    from . import uploader
+    st = load()
+    due = {v: r for v, r in st.items() if r["status"] == "scheduled" and datetime.fromisoformat(r["publish_at"]) <= datetime.now(settings.TZ)}
+    if not due:
+        print("[publish] nothing newly public")
+        return 0
+    if send is None:
+        from .notify import send
+    yt = uploader.service()
+    now = {v["id"]: v for v in yt.videos().list(part="status", id=",".join(due)).execute()["items"]}
+    me = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+    for vid, r in due.items():
+        if vid not in now or now[vid]["status"]["privacyStatus"] != "public":
+            print(f"[publish] {vid} should be public since {r['publish_at']} but is not")
+            continue
+        if r["comment"] and not r.get("commented"):
+            try:
+                have = yt.commentThreads().list(part="snippet", videoId=vid, maxResults=50).execute()["items"]
+                if not any(c["snippet"]["topLevelComment"]["snippet"].get("authorChannelId", {}).get("value") == me for c in have):
+                    yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid, "topLevelComment": {
+                        "snippet": {"textOriginal": r["comment"]}}}}).execute()
+                r["commented"] = True
+            except Exception as exc:  # noqa: BLE001 - the comment is a bonus
+                print(f"[publish] comment not posted: {str(exc)[:160]}")
+        r["status"] = "published"
+        save(st)          # before the mail: a mail error must not send it again every hour
+        send(f"✅ Published: {r['title'][:70]}",
+             f"<h2>{html.escape(r['title'])}</h2><p>Your new video is public. It passed every check; nothing to do.</p>"
+             f'<p><a href="https://youtu.be/{vid}">Watch it</a></p><p>Its Shorts follow by themselves: '
+             + ", ".join(f"{datetime.fromisoformat(t):%d %b %H:%M}" for t in r["shorts_at"]) + " IST.</p>")
+    return 0
+
+
+def main() -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cmd", choices=["check", "after", "status"])
+    ap.add_argument("--art", type=Path, default=Path("art"))
+    ap.add_argument("--run", default=os.getenv("RUN", ""))
+    ap.add_argument("--number", default=os.getenv("NUM", ""))
+    ap.add_argument("--dry", action="store_true")
+    a = ap.parse_args()
+    if a.cmd == "check":
+        return check(a.art, a.run, a.number, a.dry)
+    if a.cmd == "after":
+        return after()
+    for v, r in load().items():
+        print(v, r["status"], r.get("publish_at", ""), r["title"][:60], r.get("problems") or "")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

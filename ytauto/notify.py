@@ -38,12 +38,10 @@ def recorder_link(day: str) -> str:
 def publish_link(video_id: str, shorts: list[str] | None = None, comment: str = "") -> str:
     """The "Yes, publish" link. With shorts: they take the next free 8 AM / 1 PM / 6 PM / 9 PM IST slots;
     with comment: the channel posts it under the video once it is public (owner 2026-12-16)."""
-    if not shorts and not comment:
-        return f"{_base()}/api/publish?v={video_id}&s={sign('pub:' + video_id)}"
     from urllib.parse import quote
     sh = ",".join(shorts or [])
     return (f"{_base()}/api/publish?v={video_id}&sh={sh}&c={quote(comment)}"
-            f"&s={sign(f'pub:{video_id}:{sh}:{comment}')}")
+            f"&s={sign(f'pub2:{video_id}:{sh}:{comment}')}")
 
 
 def studio_link(video_id: str) -> str:

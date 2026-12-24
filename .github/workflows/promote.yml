@@ -26,6 +26,9 @@ jobs:
       - run: pip install -q google-api-python-client google-auth requests numpy
       - name: Links between videos + numbers
         run: python -m ytauto.promote daily
+      - name: Newly public videos (question comment, short mail)
+        if: ${{ !cancelled() }}
+        run: python -m ytauto.autopublish after
       - name: New comments
         if: ${{ !cancelled() }}
         run: python -m ytauto.promote comments
@@ -40,5 +43,5 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
-          for f in data/promote.json data/promote_days.json data/promote_seen.json data/site.json data/facebook.json; do git add "$f" 2>/dev/null || true; done
+          for f in data/promote.json data/promote_days.json data/promote_seen.json data/site.json data/facebook.json data/autopublish.json; do git add "$f" 2>/dev/null || true; done
           git commit -qm "chore(promote): $(TZ=Asia/Kolkata date +'%F %H:%M') [skip ci]" && git pull -q --rebase && git push -q || true

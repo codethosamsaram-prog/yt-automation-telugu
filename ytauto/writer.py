@@ -519,7 +519,7 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     for i, b in enumerate(board["beats"]):   # Kailasa 2026-12-24: "84 x 47 m" badge beside an "~82 m, ~46 m" checklist
         card = ((b.get("scene") or {}).get("checklist") or {})
         big, items = nums(b.get("callout") or ""), [n for it in card.get("items", []) for n in nums(it["text"])]
-        if big and items and not set(big) & {*items, sum(items)}:
+        if big and items and not set(big) & {*items, sum(items), len(card["items"])}:
             board["warnings"].append(f"beat {i}: the callout {b['callout']!r} and its checklist show different numbers "
                                      "on one screen; use the figures of the claim's source in both, and in the narration")
     for k, sp in enumerate(board.get("shorts") or []):
@@ -789,6 +789,10 @@ if __name__ == "__main__":
         sys.exit(1)
     if hit := re.search(r"n[ai]{1,2}za+m|నిజాం|నిజాము|నైజాం", json.dumps(b, ensure_ascii=False), re.I):   # owner 2026-12-21: nowhere, not even in passing
         print(f"INVALID: '{hit[0]}' is in the script. The owner's rule: no Nizam anywhere (see CLAUDE.md)")
+        sys.exit(1)
+    from .autopublish import stale_captions   # the publish gate refuses these, so they are found here first
+    if old := stale_captions(b["beats"]):
+        print("INVALID: " + "; ".join(old) + " (narration_roman is on screen: write what the voice says)")
         sys.exit(1)
     if not mins and not any(x.get("cta") for x in b["beats"]):   # owner 2026-12-23: in every video
         print(f"INVALID: the mid-video subscribe request is missing: run python -m ytauto.cta {args[0]}")

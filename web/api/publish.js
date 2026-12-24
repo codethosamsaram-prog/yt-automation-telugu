@@ -28,8 +28,10 @@ export default async function handler(req, res) {
   const { v, s } = req.query;
   const sh = req.query.sh || "", c = req.query.c || "";
   res.setHeader("Content-Type", "text/html; charset=utf-8");
-  const msg = sh || c ? `pub:${v}:${sh}:${c}` : "pub:" + v;
-  if (!/^[\w-]{11}$/.test(v || "") || !ok(s, sign(msg))) return res.status(403).send(page("❌ Link not valid", ""));
+  // owner 2026-12-24: videos publish by themselves now (ytauto/autopublish.py). "pub2" = every older mail's link is dead, so a
+  // rejected version (Kailasa, 24 Dec) can't go public by a tap on an old mail.
+  const msg = `pub2:${v}:${sh}:${c}`;
+  if (!/^[\w-]{11}$/.test(v || "") || !ok(s, sign(msg))) return res.status(403).send(page("Nothing to do", "This link is switched off. Checked videos now go public by themselves at 6 PM."));
   const shorts = sh.split(",").filter((x) => /^[\w-]{11}$/.test(x));
   try {
     const t = await (await fetch("https://oauth2.googleapis.com/token", {

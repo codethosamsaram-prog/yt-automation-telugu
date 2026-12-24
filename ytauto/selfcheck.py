@@ -5,7 +5,7 @@ Runs in .github/workflows/improve.yml on every improve/** branch. Cheap: no rend
   1. every ytauto/ and motion/pipeline/ module compiles and imports
   2. the critic scores a synthetic render (all targets computed, report written)
   3. the reference boards still validate with the current writer rules (the audited Lepakshi board)
-  4. the hard rules are still in place (raw voice never published, proof table, review email)
+  4. the hard rules are still in place (raw voice never published, proof table, publish check)
 Real quality is judged after merge: the next render's critic score vs logs/critic/history.jsonl.
 """
 
@@ -93,8 +93,17 @@ def main() -> int:
         bad.append("render.yml lost the voice change: the owner's raw voice must never be published")
     if "if len(sb.claims) < 15" not in text("ytauto/writer.py"):
         bad.append("writer.py lost the 15-claim proof rule")
-    if "notify review" not in text(".github/workflows/render.yml"):
-        bad.append("render.yml lost the review email (owner approves every video)")
+    yml = text(".github/workflows/render.yml")
+    if "publish.yml" not in yml or "ytauto.notify review" not in yml:
+        bad.append("render.yml lost the publish check or its off switch, the review email")
+    from datetime import datetime, timezone
+    from ytauto import autopublish as ap   # publishing without the owner (2026-12-24): right hours, never on top of another video
+    full, sh = ap.plan(4, [datetime(2026, 12, 25, 12, 30, tzinfo=timezone.utc)], datetime(2026, 12, 25, 4, 0, tzinfo=timezone.utc))
+    if [f"{t:%d %H:%M}" for t in (full, *sh)] != ["26 18:00", "26 19:30", "26 21:00", "27 13:00", "27 16:00"]:
+        bad.append(f"autopublish.plan gives wrong times: {full} {sh}")
+    if not ap.stale_captions([{"narration": "సుల్తానులు వచ్చారు", "narration_roman": "Raashtrakootulu, sulthaanulu vachchaaru"}]) \
+            or not ap.number_clashes([{"callout": "84", "scene": {"checklist": {"items": [{"text": "82 m"}]}}}]):
+        bad.append("autopublish: the caption or number check no longer finds a mistake")
     from . import promote
     d = "hook\n\n⏱️ Chapters\n0:00 a\n\ncall 98765 43210\nCredits x@y.in\nhttps://a.in/9876543210"
     rel = [{"id": "aaaaaaaaaaa", "title": "కథ | Story"}]

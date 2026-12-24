@@ -224,8 +224,14 @@ jobs:
           # never exit 1 here: the review email below needs success() (the video may already be uploaded)
           bash tools/push_retry.sh || echo "::error::run log NOT saved (logs/history.json may miss this upload)"
 
+      # owner 2026-12-24: no more asking. publish.yml checks the finished video and schedules it (or keeps it private).
+      # Repo variable AUTO_PUBLISH=false brings the review email back.
+      - name: Check and publish
+        if: steps.gate.outputs.go == '1' && steps.tts.outputs.held != '1' && success() && env.UPLOAD == 'true' && env.MINUTES == '' && vars.AUTO_PUBLISH != 'false'
+        run: gh workflow run publish.yml -f run=${{ github.run_id }} -f number=${{ github.run_number }}
+
       - name: Email - ready for review
-        if: steps.gate.outputs.go == '1' && steps.tts.outputs.held != '1' && (success() && env.UPLOAD == 'true')
+        if: steps.gate.outputs.go == '1' && steps.tts.outputs.held != '1' && success() && env.UPLOAD == 'true' && vars.AUTO_PUBLISH == 'false'
         run: python -m ytauto.notify review
 
       - name: Email - failed

@@ -1,0 +1,48 @@
+# Publishes a finished render without asking (owner 2026-12-24), only when every check passes: ytauto/autopublish.py.
+# render.yml starts it. By hand: gh workflow run publish.yml -f run=<render run id> -f number=<render run number> [-f dry=true]
+name: publish
+on:
+  workflow_dispatch:
+    inputs:
+      run: { description: "render run id", required: true }
+      number: { description: "render run number (artifact video-<number>)", required: true }
+      dry: { description: "only check, change nothing", type: boolean, default: false }
+concurrency: { group: "publish-${{ inputs.dry && inputs.run || 'real' }}", cancel-in-progress: false }
+permissions: { contents: write, actions: read }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RUN: ${{ inputs.run }}
+      NUM: ${{ inputs.number }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - run: |
+          for try in 1 2 3; do
+            sudo timeout -k 10 90 apt-get update -qq || true
+            sudo timeout -k 10 300 apt-get install -y -qq ffmpeg && break
+            sleep 10
+          done
+          command -v ffmpeg
+      - run: gh run download "$RUN" -n "video-$NUM" -D art
+      - name: Check, then schedule
+        run: python -m ytauto.autopublish check --art art ${{ inputs.dry && '--dry' || '' }}
+      - name: Save
+        if: ${{ !cancelled() && !inputs.dry }}
+        run: |
+          git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
+          [ -f data/autopublish.json ] && git add data/autopublish.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "chore(publish): run $NUM [skip ci]" && bash tools/push_retry.sh
