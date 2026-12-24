@@ -93,7 +93,8 @@ def main() -> int:
         bad.append("the music level jumps after the logo")
     subprocess.run([ff, "-v", "error", "-y", "-i", str(video), "-vf", "fps=1/1.5,scale=384:-1,tile=6x6", "-frames:v", "1",
                     str(OUT / "opening.jpg")], check=True)
-    board = {"title": "పరీక్ష | Test", "beats": [{}] * len(sc), "shorts": [{"from": 5, "to": 11, "title": "రక్తం నుంచి పుట్టే రాక్షసుడు! | Test"}]}
+    # the longest title we have: the ending card must hold it
+    board = {"title": "మన అమరావతి శిల్పం లండన్ బార్బర్ పెరట్లోకి ఎలా వెళ్ళింది?! | Test", "beats": [{}] * len(sc), "shorts": [{"from": 5, "to": 11, "title": "రక్తం నుంచి పుట్టే రాక్షసుడు! | Test"}]}
     settings.OUTPUT.mkdir(parents=True, exist_ok=True)
     work = settings.WORK / "shorts_check"
     work.mkdir(parents=True, exist_ok=True)

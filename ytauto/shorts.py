@@ -75,6 +75,16 @@ def ranges(board: dict, props: dict) -> list[dict]:
 END_TEXT = r"పూర్తి కథ ఛానెల్‌లో...\N{\fs78\c&H00E5FF&}ఇలాంటి కథల కోసం SUBSCRIBE చేయండి"
 
 
+def end_text(full: str = "") -> str:
+    """The ending card names the full video (2026-12-24: Shorts got ~1,200 views each, the full videos 28-200, and the
+    card only said "full story on the channel"). No title = the old card."""
+    full = re.sub(r"[{}\\]", "", full.split("|")[0]).strip()
+    if not full:
+        return END_TEXT
+    return (r"ఛానెల్‌లో పూర్తి వీడియో:\N{\fs92\c&H00E5FF&}" + full
+            + r"\N{\fs66\c&HFFFFFF&}ఇలాంటి కథల కోసం SUBSCRIBE చేయండి")
+
+
 def words_in(props: dict, start: float, end: float) -> list[tuple[float, float, str]]:
     """(t, e, word) in seconds from the Short's start, for every spoken word between start and end."""
     from .motion_engine import _scene_starts
@@ -106,7 +116,7 @@ def _captions(words: list[tuple[float, float, str]], group: int = 3) -> list[str
     return ev
 
 
-def _ass(title: str, path: Path, dur: float = 600.0, caps: list[str] | None = None) -> None:
+def _ass(title: str, path: Path, dur: float = 600.0, caps: list[str] | None = None, full: str = "") -> None:
     hook = title.split("|")[0].strip()
     hook = re.sub(r"[{}\\]", "", hook)
     path.write_text(f"""[Script Info]
@@ -125,7 +135,7 @@ Style: Cap,Ramabhadra,136,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,10
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.00,0:10:00.00,Hook,,0,0,0,,{hook}
-Dialogue: 0,{_t(max(0.0, dur - 3.0))},{_t(dur)},End,,0,0,0,,{{\\fad(250,0)}}{END_TEXT}
+Dialogue: 0,{_t(max(0.0, dur - 3.0))},{_t(dur)},End,,0,0,0,,{{\\fad(250,0)}}{end_text(full)}
 """ + "\n".join(caps or []) + "\n", encoding="utf-8")
 
 
@@ -149,12 +159,13 @@ def _vertical(r: dict, work: Path, props: dict) -> Path:
     return out
 
 
-def cut(final: Path, r: dict, out: Path, work: Path, props: dict | None = None, tall: Path | None = None) -> Path:
+def cut(final: Path, r: dict, out: Path, work: Path, props: dict | None = None, tall: Path | None = None,
+        full: str = "") -> Path:
     ass = work / f"short_{r['n']}.ass"
     dur = r["end"] - r["start"]
     # captions stop where the end card starts (last 3 s)
     caps = _captions([w for w in words_in(props, r["start"], r["end"]) if w[1] <= dur - 3.0]) if props else []
-    _ass(r["title"], ass, dur, caps)
+    _ass(r["title"], ass, dur, caps, full)
     # Ramabhadra from assets/fonts, like the thumbnails: with the runner's Noto Sans Telugu every joined letter fell
     # apart in all Shorts until 2026-12-23
     esc = lambda x: str(x).replace("\\", "/").replace(":", "\\:")          # noqa: E731
@@ -188,7 +199,7 @@ def make(board: dict, props: dict, final: Path, work: Path) -> list[dict]:
                 tall = _vertical(r, work, props)
             except Exception as exc:  # noqa: BLE001 - old layout instead
                 print(f"[shorts] short_{r['n']}: full-screen render failed ({str(exc)[:200]}), using the old layout")
-            cut(final, r, out, work, props, tall)
+            cut(final, r, out, work, props, tall, str(board.get("title") or ""))
             made.append({**r, "file": str(out)})
             print(f"[shorts] short_{r['n']}: {r['end'] - r['start']:.1f}s from {r['start']:.1f}s, "
                   f"{'full screen' if tall else 'old layout'}")
