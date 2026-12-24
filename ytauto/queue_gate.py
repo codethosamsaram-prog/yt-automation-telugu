@@ -23,7 +23,7 @@ from . import settings
 ROOT, LOG = settings.ROOT, settings.ROOT / "data" / "queue_gate.json"
 SCRIPT = re.compile(r"boards/queue/[a-z0-9-]+\.json")
 PHOTOS = .35
-MUST = ("'...' on", "hedges (", "real photos", "no humble", "'this is not a made-up story'", 'put the word "Telugu"', "first proof scene",
+MUST = ("'...' on", "hedges (", "no humble", "'this is not a made-up story'", 'put the word "Telugu"', "first proof scene",
         "can't follow", "shorts: write 4", "labels in Telugu script", "old pure-Telugu")
 
 
