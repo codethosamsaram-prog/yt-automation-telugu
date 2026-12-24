@@ -1,0 +1,159 @@
+{
+  "date": "20261224",
+  "started": "2026-12-24T19:45:11+05:30",
+  "events": [
+    {
+      "t": "2026-12-24T19:45:11+05:30",
+      "step": "enhance",
+      "msg": "evidence scenes: +1 documents from the claims table (critic T8): b66"
+    },
+    {
+      "t": "2026-12-24T19:45:21+05:30",
+      "step": "enhance",
+      "msg": "real photos: +53 second shots (wanted 53, 70 relevant Commons photos): b63, b12, b130, b91, b110, b73, b87, b82, b140, b108, b127, b79, b102, b52, b115, b85, b98, b104, b9, b4, b56, b69, b75, b14, b77, b143, b1, b15, b67, b95, b100, b124, b141, b121, b116, b118, b112, b139, b129, b125, b30, b54, b62, b7, b11, b13, b92, b103, b128, b86, b70, b83, b3"
+    },
+    {
+      "t": "2026-12-24T19:50:33+05:30",
+      "step": "enhance",
+      "msg": "footage: +10 real video shots (had 0, want 10): b9 'night sky stars', b110 'old book', b3 'night sky stars', b15 'himalaya', b39 'old book', b75 'night sky stars', b85 'night sky stars', b91 'himalaya', b98 'night sky stars', b121 'old book'"
+    },
+    {
+      "t": "2026-12-24T19:50:33+05:30",
+      "step": "validate",
+      "msg": "144 beats, 1376 words, visuals {'ai_video': 0, 'ai_image': 144, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-12-24T19:50:33+05:30",
+      "step": "validate",
+      "msg": "warning: beat 70: 10 beats in a row without a graphic scene (map/document/checklist/split); add one every 5-9 beats"
+    },
+    {
+      "t": "2026-12-24T19:50:33+05:30",
+      "step": "validate",
+      "msg": "warning: bookish words, say them the spoken way: సుమారు -> దాదాపు"
+    },
+    {
+      "t": "2026-12-24T19:50:33+05:30",
+      "step": "validate",
+      "msg": "warning: only 5 spoken punch phrases: use 8-15 from research/SPOKEN_TELUGU.md rule 4"
+    },
+    {
+      "t": "2026-12-24T19:50:33+05:30",
+      "step": "validate",
+      "msg": "warning: 3 lines in a row start with 'కానీ' (AI tell)"
+    },
+    {
+      "t": "2026-12-24T19:50:33+05:30",
+      "step": "validate",
+      "msg": "warning: thinned 1 on-screen labels (target: 25-35% of story beats, never two beats in a row)"
+    },
+    {
+      "t": "2026-12-24T19:50:33+05:30",
+      "step": "validate",
+      "msg": "warning: 22/133 shots are real photos; aim for 40-50% real, rest AI scenes"
+    },
+    {
+      "t": "2026-12-24T19:50:33+05:30",
+      "step": "validate",
+      "msg": "warning: shorts[1] starts slowly: \"ఎనిమిది వందల పన్నెండు నాటి ఆ రాగి రేకులు రాష్ట్రకూట వంశానికి\"; the first sentence is 8 words or fewer and something HAPPENS in it; names, dates and places come after"
+    },
+    {
+      "t": "2026-12-24T19:50:34+05:30",
+      "step": "clips",
+      "msg": "already-made video: reusing its 8 made clips, no new clips (owner rule)"
+    },
+    {
+      "t": "2026-12-24T19:50:35+05:30",
+      "step": "clips",
+      "msg": "uploaded 0 first-frame images for image+text clips"
+    },
+    {
+      "t": "2026-12-24T19:50:38+05:30",
+      "step": "clips",
+      "msg": "posted 8 clip jobs for the college GPU (board kailasa)"
+    },
+    {
+      "t": "2026-12-24T19:50:39+05:30",
+      "step": "clips",
+      "msg": "college GPU: 8/8 clips ready after 0 min"
+    },
+    {
+      "t": "2026-12-24T19:50:47+05:30",
+      "step": "clips",
+      "msg": "clip check: no broken clips"
+    },
+    {
+      "t": "2026-12-24T19:50:47+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 8/8 clips"
+    },
+    {
+      "t": "2026-12-24T19:50:53+05:30",
+      "step": "scenes",
+      "msg": "beat 3: no footage for 'night sky stars': photo instead"
+    },
+    {
+      "t": "2026-12-24T19:50:59+05:30",
+      "step": "scenes",
+      "msg": "beat 9: no footage for 'night sky stars': photo instead"
+    },
+    {
+      "t": "2026-12-24T19:51:02+05:30",
+      "step": "scenes",
+      "msg": "beat 15: no footage for 'himalaya': photo instead"
+    },
+    {
+      "t": "2026-12-24T19:51:16+05:30",
+      "step": "scenes",
+      "msg": "beat 39: no footage for 'old book': photo instead"
+    },
+    {
+      "t": "2026-12-24T19:51:32+05:30",
+      "step": "scenes",
+      "msg": "beat 75: no footage for 'night sky stars': photo instead"
+    },
+    {
+      "t": "2026-12-24T19:51:37+05:30",
+      "step": "scenes",
+      "msg": "beat 85: no footage for 'night sky stars': photo instead"
+    },
+    {
+      "t": "2026-12-24T19:51:48+05:30",
+      "step": "scenes",
+      "msg": "beat 91: no footage for 'himalaya': photo instead"
+    },
+    {
+      "t": "2026-12-24T19:51:59+05:30",
+      "step": "scenes",
+      "msg": "beat 98: no footage for 'night sky stars': photo instead"
+    },
+    {
+      "t": "2026-12-24T19:52:11+05:30",
+      "step": "scenes",
+      "msg": "beat 110: no footage for 'old book': photo instead"
+    },
+    {
+      "t": "2026-12-24T19:52:27+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 144/144 beats"
+    },
+    {
+      "t": "2026-12-24T19:52:27+05:30",
+      "step": "motion",
+      "msg": "150 scenes: story=121, photo=0, map=3, document=6, checklist=11, split=3, chapter=6; AI shots {'generated': 0, 'cached': 202, 'failed': 0, 'providers': {}}; hero clips {'made': 8, 'cached': 0, 'failed': 0, 'by': {}}"
+    },
+    {
+      "t": "2026-12-24T19:52:27+05:30",
+      "step": "music",
+      "msg": "krishna_flute (krishna_flute.wav), volume 0.19, duck 0.5"
+    },
+    {
+      "t": "2026-12-24T19:52:27+05:30",
+      "step": "music",
+      "msg": "acts: krishna_flute@scene0 -> warm_mystery_piano@scene43 -> dark_tension@scene114 -> krishna_flute@scene129"
+    }
+  ],
+  "status": "running",
+  "topic": "Kailasa temple, Ellora Cave 16: a whole temple carved top-down from one rock",
+  "title": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery Telugu"
+}
