@@ -202,6 +202,24 @@ def _ev(body: str, size: int, cx: float, cy: float, bord: int, shadow: int, tilt
     return ev
 
 
+def _label_lines(base: Path, label: str, work: Path, max_w: float, max_h: float, wrap: bool) -> tuple[list[str], int]:
+    """(lines, size) of the red box question: two lines when that makes the letters clearly bigger. On one line a long
+    question shrank until nobody could read it on a phone (2026-12-24: 1.4% clicked, 78% of watch time is on phones)."""
+    def fit(body: str) -> int:
+        x0, y0, x1, y1 = _ink(base, body, 100, work)
+        return int(100 * min(max_w / max(x1 - x0, 1), max_h / max(y1 - y0, 1)))
+    best = [_segs([(label, "white")])]
+    size = fit(best[0])
+    words = label.split()
+    if wrap and len(words) > 1:
+        k = min(range(1, len(words)), key=lambda k: abs(len(" ".join(words[:k])) - len(" ".join(words[k:]))))
+        two = [_segs([(" ".join(w), "white")]) for w in (words[:k], words[k:])]
+        s2 = min(fit(x) for x in two)
+        if s2 >= size * 1.25:
+            best, size = two, s2
+    return best, size
+
+
 def render(base: Path, big: list[tuple[str, str]], label: str, tag: str, work: Path, out: Path,
            compact: bool = False, story: bool = False) -> Path:
     """Right side: the 1-3 BIG words (top), a red label box with the Telugu question under them, a yellow tag."""
@@ -211,18 +229,17 @@ def render(base: Path, big: list[tuple[str, str]], label: str, tag: str, work: P
     x0, y0, x1, y1 = _ink(base, bb, 100, work)
     bsize = int(100 * min((500 if story else 590) / max(x1 - x0, 1), (150 if compact else 210) / max(y1 - y0, 1)))
     bx0, by0, bx1, by1 = _ink(base, bb, bsize, work)
-    lb = _segs([(label, "white")])
-    x0, y0, x1, y1 = _ink(base, lb, 100, work)
-    lsize = int(100 * min((580 if story else 540) / max(x1 - x0, 1), (88 if story else 54 if compact else 64) / max(y1 - y0, 1)))
-    lx0, ly0, lx1, ly1 = _ink(base, lb, lsize, work)
+    lines, lsize = _label_lines(base, label, work, 580 if story else 540, 88 if story else 54 if compact else 64,
+                                wrap=story or not compact)
+    inks = [_ink(base, x, lsize, work) for x in lines]
     b_off = ((bx0 + bx1) / 2 - 640, (by0 + by1) / 2 - 360)
-    l_off = ((lx0 + lx1) / 2 - 640, (ly0 + ly1) / 2 - 360)
-    bh, lh = by1 - by0, ly1 - ly0
+    gap = 20
+    bh, lh = by1 - by0, sum(i[3] - i[1] for i in inks) + gap * (len(inks) - 1)
     top = (40 if not tag else 112) - (12 if compact else 0)
     bcy = top + bh / 2
     lcy = top + bh + 34 + lh / 2 + 16
     # red label box behind the Telugu line (Dhruv's "EXPOSED" box)
-    lw = lx1 - lx0
+    lw = max(i[2] - i[0] for i in inks)
     pl = _box(base, (side_cx - lw / 2 - 26, lcy - lh / 2 - 18, lw + 52, lh + 36), RED, work / "v3_label.jpg", angle=-2)
     ev = []
     if tag:
@@ -236,7 +253,10 @@ def render(base: Path, big: list[tuple[str, str]], label: str, tag: str, work: P
         ev += [f"Dialogue: 2,0:00:00.00,0:00:05.00,T,,0,0,0,,{{\\an5\\pos({side_cx - t_off[0]:.0f},{40 + 12 + th / 2 - t_off[1]:.0f})"
                f"\\fs{tsize}\\bord0\\shad0}}{tb}"]
     ev += _ev(bb, bsize, side_cx - b_off[0], bcy - b_off[1], 10, 8, tilt=-2)
-    ev += _ev(lb, lsize, side_cx - l_off[0], lcy - l_off[1], 0, 0, tilt=-2)
+    y = lcy - lh / 2
+    for body, (x0, y0, x1, y1) in zip(lines, inks):
+        ev += _ev(body, lsize, side_cx - ((x0 + x1) / 2 - 640), y + (y1 - y0) / 2 - ((y0 + y1) / 2 - 360), 0, 0, tilt=-2)
+        y += y1 - y0 + gap
     for q in (2, 4, 7):
         _render(pl, ev, work, out, q)
         if out.stat().st_size < 2_000_000:
