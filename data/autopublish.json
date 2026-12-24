@@ -58,5 +58,28 @@
    "wrong picture in final_video.mp4 at 480.3 s (unrelated): The narration talks about Lord Shiva, but the image shows a large Buddha statue in a cave temple (likely Ellora Cave 10 or similar Buddhist cave), which is completely unrelated to the story."
   ],
   "looks": 1
+ },
+ "8-miXoeIRJM": {
+  "title": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery Telugu",
+  "topic": "Kailasa temple, Ellora Cave 16: a whole temple carved top-down from one rock",
+  "board": "boards/2026-12-21.json",
+  "run": "51644279767",
+  "number": "50",
+  "shorts": [
+   "78l_t73eAtU",
+   "G53EDHaQeeU",
+   "JlThTpcOQDg",
+   "5a2dtXDDbyY"
+  ],
+  "comment": "ఈ కథలో మిమ్మల్ని ఎక్కువగా ఆశ్చర్యపరిచిన నిజం ఏది? 👇 కామెంట్‌లో చెప్పండి. తర్వాత ఏ రహస్యం గురించి వీడియో చేయాలి?",
+  "score": 87.0,
+  "wrong_pictures": [],
+  "checked": "2026-12-25T01:14+05:30",
+  "status": "failed",
+  "problems": [
+   "this story is already public (youtu.be/JntTY5mRFyU): a second copy would compete with it"
+  ],
+  "looks": 1,
+  "mailed": true
  }
 }
