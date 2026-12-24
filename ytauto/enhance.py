@@ -32,6 +32,13 @@ GENERIC = {"temple", "temples", "the", "of", "and", "in", "at", "fort", "palace"
            "caves", "hill", "lake", "district", "state", "near", "inside", "outside", "view", "pillar", "pillars"}
 STATES = {"andhra", "pradesh", "telangana", "karnataka", "tamil", "nadu", "kerala", "odisha", "orissa", "maharashtra",
           "gujarat", "rajasthan", "uttarakhand", "bengal", "rayalaseema", "india", "south", "north"}
+SPACE_SOURCES = ["wikimedia", "nasa"]   # critic T7 (chandrayaan3 render 2026-12-23: 9% real photos): space/news boards also draw on NASA's public-domain library
+
+
+def _sources(board: dict) -> list[str]:
+    return SPACE_SOURCES if board.get("category") in ("space", "news") else SOURCES
+
+
 MOTIONS = ["pan_left", "zoom_out", "pan_right", "zoom_in"]
 
 
@@ -70,7 +77,7 @@ def _pool(board: dict, used: set[str], log=None, need: int = 10 ** 6) -> list[tu
         try:
             if len(pool) >= need:
                 break
-            cands = archive.search(q, n=30, sources=SOURCES)
+            cands = archive.search(q, n=30, sources=_sources(board))
         except Exception as exc:  # noqa: BLE001
             if log:
                 log.event("enhance", f"archive search {q!r} failed: {exc}")
@@ -179,7 +186,7 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
             free = [x for x in free if series(x[2]) != ser]
             continue
         per_series[ser] = per_series.get(ser, 0) + 1
-        shot = {"search": q, "pick": pick, "sources": SOURCES, "motion": MOTIONS[len(added) % len(MOTIONS)],
+        shot = {"search": q, "pick": pick, "sources": _sources(board), "motion": MOTIONS[len(added) % len(MOTIONS)],
                 "prompt": "", "label": "", "quote": "", "video": False, "enhanced": "real_photo"}
         if not dry:
             if len(beats[i]["shots"]) == 2:
