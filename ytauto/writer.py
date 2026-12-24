@@ -314,6 +314,8 @@ class Claim(BaseModel):
 class Storyboard(BaseModel):
     topic: str = Field(min_length=3, description="Short English topic name; checked against logs/history.json.")
     angle: str = ""
+    remake: bool = Field(default=False, description="An old private video written again for the new voice (owner 2026-12-25): "
+                         "its topic may stand in logs/history.json and it reuses its made clips.")
     title: str = Field(min_length=10, max_length=100, description="'<Telugu hook!> | <English title>'")
     category: str = Field(default="", description="Topic mix id; also picks the YouTube playlist (it was lost here until "
                           "2026-12-23, so every video landed in History).")
@@ -438,7 +440,7 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     if max(b.chapter for b in sb.beats) >= len(sb.chapters):
         problems.append("a beat points at a chapter index that doesn't exist")
     problems += proof_problems(sb, minutes)
-    if check_history:
+    if check_history and not sb.remake:
         done = {_norm(h.get("topic", "")) for h in runlog.history() if "failed" not in str(h.get("status", ""))}   # upload_failed (e.g. YouTube upload limit) = not made yet
         if _norm(sb.topic) in done:
             problems.append(f"topic '{sb.topic}' is already in logs/history.json")

@@ -31,6 +31,6 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
-          for f in data/analytics.json data/results.json research/LESSONS.md data/study.json research/DAILY_FINDS.md logs/critic; do git add "$f" 2>/dev/null || true; done
+          for f in data/analytics.json data/results.json research/LESSONS.md data/study.json data/thumb_test.json research/DAILY_FINDS.md logs/critic; do git add "$f" 2>/dev/null || true; done
           git diff --cached --quiet && exit 0
           git commit -qm "chore(learn): lessons $(TZ=Asia/Kolkata date +%F) [skip ci]" && bash tools/push_retry.sh

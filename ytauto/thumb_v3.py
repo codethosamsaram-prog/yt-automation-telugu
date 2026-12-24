@@ -24,6 +24,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import shutil
 import sys
 import time
@@ -32,6 +33,9 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps
 
 from .thumb_v2 import ASS_COL, FONTS, H, RED, W, _arrow, _ink, _open, _render, _segs, _vignette
+
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def cutout(src: Path) -> Image.Image | None:
@@ -320,6 +324,20 @@ def clean(design: dict) -> dict:
     that is really different. Konark's full design got 1.2% of 7,200 impressions (2026-12-24): most people see a
     thumbnail about 170 px wide, where eight small items are noise and the ship, the actual hook, disappears."""
     return {**design, "chips": [], "tag": "", "photos": [], "layout": "story"}
+
+
+TEST_FROM, WINNER = "2026-12-23", ROOT / "data" / "thumb_test.json"
+
+
+def first_style(day: str) -> str:
+    """Owner 2026-12-25, yes to "test a simpler thumbnail against the current style": dated boards take turns, one starts with the
+    clean picture, the next with the full design. learn.py names the winner once it is sure; then every video starts with that."""
+    if not re.fullmatch(r"\d{4}-\d\d-\d\d", day) or day < TEST_FROM:
+        return "full"
+    if WINNER.exists():
+        return json.loads(WINNER.read_text(encoding="utf-8"))["winner"]
+    days = sorted({f.stem for f in (ROOT / "boards").glob("20??-??-??.json") if f.stem >= TEST_FROM} | {day})
+    return ("simple", "full")[days.index(day) % 2]
 
 
 def make(design: dict, work: Path, out: Path, labels: list[tuple[str, Path]] = (), scene_seed: int | None = None) -> list[dict]:

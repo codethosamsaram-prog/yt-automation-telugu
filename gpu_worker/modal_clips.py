@@ -180,6 +180,8 @@ def _next_queued() -> str | None:
             b = json.loads(f.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             continue
+        if b.get("remake"):
+            continue                       # its clips are all made: make those of the next new story
         k = (float(b.get("queue_order") or 999), f.stem)
         if best is None or k < best[0]:
             best = (k, b.get("clip_board") or f.stem)

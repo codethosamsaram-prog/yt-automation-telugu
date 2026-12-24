@@ -63,10 +63,10 @@ def add_history(entry: dict[str, Any]) -> None:
     HISTORY.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-def already_made(topic: str | None) -> bool:
+def already_made(topic: str | None, since: str = "") -> bool:
     """Owner 2026-12-18: a video that was already made (uploaded once, any day) never gets NEW AI clips; a re-render
     reuses the clips it has and only improves the editing. New videos get new clips."""
-    return bool(topic) and any(h.get("topic") == topic and h.get("video_id") for h in history())
+    return bool(topic) and any(h.get("topic") == topic and h.get("video_id") and str(h.get("date", "")) >= since for h in history())
 
 
 def uploaded_today(topic: str | None = None) -> dict[str, Any] | None:

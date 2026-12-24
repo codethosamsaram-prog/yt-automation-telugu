@@ -109,6 +109,16 @@ def main() -> int:
     from pipeline import archive as _ar
     if [_ar.wrong_place({"title": t, "provider": "artic"}, "Kailasa temple Ellora staircase") for t in ("Park at Versailles: Staircase", "Rock-Hewn Temple, Ellora")] != [True, False]:
         bad.append("a museum picture of another place can stand for an Indian one")
+    from ytauto import learn as _ln, queue_gate as _qg, thumb_v3 as _tv
+    if _tv.first_style("2026-12-21") != "full" or (not _tv.WINNER.exists() and [_tv.first_style(d) for d in ("2026-12-23", "2026-12-24")] != ["simple", "full"]):
+        bad.append("thumb_v3.first_style: the thumbnail test does not take turns")
+    if _ln.first_ctr({"thumb_ctr": 2.0}, {"history": [{"ctr": 1.0}, {"ctr": 3.0}]}) != 1.0 or _ln.first_ctr({"thumb_ctr": 2.0}, {}) != 2.0:
+        bad.append("learn.first_ctr credits the wrong thumbnail")
+    if _qg.SCRIPT.fullmatch("ytauto/writer.py") or _qg.SCRIPT.fullmatch("boards/queue/../x.json") or not _qg.SCRIPT.fullmatch("boards/queue/yaganti.json"):
+        bad.append("queue_gate takes files that are not queue scripts")
+    ph = {"beats": [{"shots": [{"search": "gold crown museum"}, {"search": "File:A.jpg#12"}, {"search": "File:B.jpg"}]}]}
+    if len(_qg.photo_problems(ph, lambda n: [x for x in n if x == "File:B.jpg"])) != 2:
+        bad.append("queue_gate.photo_problems misses a loose or missing photo")
     from ytauto import study as _st
     vs = [{"id": i, "channel": c, "seconds": 600, "views": n} for i, c, n in (("a", "X", 100), ("b", "X", 900), ("c", "X", 100), ("d", "Y", 10), ("e", "Y", 30))]
     if [v["id"] for v in _st.best(vs + [{"id": "s", "channel": "X", "seconds": 50, "views": 9999}], {"e"})] != ["b", "d"]:

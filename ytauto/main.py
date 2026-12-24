@@ -64,19 +64,21 @@ def _design_thumbnail(board: dict, work: Path, dst: Path, log) -> tuple[list[Pat
     # b = the clean version (one subject, name, one big question): really different from a; c = a with another question
     labels = [(v["text"].replace("|", " "), settings.OUTPUT / "thumb_c.jpg")
               for v in (board.get("thumbnail_variants") or [])[:1]]
+    full = board["thumbnail_design"]
+    first, other = (thumb_v3.clean(full), full) if board.get("_thumb") == "simple" else (full, thumb_v3.clean(full))
     try:
-        credits = thumb_v3.make(board["thumbnail_design"], work / "thumb_v3", dst, labels)
+        credits = thumb_v3.make(first, work / "thumb_v3", dst, labels)
     except Exception as exc:  # noqa: BLE001
         log.event("thumbnail", f"warning: thumbnail_design failed ({type(exc).__name__}: {exc}); making the older style")
         return None
     spare = [f for _, f in labels]
     try:
         b = settings.OUTPUT / "thumb_b.jpg"
-        thumb_v3.make(thumb_v3.clean(board["thumbnail_design"]), work / "thumb_v3_clean", b)
+        credits += thumb_v3.make(other, work / "thumb_v3_other", b)   # its real photos are credited too
         spare.insert(0, b)
     except Exception as exc:  # noqa: BLE001 - a spare is a bonus
-        log.event("thumbnail", f"warning: clean version failed ({type(exc).__name__}: {exc})")
-    log.event("thumbnail", f"owner-approved design, {len(credits)} real photos, {len(spare)} variants")
+        log.event("thumbnail", f"warning: the other version failed ({type(exc).__name__}: {exc})")
+    log.event("thumbnail", f"owner-approved design ({board.get('_thumb', 'full')} first), {len(credits)} real photos, {len(spare)} variants")
     return spare, credits
 
 
@@ -146,6 +148,8 @@ def main() -> int:
             final = out / "final_video.mp4"
             info = motion_engine.render(board, work, final, log)
             credits = motion_engine.credits_for_publish(info)
+            from .thumb_v3 import first_style
+            board["_thumb"] = first_style(Path(args.storyboard).stem)
             made = _design_thumbnail(board, work, out / "thumbnail.jpg", log)
             if made:
                 thumb, variants = out / "thumbnail.jpg", made[0]

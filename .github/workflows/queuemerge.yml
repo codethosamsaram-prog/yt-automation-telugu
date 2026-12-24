@@ -1,0 +1,36 @@
+# Checked merge of cloud-written scripts (owner 2026-12-25 "automate everything"; ytauto/queue_gate.py). Only scripts in
+# boards/queue/ are taken, judged by main's own checks; no code of the branch is run or merged.
+name: queue-merge
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["boards/queue/*.json"]
+  workflow_dispatch:
+    inputs:
+      branch: { description: "claude/* branch to check", required: true }
+concurrency: { group: queue-merge, cancel-in-progress: false }
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions: { contents: write, actions: write }
+    env:
+      PYTHONIOENCODING: utf-8
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: ${{ inputs.branch || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 0 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils > /dev/null
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - run: python -m ytauto.queue_gate "$BRANCH"
+      - name: Save and start the clips
+        run: |
+          git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
+          git add -A boards/queue boards/remake data/queue_gate.json
+          git diff --cached --quiet && exit 0
+          NEW=$(git diff --cached --name-only -- boards/queue | wc -l)
+          git commit -qm "chore(queue): checked scripts from the cloud writer" && bash tools/push_retry.sh
+          if [ "$NEW" -gt 0 ]; then gh workflow run clipqueue.yml; fi

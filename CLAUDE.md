@@ -42,6 +42,26 @@ Older rule (owner 2026-12-15, replaced 2026-12-18): no automatic release; the ow
 `boards/queue/<slug>.json` with top-level `"clip_board": "<slug>"` and `"queue_order": <n>`, validate, commit, push
 (`.github/workflows/clipqueue.yml` posts its clips to the GPU queue). Never write boards/<date>.json.
 
+**REMAKES (owner 2026-12-25, yes to "take Lepakshi and Ramappa off hold and remake them with the new voice").** `boards/remake/<slug>.json` = an
+old script whose private video never went public. **The queue writer does these after repairing INVALID boards and BEFORE any new script, also
+when the queue is full:** one per run, lowest `queue_order` first. Write it again to today's rules and save it as `boards/queue/<slug>.json`
+(keep `"remake": true`, `topic`, `clip_board`, `queue_order` and the Telugu half of the title; `git rm` the file in boards/remake/):
+- **The 10 made AI clips are reused, never new ones.** A clip's id = its beat number + its prompt. So every shot with a `clip` stays in the
+  SAME beat number with every field unchanged, and no beat is added or taken away before the last one of them. `cta` counts too:
+  put it after the last clip beat or in the place of an old beat. `python -m ytauto.clip_status report` must still show 10 of 10.
+- Everything else is written new: a strange true opening with proof in beats 1-3 and one humble line, no facts-leak at 0:20-1:30, spoken modern
+  Telugu, `...` on 1 beat in 3, each legend hedged once, English labels, 40%+ real photos of THIS temple named by exact file, 4 story Shorts with a
+  `comment`, `thumbnail_design`, `title_b`, `search_te`, "Telugu" in the English half of the title. The proof table is kept and every quote re-checked.
+
+**CHECKED MERGE (owner 2026-12-25 "automate everything"; `ytauto/queue_gate.py`, queue-merge workflow).** Scripts pushed to a `claude/*` branch join
+main by themselves when main's own checks pass (writer, important warnings, exact photo files, quotes word for word). **At the start of every
+run read `data/queue_gate.json`:** a script whose last line says `refused` is repaired first, from its branch, for the reasons given there.
+
+**THUMBNAIL TEST (owner 2026-12-25; `thumb_v3.first_style`, `learn.thumb_test`).** From Matsya 6000 on, videos take turns: one starts with the simple
+picture, the next with the full design. After 4 of each a clear winner is used for all. While it runs: no other change to the
+thumbnail style and no thumbnail test in YouTube Studio on these videos. **One change at a time (owner's yes, same day):** for the next 6 videos fix
+only real mistakes; the improver changes nothing else that viewers can see.
+
 **AUTOMATIC PUBLISHING (owner 2026-12-24: "from tomorrow don't ask my permission to publish, only you publish"; `ytauto/autopublish.py`,
 `publish.yml`).** After every render the finished video is checked: QA, critic score 70+, no forbidden name, captions = voice, same
 numbers in badge and list, about 60 pictures + every Short looked at twice, story not already public. All fine = scheduled for the

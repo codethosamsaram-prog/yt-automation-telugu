@@ -28,6 +28,7 @@ MARKS = {"24h": 24, "48h": 48, "7d": 168}
 MIN_N, GAP = 3, 1.25                    # videos on each side, and how much better one side must be
 HOURS = [(18, 0), (19, 30)]             # publish times on trial; 18:00 first (best on 450 videos of 14 Telugu channels)
 FIRST = 6                               # videos at 18:00 before the other hour is tried
+THUMB_N = 4                             # videos with each thumbnail before one can win
 EXPLORE = 5                             # afterwards every 5th video tries the other hour
 
 
@@ -74,6 +75,7 @@ def _boards() -> list[dict]:
         except ValueError:
             continue
         if b.get("beats"):
+            b["_day"] = f.stem
             out.append(b)
     return out
 
@@ -90,6 +92,11 @@ def features(r: dict, boards: list[dict], history: list[dict]) -> dict:
             words = sum(len(x["narration"].split()) for x in b["beats"][i:j + 1])
             out |= {"kind of story": b.get("category") or "?", "opening": opening_kind(b["beats"][i]["narration"]),
                     "length": (("under 40 s" if words < 78 else "40 s or more") if s else ("under 1,380 words" if words < 1380 else "1,380 words or more"))}
+            if not s and b.get("thumbnail_design"):
+                from .thumb_v3 import TEST_FROM, first_style
+                # the test compares the videos of the test only: older ones had other voices, openings and hours
+                if b.get("_day", "") >= TEST_FROM:
+                    out["thumbnail"] = first_style(b["_day"])
             h = next((h for h in reversed(history) if h.get("topic") == b.get("topic") and h.get("music")), None)
             if h:
                 out["home music"] = h["music"][0]
@@ -116,12 +123,38 @@ def lessons(rows: list[dict], key: str = "views48") -> list[dict]:
     return sorted(out, key=lambda x: (not x["sure"], -abs(x["ratio"] - 1)))
 
 
+def first_ctr(ana: dict, swap: dict) -> float | None:
+    """The click rate of the thumbnail a video STARTED with: once it was swapped, the number noted at the first swap."""
+    h = swap.get("history") or []
+    return h[0].get("ctr") if h else ana.get("thumb_ctr")
+
+
+def thumb_test(done: list[dict]) -> list[str]:
+    """Simple against full thumbnail (owner 2026-12-25), judged by clicks. A sure winner is written down and used from then on."""
+    from .thumb_v3 import WINNER
+    part = [r for r in done if not r["short"] and r.get("ctr1") is not None and "thumbnail" in r["features"]]
+    n = {k: [r["ctr1"] for r in part if r["features"]["thumbnail"] == k] for k in ("simple", "full")}
+    if WINNER.exists():
+        return [f"- Finished: the {_load(WINNER, {})['winner']} thumbnail won and every video starts with it."]
+    a, b = n["simple"], n["full"]
+    line = "- Still testing: " + ", ".join(f"{k} {len(v)} videos" + (f", {stat.median(v):.1f}% clicked" if v else "") for k, v in n.items()) + "."
+    if min(len(a), len(b)) < THUMB_N:
+        return [line + f" {THUMB_N} of each are needed."]
+    better = sum(x > y for x in a for y in b) / (len(a) * len(b))
+    if better >= .8 or better <= .2:
+        win = "simple" if better >= .8 else "full"
+        WINNER.write_text(json.dumps({"winner": win, "simple": a, "full": b}) + "\n", encoding="utf-8")
+        return [f"- **Sure:** the {win} thumbnail gets more clicks ({line[17:]}) Every video starts with it from now on."]
+    return [line + " No clear winner yet, so both go on."]
+
+
 def rows(videos: list[dict]) -> list[dict]:
     """Every public video: what it was made of and how it did."""
     from . import runlog
     vids = {v["id"]: v for v in videos}
     res, boards, hist = _load(RESULTS, {}), _boards(), runlog.history()
     ana = {v["video"]: v for v in _load(settings.ROOT / "data" / "analytics.json", {}).get("videos", [])}
+    swaps = _load(settings.ROOT / "data" / "thumb_swaps.json", {})
     out = []
     for vid, r in res.items():
         if vid not in vids or not vids[vid]["public"]:
@@ -129,7 +162,7 @@ def rows(videos: list[dict]) -> list[dict]:
         a, m = ana.get(vid, {}), r["marks"]
         out.append({"id": vid, "title": _head(r["title"]), "short": r["short"], "features": features(r, boards, hist),
                     "views48": (m.get("48h") or {}).get("views"), "views": vids[vid]["views"], "ctr": a.get("thumb_ctr"),
-                    "watched": a.get("averageViewPercentage"), "subs": a.get("subscribersGained"),
+                    "ctr1": first_ctr(a, swaps.get(vid, {})), "watched": a.get("averageViewPercentage"), "subs": a.get("subscribersGained"),
                     "likes": int(vids[vid].get("likes") or a.get("likes") or 0)})
     return out
 
@@ -161,6 +194,7 @@ def digest() -> int:
             f = lambda x, u="": "-" if x is None else f"{x:.1f}{u}" if isinstance(x, float) else f"{x}{u}"  # noqa: E731
             out.append(f"| {r['title'].replace('|', ' ')} | {f(r['views48'])} | {r['views']} | {f(r['ctr'], '%')} | {f(r['watched'], '%')} | {f(r['subs'])} |")
         out.append("")
+    out += ["## Thumbnail test: simple (one picture, name, one question) against full", "", *thumb_test(done), ""]
     if chan.get("gaps"):
         out += ["## Going wrong now (against EXPECTED_OUTPUT.md)", ""] + [f"- {g['gap']}. Fix: {g['next_step']}" for g in chan["gaps"][:8]] + [""]
     LESSONS.write_text("\n".join(out), encoding="utf-8", newline="\n")

@@ -58,7 +58,7 @@ def page(u: str) -> set | None:
         return None
 
 
-def main(name: str) -> None:
+def main(name: str) -> dict:
     path = Path(name) if name.endswith(".json") else Path(__file__).resolve().parents[1] / "boards" / "queue" / f"{name}.json"
     board = json.loads(path.read_text(encoding="utf-8"))
     claims = board.get("claims", [])
@@ -83,6 +83,7 @@ def main(name: str) -> None:
             missed = sum(pages[u] is None for u in c["sources"])
             print(f"{state} [{c.get('at', i)}] {'' if best is None else f'{best:.0%} '}({missed}/{len(c['sources'])} sources unread) {c['quote'][:120]}")
     print("==", path.stem, count)
+    return count
 
 
 if __name__ == "__main__":

@@ -173,7 +173,7 @@ def check(dry: bool = False) -> dict:
         except (OSError, ValueError) as exc:
             alerts.append((f"board:{rel}:json", f"{rel} is not valid JSON ({exc}); it can never render."))
             continue
-        if board.get("preview") or runlog.already_made(board.get("topic")) or rel in held:
+        if board.get("preview") or (runlog.already_made(board.get("topic"), day.replace("-", "") if board.get("remake") else "")) or rel in held:
             continue
         if now - _committed_at(rel) < 40 * 60:
             continue                       # just pushed: script-ready starts its render
