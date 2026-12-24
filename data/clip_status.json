@@ -64,6 +64,13 @@
    "pct": 0,
    "ready": false
   },
+  "boards/queue/yaganti.json": {
+   "board_id": "yaganti",
+   "done": 0,
+   "total": 10,
+   "pct": 0,
+   "ready": false
+  },
   "boards/2026-12-19.json": {
    "board_id": "2026-12-19",
    "done": 5,
