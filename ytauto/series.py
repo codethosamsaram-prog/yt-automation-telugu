@@ -9,6 +9,8 @@ BY HAND, once per playlist (no API for it): Studio > Content > Playlists > Optio
 
 from __future__ import annotations
 
+import time
+
 WRITES = 8   # a run: each playlist change costs 50 of the day's 10,000 API units
 
 
@@ -36,6 +38,23 @@ def _all(call, **kw) -> list[dict]:
             return out
 
 
+def _add(yt, pid: str, vid: str) -> int:
+    """One Short into the playlist. YouTube answers 409 when a playlist it just changed is changed again at once."""
+    for wait in (2, 6, 0):
+        try:
+            yt.playlistItems().insert(part="snippet", body={"snippet": {
+                "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+            time.sleep(1.5)
+            return 1
+        except Exception as exc:  # noqa: BLE001 - the next hourly run sees what is missing
+            err = str(exc)[:160]
+            if vid in {i["contentDetails"]["videoId"] for i in _all(yt.playlistItems, part="contentDetails", playlistId=pid)}:
+                return 1   # it did go in
+            time.sleep(wait)
+    print(f"[series] {vid} not added: {err}")
+    return 0
+
+
 def sync(yt, vids: list[dict], dry: bool = False) -> int:
     have, n = None, 0
     for full, shorts in groups(vids):
@@ -57,8 +76,6 @@ def sync(yt, vids: list[dict], dry: bool = False) -> int:
             n += 1
             print(f"[series] made: {name(full)}")
         for s in todo[:max(0, WRITES - n)]:
-            yt.playlistItems().insert(part="snippet", body={"snippet": {
-                "playlistId": p["id"], "resourceId": {"kind": "youtube#video", "videoId": s["id"]}}}).execute()
-            n += 1
+            n += _add(yt, p["id"], s["id"])
     print(f"[series] {n} changes")
     return n
