@@ -332,9 +332,9 @@ def footage_shots(board: dict[str, Any], log=None, dry: bool = False, probe=None
                 known[q] = False
         return known[q]
 
-    def hint(b: dict) -> str:
+    def hint(b: dict) -> str:   # never "setting"/"weather": "a few white clouds" gave monsoon clips, then a frog (Kailasa)
         st = (b.get("shots") or [{}])[0].get("still") or {}
-        return " ".join(str(st.get(k, "")) for k in ("subject", "setting", "weather", "moment"))
+        return " ".join(str(st.get(k, "")) for k in ("subject", "moment"))
 
     cands = []
     for i, b in enumerate(beats):

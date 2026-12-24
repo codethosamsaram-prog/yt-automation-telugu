@@ -194,7 +194,8 @@ def related_queries(query: str, hint: str = "") -> list[str]:
     out = [query] + [" ".join(words[k:]) for k in range(1, len(words))
                      if specific(" ".join(words[k:])) and proper & set(words[k:])]
     text = f"{query} {hint}".lower()
-    out += [q for pat, q in RELATED if re.search(pat, text)]
+    # whole words only (Kailasa 2026-12-24: "sea" in "seated goddess" and "seasons" put a beach on a temple line)
+    out += [q for pat, q in RELATED if re.search(rf"\b(?:{pat})(?:s|es)?\b", text)]
     return list(dict.fromkeys(out))
 
 
@@ -208,6 +209,33 @@ def fetch(query: str, pick: int | None, used: set[str], hint: str = "", exclude:
                 print(f"[footage] no exact clip for {query!r}: related {q!r}", flush=True)
             return {**got, "related": bool(n)}
     return None
+
+
+FIT_PROMPT = """One frame of a stock video clip, for a documentary about: {topic}.
+While it is on screen the narrator says (Telugu): "{line}"
+What the line's own picture shows: {gloss}
+Would a viewer accept this clip as a natural picture for that line? Any view of the documentary's own place, close or wide, always fits. Mood and place pictures that belong to the story's world are fine.
+An animal, beach, modern object, person or country that has nothing to do with the line is NOT fine.
+Reply ONLY JSON: {{"shows":"<what is in the frame>","fits":true|false}}"""
+
+
+def fits(file: str, topic: str, line: str, gloss: str = "", related: bool = True) -> bool:
+    """Does this clip belong on this line? 2026-12-24: Kailasa's courtyard line showed a purple frog. No answer = an
+    exact clip stays, a related one is not used (the shot's own real photo is always the safer picture)."""
+    import tempfile
+    from . import clip_judge
+    try:
+        with tempfile.TemporaryDirectory() as td:
+            jpg = Path(td) / "f.jpg"
+            subprocess.run([settings.binary("ffmpeg"), "-v", "error", "-y", "-ss", "1", "-i", file, "-vf", "scale=640:-2",
+                            "-frames:v", "1", "-q:v", "4", str(jpg)], check=True, timeout=60)
+            v = clip_judge.ask(jpg, FIT_PROMPT.format(topic=topic[:120], line=line[:300], gloss=gloss[:200] or "-"), tries=3)
+    except Exception as exc:  # noqa: BLE001 - a failed check must never stop a render
+        print(f"[footage] fit check: {type(exc).__name__} {str(exc)[:80]}", flush=True)
+        v = None
+    ok = v["fits"] is True if v and "fits" in v else not related
+    print(f"[footage] fit check {'ok' if ok else 'DROPPED'}: {(v or {}).get('shows', 'no answer')}"[:160], flush=True)
+    return ok
 
 
 def _one_shot(path: Path, start: float, total: float) -> tuple[float, float]:

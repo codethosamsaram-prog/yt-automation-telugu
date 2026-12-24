@@ -41,13 +41,17 @@ def _strip(mp4: str, out: Path) -> bool:
 
 
 def _ask(strip: Path, about: str) -> dict | None:
+    return ask(strip, PROMPT.format(about=about[:250]))
+
+
+def ask(picture: Path, prompt: str, tries: int = 6) -> dict | None:
     if not os.getenv("GEMINI_API_KEY"):
         return None
     import requests
     from .critic import _img, _json_block
     body = {"temperature": 0, "messages": [{"role": "user", "content": [
-        {"type": "text", "text": PROMPT.format(about=about[:250])}, _img(strip)]}]}
-    for n in range(6):
+        {"type": "text", "text": prompt}, _img(picture)]}]}
+    for n in range(tries):
         try:
             r = requests.post("https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
                               headers={"Authorization": f"Bearer {os.environ['GEMINI_API_KEY']}"},
