@@ -417,6 +417,10 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
     write for it; `"intro": false` turns it off. The old 9 s topic montage is still there (config.json intro.montage
     "channel"). Every timestamp (chapters, Shorts, QA) follows it (`motion_engine._scene_starts`).
     The times below count from beat 0.
+  - **0:20-1:30 is where viewers leave** (Konark, measured 2026-12-24: 91% at the start, 53% at 1:07, then almost flat). No
+    directions, districts, dynasties, reign years, name meanings or "we have records and reports" there: each line there
+    must raise a question or move the story. Tell those facts later, when the viewer wants them (`writer.opening_leaks`).
+    No news with a date that can pass before the video goes out.
   - 0:05-0:15: the specific curiosity promise ("ఆ గుడి ఎలా నిలబడిందో... ఈ వీడియో చివర్లో తెలుస్తుంది").
   - 0:15-0:25: credible PROOF on screen (a `document` scene with the verbatim source line, or a real archive `inset`),
     then one line on the twist ahead.

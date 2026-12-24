@@ -467,6 +467,9 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     if "telugu" not in board["title"].lower():   # people search "<name> telugu" (2026-12-23)
         board["warnings"].append('title: put the word "Telugu" in its English half, that is how people search')
     board["warnings"] += spoken_problems([b["narration"] for b in board["beats"]])
+    if len(leak := opening_leaks([b["narration"] for b in board["beats"]])) >= 3:
+        board["warnings"].append(f"beats {leak}: directions, dates, dynasties or talk about sources in the first 90 s, where "
+                                 "Konark lost half its viewers; keep the story moving there and tell those later")
     thinned = thin_labels(board["beats"])   # critic T9 (render 2026-12-19: 44% labelled, 3 back-to-back)
     if thinned:
         board["warnings"].append(f"thinned {thinned} on-screen labels (target: 25-35% of story beats, never two beats in a row)")
@@ -598,6 +601,22 @@ def thin_cuts(beats: list[dict], min_median: float = 2.6, wps: float = 1.95, max
 def removed_extra(labelled: list[dict], upto: dict) -> int:
     """How many of `labelled` have already lost their label (cheap recount for the cap loop)."""
     return sum(not any(sh.get("label") for sh in b["shots"]) for b in labelled)
+
+
+# Konark, measured 2026-12-24: 91% watching at the start, 53% at 1:07; 0:45-1:20 was the state, the dynasty, the king's years
+# and an inscription
+_LEAK = re.compile(r"జిల్లా|మండలం|కిలోమీటర్|రాజవంశం|వంశంలో|శాసనాల్లో|వందల [^ ]+ (?:నుంచి|వరకు|లో)|పాలించ|పాలిస్తూ|రికార్డులు|రిపోర్టులు|"
+                   r"ఆధారాలతో|ఆధారంతో|ప్రూఫ్|గెజిటీర్|పేరుకు|ఇప్పుడే ఎందుకు|డిసెంబర్|బంగాళాఖాతం")
+
+
+def opening_leaks(lines: list[str]) -> list[int]:
+    """Beats between ~20 s and ~90 s (1.95 words a second) that stop the story for facts a stranger does not need yet."""
+    out, words = [], 0
+    for i, x in enumerate(lines):
+        if 39 <= words < 175 and _LEAK.search(x):
+            out.append(i)
+        words += len(x.split())
+    return out
 
 
 def spoken_problems(lines: list[str]) -> list[str]:

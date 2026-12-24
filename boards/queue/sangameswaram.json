@@ -132,6 +132,7 @@
     1,
     2,
     3,
+    14,
     96,
     104,
     105,
@@ -349,6 +350,7 @@
    "claim": "Two foreign gold coins were found at Kudavelli: one of Roman emperor Constantius II (AD 337-361) and a half coin of Byzantine emperor Anastasius (AD 491-518), perforated to be worn; a journal article was written on them (Ghosh & Ismail 1980).",
    "beats": [
     11,
+    12,
     49,
     50,
     51,
@@ -372,6 +374,7 @@
     5,
     6,
     10,
+    13,
     64,
     65,
     66,
@@ -756,8 +759,8 @@
    }
   },
   {
-   "narration": "కర్నూలుకి దగ్గర్లో, ఆంధ్రా తెలంగాణా బార్డర్ మీదే ఈ కథ అంతా.",
-   "narration_roman": "Karnooluki dhaggarlo, Andhra Telangana border meedhe ee katha anthaa.",
+   "narration": "కర్నూలుకి దగ్గర్లో, ఆంధ్రా తెలంగాణా బార్డర్ మీదే... ఈ రెండు గుళ్ళూ ఉన్నాయి.",
+   "narration_roman": "Kurnool ki dhaggarlo, Andhra Telangana border meedhe... ee rendu gullu unnaayi.",
    "chapter": 0,
    "search": "Krishna river Andhra Pradesh",
    "visual_type": "ai_image",
@@ -875,8 +878,8 @@
    ]
   },
   {
-   "narration": "ఇది ఎలా జరిగిందో, ఒక్కో ఆధారంతో చూద్దాం. ముందు ఆ మునిగే గుడి దగ్గరికి వెళ్దాం.",
-   "narration_roman": "Idhi elaa jarigindho, okko aadhaaramtho chooddhaam. Mundhu aa munige gudi dhaggariki veldhaam.",
+   "narration": "ఆ నాణెం అక్కడికి ఎలా వచ్చింది? అది తర్వాత. ముందు ఆ మునిగే గుడి దగ్గరికి వెళ్దాం.",
+   "narration_roman": "Aa naanem akkadiki elaa vachindhi? Adhi tharvaatha. Mundhu aa munige gudi dhaggariki veldhaam.",
    "chapter": 0,
    "search": "Krishna river Andhra Pradesh",
    "visual_type": "ai_image",
@@ -893,8 +896,8 @@
    ]
   },
   {
-   "narration": "ఈ కథ వెనక, ఏ ఎస్ ఐ రిపోర్టులు, గవర్నమెంట్ రికార్డులు ఉన్నాయి. దారిలో ఒక్కోటి చూపిస్తా.",
-   "narration_roman": "Ee katha venaka, A S I reportlu, Government recordlu unnaayi. Dhaarilo okkoti choopisthaa.",
+   "narration": "రాయి రాయిగా విప్పిన గుడిని, మళ్ళీ అలాగే ఎలా పేర్చారు? ఆ డ్రాయింగ్స్ కథ కూడా వస్తుంది.",
+   "narration_roman": "Raayi raayigaa vippina gudini, mallee alaage elaa perchaaru? Aa drawings katha koodaa vasthundhi.",
    "chapter": 0,
    "search": "Sangameswara Temple Alampur",
    "visual_type": "ai_image",
@@ -918,8 +921,8 @@
    ]
   },
   {
-   "narration": "నంద్యాల జిల్లా, కొత్తపల్లి మండలం. నల్లమల కొండల మధ్య ఒక చిన్న ఊరు.",
-   "narration_roman": "Nandhyaala jillaa, Kotthapalli mandalam. Nallamala kondala madhya oka chinna ooru.",
+   "narration": "నల్లమల కొండల మధ్య ఒక చిన్న ఊరు. ఏడాదిలో సగం, ఊరి గుడి కనిపించదు!",
+   "narration_roman": "Nallamala kondala madhya oka chinna ooru. Edaadhilo sagam, oori gudi kanipinchadhu!",
    "chapter": 1,
    "search": "Krishna river Andhra Pradesh",
    "visual_type": "ai_image",

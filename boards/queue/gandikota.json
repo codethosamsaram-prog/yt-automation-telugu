@@ -379,6 +379,7 @@
   {
    "claim": "Tavernier describes one road 20-25 feet wide (7-8 in places) with a precipice and a river on the right, one gate on the plain side fortified with three walls of cut stone and stone-faced ditches, 400-500 paces to guard, and only two iron guns, one on the gate.",
    "beats": [
+    8,
     64,
     65,
     66,
@@ -486,6 +487,9 @@
    "beats": [
     0,
     4,
+    5,
+    9,
+    10,
     108,
     109,
     110,
@@ -584,7 +588,6 @@
   {
    "claim": "A 'Gandikota Run-2026' around the fort and the Penna valley was set for 27 December 2026, and the first paramotor course at Gandikota for 6-31 January 2027 (NIMAS MoU, 27 Nov 2026).",
    "beats": [
-    5,
     129,
     130
    ],
@@ -754,8 +757,8 @@
    ]
   },
   {
-   "narration": "ఈ కథ ఇప్పుడే ఎందుకు? రెండు వేల ఇరవై ఆరు, డిసెంబర్ ఇరవై ఏడు. ఆ రోజు కోట చుట్టూ ఒక రన్ ప్లాన్ చేశారు.",
-   "narration_roman": "Ee katha ippude endhuku? Rendu vela iravai aaru, December iravai edu. Aa roju kota chuttoo oka run plan chesaaru.",
+   "narration": "ఆ విగ్రహాలని కరిగించాలనుకుంది ఫిరంగుల కోసం. వ్యాపారి పుస్తకంలో ఆ లైన్, ఇదిగో చూడండి.",
+   "narration_roman": "Aa vigrahaalani kariginchaalanukundhi phirangula kosam. Vyaapaari pusthakamlo aa line, idhigo choodandi.",
    "chapter": 0,
    "search": "Gandikota fort",
    "visual_type": "ai_image",
@@ -763,25 +766,21 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "Gandikota To Emerge As South India's Adventure Sports Hub",
-     "source": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/gandikota-to-emerge-as-south-indias-adventure-sports-hub-2008665",
-     "headline": "GANDIKOTA RUN",
+     "title": "Travels in India, Book I, Chapter XVIII",
+     "source": "https://archive.org/details/travelsinindia01tave",
+     "headline": "SIX COPPER IDOLS",
      "paragraphs": [
-      "The department would also organise the 'Gandikota Run-2026' on December 27 to promote the region's heritage and fitness.",
-      "The route would cover the historic fort, Penna river valley and surrounding areas."
+      "It was impossible for him to melt them, no matter how much the Nawab expended"
      ],
      "highlight": [
-      "The department would also organise the 'Gandikota Run-2026' on December 27 to promote the region's heritage and fitness."
-     ],
-     "style": "news",
-     "outlet": "Deccan Chronicle",
-     "date": "27 Nov 2026"
+      "It was impossible for him to melt them"
+     ]
     }
    }
   },
   {
-   "narration": "ఇంకోవైపు, ఈ కోట, లోయ కోసం సెంటర్ డెబ్బై ఏడు కోట్ల ప్రాజెక్ట్ శాంక్షన్ చేసింది.",
-   "narration_roman": "Inkovaipu, ee kota, loya kosam Centre debbhai edu kotla project sanction chesindhi.",
+   "narration": "ఇప్పుడు ఈ కోట, లోయ కోసం, సెంటర్ డెబ్బై ఏడు కోట్లు శాంక్షన్ చేసింది.",
+   "narration_roman": "Ippudu ee kota, loya kosam, Center debbai edu kotlu sanction chesindhi.",
    "chapter": 0,
    "search": "Gandikota fort",
    "visual_type": "ai_image",
@@ -840,8 +839,8 @@
    ]
   },
   {
-   "narration": "కడప జిల్లా, జమ్మలమడుగు నుంచి పదహారు కిలోమీటర్లు. పెన్నా నది ఒడ్డున ఉంది ఈ కోట.",
-   "narration_roman": "Kadapa jillaa, Jammalamadugu nunchi padhahaaru kilometerlu. Penna nadhi oddunaa undhi ee kota.",
+   "narration": "కడప జిల్లాలో, పెన్నా నది ఒడ్డున ఉంది ఈ కోట. పైకి వెళ్ళే దారి... ఒక్కటే!",
+   "narration_roman": "Kadapa jillaalo, Penna nadhi odduna undhi ee kota. Paiki velle dhaari... okkate!",
    "chapter": 0,
    "search": "Gandikota gorge Penna river",
    "visual_type": "ai_image",
@@ -904,8 +903,8 @@
    }
   },
   {
-   "narration": "ఇందులో ప్రతీ మాటకి ప్రూఫ్ ఉంది. పాత గెజిటీర్, ఆ వ్యాపారి డైరీ, గవర్నమెంట్ రికార్డులు.",
-   "narration_roman": "Indhulo prathee maataki proof undhi. Paatha gazetteer, aa vyaapaari dairy, government recordulu.",
+   "narration": "విగ్రహాలు కరగకపోతే, మీరే మంత్రం వేశారని పూజారులనే బెదిరించారు. ఇదీ ఆ పుస్తకంలోనే ఉంది.",
+   "narration_roman": "Vigrahaalu karagakapothe, meere manthram vesaarani poojaarulane bedhirinchaaru. Idhee aa pusthakamlone undhi.",
    "chapter": 0,
    "search": "Gandikota fort",
    "visual_type": "ai_image",
@@ -929,8 +928,8 @@
    ]
   },
   {
-   "narration": "కోట ఎవరు కట్టారు, ఎలా పడింది, ఆ విగ్రహాలకి ఏమైంది. మూడూ చూద్దాం.",
-   "narration_roman": "Kota evaru kattaaru, elaa padindhi, aa vigrahaalaki emaindhi. Mooduu chooddhaam.",
+   "narration": "మరి అవి నిజంగా ఎందుకు కరగలేదు? ఆ తర్వాత ఏమయ్యాయి? అది ఈ రోజుకీ ఒక మిస్టరీనే.",
+   "narration_roman": "Mari avi nijamgaa endhuku karagaledhu? Aa tharvaatha emayyaayi? Adhi ee rojukee oka mystery ne.",
    "chapter": 0,
    "search": "Gandikota Fort Cuddapah PIC 0153",
    "visual_type": "ai_image",
@@ -955,8 +954,8 @@
    ]
   },
   {
-   "narration": "చివరి వరకు ఉండండి. ఆ ఆరు విగ్రహాల ట్విస్ట్, మీరు అస్సలు ఊహించరు.",
-   "narration_roman": "Chivari varaku undandi. Aa aaru vigrahaala twist, meeru assalu oohinchharu.",
+   "narration": "దానికంటే ముందు, ఇంత గట్టి కోటని... అసలు ఎలా గెలిచారో చూడాలి.",
+   "narration_roman": "Dhaanikante mundhu, intha gatti kotani... asalu elaa gelichaaro choodaali.",
    "chapter": 0,
    "search": "Madhavaraya temple Gandikota",
    "visual_type": "ai_image",
@@ -980,8 +979,8 @@
    ]
   },
   {
-   "narration": "ముందు ఆ పేరు చూద్దాం. గండి అంటే లోయ, కోట అంటే కోట.",
-   "narration_roman": "Mundhu aa peru chooddhaam. Gandi ante loya, kota ante kota.",
+   "narration": "కోట పేరులోనే ఒక క్లూ ఉంది. గండి అంటే లోయ, కోట అంటే కోట.",
+   "narration_roman": "Kota perulone oka clue undhi. Gandi ante loya, kota ante kota.",
    "chapter": 1,
    "search": "Gandikota Fort Cuddapah PIC 0159",
    "visual_type": "ai_image",
@@ -1015,8 +1014,8 @@
    ]
   },
   {
-   "narration": "రెండు తెలుగు మాటలు కలిస్తే, గండికోట. పేరులోనే మొత్తం కథ ఉంది.",
-   "narration_roman": "Rendu Telugu maatalu kalisthe, Gandikota. Perulone motham katha undhi.",
+   "narration": "అంటే ఆ లోయే, ఈ కోటకి మొదటి గోడ. శత్రువు పైకి రావడమే కష్టం.",
+   "narration_roman": "Ante aa loye, ee kotaki modhati goda. Shathruvu paiki raavadame kashtam.",
    "chapter": 1,
    "search": "Gandikota Fort Cuddapah PIC 0161",
    "visual_type": "ai_image",
@@ -1082,8 +1081,8 @@
    ]
   },
   {
-   "narration": "పందొమ్మిది వందల పదిహేను నాటి కడప గెజిటీర్ ఏం రాసిందో చూడండి.",
-   "narration_roman": "Pandhommidhi vandala padhihenu naati Kadapa gazetteer em raasindho choodandi.",
+   "narration": "ఆ లోయ ఎంత పెద్దదో తెలుసా? నూరేళ్ళ నాటి ఈ పుస్తకంలో లెక్క చూడండి.",
+   "narration_roman": "Aa loya entha peddadho thelusaa? Noorella naati ee pusthakamlo lekka choodandi.",
    "chapter": 1,
    "search": "Gandikota gorge Penna river",
    "visual_type": "ai_image",
@@ -4015,7 +4014,7 @@
       "It was impossible for him to melt them, no matter how much the Nawab expended ; and he even threatened the priests of the pagoda, whom he accused of having bewitched the idols."
      ],
      "highlight": [
-      "It was impossible for him to melt them"
+      "he even threatened the priests of the pagoda"
      ]
     }
    },
@@ -4568,8 +4567,8 @@
    "seed_beat": 126
   },
   {
-   "narration": "జనవరిలో ఇక్కడ పారామోటర్ ట్రైనింగ్ కోర్స్ కూడా ప్లాన్ చేశారు.",
-   "narration_roman": "Janavarilo ikkada paramotor training course kuudaa plan chesaaru.",
+   "narration": "ఇక్కడ మొదటి పారామోటర్ ట్రైనింగ్ కోర్స్‌ని, రెండు వేల ఇరవై ఏడు జనవరికి ప్లాన్ చేశారు.",
+   "narration_roman": "Ikkada modhati paramotor training course ni, rendu vela iravai edu January ki plan chesaaru.",
    "chapter": 5,
    "search": "Gandikota gorge Penna river",
    "visual_type": "ai_image",

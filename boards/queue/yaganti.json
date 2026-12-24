@@ -177,6 +177,7 @@
    "claim": "The Agastya Pushkarini receives a continuous flow of water from the base of the hill all year.",
    "beats": [
     9,
+    14,
     21,
     22,
     23
@@ -401,6 +402,7 @@
   {
    "claim": "ASI and Endowments officials blamed blasts at illegal mining sites within 5 km; the ASI's Kurnool in-charge said the mines were closed two years earlier but blasting went on; 12 leases for mosaic chips and colour stones had been cancelled; he urged the four surrounding villages to stop it.",
    "beats": [
+    6,
     90,
     91,
     92,
@@ -708,8 +710,8 @@
    ]
   },
   {
-   "narration": "ఈ వీడియోలో ఒక్క పుకారు కూడా నమ్మకుండా, రికార్డులే చూద్దాం.",
-   "narration_roman": "Ee videolo okka pukaaru kuudaa nammakundaa, recordule chooddhaam.",
+   "narration": "పెరుగుతున్న రాయిని కొలిస్తే తెలిసిపోతుంది కదా? మరి ఆ కొలతలు ఎక్కడ ఉన్నాయి?",
+   "narration_roman": "Peruguthunna raayini kolisthe thelisipothundhi kadhaa? Mari aa kolathalu ekkada unnaayi?",
    "chapter": 0,
    "search": "Yaganti Umamahesvara temple 09",
    "visual_type": "ai_image",
@@ -741,8 +743,8 @@
    ]
   },
   {
-   "narration": "గవర్నమెంట్ రికార్డులు, సైన్స్ జర్నల్స్, పేపర్ రిపోర్టులు. ఒక్కొక్కటీ తెర మీద చూపిస్తా.",
-   "narration_roman": "Government recordulu, science journals, paper reportlu. Okkokkatee thera meedha choopisthaa.",
+   "narration": "ఆ దూలం విరగడానికి, అధికారులు చెప్పిన కారణం... చాలామంది ఊహించనిది. అది రిపోర్ట్‌లోనే ఉంది.",
+   "narration_roman": "Aa dhoolam viragadaaniki, adhikaarulu cheppina kaaranam... chaalaamandhi oohinchanidhi. Adhi report lone undhi.",
    "chapter": 0,
    "search": "Uma-Maheswaraswami Temple Yaganti",
    "visual_type": "ai_image",
@@ -960,8 +962,8 @@
    ]
   },
   {
-   "narration": "సరే, ముందు ఆ ప్రదేశాన్ని చూద్దాం. బనగానపల్లె నుంచి పదకొండు కిలోమీటర్లు.",
-   "narration_roman": "Sare, mundhu aa pradheshaanni chooddhaam. Banaganapalle nunchi padhakondu kilometerlu.",
+   "narration": "సరే, ముందు ఆ నంది ఉన్న చోటికే వెళ్దాం. కొండల మధ్య ఒక చిన్న రోడ్డు.",
+   "narration_roman": "Sare, mundhu aa nandi unna chotike veldhaam. Kondala madhya oka chinna road.",
    "chapter": 1,
    "search": "Yaganti Umamahesvara temple 173",
    "visual_type": "ai_image",
@@ -993,8 +995,8 @@
    ]
   },
   {
-   "narration": "గవర్నమెంట్ సైట్ చెప్పేది ఇదే: చుట్టూ గుహలు, జలపాతాలు, ప్రకృతి.",
-   "narration_roman": "Government site cheppedhi idhe: chuttoo guhalu, jalapaathaalu, prakruthi.",
+   "narration": "చుట్టూ గుహలు, జలపాతాలు. ఏడాది పొడవునా ఆగని నీళ్ళు... ఇక్కడే మొదలవుతాయి.",
+   "narration_roman": "Chuttoo guhalu, jalapaathaalu. Edaadhi podavunaa aagani neellu... ikkade modhalavuthaayi.",
    "chapter": 1,
    "search": "Andhra's Yaganti caves",
    "visual_type": "ai_image",

@@ -224,6 +224,11 @@ def daily(dry: bool = False) -> int:
         except Exception as exc:  # noqa: BLE001 - one video never stops the rest
             print(f"[promote] {v['id']} not updated: {str(exc)[:200]}")
     linked = ask_under_shorts(yt, vids, dry)
+    try:   # each story's Shorts in one playlist, for YouTube's "watch series" button
+        from . import series
+        series.sync(yt, vids, dry)
+    except Exception as exc:  # noqa: BLE001
+        print(f"[series] not updated: {str(exc)[:300]}")
     row = lambda v: {k: v[k] for k in ("id", "title", "views", "age_h")}  # noqa: E731
     data = {"at": datetime.now(settings.TZ).isoformat(timespec="minutes"), "subscribers": int(stats.get("subscriberCount", 0)),
             "winners": [row(v) for v in winners(vids)], "linked": linked,   # Shorts whose comment names the full video

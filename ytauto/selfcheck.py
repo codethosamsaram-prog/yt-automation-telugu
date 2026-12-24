@@ -127,6 +127,11 @@ def main() -> int:
     if (promote.full_video(sv[0], sv) or {}).get("id") != "F" * 11 or promote.full_video(sv[0], [sv[0], {**sv[1], "public": False}]) \
             or "F" * 11 not in promote.short_comment("q?", sv[1]) or promote.short_comment("q?", None) != "q?":
         bad.append("promote: the full-video comment under Shorts is broken")
+    from ytauto import series   # a Shorts series: public Shorts of a public video only, oldest first, two or more
+    mk = lambda i, day, pub=True: {**sv[0], "id": i, "public": pub, "snippet": {**sv[0]["snippet"], "publishedAt": day}}  # noqa: E731
+    if [[s["id"] for s in g[1]] for g in series.groups([mk("b", "2"), mk("a", "1"), mk("c", "3", False), sv[1]])] != [["a", "b"]] \
+            or series.groups([mk("a", "1"), sv[1]]):
+        bad.append("series.groups picks the wrong Shorts")
     if "98765 43210" in once or "x@y.in" in once or "https://a.in/9876543210" not in once:
         bad.append("promote.scrub: the owner's anonymity check is broken")
     import hashlib
