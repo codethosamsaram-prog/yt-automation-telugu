@@ -1,0 +1,48 @@
+{
+ "title": "Chandrayaan 3, question version (thumbnail test 2026-12-24)",
+ "thumbnail_design": {
+  "subject": "close-up photograph of an Indian lunar lander, a boxy four-legged spacecraft wrapped in crinkled bright gold foil with dark solar panels on its sides, four landing legs with round feet, engine nozzles underneath, one hard white sunlight from the left, sharp foil texture, the whole lander inside the frame with empty space on every side, plain smooth black background with nothing else in it",
+  "scene": "real wide-angle photograph of the grey cratered surface of the Moon near the south pole under a black starry sky, three wide soft ribbons of light sweeping across the upper sky side by side, the top ribbon deep saffron orange, the middle ribbon pure white, the bottom ribbon deep green, a small bright blue Earth above the horizon at the centre, clean smooth lunar ground with small craters, low rounded hills, warm proud sunrise light, long shadows, low camera, deep focus",
+  "big": [
+   [
+    "CHANDRAYAAN",
+    "white"
+   ],
+   [
+    " 3",
+    "yellow"
+   ]
+  ],
+  "label": "RUSSIA CRASH... మనం ఎలా దిగాం?",
+  "tag": "FULL DETAILS  |  ISRO",
+  "chips": [
+   [
+    "1st",
+    "NEAR MOON SOUTH POLE"
+   ],
+   [
+    "4th",
+    "COUNTRY TO SOFT-LAND"
+   ]
+  ],
+  "glow": [
+   255,
+   170,
+   70
+  ],
+  "photos": [
+   {
+    "search": "Vikram lander on lunar surface taken by Pragyan rover",
+    "title_has": "Image of Vikram lander on lunar surface",
+    "caption": "REAL: VIKRAM ON MOON"
+   },
+   {
+    "search": "LVM3 M4 Chandrayaan-3",
+    "title_has": "lifting off from SDSC SHAR",
+    "caption": "REAL: 14 JULY 2023"
+   }
+  ],
+  "layout": "story",
+  "scene_seed": 1702
+ }
+}
