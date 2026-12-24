@@ -18,5 +18,45 @@
   "problems": [
    "forbidden name in a caption, two different sizes on one screen"
   ]
+ },
+ "JntTY5mRFyU": {
+  "title": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery Telugu",
+  "topic": "Kailasa temple, Ellora Cave 16: a whole temple carved top-down from one rock",
+  "board": "boards/2026-12-21.json",
+  "run": "51633285701",
+  "number": "48",
+  "shorts": [
+   "M4RfUK0K4Z8",
+   "QKX_6mpTPFk",
+   "CaLkByo2o1w",
+   "FrlqXuTTIkw"
+  ],
+  "comment": "ఈ కథలో మిమ్మల్ని ఎక్కువగా ఆశ్చర్యపరిచిన నిజం ఏది? 👇 కామెంట్‌లో చెప్పండి. తర్వాత ఏ రహస్యం గురించి వీడియో చేయాలి?",
+  "score": 59.0,
+  "wrong_pictures": [
+   {
+    "file": "final_video.mp4",
+    "sec": 336.2,
+    "line": "story scene, narration \"Praanganamlo rendu vaipulaa rendu bhaaree raathi enugulu kaapalaa kaasthunnattu nilabadi untaayi.\"",
+    "kind": "unrelated",
+    "why": "The narration mentions stone elephant statues guarding the courtyard of the Kailasa temple (Ellora), but this frame shows a European Renaissance tapestry with classical architecture and people dancing"
+   },
+   {
+    "file": "final_video.mp4",
+    "sec": 480.3,
+    "line": "story scene, narration \"Padho thala kooda narakabothunte, Shivude prathyakshamai aapaadani puraana katha.\"",
+    "kind": "unrelated",
+    "why": "The narration talks about Lord Shiva, but the image shows a large Buddha statue in a cave temple (likely Ellora Cave 10 or similar Buddhist cave), which is completely unrelated to the story."
+   }
+  ],
+  "checked": "2026-12-25T00:52+05:30",
+  "status": "failed",
+  "problems": [
+   "critic score 59, the minimum is 70: beat 95: Modern tourists visible in historical scene context.; beat 114: Modern short-sleeved shirt visible on scribe character.; visual polish 6.0/10 (target 8+)",
+   "already public",
+   "wrong picture in final_video.mp4 at 336.2 s (unrelated): The narration mentions stone elephant statues guarding the courtyard of the Kailasa temple (Ellora), but this frame shows a European Renaissance tapestry with classical architecture and people dancing",
+   "wrong picture in final_video.mp4 at 480.3 s (unrelated): The narration talks about Lord Shiva, but the image shows a large Buddha statue in a cave temple (likely Ellora Cave 10 or similar Buddhist cave), which is completely unrelated to the story."
+  ],
+  "looks": 1
  }
 }
