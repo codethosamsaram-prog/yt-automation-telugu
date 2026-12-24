@@ -662,9 +662,12 @@
      "label_te": "మన ఆంధ్రా"
     },
     {
-     "footage": "krishna river",
-     "search": "Krishna river Amaravati",
-     "motion": "pan_right"
+     "search": "File:Dhyana buddha ghat in Amaravathi.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -821,10 +824,6 @@
    "visual": "Amaravati stupa ruins",
    "shots": [
     {
-     "search": "Amaravati stupa ruins",
-     "motion": "zoom_out"
-    },
-    {
      "still": {
       "subject": "an empty glass museum case under a spotlight with a small brass label reading nothing, a carved Buddhist slab shape outlined in dust inside",
       "moment": "the missing pieces",
@@ -839,6 +838,14 @@
      },
      "motion": "zoom_in",
      "cue": "ముక్కలు"
+    },
+    {
+     "search": "File:Exhibits in the Museum. permitted to take photos (14).JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -950,6 +957,14 @@
      "motion": "zoom_out",
      "label": "DEEP DIVE",
      "label_te": "పూర్తి కథ"
+    },
+    {
+     "search": "File:British Museum - Room 33 (19020878234).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -962,8 +977,12 @@
    "visual": "Amaravati stupa relief British Museum",
    "shots": [
     {
-     "search": "Amaravati stupa relief British Museum",
-     "motion": "pan_right"
+     "search": "File:Stonework from the stupa of Amaravati, British Museum 06.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1041,8 +1060,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Amaravati stupa model",
-     "motion": "zoom_out"
+     "search": "File:052 Small Scale Reproduction of Amaravati Stupa.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1072,8 +1095,12 @@
      "label_te": "ఆరు వందల ఏళ్ళు"
     },
     {
-     "search": "Amaravati railing pillar",
-     "motion": "zoom_out"
+     "search": "File:Chakra inscription at ASI Museum, Amaravathi.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1102,8 +1129,12 @@
      "cue": "లోపల"
     },
     {
-     "search": "Amaravati drum slab stupa relief",
-     "motion": "zoom_in"
+     "search": "File:Amaravati Stupa relief at Museum.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1116,11 +1147,19 @@
    "visual": "Amaravati relief Buddha life",
    "shots": [
     {
-     "search": "Amaravati relief Buddha life",
+     "search": "File:Periodo pre-murya, sculture dallo stupa buddista di amaravati, presso guntur, a. pradesh, sogno di mayadevi e sua interpretazione, 150 dc ca. 01.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     },
     {
-     "search": "Amaravati jataka relief",
+     "search": "File:Periodo pre-murya, sculture dallo stupa buddista di amaravati, presso guntur, a. pradesh, mahilamukha jataka, 150 dc ca. 01.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1149,6 +1188,14 @@
      "motion": "zoom_in",
      "label": "59 METRES",
      "label_te": "రెయిలింగ్ వ్యాసం"
+    },
+    {
+     "search": "File:Buddhist Chakras at ASI Museum, Amaravathi.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "callout": "59 మీ.",
@@ -1214,8 +1261,12 @@
      "motion": "pan_right"
     },
     {
-     "search": "Amaravati railing pillar British Museum",
-     "motion": "zoom_in"
+     "search": "File:Stonework from the stupa of Amaravati, British Museum 08.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1243,11 +1294,6 @@
      "motion": "zoom_in",
      "label": "DIPALDINNE",
      "label_te": "దీపాల దిబ్బ"
-    },
-    {
-     "footage": "diya lamp",
-     "search": "oil lamp India",
-     "motion": "zoom_in"
     }
    ]
   },
@@ -1455,11 +1501,6 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
-    },
-    {
-     "footage": "india village",
-     "search": "Andhra village",
-     "motion": "pan_right"
     }
    ]
   },
@@ -1487,10 +1528,6 @@
      "motion": "zoom_in",
      "label": "20 FEET",
      "label_te": "ఇరవై అడుగులు"
-    },
-    {
-     "search": "Amaravati stupa mound",
-     "motion": "zoom_out"
     }
    ]
   },
@@ -1567,8 +1604,12 @@
      "label": "1790s"
     },
     {
-     "search": "Amareswara temple gopuram",
-     "motion": "zoom_out"
+     "search": "File:Amaravati Amareswara temple gopuram.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1594,10 +1635,6 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Amaravati town Andhra Pradesh",
-     "motion": "zoom_out"
     }
    ]
   },
@@ -1609,10 +1646,6 @@
    "visual_type": "ai_image",
    "visual": "Amareswara temple Amaravati",
    "shots": [
-    {
-     "search": "Amareswara temple Amaravati",
-     "motion": "zoom_out"
-    },
     {
      "still": {
       "subject": "@raja pointing across the Krishna river at the open land, an architect unrolling a plan",
@@ -1628,6 +1661,14 @@
      },
      "motion": "zoom_in",
      "cue": "రాజధానిగా"
+    },
+    {
+     "search": "File:Amaravathi Amareswara Swami Temple.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1812,8 +1853,12 @@
      "label_te": "నిధి?"
     },
     {
-     "search": "Amaravati stupa ruins",
-     "motion": "zoom_out"
+     "search": "File:Exhibits in the Museum. permitted to take photos (15).JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1839,10 +1884,6 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Amaravati stupa excavation",
-     "motion": "zoom_out"
     }
    ]
   },
@@ -1920,10 +1961,6 @@
      "motion": "zoom_in",
      "label": "108 FEET",
      "label_te": "ఒక్కో వైపు"
-    },
-    {
-     "search": "Amaravati stupa plan",
-     "motion": "zoom_out"
     }
    ],
    "callout": "108 అడుగులు",
@@ -2054,11 +2091,6 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
-    },
-    {
-     "footage": "bullock cart",
-     "search": "bullock cart India",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2098,8 +2130,12 @@
    "visual": "Amareswara temple Amaravati",
    "shots": [
     {
-     "search": "Amareswara temple Amaravati",
-     "motion": "zoom_in"
+     "search": "File:Main Structure of Amareswara Temple.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2171,6 +2207,14 @@
       "sound": "crackling fire, a heavy thud, wind"
      },
      "clip_from": "still"
+    },
+    {
+     "search": "File:Amaravati Buddhist sculpture, ca. 150 CE, Government Museum, Chennai (8) (23601228688).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2371,10 +2415,6 @@
      },
      "motion": "zoom_in",
      "label": "1816"
-    },
-    {
-     "search": "Colin Mackenzie",
-     "motion": "zoom_out"
     }
    ]
   },
@@ -2403,8 +2443,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Amaravati stupa ruins",
-     "motion": "zoom_out"
+     "search": "File:Exhibits in the Museum. permitted to take photos (13).JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2429,10 +2473,6 @@
       "details": "ink, watercolour boxes, measuring rods beside each slab",
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
-     "motion": "zoom_in"
-    },
-    {
-     "search": "Mackenzie Amaravati drawing British Library",
      "motion": "zoom_in"
     }
    ]
@@ -2496,8 +2536,12 @@
    "visual": "Amaravati sculpture British Museum",
    "shots": [
     {
-     "search": "Amaravati sculpture British Museum",
-     "motion": "zoom_in"
+     "search": "File:BrMus Amravati.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2561,7 +2605,11 @@
    "visual": "Mackenzie drawing Amaravati sculpture",
    "shots": [
     {
-     "search": "Mackenzie drawing Amaravati sculpture",
+     "search": "File:Periodo pre-murya, sculture dallo stupa buddista di amaravati, presso guntur, a. pradesh, frammento, 200-250 dc ca.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -2959,10 +3007,6 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Amaravati lion sculpture",
-     "motion": "zoom_in"
     }
    ],
    "seed_beat": 81
@@ -2993,8 +3037,12 @@
      "label_te": "డెబ్బై తొమ్మిది"
     },
     {
-     "search": "Amaravati sculpture slab",
-     "motion": "zoom_out"
+     "search": "File:Amaravati Buddhist sculpture, ca. 150 CE, Government Museum, Chennai (4) (37453092451).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "callout": "79",
@@ -3101,10 +3149,6 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Government Museum Chennai",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 84
@@ -3140,11 +3184,6 @@
       "sound": "heavy rain, thunder far away"
      },
      "clip_from": "still"
-    },
-    {
-     "footage": "monsoon rain",
-     "search": "monsoon rain India",
-     "motion": "zoom_in"
     }
    ],
    "callout": "14 ఏళ్ళు",
@@ -3175,6 +3214,14 @@
      "motion": "zoom_in",
      "label": "MISSING",
      "label_te": "మాయం"
+    },
+    {
+     "search": "File:Amaravati Buddhist sculpture, ca. 150 CE, Government Museum, Chennai (7) (23601237298).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 86
@@ -3227,10 +3274,6 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Elliot Marbles",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 88
@@ -3411,8 +3454,12 @@
      "label": "1858"
     },
     {
-     "search": "Linnaeus Tripe",
-     "motion": "zoom_out"
+     "search": "File:Linnaeus Tripe - Sculpture from Elliot Marble Group, India, plate 30 - B2018.7.98 - Yale Center for British Art.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 95
@@ -3426,8 +3473,12 @@
    "visual": "Linnaeus Tripe Central Museum Madras",
    "shots": [
     {
-     "search": "Linnaeus Tripe Central Museum Madras",
-     "motion": "zoom_in"
+     "search": "File:Elliot Marbles and Other Sculpture from the Central Museum Madras- Group 26 MET 3559-051.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 96
@@ -3504,11 +3555,6 @@
       "sound": "waves, creaking wood, wind in the rigging"
      },
      "clip_from": "still"
-    },
-    {
-     "footage": "sea waves",
-     "search": "sailing ship sea",
-     "motion": "pan_right"
     }
    ],
    "seed_beat": 98
@@ -3561,6 +3607,14 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:British Museum - Room 33 (19456852409).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 100
@@ -3782,6 +3836,14 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Periodo pre-murya, sculture dallo stupa buddista di amaravati, presso guntur, a. pradesh, medaglione, 150 dc ca. 01.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 108
@@ -3917,11 +3979,6 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
-    },
-    {
-     "footage": "london thames",
-     "search": "Thames river London",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 112
@@ -4060,10 +4117,6 @@
      },
      "motion": "zoom_in",
      "cue": "జిగ్సా"
-    },
-    {
-     "search": "Fergusson Tree and Serpent Worship Amaravati plate",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 117
@@ -4090,6 +4143,14 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:British Museum - Room 33 (19456853609).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 118
@@ -4116,6 +4177,14 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Stonework from the stupa of Amaravati, British Museum 09.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 119
@@ -4275,8 +4344,12 @@
    "visual": "British Museum building",
    "shots": [
     {
-     "search": "British Museum building",
-     "motion": "zoom_out"
+     "search": "File:British Museum from NE 2.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 122
@@ -4305,8 +4378,12 @@
      "motion": "pan_right"
     },
     {
-     "search": "British Museum Amaravati",
-     "motion": "zoom_out"
+     "search": "File:Stonework from the stupa of Amaravati, British Museum 01.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 123
@@ -4336,8 +4413,12 @@
      "label": "ROOM 33a"
     },
     {
-     "search": "Amaravati Gallery British Museum",
-     "motion": "zoom_out"
+     "search": "File:British Museum (52) - geograph.org.uk - 7413978.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 124
@@ -4364,6 +4445,14 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Entrance of ASI Museum, Amaravathi.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 125
@@ -4409,11 +4498,19 @@
    "visual": "Government Museum Chennai",
    "shots": [
     {
-     "search": "Government Museum Chennai",
-     "motion": "zoom_out"
+     "search": "File:Periodo pre-murya, sculture dallo stupa buddista di amaravati, presso guntur, a. pradesh, medaglione, 150 dc ca. 00,2.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     },
     {
-     "search": "Amaravati sculpture Chennai museum",
+     "search": "File:Amaravati Buddhist sculpture, ca. 150 CE, Government Museum, Chennai (6) (37422085012).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -4441,6 +4538,14 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:PSM V71 D494 Museum building in madras india.png",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 128
@@ -4470,7 +4575,11 @@
      "label": "1881"
     },
     {
-     "search": "Amaravati stupa site",
+     "search": "File:A view of ASI museum in Amaravathi.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ],
@@ -4485,8 +4594,12 @@
    "visual": "Amaravati stupa excavation 1880",
    "shots": [
     {
-     "search": "Amaravati stupa excavation 1880",
-     "motion": "zoom_out"
+     "search": "File:Exhibits in the Museum. permitted to take photos (10).JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 130
@@ -4516,8 +4629,12 @@
      "label": "175"
     },
     {
-     "search": "Amaravati sculpture Chennai",
-     "motion": "zoom_out"
+     "search": "File:Amaravati Buddhist sculpture, ca. 150 CE, Government Museum, Chennai (1) (37453115001).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "callout": "175",
@@ -4557,8 +4674,12 @@
    "visual": "Government Museum Chennai Amaravati gallery",
    "shots": [
     {
-     "search": "Government Museum Chennai Amaravati gallery",
-     "motion": "zoom_in"
+     "search": "File:Periodo pre-murya, sculture dallo stupa buddista di amaravati, presso guntur, a. pradesh, fregio, 150 dc. ca, 09,1.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 133
@@ -4638,6 +4759,14 @@
      },
      "motion": "zoom_in",
      "cue": "సున్నం"
+    },
+    {
+     "search": "File:Periodo pre-murya, sculture dallo stupa buddista di amaravati, presso guntur, a. pradesh, medaglione, 150 dc ca. 11,2.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 136
@@ -4689,8 +4818,12 @@
    "reveal": true,
    "shots": [
     {
-     "search": "Amaravati sculpture British Museum relief",
-     "motion": "zoom_in"
+     "search": "File:British Museum - Room 33 (19020876554).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 138
@@ -4717,10 +4850,6 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Amaravati excavation",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 139
@@ -4733,10 +4862,6 @@
    "visual_type": "ai_image",
    "visual": "Amaravati drum frieze",
    "shots": [
-    {
-     "search": "Amaravati drum frieze",
-     "motion": "zoom_in"
-    },
     {
      "still": {
       "subject": "a scholar's magnifying glass moving over a crowded carved relief of unknown figures, a question in the air",
@@ -4752,6 +4877,14 @@
      },
      "motion": "zoom_in",
      "cue": "గుర్తుపట్టలేకపోయారు"
+    },
+    {
+     "search": "File:Stonework from the stupa of Amaravati, British Museum 04.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 140
@@ -4765,9 +4898,12 @@
    "visual": "Buddha statue Amaravati",
    "shots": [
     {
-     "footage": "buddha statue",
-     "search": "Buddha statue Amaravati",
-     "motion": "zoom_out"
+     "search": "File:060 Lay People Worship the Buddhapada.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 141
@@ -4804,6 +4940,14 @@
      },
      "clip_from": "still",
      "hero": true
+    },
+    {
+     "search": "File:River Krishna Near Amaravathi.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 142
@@ -4832,8 +4976,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Amaravati sculpture British Museum",
-     "motion": "zoom_out"
+     "search": "File:Stonework from the stupa of Amaravati, British Museum 05.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 143
@@ -4847,9 +4995,12 @@
    "visual": "Krishna river sunset",
    "shots": [
     {
-     "footage": "krishna river sunset",
-     "search": "Krishna river sunset",
-     "motion": "zoom_out"
+     "search": "File:Vedadri-Krishna River-Sunset.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 144

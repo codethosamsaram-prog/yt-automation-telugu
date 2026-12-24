@@ -68,7 +68,7 @@ class Shot(BaseModel):
         "WEATHER, LIGHT, CAMERA (lens, angle, composition), COLOUR GRADE, DETAILS, STYLE, AVOID. "
         "English AI scene prompt showing what the words SAY: subject + action + setting + era + camera + light. "
         "Reference recurring characters as @id. No text in the image. Leave empty for a real photo (search)."))
-    search: str = Field(default="", max_length=160, description="REAL archive photo for this shot instead of AI "
+    search: str = Field(default="", max_length=250, description="REAL archive photo for this shot instead of AI "
                         "(pick the number from the contact sheet). Use real photos for real people, places, objects.")
     pick: int | None = Field(default=None, ge=1, le=12)
     sources: list[str] | None = Field(default=None, description=(
