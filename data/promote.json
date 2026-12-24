@@ -1,7 +1,14 @@
 {
- "at": "2026-12-24T22:51+05:30",
+ "at": "2026-12-24T23:25+05:30",
  "subscribers": 19,
- "winners": [],
+ "winners": [
+  {
+   "id": "ZNqzkdieigg",
+   "title": "ఒక్క పిక్సెల్‌తో విక్రమ్ దొరికింది! | The Man Who Found Vikram, Chandrayaan Telugu #Shorts",
+   "views": 1709,
+   "age_h": 29
+  }
+ ],
  "linked": [
   "ZNqzkdieigg",
   "0-998s2LpII",
@@ -30,28 +37,28 @@
  ],
  "shorts": [
   {
-   "id": "gYJh3MkCdL8",
-   "title": "చంద్రుడి మట్టి తమిళనాడులో?! | Moon Soil from Namakkal, Chandrayaan 3 Telugu #Shorts",
-   "views": 1684,
-   "age_h": 28
-  },
-  {
    "id": "ZNqzkdieigg",
    "title": "ఒక్క పిక్సెల్‌తో విక్రమ్ దొరికింది! | The Man Who Found Vikram, Chandrayaan Telugu #Shorts",
-   "views": 1577,
-   "age_h": 28
+   "views": 1709,
+   "age_h": 29
+  },
+  {
+   "id": "gYJh3MkCdL8",
+   "title": "చంద్రుడి మట్టి తమిళనాడులో?! | Moon Soil from Namakkal, Chandrayaan 3 Telugu #Shorts",
+   "views": 1682,
+   "age_h": 29
   },
   {
    "id": "mHRp9g4vtYE",
    "title": "నందాదేవి కోపం కథ | The legend of Roopkund Telugu #Shorts",
-   "views": 1378,
+   "views": 1377,
    "age_h": 53
   },
   {
    "id": "0-998s2LpII",
    "title": "చనిపోయిన విక్రమ్ జవాబిచ్చింది! | NASA Pings Vikram, Chandrayaan 3 Telugu #Shorts",
-   "views": 1341,
-   "age_h": 28
+   "views": 1350,
+   "age_h": 29
   },
   {
    "id": "kbAJiI0DFgU",
@@ -68,8 +75,8 @@
   {
    "id": "mxeiwPF98oo",
    "title": "చంద్రుడి మీద నిప్పుల సముద్రం! | Moon's Magma Ocean, Chandrayaan 3 Telugu #Shorts",
-   "views": 1233,
-   "age_h": 28
+   "views": 1234,
+   "age_h": 29
   },
   {
    "id": "3-z3p8pLeMA",
@@ -100,20 +107,20 @@
   {
    "id": "Vv2Vh7ycSKE",
    "title": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery Telugu",
-   "views": 214,
+   "views": 220,
    "age_h": 59
   },
   {
    "id": "shWwP1Kq72E",
    "title": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | Roopkund Skeleton Lake Telugu",
-   "views": 140,
-   "age_h": 71
+   "views": 142,
+   "age_h": 72
   },
   {
    "id": "1oVyFUIoeDE",
    "title": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full Story Telugu",
    "views": 39,
-   "age_h": 28
+   "age_h": 29
   }
  ],
  "search_ideas": {
@@ -163,6 +170,12 @@
    "space telugu shorts",
    "space telugu stories"
   ],
+  "ancient mystery telugu": [
+   "mistaris in telugu",
+   "mysteries in telugu",
+   "mystery in telugu",
+   "telugu mystery stories"
+  ],
   "telugu facts": [
    "telugu facts menu",
    "telugu facts shorts",
@@ -175,8 +188,8 @@
   "చరిత్ర రహస్యాలు": [
    "తెలుగు చరిత్ర",
    "చరిత్ర",
-   "దేవుడు చరిత్ర",
-   "రహస్యాలు"
+   "రహస్యాలు",
+   "దేవుడు చరిత్ర"
   ],
   "karna story telugu": [
    "karna pishachini story telugu",
