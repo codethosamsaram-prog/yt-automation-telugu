@@ -1910,8 +1910,8 @@
    ]
   },
   {
-   "narration": "ఏడో శతాబ్దం. సంపదంతా దానం చేసిన రాజు, హర్షవర్ధనుడు. ఇది నాకు బాగా నచ్చిన కథ.",
-   "narration_roman": "Edo shathaabdham. Sampadhanthaa dhaanam chesina raaju, Harshavardhanudu. Idhi naaku baagaa nacchina katha.",
+   "narration": "సంపదంతా దానం చేసిన రాజు, హర్షవర్ధనుడు. అది ఏడో శతాబ్దం. ఇది నాకు బాగా నచ్చిన కథ.",
+   "narration_roman": "Sampadhanthaa dhaanam chesina raaju, Harshavardhanudu. Adhi edo shathaabdham. Idhi naaku baagaa nacchina katha.",
    "chapter": 2,
    "search": "Harsha",
    "visual_type": "ai_image",
@@ -2953,8 +2953,8 @@
    "cta": true
   },
   {
-   "narration": "పద్నాలుగో శతాబ్దం. ఒక్క రాజు వల్ల, కైరోలో బంగారం ధరే పడిపోయింది!",
-   "narration_roman": "Padhnaalugo shathaabdham. Okka raaju valla, Cairolo bangaaram dhare padipoyindhi!",
+   "narration": "ఒక్క రాజు వల్ల, కైరోలో బంగారం ధరే పడిపోయింది! అది పద్నాలుగో శతాబ్దం.",
+   "narration_roman": "Okka raaju valla, Cairolo bangaaram dhare padipoyindhi! Adhi padhnaalugo shathaabdham.",
    "chapter": 4,
    "search": "Mali Empire",
    "visual_type": "ai_image",
@@ -3296,8 +3296,8 @@
    "seed_beat": 90
   },
   {
-   "narration": "పదిహేనో శతాబ్దం. మళ్లీ మన దక్షిణ భారతం, విజయనగరం!",
-   "narration_roman": "Padhihenoo shathaabdham. Malli mana dhakshina Bhaaratham, Vijayanagaram!",
+   "narration": "మన విజయనగరం ఎంత రిచ్? ఇప్పుడు పదిహేనో శతాబ్దానికి వెళ్దాం.",
+   "narration_roman": "Mana Vijayanagaram entha rich? Ippudu padhihenoo shathaabdhaaniki veldhaam.",
    "chapter": 4,
    "search": "Vittala Temple Hampi",
    "visual_type": "ai_image",
@@ -3540,8 +3540,8 @@
    "seed_beat": 98
   },
   {
-   "narration": "పదహారో శతాబ్దం. జర్మనీలో ఒక వ్యాపారి, యాకోబ్ ఫుగ్గర్.",
-   "narration_roman": "Padhahaaro shathaabdham. Germany lo oka vyaapaari, Jakob Fugger.",
+   "narration": "ఒక వ్యాపారి, చక్రవర్తినే అప్పుల్లో పెట్టాడు! పదహారో శతాబ్దం, జర్మనీ. పేరు యాకోబ్ ఫుగ్గర్.",
+   "narration_roman": "Oka vyaapaari, chakravarthine appullo pettaadu! Padhahaaro shathaabdham, Germany. Peru Jakob Fugger.",
    "chapter": 4,
    "search": "Fuggerei Augsburg",
    "visual_type": "ai_image",

@@ -198,6 +198,11 @@ VAGUE_START = re.compile(r"(?:ఈ|ఆ|ఆమె|ఆయన|అతను|వాళ
                          r"(?=[\s,.])")
 
 
+# a Short whose first sentence is only a date ("Seventh century.") hides its hook behind it
+DATE_START = re.compile(r"^[^.!?]*(?:శతాబ్దం|జనవరి|ఫిబ్రవరి|మార్చి|ఏప్రిల్|మే|జూన్|జులై|జూలై|ఆగస్ట్|సెప్టెంబర్|అక్టోబర్|నవంబర్|డిసెంబర్|"
+                        r"ఎయిటీన్|నైంటీన్|ట్వంటీ|ట్వెంటీ|రెండు వేల|వందల)(?=[\s,.])[^.!?]*[.]")
+
+
 class ShortSpec(BaseModel):
     from_beat: int = Field(alias="from", ge=0)
     to_beat: int = Field(alias="to", ge=0)
@@ -504,6 +509,9 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
         if n > 112:                                            # ~2 words a second; ytauto.shorts stops at 59 s
             board["warnings"].append(f"shorts[{k}] is about {n // 2} s long: it stops at 59 s, before its last lines; "
                                      "keep it under 110 words and end on the payoff")
+        head = DATE_START.match(first.strip())
+        if head and len(head.group().split()) <= 5:
+            board["warnings"].append(f"shorts[{k}] opens on a date: \"{first[:60]}\"; say what happened first, the date after it")
         if VAGUE_START.match(first.strip()):
             board["warnings"].append(f"shorts[{k}] opens on a line a stranger can't follow: \"{first[:60]}\"; start it a few "
                                      "beats earlier or later, on a named person, a question or something happening")

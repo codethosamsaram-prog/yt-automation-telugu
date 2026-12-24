@@ -157,7 +157,7 @@ categories get a lower `queue_order` than the others.
 - Every Short ends on an open question that the full video answers. Give each one a `"comment"` too: one question about THAT
   Short, which the channel posts under it once (`promote.py ask_under_shorts`; no `"comment"` = nothing is posted).
 - **Every Short's FIRST line must make sense to a stranger** (47% swiped ours away, YouTube Studio 2026-12-23): start `from`
-  on a named person, a question or something happening, never on "this/that/he/then/now back to..."; the writer warns.
+  on a named person, a question or something happening, never on "this/that/he/then/now back to..." or a bare date ("Seventh century."); the writer warns. Keep it under 110 words.
   A Short cannot use beats 0-3 (the channel logo sits there).
 - **The owner is anonymous:** no name, phone number, private e-mail, face, voice, city or personal account in scripts,
   descriptions, comments, logs or commit messages. Only the channel name and telugufiles07@gmail.com are public.
