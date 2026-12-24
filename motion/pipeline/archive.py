@@ -474,8 +474,27 @@ def on_subject(c: dict, words: set[str]) -> bool:
     return not words or any(w in c["title"].lower() for w in words)
 
 
+# Heritage places that share temple and god names. 2026-12-24 Kailasa: "Virupaksha temple Pattadakal" was shortened to
+# "Virupaksha temple" while Commons was busy, and showed the Virupaksha temple at Hampi.
+PLACES = ("hampi", "pattadakal", "ellora", "ajanta", "elephanta", "badami", "aihole", "kanchipuram", "mahabalipuram",
+          "mamallapuram", "thanjavur", "tanjore", "madurai", "srirangam", "chidambaram", "gangaikonda", "darasuram",
+          "belur", "halebid", "somnathpur", "lepakshi", "srisailam", "tirupati", "tirumala", "simhachalam", "ahobilam",
+          "yaganti", "gandikota", "alampur", "sangameswaram", "amaravati", "nagarjunakonda", "warangal", "hanamkonda",
+          "palampet", "ramappa", "golconda", "konark", "puri", "bhubaneswar", "khajuraho", "sanchi", "varanasi",
+          "kedarnath", "badrinath", "somnath", "dwarka", "modhera", "rameswaram", "guruvayur", "sringeri", "udupi")
+
+
+def wrong_place(c: dict, query: str) -> bool:
+    """The search names a place, and this photo's title names only a different one."""
+    asked = {p for p in PLACES if re.search(rf"\b{p}u?\b", query.lower())}
+    title = c["title"].lower()
+    named = {p for p in PLACES if re.search(rf"\b{p}u?\b", title)}
+    return bool(asked and named and not asked & named
+                and not any(p in c.get("desc", "").lower() for p in asked))
+
+
 def fetch(query: str, used: set[str] | None = None, sources: list[str] | None = None,
-          about: set[str] | None = None) -> dict:
+          about: set[str] | None = None, any_place: bool = False) -> dict:
     """The best candidate not yet used in this video whose full-size photo passes the size check.
     Tries a shorter query before giving up. `about`: only photos whose title shares one of these words."""
     used = used if used is not None else set()
@@ -483,6 +502,8 @@ def fetch(query: str, used: set[str] | None = None, sources: list[str] | None = 
     for q in [query] if exact(query) else dict.fromkeys([query, " ".join(words[:3]), " ".join(words[:2])]):
         for c in search(q, sources=sources):
             if COLLAGE.search(c["title"]) or not on_subject(c, about or set()):
+                continue
+            if not any_place and wrong_place(c, query):
                 continue
             if not is_used(c, used) and full(c):
                 mark(c, used)

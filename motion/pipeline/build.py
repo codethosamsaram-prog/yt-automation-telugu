@@ -124,8 +124,11 @@ def _photo_file(spec: dict, base: Path, used: set[str], credits: list[dict]) -> 
                     break
                 except LookupError:
                     continue
-            if c is None:
-                raise LookupError(f"no unused archive photo for {query!r} or any of the board's other searches")
+            if c is None:   # a photo of another place is better than a dead render, but only as the very last choice
+                try:
+                    c = archive.fetch(query, used, spec.get("sources"), any_place=True)
+                except LookupError:
+                    raise LookupError(f"no unused archive photo for {query!r} or any of the board's other searches") from None
     credits.append({k: c[k] for k in ("title", "author", "license", "provider", "source_url")})
     print(f"[archive] {query!r} -> #{c['n']} {c['title'][:60]} ({c['license']})")
     return str(ROOT / c["file"])
