@@ -322,10 +322,10 @@ B("పన్నెండు వందల పదమూడు. ఓరుగల్�
     S("a 13th-century king seen from behind on a stone throne, courtiers bowing before him", "lamps flicker as a messenger kneels",
       "silk canopies, brass lamps, carved pillars", "wide shot from behind the throne, 35 mm lens",
       label="KAKATIYA KINGDOM", label_te="కాకతీయ రాజ్యం"),
-    P(FORT, "zoom_in", cue="వరంగల్‌ను")], tag=["y1213", "ganapati"])
+    S("the massive stone walls and a carved stone gateway of the Kakatiya fort of Orugallu (Warangal) in the 13th century", "guards walk along the wall at dawn", "dressed granite blocks, banners, a moat", "wide shot, 28 mm lens", P=SOLDIERS, Sx="the 13th-century Kakatiya fort of Orugallu (Warangal): huge dressed-granite walls and carved stone gateways", W=CLEAR, L=GOLD, G=G_WARM, cue="వరంగల్‌ను")], tag=["y1213", "ganapati"])
 B("ఆయన కాలంలోనే మొదటిసారి, తెలుగు మాట్లాడే నేల అంతా ఒకే పాలన కిందకు వచ్చింది.",
   "Aayana kaalamloney modhatisaari, Telugu maatlaade nela anthaa okey paalana kindaku vachchindhi.", 2, [
-    P(FORT2, "zoom_out")], tag="united")
+    S("a map-like aerial painting of the Telugu lands in the 13th century: rivers, hills, a walled capital", "light spreads from the capital across the land", "the Godavari and Krishna rivers, forts, temple towers", "high aerial view, 24 mm lens", Sx="the Deccan plateau and the Telugu coast in the 13th century", W=CLEAR, L=GOLD, G=G_WARM, P=NOBODY, label="ONE TELUGU LAND", label_te="ఒకే తెలుగు నేల")], tag="united")
 B("ఆ రాజధాని నుంచి దాదాపు డెబ్భై ఏడు కిలోమీటర్ల దూరంలో, పాలంపేట అనే చిన్న ఊరు.",
   "Aa raajadhaani nunchi dhaadhaapu debbhai edu kilometerla dhuuramlo, Paalampeta ane chinna uuru.", 2,
   scene=MAP([(FORT_LL, "WARANGAL FORT", 0.6), (TEMPLE_LL, "PALAMPET", 2.0), (HYD_LL, "HYDERABAD", 3.4)],
@@ -344,7 +344,7 @@ B("అక్కడ అంతకు ముందే ఒక పాత గుడి
     P(RUINS, "pan_right")], tag="older")
 B("రుద్రుడు గుడి ఒక్కటే కట్టలేదు. పక్కనే ఒక పెద్ద చెరువు కూడా తవ్వించాడు.",
   "Rudrudu gudi okkate kattaledhu. Pakkane oka pedda cheruvu kuudaa thavvinchaadu.", 2, [
-    F("lake india hills", LAKE1, "pan_left")], tag="tank")
+    F("lake india hills", LAWN, "pan_left")], tag="tank")
 B("ఆ చెరువు కట్ట మీద, ఆకునూరు అనే ఒక ఊరు కూడా కట్టించాడు.",
   "Aa cheruvu katta meedha, Aakunuuru ane oka uuru kuudaa kattinchaadu.", 2, [
     S("a 13th-century Telugu town of tiled houses and a market on the bund of a large lake", "people carry water pots along the bund",
@@ -355,7 +355,7 @@ B("ఎంతో మంది పనివాళ్లు... దాదాపు �
   tag="forty")
 B("ఆ చెరువే ఇప్పటి రామప్ప చెరువు. ఈ రోజుకీ చుట్టూ పొలాలకు నీళ్లు ఇస్తోంది.",
   "Aa cheruvey ippati Raamappa cheruvu. Ee rojukii chuttuu polaalaku neellu isthondhi.", 2, [
-    P(LAKE2, "zoom_out"), F("rice paddy field india", LAKE1, "pan_right")], tag="lake")
+    S("a wide calm lake ringed by wooded hills, green paddy fields below its earthen bund", "a farmer opens a small sluice and water runs into the field", "an earthen bund, a stone sluice, egrets", "wide shot, 28 mm lens", Sx=LAKE, W=CLEAR, L=GOLD, G=G_WARM, P="one farmer far away"), F("rice paddy field india", AERIAL, "pan_right")], tag="lake")
 B("గుడికి రెండు పక్కలా, కాటేశ్వర, కామేశ్వర అనే మరో రెండు గుడులు కూడా కట్టించాడు.",
   "Gudiki rendu pakkalaa, Kaateshwara, Kaameshwara ane maro rendu gudulu kuudaa kattinchaadu.", 2, [
     P(KATE, "zoom_in")], tag="kate")
@@ -375,9 +375,9 @@ B("తేదీ కూడా అందులోనే. శక సంవత్స
                              "a beam of light moves across the letters", "carved rounded letters, lichen, dust",
                              "macro close-up, 100 mm lens", Sx=TEMPLE, L=GOLD, G=G_MYST, label="SAKA 1135",
                              label_te="శక 1135", cue="శక")], tag="y1213")
-B("నైంటీన్ సిక్స్టీన్‌లో యజ్దానీ అనే పండితుడు, ఆ అక్షరాల్ని సిరాతో కాగితం మీదకు ఎత్తాడని పాత పుస్తకం అంటుంది.",
-  "Nineteen sixteenlo Yazdani ane pandithudu, aa aksharaalni siraatho kaagitham meedhaku etthaadani paatha pusthakam "
-  "antundhi.", 2, [
+B("నైంటీన్ సిక్స్టీన్‌లో యజ్దానీ అనే పండితుడు అక్కడికి వచ్చాడు. ఆ అక్షరాల్ని సిరాతో కాగితం మీదకు ఎత్తాడని పాత రిపోర్ట్ అంటుంది.",
+  "Nineteen sixteenlo Yazdani ane pandithudu akkadiki vachchaadu. Aa aksharaalni siraatho kaagitham meedhaku "
+  "etthaadani paatha report antundhi.", 2, [
     S("a scholar of 1916 seen from behind pressing wet paper against an inscribed stone pillar and dabbing it with ink",
       "the black letters appear white on the inked sheet", "a pith helmet on the ground, an ink pad, rolled sheets",
       "medium shot from behind, 50 mm lens", P="a scholar in a 1910s suit seen from behind (a role, never a portrait)",
@@ -447,16 +447,16 @@ B("ఈ బొమ్మల ఒంటి మీద ఆనాటి నగలు, �
 B("మండపం లోపల పెద్ద స్తంభాల నిండా, నాట్యం చేసే బొమ్మలే.",
   "Mandapam lopala pedda sthambhaala nindaa, naatyam chese bommaley.", 3, [
     P(DANCE1, "zoom_in"), P(DANCE2, "pan_left")], tag="dance_carv")
-B("అదే కాలంలో, గణపతిదేవుడి ఏనుగుల దళం సేనాని జాయప ఒక నాట్య పుస్తకం రాశాడు.",
-  "Adhe kaalamlo, Ganapathidhevudi enugula dhalam senaani Jaayapa oka naatya pusthakam raashaadu.", 3, [
+B("ఒక సేనాని నాట్య పుస్తకం రాశాడు! పేరు జాయప, గణపతిదేవుడి ఏనుగుల దళం అధిపతి.",
+  "Oka senaani naatya pusthakam raashaadu! Peru Jaayapa, Ganapathidhevudi enugula dhalam adhipathi.", 3, [
     S("a 13th-century court scholar-general seen from behind writing on palm leaves by lamplight", "his stylus scratches a new line",
       "a bundle of palm leaves, a brass lamp, an elephant goad hanging on the wall", "medium shot from behind, 50 mm lens",
       P=GENERAL, Sx=COURT, L=LAMP, label="JAYAPA", label_te="జాయప సేనాని")], tag="jaya")
 B("దాని పేరు నృత్త రత్నావళి. రాసింది పన్నెండు వందల యాభై మూడు ప్రాంతంలో.",
   "Dhaani peru Nrutha Rathnaavali. Raasindhi pannendu vandala yaabhai muudu praanthamlo.", 3, [
     P(DANCE3, "zoom_in")], tag="jaya")
-B("ఒక మదనిక భంగిమ, సరిగ్గా జాయప పుస్తకంలోదే అని ప్రభుత్వ ఫైల్ రాసింది.",
-  "Oka madhanika bhangima, sariggaa Jaayapa pusthakamlodhe ani prabhuthva fail raasindhi.", 3,
+B("ఒక మదనిక భంగిమ, సరిగ్గా జాయప పుస్తకంలోదే అని ప్రభుత్వ ఫైల్ అంటుంది.",
+  "Oka madhanika bhangima, sariggaa Jaayapa pusthakamlodhe ani prabhuthva fail antundhi.", 3,
   scene=DOC(DOS_T + ", p. 77", DOS, "A POSE FROM JAYA'S BOOK?",
             ["This Madanika is dancing in a pose as described by Jaya senapati in this book Nritta Ratnavali"],
             "dancing in a pose as described by Jaya senapati"), tag="pose_claim")
@@ -492,8 +492,8 @@ CTA_AT = len(beats)     # the mid-video request goes here (after the dancers, be
 # ================================================================ 4 THE SAND BOX
 CUR.update(S=PIT, W=CLEAR, L=SUN, G=G_WARM, P=WORKERS)
 B("పెద్ద గుడుల్ని మామూలుగా గట్టి రాతి నేల మీద కడతారు. బరువంతా రాయి మోస్తుంది.",
-  "Pedda gudulni maamuulugaa gatti raathi nela meedha kadathaaru. Baruvanthaa raayi mosthundhi.", 4, [
-    P(PLINTH3, "pan_right")])
+  "Pedda gudulni maamuulugaa gatti raathi nela meedha kadathaaru. Baruvanthaa raayi mosthundhi.", 4,
+  scene=CHECK("WHERE DOES THE WEIGHT GO?", [("USUAL TEMPLE: ON HARD ROCK", True, 0.8), ("RAMAPPA: ON SAND?", False, 2.4)]))
 B("కానీ కాకతీయ బిల్డర్లు రివర్స్ చేశారు. ముందు నేలలో ఒక పెద్ద గొయ్యి తవ్వారు.",
   "Kaani Kaakathiiya builderlu reverse chesaaru. Mundhu nelalo oka pedda goyyi thavvaaru.", 4, [
     S("13th-century workers digging a huge square foundation pit in red earth with iron hoes and baskets",
@@ -535,7 +535,9 @@ B("ఆ నేల మీదే స్తంభాలు, గోడలు, గో�
     P(SIDE3, "zoom_out")], tag="slabs")
 B("మామూలుగా అయితే ఇది పెద్ద రిస్క్. మరి ఇసుక మీద ఇంత బరువు ఎందుకు పెట్టారు?",
   "Maamuulugaa aithe idhi pedda risk. Mari isuka meedha intha baruvu endhuku pettaaru?", 4, [
-    P(TOWER3, "zoom_in")])
+    S("a heavy stepped temple tower drawn over a box of loose sand, cracks of doubt in the drawing", "a pencil hesitates over the sand",
+      "graph paper, an eraser, a red question mark", "top-down close-up, 50 mm lens", Sx=COLLEGE, P=NOBODY, L=TUBE,
+      G=G_CLEAN, label="WHY SAND?", label_te="ఇసుక ఎందుకు?")])
 B("జవాబు భూకంపం. భూమి కదిలితే, ఆ ప్రకంపనలు ముందు ఈ ఇసుకనే తాకుతాయి.",
   "Javaabu bhuukampam. Bhuumi kadhilithe, aa prakampanalu mundhu ee isukaney thaakuthaayi.", 4, [CLIP(76)],
   tag="quake")
@@ -558,8 +560,8 @@ B("ఇంకో తెలివి. రాతి ముక్కల్ని ఇ
 B("అందుకే భూమి ఊగితే గుడి మొత్తం ఒకే బండలా కదులుతుందని ఆ ఫైల్ అంటుంది.",
   "Andhuke bhuumi uugithe gudi mottham okey bandalaa kadhuluthundhani aa fail antundhi.", 4, [
     P(SIDE4, "zoom_in")], tag="dowels")
-B("రాళ్లు జారకుండా, ఒకదాంట్లో ఒకటి దూరేలా కూడా చెక్కారు. అతికే పదార్థం ఎక్కడా లేదు.",
-  "Raallu jaarakundaa, okadhaantlo okati dhuurelaa kuudaa chekkaaru. Athike padhaartham ekkadaa ledhu.", 4, [
+B("రాళ్లు జారకుండా, ఒకదాంట్లో ఒకటి దూరేలా చెక్కారని కూడా అదే ఫైల్ అంటుంది.",
+  "Raallu jaarakundaa, okadhaantlo okati dhuurelaa chekkaarani kuudaa adhe fail antundhi.", 4, [
     P(JOINTS, "zoom_in")], tag="interlock")
 B("ఒక్కసారి లెక్క చూద్దాం. గొయ్యి, ఇసుక, సున్నం లేని గోడలు, ఇనుప కడ్డీలు.",
   "Okkasaari lekka chuudhaam. Goyyi, isuka, sunnam leni godalu, inupa kaddeelu.", 4,
@@ -568,32 +570,36 @@ B("ఒక్కసారి లెక్క చూద్దాం. గొయ్�
   tag=["dowels", "interlock"])
 B("ఈ డిజైన్ పని చేసిందా? దానికీ ఒక సాక్ష్యం గుడిలోనే ఉంది.",
   "Ee design pani chesindhaa? Dhaanikii oka saakshyam gudiloney undhi.", 4, [
-    P(INSIDE, "zoom_in")])
+    S("an engineer's torch beam moving along a cracked stone floor slab inside a dim temple hall", "the beam stops on a raised edge",
+      "a raised floor slab, dust, carved pillar bases", "low-angle close-up, 35 mm lens", Sx=HALL, L=SHAFT, G=G_MYST,
+      P="one hand with a torch only")])
 B("కాలక్రమంలో నేల కింది రాతి దూలాలు పగిలి, పది నుంచి ఇరవై సెంటీమీటర్లు పైకి లేచాయి.",
   "Kaalakramamlo nela kindhi raathi dhuulaalu pagili, padhi nunchi iravai centimeterlu paiki lechaayi.", 4, [
     P(FLOOR2, "zoom_in")], tag="beams")
-B("అయినా గుడి మొత్తం చెక్కుచెదరలేదని ఆ ఫైల్ తేల్చి చెప్పింది. కానీ ఇసుక ఒక్కటే చాలదు.",
-  "Ayinaa gudi mottham chekkuchedharaledhani aa fail thelchi cheppindhi. Kaani isuka okkate chaaladhu.", 4, [
-    P(SIDE5, "zoom_out")], tag="beams")
+B("అయినా గుడి మొత్తం చెక్కుచెదరలేదని ఆ ఫైల్ అంటుంది. కానీ ఇసుక ఒక్కటే చాలదు.",
+  "Ayinaa gudi mottham chekkuchedharaledhani aa fail antundhi. Kaani isuka okkate chaaladhu.", 4, [
+    P(SIDE5, "zoom_out"), S("a stone temple standing calm while dust drifts off its plinth after a tremor",
+      "the dust settles and the temple stands unchanged", "fallen dust, the stepped plinth, a crack in the floor",
+      "wide shot, 28 mm lens", L=GOLD, cue="ఇసుక")], tag="beams")
 
 # ================================================================ 5 THE FLOATING BRICKS
 CUR.update(S=KILN, W=CLEAR, L=FIRE, G=G_MYST, P=WORKERS)
 B("పైన గోపురం బరువు కూడా తగ్గాలి. అక్కడే ఆ తేలే ఇటుకలు రంగంలోకి దిగాయి.",
   "Paina gopuram baruvu kuudaa thaggaali. Akkadey aa thele itukalu rangamloki dhigaayi.", 5, [
     P(TOWER, "zoom_in")], tag="tower")
-B("గర్భగుడి మీది గోపురాన్ని, బరువు తగ్గించడానికే ఈ తేలిక ఇటుకలతో కట్టారు.",
-  "Garbhagudi meedhi gopuraanni, baruvu thagginchadaanikey ee thelika itukalatho kattaaru.", 5, [
-    P(TOWER4, "zoom_in"), P(TOWER2, "zoom_out", cue="ఇటుకలతో")], tag="tower")
+B("గర్భగుడి మీది గోపురం ఇటుకలు తేలికైనవి. బరువు తగ్గించడానికే అలా కట్టారు.",
+  "Garbhagudi meedhi gopuram itukalu thelikainavi. Baruvu thagginchadaanikey alaa kattaaru.", 5, [
+    P(TOWER4, "zoom_in"), P(TOWER2, "zoom_out", cue="ఇటుకలు")], tag="tower")
 B("అవి ఎలా చేశారో పక్కా రికార్డ్ ఏదీ లేదు. నిపుణుల అంచనా మాత్రం ఉంది.",
   "Avi elaa chesaaro pakkaa record edhii ledhu. Nipunula anchanaa maathram undhi.", 5, [
     P(TOWER5, "zoom_in")], tag="recipe")
-B("చెరువు అడుగు బంకమట్టికి, అడవిలో దొరికే జిగురు, జనపనార, వరి పొట్టు కలిపి ఉంటారని ఆ అంచనా.",
-  "Cheruvu adugu bankamattiki, adavilo dhorike jiguru, janapanaara, vari pottu kalipi untaarani aa anchanaa.", 5, [
+B("చెరువు అడుగు బంకమట్టికి, అడవిలో దొరికే జిగురు, జనపనార, వరి పొట్టు కలిపి ఉంటారని డాసియర్ అంటుంది.",
+  "Cheruvu adugu bankamattiki, adavilo dhorike jiguru, janapanaara, vari pottu kalipi untaarani dossier antundhi.", 5, [
     S("hands kneading grey clay with rice husk, jute fibre and lumps of tree gum on a wooden board beside a lake",
       "rice husk is pressed into the clay", "a pile of rice husk, a bundle of jute, amber tree-gum lumps, wet clay",
       "top-down close-up, 50 mm lens", P="hands only", Sx=LAKE, L=SUN, label="CLAY + HUSK + GUM",
       label_te="మట్టి, పొట్టు, జిగురు"),
-    F("clay brick making india", LAKE1, "pan_right")], tag="recipe")
+    F("clay brick making india", TOWER5, "pan_right")], tag="recipe")
 B("ప్రత్యేకమైన బట్టీల్లో కాల్చినప్పుడు, ఆ జిగురు, పొట్టు కాలి ఆవిరైపోయాయి.",
   "Prathyekamaina batteello kaalchinappudu, aa jiguru, pottu kaali aaviraipoyaayi.", 5, [CLIP(91)], tag="recipe")
 B("వాటి స్థానంలో ఇటుక లోపల చిన్న చిన్న గాలి గదులు మిగిలాయి.",
@@ -627,9 +633,11 @@ B("రామప్ప ఇటుకది మాత్రం, జీరో పా
   sub="G/CC")
 B("అంటే అదే సైజు మామూలు ఇటుకలో, సగం బరువు కూడా ఉండదు.",
   "Ante adhe saizu maamuulu itukalo, sagam baruvu kuudaa undadhu.", 5, [
-    P(TOWER6, "zoom_in")], tag="density")
-B("ఒక్కో ఇటుక దాదాపు పద్నాలుగు అంగుళాల పొడవు, బరువు దాదాపు మూడు కిలోలు అని ఆ ఫైల్ అంటుంది.",
-  "Okko ituka dhaadhaapu padhnaalugu angulaala podavu, baruvu dhaadhaapu muudu kilolu ani aa fail antundhi.", 5, [
+    P(TOWER6, "zoom_in"), S("two bricks of the same size on two kitchen scales: a red one heavy, a pale porous one less than half",
+      "the needle of the second scale stops low", "two kitchen scales, two bricks, a white table", "medium close-up, 50 mm lens",
+      Sx=COLLEGE, P=NOBODY, L=TUBE, G=G_CLEAN, cue="సగం")], tag="density")
+B("ఒక్కో ఇటుక దాదాపు పద్నాలుగు అంగుళాల పొడవు. బరువు దాదాపు మూడు కిలోలే అని ఆ ఫైల్ అంటుంది.",
+  "Okko ituka dhaadhaapu padhnaalugu angulaala podavu. Baruvu dhaadhaapu muudu kiloley ani aa fail antundhi.", 5, [
     S("a big pale brown porous brick next to a 30 cm steel ruler and a kitchen scale", "the scale shows almost three kilos",
       "tiny holes on the brick, a steel ruler, a kitchen scale", "top-down close-up, 50 mm lens", Sx=COLLEGE,
       P=NOBODY, L=TUBE, G=G_CLEAN, label="14 INCH, ~3 KG", label_te="పెద్ద ఇటుక, తక్కువ బరువు")], tag="bricksize")
@@ -638,8 +646,8 @@ B("తేలిక అంటే బలహీనం కాదు. మామూల
     P(TOWER7, "zoom_in")], tag="bricksize")
 B("ఆ ఇటుకల్ని పేర్చి, మెట్లు మెట్లుగా గోపురం పైకి లేపారు.",
   "Aa itukalni perchi, metlu metlugaa gopuram paiki lepaaru.", 5, [CLIP(101)], tag="tower")
-B("ఇంకో తెలివి... ఆ గోపురం లోపల ఖాళీ. బోలుగా కట్టారు.",
-  "Inko thelivi... aa gopuram lopala khaalii. Bolugaa kattaaru.", 5, [
+B("ఇంకో తెలివి... ఆ గోపురం లోపల బోలుగా, ఖాళీగా కట్టారని ఆ ఫైల్ అంటుంది.",
+  "Inko thelivi... aa gopuram lopala bolugaa, khaaliigaa kattaarani aa fail antundhi.", 5, [
     P(TOWER8, "zoom_in")], tag="hollow")
 B("పైన బరువు తక్కువ, కింద ఇసుక కుషన్. ఈ జంటే ఈ గుడి బలం.",
   "Paina baruvu thakkuva, kinda isuka cushion. Ee jantey ee gudi balam.", 5,
@@ -659,7 +667,7 @@ B("ఢిల్లీ సుల్తానుల సైన్యాలు, ఓ�
             [(DELHI_LL, FORT_LL, 1.2)]), tag="sultans")
 B("పదమూడు వందల ఇరవై మూడులో ఓరుగల్లు పడిపోయింది. రాజు ప్రతాపరుద్రుడు బందీగా ఢిల్లీ వెళ్లాడు.",
   "Padhamuudu vandala iravai muudulo Orugallu padipoyindhi. Raaju Prathaaparudhrudu bandheegaa Dhilli vellaadu.", 5, [
-    P(FORT, "zoom_in"), P(FORT3, "zoom_out", cue="ప్రతాపరుద్రుడు")], tag="y1323")
+    S("the massive stone walls and a carved stone gateway of the Kakatiya fort of Orugallu (Warangal) in the 13th century", "smoke rises over the broken gateway", "dressed granite blocks, banners, a moat", "wide shot, 28 mm lens", P=SOLDIERS, Sx="the 13th-century Kakatiya fort of Orugallu (Warangal): huge dressed-granite walls and carved stone gateways", W=CLEAR, L=SUN, G=G_WARM, label="1323"), P(WALLFRONT, "zoom_out", cue="ప్రతాపరుద్రుడు")], tag="y1323")
 B("ఆ యుద్ధాల్లో పెద్ద గుడులు ధ్వంసమయ్యాయి. రామప్ప గుడి కూడా దోపిడీకి గురైంది.",
   "Aa yuddhaallo pedda gudulu dhvamsamayyaayi. Raamappa gudi kuudaa dhopidiiki guraindhi.", 5, [
     P(RUINS2, "pan_left")], tag="plunder")
@@ -675,9 +683,9 @@ CUR.update(S=OFFICE, W=STILLAIR, L=TUBE, G=G_ARCH, P=NOBODY)
 B("కానీ ఆ గుర్తింపు అంత ఈజీగా రాలేదు. దానికి దశాబ్దాల పోరాటం పట్టింది.",
   "Kaani aa gurthimpu antha easygaa raaledhu. Dhaaniki dhashaabdhaala poraatam pattindhi.", 6, [
     P(OLD1917, "zoom_out")], tag="struggle")
-B("రెండు వేల తొమ్మిదిలో ప్రొఫెసర్ రావు, రిటైర్డ్ ఐ ఏ ఎస్ అధికారి పాపారావు కలిసి ఒక ట్రస్ట్ పెట్టారని పత్రికల కథనం.",
-  "Rendu vela thommidhilo professor Raavu, retired I A S adhikaari Paapaaraavu kalisi oka trust pettaarani patrikala "
-  "kathanam.", 6, [
+B("రెండు వేల తొమ్మిదిలో ఇద్దరు కలిశారు. ప్రొఫెసర్ రావు, రిటైర్డ్ ఐ ఏ ఎస్ అధికారి పాపారావు ఒక ట్రస్ట్ పెట్టారని పత్రికల కథనం.",
+  "Rendu vela thommidhilo iddharu kalishaaru. Professor Raavu, retired I A S adhikaari Paapaaraavu oka trust "
+  "pettaarani patrikala kathanam.", 6, [
     S("two older men seen from behind walking through the temple lawns with a folder of papers", "they stop and look at the tower",
       "a cloth bag, a folder of papers, green lawns", "wide shot from behind, 35 mm lens",
       P="two older Indian men in shirts and trousers seen from behind (roles, never portraits)", Sx=TEMPLE, W=CLEAR,
@@ -686,11 +694,11 @@ B("దాని పేరు కాకతీయ హెరిటేజ్ ట్�
   "Dhaani peru Kaakathiiya Heritage Trust. Lakshyam okkatey... UNESCO gurthimpu.", 6, [
     P(INFO, "zoom_in")], tag="trust")
 B("రెండు వేల పద్నాలుగులో, ఈ గుడి పేరు యునెస్కో తాత్కాలిక జాబితా కోసం పారిస్ చేరింది.",
-  "Rendu vela padhnaalugulo, ee gudi peru UNESCO thaathkaalika jaabithaa kosam Paris cherindhi.", 6, [
-    S("a thick bound dossier with a photo of a sandstone temple on its cover lying on a desk in Paris",
-      "a hand stamps the cover page", "a rubber stamp, a fountain pen, a window with grey Paris rooftops", "close-up, 50 mm lens",
-      P="one hand only", Sx="a quiet office in Paris", label="TENTATIVE LIST", label_te="తాత్కాలిక జాబితా")],
-  tag="tentative")
+  "Rendu vela padhnaalugulo, ee gudi peru UNESCO thaathkaalika jaabithaa kosam Paris cherindhi.", 6,
+  scene=DOC(DOS_T + ", p. 45", DOS, "TENTATIVE LIST, 2014",
+            ["Rudreshwara (Ramappa) Temple, Palampet was enlisted in the tentative list by the UNESCO, World Heritage "
+             "Centre on 15/04/2014 under the title The Glorious Kakatiya Temples and Gateways"],
+            "enlisted in the tentative list"), tag="tentative")
 B("మొదట వేయి స్తంభాల గుడి, వరంగల్ కోట గుడితో కలిపి పంపారు. చివరికి రామప్ప ఒక్కటే మిగిలింది.",
   "Modhata veyyi sthambhaala gudi, Warangal kota gudhitho kalipi pampaaru. Chivariki Raamappa okkatey migilindhi.", 6, [
     P(FRONT4, "zoom_in")], tag="serial")
@@ -734,7 +742,9 @@ B("ఆ రోజు ప్రకటన వచ్చింది. రామప్
   reveal=True, tag="inscribed")
 B("యునెస్కో ఒక్క మాటలో ట్వీట్ చేసింది... బ్రావో!",
   "UNESCO okka maatalo tweet chesindhi... Bravo!", 6, [
-    P(FRONT5, "zoom_out")], tag="tweet")
+    S("a phone screen in a dark room showing a short social-media post with the single word Bravo and a temple photo",
+      "a thumb hovers over the screen", "a cup of tea, a notebook, the glow of the phone", "close-up, 50 mm lens", Sx=SCREEN,
+      P="one hand only", L="cold screen light", G=G_MYST)], tag="tweet")
 B("యునెస్కో లిస్ట్‌లో పేరు కాకతీయ రుద్రేశ్వర ఆలయం. రామప్ప పేరు బ్రాకెట్‌లో ఉంటుంది.",
   "UNESCO listlo peru Kaakathiiya Rudhreshwara aalayam. Raamappa peru brackettlo untundhi.", 6, [
     P(UNESCO2, "zoom_in")], tag="listname")
@@ -757,15 +767,16 @@ B("ప్రభుత్వ ప్రెస్ నోట్ అయితే, ఎ
     P(FRONT6, "zoom_in")], tag="traveller")
 B("మార్కో పోలో పేరుకి గట్టి ఆధారం నాకు దొరకలేదు. అందుకే దాన్ని కథగానే చెప్పాను.",
   "Marco Polo peruki gatti aadhaaram naaku dhorakaledhu. Andhuke dhaanni kathagaane cheppaanu.", 6, [
-    P(REFLECT, "zoom_out")], tag="polo")
+    S("an old travel journal closed on a table, a magnifying glass resting on it, a question mark scratched in the dust",
+      "the lamp flame dips", "a quill, an ink pot, dust", "top-down close-up, 50 mm lens", Sx="a scholar's desk",
+      L=LAMP, G=G_ARCH, label="NO PROOF", label_te="ఆధారం లేదు")], tag="polo")
 B("ఇక మన మొదటి ప్రశ్నకు వద్దాం. ఆ ఇటుక ఎందుకు తేలింది?",
   "Ika mana modhati prashnaku vaddhaam. Aa ituka endhuku thelindhi?", 6, [
     P(TOWER, "zoom_in")])
 B("లోపల కలవని గాలి గదులు. నీటి కంటే తక్కువ సాంద్రత. అంతే, మ్యాజిక్ లేదు.",
-  "Lopala kalavani gaali gadhulu. Neeti kante thakkuva saandhratha. Anthe, magic ledhu.", 6, [
-    S("a pale porous brick floating in a copper vessel of water at dusk, ripples spreading", "a ripple passes under it",
-      "a copper vessel, clear water, a temple tower blurred behind", "close-up, 85 mm lens", Sx=TEMPLE, W=DUSK, L=GOLD,
-      G=G_MYST)], tag=["pores", "density"])
+  "Lopala kalavani gaali gadhulu. Neeti kante thakkuva saandhratha. Anthe, magic ledhu.", 6,
+  scene=CHECK("THE ANSWER", [("CLOSED AIR POCKETS INSIDE", True, 0.6), ("LIGHTER THAN WATER: 0.85-0.90", True, 1.8),
+                             ("SAND SOAKS UP THE SHAKING", True, 3.0)]), tag=["pores", "density"])
 B("ఇసుక భూకంపం దెబ్బని మింగేసింది. పైన తేలిక గోపురం, బరువు తక్కువ.",
   "Isuka bhuukampam dhebbani mingesindhi. Paina thelika gopuram, baruvu thakkuva.", 6, [
     P(SIDE6, "zoom_out")], tag="quake")
@@ -847,7 +858,7 @@ claims = [
     C("Ramappa lake is a Kakatiya reservoir and still irrigates the farmers' fields.", ["lake"], "fact", [INC, LHI],
       "They built the reservoir by excavating an area ringed by a semicircular chain of hills."),
     C("A dolerite pillar in a small four-pillared mandapa carries Recharla Rudra's 201-line inscription, dated Saka "
-      "1135 (1213 AD).", ["pillar", "y1213"], "fact", [DOS, HAS],
+      "1135 (1213 AD).", ["pillar", "y1213"], "fact", [DOS, HAS, LHI],
       "A small Mandapa having four pillars supporting its flat roof houses a dolerite pillar on which is engraved 201 "
       "line inscription of the famous Recharla Rudra."),
     C("In December 1916 G. Yazdani took ink estampages of the Palampet inscriptions (a 1919 report).", ["estampage"],
@@ -859,7 +870,7 @@ claims = [
       "For the first time in the history, a temple is popularly remembered by the name of its sculptor rather than "
       "the deity residing in the temple."),
     C("The tourism ministry's page mixes up the two men: it calls the namesake 'its sculptor Recherla Rudra'.",
-      ["mixup"], "fact", [INC, PIB],
+      ["mixup"], "fact", [INC, LHI],
       "its namesake is its sculptor Recherla Rudra"),
     C("Almost life-size black dolerite maiden figures (madanikas) are bracket figures that hold up the overhanging "
       "eaves; among them a huntress with a bow and a Nagini holding snakes.",
@@ -877,12 +888,12 @@ claims = [
       "The sculptures within the temple, showcasing regional dance customs and Kakatiyan culture, are of exceptional "
       "artistic quality."),
     C("Jaya (Jayapa), commander of King Ganapati's elephant forces, wrote the Nrttaratnavali in AD 1253-4.", ["jaya"],
-      "fact", [NRT, DOS],
+      "fact", [NRT, IHO],
       "From history and epigraphy, we know that Ganapati is the Kakatiya ruler of that name and the author Jaya, the "
       "commander of his elephant-forces"),
     C("Disputed: the ASI dossier says one madanika dances in a pose from Jaya's book; V. Raghavan, the book's editor, "
       "says the idea that the Palampet sculptures illustrate it 'lacks foundation'.", ["pose_claim", "raghavan"],
-      "disputed", [NRT, DOS],
+      "legend", [NRT, DOS],
       "The supposition by historical scholars or some of the more enthusiastic writers on cultural subjects that the "
       "Palampet dance-sculptures illustrate Jaya's Nrttaratnavali lacks foundation."),
     C("The sculptures are believed to have inspired the revival of the Perini dance (Nataraja Ramakrishna).",
@@ -1072,16 +1083,16 @@ def at(prefix):
 
 
 board["shorts"] = [
-    {"from": at("జవాబు చూసి"), "to": at("కానీ చేతిలోకి"),
+    {"from": at("ఆర్కియాలజికల్ సర్వే అడిగింది"), "to": at("కానీ చేతిలోకి"),
      "title": "గుడి కింద ఇసుక పెట్టె! | Ramappa Temple Secret Telugu",
      "comment": "రాయి లేని చోట ఇంత పెద్ద గుడి! మీ ఊళ్లో ఇలాంటి పాత గుడి ఉందా?"},
-    {"from": at("అందరికీ ఇది రామప్ప"), "to": at("మరి రామప్ప ఎవరు"),
+    {"from": at("అందరికీ ఇది రామప్ప"), "to": at("అయినా ఎనిమిది వందల ఏళ్లుగా, ఈ ఊరు"),
      "title": "రామప్ప అసలు ఎవరు? | Ramappa Temple Name Mystery Telugu",
      "comment": "రామప్ప నిజమైన శిల్పి అని మీరు నమ్ముతారా?"},
-    {"from": at("అదే కాలంలో, గణపతిదేవుడి"), "to": at("ఎవరి మాట నిజం"),
+    {"from": at("ఒక సేనాని నాట్య"), "to": at("ఎవరి మాట నిజం"),
      "title": "నాట్య పుస్తకంలో బొమ్మలా? | Ramappa Madanika Telugu",
      "comment": "ఆ బొమ్మలు జాయప పుస్తకంలోవేనా? మీరేమంటారు?"},
-    {"from": at("చెరువు అడుగు బంకమట్టికి"), "to": at("గాలి నిండిన ఇటుక"),
+    {"from": at("గర్భగుడి మీది గోపురం"), "to": at("గాలి నిండిన ఇటుక"),
      "title": "నీటిలో తేలే ఇటుక ఎలా? | Ramappa Floating Bricks Telugu",
      "comment": "నీటిలో తేలే ఇటుకతో ఇల్లు కడితే ఎలా ఉంటుంది?"},
 ]
