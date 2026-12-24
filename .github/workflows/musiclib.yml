@@ -1,0 +1,18 @@
+# Background-music library (owner 2026-12-24 "why are you using the same music every time"): tools/musiclib.py -> release music-v1.
+name: musiclib
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { GH_TOKEN: "${{ github.token }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", PYTHONIOENCODING: utf-8 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q requests
+      - run: python tools/musiclib.py out
+      - run: |
+          gh release view music-v1 >/dev/null 2>&1 || gh release create music-v1 --latest=false --title "Background music" --notes "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons BY 4.0: https://creativecommons.org/licenses/by/4.0/ . Volume levelled for use under narration."
+          gh release upload music-v1 out/*.mp3 out/report.json --clobber
