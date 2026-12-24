@@ -17,9 +17,9 @@
   },
   "boards/queue/barbarika.json": {
    "board_id": "barbarika",
-   "done": 7,
+   "done": 9,
    "total": 9,
-   "pct": 78,
+   "pct": 100,
    "ready": true
   },
   "boards/queue/betaal-heads.json": {
