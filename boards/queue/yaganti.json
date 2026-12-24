@@ -2,16 +2,16 @@
  "topic": "Yaganti: does the Nandi really grow? The records, the broken beam and the valley older than the temple",
  "category": "temple",
  "angle": "the 'growing' Nandi of Yaganti (Nandyal district) told as a belief, checked against the records: an undated 15' x 10' x 8' in the district texts and no ASI growth report; the one recorded event above the Nandi is the stone beam that broke in January 2021, blamed by ASI officials on illegal blasting (disputed by the mines department); the disputed age of the temple; and the valley's rock art and the Toba ash of 74,000 years ago at Jwalapuram nearby",
- "title": "యాగంటి నంది నిజంగా పెరుగుతోందా? | Yaganti Nandi Mystery Telugu",
- "title_b": "యాగంటి నంది మీద విరిగిన దూలం! | Yaganti Temple Mystery Telugu",
+ "title": "యాగంటి నంది మీద విరిగిన దూలం! | Yaganti Temple Mystery Telugu",
+ "title_b": "యాగంటి నంది నిజంగా పెరుగుతోందా? | Yaganti Nandi Mystery Telugu",
  "search_te": "యాగంటి నంది రహస్యం, యాగంటి గుడి చరిత్ర",
- "thumbnail_text": "యాగంటి నంది|పెరుగుతోందా?",
+ "thumbnail_text": "నంది మీద|దూలం విరిగింది!",
  "thumbnail_visual": "an enormous dark stone Nandi bull filling a dim pillared stone hall, its hump almost touching a cracked granite ceiling beam held up by steel pipes; one clear mystery detail: the crack in the beam right above the bull's head, lit by a single oil lamp; saturated amber and teal, eerie",
  "thumbnail_badge": "నిజమైన కథ",
  "thumbnail_variants": [
   {
-   "text": "నంది మీద|దూలం విరిగింది!",
-   "visual": "a cracked stone beam hanging over a huge stone Nandi bull, dust falling, steel pipe props"
+   "text": "యాగంటి నంది|పెరుగుతోందా?",
+   "visual": "a huge dark stone Nandi bull filling a small old stone hall, a measuring tape lying along its side, lamp light"
   },
   {
    "text": "కలియుగం చివర|నంది లేస్తుందా?",
@@ -32,7 +32,7 @@
     "yellow"
    ]
   ],
-  "label": "NANDI పెరుగుతోందా?",
+  "label": "మీద దూలం విరిగింది!",
   "tag": "NANDYAL | ANDHRA PRADESH",
   "chips": [
    [
@@ -51,13 +51,13 @@
   ],
   "photos": [
    {
-    "search": "Uma-Maheswaraswami Temple Yaganti",
-    "title_has": "Uma-Maheswaraswami Temple",
+    "search": "Yaganti Umamahesvara temple 105",
+    "title_has": "India - 105.jpg",
     "caption": "YAGANTI TEMPLE"
    },
    {
-    "search": "Yaganti Nandi",
-    "title_has": "Yaganti 8",
+    "search": "Nandi at Yaganti Temple",
+    "title_has": "Nandi at Yaganti",
     "caption": "YAGANTI NANDI"
    }
   ]

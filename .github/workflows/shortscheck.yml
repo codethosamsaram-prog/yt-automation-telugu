@@ -19,11 +19,19 @@ jobs:
         with: { node-version: "20", cache: npm, cache-dependency-path: motion/package-lock.json }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
+      - name: System packages (same step as render.yml)
+        run: |
+          # 2026-12-24 a hung mirror held shorts-check in this step for 30 min; here it could eat hours of the render
+          for try in 1 2 3; do
+            sudo timeout -k 10 90 apt-get -o Acquire::http::Timeout=20 -o Acquire::Retries=3 update -qq || true
+            sudo timeout -k 10 300 apt-get -o Acquire::http::Timeout=20 -o Acquire::Retries=3 install -y -qq ffmpeg fonts-noto-core fonts-noto-extra && break
+            echo "::warning::system packages: try $try failed"; sudo dpkg --configure -a || true; sleep 10
+          done
+          command -v ffmpeg && ls /usr/share/fonts/truetype/noto/NotoSansTelugu*Regular* > /dev/null   # stop here, not after an hour
       - run: |
-          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-extra > /dev/null) & a=$!
           (cd motion && npm ci --no-audit --no-fund) & b=$!
           pip install -q -r requirements.txt & c=$!
-          wait $a; wait $b; wait $c
+          wait $b; wait $c
       - run: python -m tools.shorts_check
       - uses: actions/upload-artifact@v4
         if: always()
