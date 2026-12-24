@@ -326,7 +326,8 @@ def check(art: Path, run_id: str, number: str, dry: bool = False, send=None) -> 
            "comment": info["comment"], "score": info["score"], "wrong_pictures": info["wrong_pictures"],
            "checked": datetime.now(settings.TZ).isoformat(timespec="minutes")}
     if bad:
-        only_unsure = not sure and len(bad) == 1
+        # an older copy made public by hand (Kailasa, 25 Dec): nothing is wrong with THIS video, so no repair render; look again later
+        only_unsure = len(bad) == 1 and (not sure or bad[0].startswith("this story is already public"))
         rec.update(status="unchecked" if only_unsure else "failed", problems=bad, looks=rec.get("looks", 0) + 1)
         st[vid] = rec
         tries = sum(r["topic"] == rec["topic"] and r["status"] == "failed" for r in st.values())
