@@ -43,8 +43,10 @@ def choose(board: dict, lib: dict | None = None, past: list[dict] | None = None)
         if role in out:
             continue
         pool = [t for t, v in lib.items() if role in v["roles"] and t not in out.values()]
-        pool = [t for t in pool if kind in lib[t]["for"]] or pool
-        fresh = [t for t in pool if t not in {x for ts in heard[-KEEP_AWAY:] for x in ts}] or pool
+        recent = {x for ts in heard[-KEEP_AWAY:] for x in ts}
+        mine = [t for t in pool if kind in lib[t]["for"]]
+        # this kind of story, not heard lately > another kind, not heard lately > anything
+        fresh = [t for t in mine if t not in recent] or [t for t in pool if t not in recent] or mine or pool
         if not fresh:
             return {}
         out[role] = min(fresh, key=lambda t: (last.get(t, -1), zlib.crc32(f"{topic}|{t}".encode())))

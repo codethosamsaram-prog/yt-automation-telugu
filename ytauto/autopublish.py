@@ -247,7 +247,9 @@ def problems(art: Path, run_id: str, pub: dict, title: str, vids: list[dict]) ->
         if wrong is None:
             break
         n = _seconds(s)
-        got = look(s, [(n * q, "a vertical Short cut from the video; a red banner stands on top") for q in (.03, .2, .4, .6, .8, .95)], topic, work)
+        k = int(re.search(r"(\d+)", s.stem)[1]) - 1
+        name = (pub["shorts"][k]["title"] if k < len(pub.get("shorts") or []) else "")
+        got = look(s, [(n * q, f"a vertical Short that tells ONE episode of this video, called {name!r}; a red banner stands on top and its own title below it: both belong there") for q in (.03, .2, .4, .6, .8, .95)], topic, work)
         wrong = None if got is None else wrong + got
     if wrong is None:
         sure = False

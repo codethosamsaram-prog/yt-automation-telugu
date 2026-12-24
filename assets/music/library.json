@@ -1,0 +1,300 @@
+{
+ "dhaka": {
+  "title": "Dhaka",
+  "isrc": "USUAN1400003",
+  "roles": [
+   "base"
+  ],
+  "for": [
+   "sacred"
+  ]
+ },
+ "jalandhar": {
+  "title": "Jalandhar",
+  "isrc": "USUAN1400018",
+  "roles": [
+   "base"
+  ],
+  "for": [
+   "sacred"
+  ]
+ },
+ "hidden_wonders": {
+  "title": "Hidden Wonders",
+  "isrc": "USUAN1700006",
+  "roles": [
+   "base"
+  ],
+  "for": [
+   "sacred",
+   "story"
+  ]
+ },
+ "vadodora_chill_mix": {
+  "title": "Vadodora Chill Mix",
+  "isrc": "USUAN1400050",
+  "roles": [
+   "base"
+  ],
+  "for": [
+   "sacred"
+  ]
+ },
+ "eastern_thought": {
+  "title": "Eastern Thought",
+  "isrc": "USUAN1100682",
+  "roles": [
+   "base"
+  ],
+  "for": [
+   "sacred",
+   "story"
+  ]
+ },
+ "healing": {
+  "title": "Healing",
+  "isrc": "USUAN1200048",
+  "roles": [
+   "base"
+  ],
+  "for": [
+   "sacred"
+  ]
+ },
+ "the_pyre": {
+  "title": "The Pyre",
+  "isrc": "USUAN1100846",
+  "roles": [
+   "base"
+  ],
+  "for": [
+   "sacred",
+   "story"
+  ]
+ },
+ "mystery_bazaar": {
+  "title": "Mystery Bazaar",
+  "isrc": "USUAN1700005",
+  "roles": [
+   "base"
+  ],
+  "for": [
+   "story",
+   "sacred"
+  ]
+ },
+ "river_of_io": {
+  "title": "River of Io",
+  "isrc": "USUAN1600065",
+  "roles": [
+   "base"
+  ],
+  "for": [
+   "story"
+  ]
+ },
+ "teller_of_the_tales": {
+  "title": "Teller of the Tales",
+  "isrc": "USUAN1400020",
+  "roles": [
+   "base"
+  ],
+  "for": [
+   "story"
+  ]
+ },
+ "ibn_al_noor": {
+  "title": "Ibn Al-Noor",
+  "isrc": "USUAN1100706",
+  "roles": [
+   "base"
+  ],
+  "for": [
+   "story"
+  ]
+ },
+ "floating_cities": {
+  "title": "Floating Cities",
+  "isrc": "USUAN1600018",
+  "roles": [
+   "base"
+  ],
+  "for": [
+   "space"
+  ]
+ },
+ "space_1990": {
+  "title": "Space 1990",
+  "isrc": "USUAN1200108",
+  "roles": [
+   "base"
+  ],
+  "for": [
+   "space"
+  ]
+ },
+ "frozen_star": {
+  "title": "Frozen Star",
+  "isrc": "USUAN1100356",
+  "roles": [
+   "base"
+  ],
+  "for": [
+   "space"
+  ]
+ },
+ "dreams_become_real": {
+  "title": "Dreams Become Real",
+  "isrc": "USUAN1500027",
+  "roles": [
+   "base"
+  ],
+  "for": [
+   "space"
+  ]
+ },
+ "clean_soul": {
+  "title": "Clean Soul",
+  "isrc": "USUAN1300033",
+  "roles": [
+   "base"
+  ],
+  "for": [
+   "space"
+  ]
+ },
+ "ritual": {
+  "title": "Ritual",
+  "isrc": "USUAN1100466",
+  "roles": [
+   "mystery"
+  ],
+  "for": [
+   "sacred",
+   "story"
+  ]
+ },
+ "lost_frontier": {
+  "title": "Lost Frontier",
+  "isrc": "USUAN1300039",
+  "roles": [
+   "mystery"
+  ],
+  "for": [
+   "sacred",
+   "story"
+  ]
+ },
+ "echoes_of_time": {
+  "title": "Echoes of Time",
+  "isrc": "USUAN1300029",
+  "roles": [
+   "mystery"
+  ],
+  "for": [
+   "sacred",
+   "space"
+  ]
+ },
+ "anguish": {
+  "title": "Anguish",
+  "isrc": "USUAN1400047",
+  "roles": [
+   "mystery"
+  ],
+  "for": [
+   "sacred",
+   "story"
+  ]
+ },
+ "half_mystery": {
+  "title": "Half Mystery",
+  "isrc": "USUAN1900009",
+  "roles": [
+   "mystery"
+  ],
+  "for": [
+   "story",
+   "space"
+  ]
+ },
+ "heart_of_nowhere": {
+  "title": "Heart of Nowhere",
+  "isrc": "USUAN1400045",
+  "roles": [
+   "mystery"
+  ],
+  "for": [
+   "sacred",
+   "space"
+  ]
+ },
+ "shamanistic": {
+  "title": "Shamanistic",
+  "isrc": "USUAN1100353",
+  "roles": [
+   "tension"
+  ],
+  "for": [
+   "sacred",
+   "story"
+  ]
+ },
+ "oppressive_gloom": {
+  "title": "Oppressive Gloom",
+  "isrc": "USUAN1100885",
+  "roles": [
+   "tension"
+  ],
+  "for": [
+   "sacred",
+   "story"
+  ]
+ },
+ "stay_the_course": {
+  "title": "Stay the Course",
+  "isrc": "USUAN1900018",
+  "roles": [
+   "tension"
+  ],
+  "for": [
+   "story",
+   "space",
+   "sacred"
+  ]
+ },
+ "impact_prelude": {
+  "title": "Impact Prelude",
+  "isrc": "USUAN1100617",
+  "roles": [
+   "tension"
+  ],
+  "for": [
+   "space",
+   "story"
+  ]
+ },
+ "tabuk": {
+  "title": "Tabuk",
+  "isrc": "USUAN1100818",
+  "roles": [
+   "tension"
+  ],
+  "for": [
+   "sacred",
+   "story"
+  ]
+ },
+ "lightless_dawn": {
+  "title": "Lightless Dawn",
+  "isrc": "USUAN1100655",
+  "roles": [
+   "tension"
+  ],
+  "for": [
+   "space",
+   "sacred",
+   "story"
+  ]
+ }
+}
