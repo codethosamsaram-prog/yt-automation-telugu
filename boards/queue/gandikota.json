@@ -344,7 +344,6 @@
   {
    "claim": "In 1652 the French jeweller Tavernier went from Masulipatam via Madras to Gandikota to show pearls to Mir Jumla, who commanded the Golconda king's army and was his Prime Minister, because the king bought nothing costly without his advice; on 3 and 4 September he met him in his tent on the summit and showed pearls of over 24 carats, which Mir Jumla returned, saying he would consider.",
    "beats": [
-    0,
     58,
     59,
     60,
@@ -485,6 +484,7 @@
   {
    "claim": "Tavernier writes that the Gandikota temple had six copper idols (three seated, three about 10 feet high) that could not be melted however much was spent; the priests were accused of bewitching them; not one cannon was made and Maille left the work; he does not say what became of the six idols.",
    "beats": [
+    0,
     4,
     108,
     109,
@@ -599,8 +599,8 @@
  ],
  "beats": [
   {
-   "narration": "పదహారు వందల యాభై రెండు, సెప్టెంబర్. ఒక ఫ్రెంచ్ వజ్రాల వ్యాపారి గండికోట చేరాడు.",
-   "narration_roman": "Padahaaru vandala yaabhai rendu, September. Oka French vajraala vyaapaari Gandikota cheraadu.",
+   "narration": "కొండ అంచున గండికోట. ఈ కోట గుడిలోని ఆరు రాగి విగ్రహాలు... నిప్పులో వేసినా కరగలేదట!",
+   "narration_roman": "Konda anchuna Gandikota. Ee kota gudiloni aaru raagi vigrahaalu... nippulo vesinaa karagaledhata!",
    "chapter": 0,
    "search": "Gandikota fort",
    "visual_type": "ai_image",
@@ -636,8 +636,8 @@
    ]
   },
   {
-   "narration": "ఎనిమిది రోజుల ముందే, మూడు నెలల ముట్టడి తర్వాత ఆ కోట పడిపోయింది.",
-   "narration_roman": "Enimidhi rojula mundhe, moodu nelala muttadi tharvaatha aa kota padipoyindhi.",
+   "narration": "మూడు నెలల ముట్టడితో కోట పడింది. ఎనిమిది రోజులకే, ఒక ఫ్రెంచ్ వజ్రాల వ్యాపారి అక్కడికి వచ్చాడు.",
+   "narration_roman": "Moodu nelala muttaditho kota padindhi. Enimidhi rojulake, oka French vajraala vyaapaari akkadiki vachaadu.",
    "chapter": 0,
    "search": "Gandikota Fort Cuddapah PIC 0044",
    "visual_type": "ai_image",
@@ -718,8 +718,8 @@
    ]
   },
   {
-   "narration": "ఇంకా షాకింగ్ విషయం... ఆ ఊరి గుడిలోని ఆరు రాగి విగ్రహాలు అస్సలు కరగలేదట.",
-   "narration_roman": "Inkaa shocking vishayam... aa oori gudiloni aaru raagi vigrahaalu assalu karagaledhata.",
+   "narration": "ఇంకా షాకింగ్ విషయం... ఎంత ఖర్చు పెట్టినా, ఆ ఆరు విగ్రహాలు కరగనే లేదట. ఎందుకు?",
+   "narration_roman": "Inkaa shocking vishayam... entha kharchu pettinaa, aa aaru vigrahaalu karagane ledhata. Endhuku?",
    "chapter": 0,
    "search": "Temple Gandikota 172133",
    "visual_type": "ai_image",
