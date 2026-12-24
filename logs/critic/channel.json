@@ -1,7 +1,46 @@
 {
- "at": "20261220-0659",
- "week_ending": "2026-12-20",
- "videos": [],
- "gaps": [],
- "note": "no long video has 30+ views yet: channel targets can't be judged; render targets only"
+ "at": "20261224-1758",
+ "week_ending": "2026-12-24",
+ "videos": [
+  {
+   "video": "Vv2Vh7ycSKE",
+   "title": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery Telugu",
+   "thumb_ctr": 1.16,
+   "averageViewPercentage": 35.24,
+   "subs_per_1k": 16.13,
+   "likes_per_1k": 48.39,
+   "ret30": 0.72
+  }
+ ],
+ "gaps": [
+  {
+   "target": "C1",
+   "severity": "high",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: thumbnail CTR % 1.16 < 5.0",
+   "evidence": {
+    "video": "Vv2Vh7ycSKE",
+    "biggest_drops(at_ratio)": [
+     0.02,
+     0.06
+    ]
+   },
+   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C3",
+   "severity": "high",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: average % viewed 35.24 < 40.0",
+   "evidence": {
+    "video": "Vv2Vh7ycSKE",
+    "biggest_drops(at_ratio)": [
+     0.02,
+     0.06
+    ]
+   },
+   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  }
+ ],
+ "note": ""
 }
