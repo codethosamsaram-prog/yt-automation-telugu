@@ -73,13 +73,26 @@
   ],
   "comment": "ఈ కథలో మిమ్మల్ని ఎక్కువగా ఆశ్చర్యపరిచిన నిజం ఏది? 👇 కామెంట్‌లో చెప్పండి. తర్వాత ఏ రహస్యం గురించి వీడియో చేయాలి?",
   "score": 87.0,
-  "wrong_pictures": [],
-  "checked": "2026-12-25T01:14+05:30",
-  "status": "unchecked",
-  "problems": [
-   "this story is already public (youtu.be/JntTY5mRFyU): a second copy would compete with it"
+  "wrong_pictures": [
+   {
+    "file": "final_video.mp4",
+    "sec": 57.6,
+    "line": "checklist scene, narration \"Ikkada muppai naalugu guhalu unnaayi, moodu mathaalavi okechota!\"",
+    "kind": "unrelated",
+    "why": "The narration mentions 34 caves across three religions ('moodu mathaalavi'), but the on-screen checklist only lists 12 Buddhist and 17 Hindu caves (totaling 29), missing the Jain caves and contradicti"
+   }
   ],
+  "checked": "2026-12-25T01:28+05:30",
+  "status": "scheduled",
+  "problems": [],
   "looks": 1,
-  "mailed": true
+  "mailed": true,
+  "publish_at": "2026-12-25T18:00:00+05:30",
+  "shorts_at": [
+   "2026-12-25T19:30:00+05:30",
+   "2026-12-25T21:00:00+05:30",
+   "2026-12-26T13:00:00+05:30",
+   "2026-12-26T16:00:00+05:30"
+  ]
  }
 }
