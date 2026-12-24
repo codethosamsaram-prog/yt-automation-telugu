@@ -56,6 +56,12 @@ are written down at 24 h, 48 h and 7 days; at 11:30 IST `research/LESSONS.md` is
 follow the **Sure** lines, use **Hint** lines only to choose between two equal ideas, repeat what works in about 4 videos of 5 and try
 one new thing on purpose in the 5th (say which in the commit message). Hard rules here always win over a lesson.
 
+**DAILY STUDY (owner 2026-12-25: "daily learn from the youtube video by fetching its transcript, also search if any new trending repos will be
+useful"; `ytauto/study.py`, inside learn.yml).** Every day at 11:30 IST Gemini watches 2 strong videos of similar Telugu channels, and young GitHub
+projects are looked through: `research/DAILY_FINDS.md`. **Read the newest 3 days before writing a script or improving the editing** and try ONE
+technique that fits (say which in the commit message). Take the technique only: never their sentences, story, pictures or voice. A project
+there is a suggestion: never install, download or run it without the owner's yes. LESSONS.md (our own viewers) wins over it.
+
 **6-HOUR MAIL (owner 2026-12-24: "send report what changes made likes and subscribers every 6 hours by mail"; `ytauto/report.py`, runs inside
 promote.yml):** 03, 09, 15, 21 IST. Commit subjects appear in it, so write them in plain words.
 **Every mail to the owner is in English only** (owner, same day): `notify.name(title)` for a video's name; `notify.send` drops any Telugu left.

@@ -7,7 +7,7 @@ permissions: { contents: write }
 jobs:
   learn:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     env:
       YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
       YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
@@ -22,10 +22,15 @@ jobs:
       - name: Lessons
         if: ${{ !cancelled() }}
         run: python -m ytauto.learn digest
+      - name: Study two videos of other channels and look for useful new free projects (owner 2026-12-25)
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GH_TOKEN: "${{ github.token }}" }
+        run: timeout 900 python -m ytauto.study
       - name: Save
         if: ${{ !cancelled() }}
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
-          for f in data/analytics.json data/results.json research/LESSONS.md logs/critic; do git add "$f" 2>/dev/null || true; done
+          for f in data/analytics.json data/results.json research/LESSONS.md data/study.json research/DAILY_FINDS.md logs/critic; do git add "$f" 2>/dev/null || true; done
           git diff --cached --quiet && exit 0
           git commit -qm "chore(learn): lessons $(TZ=Asia/Kolkata date +%F) [skip ci]" && bash tools/push_retry.sh

@@ -109,6 +109,12 @@ def main() -> int:
     from pipeline import archive as _ar
     if [_ar.wrong_place({"title": t, "provider": "artic"}, "Kailasa temple Ellora staircase") for t in ("Park at Versailles: Staircase", "Rock-Hewn Temple, Ellora")] != [True, False]:
         bad.append("a museum picture of another place can stand for an Indian one")
+    from ytauto import study as _st
+    vs = [{"id": i, "channel": c, "seconds": 600, "views": n} for i, c, n in (("a", "X", 100), ("b", "X", 900), ("c", "X", 100), ("d", "Y", 10), ("e", "Y", 30))]
+    if [v["id"] for v in _st.best(vs + [{"id": "s", "channel": "X", "seconds": 50, "views": 9999}], {"e"})] != ["b", "d"]:
+        bad.append("study.best picks a Short, a seen video or two of one channel")
+    if _st._line("see <b>this</b> https://x.y/z `rm`") != "see this rm":
+        bad.append("study keeps links or HTML from outside text")
     from ytauto import growth as _g
     it = lambda n, v, p, t: {"id": n, "status": {"privacyStatus": p}, "snippet": {"title": t, "resourceId": {"videoId": v}}}  # noqa: E731
     if _g.old_copies([it("1", "a", "private", "X? | A"), it("2", "b", "public", "X? | A"), it("3", "c", "private", "Y? | A"),

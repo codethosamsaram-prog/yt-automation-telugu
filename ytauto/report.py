@@ -98,7 +98,8 @@ def why(rows: list[dict]) -> list[str]:
     return sorted(out, key=lambda s: "Sure" not in s)
 
 
-def write(old: dict | None, new: dict, vids: list[dict], rows: list[dict], seen: list[str], later: list[str]) -> tuple[str, str]:
+def write(old: dict | None, new: dict, vids: list[dict], rows: list[dict], seen: list[str], later: list[str],
+          finds: list[str] | None = None) -> tuple[str, str]:
     """(subject, html)"""
     from .notify import name
     names = {v["id"]: (name(v["title"]), v["short"]) for v in vids}
@@ -128,6 +129,8 @@ def write(old: dict | None, new: dict, vids: list[dict], rows: list[dict], seen:
     body += "<h3>What we changed that viewers could see</h3>" + (ul(map(e, seen)) if seen else "<p>Nothing new was public.</p>")
     if later:
         body += "<h3>Changes for the next videos</h3>" + ul(map(e, later)) + "<p style='color:#666;font-size:13px'>These cannot have brought likes yet.</p>"
+    if finds:
+        body += "<h3>Learned from other channels and new free tools</h3>" + ul(map(e, finds)) + "<p style='color:#666;font-size:13px'>Tools are only suggestions: nothing is installed without your yes.</p>"
     w = why(rows)
     body += "<h3>What seems to bring likes and subscribers</h3>" + (ul(w[:8]) if w else "<p>No clear difference yet: too few videos.</p>")
     if w:
@@ -143,13 +146,13 @@ def main() -> int:
     if not (dry or "--now" in sys.argv or due(state, now)):
         print("[report] not due yet")
         return 0
-    from . import learn, notify, promote, uploader
+    from . import learn, notify, promote, study, uploader
     stats, vids = promote.channel(uploader.service())
     f = settings.ROOT / "data" / "analytics.json"
     ana = {v["video"]: v for v in (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get("videos", [])}
     old, new = state[-1] if state else None, snapshot(stats, vids, ana, now)
     since = datetime.fromisoformat(old["at"]) if old else now - timedelta(hours=24)
-    subject, body = write(old, new, vids, learn.rows(vids), *changes(since, now, vids))
+    subject, body = write(old, new, vids, learn.rows(vids), *changes(since, now, vids), study.for_mail(since))
     if dry:
         subject, body = notify.english(subject), notify.english(body)
         print(subject, re.sub(r"<(?:/p|/li|/h\d|br)>", "\n", body), sep="\n")
