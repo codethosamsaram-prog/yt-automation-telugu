@@ -33,5 +33,14 @@ PROOF RULES, label legends as legends, and drop a topic when strong sources are 
 7. Ahobilam: nine Narasimha shrines in the Nallamala forest
 8. Srisailam: Jyotirlinga and Shakti Peetha in one place
 9. Undavalli caves: a four-storey rock-cut temple and its giant reclining Vishnu
-9. Alampur Jogulamba: the goddess and the Navabrahma temples (the dam and the shifted temples are already told in sangameswaram.json)
-10. Mahanandi: the spring that keeps the same level
+10. Alampur Jogulamba: the goddess and the Navabrahma temples (the dam and the shifted temples are already told in sangameswaram.json)
+11. Mahanandi: the spring that keeps the same level
+
+### Brief: Chaya Someswara (pages opened 2026-12-24; write it when the queue is under 11)
+
+- **Hero:** Manohar Goud Seshagani, a physics lecturer from Suryapet, said in 2010 that he had cracked the shadow and showed it with a working model of the temple (The Hindu, 3 June 2010: web.archive.org/web/20100606175441/http://www.hindu.com/2010/06/03/stories/2010060350300200.htm). "Claimed", not "proved": no journal paper found.
+- **Explanation (strong):** nalgonda.telangana.gov.in/tourist-place/chaya-someshwaralayam: it looks like one pillar's shadow but is not; it is the joined shadow of four pillars in front of the sanctum. Second view: sculptor-archaeologist E. Sivanagireddy, two pillars plus the walls beside the Surya shrine (quoted from The Hindu on a Google Group; find the original article first).
+- **Do not say:** "scientists cannot explain it", "C. V. Raman effect" (blog only), "built by the Ikshvakus" (the tourism page contradicts itself).
+- **Disputed:** date (mid 11th century in Dhaky and Meister's Encyclopaedia of Indian Temple Architecture; 12th century in The Hindu) and the third shrine (Surya in Dhaky and Meister, Brahma on the district page).
+- **More story:** Udayasamudram tank beside it; locals say water rises in the sanctum when the tank is full (label as belief); Pachala Someswara temple 1.2 km away, "in a shambles" in 2009 (The Hindu, 28 April 2009); its museum holds lingas from drowned Yelleswaram.
+- **Photos:** Commons files "11th 12th century Chaya Someshwara Temple, Panagal Telangana India - N.jpg" and "Chayasomeshwara Temple 01.jpg" (the shadow itself). Look at each before use.
