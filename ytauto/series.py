@@ -40,7 +40,7 @@ def _all(call, **kw) -> list[dict]:
 
 def _add(yt, pid: str, vid: str) -> int:
     """One Short into the playlist. YouTube answers 409 when a playlist it just changed is changed again at once."""
-    for wait in (2, 6, 0):
+    for wait in (3, 10, 20, 0):
         try:
             yt.playlistItems().insert(part="snippet", body={"snippet": {
                 "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
@@ -48,8 +48,11 @@ def _add(yt, pid: str, vid: str) -> int:
             return 1
         except Exception as exc:  # noqa: BLE001 - the next hourly run sees what is missing
             err = str(exc)[:160]
-            if vid in {i["contentDetails"]["videoId"] for i in _all(yt.playlistItems, part="contentDetails", playlistId=pid)}:
-                return 1   # it did go in
+            try:
+                if vid in {i["contentDetails"]["videoId"] for i in _all(yt.playlistItems, part="contentDetails", playlistId=pid)}:
+                    return 1   # it did go in
+            except Exception:  # noqa: BLE001 - a playlist made a second ago answers 404
+                pass
             time.sleep(wait)
     print(f"[series] {vid} not added: {err}")
     return 0
@@ -75,6 +78,7 @@ def sync(yt, vids: list[dict], dry: bool = False) -> int:
                 "status": {"privacyStatus": "public"}}).execute()
             n += 1
             print(f"[series] made: {name(full)}")
+            time.sleep(5)
         for s in todo[:max(0, WRITES - n)]:
             n += _add(yt, p["id"], s["id"])
     print(f"[series] {n} changes")
