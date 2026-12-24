@@ -15,13 +15,6 @@
    "pct": 0,
    "ready": false
   },
-  "boards/queue/barbarika.json": {
-   "board_id": "barbarika",
-   "done": 9,
-   "total": 9,
-   "pct": 100,
-   "ready": true
-  },
   "boards/queue/betaal-heads.json": {
    "board_id": "betaal-heads",
    "done": 0,
@@ -96,6 +89,13 @@
    "board_id": "matsya6000",
    "done": 7,
    "total": 7,
+   "pct": 100,
+   "ready": true
+  },
+  "boards/2026-12-24.json": {
+   "board_id": "barbarika",
+   "done": 9,
+   "total": 9,
    "pct": 100,
    "ready": true
   }
