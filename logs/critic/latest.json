@@ -1,10 +1,10 @@
 {
- "board": "chandrayaan3",
- "topic": "Chandrayaan-3: the plan for failure, the hop and the lander that still answers",
- "at": "20261223-1141",
- "run": "51309342334",
- "commit": "95363ff29826b52dfad2b61409b569cef6ff5ad5",
- "score": 88.0,
+ "board": "kailasa",
+ "topic": "Kailasa temple, Ellora Cave 16: a whole temple carved top-down from one rock",
+ "at": "20261224-1400",
+ "run": "51585305846",
+ "commit": "d96c24916e7b29f952ae02b01b82e5b53857df03",
+ "score": 59.0,
  "metrics": {
   "T1": {
    "pass": true,
@@ -12,12 +12,12 @@
   },
   "T2": {
    "pass": true,
-   "seconds": 689
+   "seconds": 687
   },
   "T3": {
-   "pass": true,
-   "median_shot_s": 2.77,
-   "long_share": 0.038
+   "pass": false,
+   "median_shot_s": 2.37,
+   "long_share": 0.021
   },
   "T4": {
    "pass": true,
@@ -26,22 +26,22 @@
   "T5": {
    "pass": true,
    "beat0_clip": true,
-   "proof_at_s": 11.0,
-   "first_chapter_s": 49.4
+   "proof_at_s": 8.5,
+   "first_chapter_s": 37.0
   },
   "T6": {
    "pass": true,
    "rendered": 8,
-   "planned": 125
+   "planned": 130
   },
   "T13": {
    "pass": true,
-   "real_videos": 14,
+   "real_videos": 10,
    "target": 10
   },
   "T7": {
    "pass": false,
-   "real_share": 0.088
+   "real_share": 0.29
   },
   "T8": {
    "pass": true,
@@ -50,18 +50,18 @@
   },
   "T9": {
    "pass": false,
-   "label_share": 0.208,
-   "back_to_back": 1
+   "label_share": 0.207,
+   "back_to_back": 0
   },
   "T10": {
-   "pass": true,
+   "pass": false,
    "chapters": 7,
-   "longest_s": 130
+   "longest_s": 189
   },
   "T11": {
-   "pass": true,
+   "pass": false,
    "polish": 8.0,
-   "bad_frames": 1
+   "bad_frames": 2
   },
   "T12": {
    "pass": false,
@@ -72,54 +72,107 @@
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 43: AI-generated looking figures in Indian dhotis holding a white mineral crystal under palm trees look slightly surreal and painterly.",
+   "gap": "beat 67: Unrelated drone shot of a coastal sandbar instead of an architectural or historical subject related to the narration about royal elephants.",
    "evidence": {
-    "frame": 5,
-    "beat": 43
+    "frame": 7,
+    "beat": 67
    },
-   "next_step": "Refine prompt for more photorealistic lighting and realistic traditional Indian attire.",
+   "next_step": "Replace the video clip/image prompt with an authentic historical sculpture or stone carving of royal elephants at Ellora.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 124: Unrelated drone shot of a coastal road/sandbar used again instead of copper plates or historical artifacts.",
+   "evidence": {
+    "frame": 13,
+    "beat": 124
+   },
+   "next_step": "Replace with a close-up historical graphic or authentic photo of ancient copper plate inscriptions.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T3",
+   "severity": "high",
+   "gap": "median shot 2.4 s, 2% of shots over 5.5 s",
+   "evidence": {
+    "longest(shot_s, beat)": [
+     [
+      6.5,
+      28
+     ],
+     [
+      6.5,
+      5
+     ],
+     [
+      6.2,
+      57
+     ],
+     [
+      6.0,
+      113
+     ],
+     [
+      5.7,
+      6
+     ]
+    ]
+   },
+   "next_step": "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
+   "where": "CLAUDE.md shots rule, ytauto/writer.py, ytauto/motion_engine.py"
   },
   {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 4.0/10: Too many focal points: lander model, moon crater, multiple English/Telugu text elements, and two inset photos create visual clutter.; The Telugu text ('రష్యా FAIL! మనం ఎలా దిగాం?') is on a red background block that feels cluttered and lacks immediate punch at 160px size.; English text dominates ('CHANDRAYAAN 3', '19 MINUTES OF TERROR') instead of targeting the native Telugu audience with local script.",
+   "gap": "thumbnail 4.0/10: Too much text clutter (4 different text blocks plus photo captions); Telugu text ('ALIENS కట్టారా?') is awkwardly mixed with English and too small to read at 160px; Cluttered composition with too many elements competing for attention (alien, UFO, multiple inset photos)",
    "evidence": [
-    "Too many focal points: lander model, moon crater, multiple English/Telugu text elements, and two inset photos create visual clutter.",
-    "The Telugu text ('రష్యా FAIL! మనం ఎలా దిగాం?') is on a red background block that feels cluttered and lacks immediate punch at 160px size.",
-    "English text dominates ('CHANDRAYAAN 3', '19 MINUTES OF TERROR') instead of targeting the native Telugu audience with local script.",
-    "Lacks a strong single emotional anchor or 'eerie mystery' hook."
+    "Too much text clutter (4 different text blocks plus photo captions)",
+    "Telugu text ('ALIENS కట్టారా?') is awkwardly mixed with English and too small to read at 160px",
+    "Cluttered composition with too many elements competing for attention (alien, UFO, multiple inset photos)"
    ],
-   "next_step": "Remove the inset photos and extra English text boxes. Keep only the bold Telugu text 'రష్యా కూలిపోయింది... మనం ఎలా దిగాం?' in large, clean yellow font directly on the dark background for high contrast. Feature just one dramatic, high-contrast image (like the crashed Russian lander or a mysterious shadow on the moon) alongside the Chandrayaan lander to drive curiosity.",
+   "next_step": "Remove the inset photos and English text. Use a bold, 2-line native Telugu hook like 'ఈ గుడిని మనుషులే చెక్కారా?' in high contrast yellow/white on the left, and keep only one strong eerie element (like the alien or UFO) over the Kailasa temple background.",
    "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
   },
   {
    "target": "T7",
    "severity": "medium",
-   "gap": "real photos 9% of shots (target 30-55%)",
+   "gap": "real photos 29% of shots (target 30-55%)",
    "evidence": {
     "pass": false,
-    "real_share": 0.088
+    "real_share": 0.29
    },
    "next_step": "writer: pick more/fewer archive shots",
    "where": "CLAUDE.md, research/build_*_board.py"
   },
   {
-   "target": "T9",
-   "severity": "low",
-   "gap": "labels on 21% of story beats, 1 back-to-back",
+   "target": "T10",
+   "severity": "medium",
+   "gap": "7 chapters, longest 3.2 min",
    "evidence": {
     "pass": false,
-    "label_share": 0.208,
-    "back_to_back": 1
+    "chapters": 7,
+    "longest_s": 189
+   },
+   "next_step": "writer: 5-7 chapters, each under 3 min, each opening on a mini-question",
+   "where": "CLAUDE.md"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 21% of story beats, 0 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.207,
+    "back_to_back": 0
    },
    "next_step": "writer: labels on 1 beat in 3, never two in a row",
    "where": "CLAUDE.md, ytauto/writer.py"
   }
  ],
  "next_steps": [
-  "Refine prompt for more photorealistic lighting and realistic traditional Indian attire.",
-  "Remove the inset photos and extra English text boxes. Keep only the bold Telugu text 'రష్యా కూలిపోయింది... మనం ఎలా దిగాం?' in large, clean yellow font directly on the dark background for high contrast. Feature just one dramatic, high-contrast image (like the crashed Russian lander or a mysterious shadow on the moon) alongside the Chandrayaan lander to drive curiosity.",
-  "writer: pick more/fewer archive shots"
+  "Replace the video clip/image prompt with an authentic historical sculpture or stone carving of royal elephants at Ellora.",
+  "Replace with a close-up historical graphic or authentic photo of ancient copper plate inscriptions.",
+  "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes"
  ]
 }
