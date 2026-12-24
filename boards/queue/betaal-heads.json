@@ -567,7 +567,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Durga Slaying the Buffalo Demon sculpture",
+     "search": "File:11th 12th century Durga Mahisasuramardini, Alampur, Telangana.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -646,8 +650,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Indian painting cremation ground night",
-     "motion": "zoom_in"
+     "search": "File:Vikram & Vampire (1870, p 206).jpg#8",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -724,10 +732,6 @@
       "details": "the magazine's painted cover glowing, a tiled roof, a sleeping dog",
       "avoid": "modern devices, English text, readable logos"
      },
-     "motion": "zoom_in"
-    },
-    {
-     "search": "Chandamama magazine Telugu",
      "motion": "zoom_in"
     }
    ]
@@ -829,6 +833,14 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Vikram & Vampire (1870, p 080).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -928,10 +940,6 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "birch bark manuscript Kashmir",
-     "motion": "zoom_in"
     }
    ]
   },
@@ -959,8 +967,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Kathasaritsagara manuscript",
-     "motion": "zoom_in"
+     "search": "File:King Putraka in the Palace of the Beautiful Patali, From a Kathasaritsagara LACMA M.78.9.7 (1 of 2).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -999,10 +1011,6 @@
    "visual": "Panchatantra manuscript painting",
    "shots": [
     {
-     "search": "Panchatantra manuscript painting",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "an old palm-leaf manuscript bundle untied on a cloth, painted animal and king figures in the margins",
       "moment": "an ancient bestseller",
@@ -1015,6 +1023,14 @@
       "details": "brass lamp, cloth wrappers, a wooden cover board",
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:18th century Panchatantra manuscript page, the talkative turtle.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1092,10 +1108,6 @@
    "visual": "Godavari river ghat",
    "shots": [
     {
-     "search": "Godavari river ghat",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "the wide Godavari river at sunrise below an ancient Deccan city with stone ghats and temple towers",
       "moment": "an old Andhra capital on the river",
@@ -1121,10 +1133,6 @@
    "visual": "Jaipur painting Rajput court",
    "shots": [
     {
-     "search": "Jaipur painting Rajput court",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "an 18th-century Rajput court scholar copying a manuscript under a carved marble arch, a king listening",
       "moment": "the first translation",
@@ -1138,6 +1146,14 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Jai Singh II Monument Statue Circle Jaipur.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1407,8 +1423,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "banyan tree night",
-     "motion": "zoom_in"
+     "search": "File:An old Banyan tree near Kummaripalem 02.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1461,8 +1481,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Indian painting cremation ground",
-     "motion": "zoom_in"
+     "search": "File:Vikram & Vampire (1870, p 075).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1509,6 +1533,14 @@
       "details": "the rope snapping, ash flying up from the ground",
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:Vikram & Vampire (1870, p 080).jpg#12",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1570,6 +1602,14 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Vikram & Vampire (1870, p 178).jpg#5",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1620,6 +1660,14 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Vikram & Vampire (1870, p 155).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1727,10 +1775,6 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Gauri goddess sculpture",
-     "motion": "zoom_in"
     }
    ]
   },
@@ -1783,8 +1827,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Indian pilgrims bathing ghat",
-     "motion": "zoom_in"
+     "search": "File:Bathing Ghat, Benares 28586u.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1932,10 +1980,6 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Indian village wedding painting",
-     "motion": "zoom_in"
     }
    ]
   },
@@ -2061,10 +2105,6 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Durga temple stone ancient",
-     "motion": "zoom_in"
     }
    ]
   },
@@ -2127,10 +2167,6 @@
    "visual": "Durga Slaying the Buffalo Demon Mahishasura",
    "shots": [
     {
-     "search": "Durga Slaying the Buffalo Demon Mahishasura",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "a towering eighteen-armed black-stone Durga idol trampling the buffalo demon, lit by oil lamps",
       "moment": "the goddess in the dark",
@@ -2143,6 +2179,14 @@
       "details": "garlands, a bronze bell on a chain, incense smoke",
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An 18th century bronze sculpture of Mahishasurmardini. The cosmic feminine energy is seen destroying the demon Mahisha, who has taken the form of a bull, housed in Government Museum and Art Gallery Chandigarh.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2371,8 +2415,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Durga goddess bronze sculpture",
-     "motion": "zoom_in"
+     "search": "File:700 CE Kalinga style Mahishasuramardini, Someshwara Temple, Mukhalingam, Andhra Pradesh.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2384,10 +2432,6 @@
    "visual_type": "ai_image",
    "visual": "Ardhanarishvara Shiva Parvati sculpture",
    "shots": [
-    {
-     "search": "Ardhanarishvara Shiva Parvati sculpture",
-     "motion": "zoom_in"
-    },
     {
      "still": {
       "subject": "a carved stone Ardhanarishvara figure, half Shiva half Parvati, in a temple niche lit by one lamp",
@@ -2402,6 +2446,14 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Ardhanari Shiva Vinadhara.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -3056,10 +3108,6 @@
      "motion": "zoom_in",
      "label": "TWIST",
      "label_te": "ట్విస్ట్"
-    },
-    {
-     "search": "Persian manuscript Tutinama",
-     "motion": "zoom_in"
     }
    ],
    "seed_beat": 90
@@ -3086,6 +3134,14 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Vikram & Vampire (1870, p 120).jpg#30",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 91
@@ -3163,6 +3219,14 @@
       "details": "ink blots, a pith helmet on a chair",
       "avoid": "readable text, real faces, portraits"
      },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:Vikram & Vampire (1870, p 098).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -3251,10 +3315,6 @@
    "visual": "Tutinama manuscript painting",
    "shots": [
     {
-     "search": "Tutinama manuscript painting",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "a Mughal-style miniature painting page of a parrot telling stories to a lady, gold borders",
       "moment": "the Tales of a Parrot",
@@ -3268,6 +3328,14 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:A Young Woman Visited by the Sultan’s Viziers, Cleveland-Tuti-nama, ca. 1570 The David Collection, Copenhagen.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 98
@@ -3352,6 +3420,14 @@
       "avoid": "readable text, real faces, portraits"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Goethe (Stieler 1828).jpg#8",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 101
@@ -3416,10 +3492,6 @@
    "visual_type": "ai_image",
    "visual": "The Transposed Heads Thomas Mann book",
    "shots": [
-    {
-     "search": "The Transposed Heads Thomas Mann book",
-     "motion": "zoom_in"
-    },
     {
      "still": {
       "subject": "a 1940s hardback book with a plain cloth cover lying on a desk beside a brass lamp",
@@ -3538,8 +3610,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Indian folk theatre Yakshagana",
-     "motion": "zoom_in"
+     "search": "File:\"Yakshagana\".jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 108
@@ -3567,6 +3643,14 @@
      },
      "motion": "zoom_in",
      "label": "HAYAVADANA"
+    },
+    {
+     "search": "File:Girish-Karnad.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 109
@@ -4090,6 +4174,14 @@
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Vikram & Vampire (1870, p 283.jpg#40",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 129
