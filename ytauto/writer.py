@@ -515,6 +515,13 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
         board["warnings"].append(f"{real}/{len(all_shots)} shots are real photos; aim for 40-50% real, rest AI scenes")
     if not any(b["callout"] for b in board["beats"]):
         board["warnings"].append("no callout cards: add 'callout' to the key stat/hook beats")
+    nums = lambda t: [float(n) for n in re.findall(r"\d+(?:\.\d+)?", t.replace(",", ""))]   # noqa: E731
+    for i, b in enumerate(board["beats"]):   # Kailasa 2026-12-24: "84 x 47 m" badge beside an "~82 m, ~46 m" checklist
+        card = ((b.get("scene") or {}).get("checklist") or {})
+        big, items = nums(b.get("callout") or ""), [n for it in card.get("items", []) for n in nums(it["text"])]
+        if big and items and not set(big) & {*items, sum(items)}:
+            board["warnings"].append(f"beat {i}: the callout {b['callout']!r} and its checklist show different numbers "
+                                     "on one screen; use the figures of the claim's source in both, and in the narration")
     for k, sp in enumerate(board.get("shorts") or []):
         first = board["beats"][sp["from"]]["narration"]
         n = sum(len(b["narration"].split()) for b in board["beats"][sp["from"]:sp["to"] + 1])

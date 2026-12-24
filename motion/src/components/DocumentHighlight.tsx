@@ -20,13 +20,16 @@ export const DocumentHighlight: React.FC<{ doc: D; duration: number }> = ({ doc,
   const tx = active ? (0.5 - (active.x + active.w / 2)) * W * 0.55 : 0;
   const ty = active ? (0.5 - (active.y + active.h / 2)) * H * 0.55 : 0;
   const lean = active ? interpolate(t - active.at, [0, 0.8], [0, 1], { easing: expoOut, extrapolateRight: "clamp" }) : 0;
-  const zoom = 1 + 0.06 * interpolate(frame, [0, duration], [0, 1], { easing: expoOut }) + 0.22 * lean;
+  // a Short: the card already fills ~84 % of the phone's width, so leaning in cut the ends of every line
+  // (Kailasa Short 1, 2026-12-24). There it only drifts and moves up/down to the marked line.
+  const tall = height > width;
+  const zoom = 1 + (tall ? 0.03 : 0.06) * interpolate(frame, [0, duration], [0, 1], { easing: expoOut }) + (tall ? 0 : 0.22 * lean);
 
   const head = spring({ frame: frame - 6, fps, config: POP });
 
   return (
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
-      <div style={{ transform: `translate(${tx * lean}px, ${ty * lean}px) scale(${zoom}) rotate(-1.5deg)`, position: "relative" }}>
+      <div style={{ transform: `translate(${tall ? 0 : tx * lean}px, ${ty * lean}px) scale(${zoom}) rotate(-1.5deg)`, position: "relative" }}>
         <div style={{ width: W, height: H, background: C.paper, boxShadow: "0 40px 80px rgba(0,0,0,0.6), 0 8px 18px rgba(0,0,0,0.45)",
           position: "relative", overflow: "hidden" }}>
           <Img src={staticFile(doc.src)} style={{ width: "100%", height: "100%", objectFit: "contain", filter: "contrast(1.05)" }} />
