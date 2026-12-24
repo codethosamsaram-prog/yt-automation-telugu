@@ -382,7 +382,7 @@
    "quote": "Carved out of a single log of Sycamore wood, this 'Double Statue' is one of the most photographed exhibits at the Salar Jung Museum. ... Sculpted in the 19th century by an unknown French artist"
   },
   {
-   "claim": "The musical clock, a 19th-century British clock bought by Salar Jung III from Cooke and Kelvey of England: every hour a figure comes out to strike a gong as many times as the hour, and crowds gather to watch.",
+   "claim": "The musical clock, a 19th-century British clock bought by Salar Jung III from Cooke and Kelvey (a firm founded in Calcutta in 1858; the dial itself reads \"Cooke & Kelvey, Calcutta\", though the museum site says \"of England\"): every hour a figure comes out to strike a gong as many times as the hour, and crowds gather to watch.",
    "beats": [
     4,
     7,
@@ -401,7 +401,8 @@
     "https://incredibleindia.gov.in/en/telangana/hyderabad/salar-jung-museum",
     "https://www.business-standard.com/article/current-affairs/salar-jung-museum-how-one-man-s-art-collection-became-a-national-treasure-119012000161_1.html",
     "https://www.timeout.com/india/news/hyderabads-ultimate-treasure-chest-turns-75-a-relook-at-salar-jung-museum-061526",
-    "https://artsandculture.google.com/story/BgVxLZ85CUb4Jw"
+    "https://artsandculture.google.com/story/BgVxLZ85CUb4Jw",
+    "https://en.wikipedia.org/wiki/Cooke_and_Kelvey"
    ],
    "quote": "The most unique item is the musical clock that Salar Jung III purchased from Cook and Kelvey of England. Every hour, a figure emerges from the upper deck of the clock to strike a gong corresponding to the hour"
   },
@@ -648,10 +649,6 @@
    "visual": "Veiled Rebecca",
    "shots": [
     {
-     "search": "Veiled Rebecca",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "extreme close-up of a carved marble veil over a young woman's face, folds as fine as silk",
       "moment": "the illusion of transparency",
@@ -665,6 +662,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "pan_right"
+    },
+    {
+     "search": "File:Giovanni battista benzoni, rebecca velata, xix secolo 03.jpg#2",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -716,8 +721,12 @@
      "label": "48,000+"
     },
     {
-     "search": "Salar Jung Museum gallery",
-     "motion": "pan_left"
+     "search": "File:Hyderabad, salarjung museum, sala francese 01.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -754,7 +763,11 @@
      "clip_from": "still"
     },
     {
-     "search": "Salar Jung Museum musical clock",
+     "search": "File:Cooke & kelvey co., orologio musicale, inghilterra, xix secolo 02.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -818,10 +831,6 @@
    "visual": "Veiled Rebecca marble",
    "shots": [
     {
-     "search": "Veiled Rebecca marble",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "a giant ornate gilded clock face in a dark hall, a tiny closed door above it",
       "moment": "the hour approaching",
@@ -835,6 +844,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_out"
+    },
+    {
+     "search": "File:The Veiled Rebecca 02.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -864,8 +881,12 @@
      "label_te": "మొఘల్ కత్తులు"
     },
     {
-     "search": "Salar Jung Museum jade dagger",
-     "motion": "pan_right"
+     "search": "File:Salar Jung Museum - Hand Guns & Knives.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -920,10 +941,6 @@
    "visual": "Salar Jung Museum building",
    "shots": [
     {
-     "search": "Salar Jung Museum building",
-     "motion": "zoom_out"
-    },
-    {
      "still": {
       "subject": "a grand semicircular museum building on a river bank at dusk, lights glowing in its windows",
       "moment": "the famous claim",
@@ -937,6 +954,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Salarjung Museum.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -992,8 +1017,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Founders Gallery Salar Jung Museum",
-     "motion": "pan_left"
+     "search": "File:Jade Screen - portraits of Salar Jung I, II and III.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1005,10 +1034,6 @@
    "visual_type": "ai_image",
    "visual": "Salar Jung I",
    "shots": [
-    {
-     "search": "Salar Jung I",
-     "motion": "zoom_in"
-    },
     {
      "still": {
       "subject": "a 13-year-old boy in a brocade sherwani and turban receiving a title scroll in a durbar hall, seen from behind",
@@ -1023,6 +1048,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Portrait of Mir Turab Ali Khan - Salar Jung - I in Chiraan Fort.jpg#18",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1085,8 +1118,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Salar Jung Museum porcelain",
-     "motion": "pan_right"
+     "search": "File:Flower Vase - Sevres Porcelain - France - 18th century.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1210,10 +1247,6 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Wedgwood Salar Jung Museum",
-     "motion": "zoom_out"
     }
    ]
   },
@@ -1276,10 +1309,6 @@
    "visual": "Salar Jung II",
    "shots": [
     {
-     "search": "Salar Jung II",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "a young prime minister in a black sherwani taking an oath before the court, seen from behind",
       "moment": "a new prime minister",
@@ -1293,6 +1322,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Portrait of Mir Laiq Ali - Salar Jung - II in Chiraan Fort.jpg#18",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1428,7 +1465,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Salar Jung Museum toys",
+     "search": "File:SalarjungIIIa.jpg#2",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -1457,8 +1498,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Chowmahalla Palace durbar hall",
-     "motion": "pan_right"
+     "search": "File:SalarjungIIIb.jpg#2",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1543,10 +1588,6 @@
    "visual_type": "ai_image",
    "visual": "Dewan Deodi Hyderabad",
    "shots": [
-    {
-     "search": "Dewan Deodi Hyderabad",
-     "motion": "zoom_in"
-    },
     {
      "still": {
       "subject": "the gateway and courtyard of a grand 1930s Hyderabad palace, arches and balconies glowing at dusk",
@@ -1647,8 +1688,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Salar Jung III Egypt",
-     "motion": "pan_left"
+     "search": "File:Sj4.jpg#2",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1713,10 +1758,6 @@
    "visual": "Salar Jung Museum collection",
    "shots": [
     {
-     "search": "Salar Jung Museum collection",
-     "motion": "zoom_out"
-    },
-    {
      "still": {
       "subject": "a time-lapse feel: a palace hall filling with more and more cabinets and statues, the light changing",
       "moment": "forty years of collecting",
@@ -1730,6 +1771,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Hyderabad, salarjung museum, sala dell'arte giapponese 01.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1793,8 +1842,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Veiled Rebecca Salar Jung Museum",
-     "motion": "zoom_in"
+     "search": "File:Salar-Jung-Museum-hyderabad 250.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1857,10 +1910,6 @@
    "visual": "Veiled Rebecca statue",
    "shots": [
     {
-     "search": "Veiled Rebecca statue",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "a life-size white marble statue of a young bride standing on a dark pedestal, her face and head covered by a thin veil that looks transparent, carved folds of drapery, in a dark museum gallery, her bowed head and lowered eyes beneath the veil",
       "moment": "modesty frozen in stone",
@@ -1873,6 +1922,14 @@
       "details": "her left hand open at her side, fine folds",
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
+     "motion": "pan_left"
+    },
+    {
+     "search": "File:The Veiled Rebecca 01.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ]
@@ -1972,10 +2029,6 @@
    "visual": "Veiled Rebecca close up",
    "shots": [
     {
-     "search": "Veiled Rebecca close up",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "macro of carved marble drapery folds that look like soft silk",
       "moment": "stone that looks soft",
@@ -1989,6 +2042,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "pan_right"
+    },
+    {
+     "search": "File:The Veiled Rebecca 02.jpg#18",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2076,8 +2137,12 @@
    "visual": "Veiled Rebecca",
    "shots": [
     {
-     "search": "Veiled Rebecca",
-     "motion": "zoom_out"
+     "search": "File:Veiled marble statue at Salar Jung Museum Hyderabad India.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2212,10 +2277,6 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Dewan Deodi Veiled Rebecca",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2228,8 +2289,12 @@
    "visual": "Veiled Rebecca gallery Salar Jung Museum",
    "shots": [
     {
-     "search": "Veiled Rebecca gallery Salar Jung Museum",
-     "motion": "zoom_in"
+     "search": "File:Hyderabad, salarjung museum, sala della scultura europea.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2267,10 +2332,6 @@
    "visual": "Mephistopheles and Margaretta Salar Jung",
    "shots": [
     {
-     "search": "Mephistopheles and Margaretta Salar Jung",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "a carved wooden figure of a gaunt man in a hooded cloak and heeled boots with a sly smile, on a dark pedestal, a mirror behind",
       "moment": "the devil's agent",
@@ -2284,6 +2345,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Scuola francese, mefistofele e margaretta, dal faust, 1890 ca. 02.jpg#5",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2319,6 +2388,14 @@
       "sound": "a soft creak, a low string note"
      },
      "clip_from": "still"
+    },
+    {
+     "search": "File:Various Sculptures in Salar Jung Museum, Hyderabad 14.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2330,10 +2407,6 @@
    "visual_type": "ai_image",
    "visual": "Double Statue Salar Jung Museum",
    "shots": [
-    {
-     "search": "Double Statue Salar Jung Museum",
-     "motion": "zoom_in"
-    },
     {
      "still": {
       "subject": "a single sycamore log beside a sketch of two back-to-back figures, a carver's tools",
@@ -2350,6 +2423,14 @@
      "motion": "zoom_in",
      "label": "ONE LOG",
      "label_te": "ఒకే దుంగ"
+    },
+    {
+     "search": "File:Scuola francese, mefistofele e margaretta, dal faust, 1890 ca. 01.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2433,10 +2514,6 @@
    "visual": "Salar Jung Museum clock room",
    "shots": [
     {
-     "search": "Salar Jung Museum clock room",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "a dark clock hall with dozens of antique clocks ticking on the walls",
       "moment": "a daily show",
@@ -2450,6 +2527,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "pan_left"
+    },
+    {
+     "search": "File:Cooke & kelvey co., orologio musicale, inghilterra, xix secolo 01.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2487,8 +2572,12 @@
    "visual": "Salar Jung Museum musical clock crowd",
    "shots": [
     {
-     "search": "Salar Jung Museum musical clock crowd",
-     "motion": "zoom_out"
+     "search": "File:Hyderabad, salarjung museum, auditorium.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2579,7 +2668,11 @@
      "label_te": "ఠంగ్!"
     },
     {
-     "search": "Salar Jung musical clock figure",
+     "search": "File:Cooke & kelvey co., orologio musicale, inghilterra, xix secolo 02.jpg#22",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2681,14 +2774,18 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Salar Jung Museum clock dial",
+     "search": "File:Cooke & kelvey co., orologio musicale, inghilterra, xix secolo 02.jpg#45",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
   },
   {
-   "narration": "దీన్ని సాలార్ జంగ్ త్రీ ఇంగ్లాండ్‌లోని కుక్ అండ్ కెల్వీ నుంచి కొన్నాడు.",
-   "narration_roman": "Dheenni Saalar Jung three England loni Cooke and Kelvey nunchi konnaadu.",
+   "narration": "దీన్ని సాలార్ జంగ్ త్రీ కుక్ అండ్ కెల్వీ నుంచి కొన్నాడు. డయల్ మీద కలకత్తా అని కూడా ఉంది!",
+   "narration_roman": "Dheenni Saalar Jung three Cooke and Kelvey nunchi konnaadu. Dial meedha Calcutta ani kooda undhi!",
    "chapter": 3,
    "search": "Salar Jung Museum Hyderabad",
    "visual_type": "ai_image",
@@ -2720,10 +2817,6 @@
    "visual": "Salar Jung Museum musical clock",
    "shots": [
     {
-     "search": "Salar Jung Museum musical clock",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "gilded ormolu decoration on a clock case: winged cherubs, acanthus leaves, floral wreaths",
       "moment": "gold on the case",
@@ -2737,6 +2830,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "pan_left"
+    },
+    {
+     "search": "File:Cooke & kelvey co., orologio musicale, inghilterra, xix secolo 01.jpg#18",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2789,8 +2890,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Salar Jung Museum clock gallery",
-     "motion": "zoom_out"
+     "search": "File:Svizzera, orologio con ballerina, xx secolo.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -3000,10 +3105,6 @@
    "visual": "Salar Jung Museum jade gallery",
    "shots": [
     {
-     "search": "Salar Jung Museum jade gallery",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "pale green and white jade cups, mirror backs and plates glowing in a dark showcase",
       "moment": "the jade room",
@@ -3017,6 +3118,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "pan_right"
+    },
+    {
+     "search": "File:Archer's thumb ring of Shah Jahan in Jade -17th Century.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 82
@@ -3073,8 +3182,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "jade hilted dagger Mughal",
-     "motion": "zoom_out"
+     "search": "File:Dagger of Salar Jung with jade hilt - Early 20th Century.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 84
@@ -3101,6 +3214,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Hunting Knife of Mughal Emperor Jehangir - 17th Century.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 85
@@ -3164,6 +3285,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Rihal Quran Stand in Jade 13th century.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 87
@@ -3229,10 +3358,6 @@
    "visual": "Salar Jung Museum manuscripts",
    "shots": [
     {
-     "search": "Salar Jung Museum manuscripts",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "a dim manuscript room: illuminated Persian and Arabic books open under glass, gold borders shining",
       "moment": "the book treasures",
@@ -3246,6 +3371,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "pan_right"
+    },
+    {
+     "search": "File:Hyderabad, salarjung museum, manoscritti persiani 03.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 90
@@ -3362,10 +3495,6 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Diwan of Hafiz manuscript",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 94
@@ -3405,8 +3534,12 @@
    "visual": "Ivory chair Tipu Sultan Salar Jung Museum",
    "shots": [
     {
-     "search": "Ivory chair Tipu Sultan Salar Jung Museum",
-     "motion": "zoom_in"
+     "search": "File:Sedie in avorio, regalate da luigi xvi di francia al sultano tipu, xviii secolo, 00.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 96
@@ -3461,6 +3594,14 @@
      "motion": "zoom_in",
      "label": "TIGER HEAD",
      "label_te": "పులి తల"
+    },
+    {
+     "search": "File:Sedie in avorio, regalate da luigi xvi di francia al sultano tipu, xviii secolo, 03 leoncino.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 98
@@ -3513,6 +3654,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Sedie in avorio, regalate da luigi xvi di francia al sultano tipu, xviii secolo, 04.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 100
@@ -3578,10 +3727,6 @@
    "visual": "Salar Jung Museum ivory",
    "shots": [
     {
-     "search": "Salar Jung Museum ivory",
-     "motion": "zoom_out"
-    },
-    {
      "still": {
       "subject": "a magnifying glass over an old French inventory ledger, a sketch of a chair, question marks in pencil",
       "moment": "the proof is missing",
@@ -3594,6 +3739,14 @@
       "details": "yellowed paper, ink, lamp light",
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:Salar Jung Museum 136.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -3847,8 +4000,12 @@
    "visual": "Inauguration of the Salar Jung Museum by Prime Minister Jawaharlal Nehru",
    "shots": [
     {
-     "search": "Inauguration of the Salar Jung Museum by Prime Minister Jawaharlal Nehru",
-     "motion": "zoom_in"
+     "search": "File:Inaugration of the Salar Jung Museum by Prime Minister Jawaharlal Nehru, c. 1951.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 114
@@ -3911,10 +4068,6 @@
    "visual": "Salar Jung Museum",
    "shots": [
     {
-     "search": "Salar Jung Museum",
-     "motion": "zoom_out"
-    },
-    {
      "still": {
       "subject": "a museum board meeting room with a long table, files and a portrait wall, empty chairs",
       "moment": "a national institution",
@@ -3928,6 +4081,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Salar Jung Museum, Hyderabad, India.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 117
@@ -3956,7 +4117,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Musi river Salar Jung Museum",
+     "search": "File:Musi river and Salar jung Museum.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ],
@@ -3971,7 +4136,11 @@
    "visual": "Salar Jung Museum front view",
    "shots": [
     {
-     "search": "Salar Jung Museum front view",
+     "search": "File:Salar Jung Museum, the building and complex in Hyderabad 08.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -4071,7 +4240,11 @@
      "label": "40 GALLERIES"
     },
     {
-     "search": "Salar Jung Museum gallery hall",
+     "search": "File:Hyderabad, salarjung museum, sala dell'asia.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ],
@@ -4112,10 +4285,6 @@
    "visual": "Salar Jung Museum",
    "shots": [
     {
-     "search": "Salar Jung Museum",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "the veiled marble bride and a giant gilded clock in one dark hall, light from above",
       "moment": "the answer",
@@ -4129,6 +4298,14 @@
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Portrait of Mir Yousuf Ali Khan - Salar Jung - III in Chiraan Fort.jpg#18",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 124
@@ -4142,8 +4319,12 @@
    "visual": "Veiled Rebecca",
    "shots": [
     {
-     "search": "Veiled Rebecca",
-     "motion": "zoom_in"
+     "search": "File:Salar-Jung-Museum-hyderabad 251.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 125
@@ -4169,6 +4350,14 @@
       "details": "lit showcases on both sides, a long shadow",
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:Nawab Mir Yusuf Ali Khan Statue.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -4344,6 +4533,14 @@
      },
      "clip_from": "still",
      "hero": true
+    },
+    {
+     "search": "File:Salar Jung Museum Hyderabad, India 93.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 132
@@ -4357,8 +4554,12 @@
    "visual": "Salar Jung Museum musical clock",
    "shots": [
     {
-     "search": "Salar Jung Museum musical clock",
-     "motion": "zoom_in"
+     "search": "File:Cooke & kelvey co., orologio musicale, inghilterra, xix secolo 01.jpg#30",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 133

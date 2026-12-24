@@ -444,6 +444,8 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   architecture style and region; `avoid` lists shot-specific mistakes. The writer expands them (ytauto/prompts.py) and
   refuses short prompts. Real photo shot: `{"search": "...", "pick": N, "motion": ...}` with no label.
   Best: name the exact Commons file you looked at, `"search": "File:Name.jpg", "pick": 1` (no search server, never swapped).
+  Upright or square photos work this way too (statues, portraits): shown whole over a blurred copy, or `"File:Name.jpg#12"`
+  = a wide close-up cut starting 12% down. One photo may give several different close-ups. Look at each cut first.
   A vague search without a pick ("gold crown jewels India museum") can show the wrong place: do not write those.
   **One small movement per clip (2026-12-23):** t0, t1 and t2 stay in ONE scene with the same objects; move only light,
   dust, mist, cloth, a hand or a slow camera. Never ask for time-lapse, building, collapsing, transforming, appearing or

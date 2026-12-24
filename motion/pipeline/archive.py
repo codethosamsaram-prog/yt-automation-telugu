@@ -90,9 +90,15 @@ def exact(query: str) -> bool:
     return query.lower().startswith("file:")
 
 
+def crop_top(query: str) -> int | None:
+    """"File:Name.jpg#12" = a wide close-up cut from the photo, starting 12% down. "#" can never be in a Commons title."""
+    m = re.search(r"#(\d{1,2})$", query) if exact(query) else None
+    return int(m[1]) if m else None
+
+
 def wikimedia(query: str, n: int) -> list[dict]:
     import time
-    find = {"titles": query, "redirects": 1} if exact(query) else {
+    find = {"titles": query.split("#")[0], "redirects": 1} if exact(query) else {
         "generator": "search", "gsrnamespace": 6, "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": 30}
     # Commons answers HTTP 200 + {"error": {"code": "cirrussearch-too-busy-error"}} under load (3 of 4 searches on
     # 2026-12-20). That used to read as "no photos": picks vanished and renders died. Retry, then FAIL the source
@@ -251,6 +257,38 @@ def _fits(w: int, h: int) -> bool:
     return w >= MIN_W and h >= MIN_H and 1.05 <= w / h <= 2.4  # landscape, no panoramas, big enough for 1080p
 
 
+def _frame(im: Image.Image, c: dict) -> Image.Image | None:
+    """An exact photo that is upright or square, made wide: a close-up cut ("#12"), or the whole photo over a blurred,
+    darkened copy of itself. The Veiled Rebecca is only on Commons as upright photos (2026-12-24). None = too small."""
+    im = im.convert("RGB")
+    w, h = im.size
+    if c.get("crop") is not None:
+        ch = round(w * 9 / 16)
+        if ch > h:
+            return None
+        top = min(round(h * c["crop"] / 100), h - ch)
+        return im.crop((0, top, w, top + ch))
+    if w / h >= 1.05:
+        return im
+    from PIL import ImageEnhance, ImageFilter
+    bw, bh = 1920, 1080
+    ch = round(w * 9 / 16)
+    back = im.crop((0, (h - ch) // 2, w, (h - ch) // 2 + ch)).resize((bw // 8, bh // 8), Image.LANCZOS)
+    back = ImageEnhance.Brightness(back.filter(ImageFilter.GaussianBlur(7))).enhance(0.45).resize((bw, bh), Image.BICUBIC)
+    fh = 1000                                        # a margin, so the slow push-in never cuts the head off
+    front = im.resize((round(w * fh / h), fh), Image.LANCZOS)
+    back.paste(front, ((bw - front.width) // 2, (bh - fh) // 2))
+    return back
+
+
+def _usable(c: dict) -> bool:
+    """Big enough for 1080p in the shape it will be shown in."""
+    w, h = c["w"], c["h"]
+    if not c.get("exact") or (c.get("crop") is None and w / max(1, h) >= 1.05):
+        return _fits(w, h)
+    return w >= MIN_W if c.get("crop") is not None else h >= 1000 and w >= 500
+
+
 def _rel(p: Path) -> str:
     return str(p.relative_to(ROOT)).replace("\\", "/")
 
@@ -261,6 +299,10 @@ def _download_full(c: dict, dst: Path) -> bool:
         im.load()
     except Exception:  # noqa: BLE001
         return False
+    if c.get("exact"):
+        im = _frame(im, c)
+        if im is None:
+            return False
     w, h = im.size
     if not _fits(w, h):
         return False
@@ -277,6 +319,10 @@ def _download_preview(c: dict, dst: Path) -> dict | None:
         im.load()
     except Exception:  # noqa: BLE001
         return None
+    if c.get("exact"):
+        im = _frame(im, c)
+        if im is None:
+            return None
     if im.width / max(1, im.height) < 1.0:  # a portrait can't fill a landscape frame
         return None
     im = im.convert("RGB")
@@ -293,7 +339,8 @@ def key(c: dict) -> str:
 def _same(c: dict) -> str:
     """The photo itself, whatever search or source found it (2026-12-18 Ramappa: one Commons photo came back under two
     searches and showed twice)."""
-    return "src:" + (c.get("source_url") or c.get("title") or key(c)).strip().lower()
+    return "src:" + (c.get("source_url") or c.get("title") or key(c)).strip().lower() \
+        + (f"#{c['crop']}" if c.get("crop") is not None else "")   # a close-up of a photo is its own shot
 
 
 NEAR = 4   # dHash bits that may differ: only true near-copies (8 matched two different flood scenes with the same layout)
@@ -373,10 +420,12 @@ def search(query: str, n: int = 8, sources: list[str] | None = None) -> list[dic
     for name in sources:
         for rank, c in enumerate(results[name] or []):
             c["rank"] = rank
+            if exact(query):
+                c["exact"], c["crop"] = True, crop_top(query)
     queue, seen = [], set()
     for c in sorted((c for name in sources for c in results[name] or []), key=lambda c: -score(c, query)):
         k = re.sub(r"\.(jpe?g|png|tiff?)$", "", c["title"].lower()).strip()  # same file mirrored on 2 sources
-        if k in seen or (c["w"] and not _fits(c["w"], c["h"])):  # size known from the API: skip before downloading
+        if k in seen or (c["w"] and not _usable(c)):  # size known from the API: skip before downloading
             continue
         seen.add(k)
         queue.append(c)
