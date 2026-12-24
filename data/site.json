@@ -1,6 +1,22 @@
 {
  "pages": [
   {
+   "id": "zrCWZR-gFb8",
+   "slug": "kailasa-temple-ellora-mystery-telugu",
+   "title": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery Telugu",
+   "published": "2026-12-24T16:11:00Z",
+   "seconds": 687,
+   "category": "",
+   "search": "",
+   "intro": [
+    "మహారాష్ట్రలోని ఎల్లోరా పదహారో గుహ, కైలాస దేవాలయం: ఒక కొండ మొత్తాన్ని పైనుంచి కిందికి తొలిచి చెక్కిన శివుడి గుడి. ఒక్క ఇటుక లేదు, ఒక్క రాయి పేర్చలేదు. రాష్ట్రకూట రాజుల కాలంలో, దాదాపు రెండు లక్షల టన్నుల రాయి తీసి చెక్కిన ఈ ఏకశిలా అద్భుతం వెనక అసలు కథ ఈ వీడియోలో.",
+    "రాణి మాణికావతి మొక్కు, శిల్పి కోకస కథ, మూడు కందకాల పద్ధతి, ఏనుగుల వేదిక, రావణుడు కైలాసాన్ని కుదిపే శిల్పం, తెల్లటి సున్నం పూత సిద్ధాంతం, బరోడా రాగి శాసనం, ఔరంగజేబు కథ వరకు పూర్తి వివరాలు."
+   ],
+   "english": "The Kailasa temple (Ellora Cave 16, Maharashtra) is the largest single monolithic rock excavation in the world: a Shiva temple carved top-down out of one basalt hill, generally attributed to the Rashtrakuta king Krishna I in the 8th century. We separate legend from record: the queen's vow and the architect Kokasa, the three-trench method, M. K. Dhavalikar's estimate of 250 workers over 5.5 years, the life-size elephants, the Ravana shaking Kailasa panel, the white-plaster theory, the Baroda copper plate of 812/813 CE that describes the astonished architect, and the popular story of the 1682 attempt to destroy it. UNESCO World Heritage Site since 1983.",
+   "chapters": [],
+   "sources": []
+  },
+  {
    "id": "1oVyFUIoeDE",
    "slug": "chandrayaan-3-untold-story",
    "title": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full Story Telugu",
@@ -450,6 +466,7 @@
   }
  ],
  "announced": [
+  "kailasa-temple-ellora-mystery-telugu",
   "chandrayaan-3-untold-story",
   "konark-sun-temples-magnet-mystery",
   "roopkund-skeleton-lake-dna-mystery"
