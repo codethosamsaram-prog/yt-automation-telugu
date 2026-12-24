@@ -295,6 +295,13 @@ def _evidence(photos: list[dict]) -> tuple[list[tuple[Path, str]], list[dict]]:
     return cards, credits
 
 
+def clean(design: dict) -> dict:
+    """The same design without the small print (chips, tag, photo cards) and with the bigger question: the swap candidate
+    that is really different. Konark's full design got 1.2% of 7,200 impressions (2026-12-24): most people see a
+    thumbnail about 170 px wide, where eight small items are noise and the ship, the actual hook, disappears."""
+    return {**design, "chips": [], "tag": "", "photos": [], "layout": "story"}
+
+
 def make(design: dict, work: Path, out: Path, labels: list[tuple[str, Path]] = (), scene_seed: int | None = None) -> list[dict]:
     """A board's `thumbnail_design` -> the approved thumbnail at `out`; returns the real photos' credits.
     labels = [(other question, other file)]: the 48 h swap candidates, same pictures with another question.
@@ -322,7 +329,7 @@ def make(design: dict, work: Path, out: Path, labels: list[tuple[str, Path]] = (
     return credits
 
 
-def samples(out: Path, boards: list[Path], seeds: list[int] = ()) -> None:
+def samples(out: Path, boards: list[Path], seeds: list[int] = (), only_clean: bool = False) -> None:
     """Try the thumbnails of real boards without rendering a video (cloud only)."""
     out.mkdir(parents=True, exist_ok=True)
     made = []
@@ -331,10 +338,11 @@ def samples(out: Path, boards: list[Path], seeds: list[int] = ()) -> None:
         if not board.get("thumbnail_design"):
             print(f"[v3] {b.name}: no thumbnail_design", flush=True)
             continue
+        design = clean(board["thumbnail_design"]) if only_clean else board["thumbnail_design"]
         for seed in seeds or [None]:                   # --seeds: the same design over several scenes, to pick from
             name = f"{b.stem}_s{seed}" if seed else b.stem
             try:
-                make(board["thumbnail_design"], out / "work" / name, out / f"{name}.jpg", scene_seed=seed)
+                make(design, out / "work" / name, out / f"{name}.jpg", scene_seed=seed)
                 made.append(f"{name}.jpg")
             except Exception as exc:  # noqa: BLE001
                 print(f"[v3] {name} FAILED: {exc}", flush=True)
@@ -351,8 +359,9 @@ def main() -> int:
     ap.add_argument("--boards", nargs="+", type=Path, required=True)
     ap.add_argument("--out", type=Path, default=Path("thumbs_v3"))
     ap.add_argument("--seeds", nargs="*", type=int, default=[])
+    ap.add_argument("--clean", action="store_true", help="without chips, tag and photo cards")
     a = ap.parse_args()
-    samples(a.out, a.boards, a.seeds)
+    samples(a.out, a.boards, a.seeds, a.clean)
     return 0
 
 

@@ -1,0 +1,43 @@
+{
+ "title": "Konark, ship version (thumbnail test 2026-12-24)",
+ "thumbnail_design": {
+  "subject": "photograph of an old wooden Indian sailing ship seen from the front three-quarter side, tilting hard to one side as if being pulled by a huge force, two masts, big torn cream sails full of wind, wet dark timber hull, ropes flying, bright electric-blue light on the edges of the hull and sails, warm lantern light on the deck, the whole ship from keel to mast tops inside the frame with empty space on every side, plain smooth black background with nothing else in it",
+  "scene": "real wide-angle photograph at dusk before a storm: the Konark Sun Temple in Odisha, a tall stepped pyramid of dark weathered stone with huge carved stone wheels at its base, standing large in the lower right of the frame on a sea shore, its top blazing with an intense bright electric-blue light, blue lightning reaching out from the temple top to the left over rough dark sea waves, white foam, clean open dark storm sky in the upper right, no ships, no people, low camera, deep focus",
+  "big": [
+   [
+    "KONARK",
+    "white"
+   ],
+   [
+    " TEMPLE",
+    "yellow"
+   ]
+  ],
+  "label": "ఓడల్ని లాగేసిందా?",
+  "tag": "ODISHA  |  13TH CENTURY",
+  "chips": [
+   [
+    "24",
+    "GIANT STONE WHEELS"
+   ],
+   [
+    "",
+    "MAGNET LEGEND"
+   ]
+  ],
+  "glow": [
+   90,
+   170,
+   255
+  ],
+  "photos": [
+   {
+    "search": "Konark Sun Temple",
+    "title_has": "Wheel engraved in the 13th century",
+    "caption": "REAL: STONE WHEEL"
+   }
+  ],
+  "layout": "story",
+  "scene_seed": 1701
+ }
+}

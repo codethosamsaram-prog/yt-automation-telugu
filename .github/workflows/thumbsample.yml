@@ -8,6 +8,7 @@ on:
       kind: { description: "v3, v2 or collage", default: "v3" }
       boards: { description: "v3: board files, space separated", default: "boards/queue/barbarika.json" }
       seeds: { description: "v3: scene seeds to try, space separated", default: "" }
+      clean: { description: "v3: true = without the small print", default: "false" }
       email: { description: "email the samples (true/false)", default: "true" }
 jobs:
   sample:
@@ -56,7 +57,7 @@ jobs:
       - run: |
           if [ "${{ inputs.kind }}" = "collage" ]; then python -m ytauto.thumb_collage samples --out thumbs_sample
           elif [ "${{ inputs.kind }}" = "v2" ]; then python -m ytauto.thumb_v2 samples --out thumbs_sample
-          else python -m ytauto.thumb_v3 samples --out thumbs_sample --boards $BOARDS --seeds $SEEDS; fi
+          else python -m ytauto.thumb_v3 samples --out thumbs_sample --boards $BOARDS --seeds $SEEDS ${{ inputs.clean == 'true' && '--clean' || '' }}; fi
       - uses: actions/cache/save@v4
         if: always()
         with:
