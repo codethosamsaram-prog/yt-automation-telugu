@@ -275,8 +275,8 @@ B("ఇంకా షాకింగ్ విషయం... ఆ ఊరి గుడ
       "the furnace roars but the figures stay whole", "sparks, a dark silhouette of the figures, clay moulds",
       "wide shot from the furnace side, 35 mm lens", label="6 IDOLS", label_te="ఆరు విగ్రహాలు")],
   reveal=True, tag=["idols_tease"], search=T_TEMPLE)
-B("ఈ కథ ఇప్పుడే ఎందుకు? రెండు వేల ఇరవై ఆరు, డిసెంబర్ ఇరవై ఏడున, ఆ కోట చుట్టూ ఒక రన్ ప్లాన్ చేశారు.",
-  "Ee katha ippude endhuku? Rendu vela iravai aaru, December iravai edune, aa kota chuttoo oka run plan chesaaru.",
+B("ఈ కథ ఇప్పుడే ఎందుకు? రెండు వేల ఇరవై ఆరు, డిసెంబర్ ఇరవై ఏడు. ఆ రోజు కోట చుట్టూ ఒక రన్ ప్లాన్ చేశారు.",
+  "Ee katha ippude endhuku? Rendu vela iravai aaru, December iravai edu. Aa roju kota chuttoo oka run plan chesaaru.",
   0, scene=DOC("Gandikota To Emerge As South India's Adventure Sports Hub", DC26, "GANDIKOTA RUN",
                ["The department would also organise the 'Gandikota Run-2026' on December 27 to promote the "
                 "region's heritage and fitness.",
@@ -584,8 +584,8 @@ B("ఇప్పుడు ఆ ముట్టడి ఎలా జరిగిం�
   "Ippudu aa muttadi elaa jarigindho, aayana raathala nunche chooddhaam.", 3, [
     S("archive", "an engraved page of an old travel book showing a hill fort", "the chapter title on the page",
       "a ribbon bookmark, foxing on the paper", "close-up, 50 mm lens")], search=T_FORT)
-B("కోటకి వెళ్ళే దారి ఒక్కటే. వెడల్పు ఇరవై, ఇరవై ఐదు అడుగులు.",
-  "Kotaki velle dhaari okkate. Vedalpu iravai, iravai aidhu adugulu.", 3, [
+B("గండికోటకి వెళ్ళే దారి ఒక్కటే. వెడల్పు ఇరవై, ఇరవై ఐదు అడుగులు.",
+  "Gandikotaki velle dhaari okkate. Vedalpu iravai, iravai aidhu adugulu.", 3, [
     S("road", "a narrow road cut into a rock wall climbing to a fort", "the only way up",
       "chisel marks on the rock, a low parapet, dust", "long lens down the road, 85 mm"),
     F("mountain road india", T_FORT)], tag="road", search=T_FORT)
@@ -639,18 +639,20 @@ B("లోపల ఉన్న రాజు గురించి, టావెర
       "the commander alone on the wall", "a sword at the hip, a banner flapping", "from behind, 50 mm lens",
       P="a 17th-century Telugu fort commander seen from behind: a white turban, a sword, a red sash")],
   tag="raja", search=T_FORT)
-B("విగ్రహారాధకుల్లో అత్యంత ధైర్యవంతులైన కమాండర్లలో ఒకడు, అని.",
-  "Vigrahaaraadhakullo athyantha dhairyavanthulaina commanderlalo okadu, ani.", 3, [
+B("అప్పటి కమాండర్లలో, అత్యంత ధైర్యవంతుల్లో ఒకడు, అని.",
+  "Appati commanderlalo, athyantha dhairyavanthullo okadu, ani.", 3, [
     S("gate", "the commander's silhouette against a smoky sky on top of the gate", "standing firm under fire",
       "smoke, a torn banner", "low-angle silhouette, 35 mm lens",
       P="a 17th-century Telugu fort commander in silhouette: turban, sword")], tag="raja", search=T_FORT)
 B("కానీ ఆ రాజు పేరు ఆయన రాయలేదు. జిల్లా సైట్ మాత్రం, తిమ్మ నాయర్ అని రాసింది.",
-  "Kaani aa raaju peru aayana raayaledhu. Jillaa site maathram, Thimma Naayar ani raasindhi.", 3, [
-    S("archive", "a blank space on an old page where a name should be, a quill resting beside it",
-      "the missing name", "an ink blot, an empty line", "macro shot, 85 mm lens", label="TIMMA NAYAR?")],
-  tag="timma", search=T_FORT)
-B("మరి మీర్ జుమ్లా ఏం చేశాడు? ఇక్కడే అసలు ట్విస్ట్.",
-  "Mari Meer Jumla em chesaadu? Ikkade asalu twist.", 3, [
+  "Kaani aa raaju peru aayana raayaledhu. Jillaa site maathram, Thimma Naayar ani raasindhi.", 3,
+  scene=DOC("Gandikota, District YSR Kadapa, Govt. of Andhra Pradesh", KDP, "TIMMA NAYAR",
+            ["Tavernier, a gem merchant, travelled to Gandikota to seek Mir Jumla\u2019s endorsement for the pearls "
+             "he intended to sell to the Sultan of Golconda, with Mir Jumla, then the wazir of the Sultan, having "
+             "recently conquered Gandikota from Timma Nayar."],
+            "having recently conquered Gandikota from Timma Nayar."), tag="timma", search=T_FORT)
+B("మీర్ జుమ్లా అప్పుడు ఏం చేశాడు? ఇక్కడే అసలు ట్విస్ట్.",
+  "Meer Jumla appudu em chesaadu? Ikkade asalu twist.", 3, [
     S("tent", "a general seen from behind pointing up at the heights above a fort", "the idea taking shape",
       "a map, a sword, gunners waiting", "from behind, 35 mm lens")], tag="franks", search=T_FORT)
 B("తన దగ్గర పనిచేసే యూరోపియన్ గన్నర్లని పిలిపించాడు. ఫ్రెంచ్, ఇంగ్లీష్, డచ్, ఇటాలియన్.",
@@ -755,7 +757,7 @@ B("అంటే ఒక చిన్న టౌన్ జనాభా అంతా
              "told that it had diamond mines, and he sent 12,000 men to work them, who in the space of a year only "
              "found those which he had in the five bags."],
             "he sent 12,000 men to work them, who in the space of a year only found those which he had in the "
-            "five bags."), tag="diggers", search=T_GORGE)
+            "five bags."), tag="diggers", search=T_GORGE, callout="12,000", sub="MEN, ONE YEAR, 5 BAGS")
 B("దాంతో తవ్వకం ఆపేసి, వాళ్ళందరినీ మళ్ళీ వ్యవసాయానికి పంపేశాడు.",
   "Dhaantho thavvakam aapesi, vaallandharinee malli vyavasaayaaniki pampesaadu.", 4, [
     S("plain", "labourers walking away from a dig towards green fields, carrying their baskets",
@@ -916,9 +918,11 @@ B("ఫోర్ట్ అండ్ గార్జ్ ప్రాజెక్�
   "Fort and Gorge projectki, debbhai edu point thombhai okka kotlu. March naatiki dhaadhaapu sagam pani aindhi.",
   5, scene=DOC("Ministry of Tourism: projects sanctioned in Andhra Pradesh (PIB, March 2026)", PIB,
                "FORT AND GORGE PROJECT",
-               ["Gandikota- Enriching the Fort and Gorge Experience 77.91 Ongoing (November 2024) (49.16% physical "
-                "progress)"],
-               "Gandikota- Enriching the Fort and Gorge Experience"), tag="project", search=T_FORT)
+               ["Gandikota- Enriching the Fort and Gorge Experience (November 2024)",
+                "77.91",
+                "Ongoing (49.16% physical progress)"],
+               "Gandikota- Enriching the Fort and Gorge Experience"), tag="project", search=T_FORT,
+  callout="₹77.91 CR", sub="FORT AND GORGE PROJECT")
 B("టెంట్ సిటీ, బోటింగ్, రోప్‌వే, గ్లాస్ వాక్‌వే ప్లాన్‌లో ఉన్నాయి.",
   "Tent city, boating, ropeway, glass walkway planlo unnaayi.", 5, [
     S("today", "an eco tent camp on the plateau near the gorge at dusk", "lamps coming on in the tents",
@@ -1067,7 +1071,7 @@ claims = [
     C("Claude Maille of Bourges, once the Dutch General's gardener at Batavia, became Mir Jumla's surgeon and then "
       "his gun-founder; he was to cast twenty cannon (ten of 48 and ten of 24 pounds) inside the fort, from copper "
       "and idols taken from temples.", ["maille", "foundry", "copper"], "fact", [TAV, KDP],
-      "proposed to Maille to cast twenty pieces"),
+      "twenty pieces \u2014 ten of 48 pounds, and ten others of 24 pounds"),
     C("Tavernier writes that the Gandikota temple had six copper idols (three seated, three about 10 feet high) "
       "that could not be melted however much was spent; the priests were accused of bewitching them; not one "
       "cannon was made and Maille left the work; he does not say what became of the six idols.",
@@ -1094,7 +1098,7 @@ claims = [
       "Gandikota- Enriching the Fort and Gorge Experience"),
     C("Planned under the project: a tent city, boating around the gorge, a ropeway and a glass-bottom walkway.",
       ["plans"], "fact", [DC25, PIB],
-      "A ropeway, a glass-bottom walkway, and a light-and-sound show are planned."),
+      "Dr Cherukuri said the project will also feature a ropeway, glass-bottom walkway and light-and-sound show."),
     C("A 'Gandikota Run-2026' around the fort and the Penna valley was set for 27 December 2026, and the first "
       "paramotor course at Gandikota for 6-31 January 2027 (NIMAS MoU, 27 Nov 2026).", ["run", "para"], "fact",
       [DC26, OT26, PIB],
@@ -1187,18 +1191,18 @@ def at(prefix):
 
 
 board["shorts"] = [
-    {"from": at("గోల్కొండ సైన్యానికి"), "to": at("ఎవరూ గెలవలేని కోట"),
+    {"from": at("మీర్ జుమ్లా అప్పుడు"), "to": at("ఎవరూ గెలవలేని కోట"),
      "title": "కొండ ఎక్కిన తుపాకులు! | Gandikota Siege 1652 Telugu",
      "comment": "మూడు నెలలు నిలిచిన కోట, ఆ గేటు పడకపోతే ఏమయ్యేది?"},
     {"from": at("సెప్టెంబర్ పదిన"), "to": at("దాంతో తవ్వకం"),
      "title": "12,000 మంది, ఐదు సంచులే! | Gandikota Diamonds Telugu",
      "comment": "ఏడాదంతా తవ్వి ఐదు సంచులు, మీరైతే ఏం చేసేవాళ్ళు?"},
-    {"from": at("ఇప్పుడు ఈ కథలో అసలు"), "to": at("ఎందుకు కరగలేదు?"),
+    {"from": at("గండికోట గుడిలో, ఆరు"), "to": at("ఎందుకు కరగలేదు?"),
      "title": "కరగని ఆరు విగ్రహాలు! | Gandikota Idols Mystery Telugu",
      "comment": "ఆ ఆరు రాగి విగ్రహాలు ఏమయ్యాయని మీకు అనిపిస్తోంది?"},
-    {"from": at("సరే, ఇంత పెద్ద కోటని"), "to": at("దాదాపు నాలుగు వందల"),
-     "title": "గండికోట కట్టింది ఎప్పుడు? | Gandikota Fort Mystery Telugu",
-     "comment": "మూడు తేదీల్లో మీరు దేన్ని నమ్ముతారు?"},
+    {"from": at("గండికోటకి వెళ్ళే దారి"), "to": at("అయినా సరే, మూడు నెలల"),
+     "title": "ఒకే దారి, ఒకే గేటు! | Gandikota Fort Secrets Telugu",
+     "comment": "రెండే తుపాకులతో మూడు నెలలు, ఇది ఎలా సాధ్యం అనిపిస్తోంది?"},
 ]
 
 out = Path(__file__).resolve().parents[1] / "boards" / "queue" / "gandikota.json"

@@ -26,7 +26,7 @@ PROOF RULES, label legends as legends, and drop a topic when strong sources are 
 
 1. ~~Sangameshwaram (Nandyal district): the temple that goes under the Srisailam reservoir and comes back~~ (boards/queue/sangameswaram.json, 2026-12-24)
 2. ~~Yaganti: does the Nandi really grow? (what ASI says; "yaganti temple mystery in telugu" is typed into YouTube, 2026-12-24)~~ (boards/queue/yaganti.json, 2026-12-24)
-3. Gandikota fort: the gorge, the granary, the fall of the fort
+3. ~~Gandikota fort: the gorge, the granary, the fall of the fort~~ (boards/queue/gandikota.json, 2026-12-24)
 4. Mopidevi: Subrahmanya worshipped as a serpent-shaped linga
 5. Kondaveedu fort: the Reddi kings' capital and its legends
 6. Ahobilam: nine Narasimha shrines in the Nallamala forest
