@@ -28,6 +28,23 @@ WANT = 4   # 4 Shorts per video (YouTube quota: 5 uploads/day incl. the long one
 # the next free 8 AM / 1 PM / 6 PM / 9 PM slots (owner 2026-12-23, web/api/publish.js)
 
 
+# A map or document draws itself in, so its first frame is almost empty: a Short that starts on one shows the next picture
+# for this long first (2026-12-24: about 44% swipe away at once; 9 queued Shorts start on a graphic)
+TEASE_S = 1.3
+
+
+def _tease(props: dict, idx: list[int], starts: list[int], a: float, b: float) -> float | None:
+    """Seconds into the Short where its first real picture starts, when the Short opens on a graphic; else None."""
+    sc, fps, T = props["scenes"], props["fps"], props["transitionFrames"]
+    if sc[idx[0]].get("type") in ("story", "photo", None):
+        return None
+    for n in idx[1:]:
+        at = (starts[n] + T) / fps + 0.1 - a
+        if sc[n].get("type") in ("story", "photo") and TEASE_S < at < b - a - TEASE_S:
+            return round(at, 2)
+    return None
+
+
 def _auto(board: dict) -> list[dict]:
     """Extra Shorts when the board names fewer than WANT: the build-up to each reveal beat (6 beats ending on it),
     not overlapping the board's own Shorts or each other."""
@@ -71,7 +88,8 @@ def ranges(board: dict, props: dict) -> list[dict]:
                     if sc[n].get("beat") != sc[m].get("beat")]
             b = max((e for e in ends if a + 15 <= e <= a + MAX_S), default=a + MAX_S)
         if b - a >= 15:
-            out.append({"n": k + 1, "start": round(a, 2), "end": round(b, 2), "title": sp["title"]})
+            out.append({"n": k + 1, "start": round(a, 2), "end": round(b, 2), "title": sp["title"],
+                        "tease": _tease(props, idx, starts, a, b)})
     return out
 
 
@@ -184,9 +202,12 @@ def cut(final: Path, r: dict, out: Path, work: Path, props: dict | None = None, 
     sound = ["-af", f"afade=t=in:st=0:d=0.05,afade=t=out:st={dur - 0.3:.2f}:d=0.3", "-c:v", "libx264", "-preset", "medium",
              "-crf", "20", "-r", "30", "-c:a", "aac", "-b:a", "160k"]
     if tall:
+        tease = r.get("tease")
+        extra = ["-ss", f"{tease:.2f}", "-t", f"{TEASE_S}", "-i", str(tall)] if tease else []
+        pic = f"[2:v]setpts=PTS-STARTPTS[t];[0:v][t]overlay=eof_action=pass,{text}" if tease else f"[0:v]{text}"
         subprocess.run([settings.binary("ffmpeg"), "-loglevel", "error", "-y", "-i", str(tall), "-ss", f"{r['start']:.2f}",
-                        "-t", f"{dur:.2f}", "-i", str(final), "-filter_complex",
-                        f"[0:v]{text},fade=t=out:st={dur - 0.3:.2f}:d=0.3,format=yuv420p[v]",
+                        "-t", f"{dur:.2f}", "-i", str(final), *extra, "-filter_complex",
+                        f"{pic},fade=t=out:st={dur - 0.3:.2f}:d=0.3,format=yuv420p[v]",
                         "-map", "[v]", "-map", "1:a", "-t", f"{dur:.2f}", *sound, str(out)], check=True)
         return out
     vf = ("[0:v]split[a][b];"
