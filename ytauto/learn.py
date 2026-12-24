@@ -116,28 +116,36 @@ def lessons(rows: list[dict], key: str = "views48") -> list[dict]:
     return sorted(out, key=lambda x: (not x["sure"], -abs(x["ratio"] - 1)))
 
 
-def digest() -> int:
-    from . import promote, runlog, uploader
-    vids = {v["id"]: v for v in promote.channel(uploader.service())[1]}
-    snap(list(vids.values()))
+def rows(videos: list[dict]) -> list[dict]:
+    """Every public video: what it was made of and how it did."""
+    from . import runlog
+    vids = {v["id"]: v for v in videos}
     res, boards, hist = _load(RESULTS, {}), _boards(), runlog.history()
     ana = {v["video"]: v for v in _load(settings.ROOT / "data" / "analytics.json", {}).get("videos", [])}
-    chan = _load(settings.ROOT / "logs" / "critic" / "channel.json", {})
-    rows = []
+    out = []
     for vid, r in res.items():
         if vid not in vids or not vids[vid]["public"]:
             continue
         a, m = ana.get(vid, {}), r["marks"]
-        rows.append({"id": vid, "title": _head(r["title"]), "short": r["short"], "features": features(r, boards, hist),
-                     "views48": (m.get("48h") or {}).get("views"), "views": vids[vid]["views"], "ctr": a.get("thumb_ctr"),
-                     "watched": a.get("averageViewPercentage"), "subs": a.get("subscribersGained"),
-                     "likes": int(vids[vid].get("likes") or a.get("likes") or 0)})
+        out.append({"id": vid, "title": _head(r["title"]), "short": r["short"], "features": features(r, boards, hist),
+                    "views48": (m.get("48h") or {}).get("views"), "views": vids[vid]["views"], "ctr": a.get("thumb_ctr"),
+                    "watched": a.get("averageViewPercentage"), "subs": a.get("subscribersGained"),
+                    "likes": int(vids[vid].get("likes") or a.get("likes") or 0)})
+    return out
+
+
+def digest() -> int:
+    from . import promote, uploader
+    videos = promote.channel(uploader.service())[1]
+    snap(videos)
+    done = rows(videos)
+    chan = _load(settings.ROOT / "logs" / "critic" / "channel.json", {})
     out = ["# Lessons from our own videos", "",
            f"Written by `ytauto/learn.py` every day at 11:30 IST; last {datetime.now(settings.TZ):%d %b %Y, %H:%M}. Do not edit by hand.",
            "**Sure** = enough videos on both sides: follow it. **Hint** = few videos: use it only to choose between two equal ideas.",
            "About 1 video in 5 may try something new on purpose. Hard rules in CLAUDE.md always win; never pick a topic because a Short was liked.", ""]
     for kind, short in (("Full videos", False), ("Shorts", True)):
-        part = [r for r in rows if r["short"] == short]
+        part = [r for r in done if r["short"] == short]
         judged = [r for r in part if r["views48"] is not None]
         out += [f"## {kind} ({len(part)} public, {len(judged)} old enough to compare at 48 hours)", ""]
         got = lessons(judged)

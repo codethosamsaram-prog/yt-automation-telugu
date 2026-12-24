@@ -106,6 +106,15 @@ def main() -> int:
     R = {f"{h}{k}": {"marks": {"48h": {"views": v}}} for h, v in (("18:00", 100), ("19:30", 300)) for k in range(6)}
     if [learn.next_hour(S(3, "18:00"), {}), learn.next_hour({**S(6, "18:00"), **S(3, "19:30")}, R)] != [(18, 0), (19, 30)]:
         bad.append("learn.next_hour no longer picks the better publish hour")
+    from datetime import datetime as _dt
+    from ytauto import report, settings as _st
+    at = lambda h, m=0, d=24: _dt(2026, 12, d, h, m, tzinfo=_st.TZ)  # noqa: E731
+    one = [{"at": at(9, 5).isoformat()}]
+    if [report.due([], at(1)), report.due(one, at(14, 50)), report.due(one, at(15, 10)), report.due([{"at": at(21, 5, 23).isoformat()}], at(2, 0))] != [True, False, True, False]:
+        bad.append("the 6-hour mail is sent at the wrong times")
+    snap = lambda **v: {"videos": {k: {"views": x, "likes": y, "subs": z} for k, (x, y, z) in v.items()}}  # noqa: E731
+    if [(m["likes"], m["subs"], m["new"]) for m in report.moved(snap(a=(100, 4, None)), snap(a=(150, 6, 2), b=(30, 1, None)))] != [(2, 2, False), (1, 0, True)]:
+        bad.append("the 6-hour mail counts gains wrongly")
     lib = {f"t{k}": {"title": "x", "roles": ["base", "mystery", "tension"], "for": ["sacred"]} for k in range(20)}
     seen: list[dict] = []
     for k in range(5):

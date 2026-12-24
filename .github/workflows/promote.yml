@@ -29,6 +29,10 @@ jobs:
       - name: Newly public videos (question comment, short mail)
         if: ${{ !cancelled() }}
         run: python -m ytauto.autopublish after
+      - name: The 6-hour mail about likes and subscribers (03, 09, 15, 21 IST)
+        if: ${{ !cancelled() }}
+        env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
+        run: python -m ytauto.report
       - name: New comments
         if: ${{ !cancelled() }}
         run: python -m ytauto.promote comments
@@ -43,5 +47,5 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
-          for f in data/promote.json data/promote_days.json data/promote_seen.json data/site.json data/facebook.json data/autopublish.json data/results.json; do git add "$f" 2>/dev/null || true; done
-          git commit -qm "chore(promote): $(TZ=Asia/Kolkata date +'%F %H:%M') [skip ci]" && git pull -q --rebase && git push -q || true
+          for f in data/promote.json data/promote_days.json data/promote_seen.json data/site.json data/facebook.json data/autopublish.json data/results.json data/report_state.json; do git add "$f" 2>/dev/null || true; done
+          git commit -qm "chore(promote): $(TZ=Asia/Kolkata date +'%F %H:%M') [skip ci]" && bash tools/push_retry.sh || true

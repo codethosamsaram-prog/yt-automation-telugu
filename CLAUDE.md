@@ -56,6 +56,9 @@ are written down at 24 h, 48 h and 7 days; at 11:30 IST `research/LESSONS.md` is
 follow the **Sure** lines, use **Hint** lines only to choose between two equal ideas, repeat what works in about 4 videos of 5 and try
 one new thing on purpose in the 5th (say which in the commit message). Hard rules here always win over a lesson.
 
+**6-HOUR MAIL (owner 2026-12-24: "send report what changes made likes and subscribers every 6 hours by mail"; `ytauto/report.py`, runs inside
+promote.yml):** 03, 09, 15, 21 IST. Commit subjects appear in it, so write them in plain words.
+
 **MUSIC (owner 2026-12-24: "use different music every time").** `ytauto/music.py` gives every video three tracks from
 `assets/music/library.json`, none heard in the last 5 videos, and credits them. Leave the board's `music` field out.
 
