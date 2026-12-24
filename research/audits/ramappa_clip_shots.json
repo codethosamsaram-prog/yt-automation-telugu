@@ -1,0 +1,240 @@
+{
+ "0": {
+  "still": {
+   "subject": "a pale porous temple brick dropped into a copper vessel of water, refusing to sink",
+   "moment": "the brick bobbing back up to the surface after the splash, water drops in the air",
+   "people": "no people visible",
+   "setting": "a dim stone courtyard of an ancient Telangana temple, a big copper water vessel on the floor",
+   "weather": "still air indoors",
+   "light": "a single shaft of daylight from the open side of the mandapa, deep shadows, dust in the beam",
+   "camera": "low close-up at water level, 50 mm lens, the brick in the centre of frame",
+   "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+   "details": "tiny air pores on the brick, ripples spreading, a dark stone temple wall blurred behind",
+   "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+  },
+  "motion": "zoom_in",
+  "label": "FLOATING BRICK",
+  "clip": {
+   "t0": "a pale brick falls from the top of the frame into the copper vessel with a splash.",
+   "t1": "it dips under for a moment, then rises back up to the surface.",
+   "t2": "it floats calmly, turning slowly as the ripples spread to the edges.",
+   "camera": "static low close-up, slight push in",
+   "physics": "real water physics: splash, ripples, the brick floats high on the surface like a sponge",
+   "sound": "a splash, then an eerie low drone"
+  },
+  "hero": true
+ },
+ "4": {
+  "still": {
+   "subject": "the Ramappa temple standing firm while the ground cracks around it in an earthquake",
+   "moment": "dust rising from cracks in the earth, the temple unmoved",
+   "people": "no people visible",
+   "setting": "the Ramappa (Rudreshwara) Temple at Palampet, Telangana: a 13th-century Kakatiya-style Shiva temple of reddish-brown sandstone on a raised star-shaped platform, a stepped pyramidal brick vimana (tower) above the sanctum, a pillared mandapa with a sloping stone eave, black basalt bracket figures under the eave, green lawns and an outer compound, low wooded hills behind",
+   "weather": "dark storm clouds, wind, dust",
+   "light": "harsh dramatic side light, high contrast",
+   "camera": "wide shot, 28 mm lens",
+   "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+   "details": "cracks in the lawn, dust clouds, falling leaves",
+   "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+  },
+  "motion": "zoom_in",
+  "clip": {
+   "t0": "the ground in front of the temple starts to shake; dust rises.",
+   "t1": "a crack runs across the earth toward the temple platform.",
+   "t2": "the dust settles and the temple stands perfectly whole.",
+   "camera": "handheld shake, then steady",
+   "physics": "the ground and dust move; the temple itself stays solid and unbroken",
+   "sound": "a deep rumble, then silence"
+  }
+ },
+ "29": {
+  "still": {
+   "subject": "hundreds of 13th-century workers building a temple: hauling stone, carving, carrying sand",
+   "moment": "a busy wide panorama of the construction",
+   "people": "13th-century Telugu stonemasons and labourers: lean bare-chested men in knee-length off-white dhotis and cloth turbans, iron chisels, wooden mallets, women carrying head-baskets of sand in plain cotton sarees",
+   "setting": "a 13th-century temple construction site on the Deccan plateau: a deep rectangular foundation pit, earthen ramps, baskets of sand, stacked sandstone blocks, wooden scaffolds and a timber crane",
+   "weather": "hot dry haze, pale sky",
+   "light": "warm late-afternoon sunlight, crisp long shadows",
+   "camera": "wide high-angle shot, 24 mm lens",
+   "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+   "details": "ropes, wooden rollers, bullocks dragging stone blocks, scaffolds",
+   "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+  },
+  "motion": "zoom_in",
+  "label": "40 YEARS?",
+  "clip": {
+   "t0": "bullocks drag a huge stone block on wooden rollers toward the site.",
+   "t1": "workers pull ropes; a timber crane lifts a block onto the platform.",
+   "t2": "women with head-baskets of sand walk in a line past the camera.",
+   "camera": "slow crane shot rising over the site",
+   "physics": "realistic weight: ropes stretch, rollers turn, dust rises",
+   "sound": "chisels clinking, men calling, bullock bells"
+  }
+ },
+ "40": {
+  "still": {
+   "subject": "the silhouette of a sculptor fading into mist in front of the temple at dawn",
+   "moment": "a mystery unsolved",
+   "people": "a 13th-century master sculptor in his 50s: grey beard, white cloth turban, plain off-white dhoti, a sacred thread, calloused hands holding a fine chisel",
+   "setting": "the Ramappa (Rudreshwara) Temple at Palampet, Telangana: a 13th-century Kakatiya-style Shiva temple of reddish-brown sandstone on a raised star-shaped platform, a stepped pyramidal brick vimana (tower) above the sanctum, a pillared mandapa with a sloping stone eave, black basalt bracket figures under the eave, green lawns and an outer compound, low wooded hills behind",
+   "weather": "monsoon clouds, a light drizzle, wet stone",
+   "light": "cool blue dawn light",
+   "camera": "wide shot, 35 mm lens",
+   "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+   "details": "mist, the tower outline, a chisel left on the step",
+   "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+  },
+  "motion": "zoom_in",
+  "clip": {
+   "t0": "a sculptor's silhouette stands on the temple steps in the mist.",
+   "t1": "he turns and walks slowly into the mist.",
+   "t2": "only his chisel is left on the step as the mist thickens.",
+   "camera": "static wide shot, slow push in",
+   "physics": "soft drifting mist; the figure fades naturally, no magic effects",
+   "sound": "wind, a distant bell"
+  },
+  "hero": true
+ },
+ "42": {
+  "still": {
+   "subject": "the sloping eave of the temple with a row of black stone dancer figures under it",
+   "moment": "afternoon light sliding across the glossy figures",
+   "people": "no people visible",
+   "setting": "the eave of the Ramappa temple: slender black basalt bracket figures (madanikas) leaning out from the pillar tops under the sloping stone eave, each a dancer or musician, glossy dark stone",
+   "weather": "clear weather, deep blue sky, a few white clouds",
+   "light": "warm late-afternoon sunlight, crisp long shadows",
+   "camera": "low-angle wide shot, 35 mm lens",
+   "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+   "details": "glossy black basalt, slender bodies, the pale sandstone eave",
+   "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+  },
+  "motion": "pan_right",
+  "clip": {
+   "t0": "the camera slides along the eave from left to right.",
+   "t1": "one black stone dancer after another passes under the eave.",
+   "t2": "it stops on the most graceful figure as the sun glints on it.",
+   "camera": "slow lateral dolly",
+   "physics": "nothing moves except the camera and the light",
+   "sound": "soft veena, birds"
+  }
+ },
+ "76": {
+  "still": {
+   "subject": "a cross-section: earthquake waves travelling through the earth toward the sand box under the temple",
+   "moment": "the waves reaching the sand",
+   "people": "no people visible",
+   "setting": "a 13th-century temple construction site on the Deccan plateau: a deep rectangular foundation pit, earthen ramps, baskets of sand, stacked sandstone blocks, wooden scaffolds and a timber crane",
+   "weather": "hot dry haze, pale sky",
+   "light": "harsh dramatic side light, high contrast",
+   "camera": "side cross-section, 35 mm lens",
+   "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+   "details": "glowing wave lines in the soil, sand grains shifting",
+   "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+  },
+  "motion": "zoom_in",
+  "clip": {
+   "t0": "bright wave lines travel through the dark earth from the left.",
+   "t1": "they hit the sand box; the sand grains shimmer and shift.",
+   "t2": "above, the temple stays still as the waves fade out.",
+   "camera": "static cross-section view",
+   "physics": "the wave lines fade inside the sand; the temple does not shake",
+   "sound": "a deep rumble fading to silence"
+  },
+  "hero": true
+ },
+ "91": {
+  "still": {
+   "subject": "a cut-away brick glowing inside a kiln, its fibres burning away and leaving tiny pores",
+   "moment": "the pores forming in the fire",
+   "people": "no people visible",
+   "setting": "a 13th-century Telangana brick kiln yard: open clay pits, heaps of chaff and wood shavings, rows of drying mud bricks, a smoking domed brick kiln, palm trees",
+   "weather": "hot dry haze, pale sky",
+   "light": "orange kiln fire glow",
+   "camera": "macro cross-section, 100 mm lens",
+   "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+   "details": "glowing orange clay, burning fibres turning to tiny holes",
+   "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+  },
+  "motion": "zoom_in",
+  "clip": {
+   "t0": "a brick sits in the glowing kiln, little fibres visible inside it.",
+   "t1": "the fibres glow and burn away one by one.",
+   "t2": "tiny empty pores are left all through the brick like a sponge.",
+   "camera": "static macro view",
+   "physics": "realistic fire glow; the brick keeps its shape, only the fibres vanish",
+   "sound": "fire crackling"
+  }
+ },
+ "95": {
+  "still": {
+   "subject": "a single pale porous brick floating on the surface of clear water in a large copper vessel, tiny air pores visible all over the brick, gentle ripples around it",
+   "moment": "the answer: the brick floats",
+   "people": "no people visible",
+   "setting": "a dim stone courtyard of the Ramappa temple, a big copper water vessel",
+   "weather": "hot dry haze, pale sky",
+   "light": "a single shaft of daylight from the open side of the mandapa, deep shadows, dust in the beam",
+   "camera": "close-up at water level, 50 mm lens",
+   "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+   "details": "air pores, ripples, the copper vessel's rim",
+   "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+  },
+  "motion": "zoom_in",
+  "label": "FLOATS!",
+  "clip": {
+   "t0": "a hand gently lets go of a pale brick above the water.",
+   "t1": "it splashes in, dips, and pops back up to the surface.",
+   "t2": "it floats steadily, the pores glistening with water.",
+   "camera": "static close-up, slight push in",
+   "physics": "real buoyancy: the brick floats high, ripples spread out",
+   "sound": "a splash, a rising musical sting"
+  },
+  "hero": true
+ },
+ "101": {
+  "still": {
+   "subject": "13th-century masons laying pale porous bricks on the rising tiers of the temple tower",
+   "moment": "a mason lifting a brick easily with one hand",
+   "people": "13th-century Telugu stonemasons and labourers: lean bare-chested men in knee-length off-white dhotis and cloth turbans, iron chisels, wooden mallets, women carrying head-baskets of sand in plain cotton sarees",
+   "setting": "the stepped pyramidal vimana of the Ramappa temple: horizontal tiers of pale, porous, lightweight brick rising over the stone sanctum, small carved niches on each tier",
+   "weather": "clear weather, deep blue sky, a few white clouds",
+   "light": "golden-hour light, long shadows, glowing rim light",
+   "camera": "medium wide shot, 35 mm lens",
+   "grade": "warm ochre, terracotta and stone tones, gentle contrast",
+   "details": "bamboo scaffolds, lime mortar, the tiers growing",
+   "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+  },
+  "motion": "zoom_in",
+  "clip": {
+   "t0": "a mason on the scaffold lifts a pale brick easily with one hand.",
+   "t1": "he sets it into lime mortar on the top tier.",
+   "t2": "the camera pulls back to show the whole tower rising tier by tier.",
+   "camera": "pull back and slight rise",
+   "physics": "realistic scaffolds and mortar; the brick looks light",
+   "sound": "trowel scraping, voices"
+  }
+ },
+ "109": {
+  "still": {
+   "subject": "the Ramappa temple in a 17th-century earthquake at night, dust and lightning",
+   "moment": "the ground heaving",
+   "people": "no people visible",
+   "setting": "the Ramappa (Rudreshwara) Temple at Palampet, Telangana: a 13th-century Kakatiya-style Shiva temple of reddish-brown sandstone on a raised star-shaped platform, a stepped pyramidal brick vimana (tower) above the sanctum, a pillared mandapa with a sloping stone eave, black basalt bracket figures under the eave, green lawns and an outer compound, low wooded hills behind",
+   "weather": "dark storm clouds, wind, dust",
+   "light": "night: warm torch and lamp light against deep blue-black",
+   "camera": "wide shot, 24 mm lens",
+   "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+   "details": "dust clouds, lightning, falling leaves, cracks in the lawn",
+   "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
+  },
+  "motion": "zoom_in",
+  "label": "BHOOKAMPAM",
+  "clip": {
+   "t0": "lightning flashes over the temple; the ground starts to shake.",
+   "t1": "dust rises from the platform; small stones roll off the steps.",
+   "t2": "the shaking stops; the tower is still standing against the sky.",
+   "camera": "handheld shake, then steady",
+   "physics": "the ground, dust and small stones move; the main temple stays standing",
+   "sound": "a deep rumble, thunder, then silence"
+  }
+ }
+}
