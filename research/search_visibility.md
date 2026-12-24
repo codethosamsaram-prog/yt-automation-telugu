@@ -24,3 +24,13 @@ Check answers and views after a week before making more of them.
 
 Looked at and left out: GitHub "growth" tools (title/tag generators we already have, or view bots); Hype needs 500
 subscribers and the Partner Program; Dailyhunt, Way2News and Lokal: no public way for a small channel to send videos found.
+
+Looked at the search pages in Chrome, 24 Dec 2026 (signed-in view, so the order is personal; views as shown that day):
+- "yaganti temple mystery in telugu" (YouTube suggests this phrase): full of big videos, most ask "is the Nandi growing?".
+  One title was almost word for word ours. Now we lead with the beam that broke over the Nandi in 2021.
+- "gandikota history telugu": several new uploads that week, one asking our old question. Now we lead with the six idols
+  that would not melt.
+- "sangameswaram temple telugu": few full-length videos in the part read, none about the sister temple moved stone by stone to
+  Alampur. The most open of the searches looked at.
+- "kailasa temple ellora telugu", "barbarika story telugu", "padmanabhaswamy temple mystery telugu": crowded.
+Before writing a title, look at the first page for the same question.
