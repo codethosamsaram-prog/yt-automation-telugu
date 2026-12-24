@@ -84,15 +84,22 @@ def _clean(html: str) -> str:
 
 # ---------- sources: each returns [{url, w, h, title, license, author, source_url, provider}] ----------
 
+def exact(query: str) -> bool:
+    """"File:Name.jpg" names one Commons file. It is read directly, not searched, so a busy search server or a changed
+    ranking can never swap the photo (2026-12-24: Commons search answered "too busy" for hours)."""
+    return query.lower().startswith("file:")
+
+
 def wikimedia(query: str, n: int) -> list[dict]:
     import time
+    find = {"titles": query, "redirects": 1} if exact(query) else {
+        "generator": "search", "gsrnamespace": 6, "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": 30}
     # Commons answers HTTP 200 + {"error": {"code": "cirrussearch-too-busy-error"}} under load (3 of 4 searches on
     # 2026-12-20). That used to read as "no photos": picks vanished and renders died. Retry, then FAIL the source
     # (so search() doesn't cache an empty list and the board's fallbacks take over).
     for attempt in range(5):
         r = _get("https://commons.wikimedia.org/w/api.php", params={
-            "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
-            "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": 30, "prop": "imageinfo",
+            "action": "query", "format": "json", **find, "prop": "imageinfo",
             "iiprop": "url|size|extmetadata|mime", "iiurlwidth": 1920})   # a standard thumb width; 1080p
         js = r.json()
         if "error" not in js:
@@ -339,7 +346,7 @@ DOWN_S = 600
 def search(query: str, n: int = 8, sources: list[str] | None = None) -> list[dict]:
     """Up to n candidates as small previews, best-scored first across sources. Cached per query."""
     import time
-    sources = sources or list(SOURCES)
+    sources = ["wikimedia"] if exact(query) else sources or list(SOURCES)
     # a source that answered 429 after all retries is rate-limiting this runner: skip it for 10 min instead of
     # spending ~30 s of retries on every search (2026-12-20 Roopkund render: Openverse 429 on ~40 searches in a row)
     folder = CACHE / _slug(query, "+".join(sources))   # cache key = the sources ASKED FOR, not the live ones
@@ -394,7 +401,7 @@ def search(query: str, n: int = 8, sources: list[str] | None = None) -> list[dic
 # a contact sheet of many events is never a picture OF the subject (2026-12-23 Chandrayaan-3: "Vikram lander" gave
 # "2023 Events montage 16-grid version": King Charles, a bombed tower, an earthquake)
 COLLAGE = re.compile(r"montage|collage|\bgrid\b|contact sheet", re.I)
-COMMON = STOP | {"full", "view", "photo", "image", "picture", "old", "india", "indian", "launch", "vehicle", "model",
+COMMON = STOP | {"file", "jpeg", "full", "view", "photo", "image", "picture", "old", "india", "indian", "launch", "vehicle", "model",
                  "one", "two", "surface", "taken", "temple", "ancient"}
 
 
@@ -413,7 +420,7 @@ def fetch(query: str, used: set[str] | None = None, sources: list[str] | None = 
     Tries a shorter query before giving up. `about`: only photos whose title shares one of these words."""
     used = used if used is not None else set()
     words = query.split()
-    for q in dict.fromkeys([query, " ".join(words[:3]), " ".join(words[:2])]):
+    for q in [query] if exact(query) else dict.fromkeys([query, " ".join(words[:3]), " ".join(words[:2])]):
         for c in search(q, sources=sources):
             if COLLAGE.search(c["title"]) or not on_subject(c, about or set()):
                 continue

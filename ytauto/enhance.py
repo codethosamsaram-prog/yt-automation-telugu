@@ -46,7 +46,7 @@ def _queries(board: dict) -> tuple[list[str], set[str]]:
     """Archive queries for the place + the distinctive words a photo title must contain."""
     searches = [b.get("search", "").strip() for b in board["beats"] if b.get("search")]
     searches += [sh.get("search", "").strip() for b in board["beats"] for sh in (b.get("shots") or []) if sh.get("search")]
-    searches = list(dict.fromkeys(s for s in searches if s))
+    searches = list(dict.fromkeys(s for s in searches if s and not s.lower().startswith("file:")))   # an exact file is not a search
     tokens = {w.lower() for s in searches for w in re.findall(r"[A-Za-z]{4,}", s)} - GENERIC
     if not tokens:   # no searches on the board: use the topic's proper nouns
         tokens = {w.lower() for w in re.findall(r"\b[A-Z][a-z]{3,}", board.get("topic", ""))} - GENERIC
@@ -356,7 +356,7 @@ def footage_shots(board: dict[str, Any], log=None, dry: bool = False, probe=None
         if any(abs(i - t) < FOOTAGE_GAP for t in taken):
             continue
         sh = beats[i]["shots"][k]
-        qs = [q for q in footage.related_queries(sh["search"], hint(beats[i])) if q not in PLACE_KINDS]
+        qs = [q for q in footage.related_queries(re.sub(r"(?i)^file:|\.\w{3,4}$", "", sh["search"]), hint(beats[i])) if q not in PLACE_KINDS]
         q = next((q for q in qs[:4] if ok(q)), None)
         if not q:
             continue

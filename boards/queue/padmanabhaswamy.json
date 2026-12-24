@@ -861,10 +861,6 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "gold coins treasure India",
-     "motion": "zoom_in"
     }
    ]
   },
@@ -944,7 +940,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Sree Padmanabhaswamy Temple gopuram",
+     "search": "File:Padmanabhaswamy Temple Trivandrum- Morning view.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1062,6 +1062,14 @@
      "motion": "zoom_in",
      "label": "BELIEF",
      "label_te": "నమ్మకం"
+    },
+    {
+     "search": "File:Sree Padmanabhaswamy Temple night.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1089,8 +1097,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Padmanabhaswamy temple corridor",
-     "motion": "zoom_in"
+     "search": "File:Padmanabhaswamy-temple-1.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1118,8 +1130,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "East Fort Thiruvananthapuram",
-     "motion": "zoom_in"
+     "search": "File:Entrance to fort.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1148,7 +1164,11 @@
      "label": "ANANTA"
     },
     {
-     "search": "Anantashayana Vishnu sculpture",
+     "search": "File:Thiruvananthapuram Padmanabhaswamy temple.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1197,10 +1217,6 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Anantha Padmanabhaswamy reclining Vishnu painting",
-     "motion": "zoom_in"
     }
    ]
   },
@@ -1226,6 +1242,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Sri Padmanabhaswamy Temple-4.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1390,10 +1414,6 @@
      "motion": "zoom_in",
      "label": "FIVE HOODS",
      "label_te": "ఐదు పడగలు"
-    },
-    {
-     "search": "Indian cobra hood",
-     "motion": "zoom_in"
     }
    ]
   },
@@ -1444,8 +1464,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Nammalvar bronze",
-     "motion": "zoom_in"
+     "search": "File:Kalamegaperumal1 (7).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1615,8 +1639,12 @@
      "label": "12,008"
     },
     {
-     "search": "Shaligram stone ammonite",
-     "motion": "zoom_in"
+     "search": "File:Shaligram (1).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "callout": "12,008",
@@ -1725,6 +1753,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Shri Padmanabhaswamy Temple in Trivendrum.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1786,8 +1822,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Padmanabhaswamy temple pillars corridor",
-     "motion": "zoom_in"
+     "search": "File:Yali pillars at entrance to Padmanabhaswamy temple at Thiruvanthapuram.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1877,6 +1917,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:De Lannoy Surrender.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1990,8 +2038,12 @@
      "motion": "pan_left"
     },
     {
-     "search": "Travancore royal palace Kuthiramalika",
-     "motion": "zoom_in"
+     "search": "File:KuthiramalikaPalace20080220-1.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2016,6 +2068,14 @@
       "details": "red seal wax, a brass stamp with a conch emblem, a lamp",
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style, readable words"
      },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:Kuthiramalika and around - sautvmcc2k26 (20).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2044,8 +2104,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Travancore coins silver chuckram",
-     "motion": "zoom_in"
+     "search": "File:OruKasu old coin of kerala.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2098,8 +2162,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "palm leaf manuscripts Kerala archives",
-     "motion": "zoom_in"
+     "search": "File:16th century Vedas palm leaf manuscript, Malayalam Script, Sanskrit, Kerala.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2175,6 +2243,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style, readable words"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Padmanabhaswamy Temple - Longmans 1924.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2252,7 +2328,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Travancore old photograph palace",
+     "search": "File:Travancore Maharaja's State Carriage.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2278,10 +2358,6 @@
       "details": "smoke from the torches, wet stone, their long shadows",
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
-     "motion": "zoom_in"
-    },
-    {
-     "search": "ancient stone steps underground India",
      "motion": "zoom_in"
     }
    ]
@@ -2501,6 +2577,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style, readable words, real faces"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Kuthiramalika and around - sautvmcc2k26 (30).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2548,6 +2632,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style, readable words, readable numbers"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Padmanabhaswamy Temple - West Nada.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2598,6 +2690,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style, real faces"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:KuthiramalikaPalace20080220-2.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2677,7 +2777,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Padmanabhaswamy temple lamps",
+     "search": "File:Sri Padmanabhaswamy temple 4.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2704,6 +2808,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Padmanabhaswamy Temple (78808).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2729,6 +2841,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:East Fort Wall TVM.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2754,6 +2874,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style, real faces, readable words"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Kerala New High Court.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "callout": "2009",
@@ -2831,6 +2959,14 @@
      "motion": "zoom_in",
      "label": "NO KING",
      "label_te": "రాజు లేడు"
+    },
+    {
+     "search": "File:High Court of Kerala Building.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2858,8 +2994,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Supreme Court of India building",
-     "motion": "zoom_in"
+     "search": "File:Supreme Court of India 01.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2885,6 +3025,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style, readable words, real faces"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Supreme Court of India - 200705.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -3197,10 +3345,6 @@
      "motion": "zoom_in",
      "label": "CROWNS",
      "label_te": "కిరీటాలు"
-    },
-    {
-     "search": "gold crown jewels India museum",
-     "motion": "zoom_in"
     }
    ],
    "seed_beat": 79
@@ -3255,10 +3399,6 @@
      "motion": "zoom_in",
      "label": "GOLDEN LOTUSES",
      "label_te": "బంగారు తామరలు"
-    },
-    {
-     "search": "gold lotus temple ornament India",
-     "motion": "zoom_in"
     }
    ],
    "seed_beat": 81
@@ -3306,10 +3446,6 @@
       "details": "patina, incised palm-leaf letters (unreadable), a brass lamp",
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style, readable words"
      },
-     "motion": "zoom_in"
-    },
-    {
-     "search": "Travancore coin",
      "motion": "zoom_in"
     }
    ],
@@ -3511,10 +3647,6 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style, readable words, real faces"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "gold coins hoard museum India",
-     "motion": "zoom_in"
     }
    ],
    "seed_beat": 90
@@ -3543,8 +3675,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Padmanabhaswamy temple police security",
-     "motion": "zoom_in"
+     "search": "File:Padmanabhaswamy Temple - South Nada.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 91
@@ -3570,6 +3706,14 @@
       "details": "CCTV domes on old stone, a baggage scanner, police at a desk",
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:Padmanabhaswamy Temple - North Nada.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -3792,10 +3936,6 @@
      "motion": "zoom_in",
      "label": "SERPENT SIGN",
      "label_te": "సర్ప చిహ్నం"
-    },
-    {
-     "search": "naga stone carving Kerala",
-     "motion": "zoom_in"
     }
    ],
    "seed_beat": 100
@@ -3847,10 +3987,6 @@
       "details": "cowrie shells, a palm-leaf chart, a brass lamp, flowers",
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
-     "motion": "zoom_in"
-    },
-    {
-     "search": "Kerala astrology cowrie shells",
      "motion": "zoom_in"
     }
    ],
@@ -4008,10 +4144,6 @@
       "details": "a lion face, flowers at its feet, soot on the stone",
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
-     "motion": "zoom_in"
-    },
-    {
-     "search": "Narasimha stone sculpture Kerala",
      "motion": "zoom_in"
     }
    ],
@@ -4248,6 +4380,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style, real faces, readable words"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Supreme Court of India, inside view 07.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "callout": "13 జులై 2020",
@@ -4278,8 +4418,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Padmanabhaswamy temple procession Arattu",
-     "motion": "zoom_in"
+     "search": "File:Sree Padmanabhaswamy Temple at day.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 118
@@ -4360,8 +4504,12 @@
      "label_te": "ఇంకా మూసే"
     },
     {
-     "search": "Padmanabhaswamy temple entrance",
-     "motion": "zoom_in"
+     "search": "File:Padmanabhaswamy-temple-2.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 121
@@ -4387,6 +4535,14 @@
       "details": "dust, red tape, file numbers (unreadable), a ladder",
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style, readable words"
      },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:North nada (North side entrance to the temple).JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -4416,8 +4572,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Padma Theertham Thiruvananthapuram",
-     "motion": "zoom_in"
+     "search": "File:Sri Padmanabhaswamy temple 3.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 123
@@ -4534,6 +4694,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Lakshadeepam at Padmanabaswami Temple.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 127
@@ -4650,6 +4818,14 @@
      "clip_from": "still",
      "hero": true,
      "label_te": "తెరుచుకుంటుందా?"
+    },
+    {
+     "search": "File:Sree Padmanabhaswamy Temple Lakshadeepam.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 131
@@ -4678,7 +4854,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Padmanabhaswamy temple night lamps",
+     "search": "File:Sree Padmanabhaswamy Temple at night.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],

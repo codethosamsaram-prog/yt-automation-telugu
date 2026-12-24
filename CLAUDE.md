@@ -443,6 +443,8 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   and Indian clothing (dhoti, saree, tilak, sindoor, uniforms) or "no people visible"; `setting` names the
   architecture style and region; `avoid` lists shot-specific mistakes. The writer expands them (ytauto/prompts.py) and
   refuses short prompts. Real photo shot: `{"search": "...", "pick": N, "motion": ...}` with no label.
+  Best: name the exact Commons file you looked at, `"search": "File:Name.jpg", "pick": 1` (no search server, never swapped).
+  A vague search without a pick ("gold crown jewels India museum") can show the wrong place: do not write those.
   **One small movement per clip (2026-12-23):** t0, t1 and t2 stay in ONE scene with the same objects; move only light,
   dust, mist, cloth, a hand or a slow camera. Never ask for time-lapse, building, collapsing, transforming, appearing or
   a camera that travels to a new place: 13 of 37 clips broke that way. `ytauto/clip_judge.py` drops broken clips.
