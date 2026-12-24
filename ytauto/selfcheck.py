@@ -113,6 +113,8 @@ def main() -> int:
     vs = [{"id": i, "channel": c, "seconds": 600, "views": n} for i, c, n in (("a", "X", 100), ("b", "X", 900), ("c", "X", 100), ("d", "Y", 10), ("e", "Y", 30))]
     if [v["id"] for v in _st.best(vs + [{"id": "s", "channel": "X", "seconds": 50, "views": 9999}], {"e"})] != ["b", "d"]:
         bad.append("study.best picks a Short, a seen video or two of one channel")
+    if [_st.fits(t, n) for t, n in (("a 0:15, b 0:45", 1735), ("a 1:02, end 9:54", 693), ("none", 600), ("end 15:00", 600))] != [False, True, False, False]:
+        bad.append("study.fits lets an invented note through")
     if _st._line("see <b>this</b> https://x.y/z `rm`") != "see this rm":
         bad.append("study keeps links or HTML from outside text")
     from ytauto import growth as _g
