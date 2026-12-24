@@ -1,0 +1,348 @@
+{
+  "date": "20261225",
+  "started": "2026-12-25T00:15:08+05:30",
+  "events": [
+    {
+      "t": "2026-12-25T00:15:08+05:30",
+      "step": "enhance",
+      "msg": "evidence scenes: +1 documents from the claims table (critic T8): b66"
+    },
+    {
+      "t": "2026-12-25T00:15:09+05:30",
+      "step": "enhance",
+      "msg": "real photos: +25 second shots (wanted 25, 48 relevant Commons photos): b63, b12, b130, b91, b110, b87, b82, b140, b84, b108, b127, b102, b103, b52, b115, b85, b86, b8, b4, b56, b69, b75, b83, b3, b77"
+    },
+    {
+      "t": "2026-12-25T00:20:14+05:30",
+      "step": "enhance",
+      "msg": "footage: +2 real video shots (had 0, want 10): b110 'old book', b86 'old book'"
+    },
+    {
+      "t": "2026-12-25T00:20:14+05:30",
+      "step": "validate",
+      "msg": "144 beats, 1376 words, visuals {'ai_video': 0, 'ai_image': 144, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-12-25T00:20:14+05:30",
+      "step": "validate",
+      "msg": "warning: beat 70: 10 beats in a row without a graphic scene (map/document/checklist/split); add one every 5-9 beats"
+    },
+    {
+      "t": "2026-12-25T00:20:14+05:30",
+      "step": "validate",
+      "msg": "warning: bookish words, say them the spoken way: సుమారు -> దాదాపు"
+    },
+    {
+      "t": "2026-12-25T00:20:14+05:30",
+      "step": "validate",
+      "msg": "warning: only 5 spoken punch phrases: use 8-15 from research/SPOKEN_TELUGU.md rule 4"
+    },
+    {
+      "t": "2026-12-25T00:20:14+05:30",
+      "step": "validate",
+      "msg": "warning: 3 lines in a row start with 'కానీ' (AI tell)"
+    },
+    {
+      "t": "2026-12-25T00:20:14+05:30",
+      "step": "validate",
+      "msg": "warning: thinned 1 on-screen labels (target: 25-35% of story beats, never two beats in a row)"
+    },
+    {
+      "t": "2026-12-25T00:20:14+05:30",
+      "step": "validate",
+      "msg": "warning: 38/132 shots are real photos; aim for 40-50% real, rest AI scenes"
+    },
+    {
+      "t": "2026-12-25T00:20:14+05:30",
+      "step": "validate",
+      "msg": "warning: opening: 'this is not a made-up story' stood in 9 of 13 scripts; say it another way (e.g. show the source and let the viewer read it)"
+    },
+    {
+      "t": "2026-12-25T00:20:14+05:30",
+      "step": "validate",
+      "msg": "warning: opening: no humble, warm line to the viewer in beats 1-6 (CLAUDE.md, Opening)"
+    },
+    {
+      "t": "2026-12-25T00:20:14+05:30",
+      "step": "validate",
+      "msg": "warning: shorts[1] starts slowly: \"ఎనిమిది వందల పన్నెండు నాటి ఆ రాగి రేకులు రాష్ట్రకూట వంశానికి\"; the first sentence is 8 words or fewer and something HAPPENS in it; names, dates and places come after"
+    },
+    {
+      "t": "2026-12-25T00:20:26+05:30",
+      "step": "clips",
+      "msg": "already-made video: reusing its 8 made clips, no new clips (owner rule)"
+    },
+    {
+      "t": "2026-12-25T00:20:27+05:30",
+      "step": "clips",
+      "msg": "uploaded 0 first-frame images for image+text clips"
+    },
+    {
+      "t": "2026-12-25T00:20:29+05:30",
+      "step": "clips",
+      "msg": "posted 8 clip jobs for the college GPU (board kailasa)"
+    },
+    {
+      "t": "2026-12-25T00:20:31+05:30",
+      "step": "clips",
+      "msg": "college GPU: 8/8 clips ready after 0 min"
+    },
+    {
+      "t": "2026-12-25T00:20:43+05:30",
+      "step": "clips",
+      "msg": "clip check: no broken clips"
+    },
+    {
+      "t": "2026-12-25T00:20:43+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 8/8 clips"
+    },
+    {
+      "t": "2026-12-25T00:21:15+05:30",
+      "step": "scenes",
+      "msg": "beat 86: no footage for 'old book': photo instead"
+    },
+    {
+      "t": "2026-12-25T00:21:56+05:30",
+      "step": "scenes",
+      "msg": "beat 110: no footage for 'old book': photo instead"
+    },
+    {
+      "t": "2026-12-25T00:22:00+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 144/144 beats"
+    },
+    {
+      "t": "2026-12-25T00:22:00+05:30",
+      "step": "motion",
+      "msg": "150 scenes: story=121, photo=0, map=3, document=6, checklist=11, split=3, chapter=6; AI shots {'generated': 2, 'cached': 166, 'failed': 0, 'providers': {'cf#2': 2, 'cf-flux2-klein': 2}}; hero clips {'made': 8, 'cached': 0, 'failed': 0, 'by': {}}"
+    },
+    {
+      "t": "2026-12-25T00:22:02+05:30",
+      "step": "music",
+      "msg": "library (healing.wav), volume 0.15, duck 0.45"
+    },
+    {
+      "t": "2026-12-25T00:22:02+05:30",
+      "step": "music",
+      "msg": "acts: healing@scene0 -> anguish@scene43 -> stay_the_course@scene114 -> healing@scene129"
+    },
+    {
+      "t": "2026-12-25T00:49:28+05:30",
+      "step": "render",
+      "msg": "motion engine: 150 scenes, 261.7 MB, 75 archive credits, 92 AI images"
+    },
+    {
+      "t": "2026-12-25T00:49:39+05:30",
+      "step": "thumbnail",
+      "msg": "owner-approved design, 2 real photos, 2 variants"
+    },
+    {
+      "t": "2026-12-25T00:50:13+05:30",
+      "step": "verify",
+      "msg": "ok: 690.07s, 261.7 MB, mean -16.7 dB",
+      "report": {
+        "duration": 690.07,
+        "size_mb": 261.7,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "2833105"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "192914"
+        },
+        "mean_volume_db": -16.7,
+        "problems": []
+      }
+    },
+    {
+      "t": "2026-12-25T00:50:55+05:30",
+      "step": "qa",
+      "msg": "PASSED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 16.7 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 690.07,
+        "scenes": {
+          "story": 121,
+          "photo": 0,
+          "map": 3,
+          "document": 6,
+          "checklist": 11,
+          "split": 3,
+          "chapter": 6
+        },
+        "checks": {
+          "a_ai_images": {
+            "pass": true,
+            "made": 92,
+            "planned": 92,
+            "floor": 0.5
+          },
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 154,
+            "archive_credits": 75,
+            "ai_images": 92
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 2.0,
+            "true_peak_dbfs": -1.7
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.7,
+            "music_lufs": -31.4,
+            "voice_over_music_db": 16.7
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": true,
+        "frames": [
+          "qa_frame_1.png @ 57.5s",
+          "qa_frame_2.png @ 172.5s",
+          "qa_frame_3.png @ 287.5s",
+          "qa_frame_4.png @ 402.5s",
+          "qa_frame_5.png @ 517.6s",
+          "qa_frame_6.png @ 632.6s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2026-12-25T00:56:04+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-25T00:56:12+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/8-miXoeIRJM privacy=private"
+    },
+    {
+      "t": "2026-12-25T00:58:54+05:30",
+      "step": "captions",
+      "msg": "subtitle tracks ['te', 'en', 'hi']; localized title/description ['hi']"
+    },
+    {
+      "t": "2026-12-25T00:58:55+05:30",
+      "step": "growth",
+      "msg": "added to playlist 'ఆలయ రహస్యాలు | Temple Mysteries'"
+    },
+    {
+      "t": "2026-12-25T00:58:55+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-25T00:58:56+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/78l_t73eAtU privacy=private"
+    },
+    {
+      "t": "2026-12-25T00:58:56+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-25T00:58:58+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/G53EDHaQeeU privacy=private"
+    },
+    {
+      "t": "2026-12-25T00:58:58+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-25T00:59:00+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/JlThTpcOQDg privacy=private"
+    },
+    {
+      "t": "2026-12-25T00:59:00+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-25T00:59:02+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/5a2dtXDDbyY privacy=private"
+    }
+  ],
+  "status": "awaiting_review",
+  "topic": "Kailasa temple, Ellora Cave 16: a whole temple carved top-down from one rock",
+  "title": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery Telugu",
+  "youtube": {
+    "video_id": "8-miXoeIRJM",
+    "url": "https://youtu.be/8-miXoeIRJM",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true,
+    "captions": {
+      "tracks": [
+        "te",
+        "en",
+        "hi"
+      ],
+      "localized": [
+        "hi"
+      ]
+    },
+    "playlist": "PLOivx5rH_ofM",
+    "comment": "ఈ కథలో మిమ్మల్ని ఎక్కువగా ఆశ్చర్యపరిచిన నిజం ఏది? 👇 కామెంట్‌లో చెప్పండి. తర్వాత ఏ రహస్యం గురించి వీడియో చేయాలి?",
+    "shorts": [
+      {
+        "video_id": "78l_t73eAtU",
+        "url": "https://youtu.be/78l_t73eAtU",
+        "title": "రక్తం నుంచి పుట్టే రాక్షసుడు! | The demon born from blood",
+        "file": "short_1.mp4",
+        "full_url": "https://youtu.be/8-miXoeIRJM"
+      },
+      {
+        "video_id": "G53EDHaQeeU",
+        "url": "https://youtu.be/G53EDHaQeeU",
+        "title": "ఈ గుడిని చూసి శిల్పే ఆశ్చర్యపోయాడు! | Kailasa's copper plate",
+        "file": "short_2.mp4",
+        "full_url": "https://youtu.be/8-miXoeIRJM"
+      },
+      {
+        "video_id": "JlThTpcOQDg",
+        "url": "https://youtu.be/JlThTpcOQDg",
+        "title": "కైలాసాన్నే ఎత్తిన రావణుడు! | Ravana lifts Kailasa",
+        "file": "short_3.mp4",
+        "full_url": "https://youtu.be/8-miXoeIRJM"
+      },
+      {
+        "video_id": "5a2dtXDDbyY",
+        "url": "https://youtu.be/5a2dtXDDbyY",
+        "title": "2 లక్షల టన్నుల రాయి ఎక్కడికి? | 200,000 tons of rock gone",
+        "file": "short_4.mp4",
+        "full_url": "https://youtu.be/8-miXoeIRJM"
+      }
+    ]
+  }
+}
