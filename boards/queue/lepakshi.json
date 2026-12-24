@@ -122,6 +122,14 @@
   {
    "title": "Outlook Traveller: Exploring Lepakshi",
    "url": "https://www.outlooktraveller.com/destinations/india/exploring-lepakshi-the-temple-town-famous-for-its-hanging-pillar-and-stunning-murals"
+  },
+  {
+   "title": "A. L. Dallapiccola, 'The Painted Wonders of Lepakshi' (from 'Lepakshi: Architecture, Sculpture and Painting', Niyogi Books), Live History India",
+   "url": "https://livehistoryindia.com/story/monuments/the-painted-wonders-of-lepakshi"
+  },
+  {
+   "title": "IIACD Vijayanagara Murals project (supported by DST, GOI): Lepakshi history",
+   "url": "https://www.iiacd.org/South-Indian-Murals/Lepakshi/Veerabhadraswamy-temple/Natyamandapa/Ceiling/history.html"
   }
  ],
  "comment": "లేపాక్షి వెళ్లారా? ఆ స్తంభం కింద గుడ్డ లాగి చూశారా? కామెంట్‌లో చెప్పండి.",
@@ -221,7 +229,7 @@
     "https://www.thehansindia.com/news/cities/vijayawada/lepakshi-on-tentative-list-of-unesco-world-heritage-735679",
     "https://www.tribuneindia.com/news/schools/the-hanging-pillar-of%C2%A0-veerabhadra-temple-114744"
    ],
-   "quote": "situated on a low granite tortoise shaped hill known as Kurmasaila"
+   "quote": "Built on a tortoise shaped rocky hill called Kurmasailam"
   },
   {
    "claim": "The temple is dedicated to Veerabhadra, a fierce form of Shiva, shown armed and with a garland of skulls.",
@@ -298,19 +306,19 @@
     "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
     "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt"
    ],
-   "quote": "Its roof is painted with panels of murals depicting scenes from Mahabharata, Ramayana and other Pauranic legends."
+   "quote": "Its ceilings are adorned with breathtaking murals depicting scenes from the Mahabharata, Ramayana, and Puranas."
   },
   {
-   "claim": "The murals are fresco-secco: painting in lime medium on plaster.",
+   "claim": "The murals are fresco-secco: the colours went on after the lime plaster had fully dried.",
    "beats": [
     54
    ],
    "status": "fact",
    "sources": [
-    "https://whc.unesco.org/en/tentativelists/6607/",
-    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple"
+    "https://livehistoryindia.com/story/monuments/the-painted-wonders-of-lepakshi",
+    "https://whc.unesco.org/en/tentativelists/6607/"
    ],
-   "quote": "The technique used is known as Fresco- secco or painting in lime medium on plaster."
+   "quote": "This means that the paintings cannot be considered true frescoes, since the pigments were only added after the plaster base had fully dried."
   },
   {
    "claim": "The temple holds the only surviving fresco paintings of the mid-Vijayanagara period.",
@@ -338,17 +346,17 @@
    "quote": "Here you can witness Lord Krishna as an infant playfully sucking his toe"
   },
   {
-   "claim": "One of the murals shows Virupanna and his brothers worshipping Veerabhadra.",
+   "claim": "The ceiling murals show the donor Virupanna beside Veerabhadra (Dallapiccola: the colossal Virabhadra flanked by the donor and his wife; UNESCO: Virupanna and his brothers worshipping Veerabhadra).",
    "beats": [
     59,
     60
    ],
    "status": "fact",
    "sources": [
-    "https://whc.unesco.org/en/tentativelists/6607/",
-    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple"
+    "https://livehistoryindia.com/story/monuments/the-painted-wonders-of-lepakshi",
+    "https://whc.unesco.org/en/tentativelists/6607/"
    ],
-   "quote": "Parvathi's marriage, Kiratarjuniyam , different manifestations of Siva, Draupadi Swayamvaram and Virupanna and his brothers worshipping Veerabhadra"
+   "quote": "This depicts the colossal figure of Virabhadra flanked by the temple donor, identified as Virapanna, and his wife"
   },
   {
    "claim": "One painted face in the roof murals is said to look at the viewer from wherever it is seen.",
@@ -387,6 +395,7 @@
    "status": "fact",
    "sources": [
     "https://www.tribuneindia.com/news/schools/the-hanging-pillar-of%C2%A0-veerabhadra-temple-114744",
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
     "https://www.outlooktraveller.com/destinations/india/exploring-lepakshi-the-temple-town-famous-for-its-hanging-pillar-and-stunning-murals",
     "https://www.thehansindia.com/news/cities/vijayawada/lepakshi-on-tentative-list-of-unesco-world-heritage-735679"
    ],
@@ -465,7 +474,7 @@
     "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
     "https://www.tribuneindia.com/news/schools/the-hanging-pillar-of%C2%A0-veerabhadra-temple-114744"
    ],
-   "quote": "When Rama reached the spot, he saw the bird and said compassionately to him"
+   "quote": "Upon reaching the site, Rama, filled with compassion, uttered the words"
   },
   {
    "claim": "Belief: a large footprint on the temple floor is Sita's, and its big toe is always wet.",
@@ -491,7 +500,7 @@
     "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
     "https://www.tribuneindia.com/news/schools/the-hanging-pillar-of%C2%A0-veerabhadra-temple-114744"
    ],
-   "quote": "is a mark on the rock which is said to be the footprint of the goddess"
+   "quote": "the other foot is said to have been planted some forty miles away near Madakasira."
   },
   {
    "claim": "Puranic legend credits sage Agastya; the historical evidence points to Virupanna and Veeranna.",
@@ -567,10 +576,11 @@
    "status": "fact",
    "sources": [
     "https://whc.unesco.org/en/tentativelists/6607/",
+    "https://www.iiacd.org/South-Indian-Murals/Lepakshi/Veerabhadraswamy-temple/Natyamandapa/Ceiling/history.html",
     "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
     "https://www.tribuneindia.com/news/schools/the-hanging-pillar-of%C2%A0-veerabhadra-temple-114744"
    ],
-   "quote": "It faces west and is looking towards the mentioned Naga-linga located at Sri Veerabhadra temple."
+   "quote": "The huge west facing Nandi on the entrance of the village is looking towards this Nagalinga"
   },
   {
    "claim": "Legend: the great Nandi was carved by workmen in an off hour while waiting for their meals.",
@@ -595,9 +605,10 @@
    "sources": [
     "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
     "https://whc.unesco.org/en/tentativelists/6607/",
+    "https://www.iiacd.org/South-Indian-Murals/Lepakshi/Veerabhadraswamy-temple/Natyamandapa/Ceiling/history.html",
     "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple"
    ],
-   "quote": "On the eastern face of a granite boulder in second enclosure,is a basaltic sivalinga canopied by a monolithic sculpture of seven hooded Naga"
+   "quote": "the most remarkable monolithic seven hooded Naga with three coils, inside which a basaltic Linga is enshrined"
   },
   {
    "claim": "Legend: the naga-linga was carved while the sculptor's mother cooked his meal, and the base split when she praised it.",
@@ -616,16 +627,16 @@
    "quote": "Legend has it that the sculptors, waiting for their lunch, created this magnificent snake to pass the time!"
   },
   {
-   "claim": "The complex has a monolithic Ganesha carved from a boulder.",
+   "claim": "The complex has big Ganesha sculptures; UNESCO lists a monolithic Ganesa.",
    "beats": [
     105
    ],
    "status": "fact",
    "sources": [
-    "https://whc.unesco.org/en/tentativelists/6607/",
-    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple"
+    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
+    "https://whc.unesco.org/en/tentativelists/6607/"
    ],
-   "quote": "Exquisite examples of monolithic sculptures like Naga-siva-linga , Ganesa and the massive stone engraved footprint"
+   "quote": "You'll also encounter captivating sculptures of Ganesha"
   },
   {
    "claim": "A carving shows a spider, a snake and an elephant worshipping a linga, the Sri Kalahasti story.",
@@ -642,7 +653,7 @@
    "quote": "a scene with a snake, spider, and elephant worshipping a linga"
   },
   {
-   "claim": "The temple has about 20 inscriptions, mostly in Telugu characters, with Kannada ones too; most belong to Achyutaraya's reign and record donations.",
+   "claim": "The temple has about 20 inscriptions, mostly in Telugu characters, with Kannada ones too; they record the donations to the temple.",
    "beats": [
     109,
     110,
@@ -650,11 +661,11 @@
    ],
    "status": "fact",
    "sources": [
+    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
     "https://whc.unesco.org/en/tentativelists/6607/",
-    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt",
-    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple"
+    "https://archive.org/stream/anantapurvolume00frangoog/anantapurvolume00frangoog_djvu.txt"
    ],
-   "quote": "About 20 inscriptions are engraved on prakara walls of Sri Veerabhadra temple and majority of these belong to the reign of Achyutaraya Maharaya"
+   "quote": "This conclusion is supported by the presence of around 20 inscriptions found within the temple complex"
   },
   {
    "claim": "Legend: Virupanna was ordered blinded for spending treasury money; two dark stains on the wall are said to be from his eyes and once 'sweated blood'.",
@@ -693,7 +704,8 @@
   {
    "claim": "Another story derives the name from 'lepa akshi' (embalmed / painted eye).",
    "beats": [
-    122
+    122,
+    123
    ],
    "status": "legend",
    "sources": [
@@ -701,18 +713,6 @@
     "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple"
    ],
    "quote": "Another story suggests the name originates from 'lepa akshi,' which translates to 'embalmed eye' in Telugu."
-  },
-  {
-   "claim": "UNESCO's file says the origin of the name is hard to know because of the several stories.",
-   "beats": [
-    123
-   ],
-   "status": "fact",
-   "sources": [
-    "https://whc.unesco.org/en/tentativelists/6607/",
-    "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple"
-   ],
-   "quote": "Due to several stories signifying the meaning of the name of the village, it is difficult to understand its origin."
   },
   {
    "claim": "The kalyana mandapa was never finished and has no roof.",
@@ -1046,8 +1046,8 @@
    ]
   },
   {
-   "narration": "ఆ అరుపు విని, ఒక ముసలి పక్షి రెక్కలు విప్పింది. దాని పేరు జటాయువు.",
-   "narration_roman": "Aa arupu vini, oka musali pakshi rekkalu vippindhi. Daani peru Jataayuvu.",
+   "narration": "ఒక ముసలి పక్షి ఆ అరుపు విని రెక్కలు విప్పింది. దాని పేరు జటాయువు.",
+   "narration_roman": "Oka musali pakshi aa arupu vini rekkalu vippindhi. Daani peru Jataayuvu.",
    "chapter": 1,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1490,8 +1490,8 @@
    ]
   },
   {
-   "narration": "ఆ రోజుల్లో సింహాసనం మీద, అచ్యుత దేవ రాయలు ఉన్నాడు.",
-   "narration_roman": "Aa rojullo simhaasanam meedha, Achyutha Dheva Raayalu unnaadu.",
+   "narration": "సింహాసనం మీద అప్పుడు, అచ్యుత దేవ రాయలు ఉన్నాడు.",
+   "narration_roman": "Simhaasanam meedha appudu, Achyutha Dheva Raayalu unnaadu.",
    "chapter": 2,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1516,8 +1516,8 @@
    ]
   },
   {
-   "narration": "ఆ రాజు దగ్గర, విరుపణ్ణ అనే ఒక అధికారి ఉండేవాడు.",
-   "narration_roman": "Aa raaju dhaggara, Virupanna ane oka adhikaari undevaadu.",
+   "narration": "రాజు దగ్గర, విరుపణ్ణ అనే ఒక అధికారి ఉండేవాడు.",
+   "narration_roman": "Raaju dhaggara, Virupanna ane oka adhikaari undevaadu.",
    "chapter": 2,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1678,10 +1678,10 @@
    "chapter": 2,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
-   "visual": "File:Sri Pathirakaali Amman, Lord Veerabhadra Swamy Temple Wall Script.JPG",
+   "visual": "File:VEERABHADRA TEMPLE INSIDE PILLARS.jpg",
    "shots": [
     {
-     "search": "File:Sri Pathirakaali Amman, Lord Veerabhadra Swamy Temple Wall Script.JPG",
+     "search": "File:VEERABHADRA TEMPLE INSIDE PILLARS.jpg",
      "pick": 1,
      "motion": "pan_right"
     }
@@ -1854,10 +1854,10 @@
    "chapter": 2,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
-   "visual": "File:Lepakshi pillar sculpter 1.jpg",
+   "visual": "File:Virabhadra temple sculpture.JPG",
    "shots": [
     {
-     "search": "File:Lepakshi pillar sculpter 1.jpg",
+     "search": "File:Virabhadra temple sculpture.JPG",
      "pick": 1,
      "motion": "zoom_in"
     },
@@ -1901,8 +1901,8 @@
    ]
   },
   {
-   "narration": "లోపల ఒకే వేదిక మీద మూడు గుడులు. వీరభద్రుడు, పాపనాశేశ్వరుడు, రఘునాథుడు.",
-   "narration_roman": "Lopala oke vedhika meedha muudu gudulu. Veerabhadhrudu, Paapanaasheshwarudu, Raghunaathudu.",
+   "narration": "లోపల ఉన్నది ఒక్క గుడి కాదు. వీరభద్రుడు, పాపనాశేశ్వరుడు, రఘునాథుడు.",
+   "narration_roman": "Lopala unnadhi okka gudi kaadhu. Veerabhadhrudu, Paapanaasheshwarudu, Raghunaathudu.",
    "chapter": 3,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1910,21 +1910,21 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "UNESCO World Heritage Centre: Tentative List 6607 (2022)",
-     "source": "https://whc.unesco.org/en/tentativelists/6607/",
-     "headline": "THREE SHRINES",
+     "title": "Incredible India (Ministry of Tourism): Lepakshi Temple",
+     "source": "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
+     "headline": "MANY SHRINES",
      "paragraphs": [
-      "The temple is built in trikuta style, initially with two shrines - Veerabhadra and Papanaseswara sharing a common platform and a pillared maha-mandapa ."
+      "the temple complex has shrines dedicated to Papanasesvara, Raghunatha, Parvati, Ramalinga, and Hanumalinga, in addition to Veerabhadra."
      ],
      "highlight": [
-      "built in trikuta style"
+      "in addition to Veerabhadra"
      ]
     }
    }
   },
   {
-   "narration": "ఇంకా పార్వతి, రామలింగ, హనుమలింగ సన్నిధులు. ఇది ఒక చిన్న గుడుల ఊరే.",
-   "narration_roman": "Inkaa Paarvathi, Raamalinga, Hanumalinga sannidhulu. Idhi oka chinna gudula oore.",
+   "narration": "ఇంకా పార్వతి, రామలింగ, హనుమలింగ సన్నిధులు కూడా. ఇది ఒక చిన్న గుడుల ఊరే.",
+   "narration_roman": "Inkaa Paarvathi, Raamalinga, Hanumalinga sannidhulu kuudaa. Idhi oka chinna gudula oore.",
    "chapter": 3,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -1997,15 +1997,15 @@
    "chapter": 3,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
-   "visual": "File:Lepakshi pillar sculpter 1.jpg",
+   "visual": "File:Virabhadra temple sculpture.JPG",
    "shots": [
     {
-     "search": "File:Lepakshi pillar sculpter 1.jpg",
+     "search": "File:Virabhadra temple sculpture.JPG",
      "pick": 1,
      "motion": "pan_left"
     },
     {
-     "search": "File:Dancer in lepakshi temple.jpg",
+     "search": "File:Celestial Dancer , Veerabhadra Temple, Lepakshi.jpg",
      "pick": 1,
      "motion": "zoom_in",
      "cue": "శిల్పాలే"
@@ -2028,9 +2028,9 @@
       "label": "DANCERS"
      },
      "right": {
-      "search": "File:Lepakshi pillar sculpter 1.jpg",
+      "search": "File:Virabhadra temple sculpture.JPG",
       "pick": 1,
-      "label": "MUSICIANS"
+      "label": "CARVED PILLARS"
      }
     }
    }
@@ -2103,15 +2103,15 @@
    ]
   },
   {
-   "narration": "సున్నం కలిపిన రంగులతో, ప్లాస్టర్ మీద వేసిన ఫ్రెస్కో సెక్కో బొమ్మలు ఇవి.",
-   "narration_roman": "Sunnam kalipina rangulatho, plaster meedha vesina fresco secco bommalu ivi.",
+   "narration": "సున్నం కలిపిన ప్లాస్టర్ పూర్తిగా ఆరాకే, దాని మీద రంగులు వేశారు.",
+   "narration_roman": "Sunnam kalipina plaster puurthigaa aaraake, daani meedha rangulu vesaaru.",
    "chapter": 3,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
-   "visual": "File:16th century Virabhadra temple, Lepakshi, Vijayanagara era Murals.jpg",
+   "visual": "File:Ceiling paint showing stories on Lepakshi temple ceiling.JPG",
    "shots": [
     {
-     "search": "File:16th century Virabhadra temple, Lepakshi, Vijayanagara era Murals.jpg",
+     "search": "File:Ceiling paint showing stories on Lepakshi temple ceiling.JPG",
      "pick": 1,
      "motion": "zoom_in"
     },
@@ -2130,13 +2130,13 @@
      },
      "motion": "zoom_in",
      "label": "FRESCO SECCO",
-     "cue": "ఫ్రెస్కో"
+     "cue": "రంగులు"
     }
    ]
   },
   {
-   "narration": "ఆ కాలం నాటి ఫ్రెస్కోల్లో, ఇప్పుడు మిగిలినవి ఇవే అని యునెస్కో ఫైల్ చెబుతోంది.",
-   "narration_roman": "Aa kaalam naati frescollo, ippudu migilinavi ive ani UNESCO file chebuthondhi.",
+   "narration": "టూరిజం మినిస్ట్రీ ప్రకారం, ఆ కాలం నాటి ఫ్రెస్కోల్లో ఇప్పుడు మిగిలినవి ఇవే.",
+   "narration_roman": "Tourism ministry prakaaram, aa kaalam naati frescollo ippudu migilinavi ive.",
    "chapter": 3,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -2144,14 +2144,14 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "UNESCO World Heritage Centre: Tentative List 6607 (2022)",
-     "source": "https://whc.unesco.org/en/tentativelists/6607/",
+     "title": "Incredible India (Ministry of Tourism): Lepakshi Temple",
+     "source": "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
      "headline": "THE ONLY ONES LEFT",
      "paragraphs": [
-      "The temple bears witness to the only surviving fresco paintings of mid Vijayanagara Period."
+      "Remarkably, the temple houses the only surviving fresco paintings from this era, making it a true gem for art enthusiasts."
      ],
      "highlight": [
-      "the only surviving fresco paintings of mid Vijayanagara Period"
+      "the only surviving fresco paintings from this era"
      ]
     }
    }
@@ -2223,8 +2223,8 @@
    ]
   },
   {
-   "narration": "అందులో విరుపణ్ణ, అతని అన్నదమ్ములు, వీరభద్రుడికి మొక్కుతూ కనిపిస్తారు!",
-   "narration_roman": "Andhulo Virupanna, athani annadhammulu, Veerabhadhrudiki mokkuthuu kanipisthaaru!",
+   "narration": "భారీ వీరభద్రుడి బొమ్మ పక్కనే, గుడి కట్టించిన విరుపణ్ణ కూడా కనిపిస్తాడు!",
+   "narration_roman": "Bhaaree Veerabhadhrudi bomma pakkane, gudi kattinchina Virupanna kuudaa kanipisthaadu!",
    "chapter": 3,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -2238,7 +2238,7 @@
     },
     {
      "still": {
-      "subject": "a faded 16th-century ceiling mural of three men in tall turbans with folded hands before a fierce god",
+      "subject": "a faded 16th-century ceiling mural of a man in a tall turban with folded hands beside a colossal fierce god",
       "moment": "light falls on the painted figures",
       "people": "no people visible",
       "setting": "inside the open natya mandapa of Lepakshi temple: rows of richly carved grey granite pillars, a flat stone ceiling covered in faded 16th-century Vijayanagara murals in ochre, red, black and white, worn stone floor",
@@ -2252,7 +2252,7 @@
      "motion": "zoom_in",
      "label": "VIRUPANNA ON THE ROOF",
      "label_te": "పైకప్పు మీద విరుపణ్ణ",
-     "cue": "మొక్కుతూ"
+     "cue": "విరుపణ్ణ"
     }
    ]
   },
@@ -2655,8 +2655,8 @@
    ]
   },
   {
-   "narration": "బ్రిటిష్ కాలంలో ఒక ఇంజనీర్ గురించి, లేపాక్షిలో ఒక వింత కథ వినిపిస్తుంది.",
-   "narration_roman": "British kaalamlo oka engineer gurinchi, Lepaakshilo oka vintha katha vinipisthundhi.",
+   "narration": "ఒక బ్రిటిష్ ఇంజనీర్ ఈ స్తంభాన్ని కదిపాడట. లేపాక్షిలో వినిపించే వింత కథ ఇది.",
+   "narration_roman": "Oka British engineer ee sthambhaanni kadhipaadata. Lepaakshilo vinipinche vintha katha idhi.",
    "chapter": 4,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -2741,8 +2741,8 @@
    ]
   },
   {
-   "narration": "ఇంకో వెర్షన్ ఇంకా షాక్. ఆ దెబ్బకి ఇంకో పది స్తంభాలు కూడా కదిలాయట!",
-   "narration_roman": "Inko version inkaa shock. Aa dhebbaki inko padhi sthambhaalu kuudaa kadhilaayata!",
+   "narration": "ఇంకో కథ ఇంకా షాక్. ఆ దెబ్బకి ఇంకో పది స్తంభాలు కూడా కదిలాయట!",
+   "narration_roman": "Inko katha inkaa shock. Aa dhebbaki inko padhi sthambhaalu kuudaa kadhilaayata!",
    "chapter": 4,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -2864,8 +2864,8 @@
    ]
   },
   {
-   "narration": "ఆ లైన్ ఏంటో, ఈ వీడియో చివర్లో చూపిస్తాను. అప్పటిదాకా మీరూ ఒక గెస్ చేయండి.",
-   "narration_roman": "Aa line ento, ee video chivarlo chuupisthaanu. Appatidhaakaa meeruu oka guess cheyandi.",
+   "narration": "ఈ వీడియో చివర్లో ఆ లైన్ చూపిస్తాను. అప్పటిదాకా మీరూ ఒక గెస్ చేయండి.",
+   "narration_roman": "Ee video chivarlo aa line chuupisthaanu. Appatidhaakaa meeruu oka guess cheyandi.",
    "chapter": 4,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -3183,8 +3183,8 @@
    ]
   },
   {
-   "narration": "ఆ నంది ఎదురుచూస్తున్న నాగలింగం దగ్గరికి, ఇప్పుడు మనమూ వెళ్దాం.",
-   "narration_roman": "Aa Nandhi edhuruchuusthunna Naagalingam dhaggariki, ippudu manamuu veldhaam.",
+   "narration": "నంది ఎదురుచూస్తున్న ఆ నాగలింగం దగ్గరికి, ఇప్పుడు మనమూ వెళ్దాం.",
+   "narration_roman": "Nandhi edhuruchuusthunna aa Naagalingam dhaggariki, ippudu manamuu veldhaam.",
    "chapter": 5,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -3495,7 +3495,7 @@
        "at": 3.0
       },
       {
-       "text": "అచ్యుత రాయల కాలం",
+       "text": "దానాల వివరాలు",
        "ok": true,
        "at": 4.2
       }
@@ -3504,17 +3504,29 @@
    }
   },
   {
-   "narration": "చాలా వరకు అచ్యుత రాయల కాలం నాటివే. ఎవరెవరు ఏమేం దానాలు ఇచ్చారో అవి చెబుతాయి.",
-   "narration_roman": "Chaalaa varaku Achyutha Raayala kaalam naative. Evarevaru emem dhaanaalu icchaaro avi chebuthaayi.",
+   "narration": "గుడికి ఎవరెవరు ఏమేం దానాలు ఇచ్చారో, ఆ రాతలే చెబుతాయి.",
+   "narration_roman": "Gudiki evarevaru emem dhaanaalu icchaaro, aa raathale chebuthaayi.",
    "chapter": 5,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
-   "visual": "File:Sri Pathirakaali Amman, Lord Veerabhadra Swamy Temple Wall Script.JPG",
+   "visual": "long lines of old Telugu-Kannada letters carved on the outer granite wall of a temple",
    "shots": [
     {
-     "search": "File:Sri Pathirakaali Amman, Lord Veerabhadra Swamy Temple Wall Script.JPG",
-     "pick": 1,
-     "motion": "zoom_in"
+     "still": {
+      "subject": "long lines of old Telugu-Kannada letters carved on the outer granite wall of a temple",
+      "moment": "low sunlight rakes across the carved letters",
+      "people": "no people visible",
+      "setting": "Lepakshi Veerabhadra Temple, Andhra Pradesh: a 16th-century Vijayanagara-style granite temple on a low bare grey granite hill shaped like a tortoise back, plain grey stone walls with carved bands, outer stone wall",
+      "weather": "clear dry weather, deep blue sky, a few white clouds",
+      "light": "warm late-afternoon sunlight, crisp long shadows",
+      "camera": "close-up along the wall, 50 mm lens",
+      "grade": "warm ochre, saffron and stone-grey tones, gentle contrast",
+      "details": "worn edges, lichen, a few flowers at the foot of the wall",
+      "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, English text, readable signs, a real person's face, gore"
+     },
+     "motion": "zoom_in",
+     "label": "INSCRIPTIONS",
+     "label_te": "శాసనాలు"
     }
    ]
   },
@@ -3524,10 +3536,10 @@
    "chapter": 5,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
-   "visual": "File:Sri Pathirakaali Amman, Lord Veerabhadra Swamy Temple Wall Script.JPG",
+   "visual": "File:Front side of Veerabhadra Temple, Lepakshi.jpg",
    "shots": [
     {
-     "search": "File:Sri Pathirakaali Amman, Lord Veerabhadra Swamy Temple Wall Script.JPG",
+     "search": "File:Front side of Veerabhadra Temple, Lepakshi.jpg",
      "pick": 1,
      "motion": "pan_left"
     }
@@ -3574,8 +3586,8 @@
    ]
   },
   {
-   "narration": "విరుపణ్ణ అనే కోశాధికారి, రాజు లేనప్పుడు ఖజానా డబ్బుతో గుడి కట్టాడని కథ.",
-   "narration_roman": "Virupanna ane koshaadhikaari, raaju lenappudu khajaanaa dabbutho gudi kattaadani katha.",
+   "narration": "ఒక కోశాధికారి రాజు ఖజానా ఖాళీ చేశాడు. ఆ డబ్బుతో, రాజు లేనప్పుడు గుడి కట్టాడని కథ.",
+   "narration_roman": "Oka koshaadhikaari raaju khajaanaa khaalii chesaadu. Aa dabbutho, raaju lenappudu gudi kattaadani katha.",
    "chapter": 6,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -3601,8 +3613,8 @@
    ]
   },
   {
-   "narration": "గుడి దాదాపు పూర్తయింది. కళ్యాణ మండపం పని మాత్రమే మిగిలింది.",
-   "narration_roman": "Gudi dhaadhaapu puurthayindhi. Kalyaana mandapam pani maathrame migilindhi.",
+   "narration": "అతని పేరు విరుపణ్ణ. గుడి దాదాపు పూర్తయింది, కళ్యాణ మండపం పని మాత్రమే మిగిలింది.",
+   "narration_roman": "Athani peru Virupanna. Gudi dhaadhaapu puurthayindhi, kalyaana mandapam pani maathrame migilindhi.",
    "chapter": 6,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -3643,8 +3655,8 @@
    ]
   },
   {
-   "narration": "కోపంతో రాజు ఆజ్ఞ వేశాడు... విరుపణ్ణ కళ్లు పీకేయాలి!",
-   "narration_roman": "Kopamtho raaju aajna vesaadu... Virupanna kallu peekeyaali!",
+   "narration": "కోపంతో రాజు ఆజ్ఞ వేశాడు... విరుపణ్ణ కళ్లు పీకేయాలి! ఎవరూ ఊహించని శిక్ష.",
+   "narration_roman": "Kopamtho raaju aajna vesaadu... Virupanna kallu peekeyaali! Evaruu uuhinchani shiksha.",
    "chapter": 6,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -3716,8 +3728,8 @@
    }
   },
   {
-   "narration": "ఒకప్పుడు వాటి నుంచి రక్తం కారేదట. ఆ మరకలు నిజంగా కళ్లవేనా?",
-   "narration_roman": "Okappudu vaati nunchi raktham kaaredhata. Aa marakalu nijamgaa kallavenaa?",
+   "narration": "ఒకప్పుడు వాటి నుంచి రక్తం కారేదట. ఆ మరకలు నిజంగా కళ్లవేనా, లేక ఇంకేదైనా?",
+   "narration_roman": "Okappudu vaati nunchi raktham kaaredhata. Aa marakalu nijamgaa kallavenaa, leka inkedhainaa?",
    "chapter": 6,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -3785,8 +3797,8 @@
    ]
   },
   {
-   "narration": "కానీ ఒక్క మాటలో చెప్పాలంటే, ఈ పేరు ఎలా వచ్చిందో తేల్చడం కష్టమని యునెస్కో ఫైలే ఒప్పుకుంటుంది.",
-   "narration_roman": "Kaani okka maatalo cheppaalante, ee peru elaa vacchindho thelchadam kashtamani UNESCO file oppukuntundhi.",
+   "narration": "కానీ ఒక్క మాటలో చెప్పాలంటే, పేరు వెనుక ఒక్క కథ కాదు, రెండు. ఏది నిజమో ఎవరూ పక్కాగా చెప్పలేరు.",
+   "narration_roman": "Kaani okka maatalo cheppaalante, peru venuka okka katha kaadhu, rendu. Edhi nijamo evaruu pakkaagaa cheppaleru.",
    "chapter": 6,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
