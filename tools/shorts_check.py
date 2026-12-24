@@ -14,7 +14,7 @@ from ytauto import settings, shorts
 from ytauto.motion_engine import _scene_starts
 
 sys.path.insert(0, str(settings.ROOT / "motion"))
-from pipeline import build as mbuild, sfx_bank  # noqa: E402
+from pipeline import build as mbuild, fact_sheet, sfx_bank  # noqa: E402
 
 PUB, OUT, SR = settings.ROOT / "motion" / "public", settings.ROOT / "shorts_check", 48000
 PICS = sorted(p for p in (PUB / "brand" / "intro").glob("*.jpg"))
@@ -24,6 +24,17 @@ def tone(path: Path, hz: float, secs: float, amp: float) -> None:
     x = (np.sin(2 * np.pi * hz * np.arange(int(secs * SR)) / SR) * amp * 32767).astype("<i2")
     with wave.open(str(path), "wb") as w:
         w.setnchannels(1), w.setsampwidth(2), w.setframerate(SR), w.writeframes(x.tobytes())
+
+
+def card() -> dict:
+    """A real proof card with a marked line: the camera leans to it, which cut the card's sides in a Short (2026-12-24)."""
+    from PIL import Image
+    f = PUB / "run" / "card.jpg"
+    marks = fact_sheet.make("A Guide to the Elura Cave Temples (1900)", "A Guide to the Elura Cave Temples (1900), archive.org",
+                            ["Virabhadra, six-armed, with damru, trisula, and bowl to catch the blood of Ratnasura, for every drop of it "
+                             "that fell to the ground produced another demon like himself"], ["bowl to catch the blood"], f)
+    w, h = Image.open(f).size
+    return {"src": "run/card.jpg", "aspect": w / h, "headline": "Record", "highlights": [{**m, "at": 0.6} for m in marks]}
 
 
 def scenes() -> list[dict]:
@@ -50,7 +61,7 @@ def scenes() -> list[dict]:
             s |= {"backdrop": pic(4), "checklist": {"title": "Proof", "items": [{"text": "మొదటి ఆధారం దొరికింది", "ok": True, "at": 0.2},
                                                                               {"text": "రెండో ఆధారం లేదు", "ok": False, "at": 0.8}]}}
         if kind == "document":
-            s |= {"backdrop": pic(6), "document": {"src": pic(7), "aspect": 1.4, "headline": "Record"}}
+            s |= {"backdrop": pic(6), "document": card()}
         out.append(s)
     return out
 

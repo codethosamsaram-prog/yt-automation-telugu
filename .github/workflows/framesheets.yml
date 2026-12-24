@@ -1,0 +1,23 @@
+# Picture sheets of a finished render (one frame every 3 s, 48 a sheet, left to right), so the whole video can be looked at
+# without downloading its 380 MB: gh workflow run framesheets.yml -f run=<render run id> -f number=<render run number>
+name: framesheets
+on:
+  workflow_dispatch:
+    inputs:
+      run: { description: "render run id", required: true }
+      number: { description: "render run number (artifact video-<number>)", required: true }
+permissions: { contents: read, actions: read }
+jobs:
+  sheets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { GH_TOKEN: "${{ github.token }}", RUN: "${{ inputs.run }}", NUM: "${{ inputs.number }}" }
+    steps:
+      - run: gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n "video-$NUM" -D v
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          f=$(find v -name final_video.mp4 | head -1); mkdir -p out
+          ffmpeg -v error -i "$f" -vf "fps=1/3,scale=320:-2,tile=8x6:padding=4" -q:v 4 out/sheet_%02d.jpg
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with: { name: framesheets, path: out/*.jpg, retention-days: 7 }
