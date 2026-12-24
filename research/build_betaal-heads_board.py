@@ -1296,6 +1296,8 @@ board["shorts"] = [
 
 out = Path(__file__).resolve().parents[1] / "boards" / "queue" / "betaal-heads.json"
 out.parent.mkdir(parents=True, exist_ok=True)
+if out.exists():
+    raise SystemExit("The queue JSON was edited by hand after this builder ran (2026-12-24); edit the JSON instead.")
 out.write_text(json.dumps(board, ensure_ascii=False, indent=1), encoding="utf-8")
 shots = [s for b in beats for s in b.get("shots", [])]
 vids = [s for s in shots if s.get("clip")]

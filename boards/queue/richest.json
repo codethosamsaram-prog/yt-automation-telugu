@@ -795,8 +795,8 @@
    ]
   },
   {
-   "narration": "ఇంకో రాజు... ఐదేళ్లకోసారి తన సంపదంతా దానం చేసేశాడు.",
-   "narration_roman": "Inko raaju... aidhellakosaari thana sampadhanthaa dhaanam chesesaadu.",
+   "narration": "ఇంకో రాజు ఐదేళ్లకోసారి తన సంపదంతా దానం చేసేశాడు.",
+   "narration_roman": "Inko raaju aidhellakosaari thana sampadhanthaa dhaanam chesesaadu.",
    "chapter": 0,
    "search": "Prayagraj Sangam",
    "visual_type": "ai_image",
@@ -845,8 +845,8 @@
    "callout_sub": "కైరోలో బంగారం ధర పతనం"
   },
   {
-   "narration": "ఈ రోజు మనం చేసేది ఇరవై ఒక్క శతాబ్దాల ప్రయాణం... రెండు వేల ఏళ్లు!",
-   "narration_roman": "Ee roju manam chesedhi iravai okka shathaabdhaala prayaanam... rendu vela ellu!",
+   "narration": "ఈ రోజు మనం చేసేది ఇరవై ఒక్క శతాబ్దాల ప్రయాణం, రెండు వేల ఏళ్లు.",
+   "narration_roman": "Ee roju manam chesedhi iravai okka shathaabdhaala prayaanam, rendu vela ellu.",
    "chapter": 0,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -897,34 +897,34 @@
    ]
   },
   {
-   "narration": "ఈ లిస్ట్‌లో ఒకరు... మన హైదరాబాద్ వాళ్లు! ఎవరో చివర్లో తెలుస్తుంది.",
-   "narration_roman": "Ee list lo okaru... mana Hyderabad vaallu! Evaro chivarlo thelusthundhi.",
+   "narration": "ఈ లిస్ట్‌లో మన దేశం పేరు కూడా ఉంది. అదీ ఒక్కసారి కాదు!",
+   "narration_roman": "Ee list lo mana dhesham peru kooda undhi. Adhee okkasaari kaadhu!",
    "chapter": 0,
-   "search": "Charminar Hyderabad night",
+   "search": "ancient Indian gold coins",
    "visual_type": "ai_image",
-   "visual": "the Charminar at night with a faint gold glow, a mysterious silhouette on a balcony nearby",
+   "visual": "heaps of old Indian gold coins and pearls on a carved stone temple floor beside an oil lamp",
    "shots": [
     {
      "still": {
-      "subject": "the Charminar at night with a faint gold glow, a mysterious silhouette on a balcony nearby",
-      "moment": "the hidden Hyderabad connection",
-      "people": "a dark silhouette of a man in a cap, no face",
-      "setting": "1930s Hyderabad, Deccan: the King Kothi palace and Chowmahalla-style courtyards, Charminar on the skyline, guards in old Hyderabad State uniforms",
-      "weather": "clear night",
-      "light": "cold blue moonlight with warm candle accents",
-      "camera": "low angle wide shot, 24 mm lens",
+      "subject": "heaps of old Indian gold coins and pearls on a carved stone temple floor beside an oil lamp",
+      "moment": "India is on the list too",
+      "people": "nobody in the frame",
+      "setting": "a pillared stone hall of an old South Indian temple, carved granite columns, brass lamps, worn floor slabs",
+      "weather": "still air indoors",
+      "light": "warm oil lamp glow from the left, deep soft shadows",
+      "camera": "low angle close shot, 35 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "the four minarets lit warm gold, a dark figure in a cap, mist",
-      "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
+      "details": "round hand-struck gold coins without readable writing, loose pearls, a brass plate, drifting dust in the light",
+      "avoid": "people, faces, modern objects, plastic, English text, watermarks, logos, cartoon style"
      },
      "motion": "zoom_in",
-     "label": "HYDERABAD?"
+     "label": "INDIA"
     }
    ]
   },
   {
-   "narration": "కానీ ముందు ఒక నిజం... పాత కాలం సంపదను ఎవరూ కచ్చితంగా లెక్కపెట్టలేరు.",
-   "narration_roman": "Kaani mundhu oka nijam... paatha kaalam sampadhanu evaroo kacchithamgaa lekkapettaleru.",
+   "narration": "కానీ ముందు ఒక నిజం. పాత కాలం సంపదను ఎవరూ కచ్చితంగా లెక్కపెట్టలేరు.",
+   "narration_roman": "Kaani mundhu oka nijam. paatha kaalam sampadhanu evaroo kacchithamgaa lekkapettaleru.",
    "chapter": 0,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -948,8 +948,8 @@
    ]
   },
   {
-   "narration": "అందుకే మనం చెప్పేది... ఆ కాలం సాక్షుల మాటలు, చరిత్రకారుల అంచనాలు మాత్రమే.",
-   "narration_roman": "Andhuke manam cheppedhi... aa kaalam saakshula maatalu, charithrakaarula anchanaalu maathrame.",
+   "narration": "అందుకే మనం చెప్పేది ఆ కాలం సాక్షుల మాటలు, చరిత్రకారుల అంచనాలు మాత్రమే.",
+   "narration_roman": "Andhuke manam cheppedhi aa kaalam saakshula maatalu, charithrakaarula anchanaalu maathrame.",
    "chapter": 0,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -973,8 +973,8 @@
    ]
   },
   {
-   "narration": "మొదటి శతాబ్దం. మన ప్రయాణం మొదలయ్యేది రోమ్‌లో. మొదటి చక్రవర్తి... అగస్టస్.",
-   "narration_roman": "Modhati shathaabdham. Mana prayaanam modhalayyedhi Rome lo. Modhati chakravarthi... Augustus.",
+   "narration": "మొదటి శతాబ్దం. మన ప్రయాణం మొదలయ్యేది రోమ్‌లో. మొదటి చక్రవర్తి అగస్టస్.",
+   "narration_roman": "Modhati shathaabdham. Mana prayaanam modhalayyedhi Rome lo. Modhati chakravarthi Augustus.",
    "chapter": 1,
    "search": "Roman Forum",
    "visual_type": "ai_image",
@@ -998,8 +998,8 @@
    ]
   },
   {
-   "narration": "ఆయన తన పనులన్నీ ఒక శాసనంలో రాయించాడు. దాని పేరు... రెస్ గెస్టే.",
-   "narration_roman": "Aayana thana panulannee oka shaasanamlo raayinchaadu. Dhaani peru... Res Gestae.",
+   "narration": "ఆయన తన పనులన్నీ ఒక శాసనంలో రాయించాడు. దాని పేరు రెస్ గెస్టే.",
+   "narration_roman": "Aayana thana panulannee oka shaasanamlo raayinchaadu. Dhaani peru Res Gestae.",
    "chapter": 1,
    "search": "Monumentum Ancyranum",
    "visual_type": "ai_image",
@@ -1023,8 +1023,8 @@
    ]
   },
   {
-   "narration": "ఆ శాసనాన్ని రెండు కంచు స్తంభాల మీద చెక్కించి... రోమ్‌లో నిలబెట్టారు.",
-   "narration_roman": "Aa shaasanaanni rendu kanchu sthambhaala meedha chekkinchi... Romlo nilabettaaru.",
+   "narration": "ఆ శాసనాన్ని రెండు కంచు స్తంభాల మీద చెక్కించి, రోమ్‌లో నిలబెట్టారు.",
+   "narration_roman": "Aa shaasanaanni rendu kanchu sthambhaala meedha chekkinchi, Romlo nilabettaaru.",
    "chapter": 1,
    "search": "Monumentum Ancyranum",
    "visual_type": "ai_image",
@@ -1072,8 +1072,8 @@
    "callout_sub": "సెస్టర్సెస్, సొంత ఆస్తి నుంచి"
   },
   {
-   "narration": "నూట డెబ్బై మిలియన్ సెస్టర్సెస్! అది కూడా ఒక్కసారి ఇచ్చిన కానుక.",
-   "narration_roman": "Noota debbhai million sestertii! Adhi kooda okkasaari icchina kaanuka.",
+   "narration": "నూట డెబ్బై మిలియన్ సెస్టర్సెస్! అది కూడా ఒక్కసారి ఇచ్చిన కానుక. మామూలు విషయం కాదు.",
+   "narration_roman": "Noota debbhai million sestertii! Adhi kooda okkasaari icchina kaanuka. Maamoolu vishayam kaadhu.",
    "chapter": 1,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -1097,8 +1097,8 @@
    ]
   },
   {
-   "narration": "ఇరవై ఏళ్లకు పైగా సేవ చేసిన సైనికులకు... బహుమతులు ఇవ్వడానికే ఆ ఖజానా పెట్టాడు.",
-   "narration_roman": "Iravai ellaku paigaa seva chesina sainikulaku... bahumathulu ivvadaanike aa khajaanaa pettaadu.",
+   "narration": "ఇరవై ఏళ్లకు పైగా సేవ చేసిన సైనికులకు బహుమతులు ఇవ్వడానికే ఆ ఖజానా పెట్టాడు.",
+   "narration_roman": "Iravai ellaku paigaa seva chesina sainikulaku bahumathulu ivvadaanike aa khajaanaa pettaadu.",
    "chapter": 1,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -1122,8 +1122,8 @@
    ]
   },
   {
-   "narration": "అంతేకాదు... నాలుగుసార్లు ప్రభుత్వ ఖజానాకే తన సొంత డబ్బు ఇచ్చాడు.",
-   "narration_roman": "Anthekaadhu... naalugusaarlu prabhuthva khajaanaake thana sontha dabbu ichchaadu.",
+   "narration": "అంతేకాదు, నాలుగుసార్లు ప్రభుత్వ ఖజానాకే తన సొంత డబ్బు ఇచ్చాడు.",
+   "narration_roman": "Anthekaadhu, naalugusaarlu prabhuthva khajaanaake thana sontha dabbu ichchaadu.",
    "chapter": 1,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -1147,8 +1147,8 @@
    ]
   },
   {
-   "narration": "మొత్తం నూట యాభై మిలియన్ సెస్టర్సెస్... ఒకే ఏడాదిలో ఎనభై రెండు గుడులు కూడా మళ్లీ కట్టించాడు!",
-   "narration_roman": "Mottham noota yaabhai million sestertses... oke edaadhilo enabhai rendu gudulu kooda malli kattinchaadu!",
+   "narration": "మొత్తం నూట యాభై మిలియన్ సెస్టర్సెస్, ఒకే ఏడాదిలో ఎనభై రెండు గుడులు కూడా మళ్లీ కట్టించాడు!",
+   "narration_roman": "Mottham noota yaabhai million sestertses, oke edaadhilo enabhai rendu gudulu kooda malli kattinchaadu!",
    "chapter": 1,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -1234,8 +1234,8 @@
    }
   },
   {
-   "narration": "సెనేటర్లు ఆయన అనుమతి లేకుండా... ఈజిప్ట్‌లో అడుగు కూడా పెట్టకూడదు!",
-   "narration_roman": "Senatorlu aayana anumathi lekundaa... Egypt lo adugu kooda pettakoodadhu!",
+   "narration": "సెనేటర్లు ఆయన అనుమతి లేకుండా ఈజిప్ట్‌లో అడుగు కూడా పెట్టకూడదు!",
+   "narration_roman": "Senatorlu aayana anumathi lekundaa Egypt lo adugu kooda pettakoodadhu!",
    "chapter": 1,
    "search": "Alexandria harbour ancient",
    "visual_type": "ai_image",
@@ -1259,8 +1259,8 @@
    ]
   },
   {
-   "narration": "రెండో శతాబ్దం. ఈసారి రాజు కాదు... ఏథెన్స్‌లో ఒక పౌరుడు, హెరోడెస్ అటికస్.",
-   "narration_roman": "Rendo shathaabdham. Eesaari raaju kaadhu... Athens lo oka pourudu, Herodes Atticus.",
+   "narration": "రెండో శతాబ్దం. ఈసారి రాజు కాదు, ఏథెన్స్‌లో ఒక పౌరుడు, హెరోడెస్ అటికస్.",
+   "narration_roman": "Rendo shathaabdham. Eesaari raaju kaadhu, Athens lo oka pourudu, Herodes Atticus.",
    "chapter": 1,
    "search": "Herodes Atticus",
    "visual_type": "ai_image",
@@ -1284,8 +1284,8 @@
    ]
   },
   {
-   "narration": "కథ ప్రకారం... ఆయన తండ్రికి ఇంట్లోనే ఒక పెద్ద నిధి దొరికిందట!",
-   "narration_roman": "Katha prakaaram... aayana thandriki intlone oka pedda nidhi dhorikindhata!",
+   "narration": "కథ ప్రకారం, ఆయన తండ్రికి ఇంట్లోనే ఒక పెద్ద నిధి దొరికిందట!",
+   "narration_roman": "Katha prakaaram, aayana thandriki intlone oka pedda nidhi dhorikindhata!",
    "chapter": 1,
    "search": "Herodes Atticus",
    "visual_type": "ai_image",
@@ -1311,8 +1311,8 @@
    ]
   },
   {
-   "narration": "కథ ప్రకారం ఆయన చక్రవర్తికి ఉత్తరం రాశాడు... నిధి దొరికింది, ఏం చేయాలి? జవాబు: వాడుకో!",
-   "narration_roman": "Katha prakaaram aayana chakravarthiki uttharam raasaadu... nidhi dhorikindhi, em cheyaali? Javaabu: vaaduko!",
+   "narration": "కథ ప్రకారం ఆయన చక్రవర్తికి ఉత్తరం రాశాడు. నిధి దొరికింది, ఏం చేయాలి? జవాబు: వాడుకో.",
+   "narration_roman": "Katha prakaaram aayana chakravarthiki uttharam raasaadu. nidhi dhorikindhi, em cheyaali? Javaabu: vaaduko.",
    "chapter": 1,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -1336,8 +1336,8 @@
    ]
   },
   {
-   "narration": "కానీ అటికస్ భయపడ్డాడు... ఇది నా స్థాయికి మించిన నిధి అని మళ్లీ రాశాడట.",
-   "narration_roman": "Kaani Atticus bhayapaddaadu... idhi naa sthaayiki minchina nidhi ani malli raashaadata.",
+   "narration": "కానీ అటికస్ భయపడ్డాడు. ఇది నా స్థాయికి మించిన నిధి అని మళ్లీ రాశాడట.",
+   "narration_roman": "Kaani Atticus bhayapaddaadu. idhi naa sthaayiki minchina nidhi ani malli raashaadata.",
    "chapter": 1,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -1384,8 +1384,8 @@
    }
   },
   {
-   "narration": "ఆ డబ్బుతో ఏథెన్స్‌లో పాలరాతి స్టేడియం కట్టించాడు... కేవలం నాలుగేళ్లలో!",
-   "narration_roman": "Aa dabbutho Athens lo paalaraathi stadium kattinchaadu... kevalam naalugellalo!",
+   "narration": "ఆ డబ్బుతో ఏథెన్స్‌లో పాలరాతి స్టేడియం కట్టించాడు, కేవలం నాలుగేళ్లలో.",
+   "narration_roman": "Aa dabbutho Athens lo paalaraathi stadium kattinchaadu, kevalam naalugellalo.",
    "chapter": 1,
    "search": "Panathenaic Stadium",
    "visual_type": "ai_image",
@@ -1418,8 +1418,8 @@
    ]
   },
   {
-   "narration": "చనిపోయిన భార్య రెజిల్లా జ్ఞాపకంగా... దేవదారు కప్పుతో ఒక సంగీత మందిరం కట్టాడు.",
-   "narration_roman": "Chanipoyina bhaarya Regilla gnyaapakamgaa... dhevadhaaru kapputho oka sangeetha mandhiram kattaadu.",
+   "narration": "చనిపోయిన భార్య రెజిల్లా జ్ఞాపకంగా, దేవదారు కప్పుతో ఒక సంగీత మందిరం కట్టాడు.",
+   "narration_roman": "Chanipoyina bhaarya Regilla gnyaapakamgaa, dhevadhaaru kapputho oka sangeetha mandhiram kattaadu.",
    "chapter": 1,
    "search": "Odeon of Herodes Atticus",
    "visual_type": "ai_image",
@@ -1433,8 +1433,8 @@
    ]
   },
   {
-   "narration": "తన వీలునామాలో... ప్రతి ఏథెన్స్ పౌరుడికీ ఏటా ఒక మినా ఇవ్వమని రాశాడని అంటారు.",
-   "narration_roman": "Thana veelunaamaalo... prathi Athens pourudikee etaa oka mina ivvamani raashaadani antaaru.",
+   "narration": "తన వీలునామాలో, ప్రతి ఏథెన్స్ పౌరుడికీ ఏటా ఒక మినా ఇవ్వమని రాశాడని అంటారు.",
+   "narration_roman": "Thana veelunaamaalo, prathi Athens pourudikee etaa oka mina ivvamani raashaadani antaaru.",
    "chapter": 1,
    "search": "Odeon of Herodes Atticus",
    "visual_type": "ai_image",
@@ -1458,8 +1458,8 @@
    ]
   },
   {
-   "narration": "కానీ ట్విస్ట్... తాతల కాలం నాటి అప్పుల లెక్కలు చూపించి, చాలామందికి ఏమీ ఇవ్వలేదట!",
-   "narration_roman": "Kaani twist... thaathala kaalam naati appula lekkalu choopinchi, chaalaamandhiki emee ivvaledhata!",
+   "narration": "కానీ చివరికి, తాతల కాలం నాటి అప్పుల లెక్కలు చూపించి, చాలామందికి ఏమీ ఇవ్వలేదట!",
+   "narration_roman": "Kaani chivariki, thaathala kaalam naati appula lekkalu choopinchi, chaalaamandhiki emee ivvaledhata!",
    "chapter": 1,
    "search": "Odeon of Herodes Atticus",
    "visual_type": "ai_image",
@@ -1483,8 +1483,8 @@
    ]
   },
   {
-   "narration": "మూడో శతాబ్దం... ఇక్కడ ట్విస్ట్. ఈ శతాబ్దంలో సంపాదించినవాళ్ల కంటే, కోల్పోయినవాళ్లే ఎక్కువ.",
-   "narration_roman": "Moodo shathaabdham... ikkada twist. Ee shathaabdhamlo sampaadhinchinavaalla kante, kolpoyinavaalle ekkuva.",
+   "narration": "మూడో శతాబ్దం. ఇక్కడ సీన్ రివర్స్ అయ్యింది. సంపాదించినవాళ్ల కంటే, కోల్పోయినవాళ్లే ఎక్కువ.",
+   "narration_roman": "Moodo shathaabdham. Ikkada scene reverse ayyindhi. Sampaadhinchinavaalla kante, kolpoyinavaalle ekkuva.",
    "chapter": 1,
    "search": "Roman soldiers",
    "visual_type": "ai_image",
@@ -1508,8 +1508,8 @@
    ]
   },
   {
-   "narration": "సైన్యానికి జీతాలు ఇవ్వలేక... చక్రవర్తులు నాణేల్లో వెండిని తగ్గించేశారు.",
-   "narration_roman": "Sainyaaniki jeethaalu ivvaleka... chakravarthulu naanellO vendini thagginchesaaru.",
+   "narration": "సైన్యానికి జీతాలు ఇవ్వలేక, చక్రవర్తులు నాణేల్లో వెండిని తగ్గించేశారు.",
+   "narration_roman": "Sainyaaniki jeethaalu ivvaleka, chakravarthulu naanellO vendini thagginchesaaru.",
    "chapter": 1,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -1533,8 +1533,8 @@
    ]
   },
   {
-   "narration": "ఒకప్పుడు స్వచ్ఛమైన వెండి నాణెం... రెండు వందల డెబ్బై నాటికి దాదాపు రాగి ముక్క!",
-   "narration_roman": "Okappudu svachchamaina vendi naanem... rendu vandhala debbhai naatiki dhaadhaapu raagi mukka!",
+   "narration": "ఒకప్పుడు స్వచ్ఛమైన వెండి నాణెం, రెండు వందల డెబ్బై నాటికి దాదాపు రాగి ముక్క!",
+   "narration_roman": "Okappudu svachchamaina vendi naanem, rendu vandhala debbhai naatiki dhaadhaapu raagi mukka!",
    "chapter": 1,
    "search": "antoninianus coin",
    "visual_type": "ai_image",
@@ -1560,8 +1560,8 @@
    }
   },
   {
-   "narration": "అందుకే మూడో శతాబ్దంలో... ఒక్క కుబేరుడి పేరు కూడా గట్టిగా చెప్పలేం. డబ్బే విలువ కోల్పోయిన కాలం అది.",
-   "narration_roman": "Andhuke moodo shathaabdhamlo... okka kuberudi peru kooda gattigaa cheppalem. Dabbe viluva kolpoyina kaalam adhi.",
+   "narration": "అందుకే మూడో శతాబ్దంలో, ఒక్క కుబేరుడి పేరు కూడా గట్టిగా చెప్పలేం. డబ్బే విలువ కోల్పోయిన కాలం అది.",
+   "narration_roman": "Andhuke moodo shathaabdhamlo, okka kuberudi peru kooda gattigaa cheppalem. Dabbe viluva kolpoyina kaalam adhi.",
    "chapter": 1,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -1585,8 +1585,8 @@
    ]
   },
   {
-   "narration": "నాలుగో శతాబ్దం. కాన్స్టంటైన్ చక్రవర్తి ఒక కొత్త బంగారు నాణెం తెచ్చాడు... సాలిడస్.",
-   "narration_roman": "Naalugo shathaabdham. Constantine chakravarthi oka kottha bangaaru naanem thecchaadu... solidus.",
+   "narration": "నాలుగో శతాబ్దం. కాన్స్టంటైన్ చక్రవర్తి ఒక కొత్త బంగారు నాణెం తెచ్చాడు, సాలిడస్.",
+   "narration_roman": "Naalugo shathaabdham. Constantine chakravarthi oka kottha bangaaru naanem thecchaadu, solidus.",
    "chapter": 1,
    "search": "Constantine solidus",
    "visual_type": "ai_image",
@@ -1611,8 +1611,8 @@
    ]
   },
   {
-   "narration": "ఒక రోమన్ పౌండ్ బంగారంతో... సరిగ్గా డెబ్బై రెండు నాణేలు. నమ్మకమైన డబ్బు తిరిగొచ్చింది.",
-   "narration_roman": "Oka Roman pound bangaaramtho... sariggaa debbhai rendu naanelu. Nammakamaina dabbu thirigocchindhi.",
+   "narration": "ఒక రోమన్ పౌండ్ బంగారంతో, సరిగ్గా డెబ్బై రెండు నాణేలు. నమ్మకమైన డబ్బు తిరిగొచ్చింది.",
+   "narration_roman": "Oka Roman pound bangaaramtho, sariggaa debbhai rendu naanelu. Nammakamaina dabbu thirigocchindhi.",
    "chapter": 1,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -1636,8 +1636,8 @@
    ]
   },
   {
-   "narration": "ఐదో శతాబ్దం. ఇప్పుడు మన దేశం వంతు... గుప్తుల బంగారు కాలం.",
-   "narration_roman": "Aidho shathaabdham. Ippudu mana dhesham vanthu... Gupthula bangaaru kaalam.",
+   "narration": "ఐదో శతాబ్దం. ఇప్పుడు మన దేశం వంతు, గుప్తుల బంగారు కాలం.",
+   "narration_roman": "Aidho shathaabdham. Ippudu mana dhesham vanthu, Gupthula bangaaru kaalam.",
    "chapter": 2,
    "search": "Gupta gold coin",
    "visual_type": "ai_image",
@@ -1661,8 +1661,8 @@
    ]
   },
   {
-   "narration": "చైనా నుంచి ఫాహియాన్ అనే బౌద్ధ యాత్రికుడు... కాలినడకన భారత్ వచ్చాడు.",
-   "narration_roman": "China nunchi Faahiyaan ane bauddha yaathrikudu... kaalinadakana Bhaarath vacchaadu.",
+   "narration": "చైనా నుంచి ఫాహియాన్ అనే బౌద్ధ యాత్రికుడు, కాలినడకన భారత్ వచ్చాడు.",
+   "narration_roman": "China nunchi Faahiyaan ane bauddha yaathrikudu, kaalinadakana Bhaarath vacchaadu.",
    "chapter": 2,
    "search": "Faxian",
    "visual_type": "ai_image",
@@ -1767,8 +1767,8 @@
    ]
   },
   {
-   "narration": "అనాథలు, వికలాంగులు, రోగులు... అందరినీ అక్కడ వైద్యులు ఉచితంగా చూసేవారట.",
-   "narration_roman": "Anaathalu, vikalaangulu, rogulu... andharinee akkada vaidhyulu uchithamgaa choosevaarata.",
+   "narration": "అనాథలు, వికలాంగులు, రోగులు, అందరినీ అక్కడ వైద్యులు ఉచితంగా చూసేవారట.",
+   "narration_roman": "Anaathalu, vikalaangulu, rogulu, andharinee akkada vaidhyulu uchithamgaa choosevaarata.",
    "chapter": 2,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -1792,8 +1792,8 @@
    ]
   },
   {
-   "narration": "ఇంకా ఆశ్చర్యం... అక్కడి రాజు మరణశిక్ష వేయడు, ఎక్కువగా జరిమానాలే వేస్తాడట.",
-   "narration_roman": "Inkaa aashcharyam... akkadi raaju maranashiksha veyadu, ekkuvagaa jarimaanaale vesthaadata.",
+   "narration": "ఇంకా ఆశ్చర్యం, అక్కడి రాజు మరణశిక్ష వేయడు, ఎక్కువగా జరిమానాలే వేస్తాడట.",
+   "narration_roman": "Inkaa aashcharyam, akkadi raaju maranashiksha veyadu, ekkuvagaa jarimaanaale vesthaadata.",
    "chapter": 2,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -1842,8 +1842,8 @@
    ]
   },
   {
-   "narration": "ముందు చక్రవర్తి అనస్టేషియస్... ఖజానా నిండా బంగారం దాచి వెళ్లాడు.",
-   "narration_roman": "Mundhu chakravarthi Anastasius... khajaanaa nindaa bangaaram dhaachi vellaadu.",
+   "narration": "ముందు చక్రవర్తి అనస్టేషియస్, ఖజానా నిండా బంగారం దాచి వెళ్లాడు.",
+   "narration_roman": "Mundhu chakravarthi Anastasius, khajaanaa nindaa bangaaram dhaachi vellaadu.",
    "chapter": 2,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -1867,8 +1867,8 @@
    ]
   },
   {
-   "narration": "రహస్య చరిత్రలో ప్రొకోపియస్ రాశాడు... జస్టీనియన్ ఆ బంగారమంతా ఖర్చు చేసేశాడని!",
-   "narration_roman": "Rahasya charithralo Procopius raasaadu... Justinian aa bangaaramanthaa kharchu chesesaadani!",
+   "narration": "రహస్య చరిత్రలో ప్రొకోపియస్ రాశాడు, జస్టీనియన్ ఆ బంగారమంతా ఖర్చు చేసేశాడని!",
+   "narration_roman": "Rahasya charithralo Procopius raasaadu, Justinian aa bangaaramanthaa kharchu chesesaadani!",
    "chapter": 2,
    "search": "Justinian",
    "visual_type": "ai_image",
@@ -1961,8 +1961,8 @@
    ]
   },
   {
-   "narration": "చైనా యాత్రికుడు హ్యుయెన్ త్సాంగ్... ఇది స్వయంగా చూసి రాశాడు.",
-   "narration_roman": "China yaathrikudu Hiuen Tsang... idhi svayamgaa choosi raasaadu.",
+   "narration": "చైనా యాత్రికుడు హ్యుయెన్ త్సాంగ్ ఇది స్వయంగా చూసి రాశాడు.",
+   "narration_roman": "China yaathrikudu Hiuen Tsang idhi svayamgaa choosi raasaadu.",
    "chapter": 2,
    "search": "Xuanzang",
    "visual_type": "ai_image",
@@ -1986,8 +1986,8 @@
    ]
   },
   {
-   "narration": "ప్రయాగలో, గంగా యమునల సంగమం దగ్గర... ఐదేళ్లకోసారి ఒక మహా సభ.",
-   "narration_roman": "Prayaaga lo, Gangaa Yamunala sangamam dhaggara... aidhellakosaari oka mahaa sabha.",
+   "narration": "ప్రయాగలో, గంగా యమునల సంగమం దగ్గర, ఐదేళ్లకోసారి ఒక మహా సభ.",
+   "narration_roman": "Prayaaga lo, Gangaa Yamunala sangamam dhaggara, aidhellakosaari oka mahaa sabha.",
    "chapter": 2,
    "search": "Triveni Sangam Prayagraj",
    "visual_type": "ai_image",
@@ -2011,8 +2011,8 @@
    ]
   },
   {
-   "narration": "ఐదేళ్లు కూడబెట్టిన సంపదంతా... ఒక్క రోజులో దానం చేసేవాడట!",
-   "narration_roman": "Aidhellu koodabettina sampadhanthaa... okka rojulo dhaanam chesevaadata!",
+   "narration": "ఐదేళ్లు కూడబెట్టిన సంపదంతా, ఒక్క రోజులో దానం చేసేవాడట!",
+   "narration_roman": "Aidhellu koodabettina sampadhanthaa, okka rojulo dhaanam chesevaadata!",
    "chapter": 2,
    "search": "Xuanzang",
    "visual_type": "ai_image",
@@ -2064,8 +2064,8 @@
    ]
   },
   {
-   "narration": "ఆ దాన సభ... మొత్తం డెబ్బై ఐదు రోజుల పాటు జరిగిందని హ్యుయెన్ త్సాంగ్ జీవిత చరిత్ర చెబుతుంది.",
-   "narration_roman": "Aa dhaana sabha... mottham debbai aidu rojula paatu jarigindhani Hiuen Tsang jeevitha charithra chebuthundhi.",
+   "narration": "ఆ దాన సభ మొత్తం డెబ్బై ఐదు రోజుల పాటు జరిగింది. హ్యుయెన్ త్సాంగ్ జీవిత చరిత్రలో ఈ లెక్క ఉంది.",
+   "narration_roman": "Aa dhaana sabha mottham debbai aidu rojula paatu jarigindhi. Hiuen Tsang jeevitha charithralo ee lekka undhi.",
    "chapter": 2,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -2089,8 +2089,8 @@
    ]
   },
   {
-   "narration": "పది వేల మంది బౌద్ధ భిక్షువులకు... ఒక్కొక్కరికీ వంద బంగారు నాణేలు, ఒక ముత్యం!",
-   "narration_roman": "Padhi vela mandhi Bouddha bhikshuvulaku... okkokkarikee vandha bangaaru naanelu, oka muthyam!",
+   "narration": "పది వేల మంది బౌద్ధ భిక్షువులకు, ఒక్కొక్కరికీ వంద బంగారు నాణేలు, ఒక ముత్యం.",
+   "narration_roman": "Padhi vela mandhi Bouddha bhikshuvulaku, okkokkarikee vandha bangaaru naanelu, oka muthyam.",
    "chapter": 2,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -2147,8 +2147,8 @@
    ]
   },
   {
-   "narration": "ఆ తర్వాత చేతులు జోడించి... నా సంపదంతా పుణ్యంలోకి చేరింది అని సంతోషపడ్డాడట.",
-   "narration_roman": "Aa tharvaatha chethulu jodinchi... naa sampadhanthaa punyamloki cherindhi ani santhoshapaddaadata.",
+   "narration": "ఆ తర్వాత చేతులు జోడించి, నా సంపదంతా పుణ్యంలోకి చేరింది అని సంతోషపడ్డాడట.",
+   "narration_roman": "Aa tharvaatha chethulu jodinchi, naa sampadhanthaa punyamloki cherindhi ani santhoshapaddaadata.",
    "chapter": 2,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -2172,8 +2172,8 @@
    ]
   },
   {
-   "narration": "సంపద దాచుకుంటే కాదు... ఇస్తే గొప్ప అని చూపించిన రాజు. ఇలాంటి రాజు చరిత్రలో అరుదు.",
-   "narration_roman": "Sampadha dhaachukunte kaadhu... isthe goppa ani choopinchina raaju. Ilaanti raaju charithralo arudhu.",
+   "narration": "ఒక్క మాటలో చెప్పాలంటే, సంపద దాచుకుంటే కాదు, ఇస్తేనే గొప్ప. ఇలాంటి రాజు చరిత్రలో అరుదు.",
+   "narration_roman": "Okka maatalo cheppaalante, sampadha dhaachukunte kaadhu, isthene goppa. Ilaanti raaju charithralo arudhu.",
    "chapter": 2,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -2197,8 +2197,8 @@
    ]
   },
   {
-   "narration": "ఎనిమిదో శతాబ్దం. బాగ్దాద్ ఖలీఫా... హారూన్ అల్ రషీద్.",
-   "narration_roman": "Enimidho shathaabdham. Baghdad khaleefaa... Haaroon al Rasheed.",
+   "narration": "ఎనిమిదో శతాబ్దం. బాగ్దాద్ ఖలీఫా, హారూన్ అల్ రషీద్.",
+   "narration_roman": "Enimidho shathaabdham. Baghdad khaleefaa, Haaroon al Rasheed.",
    "chapter": 2,
    "search": "Abbasid Baghdad",
    "visual_type": "ai_image",
@@ -2222,8 +2222,8 @@
    ]
   },
   {
-   "narration": "చార్లెమాన్ జీవిత చరిత్ర ప్రకారం... హారూన్ దాదాపు తూర్పు అంతటినీ పాలించాడు.",
-   "narration_roman": "Charlemagne jeevitha charithra prakaaram... Haaroon dhaadhaapu thoorpu anthatinee paalinchaadu.",
+   "narration": "చార్లెమాన్ జీవిత చరిత్ర ప్రకారం, హారూన్ దాదాపు తూర్పు అంతటినీ పాలించాడు.",
+   "narration_roman": "Charlemagne jeevitha charithra prakaaram, Haaroon dhaadhaapu thoorpu anthatinee paalinchaadu.",
    "chapter": 2,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -2247,8 +2247,8 @@
    ]
   },
   {
-   "narration": "చార్లెమాన్ ఒక ఏనుగు అడిగితే... తన దగ్గరున్న ఒకే ఒక ఏనుగును పంపించాడు!",
-   "narration_roman": "Charlemagne oka enugu adigithe... thana dhaggarunna oke oka enugunu pampinchaadu!",
+   "narration": "చార్లెమాన్ ఒక ఏనుగు అడిగితే... తన దగ్గరున్న ఒకే ఒక ఏనుగును పంపించాడు.",
+   "narration_roman": "Charlemagne oka enugu adigithe... thana dhaggarunna oke oka enugunu pampinchaadu.",
    "chapter": 2,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -2284,8 +2284,8 @@
    ]
   },
   {
-   "narration": "ఇంకా పట్టు బట్టలు, సుగంధ ద్రవ్యాలు... తూర్పు దేశాల ఖరీదైన కానుకలు కూడా పంపాడు.",
-   "narration_roman": "Inkaa pattu battalu, sugandha dhravyaalu... thoorpu dhesaala khareedhaina kaanukalu kooda pampaadu.",
+   "narration": "ఇంకా పట్టు బట్టలు, సుగంధ ద్రవ్యాలు, తూర్పు దేశాల ఖరీదైన కానుకలు కూడా పంపాడు.",
+   "narration_roman": "Inkaa pattu battalu, sugandha dhravyaalu, thoorpu dhesaala khareedhaina kaanukalu kooda pampaadu.",
    "chapter": 2,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -2309,8 +2309,8 @@
    ]
   },
   {
-   "narration": "తొమ్మిదో శతాబ్దం. ఎనిమిది వందల యాభై ఒకటిలో... అరబ్ వ్యాపారి సులేమాన్ ఒక లిస్ట్ రాశాడు.",
-   "narration_roman": "Thommidho shathaabdham. Enimidhi vandhala yaabhai okatilo... Arab vyaapaari Sulaimaan oka list raasaadu.",
+   "narration": "తొమ్మిదో శతాబ్దం. ఎనిమిది వందల యాభై ఒకటిలో, అరబ్ వ్యాపారి సులేమాన్ ఒక లిస్ట్ రాశాడు.",
+   "narration_roman": "Thommidho shathaabdham. Enimidhi vandhala yaabhai okatilo, Arab vyaapaari Sulaimaan oka list raasaadu.",
    "chapter": 2,
    "search": "dhow ship",
    "visual_type": "ai_image",
@@ -2406,8 +2406,8 @@
    ]
   },
   {
-   "narration": "అయితే ఈ బల్హారా ఏ వంశమో... చరిత్రకారులు ఇప్పటికీ వాదించుకుంటున్నారు.",
-   "narration_roman": "Ayithe ee Balhara E vamshamo... charithrakaarulu ippatikee vaadhinchukuntunnaaru.",
+   "narration": "అయితే ఈ బల్హారా ఏ వంశమో, చరిత్రకారులు ఇప్పటికీ వాదించుకుంటున్నారు.",
+   "narration_roman": "Ayithe ee Balhara E vamshamo, charithrakaarulu ippatikee vaadhinchukuntunnaaru.",
    "chapter": 2,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -2431,8 +2431,8 @@
    ]
   },
   {
-   "narration": "పదో శతాబ్దం చివర్లో... తంజావూరులో రాజరాజ చోళుడు సింహాసనం ఎక్కాడు.",
-   "narration_roman": "Padho shathaabdham chivarlo... Thanjaavoorulo Raajaraaja Choludu simhaasanam ekkaadu.",
+   "narration": "పదో శతాబ్దం చివర్లో తంజావూరులో రాజరాజ చోళుడు సింహాసనం ఎక్కాడు.",
+   "narration_roman": "Padho shathaabdham chivarlo Thanjaavoorulo Raajaraaja Choludu simhaasanam ekkaadu.",
    "chapter": 3,
    "search": "Brihadeeswara Temple",
    "visual_type": "ai_image",
@@ -2456,8 +2456,8 @@
    ]
   },
   {
-   "narration": "తన పాలన ఇరవై ఐదో ఏట... వెయ్యి పదిలో బృహదీశ్వర ఆలయం పూర్తయింది.",
-   "narration_roman": "Thana paalana iravai aidho eta... veyyi padhilo Bruhadheeshwara aalayam poorthayindhi.",
+   "narration": "తన పాలన ఇరవై ఐదో ఏట, వెయ్యి పదిలో బృహదీశ్వర ఆలయం పూర్తయింది.",
+   "narration_roman": "Thana paalana iravai aidho eta, veyyi padhilo Bruhadheeshwara aalayam poorthayindhi.",
    "chapter": 3,
    "search": "Brihadeeswara Temple",
    "visual_type": "ai_image",
@@ -2482,8 +2482,8 @@
    ]
   },
   {
-   "narration": "ఆ గుడి గోడల మీదే... తాను, తన అక్క, రాణులు ఇచ్చిన కానుకల లెక్క చెక్కించాడు.",
-   "narration_roman": "Aa gudi godala meedhe... thaanu, thana akka, raanulu icchina kaanukala lekka chekkinchaadu.",
+   "narration": "ఆ గుడి గోడల మీదే, తాను, తన అక్క, రాణులు ఇచ్చిన కానుకల లెక్క చెక్కించాడు.",
+   "narration_roman": "Aa gudi godala meedhe, thaanu, thana akka, raanulu icchina kaanukala lekka chekkinchaadu.",
    "chapter": 3,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -2507,8 +2507,8 @@
    ]
   },
   {
-   "narration": "బంగారు పళ్లేలు, కిరీటాలు, రత్నాలు... ఒక్కొక్కటి బరువుతో సహా రాసి ఉన్నాయి!",
-   "narration_roman": "Bangaaru pallelu, kireetaalu, rathnaalu... okkokkati baruvutho sahaa raasi unnaayi!",
+   "narration": "బంగారు పళ్లేలు, కిరీటాలు, రత్నాలు, ఒక్కొక్కటి బరువుతో సహా రాసి ఉన్నాయి.",
+   "narration_roman": "Bangaaru pallelu, kireetaalu, rathnaalu, okkokkati baruvutho sahaa raasi unnaayi.",
    "chapter": 3,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -2532,8 +2532,8 @@
    ]
   },
   {
-   "narration": "పదకొండో శతాబ్దం. బైజాంటైన్ చక్రవర్తి... రెండో బేసిల్.",
-   "narration_roman": "Padhakondo shathaabdham. Byzantine chakravarthi... rendo Basil.",
+   "narration": "పదకొండో శతాబ్దం. బైజాంటైన్ చక్రవర్తి, రెండో బేసిల్.",
+   "narration_roman": "Padhakondo shathaabdham. Byzantine chakravarthi, rendo Basil.",
    "chapter": 3,
    "search": "Basil II",
    "visual_type": "ai_image",
@@ -2557,8 +2557,8 @@
    ]
   },
   {
-   "narration": "ఆయన పాలన చివరికి ఖజానాలో... రెండు లక్షల టాలెంట్ల బంగారం పోగుపడిందట!",
-   "narration_roman": "Aayana paalana chivariki khajaanaalo... rendu lakshala talentla bangaaram pogupadindhata!",
+   "narration": "ఆయన పాలన చివరికి ఖజానాలో రెండు లక్షల టాలెంట్ల బంగారం పోగుపడిందట! కళ్లు తిరిగే లెక్క.",
+   "narration_roman": "Aayana paalana chivariki khajaanaalo rendu lakshala talentla bangaaram pogupadindhata! Kallu thirige lekka.",
    "chapter": 3,
    "search": "Basil II",
    "visual_type": "ai_image",
@@ -2582,8 +2582,8 @@
    "callout_sub": "టాలెంట్లు, బేసిల్ ఖజానా"
   },
   {
-   "narration": "ఓడిన శత్రువుల సంపద, తిరుగుబాటుదారుల డబ్బు కూడా... అంతా ఆయన ఖజానాకే చేరింది.",
-   "narration_roman": "Odina shathruvula sampadha, thirugubaatudhaarula dabbu kooda... anthaa aayana khajaanaake cherindhi.",
+   "narration": "ఓడిన శత్రువుల సంపద, తిరుగుబాటుదారుల డబ్బు కూడా, అంతా ఆయన ఖజానాకే చేరింది.",
+   "narration_roman": "Odina shathruvula sampadha, thirugubaatudhaarula dabbu kooda, anthaa aayana khajaanaake cherindhi.",
    "chapter": 3,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -2634,8 +2634,8 @@
    ]
   },
   {
-   "narration": "ముత్యాలు, రత్నాలు కిరీటాల్లో పెట్టుకోలేదు... అన్నీ ఆ భూగర్భ గదుల్లో దాచాడు.",
-   "narration_roman": "Muthyaalu, rathnaalu kireetaallo pettukoledhu... annee aa bhoogarbha gadhullo dhaachaadu.",
+   "narration": "ముత్యాలు, రత్నాలు కిరీటాల్లో పెట్టుకోలేదు, అన్నీ ఆ భూగర్భ గదుల్లో దాచాడు.",
+   "narration_roman": "Muthyaalu, rathnaalu kireetaallo pettukoledhu, annee aa bhoogarbha gadhullo dhaachaadu.",
    "chapter": 3,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -2659,8 +2659,8 @@
    ]
   },
   {
-   "narration": "తను మాత్రం... ముదురు ఊదా రంగు సాదా బట్టలోనే దర్బారుకు వచ్చేవాడని ప్సెల్లోస్ రాశాడు.",
-   "narration_roman": "Thanu maathram... mudhuru oodhaa rangu saadhaa battalone dharbaaruku vachchevaadani Psellos raashaadu.",
+   "narration": "తను మాత్రం ముదురు ఊదా రంగు సాదా బట్టలోనే దర్బారుకు వచ్చేవాడని ప్సెల్లోస్ రాశాడు.",
+   "narration_roman": "Thanu maathram mudhuru oodhaa rangu saadhaa battalone dharbaaruku vachchevaadani Psellos raashaadu.",
    "chapter": 3,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -2684,8 +2684,8 @@
    ]
   },
   {
-   "narration": "పన్నెండో శతాబ్దం. కంబోడియాలో ఖ్మేర్ రాజు... రెండో సూర్యవర్మ.",
-   "narration_roman": "Pannendo shathaabdham. Cambodia lo Khmer raaju... rendo Sooryavarma.",
+   "narration": "పన్నెండో శతాబ్దం. కంబోడియాలో ఖ్మేర్ రాజు, రెండో సూర్యవర్మ.",
+   "narration_roman": "Pannendo shathaabdham. Cambodia lo Khmer raaju, rendo Sooryavarma.",
    "chapter": 3,
    "search": "Angkor Wat",
    "visual_type": "ai_image",
@@ -2725,8 +2725,8 @@
    }
   },
   {
-   "narration": "ఆయన కట్టించింది అంకోర్ వాట్. ఇది మొదట... విష్ణువు గుడి!",
-   "narration_roman": "Aayana kattinchindhi Angkor Wat. Idhi modhata... Vishnuvu gudi!",
+   "narration": "ఆయన కట్టించింది అంకోర్ వాట్. ఇది మొదట... విష్ణువు గుడి.",
+   "narration_roman": "Aayana kattinchindhi Angkor Wat. Idhi modhata... Vishnuvu gudi.",
    "chapter": 3,
    "search": "Angkor Wat",
    "visual_type": "ai_image",
@@ -2741,8 +2741,8 @@
    ]
   },
   {
-   "narration": "ప్రపంచంలోనే అతిపెద్ద మత కట్టడాల్లో ఒకటి... గోడలపై మన పురాణ కథలు.",
-   "narration_roman": "Prapanchamlone athipedda matha kattadaallo okati... godalapai mana puraana kathalu.",
+   "narration": "ప్రపంచంలోనే అతిపెద్ద మత కట్టడాల్లో ఒకటి, గోడలపై మన పురాణ కథలు.",
+   "narration_roman": "Prapanchamlone athipedda matha kattadaallo okati, godalapai mana puraana kathalu.",
    "chapter": 3,
    "search": "Angkor Wat",
    "visual_type": "ai_image",
@@ -2761,8 +2761,8 @@
    ]
   },
   {
-   "narration": "పదమూడో శతాబ్దం. చైనాను ఏలిన మంగోల్ చక్రవర్తి... కుబ్లాయ్ ఖాన్.",
-   "narration_roman": "Padhamoodo shathaabdham. Chainaanu elina Mongol chakravarthi... Kublai Khan.",
+   "narration": "పదమూడో శతాబ్దం. చైనాను ఏలిన మంగోల్ చక్రవర్తి, కుబ్లాయ్ ఖాన్.",
+   "narration_roman": "Padhamoodo shathaabdham. Chainaanu elina Mongol chakravarthi, Kublai Khan.",
    "chapter": 3,
    "search": "Kublai Khan",
    "visual_type": "ai_image",
@@ -2786,8 +2786,8 @@
    ]
   },
   {
-   "narration": "మంగోలుల సామ్రాజ్యం... చరిత్రలోనే అతిపెద్ద, అంతా కలిసి ఉన్న భూ సామ్రాజ్యం.",
-   "narration_roman": "Mangolula saamraajyam... charithralone athipedda, anthaa kalisi unna bhoo saamraajyam.",
+   "narration": "మంగోలుల సామ్రాజ్యం చరిత్రలోనే అతిపెద్ద, అంతా కలిసి ఉన్న భూ సామ్రాజ్యం.",
+   "narration_roman": "Mangolula saamraajyam charithralone athipedda, anthaa kalisi unna bhoo saamraajyam.",
    "chapter": 3,
    "search": "Mongol Empire",
    "visual_type": "ai_image",
@@ -2811,8 +2811,8 @@
    ]
   },
   {
-   "narration": "మార్కో పోలో ఆశ్చర్యపోయాడు... కుబ్లాయ్ చెట్టు బెరడుతో డబ్బు తయారుచేస్తున్నాడు!",
-   "narration_roman": "Marco Polo aashcharyapoyaadu... Kublai chettu beradutho dabbu thayaaruchesthunnaadu!",
+   "narration": "మార్కో పోలో నోరెళ్లబెట్టాడు. కుబ్లాయ్ చెట్టు బెరడుతో డబ్బు తయారుచేస్తున్నాడు!",
+   "narration_roman": "Marco Polo norellabettaadu. Kublai chettu beradutho dabbu thayaaruchesthunnaadu!",
    "chapter": 3,
    "search": "Yuan dynasty banknote",
    "visual_type": "ai_image",
@@ -2836,8 +2836,8 @@
    ]
   },
   {
-   "narration": "కాగితం డబ్బు! అందుకే... ఖాన్ దగ్గర రసవాద రహస్యం ఉందని రాశాడు పోలో.",
-   "narration_roman": "Kaagitham dabbu! Andhuke... Khan dhaggara rasavaadha rahasyam undhani raasaadu Polo.",
+   "narration": "కాగితం డబ్బు! అందుకే, ఖాన్ దగ్గర రసవాద రహస్యం ఉందని రాశాడు పోలో.",
+   "narration_roman": "Kaagitham dabbu! Andhuke, Khan dhaggara rasavaadha rahasyam undhani raasaadu Polo.",
    "chapter": 3,
    "search": "Yuan dynasty banknote",
    "visual_type": "ai_image",
@@ -2994,8 +2994,8 @@
    "seed_beat": 80
   },
   {
-   "narration": "పశ్చిమ ఆఫ్రికాలోని మాలి సామ్రాజ్యం రాజు... మాన్సా మూసా. బంగారు గనుల దేశం.",
-   "narration_roman": "Pashchima Africa loni Mali saamraajyam raaju... Mansa Moosa. Bangaaru ganula dhesham.",
+   "narration": "పశ్చిమ ఆఫ్రికాలోని మాలి సామ్రాజ్యం రాజు, మాన్సా మూసా. బంగారు గనుల దేశం.",
+   "narration_roman": "Pashchima Africa loni Mali saamraajyam raaju, Mansa Moosa. Bangaaru ganula dhesham.",
    "chapter": 4,
    "search": "Djinguereber Mosque",
    "visual_type": "ai_image",
@@ -3020,8 +3020,8 @@
    "seed_beat": 81
   },
   {
-   "narration": "పదమూడు వందల ఇరవై నాలుగులో... మక్కా యాత్రకు బయలుదేరాడు.",
-   "narration_roman": "Padhamoodu vandhala iravai naalugulo... Makkaa yaathraku bayaludherraadu.",
+   "narration": "పదమూడు వందల ఇరవై నాలుగులో, మక్కా యాత్రకు బయలుదేరాడు.",
+   "narration_roman": "Padhamoodu vandhala iravai naalugulo, Makkaa yaathraku bayaludherraadu.",
    "chapter": 4,
    "search": "Mansa Musa",
    "visual_type": "ai_image",
@@ -3098,8 +3098,8 @@
    "seed_beat": 82
   },
   {
-   "narration": "ఎడారి దాటుతూ వేల మంది, ఒంటెల మీద బంగారం... ఒక నగరమే కదిలినట్టు.",
-   "narration_roman": "Edaari dhaatuthu vela mandhi, ontela meedha bangaaram... oka nagarame kadhilinattu.",
+   "narration": "ఒక్కసారి ఊహించండి. ఎడారి దాటుతూ వేల మంది, ఒంటెల మీద బంగారం, ఒక నగరమే కదిలినట్టు.",
+   "narration_roman": "Okkasaari oohinchandi. Edaari dhaatuthoo vela mandhi, ontela meedha bangaaram, oka nagarame kadhilinattu.",
    "chapter": 4,
    "search": "Sahara caravan",
    "visual_type": "ai_image",
@@ -3132,8 +3132,8 @@
    "seed_beat": 83
   },
   {
-   "narration": "కైరోలో ప్రతి అధికారికీ... ఒక మోపు బంగారం బహుమతిగా ఇచ్చాడట.",
-   "narration_roman": "Cairo lo prathi adhikaarikee... oka mopu bangaaram bahumathigaa icchaadata.",
+   "narration": "కైరోలో ప్రతి అధికారికీ ఒక మోపు బంగారం బహుమతిగా ఇచ్చాడట.",
+   "narration_roman": "Cairo lo prathi adhikaarikee oka mopu bangaaram bahumathigaa icchaadata.",
    "chapter": 4,
    "search": "Cairo citadel",
    "visual_type": "ai_image",
@@ -3158,8 +3158,8 @@
    "seed_beat": 84
   },
   {
-   "narration": "కైరో సుల్తాన్‌ను కలవమంటే... 'నేను యాత్ర కోసమే వచ్చాను' అని ఆయన మొదట ఒప్పుకోలేదట.",
-   "narration_roman": "Cairo Sultaannu kalavamante... 'nenu yaathra kosame vacchaanu' ani aayana modhata oppukoledhata.",
+   "narration": "కైరో సుల్తాన్‌ను కలవమంటే, 'నేను యాత్ర కోసమే వచ్చాను' అని ఆయన మొదట ఒప్పుకోలేదట.",
+   "narration_roman": "Cairo Sultaannu kalavamante, 'nenu yaathra kosame vacchaanu' ani aayana modhata oppukoledhata.",
    "chapter": 4,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -3184,8 +3184,8 @@
    "seed_beat": 85
   },
   {
-   "narration": "సుల్తాన్ ముందు నేలను ముద్దాడమంటే... అది ఎలా కుదురుతుంది? అని నిరాకరించాడట.",
-   "narration_roman": "Sultaan mundhu nelanu mudhdhaadamante... adhi elaa kudhuruthundhi? ani niraakarinchaadata.",
+   "narration": "సుల్తాన్ ముందు నేలను ముద్దాడమంటే, అది ఎలా కుదురుతుంది? అని నిరాకరించాడట.",
+   "narration_roman": "Sultaan mundhu nelanu mudhdhaadamante, adhi elaa kudhuruthundhi? ani niraakarinchaadata.",
    "chapter": 4,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -3210,8 +3210,8 @@
    "seed_beat": 86
   },
   {
-   "narration": "చివరికి... నన్ను సృష్టించిన దేవుడికే నమస్కరిస్తున్నా అంటూ సాష్టాంగపడ్డాడు!",
-   "narration_roman": "Chivariki... nannu srushtinchina dhevudike namaskaristhunnaa antu saashtaangapaddaadu!",
+   "narration": "చివరికి, నన్ను సృష్టించిన దేవుడికే నమస్కరిస్తున్నా అంటూ సాష్టాంగపడ్డాడు.",
+   "narration_roman": "Chivariki, nannu srushtinchina dhevudike namaskaristhunnaa antu saashtaangapaddaadu.",
    "chapter": 4,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -3265,8 +3265,8 @@
    "seed_beat": 88
   },
   {
-   "narration": "అల్ ఉమరీ రాశాడు... పన్నెండేళ్ల తర్వాత కూడా ఆ ధర పూర్తిగా కోలుకోలేదని.",
-   "narration_roman": "Al Umari raasaadu... pannendellaa tharvaatha kooda aa dhara poorthigaa kolukoledhani.",
+   "narration": "ఇది ఇక్కడితో ఆగలేదు. పన్నెండేళ్ల తర్వాత కూడా ఆ ధర పూర్తిగా కోలుకోలేదని అల్ ఉమరీ రాశాడు.",
+   "narration_roman": "Idhi ikkaditho aagaledhu. Pannendella tharvaatha kooda aa dhara poorthigaa kolukoledhani Al Umari raasaadu.",
    "chapter": 4,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -3291,8 +3291,8 @@
    "seed_beat": 89
   },
   {
-   "narration": "ముందు ఒక మిత్కాల్ బంగారం... ఇరవై ఐదు దిర్హమ్‌లకు పైనే. తర్వాత ఇరవై రెండు కూడా దాటలేదు!",
-   "narration_roman": "Mundhu oka mithkaal bangaaram... iravai aidu dhirhamlaku paine. Tharvaatha iravai rendu kooda dhaataledhu!",
+   "narration": "ముందు ఒక మిత్కాల్ బంగారం ఇరవై ఐదు దిర్హమ్‌లకు పైనే. తర్వాత ఇరవై రెండు కూడా దాటలేదు!",
+   "narration_roman": "Mundhu oka mithkaal bangaaram iravai aidu dhirhamlaku paine. Tharvaatha iravai rendu kooda dhaataledhu!",
    "chapter": 4,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -3318,8 +3318,8 @@
    "seed_beat": 90
   },
   {
-   "narration": "పదిహేనో శతాబ్దం. మళ్లీ మన దక్షిణ భారతం... విజయనగరం!",
-   "narration_roman": "Padhihenoo shathaabdham. Malli mana dhakshina Bhaaratham... Vijayanagaram!",
+   "narration": "పదిహేనో శతాబ్దం. మళ్లీ మన దక్షిణ భారతం, విజయనగరం!",
+   "narration_roman": "Padhihenoo shathaabdham. Malli mana dhakshina Bhaaratham, Vijayanagaram!",
    "chapter": 4,
    "search": "Vittala Temple Hampi",
    "visual_type": "ai_image",
@@ -3353,8 +3353,8 @@
    "seed_beat": 91
   },
   {
-   "narration": "పద్నాలుగు వందల నలభై మూడులో... పర్షియా రాయబారి అబ్దుర్ రజాక్ ఇక్కడికి వచ్చాడు.",
-   "narration_roman": "Padhnaalugu vandhala nalabhai moodulo... Parshiyaa raayabaari Abdur Razzaq ikkadiki vacchaadu.",
+   "narration": "పద్నాలుగు వందల నలభై మూడులో, పర్షియా రాయబారి అబ్దుర్ రజాక్ ఇక్కడికి వచ్చాడు.",
+   "narration_roman": "Padhnaalugu vandhala nalabhai moodulo, Parshiyaa raayabaari Abdur Razzaq ikkadiki vacchaadu.",
    "chapter": 4,
    "search": "Hampi",
    "visual_type": "ai_image",
@@ -3384,8 +3384,8 @@
    "seed_beat": 92
   },
   {
-   "narration": "ఆయన రాశాడు... ఇలాంటి నగరాన్ని కన్ను ఎప్పుడూ చూడలేదు! ఏడు కోటలు, ఒకదాని లోపల ఒకటి.",
-   "narration_roman": "Aayana raasaadu... ilaanti nagaraanni kannu eppudoo choodaledhu! Edu kotalu, okadhaani lopala okati.",
+   "narration": "ఆయన రాశాడు. ఇలాంటి నగరాన్ని కన్ను ఎప్పుడూ చూడలేదు! ఏడు కోటలు, ఒకదాని లోపల ఒకటి.",
+   "narration_roman": "Aayana raasaadu. ilaanti nagaraanni kannu eppudoo choodaledhu! Edu kotalu, okadhaani lopala okati.",
    "chapter": 4,
    "search": "Hampi",
    "visual_type": "ai_image",
@@ -3439,8 +3439,8 @@
    "seed_beat": 94
   },
   {
-   "narration": "బజార్లో పనివాళ్లు కూడా... ముత్యాలు, రత్నాల ఉంగరాలు పెట్టుకునేవారట. అంత సంపన్నమైన నగరం అది!",
-   "narration_roman": "Bajaarlo panivaallu kooda... muthyaalu, rathnaala ungaraalu pettukunevaarata. Antha sampannamaina nagaram adhi!",
+   "narration": "బజార్లో పనివాళ్లు కూడా ముత్యాలు, రత్నాల ఉంగరాలు పెట్టుకునేవారట. అంత సంపన్నమైన నగరం అది.",
+   "narration_roman": "Bajaarlo panivaallu kooda muthyaalu, rathnaala ungaraalu pettukunevaarata. Antha sampannamaina nagaram adhi.",
    "chapter": 4,
    "search": "Hampi bazaar",
    "visual_type": "ai_image",
@@ -3470,8 +3470,8 @@
    "seed_beat": 95
   },
   {
-   "narration": "దాదాపు ఎనభై ఏళ్ల తర్వాత... పోర్చుగీస్ వ్యాపారి డొమింగో పేస్ కూడా ఇక్కడికి వచ్చాడు.",
-   "narration_roman": "Dhaadhaapu enabhai ella tharvaatha... Portuguese vyaapaari Domingo Paes kooda ikkadiki vachchaadu.",
+   "narration": "దాదాపు ఎనభై ఏళ్ల తర్వాత, పోర్చుగీస్ వ్యాపారి డొమింగో పేస్ కూడా ఇక్కడికి వచ్చాడు.",
+   "narration_roman": "Dhaadhaapu enabhai ella tharvaatha, Portuguese vyaapaari Domingo Paes kooda ikkadiki vachchaadu.",
    "chapter": 4,
    "search": "Hampi bazaar",
    "visual_type": "ai_image",
@@ -3496,8 +3496,8 @@
    "seed_beat": 96
   },
   {
-   "narration": "కొండ మీద నుంచి చూస్తే... ఈ నగరం రోమ్ అంత పెద్దదిగా కనిపించిందని రాశాడు!",
-   "narration_roman": "Kondaa meedha nunchi choosthe... ee nagaram Rome antha peddhadhigaa kanipinchindhani raashaadu!",
+   "narration": "కొండ మీద నుంచి చూస్తే, ఈ నగరం రోమ్ అంత పెద్దదిగా కనిపించిందని రాశాడు.",
+   "narration_roman": "Kondaa meedha nunchi choosthe, ee nagaram Rome antha peddhadhigaa kanipinchindhani raashaadu.",
    "chapter": 4,
    "search": "Hampi bazaar",
    "visual_type": "ai_image",
@@ -3520,8 +3520,8 @@
    "seed_beat": 97
   },
   {
-   "narration": "జనం, ఏనుగులతో వీధుల్లో నడవడానికే దారి లేదు... ప్రపంచంలోనే అన్నీ దొరికే నగరం అన్నాడు.",
-   "narration_roman": "Janam, enugulatho veedhullo nadavadaanike dhaari ledhu... prapanchamlone annee dhorike nagaram annaadu.",
+   "narration": "జనం, ఏనుగులతో వీధుల్లో నడవడానికే దారి లేదు, ప్రపంచంలోనే అన్నీ దొరికే నగరం అన్నాడు.",
+   "narration_roman": "Janam, enugulatho veedhullo nadavadaanike dhaari ledhu, prapanchamlone annee dhorike nagaram annaadu.",
    "chapter": 4,
    "search": "Hampi bazaar",
    "visual_type": "ai_image",
@@ -3546,8 +3546,8 @@
    "seed_beat": 98
   },
   {
-   "narration": "పదహారో శతాబ్దం. జర్మనీలో ఒక వ్యాపారి... యాకోబ్ ఫుగ్గర్.",
-   "narration_roman": "Padhahaaro shathaabdham. Germany lo oka vyaapaari... Jakob Fugger.",
+   "narration": "పదహారో శతాబ్దం. జర్మనీలో ఒక వ్యాపారి, యాకోబ్ ఫుగ్గర్.",
+   "narration_roman": "Padhahaaro shathaabdham. Germany lo oka vyaapaari, Jakob Fugger.",
    "chapter": 4,
    "search": "Fuggerei Augsburg",
    "visual_type": "ai_image",
@@ -3572,8 +3572,8 @@
    "seed_beat": 99
   },
   {
-   "narration": "పదిహేను వందల పందొమ్మిదిలో... ఎవరు చక్రవర్తి కావాలో డబ్బే నిర్ణయించింది.",
-   "narration_roman": "Padhihenu vandhala pandhommidhilo... evaru chakravarthi kaavaalo dabbe nirnayinchindhi.",
+   "narration": "పదిహేను వందల పందొమ్మిదిలో, ఎవరు చక్రవర్తి కావాలో డబ్బే నిర్ణయించింది.",
+   "narration_roman": "Padhihenu vandhala pandhommidhilo, evaru chakravarthi kaavaalo dabbe nirnayinchindhi.",
    "chapter": 4,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -3598,8 +3598,8 @@
    "seed_beat": 100
   },
   {
-   "narration": "చార్లెస్ ఎన్నికకు అయిన అప్పు... ఎనిమిది లక్షల యాభై వేల ఫ్లోరిన్లకు పైనే.",
-   "narration_roman": "Charles ennikaku ayina appu... enimidhi lakshala yaabhai vela florinlaku paine.",
+   "narration": "చార్లెస్ ఎన్నికకు అయిన అప్పు ఎనిమిది లక్షల యాభై వేల ఫ్లోరిన్లకు పైనే.",
+   "narration_roman": "Charles ennikaku ayina appu enimidhi lakshala yaabhai vela florinlaku paine.",
    "chapter": 4,
    "search": "Jakob Fugger",
    "visual_type": "ai_image",
@@ -3661,8 +3661,8 @@
    "seed_beat": 102
   },
   {
-   "narration": "పదిహేను వందల ఇరవై మూడులో... ఫుగ్గర్ ఆ చక్రవర్తికే ఒక ఉత్తరం రాశాడు. బాకీ తీర్చమని!",
-   "narration_roman": "Padhihenu vandhala iravai moodulo... Fugger aa chakravarthike oka uttharam raashaadu. Baakee theerchamani!",
+   "narration": "పదిహేను వందల ఇరవై మూడులో, ఫుగ్గర్ ఆ చక్రవర్తికే ఒక ఉత్తరం రాశాడు. బాకీ తీర్చమని!",
+   "narration_roman": "Padhihenu vandhala iravai moodulo, Fugger aa chakravarthike oka uttharam raashaadu. Baakee theerchamani!",
    "chapter": 4,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -3737,8 +3737,8 @@
    "seed_beat": 105
   },
   {
-   "narration": "పదిహేడో శతాబ్దం. ఢిల్లీలో మొఘల్ చక్రవర్తి... షాజహాన్.",
-   "narration_roman": "Padhihedo shathaabdham. Dhillilo Moghal chakravarthi... Shaajahaan.",
+   "narration": "పదిహేడో శతాబ్దం. ఢిల్లీలో మొఘల్ చక్రవర్తి, షాజహాన్.",
+   "narration_roman": "Padhihedo shathaabdham. Dhillilo Moghal chakravarthi, Shaajahaan.",
    "chapter": 5,
    "search": "Diwan-i-Khas Red Fort",
    "visual_type": "ai_image",
@@ -3763,8 +3763,8 @@
    "seed_beat": 106
   },
   {
-   "narration": "ఆయన నెమలి సింహాసనాన్ని... ఫ్రెంచ్ వజ్రాల వ్యాపారి తవెర్నియర్ కళ్లారా చూశాడు.",
-   "narration_roman": "Aayana nemali simhaasanaanni... French vajraala vyaapaari Tavernier kallaaraa choosaadu.",
+   "narration": "ఆయన నెమలి సింహాసనాన్ని ఫ్రెంచ్ వజ్రాల వ్యాపారి తవెర్నియర్ కళ్లారా చూశాడు.",
+   "narration_roman": "Aayana nemali simhaasanaanni French vajraala vyaapaari Tavernier kallaaraa choosaadu.",
    "chapter": 5,
    "search": "Peacock Throne",
    "visual_type": "ai_image",
@@ -3801,8 +3801,8 @@
    "seed_beat": 107
   },
   {
-   "narration": "దాని మీద పెద్ద కెంపులే... దాదాపు నూట ఎనిమిది లెక్కపెట్టాడు!",
-   "narration_roman": "Dhaani meedha pedda kempule... dhaadhaapu noota enimidhi lekkapettaadu!",
+   "narration": "దాని మీద పెద్ద కెంపులే దాదాపు నూట ఎనిమిది లెక్కపెట్టాడు.",
+   "narration_roman": "Dhaani meedha pedda kempule dhaadhaapu noota enimidhi lekkapettaadu.",
    "chapter": 5,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -3829,8 +3829,8 @@
    "seed_beat": 108
   },
   {
-   "narration": "దీని ఖర్చు కోట్ల రూపాయలు అని... రాజు నగల లెక్కలు రాసేవాళ్లు తవెర్నియర్‌కు చెప్పారని అంటారు.",
-   "narration_roman": "Dheeni kharchu kotla roopaayalu ani... raaju nagala lekkalu raasevaallu Tavernierku cheppaarani antaaru.",
+   "narration": "దీని ఖర్చు కోట్ల రూపాయలు అని రాజు నగల లెక్కలు రాసేవాళ్లు తవెర్నియర్‌కు చెప్పారని అంటారు.",
+   "narration_roman": "Dheeni kharchu kotla roopaayalu ani raaju nagala lekkalu raasevaallu Tavernierku cheppaarani antaaru.",
    "chapter": 5,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -3855,8 +3855,8 @@
    "seed_beat": 109
   },
   {
-   "narration": "కానీ బెర్నియర్ అనే ఇంకో యాత్రికుడి లెక్క చాలా తక్కువ... అందుకే ఇవన్నీ అంచనాలే!",
-   "narration_roman": "Kaani Bernier ane inko yaathrikudi lekka chaalaa thakkuva... andhuke ivannee anchanaale!",
+   "narration": "కానీ బెర్నియర్ అనే ఇంకో యాత్రికుడి లెక్క చాలా తక్కువ, అందుకే ఇవన్నీ అంచనాలే.",
+   "narration_roman": "Kaani Bernier ane inko yaathrikudi lekka chaalaa thakkuva, andhuke ivannee anchanaale.",
    "chapter": 5,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -3887,8 +3887,8 @@
    "seed_beat": 110
   },
   {
-   "narration": "కానీ పదిహేడు వందల ముప్పై తొమ్మిదిలో... నాదిర్ షా దాన్ని ఎత్తుకెళ్లిపోయాడు.",
-   "narration_roman": "Kaani padhihedu vandhala muppai thommidhilo... Naadir Shaa dhaanni etthukellipoyaadu.",
+   "narration": "కానీ పదిహేడు వందల ముప్పై తొమ్మిదిలో కథ అడ్డం తిరిగింది. నాదిర్ షా దాన్ని ఎత్తుకెళ్లిపోయాడు.",
+   "narration_roman": "Kaani padhihedu vandhala muppai thommidhilo katha addam thirigindhi. Naadir Shaa dhaanni etthukellipoyaadu.",
    "chapter": 5,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -3913,8 +3913,8 @@
    "seed_beat": 111
   },
   {
-   "narration": "పద్దెనిమిదో శతాబ్దం. బెంగాల్ ముర్షిదాబాద్‌లో... జగత్ సేఠ్ కుటుంబం.",
-   "narration_roman": "Padhdhenimidho shathaabdham. Bengal Murshidaabaadlo... Jagath Seth kutumbam.",
+   "narration": "పద్దెనిమిదో శతాబ్దం. బెంగాల్ ముర్షిదాబాద్‌లో, జగత్ సేఠ్ కుటుంబం.",
+   "narration_roman": "Padhdhenimidho shathaabdham. Bengal Murshidaabaadlo, Jagath Seth kutumbam.",
    "chapter": 5,
    "search": "Jagat Seth House Murshidabad",
    "visual_type": "ai_image",
@@ -3965,8 +3965,8 @@
    "seed_beat": 113
   },
   {
-   "narration": "పుస్తకాల్లో వాళ్లను 'భారత రాత్‌షైల్డ్స్' అన్నారు. బ్యాంక్ ఆఫ్ ఇంగ్లాండ్‌తో పోల్చారు!",
-   "narration_roman": "Pusthakaallo vaallanu 'Bhaaratha Rothschilds' annaaru. Bank of England tho polchaaru!",
+   "narration": "పుస్తకాల్లో వాళ్లను 'భారత రాత్‌షైల్డ్స్' అన్నారు. బ్యాంక్ ఆఫ్ ఇంగ్లాండ్‌తో పోల్చారు.",
+   "narration_roman": "Pusthakaallo vaallanu 'Bhaaratha Rothschilds' annaaru. Bank of England tho polchaaru.",
    "chapter": 5,
    "search": "Jagat Seth",
    "visual_type": "ai_image",
@@ -3988,8 +3988,8 @@
    "seed_beat": 114
   },
   {
-   "narration": "మొఘల్ సామ్రాజ్యంలోనే అత్యంత ధనిక కుటుంబం అని... ఆ కాలం రచయిత ఓర్మ్ రాశాడు.",
-   "narration_roman": "Moghal saamraajyamlone athyantha dhanika kutumbam ani... aa kaalam rachayitha Orme raasaadu.",
+   "narration": "మొఘల్ సామ్రాజ్యంలోనే అత్యంత ధనిక కుటుంబం అని ఆ కాలం రచయిత ఓర్మ్ రాశాడు.",
+   "narration_roman": "Moghal saamraajyamlone athyantha dhanika kutumbam ani aa kaalam rachayitha Orme raasaadu.",
    "chapter": 5,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -4014,8 +4014,8 @@
    "seed_beat": 115
   },
   {
-   "narration": "ముర్షిదాబాద్ టంకశాలను... ఈ కుటుంబమే తన చేతుల్లో ఉంచుకుంది.",
-   "narration_roman": "Murshidaabaad tankashaalanu... ee kutumbame thana chethullo unchukundhi.",
+   "narration": "ముర్షిదాబాద్ టంకశాలను ఈ కుటుంబమే తన చేతుల్లో ఉంచుకుంది.",
+   "narration_roman": "Murshidaabaad tankashaalanu ee kutumbame thana chethullo unchukundhi.",
    "chapter": 5,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -4066,8 +4066,8 @@
    "seed_beat": 117
   },
   {
-   "narration": "పంతొమ్మిదో శతాబ్దం. అమెరికాలో ఓడలు, రైళ్లతో... కార్నీలియస్ వాండర్‌బిల్ట్.",
-   "narration_roman": "Panthommidho shathaabdham. America lo odalu, raillatho... Cornelius Vanderbilt.",
+   "narration": "పంతొమ్మిదో శతాబ్దం. అమెరికాలో ఓడలు, రైళ్లతో, కార్నీలియస్ వాండర్‌బిల్ట్.",
+   "narration_roman": "Panthommidho shathaabdham. America lo odalu, raillatho, Cornelius Vanderbilt.",
    "chapter": 5,
    "search": "Grand Central Depot 1871",
    "visual_type": "ai_image",
@@ -4092,8 +4092,8 @@
    "seed_beat": 118
   },
   {
-   "narration": "పద్దెనిమిది వందల డెబ్బై ఏడులో చనిపోయేసరికి... దాదాపు వంద మిలియన్ డాలర్ల ఆస్తి అని అంచనా!",
-   "narration_roman": "Padhdhenimidhi vandhala debbhai edulo chanipoyesariki... dhaadhaapu vandha million dollarla aasthi ani anchanaa!",
+   "narration": "పద్దెనిమిది వందల డెబ్బై ఏడులో చనిపోయేసరికి, దాదాపు వంద మిలియన్ డాలర్ల ఆస్తి అని అంచనా.",
+   "narration_roman": "Padhdhenimidhi vandhala debbhai edulo chanipoyesariki, dhaadhaapu vandha million dollarla aasthi ani anchanaa.",
    "chapter": 5,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -4118,8 +4118,8 @@
    "seed_beat": 119
   },
   {
-   "narration": "చనిపోయే ముందు ఒక యూనివర్సిటీకి... ఒక మిలియన్ డాలర్లు ఇచ్చాడు. అదే వాండర్‌బిల్ట్ యూనివర్సిటీ.",
-   "narration_roman": "Chanipoye mundhu oka university ki... oka million dollarlu icchaadu. Adhe Vanderbilt University.",
+   "narration": "చనిపోయే ముందు ఒక యూనివర్సిటీకి ఒక మిలియన్ డాలర్లు ఇచ్చాడు. అదే వాండర్‌బిల్ట్ యూనివర్సిటీ.",
+   "narration_roman": "Chanipoye mundhu oka university ki oka million dollarlu icchaadu. Adhe Vanderbilt University.",
    "chapter": 5,
    "search": "Vanderbilt University Kirkland Hall",
    "visual_type": "ai_image",
@@ -4144,8 +4144,8 @@
    "seed_beat": 120
   },
   {
-   "narration": "ఇరవయ్యో శతాబ్దం. స్టాండర్డ్ ఆయిల్ యజమాని... జాన్ డి రాక్‌ఫెల్లర్.",
-   "narration_roman": "Iravayyo shathaabdham. Standard Oil yajamaani... John D Rockefeller.",
+   "narration": "ఇరవయ్యో శతాబ్దం. స్టాండర్డ్ ఆయిల్ యజమాని, జాన్ డి రాక్‌ఫెల్లర్.",
+   "narration_roman": "Iravayyo shathaabdham. Standard Oil yajamaani, John D Rockefeller.",
    "chapter": 6,
    "search": "oil derricks 1900",
    "visual_type": "ai_image",
@@ -4170,8 +4170,8 @@
    "seed_beat": 121
   },
   {
-   "narration": "పంతొమ్మిది వందల పదహారులో... ప్రపంచపు మొదటి బిలియనీర్ అని పత్రికలు రాశాయి.",
-   "narration_roman": "Panthommidhi vandhala padhahaarulo... prapanchapu modhati billionaire ani pathrikalu raasaayi.",
+   "narration": "పంతొమ్మిది వందల పదహారులో ప్రపంచపు మొదటి బిలియనీర్ అని పత్రికలు రాశాయి.",
+   "narration_roman": "Panthommidhi vandhala padhahaarulo prapanchapu modhati billionaire ani pathrikalu raasaayi.",
    "chapter": 6,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -4197,8 +4197,8 @@
    "seed_beat": 122
   },
   {
-   "narration": "ఇరవై ఒకటో శతాబ్దం. ఫోర్బ్స్ రెండు వేల ఇరవై ఐదు లిస్ట్‌లో... ఎలాన్ మస్క్ నంబర్ వన్.",
-   "narration_roman": "Iravai okato shathaabdham. Forbes rendu vela iravai aidhu list lo... Elon Musk number one.",
+   "narration": "ఇరవై ఒకటో శతాబ్దం. ఫోర్బ్స్ రెండు వేల ఇరవై ఐదు లిస్ట్‌లో ఎలాన్ మస్క్ నంబర్ వన్.",
+   "narration_roman": "Iravai okato shathaabdham. Forbes rendu vela iravai aidhu list lo Elon Musk number one.",
    "chapter": 6,
    "search": "Forbes billionaires",
    "visual_type": "ai_image",
@@ -4223,8 +4223,8 @@
    "seed_beat": 123
   },
   {
-   "narration": "కానీ గుర్తుంచుకోండి... ఈ రోజు కుబేరుల సంపద, షేర్ల ధరతో రోజూ మారుతుంది.",
-   "narration_roman": "Kaani gurthunchukondi... ee roju kuberula sampadha, sharela dharatho rojoo maaruthundhi.",
+   "narration": "కానీ గుర్తుంచుకోండి, ఈ రోజు కుబేరుల సంపద, షేర్ల ధరతో రోజూ మారుతుంది.",
+   "narration_roman": "Kaani gurthunchukondi, ee roju kuberula sampadha, sharela dharatho rojoo maaruthundhi.",
    "chapter": 6,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -4275,8 +4275,8 @@
    "seed_beat": 125
   },
   {
-   "narration": "నిజం ఏంటంటే... వేర్వేరు కాలాల సంపదను పోల్చడానికి సరైన త్రాసు లేదు. ఏ అంకె చెప్పినా అది అంచనానే.",
-   "narration_roman": "Nijam entante... vervveru kaalaala sampadhanu polchadaaniki saraina thraasu ledhu. E anke cheppinaa adhi anchanaane.",
+   "narration": "నిజం ఏంటంటే, ఇది ఎవరూ తేల్చి చెప్పలేరు. వేర్వేరు కాలాల సంపదను పోల్చడానికి సరైన త్రాసు లేదు. ఏ అంకె చెప్పినా అది అంచనానే.",
+   "narration_roman": "Nijam entante, idhi evaroo thelchi cheppaleru. Vervveru kaalaala sampadhanu polchadaaniki saraina thraasu ledhu. E anke cheppinaa adhi anchanaane.",
    "chapter": 6,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
@@ -4301,8 +4301,8 @@
    "seed_beat": 126
   },
   {
-   "narration": "కానీ ఈ లిస్ట్‌లో మన దేశం పేరు... మళ్లీ మళ్లీ వచ్చింది.",
-   "narration_roman": "Kaani ee list lo mana dhesham peru... malli malli vacchindhi.",
+   "narration": "కానీ ఈ లిస్ట్‌లో మన దేశం పేరు మళ్లీ మళ్లీ వచ్చింది.",
+   "narration_roman": "Kaani ee list lo mana dhesham peru malli malli vacchindhi.",
    "chapter": 6,
    "search": "India gold",
    "visual_type": "ai_image",
@@ -4400,8 +4400,8 @@
    "seed_beat": 129
   },
   {
-   "narration": "కామెంట్‌లో చెప్పండి. ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం... సబ్‌స్క్రైబ్ చేసుకోండి.",
-   "narration_roman": "Comment lo cheppandi. Prapancham dhaachina ilaanti asalu nijaala kosam... subscribe chesukondi.",
+   "narration": "కామెంట్‌లో చెప్పండి. ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం సబ్‌స్క్రైబ్ చేసుకోండి.",
+   "narration_roman": "Comment lo cheppandi. Prapancham dhaachina ilaanti asalu nijaala kosam subscribe chesukondi.",
    "chapter": 6,
    "search": "gold coins treasure",
    "visual_type": "ai_image",
