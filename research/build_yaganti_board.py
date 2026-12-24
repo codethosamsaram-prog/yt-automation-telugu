@@ -4,7 +4,8 @@ Queued script (queue writer, 2026-12-24; LOCAL TELUGU PLACES #2 in research/TOPI
 telugu" is in data/promote.json search_ideas). The evening routine releases it as boards/<date>.json (keeps
 "clip_board": "yaganti").
     python3.13 research/build_yaganti_board.py [queue_order]
-    python3.13 -m ytauto.cta boards/queue/yaganti.json      # the mid-video request, after every rebuild
+    python3.13 -m ytauto.cta boards/queue/yaganti.json --before <index of "మరి స్తంభం తీసేసిన">   # after every
+    rebuild: the mid-video request goes after chapter 3's payoff (its default spot is inside the January 2021 scene)
 
 ANGLE: the Nandi of the Yaganti Uma Maheswara temple (Banaganapalle mandal, Nandyal district) is "growing", says every
 website; the growth and the Kali-Yuga prophecy are told as BELIEFS. What the records really hold: the district lists the
@@ -35,7 +36,8 @@ PROOF FIRST, every source opened in the writing session (2026-12-24):
   Antiquity (Cambridge) abstract: Kurnool paintings "from the Palaeolithic to the present day".
 - Petraglia et al., Science 317:114-116 (2007), doi + PubMed abstract: the Youngest Toba Tuff eruption, Indonesia,
   74,000 years ago, "one of Earth's largest known volcanic events"; assemblages at Jwalapuram in the Jurreru valley;
-  continuity of Middle Paleolithic technology across it.
+  continuity of Middle Paleolithic technology across it. Read as the NCBI efetch abstract and the Crossref record
+  (pubmed.ncbi.nlm.nih.gov and science.org refuse scripts).
 - The Hindu (27 Jan 2021): the beam of the mandapam housing the Nandi broke, ASI propped it with metal pipes, ASI's
   Kurnool in-charge on illegal blasts and "the 15th century structure", 12 leases cancelled, pushkarni wall caved in.
   The New Indian Express (27 Jan 2021): Nandi "directly under the damaged stone beam", Harihara and Bukka, mines
@@ -219,12 +221,16 @@ MII = "https://archive.org/details/dli.calcutta.06868"
 ANT = ("https://www.cambridge.org/core/journals/antiquity/article/"
        "new-rock-art-discoveries-in-the-kurnool-district-andhra-pradesh-india/B87D46A6052224E923FCEBC4341A660E")
 SCI = "https://doi.org/10.1126/science.1141564"
-PUBMED = "https://pubmed.ncbi.nlm.nih.gov/17615356/"
+PUBMED = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=17615356&retmode=text&rettype=abstract"
 HINDU21 = "https://www.thehindu.com/news/national/andhra-pradesh/yaganti-temple-mandapam-beam-breaks/article33670664.ece"
 NIE21 = ("https://www.newindianexpress.com/states/andhra-pradesh/2021/Jan/27/"
          "cracks-appear-on-stone-pillar-beam-of-yaganti-umamaheswara-swamy-templein-kurnool-district-2255557.html")
 DC21 = "https://www.deccanchronicle.com/nation/in-other-news/260121/blasting-damages-centuries-old-yaganti-temple.html"
-VBOOK = "https://archive.org/details/Sanari-visweswara-swamy-Kalagnam"
+VBOOK = ("https://archive.org/stream/Sanari-visweswara-swamy-Kalagnam/"
+         "Veerabrahmendra-the-Precursor-of-Kalki%20%281%29_djvu.txt")
+HINDU26 = ("https://www.thehindu.com/news/national/andhra-pradesh/"
+           "janardhan-reddy-performs-bhumi-puja-for-508-crore-pilgrim-facilities-at-yaganti-temple/article70853762.ece")
+HINDU16 = "https://www.thehindu.com/news/cities/Vijayawada/pilgrim-rush-peaks-in-major-temples/article8319171.ece"
 BT = ("https://www.businesstoday.in/visualstories/news/"
       "yerramalas-biggest-mystery-this-nandi-idol-in-ap-temple-is-growing-and-no-one-knows-how-229622-30-04-2025")
 
@@ -238,8 +244,8 @@ T_POND = "Yaganti pushkarini"
 T_HILLS = "Erramala hills Kurnool"
 
 # ================================================================ 0 HOOK
-B("ఒక రాతి నంది... ఏడాదికేడాది పెరుగుతోందట. ఆంధ్రాలోనే, మన నంద్యాల జిల్లాలో.",
-  "Oka raathi Nandi... edaadhikedaadhi perugutondhata. Andhralone, mana Nandhyaala jillaalo.", 0, [
+B("ఒక రాతి నంది... ఏడాదికేడాది పెరుగుతోందట. మన నంద్యాల జిల్లాలోనే.",
+  "Oka raathi Nandi... edaadhikedaadhi perugutondhata. Mana Nandhyaala jillaalone.", 0, [
     S("nandi", "an enormous dark stone Nandi bull lying in a pillared mandapam, its hump almost touching the ceiling",
       "the eerie moment: lamp light slides over the stone bull that fills the whole mandapam",
       "smooth black stone polished by hands, a brass bell on its neck, marigold garlands, oil stains on the floor",
@@ -250,13 +256,13 @@ B("ఒక రాతి నంది... ఏడాదికేడాది పె�
           "the camera settles close to the stone bull's face; smoke from the lamp drifts past.",
           "slow push in at bull-eye level, steady", "flickering flame, drifting lamp smoke, the stone never moves",
           "temple bell far away, low hum"))], tag="hook", search=T_NANDI)
-B("భక్తుల నమ్మకం ప్రకారం, దాని కోసం ఒక స్తంభాన్నే తీసేశారట.",
-  "Bhakthula nammakam prakaaram, dhaani kosam oka sthambhaanne theeseshaarata.", 0, [
+B("భక్తుల నమ్మకం ప్రకారం, దాని కోసం స్తంభాన్నే తీసేశారట.",
+  "Bhakthula nammakam prakaaram, dhaani kosam sthambhaanne theeseshaarata.", 0, [
     S("nandi", "a gap in a row of granite pillars beside a huge stone Nandi", "the empty place where a pillar once stood",
       "a square socket mark on the stone floor, worn edges, a lamp", "wide shot, 24 mm lens"),
     P(T_NANDI)], tag="belief", search=T_NANDI)
-B("కానీ రెండు వేల ఇరవై ఒకటిలో... ఆ నంది నెత్తి మీద రాతి దూలం విరిగింది!",
-  "Kaani rendu vela iravai okatilo... aa Nandi netthi meedha raathi dhoolam virigindhi!", 0, [
+B("కానీ రెండు వేల ఇరవై ఒకటిలో... నంది మీద దూలం విరిగింది!",
+  "Kaani rendu vela iravai okatilo... Nandi meedha dhoolam virigindhi!", 0, [
     S("nandi", "a cracked granite ceiling beam right above a huge stone Nandi", "the beam hanging broken above the bull",
       "a jagged crack through the beam, dust on the bull's back, a steel pipe prop", "low-angle shot, 28 mm lens",
       label="2021", cue="దూలం")], reveal=True, tag=["beam_hook"], search=T_NANDI)
@@ -279,6 +285,11 @@ B("ఈ వీడియోలో ఒక్క పుకారు కూడా న
   "Ee videolo okka pukaaru kuudaa nammakundaa, recordule chooddhaam.", 0, [
     S("office", "old government files and a steel measuring tape on a desk", "the evidence laid out under a lamp",
       "red tape, a file marked with a stamp, a magnifying glass", "top-down shot, 35 mm lens")], search=T_TEMPLE)
+B("గవర్నమెంట్ రికార్డులు, సైన్స్ జర్నల్స్, పేపర్ రిపోర్టులు. ఒక్కొక్కటీ తెర మీద చూపిస్తా.",
+  "Government recordulu, science journals, paper reportlu. Okkokkatee thera meedha choopisthaa.", 0, [
+    S("office", "government files, a science journal and a newspaper laid side by side under a lamp",
+      "the three kinds of proof", "a stamp, a journal cover without readable text, newsprint", "top-down shot, 35 mm lens")],
+  search=T_TEMPLE)
 B("ఎర్రమల కొండల మధ్య, బనగానపల్లెకి దగ్గర్లో ఉంది ఈ యాగంటి.",
   "Erramala kondala madhya, Banaganapalleki dhaggarlo undhi ee Yaganti.", 0,
   scene=MAP([(KURNOOL, "KURNOOL", 0.3), (NANDYAL_LL, "NANDYAL", 1.0), (BANAGA, "BANAGANAPALLE", 1.8),
@@ -347,6 +358,14 @@ B("ఆ నీళ్ళతో మామిడి, కొబ్బరి తోట
                                          "a narrow stone channel, green leaves, ripe mangoes",
                                          "medium wide shot, 35 mm lens", cue="మామిడి")], tag="manual",
   search=T_HILLS)
+B("అదే పుస్తకంలో, ఊటల లిస్ట్‌లో యాగంటి ఊట పేరు విడిగా ఉంది.",
+  "Adhe pusthakamlo, ootala list lo Yaganti oota peru vidigaa undhi.", 1, [
+    S("office", "a page of an 1886 manual listing springs, one entry underlined in pencil", "the spring in the list",
+      "small old print, a pencil line, a brass paperweight", "macro shot, 100 mm lens")], tag="manual2",
+  search=T_HILLS)
+B("చుట్టుపక్కల ఎన్నో తోటలకి, ఆ ఒక్క ఊటే నీళ్ళిచ్చేదని రాశారు.",
+  "Chuttupakkala enno thotalaki, aa okka oote neellicchedhani raashaaru.", 1, [
+    F("india village farm irrigation", T_HILLS, "pan_right")], tag="manual2", search=T_HILLS)
 B("ఆ ఊటే ఇప్పుడు అగస్త్య పుష్కరిణి. టూరిజం మినిస్ట్రీ రాసింది ఇదే.",
   "Aa oote ippudu Agasthya Pushkarini. Tourism ministry raasindhi idhe.", 1, [
     S("pond", "a square stepped stone pond under a cliff with clear green water", "dawn over the still pond",
@@ -387,6 +406,26 @@ B("ఒకటి ఉమామహేశ్వర గుడి. ఇంకోటి,
     P(T_TEMPLE), S("cave", "an old cave shrine cut into a limestone cliff, a small stone doorway",
                    "the old cave temple in afternoon light", "worn steps, a lamp niche, dry scrub",
                    "medium shot, 35 mm lens", cue="గుహాలయం")], tag="asi", search=T_TEMPLE)
+B("ఈ కొండలు సున్నపురాయి కొండలు. అందుకే ఇక్కడ ఇన్ని గుహలు.",
+  "Ee kondalu sunnapuraayi kondalu. Andhuke ikkada inni guhalu.", 1, [
+    S("cave", "layered pale limestone cliffs full of small caves and hollows", "the cave-riddled cliff face",
+      "grey and cream layers, dark holes, a hawk", "telephoto shot, 135 mm lens", P=NOBODY)], tag="lime",
+  search=T_HILLS)
+B("ఇక్కడి నుంచి దక్షిణాన, బెలూం గుహలు కూడా ఈ నేలలోనే ఉన్నాయి.",
+  "Ikkadi nunchi dhakshinaana, Beloom guhalu kuudaa ee nelalone unnaayi.", 1,
+  scene=MAP([(YAG, "YAGANTI", 0.3), (BELUM, "BELUM CAVES", 1.4), (BANAGA, "BANAGANAPALLE", 2.4)],
+            [[77.95, 15.0], [78.35, 15.45]]), tag="belum", search="Belum Caves")
+B("మూడు వేల రెండు వందల ఇరవై తొమ్మిది మీటర్ల పొడవు. ఇండియాలో రెండో పెద్ద సహజ గుహలు అని జిల్లా సైట్ చెప్తుంది.",
+  "Moodu vela rendu vandhala iravai thommidhi meetarla podavu. Indialo rendo peddha sahaja guhalu ani jillaa site chepthundhi.", 1, [
+    P("Belum Caves", "zoom_in"), F("cave india", "Belum Caves")], tag="belum", search="Belum Caves",
+  callout="3,229 m", sub="బెలూం గుహలు")
+B("అవి బయటి ప్రపంచానికి తెలిసింది, పంతొమ్మిది వందల ఎనభై రెండులోనే.",
+  "Avi bayati prapanchaaniki thelisindhi, panthommidhi vandhala enabhai rendulone.", 1, [
+    S("cave", "a wide underground limestone cave passage lit by a few lamps", "deep inside the cave",
+      "stalactites, a wet floor, a narrow path", "wide shot, 16 mm lens")], tag="belum", search="Belum Caves")
+B("మొదటి ప్లేస్ మేఘాలయ గుహలది. రెండో ప్లేస్ మన బెలూం గుహలది.",
+  "Modhati place Meghaalaya guhaladhi. Rendo place mana Beloom guhaladhi.", 1, [
+    P("Belum Caves", "pan_right")], tag="belum", search="Belum Caves")
 B("ఇక్కడే మొదటి ప్రశ్న వస్తుంది. ఈ గుడి అసలు ఎంత పాతది?",
   "Ikkade modhati prashna vasthundhi. Ee gudi asalu entha paathadhi?", 1, [
     S("temple", "the carved stone gopuram of the temple against a blue sky", "the tower that hides its age",
@@ -453,6 +492,17 @@ B("అందుకే ఈ స్వామి పేరు, ఉమామహేశ
 B("ఇక్కడ మహాశివరాత్రికి, చుట్టుపక్కల జిల్లాల నుంచి జనం పోటెత్తుతారు.",
   "Ikkada Mahaashivaraathriki, chuttupakkala jillaala nunchi janam potetthuthaaru.", 2, [
     F("maha shivaratri temple crowd", T_TEMPLE), P(T_TEMPLE, "pan_left")], tag="idol", search=T_TEMPLE)
+B("రెండు వేల పదహారు శివరాత్రికి, ఐదు రోజుల ఉత్సవాల లిస్ట్ ది హిందూలో వచ్చింది.",
+  "Rendu vela padhahaaru Shivaraathriki, aidhu rojula uthsavaala list The Hindu lo vacchindhi.", 2,
+  scene=CHECK("MAHA SIVARATRI 2016, YAGANTI", [("ధ్వజారోహణం", True, 0.6), ("కళ్యాణోత్సవం", True, 1.5),
+                                               ("నందికోల ఉత్సవం", True, 2.4), ("రథోత్సవం", True, 3.3)]),
+  tag="festival", search=T_TEMPLE)
+B("అందులో ఒక రోజు పేరే నందికోల ఉత్సవం. ఈ ఊరి కథ మొత్తం నంది చుట్టూనే.",
+  "Andhulo oka roju pere Nandikola uthsavam. Ee oori katha mottham Nandi chuttoone.", 2, [
+    F("temple festival chariot india", T_TEMPLE), S("temple", "a decorated temple chariot pulled by a crowd at dusk",
+                                                     "the festival night", "ropes, flowers, lamps, drums",
+                                                     "wide shot, 28 mm lens", cue="నంది")], tag="festival",
+  search=T_TEMPLE)
 B("ఈ గుడి కథలో ఇంకో పెద్ద పేరు ఉంది. పోతులూరి వీరబ్రహ్మేంద్రస్వామి.",
   "Ee gudi kathalo inko peddha peru undhi. Pothuluri Veerabrahmendraswaami.", 2, [
     S("saint", "a wandering saint seen from behind walking on a dusty village road at dawn, a cloth bag of palm leaves",
@@ -468,6 +518,11 @@ B("కాలజ్ఞానం రాసిన ఆయన, ఈ ప్రాంత
              "Gopala in her house."],
             "He lived in this area written \u201cKalagnanam\u201d on palm leaves."), tag="saint",
   search="Veerabrahmendra Swamy Banaganapalle")
+B("కాలజ్ఞానం అంటే, రాబోయే కాలంలో ఏం జరుగుతుందో చెప్పిన జోస్యాల పుస్తకం.",
+  "Kaalagnaanam ante, raaboye kaalamlo em jaruguthundho cheppina josyaala pusthakam.", 2, [
+    S("saint", "a bundle of palm-leaf manuscripts tied between two wooden boards", "the book of things to come",
+      "a red thread, worn wood, an oil lamp", "close-up, 85 mm lens", P=NOBODY)], tag="saint",
+  search="palm leaf manuscript")
 B("తాటాకుల మీద రాశారు. బనగానపల్లెలో అచ్చమ్మ ఇంట్లో, ఆవులు కాసే పనిలో ఉండేవారట.",
   "Thaataakula meedha raashaaru. Banaganapallelo Acchamma intlo, aavulu kaase panilo undevaarata.", 2, [
     S("saint", "palm-leaf manuscripts tied with string beside an iron stylus on a mat", "the leaves being written",
@@ -486,6 +541,20 @@ B("అక్కడ ఒక రాయి మీద కూర్చుని, ఆ�
     S("hills", "a flat rock under a tree near a temple, two figures sitting far away in silhouette",
       "the quiet lesson by the hill", "morning light, a neem tree, birds", "very wide shot, 24 mm lens")],
   tag="saint_y", search=T_TEMPLE)
+B("ఆమె అడిగిన ప్రశ్న సింపుల్. దేవుడు ఆడా, మగా?",
+  "Aame adigina prashna simple. Dhevudu aadaa, magaa?", 2, [
+    S("saint", "an elderly woman in a cotton saree with folded hands, seen from behind, before a seated saint",
+      "the question asked with folded hands", "a flat rock, a neem tree, morning light", "medium shot from behind, "
+      "50 mm lens", P=SAGE + "; with an elderly Andhra woman in a cotton saree, seen from behind")],
+  tag="saint_y", search=T_TEMPLE)
+B("ఆయన ఆన్సర్: ఆ దేవుడికి రూపమూ లేదు, ఆడా మగా తేడా లేదు. అంతటా ఉన్నది ఒక్కడే.",
+  "Aayana answer: aa dhevudiki roopamoo ledhu, aadaa magaa thedaa ledhu. Anthataa unnadhi okkade.", 2, [
+    S("hills", "morning light spreading over the whole valley from the rock where they sit", "light filling the valley",
+      "the temple below, the hills, mist", "very wide shot, 24 mm lens")], tag="saint_y", search=T_TEMPLE)
+B("ఆ మాట చెప్పిన చోటే, సగం శివుడు, సగం పార్వతి ఉన్న విగ్రహం. యాదృచ్ఛికమా?",
+  "Aa maata cheppina chote, sagam Shivudu, sagam Paarvathi unna vigraham. Yaadhruchhikamaa?", 2,
+  scene=SPLIT(T_TEMPLE, "THE QUESTION", "Ardhanarishvara sculpture", "THE IDOL"), tag=["saint_y", "idol"],
+  search=T_TEMPLE)
 B("ఆ కాలజ్ఞానంలోనే ఒక లైన్, ఇప్పటికీ జనాన్ని భయపెడుతుంది.",
   "Aa kaalagnaanamlone oka line, ippatikee janaanni bhayapeduthundhi.", 2, [
     S("saint", "an old palm-leaf page under lamp light, one line of letters shining", "the line that frightens people",
@@ -537,6 +606,20 @@ B("ఇదే లైన్, జిల్లా స్టాటిస్టిక�
   "Idhe line, jillaa statistics handbook lo kuudaa alaage undhi.", 3, [
     S("office", "a printed district statistics handbook open at a page about temples", "the same line, printed",
       "tables, a government seal, a pencil mark", "top-down shot, 50 mm lens")], tag="size", search=T_NANDI)
+B("ఇంకో చిన్న విషయం. ఒక పేజీ నంద్యాల నుంచి యాభై ఎనిమిది కిలోమీటర్లు అంటుంది.",
+  "Inko chinna vishayam. Oka page Nandhyaala nunchi yaabhai enimidhi kilometerlu antundhi.", 3, [
+    S("office", "two printed pages side by side with the same paragraph, one number circled on each",
+      "two numbers that should match", "red circles, a ruler, a pencil", "top-down shot, 50 mm lens")],
+  tag="dist", search=T_TEMPLE)
+B("ఇంకో పేజీ డెబ్బై నాలుగు అంటుంది. రెండూ గవర్నమెంట్ పేజీలే.",
+  "Inko page debbai naalugu antundhi. Rendoo Government pagele.", 3,
+  scene=CHECK("SAME DISTRICT, TWO NUMBERS", [("నంద్యాల నుంచి యాభై ఎనిమిది కిలోమీటర్లు", True, 0.8),
+                                             ("నంద్యాల నుంచి డెబ్బై నాలుగు కిలోమీటర్లు", True, 2.0)]),
+  tag="dist", search=T_TEMPLE)
+B("ఒకే పేరాని కాపీ చేసి, నంబర్లు మాత్రం మారుస్తూ వచ్చారు. కొలతలు కూడా అలాగే వచ్చి ఉండొచ్చు.",
+  "Oke paraani copy chesi, numberlu maathram maarusthoo vacchaaru. Kolathalu kuudaa alaage vacchi undocchu.", 3, [
+    S("office", "a stack of photocopies of the same page, slightly different each time", "copies of copies",
+      "a photocopier glow, warm paper, a stapler", "medium shot, 50 mm lens")], tag="dist", search=T_TEMPLE)
 B("కానీ ఒక్క విషయం గమనించండి. ఆ కొలత ఎప్పుడు తీశారో, తేదీ లేదు.",
   "Kaani okka vishayam gamaninchandi. Aa kolatha eppudu theeshaaro, thedhee ledhu.", 3, [
     S("office", "a measurement note on old paper with an empty space where the date should be",
@@ -556,6 +639,10 @@ B("ఆ ఏ ఎస్ ఐ రిపోర్ట్ కోసం, మేం వె
   "Aa A S I report kosam, mem vethikaam. Ekkadaa dhorakaledhu.", 3, [
     S("office", "an empty steel archive drawer pulled open, a few dusty folders", "the drawer with nothing in it",
       "dust, a torch beam, red tape", "medium shot, 35 mm lens")], tag="norep", search=T_NANDI)
+B("రాజ్యసభ జవాబులు, జర్నల్ పేపర్లు, జిల్లా హ్యాండ్‌బుక్... అన్నీ తిరగేశాం.",
+  "Rajyasabha javaabulu, journal paperlu, jillaa handbook... annee thiragesham.", 3, [
+    S("office", "a desk piled with open reports and journals, a hand turning pages fast", "searching every record",
+      "sticky notes, a lamp, a cold cup of tea", "top-down shot, 35 mm lens")], tag="norep", search=T_NANDI)
 B("అసలు రికార్డుల్లో ఏ ఎస్ ఐ ఏం చేసిందో, అదైతే దొరికింది.",
   "Asalu recordullo A S I em chesindho, adhaithe dhorikindhi.", 3,
   scene=CHECK("WHAT THE RECORDS SHOW", [("సెంట్రల్ ప్రొటెక్షన్: రెండు కట్టడాలు", True, 0.8),
@@ -598,10 +685,10 @@ B("అది నంది పెరగడం కాదు. నంది నె�
 
 # ================================================================ 4 THE BEAM THAT BROKE
 B("రెండు వేల ఇరవై ఒకటి, జనవరి. ఒక సోమవారం మధ్యాహ్నం.",
-  "Rendu vela iravai okati, January. Oka Somavaaram madhyaahnam.", 4, [
-    S("temple", "an empty temple courtyard at noon, harsh sun, a stray dog in the shade",
-      "an ordinary quiet afternoon", "heat haze, a closed gate, pigeons", "wide shot, 28 mm lens", P=NOBODY,
-      label="JANUARY 2021")], tag="beam", search=T_TEMPLE)
+  "Rendu vela iravai okati, January. Oka Somavaaram madhyaahnam.", 4,
+  scene=CHECK("YAGANTI, JANUARY 2021", [("నంది మండపం దూలం విరిగింది", True, 0.6),
+                                       ("దూలం కింద పడింది", False, 1.8), ("ఎవరికైనా గాయాలు", False, 3.0)]),
+  tag="beam", search=T_NANDI)
 B("ఈ ఓ రొటీన్‌గా చెక్ చేస్తుంటే, నంది మండపం దూలం విరిగి వేలాడుతోంది.",
   "E O routine gaa check chesthunte, Nandi mandapam dhoolam virigi velaadutondhi.", 4, [
     S("nandi", "a man in a white shirt seen from behind looking up at a broken beam over the stone bull",
@@ -616,10 +703,20 @@ B("అదృష్టం ఏంటంటే, దూలం కింద పడల
   "Adhrushtam entante, dhoolam kindha padaledhu. Oka chivara pattukuni nilichindhi.", 4, [
     S("nandi", "a stone beam broken in the middle but still held at one end over the bull", "the beam holding on",
       "the crack, the stone bull below, a lamp", "medium shot, 35 mm lens")], tag="beam", search=T_NANDI)
+B("ఎవరికీ ఏమీ కాలేదు. ఒక్కరికీ దెబ్బ తగల్లేదు.",
+  "Evarikee emee kaaledhu. Okkarikee dhebba thagalledhu.", 4, [
+    S("nandi", "the stone bull and the empty mandapam floor after the beam cracked, nobody inside", "the empty hall",
+      "dust on the floor, a dropped flower garland, lamp light", "wide shot, 24 mm lens"), P(T_NANDI)],
+  tag="beam", search=T_NANDI)
 B("ఏ ఎస్ ఐ అధికారులు వెంటనే, ఇనప పైపులతో దూలానికి సపోర్ట్ పెట్టారు.",
   "A S I adhikaarulu ventane, inapa paipulatho dhoolaaniki support pettaaru.", 4, [
     S("nandi", "steel pipes wedged under a cracked stone beam as a temporary prop", "the pipes going in",
       "rope, a hammer, bricks under the pipes", "medium low shot, 35 mm lens", P=ASI)], tag="beam",
+  search=T_NANDI)
+B("స్ట్రక్చర్ కూలే ప్రమాదం వెంటనే లేదని, ఈ ఓ ది హిందూకి చెప్పారు.",
+  "Structure koole pramaadham ventane ledhani, E O The Hindu ki cheppaaru.", 4, [
+    S("nandi", "a steel pipe prop wedged firmly under the cracked beam, a hand testing it", "checking the prop",
+      "a hand on the pipe, dust on the stone, lamp light", "close-up, 50 mm lens", P=ASI)], tag="beam2",
   search=T_NANDI)
 B("నంది సరిగ్గా ఆ దూలానికి కిందే ఉంది. అందుకే భక్తుల్ని రావద్దన్నారు.",
   "Nandi sariggaa aa dhoolaaniki kindhe undhi. Andhuke bhakthulni raavaddhannaaru.", 4, [
@@ -635,15 +732,18 @@ B("గుడికి ఐదు కిలోమీటర్ల లోపు, అ
   "Gudiki aidhu kilometerla lopu, akrama mining kosam blasting lu chesthunnaarani.", 4,
   scene=MAP([(YAG, "YAGANTI TEMPLE", 0.3), (BANAGA, "BANAGANAPALLE", 1.4)], [[78.05, 15.27], [78.3, 15.42]]),
   tag="cause", search=T_HILLS)
-B("ఐదు కిలోమీటర్లు అంటే, హైదరాబాద్‌లో అబిడ్స్ నుంచి చార్మినార్‌కి దాదాపు అంత.",
-  "Aidhu kilometerlu ante, Hyderabad lo Abids nunchi Charminar ki dhaadhaapu antha.", 4, [
-    F("hyderabad charminar", "Charminar Hyderabad"), F("india quarry stone", T_HILLS, "pan_left")], tag="cause",
+B("ఐదు కిలోమీటర్లు అంటే, మామూలుగా నడిస్తే దాదాపు గంట దూరం. అంత దగ్గర్లో.",
+  "Aidhu kilometerlu ante, maamoolugaa nadisthe dhaadhaapu ganta dhooram. Antha dhaggarlo.", 4, [
+    F("india village road walking", T_HILLS), F("india quarry stone", T_HILLS, "pan_left")], tag="cause",
   search=T_HILLS)
 B("ఏ ఎస్ ఐ కర్నూలు ఇంచార్జ్ మాట ఇదే: రెండేళ్ళ క్రితమే మైన్లన్నీ మూసేశాం.",
-  "A S I Kurnool incharge maata idhe: rendella krithame mainlanni moosesham.", 4, [
-    S("office", "a closed mine gate with a heavy chain and a padlock on a dusty track", "the mines shut",
-      "a rusted gate, a heap of stone chips, dry bushes", "medium shot, 50 mm lens", P=NOBODY)], tag="cause",
-  search=T_HILLS)
+  "A S I Kurnool incharge maata idhe: rendella krithame mainlanni moosesham.", 4,
+  scene=DOC("Yaganti temple mandapam beam breaks", HINDU21, "MINES CLOSED, BLASTS GO ON",
+            ["ASI Kurnool district in-charge Y. Dhaka Reddy said all the mines were closed up to Basvannakatta near "
+             "the Yaganti temple two years ago, but some miscreants kept conducting blasts for illegal mining which "
+             "was impacting the 15th century structure."],
+            "some miscreants kept conducting blasts for illegal mining which was impacting the 15th century "
+            "structure.", style="news", outlet="The Hindu", date="27 Jan 2021"), tag="cause", search=T_HILLS)
 B("అయినా కొంతమంది, అక్రమంగా బ్లాస్టింగ్‌లు చేస్తూనే ఉన్నారని ఆయన చెప్పారు.",
   "Ayinaa konthamandhi, akramamgaa blasting lu chesthune unnaarani aayana cheppaaru.", 4, [
     S("hills", "a distant puff of dust rising behind a limestone ridge", "a far blast seen from the temple",
@@ -658,6 +758,16 @@ B("రంగు రాళ్ళు, మొజాయిక్ చిప్స్ 
     S("hills", "heaps of coloured stone chips beside an abandoned quarry pit", "the quarry left behind",
       "green, red and white chips, a broken crusher, weeds", "wide shot, 28 mm lens"),
     F("stone quarry", T_HILLS)], tag="cause", search=T_HILLS, callout="12", sub="లీజులు రద్దు")
+B("చుట్టూ నాలుగు ఊళ్ళ జనమే ఈ బ్లాస్టింగ్‌ని ఆపాలని, ఏ ఎస్ ఐ అధికారి కోరారు.",
+  "Chuttoo naalugu oolla janame ee blasting ni aapaalani, A S I adhikaari koraaru.", 4, [
+    S("hills", "a small Rayalaseema village near rocky hills, people seen from far away at a tea stall",
+      "the villages around the temple", "tiled roofs, a neem tree, a tractor", "wide shot, 35 mm lens",
+      P=PILGRIMS)], tag="villages", search=T_HILLS)
+B("లేకపోతే, మన వారసత్వ కట్టడాన్ని కోల్పోతాం అని హెచ్చరించారు.",
+  "Lekapothe, mana vaarasathva kattadaanni kolpothaam ani hecchharinchaaru.", 4, [
+    S("temple", "the temple tower seen through a haze of quarry dust", "the temple fading in dust",
+      "grey air, the tower outline, a dry tree", "wide telephoto shot, 135 mm lens", P=NOBODY)],
+  tag="villages", search=T_TEMPLE)
 B("ఇక్కడే ఇంకో ట్విస్ట్. మైన్స్ డిపార్ట్‌మెంట్ అధికారి వేరే మాట చెప్పారు.",
   "Ikkade inko twist. Mines department adhikaari vere maata cheppaaru.", 4, [
     S("office", "two government files with different stamps lying side by side on a desk", "two versions on one desk",
@@ -683,6 +793,18 @@ B("అదే రిపోర్ట్‌లో ఇంకో లైన్. పు
     S("pond", "a section of the stone pond wall slumped inward, stones lying on the steps", "the damaged pond wall",
       "fallen blocks, green water, cracks in the steps", "medium shot, 35 mm lens")], tag="pond_wall",
   search=T_POND)
+B("దూలం విరిగిన వార్త రాగానే, ఊళ్ళో పాత జోస్యం మళ్ళీ గుర్తొచ్చింది.",
+  "Dhoolam virigina vaartha raagaane, oollo paatha josyam malli gurthocchindhi.", 4, [
+    S("temple", "village elders talking under a tree near the temple gate, seen from far", "the old prophecy returns",
+      "a tea glass, a newspaper, the gopuram behind", "wide shot, 35 mm lens", P=PILGRIMS)], tag="prophecy2",
+  search=T_TEMPLE)
+B("యాగంటి బసవన్న పెరిగి, కలియుగం చివర్లో అరుస్తుందట. దానికి ఇదే గుర్తు అన్నారని, డెక్కన్ క్రానికల్ రాసింది.",
+  "Yaganti Basavanna perigi, Kaliyugam chivarlo arusthundhata. Dhaaniki idhe gurthu annaarani, Deccan Chronicle raasindhi.", 4,
+  scene=DOC("Blasting damages centuries' old Yaganti temple", DC21, "THE OLD FORECAST",
+            ["It is said the latest incident finds mention in Sidda Yogi Pothuluri Veerabrahmam forecast that "
+             "Basavanna at Yaganti will grow and scream at the end of Kaliyuga."],
+            "Basavanna at Yaganti will grow and scream at the end of Kaliyuga.", style="news",
+            outlet="Deccan Chronicle", date="26 Jan 2021"), tag="prophecy2", search=T_NANDI)
 B("ఇప్పుడు ఆలోచించండి. ఏ ఎస్ ఐ అధికారే దీన్ని పదిహేనో శతాబ్దం కట్టడం అన్నారు.",
   "Ippudu aalochinchandi. A S I adhikaare dheenni padhihēno shathaabdham kattadam annaaru.", 4, [
     S("temple", "the old temple tower under a stormy sky, cracks visible in the stone", "the old structure in danger",
@@ -746,20 +868,28 @@ B("పాత రాతి యుగం నుంచి ఇప్పటి దా
     S("valley", "layers of rock paintings of different ages on one boulder, red under white",
       "old art under newer art", "red deer, white symbols on top, a pilgrim's handprint",
       "close-up, 85 mm lens")], tag="antiq", search=T_HILLS)
+B("మొదట వేటగాళ్ళు గీసిన పెద్ద జింకల బొమ్మలు. తర్వాత ఇనుప యుగపు మనిషి బొమ్మలు.",
+  "Modhata vetagaallu geesina peddha jinkala bommalu. Tharvaatha inupa yugapu manishi bommalu.", 5, [
+    S("valley", "large realistic red deer paintings on a rock wall, faded with age", "the oldest images",
+      "red ochre, cracks, lichen", "close-up, 85 mm lens", cue="జింకల"),
+    S("valley", "small symbolic human stick figures in red paint on a boulder", "the later human figures",
+      "simple lines, a painted circle, weathered rock", "close-up, 85 mm lens", cue="మనిషి")], tag="antiq2",
+  search=T_HILLS)
+B("ఇటీవలి భక్తుల చేతి ముద్రలు కూడా. ఒకే రాయి మీద, వేల ఏళ్ళ కథ.",
+  "Iteevali bhakthula chethi mudhralu kuudaa. Oke raayi meedha, vela ella katha.", 5, [
+    S("valley", "white handprints of recent pilgrims next to faded red ancient figures on one rock",
+      "old and new side by side", "white lime handprints, red ochre underneath", "medium close-up, 50 mm lens")],
+  tag="antiq2", search=T_HILLS)
+B("ఇప్పటికీ, యాగంటికి దిగే రోడ్డు పక్కన బండల మీద, తెల్లటి వైష్ణవ గుర్తులు వేస్తూనే ఉన్నారు.",
+  "Ippatikee, Yagantiki dhige roddu pakkana bandala meedha, thellati Vaishnava gurthulu vesthune unnaaru.", 5, [
+    S("valley", "big boulders by a road covered in many white V-shaped painted marks", "the pilgrims' marks",
+      "white lime paint, layers of marks, a road below", "medium wide shot, 35 mm lens")], tag="white",
+  search=T_HILLS)
 B("అంటే, ఈ కొండల మీద మనుషులు బొమ్మలు గీయడం, గుడి కంటే ముందే మొదలైంది.",
   "Ante, ee kondala meedha manushulu bommalu geeyadam, gudi kante mundhe modhalaindhi.", 5, [
     S("ash", "an early human hand pressing red ochre onto a rock, seen from behind in silhouette",
       "the first painting being made", "a fire glow, a stone bowl of ochre", "close-up from behind, 50 mm lens")],
   tag="antiq", search=T_HILLS)
-B("ఆ పేపర్ రాసిన వాళ్ళు ఇంకో మాట అన్నారు. ఊట, గుహలు ఉండటం వల్ల...",
-  "Aa paper raasina vaallu inko maata annaaru. Oota, guhalu undatam valla...", 5, [
-    S("cave", "a limestone cave mouth beside a spring, ferns and wet rock", "the cave and the water together",
-      "dripping water, a small pool, moss", "medium shot, 35 mm lens")], tag="sacred", search=T_HILLS)
-B("గుడి కట్టకముందే, ఈ చోటు పవిత్రంగా ఉండి ఉండొచ్చని.",
-  "Gudi kattakamundhe, ee chotu pavithramgaa undi undochhani.", 5, [
-    S("valley", "a lone ancient boulder shrine with a few flowers, long before any temple", "a sacred place in the wild",
-      "a smear of red on the rock, wild flowers, morning light", "wide shot, 35 mm lens")], tag="sacred",
-  search=T_HILLS)
 B("ఇంకా వెనక్కి వెళ్దాం. యాగంటికి దాదాపు మూడు కిలోమీటర్ల దక్షిణాన, జ్వాలాపురం.",
   "Inkaa venakki veldhaam. Yagantiki dhaadhaapu moodu kilometerla dhakshinaana, Jwaalaapuram.", 5,
   scene=MAP([(YAG, "YAGANTI", 0.3), (JWALA, "JWALAPURAM", 1.5), (BANAGA, "BANAGANAPALLE", 2.6)],
@@ -778,6 +908,10 @@ B("భూమి మీద తెలిసిన అతి పెద్ద అగ
     S("ash", "a gigantic volcanic ash column rising into the sky over a tropical island", "the eruption seen from far",
       "lightning in the cloud, a dark sea, a red glow", "very wide shot, 16 mm lens", P=NOBODY)], tag="toba",
   search=T_HILLS)
+B("అది మనుషుల మీద ఎంత దెబ్బ కొట్టిందో... సైంటిస్ట్స్ మధ్య ఇప్పటికీ చర్చే.",
+  "Adhi manushula meedha entha dhebba kottindho... scientists madhya ippatikee charche.", 5, [
+    S("ash", "a dark sky over a forest after an eruption, the sun a pale disc", "the world under a dim sun",
+      "grey haze, still trees, no birds", "wide shot, 24 mm lens", P=NOBODY)], tag="debate", search=T_HILLS)
 B("ఆ బూడిద సముద్రం దాటి, మన రాయలసీమ నేల మీద కూడా పడింది.",
   "Aa boodidha samudhram dhaati, mana Raayalaseema nela meedha kuudaa padindhi.", 5, [
     S("ash", "grey ash settling on boulders and dry grass in a South Indian valley", "ash covering the valley",
@@ -801,6 +935,9 @@ B("సైన్స్ జర్నల్ తేల్చి చెప్పి�
     S("dig", "stone flakes and a stone tool laid out on a tray beside labels", "tools from below and above the ash",
       "a scale bar, number tags without readable text, brushes", "top-down shot, 50 mm lens")], tag="tools",
   search=T_HILLS)
+B("ఆ తవ్వకాలు జరిగింది జుర్రేరు నది లోయలో. మన యాగంటికి పక్కనే.",
+  "Aa thavvakaalu jarigindhi Jurreru nadhi loyalo. Mana Yagantiki pakkane.", 5, [
+    F("india river valley rocks", T_HILLS, "pan_left")], tag="jwala", search=T_HILLS)
 B("అంటే ఆకాశం బూడిద కురిపించినా, ఈ ప్రాంత మనుషులు బతికి నిలబడ్డారు.",
   "Ante aakaasham boodidha kuripinchinaa, ee praantha manushulu bathiki nilabaddaaru.", 5, [
     S("ash", "early humans in silhouette walking out of a grey valley towards a brighter horizon",
@@ -817,6 +954,9 @@ B("కొత్త రోడ్ వల్ల జనం పెరిగి, ఆ �
     S("valley", "a new tarred road cutting through a valley of painted boulders, a bus passing far away",
       "the road and the old rocks side by side", "fresh tar, dust, a painted boulder at the roadside",
       "wide shot, 28 mm lens")], tag="road", search=T_HILLS)
+B("ఒకే రోడ్డు భక్తుల్ని తెచ్చింది. అదే రోడ్డు, పాత బొమ్మల్ని రిస్క్‌లో పెట్టింది.",
+  "Oke roddu bhakthulni tecchindhi. Adhe roddu, paatha bommalni risk lo pettindhi.", 5, [
+    F("india road hills bus", T_HILLS)], tag="road", search=T_HILLS)
 B("మళ్ళీ మొదటి ప్రశ్నకి వద్దాం. నంది నిజంగా పెరుగుతోందా?",
   "Malli modhati prashnaki vaddhaam. Nandi nijamgaa perugutondhaa?", 5, [
     S("nandi", "the huge stone Nandi at night, one lamp lit before it", "back where we began",
@@ -834,6 +974,10 @@ B("అది జరిగే దాకా, పెరుగుదల ఒక న�
   "Adhi jarige dhaakaa, perugudhala oka nammakame. Virigina dhoolam maathram nijam.", 5,
   scene=SPLIT(T_NANDI, "BELIEF: IT GROWS", "Yaganti temple mandapam", "RECORD: THE BEAM BROKE"),
   tag=["belief", "beam"], search=T_NANDI)
+B("గుడి కంటే పాత లోయ, లోయ కంటే పాత బూడిద. ఆ మధ్యలో మనం, మన నమ్మకాలు.",
+  "Gudi kante paatha loya, loya kante paatha boodidha. Aa madhyalo manam, mana nammakaalu.", 5, [
+    S("valley", "the temple, the painted boulders and the hills in one wide view at dusk", "all the ages in one frame",
+      "lamps in the temple, dark boulders, a purple sky", "very wide shot, 20 mm lens")], search=T_HILLS)
 B("ఆ దూలాన్ని నిలబెట్టే బాధ్యత మనది. నమ్మకాన్ని కాపాడాలంటే, ముందు గుడి నిలవాలి.",
   "Aa dhoolaanni nilabette baadhyatha manadhi. Nammakaanni kaapaadaalante, mundhu gudi nilavaali.", 5, [
     S("temple", "the temple and its valley at golden hour, pilgrims walking to the gate", "the temple still standing",
@@ -851,3 +995,236 @@ B("ప్రపంచం దాచిన ఇలాంటి అసలు ని�
     S("valley", "the valley and temple from high above at dusk, the first stars", "the valley at nightfall",
       "a few lamps in the temple, dark boulders, a deep blue sky", "very wide high shot, 24 mm lens")],
   search=T_HILLS)
+
+
+# Real photos (~40%, rule 4): a second real-photo shot of THIS place on every other single-shot AI beat about the
+# temple, the Nandi or the pond (no `pick`: Commons search was down this session; enhance.py checks them at render).
+_n = 0
+for _b in beats:
+    _sh = _b.get("shots") or []
+    if len(_sh) == 1 and "clip" not in _sh[0] and _b["search"] in (T_TEMPLE, T_NANDI, T_POND):
+        _n += 1
+        if _n % 2:
+            _sh.append(P(_b["search"], "zoom_out"))
+
+# ================================================================ PROOF TABLE
+def C(claim, tags, status, sources, quote):
+    bs = sorted({i for t in tags for i in TAGS[t]})
+    return {"claim": claim, "beats": bs, "status": status, "sources": sources, "quote": quote}
+
+
+claims = [
+    C("The Yaganti Uma Maheswara temple is in Banaganapalle mandal, Nandyal district, about 11 km from "
+      "Banaganapalle, amid caves and waterfalls in the Erramala hills.", ["place"], "fact",
+      [NANDYAL, HBS, HINDU26, MANUAL],
+      "Yaganti lies at a distance of 11 Kms from Banganapally and 74 Kms from Nandyal situated admists natural "
+      "scenery with caves and water falls around."),
+    C("The presiding deity, Uma Maheswara, is a single-stone idol of Shiva and Parvati together, worshipped as an "
+      "idol rather than a linga.", ["idol"], "fact", [II, NANDYAL, MII],
+      "worship is conducted in the form of an idol rather than the traditional Shiva Linga."),
+    C("The Agastya Pushkarini receives a continuous flow of water from the base of the hill all year.", ["pond"],
+      "fact", [II, MANUAL],
+      "a reservoir receiving a continuous flow of water from the hill's base throughout the year."),
+    C("The 1886 Kurnool District Manual records the festival at Yaganti temple at the foot of the Erramala hills, a "
+      "permanent spring irrigating mango and coconut gardens, and lists the Yaganti spring among the springs that "
+      "water gardens and orchards.", ["manual", "manual2"], "fact", [MANUAL, NANDYAL, II],
+      "where a permanent spring rushes from the hills irrigating a fine garden of mango, cocoanut, and other fruit "
+      "trees."),
+    C("The Uma-Mahesvaraswami temple and the old cave temple at Yaganti are centrally protected monuments (Rajya "
+      "Sabha, 27 Feb 2007); the ASI's Science Branch did chemical preservation of the temple and its mandapas in "
+      "2004-07; ASI officials look after the structure.", ["asi", "pres"], "fact", [RS07, RS08, HINDU21],
+      "Old Cave Temple Yaganti"),
+    C("The temple's age is disputed: Incredible India says its origins go back to the 5th-6th centuries; the ASI's "
+      "Kurnool in-charge called it a 15th-century structure, a journal paper says 'apparently built in the 15th "
+      "century', and the press credits the Vijayanagara rulers Harihara and Bukka.", ["age"], "disputed",
+      [II, MII, HINDU21, NIE21],
+      "some miscreants kept conducting blasts for illegal mining which was impacting the 15th century structure."),
+    C("The hills around Yaganti are limestone with natural caves; the Belum Caves in the same district were made "
+      "known in 1982, are 3,229 m long and are called the second largest natural caves of the subcontinent by the "
+      "district.", ["lime", "belum"], "fact", [NANDYAL, HBS, MII],
+      "Belum Caves made known in 1982 and which are the second largest natural caves in Indian Sub Continent after "
+      "Meghalaya Caves."),
+    C("Tradition, recorded by the district: Veera Brahmam lived in this area, wrote the Kalagnanam on palm leaves, "
+      "was sheltered by Garimireddy Achamma and worked as a cowherd in her house.", ["saint"], "legend",
+      [NANDYAL, VBOOK, HBS],
+      "He lived in this area written \u201cKalagnanam\u201d on palm leaves."),
+    C("In his traditional life story, Veerabrahmendra took Achchamma to the Yaganti temple and, asked whether the "
+      "Supreme is female or male, answered that it is beyond form and gender.", ["saint_y"], "legend",
+      [VBOOK, NANDYAL],
+      "In Yaganti village they entered the temple of Lord \u2018Sri Yaganteswara\u2019 and worshiped him for a while."),
+    C("Belief: Yaganti's Nandi grows (a pillar is said to have been removed for it) and, by the Kalagnanam prophecy "
+      "as devotees read it, the stone Nandi will move and bellow at the end of Kali Yuga; after the 2021 beam "
+      "break some linked it to that forecast.", ["hook", "belief", "prophecy", "prophecy2"], "legend",
+      [VBOOK, DC21, BT],
+      "And stone idol of Nandi would move, making a sound ' Katakata'"),
+    C("The district lists the Nandi as 15' x 10' x 8' (feet) with no date of measurement.", ["size"], "fact",
+      [NANDYAL, HBS],
+      "The most striking scenic at this temple is huge Nandi of size of 15\u2019 X 10\u2019 X 8\u2019."),
+    C("The two district texts give different distances from Nandyal: 58 km (temple tourism page, statistics "
+      "handbook) and 74 km (places of interest page).", ["dist"], "fact", [NANDYAL, NANDYAL_T, HBS],
+      "Yaganti lies at a distance of 11 Kms. From Banganapally and 58 Kms from Nandyal"),
+    C("No published ASI measurement of the Nandi's growth was found; the ASI work on record is protection and "
+      "chemical preservation.", ["norep"], "fact", [RS08, RS07, HINDU21],
+      "Science Branch of Archaeological Survey of India undertakes chemical preservation werk for protected ancient "
+      "monuments and temples."),
+    C("On a Monday in January 2021 a stone beam of the mandapam that houses the Nandi broke but stayed held at one "
+      "end; the Nandi is directly under it; ASI officials propped it with metal pipes, the EO said there was no "
+      "immediate danger, and pilgrims were asked to stay away.", ["beam_hook", "beam", "beam2"], "fact",
+      [HINDU21, NIE21, DC21, RS07],
+      "A stone beam of the mandapam that houses the Nandi idol at the Sri Yaganti Uma Maheswara temple in the "
+      "district broke on Monday afternoon"),
+    C("ASI and Endowments officials blamed blasts at illegal mining sites within 5 km; the ASI's Kurnool in-charge "
+      "said the mines were closed two years earlier but blasting went on; 12 leases for mosaic chips and colour "
+      "stones had been cancelled; he urged the four surrounding villages to stop it.", ["cause", "villages"], "fact",
+      [HINDU21, NIE21, DC21, RS07],
+      "Mining and Geology Assistant Director Venugopal expressed concern at the illegal mining activity continuing "
+      "though 12 of the leases for mosaic chips/ colour stones, were cancelled."),
+    C("The cause is disputed between departments: the mines and geology deputy director said no mining was going on "
+      "in that area.", ["dispute"], "disputed", [NIE21, HINDU21, RS07],
+      "However, deputy director of mines and geology department Rajasekhar said that there was no mining going in "
+      "that area."),
+    C("The same report says the wall of the pushkarni in the central prakara had partly caved in.", ["pond_wall"],
+      "fact", [HINDU21, II],
+      "The wall of the pushkarni in the central prakara of the temple has also partially caved in"),
+    C("Maha Sivaratri at Yaganti in 2016 ran from March 6 to 10 with Dhwajarohanam, Kalyanotsavam, Nandikola "
+      "Utsavam and Rathotsavam; the festival draws large crowds.", ["festival", "idol"], "fact", [HINDU16, NANDYAL],
+      "Maha Sivaratri festivities will be held at Sri Uma Maheswara Swamy temple at Yaganti in Kurnool district from "
+      "March 6 to 10."),
+    C("The Kurnool District Archaeological Project (survey from 2003) recorded eight rock-art sites in the Yaganti "
+      "valley on quartzite boulders above the temple, mostly red, some white and black; the new road brings more "
+      "traffic and threatens them.", ["art_tease", "art", "road"], "fact", [MII, ANT],
+      "Most paintings are in red, but some are also in white and black."),
+    C("The Kurnool paintings run from the Palaeolithic to the present: large deer by hunter-gatherers, symbolic "
+      "humans of the Iron Age, hand-prints of recent pilgrims; one of the world's longest rock-art sequences.",
+      ["antiq", "antiq2"], "fact", [ANT, MII],
+      "from the realistic drawings of large deer by hunter-gatherers, through the symbolic humans of the Iron Age to "
+      "the hand-prints of more recent pilgrims"),
+    C("White V-shaped symbols are still painted by pilgrims on boulders by the road down to Yaganti.", ["white"],
+      "fact", [MII, ANT],
+      "These mark several large boulders next to the side of the road, just before it descends from the upland "
+      "valley to the Yaganti temple."),
+    C("The Youngest Toba Tuff eruption in Indonesia, 74,000 years ago, is one of Earth's largest known volcanic "
+      "events; its ash is found with stone-tool assemblages at Jwalapuram in the Jurreru valley, a few km south of "
+      "Yaganti.", ["toba_tease", "jwala", "toba"], "fact", [SCI, PUBMED],
+      "The Youngest Toba Tuff (YTT) eruption, which occurred in Indonesia 74,000 years ago, is one of Earth's largest "
+      "known volcanic events."),
+    C("Its effect on humans is debated; at Jwalapuram the same Middle Paleolithic technology continues across the "
+      "ash, suggesting people persisted in the region.", ["debate", "tools"], "fact", [PUBMED, SCI],
+      "Broad continuity of Middle Paleolithic technology across the YTT event suggests that hominins persisted "
+      "regionally across this major eruptive event."),
+]
+
+# ================================================================ BOARD
+board = {
+    "topic": "Yaganti: does the Nandi really grow? The records, the broken beam and the valley older than the temple",
+    "category": "temple",
+    "angle": "the 'growing' Nandi of Yaganti (Nandyal district) told as a belief, checked against the records: an "
+             "undated 15' x 10' x 8' in the district texts and no ASI growth report; the one recorded event above "
+             "the Nandi is the stone beam that broke in January 2021, blamed by ASI officials on illegal blasting "
+             "(disputed by the mines department); the disputed age of the temple; and the valley's rock art and "
+             "the Toba ash of 74,000 years ago at Jwalapuram nearby",
+    "title": "యాగంటి నంది నిజంగా పెరుగుతోందా? | Yaganti Nandi Mystery Telugu",
+    "title_b": "యాగంటి నంది మీద విరిగిన దూలం! | Yaganti Temple Mystery Telugu",
+    "search_te": "యాగంటి నంది రహస్యం, యాగంటి గుడి చరిత్ర",
+    "thumbnail_text": "యాగంటి నంది|పెరుగుతోందా?",
+    "thumbnail_visual": "an enormous dark stone Nandi bull filling a dim pillared stone hall, its hump almost touching "
+                        "a cracked granite ceiling beam held up by steel pipes; one clear mystery detail: the crack "
+                        "in the beam right above the bull's head, lit by a single oil lamp; saturated amber and "
+                        "teal, eerie",
+    "thumbnail_badge": "నిజమైన కథ",
+    "thumbnail_variants": [
+        {"text": "నంది మీద|దూలం విరిగింది!",
+         "visual": "a cracked stone beam hanging over a huge stone Nandi bull, dust falling, steel pipe props"},
+        {"text": "కలియుగం చివర|నంది లేస్తుందా?",
+         "visual": "a huge stone Nandi in darkness with one eye catching lamp light, palm-leaf manuscripts in front"},
+    ],
+    "thumbnail_design": {
+        "subject": "close-up photograph of the head of an enormous dark stone Nandi bull with short horns, smooth "
+                   "polished black stone, a red tilak on the forehead and a marigold garland, one warm oil-lamp glow "
+                   "from the side, whole inside the frame with empty space above and on both sides, plain dark "
+                   "background",
+        "subject_style": "photo",
+        "scene": "real photograph of a carved stone gopuram of an old South Indian temple at the foot of tall "
+                 "layered limestone cliffs in dry rocky hills at sunrise, wide angle, calm open sky on the right",
+        "big": [["YAGANTI ", "white"], ["NANDI", "yellow"]],
+        "label": "NANDI పెరుగుతోందా?",
+        "tag": "NANDYAL | ANDHRA PRADESH",
+        "chips": [["15 FT", "NANDI LENGTH"], ["2021", "BEAM BROKE"]],
+        "glow": [230, 170, 90],
+        "photos": [{"search": "Uma-Maheswaraswami Temple Yaganti", "title_has": "Uma-Maheswaraswami Temple",
+                    "caption": "YAGANTI TEMPLE"},
+                   {"search": "Yaganti Nandi", "title_has": "Yaganti 8", "caption": "YAGANTI NANDI"}],
+    },
+    "description": [
+        "నంద్యాల జిల్లా యాగంటి ఉమామహేశ్వర స్వామి గుడిలోని నంది పెరుగుతోందని భక్తుల నమ్మకం. కలియుగం చివర్లో రాతి "
+        "నంది కదులుతుందన్న కాలజ్ఞానం జోస్యం కూడా ఉంది. ఈ నమ్మకాలని నమ్మకాలుగానే చెప్పాం, రికార్డుల్లో ఏముందో "
+        "చూపించాం.",
+        "రెండు వేల ఇరవై ఒకటిలో నంది మండపం దూలం విరిగింది, అక్రమ బ్లాస్టింగ్‌లే కారణమని ఏ ఎస్ ఐ అధికారులు అన్నారు. "
+        "గుడి వయసు మీద భిన్నాభిప్రాయాలు, లోయలోని రాతి బొమ్మలు, పక్కనే జ్వాలాపురంలో డెబ్బై నాలుగు వేల ఏళ్ళ నాటి "
+        "టోబా బూడిద కథ కూడా ఈ వీడియోలో.",
+        "Does the Nandi of the Yaganti Uma Maheswara temple (Banaganapalle, Nandyal district, Andhra Pradesh) really "
+        "grow? We tell the growth and the Kalagnanam prophecy as beliefs and check the records: the district's "
+        "undated size, no published ASI growth measurement, the stone beam above the Nandi that broke in January "
+        "2021, the disputed age of the temple, the Yaganti valley rock art and the Toba super-eruption ash at "
+        "Jwalapuram. Strongest sources: Rajya Sabha answers on centrally protected monuments (2007, 2008); Nandyal "
+        "district, Govt. of AP; A Manual of the Kurnool District (1886); Boivin et al., Man in India 91 (2011); "
+        "Petraglia et al., Science 317 (2007); The Hindu (27 Jan 2021).",
+    ],
+    "tags": ["Yaganti temple", "Yaganti temple mystery in Telugu", "Yaganti Nandi", "growing Nandi",
+             "Yaganti Uma Maheswara temple", "Banaganapalle", "Nandyal temples", "Andhra Pradesh temples",
+             "Kalagnanam", "Veerabrahmendra Swamy", "Jwalapuram Toba", "Indian temple mysteries",
+             "Telugu documentary", "Telugu facts", "Belum caves"],
+    "chapters": ["పెరిగే నంది?", "ఎర్రమల లోయ", "ఒకే రాతిలో ఇద్దరు", "నంది కొలతలు", "విరిగిన దూలం",
+                 "గుడి కంటే పాతది"],
+    "sources": [
+        {"title": "Nandyal District, Govt. of Andhra Pradesh: Places of Interest", "url": NANDYAL},
+        {"title": "Hand Book of Statistics, Nandyal District 2019-20 (Chief Planning Officer)", "url": HBS},
+        {"title": "Incredible India (Ministry of Tourism): A journey through Kurnool's spiritual sites", "url": II},
+        {"title": "Rajya Sabha, 27 Feb 2007: Centrally protected monuments in Andhra Pradesh", "url": RS07},
+        {"title": "Rajya Sabha, 6 May 2008: Chemical preservation works of ancient monuments", "url": RS08},
+        {"title": "A Manual of the Kurnool District in the Presidency of Madras (1886)", "url": MANUAL},
+        {"title": "Boivin et al., New methodological approaches to Indian rock art, Man in India 91 (2011)",
+         "url": MII},
+        {"title": "Petraglia et al., Science 317:114-116 (2007), Middle Paleolithic assemblages before and after "
+                  "the Toba super-eruption", "url": SCI},
+        {"title": "The Hindu (27 Jan 2021): Yaganti temple mandapam beam breaks", "url": HINDU21},
+        {"title": "The New Indian Express (27 Jan 2021): Cracks appear on stone pillar beam of Yaganti temple",
+         "url": NIE21},
+    ],
+    "comment": "నంది పెరుగుతోందని మీరు నమ్ముతారా? లేక ఎవరైనా ప్రతీ ఏడాది కొలవాలా? కామెంట్‌లో చెప్పండి.",
+    "clip_board": "yaganti",
+    "queue_order": ORDER,
+    "claims": claims,
+    "beats": beats,
+}
+
+
+def at(prefix):
+    return next(i for i, b in enumerate(beats) if b["narration"].startswith(prefix))
+
+
+board["shorts"] = [
+    {"from": at("రెండు వేల ఇరవై ఒకటి, జనవరి"), "to": at("మరి దూలం ఎందుకు విరిగింది"),
+     "title": "నంది మీద దూలం విరిగింది! | Yaganti Nandi Beam Telugu",
+     "comment": "ఆ దూలం ఎందుకు విరిగిందని మీకు అనిపిస్తోంది? కామెంట్‌లో చెప్పండి."},
+    {"from": at("నంద్యాల జిల్లా సైట్‌లో"), "to": at("తేదీ లేని కొలతతో"),
+     "title": "యాగంటి నంది కొలతలు ఇవే?! | Yaganti Nandi Size Telugu",
+     "comment": "తేదీ లేని కొలతతో పెరుగుదల ఎలా తేలుస్తారు? మీ ఆన్సర్ చెప్పండి."},
+    {"from": at("కాలజ్ఞానం రాసిన ఆయన"), "to": at("ఆ మాట చెప్పిన చోటే"),
+     "title": "దేవుడు ఆడా, మగా? | Veerabrahmendra Yaganti Story Telugu",
+     "comment": "వీరబ్రహ్మేంద్రస్వామి ఆన్సర్ మీకు ఎలా అనిపించింది?"},
+    {"from": at("డెబ్బై నాలుగు వేల ఏళ్ళ క్రితం"), "to": at("అంటే ఆకాశం బూడిద"),
+     "title": "రాయలసీమ మీద అగ్నిపర్వత బూడిద! | Jwalapuram Toba Ash Telugu",
+     "comment": "డెబ్బై నాలుగు వేల ఏళ్ళ క్రితం మన నేల మీద బూడిద పడిందని మీకు తెలుసా?"},
+]
+
+out = Path(__file__).resolve().parents[1] / "boards" / "queue" / "yaganti.json"
+out.parent.mkdir(parents=True, exist_ok=True)
+out.write_text(json.dumps(board, ensure_ascii=False, indent=1), encoding="utf-8")
+shots = [s for b in beats for s in b.get("shots", [])]
+vids = [s for s in shots if s.get("clip")]
+words = sum(len(b["narration"].split()) for b in beats)
+print(f"{out.name}: {len(beats)} beats, {words} words, {len(shots)} shots "
+      f"({sum(1 for s in shots if s.get('search'))} real photos/footage, "
+      f"{sum(1 for s in shots if s.get('footage'))} footage), {len(vids)} clips "
+      f"({sum(1 for s in vids if s.get('hero'))} hero), {len(claims)} claims")
