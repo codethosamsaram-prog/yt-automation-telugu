@@ -34,7 +34,9 @@
     "at": "2026-12-24T10:26+00:00",
     "why": "old rejected style was live (CTR 1.9% on 1.4K): clean skull design; 2026-12-24T12:51+00:00 same design, question on two bigger lines"
    }
-  ]
+  ],
+  "settled": true,
+  "yt_ab_test": "YouTube A/B test since 2026-12-24 18:45 IST, up to 14 days: b (clean) vs c (full design); swap() must not touch it"
  },
  "hH5OpLvRrX4": {
   "current": "a",
@@ -56,7 +58,9 @@
     "why": "CTR 1.2% on 7.2K impressions: the ship, big, no small print",
     "ctr": 1.2
    }
-  ]
+  ],
+  "settled": true,
+  "yt_ab_test": "YouTube A/B test since 2026-12-24 18:45 IST, up to 14 days: b (ship) vs c (stone horse); swap() must not touch it"
  },
  "ocoD1-HoqD4": {
   "current": "a",
@@ -72,6 +76,8 @@
     "why": "CTR 1.3% on 696 impressions: clean, with the real question; 2026-12-24T12:52+00:00 same design, question on two bigger lines",
     "ctr": 1.3
    }
-  ]
+  ],
+  "settled": true,
+  "yt_ab_test": "YouTube A/B test since 2026-12-24 18:45 IST, up to 14 days: b (clean) vs a (full design); swap() must not touch it"
  }
 }
