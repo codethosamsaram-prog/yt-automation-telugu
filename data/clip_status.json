@@ -29,6 +29,13 @@
    "pct": 0,
    "ready": false
   },
+  "boards/queue/gandikota.json": {
+   "board_id": "gandikota",
+   "done": 0,
+   "total": 9,
+   "pct": 0,
+   "ready": false
+  },
   "boards/queue/khasi.json": {
    "board_id": "khasi",
    "done": 0,
