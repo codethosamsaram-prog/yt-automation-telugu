@@ -130,6 +130,11 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
              if not b.get("scene") and len(b["narration"]) >= MIN_CHARS and b.get("shots")
              and not any(sh.get("search") for sh in b["shots"]) and not b["shots"][0].get("hero")
              and (len(b["shots"]) == 1 or (len(b["shots"]) == 2 and ai_still(b["shots"][1])))]
+    # critic T3 (Kailasa, render 48): second photos on short lines gave cuts of 2.4 s. A line under 5 s gets ONE picture:
+    # the real photo instead of a plain AI still, or no photo at all.
+    def short(i: int) -> bool:
+        return len(beats[i]["narration"].split()) < 9
+    cands = [i for i in cands if len(beats[i]["shots"]) == 2 or not short(i) or ai_still(beats[i]["shots"][0])]
     # beats about the place (no people in the AI shot) first, then the longest lines; never two in a row
     def people(i: int) -> bool:
         p = ((beats[i]["shots"][0].get("still") or {}).get("people") or "").lower()
@@ -189,7 +194,9 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
         shot = {"search": q, "pick": pick, "sources": _sources(board), "motion": MOTIONS[len(added) % len(MOTIONS)],
                 "prompt": "", "label": "", "quote": "", "video": False, "enhanced": "real_photo"}
         if not dry:
-            if len(beats[i]["shots"]) == 2:
+            if len(beats[i]["shots"]) == 1 and short(i):
+                beats[i]["shots"] = [shot]      # too short for two pictures: the real photo stands alone
+            elif len(beats[i]["shots"]) == 2:
                 shot["motion"] = beats[i]["shots"][1].get("motion") or shot["motion"]
                 beats[i]["shots"][1] = shot
             else:

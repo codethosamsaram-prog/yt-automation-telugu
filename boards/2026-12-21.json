@@ -359,7 +359,8 @@
       "details": "his hand on his chest, palm-leaf plan dropping, the carved tower towering above",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "label": "THE TWIST"
     }
    ]
   },
@@ -406,18 +407,8 @@
    "visual": "a close view of dark Deccan basalt rock with the first carved steps of a cave",
    "shots": [
     {
-     "still": {
-      "subject": "a close view of dark Deccan basalt rock with the first carved steps of a cave",
-      "moment": "raw rock meeting carved stone",
-      "people": "no people visible",
-      "setting": "the uncut basalt hillside of the Charanandri hills at Ellora in the 8th century: a sloping dark rock scarp, dry golden grass, low thorny scrub and small leafy neem trees, the flat Deccan plateau beyond",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "hard Deccan midday sunlight, crisp shadows",
-      "camera": "close-up, 50 mm lens",
-      "grade": "warm ochre and dark basalt tones, gentle contrast",
-      "details": "grainy dark basalt, lichen, chisel lines, a carved doorway edge",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "File:Aurangabad caves25.jpg",
+     "pick": 1,
      "motion": "zoom_in"
     }
    ]
@@ -732,7 +723,8 @@
    "visual": "Ellora Kailasa temple aerial",
    "shots": [
     {
-     "search": "Ellora Kailasa temple aerial",
+     "search": "File:Aurangabad - Ellora - Kailashnath Temple - 3.jpg",
+     "pick": 1,
      "motion": "zoom_in"
     }
    ]
@@ -746,7 +738,8 @@
    "visual": "Ellora caves Dashavatara cave 15",
    "shots": [
     {
-     "search": "Ellora caves Dashavatara cave 15",
+     "search": "File:Ellora Caves, India, Dashavatara Temple, Cave 15.jpg",
+     "pick": 1,
      "motion": "pan_left"
     }
    ]
@@ -760,7 +753,8 @@
    "visual": "Ellora caves panorama",
    "shots": [
     {
-     "search": "Ellora caves panorama",
+     "search": "File:Ellora caves - Kailasa Temple (cave 16) vrvbajel0924 (157).jpg",
+     "pick": 1,
      "motion": "zoom_in"
     }
    ]
@@ -830,7 +824,8 @@
    "visual": "Kailasa temple Ellora courtyard",
    "shots": [
     {
-     "search": "Kailasa temple Ellora courtyard",
+     "search": "File:Ellora Caves, India, Religious shrines in Kailash-Kailasa Temple.jpg",
+     "pick": 1,
      "motion": "zoom_in"
     }
    ]
@@ -858,7 +853,8 @@
    "visual": "Kailasa temple Ellora shikhara",
    "shots": [
     {
-     "search": "Kailasa temple Ellora shikhara",
+     "search": "File:A closeup of Vimana Sikhara Spire above Garbha Griya on Hindu temple Cave 16 Ellora India.jpg",
+     "pick": 1,
      "motion": "zoom_in"
     }
    ]
@@ -934,7 +930,8 @@
       "details": "wide shot over the king's shoulder, 35 mm lens",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "label": "VICTORY TEMPLE"
     }
    ]
   },
@@ -972,7 +969,8 @@
    "visual": "Kailasa temple Ellora side view",
    "shots": [
     {
-     "search": "Kailasa temple Ellora side view",
+     "search": "File:Sri Kailash Temple, Side View, Ellora caves.jpg",
+     "pick": 1,
      "motion": "pan_left"
     }
    ]
@@ -986,7 +984,8 @@
    "visual": "Kailasa temple Ellora from above",
    "shots": [
     {
-     "search": "Kailasa temple Ellora from above",
+     "search": "File:Ellora , Kailas mandir from top ,Aurangabad,India.jpg",
+     "pick": 1,
      "motion": "zoom_in"
     }
    ]
@@ -1000,7 +999,8 @@
    "visual": "Ravana shaking Mount Kailasa Ellora",
    "shots": [
     {
-     "search": "Ravana shaking Mount Kailasa Ellora",
+     "search": "File:Ellora caves by Dinesh Valke (50757848182).jpg",
+     "pick": 1,
      "motion": "pan_left"
     }
    ]
@@ -1014,7 +1014,8 @@
    "visual": "Kailasa temple Ellora staircase",
    "shots": [
     {
-     "search": "Kailasa temple Ellora staircase",
+     "search": "File:Cave temple 2.JPG",
+     "pick": 1,
      "motion": "zoom_in"
     }
    ]
@@ -1028,7 +1029,8 @@
    "visual": "Kailasa temple Ellora shrines",
    "shots": [
     {
-     "search": "Kailasa temple Ellora shrines",
+     "search": "File:Apex of Ellora cave Temple.jpg",
+     "pick": 1,
      "motion": "pan_left"
     }
    ]
@@ -1068,7 +1070,8 @@
    "visual": "Kailasa temple Ellora sculpture",
    "shots": [
     {
-     "search": "Kailasa temple Ellora sculpture",
+     "search": "File:Ellora caves - Kailasa Temple (cave 16) vrvbajel0924 (686).jpg",
+     "pick": 1,
      "motion": "pan_left"
     }
    ]
@@ -1082,7 +1085,8 @@
    "visual": "Ellora caves inscription",
    "shots": [
     {
-     "search": "Ellora caves inscription",
+     "search": "File:Ellora caves - Kailasa Temple (cave 16) vrvbajel0924 (597).jpg",
+     "pick": 1,
      "motion": "zoom_in"
     }
    ]
@@ -1305,7 +1309,8 @@
       "details": "no scaffolding, each level stands on the next uncut level",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "label": "NO SCAFFOLDING"
     }
    ]
   },
@@ -1484,18 +1489,8 @@
    "visual": "the vast rock courtyard seen from a corner, tiny visitors walking across it",
    "shots": [
     {
-     "still": {
-      "subject": "the vast rock courtyard seen from a corner, tiny visitors walking across it",
-      "moment": "the size felt",
-      "people": "Maharashtrian visitors and devotees: men in white shirts, women in nauvari and cotton sarees with sindoor, children, an elderly couple, very small",
-      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "hard Deccan midday sunlight, crisp shadows",
-      "camera": "wide shot, 16 mm lens",
-      "grade": "warm ochre and dark basalt tones, gentle contrast",
-      "details": "the flat cut floor, the cliff walls on three sides, the temple in the centre",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "File:Ellora caves - Kailasa Temple (cave 16) vrvbajel0924 (1).jpg",
+     "pick": 1,
      "motion": "pan_left"
     }
    ]
@@ -1828,7 +1823,8 @@
    "visual": "the Gajalakshmi panel at the entrance",
    "shots": [
     {
-     "search": "Kailasa temple Ellora Gajalakshmi",
+     "search": "File:Gajalakshmi, Cave No. 16 (Kailasa Temple), Ellora Caves.jpg",
+     "pick": 1,
      "motion": "zoom_in"
     },
     {
@@ -1858,18 +1854,8 @@
    "visual": "the carved elephants beside Lakshmi",
    "shots": [
     {
-     "still": {
-      "subject": "carved stone elephants raising their trunks beside the seated goddess",
-      "moment": "a sign of kingship",
-      "people": "no people visible",
-      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
-      "weather": "still air indoors",
-      "light": "golden-hour light, long shadows, warm glowing rim light",
-      "camera": "close-up, 85 mm lens",
-      "grade": "warm ochre and dark basalt tones, gentle contrast",
-      "details": "trunk folds, carved jewellery on the elephants, chisel marks",
-      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
-     },
+     "search": "File:Gajalakshmi, Cave No. 16 (Kailasa Temple), Ellora Caves.jpg#15",
+     "pick": 1,
      "motion": "pan_left"
     }
    ],
@@ -1884,7 +1870,8 @@
    "visual": "the two free-standing stone elephants in the courtyard",
    "shots": [
     {
-     "search": "Kailasa temple Ellora elephant statue",
+     "search": "File:Ellora Cave F.JPG",
+     "pick": 1,
      "motion": "zoom_in"
     },
     {
@@ -1948,18 +1935,8 @@
    "visual": "the temple seen as if resting on the backs of a herd of stone elephants",
    "shots": [
     {
-     "still": {
-      "subject": "the temple seen as if resting on the backs of a herd of stone elephants",
-      "moment": "an illusion of strength",
-      "people": "no people visible",
-      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "the first golden light of sunrise, long low shadows",
-      "camera": "low angle, 24 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "elephant heads emerging from the base, the tower rising above",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "File:Ellora Caves - panoramio (51).jpg",
+     "pick": 1,
      "motion": "zoom_in"
     }
    ],
@@ -1974,7 +1951,8 @@
    "visual": "the plinth frieze of elephants and lions in every attitude",
    "shots": [
     {
-     "search": "Kailasa temple Ellora elephant frieze",
+     "search": "File:Basement of Elephants Kailasa Cave 16.jpg",
+     "pick": 1,
      "motion": "pan_right"
     },
     {
@@ -2027,18 +2005,8 @@
    "visual": "the square Nandi pavilion facing the temple, joined by a rock bridge",
    "shots": [
     {
-     "still": {
-      "subject": "the square Nandi pavilion facing the temple, joined by a rock bridge",
-      "moment": "Shiva's bull waits",
-      "people": "no people visible",
-      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "hard Deccan midday sunlight, crisp shadows",
-      "camera": "three-quarter view, 35 mm lens",
-      "grade": "warm ochre and dark basalt tones, gentle contrast",
-      "details": "a carved stone Nandi inside the pavilion, the bridge to the main hall",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "File:Ellora Caves 177.jpg",
+     "pick": 1,
      "motion": "zoom_in"
     }
    ],
@@ -2107,23 +2075,14 @@
    "visual": "the fierce Shiva and the meditating Shiva",
    "shots": [
     {
-     "search": "Kailasa temple Ellora Shiva sculpture",
+     "search": "File:Ellora, tempio kailasanatha (grotta 16), 750-775 dc ca., Gajasurasamhara 01.jpg",
+     "pick": 1,
      "motion": "zoom_in"
     },
     {
-     "still": {
-      "subject": "a calm carved basalt Shiva seated in meditation, eyes half closed, sages around him",
-      "moment": "stillness facing fury",
-      "people": "no people visible",
-      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
-      "weather": "still air indoors",
-      "light": "golden-hour light, long shadows, warm glowing rim light",
-      "camera": "medium shot, 50 mm lens",
-      "grade": "warm ochre and dark basalt tones, gentle contrast",
-      "details": "folded legs, matted hair, small carved hermits at his sides",
-      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
-     },
-     "motion": "zoom_out"
+     "search": "File:Ellora138.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 74
@@ -2187,18 +2146,8 @@
    "visual": "the Mahabharata friezes on the other stair wall",
    "shots": [
     {
-     "still": {
-      "subject": "carved bands of chariots, archers and elephants in battle on a basalt wall",
-      "moment": "the great war frozen in stone",
-      "people": "no people visible",
-      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: carved dark grey-brown basalt walls and galleries of an 8th-century Dravida-style rock-cut Shiva temple, deep relief panels between carved pilasters",
-      "weather": "still air indoors",
-      "light": "golden-hour light, long shadows, warm glowing rim light",
-      "camera": "close-up tracking along the frieze, 50 mm lens",
-      "grade": "warm ochre and dark basalt tones, gentle contrast",
-      "details": "chariot wheels, bows drawn, falling warriors, worn edges",
-      "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
-     },
+     "search": "File:Ellora caves - Kailasa Temple (cave 16) vrvbajel0924 (504).jpg",
+     "pick": 1,
      "motion": "pan_right"
     }
    ],
@@ -2213,18 +2162,8 @@
    "visual": "three graceful river goddesses carved in a rock niche",
    "shots": [
     {
-     "still": {
-      "subject": "three graceful river goddesses carved in a rock niche",
-      "moment": "the three sacred rivers",
-      "people": "no people visible",
-      "setting": "the carved two-storey pillared galleries cut into the cliff around the Kailasa temple: rows of square pillars, carved panels of Shiva and Vishnu, deep shadows",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "soft reflected light",
-      "camera": "medium shot, 50 mm lens",
-      "grade": "warm ochre and dark basalt tones, gentle contrast",
-      "details": "Ganga on a makara, Yamuna on a tortoise, Saraswati in the middle, soft curves in stone",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "File:1 Ganga Yamuna Saraswati at Ellora cave Hindu India.jpg",
+     "pick": 1,
      "motion": "pan_left"
     }
    ],
@@ -2239,18 +2178,8 @@
    "visual": "the two-storey pillared galleries cut into the cliff around the temple",
    "shots": [
     {
-     "still": {
-      "subject": "the two-storey pillared galleries cut into the cliff around the temple",
-      "moment": "halls inside the rock",
-      "people": "no people visible",
-      "setting": "the carved two-storey pillared galleries cut into the cliff around the Kailasa temple: rows of square pillars, carved panels of Shiva and Vishnu, deep shadows",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "hard Deccan midday sunlight, crisp shadows",
-      "camera": "wide shot, 24 mm lens",
-      "grade": "warm ochre and dark basalt tones, gentle contrast",
-      "details": "rows of square pillars, carved deity panels, deep shadows",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "File:Ellora caves - Kailasa Temple (cave 16) vrvbajel0924 (309).jpg",
+     "pick": 1,
      "motion": "zoom_out"
     }
    ],
@@ -2303,7 +2232,8 @@
       "details": "two square pillars with tall carved female guardians, dark interior beyond",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "label": "YAJNASHALA"
     }
    ],
    "seed_beat": 81
@@ -2316,10 +2246,6 @@
    "visual_type": "ai_image",
    "visual": "the row of mother-goddess sculptures",
    "shots": [
-    {
-     "search": "Kailasa temple Ellora Matrikas",
-     "motion": "zoom_in"
-    },
     {
      "still": {
       "subject": "a row of large seated goddess sculptures carved almost free of the back wall",
@@ -2359,7 +2285,8 @@
       "details": "ribs carved in stone, a cobra girdle, worn basalt",
       "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "label": "KALA"
     }
    ],
    "seed_beat": 83
@@ -2411,7 +2338,8 @@
       "details": "many small carved figures, a many-armed warrior god above them, no blood shown",
       "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "label": "BLOOD DEMON"
     }
    ],
    "seed_beat": 85
@@ -2564,7 +2492,8 @@
    "visual": "Parvati clinging to Shiva in the Ravana panel",
    "shots": [
     {
-     "search": "Ravana shaking Mount Kailasa Ellora",
+     "search": "File:Ellora caves by Dinesh Valke (50757849387).jpg",
+     "pick": 1,
      "motion": "zoom_in"
     },
     {
@@ -2638,7 +2567,8 @@
       "details": "scalloped stone clouds, crowned heads, folded hands",
       "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "label": "GODS WATCHING"
     }
    ],
    "seed_beat": 93
@@ -2652,7 +2582,8 @@
    "visual": "the whole Ravana panel, motion below and stillness above",
    "shots": [
     {
-     "search": "Ravana shaking Mount Kailasa Ellora",
+     "search": "File:Ellora caves by Dinesh Valke (50757848182).jpg#40",
+     "pick": 1,
      "motion": "zoom_out"
     },
     {
@@ -2708,18 +2639,8 @@
    "visual": "the dark north gallery",
    "shots": [
     {
-     "still": {
-      "subject": "a dim pillared gallery on the north side of the court, one panel lit at the far end",
-      "moment": "something waiting in the dark",
-      "people": "no people visible",
-      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "a single low warm side light, deep shadows",
-      "camera": "slow push down the gallery, 35 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks",
-      "details": "square pillars, carved panels in shadow, a single shaft of light",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "File:Corridor at Cave 16, Ellora.jpg",
+     "pick": 1,
      "motion": "zoom_in"
     }
    ],
@@ -2769,7 +2690,8 @@
       "details": "the linga, the ring of stone heads, a kneeling carved figure below; no blood, no gore",
       "avoid": "living or painted-skin gods, cartoon style, modern idol, gore, marble, cement, tiles, tube lights, plastic, phones, English text"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "label": "THE 10TH HEAD"
     }
    ],
    "seed_beat": 98
@@ -2783,18 +2705,8 @@
    "visual": "the dark grey Kailasa temple today, weathered and black",
    "shots": [
     {
-     "still": {
-      "subject": "the dark grey Kailasa temple today, weathered and black",
-      "moment": "the temple as we see it",
-      "people": "no people visible",
-      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
-      "weather": "monsoon clouds, light rain, wet shining rock",
-      "light": "soft overcast light",
-      "camera": "wide shot, 28 mm lens",
-      "grade": "warm ochre and dark basalt tones, gentle contrast",
-      "details": "dark stains, weathered carvings",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "File:Ellora Caves - Cave 16 - Inside 4.JPG",
+     "pick": 1,
      "motion": "zoom_in"
     }
    ],
@@ -2874,18 +2786,8 @@
    "visual": "faded fragments of ancient painting on a temple ceiling",
    "shots": [
     {
-     "still": {
-      "subject": "faded fragments of ancient painting on a temple ceiling",
-      "moment": "colour survives",
-      "people": "no people visible",
-      "setting": "a carved ceiling of the Kailasa temple with old painting fragments",
-      "weather": "still air indoors",
-      "light": "soft torch light",
-      "camera": "close-up looking up, 35 mm lens",
-      "grade": "slightly desaturated period tones, soft film grain",
-      "details": "flying celestial figures, faded red and ochre, peeling plaster",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "File:Ellora Caves 0445.jpg",
+     "pick": 1,
      "motion": "zoom_in"
     }
    ],
@@ -2900,7 +2802,8 @@
    "visual": "old painted layers on the porch ceiling",
    "shots": [
     {
-     "search": "Kailasa temple Ellora ceiling painting",
+     "search": "File:Ellora Caves - panoramio (118).jpg",
+     "pick": 1,
      "motion": "zoom_in"
     },
     {
@@ -3016,18 +2919,8 @@
    "visual": "an artist in the 1700s repainting a Gaja-Lakshmi figure on the temple wall",
    "shots": [
     {
-     "still": {
-      "subject": "an artist in the 1700s repainting a Gaja-Lakshmi figure on the temple wall",
-      "moment": "the last layer",
-      "people": "an 18th-century Maratha painter in a white dhoti and turban",
-      "setting": "the carved two-storey pillared galleries cut into the cliff around the Kailasa temple: rows of square pillars, carved panels of Shiva and Vishnu, deep shadows",
-      "weather": "still air indoors",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "medium shot, 50 mm lens",
-      "grade": "warm ochre and dark basalt tones, gentle contrast",
-      "details": "a brush, pots of red and yellow paint, an oil lamp on a ledge",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "File:1996 -210-27A (Dec95) Aurangabad Ellora Caves (2234166290).jpg",
+     "pick": 1,
      "motion": "zoom_in"
     }
    ],
@@ -3184,14 +3077,14 @@
      "still": {
       "subject": "a court scribe engraving a copper plate while a king watches",
       "moment": "the record made",
-      "people": "an 8th-century court scribe in a white dhoti; a Rashtrakuta king in a gold crown behind",
+      "people": "a bare-chested 8th-century court scribe, a white cotton uttariya cloth over one shoulder, a white dhoti, sacred thread, grey topknot; a Rashtrakuta king in a gold crown behind",
       "setting": "an 8th-century Rashtrakuta royal court in the Deccan: carved basalt pillars, silk canopies, brass oil lamps, a raised throne platform, palm-leaf manuscripts",
       "weather": "still air indoors",
       "light": "warm golden oil-lamp light only, deep shadows",
       "camera": "medium shot, 50 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
       "details": "a stylus, a copper sheet on a wooden block, a lamp",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
+      "avoid": "stitched shirt, sleeves, collar, modern haircut, brick or cement building, marble, tube lights, plastic, phones, Egyptian or Greek style, English text"
      },
      "motion": "zoom_in"
     }
@@ -3407,18 +3300,8 @@
    "visual": "the Kailasa temple at sunrise with mist inside the rock pit",
    "shots": [
     {
-     "still": {
-      "subject": "the Kailasa temple at sunrise with mist inside the rock pit",
-      "moment": "the wonder confirmed",
-      "people": "no people visible",
-      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
-      "weather": "morning mist",
-      "light": "the first golden light of sunrise, long low shadows",
-      "camera": "wide shot, 24 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "the shikhara above the mist, the cliff walls glowing",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "File:Cave temple 1.JPG",
+     "pick": 1,
      "motion": "zoom_out"
     }
    ],
@@ -3459,18 +3342,8 @@
    "visual": "seasons and centuries passing over the temple, grass growing on the cliff",
    "shots": [
     {
-     "still": {
-      "subject": "seasons and centuries passing over the temple, grass growing on the cliff",
-      "moment": "time passing",
-      "people": "no people visible",
-      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
-      "weather": "monsoon clouds, light rain, wet shining rock",
-      "light": "changing light",
-      "camera": "static wide, 28 mm lens",
-      "grade": "warm ochre and dark basalt tones, gentle contrast",
-      "details": "monsoon rains, dry summers, moss on the carvings",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "File:Ellora Cave A.jpg",
+     "pick": 1,
      "motion": "pan_left"
     }
    ],
@@ -3570,18 +3443,8 @@
    "reveal": true,
    "shots": [
     {
-     "still": {
-      "subject": "the temple standing firm at sunset after the attackers have gone",
-      "moment": "the rock wins",
-      "people": "no people visible",
-      "setting": "the Kailasa temple, Ellora Cave 16, Maharashtra: a colossal 8th-century Dravida-style Shiva temple carved out of one dark grey-brown basalt hillside, a pyramidal multi-tiered shikhara, a tall plinth lined with carved elephants and lions, a separate square Nandi pavilion joined by a rock bridge, two tall square carved pillars (dhvajastambhas), sheer carved cliff walls on three sides of a deep rock courtyard",
-      "weather": "hot afternoon haze",
-      "light": "golden-hour light, long shadows, warm glowing rim light",
-      "camera": "low angle, 24 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "dust settling, abandoned hammers on the floor, the tower glowing",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "File:Antique ellora cave.jpg",
+     "pick": 1,
      "motion": "zoom_in"
     }
    ],
@@ -3608,7 +3471,8 @@
       "details": "silk canopies, horses, a howdah elephant, attendants with umbrellas; all seen from afar",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
      },
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "label": "BAHMANI SULTANS"
     }
    ],
    "seed_beat": 127
@@ -3687,7 +3551,7 @@
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text, readable text"
      },
      "motion": "zoom_in",
-     "label": "1666"
+     "label": "1790s"
     }
    ],
    "seed_beat": 130
@@ -3761,7 +3625,8 @@
       "details": "people with cameras, a school group, guides pointing",
       "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text, logos, readable signs"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "label": "WORLD HERITAGE"
     }
    ],
    "seed_beat": 133
@@ -3856,18 +3721,8 @@
    "visual": "an empty rock-strewn plain near Ellora at dusk",
    "shots": [
     {
-     "still": {
-      "subject": "an empty rock-strewn plain near Ellora at dusk",
-      "moment": "the open mystery",
-      "people": "no people visible",
-      "setting": "the uncut basalt hillside of the Charanandri hills at Ellora in the 8th century: a sloping dark rock scarp, dry golden grass, low thorny scrub and small leafy neem trees, the flat Deccan plateau beyond",
-      "weather": "hot afternoon haze",
-      "light": "dusk, violet sky",
-      "camera": "wide shot, 24 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "scattered stones, dry grass, the cliff on the horizon",
-      "avoid": "free-standing brick or cement building, white-washed modern temple, marble, tiles, tube lights, plastic, phones, pagoda roof, Egyptian or Greek style, English text"
-     },
+     "search": "File:Ellora Caves - panoramio (108).jpg",
+     "pick": 1,
      "motion": "zoom_out"
     }
    ],

@@ -106,6 +106,9 @@ def main() -> int:
     R = {f"{h}{k}": {"marks": {"48h": {"views": v}}} for h, v in (("18:00", 100), ("19:30", 300)) for k in range(6)}
     if [learn.next_hour(S(3, "18:00"), {}), learn.next_hour({**S(6, "18:00"), **S(3, "19:30")}, R)] != [(18, 0), (19, 30)]:
         bad.append("learn.next_hour no longer picks the better publish hour")
+    from pipeline import archive as _ar
+    if [_ar.wrong_place({"title": t, "provider": "artic"}, "Kailasa temple Ellora staircase") for t in ("Park at Versailles: Staircase", "Rock-Hewn Temple, Ellora")] != [True, False]:
+        bad.append("a museum picture of another place can stand for an Indian one")
     from ytauto import notify as _n
     if _n.name("12 ఏళ్ల పిల్లాడు! | The Dharmapada legend, Konark Telugu #Shorts") != "The Dharmapada legend, Konark" or \
             _n.english("<li>రాతి చక్రం?! | Sundial</li> x 'నిజం'") != "<li>Sundial</li> x '(Telugu text) '":

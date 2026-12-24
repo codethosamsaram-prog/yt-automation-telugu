@@ -493,6 +493,9 @@ def wrong_place(c: dict, query: str) -> bool:
     if re.search(r"\bkailas\w* temple\b", query.lower()) and "ellora" in query.lower() and caves and 16 not in caves:
         return True
     named = {p for p in PLACES if re.search(rf"\b{p}u?\b", title)}
+    # an art museum's search always answers with something: "Kailasa temple Ellora staircase" gave a staircase at Versailles (2026-12-24)
+    if asked and c.get("provider") in ("met", "artic", "cleveland") and not any(p in title + " " + c.get("desc", "").lower() for p in asked):
+        return True
     return bool(asked and named and not asked & named
                 and not any(p in c.get("desc", "").lower() for p in asked))
 
