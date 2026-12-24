@@ -1,0 +1,239 @@
+{
+ "0": {
+  "still": {
+   "subject": "a carved granite pillar hanging from the stone ceiling, a glowing thin gap between its base and the floor",
+   "moment": "a cotton cloth sliding slowly through the gap under the pillar, held by an unseen hand",
+   "people": "no people visible",
+   "setting": "the hanging pillar of Lepakshi: one carved grey granite pillar at the edge of the hall whose base does not touch the floor, a thin dark gap under it, the other pillars standing firmly on the floor",
+   "weather": "still air indoors",
+   "light": "a single shaft of daylight through the open side of the hall, deep shadows, dust in the beam",
+   "camera": "low floor-level close-up, 35 mm lens, the gap in the centre of frame",
+   "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+   "details": "the carved base of the pillar a finger's width above the worn floor, light passing under it, dust in the air",
+   "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
+  },
+  "motion": "zoom_in",
+  "label": "HANGING PILLAR",
+  "clip": {
+   "t0": "the camera glides along the floor toward the pillar's base; light glows in the thin gap underneath.",
+   "t1": "a white cotton cloth slides into the gap from the left and moves smoothly under the pillar.",
+   "t2": "the cloth comes out on the right side; the pillar stays perfectly still above it.",
+   "camera": "slow dolly in at floor level, then hold",
+   "physics": "the pillar never moves; only the cloth moves and the dust drifts in the light beam",
+   "sound": "a low eerie drone, the soft rustle of cloth"
+  },
+  "hero": true
+ },
+ "13": {
+  "still": {
+   "subject": "Ravana's golden flying chariot racing south across a stormy sky with Sita inside",
+   "moment": "Sita stretches her arm out, her jewellery falling toward the hills below",
+   "people": "Ravana: a towering ten-headed demon king in gold armour and crown, in a flying golden chariot (Pushpaka), Sita in a yellow saree struggling beside him",
+   "setting": "the sky over the granite hills of ancient Andhra in the Ramayana age: dry scrub forest, boulder hills, no buildings",
+   "weather": "dark storm clouds, wind, dust",
+   "light": "harsh dramatic side light, high contrast",
+   "camera": "wide low-angle shot, 24 mm lens",
+   "grade": "painterly epic realism, warm amber against deep blue, mythic haze",
+   "details": "glowing gold chariot, flying silk, storm clouds, granite hills far below",
+   "avoid": "aeroplane, spaceship"
+  },
+  "motion": "zoom_in",
+  "clip": {
+   "t0": "the golden chariot bursts out of the clouds from the left, flying fast.",
+   "t1": "it races across the sky; Sita reaches out, her yellow saree whipping in the wind.",
+   "t2": "a few gold ornaments fall from her hand toward the hills below.",
+   "camera": "tracking pan following the chariot",
+   "physics": "the chariot flies smoothly, cloth and hair blow backwards in the wind",
+   "sound": "wind, a woman's cry, thunder"
+  }
+ },
+ "18": {
+  "still": {
+   "subject": "close-up of Rama's face speaking gently to the bird, the bird's eye opening",
+   "moment": "the words 'rise, bird'",
+   "people": "Rama: a calm young prince with dusky skin, long dark hair tied in a knot, yellow silk dhoti, a bow across his shoulder, with his brother Lakshmana in saffron behind him; Jatayu, an enormous ancient eagle-vulture with dark bronze and white feathers, wings about 10 m wide, wise old eyes",
+   "setting": "a bare grey granite hilltop shaped like a tortoise back in ancient Andhra, dry scrub around it",
+   "weather": "dusk, the sky fading from orange to indigo",
+   "light": "golden-hour light, long shadows, glowing rim light",
+   "camera": "close two-shot, 85 mm lens",
+   "grade": "painterly epic realism, warm amber against deep blue, mythic haze",
+   "details": "soft golden light on both faces, a feather in Rama's hand",
+   "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
+  },
+  "motion": "zoom_in",
+  "label": "లే పక్షి!",
+  "clip": {
+   "t0": "Rama leans close to the bird and speaks softly.",
+   "t1": "the bird's old eye slowly opens and looks at him.",
+   "t2": "Rama strokes its head gently; a soft glow surrounds them.",
+   "camera": "very slow push in",
+   "physics": "small natural movements only: lips, eye, hand",
+   "sound": "a soft voice, a flute, wind"
+  }
+ },
+ "41": {
+  "still": {
+   "subject": "16th-century sculptors carving granite blocks and a half-finished pillar on the hill",
+   "moment": "chips of stone flying under the chisels",
+   "people": "16th-century Telugu stonemasons: lean bare-chested men in knee-length off-white dhotis and cloth turbans, iron chisels and wooden mallets",
+   "setting": "a bare grey granite hill shaped like a tortoise back, dry scrub land around",
+   "weather": "hot dry haze, pale sky",
+   "light": "warm late-afternoon sunlight, crisp long shadows",
+   "camera": "medium-wide shot, 35 mm lens",
+   "grade": "warm ochre, saffron and stone-grey tones, gentle contrast",
+   "details": "half-shaped pillars lying on wooden rollers, ropes, bamboo scaffolding, stone dust",
+   "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, power tools"
+  },
+  "motion": "zoom_in",
+  "clip": {
+   "t0": "a sculptor raises his wooden mallet and strikes an iron chisel into the granite.",
+   "t1": "stone chips fly; beside him two others carve a dancer on a half-finished pillar.",
+   "t2": "dust drifts in the sunlight over the busy hill.",
+   "camera": "slow pan right across the workers",
+   "physics": "mallets strike with real force; chips and dust fall downward",
+   "sound": "rhythmic chisel clinks, workers' voices"
+  }
+ },
+ "69": {
+  "still": {
+   "subject": "the hanging pillar of Lepakshi, full height, from floor to ceiling",
+   "moment": "the mystery fully in view",
+   "people": "no people visible",
+   "setting": "the hanging pillar of Lepakshi: one carved grey granite pillar at the edge of the hall whose base does not touch the floor, a thin dark gap under it, the other pillars standing firmly on the floor",
+   "weather": "still air indoors",
+   "light": "a single shaft of daylight through the open side of the hall, deep shadows, dust in the beam",
+   "camera": "low wide shot, 24 mm lens",
+   "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+   "details": "carved figures up its shaft, the dark gap at its foot, the painted ceiling above",
+   "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
+  },
+  "motion": "zoom_in",
+  "clip": {
+   "t0": "the camera starts at the painted ceiling where the pillar meets the roof.",
+   "t1": "it tilts down the carved shaft of the pillar.",
+   "t2": "it stops at the base: a thin line of light shows under the pillar.",
+   "camera": "slow tilt down from ceiling to floor",
+   "physics": "the pillar is completely still; only the camera moves",
+   "sound": "a deep rising drone"
+  },
+  "hero": true
+ },
+ "78": {
+  "still": {
+   "subject": "a British colonial engineer crouching at the hanging pillar with a measuring tape and notebook",
+   "moment": "studying the gap closely",
+   "people": "a British colonial engineer of the early 1900s in a khaki suit and sola topi, with two Indian assistants in white dhotis and turbans",
+   "setting": "the hanging pillar of Lepakshi: one carved grey granite pillar at the edge of the hall whose base does not touch the floor, a thin dark gap under it, the other pillars standing firmly on the floor",
+   "weather": "still air indoors",
+   "light": "a single shaft of daylight through the open side of the hall, deep shadows, dust in the beam",
+   "camera": "medium shot, 50 mm lens",
+   "grade": "slightly desaturated period tones, soft film grain",
+   "details": "brass measuring instruments, a notebook, a lantern, assistants holding a rope",
+   "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
+  },
+  "motion": "pan_left",
+  "clip": {
+   "t0": "the engineer crouches and runs a measuring tape along the pillar's base.",
+   "t1": "he writes in his notebook, frowning, and taps the pillar with his knuckle.",
+   "t2": "he signals his assistants, who bring a crowbar and rope.",
+   "camera": "slow push in",
+   "physics": "natural movement; the pillar does not move yet",
+   "sound": "a ticking clock, murmurs"
+  }
+ },
+ "88": {
+  "still": {
+   "subject": "the giant monolithic Nandi of Lepakshi at sunrise",
+   "moment": "the bull revealed in full",
+   "people": "a few Telugu visitors, tiny beside the bull",
+   "setting": "the giant monolithic Lepakshi Nandi: a seated stone bull carved from one grey granite boulder, about 4.5 m high and 8 m long, on open ground beside a village road, facing the temple hill",
+   "weather": "clear dry weather, deep blue sky, a few white clouds",
+   "light": "golden-hour light, long shadows, glowing rim light",
+   "camera": "drone pull back from 5 m to 60 m, 24 mm lens",
+   "grade": "warm ochre, saffron and stone-grey tones, gentle contrast",
+   "details": "smooth grey granite, a lawn around it, the temple hill in the distance, a few people tiny beside it",
+   "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
+  },
+  "motion": "zoom_in",
+  "clip": {
+   "t0": "the camera starts close on the bull's carved face and horns.",
+   "t1": "it pulls back and up, revealing the huge seated body.",
+   "t2": "tiny people beside it show the scale; the temple hill appears behind.",
+   "camera": "smooth drone pull back and rise",
+   "physics": "the statue is solid stone; only people and light move",
+   "sound": "a deep bell, rising music"
+  },
+  "hero": true
+ },
+ "97": {
+  "still": {
+   "subject": "the Naga Linga of Lepakshi: seven cobra hoods spread over a black Shivalinga",
+   "moment": "the shrine revealed",
+   "people": "no people visible",
+   "setting": "the Lepakshi Naga Linga: a huge dark granite Shivalinga under a giant seven-hooded cobra whose body coils three times around it, all carved from one rock, in an open stone courtyard on the hill",
+   "weather": "clear dry weather, deep blue sky, a few white clouds",
+   "light": "warm late-afternoon sunlight, crisp long shadows",
+   "camera": "low frontal shot, 35 mm lens",
+   "grade": "warm ochre, saffron and stone-grey tones, gentle contrast",
+   "details": "the seven hoods fanned like an umbrella, flowers on the linga, vibhuti stripes",
+   "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
+  },
+  "motion": "zoom_in",
+  "label": "7 పడగలు",
+  "clip": {
+   "t0": "the camera rises from the base of the linga, covered in flowers.",
+   "t1": "it climbs past the coils of the stone serpent.",
+   "t2": "the seven carved hoods spread wide above, sunlight on them.",
+   "camera": "slow crane up",
+   "physics": "the stone never moves; flowers and light move slightly",
+   "sound": "a conch, a deep drone"
+  }
+ },
+ "126": {
+  "still": {
+   "subject": "the roofless Kalyana mandapa of Lepakshi from above at sunset",
+   "moment": "pillars open to the sky",
+   "people": "no people visible",
+   "setting": "the unfinished Kalyana mandapa of Lepakshi: an open-air platform of tall, finely carved granite pillars with NO roof, open sky above them",
+   "weather": "clear dry weather, deep blue sky, a few white clouds",
+   "light": "golden-hour light, long shadows, glowing rim light",
+   "camera": "drone descending through the open roof space, 24 mm lens",
+   "grade": "warm ochre, saffron and stone-grey tones, gentle contrast",
+   "details": "long shadows of the pillars, the open sky where a roof should be",
+   "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
+  },
+  "motion": "zoom_in",
+  "clip": {
+   "t0": "the drone hovers high above the roofless hall.",
+   "t1": "it descends slowly between the tall pillars where the roof should be.",
+   "t2": "it stops among the pillars, the open sky above.",
+   "camera": "slow descent",
+   "physics": "only the camera and light move",
+   "sound": "wind, a lone flute"
+  },
+  "hero": true
+ },
+ "136": {
+  "still": {
+   "subject": "wide view of the hall showing many pillars holding the stone beams, the hanging pillar among them",
+   "moment": "the answer seen in the structure",
+   "people": "no people visible",
+   "setting": "the hanging pillar of Lepakshi: one carved grey granite pillar at the edge of the hall whose base does not touch the floor, a thin dark gap under it, the other pillars standing firmly on the floor",
+   "weather": "still air indoors",
+   "light": "a single shaft of daylight through the open side of the hall, deep shadows, dust in the beam",
+   "camera": "high wide shot, 20 mm lens",
+   "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+   "details": "beams resting on the standing pillars, the one pillar's gap at the floor",
+   "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
+  },
+  "motion": "zoom_out",
+  "clip": {
+   "t0": "the camera rises above the floor of the hall.",
+   "t1": "it shows rows of pillars carrying the heavy stone beams.",
+   "t2": "it settles on the one hanging pillar among them, its gap glowing.",
+   "camera": "slow crane up and back",
+   "physics": "nothing moves except the camera",
+   "sound": "a soft resolving chord"
+  }
+ }
+}
