@@ -94,6 +94,9 @@ def ranges(board: dict, props: dict) -> list[dict]:
 
 
 # last 3 s: the cliffhanger points to the full video + a small subscribe request (Shorts bring the strangers; 2026-12-23)
+# the same request once more, small, just past the middle: many viewers leave before the end card (2026-12-24: 11
+# subscribers from 11,900 Shorts views)
+MID_TEXT = "ఇలాంటి కథలు ఇంకా కావాలా? SUBSCRIBE చేయండి"
 END_TEXT = r"పూర్తి కథ ఛానెల్‌లో...\N{\fs78\c&H00E5FF&}ఇలాంటి కథల కోసం SUBSCRIBE చేయండి"
 
 
@@ -145,6 +148,9 @@ def _captions(words: list[tuple[float, float, str]], group: int = 3) -> list[str
 def _ass(title: str, path: Path, dur: float = 600.0, caps: list[str] | None = None, full: str = "") -> None:
     hook = title.split("|")[0].strip()
     hook = re.sub(r"[{}\\]", "", hook)
+    mid = dur * 0.55
+    ask = (f"Dialogue: 2,{_t(mid)},{_t(mid + 3.0)},Mid,,0,0,0,,{{\\pos(540,1130)\\fad(200,200)}}{MID_TEXT}\n"
+           if 20 <= dur < 600 else "")
     path.write_text(f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
@@ -156,6 +162,7 @@ WrapStyle: 0
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Hook,Ramabhadra,142,&H0000E5FF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,9,4,8,60,60,250,1
 Style: Top,Ramabhadra,68,&H00FFFFFF,&H000000FF,&H002020C8,&H002020C8,0,0,0,0,100,100,0,0,3,14,0,8,60,60,140,1
+Style: Mid,Ramabhadra,64,&H00101010,&H000000FF,&H0000E5FF,&H0000E5FF,0,0,0,0,100,100,0,0,3,14,0,5,60,60,0,1
 Style: End,Ramabhadra,104,&H00FFFFFF,&H000000FF,&H00000000,&HAA000000,0,0,0,0,100,100,0,0,3,18,0,2,70,70,330,1
 Style: Cap,Ramabhadra,136,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,8,4,2,60,60,390,1
 
@@ -164,7 +171,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.00,0:10:00.00,Hook,,0,0,0,,{hook}
 Dialogue: 0,0:00:00.00,{_t(max(0.0, dur - 3.0))},Top,,0,0,0,,{TOP_TEXT}
 Dialogue: 0,{_t(max(0.0, dur - 3.0))},{_t(dur)},End,,0,0,0,,{{\\fad(250,0)}}{end_text(full)}
-""" + "\n".join(caps or []) + "\n", encoding="utf-8")
+{ask}""" + "\n".join(caps or []) + "\n", encoding="utf-8")
 
 
 def _t(x: float) -> str:
