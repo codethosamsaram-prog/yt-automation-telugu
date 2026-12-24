@@ -109,6 +109,11 @@ def main() -> int:
     from pipeline import archive as _ar
     if [_ar.wrong_place({"title": t, "provider": "artic"}, "Kailasa temple Ellora staircase") for t in ("Park at Versailles: Staircase", "Rock-Hewn Temple, Ellora")] != [True, False]:
         bad.append("a museum picture of another place can stand for an Indian one")
+    from ytauto import growth as _g
+    it = lambda n, v, p, t: {"id": n, "status": {"privacyStatus": p}, "snippet": {"title": t, "resourceId": {"videoId": v}}}  # noqa: E731
+    if _g.old_copies([it("1", "a", "private", "X? | A"), it("2", "b", "public", "X? | A"), it("3", "c", "private", "Y? | A"),
+                      it("4", "n", "private", "X? | A")], "n", "X? | B") != ["1"]:
+        bad.append("growth.old_copies would leave a duplicate in the playlist, or take out a wrong video")
     from ytauto import notify as _n
     if _n.name("12 ఏళ్ల పిల్లాడు! | The Dharmapada legend, Konark Telugu #Shorts") != "The Dharmapada legend, Konark" or \
             _n.english("<li>రాతి చక్రం?! | Sundial</li> x 'నిజం'") != "<li>Sundial</li> x '(Telugu text) '":

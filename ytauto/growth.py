@@ -29,6 +29,13 @@ def comment(board: dict) -> str:
     return (board.get("comment") or DEFAULT_COMMENT).strip()[:500]
 
 
+def old_copies(items: list[dict], video_id: str, title: str) -> list[str]:
+    """Playlist entries (not videos) of PRIVATE earlier uploads of the same story: same Telugu title before the "|"."""
+    hook = lambda t: t.split("|")[0].strip()  # noqa: E731
+    return [i["id"] for i in items if i["status"]["privacyStatus"] == "private" and hook(title)
+            and i["snippet"]["resourceId"]["videoId"] != video_id and hook(i["snippet"]["title"]) == hook(title)]
+
+
 def add_to_playlist(yt, video_id: str, board: dict, log) -> str | None:
     """Put the video in its category playlist (created if missing). Never raises."""
     cat = board.get("category") or "history"
@@ -46,6 +53,10 @@ def add_to_playlist(yt, video_id: str, board: dict, log) -> str | None:
             pid = yt.playlists().insert(part="snippet,status", body={
                 "snippet": {"title": title, "description": desc, "defaultLanguage": "te"},
                 "status": {"privacyStatus": "public"}}).execute()["id"]
+        # owner 2026-12-25: three Kailasa copies stood in one playlist. A new copy takes the place of its private older ones.
+        for item in old_copies(yt.playlistItems().list(part="snippet,status", playlistId=pid, maxResults=50).execute().get("items", []),
+                               video_id, board.get("title") or ""):
+            yt.playlistItems().delete(id=item).execute()
         yt.playlistItems().insert(part="snippet", body={"snippet": {
             "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": video_id}}}).execute()
         log.event("growth", f"added to playlist '{title}'")

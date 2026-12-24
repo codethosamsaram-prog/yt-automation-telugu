@@ -131,10 +131,11 @@ export const Intro: React.FC<{ intro: IntroT }> = ({ intro }) => {
         <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: bar, background: "#000" }} />
         <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: bar, background: "#000" }} />
       </AbsoluteFill>
+      {/* right after the hook (no montage) the logo hit was 3 dB louder than the narrator (render 49): half as loud there */}
       {intro.bgm && (
         <Sequence durationInFrames={intro.frames}>
           <Audio src={staticFile(intro.bgm)} trimBefore={intro.bgmSkip || undefined}
-            volume={(f) => 0.95 * Math.max(0, Math.min(1, (intro.frames - f) / 12))} />
+            volume={(f) => (G > 0 ? 0.95 : 0.5) * Math.max(0, Math.min(1, (intro.frames - f) / 12))} />
         </Sequence>
       )}
     </AbsoluteFill>
