@@ -27,6 +27,12 @@
     "to": "b",
     "at": "2026-12-24T07:49+00:00",
     "why": "CTR 1.54% on 781 impressions"
+   },
+   {
+    "from": "old b",
+    "to": "b",
+    "at": "2026-12-24T10:26+00:00",
+    "why": "old rejected style was live (CTR 1.9% on 1.4K): clean skull design"
    }
   ]
  },
@@ -35,13 +41,20 @@
   "history": []
  },
  "Vv2Vh7ycSKE": {
-  "current": "story",
+  "current": "b",
   "history": [
    {
     "from": "a",
     "to": "story",
     "at": "2026-12-22T12:20+00:00",
     "why": "owner approved: CTR 1.9% on 1.6K impressions"
+   },
+   {
+    "from": "story",
+    "to": "b",
+    "at": "2026-12-24T10:26+00:00",
+    "why": "CTR 1.2% on 7.2K impressions: the ship, big, no small print",
+    "ctr": 1.2
    }
   ]
  },

@@ -61,15 +61,23 @@ def _design_thumbnail(board: dict, work: Path, dst: Path, log) -> tuple[list[Pat
         log.event("thumbnail", "warning: the board has no thumbnail_design; making the older style")
         return None
     from . import thumb_v3
-    labels = [(v["text"].replace("|", " "), settings.OUTPUT / f"thumb_{'bcd'[j]}.jpg")
-              for j, v in enumerate(board.get("thumbnail_variants") or [])]
+    # b = the clean version (one subject, name, one big question): really different from a; c = a with another question
+    labels = [(v["text"].replace("|", " "), settings.OUTPUT / "thumb_c.jpg")
+              for v in (board.get("thumbnail_variants") or [])[:1]]
     try:
         credits = thumb_v3.make(board["thumbnail_design"], work / "thumb_v3", dst, labels)
     except Exception as exc:  # noqa: BLE001
         log.event("thumbnail", f"warning: thumbnail_design failed ({type(exc).__name__}: {exc}); making the older style")
         return None
-    log.event("thumbnail", f"owner-approved design, {len(credits)} real photos, {len(labels)} variants")
-    return [f for _, f in labels], credits
+    spare = [f for _, f in labels]
+    try:
+        b = settings.OUTPUT / "thumb_b.jpg"
+        thumb_v3.make(thumb_v3.clean(board["thumbnail_design"]), work / "thumb_v3_clean", b)
+        spare.insert(0, b)
+    except Exception as exc:  # noqa: BLE001 - a spare is a bonus
+        log.event("thumbnail", f"warning: clean version failed ({type(exc).__name__}: {exc})")
+    log.event("thumbnail", f"owner-approved design, {len(credits)} real photos, {len(spare)} variants")
+    return spare, credits
 
 
 def _thumb_variants(board: dict, base: Path, work: Path, log) -> list[Path]:

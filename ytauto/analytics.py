@@ -100,6 +100,18 @@ def views_since_publish(ids: list[str]) -> dict[str, dict]:
     return out
 
 
+def next_thumb(vid: str, cur: str) -> str | None:
+    """The next spare that exists (a missing b must not block c)."""
+    return next((x for x in "bc" if cur in "abc" and x > cur and (THUMBS / vid / f"{x}.jpg").exists()), None)
+
+
+def best_thumb(st: dict, ctr_now: float) -> str | None:
+    """Everything was tried: an earlier thumbnail that got clearly more clicks (15%+) than the current one, else None."""
+    old = [h for h in st["history"] if h.get("ctr") and h["from"] != st["current"]]
+    top = max(old, key=lambda h: h["ctr"], default=None)
+    return top["from"] if top and top["ctr"] > 1.15 * ctr_now else None
+
+
 def swap() -> int:
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     ids = [d.name for d in THUMBS.iterdir() if d.is_dir()] if THUMBS.exists() else []
@@ -129,10 +141,11 @@ def swap() -> int:
             weak, why = c["ctr"] < CTR_FLOOR, f"CTR {c['ctr']}% on {c['impressions']} impressions"
         elif median and len(early) >= 3:
             weak, why = i["views"] < 0.5 * median, f"{i['views']} views vs channel median {median}"
-        nxt = {"a": "b", "b": "c"}.get(st["current"])
-        if not weak:
+        nxt = next_thumb(vid, st["current"])
+        if not weak or st.get("settled"):
             continue
-        if not nxt or not (THUMBS / vid / f"{nxt}.jpg").exists():
+        real = bool(c and c["impressions"] >= MIN_IMPRESSIONS)
+        if not nxt:
             # no thumbnail left to try: the second title, once, and only on real click numbers (owner 2026-12-23)
             tf = THUMBS / vid / "title_b.txt"
             if tf.exists() and c and c["impressions"] >= MIN_IMPRESSIONS and not st.get("title"):
@@ -143,10 +156,15 @@ def swap() -> int:
                 st["title"] = new
                 st["history"].append({"from": sn["title"], "to": new, "at": now.isoformat(timespec="minutes"), "why": why})
                 print(f"[analytics] {vid}: title -> {new} ({why})")
-            continue
+                continue
+            nxt = best_thumb(st, c["ctr"]) if real else None      # nothing left to try: back to the best one, for good
+            if not nxt or not (THUMBS / vid / f"{nxt}.jpg").exists():
+                continue
+            st["settled"] = True
         yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(THUMBS / vid / f"{nxt}.jpg"),
                                                                      mimetype="image/jpeg")).execute()
-        st["history"].append({"from": st["current"], "to": nxt, "at": now.isoformat(timespec="minutes"), "why": why})
+        st["history"].append({"from": st["current"], "to": nxt, "at": now.isoformat(timespec="minutes"), "why": why,
+                              **({"ctr": c["ctr"]} if real else {})})
         st["current"] = nxt
         print(f"[analytics] {vid}: thumbnail {st['history'][-1]['from']} -> {nxt} ({why})")
     STATE.parent.mkdir(parents=True, exist_ok=True)

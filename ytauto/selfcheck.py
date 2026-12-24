@@ -132,6 +132,20 @@ def main() -> int:
     if [[s["id"] for s in g[1]] for g in series.groups([mk("b", "2"), mk("a", "1"), mk("c", "3", False), sv[1]])] != [["a", "b"]] \
             or series.groups([mk("a", "1"), sv[1]]):
         bad.append("series.groups picks the wrong Shorts")
+    from ytauto import analytics, thumb_v3   # thumbnail swaps: a missing b never blocks c; the best one wins at the end
+    _th = analytics.THUMBS
+    with tempfile.TemporaryDirectory() as td:
+        analytics.THUMBS = Path(td)
+        (Path(td) / "v").mkdir()
+        (Path(td) / "v" / "c.jpg").write_bytes(b"x")
+        nx = (analytics.next_thumb("v", "a"), analytics.next_thumb("v", "c"), analytics.next_thumb("v", "story"))
+    analytics.THUMBS = _th
+    hs = {"current": "c", "history": [{"from": "a", "to": "b", "ctr": 3.0}, {"from": "b", "to": "c", "ctr": 1.0}]}
+    if nx != ("c", None, None) or analytics.best_thumb(hs, 2.0) != "a" or analytics.best_thumb(hs, 2.9) is not None:
+        bad.append("analytics: the thumbnail swap picks the wrong picture")
+    cl = thumb_v3.clean({"big": [["X", "white"]], "label": "q", "chips": [["1", "A"]], "tag": "T", "photos": [{}]})
+    if cl["chips"] or cl["tag"] or cl["photos"] or cl["label"] != "q":
+        bad.append("thumb_v3.clean must drop the small print and keep the question")
     if "98765 43210" in once or "x@y.in" in once or "https://a.in/9876543210" not in once:
         bad.append("promote.scrub: the owner's anonymity check is broken")
     import hashlib
