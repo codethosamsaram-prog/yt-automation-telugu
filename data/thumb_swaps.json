@@ -20,8 +20,15 @@
   "history": []
  },
  "shWwP1Kq72E": {
-  "current": "a",
-  "history": []
+  "current": "b",
+  "history": [
+   {
+    "from": "a",
+    "to": "b",
+    "at": "2026-12-24T07:49+00:00",
+    "why": "CTR 1.54% on 781 impressions"
+   }
+  ]
  },
  "hH5OpLvRrX4": {
   "current": "a",
