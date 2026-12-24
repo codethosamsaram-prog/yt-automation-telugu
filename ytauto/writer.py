@@ -500,6 +500,10 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
         board["warnings"].append("no callout cards: add 'callout' to the key stat/hook beats")
     for k, sp in enumerate(board.get("shorts") or []):
         first = board["beats"][sp["from"]]["narration"]
+        n = sum(len(b["narration"].split()) for b in board["beats"][sp["from"]:sp["to"] + 1])
+        if n > 112:                                            # ~2 words a second; ytauto.shorts stops at 59 s
+            board["warnings"].append(f"shorts[{k}] is about {n // 2} s long: it stops at 59 s, before its last lines; "
+                                     "keep it under 110 words and end on the payoff")
         if VAGUE_START.match(first.strip()):
             board["warnings"].append(f"shorts[{k}] opens on a line a stranger can't follow: \"{first[:60]}\"; start it a few "
                                      "beats earlier or later, on a named person, a question or something happening")

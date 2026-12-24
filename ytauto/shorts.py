@@ -65,7 +65,11 @@ def ranges(board: dict, props: dict) -> list[dict]:
         b = (starts[idx[-1]] + props["scenes"][idx[-1]]["durationInFrames"] - T) / fps
         if a < l1 and b > l0:                                      # never the channel logo inside a Short
             a = l1
-        b = min(b, a + MAX_S)
+        if b - a > MAX_S:      # stop after the last whole line that fits (a hard cut lost the payoff: Roopkund, 2026-12-23)
+            sc = props["scenes"]
+            ends = [(starts[n] + sc[n]["durationInFrames"] - T) / fps for n, m in zip(idx, idx[1:])
+                    if sc[n].get("beat") != sc[m].get("beat")]
+            b = max((e for e in ends if a + 15 <= e <= a + MAX_S), default=a + MAX_S)
         if b - a >= 15:
             out.append({"n": k + 1, "start": round(a, 2), "end": round(b, 2), "title": sp["title"]})
     return out

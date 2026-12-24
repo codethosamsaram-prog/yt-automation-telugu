@@ -597,8 +597,8 @@
    "label": "అస్థిపంజరాల సరస్సు"
   },
   {
-   "narration": "ఇది కట్టుకథ కాదు... సైంటిస్టులు రాసిన మాటే ఇది, చూడండి.",
-   "narration_roman": "Idi kattukatha kaadu... saimtistulu raasina maatee idi, choodamdi.",
+   "narration": "ఇది కట్టుకథ కాదు, సైంటిస్టులు రాసిన మాటే ఇది, చూడండి.",
+   "narration_roman": "Idi kattukatha kaadu, saimtistulu raasina maatee idi, choodamdi.",
    "chapter": 0,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -621,8 +621,8 @@
    "callout_sub": "ఎత్తు"
   },
   {
-   "narration": "ఐదు వేల మీటర్ల పైన... ఊరు లేదు, చెట్టు లేదు, ఎటు చూసినా మంచు కొండలే.",
-   "narration_roman": "Aidu veela meetarla paina... ooru leedu, chettu leedu, etu choosinaa mamchu komdalee.",
+   "narration": "ఐదు వేల మీటర్ల పైన, ఊరు లేదు, చెట్టు లేదు, ఎటు చూసినా మంచు కొండలే.",
+   "narration_roman": "Aidu veela meetarla paina, ooru leedu, chettu leedu, etu choosinaa mamchu komdalee.",
    "chapter": 0,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -652,8 +652,8 @@
    "visual": "remote lake among peaks"
   },
   {
-   "narration": "ఇక్కడికి చేరాలంటే రోజుల తరబడి కొండలు ఎక్కాలి... ట్రెక్కింగ్ చేసేవాళ్ళు, స్థానిక యాత్రికులు మాత్రమే వస్తుంటారు.",
-   "narration_roman": "Ikkadiki cheeraalamtee roojula tharabadi komdalu ekkaali... trekkimg cheeseevaallu, sthaanika yaathrikulu maathramee vasthumtaaru.",
+   "narration": "ఇక్కడికి చేరాలంటే రోజుల తరబడి కొండలు ఎక్కాలి, ట్రెక్కింగ్ చేసేవాళ్ళు, స్థానిక యాత్రికులు మాత్రమే వస్తుంటారు.",
+   "narration_roman": "Ikkadiki cheeraalamtee roojula tharabadi komdalu ekkaali, trekkimg cheeseevaallu, sthaanika yaathrikulu maathramee vasthumtaaru.",
    "chapter": 0,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -708,8 +708,8 @@
    }
   },
   {
-   "narration": "ఈ సరస్సు వెడల్పు కేవలం నలభై మీటర్లే... అంత చిన్న చెరువులో ఇంత పెద్ద రహస్యం!",
-   "narration_roman": "Ee sarassu vedalpu keevalam nalabhai meetarlee... amtha chinna cheruvuloo imtha pedda rahasyam!",
+   "narration": "ఈ సరస్సు వెడల్పు కేవలం నలభై మీటర్లే, అంత చిన్న చెరువులో ఇంత పెద్ద రహస్యం!",
+   "narration_roman": "Ee sarassu vedalpu keevalam nalabhai meetarlee, amtha chinna cheruvuloo imtha pedda rahasyam!",
    "chapter": 0,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -740,8 +740,8 @@
    "callout_sub": "వెడల్పు"
   },
   {
-   "narration": "ఇక్కడ ఎనిమిది వందల మంది వరకూ చనిపోయారని చెబుతారు... అదీ అందరూ ఒకేసారి!",
-   "narration_roman": "Ikkada enimidi vamdala mamdi varakoo chanipooyaarani chebuthaaru... adee amdaroo okeesaari!",
+   "narration": "ఇక్కడ ఎనిమిది వందల మంది వరకూ చనిపోయారని చెబుతారు, అదీ అందరూ ఒకేసారి!",
+   "narration_roman": "Ikkada enimidi vamdala mamdi varakoo chanipooyaarani chebuthaaru, adee amdaroo okeesaari!",
    "chapter": 0,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -830,8 +830,8 @@
    "reveal": true
   },
   {
-   "narration": "కొందరివి గ్రీసు, క్రీట్ దీవి ప్రజల జన్యువులకు దగ్గరగా ఉన్నాయి... ఇక్కడ, హిమాలయాల్లో!",
-   "narration_roman": "Komdarivi greesu, kreet deevi prajala janyuvulaku daggaragaa unnaayi... ikkada, himaalayaalloo!",
+   "narration": "కొందరివి గ్రీసు, క్రీట్ దీవి ప్రజల జన్యువులకు దగ్గరగా ఉన్నాయి, ఇక్కడ, హిమాలయాల్లో!",
+   "narration_roman": "Komdarivi greesu, kreet deevi prajala janyuvulaku daggaragaa unnaayi, ikkada, himaalayaalloo!",
    "chapter": 0,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -890,8 +890,8 @@
    "visual": "questions over the lake"
   },
   {
-   "narration": "ఈ వీడియో చివర్లో... సైంటిస్టులకే సమాధానం తెలియని ఒక ప్రశ్న చెబుతాను.",
-   "narration_roman": "Ee veediyoo chivarloo... saimtistulakee samaadhaanam theliyani oka prashna chebuthaanu.",
+   "narration": "ఈ వీడియో చివర్లో సైంటిస్టులకే సమాధానం తెలియని ఒక ప్రశ్న చెబుతాను.",
+   "narration_roman": "Ee veediyoo chivarloo saimtistulakee samaadhaanam theliyani oka prashna chebuthaanu.",
    "chapter": 0,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -920,8 +920,8 @@
    "visual": "map riddle"
   },
   {
-   "narration": "ఇది మన దేశంలోనే... ఉత్తరాఖండ్ రాష్ట్రంలో, చమోలి జిల్లా కొండల్లో.",
-   "narration_roman": "Idi mana deeshamloonee... uththaraakhamd raashtramloo, chamooli jillaa komdalloo.",
+   "narration": "ఇది మన దేశంలోనే, ఉత్తరాఖండ్ రాష్ట్రంలో, చమోలి జిల్లా కొండల్లో.",
+   "narration_roman": "Idi mana deeshamloonee, uththaraakhamd raashtramloo, chamooli jillaa komdalloo.",
    "chapter": 0,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -976,8 +976,8 @@
    }
   },
   {
-   "narration": "ఏడాదిలో చాలా నెలలు సరస్సు గడ్డకట్టే ఉంటుంది... నీరు కనిపించేది కొన్ని వారాలే.",
-   "narration_roman": "Eedaadiloo chaalaa nelalu sarassu gaddakattee umtumdi... neeru kanipimcheedi konni vaaraalee.",
+   "narration": "ఏడాదిలో చాలా నెలలు సరస్సు గడ్డకట్టే ఉంటుంది, నీరు కనిపించేది కొన్ని వారాలే.",
+   "narration_roman": "Eedaadiloo chaalaa nelalu sarassu gaddakattee umtumdi, neeru kanipimcheedi konni vaaraalee.",
    "chapter": 0,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -1006,8 +1006,8 @@
    "visual": "frozen lake"
   },
   {
-   "narration": "ఇప్పుడు కథను మొదటి నుంచి చూద్దాం... ఒక పాత జానపద పాటతో మొదలుపెడదాం.",
-   "narration_roman": "Ippudu kathanu modati numchi chooddaam... oka paatha jaanapada paatathoo modalupedadaam.",
+   "narration": "ఇప్పుడు కథను మొదటి నుంచి చూద్దాం, ఒక పాత జానపద పాటతో మొదలుపెడదాం.",
+   "narration_roman": "Ippudu kathanu modati numchi chooddaam, oka paatha jaanapada paatathoo modalupedadaam.",
    "chapter": 0,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -1036,8 +1036,8 @@
    "visual": "pilgrims on ridge"
   },
   {
-   "narration": "ఆ ప్రాంతంలో ఒక పాత కథ చెబుతారు... నందాదేవి అనే పర్వత దేవత కథ.",
-   "narration_roman": "Aa praamthamloo oka paatha katha chebuthaaru... namdaadeevi anee parvatha deevatha katha.",
+   "narration": "ఆ ప్రాంతంలో ఒక పాత కథ చెబుతారు, నందాదేవి అనే పర్వత దేవత కథ.",
+   "narration_roman": "Aa praamthamloo oka paatha katha chebuthaaru, namdaadeevi anee parvatha deevatha katha.",
    "chapter": 1,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -1127,8 +1127,8 @@
    "visual": "royal procession"
   },
   {
-   "narration": "దారిలో వాళ్ళు ఆటపాటలతో గోల చేసి... ఆ పవిత్ర కొండను అపవిత్రం చేశారని కథ!",
-   "narration_roman": "Daariloo vaallu aatapaatalathoo goola cheesi... aa pavithra komdanu apavithram cheeshaarani katha!",
+   "narration": "దారిలో వాళ్ళు ఆటపాటలతో గోల చేసి ఆ పవిత్ర కొండను అపవిత్రం చేశారని కథ!",
+   "narration_roman": "Daariloo vaallu aatapaatalathoo goola cheesi aa pavithra komdanu apavithram cheeshaarani katha!",
    "chapter": 1,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -1186,8 +1186,8 @@
    "callout_sub": "జానపద పాట"
   },
   {
-   "narration": "ఆ పాటలో రాజ్ జాత్ యాత్రలో నాట్యగత్తెలు కూడా ఉన్నారని వస్తుందట... ఆ ఆట పవిత్ర స్థలాన్ని అపవిత్రం చేసిందని కథ.",
-   "narration_roman": "Aa paataloo raaj jaath yaathraloo naatyagaththelu koodaa unnaarani vasthumdata... aa aata pavithra sthalaanni apavithram cheesimdani katha.",
+   "narration": "ఆ పాటలో రాజ్ జాత్ యాత్రలో నాట్యగత్తెలు కూడా ఉన్నారని వస్తుందట, ఆ ఆట పవిత్ర స్థలాన్ని అపవిత్రం చేసిందని కథ.",
+   "narration_roman": "Aa paataloo raaj jaath yaathraloo naatyagaththelu koodaa unnaarani vasthumdata, aa aata pavithra sthalaanni apavithram cheesimdani katha.",
    "chapter": 1,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -1216,8 +1216,8 @@
    "visual": "dance before the storm"
   },
   {
-   "narration": "అంటే పెద్ద పెద్ద వడగండ్ల వాన... ఇనుప గుండ్లలా కురిసిందా?",
-   "narration_roman": "Amtee pedda pedda vadagamdla vaana... inupa gumdlalaa kurisimdaa?",
+   "narration": "అంటే పెద్ద పెద్ద వడగండ్ల వాన ఇనుప గుండ్లలా కురిసిందా?",
+   "narration_roman": "Amtee pedda pedda vadagamdla vaana inupa gumdlalaa kurisimdaa?",
    "chapter": 1,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -1252,8 +1252,8 @@
    "reveal": true
   },
   {
-   "narration": "సైన్స్ పేపర్‌లో కూడా ఈ జానపద కథ నమోదైంది... చూడండి.",
-   "narration_roman": "Sains peeparloo koodaa ee jaanapada katha namoodaimdi... choodamdi.",
+   "narration": "సైన్స్ పేపర్‌లో కూడా ఈ జానపద కథ నమోదైంది, చూడండి.",
+   "narration_roman": "Sains peeparloo koodaa ee jaanapada katha namoodaimdi, choodamdi.",
    "chapter": 1,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -1337,8 +1337,8 @@
    "visual": "trail beside the lake"
   },
   {
-   "narration": "అందుకే యాత్రికులు వడగండ్లలో చిక్కుకున్నారన్న ఊహ... చాలా కాలంగా ఉంది.",
-   "narration_roman": "Amdukee yaathrikulu vadagamdlaloo chikkukunnaaranna ooha... chaalaa kaalamgaa umdi.",
+   "narration": "అందుకే యాత్రికులు వడగండ్లలో చిక్కుకున్నారన్న ఊహ చాలా కాలంగా ఉంది.",
+   "narration_roman": "Amdukee yaathrikulu vadagamdlaloo chikkukunnaaranna ooha chaalaa kaalamgaa umdi.",
    "chapter": 1,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -1367,8 +1367,8 @@
    "visual": "pilgrims in hail"
   },
   {
-   "narration": "ఇంకో ఊహ... ఇది ఒక సైన్యం, లేదా వ్యాపారుల బృందం తుఫానులో చిక్కుకుందని.",
-   "narration_roman": "Imkoo ooha... idi oka sainyam, leedaa vyaapaarula brumdam thuphaanuloo chikkukumdani.",
+   "narration": "ఇంకో ఊహ, ఇది ఒక సైన్యం, లేదా వ్యాపారుల బృందం తుఫానులో చిక్కుకుందని.",
+   "narration_roman": "Imkoo ooha, idi oka sainyam, leedaa vyaapaarula brumdam thuphaanuloo chikkukumdani.",
    "chapter": 1,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -1397,8 +1397,8 @@
    "visual": "caravan in blizzard"
   },
   {
-   "narration": "మూడో ఊహ... ఏదో అంటువ్యాధి వచ్చి, అందరూ చనిపోయారని.",
-   "narration_roman": "Moodoo ooha... eedoo amtuvyaadhi vachchi, amdaroo chanipooyaarani.",
+   "narration": "మూడో ఊహ, ఏదో అంటువ్యాధి వచ్చి, అందరూ చనిపోయారని.",
+   "narration_roman": "Moodoo ooha, eedoo amtuvyaadhi vachchi, amdaroo chanipooyaarani.",
    "chapter": 1,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -1427,8 +1427,8 @@
    "visual": "empty camp"
   },
   {
-   "narration": "అందరి నమ్మకం ఒకటే... ఒకే భయంకర సంఘటనలో అందరూ చనిపోయారని.",
-   "narration_roman": "Amdari nammakam okatee... okee bhayamkara samghatanaloo amdaroo chanipooyaarani.",
+   "narration": "అందరి నమ్మకం ఒకటే, ఒకే భయంకర సంఘటనలో అందరూ చనిపోయారని.",
+   "narration_roman": "Amdari nammakam okatee, okee bhayamkara samghatanaloo amdaroo chanipooyaarani.",
    "chapter": 1,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -1450,8 +1450,8 @@
    }
   },
   {
-   "narration": "ఈ ఎముకలు ఎంత పాతవి అన్నదానిపై కూడా గందరగోళమే... కొందరు రెండు వందల ఏళ్ళన్నారు, కొందరు ఎనిమిది వందల సంవత్సరం అన్నారు.",
-   "narration_roman": "Ee emukalu emtha paathavi annadaanipai koodaa gamdaragoolamee... komdaru remdu vamdala eellannaaru, komdaru enimidi vamdala samvathsaram annaaru.",
+   "narration": "ఈ ఎముకలు ఎంత పాతవి అన్నదానిపై కూడా గందరగోళమే, కొందరు రెండు వందల ఏళ్ళన్నారు, కొందరు ఎనిమిది వందల సంవత్సరం అన్నారు.",
+   "narration_roman": "Ee emukalu emtha paathavi annadaanipai koodaa gamdaragoolamee, komdaru remdu vamdala eellannaaru, komdaru enimidi vamdala samvathsaram annaaru.",
    "chapter": 1,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -1480,8 +1480,8 @@
    "visual": "no agreement on the age"
   },
   {
-   "narration": "పైగా ఆ స్థలం బాగా చెదిరిపోయింది... రాళ్ళు జారి పడుతూ ఉంటాయి.",
-   "narration_roman": "Paigaa aa sthalam baagaa chediripooyimdi... raallu jaari paduthoo umtaayi.",
+   "narration": "పైగా ఆ స్థలం బాగా చెదిరిపోయింది, రాళ్ళు జారి పడుతూ ఉంటాయి.",
+   "narration_roman": "Paigaa aa sthalam baagaa chediripooyimdi, raallu jaari paduthoo umtaayi.",
    "chapter": 1,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -1510,8 +1510,8 @@
    "visual": "rockslide visual"
   },
   {
-   "narration": "రెండు వేల ప్రాంతంలోనే మొదటి డీఎన్ఏ పరీక్షలు జరిగాయి... అవి కేవలం భారతీయ లక్షణాలే అన్నాయి.",
-   "narration_roman": "Remdu veela praamthamloonee modati deeenee pareekshalu jarigaayi... avi keevalam bhaaratheeya lakshanaalee annaayi.",
+   "narration": "రెండు వేల ప్రాంతంలోనే మొదటి డీఎన్ఏ పరీక్షలు జరిగాయి, అవి కేవలం భారతీయ లక్షణాలే అన్నాయి.",
+   "narration_roman": "Remdu veela praamthamloonee modati deeenee pareekshalu jarigaayi, avi keevalam bhaaratheeya lakshanaalee annaayi.",
    "chapter": 1,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -1571,8 +1571,8 @@
    "visual": "trekkers disturbing the site"
   },
   {
-   "narration": "అందుకే ఏ కథనూ గుడ్డిగా నమ్మకుండా... శాస్త్రవేత్తలు ఆధారాలు వెతకడం మొదలుపెట్టారు.",
-   "narration_roman": "Amdukee ee kathanoo guddigaa nammakumdaa... shaasthraveeththalu aadhaaraalu vethakadam modalupettaaru.",
+   "narration": "అందుకే ఏ కథనూ గుడ్డిగా నమ్మకుండా, శాస్త్రవేత్తలు ఆధారాలు వెతకడం మొదలుపెట్టారు.",
+   "narration_roman": "Amdukee ee kathanoo guddigaa nammakumdaa, shaasthraveeththalu aadhaaraalu vethakadam modalupettaaru.",
    "chapter": 1,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -1692,8 +1692,8 @@
    "visual": "CCMB lab visual"
   },
   {
-   "narration": "పదేళ్ళకు పైగా సాగిన ఈ పరిశోధన... మన హైదరాబాద్ ల్యాబ్ నుంచే మొదలైంది.",
-   "narration_roman": "Padeellaku paigaa saagina ee parishoodhana... mana haidaraabaad lyaab numchee modalaimdi.",
+   "narration": "పదేళ్ళకు పైగా సాగిన ఈ పరిశోధన మన హైదరాబాద్ ల్యాబ్ నుంచే మొదలైంది.",
+   "narration_roman": "Padeellaku paigaa saagina ee parishoodhana mana haidaraabaad lyaab numchee modalaimdi.",
    "chapter": 1,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -1784,8 +1784,8 @@
    "visual": "a lab built for one mystery"
   },
   {
-   "narration": "ఇరవై ఎనిమిది మంది పరిశోధకుల అంతర్జాతీయ బృందం... ఎముకల నుంచి నిజం రాబట్టింది.",
-   "narration_roman": "Iravai enimidi mamdi parishoodhakula amtharjaatheeya brumdam... emukala numchi nijam raabattimdi.",
+   "narration": "ఇరవై ఎనిమిది మంది పరిశోధకుల అంతర్జాతీయ బృందం ఎముకల నుంచి నిజం రాబట్టింది.",
+   "narration_roman": "Iravai enimidi mamdi parishoodhakula amtharjaatheeya brumdam emukala numchi nijam raabattimdi.",
    "chapter": 1,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2001,8 +2001,8 @@
    "visual": "femur sampling"
   },
   {
-   "narration": "మొత్తం డెబ్బై ఆరు నమూనాల్లో... ముప్పై ఎనిమిది మందికే పూర్తి జన్యు సమాచారం దొరికింది.",
-   "narration_roman": "Moththam debbai aaru namoonaalloo... muppai enimidi mamdikee poorthi janyu samaachaaram dorikimdi.",
+   "narration": "మొత్తం డెబ్బై ఆరు నమూనాల్లో, ముప్పై ఎనిమిది మందికే పూర్తి జన్యు సమాచారం దొరికింది.",
+   "narration_roman": "Moththam debbai aaru namoonaalloo, muppai enimidi mamdikee poorthi janyu samaachaaram dorikimdi.",
    "chapter": 2,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2061,8 +2061,8 @@
    "visual": "cleaning every sample"
   },
   {
-   "narration": "డీఎన్ఏ పాడవకుండా... ఈ పనిని హైదరాబాద్‌లో, ఆపై అమెరికాలోని హార్వర్డ్‌లో, రెండు ల్యాబ్‌లలో మళ్ళీ చేసి సరిచూశారు.",
-   "narration_roman": "Deeenee paadavakumdaa... ee panini haidaraabaadloo, aapai amerikaalooni haarvardloo, remdu lyaablaloo mallee cheesi sarichooshaaru.",
+   "narration": "డీఎన్ఏ పాడవకుండా, ఈ పనిని హైదరాబాద్‌లో, ఆపై అమెరికాలోని హార్వర్డ్‌లో, రెండు ల్యాబ్‌లలో మళ్ళీ చేసి సరిచూశారు.",
+   "narration_roman": "Deeenee paadavakumdaa, ee panini haidaraabaadloo, aapai amerikaalooni haarvardloo, remdu lyaablaloo mallee cheesi sarichooshaaru.",
    "chapter": 2,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2115,8 +2115,8 @@
    "callout_sub": "డీఎన్ఏ"
   },
   {
-   "narration": "మొదటి గుంపులో ఇరవై మూడు మంది... ఇప్పటి భారత ఉపఖండ ప్రజల లక్షణాలే.",
-   "narration_roman": "Modati gumpuloo iravai moodu mamdi... ippati bhaaratha upakhamda prajala lakshanaalee.",
+   "narration": "మొదటి గుంపులో ఇరవై మూడు మంది, ఇప్పటి భారత ఉపఖండ ప్రజల లక్షణాలే.",
+   "narration_roman": "Modati gumpuloo iravai moodu mamdi, ippati bhaaratha upakhamda prajala lakshanaalee.",
    "chapter": 2,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2146,8 +2146,8 @@
    "visual": "South Asian group"
   },
   {
-   "narration": "కానీ వాళ్ళు ఒకే వర్గం కాదు... రకరకాల సమూహాల నుంచి వచ్చినవాళ్ళు.",
-   "narration_roman": "Kaanee vaallu okee vargam kaadu... rakarakaala samoohaala numchi vachchinavaallu.",
+   "narration": "కానీ వాళ్ళు ఒకే వర్గం కాదు, రకరకాల సమూహాల నుంచి వచ్చినవాళ్ళు.",
+   "narration_roman": "Kaanee vaallu okee vargam kaadu, rakarakaala samoohaala numchi vachchinavaallu.",
    "chapter": 2,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2176,8 +2176,8 @@
    "visual": "mixed community"
   },
   {
-   "narration": "రెండో గుంపులో పద్నాలుగు మంది... ఆశ్చర్యంగా, తూర్పు మధ్యధరా ప్రాంతం వాళ్ళు!",
-   "narration_roman": "Remdoo gumpuloo padnaalugu mamdi... aashcharyamgaa, thoorpu madhyadharaa praamtham vaallu!",
+   "narration": "రెండో గుంపులో పద్నాలుగు మంది, ఆశ్చర్యంగా, తూర్పు మధ్యధరా ప్రాంతం వాళ్ళు!",
+   "narration_roman": "Remdoo gumpuloo padnaalugu mamdi, aashcharyamgaa, thoorpu madhyadharaa praamtham vaallu!",
    "chapter": 2,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2210,8 +2210,8 @@
    "callout_sub": "మధ్యధరా వాళ్ళు"
   },
   {
-   "narration": "పద్నాలుగు మందిలో ఇద్దరు కొంచెం భిన్నంగా కనిపించారు... కానీ గణాంకాల్లో అందరూ ఒకే గుంపే.",
-   "narration_roman": "Padnaalugu mamdiloo iddaru komchem bhinnamgaa kanipimchaaru... kaanee ganaamkaalloo amdaroo okee gumpee.",
+   "narration": "పద్నాలుగు మందిలో ఇద్దరు కొంచెం భిన్నంగా కనిపించారు, కానీ గణాంకాల్లో అందరూ ఒకే గుంపే.",
+   "narration_roman": "Padnaalugu mamdiloo iddaru komchem bhinnamgaa kanipimchaaru, kaanee ganaamkaalloo amdaroo okee gumpee.",
    "chapter": 2,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2333,8 +2333,8 @@
    "callout_sub": "ఆగ్నేయాసియా"
   },
   {
-   "narration": "క్రీట్ నుంచి హిమాలయాల దాకా... ఈ దారి చూడండి.",
-   "narration_roman": "Kreet numchi himaalayaala daakaa... ee daari choodamdi.",
+   "narration": "క్రీట్ నుంచి హిమాలయాల దాకా, ఈ దారి చూడండి.",
+   "narration_roman": "Kreet numchi himaalayaala daakaa, ee daari choodamdi.",
    "chapter": 2,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2410,8 +2410,8 @@
    }
   },
   {
-   "narration": "డీఎన్ఏ చూసిన హార్వర్డ్ పరిశోధకులు... ఇది అస్సలు ఊహించలేదన్నారు.",
-   "narration_roman": "Deeenee choosina haarvard parishoodhakulu... idi assalu oohimchaleedannaaru.",
+   "narration": "డీఎన్ఏ చూసిన హార్వర్డ్ పరిశోధకులు ఇది అస్సలు ఊహించలేదన్నారు.",
+   "narration_roman": "Deeenee choosina haarvard parishoodhakulu idi assalu oohimchaleedannaaru.",
    "chapter": 2,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2503,8 +2503,8 @@
    "visual": "mixed travellers"
   },
   {
-   "narration": "అంతేకాదు... ఒకరికొకరు దగ్గరి బంధువులైన వాళ్ళు ఒక్కరు కూడా లేరు.",
-   "narration_roman": "Amtheekaadu... okarikokaru daggari bamdhuvulaina vaallu okkaru koodaa leeru.",
+   "narration": "అంతేకాదు, ఒకరికొకరు దగ్గరి బంధువులైన వాళ్ళు ఒక్కరు కూడా లేరు.",
+   "narration_roman": "Amtheekaadu, okarikokaru daggari bamdhuvulaina vaallu okkaru koodaa leeru.",
    "chapter": 2,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2534,8 +2534,8 @@
    "reveal": true
   },
   {
-   "narration": "అంటే ఇది ఒకే కుటుంబం కాదు... వేర్వేరు మనుషుల గుంపులు.",
-   "narration_roman": "Amtee idi okee kutumbam kaadu... veerveeru manushula gumpulu.",
+   "narration": "అంటే ఇది ఒకే కుటుంబం కాదు, వేర్వేరు మనుషుల గుంపులు.",
+   "narration_roman": "Amtee idi okee kutumbam kaadu, veerveeru manushula gumpulu.",
    "chapter": 2,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2594,8 +2594,8 @@
    "visual": "no weapons"
   },
   {
-   "narration": "వాళ్ళు చనిపోయేటప్పుడు ఆరోగ్యంగానే ఉన్నారు... అంటువ్యాధి ఆధారం కూడా దొరకలేదు.",
-   "narration_roman": "Vaallu chanipooyeetappudu aaroogyamgaanee unnaaru... amtuvyaadhi aadhaaram koodaa dorakaleedu.",
+   "narration": "వాళ్ళు చనిపోయేటప్పుడు ఆరోగ్యంగానే ఉన్నారు, అంటువ్యాధి ఆధారం కూడా దొరకలేదు.",
+   "narration_roman": "Vaallu chanipooyeetappudu aaroogyamgaanee unnaaru, amtuvyaadhi aadhaaram koodaa dorakaleedu.",
    "chapter": 2,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2625,8 +2625,8 @@
    "visual": "no epidemic evidence"
   },
   {
-   "narration": "అయితే సైంటిస్టులు జాగ్రత్తగా చెప్పారు... అది ఖచ్చితంగా కాదనలేమని.",
-   "narration_roman": "Ayithee saimtistulu jaagraththagaa cheppaaru... adi khachchithamgaa kaadanaleemani.",
+   "narration": "అయితే సైంటిస్టులు జాగ్రత్తగా చెప్పారు, అది ఖచ్చితంగా కాదనలేమని.",
+   "narration_roman": "Ayithee saimtistulu jaagraththagaa cheppaaru, adi khachchithamgaa kaadanaleemani.",
    "chapter": 2,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2656,8 +2656,8 @@
    }
   },
   {
-   "narration": "మరి ఇంకో ప్రశ్న మిగిలింది... వీళ్ళందరూ ఒకేసారి చనిపోయారా?",
-   "narration_roman": "Mari imkoo prashna migilimdi... veellamdaroo okeesaari chanipooyaaraa?",
+   "narration": "మరి ఇంకో ప్రశ్న మిగిలింది, వీళ్ళందరూ ఒకేసారి చనిపోయారా?",
+   "narration_roman": "Mari imkoo prashna migilimdi, veellamdaroo okeesaari chanipooyaaraa?",
    "chapter": 2,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2770,8 +2770,8 @@
    "cta": true
   },
   {
-   "narration": "ఈ ప్రశ్నకు జవాబు ఇచ్చింది ఒక యంత్రం... రేడియో కార్బన్ డేటింగ్!",
-   "narration_roman": "Ee prashnaku javaabu ichchimdi oka yamthram... reediyoo kaarban deetimg!",
+   "narration": "ఈ ప్రశ్నకు జవాబు ఇచ్చింది ఒక యంత్రం, రేడియో కార్బన్ డేటింగ్!",
+   "narration_roman": "Ee prashnaku javaabu ichchimdi oka yamthram, reediyoo kaarban deetimg!",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2802,8 +2802,8 @@
    "seed_beat": 68
   },
   {
-   "narration": "యంత్రం ఎముకలోని కార్బన్ పరమాణువులను ఒక్కొక్కటిగా లెక్కపెడుతుంది... దాన్ని ఏఎంఎస్ అంటారు.",
-   "narration_roman": "Yamthram emukalooni kaarban paramaanuvulanu okkokkatigaa lekkapeduthumdi... daanni eeemes amtaaru.",
+   "narration": "యంత్రం ఎముకలోని కార్బన్ పరమాణువులను ఒక్కొక్కటిగా లెక్కపెడుతుంది, దాన్ని ఏఎంఎస్ అంటారు.",
+   "narration_roman": "Yamthram emukalooni kaarban paramaanuvulanu okkokkatigaa lekkapeduthumdi, daanni eeemes amtaaru.",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2833,8 +2833,8 @@
    "seed_beat": 69
   },
   {
-   "narration": "ఎముకలో కార్బన్ ఎంత మిగిలిందో కొలిస్తే... చనిపోయి ఎన్ని ఏళ్ళయిందో తెలుస్తుంది.",
-   "narration_roman": "Emukaloo kaarban emtha migilimdoo kolisthee... chanipooyi enni eellayimdoo thelusthumdi.",
+   "narration": "ఎముకలో కార్బన్ ఎంత మిగిలిందో కొలిస్తే, చనిపోయి ఎన్ని ఏళ్ళయిందో తెలుస్తుంది.",
+   "narration_roman": "Emukaloo kaarban emtha migilimdoo kolisthee, chanipooyi enni eellayimdoo thelusthumdi.",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2895,8 +2895,8 @@
    "seed_beat": 71
   },
   {
-   "narration": "ఈ పరీక్ష ముప్పై ఏడు అస్థిపంజరాలకు జరిగింది... అదే ఎముక పొడిలో డీఎన్ఏ, వయసు రెండూ చూశారు.",
-   "narration_roman": "Ee pareeksha muppai eedu asthipamjaraalaku jarigimdi... adee emuka podiloo deeenee, vayasu remdoo chooshaaru.",
+   "narration": "ఈ పరీక్ష ముప్పై ఏడు అస్థిపంజరాలకు జరిగింది, అదే ఎముక పొడిలో డీఎన్ఏ, వయసు రెండూ చూశారు.",
+   "narration_roman": "Ee pareeksha muppai eedu asthipamjaraalaku jarigimdi, adee emuka podiloo deeenee, vayasu remdoo chooshaaru.",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -2928,8 +2928,8 @@
    "seed_beat": 72
   },
   {
-   "narration": "అక్కడి శాస్త్రవేత్తకు ఈ సరస్సు గురించే తెలియదు... కేవలం కోడ్ నంబర్లే!",
-   "narration_roman": "Akkadi shaasthraveeththaku ee sarassu gurimchee theliyadu... keevalam kood nambarlee!",
+   "narration": "అక్కడి శాస్త్రవేత్తకు ఈ సరస్సు గురించే తెలియదు, కేవలం కోడ్ నంబర్లే!",
+   "narration_roman": "Akkadi shaasthraveeththaku ee sarassu gurimchee theliyadu, keevalam kood nambarlee!",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3022,8 +3022,8 @@
    "seed_beat": 75
   },
   {
-   "narration": "అందుకే రైక్ మరిన్ని నమూనాలు పంపారు... ఫలితం మళ్ళీ అదే వచ్చింది, వెయ్యేళ్ళ తేడా!",
-   "narration_roman": "Amdukee raik marinni namoonaalu pampaaru... phalitham mallee adee vachchimdi, veyyeella theedaa!",
+   "narration": "అందుకే రైక్ మరిన్ని నమూనాలు పంపారు, ఫలితం మళ్ళీ అదే వచ్చింది, వెయ్యేళ్ళ తేడా!",
+   "narration_roman": "Amdukee raik marinni namoonaalu pampaaru, phalitham mallee adee vachchimdi, veyyeella theedaa!",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3053,8 +3053,8 @@
    "seed_beat": 76
   },
   {
-   "narration": "మళ్ళీ మళ్ళీ చూశారు... ఏ తప్పూ లేదు, నమూనాలు కలవలేదు.",
-   "narration_roman": "Mallee mallee chooshaaru... ee thappoo leedu, namoonaalu kalavaleedu.",
+   "narration": "మళ్ళీ మళ్ళీ చూశారు, ఏ తప్పూ లేదు, నమూనాలు కలవలేదు.",
+   "narration_roman": "Mallee mallee chooshaaru, ee thappoo leedu, namoonaalu kalavaleedu.",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3122,8 +3122,8 @@
    "seed_beat": 78
   },
   {
-   "narration": "పేపర్‌లో సైంటిస్టులు రాసింది ఇదే... చూడండి.",
-   "narration_roman": "Peeparloo saimtistulu raasimdi idee... choodamdi.",
+   "narration": "పేపర్‌లో సైంటిస్టులు రాసింది ఇదే, చూడండి.",
+   "narration_roman": "Peeparloo saimtistulu raasimdi idee, choodamdi.",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3210,8 +3210,8 @@
    "seed_beat": 81
   },
   {
-   "narration": "ఆ గుంపు ఆహారంలో చాలా రకాలు ఉన్నాయి... వాళ్ళు చాలా సామాజిక వర్గాల నుంచి వచ్చారని సైంటిస్టులు రాశారు.",
-   "narration_roman": "Aa gumpu aahaaramloo chaalaa rakaalu unnaayi... vaallu chaalaa saamaajika vargaala numchi vachchaarani saimtistulu raashaaru.",
+   "narration": "ఆ గుంపు ఆహారంలో చాలా రకాలు ఉన్నాయి, వాళ్ళు చాలా సామాజిక వర్గాల నుంచి వచ్చారని సైంటిస్టులు రాశారు.",
+   "narration_roman": "Aa gumpu aahaaramloo chaalaa rakaalu unnaayi, vaallu chaalaa saamaajika vargaala numchi vachchaarani saimtistulu raashaaru.",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3306,8 +3306,8 @@
    "seed_beat": 84
   },
   {
-   "narration": "రెండో గుంపు తేదీలు ఒకదానితో ఒకటి కలుస్తున్నాయి... అంటే వాళ్ళు బహుశా ఒకేసారి చనిపోయారు.",
-   "narration_roman": "Remdoo gumpu theedeelu okadaanithoo okati kalusthunnaayi... amtee vaallu bahushaa okeesaari chanipooyaaru.",
+   "narration": "రెండో గుంపు తేదీలు ఒకదానితో ఒకటి కలుస్తున్నాయి, అంటే వాళ్ళు బహుశా ఒకేసారి చనిపోయారు.",
+   "narration_roman": "Remdoo gumpu theedeelu okadaanithoo okati kalusthunnaayi, amtee vaallu bahushaa okeesaari chanipooyaaru.",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3372,8 +3372,8 @@
    "seed_beat": 86
   },
   {
-   "narration": "కాబట్టి ఒకే సంఘటన అన్న పాత కథ... పూర్తిగా కూలిపోయింది.",
-   "narration_roman": "Kaabatti okee samghatana anna paatha katha... poorthigaa koolipooyimdi.",
+   "narration": "కాబట్టి ఒకే సంఘటన అన్న పాత కథ పూర్తిగా కూలిపోయింది.",
+   "narration_roman": "Kaabatti okee samghatana anna paatha katha poorthigaa koolipooyimdi.",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3403,8 +3403,8 @@
    "seed_beat": 87
   },
   {
-   "narration": "ఇది రేడియో కార్బన్ శక్తి అని ఒక పరిశోధకుడు అన్నారు... ఒకే విపత్తు అని అందరూ అనుకున్నారు కదా!",
-   "narration_roman": "Idi reediyoo kaarban shakthi ani oka parishoodhakudu annaaru... okee vipaththu ani amdaroo anukunnaaru kadaa!",
+   "narration": "ఇది రేడియో కార్బన్ శక్తి అని ఒక పరిశోధకుడు అన్నారు, ఒకే విపత్తు అని అందరూ అనుకున్నారు కదా!",
+   "narration_roman": "Idi reediyoo kaarban shakthi ani oka parishoodhakudu annaaru, okee vipaththu ani amdaroo anukunnaaru kadaa!",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3434,8 +3434,8 @@
    "seed_beat": 88
   },
   {
-   "narration": "ఇంకా విచిత్రం... మొదటి గుంపులోనే కొందరి మధ్య వందల ఏళ్ళ తేడా ఉంది!",
-   "narration_roman": "Imkaa vichithram... modati gumpuloonee komdari madhya vamdala eella theedaa umdi!",
+   "narration": "ఇంకా విచిత్రం, మొదటి గుంపులోనే కొందరి మధ్య వందల ఏళ్ళ తేడా ఉంది!",
+   "narration_roman": "Imkaa vichithram, modati gumpuloonee komdari madhya vamdala eella theedaa umdi!",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3465,8 +3465,8 @@
    "seed_beat": 89
   },
   {
-   "narration": "అంటే ఇక్కడ మనుషులు ఒక్కసారి కాదు... చాలాసార్లు చనిపోయారు.",
-   "narration_roman": "Amtee ikkada manushulu okkasaari kaadu... chaalaasaarlu chanipooyaaru.",
+   "narration": "అంటే ఇక్కడ మనుషులు ఒక్కసారి కాదు, చాలాసార్లు చనిపోయారు.",
+   "narration_roman": "Amtee ikkada manushulu okkasaari kaadu, chaalaasaarlu chanipooyaaru.",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3518,8 +3518,8 @@
    "seed_beat": 91
   },
   {
-   "narration": "ఎముకలను పరిశీలించిన ఒక పాత నివేదిక... ముగ్గురికి మానని పగుళ్ళు ఉన్నాయని చెప్పింది.",
-   "narration_roman": "Emukalanu parisheelimchina oka paatha niveedika... mugguriki maanani pagullu unnaayani cheppimdi.",
+   "narration": "ఎముకలను పరిశీలించిన ఒక పాత నివేదిక ముగ్గురికి మానని పగుళ్ళు ఉన్నాయని చెప్పింది.",
+   "narration_roman": "Emukalanu parisheelimchina oka paatha niveedika mugguriki maanani pagullu unnaayani cheppimdi.",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3613,8 +3613,8 @@
    "seed_beat": 94
   },
   {
-   "narration": "ఈ తేడా చిన్నది కాదు... అంటే ఒక సహస్రాబ్ది, వెయ్యి సంవత్సరాల కాలం.",
-   "narration_roman": "Ee theedaa chinnadi kaadu... amtee oka sahasraabdi, veyyi samvathsaraala kaalam.",
+   "narration": "ఈ తేడా చిన్నది కాదు, అంటే ఒక సహస్రాబ్ది, వెయ్యి సంవత్సరాల కాలం.",
+   "narration_roman": "Ee theedaa chinnadi kaadu, amtee oka sahasraabdi, veyyi samvathsaraala kaalam.",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3706,8 +3706,8 @@
    "seed_beat": 97
   },
   {
-   "narration": "అంటే జానపద పాటలో కొంత నిజం ఉండవచ్చు... కానీ రెండో గుంపు ఎవరు?",
-   "narration_roman": "Amtee jaanapada paataloo komtha nijam umdavachchu... kaanee remdoo gumpu evaru?",
+   "narration": "అంటే జానపద పాటలో కొంత నిజం ఉండవచ్చు, కానీ రెండో గుంపు ఎవరు?",
+   "narration_roman": "Amtee jaanapada paataloo komtha nijam umdavachchu, kaanee remdoo gumpu evaru?",
    "chapter": 3,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3770,8 +3770,8 @@
    "seed_beat": 99
   },
   {
-   "narration": "వాళ్ళ ఆహారం కూడా వేరు... ఎముకల్లోని కార్బన్ ఆ విషయం చెప్పింది.",
-   "narration_roman": "Vaalla aahaaram koodaa veeru... emukallooni kaarban aa vishayam cheppimdi.",
+   "narration": "వాళ్ళ ఆహారం కూడా వేరు, ఎముకల్లోని కార్బన్ ఆ విషయం చెప్పింది.",
+   "narration_roman": "Vaalla aahaaram koodaa veeru, emukallooni kaarban aa vishayam cheppimdi.",
    "chapter": 4,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3801,8 +3801,8 @@
    "seed_beat": 100
   },
   {
-   "narration": "మన వాళ్ళు చిరుధాన్యాలు కూడా తినేవాళ్ళు... జొన్న, సజ్జ లాంటివి.",
-   "narration_roman": "Mana vaallu chirudhaanyaalu koodaa thineevaallu... jonna, sajja laamtivi.",
+   "narration": "మన వాళ్ళు చిరుధాన్యాలు కూడా తినేవాళ్ళు, జొన్న, సజ్జ లాంటివి.",
+   "narration_roman": "Mana vaallu chirudhaanyaalu koodaa thineevaallu, jonna, sajja laamtivi.",
    "chapter": 4,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3894,8 +3894,8 @@
    "seed_beat": 103
   },
   {
-   "narration": "రెండు గుంపుల ఆహారంలో తేడా... కేవలం యాదృచ్ఛికం కాదని గణాంకాలు చెప్పాయి.",
-   "narration_roman": "Remdu gumpula aahaaramloo theedaa... keevalam yaadruchchhikam kaadani ganaamkaalu cheppaayi.",
+   "narration": "రెండు గుంపుల ఆహారంలో తేడా కేవలం యాదృచ్ఛికం కాదని గణాంకాలు చెప్పాయి.",
+   "narration_roman": "Remdu gumpula aahaaramloo theedaa keevalam yaadruchchhikam kaadani ganaamkaalu cheppaayi.",
    "chapter": 4,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3927,8 +3927,8 @@
    "seed_beat": 104
   },
   {
-   "narration": "మధ్యధరా గుంపు ఆహార సంఖ్యలన్నీ ఒకే చిన్న పరిధిలో ఉన్నాయి... మన వాళ్ళవి మాత్రం చాలా విస్తృతంగా ఉన్నాయి.",
-   "narration_roman": "Madhyadharaa gumpu aahaara samkhyalannee okee chinna paridhiloo unnaayi... mana vaallavi maathram chaalaa visthruthamgaa unnaayi.",
+   "narration": "మధ్యధరా గుంపు ఆహార సంఖ్యలన్నీ ఒకే చిన్న పరిధిలో ఉన్నాయి, మన వాళ్ళవి మాత్రం చాలా విస్తృతంగా ఉన్నాయి.",
+   "narration_roman": "Madhyadharaa gumpu aahaara samkhyalannee okee chinna paridhiloo unnaayi, mana vaallavi maathram chaalaa visthruthamgaa unnaayi.",
    "chapter": 4,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3958,8 +3958,8 @@
    "seed_beat": 105
   },
   {
-   "narration": "ఈ ఆహారపు గుర్తులు... వాళ్ళ చివరి పది, ఇరవై ఏళ్ళ జీవితాన్ని చెబుతాయి.",
-   "narration_roman": "Ee aahaarapu gurthulu... vaalla chivari padi, iravai eella jeevithaanni chebuthaayi.",
+   "narration": "ఈ ఆహారపు గుర్తులు వాళ్ళ చివరి పది, ఇరవై ఏళ్ళ జీవితాన్ని చెబుతాయి.",
+   "narration_roman": "Ee aahaarapu gurthulu vaalla chivari padi, iravai eella jeevithaanni chebuthaayi.",
    "chapter": 4,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -3989,8 +3989,8 @@
    "seed_beat": 106
   },
   {
-   "narration": "వాళ్ళ డీఎన్ఏ సరిపోయింది... ఇప్పటి క్రీట్ దీవి ప్రజలతోనే.",
-   "narration_roman": "Vaalla deeenee saripooyimdi... ippati kreet deevi prajalathoonee.",
+   "narration": "వాళ్ళ డీఎన్ఏ సరిపోయింది, ఇప్పటి క్రీట్ దీవి ప్రజలతోనే.",
+   "narration_roman": "Vaalla deeenee saripooyimdi, ippati kreet deevi prajalathoonee.",
    "chapter": 4,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4020,8 +4020,8 @@
    "seed_beat": 107
   },
   {
-   "narration": "కానీ క్రీట్‌లోనే పుట్టారని కాదు... దగ్గర ప్రాంతం నుంచి అయి ఉండవచ్చు.",
-   "narration_roman": "Kaanee kreetloonee puttaarani kaadu... daggara praamtham numchi ayi umdavachchu.",
+   "narration": "కానీ క్రీట్‌లోనే పుట్టారని కాదు, దగ్గర ప్రాంతం నుంచి అయి ఉండవచ్చు.",
+   "narration_roman": "Kaanee kreetloonee puttaarani kaadu, daggara praamtham numchi ayi umdavachchu.",
    "chapter": 4,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4083,8 +4083,8 @@
    "seed_beat": 109
   },
   {
-   "narration": "కానీ కాదని తేలింది... అలా అయితే స్థానిక భారతీయ రక్తం కలిసి ఉండాలి.",
-   "narration_roman": "Kaanee kaadani theelimdi... alaa ayithee sthaanika bhaaratheeya raktham kalisi umdaali.",
+   "narration": "కానీ కాదని తేలింది, అలా అయితే స్థానిక భారతీయ రక్తం కలిసి ఉండాలి.",
+   "narration_roman": "Kaanee kaadani theelimdi, alaa ayithee sthaanika bhaaratheeya raktham kalisi umdaali.",
    "chapter": 4,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4114,8 +4114,8 @@
    "seed_beat": 110
   },
   {
-   "narration": "ఇంకో విషయం... ఆ గుంపు హిందూ యాత్రలో పాల్గొనడం చాలా ఆశ్చర్యం అని పేపర్ రాసింది.",
-   "narration_roman": "Imkoo vishayam... aa gumpu himdoo yaathraloo paalgonadam chaalaa aashcharyam ani peepar raasimdi.",
+   "narration": "ఇంకో విషయం, ఆ గుంపు హిందూ యాత్రలో పాల్గొనడం చాలా ఆశ్చర్యం అని పేపర్ రాసింది.",
+   "narration_roman": "Imkoo vishayam, aa gumpu himdoo yaathraloo paalgonadam chaalaa aashcharyam ani peepar raasimdi.",
    "chapter": 4,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4176,8 +4176,8 @@
    "seed_beat": 112
   },
   {
-   "narration": "పైగా వాళ్ళలో జన్యు వైవిధ్యం ఎక్కువ... బంధుత్వాలు లేని మనుషులు.",
-   "narration_roman": "Paigaa vaallaloo janyu vaividhyam ekkuva... bamdhuthvaalu leeni manushulu.",
+   "narration": "పైగా వాళ్ళలో జన్యు వైవిధ్యం ఎక్కువ, బంధుత్వాలు లేని మనుషులు.",
+   "narration_roman": "Paigaa vaallaloo janyu vaividhyam ekkuva, bamdhuthvaalu leeni manushulu.",
    "chapter": 4,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4207,8 +4207,8 @@
    "seed_beat": 113
   },
   {
-   "narration": "సైంటిస్టులు ఇచ్చిన అంచనా ఇది... ఈ వాక్యం చూడండి.",
-   "narration_roman": "Saimtistulu ichchina amchanaa idi... ee vaakyam choodamdi.",
+   "narration": "సైంటిస్టులు ఇచ్చిన అంచనా ఇది, ఈ వాక్యం చూడండి.",
+   "narration_roman": "Saimtistulu ichchina amchanaa idi, ee vaakyam choodamdi.",
    "chapter": 4,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4230,8 +4230,8 @@
    "seed_beat": 114
   },
   {
-   "narration": "వాళ్ళ ఆహారం సముద్రం కంటే నేల మీద పంటలదే... కాబట్టి లోపలి ప్రాంతంలో బతికి ఉండవచ్చు.",
-   "narration_roman": "Vaalla aahaaram samudram kamtee neela meeda pamtaladee... kaabatti loopali praamthamloo bathiki umdavachchu.",
+   "narration": "వాళ్ళ ఆహారం సముద్రం కంటే నేల మీద పంటలదే, కాబట్టి లోపలి ప్రాంతంలో బతికి ఉండవచ్చు.",
+   "narration_roman": "Vaalla aahaaram samudram kamtee neela meeda pamtaladee, kaabatti loopali praamthamloo bathiki umdavachchu.",
    "chapter": 4,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4292,8 +4292,8 @@
    "seed_beat": 116
   },
   {
-   "narration": "నందాదేవి యాత్రపై పుస్తకం రాసిన ప్రొఫెసర్ విలియం సాక్స్... అది అర్థం లేని మాట అన్నారు.",
-   "narration_roman": "Namdaadeevi yaathrapai pusthakam raasina prophesar viliyam saaks... adi artham leeni maata annaaru.",
+   "narration": "నందాదేవి యాత్రపై పుస్తకం రాసిన ప్రొఫెసర్ విలియం సాక్స్ అది అర్థం లేని మాట అన్నారు.",
+   "narration_roman": "Namdaadeevi yaathrapai pusthakam raasina prophesar viliyam saaks adi artham leeni maata annaaru.",
    "chapter": 4,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4323,8 +4323,8 @@
    "seed_beat": 117
   },
   {
-   "narration": "ఎందుకంటే యాత్రికులు ఈ సరస్సు దగ్గర ఆగరు... నమస్కారం చేసి వెళ్ళిపోతారు.",
-   "narration_roman": "Emdukamtee yaathrikulu ee sarassu daggara aagaru... namaskaaram cheesi vellipoothaaru.",
+   "narration": "ఎందుకంటే యాత్రికులు ఈ సరస్సు దగ్గర ఆగరు, నమస్కారం చేసి వెళ్ళిపోతారు.",
+   "narration_roman": "Emdukamtee yaathrikulu ee sarassu daggara aagaru, namaskaaram cheesi vellipoothaaru.",
    "chapter": 4,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4452,8 +4452,8 @@
    "seed_beat": 121
   },
   {
-   "narration": "డేవిడ్ రైక్ అన్నారు... ఇంత దూరం వచ్చిన మధ్యధరా మనుషులు... ఇక్కడ ఎలా చనిపోయారన్నది పెద్ద ప్రశ్న.",
-   "narration_roman": "Deevid raik annaaru... imtha dooram vachchina madhyadharaa manushulu... ikkada elaa chanipooyaarannadi pedda prashna.",
+   "narration": "డేవిడ్ రైక్ అన్నారు, ఇంత దూరం వచ్చిన మధ్యధరా మనుషులు, ఇక్కడ ఎలా చనిపోయారన్నది పెద్ద ప్రశ్న.",
+   "narration_roman": "Deevid raik annaaru, imtha dooram vachchina madhyadharaa manushulu, ikkada elaa chanipooyaarannadi pedda prashna.",
    "chapter": 5,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4514,8 +4514,8 @@
    "seed_beat": 123
   },
   {
-   "narration": "డాక్టర్ నీరజ్ రాయ్ మాటలే ఇవి... ఈ వాక్యం చూడండి.",
-   "narration_roman": "Daaktar neeraj raay maatalee ivi... ee vaakyam choodamdi.",
+   "narration": "డాక్టర్ నీరజ్ రాయ్ మాటలే ఇవి, ఈ వాక్యం చూడండి.",
+   "narration_roman": "Daaktar neeraj raay maatalee ivi, ee vaakyam choodamdi.",
    "chapter": 5,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4537,8 +4537,8 @@
    "seed_beat": 124
   },
   {
-   "narration": "వాళ్ళు ఎలా చనిపోయారో కూడా... ఇప్పటికీ తెలియదు.",
-   "narration_roman": "Vaallu elaa chanipooyaaroo koodaa... ippatikee theliyadu.",
+   "narration": "వాళ్ళు ఎలా చనిపోయారో కూడా ఇప్పటికీ తెలియదు.",
+   "narration_roman": "Vaallu elaa chanipooyaaroo koodaa ippatikee theliyadu.",
    "chapter": 5,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4568,8 +4568,8 @@
    "seed_beat": 125
   },
   {
-   "narration": "ఆ రోజుల్లో విదేశీ గుంపు ఇక్కడ చనిపోయినట్టు... ఎవరైనా రాసి ఉంటారేమో!",
-   "narration_roman": "Aa roojulloo videeshee gumpu ikkada chanipooyinattu... evarainaa raasi umtaareemoo!",
+   "narration": "ఆ రోజుల్లో విదేశీ గుంపు ఇక్కడ చనిపోయినట్టు ఎవరైనా రాసి ఉంటారేమో!",
+   "narration_roman": "Aa roojulloo videeshee gumpu ikkada chanipooyinattu evarainaa raasi umtaareemoo!",
    "chapter": 5,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4599,8 +4599,8 @@
    "seed_beat": 126
   },
   {
-   "narration": "పాత రికార్డులు వెతకాలని... ఆ పేపర్ సూచించింది.",
-   "narration_roman": "Paatha rikaardulu vethakaalani... aa peepar soochimchimdi.",
+   "narration": "పాత రికార్డులు వెతకాలని ఆ పేపర్ సూచించింది.",
+   "narration_roman": "Paatha rikaardulu vethakaalani aa peepar soochimchimdi.",
    "chapter": 5,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4630,8 +4630,8 @@
    "seed_beat": 127
   },
   {
-   "narration": "ఇది ఇంకా మొదటి అడుగే... మరెన్నో పరిశోధనలు రావాలని ఆ సైంటిస్టులు ఆశిస్తున్నారు.",
-   "narration_roman": "Idi imkaa modati adugee... marennoo parishoodhanalu raavaalani aa saimtistulu aashisthunnaaru.",
+   "narration": "ఇది ఇంకా మొదటి అడుగే, మరెన్నో పరిశోధనలు రావాలని ఆ సైంటిస్టులు ఆశిస్తున్నారు.",
+   "narration_roman": "Idi imkaa modati adugee, marennoo parishoodhanalu raavaalani aa saimtistulu aashisthunnaaru.",
    "chapter": 5,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4661,8 +4661,8 @@
    "seed_beat": 128
   },
   {
-   "narration": "ఈ ప్రపంచ రహస్యంలో... మన హైదరాబాద్ ల్యాబ్ పెద్ద పాత్ర పోషించింది.",
-   "narration_roman": "Ee prapamcha rahasyamloo... mana haidaraabaad lyaab pedda paathra pooshimchimdi.",
+   "narration": "ఈ ప్రపంచ రహస్యంలో మన హైదరాబాద్ ల్యాబ్ పెద్ద పాత్ర పోషించింది.",
+   "narration_roman": "Ee prapamcha rahasyamloo mana haidaraabaad lyaab pedda paathra pooshimchimdi.",
    "chapter": 5,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4692,8 +4692,8 @@
    "seed_beat": 129
   },
   {
-   "narration": "ఇలాంటి చోట్ల పాత పద్ధతులు పనిచేయవు... డీఎన్ఏ, ఆహారపు గుర్తులు, కార్బన్ తేదీలే చరిత్రను చెబుతాయి.",
-   "narration_roman": "Ilaamti chootla paatha paddhathulu panicheeyavu... deeenee, aahaarapu gurthulu, kaarban theedeelee charithranu chebuthaayi.",
+   "narration": "ఇలాంటి చోట్ల పాత పద్ధతులు పనిచేయవు, డీఎన్ఏ, ఆహారపు గుర్తులు, కార్బన్ తేదీలే చరిత్రను చెబుతాయి.",
+   "narration_roman": "Ilaamti chootla paatha paddhathulu panicheeyavu, deeenee, aahaarapu gurthulu, kaarban theedeelee charithranu chebuthaayi.",
    "chapter": 5,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4723,8 +4723,8 @@
    "seed_beat": 130
   },
   {
-   "narration": "మరి ఎనిమిది వందల మంది ఒకేసారి చనిపోయారన్న కథ... తప్పని తేలింది.",
-   "narration_roman": "Mari enimidi vamdala mamdi okeesaari chanipooyaaranna katha... thappani theelimdi.",
+   "narration": "మరి ఎనిమిది వందల మంది ఒకేసారి చనిపోయారన్న కథ తప్పని తేలింది.",
+   "narration_roman": "Mari enimidi vamdala mamdi okeesaari chanipooyaaranna katha thappani theelimdi.",
    "chapter": 5,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4817,8 +4817,8 @@
    "seed_beat": 133
   },
   {
-   "narration": "ఈ కథ ఒక పాఠం చెబుతుంది... అందరూ నమ్మే కథ కూడా తప్పు కావచ్చు, ఆధారాలే నిజం చెబుతాయి.",
-   "narration_roman": "Ee katha oka paatham chebuthumdi... amdaroo nammee katha koodaa thappu kaavachchu, aadhaaraalee nijam chebuthaayi.",
+   "narration": "ఈ కథ ఒక పాఠం చెబుతుంది, అందరూ నమ్మే కథ కూడా తప్పు కావచ్చు, ఆధారాలే నిజం చెబుతాయి.",
+   "narration_roman": "Ee katha oka paatham chebuthumdi, amdaroo nammee katha koodaa thappu kaavachchu, aadhaaraalee nijam chebuthaayi.",
    "chapter": 5,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4848,8 +4848,8 @@
    "seed_beat": 134
   },
   {
-   "narration": "మొత్తానికి ఈ ఎముకలు ఒక్కటే చెబుతున్నాయి... చరిత్ర మనం అనుకున్నంత సులభం కాదు.",
-   "narration_roman": "Moththaaniki ee emukalu okkatee chebuthunnaayi... charithra manam anukunnamtha sulabham kaadu.",
+   "narration": "మొత్తానికి ఈ ఎముకలు ఒక్కటే చెబుతున్నాయి, చరిత్ర మనం అనుకున్నంత సులభం కాదు.",
+   "narration_roman": "Moththaaniki ee emukalu okkatee chebuthunnaayi, charithra manam anukunnamtha sulabham kaadu.",
    "chapter": 5,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4879,8 +4879,8 @@
    "seed_beat": 135
   },
   {
-   "narration": "ఇప్పటికీ ఎముకలు అక్కడే ఉన్నాయి... కానీ ట్రెక్కర్ల చేతుల్లో మాయమవుతున్నాయి.",
-   "narration_roman": "Ippatikee emukalu akkadee unnaayi... kaanee trekkarla cheethulloo maayamavuthunnaayi.",
+   "narration": "ఇప్పటికీ ఎముకలు అక్కడే ఉన్నాయి, కానీ ట్రెక్కర్ల చేతుల్లో మాయమవుతున్నాయి.",
+   "narration_roman": "Ippatikee emukalu akkadee unnaayi, kaanee trekkarla cheethulloo maayamavuthunnaayi.",
    "chapter": 5,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -4910,8 +4910,8 @@
    "seed_beat": 136
   },
   {
-   "narration": "ఆ ఎముకలు పోతే... ఈ కథ చెప్పే సాక్ష్యం కూడా పోతుంది.",
-   "narration_roman": "Aa emukalu poothee... ee katha cheppee saakshyam koodaa poothumdi.",
+   "narration": "ఆ ఎముకలు పోతే, ఈ కథ చెప్పే సాక్ష్యం కూడా పోతుంది.",
+   "narration_roman": "Aa emukalu poothee, ee katha cheppee saakshyam koodaa poothumdi.",
    "chapter": 5,
    "search": "Roopkund lake",
    "visual_type": "ai_image",
@@ -5043,24 +5043,28 @@
  ],
  "shorts": [
   {
-   "from": 15,
-   "to": 25,
-   "title": "నందాదేవి కోపం కథ | The legend of Roopkund"
-  },
-  {
-   "from": 70,
-   "to": 89,
-   "title": "ఒకే విపత్తు కాదు... రెండు! | Two events, 1000 years apart"
+   "from": 36,
+   "to": 44,
+   "title": "హైదరాబాద్ ల్యాబ్‌కి షాక్ ఇచ్చిన ఎముకలు! | Hyderabad lab, Roopkund DNA",
+   "comment": "మన హైదరాబాద్ ల్యాబ్‌లో ఇలాంటి పరిశోధన జరిగిందని మీకు ముందే తెలుసా? 👇"
   },
   {
    "from": 53,
    "to": 61,
-   "title": "హిమాలయాల్లో గ్రీకు DNA?! | Greek DNA in the Himalaya"
+   "title": "హిమాలయాల్లో గ్రీకు DNA?! | Greek DNA in the Himalaya",
+   "comment": "గ్రీస్ దగ్గరి మనుషులు హిమాలయాలకి ఎందుకు వచ్చి ఉంటారు? మీ అంచనా చెప్పండి 👇"
   },
   {
-   "from": 101,
-   "to": 122,
-   "title": "ఆ 14 మంది ఎవరు? | Who were the 14?"
+   "from": 73,
+   "to": 80,
+   "title": "ఒకే సరస్సు... వెయ్యేళ్ళ తేడా! | Roopkund's 1000-year gap",
+   "comment": "సైన్స్ ఒక పాత కథని తప్పని తేల్చింది. అలాంటిది మీకు ఇంకేదైనా తెలుసా? 👇"
+  },
+  {
+   "from": 111,
+   "to": 118,
+   "title": "అలెగ్జాండర్ సైన్యం వారసులా?! | Alexander's army and Roopkund",
+   "comment": "సైనికులా, వ్యాపారులా, యాత్రికులా? మీకు ఏది నిజం అనిపిస్తోంది? 👇"
   }
  ],
  "thumbnail_design": {
