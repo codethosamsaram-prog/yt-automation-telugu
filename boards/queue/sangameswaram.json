@@ -544,8 +544,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Krishna river Andhra Pradesh",
-     "motion": "zoom_in"
+     "search": "Srisailam Dam reservoir water",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -760,13 +764,20 @@
    "visual": "Krishna river Andhra Pradesh",
    "shots": [
     {
-     "footage": "krishna river",
-     "search": "Krishna river Andhra Pradesh",
+     "search": "Srisailam reservoir backside view",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     },
     {
-     "search": "Krishna river Andhra Pradesh",
-     "motion": "pan_left"
+     "search": "Rear view Srisailam reservoir",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -872,9 +883,12 @@
    "visual": "Krishna river Andhra Pradesh",
    "shots": [
     {
-     "footage": "krishna river boat",
-     "search": "Krishna river Andhra Pradesh",
-     "motion": "pan_right"
+     "search": "River Krishna at Srisailam Reservoir",
+     "pick": 2,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1022,9 +1036,12 @@
    "visual": "Krishna river Andhra Pradesh",
    "shots": [
     {
-     "footage": "river confluence",
-     "search": "Krishna river Andhra Pradesh",
-     "motion": "zoom_out"
+     "search": "Srisailam Dam and River Krishna",
+     "pick": 3,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1086,10 +1103,6 @@
       "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Krishna river Andhra Pradesh",
-     "motion": "zoom_in"
     }
    ]
   },
@@ -1117,7 +1130,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Krishna river Andhra Pradesh",
+     "search": "Backwaters of Srisailam",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -1383,10 +1400,6 @@
    "visual_type": "ai_image",
    "visual": "Krishna river Andhra Pradesh",
    "shots": [
-    {
-     "search": "Krishna river Andhra Pradesh",
-     "motion": "zoom_in"
-    },
     {
      "still": {
       "subject": "devotees' hands joined in prayer at the doorway of a small stone sanctum",
@@ -1717,9 +1730,12 @@
      "motion": "zoom_out"
     },
     {
-     "footage": "tungabhadra river",
-     "search": "Krishna river Andhra Pradesh",
-     "motion": "zoom_in"
+     "search": "River Krishna at Srisailam Project 2",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2423,6 +2439,14 @@
      },
      "motion": "zoom_in",
      "cue": "ప్లాస్టర్"
+    },
+    {
+     "search": "7th century Sangameshwara Temple Alampur 33",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 62
@@ -2436,8 +2460,12 @@
    "visual": "Sangameswara Temple Alampur",
    "shots": [
     {
-     "search": "Sangameswara Temple Alampur",
-     "motion": "zoom_in"
+     "search": "7th century Sangameshwara Temple Alampur 63",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     },
     {
      "still": {
@@ -2541,6 +2569,14 @@
      "motion": "zoom_in",
      "label": "NO MORTAR",
      "label_te": "సున్నం లేదు"
+    },
+    {
+     "search": "7th century Sangameshwara Temple Alampur 55",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 66
@@ -2669,6 +2705,14 @@
       "details": "a bare plinth, tyre tracks, a loaded flatbed lorry",
       "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
      },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "7th century Sangameshwara Temple Alampur 62",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -3001,8 +3045,12 @@
    "visual": "Sangameswara Temple Alampur",
    "shots": [
     {
-     "search": "Sangameswara Temple Alampur",
-     "motion": "zoom_out"
+     "search": "7th century Sangameshwara Temple Alampur 53",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     },
     {
      "still": {
@@ -3098,6 +3146,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "7th century Sangameshwara Temple Alampur 54",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 85
@@ -3199,7 +3255,11 @@
    "visual": "Sangameswara Temple Alampur",
    "shots": [
     {
-     "search": "Sangameswara Temple Alampur",
+     "search": "7th century Sangameshwara Temple Alampur 1",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ],
@@ -3253,6 +3313,14 @@
       "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "7th century Sangameshwara Temple Alampur 59",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 91
@@ -3281,6 +3349,14 @@
      "motion": "zoom_in",
      "label": "OLDEST",
      "label_te": "అన్నిటికంటే పాతది"
+    },
+    {
+     "search": "7th century Sangameshwara Temple Alampur 2",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 92
@@ -3601,10 +3677,6 @@
    "visual": "Krishna river Andhra Pradesh",
    "shots": [
     {
-     "search": "Krishna river Andhra Pradesh",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "the full temple standing on dried mud, walls and mandapam visible, water far behind",
       "moment": "the whole temple back in the open",
@@ -3698,9 +3770,12 @@
      "motion": "zoom_in"
     },
     {
-     "footage": "temple puja india",
-     "search": "Krishna river Andhra Pradesh",
-     "motion": "zoom_in"
+     "search": "Round boats Krishna river Srisailam",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 106
@@ -3940,8 +4015,12 @@
    "visual": "Krishna river Andhra Pradesh",
    "shots": [
     {
-     "search": "Krishna river Andhra Pradesh",
-     "motion": "zoom_out"
+     "search": "Afternoon in Nallamalla forest Krishna River",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 115
@@ -4126,9 +4205,12 @@
    "visual": "Krishna river Andhra Pradesh",
    "shots": [
     {
-     "footage": "river confluence india",
-     "search": "Krishna river Andhra Pradesh",
-     "motion": "zoom_out"
+     "search": "Nallamala Hills near Srisailam 02",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 122
@@ -4376,8 +4458,12 @@
    "visual": "Sangameswara Temple Alampur",
    "shots": [
     {
-     "search": "Sangameswara Temple Alampur",
-     "motion": "zoom_out"
+     "search": "7th century Sangameshwara Temple Alampur 66",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 131
