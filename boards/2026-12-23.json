@@ -756,11 +756,12 @@
    "reveal": true,
    "shots": [
     {
-     "search": "Wreckage of Titan submersible aft section",
+     "search": "File:Wreckage of Titan submersible aft section.png",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "pick": 1
     }
    ]
   },
@@ -773,11 +774,12 @@
    "visual": "real archive picture: Manganese-nodule",
    "shots": [
     {
-     "search": "Manganese-nodule",
+     "search": "File:Manganese-nodule-05 hg.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "pan_left",
+     "pick": 1
     },
     {
      "still": {
@@ -956,12 +958,13 @@
      "motion": "pan_right"
     },
     {
-     "search": "Sperm whale underwater",
+     "search": "File:Mother and baby sperm whale.jpg",
      "sources": [
       "wikimedia"
      ],
      "motion": "zoom_out",
-     "cue": "వేల్స్"
+     "cue": "వేల్స్",
+     "pick": 1
     }
    ]
   },
@@ -1017,11 +1020,12 @@
    "visual": "real archive picture: Humpback anglerfish",
    "shots": [
     {
-     "search": "Humpback anglerfish",
+     "search": "File:Hal - Melanocetus johnsonii - 4.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "pick": 1
     },
     {
      "footage": "jellyfish",
@@ -1164,19 +1168,21 @@
    "visual": "real archive picture: Alvin submersible",
    "shots": [
     {
-     "search": "Alvin submersible",
+     "search": "File:Expl1874 - Flickr - NOAA Photo Library.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "pick": 1
     },
     {
-     "search": "Embarquement du Nautile",
+     "search": "File:Embarquement du Nautile sur le Pourquoi Pas ? (Ifremer 01010-112195 - 58965).jpg",
      "sources": [
       "wikimedia"
      ],
      "motion": "pan_left",
-     "cue": "దేశాలే"
+     "cue": "దేశాలే",
+     "pick": 1
     }
    ],
    "callout": "97%",
@@ -1306,11 +1312,12 @@
    "visual": "real archive picture: Titan submersible on the ocean floor",
    "shots": [
     {
-     "search": "Titan submersible on the ocean floor",
+     "search": "File:Titan submersible on the ocean floor.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "pick": 1
     }
    ]
   },
@@ -1379,11 +1386,12 @@
    "visual": "real archive picture: Titanic wreck bow",
    "shots": [
     {
-     "search": "Titanic wreck bow",
+     "search": "File:Titanic wreck bow.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "pick": 1
     }
    ]
   },
@@ -1493,11 +1501,12 @@
    "visual": "real archive picture: Coast Guard marine safety engineers survey aft titanium endcap Titan",
    "shots": [
     {
-     "search": "Coast Guard marine safety engineers survey aft titanium endcap Titan",
+     "search": "File:U.S. Coast Guard marine safety engineers conduct a survey of the aft titanium endcap from Titan - 231001-G-G0000-1001.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "pick": 1
     }
    ]
   },
@@ -1757,12 +1766,13 @@
      "motion": "zoom_out"
     },
     {
-     "search": "Bathyscaphe Trieste",
+     "search": "File:Bathyscaphe Trieste.jpg",
      "sources": [
       "wikimedia"
      ],
      "motion": "pan_left",
-     "cue": "ఆకారం"
+     "cue": "ఆకారం",
+     "pick": 1
     }
    ]
   },
@@ -1800,11 +1810,12 @@
    "visual": "real archive picture: Bathyscaphe Trieste",
    "shots": [
     {
-     "search": "Bathyscaphe Trieste",
+     "search": "File:Bathyscaphe Trieste sphere.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "pick": 1
     },
     {
      "still": {
@@ -1882,11 +1893,12 @@
    "reveal": true,
    "shots": [
     {
-     "search": "LVM3 M4 Chandrayaan-3",
+     "search": "File:Chandrayaan-3, LVM3 M4 lifting off from SDSC SHAR.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "pick": 1
     },
     {
      "footage": "rocket launch",
@@ -2529,19 +2541,21 @@
    "visual": "real archive picture: Embarquement du Nautile",
    "shots": [
     {
-     "search": "Embarquement du Nautile",
+     "search": "File:Embarquement du Nautile sur le Pourquoi Pas ? (Ifremer 01010-112195 - 58956).jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "pick": 1
     },
     {
-     "search": "L'hélice du Nautile",
+     "search": "File:Embarquement du Nautile à bord du Pourquoi pas ? (Ifremer 01010-112198 - 58966).jpg",
      "sources": [
       "wikimedia"
      ],
      "motion": "pan_right",
-     "cue": "వారం"
+     "cue": "వారం",
+     "pick": 1
     }
    ],
    "seed_beat": 66
@@ -2555,11 +2569,12 @@
    "visual": "real archive picture: Embarquement du Nautile à bord du Pourquoi pas",
    "shots": [
     {
-     "search": "Embarquement du Nautile à bord du Pourquoi pas",
+     "search": "File:Embarquement du Nautile à bord du Pourquoi pas ? (Ifremer 01010-112198 - 58973).jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "pick": 1
     }
    ],
    "seed_beat": 67
@@ -2726,12 +2741,13 @@
      "motion": "pan_left"
     },
     {
-     "search": "Johnson-Sea-Link submersible",
+     "search": "File:Johnson-Sea-Link submersible.jpg",
      "sources": [
       "wikimedia"
      ],
      "motion": "zoom_in",
-     "cue": "రాళ్ళు"
+     "cue": "రాళ్ళు",
+     "pick": 1
     }
    ],
    "seed_beat": 72
@@ -2825,11 +2841,12 @@
    "visual": "real archive picture: Manganese-nodule",
    "shots": [
     {
-     "search": "Manganese-nodule",
+     "search": "File:Manganese-nodule-09 hg.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "pick": 1
     }
    ],
    "seed_beat": 76
@@ -2870,11 +2887,12 @@
    "visual": "real archive picture: Manganese-nodule",
    "shots": [
     {
-     "search": "Manganese-nodule",
+     "search": "File:Manganese-nodule-06 hg.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "pick": 1
     }
    ],
    "seed_beat": 78
@@ -2888,11 +2906,12 @@
    "visual": "real archive picture: Manganese-nodule",
    "shots": [
     {
-     "search": "Manganese-nodule",
+     "search": "File:Manganese-nodule-07 hg.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "pan_left",
+     "pick": 1
     },
     {
      "still": {
@@ -2957,11 +2976,12 @@
    "visual": "real archive picture: Manganese-nodule",
    "shots": [
     {
-     "search": "Manganese-nodule",
+     "search": "File:Manganese-nodule-03 hg.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "pick": 1
     }
    ],
    "seed_beat": 81
@@ -3015,11 +3035,12 @@
      "motion": "zoom_out"
     },
     {
-     "search": "Manganese-nodule",
+     "search": "File:Manganese-nodule-04 hg.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "pan_left",
+     "pick": 1
     }
    ],
    "seed_beat": 83
@@ -3159,11 +3180,12 @@
    "visual": "real archive picture: Indian research vessel ship",
    "shots": [
     {
-     "search": "Indian research vessel ship",
+     "search": "File:Indian research vessel Samudra Manthan at Port Blair.JPG",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "pick": 1
     }
    ],
    "callout": "1987",
@@ -3257,19 +3279,21 @@
    "visual": "real archive picture: Matsya Avatar ca 1870",
    "shots": [
     {
-     "search": "Matsya Avatar ca 1870",
+     "search": "File:Matsya Avatar, ca 1870.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "pick": 1
     },
     {
-     "search": "Varaha avatar sculpture",
+     "search": "File:Sculpture of Varaha Avatar @ Udaygiri Caves.JPG",
      "sources": [
       "wikimedia"
      ],
      "motion": "pan_right",
-     "cue": "వరాహ"
+     "cue": "వరాహ",
+     "pick": 1
     }
    ],
    "seed_beat": 92
@@ -3314,12 +3338,13 @@
      "motion": "zoom_out"
     },
     {
-     "search": "Dumbo octopus deep sea",
+     "search": "File:Dumbo-hires (cropped).jpg",
      "sources": [
       "wikimedia"
      ],
      "motion": "pan_left",
-     "cue": "జీవుల"
+     "cue": "జీవుల",
+     "pick": 1
     }
    ],
    "seed_beat": 94
@@ -3333,11 +3358,12 @@
    "visual": "real archive picture: Alvin DSV-2 and Atlantis II 2",
    "shots": [
     {
-     "search": "Alvin DSV-2 and Atlantis II 2",
+     "search": "File:Alvin (DSV-2) and Atlantis II(2).jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "pick": 1
     }
    ],
    "seed_beat": 95
@@ -3352,11 +3378,12 @@
    "reveal": true,
    "shots": [
     {
-     "search": "Expl1373 NOAA Photo Library black smoker",
+     "search": "File:Expl1373 - Flickr - NOAA Photo Library.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "pick": 1
     },
     {
      "footage": "hydrothermal vent",
@@ -3407,11 +3434,12 @@
    "visual": "real archive picture: MARUM Schwarzer Raucher",
    "shots": [
     {
-     "search": "MARUM Schwarzer Raucher",
+     "search": "File:MARUM Schwarzer Raucher.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "pick": 1
     }
    ],
    "seed_beat": 98
@@ -3494,11 +3522,12 @@
    "visual": "real archive picture: USN 1044871 Bathyscaphe Trieste",
    "shots": [
     {
-     "search": "USN 1044871 Bathyscaphe Trieste",
+     "search": "File:Bathyscaphe Trieste Piccard-Walsh.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "pick": 1
     },
     {
      "still": {
@@ -3528,11 +3557,12 @@
    "visual": "real archive picture: USN 1044872 Bathyscaphe Trieste",
    "shots": [
     {
-     "search": "USN 1044872 Bathyscaphe Trieste",
+     "search": "File:Bathyscaphe Trieste hoisted.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "pick": 1
     }
    ],
    "seed_beat": 103
