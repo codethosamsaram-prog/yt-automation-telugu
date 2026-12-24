@@ -1,0 +1,179 @@
+{
+ "board": "kailasa",
+ "topic": "Kailasa temple, Ellora Cave 16: a whole temple carved top-down from one rock",
+ "at": "20261224-1550",
+ "run": "51606861509",
+ "commit": "208435149fa8043b341d20e050eb973042e97827",
+ "score": 74.0,
+ "metrics": {
+  "T1": {
+   "pass": true,
+   "failed": []
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 687
+  },
+  "T3": {
+   "pass": false,
+   "median_shot_s": 2.37,
+   "long_share": 0.021
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 8.5,
+   "first_chapter_s": 37.0
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 8,
+   "planned": 130
+  },
+  "T13": {
+   "pass": false,
+   "real_videos": 0,
+   "target": 10
+  },
+  "T7": {
+   "pass": false,
+   "real_share": 0.29
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 23,
+   "longest_gap_beats": 10
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.207,
+   "back_to_back": 0
+  },
+  "T10": {
+   "pass": false,
+   "chapters": 7,
+   "longest_s": 189
+  },
+  "T11": {
+   "pass": true,
+   "polish": 8.5,
+   "bad_frames": 1
+  },
+  "T12": {
+   "pass": false,
+   "score": 4.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 86: Slight AI-hallucinated distortion on the left-most pillar base text/carvings and floating artifacts.",
+   "evidence": {
+    "frame": 9,
+    "beat": 86
+   },
+   "next_step": "Regenerate image with stricter negative prompt against artifacts and soft stone details.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T3",
+   "severity": "high",
+   "gap": "median shot 2.4 s, 2% of shots over 5.5 s",
+   "evidence": {
+    "longest(shot_s, beat)": [
+     [
+      6.5,
+      28
+     ],
+     [
+      6.5,
+      5
+     ],
+     [
+      6.2,
+      57
+     ],
+     [
+      6.0,
+      113
+     ],
+     [
+      5.7,
+      6
+     ]
+    ]
+   },
+   "next_step": "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
+   "where": "CLAUDE.md shots rule, ytauto/writer.py, ytauto/motion_engine.py"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 4.0/10: Overcrowded visual hierarchy with alien, UFO, temple, and photo inserts.; Telugu text is too small and visually drowned out by excessive English text blocks.; Poor readability and high clutter when viewed at 160px size.",
+   "evidence": [
+    "Overcrowded visual hierarchy with alien, UFO, temple, and photo inserts.",
+    "Telugu text is too small and visually drowned out by excessive English text blocks.",
+    "Poor readability and high clutter when viewed at 160px size."
+   ],
+   "next_step": "Remove photo cutouts and minor text. Keep one central focal subject with prominent, high-contrast Telugu text.",
+   "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T7",
+   "severity": "medium",
+   "gap": "real photos 29% of shots (target 30-55%)",
+   "evidence": {
+    "pass": false,
+    "real_share": 0.29
+   },
+   "next_step": "writer: pick more/fewer archive shots",
+   "where": "CLAUDE.md, research/build_*_board.py"
+  },
+  {
+   "target": "T10",
+   "severity": "medium",
+   "gap": "7 chapters, longest 3.2 min",
+   "evidence": {
+    "pass": false,
+    "chapters": 7,
+    "longest_s": 189
+   },
+   "next_step": "writer: 5-7 chapters, each under 3 min, each opening on a mini-question",
+   "where": "CLAUDE.md"
+  },
+  {
+   "target": "T13",
+   "severity": "medium",
+   "gap": "only 0 real video clips (target 10+)",
+   "evidence": {
+    "pass": false,
+    "real_videos": 0,
+    "target": 10
+   },
+   "next_step": "writer: 6-12 footage shots; check footage-check workflow / Commons + Pixabay",
+   "where": "ytauto/enhance.py footage_shots, ytauto/footage.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 21% of story beats, 0 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.207,
+    "back_to_back": 0
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "Regenerate image with stricter negative prompt against artifacts and soft stone details.",
+  "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
+  "Remove photo cutouts and minor text. Keep one central focal subject with prominent, high-contrast Telugu text."
+ ]
+}

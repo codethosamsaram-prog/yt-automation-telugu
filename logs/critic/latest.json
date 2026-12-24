@@ -1,10 +1,10 @@
 {
  "board": "kailasa",
  "topic": "Kailasa temple, Ellora Cave 16: a whole temple carved top-down from one rock",
- "at": "20261224-1400",
- "run": "51585305846",
- "commit": "d96c24916e7b29f952ae02b01b82e5b53857df03",
- "score": 59.0,
+ "at": "20261224-1550",
+ "run": "51606861509",
+ "commit": "208435149fa8043b341d20e050eb973042e97827",
+ "score": 74.0,
  "metrics": {
   "T1": {
    "pass": true,
@@ -35,8 +35,8 @@
    "planned": 130
   },
   "T13": {
-   "pass": true,
-   "real_videos": 10,
+   "pass": false,
+   "real_videos": 0,
    "target": 10
   },
   "T7": {
@@ -59,9 +59,9 @@
    "longest_s": 189
   },
   "T11": {
-   "pass": false,
-   "polish": 8.0,
-   "bad_frames": 2
+   "pass": true,
+   "polish": 8.5,
+   "bad_frames": 1
   },
   "T12": {
    "pass": false,
@@ -72,23 +72,12 @@
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 67: Unrelated drone shot of a coastal sandbar instead of an architectural or historical subject related to the narration about royal elephants.",
+   "gap": "beat 86: Slight AI-hallucinated distortion on the left-most pillar base text/carvings and floating artifacts.",
    "evidence": {
-    "frame": 7,
-    "beat": 67
+    "frame": 9,
+    "beat": 86
    },
-   "next_step": "Replace the video clip/image prompt with an authentic historical sculpture or stone carving of royal elephants at Ellora.",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "beat 124: Unrelated drone shot of a coastal road/sandbar used again instead of copper plates or historical artifacts.",
-   "evidence": {
-    "frame": 13,
-    "beat": 124
-   },
-   "next_step": "Replace with a close-up historical graphic or authentic photo of ancient copper plate inscriptions.",
+   "next_step": "Regenerate image with stricter negative prompt against artifacts and soft stone details.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
@@ -125,13 +114,13 @@
   {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 4.0/10: Too much text clutter (4 different text blocks plus photo captions); Telugu text ('ALIENS కట్టారా?') is awkwardly mixed with English and too small to read at 160px; Cluttered composition with too many elements competing for attention (alien, UFO, multiple inset photos)",
+   "gap": "thumbnail 4.0/10: Overcrowded visual hierarchy with alien, UFO, temple, and photo inserts.; Telugu text is too small and visually drowned out by excessive English text blocks.; Poor readability and high clutter when viewed at 160px size.",
    "evidence": [
-    "Too much text clutter (4 different text blocks plus photo captions)",
-    "Telugu text ('ALIENS కట్టారా?') is awkwardly mixed with English and too small to read at 160px",
-    "Cluttered composition with too many elements competing for attention (alien, UFO, multiple inset photos)"
+    "Overcrowded visual hierarchy with alien, UFO, temple, and photo inserts.",
+    "Telugu text is too small and visually drowned out by excessive English text blocks.",
+    "Poor readability and high clutter when viewed at 160px size."
    ],
-   "next_step": "Remove the inset photos and English text. Use a bold, 2-line native Telugu hook like 'ఈ గుడిని మనుషులే చెక్కారా?' in high contrast yellow/white on the left, and keep only one strong eerie element (like the alien or UFO) over the Kailasa temple background.",
+   "next_step": "Remove photo cutouts and minor text. Keep one central focal subject with prominent, high-contrast Telugu text.",
    "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
   },
   {
@@ -158,6 +147,18 @@
    "where": "CLAUDE.md"
   },
   {
+   "target": "T13",
+   "severity": "medium",
+   "gap": "only 0 real video clips (target 10+)",
+   "evidence": {
+    "pass": false,
+    "real_videos": 0,
+    "target": 10
+   },
+   "next_step": "writer: 6-12 footage shots; check footage-check workflow / Commons + Pixabay",
+   "where": "ytauto/enhance.py footage_shots, ytauto/footage.py"
+  },
+  {
    "target": "T9",
    "severity": "low",
    "gap": "labels on 21% of story beats, 0 back-to-back",
@@ -171,8 +172,8 @@
   }
  ],
  "next_steps": [
-  "Replace the video clip/image prompt with an authentic historical sculpture or stone carving of royal elephants at Ellora.",
-  "Replace with a close-up historical graphic or authentic photo of ancient copper plate inscriptions.",
-  "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes"
+  "Regenerate image with stricter negative prompt against artifacts and soft stone details.",
+  "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
+  "Remove photo cutouts and minor text. Keep one central focal subject with prominent, high-contrast Telugu text."
  ]
 }
