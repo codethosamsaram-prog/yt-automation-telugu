@@ -78,13 +78,6 @@
    "pct": 0,
    "ready": false
   },
-  "boards/2026-12-19.json": {
-   "board_id": "2026-12-19",
-   "done": 5,
-   "total": 5,
-   "pct": 100,
-   "ready": true
-  },
   "boards/2026-12-23.json": {
    "board_id": "matsya6000",
    "done": 7,
