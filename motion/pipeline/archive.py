@@ -49,7 +49,13 @@ def _get(url: str, **kw) -> requests.Response:
     timeout = kw.pop("timeout", 40)
     headers = {**UA, **kw.pop("headers", {})}
     for attempt in range(4):
-        r = requests.get(url, timeout=timeout, headers=headers, **kw)
+        try:
+            r = requests.get(url, timeout=timeout, headers=headers, **kw)
+        except requests.ConnectionError:      # one dropped connection made a named photo "unavailable" (2026-12-24)
+            if attempt == 3:
+                raise
+            time.sleep(1.5 * (attempt + 1))
+            continue
         if r.status_code != 429:
             r.raise_for_status()
             return r
@@ -258,7 +264,7 @@ def _fits(w: int, h: int) -> bool:
 
 
 def _frame(im: Image.Image, c: dict) -> Image.Image | None:
-    """An exact photo that is upright or square, made wide: a close-up cut ("#12"), or the whole photo over a blurred,
+    """An exact photo that is upright, square or small, made wide: a close-up cut ("#12"), or the whole photo over a blurred,
     darkened copy of itself. The Veiled Rebecca is only on Commons as upright photos (2026-12-24). None = too small."""
     im = im.convert("RGB")
     w, h = im.size
@@ -268,14 +274,16 @@ def _frame(im: Image.Image, c: dict) -> Image.Image | None:
             return None
         top = min(round(h * c["crop"] / 100), h - ch)
         return im.crop((0, top, w, top + ch))
-    if w / h >= 1.05:
+    if _fits(w, h):
         return im
+    if w / h > 2.4:
+        return None
     from PIL import ImageEnhance, ImageFilter
     bw, bh = 1920, 1080
-    ch = round(w * 9 / 16)
-    back = im.crop((0, (h - ch) // 2, w, (h - ch) // 2 + ch)).resize((bw // 8, bh // 8), Image.LANCZOS)
+    cw, ch = min(w, round(h * 16 / 9)), min(h, round(w * 9 / 16))
+    back = im.crop(((w - cw) // 2, (h - ch) // 2, (w + cw) // 2, (h + ch) // 2)).resize((bw // 8, bh // 8), Image.LANCZOS)
     back = ImageEnhance.Brightness(back.filter(ImageFilter.GaussianBlur(7))).enhance(0.45).resize((bw, bh), Image.BICUBIC)
-    fh = 1000                                        # a margin, so the slow push-in never cuts the head off
+    fh = min(1000, round(h * 1.5), round(1700 * h / w))   # a margin, so the slow push-in never cuts the head off; small ones enlarged 1.5x at most
     front = im.resize((round(w * fh / h), fh), Image.LANCZOS)
     back.paste(front, ((bw - front.width) // 2, (bh - fh) // 2))
     return back
@@ -284,9 +292,10 @@ def _frame(im: Image.Image, c: dict) -> Image.Image | None:
 def _usable(c: dict) -> bool:
     """Big enough for 1080p in the shape it will be shown in."""
     w, h = c["w"], c["h"]
-    if not c.get("exact") or (c.get("crop") is None and w / max(1, h) >= 1.05):
+    if not c.get("exact"):
         return _fits(w, h)
-    return w >= MIN_W if c.get("crop") is not None else h >= 1000 and w >= 500
+    # chosen by name after looking at it, so a small old painting is allowed (shown framed, never blown up)
+    return w >= MIN_W if c.get("crop") is not None else _fits(w, h) or (h >= 440 and w >= 400 and w / h <= 2.4)
 
 
 def _rel(p: Path) -> str:

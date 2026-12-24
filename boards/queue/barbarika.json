@@ -626,8 +626,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Mahabharata miniature painting council",
-     "motion": "pan_left"
+     "search": "File:Painting. Epic. A Hindu ruler enthroned, from the Razmnáma? On paper..jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -653,10 +657,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Krishna miniature painting Met Museum",
-     "motion": "zoom_out"
     }
    ]
   },
@@ -668,10 +668,6 @@
    "visual_type": "ai_image",
    "visual": "Khatu Shyam temple Rajasthan",
    "shots": [
-    {
-     "search": "Khatu Shyam temple Rajasthan",
-     "motion": "zoom_in"
-    },
     {
      "still": {
       "subject": "a temple shrine glowing with oil lamps and marigold garlands around a dark sacred head-shaped idol, pilgrims' flags in saffron",
@@ -686,6 +682,14 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Khatu Shyam Ji - panoramio.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -734,8 +738,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Kurukshetra Jyotisar",
-     "motion": "pan_left"
+     "search": "File:Barbarika head on tree.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -763,7 +771,11 @@
      "motion": "pan_left"
     },
     {
-     "search": "Kurukshetra sunset",
+     "search": "File:Beauty of spirituality 02.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ]
@@ -777,7 +789,11 @@
    "visual": "Khatu Shyam mela pilgrims",
    "shots": [
     {
-     "search": "Khatu Shyam mela pilgrims",
+     "search": "File:Nishans Rally from Jaipur.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -808,8 +824,12 @@
      "label_te": "మూడు బాణాలు"
     },
     {
-     "search": "Shiva painting Metropolitan Museum",
-     "motion": "pan_left"
+     "search": "File:Reengus Temple Art2.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -837,7 +857,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Agni sculpture museum",
+     "search": "File:Reengus Temple Art1.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -851,8 +875,12 @@
    "visual": "Krishna Arjuna chariot painting",
    "shots": [
     {
-     "search": "Krishna Arjuna chariot painting",
-     "motion": "zoom_in"
+     "search": "File:Marble chariot.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -880,8 +908,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Krishna painting Cleveland Museum",
-     "motion": "pan_left"
+     "search": "File:Reengus Temple Art6.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -909,8 +941,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Khatu Shyam temple",
-     "motion": "pan_left"
+     "search": "File:Khatushyamji Pad Yatra from Kota.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1010,12 +1046,20 @@
    "visual": "Khatu Shyam temple",
    "shots": [
     {
-     "search": "Khatu Shyam temple",
-     "motion": "zoom_in"
+     "search": "File:Khatushyam Ji Temple.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     },
     {
-     "search": "Khatu Shyam mela crowd",
-     "motion": "pan_right"
+     "search": "File:Khatushyam.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1044,10 +1088,6 @@
      "motion": "zoom_in",
      "label": "NOT EVEN NAMED!",
      "label_te": "పేరే లేదు!"
-    },
-    {
-     "search": "Vyasa painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1059,10 +1099,6 @@
    "visual_type": "ai_image",
    "visual": "Mahabharata manuscript illustration Pandava army",
    "shots": [
-    {
-     "search": "Mahabharata manuscript illustration Pandava army",
-     "motion": "zoom_in"
-    },
     {
      "still": {
       "subject": "@ghatotkacha towering over chariots in the Pandava camp",
@@ -1076,6 +1112,14 @@
       "details": "banners, elephants, warriors looking up at him",
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:The Pandava and Kaurava armies face each other.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1126,8 +1170,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Mahabharata battle painting",
-     "motion": "pan_left"
+     "search": "File:A battle scene from Razmnama.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1140,8 +1188,12 @@
    "visual": "Skanda Purana manuscript",
    "shots": [
     {
-     "search": "Skanda Purana manuscript",
-     "motion": "zoom_in"
+     "search": "File:Skanda Purana, Ganesha Katha, Sanskrit, Devanagari.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1167,10 +1219,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "palm leaf manuscript",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1210,7 +1258,11 @@
    "visual": "Sanskrit manuscript library India",
    "shots": [
     {
-     "search": "Sanskrit manuscript library India",
+     "search": "File:Guru Gita, Skanda Purana, Sanskrit, Oriya script.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ]
@@ -1289,8 +1341,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Ghatotkacha wayang puppet",
-     "motion": "zoom_out"
+     "search": "File:Fight with Ghatotkacha, Scene From the Story of Babhruvahana, Folio from a Mahabharata ((War of the) Great Bharatas) LACMA M.82.234.4.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1316,10 +1372,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Kamakhya temple Guwahati",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1402,10 +1454,6 @@
      },
      "motion": "zoom_in",
      "label": "1000 FLOORS"
-    },
-    {
-     "search": "Indian palace miniature painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1528,10 +1576,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Indian princess miniature painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1618,10 +1662,6 @@
       "sound": "roars, a metallic clang, a deep whoosh"
      },
      "clip_from": "still"
-    },
-    {
-     "search": "Indian demon painting museum",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1812,10 +1852,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Indian wedding miniature painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1841,10 +1877,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "sunrise forest India",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1972,7 +2004,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Dwarkadhish temple Dwarka",
+     "search": "File:Bhima arriving at the castle of Dvaraka to invite Krishna to.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]
@@ -2057,8 +2093,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Dwarka Gujarat coast",
-     "motion": "pan_left"
+     "search": "File:Krishna Has the Doors of Dwarka Shut on the Hungry Bhima.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2096,10 +2136,6 @@
    "visual": "Krishna miniature painting",
    "shots": [
     {
-     "search": "Krishna miniature painting",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "a divine blue-skinned figure in yellow silk on a throne, raising one hand in blessing",
       "moment": "the advice",
@@ -2125,8 +2161,12 @@
    "visual": "Durga painting Cleveland Museum of Art",
    "shots": [
     {
-     "search": "Durga painting Cleveland Museum of Art",
-     "motion": "zoom_in"
+     "search": "File:Aihole si05-1471.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2195,12 +2235,20 @@
    "visual": "Gulf of Khambhat",
    "shots": [
     {
-     "search": "Gulf of Khambhat",
+     "search": "File:Mahi river merging into the Sea.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     },
     {
-     "search": "Mahi river estuary",
-     "motion": "pan_left"
+     "search": "File:Gulf of Khambhat (MODIS).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2254,8 +2302,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "goddess shrine Gujarat",
-     "motion": "pan_left"
+     "search": "File:Stambheshwar Mahadev Temple at Kamboi Gujarat India.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "callout": "3 ఏళ్ళు",
@@ -2345,10 +2397,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "yajna fire ritual",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2717,10 +2765,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Gujarat coast temple",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 74
@@ -2747,10 +2791,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "stepwell kund Gujarat",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 75
@@ -2878,10 +2918,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Bhima wrestling sculpture",
-     "motion": "pan_right"
     }
    ],
    "seed_beat": 80
@@ -3071,10 +3107,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Gulf of Khambhat waves",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 87
@@ -3164,12 +3196,20 @@
    "visual": "Shiva linga ancient temple Gujarat",
    "shots": [
     {
-     "search": "Shiva linga ancient temple Gujarat",
-     "motion": "zoom_in"
+     "search": "File:Stambheshwar Mahadev Linga during low tide at Kambaoi Gujarat India.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     },
     {
-     "search": "Shiva lingam stone sculpture museum",
-     "motion": "zoom_out"
+     "search": "File:Stambheshwar during high tide at Kamboi Gujarat India.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 91
@@ -3281,8 +3321,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Duryodhana painting",
-     "motion": "pan_left"
+     "search": "File:Duryodhana with his brothers 1598 from Razmnama.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 94
@@ -3359,8 +3403,12 @@
    "visual": "Mahabharata manuscript illustration",
    "shots": [
     {
-     "search": "Mahabharata manuscript illustration",
-     "motion": "zoom_in"
+     "search": "File:Krshna mediating between pandavas and duryodhana.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 97
@@ -3464,8 +3512,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Arjuna painting",
-     "motion": "zoom_out"
+     "search": "File:Arjun hits the target.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 101
@@ -3520,8 +3572,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Mahabharata painting court",
-     "motion": "pan_left"
+     "search": "File:3-krishna-at-kaurava-court.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 103
@@ -3717,8 +3773,12 @@
      "hero": true
     },
     {
-     "search": "Kurukshetra battle painting",
-     "motion": "pan_left"
+     "search": "File:Arjuna and Bhimen preparing for battle, from Razmnameh.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 110
@@ -3952,10 +4012,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Krishna painting Met Museum",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 118
@@ -4008,10 +4064,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Devi goddess painting museum",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 120
@@ -4038,10 +4090,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Vishnu painting museum",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 121
@@ -4120,7 +4168,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Brahma sculpture museum",
+     "search": "File:Brahma and Indra, illustrated folio from Razmnama (Persian translation of Mahabharata). 1598 A.D.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ],
@@ -4178,10 +4230,6 @@
      "motion": "zoom_in",
      "label": "HIM!",
      "label_te": "అతనే!"
-    },
-    {
-     "search": "Yaksha sculpture museum",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 126
@@ -4234,10 +4282,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Vishnu sculpture Metropolitan Museum",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 128
@@ -4325,7 +4369,11 @@
      "clip_from": "still"
     },
     {
-     "search": "Kurukshetra Jyotisar",
+     "search": "File:Reengus Temple Art7.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ],
@@ -4355,8 +4403,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Kurukshetra war painting",
-     "motion": "pan_left"
+     "search": "File:Duel between Duryodhan and Bhima. Illustrated folio from Razmnama (Persian translation of Mahabharata). 1598 A.D.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "callout": "18 రోజులు",
@@ -4437,6 +4489,14 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Reengus Temple Art8.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 135
@@ -4513,10 +4573,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Shiva sculpture Cleveland Museum of Art",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 138
@@ -4568,12 +4624,20 @@
    "visual": "Harihara sculpture museum",
    "shots": [
     {
-     "search": "Harihara sculpture museum",
-     "motion": "zoom_in"
+     "search": "File:578 CE Harihara panel Badami Cave 3.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     },
     {
-     "search": "Harihara stone sculpture",
-     "motion": "pan_right"
+     "search": "File:Halebid si0970.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 140
@@ -4623,10 +4687,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Pandavas painting",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 142
@@ -4787,8 +4847,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Khatu Shyam temple",
-     "motion": "pan_left"
+     "search": "File:Reengus Temple Art3.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 146
@@ -4828,8 +4892,12 @@
    "visual": "Khatu Shyam temple night",
    "shots": [
     {
-     "search": "Khatu Shyam temple night",
-     "motion": "zoom_in"
+     "search": "File:Khatushyamji Rath1.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 148

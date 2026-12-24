@@ -616,8 +616,12 @@
      "label_te": "ద్రోణుడి కొడుకు"
     },
     {
-     "search": "Ashwatthama sculpture",
-     "motion": "pan_left"
+     "search": "File:Bhima and aswathama, razmnama. 1598 mughal.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -666,10 +670,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "pan_left"
-    },
-    {
-     "search": "Krishna painting Metropolitan Museum",
-     "motion": "zoom_out"
     }
    ]
   },
@@ -743,10 +743,6 @@
      "motion": "zoom_in",
      "label": "ONE NUMBER",
      "label_te": "ఒక్క సంఖ్య"
-    },
-    {
-     "search": "palm leaf manuscript Sanskrit",
-     "motion": "pan_left"
     }
    ]
   },
@@ -759,8 +755,12 @@
    "visual": "Kurukshetra Jyotisar",
    "shots": [
     {
-     "search": "Kurukshetra Jyotisar",
-     "motion": "zoom_out"
+     "search": "File:Geeta upadesh sthali, Jyotisar, Kurukshetra.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -788,8 +788,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Mahabharata painting museum",
-     "motion": "pan_left"
+     "search": "File:Sauti recites the slokas of the Mahabharata.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -817,10 +821,6 @@
      "motion": "zoom_in",
      "label": "MILK?",
      "label_te": "పాలు?"
-    },
-    {
-     "search": "Indian village hut",
-     "motion": "pan_left"
     }
    ]
   },
@@ -847,10 +847,6 @@
      },
      "motion": "zoom_in",
      "label": "DRONA & KRIPI"
-    },
-    {
-     "search": "Indian ashram hut painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -879,10 +875,6 @@
      "motion": "zoom_in",
      "label": "THE NEIGH",
      "label_te": "గుర్రం అరుపు"
-    },
-    {
-     "search": "Indian miniature painting horse",
-     "motion": "pan_left"
     }
    ]
   },
@@ -909,10 +901,6 @@
      },
      "motion": "zoom_in",
      "cue": "ఉచ్చైశ్రవం"
-    },
-    {
-     "search": "Uchchaihshravas horse painting",
-     "motion": "zoom_out"
     }
    ]
   },
@@ -938,10 +926,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_out"
-    },
-    {
-     "search": "Indian village dawn",
-     "motion": "pan_left"
     }
    ]
   },
@@ -990,10 +974,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_out"
-    },
-    {
-     "search": "Indian clay pots",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1020,10 +1000,6 @@
      },
      "motion": "zoom_in",
      "cue": "పిల్లలు"
-    },
-    {
-     "search": "Indian village painting cows",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1049,10 +1025,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Indian cow calf village",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1111,10 +1083,6 @@
      },
      "motion": "zoom_in",
      "cue": "బియ్యప్పిండి"
-    },
-    {
-     "search": "rice flour",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1151,10 +1119,6 @@
       "sound": "children's laughter, bare feet on dust, a crow"
      },
      "clip_from": "still"
-    },
-    {
-     "search": "Indian village children",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1180,10 +1144,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Indian village well painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1232,10 +1192,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Drona painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1265,8 +1221,12 @@
      "label_te": "దివ్యాస్త్రాలు"
     },
     {
-     "search": "Drona Arjuna archery painting",
-     "motion": "zoom_out"
+     "search": "File:Arjun hits the target.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1293,10 +1253,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Kurukshetra Jyotisar",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1337,6 +1293,14 @@
      "footage": "dust storm",
      "search": "Kurukshetra battle painting",
      "motion": "pan_left"
+    },
+    {
+     "search": "File:A battle scene from Razmnama.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1421,8 +1385,12 @@
      "cue": "ప్లాన్"
     },
     {
-     "search": "Krishna Arjuna chariot painting",
-     "motion": "pan_left"
+     "search": "File:Marble chariot.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1473,10 +1441,6 @@
    "visual": "war elephant painting museum",
    "shots": [
     {
-     "search": "war elephant painting museum",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "@drona as an old warrior turning his head sharply on his chariot as a word reaches him",
       "moment": "the word reaches the father",
@@ -1516,10 +1480,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Mahabharata painting Met Museum",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1547,10 +1507,6 @@
      "motion": "zoom_in",
      "label": "NEVER LIES",
      "label_te": "అబద్ధం చెప్పడు"
-    },
-    {
-     "search": "Yudhishthira painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1628,10 +1584,6 @@
      "motion": "zoom_in",
      "label": "4 FINGERS",
      "label_te": "నాలుగు వేళ్ళు"
-    },
-    {
-     "search": "Konark chariot wheel",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1694,8 +1646,12 @@
      "motion": "zoom_out"
     },
     {
-     "search": "Mahabharata manuscript illustration",
-     "motion": "pan_left"
+     "search": "File:Death of Drona.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1721,10 +1677,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Mahabharata battle painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1774,10 +1726,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Mahabharata painting British Museum",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1803,10 +1751,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Mahabharata warrior painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1861,7 +1805,11 @@
      "label_te": "నారాయణాస్త్రం"
     },
     {
-     "search": "Mahabharata battle painting museum",
+     "search": "File:'Asvatthama Fires the Narayana Weapon (Cosmic Fire) at the Pandavas', Folio from a Razmnama, ca. 1616-17, The Metropolitan Museum of Art 1.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ]
@@ -1889,10 +1837,6 @@
      },
      "motion": "zoom_in",
      "cue": "ఆయుధాలు"
-    },
-    {
-     "search": "Mahabharata army painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -1941,10 +1885,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Bhima painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2022,8 +1962,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Duryodhana Bhima painting",
-     "motion": "pan_left"
+     "search": "File:Duel between Duryodhan and Bhima. Illustrated folio from Razmnama (Persian translation of Mahabharata). 1598 A.D.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2106,10 +2050,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "kalash water pot",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2189,10 +2129,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "banyan tree night",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2220,10 +2156,6 @@
      "motion": "zoom_in",
      "label": "1000s OF CROWS",
      "label_te": "వేల కాకులు"
-    },
-    {
-     "search": "crows tree India",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2287,10 +2219,6 @@
      },
      "motion": "zoom_in",
      "cue": "గోళ్ళు"
-    },
-    {
-     "search": "owl painting museum",
-     "motion": "zoom_out"
     }
    ]
   },
@@ -2316,10 +2244,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "owl Indian painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2369,10 +2293,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "night forest India",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2398,10 +2318,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Kripacharya",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2429,10 +2345,6 @@
      "motion": "zoom_in",
      "label": "NOT DHARMA",
      "label_te": "ధర్మం కాదు"
-    },
-    {
-     "search": "Mahabharata painting court",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2481,10 +2393,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Mahabharata chariot painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2510,10 +2418,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Mahabharata painting night",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2607,10 +2511,6 @@
    "visual": "Shiva Nataraja Chola bronze",
    "shots": [
     {
-     "search": "Shiva Nataraja Chola bronze",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "an ancient fire altar blazing at a camp gate at night, a warrior kneeling before it with folded hands",
       "moment": "seeking Mahadeva's help",
@@ -2625,6 +2525,14 @@
      },
      "motion": "zoom_in",
      "cue": "మహాదేవుడి"
+    },
+    {
+     "search": "File:Ashwashtama attack on shiva.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2650,10 +2558,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "army camp tents painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2679,10 +2583,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Indian tent miniature painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2708,10 +2608,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "oil lamp",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2813,10 +2709,6 @@
      "motion": "zoom_in",
      "label": "5 SONS",
      "label_te": "ఐదుగురు కొడుకులు"
-    },
-    {
-     "search": "Draupadi painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2842,10 +2734,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "ancient fort gate India",
-     "motion": "pan_left"
     }
    ]
   },
@@ -2912,10 +2800,6 @@
      },
      "motion": "zoom_in",
      "cue": "యముడిలా"
-    },
-    {
-     "search": "Yama painting museum",
-     "motion": "pan_left"
     }
    ]
   },
@@ -3004,10 +2888,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_out"
-    },
-    {
-     "search": "Duryodhana painting",
-     "motion": "pan_left"
     }
    ]
   },
@@ -3036,10 +2916,6 @@
      "motion": "zoom_in",
      "label": "A BLADE OF GRASS",
      "label_te": "గడ్డిపరక"
-    },
-    {
-     "search": "kusha grass",
-     "motion": "pan_left"
     }
    ]
   },
@@ -3149,10 +3025,6 @@
      },
      "motion": "zoom_in",
      "cue": "మణి"
-    },
-    {
-     "search": "Draupadi painting museum",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 86
@@ -3303,8 +3175,12 @@
      "label_te": "ఆగు!"
     },
     {
-     "search": "Ganga river bank",
-     "motion": "pan_left"
+     "search": "File:Bhima and aswathama, razmnama. 1598 mughal.jpg#40",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 90
@@ -3332,10 +3208,6 @@
      },
      "motion": "zoom_in",
      "cue": "గడ్డిపరక"
-    },
-    {
-     "search": "darbha grass",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 91
@@ -3401,10 +3273,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_out"
-    },
-    {
-     "search": "Ganga sunrise",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 93
@@ -3431,10 +3299,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Krishna Arjuna painting",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 94
@@ -3463,10 +3327,6 @@
      "motion": "zoom_in",
      "label": "A BLESSING",
      "label_te": "మంచి జరగాలి"
-    },
-    {
-     "search": "Arjuna painting museum",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 95
@@ -3504,10 +3364,6 @@
       "sound": "two roars meeting, thunder, wind"
      },
      "clip_from": "still"
-    },
-    {
-     "search": "Mahabharata painting Brahmastra",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 96
@@ -3535,10 +3391,6 @@
      },
      "motion": "zoom_in",
      "cue": "వ్యాసుడు"
-    },
-    {
-     "search": "Narada painting",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 97
@@ -3624,10 +3476,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_out"
-    },
-    {
-     "search": "Arjuna bow painting",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 100
@@ -3654,10 +3502,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Mahabharata painting",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 101
@@ -3707,10 +3551,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Vyasa painting",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 103
@@ -3739,10 +3579,6 @@
      "motion": "zoom_in",
      "label": "THE GEM",
      "label_te": "మణి"
-    },
-    {
-     "search": "gemstone",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 104
@@ -3769,10 +3605,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "gold coins",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 105
@@ -3832,10 +3664,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Mahabharata painting fire",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 107
@@ -3863,10 +3691,6 @@
      },
      "motion": "zoom_in",
      "cue": "ఉత్తర"
-    },
-    {
-     "search": "Indian princess miniature painting",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 108
@@ -3893,10 +3717,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Krishna painting Cleveland Museum",
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 109
@@ -3926,7 +3746,11 @@
      "label": "PARIKSHIT"
     },
     {
-     "search": "Parikshit painting",
+     "search": "File:Parikshit birth by Artist fazl.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ],
@@ -3958,8 +3782,12 @@
      "label_te": "అరవై ఏళ్ళు"
     },
     {
-     "search": "Indian king court miniature painting",
-     "motion": "pan_left"
+     "search": "File:King Parikshit Hunting.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 111
@@ -4012,10 +3840,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Krishna painting",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 113
@@ -4071,10 +3895,6 @@
      "motion": "zoom_in",
      "label": "ALONE",
      "label_te": "ఒంటరి"
-    },
-    {
-     "search": "Indian village night",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 115
@@ -4101,10 +3921,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "dark forest",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 116
@@ -4164,10 +3980,6 @@
      "motion": "zoom_in",
      "label": "100 GENERATIONS",
      "label_te": "వంద తరాలు"
-    },
-    {
-     "search": "diya lamps",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 118
@@ -4217,10 +4029,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Vyasa Ganesha painting",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 120
@@ -4310,10 +4118,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Bhima painting",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 123
@@ -4340,10 +4144,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Draupadi painting",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 124
@@ -4394,10 +4194,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_out"
-    },
-    {
-     "search": "owl India",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 126
@@ -4425,10 +4221,6 @@
      },
      "motion": "zoom_in",
      "label": "3000"
-    },
-    {
-     "search": "palm leaf manuscript",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 127
@@ -4458,10 +4250,6 @@
      "motion": "zoom_in",
      "label": "NOT FOREVER",
      "label_te": "ఎప్పటికీ కాదు"
-    },
-    {
-     "search": "hourglass",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 128
@@ -4488,10 +4276,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "old book",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 129
@@ -4618,10 +4402,6 @@
    "visual": "Asirgarh fort",
    "shots": [
     {
-     "search": "Asirgarh fort",
-     "motion": "zoom_in"
-    },
-    {
      "still": {
       "subject": "a small old stone Shiva temple inside massive fort walls at golden hour, a lingam with white flowers seen through the door",
       "moment": "the temple of the legend",
@@ -4636,6 +4416,14 @@
      },
      "motion": "zoom_in",
      "cue": "శివాలయానికి"
+    },
+    {
+     "search": "File:Asirgarh fort -Asirgarh-Burhanpur (Madhya Pradesh, India).JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 133
@@ -4662,10 +4450,6 @@
       "avoid": "any actor's face, film costumes copied from a film, logos, English text"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "desert ruins India",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 134
@@ -4693,10 +4477,6 @@
      },
      "motion": "zoom_in",
      "cue": "ప్రూఫ్"
-    },
-    {
-     "search": "Shiva lingam flowers",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 135
@@ -4723,10 +4503,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Ganga river dawn",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 136
@@ -4753,10 +4529,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "sky clouds sunset",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 137
@@ -4786,10 +4558,6 @@
      "motion": "zoom_in",
      "label": "CONTROL",
      "label_te": "కోపం ఆపుకో"
-    },
-    {
-     "search": "bow arrow",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 138
@@ -4849,8 +4617,12 @@
      "motion": "zoom_out"
     },
     {
-     "search": "Asirgarh fort",
-     "motion": "pan_left"
+     "search": "File:Asirgarh fort -Asirgarh-Burhanpur-(Madhya Pradesh, India).JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 140
@@ -4877,10 +4649,6 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_out"
-    },
-    {
-     "search": "sunrise hills India",
-     "motion": "pan_left"
     }
    ],
    "seed_beat": 141
