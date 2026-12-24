@@ -203,6 +203,12 @@ DATE_START = re.compile(r"^[^.!?]*(?:శతాబ్దం|జనవరి|ఫ�
                         r"ఎయిటీన్|నైంటీన్|ట్వంటీ|ట్వెంటీ|రెండు వేల|వందల)(?=[\s,.])[^.!?]*[.]")
 
 
+# How many people stayed instead of swiping, by the Short's first words (9 Shorts, ~1,000+ showings each, 2026-12-24):
+# 63% "ISRO called. Called again. No answer came." / 61% "This rock is light. It floats on lava like cream." against
+# 53% "OK, but they had to test on moon soil..." / 50% "Now see the real magic in these wheels..."
+SHORT_OPENING = "the first sentence is 8 words or fewer and something HAPPENS in it; names, dates and places come after"
+
+
 class ShortSpec(BaseModel):
     from_beat: int = Field(alias="from", ge=0)
     to_beat: int = Field(alias="to", ge=0)
@@ -358,7 +364,8 @@ class Storyboard(BaseModel):
         "4 Shorts cut from the finished video (owner 2026-12-16: Shorts-first growth, one goes public per day): "
         "{from, to (beat indexes, inclusive), title}. 35-50 s each, a self-contained mini-story that opens on its own "
         "hook and ends on a cliffhanger the full video pays off. Its FIRST line must make sense to a stranger: a named "
-        "person, a question or something happening, never 'this/that/then/the other two'. Missing ones are auto-cut around reveal beats."))
+        "person, a question or something happening, never 'this/that/then/the other two'. The first sentence is 8 words or "
+        "fewer and something HAPPENS in it ('ISRO called. Called again. No answer.' kept the most viewers). Missing ones are auto-cut around reveal beats."))
     comment: str = Field("", max_length=500, description=(
         "Optional: ONE Telugu question the channel posts under the video when it goes public (owner 2026-12-16), "
         "about this video's open mystery, so viewers answer in the comments."))
@@ -518,6 +525,8 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
         if VAGUE_START.match(first.strip()):
             board["warnings"].append(f"shorts[{k}] opens on a line a stranger can't follow: \"{first[:60]}\"; start it a few "
                                      "beats earlier or later, on a named person, a question or something happening")
+        if len(re.split(r"[.!?]", first)[0].split()) > 8:      # stayed-to-watch, 2026-12-24: SHORT_OPENING below
+            board["warnings"].append(f"shorts[{k}] starts slowly: \"{first[:60]}\"; {SHORT_OPENING}")
     if len(board.get("shorts") or []) < 4:
         board["warnings"].append(f"{len(board.get('shorts') or [])} shorts: write 4 (the rest are auto-cut around reveals)")
     return board

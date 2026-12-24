@@ -1839,8 +1839,8 @@
    ]
   },
   {
-   "narration": "అమరావతి దిబ్బ కింద ఏదో నిధి ఉండే ఉంటుందని, రాజా అనుకున్నాడు. వార్త ఆయన దాకా వెళ్ళింది.",
-   "narration_roman": "Amaraavathi dhibba kindha edho nidhi unde untundhani, Raajaa anukunnaadu. Vaartha aayana dhaakaa vellindhi.",
+   "narration": "దిబ్బ కింద నిధి ఉంది! అమరావతి వార్త విని, రాజా అలాగే అనుకున్నాడు.",
+   "narration_roman": "Dhibba kindha nidhi undhi! Amaraavathi vaartha vini, Raajaa alaage anukunnaadu.",
    "chapter": 2,
    "search": "Amaravati stupa",
    "visual_type": "ai_image",
@@ -3646,8 +3646,8 @@
    "seed_beat": 100
   },
   {
-   "narration": "ఒక బార్బర్ పెరట్లో పడి ఉన్న రాయి, మన అమరావతి శిల్పమే! ఆ కథ ఇదే.",
-   "narration_roman": "Oka barber peratlo padi unna raayi, mana Amaraavathi shilpame! Aa katha idhe.",
+   "narration": "బార్బర్ పెరట్లో మన అమరావతి శిల్పం! లండన్‌లో అలా పడి ఉంది. ఆ కథ ఇదే.",
+   "narration_roman": "Barber peratlo mana Amaraavathi shilpam! Londonlo alaa padi undhi. Aa katha idhe.",
    "chapter": 5,
    "search": "Victorian barber shop",
    "visual_type": "ai_image",
