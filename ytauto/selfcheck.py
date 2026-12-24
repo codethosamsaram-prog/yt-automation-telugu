@@ -121,6 +121,12 @@ def main() -> int:
           {"id": "c", "public": False, "short": False, "seconds": 700, "age_h": 1}, {"id": "d", "public": True, "short": False, "seconds": 700, "age_h": 50}]
     if [v["id"] for v in podcast.missing(pv, set())] != ["d", "a"] or podcast.missing(pv, {"a", "d"}) or not podcast.COVER.exists():
         bad.append("podcast.missing picks the wrong videos or the cover is missing")
+    from ytauto import promote   # the comment under a Short: one only, links only a public full video (2026-12-24)
+    sv = [{"id": "S" * 11, "short": True, "public": True, "age_h": 500, "title": "x | y", "snippet": {"description": "https://youtu.be/" + "F" * 11}},
+          {"id": "F" * 11, "short": False, "public": True, "title": "కథ | Story", "snippet": {}}]
+    if (promote.full_video(sv[0], sv) or {}).get("id") != "F" * 11 or promote.full_video(sv[0], [sv[0], {**sv[1], "public": False}]) \
+            or "F" * 11 not in promote.short_comment("q?", sv[1]) or promote.short_comment("q?", None) != "q?":
+        bad.append("promote: the full-video comment under Shorts is broken")
     if "98765 43210" in once or "x@y.in" in once or "https://a.in/9876543210" not in once:
         bad.append("promote.scrub: the owner's anonymity check is broken")
     import hashlib

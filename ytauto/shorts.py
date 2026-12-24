@@ -79,6 +79,10 @@ def ranges(board: dict, props: dict) -> list[dict]:
 END_TEXT = r"పూర్తి కథ ఛానెల్‌లో...\N{\fs78\c&H00E5FF&}ఇలాంటి కథల కోసం SUBSCRIBE చేయండి"
 
 
+# owner 2026-12-24: "please watch full" at the top of every Short; small, above the hook, gone when the end card starts
+TOP_TEXT = "పూర్తి వీడియో తప్పకుండా చూడండి"
+
+
 def end_text(full: str = "") -> str:
     """The ending card names the full video (2026-12-24: Shorts got ~1,200 views each, the full videos 28-200, and the
     card only said "full story on the channel"). No title = the old card."""
@@ -133,12 +137,14 @@ WrapStyle: 0
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Hook,Ramabhadra,142,&H0000E5FF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,9,4,8,60,60,250,1
+Style: Top,Ramabhadra,68,&H00FFFFFF,&H000000FF,&H002020C8,&H002020C8,0,0,0,0,100,100,0,0,3,14,0,8,60,60,140,1
 Style: End,Ramabhadra,104,&H00FFFFFF,&H000000FF,&H00000000,&HAA000000,0,0,0,0,100,100,0,0,3,18,0,2,70,70,330,1
 Style: Cap,Ramabhadra,136,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,8,4,2,60,60,390,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.00,0:10:00.00,Hook,,0,0,0,,{hook}
+Dialogue: 0,0:00:00.00,{_t(max(0.0, dur - 3.0))},Top,,0,0,0,,{TOP_TEXT}
 Dialogue: 0,{_t(max(0.0, dur - 3.0))},{_t(dur)},End,,0,0,0,,{{\\fad(250,0)}}{end_text(full)}
 """ + "\n".join(caps or []) + "\n", encoding="utf-8")
 

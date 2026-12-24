@@ -137,8 +137,26 @@ def short_question(title: str, boards: list[dict]) -> str:
     return json.loads(f.read_text(encoding="utf-8")).get(hook, "") if f.exists() else ""
 
 
-def ask_under_shorts(yt, vids: list[dict], dry: bool = False) -> int:
-    """One question from the channel under each of OUR new public Shorts (2026-12-24: 1,400 views, 0 comments). Never twice."""
+def full_video(short: dict, vids: list[dict]) -> dict | None:
+    """The PUBLIC full video a Short was cut from (its link is in the Short's description)."""
+    ids = re.findall(r"(?:youtu\.be/|watch\?v=)([\w-]{11})", short["snippet"].get("description", ""))
+    return next((v for i in ids for v in vids if v["id"] == i and v["public"] and not v["short"]), None)
+
+
+def short_comment(q: str, full: dict | None) -> str:
+    """The question, then the full video (owner 2026-12-24). YouTube makes links under Shorts untappable, so the comment
+    also gives the video's name and the way that does work: a tap on the channel name."""
+    link = (f"▶ పూర్తి వీడియో తప్పకుండా చూడండి: {full['title'].split('|')[0].strip()}\n"
+            f"ఛానెల్ పేరు నొక్కితే Videos లో కనిపిస్తుంది 👆\nhttps://youtu.be/{full['id']}") if full else ""
+    return "\n\n".join(x for x in (q, link) if x)
+
+
+LINKS_A_RUN = 5   # older Shorts get their link a few per hour: each comment costs 50 of the day's 10,000 API units
+
+
+def ask_under_shorts(yt, vids: list[dict], dry: bool = False) -> list[str]:
+    """ONE comment from the channel under each of OUR public Shorts: a question (2026-12-24: 1,400 views, 0 comments) and
+    the full video. If our question is already there, the link is added to it, never a second comment."""
     boards = []
     for f in sorted((settings.ROOT / "boards").glob("20*.json"), reverse=True):
         try:
@@ -148,24 +166,39 @@ def ask_under_shorts(yt, vids: list[dict], dry: bool = False) -> int:
         if b.get("beats"):
             boards.append(b)
     n, me = 0, None
+    linked = json.loads(OUT.read_text(encoding="utf-8")).get("linked", []) if OUT.exists() else []
     for v in vids:
-        if not (v["short"] and v["public"] and v["age_h"] <= 72) or not (q := short_question(v["title"], boards)):
+        if not (v["short"] and v["public"]) or v["id"] in linked or n >= LINKS_A_RUN:
+            continue
+        full = full_video(v, vids)
+        q = short_question(v["title"], boards) if v["age_h"] <= 72 or full else ""
+        if not (text := short_comment(q, full)):
             continue
         if dry:
-            print(f"[promote] {v['id']} would be asked: {q}")
+            print(f"[promote] {v['id']} would get:\n{text}\n")
             continue
         try:
             me = me or yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
             have = yt.commentThreads().list(part="snippet", videoId=v["id"], maxResults=100).execute()["items"]
-            if any(c["snippet"]["topLevelComment"]["snippet"].get("authorChannelId", {}).get("value") == me for c in have):
-                continue
-            yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": v["id"], "topLevelComment": {
-                "snippet": {"textOriginal": q}}}}).execute()
-            n += 1
+            mine = [c["snippet"]["topLevelComment"] for c in have
+                    if c["snippet"]["topLevelComment"]["snippet"].get("authorChannelId", {}).get("value") == me]
+            has_link = bool(full) and any(full["id"] in c["snippet"].get("textOriginal", "") for c in mine)
+            # only OUR question is ever edited, never something the owner typed as the channel
+            words = lambda c: c["snippet"].get("textOriginal", "").strip()  # noqa: E731
+            ours = next((c for c in mine if words(c) and (words(c) == q or words(c).endswith("👇"))), None)   # 👇 = our own style
+            if ours and full and not has_link:
+                yt.comments().update(part="snippet", body={"id": ours["id"], "snippet": {"textOriginal": short_comment(words(ours), full)}}).execute()
+                n += 1
+            elif not mine or (full and not has_link):
+                yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": v["id"], "topLevelComment": {
+                    "snippet": {"textOriginal": text if not mine else short_comment("", full)}}}}).execute()
+                n += 1
+            if full:
+                linked.append(v["id"])
         except Exception as exc:  # noqa: BLE001 - a bonus, never stops the rest
-            print(f"[promote] {v['id']} question not posted: {str(exc)[:160]}")
-    print(f"[promote] {n} questions posted under Shorts")
-    return n
+            print(f"[promote] {v['id']} comment not posted: {str(exc)[:160]}")
+    print(f"[promote] {n} comments posted or given their full-video link under Shorts")
+    return linked
 
 
 def daily(dry: bool = False) -> int:
@@ -190,10 +223,10 @@ def daily(dry: bool = False) -> int:
             yt.videos().update(part="snippet", body={"id": v["id"], "snippet": {**body, "description": desc, "tags": v["tags"]}}).execute()
         except Exception as exc:  # noqa: BLE001 - one video never stops the rest
             print(f"[promote] {v['id']} not updated: {str(exc)[:200]}")
-    ask_under_shorts(yt, vids, dry)
+    linked = ask_under_shorts(yt, vids, dry)
     row = lambda v: {k: v[k] for k in ("id", "title", "views", "age_h")}  # noqa: E731
     data = {"at": datetime.now(settings.TZ).isoformat(timespec="minutes"), "subscribers": int(stats.get("subscriberCount", 0)),
-            "winners": [row(v) for v in winners(vids)],
+            "winners": [row(v) for v in winners(vids)], "linked": linked,   # Shorts whose comment names the full video
             "public_shorts": [v["id"] for v in vids if v["public"] and v["short"]],   # all of them (Facebook poster)
             "shorts": [row(v) for v in sorted(vids, key=lambda v: -v["views"]) if v["public"] and v["short"]][:40],
             "videos": [row(v) for v in sorted(vids, key=lambda v: -v["views"]) if v["public"] and not v["short"]][:40],
