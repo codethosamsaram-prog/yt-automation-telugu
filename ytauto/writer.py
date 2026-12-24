@@ -787,7 +787,7 @@ if __name__ == "__main__":
     if not b.get("thumbnail_design"):   # owner 2026-12-22; only here, so re-rendering an old board still works
         print("INVALID: thumbnail_design is missing (CLAUDE.md rule 7: the owner-approved thumbnail)")
         sys.exit(1)
-    if hit := re.search(r"nizam|నిజాం", json.dumps(b, ensure_ascii=False), re.I):   # owner 2026-12-21: nowhere, not even in passing
+    if hit := re.search(r"n[ai]{1,2}za+m|నిజాం|నిజాము|నైజాం", json.dumps(b, ensure_ascii=False), re.I):   # owner 2026-12-21: nowhere, not even in passing
         print(f"INVALID: '{hit[0]}' is in the script. The owner's rule: no Nizam anywhere (see CLAUDE.md)")
         sys.exit(1)
     if not mins and not any(x.get("cta") for x in b["beats"]):   # owner 2026-12-23: in every video
