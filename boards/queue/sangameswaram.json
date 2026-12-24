@@ -2215,8 +2215,8 @@
    ]
   },
   {
-   "narration": "మామూలు విషయం కాదు. ఆ రోజుల్లోనే ఈ ఊరికి, రోమ్‌తో ట్రేడ్ లింక్ ఉంది.",
-   "narration_roman": "Maamoolu vishayam kaadhu. Aa rojullone ee ooriki, Rome tho trade link undhi.",
+   "narration": "ఆ రోజుల్లోనే ఈ ఊరికి, రోమ్‌తో ట్రేడ్ లింక్ ఉంది. ఆ లాకెట్ ఎవరి మెడలో ఉండేదో?",
+   "narration_roman": "Aa rojullone ee ooriki, Rome tho trade link undhi. Aa locket evari medalo undedho?",
    "chapter": 2,
    "search": "Krishna river Andhra Pradesh",
    "visual_type": "ai_image",
@@ -2399,8 +2399,8 @@
    "cta": true
   },
   {
-   "narration": "వినడానికి సింపుల్‌గా ఉంది. కానీ ఇది పన్నెండు వందల ఏళ్ళకు పైగా పాత గుడి.",
-   "narration_roman": "Vinadaaniki simple gaa undhi. Kaani idhi pannendu vandhala ellaku paigaa paatha gudi.",
+   "narration": "పన్నెండు వందల ఏళ్ళ పాత గుడిని, రాయి రాయిగా విప్పాలి! చెప్పడం సింపుల్, చేయడమే కష్టం.",
+   "narration_roman": "Pannendu vandhala ella paatha gudini, raayi raayigaa vippaali! Cheppadam simple, cheyadame kashtam.",
    "chapter": 3,
    "search": "Sangameswara Temple Alampur",
    "visual_type": "ai_image",
@@ -2708,8 +2708,8 @@
    "seed_beat": 69
   },
   {
-   "narration": "నైంటీన్ ఎయిటీ, ఎయిటీ వన్ నాటికి... ప్రాకారంతో సహా గుడి మొత్తం విప్పేశారు.",
-   "narration_roman": "Nineteen eighty, eighty one naatiki... praakaaramtho sahaa gudi mottham vippeshaaru.",
+   "narration": "నైంటీన్ ఎయిటీ, ఎయిటీ వన్ నాటికి... గుడి మొత్తం విప్పేశారు. మరి మళ్ళీ నిలబెట్టగలరా?",
+   "narration_roman": "Nineteen eighty, eighty one naatiki... gudi mottham vippesaaru. Mari malli nilabettagalaraa?",
    "chapter": 3,
    "search": "Sangameswara Temple Alampur",
    "visual_type": "ai_image",
@@ -4606,7 +4606,7 @@
  "shorts": [
   {
    "from": 49,
-   "to": 58,
+   "to": 57,
    "title": "గుడి కింద రోమన్ బంగారం! | Roman Gold Under a Telugu Temple"
   },
   {
@@ -4615,9 +4615,10 @@
    "title": "వేప చెక్క శివలింగం?! | Sangameswaram Neem Linga Telugu"
   },
   {
-   "from": 87,
-   "to": 92,
-   "title": "ఒకే పేజీలో రెండు డేట్లు?! | Alampur Temple Date Mystery Telugu"
+   "from": 63,
+   "to": 72,
+   "title": "గుడిని రాయి రాయిగా విప్పేశారు! | Temple Moved Stone by Stone Telugu",
+   "comment": "మీ ఊరి గుడి నీళ్ళలో మునిగిపోతుంటే, మీరైతే తరలిస్తారా? లేక అక్కడే ఉంచేస్తారా?"
   },
   {
    "from": 113,

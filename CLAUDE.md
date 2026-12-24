@@ -162,6 +162,10 @@ categories get a lower `queue_order` than the others.
 - **Every Short's FIRST line must make sense to a stranger** (47% swiped ours away, YouTube Studio 2026-12-23): start `from`
   on a named person, a question or something happening, never on "this/that/he/then/now back to..." or a bare date ("Seventh century."); the writer warns. Keep it under 110 words.
   A Short cannot use beats 0-3 (the channel logo sits there).
+- **One quest, one question per Short** (YouTube Studio, 2026-12-24, share of the Short watched): "the man who found Vikram"
+  94%, "will Vikram answer NASA" 76%, "where does Moon soil come from" 73%, all three still growing after a day; explanations
+  and Shorts that change subject 51-66% and flat (sundial, sand, magma ocean). Length did not decide it (26 s: 58%, 50 s: 76%).
+  Small sample: 8 Shorts. A Short that starts on a map/document shows the next picture first (`shorts._tease`, automatic).
 - **The owner is anonymous:** no name, phone number, private e-mail, face, voice, city or personal account in scripts,
   descriptions, comments, logs or commit messages. Only the channel name and telugufiles07@gmail.com are public.
 - Never: view bots, sub-for-sub, comments or links on other channels.

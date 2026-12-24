@@ -365,7 +365,9 @@ class Storyboard(BaseModel):
         "{from, to (beat indexes, inclusive), title}. 35-50 s each, a self-contained mini-story that opens on its own "
         "hook and ends on a cliffhanger the full video pays off. Its FIRST line must make sense to a stranger: a named "
         "person, a question or something happening, never 'this/that/then/the other two'. The first sentence is 8 words or "
-        "fewer and something HAPPENS in it ('ISRO called. Called again. No answer.' kept the most viewers). Missing ones are auto-cut around reveal beats."))
+        "fewer and something HAPPENS in it ('ISRO called. Called again. No answer.' kept the most viewers). "
+        "ONE quest and ONE question from first line to last (will it answer? who found it?): never an explanation, a list of "
+        "dates, or a last line about another subject. Missing ones are auto-cut around reveal beats."))
     comment: str = Field("", max_length=500, description=(
         "Optional: ONE Telugu question the channel posts under the video when it goes public (owner 2026-12-16), "
         "about this video's open mystery, so viewers answer in the comments."))
