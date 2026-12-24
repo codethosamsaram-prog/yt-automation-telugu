@@ -173,7 +173,7 @@ RELATED = [(r"temple|shrine|mandir|gudi|god|deity|puja|pooja", "india temple"), 
            (r"stone|rock|carving|sculpture|statue", "stone carving india"),
            # 2026-12-20 "add more real videos" (Pexels gone): atmosphere b-roll that Commons/Pixabay have plenty of and
            # that sits under almost any line of its kind (documentaries use it between story beats)
-           (r"night|dark|star|moon|mystery|secret|curse|ghost", "night sky stars"), (r"waterfall|falls", "waterfall"),
+           (r"night|star|moon|mystery|secret|curse|ghost", "night sky stars"), (r"waterfall|falls", "waterfall"),
            (r"wave|tide|ocean|storm|sea", "ocean waves"), (r"cloud|sky|weather|wind|heaven", "clouds timelapse"),
            (r"fog|mist|haze|unknown|vanish|disappear", "fog forest"),
            (r"book|manuscript|scripture|palm leaf|inscription|record|text|history|story", "old book"),

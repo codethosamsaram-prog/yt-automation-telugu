@@ -357,7 +357,8 @@ def footage_shots(board: dict[str, Any], log=None, dry: bool = False, probe=None
             continue
         sh = beats[i]["shots"][k]
         qs = [q for q in footage.related_queries(re.sub(r"(?i)^file:|\.\w{3,4}$", "", sh["search"]), hint(beats[i])) if q not in PLACE_KINDS]
-        q = next((q for q in qs[:4] if ok(q)), None)
+        # one theme at most twice: 5 of Kailasa's 10 were "night sky stars" (2026-12-24)
+        q = next((q for q in qs[:4] if (q == sh["search"] or sum(q == a for _, a in added) < 2) and ok(q)), None)
         if not q:
             continue
         if not dry:

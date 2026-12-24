@@ -79,12 +79,16 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
             try:
                 # a related fallback is never another building (2026-12-20 footage-check: Commons 'too busy' for
                 # Konark -> 'india temple' -> a Bodhgaya temple clip on a Konark line); nature/daily life only
-                real = footage.fetch(sh["footage"], sh.get("footage_pick"), FOOTAGE_USED,
-                                     hint=f"{b.get('visual', '')} {sh.get('search', '')}",
-                                     exclude=enhance_place_kinds())
-                if real and not footage.fits(real["file"], str(board.get("topic", "")), b.get("narration", ""),
-                                             str((b["shots"][0].get("still") or {}).get("subject", "")),
-                                             bool(real.get("related") or sh.get("footage_related"))):
+                # up to 3 different clips (a tried one is in FOOTAGE_USED): Kailasa 2026-12-24 gave up after one each
+                # and had no real clip at all
+                for n in range(3):
+                    real = footage.fetch(sh["footage"], sh.get("footage_pick") if n == 0 else None, FOOTAGE_USED,
+                                         hint=f"{b.get('visual', '')} {sh.get('search', '')}",
+                                         exclude=enhance_place_kinds())
+                    if not real or footage.fits(real["file"], str(board.get("topic", "")), b.get("narration", ""),
+                                                str((b["shots"][0].get("still") or {}).get("subject", "")),
+                                                bool(real.get("related") or sh.get("footage_related"))):
+                        break
                     real = None
             except Exception as exc:  # noqa: BLE001 - footage must never break a render
                 real, errors = None, errors + [f"footage: {type(exc).__name__} {str(exc)[:80]}"]
