@@ -488,6 +488,10 @@ def wrong_place(c: dict, query: str) -> bool:
     """The search names a place, and this photo's title names only a different one."""
     asked = {p for p in PLACES if re.search(rf"\b{p}u?\b", query.lower())}
     title = c["title"].lower()
+    # Ellora's Kailasa temple is cave 16; its ceiling search gave the Jain cave 32 (2026-12-24)
+    caves = {int(n) for n in re.findall(r"\bcave[\s_]*(?:no\.?|number)?[\s_]*(\d+)", title)}
+    if re.search(r"\bkailas\w* temple\b", query.lower()) and "ellora" in query.lower() and caves and 16 not in caves:
+        return True
     named = {p for p in PLACES if re.search(rf"\b{p}u?\b", title)}
     return bool(asked and named and not asked & named
                 and not any(p in c.get("desc", "").lower() for p in asked))
