@@ -32,7 +32,7 @@
     "from": "old b",
     "to": "b",
     "at": "2026-12-24T10:26+00:00",
-    "why": "old rejected style was live (CTR 1.9% on 1.4K): clean skull design"
+    "why": "old rejected style was live (CTR 1.9% on 1.4K): clean skull design; 2026-12-24T12:51+00:00 same design, question on two bigger lines"
    }
   ]
  },
@@ -69,7 +69,7 @@
     "from": "a",
     "to": "b",
     "at": "2026-12-24T10:35+00:00",
-    "why": "CTR 1.3% on 696 impressions: clean, with the real question",
+    "why": "CTR 1.3% on 696 impressions: clean, with the real question; 2026-12-24T12:52+00:00 same design, question on two bigger lines",
     "ctr": 1.3
    }
   ]
