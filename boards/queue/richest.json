@@ -199,7 +199,8 @@
    "status": "fact",
    "sources": [
     "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Augustus/Res_Gestae/3*.html",
-    "http://classics.mit.edu/Augustus/deeds.html"
+    "http://classics.mit.edu/Augustus/deeds.html",
+    "https://archive.org/download/paterculus-and-deeds-of-augustus-1924-loeb/Paterculus_and_Deeds_of_Augustus_1924_Loeb_djvu.txt"
    ],
    "quote": "I contributed one hundred and seventy million sesterces out of my own patrimony to the military treasury (Res Gestae 17, LacusCurtius)"
   },
@@ -570,7 +571,8 @@
    "status": "fact",
    "sources": [
     "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Augustus/Res_Gestae/1*.html",
-    "http://classics.mit.edu/Augustus/deeds.html"
+    "http://classics.mit.edu/Augustus/deeds.html",
+    "https://archive.org/download/paterculus-and-deeds-of-augustus-1924-loeb/Paterculus_and_Deeds_of_Augustus_1924_Loeb_djvu.txt"
    ],
    "quote": "as engraved upon two bronze columns which have been set up in Rome.",
    "beats": [
@@ -582,7 +584,8 @@
    "status": "fact",
    "sources": [
     "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Augustus/Res_Gestae/4*.html",
-    "http://classics.mit.edu/Augustus/deeds.html"
+    "http://classics.mit.edu/Augustus/deeds.html",
+    "https://archive.org/download/paterculus-and-deeds-of-augustus-1924-loeb/Paterculus_and_Deeds_of_Augustus_1924_Loeb_djvu.txt"
    ],
    "quote": "Four times I aided the public treasury with my own money, paying out in this manner to those in charge of the treasury one hundred and fifty million sesterces. / I rebuilt in the city eighty-two temples of the gods",
    "beats": [
