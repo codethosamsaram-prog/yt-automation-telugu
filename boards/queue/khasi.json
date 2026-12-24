@@ -715,7 +715,11 @@
      "motion": "pan_left"
     },
     {
-     "search": "Living root bridge Meghalaya",
+     "search": "File:A Bride build by Nature.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -769,8 +773,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Khasi village Meghalaya",
-     "motion": "zoom_in"
+     "search": "File:Female Khasi dancing in Shad Suk Mynsiem.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -826,8 +834,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Khasi house Meghalaya",
-     "motion": "zoom_in"
+     "search": "File:Khasi Married Couple.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -971,8 +983,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Meghalaya root bridge mist",
-     "motion": "zoom_in"
+     "search": "File:Living root bridges of Nongriat village in East Khasi Hills district, Meghalaya JEG7417.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1000,7 +1016,11 @@
      "motion": "pan_right"
     },
     {
-     "search": "Cherrapunji monsoon clouds",
+     "search": "File:Cherrapunjee.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1030,8 +1050,12 @@
      "label": "MEGHALAYA"
     },
     {
-     "search": "Meghalaya clouds hills",
-     "motion": "zoom_in"
+     "search": "File:Meghalaya Abode of the Clouds India Nature in Laitmawsiang Landscape.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1059,8 +1083,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Sohra Meghalaya village",
-     "motion": "zoom_in"
+     "search": "File:Cherrapunji Waterfalls Over the clouds.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1089,8 +1117,12 @@
      "label": "CHERRAPUNJI"
     },
     {
-     "search": "Cherrapunji town",
-     "motion": "zoom_in"
+     "search": "File:Megaliths cherra.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1115,6 +1147,14 @@
       "details": "a hand-written ledger under a dripping wooden shelter, an inkwell",
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:Churra Station and the Jheels from Khasia mountains (32384230013).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1143,6 +1183,14 @@
      },
      "motion": "zoom_in",
      "label": "26 METRES"
+    },
+    {
+     "search": "File:Duwan Sing Syiem View Point Dympep Cherrapunjee 1046.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1246,8 +1294,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Nohkalikai Falls Cherrapunji",
-     "motion": "zoom_in"
+     "search": "File:Nohakali.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1275,8 +1327,12 @@
      "motion": "pan_left"
     },
     {
-     "search": "Seven Sisters Falls Meghalaya",
-     "motion": "zoom_in"
+     "search": "File:Nohkalikai Falls - Meghalya.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1311,6 +1367,14 @@
       "sound": "rain, a rising roar of water, knocking stones"
      },
      "clip_from": "still"
+    },
+    {
+     "search": "File:Living root bridge of Mawllinnong, East Khasi Hills.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1363,8 +1427,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Meghalaya plateau Bangladesh plains view",
-     "motion": "zoom_in"
+     "search": "File:Cherrapunji - Koh Ramah Monolith.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1446,10 +1514,6 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Ficus elastica aerial roots",
-     "motion": "zoom_in"
     }
    ]
   },
@@ -1478,6 +1542,14 @@
      "motion": "zoom_in",
      "label": "LIVING BRIDGE",
      "label_te": "బతికున్న వంతెన"
+    },
+    {
+     "search": "File:Living root bridge, Maghalaya, India1.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1505,8 +1577,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "rubber tree roots river Meghalaya",
-     "motion": "zoom_in"
+     "search": "File:Living root bridges of Nongriat village in East Khasi Hills district, Meghalaya JEG7407.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1535,7 +1611,11 @@
      "label": "FICUS ELASTICA"
     },
     {
-     "search": "Ficus elastica tree",
+     "search": "File:Ficus elastica.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1564,8 +1644,12 @@
      "motion": "pan_right"
     },
     {
-     "search": "aerial roots Ficus",
-     "motion": "zoom_in"
+     "search": "File:Indian Rubber Tree - ഇന്ത്യൻ റബ്ബർ മരം 03.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1591,6 +1675,14 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Ficus Elastica's Aerial Roots (5293879407).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1661,10 +1753,6 @@
       "details": "muddy hands, a small sapling with three leaves, river stones",
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
-     "motion": "zoom_in"
-    },
-    {
-     "search": "Ficus elastica sapling",
      "motion": "zoom_in"
     }
    ]
@@ -1741,6 +1829,14 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "pan_left"
+    },
+    {
+     "search": "File:Aab0.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1793,7 +1889,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Meghalaya root bridge",
+     "search": "File:Living Root Bridge in Mawlynnong.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1932,8 +2032,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "inosculation roots",
-     "motion": "zoom_in"
+     "search": "File:Living root bridge, Maghalaya, India3.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2011,8 +2115,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "living root bridge Nongriat",
-     "motion": "zoom_in"
+     "search": "File:Living root bridges of Nongriat village in East Khasi Hills district, Meghalaya JEG7329.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2038,6 +2146,14 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "pan_right"
+    },
+    {
+     "search": "File:Long Root bridge, Front view, Cherrapunji, Meghalaya, India.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2090,7 +2206,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Khasi villagers root bridge",
+     "search": "File:Root bridge, Burma village.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2227,8 +2347,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Khasi root bridge",
-     "motion": "zoom_in"
+     "search": "File:10 Shnongpdei 1.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2256,6 +2380,14 @@
      "motion": "zoom_in",
      "label": "STRONGER EVERY YEAR",
      "label_te": "ఇంకా బలంగా"
+    },
+    {
+     "search": "File:Living root bridge, Maghalaya, India2.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2326,10 +2458,6 @@
       "details": "1840s kit, a walking stick, mist, ferns",
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
-     "motion": "zoom_in"
-    },
-    {
-     "search": "Henry Yule",
      "motion": "zoom_in"
     }
    ]
@@ -2408,8 +2536,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Ficus roots boulder",
-     "motion": "zoom_in"
+     "search": "File:40 Burma 1.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2444,6 +2576,14 @@
       "sound": "river, birds, wind in leaves"
      },
      "clip_from": "still"
+    },
+    {
+     "search": "File:Cherrapunji 1.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2517,6 +2657,14 @@
      },
      "motion": "zoom_in",
      "label": "80 FEET"
+    },
+    {
+     "search": "File:LIVING ROOT BRIDGE H YULE.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -2631,8 +2779,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "root bridges Cherrapunji",
-     "motion": "zoom_in"
+     "search": "File:Living bridge formed of the aërial roots (33071614871).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2689,10 +2841,6 @@
       "details": "sticky white drops, bark, leaves",
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
-     "motion": "zoom_in"
-    },
-    {
-     "search": "rubber latex tapping",
      "motion": "zoom_in"
     }
    ]
@@ -2921,8 +3069,12 @@
      "label": "53 METRES"
     },
     {
-     "search": "long root bridge Meghalaya",
-     "motion": "zoom_in"
+     "search": "File:Long Root bridge, Cherrapunji, Meghalaya, India.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -2975,7 +3127,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Nongriat double decker root bridge",
+     "search": "File:Living root bridges of Nongriat village in East Khasi Hills district, Meghalaya JEG7420.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -3112,8 +3268,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Khasi traditional house",
-     "motion": "zoom_in"
+     "search": "File:Khasi Lady in a Kitchen.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 83
@@ -3344,8 +3504,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Khasi wedding",
-     "motion": "zoom_in"
+     "search": "File:Khasi traditional Wedding.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 92
@@ -3410,6 +3574,14 @@
      },
      "clip_from": "still",
      "label_te": "అల్లుడే వస్తాడు"
+    },
+    {
+     "search": "File:Khasi Ritual Marriage.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 94
@@ -3729,10 +3901,6 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Khasi Siem ceremony",
-     "motion": "zoom_in"
     }
    ],
    "seed_beat": 106
@@ -3837,10 +4005,6 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "Khasi dorbar",
-     "motion": "zoom_in"
     }
    ],
    "seed_beat": 110
@@ -3917,7 +4081,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Khasi market women Meghalaya",
+     "search": "File:Khasi Girls.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -3997,6 +4165,14 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Khasi hills.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 116
@@ -4059,10 +4235,6 @@
       "details": "pine trees on its slope, clouds",
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
-     "motion": "zoom_in"
-    },
-    {
-     "search": "Sohpetbneng peak",
      "motion": "zoom_in"
     }
    ],
@@ -4265,6 +4437,14 @@
      "motion": "zoom_in",
      "label": "FORBIDDEN",
      "label_te": "నిషిద్ధం"
+    },
+    {
+     "search": "File:Mawphalang Sacred forests outside 04.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 124
@@ -4315,6 +4495,14 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Mawphalang Sacred forests Pre occasion preparations.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 126
@@ -4340,6 +4528,14 @@
       "details": "houses, smoke, the dark wood, terraces",
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:Mawphalang Sacred forests outside 03.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -4369,8 +4565,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Mawphlang sacred grove trees",
-     "motion": "zoom_in"
+     "search": "File:Mawphlang Sacred Forest India.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 128
@@ -4440,6 +4640,14 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Brücke aus Wurzeln.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 130
@@ -4468,8 +4676,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "living root bridge tourists",
-     "motion": "zoom_in"
+     "search": "File:LivingRootBridge.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 131
@@ -4498,7 +4710,11 @@
      "motion": "zoom_in"
     },
     {
-     "search": "Meghalaya valley aerial",
+     "search": "File:Mawlynnong Natural Root Bridge.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -4706,6 +4922,14 @@
      "motion": "zoom_in",
      "label": "WHO?",
      "label_te": "ఎవరు?"
+    },
+    {
+     "search": "File:Mysterious root bridge of Mawlynnong.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 140
@@ -4734,8 +4958,12 @@
      "motion": "zoom_in"
     },
     {
-     "search": "root bridge Khasi building",
-     "motion": "zoom_in"
+     "search": "File:RIWAI natures bridge length view.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 141
@@ -4794,6 +5022,14 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:RIWAI natures bridge side view.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 143
@@ -4830,6 +5066,14 @@
      },
      "clip_from": "still",
      "hero": true
+    },
+    {
+     "search": "File:Root bridge 2011.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 144
@@ -4858,6 +5102,14 @@
      "motion": "zoom_in",
      "label": "FOR GENERATIONS",
      "label_te": "తరాల కోసం"
+    },
+    {
+     "search": "File:Root Bridge, Mawlynnong.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 145
@@ -4910,6 +5162,14 @@
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Living Root Bridge.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 147
