@@ -10,7 +10,6 @@ from __future__ import annotations
 
 import json
 import platform
-import textwrap
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -36,6 +35,52 @@ def _serif(size: int, bold: bool = False) -> ImageFont.FreeTypeFont:
     return _font(size, bold)
 
 
+def _wrap(d: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont, width: float) -> list[str]:
+    """Wrap by the real width of the letters; a word wider than the line (a long URL) is cut."""
+    lines, cur = [], ""
+    for word in text.split():
+        while d.textlength(word, font=font) > width:
+            if cur:
+                lines.append(cur)
+                cur = ""
+            k = len(word)
+            while k > 1 and d.textlength(word[:k], font=font) > width:
+                k -= 1
+            lines.append(word[:k])
+            word = word[k:]
+        trial = f"{cur} {word}".strip()
+        if d.textlength(trial, font=font) <= width:
+            cur = trial
+        else:
+            lines.append(cur)
+            cur = word
+    return lines + ([cur] if cur else [])
+
+
+def _marks(lines: list[str], highlight: list[str]) -> list[tuple[int, int] | None]:
+    """Per line, the letters (from, to) that belong to a highlighted sentence. 2026-12-24: only lines lying WHOLLY inside the
+    sentence were marked, so 25 of 164 cards had no marker at all and many a half one."""
+    text = " ".join(lines)
+    spans = []
+    for h in (" ".join(h.split()) for h in highlight):
+        k = text.find(h)
+        if h and k >= 0:
+            spans.append((k, k + len(h)))
+        elif text and text in h:
+            spans.append((0, len(text)))
+    out, pos = [], 0
+    for line in lines:
+        hit = [(max(a, pos) - pos, min(b, pos + len(line)) - pos) for a, b in spans if min(b, pos + len(line)) - max(a, pos) > 1]
+        out.append((min(a for a, _ in hit), max(b for _, b in hit)) if hit else None)
+        pos += len(line) + 1
+    return out
+
+
+def _box(d, line, mark, font, x, y, h, W, H) -> dict:
+    a, b = d.textlength(line[:mark[0]], font=font), d.textlength(line[:mark[1]], font=font)
+    return {"x": (x + a - 8) / W, "y": y / H, "w": (b - a + 16) / W, "h": h / H}
+
+
 def news(title: str, source: str, paragraphs: list[str], highlight: list[str], out: Path, outlet: str, date: str = "",
          size: tuple[int, int] = (1240, 1180)) -> list[dict]:
     """A real news report as a clipping (James Jani's "internet sequences": the article on screen, the key line
@@ -55,21 +100,29 @@ def news(title: str, source: str, paragraphs: list[str], highlight: list[str], o
     y += 40
     hf, line_h = _serif(54, True), 64
     boxes: list[dict] = []
-    for line in textwrap.wrap(title, width=34):
+    lines = _wrap(d, title, hf, W - 2 * m)
+    for line, mark in zip(lines, _marks(lines, highlight)):
         d.text((m, y), line, font=hf, fill=(15, 15, 15))
-        if any(line.strip() in h for h in highlight if line.strip()):
-            boxes.append({"x": (m - 8) / W, "y": (y + 4) / H, "w": (d.textlength(line, font=hf) + 16) / W, "h": (line_h - 2) / H})
+        if mark:
+            boxes.append(_box(d, line, mark, hf, m, y + 4, line_h - 2, W, H))
         y += line_h
     y += 30
-    bf, line_h = _serif(30), 46
+    for size_b in range(46, 27, -2):      # the biggest letters that fit (phones: 78% of the watch time)
+        bf, line_h = _serif(size_b), round(size_b * 1.5)
+        if y + sum(len(_wrap(d, p, bf, W - 2 * m)) * line_h + 22 for p in paragraphs) <= H - 90:
+            break
     for para in paragraphs:
-        for line in textwrap.wrap(para, width=62):
+        lines = _wrap(d, para, bf, W - 2 * m)
+        for line, mark in zip(lines, _marks(lines, highlight)):
             d.text((m, y), line, font=bf, fill=(45, 45, 45))
-            if any(line.strip() in h for h in highlight if line.strip()):
-                boxes.append({"x": (m - 8) / W, "y": (y + 2) / H, "w": (d.textlength(line, font=bf) + 16) / W, "h": (line_h - 4) / H})
+            if mark:
+                boxes.append(_box(d, line, mark, bf, m, y + 2, line_h - 4, W, H))
             y += line_h
         y += 22
-    d.text((m, min(y + 10, H - 80)), f"Source: {source}", font=_font(22), fill=(100, 100, 100))
+    for line in _wrap(d, f"Source: {source}", _font(22), W - 2 * m)[:2]:
+        d.text((m, min(y + 10, H - 40)), line, font=_font(22), fill=(100, 100, 100))
+        y += 30
+    y -= 30
     hc = min(H, max(620, y + 90))                     # a clipping is as tall as its text, not a blank page
     for b in boxes:
         b["y"], b["h"] = b["y"] * H / hc, b["h"] * H / hc
@@ -79,32 +132,49 @@ def news(title: str, source: str, paragraphs: list[str], highlight: list[str], o
 
 def make(title: str, source: str, paragraphs: list[str], highlight: list[str], out: Path,
          size: tuple[int, int] = (1240, 1180)) -> list[dict]:
+    """The words fill the page (2026-12-24): fixed 30 px letters left two thirds of the paper blank and could not be read on
+    a phone, and a title over 44 letters ran off the edge. Now the biggest letters that fit; long titles wrap."""
     W, H = size
     img = Image.new("RGB", size, (243, 238, 226))
     d = ImageDraw.Draw(img)
-    body, head, small = _font(30), _font(40, True), _font(22)
-    m, y = 90, 90
-    d.text((m, y), title.upper(), font=head, fill=(25, 25, 25))
-    y += 70
+    m, top = 80, 96
+    width = W - 2 * m
+    for body_px in range(64, 27, -2):
+        body, head, small = _font(body_px), _font(min(48, body_px), True), _font(28)
+        line_h, head_h = round(body_px * 1.42), round(min(48, body_px) * 1.25)
+        titles = _wrap(d, title.upper(), head, width)
+        paras = [_wrap(d, p, body, width) for p in paragraphs]
+        src = _wrap(d, f"Source: {source}", small, width)[:2]
+        need = top + len(titles) * head_h + 54 + sum(len(p) * line_h + 26 for p in paras) + 10 + len(src) * 38 + 50
+        if need <= H and len(titles) <= 3:
+            break
+    y = top
+    for line in titles:
+        d.text((m, y), line, font=head, fill=(25, 25, 25))
+        y += head_h
+    y += 14
     d.line([(m, y), (W - m, y)], fill=(40, 40, 40), width=3)
     y += 40
     boxes = []
-    line_h = 46
-    for para in paragraphs:
-        for line in textwrap.wrap(para, width=58):
+    for lines in paras:
+        for line, mark in zip(lines, _marks(lines, highlight)):
             d.text((m, y), line, font=body, fill=(30, 30, 30))
-            for h in highlight:  # mark lines that belong to a highlighted sentence
-                if line.strip() and line.strip() in h:
-                    x1 = d.textlength(line, font=body)
-                    boxes.append({"x": (m - 8) / W, "y": (y + 2) / H, "w": (x1 + 16) / W, "h": (line_h - 4) / H})
+            if mark:
+                boxes.append(_box(d, line, mark, body, m, y - 2, line_h - 4, W, H))
             y += line_h
         y += 26
     # Right under the text, not at the page foot: the bottom ~20% of the frame is the caption band.
-    d.text((m, min(y + 10, H - 80)), f"Source: {source}", font=small, fill=(90, 90, 90))
+    y += 10
+    for line in src:
+        d.text((m, min(y, H - 44)), line, font=small, fill=(90, 90, 90))
+        y += 38
     # a little paper texture
     noise = Image.effect_noise(size, 18).convert("L").filter(ImageFilter.GaussianBlur(0.6))
     img = Image.composite(img, Image.new("RGB", size, (228, 221, 205)), noise.point(lambda v: 255 - v // 6))
-    img.save(out, quality=92)
+    hc = min(H, max(1030, y + 50))        # never flatter than this: a wider card would be cut at the sides of a Short
+    for b in boxes:
+        b["y"], b["h"] = b["y"] * H / hc, b["h"] * H / hc
+    img.crop((0, 0, W, hc)).save(out, quality=92)
     return boxes
 
 
