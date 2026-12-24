@@ -6,7 +6,7 @@ and every fact must be proved with the PROOF RULES before it goes in a script.
 
 | Category | Idea | Why now (peg) | Telugu hook angle |
 |---|---|---|---|
-| space | **Next `space` script.** Voyager 1 is one light-day away (18 November 2026, first human-made object ever), and its Golden Record carries a greeting in Telugu | NASA/JPL news "Voyager 1 makes history reaching one light-day from Earth"; Telugu news clips on it got 70-100 times their channels' usual views (YouTube Studio Research, 23 Dec 2026) | 2,600 కోట్ల కిలోమీటర్ల దూరంలో మన తెలుగు మాట |
+| space | ~~Next `space` script~~ **WRITTEN 2026-12-24: boards/queue/voyager1.json.** Voyager 1 is one light-day away (18 November 2026, first human-made object ever), and its Golden Record carries a greeting in Telugu | NASA/JPL news "Voyager 1 makes history reaching one light-day from Earth"; Telugu news clips on it got 70-100 times their channels' usual views (YouTube Studio Research, 23 Dec 2026) | 2,600 కోట్ల కిలోమీటర్ల దూరంలో మన తెలుగు మాట |
 | heroes | Colonel Santosh Babu and Galwan, June 2020 (Suryapet's son, Maha Vir Chakra) | anniversaries, China border news | మన సూర్యాపేట బిడ్డ, చేతులతో పోరాడిన రాత్రి |
 | heroes | Major Padmapani Acharya, Kargil 1999 (Hyderabad, Maha Vir Chakra) | Kargil Vijay Diwas 26 July; his family's public interviews | హైదరాబాద్ నుంచి టోలోలింగ్ దాకా |
 | heroes | Operation Vijay: Goa freed in 36 hours, 1961 | Goa Liberation Day, 19 December | 450 ఏళ్ల పాలన 36 గంటల్లో ముగిసింది |
@@ -27,10 +27,11 @@ PROOF RULES, label legends as legends, and drop a topic when strong sources are 
 1. ~~Sangameshwaram (Nandyal district): the temple that goes under the Srisailam reservoir and comes back~~ (boards/queue/sangameswaram.json, 2026-12-24)
 2. ~~Yaganti: does the Nandi really grow? (what ASI says; "yaganti temple mystery in telugu" is typed into YouTube, 2026-12-24)~~ (boards/queue/yaganti.json, 2026-12-24)
 3. ~~Gandikota fort: the gorge, the granary, the fall of the fort~~ (boards/queue/gandikota.json, 2026-12-24)
-4. Mopidevi: Subrahmanya worshipped as a serpent-shaped linga
-5. Kondaveedu fort: the Reddi kings' capital and its legends
-6. Ahobilam: nine Narasimha shrines in the Nallamala forest
-7. Srisailam: Jyotirlinga and Shakti Peetha in one place
-8. Undavalli caves: a four-storey rock-cut temple and its giant reclining Vishnu
+4. **Next.** Chaya Someswara temple, Panagal (Nalgonda district): the shadow that never leaves the linga (a Telugu video on it got 502K views in 2 days, YouTube Studio Research, 2026-12-24)
+5. Mopidevi: Subrahmanya worshipped as a serpent-shaped linga
+6. Kondaveedu fort: the Reddi kings' capital and its legends
+7. Ahobilam: nine Narasimha shrines in the Nallamala forest
+8. Srisailam: Jyotirlinga and Shakti Peetha in one place
+9. Undavalli caves: a four-storey rock-cut temple and its giant reclining Vishnu
 9. Alampur Jogulamba: the goddess and the Navabrahma temples (the dam and the shifted temples are already told in sangameswaram.json)
 10. Mahanandi: the spring that keeps the same level
