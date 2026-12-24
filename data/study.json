@@ -1,0 +1,86 @@
+{
+ "days": [
+  {
+   "date": "2026-12-25",
+   "at": "2026-12-25T00:30+05:30",
+   "videos": [
+    {
+     "id": "At2zv6wZacM",
+     "channel": "Think Deep",
+     "views": 962915,
+     "times": 6.7,
+     "about": "How milk powder is manufactured safely in large industrial dairies.",
+     "opening": "It questions common fears about fake ingredients in everyday milk powder to hook viewers instantly.",
+     "structure": "Starts with the farm source at 1:02, explains testing and quality control at 2:38, details evaporation at 5:39, and ends with packaging and quality confirmation at 9:54.",
+     "voice": "The narrator speaks with a steady, reassuring tone, using rhetorical questions and moderate pacing to maintain curiosity.",
+     "pictures": "Visuals alternate every 3 to 6 seconds between animated infographics, factory footage, lab testing, and schematic diagrams.",
+     "ending": "It concludes by reassuring viewers of milk powder's authenticity and asks them to like, share, and subscribe.",
+     "weak": "The detailed explanation of different evaporation and drying stages becomes repetitive and slows down the pacing.",
+     "use": [
+      "Use animated schematics alongside real industrial footage to explain complex processes clearly.",
+      "Ask a provocative opening question about common food products to immediately hook the audience.",
+      "Show rigorous quality-testing stages to build trust and credibility in the subject matter."
+     ]
+    },
+    {
+     "id": "21hiEpPvhqE",
+     "channel": "Anaati Kathalu",
+     "views": 451089,
+     "times": 5.1,
+     "about": "A clever old woman outsmarts three foolish thieves using folklore and common sense.",
+     "opening": "A disclaimer warning about horror elements and mature audiences sets a mysterious, intriguing mood right away.",
+     "structure": "Introduction of the wise old woman at 00:00, the thieves plotting at 00:15, the fake ritual execution at 00:25, and the thieves' surrender and moral resolution by 00:45.",
+     "voice": "The narrator speaks clearly at a steady pace, using rhetorical questions and a lighthearted, engaging tone to maintain curiosity.",
+     "pictures": "Colorful 2D animated illustrations change frequently every 3 to 5 seconds, featuring character close-ups and distinct settings without maps or unnecessary text.",
+     "ending": "The story ends with the old woman smiling contentedly at her wisdom, inviting viewers to appreciate cleverness over greed.",
+     "weak": "The pacing feels a bit slow during the middle dialogue scenes where characters explain their plans repeatedly.",
+     "use": [
+      "Use a strong disclaimer or hook in the first 30 seconds to capture audience interest.",
+      "Ensure character expressions change dynamically to match the mood of the narration.",
+      "Conclude with a clear moral lesson that ties the narrative together."
+     ]
+    }
+   ],
+   "repos": [
+    {
+     "repo": "doorlessai/explainer-video",
+     "stars": 6131,
+     "license": "MIT",
+     "does": "Provides 132 deterministic Three.js, WebGL, and Canvas templates inspired by viral YouTube channels for $0 AI video cost.",
+     "helps": "Creates high-quality animated visual scenes and explainer graphics locally on CPU without paying for AI video generators.",
+     "needs": "CPU, Node.js",
+     "risk": "None seen"
+    },
+    {
+     "repo": "mromidev/claude-animated-shorts",
+     "stars": 7648,
+     "license": "MIT",
+     "does": "Implements a complete pipeline for generating 2D characters in 3D worlds using Three.js inside Remotion.",
+     "helps": "Improves the automated editing and visual styling of daily video production using existing Remotion setup.",
+     "needs": "CPU, Remotion, Node.js",
+     "risk": "None seen"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  "At2zv6wZacM",
+  "21hiEpPvhqE"
+ ],
+ "repos": [
+  "JuneYaooo/rea-video",
+  "LewisOrton/tailremote",
+  "Leonxlnx/cinetic",
+  "PopostAI/popost",
+  "mromidev/claude-animated-shorts",
+  "doorlessai/explainer-video",
+  "zhuyansen/awesome-claude-video-skills",
+  "OpenMOSS/MOSS-Image",
+  "CzzzzzzJ/mdldm-maitian",
+  "nihui/h3-ncnn-vulkan",
+  "sqlpxc/airhand",
+  "andyhuo520/digital-human-koubo",
+  "zephyr4123/snug",
+  "sirioberati/Genjustsu-Open-Source-Workflow"
+ ]
+}
