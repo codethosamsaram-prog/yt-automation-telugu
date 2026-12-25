@@ -46,7 +46,8 @@
   "చీకట్లో నాగుపాములు",
   "ఒక్క మనిషి కేసు",
   "ఐదు గదుల్లో ఏం దొరికింది?",
-  "తెరవని తలుపు"
+  "తెరవని తలుపు",
+  "ముందే తెరిచారా?"
  ],
  "sources": [
   {
@@ -4180,7 +4181,7 @@
   {
    "narration": "కానీ ఇక్కడే అసలు ట్విస్ట్... ఒక ఆడిట్ రిపోర్టు వచ్చింది.",
    "narration_roman": "Kaani ikkade asalu twist... oka audit report vachchindhi.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "a thick bound audit report with many coloured tabs on a desk under a lamp",
@@ -4206,7 +4207,7 @@
   {
    "narration": "కోర్టు నియమించిన మాజీ సి ఏ జి వినోద్ రాయ్ గుడి లెక్కలు ఆడిట్ చేశారు.",
    "narration_roman": "Court niyaminchina maajee C A G Vinod Rai gudi lekkalu audit chesaaru.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "auditors' desks in a temple office covered with old ledgers and registers, a fan turning",
@@ -4232,7 +4233,7 @@
   {
    "narration": "ట్వెంటీ ఫోర్టీన్‌లో కోర్టు ఒక కొత్త కమిటీ, ప్రత్యేక ఆడిట్ ఆదేశించింది. అమికస్ క్యూరీ గోపాల్ సుబ్రమణియం సలహాతో.",
    "narration_roman": "Twenty fourteenlo Court oka kottha committee, prathyeka audit aadheshinchindhi. Amicus curiae Gopal Subramaniam salahaatho.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "a court-appointed audit team's sealed boxes of temple registers being carried into an office",
@@ -4258,7 +4259,7 @@
   {
    "narration": "ఆ రిపోర్టు ప్రకారం... బి గదిని నైన్టీన్ నైన్టీలో, టూ థౌజండ్ టూలో తెరిచారట!",
    "narration_roman": "Aa report prakaaram... B gadhini nineteen ninetylo, two thousand twolo therichaarata!",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "document graphic",
@@ -4285,7 +4286,7 @@
   {
    "narration": "కనీసం ఏడు సార్లు అని కొన్ని పత్రికలు రాశాయి. దీన్ని ఎవరూ పూర్తిగా నిరూపించలేదు.",
    "narration_roman": "Kaneesam edu saarlu ani konni pathrikalu raasaayi. Dheenni evaroo poorthigaa niroopinchaledhu.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "two old temple register books open side by side with dates circled, under a lamp",
@@ -4311,7 +4312,7 @@
   {
    "narration": "అంటే నిజంగా తెరిచారా? తెరిస్తే... ఆ శాపం ఎటు పోయింది?",
    "narration_roman": "Ante nijangaa therichaaraa? Theristhe... aa shaapam etu poyindhi?",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "the cobra-carved vault door with a faint old handprint in the dust on it",
@@ -4339,7 +4340,7 @@
   {
    "narration": "గుర్తుందా? వందేళ్ళ క్రితమే కాగడాలతో, కరెంటు లైట్లతో ఈ గదుల్లోకి మనుషులు దిగారు.",
    "narration_roman": "Gurthundhaa? Vandhella kritame kaagadaalatho, current lightlatho ee gadhulloki manushulu dhigaaru.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "split graphic",
@@ -4361,7 +4362,7 @@
   {
    "narration": "ట్వెంటీ ట్వెంటీ జులై థర్టీన్. సుప్రీం కోర్టు తుది తీర్పు ఇచ్చింది.",
    "narration_roman": "Twenty twenty July thirteen. Supreme Court thudhi theerpu ichchindhi.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "a judgment file closing with a thud on a high bench in an empty wood-panelled courtroom",
@@ -4397,7 +4398,7 @@
   {
    "narration": "ఇక్కడ సీన్ రివర్స్ అయ్యింది. హైకోర్టు తీర్పును పక్కన పెట్టి, గుడి నిర్వహణలో రాజ కుటుంబం హక్కులను కోర్టు సమర్థించింది.",
    "narration_roman": "Ikkada scene reverse ayyindhi. High Court theerpunu pakkana petti, gudi nirvahanalo raaja kutumbam hakkulanu court samarthinchindhi.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "the temple gopuram at sunrise with a royal umbrella procession entering the gate",
@@ -4431,7 +4432,7 @@
   {
    "narration": "మరి బి గది సంగతి? ఆ నిర్ణయం... గుడి కమిటీలకే వదిలేసింది.",
    "narration_roman": "Mari B gadhi sangathi? Aa nirnayam... gudi committeelake vadhilesindhi.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "document graphic",
@@ -4455,7 +4456,7 @@
   {
    "narration": "బి గది లెక్కలు ఇంకా తయారు కాలేదని కోర్టు రికార్డుల్లోనే ఉంది.",
    "narration_roman": "B gadhi lekkalu inkaa thayaaru kaaledhani Court recordullone undhi.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "an empty inventory ledger page with a single heading and blank lines under a lamp",
@@ -4481,7 +4482,7 @@
   {
    "narration": "ఈ రోజుకీ, పాము గుర్తు ఉన్న ఆ ఇనుప తలుపు మూసే ఉంది.",
    "narration_roman": "Ee rojukee, paamu gurthu unna aa inupa thalupu moose undhi.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "the cobra-carved vault door in silence with a single fresh flower on its step",
@@ -4517,7 +4518,7 @@
   {
    "narration": "ఎవరి కోసం ఈ సంపద? రాజులదా, ప్రభుత్వానిదా, ప్రజలదా? కోర్టుల్లో పదేళ్ళ పోరాటం నడిచింది.",
    "narration_roman": "Evari kosam ee sampadha? Raajulaadhaa, prabhuthvaanidhaa, prajaladhaa? Courtullo padhella poraatam nadichindhi.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "stacks of case files from many years piled high in a court record room, light through a high window",
@@ -4551,7 +4552,7 @@
   {
    "narration": "మరి మనకు ఏం తెలుసు? ఏం తెలియదు? ఒకసారి చూద్దాం.",
    "narration_roman": "Mari manaku em thelusu? Em theliyadhu? Okasaari chooddhaam.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "the temple gopuram reflected in the still tank at blue hour",
@@ -4585,7 +4586,7 @@
   {
    "narration": "ఈ కథలో అసలు నిధి బంగారం మాత్రమే కాదు. ఆ ఇరవై లక్షల తాళపత్రాల్లో, ఆరు వందల ఏళ్ళ చరిత్ర ఉంది.",
    "narration_roman": "Ee kathalo asalu nidhi bangaaram maathrame kaadhu. Aa iravai lakshala thaalapathraallo, aaru vandhala ella charithra undhi.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "an archivist's gloved hands lifting one fragile palm leaf from a bundle under a soft lamp",
@@ -4611,7 +4612,7 @@
   {
    "narration": "తెలిసింది: తెరిచిన ఐదు గదుల్లో... శతాబ్దాల కానుకలతో అపారమైన సంపద ఉంది.",
    "narration_roman": "Thelisindhi: therichina aidhu gadhullo... shathaabdhaala kaanukalatho apaaramaina sampadha undhi.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "checklist graphic",
@@ -4643,7 +4644,7 @@
   {
    "narration": "తెలియనిది: బి గదిలో ఏముందో. ఆ సంపద అసలు విలువ ఎంతో. గతంలో తెరిచారో లేదో.",
    "narration_roman": "Theliyanidhi: B gadhilo emundho. Aa sampadha asalu viluva entho. Gathamlo therichaaro ledho.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "checklist graphic",
@@ -4675,7 +4676,7 @@
   {
    "narration": "నాగుపాముల శాపం నిజమా, లేక తరతరాల భయమా... అది మీరే నిర్ణయించుకోండి.",
    "narration_roman": "Naagupaamula shaapam nijamaa, leka tharatharaala bhayamaa... adhi meere nirnayinchukondi.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "a cobra's shadow on the vault door slowly fading as dawn light enters the passage",
@@ -4709,7 +4710,7 @@
   {
    "narration": "మీరైతే ఏం చేస్తారు? ఆ తలుపు తెరవాలా, మూసే ఉంచాలా? కామెంట్‌లో చెప్పండి.",
    "narration_roman": "Meeraithe em chesthaaru? Aa thalupu theravaalaa, moose unchaalaa? Commentlo cheppandi.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "the cobra-carved vault door split by light: one half glowing gold, one half in deep shadow",
@@ -4735,7 +4736,7 @@
   {
    "narration": "కానీ ఒక్కటి మాత్రం నిజం. ఒక రాజు తన రాజ్యాన్నే దేవుడికి ఇచ్చేశాడు.",
    "narration_roman": "Kaani okkati maathram nijam. Oka raaju thana raajyaanne dhevudiki ichcheshaadu.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "@king seen from behind walking away down the lamp-lit corridor, his sword left at the sanctum",
@@ -4761,7 +4762,7 @@
   {
    "narration": "ఆ తర్వాత వందల ఏళ్ళు... ఆ సంపదను ఎవరూ పూర్తిగా ఖాళీ చేయలేదు.",
    "narration_roman": "Aa tharvaatha vandhala ellu... aa sampadhanu evaroo poorthigaa khaalee cheyaledhu.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "the vault seen from above as lamps are placed around the sealed doors, gold glinting in the opened ones",
@@ -4787,7 +4788,7 @@
   {
    "narration": "ఆ తలుపు ఎప్పుడైనా తెరుచుకుంటే... ఈ కథకు చివరి అధ్యాయం రాస్తాం.",
    "narration_roman": "Aa thalupu eppudainaa therachukunte... ee kathaku chivari adhyaayam raasthaam.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "the cobra-carved iron door with gold light leaking from its edges as the camera slowly pulls away",
@@ -4833,7 +4834,7 @@
   {
    "narration": "ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం... సబ్‌స్క్రైబ్ చేసుకోండి.",
    "narration_roman": "Prapancham dhaachina ilaanti asalu nijaala kosam... subscribe chesukondi.",
-   "chapter": 6,
+   "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
    "visual": "the temple gopuram at night under stars with lamps along every tier",
