@@ -706,18 +706,11 @@
    "visual": "an endless museum corridor of glass cabinets filled with jade, ivory, porcelain, swords and clocks",
    "shots": [
     {
-     "still": {
-      "subject": "an endless museum corridor of glass cabinets filled with jade, ivory, porcelain, swords and clocks",
-      "moment": "the scale of the treasure",
-      "people": "no people visible",
-      "setting": "a museum gallery in Hyderabad at night: dark walls, spotlit glass showcases, polished stone floor, brass name plates",
-      "weather": "still air indoors",
-      "light": "a single warm museum spotlight from above, deep shadows around",
-      "camera": "symmetrical wide shot down the corridor, 24 mm lens",
-      "grade": "cool marble whites against deep blue-black, elegant and mysterious",
-      "details": "hundreds of objects glowing in cases, brass labels, reflections on the floor",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Hyderabad, salarjung museum, sala della ceramica orientale 01.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in",
      "label": "48,000+"
     },
@@ -942,18 +935,11 @@
    "visual": "Salar Jung Museum building",
    "shots": [
     {
-     "still": {
-      "subject": "a grand semicircular museum building on a river bank at dusk, lights glowing in its windows",
-      "moment": "the famous claim",
-      "people": "Indian visitors of today: children in school uniforms, women in sarees and salwar kameez, men in shirts, looking up in wonder, faces soft and not the focus",
-      "setting": "Hyderabad's Old City beside the Musi river: Charminar's four minarets, old palaces and domes, narrow bazaars",
-      "weather": "dusk, warm haze over the city",
-      "light": "golden-hour light, warm rim light, long shadows",
-      "camera": "wide establishing shot, 24 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, rich museum documentary look",
-      "details": "the Musi river in front, city domes behind",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Panorama of Salar Jung Museum.jpg#32",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     },
     {
@@ -1674,18 +1660,11 @@
    "visual": "a 1920s steamship at a Bombay quay, crates stencilled 'HYDERABAD' being unloaded",
    "shots": [
     {
-     "still": {
-      "subject": "a 1920s steamship at a Bombay quay, crates stencilled 'HYDERABAD' being unloaded",
-      "moment": "treasures arriving",
-      "people": "Bombay dock porters of the 1920s in dhotis and turbans, seen from behind",
-      "setting": "a 1920s Bombay harbour quay: steamships, wooden crates stencilled for Hyderabad, porters, cranes",
-      "weather": "clear weather, soft haze",
-      "light": "golden-hour light, warm rim light, long shadows",
-      "camera": "wide shot, 24 mm lens",
-      "grade": "warm sepia and gold tones, gentle contrast, nostalgic",
-      "details": "cranes, ropes, steam, porters",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Hyderabad, salarjung museum, sala dei tappeti.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     },
     {
@@ -1759,18 +1738,11 @@
    "visual": "Salar Jung Museum collection",
    "shots": [
     {
-     "still": {
-      "subject": "a time-lapse feel: a palace hall filling with more and more cabinets and statues, the light changing",
-      "moment": "forty years of collecting",
-      "people": "no people visible",
-      "setting": "Dewan Deodi, a grand 1930s Hyderabadi nobleman's palace in the Old City: Indo-Islamic arches, carved wooden balconies, crystal chandeliers, Persian carpets, glass cabinets crowded with art objects",
-      "weather": "still air indoors",
-      "light": "warm golden lamp and chandelier light, deep shadows",
-      "camera": "wide locked-off shot, 24 mm lens",
-      "grade": "warm sepia and gold tones, gentle contrast, nostalgic",
-      "details": "calendars on the wall, cabinets multiplying",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Hyderabad, salarjung museum, sala della ceramica orientale 02.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     },
     {
@@ -2515,18 +2487,11 @@
    "visual": "Salar Jung Museum clock room",
    "shots": [
     {
-     "still": {
-      "subject": "a dark clock hall with dozens of antique clocks ticking on the walls",
-      "moment": "a daily show",
-      "people": "no people visible",
-      "setting": "a museum clock hall: a huge ornate gilded 19th-century English musical clock against a dark red wall, a small doorway at its top, many antique clocks around it",
-      "weather": "still air indoors",
-      "light": "warm golden lamp and chandelier light, deep shadows",
-      "camera": "wide shot, 24 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, rich museum documentary look",
-      "details": "pendulums, gilded dials, glass domes",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Salar Jung Museum - Musical Clock.jpg#10",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     },
     {
@@ -2876,18 +2841,11 @@
    "visual": "a gilded birdcage clock with a tiny mechanical bird beside a tall wooden grandfather clock",
    "shots": [
     {
-     "still": {
-      "subject": "a gilded birdcage clock with a tiny mechanical bird beside a tall wooden grandfather clock",
-      "moment": "more wonders",
-      "people": "no people visible",
-      "setting": "a museum clock hall: a huge ornate gilded 19th-century English musical clock against a dark red wall, a small doorway at its top, many antique clocks around it",
-      "weather": "still air indoors",
-      "light": "warm golden lamp and chandelier light, deep shadows",
-      "camera": "medium shot, 50 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, rich museum documentary look",
-      "details": "cage bars, feathers of enamel, a pendulum",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Antique metal clocks, India, 2018.jpg#12",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     },
     {
@@ -3134,18 +3092,11 @@
    "visual": "Salar Jung Museum jade gallery",
    "shots": [
     {
-     "still": {
-      "subject": "pale green and white jade cups, mirror backs and plates glowing in a dark showcase",
-      "moment": "the jade room",
-      "people": "no people visible",
-      "setting": "a museum gallery in Hyderabad at night: dark walls, spotlit glass showcases, polished stone floor, brass name plates",
-      "weather": "still air indoors",
-      "light": "a single warm museum spotlight from above, deep shadows around",
-      "camera": "medium shot, 50 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, rich museum documentary look",
-      "details": "translucent stone, carved flowers, gold inlay",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Medicine Cups - Jade 16th -19th century.jpg#45",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     },
     {
@@ -3168,18 +3119,11 @@
    "visual": "a long wall of jade objects in showcases, glowing green in the dark",
    "shots": [
     {
-     "still": {
-      "subject": "a long wall of jade objects in showcases, glowing green in the dark",
-      "moment": "one of the largest",
-      "people": "no people visible",
-      "setting": "a museum gallery in Hyderabad at night: dark walls, spotlit glass showcases, polished stone floor, brass name plates",
-      "weather": "still air indoors",
-      "light": "a single warm museum spotlight from above, deep shadows around",
-      "camera": "wide shot, 24 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, rich museum documentary look",
-      "details": "hundreds of carved jade pieces, reflections",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Archers ring jade and semi precious stones 1526-1857.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in",
      "label": "JADE",
      "label_te": "జేడ్"
@@ -3387,18 +3331,11 @@
    "visual": "Salar Jung Museum manuscripts",
    "shots": [
     {
-     "still": {
-      "subject": "a dim manuscript room: illuminated Persian and Arabic books open under glass, gold borders shining",
-      "moment": "the book treasures",
-      "people": "no people visible",
-      "setting": "a museum gallery in Hyderabad at night: dark walls, spotlit glass showcases, polished stone floor, brass name plates",
-      "weather": "still air indoors",
-      "light": "a single warm museum spotlight from above, deep shadows around",
-      "camera": "wide shot, 35 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, rich museum documentary look",
-      "details": "gold leaf, lapis blue, calligraphy",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Palm Leaf Manuscript IMG 20250325 154029.jpg#25",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     },
     {
@@ -3537,18 +3474,11 @@
    "visual": "an antique revolver engraved with a tiger-stripe pattern in a museum showcase",
    "shots": [
     {
-     "still": {
-      "subject": "an antique revolver engraved with a tiger-stripe pattern in a museum showcase",
-      "moment": "the tiger's gun",
-      "people": "no people visible",
-      "setting": "a museum gallery in Hyderabad at night: dark walls, spotlit glass showcases, polished stone floor, brass name plates",
-      "weather": "still air indoors",
-      "light": "a single warm museum spotlight from above, deep shadows around",
-      "camera": "close-up, 85 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, rich museum documentary look",
-      "details": "engraved steel, a carved grip, a brass label",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Khanda And Sheld IMG20241112121402.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -3670,18 +3600,11 @@
    "visual": "a nobleman's silhouette touching the carved arm of an ivory chair in a lamp-lit palace room",
    "shots": [
     {
-     "still": {
-      "subject": "a nobleman's silhouette touching the carved arm of an ivory chair in a lamp-lit palace room",
-      "moment": "the last purchase, as told",
-      "people": "a Hyderabadi nobleman in a long black sherwani and a red Rumi cap, seen from behind or in silhouette, face not visible",
-      "setting": "Dewan Deodi, a grand 1930s Hyderabadi nobleman's palace in the Old City: Indo-Islamic arches, carved wooden balconies, crystal chandeliers, Persian carpets, glass cabinets crowded with art objects",
-      "weather": "still air indoors",
-      "light": "warm golden lamp and chandelier light, deep shadows",
-      "camera": "medium shot from behind, 50 mm lens",
-      "grade": "warm sepia and gold tones, gentle contrast, nostalgic",
-      "details": "dust sheets, an open crate, evening light",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Chair IMG20241112120148.jpg#30",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     },
     {
@@ -3852,18 +3775,11 @@
    "visual": "a palace hall full of covered statues and cabinets under white dust sheets, doors locked",
    "shots": [
     {
-     "still": {
-      "subject": "a palace hall full of covered statues and cabinets under white dust sheets, doors locked",
-      "moment": "the moment of no heir",
-      "people": "no people visible",
-      "setting": "a palace storeroom of the 1940s: wooden crates and cabinets stacked to the ceiling with clocks, statues, swords and porcelain, dust in lamp light",
-      "weather": "still air indoors",
-      "light": "warm golden lamp and chandelier light, deep shadows",
-      "camera": "wide shot, 24 mm lens",
-      "grade": "warm sepia and gold tones, gentle contrast, nostalgic",
-      "details": "a padlock on a cabinet, dust in a light beam",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Hyderabad, salarjung museum, sala della ceramica occidentale.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in",
      "label": "AN HEIR?",
      "label_te": "వారసుడు?"
@@ -4131,18 +4047,11 @@
    "visual": "1968: museum workers carrying crated statues across a courtyard into a new semicircular building",
    "shots": [
     {
-     "still": {
-      "subject": "1968: museum workers carrying crated statues across a courtyard into a new semicircular building",
-      "moment": "the big move",
-      "people": "museum workers of 1968 in khaki shirts and dhotis, seen from behind",
-      "setting": "Hyderabad's Old City beside the Musi river: Charminar's four minarets, old palaces and domes, narrow bazaars",
-      "weather": "clear weather, soft haze",
-      "light": "golden-hour light, warm rim light, long shadows",
-      "camera": "wide shot, 35 mm lens",
-      "grade": "warm sepia and gold tones, gentle contrast, nostalgic",
-      "details": "trucks, straw, ropes, a crate marked fragile",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Courtyard of the Salar Jung Museum.jpg#12",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     },
     {
@@ -4184,18 +4093,11 @@
    "visual": "a modern museum campus by a river: a semicircular central building flanked by two newer wings, gardens and fountains",
    "shots": [
     {
-     "still": {
-      "subject": "a modern museum campus by a river: a semicircular central building flanked by two newer wings, gardens and fountains",
-      "moment": "three blocks today",
-      "people": "Indian visitors of today: children in school uniforms, women in sarees and salwar kameez, men in shirts, looking up in wonder, faces soft and not the focus",
-      "setting": "Hyderabad's Old City beside the Musi river: Charminar's four minarets, old palaces and domes, narrow bazaars",
-      "weather": "clear weather, soft haze",
-      "light": "golden-hour light, warm rim light, long shadows",
-      "camera": "aerial wide shot, 24 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, rich museum documentary look",
-      "details": "name boards in Telugu, Urdu and English blurred, palm trees",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Hyderabad, salarjung museum, esterno 01.jpg#18",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -4253,18 +4155,11 @@
    "visual": "visitors walking through a long bright museum gallery full of showcases and statues",
    "shots": [
     {
-     "still": {
-      "subject": "visitors walking through a long bright museum gallery full of showcases and statues",
-      "moment": "forty galleries",
-      "people": "Indian visitors of today: children in school uniforms, women in sarees and salwar kameez, men in shirts, looking up in wonder, faces soft and not the focus",
-      "setting": "a museum gallery in Hyderabad at night: dark walls, spotlit glass showcases, polished stone floor, brass name plates",
-      "weather": "still air indoors",
-      "light": "golden-hour light, warm rim light, long shadows",
-      "camera": "wide shot, 24 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, rich museum documentary look",
-      "details": "families, school children, polished floors",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Hyderabad, salarjung museum, sala francese 02.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in",
      "label": "40 GALLERIES"
     },
@@ -4367,18 +4262,11 @@
    "visual": "a nobleman's silhouette walking away down an endless corridor of treasures",
    "shots": [
     {
-     "still": {
-      "subject": "a nobleman's silhouette walking away down an endless corridor of treasures",
-      "moment": "the grandson's legacy",
-      "people": "a Hyderabadi nobleman in a long black sherwani and a red Rumi cap, seen from behind or in silhouette, face not visible",
-      "setting": "Dewan Deodi, a grand 1930s Hyderabadi nobleman's palace in the Old City: Indo-Islamic arches, carved wooden balconies, crystal chandeliers, Persian carpets, glass cabinets crowded with art objects",
-      "weather": "still air indoors",
-      "light": "warm golden lamp and chandelier light, deep shadows",
-      "camera": "wide shot from behind, 24 mm lens",
-      "grade": "warm sepia and gold tones, gentle contrast, nostalgic",
-      "details": "lit showcases on both sides, a long shadow",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Hyderabad, salarjung museum, sala dell'arte giapponese 02.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     },
     {
@@ -4487,18 +4375,11 @@
    "visual": "a nobleman's silhouette placing a small jade cup into a glass cabinet, lamp light",
    "shots": [
     {
-     "still": {
-      "subject": "a nobleman's silhouette placing a small jade cup into a glass cabinet, lamp light",
-      "moment": "a life for beauty",
-      "people": "a Hyderabadi nobleman in a long black sherwani and a red Rumi cap, seen from behind or in silhouette, face not visible",
-      "setting": "Dewan Deodi, a grand 1930s Hyderabadi nobleman's palace in the Old City: Indo-Islamic arches, carved wooden balconies, crystal chandeliers, Persian carpets, glass cabinets crowded with art objects",
-      "weather": "still air indoors",
-      "light": "warm golden lamp and chandelier light, deep shadows",
-      "camera": "medium close-up from behind, 50 mm lens",
-      "grade": "warm sepia and gold tones, gentle contrast, nostalgic",
-      "details": "glowing jade, his reflection in the glass",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
-     },
+     "search": "File:Porcelain Vase - 19 Century.jpg#5",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
