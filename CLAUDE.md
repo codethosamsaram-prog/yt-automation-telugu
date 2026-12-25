@@ -58,7 +58,7 @@ main by themselves when main's own checks pass (writer, important warnings, exac
 run read `data/queue_gate.json`:** a script whose last line says `refused` is repaired first, from its branch, for the reasons given there.
 
 **THUMBNAIL TEST (owner 2026-12-25; `thumb_v3.first_style`, `learn.thumb_test`).** From Matsya 6000 on, videos take turns: one starts with the simple
-picture, the next with the full design. After 4 of each a clear winner is used for all. While it runs: no other change to the
+picture, the next with the full design. After 4 of each a clear winner is used for all. Judged by clicks on the HOME PAGE only (300+ showings there). While it runs: no other change to the
 thumbnail style and no thumbnail test in YouTube Studio on these videos. **One change at a time (owner's yes, same day):** for the next 6 videos fix
 only real mistakes; the improver changes nothing else that viewers can see.
 

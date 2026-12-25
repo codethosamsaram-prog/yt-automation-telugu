@@ -31,7 +31,7 @@ OUT = settings.ROOT / "logs" / "critic"
 O = settings.OUTPUT
 WEIGHTS = {"T1": 20, "T2": 6, "T3": 10, "T4": 8, "T5": 10, "T6": 10, "T7": 4, "T8": 5, "T9": 3, "T10": 4,
            "T11": 15, "T12": 5}
-CHANNEL = {"C1": ("thumb_ctr", 5.0, "thumbnail CTR %"), "C2": ("ret30", 0.65, "share still watching at 0:30"),
+CHANNEL = {"C1": ("home_ctr", 5.0, "thumbnail CTR % on the home page"), "C2": ("ret30", 0.65, "share still watching at 0:30"),
            "C3": ("averageViewPercentage", 40.0, "average % viewed"), "C4": ("subs_per_1k", 3.0, "subs per 1k views"),
            "C5": ("likes_per_1k", 40.0, "likes per 1k views")}
 
@@ -355,12 +355,13 @@ def render() -> int:
 # ---------------------------------------------------------------- channel: C1-C5 from YouTube analytics
 def channel() -> int:
     data = _load(settings.ROOT / "data" / "analytics.json", {})
+    from .analytics import home_ctr
     gaps, per = [], []
     for v in data.get("videos", []):
         if "#Shorts" in v.get("title", "") or v.get("views", 0) < 30:   # too few views = no verdict
             continue
         views = max(v.get("views", 0), 1)
-        vals = {"thumb_ctr": v.get("thumb_ctr"), "averageViewPercentage": v.get("averageViewPercentage"),
+        vals = {"thumb_ctr": v.get("thumb_ctr"), "home_ctr": home_ctr({k[6:]: x for k, x in v.items() if k.startswith("thumb_")}), "averageViewPercentage": v.get("averageViewPercentage"),
                 "subs_per_1k": 1000 * v.get("subscribersGained", 0) / views,
                 "likes_per_1k": 1000 * v.get("likes", 0) / views if "likes" in v else None}
         cur = v.get("retention") or []
@@ -377,7 +378,8 @@ def channel() -> int:
             if x is not None and x < target:
                 gaps.append(_gap(cid, "high", f"{v.get('title', v['video'])[:60]}: {label} {x:.2f} < {target}",
                                  {"video": v["video"], "biggest_drops(at_ratio)": [d[1] for d in drops]},
-                                 "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change "
+                                 "a clearer picture or a stronger question in the title (the running thumbnail test decides the style)"
+                                 if cid == "C1" else "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change "
                                  "the PATTERN that caused it in the writer rules / playbook", "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"))
     rep = {"at": time.strftime("%Y%m%d-%H%M"), "week_ending": data.get("week_ending"), "videos": per, "gaps": gaps,
            "note": "" if per else "no long video has 30+ views yet: channel targets can't be judged; render targets only"}

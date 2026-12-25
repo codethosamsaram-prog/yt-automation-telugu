@@ -10,6 +10,8 @@ Until reach data exists for a video, the swap falls back to views: a video under
 
 Needs the OAuth scopes yt-analytics.readonly (+ youtube for thumbnails.set): the owner re-runs
 `python -m ytauto.uploader login` once after this was added, then updates the YOUTUBE_REFRESH_TOKEN secret.
+Judged on the HOME PAGE only (2026-12-25): Konark got 4.5% there, but 7,044 showings beside unrelated videos (1.0%) pulled the
+total to 1.3%, and that total says where YouTube tried the video, not how good the picture is.
 Swap candidates live in thumbs/<video_id>/{a,b,c}.jpg (written by ytauto.main at upload).
 """
 
@@ -27,8 +29,9 @@ from . import settings, uploader
 THUMBS = settings.ROOT / "thumbs"
 STATE = settings.ROOT / "data" / "thumb_swaps.json"
 REPORT = settings.ROOT / "data" / "analytics.json"
-CTR_FLOOR = 4.0          # % : below this after 48 h, try the next thumbnail
-MIN_IMPRESSIONS = 300    # too few impressions = no verdict yet
+CTR_FLOOR = 4.0          # % on the home page: below this after 48 h, try the next thumbnail
+MIN_IMPRESSIONS = 300    # too few home page impressions = no verdict yet
+SOURCES = {"3": "home", "7": "suggested"}   # traffic_source_type of the Reporting API: browse features, suggested videos
 WAIT_H = 48
 RETENTION_MIN_VIEWS = 30   # YouTube returns no curve for tiny audiences
 
@@ -47,23 +50,20 @@ def _svc(name: str, ver: str):
 
 # ---------- reach (CTR) from the Reporting API ----------
 
-def reach_ctr(since: dict[str, str] | None = None) -> dict[str, dict]:
-    """{video_id: {"impressions": n, "ctr": %}} summed over every downloaded reach report; {} if none yet.
-    since = {video_id: "YYYYMMDD"}: only days after that one, so a new thumbnail is not judged by the old one's clicks."""
-    rep = _svc("youtubereporting", "v1")
-    types = rep.reportTypes().list().execute().get("reportTypes", [])
-    reach = next((t["id"] for t in types if "reach" in t["id"] and "basic" in t["id"]), None)
+def _reach_rows(rep, types: list[dict], kind: str) -> list[dict]:
+    """Every row of the "basic" (totals) or "combined" (split by traffic source) reach reports; [] if none yet."""
+    reach = next((t["id"] for t in types if "reach" in t["id"] and kind in t["id"]), None)
     if not reach:
-        print("[analytics] no reach report type offered to this channel yet")
-        return {}
+        print(f"[analytics] no {kind} reach report type offered to this channel yet")
+        return []
     jobs = rep.jobs().list().execute().get("jobs", [])
     job = next((j for j in jobs if j["reportTypeId"] == reach), None)
     if not job:
-        job = rep.jobs().create(body={"reportTypeId": reach, "name": "ytauto reach"}).execute()
+        job = rep.jobs().create(body={"reportTypeId": reach, "name": f"ytauto reach {kind}"}).execute()
         print(f"[analytics] created reporting job {job['id']} ({reach}); first data in ~2 days")
-        return {}
+        return []
     reports = rep.jobs().reports().list(jobId=job["id"]).execute().get("reports", [])
-    agg: dict[str, dict] = {}
+    rows: list[dict] = []
     from googleapiclient.http import MediaIoBaseDownload
     for r in reports[:14]:
         buf = io.BytesIO()
@@ -73,17 +73,47 @@ def reach_ctr(since: dict[str, str] | None = None) -> dict[str, dict]:
         done = False
         while not done:
             _, done = dl.next_chunk()
-        for row in csv.DictReader(io.StringIO(buf.getvalue().decode("utf-8"))):
-            vid = row.get("video_id")
-            imp = float(row.get("video_thumbnail_impressions") or 0)
-            ctr = float(row.get("video_thumbnail_impressions_ctr") or 0)
-            if not vid or (row.get("date") or "99999999").replace("-", "") <= (since or {}).get(vid, ""):
+        rows += csv.DictReader(io.StringIO(buf.getvalue().decode("utf-8")))
+    return rows
+
+
+def sum_reach(rows: list[dict], since: dict[str, str] | None = None, by_source: bool = False) -> dict[str, dict]:
+    """Rows -> {video_id: {"impressions", "ctr"}}, or with by_source {"home_impressions", "home_ctr", "suggested_impressions", ...}."""
+    agg: dict[tuple, list[float]] = {}
+    for row in rows:
+        vid, pre = row.get("video_id"), ""
+        if by_source:
+            pre = SOURCES.get(str(row.get("traffic_source_type")), "")
+            if not pre:
                 continue
-            a = agg.setdefault(vid, {"impressions": 0.0, "clicks": 0.0})
-            a["impressions"] += imp
-            a["clicks"] += imp * (ctr if ctr <= 1 else ctr / 100)
-    return {v: {"impressions": int(a["impressions"]), "ctr": round(100 * a["clicks"] / a["impressions"], 2)}
-            for v, a in agg.items() if a["impressions"]}
+            pre += "_"
+        if not vid or (row.get("date") or "99999999").replace("-", "") <= (since or {}).get(vid, ""):
+            continue
+        imp, ctr = float(row.get("video_thumbnail_impressions") or 0), float(row.get("video_thumbnail_impressions_ctr") or 0)
+        a = agg.setdefault((vid, pre), [0.0, 0.0])
+        a[0] += imp
+        a[1] += imp * (ctr if ctr <= 1 else ctr / 100)
+    out: dict[str, dict] = {}
+    for (vid, pre), (imp, clicks) in agg.items():
+        if imp:
+            out.setdefault(vid, {}).update({f"{pre}impressions": int(imp), f"{pre}ctr": round(100 * clicks / imp, 2)})
+    return out
+
+
+def reach_ctr(since: dict[str, str] | None = None) -> dict[str, dict]:
+    """{video_id: {"impressions", "ctr", "home_impressions", "home_ctr", "suggested_impressions", "suggested_ctr"}}, only what is known.
+    since = {video_id: "YYYYMMDD"}: only days after that one, so a new thumbnail is not judged by the old one's clicks."""
+    rep = _svc("youtubereporting", "v1")
+    types = rep.reportTypes().list().execute().get("reportTypes", [])
+    out = sum_reach(_reach_rows(rep, types, "basic"), since)
+    for vid, x in sum_reach(_reach_rows(rep, types, "combined"), since, by_source=True).items():
+        out.setdefault(vid, {}).update(x)
+    return out
+
+
+def home_ctr(c: dict | None) -> float | None:
+    """The fair click rate of a thumbnail: home page only, None until enough people saw it there."""
+    return c["home_ctr"] if c and c.get("home_impressions", 0) >= MIN_IMPRESSIONS else None
 
 
 # ---------- views fallback from the Analytics API ----------
@@ -137,18 +167,19 @@ def swap() -> int:
             continue
         c = ctr.get(vid)
         weak, why = False, ""
-        if c and c["impressions"] >= MIN_IMPRESSIONS:
-            weak, why = c["ctr"] < CTR_FLOOR, f"CTR {c['ctr']}% on {c['impressions']} impressions"
-        elif median and len(early) >= 3:
+        home = home_ctr(c)
+        if home is not None:
+            weak, why = home < CTR_FLOOR, f"CTR {home}% on {c['home_impressions']} home page impressions"
+        elif not c and median and len(early) >= 3:
             weak, why = i["views"] < 0.5 * median, f"{i['views']} views vs channel median {median}"
         nxt = next_thumb(vid, st["current"])
         if not weak or st.get("settled"):
             continue
-        real = bool(c and c["impressions"] >= MIN_IMPRESSIONS)
+        real = home is not None
         if not nxt:
             # no thumbnail left to try: the second title, once, and only on real click numbers (owner 2026-12-23)
             tf = THUMBS / vid / "title_b.txt"
-            if tf.exists() and c and c["impressions"] >= MIN_IMPRESSIONS and not st.get("title"):
+            if tf.exists() and real and not st.get("title"):
                 new = tf.read_text(encoding="utf-8").strip()[:100]
                 sn = yt.videos().list(part="snippet", id=vid).execute()["items"][0]["snippet"]
                 body = {k: sn[k] for k in ("description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage") if k in sn}
@@ -157,14 +188,14 @@ def swap() -> int:
                 st["history"].append({"from": sn["title"], "to": new, "at": now.isoformat(timespec="minutes"), "why": why})
                 print(f"[analytics] {vid}: title -> {new} ({why})")
                 continue
-            nxt = best_thumb(st, c["ctr"]) if real else None      # nothing left to try: back to the best one, for good
+            nxt = best_thumb(st, home) if real else None      # nothing left to try: back to the best one, for good
             if not nxt or not (THUMBS / vid / f"{nxt}.jpg").exists():
                 continue
             st["settled"] = True
         yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(THUMBS / vid / f"{nxt}.jpg"),
                                                                      mimetype="image/jpeg")).execute()
         st["history"].append({"from": st["current"], "to": nxt, "at": now.isoformat(timespec="minutes"), "why": why,
-                              **({"ctr": c["ctr"]} if real else {})})
+                              **({"ctr": home} if real else {})})
         st["current"] = nxt
         print(f"[analytics] {vid}: thumbnail {st['history'][-1]['from']} -> {nxt} ({why})")
     STATE.parent.mkdir(parents=True, exist_ok=True)

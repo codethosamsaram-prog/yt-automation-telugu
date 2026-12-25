@@ -126,7 +126,8 @@ def lessons(rows: list[dict], key: str = "views48") -> list[dict]:
 def first_ctr(ana: dict, swap: dict) -> float | None:
     """The click rate of the thumbnail a video STARTED with: once it was swapped, the number noted at the first swap."""
     h = swap.get("history") or []
-    return h[0].get("ctr") if h else ana.get("thumb_ctr")
+    from .analytics import home_ctr   # home page only: the total depends on where YouTube tried the video, not on the picture
+    return h[0].get("ctr") if h else home_ctr({k[6:]: v for k, v in ana.items() if k.startswith("thumb_")})
 
 
 def thumb_test(done: list[dict]) -> list[str]:
@@ -161,7 +162,7 @@ def rows(videos: list[dict]) -> list[dict]:
             continue
         a, m = ana.get(vid, {}), r["marks"]
         out.append({"id": vid, "title": _head(r["title"]), "short": r["short"], "features": features(r, boards, hist),
-                    "views48": (m.get("48h") or {}).get("views"), "views": vids[vid]["views"], "ctr": a.get("thumb_ctr"),
+                    "views48": (m.get("48h") or {}).get("views"), "views": vids[vid]["views"], "ctr": a.get("thumb_ctr"), "home": a.get("thumb_home_ctr"),
                     "ctr1": first_ctr(a, swaps.get(vid, {})), "watched": a.get("averageViewPercentage"), "subs": a.get("subscribersGained"),
                     "likes": int(vids[vid].get("likes") or a.get("likes") or 0)})
     return out
@@ -189,10 +190,10 @@ def digest() -> int:
                        f"({x['n']} videos against {x['others']}).")
         if not got:
             out.append("- No clear difference yet.")
-        out += ["", "| Video | 48 h views | now | clicked | watched | new subscribers |", "|---|---|---|---|---|---|"]
+        out += ["", "| Video | 48 h views | now | clicked (all) | clicked on home page | watched | new subscribers |", "|---|---|---|---|---|---|---|"]
         for r in sorted(part, key=lambda r: -r["views"])[:25]:
             f = lambda x, u="": "-" if x is None else f"{x:.1f}{u}" if isinstance(x, float) else f"{x}{u}"  # noqa: E731
-            out.append(f"| {r['title'].replace('|', ' ')} | {f(r['views48'])} | {r['views']} | {f(r['ctr'], '%')} | {f(r['watched'], '%')} | {f(r['subs'])} |")
+            out.append(f"| {r['title'].replace('|', ' ')} | {f(r['views48'])} | {r['views']} | {f(r['ctr'], '%')} | {f(r['home'], '%')} | {f(r['watched'], '%')} | {f(r['subs'])} |")
         out.append("")
     out += ["## Thumbnail test: simple (one picture, name, one question) against full", "", *thumb_test(done), ""]
     if chan.get("gaps"):

@@ -112,7 +112,8 @@ def main() -> int:
     from ytauto import learn as _ln, queue_gate as _qg, thumb_v3 as _tv
     if _tv.first_style("2026-12-21") != "full" or (not _tv.WINNER.exists() and [_tv.first_style(d) for d in ("2026-12-23", "2026-12-24")] != ["simple", "full"]):
         bad.append("thumb_v3.first_style: the thumbnail test does not take turns")
-    if _ln.first_ctr({"thumb_ctr": 2.0}, {"history": [{"ctr": 1.0}, {"ctr": 3.0}]}) != 1.0 or _ln.first_ctr({"thumb_ctr": 2.0}, {}) != 2.0:
+    if _ln.first_ctr({"thumb_ctr": 2.0}, {"history": [{"ctr": 1.0}, {"ctr": 3.0}]}) != 1.0 or _ln.first_ctr({"thumb_ctr": 1.2, "thumb_home_ctr": 4.5, "thumb_home_impressions": 400}, {}) != 4.5 \
+            or _ln.first_ctr({"thumb_ctr": 1.2, "thumb_home_ctr": 9.0, "thumb_home_impressions": 20}, {}) is not None:
         bad.append("learn.first_ctr credits the wrong thumbnail")
     if _qg.SCRIPT.fullmatch("ytauto/writer.py") or _qg.SCRIPT.fullmatch("boards/queue/../x.json") or not _qg.SCRIPT.fullmatch("boards/queue/yaganti.json"):
         bad.append("queue_gate takes files that are not queue scripts")
@@ -203,6 +204,11 @@ def main() -> int:
     hs = {"current": "c", "history": [{"from": "a", "to": "b", "ctr": 3.0}, {"from": "b", "to": "c", "ctr": 1.0}]}
     if nx != ("c", None, None) or analytics.best_thumb(hs, 2.0) != "a" or analytics.best_thumb(hs, 2.9) is not None:
         bad.append("analytics: the thumbnail swap picks the wrong picture")
+    rr = [{"video_id": "k", "date": "20261223", "traffic_source_type": t, "video_thumbnail_impressions": i, "video_thumbnail_impressions_ctr": c}
+          for t, i, c in (("3", "400", "0.045"), ("7", "7000", "0.01"), ("14", "30", "0.2"))]
+    if analytics.sum_reach(rr, by_source=True) != {"k": {"home_impressions": 400, "home_ctr": 4.5, "suggested_impressions": 7000, "suggested_ctr": 1.0}} \
+            or analytics.sum_reach(rr, {"k": "20261223"}, True):
+        bad.append("analytics.sum_reach mixes home page clicks with other places")
     cl = thumb_v3.clean({"big": [["X", "white"]], "label": "q", "chips": [["1", "A"]], "tag": "T", "photos": [{}]})
     if cl["chips"] or cl["tag"] or cl["photos"] or cl["label"] != "q":
         bad.append("thumb_v3.clean must drop the small print and keep the question")
