@@ -696,6 +696,14 @@
       "avoid": "any film poster, any actor's face, logos, English text, modern brand names"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Arastthaman propitiates Śiva before making a night attack on the Pandava camp.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -744,6 +752,14 @@
      "motion": "zoom_in",
      "label": "ONE NUMBER",
      "label_te": "ఒక్క సంఖ్య"
+    },
+    {
+     "search": "File:Tamilnadu Govt-Oriental Manuscripts Library And Research Center-Mahabharata with drawing-Sanskrit-2025-Sep-11.jpg#4",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -848,6 +864,14 @@
      },
      "motion": "zoom_in",
      "label": "DRONA & KRIPI"
+    },
+    {
+     "search": "File:Mahabharata bas relief Drona Angkor.jpg#6",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -902,6 +926,14 @@
      },
      "motion": "zoom_in",
      "cue": "ఉచ్చైశ్రవం"
+    },
+    {
+     "search": "File:Churning of the ocean - Manthan.jpg#36",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
