@@ -157,6 +157,26 @@ def main() -> int:
     if _sc._generate("x", [], 1, _e) is not None or _e != ["saved for the next video"]:
         bad.append("scenes: a far-away script can spend the next video's free pictures")
     _os.environ.pop("CACHED_PICTURES_ONLY") if _was is None else _os.environ.update(CACHED_PICTURES_ONLY=_was)
+    from ytauto import main as _mn, settings as _set   # 2026-12-25: a retry at midnight UTC came before the free pictures were back
+    _old, _held = _mn._hold, []
+    _mn._hold = lambda sb, nb, why, log: _held.append((nb, why))
+    _mn._hold_for_images("x.json", {"made": 22, "planned": 70}, None)
+    _mn._hold = _old
+    if not 23.9 * 3600 < _held[0][0] - __import__("time").time() <= 24 * 3600 or "AI images" not in _held[0][1]:
+        bad.append("main: a video short of pictures is not tried again 24 h later")
+    _acc, _one, _outs = _set.CF_ACCOUNTS, _sc._cf_one, set(_sc._cf_out)
+    def _refuse(*a):
+        raise _sc.Quota("HTTP 429 daily free allocation")
+    _set.CF_ACCOUNTS, _sc._cf_one = [("a", "t")], _refuse
+    _sc._cf_out.clear()
+    try:
+        _sc._cf("m", "x", [], 1)
+        bad.append("scenes: a refused picture passes as made")
+    except _sc.Quota as _exc:
+        if "HTTP 429" not in str(_exc):
+            bad.append("scenes: the log hides why the pictures were refused")
+    _set.CF_ACCOUNTS, _sc._cf_one = _acc, _one
+    _sc._cf_out.clear(); _sc._cf_out.update(_outs)
     from ytauto import supply as _su   # three videos on the way, whatever the nightly writer does
     _n = datetime(2026, 12, 25, 18, 40, tzinfo=timezone(_td(hours=5, minutes=30)))
     _s = {"a": {"status": "scheduled", "publish_at": "2026-12-26T18:00:00+05:30"}, "b": {"status": "published", "publish_at": "2026-12-25T18:00:00+05:30"},

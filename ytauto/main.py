@@ -22,16 +22,15 @@ from . import audio, editor, motion_engine, publish, qa, runlog, settings, short
 from . import scenes as ai_scenes
 
 
+PICTURES_BACK_S = 24 * 3600
+
+
 def _hold_for_images(storyboard: str, ai: dict, log) -> None:
-    """The free image quota ran out mid-render: hold the board (pending-render.yml) until after the daily reset
-    (Cloudflare 05:30 IST), instead of publishing a photo slideshow."""
-    import calendar
-    import datetime as dt
-    now = dt.datetime.utcnow()
-    nxt = now.replace(hour=0, minute=10, second=0, microsecond=0)         # 05:40 IST: before anything else spends the new quota
-    if nxt <= now:
-        nxt += dt.timedelta(days=1)
-    _hold(storyboard, calendar.timegm(nxt.timetuple()),
+    """The free image quota ran out mid-render: hold the board (pending-render.yml) until the quota is back, instead of
+    publishing a photo slideshow. Cloudflare's free pictures come back about 24 h after they were USED, not at 00:00 UTC (measured:
+    used up 18 Dec 16:00 UTC, still refused 19 Dec 00:22, 03:36 and 09:22, fine at 12:41; the same on 25 Dec at 05:02, with
+    nothing made since midnight). A retry at midnight could come hours too early and render another hour for nothing."""
+    _hold(storyboard, time.time() + PICTURES_BACK_S,
           f"only {ai.get('made')}/{ai.get('planned')} AI images (free quota out)", log)
 
 

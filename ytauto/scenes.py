@@ -87,6 +87,7 @@ _cf_out: set[int] = set()  # indexes into settings.CF_ACCOUNTS whose daily free 
 def _cf(model: str, prompt: str, refs: list[Path], seed: int) -> bytes:
     """Try each configured Cloudflare account in order; an account that hits its daily limit is skipped
     for the rest of the run. Raises Quota only when every account is out."""
+    why = ""
     for idx, (acct, token) in enumerate(settings.CF_ACCOUNTS):
         if idx in _cf_out:
             continue
@@ -94,9 +95,10 @@ def _cf(model: str, prompt: str, refs: list[Path], seed: int) -> bytes:
             data = _cf_one(acct, token, model, prompt, refs, seed)
             stats["providers"][f"cf#{idx}"] = stats["providers"].get(f"cf#{idx}", 0) + 1
             return data
-        except Quota:
+        except Quota as exc:
             _cf_out.add(idx)
-    raise Quota(f"all {len(settings.CF_ACCOUNTS)} cloudflare account(s) used up or not configured")
+            why = f": {exc}"
+    raise Quota(f"all {len(settings.CF_ACCOUNTS)} cloudflare account(s) used up or not configured{why}")
 
 
 def _cf_one(acct: str, token: str, model: str, prompt: str, refs: list[Path], seed: int) -> bytes:
@@ -112,7 +114,8 @@ def _cf_one(acct: str, token: str, model: str, prompt: str, refs: list[Path], se
         resp = requests.post(url, headers=hdr, json={"prompt": prompt[:2000], "steps": 4, "seed": seed}, timeout=180)
     body = resp.text if resp.status_code != 200 else ""  # a 200 body is base64 image data: never pattern-match it
     if resp.status_code in (401, 403, 429) or "4006" in body or "daily free allocation" in body:
-        raise Quota(f"cloudflare account {acct[:6]}…: HTTP {resp.status_code} (quota used up or token invalid)")
+        # the real answer, without the account id (run logs are public): "quota" and "bad token" need different repairs
+        raise Quota(f"HTTP {resp.status_code} {' '.join(body.replace(acct, '').split())[:120]}")
     if resp.status_code >= 400:
         raise RuntimeError(f"{model}: HTTP {resp.status_code} {body[:160]}")
     img = (resp.json().get("result") or {}).get("image")

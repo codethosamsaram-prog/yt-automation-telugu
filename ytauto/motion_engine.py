@@ -176,10 +176,13 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
     # then wait for its clips (they replace the stills of the clip shots).
     if gpu_pull.jobs_for(board):
         chars = board.get("characters") or {}
+        refused: list[str] = []
         for i, b in enumerate(board["beats"]):
             for k, sh in enumerate(b.get("shots") or []):
                 if not sh.get("search") and not (sh.get("video") and sh.get("video_prompt")):
-                    ai_scenes.shot(sh["prompt"], chars, seed=1000 + gpu_pull.seed_beat(b, i) * 10 + k, errors=[])
+                    ai_scenes.shot(sh["prompt"], chars, seed=1000 + gpu_pull.seed_beat(b, i) * 10 + k, errors=refused)
+        if refused:      # 2026-12-25: 126 pictures failed and the log did not say why
+            log.event("scenes", "pictures refused: " + "; ".join(dict.fromkeys(refused))[:900])
         bid = board.get("board_id") or "board"
         gpu_pull.publish(board, bid, log)        # again, in case the early post failed
         got = gpu_pull.wait(board, bid, log)
