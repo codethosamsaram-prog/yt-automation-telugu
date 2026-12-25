@@ -1,7 +1,7 @@
 """Free 24/7 promotion of the channel (owner 2026-12-23: "it should keep on promoting my channel 24/7", ₹0, anonymous).
 
 Runs all day in .github/workflows/promote.yml (and every morning in analytics.yml):
-* `comments`: a mail as soon as a viewer writes a comment (a quick personal reply wins subscribers; the owner answers).
+* viewers' comments are answered by ytauto/replies.py (2026-12-25); what needs a person goes to the owner by mail.
 * `daily`: public full videos get "watch next" links to our closest other public videos; data/promote.json gets fresh search phrases for the script writers (CLAUDE.md, PROMOTION) and the most
   watched Shorts, for the weekly mail only (owner 2026-12-23: no scripts from liked Shorts).
 * `mail`: the weekly numbers, in plain words.
@@ -281,30 +281,6 @@ def in_english(texts: list[str]) -> list[str]:
     return [t if not re.search(r"[\u0c00-\u0c7f]", t) else "A comment in Telugu (open it to read)" for t in texts]
 
 
-def comments(send=None) -> int:
-    """New viewer comments -> one mail with a direct link to each. Only comment ids are stored (public repo)."""
-    from . import uploader
-    if send is None:
-        from .notify import send
-    yt = uploader.service()
-    me = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
-    got = yt.commentThreads().list(part="snippet", allThreadsRelatedToChannelId=me, order="time", maxResults=50).execute()["items"]
-    seen = json.loads(SEEN.read_text(encoding="utf-8")) if SEEN.exists() else []
-    new = [t for t in got if t["id"] not in seen
-           and t["snippet"]["topLevelComment"]["snippet"].get("authorChannelId", {}).get("value") != me]
-    if new:
-        said = in_english([t["snippet"]["topLevelComment"]["snippet"]["textOriginal"][:400] for t in new])
-        li = "".join(f'<li style="margin-bottom:14px">{html.escape(words)}<br>'
-                     f'<a href="https://www.youtube.com/watch?v={t["snippet"].get("videoId", "")}&lc={t["id"]}">Open and reply</a></li>'
-                     for t, words in zip(new, said))
-        send(f"💬 {len(new)} new comment{'s' if len(new) > 1 else ''} on your channel",
-             f"<h2>Viewers wrote to you</h2><ul>{li}</ul><p>A quick reply from the channel helps people subscribe. "
-             "Reply as the channel, never with your own name.</p>")
-        SEEN.write_text(json.dumps([t["id"] for t in new] + seen[:500], indent=0), encoding="utf-8")   # after the mail went out
-    print(f"[promote] {len(new)} new comments")
-    return 0
-
-
 SOURCES = {"SHORTS": "Shorts feed", "YT_SEARCH": "YouTube search", "RELATED_VIDEO": "suggested next to other videos", "SUBSCRIBER": "home page and subscribers",
            "EXT_URL": "OTHER WEBSITES AND APPS", "NO_LINK_OTHER": "direct or unknown", "YT_CHANNEL": "our channel page", "PLAYLIST": "playlists",
            "NOTIFICATION": "notifications", "YT_OTHER_PAGE": "other YouTube pages", "END_SCREEN": "end screens"}
@@ -360,8 +336,6 @@ def main() -> int:
         for q in sys.argv[2:]:
             print(q, "->", suggest(q))
         return 0
-    if cmd == "comments":
-        return comments()
     return mail() if cmd == "mail" else daily(dry="--dry" in sys.argv)
 
 

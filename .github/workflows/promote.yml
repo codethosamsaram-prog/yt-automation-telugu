@@ -36,10 +36,10 @@ jobs:
         if: ${{ !cancelled() }}
         env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
         run: python -m ytauto.report
-      - name: New comments
+      - name: Viewers' comments (a friendly reply; a mail for those that need the owner)
         if: ${{ !cancelled() }}
-        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
-        run: python -m ytauto.promote comments
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", AUTO_REPLY: "${{ vars.AUTO_REPLY }}" }
+        run: python -m ytauto.replies
       - name: Facebook Reels (does nothing until the Page key is saved)
         if: ${{ !cancelled() }}
         env:
@@ -51,5 +51,5 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
-          for f in data/promote.json data/promote_days.json data/promote_seen.json data/site.json data/facebook.json data/autopublish.json data/daily_guard.json data/results.json data/report_state.json; do git add "$f" 2>/dev/null || true; done
+          for f in data/promote.json data/promote_days.json data/promote_seen.json data/replies.json data/site.json data/facebook.json data/autopublish.json data/daily_guard.json data/results.json data/report_state.json; do git add "$f" 2>/dev/null || true; done
           git commit -qm "chore(promote): $(TZ=Asia/Kolkata date +'%F %H:%M') [skip ci]" && bash tools/push_retry.sh || true

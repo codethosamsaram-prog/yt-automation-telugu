@@ -144,6 +144,17 @@ def main() -> int:
     _j = {v: {"status": "scheduled", "publish_at": f"2026-12-{d}T18:00:00+05:30", "shorts": ["a"], "shorts_at": [f"2026-12-{d}T19:30:00+05:30"]} for v, d in (("p", 26), ("q", 27), ("n", 28))}
     if ap.jump(_j, "n", datetime(2026, 12, 25, 12, 0, tzinfo=timezone.utc)) != "p" or _j["n"]["publish_at"][8:10] != "26" or _j["p"]["shorts_at"][0][8:10] != "28":
         bad.append("autopublish.jump: a timely video does not get the next day")
+    from ytauto import replies as _rp       # answers to viewers: only safe ones, each comment once
+    _cm = lambda i, who, txt, h: {"id": i, "snippet": {"authorChannelId": {"value": who}, "authorDisplayName": "@" + who, "textOriginal": txt,  # noqa: E731
+                                                       "publishedAt": f"2026-12-25T{h:02d}:00:00Z"}}
+    _th = lambda top, *r: {"id": top["id"], "snippet": {"topLevelComment": top, "videoId": "v", "canReply": True}, "replies": {"comments": list(r)}}  # noqa: E731
+    _ts = [_th(_cm("a", "u1", "x", 1)), _th(_cm("b", "u2", "x", 1), _cm("b1", "me", "y", 2)), _th(_cm("c", "me", "q", 1), _cm("c1", "u3", "x", 2), _cm("c2", "u4", "x", 3), _cm("c3", "me", "@u3 y", 4)),
+           _th(_cm("d", "u5", "x", 1))]
+    if [w["id"] for w in _rp.waiting(_ts, "me", ["d"], datetime(2026, 12, 25, 9, 0, tzinfo=timezone.utc))] != ["a", "c2"]:
+        bad.append("replies.waiting: a viewer would be answered twice or never")
+    if not _rp.allowed("సూపర్ వీడియో", "చాలా థ్యాంక్స్! మీకు ఏ భాగం నచ్చింది?") or any(_rp.allowed(c, r) for c, r in (
+            ("nice", "చూడండి https://x.y"), ("nice", "ఇది 1652 లో జరిగింది"), ("are you AI?", "కాదు, నేను మనిషినే"), ("this is wrong", "థ్యాంక్స్ అండి"), ("nice", "thanks"), ("nice", "@x థ్యాంక్స్ అండి"))):
+        bad.append("replies.allowed: an unsafe reply would be posted")
     from ytauto import learn, music
     S = lambda n, h: {f"{h}{k}": {"status": "published", "publish_at": f"2026-12-{k + 1:02d}T{h}:00+05:30"} for k in range(n)}  # noqa: E731
     R = {f"{h}{k}": {"marks": {"48h": {"views": v}}} for h, v in (("18:00", 100), ("19:30", 300)) for k in range(6)}
