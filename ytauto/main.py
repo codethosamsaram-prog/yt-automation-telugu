@@ -269,10 +269,10 @@ def main() -> int:
             runlog.add_history({"date": settings.today(), "topic": board["topic"], "title": board["title"],
                                 "status": "upload_failed", "error": str(exc)[:300]})
             if "uploadLimitExceeded" in str(exc) and not args.no_upload:
-                # 2026-12-18 Ramappa: YouTube's daily upload limit. Re-render + upload once 24 h have passed.
-                _hold(args.storyboard, time.time() + 24 * 3600, "YouTube uploadLimitExceeded", log)
+                # 2026-12-18 Ramappa: YouTube's daily upload limit. Tried again after 6 h (the limit is a rolling one; 24 h could cost a day).
+                _hold(args.storyboard, time.time() + 6 * 3600, "YouTube uploadLimitExceeded", log)
                 # a planned hold, not a failure: exit 0 so GitHub sends no failure email (owner 2026-12-22)
-                print("::warning::YouTube daily upload limit: board held 24 h, pending-render uploads it later")
+                print("::warning::YouTube daily upload limit: board held 6 h, pending-render uploads it later")
                 return 0
         return 1
 

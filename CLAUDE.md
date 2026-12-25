@@ -75,7 +75,8 @@ variable `AUTO_PUBLISH=false` (the review email comes back). `python -m ytauto.a
 (`clip_status.GAP_S`), so finished videos get ahead of the calendar. If a day has no video between 12:00 and 17:35 IST, `autopublish fill` (hourly in
 promote.yml) moves the next finished, checked one to that day. Fewer than 4 Shorts = failed once (render again; nothing in the script needs a repair),
 the second time the full video goes out anyway. The publish mail and a second mail after the last Short carry the links to connect each Short to the
-full video. The checks themselves stay: a spare fills the day, never a video with a known mistake.
+full video. `ytauto/supply.py` (hourly in watchdog.yml) keeps 3 videos on the way: it releases the next script itself, sometimes under a
+date a few days ahead, so the nightly writer often finds its date taken and stops. The checks themselves stay: a spare fills the day, never a video with a known mistake.
 
 **LESSONS (owner 2026-12-24: "analyse what is going wrong and what good and learn from mistakes"; `ytauto/learn.py`).** Every video's numbers
 are written down at 24 h, 48 h and 7 days; at 11:30 IST `research/LESSONS.md` is rebuilt. **Read it before writing or choosing a script:**

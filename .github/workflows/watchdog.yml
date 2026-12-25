@@ -40,6 +40,18 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -qm "chore(watchdog): state"
           for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done
+      # owner 2026-12-25 "daily uploading 1 + 4 shorts": always 3 videos on the way (ytauto/supply.py)
+      - name: Keep enough videos on the way
+        if: always()
+        run: |
+          git pull -q --rebase || true
+          python -m ytauto.supply need || exit 0
+          pip install -q -r requirements.txt
+          python -m ytauto.supply run
+          git add -A boards data/pending_clips data/supply.json 2>/dev/null || git add -A boards data/pending_clips
+          git diff --cached --quiet && exit 0
+          git commit -qm "The next script was released, so a video is ready every day"
+          bash tools/push_retry.sh && gh workflow run pendingrender.yml
       # 2026-12-24: GitHub skipped the promoter's own hourly timer for 5+ h, so a new Short spent its first hours without
       # the "watch the full video" comment. Starting it from this chain keeps it about hourly.
       - name: Start the promoter

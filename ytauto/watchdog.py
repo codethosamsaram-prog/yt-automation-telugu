@@ -89,6 +89,15 @@ def _cycle_date(now: datetime) -> str:
     return (now - timedelta(hours=14)).strftime("%Y-%m-%d")   # CLAUDE.md: the cycle starts at 20:00 IST
 
 
+def _released(rel: str, day: str) -> str:
+    """The day a board was released (supply.py may name one a few days ahead), as in logs/history.json."""
+    try:
+        got = json.loads((ROOT / "data" / "supply.json").read_text(encoding="utf-8")).get("released", {}).get(rel)
+    except (OSError, ValueError):
+        got = None
+    return got or day.replace("-", "")
+
+
 def _held() -> set[str]:
     out = set()
     for f in glob.glob(str(ROOT / "data" / "pending_clips" / "*.json")):
@@ -173,7 +182,7 @@ def check(dry: bool = False) -> dict:
         except (OSError, ValueError) as exc:
             alerts.append((f"board:{rel}:json", f"{rel} is not valid JSON ({exc}); it can never render."))
             continue
-        if board.get("preview") or (runlog.already_made(board.get("topic"), day.replace("-", "") if board.get("remake") else "")) or rel in held:
+        if board.get("preview") or (runlog.already_made(board.get("topic"), _released(rel, day) if board.get("remake") else "")) or rel in held:
             continue
         if now - _committed_at(rel) < 40 * 60:
             continue                       # just pushed: script-ready starts its render

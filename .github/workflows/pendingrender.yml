@@ -66,7 +66,7 @@ jobs:
             nb=$(jq -r '.not_before // 0' "$h")
             [ "$(date +%s)" -ge "${nb%.*}" ] || { echo "$sb waits until $(date -d @${nb%.*} -u +%FT%TZ)"; continue; }
             age_h=$(python -c "import time,sys;print(int((time.time()-float(sys.argv[1]))/3600))" "$since")
-            if python -m ytauto.clip_status ready "$sb" || [ "$age_h" -ge 48 ]; then
+            if python -m ytauto.clip_status ready "$sb" || [ "$age_h" -ge 24 ]; then
               echo "starting render for $sb (held ${age_h} h)"
               gh workflow run render.yml -f storyboard="$sb" -f voice=tts
               break

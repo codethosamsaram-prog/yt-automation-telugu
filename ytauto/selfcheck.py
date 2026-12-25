@@ -108,6 +108,17 @@ def main() -> int:
     _m = ap.connect_html("FULL", {"title": "క | Test Telugu", "shorts": ["s1", "s2"], "shorts_at": ["2026-12-25T19:30:00+05:30"] * 2}, {})
     if "youtu.be/FULL" not in _m or any(f"studio.youtube.com/video/{s}/edit" not in _m for s in ("s1", "s2")):
         bad.append("autopublish.connect_html: the publish mail lost a link")
+    from datetime import timedelta as _td
+    from ytauto import supply as _su   # three videos on the way, whatever the nightly writer does
+    _n = datetime(2026, 12, 25, 18, 40, tzinfo=timezone(_td(hours=5, minutes=30)))
+    _s = {"a": {"status": "scheduled", "publish_at": "2026-12-26T18:00:00+05:30"}, "b": {"status": "published", "publish_at": "2026-12-25T18:00:00+05:30"},
+          "f": {"status": "failed", "board": "x", "problems": ["only 2 of 4 Shorts were uploaded"]}}
+    if _su.ahead(_s, [{}], 0, _n) != 2 or _su.lost_shorts(_s, []) != ["f"] or _su.lost_shorts(_s, ["f"]) \
+            or _su.free_name(_n, {"2026-12-25"}) != "2026-12-26" or _su.free_name(_n, {f"2026-12-{d}" for d in range(25, 30)}):
+        bad.append("supply: counts the videos on the way wrongly")
+    _q = {"t1": {"category": "temple", "queue_order": 1}, "s2": {"category": "space", "queue_order": 2}, "t9": {"category": "temple", "queue_order": 9}}
+    if _su.order(_q, {"t1": {"ready": True}, "s2": {"ready": True}, "t9": {"pct": 40}}, "temple") != ["s2", "t1", "t9"]:
+        bad.append("supply.order releases the wrong script first")
     from ytauto import learn, music
     S = lambda n, h: {f"{h}{k}": {"status": "published", "publish_at": f"2026-12-{k + 1:02d}T{h}:00+05:30"} for k in range(n)}  # noqa: E731
     R = {f"{h}{k}": {"marks": {"48h": {"views": v}}} for h, v in (("18:00", 100), ("19:30", 300)) for k in range(6)}
