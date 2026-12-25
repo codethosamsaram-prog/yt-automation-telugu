@@ -26,7 +26,10 @@ jobs:
       - run: pip install -q google-api-python-client google-auth requests numpy pillow   # pillow: learn.py reads thumb_v3
       - name: Links between videos + numbers
         run: python -m ytauto.promote daily
-      - name: Newly public videos (question comment, short mail)
+      - name: A video for today, always (the next finished one moves up if today is empty)
+        if: ${{ !cancelled() }}
+        run: python -m ytauto.autopublish fill
+      - name: Newly public videos (question comment, mail with the links to connect the Shorts)
         if: ${{ !cancelled() }}
         run: python -m ytauto.autopublish after
       - name: The 6-hour mail about likes and subscribers (03, 09, 15, 21 IST)
@@ -48,5 +51,5 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
-          for f in data/promote.json data/promote_days.json data/promote_seen.json data/site.json data/facebook.json data/autopublish.json data/results.json data/report_state.json; do git add "$f" 2>/dev/null || true; done
+          for f in data/promote.json data/promote_days.json data/promote_seen.json data/site.json data/facebook.json data/autopublish.json data/daily_guard.json data/results.json data/report_state.json; do git add "$f" 2>/dev/null || true; done
           git commit -qm "chore(promote): $(TZ=Asia/Kolkata date +'%F %H:%M') [skip ci]" && bash tools/push_retry.sh || true

@@ -1,6 +1,7 @@
 """Publishing without the owner (owner 2026-12-24: "from tomorrow don't ask my permission to publish, you only publish").
 
     python -m ytauto.autopublish check --art DIR [--dry]   # publish.yml, after every render: check the video, then schedule it
+    python -m ytauto.autopublish fill                      # promote.yml, hourly: today has no video -> the next finished one moves to today
     python -m ytauto.autopublish after                     # promote.yml, hourly: question comment + "published" mail
     python -m ytauto.autopublish status                    # what is planned, public, failed
 
@@ -30,6 +31,8 @@ STATE = settings.ROOT / "data" / "autopublish.json"
 FULL_AT = (18, 0)            # learn.next_hour() tries 19:30 too after 6 videos
 SHORTS_AT = [(0, 19, 30), (0, 21, 0), (1, 13, 0), (1, 16, 0)]   # (days after the full video, hour, minute) IST
 MIN_SCORE = 70
+SHORTS = 4                                          # owner 2026-12-25: one full video and 4 Shorts, every day
+GUARD = settings.ROOT / "data" / "daily_guard.json"  # days he was told that no video is ready
 MAX_WRONG = 1            # confirmed wrong pictures allowed in ~60 looked at
 LOOK_AT, BATCH = 60, 12
 FORBIDDEN = re.compile(r"n[ai]{1,2}za+m|నిజాం|నిజాము|నైజాం", re.I)   # owner 2026-12-21, as in writer.py
@@ -203,6 +206,9 @@ def _seconds(p: Path) -> float:
     return float(r.stdout.strip() or 0)
 
 
+FEW = "only {} of 4 Shorts were uploaded"
+
+
 def problems(art: Path, run_id: str, pub: dict, title: str, vids: list[dict]) -> tuple[list[str], bool, dict]:
     """(what is wrong, could every check run?, details). An empty list + True = publish."""
     out, sure = [], True
@@ -239,8 +245,8 @@ def problems(art: Path, run_id: str, pub: dict, title: str, vids: list[dict]) ->
         out.append(f"another copy of this story is already scheduled ({twin})")
     if not pub.get("thumbnail_set"):
         out.append("the thumbnail was not set")
-    if not pub.get("shorts"):
-        out.append("no Shorts were uploaded")
+    if (n := len(pub.get("shorts") or [])) < SHORTS:
+        out.append(FEW.format(n))
     topic, work = str(board.get("topic") or title), art / "look"
     wrong = look(o / "final_video.mp4", video_frames(props, board), topic, work)
     for s in sorted(o.glob("short_*.mp4")):
@@ -310,6 +316,10 @@ def check(art: Path, run_id: str, number: str, dry: bool = False, send=None) -> 
     vids = promote.channel(yt)[1]
     bad, sure, info = problems(art, run_id, pub, title, vids)
     print(f"[publish] {title}\n[publish] score {info['score']}, wrong pictures: {json.dumps(info['wrong_pictures'], ensure_ascii=False)}")
+    few = FEW.format(len(pub.get("shorts") or []))
+    if bad == [few] and pub.get("shorts") and any(r["topic"] == info["topic"] and r["status"] == "failed" for v, r in st.items() if v != vid):
+        print(f"[publish] {few} again: the full video is fine, so the day is not left empty for a Short")
+        bad = []
     for b in bad:
         print(f"[publish] PROBLEM: {b}")
     shorts = [s["video_id"] for s in pub.get("shorts") or []]
@@ -358,17 +368,106 @@ def _mail_failed(rec: dict, vid: str, send=None) -> None:
          + f'</ul><p><a href="https://youtu.be/{vid}">Watch it (private)</a></p>')
 
 
+def next_up(st: dict, now: datetime) -> str | None:
+    """The finished, checked video that would go public next after today."""
+    later = {v: datetime.fromisoformat(r["publish_at"]) for v, r in st.items() if r["status"] == "scheduled"}
+    later = {v: t for v, t in later.items() if t.astimezone(settings.TZ).date() > now.date()}
+    return min(later, key=later.get) if later else None
+
+
+def fill(send=None, now: datetime | None = None) -> int:
+    """No full video today (its checks failed): the next finished one moves to today's hour. It passed every check already.
+    Nothing finished either: one mail, once a day."""
+    from . import promote, uploader
+    now = (now or datetime.now(settings.TZ)).astimezone(settings.TZ)
+    if not 12 <= now.hour < 18 or (now.hour, now.minute) > (17, 35):
+        print("[publish] fill: only between 12:00 and 17:35 IST")
+        return 0
+    st = load()
+    if any(r.get("publish_at") and r["status"] in ("scheduled", "published") and datetime.fromisoformat(r["publish_at"]).date() == now.date()
+           for r in st.values()):
+        print("[publish] fill: today has its video")
+        return 0
+    yt = uploader.service()
+    vids = promote.channel(yt)[1]
+    short = {v["id"]: v["short"] for v in vids}
+    taken = _taken(yt, vids)
+    day = lambda t: t.astimezone(settings.TZ).date()  # noqa: E731
+    if any(not short[v] and day(t) == now.date() for v, t in taken.items()) or any(
+            v["public"] and not v["short"] and day(datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))) == now.date() for v in vids):
+        print("[publish] fill: today has its video (set by hand)")
+        return 0
+    vid = next_up(st, now)
+    if vid and vid in taken:
+        r = st[vid]
+        others = {v: t for v, t in taken.items() if v != vid and v not in r["shorts"]}
+        full, times = plan(len(r["shorts"]), list(others.values()), now, fulls=[t for v, t in others.items() if not short.get(v)])
+        if full.date() == now.date():
+            for s, t in zip(r["shorts"], times):
+                _schedule(yt, s, t)
+            _schedule(yt, vid, full)
+            r.update(publish_at=full.isoformat(), shorts_at=[t.isoformat() for t in times], moved=now.isoformat(timespec="minutes"))
+            save(st)
+            print(f"[publish] fill: {vid} moved to today {full:%H:%M} IST")
+            return 0
+    told = json.loads(GUARD.read_text(encoding="utf-8")) if GUARD.exists() else []
+    if str(now.date()) not in told:
+        if send is None:
+            from .notify import send
+        send("⚠️ No video is ready for today", "<p>Today's video did not pass its checks and no finished spare is waiting. The robot keeps "
+             "trying until 17:35 IST. I do not publish a video with a known mistake.</p>")
+        GUARD.write_text(json.dumps((told + [str(now.date())])[-60:]) + "\n", encoding="utf-8")
+    print("[publish] fill: nothing finished to move to today")
+    return 0
+
+
+def connect_html(vid: str, r: dict, names: dict[str, str]) -> str:
+    """The full video's link and, for every Short, the page where it is connected to it (YouTube has no API for that)."""
+    from . import notify
+    full = html.escape(notify.name(r["title"]))
+    rows = "".join(
+        f"<li><b>{html.escape(notify.name(names.get(s, '')) or f'Short {k}')}</b> ({datetime.fromisoformat(t):%d %b, %H:%M} IST)<br>"
+        f'<a href="https://studio.youtube.com/video/{s}/edit">Connect it to the full video</a> &nbsp;|&nbsp; '
+        f'<a href="https://youtube.com/shorts/{s}">Watch it</a></li>' for k, (s, t) in enumerate(zip(r["shorts"], r["shorts_at"]), 1))
+    return (f'<h3>Full video</h3><p><a href="https://youtu.be/{vid}">{full}</a><br>https://youtu.be/{vid}</p>'
+            f"<h3>Its {len(r['shorts'])} Shorts</h3><ol>{rows}</ol>"
+            f"<p><b>To connect a Short:</b> open its link with the channel's account, find <b>Related video</b>, choose <b>{full}</b>, press "
+            "<b>Save</b>. If a Short is not public yet and the choice is missing, do it after its time above.</p>")
+
+
+def _names(yt, ids: list[str]) -> dict[str, tuple[str, bool]]:
+    return {v["id"]: (v["snippet"]["title"], v["status"]["privacyStatus"] == "public")
+            for v in yt.videos().list(part="snippet,status", id=",".join(ids)).execute()["items"]} if ids else {}
+
+
+def remind(yt, st: dict, send, now: datetime) -> None:
+    """When the last Short is out: one mail to connect any that are still missing."""
+    for vid, r in st.items():
+        if r["status"] != "published" or r.get("shorts_mailed") or not r.get("shorts_at"):
+            continue
+        last = max(datetime.fromisoformat(t) for t in r["shorts_at"])
+        if not last <= now <= last + timedelta(days=2):
+            continue
+        got = _names(yt, r["shorts"])
+        live = sum(p for _, p in got.values())
+        r["shorts_mailed"] = True
+        save(st)
+        send(f"🔗 {live} of {len(r['shorts'])} Shorts are public: connect them to the full video",
+             "<p>If you already connected all of them, there is nothing to do.</p>" + connect_html(vid, r, {k: t for k, (t, _) in got.items()}))
+
+
 def after(send=None) -> int:
-    """Once a scheduled video is public: the question comment under it, then one short mail."""
+    """Once a scheduled video is public: the question comment under it, then the mail with every link; a second mail after its last Short."""
     from . import notify, uploader
     st = load()
     due = {v: r for v, r in st.items() if r["status"] == "scheduled" and datetime.fromisoformat(r["publish_at"]) <= datetime.now(settings.TZ)}
-    if not due:
-        print("[publish] nothing newly public")
-        return 0
     if send is None:
         from .notify import send
     yt = uploader.service()
+    remind(yt, st, send, datetime.now(settings.TZ))
+    if not due:
+        print("[publish] nothing newly public")
+        return 0
     now = {v["id"]: v for v in yt.videos().list(part="status", id=",".join(due)).execute()["items"]}
     me = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
     for vid, r in due.items():
@@ -387,9 +486,8 @@ def after(send=None) -> int:
         r["status"] = "published"
         save(st)          # before the mail: a mail error must not send it again every hour
         send(f"✅ Published: {notify.name(r['title'])[:70]}",
-             f"<h2>{html.escape(r['title'])}</h2><p>Your new video is public. It passed every check; nothing to do.</p>"
-             f'<p><a href="https://youtu.be/{vid}">Watch it</a></p><p>Its Shorts follow by themselves: '
-             + ", ".join(f"{datetime.fromisoformat(t):%d %b %H:%M}" for t in r["shorts_at"]) + " IST.</p>")
+             "<p>Your new video is public. It passed every check. Its Shorts go public by themselves at the times below.</p>"
+             + connect_html(vid, r, {k: t for k, (t, _) in _names(yt, r["shorts"]).items()}))
     return 0
 
 
@@ -397,7 +495,7 @@ def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["check", "after", "status"])
+    ap.add_argument("cmd", choices=["check", "fill", "after", "status"])
     ap.add_argument("--art", type=Path, default=Path("art"))
     ap.add_argument("--run", default=os.getenv("RUN", ""))
     ap.add_argument("--number", default=os.getenv("NUM", ""))
@@ -405,6 +503,8 @@ def main() -> int:
     a = ap.parse_args()
     if a.cmd == "check":
         return check(a.art, a.run, a.number, a.dry)
+    if a.cmd == "fill":
+        return fill()
     if a.cmd == "after":
         return after()
     for v, r in load().items():

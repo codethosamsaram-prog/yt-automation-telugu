@@ -71,6 +71,12 @@ cause and renders once more; a second failure mails the owner and the channel go
 failed check, never lower a check to get a video out, never publish the old Kailasa uploads zrCWZR-gFb8 and 1wJZg8MFvoY. Off switch: repo
 variable `AUTO_PUBLISH=false` (the review email comes back). `python -m ytauto.autopublish status` shows everything.
 
+**ONE VIDEO + 4 SHORTS EVERY DAY (owner 2026-12-25 "at any cost one video should be published and 4 shorts").** Waiting scripts are made 12 h apart
+(`clip_status.GAP_S`), so finished videos get ahead of the calendar. If a day has no video between 12:00 and 17:35 IST, `autopublish fill` (hourly in
+promote.yml) moves the next finished, checked one to that day. Fewer than 4 Shorts = failed once (render again; nothing in the script needs a repair),
+the second time the full video goes out anyway. The publish mail and a second mail after the last Short carry the links to connect each Short to the
+full video. The checks themselves stay: a spare fills the day, never a video with a known mistake.
+
 **LESSONS (owner 2026-12-24: "analyse what is going wrong and what good and learn from mistakes"; `ytauto/learn.py`).** Every video's numbers
 are written down at 24 h, 48 h and 7 days; at 11:30 IST `research/LESSONS.md` is rebuilt. **Read it before writing or choosing a script:**
 follow the **Sure** lines, use **Hint** lines only to choose between two equal ideas, repeat what works in about 4 videos of 5 and try

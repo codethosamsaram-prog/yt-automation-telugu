@@ -240,15 +240,20 @@ def main() -> int:
                     shutil.copy(v, tdir / f"{v.stem[-1]}.jpg")
                 pub["shorts"] = []
                 for r in made_shorts:
-                    try:
-                        sp = uploader.upload(Path(r["file"]), None, title=shorts.upload_title(r, board),
-                                             description=shorts.description(r, board, pub["url"]),
-                                             tags=board["tags"][:10] + ["Shorts"],
-                                             synthetic=any(c.get("ai") for c in credits), log=log)
-                        pub["shorts"].append({"video_id": sp["video_id"], "url": sp["url"], "title": r["title"],
-                                              "file": Path(r["file"]).name, "full_url": pub["url"]})
-                    except Exception as exc:  # noqa: BLE001 - a Short never fails the long video
-                        log.event("shorts", f"short {r['n']} upload failed: {exc}")
+                    for attempt in range(3):       # owner 2026-12-25: 4 Shorts every day, so a hiccup is tried again
+                        try:
+                            sp = uploader.upload(Path(r["file"]), None, title=shorts.upload_title(r, board),
+                                                 description=shorts.description(r, board, pub["url"]),
+                                                 tags=board["tags"][:10] + ["Shorts"],
+                                                 synthetic=any(c.get("ai") for c in credits), log=log)
+                            pub["shorts"].append({"video_id": sp["video_id"], "url": sp["url"], "title": r["title"],
+                                                  "file": Path(r["file"]).name, "full_url": pub["url"]})
+                            break
+                        except Exception as exc:  # noqa: BLE001 - a Short never fails the long video
+                            log.event("shorts", f"short {r['n']} upload failed (try {attempt + 1}): {exc}")
+                            if "uploadLimitExceeded" in str(exc):
+                                break
+                            time.sleep(20 * (attempt + 1))
                 # which file is which Short: the Facebook poster needs it (ytauto/facebook.py)
                 (settings.OUTPUT / "shorts.json").write_text(json.dumps(pub["shorts"], ensure_ascii=False), encoding="utf-8")
             log.set("youtube", pub)

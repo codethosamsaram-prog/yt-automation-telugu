@@ -101,6 +101,13 @@ def main() -> int:
     full, sh = ap.plan(4, [datetime(2026, 12, 25, 12, 30, tzinfo=timezone.utc)], datetime(2026, 12, 25, 4, 0, tzinfo=timezone.utc))
     if [f"{t:%d %H:%M}" for t in (full, *sh)] != ["26 18:00", "26 19:30", "26 21:00", "27 13:00", "27 16:00"]:
         bad.append(f"autopublish.plan gives wrong times: {full} {sh}")
+    _u = {"a": {"status": "scheduled", "publish_at": "2026-12-28T18:00:00+05:30"}, "b": {"status": "scheduled", "publish_at": "2026-12-27T18:00:00+05:30"},
+          "c": {"status": "failed"}, "d": {"status": "published", "publish_at": "2026-12-25T18:00:00+05:30"}}
+    if ap.next_up(_u, datetime(2026, 12, 26, 9, 0, tzinfo=timezone.utc)) != "b" or ap.next_up({"c": _u["c"]}, datetime(2026, 12, 26, 9, 0, tzinfo=timezone.utc)):
+        bad.append("autopublish.next_up: an empty day would not get the next finished video")
+    _m = ap.connect_html("FULL", {"title": "క | Test Telugu", "shorts": ["s1", "s2"], "shorts_at": ["2026-12-25T19:30:00+05:30"] * 2}, {})
+    if "youtu.be/FULL" not in _m or any(f"studio.youtube.com/video/{s}/edit" not in _m for s in ("s1", "s2")):
+        bad.append("autopublish.connect_html: the publish mail lost a link")
     from ytauto import learn, music
     S = lambda n, h: {f"{h}{k}": {"status": "published", "publish_at": f"2026-12-{k + 1:02d}T{h}:00+05:30"} for k in range(n)}  # noqa: E731
     R = {f"{h}{k}": {"marks": {"48h": {"views": v}}} for h, v in (("18:00", 100), ("19:30", 300)) for k in range(6)}
