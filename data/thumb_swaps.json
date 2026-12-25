@@ -79,5 +79,13 @@
   ],
   "settled": true,
   "yt_ab_test": "YouTube A/B test since 2026-12-24 18:45 IST, up to 14 days: b (clean) vs a (full design); swap() must not touch it"
+ },
+ "JntTY5mRFyU": {
+  "current": "a",
+  "history": []
+ },
+ "8-miXoeIRJM": {
+  "current": "a",
+  "history": []
  }
 }
