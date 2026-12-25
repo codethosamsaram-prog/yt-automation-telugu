@@ -464,7 +464,16 @@ def connect_html(vid: str, r: dict, names: dict[str, str]) -> str:
     return (f'<h3>Full video</h3><p><a href="https://youtu.be/{vid}">{full}</a><br>https://youtu.be/{vid}</p>'
             f"<h3>Its {len(r['shorts'])} Shorts</h3><ol>{rows}</ol>"
             f"<p><b>To connect a Short:</b> open its link with the channel's account, find <b>Related video</b>, choose <b>{full}</b>, press "
-            "<b>Save</b>. If a Short is not public yet and the choice is missing, do it after its time above.</p>")
+            "<b>Save</b>. If a Short is not public yet and the choice is missing, do it after its time above.</p>" + series_html(full))
+
+
+def series_html(full: str) -> str:
+    """A "watch series" button on the Shorts needs one click per playlist in Studio (ytauto/series.py); no API for it."""
+    return ("<p><b>Turn these Shorts into a series (once, on a computer):</b> "
+            '<a href="https://studio.youtube.com/channel/UCXIdEeUI2WZHloizHIJRRIQ/playlists">open your playlists in Studio</a>, '
+            f"find the one for <b>{full}</b> whose name ends in <b>Shorts</b>, open its <b>Options</b> and choose <b>Add show features</b>. "
+            "Viewers then get a <b>Watch series</b> button on each Short. If the playlist is not there yet, look again the next day; "
+            "if the choice is missing, skip it.</p>")
 
 
 def end_screen_html(vid: str) -> str:

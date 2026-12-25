@@ -4,6 +4,15 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 01:18 (the "watch series" button on Shorts)
+- Found: Shorts bring nearly all views (13 public, about 12,000) but about 1 subscriber per 1,000, and links under them cannot be tapped. The robot already makes a
+  Shorts-only playlist per story, but YouTube's "watch series" button needs "Add show features" by hand (YouTube Help 16590581), and no mail ever asked for it.
+- Changed (ytauto/autopublish.py): the mail that asks to connect the Shorts now also gives this step with a link to the playlists. Nothing viewers see changes by itself.
+- Will see: Shorts-to-Shorts viewing inside a story and new subscribers per 1,000 Shorts views after the owner does it. Small numbers, a hint only.
+- Rejected: a new channel trailer video (needs a render); changing opening lines of the next three queued scripts (read, nothing clearly weak); Yaganti thumbnail
+  red-box line with "!" (allowed by the code); search words for queued videos (titles already carry what people type).
+- For the owner: in Studio open Content, then Playlists, and for each playlist whose name ends in "Shorts" open Options and choose "Add show features", so viewers get a "Watch series" button (skip it if the choice is missing).
+
 ## 2026-12-25 23:30 (Shorts end on a question)
 - Found: most queued Shorts ended on a finished line, so nothing sent the viewer to the full video (Shorts bring about 1 subscriber per 1,000 views): all 4 of Barbarika and Ashwatthama, 3 of Gandikota, and more in later scripts.
 - Changed: one short open question, answered in the full video, added to the last line of those 11 Shorts (both narration lines; clips unchanged). ytauto/writer.py now warns when a Short ends without a question.
