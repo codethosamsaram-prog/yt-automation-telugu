@@ -86,6 +86,11 @@ The plan: ONE timely topic (`timely`, written first, released first, published i
 test, a wish for the script writer (`note_writer`), one for the improver (`note_improver`) and its own `next_task`. **It is a plan, not an order:** the rules
 here, the proof rules, the FOCUS, the thumbnail test and every check win over it. The Sunday mail says what it tried.
 
+**GROWTH WORKER (owner 2026-12-25: "every 2 hours ... find ways to improve followers").** A cloud Claude, every 2 hours at :15, finds the weakest link between
+"sees the thumbnail" and "subscribes" and makes ONE improvement on a branch `improve/<date-time>-publish-grow-<word>` (improve.yml checks and merges it). Its
+notebook is `research/GROWTH_LOG.md`: read it before you try an idea, never repeat one. The growth manager plans (topics, order, tests) and reads the
+`For the manager` lines there; the worker never edits `data/manager.json`, never touches a video that is on YouTube and never disturbs a running test.
+
 **PROBLEM FIXER (owner 2026-12-25: "if there is any issue that needs Claude, send that to the cloud Claude so that it can solve"; `ytauto/problems.py`).**
 What the watchdog can't fix goes to `data/problems/open.json`, and that push wakes a cloud Claude. It repairs the cause on a branch
 `improve/<YYYYMMDD>-publish-fix-<word>` (improve.yml checks and merges it) and answers in `data/problems/answers.json`: `fixed`, `wait` (it clears by itself)
