@@ -173,19 +173,15 @@ def _add(usd: float, clips: int, gpu: str) -> None:
 
 
 def _next_queued() -> str | None:
-    """board id of the queued script that is released next (lowest queue_order)."""
-    best = None
-    for f in sorted((ROOT / "boards" / "queue").glob("*.json")):
-        try:
-            b = json.loads(f.read_text(encoding="utf-8"))
-        except (OSError, ValueError):
-            continue
-        if b.get("remake"):
+    """board id of the new script that is released next (the supply keeper's own order). One script only: the owner's money."""
+    sys.path.insert(0, str(ROOT))
+    from ytauto import runlog, supply
+    for rel in supply.line():
+        b = json.loads((ROOT / rel).read_text(encoding="utf-8"))
+        if b.get("remake") or runlog.already_made(b.get("topic")):
             continue                       # its clips are all made: make those of the next new story
-        k = (float(b.get("queue_order") or 999), f.stem)
-        if best is None or k < best[0]:
-            best = (k, b.get("clip_board") or f.stem)
-    return best[1] if best else None
+        return b.get("clip_board") or Path(rel).stem
+    return None
 
 
 def todo(limit: int) -> list[dict]:
@@ -202,7 +198,7 @@ def todo(limit: int) -> list[dict]:
         pass
     q = [b for b in clipstore.queue(limit=10)["queue"] if b["board"] not in invalid]
     # owner 2026-12-18 evening "reduce Modal usage": boards that are due to render; owner 2026-12-20 "never trust
-    # Kaggle": plus the NEXT queued script (lowest queue_order), so the next release renders at once. The monthly
+    # Kaggle": plus the NEXT queued script (supply.line), so the next release renders at once. The monthly
     # $ cap (BUDGET) still stops everything.
     nxt = _next_queued()
     q = [b for b in q if b["board"] in due or b["board"] == nxt]

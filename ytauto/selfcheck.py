@@ -130,6 +130,9 @@ def main() -> int:
     _q = {"t1": {"category": "temple", "queue_order": 1}, "s2": {"category": "space", "queue_order": 2}, "t9": {"category": "temple", "queue_order": 9}}
     if _su.order(_q, {"t1": {"ready": True}, "s2": {"ready": True}, "t9": {"pct": 40}}, "temple") != ["s2", "t1", "t9"]:
         bad.append("supply.order releases the wrong script first")
+    _l = _su.line()
+    if len(_l) != len(set(_l)) or len(_l) != len(list((_su.ROOT / "boards" / "queue").glob("*.json"))):
+        bad.append("supply.line loses or repeats a queued script")
     from datetime import date as _date
     from ytauto import manager as _mg       # the growth manager may only plan, one test at a time
     _d, _ok = _date(2026, 12, 25), {"id": "t1", "started": "2026-12-25", "kind": "topic", "what": "x", "expect": "y", "status": "running"}

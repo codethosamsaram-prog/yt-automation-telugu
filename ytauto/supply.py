@@ -1,6 +1,7 @@
 """Always enough videos on the way (owner 2026-12-25: "figure out a way for daily uploading 1 + 4 shorts").
 
     python -m ytauto.supply need     # exit 0 = a script must be released (only the standard library + requests needed)
+    python -m ytauto.supply line     # the queued scripts, in the order they will be released
     python -m ytauto.supply run      # release it / render again what lost Shorts to the upload limit (watchdog.yml, hourly)
 
 One full video goes public a day. This keeps AHEAD of them scheduled, being made or waiting, whatever the nightly writer does: it
@@ -67,6 +68,22 @@ def order(queue: dict[str, dict], clips: dict[str, dict], last_category: str, fi
     return sorted(queue, key=key)
 
 
+def line() -> list[str]:
+    """Every queued script in the order it will be released. The first pictures and the paid clips follow it too (2026-12-25: they went by
+    alphabet and by queue_order, so Voyager and Sangameswaram, next in line, had no clip at all)."""
+    boards = ROOT / "boards"
+    queue = {f.relative_to(ROOT).as_posix(): _load(f, {}) for f in (boards / "queue").glob("*.json")}
+    clips = _load(ROOT / "data" / "clip_status.json", {}).get("boards", {})
+    days = sorted(f.stem for f in boards.glob("20??-??-??.json"))
+    last = _load(boards / f"{days[-1]}.json", {}).get("category", "") if days else ""
+    out = []
+    while queue:
+        rel = order(queue, clips, last, manager.first_slugs())[0]
+        last = queue.pop(rel).get("category", "")
+        out.append(rel)
+    return out
+
+
 def _head(title: str) -> str:
     return title.split("|")[0].strip()
 
@@ -116,6 +133,9 @@ def lost_shorts(state: dict, again: list[str]) -> list[str]:
 def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
+    if sys.argv[1:] == ["line"]:
+        print("\n".join(line()))
+        return 0
     now, state, st = datetime.now(settings.TZ), autopublish.load(), _load(STATE, {})
     if os.getenv("AUTO_PUBLISH") == "false":
         print("[supply] publishing is switched off")
