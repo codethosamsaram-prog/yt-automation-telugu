@@ -1,0 +1,9 @@
+[
+ {
+  "id": "pictures:2026-12-23:1798243800",
+  "family": "pictures:2026-12-23",
+  "at": 1798192630,
+  "what": "boards/2026-12-23.json is held: only 22/70 AI images (free quota out). It tries again by itself after the reset. Make that try succeed: find what used the free pictures, or put checked real photos (exact Commons files) in place of plain AI stills.",
+  "errors": ""
+ }
+]
