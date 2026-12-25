@@ -5,8 +5,8 @@ gemini-2.5-flash-preview-tts, chai-storyteller style prompt) -> he picked Charon
 not a clone of any real person.
 
 Free tier is small (about 3 requests/min and ~10 requests/day PER MODEL), so:
-  * one request reads a whole chapter (up to PASSAGE_CHARS characters): ~6-7 requests per 12-min video, and the
-    delivery stays continuous across lines,
+  * the opening is one request, the rest is packed up to PASSAGE_CHARS characters (2026-12-25; it was one per chapter, 6-8 a
+    video, so no spare video fitted in a day): ~5 requests per 12-min video, so two videos a day fit,
   * every passage is cached in cache/gemini_tts/ by (model, voice, style, text) -> a re-render costs no quota,
   * one fixed model (MODELS); when it can't finish, cloud_takes holds the board and the next try reuses the cache.
 The passage is cut back into beat_NN.wav with the MMS forced aligner (ytauto.align); if alignment fails, at the
@@ -92,14 +92,15 @@ def next_reset(now: float | None = None) -> float:
     return datetime(day.year, day.month, day.day, 0, 10, tzinfo=tz).timestamp()
 
 
-def passages(board: dict) -> list[list[tuple[str, str]]]:
-    """Consecutive lines of one chapter, <= PASSAGE_CHARS characters: [[(beat_NN, text), ...], ...]."""
+def passages(board: dict, packed: bool = True) -> list[list[tuple[str, str]]]:
+    """Consecutive lines, <= PASSAGE_CHARS characters: [[(beat_NN, text), ...], ...]. The first chapter stays alone (it has its own
+    style note); packed=False also breaks at every other chapter (the layout before 2026-12-25, may still be in the cache)."""
     out: list[list[tuple[str, str]]] = []
     prev = object()
     for i, b in enumerate(board["beats"]):
         text = re.sub(r"\s+", " ", b["narration"]).strip()
         cur = out[-1] if out else None
-        if cur is None or b.get("chapter") != prev or sum(len(t) for _, t in cur) + len(text) > PASSAGE_CHARS:
+        if cur is None or (b.get("chapter") != prev and (not packed or len(out) == 1)) or sum(len(t) for _, t in cur) + len(text) > PASSAGE_CHARS:
             out.append([])
         out[-1].append((f"beat_{i:02d}", text))
         prev = b.get("chapter")
@@ -297,11 +298,18 @@ def _wav(y: np.ndarray) -> bytes:
     return buf.getvalue()
 
 
+def layout(board: dict, model: str) -> list[list[tuple[str, str]]]:
+    """The packing that needs the fewest new requests: a video begun with the old one may be cheaper to finish that way."""
+    def new(ps):
+        return sum(not _cache_path(model, "\n".join(t for _, t in p), STYLE if k else STYLE_OPENING).exists() for k, p in enumerate(ps))
+    return min((passages(board), passages(board, packed=False)), key=new)
+
+
 def synthesize_zip(board: dict) -> bytes:
     """beat_NN.wav for every narration line (the same zip the other TTS engines hand to cloud_takes.install).
     ONE model per video (owner 2026-12-22: one voice everywhere): if a model runs out partway, the whole video starts
     again on the next model (its own cache entries are reused)."""
-    todo, why = passages(board), []
+    todo, why = layout(board, MODELS[0]), []
     print(f"[gemini-tts] {sum(len(p) for p in todo)} lines in {len(todo)} passages, voice {VOICE}", flush=True)
     for model in MODELS:
         if model in _dead:

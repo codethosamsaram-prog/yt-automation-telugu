@@ -66,8 +66,8 @@ only real mistakes; the improver changes nothing else that viewers can see.
 `publish.yml`).** After every render the finished video is checked: QA, critic score 70+, no forbidden name, captions = voice, same
 numbers in badge and list, about 60 pictures + every Short looked at twice, story not already public. All fine = scheduled for the
 next free 18:00 IST, its 4 Shorts at 19:30, 21:00 and next day 13:00, 16:00 (YouTube keeps the times). Anything wrong = it stays
-private and `data/autopublish.json` says why (`status: failed`, `problems`). The 14:00 IST routine ("Publisher check") repairs the
-cause and renders once more; a second failure mails the owner and the channel goes on with the next video. Never publish around a
+private and `data/autopublish.json` says why (`status: failed`, `problems`). The 14:00 and 22:00 IST routine ("Publisher check") repairs the
+cause and renders again, up to 3 repairs per topic (owner 2026-12-25); then the owner gets a mail and the channel goes on with the next video. Never publish around a
 failed check, never lower a check to get a video out, never publish the old Kailasa uploads zrCWZR-gFb8 and 1wJZg8MFvoY. Off switch: repo
 variable `AUTO_PUBLISH=false` (the review email comes back). `python -m ytauto.autopublish status` shows everything.
 
@@ -76,7 +76,8 @@ variable `AUTO_PUBLISH=false` (the review email comes back). `python -m ytauto.a
 promote.yml) moves the next finished, checked one to that day. Fewer than 4 Shorts = failed once (render again; nothing in the script needs a repair),
 the second time the full video goes out anyway. The publish mail and a second mail after the last Short carry the links to connect each Short to the
 full video. `ytauto/supply.py` (hourly in watchdog.yml) keeps 3 videos on the way: it releases the next script itself, sometimes under a
-date a few days ahead, so the nightly writer often finds its date taken and stops. The checks themselves stay: a spare fills the day, never a video with a known mistake.
+date a few days ahead, so the nightly writer often finds its date taken and stops. The free voice gives ~10 requests a day: `gemini_tts.passages` packs a video into ~5 (never
+break it up again, two videos a day must fit). `autopublish connect` lists the Shorts still to connect in Studio. The checks themselves stay: a spare fills the day, never a video with a known mistake.
 
 **LESSONS (owner 2026-12-24: "analyse what is going wrong and what good and learn from mistakes"; `ytauto/learn.py`).** Every video's numbers
 are written down at 24 h, 48 h and 7 days; at 11:30 IST `research/LESSONS.md` is rebuilt. **Read it before writing or choosing a script:**

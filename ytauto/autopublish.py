@@ -3,12 +3,13 @@
     python -m ytauto.autopublish check --art DIR [--dry]   # publish.yml, after every render: check the video, then schedule it
     python -m ytauto.autopublish fill                      # promote.yml, hourly: today has no video -> the next finished one moves to today
     python -m ytauto.autopublish after                     # promote.yml, hourly: question comment + "published" mail
+    python -m ytauto.autopublish connect [ID ...]          # public Shorts still to connect in Studio; with ids: these are connected now
     python -m ytauto.autopublish status                    # what is planned, public, failed
 
 The full video goes public at 18:00 IST (best hour measured on 450 videos of 14 Telugu channels, 2026-12-24), its Shorts
 at 19:30, 21:00 and the next day 13:00, 16:00. YouTube's own scheduler (publishAt) keeps the times, so nothing of ours has
 to run at that moment. A video with a failed check is NOT scheduled: it stays private, data/autopublish.json says why, the
-14:00 IST routine repairs it and renders it once more; a second failure mails the owner.
+14:00 / 22:00 IST routine repairs it and renders it again, up to REPAIRS times; after that the owner gets a mail.
 Off switch: repo variable AUTO_PUBLISH=false (the review email with "Yes, publish" comes back).
 """
 
@@ -31,6 +32,8 @@ STATE = settings.ROOT / "data" / "autopublish.json"
 FULL_AT = (18, 0)            # learn.next_hour() tries 19:30 too after 6 videos
 SHORTS_AT = [(0, 19, 30), (0, 21, 0), (1, 13, 0), (1, 16, 0)]   # (days after the full video, hour, minute) IST
 MIN_SCORE = 70
+REPAIRS = 3                                         # owner 2026-12-25: 3 tries to repair a failed video (was 1)
+CONNECTED = settings.ROOT / "data" / "connected.json"   # Shorts whose Related video is set (Claude in his Chrome, daily)
 SHORTS = 4                                          # owner 2026-12-25: one full video and 4 Shorts, every day
 GUARD = settings.ROOT / "data" / "daily_guard.json"  # days he was told that no video is ready
 MAX_WRONG = 1            # confirmed wrong pictures allowed in ~60 looked at
@@ -342,7 +345,7 @@ def check(art: Path, run_id: str, number: str, dry: bool = False, send=None) -> 
         st[vid] = rec
         tries = sum(r["topic"] == rec["topic"] and r["status"] == "failed" for r in st.values())
         save(st)
-        if (tries >= 2 or (only_unsure and rec["looks"] >= 6)) and not rec.get("mailed"):
+        if (tries > REPAIRS or (only_unsure and rec["looks"] >= 6)) and not rec.get("mailed"):
             _mail_failed(rec, vid, send)
             rec["mailed"] = True
             save(st)
@@ -440,20 +443,54 @@ def _names(yt, ids: list[str]) -> dict[str, tuple[str, bool]]:
             for v in yt.videos().list(part="snippet,status", id=",".join(ids)).execute()["items"]} if ids else {}
 
 
+def connected() -> list[str]:
+    return json.loads(CONNECTED.read_text(encoding="utf-8")) if CONNECTED.exists() else []
+
+
+def to_connect(st: dict, done: list[str], now: datetime) -> list[tuple[str, str]]:
+    """(Short, full video) for every Short that is public by now and not connected yet."""
+    return [(s, vid) for vid, r in st.items() if r["status"] in ("scheduled", "published") and r.get("publish_at") and r.get("shorts_at")
+            and datetime.fromisoformat(r["publish_at"]) <= now
+            for s, t in zip(r["shorts"], r["shorts_at"]) if datetime.fromisoformat(t) <= now and s not in done]
+
+
+def connect(ids: list[str]) -> int:
+    done, st = connected(), load()
+    if ids:
+        known = {s for r in st.values() for s in r.get("shorts") or []}
+        if bad := [i for i in ids if i not in known]:
+            print(f"[connect] not one of our Shorts: {bad}")
+            return 1
+        CONNECTED.write_text(json.dumps(done + [i for i in ids if i not in done]) + "\n", encoding="utf-8")
+        print(f"[connect] saved: {ids}")
+        return 0
+    todo = to_connect(st, done, datetime.now(settings.TZ))
+    for s, vid in todo:
+        print(f"https://studio.youtube.com/video/{s}/edit  ->  {vid}  {st[vid]['title']}")
+    print(f"[connect] {len(todo)} to connect")
+    return 0
+
+
 def remind(yt, st: dict, send, now: datetime) -> None:
-    """When the last Short is out: one mail to connect any that are still missing."""
+    """The evening after the last Short: one mail when some are still not connected (the daily 21:30 job had its chance)."""
     for vid, r in st.items():
         if r["status"] != "published" or r.get("shorts_mailed") or not r.get("shorts_at"):
             continue
         last = max(datetime.fromisoformat(t) for t in r["shorts_at"])
-        if not last <= now <= last + timedelta(days=2):
+        if not last + timedelta(hours=6, minutes=30) <= now <= last + timedelta(days=2):
+            continue
+        if set(r["shorts"]) <= set(connected()):
+            r["shorts_mailed"] = True
+            save(st)
             continue
         got = _names(yt, r["shorts"])
-        live = sum(p for _, p in got.values())
+        pairs = [(s, t) for s, t in zip(r["shorts"], r["shorts_at"]) if s not in connected()]
+        left = {"shorts": [s for s, _ in pairs], "shorts_at": [t for _, t in pairs]}
         r["shorts_mailed"] = True
         save(st)
-        send(f"🔗 {live} of {len(r['shorts'])} Shorts are public: connect them to the full video",
-             "<p>If you already connected all of them, there is nothing to do.</p>" + connect_html(vid, r, {k: t for k, (t, _) in got.items()}))
+        send(f"🔗 {len(pairs)} Shorts still to connect to the full video",
+             "<p>These were not connected automatically. If you did it yourself, there is nothing to do.</p>"
+             + connect_html(vid, {**r, **left}, {k: t for k, (t, _) in got.items()}))
 
 
 def after(send=None) -> int:
@@ -486,7 +523,8 @@ def after(send=None) -> int:
         r["status"] = "published"
         save(st)          # before the mail: a mail error must not send it again every hour
         send(f"✅ Published: {notify.name(r['title'])[:70]}",
-             "<p>Your new video is public. It passed every check. Its Shorts go public by themselves at the times below.</p>"
+             "<p>Your new video is public. It passed every check. Its Shorts go public by themselves at the times below. "
+             "Claude connects them in your Chrome in the evening when your laptop is on; a mail comes if any is missing.</p>"
              + connect_html(vid, r, {k: t for k, (t, _) in _names(yt, r["shorts"]).items()}))
     return 0
 
@@ -495,7 +533,8 @@ def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["check", "fill", "after", "status"])
+    ap.add_argument("cmd", choices=["check", "fill", "after", "status", "connect"])
+    ap.add_argument("ids", nargs="*", help="connect: Shorts that are connected now")
     ap.add_argument("--art", type=Path, default=Path("art"))
     ap.add_argument("--run", default=os.getenv("RUN", ""))
     ap.add_argument("--number", default=os.getenv("NUM", ""))
@@ -503,6 +542,8 @@ def main() -> int:
     a = ap.parse_args()
     if a.cmd == "check":
         return check(a.art, a.run, a.number, a.dry)
+    if a.cmd == "connect":
+        return connect(a.ids)
     if a.cmd == "fill":
         return fill()
     if a.cmd == "after":

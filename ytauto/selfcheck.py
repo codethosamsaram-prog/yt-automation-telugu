@@ -109,6 +109,17 @@ def main() -> int:
     if "youtu.be/FULL" not in _m or any(f"studio.youtube.com/video/{s}/edit" not in _m for s in ("s1", "s2")):
         bad.append("autopublish.connect_html: the publish mail lost a link")
     from datetime import timedelta as _td
+    from ytauto import gemini_tts as _gt    # the free voice: ~10 requests a day, so a video must stay near 5
+    _b = {"beats": [{"chapter": f"c{k // 4}", "narration": f"{k:03d}" + "x" * 497} for k in range(20)]}
+    _p, _o = _gt.passages(_b), _gt.passages(_b, packed=False)
+    if len(_p) != 5 or len(_o) != 5 or len(_p[0]) != 4 or any(sum(len(t) for _, t in p) > _gt.PASSAGE_CHARS for p in _p) \
+            or [n for p in _p for n, _ in p] != [f"beat_{k:02d}" for k in range(20)] \
+            or len(_gt.passages({"beats": [{**x, "narration": x["narration"][:300]} for x in _b["beats"]]})) != 3:
+        bad.append("gemini_tts.passages: a video needs more voice requests than planned, or a line is lost")
+    _c = {"F": {"status": "published", "publish_at": "2026-12-25T18:00:00+05:30", "shorts": ["a", "b"],
+                "shorts_at": ["2026-12-25T19:30:00+05:30", "2026-12-26T13:00:00+05:30"]}}
+    if ap.to_connect(_c, [], datetime(2026, 12, 25, 16, 0, tzinfo=timezone.utc)) != [("a", "F")] or ap.to_connect(_c, ["a"], datetime(2026, 12, 25, 16, 0, tzinfo=timezone.utc)):
+        bad.append("autopublish.to_connect lists the wrong Shorts")
     from ytauto import supply as _su   # three videos on the way, whatever the nightly writer does
     _n = datetime(2026, 12, 25, 18, 40, tzinfo=timezone(_td(hours=5, minutes=30)))
     _s = {"a": {"status": "scheduled", "publish_at": "2026-12-26T18:00:00+05:30"}, "b": {"status": "published", "publish_at": "2026-12-25T18:00:00+05:30"},
