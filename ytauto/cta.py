@@ -5,6 +5,9 @@ chapter boundary right after a payoff or cliffhanger (never inside a Short's ran
     python -m ytauto.cta boards/queue/x.json              # picks the chapter boundary nearest 55%
     python -m ytauto.cta boards/queue/x.json --before 72  # or: insert before this beat
 
+Owner 2026-12-25: right after the ask, one line asks them to share it in their WhatsApp and other stories, so our people know their real
+history and don't forget their roots (`share`). On a script that already has the ask, only that line is added.
+
 Run it once, after the script is final and BEFORE it is committed. Running it again changes nothing. Later beats keep
 their old number in `seed_beat`, because clip ids are hashed from it (made clips would be lost otherwise).
 """
@@ -42,6 +45,26 @@ LINES = [
      "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
      "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki."),
 ]
+
+# owner 2026-12-25: share it in stories, people should not forget their roots. "status" is what WhatsApp calls its story.
+SHARE = [
+    ("ఇంకో మాట. ఈ వీడియోని మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో షేర్ చేయండి. "
+     "మన అసలు చరిత్ర మన వాళ్ళందరికీ తెలియాలి. మన మూలాల్ని మనం మర్చిపోకూడదు.",
+     "Inko maata. Ee video ni mee WhatsApp status lo, Insta, Facebook storyllo share cheyandi. "
+     "Mana asalu charithra mana vaallandharikii theliyaali. Mana moolaalni manam marchipokoodadhu."),
+    ("నచ్చితే మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో పెట్టండి. "
+     "మీ ఒక్క షేర్‌తో ఇంకొంతమందికి మన నిజమైన చరిత్ర తెలుస్తుంది. మన మూలాల్ని ఎవరూ మర్చిపోకూడదు.",
+     "Nachithe mee WhatsApp status lo, Insta, Facebook storyllo pettandi. "
+     "Mee okka share tho inkonthamandhiki mana nijamaina charithra thelusthundhi. Mana moolaalni evaruu marchipokoodadhu."),
+    ("ఈ వీడియోని మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో షేర్ చేస్తారు కదా? "
+     "మన పిల్లలకీ మన అసలు చరిత్ర తెలియాలి. ఎంత ఎదిగినా, మన మూలాల్ని మర్చిపోకూడదు.",
+     "Ee video ni mee WhatsApp status lo, Insta, Facebook storyllo share chesthaaru kadhaa? "
+     "Mana pillalakii mana asalu charithra theliyaali. Entha edhiginaa, mana moolaalni marchipokoodadhu."),
+]
+# roots: a great banyan, then the roots of a century-old one near Bheemunipatnam (looked at 2026-12-25; no AI picture needed)
+SHARE_SHOTS = [
+    {"search": "File:A tree with it's prodigious wealth.jpg#20", "pick": 1, "sources": ["wikimedia"], "motion": "zoom_in"},
+    {"search": "File:An old Banyan tree near Kummaripalem 01.jpg#14", "pick": 1, "sources": ["wikimedia"], "motion": "pan_right"}]
 
 _AVOID = "people, family, faces, hands, text, letters, logos, app icons, watermarks"
 
@@ -82,6 +105,36 @@ def has(board: dict) -> bool:
     return any(b.get("cta") for b in board["beats"])
 
 
+def has_share(board: dict) -> bool:
+    return any(b.get("cta") and "వాట్సాప్" in b["narration"] for b in board["beats"])
+
+
+def _add(board: dict, at: int, new: list[dict]) -> None:
+    """Puts beats in, and moves everything that counts beats. Clips keep their id through `seed_beat`."""
+    beats, n = board["beats"], len(new)
+    for i, b in enumerate(beats[at:], at):
+        b.setdefault("seed_beat", i)
+    beats[at:at] = new
+    for s in board.get("shorts") or []:
+        if s["from"] >= at:
+            s["from"], s["to"] = s["from"] + n, s["to"] + n
+    for c in board.get("claims") or []:
+        c["beats"] = [x + n if x >= at else x for x in c.get("beats") or []]
+
+
+def share(board: dict) -> int | None:
+    """The line about sharing, right after the ask. None = it is there already, or there is no ask."""
+    at = next((i for i, b in enumerate(board["beats"]) if b.get("cta")), None)
+    if at is None or has_share(board):
+        return None
+    te, ro = SHARE[zlib.crc32(board["topic"].encode()) % len(SHARE)]
+    _add(board, at + 1, [{"narration": te, "narration_roman": ro, "chapter": board["beats"][at].get("chapter", 0),
+                          "search": "Banyan tree roots India", "visual_type": "ai_image",
+                          "visual": "a great old banyan tree and its roots in red soil, no people",
+                          "shots": json.loads(json.dumps(SHARE_SHOTS)), "cta": True}])
+    return at + 1
+
+
 def place(board: dict, target: float = 0.55) -> int:
     """The beat to insert before: the chapter start nearest `target` of the words, not strictly inside a Short."""
     beats = board["beats"]
@@ -101,7 +154,7 @@ def place(board: dict, target: float = 0.55) -> int:
 
 
 def insert(board: dict, before: int | None = None) -> int | None:
-    """Adds the two beats in place; returns their first index, or None when the board already has them."""
+    """Adds the three beats in place; returns their first index, or None when the board already has them."""
     if has(board):
         return None
     beats = board["beats"]
@@ -118,15 +171,8 @@ def insert(board: dict, before: int | None = None) -> int | None:
     new = [{"narration": n, "narration_roman": r, "chapter": chapter, "search": SEARCH[k], "visual_type": "ai_image",
             "visual": VISUAL[k], "shots": json.loads(json.dumps(SHOTS[k])), "cta": True}
            for k, (n, r) in enumerate([(ask.format(f=te), ask_ro.format(f=ro)), (com, com_ro)])]
-    for i, b in enumerate(beats[at:], at):
-        b.setdefault("seed_beat", i)
-    beats[at:at] = new
-    n = len(new)
-    for s in board.get("shorts") or []:
-        if s["from"] >= at:
-            s["from"], s["to"] = s["from"] + n, s["to"] + n
-    for c in board.get("claims") or []:
-        c["beats"] = [x + n if x >= at else x for x in c.get("beats") or []]
+    _add(board, at, new)
+    share(board)
     return at
 
 
@@ -139,14 +185,16 @@ def main() -> int:
     a = ap.parse_args()
     raw = a.board.read_bytes().decode("utf-8")
     board = json.loads(raw)
-    at = insert(board, a.before)
+    at, added = insert(board, a.before), None
     if at is None:
-        print(f"{a.board}: already has the subscribe request")
-        return 0
+        added = share(board)
+        if added is None:
+            print(f"{a.board}: already has the subscribe and share request")
+            return 0
     ind = 1 if "\n " in raw and "\n  \"" not in raw[:200] else 2
     out = json.dumps(board, ensure_ascii=False, indent=ind) + ("\n" if raw.endswith("\n") else "")
     a.board.write_bytes((out.replace("\n", "\r\n") if "\r\n" in raw else out).encode("utf-8"))
-    print(f"{a.board}: subscribe request inserted at beats {at}-{at + 1}")
+    print(f"{a.board}: " + (f"share line added at beat {added}" if at is None else f"subscribe and share request inserted at beats {at}-{at + 2}"))
     return 0
 
 

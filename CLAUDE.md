@@ -521,7 +521,9 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   about halfway, right after a payoff: like + subscribe, "join our family", comment ("I read every comment"), the fields of
   knowledge we cover, all sources in the description. It never mentions image or video credits. Do not write it by hand:
   when the script is final and BEFORE committing the board, run `python -m ytauto.cta boards/<file>.json` (`--before N`
-  picks the beat). `python -m ytauto.writer` says INVALID without it. Leave 40 words / 2 beats of room.
+  picks the beat). `python -m ytauto.writer` says INVALID without it. Leave 65 words / 3 beats of room.
+  **Right after the ask (owner 2026-12-25): "share it in your WhatsApp status and other stories, our people should know our real history and not
+  forget their roots"**, over a real banyan and its roots. The same tool adds it, also to a script that has only the old ask.
 - **Hero clips:** give a `clip` to only 5-10 AI shots (owner 2026-12-18 evening: 5-10 per video, was 18; owner, 2026-11-28: the college A6000 makes
   them, `gpu_worker/`), spread through the whole video, and ALSO `"hero": true` on the 2-4 most important of them
   (beat 0 + the biggest reveals + the ending). When the college GPU is offline, only the `hero` ones are animated on the

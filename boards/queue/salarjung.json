@@ -120,9 +120,9 @@
    "beats": [
     2,
     3,
-    129,
     130,
-    131
+    131,
+    132
    ],
    "status": "fact",
    "sources": [
@@ -137,8 +137,8 @@
    "beats": [
     5,
     37,
-    128,
-    109
+    129,
+    110
    ],
    "status": "fact",
    "sources": [
@@ -152,8 +152,8 @@
    "claim": "Salar Jung III died a bachelor on 2 March 1949, leaving the collection without an inheritor.",
    "beats": [
     6,
-    107,
-    108
+    108,
+    109
    ],
    "status": "fact",
    "sources": [
@@ -292,7 +292,7 @@
    "beats": [
     35,
     36,
-    110
+    111
    ],
    "status": "fact",
    "sources": [
@@ -349,7 +349,7 @@
     54,
     55,
     56,
-    127
+    128
    ],
    "status": "fact",
    "sources": [
@@ -394,7 +394,7 @@
     70,
     74,
     75,
-    135
+    136
    ],
    "status": "fact",
    "sources": [
@@ -446,12 +446,12 @@
    "beats": [
     8,
     80,
-    83,
     84,
     85,
     86,
     87,
-    88
+    88,
+    89
    ],
    "status": "fact",
    "sources": [
@@ -465,9 +465,9 @@
   {
    "claim": "A white jade Quran stand inscribed with the name of Shamsuddin Iltutmish, dated 607 AH (AD 1209-10), is the earliest example of Islamic jade in India.",
    "beats": [
-    89,
     90,
-    91
+    91,
+    92
    ],
    "status": "fact",
    "sources": [
@@ -480,11 +480,11 @@
   {
    "claim": "The manuscripts include a 9th-century Qur'an in Naskh on indigo parchment, a Qur'an bearing inscriptions of Jahangir, Shah Jahan and Aurangzeb, manuscripts with seals/signatures of Akbar, Aurangzeb and Jahanara Begum, and a Hafiz noted by Jahangir as presented to Akbar.",
    "beats": [
-    92,
     93,
     94,
     95,
-    96
+    96,
+    97
    ],
    "status": "fact",
    "sources": [
@@ -498,7 +498,6 @@
   {
    "claim": "Tipu Sultan items: a revolver bearing his name (arms gallery) and a pair of ivory chairs traditionally said to be Louis XVI's gift to him, said to be Salar Jung III's last acquisition, with tiger-head arms and ivory nails; the museum itself says the attribution should be verified.",
    "beats": [
-    97,
     98,
     99,
     100,
@@ -506,7 +505,8 @@
     102,
     103,
     104,
-    105
+    105,
+    106
    ],
    "status": "disputed",
    "sources": [
@@ -521,13 +521,13 @@
   {
    "claim": "A descendant said that if the collection had been divided among claimants it might have been sold off or left India; the family gave it to the nation instead.",
    "beats": [
-    106,
-    111,
+    107,
     112,
     113,
     114,
-    132,
-    133
+    115,
+    133,
+    134
    ],
    "status": "fact",
    "sources": [
@@ -540,9 +540,9 @@
   {
    "claim": "Jawaharlal Nehru opened the museum at Dewan Deodi on 16 December 1951; in 1958 the family donated the collection to the Government of India.",
    "beats": [
-    115,
     116,
-    117
+    117,
+    118
    ],
    "status": "fact",
    "sources": [
@@ -556,8 +556,8 @@
   {
    "claim": "In 1961 an Act of Parliament declared it an Institution of National Importance; its board is chaired by the Governor of Telangana.",
    "beats": [
-    118,
-    119
+    119,
+    120
    ],
    "status": "fact",
    "sources": [
@@ -570,9 +570,9 @@
   {
    "claim": "In 1968 the museum moved to its new building on the Musi, inaugurated by President Dr. Zakir Hussain; the Western (Mir Turab Ali Khan) and Eastern (Mir Laiq Ali Khan) blocks came up in 2000.",
    "beats": [
-    120,
     121,
-    122
+    122,
+    123
    ],
    "status": "fact",
    "sources": [
@@ -587,9 +587,9 @@
   {
    "claim": "It is the third-largest museum in India, with 40 galleries and nearly 16,000 objects on display; it turned 75 in 2026.",
    "beats": [
-    123,
     124,
-    125
+    125,
+    126
    ],
    "status": "fact",
    "sources": [
@@ -3031,6 +3031,33 @@
    "cta": true
   },
   {
+   "narration": "ఈ వీడియోని మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో షేర్ చేస్తారు కదా? మన పిల్లలకీ మన అసలు చరిత్ర తెలియాలి. ఎంత ఎదిగినా, మన మూలాల్ని మర్చిపోకూడదు.",
+   "narration_roman": "Ee video ni mee WhatsApp status lo, Insta, Facebook storyllo share chesthaaru kadhaa? Mana pillalakii mana asalu charithra theliyaali. Entha edhiginaa, mana moolaalni marchipokoodadhu.",
+   "chapter": 3,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
    "narration_roman": "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki.",
    "chapter": 3,
@@ -3069,7 +3096,8 @@
      "motion": "pan_left"
     }
    ],
-   "cta": true
+   "cta": true,
+   "seed_beat": 82
   },
   {
    "narration": "ఇప్పుడు ఇంకో ప్రశ్న. మొఘల్ చక్రవర్తుల గుర్తులు హైదరాబాద్‌లో ఎలా ఉన్నాయి?",
@@ -4609,8 +4637,8 @@
    "title": "ప్రతి గంటకూ బయటికొచ్చే బొమ్మ! | Salar Jung musical clock"
   },
   {
-   "from": 98,
-   "to": 105,
+   "from": 99,
+   "to": 106,
    "title": "రాజు కానుక... నిజమేనా? | Tipu's ivory chairs"
   }
  ],

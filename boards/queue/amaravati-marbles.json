@@ -106,7 +106,7 @@
     2,
     3,
     4,
-    103
+    104
    ],
    "status": "fact",
    "sources": [
@@ -119,12 +119,12 @@
   {
    "claim": "Fergusson had first seen the slab at the sculptor Monti's place in Great Marlborough Street, had three casts made, two were destroyed in the December 1866 fire, and he later found the slab in the British Museum cellars.",
    "beats": [
-    104,
     105,
     106,
     107,
     108,
-    109
+    109,
+    110
    ],
    "status": "fact",
    "sources": [
@@ -138,10 +138,10 @@
    "claim": "About 120 Amaravati sculptures (Elliot's 79 less 2 lost, 37 from Robertson's Mound, 6 more) were shipped from Madras to London in 1859; Scroll/Howes count 121.",
    "beats": [
     5,
-    99,
     100,
     101,
-    113
+    102,
+    114
    ],
    "status": "fact",
    "sources": [
@@ -156,7 +156,7 @@
    "beats": [
     6,
     7,
-    144
+    145
    ],
    "status": "fact",
    "sources": [
@@ -315,7 +315,7 @@
     53,
     54,
     8,
-    138
+    139
    ],
    "status": "fact",
    "sources": [
@@ -397,11 +397,11 @@
    "claim": "In 1845 Walter Elliot, Commissioner of Guntur, dug near the west gate (first find: a fallen lion), collected 79 sculptures in a few months and sent them to Madras via Machilipatnam.",
    "beats": [
     78,
-    81,
     82,
     83,
     84,
-    85
+    85,
+    86
    ],
    "status": "fact",
    "sources": [
@@ -415,10 +415,10 @@
    "claim": "In Madras the slabs lay exposed on the green in front of the College for about fourteen years; two of the 79 were lost.",
    "beats": [
     9,
-    86,
     87,
     88,
-    139
+    89,
+    140
    ],
    "status": "fact",
    "sources": [
@@ -431,9 +431,9 @@
   {
    "claim": "In 1853 the Court of Directors enquired; in 1854 drawings were made to decide whether the marbles were worthy of transmission to England.",
    "beats": [
-    89,
     90,
-    91
+    91,
+    92
    ],
    "status": "fact",
    "sources": [
@@ -445,11 +445,11 @@
   {
    "claim": "Rev. William Taylor named them the 'Elliot Marbles' after the Elgin Marbles, read their Brahmi inscriptions as Greek letters and published a translation; Burgess called his transcriptions nonsensical.",
    "beats": [
-    92,
     93,
     94,
     95,
-    96
+    96,
+    97
    ],
    "status": "fact",
    "sources": [
@@ -462,8 +462,8 @@
   {
    "claim": "Linnaeus Tripe photographed the Amaravati sculptures in Madras in 1858; his prints are in The Met's collection.",
    "beats": [
-    97,
-    98
+    98,
+    99
    ],
    "status": "fact",
    "sources": [
@@ -476,13 +476,13 @@
   {
    "claim": "The sculptures reached London in April 1860 after the 1857 rebellion ended the East India Company; they lay a year at Beale's Wharf, then in the Fife House coach house under rubbish until Fergusson heard of them in January 1867.",
    "beats": [
-    102,
-    111,
+    103,
     112,
-    114,
+    113,
     115,
     116,
-    117
+    117,
+    118
    ],
    "status": "fact",
    "sources": [
@@ -495,10 +495,10 @@
   {
    "claim": "Fergusson had every piece photographed to one scale and used the photos to reconstruct the stupa; dust, polluted air and frost damaged the stones, and those on the outer wall were almost worn smooth.",
    "beats": [
-    118,
     119,
     120,
-    121
+    121,
+    122
    ],
    "status": "fact",
    "sources": [
@@ -510,11 +510,11 @@
   {
    "claim": "The sculptures moved to a Lambeth store in 1869 and South Kensington in 1875, reached the British Museum in 1880 and were set along its grand staircase; a dedicated gallery opened in 1992.",
    "beats": [
-    122,
     123,
     124,
     125,
-    126
+    126,
+    127
    ],
    "status": "fact",
    "sources": [
@@ -527,9 +527,9 @@
   {
    "claim": "Amaravati sculptures are today held mainly in the British Museum, the Government Museum Chennai (Egmore) and the Archaeological Museum at Amaravati.",
    "beats": [
-    127,
     128,
-    129
+    129,
+    130
    ],
    "status": "fact",
    "sources": [
@@ -542,12 +542,12 @@
   {
    "claim": "Early surveys had no standard method and often aimed at finding treasure; many relief scenes are still unidentified, and the fate of many pieces is unrecorded.",
    "beats": [
-    110,
-    141,
+    111,
     142,
     143,
-    140,
-    137
+    144,
+    141,
+    138
    ],
    "status": "fact",
    "sources": [
@@ -572,12 +572,12 @@
   {
    "claim": "In December 1881 James Burgess (ASI) found the stupa site turned into a large pit and chose 175 fine pieces for Madras; H. H. Cole, the new Curator of Ancient Monuments, objected that he had 'ransacked the place'; the sculptures went to the Madras Central Museum.",
    "beats": [
-    130,
     131,
     132,
     133,
     134,
-    135
+    135,
+    136
    ],
    "status": "fact",
    "sources": [
@@ -589,7 +589,7 @@
   {
    "claim": "In 1871 the Public Works Department destroyed an early stupa at Gudivada for its materials (road-making).",
    "beats": [
-    136
+    137
    ],
    "status": "fact",
    "sources": [
@@ -2907,6 +2907,33 @@
    "cta": true
   },
   {
+   "narration": "ఈ వీడియోని మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో షేర్ చేస్తారు కదా? మన పిల్లలకీ మన అసలు చరిత్ర తెలియాలి. ఎంత ఎదిగినా, మన మూలాల్ని మర్చిపోకూడదు.",
+   "narration_roman": "Ee video ni mee WhatsApp status lo, Insta, Facebook storyllo share chesthaaru kadhaa? Mana pillalakii mana asalu charithra theliyaali. Entha edhiginaa, mana moolaalni marchipokoodadhu.",
+   "chapter": 3,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
    "narration_roman": "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki.",
    "chapter": 3,
@@ -2945,7 +2972,8 @@
      "motion": "pan_left"
     }
    ],
-   "cta": true
+   "cta": true,
+   "seed_beat": 80
   },
   {
    "narration": "గుంటూరు కమిషనర్ వాల్టర్ ఎలియట్, శిల్పాల కోసం అమరావతి వచ్చాడు. అది ఎయిటీన్ ఫార్టీ ఫైవ్.",
@@ -5041,8 +5069,8 @@
  ],
  "shorts": [
   {
-   "from": 103,
-   "to": 109,
+   "from": 104,
+   "to": 110,
    "title": "బార్బర్ పెరట్లో మన అమరావతి శిల్పం! | The Barber's Slab"
   },
   {
@@ -5051,13 +5079,13 @@
    "title": "నిధి కోసం స్తూపం తవ్వేశాడు! | The Raja's Treasure Hunt"
   },
   {
-   "from": 81,
-   "to": 88,
+   "from": 82,
+   "to": 89,
    "title": "పద్నాలుగేళ్ళు ఎండలో, వానలో! | The Elliot Marbles"
   },
   {
-   "from": 113,
-   "to": 117,
+   "from": 114,
+   "to": 118,
    "title": "లండన్‌లో చెత్త కింద మన శిల్పాలు! | Under the Rubbish"
   }
  ],

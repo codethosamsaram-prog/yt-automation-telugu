@@ -110,7 +110,7 @@
     0,
     2,
     3,
-    106
+    107
    ],
    "status": "fact",
    "sources": [
@@ -123,7 +123,7 @@
    "claim": "In the Skanda Purana, Krishna cuts off Barbarika's head with his sharp discus while Barbarika is speaking.",
    "beats": [
     1,
-    119
+    120
    ],
    "status": "fact",
    "sources": [
@@ -144,7 +144,7 @@
     15,
     16,
     17,
-    146
+    147
    ],
    "status": "legend",
    "sources": [
@@ -320,7 +320,6 @@
   {
    "claim": "Skanda Purana: the Pandavas on pilgrimage reach Guptakshetra; neither side knows the other; Bhima washes in the goddess's kunda, Barbarika throws a brick, defeats Bhima and carries him to the sea until Rudra says 'let go of Bhima, your grandfather'.",
    "beats": [
-    74,
     75,
     76,
     77,
@@ -331,7 +330,8 @@
     82,
     83,
     84,
-    85
+    85,
+    86
    ],
    "status": "fact",
    "sources": [
@@ -343,14 +343,14 @@
   {
    "claim": "Skanda Purana: in remorse Barbarika leaps into the sea; the goddesses stop him and say his death is destined soon at Krishna's hands; Bhima installs the Bhimeshvara linga there.",
    "beats": [
-    86,
     87,
     88,
     89,
     90,
     91,
     92,
-    93
+    93,
+    94
    ],
    "status": "fact",
    "sources": [
@@ -362,14 +362,14 @@
   {
    "claim": "Skanda Purana ch. 66: after the 13th year, before Kurukshetra, Bhishma says a month, Drona a fortnight, Ashwatthama ten days, Karna six days; Arjuna says he alone can do it in a single day.",
    "beats": [
-    94,
     95,
     96,
     97,
     98,
-    102,
+    99,
     103,
-    104
+    104,
+    105
    ],
    "status": "fact",
    "sources": [
@@ -381,9 +381,9 @@
   {
    "claim": "Vyasa's Mahabharata (Udyoga Parva CXCVI): Bhishma a month, Drona about a month, Kripa two months, Ashwatthama ten nights, Karna five days.",
    "beats": [
-    99,
     100,
-    101
+    101,
+    102
    ],
    "status": "fact",
    "sources": [
@@ -395,13 +395,13 @@
   {
    "claim": "Skanda Purana: Barbarika forbids anyone to take up weapons, Arjuna looks at Krishna ashamed, and Krishna asks how he would kill an army Shiva could not conquer; Barbarika fires an arrow filled with saffron ash.",
    "beats": [
-    105,
-    107,
+    106,
     108,
     109,
     110,
     111,
-    112
+    112,
+    113
    ],
    "status": "fact",
    "sources": [
@@ -413,11 +413,11 @@
   {
    "claim": "Skanda Purana: the ash fell on Bhishma's hair, Karna's and Drona's necks, Duryodhana's thigh, Shalya's chest, Shikhandin's hip, Krishna's sole, but not on the Pandavas, Kripa and Ashwatthama; Tagare notes these are the vulnerable points mentioned in the Mahabharata.",
    "beats": [
-    113,
     114,
     115,
     116,
-    117
+    117,
+    118
    ],
    "status": "fact",
    "sources": [
@@ -429,10 +429,10 @@
   {
    "claim": "Skanda Purana: everyone praises Barbarika; after the beheading the kings ask why, the Pandavas weep and Ghatotkacha swoons; fourteen goddesses appear and Chandika explains.",
    "beats": [
-    118,
-    120,
+    119,
     121,
-    122
+    122,
+    123
    ],
    "status": "fact",
    "sources": [
@@ -444,14 +444,14 @@
   {
    "claim": "Skanda Purana: Barbarika was the yaksha Suryavarcas, who boasted on Meru that he alone would remove the Earth's burden; Brahma cursed him to die at Krishna's hands at the start of the war, and Vishnu granted that people would worship his head; Krishna says he killed him so Brahma's word would not be false.",
    "beats": [
-    123,
     124,
     125,
     126,
     127,
     128,
     129,
-    130
+    130,
+    131
    ],
    "status": "fact",
    "sources": [
@@ -463,10 +463,10 @@
   {
    "claim": "Skanda Purana: Chandika makes the head immortal like Rahu's; it asks to see the battle and watches from a mountain peak; the war lasts eighteen days.",
    "beats": [
-    131,
     132,
     133,
-    134
+    134,
+    135
    ],
    "status": "fact",
    "sources": [
@@ -478,7 +478,6 @@
   {
    "claim": "Skanda Purana: Bhima claims he killed the Kauravas, Arjuna says he saw a man at the front killing them, and the head describes one figure with five faces, ten arms and a trident on the left, one face, four arms and a discus on the right; Tagare calls it an attempt to synthesize Vaishnavism and Shaivism.",
    "beats": [
-    135,
     136,
     137,
     138,
@@ -488,7 +487,8 @@
     142,
     143,
     144,
-    145
+    145,
+    146
    ],
    "status": "fact",
    "sources": [
@@ -501,8 +501,8 @@
    "claim": "The three arrows of the popular telling are not in the Skanda Purana version, where the weapon is the saffron ash and 'the arrows that the goddess granted me'.",
    "beats": [
     6,
-    147,
-    148
+    148,
+    149
    ],
    "status": "fact",
    "sources": [
@@ -2626,6 +2626,33 @@
    "cta": true
   },
   {
+   "narration": "ఈ వీడియోని మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో షేర్ చేస్తారు కదా? మన పిల్లలకీ మన అసలు చరిత్ర తెలియాలి. ఎంత ఎదిగినా, మన మూలాల్ని మర్చిపోకూడదు.",
+   "narration_roman": "Ee video ni mee WhatsApp status lo, Insta, Facebook storyllo share chesthaaru kadhaa? Mana pillalakii mana asalu charithra theliyaali. Entha edhiginaa, mana moolaalni marchipokoodadhu.",
+   "chapter": 3,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
    "narration_roman": "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki.",
    "chapter": 3,
@@ -2664,7 +2691,8 @@
      "motion": "pan_left"
     }
    ],
-   "cta": true
+   "cta": true,
+   "seed_beat": 73
   },
   {
    "narration": "భీముడికీ, సొంత మనవడు బర్బరీకుడికీ యుద్ధం! ఇక్కడే కథ అడ్డం తిరిగింది.",
@@ -4902,18 +4930,18 @@
    "title": "చిక్కు ప్రశ్నతో పెళ్లి గెలిచాడు! | Ghatotkacha's riddle wedding"
   },
   {
-   "from": 74,
-   "to": 84,
+   "from": 75,
+   "to": 85,
    "title": "మనవడితోనే ఓడిన భీముడు?! | Bhima vs Barbarika"
   },
   {
-   "from": 109,
-   "to": 116,
+   "from": 110,
+   "to": 117,
    "title": "ఒక్క బాణం... అందరి మర్మస్థానాలు! | Barbarika's ash arrow"
   },
   {
-   "from": 135,
-   "to": 142,
+   "from": 136,
+   "to": 143,
    "title": "తెగిన తల చూసిన దేవుడు! | What Barbarika's head saw"
   }
  ],

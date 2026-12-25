@@ -178,7 +178,7 @@
    "beats": [
     68,
     82,
-    144
+    145
    ],
    "status": "legend",
    "sources": [
@@ -338,8 +338,8 @@
    "beats": [
     54,
     55,
-    145,
-    146
+    146,
+    147
    ],
    "status": "fact",
    "sources": [
@@ -367,7 +367,7 @@
    "beats": [
     74,
     75,
-    131
+    132
    ],
    "status": "fact",
    "sources": [
@@ -380,10 +380,10 @@
    "claim": "Living root bridges serve more than 75 villages; the UNESCO tentative list was submitted in 2022.",
    "beats": [
     76,
-    134,
     135,
     136,
-    137
+    137,
+    138
    ],
    "status": "fact",
    "sources": [
@@ -435,7 +435,7 @@
   {
    "claim": "The Khasi are one of the last matrilineal societies in the world.",
    "beats": [
-    115
+    116
    ],
    "status": "fact",
    "sources": [
@@ -470,11 +470,11 @@
   {
    "claim": "Khasi saying 'long jaid na ka kynthei' (from the woman sprang the clan); descent is counted from the mother only; clans trace their origin to a female ancestor.",
    "beats": [
-    86,
     87,
     88,
     89,
-    90
+    90,
+    91
    ],
    "status": "fact",
    "sources": [
@@ -488,8 +488,8 @@
    "claim": "Khasi children take their mother's clan name.",
    "beats": [
     4,
-    91,
-    102
+    92,
+    103
    ],
    "status": "fact",
    "sources": [
@@ -503,8 +503,8 @@
   {
    "claim": "The Khasi Social Custom of Lineage Act, 1997 says a child of two Khasi parents is a Khasi of the clan of the mother.",
    "beats": [
-    92,
-    93
+    93,
+    94
    ],
    "status": "fact",
    "sources": [
@@ -517,11 +517,11 @@
    "claim": "The husband moves into his wife's household; in theory he is a stranger there and takes no part in her family's rites.",
    "beats": [
     5,
-    96,
     97,
     98,
     99,
-    102
+    100,
+    103
    ],
    "status": "fact",
    "sources": [
@@ -536,12 +536,12 @@
    "claim": "The youngest daughter (Ka Khadduh) inherits the ancestral home and the largest share, performs the family rites, and looks after parents and unmarried siblings.",
    "beats": [
     6,
-    101,
     102,
-    104,
+    103,
     105,
     106,
-    107
+    107,
+    108
    ],
    "status": "fact",
    "sources": [
@@ -555,9 +555,9 @@
   {
    "claim": "A Khasi chief's (Siem's) son does not succeed him; the succession goes to his sister's son (the Khyrim Syiemship Act, 2024 still names the Syiem's maternal nephew as Deputy Syiem).",
    "beats": [
-    109,
     110,
-    111
+    111,
+    112
    ],
    "status": "fact",
    "sources": [
@@ -570,9 +570,9 @@
   {
    "claim": "Khasi society is matrilineal, not matriarchal: men lead the traditional councils.",
    "beats": [
-    112,
     113,
-    114
+    114,
+    115
    ],
    "status": "fact",
    "sources": [
@@ -584,13 +584,13 @@
   {
    "claim": "Khasi legend: heaven and earth were once close, linked by the navel-string of heaven to the hill U Sohpet Byneng near Sumer/Umsning on the Gauhati-Shillong road; when people cut it, heaven rose high.",
    "beats": [
-    117,
     118,
     119,
     120,
     121,
     122,
-    123
+    123,
+    124
    ],
    "status": "legend",
    "sources": [
@@ -601,7 +601,7 @@
   {
    "claim": "Khasi belief celebrates a vision in which God, nature and humans are an indivisible whole.",
    "beats": [
-    124
+    125
    ],
    "status": "legend",
    "sources": [
@@ -612,12 +612,12 @@
   {
    "claim": "Khasi villages keep sacred groves, generally a few hundred yards from the village, mainly of oak and rhododendron; cutting trees in them is an offence except for funeral rites; the village deity is worshipped there.",
    "beats": [
-    125,
     126,
     127,
     128,
     129,
-    130
+    130,
+    131
    ],
    "status": "fact",
    "sources": [
@@ -629,9 +629,9 @@
   {
    "claim": "Ferdinand Ludwig (TUM) proposes using the technique in modern architecture; living buildings can cool cities.",
    "beats": [
-    138,
     139,
-    140
+    140,
+    141
    ],
    "status": "fact",
    "sources": [
@@ -643,8 +643,8 @@
   {
    "claim": "Khasi bridge-building knowledge was hardly ever written down; the bridges were only fragmentarily documented.",
    "beats": [
-    142,
-    143
+    143,
+    144
    ],
    "status": "fact",
    "sources": [
@@ -3135,6 +3135,33 @@
    "cta": true
   },
   {
+   "narration": "ఈ వీడియోని మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో షేర్ చేస్తారు కదా? మన పిల్లలకీ మన అసలు చరిత్ర తెలియాలి. ఎంత ఎదిగినా, మన మూలాల్ని మర్చిపోకూడదు.",
+   "narration_roman": "Ee video ni mee WhatsApp status lo, Insta, Facebook storyllo share chesthaaru kadhaa? Mana pillalakii mana asalu charithra theliyaali. Entha edhiginaa, mana moolaalni marchipokoodadhu.",
+   "chapter": 3,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
    "narration_roman": "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki.",
    "chapter": 3,
@@ -3173,7 +3200,8 @@
      "motion": "pan_left"
     }
    ],
-   "cta": true
+   "cta": true,
+   "seed_beat": 84
   },
   {
    "narration": "ఇప్పుడు ఈ వంతెనల్ని పెంచిన ప్రజల ఇంటికి వెళ్దాం, ఖాసీల ఇంటికి.",
@@ -5090,13 +5118,13 @@
    "title": "1844లో ఇంజనీర్ చూసిన వింత! | The bridge Yule found"
   },
   {
-   "from": 89,
-   "to": 96,
+   "from": 90,
+   "to": 97,
    "title": "పిల్లలకు తల్లి పేరు! | The Khasi mother's clan"
   },
   {
-   "from": 117,
-   "to": 123,
+   "from": 118,
+   "to": 124,
    "title": "ఆకాశం ఎందుకు దూరం అయింది? | Heaven's navel-string"
   }
  ],

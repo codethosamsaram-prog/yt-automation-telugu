@@ -154,11 +154,11 @@
    "beats": [
     0,
     2,
-    95,
     96,
     97,
     98,
-    131
+    99,
+    132
    ],
    "status": "fact",
    "sources": [
@@ -173,11 +173,11 @@
    "beats": [
     1,
     2,
-    95,
     96,
     97,
     98,
-    131
+    99,
+    132
    ],
    "status": "fact",
    "sources": [
@@ -190,9 +190,9 @@
    "claim": "The tower (vimana) is built of lightweight porous 'floating bricks' to reduce the load on the roof.",
    "beats": [
     3,
-    87,
     88,
-    101
+    89,
+    102
    ],
    "status": "fact",
    "sources": [
@@ -210,7 +210,7 @@
     24,
     34,
     39,
-    109
+    110
    ],
    "status": "fact",
    "sources": [
@@ -226,8 +226,8 @@
     4,
     14,
     15,
-    73,
-    74
+    74,
+    75
    ],
    "status": "fact",
    "sources": [
@@ -255,7 +255,7 @@
    "claim": "Who Ramappa was is known only from tradition: the inscription credits the general Recharla Rudra.",
    "beats": [
     40,
-    134
+    135
    ],
    "status": "legend",
    "sources": [
@@ -289,9 +289,9 @@
    "beats": [
     16,
     17,
-    99,
     100,
-    104
+    101,
+    105
    ],
    "status": "legend",
    "sources": [
@@ -560,8 +560,8 @@
   {
    "claim": "Kakatiya builders dug a wide pit 2-3 m deep and filled it with sand as a 'sand cushion'.",
    "beats": [
-    67,
-    68
+    68,
+    69
    ],
    "status": "fact",
    "sources": [
@@ -573,8 +573,8 @@
   {
    "claim": "Prof. Rao: the pit was filled with sand-lime, jaggery and karakkaya to absorb earthquake waves, the site lying in the seismic zone of the Godavari belt.",
    "beats": [
-    69,
-    79
+    70,
+    80
    ],
    "status": "legend",
    "sources": [
@@ -587,9 +587,9 @@
   {
    "claim": "Dry-stone retaining walls without mortar were built round it and filled with sand, then a second wall; about 6 m of sand in all.",
    "beats": [
-    70,
     71,
-    72
+    72,
+    73
    ],
    "status": "fact",
    "sources": [
@@ -601,10 +601,10 @@
   {
    "claim": "Earthquake vibrations lose their strength in the sand before they reach the building.",
    "beats": [
-    76,
     77,
     78,
-    132
+    79,
+    133
    ],
    "status": "fact",
    "sources": [
@@ -616,9 +616,9 @@
   {
    "claim": "Iron dowels tie the stones so the temple moves as one monolithic unit in an earthquake.",
    "beats": [
-    80,
     81,
-    83
+    82,
+    84
    ],
    "status": "legend",
    "sources": [
@@ -629,8 +629,8 @@
   {
    "claim": "The stones are interlocked without any binding material.",
    "beats": [
-    82,
-    83
+    83,
+    84
    ],
    "status": "legend",
    "sources": [
@@ -641,8 +641,8 @@
   {
    "claim": "Floor beams have failed and heaved 10-20 cm, yet the whole structure is intact.",
    "beats": [
-    85,
-    86
+    86,
+    87
    ],
    "status": "legend",
    "sources": [
@@ -653,13 +653,13 @@
   {
    "claim": "Presumed recipe: tank-bed clay mixed with gum karaya, jute and rice husk, fired in special kilns; the burnt-out resins left closed holes like pumice.",
    "beats": [
-    89,
     90,
     91,
     92,
     93,
     94,
-    131
+    95,
+    132
    ],
    "status": "legend",
    "sources": [
@@ -670,7 +670,7 @@
   {
    "claim": "The spire is hollow inside, reducing the load on the columns.",
    "beats": [
-    102
+    103
    ],
    "status": "legend",
    "sources": [
@@ -681,8 +681,8 @@
   {
    "claim": "Delhi Sultanate armies attacked Warangal; in 1323 it fell and Prataparudra was sent prisoner to Delhi.",
    "beats": [
-    106,
-    107
+    107,
+    108
    ],
    "status": "fact",
    "sources": [
@@ -695,7 +695,7 @@
   {
    "claim": "Major Kakatiya temples were destroyed; the Ramappa temple too was plundered.",
    "beats": [
-    108
+    109
    ],
    "status": "fact",
    "sources": [
@@ -707,7 +707,7 @@
   {
    "claim": "The sand-box and the floating bricks won the temple its World Heritage status.",
    "beats": [
-    110
+    111
    ],
    "status": "fact",
    "sources": [
@@ -719,9 +719,9 @@
   {
    "claim": "Prof. Rao and retired IAS officer B. V. Papa Rao set up the Kakatiya Heritage Trust in 2009 for the heritage tag (the ASI dossier cites the trust's publications); the campaign took decades.",
    "beats": [
-    111,
     112,
-    113
+    113,
+    114
    ],
    "status": "legend",
    "sources": [
@@ -733,8 +733,8 @@
   {
    "claim": "On 15/04/2014 the temple entered UNESCO's tentative list in a serial nomination with the Thousand Pillar temple and the Swayambhu temple of Warangal fort; later only Ramappa was nominated.",
    "beats": [
-    114,
-    115
+    115,
+    116
    ],
    "status": "fact",
    "sources": [
@@ -746,7 +746,7 @@
   {
    "claim": "Ramappa was India's only nomination for 2019.",
    "beats": [
-    116
+    117
    ],
    "status": "fact",
    "sources": [
@@ -758,9 +758,9 @@
   {
    "claim": "COVID stopped the 2020 meeting; the discussion was held online on Sunday 25 July 2021 before a 21-member committee chaired by China.",
    "beats": [
-    118,
     119,
-    120
+    120,
+    121
    ],
    "status": "fact",
    "sources": [
@@ -772,7 +772,7 @@
   {
    "claim": "Prof. Rao called watching the session 'a nail-biting experience' (Telangana Today); PIB records the session.",
    "beats": [
-    121
+    122
    ],
    "status": "legend",
    "sources": [
@@ -784,8 +784,8 @@
   {
    "claim": "The temple was inscribed on the World Heritage list at the 44th session on 25 July 2021; UNESCO tweeted 'Bravo!'.",
    "beats": [
-    122,
-    123
+    123,
+    124
    ],
    "status": "fact",
    "sources": [
@@ -797,7 +797,7 @@
   {
    "claim": "UNESCO lists it as 'Kakatiya Rudreshwara (Ramappa) Temple, Telangana'.",
    "beats": [
-    124
+    125
    ],
    "status": "fact",
    "sources": [
@@ -809,11 +809,11 @@
   {
    "claim": "Disputed: the 'brightest star in the galaxy of temples' line is told as Marco Polo's (Incredible India, 'legend has it'), as Yazdani's (Live History India), and as an unnamed traveller's (PIB).",
    "beats": [
-    125,
     126,
     127,
     128,
-    129
+    129,
+    130
    ],
    "status": "disputed",
    "sources": [
@@ -2399,6 +2399,33 @@
    "cta": true
   },
   {
+   "narration": "నచ్చితే మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో పెట్టండి. మీ ఒక్క షేర్‌తో ఇంకొంతమందికి మన నిజమైన చరిత్ర తెలుస్తుంది. మన మూలాల్ని ఎవరూ మర్చిపోకూడదు.",
+   "narration_roman": "Nachithe mee WhatsApp status lo, Insta, Facebook storyllo pettandi. Mee okka share tho inkonthamandhiki mana nijamaina charithra thelusthundhi. Mana moolaalni evaruu marchipokoodadhu.",
+   "chapter": 3,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "మీకేం అనిపిస్తుందో కామెంట్ చేయండి. ప్రతి ఒక్కటీ నేనే చదువుతాను. ఆధారాలన్నీ డిస్క్రిప్షన్‌లో ఇచ్చాను. సరే, మళ్ళీ కథలోకి.",
    "narration_roman": "Meekem anipisthundo comment cheyandi. Prathi okkatii nene chaduvuthaanu. Aadhaaraalannii description lo ichaanu. Sare, mallii kathaloki.",
    "chapter": 3,
@@ -2437,7 +2464,8 @@
      "motion": "pan_left"
     }
    ],
-   "cta": true
+   "cta": true,
+   "seed_beat": 65
   },
   {
    "narration": "పెద్ద గుడుల్ని మామూలుగా గట్టి రాతి నేల మీద కడతారు. బరువంతా రాయి మోస్తుంది.",
@@ -2463,7 +2491,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 66
   },
   {
    "narration": "కానీ కాకతీయ బిల్డర్లు రివర్స్ చేశారు. ముందు నేలలో ఒక పెద్ద గొయ్యి తవ్వారు.",
@@ -2490,7 +2519,8 @@
      "label": "THE PIT",
      "label_te": "పునాది గొయ్యి"
     }
-   ]
+   ],
+   "seed_beat": 67
   },
   {
    "narration": "లోతు రెండు నుంచి మూడు మీటర్లు. ఆ గోతిని రాళ్లతో కాదు... ఇసుకతో నింపారు.",
@@ -2515,7 +2545,8 @@
     }
    },
    "callout": "2-3 M",
-   "callout_sub": "DEEP PIT"
+   "callout_sub": "DEEP PIT",
+   "seed_beat": 68
   },
   {
    "narration": "ఆ ఇసుకలో సున్నం, బెల్లం, కరక్కాయ కలిపారని ప్రొఫెసర్ రావు చెబుతారు.",
@@ -2548,7 +2579,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 69
   },
   {
    "narration": "తర్వాత చుట్టూ, సున్నం లేకుండా రాళ్లు పేర్చి ఒక గోడ కట్టారు.",
@@ -2579,7 +2611,8 @@
      "motion": "zoom_in",
      "cue": "గోడ"
     }
-   ]
+   ],
+   "seed_beat": 70
   },
   {
    "narration": "ఆ గోడ లోపల ఇంకా ఇసుక. పైన ఇంకో చిన్న గోడ, మళ్లీ ఇసుక.",
@@ -2604,7 +2637,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 71
   },
   {
    "narration": "అడుగు నుంచి పైదాకా ఇసుక మందం... దాదాపు ఆరు మీటర్లు! అంటే రెండంతస్తుల ఇల్లంత ఎత్తు.",
@@ -2637,7 +2671,8 @@
     }
    },
    "callout": "6 M",
-   "callout_sub": "OF SAND"
+   "callout_sub": "OF SAND",
+   "seed_beat": 72
   },
   {
    "narration": "ఆ ఇసుక మీద పెద్ద ఇసుకరాతి పలకలు పరిచారు. వాటి మధ్య సిమెంట్ లాంటిదేమీ లేదు.",
@@ -2652,7 +2687,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 73
   },
   {
    "narration": "ఆ నేల మీదే స్తంభాలు, గోడలు, గోపురం. గుడి బరువంతా ఇసుకే మోస్తోంది.",
@@ -2667,7 +2703,8 @@
      "pick": 1,
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 74
   },
   {
    "narration": "మామూలుగా అయితే ఇది పెద్ద రిస్క్. మరి ఇసుక మీద ఇంత బరువు ఎందుకు పెట్టారు?",
@@ -2694,7 +2731,8 @@
      "label": "WHY SAND?",
      "label_te": "ఇసుక ఎందుకు?"
     }
-   ]
+   ],
+   "seed_beat": 75
   },
   {
    "narration": "జవాబు భూకంపం. భూమి కదిలితే, ఆ ప్రకంపనలు ముందు ఈ ఇసుకనే తాకుతాయి.",
@@ -2728,7 +2766,8 @@
      },
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 76
   },
   {
    "narration": "ఇసుక రేణువులు కదులుతూ, ఆ కుదుపుల బలాన్ని చాలా వరకు మింగేస్తాయి.",
@@ -2755,7 +2794,8 @@
      "label": "SAND ABSORBS",
      "label_te": "ఇసుక మింగేస్తుంది"
     }
-   ]
+   ],
+   "seed_beat": 77
   },
   {
    "narration": "పై దాకా చేరేసరికి ఆ దెబ్బ బాగా తగ్గిపోతుంది. ఒక్క మాటలో... ఇసుక ఒక కుషన్.",
@@ -2770,7 +2810,8 @@
      "pick": 1,
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 78
   },
   {
    "narration": "ఈ నేల గోదావరి భూకంప జోన్‌లో ఉంది. అందుకే ఈ ప్లాన్.",
@@ -2812,7 +2853,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 79
   },
   {
    "narration": "ఇంకో తెలివి. రాతి ముక్కల్ని ఇనుప కడ్డీలతో ఒకదానికొకటి బిగించారు.",
@@ -2839,7 +2881,8 @@
      "label": "IRON DOWELS",
      "label_te": "ఇనుప కడ్డీలు"
     }
-   ]
+   ],
+   "seed_beat": 80
   },
   {
    "narration": "అందుకే భూమి ఊగితే గుడి మొత్తం ఒకే బండలా కదులుతుందని ఆ ఫైల్ అంటుంది.",
@@ -2854,7 +2897,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 81
   },
   {
    "narration": "రాళ్లు జారకుండా, ఒకదాంట్లో ఒకటి దూరేలా చెక్కారని కూడా అదే ఫైల్ అంటుంది.",
@@ -2869,7 +2913,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 82
   },
   {
    "narration": "ఒక్కసారి లెక్క చూద్దాం. గొయ్యి, ఇసుక, సున్నం లేని గోడలు, ఇనుప కడ్డీలు.",
@@ -2905,7 +2950,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 83
   },
   {
    "narration": "ఈ డిజైన్ పని చేసిందా? దానికీ ఒక సాక్ష్యం గుడిలోనే ఉంది.",
@@ -2930,7 +2976,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 84
   },
   {
    "narration": "కాలక్రమంలో నేల కింది రాతి దూలాలు పగిలి, పది నుంచి ఇరవై సెంటీమీటర్లు పైకి లేచాయి.",
@@ -2945,7 +2992,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 85
   },
   {
    "narration": "అయినా గుడి మొత్తం చెక్కుచెదరలేదని ఆ ఫైల్ అంటుంది. కానీ ఇసుక ఒక్కటే చాలదు.",
@@ -2976,7 +3024,8 @@
      "motion": "zoom_in",
      "cue": "ఇసుక"
     }
-   ]
+   ],
+   "seed_beat": 86
   },
   {
    "narration": "పైన గోపురం బరువు కూడా తగ్గాలి. అక్కడే ఆ తేలే ఇటుకలు రంగంలోకి దిగాయి.",
@@ -2991,7 +3040,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 87
   },
   {
    "narration": "గర్భగుడి మీది గోపురం ఇటుకలు తేలికైనవి. బరువు తగ్గించడానికే అలా కట్టారు.",
@@ -3012,7 +3062,8 @@
      "motion": "zoom_out",
      "cue": "ఇటుకలు"
     }
-   ]
+   ],
+   "seed_beat": 88
   },
   {
    "narration": "అవి ఎలా చేశారో పక్కా రికార్డ్ ఏదీ లేదు. నిపుణుల అంచనా మాత్రం ఉంది.",
@@ -3027,7 +3078,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 89
   },
   {
    "narration": "చెరువు అడుగు బంకమట్టికి, అడవిలో దొరికే జిగురు, జనపనార, వరి పొట్టు కలిపి ఉంటారని డాసియర్ అంటుంది.",
@@ -3060,7 +3112,8 @@
      "pick": 1,
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 90
   },
   {
    "narration": "ప్రత్యేకమైన బట్టీల్లో కాల్చినప్పుడు, ఆ జిగురు, పొట్టు కాలి ఆవిరైపోయాయి.",
@@ -3093,7 +3146,8 @@
       "sound": "fire crackling"
      }
     }
-   ]
+   ],
+   "seed_beat": 91
   },
   {
    "narration": "వాటి స్థానంలో ఇటుక లోపల చిన్న చిన్న గాలి గదులు మిగిలాయి.",
@@ -3120,7 +3174,8 @@
      "label": "AIR POCKETS",
      "label_te": "గాలి గదులు"
     }
-   ]
+   ],
+   "seed_beat": 92
   },
   {
    "narration": "ఆ గదులు ఒకదానికొకటి కలవవు. అగ్నిపర్వతం రాయి ప్యూమిస్ లాగా.",
@@ -3142,7 +3197,8 @@
       "holes which are not interconnected like the pumice"
      ]
     }
-   }
+   },
+   "seed_beat": 93
   },
   {
    "narration": "అందుకే నీళ్లు లోపలికి ఇంకవు. ఇటుక లోపల గాలి అలాగే ఉండిపోతుంది.",
@@ -3167,7 +3223,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 94
   },
   {
    "narration": "గాలి నిండిన ఇటుక నీటి కంటే తేలిక. అందుకే... అది మునగదు, తేలుతుంది!",
@@ -3203,7 +3260,8 @@
      },
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 95
   },
   {
    "narration": "మామూలు ఇటుక సాంద్రత దాదాపు టూ పాయింట్ టూ. నీళ్లది వన్.",
@@ -3230,7 +3288,8 @@
      "label": "2.2 vs 1.0",
      "label_te": "మామూలు ఇటుక, నీళ్లు"
     }
-   ]
+   ],
+   "seed_beat": 96
   },
   {
    "narration": "రామప్ప ఇటుకది మాత్రం, జీరో పాయింట్ ఎయిటీ ఫైవ్ నుంచి జీరో పాయింట్ నైంటీ.",
@@ -3263,7 +3322,8 @@
     }
    },
    "callout": "0.85-0.90",
-   "callout_sub": "G/CC"
+   "callout_sub": "G/CC",
+   "seed_beat": 97
   },
   {
    "narration": "అంటే అదే సైజు మామూలు ఇటుకలో, సగం బరువు కూడా ఉండదు.",
@@ -3294,7 +3354,8 @@
      "motion": "zoom_in",
      "cue": "సగం"
     }
-   ]
+   ],
+   "seed_beat": 98
   },
   {
    "narration": "ఒక్కో ఇటుక దాదాపు పద్నాలుగు అంగుళాల పొడవు. బరువు దాదాపు మూడు కిలోలే అని ఆ ఫైల్ అంటుంది.",
@@ -3321,7 +3382,8 @@
      "label": "14 INCH, ~3 KG",
      "label_te": "పెద్ద ఇటుక, తక్కువ బరువు"
     }
-   ]
+   ],
+   "seed_beat": 99
   },
   {
    "narration": "తేలిక అంటే బలహీనం కాదు. మామూలు ఇటుక కంటే ఎక్కువ బలం మోస్తాయని కూడా అదే ఫైల్ రాసింది.",
@@ -3336,7 +3398,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 100
   },
   {
    "narration": "ఆ ఇటుకల్ని పేర్చి, మెట్లు మెట్లుగా గోపురం పైకి లేపారు.",
@@ -3369,7 +3432,8 @@
       "sound": "trowel scraping, voices"
      }
     }
-   ]
+   ],
+   "seed_beat": 101
   },
   {
    "narration": "ఇంకో తెలివి... ఆ గోపురం లోపల బోలుగా, ఖాళీగా కట్టారని ఆ ఫైల్ అంటుంది.",
@@ -3384,7 +3448,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 102
   },
   {
    "narration": "పైన బరువు తక్కువ, కింద ఇసుక కుషన్. ఈ జంటే ఈ గుడి బలం.",
@@ -3407,7 +3472,8 @@
       "label": "SAND BELOW"
      }
     }
-   }
+   },
+   "seed_beat": 103
   },
   {
    "narration": "మధ్యయుగంలో ఇలాంటి మెటీరియల్ ప్రపంచంలో ఎక్కడా కనిపించలేదని, ఆ డాసియర్ గట్టిగా రాసింది.",
@@ -3422,7 +3488,8 @@
      "pick": 1,
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 104
   },
   {
    "narration": "ఈ డిజైన్‌కి అసలు పరీక్ష తర్వాత వచ్చింది. ఈసారి భూకంపం కాదు, యుద్ధం.",
@@ -3447,7 +3514,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 105
   },
   {
    "narration": "ఢిల్లీ సుల్తానుల సైన్యాలు, ఓరుగల్లు మీదకు మళ్లీ మళ్లీ దండెత్తాయి.",
@@ -3503,7 +3571,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 106
   },
   {
    "narration": "పదమూడు వందల ఇరవై మూడులో ఓరుగల్లు పడిపోయింది. రాజు ప్రతాపరుద్రుడు బందీగా ఢిల్లీ వెళ్లాడు.",
@@ -3535,7 +3604,8 @@
      "motion": "zoom_out",
      "cue": "ప్రతాపరుద్రుడు"
     }
-   ]
+   ],
+   "seed_beat": 107
   },
   {
    "narration": "ఆ యుద్ధాల్లో పెద్ద గుడులు ధ్వంసమయ్యాయి. రామప్ప గుడి కూడా దోపిడీకి గురైంది.",
@@ -3550,7 +3620,8 @@
      "pick": 1,
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 108
   },
   {
    "narration": "అయినా ఎనిమిది వందల ఏళ్ల ఎండలు, వానలు, కుదుపులు దాటి... గుడి నిలబడే ఉంది.",
@@ -3585,7 +3656,8 @@
      },
      "label_te": "భూకంపం"
     }
-   ]
+   ],
+   "seed_beat": 109
   },
   {
    "narration": "ఆ ఇసుక పెట్టె, తేలే ఇటుకలే ఈ గుడికి ప్రపంచ గుర్తింపు తెచ్చాయి.",
@@ -3600,7 +3672,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 110
   },
   {
    "narration": "కానీ ఆ గుర్తింపు అంత ఈజీగా రాలేదు. దానికి దశాబ్దాల పోరాటం పట్టింది.",
@@ -3615,7 +3688,8 @@
      "pick": 1,
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 111
   },
   {
    "narration": "రెండు వేల తొమ్మిదిలో ఇద్దరు కలిశారు. ప్రొఫెసర్ రావు, రిటైర్డ్ ఐ ఏ ఎస్ అధికారి పాపారావు ఒక ట్రస్ట్ పెట్టారని పత్రికల కథనం.",
@@ -3641,7 +3715,8 @@
      "motion": "zoom_in",
      "label": "2009"
     }
-   ]
+   ],
+   "seed_beat": 112
   },
   {
    "narration": "దాని పేరు కాకతీయ హెరిటేజ్ ట్రస్ట్. లక్ష్యం ఒక్కటే... యునెస్కో గుర్తింపు.",
@@ -3656,7 +3731,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 113
   },
   {
    "narration": "రెండు వేల పద్నాలుగులో, ఈ గుడి పేరు యునెస్కో తాత్కాలిక జాబితా కోసం పారిస్ చేరింది.",
@@ -3678,7 +3754,8 @@
       "enlisted in the tentative list"
      ]
     }
-   }
+   },
+   "seed_beat": 114
   },
   {
    "narration": "మొదట వేయి స్తంభాల గుడి, వరంగల్ కోట గుడితో కలిపి పంపారు. చివరికి రామప్ప ఒక్కటే మిగిలింది.",
@@ -3693,7 +3770,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 115
   },
   {
    "narration": "రెండు వేల పందొమ్మిదిలో, మన దేశం యునెస్కోకి పంపిన ఒకే ఒక్క నామినేషన్ ఇదే.",
@@ -3719,7 +3797,8 @@
      "motion": "zoom_in",
      "label": "2019"
     }
-   ]
+   ],
+   "seed_beat": 116
   },
   {
    "narration": "అందరి ఆశ ఒక్కటే. తేలే ఇటుకలు, ఇసుక పెట్టె ప్రపంచానికి అర్థం కావాలి.",
@@ -3734,7 +3813,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 117
   },
   {
    "narration": "తర్వాత కోవిడ్ వచ్చింది. రెండు వేల ఇరవైలో ఆ కమిటీ సమావేశమే జరగలేదు.",
@@ -3759,7 +3839,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 118
   },
   {
    "narration": "చివరికి రెండు వేల ఇరవై ఒకటి, జులై ఇరవై ఐదు, ఆదివారం. సమావేశం ఆన్‌లైన్‌లో.",
@@ -3785,7 +3866,8 @@
      "motion": "zoom_in",
      "label": "25 JULY 2021"
     }
-   ]
+   ],
+   "seed_beat": 119
   },
   {
    "narration": "చైనా అధ్యక్షతన, ఇరవై ఒక్క దేశాల కమిటీ ముందుకు మన గుడి పేరు వచ్చింది.",
@@ -3816,7 +3898,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 120
   },
   {
    "narration": "మన టీమ్ ఊపిరి బిగబట్టి చూసింది. గోళ్లు కొరుక్కునే టెన్షన్ అని ప్రొఫెసర్ రావు చెబుతారు.",
@@ -3841,7 +3924,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 121
   },
   {
    "narration": "ఆ రోజు ప్రకటన వచ్చింది. రామప్ప గుడి... ప్రపంచ వారసత్వ ప్రదేశం!",
@@ -3867,7 +3951,8 @@
      "outlet": "PIB",
      "date": "25 Jul 2021"
     }
-   }
+   },
+   "seed_beat": 122
   },
   {
    "narration": "యునెస్కో ఒక్క మాటలో ట్వీట్ చేసింది... బ్రావో!",
@@ -3892,7 +3977,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 123
   },
   {
    "narration": "యునెస్కో లిస్ట్‌లో పేరు కాకతీయ రుద్రేశ్వర ఆలయం. రామప్ప పేరు బ్రాకెట్‌లో ఉంటుంది.",
@@ -3907,7 +3993,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 124
   },
   {
    "narration": "ఇంకో విషయం. మార్కో పోలో ఈ గుడిని పొగిడాడని, ఒక కథ బాగా తిరుగుతోంది.",
@@ -3933,7 +4020,8 @@
      "motion": "zoom_in",
      "label": "MARCO POLO?"
     }
-   ]
+   ],
+   "seed_beat": 125
   },
   {
    "narration": "దేవాలయాల గెలాక్సీలో అత్యంత ప్రకాశవంతమైన నక్షత్రం, అని ఆయన అన్నాడని ఆ కథ.",
@@ -3948,7 +4036,8 @@
      "pick": 1,
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 126
   },
   {
    "narration": "కానీ ఆ మాట పండితుడు యజ్దానీదని, లైవ్ హిస్టరీ ఇండియా రాసింది.",
@@ -3970,7 +4059,8 @@
       "According to G Yazdani"
      ]
     }
-   }
+   },
+   "seed_beat": 127
   },
   {
    "narration": "ప్రభుత్వ ప్రెస్ నోట్ అయితే, ఎవరో ఒక యాత్రికుడు అన్నాడని మాత్రమే చెప్పింది.",
@@ -3985,7 +4075,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 128
   },
   {
    "narration": "మార్కో పోలో పేరుకి గట్టి ఆధారం నాకు దొరకలేదు. అందుకే దాన్ని కథగానే చెప్పాను.",
@@ -4012,7 +4103,8 @@
      "label": "NO PROOF",
      "label_te": "ఆధారం లేదు"
     }
-   ]
+   ],
+   "seed_beat": 129
   },
   {
    "narration": "ఇక మన మొదటి ప్రశ్నకు వద్దాం. ఆ ఇటుక ఎందుకు తేలింది?",
@@ -4027,7 +4119,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 130
   },
   {
    "narration": "లోపల కలవని గాలి గదులు. నీటి కంటే తక్కువ సాంద్రత. అంతే, మ్యాజిక్ లేదు.",
@@ -4058,7 +4151,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 131
   },
   {
    "narration": "ఇసుక భూకంపం దెబ్బని మింగేసింది. పైన తేలిక గోపురం, బరువు తక్కువ.",
@@ -4073,7 +4167,8 @@
      "pick": 1,
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 132
   },
   {
    "narration": "కానీ ఒక ప్రశ్న మాత్రం ఇంకా తేలలేదు. ఈ ఆలోచన అసలు ఎవరిది?",
@@ -4088,7 +4183,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 133
   },
   {
    "narration": "సేనాని రుద్రుడిదా? రామప్ప అనే శిల్పిదా? లేక పేరు తెలియని ఎంతో మంది పనివాళ్లదా?",
@@ -4103,7 +4199,8 @@
      "pick": 1,
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 134
   },
   {
    "narration": "వాళ్ల పేర్లు కాలంలో మునిగిపోయాయి. వాళ్ల ఇటుకలు మాత్రం ఇంకా తేలుతూనే ఉన్నాయి.",
@@ -4118,7 +4215,8 @@
      "pick": 1,
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 135
   },
   {
    "narration": "మీరు రామప్ప వెళ్లారా? ఆ ఇటుకను చేతిలో పట్టుకుని చూశారా? కామెంట్‌లో చెప్పండి.",
@@ -4133,7 +4231,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 136
   },
   {
    "narration": "మన తెలుగు నేల కట్టిన ఇలాంటి కథల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -4148,7 +4247,8 @@
      "pick": 1,
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 137
   }
  ],
  "shorts": [
@@ -4171,8 +4271,8 @@
    "comment": "ఆ బొమ్మలు జాయప పుస్తకంలోవేనా? మీరేమంటారు?"
   },
   {
-   "from": 88,
-   "to": 95,
+   "from": 89,
+   "to": 96,
    "title": "నీటిలో తేలే ఇటుక ఎలా? | Ramappa Floating Bricks Telugu",
    "comment": "నీటిలో తేలే ఇటుకతో ఇల్లు కడితే ఎలా ఉంటుంది?"
   }

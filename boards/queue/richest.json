@@ -154,10 +154,10 @@
    "beats": [
     0,
     2,
-    84,
-    86,
-    90,
-    91
+    85,
+    87,
+    91,
+    92
    ],
    "status": "fact",
    "sources": [
@@ -169,7 +169,7 @@
   {
    "claim": "Al-Umari: Mansa Musa gave every court emir and royal office-holder a load of gold.",
    "beats": [
-    86
+    87
    ],
    "status": "fact",
    "sources": [
@@ -181,7 +181,7 @@
   {
    "claim": "Al-Umari: Mansa Musa at first refused to go up to the Citadel to meet the sultan, saying he came only for the Pilgrimage.",
    "beats": [
-    87
+    88
    ],
    "status": "fact",
    "sources": [
@@ -467,11 +467,11 @@
   {
    "claim": "Abdur Razzaq (1443) wrote that the eye had never seen a city like Vijayanagara, with seven citadels, that the palace had cells filled with bullion, and that even bazaar artisans wore pearls and jewelled rings.",
    "beats": [
-    93,
     94,
     95,
     96,
-    97
+    97,
+    98
    ],
    "status": "fact",
    "sources": [
@@ -483,10 +483,10 @@
   {
    "claim": "Charles V's 1519 election cost loans of over 850,000 florins, of which Jakob Fugger's firm lent 543,000; without the Fugger cash the electors would not have chosen him.",
    "beats": [
-    101,
     102,
     103,
-    104
+    104,
+    105
    ],
    "status": "fact",
    "sources": [
@@ -499,10 +499,10 @@
   {
    "claim": "Tavernier, who saw Shah Jahan's Peacock Throne, counted about 108 large rubies on it; Nadir Shah carried the throne away from Delhi in 1739.",
    "beats": [
-    108,
     109,
     110,
-    113
+    111,
+    114
    ],
    "status": "fact",
    "sources": [
@@ -515,10 +515,10 @@
   {
    "claim": "Fateh Chand received the hereditary title Jagat Seth in 1722; the house was called the Rothschilds of India, compared with the Bank of England, and Orme called it the wealthiest in the Mughal Empire.",
    "beats": [
-    114,
     115,
     116,
-    117
+    117,
+    118
    ],
    "status": "fact",
    "sources": [
@@ -530,9 +530,9 @@
   {
    "claim": "Cornelius Vanderbilt died in 1877 leaving an estimated $100 million, the largest US fortune then; he gave $1 million to found Vanderbilt University.",
    "beats": [
-    120,
     121,
-    122
+    122,
+    123
    ],
    "status": "fact",
    "sources": [
@@ -545,8 +545,8 @@
   {
    "claim": "Newspapers in 1916 announced John D. Rockefeller of Standard Oil as the world's first billionaire.",
    "beats": [
-    123,
-    124
+    124,
+    125
    ],
    "status": "fact",
    "sources": [
@@ -558,7 +558,7 @@
   {
    "claim": "On Forbes' 2025 World's Billionaires list Elon Musk was number one (net worths as of 7 March 2025).",
    "beats": [
-    131
+    132
    ],
    "status": "fact",
    "sources": [
@@ -691,8 +691,8 @@
    ],
    "quote": "When we came in the sultan's presence we said to him: 'Kiss the ground!' but he refused outright saying: 'How may this be?' ... he said: 'I make obeisance to God who created me!' then he prostrated himself",
    "beats": [
-    88,
-    89
+    89,
+    90
    ]
   },
   {
@@ -704,7 +704,7 @@
    ],
    "quote": "The mithqal did not go below 25 dirhams and was generally above, but from that time its value fell ... The mithqal does not exceed 22 dirhams or less.",
    "beats": [
-    92
+    93
    ]
   },
   {
@@ -716,9 +716,9 @@
    ],
    "quote": "What I saw from thence seemed to me as large as Rome, and very beautiful to the sight ... This is the best provided city in the world",
    "beats": [
-    98,
     99,
-    100
+    100,
+    101
    ]
   },
   {
@@ -730,9 +730,9 @@
    ],
    "quote": "It is well known that Your Imperial Majesty could not have gained the Roman Crown save with mine aid",
    "beats": [
-    105,
     106,
-    107
+    107,
+    108
    ]
   },
   {
@@ -743,8 +743,8 @@
    ],
    "quote": "those who keep the accounts of the King's jewels, and of the cost of this great work, have assured me that it amounts to 107,000 lakhs of rupees ... Bernier says 4 crores of rupees",
    "beats": [
-    111,
-    112
+    112,
+    113
    ]
   },
   {
@@ -756,8 +756,8 @@
    ],
    "quote": "he alone having the sole use of the mint, nor dare any other shroff buy or coin a rupee's worth of silver",
    "beats": [
-    118,
-    119
+    119,
+    120
    ]
   }
  ],
@@ -2812,6 +2812,33 @@
    "cta": true
   },
   {
+   "narration": "నచ్చితే మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో పెట్టండి. మీ ఒక్క షేర్‌తో ఇంకొంతమందికి మన నిజమైన చరిత్ర తెలుస్తుంది. మన మూలాల్ని ఎవరూ మర్చిపోకూడదు.",
+   "narration_roman": "Nachithe mee WhatsApp status lo, Insta, Facebook storyllo pettandi. Mee okka share tho inkonthamandhiki mana nijamaina charithra thelusthundhi. Mana moolaalni evaruu marchipokoodadhu.",
+   "chapter": 3,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "మీకేం అనిపిస్తుందో కామెంట్ చేయండి. ప్రతి ఒక్కటీ నేనే చదువుతాను. ఆధారాలన్నీ డిస్క్రిప్షన్‌లో ఇచ్చాను. సరే, మళ్ళీ కథలోకి.",
    "narration_roman": "Meekem anipisthundo comment cheyandi. Prathi okkatii nene chaduvuthaanu. Aadhaaraalannii description lo ichaanu. Sare, mallii kathaloki.",
    "chapter": 3,
@@ -2850,7 +2877,8 @@
      "motion": "pan_left"
     }
    ],
-   "cta": true
+   "cta": true,
+   "seed_beat": 81
   },
   {
    "narration": "ఒక్క రాజు వల్ల, కైరోలో బంగారం ధరే పడిపోయింది! అది పద్నాలుగో శతాబ్దం.",
@@ -4287,18 +4315,18 @@
    "title": "సంపదంతా ఒక్క రోజులో దానం చేసిన రాజు! | Harsha's five-yearly gift"
   },
   {
-   "from": 82,
-   "to": 91,
+   "from": 83,
+   "to": 92,
    "title": "ఈ రాజు వల్ల బంగారం ధరే పడిపోయింది! | Mansa Musa in Cairo"
   },
   {
-   "from": 93,
-   "to": 100,
+   "from": 94,
+   "to": 101,
    "title": "బంగారంతో నిండిన గదులు... విజయనగరం! | Vijayanagara's gold"
   },
   {
-   "from": 101,
-   "to": 107,
+   "from": 102,
+   "to": 108,
    "title": "చక్రవర్తికే బాకీ ఉత్తరం రాశాడు! | Jakob Fugger Telugu",
    "comment": "చక్రవర్తికే బాకీ తీర్చమని ఉత్తరం రాసే ధైర్యం మీకు ఉంటుందా? కామెంట్‌లో చెప్పండి."
   }

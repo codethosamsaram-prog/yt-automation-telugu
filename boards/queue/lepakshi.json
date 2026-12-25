@@ -140,8 +140,8 @@
   {
    "claim": "The Veerabhadra temple and the monolithic Nandi of Lepakshi were put on UNESCO's World Heritage Tentative List (submitted 17/02/2022; reported on 30 March 2022).",
    "beats": [
-    132,
-    133
+    133,
+    134
    ],
    "status": "fact",
    "sources": [
@@ -409,10 +409,10 @@
     20,
     69,
     70,
-    135,
     136,
     137,
-    138
+    138,
+    139
    ],
    "status": "debunked",
    "sources": [
@@ -531,10 +531,10 @@
   {
    "claim": "The monolithic Nandi is about 15 ft high and 27 ft long, carved from one stone, a short way from the temple.",
    "beats": [
-    88,
     89,
     90,
-    91
+    91,
+    92
    ],
    "status": "fact",
    "sources": [
@@ -547,7 +547,7 @@
   {
    "claim": "The Lepakshi Nandi is one of the largest monolithic Nandis in India.",
    "beats": [
-    92
+    93
    ],
    "status": "fact",
    "sources": [
@@ -559,7 +559,7 @@
   {
    "claim": "The Nandi wears a carved necklace and a garland of bells.",
    "beats": [
-    93
+    94
    ],
    "status": "fact",
    "sources": [
@@ -571,7 +571,7 @@
   {
    "claim": "The Nandi faces west, towards the Naga-linga in the temple.",
    "beats": [
-    94
+    95
    ],
    "status": "fact",
    "sources": [
@@ -585,7 +585,7 @@
   {
    "claim": "Legend: the great Nandi was carved by workmen in an off hour while waiting for their meals.",
    "beats": [
-    95
+    96
    ],
    "status": "legend",
    "sources": [
@@ -597,9 +597,9 @@
   {
    "claim": "A huge naga-linga sheltered by a seven-headed cobra, cut from the rock, stands south of the main shrine on a massive granite base, and the base is split.",
    "beats": [
-    97,
     98,
-    103
+    99,
+    104
    ],
    "status": "fact",
    "sources": [
@@ -613,11 +613,11 @@
   {
    "claim": "Legend: the naga-linga was carved while the sculptor's mother cooked his meal, and the base split when she praised it.",
    "beats": [
-    99,
     100,
     101,
     102,
-    104
+    103,
+    105
    ],
    "status": "legend",
    "sources": [
@@ -629,7 +629,7 @@
   {
    "claim": "The complex has big Ganesha sculptures; UNESCO lists a monolithic Ganesa.",
    "beats": [
-    105
+    106
    ],
    "status": "fact",
    "sources": [
@@ -641,9 +641,9 @@
   {
    "claim": "A carving shows a spider, a snake and an elephant worshipping a linga, the Sri Kalahasti story.",
    "beats": [
-    106,
     107,
-    108
+    108,
+    109
    ],
    "status": "fact",
    "sources": [
@@ -655,9 +655,9 @@
   {
    "claim": "The temple has about 20 inscriptions, mostly in Telugu characters, with Kannada ones too; they record the donations to the temple.",
    "beats": [
-    109,
     110,
-    111
+    111,
+    112
    ],
    "status": "fact",
    "sources": [
@@ -672,14 +672,14 @@
    "beats": [
     5,
     6,
-    114,
     115,
     116,
     117,
     118,
     119,
     120,
-    124
+    121,
+    125
    ],
    "status": "legend",
    "sources": [
@@ -692,7 +692,7 @@
   {
    "claim": "Story: Virupanna did not long survive the loss of his eyes and died at Lepakshi.",
    "beats": [
-    121
+    122
    ],
    "status": "legend",
    "sources": [
@@ -704,8 +704,8 @@
   {
    "claim": "Another story derives the name from 'lepa akshi' (embalmed / painted eye).",
    "beats": [
-    122,
-    123
+    123,
+    124
    ],
    "status": "legend",
    "sources": [
@@ -717,10 +717,10 @@
   {
    "claim": "The kalyana mandapa was never finished and has no roof.",
    "beats": [
-    124,
-    126,
+    125,
     127,
-    128
+    128,
+    129
    ],
    "status": "fact",
    "sources": [
@@ -733,7 +733,7 @@
   {
    "claim": "Belief: the unfinished kalyana mandapa was meant for the wedding of Shiva and Parvati.",
    "beats": [
-    125
+    126
    ],
    "status": "legend",
    "sources": [
@@ -745,8 +745,8 @@
   {
    "claim": "Many mandapas once surrounded the temple; village houses are said to be built largely from their stone.",
    "beats": [
-    129,
-    130
+    130,
+    131
    ],
    "status": "legend",
    "sources": [
@@ -2900,6 +2900,33 @@
    "cta": true
   },
   {
+   "narration": "ఇంకో మాట. ఈ వీడియోని మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో షేర్ చేయండి. మన అసలు చరిత్ర మన వాళ్ళందరికీ తెలియాలి. మన మూలాల్ని మనం మర్చిపోకూడదు.",
+   "narration_roman": "Inko maata. Ee video ni mee WhatsApp status lo, Insta, Facebook storyllo share cheyandi. Mana asalu charithra mana vaallandharikii theliyaali. Mana moolaalni manam marchipokoodadhu.",
+   "chapter": 4,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "మీ మనసులో మాట కామెంట్‌లో రాయండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలన్నీ డిస్క్రిప్షన్‌లో ఉన్నాయి. ఇక కథలోకి వెళ్దాం.",
    "narration_roman": "Mee manasulo maata comment lo raayandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalannii description lo unnaayi. Ika kathaloki veldaam.",
    "chapter": 4,
@@ -2938,7 +2965,8 @@
      "motion": "pan_left"
     }
    ],
-   "cta": true
+   "cta": true,
+   "seed_beat": 87
   },
   {
    "narration": "గుడి నుంచి కొంచెం దూరం వెళ్తే, రోడ్డు పక్కనే ఒక భారీ నంది కూర్చుని ఉంటుంది.",
@@ -2972,7 +3000,8 @@
      },
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 88
   },
   {
    "narration": "ఎత్తు దాదాపు పదిహేను అడుగులు. పొడవు దాదాపు ఇరవై ఏడు అడుగులు.",
@@ -2996,7 +3025,8 @@
     }
    },
    "callout": "27 FT",
-   "callout_sub": "ONE STONE"
+   "callout_sub": "ONE STONE",
+   "seed_beat": 89
   },
   {
    "narration": "అంటే మామూలు మనిషి ఎత్తుకి దాదాపు మూడు రెట్లు.",
@@ -3011,7 +3041,8 @@
      "pick": 1,
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 90
   },
   {
    "narration": "ఇంత పెద్ద నందిని, ఒకే ఒక్క రాయి నుంచి చెక్కారు.",
@@ -3032,7 +3063,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 91
   },
   {
    "narration": "మన దేశంలో ఏకశిలా నందుల్లో, అతి పెద్దవాటిలో ఇది ఒకటి.",
@@ -3047,7 +3079,8 @@
      "pick": 1,
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 92
   },
   {
    "narration": "మెడలో గంటల దండ, హారాలు... ఒక్కో గీతా ఎంతో జాగ్రత్తగా చెక్కారు.",
@@ -3078,7 +3111,8 @@
      "motion": "zoom_in",
      "cue": "హారాలు"
     }
-   ]
+   ],
+   "seed_beat": 93
   },
   {
    "narration": "ఇంకో విషయం, ఈ నంది పడమర వైపు చూస్తోంది. గుడిలోని నాగలింగం వైపు.",
@@ -3134,7 +3168,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 94
   },
   {
    "narration": "ఇంత పనిని, భోజనం కోసం ఎదురుచూస్తూ ఖాళీ టైమ్‌లో చెక్కేశారని కథ!",
@@ -3159,7 +3194,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 95
   },
   {
    "narration": "నంది ఎదురుచూస్తున్న ఆ నాగలింగం దగ్గరికి, ఇప్పుడు మనమూ వెళ్దాం.",
@@ -3174,7 +3210,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 96
   },
   {
    "narration": "ఒక పెద్ద శివలింగం. దాని మీద గొడుగులా ఏడు పడగల నాగుపాము.",
@@ -3209,7 +3246,8 @@
      },
      "label_te": "ఏడు పడగలు"
     }
-   ]
+   ],
+   "seed_beat": 97
   },
   {
    "narration": "నల్లటి రాతి లింగం, దాని మీద ఒకే బండ నుంచి చెక్కిన పాము పడగలు.",
@@ -3230,7 +3268,8 @@
      "motion": "pan_left",
      "cue": "పడగలు"
     }
-   ]
+   ],
+   "seed_beat": 98
   },
   {
    "narration": "లేపాక్షి నాగలింగం వెనుక ఒక సరదా కథ ఉంది. ఒక శిల్పి భోజనం కోసం ఎదురుచూస్తున్నాడట.",
@@ -3255,7 +3294,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 99
   },
   {
    "narration": "వాళ్ల అమ్మ వంట పూర్తిచేసేలోపే, ఈ నాగుపామును చెక్కేశాడట.",
@@ -3282,7 +3322,8 @@
      "label": "ONE MEAL",
      "label_te": "ఒక్క భోజనం"
     }
-   ]
+   ],
+   "seed_beat": 100
   },
   {
    "narration": "అమ్మ భోజనం తెచ్చింది. ఆ శిల్పం చూసి నోరెళ్లబెట్టింది.",
@@ -3307,7 +3348,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 101
   },
   {
    "narration": "ఆ పొగడ్తకే దిష్టి తగిలి, కింద ఉన్న రాతి పీఠం పగిలిపోయిందట.",
@@ -3334,7 +3376,8 @@
      "label": "SPLIT",
      "label_te": "పగులు"
     }
-   ]
+   ],
+   "seed_beat": 102
   },
   {
    "narration": "కథ నిజమో కాదో తెలియదు. కానీ ఆ పీఠంలో పగులు మాత్రం నిజంగానే ఉంది.",
@@ -3357,7 +3400,8 @@
       "The base is split"
      ]
     }
-   }
+   },
+   "seed_beat": 103
   },
   {
    "narration": "ఒక్క భోజనం టైమ్‌లో ఏడు పడగలా? మీరైతే నమ్ముతారా?",
@@ -3372,7 +3416,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 104
   },
   {
    "narration": "దగ్గర్లోనే ఇంకో బండ మీద, ఒక పెద్ద వినాయకుడిని కూడా చెక్కారు.",
@@ -3387,7 +3432,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 105
   },
   {
    "narration": "గోడ మీద ఇంకో వింత. ఒక సాలీడు, ఒక పాము, ఒక ఏనుగు.",
@@ -3402,7 +3448,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 106
   },
   {
    "narration": "మూడూ కలిసి, ఒకే శివలింగాన్ని పూజిస్తున్నాయి.",
@@ -3433,7 +3480,8 @@
      "motion": "zoom_in",
      "cue": "శివలింగాన్ని"
     }
-   ]
+   ],
+   "seed_beat": 107
   },
   {
    "narration": "ఇది మన శ్రీకాళహస్తి పురాణ కథను గుర్తుచేస్తుంది.",
@@ -3449,7 +3497,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 108
   },
   {
    "narration": "దాదాపు ఇరవై శాసనాలు. ఎక్కువగా తెలుగు అక్షరాల్లో, కన్నడవి కూడా ఉన్నాయి.",
@@ -3480,7 +3529,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 109
   },
   {
    "narration": "గుడికి ఎవరెవరు ఏమేం దానాలు ఇచ్చారో, ఆ రాతలే చెబుతాయి.",
@@ -3507,7 +3557,8 @@
      "label": "INSCRIPTIONS",
      "label_te": "శాసనాలు"
     }
-   ]
+   ],
+   "seed_beat": 110
   },
   {
    "narration": "గుడి గోడల మీద ఆ రాతలు ఇప్పటికీ చదవొచ్చు.",
@@ -3522,7 +3573,8 @@
      "pick": 1,
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 111
   },
   {
    "narration": "కానీ ఈ అందమైన గుడి వెనుక, ఒక రక్తపు కథ దాగి ఉంది.",
@@ -3547,7 +3599,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 112
   },
   {
    "narration": "గుర్తుందా? మొదట్లో గోడ మీద రెండు మరకల గురించి చెప్పాను.",
@@ -3562,7 +3615,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 113
   },
   {
    "narration": "ఒక కోశాధికారి రాజు ఖజానా ఖాళీ చేశాడు. ఆ డబ్బుతో, రాజు లేనప్పుడు గుడి కట్టాడని కథ.",
@@ -3589,7 +3643,8 @@
      "label": "TREASURY MONEY",
      "label_te": "ఖజానా డబ్బు"
     }
-   ]
+   ],
+   "seed_beat": 114
   },
   {
    "narration": "అతని పేరు విరుపణ్ణ. గుడి దాదాపు పూర్తయింది, కళ్యాణ మండపం పని మాత్రమే మిగిలింది.",
@@ -3604,7 +3659,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 115
   },
   {
    "narration": "రాజు తిరిగొచ్చాడు. ఖజానా ఖాళీ. సీన్ రివర్స్ అయ్యింది.",
@@ -3631,7 +3687,8 @@
      "label": "EMPTY",
      "label_te": "ఖాళీ"
     }
-   ]
+   ],
+   "seed_beat": 116
   },
   {
    "narration": "కోపంతో రాజు ఆజ్ఞ వేశాడు... విరుపణ్ణ కళ్లు పీకేయాలి! ఎవరూ ఊహించని శిక్ష.",
@@ -3656,7 +3713,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 117
   },
   {
    "narration": "ఆ ఆజ్ఞ విన్న వెంటనే, విరుపణ్ణ తన కళ్లను తానే పీకి, గోడకేసి కొట్టాడని కథ.",
@@ -3682,7 +3740,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 118
   },
   {
    "narration": "ఆ గోడ మీది రెండు మరకలు అవే అని, ఊరంతా నమ్ముతుంది.",
@@ -3704,7 +3763,8 @@
       "sweated blood in former times"
      ]
     }
-   }
+   },
+   "seed_beat": 119
   },
   {
    "narration": "ఒకప్పుడు వాటి నుంచి రక్తం కారేదట. ఆ మరకలు నిజంగా కళ్లవేనా, లేక ఇంకేదైనా?",
@@ -3731,7 +3791,8 @@
      "label": "BLOOD?",
      "label_te": "రక్తమా?"
     }
-   ]
+   ],
+   "seed_beat": 120
   },
   {
    "narration": "కళ్లు పోయాక విరుపణ్ణ ఎక్కువ కాలం బతకలేదని, లేపాక్షిలోనే చనిపోయాడని అదే కథ.",
@@ -3746,7 +3807,8 @@
      "pick": 1,
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 121
   },
   {
    "narration": "అందుకే కొందరు, లేప అక్షి అంటే పూత పూసిన కన్ను అని కూడా అంటారు.",
@@ -3773,7 +3835,8 @@
      "label": "LEPA AKSHI",
      "label_te": "పూసిన కన్ను"
     }
-   ]
+   ],
+   "seed_beat": 122
   },
   {
    "narration": "కానీ ఒక్క మాటలో చెప్పాలంటే, పేరు వెనుక ఒక్క కథ కాదు, రెండు. ఏది నిజమో ఎవరూ పక్కాగా చెప్పలేరు.",
@@ -3788,7 +3851,8 @@
      "pick": 1,
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 123
   },
   {
    "narration": "కళ్ల కథకి చరిత్రలో ఆధారం లేదు. కానీ ఒక్కటి పక్కా, కళ్యాణ మండపం పూర్తి కాలేదు.",
@@ -3814,7 +3878,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 124
   },
   {
    "narration": "శివపార్వతుల పెళ్లి కోసమే ఈ మండపం అని, భక్తుల నమ్మకం.",
@@ -3835,7 +3900,8 @@
      "motion": "pan_left",
      "cue": "పెళ్లి"
     }
-   ]
+   ],
+   "seed_beat": 125
   },
   {
    "narration": "ఎత్తైన చెక్కిన స్తంభాలు నిలబెట్టారు. కానీ వాటి మీద పైకప్పు ఎప్పుడూ రాలేదు.",
@@ -3869,7 +3935,8 @@
      },
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 126
   },
   {
    "narration": "ఐదు వందల ఏళ్లుగా, ఆ స్తంభాలకు ఆకాశమే కప్పు.",
@@ -3890,7 +3957,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 127
   },
   {
    "narration": "పని ఎందుకు ఆగిపోయింది? ఆ శిక్ష వల్లేనా? ఎవరికీ పక్కాగా తెలియదు.",
@@ -3905,7 +3973,8 @@
      "pick": 1,
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 128
   },
   {
    "narration": "ఒకప్పుడు గుడి చుట్టూ ఇంకెన్నో మండపాలు ఉండేవి.",
@@ -3920,7 +3989,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 129
   },
   {
    "narration": "వాటి రాళ్లతోనే, పక్కనే ఉన్న ఊరి ఇళ్లు కట్టారని ఇంకో కథ.",
@@ -3952,7 +4022,8 @@
      "motion": "zoom_in",
      "cue": "ఇళ్లు"
     }
-   ]
+   ],
+   "seed_beat": 130
   },
   {
    "narration": "ఇంత జరిగినా, ఈ గుడిని ప్రపంచం మర్చిపోలేదు.",
@@ -3967,7 +4038,8 @@
      "pick": 1,
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 131
   },
   {
    "narration": "రెండు వేల ఇరవై రెండులో, యునెస్కో టెంటేటివ్ లిస్ట్‌లో లేపాక్షి చోటు దక్కించుకుంది.",
@@ -3994,7 +4066,8 @@
     }
    },
    "callout": "2022",
-   "callout_sub": "UNESCO TENTATIVE LIST"
+   "callout_sub": "UNESCO TENTATIVE LIST",
+   "seed_beat": 132
   },
   {
    "narration": "వీరభద్ర గుడి, ఏకశిలా నంది, రెండూ కలిపి. వరల్డ్ హెరిటేజ్ వైపు మొదటి అడుగు అది.",
@@ -4015,7 +4088,8 @@
      "motion": "pan_right",
      "cue": "గుడి"
     }
-   ]
+   ],
+   "seed_beat": 133
   },
   {
    "narration": "ఇక మనం మొదలుపెట్టిన ప్రశ్నకి వద్దాం. ఆ స్తంభం నిజంగా గాల్లో ఉందా?",
@@ -4036,7 +4110,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 134
   },
   {
    "narration": "పంతొమ్మిది వందల ఐదు నాటి ఆ పుస్తకం, తర్వాతి లైన్‌లో ఇలా రాసింది.",
@@ -4059,7 +4134,8 @@
       "Two of the pillars in this mantapam have only one corner resting on the ground."
      ]
     }
-   }
+   },
+   "seed_beat": 135
   },
   {
    "narration": "ఆ రికార్డు ప్రకారం, స్తంభం ఒక మూల నేలను తాకుతూనే ఉంది... అసలు నిజం అదే.",
@@ -4093,7 +4169,8 @@
       "sound": "a soft resolving chord"
      }
     }
-   ]
+   ],
+   "seed_beat": 136
   },
   {
    "narration": "ఇంకో షాక్. ఆ పుస్తకం లెక్క ప్రకారం, అలాంటి స్తంభాలు ఒకటి కాదు, రెండు.",
@@ -4114,7 +4191,8 @@
      "motion": "zoom_in",
      "cue": "రెండు"
     }
-   ]
+   ],
+   "seed_beat": 137
   },
   {
    "narration": "ఒకప్పుడు గుడి సిబ్బంది, గుడ్డ మొత్తం కింద నుంచి వెళ్లినట్టు నేర్పుగా చూపించేవారట.",
@@ -4141,7 +4219,8 @@
      "label": "THE TRICK",
      "label_te": "ట్రిక్"
     }
-   ]
+   ],
+   "seed_beat": 138
   },
   {
    "narration": "అయినా ఒక మూల మీద అంత బరువు, ఐదు వందల ఏళ్లు. ఇది శిల్పుల తెలివా, లక్కా? కామెంట్‌లో చెప్పండి.",
@@ -4162,7 +4241,8 @@
      "motion": "zoom_in",
      "cue": "శిల్పుల"
     }
-   ]
+   ],
+   "seed_beat": 139
   },
   {
    "narration": "మన నేల దాచిన ఇలాంటి అసలు నిజాల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -4177,7 +4257,8 @@
      "pick": 1,
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 140
   }
  ],
  "shorts": [
@@ -4194,14 +4275,14 @@
    "comment": "ఆ ఇంజనీర్ కథ నిజమని మీకు అనిపిస్తుందా?"
   },
   {
-   "from": 97,
-   "to": 104,
+   "from": 98,
+   "to": 105,
    "title": "ఒక్క భోజనం టైమ్‌లో ఏడు పడగలు! | Lepakshi Naga Linga Telugu",
    "comment": "ఒక్క భోజనం టైమ్‌లో ఏడు పడగల పాము, మీరైతే నమ్ముతారా?"
   },
   {
-   "from": 114,
-   "to": 120,
+   "from": 115,
+   "to": 121,
    "title": "గోడ మీద కళ్ల మరకలు? | Lepakshi Temple Mystery Telugu",
    "comment": "ఆ రెండు మరకలు నిజంగా కళ్లవేనా? మీరేమనుకుంటున్నారు?"
   }

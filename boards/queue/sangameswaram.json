@@ -134,15 +134,15 @@
     2,
     3,
     14,
-    96,
-    104,
+    97,
     105,
     106,
-    108,
-    113,
-    115,
+    107,
+    109,
+    114,
     116,
-    117
+    117,
+    118
    ],
    "status": "fact",
    "sources": [
@@ -156,10 +156,10 @@
   {
    "claim": "Each monsoon the Srisailam reservoir fills from the upstream floods; the water climbs the steps, enters the sanctum and finally covers the tower.",
    "beats": [
-    97,
     98,
     99,
-    100
+    100,
+    101
    ],
    "status": "fact",
    "sources": [
@@ -172,9 +172,9 @@
   {
    "claim": "Press reports put the time under water at about six to eight months a year; it varies with the year's rains.",
    "beats": [
-    101,
     102,
-    107
+    103,
+    108
    ],
    "status": "fact",
    "sources": [
@@ -189,9 +189,9 @@
    "claim": "It is under water now: in 2026 it went under on 1 August and darshan is expected around March 2027 (Deccan Chronicle, 30 Aug 2026); the district site says it is submerged most of the time.",
    "beats": [
     4,
-    110,
     111,
-    112
+    112,
+    113
    ],
    "status": "fact",
    "sources": [
@@ -255,11 +255,11 @@
     28,
     29,
     30,
-    103,
-    126,
+    104,
     127,
     128,
-    129
+    129,
+    130
    ],
    "status": "legend",
    "sources": [
@@ -323,7 +323,7 @@
    "claim": "Kudavelli Sangameswara takes its name from sangam (confluence); the ASI calls it the Kudali-Sangamesvara temple, and both temples' god is Sangameswara.",
    "beats": [
     42,
-    114
+    115
    ],
    "status": "fact",
    "sources": [
@@ -376,13 +376,13 @@
     6,
     10,
     13,
-    64,
     65,
     66,
     67,
     68,
     69,
-    71
+    70,
+    72
    ],
    "status": "fact",
    "sources": [
@@ -398,13 +398,13 @@
    "beats": [
     59,
     60,
-    72,
     73,
-    75,
-    84,
-    132,
+    74,
+    76,
+    85,
     133,
-    134
+    134,
+    135
    ],
    "status": "fact",
    "sources": [
@@ -418,14 +418,14 @@
   {
    "claim": "For the rebuild the ASI dug under the sanctum (1982-83): the first working level lay at 7.45 m, a platform of ant-hill earth and taki slabs; a slab reading 'Agadikola Sri' in early-sixth-century Chalukyan characters was found.",
    "beats": [
-    76,
     77,
     78,
     79,
     80,
     81,
     82,
-    83
+    83,
+    84
    ],
    "status": "fact",
    "sources": [
@@ -437,8 +437,8 @@
   {
    "claim": "The 23 Papanasi temples near Alampur were also dismantled and moved to higher ground because of the Srisailam dam.",
    "beats": [
-    85,
-    86
+    86,
+    87
    ],
    "status": "fact",
    "sources": [
@@ -451,15 +451,15 @@
   {
    "claim": "The temple's date is disputed: the NCF page's heading says Pulakesin II in 740 AD, its text says pre-Pulakesin-II (r. 610-642), the ASI excavators said 8th century, the site board names Vikramaditya I (655-681); the NCF calls it the oldest Chalukyan temple at Alampur.",
    "beats": [
-    63,
-    87,
+    64,
     88,
     89,
     90,
     91,
     92,
     93,
-    94
+    94,
+    95
    ],
    "status": "disputed",
    "sources": [
@@ -473,10 +473,10 @@
   {
    "claim": "Two inscriptions at Kudavelli: one in 8th-century Telugu-Kannada characters, one of AD 1724 (Saka 1646) recording gifts to the principal deity Sangamesvara.",
    "beats": [
-    119,
     120,
     121,
-    125
+    122,
+    126
    ],
    "status": "fact",
    "sources": [
@@ -2291,6 +2291,33 @@
    "cta": true
   },
   {
+   "narration": "ఇంకో మాట. ఈ వీడియోని మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో షేర్ చేయండి. మన అసలు చరిత్ర మన వాళ్ళందరికీ తెలియాలి. మన మూలాల్ని మనం మర్చిపోకూడదు.",
+   "narration_roman": "Inko maata. Ee video ni mee WhatsApp status lo, Insta, Facebook storyllo share cheyandi. Mana asalu charithra mana vaallandharikii theliyaali. Mana moolaalni manam marchipokoodadhu.",
+   "chapter": 2,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "మీ మనసులో మాట కామెంట్‌లో రాయండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలన్నీ డిస్క్రిప్షన్‌లో ఉన్నాయి. ఇక కథలోకి వెళ్దాం.",
    "narration_roman": "Mee manasulo maata comment lo raayandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalannii description lo unnaayi. Ika kathaloki veldaam.",
    "chapter": 2,
@@ -2329,7 +2356,8 @@
      "motion": "pan_left"
     }
    ],
-   "cta": true
+   "cta": true,
+   "seed_beat": 62
   },
   {
    "narration": "పన్నెండు వందల ఏళ్ళ పాత గుడిని, రాయి రాయిగా విప్పాలి! చెప్పడం సింపుల్, చేయడమే కష్టం.",
@@ -4471,14 +4499,14 @@
    "title": "వేప చెక్క శివలింగం?! | Sangameswaram Neem Linga Telugu"
   },
   {
-   "from": 63,
-   "to": 72,
+   "from": 64,
+   "to": 73,
    "title": "గుడిని రాయి రాయిగా విప్పేశారు! | Temple Moved Stone by Stone Telugu",
    "comment": "మీ ఊరి గుడి నీళ్ళలో మునిగిపోతుంటే, మీరైతే తరలిస్తారా? లేక అక్కడే ఉంచేస్తారా?"
   },
   {
-   "from": 113,
-   "to": 118,
+   "from": 114,
+   "to": 119,
    "title": "గుడిని తరలించాలా, వదిలేయాలా? | Two Sangameswara Temples Telugu"
   }
  ]

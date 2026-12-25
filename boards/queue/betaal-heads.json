@@ -107,9 +107,9 @@
     80,
     81,
     82,
-    85,
     86,
-    140
+    87,
+    141
    ],
    "status": "fact",
    "sources": [
@@ -121,10 +121,10 @@
   {
    "claim": "The king answers: the one with the husband's head is the husband, because the head is the chief of the limbs (Burton's version: the head is the best and most excellent of limbs).",
    "beats": [
-    87,
     88,
     89,
-    101
+    90,
+    102
    ],
    "status": "fact",
    "sources": [
@@ -150,8 +150,8 @@
    "beats": [
     6,
     41,
-    90,
-    91
+    91,
+    92
    ],
    "status": "fact",
    "sources": [
@@ -187,7 +187,7 @@
     12,
     13,
     14,
-    137
+    138
    ],
    "status": "fact",
    "sources": [
@@ -237,8 +237,8 @@
   {
    "claim": "Penzer notes (after Benfey) that Goethe took part of his Legende from this tale: a son hastily puts his mother's head on the trunk of another woman.",
    "beats": [
-    103,
-    104
+    104,
+    105
    ],
    "status": "legend",
    "sources": [
@@ -369,11 +369,11 @@
   {
    "claim": "In Burton's Vikram and the Vampire the heads are cut off by forest robbers and the wife revives the men with the husband's thread and mantra; the Baital argues the wife belongs to the body, not the head; Penzer says Burton's work was not a translation but a very free adaptation.",
    "beats": [
-    93,
     94,
     95,
     96,
-    101
+    97,
+    102
    ],
    "status": "fact",
    "sources": [
@@ -385,8 +385,8 @@
   {
    "claim": "In the Tamil version the king answers that whichever man first treats the girl as his wife is her husband.",
    "beats": [
-    97,
-    101
+    98,
+    102
    ],
    "status": "legend",
    "sources": [
@@ -397,8 +397,8 @@
   {
    "claim": "In the Hindi version a friend (not a brother) goes in and kills himself fearing people will say he killed the husband to get his beautiful wife.",
    "beats": [
-    98,
-    99
+    99,
+    100
    ],
    "status": "legend",
    "sources": [
@@ -409,7 +409,7 @@
   {
    "claim": "In the Persian and Turkish Tuti-nama versions the hero is a prince instead of a washerman and the second suicide a priest.",
    "beats": [
-    100
+    101
    ],
    "status": "legend",
    "sources": [
@@ -420,12 +420,12 @@
   {
    "claim": "Thomas Mann retold the tale as The Transposed Heads (subtitle 'A Legend of India'); the English translation was published in the USA (June 6, 1941) and England (July 1941), dedicated to Heinrich Zimmer; its friends are Nanda and Shridaman and the girl Sita.",
    "beats": [
-    102,
-    105,
+    103,
     106,
     107,
     108,
-    109
+    109,
+    110
    ],
    "status": "fact",
    "sources": [
@@ -437,7 +437,6 @@
   {
    "claim": "Girish Karnad's Kannada play Hayavadana takes its Devadatta-Kapila-Padmini plot from the Vetala tale through Mann's retelling; Padmini transposes the heads; the Bhagavata recalls King Vikrama being asked the same question by the Vetala.",
    "beats": [
-    110,
     111,
     112,
     113,
@@ -445,7 +444,8 @@
     115,
     116,
     117,
-    118
+    118,
+    119
    ],
    "status": "fact",
    "sources": [
@@ -459,7 +459,6 @@
    "beats": [
     9,
     10,
-    119,
     120,
     121,
     122,
@@ -467,7 +466,8 @@
     124,
     125,
     126,
-    127
+    127,
+    128
    ],
    "status": "legend",
    "sources": [
@@ -478,12 +478,12 @@
   {
    "claim": "The story says the Vetala warns the king that the mendicant will offer him as a victim to win the sovereignty of the Vidyadharas, tells him to ask the mendicant to show the prostration first, and the king beheads the mendicant in the bone-powder circle.",
    "beats": [
-    128,
     129,
     130,
     131,
     132,
-    133
+    133,
+    134
    ],
    "status": "legend",
    "sources": [
@@ -494,9 +494,9 @@
   {
    "claim": "The story says Shiva appears and tells the king he was created from a portion of Shiva as Vikramaditya; the king's boon is that the twenty-five tales become famous on the earth; the Vetala adds that Vetalas and other such creatures shall have no power where they are recited.",
    "beats": [
-    134,
     135,
-    136
+    136,
+    137
    ],
    "status": "legend",
    "sources": [
@@ -2824,6 +2824,33 @@
    "cta": true
   },
   {
+   "narration": "ఇంకో మాట. ఈ వీడియోని మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో షేర్ చేయండి. మన అసలు చరిత్ర మన వాళ్ళందరికీ తెలియాలి. మన మూలాల్ని మనం మర్చిపోకూడదు.",
+   "narration_roman": "Inko maata. Ee video ni mee WhatsApp status lo, Insta, Facebook storyllo share cheyandi. Mana asalu charithra mana vaallandharikii theliyaali. Mana moolaalni manam marchipokoodadhu.",
+   "chapter": 3,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "మీ మనసులో మాట కామెంట్‌లో రాయండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలన్నీ డిస్క్రిప్షన్‌లో ఉన్నాయి. ఇక కథలోకి వెళ్దాం.",
    "narration_roman": "Mee manasulo maata comment lo raayandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalannii description lo unnaayi. Ika kathaloki veldaam.",
    "chapter": 3,
@@ -2862,7 +2889,8 @@
      "motion": "pan_left"
     }
    ],
-   "cta": true
+   "cta": true,
+   "seed_beat": 84
   },
   {
    "narration": "భేతాళుడు అడిగాడు, ఆమె భర్త ఎవరు? ఇద్దరి తలలూ మారిపోయాయి రాజా! తెలిసీ చెప్పకపోతే శాపం!",
@@ -4435,13 +4463,13 @@
    "title": "దేవి వరం... ఒక్క పొరపాటు! | The swapped heads"
   },
   {
-   "from": 85,
-   "to": 92,
+   "from": 86,
+   "to": 93,
    "title": "భర్త ఎవరు? రాజు జవాబు! | Vikram's answer"
   },
   {
-   "from": 121,
-   "to": 128,
+   "from": 122,
+   "to": 129,
    "title": "రాజు జవాబు చెప్పలేని ప్రశ్న! | The riddle Vikram couldn't answer"
   }
  ],

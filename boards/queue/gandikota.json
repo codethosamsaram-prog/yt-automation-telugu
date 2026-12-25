@@ -149,7 +149,7 @@
     17,
     18,
     21,
-    134
+    135
    ],
    "status": "fact",
    "sources": [
@@ -233,7 +233,7 @@
     34,
     43,
     44,
-    132
+    133
    ],
    "status": "disputed",
    "sources": [
@@ -349,9 +349,9 @@
     60,
     61,
     62,
-    87,
     88,
-    89
+    89,
+    90
    ],
    "status": "fact",
    "sources": [
@@ -402,7 +402,7 @@
     73,
     74,
     75,
-    132
+    133
    ],
    "status": "fact",
    "sources": [
@@ -423,7 +423,7 @@
     81,
     82,
     83,
-    133
+    134
    ],
    "status": "fact",
    "sources": [
@@ -435,14 +435,14 @@
   {
    "claim": "On 10 September 1652 Mir Jumla showed five small bags of small, dark diamonds (mostly 1 or half a carat); 12,000 men had dug for a year and found only these, so he stopped the mining and sent them back to tillage.",
    "beats": [
-    90,
     91,
     92,
     93,
-    95,
+    94,
     96,
     97,
-    98
+    98,
+    99
    ],
    "status": "fact",
    "sources": [
@@ -454,9 +454,9 @@
   {
    "claim": "On 11 September the Frank gunners protested that the promised four months' wages were unpaid; they were paid three months, with the fourth promised at the month's end.",
    "beats": [
-    99,
     100,
-    101
+    101,
+    102
    ],
    "status": "fact",
    "sources": [
@@ -468,12 +468,12 @@
   {
    "claim": "Claude Maille of Bourges, once the Dutch General's gardener at Batavia, became Mir Jumla's surgeon and then his gun-founder; he was to cast twenty cannon (ten of 48 and ten of 24 pounds) inside the fort, from copper and idols taken from temples.",
    "beats": [
-    102,
     103,
     104,
     105,
     106,
-    107
+    107,
+    108
    ],
    "status": "fact",
    "sources": [
@@ -490,14 +490,14 @@
     5,
     9,
     10,
-    108,
     109,
     110,
     111,
     112,
     113,
     114,
-    132
+    115,
+    133
    ],
    "status": "fact",
    "sources": [
@@ -509,10 +509,10 @@
   {
    "claim": "Mir Jumla built the Jama Masjid in the fort; north of it stands a large granary with a vaulted roof and two rows of twelve pillars, which by 1915 was used as a travellers' bungalow.",
    "beats": [
-    116,
     117,
     118,
-    119
+    119,
+    120
    ],
    "status": "fact",
    "sources": [
@@ -524,8 +524,8 @@
   {
    "claim": "After his defeat by the Marathas in 1740, the Cuddapah Nawab Abdul Nabi sent his family to Gandikota for security.",
    "beats": [
-    120,
-    121
+    121,
+    122
    ],
    "status": "fact",
    "sources": [
@@ -537,8 +537,8 @@
   {
    "claim": "Gandikota was captured by the British under Captain Little in the first war with Tipu, 1791.",
    "beats": [
-    122,
-    123
+    123,
+    124
    ],
    "status": "fact",
    "sources": [
@@ -550,8 +550,8 @@
   {
    "claim": "The Gazetteer records that the fort is said to have still had cannon at the cession to the East India Company, and that some cannon balls were kept in the Jammalamadugu taluk office.",
    "beats": [
-    124,
-    125
+    125,
+    126
    ],
    "status": "legend",
    "sources": [
@@ -562,7 +562,7 @@
   {
    "claim": "The Ministry of Tourism sanctioned Rs 77.91 crore (SASCI, November 2024) for 'Gandikota - Enriching the Fort and Gorge Experience'; it was ongoing at 49.16% physical progress in March 2026.",
    "beats": [
-    127
+    128
    ],
    "status": "fact",
    "sources": [
@@ -575,7 +575,7 @@
   {
    "claim": "Planned under the project: a tent city, boating around the gorge, a ropeway and a glass-bottom walkway.",
    "beats": [
-    128
+    129
    ],
    "status": "fact",
    "sources": [
@@ -587,8 +587,8 @@
   {
    "claim": "A 'Gandikota Run-2026' around the fort and the Penna valley was set for 27 December 2026, and the first paramotor course at Gandikota for 6-31 January 2027 (NIMAS MoU, 27 Nov 2026).",
    "beats": [
-    129,
-    130
+    130,
+    131
    ],
    "status": "fact",
    "sources": [
@@ -3170,6 +3170,33 @@
    "cta": true
   },
   {
+   "narration": "నచ్చితే మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో పెట్టండి. మీ ఒక్క షేర్‌తో ఇంకొంతమందికి మన నిజమైన చరిత్ర తెలుస్తుంది. మన మూలాల్ని ఎవరూ మర్చిపోకూడదు.",
+   "narration_roman": "Nachithe mee WhatsApp status lo, Insta, Facebook storyllo pettandi. Mee okka share tho inkonthamandhiki mana nijamaina charithra thelusthundhi. Mana moolaalni evaruu marchipokoodadhu.",
+   "chapter": 3,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "మీకేం అనిపిస్తుందో కామెంట్ చేయండి. ప్రతి ఒక్కటీ నేనే చదువుతాను. ఆధారాలన్నీ డిస్క్రిప్షన్‌లో ఇచ్చాను. సరే, మళ్ళీ కథలోకి.",
    "narration_roman": "Meekem anipisthundo comment cheyandi. Prathi okkatii nene chaduvuthaanu. Aadhaaraalannii description lo ichaanu. Sare, mallii kathaloki.",
    "chapter": 3,
@@ -3208,7 +3235,8 @@
      "motion": "pan_left"
     }
    ],
-   "cta": true
+   "cta": true,
+   "seed_beat": 85
   },
   {
    "narration": "ఇప్పుడు టావెర్నియర్ డైరీలో, ఇంకా దిమ్మతిరిగే పేజీలు ఉన్నాయి.",
@@ -4731,14 +4759,14 @@
    "comment": "మూడు నెలలు నిలిచిన కోట, ఆ గేటు పడకపోతే ఏమయ్యేది?"
   },
   {
-   "from": 90,
-   "to": 98,
+   "from": 91,
+   "to": 99,
    "title": "12,000 మంది, ఐదు సంచులే! | Gandikota Diamonds Telugu",
    "comment": "ఏడాదంతా తవ్వి ఐదు సంచులు, మీరైతే ఏం చేసేవాళ్ళు?"
   },
   {
-   "from": 108,
-   "to": 114,
+   "from": 109,
+   "to": 115,
    "title": "కరగని ఆరు విగ్రహాలు! | Gandikota Idols Mystery Telugu",
    "comment": "ఆ ఆరు రాగి విగ్రహాలు ఏమయ్యాయని మీకు అనిపిస్తోంది?"
   },

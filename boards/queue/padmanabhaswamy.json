@@ -100,8 +100,8 @@
    "beats": [
     0,
     3,
-    98,
-    127
+    99,
+    128
    ],
    "status": "fact",
    "sources": [
@@ -116,7 +116,7 @@
    "beats": [
     2,
     6,
-    123
+    124
    ],
    "status": "fact",
    "sources": [
@@ -130,7 +130,7 @@
    "claim": "In its 13 July 2020 judgment the Supreme Court left the decision on opening Kallara B to the temple committees.",
    "beats": [
     2,
-    121
+    122
    ],
    "status": "fact",
    "sources": [
@@ -143,8 +143,8 @@
   {
    "claim": "An inventory of Kallara B has not been prepared; it was to be prepared only after an express direction of the court.",
    "beats": [
-    122,
-    128
+    123,
+    129
    ],
    "status": "fact",
    "sources": [
@@ -157,8 +157,8 @@
    "claim": "Opening Vault B is believed to bring bad fortune (a belief, not a fact).",
    "beats": [
     7,
-    103,
-    129
+    104,
+    130
    ],
    "status": "legend",
    "sources": [
@@ -278,7 +278,7 @@
     36,
     37,
     38,
-    131
+    132
    ],
    "status": "fact",
    "sources": [
@@ -295,8 +295,8 @@
     41,
     42,
     43,
-    85,
-    126
+    86,
+    127
    ],
    "status": "fact",
    "sources": [
@@ -314,7 +314,7 @@
     47,
     48,
     49,
-    118
+    119
    ],
    "status": "fact",
    "sources": [
@@ -343,7 +343,7 @@
     54,
     55,
     56,
-    118
+    119
    ],
    "status": "fact",
    "sources": [
@@ -420,7 +420,7 @@
     71,
     73,
     74,
-    79
+    80
    ],
    "status": "fact",
    "sources": [
@@ -446,11 +446,11 @@
    "claim": "Vault A held gold coins, precious stones, stone-studded crowns, idols and ornaments, incl. Vijayanagara and European coins.",
    "beats": [
     1,
-    80,
     81,
     82,
     83,
-    84
+    84,
+    85
    ],
    "status": "fact",
    "sources": [
@@ -466,9 +466,9 @@
   {
    "claim": "The royal family's affidavit: everything in the Kallaras belongs to the deity, and the family has no claim.",
    "beats": [
-    87,
-    127,
-    132
+    88,
+    128,
+    133
    ],
    "status": "fact",
    "sources": [
@@ -557,7 +557,7 @@
   {
    "claim": "Vaults C to F hold articles used for regular rituals and festivals and the deity's ornaments, and are opened periodically.",
    "beats": [
-    86
+    87
    ],
    "status": "fact",
    "sources": [
@@ -570,7 +570,7 @@
   {
    "claim": "A five-tier security system with over fifty cameras, metal detectors and scanners was put in place.",
    "beats": [
-    94
+    95
    ],
    "status": "fact",
    "sources": [
@@ -582,7 +582,7 @@
   {
    "claim": "The inventory and the expert evaluation of the vaults went on for years after 2011.",
    "beats": [
-    83
+    84
    ],
    "status": "fact",
    "sources": [
@@ -620,7 +620,7 @@
   {
    "claim": "In 2014, on the amicus curiae Gopal Subramanium's suggestions, the Supreme Court set up an administrative committee and ordered a special audit by former CAG Vinod Rai.",
    "beats": [
-    114
+    115
    ],
    "status": "fact",
    "sources": [
@@ -632,10 +632,10 @@
   {
    "claim": "Media estimates ranged from Rs 90,000 crore to Rs 1 lakh crore and more ($22 billion to $1 trillion); these are estimates, not an official valuation.",
    "beats": [
-    88,
     89,
     90,
-    91
+    91,
+    92
    ],
    "status": "disputed",
    "sources": [
@@ -649,9 +649,9 @@
   {
    "claim": "No official valuation was made: the inventory's object was to ascertain what is available, not disposal or sale.",
    "beats": [
-    91,
     92,
-    128
+    93,
+    129
    ],
    "status": "fact",
    "sources": [
@@ -663,7 +663,7 @@
   {
    "claim": "Security was raised: commandos posted at the gates, round-the-clock guard.",
    "beats": [
-    93
+    94
    ],
    "status": "fact",
    "sources": [
@@ -675,9 +675,9 @@
   {
    "claim": "An Expert Committee led by the Director General of the National Museum was set up and asked whether it was necessary to open Kallara B.",
    "beats": [
-    95,
     96,
-    97
+    97,
+    98
    ],
    "status": "fact",
    "sources": [
@@ -689,7 +689,7 @@
   {
    "claim": "Kallara B adjoins Kallara A, beside the Narasimha shrine near the sanctum.",
    "beats": [
-    99
+    100
    ],
    "status": "fact",
    "sources": [
@@ -701,8 +701,8 @@
   {
    "claim": "The lever of Vault B was jammed; the iron door did not yield to any key.",
    "beats": [
-    100,
-    101
+    101,
+    102
    ],
    "status": "fact",
    "sources": [
@@ -714,10 +714,10 @@
   {
    "claim": "The royal family's affidavit said the serpent sign at B's entrance shows it is not auspicious to open; it asked for a deva prashnam; devotees believe opening it invites the Lord's wrath.",
    "beats": [
-    102,
     103,
     104,
-    105
+    105,
+    106
    ],
    "status": "legend",
    "sources": [
@@ -731,9 +731,9 @@
   {
    "claim": "Petitioner Sundararajan, 70, died in July 2011 after a fever; many believed it was divine wrath, his family said it was illness.",
    "beats": [
-    106,
     107,
-    108
+    108,
+    109
    ],
    "status": "legend",
    "sources": [
@@ -746,8 +746,8 @@
   {
    "claim": "Stories say a swarm of cobras would come out if B is opened, and that Narasimha guards it (beliefs).",
    "beats": [
-    109,
-    110
+    110,
+    111
    ],
    "status": "legend",
    "sources": [
@@ -759,7 +759,7 @@
   {
    "claim": "Some believe Vault B holds a reserve the Travancore rulers kept for a financial crisis (a belief).",
    "beats": [
-    111
+    112
    ],
    "status": "legend",
    "sources": [
@@ -770,12 +770,12 @@
   {
    "claim": "Former CAG Vinod Rai's audit (2014 status report) said the vaults had been opened in 1990 and 2002 (at least seven times per press reports); never proved, the royal family opposes opening B.",
    "beats": [
-    112,
     113,
-    115,
+    114,
     116,
     117,
-    128
+    118,
+    129
    ],
    "status": "disputed",
    "sources": [
@@ -789,9 +789,9 @@
   {
    "claim": "On 13 July 2020 the Supreme Court upheld the Travancore royal family's shebait rights in running the temple.",
    "beats": [
-    119,
     120,
-    124
+    121,
+    125
    ],
    "status": "fact",
    "sources": [
@@ -3170,6 +3170,33 @@
    "cta": true
   },
   {
+   "narration": "ఈ వీడియోని మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో షేర్ చేస్తారు కదా? మన పిల్లలకీ మన అసలు చరిత్ర తెలియాలి. ఎంత ఎదిగినా, మన మూలాల్ని మర్చిపోకూడదు.",
+   "narration_roman": "Ee video ni mee WhatsApp status lo, Insta, Facebook storyllo share chesthaaru kadhaa? Mana pillalakii mana asalu charithra theliyaali. Entha edhiginaa, mana moolaalni marchipokoodadhu.",
+   "chapter": 4,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
    "narration_roman": "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki.",
    "chapter": 4,
@@ -3208,7 +3235,8 @@
      "motion": "pan_left"
     }
    ],
-   "cta": true
+   "cta": true,
+   "seed_beat": 78
   },
   {
    "narration": "పద్మనాభస్వామి గుడి మొదటి నేలమాళిగ తాళం తీశారు! ట్వెంటీ ఎలెవెన్, జూన్ ట్వెంటీ సెవెన్.",
@@ -4795,13 +4823,13 @@
    "title": "రాజ్యాన్నే దేవుడికి ఇచ్చిన రాజు! | The king who gave his kingdom to God"
   },
   {
-   "from": 79,
-   "to": 88,
+   "from": 80,
+   "to": 89,
    "title": "ఆ గదుల్లో ఏం దొరికింది? | What was inside the five vaults"
   },
   {
-   "from": 101,
-   "to": 108,
+   "from": 102,
+   "to": 109,
    "title": "ఆ తలుపు ఎందుకు తెరవరు? | Why Vault B stays shut"
   }
  ],

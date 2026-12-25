@@ -233,9 +233,9 @@
     36,
     37,
     38,
-    104,
     105,
-    128
+    106,
+    129
    ],
    "status": "disputed",
    "sources": [
@@ -306,11 +306,11 @@
     59,
     70,
     76,
-    79,
-    102,
+    80,
     103,
-    131,
-    134
+    104,
+    132,
+    135
    ],
    "status": "legend",
    "sources": [
@@ -359,9 +359,9 @@
     72,
     73,
     76,
-    80,
-    106,
-    132
+    81,
+    107,
+    133
    ],
    "status": "fact",
    "sources": [
@@ -377,7 +377,6 @@
     2,
     3,
     4,
-    81,
     82,
     83,
     84,
@@ -386,9 +385,10 @@
     87,
     88,
     89,
-    105,
+    90,
     106,
-    134
+    107,
+    135
    ],
    "status": "fact",
    "sources": [
@@ -403,7 +403,6 @@
    "claim": "ASI and Endowments officials blamed blasts at illegal mining sites within 5 km; the ASI's Kurnool in-charge said the mines were closed two years earlier but blasting went on; 12 leases for mosaic chips and colour stones had been cancelled; he urged the four surrounding villages to stop it.",
    "beats": [
     6,
-    90,
     91,
     92,
     93,
@@ -411,7 +410,8 @@
     95,
     96,
     97,
-    107
+    98,
+    108
    ],
    "status": "fact",
    "sources": [
@@ -425,9 +425,9 @@
   {
    "claim": "The cause is disputed between departments: the mines and geology deputy director said no mining was going on in that area.",
    "beats": [
-    98,
     99,
-    100
+    100,
+    101
    ],
    "status": "disputed",
    "sources": [
@@ -440,7 +440,7 @@
   {
    "claim": "The same report says the wall of the pushkarni in the central prakara had partly caved in.",
    "beats": [
-    101
+    102
    ],
    "status": "fact",
    "sources": [
@@ -473,12 +473,12 @@
    "claim": "The Kurnool District Archaeological Project (survey from 2003) recorded eight rock-art sites in the Yaganti valley on quartzite boulders above the temple, mostly red, some white and black; the new road brings more traffic and threatens them.",
    "beats": [
     10,
-    108,
     109,
     110,
     111,
-    129,
-    130
+    112,
+    130,
+    131
    ],
    "status": "fact",
    "sources": [
@@ -490,12 +490,12 @@
   {
    "claim": "The Kurnool paintings run from the Palaeolithic to the present: large deer by hunter-gatherers, symbolic humans of the Iron Age, hand-prints of recent pilgrims; one of the world's longest rock-art sequences.",
    "beats": [
-    112,
     113,
     114,
     115,
-    117,
-    128
+    116,
+    118,
+    129
    ],
    "status": "fact",
    "sources": [
@@ -507,7 +507,7 @@
   {
    "claim": "White V-shaped symbols are still painted by pilgrims on boulders by the road down to Yaganti.",
    "beats": [
-    116
+    117
    ],
    "status": "fact",
    "sources": [
@@ -520,14 +520,14 @@
    "claim": "The Youngest Toba Tuff eruption in Indonesia, 74,000 years ago, is one of Earth's largest known volcanic events; its ash is found with stone-tool assemblages at Jwalapuram in the Jurreru valley, a few km south of Yaganti.",
    "beats": [
     11,
-    118,
     119,
     120,
     121,
-    123,
+    122,
     124,
-    126,
-    128
+    125,
+    127,
+    129
    ],
    "status": "fact",
    "sources": [
@@ -539,10 +539,10 @@
   {
    "claim": "Its effect on humans is debated; at Jwalapuram the same Middle Paleolithic technology continues across the ash, suggesting people persisted in the region.",
    "beats": [
-    122,
-    124,
+    123,
     125,
-    127
+    126,
+    128
    ],
    "status": "fact",
    "sources": [
@@ -2873,6 +2873,33 @@
    "cta": true
   },
   {
+   "narration": "నచ్చితే మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో పెట్టండి. మీ ఒక్క షేర్‌తో ఇంకొంతమందికి మన నిజమైన చరిత్ర తెలుస్తుంది. మన మూలాల్ని ఎవరూ మర్చిపోకూడదు.",
+   "narration_roman": "Nachithe mee WhatsApp status lo, Insta, Facebook storyllo pettandi. Mee okka share tho inkonthamandhiki mana nijamaina charithra thelusthundhi. Mana moolaalni evaruu marchipokoodadhu.",
+   "chapter": 3,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "మీకేం అనిపిస్తుందో కామెంట్ చేయండి. ప్రతి ఒక్కటీ నేనే చదువుతాను. ఆధారాలన్నీ డిస్క్రిప్షన్‌లో ఇచ్చాను. సరే, మళ్ళీ కథలోకి.",
    "narration_roman": "Meekem anipisthundo comment cheyandi. Prathi okkatii nene chaduvuthaanu. Aadhaaraalannii description lo ichaanu. Sare, mallii kathaloki.",
    "chapter": 3,
@@ -2911,7 +2938,8 @@
      "motion": "pan_left"
     }
    ],
-   "cta": true
+   "cta": true,
+   "seed_beat": 78
   },
   {
    "narration": "మరి స్తంభం తీసేసిన కథ? అది కూడా భక్తులు, పేపర్లు చెప్పే మాటే.",
@@ -4710,8 +4738,8 @@
  ],
  "shorts": [
   {
-   "from": 83,
-   "to": 90,
+   "from": 84,
+   "to": 91,
    "title": "నంది మీద దూలం విరిగింది! | Yaganti Nandi Beam Telugu",
    "comment": "ఆ దూలం ఎందుకు విరిగిందని మీకు అనిపిస్తోంది? కామెంట్‌లో చెప్పండి."
   },

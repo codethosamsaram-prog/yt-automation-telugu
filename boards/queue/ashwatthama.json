@@ -103,9 +103,9 @@
     1,
     2,
     3,
-    135,
-    137,
-    134
+    136,
+    138,
+    135
    ],
    "status": "legend",
    "sources": [
@@ -118,8 +118,8 @@
    "beats": [
     4,
     5,
-    133,
-    136
+    134,
+    137
    ],
    "status": "legend",
    "sources": [
@@ -158,7 +158,7 @@
     22,
     23,
     24,
-    141
+    142
    ],
    "status": "fact",
    "sources": [
@@ -276,7 +276,7 @@
     60,
     61,
     62,
-    128
+    129
    ],
    "status": "fact",
    "sources": [
@@ -368,11 +368,11 @@
   {
    "claim": "Draupadi sat in praya and asked for the gem born with Ashwatthama; Bhima set out with Nakula as charioteer, Krishna followed with Arjuna and Yudhishthira, and they found Ashwatthama with Vyasa by the river brought down by Bhagiratha (the Ganga), covered in dust, in kusha-grass cloth, smeared with ghee.",
    "beats": [
-    88,
     89,
     90,
     91,
-    92
+    92,
+    93
    ],
    "status": "fact",
    "sources": [
@@ -386,14 +386,14 @@
    "claim": "Ashwatthama took up a blade of grass in his left hand, turned it into the Brahmashira weapon 'for the destruction of the Pandavas', and fire capable of consuming the three worlds was born; Arjuna answered with his own weapon on Krishna's word, and the Rishis (Vyasa and Narada) stood between the two weapons.",
    "beats": [
     85,
-    93,
     94,
     95,
     96,
     97,
     98,
     99,
-    138
+    100,
+    139
    ],
    "status": "fact",
    "sources": [
@@ -406,8 +406,8 @@
   {
    "claim": "Vyasa: a region where the Brahmashira is baffled by another high weapon suffers a drought for twelve years.",
    "beats": [
-    100,
-    101
+    101,
+    102
    ],
    "status": "fact",
    "sources": [
@@ -419,12 +419,12 @@
   {
    "claim": "Arjuna, a brahmachari, withdrew his weapon; Ashwatthama could not withdraw his.",
    "beats": [
-    102,
     103,
     104,
     105,
-    139,
-    140
+    106,
+    140,
+    141
    ],
    "status": "fact",
    "sources": [
@@ -436,11 +436,11 @@
   {
    "claim": "Vyasa asked for the gem on Ashwatthama's head; Ashwatthama said it was worth more than all the wealth of the Pandavas and Kauravas and protects its wearer from weapons, disease and hunger; he gave it but sent the weapon into the wombs of the Pandava women, onto the foetus in the womb of Virata's daughter (Uttara), Arjuna's daughter-in-law.",
    "beats": [
-    106,
     107,
     108,
     109,
-    110
+    110,
+    111
    ],
    "status": "fact",
    "sources": [
@@ -453,10 +453,10 @@
   {
    "claim": "Krishna: the foetus will die but he will revive it; Parikshit will rule the earth for sixty years before Ashwatthama's eyes.",
    "beats": [
-    111,
     112,
     113,
-    114
+    114,
+    115
    ],
    "status": "fact",
    "sources": [
@@ -471,17 +471,17 @@
     7,
     8,
     6,
-    115,
     116,
     117,
     118,
     119,
     120,
     121,
-    129,
+    122,
     130,
-    132,
-    142
+    131,
+    133,
+    143
    ],
    "status": "fact",
    "sources": [
@@ -493,9 +493,9 @@
   {
    "claim": "The curse passage gives 3,000 years and says nothing of living until the end of the Kali Yuga; belief that he still lives is popular tradition.",
    "beats": [
+    132,
     131,
-    130,
-    133
+    134
    ],
    "status": "fact",
    "sources": [
@@ -507,12 +507,12 @@
   {
    "claim": "Ashwatthama gave his gem and went to the forest; Bhima gave the gem to Draupadi; she said the preceptor's son deserved reverence and asked that the king wear it, and Yudhishthira placed it on his head.",
    "beats": [
-    122,
     123,
     124,
     125,
     126,
-    127
+    127,
+    128
    ],
    "status": "fact",
    "sources": [
@@ -2981,6 +2981,33 @@
    "cta": true
   },
   {
+   "narration": "ఈ వీడియోని మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో షేర్ చేస్తారు కదా? మన పిల్లలకీ మన అసలు చరిత్ర తెలియాలి. ఎంత ఎదిగినా, మన మూలాల్ని మర్చిపోకూడదు.",
+   "narration_roman": "Ee video ni mee WhatsApp status lo, Insta, Facebook storyllo share chesthaaru kadhaa? Mana pillalakii mana asalu charithra theliyaali. Entha edhiginaa, mana moolaalni marchipokoodadhu.",
+   "chapter": 4,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
    "narration_roman": "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki.",
    "chapter": 4,
@@ -3019,7 +3046,8 @@
      "motion": "pan_left"
     }
    ],
-   "cta": true
+   "cta": true,
+   "seed_beat": 87
   },
   {
    "narration": "కొడుకుల చావు విని ద్రౌపది ఆమరణ దీక్షకు కూర్చుంది. అశ్వత్థామ తల మీది మణి కావాలంది.",
@@ -4648,8 +4676,8 @@
    "title": "గుడ్లగూబ నేర్పిన భయంకర పాఠం | The owl's lesson"
   },
   {
-   "from": 116,
-   "to": 123,
+   "from": 117,
+   "to": 124,
    "title": "3000 ఏళ్ళ శాపం! | Krishna's curse on Ashwatthama"
   }
  ],

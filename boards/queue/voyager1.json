@@ -158,9 +158,9 @@
     0,
     1,
     2,
-    89,
-    97,
-    99
+    90,
+    98,
+    100
    ],
    "status": "fact",
    "sources": [
@@ -190,10 +190,10 @@
    "beats": [
     3,
     4,
-    80,
     81,
     82,
-    83
+    83,
+    84
    ],
    "status": "fact",
    "sources": [
@@ -247,7 +247,7 @@
    "beats": [
     15,
     16,
-    119
+    120
    ],
    "status": "fact",
    "sources": [
@@ -443,11 +443,11 @@
   {
    "claim": "On 14 November 2023 it also stopped sending readable data; one failed memory chip was the cause, engineers split the code into other places and it answered after five months.",
    "beats": [
-    67,
     68,
     69,
     70,
-    72
+    71,
+    73
    ],
    "status": "fact",
    "sources": [
@@ -459,7 +459,7 @@
   {
    "claim": "All its computers together hold about 68 KB.",
    "beats": [
-    71
+    72
    ],
    "status": "fact",
    "sources": [
@@ -471,12 +471,12 @@
   {
    "claim": "Roll thrusters believed dead since 2004 were revived in March 2025, before the only dish able to send commands went offline; a wrong move could have caused a small explosion.",
    "beats": [
-    73,
     74,
     75,
     76,
     77,
-    78
+    78,
+    79
    ],
    "status": "fact",
    "sources": [
@@ -489,8 +489,8 @@
    "claim": "The 2026 fault was misconfigured settings (state vectors); records from a 1981 case, 45 years ago, led to the fix.",
    "beats": [
     5,
-    84,
-    85
+    85,
+    86
    ],
    "status": "fact",
    "sources": [
@@ -503,8 +503,8 @@
   {
    "claim": "Engineering data came back on 8 December 2026 (24 days), science data on 19 December; why the settings changed is still being investigated.",
    "beats": [
-    87,
-    88
+    88,
+    89
    ],
    "status": "fact",
    "sources": [
@@ -517,14 +517,14 @@
   {
    "claim": "The Golden Record is a 12-inch gold-plated copper disc with sounds of surf, thunder, birds and whales, 115 images, music and greetings in 55 languages.",
    "beats": [
-    89,
     90,
     91,
-    100,
-    101,
     92,
-    106,
-    112
+    101,
+    102,
+    93,
+    107,
+    113
    ],
    "status": "fact",
    "sources": [
@@ -538,7 +538,7 @@
   {
    "claim": "The Taj Mahal is among its images and Kesarbai Kerkar's 'Jaat Kahan Ho' among its music.",
    "beats": [
-    102
+    103
    ],
    "status": "fact",
    "sources": [
@@ -551,8 +551,8 @@
   {
    "claim": "Bishun Khare, a senior physicist at Cornell's Laboratory for Planetary Studies, phoned friends in the Cornell Indian community; the Indian speakers came from there.",
    "beats": [
-    93,
-    94
+    94,
+    95
    ],
    "status": "fact",
    "sources": [
@@ -564,9 +564,9 @@
   {
    "claim": "Speakers were only told that it must be a greeting to possible extraterrestrials and brief; everything had to be done within weeks.",
    "beats": [
-    94,
     95,
-    96
+    96,
+    97
    ],
    "status": "fact",
    "sources": [
@@ -578,7 +578,7 @@
   {
    "claim": "The Amoy (Min) greeting asks: 'Have you eaten yet? Come visit us if you have time.'",
    "beats": [
-    111
+    112
    ],
    "status": "fact",
    "sources": [
@@ -590,7 +590,7 @@
   {
    "claim": "A spot of uranium-238 on the cover works as a clock.",
    "beats": [
-    113
+    114
    ],
    "status": "fact",
    "sources": [
@@ -603,7 +603,7 @@
   {
    "claim": "Power falls by about 4 watts a year; of ten instruments only two still work on Voyager 1.",
    "beats": [
-    117
+    118
    ],
    "status": "fact",
    "sources": [
@@ -616,7 +616,7 @@
   {
    "claim": "In about 40,000 years Voyager 1 passes a small star at about 1.7 light-years.",
    "beats": [
-    120
+    121
    ],
    "status": "fact",
    "sources": [
@@ -629,8 +629,8 @@
   {
    "claim": "President Carter's message on the record says it is likely to survive a billion years.",
    "beats": [
-    121,
-    122
+    122,
+    123
    ],
    "status": "fact",
    "sources": [
@@ -679,7 +679,7 @@
   {
    "claim": "In October 2026 all contact was lost for about 48 hours and came back by itself.",
    "beats": [
-    79
+    80
    ],
    "status": "fact",
    "sources": [
@@ -703,9 +703,9 @@
   {
    "claim": "Ann Druyan's brain waves were recorded for the disc a few days after she and Carl Sagan declared their love; they married in 1981.",
    "beats": [
-    103,
     104,
-    105
+    105,
+    106
    ],
    "status": "fact",
    "sources": [
@@ -717,10 +717,10 @@
   {
    "claim": "Shrinivasa Upadhyaya, born in a village in Udupi district and then a PhD student at Cornell, spoke the Kannada greeting; in the 1990s his son recognised his voice in a museum.",
    "beats": [
-    107,
     108,
     109,
-    110
+    110,
+    111
    ],
    "status": "fact",
    "sources": [
@@ -732,9 +732,9 @@
   {
    "claim": "A line is hand-etched on the record: 'To the makers of music - all worlds, all times'. NASA rejected the records over it and prepared blank discs, until Carl Sagan appealed to the NASA administrator.",
    "beats": [
-    114,
     115,
-    116
+    116,
+    117
    ],
    "status": "fact",
    "sources": [
@@ -746,7 +746,7 @@
   {
    "claim": "The English greeting is from a small child: 'Hello from the children of planet Earth.'",
    "beats": [
-    112
+    113
    ],
    "status": "fact",
    "sources": [
@@ -764,20 +764,20 @@
    "comment": "ఆ చిన్న చుక్కని చూస్తే మీకు ఏం అనిపిస్తోంది?"
   },
   {
-   "from": 80,
-   "to": 88,
+   "from": 81,
+   "to": 89,
    "title": "మూగబోయిన వాయేజర్‌ని బతికించిన పాత నోట్! | Voyager 1",
    "comment": "ఆ సెట్టింగ్స్ ఎలా మారిపోయి ఉంటాయి? మీ గెస్ ఏంటి?"
   },
   {
-   "from": 89,
-   "to": 98,
+   "from": 90,
+   "to": 99,
    "title": "ఏలియన్స్‌కి తెలుగులో నమస్తే! | Golden Record",
    "comment": "ఏలియన్స్‌కి మీరైతే ఏం చెప్పేవాళ్లు?"
   },
   {
-   "from": 107,
-   "to": 110,
+   "from": 108,
+   "to": 111,
    "title": "మ్యూజియంలో వినిపించిన నాన్న గొంతు! | Voyager Record",
    "comment": "మీ నాన్న గొంతు ఇలా వినిపిస్తే మీకు ఏం అనిపిస్తుంది?"
   }
@@ -2556,6 +2556,33 @@
    "cta": true
   },
   {
+   "narration": "నచ్చితే మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో పెట్టండి. మీ ఒక్క షేర్‌తో ఇంకొంతమందికి మన నిజమైన చరిత్ర తెలుస్తుంది. మన మూలాల్ని ఎవరూ మర్చిపోకూడదు.",
+   "narration_roman": "Nachithe mee WhatsApp status lo, Insta, Facebook storyllo pettandi. Mee okka share tho inkonthamandhiki mana nijamaina charithra thelusthundhi. Mana moolaalni evaruu marchipokoodadhu.",
+   "chapter": 4,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
    "narration": "మీకేం అనిపిస్తుందో కామెంట్ చేయండి. ప్రతి ఒక్కటీ నేనే చదువుతాను. ఆధారాలన్నీ డిస్క్రిప్షన్‌లో ఇచ్చాను. సరే, మళ్ళీ కథలోకి.",
    "narration_roman": "Meekem anipisthundo comment cheyandi. Prathi okkatii nene chaduvuthaanu. Aadhaaraalannii description lo ichaanu. Sare, mallii kathaloki.",
    "chapter": 4,
@@ -2594,7 +2621,8 @@
      "motion": "pan_left"
     }
    ],
-   "cta": true
+   "cta": true,
+   "seed_beat": 66
   },
   {
    "narration": "వాయేజర్ వన్ ఒకే తేదీన రెండుసార్లు మూగబోయింది. నవంబర్ పద్నాలుగు!",
