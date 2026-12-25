@@ -899,18 +899,11 @@
    "visual": "a cut-away view under a Kerala temple showing six stone chambers around the sanctum, one of them dark",
    "shots": [
     {
-     "still": {
-      "subject": "a cut-away view under a Kerala temple showing six stone chambers around the sanctum, one of them dark",
-      "moment": "six vaults",
-      "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
-      "weather": "still air underground, dust in the light",
-      "light": "orange torchlight in total darkness, hard shadows",
-      "camera": "isometric wide, 35 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "granite walls, steps, faint gold glow in five chambers, the sixth black",
-      "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
-     },
+     "search": "File:Old view of the Padmanabhaswamy Temple.png",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in",
      "label": "SIX VAULTS",
      "label_te": "ఆరు గదులు"
@@ -1350,18 +1343,11 @@
    "visual": "bundles of old palm-leaf manuscripts on a wooden stand under a lamp",
    "shots": [
     {
-     "still": {
-      "subject": "bundles of old palm-leaf manuscripts on a wooden stand under a lamp",
-      "moment": "the old records",
-      "people": "no people visible",
-      "setting": "a quiet records room of the Kerala State Archives: steel racks of bundled palm-leaf manuscripts tied with string, a reading table with a lamp",
-      "weather": "still air underground, dust in the light",
-      "light": "warm flickering oil-lamp light, deep shadows",
-      "camera": "close-up, 50 mm lens",
-      "grade": "warm earth tones, gentle contrast, natural documentary look",
-      "details": "incised Malayalam letters on brown leaves (unreadable), string ties, a brass lamp",
-      "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style, readable words"
-     },
+     "search": "File:Old image of the Padmanabhaswamy Temple.png",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1938,18 +1924,11 @@
    "visual": "@king walking barefoot through a lamp-lit temple corridor towards the sanctum",
    "shots": [
     {
-     "still": {
-      "subject": "@king walking barefoot through a lamp-lit temple corridor towards the sanctum",
-      "moment": "the moment of the walk",
-      "people": "@king and Kerala priests in white mundu",
-      "setting": "the long stone corridor of a great Kerala temple: hundreds of carved granite pillars with lamp-bearing maiden figures, rows of brass oil lamps, a polished black stone floor",
-      "weather": "still dry tropical air",
-      "light": "warm flickering oil-lamp light, deep shadows",
-      "camera": "wide symmetrical shot, 35 mm lens",
-      "grade": "rich gold and deep brown, black shadows, cinematic mystery documentary look",
-      "details": "rows of pillars, lamps on both sides, priests bowing",
-      "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
-     },
+     "search": "File:Marthanda Vurmah Maha Rajah.png",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1987,6 +1966,14 @@
       "sound": "chanting, a conch, temple bells"
      },
      "clip_from": "still"
+    },
+    {
+     "search": "File:Marthanda Vurmah Maha Rajah Making Over The Kingdom To Padmanabha Swamy.png",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2123,18 +2110,11 @@
    "visual": "a long line of devotees and courtiers offering gold coins, lamps and jewels at a temple across the centuries",
    "shots": [
     {
-     "still": {
-      "subject": "a long line of devotees and courtiers offering gold coins, lamps and jewels at a temple across the centuries",
-      "moment": "centuries of offerings",
-      "people": "Kerala devotees and royal courtiers of the 1700s in white and gold mundu, seen from behind",
-      "setting": "the long stone corridor of a great Kerala temple: hundreds of carved granite pillars with lamp-bearing maiden figures, rows of brass oil lamps, a polished black stone floor",
-      "weather": "still dry tropical air",
-      "light": "golden-hour light, warm rim light",
-      "camera": "wide shot, 35 mm lens",
-      "grade": "rich gold and deep brown, black shadows, cinematic mystery documentary look",
-      "details": "brass plates of coins, silk bundles, gold lamps",
-      "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
-     },
+     "search": "File:Marthanda Vurmah Maha Raja Performing Thulapurusha Danum.png",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2206,18 +2186,11 @@
    "visual": "a closed granite trapdoor in a temple floor with an iron ring, a lamp burning beside it",
    "shots": [
     {
-     "still": {
-      "subject": "a closed granite trapdoor in a temple floor with an iron ring, a lamp burning beside it",
-      "moment": "the secret below",
-      "people": "no people visible",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
-      "weather": "still dry tropical air",
-      "light": "warm flickering oil-lamp light, deep shadows",
-      "camera": "high angle, 35 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "worn stone, flowers, the lamp's shadow",
-      "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
-     },
+     "search": "File:Interior of the Padmanabhaswamy Temple.png",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2433,18 +2406,11 @@
    "visual": "an untouched underground vault with chests covered in thick dust and cobwebs, one cobra coiled on a lid",
    "shots": [
     {
-     "still": {
-      "subject": "an untouched underground vault with chests covered in thick dust and cobwebs, one cobra coiled on a lid",
-      "moment": "years of silence",
-      "people": "no people visible",
-      "setting": "an underground granite treasure chamber: old wooden chests, cloth sacks, tall brass pots, heaps of gold coins and gem-studded jewellery spilling onto the stone floor",
-      "weather": "still air underground, dust in the light",
-      "light": "a single thin beam of daylight through a crack",
-      "camera": "wide shot, 28 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "dust layers, a spider web catching a thin beam of light",
-      "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
-     },
+     "search": "File:People outside the Padmanabhaswamy Temple.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2483,18 +2449,11 @@
    "visual": "an underground vault lit for the first time by bare electric bulbs on a cable, men in white carrying chests up",
    "shots": [
     {
-     "still": {
-      "subject": "an underground vault lit for the first time by bare electric bulbs on a cable, men in white carrying chests up",
-      "moment": "the vaults reopened",
-      "people": "Travancore state officials and workers of the early 1900s in white mundu and small turbans, carrying wooden chests, seen from behind",
-      "setting": "an underground granite treasure chamber: old wooden chests, cloth sacks, tall brass pots, heaps of gold coins and gem-studded jewellery spilling onto the stone floor",
-      "weather": "still air underground, dust in the light",
-      "light": "harsh yellow light of bare 1930s electric bulbs",
-      "camera": "wide shot, 28 mm lens",
-      "grade": "warm earth tones, gentle contrast, natural documentary look",
-      "details": "a cable along the steps, a big iron electric fan blowing air in, dust swirling",
-      "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
-     },
+     "search": "File:Thiruvananthapuram Temple.jpg#2",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in",
      "label": "1931"
     }
@@ -2653,18 +2612,11 @@
    "visual": "an old palace gate with its royal crest half in shadow, a lock on the gate and dry leaves",
    "shots": [
     {
-     "still": {
-      "subject": "an old palace gate with its royal crest half in shadow, a lock on the gate and dry leaves",
-      "moment": "the end of privileges",
-      "people": "no people visible",
-      "setting": "an 18th-century Travancore palace hall of carved dark teak: wooden pillars, a low tiled roof, brass lamps, palm-leaf manuscripts on a low desk",
-      "weather": "still air underground, dust in the light",
-      "light": "golden-hour light, warm rim light",
-      "camera": "medium wide, 35 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "faded crest, rust on the hinges, sunset light",
-      "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style, readable words"
-     },
+     "search": "File:Seal of Ramavarma Travancore Thevally Palace.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -3435,18 +3387,11 @@
    "visual": "an old Travancore copper coin with a conch emblem on a palm-leaf record",
    "shots": [
     {
-     "still": {
-      "subject": "an old Travancore copper coin with a conch emblem on a palm-leaf record",
-      "moment": "offerings over centuries",
-      "people": "no people visible",
-      "setting": "a quiet records room of the Kerala State Archives: steel racks of bundled palm-leaf manuscripts tied with string, a reading table with a lamp",
-      "weather": "still air underground, dust in the light",
-      "light": "warm flickering oil-lamp light, deep shadows",
-      "camera": "macro shot, 100 mm lens",
-      "grade": "warm earth tones, gentle contrast, natural documentary look",
-      "details": "patina, incised palm-leaf letters (unreadable), a brass lamp",
-      "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style, readable words"
-     },
+     "search": "File:Travancore Rupee - Reverse.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -3635,18 +3580,11 @@
    "visual": "an inventory officer writing in a thick ledger by torchlight beside opened chests",
    "shots": [
     {
-     "still": {
-      "subject": "an inventory officer writing in a thick ledger by torchlight beside opened chests",
-      "moment": "counting, not selling",
-      "people": "an Indian inventory team of 2011 seen from behind: older men in white mundu and shawls (temple dress code, no shirts), notebooks, torches and a video camera; armed police commandos in khaki at the gate",
-      "setting": "an underground granite treasure chamber: old wooden chests, cloth sacks, tall brass pots, heaps of gold coins and gem-studded jewellery spilling onto the stone floor",
-      "weather": "still air underground, dust in the light",
-      "light": "orange torchlight in total darkness, hard shadows",
-      "camera": "medium shot, 50 mm lens",
-      "grade": "rich gold and deep brown, black shadows, cinematic mystery documentary look",
-      "details": "a weighing scale with small gold items, a camera on a tripod",
-      "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style, readable words, real faces"
-     },
+     "search": "File:Chief Justice's Court.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -3950,18 +3888,11 @@
    "visual": "@priest performing an anxious prayer with a lamp before the sealed door, devotees behind",
    "shots": [
     {
-     "still": {
-      "subject": "@priest performing an anxious prayer with a lamp before the sealed door, devotees behind",
-      "moment": "fear of the Lord's anger",
-      "people": "@priest and Kerala devotees seen from behind",
-      "setting": "a narrow passage under a Kerala temple: worn granite steps going down into darkness, an old iron grille, a massive iron-bound wooden door with one old carved serpent emblem on it",
-      "weather": "still air underground, dust in the light",
-      "light": "warm flickering oil-lamp light, deep shadows",
-      "camera": "medium wide, 35 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "camphor flame, folded hands, the carved cobra emblem",
-      "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
-     },
+     "search": "File:Padmanabhaswamy Temple - East Nada.JPG#28",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -4239,18 +4170,11 @@
    "visual": "a court-appointed audit team's sealed boxes of temple registers being carried into an office",
    "shots": [
     {
-     "still": {
-      "subject": "a court-appointed audit team's sealed boxes of temple registers being carried into an office",
-      "moment": "the 2014 audit",
-      "people": "office staff in white shirts carrying boxes, faces not visible",
-      "setting": "a temple office corridor",
-      "weather": "still air underground, dust in the light",
-      "light": "cold blue daylight from high windows",
-      "camera": "medium wide, 35 mm lens",
-      "grade": "cool neutral greys, crisp contrast, modern documentary look",
-      "details": "cardboard boxes with seals, a trolley, ledgers",
-      "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style, readable words, real faces"
-     },
+     "search": "File:Hon'ble Apex Court.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -4768,18 +4692,11 @@
    "visual": "the vault seen from above as lamps are placed around the sealed doors, gold glinting in the opened ones",
    "shots": [
     {
-     "still": {
-      "subject": "the vault seen from above as lamps are placed around the sealed doors, gold glinting in the opened ones",
-      "moment": "the treasure still there",
-      "people": "no people visible",
-      "setting": "an underground granite treasure chamber: old wooden chests, cloth sacks, tall brass pots, heaps of gold coins and gem-studded jewellery spilling onto the stone floor",
-      "weather": "still dry tropical air",
-      "light": "warm flickering oil-lamp light, deep shadows",
-      "camera": "top-down shot, 24 mm lens",
-      "grade": "cool neutral greys, crisp contrast, modern documentary look",
-      "details": "lamps in a ring, coins, quiet",
-      "avoid": "English text, readable signs, North Indian or Mughal architecture, Thai or Chinese temples, skulls, gore, glowing magic beams, modern phones, plastic, cartoon style"
-     },
+     "search": "File:The temple tank - Padmatheertha kulam.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
