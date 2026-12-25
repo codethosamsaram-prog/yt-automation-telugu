@@ -12,3 +12,4 @@
 {"at": "20261225-1633", "branch": "improve/20261225-2201-publish-grow-photos", "result": "merged", "change": "Ashwatthama video: 11 more real pictures, old Mahabharata paintings instead of made-up ones", "selfcheck_tail": ""}
 {"at": "20261225-1751", "branch": "improve/20261225-2319-publish-grow-shortends", "result": "merged", "change": "Shorts from the Barbarika, Gandikota and Ashwatthama videos now end on a question that the full video answers", "selfcheck_tail": ""}
 {"at": "20261225-1951", "branch": "improve/20261226-0118-publish-grow-series", "result": "merged", "change": "The mail for connecting Shorts now also asks you to turn them into a series, so viewers get a Watch series button", "selfcheck_tail": ""}
+{"at": "20261225-2152", "branch": "improve/20261226-0319-publish-grow-questions", "result": "merged", "change": "Shorts from seven waiting videos now end on a question, so viewers have a reason to watch the full video", "selfcheck_tail": ""}
