@@ -279,9 +279,9 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
    and the clips gate never holds it (`clip_status.gate`, `runlog.already_made`). Improve old videos with EDITING only.
    **Modal (owner 2026-12-18, his own $30/month free credit):** `.github/workflows/modalclips.yml` makes pending clips
    every 2 h on a Modal L40S (`gpu_worker/modal_clips.py`, ~97 s and ~Rs 5.5 a clip), for boards that are due (dated
-   boards waiting to render) plus the NEXT queued script (owner 2026-12-20: never wait on Kaggle). It STOPS at $15 a month
-   (`data/modal_ledger.json`, repo variable `MODAL_BUDGET_USD=15`; owner 2026-12-22 "use Modal as your wish until 15, but
-   carefully, without wasting"; was $10): never raise it past $15 without the owner's explicit yes; his Modal usage
+   boards waiting to render) plus the NEXT queued script (owner 2026-12-20: never wait on Kaggle). It STOPS at ₹1,900 ($20.40) a month
+   (`data/modal_ledger.json`, repo variable `MODAL_BUDGET_USD=20.4`, raised by the owner 2026-12-25; owner 2026-12-22 "use Modal as your wish until 15, but
+   carefully, without wasting"; was $10): never raise it past ₹1,900 without the owner's explicit yes; his Modal usage
    limit is $30 with a $0.10 spend limit. **No waste:** Modal only makes clips that a video will really use (due
    boards + the NEXT queued script, never deeper into the queue), never re-makes clips of a made video, and is never
    used for model tests or experiments (the Wan2.2 tests cost $0.22-0.40 a clip); test on GitHub CPU or Kaggle.

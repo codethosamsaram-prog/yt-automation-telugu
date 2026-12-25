@@ -280,14 +280,14 @@ def check(dry: bool = False) -> dict:
                                              "until it's renewed: run <code>python -m ytauto.uploader login</code> and put "
                                              "the new YOUTUBE_REFRESH_TOKEN in the repo secrets."))
 
-    # 6. Modal spend near the owner's $10 cap (past it, clips stop until he says yes)
+    # 6. Modal spend near the owner's cap (past it, clips stop until he says yes)
     try:
         led = json.loads((ROOT / "data" / "modal_ledger.json").read_text(encoding="utf-8"))
         month = datetime.now(settings.TZ).strftime("%Y-%m")
-        usd, cap = float(led.get(month, {}).get("usd", 0)), float(os.getenv("MODAL_BUDGET_USD") or 15)
+        usd, cap = float(led.get(month, {}).get("usd", 0)), float(os.getenv("MODAL_BUDGET_USD") or 20.4)
         for frac in (0.8, 1.0):
             if usd >= frac * cap:
-                alerts.append((f"modal:{month}:{frac}", f"Modal clip spend this month: <b>${usd:.2f} of the ${cap:.0f} "
+                alerts.append((f"modal:{month}:{frac}", f"Modal clip spend this month: <b>about ₹{usd * 93:,.0f} of the ₹{cap * 93:,.0f} "
                                                         f"cap ({usd / cap:.0%})</b>."
                                + (" Clips have STOPPED for due videos until you allow more (reply with a new cap)."
                                   if frac == 1.0 else " At the cap, AI clips stop until you allow more.")))

@@ -29,7 +29,7 @@ PRICE = {"T4": 0.000150, "L4": 0.000206, "A10": 0.000275, "L40S": 0.000553, "A10
          "A100-80GB": 0.000747, "H100": 0.001192, "H200": 0.001386}
 OVERHEAD = 1.2            # CPU + memory on top of the GPU price (generous)
 IDLE_S = 60               # scaledown window: an idle container is billed this long after its last clip
-BUDGET = float(os.getenv("MODAL_BUDGET_USD", "15"))   # owner 2026-12-22: up to $15, carefully; past $15 ask him
+BUDGET = float(os.getenv("MODAL_BUDGET_USD", "20.4"))   # owner 2026-12-25: up to Rs 1,900 ($20.40), carefully; past it ask him
 LEDGER = ROOT / "data" / "modal_ledger.json"
 
 app = modal.App("ytauto-clips")

@@ -1,7 +1,7 @@
 # Modal clip worker (owner 2026-12-18: "modal.com has $30 credit, use it"). Every 2 h: make up to MAX pending clips on
 # a Modal L40S (~97 s and ~Rs 5.5 a clip, tested 2026-12-18) and upload them to the clip store. Spend is capped three
 # ways: Modal usage limit $30 + spend limit $0.10 (owner set them), and data/modal_ledger.json stops at
-# MODAL_BUDGET_USD ($10, owner 2026-12-18: past that ask him) a month. No GitHub credential goes to Modal: this job uploads with github.token.
+# MODAL_BUDGET_USD ($20.40 = Rs 1,900, owner 2026-12-25: past that ask him) a month. No GitHub credential goes to Modal: this job uploads with github.token.
 name: modal-clips
 
 on:
@@ -22,7 +22,7 @@ jobs:
     env:
       MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
       MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
-      MODAL_BUDGET_USD: ${{ vars.MODAL_BUDGET_USD || '15' }}   # owner 2026-12-22: up to $15; past that ask him
+      MODAL_BUDGET_USD: ${{ vars.MODAL_BUDGET_USD || '20.4' }}   # owner 2026-12-25: up to Rs 1,900; past that ask him
       CLIP_GH_TOKEN: ${{ github.token }}
       PYTHONIOENCODING: utf-8
     steps:
@@ -44,4 +44,4 @@ jobs:
           [ -e data/modal_ledger.json ] && git add data/modal_ledger.json
           git diff --cached --quiet && exit 0
           git commit -qm "chore(modal): clip ledger"
-          bash tools/push_retry.sh   # the $10 cap is counted from this file: never lose an entry silently
+          bash tools/push_retry.sh   # the monthly cap is counted from this file: never lose an entry silently
