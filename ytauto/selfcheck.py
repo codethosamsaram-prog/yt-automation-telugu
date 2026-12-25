@@ -247,6 +247,14 @@ def main() -> int:
     vs = [{"id": i, "channel": c, "seconds": 600, "views": n} for i, c, n in (("a", "X", 100), ("b", "X", 900), ("c", "X", 100), ("d", "Y", 10), ("e", "Y", 30))]
     if [v["id"] for v in _st.best(vs + [{"id": "s", "channel": "X", "seconds": 50, "views": 9999}], {"e"})] != ["b", "d"]:
         bad.append("study.best picks a Short, a seen video or two of one channel")
+    from datetime import datetime, timedelta
+    nw = datetime.now(settings.TZ)
+    hv = [{"id": i, "channel": "X", "title": i, "seconds": s, "views": n, "at": (nw - timedelta(days=d)).isoformat()}
+          for i, s, n, d in (("a", 600, 1000, 90), ("b", 600, 1000, 80), ("c", 600, 9000, 5), ("old", 600, 9000, 60), ("short", 50, 99999, 2), ("e", 600, 900, 3), ("f", 600, 1100, 9))]
+    if [v["id"] for v in _st.hot(hv, nw)] != ["c"]:
+        bad.append("study.hot picks an old video, a Short or a normal one")
+    if _st.trending('<h2 class="h3 lh-condensed">\n <a data-x="1" href="/a-b/c.d" class="Link">') != ["a-b/c.d"]:
+        bad.append("study.trending cannot read GitHub's page")
     if [_st.fits(t, n) for t, n in (("a 0:15, b 0:45", 1735), ("a 1:02, end 9:54", 693), ("none", 600), ("end 15:00", 600))] != [False, True, False, False]:
         bad.append("study.fits lets an invented note through")
     if _st._line("see <b>this</b> https://x.y/z `rm`") != "see this rm":

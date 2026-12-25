@@ -109,7 +109,9 @@ one new thing on purpose in the 5th (say which in the commit message). Hard rule
 **DAILY STUDY (owner 2026-12-25: "daily learn from the youtube video by fetching its transcript, also search if any new trending repos will be
 useful"; `ytauto/study.py`, inside learn.yml).** Every day at 11:30 IST Gemini watches 2 strong videos of similar Telugu channels, and young GitHub
 projects are looked through: `research/DAILY_FINDS.md`. **Read the newest 3 days before writing a script or improving the editing** and try ONE
-technique that fits (say which in the commit message). Take the technique only: never their sentences, story, pictures or voice. A project
+technique that fits (say which in the commit message). **"Subjects taking off now" there (owner
+2026-12-25: "finding more trendy topics daily") are leads for topics:** the script writer and the growth manager look at it first, take a SUBJECT that fits the
+FOCUS, then find their own angle, sources and title. Take the technique only: never their sentences, story, pictures or voice. A project
 there is a suggestion: never install, download or run it without the owner's yes. LESSONS.md (our own viewers) wins over it.
 
 **6-HOUR MAIL (owner 2026-12-24: "send report what changes made likes and subscribers every 6 hours by mail"; `ytauto/report.py`, runs inside

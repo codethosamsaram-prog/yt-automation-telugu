@@ -30,6 +30,10 @@ OUT = settings.ROOT / "research" / "DAILY_FINDS.md"
 MODELS = ("gemini-3.5-flash", "gemini-flash-latest", "gemini-3.5-flash-lite")
 VIDEOS, KEEP_DAYS, REPO_AGE = 2, 14, 90
 MAX_LEN, TRIES = 1200, 5                   # longer videos do not fit the free limit and get invented notes
+# Young or small Telugu channels with a recent full video far above their size (YouTube search, 2026-12-25): closer to us than Think Deep.
+SMALL = {"Thej Darpan": "UChWfMePG1_JaM9f1VPATrBQ", "ss vighnu": "UCA_opdIFE6JVQZm4XBs5bnQ", "History Facts Telugu": "UCGY_2yajBGfuxc5fLIccWmw",
+         "Karma Mindset": "UCxmHcxDTEV3Mocsr4-AgA1g", "Telugu Lens": "UCKLKwDwYYvGU-K5d1EHvOJA", "GSK stories": "UCPjQaq-Tes73P3bAvX6K-_Q"}
+HOT_DAYS, HOT_TIMES, HOT = 45, 3, 8          # a subject takes off: a full video under 45 days old with 3x its channel's normal views
 NEWS = ("news", "rtv")                       # bulletins: not our kind of video
 TOPICS = ("text to video", "image to video", "video generation", "remotion", "text to speech", "indic tts",
           "video editing ai", "youtube automation", "image generation", "sound effects generation")
@@ -95,15 +99,35 @@ def best(videos: list[dict], seen: set[str], n: int = VIDEOS) -> list[dict]:
     return [v for *_, v in sorted(ranked, key=lambda x: x[:2])][:n]
 
 
+def hot(videos: list[dict], now: datetime) -> list[dict]:
+    """Subjects that are taking off this month: leads for topics, never a story to copy."""
+    by: dict[str, list[dict]] = {}
+    for v in videos:
+        if v["seconds"] >= 240:
+            by.setdefault(v["channel"], []).append(v)
+    out = []
+    for vs in by.values():
+        mid = statistics.median(v["views"] for v in vs) or 1
+        new = [{"id": v["id"], "channel": v["channel"], "title": _line(v["title"])[:110], "views": v["views"], "times": round(v["views"] / mid, 1),
+                 "days": (now - datetime.fromisoformat(v["at"])).days} for v in vs
+                if v["views"] >= HOT_TIMES * mid and v["views"] >= 5000 and now - datetime.fromisoformat(v["at"]) < timedelta(days=HOT_DAYS)]
+        out += sorted(new, key=lambda v: -v["times"])[:2]     # two a channel, or the biggest one fills the list
+    return sorted(out, key=lambda v: -v["times"])[:HOT]
+
+
 def channel_videos(yt) -> list[dict]:
     refs, out = settings.CFG["reference_channels"], []
-    for c in [refs["primary"], *refs.get("comparable", [])]:
+    for c in [refs["primary"], *refs.get("comparable", []), *({"name": n, "id": i} for n, i in SMALL.items())]:
         if any(w in c["name"].lower() for w in NEWS):
             continue
-        items = yt.playlistItems().list(part="contentDetails", playlistId="UU" + c["id"][2:], maxResults=50).execute()["items"]
+        try:
+            items = yt.playlistItems().list(part="contentDetails", playlistId="UU" + c["id"][2:], maxResults=50).execute()["items"]
+        except Exception as exc:  # noqa: BLE001 - one channel gone must not stop the others
+            print(f"[study] {c['name']}: {str(exc)[:120]}")
+            continue
         for v in yt.videos().list(part="snippet,contentDetails,statistics", id=",".join(i["contentDetails"]["videoId"] for i in items)).execute()["items"]:
             h, m, s = (int(x or 0) for x in re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", v["contentDetails"].get("duration", "PT0S")).groups())
-            out.append({"id": v["id"], "channel": c["name"], "title": v["snippet"]["title"], "seconds": h * 3600 + m * 60 + s,
+            out.append({"id": v["id"], "channel": c["name"], "title": v["snippet"]["title"], "at": v["snippet"]["publishedAt"].replace("Z", "+00:00"), "seconds": h * 3600 + m * 60 + s,
                         "views": int(v["statistics"].get("viewCount", 0))})
     return out
 
@@ -135,6 +159,11 @@ def _line(t) -> str:
     return re.sub(r"\s+", " ", t).strip()[:500]
 
 
+def trending(page_html: str) -> list[str]:
+    """The project names on github.com/trending (owner 2026-12-25: look at it every day)."""
+    return list(dict.fromkeys(re.findall(r'<h2 class="h3[^>]*>\s*<a [^>]*href="/([\w.-]+/[\w.-]+)"', page_html)))
+
+
 def repos(seen: set[str], now: datetime) -> list[dict]:
     head = {"Accept": "application/vnd.github+json"} | ({"Authorization": f"Bearer {os.environ['GH_TOKEN']}"} if os.getenv("GH_TOKEN") else {})
     since, found = (now - timedelta(days=REPO_AGE)).strftime("%Y-%m-%d"), {}
@@ -145,7 +174,18 @@ def repos(seen: set[str], now: datetime) -> list[dict]:
             if x["full_name"] not in seen and x.get("license") and not x["archived"]:
                 found[x["full_name"]] = {"repo": x["full_name"], "stars": x["stargazers_count"], "license": x["license"]["spdx_id"],
                                          "text": x.get("description") or ""}
-    out = sorted(found.values(), key=lambda x: -x["stars"])[:14]
+    out = sorted(found.values(), key=lambda x: -x["stars"])[:12]
+    try:
+        names = trending(requests.get("https://github.com/trending?since=daily", timeout=30).text)
+    except requests.RequestException:
+        names = []
+    for n in names:
+        if n in seen or n in found:
+            continue
+        r = requests.get(f"https://api.github.com/repos/{n}", headers=head, timeout=30)
+        x = r.json() if r.ok else {}
+        if x.get("license") and not x.get("archived"):
+            out.append({"repo": x["full_name"], "stars": x["stargazers_count"], "license": x["license"]["spdx_id"], "text": x.get("description") or ""})
     for x in out:
         r = requests.get(f"https://api.github.com/repos/{x['repo']}/readme", headers=head, timeout=30)
         if r.ok:
@@ -171,6 +211,9 @@ def page(days: list[dict]) -> str:
            "**Projects:** suggestions only. Nothing here is installed, downloaded or run without the owner's yes.", ""]
     for d in reversed(days):
         out += [f"## {d['date']}", ""]
+        if d.get("hot"):
+            out += ["**Subjects taking off now** (full videos of similar channels, under 45 days old; a lead for a topic, never copy the title or the story):", ""]
+            out += [f"- {v['title']} ({v['channel']}, {v['views']:,} views in {v['days']} days, {v['times']}x its normal, youtu.be/{v['id']})" for v in d["hot"]] + [""]
         for v in d["videos"]:
             out += [f"**{v['channel']}: {v['about']}** (youtu.be/{v['id']}, {v['views']:,} views, {v['times']}x that channel's normal)", ""]
             out += [f"- To use: {u}" for u in v["use"]]
@@ -203,9 +246,11 @@ def main() -> int:
     if not dry and any(d["date"] == today for d in st["days"]):
         print("[study] done today already")
         return 0
-    videos, picks, failed = [], [], []
+    videos, picks, failed, rising = [], [], [], []
     try:
-        for v in best(channel_videos(uploader.service()), set(st["videos"]), TRIES):
+        every = channel_videos(uploader.service())
+        rising = hot(every, now)
+        for v in best(every, set(st["videos"]), TRIES):
             if len(videos) == VIDEOS:
                 break
             try:
@@ -223,9 +268,9 @@ def main() -> int:
         failed.append(f"projects: {str(exc)[:200]}")
     for f in failed:
         print(f"::warning::[study] {f}")
-    if not videos and not picks:
+    if not videos and not picks and not rising:
         return 1 if failed else 0
-    st["days"] = (st["days"] + [{"date": today, "at": now.isoformat(timespec="minutes"), "videos": videos, "repos": picks}])[-KEEP_DAYS:]
+    st["days"] = (st["days"] + [{"date": today, "at": now.isoformat(timespec="minutes"), "hot": rising, "videos": videos, "repos": picks}])[-KEEP_DAYS:]
     st["videos"], st["repos"] = st["videos"][-400:], st["repos"][-600:]
     print(page(st["days"][-1:]))
     if not dry:
