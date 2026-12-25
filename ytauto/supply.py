@@ -58,11 +58,12 @@ def free_name(now: datetime, taken: set[str]) -> str | None:
 
 
 def order(queue: dict[str, dict], clips: dict[str, dict], last_category: str, first: list[str] = ()) -> list[str]:
-    """The growth manager's picks, then clips made first, then another category than the last video, then queue_order."""
+    """The growth manager's picks, then scripts whose clips are ready, then another category than the last video, then queue_order.
+    Half-made clips do not count (2026-12-25: they put a far-away topic before the local places, which get the most views)."""
     def key(rel: str):
         b, c = queue[rel], clips.get(rel, {})
         slug = Path(rel).stem
-        return (first.index(slug) if slug in first else len(first), not c.get("ready"), 0 if c.get("ready") else -c.get("pct", 0), b.get("category") == last_category, b.get("queue_order", 99))
+        return (first.index(slug) if slug in first else len(first), not c.get("ready"), b.get("category") == last_category, b.get("queue_order", 99))
     return sorted(queue, key=key)
 
 

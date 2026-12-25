@@ -28,10 +28,12 @@ PROOF RULES, label legends as legends, and drop a topic when strong sources are 
 2. ~~Yaganti: does the Nandi really grow? (what ASI says; "yaganti temple mystery in telugu" is typed into YouTube, 2026-12-24)~~ (boards/queue/yaganti.json, 2026-12-24)
 3. ~~Gandikota fort: the gorge, the granary, the fall of the fort~~ (boards/queue/gandikota.json, 2026-12-24)
 4. **Next.** Chaya Someswara temple, Panagal (Nalgonda district): the shadow that never leaves the linga (a Telugu video on it got 502K views in 2 days, YouTube Studio Research, 2026-12-24)
-5. Mopidevi: Subrahmanya worshipped as a serpent-shaped linga
+5. Mopidevi: Subrahmanya worshipped as a serpent-shaped linga (a small Telugu channel got 836K views on it, November 2026)
+   - then Bhairavakona: the cave temples cut in a Nallamala hillside (576K for a small channel, October 2026)
+   - then the Alipiri steps to Tirumala: who built them and what stands beside them (701K for a small channel, August 2026)
 6. Kondaveedu fort: the Reddi kings' capital and its legends
 7. Ahobilam: nine Narasimha shrines in the Nallamala forest
-8. Srisailam: Jyotirlinga and Shakti Peetha in one place
+8. Srisailam: Jyotirlinga and Shakti Peetha in one place (KEEP for Maha Shivaratri, 6 March 2027: `manager.FESTIVALS`)
 9. Undavalli caves: a four-storey rock-cut temple and its giant reclining Vishnu
 10. Alampur Jogulamba: the goddess and the Navabrahma temples (the dam and the shifted temples are already told in sangameswaram.json)
 11. Mahanandi: the spring that keeps the same level
