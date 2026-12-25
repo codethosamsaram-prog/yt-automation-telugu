@@ -590,18 +590,11 @@
    "visual": "the top of a stone temple tower just above a calm reservoir, hills behind",
    "shots": [
     {
-     "still": {
-      "subject": "the top of a stone temple tower just above a calm reservoir, hills behind",
-      "moment": "the water line sits right under the tower's kalasha",
-      "people": "no people visible",
-      "setting": "a huge still reservoir in the Nallamala hills, Andhra Pradesh: only the carved stone tower (shikhara) of an old South Indian Shiva temple rises above the water, distant hills",
-      "weather": "still humid air, calm water",
-      "light": "soft blue dawn light, mist on the water",
-      "camera": "wide telephoto shot from the shore, 85 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "a white heron standing on the stone top, reflections of the tower in the water",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
-     },
+     "search": "File:An Island in Neelam Sanjeeva Reddy Sagar behind Srisailam Project.jpg#8",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ]

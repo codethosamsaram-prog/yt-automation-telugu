@@ -1111,18 +1111,11 @@
    "visual": "the talons of a giant bird tearing at golden armour in the sky",
    "shots": [
     {
-     "still": {
-      "subject": "the talons of a giant bird tearing at golden armour in the sky",
-      "moment": "claws and beak strike the demon king's shield",
-      "people": "Jatayu, an enormous ancient eagle-vulture with dark bronze and white feathers, wings about 10 m wide, wise old eyes",
-      "setting": "the sky over the granite hills of ancient Andhra in the Ramayana age: dry scrub forest, boulder hills, no buildings",
-      "weather": "dark storm clouds, wind, dust",
-      "light": "harsh dramatic side light, high contrast",
-      "camera": "close-up, 50 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, mythic haze",
-      "details": "flying gold scales, feathers, storm wind",
-      "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, English text, readable signs, a real person's face, gore"
-     },
+     "search": "File:LEPAKSHI EAGLE ROCK.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1169,18 +1162,11 @@
    "visual": "a giant bird falling out of the stormy sky, one wing broken",
    "shots": [
     {
-     "still": {
-      "subject": "a giant bird falling out of the stormy sky, one wing broken",
-      "moment": "the bird tumbles toward the granite hills",
-      "people": "Jatayu, an enormous ancient eagle-vulture with dark bronze and white feathers, wings about 10 m wide, wise old eyes",
-      "setting": "the sky over the granite hills of ancient Andhra in the Ramayana age: dry scrub forest, boulder hills, no buildings",
-      "weather": "dark storm clouds, wind, dust",
-      "light": "harsh dramatic side light, high contrast",
-      "camera": "wide shot, 28 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, mythic haze",
-      "details": "falling feathers, rain beginning, a flash of a sword far above",
-      "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, English text, readable signs, a real person's face, gore"
-     },
+     "search": "File:Ravi Varma-Ravana Sita Jathayu.jpg#3",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in",
      "label": "WING CUT",
      "label_te": "రెక్క తెగింది"
@@ -1196,18 +1182,11 @@
    "visual": "a huge wounded eagle-vulture lying on a bare granite hilltop",
    "shots": [
     {
-     "still": {
-      "subject": "a huge wounded eagle-vulture lying on a bare granite hilltop",
-      "moment": "the bird lies still, one wing spread on the rock",
-      "people": "Jatayu, an enormous ancient eagle-vulture with dark bronze and white feathers, wings about 10 m wide, wise old eyes",
-      "setting": "the sky over the granite hills of ancient Andhra in the Ramayana age: dry scrub forest, boulder hills, no buildings",
-      "weather": "dark storm clouds, wind, dust",
-      "light": "harsh dramatic side light, high contrast",
-      "camera": "high wide shot, 35 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, mythic haze",
-      "details": "scattered feathers, rain on the rock, dark sky clearing",
-      "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, English text, readable signs, a real person's face, gore"
-     },
+     "search": "File:Jatayu Bird Lepakshi.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
