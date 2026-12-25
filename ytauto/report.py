@@ -81,6 +81,12 @@ def changes(since: datetime, now: datetime, vids: list[dict]) -> tuple[list[str]
     return list(dict.fromkeys(seen)), list(dict.fromkeys(later))[:8]
 
 
+def for_owner(log: str, told: list[str]) -> list[str]:
+    """Ideas from the growth worker (research/GROWTH_LOG.md) that need the owner's hands and were not mailed yet."""
+    got = re.findall(r"(?m)^[\s\-*]*[`*]*For the owner[`*]*:[`*]*\s*(.+)$", log)
+    return [x.strip()[:300] for x in dict.fromkeys(got) if x.strip()[:300] not in told]
+
+
 def why(rows: list[dict]) -> list[str]:
     """Which choices go with more likes or subscribers, per 1,000 views, in plain words."""
     from . import learn
@@ -99,7 +105,7 @@ def why(rows: list[dict]) -> list[str]:
 
 
 def write(old: dict | None, new: dict, vids: list[dict], rows: list[dict], seen: list[str], later: list[str],
-          finds: list[str] | None = None) -> tuple[str, str]:
+          finds: list[str] | None = None, yours: list[str] | None = None) -> tuple[str, str]:
     """(subject, html)"""
     from .notify import name
     names = {v["id"]: (name(v["title"]), v["short"]) for v in vids}
@@ -129,6 +135,8 @@ def write(old: dict | None, new: dict, vids: list[dict], rows: list[dict], seen:
     body += "<h3>What we changed that viewers could see</h3>" + (ul(map(e, seen)) if seen else "<p>Nothing new was public.</p>")
     if later:
         body += "<h3>Changes for the next videos</h3>" + ul(map(e, later)) + "<p style='color:#666;font-size:13px'>These cannot have brought likes yet.</p>"
+    if yours:
+        body += "<h3>Ideas only you can do (if you want)</h3>" + ul(map(e, yours))
     if finds:
         body += "<h3>Learned from other channels and new free tools</h3>" + ul(map(e, finds)) + "<p style='color:#666;font-size:13px'>Tools are only suggestions: nothing is installed without your yes.</p>"
     w = why(rows)
@@ -152,7 +160,10 @@ def main() -> int:
     ana = {v["video"]: v for v in (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get("videos", [])}
     old, new = state[-1] if state else None, snapshot(stats, vids, ana, now)
     since = datetime.fromisoformat(old["at"]) if old else now - timedelta(hours=24)
-    subject, body = write(old, new, vids, learn.rows(vids), *changes(since, now, vids), study.for_mail(since))
+    log, told = settings.ROOT / "research" / "GROWTH_LOG.md", [x for s in state for x in s.get("told", [])]
+    yours = for_owner(log.read_text(encoding="utf-8") if log.exists() else "", told)[:3]
+    new["told"] = (told + yours)[-60:]
+    subject, body = write(old, new, vids, learn.rows(vids), *changes(since, now, vids), study.for_mail(since), yours)
     if dry:
         subject, body = notify.english(subject), notify.english(body)
         print(subject, re.sub(r"<(?:/p|/li|/h\d|br)>", "\n", body), sep="\n")

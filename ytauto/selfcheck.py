@@ -120,6 +120,9 @@ def main() -> int:
                 "shorts_at": ["2026-12-25T19:30:00+05:30", "2026-12-26T13:00:00+05:30"]}}
     if ap.to_connect(_c, [], datetime(2026, 12, 25, 16, 0, tzinfo=timezone.utc)) != [("a", "F")] or ap.to_connect(_c, ["a"], datetime(2026, 12, 25, 16, 0, tzinfo=timezone.utc)):
         bad.append("autopublish.to_connect lists the wrong Shorts")
+    from ytauto import report as _rp     # the growth worker's ideas for the owner reach his mail once
+    if _rp.for_owner("- `For the owner:` do A\n**For the owner:** do B\n`For the manager`: C\nwords For the owner: no", ["do B"]) != ["do A"]:
+        bad.append("report.for_owner loses or repeats an idea")
     from ytauto import cta as _cta        # owner 2026-12-25: ask people to share it in their stories; nothing else may move
     _bd = {"topic": "t", "beats": [{"narration": f"n{i}", "chapter": 0} for i in range(6)], "shorts": [{"from": 4, "to": 5}], "claims": [{"beats": [1, 4]}]}
     _bd["beats"][2]["cta"] = True
