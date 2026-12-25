@@ -8,3 +8,4 @@
 {"at": "20261225-0634", "branch": "improve/20261225-T10", "result": "merged", "change": "improve(T10): writer warns when a chapter runs over ~330 words (3 min); critic kailasa 20261224-1930 had a 3.2 min chapter", "selfcheck_tail": ""}
 {"at": "20261225-1003", "branch": "improve/20261225-publish-fix-pictures", "result": "merged", "change": "Free pictures come back 24 hours after use, not at midnight: a held video now waits for that, and the log says why pictures are refused", "selfcheck_tail": ""}
 {"at": "20261225-1150", "branch": "improve/20261225-1718-publish-grow-captions", "result": "merged", "change": "Shorts now show the words right to the last line, with the full-video card moved to the middle of the screen", "selfcheck_tail": ""}
+{"at": "20261225-1350", "branch": "improve/20261225-1920-publish-grow-endscreen", "result": "merged", "change": "The mail for each new video now reminds you to add the subscribe button at its end", "selfcheck_tail": ""}
