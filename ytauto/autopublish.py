@@ -357,8 +357,37 @@ def check(art: Path, run_id: str, number: str, dry: bool = False, send=None) -> 
     rec.update(status="scheduled", problems=[], publish_at=full.isoformat(), shorts_at=[t.isoformat() for t in times])
     st[vid] = rec
     save(st)
+    if _timely(rec["board"]) and (other := jump(st, vid, datetime.now(settings.TZ))):
+        for v in (other, vid):
+            for s, t in zip(st[v]["shorts"], st[v]["shorts_at"]):
+                _schedule(yt, s, datetime.fromisoformat(t))
+            _schedule(yt, v, datetime.fromisoformat(st[v]["publish_at"]))
+        save(st)
+        full, times = datetime.fromisoformat(rec["publish_at"]), [datetime.fromisoformat(t) for t in rec["shorts_at"]]
+        print(f"[publish] timely: it goes before {other}")
     print(f"[publish] SCHEDULED {full:%a %d %b %H:%M} IST, Shorts " + ", ".join(f"{t:%d %b %H:%M}" for t in times))
     return 0
+
+
+def jump(st: dict, vid: str, now: datetime) -> str | None:
+    """A timely story takes the hours of the next video that is waiting; that one gets the timely one's hours. Returns the other id."""
+    mine = st[vid]
+    first = min((v for v, r in st.items() if v != vid and r["status"] == "scheduled" and len(r["shorts"]) == len(mine["shorts"])
+                 and now + timedelta(hours=1) < datetime.fromisoformat(r["publish_at"]) < datetime.fromisoformat(mine["publish_at"])),
+                key=lambda v: st[v]["publish_at"], default=None)
+    if first:
+        for k in ("publish_at", "shorts_at"):
+            st[vid][k], st[first][k] = st[first][k], st[vid][k]
+    return first
+
+
+def _timely(board: str | None) -> bool:
+    from . import manager
+    try:
+        slug = json.loads((settings.ROOT / board).read_text(encoding="utf-8")).get("clip_board") if board else None
+    except (OSError, ValueError):
+        return False
+    return bool(slug) and slug in manager.timely_slugs()
 
 
 def _mail_failed(rec: dict, vid: str, send=None) -> None:

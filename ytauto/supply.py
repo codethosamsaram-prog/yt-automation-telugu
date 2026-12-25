@@ -18,7 +18,7 @@ import time
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import autopublish, settings
+from . import autopublish, manager, settings
 
 ROOT = settings.ROOT
 STATE = ROOT / "data" / "supply.json"      # {"released": {board: day it was released}, "again": [video ids rendered again]}
@@ -57,11 +57,12 @@ def free_name(now: datetime, taken: set[str]) -> str | None:
     return next((str(day + timedelta(days=k)) for k in range(MAX_NAMES) if str(day + timedelta(days=k)) not in taken), None)
 
 
-def order(queue: dict[str, dict], clips: dict[str, dict], last_category: str) -> list[str]:
-    """Clips made first, then another category than the last video, then queue_order."""
+def order(queue: dict[str, dict], clips: dict[str, dict], last_category: str, first: list[str] = ()) -> list[str]:
+    """The growth manager's picks, then clips made first, then another category than the last video, then queue_order."""
     def key(rel: str):
         b, c = queue[rel], clips.get(rel, {})
-        return (not c.get("ready"), 0 if c.get("ready") else -c.get("pct", 0), b.get("category") == last_category, b.get("queue_order", 99))
+        slug = Path(rel).stem
+        return (first.index(slug) if slug in first else len(first), not c.get("ready"), 0 if c.get("ready") else -c.get("pct", 0), b.get("category") == last_category, b.get("queue_order", 99))
     return sorted(queue, key=key)
 
 
@@ -81,7 +82,7 @@ def release(now: datetime) -> str | None:
     queue = {f.relative_to(ROOT).as_posix(): _load(f, {}) for f in (boards / "queue").glob("*.json")}
     queue = {k: b for k, b in queue.items() if b and _head(b.get("title", "")) not in done and len(b.get("claims") or []) >= 15}
     last = _load(boards / f"{days[-1]}.json", {}).get("category", "") if days else ""
-    for rel in order(queue, _load(ROOT / "data" / "clip_status.json", {}).get("boards", {}), last):
+    for rel in order(queue, _load(ROOT / "data" / "clip_status.json", {}).get("boards", {}), last, manager.first_slugs()):
         r = subprocess.run([sys.executable, "-m", "ytauto.writer", rel], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
         if r.returncode or not r.stdout.startswith("OK"):
             print(f"[supply] {rel} is not ready: {(r.stdout or r.stderr).strip()[:200]}")
@@ -91,6 +92,8 @@ def release(now: datetime) -> str | None:
         from . import clip_status
         slots = [float(h.get("not_before") or 0) for h in _holds()]
         at = max(now.timestamp(), max(slots, default=0) + clip_status.GAP_S if slots else 0)
+        if Path(rel).stem in manager.timely_slugs():
+            at = now.timestamp()        # a timely story is made next
         clip_status._hold_file(new).write_text(json.dumps({
             "storyboard": new, "since": now.timestamp(), "not_before": at, "why": "released by the supply keeper"}) + "\n", encoding="utf-8")
         st = _load(STATE, {})

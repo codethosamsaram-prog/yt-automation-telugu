@@ -1,0 +1,27 @@
+# The growth manager's daily plan (owner 2026-12-25; ytauto/manager.py). Its cloud routine pushes manager/<date>; MAIN's own code checks the
+# plan and takes data/manager.json only. No code of the branch is run or merged.
+name: manager
+on:
+  push:
+    branches: ["manager/**"]
+concurrency: { group: manager, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  take:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env: { PYTHONIOENCODING: utf-8, BRANCH: "${{ github.ref_name }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q numpy pillow requests
+      - run: python -m ytauto.manager take "$BRANCH"
+      - name: Save
+        run: |
+          git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
+          git add data/manager.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "The growth manager's plan for today [skip ci]" && bash tools/push_retry.sh
+          git push -q origin --delete "$BRANCH" || true

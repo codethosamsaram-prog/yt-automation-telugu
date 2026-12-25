@@ -332,6 +332,8 @@ def mail(send=None) -> int:
     sw = settings.ROOT / "data" / "thumb_swaps.json"
     week = [(v, h) for v, s in (json.loads(sw.read_text(encoding="utf-8")) if sw.exists() else {}).items() for h in s["history"]
             if (datetime.now(timezone.utc) - datetime.fromisoformat(h["at"])).days < 7]
+    from . import manager
+    tried = manager.mail_html(manager.load(), datetime.now(settings.TZ).date())
     li = lambda rows: "".join(f"<li>{html.escape(r['title'])}: <b>{r['views']:,}</b> views</li>" for r in rows) or "<li>none yet</li>"  # noqa: E731
     try:
         kinds, sites = sources()
@@ -343,6 +345,7 @@ def mail(send=None) -> int:
     send(f"📈 Your channel this week: {now['subscribers']} subscribers",
          f"<h2>This week</h2><p>Subscribers: <b>{now['subscribers']}</b> ({now['subscribers'] - old['subscribers']:+d}). "
          f"Views: <b>{now['views']:,}</b> ({now['views'] - old['views']:+,}).</p>"
+         + tried +
          f"<h3>Shorts strangers liked most</h3><ul>{li(d['winners'][:5])}</ul>"
          f"<h3>Full videos</h3><ul>{li(d['videos'][:7])}</ul><h3>Where viewers came from</h3><ul>{came}</ul>"
          f"<h3>From outside YouTube</h3><ul>{came_from}</ul><h3>Changes I made to weak videos</h3><ul>"

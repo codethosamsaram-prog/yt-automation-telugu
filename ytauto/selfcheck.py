@@ -130,6 +130,20 @@ def main() -> int:
     _q = {"t1": {"category": "temple", "queue_order": 1}, "s2": {"category": "space", "queue_order": 2}, "t9": {"category": "temple", "queue_order": 9}}
     if _su.order(_q, {"t1": {"ready": True}, "s2": {"ready": True}, "t9": {"pct": 40}}, "temple") != ["s2", "t1", "t9"]:
         bad.append("supply.order releases the wrong script first")
+    from datetime import date as _date
+    from ytauto import manager as _mg       # the growth manager may only plan, one test at a time
+    _d, _ok = _date(2026, 12, 25), {"id": "t1", "started": "2026-12-25", "kind": "topic", "what": "x", "expect": "y", "status": "running"}
+    _tm = {"slug": "abc", "topic": "x" * 12, "why": "x" * 12, "angle": "x" * 12, "until": "2026-12-30"}
+    if _mg.problems({"tests": [_ok], "timely": [_tm]}, {}, _d, True) or not all(_mg.problems(p, o, _d, True) for p, o in (
+            ({"tests": [_ok, {**_ok, "id": "t2"}]}, {}), ({"tests": []}, {"tests": [_ok]}), ({"tests": [{**_ok, "kind": "thumbnail"}]}, {}),
+            ({"note_writer": "x" * 1300}, {}), ({"note_writer": "praise the Nizam"}, {}), ({"code": "x"}, {}), ({"timely": [{**_tm, "until": "2027-02-01"}]}, {}))):
+        bad.append("manager.problems: a plan that is not allowed would be taken")
+    if _mg.first_slugs({"timely": [_tm], "front": ["f1x"]}, _d) != ["abc", "f1x"] or _mg.first_slugs({"timely": [_tm]}, _date(2027, 1, 2)) \
+            or _su.order(_q, {"t1": {"ready": True}}, "x", ["t9"])[0] != "t9":
+        bad.append("manager: a timely topic does not come first, or stays first too long")
+    _j = {v: {"status": "scheduled", "publish_at": f"2026-12-{d}T18:00:00+05:30", "shorts": ["a"], "shorts_at": [f"2026-12-{d}T19:30:00+05:30"]} for v, d in (("p", 26), ("q", 27), ("n", 28))}
+    if ap.jump(_j, "n", datetime(2026, 12, 25, 12, 0, tzinfo=timezone.utc)) != "p" or _j["n"]["publish_at"][8:10] != "26" or _j["p"]["shorts_at"][0][8:10] != "28":
+        bad.append("autopublish.jump: a timely video does not get the next day")
     from ytauto import learn, music
     S = lambda n, h: {f"{h}{k}": {"status": "published", "publish_at": f"2026-12-{k + 1:02d}T{h}:00+05:30"} for k in range(n)}  # noqa: E731
     R = {f"{h}{k}": {"marks": {"48h": {"views": v}}} for h, v in (("18:00", 100), ("19:30", 300)) for k in range(6)}

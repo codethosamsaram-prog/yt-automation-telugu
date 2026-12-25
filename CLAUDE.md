@@ -24,7 +24,8 @@ day with no topic email and no pick. Each evening cycle (`<date>` as above), if 
    never written (e.g. Roopkund, 2026-12-17): `git mv` it to `boards/<date>.choice.json` and do Phase B with it.
 2. **Otherwise release a ready script:** CLIPS FIRST (owner 2026-12-18 "I prefer AI videos"): read
    `data/clip_status.json` (updated every 30 min) and choose only among queued boards with `"ready": true` (90%+ of their
-   AI clips made); if none is ready, choose the one with the highest `pct`. Among those, the lowest `queue_order` whose
+   AI clips made); if none is ready, choose the one with the highest `pct`. **First of all comes a queued slug that
+   `data/manager.json` names in `timely` (until its date) or `front`** (`python -c "from ytauto import manager; print(manager.first_slugs())"`). Among those, the lowest `queue_order` whose
    `"category"` differs from the last released board's (lowest `queue_order` if all are the same category): `git mv boards/queue/<slug>.json
    boards/<date>.json`, audit it if it has under 15 `claims` or fails `python -m ytauto.writer`, commit
    "board: <date> <topic> (auto from queue)", push.
@@ -78,6 +79,12 @@ the second time the full video goes out anyway. The publish mail and a second ma
 full video. `ytauto/supply.py` (hourly in watchdog.yml) keeps 3 videos on the way: it releases the next script itself, sometimes under a
 date a few days ahead, so the nightly writer often finds its date taken and stops. The free voice gives ~10 requests a day: `gemini_tts.passages` packs a video into ~5 (never
 break it up again, two videos a day must fit). `autopublish connect` lists the Shorts still to connect in Studio. The checks themselves stay: a spare fills the day, never a video with a known mistake.
+
+**GROWTH MANAGER (owner 2026-12-25: a cloud Claude that prompts itself, "only goal is to gain followers"; `ytauto/manager.py`).** Every day at 13:00 IST a
+routine reads the numbers, the trends and its own last plan, and pushes `manager/<date>` with `data/manager.json` only; manager.yml checks and takes it.
+The plan: ONE timely topic (`timely`, written first, released first, published in the next free day's place), up to 2 queued slugs in `front`, ONE running
+test, a wish for the script writer (`note_writer`), one for the improver (`note_improver`) and its own `next_task`. **It is a plan, not an order:** the rules
+here, the proof rules, the FOCUS, the thumbnail test and every check win over it. The Sunday mail says what it tried.
 
 **LESSONS (owner 2026-12-24: "analyse what is going wrong and what good and learn from mistakes"; `ytauto/learn.py`).** Every video's numbers
 are written down at 24 h, 48 h and 7 days; at 11:30 IST `research/LESSONS.md` is rebuilt. **Read it before writing or choosing a script:**
@@ -160,6 +167,9 @@ Schedule (owner 2026-11-30): 20:00 IST (Phase A, the topic email) and again ever
 (Phase B as soon as he has picked). Cron in UTC: `30 14,16,18,20,22,0 * * *`.
 
 ## Improver mode (owner 2026-12-16): the builder fixes what the critic finds, without asking him
+**The growth manager's wish (2026-12-25):** read `note_improver` in `data/manager.json`. Between gaps of the same weight take the one it asks for; it is a
+reason to choose, never a reason to break a rule here, to change two things at once or to touch the running thumbnail test.
+
 
 The owner wants the channel to improve by itself: "editing should look peak, do whatever it takes for top subscribers
 and likes; one agent builds, another says the gaps and next steps". **Never ask him about editing.** Videos publish

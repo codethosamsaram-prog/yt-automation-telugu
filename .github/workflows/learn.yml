@@ -22,6 +22,10 @@ jobs:
       - name: Lessons
         if: ${{ !cancelled() }}
         run: python -m ytauto.learn digest
+      - name: What India and Telugu people look at today (for the growth manager)
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: timeout 120 python -m ytauto.trends
       - name: Study two videos of other channels and look for useful new free projects (owner 2026-12-25)
         if: ${{ !cancelled() }}
         continue-on-error: true
@@ -31,6 +35,6 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
-          for f in data/analytics.json data/results.json research/LESSONS.md data/study.json data/thumb_test.json research/DAILY_FINDS.md logs/critic; do git add "$f" 2>/dev/null || true; done
+          for f in data/trends.json data/analytics.json data/results.json research/LESSONS.md data/study.json data/thumb_test.json research/DAILY_FINDS.md logs/critic; do git add "$f" 2>/dev/null || true; done
           git diff --cached --quiet && exit 0
           git commit -qm "chore(learn): lessons $(TZ=Asia/Kolkata date +%F) [skip ci]" && bash tools/push_retry.sh
