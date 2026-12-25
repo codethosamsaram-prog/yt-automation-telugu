@@ -96,6 +96,7 @@ def ranges(board: dict, props: dict) -> list[dict]:
 # last 3 s: the cliffhanger points to the full video + a small subscribe request (Shorts bring the strangers; 2026-12-23)
 # the same request once more, small, just past the middle: many viewers leave before the end card (2026-12-24: 11
 # subscribers from 11,900 Shorts views)
+END_Y = 880   # the end card's middle: under the hook title, clear of the captions at the bottom
 MID_TEXT = "ఇలాంటి కథలు ఇంకా కావాలా? SUBSCRIBE చేయండి"
 END_TEXT = r"పూర్తి కథ ఛానెల్‌లో...\N{\fs78\c&H00E5FF&}ఇలాంటి కథల కోసం SUBSCRIBE చేయండి"
 
@@ -163,14 +164,14 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Hook,Ramabhadra,142,&H0000E5FF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,9,4,8,60,60,250,1
 Style: Top,Ramabhadra,68,&H00FFFFFF,&H000000FF,&H002020C8,&H002020C8,0,0,0,0,100,100,0,0,3,14,0,8,60,60,140,1
 Style: Mid,Ramabhadra,64,&H00101010,&H000000FF,&H0000E5FF,&H0000E5FF,0,0,0,0,100,100,0,0,3,14,0,5,60,60,0,1
-Style: End,Ramabhadra,104,&H00FFFFFF,&H000000FF,&H00000000,&HAA000000,0,0,0,0,100,100,0,0,3,18,0,2,70,70,330,1
+Style: End,Ramabhadra,104,&H00FFFFFF,&H000000FF,&H00000000,&HAA000000,0,0,0,0,100,100,0,0,3,18,0,5,70,70,0,1
 Style: Cap,Ramabhadra,136,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,8,4,2,60,60,390,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.00,0:10:00.00,Hook,,0,0,0,,{hook}
 Dialogue: 0,0:00:00.00,{_t(max(0.0, dur - 3.0))},Top,,0,0,0,,{TOP_TEXT}
-Dialogue: 0,{_t(max(0.0, dur - 3.0))},{_t(dur)},End,,0,0,0,,{{\\fad(250,0)}}{end_text(full)}
+Dialogue: 0,{_t(max(0.0, dur - 3.0))},{_t(dur)},End,,0,0,0,,{{\\pos(540,{END_Y})\\fad(250,0)}}{end_text(full)}
 {ask}""" + "\n".join(caps or []) + "\n", encoding="utf-8")
 
 
@@ -198,8 +199,9 @@ def cut(final: Path, r: dict, out: Path, work: Path, props: dict | None = None, 
         full: str = "") -> Path:
     ass = work / f"short_{r['n']}.ass"
     dur = r["end"] - r["start"]
-    # captions stop where the end card starts (last 3 s)
-    caps = _captions([w for w in words_in(props, r["start"], r["end"]) if w[1] <= dur - 3.0]) if props else []
+    # captions run to the very last word: the end card sits above them (2026-12-25: they stopped 3 s early, so a muted
+    # viewer never read the last line, which is each Short's payoff or open question)
+    caps = _captions(words_in(props, r["start"], r["end"])) if props else []
     _ass(r["title"], ass, dur, caps, full)
     # Ramabhadra from assets/fonts, like the thumbnails: with the runner's Noto Sans Telugu every joined letter fell
     # apart in all Shorts until 2026-12-23
