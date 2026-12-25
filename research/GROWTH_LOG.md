@@ -4,6 +4,15 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-25 22:01 (real pictures in the Ashwatthama video)
+- Found: of the queued scripts in the three focus categories, Ashwatthama was among the thinnest in real pictures (41 of 156 shots, 26%; the rule asks about 40%). Queued
+  titles, "Telugu" in titles, Short first lines and the first 2 minutes of the next three videos showed nothing clearly wrong.
+- Changed (boards/queue/ashwatthama.json): 11 AI stills are now real pictures (old Mahabharata paintings, kusha grass, an owl, dry earth), each looked at: 52 of 156, 33%.
+  Also 11 fewer free AI pictures to wait for. Clip shots and words unchanged.
+- Will see: share watched of this full video against the earlier ones, and whether it renders without waiting for free pictures. Many things differ between videos, so only a hint.
+- Rejected: Commons pictures with stock watermarks (2), a cow photo with identifiable people, a daytime crow for the night scene; new titles or thumbnails (test running);
+  subscribe links in descriptions (the daily promotion already adds them).
+
 ## 2026-12-25 19:20 (the subscribe button at the end of full videos)
 - Found: full videos seem to win far more subscribers per view (Konark 2 from 190; Shorts about 1 per 1,000; tiny numbers, a hint only). The end screen was set by hand
   for the first 3 public videos, but the "Published" mail never asked for it, so new videos can go without it.
