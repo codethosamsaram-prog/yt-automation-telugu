@@ -83,7 +83,7 @@
    }
   ],
   "checked": "2026-12-25T01:28+05:30",
-  "status": "scheduled",
+  "status": "published",
   "problems": [],
   "looks": 1,
   "mailed": true,
@@ -93,6 +93,7 @@
    "2026-12-25T21:00:00+05:30",
    "2026-12-26T13:00:00+05:30",
    "2026-12-26T16:00:00+05:30"
-  ]
+  ],
+  "commented": true
  }
 }
