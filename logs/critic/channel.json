@@ -1,11 +1,12 @@
 {
- "at": "20261225-0450",
+ "at": "20261225-0457",
  "week_ending": "2026-12-25",
  "videos": [
   {
    "video": "Vv2Vh7ycSKE",
    "title": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery Telugu",
    "thumb_ctr": 1.2,
+   "home_ctr": null,
    "averageViewPercentage": 35.22,
    "subs_per_1k": 10.53,
    "likes_per_1k": 15.79,
@@ -13,20 +14,6 @@
   }
  ],
  "gaps": [
-  {
-   "target": "C1",
-   "severity": "high",
-   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: thumbnail CTR % 1.20 < 5.0",
-   "evidence": {
-    "video": "Vv2Vh7ycSKE",
-    "biggest_drops(at_ratio)": [
-     0.01,
-     0.02
-    ]
-   },
-   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
-   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
-  },
   {
    "target": "C2",
    "severity": "high",
