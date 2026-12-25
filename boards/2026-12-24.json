@@ -1347,6 +1347,14 @@
       "wikimedia"
      ],
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Bhima and Hedemba.jpeg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -3223,18 +3231,11 @@
    "visual": "an ancient Indian army camp at dusk with thousands of tents and fires",
    "shots": [
     {
-     "still": {
-      "subject": "an ancient Indian army camp at dusk with thousands of tents and fires",
-      "moment": "the eve of war",
-      "people": "ancient Indian soldiers in dhotis and leather armour with bows and spears, seen in a crowd from behind",
-      "setting": "the plain of Kurukshetra before the great war: two vast ancient Indian armies facing each other, war chariots with tall flags, elephants with armour, dust, conch shells, banners",
-      "weather": "dry wind, golden dust hanging in the air",
-      "light": "dusk, red sky",
-      "camera": "aerial wide shot, 24 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "flags, war elephants, smoke rising",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
-     },
+     "search": "File:Mahabharata001.jpg#5",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -3377,18 +3378,11 @@
    "visual": "an ancient archer in black armour smirking, a famous warrior with golden earrings beside him",
    "shots": [
     {
-     "still": {
-      "subject": "an ancient archer in black armour smirking, a famous warrior with golden earrings beside him",
-      "moment": "the boasts",
-      "people": "ancient Indian kings and warriors in their 30s-60s: gold crowns, silk dhotis, angavastrams, armour, tilak on foreheads, beards",
-      "setting": "an ancient Indian war council in a huge open-sided tent of red and gold cloth near Kurukshetra: kings on low carved seats in a half circle, brass lamps, weapons resting on stands",
-      "weather": "still air indoors",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "medium shot, 50 mm lens",
-      "grade": "deep crimson and black with gold highlights, tense and dramatic",
-      "details": "lamp light on armour, bows on stands",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
-     },
+     "search": "File:Kurukshetra AngkorWat0708.jpg#12",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -3445,18 +3439,11 @@
    "visual": "two old palm-leaf pages side by side with small differences glowing",
    "shots": [
     {
-     "still": {
-      "subject": "two old palm-leaf pages side by side with small differences glowing",
-      "moment": "the same scene, two texts",
-      "people": "no people visible",
-      "setting": "an old palm-leaf and paper manuscript library: stacks of Sanskrit manuscripts tied with cloth, brass lamps, a carved wooden reading stand",
-      "weather": "still air indoors",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "top-down shot, 50 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "lamp light, a magnifying glass",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically, readable text"
-     },
+     "search": "File:Bhima and aswathama, razmnama. 1598 mughal.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -3531,18 +3518,11 @@
    "visual": "warriors blowing conch shells and beating war drums in a camp",
    "shots": [
     {
-     "still": {
-      "subject": "warriors blowing conch shells and beating war drums in a camp",
-      "moment": "celebration",
-      "people": "ancient Indian kings and warriors in their 30s-60s: gold crowns, silk dhotis, angavastrams, armour, tilak on foreheads, beards",
-      "setting": "an ancient Indian war council in a huge open-sided tent of red and gold cloth near Kurukshetra: kings on low carved seats in a half circle, brass lamps, weapons resting on stands",
-      "weather": "still air indoors",
-      "light": "golden-hour light, warm rim light, long shadows",
-      "camera": "wide shot, 24 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "conches, kettle-drums, raised arms",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
-     },
+     "search": "File:Shri Krishna Arjun chariot.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -4424,18 +4404,11 @@
    "visual": "@bhima standing on the battlefield, chest out, mace on his shoulder",
    "shots": [
     {
-     "still": {
-      "subject": "@bhima standing on the battlefield, chest out, mace on his shoulder",
-      "moment": "the moment of the boast",
-      "people": "@bhima and princes",
-      "setting": "the plain of Kurukshetra before the great war: two vast ancient Indian armies facing each other, war chariots with tall flags, elephants with armour, dust, conch shells, banners",
-      "weather": "dry wind, golden dust hanging in the air",
-      "light": "sunset, red sky",
-      "camera": "low angle, 35 mm lens",
-      "grade": "deep crimson and black with gold highlights, tense and dramatic",
-      "details": "smoke, other princes behind him",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
-     },
+     "search": "File:Bhima kill kalinga prince on elephant.jpg#8",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -4450,18 +4423,11 @@
    "visual": "a ghostly radiant figure moving ahead of a chariot in battle smoke",
    "shots": [
     {
-     "still": {
-      "subject": "a ghostly radiant figure moving ahead of a chariot in battle smoke",
-      "moment": "the mystery fighter",
-      "people": "a radiant figure, face hidden in light",
-      "setting": "the plain of Kurukshetra before the great war: two vast ancient Indian armies facing each other, war chariots with tall flags, elephants with armour, dust, conch shells, banners",
-      "weather": "dry wind, golden dust hanging in the air",
-      "light": "harsh dramatic side light, high contrast",
-      "camera": "wide shot, 35 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "light trails, smoke, the figure's face hidden",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
-     },
+     "search": "File:Angkor Wat-West-Galerie-Kurukshetra-34-2007-gje.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
