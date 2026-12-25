@@ -1,0 +1,210 @@
+{
+ "board": "matsya6000",
+ "topic": "Matsya 6000: India's crewed dive to 6,000 metres, why Titan broke and the metal nodules below",
+ "at": "20261225-0921",
+ "run": "51753893159",
+ "commit": "ff9e41557789761a6f9761cb18d02b671bd1c0f7",
+ "score": 53.0,
+ "metrics": {
+  "T1": {
+   "pass": false,
+   "failed": [
+    "a_ai_images"
+   ]
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 685
+  },
+  "T3": {
+   "pass": true,
+   "median_shot_s": 3.1,
+   "long_share": 0.066
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 11.7,
+   "first_chapter_s": 50.3
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 7,
+   "planned": 117
+  },
+  "T13": {
+   "pass": true,
+   "real_videos": 15,
+   "target": 10
+  },
+  "T7": {
+   "pass": false,
+   "real_share": 0.008
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 22,
+   "longest_gap_beats": 10
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.031,
+   "back_to_back": 0
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 7,
+   "longest_s": 153
+  },
+  "T11": {
+   "pass": false,
+   "polish": 5.0,
+   "bad_frames": 5
+  },
+  "T12": {
+   "pass": false,
+   "score": 6.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T1",
+   "severity": "critical",
+   "gap": "QA check a_ai_images failed",
+   "evidence": {
+    "pass": false,
+    "made": 22,
+    "planned": 70,
+    "floor": 0.5
+   },
+   "next_step": "fix the cause in the audio/visual code, not the threshold",
+   "where": "ytauto/qa.py + the step it checks"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 31: Overlay contains illegible, overlapping schematic text",
+   "evidence": {
+    "frame": 4,
+    "beat": 31
+   },
+   "next_step": "Simplify blueprint graphic prompt and remove cluttered labels",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 55: Seagulls shot mismatches deep-water pressure narration",
+   "evidence": {
+    "frame": 7,
+    "beat": 55
+   },
+   "next_step": "Replace with submersible pressure hull diagram or ocean depth render",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 62: Egyptian rowboat model unrelated to cabin oxygen system",
+   "evidence": {
+    "frame": 8,
+    "beat": 62
+   },
+   "next_step": "Use life-support system graphic or inner cabin schematic",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 101: Surface fishing boat mismatches deep-sea chemosynthesis topic",
+   "evidence": {
+    "frame": 13,
+    "beat": 101
+   },
+   "next_step": "Replace with hydrothermal vent visual",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 109: Geology hammer mismatches syntactic foam material context",
+   "evidence": {
+    "frame": 14,
+    "beat": 109
+   },
+   "next_step": "Show buoyancy foam block or oceanographic equipment image",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "visual polish 5.0/10 (target 8+)",
+   "evidence": [
+    {
+     "frame": 0,
+     "ok": true,
+     "problem": "None",
+     "fix": "None"
+    },
+    {
+     "frame": 1,
+     "ok": true,
+     "problem": "None",
+     "fix": "None"
+    },
+    {
+     "frame": 2,
+     "ok": true,
+     "problem": "None",
+     "fix": "None"
+    }
+   ],
+   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
+   "where": "ytauto/prompts.py, motion/"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 6.0/10: The red zoom circle points to an empty porthole with no discernible eerie payoff or mystery inside at 160px.; The red circle and pointer line clutter the composition, breaking the focus on a single subject.; Top-left red badge text ('నిజమైన కథ') is illegible at mobile screen size.",
+   "evidence": [
+    "The red zoom circle points to an empty porthole with no discernible eerie payoff or mystery inside at 160px.",
+    "The red circle and pointer line clutter the composition, breaking the focus on a single subject.",
+    "Top-left red badge text ('నిజమైన కథ') is illegible at mobile screen size."
+   ],
+   "next_step": "Remove the red circle and zoom line; instead, enlarge the submersible and place a faint, mysterious creature silhouette or glowing anomaly emerging from the dark abyss directly into the beam lights.",
+   "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T7",
+   "severity": "medium",
+   "gap": "real photos 1% of shots (target 30-55%)",
+   "evidence": {
+    "pass": false,
+    "real_share": 0.008
+   },
+   "next_step": "writer: pick more/fewer archive shots",
+   "where": "CLAUDE.md, research/build_*_board.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 3% of story beats, 0 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.031,
+    "back_to_back": 0
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "fix the cause in the audio/visual code, not the threshold",
+  "Simplify blueprint graphic prompt and remove cluttered labels",
+  "Replace with submersible pressure hull diagram or ocean depth render"
+ ]
+}
