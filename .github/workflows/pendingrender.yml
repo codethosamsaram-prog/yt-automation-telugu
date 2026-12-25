@@ -60,7 +60,8 @@ jobs:
           busy=$(gh run list -w render.yml -L 10 --json status --jq '[.[]|select(.status!="completed")]|length')
           [ "$busy" = "0" ] || { echo "a render is running/queued: check again later"; exit 0; }
           pip install -q -r requirements.txt
-          for h in $(jq -r '"\(.since) \(input_filename)"' data/pending_clips/*.json | sort -n | cut -d' ' -f2); do
+          # 2026-12-25: by date in the name (the soonest video first), not by who waits longest: Barbarika would have used Matsya's pictures
+          for h in $(ls data/pending_clips/*.json | sort); do
             sb=$(jq -r .storyboard "$h"); since=$(jq -r .since "$h")
             # "not_before" (epoch s): e.g. YouTube's upload limit was hit, wait until it has cleared (2026-12-18)
             nb=$(jq -r '.not_before // 0' "$h")

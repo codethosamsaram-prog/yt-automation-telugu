@@ -27,7 +27,7 @@ from . import gpu_pull, settings
 READY_PCT = float(os.getenv("CLIP_READY_PCT", "60"))
 GIVE_UP_H = float(os.getenv("CLIP_GIVE_UP_H", "24"))
 ROOT = settings.ROOT
-GAP_S = 12 * 3600
+GAP_S = 24 * 3600   # was 12 h; 2026-12-25: the free AI pictures last for one video a day (Matsya got 22 of 70)
 HOLD = ROOT / "data" / "pending_clips"
 REPORT = ROOT / "data" / "clip_status.json"
 
@@ -80,8 +80,8 @@ def _hold_file(board_path) -> Path:
 
 
 def line_up(board_path: str, now: float | None = None) -> float | None:
-    """Boards are made 12 h apart (owner 2026-12-25 "one video must be published every day"): still ONE goes public a day, but the
-    made ones get ahead, so a failed video never leaves a day empty. Two a day = 10 uploads (15 in a day worked on 2026-12-24). Returns its start time, or None = nobody waits, render now. Only not_before of real daily slots counts."""
+    """Boards are made a day apart (12 h until the free pictures ran out, 2026-12-25; owner 2026-12-25 "one video must be published every day"): still ONE goes public a day, but the
+    made ones get ahead, so a failed video never leaves a day empty. Returns its start time, or None = nobody waits, render now. Only not_before of real daily slots counts."""
     now = now or time.time()
     slots = [float(json.loads(h.read_text(encoding="utf-8")).get("not_before") or 0)
              for h in (HOLD.glob("*.json") if HOLD.exists() else []) if h != _hold_file(board_path)]
@@ -91,7 +91,7 @@ def line_up(board_path: str, now: float | None = None) -> float | None:
     HOLD.mkdir(parents=True, exist_ok=True)
     _hold_file(board_path).write_text(json.dumps({
         "storyboard": Path(board_path).as_posix(), "since": now, "not_before": at,
-        "why": "made 12 h after the one before (YouTube upload limit); it goes public on the next free day"}) + "\n", encoding="utf-8")
+        "why": "made a day after the one before (free AI pictures, YouTube upload limit); it goes public on the next free day"}) + "\n", encoding="utf-8")
     print(f"{board_path} waits until {time.strftime('%Y-%m-%d %H:%M', time.gmtime(at + 19800))} IST")
     return at
 

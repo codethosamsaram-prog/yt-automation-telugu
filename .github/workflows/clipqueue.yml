@@ -62,7 +62,13 @@ jobs:
           # time (free image quota out) and the Kaggle worker skips a job without one, so a held board waited the
           # full 48 h for clips that were never made (Roopkund). Re-posting retries the images (cached stills).
           [ -n "${{ github.event.inputs.board }}" ] || files="$(jq -r .storyboard data/pending_clips/*.json 2>/dev/null || true) $files"   # soonest video first: the free pictures run out
+          # 2026-12-25: Matsya got only 22 of its 70 pictures, because the first pictures of 8 far-away scripts had used the day's free
+          # quota. New pictures now go to the held videos and the next 2 scripts, and to no script while a held video is short of them.
+          left=2; grep -lq "AI images" data/pending_clips/*.json 2>/dev/null && left=0
           for f in $files; do
             [ -f "$f" ] || continue
+            export CACHED_PICTURES_ONLY=0
+            case "$f" in boards/queue/*) if [ -z "${{ github.event.inputs.board }}" ]; then
+              if [ "$left" -gt 0 ]; then left=$((left-1)); else export CACHED_PICTURES_ONLY=1; fi; fi;; esac
             python -m ytauto.gpu_pull publish "$f" || echo "skipped $f (does not validate yet)"
           done

@@ -120,6 +120,13 @@ def main() -> int:
                 "shorts_at": ["2026-12-25T19:30:00+05:30", "2026-12-26T13:00:00+05:30"]}}
     if ap.to_connect(_c, [], datetime(2026, 12, 25, 16, 0, tzinfo=timezone.utc)) != [("a", "F")] or ap.to_connect(_c, ["a"], datetime(2026, 12, 25, 16, 0, tzinfo=timezone.utc)):
         bad.append("autopublish.to_connect lists the wrong Shorts")
+    import os as _os
+    from ytauto import scenes as _sc    # 2026-12-25: far-away scripts used up the free pictures of the next video
+    _was, _e = _os.environ.get("CACHED_PICTURES_ONLY"), []
+    _os.environ["CACHED_PICTURES_ONLY"] = "1"
+    if _sc._generate("x", [], 1, _e) is not None or _e != ["saved for the next video"]:
+        bad.append("scenes: a far-away script can spend the next video's free pictures")
+    _os.environ.pop("CACHED_PICTURES_ONLY") if _was is None else _os.environ.update(CACHED_PICTURES_ONLY=_was)
     from ytauto import supply as _su   # three videos on the way, whatever the nightly writer does
     _n = datetime(2026, 12, 25, 18, 40, tzinfo=timezone(_td(hours=5, minutes=30)))
     _s = {"a": {"status": "scheduled", "publish_at": "2026-12-26T18:00:00+05:30"}, "b": {"status": "published", "publish_at": "2026-12-25T18:00:00+05:30"},

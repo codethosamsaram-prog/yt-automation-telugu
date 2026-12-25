@@ -28,7 +28,7 @@ def _hold_for_images(storyboard: str, ai: dict, log) -> None:
     import calendar
     import datetime as dt
     now = dt.datetime.utcnow()
-    nxt = now.replace(hour=1, minute=0, second=0, microsecond=0)          # 06:30 IST
+    nxt = now.replace(hour=0, minute=10, second=0, microsecond=0)         # 05:40 IST: before anything else spends the new quota
     if nxt <= now:
         nxt += dt.timedelta(days=1)
     _hold(storyboard, calendar.timegm(nxt.timetuple()),

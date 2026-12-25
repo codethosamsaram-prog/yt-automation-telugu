@@ -30,6 +30,7 @@ import base64
 import hashlib
 import io
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -228,6 +229,9 @@ PROVIDERS = [
 
 
 def _generate(prompt: str, refs: list[Path], seed: int, errors: list[str]) -> tuple[bytes, str] | None:
+    if os.getenv("CACHED_PICTURES_ONLY") == "1":   # clipqueue.yml: a far-away script may not spend the next video's free quota
+        errors.append("saved for the next video")
+        return None
     for name, fn in PROVIDERS:
         group = name.split("-")[0]
         if group in _dead:
