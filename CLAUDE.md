@@ -471,6 +471,8 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   - **0:20-1:30 is where viewers leave** (Konark, measured 2026-12-24: 91% at the start, 53% at 1:07, then almost flat). No
     directions, districts, dynasties, reign years, name meanings or "we have records and reports" there: each line there
     must raise a question or move the story. Tell those facts later, when the viewer wants them (`writer.opening_leaks`).
+    Second look 2026-12-25: 95% at 7 s, 74% at 20 s, 64% at 34 s, 50% at 68 s, so this holds from 0:13, right after the hook. Also no news,
+    no funding figures and no "first let us look at the place": turn a needed fact into a clue ("ఈ ఊరి పేరులోనే ఒక క్లూ ఉంది").
     No news with a date that can pass before the video goes out.
   - **Humble and warm (owner 2026-12-24 "at starting keep the script very interesting and sound humble"):** beat 0 = the strangest TRUE
     moment, told simply; then in beats 1-6 one line that takes the viewer along like a friend, different in every video ("రండి, మీతో కలిసి

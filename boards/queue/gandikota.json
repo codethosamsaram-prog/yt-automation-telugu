@@ -562,7 +562,6 @@
   {
    "claim": "The Ministry of Tourism sanctioned Rs 77.91 crore (SASCI, November 2024) for 'Gandikota - Enriching the Fort and Gorge Experience'; it was ongoing at 49.16% physical progress in March 2026.",
    "beats": [
-    6,
     127
    ],
    "status": "fact",
@@ -779,8 +778,8 @@
    }
   },
   {
-   "narration": "ఇప్పుడు ఈ కోట, లోయ కోసం, సెంటర్ డెబ్బై ఏడు కోట్లు శాంక్షన్ చేసింది.",
-   "narration_roman": "Ippudu ee kota, loya kosam, Center debbai edu kotlu sanction chesindhi.",
+   "narration": "లోయ అంచున నిలబడిన కోట ఇది. మూడు నెలల పాటు... ఒక సైన్యానికే చుక్కలు చూపించింది!",
+   "narration_roman": "Loya anchuna nilabadina kota idhi. Moodu nelala paatu... oka sainyaanike chukkalu choopinchindhi!",
    "chapter": 0,
    "search": "Gandikota fort",
    "visual_type": "ai_image",
@@ -800,7 +799,7 @@
       "avoid": "English text, readable signs, Rajasthani or Mughal palaces, European castles, Thai or Chinese temples, modern vehicles, plastic, cartoon style, gore, blood, dead bodies, a real person's face"
      },
      "motion": "zoom_in",
-     "label": "₹77.91 CRORE",
+     "label": "GANDIKOTA FORT",
      "label_te": "ఫోర్ట్ అండ్ గార్జ్ ప్రాజెక్ట్"
     }
    ]
@@ -839,8 +838,8 @@
    ]
   },
   {
-   "narration": "కడప జిల్లాలో, పెన్నా నది ఒడ్డున ఉంది ఈ కోట. పైకి వెళ్ళే దారి... ఒక్కటే!",
-   "narration_roman": "Kadapa jillaalo, Penna nadhi odduna undhi ee kota. Paiki velle dhaari... okkate!",
+   "narration": "ఈ కోట పైకి వెళ్ళే దారి... ఒక్కటే! మరి శత్రువులు లోపలికి ఎలా వచ్చారు?",
+   "narration_roman": "Ee kota paiki velle dhaari... okkate! Mari shathruvulu lopaliki elaa vachchaaru?",
    "chapter": 0,
    "search": "Gandikota gorge Penna river",
    "visual_type": "ai_image",

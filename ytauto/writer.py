@@ -477,7 +477,7 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     if "telugu" not in board["title"].lower():   # people search "<name> telugu" (2026-12-23)
         board["warnings"].append('title: put the word "Telugu" in its English half, that is how people search')
     board["warnings"] += spoken_problems([b["narration"] for b in board["beats"]])
-    if len(leak := opening_leaks([b["narration"] for b in board["beats"]])) >= 3:
+    if len(leak := opening_leaks([b["narration"] for b in board["beats"]])) >= 2:
         board["warnings"].append(f"beats {leak}: directions, dates, dynasties or talk about sources in the first 90 s, where "
                                  "Konark lost half its viewers; keep the story moving there and tell those later")
     thinned = thin_labels(board["beats"])   # critic T9 (render 2026-12-19: 44% labelled, 3 back-to-back)
@@ -631,14 +631,15 @@ def removed_extra(labelled: list[dict], upto: dict) -> int:
 # Konark, measured 2026-12-24: 91% watching at the start, 53% at 1:07; 0:45-1:20 was the state, the dynasty, the king's years
 # and an inscription
 _LEAK = re.compile(r"జిల్లా|మండలం|కిలోమీటర్|రాజవంశం|వంశంలో|శాసనాల్లో|వందల [^ ]+ (?:నుంచి|వరకు|లో)|పాలించ|పాలిస్తూ|రికార్డులు|రిపోర్టులు|"
-                   r"ఆధారాలతో|ఆధారంతో|ప్రూఫ్|గెజిటీర్|పేరుకు|ఇప్పుడే ఎందుకు|డిసెంబర్|బంగాళాఖాతం")
+                   r"ఆధారాలతో|ఆధారంతో|ప్రూఫ్|గెజిటీర్|పేరుకు|ఇప్పుడే ఎందుకు|డిసెంబర్|బంగాళాఖాతం|"
+                   r"అని అర్థం|శాంక్షన్|దగ్గర్లో ఉంది|దగ్గర్లో,|నుంచి (?:ఉత్తర|దక్షిణ|తూర్పు|పడమ)|ప్రధాని |ఎకరాల ప్రాంగణం")
 
 
 def opening_leaks(lines: list[str]) -> list[int]:
-    """Beats between ~20 s and ~90 s (1.95 words a second) that stop the story for facts a stranger does not need yet."""
+    """Beats between ~13 s (the hook ends) and ~90 s (1.95 words a second) that stop the story for facts a stranger does not need yet."""
     out, words = [], 0
     for i, x in enumerate(lines):
-        if 39 <= words < 175 and _LEAK.search(x):
+        if 26 <= words < 175 and _LEAK.search(x):
             out.append(i)
         words += len(x.split())
     return out
