@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 03:19 (Shorts end on a question: the rest of the queue)
+- Found: 25 Shorts in the 7 queued scripts left open on 25 Dec still ended on a finished line (Shorts bring about 1 subscriber per 1,000 views, full videos seem to bring far more).
+- Changed: one short open question, answered later in the same video, at the end of each of those 25 Shorts (ramappa, padmanabhaswamy, richest, betaal-heads, khasi, salarjung, amaravati-marbles). Both narration lines; clips and prompts unchanged.
+- Will see: the same measure as on 25 Dec 23:30 (taps to the full video, subscribers per 1,000 Shorts views). Small numbers, a hint only.
+- Rejected: opening lines of the next three videos (read them, nothing clearly weak).
+
 ## 2026-12-26 01:18 (the "watch series" button on Shorts)
 - Found: Shorts bring nearly all views (13 public, about 12,000) but about 1 subscriber per 1,000, and links under them cannot be tapped. The robot already makes a
   Shorts-only playlist per story, but YouTube's "watch series" button needs "Add show features" by hand (YouTube Help 16590581), and no mail ever asked for it.
