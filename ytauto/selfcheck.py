@@ -120,6 +120,30 @@ def main() -> int:
                 "shorts_at": ["2026-12-25T19:30:00+05:30", "2026-12-26T13:00:00+05:30"]}}
     if ap.to_connect(_c, [], datetime(2026, 12, 25, 16, 0, tzinfo=timezone.utc)) != [("a", "F")] or ap.to_connect(_c, ["a"], datetime(2026, 12, 25, 16, 0, tzinfo=timezone.utc)):
         bad.append("autopublish.to_connect lists the wrong Shorts")
+    from ytauto import problems as _pb   # owner 2026-12-25: what needs Claude goes to the cloud Claude, not to him
+    import tempfile as _tf
+    from pathlib import Path as _P
+    _keep = _pb.OPEN, _pb.ANSWERS, _pb.DIR
+    with _tf.TemporaryDirectory() as _d:
+        _pb.DIR, _pb.OPEN, _pb.ANSWERS = _P(_d), _P(_d) / "open.json", _P(_d) / "answers.json"
+        _new = [("run:123456789", "<b>promote</b> failed"), ("youtube:expired", "login")]
+        _c, _o = _pb.split(_new, {}, 1000.0)
+        _pb.hand_over(_c, 1000.0)
+        _st = {"alerts": ["run:123456789"]}
+        _r0 = _pb.follow_up(_st, 2000.0)
+        _pb.ANSWERS.write_text('{"run:123456789": {"status": "fixed", "did": "old", "at": 1}}', encoding="utf-8")
+        _r0 = _r0 if _pb.follow_up(_st, 2500.0) == ([], []) else None
+        _pb.ANSWERS.write_text('{"run:123456789": {"status": "fixed", "did": "x", "at": 2600, "rerun": "promote"}}', encoding="utf-8")
+        _r1, _r2 = _pb.follow_up(_st, 3000.0), _pb.follow_up(_st, 3000.0 + _pb.WAIT_S * 2)
+        _back = _pb.split([("run:987654321", "<b>promote</b> failed")], {"run:promote": [1.0, 2.0]}, 3000.0)
+        _pb.hand_over([("pictures:x:1798243800", "held")], 5000.0)
+        _late = _pb.follow_up(_st, 5000.0 + _pb.WAIT_S + 1)[1]
+        if [k for k, _ in _c] != ["run:123456789"] or [k for k, _ in _o] != ["youtube:expired"] or _r0 != ([], []) or _r1 != (["promote.yml"], []) \
+                or _r2 != ([], []) or _back[0] or len(_late) != 1 or _st["alerts"]:
+            bad.append("problems: a problem is lost, repaired twice or never reaches the owner")
+    _pb.OPEN, _pb.ANSWERS, _pb.DIR = _keep
+    if not all((_pb.settings.ROOT / ".github" / "workflows" / f).exists() for f in _pb.RERUN.values()):
+        bad.append("problems.RERUN names a workflow that does not exist")
     from ytauto import watchdog as _wd   # 2026-12-25: a used-up YouTube allowance is mailed only if it lasts past the reset
     _q1 = 'x\t2026-12-25T07:12:20.3Z googleapiclient.errors.HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/x returned "you have exceeded your quota">'
     _t0 = datetime(2026, 12, 25, 7, 11, tzinfo=timezone.utc).timestamp()

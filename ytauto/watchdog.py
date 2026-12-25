@@ -33,7 +33,7 @@ import time
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import runlog, settings
+from . import problems, runlog, settings
 
 ROOT = settings.ROOT
 STATE = ROOT / "data" / "watchdog.json"
@@ -76,6 +76,20 @@ def _errors(run_id: int, n: int = 4) -> list[str]:
                 and "DeprecationWarning" not in msg and msg not in keep:
             keep.append(msg[:220])
     return keep[-n:] or ["(no error line in the log)"]
+
+
+def _details(key: str) -> str:
+    """The error lines of a failed run for the cloud Claude (it can't open the logs). Only error and code lines: never a viewer's words."""
+    m = re.match(r"run:(\d+)$", key)
+    run = m.group(1) if m else next((r["databaseId"] for r in _runs("promote.yml" if key.startswith("run:promote") else "render.yml", 20)
+                                     if r["conclusion"] == "failure"), None) if key.startswith(("run:", "board:")) else None
+    if not run:
+        return ""
+    try:
+        lines = [x.split("Z ", 1)[-1].rstrip() for x in _gh("run", "view", str(run), "--log-failed").splitlines()]
+    except Exception:  # noqa: BLE001
+        return ""
+    return "\n".join([x[:300] for x in lines if re.match(r"\s*File \"|[\w.]*(Error|Exception)\b|##\[error\]|\[hold\]|\[qa\]|Traceback", x)][-40:])
 
 
 def quota_only(log: str) -> bool:
@@ -269,6 +283,17 @@ def check(dry: bool = False) -> dict:
             alerts.append((f"voice:{stem}", f"{html.escape(h['storyboard'])} is still {html.escape(h['why'])}. "
                                                     "It is not published in another voice; the voice service needs a look."))
 
+    # 3c. a video held because the free AI pictures ran out (2026-12-25 Matsya: far-away scripts had used them)
+    for f in glob.glob(str(ROOT / "data" / "pending_clips" / "*.json")):
+        try:
+            h = json.loads(Path(f).read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if "AI images" in h.get("why", ""):
+            alerts.append((f"pictures:{Path(f).stem}:{int(h.get('not_before') or 0)}", f"{html.escape(h['storyboard'])} is held: "
+                           f"{html.escape(h['why'])}. It tries again by itself after the reset. Make that try succeed: find what used the "
+                           "free pictures, or put checked real photos (exact Commons files) in place of plain AI stills."))
+
     # 4. the daily writer (Claude cloud routine) left no board for last night's cycle
     if 9 <= ist.hour < 14:
         cyc = _cycle_date(ist)             # 09:00-14:00 IST: last night's cycle (the date formula rolls over at 14:00)
@@ -323,6 +348,17 @@ def check(dry: bool = False) -> dict:
     st["publish"] = dict(list(st.get("publish", {}).items())[-30:])
     st["reported"] = st["reported"][-300:]
     st["alerts"] = (st["alerts"] + [k for k, _ in new])[-300:]
+    # owner 2026-12-25: what needs Claude goes to the cloud Claude (ytauto/problems.py); he is mailed only what he alone can do
+    rerun, late = problems.follow_up(st, now)
+    claude, new = problems.split(new, st["fixes"], now)
+    if not dry:
+        problems.hand_over(claude, now, _details)
+        for wf in rerun:
+            _gh("workflow", "run", wf)
+    actions += [f"{wf}: started again after the cloud Claude's repair" for wf in rerun]
+    for k, body in claude:
+        print(f"[watchdog] TO CLOUD CLAUDE {k}: {re.sub('<[^>]+>', ' ', body)[:300]}")
+    new += late
     if actions:   # no timestamp in the file: an unchanged state makes no commit
         st["last_actions"] = [f"{datetime.now(settings.TZ):%Y-%m-%d %H:%M} IST {a}" for a in actions]
     for a in actions:
@@ -331,8 +367,8 @@ def check(dry: bool = False) -> dict:
         print(f"[watchdog] ALERT {k}: {re.sub('<[^>]+>', ' ', body)[:300]}")
     if new and not dry and os.getenv("GMAIL_USER") and os.getenv("WATCHDOG_EMAIL", "true") != "false":
         from . import notify
-        notify.send(f"🛠️ YT robot: {len(new)} problem{'s' if len(new) > 1 else ''} it couldn't fix",
-                    "<p>The watchdog fixes what it can by itself (re-renders, restarts). These need a look:</p>"
+        notify.send(f"🛠️ YT robot: {len(new)} problem{'s' if len(new) > 1 else ''} that need{'s' if len(new) == 1 else ''} you",
+                    "<p>The robot and the cloud Claude fix what they can by themselves. These are left:</p>"
                     + "".join(f"<p>{b}</p>" for _, b in new)
                     + (f"<p>Fixed by itself this hour: {html.escape('; '.join(actions))}</p>" if actions else ""))
     if not dry:

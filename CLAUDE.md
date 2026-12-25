@@ -86,6 +86,12 @@ The plan: ONE timely topic (`timely`, written first, released first, published i
 test, a wish for the script writer (`note_writer`), one for the improver (`note_improver`) and its own `next_task`. **It is a plan, not an order:** the rules
 here, the proof rules, the FOCUS, the thumbnail test and every check win over it. The Sunday mail says what it tried.
 
+**PROBLEM FIXER (owner 2026-12-25: "if there is any issue that needs Claude, send that to the cloud Claude so that it can solve"; `ytauto/problems.py`).**
+What the watchdog can't fix goes to `data/problems/open.json`, and that push wakes a cloud Claude. It repairs the cause on a branch
+`improve/<YYYYMMDD>-publish-fix-<word>` (improve.yml checks and merges it) and answers in `data/problems/answers.json`: `fixed`, `wait` (it clears by itself)
+or `owner` (login, money, accounts). It never weakens a check, spends, publishes or touches a video that is already public. The owner is mailed only for
+`owner`, after 12 h without a solution, or when the same problem comes back after two repairs.
+
 **COMMENT REPLIES (owner 2026-12-25 "yes add the comment replier now", without asking each time; `ytauto/replies.py`, hourly in promote.yml).** Viewers on
 OUR videos get one short Telugu reply from the channel, facts only from that video's script. Rude, sensitive or business comments, corrections and "are you
 AI / who are you" are never answered: they go to the owner by mail. Never store a viewer's words or name in this public repo. Off: `AUTO_REPLY=false`.
