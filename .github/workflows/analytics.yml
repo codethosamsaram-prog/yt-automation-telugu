@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
-      - run: pip install -q google-api-python-client google-auth requests numpy
+      - run: pip install -q google-api-python-client google-auth requests numpy pillow   # pillow: learn.py reads thumb_v3
       - name: Thumbnail swap
         if: github.event.inputs.task != 'report' && github.event.inputs.task != 'mail'
         run: python -m ytauto.analytics swap

@@ -40,7 +40,7 @@ STATE = ROOT / "data" / "watchdog.json"
 RETRIES = 2
 # render failures are handled by check 1 (re-render, then one email), not mailed on the first failure
 WATCH = ["clip-queue", "modal-clips", "kaggle-clips", "analytics", "improve", "script-ready", "tts-github",
-         "pending-render", "publish", "learn", "clock", "footage-check", "motion-check"]
+         "pending-render", "publish", "learn", "clock", "footage-check", "motion-check", "promote"]
 
 
 def _gh(*args: str) -> str:
@@ -197,13 +197,22 @@ def check(dry: bool = False) -> dict:
                            f"{last['url'] if last else '-'}<br><code>{'<br>'.join(map(html.escape, errs))}</code>"))
 
     # 2. failed workflow runs (new ones only)
-    for r in _runs(None, 80):
+    recent = _runs(None, 80)
+    promote_ok = max((_ts(r["createdAt"]) for r in recent if r["name"] == "promote" and r["conclusion"] == "success"), default=0)
+    for r in recent:
         if r["conclusion"] != "failure" or r["name"] not in WATCH or now - _ts(r["createdAt"]) > 24 * 3600:
             continue
         if str(r["databaseId"]) in st["reported"]:
             continue
+        if r["name"] == "promote" and _ts(r["createdAt"]) < promote_ok:   # a later run worked: already fixed
+            continue
+        # promote runs every hour: one mail a day, not one per failed run
+        key = f"run:promote:{r['createdAt'][:10]}" if r["name"] == "promote" else f"run:{r['databaseId']}"
+        if key in [k for k, _ in alerts]:
+            st["reported"].append(str(r["databaseId"]))
+            continue
         errs = _errors(r["databaseId"])
-        alerts.append((f"run:{r['databaseId']}",
+        alerts.append((key,
                        f"<b>{html.escape(r['name'])}</b> failed {r['createdAt'][:16].replace('T', ' ')} UTC "
                        f"({r['url']})<br><code>{'<br>'.join(map(html.escape, errs))}</code>"))
         st["reported"].append(str(r["databaseId"]))
