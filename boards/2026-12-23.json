@@ -782,18 +782,11 @@
      "pick": 1
     },
     {
-     "still": {
-      "subject": "a lamp beam sweeping over thousands of black round metal lumps on a pale seabed",
-      "moment": "treasure in the dark",
-      "people": "no people visible",
-      "setting": "the deep Indian Ocean far below any sunlight, pale grey mud plain at the bottom",
-      "weather": "still, freezing water with slow drifting white specks",
-      "light": "only the craft's own white lamps, fading into total black",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
-      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
-      "details": "black potato-sized lumps to the horizon, pale mud",
-      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
-     },
+     "search": "File:Nodules polymétalliques observés lors de la campagne Nodinaut (Ifremer 00424-53575 - 34761).jpg#12",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in",
      "cue": "నిధి"
     }
@@ -943,18 +936,11 @@
    "visual": "a huge dark sperm whale diving straight down past a faint lamp beam in black water",
    "shots": [
     {
-     "still": {
-      "subject": "a huge dark sperm whale diving straight down past a faint lamp beam in black water",
-      "moment": "the hunter of the deep",
-      "people": "no people visible",
-      "setting": "the deep Indian Ocean far below any sunlight, pale grey mud plain at the bottom",
-      "weather": "still, freezing water with slow drifting white specks",
-      "light": "only the craft's own white lamps, fading into total black",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
-      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
-      "details": "wrinkled grey skin, small eye, white scars",
-      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
-     },
+     "search": "File:Anim1753 - Flickr - NOAA Photo Library.jpg#6",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     },
     {
@@ -1404,18 +1390,11 @@
    "visual": "an empty dark ocean with a slow column of silver bubbles rising",
    "shots": [
     {
-     "still": {
-      "subject": "an empty dark ocean with a slow column of silver bubbles rising",
-      "moment": "silence where a craft used to be",
-      "people": "no people visible",
-      "setting": "the deep Indian Ocean far below any sunlight, pale grey mud plain at the bottom",
-      "weather": "still, freezing water with slow drifting white specks",
-      "light": "only the craft's own white lamps, fading into total black",
-      "camera": "medium shot, 35 mm lens, eye level",
-      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
-      "details": "bubbles, black water, drifting specks",
-      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
-     },
+     "search": "File:Coast Guard HC-130 and L’Atalante searching for Titan.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -1519,18 +1498,11 @@
    "visual": "a cut block of thick black carbon fibre showing hundreds of thin glued layers, some coming apart",
    "shots": [
     {
-     "still": {
-      "subject": "a cut block of thick black carbon fibre showing hundreds of thin glued layers, some coming apart",
-      "moment": "layers that can come apart",
-      "people": "no people visible",
-      "setting": "a laboratory table",
-      "weather": "still air",
-      "light": "one raking lamp",
-      "camera": "macro close-up, 100 mm lens",
-      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
-      "details": "fine black layers, a thin gap of light between them",
-      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
-     },
+     "search": "File:Titan carbon fiber hull sits in storage (9057367).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right",
      "label": "CARBON FIBER"
     }
@@ -1618,18 +1590,11 @@
    "visual": "a small private submersible shaped like a long white tube with a grey metal dome and one round window at the front, on a",
    "shots": [
     {
-     "still": {
-      "subject": "a small private submersible shaped like a long white tube with a grey metal dome and one round window at the front, on a simple steel frame",
-      "moment": "the last dive",
-      "people": "no people visible",
-      "setting": "the deep Indian Ocean far below any sunlight, pale grey mud plain at the bottom",
-      "weather": "still, freezing water with slow drifting white specks",
-      "light": "only the craft's own white lamps, fading into total black",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
-      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
-      "details": "sinking away into dark water, one weak lamp, a trail of bubbles",
-      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
-     },
+     "search": "File:Forward dome salvage operation (Videoframe 93431).png",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -1644,11 +1609,12 @@
    "visual": "real archive picture: Titan submersible search pattern",
    "shots": [
     {
-     "search": "Titan submersible search pattern",
+     "search": "File:Search pattern for the submersible Titan (DVIDS 7873645).jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "pick": 1
     },
     {
      "footage": "ship ocean",
@@ -1701,18 +1667,11 @@
    "visual": "a thick investigation file with grainy sonar pictures on a steel desk",
    "shots": [
     {
-     "still": {
-      "subject": "a thick investigation file with grainy sonar pictures on a steel desk",
-      "moment": "the report on the desk",
-      "people": "no people visible",
-      "setting": "a government investigation office",
-      "weather": "still air",
-      "light": "a desk lamp",
-      "camera": "medium shot, 35 mm lens, eye level",
-      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
-      "details": "paper clips, sonar prints, a cold coffee",
-      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
-     },
+     "search": "File:Subject matter experts testify at U S Coast Guard Marine Board of Investigation Titan submersible hearing (8655026).jpg#8",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2109,18 +2068,11 @@
    "visual": "a glowing X-ray film of a thick metal seam held up to a light box",
    "shots": [
     {
-     "still": {
-      "subject": "a glowing X-ray film of a thick metal seam held up to a light box",
-      "moment": "looking for one tiny bubble",
-      "people": "Indian engineers, men and women in their 30s-50s, helmets and blue coats, seen from behind, faces not visible",
-      "setting": "a large Indian heavy-engineering hall, steel frames, yellow cranes, thick cables",
-      "weather": "still air indoors",
-      "light": "hard white work lights and one bright bluish glow",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
-      "grade": "cool steel greys with orange accents",
-      "details": "grey shades, one fine line, gloved fingers",
-      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
-     },
+     "search": "File:Cologne Germany Examination-of-fitting-xray-01.jpg#8",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2672,18 +2624,11 @@
    "reveal": true,
    "shots": [
     {
-     "still": {
-      "subject": "a yellow French-style research submersible sinking into black water, lamps on",
-      "moment": "an Indian goes to five kilometres",
-      "people": "no people visible",
-      "setting": "the deep Indian Ocean far below any sunlight, pale grey mud plain at the bottom",
-      "weather": "still, freezing water with slow drifting white specks",
-      "light": "only the craft's own white lamps, fading into total black",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
-      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
-      "details": "yellow hull, two beams",
-      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
-     },
+     "search": "File:Campagne GHASS2 - Manoeuvre de mise à l'eau et de récupération du Nautile (Ifremer 00740-85213 - 41860).jpg#5",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out",
      "label": "5,002 M"
     }
@@ -2726,18 +2671,11 @@
    "visual": "a steel robot arm picking a small rock from pale seabed mud into a basket",
    "shots": [
     {
-     "still": {
-      "subject": "a steel robot arm picking a small rock from pale seabed mud into a basket",
-      "moment": "samples from the bottom",
-      "people": "no people visible",
-      "setting": "the deep Indian Ocean far below any sunlight, pale grey mud plain at the bottom",
-      "weather": "still, freezing water with slow drifting white specks",
-      "light": "only the craft's own white lamps, fading into total black",
-      "camera": "high three-quarter angle, 28 mm lens",
-      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
-      "details": "steel claw, wire basket, mud puff",
-      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
-     },
+     "search": "File:Bras articulé du Nautile (Ifremer 00551-66328 - 51105).jpg#8",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     },
     {
@@ -2860,18 +2798,11 @@
    "visual": "thousands of black potato-shaped lumps lying on pale seabed mud under a lamp beam",
    "shots": [
     {
-     "still": {
-      "subject": "thousands of black potato-shaped lumps lying on pale seabed mud under a lamp beam",
-      "moment": "a field of black potatoes",
-      "people": "no people visible",
-      "setting": "the deep Indian Ocean far below any sunlight, pale grey mud plain at the bottom",
-      "weather": "still, freezing water with slow drifting white specks",
-      "light": "only the craft's own white lamps, fading into total black",
-      "camera": "low angle, 24 mm lens",
-      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
-      "details": "rough black lumps, pale mud, darkness beyond",
-      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
-     },
+     "search": "File:Nodules polymétalliques observés lors de la campagne Nodinaut (Ifremer 00424-53575 - 34750).jpg#12",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out",
      "label": "NODULES"
     }
@@ -2914,18 +2845,11 @@
      "pick": 1
     },
     {
-     "still": {
-      "subject": "a cut black nodule beside an opened phone battery and a coil of copper on dark cloth",
-      "moment": "metals of modern life",
-      "people": "no people visible",
-      "setting": "a dark display table",
-      "weather": "still air",
-      "light": "one soft spotlight",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
-      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
-      "details": "growth rings, shining copper, battery foil",
-      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
-     },
+     "search": "File:Nodules polymétalliques (Ifremer 00968-108015 - 57008).jpg#18",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in",
      "cue": "ఫోన్"
     }
@@ -3020,18 +2944,11 @@
    "visual": "an open Indian palm holding a rough black round lump the size of a big potato",
    "shots": [
     {
-     "still": {
-      "subject": "an open Indian palm holding a rough black round lump the size of a big potato",
-      "moment": "millions of years in one hand",
-      "people": "only an Indian person's hand visible",
-      "setting": "a wooden museum display table",
-      "weather": "still air",
-      "light": "warm side light",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
-      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
-      "details": "black crust, palm lines",
-      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
-     },
+     "search": "File:Coupe transversale d'un nodule polymétallique (Ifremer 00562-67399).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     },
     {
@@ -3131,18 +3048,11 @@
    "visual": "a lamp beam crossing an endless pale seabed plain dotted with black lumps",
    "shots": [
     {
-     "still": {
-      "subject": "a lamp beam crossing an endless pale seabed plain dotted with black lumps",
-      "moment": "a plain with no end",
-      "people": "no people visible",
-      "setting": "the deep Indian Ocean far below any sunlight, pale grey mud plain at the bottom",
-      "weather": "still, freezing water with slow drifting white specks",
-      "light": "only the craft's own white lamps, fading into total black",
-      "camera": "very wide shot, 24 mm lens",
-      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
-      "details": "black lumps, soft hills of mud",
-      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
-     },
+     "search": "File:2015-04-14 18-20-14 Sonne SO239 157ROV11 Logo original.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -3406,18 +3316,11 @@
    "visual": "a tall rocky chimney on the seabed pouring thick black fluid upward in lamp light",
    "shots": [
     {
-     "still": {
-      "subject": "a tall rocky chimney on the seabed pouring thick black fluid upward in lamp light",
-      "moment": "a chimney of black water",
-      "people": "no people visible",
-      "setting": "the deep Indian Ocean far below any sunlight, pale grey mud plain at the bottom",
-      "weather": "still, freezing water with slow drifting white specks",
-      "light": "only the craft's own white lamps, fading into total black",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
-      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
-      "details": "crusted rock, black billowing fluid, shimmer",
-      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
-     },
+     "search": "File:Blacksmoker in Atlantic Ocean.jpg#22",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left",
      "label": "370°C"
     }
@@ -3453,18 +3356,11 @@
    "visual": "a mat of white threads covering warm black rock beside a vent, shimmering water",
    "shots": [
     {
-     "still": {
-      "subject": "a mat of white threads covering warm black rock beside a vent, shimmering water",
-      "moment": "bacteria making food from poison",
-      "people": "no people visible",
-      "setting": "the deep Indian Ocean far below any sunlight, pale grey mud plain at the bottom",
-      "weather": "still, freezing water with slow drifting white specks",
-      "light": "only the craft's own white lamps, fading into total black",
-      "camera": "macro close-up, 100 mm lens",
-      "grade": "black and deep teal with warm lamp highlights, realistic ocean documentary look",
-      "details": "white filaments, black rock",
-      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
-     },
+     "search": "File:Bacterial mat.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -3651,18 +3547,11 @@
    "visual": "large blocks of dense yellow buoyancy foam being fitted around a grey metal sphere",
    "shots": [
     {
-     "still": {
-      "subject": "large blocks of dense yellow buoyancy foam being fitted around a grey metal sphere",
-      "moment": "waiting for the foam",
-      "people": "Indian engineers, men and women in their 30s-50s, helmets and blue coats, seen from behind, faces not visible",
-      "setting": "a large Indian heavy-engineering hall, steel frames, yellow cranes, thick cables",
-      "weather": "still air indoors",
-      "light": "hard white work lights and one bright bluish glow",
-      "camera": "medium shot, 35 mm lens, eye level",
-      "grade": "cool steel greys with orange accents",
-      "details": "yellow blocks, steel frame, straps",
-      "avoid": "sunlight or blue surface water in the deep, coral reefs, tropical fish, scuba divers in the deep sea, military submarine, text, logos, cartoon look, famous faces, gore"
-     },
+     "search": "File:Syntacticfoam.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ],
