@@ -78,13 +78,6 @@
    "pct": 0,
    "ready": false
   },
-  "boards/queue/voyager1.json": {
-   "board_id": "voyager1",
-   "done": 0,
-   "total": 9,
-   "pct": 0,
-   "ready": false
-  },
   "boards/queue/yaganti.json": {
    "board_id": "yaganti",
    "done": 0,
@@ -105,6 +98,13 @@
    "total": 9,
    "pct": 100,
    "ready": true
+  },
+  "boards/2026-12-25.json": {
+   "board_id": "voyager1",
+   "done": 0,
+   "total": 9,
+   "pct": 0,
+   "ready": false
   }
  }
 }
