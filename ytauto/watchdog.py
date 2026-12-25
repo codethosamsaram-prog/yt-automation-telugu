@@ -78,6 +78,20 @@ def _errors(run_id: int, n: int = 4) -> list[str]:
     return keep[-n:] or ["(no error line in the log)"]
 
 
+def quota_only(log: str) -> bool:
+    """True when every error in a failed run says that YouTube's daily allowance is used up."""
+    errs = [m for m in (line.split("Z ", 1)[-1].strip() for line in log.splitlines()) if re.match(r"[\w.]*(Error|Exception)\b", m)]
+    return bool(errs) and all("youtube" in e and ("quotaExceeded" in e or "exceeded your" in e) for e in errs)
+
+
+def quota_wait(created: float, now: float) -> bool:
+    """The allowance comes back at midnight in California (13:30 IST in winter). Until 3 h after that, a run that failed only for it is
+    no problem for the owner (2026-12-25: he got a mail one minute before the next run worked); after that it is mailed as before."""
+    from zoneinfo import ZoneInfo
+    d = datetime.fromtimestamp(created, ZoneInfo("America/Los_Angeles"))
+    return now < (d.replace(hour=0, minute=0, second=0, microsecond=0) + timedelta(days=1)).timestamp() + 3 * 3600
+
+
 def load() -> dict:
     try:
         return json.loads(STATE.read_text(encoding="utf-8"))
@@ -220,6 +234,13 @@ def check(dry: bool = False) -> dict:
         if key in [k for k, _ in alerts]:
             st["reported"].append(str(r["databaseId"]))
             continue
+        if r["name"] == "promote" and quota_wait(_ts(r["createdAt"]), now):
+            try:
+                if quota_only(_gh("run", "view", str(r["databaseId"]), "--log-failed")):
+                    print(f"[watchdog] promote {r['databaseId']}: YouTube's daily allowance is used up; looking again after the reset")
+                    continue               # not marked as reported: mailed later if no run works after the reset
+            except Exception:  # noqa: BLE001 - no log: report it as before
+                pass
         errs = _errors(r["databaseId"])
         alerts.append((key,
                        f"<b>{html.escape(r['name'])}</b> failed {r['createdAt'][:16].replace('T', ' ')} UTC "

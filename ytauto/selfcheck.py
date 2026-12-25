@@ -120,6 +120,12 @@ def main() -> int:
                 "shorts_at": ["2026-12-25T19:30:00+05:30", "2026-12-26T13:00:00+05:30"]}}
     if ap.to_connect(_c, [], datetime(2026, 12, 25, 16, 0, tzinfo=timezone.utc)) != [("a", "F")] or ap.to_connect(_c, ["a"], datetime(2026, 12, 25, 16, 0, tzinfo=timezone.utc)):
         bad.append("autopublish.to_connect lists the wrong Shorts")
+    from ytauto import watchdog as _wd   # 2026-12-25: a used-up YouTube allowance is mailed only if it lasts past the reset
+    _q1 = 'x\t2026-12-25T07:12:20.3Z googleapiclient.errors.HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/x returned "you have exceeded your quota">'
+    _t0 = datetime(2026, 12, 25, 7, 11, tzinfo=timezone.utc).timestamp()
+    if not _wd.quota_only(_q1) or _wd.quota_only(_q1 + "\nx\t2026-12-25T07:12:21.3Z KeyError: 'a'") or _wd.quota_only("") \
+            or not _wd.quota_wait(_t0, _t0 + 3600) or _wd.quota_wait(_t0, _t0 + 4 * 3600):
+        bad.append("watchdog: hides a real promote failure, or mails a used-up daily allowance")
     import os as _os
     from ytauto import scenes as _sc    # 2026-12-25: far-away scripts used up the free pictures of the next video
     _was, _e = _os.environ.get("CACHED_PICTURES_ONLY"), []
