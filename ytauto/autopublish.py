@@ -467,6 +467,13 @@ def connect_html(vid: str, r: dict, names: dict[str, str]) -> str:
             "<b>Save</b>. If a Short is not public yet and the choice is missing, do it after its time above.</p>")
 
 
+def end_screen_html(vid: str) -> str:
+    """YouTube has no API for end screens, and every new full video needs one (research/search_visibility.md)."""
+    return ("<p><b>Add its subscribe button (1 minute, on a computer):</b> "
+            f'<a href="https://studio.youtube.com/video/{vid}/edit">open the video in Studio</a>, choose <b>End screen</b>, pick '
+            "<b>1 video, 1 subscribe</b>, set it in the last 20 seconds, press <b>Save</b>.</p>")
+
+
 def _names(yt, ids: list[str]) -> dict[str, tuple[str, bool]]:
     return {v["id"]: (v["snippet"]["title"], v["status"]["privacyStatus"] == "public")
             for v in yt.videos().list(part="snippet,status", id=",".join(ids)).execute()["items"]} if ids else {}
@@ -554,7 +561,8 @@ def after(send=None) -> int:
         send(f"✅ Published: {notify.name(r['title'])[:70]}",
              "<p>Your new video is public. It passed every check. Its Shorts go public by themselves at the times below. "
              "Claude connects them in your Chrome in the evening when your laptop is on; a mail comes if any is missing.</p>"
-             + connect_html(vid, r, {k: t for k, (t, _) in _names(yt, r["shorts"]).items()}))
+             + connect_html(vid, r, {k: t for k, (t, _) in _names(yt, r["shorts"]).items()})
+             + end_screen_html(vid))
     return 0
 
 

@@ -4,6 +4,15 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-25 19:20 (the subscribe button at the end of full videos)
+- Found: full videos seem to win far more subscribers per view (Konark 2 from 190; Shorts about 1 per 1,000; tiny numbers, a hint only). The end screen was set by hand
+  for the first 3 public videos, but the "Published" mail never asked for it, so new videos can go without it.
+- Changed (ytauto/autopublish.py): that mail now ends with the Studio link and 4 steps for the end screen. Nothing viewers see changes by itself.
+- Will see: Studio traffic source "end screens" and new subscribers on the next full videos.
+- Rejected: questions for queued Shorts (all already have one, in the board or data/short_questions.json); rewriting queued openings (rewritten today, writer says OK);
+  new titles (would muddy the thumbnail test); general "2026 growth tips" from web search (no tested technique).
+- For the owner: please add the end screen (1 video, 1 subscribe button) in Studio to the Kailasa temple video that went public on 25 Dec, if it has none yet.
+
 ## 2026-12-25 17:20 (Shorts: the last line)
 - Found: every Short stopped its captions 3 s before the end, to make room for the "full video" card. Muted viewers never read the last line (payoff or open question).
   Shorts bring nearly all views but about 1 subscriber per 1,000 (Konark's full video: about 10).
