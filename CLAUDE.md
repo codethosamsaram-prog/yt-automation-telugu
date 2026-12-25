@@ -247,7 +247,7 @@ categories get a lower `queue_order` than the others.
   and Shorts that change subject 51-66% and flat (sundial, sand, magma ocean). Length did not decide it (26 s: 58%, 50 s: 76%).
   Small sample: 8 Shorts. A Short that starts on a map/document shows the next picture first (`shorts._tease`, automatic).
 - **The owner is anonymous:** no name, phone number, private e-mail, face, voice, city or personal account in scripts,
-  descriptions, comments, logs or commit messages. Only the channel name and telugufiles07@gmail.com are public. The channel is called **Research tho Samsaram** (@ResearchThoSamsaram) since 2026-12-25; before: TeluguHiddenKnowledge.
+  descriptions, comments, logs or commit messages. Only the channel name and telugufiles07@gmail.com are public. The channel is called **TeluguDiscoverX** (@TeluguDiscoverX) since 2026-12-25; before: TeluguHiddenKnowledge.
 - Never: view bots, sub-for-sub, comments or links on other channels.
 
 **LOCAL FIRST (measured 2026-12-23, `research/growth_study.md`):** for Telugu channels under 5,000 subscribers, full

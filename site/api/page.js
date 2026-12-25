@@ -3,7 +3,7 @@
 const DATA = "https://raw.githubusercontent.com/codethosamsaram-prog/yt-automation-telugu/main/data/site.json";
 const KEY = "b7c1e64f0a9d4c2e8f35a1d27c90be46";
 const HOST = "https://telugu-hidden-knowledge.vercel.app";
-const NAME = "Research tho Samsaram";
+const NAME = "TeluguDiscoverX";
 const SUB = "https://www.youtube.com/channel/UCXIdEeUI2WZHloizHIJRRIQ?sub_confirmation=1";
 const TAG = "గుడులు, మహాభారతం, అంతరిక్షం... దాగిన నిజాలు తెలుగులో, ఆధారాలతో.";
 

@@ -9,8 +9,9 @@ from __future__ import annotations
 from pathlib import Path
 
 COVER = Path(__file__).resolve().parent.parent / "assets" / "podcast_cover.jpg"
-TITLE = "తెలుగు కథలు పాడ్‌కాస్ట్ | Research tho Samsaram Podcast"
-OLD_TITLES = {"తెలుగు కథలు పాడ్‌కాస్ట్ | Telugu Hidden Knowledge Podcast"}   # channel renamed 2026-12-25: same playlist, never a second one
+TITLE = "తెలుగు కథలు పాడ్‌కాస్ట్ | TeluguDiscoverX Podcast"
+OLD_TITLES = {"తెలుగు కథలు పాడ్‌కాస్ట్ | Telugu Hidden Knowledge Podcast",
+              "తెలుగు కథలు పాడ్‌కాస్ట్ | Research tho Samsaram Podcast"}   # channel renamed 2026-12-25: same playlist, never a second one
 DESC = ("గుడులు, మహాభారతం, చరిత్ర, అంతరిక్షం... దాగిన నిజాలు తెలుగులో, వినడానికి వీలుగా.\n\n"
         "Telugu stories about temples, the Mahabharata, history and space, made for listening. "
         "The narrator is an AI voice; research and scripts are made with the help of AI, with sources in every episode.")
