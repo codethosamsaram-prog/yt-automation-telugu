@@ -1,31 +1,28 @@
-"""Real pictures for boards/2026-12-24.json (Barbarika), 2026-12-25, each one looked at: the Kurukshetra war carved at Angkor Wat,
-the Krishna-Arjuna chariot at Kurukshetra, a Ravi Varma print of Bhima and Hidimbi, two old Mahabharata paintings.
+"""Real paintings and photos of the Barbarika story for boards/2026-12-24.json (2026-12-25), each one looked at.
 Run once: python research/barbarika_photos_20261225.py"""
 import json
 import sys
 from pathlib import Path
 
 P = Path("boards/2026-12-24.json")
-A = "Angkor Wat-West-Galerie-Kurukshetra-{}-2007-gje.jpg"
-SWAP = {   # beat: file. Replaces the beat's only plain AI still.
-    94: "Mahabharata001.jpg#5",                                # the armies march
-    98: "Kurukshetra AngkorWat0708.jpg#12",                    # a Kaurava general in his chariot
-    101: "Bhima and aswathama, razmnama. 1598 mughal.jpg",  # Ashwatthama
-    104: "Shri Krishna Arjun chariot.jpg#14",
-    135: "Bhima kill kalinga prince on elephant.jpg#8",        # Bhima in the war
-    136: A.format("34")}                                       # chariots and fighters
-ADD = {28: "Bhima and Hedemba.jpeg"}                        # Ghatotkacha's father and mother
+SWAP = {   # (beat, shot): file. Replaces a plain AI still.
+    (130, 0): "KRISHNA BREAKS HIS VOW.jpg",
+    (8, 0): "Night View of the Sarovar.jpg#25",                # Kurukshetra today, Brahma Sarovar
+    (14, 0): "2009 Shri Shyam Bhajan Amritvarsha Hyderabad1.JPG#15",
+    (19, 0): "Panda and Kaurava armise face each other.jpg",
+    (46, 0): "A royal couple in a pavilion with attendants.jpg",
+    (104, 0): "Arjuna BattlesWith the Kauravas At Kuruksheta Bhagavad Gita.jpg#45",
+    (110, 0): "The Battle of Kurukshetra.jpg",
+    (131, 0): "DASWANTH Birth of Brhma and madhu-kaitabha kill by vishnu.jpg",
+    (135, 0): "9th day War Kurukshetra.JPG"}
 raw = P.read_text(encoding="utf-8")
 b = json.loads(raw)
-for i, f in {**SWAP, **ADD}.items():
+for (i, k), f in SWAP.items():
     if '"File:' + f.split("#")[0] in raw:
         sys.exit(f"already used: {f}")
-    shots, new = b["beats"][i]["shots"], {"search": "File:" + f, "pick": 1, "sources": ["wikimedia"], "motion": "zoom_in"}
-    if i in ADD:
-        shots.append(new)
-        continue
-    k = [n for n, s in enumerate(shots) if s.get("still") and not s.get("clip")]
-    if len(k) != 1:
-        sys.exit(f"beat {i}: {len(k)} plain stills")
-    shots[k[0]] = {**new, **{x: shots[k[0]][x] for x in ("motion", "label", "label_te", "cue") if x in shots[k[0]]}}
+    s = b["beats"][i]["shots"][k]
+    if s.get("search") or s.get("footage") or s.get("clip") or not s.get("still"):
+        sys.exit(f"beat {i} shot {k}: not a plain still: {list(s)}")
+    b["beats"][i]["shots"][k] = {"search": "File:" + f, "pick": 1, "sources": ["wikimedia"], "motion": "zoom_in",
+                                 **{x: s[x] for x in ("motion", "label", "label_te", "cue") if x in s}}
 P.write_text(json.dumps(b, ensure_ascii=False, indent=1) + ("\n" if raw.endswith("\n") else ""), encoding="utf-8", newline="\n")
