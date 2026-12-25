@@ -4,6 +4,13 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-25 23:30 (Shorts end on a question)
+- Found: most queued Shorts ended on a finished line, so nothing sent the viewer to the full video (Shorts bring about 1 subscriber per 1,000 views): all 4 of Barbarika and Ashwatthama, 3 of Gandikota, and more in later scripts.
+- Changed: one short open question, answered in the full video, added to the last line of those 11 Shorts (both narration lines; clips unchanged). ytauto/writer.py now warns when a Short ends without a question.
+- Will see: Studio "related video" taps and new subscribers per 1,000 views on these Shorts, against Konark's and Chandrayaan's. Small numbers, a hint only.
+- Still open: amaravati-marbles, betaal-heads, khasi, padmanabhaswamy, ramappa, richest and salarjung have the same endings; do them before their turn. Matsya left alone (made within 12 hours).
+- Rejected this time: new titles or tags for queued videos (they already carry the searched words; titles would muddy the thumbnail test).
+
 ## 2026-12-25 22:01 (real pictures in the Ashwatthama video)
 - Found: of the queued scripts in the three focus categories, Ashwatthama was among the thinnest in real pictures (41 of 156 shots, 26%; the rule asks about 40%). Queued
   titles, "Telugu" in titles, Short first lines and the first 2 minutes of the next three videos showed nothing clearly wrong.

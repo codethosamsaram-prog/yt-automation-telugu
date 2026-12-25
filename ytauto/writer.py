@@ -551,6 +551,9 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
                                      "beats earlier or later, on a named person, a question or something happening")
         if len(re.split(r"[.!?]", first)[0].split()) > 8:      # stayed-to-watch, 2026-12-24: SHORT_OPENING below
             board["warnings"].append(f"shorts[{k}] starts slowly: \"{first[:60]}\"; {SHORT_OPENING}")
+        if "?" not in board["beats"][sp["to"]]["narration"]:  # CLAUDE.md: a Short ends on a question the full video answers
+            board["warnings"].append(f"shorts[{k}] ends on a finished line: add a short open question to beat {sp['to']} "
+                                     "that the full video answers")
     if len(board.get("shorts") or []) < 4:
         board["warnings"].append(f"{len(board.get('shorts') or [])} shorts: write 4 (the rest are auto-cut around reveals)")
     return board
