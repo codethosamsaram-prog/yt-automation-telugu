@@ -1,27 +1,41 @@
 {
- "at": "20261224-1900",
- "week_ending": "2026-12-24",
+ "at": "20261225-0449",
+ "week_ending": "2026-12-25",
  "videos": [
   {
    "video": "Vv2Vh7ycSKE",
    "title": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery Telugu",
-   "thumb_ctr": 1.16,
-   "averageViewPercentage": 35.24,
-   "subs_per_1k": 16.13,
-   "likes_per_1k": 48.39,
-   "ret30": 0.72
+   "thumb_ctr": 1.2,
+   "averageViewPercentage": 35.22,
+   "subs_per_1k": 10.53,
+   "likes_per_1k": 15.79,
+   "ret30": 0.64
   }
  ],
  "gaps": [
   {
    "target": "C1",
    "severity": "high",
-   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: thumbnail CTR % 1.16 < 5.0",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: thumbnail CTR % 1.20 < 5.0",
    "evidence": {
     "video": "Vv2Vh7ycSKE",
     "biggest_drops(at_ratio)": [
-     0.02,
-     0.06
+     0.01,
+     0.02
+    ]
+   },
+   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C2",
+   "severity": "high",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: share still watching at 0:30 0.64 < 0.65",
+   "evidence": {
+    "video": "Vv2Vh7ycSKE",
+    "biggest_drops(at_ratio)": [
+     0.01,
+     0.02
     ]
    },
    "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
@@ -30,12 +44,26 @@
   {
    "target": "C3",
    "severity": "high",
-   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: average % viewed 35.24 < 40.0",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: average % viewed 35.22 < 40.0",
    "evidence": {
     "video": "Vv2Vh7ycSKE",
     "biggest_drops(at_ratio)": [
-     0.02,
-     0.06
+     0.01,
+     0.02
+    ]
+   },
+   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C5",
+   "severity": "high",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: likes per 1k views 15.79 < 40.0",
+   "evidence": {
+    "video": "Vv2Vh7ycSKE",
+    "biggest_drops(at_ratio)": [
+     0.01,
+     0.02
     ]
    },
    "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
