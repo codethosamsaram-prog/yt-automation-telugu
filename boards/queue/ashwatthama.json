@@ -1442,18 +1442,11 @@
    "visual": "war elephant painting museum",
    "shots": [
     {
-     "still": {
-      "subject": "@drona as an old warrior turning his head sharply on his chariot as a word reaches him",
-      "moment": "the word reaches the father",
-      "people": "ancient Indian warriors in their 30s-60s: gold crowns or Brahmin top-knots, silk dhotis, angavastrams, armour plates, tilak on foreheads, beards",
-      "setting": "the plain of Kurukshetra during the great war: ancient Indian armies, war chariots with tall flags, armoured elephants, dust, broken arrows on the ground",
-      "weather": "dry wind, golden dust hanging in the air",
-      "light": "hard midday sunlight, crisp shadows",
-      "camera": "medium shot, 50 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "dust between the chariots, a messenger running",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
-     },
+     "search": "File:The Pandava and Kaurava armies face each other.JPG",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in",
      "cue": "ద్రోణుడి"
     }
@@ -1873,18 +1866,11 @@
    "visual": "a giant warrior with a mace standing defiant on his chariot inside a whirlwind of fire",
    "shots": [
     {
-     "still": {
-      "subject": "a giant warrior with a mace standing defiant on his chariot inside a whirlwind of fire",
-      "moment": "Bhima refuses",
-      "people": "a massive ancient Indian warrior with a beard",
-      "setting": "the plain of Kurukshetra during the great war: ancient Indian armies, war chariots with tall flags, armoured elephants, dust, broken arrows on the ground",
-      "weather": "dry wind, golden dust hanging in the air",
-      "light": "orange firelight from burning tents, flickering, smoke",
-      "camera": "low angle, 35 mm lens",
-      "grade": "deep crimson and black with gold highlights, tense and dramatic",
-      "details": "flames wrapping the chariot, horses rearing, everyone else on the ground",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
-     },
+     "search": "File:'Asvatthama Fires the Narayana Weapon (Cosmic Fire) at the Pandavas', Folio from a Razmnama, ca. 1616-17, The Metropolitan Museum of Art 1.jpg#40",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -3287,18 +3273,11 @@
    "visual": "a dark-skinned divine charioteer in yellow silk pointing at the fire as an archer prince jumps down from the chariot wit",
    "shots": [
     {
-     "still": {
-      "subject": "a dark-skinned divine charioteer in yellow silk pointing at the fire as an archer prince jumps down from the chariot with his bow",
-      "moment": "use the weapon now",
-      "people": "ancient Indian princes in armour with bows, seen from behind or far away, no clear faces",
-      "setting": "the bank of the Ganga at dawn: wide grey water, sand, kusha grass, a group of ancient sages sitting on deer skins near the water's edge, a small fire",
-      "weather": "dawn mist over the water",
-      "light": "orange firelight from burning tents, flickering, smoke",
-      "camera": "medium wide shot, 35 mm lens",
-      "grade": "deep crimson and black with gold highlights, tense and dramatic",
-      "details": "dust, the red sky, a Garuda banner",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
-     },
+     "search": "File:Krishna's Karma sermon to Arjun, circa 1800-1810 CE, Kangra School of Art, National Museum, New Delhi.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -4236,18 +4215,11 @@
    "reveal": true,
    "shots": [
     {
-     "still": {
-      "subject": "an hourglass of golden sand standing on an old manuscript, the sand running out",
-      "moment": "not forever",
-      "people": "no people visible",
-      "setting": "an old palm-leaf and paper manuscript library: stacks of Sanskrit manuscripts tied with cloth, brass lamps, a carved wooden reading stand",
-      "weather": "still air indoors",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "close-up, 85 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "lamp light, a palm leaf with one glowing line",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
-     },
+     "search": "File:A Vyasa, or public reader, reciting the Mahabharata.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in",
      "label": "NOT FOREVER",
      "label_te": "ఎప్పటికీ కాదు"
@@ -4264,18 +4236,11 @@
    "visual": "a scholar's finger running down an old printed translation page by lamp light, stopping at a blank margin",
    "shots": [
     {
-     "still": {
-      "subject": "a scholar's finger running down an old printed translation page by lamp light, stopping at a blank margin",
-      "moment": "checking the text",
-      "people": "only an old scholar's hand",
-      "setting": "an old palm-leaf and paper manuscript library: stacks of Sanskrit manuscripts tied with cloth, brass lamps, a carved wooden reading stand",
-      "weather": "still air indoors",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "top-down close-up, 50 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "an old printed English book, a brass lamp, reading glasses",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
-     },
+     "search": "File:Cover page of The Mahabharata translated by K.M. Ganguli (1883).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -4464,18 +4429,11 @@
    "visual": "fresh white flowers on a black stone lingam in an empty shrine at dawn, a bell rope still swinging",
    "shots": [
     {
-     "still": {
-      "subject": "fresh white flowers on a black stone lingam in an empty shrine at dawn, a bell rope still swinging",
-      "moment": "flowers with no visible hand",
-      "people": "no people visible",
-      "setting": "Asirgarh hill fort in Madhya Pradesh: massive ancient stone ramparts on a hilltop, a small old stone Shiva temple inside the walls, a lingam with fresh white flowers",
-      "weather": "clear weather, deep blue sky",
-      "light": "first golden light of sunrise, long shadows",
-      "camera": "close-up, 85 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "dew, a lamp, footprints on the dusty floor that fade out",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
-     },
+     "search": "File:Aseer garh Fort - photo by Ashesh Shah (1).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in",
      "cue": "ప్రూఫ్"
     }
@@ -4491,18 +4449,11 @@
    "visual": "two archers on opposite river banks in silhouette, two weapons of fire in the sky between them",
    "shots": [
     {
-     "still": {
-      "subject": "two archers on opposite river banks in silhouette, two weapons of fire in the sky between them",
-      "moment": "two warriors, one weapon",
-      "people": "two silhouettes",
-      "setting": "the bank of the Ganga at dawn: wide grey water, sand, kusha grass, a group of ancient sages sitting on deer skins near the water's edge, a small fire",
-      "weather": "dawn mist over the water",
-      "light": "orange firelight from burning tents, flickering, smoke",
-      "camera": "extreme wide shot, 20 mm lens",
-      "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "mist, the sages tiny in the middle",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
-     },
+     "search": "File:Arjuna BattlesWith the Kauravas At Kuruksheta Bhagavad Gita.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -4603,18 +4554,11 @@
    "visual": "the ruined hill fort at night under the Milky Way, a single lamp burning at the small temple door",
    "shots": [
     {
-     "still": {
-      "subject": "the ruined hill fort at night under the Milky Way, a single lamp burning at the small temple door",
-      "moment": "the open question",
-      "people": "no people visible",
-      "setting": "Asirgarh hill fort in Madhya Pradesh: massive ancient stone ramparts on a hilltop, a small old stone Shiva temple inside the walls, a lingam with fresh white flowers",
-      "weather": "clear night, stars",
-      "light": "starlight and warm lamp glow",
-      "camera": "static wide shot, 20 mm lens",
-      "grade": "deep blue night with warm lights",
-      "details": "stars, the dark walls, the lamp glow",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
-     },
+     "search": "File:AsirgarhFort.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     },
     {
