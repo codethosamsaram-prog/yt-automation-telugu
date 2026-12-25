@@ -1,9 +1,22 @@
 {
- "updated": "",
- "note_writer": "",
- "note_improver": "",
- "next_task": "First run: choose the one topic test most likely to bring subscribers, and write down what you expect.",
+ "note_writer": "Wish for the running topic test: the next full scripts should have a direct Telugu link the viewer feels at once: a place in Andhra or Telangana, a Telugu voice or object, or a festival at home. Say that link in the first 13 seconds as part of the strange true moment, not as a dry fact about district or dynasty, and put it in the title when it is the real subject. The usual next local topic (the Chaya Someswara temple shadow at Panagal) fits this well. Tell it as a story with people in it, not only as an explanation. All proof and focus rules stay as they are.",
+ "note_improver": "What matters most for subscribers now is that people stay in the full videos. Shorts bring nearly all the views but about 1 new subscriber per 1,000 views; the Konark full video brought 2 from 190 views (tiny numbers). It keeps 64% of viewers at 30 seconds and 35% on average, Roopkund only 23%. So between gaps of the same weight, take the one about people leaving in the first 70 seconds of a full video. While the thumbnail test runs and the next 6 videos are out, fix only real mistakes and change nothing else viewers can see.",
+ "next_task": "1) Check whether the Voyager script was released after the Barbarika one. If yes, or on 27 December at the latest, decide the timely topic for Sankranti, observed on 15 January 2027: slug bhishma-uttarayana, why Bhishma lay on arrows and waited for the sun to turn north, and why Sankranti now comes weeks after the real solstice of 21-22 December. It was held back today only because it would stand right behind Barbarika, also Mahabharata. Before naming it, open the Anushasana Parva passage with the 58 nights yourself (some books say 51) and one strong astronomy source for the drift of the date. Aim to have it public between 3 and 10 January. 2) Look at the first numbers of Kailasa and Matsya 6000; do not judge the topic test before 3 videos with a Telugu link are 48 hours public. 3) See if ISRO has named a real launch day for the first uncrewed Gaganyaan flight; without a date do nothing. 4) The Tirumala wall inscriptions are a strong idea, but the copying was stopped in a dispute: leave it until that is settled.",
  "timely": [],
- "front": [],
- "tests": []
+ "front": [
+  "voyager1"
+ ],
+ "tests": [
+  {
+   "id": "telugu-link-topics",
+   "started": "2026-12-25",
+   "kind": "topic",
+   "what": "Full videos with a direct Telugu link (a place in Andhra or Telangana, a Telugu voice, a festival at home) against full videos about places and events far away. First one: Voyager 1, which carries a greeting in Telugu into space.",
+   "expect": "Over 3 such videos, at least 10 new subscribers per 1,000 views and more than 220 views each in 48 hours. So far Konark had 220 views in 48 hours and 2 new subscribers, Roopkund 142 views and none. If the 3 videos stay under 5 per 1,000 and under 180 views, the idea is wrong.",
+   "status": "running",
+   "result": "",
+   "ended": ""
+  }
+ ],
+ "updated": "2026-12-25T11:24+05:30"
 }
