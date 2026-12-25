@@ -503,6 +503,14 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
                                          "reveal, chapter opening or question: add a re-hook")
             since, start = 0, i
         since += len(b["narration"].split())
+    # critic T10: every chapter under 3 min. ~1.95 words/s incl. cards, so keep a chapter under ~330 words
+    words: dict[int, int] = {}
+    for b in board["beats"]:
+        words[b.get("chapter", 0)] = words.get(b.get("chapter", 0), 0) + len(b["narration"].split())
+    for ch, n in sorted(words.items()):
+        if n > 330:
+            board["warnings"].append(f"chapter {ch}: {n} words (~{n / 1.95 / 60:.1f} min); critic T10 wants every "
+                                     "chapter under 3 min: split it with another chapter (max 7)")
     for i, b in enumerate(board["beats"]):   # cue words must be in the line, else the cut falls back to the split
         toks = [t.strip(" .,!?…'\"‘’“”") for t in b["narration"].split()]
         for sh in b["shots"][1:]:
