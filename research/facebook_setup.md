@@ -3,7 +3,7 @@
 The robot is ready (`ytauto/facebook.py`). It posts nothing until the two keys are saved.
 
 **1. The Page** (facebook.com > Pages > Create new Page; your personal profile is needed, but visitors do not see it)
-- Name: `TeluguHiddenKnowledge`   Category: `Video creator`
+- Name: `Research tho Samsaram`   Category: `Video creator`
 - Bio: `గుడులు, మహాభారతం, చరిత్ర, అంతరిక్షం... దాగిన నిజాలు తెలుగులో.`
 - Website: `https://telugu-hidden-knowledge.vercel.app`   E-mail: `telugufiles07@gmail.com`
 - Picture: `motion/public/brand/emblem.jpg`

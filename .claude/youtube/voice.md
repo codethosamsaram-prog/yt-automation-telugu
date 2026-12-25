@@ -1,4 +1,4 @@
-# voice.md — Telugu Hidden Knowledge
+# voice.md — Research tho Samsaram
 
 Read by every skill in `.claude/skills/yt-*` (youtube-agent-skill, MIT). The routine copies this file to
 `~/.claude/youtube/voice.md` at setup. Do NOT ask for three videos: this file is the voice profile.

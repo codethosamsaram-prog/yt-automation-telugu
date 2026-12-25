@@ -33,7 +33,7 @@ PER_DAY, GAP_H, HOURS = 4, 3, range(8, 22)
 def text(title: str, full_url: str) -> str:
     te = title.replace("#Shorts", "").split("|")[0].strip()
     en = title.replace("#Shorts", "").split("|")[1].strip() if "|" in title else ""
-    return f"{te}\n{en}\n\nపూర్తి కథ YouTube లో, ఛానెల్: TeluguHiddenKnowledge\n{full_url}\n\n#Telugu #TeluguStories #TeluguFacts".replace("\n\n\n", "\n\n")
+    return f"{te}\n{en}\n\nపూర్తి కథ YouTube లో, ఛానెల్: Research tho Samsaram\n{full_url}\n\n#Telugu #TeluguStories #TeluguFacts".replace("\n\n\n", "\n\n")
 
 
 def pick(files: list[dict], public: set[str], state: dict, now: datetime) -> dict | None:

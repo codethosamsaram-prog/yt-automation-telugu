@@ -9,7 +9,8 @@ from __future__ import annotations
 from pathlib import Path
 
 COVER = Path(__file__).resolve().parent.parent / "assets" / "podcast_cover.jpg"
-TITLE = "తెలుగు కథలు పాడ్‌కాస్ట్ | Telugu Hidden Knowledge Podcast"
+TITLE = "తెలుగు కథలు పాడ్‌కాస్ట్ | Research tho Samsaram Podcast"
+OLD_TITLES = {"తెలుగు కథలు పాడ్‌కాస్ట్ | Telugu Hidden Knowledge Podcast"}   # channel renamed 2026-12-25: same playlist, never a second one
 DESC = ("గుడులు, మహాభారతం, చరిత్ర, అంతరిక్షం... దాగిన నిజాలు తెలుగులో, వినడానికి వీలుగా.\n\n"
         "Telugu stories about temples, the Mahabharata, history and space, made for listening. "
         "The narrator is an AI voice; research and scripts are made with the help of AI, with sources in every episode.")
@@ -20,7 +21,7 @@ def _playlist(yt) -> dict | None:
     while True:
         r = yt.playlists().list(part="snippet,status", mine=True, maxResults=50, pageToken=token).execute()
         for p in r.get("items", []):
-            if p["snippet"]["title"] == TITLE:
+            if p["snippet"]["title"] == TITLE or p["snippet"]["title"] in OLD_TITLES:
                 return p
         token = r.get("nextPageToken")
         if not token:
@@ -58,9 +59,17 @@ def sync(yt, videos: list[dict]) -> str:
         yt.playlistItems().insert(part="snippet", body={"snippet": {
             "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": v["id"]}}}).execute()
         print(f"[podcast] episode added: {v['id']}")
-    if p["status"].get("podcastStatus") != "enabled":
+    if p["status"].get("podcastStatus") != "enabled" or p["snippet"]["title"] != TITLE:
         from googleapiclient.http import MediaFileUpload
-        if not yt.playlistImages().list(part="snippet", parent=pid).execute().get("items"):
+        have = yt.playlistImages().list(part="snippet", parent=pid).execute().get("items")
+        if have and p["snippet"]["title"] in OLD_TITLES:   # renamed channel: the cover with the new name
+            try:
+                yt.playlistImages().update(part="snippet", body={"id": have[0]["id"], "snippet": {"playlistId": pid, "type": "hero"}},
+                                           media_body=MediaFileUpload(str(COVER), mimetype="image/jpeg")).execute()
+                print("[podcast] new cover set")
+            except Exception as exc:  # noqa: BLE001  (the title is still renamed)
+                print(f"[podcast] cover not changed: {str(exc)[:200]}")
+        if not have:
             yt.playlistImages().insert(part="snippet", body={"snippet": {
                 "playlistId": pid, "type": "hero"}},   # width and height are refused
                 media_body=MediaFileUpload(str(COVER), mimetype="image/jpeg")).execute()
