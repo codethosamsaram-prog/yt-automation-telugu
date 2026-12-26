@@ -30,7 +30,8 @@ def description(board: dict[str, Any], credits: list[dict]) -> str:
     # answer (owner 2026-12-19 "new techniques"; the facts follow in the next paragraphs)
     hook = (board.get("title") or "").split("|")[0].strip()
     if hook and hook[-1] in "?!" and not parts[0].startswith(hook):
-        parts.insert(0, f"{hook} అసలు నిజం ఏమిటో ఈ వీడియోలో చూడండి.")
+        en = board["title"].partition("|")[2].strip()
+        parts.insert(0, f"{hook} అసలు నిజం ఏమిటో ఈ వీడియోలో చూడండి." + (f"\n{en}: the real story is in this video." if en else ""))
     ch = chapters(board)
     if ch:
         parts.append("⏱️ Chapters\n" + "\n".join(f"{t} {name}" for t, name in ch))

@@ -25,12 +25,14 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: pip install -q google-api-python-client google-auth requests numpy pillow   # pillow: learn.py reads thumb_v3
       - name: Links between videos + numbers
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }   # the English line under our comments
         run: python -m ytauto.promote daily
       - name: A video for today, always (the next finished one moves up if today is empty)
         if: ${{ !cancelled() }}
         run: python -m ytauto.autopublish fill
       - name: Newly public videos (question comment, mail with the links to connect the Shorts)
         if: ${{ !cancelled() }}
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }   # the English line under our comments
         run: python -m ytauto.autopublish after
       - name: The 6-hour mail about likes and subscribers (03, 09, 15, 21 IST)
         if: ${{ !cancelled() }}

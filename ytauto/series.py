@@ -74,7 +74,7 @@ def sync(yt, vids: list[dict], dry: bool = False) -> int:
         if not p:
             p = yt.playlists().insert(part="snippet,status", body={
                 "snippet": {"title": name(full), "defaultLanguage": "te",
-                            "description": f"ఈ కథలోని Shorts అన్నీ వరుసగా.\nపూర్తి వీడియో: {mark}"},
+                            "description": f"ఈ కథలోని Shorts అన్నీ వరుసగా.\nAll the Shorts of this story, in order.\nపూర్తి వీడియో | Full video: {mark}"},
                 "status": {"privacyStatus": "public"}}).execute()
             n += 1
             print(f"[series] made: {name(full)}")

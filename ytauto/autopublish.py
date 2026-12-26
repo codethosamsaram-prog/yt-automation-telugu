@@ -558,10 +558,11 @@ def after(send=None) -> int:
             continue
         if r["comment"] and not r.get("commented"):
             try:
+                from . import promote
                 have = yt.commentThreads().list(part="snippet", videoId=vid, maxResults=50).execute()["items"]
                 if not any(c["snippet"]["topLevelComment"]["snippet"].get("authorChannelId", {}).get("value") == me for c in have):
                     yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid, "topLevelComment": {
-                        "snippet": {"textOriginal": r["comment"]}}}}).execute()
+                        "snippet": {"textOriginal": promote.both(r["comment"])}}}}).execute()
                 r["commented"] = True
             except Exception as exc:  # noqa: BLE001 - the comment is a bonus
                 print(f"[publish] comment not posted: {str(exc)[:160]}")

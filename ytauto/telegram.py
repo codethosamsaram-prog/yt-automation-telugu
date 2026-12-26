@@ -30,9 +30,9 @@ CHANNEL = "https://www.youtube.com/@TeluguDiscoverX"
 def text(title: str, vid: str, short: bool) -> str:
     te, _, en = title.replace("#Shorts", "").partition("|")
     url = f"https://youtube.com/shorts/{vid}" if short else f"https://youtu.be/{vid}"
-    head = "⚡ చిన్న కథ" if short else "🎬 పూర్తి వీడియో"
+    head = "⚡ చిన్న కథ | Short" if short else "🎬 పూర్తి వీడియో | Full video"
     lines = [f"{head}\n<b>{html.escape(te.strip())}</b>"] + ([html.escape(en.strip())] if en.strip() else [])
-    return "\n".join(lines) + f'\n\n▶️ {url}\n\n<a href="{CHANNEL}">TeluguDiscoverX ని సబ్‌స్క్రైబ్ చేసుకోండి</a>'
+    return "\n".join(lines) + f'\n\n▶️ {url}\n\n<a href="{CHANNEL}">TeluguDiscoverX ని సబ్‌స్క్రైబ్ చేసుకోండి | Subscribe</a>'
 
 
 def pick(promo: dict, state: dict, now: datetime) -> tuple[dict, bool] | None:

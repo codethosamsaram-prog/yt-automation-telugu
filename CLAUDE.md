@@ -101,6 +101,10 @@ or `owner` (login, money, accounts). It never weakens a check, spends, publishes
 OUR videos get one short Telugu reply from the channel, facts only from that video's script. Rude, sensitive or business comments, corrections and "are you
 AI / who are you" are never answered: they go to the owner by mail. Never store a viewer's words or name in this public repo. Off: `AUTO_REPLY=false`.
 
+**TELUGU + ENGLISH (owner 2026-12-26: "keep the text in both english and telugu in description, comments and different places").** Descriptions, the
+channel's comments (`promote.both`), replies, playlists, Facebook and Telegram texts carry the Telugu line first, then the same in simple English. Boards
+stay as they are: `comment` is written in Telugu, the English line is added by the code. Still no separate English YouTube title; mails stay English only.
+
 **LESSONS (owner 2026-12-24: "analyse what is going wrong and what good and learn from mistakes"; `ytauto/learn.py`).** Every video's numbers
 are written down at 24 h, 48 h and 7 days; at 11:30 IST `research/LESSONS.md` is rebuilt. **Read it before writing or choosing a script:**
 follow the **Sure** lines, use **Hint** lines only to choose between two equal ideas, repeat what works in about 4 videos of 5 and try

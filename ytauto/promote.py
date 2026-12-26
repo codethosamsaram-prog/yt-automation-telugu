@@ -143,11 +143,21 @@ def full_video(short: dict, vids: list[dict]) -> dict | None:
     return next((v for i in ids for v in vids if v["id"] == i and v["public"] and not v["short"]), None)
 
 
+def both(q: str) -> str:
+    """A Telugu question with its English line under it (owner 2026-12-26: "text in both english and telugu"). No translation = Telugu alone."""
+    if not q:
+        return ""
+    en = in_english([q])[0].strip()
+    bad = not en or len(en) > 400 or re.search(r"[\u0c00-\u0c7f]|https?:", en) or en.startswith("A comment in Telugu")
+    return q if bad else f"{q}\n{en}"
+
+
 def short_comment(q: str, full: dict | None) -> str:
     """The question, then the full video (owner 2026-12-24). YouTube makes links under Shorts untappable, so the comment
     also gives the video's name and the way that does work: a tap on the channel name."""
     link = (f"▶ పూర్తి వీడియో తప్పకుండా చూడండి: {full['title'].split('|')[0].strip()}\n"
-            f"ఛానెల్ పేరు నొక్కితే Videos లో కనిపిస్తుంది 👆\nhttps://youtu.be/{full['id']}") if full else ""
+            f"ఛానెల్ పేరు నొక్కితే Videos లో కనిపిస్తుంది 👆\n"
+            f"Full video: {full['title'].split('|')[-1].strip()} (tap the channel name, then Videos)\nhttps://youtu.be/{full['id']}") if full else ""
     return "\n\n".join(x for x in (q, link) if x)
 
 
@@ -185,13 +195,13 @@ def ask_under_shorts(yt, vids: list[dict], dry: bool = False) -> list[str]:
             has_link = bool(full) and any(full["id"] in c["snippet"].get("textOriginal", "") for c in mine)
             # only OUR question is ever edited, never something the owner typed as the channel
             words = lambda c: c["snippet"].get("textOriginal", "").strip()  # noqa: E731
-            ours = next((c for c in mine if words(c) and (words(c) == q or words(c).endswith("👇"))), None)   # 👇 = our own style
+            ours = next((c for c in mine if words(c) and (words(c) == q or words(c).endswith("👇") or (q and words(c).startswith(q + "\n")))), None)   # 👇 = our own style
             if ours and full and not has_link:
                 yt.comments().update(part="snippet", body={"id": ours["id"], "snippet": {"textOriginal": short_comment(words(ours), full)}}).execute()
                 n += 1
             elif not mine or (full and not has_link):
                 yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": v["id"], "topLevelComment": {
-                    "snippet": {"textOriginal": text if not mine else short_comment("", full)}}}}).execute()
+                    "snippet": {"textOriginal": short_comment(both(q), full) if not mine else short_comment("", full)}}}}).execute()
                 n += 1
             if full:
                 linked.append(v["id"])
