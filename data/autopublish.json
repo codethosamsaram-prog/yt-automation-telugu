@@ -95,5 +95,51 @@
    "2026-12-26T16:00:00+05:30"
   ],
   "commented": true
+ },
+ "rtktZwGPyRw": {
+  "title": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samudrayaan Telugu",
+  "topic": "Matsya 6000: India's crewed dive to 6,000 metres, why Titan broke and the metal nodules below",
+  "board": "boards/2026-12-23.json",
+  "run": "51869598419",
+  "number": "53",
+  "shorts": [
+   "Cd8cZs-aAzg",
+   "WStccrnxoGk",
+   "lrgwmzlLhqA",
+   "btgLd7GaRe0"
+  ],
+  "comment": "మీకు ఛాన్స్ వస్తే, మత్స్యలో ఆరు కిలోమీటర్ల లోతుకి వెళ్తారా? కామెంట్‌లో చెప్పండి.",
+  "score": 73.0,
+  "wrong_pictures": [
+   {
+    "file": "final_video.mp4",
+    "sec": 87.2,
+    "line": "story scene, narration \"Vaati oopirithiththulu baruvuki muduchukuntaayi, malli theruchukuntaayi. Manishiki aa varam ledhu.\" (stock film)",
+    "kind": "unrelated",
+    "why": "An empty indoor building hallway/garage is shown, which has nothing to do with deep ocean pressure or marine life."
+   },
+   {
+    "file": "final_video.mp4",
+    "sec": 89.3,
+    "line": "story scene, narration \"Vaati oopirithiththulu baruvuki muduchukuntaayi, malli theruchukuntaayi. Manishiki aa varam ledhu.\"",
+    "kind": "unrelated",
+    "why": "An empty indoor building hallway/garage is shown, which has nothing to do with deep ocean pressure or marine life."
+   },
+   {
+    "file": "final_video.mp4",
+    "sec": 90.2,
+    "line": "story scene, narration \"Vaati oopirithiththulu baruvuki muduchukuntaayi, malli theruchukuntaayi. Manishiki aa varam ledhu.\" (stock film)",
+    "kind": "unrelated",
+    "why": "An empty indoor building hallway/garage is shown, which has nothing to do with deep ocean pressure or human biology."
+   }
+  ],
+  "checked": "2026-12-26T07:07+05:30",
+  "status": "failed",
+  "problems": [
+   "wrong picture in final_video.mp4 at 87.2 s (unrelated): An empty indoor building hallway/garage is shown, which has nothing to do with deep ocean pressure or marine life.",
+   "wrong picture in final_video.mp4 at 89.3 s (unrelated): An empty indoor building hallway/garage is shown, which has nothing to do with deep ocean pressure or marine life.",
+   "wrong picture in final_video.mp4 at 90.2 s (unrelated): An empty indoor building hallway/garage is shown, which has nothing to do with deep ocean pressure or human biology."
+  ],
+  "looks": 1
  }
 }
