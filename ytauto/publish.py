@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
+import json
 from typing import Any
+
+from . import settings
 
 
 def _ts(sec: float) -> str:
@@ -24,6 +27,14 @@ def chapters(board: dict[str, Any]) -> list[tuple[str, str]]:
     return [(_ts(s), t) for s, t in out] if len(out) >= 3 else []
 
 
+def search_words(board: dict[str, Any]) -> str:
+    """The words Telugu people type for this story (`search_te`; data/search_te.json for boards written before it)."""
+    if board.get("search_te"):
+        return board["search_te"].strip()
+    f = settings.ROOT / "data" / "search_te.json"
+    return json.loads(f.read_text(encoding="utf-8")).get(board.get("topic"), "") if f.exists() else ""
+
+
 def description(board: dict[str, Any], credits: list[dict]) -> str:
     parts = list(board["description"])
     # the ~120 characters YouTube shows in search and under the video: the title's question + an open loop, not the
@@ -32,6 +43,8 @@ def description(board: dict[str, Any], credits: list[dict]) -> str:
     if hook and hook[-1] in "?!" and not parts[0].startswith(hook):
         en = board["title"].partition("|")[2].strip()
         parts.insert(0, f"{hook} అసలు నిజం ఏమిటో ఈ వీడియోలో చూడండి." + (f"\n{en}: the real story is in this video." if en else ""))
+    if words := search_words(board):   # the searched Telugu words near the top: the Telugu title often lacks the name
+        parts.insert(1, words)
     ch = chapters(board)
     if ch:
         parts.append("⏱️ Chapters\n" + "\n".join(f"{t} {name}" for t, name in ch))
