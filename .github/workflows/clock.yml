@@ -15,7 +15,7 @@ jobs:
       - name: Start the job
         run: |
           case "$GITHUB_REF_NAME" in
-            clock/learn*) gh workflow run learn.yml --ref main ;;
+            clock/learn*) gh workflow run learn.yml --ref main; gh workflow run picks.yml --ref main ;;   # + the owner's topic mail
             clock/check*) gh workflow run pendingrender.yml --ref main; gh workflow run promote.yml --ref main
                           n=$(gh run list -w watchdog.yml -L 10 --json status --jq '[.[]|select(.status!="completed")]|length')
                           [ "$n" != "0" ] || gh workflow run watchdog.yml --ref main ;;   # its hourly chain had died

@@ -20,7 +20,7 @@ files in `boards/` and do exactly ONE of these phases:
 
 **DAILY AUTOMATIC (owner 2026-12-18, replaces "the owner picks every day").** The owner said "automatic": one video a
 day with no topic email and no pick. Each evening cycle (`<date>` as above), if `boards/<date>.json` doesn't exist yet:
-1. **His own pick first:** the newest `boards/<d>.choice.json` from the last 3 days that has no `boards/<d>.json` and was
+1. **His own pick first** (since 2026-12-26 the QUEUE WRITER writes it, see THE OWNER PICKS; it is released first by itself). Only for old files: the newest `boards/<d>.choice.json` from the last 3 days that has no `boards/<d>.json` and was
    never written (e.g. Roopkund, 2026-12-17): `git mv` it to `boards/<date>.choice.json` and do Phase B with it.
 2. **Otherwise release a ready script:** CLIPS FIRST (owner 2026-12-18 "I prefer AI videos"): read
    `data/clip_status.json` (updated every 30 min) and choose only among queued boards with `"ready": true` (90%+ of their
@@ -283,6 +283,15 @@ top-level `"category"`: one of the ids below. Phase A's 5 topic ideas must span 
 | `space` | Space & ISRO stories (owner 2026-12-22 "why are you doing only temple videos", yes to space + news) | Chandrayaan-3, the Wow! signal, Aditya-L1, Gaganyaan | ISRO/NASA/journal sources; an Indian hook in beats 0-3; no AI likeness of real scientists or astronauts |
 | `whatif` | "What if ...?" (owner 2026-12-26: topics "that attract people very very much", instead of hot news) | all humans vanish, 11 days without sleep, the Moon disappears; list "WHAT IF AND BIG CURIOSITY" in `research/TOPIC_IDEAS.md` (it names three topics the owner does NOT want) | see WHAT IF RULES below the table |
 | `news` | The deep story behind a recent news event | Matsya 6000's 503 m trial (Dec 2026) and the 6,000 m dive | a news clipping in beats 1-3; date every status line, facts age; no ongoing court cases, no politics |
+
+**THE OWNER PICKS (owner 2026-12-26: "from tomorrow send me a mail for selecting topics, I will pick one or enter a small title, you work on that").** `ytauto/picks.py`
+mails him 8 topics every day at 11:30 IST; his tap or his own title is `data/picks/<day>.choice.json`. **The queue writer's FIRST job in every run, before repairs, remakes and
+any new script, also when the queue is full:** `python -m ytauto.picks open`. If a choice waits, write the oldest one as `boards/queue/<slug>.json` with `"pick_of": "<day>"`,
+`"clip_board": "<slug>"`, `"queue_order": 1` and the category that fits (`whatif` for a what-if). It is released before all others. His title is the subject and the promise: keep
+its question, make the final title stronger if you can. His title and notes are his wish, and all other rules stay: proof, no Nizam, his name nowhere, no real danger to copy. If
+strong sources can't carry it, write the nearest story they can carry and say so in the commit message; if there is none, add `"cannot": "<why, simple English>"` to the choice file.
+No choice waiting = work as usual; never wait for him, never ask. The old choice files in `boards/` are history. **Who fills the pool:** when `picks open` says LOW, the growth
+worker's next run adds 8 topics to `data/picks/pool.json` as its one improvement (WHAT IF RULES below; `found` = what YouTube really showed, never guessed; English in `title_en` and `why`).
 
 **WHAT IF RULES (owner 2026-12-26).** The next new script is a `whatif`, before the local list, and this FIRST one is written even when the
 queue is full, with the lowest free `queue_order`; after that about every third new script, only when there is room, never two in a row. The PROOF RULES stay: the question is imagined, the answer is not.

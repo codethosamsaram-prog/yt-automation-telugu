@@ -1,0 +1,257 @@
+{
+ "about": "Topics for the owner's daily mail (ytauto/picks.py). English and Telugu title, why people click, and what a YouTube search showed on `checked`. Leads only: nothing is proved.",
+ "topics": [
+  {
+   "id": "no-sleep-11-days",
+   "title_en": "What if you didn't sleep for 11 days?",
+   "title_te": "11 రోజులు నిద్రపోకపోతే ఏమవుతుంది?!",
+   "why": "A student really did it in 1964. Everyone knows how one sleepless night feels.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "heart-stopped-ice",
+   "title_en": "What if your heart stopped under the ice for over an hour? Could you come back?",
+   "title_te": "గంటకు పైగా గుండె ఆగిపోయినా... తిరిగి బతకొచ్చా?!",
+   "why": "A woman really came back in 1999. Death, then a second chance.",
+   "found": "No popular video found, in any language",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "last-baby",
+   "title_en": "What if no baby was ever born again?",
+   "title_te": "ఇక భూమ్మీద ఒక్క బిడ్డ కూడా పుట్టకపోతే?!",
+   "why": "The story of the last child on Earth: schools close, then cities, then silence.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "fall-33000-feet",
+   "title_en": "What if you fell from a plane at 33,000 feet without a parachute?",
+   "title_te": "పారాచూట్ లేకుండా విమానం నుంచి పడిపోతే?!",
+   "why": "A woman really survived it in 1972. How?",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "water-gone-one-day",
+   "title_en": "What if all the water on Earth vanished for one day?",
+   "title_te": "ఒక్క రోజు భూమ్మీద నీళ్ళే లేకపోతే?!",
+   "why": "Hour by hour: taps, hospitals, then your own body.",
+   "found": "No popular video found, in any language",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "humans-vanish",
+   "title_en": "What if all humans vanished tomorrow?",
+   "title_te": "రేపు మనుషులంతా మాయమైపోతే?!",
+   "why": "A big city empty after 1 day, 1 year and 100 years. The strongest pictures.",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "internet-30-days",
+   "title_en": "What if the internet stopped for 30 days?",
+   "title_te": "30 రోజులు ఇంటర్నెట్ ఆగిపోతే?!",
+   "why": "Payments, trains, hospitals: what breaks first?",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "gold-shared",
+   "title_en": "What if all the gold on Earth was shared equally?",
+   "title_te": "ప్రపంచంలోని బంగారం అంతా అందరికీ పంచితే?!",
+   "why": "How many grams would YOU get? The answer surprises people.",
+   "found": "No popular video found, in any language",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "dark-room-month",
+   "title_en": "What if you were locked alone in a dark, silent room for a month?",
+   "title_te": "చీకటి గదిలో నెల రోజులు ఒంటరిగా ఉంటే?!",
+   "why": "Real experiments show what the mind starts to see.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "day-48-hours",
+   "title_en": "What if one day lasted 48 hours?",
+   "title_te": "ఒక రోజుకి 48 గంటలు ఉంటే?!",
+   "why": "Your sleep breaks first, then the weather.",
+   "found": "No popular video found, in any language",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "human-hibernation",
+   "title_en": "What if humans could sleep for six months, like bears?",
+   "title_te": "మనం కూడా ఆరు నెలలు నిద్రపోగలిగితే?!",
+   "why": "Space scientists really study this for the trip to Mars.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "lightning-7-times",
+   "title_en": "What if lightning struck you 7 times?",
+   "title_te": "ఒకే మనిషిని ఏడుసార్లు పిడుగు కొడితే?!",
+   "why": "It happened to one real man. Bad luck, or is there a reason?",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "coma-19-years",
+   "title_en": "What if you woke up after 19 years in a coma?",
+   "title_te": "19 ఏళ్ళ కోమా తర్వాత కళ్ళు తెరిస్తే?!",
+   "why": "A real man did. The baby he remembered was a grown-up.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "war-nobody-told",
+   "title_en": "What if nobody told you the war was over? 29 years in the jungle",
+   "title_te": "యుద్ధం అయిపోయిందని 29 ఏళ్ళు తెలియకపోతే?!",
+   "why": "A real soldier kept fighting alone until 1974.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "rain-million-years",
+   "title_en": "What if the rain never stopped?",
+   "title_te": "వాన ఎప్పటికీ ఆగకపోతే?!",
+   "why": "Earth really had about two million very wet years, just before the dinosaurs took over.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "frozen-virus",
+   "title_en": "What if a virus frozen for 48,500 years woke up?",
+   "title_te": "48 వేల ఏళ్ళ నాటి వైరస్ నిద్ర లేస్తే?!",
+   "why": "Scientists really woke one in a lab. It infects only tiny amoebas... for now.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "never-forget",
+   "title_en": "What if you could never forget anything?",
+   "title_te": "ఏదీ మర్చిపోలేకపోతే?!",
+   "why": "A few real people remember every single day of their life. A gift or a curse?",
+   "found": "No popular video found, in any language",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "live-200-years",
+   "title_en": "What if humans lived for 200 years?",
+   "title_te": "మనుషులు 200 ఏళ్ళు బతికితే?!",
+   "why": "Jobs, marriage, family, crowds: everything changes.",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "mars-no-return",
+   "title_en": "What if you were sent to live on Mars, with no way back?",
+   "title_te": "తిరిగి రాలేని మార్స్‌కి మిమ్మల్ని పంపిస్తే?!",
+   "why": "First day, first year, last message home.",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "last-minutes",
+   "title_en": "What happens in your body in the last minutes before death?",
+   "title_te": "చనిపోయే ముందు చివరి నిమిషాల్లో ఏం జరుగుతుంది?!",
+   "why": "The question everyone has and nobody asks. Told gently, only from medical studies.",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "moon-gone",
+   "title_en": "What if the Moon disappeared tonight?",
+   "title_te": "ఈ రాత్రే చంద్రుడు మాయమైతే?!",
+   "why": "Dark nights, weak tides, and a planet that slowly starts to wobble.",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "earth-stops",
+   "title_en": "What if the Earth stopped turning?",
+   "title_te": "భూమి తిరగడం ఆగిపోతే?!",
+   "why": "The first five seconds are the worst.",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "sun-out",
+   "title_en": "What if the Sun went out?",
+   "title_te": "సూర్యుడు ఆరిపోతే?!",
+   "why": "For eight minutes nobody would even know.",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "asteroid-india",
+   "title_en": "What if a giant asteroid came towards India?",
+   "title_te": "ఇండియా వైపు పెద్ద ఉల్క దూసుకొస్తే?!",
+   "why": "A real spacecraft already pushed one away in 2022. Would there be time?",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "no-money",
+   "title_en": "What if money was abolished tomorrow?",
+   "title_te": "రేపటి నుంచి డబ్బే లేకపోతే?!",
+   "why": "What would a doctor, a farmer and a rich man do on day one?",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "all-volcanoes",
+   "title_en": "What if all the volcanoes erupted at once?",
+   "title_te": "అగ్నిపర్వతాలన్నీ ఒకేసారి పేలితే?!",
+   "why": "One eruption in 1815 already took away a whole summer.",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "no-insects",
+   "title_en": "What if all insects died tomorrow?",
+   "title_te": "పురుగులన్నీ ఒక్కసారిగా చనిపోతే?!",
+   "why": "It sounds nice for one week. Then the food runs out.",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "sun-never-sets",
+   "title_en": "What if night never came again?",
+   "title_te": "ఇక రాత్రే రాకపోతే?!",
+   "why": "No sleep, no stars. Some towns already live like this for weeks.",
+   "found": "No popular video found, in any language",
+   "checked": "2026-12-26",
+   "offered": []
+  }
+ ]
+}

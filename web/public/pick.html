@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="te">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -43,56 +43,45 @@ function done(text) { app.innerHTML = `<p class="msg">${text}</p>`; }
 async function load() {
   const r = await fetch(api), j = await r.json();
   if (!r.ok) return done(esc(j.error));
-  if (j.written) return done("✅ The script for this day is already written.<br>Check your email for the recorder link.");
   const ch = j.choice;
   app.innerHTML = `
-    <h1>Pick today's topic</h1>
-    <p class="sub">Tap a ready script or a new idea, or write your own topic below. Nothing is made until you choose.</p>
-    ${(j.queued || []).length ? `<h2>📦 Ready scripts</h2>
-      <p class="h2sub">Already written; their video clips may be made already. Fastest to record.</p>
-      ${j.queued.map((t) => `
-      <div class="t" data-q="${esc(t.slug)}">
-        <div class="te">${esc(t.title_te)}</div>
-        <div class="en">${esc(t.title_en)}</div>
-        <span class="tag ready">ready script</span>
-        ${t.category ? `<span class="tag">${esc(t.category)}</span>` : ""}
-        <span class="tag">${t.beats} lines</span>
-        <span class="tag">${t.checked ? "sources checked" : "sources get checked first"}</span>
-      </div>`).join("")}
-      <h2>💡 New ideas</h2>
-      <p class="h2sub">Written fresh after you choose.</p>` : ""}
+    <h1>Which video should we make?</h1>
+    <p class="sub">Type your own title, or tap one of the topics below.</p>
+    ${ch ? `<p class="note">You already chose: <b>${esc(ch.custom || ch.topic?.title_en)}</b>. Choosing again replaces it, if its script is not written yet.</p>` : ""}
+    <label for="custom">✍️ Your own title</label>
+    <input id="custom" maxlength="200" placeholder="e.g. What if you fell into a volcano?">
+    <h2>💡 Or tap a topic</h2>
     ${j.topics.map((t, i) => `
-      <div class="t" data-i="${i}">
-        <div class="te">${esc(t.title_te)}</div>
+      <div class="t" data-i="${i}" role="button" tabindex="0">
         <div class="en">${esc(t.title_en)}</div>
+        <div class="te">${esc(t.title_te)}</div>
         <div class="why">${esc(t.why)}</div>
-        ${t.hook ? `<div class="why"><b>Hook:</b> ${esc(t.hook)}</div>` : ""}
-        ${t.length ? `<span class="tag">${esc(t.length)}</span>` : ""}
+        <span class="tag">YouTube: ${esc(t.found)}</span>
       </div>`).join("")}
-    <label for="custom">✍️ Or write your own topic</label>
-    <input id="custom" placeholder="e.g. The mystery of Lepakshi's hanging pillar">
     <label for="notes">Notes for the script (optional)</label>
-    <textarea id="notes" placeholder="Angle you want, facts to include, things to avoid…"></textarea>
-    <p class="note">${ch ? "You already chose: " + esc(ch.custom || ch.topic?.title_en) + ". Choosing again replaces it." : ""}</p>
-    <button id="go" disabled>Choose this topic</button>`;
+    <textarea id="notes" maxlength="1000" placeholder="What you want in it, what to avoid"></textarea>
+    <p class="note">Titles and notes are saved in a public place: no names, phone numbers or private things.</p>
+    <button id="go" disabled>Make this video</button>`;
   const go = document.getElementById("go"), custom = document.getElementById("custom");
   const refresh = () => { go.disabled = sel === null && custom.value.trim().length < 3;
-                          go.textContent = custom.value.trim() ? "Use my topic" : "Choose this topic"; };
-  app.querySelectorAll(".t").forEach((el) => el.onclick = () => {
-    app.querySelectorAll(".t").forEach((x) => x.classList.remove("sel"));
-    el.classList.add("sel"); sel = el.dataset.q ? { queued: el.dataset.q } : { pick: +el.dataset.i };
-    custom.value = ""; refresh();
+                          go.textContent = custom.value.trim() ? "Make my title" : "Make this video"; };
+  app.querySelectorAll(".t").forEach((el) => {
+    el.onclick = () => {
+      app.querySelectorAll(".t").forEach((x) => x.classList.remove("sel"));
+      el.classList.add("sel"); sel = { pick: +el.dataset.i }; custom.value = ""; refresh();
+    };
+    el.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); el.onclick(); } };
   });
   custom.oninput = () => { if (custom.value.trim()) { sel = null; app.querySelectorAll(".t").forEach((x) => x.classList.remove("sel")); } refresh(); };
   go.onclick = async () => {
     go.disabled = true; go.textContent = "Saving…";
     const body = custom.value.trim() ? { custom: custom.value.trim() } : { ...sel };
     body.notes = document.getElementById("notes").value;
-    const r = await fetch(api, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
-    const j = await r.json().catch(() => ({}));
-    if (!r.ok) { go.disabled = false; go.textContent = "Try again"; return alert(j.error || "Something went wrong"); }
-    done(body.queued ? "✅ Got it!<br>That ready script will be released on the next run (sources checked first), and you'll get the recording email."
-                     : "✅ Got it!<br>The script will be written on the next run, and you'll get the recording email.");
+    let ok = false, j = {};
+    try { const r = await fetch(api, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+          ok = r.ok; j = await r.json(); } catch {}
+    if (!ok) { go.disabled = false; go.textContent = esc(j.error || "Could not save. Tap to try again."); return; }
+    done("✅ Got it!<br>This story is written next. You can close this page.");
   };
 }
 load().catch(() => done("Couldn't load. Check your connection and open the link again."));

@@ -40,7 +40,7 @@ STATE = ROOT / "data" / "watchdog.json"
 RETRIES = 2
 # render failures are handled by check 1 (re-render, then one email), not mailed on the first failure
 WATCH = ["clip-queue", "modal-clips", "kaggle-clips", "analytics", "improve", "script-ready", "tts-github",
-         "pending-render", "publish", "learn", "clock", "footage-check", "motion-check", "promote"]
+         "pending-render", "publish", "learn", "picks", "clock", "footage-check", "motion-check", "promote"]
 
 
 def _gh(*args: str) -> str:
@@ -314,6 +314,11 @@ def check(dry: bool = False) -> dict:
             actions.append("learn: no lessons run today -> started one")
             if not dry:
                 _gh("workflow", "run", "learn.yml")
+        from . import picks
+        if picks.due(ist) and not any(r["status"] != "completed" for r in _runs("picks.yml", 3)):
+            actions.append("picks: today's topic mail was not sent -> started it")
+            if not dry:
+                _gh("workflow", "run", "picks.yml")
     except Exception as exc:  # noqa: BLE001
         print(f"[watchdog] lessons check skipped: {str(exc)[:200]}")
 

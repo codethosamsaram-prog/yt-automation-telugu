@@ -1,32 +1,18 @@
-// GET  /api/pick?d=&k=   -> today's topic ideas (boards/<d>.topics.json), the READY queued scripts (boards/queue/*.json,
-//                           owner 2026-12-15: he picks from these too) + the current choice, if any
-// POST /api/pick?d=&k=   {queued: "<slug>"} or {pick: <index>} or {custom: "<topic>"}, optional {notes: "..."}
-//                        -> writes boards/<d>.choice.json; the routine writes the script for it on its next run
+// The owner's daily topic pick (2026-12-26; the mail comes from ytauto/picks.py).
+// GET  /api/pick?d=&k=   -> that day's topics (data/picks/<d>.topics.json) + his choice, if any
+// POST /api/pick?d=&k=   {pick: <index>} or {custom: "<his own title>"}, optional {notes}
+//                        -> writes data/picks/<d>.choice.json; the cloud script writer makes that story next
 import { gh, ok, rawBody, sign } from "./_lib.js";
 
-const path = (d, kind) => `/contents/boards/${d}.${kind}.json`;
+const path = (d, kind) => `/contents/data/picks/${d}.${kind}.json`;
 
-async function readJson(p) {
-  try {
-    const r = await gh(p, { headers: { Accept: "application/vnd.github.raw" } });
-    return await r.json();
-  } catch { return null; }
-}
-
-// the ready-made scripts in boards/queue/, lowest queue_order first
-async function queued() {
-  let files = [];
-  try { files = await (await gh("/contents/boards/queue")).json(); } catch { return []; }
-  const out = [];
-  for (const f of (Array.isArray(files) ? files : []).filter((x) => /^[a-z0-9_-]+\.json$/i.test(x.name))) {
-    const b = await readJson(`/contents/${f.path}`);
-    if (!b) continue;
-    const [te, en] = String(b.title || "").split("|").map((x) => x.trim());
-    out.push({ slug: f.name.replace(/\.json$/, ""), title_te: te || b.topic, title_en: en || b.topic, topic: b.topic,
-               category: b.category || "", order: b.queue_order ?? 99, beats: (b.beats || []).length,
-               checked: (b.claims || []).length >= 15 });
-  }
-  return out.sort((a, b) => a.order - b.order);
+async function readFile(p) {
+  const r = await fetch(`https://api.github.com/repos/${process.env.GH_REPO}${p}`, {
+    cache: "no-store", headers: { Authorization: `Bearer ${process.env.GH_TOKEN}`, Accept: "application/vnd.github+json" } });
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error(`GitHub ${r.status}`);
+  const j = await r.json();
+  return { sha: j.sha, data: JSON.parse(Buffer.from(j.content, "base64").toString("utf8")) };
 }
 
 export default async function handler(req, res) {
@@ -35,44 +21,35 @@ export default async function handler(req, res) {
     return res.status(403).json({ error: "This link is not valid. Open the newest email." });
   }
   res.setHeader("Cache-Control", "no-store");
-  const topics = await readJson(path(d, "topics"));
-  if (!topics) return res.status(404).json({ error: "No topic ideas for this day yet." });
-  const written = await readJson(`/contents/boards/${d}.json`);
+  try {
+    const [topics, old] = await Promise.all([readFile(path(d, "topics")), readFile(path(d, "choice"))]);
+    if (!topics) return res.status(404).json({ error: "No topics for this day yet. Try again in a few minutes." });
+    if (req.method === "GET") return res.json({ topics: topics.data.topics || [], choice: old?.data || null });
+    if (req.method !== "POST") return res.status(405).end();
 
-  if (req.method === "GET") {
-    return res.json({ topics: topics.topics || [], queued: await queued(), choice: await readJson(path(d, "choice")),
-                      written: !!written });
+    let body;
+    try { body = JSON.parse((await rawBody(req)).toString("utf8") || "{}"); } catch { body = {}; }
+    const notes = String(body.notes || "").slice(0, 1000).trim();
+    let choice;
+    if (typeof body.custom === "string" && body.custom.trim().length >= 3) {
+      choice = { custom: body.custom.trim().slice(0, 200), notes };
+    } else if (Number.isInteger(body.pick) && topics.data.topics?.[body.pick]) {
+      choice = { pick: body.pick, topic: topics.data.topics[body.pick], notes };
+    } else {
+      return res.status(400).json({ error: "Tap a topic or type your own title." });
+    }
+    choice.at = new Date().toISOString();
+    await gh(path(d, "choice"), {
+      method: "PUT",
+      body: JSON.stringify({
+        message: `The owner picked a topic (${d})`,
+        content: Buffer.from(JSON.stringify(choice, null, 1) + "\n").toString("base64"),
+        ...(old ? { sha: old.sha } : {}),
+      }),
+    });
+    return res.json({ ok: true });
+  } catch (e) {
+    console.error(String(e).slice(0, 300));
+    return res.status(502).json({ error: "Could not reach the storage. Please try again in a minute." });
   }
-  if (req.method !== "POST") return res.status(405).end();
-  if (written) return res.status(409).json({ error: "The script for this day is already written." });
-
-  let body;
-  try { body = JSON.parse((await rawBody(req)).toString("utf8") || "{}"); } catch { body = {}; }
-  const notes = String(body.notes || "").slice(0, 1500).trim();
-  let choice;
-  if (typeof body.queued === "string" && /^[a-z0-9_-]{1,60}$/i.test(body.queued)) {
-    const q = (await queued()).find((x) => x.slug === body.queued);
-    if (!q) return res.status(404).json({ error: "That ready script is no longer in the queue." });
-    choice = { queued: q.slug, topic: { title_te: q.title_te, title_en: q.title_en }, notes };
-  } else if (Number.isInteger(body.pick) && topics.topics?.[body.pick]) {
-    choice = { pick: body.pick, topic: topics.topics[body.pick], notes };
-  } else if (typeof body.custom === "string" && body.custom.trim().length >= 3) {
-    choice = { custom: body.custom.trim().slice(0, 300), notes };
-  } else {
-    return res.status(400).json({ error: "Choose a topic or type your own." });
-  }
-  choice.at = new Date().toISOString();
-
-  // overwrite an earlier choice (the owner changed his mind before the script was written)
-  let sha;
-  try { sha = (await (await gh(path(d, "choice"))).json()).sha; } catch { sha = undefined; }
-  await gh(path(d, "choice"), {
-    method: "PUT",
-    body: JSON.stringify({
-      message: `choice: ${d} ${choice.queued ? "ready script " + choice.queued : choice.custom ? "own topic" : "idea " + (choice.pick + 1)}`,
-      content: Buffer.from(JSON.stringify(choice, null, 1)).toString("base64"),
-      ...(sha ? { sha } : {}),
-    }),
-  });
-  res.json({ ok: true });
 }

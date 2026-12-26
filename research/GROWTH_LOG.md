@@ -4,6 +4,11 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 23:19
+- Owner: a daily mail with topics, he taps one or types his own title, and that is made next. Built: ytauto/picks.py, picks.yml (11:30 IST, watchdog as backup),
+  the pick page, 28 topics in data/picks/pool.json. First mail 27 December. CLAUDE.md "THE OWNER PICKS".
+- For the growth worker: when `python -m ytauto.picks open` says LOW, adding 8 topics is your next improvement.
+
 ## 2026-12-26 23:12
 - Owner refused the topics about the Telugu language: too narrow. He wants body, whole world, space, survival. Five such questions, checked on YouTube, are first in
   TOPIC_IDEAS.md. Seen: Telugu viewers do watch this kind (438 days at sea: 489,625 and 194,345; lost in space: 3.4 million).
