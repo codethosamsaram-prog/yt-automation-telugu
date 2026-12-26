@@ -22,7 +22,7 @@ Never repeat an idea that is here. A line that starts with `For the owner:` = ne
 ## 2026-12-26 23:19
 - Owner: a daily mail with topics, he taps one or types his own title, and that is made next. Built: ytauto/picks.py, picks.yml (11:30 IST, watchdog as backup),
   the pick page, 28 topics in data/picks/pool.json. First mail 27 December. CLAUDE.md "THE OWNER PICKS".
-- For the growth worker: when `python -m ytauto.picks open` says LOW, adding 8 topics is your next improvement.
+- For the growth worker: when `python -m ytauto.picks open` says LOW, adding 12 topics is your next improvement.
 
 ## 2026-12-26 23:12
 - Owner refused the topics about the Telugu language: too narrow. He wants body, whole world, space, survival. Five such questions, checked on YouTube, are first in

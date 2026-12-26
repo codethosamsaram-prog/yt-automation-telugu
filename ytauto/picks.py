@@ -20,7 +20,8 @@ from . import settings
 
 DIR = settings.ROOT / "data" / "picks"
 POOL = DIR / "pool.json"
-A_DAY, LOW = 8, 24                # topics per mail; the pool is low under this many new ones
+CLICKS = {"body": 1, "person": 1, "animal": 1, "mystery": 1}   # above normal on 80 Telugu channels (27 Dec); owner: "send more topics like this"
+A_DAY, LOW = 12, 36               # topics per mail; the pool is low under this many new ones
 
 
 def _read(p, default=None):
@@ -125,7 +126,7 @@ def prepare(now: datetime) -> bool:
         print("[picks] today's topics are there already")
         return False
     pool = _read(POOL)
-    got = choose(pool["topics"], made() | {t["id"] for c in choices().values() for t in (c.get("picks") or []) + (c.get("less") or [])}, taste=taste(), score=learned())
+    got = choose(pool["topics"], made() | {t["id"] for c in choices().values() for t in (c.get("picks") or []) + (c.get("less") or [])}, taste={k: CLICKS.get(k, 0) + v for k, v in {**dict.fromkeys(CLICKS, 0), **taste()}.items()}, score=learned())
     if not got:
         raise RuntimeError("no topic left to offer")
     for t in got:
@@ -186,7 +187,7 @@ def main() -> int:
         print("he wants MORE like: " + ("; ".join(t["title_en"] for t in more[-12:]) or "nothing marked yet"))
         print("he wants LESS like: " + ("; ".join(t["title_en"] for t in less[-12:]) or "nothing marked yet"))
         new = sum(not t["offered"] for t in _read(POOL)["topics"])
-        print(f"new topics in the pool: {new}" + (" (LOW: add 8)" if new < LOW else ""))
+        print(f"new topics in the pool: {new}" + (" (LOW: add 12)" if new < LOW else ""))
     else:
         print(__doc__)
         return 2

@@ -132,6 +132,156 @@
    "offered": []
   },
   {
+   "id": "seven-second-memory",
+   "kind": "body",
+   "title_en": "The man whose memory lasts only a few seconds",
+   "title_te": "కొన్ని సెకన్లకే అన్నీ మర్చిపోయే మనిషి!",
+   "why": "A musician forgot almost everything, but never his wife, and his hands still knew the piano.",
+   "found": "Popular elsewhere, no Telugu video found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "two-jims",
+   "kind": "person",
+   "title_en": "Twins separated at birth, who lived the same life",
+   "title_te": "పుట్టగానే విడిపోయిన కవలలు... ఇద్దరిదీ ఒకే జీవితం?!",
+   "why": "They met at 39. The names of their wives, their dogs, their habits matched. Luck or blood?",
+   "found": "Popular elsewhere, no Telugu video found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "crows-remember",
+   "kind": "animal",
+   "title_en": "A crow never forgets the face that hurt it",
+   "title_te": "కాకి పగ పడుతుందా? మీ ముఖం గుర్తు పెట్టుకుంటుంది!",
+   "why": "Scientists wore masks to test it. Years later the crows still scolded.",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "cook-who-was-never-ill",
+   "kind": "mystery",
+   "title_en": "People fell ill wherever this cook worked",
+   "title_te": "ఆమె వంట చేసిన ప్రతి ఇంట్లో జబ్బు... ఎందుకు?!",
+   "why": "New York, 1906. She felt perfectly healthy and could not believe it.",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "monk-mummy-spiti",
+   "kind": "mystery",
+   "title_en": "The 500-year-old monk who still sits in an Indian village",
+   "title_te": "500 ఏళ్ళుగా కూర్చునే ఉన్న సన్యాసి!",
+   "why": "Gue in Spiti, near the Tibet border. His hair and teeth are still there.",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "village-with-cobras",
+   "kind": "animal",
+   "title_en": "The Indian village where cobras live inside homes",
+   "title_te": "నాగుపాములు ఇళ్ళల్లో తిరిగే ఊరు!",
+   "why": "Shetphal in Maharashtra. What is true, and what do snake experts say?",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "one-call-60-lakh",
+   "kind": "heist",
+   "title_en": "One phone call, 60 lakh rupees gone from the bank",
+   "title_te": "ఒక్క ఫోన్ కాల్... బ్యాంకు నుంచి 60 లక్షలు మాయం!",
+   "why": "Delhi, 1971. The caller used the Prime Minister's name. The questions never ended.",
+   "found": "No popular video found, in any language",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "life-without-pain",
+   "kind": "body",
+   "title_en": "The people who have never felt pain",
+   "title_te": "నొప్పి అంటే ఏంటో తెలియని మనుషులు!",
+   "why": "It sounds like a gift. Doctors say it is very dangerous.",
+   "found": "Popular elsewhere, no Telugu video found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "elephants-came-home",
+   "kind": "animal",
+   "title_en": "The elephants who came when their friend died",
+   "title_te": "స్నేహితుడు చనిపోయాడని ఏనుగులకి ఎలా తెలిసింది?!",
+   "why": "South Africa, 2012. The herd walked to his house. What can we really know?",
+   "found": "Popular elsewhere, no Telugu video found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "dancing-they-could-not-stop",
+   "kind": "mystery",
+   "title_en": "The town that could not stop dancing",
+   "title_te": "డాన్స్ ఆపలేకపోయిన ఊరు... అసలేం జరిగింది?!",
+   "why": "Strasbourg, 1518. It went on for weeks, and the city wrote it down.",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "princess-spy",
+   "kind": "person",
+   "title_en": "The princess with Indian blood who became a secret agent",
+   "title_te": "గూఢచారిగా మారిన భారత సంతతి రాజకుమారి!",
+   "why": "Noor Inayat Khan, a family line from Tipu Sultan, a radio in Paris in 1943.",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "taj-mahal-vanished",
+   "kind": "secret",
+   "title_en": "The year the Taj Mahal was hidden",
+   "title_te": "తాజ్ మహల్‌ని ఎందుకు దాచేశారు?!",
+   "why": "In 1942 the dome was covered with bamboo so that enemy planes would not see it.",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "chicken-without-head",
+   "kind": "animal",
+   "title_en": "The chicken that lived 18 months without its head",
+   "title_te": "తల లేకుండా 18 నెలలు బతికిన కోడి!",
+   "why": "America, 1945. A university looked at it, and the answer is in the brain.",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "man-without-new-memories",
+   "kind": "body",
+   "title_en": "After one operation, every day was his first day",
+   "title_te": "ఒక ఆపరేషన్... ఆ తర్వాత ప్రతి రోజూ కొత్త రోజే!",
+   "why": "1953. He could not keep a new memory for 55 years, and taught us how memory works.",
+   "found": "Popular elsewhere, no Telugu video found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "lake-from-a-stone",
+   "kind": "mystery",
+   "title_en": "The Indian lake that turned pink in a few days",
+   "title_te": "కొన్ని రోజుల్లో గులాబీ రంగులోకి మారిన సరస్సు!",
+   "why": "Lonar was made by a stone from space. In 2020 its water changed colour.",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
    "id": "no-sleep-11-days",
    "title_en": "What if you didn't sleep for 11 days?",
    "title_te": "11 రోజులు నిద్రపోకపోతే ఏమవుతుంది?!",
