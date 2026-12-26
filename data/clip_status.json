@@ -38,8 +38,8 @@
   },
   "boards/queue/lepakshi.json": {
    "board_id": "lepakshi",
-   "done": 10,
-   "total": 10,
+   "done": 6,
+   "total": 6,
    "pct": 100,
    "ready": true
   },
@@ -52,8 +52,8 @@
   },
   "boards/queue/ramappa.json": {
    "board_id": "ramappa",
-   "done": 10,
-   "total": 10,
+   "done": 8,
+   "total": 8,
    "pct": 100,
    "ready": true
   },
@@ -94,9 +94,9 @@
   },
   "boards/2026-12-26.json": {
    "board_id": "sangameswaram",
-   "done": 7,
+   "done": 8,
    "total": 8,
-   "pct": 88,
+   "pct": 100,
    "ready": true
   }
  }
