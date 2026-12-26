@@ -19,3 +19,4 @@
 {"at": "20261226-0710", "branch": "improve/20261226-publish-fix-connection", "result": "merged", "change": "The failed publish check is answered: the fresh YouTube connection already fixed it and the video is scheduled", "selfcheck_tail": ""}
 {"at": "20261226-0750", "branch": "improve/20261226-1318-publish-grow-gandikota", "result": "merged", "change": "Three confusing Telugu lines in the coming Gandikota fort video now make sense, one of them the start of its diamonds Short", "selfcheck_tail": ""}
 {"at": "20261226-0951", "branch": "improve/20261226-1518-publish-grow-shortstart", "result": "merged", "change": "Four coming Shorts now say who or which temple in their first line, so a new viewer is not lost", "selfcheck_tail": ""}
+{"at": "20261226-1151", "branch": "improve/20261226-1718-publish-grow-search", "result": "merged", "change": "New video descriptions now show the Telugu words people search for, near the top", "selfcheck_tail": ""}
