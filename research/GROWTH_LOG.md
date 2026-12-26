@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 19:21 (place names drawn on top of each other on maps)
+- Found: on 12 of 60 maps in the coming videos one place name covered another, several in the first minute (Gandikota, the next video, hid part of "GANDIKOTA" or "JAMMALAMADUGU"; a viewer cannot read where the story is).
+- Changed (motion/src/components/RouteMap.tsx): a name that would cover another name or a pin now sits higher (or below its pin), and all pin lines are drawn under the names. Placement run over all 60 maps: no collisions; 2 maps drawn as still frames and looked at. A plain mistake fix; other maps look the same, thumbnails and titles untouched.
+- Will see: no map overlap notes in logs/critic/ on the next renders. Too small to see in watch time.
+- Rejected: more script or Short rewrites (done several times today); adding real photos to betaal-heads or ashwatthama (far down the queue, and stock clips are added at render).
+
 ## 2026-12-26 17:18 (the searched Telugu words were missing from full-video descriptions)
 - Found: in 14 coming full videos, only 1 description held even one of the phrases people type (the board's search_te, e.g. "గండికోట చరిత్ర"); Shorts descriptions already had it. The Telugu half of the title often lacks the name.
 - Changed (ytauto/publish.py): new full videos put that line right under the first two lines of the description. Title, thumbnail, picture and voice unchanged, so the running tests are not touched.

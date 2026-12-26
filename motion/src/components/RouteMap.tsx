@@ -65,6 +65,25 @@ export const RouteMap: React.FC<{ map: M; duration: number }> = ({ map, duration
   const regionDraw = interpolate(t, [t0, t0 + 0.6], [0, 1], { easing: expoOut, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const regionFill = interpolate(t, [t0 + 0.25, t0 + 0.85], [0, 1], { easing: expoOut, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
+  // where each pin's name goes: above the pin; if it would cover another name or pin, higher, else below the pin.
+  // (12 of 60 maps in the coming scripts had one name on top of another, 2026-12-26.) Lowest pin first, so lines go up.
+  const labels = useMemo(() => {
+    const at = map.pins.map((p) => project(p.lonlat as [number, number]) ?? [0, 0]);
+    const taken = at.map(([x, y]) => [x - 10, y - 10, x + 10, y + 10]);   // the pin dots
+    const top: number[] = [];                                              // box top, relative to its pin
+    map.pins.map((_, i) => i).sort((a, b) => at[b][1] - at[a][1]).forEach((i) => {
+      const [x, y] = at[i];
+      const box = (dy: number) => [x - 8, y + dy, x + map.pins[i].label.length * 19 + 24, y + dy + 50];
+      const free = (dy: number) => {
+        const [x0, y0, x1, y1] = box(dy);
+        return y0 > 60 && y1 < height - 40 && taken.every(([a, b, c, d]) => x1 <= a || c <= x0 || y1 <= b || d <= y0);
+      };
+      top[i] = [-108, -166, -224, 30, 88, -282].find(free) ?? -108;
+      taken.push(box(top[i]));
+    });
+    return top;
+  }, [map, project, height]);
+
   // slow expo push toward the action
   const zoom = 1 + 0.08 * interpolate(frame, [0, duration], [0, 1], { easing: expoOut });
 
@@ -124,20 +143,29 @@ export const RouteMap: React.FC<{ map: M; duration: number }> = ({ map, duration
             </g>
           );
         })}
-        {map.pins.map((p, i) => {
+        {/* all lines and dots first, then all names, so no line runs through a name */}
+        {[false, true].map((names) => map.pins.map((p, i) => {
           const s = spring({ frame: frame - Math.round(p.at * fps), fps, config: POP });
           const [x, y] = project(p.lonlat) ?? [0, 0];
           const pulse = ((t - p.at) % 1.6) / 1.6;
+          const top = labels[i];
           return (
-            <g key={i} transform={`translate(${x},${y}) scale(${s})`}>
-              <circle r={10 + pulse * 26} fill="none" stroke={C.badge} strokeWidth={2} opacity={1 - pulse} />
-              <circle r={9} fill={C.badge} stroke={C.ink} strokeWidth={3} />
-              <line x1={0} y1={-12} x2={0} y2={-58} stroke="rgba(255,255,255,0.7)" strokeWidth={2} />
-              <rect x={-8} y={-108} width={p.label.length * 19 + 32} height={50} rx={6} fill="rgba(9,9,11,0.82)" />
-              <text x={8} y={-74} fill="#fff" fontFamily={inter} fontWeight={800} fontSize={30}>{p.label}</text>
+            <g key={`${names}${i}`} transform={`translate(${x},${y}) scale(${s})`}>
+              {names ? (
+                <>
+                  <rect x={-8} y={top} width={p.label.length * 19 + 32} height={50} rx={6} fill="rgba(9,9,11,0.82)" />
+                  <text x={8} y={top + 34} fill="#fff" fontFamily={inter} fontWeight={800} fontSize={30}>{p.label}</text>
+                </>
+              ) : (
+                <>
+                  <circle r={10 + pulse * 26} fill="none" stroke={C.badge} strokeWidth={2} opacity={1 - pulse} />
+                  <circle r={9} fill={C.badge} stroke={C.ink} strokeWidth={3} />
+                  <line x1={0} y1={top < 0 ? -12 : 12} x2={0} y2={top < 0 ? top + 50 : top} stroke="rgba(255,255,255,0.7)" strokeWidth={2} />
+                </>
+              )}
             </g>
           );
-        })}
+        }))}
       </svg>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, transparent 45%, rgba(0,0,0,0.7) 100%)" }} />
     </AbsoluteFill>
