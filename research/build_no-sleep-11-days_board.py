@@ -129,10 +129,11 @@ B("family", "రాండీ గార్డ్‌నర్. పదిహేడ�
 B("sd", "ఆ చలికాలం వాళ్ళు దిగింది, సముద్రం ఒడ్డున ఉన్న శాన్ డియాగోలో.",
   "Aa chalikaalam vaallu dhigindhi, samudhram odduna unna San Diego lo.", 1, [P("File:Cabrillo Monument 04.JPG")])
 B("fair", "ఏ ఊరు వెళ్ళినా, అక్కడి సైన్స్ ఫెయిర్‌లో పాల్గొనడం అతని అలవాటు.",
-  "E ooru vellinaa, akkadi science fair lo paalgonadam athani alavaatu.", 1, [
-    S("rows of 1960s school science-fair tables in a school gym with home-made posters and models", "the science fair",
-      "cardboard display boards, small models, ribbons", "wide shot, 24 mm lens", setting="a 1960s American high-school gym",
-      light="bright overhead gym lights", weather="still air indoors")])
+  "E ooru vellinaa, akkadi science fair lo paalgonadam athani alavaatu.", 1,
+  scene=doc("Lessons from sleeplessness: The 60th anniversary of Randy Gardner's world record", "NPR, 28 January 2024: " + KPBS,
+            "EVERY TOWN, A SCIENCE FAIR", ["His family had moved every two years, and in every town they lived in, Gardner made sure to enter "
+                                          "the science fair."], "Gardner made sure to enter the science fair", style="news", outlet="NPR",
+            date="28 Jan 2024"))
 B("splash", "ఈసారి జరిగేది పదో గ్రేటర్ శాన్ డియాగో సైన్స్ ఫెయిర్. అందరూ మాట్లాడుకునేలా ఏదైనా చేయాలనుకున్నాడు.",
   "Eesaari jarigedhi padho Greater San Diego science fair. Andharoo maatlaadukunelaa edhainaa cheyaalanukunnaadu.", 1, [
     S("a hand-painted 1960s banner for a city science fair hanging over a school entrance", "the big science fair",
@@ -144,8 +145,8 @@ B("nerd", "తనని తానే సైన్స్ నర్డ్ అన�
 B("dj", "ఈసారి ఒక వార్త కంట పడింది. హవాయిలో ఒక రేడియో డీజే, రెండు వందల అరవై గంటలు నిద్రపోలేదు.",
   "Eesaari oka vaartha kanta padindhi. Hawaii lo oka radio DJ, rendu vandhala aravai gantalu nidhrapoledhu.", 1,
   scene=geomap([(HNL, "HONOLULU: 260 HOURS", 0.6), (SD, "SAN DIEGO", 2.4)], [(HNL, SD, 3.0)]))
-B("beat", "ఆ రికార్డుని బద్దలు కొడదాం అనుకున్నారు ముగ్గురు ఫ్రెండ్స్.",
-  "Aa recordni baddhalu kodadhaam anukunnaaru mugguru friends.", 1, [
+B("beat", "రాండీ, బ్రూస్, జో. ముగ్గురు ఫ్రెండ్స్, ఆ రికార్డుని బద్దలు కొడదాం అనుకున్నారు.",
+  "Randy, Bruce, Joe. Mugguru friends, aa recordni baddhalu kodadhaam anukunnaaru.", 1, [
     S("three teenage boys in 1960s clothes leaning over a notebook on a kitchen table, seen from behind", "the plan is made",
       "a notebook with a hand-drawn table, a pencil, glasses of milk", setting="a 1960s American kitchen", light="warm kitchen light at "
       "night", people="three American teenage boys in 1963 sweaters, seen from behind, faces not visible", label="3 FRIENDS")])
@@ -327,11 +328,11 @@ B("prank", "కొన్ని పేపర్లు దీన్ని పి�
 B("nights", "పగలు ఎలాగోలా గడిచేది. రాత్రే అసలు యుద్ధం. చేయడానికి ఏ పనీ ఉండదు.",
   "Pagalu elaagolaa gadichedhi. Raathre asalu yuddham. Cheyadaaniki e panee undadhu.", 3, [
     S("a dark quiet 1960s suburban street at 3 a.m., one porch light on", "the long nights", "palm trees, parked cars, a lone street lamp",
-      "wide shot, 24 mm lens", light="a single street lamp and a porch light", weather="cold still night")])
-B("close", "కళ్ళు మూసిన మరుక్షణం, రాండీ నిద్రలోకి జారిపోయేవాడు. అందుకే ఒక్క క్షణం కూడా ఒంటరిగా వదల్లేదు.", "Kallu moosina marukshanam, Randy nidhraloki jaaripoyevaadu. Andhuke okka kshanam kooda ontarigaa vadhalledhu.", 3, [
-    S(BOY + ", head drooping forward on a sofa while a friend's hand shakes his shoulder", "one blink and he is gone",
-      "a lamp, a dark living room", "medium shot from behind", setting="a 1960s American living room", weather="still air indoors",
-      light="one lamp")])
+      "wide shot, 24 mm lens", light="a single street lamp and a porch light", weather="cold still night"), P("File:OBnightimecliffs.jpg", cue="యుద్ధం")])
+B("close", "కళ్ళు మూసిన మరుక్షణం, రాండీ నిద్రలోకి జారిపోయేవాడు. అందుకే ఒక్క క్షణం కూడా ఒంటరిగా వదల్లేదు.",
+  "Kallu moosina marukshanam, Randy nidhraloki jaaripoyevaadu. Andhuke okka kshanam kooda ontarigaa vadhalledhu.", 3,
+  scene=doc("The boy who stayed awake for 11 days", "BBC Future, 18 January 2018: " + BBC, "ONE BLINK",
+            ["If he closed his eyes he would be immediately asleep."], "immediately asleep"))
 B("court", "ఒంట్లో ఫిట్‌గా ఉండేవాడు. అందుకే అర్ధరాత్రి బాస్కెట్‌బాల్ కోర్టుకి తీసుకెళ్ళేవారు. బౌలింగ్‌కి కూడా.",
   "Ontlo fit gaa undevaadu. Andhuke ardharaathri basketball courtki theesukellevaaru. Bowling ki kooda.", 3, [
     S("an empty outdoor basketball court at midnight under one tall floodlight, a ball resting near the hoop", "basketball at midnight",
@@ -360,17 +361,17 @@ B("arcade", "ఇంకో రాత్రి, పిన్‌బాల్ షా
 B("win", "ఎన్ని గేమ్స్ ఆడినా, గెలిచింది రాండీనే. ప్రతిసారీ!", "Enni games aadinaa, gelichindhi Randy ne. Prathisaaree!", 3, [
     P("File:Pinball - Flipperspel - In Malmö 1989.jpg")], reveal=True)
 B("modest", "తర్వాత అడిగితే, రాండీ మామూలుగా అన్నాడు. చాలాసార్లు నేనే గెలిచాననుకుంటా అని.",
-  "Tharvaatha adigithe, Randy maamoolugaa annaadu. Chaalaasaarlu nene gelichaananukuntaa ani.", 3, [
-    S("a pinball machine's score reels showing a high number, glowing in the dark", "the winning pinball score", "metal number wheels, warm bulbs",
-      "extreme close-up, 100 mm lens", setting="a small dark 1960s amusement arcade", light="warm bulb glow", weather="still air indoors",
-      people=NOBODY)])
+  "Tharvaatha adigithe, Randy maamoolugaa annaadu. Chaalaasaarlu nene gelichaananukuntaa ani.", 3,
+  scene=doc("Lessons from sleeplessness: The 60th anniversary of Randy Gardner's world record", "NPR, 28 January 2024: " + KPBS,
+            "\"I DID GOOD\"", ["\"I did good. I think I beat him most of the time.\""], "I think I beat him most of the time.",
+            style="news", outlet="NPR", date="28 Jan 2024"))
 B("sharp", "పదిరోజులు నిద్రపోని మెదడు, ఇంత షార్ప్‌గా ఎలా ఉంది? డిమెంట్‌కి అదే పెద్ద ప్రశ్న.",
   "Padhirojulu nidhraponi medhadu, intha sharp gaa elaa undhi? Dement ki adhe peddha prashna.", 3, [
     S("a glowing human brain made of light in darkness, some regions dim and others bright", "how is it still so sharp?",
       "light threads, dark patches, bright patches", "medium shot, 50 mm lens", **BRAIN)])
 B("catnap", "ఒక జవాబు తర్వాత వచ్చింది. అతని మెదడు, కొంచెం కొంచెంగా కునుకు తీస్తూ ఉండేదని ఫ్రెండ్ బ్రూస్ చెప్తారు.",
   "Oka javaabu tharvaatha vachindhi. Athani medhadu, konchem konchemgaa kunuku theesthoo undedhani friend Bruce chepthaaru.", 3, [
-    S("a map of glowing brain regions where small patches switch off and on like lights in a town at night", "parts of the brain napping",
+    S("a glowing brain made of soft light where small patches switch off and on", "parts of the brain napping",
       "tiny lights going dark and bright", "high three-quarter angle, 28 mm lens", **BRAIN, label="CATNAPS", te="చిన్న కునుకులు")])
 
 # ================================================================ 4 DAY ELEVEN AND THE LONG SLEEP
@@ -390,10 +391,10 @@ B("jan8", "పదకొండో రోజు. జనవరి ఎనిమి�
     S("a 1964 wall calendar with January 8 circled hard in red pencil", "the last day", "paper calendar, red circle, a clock beside it",
       "tight close-up, 85 mm lens", people=NOBODY, label="JAN 8, 1964")])
 B("snap", "ఒకే ప్రశ్న మళ్ళీ మళ్ళీ అడిగిన రిపోర్టర్ల మీద విసుక్కున్నాడు.",
-  "Oke prashna malli malli adigina reporterla meedha visukkunnaadu.", 4, [
-    S("1960s reporters with notebooks crowding a front door, seen from behind", "too many questions", "hats, flash bulbs, a screen door",
-      setting="the front porch of a small 1960s San Diego house", light="evening porch light",
-      people="1960s reporters in hats seen from behind, faces not visible")])
+  "Oke prashna malli malli adigina reporterla meedha visukkunnaadu.", 4,
+  scene=doc("Lessons from sleeplessness: The 60th anniversary of Randy Gardner's world record", "NPR, 28 January 2024: " + KPBS,
+            "DAY 11", ["\"I had a very short fuse on day 11. I remember snapping at reporters.\""], "I remember snapping at reporters.",
+            style="news", outlet="NPR", date="28 Jan 2024"))
 B("brat", "తర్వాత తనే నవ్వుతూ చెప్పాడు. ఆ రోజు నేను ఒక పొగరుబోతు పిల్లాడిలా ఉన్నాను అని.",
   "Tharvaatha thane navvuthoo cheppaadu. Aa roju nenu oka pogaruboathu pillaadilaa unnaanu ani.", 4, [
     S("a 1960s microphone on a stand on a porch, a crowd blurred behind", "the press conference", "chrome microphone, cables",
@@ -407,18 +408,18 @@ B("crowd", "ఇంటి బయట పెద్ద గుంపు. ముగ్
     S("a crowd of 1960s people on a suburban lawn at night facing a lit front porch, seen from behind", "the crowd outside",
       "hats, coats, a lit porch", "wide shot from behind, 24 mm lens", setting="a 1960s San Diego street at night",
       people="a 1960s crowd seen from behind, faces not visible", light="porch lights and street lamps")])
-B("hosp", "పదకొండు రోజులు మేల్కొన్న రాండీని, ఇంటికి కాదు, నేరుగా నేవీ హాస్పిటల్‌కి తీసుకెళ్ళారు.",
-  "Padakondu rojulu melkonna Randy ni, intiki kaadhu, neragaa Navy hospital ki theesukellaaru.", 4, [
+B("hosp", "రాండీని నేరుగా నేవీ హాస్పిటల్‌కి తీసుకెళ్ళారు. పదకొండు రోజులు మేల్కొన్నాక, ఇంటికి కాదు.",
+  "Randy ni neragaa Navy hospital ki theesukellaaru. Padakondu rojulu melkonnaaka, intiki kaadhu.", 4, [
     P("File:San Diego, CA Old Naval Hospital aerial, 1950s.jpg")])
 B("eeg", "తలకి వైర్లు తగిలించారు. మెదడు తరంగాల్ని ఒక మెషీన్ కాగితం మీద గీస్తోంది.",
   "Thalaki wirelu thagilinchaaru. Medhadu tharangaalni oka machine kaagitham meedha geesthondhi.", 4, [
     S("a 1960s brain-wave machine drawing wavy ink lines on a moving paper roll", "watching his brain", "six thin pens, wavy black lines",
       "tight close-up, 85 mm lens", **LAB), P("File:EEG Experiment.jpg", cue="వైర్లు")])
-B("how", "అందరి మనసులో ఒకటే ప్రశ్న. ఇప్పుడు ఎన్ని రోజులు నిద్రపోతాడు?",
-  "Andhari manasulo okate prashna. Ippudu enni rojulu nidhrapothaadu?", 4, [
+B("how", "అందరి మనసులో ఒకటే ప్రశ్న. పదకొండు రోజుల నిద్ర బాకీ ఉంది. ఇప్పుడు ఎన్ని రోజులు పడుకుంటాడు?",
+  "Andhari manasulo okate prashna. Padakondu rojula nidhra baakee undhi. Ippudu enni rojulu padukuntaadu?", 4, [
     P("File:San Diego, CA Old Naval Hospital Administration Building 1955.jpg")])
-B("guess", "పదకొండు రోజుల అప్పు కదా. రెండు రోజులా? మూడు రోజులా?",
-  "Padakondu rojula appu kadhaa. Rendu rojulaa? Moodu rojulaa?", 4, [
+B("guess", "రెండు రోజులా? మూడు రోజులా? లేక వారం మొత్తం లేవడా?",
+  "Rendu rojulaa? Moodu rojulaa? Leka vaaram motham levadaa?", 4, [
     S("a white hospital bed by a window at night, the sheets turned down and waiting", "how long will he sleep?",
       "crisp white sheets, a metal frame", "wide shot, 28 mm lens", **LAB)])
 B("14", "లెక్క తప్పింది. రాండీ పడుకుంది, పద్నాలుగు గంటలే!",
@@ -475,8 +476,8 @@ B("guinness", "కానీ తర్వాత, గిన్నిస్ వా�
     S("an old thick record book closed on a desk with a pen laid across it", "this record is closed", "worn leather cover, a pen",
       "tight close-up, 85 mm lens", setting="a quiet office desk", light="one desk lamp", grade="warm sepia", weather="still air indoors",
       label="RECORD CLOSED", te="రికార్డు మూసేశారు")])
-B("year", "ఏ సంవత్సరం ఆపారో కూడా, నైంటీన్ నైంటీ సిక్స్ అని ఒకచోట, నైంటీ సెవెన్ అని ఇంకోచోట ఉంది.",
-  "E samvathsaram aapaaro kooda, nineteen ninety six ani okachota, ninety seven ani inkochota undhi.", 5, [
+B("year", "ఏ సంవత్సరం ఆపారో కూడా క్లారిటీ లేదు. నైంటీన్ నైంటీ సిక్స్ అని ఒకచోట, నైంటీ సెవెన్ అని ఇంకోచోట.",
+  "E samvathsaram aapaaro kooda clarity ledhu. Nineteen ninety six ani okachota, ninety seven ani inkochota.", 5, [
     S("two old calendars side by side, one for 1996 and one for 1997, on a cork board", "two different years in the sources", "pins, paper, soft shadow",
       "medium shot, 35 mm lens", setting="an office cork board", light="soft daylight", grade="neutral", weather="still air indoors")])
 B("why", "ఇప్పుడు పెద్ద ప్రశ్న. నిద్ర ఎందుకు ఇంత ముఖ్యం? మొదటి జవాబు ఎలుకల నుంచి వచ్చింది.",
@@ -545,8 +546,8 @@ B("sugar", "బ్లడ్ షుగర్ పెరుగుతుంది, �
   "Blood sugar peruguthundhi, diabetes risk peragochu. Infectionlatho poraade shakthi thagguthundhi.", 5, [
     S("a glowing shield made of tiny white cells around a body outline, the shield thinning", "the body's defence weakens",
       "white cells, thin gaps", "medium shot, 50 mm lens")])
-B("crash", "నిద్రమత్తులో బండి నడపడం, తాగి నడిపినంత, లేదా అంతకంటే ప్రమాదం అని అమెరికా ప్రభుత్వ హెల్త్ ఇన్‌స్టిట్యూట్ హెచ్చరిస్తోంది.",
-  "Nidhramatthulo bandi nadapadam, thaagi nadipinantha, ledhaa anthakante pramaadham ani America prabhuthva health institute hecharisthondhi.", 5, [
+B("crash", "నిద్రమత్తులో బండి నడపడం, తాగి నడిపినంత ప్రమాదం. ఇంకా ఎక్కువే కావచ్చు. అమెరికా ప్రభుత్వ హెల్త్ ఇన్‌స్టిట్యూట్ హెచ్చరిక ఇది.",
+  "Nidhramatthulo bandi nadapadam, thaagi nadipinantha pramaadham. Inkaa ekkuve kaavachu. America prabhuthva health institute hecharika idhi.", 5, [
     S("a dark empty highway at night with long red tail-light streaks curving away", "sleepy driving is dangerous",
       "wet asphalt, light streaks", "wide shot, 24 mm lens", setting="an empty highway at night", light="tail lights only",
       grade="deep blue and red", weather="damp night", label="AS BAD AS DRUNK", te="తాగినంత ప్రమాదం")])
@@ -559,8 +560,8 @@ B("randy?", "మరి రాండీ సంగతేంటి? అతనిక
 
 # ================================================================ 6 DECADES LATER
 b.look(**HOME | dict(people="an elderly man seen from behind as a dark silhouette, face not visible"))
-B("life", "పదకొండు రోజులు నిద్రపోని రాండీ గార్డ్‌నర్ జీవితం, తర్వాత మామూలుగానే సాగింది.",
-  "Padakondu rojulu nidhraponi Randy Gardner jeevitham, tharvaatha maamoolugaane saagindhi.", 6, [
+B("life", "రాండీ జీవితం మళ్ళీ మామూలుగా సాగింది. పదకొండు రోజులు నిద్రపోని ఆ అబ్బాయి, పెద్దవాడయ్యాడు.",
+  "Randy jeevitham malli maamoolugaa saagindhi. Padakondu rojulu nidhraponi aa abbaayi, peddhavaadayyaadu.", 6, [
     F("calm ocean sunset", "File:Domenico Fetti - Sleeping Girl - WGA7863.jpg")])
 B("sixties", "కానీ అరవైల వయసులో... నిద్ర అతన్ని వదిలేసింది.", "Kaani aravaila vayasulo... nidhra athanni vadhilesindhi.", 6, [
     S("an elderly man lying awake in bed in the dark, seen from behind, a bedside clock glowing", "sleep leaves him",
@@ -656,7 +657,7 @@ claims = [
       [KPBS, WFAE, UCLA], "His family had moved every two years, and in every town they lived in, Gardner made sure to enter the science fair."),
     C("The record to beat was a Honolulu radio DJ's 260 hours.", "dj beat record", "fact", [KPBS, BBC, GUIN, UCLA],
       "beat the world record for staying awake – which at the time was held by a DJ in Honolulu, who'd managed 260 hours"),
-    C("Three friends; a coin toss chose Randy; the two others took turns monitoring him and his reaction times.", "beat psychic real coin lost friends",
+    C("Three friends (Randy, Bruce McAllister, Joe Marciano); a coin toss chose Randy; the two others took turns monitoring him and his reaction times.", "beat psychic real coin lost friends",
       "fact", [KPBS, BBC, UCLA], "His two friends would take turns monitoring his mental and physical reaction times as well as making sure Gardner didn't fall asleep."),
     C("No stimulants except Coca-Cola, loud music and cold showers.", "rules", "fact", [GUIN, BBC, NTIS],
       "Without any stimulants except Coca-Cola, loud music, and cold showers, Gardner managed to break the record after staying awake for 264 hours (11 days)."),
@@ -790,7 +791,7 @@ b.write("no-sleep-11-days", {
     "comment": "పరీక్షల ముందు రాత్రంతా మేల్కొన్న మర్నాడు మీకు ఎలా అనిపించింది? కామెంట్‌లో చెప్పండి.",
     "queue_order": ORDER, "claims": claims,
     "shorts": [
-        {"from": K["family"], "to": K["start"], "title": "కాయిన్ టాస్ ఓడిపోయాడు... 11 రోజులు నిద్ర లేదు! | Randy Gardner Telugu",
+        {"from": K["beat"], "to": K["start"], "title": "కాయిన్ టాస్ ఓడిపోయాడు... 11 రోజులు నిద్ర లేదు! | Randy Gardner Telugu",
          "comment": "ఆ కాయిన్ టాస్ మీరు ఓడిపోయి ఉంటే, ఎన్ని గంటలు తట్టుకునేవాళ్ళు అనుకుంటున్నారు?"},
         {"from": K["drive"], "to": K["sharp"], "title": "నిద్రపోని అబ్బాయి vs సైంటిస్ట్! | Sleep Experiment Telugu",
          "comment": "పది రోజులు నిద్ర లేకుండా పిన్‌బాల్‌లో గెలవడం, ఎలా సాధ్యం అనుకుంటున్నారు?"},
