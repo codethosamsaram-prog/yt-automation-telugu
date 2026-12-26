@@ -8,7 +8,7 @@ Never repeat an idea that is here. A line that starts with `For the owner:` = ne
 - Found: 26 of 30 side-by-side scenes in unpublished videos had only a loose photo search, so nobody knew which picture would appear.
 - Changed: exact photos, looked at and tested with the renderer's own duplicate check, for the next three videos and Gandikota beat 20. Voyager beat 47
   (Titan or Pluto?) is now a side-by-side of the two real NASA photos instead of an AI picture. Gandikota beats 39-40: date conversion turned into a surprise.
-- The script checker now warns about loose searches in these scenes. 22 scenes in the other queued videos still have them.
+- The script checker now warns about loose searches in these scenes. 22 scenes in the other queued videos still have them. 21:15: 9 of those 44 sides fixed (Khasi, Ashwatthama), 35 left; Commons refuses many requests in a row, go slowly.
 - Will see: nothing rendered yet; look at Voyager beat 47 after its render.
 
 ## 2026-12-26 20:08 (Barbarika: four dull lines before the story; AI-drawn maps)

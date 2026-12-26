@@ -1688,8 +1688,9 @@
       "label": "నిలువుగా"
      },
      "right": {
-      "search": "Living root bridge Meghalaya",
-      "label": "అడ్డంగా"
+      "search": "File:Living Root Bridge from Rubber Trees.jpg",
+      "label": "అడ్డంగా",
+      "pick": 1
      }
     }
    }
@@ -2375,12 +2376,14 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "rusted iron bridge",
-      "label": "ఇనుము"
+      "search": "File:1872 Bowstring Bridge (2) (441834711).jpg",
+      "label": "ఇనుము",
+      "pick": 1
      },
      "right": {
-      "search": "living root bridge Meghalaya",
-      "label": "వేర్లు"
+      "search": "File:Living root bridge.jpg",
+      "label": "వేర్లు",
+      "pick": 1
      }
     }
    }
@@ -4331,8 +4334,9 @@
       "label": "పవిత్ర అడవి"
      },
      "right": {
-      "search": "deforested hill slope",
-      "label": "నరికిన కొండ"
+      "search": "File:Deforestation at Samedha.jpg",
+      "label": "నరికిన కొండ",
+      "pick": 1
      }
     }
    },
@@ -4746,8 +4750,9 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "living root bridge Meghalaya",
-      "label": "ఖాసీ వంతెన"
+      "search": "File:The Living Root Bridges Of Cherrapunji In Megahalya, India.jpg",
+      "label": "ఖాసీ వంతెన",
+      "pick": 1
      },
      "right": {
       "search": "vertical forest building",

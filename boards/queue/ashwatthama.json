@@ -718,8 +718,9 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "Asirgarh fort",
-      "label": "BELIEF: FOREVER"
+      "search": "File:View of North Side of Asseerghur.jpg",
+      "label": "BELIEF: FOREVER",
+      "pick": 1
      },
      "right": {
       "search": "Mahabharata manuscript",
@@ -3457,12 +3458,14 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "Arjuna painting",
-      "label": "ARJUNA: WITHDREW"
+      "search": "File:A scene from the Mahabharata; Arjuna requests instruction fr Wellcome V0045044.jpg",
+      "label": "ARJUNA: WITHDREW",
+      "pick": 1
      },
      "right": {
-      "search": "Ashwatthama painting",
-      "label": "ASHWATTHAMA: COULD NOT"
+      "search": "File:Aswatama Balinese painting.jpg",
+      "label": "ASHWATTHAMA: COULD NOT",
+      "pick": 1
      }
     }
    },
@@ -4192,8 +4195,9 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "Asirgarh fort",
-      "label": "BELIEF"
+      "search": "File:Asirgarh-Fort.jpg",
+      "label": "BELIEF",
+      "pick": 1
      },
      "right": {
       "search": "Mahabharata manuscript",
