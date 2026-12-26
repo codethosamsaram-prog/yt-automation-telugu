@@ -1,0 +1,303 @@
+{
+  "date": "20261226",
+  "started": "2026-12-26T05:56:18+05:30",
+  "events": [
+    {
+      "t": "2026-12-26T05:56:18+05:30",
+      "step": "validate",
+      "msg": "118 beats, 1358 words, visuals {'ai_video': 0, 'ai_image': 118, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-12-26T05:56:18+05:30",
+      "step": "validate",
+      "msg": "warning: thinned 1 on-screen labels (target: 25-35% of story beats, never two beats in a row)"
+    },
+    {
+      "t": "2026-12-26T05:56:18+05:30",
+      "step": "validate",
+      "msg": "warning: shorts[0] ends on a finished line: add a short open question to beat 35 that the full video answers"
+    },
+    {
+      "t": "2026-12-26T05:56:18+05:30",
+      "step": "validate",
+      "msg": "warning: shorts[1] ends on a finished line: add a short open question to beat 54 that the full video answers"
+    },
+    {
+      "t": "2026-12-26T05:56:18+05:30",
+      "step": "validate",
+      "msg": "warning: shorts[2] ends on a finished line: add a short open question to beat 85 that the full video answers"
+    },
+    {
+      "t": "2026-12-26T06:00:40+05:30",
+      "step": "scenes",
+      "msg": "pictures refused: zimage-turbo: z-image: every token's ZeroGPU quota is used up (AppError: You have exceeded your free ZeroGPU quota (60s requested vs. 0s left).)"
+    },
+    {
+      "t": "2026-12-26T06:00:41+05:30",
+      "step": "clips",
+      "msg": "uploaded 0 first-frame images for image+text clips"
+    },
+    {
+      "t": "2026-12-26T06:00:42+05:30",
+      "step": "clips",
+      "msg": "posted 7 clip jobs for the college GPU (board matsya6000)"
+    },
+    {
+      "t": "2026-12-26T06:00:43+05:30",
+      "step": "clips",
+      "msg": "college GPU: 7/7 clips ready after 0 min"
+    },
+    {
+      "t": "2026-12-26T06:00:51+05:30",
+      "step": "clips",
+      "msg": "clip check: no broken clips"
+    },
+    {
+      "t": "2026-12-26T06:00:51+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 7/7 clips"
+    },
+    {
+      "t": "2026-12-26T06:05:30+05:30",
+      "step": "scenes",
+      "msg": "beat 112: no footage for 'chennai beach': photo instead"
+    },
+    {
+      "t": "2026-12-26T06:05:44+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 118/118 beats"
+    },
+    {
+      "t": "2026-12-26T06:05:44+05:30",
+      "step": "motion",
+      "msg": "124 scenes: story=96, photo=0, map=4, document=11, checklist=7, split=0, chapter=6; AI shots {'generated': 48, 'cached': 48, 'failed': 0, 'providers': {'zimage-turbo': 8, 'cf#0': 40, 'cf-flux2-klein': 40}}; hero clips {'made': 7, 'cached': 0, 'failed': 0, 'by': {}}"
+    },
+    {
+      "t": "2026-12-26T06:05:44+05:30",
+      "step": "music",
+      "msg": "library (dreams_become_real.wav), volume 0.15, duck 0.45"
+    },
+    {
+      "t": "2026-12-26T06:05:44+05:30",
+      "step": "music",
+      "msg": "acts: dreams_become_real@scene0 -> echoes_of_time@scene42 -> impact_prelude@scene82 -> dreams_become_real@scene102"
+    },
+    {
+      "t": "2026-12-26T06:34:02+05:30",
+      "step": "render",
+      "msg": "motion engine: 124 scenes, 209.3 MB, 59 archive credits, 70 AI images"
+    },
+    {
+      "t": "2026-12-26T06:34:19+05:30",
+      "step": "thumbnail",
+      "msg": "owner-approved design (simple first), 2 real photos, 2 variants"
+    },
+    {
+      "t": "2026-12-26T06:34:48+05:30",
+      "step": "verify",
+      "msg": "ok: 685.44s, 209.3 MB, mean -16.9 dB",
+      "report": {
+        "duration": 685.44,
+        "size_mb": 209.3,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "2241918"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "192872"
+        },
+        "mean_volume_db": -16.9,
+        "problems": []
+      }
+    },
+    {
+      "t": "2026-12-26T06:35:25+05:30",
+      "step": "qa",
+      "msg": "PASSED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 18.9 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 685.44,
+        "scenes": {
+          "story": 96,
+          "photo": 0,
+          "map": 4,
+          "document": 11,
+          "checklist": 7,
+          "split": 0,
+          "chapter": 6
+        },
+        "checks": {
+          "a_ai_images": {
+            "pass": true,
+            "made": 70,
+            "planned": 55,
+            "floor": 0.5
+          },
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 118,
+            "archive_credits": 59,
+            "ai_images": 70
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 2.6,
+            "true_peak_dbfs": -1.9
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.5,
+            "music_lufs": -33.4,
+            "voice_over_music_db": 18.9
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": true,
+        "frames": [
+          "qa_frame_1.png @ 57.1s",
+          "qa_frame_2.png @ 171.4s",
+          "qa_frame_3.png @ 285.6s",
+          "qa_frame_4.png @ 399.8s",
+          "qa_frame_5.png @ 514.1s",
+          "qa_frame_6.png @ 628.3s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2026-12-26T06:43:49+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-26T06:43:55+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/rtktZwGPyRw privacy=private"
+    },
+    {
+      "t": "2026-12-26T06:46:49+05:30",
+      "step": "captions",
+      "msg": "subtitle tracks ['te', 'en', 'hi']; localized title/description ['hi']"
+    },
+    {
+      "t": "2026-12-26T06:46:49+05:30",
+      "step": "growth",
+      "msg": "playlist skipped: <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=snippet%2Cstatus&playlistId=PLWqP4M9tRPNc&maxResults=50&alt=json returned \"The playlist identified with the "
+    },
+    {
+      "t": "2026-12-26T06:46:49+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-26T06:46:51+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/Cd8cZs-aAzg privacy=private"
+    },
+    {
+      "t": "2026-12-26T06:46:51+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-26T06:46:53+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/WStccrnxoGk privacy=private"
+    },
+    {
+      "t": "2026-12-26T06:46:53+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-26T06:46:55+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/lrgwmzlLhqA privacy=private"
+    },
+    {
+      "t": "2026-12-26T06:46:55+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-26T06:46:58+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/btgLd7GaRe0 privacy=private"
+    }
+  ],
+  "status": "awaiting_review",
+  "topic": "Matsya 6000: India's crewed dive to 6,000 metres, why Titan broke and the metal nodules below",
+  "title": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samudrayaan Telugu",
+  "youtube": {
+    "video_id": "rtktZwGPyRw",
+    "url": "https://youtu.be/rtktZwGPyRw",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true,
+    "captions": {
+      "tracks": [
+        "te",
+        "en",
+        "hi"
+      ],
+      "localized": [
+        "hi"
+      ]
+    },
+    "playlist": null,
+    "comment": "మీకు ఛాన్స్ వస్తే, మత్స్యలో ఆరు కిలోమీటర్ల లోతుకి వెళ్తారా? కామెంట్‌లో చెప్పండి.",
+    "shorts": [
+      {
+        "video_id": "Cd8cZs-aAzg",
+        "url": "https://youtu.be/Cd8cZs-aAzg",
+        "title": "టైటాన్ ఎందుకు పగిలింది? | Why Titan Imploded",
+        "file": "short_1.mp4",
+        "full_url": "https://youtu.be/rtktZwGPyRw"
+      },
+      {
+        "video_id": "WStccrnxoGk",
+        "url": "https://youtu.be/WStccrnxoGk",
+        "title": "ఇస్రో 700 సార్లు ట్రై చేసింది! | ISRO's Titanium Ball",
+        "file": "short_2.mp4",
+        "full_url": "https://youtu.be/rtktZwGPyRw"
+      },
+      {
+        "video_id": "lrgwmzlLhqA",
+        "url": "https://youtu.be/lrgwmzlLhqA",
+        "title": "షార్క్ పన్ను నుంచి నిధి?! | Metal Nodules",
+        "file": "short_3.mp4",
+        "full_url": "https://youtu.be/rtktZwGPyRw"
+      },
+      {
+        "video_id": "btgLd7GaRe0",
+        "url": "https://youtu.be/btgLd7GaRe0",
+        "title": "సూర్యుడు లేని చోట ప్రాణం! | Black Smokers",
+        "file": "short_4.mp4",
+        "full_url": "https://youtu.be/rtktZwGPyRw"
+      }
+    ]
+  }
+}

@@ -1,16 +1,14 @@
 {
  "board": "matsya6000",
  "topic": "Matsya 6000: India's crewed dive to 6,000 metres, why Titan broke and the metal nodules below",
- "at": "20261225-0921",
- "run": "51753893159",
- "commit": "ff9e41557789761a6f9761cb18d02b671bd1c0f7",
- "score": 53.0,
+ "at": "20261226-0119",
+ "run": "51869598419",
+ "commit": "ad8ed2b3b5cdbc7fd88ac0d586449727ace37546",
+ "score": 73.0,
  "metrics": {
   "T1": {
-   "pass": false,
-   "failed": [
-    "a_ai_images"
-   ]
+   "pass": true,
+   "failed": []
   },
   "T2": {
    "pass": true,
@@ -34,7 +32,7 @@
   "T6": {
    "pass": true,
    "rendered": 7,
-   "planned": 117
+   "planned": 118
   },
   "T13": {
    "pass": true,
@@ -43,7 +41,7 @@
   },
   "T7": {
    "pass": false,
-   "real_share": 0.008
+   "real_share": 0.0
   },
   "T8": {
    "pass": true,
@@ -52,8 +50,8 @@
   },
   "T9": {
    "pass": false,
-   "label_share": 0.031,
-   "back_to_back": 0
+   "label_share": 0.115,
+   "back_to_back": 1
   },
   "T10": {
    "pass": true,
@@ -62,105 +60,59 @@
   },
   "T11": {
    "pass": false,
-   "polish": 5.0,
-   "bad_frames": 5
+   "polish": 6.0,
+   "bad_frames": 2
   },
   "T12": {
    "pass": false,
-   "score": 6.0
+   "score": 7.0
   }
  },
  "gaps": [
   {
-   "target": "T1",
-   "severity": "critical",
-   "gap": "QA check a_ai_images failed",
-   "evidence": {
-    "pass": false,
-    "made": 22,
-    "planned": 70,
-    "floor": 0.5
-   },
-   "next_step": "fix the cause in the audio/visual code, not the threshold",
-   "where": "ytauto/qa.py + the step it checks"
-  },
-  {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 31: Overlay contains illegible, overlapping schematic text",
+   "gap": "beat 23: Highlighted box targets Atlantic coastline instead of Europe/Belgium.",
    "evidence": {
-    "frame": 4,
-    "beat": 31
+    "frame": 3,
+    "beat": 23
    },
-   "next_step": "Simplify blueprint graphic prompt and remove cluttered labels",
+   "next_step": "Adjust map focus coordinates in motion graphic template to highlight Europe.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 55: Seagulls shot mismatches deep-water pressure narration",
+   "gap": "beat 94: Sculpture shows archer deity rather than specific Matsya or Varaha form.",
    "evidence": {
-    "frame": 7,
-    "beat": 55
+    "frame": 12,
+    "beat": 94
    },
-   "next_step": "Replace with submersible pressure hull diagram or ocean depth render",
+   "next_step": "Replace photo with authentic Varaha or Matsya avatar relief.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 62: Egyptian rowboat model unrelated to cabin oxygen system",
-   "evidence": {
-    "frame": 8,
-    "beat": 62
-   },
-   "next_step": "Use life-support system graphic or inner cabin schematic",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "beat 101: Surface fishing boat mismatches deep-sea chemosynthesis topic",
-   "evidence": {
-    "frame": 13,
-    "beat": 101
-   },
-   "next_step": "Replace with hydrothermal vent visual",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "beat 109: Geology hammer mismatches syntactic foam material context",
-   "evidence": {
-    "frame": 14,
-    "beat": 109
-   },
-   "next_step": "Show buoyancy foam block or oceanographic equipment image",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "visual polish 5.0/10 (target 8+)",
+   "gap": "visual polish 6.0/10 (target 8+)",
    "evidence": [
     {
      "frame": 0,
      "ok": true,
-     "problem": "None",
-     "fix": "None"
+     "problem": "Minor AI look on submersible exterior.",
+     "fix": "Increase photorealism prompt weight for underwater hull texture."
     },
     {
      "frame": 1,
      "ok": true,
-     "problem": "None",
-     "fix": "None"
+     "problem": "None.",
+     "fix": "Keep as is."
     },
     {
      "frame": 2,
      "ok": true,
-     "problem": "None",
-     "fix": "None"
+     "problem": "None.",
+     "fix": "Keep as is."
     }
    ],
    "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
@@ -169,22 +121,21 @@
   {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 6.0/10: The red zoom circle points to an empty porthole with no discernible eerie payoff or mystery inside at 160px.; The red circle and pointer line clutter the composition, breaking the focus on a single subject.; Top-left red badge text ('నిజమైన కథ') is illegible at mobile screen size.",
+   "gap": "thumbnail 7.0/10: Text is slightly cluttered due to dual language headers; Telugu font weight could be bolder for 160px screens",
    "evidence": [
-    "The red zoom circle points to an empty porthole with no discernible eerie payoff or mystery inside at 160px.",
-    "The red circle and pointer line clutter the composition, breaking the focus on a single subject.",
-    "Top-left red badge text ('నిజమైన కథ') is illegible at mobile screen size."
+    "Text is slightly cluttered due to dual language headers",
+    "Telugu font weight could be bolder for 160px screens"
    ],
-   "next_step": "Remove the red circle and zoom line; instead, enlarge the submersible and place a faint, mysterious creature silhouette or glowing anomaly emerging from the dark abyss directly into the beam lights.",
+   "next_step": "Remove the top English text and enlarge the Telugu text box for better mobile clarity.",
    "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
   },
   {
    "target": "T7",
    "severity": "medium",
-   "gap": "real photos 1% of shots (target 30-55%)",
+   "gap": "real photos 0% of shots (target 30-55%)",
    "evidence": {
     "pass": false,
-    "real_share": 0.008
+    "real_share": 0.0
    },
    "next_step": "writer: pick more/fewer archive shots",
    "where": "CLAUDE.md, research/build_*_board.py"
@@ -192,19 +143,19 @@
   {
    "target": "T9",
    "severity": "low",
-   "gap": "labels on 3% of story beats, 0 back-to-back",
+   "gap": "labels on 11% of story beats, 1 back-to-back",
    "evidence": {
     "pass": false,
-    "label_share": 0.031,
-    "back_to_back": 0
+    "label_share": 0.115,
+    "back_to_back": 1
    },
    "next_step": "writer: labels on 1 beat in 3, never two in a row",
    "where": "CLAUDE.md, ytauto/writer.py"
   }
  ],
  "next_steps": [
-  "fix the cause in the audio/visual code, not the threshold",
-  "Simplify blueprint graphic prompt and remove cluttered labels",
-  "Replace with submersible pressure hull diagram or ocean depth render"
+  "Adjust map focus coordinates in motion graphic template to highlight Europe.",
+  "Replace photo with authentic Varaha or Matsya avatar relief.",
+  "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)"
  ]
 }
