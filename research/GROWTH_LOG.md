@@ -4,6 +4,11 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 21:31
+- Yaganti beats 16, 19-21, 26, 31, 32: source listing turned into a small story (the spring is in a 140-year-old book; has it dried up? no). Beat 32 repeated
+  beat 30. Beat 21 credited the tourism ministry with more than its page says; fixed. Pictures and clips unchanged.
+- Checked: every upcoming Short has a written viewer question (in the script or in data/short_questions.json). Nothing to add.
+
 ## 2026-12-26 20:41
 - Found: 26 of 30 side-by-side scenes in unpublished videos had only a loose photo search, so nobody knew which picture would appear.
 - Changed: exact photos, looked at and tested with the renderer's own duplicate check, for the next three videos and Gandikota beat 20. Voyager beat 47

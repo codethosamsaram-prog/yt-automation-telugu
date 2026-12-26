@@ -195,8 +195,7 @@
     16,
     17,
     18,
-    19,
-    20
+    19
    ],
    "status": "fact",
    "sources": [
@@ -252,8 +251,7 @@
     28,
     29,
     30,
-    31,
-    32
+    31
    ],
    "status": "fact",
    "sources": [
@@ -1032,8 +1030,8 @@
    ]
   },
   {
-   "narration": "దాదాపు నూట నలభై ఏళ్ళ క్రితం, ఒక బ్రిటిష్ మాన్యువల్ ఈ గుడి గురించి రాసింది.",
-   "narration_roman": "Dhaadhaapu noota nalabhai ella kritham, oka British manual ee gudi gurinchi raasindhi.",
+   "narration": "ఈ నీళ్ళ కథ నిన్న మొన్నటిది కాదు. నూట నలభై ఏళ్ళ కిందటి పుస్తకంలోనే ఉంది!",
+   "narration_roman": "Ee neella katha ninna monnatidhi kaadhu. Noota nalabhai ella kindhati pusthakamlone undhi!",
    "chapter": 1,
    "search": "Uma-Maheswaraswami Temple Yaganti",
    "visual_type": "ai_image",
@@ -1113,8 +1111,8 @@
    ]
   },
   {
-   "narration": "అదే పుస్తకంలో, ఊటల లిస్ట్‌లో యాగంటి ఊట పేరు విడిగా ఉంది.",
-   "narration_roman": "Adhe pusthakamlo, ootala list lo Yaganti oota peru vidigaa undhi.",
+   "narration": "అదే పుస్తకంలో ఊటల లిస్ట్ కూడా ఒకటి ఉంది. యాగంటి పేరు అక్కడా కనిపిస్తుంది!",
+   "narration_roman": "Adhe pusthakamlo ootala list kooda okati undhi. Yaganti peru akkadaa kanipisthundhi!",
    "chapter": 1,
    "search": "Erramala hills Kurnool",
    "visual_type": "ai_image",
@@ -1138,8 +1136,8 @@
    ]
   },
   {
-   "narration": "చుట్టుపక్కల ఎన్నో తోటలకి, ఆ ఒక్క ఊటే నీళ్ళిచ్చేదని రాశారు.",
-   "narration_roman": "Chuttupakkala enno thotalaki, aa okka oote neellicchedhani raashaaru.",
+   "narration": "మరి ఇన్నేళ్ళ తర్వాత, ఆ ఊట ఇంకా ఉందా? లేక ఎండిపోయిందా?",
+   "narration_roman": "Mari innella tharvaatha, aa oota inkaa undhaa? Leka endipoyindhaa?",
    "chapter": 1,
    "search": "Yaganti",
    "visual_type": "ai_image",
@@ -1156,8 +1154,8 @@
    ]
   },
   {
-   "narration": "ఆ ఊటే ఇప్పుడు అగస్త్య పుష్కరిణి. టూరిజం మినిస్ట్రీ రాసింది ఇదే.",
-   "narration_roman": "Aa oote ippudu Agasthya Pushkarini. Tourism ministry raasindhi idhe.",
+   "narration": "ఎండిపోలేదు! గుడి దగ్గరున్న అగస్త్య పుష్కరిణి, ఇప్పటికీ నిండుతూనే ఉంది.",
+   "narration_roman": "Endipoledhu! Gudi dhaggarunna Agasthya Pushkarini, ippatikee ninduthoone undhi.",
    "chapter": 1,
    "search": "Yaganti Umamahesvara temple 87",
    "visual_type": "ai_image",
@@ -1310,8 +1308,8 @@
    }
   },
   {
-   "narration": "రెండు వేల ఏడులో రాజ్యసభలో, మంత్రి ఇచ్చిన లిస్ట్‌లో ఈ రెండూ ఉన్నాయి.",
-   "narration_roman": "Rendu vela edulo Rajyasabhalo, manthri icchina list lo ee rendoo unnaayi.",
+   "narration": "ఇది ఎవరో చెప్పిన మాట కాదు. రెండు వేల ఏడులో, రాజ్యసభలో మంత్రి ఇచ్చిన లిస్ట్‌లోనే ఉంది.",
+   "narration_roman": "Idhi evaro cheppina maata kaadhu. Rendu vela edulo, Rajya Sabhalo manthri icchina list lone undhi.",
    "chapter": 1,
    "search": "Uma-Maheswaraswami Temple Yaganti",
    "visual_type": "ai_image",
@@ -1458,8 +1456,8 @@
    "callout_sub": "బెలూం గుహలు"
   },
   {
-   "narration": "అవి బయటి ప్రపంచానికి తెలిసింది, పంతొమ్మిది వందల ఎనభై రెండులోనే.",
-   "narration_roman": "Avi bayati prapanchaaniki thelisindhi, panthommidhi vandhala enabhai rendulone.",
+   "narration": "వింత ఏంటంటే... పంతొమ్మిది వందల ఎనభై రెండు దాకా, బయటి ప్రపంచానికి వీటి గురించి తెలియదు!",
+   "narration_roman": "Vintha entante... panthommidhi vandhala enabhai rendu dhaakaa, bayati prapanchaaniki veeti gurinchi theliyadhu!",
    "chapter": 1,
    "search": "Belum Caves",
    "visual_type": "ai_image",
@@ -1483,8 +1481,8 @@
    ]
   },
   {
-   "narration": "మొదటి ప్లేస్ మేఘాలయ గుహలది. రెండో ప్లేస్ మన బెలూం గుహలది.",
-   "narration_roman": "Modhati place Meghaalaya guhaladhi. Rendo place mana Beloom guhaladhi.",
+   "narration": "మరి యాగంటి కొండల లోపల కూడా, మనం ఇంకా చూడని దారులు ఉన్నాయా?",
+   "narration_roman": "Mari Yaganti kondala lopala kooda, manam inkaa choodani dhaarulu unnaayaa?",
    "chapter": 1,
    "search": "Belum caves entrance",
    "visual_type": "ai_image",
