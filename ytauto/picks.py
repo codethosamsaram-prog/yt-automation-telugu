@@ -59,6 +59,17 @@ def boards() -> dict[str, str]:
     return out
 
 
+def made() -> set[str]:
+    """Pool topics that have a script already, also one the writer chose by itself: its slug (file name or clip_board) is the topic's id."""
+    out = set()
+    for f in [*(settings.ROOT / "boards").glob("20??-??-??.json"), *(settings.ROOT / "boards" / "queue").glob("*.json")]:
+        try:
+            out |= {f.stem, str(json.loads(f.read_text(encoding="utf-8")).get("clip_board") or "")}
+        except (ValueError, AttributeError):
+            continue
+    return out
+
+
 def waiting() -> dict[str, dict]:
     done = boards()
     return {d: c for d, c in choices().items() if d not in done and not c.get("cannot")}
@@ -75,7 +86,7 @@ def prepare(now: datetime) -> bool:
         print("[picks] today's topics are there already")
         return False
     pool = _read(POOL)
-    got = choose(pool["topics"], {(c.get("topic") or {}).get("id", "") for c in choices().values()})
+    got = choose(pool["topics"], made() | {(c.get("topic") or {}).get("id", "") for c in choices().values()})
     if not got:
         raise RuntimeError("no topic left to offer")
     for t in got:

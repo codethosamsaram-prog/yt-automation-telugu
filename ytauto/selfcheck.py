@@ -296,6 +296,8 @@ def main() -> int:
         bad.append("picks.choose offers a taken topic, or an old one before a new one")
     if [x["id"] for x in _pk.choose([{"id": i, "kind": i[0], "offered": []} for i in ("a1", "a2", "a3", "b1", "c1")], set(), 4)] != ["a1", "b1", "c1", "a2"]:
         bad.append("picks.choose: a mail is not a mix of kinds")
+    if not {f.stem for f in (settings.ROOT / "boards" / "queue").glob("*.json")} <= _pk.made():
+        bad.append("picks.made does not see the scripts we have")
     _ph = _pk.mail_html({"topics": [{"title_en": "What <b>if</b>?", "why": "w", "found": "f"}]}, "https://x/pick.html?d=1&k=2", [])
     if "<b>if</b>" in _ph or "type your own" not in _ph or "d=1&amp;k=2" not in _ph:
         bad.append("picks.mail_html loses the button or lets HTML through")

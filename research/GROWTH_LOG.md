@@ -4,6 +4,11 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 23:31
+- ISRO Short 950 views after 2.5 hours, Titan 371 after 4 (it had 14 earlier), no unanswered comments.
+- Changed: a topic that has a script is no longer offered in the owner's mail. A brief for the first what-if story is in research/briefs/no-sleep-11-days.md.
+- Will see: that video's share still watching at 30 seconds and its new subscribers in 48 hours against Konark (61 %, 2).
+
 ## 2026-12-26 23:19
 - Owner: a daily mail with topics, he taps one or types his own title, and that is made next. Built: ytauto/picks.py, picks.yml (11:30 IST, watchdog as backup),
   the pick page, 28 topics in data/picks/pool.json. First mail 27 December. CLAUDE.md "THE OWNER PICKS".
