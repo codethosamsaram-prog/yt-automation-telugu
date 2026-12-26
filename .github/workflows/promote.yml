@@ -47,9 +47,13 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           GH_TOKEN: ${{ github.token }}
         run: python -m ytauto.facebook post
+      - name: Telegram channel (does nothing until the bot key is saved)
+        if: ${{ !cancelled() }}
+        env: { TG_BOT_TOKEN: "${{ secrets.TG_BOT_TOKEN }}", TG_CHANNEL: "${{ secrets.TG_CHANNEL }}" }
+        run: python -m ytauto.telegram post
       - name: Save
         if: ${{ !cancelled() }}
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
-          for f in data/promote.json data/promote_days.json data/promote_seen.json data/replies.json data/site.json data/facebook.json data/autopublish.json data/daily_guard.json data/results.json data/report_state.json; do git add "$f" 2>/dev/null || true; done
+          for f in data/promote.json data/promote_days.json data/promote_seen.json data/replies.json data/site.json data/facebook.json data/telegram.json data/autopublish.json data/daily_guard.json data/results.json data/report_state.json; do git add "$f" 2>/dev/null || true; done
           git commit -qm "chore(promote): $(TZ=Asia/Kolkata date +'%F %H:%M') [skip ci]" && bash tools/push_retry.sh || true
