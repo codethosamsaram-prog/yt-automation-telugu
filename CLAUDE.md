@@ -562,6 +562,9 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   **No comparisons in a prompt (2026-12-26):** "umbrella-shaped plume" gave a real umbrella in space; describe the shape itself. "Shiva linga" alone became a pot:
   write "one smooth solid upright pillar, straight sides, rounded dome top, on a low round stone base", and pots, jars, lids in `avoid`. A clip in the dark
   (space, night, cave) says that the light stays steady to the end, or it fades to black in 2 seconds.
+  **What this small clip model can do (looked at 60+ clips, 2026-12-26):** good = empty places, water, mist, lamps, one object, one or two people as dark
+  silhouettes or small and from behind. Broken = a hero's face or body up close, animals, gods in a row, palaces, crowds at work, bows being drawn. Those moments
+  are a `still` without `clip`. Naming a city or palace in `moment` makes it appear (Indraprastha came with minarets). Use `clip_from: "still"`: `text` clips drifted most.
 - **How each clip starts: `clip_from` (owner 2026-12-13, mixed mode).** Set it on every `clip` shot:
   - `"text"` (default): text-to-video from the motion prompt. Use for BIG ACTION where the motion matters more than
     exact looks: floods, crowds running, battles, storms, fire.
