@@ -25,5 +25,5 @@ jobs:
       - name: Save what was learned
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
-          for f in data/topic_model.json research/TOPIC_MODEL.md; do [ -f "$f" ] && git add "$f"; done
+          for f in data/telugu_channels.json data/topic_model.json research/TOPIC_MODEL.md; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet || { git commit -qm "Learned which topics get views [skip ci]" && bash tools/push_retry.sh; }
