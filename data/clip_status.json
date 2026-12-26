@@ -18,7 +18,7 @@
   "boards/queue/betaal-heads.json": {
    "board_id": "betaal-heads",
    "done": 0,
-   "total": 8,
+   "total": 5,
    "pct": 0,
    "ready": false
   },
@@ -32,7 +32,7 @@
   "boards/queue/khasi.json": {
    "board_id": "khasi",
    "done": 0,
-   "total": 9,
+   "total": 6,
    "pct": 0,
    "ready": false
   },
@@ -46,7 +46,7 @@
   "boards/queue/padmanabhaswamy.json": {
    "board_id": "padmanabhaswamy",
    "done": 0,
-   "total": 8,
+   "total": 6,
    "pct": 0,
    "ready": false
   },
@@ -59,15 +59,15 @@
   },
   "boards/queue/richest.json": {
    "board_id": "richest",
-   "done": 4,
-   "total": 8,
-   "pct": 50,
+   "done": 2,
+   "total": 5,
+   "pct": 40,
    "ready": false
   },
   "boards/queue/salarjung.json": {
    "board_id": "salarjung",
    "done": 0,
-   "total": 7,
+   "total": 6,
    "pct": 0,
    "ready": false
   },
