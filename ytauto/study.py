@@ -115,9 +115,9 @@ def hot(videos: list[dict], now: datetime) -> list[dict]:
     return sorted(out, key=lambda v: -v["times"])[:HOT]
 
 
-def channel_videos(yt) -> list[dict]:
+def channel_videos(yt, only: list[dict] | None = None) -> list[dict]:
     refs, out = settings.CFG["reference_channels"], []
-    for c in [refs["primary"], *refs.get("comparable", []), *({"name": n, "id": i} for n, i in SMALL.items())]:
+    for c in only or [refs["primary"], *refs.get("comparable", []), *({"name": n, "id": i} for n, i in SMALL.items())]:
         if any(w in c["name"].lower() for w in NEWS):
             continue
         try:

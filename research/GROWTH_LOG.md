@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 22:17
+- Owner: the cloud Claude picks the topics itself, never copies an existing one, and learns from what is getting famous.
+- Changed: new daily step ytauto/topics.py (learn.yml, 11:30): famous full videos of 6 curiosity channels, why they work, 6 new questions of our own in
+  research/NEW_TOPICS.md; code drops ideas close to a famous title, to our topics, or refused by the owner. Rules for the script writer in CLAUDE.md.
+- Will see: 48-hour views and subscribers of the first `whatif` against Konark (220 views, 2 subscribers).
+
 ## 2026-12-26 22:10
 - Owner: no hot news; topics that attract people very much, for example "what if" (petrol runs out, nuclear war, born 2,000 years ago in the Telugu land).
 - Changed: new category `whatif` (CLAUDE.md with its rules, playlist name), 11 topics in research/TOPIC_IDEAS.md. The first script comes next, even with a full queue.

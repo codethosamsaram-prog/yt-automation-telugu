@@ -279,6 +279,15 @@ def main() -> int:
         bad.append("study.fits lets an invented note through")
     if _st._line("see <b>this</b> https://x.y/z `rm`") != "see this rm":
         bad.append("study keeps links or HTML from outside text")
+    from ytauto import topics as _tp   # our own topics, never a famous one in other words (owner 2026-12-26)
+    _id = lambda q: {"question": q, "telugu": "x"}  # noqa: E731
+    _ok = _tp.original([_id("What if the Moon disappeared tomorrow?"), _id("What if petrol ran out?"), _id("What if every well in your village went dry?"),
+                        _id("What if all village wells dried?"), _id("How long could Vijayawada survive without electricity?")], ["What If The Moon Disappeared?"])
+    if [x["question"][:12] for x in _ok] != ["What if ever", "How long cou"]:
+        bad.append("topics.original lets a copied, repeated or refused topic through")
+    _fv = [{"channel": "X", "seconds": 600, "views": n, "title": str(n)} for n in (100, 100, 100, 900)] + [{"channel": "X", "seconds": 40, "views": 99999, "title": "short"}]
+    if [v["views"] for v in _tp.famous(_fv)] != [900]:
+        bad.append("topics.famous picks a Short or a normal video")
     from ytauto import growth as _g
     it = lambda n, v, p, t: {"id": n, "status": {"privacyStatus": p}, "snippet": {"title": t, "resourceId": {"videoId": v}}}  # noqa: E731
     if _g.old_copies([it("1", "a", "private", "X? | A"), it("2", "b", "public", "X? | A"), it("3", "c", "private", "Y? | A"),

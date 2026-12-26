@@ -286,6 +286,12 @@ top-level `"category"`: one of the ids below. Phase A's 5 topic ideas must span 
 
 **WHAT IF RULES (owner 2026-12-26).** The next new script is a `whatif`, before the local list, and this FIRST one is written even when the
 queue is full, with the lowest free `queue_order`; after that about every third new script, only when there is room, never two in a row. The PROOF RULES stay: the question is imagined, the answer is not.
+- **Choosing the topic (owner 2026-12-26: "don't copy the already existed topics but learn from the topics that are getting famous").** You choose, without
+  asking him. Start from the newest days of `research/NEW_TOPICS.md` (`ytauto/topics.py`, daily 11:30 IST: why videos get famous now, and new questions made
+  from that); the list in TOPIC_IDEAS.md is only a reserve, many of its questions exist on other channels. Learn the PULL (a fear, a number, my body, my
+  town), never take the question, title, story order or pictures. Search the web and YouTube for your question in Telugu and English first: if a well-watched
+  video already asks it, change the question until it is ours, or take the next. Write in the commit message which pull you used and what you searched.
+- The growth manager may name one of these as `timely`, or wish for a pull in `note_writer`, after comparing our own `whatif` numbers.
 - Every consequence comes from an opened source (a study, a history book, a government figure). Say once, early, that this is an imagined situation; say
   "scientists estimate" for estimates; where studies disagree, say so. Never write it so that a viewer could think it is happening now.
 - Tell it as a clock the viewer lives through ("first hour, first night, day 10, year 1") with one Telugu family or town, not as a list of facts.

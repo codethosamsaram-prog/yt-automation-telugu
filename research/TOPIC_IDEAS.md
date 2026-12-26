@@ -23,7 +23,8 @@ Never retell a video a reference channel already made (ThinkDeep: Greyhounds). T
 
 The owner named three EXAMPLES of the kind he likes and said not to use them: petrol runs out, nuclear war, born 2,000 years ago. Never write those three.
 Strike a line through a topic once it has a board. Nothing here is researched yet: prove everything, drop a topic when strong sources are missing.
-If the owner has picked one, it is marked PICKED and comes first; otherwise take them in this order.
+RESERVE only since 2026-12-26: the owner wants topics nobody else has, and most of these questions already exist on big channels. Take the newest good idea in
+`research/NEW_TOPICS.md` first; use one of these only with a question and an angle of our own.
 
 1. What if all humans vanished tomorrow? Hyderabad after 1 day, 1 year, 100 years
 2. What if you did not sleep for 11 days? (a real student did, 1964)
