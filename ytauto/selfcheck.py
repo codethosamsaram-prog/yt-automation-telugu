@@ -294,11 +294,13 @@ def main() -> int:
     _pt = [{"id": i, "offered": o} for i, o in (("old", ["2026-12-20"]), ("new", []), ("soon", ["2026-12-28"]), ("mine", []), ("older", ["2026-12-10"]))]
     if [x["id"] for x in _pk.choose(_pt, {"mine"})] != ["new", "older", "old", "soon"]:
         bad.append("picks.choose offers a taken topic, or an old one before a new one")
+    if [x["id"] for x in _pk.choose([{"id": i, "kind": i[0], "offered": []} for i in ("a1", "a2", "a3", "b1", "c1")], set(), 4)] != ["a1", "b1", "c1", "a2"]:
+        bad.append("picks.choose: a mail is not a mix of kinds")
     _ph = _pk.mail_html({"topics": [{"title_en": "What <b>if</b>?", "why": "w", "found": "f"}]}, "https://x/pick.html?d=1&k=2", [])
     if "<b>if</b>" in _ph or "type your own" not in _ph or "d=1&amp;k=2" not in _ph:
         bad.append("picks.mail_html loses the button or lets HTML through")
     _pool = _pk._read(_pk.POOL)["topics"]
-    if len({x["id"] for x in _pool}) != len(_pool) or any(not x.get(k) for x in _pool for k in ("title_en", "title_te", "why", "found")) \
+    if len({x["id"] for x in _pool}) != len(_pool) or any(not x.get(k) for x in _pool for k in ("kind", "title_en", "title_te", "why", "found")) \
             or any(re.search(r"[\u0c00-\u0c7f]", x["title_en"] + x["why"]) or _tp0.REFUSED.search(x["title_en"] + x["why"]) for x in _pool):
         bad.append("picks: the topic pool has a broken, double or refused topic")
     from ytauto import topics as _tp   # our own topics, never a famous one in other words (owner 2026-12-26)

@@ -293,6 +293,12 @@ strong sources can't carry it, write the nearest story they can carry and say so
 No choice waiting = work as usual; never wait for him, never ask. The old choice files in `boards/` are history. **Who fills the pool:** when `picks open` says LOW, the growth
 worker's next run adds 8 topics to `data/picks/pool.json` as its one improvement (WHAT IF RULES below; `found` = what YouTube really showed, never guessed; English in `title_en` and `why`).
 
+**Every mail is a MIX (owner, same day: "not only the what if topics, also good topics", secret experiments, secret operations, "more and more").** `kind` of a pool topic: `whatif`,
+`secret` (operations, spies), `experiment`, `mystery`, `escape`, `heist`, `survival`, `disaster`, or a new one. When you add 8: at most 3 `whatif`, at least 4 kinds, true stories with
+documents behind them (opened files, court papers, museum pages, books). His own words (Nazi experiments, a Russian secret operation) were EXAMPLES: bring others of that kind. Tell
+crimes and wars for what they were: no praise, no gore, no invented conspiracy; where experts doubt a famous version, say so. No running court case, no politics of today. Board
+`category`: `history`, `heroes` or `whatif`, whichever fits. Seen on YouTube 26 Dec and already taken in Telugu: Alcatraz, D.B. Cooper, MH370, Dyatlov, Ravindra Kaushik, Operation Cactus, Tutankhamun.
+
 **WHAT IF RULES (owner 2026-12-26).** The next new script is a `whatif`, before the local list, and this FIRST one is written even when the
 queue is full, with the lowest free `queue_order`; after that about every third new script, only when there is room, never two in a row. The PROOF RULES stay: the question is imagined, the answer is not.
 - **Choosing the topic (owner 2026-12-26: "don't copy the already existed topics but learn from the topics that are getting famous").** You choose, without

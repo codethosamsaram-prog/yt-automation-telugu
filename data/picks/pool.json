@@ -8,7 +8,8 @@
    "why": "A student really did it in 1964. Everyone knows how one sleepless night feels.",
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "heart-stopped-ice",
@@ -17,7 +18,8 @@
    "why": "A woman really came back in 1999. Death, then a second chance.",
    "found": "No popular video found, in any language",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "survival"
   },
   {
    "id": "last-baby",
@@ -26,7 +28,8 @@
    "why": "The story of the last child on Earth: schools close, then cities, then silence.",
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "fall-33000-feet",
@@ -35,7 +38,8 @@
    "why": "A woman really survived it in 1972. How?",
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "survival"
   },
   {
    "id": "water-gone-one-day",
@@ -44,7 +48,8 @@
    "why": "Hour by hour: taps, hospitals, then your own body.",
    "found": "No popular video found, in any language",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "humans-vanish",
@@ -53,7 +58,8 @@
    "why": "A big city empty after 1 day, 1 year and 100 years. The strongest pictures.",
    "found": "Others have made it: needs our own angle",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "internet-30-days",
@@ -62,7 +68,8 @@
    "why": "Payments, trains, hospitals: what breaks first?",
    "found": "Others have made it: needs our own angle",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "gold-shared",
@@ -71,7 +78,8 @@
    "why": "How many grams would YOU get? The answer surprises people.",
    "found": "No popular video found, in any language",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "dark-room-month",
@@ -80,7 +88,8 @@
    "why": "Real experiments show what the mind starts to see.",
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "day-48-hours",
@@ -89,7 +98,8 @@
    "why": "Your sleep breaks first, then the weather.",
    "found": "No popular video found, in any language",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "human-hibernation",
@@ -98,7 +108,8 @@
    "why": "Space scientists really study this for the trip to Mars.",
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "lightning-7-times",
@@ -107,7 +118,8 @@
    "why": "It happened to one real man. Bad luck, or is there a reason?",
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "survival"
   },
   {
    "id": "coma-19-years",
@@ -116,7 +128,8 @@
    "why": "A real man did. The baby he remembered was a grown-up.",
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "survival"
   },
   {
    "id": "war-nobody-told",
@@ -125,7 +138,8 @@
    "why": "A real soldier kept fighting alone until 1974.",
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "survival"
   },
   {
    "id": "rain-million-years",
@@ -134,7 +148,8 @@
    "why": "Earth really had about two million very wet years, just before the dinosaurs took over.",
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "frozen-virus",
@@ -143,7 +158,8 @@
    "why": "Scientists really woke one in a lab. It infects only tiny amoebas... for now.",
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "never-forget",
@@ -152,7 +168,8 @@
    "why": "A few real people remember every single day of their life. A gift or a curse?",
    "found": "No popular video found, in any language",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "live-200-years",
@@ -161,7 +178,8 @@
    "why": "Jobs, marriage, family, crowds: everything changes.",
    "found": "Others have made it: needs our own angle",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "mars-no-return",
@@ -170,7 +188,8 @@
    "why": "First day, first year, last message home.",
    "found": "Others have made it: needs our own angle",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "last-minutes",
@@ -179,7 +198,8 @@
    "why": "The question everyone has and nobody asks. Told gently, only from medical studies.",
    "found": "Others have made it: needs our own angle",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "moon-gone",
@@ -188,7 +208,8 @@
    "why": "Dark nights, weak tides, and a planet that slowly starts to wobble.",
    "found": "Others have made it: needs our own angle",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "earth-stops",
@@ -197,7 +218,8 @@
    "why": "The first five seconds are the worst.",
    "found": "Others have made it: needs our own angle",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "sun-out",
@@ -206,7 +228,8 @@
    "why": "For eight minutes nobody would even know.",
    "found": "Others have made it: needs our own angle",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "asteroid-india",
@@ -215,7 +238,8 @@
    "why": "A real spacecraft already pushed one away in 2022. Would there be time?",
    "found": "Others have made it: needs our own angle",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "no-money",
@@ -224,7 +248,8 @@
    "why": "What would a doctor, a farmer and a rich man do on day one?",
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "all-volcanoes",
@@ -233,7 +258,8 @@
    "why": "One eruption in 1815 already took away a whole summer.",
    "found": "Others have made it: needs our own angle",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "no-insects",
@@ -242,7 +268,8 @@
    "why": "It sounds nice for one week. Then the food runs out.",
    "found": "Others have made it: needs our own angle",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [],
+   "kind": "whatif"
   },
   {
    "id": "sun-never-sets",
@@ -250,6 +277,157 @@
    "title_te": "ఇక రాత్రే రాకపోతే?!",
    "why": "No sleep, no stars. Some towns already live like this for weeks.",
    "found": "No popular video found, in any language",
+   "checked": "2026-12-26",
+   "offered": [],
+   "kind": "whatif"
+  },
+  {
+   "id": "nanda-devi-device",
+   "kind": "secret",
+   "title_en": "The CIA lost a secret plutonium device on an Indian mountain",
+   "title_te": "హిమాలయాల్లో CIA పోగొట్టుకున్న రహస్య పరికరం!",
+   "why": "In 1965 India and the CIA climbed Nanda Devi to spy on China. The device was never found.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "stole-submarine",
+   "kind": "secret",
+   "title_en": "How the CIA secretly stole a sunken Soviet submarine",
+   "title_te": "సముద్రం అడుగున రష్యా సబ్‌మెరైన్‌ని దొంగిలించిన CIA!",
+   "why": "A giant ship, a fake story about sea mining, and a claw 5 km deep.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "mind-control",
+   "kind": "experiment",
+   "title_en": "The secret experiment to control the human mind",
+   "title_te": "మనిషి మెదడుని కంట్రోల్ చేసే రహస్య ప్రయోగం!",
+   "why": "The CIA tested drugs on people who did not know, then burned the files.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "dead-man-spy",
+   "kind": "secret",
+   "title_en": "The dead man who fooled Hitler",
+   "title_te": "హిట్లర్‌ని మోసం చేసిన శవం!",
+   "why": "In 1943 a body with fake secret letters changed where an army waited.",
+   "found": "No popular video found, in any language",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "cat-spy",
+   "kind": "experiment",
+   "title_en": "The cat that was turned into a spy",
+   "title_te": "గూఢచారిగా మారిన పిల్లి!",
+   "why": "The CIA really put a microphone inside a cat in the 1960s.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "india-1974-secret",
+   "kind": "secret",
+   "title_en": "The secret India hid from the whole world in 1974",
+   "title_te": "1974లో ప్రపంచానికి తెలియకుండా ఇండియా దాచిన రహస్యం!",
+   "why": "Only about 75 people knew what was being dug in the desert.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "ghazi-vizag",
+   "kind": "secret",
+   "title_en": "The Pakistani submarine lying under the sea at Vizag",
+   "title_te": "వైజాగ్ సముద్రం అడుగున పాకిస్తాన్ సబ్‌మెరైన్!",
+   "why": "It came for one Indian ship in 1971. How it sank is still argued about.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "fake-prison",
+   "kind": "experiment",
+   "title_en": "The fake prison that turned students cruel in 6 days",
+   "title_te": "ఆరు రోజుల్లో స్టూడెంట్స్‌ని క్రూరంగా మార్చిన జైలు!",
+   "why": "Planned for two weeks in 1971, stopped after six days. Was the experiment itself honest?",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "shock-button",
+   "kind": "experiment",
+   "title_en": "Would you hurt a stranger if a scientist ordered you?",
+   "title_te": "ఆర్డర్ ఇస్తే... తెలియని మనిషికి షాక్ కొడతారా?!",
+   "why": "In a famous 1960s test, most ordinary people went to the last button.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "mouse-paradise",
+   "kind": "experiment",
+   "title_en": "The mouse paradise where everyone died",
+   "title_te": "ఎలుకల స్వర్గం... చివరికి ఒక్కటీ మిగల్లేదు!",
+   "why": "Free food, no enemies, no sickness. Why did they all disappear?",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "psychic-spies",
+   "kind": "experiment",
+   "title_en": "The spies who were paid to see with their minds",
+   "title_te": "కళ్ళు మూసుకుని శత్రువుని చూసే గూఢచారులు!",
+   "why": "The US army and CIA ran it for about 20 years. Did it ever work?",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "ghost-army",
+   "kind": "secret",
+   "title_en": "The army of balloons that fooled the enemy",
+   "title_te": "శత్రువుని బోల్తా కొట్టించిన బెలూన్ల సైన్యం!",
+   "why": "Artists, rubber tanks and loudspeakers against real soldiers.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "eiffel-sold",
+   "kind": "heist",
+   "title_en": "The man who sold the Eiffel Tower",
+   "title_te": "ఈఫిల్ టవర్‌ని అమ్మేసిన మోసగాడు!",
+   "why": "He did it in 1925, and then came back to try again.",
+   "found": "Big in English, no big Telugu video found",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "diamond-vault",
+   "kind": "heist",
+   "title_en": "The sandwich that ruined the biggest diamond robbery",
+   "title_te": "వేల వజ్రాల దోపిడీని పట్టించిన శాండ్‌విచ్!",
+   "why": "Ten locks were beaten. A bag of rubbish was not.",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": []
+  },
+  {
+   "id": "tunnel-57",
+   "kind": "escape",
+   "title_en": "57 people, one secret tunnel under the Berlin Wall",
+   "title_te": "బెర్లిన్ గోడ కింద సొరంగం... 57 మంది తప్పించుకున్నారు!",
+   "why": "Students dug for months in 1964, a few steps from the guards.",
+   "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
    "offered": []
   }

@@ -32,8 +32,15 @@ def _write(p, d) -> None:
 
 def choose(topics: list[dict], taken: set[str], n: int = A_DAY) -> list[dict]:
     """New ones first in the pool's order, then the ones offered longest ago (so no mail is ever empty); never one he already took."""
-    free = [t for t in topics if t["id"] not in taken]
-    return sorted(free, key=lambda t: t["offered"][-1] if t["offered"] else "")[:n]
+    left = sorted((t for t in topics if t["id"] not in taken), key=lambda t: t["offered"][-1] if t["offered"] else "")
+    out: list[dict] = []
+    while left and len(out) < n:          # a mix in every mail (owner, same day): the kind this mail has least of, among equally fresh ones
+        age = left[0]["offered"][-1:]
+        same = [t for t in left if t["offered"][-1:] == age]
+        t = min(same, key=lambda t: sum(o.get("kind") == t.get("kind") for o in out))
+        out.append(t)
+        left.remove(t)
+    return out
 
 
 def choices() -> dict[str, dict]:
