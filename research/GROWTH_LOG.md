@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 22:34
+- Found: the Titan Short had 14 views, then 228 about 40 minutes later; ISRO 391 after 90 minutes. YouTube starts some Shorts late.
+- Found: the daily study had saved nothing since 25 December (a busy Gemini used up its 15 minutes and everything was lost); the first run of the
+  topic step crashed. Changed: time limits inside the study, so what is found is saved; topics run first; both faults have tests.
+- For the manager: never call a Short weak before 24 hours. A very low number in the first hours says nothing about the story.
+
 ## 2026-12-26 22:17
 - Owner: the cloud Claude picks the topics itself, never copies an existing one, and learns from what is getting famous.
 - Changed: new daily step ytauto/topics.py (learn.yml, 11:30): famous full videos of 6 curiosity channels, why they work, 6 new questions of our own in

@@ -121,6 +121,7 @@ def main() -> int:
     if len(top) < 5:
         print("::warning::[topics] too few famous videos found today")
         return 1
+    study.allow(330)
     mine = ours() + [i["question"] for d in days for i in d["ideas"]]
     d = study._ask([{"text": ASK % (IDEAS, "\n".join(f"- {study._line(v['title'])[:110]} ({v['times']}x normal)" for v in top), "\n".join(f"- {t}" for t in mine))}])
     ideas = original(d.get("ideas") or [], [v["title"] for v in top] + [str(g) for g in d.get("gists") or []] + mine)

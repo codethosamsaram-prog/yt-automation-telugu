@@ -277,6 +277,15 @@ def main() -> int:
         bad.append("study.trending cannot read GitHub's page")
     if [_st.fits(t, n) for t, n in (("a 0:15, b 0:45", 1735), ("a 1:02, end 9:54", 693), ("none", 600), ("end 15:00", 600))] != [False, True, False, False]:
         bad.append("study.fits lets an invented note through")
+    if [_st.length(x) for x in ("PT11M40S", "P0D", "P1DT2H", "", "PT45S")] != [700, 0, 93600, 0, 45]:
+        bad.append("study.length cannot read a stream's length")
+    _st.allow(5)
+    try:
+        _st._ask([])
+        bad.append("study._ask goes on after its time is over")
+    except RuntimeError:
+        pass
+    _st.UNTIL[0] = float("inf")
     if _st._line("see <b>this</b> https://x.y/z `rm`") != "see this rm":
         bad.append("study keeps links or HTML from outside text")
     from ytauto import topics as _tp   # our own topics, never a famous one in other words (owner 2026-12-26)

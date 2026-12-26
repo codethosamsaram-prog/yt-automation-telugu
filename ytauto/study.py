@@ -57,15 +57,26 @@ Answer as JSON: {"picks": [{"repo": "<owner/name exactly as given>", "does": "<w
 """
 
 
+UNTIL = [float("inf")]                     # the clock time at which _ask gives up
+
+
+def allow(seconds: float) -> None:
+    """The questions from here on share this many seconds. Without it a busy Gemini ate the whole job, and nothing was saved (26 Dec)."""
+    UNTIL[0] = time.monotonic() + seconds
+
+
 def _ask(parts: list[dict]) -> dict:
     """One JSON answer from the first Gemini model that has free quota left."""
     last = ""
     for model in MODELS:
         for wait in (0, 65):                 # a long video can fill the free per-minute limit
+            left = UNTIL[0] - time.monotonic() - wait
+            if left < 20:
+                raise RuntimeError(f"no time left; {last}")
             time.sleep(wait)
             try:
                 r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                                  headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=280,
+                                  headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=min(280, left),
                                   json={"contents": [{"role": "user", "parts": parts}],
                                         "generationConfig": {"responseMimeType": "application/json", "mediaResolution": "MEDIA_RESOLUTION_LOW"}})
             except requests.RequestException as exc:
@@ -115,6 +126,12 @@ def hot(videos: list[dict], now: datetime) -> list[dict]:
     return sorted(out, key=lambda v: -v["times"])[:HOT]
 
 
+def length(iso: str) -> int:
+    """Seconds of YouTube's duration; 0 for a stream that has not started ("P0D")."""
+    m = re.fullmatch(r"P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?", iso or "")
+    return sum(int(x or 0) * n for x, n in zip(m.groups(), (86400, 3600, 60, 1))) if m else 0
+
+
 def channel_videos(yt, only: list[dict] | None = None) -> list[dict]:
     refs, out = settings.CFG["reference_channels"], []
     for c in only or [refs["primary"], *refs.get("comparable", []), *({"name": n, "id": i} for n, i in SMALL.items())]:
@@ -126,8 +143,7 @@ def channel_videos(yt, only: list[dict] | None = None) -> list[dict]:
             print(f"[study] {c['name']}: {str(exc)[:120]}")
             continue
         for v in yt.videos().list(part="snippet,contentDetails,statistics", id=",".join(i["contentDetails"]["videoId"] for i in items)).execute()["items"]:
-            h, m, s = (int(x or 0) for x in re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", v["contentDetails"].get("duration", "PT0S")).groups())
-            out.append({"id": v["id"], "channel": c["name"], "title": v["snippet"]["title"], "at": v["snippet"]["publishedAt"].replace("Z", "+00:00"), "seconds": h * 3600 + m * 60 + s,
+            out.append({"id": v["id"], "channel": c["name"], "title": v["snippet"]["title"], "at": v["snippet"]["publishedAt"].replace("Z", "+00:00"), "seconds": length(v["contentDetails"].get("duration", "")),
                         "views": int(v["statistics"].get("viewCount", 0))})
     return out
 
@@ -247,6 +263,7 @@ def main() -> int:
         print("[study] done today already")
         return 0
     videos, picks, failed, rising = [], [], [], []
+    allow(600)                             # the workflow stops this step at 900 s
     try:
         every = channel_videos(uploader.service())
         rising = hot(every, now)
@@ -262,6 +279,7 @@ def main() -> int:
         failed.append(f"videos: {str(exc)[:200]}")
     try:
         found = repos(set(st["repos"]), now)
+        allow(180)
         picks = judge(found)
         st["repos"] += [x["repo"] for x in found]
     except Exception as exc:  # noqa: BLE001
