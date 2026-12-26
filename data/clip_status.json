@@ -24,10 +24,10 @@
   },
   "boards/queue/gandikota.json": {
    "board_id": "gandikota",
-   "done": 0,
+   "done": 9,
    "total": 9,
-   "pct": 0,
-   "ready": false
+   "pct": 100,
+   "ready": true
   },
   "boards/queue/khasi.json": {
    "board_id": "khasi",
