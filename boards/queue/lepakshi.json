@@ -1283,9 +1283,12 @@
    "visual": "File:LPK23 Lepakshi - Jatayu sculpture overlooking village.jpg",
    "shots": [
     {
-     "search": "File:LPK23 Lepakshi - Jatayu sculpture overlooking village.jpg",
+     "search": "File:Jatayu Park at Lepakhi.jpg",
      "pick": 1,
-     "motion": "pan_left"
+     "motion": "pan_left",
+     "sources": [
+      "wikimedia"
+     ]
     },
     {
      "search": "File:Aerial view of the main temple complex.jpg",
@@ -1304,9 +1307,12 @@
    "visual": "File:The Famous Hanging Pillar , Veerabhadra Temple, Lepakshi 06.jpg",
    "shots": [
     {
-     "search": "File:The Famous Hanging Pillar , Veerabhadra Temple, Lepakshi 06.jpg",
+     "search": "File:Hanging Pillar Of Lepakshi.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
@@ -1334,9 +1340,12 @@
    "visual": "File:Lepakshi Temple - Sita's footprint.jpg",
    "shots": [
     {
-     "search": "File:Lepakshi Temple - Sita's footprint.jpg",
+     "search": "File:VEERABHADRA TEMPLE INSIDE FOOT STEP.jpg",
      "pick": 1,
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "sources": [
+      "wikimedia"
+     ]
     },
     {
      "still": {
@@ -1675,9 +1684,12 @@
    "visual": "File:Aerial view of the main temple complex.jpg",
    "shots": [
     {
-     "search": "File:Aerial view of the main temple complex.jpg",
+     "search": "File:Lepakshi temple entrance steps.jpg",
      "pick": 1,
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
@@ -1836,15 +1848,21 @@
    "visual": "File:Virabhadra temple sculpture.JPG",
    "shots": [
     {
-     "search": "File:Virabhadra temple sculpture.JPG",
+     "search": "File:Carved pillars at Lepakshi.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     },
     {
-     "search": "File:VEERABHADRA TEMPLE INSIDE PILLARS.jpg",
+     "search": "File:87-LepakshiEmsembleOfGods.jpg",
      "pick": 1,
      "motion": "zoom_out",
-     "cue": "మండపాలు"
+     "cue": "మండపాలు",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
@@ -1964,9 +1982,12 @@
    "visual": "File:VEERABHADRA TEMPLE INSIDE PILLARS.jpg",
    "shots": [
     {
-     "search": "File:VEERABHADRA TEMPLE INSIDE PILLARS.jpg",
+     "search": "File:CARVED PILLARS LEPAKSHI TEMPLE AP - panoramio.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
@@ -1979,9 +2000,12 @@
    "visual": "File:Virabhadra temple sculpture.JPG",
    "shots": [
     {
-     "search": "File:Virabhadra temple sculpture.JPG",
+     "search": "File:86-LepakshiKartikeya.jpg",
      "pick": 1,
-     "motion": "pan_left"
+     "motion": "pan_left",
+     "sources": [
+      "wikimedia"
+     ]
     },
     {
      "search": "File:Celestial Dancer , Veerabhadra Temple, Lepakshi.jpg",
@@ -2023,9 +2047,12 @@
    "visual": "File:Celestial Dancer , Veerabhadra Temple, Lepakshi.jpg",
    "shots": [
     {
-     "search": "File:Celestial Dancer , Veerabhadra Temple, Lepakshi.jpg",
+     "search": "File:85-LepakshiDrumPlayer.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     },
     {
      "still": {
@@ -2090,9 +2117,12 @@
    "visual": "File:Ceiling paint showing stories on Lepakshi temple ceiling.JPG",
    "shots": [
     {
-     "search": "File:Ceiling paint showing stories on Lepakshi temple ceiling.JPG",
+     "search": "File:Ceiling painting 13, Lepakshi.JPG",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     },
     {
      "still": {
@@ -2259,9 +2289,12 @@
    "visual": "File:Ceiling painting 1, Lepakshi.JPG",
    "shots": [
     {
-     "search": "File:Ceiling painting 1, Lepakshi.JPG",
+     "search": "File:Another painting.jpg",
      "pick": 1,
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
@@ -2373,9 +2406,12 @@
    "visual": "File:Inside View, Lepakshi.jpg",
    "shots": [
     {
-     "search": "File:Inside View, Lepakshi.jpg",
+     "search": "File:VEERABHADRA TEMPLE INSIDE ENTRANCE.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     },
     {
      "still": {
@@ -2404,9 +2440,12 @@
    "visual": "File:VEERABHADRA TEMPLE INSIDE PILLARS.jpg",
    "shots": [
     {
-     "search": "File:VEERABHADRA TEMPLE INSIDE PILLARS.jpg",
+     "search": "File:Natya Mandap , Veerabhadra Temple, Lepakshi 10.jpg",
      "pick": 1,
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
@@ -2419,9 +2458,12 @@
    "visual": "File:The Famous Hanging Pillar , Veerabhadra Temple, Lepakshi 06.jpg",
    "shots": [
     {
-     "search": "File:The Famous Hanging Pillar , Veerabhadra Temple, Lepakshi 06.jpg",
+     "search": "File:84-LepakshiPillar.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
@@ -2469,9 +2511,12 @@
    "visual": "File:The Famous Hanging Pillar , Veerabhadra Temple, Lepakshi 06.jpg",
    "shots": [
     {
-     "search": "File:The Famous Hanging Pillar , Veerabhadra Temple, Lepakshi 06.jpg",
+     "search": "File:Hanging Pillar, Veerabhadra Temple, Lepakshi, Andhra Pradesh, India (2006).jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     },
     {
      "still": {
@@ -2564,9 +2609,12 @@
    "visual": "File:VEERABHADRA TEMPLE INSIDE PILLARS.jpg",
    "shots": [
     {
-     "search": "File:VEERABHADRA TEMPLE INSIDE PILLARS.jpg",
+     "search": "File:HanggingPiller VeerabhadraTemple Lepakshi.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
@@ -2627,9 +2675,12 @@
    "visual": "File:Natya Mandap , Veerabhadra Temple, Lepakshi.jpg",
    "shots": [
     {
-     "search": "File:Natya Mandap , Veerabhadra Temple, Lepakshi.jpg",
+     "search": "File:Carved ceiling.jpg",
      "pick": 1,
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
@@ -2851,9 +2902,12 @@
    "visual": "File:The Famous Hanging Pillar , Veerabhadra Temple, Lepakshi 06.jpg",
    "shots": [
     {
-     "search": "File:The Famous Hanging Pillar , Veerabhadra Temple, Lepakshi 06.jpg",
+     "search": "File:83-LepakshiPillar.jpg",
      "pick": 1,
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
@@ -3412,9 +3466,12 @@
    "visual": "File:Nagalinga Closeup, Lepakshi.jpg",
    "shots": [
     {
-     "search": "File:Nagalinga Closeup, Lepakshi.jpg",
+     "search": "File:Naga Linga, Lepakshi, AP.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 104
@@ -3460,9 +3517,12 @@
    "visual": "File:Lepakshi (kalahasthi mahatyam).jpg",
    "shots": [
     {
-     "search": "File:Lepakshi (kalahasthi mahatyam).jpg",
+     "search": "File:An elephant and a devotee worshipping shivalinga.jpg",
      "pick": 1,
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "sources": [
+      "wikimedia"
+     ]
     },
     {
      "still": {
@@ -3569,9 +3629,12 @@
    "visual": "File:Front side of Veerabhadra Temple, Lepakshi.jpg",
    "shots": [
     {
-     "search": "File:Front side of Veerabhadra Temple, Lepakshi.jpg",
+     "search": "File:VEERABHADRA SWAMY TEMPLE ENTRANCE.jpg",
      "pick": 1,
-     "motion": "pan_left"
+     "motion": "pan_left",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 111
@@ -3611,9 +3674,12 @@
    "visual": "File:Incomplete Marriage Hall at Veerabhadra temple, Lepakashi.jpg",
    "shots": [
     {
-     "search": "File:Incomplete Marriage Hall at Veerabhadra temple, Lepakashi.jpg",
+     "search": "File:Incomplete side of Veerabhadra Temple, Lepakshi.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 113
@@ -3847,9 +3913,12 @@
    "visual": "File:Lepakshi and Veerabhadra Temple 1951.jpg",
    "shots": [
     {
-     "search": "File:Lepakshi and Veerabhadra Temple 1951.jpg",
+     "search": "File:A view of Virabhadra temple in lepakshi.JPG",
      "pick": 1,
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 123
@@ -3890,15 +3959,21 @@
    "visual": "File:Like the Parthenon Veerabhadra Temple, Lepakshi.jpg",
    "shots": [
     {
-     "search": "File:Like the Parthenon Veerabhadra Temple, Lepakshi.jpg",
+     "search": "File:Siva-parvathi-kalyanam.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     },
     {
-     "search": "File:Shiva Parvati wedding mural Veerabhadra Temple Lepakshi Andhra Pradesh.jpg",
+     "search": "File:Lepakshi Kalyana Mantapa 9115.jpg",
      "pick": 1,
      "motion": "pan_left",
-     "cue": "పెళ్లి"
+     "cue": "పెళ్లి",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 125
@@ -3947,9 +4022,12 @@
    "visual": "File:Our answer to the Parthenon Kalyana Mandapam at the Veerabhadra Temple, Lepakshi.jpg",
    "shots": [
     {
-     "search": "File:Our answer to the Parthenon Kalyana Mandapam at the Veerabhadra Temple, Lepakshi.jpg",
+     "search": "File:Kalyana Mandapa.JPG",
      "pick": 1,
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "sources": [
+      "wikimedia"
+     ]
     },
     {
      "footage": "blue sky clouds timelapse",
@@ -3969,9 +4047,12 @@
    "visual": "File:Incomplete Marriage Hall at Veerabhadra temple, Lepakashi.jpg",
    "shots": [
     {
-     "search": "File:Incomplete Marriage Hall at Veerabhadra temple, Lepakashi.jpg",
+     "search": "File:Pillars of Incomplete Marriage Hall Veerabhadra temple, Lepakashi.jpg",
      "pick": 1,
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 128
@@ -3985,9 +4066,12 @@
    "visual": "File:Remains of a temple on the back side.jpg",
    "shots": [
     {
-     "search": "File:Remains of a temple on the back side.jpg",
+     "search": "File:COURTYARD LEPAKSHI TEMPLE AP - panoramio.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 129
@@ -4034,9 +4118,12 @@
    "visual": "File:Aerial view of the main temple complex.jpg",
    "shots": [
     {
-     "search": "File:Aerial view of the main temple complex.jpg",
+     "search": "File:Lepakashi.jpg",
      "pick": 1,
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 131
@@ -4078,15 +4165,21 @@
    "visual": "File:LPK19-82-Lepakshi-Monolithic Nandi statue 0730.jpg",
    "shots": [
     {
-     "search": "File:LPK19-82-Lepakshi-Monolithic Nandi statue 0730.jpg",
+     "search": "File:Basavannah Temple 02.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     },
     {
-     "search": "File:Front side of Veerabhadra Temple, Lepakshi.jpg",
+     "search": "File:Lepakshi temple entrance.jpg",
      "pick": 1,
      "motion": "pan_right",
-     "cue": "గుడి"
+     "cue": "గుడి",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 133
@@ -4181,15 +4274,21 @@
    "visual": "File:VEERABHADRA TEMPLE INSIDE PILLARS.jpg",
    "shots": [
     {
-     "search": "File:VEERABHADRA TEMPLE INSIDE PILLARS.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:The Famous Hanging Pillar , Veerabhadra Temple, Lepakshi 06.jpg",
+     "search": "File:Beaurifully carved pillar.jpg",
      "pick": 1,
      "motion": "zoom_in",
-     "cue": "రెండు"
+     "sources": [
+      "wikimedia"
+     ]
+    },
+    {
+     "search": "File:A pillar carved in a pillar.jpg",
+     "pick": 1,
+     "motion": "zoom_in",
+     "cue": "రెండు",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 137
@@ -4231,15 +4330,21 @@
    "visual": "File:The Famous Hanging Pillar , Veerabhadra Temple, Lepakshi 06.jpg",
    "shots": [
     {
-     "search": "File:The Famous Hanging Pillar , Veerabhadra Temple, Lepakshi 06.jpg",
+     "search": "File:Another carved pillar.jpg",
      "pick": 1,
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "sources": [
+      "wikimedia"
+     ]
     },
     {
-     "search": "File:Natya Mandap , Veerabhadra Temple, Lepakshi.jpg",
+     "search": "File:Beautifully carved pillars.jpg",
      "pick": 1,
      "motion": "zoom_in",
-     "cue": "శిల్పుల"
+     "cue": "శిల్పుల",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 139
@@ -4253,9 +4358,12 @@
    "visual": "File:Aerial view of the main temple complex.jpg",
    "shots": [
     {
-     "search": "File:Aerial view of the main temple complex.jpg",
+     "search": "File:Naga Lingam Lepakshi Temple Hindupur 3.jpg",
      "pick": 1,
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 140

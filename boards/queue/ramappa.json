@@ -1984,9 +1984,12 @@
    "visual": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 32.jpg",
    "shots": [
     {
-     "search": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 32.jpg",
+     "search": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 29.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     },
     {
      "search": "File:Damsels @Ramappa temple.jpg",
@@ -2606,10 +2609,13 @@
      "motion": "zoom_in"
     },
     {
-     "search": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 05.jpg",
+     "search": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 27.jpg",
      "pick": 1,
      "motion": "zoom_in",
-     "cue": "గోడ"
+     "cue": "గోడ",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 70
@@ -3036,9 +3042,12 @@
    "visual": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 01.jpg",
    "shots": [
     {
-     "search": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 01.jpg",
+     "search": "File:Ramappa Temple, Palampet - Mandapa entrance and bracket figures (2025).jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 87
@@ -3057,10 +3066,13 @@
      "motion": "zoom_in"
     },
     {
-     "search": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 191.jpg",
+     "search": "File:Vimana.JPG",
      "pick": 1,
      "motion": "zoom_out",
-     "cue": "ఇటుకలు"
+     "cue": "ఇటుకలు",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 88
@@ -3684,9 +3696,12 @@
    "visual": "File:Ramappa Temple 1917.jpg",
    "shots": [
     {
-     "search": "File:Ramappa Temple 1917.jpg",
+     "search": "File:13th century Ramappa temple and monuments, Palampet Telangana - 108.jpg",
      "pick": 1,
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 111
@@ -3727,9 +3742,12 @@
    "visual": "File:Ramappa information.JPG",
    "shots": [
     {
-     "search": "File:Ramappa information.JPG",
+     "search": "File:Dancerswithin.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 113
@@ -4115,9 +4133,12 @@
    "visual": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 01.jpg",
    "shots": [
     {
-     "search": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 01.jpg",
+     "search": "File:13th century Ramappa temple and monuments, Palampet Telangana - 02.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 130
@@ -4179,9 +4200,12 @@
    "visual": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 32.jpg",
    "shots": [
     {
-     "search": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 32.jpg",
+     "search": "File:ROOF OF THE TEMPLE.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 133
@@ -4195,9 +4219,12 @@
    "visual": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 19.jpg",
    "shots": [
     {
-     "search": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 19.jpg",
+     "search": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 123.jpg",
      "pick": 1,
-     "motion": "pan_left"
+     "motion": "pan_left",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 134
@@ -4211,9 +4238,12 @@
    "visual": "File:RAMAPPA TEMPLE.jpg",
    "shots": [
     {
-     "search": "File:RAMAPPA TEMPLE.jpg",
+     "search": "File:ROOF PANEL Ramappa Temple.jpg",
      "pick": 1,
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 135
@@ -4227,9 +4257,12 @@
    "visual": "File:Ramappa piligrim.jpg",
    "shots": [
     {
-     "search": "File:Ramappa piligrim.jpg",
+     "search": "File:13th century Ramappa temple and monuments, Palampet Telangana - 01.jpg",
      "pick": 1,
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ],
    "seed_beat": 136
