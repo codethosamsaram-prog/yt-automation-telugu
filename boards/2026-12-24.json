@@ -1788,16 +1788,7 @@
       "details": "the end of the saree streaming behind, soft golden cloud tops",
       "avoid": "buildings, domes, minarets, towers, any city, birds, planes, modern things, English text, gore, blood"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "the small dark silhouette glides above golden clouds.",
-      "t1": "the clouds slide slowly past below.",
-      "t2": "the end of the saree waves in the wind.",
-      "camera": "slow tracking shot alongside",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "wind, a soft choir, temple bells far below"
-     },
-     "clip_from": "still"
+     "motion": "zoom_in"
     }
    ]
   },
