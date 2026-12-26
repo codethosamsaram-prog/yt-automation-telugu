@@ -692,5 +692,39 @@
   ],
   "name": "SubCentre, Gondimalla, MDR090, Doddipadu, Alampur, Kurnool Mandal, Jogulamba Gadwal, Andhra Pradesh, 518001, India",
   "alternatives": []
- }
+ },
+ "Amaravati, Palnadu, Andhra Pradesh|in": {
+  "lonlat": [
+   80.3518,
+   16.5806
+  ],
+  "name": "Amaravati Boats, Pushkar Ghat, Amaravati Town, Amaravathi, Palnadu, Andhra Pradesh, 522020, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     80.3557,
+     16.5743
+    ],
+    "name": "Amaravati Town, Amaravathi, Palnadu, Andhra Pradesh, 522020, India"
+   }
+  ]
+ },
+ "Ujjain, India|in": {
+  "lonlat": [
+   75.7717,
+   23.1885
+  ],
+  "name": "Ujjain, Ujjain NagarTahsil, Ujjain, Madhya Pradesh, 456001, India",
+  "alternatives": [
+   {
+    "lonlat": [
+     75.6263,
+     23.2933
+    ],
+    "name": "Ujjain, Madhya Pradesh, India"
+   }
+  ]
+ },
+ "Weimar, Germany|in": null,
+ "Shiraz, Iran|in": null
 }

@@ -642,26 +642,9 @@
    "chapter": 0,
    "search": "Amaravati stupa site",
    "visual_type": "ai_image",
-   "visual": "a glowing outline map of Andhra Pradesh with a bright gold dot on Amaravati by the Krishna river, and a carved white sto",
+   "visual": "real photo: the Krishna bank at Amaravati",
    "reveal": true,
    "shots": [
-    {
-     "still": {
-      "subject": "a glowing outline map of Andhra Pradesh with a bright gold dot on Amaravati by the Krishna river, and a carved white stone slab floating above it",
-      "moment": "the stone traced back home to Andhra",
-      "people": "no people visible",
-      "setting": "a dark studio with a glowing relief map of South India",
-      "weather": "still air indoors",
-      "light": "soft museum spotlights from above, dark background",
-      "camera": "top-down graphic shot, 50 mm",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "a thin gold line arcing from London to Amaravati across a dark globe",
-      "avoid": "modern buildings, cars, phones, plastic, English text, logos, Chinese or Japanese style, Hindu temple towers on the stupa, gore, broken bodies, famous faces"
-     },
-     "motion": "zoom_in",
-     "label": "AMARAVATI",
-     "label_te": "మన ఆంధ్రా"
-    },
     {
      "footage": "krishna river",
      "search": "File:Dhyana buddha ghat in Amaravathi.jpg",

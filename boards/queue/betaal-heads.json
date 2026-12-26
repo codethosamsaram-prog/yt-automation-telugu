@@ -3341,25 +3341,81 @@
    "chapter": 5,
    "search": "Indian miniature painting goddess",
    "visual_type": "ai_image",
-   "visual": "an old map of the world with a glowing golden line travelling from India across Persia to Europe",
-   "shots": [
-    {
-     "still": {
-      "subject": "an old map of the world with a glowing golden line travelling from India across Persia to Europe",
-      "moment": "the story travels",
-      "people": "no people visible",
-      "setting": "an antique world map on a table",
-      "weather": "still air indoors",
-      "light": "warm golden oil-lamp light only, deep shadows",
-      "camera": "top-down, 35 mm lens",
-      "grade": "warm saffron and earth tones, gentle contrast",
-      "details": "sailing ships, caravans drawn in the margins",
-      "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
-     },
-     "motion": "zoom_in"
+   "visual": "map: the story goes from India to Persia and Germany",
+   "seed_beat": 100,
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        11.33,
+        50.98
+       ],
+       "label": "GERMANY",
+       "at": 4.0
+      },
+      {
+       "lonlat": [
+        78.0,
+        22.5
+       ],
+       "label": "INDIA",
+       "at": 1.6
+      },
+      {
+       "lonlat": [
+        53.0,
+        32.5
+       ],
+       "label": "PERSIA",
+       "at": 2.8
+      }
+     ],
+     "routes": [
+      {
+       "from": [
+        78.0,
+        22.5
+       ],
+       "to": [
+        53.0,
+        32.5
+       ],
+       "at": 2.0,
+       "color": "#F59E0B",
+       "dashed": true
+      },
+      {
+       "from": [
+        78.0,
+        22.5
+       ],
+       "to": [
+        11.33,
+        50.98
+       ],
+       "at": 3.0,
+       "color": "#F59E0B",
+       "dashed": true
+      }
+     ],
+     "focus": [
+      [
+       11.33,
+       50.98
+      ],
+      [
+       78.0,
+       22.5
+      ],
+      [
+       53.0,
+       32.5
+      ]
+     ]
     }
-   ],
-   "seed_beat": 100
+   }
   },
   {
    "narration": "జర్మన్ మహాకవి గోథే కూడా తన లెజెండ్ కవితలో ఈ కథను వాడుకున్నాడని పెంజర్ అంటారు.",
