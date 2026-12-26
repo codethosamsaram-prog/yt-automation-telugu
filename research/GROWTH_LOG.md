@@ -4,7 +4,7 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
-## 2026-12-26 21:43
+## 2026-12-26 21:40
 - Found: 4 side-by-side scenes (Lepakshi beats 16, 50, 74; Ramappa 104) named photos already used in the same video. A photo is never shown twice, so the
   renderer would have put an unplanned one there, also in the hanging pillar comparison.
 - Changed: 8 pictures replaced (three new photos, five close-ups), each looked at and fetched with the renderer's code. ytauto/writer.py now warns about this.
