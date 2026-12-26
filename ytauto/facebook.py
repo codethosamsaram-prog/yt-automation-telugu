@@ -66,7 +66,10 @@ def _files(limit: int = 12) -> list[dict]:
 
 def _call(method: str, url: str, **kw) -> dict:
     import requests
-    r = requests.request(method, url, timeout=180, **kw)
+    try:
+        r = requests.request(method, url, timeout=180, **kw)
+    except requests.RequestException as exc:   # its text can hold the address with the keys in it: never show it
+        raise RuntimeError(f"Facebook did not answer ({type(exc).__name__})") from None
     d = r.json() if r.content else {}
     if r.status_code >= 400 or "error" in d:
         e = d.get("error", {})
@@ -134,13 +137,32 @@ def setup() -> int:
         return 1
     for k, p in enumerate(pages):
         print(f"  {k + 1}. {p['name']}")
-    p = pages[int(input("Which Page (number)? ").strip() or 1) - 1]
-    check(p["id"], p["access_token"])
+    while True:
+        n = input(f"Which Page (number 1-{len(pages)})? Then press Enter: ").strip()
+        if n.isdigit() and 1 <= int(n) <= len(pages):
+            break
+        print("Please type only the number in front of your Page.")
+    p = pages[int(n) - 1]
+    if not p.get("access_token"):
+        print("Facebook gave no key for this Page. Make a new token with pages_show_list, pages_read_engagement and pages_manage_posts ticked.")
+        return 1
+    print("Saving, please wait...")
     for name, value in (("FB_PAGE_ID", p["id"]), ("FB_PAGE_TOKEN", p["access_token"])):
-        subprocess.run(["gh", "secret", "set", name, "-R", REPO], input=value, text=True, check=True)
-    print("Done. The robot posts the next public Short within a few hours.")
+        got = subprocess.run(["gh", "secret", "set", name, "-R", REPO], input=value, text=True, capture_output=True)
+        if got.returncode:
+            print(f"NOT SAVED ({name}): {got.stderr.strip()[:200]}")
+            return 1
+    print("DONE. Both keys are saved. The robot posts the next public Short within a few hours.")
+    try:
+        check(p["id"], p["access_token"])
+    except RuntimeError as exc:
+        print(f"Saved, but the test said: {exc}")
     return 0
 
 
 if __name__ == "__main__":
-    raise SystemExit({"post": post, "check": check, "setup": setup}[sys.argv[1] if len(sys.argv) > 1 else "post"]())
+    try:
+        raise SystemExit({"post": post, "check": check, "setup": setup}[sys.argv[1] if len(sys.argv) > 1 else "post"]())
+    except RuntimeError as exc:
+        print(f"[facebook] NOT DONE. {exc}")
+        raise SystemExit(1) from None
