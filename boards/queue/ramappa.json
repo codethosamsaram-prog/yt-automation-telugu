@@ -1918,27 +1918,12 @@
    "visual": "the sloping eave of the temple with a row of black stone dancer figures under it",
    "shots": [
     {
-     "still": {
-      "subject": "the sloping eave of the temple with a row of black stone dancer figures under it",
-      "moment": "afternoon light sliding across the glossy figures",
-      "people": "no people visible",
-      "setting": "the eave of the Ramappa temple: slender black basalt bracket figures (madanikas) leaning out from the pillar tops under the sloping stone eave, each a dancer or musician, glossy dark stone",
-      "weather": "clear weather, deep blue sky, a few white clouds",
-      "light": "warm late-afternoon sunlight, crisp long shadows",
-      "camera": "low-angle wide shot, 35 mm lens",
-      "grade": "warm ochre, terracotta and stone tones, gentle contrast",
-      "details": "glossy black basalt, slender bodies, the pale sandstone eave",
-      "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
-     },
-     "motion": "pan_right",
-     "clip": {
-      "t0": "the camera slides along the eave from left to right.",
-      "t1": "one black stone dancer after another passes under the eave.",
-      "t2": "it stops on the most graceful figure as the sun glints on it.",
-      "camera": "slow lateral dolly",
-      "physics": "nothing moves except the camera and the light",
-      "sound": "soft veena, birds"
-     }
+     "search": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 17.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -3437,15 +3422,7 @@
       "details": "bamboo scaffolds, lime mortar, the tiers growing",
       "avoid": "tall painted modern gopuram, white-washed tower, marble, tiles, tube lights, plastic, phones, North Indian shikhara, English text"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "a mason on the scaffold lifts a pale brick easily with one hand.",
-      "t1": "he sets it into lime mortar on the top tier.",
-      "t2": "the camera pulls back to show the whole tower rising tier by tier.",
-      "camera": "pull back and slight rise",
-      "physics": "realistic scaffolds and mortar; the brick looks light",
-      "sound": "trowel scraping, voices"
-     }
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 101

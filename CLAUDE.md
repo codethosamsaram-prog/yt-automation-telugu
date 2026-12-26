@@ -50,6 +50,8 @@ when the queue is full:** one per run, lowest `queue_order` first. Write it agai
 - **The 10 made AI clips are reused, never new ones.** A clip's id = its beat number + its prompt. So every shot with a `clip` stays in the
   SAME beat number with every field unchanged, and no beat is added or taken away before the last one of them. `cta` counts too:
   put it after the last clip beat or in the place of an old beat. `python -m ytauto.clip_status report` must still show 10 of 10.
+  Only a clip that LOOKS broken or wrong may go (2026-12-26: a pot-like lingam with a face, a standing Nandi, walking statues): put a real photo of the thing
+  in that same shot, never a new clip. Lepakshi has 6 clips left, Ramappa 8.
 - Everything else is written new: a strange true opening with proof in beats 1-3 and one humble line, no facts-leak at 0:20-1:30, spoken modern
   Telugu, `...` on 1 beat in 3, each legend hedged once, English labels, 40%+ real photos of THIS temple named by exact file, 4 story Shorts with a
   `comment`, `thumbnail_design`, `title_b`, `search_te`, "Telugu" in the English half of the title. The proof table is kept and every quote re-checked.

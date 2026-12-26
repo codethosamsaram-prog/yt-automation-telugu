@@ -766,29 +766,12 @@
    "visual": "a carved granite pillar hanging from the stone ceiling, a glowing thin gap between its base and the floor",
    "shots": [
     {
-     "still": {
-      "subject": "a carved granite pillar hanging from the stone ceiling, a glowing thin gap between its base and the floor",
-      "moment": "a cotton cloth sliding slowly through the gap under the pillar, held by an unseen hand",
-      "people": "no people visible",
-      "setting": "the hanging pillar of Lepakshi: one carved grey granite pillar at the edge of the hall whose base does not touch the floor, a thin dark gap under it, the other pillars standing firmly on the floor",
-      "weather": "still air indoors",
-      "light": "a single shaft of daylight through the open side of the hall, deep shadows, dust in the beam",
-      "camera": "low floor-level close-up, 35 mm lens, the gap in the centre of frame",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "the carved base of the pillar a finger's width above the worn floor, light passing under it, dust in the air",
-      "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
-     },
-     "motion": "zoom_in",
-     "label": "HANGING PILLAR",
-     "clip": {
-      "t0": "the camera glides along the floor toward the pillar's base; light glows in the thin gap underneath.",
-      "t1": "a white cotton cloth slides into the gap from the left and moves smoothly under the pillar.",
-      "t2": "the cloth comes out on the right side; the pillar stays perfectly still above it.",
-      "camera": "slow dolly in at floor level, then hold",
-      "physics": "the pillar never moves; only the cloth moves and the dust drifts in the light beam",
-      "sound": "a low eerie drone, the soft rustle of cloth"
-     },
-     "hero": true
+     "search": "File:84-LepakshiPillar.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1262,14 +1245,6 @@
      },
      "motion": "zoom_in",
      "label": "LE PAKSHI!",
-     "clip": {
-      "t0": "Rama leans close to the bird and speaks softly.",
-      "t1": "the bird's old eye slowly opens and looks at him.",
-      "t2": "Rama strokes its head gently; a soft glow surrounds them.",
-      "camera": "very slow push in",
-      "physics": "small natural movements only: lips, eye, hand",
-      "sound": "a soft voice, a flute, wind"
-     },
      "label_te": "లే, పక్షీ!"
     }
    ]
@@ -2458,7 +2433,7 @@
    "visual": "File:The Famous Hanging Pillar , Veerabhadra Temple, Lepakshi 06.jpg",
    "shots": [
     {
-     "search": "File:84-LepakshiPillar.jpg",
+     "search": "File:Carvings 2 Lepakshi temple.jpg",
      "pick": 1,
      "motion": "zoom_in",
      "sources": [
@@ -3031,28 +3006,12 @@
    "visual": "the giant monolithic Nandi of Lepakshi at sunrise",
    "shots": [
     {
-     "still": {
-      "subject": "the giant monolithic Nandi of Lepakshi at sunrise",
-      "moment": "the bull revealed in full",
-      "people": "a few Telugu visitors, tiny beside the bull",
-      "setting": "the giant monolithic Lepakshi Nandi: a seated stone bull carved from one grey granite boulder, about 4.5 m high and 8 m long, on open ground beside a village road, facing the temple hill",
-      "weather": "clear dry weather, deep blue sky, a few white clouds",
-      "light": "golden-hour light, long shadows, glowing rim light",
-      "camera": "drone pull back from 5 m to 60 m, 24 mm lens",
-      "grade": "warm ochre, saffron and stone-grey tones, gentle contrast",
-      "details": "smooth grey granite, a lawn around it, the temple hill in the distance, a few people tiny beside it",
-      "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
-     },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "the camera starts close on the bull's carved face and horns.",
-      "t1": "it pulls back and up, revealing the huge seated body.",
-      "t2": "tiny people beside it show the scale; the temple hill appears behind.",
-      "camera": "smooth drone pull back and rise",
-      "physics": "the statue is solid stone; only people and light move",
-      "sound": "a deep bell, rising music"
-     },
-     "hero": true
+     "search": "File:1 massive Nandi Bull sculpture in Lepakshi India 2017.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 88
@@ -3276,29 +3235,12 @@
    "visual": "the Naga Linga of Lepakshi: seven cobra hoods spread over a black Shivalinga",
    "shots": [
     {
-     "still": {
-      "subject": "the Naga Linga of Lepakshi: seven cobra hoods spread over a black Shivalinga",
-      "moment": "the shrine revealed",
-      "people": "no people visible",
-      "setting": "the Lepakshi Naga Linga: a huge dark granite Shivalinga under a giant seven-hooded cobra whose body coils three times around it, all carved from one rock, in an open stone courtyard on the hill",
-      "weather": "clear dry weather, deep blue sky, a few white clouds",
-      "light": "warm late-afternoon sunlight, crisp long shadows",
-      "camera": "low frontal shot, 35 mm lens",
-      "grade": "warm ochre, saffron and stone-grey tones, gentle contrast",
-      "details": "the seven hoods fanned like an umbrella, flowers on the linga, vibhuti stripes",
-      "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones"
-     },
-     "motion": "zoom_in",
-     "label": "7 HOODS",
-     "clip": {
-      "t0": "the camera rises from the base of the linga, covered in flowers.",
-      "t1": "it climbs past the coils of the stone serpent.",
-      "t2": "the seven carved hoods spread wide above, sunlight on them.",
-      "camera": "slow crane up",
-      "physics": "the stone never moves; flowers and light move slightly",
-      "sound": "a conch, a deep drone"
-     },
-     "label_te": "ఏడు పడగలు"
+     "search": "File:Lepakshi - Seshnag (Snake Covering a Linga) (32737807000).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 97
