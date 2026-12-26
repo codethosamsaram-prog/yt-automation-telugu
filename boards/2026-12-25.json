@@ -2292,11 +2292,11 @@
    "reveal": true,
    "shots": [
     {
-     "search": "File:Pale Blue Dot from Voyager 1 - PIA23645.png",
+     "search": "File:PaleBlueDot.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "pick": 1
     }
    ]
