@@ -213,10 +213,10 @@
    ],
    "status": "fact",
    "sources": [
-    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/2C%2A.html",
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/2C*.html",
     "http://classics.mit.edu/Augustus/deeds.html"
    ],
-   "quote": "Augustus ... by prohibiting all senators or Roman knights of the higher rank from entering the country without permission, kept Egypt isolated (Tacitus, Annals 2.59); I added Egypt to the rule of the Roman people. (Res Gestae 27)"
+   "quote": "by prohibiting all senators or Roman knights of the higher rank from entering the country without permission, kept Egypt isolated"
   },
   {
    "claim": "Philostratus tells that Herodes Atticus' father found a vast treasure in his house (told as a story).",
@@ -241,7 +241,7 @@
     "https://archive.org/stream/philostratuseuna00phil/philostratuseuna00phil_djvu.txt",
     "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=1:chapter=19:section=6"
    ],
-   "quote": "In accordance with this promise he completed within four years the stadium on the other side of the Ilissus (Philostratus); This was built by Herodes, an Athenian (Pausanias 1.19.6)"
+   "quote": "In accordance with this promise he completed within four years the stadium on the other side of the Ilissus"
   },
   {
    "claim": "Herodes built the Odeon in Athens in memory of his dead wife Regilla, roofed with cedar.",
@@ -253,7 +253,7 @@
     "https://archive.org/stream/philostratuseuna00phil/philostratuseuna00phil_djvu.txt",
     "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=7:chapter=20:section=6"
    ],
-   "quote": "Herodes also dedicated to the Athenians the theatre in memory of Regilla, and he made its roof of cedar wood (Philostratus); built by Herodes, an Athenian, in memory of his dead wife (Pausanias 7.20.6)"
+   "quote": "Herodes also dedicated to the Athenians the theatre in memory of Regilla, and he made its roof of cedar wood"
   },
   {
    "claim": "In the third-century crisis Roman silver coins were debased until a radiate of Claudius II (268-270) was almost pure copper; the army's pay needs drove it.",
@@ -281,7 +281,7 @@
     "https://cambridge.org/core/services/aop-cambridge-core/content/view/FFE7EA46EAF83B789DA9E2BE25BD0096/9781316182314c6_p110-140_CBO.pdf/precious-metal-coinages-and-monetary-expansion-in-late-antiquity.pdf",
     "https://www.khm.at/en/artworks/constantinus-ii-1059908-1"
    ],
-   "quote": "The basis of the late Roman monetary system was a gold denomination struck at 72 to the pound. ... the solidus was first issued at Trier c.310 (Cambridge University Press); der 1/72 eines romischen Pfundes wiegt (KHM Vienna)"
+   "quote": "The basis of the late Roman monetary system was a gold denomination struck at 72 to the pound."
   },
   {
    "claim": "Faxian (in India c. 399-414, the Gupta age) found Magadha's people rich and prosperous, with houses giving charity and medicines, and a king who fined rather than executed.",
@@ -341,7 +341,7 @@
     "https://archive.org/stream/siyukibuddhistre01hsua_0/siyukibuddhistre01hsua_0_djvu.txt",
     "https://ibiblio.org/britishraj/Jackson2/chapter13.html"
    ],
-   "quote": "Siladitya-raja ... distributes here in one day the accumulated wealth of five years. ... he next gives away his head diadem and his jewelled necklaces. (Xuanzang, tr. Beal)"
+   "quote": "distributes here in one day the accumulated wealth of five years."
   },
   {
    "claim": "Einhard: Harun ('Aaron, King of the Persians') ruled almost all the East except India and sent Charlemagne the only elephant he had.",
@@ -381,7 +381,7 @@
     "https://archive.org/stream/historyofindiaas01elli/historyofindiaas01elli_djvu.txt",
     "https://dsr.nii.ac.jp/toyobunko/III-2-F-b-2/V-1/page/0199.html.en"
    ],
-   "quote": "The name of Balhara Lassen considers to be a corruption of Ballabhi-raja (Yule, Cathay); E&D: the identification with Ballabhi ... except from M. Reinaud, who considered the term to represent Malwa Rai"
+   "quote": "The name of Balhara Lassen considers to be a corruption of Ballabhi-raja"
   },
   {
    "claim": "Rajaraja Chola I's Brihadisvara temple at Thanjavur was completed around 1010, in his 25th regnal year (so his reign began in the late 10th century).",
@@ -395,7 +395,7 @@
     "https://archive.org/download/india.history.resource.107644/107644_djvu.txt",
     "https://www.deccanherald.com/features/hex-fears-doom-temple-gala-2479824"
    ],
-   "quote": "built around 1010 AD (Incredible India, Govt. of India); completed ... in the 25th year of his reign (1010 AD) (Deccan Herald)"
+   "quote": "was built and completed by the Chola King Rajaraja-I in the 25th year of his rein (1010 AD)."
   },
   {
    "claim": "Rajaraja's inscription orders the gifts of himself, his elder sister and his queens to be engraved on the temple, listing gold vessels and jewels by weight.",
@@ -408,7 +408,7 @@
     "https://archive.org/download/india.history.resource.107644/107644_djvu.txt",
     "https://www.incredibleindia.gov.in/en/tamil-nadu/thanjavur/brihadeeswarar-temple"
    ],
-   "quote": "issued orders, that the gifts made by himself, those made by his elder sister (viz. Kundavaiyar), those made by his wives ... should be engraved on the stone walls of the temple. ... one dish of gold ... weighing nine hundred and ninety-five kalanju and a half (SII II, OCR cleaned)"
+   "quote": "those made by his wives, and those made by other donors should be engraved on the stone walls of the temple."
   },
   {
    "claim": "Psellos says Basil II's treasury reached 200,000 talents, including wealth taken from defeated enemies.",
@@ -436,7 +436,7 @@
     "https://www.nationalgeographic.com/history/history-magazine/article/angkor-wat-the-worlds-biggest-religious-complex-served-two-faiths",
     "https://www.livescience.com/23841-angkor-wat.html"
    ],
-   "quote": "Construction of Angkor Wat began in the first half of the 12th century by the Khmer king Suryavarman II ... originally called Vrah Visnuloka ('sacred dwelling of Vishnu') (National Geographic); one of the largest religious monuments ever constructed (Live Science)"
+   "quote": "Construction of Angkor Wat began in the first half of the 12th century by the Khmer king Suryavarman II"
   },
   {
    "claim": "The Mongol Empire was the largest contiguous land empire in history.",
@@ -510,7 +510,7 @@
     "https://blog.oup.com/?p=22593",
     "https://www.dailyartmagazine.com/the-peacock-throne-of-shah-jahan/"
    ],
-   "quote": "I counted the large balass rubies on the great throne, and there are about 108 (Tavernier, tr. Ball); among the prizes he carried away was the fabled Peacock Throne (Oxford University Press, 1739)"
+   "quote": "I counted the large balass rubies on the great throne, and there are about 108"
   },
   {
    "claim": "Fateh Chand received the hereditary title Jagat Seth in 1722; the house was called the Rothschilds of India, compared with the Bank of England, and Orme called it the wealthiest in the Mughal Empire.",
@@ -525,7 +525,7 @@
     "https://archive.org/download/dli.bengal.10689.12736/10689.12736_djvu.txt",
     "https://en.banglapedia.org/index.php/Jagat_Sheth_Family"
    ],
-   "quote": "Here once lived the Jagat Seths - the Rothschilds of India ... vied in capital with the Bank of England ... Fateh Chand ... got the title of Jagat Seth as a hereditary distinction in 1722. (J. H. Little)"
+   "quote": "got the title of Jagat Seth as a hereditary distinction in 1722."
   },
   {
    "claim": "Cornelius Vanderbilt died in 1877 leaving an estimated $100 million, the largest US fortune then; he gave $1 million to found Vanderbilt University.",
@@ -540,7 +540,7 @@
     "https://www.americanheritage.com/commodore-left-two-sons?page=5",
     "https://newnetherlandinstitute.org/content/cornelius-vanderbilt-1794-1877/"
    ],
-   "quote": "The $1 million that he gave to endow and build the university (Vanderbilt University); America's greatest fortune up to that time, some $100,000,000 (American Heritage)"
+   "quote": "America's greatest fortune up to that time, some $100,000,000"
   },
   {
    "claim": "Newspapers in 1916 announced John D. Rockefeller of Standard Oil as the world's first billionaire.",
