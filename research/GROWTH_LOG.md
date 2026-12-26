@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 07:30 (unclear stock clips stop videos and reach viewers)
+- Found: Matsya 6000 (render 53) failed its picture check: a stock clip of an empty hallway ran at 87-90 s on a line about whales' lungs. The stock check had passed it as "possibly part of a submerged structure". A failed video is a day without a video.
+- Changed (ytauto/footage.py): the stock check now refuses a picture nobody can make out, or a corridor or empty room on a line not about one, and is told what was searched. A refused clip gives way to another clip or the real photo.
+- Will see: no more "unrelated (stock film)" failures in data/autopublish.json on the next renders, and videos still get about 10 real clips (run log).
+- Rejected: rewriting openings of the next queued videos (read, strong); more Shorts edits (done twice already); any change to thumbnails or titles (test running).
+
 ## 2026-12-26 03:19 (Shorts end on a question: the rest of the queue)
 - Found: 25 Shorts in the 7 queued scripts left open on 25 Dec still ended on a finished line (Shorts bring about 1 subscriber per 1,000 views, full videos seem to bring far more).
 - Changed: one short open question, answered later in the same video, at the end of each of those 25 Shorts (ramappa, padmanabhaswamy, richest, betaal-heads, khasi, salarjung, amaravati-marbles). Both narration lines; clips and prompts unchanged.

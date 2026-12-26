@@ -216,10 +216,12 @@ While it is on screen the narrator says (Telugu): "{line}"
 What the line's own picture shows: {gloss}
 Would a viewer accept this clip as a natural picture for that line? Any view of the documentary's own place, close or wide, always fits. Mood and place pictures that belong to the story's world are fine.
 An animal, beach, modern object, person or country that has nothing to do with the line is NOT fine.
+A dim or unclear picture where a viewer cannot tell what it is, or a corridor, hallway, garage or empty room on a line that is not about that place, is NOT fine, even if it "could be part of" something in the story.
+The clip was searched with the words "{wanted}": if the frame shows none of that and no plain link to the line, it is NOT fine.
 Reply ONLY JSON: {{"shows":"<what is in the frame>","fits":true|false}}"""
 
 
-def fits(file: str, topic: str, line: str, gloss: str = "", related: bool = True) -> bool:
+def fits(file: str, topic: str, line: str, gloss: str = "", related: bool = True, wanted: str = "") -> bool:
     """Does this clip belong on this line? 2026-12-24: Kailasa's courtyard line showed a purple frog. No answer = an
     exact clip stays, a related one is not used (the shot's own real photo is always the safer picture)."""
     import tempfile
@@ -229,7 +231,7 @@ def fits(file: str, topic: str, line: str, gloss: str = "", related: bool = True
             jpg = Path(td) / "f.jpg"
             subprocess.run([settings.binary("ffmpeg"), "-v", "error", "-y", "-ss", "1", "-i", file, "-vf", "scale=640:-2",
                             "-frames:v", "1", "-q:v", "4", str(jpg)], check=True, timeout=60)
-            v = clip_judge.ask(jpg, FIT_PROMPT.format(topic=topic[:120], line=line[:300], gloss=gloss[:200] or "-"), tries=3)
+            v = clip_judge.ask(jpg, FIT_PROMPT.format(topic=topic[:120], line=line[:300], gloss=gloss[:200] or "-", wanted=wanted[:80] or "-"), tries=3)
     except Exception as exc:  # noqa: BLE001 - a failed check must never stop a render
         print(f"[footage] fit check: {type(exc).__name__} {str(exc)[:80]}", flush=True)
         v = None

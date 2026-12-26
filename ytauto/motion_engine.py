@@ -87,7 +87,7 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
                                          exclude=enhance_place_kinds())
                     if not real or footage.fits(real["file"], str(board.get("topic", "")), b.get("narration", ""),
                                                 str((b["shots"][0].get("still") or {}).get("subject", "")),
-                                                bool(real.get("related") or sh.get("footage_related"))):
+                                                bool(real.get("related") or sh.get("footage_related")), str(sh["footage"])):
                         break
                     real = None
             except Exception as exc:  # noqa: BLE001 - footage must never break a render
