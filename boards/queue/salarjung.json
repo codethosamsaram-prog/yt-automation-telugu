@@ -194,11 +194,10 @@
    "quote": "His penchant for art manifested into a zeal for collecting, a tradition continued by the Salar Jung family for three generations."
   },
   {
-   "claim": "Salar Jung I (Mir Turab Ali Khan) got the title at 13, became prime minister at 24, modernized Hyderabad's administration, and died in 1883.",
+   "claim": "Salar Jung I (Mir Turab Ali Khan) got the title at 13, became prime minister at 24, and died in 1883.",
    "beats": [
     13,
     14,
-    15,
     20
    ],
    "status": "fact",
@@ -1057,25 +1056,25 @@
    "callout_sub": "ప్రధాన మంత్రి"
   },
   {
-   "narration": "హైదరాబాద్ పాలనను ఆధునికంగా మార్చిన గొప్ప పాలకుడిగా, ఈ రోజుకీ అతనికి మంచి పేరుంది.",
-   "narration_roman": "Hyderabad paalananu aadhunikamgaa maarchina goppa paalakudigaa, ee rojukee athaniki manchi perundhi.",
+   "narration": "కానీ మన కథకి కావాల్సింది అతని పదవి కాదు... అతనికున్న ఒక వింత షాపింగ్ పిచ్చి!",
+   "narration_roman": "Kaani mana kathaki kaavaalsindhi athani padhavi kaadhu... athanikunna oka vintha shopping picchi!",
    "chapter": 1,
    "search": "Salar Jung Museum Hyderabad",
    "visual_type": "ai_image",
-   "visual": "an 1870s Hyderabad office of state: clerks at long desks with ledgers, a new telegraph machine, maps on the wall",
+   "visual": "a table of newly bought European curios",
    "shots": [
     {
      "still": {
-      "subject": "an 1870s Hyderabad office of state: clerks at long desks with ledgers, a new telegraph machine, maps on the wall",
-      "moment": "modernising Hyderabad",
-      "people": "Hyderabadi clerks in the 1870s in white kurtas and turbans, seen from the side",
-      "setting": "a Hyderabad state office hall of the 1880s-1910s: carved arches, chandeliers, nobles in long sherwanis and turbans",
+      "subject": "a long teak table in an old Hyderabad mansion crowded with newly bought European curios: a gilded mantel clock, painted porcelain plates, cut-glass vases and small marble figures, half unpacked from straw-filled wooden crates",
+      "moment": "the crates have just been opened and one more parcel is being untied",
+      "people": "only the hands and white cotton sleeves of a servant untying the rope, no face visible",
+      "setting": "a high-ceilinged room of an 1870s Hyderabad mansion: carved arches, patterned floor, wooden shutters",
       "weather": "still air indoors",
       "light": "warm golden lamp and chandelier light, deep shadows",
-      "camera": "wide shot, 35 mm lens",
+      "camera": "slow wide view along the table, 35 mm lens, porcelain sharp in front",
       "grade": "warm sepia and gold tones, gentle contrast, nostalgic",
-      "details": "brass lamps, stacks of files, a map of the Deccan",
-      "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
+      "details": "loose straw, brass-cornered trunks, folded packing cloth, dust floating in the window light",
+      "avoid": "portraits, crowns, thrones, heaps of jewels or gold, modern objects, phones, plastic, English text, gore, distorted hands or faces, cartoon style"
      },
      "motion": "zoom_in"
     }
