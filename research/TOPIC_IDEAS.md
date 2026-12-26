@@ -19,22 +19,28 @@ and every fact must be proved with the PROOF RULES before it goes in a script.
 
 Never retell a video a reference channel already made (ThinkDeep: Greyhounds). Take a fresh story or a neighbouring one.
 
-## WHAT IF (owner 2026-12-26: "topics that attract people very very much"; rules in CLAUDE.md, WHAT IF RULES)
+## WHAT IF AND BIG CURIOSITY (owner 2026-12-26: "topics that attract people very very much"; rules in CLAUDE.md, WHAT IF RULES)
 
-Numbers 1-3 are the owner's own examples. Strike a line through a topic once it has a board. The sources are places to START looking, not checked yet.
+The owner named three EXAMPLES of the kind he likes and said not to use them: petrol runs out, nuclear war, born 2,000 years ago. Never write those three.
+Strike a line through a topic once it has a board. Nothing here is researched yet: prove everything, drop a topic when strong sources are missing.
+If the owner has picked one, it is marked PICKED and comes first; otherwise take them in this order.
 
-1. What if you were born 2,000 years ago in the Telugu land? One day in a Satavahana town: food, work, money, medicine, marriage, how long you would live
-   (Gatha Saptasati, Amaravati carvings, Roman coins found in Andhra, inscriptions). Strongest Telugu link: write this first.
-2. What if petrol ran out tomorrow? Hour by hour: bunks, buses, vegetables, hospitals, then what replaces it (petroleum ministry figures, India's oil reserves)
-3. What if a nuclear war happened? Not the bombs but the sky after them: smoke, cold, harvests (published climate studies on nuclear winter). No country named as attacker.
-4. What if the internet stopped for 30 days? UPI, trains, hospitals, calls
-5. What if all humans vanished tomorrow? Hyderabad and Vijayawada after 1 day, 1 year, 100 years
-6. What if the monsoon failed completely for one year? (the real famines and today's reservoirs and grain stocks)
-7. What if the Moon disappeared? Nights, tides, seasons
-8. What if the Earth stopped turning?
-9. What if the Sun went out? Eight minutes, then the first week
-10. What if Vijayanagara had won at Talikota in 1565? (what historians say really depended on that day)
-11. What if the Krishna and the Godavari dried up?
+1. What if all humans vanished tomorrow? Hyderabad after 1 day, 1 year, 100 years
+2. What if you did not sleep for 11 days? (a real student did, 1964)
+3. What if the internet stopped for 30 days? UPI, trains, hospitals
+4. What if you fell into the deepest hole on Earth? (the real Kola borehole)
+5. What happens in the body in the last minutes before death, and just after? (respectful, only medical studies)
+6. What if the Moon disappeared?
+7. What if you were locked alone in a silent, dark room for a month? (real isolation experiments)
+8. What if all the gold on Earth was shared equally? How many grams for you
+9. What if the Earth stopped turning?
+10. What if a giant asteroid came towards India? (the real 2022 test that moved one)
+11. What if snakes disappeared from India? Who really pays for it
+12. What if humans lived 200 years?
+13. What if you were sent to live on Mars, with no way back?
+14. What if money was abolished tomorrow?
+15. What if the Sun went out? The first eight minutes, the first week
+16. What if Vijayanagara had won at Talikota in 1565?
 
 ## LOCAL TELUGU PLACES (first choice for `temple` and fort scripts, 2026-12-23)
 
