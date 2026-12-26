@@ -178,11 +178,21 @@ def attach_images(board: dict, board_id: str, jobs: list[dict], log=None) -> Non
         done = status(board_id).get("done") or {}
     except Exception:  # noqa: BLE001 - nothing known yet: make them all
         done = {}
+    try:
+        have = clipstore.images(board_id)
+    except Exception:  # noqa: BLE001
+        have = {}
     chars = board.get("characters") or {}
     made, failed = 0, []
     for i, k, sh, seed in _clip_shots(board):
         j = want.get(shot_job_id(sh, seed))
         if not j or made_url(done, j):
+            continue
+        # 2026-12-26: every run drew the waiting pictures again: one that had been looked at and was right came back wrong
+        # (Bhima became a bundle of cloth), and it used up the free quota. The id holds the picture's description, so the
+        # same id = the same wish: keep the stored picture. (A "text" clip's id does not hold it: drawn again as before.)
+        if j["mode"] != "text" and j["id"] in have:
+            j["image"] = have[j["id"]]
             continue
         errors: list[str] = []
         try:

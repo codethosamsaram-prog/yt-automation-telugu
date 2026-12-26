@@ -365,6 +365,21 @@ def main() -> int:
         bad.append("thumb_v3.clean must drop the small print and keep the question")
     if "98765 43210" in once or "x@y.in" in once or "https://a.in/9876543210" not in once:
         bad.append("promote.scrub: the owner's anonymity check is broken")
+    from . import gpu_pull   # a stored first picture is kept; only a missing one is drawn
+    _gp = (gpu_pull.status, gpu_pull._first_image, gpu_pull._frame, gpu_pull.clipstore.images, gpu_pull.clipstore.put_image)
+    _sb = {"beats": [{"shots": [{"video": True, "video_prompt": f"v{n}", "prompt": "p", "clip_from": "still"}]} for n in "ab"]}
+    _js, drawn = gpu_pull.jobs_for(_sb), []
+    try:
+        gpu_pull.status = lambda b: {"done": {}}
+        gpu_pull._first_image = lambda sh, *a: drawn.append(sh["video_prompt"]) or Path("x")
+        gpu_pull._frame = lambda src: b""
+        gpu_pull.clipstore.images = lambda b: {_js[0]["id"]: "old"}
+        gpu_pull.clipstore.put_image = lambda b, i, d: "new"
+        gpu_pull.attach_images(_sb, "x", _js)
+    finally:
+        gpu_pull.status, gpu_pull._first_image, gpu_pull._frame, gpu_pull.clipstore.images, gpu_pull.clipstore.put_image = _gp
+    if drawn != ["vb"] or [j.get("image") for j in _js] != ["old", "new"]:
+        bad.append("gpu_pull.attach_images draws a stored first picture again")
     import hashlib
     from . import prompts
     if hashlib.sha1((prompts.STYLE_VID_ID + "|" + prompts.AVOID_ID).encode()).hexdigest()[:16] != "3c76a41cb6c88db1":

@@ -118,6 +118,13 @@ def post(board: str, jobs: list[dict]) -> dict:
     return {"ok": True, "jobs": len(jobs)}
 
 
+def images(board: str) -> dict[str, str]:
+    """{clip id: URL} of the first pictures already stored for this video."""
+    rel = _release(board)
+    return {a["name"][4:-4]: a["browser_download_url"] for a in (_assets(rel) if rel else [])
+            if a["name"].startswith("img-") and a["name"].endswith(".jpg")}
+
+
 def put_image(board: str, jid: str, jpg: bytes) -> str:
     rel = _release(board, create=True)
     name = f"img-{jid}.jpg"
