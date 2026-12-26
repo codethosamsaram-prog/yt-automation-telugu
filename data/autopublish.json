@@ -158,7 +158,7 @@
   "score": 73.0,
   "wrong_pictures": [],
   "checked": "2026-12-26T12:15+05:30",
-  "status": "scheduled",
+  "status": "published",
   "problems": [],
   "publish_at": "2026-12-26T18:00:00+05:30",
   "shorts_at": [
@@ -166,6 +166,7 @@
    "2026-12-26T21:00:00+05:30",
    "2026-12-27T13:00:00+05:30",
    "2026-12-27T16:00:00+05:30"
-  ]
+  ],
+  "commented": true
  }
 }
