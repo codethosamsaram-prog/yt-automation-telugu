@@ -102,8 +102,9 @@ def setup() -> int:
     token = getpass("Bot key from BotFather (you will not see it while typing): ").strip()
     if check(token, chat):
         return 1
+    login = {k: v for k, v in os.environ.items() if k not in ("GH_TOKEN", "GITHUB_TOKEN")}   # as in facebook.py
     for name, value in (("TG_CHANNEL", chat), ("TG_BOT_TOKEN", token)):
-        subprocess.run(["gh", "secret", "set", name, "-R", REPO], input=value, text=True, check=True)
+        subprocess.run(["gh", "secret", "set", name, "-R", REPO], input=value, text=True, check=True, env=login)
     print("Done. The robot posts the newest public video within a few hours.")
     return 0
 

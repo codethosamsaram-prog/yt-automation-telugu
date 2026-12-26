@@ -147,8 +147,10 @@ def setup() -> int:
         print("Facebook gave no key for this Page. Make a new token with pages_show_list, pages_read_engagement and pages_manage_posts ticked.")
         return 1
     print("Saving, please wait...")
+    # the owner's own GitHub login: the GH_TOKEN in .env may not write secrets (403, 26 Dec)
+    login = {k: v for k, v in os.environ.items() if k not in ("GH_TOKEN", "GITHUB_TOKEN")}
     for name, value in (("FB_PAGE_ID", p["id"]), ("FB_PAGE_TOKEN", p["access_token"])):
-        got = subprocess.run(["gh", "secret", "set", name, "-R", REPO], input=value, text=True, capture_output=True)
+        got = subprocess.run(["gh", "secret", "set", name, "-R", REPO], input=value, text=True, capture_output=True, env=login)
         if got.returncode:
             print(f"NOT SAVED ({name}): {got.stderr.strip()[:200]}")
             return 1
