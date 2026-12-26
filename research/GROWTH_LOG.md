@@ -4,7 +4,7 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
-## 2026-12-26 20:15 (Barbarika: four dull lines before the story; AI-drawn maps)
+## 2026-12-26 20:08 (Barbarika: four dull lines before the story; AI-drawn maps)
 - Found: Barbarika's lines 23-26 (about 2 minutes in, just before the story starts) listed a section name, chapter numbers, the translator and the foreword. Matsya 6000 showed an AI globe marking the Atlantic on the line about Belgium.
 - Changed: those lines now tease what the story later tells (no three arrows but a glowing ash; a death fixed before the war); pictures and clips unchanged. Two AI-drawn maps replaced (Amaravati: real photo, Betaal: true map); ytauto/writer.py warns about new ones. A stock clip on a subscribe line must show the video's own subject (ytauto/footage.py).
 - Will see: share watched at 2:00-3:00 of Barbarika against the earlier full videos. Many things differ between videos, so only a hint.
