@@ -181,6 +181,8 @@ def main() -> int:
     if len(rows) < (100 if few else 5000):
         print(f"::warning::[model] only {len(rows)} usable videos: the old result stays")
         return 1
+    from collections import Counter
+    print("[model] channels used: " + "; ".join(f"{n} {k}" for n, k in Counter(v["channel"] for v in rows).most_common()), flush=True)
     enc = SentenceTransformer(MODEL)
     x = enc.encode([clean(v["title"]) for v in rows], batch_size=128, normalize_embeddings=True).astype("float64")
     y, g = np.array([v["mark"] for v in rows]), [v["channel"] for v in rows]
