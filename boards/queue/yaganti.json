@@ -1201,16 +1201,16 @@
    "shots": [
     {
      "still": {
-      "subject": "spring water pouring from the mouth of a carved stone Nandi head into a pond",
+      "subject": "one carved stone bull head with two short horns, bull ears and a wide muzzle on a stone wall, clear water pouring from its mouth into a pond",
       "moment": "the stream catching the morning light",
       "people": "no people visible",
       "setting": "a square stepped stone pond in an Andhra temple under limestone cliffs: clear green water, a stone Nandi head spout pouring a thin stream of spring water into it",
       "weather": "still air, calm water",
       "light": "soft blue dawn light, mist in the valley",
-      "camera": "close-up, 85 mm lens",
+      "camera": "side close-up, 85 mm lens, one bull head only",
       "grade": "warm earth tones, gentle contrast, natural documentary look",
       "details": "wet stone, green moss, a ring of ripples",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore, a real person's face"
+      "avoid": "human faces, human heads, demon masks, two heads, English text, readable signs, Thai or Chinese temples, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in",
      "cue": "నీళ్ళు",
@@ -1222,7 +1222,7 @@
       "physics": "steady stream, spreading ripples",
       "sound": "running water"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ]
   },
@@ -1727,28 +1727,28 @@
    "shots": [
     {
      "still": {
-      "subject": "a single stone idol of Shiva and Parvati together, decorated with flowers",
+      "subject": "a brass camphor lamp with one flame held up in a priest's hand, sharp in front; behind it, softly out of focus, a stone shrine covered in jasmine garlands",
       "moment": "the arati lamp lifts",
-      "people": "an elderly Andhra temple priest in a white dhoti and angavastram, bare-chested, sacred thread, vibhuti lines on the forehead, seen from behind or at a distance",
-      "setting": "a small dim granite sanctum of an Andhra temple: one stone idol of Shiva and Parvati carved together from a single rock, brass oil lamps, flowers, silk cloth",
+      "people": "only the hand and forearm of an elderly Andhra priest",
+      "setting": "a small dim granite sanctum of an Andhra temple, brass oil lamps",
       "weather": "still air inside, dust in the light",
       "light": "warm flickering oil-lamp light, deep shadows",
-      "camera": "medium close-up, 50 mm lens",
+      "camera": "close-up of the lamp, 85 mm lens, background very blurred",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "silk cloth, jasmine, a silver crown, smoke from camphor",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore, a real person's face"
+      "details": "one flame, thin camphor smoke, jasmine garlands",
+      "avoid": "Buddha statues, clear faces, English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in",
      "cue": "విగ్రహం",
      "clip": {
-      "t0": "a priest's hand slowly raises a camphor lamp before a stone idol of Shiva and Parvati.",
-      "t1": "the flame sways and its light moves gently over the carved stone faces.",
-      "t2": "smoke curls upward; the lamp comes to rest in front of the idol.",
-      "camera": "locked-off shot, very slow push",
-      "physics": "one flame, rising smoke, the idol does not move",
+      "t0": "a priest's hand holds a camphor lamp before the garlanded shrine.",
+      "t1": "the flame sways gently.",
+      "t2": "thin smoke curls upward.",
+      "camera": "locked close shot, very slow push",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "bell ringing, chanting far away"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ]
   },

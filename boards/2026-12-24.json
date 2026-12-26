@@ -524,23 +524,23 @@
    "shots": [
     {
      "still": {
-      "subject": "@barbarika standing alone on a rocky rise between two endless armies, drawing a giant bow with a glowing arrow",
-      "moment": "the one warrior who could end the war: the arrow-tip blazing saffron red",
-      "people": "ancient Indian soldiers in dhotis and leather armour with bows and spears, seen in a crowd from behind",
-      "setting": "the plain of Kurukshetra before the great war: two vast ancient Indian armies facing each other, war chariots with tall flags, elephants with armour, dust, conch shells, banners",
+      "subject": "@barbarika from the waist up in side view, holding one big wooden bow, one arrow on the string with a glowing red tip",
+      "moment": "the one warrior who could end the war, calm before the shot",
+      "people": "only @barbarika, nobody else in focus",
+      "setting": "a rocky rise above the plain of Kurukshetra, a far army only as soft blurred shapes in golden dust",
       "weather": "dry wind, golden dust hanging in the air",
       "light": "golden-hour light, warm rim light, long shadows",
-      "camera": "low wide angle from behind his shoulder, 24 mm lens, both armies visible",
+      "camera": "medium shot, 85 mm lens, plain dusty sky behind him",
       "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "two armies of chariots and elephants stretching to the horizon on both sides, banners, dust, the arrow glowing",
+      "details": "one bow, one arrow, a small steady red glow on the arrow tip, dust in the light",
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
      "label": "ONE MOMENT?",
      "clip": {
-      "t0": "the lone giant warrior stands on the rise with his bow drawn, both armies far below.",
-      "t1": "the arrow-tip glows a little brighter saffron red.",
-      "t2": "his cloth and the dust move in the wind.",
+      "t0": "the warrior stands still with his bow drawn.",
+      "t1": "the red glow on the arrow tip grows a little brighter.",
+      "t2": "dust drifts slowly behind him and his red cloth moves a little.",
       "camera": "very slow smooth push-in",
       "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "wind, a deep war drum, a rising conch"
@@ -1621,23 +1621,23 @@
    "shots": [
     {
      "still": {
-      "subject": "a swarm of magical lions, tigers, boars and shadow demons bursting out of a golden chain",
-      "moment": "the magic attack",
-      "people": "@ghatotkacha standing calm in the middle",
-      "setting": "a thousand-storeyed golden palace in a great garden outside an ancient north-east Indian city: carved golden balconies, silk curtains, a jewelled swing, parrots and doves",
+      "subject": "one huge lion and one tiger standing in golden smoke in front of @ghatotkacha, who is seen from behind",
+      "moment": "the magic beasts face the calm guest",
+      "people": "only @ghatotkacha, seen from behind, standing calm",
+      "setting": "a dark empty palace hall with plain golden pillars and a smooth stone floor",
       "weather": "still air indoors",
       "light": "harsh dramatic side light, high contrast",
-      "camera": "wide low angle, 24 mm lens",
+      "camera": "wide eye-level shot, 35 mm lens",
       "grade": "deep crimson and black with gold highlights, tense and dramatic",
-      "details": "glowing chain links, roaring beasts mid-leap, sparks",
+      "details": "one lion, one tiger, low golden smoke on the floor, a few sparks",
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the golden chain glows as lions, tigers and boars stand around the calm giant guest.",
-      "t1": "the nearest lion takes one step and roars.",
-      "t2": "golden sparks and dust drift through the hall.",
-      "camera": "locked shot, very slow push-in",
+      "t0": "a lion and a tiger stand in golden smoke before the calm warrior.",
+      "t1": "the lion lowers its head a little and growls.",
+      "t2": "golden smoke drifts slowly along the floor.",
+      "camera": "locked shot",
       "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "roars, a metallic clang, a deep whoosh"
      },
@@ -1786,22 +1786,22 @@
    "shots": [
     {
      "still": {
-      "subject": "a princess flying through golden clouds carrying a giant on her back, a train of attendants behind",
+      "subject": "far away and small, the dark silhouette of a flying woman in a long flowing saree with a big man riding on her back",
       "moment": "the flight to Indraprastha",
-      "people": "the princess Kamakatankata carrying @ghatotkacha",
-      "setting": "the sky over the Gangetic plain",
+      "people": "two people only, seen as one small dark silhouette from the side, no faces",
+      "setting": "a wide sea of golden clouds at sunset, clear sky above",
       "weather": "clear weather, deep blue sky",
       "light": "golden-hour light, warm rim light, long shadows",
-      "camera": "wide aerial shot, 24 mm lens",
+      "camera": "very wide side shot, 50 mm lens, the silhouette in the centre, lots of empty sky",
       "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "silk scarves streaming, treasure chests carried by attendants, rivers below",
+      "details": "the end of the saree streaming behind, soft golden cloud tops",
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the princess glides through golden clouds with the giant warrior on her back.",
-      "t1": "clouds slide slowly past them.",
-      "t2": "her silk and hair stream in the wind.",
+      "t0": "the small dark silhouette glides above golden clouds.",
+      "t1": "the clouds slide slowly past below.",
+      "t2": "the end of the saree waves in the wind.",
       "camera": "slow tracking shot alongside",
       "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "wind, a soft choir, temple bells far below"
@@ -2297,23 +2297,23 @@
    "shots": [
     {
      "still": {
-      "subject": "@barbarika kneeling as radiant goddesses appear in a ring of light above the shrine",
+      "subject": "@barbarika kneeling with folded hands, seen from behind, before three radiant Hindu goddesses standing in golden light",
       "moment": "the moment of the boon",
-      "people": "@barbarika and fourteen radiant Hindu goddesses standing in a glowing half circle: red and gold sarees, crowns, many arms holding lotus, sword and trident, calm faces, divine light",
-      "setting": "Guptakshetra on the Gujarat coast where the Mahi river meets the sea: a small ancient stone goddess shrine, a stepped stone water tank (kunda), banyan trees, oil lamps, the sea beyond",
+      "people": "@barbarika from behind and three goddesses side by side: red and gold sarees, gold crowns, two arms each, calm faces",
+      "setting": "an open stone platform by the sea at night, plain dark sky",
       "weather": "clear weather, deep blue sky",
       "light": "radiant golden divine light from above, glowing haze",
-      "camera": "low wide angle, 24 mm lens",
+      "camera": "medium wide shot, 35 mm lens, symmetrical",
       "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "beams of golden light, flower petals falling, the sea glowing",
+      "details": "soft golden glow behind the goddesses, a few flower petals on the stone",
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
      "label": "RARE POWER",
      "clip": {
-      "t0": "the warrior kneels before radiant goddesses in a ring of light above the shrine.",
-      "t1": "the ring of light pulses softly.",
-      "t2": "a few petals fall slowly around him.",
+      "t0": "the warrior kneels before three goddesses in golden light.",
+      "t1": "the golden glow grows a little warmer.",
+      "t2": "a few petals fall slowly.",
       "camera": "very slow smooth push-in",
       "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a rising choir, bells, the sea"
@@ -2960,23 +2960,23 @@
    "shots": [
     {
      "still": {
-      "subject": "@barbarika carrying @bhima over his head towards stormy waves",
-      "moment": "about to throw him into the sea",
-      "people": "@barbarika and @bhima",
-      "setting": "a wild Gujarat seashore at the mouth of the Mahi river: grey waves, wet sand, wind-bent trees",
+      "subject": "@barbarika walking towards the sea with a big bearded man in an ochre dhoti lying over his shoulder, both seen from behind",
+      "moment": "on the way to throw him into the sea",
+      "people": "two men only, seen from behind: @barbarika walking, @bhima carried over his shoulder",
+      "setting": "an empty wide sandy beach in Gujarat, grey waves ahead, nothing else",
       "weather": "dark storm clouds, gusting wind",
       "light": "harsh dramatic side light, high contrast",
-      "camera": "wide low angle, 24 mm lens",
+      "camera": "wide shot from behind, 35 mm lens, the two men in the centre",
       "grade": "deep crimson and black with gold highlights, tense and dramatic",
-      "details": "crashing surf, wind, wet sand",
+      "details": "footprints in wet sand, white foam, a red dhoti moving in the wind",
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "two giant warriors grip each other on the wet sand under a stormy sky.",
-      "t1": "they strain against each other, almost still.",
-      "t2": "waves break slowly behind them and their cloth blows.",
-      "camera": "locked low shot",
+      "t0": "the young giant stands at the edge of the waves with the big man over his shoulder.",
+      "t1": "a wave rolls slowly in towards his feet.",
+      "t2": "his red dhoti blows in the wind.",
+      "camera": "locked shot from behind",
       "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "crashing waves, thunder, heavy footsteps"
      },
@@ -3907,23 +3907,23 @@
    "shots": [
     {
      "still": {
-      "subject": "a blazing golden discus spinning off a divine finger across a war tent",
-      "moment": "the strike",
-      "people": "ancient Indian kings and warriors in their 30s-60s: gold crowns, silk dhotis, angavastrams, armour, tilak on foreheads, beards",
-      "setting": "an ancient Indian war council in a huge open-sided tent of red and gold cloth near Kurukshetra: kings on low carved seats in a half circle, brass lamps, weapons resting on stands",
+      "subject": "one golden discus with a sharp toothed rim floating in the air, glowing, seen close",
+      "moment": "the discus has just been released",
+      "people": "no people visible",
+      "setting": "inside a dark red war tent, plain cloth walls, two brass lamps far behind, out of focus",
       "weather": "still air indoors",
       "light": "harsh dramatic side light, high contrast",
-      "camera": "low angle, 35 mm lens",
+      "camera": "close shot, 85 mm lens, the whole discus in the centre",
       "grade": "deep crimson and black with gold highlights, tense and dramatic",
-      "details": "streaks of light, kings frozen mid-applause, lamps flickering, no gore",
+      "details": "a round golden disc with a hole in the middle, sharp teeth on the rim, small sparks, no text, no writing",
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
      "label": "THE CHAKRA!",
      "clip": {
-      "t0": "the blazing golden discus spins above the divine finger in the war tent.",
-      "t1": "its light grows brighter and flickers on the tent cloth.",
-      "t2": "kings in the background stand frozen in shock.",
+      "t0": "the golden discus floats and spins in the dark tent.",
+      "t1": "its rim shines brighter as it spins.",
+      "t2": "small sparks fly off, the light on the red cloth stays steady.",
       "camera": "very slow smooth push-in",
       "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "a rising metallic whine, a sharp ring, sudden silence"

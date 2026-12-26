@@ -610,29 +610,29 @@
    "shots": [
     {
      "still": {
-      "subject": "massive stone fort walls on the edge of a sheer red cliff above a river gorge, at dawn",
-      "moment": "the first sight of the fort from the road, smoke still hanging over the walls",
-      "people": "a 17th-century French jewel merchant seen from behind (a role, never a portrait): long brown coat, wide-brimmed hat, riding boots, a small leather case",
+      "subject": "a long red stone fort wall with square bastions on the edge of a red cliff above a deep river gorge, at dawn",
+      "moment": "the first sight of the fort, mist in the gorge",
+      "people": "no people visible",
       "setting": "a 17th-century Deccan hill fort on a cliff edge in Andhra Pradesh: massive cut-stone walls, square bastions, crenellated parapets, the gorge dropping away beside it",
       "weather": "hot dry air, a little haze",
       "light": "low golden-hour sun, long shadows",
-      "camera": "slow wide push from the gorge rim, 24 mm lens, fort on the right third",
+      "camera": "wide shot, 35 mm lens, the fort on the right, the gorge on the left",
       "grade": "warm earth tones, gentle contrast, natural documentary look",
-      "details": "square bastions, a broken gate far away, a horse rider tiny on the road below, mist in the gorge",
+      "details": "square bastions, layered red cliff, thin white mist low in the gorge",
       "avoid": "English text, readable signs, Rajasthani or Mughal palaces, European castles, Thai or Chinese temples, modern vehicles, plastic, cartoon style, gore, blood, dead bodies, a real person's face"
      },
      "motion": "zoom_in",
      "label": "GANDIKOTA",
      "label_te": "గండికోట",
      "clip": {
-      "t0": "morning mist drifts slowly through a deep red-rock gorge below a stone hill fort.",
-      "t1": "thin smoke rises from behind the fort walls; the mist keeps sliding along the river.",
-      "t2": "the camera settles on the fort's bastions as soft sunlight touches the cliff edge.",
-      "camera": "slow push in from the gorge rim, steady",
-      "physics": "drifting mist, thin rising smoke, the walls never move",
+      "t0": "mist lies in the red gorge below the fort wall.",
+      "t1": "the mist drifts slowly along the river.",
+      "t2": "soft sunlight gets a little warmer on the wall.",
+      "camera": "very slow smooth push-in",
+      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "wind in the gorge, distant birds"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     }
    ]
@@ -2623,14 +2623,14 @@
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "dust drifts slowly off the edge of a narrow road cut into a cliff.",
-      "t1": "far below, the river glints and moves gently; the dust keeps falling.",
-      "t2": "the camera leans slowly over the edge to look down at the river.",
-      "camera": "slow tilt down over the edge",
-      "physics": "falling dust, river shimmer, the rock never moves",
+      "t0": "the narrow road runs along the cliff above the river.",
+      "t1": "far below, the river glints gently.",
+      "t2": "thin haze drifts slowly over the valley.",
+      "camera": "locked shot, very slow push in",
+      "physics": "only the river shimmer and the thin haze move; the road and the rock never move",
       "sound": "wind, faint river sound"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ]
   },
@@ -2979,27 +2979,27 @@
    "shots": [
     {
      "still": {
-      "subject": "four bronze cannons in position on a rocky height above a fort",
-      "moment": "the guns finally in place",
-      "people": "17th-century European gunners seen from behind or far away: loose shirts, breeches, sashes, hauling ropes",
+      "subject": "one old bronze cannon on a wooden carriage standing on a rocky height, the fort walls far below",
+      "moment": "the gun is finally in place",
+      "people": "two 17th-century gunners standing beside the cannon, seen from behind: loose white shirts, breeches, hats",
       "setting": "the rocky heights above a Deccan hill fort in 1652: old bronze cannons on wooden carriages, ropes, gunpowder barrels, smoke over the fort walls below",
       "weather": "gunpowder smoke drifting in the air",
       "light": "clear hard daylight",
-      "camera": "wide high shot, 28 mm lens",
+      "camera": "medium wide shot, 35 mm lens, the cannon in side view in the centre",
       "grade": "desaturated amber and grey, gritty, cinematic war documentary look",
-      "details": "ropes coiled, powder barrels, the fort below",
+      "details": "one cannon, one coil of rope, one powder barrel",
       "avoid": "English text, readable signs, Rajasthani or Mughal palaces, European castles, Thai or Chinese temples, modern vehicles, plastic, cartoon style, gore, blood, dead bodies, a real person's face"
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "gunners lean on thick ropes beside bronze cannons on a rocky height.",
-      "t1": "the ropes tighten and a cannon on its wooden carriage creeps one step forward.",
-      "t2": "dust drifts past as the gunners hold the cannon in place on the ledge.",
-      "camera": "slow sideways track, steady",
-      "physics": "taut ropes, slow drifting dust, small careful movement",
+      "t0": "two gunners stand beside the bronze cannon.",
+      "t1": "thin smoke drifts slowly over the fort below.",
+      "t2": "their loose shirts move a little in the wind.",
+      "camera": "locked shot",
+      "physics": "only smoke and cloth move; the cannon, wheels and men keep their exact shape",
       "sound": "creaking ropes, grunts, wind"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     }
    ]
@@ -4671,27 +4671,27 @@
    "shots": [
     {
      "still": {
-      "subject": "the red-rock gorge at dusk with the river glowing and the fort walls on the rim",
+      "subject": "the deep red-rock gorge at dusk with a calm green river, seen from the rim",
       "moment": "the last light over the gorge",
       "people": "no people visible",
       "setting": "the Penna river gorge at Gandikota, Rayalaseema, Andhra Pradesh: sheer layered red-brown quartzite cliffs, a wide green river far below, boulders, dry scrub on the rim",
-      "weather": "morning mist rising out of the gorge",
-      "light": "soft blue dawn light",
+      "weather": "clear still evening air",
+      "light": "last warm light of dusk",
       "camera": "wide shot, 24 mm lens",
       "grade": "warm earth tones, gentle contrast, natural documentary look",
-      "details": "a bird gliding, first stars",
+      "details": "layered red cliffs, calm water, empty sky",
       "avoid": "English text, readable signs, Rajasthani or Mughal palaces, European castles, Thai or Chinese temples, modern vehicles, plastic, cartoon style, gore, blood, dead bodies, a real person's face"
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the last light of evening glows on a deep red-rock gorge with a river below.",
-      "t1": "a single bird glides slowly across; the water shimmers gently.",
-      "t2": "the light fades a little as the camera pulls back slowly from the rim.",
-      "camera": "slow pull back, steady",
-      "physics": "fading light, gentle water shimmer, the cliffs never move",
+      "t0": "the last light glows on the red gorge.",
+      "t1": "the river shimmers gently.",
+      "t2": "thin clouds drift slowly in the sky.",
+      "camera": "locked wide shot",
+      "physics": "only the water shimmer and the clouds move; the cliffs never move, nothing new appears",
       "sound": "evening wind, river"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     }
    ],
