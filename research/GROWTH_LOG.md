@@ -4,6 +4,11 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-27 00:10
+- Owner: learn topic choice from tens of thousands of videos, in the cloud. First training: 30,348 videos, 75 channels (research/TOPIC_MODEL.md). Result is WEAK: agreement 0.12,
+  its favourite fifth has 1.21x the hits. Best themes only 1.10-1.12x: ancient history, what if, mystery. So the topic kind alone does not make a hit; title, opening and picture do more.
+- Changed: scores order topics inside a kind in the owner's mail; the daily study watches up to 2 worldwide hits; wrong channels removed; from the next training it must also work on Telugu titles.
+
 ## 2026-12-26 23:31
 - ISRO Short 950 views after 2.5 hours, Titan 371 after 4 (it had 14 earlier), no unanswered comments.
 - Changed: a topic that has a script is no longer offered in the owner's mail. A brief for the first what-if story is in research/briefs/no-sleep-11-days.md.

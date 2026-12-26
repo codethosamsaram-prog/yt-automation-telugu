@@ -22,14 +22,11 @@ from . import settings, study
 
 OUT, PAGE = settings.DATA / "topic_model.json", settings.ROOT / "research" / "TOPIC_MODEL.md"
 UNITS, PER_CHANNEL, MIN_CHANNEL, USE, MODEL = 1500, 600, 25, .12, "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
-HANDLES = """ThinkDeepTelugu VRRajaFacts VRFactsInTelugu TeluguBadi VikramAditya InfoMattersTelugu KranthiVlogger TeluguWonders ArunSuryaTeja InfographicsTelugu
-PlanetBTelugu NBShowTelugu HDRavi MissMysterious DarkTeluguSpace AyeJude TeluguMiracles FACTS4U RishiTelugu MysteryVerseTelugu VybeEducationTelugu ThinkDeepExtra
-dhruvrathee GetsetflySCIENCE FactTechz TirthakSaha ManojTalks VeerIndia Chanakyan MasthMagaa MrGK LMES AbhijitChavda RaazTv TheOpenBook GetSetFlyFACT
-WhatIfScienceShow TheInfographicsShow RealLifeLore BRIGHTSIDEOFFICIAL fern-tv WeirdHistory kurzgesagt veritasium Vsauce Ridddle Thoughty2 MagnatesMedia SimpleHistory
-johnnyharris Wendoverproductions RealEngineering LEMMiNO pbseons PBSSpaceTime SmarterEveryDay besmart astrum Sciencephile AsapSCIENCE LifeNoggin TEDEd NatGeo
-SideprojectsChannel Biographics Geographics TodayIFoundOut TheWhyFiles MrBallen BedtimeStoriesChannel IntotheShadows megaprojects9649 HowtoSurviveShow IfHumans
-ColdFusion Newsthink HalfasInteresting TierZoo Nexpo ScaryInteresting CaspianReport OverSimplified ArmchairHistorian Unpacked Johnny_Harris MustardChannel
-PracticalPsychologyTips Sprouts NewMindPsychology Answerswithjoe CuriousDroid scottmanley AntonPetrov sabinehossenfelder TomScottGo RealScience MiniMinuteMan""".split()
+HANDLES = """ThinkDeepTelugu VRRajaFacts TeluguBadi VikramAditya InfoMattersTelugu KranthiVlogger ArunSuryaTeja NBShowTelugu HDRavi DarkTeluguSpace AyeJude FACTS4U RishiTelugu MysteryVerseTelugu VybeEducationTelugu dhruvrathee FactTechz TirthakSaha ManojTalks VeerIndia Chanakyan AbhijitChavda RaazTv TheOpenBook WhatIfScienceShow TheInfographicsShow RealLifeLore BRIGHTSIDEOFFICIAL fern-tv WeirdHistory kurzgesagt veritasium Vsauce Thoughty2 MagnatesMedia SimpleHistory
+johnnyharris Wendoverproductions RealEngineering LEMMiNO PBSSpaceTime SmarterEveryDay besmart Sciencephile AsapSCIENCE LifeNoggin TEDEd NatGeo
+Biographics TodayIFoundOut TheWhyFiles MrBallen BedtimeStoriesChannel IntotheShadows megaprojects9649 HowtoSurviveShow IfHumans
+ColdFusion Newsthink HalfasInteresting TierZoo Nexpo ScaryInteresting CaspianReport OverSimplified ArmchairHistorian Unpacked MustardChannel
+PracticalPsychologyTips Sprouts CuriousDroid scottmanley sabinehossenfelder TomScottGo RealScience """.split()
 
 
 def collect(yt, few: int = 0) -> tuple[list[dict], dict]:
@@ -112,8 +109,8 @@ def spearman(a, b) -> float:
     return float(np.corrcoef(r(a), r(b))[0, 1])
 
 
-def test(x, y, groups, parts: int = 5) -> tuple[float, float]:
-    """(middle rank agreement inside a channel, share of real hits among the top fifth against all) on channels it never saw."""
+def test(x, y, groups, parts: int = 5) -> tuple[float, float, dict[str, float]]:
+    """(middle rank agreement inside a channel, share of real hits among the top fifth against all, agreement of each channel) on channels it never saw."""
     import numpy as np
     names = sorted(set(groups))
     np.random.default_rng(7).shuffle(names)
@@ -128,7 +125,7 @@ def test(x, y, groups, parts: int = 5) -> tuple[float, float]:
         top = i[np.argsort(-pred[i])[:max(1, len(i) // 5)]]
         if (y[i] >= 1).any():
             lift.append(float((y[top] >= 1).mean() / (y[i] >= 1).mean()))
-    return float(np.median(inside)), float(np.mean(lift))
+    return float(np.median(inside)), float(np.mean(lift)), {n: spearman(pred[g == n], y[g == n]) for n in names if (g == n).sum() >= MIN_CHANNEL}
 
 
 THEMES = {"what if": r"\bwhat (would happen )?if\b|ఒకవేళ|పోతే", "secret, spies, operations": r"secret|spy|spies|\bcia\b|mossad|kgb|operation|classified|రహస్య",
@@ -159,7 +156,8 @@ def page(d: dict) -> str:
     out = ["# What makes a topic get views (learned, not guessed)", "", "Written by `ytauto/topic_model.py` in the cloud. Do not edit by hand. LESSONS.md (our own viewers), the owner's More / Less marks and CLAUDE.md win.", "",
            f"**{d['date']}:** {d['videos']:,} videos of {d['channels']} channels ({d['full']:,} full, {d['shorts']:,} Shorts). Each is compared with its own channel's normal at that time.", "",
            f"**Test on channels it had never seen:** rank agreement {d['agreement']:.2f} (0 = luck, 1 = perfect); its favourite fifth held {d['lift']:.2f}x as many hits as normal. "
-           + ("Good enough to help choose between topics; far from a promise." if d["use"] else "NOT good enough: our topics are not ranked with it."), "",
+           + (f"On the {d['telugu_channels']} channels with Telugu titles: {d['telugu']:.2f}. " if "telugu" in d else "")
+           + ("A WEAK hint: it may order topics of one kind, it never decides alone. The title, opening and picture matter more." if d["use"] else "NOT good enough: our topics are not ranked with it."), "",
            "| Theme in the title | against the same channel's other videos | channels where it helps | videos |", "|---|---|---|---|"]
     out += [f"| {t['theme']} | {t['times']:.2f}x | {t['agree']:.0%} of {t['channels']} | {t['videos']:,} |" for t in d["themes"]]
     out += ["", "A theme going together with more views does not prove that it causes them."]
@@ -186,10 +184,13 @@ def main() -> int:
     enc = SentenceTransformer(MODEL)
     x = enc.encode([clean(v["title"]) for v in rows], batch_size=128, normalize_embeddings=True).astype("float64")
     y, g = np.array([v["mark"] for v in rows]), [v["channel"] for v in rows]
-    agreement, lift = test(x, y, g)
+    agreement, lift, each = test(x, y, g)
+    telugu = [a for n, a in each.items() if np.mean([bool(re.search(r"[\u0c00-\u0c7f]", v["title"])) for v in rows if v["channel"] == n]) > .3]
+    te = float(np.median(telugu)) if telugu else 0.0
+    print(f"[model] Telugu channels: {len(telugu)}, agreement {te:.3f}", flush=True)
     chance = test(x, np.random.default_rng(1).permutation(y), g)[0]
     print(f"[model] agreement {agreement:.3f}, lift {lift:.2f}, with shuffled marks {chance:.3f}", flush=True)
-    use = agreement >= USE and abs(chance) < USE / 2
+    use = agreement >= USE and te >= USE / 2 and abs(chance) < USE / 2      # it must also work for Telugu titles
     pool = picks._read(picks.POOL)["topics"]
     model = fit(x, y)
     base = np.sort(model(x))
@@ -200,7 +201,7 @@ def main() -> int:
             seen.add(v["channel"])
             watch.append({"id": v["id"], "channel": v["channel"], "seconds": v["seconds"], "times": round(2 ** v["mark"], 1)})
     d = {"date": f"{now:%Y-%m-%d}", "videos": len(rows), "channels": len(set(g)), "full": sum(v["long"] for v in rows), "shorts": sum(not v["long"] for v in rows), "agreement": round(agreement, 3),
-         "lift": round(lift, 2), "chance": round(chance, 3), "use": use, "themes": themes(rows), "units": info["units"], "scores": score if use else {}, "watch": watch[:40]}
+         "lift": round(lift, 2), "telugu": round(te, 3), "telugu_channels": len(telugu), "chance": round(chance, 3), "use": use, "themes": themes(rows), "units": info["units"], "scores": score if use else {}, "watch": watch[:40]}
     d["top"] = sorted(((t["title_en"], score[t["id"]]) for t in pool), key=lambda t: -t[1])
     print(page(d))
     if not few:

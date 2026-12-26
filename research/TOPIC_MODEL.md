@@ -4,7 +4,7 @@ Written by `ytauto/topic_model.py` in the cloud. Do not edit by hand. LESSONS.md
 
 **2026-12-26:** 30,348 videos of 75 channels (22,735 full, 7,613 Shorts). Each is compared with its own channel's normal at that time.
 
-**Test on channels it had never seen:** rank agreement 0.12 (0 = luck, 1 = perfect); its favourite fifth held 1.21x as many hits as normal. Good enough to help choose between topics; far from a promise.
+**Test on channels it had never seen:** rank agreement 0.12 (0 = luck, 1 = perfect); its favourite fifth held 1.21x as many hits as normal. A WEAK hint (it passed its limit of 0.12 only just): it may order topics of one kind, it never decides alone. Telugu titles were not tested apart yet.
 
 | Theme in the title | against the same channel's other videos | channels where it helps | videos |
 |---|---|---|---|
