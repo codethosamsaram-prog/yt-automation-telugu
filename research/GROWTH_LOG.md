@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 21:43
+- Found: 4 side-by-side scenes (Lepakshi beats 16, 50, 74; Ramappa 104) named photos already used in the same video. A photo is never shown twice, so the
+  renderer would have put an unplanned one there, also in the hanging pillar comparison.
+- Changed: 8 pictures replaced (three new photos, five close-ups), each looked at and fetched with the renderer's code. ytauto/writer.py now warns about this.
+- Will see: Lepakshi and Ramappa renders.
+
 ## 2026-12-26 21:36
 - Found: Voyager 1's launch chapter had no photo of the launch itself, only AI rockets and clean-room photos.
 - Changed (boards/2026-12-25.json): beats 28 and 29 show two real photos of Voyager 1's own liftoff (5 September 1977), beat 22 the real four-planet

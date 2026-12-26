@@ -530,11 +530,16 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
             if re.match(r"(an? |the )?([\w-]+ ){0,3}(map|globe)\b", subject, re.I):
                 board["warnings"].append(f"beat {i}: an AI picture of a map or globe marks wrong places: use a 'map' scene "
                                          f"(true coordinates) or a real photo ({subject[:60]!r})")
+    shown = [x["search"] for b in board["beats"] for x in [*(b.get("shots") or []), *((((b.get("scene") or {}).get("split")) or {}).values())]
+             if isinstance(x, dict) and x.get("search") and not x.get("footage")]   # footage shots name a photo only as a fallback
     for i, b in enumerate(board["beats"]):   # 26 of 30 side-by-side scenes had only a vague search, 2026-12-26
         for side, v in ((((b.get("scene") or {}).get("split")) or {}).items()):
             if isinstance(v, dict) and v.get("search") and not v["search"].startswith("File:"):
                 board["warnings"].append(f"beat {i}: split {side} searches {v['search']!r}: name one exact photo you looked at "
                                          "('File:Name.jpg', pick 1) that no other shot of this video uses")
+            elif isinstance(v, dict) and v.get("search") and shown.count(v["search"]) > 1:   # never shown twice: the renderer takes another photo
+                board["warnings"].append(f"beat {i}: split {side} photo {v['search'][5:60]!r} is also in another shot, so a different one "
+                                         "would appear: use another photo or a close-up of it ('File:Name.jpg#12')")
     if not any(b["callout"] for b in board["beats"]):
         board["warnings"].append("no callout cards: add 'callout' to the key stat/hook beats")
     nums = lambda t: [float(n) for n in re.findall(r"\d+(?:\.\d+)?", t.replace(",", ""))]   # noqa: E731

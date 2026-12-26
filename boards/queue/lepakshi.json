@@ -1185,12 +1185,12 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "File:LPK23 Lepakshi - Jatayu sculpture overlooking village.jpg",
+      "search": "File:LPK23 Lepakshi - Jatayu sculpture overlooking village.jpg#12",
       "pick": 1,
       "label": "JATAYU"
      },
      "right": {
-      "search": "File:Aerial view of the main temple complex.jpg",
+      "search": "File:Lepakshi Temple N1.jpg",
       "pick": 1,
       "label": "LEPAKSHI"
      }
@@ -2001,12 +2001,12 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "File:Celestial Dancer , Veerabhadra Temple, Lepakshi.jpg",
+      "search": "File:Virabhadra temple sculpture.JPG#6",
       "pick": 1,
       "label": "DANCERS"
      },
      "right": {
-      "search": "File:Virabhadra temple sculpture.JPG",
+      "search": "File:Lepakshi temple.jpg",
       "pick": 1,
       "label": "CARVED PILLARS"
      }
@@ -2604,12 +2604,12 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "File:Natya Mandap , Veerabhadra Temple, Lepakshi.jpg",
+      "search": "File:Lepakshi temple roof top.jpg",
       "pick": 1,
       "label": "THE ROOF"
      },
      "right": {
-      "search": "File:The Famous Hanging Pillar , Veerabhadra Temple, Lepakshi 06.jpg",
+      "search": "File:The Famous Hanging Pillar , Veerabhadra Temple, Lepakshi 06.jpg#1",
       "pick": 1,
       "label": "THE FLOOR?"
      }
