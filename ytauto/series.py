@@ -5,6 +5,7 @@ the viewer swipes on to the next part. Links in Shorts comments cannot be tapped
 stranger with us. `sync()` makes one public playlist per full video, only its own PUBLIC Shorts, oldest first.
 
 BY HAND, once per playlist (no API for it): Studio > Content > Playlists > Options > "Add show features".
+Looked in Studio 2026-12-26: this channel's playlist menu does not have that choice, so the "Published" mail no longer asks for it.
 """
 
 from __future__ import annotations
