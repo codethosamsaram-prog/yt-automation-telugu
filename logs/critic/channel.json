@@ -1,12 +1,12 @@
 {
- "at": "20261226-0601",
+ "at": "20261226-1648",
  "week_ending": "2026-12-26",
  "videos": [
   {
    "video": "Vv2Vh7ycSKE",
    "title": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery Telugu",
-   "thumb_ctr": 1.36,
-   "home_ctr": null,
+   "thumb_ctr": 1.22,
+   "home_ctr": 4.58,
    "averageViewPercentage": 33.61,
    "subs_per_1k": 9.52,
    "likes_per_1k": 23.81,
@@ -15,7 +15,7 @@
   {
    "video": "shWwP1Kq72E",
    "title": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | Roopkund Skeleton Lake Telugu",
-   "thumb_ctr": 1.82,
+   "thumb_ctr": 1.89,
    "home_ctr": 4.12,
    "averageViewPercentage": 21.53,
    "subs_per_1k": 0.0,
@@ -34,6 +34,20 @@
   }
  ],
  "gaps": [
+  {
+   "target": "C1",
+   "severity": "high",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: thumbnail CTR % on the home page 4.58 < 5.0",
+   "evidence": {
+    "video": "Vv2Vh7ycSKE",
+    "biggest_drops(at_ratio)": [
+     0.01,
+     0.02
+    ]
+   },
+   "next_step": "a clearer picture or a stronger question in the title (the running thumbnail test decides the style)",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
   {
    "target": "C2",
    "severity": "high",
