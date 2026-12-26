@@ -1,173 +1,164 @@
 {
- "date": "2026-12-26",
- "videos": 30348,
- "channels": 75,
- "full": 22735,
- "shorts": 7613,
- "agreement": 0.121,
- "lift": 1.21,
- "chance": -0.008,
- "use": true,
+ "date": "2026-12-27",
+ "videos": 27871,
+ "channels": 80,
+ "full": 21298,
+ "shorts": 6573,
+ "agreement": 0.094,
+ "lift": 1.16,
+ "chance": -0.007,
+ "use": false,
  "themes": [
   {
-   "theme": "ancient history, temples",
-   "videos": 416,
-   "channels": 25,
-   "times": 1.12,
-   "agree": 0.6
+   "theme": "body, mind, death",
+   "videos": 645,
+   "channels": 39,
+   "times": 1.22,
+   "agree": 0.67
   },
   {
-   "theme": "what if",
-   "videos": 667,
-   "channels": 14,
-   "times": 1.1,
-   "agree": 0.64
-  },
-  {
-   "theme": "mystery, unsolved",
-   "videos": 557,
-   "channels": 25,
-   "times": 1.1,
-   "agree": 0.6
-  },
-  {
-   "theme": "a question",
-   "videos": 10649,
-   "channels": 69,
-   "times": 1.03,
-   "agree": 0.61
-  },
-  {
-   "theme": "survival",
-   "videos": 618,
-   "channels": 28,
-   "times": 1.02,
-   "agree": 0.54
-  },
-  {
-   "theme": "a number in the title",
-   "videos": 6573,
-   "channels": 72,
-   "times": 1.01,
-   "agree": 0.53
-  },
-  {
-   "theme": "crime, heist, fraud",
-   "videos": 251,
-   "channels": 18,
-   "times": 1.0,
-   "agree": 0.5
-  },
-  {
-   "theme": "secret, spies, operations",
-   "videos": 916,
-   "channels": 47,
-   "times": 0.98,
-   "agree": 0.47
-  },
-  {
-   "theme": "disaster, crash",
-   "videos": 584,
-   "channels": 33,
-   "times": 0.97,
-   "agree": 0.48
-  },
-  {
-   "theme": "space",
-   "videos": 1788,
-   "channels": 44,
-   "times": 0.97,
-   "agree": 0.48
-  },
-  {
-   "theme": "places, countries, islands",
-   "videos": 583,
-   "channels": 35,
-   "times": 0.97,
-   "agree": 0.4
-  },
-  {
-   "theme": "war",
-   "videos": 811,
-   "channels": 38,
-   "times": 0.95,
-   "agree": 0.45
-  },
-  {
-   "theme": "my body, mind, death",
-   "videos": 755,
-   "channels": 43,
-   "times": 0.95,
-   "agree": 0.42
-  },
-  {
-   "theme": "escape, prison",
-   "videos": 241,
-   "channels": 15,
-   "times": 0.94,
-   "agree": 0.4
-  },
-  {
-   "theme": "money, richest",
-   "videos": 819,
-   "channels": 48,
-   "times": 0.91,
-   "agree": 0.31
+   "theme": "real person's life",
+   "videos": 1004,
+   "channels": 22,
+   "times": 1.15,
+   "agree": 0.59
   },
   {
    "theme": "animals",
-   "videos": 390,
-   "channels": 20,
-   "times": 0.9,
-   "agree": 0.25
+   "videos": 604,
+   "channels": 21,
+   "times": 1.15,
+   "agree": 0.62
+  },
+  {
+   "theme": "mystery, unsolved",
+   "videos": 1554,
+   "channels": 46,
+   "times": 1.1,
+   "agree": 0.59
+  },
+  {
+   "theme": "crime, murder",
+   "videos": 821,
+   "channels": 31,
+   "times": 1.09,
+   "agree": 0.65
+  },
+  {
+   "theme": "secret, spies, operations",
+   "videos": 1528,
+   "channels": 54,
+   "times": 1.08,
+   "agree": 0.65
+  },
+  {
+   "theme": "escape, prison",
+   "videos": 188,
+   "channels": 15,
+   "times": 1.08,
+   "agree": 0.67
+  },
+  {
+   "theme": "epics",
+   "videos": 889,
+   "channels": 38,
+   "times": 1.07,
+   "agree": 0.58
+  },
+  {
+   "theme": "temples, gods",
+   "videos": 1648,
+   "channels": 51,
+   "times": 1.06,
+   "agree": 0.55
+  },
+  {
+   "theme": "kings, history",
+   "videos": 1814,
+   "channels": 57,
+   "times": 1.01,
+   "agree": 0.51
+  },
+  {
+   "theme": "a number in the title",
+   "videos": 8661,
+   "channels": 73,
+   "times": 1.0,
+   "agree": 0.52
+  },
+  {
+   "theme": "places, islands",
+   "videos": 384,
+   "channels": 25,
+   "times": 0.99,
+   "agree": 0.44
+  },
+  {
+   "theme": "heist, fraud",
+   "videos": 349,
+   "channels": 26,
+   "times": 0.98,
+   "agree": 0.5
+  },
+  {
+   "theme": "survival",
+   "videos": 167,
+   "channels": 12,
+   "times": 0.97,
+   "agree": 0.5
+  },
+  {
+   "theme": "a question",
+   "videos": 7712,
+   "channels": 74,
+   "times": 0.97,
+   "agree": 0.38
+  },
+  {
+   "theme": "ghosts, fear",
+   "videos": 1627,
+   "channels": 33,
+   "times": 0.96,
+   "agree": 0.42
+  },
+  {
+   "theme": "money, richest",
+   "videos": 1018,
+   "channels": 53,
+   "times": 0.93,
+   "agree": 0.45
+  },
+  {
+   "theme": "India",
+   "videos": 2212,
+   "channels": 55,
+   "times": 0.92,
+   "agree": 0.33
+  },
+  {
+   "theme": "war, army",
+   "videos": 557,
+   "channels": 33,
+   "times": 0.86,
+   "agree": 0.36
+  },
+  {
+   "theme": "space",
+   "videos": 961,
+   "channels": 30,
+   "times": 0.86,
+   "agree": 0.33
+  },
+  {
+   "theme": "disaster, crash",
+   "videos": 392,
+   "channels": 27,
+   "times": 0.85,
+   "agree": 0.41
   }
  ],
- "units": 1409,
- "scores": {
-  "no-sleep-11-days": 99,
-  "heart-stopped-ice": 75,
-  "last-baby": 91,
-  "fall-33000-feet": 79,
-  "water-gone-one-day": 92,
-  "humans-vanish": 68,
-  "internet-30-days": 87,
-  "gold-shared": 32,
-  "dark-room-month": 64,
-  "day-48-hours": 95,
-  "human-hibernation": 67,
-  "lightning-7-times": 70,
-  "coma-19-years": 92,
-  "war-nobody-told": 77,
-  "rain-million-years": 49,
-  "frozen-virus": 91,
-  "never-forget": 88,
-  "live-200-years": 48,
-  "mars-no-return": 28,
-  "last-minutes": 63,
-  "moon-gone": 82,
-  "earth-stops": 84,
-  "sun-out": 88,
-  "asteroid-india": 70,
-  "no-money": 19,
-  "all-volcanoes": 80,
-  "no-insects": 36,
-  "sun-never-sets": 67,
-  "nanda-devi-device": 100,
-  "stole-submarine": 99,
-  "mind-control": 33,
-  "dead-man-spy": 81,
-  "cat-spy": 72,
-  "india-1974-secret": 99,
-  "ghazi-vizag": 99,
-  "fake-prison": 50,
-  "shock-button": 31,
-  "mouse-paradise": 12,
-  "psychic-spies": 51,
-  "ghost-army": 33,
-  "eiffel-sold": 21,
-  "diamond-vault": 88,
-  "tunnel-57": 85
- },
+ "units": 1336,
+ "scores": {},
  "watch": [
   {
    "id": "txHwmTRcBaY",
@@ -176,9 +167,129 @@
    "times": 32.0
   },
   {
-   "id": "crjC6iZg6Tg",
-   "channel": "GSK stories",
-   "seconds": 577,
+   "id": "nsBexjPD2VI",
+   "channel": "Osm Dhruva",
+   "seconds": 809,
+   "times": 32.0
+  },
+  {
+   "id": "GUe3aaDjDX4",
+   "channel": "COUNTRY THOUGHTS",
+   "seconds": 515,
+   "times": 32.0
+  },
+  {
+   "id": "Q8Sz_VTpMuU",
+   "channel": "Telugu Brain",
+   "seconds": 551,
+   "times": 32.0
+  },
+  {
+   "id": "I6k2pDTUle8",
+   "channel": "Asura Media",
+   "seconds": 615,
+   "times": 32.0
+  },
+  {
+   "id": "qxGTwuC7HsE",
+   "channel": "Telugu Ammayi - Interesting Facts in Telugu",
+   "seconds": 546,
+   "times": 32.0
+  },
+  {
+   "id": "MjRNhObPddw",
+   "channel": "BMC facts",
+   "seconds": 391,
+   "times": 32.0
+  },
+  {
+   "id": "VvIDSVL66CU",
+   "channel": "Scary Town Telugu",
+   "seconds": 774,
+   "times": 32.0
+  },
+  {
+   "id": "3QRltp_j-oM",
+   "channel": "VIP Telugu",
+   "seconds": 489,
+   "times": 32.0
+  },
+  {
+   "id": "33VWSzMrZxI",
+   "channel": "virinchi facts",
+   "seconds": 560,
+   "times": 32.0
+  },
+  {
+   "id": "5L0kzWRkQxM",
+   "channel": "Telugu Wonders",
+   "seconds": 492,
+   "times": 32.0
+  },
+  {
+   "id": "WzSt0YRigsA",
+   "channel": "Unknown Facts Telugu",
+   "seconds": 789,
+   "times": 32.0
+  },
+  {
+   "id": "YcveHKLOsH8",
+   "channel": "FN-20 TELUGU",
+   "seconds": 622,
+   "times": 32.0
+  },
+  {
+   "id": "Ngei8veFFcc",
+   "channel": "United Originals",
+   "seconds": 517,
+   "times": 32.0
+  },
+  {
+   "id": "IKFhnU-C2mw",
+   "channel": "INFO GEEKS",
+   "seconds": 675,
+   "times": 32.0
+  },
+  {
+   "id": "gpuhNvK8KbE",
+   "channel": "M ADVICE",
+   "seconds": 510,
+   "times": 32.0
+  },
+  {
+   "id": "iztD20bMVgQ",
+   "channel": "EDUSCOPE",
+   "seconds": 362,
+   "times": 32.0
+  },
+  {
+   "id": "eKJBHqjb1Ng",
+   "channel": "Stories Duniya - Telugu",
+   "seconds": 751,
+   "times": 32.0
+  },
+  {
+   "id": "V30HUB9b5Wg",
+   "channel": "Ruthwikam",
+   "seconds": 1116,
+   "times": 32.0
+  },
+  {
+   "id": "TkZD0hI6118",
+   "channel": "Eswar Galaxy",
+   "seconds": 500,
+   "times": 32.0
+  },
+  {
+   "id": "-t54BGTBBVM",
+   "channel": "Reality Reveals official",
+   "seconds": 536,
+   "times": 32.0
+  },
+  {
+   "id": "TPyhkdSW2nw",
+   "channel": "Mr.Bright 3D",
+   "seconds": 818,
    "times": 32.0
   },
   {
@@ -188,226 +299,106 @@
    "times": 32.0
   },
   {
-   "id": "3edEmVt07us",
-   "channel": "Vybe Education Telugu",
-   "seconds": 719,
+   "id": "NMg5vw6qwvc",
+   "channel": "Infographics Telugu",
+   "seconds": 485,
    "times": 32.0
   },
   {
-   "id": "P2SvxHleGe8",
-   "channel": "Raaz tv",
-   "seconds": 241,
+   "id": "Y7natr-GgDU",
+   "channel": "Surya Chakravarthy Facts",
+   "seconds": 995,
    "times": 32.0
   },
   {
-   "id": "-LYioyRKZT0",
-   "channel": "theOpenBook",
-   "seconds": 366,
+   "id": "4TpW-Qfjd-0",
+   "channel": "infobells - Telugu",
+   "seconds": 357,
    "times": 32.0
   },
   {
-   "id": "FodB1GLmBLY",
-   "channel": "MagnatesMedia",
-   "seconds": 295,
+   "id": "_zOOxcKVgts",
+   "channel": "Boss Wallah (Telugu)",
+   "seconds": 1136,
    "times": 32.0
   },
   {
-   "id": "3g246c6Bv58",
-   "channel": "Be Smart",
-   "seconds": 501,
+   "id": "2vI24i2EPGU",
+   "channel": "Telugu real facts",
+   "seconds": 457,
    "times": 32.0
   },
   {
-   "id": "kTUWPSDZknw",
-   "channel": "How to Survive Show",
-   "seconds": 261,
+   "id": "tz_-Sa7B2I8",
+   "channel": "T Talks",
+   "seconds": 407,
    "times": 32.0
   },
   {
-   "id": "-79uIRQiAFM",
-   "channel": "ColdFusion",
-   "seconds": 759,
+   "id": "rNBcvB1B_n8",
+   "channel": "Garam Chai",
+   "seconds": 491,
    "times": 32.0
   },
   {
-   "id": "dOQowCeAnRs",
-   "channel": "Newsthink",
-   "seconds": 426,
+   "id": "-pN4oed3B_4",
+   "channel": "Telugu Info Media- Mysteries Facts",
+   "seconds": 902,
    "times": 32.0
   },
   {
-   "id": "kBpQiJt3MUQ",
-   "channel": "CaspianReport",
-   "seconds": 709,
+   "id": "_Trtu37Q_PE",
+   "channel": "Golden Info",
+   "seconds": 531,
    "times": 32.0
   },
   {
-   "id": "s2EdujrM0vA",
-   "channel": "Practical Psychology",
-   "seconds": 255,
+   "id": "OHtRMo4U60M",
+   "channel": "Kotha Muchata",
+   "seconds": 689,
    "times": 32.0
   },
   {
-   "id": "c8W-auqg024",
-   "channel": "Tom Scott",
-   "seconds": 324,
+   "id": "wFoWkIqv6PI",
+   "channel": "Vijaya Mavuru",
+   "seconds": 1043,
    "times": 32.0
   },
   {
-   "id": "Bh4jKXsquWA",
-   "channel": "Real Science",
-   "seconds": 755,
+   "id": "91p9-4Nozfw",
+   "channel": "Dear Thinker Telugu",
+   "seconds": 742,
    "times": 32.0
   },
   {
-   "id": "kxLoycj4pJY",
-   "channel": "SmarterEveryDay",
-   "seconds": 399,
-   "times": 31.8
+   "id": "wWC5bgBXVqA",
+   "channel": "Lockdown Vlogs",
+   "seconds": 1159,
+   "times": 32.0
   },
   {
-   "id": "cw0G9COpeMY",
-   "channel": "Unpacked",
-   "seconds": 324,
-   "times": 30.2
+   "id": "piVN2UxqOBk",
+   "channel": "MSN FACTS",
+   "seconds": 629,
+   "times": 32.0
   },
   {
-   "id": "Nf-uqwm6-tY",
-   "channel": "What If",
-   "seconds": 752,
-   "times": 28.1
+   "id": "ROGej424KRA",
+   "channel": "BEYOND HISTORY",
+   "seconds": 728,
+   "times": 32.0
   },
   {
-   "id": "jePHjPg2rEU",
-   "channel": "Telugu Lens",
-   "seconds": 949,
-   "times": 27.8
+   "id": "U_DD-bkC9cs",
+   "channel": "Rk thoughts",
+   "seconds": 513,
+   "times": 30.3
   },
   {
-   "id": "4aN5TbGW5JA",
-   "channel": "Sprouts",
-   "seconds": 287,
-   "times": 27.2
-  },
-  {
-   "id": "EiYm20F9WXU",
-   "channel": "AsapSCIENCE",
-   "seconds": 470,
-   "times": 26.3
-  },
-  {
-   "id": "4Y1s9PhH7PI",
-   "channel": "Curious Droid",
-   "seconds": 874,
-   "times": 24.6
-  },
-  {
-   "id": "UietLgWQzok",
-   "channel": "Into the Shadows",
-   "seconds": 716,
-   "times": 24.0
-  },
-  {
-   "id": "TXvdKP9KVfw",
-   "channel": "BRIGHT SIDE",
-   "seconds": 584,
-   "times": 23.1
-  },
-  {
-   "id": "8eBhV7_Kv_w",
-   "channel": "The Infographics Show",
-   "seconds": 794,
-   "times": 22.5
-  },
-  {
-   "id": "USW8yf4L-R4",
-   "channel": "TED-Ed",
-   "seconds": 412,
-   "times": 22.3
-  },
-  {
-   "id": "uxPdPpi5W4o",
-   "channel": "Veritasium",
-   "seconds": 727,
-   "times": 18.6
-  },
-  {
-   "id": "d3tXkJkgbQw",
-   "channel": "Simple History",
-   "seconds": 568,
-   "times": 18.2
-  },
-  {
-   "id": "k2mTn74T08w",
-   "channel": "Think Deep",
-   "seconds": 943,
-   "times": 17.2
-  },
-  {
-   "id": "ipqxQjcD7n4",
-   "channel": "Chanakyan",
-   "seconds": 746,
-   "times": 16.4
-  },
-  {
-   "id": "CxBtZmyPzVA",
-   "channel": "Scott Manley",
-   "seconds": 1041,
-   "times": 15.9
-  },
-  {
-   "id": "AKuXyzKEtSo",
-   "channel": "Weird History",
-   "seconds": 775,
-   "times": 15.7
-  },
-  {
-   "id": "XCo3dTRg3yQ",
-   "channel": "Telugu badi (తెలుగుబడి)",
-   "seconds": 813,
-   "times": 14.7
-  },
-  {
-   "id": "3pAnRKD4raY",
-   "channel": "Vsauce",
-   "seconds": 645,
-   "times": 12.0
-  },
-  {
-   "id": "K1MU5ysyPiI",
-   "channel": "Nexpo",
-   "seconds": 973,
-   "times": 11.9
-  },
-  {
-   "id": "0r-zYs6NQu8",
-   "channel": "Life Noggin",
-   "seconds": 290,
-   "times": 10.4
-  },
-  {
-   "id": "I2O7blSSzpI",
-   "channel": "LEMMiNO",
-   "seconds": 1074,
-   "times": 10.3
-  },
-  {
-   "id": "wk6Qr6OO5Xo",
-   "channel": "Real Engineering",
-   "seconds": 987,
-   "times": 10.1
-  },
-  {
-   "id": "shFUDPqVmTg",
-   "channel": "Sabine Hossenfelder",
-   "seconds": 582,
-   "times": 9.9
-  },
-  {
-   "id": "-GSUwAy4JNU",
-   "channel": "Today I Found Out",
-   "seconds": 460,
-   "times": 9.3
+   "id": "xBUc0hoBRf8",
+   "channel": "Telugu Knowledge",
+   "seconds": 703,
+   "times": 29.5
   }
  ]
 }
