@@ -123,6 +123,7 @@ def page(days: list[dict]) -> str:
            "Leads only: nothing is proved. Before writing one, search the web and YouTube for it in Telugu; if a well-watched Telugu video already asks the same, change the question or take the next.", ""]
     for d in reversed(days):
         out += [f"## {d['date']}", "", "**Why videos are getting famous now:**", ""] + [f"- {w}" for w in d["why"]] + [""]
+        out += [] if d["ideas"] else ["No idea passed the strict look today: invent your own from the reasons above (CLAUDE.md, WHAT IF RULES).", ""]
         for i in d["ideas"]:
             out += [f"**{i['question']}** ({i['telugu']})", ""]
             out += [f"- {n}: {i[k]}" for n, k in (("Why they click", "pull"), ("Starts at home with", "telugu_link"), ("Story", "story"), ("Check first", "check")) if i[k]] + [""]
@@ -148,7 +149,8 @@ def main() -> int:
     d = study._ask([{"text": ASK % (IDEAS, "\n".join(f"- {study._line(v['title'])[:110]} ({v['times']}x normal)" for v in top), "\n".join(f"- {t}" for t in mine))}], 75)
     ideas = original(biggest(d.get("ideas") or []), [v["title"] for v in top] + [str(g) for g in d.get("gists") or []] + mine)
     if not ideas:
-        print("::warning::[topics] no idea was big and original enough today")
+        print("[topics] no idea was big and original enough today; the reasons people click are kept for the script writer")
+    if not ideas and not d.get("why"):
         return 1
     days = (days + [{"date": today, "why": [study._line(w)[:200] for w in (d.get("why") or [])[:5]], "ideas": ideas}])[-KEEP_DAYS:]
     print(page(days[-1:]))

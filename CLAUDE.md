@@ -287,7 +287,8 @@ top-level `"category"`: one of the ids below. Phase A's 5 topic ideas must span 
 **WHAT IF RULES (owner 2026-12-26).** The next new script is a `whatif`, before the local list, and this FIRST one is written even when the
 queue is full, with the lowest free `queue_order`; after that about every third new script, only when there is room, never two in a row. The PROOF RULES stay: the question is imagined, the answer is not.
 - **Choosing the topic (owner 2026-12-26: "don't copy the already existed topics but learn from the topics that are getting famous").** You choose, without
-  asking him. Start from the newest days of `research/NEW_TOPICS.md` (`ytauto/topics.py`, daily 11:30 IST: why videos get famous now, and new questions made
+  asking him, and YOU invent: first the "CHECKED ON YOUTUBE" list in TOPIC_IDEAS.md; when it is empty, write 10 questions of your own, search each one, and add the
+  free ones to that list. Never a fantasy that no study can answer (a pink sky). For the reasons people click, read the newest days of `research/NEW_TOPICS.md` (`ytauto/topics.py`, daily 11:30 IST: why videos get famous now, and new questions made
   from that); the list in TOPIC_IDEAS.md is only a reserve, many of its questions exist on other channels. Learn the PULL (a fear, a number, my body, my
   town), never take the question, title, story order or pictures. Search the web and YouTube for your question in Telugu and English first: if a well-watched
   video already asks it, change the question until it is ours, or take the next. A web search is not enough: on 26 Dec it missed a BBC News Telugu video with
