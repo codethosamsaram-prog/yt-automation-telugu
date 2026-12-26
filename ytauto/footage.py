@@ -217,6 +217,7 @@ What the line's own picture shows: {gloss}
 Would a viewer accept this clip as a natural picture for that line? Any view of the documentary's own place, close or wide, always fits. Mood and place pictures that belong to the story's world are fine.
 An animal, beach, modern object, person or country that has nothing to do with the line is NOT fine.
 A dim or unclear picture where a viewer cannot tell what it is, or a corridor, hallway, garage or empty room on a line that is not about that place, is NOT fine, even if it "could be part of" something in the story.
+If the line only asks the viewer to subscribe, comment or share, it has no subject of its own: then the clip fits only if it clearly shows the documentary's own subject or place. People at leisure, jet skis, surfers, traffic or a plain sea are NOT fine there.
 The clip was searched with the words "{wanted}": if the frame shows none of that and no plain link to the line, it is NOT fine.
 Reply ONLY JSON: {{"shows":"<what is in the frame>","fits":true|false}}"""
 
