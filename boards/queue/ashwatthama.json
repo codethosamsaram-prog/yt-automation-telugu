@@ -1142,16 +1142,7 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "I DRANK MILK!",
-     "clip": {
-      "t0": "the thin boy dances in the dusty courtyard, the empty clay cup held high.",
-      "t1": "he sways and hops lightly, beaming.",
-      "t2": "dust rises gently around his feet.",
-      "camera": "locked shot, very slow push-in",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "children's laughter, bare feet on dust, a crow"
-     },
-     "clip_from": "still"
+     "label": "I DRANK MILK!"
     }
    ]
   },
@@ -1301,16 +1292,7 @@
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
      },
      "motion": "zoom_in",
-     "label": "KURUKSHETRA",
-     "clip": {
-      "t0": "the old white-bearded archer stands on his chariot with his bow drawn, arrows glowing.",
-      "t1": "he holds the bow steady as his beard and cloth blow.",
-      "t2": "dust sweeps across the plain behind him.",
-      "camera": "slow push-in, low angle",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "war drums, arrows whistling, horses"
-     },
-     "clip_from": "still"
+     "label": "KURUKSHETRA"
     },
     {
      "footage": "dust storm",
@@ -1441,17 +1423,7 @@
      },
      "motion": "zoom_in",
      "label": "ELEPHANT",
-     "label_te": "ఏనుగు పేరు అశ్వత్థామ",
-     "clip": {
-      "t0": "the giant armoured war elephant lies fallen on the battlefield, the warrior with the mace beside it.",
-      "t1": "a cloud of dust rolls slowly over the field.",
-      "t2": "the warrior's cloth moves in the wind.",
-      "camera": "locked shot, very slow push-in",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "an elephant's trumpet, a huge thud, rolling dust"
-     },
-     "clip_from": "still",
-     "hero": true
+     "label_te": "ఏనుగు పేరు అశ్వత్థామ"
     }
    ]
   },
