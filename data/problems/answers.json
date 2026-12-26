@@ -3,5 +3,10 @@
   "status": "wait",
   "did": "The free pictures come back 24 hours after they were used (late on 24 December, by first pictures for far-away scripts), so the try set for 26 December 05:40 IST should find them; later holds now wait the full 24 hours and the log says why pictures are refused.",
   "at": 1798192831
+ },
+ "run:51905305318": {
+  "status": "fixed",
+  "did": "The YouTube connection had died while the check looked at the pictures for over 30 minutes; it now opens a fresh connection afterwards, and the repeated check passed and scheduled the video for 26 December 18:00 IST with its 4 Shorts.",
+  "at": 1798268889
  }
 }
