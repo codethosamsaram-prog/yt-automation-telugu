@@ -2154,16 +2154,7 @@
      },
      "motion": "zoom_in",
      "label": "THE OWL",
-     "label_te": "గుడ్లగూబ",
-     "clip": {
-      "t0": "the huge tawny owl sits on a banyan branch above the sleeping crows.",
-      "t1": "it slowly turns its head, green eyes glowing.",
-      "t2": "leaves move in the moonlight.",
-      "camera": "very slow smooth push-in",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "a soft wing whoosh, crickets, silence"
-     },
-     "clip_from": "still"
+     "label_te": "గుడ్లగూబ"
     }
    ]
   },
@@ -2718,16 +2709,16 @@
    "shots": [
     {
      "still": {
-      "subject": "a whole war camp of cloth tents catching fire in three places at night",
+      "subject": "plain undyed cloth tents of an ancient Indian army camp on an open plain, three of them on fire, seen from far away",
       "moment": "the camp burns",
       "people": "no people visible, only burning tents",
-      "setting": "the Pandava war camp at night: rows of large cloth tents and pavilions with banners, a wooden gate and palisade, chariots parked, embers of camp fires",
+      "setting": "an open dusty plain at night: low rectangular tents of rough cream cloth on bamboo poles, a few resting wooden chariots, dark empty ground in front",
       "weather": "clear night, stars",
       "light": "orange firelight from burning tents, flickering, smoke",
-      "camera": "wide high shot, 24 mm lens",
+      "camera": "wide shot from a low hill, 35 mm lens",
       "grade": "deep crimson and black with gold highlights, tense and dramatic",
       "details": "flames racing along tent lines, sparks, black smoke against the stars",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
+      "avoid": "circus tents, striped or pointed red tents, garden fences, string lights, modern buildings, cars, phones, plastic, Western medieval camp, English text, people, bodies, gore"
      },
      "motion": "zoom_in",
      "label": "FIRE",
@@ -3200,26 +3191,26 @@
    "shots": [
     {
      "still": {
-      "subject": "@ashwatthama on the river bank holding up a blade of grass that bursts into a blazing celestial fire",
+      "subject": "one single blade of kusha grass standing upright in river sand, its tip blazing with bright golden celestial fire",
       "moment": "the Brahmashira is born",
-      "people": "one ancient Indian warrior and frightened sages",
-      "setting": "the bank of the Ganga at dawn: wide grey water, sand, kusha grass, a group of ancient sages sitting on deer skins near the water's edge, a small fire",
+      "people": "no people visible",
+      "setting": "the empty sandy bank of a wide grey river at dawn, a few other blades of grass, dark far shore",
       "weather": "dawn mist over the water",
       "light": "harsh dramatic side light, high contrast",
-      "camera": "low angle, 24 mm lens",
+      "camera": "close-up at ground level, 50 mm lens, the blade in the centre",
       "grade": "deep crimson and black with gold highlights, tense and dramatic",
-      "details": "fire spiralling up into the sky, sages shielding their faces, the river glowing",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood pools, dead bodies shown graphically, severed body parts"
+      "details": "golden sparks rising from the tip, orange light on the sand and the water, mist",
+      "avoid": "people, hands, torches, candles, bonfires, modern objects, phones, plastic, English text, gore"
      },
      "motion": "zoom_in",
      "label": "BRAHMASHIRA",
      "label_te": "బ్రహ్మశిర అస్త్రం",
      "clip": {
-      "t0": "the warrior holds up a blade of grass blazing with celestial fire.",
-      "t1": "the fire burns brighter above his hand.",
-      "t2": "orange light ripples on the river and his cloth blows.",
-      "camera": "slow push-in, low angle",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
+      "t0": "the single blade of grass stands in the sand, its tip blazing with golden fire.",
+      "t1": "the fire burns brighter and sparks rise.",
+      "t2": "orange light ripples on the river behind it.",
+      "camera": "locked close shot, very slow push-in",
+      "physics": "the blade of grass keeps its exact shape and place; only fire, sparks, mist and light move",
       "sound": "a rising roar, crackling fire, a deep rumble"
      },
      "clip_from": "still",
