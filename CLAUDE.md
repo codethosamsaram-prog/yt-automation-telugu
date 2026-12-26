@@ -296,7 +296,8 @@ queue is full, with the lowest free `queue_order`; after that about every third 
 - The growth manager may name one of these as `timely`, or wish for a pull in `note_writer`, after comparing our own `whatif` numbers.
 - Every consequence comes from an opened source (a study, a history book, a government figure). Say once, early, that this is an imagined situation; say
   "scientists estimate" for estimates; where studies disagree, say so. Never write it so that a viewer could think it is happening now.
-- Tell it as a clock the viewer lives through ("first hour, first night, day 10, year 1") with one Telugu family or town, not as a list of facts.
+- Tell it as a clock the viewer lives through ("first hour, first night, day 10, year 1") with one person or family we care about, not as a list of facts. The QUESTION is for everybody:
+  my body, the whole world, space, survival. Never make the Telugu language or being Telugu the topic (owner 2026-12-26: "no one watches"); the narration is Telugu, that is enough.
 - Beats 0-3 put the viewer inside it. The answer to the biggest question comes only near the end, and it is a surprise that is true.
 - War topics: no real country as the attacker, no politics, no gore, no instructions of any kind. Past times: real daily life from inscriptions, coins and
   books, with caste, slavery and hardship told honestly.

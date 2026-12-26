@@ -28,9 +28,14 @@ RESERVE only since 2026-12-26: the owner wants topics nobody else has, and most 
 
 **CHECKED ON YOUTUBE 2026-12-26, TAKE THESE FIRST** (no well-watched video with this question was found; search again before writing):
 
-1. What if you were the last person on Earth who spoke Telugu? (starts with the true story of Boa Sr, last speaker of Bo, Andamans, died 2010)
-2. What if you woke up in the year 3026: would anyone understand your Telugu? (go back first: a Telugu inscription about 1,000 years old, can you read it?)
-3. What if India had never hit Asia and was still an island? (no Himalaya, so what happens to the monsoon, the Ganga and us?)
+1. What if you did not sleep for 11 days? (true: a student, 1964; no well-watched Telugu video seen; never invite anyone to try it)
+2. What if your heart stopped under the ice for over an hour: could you come back? (true: Anna Bagenholm, 1999; no well-watched video in any language seen)
+3. What if no baby was ever born again? The last child on Earth (English 889,678 views, Infographics Show; no Telugu one seen: needs our own story)
+4. What if you fell from a plane at 33,000 feet without a parachute? (true: Vesna Vulovic, 1972; English videos have millions, no big Telugu one seen: needs our own angle)
+5. What if all the water on Earth vanished for one day? (small videos only; NOT "the oceans disappear", which has millions)
+
+**Owner 2026-12-26: no topics about the Telugu language or being Telugu ("no one watches"). Dropped: last Telugu speaker, waking up in 3026, India an island.**
+He likes the size of the Reserve list below: body, whole world, space, survival.
 
 **CHECKED AND TAKEN, do not make:** Toba ash at Jwalapuram (BBC News Telugu, 409,513 views), Telangana dinosaurs (BBC News Telugu), aliens' first hours (Infographics Show, 3.3 million),
 walking over the dry sea (What If and others, millions), all mosquitoes gone (What If), everyone forgets everything (WatchData, 457,865), all lights on at once, no salt for a month.
