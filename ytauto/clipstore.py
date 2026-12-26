@@ -51,8 +51,15 @@ def _h(extra: dict | None = None) -> dict:
 
 
 def _req(method: str, url: str, **kw) -> requests.Response:
+    headers, timeout = _h(kw.pop("headers", None)), kw.pop("timeout", 120)   # once: a retry must send the same headers
     for attempt in range(4):
-        r = requests.request(method, url, headers=_h(kw.pop("headers", None)), timeout=kw.pop("timeout", 120), **kw)
+        try:
+            r = requests.request(method, url, headers=headers, timeout=timeout, **kw)
+        except requests.ConnectionError:
+            if method != "GET" or attempt == 3:   # an upload may have arrived: never send it twice blindly
+                raise
+            time.sleep(5 * (attempt + 1))
+            continue
         if r.status_code in (502, 503, 504) or (r.status_code == 403 and "rate limit" in r.text.lower()):
             time.sleep(5 * (attempt + 1))
             continue

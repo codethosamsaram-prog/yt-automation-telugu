@@ -188,21 +188,22 @@ def todo(limit: int) -> list[dict]:
     """Pending jobs with a first-frame image: boards that are DUE (held dated boards) first, then the queue order."""
     sys.path.insert(0, str(ROOT))
     from ytauto import clipstore
-    due, invalid = set(), set()
+    due, invalid = {}, set()
     try:
         st = json.loads((ROOT / "data" / "clip_status.json").read_text(encoding="utf-8"))
-        due = {v["board_id"] for k, v in st.get("boards", {}).items() if not k.startswith("boards/queue/")}
+        due = {v["board_id"]: k for k, v in st.get("boards", {}).items() if not k.startswith("boards/queue/")}   # id -> dated file
         # a board that fails the writer (e.g. too short) will be lengthened, which moves its clip ids: wait for it
         invalid = {v["board_id"] for v in st.get("boards", {}).values() if v.get("invalid")}
     except Exception:  # noqa: BLE001
         pass
-    q = [b for b in clipstore.queue(limit=10)["queue"] if b["board"] not in invalid]
+    # 2026-12-26: was limit=10, the OLDEST ten; Voyager was the tenth, the next new script would never have been seen
+    q = [b for b in clipstore.queue(limit=60)["queue"] if b["board"] not in invalid]
     # owner 2026-12-18 evening "reduce Modal usage": boards that are due to render; owner 2026-12-20 "never trust
     # Kaggle": plus the NEXT queued script (supply.line), so the next release renders at once. The monthly
     # $ cap (BUDGET) still stops everything.
     nxt = _next_queued()
     q = [b for b in q if b["board"] in due or b["board"] == nxt]
-    q.sort(key=lambda b: b["board"] not in due)   # due boards first (stable sort keeps the queue order)
+    q.sort(key=lambda b: due.get(b["board"], "~"))   # due boards first, the soonest date first; then the next queued script
     out = []
     for b in q:
         for j in b["jobs"]:
