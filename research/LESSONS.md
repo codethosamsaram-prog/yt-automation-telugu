@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `ytauto/learn.py` every day at 11:30 IST; last 26 Dec 2026, 22:35. Do not edit by hand.
+Written by `ytauto/learn.py` every day at 11:30 IST; last 26 Dec 2026, 22:58. Do not edit by hand.
 **Sure** = enough videos on both sides: follow it. **Hint** = few videos: use it only to choose between two equal ideas.
 About 1 video in 5 may try something new on purpose. Hard rules in CLAUDE.md always win; never pick a topic because a Short was liked.
 
@@ -10,10 +10,10 @@ About 1 video in 5 may try something new on purpose. Hard rules in CLAUDE.md alw
 
 | Video | 48 h views | now | clicked (all) | clicked on home page | watched | new subscribers |
 |---|---|---|---|---|---|---|
-| ఈ గుడి ఓడల్ని లాగేసిందా?! | 220 | 279 | 1.2% | 4.6% | 33.6% | 2 |
+| ఈ గుడి ఓడల్ని లాగేసిందా?! | 220 | 281 | 1.2% | 4.6% | 33.6% | 2 |
 | ఈ గుడిని మనుషులే చెక్కారా?! | - | 181 | - | - | - | - |
 | హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | 142 | 174 | 1.9% | 4.1% | 21.5% | 0 |
-| రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | 55 | 115 | 1.7% | 2.9% | 13.1% | 3 |
+| రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | 55 | 114 | 1.7% | 2.9% | 13.1% | 3 |
 | 6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | - | 7 | - | - | - | - |
 
 ## Shorts (16 public, 11 old enough to compare at 48 hours)
@@ -34,11 +34,11 @@ About 1 video in 5 may try something new on purpose. Hard rules in CLAUDE.md alw
 | చంద్రుడి మీద నిప్పుల సముద్రం! | 1251 | 1259 | 0.0% | - | 55.0% | 1 |
 | 12 ఏళ్ల పిల్లాడు పూర్తి చేసిన గుడి! | 1209 | 1228 | 0.0% | - | 63.9% | 1 |
 | ఓడల్ని లాగిన గుడి?! | 1207 | 1218 | 3.2% | 0.0% | 52.4% | 1 |
-| 2 లక్షల టన్నుల రాయి ఎక్కడికి? | - | 1035 | - | - | - | - |
-| ఈ గుడిని చూసి శిల్పే ఆశ్చర్యపోయాడు! | - | 726 | - | - | - | - |
-| రక్తం నుంచి పుట్టే రాక్షసుడు! | - | 659 | - | - | - | - |
+| 2 లక్షల టన్నుల రాయి ఎక్కడికి? | - | 1211 | - | - | - | - |
+| ఈ గుడిని చూసి శిల్పే ఆశ్చర్యపోయాడు! | - | 728 | - | - | - | - |
+| రక్తం నుంచి పుట్టే రాక్షసుడు! | - | 648 | - | - | - | - |
+| టైటాన్ ఎందుకు పగిలింది? | - | 311 | - | - | - | - |
 | హిమాలయాల్లో గ్రీకు DNA?! | 240 | 241 | - | - | - | - |
-| టైటాన్ ఎందుకు పగిలింది? | - | 236 | - | - | - | - |
 | ఒకే విపత్తు కాదు... రెండు! | 43 | 45 | 0.0% | - | 37.4% | 0 |
 | కైలాసాన్నే ఎత్తిన రావణుడు! | - | 22 | - | - | - | - |
 
