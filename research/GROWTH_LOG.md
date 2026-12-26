@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 13:18 (broken Telugu lines in the Gandikota video, next to be released)
+- Found: in the first 70 seconds, where viewers leave (Konark 61% at 30 s), line 12 said "kota means kota"; line 30 was not a correct sentence; the diamonds Short opened without saying who was summoned (its first sentence: 9 words are too many on a confused start).
+- Changed (boards/queue/gandikota.json): 3 lines rewritten, same facts and sources, both narration lines; clips (9 of 9) and prompts unchanged. The Short now opens with 6 words in which something happens.
+- Will see: share still watching at 1:00 on Gandikota against Konark, and the diamonds Short's share watched. Three lines only, so a hint at most.
+- Rejected: cutting the repeated "idols did not melt" lines in Gandikota (a rewrite, not a plain mistake, while the next 6 videos are held steady); Yaganti (read in full, no clear mistake).
+
 ## 2026-12-26 11:19 (the video review could not see our real photos)
 - Found: the review of each render said Matsya 6000 had 0% real photos (its script: 53%). The loader gives every shot an empty "clip" field, which the count read as an AI clip, so only automatically added photos were counted. That is up to about 4 of the 70 points a video needs to publish.
 - Changed (ytauto/critic.py): count a shot as a clip only when it really has one. Limits unchanged (30-55% real photos, score 70), so a video above 55% (Voyager 62%) is still marked.

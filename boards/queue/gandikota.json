@@ -964,8 +964,8 @@
    ]
   },
   {
-   "narration": "కోట పేరులోనే ఒక క్లూ ఉంది. గండి అంటే లోయ, కోట అంటే కోట.",
-   "narration_roman": "Kota perulone oka clue undhi. Gandi ante loya, kota ante kota.",
+   "narration": "కోట పేరులోనే ఒక క్లూ ఉంది. గండి అంటే లోయ. ఆ గండి ఒడ్డున కట్టిన కోటే గండికోట.",
+   "narration_roman": "Kota perulone oka clue undhi. Gandi ante loya. Aa gandi odduna kattina kote Gandikota.",
    "chapter": 1,
    "search": "Gandikota Fort Cuddapah PIC 0159",
    "visual_type": "ai_image",
@@ -1502,8 +1502,8 @@
    }
   },
   {
-   "narration": "ఇంకో విషయం. ఈ ప్రాంతంలో వజ్రాలు తవ్వేవాళ్ళు అని జిల్లా రికార్డులు ఉన్నాయి.",
-   "narration_roman": "Inko vishayam. Ee praanthamlo vajraalu thavvevaallu ani jillaa recordulu unnaayi.",
+   "narration": "ఇంకో విషయం. ఈ ప్రాంతంలో వజ్రాలు తవ్వేవాళ్ళని, జిల్లా సైట్ రాసింది.",
+   "narration_roman": "Inko vishayam. Ee praanthamlo vajraalu thavvevaallani, jillaa site raasindhi.",
    "chapter": 1,
    "search": "Gandikota fort",
    "visual_type": "ai_image",
@@ -3350,8 +3350,8 @@
    "seed_beat": 87
   },
   {
-   "narration": "ఐదు చిన్న సంచులు గుడారంలోకి తెచ్చారు. గండికోట దగ్గర, సెప్టెంబర్ పదిన, మీర్ జుమ్లా పిలిపించాడు.",
-   "narration_roman": "Aidhu chinna sanchulu gudaaramloki thecchaaru. Gandikota dhaggara, September padhinaa, Meer Jumla pilipinchaadu.",
+   "narration": "గండికోట గుడారంలో, ఐదు చిన్న సంచులు తెరిచారు. సెప్టెంబర్ పదిన, మీర్ జుమ్లా ఆ వ్యాపారిని పిలిపించి చూపించాడు.",
+   "narration_roman": "Gandikota gudaaramlo, aidhu chinna sanchulu therichaaru. September padhinaa, Meer Jumla aa vyaapaarini pilipinchi choopinchaadu.",
    "chapter": 4,
    "search": "Gandikota fort",
    "visual_type": "ai_image",
