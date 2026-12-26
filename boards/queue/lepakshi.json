@@ -3289,8 +3289,8 @@
       "light": "warm late-afternoon sunlight, crisp long shadows",
       "camera": "medium shot from the side, 50 mm lens",
       "grade": "slightly desaturated period tones, soft film grain",
-      "details": "a chisel and mallet, an empty banana leaf, smoke from a hut",
-      "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, English text, readable signs, a real person's face, gore"
+      "details": "a chisel and mallet, an empty banana leaf, smoke from a hut. The Shiva linga is one smooth solid upright pillar, straight sides, rounded dome top, on a low round stone base",
+      "avoid": "pots, jars, lids on the linga, tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, English text, readable signs, a real person's face, gore"
      },
      "motion": "zoom_in"
     }
@@ -3315,8 +3315,8 @@
       "light": "warm late-afternoon sunlight, crisp long shadows",
       "camera": "close-up, 50 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "stone chips, a mallet, afternoon light",
-      "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, English text, readable signs, a real person's face, gore"
+      "details": "stone chips, a mallet, afternoon light. The Shiva linga is one smooth solid upright pillar, straight sides, rounded dome top, on a low round stone base",
+      "avoid": "pots, jars, lids on the linga, tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, English text, readable signs, a real person's face, gore"
      },
      "motion": "zoom_in",
      "label": "ONE MEAL",
@@ -3343,7 +3343,7 @@
       "light": "golden-hour light, long shadows, glowing rim light",
       "camera": "wide shot from behind, 35 mm lens",
       "grade": "warm ochre, saffron and stone-grey tones, gentle contrast",
-      "details": "a brass food pot, a banana leaf, the carved hoods",
+      "details": "a brass food pot, a banana leaf, the carved hoods. The Shiva linga is one smooth solid upright pillar, straight sides, rounded dome top, on a low round stone base",
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, English text, readable signs, a real person's face, gore"
      },
      "motion": "zoom_in"
@@ -3369,8 +3369,8 @@
       "light": "warm late-afternoon sunlight, crisp long shadows",
       "camera": "low close-up, 50 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "falling grit, a dark line in the stone",
-      "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, English text, readable signs, a real person's face, gore"
+      "details": "falling grit, a dark line in the stone. The Shiva linga is one smooth solid upright pillar, straight sides, rounded dome top, on a low round stone base",
+      "avoid": "pots, jars, lids on the linga, tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, English text, readable signs, a real person's face, gore"
      },
      "motion": "zoom_in",
      "label": "SPLIT",
@@ -3474,8 +3474,8 @@
       "light": "warm late-afternoon sunlight, crisp long shadows",
       "camera": "close-up, 50 mm lens",
       "grade": "warm ochre, saffron and stone-grey tones, gentle contrast",
-      "details": "worn carving, lichen, a flower offering",
-      "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, English text, readable signs, a real person's face, gore"
+      "details": "worn carving, lichen, a flower offering. The Shiva linga is one smooth solid upright pillar, straight sides, rounded dome top, on a low round stone base",
+      "avoid": "pots, jars, lids on the linga, tall painted modern gopuram, North Indian shikhara, marble, tiles, tube lights, plastic, tourists' phones, English text, readable signs, a real person's face, gore"
      },
      "motion": "zoom_in",
      "cue": "శివలింగాన్ని"

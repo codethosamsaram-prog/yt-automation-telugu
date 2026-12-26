@@ -19,7 +19,7 @@
   }
  ],
  "thumbnail_design": {
-  "subject": "close-up photograph of an ancient dark stone Shiva linga half under clear green river water, wet glistening surface, a marigold garland floating around it, one warm lamp glow from the side, whole inside the frame with empty space above and on both sides, plain dark background",
+  "subject": "close-up photograph of an ancient dark stone Shiva linga (one smooth solid upright pillar with straight sides and a rounded dome top, no neck, not a pot) half under clear green river water, wet glistening surface, a marigold garland floating around it, one warm lamp glow from the side, whole inside the frame with empty space above and on both sides, plain dark background",
   "subject_style": "photo",
   "scene": "real photograph of the carved stone tower of an old South Indian temple rising out of a wide calm reservoir among low rocky hills at sunrise, mist on the water, wide angle, calm open sky on the right",
   "big": [
@@ -1233,7 +1233,7 @@
    "shots": [
     {
      "still": {
-      "subject": "a dark polished wooden Shiva linga with visible wood grain on a stone pedestal, lit by oil lamps",
+      "subject": "a Shiva linga of solid dark wood: one smooth upright pillar, straight sides, rounded dome top, on a low round stone base; vertical wood grain, three white ash lines",
       "moment": "the lamp light shows the grain of the wood on the linga",
       "people": "no people visible",
       "setting": "a small dim granite sanctum of an old Andhra Shiva temple: a dark wooden linga on a stone pedestal, brass oil lamps, a wet stone floor, marigold garlands",
@@ -1241,18 +1241,18 @@
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "close-up, 85 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "fine wood grain, vibhuti lines, a marigold garland, brass lamps, wet stone",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
+      "details": "fine vertical wood grain, three horizontal white ash lines, a marigold garland around the stone base, brass lamps, wet stone",
+      "avoid": "pots, jars, lids, knobs, bells, faces on the walls, English text, readable signs, Mughal domes, modern phones, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in",
      "label": "NEEM WOOD",
      "label_te": "వేప చెక్క",
      "clip": {
-      "t0": "oil lamps flicker around a dark wooden linga on a stone pedestal.",
-      "t1": "the warm light slides across the wood grain; a marigold petal settles on the pedestal.",
-      "t2": "the flames steady; a faint wisp of lamp smoke rises.",
+      "t0": "the solid wooden linga stands still between two small oil lamps.",
+      "t1": "the warm lamp light moves gently over the wood grain.",
+      "t2": "the flames burn steadily, the linga stays exactly the same.",
       "camera": "very slow push in, steady",
-      "physics": "flickering flames, a light falling petal, thin smoke",
+      "physics": "only the small flames and their light move",
       "sound": "a soft bell, lamp crackle"
      },
      "clip_from": "still"
@@ -1361,8 +1361,8 @@
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "medium shot from behind, 50 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "a brass vessel, flowers, vibhuti, lamps, water on the floor",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
+      "details": "a brass vessel, flowers, vibhuti, lamps, water on the floor. The Shiva linga is one smooth solid upright pillar, straight sides, rounded dome top, on a low round stone base",
+      "avoid": "pots, jars, lids, knobs, bells, faces on the walls, English text, readable signs, Mughal domes, modern phones, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in"
     }
@@ -1904,25 +1904,25 @@
    "shots": [
     {
      "still": {
-      "subject": "a glint of gold in dark trench soil under a worker's brush",
-      "moment": "the first glint",
+      "subject": "one small old gold coin lying half buried in dark crumbly trench soil, its bright curved edge catching the sun",
+      "moment": "the first glint of gold",
       "people": "no people visible",
       "setting": "a 1978 Indian archaeological excavation beside an old stone temple: square trenches, wooden pegs and strings, sieves, cane baskets of earth, a canvas tent",
       "weather": "hot dry summer air, a little haze",
       "light": "clear hard daylight",
       "camera": "macro close-up, 100 mm lens",
       "grade": "slightly faded 1970s colour film look, warm and grainy",
-      "details": "a brush, crumbs of soil, a tiny bright curve of metal",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
+      "details": "crumbs of dark soil, a tiny bright curve of metal, a taut white string far behind",
+      "avoid": "hands, arms, tools, animals, big piles of treasure, English text, readable signs, modern phones, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a soft brush sweeps dark soil at the bottom of a trench.",
-      "t1": "a small curve of gold appears and catches the sunlight.",
-      "t2": "the brush stops; a few soil crumbs roll away from the gold.",
+      "t0": "the small gold coin lies half buried in the dark soil, in bright daylight.",
+      "t1": "a warm glint of sunlight slides slowly along its curved edge.",
+      "t2": "a few tiny crumbs of soil roll away, the coin stays where it is.",
       "camera": "locked macro shot, very slight push",
-      "physics": "small soil crumbs moving, no big motion",
-      "sound": "brush strokes, a quiet breath"
+      "physics": "only the glint and a few soil crumbs move",
+      "sound": "a light wind"
      },
      "clip_from": "still"
     }
@@ -2619,16 +2619,7 @@
       "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in",
-     "cue": "రాయి",
-     "clip": {
-      "t0": "a carved stone block hangs from a chain just above a half-dismantled temple wall.",
-      "t1": "the block sways very slightly as the chain takes its weight; dust drifts in the sun.",
-      "t2": "the block holds still in the air; the chain stops moving.",
-      "camera": "locked low-angle shot, very slow push",
-      "physics": "slight sway of the chain, drifting dust",
-      "sound": "chain creak, wind"
-     },
-     "clip_from": "still"
+     "cue": "రాయి"
     }
    ],
    "seed_beat": 69
@@ -3413,8 +3404,8 @@
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "low floor-level shot, 24 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "one oil lamp still burning, flowers floating, wet pedestal",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
+      "details": "one oil lamp still burning, flowers floating, wet pedestal. The Shiva linga is one smooth solid upright pillar, straight sides, rounded dome top, on a low round stone base",
+      "avoid": "pots, jars, lids, knobs, bells, faces on the walls, English text, readable signs, Mughal domes, modern phones, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in"
     }
@@ -3502,8 +3493,8 @@
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "underwater close-up, 35 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "a small fish, silt, a shaft of light, the stone pedestal",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
+      "details": "a small fish, silt, a shaft of light, the stone pedestal. The Shiva linga is one smooth solid upright pillar, straight sides, rounded dome top, on a low round stone base",
+      "avoid": "pots, jars, lids, knobs, bells, faces on the walls, English text, readable signs, Mughal domes, modern phones, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in"
     }
@@ -3658,8 +3649,8 @@
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "medium shot from behind, 50 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "a camphor plate, bells, flowers, wet stone drying",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
+      "details": "a camphor plate, bells, flowers, wet stone drying. The Shiva linga is one smooth solid upright pillar, straight sides, rounded dome top, on a low round stone base",
+      "avoid": "pots, jars, lids, knobs, bells, faces on the walls, English text, readable signs, Mughal domes, modern phones, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in"
     },
@@ -4092,8 +4083,8 @@
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "close-up, 50 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "old hands, young hands, bangles, jasmine, a lamp",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
+      "details": "old hands, young hands, bangles, jasmine, a lamp. The Shiva linga is one smooth solid upright pillar, straight sides, rounded dome top, on a low round stone base",
+      "avoid": "pots, jars, lids, knobs, bells, faces on the walls, English text, readable signs, Mughal domes, modern phones, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in"
     }
@@ -4136,7 +4127,7 @@
    "shots": [
     {
      "still": {
-      "subject": "a dark wooden linga in a lamp-lit sanctum with a thin film of river water on the floor",
+      "subject": "a Shiva linga of solid dark wood: one smooth upright pillar, straight sides, rounded dome top, on a low round stone base, in a lamp-lit sanctum with a thin film of water on the floor",
       "moment": "the linga standing in the shallow water",
       "people": "no people visible",
       "setting": "a small dim granite sanctum of an old Andhra Shiva temple: a dark wooden linga on a stone pedestal, brass oil lamps, a wet stone floor, marigold garlands",
@@ -4145,15 +4136,15 @@
       "camera": "low close-up, 50 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
       "details": "lamp reflections in the water, wood grain, flowers",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
+      "avoid": "pots, jars, lids, knobs, bells, faces on the walls, English text, readable signs, Mughal domes, modern phones, plastic, cartoon style, skulls, gore"
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a dark wooden linga stands in a lamp-lit sanctum; a thin film of water covers the floor.",
-      "t1": "lamp reflections tremble in the water around the pedestal; one flame bends and steadies.",
-      "t2": "a single drop falls from the ceiling and makes a small ring in the water.",
+      "t0": "the solid wooden linga stands still, a thin film of water covers the floor.",
+      "t1": "lamp reflections tremble gently in the water.",
+      "t2": "the reflections grow calm, the linga stays exactly the same.",
       "camera": "very slow push in at floor level",
-      "physics": "trembling reflections, one water drop, small flame",
+      "physics": "only the reflections and the small flames move",
       "sound": "a water drop, a faint bell"
      },
      "clip_from": "still",

@@ -557,7 +557,8 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   dust, mist, cloth, a hand or a slow camera. Never ask for time-lapse, building, collapsing, transforming, appearing or
   a camera that travels to a new place: 13 of 37 clips broke that way. `ytauto/clip_judge.py` drops broken clips.
   Keep the `setting` of a clip shot under 190 letters: a long list of carvings gives a grid pattern.
-  **No comparisons in a prompt (2026-12-26):** "umbrella-shaped plume" gave a real umbrella in space; describe the shape itself. A clip in the dark
+  **No comparisons in a prompt (2026-12-26):** "umbrella-shaped plume" gave a real umbrella in space; describe the shape itself. "Shiva linga" alone became a pot:
+  write "one smooth solid upright pillar, straight sides, rounded dome top, on a low round stone base", and pots, jars, lids in `avoid`. A clip in the dark
   (space, night, cave) says that the light stays steady to the end, or it fades to black in 2 seconds.
 - **How each clip starts: `clip_from` (owner 2026-12-13, mixed mode).** Set it on every `clip` shot:
   - `"text"` (default): text-to-video from the motion prompt. Use for BIG ACTION where the motion matters more than

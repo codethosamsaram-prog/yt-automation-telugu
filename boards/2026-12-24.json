@@ -2416,8 +2416,8 @@
       "light": "warm golden oil-lamp light only, deep shadows",
       "camera": "medium wide shot, 35 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "glowing jewels, a Shiva linga in the cavern",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
+      "details": "glowing jewels, a Shiva linga in the cavern. The Shiva linga is one smooth solid upright pillar, straight sides, rounded dome top, on a low round stone base",
+      "avoid": "pots, jars, lids on the linga, modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood"
      },
      "motion": "zoom_in"
     }

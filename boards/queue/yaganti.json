@@ -1710,8 +1710,8 @@
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "medium shot, 50 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "bilva leaves, a copper pot dripping water, lamps",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore, a real person's face"
+      "details": "bilva leaves, a copper pot dripping water, lamps. The Shiva linga is one smooth solid upright pillar, straight sides, rounded dome top, on a low round stone base",
+      "avoid": "pots, jars, lids on the linga, English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore, a real person's face"
      },
      "motion": "zoom_in"
     }
