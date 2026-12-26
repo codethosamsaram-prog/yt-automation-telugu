@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 15:18 (Shorts that opened on something a new viewer had not seen)
+- Found: Shorts bring nearly all views and the share watched runs from 37% to 97%. 4 queued Short openings pointed at something cut off: "that scream", "that old temple", "those boxes", and "the tower bricks" with no temple named.
+- Changed (lepakshi, ramappa, padmanabhaswamy in boards/queue): each now names who or which temple in its first line, both narration lines, same facts; clips and prompts unchanged.
+- Will see: share watched of these 4 Shorts against the other Shorts of the same videos. Small numbers, a hint only.
+- Rejected: new search words, titles or tags (queued ones already carry what people type, thumbnail test running); a writer warning for a pointing word (the same word is correct in many openings).
+
 ## 2026-12-26 13:18 (broken Telugu lines in the Gandikota video, next to be released)
 - Found: in the first 70 seconds, where viewers leave (Konark 61% at 30 s), line 12 said "kota means kota"; line 30 was not a correct sentence; the diamonds Short opened without saying who was summoned (its first sentence: 9 words are too many on a confused start).
 - Changed (boards/queue/gandikota.json): 3 lines rewritten, same facts and sources, both narration lines; clips (9 of 9) and prompts unchanged. The Short now opens with 6 words in which something happens.
