@@ -693,18 +693,20 @@
    "narration": "కానీ మీకు తెలిసిన కథ... ఆ పాత గ్రంథంలోని కథ... రెండూ ఒకటి కాదు!",
    "narration_roman": "Kaani meeku thelisina katha... aa paatha grantham loni katha... rendoo okati kaadhu!",
    "chapter": 0,
-   "search": "Khatu Shyam temple",
+   "search": "File:Reengus Temple Art4.JPG",
    "visual_type": "ai_image",
    "visual": "split: the folk story vs the Skanda Purana",
    "scene": {
     "type": "split",
     "split": {
      "left": {
-      "search": "Khatu Shyam temple",
+      "search": "File:Reengus Temple Art4.JPG",
+      "pick": 1,
       "label": "ప్రజల కథ"
      },
      "right": {
-      "search": "Skanda Purana manuscript",
+      "search": "File:Skanda Purana, Ganesha Katha, Sanskrit, Devanagari.jpg",
+      "pick": 1,
       "label": "స్కాంద పురాణం"
      }
     }
@@ -1144,12 +1146,12 @@
    "narration": "మరి బర్బరీకుడి కథ ఎక్కడిది? సమాధానం... స్కాంద పురాణం.",
    "narration_roman": "Mari Barbareekudi katha ekkadidhi? Samaadhaanam... Skaandha Puraanam.",
    "chapter": 1,
-   "search": "Skanda Purana manuscript",
+   "search": "File:Guru Gita, Skanda Purana, Sanskrit, Oriya script.jpg",
    "visual_type": "ai_image",
    "visual": "Skanda Purana manuscript",
    "shots": [
     {
-     "search": "File:Skanda Purana, Ganesha Katha, Sanskrit, Devanagari.jpg",
+     "search": "File:Guru Gita, Skanda Purana, Sanskrit, Oriya script.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -1214,12 +1216,12 @@
    "narration": "అతని చావు కూడా, యుద్ధం కంటే ఎంతో ముందే రాసిపెట్టి ఉంది. ఎందుకు?",
    "narration_roman": "Athani chaavu kooda, yuddham kante entho mundhe raasipetti undhi. Endhuku?",
    "chapter": 1,
-   "search": "Sanskrit manuscript library",
+   "search": "Arjuna Krishna Mahabharata painting",
    "visual_type": "ai_image",
    "visual": "Sanskrit manuscript library India",
    "shots": [
     {
-     "search": "File:Guru Gita, Skanda Purana, Sanskrit, Oriya script.jpg",
+     "search": "File:A scene from the Mahabharata; Arjuna requests instruction fr Wellcome V0045044.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -3486,7 +3488,7 @@
    "narration": "ఒక్క రోజా? అది కాలం వృథా! నేను ఒక్క ముహూర్తంలో అందరినీ యముడి దగ్గరకు పంపుతాను!",
    "narration_roman": "Okka rojaa? Adhi kaalam vruthaa! Nenu okka muhoorthamlo andharinee Yamudi dhaggaraku panputhaanu!",
    "chapter": 5,
-   "search": "Arjuna painting",
+   "search": "File:Arjuna and karna in war, krishna as arjuna charioter.jpg",
    "visual_type": "ai_image",
    "visual": "split: Arjuna's one day vs Barbarika's one muhurta",
    "reveal": true,
@@ -3494,11 +3496,13 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "Arjuna painting",
+      "search": "File:Arjuna and karna in war, krishna as arjuna charioter.jpg",
+      "pick": 1,
       "label": "ఒక్క రోజు"
      },
      "right": {
-      "search": "Khatu Shyam",
+      "search": "File:2009 Shri Shyam Bhajan Amritvarsha Hyderabad13.JPG",
+      "pick": 1,
       "label": "ఒక్క ముహూర్తం"
      }
     }

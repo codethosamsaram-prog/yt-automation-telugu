@@ -231,6 +231,8 @@
    "beats": [
     33,
     34,
+    39,
+    40,
     43,
     44,
     133
@@ -1211,18 +1213,20 @@
    "narration": "అందుకే ఇప్పుడు దీన్ని, గ్రాండ్ కాన్యన్ ఆఫ్ ఇండియా అని పిలుస్తున్నారు.",
    "narration_roman": "Andhuke ippudu dheenni, Grand Canyon of India ani pilusthunnaaru.",
    "chapter": 1,
-   "search": "Gandikota gorge Penna river",
+   "search": "File:Grand Canyon view from Pima Point 2010.jpg",
    "visual_type": "ai_image",
    "visual": "split graphic",
    "scene": {
     "type": "split",
     "split": {
      "left": {
-      "search": "Grand Canyon Arizona",
+      "search": "File:Grand Canyon view from Pima Point 2010.jpg",
+      "pick": 1,
       "label": "GRAND CANYON, USA"
      },
      "right": {
-      "search": "Gandikota gorge Penna river",
+      "search": "File:Gandikota Gorge (20127).jpg",
+      "pick": 1,
       "label": "GANDIKOTA, AP"
      }
     }
@@ -1754,8 +1758,8 @@
    ]
   },
   {
-   "narration": "ఆ పురాణం ఇచ్చిన సంవత్సరం, శాలివాహన శకం పన్నెండు వందల పదమూడు.",
-   "narration_roman": "Aa puraanam icchina samvathsaram, Shaalivaahana shakam pannendu vandala padhamoodu.",
+   "narration": "ఈ పురాణం లెక్క నమ్మితే, కోట వయసు ఒక్క దెబ్బతో నూట అరవై ఎనిమిదేళ్ళు తగ్గిపోతుంది!",
+   "narration_roman": "Ee puraanam lekka nammithe, kota vayasu okka dhebbatho noota aravai enimidhellu thaggipothundhi!",
    "chapter": 2,
    "search": "Gandikota Fort Cuddapah PIC 0057",
    "visual_type": "ai_image",
@@ -1787,8 +1791,8 @@
    ]
   },
   {
-   "narration": "అంటే దాదాపు మన లెక్కలో, పన్నెండు వందల తొంభై ఒకటి.",
-   "narration_roman": "Ante dhaadhaapu mana lekkalo, pannendu vandala thombhai okati.",
+   "narration": "ఎందుకంటే అది చెప్పే సంవత్సరం, పన్నెండు వందల తొంభై ఒకటి.",
+   "narration_roman": "Endhukante adhi cheppe samvathsaram, pannendu vandhala thombhai okati.",
    "chapter": 2,
    "search": "Gandikota fort",
    "visual_type": "ai_image",

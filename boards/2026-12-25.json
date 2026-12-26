@@ -2039,26 +2039,24 @@
    "narration": "కావాలంటే ప్లూటో వైపు కూడా పంపొచ్చు. రెండింటిలో ఒక్కటే... ఏది వదులుకోవాలి?",
    "narration_roman": "Kaavaalante Pluto vaipu koodaa pampochu. Rendintilo okkate... edhi vadhulukovaali?",
    "chapter": 3,
-   "search": "File:Titan Haze.jpg",
+   "search": "File:Titan in natural color Cassini.jpg",
    "visual_type": "ai_image",
-   "visual": "two faint curved paths of light splitting in black space, one towards a hazy orange moon and one towards a tiny pale dis",
-   "shots": [
-    {
-     "still": {
-      "subject": "two faint curved paths of light splitting in black space, one towards a hazy orange moon and one towards a tiny pale distant world",
-      "moment": "one road must be given up",
-      "people": "no people visible",
-      "setting": "deep interstellar space, far from any planet, black sky with thousands of tiny sharp stars",
-      "weather": "no air, perfectly still vacuum",
-      "light": "one faint cold white light from a very distant sun, deep black shadows",
-      "camera": "high three-quarter angle, 28 mm lens",
-      "grade": "blacks and cold blue with small gold highlights, realistic space documentary look",
-      "details": "orange moon left, tiny pale world far right",
-      "avoid": "astronauts, modern rockets, sound waves, flames or smoke in vacuum, text, letters, numbers, logos, flags, cartoon look, famous faces, extra antennas, wings"
+   "visual": "split: Titan or Pluto",
+   "scene": {
+    "type": "split",
+    "split": {
+     "left": {
+      "search": "File:Titan in natural color Cassini.jpg",
+      "pick": 1,
+      "label": "TITAN?"
      },
-     "motion": "pan_right"
+     "right": {
+      "search": "File:Pluto in True Color - High-Res.jpg",
+      "pick": 1,
+      "label": "PLUTO?"
+     }
     }
-   ]
+   }
   },
   {
    "narration": "సైంటిస్ట్స్ టైటాన్‌నే ఎంచుకున్నారు. నారింజ రంగు పొగమంచు తప్ప, నేల కనిపించనే లేదు.",

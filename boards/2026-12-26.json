@@ -3012,18 +3012,20 @@
    "narration": "ఇరవై మూడు గుళ్ళు! వాటినీ విప్పి, కొంచెం ఎత్తైన చోటికి మార్చారు.",
    "narration_roman": "Iravai moodu gullu! Vaatinee vippi, konchem etthaina chotiki maarchaaru.",
    "chapter": 3,
-   "search": "Papanasi temples Alampur",
+   "search": "File:7th century Sangameshwara Temple, Alampur, Telangana India - 33.jpg#25",
    "visual_type": "ai_image",
    "visual": "split graphic",
    "scene": {
     "type": "split",
     "split": {
      "left": {
-      "search": "Sangameswara Temple Alampur",
+      "search": "File:7th century Sangameshwara Temple, Alampur, Telangana India - 33.jpg#25",
+      "pick": 1,
       "label": "SANGAMESVARA"
      },
      "right": {
-      "search": "Papanasi temples Alampur",
+      "search": "File:9th to 11th century Alampur Papanasi Temples, Telangana India - 2.jpg",
+      "pick": 1,
       "label": "PAPANASI: 23 TEMPLES"
      }
     }
