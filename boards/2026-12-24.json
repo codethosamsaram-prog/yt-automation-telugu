@@ -1621,20 +1621,20 @@
    "shots": [
     {
      "still": {
-      "subject": "one huge lion and one tiger standing in golden smoke in front of @ghatotkacha, who is seen from behind",
-      "moment": "the magic beasts face the calm guest",
+      "subject": "one huge male lion with a thick brown mane and plain sand-coloured fur standing in golden smoke in front of @ghatotkacha, who is seen from behind",
+      "moment": "the magic beast faces the calm guest",
       "people": "only @ghatotkacha, seen from behind, standing calm",
       "setting": "a dark empty palace hall with plain golden pillars and a smooth stone floor",
       "weather": "still air indoors",
       "light": "harsh dramatic side light, high contrast",
       "camera": "wide eye-level shot, 35 mm lens",
       "grade": "deep crimson and black with gold highlights, tense and dramatic",
-      "details": "one lion, one tiger, low golden smoke on the floor, a few sparks",
+      "details": "one lion, no stripes, low golden smoke on the floor, a few sparks",
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "a lion and a tiger stand in golden smoke before the calm warrior.",
+      "t0": "a huge lion stands in golden smoke before the calm warrior.",
       "t1": "the lion lowers its head a little and growls.",
       "t2": "golden smoke drifts slowly along the floor.",
       "camera": "locked shot",
@@ -3907,22 +3907,22 @@
    "shots": [
     {
      "still": {
-      "subject": "one golden discus with a sharp toothed rim floating in the air, glowing, seen close",
+      "subject": "a thin shining golden ring floating upright in the air, wide open in the centre, small golden flames all around its outer edge, bright golden glow",
       "moment": "the discus has just been released",
       "people": "no people visible",
       "setting": "inside a dark red war tent, plain cloth walls, two brass lamps far behind, out of focus",
       "weather": "still air indoors",
       "light": "harsh dramatic side light, high contrast",
-      "camera": "close shot, 85 mm lens, the whole discus in the centre",
+      "camera": "close shot, 85 mm lens, the whole ring in the centre",
       "grade": "deep crimson and black with gold highlights, tense and dramatic",
-      "details": "a round golden disc with a hole in the middle, sharp teeth on the rim, small sparks, no text, no writing",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
+      "details": "a slim smooth gold ring, an empty centre, small flames on the rim, a few sparks, no text, no writing",
+      "avoid": "saw blades, gears, machines, modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
      "label": "THE CHAKRA!",
      "clip": {
-      "t0": "the golden discus floats and spins in the dark tent.",
-      "t1": "its rim shines brighter as it spins.",
+      "t0": "the golden ring of fire floats and spins in the dark tent.",
+      "t1": "its flames shine brighter as it spins.",
       "t2": "small sparks fly off, the light on the red cloth stays steady.",
       "camera": "very slow smooth push-in",
       "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
