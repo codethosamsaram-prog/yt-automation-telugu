@@ -1613,16 +1613,7 @@
       "details": "camels' shadows, wooden crates, a Persian carpet roll, a porter's handcart",
       "avoid": "modern cars, phones, plastic, English text, wrong-era clothing, gore, distorted hands or faces, the face of a real historical person, cartoon style"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "merchants with crates and rolled carpets walk through the arched palace gate.",
-      "t1": "they take a few slow steps into the courtyard.",
-      "t2": "dust drifts in the sunlight behind them.",
-      "camera": "locked shot, very slow push-in",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "footsteps, voices in many languages, a cart creaking"
-     },
-     "clip_from": "still"
+     "motion": "zoom_in"
     }
    ]
   },

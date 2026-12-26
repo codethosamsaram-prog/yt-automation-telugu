@@ -2294,16 +2294,7 @@
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
-     "label": "BALHARA",
-     "clip": {
-      "t0": "war elephants and riders stand in line before a stone city gate.",
-      "t1": "the front elephant takes two slow heavy steps.",
-      "t2": "flags ripple and dust drifts low over the road.",
-      "camera": "locked low shot, very slow push-in",
-      "physics": "everything stone stays solid and keeps its exact shape; the same riders and elephants stay in the frame; heavy slow steps",
-      "sound": "drums, trumpets, hooves"
-     },
-     "clip_from": "still"
+     "label": "BALHARA"
     }
    ]
   },
@@ -3006,26 +2997,27 @@
    "shots": [
     {
      "still": {
-      "subject": "a gigantic caravan of thousands of people and camels crossing Saharan dunes",
+      "subject": "a long line of small camels and walking people, dark silhouettes far away on the top of one big sand dune",
       "moment": "a moving city",
-      "people": "thousands of 14th-century West African pilgrims, servants and soldiers in white and indigo robes, camels loaded with gold; the king seen far away under a parasol, no face",
+      "people": "many tiny figures far away, dark silhouettes, no faces",
       "setting": "14th-century West Africa and Egypt: a huge pilgrim caravan of camels and people crossing the Sahara, then the crowded markets of Mamluk Cairo with minarets",
       "weather": "hot desert wind, blowing sand",
       "light": "golden-hour light, long shadows, warm rim light",
-      "camera": "aerial wide shot, 24 mm lens",
+      "camera": "very wide shot, 50 mm lens, one dune line across the picture, lots of golden sky",
       "grade": "rich gold and deep black, warm amber highlights, cinematic documentary look",
-      "details": "camels loaded with gold sacks, banners, dust, the sun low",
+      "details": "long shadows on smooth sand, no buildings",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "endless dunes glow under a low sun.",
-      "t1": "a gigantic caravan of people and gold-laden camels winds across them.",
-      "t2": "the camera rises to reveal it stretches to the horizon.",
-      "camera": "aerial tracking then crane up",
-      "physics": "real sand, wind and walking camels",
+      "t0": "a long line of camels stands out dark on the top of a dune.",
+      "t1": "fine sand blows slowly off the dune.",
+      "t2": "the golden haze drifts behind them.",
+      "camera": "locked very wide shot",
+      "physics": "only what is described moves; everything else keeps its exact shape; nothing new appears",
       "sound": "wind, camel bells, drums"
-     }
+     },
+     "clip_from": "still"
     }
    ],
    "seed_beat": 83
@@ -3237,16 +3229,7 @@
       "details": "boulders, a river, gopurams, broad stone streets",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "sunrise lights granite boulder hills.",
-      "t1": "the camera glides over them and a vast walled city with temple towers appears.",
-      "t2": "bazaar streets fill with people and elephants.",
-      "camera": "slow aerial glide forward",
-      "physics": "the city stays solid; people and smoke move",
-      "sound": "temple bells, crowd, birds"
-     },
-     "hero": true
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 91
@@ -3560,15 +3543,6 @@
      },
      "motion": "zoom_in",
      "label": "KING MAKER",
-     "clip": {
-      "t0": "bishops lower a crown in a candle-lit cathedral.",
-      "t1": "the camera slides past them to a banker standing in the shadows.",
-      "t2": "the banker closes his ledger quietly.",
-      "camera": "slow lateral dolly",
-      "physics": "candles flicker; people move slowly",
-      "sound": "choir, a closing book"
-     },
-     "clip_from": "still",
      "label_te": "కింగ్ మేకర్"
     }
    ],
@@ -3679,25 +3653,25 @@
    "shots": [
     {
      "still": {
-      "subject": "a jewelled throne with a peacock of gems on top, seen past a French traveller's shoulder",
+      "subject": "a golden jewelled throne under a canopy with a golden peacock on top, alone in a dim marble hall",
       "moment": "the throne",
-      "people": "a 17th-century French jewel merchant in his 60s seen from behind: long coat, wide hat, a magnifying lens; Mughal courtiers in white jamas and turbans",
+      "people": "no people visible",
       "setting": "17th-century Mughal Delhi: the Red Fort's white marble Diwan-i-Khas hall, carved arches, silk carpets, a jewelled throne under a canopy",
       "weather": "still air indoors",
       "light": "golden-hour light, long shadows, warm rim light",
-      "camera": "over-the-shoulder shot, 35 mm lens",
+      "camera": "medium wide shot, 35 mm lens, the throne in the centre",
       "grade": "rich gold and deep black, warm amber highlights, cinematic documentary look",
-      "details": "rubies, emeralds, pearls, a gold canopy on pillars",
+      "details": "rubies and emeralds catching the light, one shaft of sunlight, plain floor",
       "avoid": "modern buildings, cars, phones, plastic, English text, watermarks, logos, cartoon style, a recognisable real person's face"
      },
      "motion": "zoom_in",
      "label": "PEACOCK THRONE",
      "clip": {
-      "t0": "a French traveller stands before a glittering throne.",
-      "t1": "the camera moves past his shoulder toward the jewelled peacock on top.",
-      "t2": "light sparkles across rubies and pearls.",
-      "camera": "slow push in",
-      "physics": "only light and camera move",
+      "t0": "the jewelled throne stands in a shaft of sunlight.",
+      "t1": "the light glitters softly on the gems.",
+      "t2": "fine dust floats slowly in the sunbeam.",
+      "camera": "very slow smooth push-in",
+      "physics": "only what is described moves; everything else keeps its exact shape; nothing new appears",
       "sound": "a soft sitar, a gasp"
      },
      "clip_from": "still",

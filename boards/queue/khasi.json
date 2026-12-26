@@ -2525,16 +2525,7 @@
       "details": "his hand on the roots, sunlight in the leaves",
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "the officer stands looking up at the tree whose roots clasp the giant boulder.",
-      "t1": "leaves move and light shifts on the roots.",
-      "t2": "he slowly tilts his head back.",
-      "camera": "very slow tilt up",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "river, birds, wind in leaves"
-     },
-     "clip_from": "still"
+     "motion": "zoom_in"
     },
     {
      "search": "File:Cherrapunji 1.jpg",
@@ -2669,15 +2660,6 @@
      },
      "motion": "zoom_in",
      "label": "GRANDFATHERS' BRIDGE",
-     "clip": {
-      "t0": "the old man smiles, pointing back at the root bridge.",
-      "t1": "his smile widens a little and he nods.",
-      "t2": "mist drifts behind him.",
-      "camera": "very slow smooth push-in",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "river, a soft laugh, birds"
-     },
-     "clip_from": "still",
      "label_te": "తాతల వంతెన"
     }
    ]
@@ -3523,15 +3505,6 @@
      },
      "motion": "zoom_in",
      "label": "THE GROOM MOVES IN",
-     "clip": {
-      "t0": "the young groom stands at the door as the mother and grandmother welcome him.",
-      "t1": "the mother nods and smiles.",
-      "t2": "smoke from the hearth and their shawls move gently.",
-      "camera": "very slow smooth push-in",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "birds, soft voices, a door creak"
-     },
-     "clip_from": "still",
      "label_te": "అల్లుడే వస్తాడు"
     },
     {
@@ -4975,24 +4948,24 @@
    "shots": [
     {
      "still": {
-      "subject": "a Khasi child running across a mature root bridge while @elder watches from the bank smiling",
+      "subject": "a living root bridge over a green stream, with one child far away and small walking on it, seen from behind",
       "moment": "the promise kept",
-      "people": "a Khasi child of 8 in a wool sweater and @elder",
+      "people": "one Khasi child in a wool sweater, small in the picture, seen from behind",
       "setting": "a centuries-old living root bridge in a Meghalaya rainforest gorge: thick grey-brown aerial roots of an Indian rubber tree woven into a walkway and handrails across a clear turquoise stream, moss and ferns growing on the roots, flat stones laid in the walkway",
       "weather": "after the rain: thick drifting mist, dripping leaves",
       "light": "golden-hour light, warm rim light through the mist",
-      "camera": "wide shot, 35 mm lens",
+      "camera": "wide shot, 35 mm lens, the whole bridge in the picture",
       "grade": "warm earth tones and soft greens, gentle contrast",
       "details": "sunlight through mist, the river sparkling",
       "avoid": "concrete or steel bridges, cars, phones, plastic, English text, Chinese or Japanese style, African or Native American tribal dress, feathers, war paint, spears, mocking or exotic poses, gore"
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the child walks on the living root bridge while the old man watches from the bank.",
-      "t1": "the child takes a few light steps, arms out for balance.",
-      "t2": "golden mist drifts under the bridge.",
+      "t0": "a child stands small in the middle of the living root bridge.",
+      "t1": "thin mist drifts slowly under the bridge.",
+      "t2": "leaves move gently in the light.",
       "camera": "slow lateral track",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
+      "physics": "only what is described moves; everything else keeps its exact shape; nothing new appears",
       "sound": "a child's laugh, the river, birds"
      },
      "clip_from": "still",

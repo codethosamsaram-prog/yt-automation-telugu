@@ -1321,15 +1321,6 @@
      },
      "motion": "zoom_in",
      "label": "DIVINE VISION",
-     "clip": {
-      "t0": "the sage kneels before the great fallen tree whose glow shows the reclining Lord.",
-      "t1": "the golden glow pulses softly.",
-      "t2": "leaves and golden dust drift down.",
-      "camera": "very slow smooth push-in",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "a deep creak, a soft crash, temple bells far away"
-     },
-     "clip_from": "still",
      "label_te": "దివ్య దర్శనం"
     }
    ]
@@ -2360,16 +2351,6 @@
      },
      "motion": "zoom_in",
      "label": "COBRAS!",
-     "clip": {
-      "t0": "hooded cobras stand among old chests and pots in the torchlit vault.",
-      "t1": "they sway slowly from side to side.",
-      "t2": "the torchlight flickers on the wall.",
-      "camera": "very slow smooth push-in",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "hissing, a dropped torch clattering, running feet"
-     },
-     "clip_from": "still",
-     "hero": true,
      "label_te": "నాగుపాములు!"
     }
    ]

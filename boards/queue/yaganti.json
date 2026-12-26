@@ -585,7 +585,7 @@
       "physics": "flickering flame, drifting lamp smoke, the stone never moves",
       "sound": "temple bell far away, low hum"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     }
    ]
@@ -1037,7 +1037,7 @@
       "physics": "mist drifting, birds far away, buildings still",
       "sound": "wind, birds"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ]
   },
@@ -3035,7 +3035,7 @@
       "physics": "only dust falling, the beam does not move",
       "sound": "silence, distant crows"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     }
    ],
@@ -3347,7 +3347,7 @@
       "physics": "slow drifting dust, small birds",
       "sound": "a dull far thud, wind"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ],
    "seed_beat": 92
@@ -3752,7 +3752,7 @@
       "physics": "mist lifting, birds, rocks still",
       "sound": "birdsong, wind"
      },
-     "clip_from": "text"
+     "clip_from": "still"
     }
    ],
    "seed_beat": 106
@@ -4237,7 +4237,7 @@
       "physics": "fine ash falling softly, no fire",
       "sound": "low wind"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     }
    ],
@@ -4564,7 +4564,7 @@
       "physics": "small flames, cloth moving in breeze",
       "sound": "bells, evening birds"
      },
-     "clip_from": "text",
+     "clip_from": "still",
      "hero": true
     }
    ],

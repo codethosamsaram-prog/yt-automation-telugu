@@ -1285,16 +1285,7 @@
       "details": "sparks of red light, the king leaning forward in shock, fruit pulp",
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "the monkey holds the split golden fruit, a blazing red jewel inside.",
-      "t1": "the jewel glitters as the monkey tilts its head.",
-      "t2": "lamplight flickers on the fruit.",
-      "camera": "very slow smooth push-in",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "a crunch, a chime, gasps of courtiers"
-     },
-     "clip_from": "still"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1547,16 +1538,7 @@
       "details": "eyes glowing white, ash swirling, pyres flaring",
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "the shrouded spirit laughs with its head back as the king leans away, sword in hand.",
-      "t1": "its shoulders shake with laughter.",
-      "t2": "fine ash swirls around them in the night wind.",
-      "camera": "locked shot, very slow push-in",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "a wild echoing laugh, jackals howling, fire crackle"
-     },
-     "clip_from": "still"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2498,13 +2480,13 @@
    "shots": [
     {
      "still": {
-      "subject": "golden divine light bursting down through the clouds onto @madana in a temple courtyard",
+      "subject": "the small dark silhouette of a young woman in a saree standing in one wide shaft of golden light in a temple courtyard",
       "moment": "the voice from the sky",
-      "people": "@madana",
+      "people": "one woman, seen small from behind, no face",
       "setting": "the courtyard of an ancient Durga temple with an ashoka tree",
       "weather": "clouds parting at dusk",
       "light": "radiant golden divine light from above, glowing haze",
-      "camera": "wide low angle, 24 mm lens",
+      "camera": "very wide shot, 35 mm lens, lots of dark sky around the light",
       "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
       "details": "petals lifting in the light, the temple tower glowing",
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
@@ -2512,10 +2494,10 @@
      "motion": "zoom_in",
      "clip": {
       "t0": "the young woman stands in a shaft of golden light in the temple courtyard.",
-      "t1": "she slowly lifts her face to the light.",
-      "t2": "golden dust drifts down around her.",
+      "t1": "golden dust drifts down slowly through the light.",
+      "t2": "the end of her saree moves a little.",
       "camera": "very slow smooth push-in",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
+      "physics": "only what is described moves; everything else keeps its exact shape; nothing new appears",
       "sound": "a deep divine hum, wind, a single bell"
      },
      "clip_from": "still"
@@ -3035,24 +3017,24 @@
    "shots": [
     {
      "still": {
-      "subject": "a shrouded corpse flying off a king's shoulder into the night towards a twisted tree",
+      "subject": "the dark silhouette of a man in a cloak carrying a long wrapped bundle over his shoulder, walking towards a twisted old banyan tree",
       "moment": "the escape",
-      "people": "@king carrying a shrouded corpse on his shoulder",
+      "people": "one man only, seen from behind as a dark silhouette, no face",
       "setting": "a vast ancient Indian cremation ground at night: smouldering funeral pyres, scattered bones and skulls half in ash, a huge old banyan tree, jackals' eyes glinting in the dark",
       "weather": "moonless night, thin mist low on the ground",
       "light": "flickering orange firelight from funeral pyres, deep black shadows",
-      "camera": "wide low angle, 24 mm lens",
+      "camera": "very wide shot, 35 mm lens, the man small in the centre",
       "grade": "near-monochrome blue-black with ember-orange highlights, eerie folk-horror mood",
       "details": "a trail of mist and embers, the king reaching out",
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the king stands in the burning ground with the shrouded body over his shoulder.",
+      "t0": "the dark silhouette stands in the burning ground before the old tree.",
       "t1": "mist rolls slowly past his feet.",
       "t2": "embers drift up from the fires.",
       "camera": "locked wide shot",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
+      "physics": "only what is described moves; everything else keeps its exact shape; nothing new appears",
       "sound": "a whoosh, a fading laugh, an owl"
      },
      "clip_from": "still"
@@ -4190,24 +4172,24 @@
    "shots": [
     {
      "still": {
-      "subject": "@king swinging his sword in a bright arc over a fire in a cremation ground",
+      "subject": "one long old sword held upright in front of a ritual fire, its blade shining orange",
       "moment": "the strike",
-      "people": "@king carrying a shrouded corpse on his shoulder",
+      "people": "no people visible",
       "setting": "a vast ancient Indian cremation ground at night: smouldering funeral pyres, scattered bones and skulls half in ash, a huge old banyan tree, jackals' eyes glinting in the dark",
       "weather": "moonless night, thin mist low on the ground",
       "light": "flickering orange firelight from funeral pyres, deep black shadows",
-      "camera": "low angle, 24 mm lens",
+      "camera": "close shot, 85 mm lens, the blade in the centre, the fire soft behind it",
       "grade": "near-monochrome blue-black with ember-orange highlights, eerie folk-horror mood",
-      "details": "sparks and embers flying, the fire flaring, the victim out of frame, no blood",
+      "details": "sparks and embers, plain dark background, no blood",
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
      "motion": "zoom_in",
      "clip": {
-      "t0": "the king leans over the ritual fire, his sword held out in a bright line.",
-      "t1": "the flames leap a little higher.",
-      "t2": "sparks stream past the still blade.",
+      "t0": "the old sword stands before the fire, its blade shining.",
+      "t1": "the flames behind it move gently.",
+      "t2": "sparks drift up past the still blade.",
       "camera": "locked low shot, very slow push-in",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
+      "physics": "only what is described moves; everything else keeps its exact shape; nothing new appears",
       "sound": "a ring of steel, a roar of fire"
      },
      "clip_from": "still"
@@ -4237,17 +4219,7 @@
       "details": "crescent moon, matted hair, trident, serpent, glowing gods behind, the night turning gold",
       "avoid": "modern objects, phones, cement, Western vampire fangs, capes or coffins, Chinese or Japanese style, English text, gore, blood, wounds, severed body parts"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "Lord Shiva stands in blazing golden light before the kneeling king.",
-      "t1": "the light pulses softly around him.",
-      "t2": "embers and mist drift slowly upward.",
-      "camera": "very slow smooth push-in",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "a deep conch, a damaru drum, a rising choir"
-     },
-     "clip_from": "still",
-     "hero": true
+     "motion": "zoom_in"
     },
     {
      "search": "File:Vikramaditya (king).jpg#8",
