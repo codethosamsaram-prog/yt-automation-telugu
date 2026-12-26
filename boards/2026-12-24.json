@@ -524,23 +524,23 @@
    "shots": [
     {
      "still": {
-      "subject": "@barbarika from the waist up in side view, holding one big wooden bow, one arrow on the string with a glowing red tip",
-      "moment": "the one warrior who could end the war, calm before the shot",
-      "people": "only @barbarika, nobody else in focus",
-      "setting": "a rocky rise above the plain of Kurukshetra, a far army only as soft blurred shapes in golden dust",
+      "subject": "the dark silhouette of one tall lone warrior standing still on a rocky rise, wild hair, a long wooden bow held upright at his side, a quiver on his back",
+      "moment": "the one warrior who could end the war, standing calm",
+      "people": "one man only, seen from behind as a dark silhouette, no face",
+      "setting": "a wide empty dusty plain in ancient north India under a huge golden sky",
       "weather": "dry wind, golden dust hanging in the air",
       "light": "golden-hour light, warm rim light, long shadows",
-      "camera": "medium shot, 85 mm lens, plain dusty sky behind him",
+      "camera": "wide low shot, 50 mm lens, the silhouette in the centre, lots of sky",
       "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
-      "details": "one bow, one arrow, a small steady red glow on the arrow tip, dust in the light",
+      "details": "one bow, rocks at his feet, golden dust in the light",
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
      "motion": "zoom_in",
      "label": "ONE MOMENT?",
      "clip": {
-      "t0": "the warrior stands still with his bow drawn.",
-      "t1": "the red glow on the arrow tip grows a little brighter.",
-      "t2": "dust drifts slowly behind him and his red cloth moves a little.",
+      "t0": "the dark silhouette of the warrior stands still on the rocks.",
+      "t1": "golden dust drifts slowly across the plain.",
+      "t2": "his cloth moves a little in the wind.",
       "camera": "very slow smooth push-in",
       "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
       "sound": "wind, a deep war drum, a rising conch"
@@ -1632,16 +1632,7 @@
       "details": "one lion, no stripes, low golden smoke on the floor, a few sparks",
       "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "a huge lion stands in golden smoke before the calm warrior.",
-      "t1": "the lion lowers its head a little and growls.",
-      "t2": "golden smoke drifts slowly along the floor.",
-      "camera": "locked shot",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "roars, a metallic clang, a deep whoosh"
-     },
-     "clip_from": "still"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1787,15 +1778,15 @@
     {
      "still": {
       "subject": "far away and small, the dark silhouette of a flying woman in a long flowing saree with a big man riding on her back",
-      "moment": "the flight to Indraprastha",
+      "moment": "flying high above the clouds",
       "people": "two people only, seen as one small dark silhouette from the side, no faces",
-      "setting": "a wide sea of golden clouds at sunset, clear sky above",
+      "setting": "nothing but a wide sea of golden clouds at sunset and clear sky",
       "weather": "clear weather, deep blue sky",
       "light": "golden-hour light, warm rim light, long shadows",
       "camera": "very wide side shot, 50 mm lens, the silhouette in the centre, lots of empty sky",
       "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
       "details": "the end of the saree streaming behind, soft golden cloud tops",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
+      "avoid": "buildings, domes, minarets, towers, any city, birds, planes, modern things, English text, gore, blood"
      },
      "motion": "zoom_in",
      "clip": {
@@ -2310,15 +2301,6 @@
      },
      "motion": "zoom_in",
      "label": "RARE POWER",
-     "clip": {
-      "t0": "the warrior kneels before three goddesses in golden light.",
-      "t1": "the golden glow grows a little warmer.",
-      "t2": "a few petals fall slowly.",
-      "camera": "very slow smooth push-in",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "a rising choir, bells, the sea"
-     },
-     "clip_from": "still",
      "label_te": "అరుదైన శక్తి"
     }
    ]
