@@ -1420,7 +1420,7 @@
    "shots": [
     {
      "still": {
-      "subject": "time-lapse feeling: the white stupa slowly covered by earth, grass and thorny bushes until it is a mound",
+      "subject": "an old round earth mound half covered by grass and thorny bushes, a few white carved stones showing at its side",
       "moment": "centuries burying the stupa",
       "people": "no people visible",
       "setting": "a large overgrown earth mound at the edge of an 18th-century Andhra village: broken old bricks sticking out, thorny scrub, palmyra palms, thatched huts nearby, the Krishna river in the distance",
@@ -1437,7 +1437,7 @@
       "t1": "wind moves the grass and bushes.",
       "t2": "cloud shadows slide over the mound.",
       "camera": "locked shot, very slow push-in",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
+      "physics": "only the grass and the cloud shadows move; nothing new appears",
       "sound": "wind, birds, a soft low drone"
      },
      "clip_from": "still"
