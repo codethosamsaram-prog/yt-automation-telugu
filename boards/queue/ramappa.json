@@ -1805,9 +1805,12 @@
    "visual": "File:Kakatiya Rudreshwara (Ramappa) Temple, Telangana.jpg",
    "shots": [
     {
-     "search": "File:Kakatiya Rudreshwara (Ramappa) Temple, Telangana.jpg",
+     "search": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 07.jpg",
      "pick": 1,
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "sources": [
+      "wikimedia"
+     ]
     }
    ]
   },
