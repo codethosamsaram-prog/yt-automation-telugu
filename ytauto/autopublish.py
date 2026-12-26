@@ -318,6 +318,7 @@ def check(art: Path, run_id: str, number: str, dry: bool = False, send=None) -> 
     yt = uploader.service()
     vids = promote.channel(yt)[1]
     bad, sure, info = problems(art, run_id, pub, title, vids)
+    yt = uploader.service()   # a new connection: the look at the pictures can take 35 minutes, the old one is dead by then (Matsya 6000, 26 Dec)
     print(f"[publish] {title}\n[publish] score {info['score']}, wrong pictures: {json.dumps(info['wrong_pictures'], ensure_ascii=False)}")
     few = FEW.format(len(pub.get("shorts") or []))
     if bad == [few] and pub.get("shorts") and any(r["topic"] == info["topic"] and r["status"] == "failed" for v, r in st.items() if v != vid):
