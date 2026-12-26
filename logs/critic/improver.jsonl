@@ -21,3 +21,4 @@
 {"at": "20261226-0951", "branch": "improve/20261226-1518-publish-grow-shortstart", "result": "merged", "change": "Four coming Shorts now say who or which temple in their first line, so a new viewer is not lost", "selfcheck_tail": ""}
 {"at": "20261226-1151", "branch": "improve/20261226-1718-publish-grow-search", "result": "merged", "change": "New video descriptions now show the Telugu words people search for, near the top", "selfcheck_tail": ""}
 {"at": "20261226-1353", "branch": "improve/20261226-1921-publish-grow-maps", "result": "merged", "change": "Maps in new videos now show every place name clearly, no name drawn on top of another", "selfcheck_tail": ""}
+{"at": "20261226-1950", "branch": "improve/20261227-0125-publish-grow-opening", "result": "merged", "change": "The four Shorts of the 11-days-without-sleep story now start with something a new viewer understands at once", "selfcheck_tail": ""}
