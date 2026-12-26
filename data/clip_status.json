@@ -71,13 +71,6 @@
    "pct": 0,
    "ready": false
   },
-  "boards/queue/sangameswaram.json": {
-   "board_id": "sangameswaram",
-   "done": 0,
-   "total": 9,
-   "pct": 0,
-   "ready": false
-  },
   "boards/queue/yaganti.json": {
    "board_id": "yaganti",
    "done": 0,
@@ -94,6 +87,13 @@
   },
   "boards/2026-12-25.json": {
    "board_id": "voyager1",
+   "done": 0,
+   "total": 9,
+   "pct": 0,
+   "ready": false
+  },
+  "boards/2026-12-26.json": {
+   "board_id": "sangameswaram",
    "done": 0,
    "total": 9,
    "pct": 0,
