@@ -296,6 +296,15 @@ def main() -> int:
         bad.append("picks.choose offers a taken topic, or an old one before a new one")
     if [x["id"] for x in _pk.choose([{"id": i, "kind": i[0], "offered": []} for i in ("a1", "a2", "a3", "b1", "c1")], set(), 4)] != ["a1", "b1", "c1", "a2"]:
         bad.append("picks.choose: a mail is not a mix of kinds")
+    _keep = _pk.items, _pk.boards
+    _pk.items, _pk.boards = (lambda: {"2026-12-27:z": {}, "2026-12-27:a": {}}), (lambda: {"2026-12-27:a": "boards/queue/a.json", "2026-12-27:z": "boards/queue/z.json"})
+    if _pk.slugs() != ["z", "a"]:
+        bad.append("picks.slugs forgets the order the owner chose")
+    _pk.items, _pk.boards = _keep
+    _tk = [{"id": f"{k}{n}", "kind": k, "offered": []} for k in "abc" for n in range(4)]
+    _kinds = [x["kind"] for x in _pk.choose(_tk, set(), 6, {"a": 5, "b": -1})]
+    if not _kinds.count("a") >= 3 or _kinds.count("b") > _kinds.count("c") or len(set(_kinds)) != 3:
+        bad.append(f"picks.choose does not follow more / less like this: {_kinds}")
     if not {f.stem for f in (settings.ROOT / "boards" / "queue").glob("*.json")} <= _pk.made():
         bad.append("picks.made does not see the scripts we have")
     _ph = _pk.mail_html({"topics": [{"title_en": "What <b>if</b>?", "why": "w", "found": "f"}]}, "https://x/pick.html?d=1&k=2", [])

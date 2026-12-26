@@ -316,7 +316,7 @@ class Storyboard(BaseModel):
     angle: str = ""
     remake: bool = Field(default=False, description="An old private video written again for the new voice (owner 2026-12-25): "
                          "its topic may stand in logs/history.json and it reuses its made clips.")
-    pick_of: str = Field(default="", description="Day (YYYY-MM-DD) of the owner's pick this script was written for (ytauto/picks.py).")
+    pick_of: str = Field(default="", description="The owner's pick this script was written for, '<day>:<id>' as `python -m ytauto.picks open` prints it.")
     title: str = Field(min_length=10, max_length=100, description="'<Telugu hook!> | <English title>'")
     category: str = Field(default="", description="Topic mix id; also picks the YouTube playlist (it was lost here until "
                           "2026-12-23, so every video landed in History).")

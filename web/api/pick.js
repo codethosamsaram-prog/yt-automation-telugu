@@ -1,7 +1,7 @@
 // The owner's daily topic pick (2026-12-26; the mail comes from ytauto/picks.py).
 // GET  /api/pick?d=&k=   -> that day's topics (data/picks/<d>.topics.json) + his choice, if any
-// POST /api/pick?d=&k=   {pick: <index>} or {custom: "<his own title>"}, optional {notes}
-//                        -> writes data/picks/<d>.choice.json; the cloud script writer makes that story next
+// POST /api/pick?d=&k=   {picks: [id...], custom: "<his own title>", more: [id...], less: [id...], notes}
+//                        -> writes data/picks/<d>.choice.json; the cloud script writer makes his picks next, in his order
 import { gh, ok, rawBody, sign } from "./_lib.js";
 
 const path = (d, kind) => `/contents/data/picks/${d}.${kind}.json`;
@@ -30,19 +30,20 @@ export default async function handler(req, res) {
     let body;
     try { body = JSON.parse((await rawBody(req)).toString("utf8") || "{}"); } catch { body = {}; }
     const notes = String(body.notes || "").slice(0, 1000).trim();
-    let choice;
-    if (typeof body.custom === "string" && body.custom.trim().length >= 3) {
-      choice = { custom: body.custom.trim().slice(0, 200), notes };
-    } else if (Number.isInteger(body.pick) && topics.data.topics?.[body.pick]) {
-      choice = { pick: body.pick, topic: topics.data.topics[body.pick], notes };
-    } else {
-      return res.status(400).json({ error: "Tap a topic or type your own title." });
+    const known = new Map((topics.data.topics || []).map((t) => [t.id, t]));
+    const list = (x) => [...new Set(Array.isArray(x) ? x : [])].map((id) => known.get(id)).filter(Boolean);
+    const custom = typeof body.custom === "string" ? body.custom.trim().slice(0, 200) : "";
+    const picks = list(body.picks), less = list(body.less).filter((t) => !picks.includes(t));
+    const more = list(body.more).filter((t) => !less.includes(t));
+    if (!picks.length && !more.length && !less.length && custom.length < 3) {
+      return res.status(400).json({ error: "Choose a topic or type your own title." });
     }
-    choice.at = new Date().toISOString();
+    const choice = { picks, custom: custom.length >= 3 ? custom : "", more, less, notes, at: new Date().toISOString(),
+                     ...(old?.data.cannot ? { cannot: old.data.cannot } : {}) };
     await gh(path(d, "choice"), {
       method: "PUT",
       body: JSON.stringify({
-        message: `The owner picked a topic (${d})`,
+        message: `The owner chose topics (${d})`,
         content: Buffer.from(JSON.stringify(choice, null, 1) + "\n").toString("base64"),
         ...(old ? { sha: old.sha } : {}),
       }),

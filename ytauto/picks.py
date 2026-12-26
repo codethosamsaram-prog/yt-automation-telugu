@@ -5,10 +5,11 @@
     python -m ytauto.picks open        # for the script writer: his choices that have no script yet, oldest first
 
 The mail's button opens web/public/pick.html; his tap (or his own title) becomes data/picks/<date>.choice.json. The script for it is
-boards/queue/<slug>.json with "pick_of": "<date>" and is released before every other one. No choice = the channel goes on by itself."""
+boards/queue/<slug>.json with "pick_of": "<date>:<id>" and is released before every other one. No choice = the channel goes on by itself."""
 
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import re
@@ -30,14 +31,15 @@ def _write(p, d) -> None:
     p.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
-def choose(topics: list[dict], taken: set[str], n: int = A_DAY) -> list[dict]:
-    """New ones first in the pool's order, then the ones offered longest ago (so no mail is ever empty); never one he already took."""
+def choose(topics: list[dict], taken: set[str], n: int = A_DAY, taste: dict[str, int] | None = None) -> list[dict]:
+    """New ones first in the pool's order, then the ones offered longest ago (so no mail is ever empty); never one he already took. Every mail is
+    a mix of kinds; a kind he wants more of gets up to 2 extra places, one he wants less of comes last."""
     left = sorted((t for t in topics if t["id"] not in taken), key=lambda t: t["offered"][-1] if t["offered"] else "")
     out: list[dict] = []
-    while left and len(out) < n:          # a mix in every mail (owner, same day): the kind this mail has least of, among equally fresh ones
+    while left and len(out) < n:
         age = left[0]["offered"][-1:]
         same = [t for t in left if t["offered"][-1:] == age]
-        t = min(same, key=lambda t: sum(o.get("kind") == t.get("kind") for o in out))
+        t = min(same, key=lambda t: sum(o.get("kind") == t.get("kind") for o in out) - max(-2, min(2, (taste or {}).get(t.get("kind"), 0))))
         out.append(t)
         left.remove(t)
     return out
@@ -48,7 +50,7 @@ def choices() -> dict[str, dict]:
 
 
 def boards() -> dict[str, str]:
-    """day of the choice -> its script, wherever that is now"""
+    """his pick ("<day>:<id>") -> its script, wherever that is now"""
     out = {}
     for f in [*(settings.ROOT / "boards").glob("20??-??-??.json"), *(settings.ROOT / "boards" / "queue").glob("*.json")]:
         try:
@@ -70,14 +72,40 @@ def made() -> set[str]:
     return out
 
 
+def items() -> dict[str, dict]:
+    """Every video he asked for, in his order: "<day>:<topic id>", or "<day>:own-<code>" for his own title."""
+    out = {}
+    for d, c in choices().items():
+        for t in c.get("picks") or []:
+            out[f"{d}:{t['id']}"] = {"topic": t, "notes": c.get("notes", "")}
+        if c.get("custom"):
+            out[f"{d}:own-{hashlib.sha1(c['custom'].encode()).hexdigest()[:8]}"] = {"custom": c["custom"], "notes": c.get("notes", "")}
+    return out
+
+
 def waiting() -> dict[str, dict]:
-    done = boards()
-    return {d: c for d, c in choices().items() if d not in done and not c.get("cannot")}
+    done, no = boards(), {k for c in choices().values() for k in c.get("cannot") or {}}
+    return {k: v for k, v in items().items() if k not in done and k not in no}
+
+
+def liked() -> tuple[list[dict], list[dict]]:
+    """The topics he marked "more like this" and "less like this", newest last."""
+    cs = choices().values()
+    return [t for c in cs for t in c.get("more") or []], [t for c in cs for t in c.get("less") or []]
+
+
+def taste() -> dict[str, int]:
+    more, less = liked()
+    out: dict[str, int] = {}
+    for t, v in [(t, 1) for t in more] + [(t, -1) for t in less]:
+        out[t.get("kind", "")] = out.get(t.get("kind", ""), 0) + v
+    return out
 
 
 def slugs() -> list[str]:
-    """His queued scripts, oldest choice first: released before everything else."""
-    return [re.sub(r".*/|\.json$", "", p) for _, p in sorted(boards().items()) if "/queue/" in p]
+    """His queued scripts, oldest day first and in his own order: released before everything else."""
+    at = {k: n for n, k in enumerate(items())}
+    return [re.sub(r".*/|\.json$", "", p) for k, p in sorted(boards().items(), key=lambda x: (x[0][:10], at.get(x[0], 99))) if "/queue/" in p]
 
 
 def prepare(now: datetime) -> bool:
@@ -86,13 +114,13 @@ def prepare(now: datetime) -> bool:
         print("[picks] today's topics are there already")
         return False
     pool = _read(POOL)
-    got = choose(pool["topics"], made() | {(c.get("topic") or {}).get("id", "") for c in choices().values()})
+    got = choose(pool["topics"], made() | {t["id"] for c in choices().values() for t in (c.get("picks") or []) + (c.get("less") or [])}, taste=taste())
     if not got:
         raise RuntimeError("no topic left to offer")
     for t in got:
         t["offered"] = (t["offered"] + [f"{now:%Y-%m-%d}"])[-5:]
     _write(POOL, pool)
-    _write(f, {"date": f"{now:%Y-%m-%d}", "mailed": "", "topics": [{k: t[k] for k in ("id", "title_en", "title_te", "why", "found")} for t in got]})
+    _write(f, {"date": f"{now:%Y-%m-%d}", "mailed": "", "topics": [{k: t[k] for k in ("id", "kind", "title_en", "title_te", "why", "found")} for t in got]})
     print(f"[picks] {len(got)} topics, {sum(not t['offered'] for t in pool['topics'])} new ones left")
     return True
 
@@ -102,9 +130,10 @@ def mail_html(d: dict, link: str, mine: list[str]) -> str:
                    f"<br><span style='color:#777;font-size:13px'>On YouTube: {html.escape(t['found'])}</span></li>" for t in d["topics"])
     going = f"<p style='color:#555;font-size:14px'><b>Your earlier picks being made:</b> {html.escape('; '.join(mine))}</p>" if mine else ""
     from .notify import _button
-    return (f"<h2>Which video should we make?</h2><p>{_button(link, 'Pick a topic, or type your own', '#30A46C')}</p>"
-            f"<ol style='padding-left:20px'>{rows}</ol><p>{_button(link, 'Pick a topic, or type your own', '#30A46C')}</p>{going}"
-            "<p style='color:#777;font-size:13px'>Your pick is written next. A new script needs a few hours, and videos that are already waiting go out before it. "
+    return (f"<h2>Which videos should we make?</h2><p>{_button(link, 'Choose the videos, or type your own', '#30A46C')}</p>"
+            f"<ol style='padding-left:20px'>{rows}</ol><p>{_button(link, 'Choose the videos, or type your own', '#30A46C')}</p>{going}"
+            "<p style='color:#777;font-size:13px'>Pick one or more: they are written next, one after the other, in your order. Also mark topics with More like this or Less like this, "
+            "and the next mails follow your taste. Videos that are already waiting go out first. "
             "If you pick nothing, the channel goes on by itself.</p>")
 
 
@@ -116,7 +145,7 @@ def mail(now: datetime) -> bool:
         return False
     from . import notify
     link = f"{notify._base()}/pick.html?d={d['date']}&k={notify.sign('pick:' + d['date'])}"
-    notify.send(f"Pick the next video: {len(d['topics'])} topics, or type your own", mail_html(d, link, [title(c) for c in waiting().values()]))
+    notify.send(f"Pick the next videos: {len(d['topics'])} topics, or type your own", mail_html(d, link, [title(c) for c in waiting().values()]))
     d["mailed"] = now.isoformat(timespec="minutes")
     _write(f, d)
     return True
@@ -142,6 +171,9 @@ def main() -> int:
     elif cmd == "open":
         for d, c in waiting().items():
             print(f"{d}: {title(c)}" + (f" | {c['topic']['title_te']}" if c.get("topic") else " (his own title)") + (f" | notes: {c['notes']}" if c.get("notes") else ""))
+        more, less = liked()
+        print("he wants MORE like: " + ("; ".join(t["title_en"] for t in more[-12:]) or "nothing marked yet"))
+        print("he wants LESS like: " + ("; ".join(t["title_en"] for t in less[-12:]) or "nothing marked yet"))
         new = sum(not t["offered"] for t in _read(POOL)["topics"])
         print(f"new topics in the pool: {new}" + (" (LOW: add 8)" if new < LOW else ""))
     else:

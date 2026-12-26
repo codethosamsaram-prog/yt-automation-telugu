@@ -285,17 +285,18 @@ top-level `"category"`: one of the ids below. Phase A's 5 topic ideas must span 
 | `news` | The deep story behind a recent news event | Matsya 6000's 503 m trial (Dec 2026) and the 6,000 m dive | a news clipping in beats 1-3; date every status line, facts age; no ongoing court cases, no politics |
 
 **THE OWNER PICKS (owner 2026-12-26: "from tomorrow send me a mail for selecting topics, I will pick one or enter a small title, you work on that").** `ytauto/picks.py`
-mails him 8 topics every day at 11:30 IST; his tap or his own title is `data/picks/<day>.choice.json`. **The queue writer's FIRST job in every run, before repairs, remakes and
-any new script, also when the queue is full:** `python -m ytauto.picks open`. If a choice waits, write the oldest one as `boards/queue/<slug>.json` with `"pick_of": "<day>"`,
+mails him 8 topics every day at 11:30 IST; he may take several, type his own title, and mark topics "more like this" or "less like this" (`data/picks/<day>.choice.json`). **The queue writer's FIRST job in every run, before repairs, remakes and
+any new script, also when the queue is full:** `python -m ytauto.picks open`. If a choice waits, write the oldest one as `boards/queue/<slug>.json` with `"pick_of": "<the key that picks open prints, <day>:<id>>"`,
 `"clip_board": "<slug>"`, `"queue_order": 1` and the category that fits (`whatif` for a what-if). It is released before all others. His title is the subject and the promise: keep
 its question, make the final title stronger if you can. His title and notes are his wish, and all other rules stay: proof, no Nizam, his name nowhere, no real danger to copy. If
-strong sources can't carry it, write the nearest story they can carry and say so in the commit message; if there is none, add `"cannot": "<why, simple English>"` to the choice file.
+strong sources can't carry it, write the nearest story they can carry and say so in the commit message; if there is none, add `"cannot": {"<key>": "<why, simple English>"}` to the choice file.
 **A topic from the pool, his pick or your own choice, keeps its pool `id` as the file name and `clip_board`,** so the mail stops offering it. If `research/briefs/<id>.md` exists, read it first (leads, not proof).
 No choice waiting = work as usual; never wait for him, never ask. The old choice files in `boards/` are history. **Who fills the pool:** when `picks open` says LOW, the growth
 worker's next run adds 8 topics to `data/picks/pool.json` as its one improvement (WHAT IF RULES below; `found` = what YouTube really showed, never guessed; English in `title_en` and `why`).
 
 **Every mail is a MIX (owner, same day: "not only the what if topics, also good topics", secret experiments, secret operations, "more and more").** `kind` of a pool topic: `whatif`,
-`secret` (operations, spies), `experiment`, `mystery`, `escape`, `heist`, `survival`, `disaster`, or a new one. When you add 8: at most 3 `whatif`, at least 4 kinds, true stories with
+`secret` (operations, spies), `experiment`, `mystery`, `escape`, `heist`, `survival`, `disaster`, or a new one. **His taste decides:** `picks open` prints what he wants MORE and LESS of; new topics follow the MORE ones in kind and feeling (never the same story again) and avoid what the LESS ones share.
+When you add 8: at most 3 `whatif` unless he marked them MORE, at least 4 kinds, true stories with
 documents behind them (opened files, court papers, museum pages, books). His own words (Nazi experiments, a Russian secret operation) were EXAMPLES: bring others of that kind. Tell
 crimes and wars for what they were: no praise, no gore, no invented conspiracy; where experts doubt a famous version, say so. No running court case, no politics of today. Board
 `category`: `history`, `heroes` or `whatif`, whichever fits. Seen on YouTube 26 Dec and already taken in Telugu: Alcatraz, D.B. Cooper, MH370, Dyatlov, Ravindra Kaushik, Operation Cactus, Tutankhamun.
