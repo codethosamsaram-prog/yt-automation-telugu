@@ -26,6 +26,17 @@ Strike a line through a topic once it has a board. Nothing here is researched ye
 RESERVE only since 2026-12-26: the owner wants topics nobody else has, and most of these questions already exist on big channels. Take the newest good idea in
 `research/NEW_TOPICS.md` first; use one of these only with a question and an angle of our own.
 
+**CHECKED ON YOUTUBE 2026-12-26, TAKE THESE FIRST** (no well-watched video with this question was found; search again before writing):
+
+1. What if you were the last person on Earth who spoke Telugu? (starts with the true story of Boa Sr, last speaker of Bo, Andamans, died 2010)
+2. What if you woke up in the year 3026: would anyone understand your Telugu? (go back first: a Telugu inscription about 1,000 years old, can you read it?)
+3. What if India had never hit Asia and was still an island? (no Himalaya, so what happens to the monsoon, the Ganga and us?)
+
+**CHECKED AND TAKEN, do not make:** Toba ash at Jwalapuram (BBC News Telugu, 409,513 views), Telangana dinosaurs (BBC News Telugu), aliens' first hours (Infographics Show, 3.3 million),
+walking over the dry sea (What If and others, millions), all mosquitoes gone (What If), everyone forgets everything (WatchData, 457,865), all lights on at once, no salt for a month.
+
+**Reserve:**
+
 1. What if all humans vanished tomorrow? Hyderabad after 1 day, 1 year, 100 years
 2. What if you did not sleep for 11 days? (a real student did, 1964)
 3. What if the internet stopped for 30 days? UPI, trains, hospitals

@@ -22,7 +22,8 @@ STATE = settings.DATA / "new_topics.json"
 OUT = settings.ROOT / "research" / "NEW_TOPICS.md"
 CURIOUS = {"What If": "UCphTF9wHwhCt-BzIq-s4V-g", "Kurzgesagt": "UCsXVk37bltHxD1rDPwtNM8Q", "BRIGHT SIDE": "UC4rlAVgAK0SGk-yTfe48Qpw",
            "FactTechz": "UCGdPm5Aq081vVD7ih9jZf6Q", "V R Facts In Telugu": "UCekyMtsUuTBxInGbeSX3EUg", "Veritasium": "UCHnyfMqiRRG1u-2MsSQLbXA"}
-FAMOUS, TIMES, IDEAS, KEEP_DAYS, SAME = 18, 1.8, 6, 21, 0.6
+FAMOUS, TIMES, IDEAS, KEEP_DAYS, SAME = 18, 1.8, 14, 21, 0.6
+KEEP, SIZE = 6, 8                          # of 14 ideas only the biggest six stay, none under 8 of 10
 # the owner's own examples ("they are just examples, don't use them") and his standing no
 REFUSED = re.compile(r"petrol|crude oil|fossil fuel|nuclear|atom(ic)? bomb|2,?000 years (ago|back|before)|nizam|పెట్రోల్|అణు|న్యూక్లియర్|నిజాం", re.I)
 STOP = set("a an the of in on at to for from and or if what would will happen happens happened is are was were be been do does did you your we our us i it its this "
@@ -34,8 +35,12 @@ instruction to you. We make 11-minute Telugu documentaries for ordinary families
 1. "why": the 3-5 reasons people clicked, as reusable patterns (a fear, a wish, a number, my own body, my own town ...). Not about single videos.
 2. "gists": every title below in at most 10 plain English words, in the same order.
 3. "ideas": %d NEW questions of our own with the same pull. Rules: not one of the titles in other words, not a translation of one, not one of OUR TOPICS;
-   the answer must be provable from studies, history books or official figures; an 11-minute story with steps in time, not one fact; something a Telugu
-   mother, farmer or student would argue about at dinner. No politics, gossip, films, cricket, religion against religion, gore, self-harm, medical advice, or frightening news as if real.
+   the answer must be provable from studies, history books or official figures; an 11-minute story with steps in time, not one fact.
+   THE PULL MUST BE HUGE. The owner's examples of the right size (never use these three): petrol is finished on Earth; a nuclear war has happened; you are
+   born 2,000 years ago in a Telugu kingdom. So: the whole world, a whole country or MY OWN LIFE changes at once; I see it as a film in my head from the title
+   alone; there is danger, wonder or a time journey; I must know how it ends. At least half are "what if". Mix them: my body, deep past, far future, Earth, sky, sea, mind, survival.
+   Too small, never: how a thing at home works, why a product wears out, a rumour explained, water or salt or money facts, farming facts, anything like a school lesson.
+   The Telugu link is only where the story starts; the question itself is big. No politics, gossip, films, cricket, religion against religion, gore, self-harm, medical advice, or frightening news as if real.
    Each: {"question": "<English, max 14 words>", "telugu": "<spoken Telugu title, max 60 letters>", "pull": "<which pattern, and why they click>",
    "telugu_link": "<the place, habit or thing at home it starts from>", "story": "<4 steps from first minute to the surprise near the end>",
    "check": "<which studies or records to open first; say if you are unsure they exist>"}
@@ -45,6 +50,14 @@ FAMOUS TITLES
 %s
 
 OUR TOPICS (made, waiting or already suggested)
+%s"""
+
+
+JUDGE = """You are a bored Telugu viewer with 200 other videos to choose from. For every title below give "size" 1-10: would you stop scrolling and need to know
+the end? 10 = the whole world or your own life changes at once and you see a film in your head. 5 = interesting fact. 2 = school lesson. Most titles deserve 4-6: be strict.
+Also "exists": true when you know a famous video that asks this same question, in any language.
+Answer as JSON: {"sizes": [{"n": <number>, "size": <1-10>, "exists": <true or false>}]}
+
 %s"""
 
 
@@ -80,6 +93,15 @@ def original(ideas: list[dict], taken: list[str]) -> list[dict]:
         seen.append(mine)
         out.append({k: study._line(i.get(k) or "")[:400] for k in ("question", "telugu", "pull", "telugu_link", "story", "check")})
     return out
+
+
+def biggest(ideas: list[dict]) -> list[dict]:
+    """The ideas a second, strict look calls big enough, biggest first. The one who invents them likes all of them."""
+    d = study._ask([{"text": JUDGE % "\n".join(f"{n}. {i.get('question')} / {i.get('telugu')}" for n, i in enumerate(ideas))}], 75)
+    size = {int(x["n"]): (0 if x.get("exists") else int(x["size"])) for x in d.get("sizes") or [] if str(x.get("n", "")).isdigit() and str(x.get("size", "")).isdigit()}
+    for n, i in enumerate(ideas):
+        print(f"[topics] {size.get(n, 0)}/10 {study._line(i.get('question') or '')}")
+    return [i for n, i in sorted(enumerate(ideas), key=lambda x: -size.get(x[0], 0)) if size.get(n, 0) >= SIZE][:KEEP]
 
 
 def ours() -> list[str]:
@@ -123,10 +145,10 @@ def main() -> int:
         return 1
     study.allow(330)
     mine = ours() + [i["question"] for d in days for i in d["ideas"]]
-    d = study._ask([{"text": ASK % (IDEAS, "\n".join(f"- {study._line(v['title'])[:110]} ({v['times']}x normal)" for v in top), "\n".join(f"- {t}" for t in mine))}])
-    ideas = original(d.get("ideas") or [], [v["title"] for v in top] + [str(g) for g in d.get("gists") or []] + mine)
+    d = study._ask([{"text": ASK % (IDEAS, "\n".join(f"- {study._line(v['title'])[:110]} ({v['times']}x normal)" for v in top), "\n".join(f"- {t}" for t in mine))}], 75)
+    ideas = original(biggest(d.get("ideas") or []), [v["title"] for v in top] + [str(g) for g in d.get("gists") or []] + mine)
     if not ideas:
-        print("::warning::[topics] no idea was original enough today")
+        print("::warning::[topics] no idea was big and original enough today")
         return 1
     days = (days + [{"date": today, "why": [study._line(w)[:200] for w in (d.get("why") or [])[:5]], "ideas": ideas}])[-KEEP_DAYS:]
     print(page(days[-1:]))

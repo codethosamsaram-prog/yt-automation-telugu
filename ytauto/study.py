@@ -65,7 +65,7 @@ def allow(seconds: float) -> None:
     UNTIL[0] = time.monotonic() + seconds
 
 
-def _ask(parts: list[dict]) -> dict:
+def _ask(parts: list[dict], longest: float = 280) -> dict:
     """One JSON answer from the first Gemini model that has free quota left."""
     last = ""
     for model in MODELS:
@@ -76,7 +76,7 @@ def _ask(parts: list[dict]) -> dict:
             time.sleep(wait)
             try:
                 r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                                  headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=min(280, left),
+                                  headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=min(longest, left),
                                   json={"contents": [{"role": "user", "parts": parts}],
                                         "generationConfig": {"responseMimeType": "application/json", "mediaResolution": "MEDIA_RESOLUTION_LOW"}})
             except requests.RequestException as exc:
@@ -138,11 +138,12 @@ def channel_videos(yt, only: list[dict] | None = None) -> list[dict]:
         if any(w in c["name"].lower() for w in NEWS):
             continue
         try:
-            items = yt.playlistItems().list(part="contentDetails", playlistId="UU" + c["id"][2:], maxResults=50).execute()["items"]
+            items = yt.playlistItems().list(part="contentDetails", playlistId="UU" + c["id"][2:], maxResults=50).execute(num_retries=2)["items"]
+            full = yt.videos().list(part="snippet,contentDetails,statistics", id=",".join(i["contentDetails"]["videoId"] for i in items)).execute(num_retries=2)["items"]
         except Exception as exc:  # noqa: BLE001 - one channel gone must not stop the others
             print(f"[study] {c['name']}: {str(exc)[:120]}")
             continue
-        for v in yt.videos().list(part="snippet,contentDetails,statistics", id=",".join(i["contentDetails"]["videoId"] for i in items)).execute()["items"]:
+        for v in full:
             out.append({"id": v["id"], "channel": c["name"], "title": v["snippet"]["title"], "at": v["snippet"]["publishedAt"].replace("Z", "+00:00"), "seconds": length(v["contentDetails"].get("duration", "")),
                         "views": int(v["statistics"].get("viewCount", 0))})
     return out

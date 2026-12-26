@@ -290,7 +290,8 @@ queue is full, with the lowest free `queue_order`; after that about every third 
   asking him. Start from the newest days of `research/NEW_TOPICS.md` (`ytauto/topics.py`, daily 11:30 IST: why videos get famous now, and new questions made
   from that); the list in TOPIC_IDEAS.md is only a reserve, many of its questions exist on other channels. Learn the PULL (a fear, a number, my body, my
   town), never take the question, title, story order or pictures. Search the web and YouTube for your question in Telugu and English first: if a well-watched
-  video already asks it, change the question until it is ours, or take the next. Write in the commit message which pull you used and what you searched.
+  video already asks it, change the question until it is ours, or take the next. A web search is not enough: on 26 Dec it missed a BBC News Telugu video with
+  409,513 views, so look at YouTube's own results in both languages. Write in the commit message which pull you used and what you searched.
 - The growth manager may name one of these as `timely`, or wish for a pull in `note_writer`, after comparing our own `whatif` numbers.
 - Every consequence comes from an opened source (a study, a history book, a government figure). Say once, early, that this is an imagined situation; say
   "scientists estimate" for estimates; where studies disagree, say so. Never write it so that a viewer could think it is happening now.

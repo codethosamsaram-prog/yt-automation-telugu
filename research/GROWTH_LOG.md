@@ -4,6 +4,11 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 22:57
+- The first six topics of ytauto/topics.py were thrown away: too small, or already made by others. Changed: it asks for questions as big as the owner's
+  examples, a strict second look keeps only 8 of 10 or more, and the script writer must search YouTube itself, not only the web.
+- Three topics checked by hand on YouTube are first in TOPIC_IDEAS.md: last Telugu speaker, waking up in 3026, India still an island.
+
 ## 2026-12-26 22:34
 - Found: the Titan Short had 14 views, then 228 about 40 minutes later; ISRO 391 after 90 minutes. YouTube starts some Shorts late.
 - Found: the daily study had saved nothing since 25 December (a busy Gemini used up its 15 minutes and everything was lost); the first run of the
