@@ -126,6 +126,16 @@ def hot(videos: list[dict], now: datetime) -> list[dict]:
     return sorted(out, key=lambda v: -v["times"])[:HOT]
 
 
+def learned_hits(yt, seen: set[str], n: int = 2) -> list[dict]:
+    """The biggest hits the weekly training found among tens of thousands (ytauto/topic_model.py), not watched yet."""
+    f = settings.DATA / "topic_model.json"
+    todo = [w for w in json.loads(f.read_text(encoding="utf-8")).get("watch", []) if w["id"] not in seen][:n] if f.exists() else []
+    if not todo:
+        return []
+    got = {v["id"]: v for v in yt.videos().list(part="snippet,statistics", id=",".join(w["id"] for w in todo)).execute(num_retries=2)["items"]}
+    return [{**w, "title": got[w["id"]]["snippet"]["title"], "views": int(got[w["id"]]["statistics"].get("viewCount", 0))} for w in todo if w["id"] in got]
+
+
 def length(iso: str) -> int:
     """Seconds of YouTube's duration; 0 for a stream that has not started ("P0D")."""
     m = re.fullmatch(r"P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?", iso or "")
@@ -266,9 +276,16 @@ def main() -> int:
     videos, picks, failed, rising = [], [], [], []
     allow(600)                             # the workflow stops this step at 900 s
     try:
-        every = channel_videos(uploader.service())
+        yt = uploader.service()
+        every = channel_videos(yt)
         rising = hot(every, now)
-        for v in best(every, set(st["videos"]), TRIES):
+        try:
+            big = learned_hits(yt, set(st["videos"]))
+        except Exception as exc:  # noqa: BLE001 - an extra, never in the way of the Telugu channels
+            big = []
+            failed.append(f"learned hits: {str(exc)[:120]}")
+        near = best(every, set(st["videos"]), TRIES)
+        for v in near[:1] + big + near[1:]:       # one Telugu channel first, then a worldwide hit
             if len(videos) == VIDEOS:
                 break
             try:

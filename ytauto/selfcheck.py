@@ -302,6 +302,15 @@ def main() -> int:
         bad.append("picks.slugs forgets the order the owner chose")
     _pk.items, _pk.boards = _keep
     _tk = [{"id": f"{k}{n}", "kind": k, "offered": []} for k in "abc" for n in range(4)]
+    if [x["id"] for x in _pk.choose(_tk, set(), 3, score={"a2": 90, "b3": 80, "c0": 10, "c1": 70})] != ["a2", "b3", "c1"]:
+        bad.append("picks.choose does not put the best learned topic of a kind first")
+    from . import topic_model as _tm
+    import numpy as _np
+    _r = _np.random.default_rng(0)
+    _x, _g = _r.normal(size=(1500, 20)), [f"c{i % 20}" for i in range(1500)]
+    _noise = _r.normal(size=1500)
+    if not _tm.test(_x, _x[:, 0] + _noise, _g)[0] > .4 or abs(_tm.test(_x, _noise, _g)[0]) > _tm.USE / 2 + .04:
+        bad.append("topic_model.test cannot tell a real pattern from luck")
     _kinds = [x["kind"] for x in _pk.choose(_tk, set(), 6, {"a": 5, "b": -1})]
     if not _kinds.count("a") >= 3 or _kinds.count("b") > _kinds.count("c") or len(set(_kinds)) != 3:
         bad.append(f"picks.choose does not follow more / less like this: {_kinds}")

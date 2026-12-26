@@ -31,9 +31,10 @@ def _write(p, d) -> None:
     p.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
-def choose(topics: list[dict], taken: set[str], n: int = A_DAY, taste: dict[str, int] | None = None) -> list[dict]:
+def choose(topics: list[dict], taken: set[str], n: int = A_DAY, taste: dict[str, int] | None = None, score: dict[str, int] | None = None) -> list[dict]:
     """New ones first in the pool's order, then the ones offered longest ago (so no mail is ever empty); never one he already took. Every mail is
-    a mix of kinds; a kind he wants more of gets up to 2 extra places, one he wants less of comes last."""
+    a mix of kinds; a kind he wants more of gets up to 2 extra places, one he wants less of comes last. Within a kind the learned score (ytauto/topic_model.py) goes first, when there is one."""
+    topics = sorted(topics, key=lambda t: -(score or {}).get(t["id"], 50))
     left = sorted((t for t in topics if t["id"] not in taken), key=lambda t: t["offered"][-1] if t["offered"] else "")
     out: list[dict] = []
     while left and len(out) < n:
@@ -59,6 +60,16 @@ def boards() -> dict[str, str]:
         except (ValueError, AttributeError):
             continue
     return out
+
+
+def learned() -> dict[str, int]:
+    """Scores 0-100 of our topics from the cloud training; empty when its own test was not good enough."""
+    f = settings.DATA / "topic_model.json"
+    try:
+        d = json.loads(f.read_text(encoding="utf-8"))
+        return d.get("scores", {}) if d.get("use") else {}
+    except (OSError, ValueError, AttributeError):
+        return {}
 
 
 def made() -> set[str]:
@@ -114,7 +125,7 @@ def prepare(now: datetime) -> bool:
         print("[picks] today's topics are there already")
         return False
     pool = _read(POOL)
-    got = choose(pool["topics"], made() | {t["id"] for c in choices().values() for t in (c.get("picks") or []) + (c.get("less") or [])}, taste=taste())
+    got = choose(pool["topics"], made() | {t["id"] for c in choices().values() for t in (c.get("picks") or []) + (c.get("less") or [])}, taste=taste(), score=learned())
     if not got:
         raise RuntimeError("no topic left to offer")
     for t in got:

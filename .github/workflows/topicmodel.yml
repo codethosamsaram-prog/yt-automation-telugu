@@ -1,0 +1,29 @@
+# Learns from tens of thousands of videos which topics people click (owner 2026-12-26; ytauto/topic_model.py). Free GitHub machine, no GPU, no cost.
+# Every Sunday after the daily API quota is new again; or by hand.
+name: topic-model
+on:
+  workflow_dispatch: { inputs: { few: { description: "only this many channels, saves nothing (a try)", default: "" } } }
+  schedule: [{ cron: "30 9 * * 0" }]    # 15:00 IST
+concurrency: { group: topic-model, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      PYTHONIOENCODING: utf-8
+      FEW: ${{ inputs.few }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q sentence-transformers google-api-python-client google-auth requests numpy pillow
+      - run: python -m ytauto.topic_model ${FEW:+--few "$FEW"}
+      - name: Save what was learned
+        run: |
+          git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
+          for f in data/topic_model.json research/TOPIC_MODEL.md; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet || { git commit -qm "Learned which topics get views [skip ci]" && bash tools/push_retry.sh; }

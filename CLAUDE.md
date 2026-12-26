@@ -295,7 +295,9 @@ No choice waiting = work as usual; never wait for him, never ask. The old choice
 worker's next run adds 8 topics to `data/picks/pool.json` as its one improvement (WHAT IF RULES below; `found` = what YouTube really showed, never guessed; English in `title_en` and `why`).
 
 **Every mail is a MIX (owner, same day: "not only the what if topics, also good topics", secret experiments, secret operations, "more and more").** `kind` of a pool topic: `whatif`,
-`secret` (operations, spies), `experiment`, `mystery`, `escape`, `heist`, `survival`, `disaster`, or a new one. **His taste decides:** `picks open` prints what he wants MORE and LESS of; new topics follow the MORE ones in kind and feeling (never the same story again) and avoid what the LESS ones share.
+`secret` (operations, spies), `experiment`, `mystery`, `escape`, `heist`, `survival`, `disaster`, or a new one. **Learned from tens of thousands of videos** (`research/TOPIC_MODEL.md`, new every Sunday, ytauto/topic_model.py): when it exists, read it before adding topics; it shows which themes beat a
+channel's own normal. Learn the pull, never take a title from it or any channel. His marks and LESSONS.md win over it.
+**His taste decides:** `picks open` prints what he wants MORE and LESS of; new topics follow the MORE ones in kind and feeling (never the same story again) and avoid what the LESS ones share.
 When you add 8: at most 3 `whatif` unless he marked them MORE, at least 4 kinds, true stories with
 documents behind them (opened files, court papers, museum pages, books). His own words (Nazi experiments, a Russian secret operation) were EXAMPLES: bring others of that kind. Tell
 crimes and wars for what they were: no praise, no gore, no invented conspiracy; where experts doubt a famous version, say so. No running court case, no politics of today. Board
