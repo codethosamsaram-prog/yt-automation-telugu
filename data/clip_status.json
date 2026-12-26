@@ -11,7 +11,7 @@
   "boards/queue/ashwatthama.json": {
    "board_id": "ashwatthama",
    "done": 0,
-   "total": 10,
+   "total": 7,
    "pct": 0,
    "ready": false
   },
@@ -80,8 +80,8 @@
   },
   "boards/2026-12-24.json": {
    "board_id": "barbarika",
-   "done": 9,
-   "total": 9,
+   "done": 6,
+   "total": 6,
    "pct": 100,
    "ready": true
   },
