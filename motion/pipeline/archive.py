@@ -265,6 +265,13 @@ def _fits(w: int, h: int) -> bool:
     return w >= MIN_W and h >= MIN_H and 1.05 <= w / h <= 2.4  # landscape, no panoramas, big enough for 1080p
 
 
+def _front(w: int, h: int) -> tuple[int, int]:
+    """Size of a framed photo on the 1920x1080 picture: a margin, so the slow push-in never cuts the head off; small ones
+    enlarged 1.5x at most."""
+    fh = min(1000, round(h * 1.5), round(1700 * h / w))
+    return round(w * fh / h), fh
+
+
 def _frame(im: Image.Image, c: dict) -> Image.Image | None:
     """An exact photo that is upright, square or small, made wide: a close-up cut ("#12"), or the whole photo over a blurred,
     darkened copy of itself. The Veiled Rebecca is only on Commons as upright photos (2026-12-24). None = too small."""
@@ -285,8 +292,8 @@ def _frame(im: Image.Image, c: dict) -> Image.Image | None:
     cw, ch = min(w, round(h * 16 / 9)), min(h, round(w * 9 / 16))
     back = im.crop(((w - cw) // 2, (h - ch) // 2, (w + cw) // 2, (h + ch) // 2)).resize((bw // 8, bh // 8), Image.LANCZOS)
     back = ImageEnhance.Brightness(back.filter(ImageFilter.GaussianBlur(7))).enhance(0.45).resize((bw, bh), Image.BICUBIC)
-    fh = min(1000, round(h * 1.5), round(1700 * h / w))   # a margin, so the slow push-in never cuts the head off; small ones enlarged 1.5x at most
-    front = im.resize((round(w * fh / h), fh), Image.LANCZOS)
+    front = im.resize(_front(w, h), Image.LANCZOS)
+    fh = front.height
     back.paste(front, ((bw - front.width) // 2, (bh - fh) // 2))
     return back
 
@@ -363,6 +370,13 @@ def _dhash(c: dict) -> int | None:
         from PIL import Image
         p = ROOT / (c.get("preview_file") or c.get("file") or "")
         with Image.open(p) as im:
+            w, h = c.get("w") or 0, c.get("h") or 0
+            if c.get("exact") and c.get("crop") is None and w and h and not _fits(w, h) and w / h <= 2.4:
+                # framed: compare the photo, not its blurred border (2026-12-26 Barbarika: three different upright
+                # paintings counted as one, and two of them would have been swapped for other pictures)
+                fw, fh = (v * im.width / 1920 for v in _front(w, h))
+                im = im.crop((round((im.width - fw) / 2), round((im.height - fh) / 2),
+                              round((im.width + fw) / 2), round((im.height + fh) / 2)))
             g = list(im.convert("L").resize((9, 8)).getdata())
         return sum(1 << i for i in range(64) if g[(i // 8) * 9 + i % 8] > g[(i // 8) * 9 + i % 8 + 1])
     except Exception:  # noqa: BLE001 - no preview: rely on the name checks

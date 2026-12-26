@@ -558,6 +558,16 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
                                      "that the full video answers")
     if len(board.get("shorts") or []) < 4:
         board["warnings"].append(f"{len(board.get('shorts') or [])} shorts: write 4 (the rest are auto-cut around reveals)")
+    first: dict[str, int] = {}
+    for i, b in enumerate(board["beats"]):
+        for sh in b.get("shots") or []:
+            name = sh.get("search") or ""
+            if not name.startswith("File:") or sh.get("still") or sh.get("prompt") or sh.get("footage"):
+                continue
+            if name in first:   # the render never shows a photo twice: it would take some other one by itself
+                board["warnings"].append(f"beat {i}: the photo {name[5:60]!r} is already in beat {first[name]}; name another "
+                                         f"photo or another close-up of it (#NN)")
+            first.setdefault(name, i)
     return board
 
 

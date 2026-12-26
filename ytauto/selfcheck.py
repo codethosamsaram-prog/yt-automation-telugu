@@ -232,6 +232,21 @@ def main() -> int:
     from pipeline import archive as _ar
     if [_ar.wrong_place({"title": t, "provider": "artic"}, "Kailasa temple Ellora staircase") for t in ("Park at Versailles: Staircase", "Rock-Hewn Temple, Ellora")] != [True, False]:
         bad.append("a museum picture of another place can stand for an Indian one")
+    import random as _rd
+    import tempfile as _tf
+    from PIL import Image as _Im
+    with _tf.TemporaryDirectory() as _d:
+        def _pic(name: str, seed: int) -> dict:   # an upright picture of 6x9 grey tiles, framed the way a render frames it
+            r, small, c = _rd.Random(seed), _Im.new("L", (6, 9)), {"exact": True, "crop": None, "w": 600, "h": 900, "title": name}
+            small.putdata([r.randrange(256) for _ in range(54)])
+            im = _ar._frame(small.resize((600, 900), _Im.NEAREST), c)
+            im.thumbnail((640, 640))
+            im.save(Path(_d) / f"{name}.jpg")
+            return {**c, "preview_file": str(Path(_d) / f"{name}.jpg")}
+        _seen: set[str] = set()
+        _ar.mark(_pic("a", 1), _seen)
+        if [_ar.is_used(_pic("b", 2), _seen), _ar.is_used(_pic("c", 1), _seen)] != [False, True]:
+            bad.append("archive.is_used: framed upright photos are compared by their border, not by the photo")
     from ytauto import learn as _ln, queue_gate as _qg, thumb_v3 as _tv
     if _tv.first_style("2026-12-21") != "full" or (not _tv.WINNER.exists() and [_tv.first_style(d) for d in ("2026-12-23", "2026-12-24")] != ["simple", "full"]):
         bad.append("thumb_v3.first_style: the thumbnail test does not take turns")
