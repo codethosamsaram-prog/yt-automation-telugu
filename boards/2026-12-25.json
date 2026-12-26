@@ -808,10 +808,10 @@
      "motion": "pan_right",
      "label": "A TELUGU VOICE",
      "clip": {
-      "t0": "the probe hangs still in the dark, stars behind it.",
-      "t1": "a soft glint of light slides slowly across the gold disc.",
-      "t2": "the camera moves a little closer to the gold disc.",
-      "camera": "very slow push in",
+      "t0": "the probe hangs still, clearly lit by cold white light, stars behind it.",
+      "t1": "a warm glint of light slides slowly across the gold disc while the whole craft stays clearly lit.",
+      "t2": "the camera is a little closer, the gold disc shines bright and the white dish is still fully lit.",
+      "camera": "very slow push in, the same steady bright light from the first frame to the last",
       "physics": "vacuum: nothing drifts, the craft stays rigid",
       "sound": "deep quiet hum"
      },
@@ -1928,31 +1928,6 @@
      ],
      "motion": "zoom_out",
      "pick": 1
-    },
-    {
-     "still": {
-      "subject": "a yellow-orange moon with dark volcanic spots, a tall faint blue umbrella-shaped plume rising from its edge into black space",
-      "moment": "a volcano on another world",
-      "people": "no people visible",
-      "setting": "deep interstellar space, far from any planet, black sky with thousands of tiny sharp stars",
-      "weather": "no air, perfectly still vacuum",
-      "light": "one faint cold white light from a very distant sun, deep black shadows",
-      "camera": "wide shot, 50 mm lens",
-      "grade": "blacks and cold blue with small gold highlights, realistic space documentary look",
-      "details": "sulphur-yellow ground, black lava lakes, thin blue plume",
-      "avoid": "astronauts, modern rockets, sound waves, flames or smoke in vacuum, text, letters, numbers, logos, flags, cartoon look, famous faces, extra antennas, wings"
-     },
-     "motion": "pan_left",
-     "cue": "మేఘం",
-     "clip": {
-      "t0": "the yellow moon hangs still, a thin blue plume stands on its edge.",
-      "t1": "the plume glows a little brighter and its fine dust spreads gently outward.",
-      "t2": "dust falls slowly back in a wide soft arch.",
-      "camera": "locked camera, tiny push in",
-      "physics": "low gravity: dust moves slowly in smooth arcs",
-      "sound": "very low rumble"
-     },
-     "clip_from": "still"
     }
    ]
   },

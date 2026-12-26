@@ -272,9 +272,10 @@ def _front(w: int, h: int) -> tuple[int, int]:
     return round(w * fh / h), fh
 
 
-def _frame(im: Image.Image, c: dict) -> Image.Image | None:
+def _frame(im: Image.Image, c: dict, real: tuple[int, int] | None = None) -> Image.Image | None:
     """An exact photo that is upright, square or small, made wide: a close-up cut ("#12"), or the whole photo over a blurred,
-    darkened copy of itself. The Veiled Rebecca is only on Commons as upright photos (2026-12-24). None = too small."""
+    darkened copy of itself. The Veiled Rebecca is only on Commons as upright photos (2026-12-24). None = too small.
+    `real`: the photo's true size when `im` is only its small preview, so the preview is framed exactly like the photo."""
     im = im.convert("RGB")
     w, h = im.size
     if c.get("crop") is not None:
@@ -283,7 +284,8 @@ def _frame(im: Image.Image, c: dict) -> Image.Image | None:
             return None
         top = min(round(h * c["crop"] / 100), h - ch)
         return im.crop((0, top, w, top + ch))
-    if _fits(w, h):
+    size = real or (w, h)
+    if _fits(*size):
         return im
     if w / h > 2.4:
         return None
@@ -292,7 +294,7 @@ def _frame(im: Image.Image, c: dict) -> Image.Image | None:
     cw, ch = min(w, round(h * 16 / 9)), min(h, round(w * 9 / 16))
     back = im.crop(((w - cw) // 2, (h - ch) // 2, (w + cw) // 2, (h + ch) // 2)).resize((bw // 8, bh // 8), Image.LANCZOS)
     back = ImageEnhance.Brightness(back.filter(ImageFilter.GaussianBlur(7))).enhance(0.45).resize((bw, bh), Image.BICUBIC)
-    front = im.resize(_front(w, h), Image.LANCZOS)
+    front = im.resize(_front(*size), Image.LANCZOS)
     fh = front.height
     back.paste(front, ((bw - front.width) // 2, (bh - fh) // 2))
     return back
@@ -338,7 +340,7 @@ def _download_preview(c: dict, dst: Path) -> dict | None:
     except Exception:  # noqa: BLE001
         return None
     if c.get("exact"):
-        im = _frame(im, c)
+        im = _frame(im, c, (c["w"], c["h"]) if c.get("w") and c.get("h") else None)
         if im is None:
             return None
     if im.width / max(1, im.height) < 1.0:  # a portrait can't fill a landscape frame
