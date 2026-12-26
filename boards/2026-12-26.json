@@ -246,6 +246,7 @@
   {
    "claim": "Belief, not history: Dharmaraja (Yudhishthira) of the Pandavas installed the linga; devotees believe it is carved from neem wood (Vepadaru Sivalingam) and stays intact under water (jaladhivasam). No scientific test of the wood was found.",
    "beats": [
+    10,
     22,
     23,
     24,
@@ -790,28 +791,13 @@
    ]
   },
   {
-   "narration": "రెండూ ఒకే నది ఒడ్డున పుట్టాయి. కానీ వాటి గతి మాత్రం పూర్తిగా వేరు.",
-   "narration_roman": "Rendoo oke nadhi odduna puttaayi. Kaani vaati gathi maathram poorthigaa veru.",
+   "narration": "మునిగే గుడిలో లింగం రాయి కాదు, వేప చెక్క అని భక్తుల నమ్మకం. మరి కుళ్ళిపోలేదా?",
+   "narration_roman": "Munige gudilo lingam raayi kaadhu, vepa chekka ani bhakthula nammakam. Mari kullipoledhaa?",
    "chapter": 0,
    "search": "Sangameswara Temple Alampur",
    "visual_type": "ai_image",
-   "visual": "the rebuilt temple on dry land in sunlight, seen from far",
+   "visual": "the drowned temple's tower in grey water",
    "shots": [
-    {
-     "still": {
-      "subject": "the rebuilt temple on dry land in sunlight, seen from far",
-      "moment": "the dry twin",
-      "people": "no people visible",
-      "setting": "the rebuilt early-Chalukyan Sangamesvara temple on open high ground near Alampur, Telangana: curved stone tower, pillared porch, a lawn and a low wall, the Tungabhadra plain behind",
-      "weather": "hot dry summer air, a little haze",
-      "light": "low golden-hour sun, long shadows",
-      "camera": "wide telephoto shot, 85 mm lens",
-      "grade": "warm earth tones, gentle contrast, natural documentary look",
-      "details": "dry grass, a clear sky, a low wall",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
-     },
-     "motion": "zoom_in"
-    },
     {
      "still": {
       "subject": "the drowned temple's tower in grey water",
@@ -825,8 +811,7 @@
       "details": "ripples, a heron",
       "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
      },
-     "motion": "zoom_in",
-     "cue": "గతి"
+     "motion": "zoom_in"
     }
    ]
   },
