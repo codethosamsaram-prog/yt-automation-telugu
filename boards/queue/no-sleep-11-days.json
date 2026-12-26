@@ -767,8 +767,8 @@
    }
   },
   {
-   "narration": "వింత ఏంటంటే, పదకొండో రోజున కూడా, ఒక సైంటిస్ట్‌తో పిన్‌బాల్ ఆడి, ప్రతి గేమ్ గెలిచాడు!",
-   "narration_roman": "Vintha entante, padakondo rojuna kooda, oka scientist tho pinball aadi, prathi game gelichaadu!",
+   "narration": "వింత ఏంటంటే, ఆఖరి రోజుల్లో కూడా, ఒక సైంటిస్ట్‌తో పిన్‌బాల్ ఆడి, ప్రతి గేమ్ గెలిచాడు!",
+   "narration_roman": "Vintha entante, aakhari rojullo kooda, oka scientist tho pinball aadi, prathi game gelichaadu!",
    "chapter": 0,
    "search": "File:20080405-Vegas004-PinballHOF02.jpg",
    "visual_type": "ai_image",
@@ -1053,8 +1053,8 @@
    ]
   },
   {
-   "narration": "ఈసారి ఒక వార్త కంట పడింది. హవాయిలో ఒక రేడియో డీజే, రెండు వందల అరవై గంటలు నిద్రపోలేదు.",
-   "narration_roman": "Eesaari oka vaartha kanta padindhi. Hawaii lo oka radio DJ, rendu vandhala aravai gantalu nidhrapoledhu.",
+   "narration": "అప్పుడే ఒక వార్త కంట పడింది. హవాయిలో ఒక రేడియో డీజే, రెండు వందల అరవై గంటలు నిద్రపోలేదు.",
+   "narration_roman": "Appude oka vaartha kanta padindhi. Hawaii lo oka radio DJ, rendu vandhala aravai gantalu nidhrapoledhu.",
    "chapter": 1,
    "search": "File:OBnightimecliffs.jpg",
    "visual_type": "ai_image",
@@ -3561,26 +3561,21 @@
    "chapter": 5,
    "search": "File:OBnightimecliffs.jpg",
    "visual_type": "ai_image",
-   "visual": "a dark empty highway at night with long red tail-light streaks curving away",
-   "shots": [
-    {
-     "still": {
-      "subject": "a dark empty highway at night with long red tail-light streaks curving away",
-      "moment": "sleepy driving is dangerous",
-      "people": "no people visible",
-      "setting": "an empty highway at night",
-      "weather": "damp night",
-      "light": "tail lights only",
-      "camera": "wide shot, 24 mm lens",
-      "grade": "deep blue and red",
-      "details": "wet asphalt, light streaks",
-      "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
-     },
-     "motion": "zoom_out",
-     "label": "AS BAD AS DRUNK",
-     "label_te": "తాగినంత ప్రమాదం"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "How Sleep Affects Your Health",
+     "source": "National Heart, Lung, and Blood Institute (NIH): https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+     "headline": "AS BAD AS DRUNK",
+     "paragraphs": [
+      "Yet studies show that sleep deficiency harms your driving ability as much or more than being drunk."
+     ],
+     "highlight": [
+      "as much or more than being drunk"
+     ]
     }
-   ],
+   },
    "seed_beat": 107
   },
   {
@@ -3604,7 +3599,7 @@
       "details": "a dark room, blue night outside",
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 108
@@ -3623,7 +3618,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 109
@@ -3650,7 +3645,7 @@
       "details": "a glowing clock, a crumpled pillow",
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "clip": {
       "t0": "an elderly man lies awake in a dark bedroom, seen from behind, a small bedside clock glowing.",
       "t1": "the curtain at the window moves slightly, the clock glow stays steady.",
@@ -3686,7 +3681,7 @@
       "details": "a foam windscreen, headphones",
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 111
@@ -3738,7 +3733,7 @@
       "details": "grey light, a thrown blanket",
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 113
@@ -3764,7 +3759,7 @@
       "details": "dusty calendars, a lamp",
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 114
@@ -3791,7 +3786,7 @@
       "details": "worn metal, deep shadow",
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "label": "KARMA?",
      "label_te": "కర్మ ఫలమా?"
     }
@@ -3819,7 +3814,7 @@
       "details": "pencil lines, a lamp",
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 116
@@ -3845,7 +3840,7 @@
       "details": "a steel water pot, a cotton blanket, moonlight",
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 117
@@ -3908,7 +3903,7 @@
       "details": "a dark window, faint street lights behind",
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 119
@@ -3926,7 +3921,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 120
@@ -3952,7 +3947,7 @@
       "details": "light threads, blinking spots",
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 121
@@ -3978,7 +3973,7 @@
       "details": "clean sheets, warm light",
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 122
@@ -4004,7 +3999,7 @@
       "details": "slippers by the door, a night lamp",
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "7-9 HOURS",
      "label_te": "పెద్దవాళ్ళకి నిద్ర"
     }
@@ -4032,7 +4027,7 @@
       "details": "a stethoscope, a pen, a plant",
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 124
@@ -4058,7 +4053,7 @@
       "details": "a blur of silver, soft shadow",
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 125
@@ -4084,7 +4079,7 @@
       "details": "a cotton bedsheet, stars outside",
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "clip": {
       "t0": "a quiet Indian bedroom at night, a soft pillow, a window open to a starry sky.",
       "t1": "the ceiling fan turns slowly, the curtain moves gently in the breeze.",
@@ -4113,7 +4108,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 127

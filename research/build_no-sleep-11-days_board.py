@@ -1,11 +1,12 @@
 """Builds boards/queue/no-sleep-11-days.json: the channel's FIRST `whatif` script (CLAUDE.md WHAT IF RULES, owner 2026-12-26).
 
     python research/build_no-sleep-11-days_board.py [queue_order]
+    python3.13 -m ytauto.cta boards/queue/no-sleep-11-days.json --before 68   # after every rebuild: the mid-video request
 
 QUESTION: what if you did not sleep for 11 days? PULL: my own body (everyone knows one sleepless night) + a true person +
 an ending nobody expects. Told as a clock (night 1, day 3, day 4, day 11, the long sleep, decades later) around one real
 teenager, Randy Gardner (San Diego, 28 Dec 1963 - 8 Jan 1964), the best-documented case.
-Brief: research/briefs/no-sleep-11-days.md (leads only). Every page below was opened on 2026-12-26.
+Brief: research/briefs/no-sleep-11-days.md (leads only). YouTube 26 Dec: Guinness's own English video 1.16 million, a teen-story video 435,082; in Telugu only general health talks ('what happens if you don't sleep', up to 20 lakh) and two Randy Gardner videos under 200 views: so ours is the 11-day human story, not a list of effects. Every page below was opened on 2026-12-26.
 Left out (no strong or no second source, or sources disagree): the street-sign hallucination, the exact recovery minutes,
 the later record holders and their hours, the year Guinness stopped (said as "1996 or 1997"), the six-hours-now detail.
 His late insomnia is HIS OWN ACCOUNT (NPR, BBC, Guinness): told as his words, and the video says nobody proved the cause.
@@ -91,8 +92,8 @@ B("proof", "డాక్టర్లు అతని మెదడుని ద�
   scene=doc("Psychiatric and EEG Observations on a Case of Prolonged (264 Hours) Wakefulness", "NTIS, US Government: " + NTIS,
             "264 HOURS AWAKE", ["The study reports psychiatric and sleep EEG observations after 264 hours of sleep deprivation in a normal, "
                                 "17-year-old, white boy."], "after 264 hours of sleep deprivation"))
-B("pinball", "వింత ఏంటంటే, పదకొండో రోజున కూడా, ఒక సైంటిస్ట్‌తో పిన్‌బాల్ ఆడి, ప్రతి గేమ్ గెలిచాడు!",
-  "Vintha entante, padakondo rojuna kooda, oka scientist tho pinball aadi, prathi game gelichaadu!", 0, [
+B("pinball", "వింత ఏంటంటే, ఆఖరి రోజుల్లో కూడా, ఒక సైంటిస్ట్‌తో పిన్‌బాల్ ఆడి, ప్రతి గేమ్ గెలిచాడు!",
+  "Vintha entante, aakhari rojullo kooda, oka scientist tho pinball aadi, prathi game gelichaadu!", 0, [
     P("File:20080405-Vegas004-PinballHOF02.jpg")], reveal=True)
 B("you", "మనం ఒక్క రాత్రి సరిగ్గా పడుకోకపోతేనే, మర్నాడు తల పట్టుకుంటాం.",
   "Manam okka raathri sariggaa padukokapothene, marnaadu thala pattukuntaam.", 0, [
@@ -142,8 +143,8 @@ B("nerd", "తనని తానే సైన్స్ నర్డ్ అన�
   "Thanani thaane science nerd ani cheppukunevaadu. Okasaari pattudhala vasthe, javaabu dhorikedhaakaa vadhaladu.", 1, [
     S(BOY + ", bent over a desk full of notebooks and a microscope at night", "a boy who never lets go", "notebooks, a small microscope, "
       "a lamp", "medium shot from behind, 35 mm lens", **HOME)])
-B("dj", "ఈసారి ఒక వార్త కంట పడింది. హవాయిలో ఒక రేడియో డీజే, రెండు వందల అరవై గంటలు నిద్రపోలేదు.",
-  "Eesaari oka vaartha kanta padindhi. Hawaii lo oka radio DJ, rendu vandhala aravai gantalu nidhrapoledhu.", 1,
+B("dj", "అప్పుడే ఒక వార్త కంట పడింది. హవాయిలో ఒక రేడియో డీజే, రెండు వందల అరవై గంటలు నిద్రపోలేదు.",
+  "Appude oka vaartha kanta padindhi. Hawaii lo oka radio DJ, rendu vandhala aravai gantalu nidhrapoledhu.", 1,
   scene=geomap([(HNL, "HONOLULU: 260 HOURS", 0.6), (SD, "SAN DIEGO", 2.4)], [(HNL, SD, 3.0)]))
 B("beat", "రాండీ, బ్రూస్, జో. ముగ్గురు ఫ్రెండ్స్, ఆ రికార్డుని బద్దలు కొడదాం అనుకున్నారు.",
   "Randy, Bruce, Joe. Mugguru friends, aa recordni baddhalu kodadhaam anukunnaaru.", 1, [
@@ -547,10 +548,10 @@ B("sugar", "బ్లడ్ షుగర్ పెరుగుతుంది, �
     S("a glowing shield made of tiny white cells around a body outline, the shield thinning", "the body's defence weakens",
       "white cells, thin gaps", "medium shot, 50 mm lens")])
 B("crash", "నిద్రమత్తులో బండి నడపడం, తాగి నడిపినంత ప్రమాదం. ఇంకా ఎక్కువే కావచ్చు. అమెరికా ప్రభుత్వ హెల్త్ ఇన్‌స్టిట్యూట్ హెచ్చరిక ఇది.",
-  "Nidhramatthulo bandi nadapadam, thaagi nadipinantha pramaadham. Inkaa ekkuve kaavachu. America prabhuthva health institute hecharika idhi.", 5, [
-    S("a dark empty highway at night with long red tail-light streaks curving away", "sleepy driving is dangerous",
-      "wet asphalt, light streaks", "wide shot, 24 mm lens", setting="an empty highway at night", light="tail lights only",
-      grade="deep blue and red", weather="damp night", label="AS BAD AS DRUNK", te="తాగినంత ప్రమాదం")])
+  "Nidhramatthulo bandi nadapadam, thaagi nadipinantha pramaadham. Inkaa ekkuve kaavachu. America prabhuthva health institute hecharika idhi.", 5,
+  scene=doc("How Sleep Affects Your Health", "National Heart, Lung, and Blood Institute (NIH): " + HEALTH, "AS BAD AS DRUNK",
+            ["Yet studies show that sleep deficiency harms your driving ability as much or more than being drunk."],
+            "as much or more than being drunk"))
 B("randy?", "మరి రాండీ సంగతేంటి? అతనికి నిజంగా ఏమీ కాలేదా? ఇక్కడే అసలు ట్విస్ట్.",
   "Mari Randy sangathenti? Athaniki nijangaa emee kaaledhaa? Ikkade asalu twist.", 5, [
     S(BOY.replace("17-year-old", "grown").replace("in 1963 ", "") + ", a man's silhouette at a window at night", "what happened to Randy?",
