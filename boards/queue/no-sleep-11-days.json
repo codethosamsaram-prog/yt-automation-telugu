@@ -209,7 +209,7 @@
   {
    "claim": "Three friends (Randy, Bruce McAllister, Joe Marciano); a coin toss chose Randy; the two others took turns monitoring him and his reaction times.",
    "beats": [
-    16,
+    11, 16,
     17,
     18,
     19,
@@ -657,7 +657,7 @@
    "from": 16,
    "to": 23,
    "title": "కాయిన్ టాస్ ఓడిపోయాడు... 11 రోజులు నిద్ర లేదు! | Randy Gardner Telugu",
-   "comment": "ఆ కాయిన్ టాస్ మీరు ఓడిపోయి ఉంటే, ఎన్ని గంటలు తట్టుకునేవాళ్ళు అనుకుంటున్నారు?"
+   "comment": "సరిగ్గా నిద్ర లేని రోజు మీకు ముందు ఏం పోతుంది? మూడ్ ఆ, మెమరీ ఆ?"
   },
   {
    "from": 56,
@@ -718,8 +718,8 @@
    ]
   },
   {
-   "narration": "రెండు వందల అరవై నాలుగు గంటలు... ఒక్క నిమిషం కూడా నిద్ర లేదు.",
-   "narration_roman": "Rendu vandhala aravai naalugu gantalu... okka nimisham kooda nidhra ledhu.",
+   "narration": "రెండు వందల అరవై నాలుగు గంటలు... నిద్రపోకుండా మేల్కొనే ఉన్నాడు.",
+   "narration_roman": "Rendu vandhala aravai naalugu gantalu... nidhrapokunda melkone unnaadu.",
    "chapter": 0,
    "search": "File:OBnightimecliffs.jpg",
    "visual_type": "ai_image",
@@ -961,8 +961,8 @@
    ]
   },
   {
-   "narration": "ఆ చలికాలం వాళ్ళు దిగింది, సముద్రం ఒడ్డున ఉన్న శాన్ డియాగోలో.",
-   "narration_roman": "Aa chalikaalam vaallu dhigindhi, samudhram odduna unna San Diego lo.",
+   "narration": "ఆ చలికాలం శాన్ డియాగోలో, ఒక చిన్న కాయిన్ టాస్ అతన్ని ఇందులోకి దించింది.",
+   "narration_roman": "Aa chalikaalam San Diego lo, oka chinna coin toss athanni indhuloki dhinchindhi.",
    "chapter": 1,
    "search": "File:Cabrillo Monument 04.JPG",
    "visual_type": "ai_image",
