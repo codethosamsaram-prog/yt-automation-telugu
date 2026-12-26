@@ -146,10 +146,24 @@ def _captions(words: list[tuple[float, float, str]], group: int = 3) -> list[str
     return ev
 
 
-def _ass(title: str, path: Path, dur: float = 600.0, caps: list[str] | None = None, full: str = "") -> None:
+def _ask_at(props: dict, start: float, end: float) -> float:
+    """When the subscribe strip shows (3 s): just past the middle, moved to the nearest moment without a document, map or
+    list on screen, because it lay over a document's words (2026-12-26, Matsya's 4th Short)."""
+    from .motion_engine import _scene_starts
+    sc, fps, dur = props["scenes"], props["fps"], end - start
+    edges = [x / fps - start for x in _scene_starts(props)] + [dur]
+    busy = [(edges[n], edges[n + 1]) for n, s in enumerate(sc) if s.get("type") not in ("story", "photo", "chapter", None)]
+    best = dur * 0.55
+    free = [t for t in (best + k * 0.5 for k in range(-40, 41)) if dur * 0.35 <= t <= dur - 7
+            and not any(a < t + 3.2 and b > t - 0.2 for a, b in busy)]
+    return round(min(free, key=lambda t: abs(t - best)), 2) if free else best
+
+
+def _ass(title: str, path: Path, dur: float = 600.0, caps: list[str] | None = None, full: str = "",
+         mid: float | None = None) -> None:
     hook = title.split("|")[0].strip()
     hook = re.sub(r"[{}\\]", "", hook)
-    mid = dur * 0.55
+    mid = dur * 0.55 if mid is None else mid
     ask = (f"Dialogue: 2,{_t(mid)},{_t(mid + 3.0)},Mid,,0,0,0,,{{\\pos(540,1130)\\fad(200,200)}}{MID_TEXT}\n"
            if 20 <= dur < 600 else "")
     path.write_text(f"""[Script Info]
@@ -202,7 +216,7 @@ def cut(final: Path, r: dict, out: Path, work: Path, props: dict | None = None, 
     # captions run to the very last word: the end card sits above them (2026-12-25: they stopped 3 s early, so a muted
     # viewer never read the last line, which is each Short's payoff or open question)
     caps = _captions(words_in(props, r["start"], r["end"])) if props else []
-    _ass(r["title"], ass, dur, caps, full)
+    _ass(r["title"], ass, dur, caps, full, _ask_at(props, r["start"], r["end"]) if props else None)
     # Ramabhadra from assets/fonts, like the thumbnails: with the runner's Noto Sans Telugu every joined letter fell
     # apart in all Shorts until 2026-12-23
     esc = lambda x: str(x).replace("\\", "/").replace(":", "\\:")          # noqa: E731

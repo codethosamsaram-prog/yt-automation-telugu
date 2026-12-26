@@ -232,6 +232,11 @@ def main() -> int:
     from pipeline import archive as _ar
     if [_ar.wrong_place({"title": t, "provider": "artic"}, "Kailasa temple Ellora staircase") for t in ("Park at Versailles: Staircase", "Rock-Hewn Temple, Ellora")] != [True, False]:
         bad.append("a museum picture of another place can stand for an Indian one")
+    from ytauto import shorts as _sh
+    _sp = lambda kinds: {"fps": 30, "transitionFrames": 0, "scenes": [{"type": k, "durationInFrames": 300} for k in kinds]}  # noqa: E731
+    if _sh._ask_at(_sp(["story"] * 4), 0, 40) != 22.0 or not 6 < _sh._ask_at(_sp(["story", "story", "document", "story"]), 0, 40) < 17 \
+            or _sh._ask_at(_sp(["map"] * 4), 0, 40) != 22.0:
+        bad.append("shorts._ask_at: the subscribe strip can lie over a document or map")
     import random as _rd
     import tempfile as _tf
     from PIL import Image as _Im
