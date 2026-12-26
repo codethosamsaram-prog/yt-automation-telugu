@@ -4,6 +4,11 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-27 00:30
+- Owner: worldwide hits will not click in Telugu, learn from top Telugu channels. Done: 27,871 videos of 80 channels found by YouTube search. It can NOT predict hits on
+  unseen channels (0.09, needs 0.12), so scores are off. The averages still differ from the world: body and death 1.22x, real lives and animals 1.15x, mystery 1.10x; space and war 0.86x.
+- Changed: 13 checked topics of those kinds are first in the owner's list, space last; rules in CLAUDE.md; rhymes, films, comedy out of the next training.
+
 ## 2026-12-27 00:10
 - Owner: learn topic choice from tens of thousands of videos, in the cloud. First training: 30,348 videos, 75 channels (research/TOPIC_MODEL.md). Result is WEAK: agreement 0.12,
   its favourite fifth has 1.21x the hits. Best themes only 1.10-1.12x: ancient history, what if, mystery. So the topic kind alone does not make a hit; title, opening and picture do more.

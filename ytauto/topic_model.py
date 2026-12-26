@@ -28,7 +28,7 @@ CHANNELS, FOUND = 110, settings.DATA / "telugu_channels.json"
 ASK = ("తెలుగు మిస్టరీ", "తెలుగు ఫ్యాక్ట్స్", "facts in telugu", "mystery in telugu", "unsolved mystery telugu", "history in telugu", "చరిత్ర తెలుగు", "real story in telugu", "true crime story telugu",
        "survival story in telugu", "what if in telugu", "space facts telugu", "science in telugu", "spy story telugu", "secret operation telugu", "experiment in telugu", "temple mystery telugu",
        "ఆలయ రహస్యాలు", "mahabharatam stories telugu", "biography in telugu", "documentary in telugu", "case study telugu", "disaster story telugu", "animals facts telugu")
-NOT_OURS = re.compile(r"news|\btv\b|tv9|ntv|abn|sakshi|etv|movies|cinema|music|songs|comedy|serial|kids|rhymes|cartoon|recipes|kitchen|gaming|live|న్యూస్|వార్త", re.I)
+NOT_OURS = re.compile(r"infobells|duniya|scary town|nxt|saregama|warangal pilla|experiments|movie|lockdown|talkie|boss wallah|info reels|traveller|toronto|vip telugu|t-series|news|\btv\b|tv9|ntv|abn|sakshi|etv|movies|cinema|music|songs|comedy|serial|kids|rhymes|cartoon|recipes|kitchen|gaming|live|న్యూస్|వార్త", re.I)
 TELUGU = re.compile(r"[\u0c00-\u0c7f]|telugu", re.I)
 
 

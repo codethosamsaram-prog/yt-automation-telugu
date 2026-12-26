@@ -2,6 +2,136 @@
  "about": "Topics for the owner's daily mail (ytauto/picks.py). English and Telugu title, why people click, and what a YouTube search showed on `checked`. Leads only: nothing is proved.",
  "topics": [
   {
+   "id": "champawat-tigress",
+   "kind": "animal",
+   "title_en": "The tigress that is said to have killed 436 people",
+   "title_te": "436 మందిని చంపిన పులి... అలా ఎందుకు మారింది?!",
+   "why": "1907, the Himalayan foothills. When she was shot at last, her broken teeth told the real reason.",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "rod-through-head",
+   "kind": "body",
+   "title_en": "An iron rod went through his head, and he lived",
+   "title_te": "తలలోంచి ఇనుప కడ్డీ దూసుకెళ్ళినా... బతికాడు!",
+   "why": "1848. He could walk and talk, but friends said he was no longer the same man.",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "prince-from-pyre",
+   "kind": "person",
+   "title_en": "The prince who came back 12 years after his own cremation",
+   "title_te": "చితి నుంచి తిరిగొచ్చిన యువరాజు?!",
+   "why": "A holy man said he was the dead prince of Bhawal. The court case ran until 1946.",
+   "found": "No popular video found, in any language",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "village-of-twins",
+   "kind": "mystery",
+   "title_en": "The Indian village where twins are born everywhere",
+   "title_te": "ఈ ఊరంతా కవలలే... ఎందుకో ఎవరికీ తెలీదు!",
+   "why": "Kodinhi in Kerala has hundreds of pairs. Doctors came, tested, and are still not sure.",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "frozen-in-sleep",
+   "kind": "body",
+   "title_en": "You wake up at night and cannot move. Why?",
+   "title_te": "నిద్రలో గుండెల మీద ఎవరో కూర్చున్నట్టు అనిపించిందా?!",
+   "why": "Many people felt it and blamed a ghost. The brain does something strange here.",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "raised-by-wolves",
+   "kind": "person",
+   "title_en": "The real Mowgli: the boy found with wolves",
+   "title_te": "తోడేళ్ళ గుహలో దొరికిన పిల్లాడు... నిజమైన మోగ్లీ!",
+   "why": "Found in north India in the 1860s or 70s. What is proved, and what was only told?",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "birds-of-jatinga",
+   "kind": "animal",
+   "title_en": "The Indian village where birds fall from the sky at night",
+   "title_te": "రాత్రి పూట పక్షులు ఆకాశం నుంచి రాలిపోయే ఊరు!",
+   "why": "It happens in Assam on foggy nights after the monsoon. People feared spirits.",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "town-that-slept",
+   "kind": "mystery",
+   "title_en": "The town where people fell asleep for days",
+   "title_te": "రోజుల తరబడి నిద్రపోయే ఊరు... ఏం జరిగింది?!",
+   "why": "Kalachi in Kazakhstan. Even children fell asleep, and it took years to find a reason.",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "alive-on-earth-dead-on-paper",
+   "kind": "person",
+   "title_en": "The Indian farmer who was alive, but dead on paper for 18 years",
+   "title_te": "బతికే ఉన్నాడు... కానీ పేపర్ల మీద 18 ఏళ్ళు శవం!",
+   "why": "He fought to prove he was alive, and found many others like him.",
+   "found": "No popular video found, in any language",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "pain-in-missing-hand",
+   "kind": "body",
+   "title_en": "Can a hand that is gone still hurt?",
+   "title_te": "లేని చెయ్యికి నొప్పి పుడుతుందా?!",
+   "why": "A doctor born in Tamil Nadu eased it with a simple mirror.",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "temples-under-sand",
+   "kind": "mystery",
+   "title_en": "The temples that sank under sand, and a queen's curse",
+   "title_te": "ఇసుకలో మునిగిపోయిన గుళ్ళు... రాణి శాపమేనా?!",
+   "why": "Talakadu on the Kaveri. The dunes are real; what made them?",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "town-no-one-may-die",
+   "kind": "mystery",
+   "title_en": "The town where they say dying is not allowed",
+   "title_te": "చనిపోవడానికి పర్మిషన్ లేని ఊరు?!",
+   "why": "In the Arctic the ground keeps the dead frozen. What is true about the famous rule?",
+   "found": "Popular elsewhere, only small Telugu videos found",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
+   "id": "girl-past-life",
+   "kind": "mystery",
+   "title_en": "The girl who said she remembered her past life",
+   "title_te": "గత జన్మ గుర్తుందన్న పాప... గాంధీ కూడా విన్నారు!",
+   "why": "Delhi in the 1930s. A group went to check her story. What did they really find?",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-27",
+   "offered": []
+  },
+  {
    "id": "no-sleep-11-days",
    "title_en": "What if you didn't sleep for 11 days?",
    "title_te": "11 రోజులు నిద్రపోకపోతే ఏమవుతుంది?!",
@@ -9,7 +139,7 @@
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
    "offered": [],
-   "kind": "whatif"
+   "kind": "body"
   },
   {
    "id": "heart-stopped-ice",
@@ -89,17 +219,7 @@
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
    "offered": [],
-   "kind": "whatif"
-  },
-  {
-   "id": "day-48-hours",
-   "title_en": "What if one day lasted 48 hours?",
-   "title_te": "ఒక రోజుకి 48 గంటలు ఉంటే?!",
-   "why": "Your sleep breaks first, then the weather.",
-   "found": "No popular video found, in any language",
-   "checked": "2026-12-26",
-   "offered": [],
-   "kind": "whatif"
+   "kind": "body"
   },
   {
    "id": "human-hibernation",
@@ -109,7 +229,7 @@
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
    "offered": [],
-   "kind": "whatif"
+   "kind": "body"
   },
   {
    "id": "lightning-7-times",
@@ -169,7 +289,7 @@
    "found": "No popular video found, in any language",
    "checked": "2026-12-26",
    "offered": [],
-   "kind": "whatif"
+   "kind": "body"
   },
   {
    "id": "live-200-years",
@@ -179,17 +299,7 @@
    "found": "Others have made it: needs our own angle",
    "checked": "2026-12-26",
    "offered": [],
-   "kind": "whatif"
-  },
-  {
-   "id": "mars-no-return",
-   "title_en": "What if you were sent to live on Mars, with no way back?",
-   "title_te": "తిరిగి రాలేని మార్స్‌కి మిమ్మల్ని పంపిస్తే?!",
-   "why": "First day, first year, last message home.",
-   "found": "Others have made it: needs our own angle",
-   "checked": "2026-12-26",
-   "offered": [],
-   "kind": "whatif"
+   "kind": "body"
   },
   {
    "id": "last-minutes",
@@ -199,47 +309,7 @@
    "found": "Others have made it: needs our own angle",
    "checked": "2026-12-26",
    "offered": [],
-   "kind": "whatif"
-  },
-  {
-   "id": "moon-gone",
-   "title_en": "What if the Moon disappeared tonight?",
-   "title_te": "ఈ రాత్రే చంద్రుడు మాయమైతే?!",
-   "why": "Dark nights, weak tides, and a planet that slowly starts to wobble.",
-   "found": "Others have made it: needs our own angle",
-   "checked": "2026-12-26",
-   "offered": [],
-   "kind": "whatif"
-  },
-  {
-   "id": "earth-stops",
-   "title_en": "What if the Earth stopped turning?",
-   "title_te": "భూమి తిరగడం ఆగిపోతే?!",
-   "why": "The first five seconds are the worst.",
-   "found": "Others have made it: needs our own angle",
-   "checked": "2026-12-26",
-   "offered": [],
-   "kind": "whatif"
-  },
-  {
-   "id": "sun-out",
-   "title_en": "What if the Sun went out?",
-   "title_te": "సూర్యుడు ఆరిపోతే?!",
-   "why": "For eight minutes nobody would even know.",
-   "found": "Others have made it: needs our own angle",
-   "checked": "2026-12-26",
-   "offered": [],
-   "kind": "whatif"
-  },
-  {
-   "id": "asteroid-india",
-   "title_en": "What if a giant asteroid came towards India?",
-   "title_te": "ఇండియా వైపు పెద్ద ఉల్క దూసుకొస్తే?!",
-   "why": "A real spacecraft already pushed one away in 2022. Would there be time?",
-   "found": "Others have made it: needs our own angle",
-   "checked": "2026-12-26",
-   "offered": [],
-   "kind": "whatif"
+   "kind": "body"
   },
   {
    "id": "no-money",
@@ -267,16 +337,6 @@
    "title_te": "పురుగులన్నీ ఒక్కసారిగా చనిపోతే?!",
    "why": "It sounds nice for one week. Then the food runs out.",
    "found": "Others have made it: needs our own angle",
-   "checked": "2026-12-26",
-   "offered": [],
-   "kind": "whatif"
-  },
-  {
-   "id": "sun-never-sets",
-   "title_en": "What if night never came again?",
-   "title_te": "ఇక రాత్రే రాకపోతే?!",
-   "why": "No sleep, no stars. Some towns already live like this for weeks.",
-   "found": "No popular video found, in any language",
    "checked": "2026-12-26",
    "offered": [],
    "kind": "whatif"
@@ -430,6 +490,76 @@
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
    "offered": []
+  },
+  {
+   "id": "day-48-hours",
+   "title_en": "What if one day lasted 48 hours?",
+   "title_te": "ఒక రోజుకి 48 గంటలు ఉంటే?!",
+   "why": "Your sleep breaks first, then the weather.",
+   "found": "No popular video found, in any language",
+   "checked": "2026-12-26",
+   "offered": [],
+   "kind": "whatif"
+  },
+  {
+   "id": "mars-no-return",
+   "title_en": "What if you were sent to live on Mars, with no way back?",
+   "title_te": "తిరిగి రాలేని మార్స్‌కి మిమ్మల్ని పంపిస్తే?!",
+   "why": "First day, first year, last message home.",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": [],
+   "kind": "whatif"
+  },
+  {
+   "id": "moon-gone",
+   "title_en": "What if the Moon disappeared tonight?",
+   "title_te": "ఈ రాత్రే చంద్రుడు మాయమైతే?!",
+   "why": "Dark nights, weak tides, and a planet that slowly starts to wobble.",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": [],
+   "kind": "whatif"
+  },
+  {
+   "id": "earth-stops",
+   "title_en": "What if the Earth stopped turning?",
+   "title_te": "భూమి తిరగడం ఆగిపోతే?!",
+   "why": "The first five seconds are the worst.",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": [],
+   "kind": "whatif"
+  },
+  {
+   "id": "sun-out",
+   "title_en": "What if the Sun went out?",
+   "title_te": "సూర్యుడు ఆరిపోతే?!",
+   "why": "For eight minutes nobody would even know.",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": [],
+   "kind": "whatif"
+  },
+  {
+   "id": "asteroid-india",
+   "title_en": "What if a giant asteroid came towards India?",
+   "title_te": "ఇండియా వైపు పెద్ద ఉల్క దూసుకొస్తే?!",
+   "why": "A real spacecraft already pushed one away in 2022. Would there be time?",
+   "found": "Others have made it: needs our own angle",
+   "checked": "2026-12-26",
+   "offered": [],
+   "kind": "whatif"
+  },
+  {
+   "id": "sun-never-sets",
+   "title_en": "What if night never came again?",
+   "title_te": "ఇక రాత్రే రాకపోతే?!",
+   "why": "No sleep, no stars. Some towns already live like this for weeks.",
+   "found": "No popular video found, in any language",
+   "checked": "2026-12-26",
+   "offered": [],
+   "kind": "whatif"
   }
  ]
 }
