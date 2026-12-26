@@ -3,40 +3,40 @@
  "sources": {
   "google_trends": [
    {
+    "title": "gate 2027",
+    "traffic": "500+",
+    "context": [
+     "GATE 2027 CS, EC, ME, CE, EE Exam Dates and Shift Timings (OUT): Session-Wise Schedule",
+     "Free coaching as equal opportunity"
+    ]
+   },
+   {
+    "title": "hull vs liverpool",
+    "traffic": "5000+",
+    "context": [
+     "Team news: Confirmed Liverpool line-up v Hull City",
+     "Hull City vs Liverpool LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream"
+    ]
+   },
+   {
+    "title": "salman khan",
+    "traffic": "2000+",
+    "context": [
+     "Salman Khan’s Monster to Clash with Akshay Kumar’s Samuk After Maatrubhumi Fail Against Eetha",
+     "Salman Khan is ready to unleash his rage in SVC63; title glimpse to be revealed on his birthday"
+    ]
+   },
+   {
     "title": "prema rawat",
     "traffic": "2000+",
     "context": []
    },
    {
-    "title": "marizanne kapp",
-    "traffic": "2000+",
-    "context": [
-     "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-     "Smriti Mandhana, Shafali smash records as India sweep SA"
-    ]
-   },
-   {
     "title": "gagan chinnappa",
-    "traffic": "500+",
+    "traffic": "1000+",
     "context": [
      "Bigg Boss Kannada 13 Grand Finale: When and where to watch; Who are the top 5 finalists?",
      "Bigg Boss Kannada Season 13 Contestant Kiran Shastri Makes His YouTube Debut After the Show"
-    ]
-   },
-   {
-    "title": "விமர்சனம்",
-    "traffic": "500+",
-    "context": [
-     "கடந்த 10 ஆண்டுகளில் சிறந்த படம் இரண்டு வானம்... பாராட்டிய அபிஷன் ஜீவிந்!",
-     "‘இரண்டு வானம்’ படத்துக்கு கிடைத்த வரவேற்பு... உணர்ச்சிவசப்பட்டு அழுத விஷ்ணு விஷால்"
-    ]
-   },
-   {
-    "title": "svc63",
-    "traffic": "1000+",
-    "context": [
-     "Salman Khan’s Monster to Clash with Akshay Kumar’s Samuk After Maatrubhumi Fail Against Eetha",
-     "SVC63 Teaser: Vamshi Paidipally gives Salman Khan the much-needed break –"
     ]
    },
    {
@@ -59,8 +59,8 @@
     "title": "south africa vs india",
     "traffic": "200000+",
     "context": [
-     "South Africa lose duo to injury on eve of India T20I series",
-     "Renuka Singh Thakur & Amanjot Kaur gear up for SA T20Is at the BCCI CoE"
+     "Ghosh becomes second-youngest Indian woman to 100 T20Is in series-opener in Benoni",
+     "South Africa lose duo to injury on eve of India T20I series"
     ]
    },
    {
@@ -76,7 +76,7 @@
     "traffic": "200+",
     "context": [
      "उदयभान करवरिया: वो बीजेपी नेता जिसे विधायक की हत्या के केस में हुई उम्रक़ैद, अब 'आरक्षण मुक्त भारत' के बयान पर विवाद",
-     "'2047 तक भारत आरक्षण मुक्त...', BJP नेता उदयभान करवरिया के बयान पर राहुल-अखिलेश-मायावती हमलावर"
+     "यूपी में उप-चुनाव से पहले आरक्षण पर घमासान, बीजेपी की जन आशीर्वाद यात्रा पर सियासत तेज"
     ]
    }
   ],
@@ -107,7 +107,7 @@
     "context": []
    },
    {
-    "title": "YS Jagan | తిరుమల వైకుంఠ ద్వారా దర్శనాలలో ప్రభుత్వం వైఫల్యంపై వైఎస్‌ జగన్‌ మండిపాటు - Namasthe Telangana",
+    "title": "J&K Avalanche: జమ్మూ కశ్మీర్, లడఖ్‌లో మంచు బీభత్సం.. 24 గంటల్లో 9 మంది మృతి - NTV Telugu",
     "traffic": "",
     "context": []
    },
@@ -117,12 +117,12 @@
     "context": []
    },
    {
-    "title": "ప్రయాగ్‌రాజ్ నుంచి శ్రీశైలం వరకు.. సాధువుల సందడి - TV9 Telugu",
+    "title": "Coimbatore Techie Murder: కోయంబత్తూర్ స్వాతి హత్య.. 3 రోజుల తర్వాత తల లభ్యం.. - NTV Telugu",
     "traffic": "",
     "context": []
    },
    {
-    "title": "కోయంబత్తూరు హత్య కేసులో యువతి తల కోసం గాలింపు, గోవాలో అనుమానితుడి అరెస్టు.. అసలేం జరిగింది? - BBC",
+    "title": "ప్రయాగ్‌రాజ్ నుంచి శ్రీశైలం వరకు.. సాధువుల సందడి - TV9 Telugu",
     "traffic": "",
     "context": []
    },
@@ -137,12 +137,12 @@
     "context": []
    },
    {
-    "title": "Russia-Ukraine War: రష్యా-ఉక్రెయిన్ యుద్ధంలో మళ్లీ ఉద్రిక్తత.. క్రిస్మస్ కాల్పుల విరమణ ముగియగానే కీవ్‌లో పేలుళ్లు! - NTV Telugu",
+    "title": "ఆహార పంపిణీలో తొక్కిసలాట.. 20 మంది మృతి | - Eenadu",
     "traffic": "",
     "context": []
    },
    {
-    "title": "ఆహార పంపిణీలో తొక్కిసలాట.. 20 మంది మృతి | - Eenadu",
+    "title": "Russia-Ukraine War: రష్యా-ఉక్రెయిన్ యుద్ధంలో మళ్లీ ఉద్రిక్తత.. క్రిస్మస్ కాల్పుల విరమణ ముగియగానే కీవ్‌లో పేలుళ్లు! - NTV Telugu",
     "traffic": "",
     "context": []
    },
@@ -162,12 +162,12 @@
     "context": []
    },
    {
-    "title": "kala bhairava and kavya marriage: వేడుకగా కాలభైరవ-కావ్యల వివాహం.. ఫొటోలు చూశారా? - Eenadu",
+    "title": "‘కింగ్‌’ వివాదం.. ఆ సన్నివేశం తొలగింపు - Sakshi",
     "traffic": "",
     "context": []
    },
    {
-    "title": "‘కింగ్‌’ వివాదం.. ఆ సన్నివేశం తొలగింపు - Sakshi",
+    "title": "kala bhairava and kavya marriage: వేడుకగా కాలభైరవ-కావ్యల వివాహం.. ఫొటోలు చూశారా? - Eenadu",
     "traffic": "",
     "context": []
    },
@@ -186,127 +186,127 @@
    {
     "title": "Midnight l SAMBATA l Official Video ( Prod.by Basspaper ) | MAAZ |",
     "channel": "SAMBATA__ 00",
-    "views": 390760
+    "views": 401654
    },
    {
     "title": "Mela Official Teaser | Mammootty | Nithish Sahadev | Mammootty Kampany",
     "channel": "Mammootty Kampany",
-    "views": 2518734
+    "views": 2528905
    },
    {
     "title": "Drink all the Water to Win!🔥",
     "channel": "Tyro Gaming",
-    "views": 1500417
+    "views": 1524378
    },
    {
     "title": "New Year Special #VIDEO | #Raushan Rohi | 2027 में जलवा जारी रहतौ | #Srishti Bharti | Maghi Song",
     "channel": "Raushan Rohi Entertainment",
-    "views": 1776174
+    "views": 1786807
    },
    {
     "title": "Asareeri - Official Trailer | Fahadh Faasil |C. Premkumar|Govind Vasantha | Dr Ishari K Ganesh |VELS",
     "channel": "Lahari Music",
-    "views": 3064680
+    "views": 3072246
    },
    {
     "title": "Sheru Bhai Milne Pahucha Riya Ke Ghar😬 ll Part 2 Indian Theft Aura Simulator ",
     "channel": "MADHAV PLAYS ",
-    "views": 1384021
+    "views": 1385011
    },
    {
     "title": "#VIDEO | बियर के बोतल | #Khesari Lal Yadav & Appi Prathi | Bear Ke Botal | New Year Song 2027",
     "channel": "Khesari Music World",
-    "views": 878257
+    "views": 894394
    },
    {
     "title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
     "channel": "Netflix India",
-    "views": 3131899
+    "views": 3193770
    },
    {
     "title": "GTA 5 LIVE TRUCK GAMEPLAY  #gta5 #shortsfeed  #gaming",
     "channel": "SANGU IS LIVE",
-    "views": 2385969
+    "views": 2386012
    },
    {
     "title": "Hamein Tumse Hua Hai Pyar | Evergreen Romantic Hindi Song | 90s Bollywood Love Songs | Retro Jhankar",
     "channel": "RETRO JHANKAR",
-    "views": 895295
+    "views": 901855
    },
    {
     "title": "KING | Official Trailer | Releasing at PVR INOX on Dec 24!",
     "channel": "INOX Movies",
-    "views": 2293377
+    "views": 2297499
    },
    {
     "title": "I MADE MY OWN GAME FROM ChatGPT",
     "channel": "Ujjwal",
-    "views": 2297288
+    "views": 2375141
    },
    {
     "title": "O.M - FA FA FA Official Video Song | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai Abhyankkar",
     "channel": "Divo Music",
-    "views": 13488884
+    "views": 13557870
    },
    {
     "title": "KISHKINDHA TRAILER | VARANASI TRAILER | किश्किंधा कांड – वानर सेना का उदय | वाल्मीकि रामायण",
     "channel": "Creative Design Ideas",
-    "views": 1690487
+    "views": 1729860
    },
    {
     "title": "Chhota Sheru Becomes Spider-Man! 😱 | Sheru Bhai Life Simulator",
     "channel": "Cript Play",
-    "views": 2204541
+    "views": 2223958
    },
    {
     "title": "#Video - नया साल मनएबै जंगला मे | #Aashish Yadav का ब्लास्ट न्यू ईयर सांग | New Year Song 2027",
     "channel": "Aashish Yadav Entertainment",
-    "views": 377070
+    "views": 383178
    },
    {
     "title": "Mela | Teaser Reaction | Mammukka | Malayalam",
     "channel": "LifeofShazzam",
-    "views": 449483
+    "views": 451094
    },
    {
     "title": "chain together live with @ARCANE-GAMING14 #shortslive #chaintogethergame",
     "channel": "ARCANE GAMING ",
-    "views": 2079696
+    "views": 2079721
    },
    {
     "title": "nathuni bech ke rifle kharido | नथुनी बेच के राईफल खरीदवो | Nathiya Bech Ke rifle kharidne",
     "channel": "Kalpana Records",
-    "views": 514774
+    "views": 516973
    },
    {
     "title": "Premaku Namaskaram - Official Trailer | Shanmukh Jaswanth, Ulka Gupta | V Bhima Shankar",
     "channel": "Saregama Telugu",
-    "views": 728776
+    "views": 748103
    },
    {
     "title": "Chhota Sheru Bhai Died 💉😭l Indian Theft Auto",
     "channel": "BUNNY PLAYZ 🐰",
-    "views": 2307386
+    "views": 2310883
    },
    {
     "title": "Golmaal 5: Satya Hai (Song) | Ajay, Akshay, Arshad, Tusshar, Kunal, Shreyas, Sharman | Rohit Shetty",
     "channel": "T-Series",
-    "views": 17279381
+    "views": 17337579
    },
    {
     "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
     "channel": "Based Ali",
-    "views": 1088799
+    "views": 1093379
    },
    {
     "title": "Sapwa Bhai Ne Sheru Bhai Ke Bete Ko School Se Bhagaya Aur Diya Khula Challenge! 😱🔥",
     "channel": "SherX Plays",
-    "views": 542980
+    "views": 560093
    },
    {
     "title": "#Video | लसरलS राजा जी | Power Star #Pawan Singh | Lasral Raja Ji | New Bhojpuri Song 2026",
     "channel": "Araddhya Music Zone",
-    "views": 6270468
+    "views": 6300351
    }
   ],
   "wiki_te": [
