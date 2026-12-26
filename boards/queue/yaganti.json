@@ -64,7 +64,7 @@
  },
  "description": [
   "నంద్యాల జిల్లా యాగంటి ఉమామహేశ్వర స్వామి గుడిలోని నంది పెరుగుతోందని భక్తుల నమ్మకం. కలియుగం చివర్లో రాతి నంది కదులుతుందన్న కాలజ్ఞానం జోస్యం కూడా ఉంది. ఈ నమ్మకాలని నమ్మకాలుగానే చెప్పాం, రికార్డుల్లో ఏముందో చూపించాం.",
-  "రెండు వేల ఇరవై ఒకటిలో నంది మండపం దూలం విరిగింది, అక్రమ బ్లాస్టింగ్‌లే కారణమని ఏ ఎస్ ఐ అధికారులు అన్నారు. గుడి వయసు మీద భిన్నాభిప్రాయాలు, లోయలోని రాతి బొమ్మలు, పక్కనే జ్వాలాపురంలో డెబ్బై నాలుగు వేల ఏళ్ళ నాటి టోబా బూడిద కథ కూడా ఈ వీడియోలో.",
+  "రెండు వేల ఇరవై ఒకటిలో నంది మండపం దూలం విరిగింది, అక్రమ బ్లాస్టింగ్‌లే కారణమని ఏ ఎస్ ఐ అధికారులు అన్నారు, కాదని ఇంకో టీమ్ రాసింది. గుడి వయసు మీద భిన్నాభిప్రాయాలు, లోయలోని రాతి బొమ్మలు, పక్కనే జ్వాలాపురంలో డెబ్బై నాలుగు వేల ఏళ్ళ నాటి టోబా బూడిద కథ కూడా ఈ వీడియోలో.",
   "Does the Nandi of the Yaganti Uma Maheswara temple (Banaganapalle, Nandyal district, Andhra Pradesh) really grow? We tell the growth and the Kalagnanam prophecy as beliefs and check the records: the district's undated size, no published ASI growth measurement, the stone beam above the Nandi that broke in January 2021, the disputed age of the temple, the Yaganti valley rock art and the Toba super-eruption ash at Jwalapuram. Strongest sources: Rajya Sabha answers on centrally protected monuments (2007, 2008); Nandyal district, Govt. of AP; A Manual of the Kurnool District (1886); Boivin et al., Man in India 91 (2011); Petraglia et al., Science 317 (2007); The Hindu (27 Jan 2021)."
  ],
  "tags": [
@@ -410,8 +410,7 @@
     95,
     96,
     97,
-    98,
-    108
+    98
    ],
    "status": "fact",
    "sources": [
@@ -423,31 +422,22 @@
    "quote": "Mining and Geology Assistant Director Venugopal expressed concern at the illegal mining activity continuing though 12 of the leases for mosaic chips/ colour stones, were cancelled."
   },
   {
-   "claim": "The cause is disputed between departments: the mines and geology deputy director said no mining was going on in that area.",
+   "claim": "The cause is disputed: the mines and geology deputy director said no mining was going on in that area, and a three-member official team later concluded the damage was not due to mining blasts, naming the weathering of the sedimentary stone as a possible reason; a conservation activist questioned that team.",
    "beats": [
     99,
     100,
-    101
+    101,
+    102,
+    108
    ],
    "status": "disputed",
    "sources": [
     "https://www.newindianexpress.com/states/andhra-pradesh/2021/Jan/27/cracks-appear-on-stone-pillar-beam-of-yaganti-umamaheswara-swamy-templein-kurnool-district-2255557.html",
     "https://www.thehindu.com/news/national/andhra-pradesh/yaganti-temple-mandapam-beam-breaks/article33670664.ece",
+    "https://www.deccanchronicle.com/nation/in-other-news/290121/mining-blasts-did-not-damage-yaganti-temple-says-report.html",
     "https://archive.org/details/rsdebate.nic.in.35430"
    ],
    "quote": "However, deputy director of mines and geology department Rajasekhar said that there was no mining going in that area."
-  },
-  {
-   "claim": "The same report says the wall of the pushkarni in the central prakara had partly caved in.",
-   "beats": [
-    102
-   ],
-   "status": "fact",
-   "sources": [
-    "https://www.thehindu.com/news/national/andhra-pradesh/yaganti-temple-mandapam-beam-breaks/article33670664.ece",
-    "https://www.incredibleindia.gov.in/en/andhra-pradesh/kurnool/a-journey-through-kurnools-spiritual-sites"
-   ],
-   "quote": "The wall of the pushkarni in the central prakara of the temple has also partially caved in"
   },
   {
    "claim": "Maha Sivaratri at Yaganti in 2016 ran from March 6 to 10 with Dhwajarohanam, Kalyanotsavam, Nandikola Utsavam and Rathotsavam; the festival draws large crowds.",
@@ -3529,8 +3519,8 @@
    "seed_beat": 98
   },
   {
-   "narration": "అదే రిపోర్ట్‌లో ఇంకో లైన్. పుష్కరిణి గోడ కూడా కొంత కూలిపోయిందట.",
-   "narration_roman": "Adhe report lo inko line. Pushkarini godaa kuudaa kontha koolipoyindhata.",
+   "narration": "తర్వాత ముగ్గురి టీమ్ ఒకటి, ఇది బ్లాస్టింగ్ వల్ల కాదని రాసింది. ఆ రిపోర్ట్ మీదా డౌట్లు వచ్చాయి.",
+   "narration_roman": "Tharvaatha mugguri team okati, idhi blasting valla kaadhani raasindhi. Aa report meedhaa doubtlu vachhaayi.",
    "chapter": 4,
    "search": "Yaganti pushkarini",
    "visual_type": "ai_image",
@@ -3538,15 +3528,15 @@
    "shots": [
     {
      "still": {
-      "subject": "a section of the stone pond wall slumped inward, stones lying on the steps",
-      "moment": "the damaged pond wall",
+      "subject": "a thick old layered grey stone beam with one long crack across it, held up by two plain iron pipes",
+      "moment": "the cracked beam being looked at",
       "people": "no people visible",
-      "setting": "a square stepped stone pond in an Andhra temple under limestone cliffs: clear green water, a stone Nandi head spout pouring a thin stream of spring water into it",
-      "weather": "still air, calm water",
-      "light": "soft blue dawn light, mist in the valley",
-      "camera": "medium shot, 35 mm lens",
+      "setting": "a pillared Vijayanagara stone mandapam in an Andhra temple: one enormous dark stone Nandi bull lying down, its back almost touching the stone ceiling beams, granite pillars close on every side",
+      "weather": "still air inside, dust in the light",
+      "light": "soft daylight from the side",
+      "camera": "medium shot, 35 mm lens, looking up at the beam",
       "grade": "warm earth tones, gentle contrast, natural documentary look",
-      "details": "fallen blocks, green water, cracks in the steps",
+      "details": "layers in the stone, a hairline crack, iron support pipes",
       "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore, a real person's face"
      },
      "motion": "zoom_in"
@@ -3634,8 +3624,8 @@
    "seed_beat": 102
   },
   {
-   "narration": "ఐదు వందల ఏళ్ళు నిలబడిన దూలం. ఒక్క దెబ్బతో పగిలింది.",
-   "narration_roman": "Aidhu vandhala ellu nilabadina dhoolam. Okka dhebbatho pagilindhi.",
+   "narration": "ఐదు వందల ఏళ్ళు నిలబడిన దూలం. ఆ సోమవారం విరిగిపోయింది.",
+   "narration_roman": "Aidhu vandhala ellu nilabadina dhoolam. Aa somavaaram virigipoyindhi.",
    "chapter": 4,
    "search": "Yaganti Umamahesvara temple 47",
    "visual_type": "ai_image",
@@ -3697,8 +3687,8 @@
    "seed_beat": 104
   },
   {
-   "narration": "అది లోపల రాయిలో కాదు. బయట కొండల్లో పేలుతున్న మందుగుండులో ఉంది.",
-   "narration_roman": "Adhi lopala raayilo kaadhu. Bayata kondallo pelutunna mandhugundulo undhi.",
+   "narration": "కొందరు బ్లాస్టింగ్ అంటారు, కొందరు రాయి వయసు అంటారు. కానీ దూలం మాత్రం విరిగింది.",
+   "narration_roman": "Kondharu blasting antaaru, kondharu raayi vayasu antaaru. Kaani dhoolam maathram virigindhi.",
    "chapter": 4,
    "search": "Erramala hills Kurnool",
    "visual_type": "ai_image",
