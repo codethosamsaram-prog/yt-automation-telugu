@@ -22,7 +22,7 @@ from pathlib import Path
 
 FIELDS = [("space", "స్పేస్", "Space"), ("history", "హిస్టరీ", "History"), ("science", "సైన్స్", "Science"),
           ("temple", "మన గుడులు", "Mana gudulu"), ("mahabharata", "పురాణాలు", "Puraanaalu")]
-ALIAS = {"museum": "history", "richest": "history", "culture": "history", "moral": "mahabharata", "news": "science"}
+ALIAS = {"museum": "history", "richest": "history", "culture": "history", "moral": "mahabharata", "news": "science", "whatif": "science"}
 
 # (ask, comment + sources): short spoken lines in modern Telugu; the wording changes from video to video
 LINES = [

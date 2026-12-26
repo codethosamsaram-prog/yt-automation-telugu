@@ -19,6 +19,7 @@ PLAYLISTS = {
     "history": ("చరిత్ర రహస్యాలు | History Mysteries", "Wars, lost cities and mysteries of history, in Telugu."),
     "heroes": ("వీరుల కథలు | Real Heroes & Operations", "India's real forces, heroes and operations, in Telugu."),
     "space": ("అంతరిక్ష రహస్యాలు | Space Mysteries", "ISRO, the Moon and the mysteries of space, in Telugu."),
+    "whatif": ("ఇలా జరిగితే? | What If", "What would really happen if...? Answers from science and history, in Telugu."),
     "news": ("వార్త వెనుక అసలు కథ | Behind the News", "The real story behind a big news event, in Telugu."),
 }
 DEFAULT_COMMENT = ("ఈ కథలో మిమ్మల్ని ఎక్కువగా ఆశ్చర్యపరిచిన నిజం ఏది? 👇 కామెంట్‌లో చెప్పండి. "

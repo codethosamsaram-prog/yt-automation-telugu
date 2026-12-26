@@ -4,6 +4,11 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 22:10
+- Owner: no hot news; topics that attract people very much, for example "what if" (petrol runs out, nuclear war, born 2,000 years ago in the Telugu land).
+- Changed: new category `whatif` (CLAUDE.md with its rules, playlist name), 11 topics in research/TOPIC_IDEAS.md. The first script comes next, even with a full queue.
+- Will see: views in 48 hours, share watched at 30 seconds and new subscribers of the first one against Konark (220 views in 48 hours, 61 %, 2).
+
 ## 2026-12-26 21:56
 - Found: the ISRO Short went public at 21:00 and got its question + full-video line at 21:51. The promoter runs about every 55 minutes, so the first viewers
   of a Short, often most of them, never see that comment.

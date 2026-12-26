@@ -281,7 +281,18 @@ top-level `"category"`: one of the ids below. Phase A's 5 topic ideas must span 
 | `history` | Wars, rise-and-fall, lost civilisations, mysteries | Longewala 1971, Roopkund lake, Vijayanagara's fall, Indus cities | as before |
 | `heroes` | Real forces, heroes & big operations, told because of TODAY's news (owner 2026-12-19: "suggest this kind of topics", after ThinkDeep's Greyhounds video, 144K views day 1) | Operation Cocoon (the STF that ended Veerappan, 2004), Operation Meghdoot (Siachen 1984), Operation Cactus (Maldives 1988), NSG's Operation Black Tornado (26/11), AP's OCTOPUS force, Kargil's Tololing | a NEWS PEG in beats 0-3 (an anniversary, a verdict, a new unit, a retirement, a recent event) = why now; a named hero with age/village/family facts at the centre; NO AI face of a real person (a role in uniform; their real photo only as an archive inset); "encounters" the other side disputes are said to be disputed; no gore, no glorifying killing; living people: public facts only |
 | `space` | Space & ISRO stories (owner 2026-12-22 "why are you doing only temple videos", yes to space + news) | Chandrayaan-3, the Wow! signal, Aditya-L1, Gaganyaan | ISRO/NASA/journal sources; an Indian hook in beats 0-3; no AI likeness of real scientists or astronauts |
+| `whatif` | "What if ...?" (owner 2026-12-26: topics "that attract people very very much", instead of hot news) | petrol runs out, a nuclear war, being born 2,000 years ago in the Telugu land; list "WHAT IF" in `research/TOPIC_IDEAS.md` | see WHAT IF RULES below the table |
 | `news` | The deep story behind a recent news event | Matsya 6000's 503 m trial (Dec 2026) and the 6,000 m dive | a news clipping in beats 1-3; date every status line, facts age; no ongoing court cases, no politics |
+
+**WHAT IF RULES (owner 2026-12-26).** The next new script is a `whatif`, before the local list, and this FIRST one is written even when the
+queue is full, with the lowest free `queue_order`; after that about every third new script, only when there is room, never two in a row. The PROOF RULES stay: the question is imagined, the answer is not.
+- Every consequence comes from an opened source (a study, a history book, a government figure). Say once, early, that this is an imagined situation; say
+  "scientists estimate" for estimates; where studies disagree, say so. Never write it so that a viewer could think it is happening now.
+- Tell it as a clock the viewer lives through ("first hour, first night, day 10, year 1") with one Telugu family or town, not as a list of facts.
+- Beats 0-3 put the viewer inside it. The answer to the biggest question comes only near the end, and it is a surprise that is true.
+- War topics: no real country as the attacker, no politics, no gore, no instructions of any kind. Past times: real daily life from inscriptions, coins and
+  books, with caste, slavery and hardship told honestly.
+- Pictures: AI scenes are fine here (nothing was photographed), but real photos wherever the thing exists. No realistic fake news screens or fake warnings.
 
 **NEVER glorify the Nizams (owner 2026-12-21: "never ever glory nizam in my content, i hate them").** No video, chapter, hero shot, thumbnail or intro picture about a Nizam's wealth, jewels, palaces or greatness; no Nizam as a hero, a "richest man" or a wonder. Don't pick Nizam topics (boards/rejected/nizam.json was pulled for this). Owner, same day: "remove the nizam wherever it appears": NO Nizam at all, not even a neutral mention (say "Hyderabad State" or leave the ruler out; cite sources without the word).
 
