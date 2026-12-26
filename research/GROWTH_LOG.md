@@ -4,6 +4,13 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 11:19 (the video review could not see our real photos)
+- Found: the review of each render said Matsya 6000 had 0% real photos (its script: 53%). The loader gives every shot an empty "clip" field, which the count read as an AI clip, so only automatically added photos were counted. That is up to about 4 of the 70 points a video needs to publish.
+- Changed (ytauto/critic.py): count a shot as a clip only when it really has one. Limits unchanged (30-55% real photos, score 70), so a video above 55% (Voyager 62%) is still marked.
+- Will see: the real photo share in logs/critic/ matches the script on the next renders.
+- Rejected: title or tag edits (queued titles already hold the searched words); new end-of-video screen (changes what viewers see during the running tests); web search on channel growth (only general blog advice). Still open: the same test in the clip count (T6) overstates "planned"; left alone, as changing it changes when T6 passes.
+- For the manager: people search "puri jagan temple mystery telugu", "arunachalam temple mystery telugu" and "karna story in telugu" (data/promote.json), if one fits a later slot.
+
 ## 2026-12-26 09:20 (lines that only say "first let us go there" in the first 90 seconds)
 - Found: viewers leave between 0:20 and 1:30 (Konark 64% at 30 s, average 35%). 4 of the next videos (Barbarika, Sangameswaram, Gandikota, Yaganti) had a line there that only announced the next part, which the writing rules forbid.
 - Changed: those 4 lines are now a clue or a question (both narration lines; clips and prompts unchanged). ytauto/writer.py now warns on such lines.

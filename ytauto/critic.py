@@ -155,7 +155,9 @@ def measure(props: dict, board: dict, qa: dict) -> tuple[dict, list[dict]]:
 
     # T7 real photo share
     shots = [sh for b in board.get("beats", []) for sh in (b.get("shots") or [])]
-    real = sum(1 for sh in shots if sh.get("search") and not ("clip" in sh or sh.get("video")))
+    # the VALUE, not the key: writer.load gives every shot "clip": None, so '"clip" in sh' hid every photo the writer
+    # chose (matsya6000 2026-12-26: 63 of 118 shots, reported as 0%). Same rule as enhance.py.
+    real = sum(1 for sh in shots if sh.get("search") and not (sh.get("clip") or sh.get("video")))
     rs = real / len(shots) if shots else 0
     m["T7"] = {"pass": 0.30 <= rs <= 0.55,   # owner 2026-12-18 "more real photos" (was 15-35%)
                  "real_share": round(rs, 3)}
