@@ -1,0 +1,172 @@
+{
+ "board": "matsya6000",
+ "topic": "Matsya 6000: India's crewed dive to 6,000 metres, why Titan broke and the metal nodules below",
+ "at": "20261226-0549",
+ "run": "51899250082",
+ "commit": "f025a859dc442a04aa1f697a6658c7540161a30f",
+ "score": 73.0,
+ "metrics": {
+  "T1": {
+   "pass": true,
+   "failed": []
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 685
+  },
+  "T3": {
+   "pass": true,
+   "median_shot_s": 3.08,
+   "long_share": 0.066
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 11.7,
+   "first_chapter_s": 50.3
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 7,
+   "planned": 118
+  },
+  "T13": {
+   "pass": true,
+   "real_videos": 13,
+   "target": 10
+  },
+  "T7": {
+   "pass": false,
+   "real_share": 0.0
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 22,
+   "longest_gap_beats": 10
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.115,
+   "back_to_back": 1
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 7,
+   "longest_s": 153
+  },
+  "T11": {
+   "pass": false,
+   "polish": 6.0,
+   "bad_frames": 3
+  },
+  "T12": {
+   "pass": false,
+   "score": 6.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 23: Map highlight misplaced over Atlantic Ocean instead of Belgium/Europe.",
+   "evidence": {
+    "frame": 3,
+    "beat": 23
+   },
+   "next_step": "Update prompt to center map callout over Western Europe.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 78: Frame is underexposed with heavy dark vignetting.",
+   "evidence": {
+    "frame": 10,
+    "beat": 78
+   },
+   "next_step": "Increase lighting and exposure on nodule macro shot.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 117: Subject mismatch; jet ski footage irrevelant to deep sea topic.",
+   "evidence": {
+    "frame": 15,
+    "beat": 117
+   },
+   "next_step": "Replace stock clip with research vessel or subscribe CTA card.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "visual polish 6.0/10 (target 8+)",
+   "evidence": [
+    {
+     "frame": 0,
+     "ok": true,
+     "problem": "None",
+     "fix": "None"
+    },
+    {
+     "frame": 1,
+     "ok": true,
+     "problem": "None",
+     "fix": "None"
+    },
+    {
+     "frame": 2,
+     "ok": true,
+     "problem": "None",
+     "fix": "None"
+    }
+   ],
+   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
+   "where": "ytauto/prompts.py, motion/"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 6.0/10: Too much text overall combining English banner and Telugu block.; Red text box competes visually with the main subject at 160px.",
+   "evidence": [
+    "Too much text overall combining English banner and Telugu block.",
+    "Red text box competes visually with the main subject at 160px."
+   ],
+   "next_step": "Remove top English text; enlarge Telugu mystery hook to fill the right side clearly.",
+   "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T7",
+   "severity": "medium",
+   "gap": "real photos 0% of shots (target 30-55%)",
+   "evidence": {
+    "pass": false,
+    "real_share": 0.0
+   },
+   "next_step": "writer: pick more/fewer archive shots",
+   "where": "CLAUDE.md, research/build_*_board.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 11% of story beats, 1 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.115,
+    "back_to_back": 1
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "Update prompt to center map callout over Western Europe.",
+  "Increase lighting and exposure on nodule macro shot.",
+  "Replace stock clip with research vessel or subscribe CTA card."
+ ]
+}

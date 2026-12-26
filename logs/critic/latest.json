@@ -1,9 +1,9 @@
 {
  "board": "matsya6000",
  "topic": "Matsya 6000: India's crewed dive to 6,000 metres, why Titan broke and the metal nodules below",
- "at": "20261226-0119",
- "run": "51869598419",
- "commit": "ad8ed2b3b5cdbc7fd88ac0d586449727ace37546",
+ "at": "20261226-0549",
+ "run": "51899250082",
+ "commit": "f025a859dc442a04aa1f697a6658c7540161a30f",
  "score": 73.0,
  "metrics": {
   "T1": {
@@ -16,7 +16,7 @@
   },
   "T3": {
    "pass": true,
-   "median_shot_s": 3.1,
+   "median_shot_s": 3.08,
    "long_share": 0.066
   },
   "T4": {
@@ -36,7 +36,7 @@
   },
   "T13": {
    "pass": true,
-   "real_videos": 15,
+   "real_videos": 13,
    "target": 10
   },
   "T7": {
@@ -61,34 +61,45 @@
   "T11": {
    "pass": false,
    "polish": 6.0,
-   "bad_frames": 2
+   "bad_frames": 3
   },
   "T12": {
    "pass": false,
-   "score": 7.0
+   "score": 6.0
   }
  },
  "gaps": [
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 23: Highlighted box targets Atlantic coastline instead of Europe/Belgium.",
+   "gap": "beat 23: Map highlight misplaced over Atlantic Ocean instead of Belgium/Europe.",
    "evidence": {
     "frame": 3,
     "beat": 23
    },
-   "next_step": "Adjust map focus coordinates in motion graphic template to highlight Europe.",
+   "next_step": "Update prompt to center map callout over Western Europe.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 94: Sculpture shows archer deity rather than specific Matsya or Varaha form.",
+   "gap": "beat 78: Frame is underexposed with heavy dark vignetting.",
    "evidence": {
-    "frame": 12,
-    "beat": 94
+    "frame": 10,
+    "beat": 78
    },
-   "next_step": "Replace photo with authentic Varaha or Matsya avatar relief.",
+   "next_step": "Increase lighting and exposure on nodule macro shot.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 117: Subject mismatch; jet ski footage irrevelant to deep sea topic.",
+   "evidence": {
+    "frame": 15,
+    "beat": 117
+   },
+   "next_step": "Replace stock clip with research vessel or subscribe CTA card.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
@@ -99,20 +110,20 @@
     {
      "frame": 0,
      "ok": true,
-     "problem": "Minor AI look on submersible exterior.",
-     "fix": "Increase photorealism prompt weight for underwater hull texture."
+     "problem": "None",
+     "fix": "None"
     },
     {
      "frame": 1,
      "ok": true,
-     "problem": "None.",
-     "fix": "Keep as is."
+     "problem": "None",
+     "fix": "None"
     },
     {
      "frame": 2,
      "ok": true,
-     "problem": "None.",
-     "fix": "Keep as is."
+     "problem": "None",
+     "fix": "None"
     }
    ],
    "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
@@ -121,12 +132,12 @@
   {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 7.0/10: Text is slightly cluttered due to dual language headers; Telugu font weight could be bolder for 160px screens",
+   "gap": "thumbnail 6.0/10: Too much text overall combining English banner and Telugu block.; Red text box competes visually with the main subject at 160px.",
    "evidence": [
-    "Text is slightly cluttered due to dual language headers",
-    "Telugu font weight could be bolder for 160px screens"
+    "Too much text overall combining English banner and Telugu block.",
+    "Red text box competes visually with the main subject at 160px."
    ],
-   "next_step": "Remove the top English text and enlarge the Telugu text box for better mobile clarity.",
+   "next_step": "Remove top English text; enlarge Telugu mystery hook to fill the right side clearly.",
    "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
   },
   {
@@ -154,8 +165,8 @@
   }
  ],
  "next_steps": [
-  "Adjust map focus coordinates in motion graphic template to highlight Europe.",
-  "Replace photo with authentic Varaha or Matsya avatar relief.",
-  "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)"
+  "Update prompt to center map callout over Western Europe.",
+  "Increase lighting and exposure on nodule macro shot.",
+  "Replace stock clip with research vessel or subscribe CTA card."
  ]
 }
