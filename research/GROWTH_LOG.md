@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-27 01:25 (slow first lines in the 11-days-without-sleep Shorts)
+- Found: Shorts bring nearly all views and many swipe away at once (47% on 23 Dec). All 4 Shorts of the first what-if story (no-sleep-11-days) opened on a record not yet heard of, unknown names or "life went back to normal".
+- Changed (boards/queue/no-sleep-11-days.json, beats 16, 56, 79, 112, both narration lines): each now starts with a short sentence in which something happens or that says who and what. Same facts; clips and prompts unchanged.
+- Will see: share watched of these 4 Shorts against the other new Shorts. Small numbers, a hint only.
+- Rejected: more real photos for this video (23 of 117 shots; few free pictures exist of a 1964 pupil, for a later turn); new title or thumbnail text (test running); Gandikota and Yaganti openings (read, fine).
+
 ## 2026-12-27 00:32
 - ISRO Short 1,007 views, Titan 388, 2 lakh tonnes 1,351, Ravana 23. No unanswered comments.
 - Read the new script no-sleep-11-days. Fixed: "not one minute of sleep" (experts are not sure), a Short's comment that sounded like a challenge, and a flat line at about 1 minute,
