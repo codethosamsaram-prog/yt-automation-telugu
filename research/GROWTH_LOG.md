@@ -4,6 +4,13 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-27 03:25 (Yaganti repeated itself just where viewers leave)
+- Found: Konark keeps 74 % at 0:20 and 48 % at 1:08. Yaganti (third in line) said "water that never stops" three times between about 1:00 and 1:45, on top of a line about a small road.
+- Changed (boards/queue/yaganti.json, beats 13, 14, 15, 17, both narration lines): now a new question, the second old temple in the caves, a callback question about the water, and the 1886 book's word "permanent". Pictures, clips and sources unchanged.
+- Will see: share still watching at 1:00 and 1:45 on Yaganti against Konark. Four lines, so only a hint.
+- Rejected: changing the Shorts end card (visible change while the thumbnail test runs); rewriting the openings of Lepakshi, Ramappa and Ashwatthama (read, fine); more search words (titles already carry them).
+- Next: in Matsya 6000's retention curve look for a step down at 13-16 s, where the 2.5 s channel logo plays.
+
 ## 2026-12-27 01:25 (slow first lines in the 11-days-without-sleep Shorts)
 - Found: Shorts bring nearly all views and many swipe away at once (47% on 23 Dec). All 4 Shorts of the first what-if story (no-sleep-11-days) opened on a record not yet heard of, unknown names or "life went back to normal".
 - Changed (boards/queue/no-sleep-11-days.json, beats 16, 56, 79, 112, both narration lines): each now starts with a short sentence in which something happens or that says who and what. Same facts; clips and prompts unchanged.

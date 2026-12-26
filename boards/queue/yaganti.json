@@ -208,6 +208,7 @@
   {
    "claim": "The Uma-Mahesvaraswami temple and the old cave temple at Yaganti are centrally protected monuments (Rajya Sabha, 27 Feb 2007); the ASI's Science Branch did chemical preservation of the temple and its mandapas in 2004-07; ASI officials look after the structure.",
    "beats": [
+    14,
     25,
     26,
     27,
@@ -936,8 +937,8 @@
    ]
   },
   {
-   "narration": "ఆ నంది ఉన్న చోటు కూడా మామూలుది కాదు. కొండల మధ్య, ఒక చిన్న రోడ్డు చివర!",
-   "narration_roman": "Aa nandi unna chotu kuudaa maamuuludhi kaadhu. Kondala madhya, oka chinna road chivara!",
+   "narration": "నంది కథ ఒక్కటే అనుకుంటున్నారా? ఈ లోయలో అడుగు పెడితే, ఇంకో ప్రశ్న ఎదురవుతుంది.",
+   "narration_roman": "Nandi katha okkate anukuntunnaaraa? Ee loyalo adugu pedithe, inko prashna edhuravuthundhi.",
    "chapter": 1,
    "search": "Yaganti Umamahesvara temple 173",
    "visual_type": "ai_image",
@@ -969,8 +970,8 @@
    ]
   },
   {
-   "narration": "చుట్టూ గుహలు, జలపాతాలు. ఏడాది పొడవునా ఆగని నీళ్ళు... ఇక్కడే మొదలవుతాయి.",
-   "narration_roman": "Chuttoo guhalu, jalapaathaalu. Edaadhi podavunaa aagani neellu... ikkade modhalavuthaayi.",
+   "narration": "ఈ కొండల్లో గుహలున్నాయి. వాటిలో ఒకదాంట్లో, ఇంకో పాత ఆలయమే ఉంది!",
+   "narration_roman": "Ee kondallo guhalunnaayi. Vaatilo okadhaantlo, inko paatha aalayame undhi!",
    "chapter": 1,
    "search": "Andhra's Yaganti caves",
    "visual_type": "ai_image",
@@ -996,8 +997,8 @@
    ]
   },
   {
-   "narration": "గుడి ఆ కొండ కింద, ఒక చిన్న లోయలో ఇరుక్కుపోయినట్టు ఉంటుంది.",
-   "narration_roman": "Gudi aa konda kindha, oka chinna loyalo irukkupoyinattu untundhi.",
+   "narration": "ఆ కొండ కిందే గుడి. మరి మొదట్లో చెప్పిన ఆ నీళ్ళు... నిజంగా ఎప్పుడూ ఆగవా?",
+   "narration_roman": "Aa konda kindhe gudi. Mari modhatlo cheppina aa neellu... nijamgaa eppudoo aagavaa?",
    "chapter": 1,
    "search": "Uma-Maheswaraswami Temple Yaganti",
    "visual_type": "ai_image",
@@ -1055,8 +1056,8 @@
    ]
   },
   {
-   "narration": "ఎర్రమల కొండల కింద గుడి, అక్కడ ఎప్పుడూ ఆగని ఊట...",
-   "narration_roman": "Erramala kondala kindha gudi, akkada eppudoo aagani oota...",
+   "narration": "పద్దెనిమిది వందల ఎనభై ఆరు కర్నూలు మాన్యువల్‌లో, యాగంటి ఊట పర్మనెంట్ అని రాశారు.",
+   "narration_roman": "Paddhenimidhi vandhala enabhai aaru Kurnool manual lo, Yaganti oota permanent ani raasaaru.",
    "chapter": 1,
    "search": "Erramala hills Kurnool",
    "visual_type": "ai_image",
