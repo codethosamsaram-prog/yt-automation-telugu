@@ -4,6 +4,13 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 21:36
+- Found: Voyager 1's launch chapter had no photo of the launch itself, only AI rockets and clean-room photos.
+- Changed (boards/2026-12-25.json): beats 28 and 29 show two real photos of Voyager 1's own liftoff (5 September 1977), beat 22 the real four-planet
+  picture. All three fetched with the renderer's own code. Two AI pictures fewer to make. Scenes high above the Earth stay AI: no real photo exists.
+- Will see: look at beats 22, 28, 29 after the render of 27 Dec; share watched at 2:00-4:00.
+- Known: 98 of 154 shots are real photos, above the usual 40-50 %; accepted for a space video with real NASA pictures.
+
 ## 2026-12-26 21:31
 - Yaganti beats 16, 19-21, 26, 31, 32: source listing turned into a small story (the spring is in a 140-year-old book; has it dried up? no). Beat 32 repeated
   beat 30. Beat 21 credited the tourism ministry with more than its page says; fixed. Pictures and clips unchanged.

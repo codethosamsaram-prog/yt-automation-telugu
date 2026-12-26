@@ -1424,21 +1424,12 @@
    "visual": "four giant planets lined up along one gentle curve in black space, Jupiter nearest, then Saturn, Uranus and Neptune",
    "shots": [
     {
-     "still": {
-      "subject": "four giant planets lined up along one gentle curve in black space, Jupiter nearest, then Saturn, Uranus and Neptune",
-      "moment": "four planets fall into line",
-      "people": "no people visible",
-      "setting": "deep interstellar space, far from any planet, black sky with thousands of tiny sharp stars",
-      "weather": "no air, perfectly still vacuum",
-      "light": "one faint cold white light from a very distant sun, deep black shadows",
-      "camera": "wide shot, 35 mm lens",
-      "grade": "blacks and cold blue with small gold highlights, realistic space documentary look",
-      "details": "striped Jupiter, ringed Saturn, pale blue Uranus, deep blue Neptune",
-      "avoid": "astronauts, modern rockets, sound waves, flames or smoke in vacuum, text, letters, numbers, logos, flags, cartoon look, famous faces, extra antennas, wings"
-     },
-     "motion": "pan_left",
-     "label": "ONCE IN 175 YEARS",
-     "label_te": "నూట డెబ్బై అయిదేళ్లకి ఒకసారి"
+     "search": "PIA01483",
+     "pick": 1,
+     "sources": [
+      "nasa"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -1604,15 +1595,13 @@
      "pick": 1
     },
     {
-     "footage": "voyager 1",
-     "search": "File:Voyager 1 reencapsulated.jpg",
+     "search": "File:Titan 3E with Voyager 1.jpg#5",
+     "pick": 1,
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
-     "cue": "సెప్టెంబర్",
-     "footage_pick": 3,
-     "pick": 1
+     "motion": "zoom_in",
+     "cue": "సెప్టెంబర్"
     }
    ]
   },
@@ -1625,19 +1614,12 @@
    "visual": "a silver two-stage rocket high above the curve of the Earth, its engine flame going out too early",
    "shots": [
     {
-     "still": {
-      "subject": "a silver two-stage rocket high above the curve of the Earth, its engine flame going out too early",
-      "moment": "one engine stops too soon",
-      "people": "no people visible",
-      "setting": "the edge of space above the Atlantic Ocean, dark blue sky",
-      "weather": "thin high air",
-      "light": "hard morning sun",
-      "camera": "medium wide, 35 mm lens",
-      "grade": "faded 1970s film colours, warm grain",
-      "details": "thin blue air layer below, white frost on the metal",
-      "avoid": "astronauts, modern rockets, sound waves, flames or smoke in vacuum, text, letters, numbers, logos, flags, cartoon look, famous faces, extra antennas, wings"
-     },
-     "motion": "pan_left"
+     "search": "File:Voyager 1 Launch.jpg#10",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
