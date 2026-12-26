@@ -333,6 +333,12 @@ def main() -> int:
           {"id": "c", "public": False, "short": False, "seconds": 700, "age_h": 1}, {"id": "d", "public": True, "short": False, "seconds": 700, "age_h": 50}]
     if [v["id"] for v in podcast.missing(pv, set())] != ["d", "a"] or podcast.missing(pv, {"a", "d"}) or not podcast.COVER.exists():
         bad.append("podcast.missing picks the wrong videos or the cover is missing")
+    from ytauto import release_due as _rd   # a new Short gets its comment within minutes (2026-12-26)
+    _bk = {"a": {"status": "published", "publish_at": "2026-12-26T18:00:00+05:30", "shorts_at": ["2026-12-26T21:00:00+05:30"]}}
+    _t = 1798299000.0   # 26 Dec 2026, 21:00 IST
+    if [_rd.due(_bk, _t - 360, _t + x) for x in (60, 180, 7200)] != [False, True, False] or _rd.due(_bk, _t + 150, _t + 400) \
+            or _rd.due({"a": {**_bk["a"], "status": "failed"}}, _t - 360, _t + 180):
+        bad.append("release_due: the promoter would start too early, twice, or not at all after a new Short")
     from ytauto import promote   # the comment under a Short: one only, links only a public full video (2026-12-24)
     sv = [{"id": "S" * 11, "short": True, "public": True, "age_h": 500, "title": "x | y", "snippet": {"description": "https://youtu.be/" + "F" * 11}},
           {"id": "F" * 11, "short": False, "public": True, "title": "కథ | Story", "snippet": {}}]

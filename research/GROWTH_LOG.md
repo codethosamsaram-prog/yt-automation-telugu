@@ -4,6 +4,13 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 21:56
+- Found: the ISRO Short went public at 21:00 and got its question + full-video line at 21:51. The promoter runs about every 55 minutes, so the first viewers
+  of a Short, often most of them, never see that comment.
+- Changed (watchdog.yml, new ytauto/release_due.py): while the watchdog waits for its next hour it looks every 4 minutes whether something just went public,
+  and starts the promoter then (about 2-6 minutes after release). Self-check has a test for it; the shell step was simulated in three situations.
+- Will see: age of the channel's comment under the 13:00 Short of 27 Dec, then comments and full-video views per Short.
+
 ## 2026-12-26 21:40
 - Found: 4 side-by-side scenes (Lepakshi beats 16, 50, 74; Ramappa 104) named photos already used in the same video. A photo is never shown twice, so the
   renderer would have put an unplanned one there, also in the hanging pillar comparison.
