@@ -524,6 +524,12 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     real = sum(bool(sh["search"]) for sh in all_shots)
     if all_shots and not 0.3 <= real / len(all_shots) <= 0.6:
         board["warnings"].append(f"{real}/{len(all_shots)} shots are real photos; aim for 40-50% real, rest AI scenes")
+    for i, b in enumerate(board["beats"]):   # Matsya 6000: an AI globe marked the Atlantic on the line about Belgium
+        for sh in b["shots"]:
+            subject = str((sh.get("still") or {}).get("subject", ""))
+            if re.match(r"(an? |the )?([\w-]+ ){0,3}(map|globe)\b", subject, re.I):
+                board["warnings"].append(f"beat {i}: an AI picture of a map or globe marks wrong places: use a 'map' scene "
+                                         f"(true coordinates) or a real photo ({subject[:60]!r})")
     if not any(b["callout"] for b in board["beats"]):
         board["warnings"].append("no callout cards: add 'callout' to the key stat/hook beats")
     nums = lambda t: [float(n) for n in re.findall(r"\d+(?:\.\d+)?", t.replace(",", ""))]   # noqa: E731
