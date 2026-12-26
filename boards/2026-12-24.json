@@ -524,16 +524,16 @@
    "shots": [
     {
      "still": {
-      "subject": "the dark silhouette of one tall lone warrior standing still on a rocky rise, wild hair, a long wooden bow held upright at his side, a quiver on his back",
+      "subject": "the dark silhouette of one tall lone ancient Indian warrior standing still on a rocky rise, wild hair, a long pleated dhoti down to his ankles, a shawl moving in the wind, a long wooden bow held upright at his side",
       "moment": "the one warrior who could end the war, standing calm",
-      "people": "one man only, seen from behind as a dark silhouette, no face",
+      "people": "one man only, seen from behind as a dark silhouette, bare shoulders, ankle-length dhoti, no face",
       "setting": "a wide empty dusty plain in ancient north India under a huge golden sky",
       "weather": "dry wind, golden dust hanging in the air",
       "light": "golden-hour light, warm rim light, long shadows",
       "camera": "wide low shot, 50 mm lens, the silhouette in the centre, lots of sky",
       "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
       "details": "one bow, rocks at his feet, golden dust in the light",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
+      "avoid": "shorts, trousers, boots, modern clothes, modern buildings, cars, phones, plastic, Western armour, Chinese or Japanese style, English text, gore, blood"
      },
      "motion": "zoom_in",
      "label": "ONE MOMENT?",
@@ -1777,13 +1777,13 @@
    "shots": [
     {
      "still": {
-      "subject": "far away and small, the dark silhouette of a flying woman in a long flowing saree with a big man riding on her back",
+      "subject": "the dark silhouette of a woman in a long flowing saree flying through the sky, carrying a big man on her back, his arms around her shoulders, two heads clearly visible",
       "moment": "flying high above the clouds",
-      "people": "two people only, seen as one small dark silhouette from the side, no faces",
+      "people": "two people together, a woman and the big man on her back, one dark silhouette from the side, no faces",
       "setting": "nothing but a wide sea of golden clouds at sunset and clear sky",
       "weather": "clear weather, deep blue sky",
       "light": "golden-hour light, warm rim light, long shadows",
-      "camera": "very wide side shot, 50 mm lens, the silhouette in the centre, lots of empty sky",
+      "camera": "wide side shot, 50 mm lens, the two in the centre, lots of empty sky",
       "grade": "painterly epic realism, warm amber against deep blue, cinematic haze",
       "details": "the end of the saree streaming behind, soft golden cloud tops",
       "avoid": "buildings, domes, minarets, towers, any city, birds, planes, modern things, English text, gore, blood"
