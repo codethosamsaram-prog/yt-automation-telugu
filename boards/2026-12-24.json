@@ -300,6 +300,7 @@
   {
    "claim": "Skanda Purana: Barbarika guards the Brahmin Vijaya's rite, kills Palasi (lord of nine crores) in Patala, refuses the serpent maidens citing lifelong celibacy, and is given saffron-coloured homa ash that kills enemies; he refuses it until the gods insist.",
    "beats": [
+    24,
     63,
     64,
     65,
@@ -444,6 +445,7 @@
   {
    "claim": "Skanda Purana: Barbarika was the yaksha Suryavarcas, who boasted on Meru that he alone would remove the Earth's burden; Brahma cursed him to die at Krishna's hands at the start of the war, and Vishnu granted that people would worship his head; Krishna says he killed him so Brahma's word would not be false.",
    "beats": [
+    25,
     124,
     125,
     126,
@@ -501,6 +503,7 @@
    "claim": "The three arrows of the popular telling are not in the Skanda Purana version, where the weapon is the saffron ash and 'the arrows that the goddess granted me'.",
    "beats": [
     6,
+    24,
     148,
     149
    ],
@@ -1156,8 +1159,8 @@
    ]
   },
   {
-   "narration": "అందులో మాహేశ్వర ఖండంలో, కౌమారికా ఖండం అనే ఒక భాగం ఉంది.",
-   "narration_roman": "Andhulo Maaheshwara khandamlo, Kaumaarikaa khandam ane oka bhaagam undhi.",
+   "narration": "అందులో ఒక భాగంలో, బర్బరీకుడి కథ పుట్టుక నుంచి చివరిదాకా ఉంది.",
+   "narration_roman": "Andhulo oka bhaagamlo, Barbareekudi katha puttuka nunchi chivaridhaakaa undhi.",
    "chapter": 1,
    "search": "Krishna Mahabharata painting",
    "visual_type": "ai_image",
@@ -1181,8 +1184,8 @@
    ]
   },
   {
-   "narration": "అక్కడ యాభై తొమ్మిది నుంచి అరవై ఆరు వరకు అధ్యాయాల్లో ఈ కథ ఉంది.",
-   "narration_roman": "Akkada yaabhai thommidhi nunchi aravai aaru varaku adhyaayaallo, ee katha undhi.",
+   "narration": "అక్కడ మూడు బాణాలు లేవు. కుంకుమ రంగులో మెరిసే ఒక భస్మం ఉంది!",
+   "narration_roman": "Akkada moodu baanaalu levu. Kunkuma rangulo merise oka bhasmam undhi!",
    "chapter": 1,
    "search": "Krishna Mahabharata painting",
    "visual_type": "ai_image",
@@ -1208,8 +1211,8 @@
    "callout_sub": "స్కాంద పురాణం, కౌమారికా ఖండం"
   },
   {
-   "narration": "దీన్ని ఇంగ్లీష్‌లోకి అనువదించిన పండితుడు, జి వి తగారే.",
-   "narration_roman": "Dheenni English loki anuvadhinchina pandithudu, G V Tagare.",
+   "narration": "అతని చావు కూడా, యుద్ధం కంటే ఎంతో ముందే రాసిపెట్టి ఉంది. ఎందుకు?",
+   "narration_roman": "Athani chaavu kooda, yuddham kante entho mundhe raasipetti undhi. Endhuku?",
    "chapter": 1,
    "search": "Sanskrit manuscript library",
    "visual_type": "ai_image",
@@ -1226,8 +1229,8 @@
    ]
   },
   {
-   "narration": "ఘటోత్కచుడు, బర్బరీకుడి సాహసాలు, పక్కాగా కొత్తవే అని ఆ పుస్తకం ముందుమాటే రాసింది.",
-   "narration_roman": "Ghatothkachudu, Barbareekudi saahasaalu, pakkaagaa kotthave ani aa pusthakam mundhumaate raasindhi.",
+   "narration": "దీన్ని ఇంగ్లీష్‌లోకి మార్చిన పండితుడు తగారే. ఈ సాహసాలు కొత్తవే అని, ఆ పుస్తకం ముందుమాట చెబుతోంది.",
+   "narration_roman": "Dheenni English loki maarchina pandithudu Tagare. Ee saahasaalu kotthave ani, aa pusthakam mundhumaata chebuthondhi.",
    "chapter": 1,
    "search": "Krishna Mahabharata painting",
    "visual_type": "ai_image",
