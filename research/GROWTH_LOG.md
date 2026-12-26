@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-26 09:20 (lines that only say "first let us go there" in the first 90 seconds)
+- Found: viewers leave between 0:20 and 1:30 (Konark 64% at 30 s, average 35%). 4 of the next videos (Barbarika, Sangameswaram, Gandikota, Yaganti) had a line there that only announced the next part, which the writing rules forbid.
+- Changed: those 4 lines are now a clue or a question (both narration lines; clips and prompts unchanged). ytauto/writer.py now warns on such lines.
+- Will see: share still watching at 0:30 and 1:00 on these videos against Konark. One line per video, so only a hint.
+- Rejected: new titles or tags (already carry the searched words, thumbnail test running); "let's see together" lines in the three remakes (the humble line the owner asked for); Voyager's "imagine a torch" line (it draws the viewer in).
+
 ## 2026-12-26 07:30 (unclear stock clips stop videos and reach viewers)
 - Found: Matsya 6000 (render 53) failed its picture check: a stock clip of an empty hallway ran at 87-90 s on a line about whales' lungs. The stock check had passed it as "possibly part of a submerged structure". A failed video is a day without a video.
 - Changed (ytauto/footage.py): the stock check now refuses a picture nobody can make out, or a corridor or empty room on a line not about one, and is told what was searched. A refused clip gives way to another clip or the real photo.

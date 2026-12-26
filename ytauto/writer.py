@@ -480,6 +480,8 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     if len(leak := opening_leaks([b["narration"] for b in board["beats"]])) >= 2:
         board["warnings"].append(f"beats {leak}: directions, dates, dynasties or talk about sources in the first 90 s, where "
                                  "Konark lost half its viewers; keep the story moving there and tell those later")
+    if sign := opening_signposts([b["narration"] for b in board["beats"]]):
+        board["warnings"].append(f'beats {sign}: "first let us go / look" in the first 90 s; turn it into a clue or a question')
     thinned = thin_labels(board["beats"])   # critic T9 (render 2026-12-19: 44% labelled, 3 back-to-back)
     if thinned:
         board["warnings"].append(f"thinned {thinned} on-screen labels (target: 25-35% of story beats, never two beats in a row)")
@@ -651,6 +653,20 @@ def opening_leaks(lines: list[str]) -> list[int]:
     out, words = [], 0
     for i, x in enumerate(lines):
         if 26 <= words < 175 and _LEAK.search(x):
+            out.append(i)
+        words += len(x.split())
+    return out
+
+
+# "first let us go to / look at the place": the story stands still while a stranger is deciding (CLAUDE.md, 0:20-1:30)
+_SIGNPOST = re.compile(r"(?:^|[.!?…] )(?:సరే, )?(?:దానికంటే )?ముందు[ ,][^.!?]*(?:చూద్దాం|వెళ్దాం|చూడాలి|తెలుసుకుందాం)")
+
+
+def opening_signposts(lines: list[str]) -> list[int]:
+    """Beats between ~13 s and ~90 s that only announce what comes next."""
+    out, words = [], 0
+    for i, x in enumerate(lines):
+        if 26 <= words < 175 and _SIGNPOST.search(x):
             out.append(i)
         words += len(x.split())
     return out
