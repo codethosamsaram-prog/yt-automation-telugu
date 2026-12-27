@@ -770,7 +770,7 @@
       "camera": "wide shot, 28 mm lens, eye level",
       "grade": "realistic 1970s documentary look, faded Kodachrome colours, fine film grain",
       "details": "a big ring of vault keys, a fountain pen, a ledger",
-      "avoid": "air conditioner, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "air conditioner, a real person's face, smartphones, computers, modern cars, modern buildings, readable text, logos, cartoon look"
      },
      "motion": "zoom_in",
      "label": "CHIEF CASHIER",
@@ -832,7 +832,7 @@
       "camera": "medium close-up, 50 mm lens, slow push",
       "grade": "realistic 1970s documentary look, faded Kodachrome colours, fine film grain",
       "details": "string-tied bundles, a steel tag, a cash register book",
-      "avoid": "dollars, green banknotes, portraits on paper, Gandhi portrait, modern banknotes, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "dollars, green banknotes, portraits on paper, a real person's face, smartphones, computers, modern cars, modern buildings, readable text, logos, cartoon look"
      },
      "motion": "zoom_in",
      "label": "RS 60 LAKH",
@@ -1137,7 +1137,7 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "realistic 1970s documentary look, faded Kodachrome colours, fine film grain",
       "details": "a brick wall, a neem tree, a watchman's stool",
-      "avoid": "station wagon, hatchback, van, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "station wagon, hatchback, van, a real person's face, smartphones, computers, modern cars, modern buildings, readable text, logos, cartoon look"
      },
      "motion": "zoom_in"
     }
@@ -1725,7 +1725,7 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain",
       "details": "a police cap on the seat, a torch, a radio set",
-      "avoid": "SUV, closed car roof, modern jeep, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "SUV, closed car roof, modern jeep, a real person's face, smartphones, computers, modern cars, modern buildings, readable text, logos, cartoon look"
      },
      "motion": "zoom_in",
      "label": "WONDERFUL JOB"
@@ -3156,7 +3156,7 @@
       "camera": "top-down shot, 50 mm lens",
       "grade": "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain",
       "details": "a steel ruler, a rubber stamp, an inkpot",
-      "avoid": "dollars, green banknotes, portraits on paper, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "dollars, green banknotes, portraits on paper, a real person's face, smartphones, computers, modern cars, modern buildings, readable text, logos, cartoon look"
      },
      "motion": "zoom_in",
      "label": "VAULT REGISTER"
@@ -3238,7 +3238,7 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain",
       "details": "a brass weight, a steel latch, a dusty floor",
-      "avoid": "dollars, green banknotes, portraits on paper, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "dollars, green banknotes, portraits on paper, a real person's face, smartphones, computers, modern cars, modern buildings, readable text, logos, cartoon look"
      },
      "motion": "zoom_in",
      "label": "62 KG"
@@ -3548,7 +3548,7 @@
       "camera": "medium shot from behind, 35 mm lens",
       "grade": "realistic 1970s documentary look, faded Kodachrome colours, fine film grain",
       "details": "tall windows, a brass lamp, red tape bundles",
-      "avoid": "laptop, screens, monitors, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "laptop, screens, monitors, a real person's face, smartphones, computers, modern cars, modern buildings, readable text, logos, cartoon look"
      },
      "motion": "zoom_in",
      "label": "FINISH IT FAST",
@@ -3645,7 +3645,7 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain",
       "details": "steel racks, dust, a single hanging bulb",
-      "avoid": "dollars, green banknotes, portraits on paper, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "dollars, green banknotes, portraits on paper, a real person's face, smartphones, computers, modern cars, modern buildings, readable text, logos, cartoon look"
      },
      "motion": "zoom_in"
     }
