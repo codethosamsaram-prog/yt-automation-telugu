@@ -64,13 +64,6 @@
    "pct": 0,
    "ready": false
   },
-  "boards/2026-12-24.json": {
-   "board_id": "barbarika",
-   "done": 6,
-   "total": 6,
-   "pct": 100,
-   "ready": true
-  },
   "boards/2026-12-26.json": {
    "board_id": "sangameswaram",
    "done": 8,
