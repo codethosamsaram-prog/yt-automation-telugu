@@ -87,8 +87,8 @@ DRAMA = "harsh dramatic side light, high contrast"
 G_DOC = "realistic 1970s documentary look, faded Kodachrome colours, fine film grain"
 G_NOIR = "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain"
 
-AVOID = ("the face of a real person, a recognisable face, smartphones, computers, modern cars, LED screens, modern "
-         "buildings, plastic, English signboards, readable text, logos, watermark, cartoon look, gore, blood, guns")
+AVOID = ("a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, "
+         "readable text, logos, watermark, cartoon look, gore, blood, guns")
 
 CUR = dict(P=NOBODY, S=BANK, W=STILL, L=TUBE, G=G_DOC)
 
@@ -192,8 +192,8 @@ PH = {
 
 # ================================================================ 0 HOOK
 CUR.update(S=BANK, L=TUBE, G=G_NOIR, P=NOBODY)
-B("ring", "మే ఇరవై నాలుగు, నైంటీన్ సెవెంటీ వన్. ఢిల్లీలో ఒక బ్యాంకు ఫోన్ మోగింది.",
-  "May iravai naalugu, nineteen seventy one. Delhi lo oka bank phone mogindhi.", 0, [
+B("ring", "మే ఇరవై నాలుగు, నైంటీన్ సెవెంటీ వన్. మధ్యాహ్నం, న్యూ ఢిల్లీలో ఒక బ్యాంకు ఫోన్ మోగింది.",
+  "May iravai naalugu, nineteen seventy one. Madhyaahnam, New Delhi lo oka bank phone mogindhi.", 0, [
     S("a black 1960s rotary telephone on a wooden bank desk, its receiver resting on the cradle",
       "the phone starts ringing in an empty bank office at noon",
       "a steel cash ledger, a brass bell, a glass paperweight, dust floating in a window beam",
@@ -209,8 +209,13 @@ B("voice", "అవతల గొంతు చెప్పింది... ప్�
       "the first words of the secret call", "a wristwatch at noon, the coiled telephone cord, a ledger",
       "extreme close-up, 85 mm lens, shallow focus", P=CASHIER, label="TOP SECRET",
       te="అతి రహస్యం")])
-B("doc_ls", "కొన్ని గంటల్లో, అరవై లక్షల రూపాయలు ఆ బ్యాంకు నుంచి బయటికి వెళ్ళిపోయాయి.",
-  "Konni gantallo, aravai lakshala roopaayalu aa bank nunchi bayatiki vellipoyaayi.", 0,
+B("news", "ఆ రాత్రికే ఈ వార్త ఢిల్లీ మొత్తం పాకిపోయింది. మర్నాడు పార్లమెంట్ కూడా ఊగిపోయింది.",
+  "Aa raathrike ee vaartha Delhi motham paakipoyindhi. Marnaadu Parliament koodaa oogipoyindhi.", 0, [
+    S("a 1971 Delhi newspaper stall at night under a bulb, stacks of folded papers tied with string",
+      "the news spreads through the city", "a kerosene lamp, a bicycle leaning on the stall, coins",
+      "medium shot, 35 mm lens", Sx=STREET, W=NIGHT, L=NIGHTL, P=NOBODY)])
+B("doc_ls", "కొన్ని నిమిషాల్లోనే, అరవై లక్షల రూపాయలు ఆ బ్యాంకు వాల్ట్ నుంచి బయటికి వెళ్ళిపోయాయి.",
+  "Konni nimishaallone, aravai lakshala roopaayalu aa bank vault nunchi bayatiki vellipoyaayi.", 0,
   scene=DOC("Lok Sabha Debates, 26 May 1971: statement of the Minister of State for Finance",
             "Lok Sabha Debates, Series 5, Vol. 2 (1971), archive.org: " + LS71, "RS. 60 LAKHS TAKEN OUT",
             ["At about 12.30 P. M. on the 24th May, 1971 Shri V. P. Malhotra, Chief Cashier of the State Bank of "
@@ -229,6 +234,12 @@ B("humble", "నమ్మడం కష్టమే... రండి, పార్
       "an old record about to be opened", "a desk lamp, dust, the spine of a thick bound volume",
       "medium shot, 35 mm lens, slow push", Sx=ARCHIVE, L=LAMP, motion="zoom_in"),
     F("old books library", PH["parl"], "pan_right")])
+
+B("promise", "ఆ రోజు ఏం జరిగిందో, తర్వాత ఎవరెవరు ఏమయ్యారో, ఒక్కో అడుగూ చూద్దాం.",
+  "Aa roju em jarigindho, tharvaatha evarevaru emayyaaro, okko adugoo choodhdhaam.", 0, [
+    S("a dark steel trunk on a bank floor under a single hanging bulb, its lid slightly open",
+      "the box at the centre of the story", "bundles of notes glimpsed inside, dust, a long shadow",
+      "medium shot, 35 mm lens", Sx=VAULT, L=LAMP, G=G_NOIR)])
 
 # ================================================================ 1 THE CALL
 CUR.update(S=BANK, L=TUBE, G=G_DOC, P=CASHIER)
@@ -249,6 +260,16 @@ B("bangla", "అవసరం ఏంటంటే, బంగ్లాదేశ్ 
       "the money that the voice asks for", "string-tied bundles, a steel tag, a cash register book",
       "medium close-up, 50 mm lens, slow push", Sx=VAULT, L=LAMP, P=NOBODY, label="RS 60 LAKH",
       te="అరవై లక్షలు")])
+B("rush", "అంత పెద్ద పేరు, అంత అర్జెంట్. ప్రశ్నలు అడిగే టైమ్ కూడా ఇవ్వలేదు ఆ గొంతు.",
+  "Antha peddha peru, antha urgent. Prashnalu adige time koodaa ivvaledhu aa gonthu.", 1, [
+    S("a wall clock in a bank office with its second hand moving, a ceiling fan shadow passing across it",
+      "no time to think", "a calendar page of May 1971, peeling paint, a nail",
+      "close-up, 50 mm lens", P=NOBODY, label="URGENT", te="అర్జెంట్")])
+B("notes", "అదీ వంద రూపాయల నోట్లలో. ఒక పెద్ద పెట్టె నిండా, కట్టలు కట్టలుగా.",
+  "Adhee vandha roopaayala notello. Oka peddha pette nindaa, kattalu kattalugaa.", 1, [
+    S("rows of string-tied bundles of old Indian hundred-rupee notes packed tight inside a steel trunk",
+      "the trunk full of money", "steel latches, a padlock, a dim lamp",
+      "top-down shot, 35 mm lens", Sx=VAULT, L=LAMP, G=G_NOIR, P=NOBODY)])
 B("female", "తర్వాత లైన్‌లోకి ఒక ఆడ గొంతు వచ్చింది. అది ప్రధాని ఇందిరా గాంధీ గొంతులా అనిపించింది.",
   "Tharvaatha line loki oka aada gonthu vacchindhi. Adhi Pradhaani Indira Gandhi gonthulaa anipinchindhi.", 1, [
     S("the black telephone receiver pressed to an ear, seen from behind, the knuckles of the hand white",
@@ -265,6 +286,11 @@ B("voucher", "వోచర్, రసీదు, తర్వాత ప్రధ�
       "the receipt that will never be signed", "carbon paper, a steel pin, a green ink pad",
       "top-down shot, 50 mm lens", P=NOBODY),
     F("old typewriter", PH["parl"], "zoom_in")])
+B("think", "ఒక్క క్షణం ఆలోచించండి. మీరు ఆ కుర్చీలో ఉంటే, ఆ రోజు ఏం చేసేవాళ్ళు?",
+  "Okka kshanam aalochinchandi. Meeru aa kurchilo unte, aa roju em chesevaallu?", 1, [
+    S("an empty wooden bank chair behind a desk with the black telephone, the receiver back on its cradle",
+      "the seat of the man who must decide", "a ledger, a ring of keys, a fan shadow",
+      "medium shot, 35 mm lens", P=NOBODY, L=LAMP, G=G_NOIR)])
 B("doc_raw", "ఈ మాటలన్నీ మల్హోత్రా తర్వాత పోలీసులకి చెప్పినవి. ఒక పుస్తకం వాటిని ఇలా రాసింది.",
   "Ee maatalannee Malhotra tharvaatha poleesulaki cheppinavi. Oka pusthakam vaatini ilaa raasindhi.", 1,
   scene=DOC("Mission R&AW, R. K. Yadav: the Nagarwala case",
@@ -287,14 +313,19 @@ B("chest", "మధ్యాహ్నం పన్నెండున్నరక�
     S("hands closing the lid of a dark steel trunk packed with bundles of hundred-rupee notes",
       "the trunk is shut", "two steel latches, string-tied bundles, a brass padlock",
       "close-up, 50 mm lens", cue="అరవై", label="12:30 PM")], reveal=False)
+B("boxcar", "ఆ పెట్టెని బ్యాంకు కారులో పెట్టించారు. ఎవరికీ అసలు విషయం చెప్పలేదు.",
+  "Aa pettenu bank kaarulo pettinchaaru. Evarikee asalu vishayam cheppaledhu.", 1, [
+    S("a steel trunk resting in the open boot of a white 1960s Ambassador car in a bank's back yard",
+      "the box goes into the car", "a brick wall, a neem tree, a watchman's stool",
+      "medium shot, 35 mm lens", Sx=STREET, W=CLEAR, L=SUN, G=G_DOC, P=NOBODY)])
 B("payment", "తోటి ఆఫీసర్లు అడిగితే, ఏదో పెద్ద పేమెంట్ ఉంది, వోచర్ తర్వాత ఇస్తా అన్నారు.",
   "Thoti officerlu adigithe, edho peddha payment undhi, voucher tharvaatha isthaa annaaru.", 1, [
     S("two bank clerks at a wooden counter watching a colleague walk away down the hall",
       "colleagues are told it is a big payment", "brass grilles, ledgers, a ceiling fan",
       "medium shot from behind the counter, 35 mm lens", Sx=BANK, L=TUBE, G=G_DOC,
       P="two Indian bank clerks of 1971 in white shirts, seen from behind, no clear faces")])
-B("car", "బ్యాంక్ స్టాఫ్ కార్ తీసుకుని, డ్రైవర్ లేకుండా, ఆయనే స్టీరింగ్ పట్టారు.",
-  "Bank staff car theesukuni, driver lekundaa, aayane steering pattaaru.", 1, [
+B("car", "అర్జెంట్ ఆఫీస్ పని అని చెప్పి బ్యాంక్ స్టాఫ్ కార్ తీసుకున్నారు. డ్రైవర్ లేడు, ఆయనే నడిపారు.",
+  "Urgent office pani ani cheppi bank staff car theesukunnaaru. Driver ledu, aayane nadipaaru.", 1, [
     S("a white 1960s Ambassador car parked at the kerb outside a colonnaded Delhi building, its boot open",
       "the trunk is loaded into the bank's car", "a steel trunk inside the boot, a neem tree shadow",
       "wide shot, 35 mm lens, eye level", Sx=STREET, W=CLEAR, L=SUN, G=G_DOC, P=NOBODY,
@@ -324,6 +355,11 @@ B("taxi", "సర్దార్ పటేల్ మార్గ్ దగ్గ
       "the money box has just been moved into the taxi", "dust on the road, a cycle rickshaw far away",
       "wide shot, 35 mm lens", P=NOBODY, label="TAXI", te="టాక్సీ"),
     F("ambassador taxi", PH["parl"], "pan_right")])
+B("drive_off", "టాక్సీ కదిలింది. మల్హోత్రా మాత్రం, అది ఎటు వెళ్ళిందో చూస్తూ నిలబడ్డారు.",
+  "Taxi kadhilindhi. Malhotra maathram, adhi etu vellindho choosthoo nilabaddaaru.", 1, [
+    S("a man in a white shirt standing alone at the kerb of a wide Delhi road, seen from behind",
+      "watching the taxi leave", "a parked white Ambassador, neem shadows, heat haze",
+      "wide shot from behind, 35 mm lens", P=CASHIER)])
 B("gone", "తర్వాత ఆ టాక్సీ, ఆ మనిషి, ఆ అరవై లక్షలు... ముగ్గురూ కనిపించలేదు.",
   "Tharvaatha aa taxi, aa manishi, aa aravai lakshalu... mugguroo kanipinchaledhu.", 1, [
     S("an empty stretch of a wide Delhi road in the afternoon haze, only tyre marks in the dust",
@@ -341,8 +377,8 @@ B("pmhouse", "మల్హోత్రా రసీదు కోసం ప్ర
       "the cashier asks for his receipt", "a white gate, bougainvillea, a guard's shadow",
       "wide shot from behind the man, 35 mm lens", Sx="a quiet tree-lined Lutyens Delhi road with white "
       "bungalows behind low walls in 1971")])
-B("parlhouse", "అక్కడి నుంచి పార్లమెంట్ హౌస్‌కి. అక్కడ హక్సర్‌నే కలిశారు.",
-  "Akkadi nunchi Parliament House ki. Akkada Haksar ne kalisaaru.", 1, [
+B("parlhouse", "అక్కడి నుంచి నేరుగా పార్లమెంట్ హౌస్‌కి. అక్కడ ప్రిన్సిపల్ సెక్రటరీ హక్సర్‌నే కలిశారు.",
+  "Akkadi nunchi neruga Parliament House ki. Akkada principal secretary Haksar ne kalisaaru.", 1, [
     P(PH["parl"], "zoom_out"),
     S("a long corridor of pale sandstone pillars inside Parliament House, a lone man walking fast",
       "the cashier hurrying to find the secretary", "polished floor, shafts of sunlight between pillars",
@@ -357,6 +393,13 @@ B("nocall", "హక్సర్ చెప్పిన జవాబు ఒక్�
          "the hand stays still on the chair, the light stays steady to the end.",
          "locked camera, slow push in on the hand", "only the fingers and dust move",
          "a ceiling fan, distant footsteps"))], reveal=True)
+B("doc_nocall", "ఆ సీన్‌ని ఏడాది తర్వాత ఫైనాన్స్ మినిస్టర్ సభలో ఇలా చెప్పారు.",
+  "Aa scene ni edaadhi tharvaatha Finance Minister sabhalo ilaa cheppaaru.", 1,
+  scene=DOC("Lok Sabha Debates, 30 May 1972: the Finance Minister's reply",
+            "Lok Sabha Debates, 30 May 1972, archive.org: " + LS72, "NO PHONE WAS MADE",
+            ["Then he came to Parliament House and met the officials from the Prime Minister's office; the Prime "
+             "Minister was in Parliament.", "Then he was told that no phone was made from the Prime Minister's side."],
+            "no phone was made from the Prime Minister's side"))
 B("turn", "లెక్క తప్పింది. అరవై లక్షలు, ఒక్క ఫోన్ కాల్ మీద, ఒక అపరిచితుడి చేతికి వెళ్ళాయి.",
   "Lekka thappindhi. Aravai lakshalu, okka phone call meedha, oka aparichithudi chethiki vellaayi.", 1, [
     S("a dark empty steel trunk lying open on a road side, only a few string ties left inside",
@@ -384,6 +427,11 @@ B("doc_police", "లోక్‌సభలో మంత్రి చదివి�
              "Police Station to report that he had fallen a victim to a fraud of Rs. 60 lakhs and the box "
              "containing the money had been shifted into a taxi at Sardar Patel Marg."],
             "the box containing the money had been shifted into a taxi"))
+B("fir", "కానీ ఎఫ్ ఐ ఆర్ మాత్రం నాలుగున్నర వరకు రాయలేదు అని తర్వాత ఒక ఎంపీ సభలో అడిగారు.",
+  "Kaani FIR maathram naalugunnara varaku raayaledhu ani tharvaatha oka MP sabhalo adigaaru.", 2, [
+    S("a blank police complaint register page with a fountain pen lying across it, a wall clock showing half past four",
+      "the gap of two hours", "an inkpot, a rubber stamp, a ceiling fan shadow",
+      "close-up, 50 mm lens", label="4:30 PM")])
 B("hunt", "ఢిల్లీ పోలీసులు సిటీ మొత్తం జల్లెడ పట్టారు. టాక్సీలు, హోటళ్ళు, సత్రాలు.",
   "Delhi poleesulu city motham jalleda pattaaru. Taxilu, hotellu, sathraalu.", 2, [
     S("policemen on bicycles and on foot spreading out along a crowded old Delhi street at dusk",
@@ -391,14 +439,20 @@ B("hunt", "ఢిల్లీ పోలీసులు సిటీ మొత్
       "wide shot from behind, 28 mm lens", Sx="a crowded old Delhi bazaar street in 1971 near the old city "
       "walls, small shops, tongas and rickshaws", W=DUSK, L=NIGHTL, label="DELHI POLICE"),
     F("old delhi street", PH["parl"], "pan_left")])
-B("eight", "ఎనిమిది గంటలు... అంతే. రాత్రి పదిన్నరకి ఆ మనిషి దొరికాడు.",
-  "Enimidhi gantalu... anthe. Raathri padhinnaraki aa manishi dhorikaadu.", 2, [
+B("eight", "ఎనిమిది గంటలు... అంతే. అదే రోజు రాత్రి పదిన్నరకి, ఆ మనిషి పోలీసులకి దొరికాడు.",
+  "Enimidhi gantalu... anthe. Adhe roju raathri padhinnaraki, aa manishi poleesulaki dhorikaadu.", 2, [
     S("a dark corridor of a travellers' rest house at night, torch beams from policemen at a wooden door",
       "the police reach the stranger's room", "a bolted wooden door, a hanging lantern, slippers outside",
       "medium shot from behind the policemen, 35 mm lens", Sx=DHARAM, W=NIGHT, L=NIGHTL, G=G_NOIR,
       label="10:30 PM")], reveal=True)
-B("dharam", "అతను ఢిల్లీ గేట్ దగ్గర, ఒక పార్సీ ధర్మశాలలో దాక్కున్నాడు.",
-  "Athanu Delhi Gate dhaggara, oka Parsi dharmashaala lo dhaakkunnaadu.", 2, [
+B("praise", "ఆ రోజు ఢిల్లీ పోలీసులు అద్భుతమైన పని చేశారని, ప్రతిపక్ష ఎంపీ కూడా మెచ్చుకున్నారు.",
+  "Aa roju Delhi poleesulu adbhuthamaina pani chesaarani, prathipaksha MP koodaa mecchukunnaaru.", 2, [
+    S("a Delhi police jeep of 1971 parked at night outside an old city gate, its headlights on",
+      "the police at work through the night", "a police cap on the seat, a torch, a radio set",
+      "wide shot, 28 mm lens", Sx="a road beside the old walls of Delhi in 1971", W=NIGHT, L=NIGHTL, G=G_NOIR,
+      P=NOBODY, label="WONDERFUL JOB")])
+B("dharam", "అతను పాత ఢిల్లీలో, ఢిల్లీ గేట్ దగ్గర ఉన్న ఒక పార్సీ ధర్మశాలలో ఉన్నాడు.",
+  "Athanu paatha Delhi lo, Delhi Gate dhaggara unna oka Parsi dharmashaala lo unnaadu.", 2, [
     S("the arched red stone Delhi Gate of the old city at night with a few lamps",
       "near the hiding place", "old stone arch, a horse cart, sodium street light",
       "wide shot, 28 mm lens", Sx="the old red sandstone Delhi Gate in the walls of Old Delhi in 1971, a road "
@@ -416,38 +470,54 @@ B("recovered", "అయిదు వేల ఏడు వందలు తప్ప
     S("bundles of hundred-rupee notes laid out in rows on a police station table, a policeman counting",
       "the money is counted back", "a register, a steel trunk with open lid, a table lamp",
       "top-down shot, 35 mm lens", L=LAMP, label="RS 5,700 MISSING", te="తగ్గిన డబ్బు")])
-B("who", "మరి ఎవరితను? పేరు రుస్తుం సొహ్రాబ్ నాగర్‌వాలా. వయసు యాభై.",
-  "Mari evarithanu? Peru Rustom Sohrab Nagarwala. Vayasu yaabhai.", 2, [
+B("friend", "తర్వాత అతను చెప్పిన ఒక ఫ్రెండ్ దగ్గర, ఇంకో రెండు వేల ఆరు వందలు దొరికాయి.",
+  "Tharvaatha athanu cheppina oka friend dhaggara, inko rendu vela aaru vandhalu dhorikaayi.", 2, [
+    S("a small cloth bag of folded hundred-rupee notes on a wooden table in a plain Delhi house",
+      "the last bundle found", "a steel almirah, a calendar, a policeman's cap on the table",
+      "close-up, 50 mm lens", Sx="a plain 1971 Delhi home", L=LAMP, P=NOBODY)])
+B("suspend", "అదే సమయంలో, బ్యాంక్ మల్హోత్రాని సస్పెండ్ చేసింది. దర్యాప్తు కొనసాగింది.",
+  "Adhe samayamlo, bank Malhotrani suspend chesindhi. Dharyaapthu konasaagindhi.", 2, [
+    S("a bank officer's desk being cleared: a nameplate face down, keys handed over on a tray",
+      "the cashier is suspended", "a ledger closed, a ring of keys on a steel tray",
+      "close-up, 50 mm lens", Sx=BANK, L=TUBE, P=CASHIER, label="SUSPENDED", te="సస్పెన్షన్")])
+B("who", "మరి ఎవరితను? పేరు రుస్తుం సొహ్రాబ్ నాగర్‌వాలా. వయసు యాభై ఏళ్ళు అని సభలో చెప్పారు.",
+  "Mari evarithanu? Peru Rustom Sohrab Nagarwala. Vayasu yaabhai ellu ani sabhalo cheppaaru.", 2, [
     S("a tall man's silhouette standing in a doorway at night, a walking stick in one hand",
       "the man behind the voice", "a bare bulb behind him, a long shadow on the floor",
       "medium wide shot, 35 mm lens, back light", Sx=DHARAM, L=DRAMA, G=G_NOIR, P=STRANGER,
       label="R. S. NAGARWALA")])
-B("captain", "ఒకప్పుడు ఆర్మీలో కెప్టెన్. జపాన్‌లో ఇంగ్లీష్ కూడా నేర్పించాడని పార్లమెంట్‌లో ఒక ఎంపీ అన్నారు.",
-  "Okappudu Army lo Captain. Japan lo English koodaa nerpinchaadani Parliament lo oka MP annaaru.", 2, [
+B("captain", "ఒకప్పుడు ఆర్మీలో కెప్టెన్. జపాన్‌లో ఇంగ్లీష్ కూడా నేర్పించాడని అంటారు. ఇదంతా ఒక ఎంపీ సభలో చెప్పిందే.",
+  "Okappudu Army lo Captain. Japan lo English koodaa nerpinchaadani antaaru. Idhanthaa oka MP sabhalo cheppindhe.", 2, [
     S("an old army officer's peaked cap and a pair of captain's shoulder pips on a wooden shelf",
       "a past life in uniform", "a leather swagger stick, a faded photo frame turned to the wall",
       "close-up, 50 mm lens", Sx="a small bare room of 1971", L=LAMP, P=NOBODY, label="EX-ARMY CAPTAIN",
       te="మాజీ కెప్టెన్")])
-B("check1", "ఒక్క రోజులో జరిగింది చూడండి.",
-  "Okka rojulo jarigindhi choodandi.", 2,
+B("mother", "అమ్మా, నేనేం చేస్తానో అడగొద్దు అని తన తల్లితో ఎప్పుడూ అనేవాడని చెబుతారు.",
+  "Ammaa, nenem chesthaano adagoddhu ani thana thallitho eppudoo anevaadani chebuthaaru.", 2, [
+    S("an old Bombay apartment window at dusk with a lace curtain, an empty rocking chair beside it",
+      "a mother who never knew what her son did", "a framed picture turned away, a Parsi oil lamp",
+      "medium shot, 35 mm lens", Sx="an old Parsi family flat in 1971 Bombay with wooden furniture", W=DUSK,
+      L=LAMP, G=G_NOIR, P=NOBODY)])
+B("check1", "ఒక్క రోజులో ఏం జరిగిందో, టైమ్ ప్రకారం ఒకసారి చూడండి.",
+  "Okka rojulo em jarigindho, time prakaaram okasaari choodandi.", 2,
   scene=CHECK("24 MAY 1971", [("12:30 Rs 60 lakh leaves the vault", True, 0.4),
                               ("2:30 Police are told", True, 1.2), ("10:30 Arrest", True, 2.0)]))
 
 # ================================================================ 3 THREE DAYS
 CUR.update(S=COURT, W=STILL, L=TUBE, G=G_DOC, P=NOBODY)
-B("confess", "మర్నాడు మెజిస్ట్రేట్ ముందు, తను నేరం ఒప్పుకుంటానన్నాడు.",
-  "Marnaadu magistrate mundhu, thanu neram oppukuntaanannaadu.", 3, [
+B("confess", "మే ఇరవై ఐదున మెజిస్ట్రేట్ ముందుకు తెచ్చారు. తను నేరం ఒప్పుకుంటానన్నాడు.",
+  "May iravai ayidhuna magistrate mundhuku thecchaaru. Thanu neram oppukuntaanannaadu.", 3, [
     S("a raised wooden magistrate's bench in an old court room, a closed file tied with red tape on it",
       "the accused offers to confess", "a ceiling fan, a brass bell, an inkpot",
       "wide shot, 28 mm lens, low angle", label="CONFESSION", te="నేరం ఒప్పుకోలు"),
     F("courtroom", PH["parl"], "zoom_in")])
-B("mimic", "ప్రధాని గొంతుని తనే మిమిక్ చేశానని ఒప్పుకున్నాడు.",
-  "Pradhaani gonthuni thane mimic chesaanani oppukunnaadu.", 3, [
+B("mimic", "ఆ ఫోన్‌లో ప్రధాని గొంతుని, తనే మిమిక్ చేశానని ఒప్పుకున్నాడు.",
+  "Aa phone lo Pradhaani gonthuni, thane mimic chesaanani oppukunnaadu.", 3, [
     S("a man's hand holding an old black telephone receiver close to his mouth in a dim room, seen from behind",
       "the confession: he says he imitated the voice", "the coiled cord, a cigarette tin, a dim lamp",
       "extreme close-up from behind, 85 mm lens", Sx=DHARAM, L=LAMP, G=G_NOIR, P=STRANGER)], reveal=True)
-B("doc_mimic", "ఆ మాట కూడా లోక్‌సభ రికార్డులో ఉంది.",
-  "Aa maata koodaa Lok Sabha recordlo undhi.", 3,
+B("doc_mimic", "అతను ఒప్పుకున్న ఆ మాట కూడా, లోక్‌సభ రికార్డులో అలాగే ఉంది.",
+  "Athanu oppukunna aa maata koodaa, Lok Sabha recordlo alaage undhi.", 3,
   scene=DOC("Lok Sabha Debates, 1971: Re: misappropriation of money from the State Bank of India, New Delhi",
             "Lok Sabha Debates, Series 5, Vol. 2 (1971), archive.org: " + LS71, "THE CONFESSION",
             ["The accused has made a confession that he has imitated the voice of the Prime Minister."],
@@ -457,6 +527,11 @@ B("convicted", "మే ఇరవై ఏడు. సంఘటన జరిగి�
     S("a wooden gavel and an open judgment file on a court bench, a pen resting across the page",
       "the verdict three days later", "red tape, a stamp, a court seal shape without text",
       "close-up, 50 mm lens", L=DRAMA, label="27 MAY 1971")])
+B("guilty", "నేరం ఒప్పుకుంటే చట్టం ప్రకారం వెంటనే శిక్ష వేయొచ్చు అని ప్రభుత్వం వైపు ఎంపీ వాదించారు.",
+  "Neram oppukunte chattam prakaaram ventane shiksha veyocchu ani prabhuthvam vaipu MP vaadhinchaaru.", 3, [
+    S("an open law book of the criminal procedure code on a lectern in a court room, a pair of spectacles on it",
+      "the law that allowed it", "a brass lamp, a ribbon bookmark, dust",
+      "close-up, 50 mm lens", L=LAMP, label="SECTION 251A")])
 B("fouryears", "నాలుగేళ్ళ కఠిన కారాగార శిక్ష. కేస్ క్లోజ్ అయిపోయిందని అందరూ అనుకున్నారు.",
   "Naalugella katina kaaraagaara shiksha. Case close ayipoyindhani andharoo anukunnaaru.", 3, [
     S("an iron jail gate swinging shut in a whitewashed corridor, a single bulb above",
@@ -478,8 +553,16 @@ B("question2", "అంత పెద్ద కేస్, అంత వేగం�
       "the whole country is talking", "a teacup, spectacles, a newspaper stack",
       "close-up, 50 mm lens", Sx="a 1971 Indian living room table", L=SUN, P=NOBODY),
     F("newspaper", PH["parl"], "pan_left")])
-B("appeal", "నాగర్‌వాలా అప్పీల్ చేశాడు. పై కోర్టు ఆ శిక్షనే పక్కన పెట్టింది.",
-  "Nagarwala appeal chesaadu. Pai kortu aa shikshane pakkana pettindhi.", 3, [
+B("fastest", "ఈ ట్రయల్ దేశ చరిత్రలోనే అతి వేగమైనవాటిలో ఒకటని, ఇప్పటికీ పుస్తకాలు రాస్తాయి.",
+  "Ee trial dhesha charithralone athi vegamainavaatilo okatani, ippatikee pusthakaalu raasthaayi.", 3, [
+    F("stopwatch", PH["parl"], "zoom_in")])
+B("quick_q", "మోసగాడు దొరికాడు, డబ్బు దొరికింది. మరి ఇంకా అనుమానం ఎందుకు?",
+  "Mosagaadu dhorikaadu, dabbu dhorikindhi. Mari inkaa anumaanam endhuku?", 3, [
+    S("a single desk lamp lighting a closed case file with a question-shaped shadow of a bent pen across it",
+      "a case closed too neatly", "red tape, a magnifying glass, an inkpot",
+      "top-down shot, 50 mm lens", Sx=ARCHIVE, L=LAMP, G=G_NOIR)])
+B("appeal", "తర్వాత నాగర్‌వాలా పై కోర్టులో అప్పీల్ చేశాడు. ఆ కోర్టు, ఆ శిక్షనే పక్కన పెట్టింది.",
+  "Tharvaatha Nagarwala pai kortulo appeal chesaadu. Aa kortu, aa shikshane pakkana pettindhi.", 3, [
     S("a sessions court file with its red tape untied, one sheet lifted, a stamp beside it",
       "the conviction is set aside", "an inkpot, a judge's pen, a brass paperweight",
       "top-down shot, 50 mm lens", label="CONVICTION SET ASIDE", te="శిక్ష రద్దు")], reveal=True)
@@ -489,13 +572,28 @@ B("remand", "కారణం, అతనికి ఆలోచించుకు�
       "the case goes back for a new trial", "steel shelves, red tape bundles, a dusty floor",
       "medium shot from behind, 35 mm lens", Sx=ARCHIVE, L=LAMP,
       P="an Indian court clerk of 1971 in a white shirt seen from behind, no face")])
-B("doc_remand", "ఫైనాన్స్ మినిస్టర్ పార్లమెంట్‌లో ఇదే చెప్పారు.",
-  "Finance Minister Parliament lo idhe cheppaaru.", 3,
+B("judge", "ఆ జడ్జి ఒక మాట మాత్రం స్పష్టంగా రాశారు. ఒప్పుకోలు నిజమా కాదా, నేను చెప్పను.",
+  "Aa judge oka maata maathram spashtamgaa raasaaru. Oppukolu nijamaa kaadhaa, nenu cheppanu.", 3, [
+    S("a judge's pen resting on a half-written page of a typed judgment, a court seal shape without text",
+      "a careful line in the judgment", "a brass paperweight, red tape, a desk lamp",
+      "top-down shot, 50 mm lens", L=LAMP)])
+B("criminal", "శిక్ష ఖాయం అయ్యేవరకు అతన్ని నేరస్థుడు అనను అని, చవాన్ సభలో అన్నారు.",
+  "Shiksha khaayam ayyevaraku athanni nerasthudu ananu ani, Chavan sabhalo annaaru.", 3, [
+    S("a minister's hand resting on a stack of papers on a polished parliament desk, a microphone stalk",
+      "careful words in parliament", "a glass of water, spectacles, a fountain pen",
+      "close-up, 50 mm lens", Sx=PARL + ", inside the Lok Sabha chamber", P=NOBODY)])
+B("doc_remand", "ఏడాది తర్వాత, ఫైనాన్స్ మినిస్టర్ పార్లమెంట్‌లో ఇదే విషయం చెప్పారు.",
+  "Edaadhi tharvaatha, Finance Minister Parliament lo idhe vishayam cheppaaru.", 3,
   scene=DOC("Lok Sabha Debates, 30 May 1972: the Finance Minister's reply",
             "Lok Sabha Debates, 30 May 1972, archive.org: " + LS72, "RETRIAL",
             ["On the basis of the confession, he was first convicted. Then, he went in appeal to the higher court. "
              "The higher Court set aside the conviction and remanded the case for retrial."],
             "The higher Court set aside the conviction"))
+B("memo", "ట్రయల్ ఫైల్ నుంచి ఒక ముఖ్యమైన మెమో మాయమైందని కూడా ఒక ఎంపీ సభలో ఆరోపించారు.",
+  "Trial file nunchi oka mukhyamaina memo maayamaindhani koodaa oka MP sabhalo aaropinchaaru.", 3, [
+    S("a court file tied with red tape with one page torn out, the stub of the torn sheet still in the binding",
+      "a missing memo", "an empty space in the file, a pin, dust",
+      "close-up, 50 mm lens", Sx=ARCHIVE, L=LAMP, G=G_NOIR, label="MEMO MISSING", te="మాయమైన మెమో")])
 B("retract", "జైల్లో ఉన్నప్పుడు, తను ముందు చెప్పినదానికి వేరే కథలు కొంతమందికి చెప్పాడని ఎంపీలు అన్నారు.",
   "Jaillo unnappudu, thanu mundhu cheppinadhaaniki vere kathalu konthamandhiki cheppaadani MPlu annaaru.", 3, [
     S("a sheet of handwritten letter paper and an old fountain pen on a steel jail plate by a cell's bars",
@@ -509,6 +607,11 @@ B("kashyap", "ఈ కేస్‌ని దర్యాప్తు చేసి
     S("a young police officer's khaki peaked cap and a case file on the seat of a parked car",
       "the investigating officer's things", "a leather belt, a notebook, a pen clipped to the file",
       "close-up, 50 mm lens", Sx="inside a 1971 Indian car parked at night", L=LAMP, label="D. K. KASHYAP")])
+B("promoted", "ఆ కేస్ తర్వాత ఆయనకి ఒక్కసారిగా ప్రమోషన్ వచ్చిందని, ఒక ఎంపీ సభలో చెప్పారు.",
+  "Aa case tharvaatha aayanaki okkasaarigaa promotion vacchindhani, oka MP sabhalo cheppaaru.", 4, [
+    S("a new pair of police officer's shoulder badges in a small open box on a desk",
+      "a quick promotion", "a khaki cap, a pen, a framed certificate without text",
+      "close-up, 50 mm lens", Sx="a 1971 Delhi police office", L=TUBE, G=G_DOC)])
 B("accident", "నవంబర్ నెలలో, ఆయన కారు ఒక యాక్సిడెంట్‌లో ఢీకొంది. ఆయన చనిపోయారు.",
   "November nelalo, aayana kaaru oka accident lo dheekondhi. Aayana chanipoyaaru.", 4, [
     S("a dark empty two-lane highway at night with white-painted tree trunks on both sides",
@@ -529,17 +632,27 @@ B("coincidence", "అది కేవలం యాదృచ్ఛికం అ�
     S("two groups of politicians in a parliament corridor facing each other, both seen from far behind",
       "two sides of the same question", "pale pillars, shafts of light, files under arms",
       "wide shot, 28 mm lens", Sx=PARL, W=STILL, L=TUBE, G=G_DOC, P=MPS)])
+B("papers", "ఆయన చనిపోయిన రోజు ఇంట్లోంచి పేపర్లు తీసుకెళ్ళారని కూడా అదే ఎంపీ ఆరోపించారు.",
+  "Aayana chanipoyina roju intlonchi paperlu theesukellaarani koodaa adhe MP aaropinchaaru.", 4, [
+    S("an empty study table in a small house, the drawers pulled open and empty, a lamp still on",
+      "papers taken away", "an empty file cover, a pen stand, dust marks where files lay",
+      "medium shot, 35 mm lens", Sx="a small 1971 Delhi house at night", L=LAMP, G=G_NOIR)])
 B("map_mathura", "ఆ యాక్సిడెంట్ జరిగింది మథుర దగ్గర, ఢిల్లీకి దాదాపు నూట నలభై కిలోమీటర్ల దూరంలో.",
   "Aa accident jarigindhi Mathura dhaggara, Delhiki dhaadhaapu noota nalabhai kilometerla dhooramlo.", 4,
   scene=MAP([(SANSAD, "NEW DELHI", 0.4), (MATHURA, "MATHURA", 2.0)], [SANSAD, MATHURA],
             routes=[(SANSAD, MATHURA, 2.2)]))
 CUR.update(S=HOSP, W=STILL, L=TUBE, G=G_DOC, P=NOBODY)
-B("ill", "అటు నాగర్‌వాలాకి సెప్టెంబర్ నుంచి గుండె నొప్పి మొదలైంది.",
-  "Atu Nagarwalaki September nunchi gunde noppi modhalaindhi.", 4, [
+B("ill", "అటు జైల్లో ఉన్న నాగర్‌వాలాకి, సెప్టెంబర్ పది నుంచి గుండె నొప్పి మొదలైంది.",
+  "Atu jaillo unna Nagarwalaki, September padhi nunchi gunde noppi modhalaindhi.", 4, [
     S("an iron hospital bed with white sheets by a window with green shutters, a steel drip stand beside it",
       "a sick prisoner in a government hospital", "a steel tumbler, a medicine chart, a ceiling fan",
       "wide shot, 28 mm lens", label="HEART PATIENT", te="గుండె జబ్బు"),
     F("hospital corridor", PH["parl"], "pan_right")])
+B("irwin", "ఆ నెలల్లో అతనికి జైలు హాస్పిటల్ కాదు, ఇర్విన్ హాస్పిటల్‌లో ట్రీట్‌మెంట్ జరిగింది.",
+  "Aa nelallo athaniki jail hospital kaadhu, Irwin hospital lo treatment jarigindhi.", 4, [
+    S("a long government hospital corridor with green shutters and iron benches, a policeman's chair by a door",
+      "a prisoner under treatment", "a steel stretcher, a ceiling fan, a nurse's trolley",
+      "wide shot, 28 mm lens", P="a Delhi policeman of 1971 sitting far away, seen from the side, no clear face")])
 B("pant", "చివర్లో జి. బి. పంత్ హాస్పిటల్, కరోనరీ కేర్ యూనిట్. భోజనం చేస్తుంటే కుప్పకూలాడు.",
   "Chivarlo G. B. Pant hospital, coronary care unit. Bhojanam chesthunte kuppakoolaadu.", 4, [
     S("a steel lunch plate with rice and dal left half eaten on a hospital bedside table, a spoon fallen",
@@ -555,8 +668,13 @@ B("march2", "మార్చ్ రెండు, నైంటీన్ సెవ
          "the curtain settles, the ward stays still and empty, the light stays steady to the end.",
          "locked camera, very slow push in", "only the curtain and dust move", "a ceiling fan, distant birds"),
       hero=True)])
-B("doc_death", "సభలో ఒక ఎంపీ ఆ చివరి రోజుల్ని ఇలా వివరించారు.",
-  "Sabhalo oka MP aa chivari rojulni ilaa vivarinchaaru.", 4,
+B("never_end", "అంటే, అతని రీట్రయల్ ఎప్పటికీ పూర్తి కాలేదు. కోర్టులో కథ అక్కడే ఆగిపోయింది.",
+  "Ante, athani retrial eppatikee poorthi kaaledhu. Kortulo katha akkade aagipoyindhi.", 4, [
+    S("an empty court dock with a wooden rail, a ceiling fan turning slowly above, dust in the light",
+      "the trial that never finished", "a closed file on the bench, a clock stopped",
+      "wide shot, 28 mm lens", Sx=COURT, L=TUBE, G=G_NOIR, label="TRIAL NEVER ENDED", te="ముగియని విచారణ")])
+B("doc_death", "లోక్‌సభలో ఒక ఎంపీ, నాగర్‌వాలా చివరి రోజుల్ని ఇలా వివరించారు.",
+  "Lok Sabha lo oka MP, Nagarwala chivari rojulni ilaa vivarinchaaru.", 4,
   scene=DOC("Lok Sabha Debates, 30 May 1972: discussion on the payment of Rs. 60 lakhs to Shri Nagarwala",
             "Lok Sabha Debates, 30 May 1972, archive.org: " + LS72, "2ND MARCH 72",
             ["Towards the end, he was treated in G. B. Pant Hospital in the coronary care unit. There "
@@ -577,11 +695,21 @@ B("debate", "మే ముప్ఫై, నైంటీన్ సెవెంట
       "wide shot from the back, 24 mm lens", Sx=PARL + ", inside the Lok Sabha chamber with green benches",
       label="30 MAY 1972"),
     P(PH["parl"], "pan_left")])
+B("guessing", "ఏడాదిగా దేశం మొత్తం ఊహించుకుంటూనే ఉంది అని ఎంపీ జ్యోతిర్మయ్ బసు చర్చ మొదలుపెట్టారు.",
+  "Edaadhigaa dhesham motham oohinchukuntoone undhi ani MP Jyotirmoy Bosu charcha modhalupettaaru.", 5, [
+    S("a member of parliament standing at his desk with papers raised, seen from far behind the benches",
+      "the debate opens", "green benches, a microphone stalk, a wall clock",
+      "wide shot from behind, 28 mm lens", Sx=PARL + ", inside the Lok Sabha chamber with green benches")])
 B("mody", "ఒక క్యాషియర్‌ ఒక్క ఫోన్‌కి ఇంత డబ్బు ఎలా ఇస్తాడు? ఇదే అందరి ప్రశ్న.",
   "Oka cashier okka phone ki intha dabbu elaa isthaadu? Idhe andhari prashna.", 5, [
     S("a black rotary telephone alone on an empty bank desk under a hanging lamp",
       "the question everyone asked", "a ledger, a cash stamp, dust",
       "close-up, 50 mm lens", Sx=BANK, L=LAMP, G=G_NOIR, P=NOBODY)])
+B("ledger", "అరవై లక్షలు అసలు స్ట్రాంగ్ రూమ్ లెడ్జర్‌లో రాశారా? అది కూడా చెక్ చేయమని డిమాండ్ వచ్చింది.",
+  "Aravai lakshalu asalu strong room ledger lo raasaaraa? Adhi koodaa check cheyamani demand vacchindhi.", 5, [
+    S("a thick strong-room register open on a steel desk, columns of handwritten entries blurred, a lamp",
+      "the register nobody showed", "a steel ruler, a rubber stamp, an inkpot",
+      "top-down shot, 50 mm lens", Sx=VAULT, L=LAMP, G=G_NOIR, P=NOBODY, label="VAULT REGISTER")])
 B("defective", "ఇంకో ఎంపీ అన్నారు... నాగర్‌వాలా గొంతే సరిగ్గా లేదు, కాలికి దెబ్బ. అతను ఎవరి గొంతూ మిమిక్ చేయలేడు.",
   "Inko MP annaaru... Nagarwala gonthe sariggaa ledhu, kaaliki dhebba. Athanu evari gonthoo mimic cheyaledu.",
   5, [
@@ -589,18 +717,28 @@ B("defective", "ఇంకో ఎంపీ అన్నారు... నాగర�
       "a man with an injured leg", "a tin mug, a folded blanket, a single bulb",
       "medium close-up, 50 mm lens", Sx=JAIL, L=DRAMA, G=G_NOIR, P=NOBODY, label="DEFECTIVE VOICE",
       te="సరిగ్గా లేని గొంతు")], reveal=True)
+B("skull", "ఇంకో ఎంపీ ప్రకారం, ఒక యాక్సిడెంట్‌లో అతని పుర్రె పగిలి, మాట కూడా సరిగ్గా రాలేదు.",
+  "Inko MP prakaaram, oka accident lo athani purre pagili, maata koodaa sariggaa raaledhu.", 5, [
+    S("an old X-ray film of a human skull clipped to a light box in a dim doctor's room",
+      "the old injury", "a stethoscope on the desk, a medical file, a lamp",
+      "close-up, 50 mm lens", Sx="a 1970s Indian doctor's room", L=LAMP, G=G_NOIR, P=NOBODY)])
 B("trunk62", "ఆ డబ్బు పెట్టె బరువు దాదాపు అరవై రెండు కిలోలు అని కూడా ఆయన అన్నారు. అంటే, ఒక మనిషి బరువు.",
   "Aa dabbu pette baruvu dhaadhaapu aravai rendu kilolu ani koodaa aayana annaaru. Ante, oka manishi baruvu.", 5, [
     S("a large dark steel trunk on an old platform weighing scale, the needle pointing high",
       "the weight of sixty lakh in notes", "a brass weight, a steel latch, a dusty floor",
       "medium shot, 35 mm lens", Sx=VAULT, L=LAMP, G=G_NOIR, P=NOBODY, label="62 KG")])
-B("doc_mp", "ఆ ఎంపీ మాటలు రికార్డులో ఇలా ఉన్నాయి.",
-  "Aa MP maatalu recordlo ilaa unnaayi.", 5,
+B("doc_mp", "ఆ ఎంపీ అన్న మాటలు, పార్లమెంట్ రికార్డులో ఇలాగే ఉన్నాయి.",
+  "Aa MP anna maatalu, Parliament recordlo ilaage unnaayi.", 5,
   scene=DOC("Lok Sabha Debates, 30 May 1972: Shri Jyotirmoy Bosu",
             "Lok Sabha Debates, 30 May 1972, archive.org: " + LS72, "COULD HE MIMIC?",
             ["He was physically handicapped; he had a defective voice and an injured leg. He was never capable of "
              "imitating anybody's voice."],
             "He was never capable of imitating anybody's voice."))
+B("mahajan", "ప్రభుత్వం వైపు ఎంపీ మాత్రం సింపుల్‌గా అన్నారు. ఒకడు మోసం చేశాడు, దొరికాడు, అంతే.",
+  "Prabhuthvam vaipu MP maathram simple gaa annaaru. Okadu mosam chesaadu, dhorikaadu, anthe.", 5, [
+    S("a member of parliament waving a sheet of paper while speaking, seen from behind in a crowded chamber",
+      "the other side of the debate", "green benches, raised hands, a microphone",
+      "medium shot from behind, 35 mm lens", Sx=PARL + ", inside the Lok Sabha chamber with green benches")])
 B("chavan", "ఫైనాన్స్ మినిస్టర్ చవాన్ కూడా ఒప్పుకున్నారు... ఇది ఇంతకుముందెప్పుడూ జరగని, ఫెంటాస్టిక్ ఘటన అని.",
   "Finance Minister Chavan koodaa oppukunnaaru... Idhi inthakumundheppudoo jaragani, fantastic ghatana ani.", 5, [
     S("a minister's open folder of typed notes on a polished parliament desk, spectacles resting on it",
@@ -621,14 +759,25 @@ B("kao", "రా సంస్థ పెద్దలు కావ్, నాయ�
       "an interview recorded years later", "a cup of tea, a notebook, a lamp",
       "close-up, 50 mm lens", Sx="a writer's study of the 1990s in Delhi, bookshelves", L=LAMP, P=NOBODY,
       label="R&AW DENIED", te="రా ఖండించింది")])
-B("commission", "నైంటీన్ సెవెంటీ సెవెన్‌లో కొత్త ప్రభుత్వం, జస్టిస్ జగన్మోహన్ రెడ్డి కమిషన్ వేసింది.",
-  "Nineteen seventy seven lo kotha prabhuthvam, Justice Jaganmohan Reddy commission vesindhi.", 5, [
+B("nair_tape", "బంగ్లాదేశ్ పనులకి డబ్బుకి ఏ కొరతా లేదని, నాయర్ ఒక టేప్ ఇంటర్వ్యూలో అన్నారట.",
+  "Bangladesh panulaki dabbuki e korathaa ledhani, Nair oka tape interview lo annaarata.", 5, [
+    S("an old cassette tape lying beside a notebook with handwritten notes blurred, a pen across it",
+      "a recorded denial", "a desk lamp, a cup of tea, dust",
+      "close-up, 50 mm lens", Sx="a writer's study of the 1990s in Delhi, bookshelves", L=LAMP, P=NOBODY)])
+B("newgov", "నైంటీన్ సెవెంటీ సెవెన్‌లో ఢిల్లీలో ప్రభుత్వం మారింది. ఈ కేస్ ఫైల్ మళ్ళీ తెరుచుకుంది.",
+  "Nineteen seventy seven lo Delhi lo prabhuthvam maarindhi. Ee case file malli therchukundhi.", 5, [
+    S("a dusty old file tied with red cloth tape being untied by two hands under a desk lamp",
+      "the old file reopened", "dust rising, a steel shelf behind, a stamp",
+      "close-up, 50 mm lens", Sx=ARCHIVE, L=LAMP, G=G_NOIR, P="hands of an Indian clerk only, no face",
+      label="1977")])
+B("commission", "కొత్త ప్రభుత్వం, జస్టిస్ పి. జగన్మోహన్ రెడ్డి నాయకత్వంలో, ఒక ఎంక్వైరీ కమిషన్ వేసింది.",
+  "Kotha prabhuthvam, Justice P. Jaganmohan Reddy naayakathvamlo, oka enquiry commission vesindhi.", 5, [
     S("a long wooden inquiry table with stacks of files, empty chairs and a single nameplate turned away",
       "the inquiry begins", "water glasses, a stenographer's typewriter, tall windows",
       "wide shot, 28 mm lens", Sx="a 1977 government inquiry hall in New Delhi with tall windows", L=SUN,
       P=NOBODY, label="REDDY COMMISSION", te="రెడ్డి కమిషన్")])
-B("telugu_judge", "ఈ జస్టిస్ జగన్మోహన్ రెడ్డి గారు సుప్రీం కోర్టు జడ్జిగా పనిచేశారు.",
-  "Ee Justice Jaganmohan Reddy gaaru Supreme Court judge gaa panichesaaru.", 5, [
+B("telugu_judge", "ఈ జస్టిస్ పి. జగన్మోహన్ రెడ్డి గారు, అంతకుముందు సుప్రీం కోర్టు జడ్జిగా పనిచేశారు.",
+  "Ee Justice P. Jaganmohan Reddy gaaru, anthakumundhu Supreme Court judge gaa panichesaaru.", 5, [
     P(PH["parl"], "zoom_in")])
 B("doc_cm", "కమిషన్ రిపోర్ట్ ఏం చెప్పిందో, అప్పటి ఒక మ్యాగజైన్ ఇలా రాసింది.",
   "Commission report em cheppindho, appati oka magazine ilaa raasindhi.", 5,
@@ -638,6 +787,20 @@ B("doc_cm", "కమిషన్ రిపోర్ట్ ఏం చెప్ప�
              "unaccounted money being kept in the bank could not be ruled out, there was no evidence to show that "
              "the money belonged to Mrs Indira Gandhi"],
             "there was no evidence to show that the money belonged to Mrs Indira Gandhi"))
+B("hamper", "ప్రధాని సెక్రటేరియట్‌లో కొందరు ఆఫీసర్లు, దర్యాప్తు త్వరగా ముగించమని పోలీసులకి చెప్పారని కమిషన్ రాసింది.",
+  "Pradhaani secretariat lo kondharu officerlu, dharyaapthu thvaragaa muginchamani poleesulaki cheppaarani commission raasindhi.",
+  5, [
+    S("a telephone receiver held to an ear in a high-ceilinged government office, seen from behind, files piled up",
+      "a call to hurry the case", "tall windows, a brass lamp, red tape bundles",
+      "medium shot from behind, 35 mm lens", Sx="a 1971 New Delhi government office with tall windows", L=TUBE,
+      G=G_DOC, P="an Indian officer of 1971 in a white shirt seen from behind, no face", label="FINISH IT FAST",
+      te="త్వరగా ముగించండి")])
+B("deposed", "మొరార్జీ దేశాయ్, ఇందిరా గాంధీ, ఇద్దరూ ఆ కమిషన్ ముందుకు వచ్చి సాక్ష్యం చెప్పారు.",
+  "Morarji Desai, Indira Gandhi, iddharoo aa commission mundhuku vacchi saakshyam cheppaaru.", 5, [
+    S("a witness chair beside a long inquiry table, a glass of water and a microphone in front of it",
+      "two leaders before the commission", "stacks of files, a stenographer's typewriter, tall windows",
+      "medium shot, 35 mm lens", Sx="a 1977 government inquiry hall in New Delhi with tall windows", L=SUN,
+      P=NOBODY)])
 B("secretuse", "ఆ డబ్బు బ్యాంకుదే, ఏదో సీక్రెట్ అవసరానికి తీశారు అని కమిషన్ చెప్పింది.",
   "Aa dabbu bankudhe, edho secret avasaraaniki theesaaru ani commission cheppindhi.", 5, [
     S("a single bundle of hundred-rupee notes on an empty steel vault shelf, the rest of the shelf bare",
@@ -648,6 +811,11 @@ B("before", "మల్హోత్రా ఇలాంటి లావాదే�
     S("a thick old cash ledger open on a desk, several pages marked with small paper slips",
       "earlier transactions like this one", "a magnifying glass, red pencil ticks, a desk lamp",
       "top-down shot, 50 mm lens", Sx=ARCHIVE, L=LAMP, G=G_NOIR, P=NOBODY)], reveal=True)
+B("practice", "ఇలా బ్యాంకు నుంచి డబ్బు బయటికి తీసే అలవాటు, ఈ కేస్ కంటే ముందే ఉందని కూడా తేలింది.",
+  "Ilaa bank nunchi dabbu bayatiki theese alavaatu, ee case kante mundhe undhani koodaa thelindhi.", 5, [
+    S("a row of old steel cash trunks along a vault wall, some with their lids open and empty",
+      "it had happened before", "steel racks, dust, a single hanging bulb",
+      "wide shot, 28 mm lens", Sx=VAULT, L=LAMP, G=G_NOIR, P=NOBODY)])
 B("knew", "నాగర్‌వాలా, మల్హోత్రా ముందే ఒకరికొకరు తెలుసు అనడానికి సాక్ష్యాలు ఉన్నాయని కూడా అంది.",
   "Nagarwala, Malhotra mundhe okarikokaru thelusu anadaaniki saakshyaalu unnaayani koodaa andhi.", 5, [
     S("two empty chairs facing each other across a small café table with two cups of tea, 1970s Delhi",
@@ -668,6 +836,14 @@ B("still_open", "అంటే... ఆ ఫోన్ ఎవరు చేశార�
       "the unanswered question", "the coiled cord, a closed ledger, dust",
       "close-up, 50 mm lens"),
     F("old telephone", PH["parl"], "zoom_in")])
+B("books", "యాభై ఏళ్ళ తర్వాత కూడా, ఈ కేస్ మీద కొత్త పుస్తకాలు వస్తూనే ఉన్నాయి.",
+  "Yaabhai ella tharvaatha koodaa, ee case meedha kotha pusthakaalu vasthoone unnaayi.", 6, [
+    F("old books", PH["parl"], "pan_left")])
+B("pieces", "మల్హోత్రా, నాగర్‌వాలా, కశ్యప్... ముగ్గురి కథల్లోనూ, ఒక్కో ముక్క ఇప్పటికీ దొరకలేదు.",
+  "Malhotra, Nagarwala, Kashyap... mugguri kathallonoo, okko mukka ippatikee dhorakaledhu.", 6, [
+    S("three old case files laid side by side on a dark desk, each with a missing corner, a lamp above",
+      "three stories with missing pieces", "red tape, dust, a magnifying glass",
+      "top-down shot, 35 mm lens", Sx=ARCHIVE, L=LAMP, G=G_NOIR)])
 B("lesson", "కానీ ఆ కేస్ నేర్పిన పాఠం మాత్రం సింపుల్. ఒక పెద్ద పేరు, ఒక ఫోన్ కాల్, ఒక హడావిడి.",
   "Kaani aa case nerpina paatam maathram simple. Oka peddha peru, oka phone call, oka hadaavidi.", 6, [
     S("a 1971 rotary telephone and a modern-looking plain smartphone shape side by side as dark silhouettes",
@@ -680,9 +856,16 @@ B("today", "ఈ రోజు కూడా ఎవరైనా ఫోన్‌ల�
       "the pause before acting", "a steel tumbler, a newspaper, a calendar",
       "close-up, 50 mm lens", Sx="a modern Hyderabad kitchen table", L=SUN, G=G_DOC,
       P="a hand of an Indian adult only, no face", avoid=AVOID.replace("smartphones, ", ""))])
-B("callback", "మీరే ఆ ఆఫీస్‌కి తిరిగి ఫోన్ చేసి, చెక్ చేసుకోండి. అంతే.",
-  "Meere aa office ki thirigi phone chesi, check chesukondi. Anthe.", 6, [
+B("callback", "ఫోన్ పెట్టేసి, ఆ ఆఫీస్ అసలు నంబర్‌కి మీరే తిరిగి ఫోన్ చేసి చెక్ చేసుకోండి.",
+  "Phone pettesi, aa office asalu number ki meere thirigi phone chesi check chesukondi.", 6, [
     F("phone call", PH["parl"], "pan_right")])
+B("otp", "ఫోన్‌లో ఎవరు ఓటీపీ, పిన్, పాస్‌వర్డ్ అడిగినా, పేరు ఎంత పెద్దదైనా, చెప్పకండి.",
+  "Phone lo evaru OTP, PIN, password adiginaa, peru entha peddhadhainaa, cheppakandi.", 6, [
+    S("a hand turning a phone face down on a table, a calendar and a steel tumbler nearby, morning light",
+      "saying no to the caller", "a newspaper, a cup of tea, a window",
+      "close-up, 50 mm lens", Sx="a modern Hyderabad kitchen table", L=SUN, G=G_DOC,
+      P="a hand of an Indian adult only, no face", avoid=AVOID.replace("smartphones, ", ""),
+      label="NEVER SHARE OTP", te="ఓటీపీ చెప్పొద్దు")])
 B("ending_q", "మల్హోత్రా నిజంగా మోసపోయారా? లేక ఆ రోజు ఇంకెవరో తెర వెనక ఉన్నారా?",
   "Malhotra nijamgaa mosapoyaaraa? Leka aa roju inkevaro thera venaka unnaaraa?", 6, [
     S("a heavy theatre-like curtain in a dark hall with a thin line of light behind it, a shadow on the cloth",
@@ -698,6 +881,11 @@ B("comment_ask", "మీ ఊహ ఏంటి? ఆ ఫోన్ ఎవరు చ�
     S("an old black telephone receiver lying off its cradle on a desk, a faint dial tone glow",
       "the line still open", "the coiled cord, a closed ledger, a lamp",
       "close-up, 50 mm lens")])
+B("thought", "పెద్ద పేరు ఉన్న గొంతుకి భయపడటం సహజం. కానీ ఒక్క నిమిషం ఆగితే, మన డబ్బు మనకే ఉంటుంది.",
+  "Peddha peru unna gonthuki bhayapadatam sahajam. Kaani okka nimisham aagithe, mana dabbu manake untundhi.", 6, [
+    S("the black rotary telephone on a desk at dawn, the receiver resting safely on its cradle",
+      "the phone that is not answered in a hurry", "first light through a window, a closed ledger",
+      "close-up, 50 mm lens", Sx=BANK, L=SUN, G=G_DOC)])
 B("subscribe", "చరిత్ర దాచిన ఇలాంటి నిజమైన కేసుల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
   "Charithra dhaachina ilaanti nijamaina kesula kosam, subscribe chesukondi.", 6, [
     P(PH["parl"], "zoom_out")])
@@ -711,7 +899,7 @@ def C(claim, keys, status, sources, quote):
 claims = [
     C("At about 12.30 pm on 24 May 1971 V. P. Malhotra, Chief Cashier of SBI Parliament Street, took Rs 60 lakh in "
       "hundred-rupee notes out of the currency chest.",
-      ["ring", "doc_ls", "cashier", "chest", "check1"], "fact", [LS71, NG],
+      ["ring", "doc_ls", "cashier", "chest", "check1", "notes"], "fact", [LS71, NG],
       "At about 12.30 P. M. on the 24th May, 1971 Shri V. P. Malhotra, Chief Cashier of the State Bank of India, "
       "Parliament Street, took out a sum of Rs. 60 lakhs in hundred rupees notes from the currency chest of the "
       "State Bank of India, Parliament Street Office."),
@@ -729,7 +917,7 @@ claims = [
     C("Malhotra told colleagues the money was needed for some large payment and that the voucher would follow; he "
       "took the bank's staff car, drove it himself and met a person a short distance away who sat with him in the "
       "car.",
-      ["payment", "car", "map_route", "nagarwala_in"], "fact", [LS71, DC],
+      ["payment", "car", "boxcar", "map_route", "nagarwala_in"], "fact", [LS71, DC],
       "Shri Malhotra told them that the money was needed for making some large payment."),
     C("Malhotra was met near Bible House on Parliament Street by R. S. Nagarwala, who said he was the courier sent "
       "by the Prime Minister and gave the code words; Malhotra handed over the money.",
@@ -738,11 +926,11 @@ claims = [
       "courier sent by the Prime Minister."),
     C("The box with the money was shifted into a taxi at Sardar Patel Marg, and Nagarwala disappeared in that taxi "
       "with the money.",
-      ["taxi", "gone", "doc_police"], "fact", [LS71, LS72, NG],
+      ["taxi", "gone", "doc_police", "drive_off"], "fact", [LS71, LS72, NG],
       "the box containing the money had been shifted into a taxi at Sardar Patel Marg."),
     C("Malhotra went to the Prime Minister's house, was told she was in Parliament, went to Parliament House, met P. "
       "N. Haksar and was told no such demand had been made.",
-      ["pmhouse", "parlhouse", "nocall", "turn"], "fact", [RAW, TRIB, NG],
+      ["pmhouse", "parlhouse", "nocall", "turn", "doc_nocall"], "fact", [RAW, TRIB, NG],
       "he went to the Parliament House where he met P.N, Haksar, her Principal Secretary"),
     C("At about 2.30 pm Malhotra, with a police officer, reported the Rs 60 lakh fraud at Parliament Street police "
       "station.",
@@ -751,7 +939,7 @@ claims = [
       "Station to report that he had fallen a victim to a fraud of Rs. 60 lakhs"),
     C("By about 10.30 pm the same day Rustom Sohrab Nagarwala was arrested and the entire amount except Rs 5,700 was "
       "recovered; the Finance Minister later said it took eight hours.",
-      ["hunt", "eight", "recovered", "check1", "who"], "fact", [LS71, LS72, DC],
+      ["hunt", "eight", "recovered", "check1", "who", "friend", "suspend"], "fact", [LS71, LS72, DC],
       "the entire amount, with the exception of a sum of Rs. 5,700 is reported to have been recovered from one Shri "
       "Rustam Sohrab Nagarwala who has been arrested by the police."),
     C("Nagarwala was arrested from a Parsi dharamshala near Delhi Gate; the money was recovered from his friend's house "
@@ -761,7 +949,7 @@ claims = [
       "recovered from his friends house in Defence Colony."),
     C("In the 1972 debate an MP described Nagarwala as a man of 50 and an ex-British Indian Army captain who had taught "
       "English at Nagoya University in Japan.",
-      ["who", "captain"], "legend", [LS72, NG],
+      ["who", "captain", "mother"], "legend", [LS72, NG],
       "a man of 50, an ex-British Indian Army captain"),
     C("Nagarwala confessed that he had imitated the voice of the Prime Minister.",
       ["confess", "mimic", "doc_mimic"], "fact", [LS71, DC],
@@ -775,15 +963,15 @@ claims = [
       "He was sentenced to four years' rigorous imprisonment after he confessed to the crime."),
     C("An MP in Parliament called it the briefest trial in the history of the courts; the trial has been called one "
       "of the fastest in the country's history.",
-      ["briefest", "question2"], "fact", [LS72, TRIB],
+      ["briefest", "question2", "fastest"], "fact", [LS72, TRIB],
       "One hon. member said, this is the briefest trial in the history of courts."),
     C("On appeal the higher court set aside the conviction and remanded the case for retrial, because he had not been "
       "given enough time.",
-      ["appeal", "remand", "doc_remand"], "fact", [LS72, NG],
+      ["appeal", "remand", "doc_remand", "judge", "never_end"], "fact", [LS72, NG],
       "The higher Court set aside the conviction and remanded the case for retrial."),
     C("MPs said Nagarwala had later told people a different story in interviews and letters; the minister said there "
       "were two stories.",
-      ["retract"], "fact", [LS72, AGE],
+      ["retract", "criminal"], "fact", [LS72, AGE],
       "So, the fact is, there are two stories."),
     C("The investigating officer D. K. Kashyap died in a car accident in November 1971, near Mathura; an MP said his "
       "wife and children were with him in the car, and others asked why no post-mortem was done.",
@@ -792,34 +980,43 @@ claims = [
     C("Nagarwala first complained of pain on 10 September 1971, was treated in Irwin Hospital and at the end in the "
       "coronary care unit of G. B. Pant Hospital, where he collapsed at lunch and died on 2 March 1972; the official "
       "cause was a heart attack.",
-      ["ill", "pant", "march2", "doc_death", "heart"], "fact", [LS72, DC, NG],
+      ["ill", "irwin", "pant", "march2", "doc_death", "heart"], "fact", [LS72, DC, NG],
       "There unfortunately, he collapsed while taking his lunch."),
     C("On 30 May 1972 the Lok Sabha discussed the payment of Rs 60 lakh to Nagarwala; the Finance Minister Y. B. "
       "Chavan called the taking of Rs 60 lakh 'very unprecedented and something very fantastic'.",
-      ["debate", "chavan", "mody"], "fact", [LS72, LS71, TRIB],
+      ["debate", "chavan", "mody", "guessing", "mahajan"], "fact", [LS72, LS71, TRIB],
       "it was something very unprecedented and something very fantastic"),
     C("In the 1972 debate MPs said Nagarwala had a defective voice and an injured leg and could not imitate anybody's "
       "voice, and that the trunk of currency weighed about 62 kg; the Reddy Commission later also doubted that he "
       "could mimic anyone.",
-      ["defective", "trunk62", "doc_mp", "check2"], "disputed", [LS72, AGE, NG],
+      ["defective", "trunk62", "doc_mp", "check2", "skull", "ledger", "memo", "fir", "promoted", "papers"], "disputed", [LS72, AGE, NG],
       "He was never capable of imitating anybody's voice."),
     C("Unconfirmed press reports said the money was withdrawn for R&AW's Bangladesh operations; R&AW's R. N. Kao and "
       "K. Sankaran Nair denied any involvement, the author of Mission R&AW writes.",
-      ["raw_claim", "kao"], "legend", [RAW, NG],
+      ["raw_claim", "kao", "nair_tape"], "legend", [RAW, NG],
       "Both emphatically denied that R&AW was ever involved in this case"),
     C("After 1977 the Justice P. Jaganmohan Reddy Commission probed the case; Justice Reddy had been a Supreme Court "
       "judge.",
-      ["commission", "telugu_judge"], "fact", [CM, "https://www.sci.gov.in/judge/justice-p-jaganmohan-reddy/", TRIB],
+      ["commission", "telugu_judge", "newgov"], "fact", [CM, "https://www.sci.gov.in/judge/justice-p-jaganmohan-reddy/", TRIB, NG],
       "The Jaganmohan Reddy Commission, which probed the Nagarwala scandal involving the removal of Rs. 60 lakhs"),
     C("The Reddy Commission said the money belonged to the bank and was removed for some secret use, found no "
       "evidence that it belonged to Mrs Indira Gandhi, could not find who requisitioned it and for what purpose, and "
       "admitted several 'dark spots'.",
-      ["doc_cm", "secretuse", "darkspots", "still_open"], "fact", [CM, AGE, NG],
+      ["doc_cm", "secretuse", "darkspots", "still_open", "hamper", "deposed", "pieces"], "fact", [CM, AGE, NG],
       "said the money belonged to the bank and was removed for some secret use."),
     C("The Commission found from Malhotra's cross-examination that he had handled similar transactions earlier, and "
       "that there was evidence that Nagarwala and Malhotra knew each other before the case.",
-      ["before", "knew", "ending_q"], "fact", [CM, AGE],
+      ["before", "knew", "ending_q", "practice"], "fact", [CM, AGE],
       "his cross-examination indicated that he had been handling similar transactions earlier."),
+    C("The news spread at once: an MP said the Delhi press flashed it the same day; the Lok Sabha took it up on 26 "
+      "May 1971 and the police were praised for detecting it immediately.",
+      ["news", "praise"], "fact", [LS72, LS71, DC],
+      "the police have done a wonderful job because they have detected it immediately"),
+    C("Books keep going back to the case decades later: R. K. Yadav's Mission R&AW has a section on it, and a newer "
+      "book on the scandal was reviewed by The Tribune and excerpted by The Asian Age.",
+      ["books"], "fact", [RAW, TRIB, AGE],
+      "Although not related to Emergency matter but the Nagarwala case related to the internal interference of R&AW in "
+      "1971 and as such required certain clarifications."),
 ]
 
 board = {
@@ -863,8 +1060,8 @@ board = {
         "chips": [["8", "HOURS TO CATCH HIM"], ["3", "DAYS TO CONVICT"]],
         "glow": [230, 170, 60],
         "photos": [
-            {"search": PH["parl"], "title_has": "Sansad Marg", "caption": "REAL: PARLIAMENT STREET TODAY"},
-            {"search": PH["parl"], "title_has": "Sansad Marg", "caption": "REAL: SANSAD MARG, NEW DELHI"},
+            {"search": PH["parl"], "title_has": "Sansad Marg", "caption": "REAL: SANSAD MARG"},
+            {"search": PH["parl"], "title_has": "Sansad Marg", "caption": "REAL: NEW DELHI TODAY"},
         ],
     },
     "description": [
