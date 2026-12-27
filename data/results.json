@@ -265,6 +265,10 @@
    "24h": {
     "views": 700,
     "age_h": 24
+   },
+   "48h": {
+    "views": 956,
+    "age_h": 48
    }
   }
  },
@@ -298,7 +302,12 @@
   "title": "ఇస్రో 700 సార్లు ట్రై చేసింది! | ISRO's Titanium Ball, Matsya 6000 Telugu #Shorts",
   "short": true,
   "published": "2026-12-26T15:30:02Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 2149,
+    "age_h": 24
+   }
+  }
  },
  "h6_v3hdSUN4": {
   "title": "సూర్యుడు లేని చోట ప్రాణం! | Black Smokers, Matsya 6000 Telugu #Shorts",
@@ -316,6 +325,12 @@
   "title": "ఏలియన్స్ కోసం తెలుగులో మెసేజ్ పంపిన నాసా! | Voyager 1 Golden Record Telugu",
   "short": false,
   "published": "2026-12-27T12:30:25Z",
+  "marks": {}
+ },
+ "TXIJDFS70ZA": {
+  "title": "భూమి ఆఖరి ఫోటో... ఒక్క చుక్క! | Pale Blue Dot, Voyager 1 Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-27T14:00:15Z",
   "marks": {}
  }
 }
