@@ -56,3 +56,6 @@ jobs:
       - if: always() && steps.b.outputs.board != '' && hashFiles('cache/scenes/*.jpg') != ''
         uses: actions/cache/save@v4
         with: { path: cache/scenes, key: "stills-all-${{ github.run_id }}" }
+      - if: always() && steps.b.outputs.board != ''
+        uses: actions/upload-artifact@v4
+        with: { name: stills-overview, path: output/premake/*.jpg, retention-days: 3, if-no-files-found: ignore }
