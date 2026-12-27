@@ -70,7 +70,7 @@ def sheets(stem: str, made: list[tuple[int, str]], out: Path) -> int:
 def make(path: Path, t0: float) -> bool:
     """True = every picture of this board is there, so the next board may use what is left."""
     from . import scenes, thumb_v3, writer
-    board = writer.load(path)
+    board = writer.load(path, check_history=False)      # a video that is made again after a failed check is in the history already
     chars, todo, misses, there = board.get("characters") or {}, stills(board), 0, 0
     before = dict(scenes.stats)
     errors: list[str] = []
