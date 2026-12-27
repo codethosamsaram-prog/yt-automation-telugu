@@ -620,6 +620,9 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   **No comparisons in a prompt (2026-12-26):** "umbrella-shaped plume" gave a real umbrella in space; describe the shape itself. "Shiva linga" alone became a pot:
   write "one smooth solid upright pillar, straight sides, rounded dome top, on a low round stone base", and pots, jars, lids in `avoid`. A clip in the dark
   (space, night, cave) says that the light stays steady to the end, or it fades to black in 2 seconds.
+  **Words the picture model gets wrong (looked at 253 stills, 2026-12-27):** "deity figures" / "statues" became Buddhas (write "crowned four-armed Hindu god", `avoid` Buddha);
+  a mace lying alone became a wheel, then a dumbbell (show it only in a warrior's hand); "exploded diagram" floated in the air; a 1652 European wore a 1930s coat (show his hands or
+  the object); "@hero held up by goddesses" drew the hero twice (each character once, on the ground). premake.yml puts all stills on overview pages (artifact `stills-overview`): look at them before the render.
   **What this small clip model can do (looked at 60+ clips, 2026-12-26):** good = empty places, water, mist, lamps, one object, one or two people as dark
   silhouettes or small and from behind. Broken = a hero's face or body up close, animals, gods in a row, palaces, crowds at work, bows being drawn. Those moments
   are a `still` without `clip`. Naming a city or palace in `moment` makes it appear (Indraprastha came with minarets). Use `clip_from: "still"`: `text` clips drifted most.
