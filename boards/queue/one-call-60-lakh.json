@@ -132,10 +132,10 @@
    "claim": "At about 12.30 pm on 24 May 1971 V. P. Malhotra, Chief Cashier of SBI Parliament Street, took Rs 60 lakh in hundred-rupee notes out of the currency chest.",
    "beats": [
     0,
-    3,
+    2,
     7,
-    17,
-    46,
+    18,
+    47,
     11
    ],
    "status": "fact",
@@ -165,7 +165,8 @@
     12,
     13,
     14,
-    16
+    17,
+    15
    ],
    "status": "fact",
    "sources": [
@@ -177,11 +178,11 @@
   {
    "claim": "Malhotra told colleagues the money was needed for some large payment and that the voucher would follow; he took the bank's staff car, drove it himself and met a person a short distance away who sat with him in the car.",
    "beats": [
-    19,
     20,
-    18,
     21,
-    23
+    19,
+    22,
+    24
    ],
    "status": "fact",
    "sources": [
@@ -193,8 +194,8 @@
   {
    "claim": "Malhotra was met near Bible House on Parliament Street by R. S. Nagarwala, who said he was the courier sent by the Prime Minister and gave the code words; Malhotra handed over the money.",
    "beats": [
-    22,
-    23
+    23,
+    24
    ],
    "status": "fact",
    "sources": [
@@ -206,10 +207,10 @@
   {
    "claim": "The box with the money was shifted into a taxi at Sardar Patel Marg, and Nagarwala disappeared in that taxi with the money.",
    "beats": [
-    24,
-    26,
-    33,
-    25
+    25,
+    27,
+    34,
+    26
    ],
    "status": "fact",
    "sources": [
@@ -222,11 +223,11 @@
   {
    "claim": "Malhotra went to the Prime Minister's house, was told she was in Parliament, went to Parliament House, met P. N. Haksar and was told no such demand had been made.",
    "beats": [
-    27,
     28,
     29,
-    31,
-    30
+    30,
+    32,
+    31
    ],
    "status": "fact",
    "sources": [
@@ -239,9 +240,9 @@
   {
    "claim": "At about 2.30 pm Malhotra, with a police officer, reported the Rs 60 lakh fraud at Parliament Street police station.",
    "beats": [
-    32,
     33,
-    46
+    34,
+    47
    ],
    "status": "fact",
    "sources": [
@@ -253,13 +254,13 @@
   {
    "claim": "By about 10.30 pm the same day Rustom Sohrab Nagarwala was arrested and the entire amount except Rs 5,700 was recovered; the Finance Minister later said it took eight hours.",
    "beats": [
-    35,
     36,
-    40,
-    46,
-    43,
+    37,
     41,
-    42
+    47,
+    44,
+    42,
+    43
    ],
    "status": "fact",
    "sources": [
@@ -272,8 +273,8 @@
   {
    "claim": "Nagarwala was arrested from a Parsi dharamshala near Delhi Gate; the money was recovered from his friend's house in Defence Colony.",
    "beats": [
-    38,
-    39
+    39,
+    40
    ],
    "status": "fact",
    "sources": [
@@ -285,9 +286,9 @@
   {
    "claim": "In the 1972 debate an MP described Nagarwala as a man of 50 and an ex-British Indian Army captain who had taught English at Nagoya University in Japan.",
    "beats": [
-    43,
     44,
-    45
+    45,
+    46
    ],
    "status": "legend",
    "sources": [
@@ -299,9 +300,9 @@
   {
    "claim": "Nagarwala confessed that he had imitated the voice of the Prime Minister.",
    "beats": [
-    47,
     48,
-    49
+    49,
+    50
    ],
    "status": "fact",
    "sources": [
@@ -313,8 +314,9 @@
   {
    "claim": "He was produced before the magistrate on 25 May, his confession was recorded and he was convicted on 27 May 1971, three days after the theft.",
    "beats": [
-    47,
-    50
+    48,
+    51,
+    54
    ],
    "status": "fact",
    "sources": [
@@ -326,7 +328,7 @@
   {
    "claim": "He was sentenced to four years' rigorous imprisonment after he confessed.",
    "beats": [
-    52
+    53
    ],
    "status": "fact",
    "sources": [
@@ -339,9 +341,9 @@
   {
    "claim": "An MP in Parliament called it the briefest trial in the history of the courts; the trial has been called one of the fastest in the country's history.",
    "beats": [
-    53,
-    54,
-    55
+    55,
+    56,
+    57
    ],
    "status": "fact",
    "sources": [
@@ -353,11 +355,11 @@
   {
    "claim": "On appeal the higher court set aside the conviction and remanded the case for retrial, because he had not been given enough time.",
    "beats": [
-    57,
-    58,
-    61,
     59,
-    78
+    60,
+    63,
+    61,
+    80
    ],
    "status": "fact",
    "sources": [
@@ -369,8 +371,8 @@
   {
    "claim": "MPs said Nagarwala had later told people a different story in interviews and letters; the minister said there were two stories.",
    "beats": [
-    63,
-    60
+    65,
+    62
    ],
    "status": "fact",
    "sources": [
@@ -382,11 +384,11 @@
   {
    "claim": "The investigating officer D. K. Kashyap died in a car accident in November 1971, near Mathura; an MP said his wife and children were with him in the car, and others asked why no post-mortem was done.",
    "beats": [
-    67,
     69,
-    70,
     71,
-    73
+    73,
+    75,
+    72
    ],
    "status": "fact",
    "sources": [
@@ -399,12 +401,12 @@
   {
    "claim": "Nagarwala first complained of pain on 10 September 1971, was treated in Irwin Hospital and at the end in the coronary care unit of G. B. Pant Hospital, where he collapsed at lunch and died on 2 March 1972; the official cause was a heart attack.",
    "beats": [
-    74,
-    75,
     76,
     77,
+    78,
     79,
-    80
+    81,
+    82
    ],
    "status": "fact",
    "sources": [
@@ -417,11 +419,11 @@
   {
    "claim": "On 30 May 1972 the Lok Sabha discussed the payment of Rs 60 lakh to Nagarwala; the Finance Minister Y. B. Chavan called the taking of Rs 60 lakh 'very unprecedented and something very fantastic'.",
    "beats": [
-    81,
-    90,
     83,
-    82,
-    89
+    92,
+    85,
+    84,
+    91
    ],
    "status": "fact",
    "sources": [
@@ -434,16 +436,16 @@
   {
    "claim": "In the 1972 debate MPs said Nagarwala had a defective voice and an injured leg and could not imitate anybody's voice, and that the trunk of currency weighed about 62 kg; the Reddy Commission later also doubted that he could mimic anyone.",
    "beats": [
-    85,
     87,
+    89,
+    90,
+    93,
     88,
-    91,
     86,
-    84,
-    62,
-    34,
-    68,
-    72
+    64,
+    35,
+    70,
+    74
    ],
    "status": "disputed",
    "sources": [
@@ -456,9 +458,9 @@
   {
    "claim": "Unconfirmed press reports said the money was withdrawn for R&AW's Bangladesh operations; R&AW's R. N. Kao and K. Sankaran Nair denied any involvement, the author of Mission R&AW writes.",
    "beats": [
-    92,
-    93,
-    94
+    94,
+    95,
+    96
    ],
    "status": "legend",
    "sources": [
@@ -470,9 +472,9 @@
   {
    "claim": "After 1977 the Justice P. Jaganmohan Reddy Commission probed the case; Justice Reddy had been a Supreme Court judge.",
    "beats": [
-    96,
-    97,
-    95
+    98,
+    99,
+    97
    ],
    "status": "fact",
    "sources": [
@@ -486,13 +488,13 @@
   {
    "claim": "The Reddy Commission said the money belonged to the bank and was removed for some secret use, found no evidence that it belonged to Mrs Indira Gandhi, could not find who requisitioned it and for what purpose, and admitted several 'dark spots'.",
    "beats": [
-    98,
-    101,
-    105,
-    106,
-    99,
     100,
-    108
+    103,
+    107,
+    108,
+    101,
+    102,
+    110
    ],
    "status": "fact",
    "sources": [
@@ -505,10 +507,10 @@
   {
    "claim": "The Commission found from Malhotra's cross-examination that he had handled similar transactions earlier, and that there was evidence that Nagarwala and Malhotra knew each other before the case.",
    "beats": [
-    102,
     104,
-    113,
-    103
+    106,
+    116,
+    105
    ],
    "status": "fact",
    "sources": [
@@ -520,8 +522,8 @@
   {
    "claim": "The news spread at once: an MP said the Delhi press flashed it the same day; the Lok Sabha took it up on 26 May 1971 and the police were praised for detecting it immediately.",
    "beats": [
-    2,
-    37
+    3,
+    38
    ],
    "status": "fact",
    "sources": [
@@ -534,7 +536,7 @@
   {
    "claim": "Books keep going back to the case decades later: R. K. Yadav's Mission R&AW has a section on it, and a newer book on the scandal was reviewed by The Tribune and excerpted by The Asian Age.",
    "beats": [
-    107
+    109
    ],
    "status": "fact",
    "sources": [
@@ -610,8 +612,30 @@
    ]
   },
   {
-   "narration": "ఆ రాత్రికే ఈ వార్త ఢిల్లీ మొత్తం పాకిపోయింది. మర్నాడు పార్లమెంట్ కూడా ఊగిపోయింది.",
-   "narration_roman": "Aa raathrike ee vaartha Delhi motham paakipoyindhi. Marnaadu Parliament koodaa oogipoyindhi.",
+   "narration": "కొన్ని నిమిషాల్లోనే, అరవై లక్షల రూపాయలు ఆ బ్యాంకు వాల్ట్ నుంచి బయటికి వెళ్ళిపోయాయి.",
+   "narration_roman": "Konni nimishaallone, aravai lakshala roopaayalu aa bank vault nunchi bayatiki vellipoyaayi.",
+   "chapter": 0,
+   "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Lok Sabha Debates, 26 May 1971: statement of the Minister of State for Finance",
+     "source": "Lok Sabha Debates, Series 5, Vol. 2 (1971), archive.org: https://archive.org/details/dli.bengal.10689.16045",
+     "headline": "RS. 60 LAKHS TAKEN OUT",
+     "paragraphs": [
+      "At about 12.30 P. M. on the 24th May, 1971 Shri V. P. Malhotra, Chief Cashier of the State Bank of India, Parliament Street, took out a sum of Rs. 60 lakhs in hundred rupees notes from the currency chest of the State Bank of India, Parliament Street Office."
+     ],
+     "highlight": [
+      "took out a sum of Rs. 60 lakhs in hundred rupees notes"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "రాత్రికల్లా ఈ వార్త ఢిల్లీ మొత్తం పాకిపోయింది. మర్నాడు పార్లమెంట్ కూడా ఊగిపోయింది.",
+   "narration_roman": "Raathrikallaa ee vaartha Delhi motham paakipoyindhi. Marnaadu Parliament koodaa oogipoyindhi.",
    "chapter": 0,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -635,30 +659,8 @@
    ]
   },
   {
-   "narration": "కొన్ని నిమిషాల్లోనే, అరవై లక్షల రూపాయలు ఆ బ్యాంకు వాల్ట్ నుంచి బయటికి వెళ్ళిపోయాయి.",
-   "narration_roman": "Konni nimishaallone, aravai lakshala roopaayalu aa bank vault nunchi bayatiki vellipoyaayi.",
-   "chapter": 0,
-   "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
-   "visual_type": "ai_image",
-   "visual": "document graphic scene",
-   "scene": {
-    "type": "document",
-    "fact": {
-     "title": "Lok Sabha Debates, 26 May 1971: statement of the Minister of State for Finance",
-     "source": "Lok Sabha Debates, Series 5, Vol. 2 (1971), archive.org: https://archive.org/details/dli.bengal.10689.16045",
-     "headline": "RS. 60 LAKHS TAKEN OUT",
-     "paragraphs": [
-      "At about 12.30 P. M. on the 24th May, 1971 Shri V. P. Malhotra, Chief Cashier of the State Bank of India, Parliament Street, took out a sum of Rs. 60 lakhs in hundred rupees notes from the currency chest of the State Bank of India, Parliament Street Office."
-     ],
-     "highlight": [
-      "took out a sum of Rs. 60 lakhs in hundred rupees notes"
-     ]
-    }
-   }
-  },
-  {
-   "narration": "ఆ ఫోన్ అసలు ఎవరు చేశారు? యాభై ఏళ్ళు దాటినా, పూర్తి జవాబు ఇంకా దొరకలేదు.",
-   "narration_roman": "Aa phone asalu evaru chesaaru? Yaabhai ellu daatinaa, poorthi javaabu inkaa dhorakaledhu.",
+   "narration": "ఫోన్ చేసింది నిజంగా ఎవరు? యాభై ఏళ్ళు దాటినా, పూర్తి జవాబు ఇంకా దొరకలేదు.",
+   "narration_roman": "Phone chesindhi nijamgaa evaru? Yaabhai ellu daatinaa, poorthi javaabu inkaa dhorakaledhu.",
    "chapter": 0,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -691,8 +693,8 @@
    ]
   },
   {
-   "narration": "నమ్మడం కష్టమే... రండి, పార్లమెంట్ రికార్డులు చదువుతూ, మీతో కలిసి నేనూ తెలుసుకుంటాను.",
-   "narration_roman": "Nammadam kashtame... Randi, Parliament recordulu chadhuvuthoo, meetho kalisi nenoo thelusukuntaanu.",
+   "narration": "నమ్మడం కష్టమే... రండి, ఆ రోజు ఏం జరిగిందో మీతో కలిసి నేనూ తెలుసుకుంటాను.",
+   "narration_roman": "Nammadam kashtame... Randi, aa roju em jarigindho meetho kalisi nenoo thelusukuntaanu.",
    "chapter": 0,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -724,8 +726,8 @@
    ]
   },
   {
-   "narration": "ఆ రోజు ఏం జరిగిందో, తర్వాత ఎవరెవరు ఏమయ్యారో, ఒక్కో అడుగూ చూద్దాం.",
-   "narration_roman": "Aa roju em jarigindho, tharvaatha evarevaru emayyaaro, okko adugoo choodhdhaam.",
+   "narration": "ఫోన్ ఎత్తిన మనిషి నుంచి, డబ్బు పట్టుకెళ్ళిన మనిషి వరకు... ఒక్కొక్కరి కథ చూద్దాం.",
+   "narration_roman": "Phone etthina manishi nunchi, dabbu pattukellina manishi varaku... okkokkari katha choodhdhaam.",
    "chapter": 0,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -785,8 +787,8 @@
    ]
   },
   {
-   "narration": "మల్హోత్రా చెప్పిన ప్రకారం, అవతలి గొంతు తనను ప్రధాని ప్రిన్సిపల్ సెక్రటరీ హక్సర్ అని చెప్పుకుంది.",
-   "narration_roman": "Malhotra cheppina prakaaram, avathali gonthu thananu Pradhaani principal secretary Haksar ani cheppukundhi.",
+   "narration": "ఫోన్‌లో గొంతు ఒక పెద్ద పేరు చెప్పింది. హక్సర్, ప్రధానమంత్రికి కుడిభుజం. ఇది మల్హోత్రా చెప్పిన మాట.",
+   "narration_roman": "Phone lo gonthu oka peddha peru cheppindhi. Haksar, Pradhaanamanthriki kudibhujam. Idhi Malhotra cheppina maata.",
    "chapter": 1,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -865,33 +867,39 @@
    ]
   },
   {
-   "narration": "అదీ వంద రూపాయల నోట్లలో. ఒక పెద్ద పెట్టె నిండా, కట్టలు కట్టలుగా.",
-   "narration_roman": "Adhee vandha roopaayala notello. Oka peddha pette nindaa, kattalu kattalugaa.",
+   "narration": "అదీ మొత్తం వంద రూపాయల నోట్లలోనే. ఒక పెద్ద పెట్టె నిండా, కట్టలు కట్టలుగా.",
+   "narration_roman": "Adhee motham vandha roopaayala notellone. Oka peddha pette nindaa, kattalu kattalugaa.",
    "chapter": 1,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
-   "visual": "rows of string-tied bundles of old Indian hundred-rupee notes packed tight inside a steel trunk",
-   "shots": [
-    {
-     "still": {
-      "subject": "rows of string-tied bundles of old Indian hundred-rupee notes packed tight inside a steel trunk",
-      "moment": "the trunk full of money",
-      "people": "no people visible",
-      "setting": "a 1971 Indian bank strong room: a heavy steel vault door, steel racks, bundles of old Indian hundred-rupee notes tied with string, a large dark steel trunk on the floor",
-      "weather": "still air indoors",
-      "light": "one warm desk lamp, deep shadows",
-      "camera": "top-down shot, 35 mm lens",
-      "grade": "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain",
-      "details": "steel latches, a padlock, a dim lamp",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
-     },
-     "motion": "zoom_in"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "THE DEMAND",
+     "items": [
+      {
+       "text": "Rs 60,00,000",
+       "ok": true,
+       "at": 0.6
+      },
+      {
+       "text": "All in 100-rupee notes",
+       "ok": true,
+       "at": 1.8
+      },
+      {
+       "text": "Today, in secret",
+       "ok": true,
+       "at": 3.0
+      }
+     ]
     }
-   ]
+   }
   },
   {
-   "narration": "తర్వాత లైన్‌లోకి ఒక ఆడ గొంతు వచ్చింది. అది ప్రధాని ఇందిరా గాంధీ గొంతులా అనిపించింది.",
-   "narration_roman": "Tharvaatha line loki oka aada gonthu vacchindhi. Adhi Pradhaani Indira Gandhi gonthulaa anipinchindhi.",
+   "narration": "తర్వాత లైన్‌లోకి ఒక ఆడ గొంతు వచ్చింది. అది ప్రధానమంత్రి ఇందిరా గాంధీ గొంతులా అనిపించింది.",
+   "narration_roman": "Tharvaatha line loki oka aada gonthu vacchindhi. Adhi Pradhaanamanthri Indira Gandhi gonthulaa anipinchindhi.",
    "chapter": 1,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -943,8 +951,8 @@
    ]
   },
   {
-   "narration": "వోచర్, రసీదు, తర్వాత ప్రధాని ఆఫీస్ నుంచి తీసుకోండి అని కూడా చెప్పిందట.",
-   "narration_roman": "Voucher, raseedhu, tharvaatha Pradhaani office nunchi theesukondi ani koodaa cheppindhata.",
+   "narration": "వోచర్, రసీదు, తర్వాత పీఎం ఆఫీస్ నుంచి తీసుకోండి అని కూడా చెప్పిందట.",
+   "narration_roman": "Voucher, raseedhu, tharvaatha PM office nunchi theesukondi ani koodaa cheppindhata.",
    "chapter": 1,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -976,8 +984,44 @@
    ]
   },
   {
-   "narration": "ఒక్క క్షణం ఆలోచించండి. మీరు ఆ కుర్చీలో ఉంటే, ఆ రోజు ఏం చేసేవాళ్ళు?",
-   "narration_roman": "Okka kshanam aalochinchandi. Meeru aa kurchilo unte, aa roju em chesevaallu?",
+   "narration": "ఫోన్‌లో వచ్చిన ఆర్డర్లు నాలుగే. వినడానికి సింపుల్, కానీ చాలా డేంజర్.",
+   "narration_roman": "Phone lo vacchina orderlu naaluge. Vinadaaniki simple, kaani chaalaa danger.",
+   "chapter": 1,
+   "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+   "visual_type": "ai_image",
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "THE ORDERS ON THE PHONE",
+     "items": [
+      {
+       "text": "Rs 60 lakh, now",
+       "ok": true,
+       "at": 0.6
+      },
+      {
+       "text": "Top secret",
+       "ok": true,
+       "at": 1.6
+      },
+      {
+       "text": "Hand it to a courier",
+       "ok": true,
+       "at": 2.6
+      },
+      {
+       "text": "Receipt later",
+       "ok": true,
+       "at": 3.6
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఒక్క క్షణం ఊహించండి. మీరైతే ఆ కుర్చీలో, ఆ రోజు ఏం చేసేవాళ్ళు?",
+   "narration_roman": "Okka kshanam oohinchandi. Meeraithe aa kurchilo, aa roju em chesevaallu?",
    "chapter": 1,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -1265,8 +1309,8 @@
    ]
   },
   {
-   "narration": "ఆ మనిషి కారులో ఎక్కాడు. తనని ప్రధాని పంపిన కొరియర్ అని చెప్పుకున్నాడు.",
-   "narration_roman": "Aa manishi kaarulo ekkaadu. Thanani Pradhaani pampina courier ani cheppukunnaadu.",
+   "narration": "కోడ్ సరిపోయింది. అతను కారు ఎక్కి, తనని పీఎం పంపిన కొరియర్ అని చెప్పుకున్నాడు.",
+   "narration_roman": "Code saripoyindhi. Athanu kaaru ekki, thanani PM pampina courier ani cheppukunnaadu.",
    "chapter": 1,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -1444,8 +1488,8 @@
    ]
   },
   {
-   "narration": "హక్సర్ చెప్పిన జవాబు ఒక్కటే... మా వైపు నుంచి అలాంటి ఫోన్ ఎవరూ చేయలేదు.",
-   "narration_roman": "Haksar cheppina javaabu okkate... Maa vaipu nunchi alaanti phone evaroo cheyaledhu.",
+   "narration": "కథ అడ్డం తిరిగింది. హక్సర్ జవాబు ఒక్కటే... మా వైపు నుంచి ఎవరూ ఫోన్ చేయలేదు.",
+   "narration_roman": "Katha addam thirigindhi. Haksar javaabu okkate... Maa vaipu nunchi evaroo phone cheyaledhu.",
    "chapter": 1,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -1481,8 +1525,8 @@
    ]
   },
   {
-   "narration": "ఆ సీన్‌ని ఏడాది తర్వాత ఫైనాన్స్ మినిస్టర్ సభలో ఇలా చెప్పారు.",
-   "narration_roman": "Aa scene ni edaadhi tharvaatha Finance Minister sabhalo ilaa cheppaaru.",
+   "narration": "ఏడాది తర్వాత ఫైనాన్స్ మినిస్టర్ సభలో ఆ సీన్‌ని ఇలా చెప్పారు.",
+   "narration_roman": "Edaadhi tharvaatha Finance Minister sabhalo aa scene ni ilaa cheppaaru.",
    "chapter": 1,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -1565,8 +1609,8 @@
    ]
   },
   {
-   "narration": "లోక్‌సభలో మంత్రి చదివిన స్టేట్‌మెంట్ ఆ సీన్‌ని ఇలా చెప్పింది.",
-   "narration_roman": "Lok Sabha lo manthri chadhivina statement aa scene ni ilaa cheppindhi.",
+   "narration": "రెండు రోజుల తర్వాత, లోక్‌సభలో మంత్రి చదివిన స్టేట్‌మెంట్ ఆ సీన్‌ని ఇలా చెప్పింది.",
+   "narration_roman": "Rendu rojula tharvaatha, Lok Sabha lo manthri chadhivina statement aa scene ni ilaa cheppindhi.",
    "chapter": 2,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -1587,8 +1631,8 @@
    }
   },
   {
-   "narration": "కానీ ఎఫ్ ఐ ఆర్ మాత్రం నాలుగున్నర వరకు రాయలేదు అని తర్వాత ఒక ఎంపీ సభలో అడిగారు.",
-   "narration_roman": "Kaani FIR maathram naalugunnara varaku raayaledhu ani tharvaatha oka MP sabhalo adigaaru.",
+   "narration": "కానీ ఎఫ్ ఐ ఆర్ నాలుగున్నర వరకు రాయలేదు. ఎందుకని, తర్వాత ఒక ఎంపీ సభలో నిలదీశారు.",
+   "narration_roman": "Kaani FIR naalugunnara varaku raayaledhu. Endhukani, tharvaatha oka MP sabhalo niladheesaaru.",
    "chapter": 2,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -1647,8 +1691,8 @@
    ]
   },
   {
-   "narration": "ఎనిమిది గంటలు... అంతే. అదే రోజు రాత్రి పదిన్నరకి, ఆ మనిషి పోలీసులకి దొరికాడు.",
-   "narration_roman": "Enimidhi gantalu... anthe. Adhe roju raathri padhinnaraki, aa manishi poleesulaki dhorikaadu.",
+   "narration": "ఎనిమిది గంటలు... అంతే. రాత్రి పదిన్నరకి, ఆ మనిషి పోలీసులకి అడ్డంగా దొరికిపోయాడు.",
+   "narration_roman": "Enimidhi gantalu... anthe. Raathri padhinnaraki, aa manishi poleesulaki addamgaa dhorikipoyaadu.",
    "chapter": 2,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -1674,8 +1718,8 @@
    ]
   },
   {
-   "narration": "ఆ రోజు ఢిల్లీ పోలీసులు అద్భుతమైన పని చేశారని, ప్రతిపక్ష ఎంపీ కూడా మెచ్చుకున్నారు.",
-   "narration_roman": "Aa roju Delhi poleesulu adbhuthamaina pani chesaarani, prathipaksha MP koodaa mecchukunnaaru.",
+   "narration": "ఢిల్లీ పోలీసులు ఆ రోజు అద్భుతమైన పని చేశారని, ప్రతిపక్ష ఎంపీ కూడా మెచ్చుకున్నారు.",
+   "narration_roman": "Delhi poleesulu aa roju adbhuthamaina pani chesaarani, prathipaksha MP koodaa mecchukunnaaru.",
    "chapter": 2,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -1889,8 +1933,8 @@
    ]
   },
   {
-   "narration": "మరి ఎవరితను? పేరు రుస్తుం సొహ్రాబ్ నాగర్‌వాలా. వయసు యాభై ఏళ్ళు అని సభలో చెప్పారు.",
-   "narration_roman": "Mari evarithanu? Peru Rustom Sohrab Nagarwala. Vayasu yaabhai ellu ani sabhalo cheppaaru.",
+   "narration": "పేరు రుస్తుం సొహ్రాబ్ నాగర్‌వాలా. వయసు యాభై. కానీ అసలు ఎవరితను?",
+   "narration_roman": "Peru Rustom Sohrab Nagarwala. Vayasu yaabhai. Kaani asalu evarithanu?",
    "chapter": 2,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -1998,8 +2042,8 @@
    }
   },
   {
-   "narration": "మే ఇరవై ఐదున మెజిస్ట్రేట్ ముందుకు తెచ్చారు. తను నేరం ఒప్పుకుంటానన్నాడు.",
-   "narration_roman": "May iravai ayidhuna magistrate mundhuku thecchaaru. Thanu neram oppukuntaanannaadu.",
+   "narration": "నాగర్‌వాలా నేరం ఒప్పుకుంటానన్నాడు. అదీ మెజిస్ట్రేట్ ముందే, అరవై లక్షల కేస్‌లో.",
+   "narration_roman": "Nagarwala neram oppukuntaanannaadu. Adhee magistrate mundhe, aravai lakshala case lo.",
    "chapter": 3,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -2081,8 +2125,8 @@
    }
   },
   {
-   "narration": "మే ఇరవై ఏడు. సంఘటన జరిగిన మూడో రోజే అతనికి శిక్ష పడింది.",
-   "narration_roman": "May iravai edu. Sanghatana jarigina moodo roje athaniki shiksha padindhi.",
+   "narration": "మే ఇరవై ఏడు. డబ్బు పోయిన మూడో రోజే, అతనికి శిక్ష పడిపోయింది.",
+   "narration_roman": "May iravai edu. Dabbu poyina moodo roje, athaniki shiksha padipoyindhi.",
    "chapter": 3,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -2169,6 +2213,37 @@
    ]
   },
   {
+   "narration": "మూడు రోజుల టైమ్‌లైన్ ఒకసారి చూడండి. ఇంత స్పీడ్ ఎప్పుడైనా విన్నారా?",
+   "narration_roman": "Moodu rojula timeline okasaari choodandi. Intha speed eppudainaa vinnaaraa?",
+   "chapter": 3,
+   "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+   "visual_type": "ai_image",
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "THREE DAYS",
+     "items": [
+      {
+       "text": "24 May: Rs 60 lakh gone",
+       "ok": true,
+       "at": 0.6
+      },
+      {
+       "text": "25 May: before the magistrate",
+       "ok": true,
+       "at": 1.8
+      },
+      {
+       "text": "27 May: convicted",
+       "ok": true,
+       "at": 3.0
+      }
+     ]
+    }
+   }
+  },
+  {
    "narration": "కానీ పార్లమెంట్‌లో ఒక ఎంపీ అన్నారు... ఇది మన కోర్టుల చరిత్రలోనే అతి చిన్న ట్రయల్ అని.",
    "narration_roman": "Kaani Parliament lo oka MP annaaru... Idhi mana kortula charithralone athi chinna trial ani.",
    "chapter": 3,
@@ -2195,8 +2270,8 @@
    ]
   },
   {
-   "narration": "అంత పెద్ద కేస్, అంత వేగంగా ఎందుకు ముగిసింది? ప్రశ్నలు అక్కడే మొదలయ్యాయి.",
-   "narration_roman": "Antha peddha case, antha vegamgaa endhuku mugisindhi? Prashnalu akkade modhalayyaayi.",
+   "narration": "ప్రశ్నలు అక్కడే మొదలయ్యాయి. అంత పెద్ద కేస్, మూడు రోజుల్లోనే ఎందుకు ముగిసింది?",
+   "narration_roman": "Prashnalu akkade modhalayyaayi. Antha peddha case, moodu rojullone endhuku mugisindhi?",
    "chapter": 3,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -2271,8 +2346,8 @@
    ]
   },
   {
-   "narration": "తర్వాత నాగర్‌వాలా పై కోర్టులో అప్పీల్ చేశాడు. ఆ కోర్టు, ఆ శిక్షనే పక్కన పెట్టింది.",
-   "narration_roman": "Tharvaatha Nagarwala pai kortulo appeal chesaadu. Aa kortu, aa shikshane pakkana pettindhi.",
+   "narration": "కానీ కథ ఇక్కడితో ఆగలేదు. నాగర్‌వాలా అప్పీల్ చేశాడు. పై కోర్టు ఆ శిక్షనే పక్కన పెట్టింది.",
+   "narration_roman": "Kaani katha ikkaditho aagaledhu. Nagarwala appeal chesaadu. Pai kortu aa shikshane pakkana pettindhi.",
    "chapter": 3,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -2324,8 +2399,8 @@
    ]
   },
   {
-   "narration": "ఆ జడ్జి ఒక మాట మాత్రం స్పష్టంగా రాశారు. ఒప్పుకోలు నిజమా కాదా, నేను చెప్పను.",
-   "narration_roman": "Aa judge oka maata maathram spashtamgaa raasaaru. Oppukolu nijamaa kaadhaa, nenu cheppanu.",
+   "narration": "జడ్జి మాత్రం ఒక మాట స్పష్టంగా రాశారు. ఒప్పుకోలు నిజమా కాదా, నేను చెప్పను.",
+   "narration_roman": "Judge maathram oka maata spashtamgaa raasaaru. Oppukolu nijamaa kaadhaa, nenu cheppanu.",
    "chapter": 3,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -2556,11 +2631,11 @@
     }
    ],
    "cta": true,
-   "seed_beat": 65
+   "seed_beat": 67
   },
   {
-   "narration": "ఈ కేస్‌ని దర్యాప్తు చేసిన యువ ఆఫీసర్ పేరు డి. కె. కశ్యప్.",
-   "narration_roman": "Ee case ni dharyaapthu chesina yuva officer peru D. K. Kashyap.",
+   "narration": "యువ పోలీస్ ఆఫీసర్ డి. కె. కశ్యప్, ఈ అరవై లక్షల కేస్ మొత్తం దర్యాప్తు చేశారు.",
+   "narration_roman": "Yuva police officer D. K. Kashyap, ee aravai lakshala case motham dharyaapthu chesaaru.",
    "chapter": 4,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -2583,11 +2658,11 @@
      "label": "D. K. KASHYAP"
     }
    ],
-   "seed_beat": 64
+   "seed_beat": 66
   },
   {
-   "narration": "ఆ కేస్ తర్వాత ఆయనకి ఒక్కసారిగా ప్రమోషన్ వచ్చిందని, ఒక ఎంపీ సభలో చెప్పారు.",
-   "narration_roman": "Aa case tharvaatha aayanaki okkasaarigaa promotion vacchindhani, oka MP sabhalo cheppaaru.",
+   "narration": "కేస్ తర్వాత ఆయనకి ఒక్కసారిగా ప్రమోషన్ వచ్చిందని, ఒక ఎంపీ సభలో చెప్పారు.",
+   "narration_roman": "Case tharvaatha aayanaki okkasaarigaa promotion vacchindhani, oka MP sabhalo cheppaaru.",
    "chapter": 4,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -2609,7 +2684,7 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 65
+   "seed_beat": 67
   },
   {
    "narration": "నవంబర్ నెలలో, ఆయన కారు ఒక యాక్సిడెంట్‌లో ఢీకొంది. ఆయన చనిపోయారు.",
@@ -2646,98 +2721,11 @@
      "clip_from": "still"
     }
    ],
-   "seed_beat": 66
-  },
-  {
-   "narration": "కారులో ఆయన భార్య, పిల్లలు కూడా ఉన్నారని ఒక ఎంపీ సభలో చెప్పారు.",
-   "narration_roman": "Kaarulo aayana bhaarya, pillalu koodaa unnaarani oka MP sabhalo cheppaaru.",
-   "chapter": 4,
-   "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
-   "visual_type": "ai_image",
-   "visual": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
-   "shots": [
-    {
-     "footage": "night highway",
-     "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left"
-    },
-    {
-     "still": {
-      "subject": "a small child's sandal lying alone on the gravel edge of a night road",
-      "moment": "a family was in the car",
-      "people": "no people visible",
-      "setting": "a straight two-lane Indian highway at night in 1971: trees painted white at the base, open fields, a milestone, no lights",
-      "weather": "clear warm night",
-      "light": "sodium street light, deep blue shadows",
-      "camera": "close-up, 50 mm lens",
-      "grade": "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain",
-      "details": "gravel, a white-painted tree trunk, dew",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
-     },
-     "motion": "zoom_in",
-     "cue": "పిల్లలు"
-    }
-   ],
-   "seed_beat": 67
-  },
-  {
-   "narration": "అది కేవలం యాదృచ్ఛికం అని ఒకరు. పోస్ట్‌మార్టమ్ ఎందుకు చేయలేదని ఇంకొకరు.",
-   "narration_roman": "Adhi kevalam yaadhruchchikam ani okaru. Post-mortem endhuku cheyaledhani inkokaru.",
-   "chapter": 4,
-   "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
-   "visual_type": "ai_image",
-   "visual": "two groups of politicians in a parliament corridor facing each other, both seen from far behind",
-   "shots": [
-    {
-     "still": {
-      "subject": "two groups of politicians in a parliament corridor facing each other, both seen from far behind",
-      "moment": "two sides of the same question",
-      "people": "Indian members of parliament of 1971 in white khadi kurtas, Nehru jackets and caps, seen from behind or far away, no clear faces",
-      "setting": "the round colonnaded sandstone Parliament House of New Delhi in 1971, long corridors of pale pillars, red sandstone base, lawns",
-      "weather": "still air indoors",
-      "light": "flat greenish office light from old tube lights and a window, dust in the air",
-      "camera": "wide shot, 28 mm lens",
-      "grade": "realistic 1970s documentary look, faded Kodachrome colours, fine film grain",
-      "details": "pale pillars, shafts of light, files under arms",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
-     },
-     "motion": "zoom_in"
-    }
-   ],
    "seed_beat": 68
   },
   {
-   "narration": "ఆయన చనిపోయిన రోజు ఇంట్లోంచి పేపర్లు తీసుకెళ్ళారని కూడా అదే ఎంపీ ఆరోపించారు.",
-   "narration_roman": "Aayana chanipoyina roju intlonchi paperlu theesukellaarani koodaa adhe MP aaropinchaaru.",
-   "chapter": 4,
-   "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
-   "visual_type": "ai_image",
-   "visual": "an empty study table in a small house, the drawers pulled open and empty, a lamp still on",
-   "shots": [
-    {
-     "still": {
-      "subject": "an empty study table in a small house, the drawers pulled open and empty, a lamp still on",
-      "moment": "papers taken away",
-      "people": "no people visible",
-      "setting": "a small 1971 Delhi house at night",
-      "weather": "clear warm night",
-      "light": "one warm desk lamp, deep shadows",
-      "camera": "medium shot, 35 mm lens",
-      "grade": "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain",
-      "details": "an empty file cover, a pen stand, dust marks where files lay",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
-     },
-     "motion": "zoom_in"
-    }
-   ],
-   "seed_beat": 69
-  },
-  {
-   "narration": "ఆ యాక్సిడెంట్ జరిగింది మథుర దగ్గర, ఢిల్లీకి దాదాపు నూట నలభై కిలోమీటర్ల దూరంలో.",
-   "narration_roman": "Aa accident jarigindhi Mathura dhaggara, Delhiki dhaadhaapu noota nalabhai kilometerla dhooramlo.",
+   "narration": "ఆ యాక్సిడెంట్ జరిగింది ఢిల్లీకి దూరంగా, మథుర దగ్గర.",
+   "narration_roman": "Aa accident jarigindhi Delhiki dhooramgaa, Mathura dhaggara.",
    "chapter": 4,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -2790,7 +2778,94 @@
      ]
     }
    },
+   "seed_beat": 69
+  },
+  {
+   "narration": "కారులో ఆయన భార్య, పిల్లలు కూడా ఉన్నారని ఒక ఎంపీ సభలో చెప్పారు.",
+   "narration_roman": "Kaarulo aayana bhaarya, pillalu koodaa unnaarani oka MP sabhalo cheppaaru.",
+   "chapter": 4,
+   "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+   "shots": [
+    {
+     "footage": "night highway",
+     "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
+    },
+    {
+     "still": {
+      "subject": "a small child's sandal lying alone on the gravel edge of a night road",
+      "moment": "a family was in the car",
+      "people": "no people visible",
+      "setting": "a 1972 Delhi government hospital ward: iron beds with white sheets, a steel drip stand, green window shutters, a ceiling fan",
+      "weather": "still air indoors",
+      "light": "flat greenish office light from old tube lights and a window, dust in the air",
+      "camera": "close-up, 50 mm lens",
+      "grade": "realistic 1970s documentary look, faded Kodachrome colours, fine film grain",
+      "details": "gravel, a white-painted tree trunk, dew",
+      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+     },
+     "motion": "zoom_in",
+     "cue": "పిల్లలు"
+    }
+   ],
    "seed_beat": 70
+  },
+  {
+   "narration": "ఆయన చనిపోయిన రోజు ఇంట్లోంచి పేపర్లు తీసుకెళ్ళారని కూడా అదే ఎంపీ ఆరోపించారు.",
+   "narration_roman": "Aayana chanipoyina roju intlonchi paperlu theesukellaarani koodaa adhe MP aaropinchaaru.",
+   "chapter": 4,
+   "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+   "visual_type": "ai_image",
+   "visual": "an empty study table in a small house, the drawers pulled open and empty, a lamp still on",
+   "shots": [
+    {
+     "still": {
+      "subject": "an empty study table in a small house, the drawers pulled open and empty, a lamp still on",
+      "moment": "papers taken away",
+      "people": "no people visible",
+      "setting": "a small 1971 Delhi house at night",
+      "weather": "still air indoors",
+      "light": "one warm desk lamp, deep shadows",
+      "camera": "medium shot, 35 mm lens",
+      "grade": "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain",
+      "details": "an empty file cover, a pen stand, dust marks where files lay",
+      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+     },
+     "motion": "zoom_in"
+    }
+   ],
+   "seed_beat": 71
+  },
+  {
+   "narration": "అది కేవలం యాదృచ్ఛికం అని ఒకరు. పోస్ట్‌మార్టమ్ ఎందుకు చేయలేదని ఇంకొకరు. ఏది నిజం?",
+   "narration_roman": "Adhi kevalam yaadhruchchikam ani okaru. Post-mortem endhuku cheyaledhani inkokaru. Edhi nijam?",
+   "chapter": 4,
+   "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+   "visual_type": "ai_image",
+   "visual": "two groups of politicians in a parliament corridor facing each other, both seen from far behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "two groups of politicians in a parliament corridor facing each other, both seen from far behind",
+      "moment": "two sides of the same question",
+      "people": "Indian members of parliament of 1971 in white khadi kurtas, Nehru jackets and caps, seen from behind or far away, no clear faces",
+      "setting": "the round colonnaded sandstone Parliament House of New Delhi in 1971, long corridors of pale pillars, red sandstone base, lawns",
+      "weather": "still air indoors",
+      "light": "flat greenish office light from old tube lights and a window, dust in the air",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "realistic 1970s documentary look, faded Kodachrome colours, fine film grain",
+      "details": "pale pillars, shafts of light, files under arms",
+      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+     },
+     "motion": "zoom_in"
+    }
+   ],
+   "seed_beat": 72
   },
   {
    "narration": "అటు జైల్లో ఉన్న నాగర్‌వాలాకి, సెప్టెంబర్ పది నుంచి గుండె నొప్పి మొదలైంది.",
@@ -2826,11 +2901,11 @@
      "motion": "pan_right"
     }
    ],
-   "seed_beat": 71
+   "seed_beat": 73
   },
   {
-   "narration": "ఆ నెలల్లో అతనికి జైలు హాస్పిటల్ కాదు, ఇర్విన్ హాస్పిటల్‌లో ట్రీట్‌మెంట్ జరిగింది.",
-   "narration_roman": "Aa nelallo athaniki jail hospital kaadhu, Irwin hospital lo treatment jarigindhi.",
+   "narration": "నెలల తరబడి అతనికి జైలు హాస్పిటల్ కాదు, ఇర్విన్ హాస్పిటల్‌లో ట్రీట్‌మెంట్ జరిగింది.",
+   "narration_roman": "Nelala tharabadi athaniki jail hospital kaadhu, Irwin hospital lo treatment jarigindhi.",
    "chapter": 4,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -2852,11 +2927,11 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 72
+   "seed_beat": 74
   },
   {
-   "narration": "చివర్లో జి. బి. పంత్ హాస్పిటల్, కరోనరీ కేర్ యూనిట్. భోజనం చేస్తుంటే కుప్పకూలాడు.",
-   "narration_roman": "Chivarlo G. B. Pant hospital, coronary care unit. Bhojanam chesthunte kuppakoolaadu.",
+   "narration": "చివర్లో జి. బి. పంత్ హాస్పిటల్, కరోనరీ కేర్ యూనిట్. భోజనం చేస్తుంటే కుప్పకూలిపోయాడు.",
+   "narration_roman": "Chivarlo G. B. Pant hospital, coronary care unit. Bhojanam chesthunte kuppakoolipoyaadu.",
    "chapter": 4,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -2879,7 +2954,7 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 73
+   "seed_beat": 75
   },
   {
    "narration": "మార్చ్ రెండు, నైంటీన్ సెవెంటీ టూ. విచారణ పూర్తి కాకముందే నాగర్‌వాలా చనిపోయాడు.",
@@ -2916,7 +2991,7 @@
      "hero": true
     }
    ],
-   "seed_beat": 74
+   "seed_beat": 76
   },
   {
    "narration": "అంటే, అతని రీట్రయల్ ఎప్పటికీ పూర్తి కాలేదు. కోర్టులో కథ అక్కడే ఆగిపోయింది.",
@@ -2944,7 +3019,7 @@
      "label_te": "ముగియని విచారణ"
     }
    ],
-   "seed_beat": 75
+   "seed_beat": 77
   },
   {
    "narration": "లోక్‌సభలో ఒక ఎంపీ, నాగర్‌వాలా చివరి రోజుల్ని ఇలా వివరించారు.",
@@ -2967,7 +3042,7 @@
      ]
     }
    },
-   "seed_beat": 76
+   "seed_beat": 78
   },
   {
    "narration": "ఆఫీషియల్ కారణం హార్ట్ అటాక్. కానీ ఒక్క సంవత్సరంలో రెండు మరణాలు... అనుమానాలు ఆగలేదు.",
@@ -2995,7 +3070,7 @@
      "label_te": "రెండు మరణాలు"
     }
    ],
-   "seed_beat": 77
+   "seed_beat": 79
   },
   {
    "narration": "మే ముప్ఫై, నైంటీన్ సెవెంటీ టూ. లోక్‌సభలో ఈ కేస్ మీద పెద్ద చర్చ జరిగింది.",
@@ -3030,7 +3105,7 @@
      "motion": "pan_left"
     }
    ],
-   "seed_beat": 78
+   "seed_beat": 80
   },
   {
    "narration": "ఏడాదిగా దేశం మొత్తం ఊహించుకుంటూనే ఉంది అని ఎంపీ జ్యోతిర్మయ్ బసు చర్చ మొదలుపెట్టారు.",
@@ -3056,11 +3131,11 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 79
+   "seed_beat": 81
   },
   {
-   "narration": "ఒక క్యాషియర్‌ ఒక్క ఫోన్‌కి ఇంత డబ్బు ఎలా ఇస్తాడు? ఇదే అందరి ప్రశ్న.",
-   "narration_roman": "Oka cashier okka phone ki intha dabbu elaa isthaadu? Idhe andhari prashna.",
+   "narration": "ఒక క్యాషియర్ ఒక్క ఫోన్‌కి ఇంత డబ్బు ఇవ్వడం మామూలు విషయం కాదు. ఎలా ఇచ్చారు?",
+   "narration_roman": "Oka cashier okka phone ki intha dabbu ivvadam maamoolu vishayam kaadhu. Elaa icchaaru?",
    "chapter": 5,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -3082,7 +3157,7 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 80
+   "seed_beat": 82
   },
   {
    "narration": "అరవై లక్షలు అసలు స్ట్రాంగ్ రూమ్ లెడ్జర్‌లో రాశారా? అది కూడా చెక్ చేయమని డిమాండ్ వచ్చింది.",
@@ -3109,7 +3184,7 @@
      "label": "VAULT REGISTER"
     }
    ],
-   "seed_beat": 81
+   "seed_beat": 83
   },
   {
    "narration": "ఇంకో ఎంపీ అన్నారు... నాగర్‌వాలా గొంతే సరిగ్గా లేదు, కాలికి దెబ్బ. అతను ఎవరి గొంతూ మిమిక్ చేయలేడు.",
@@ -3138,7 +3213,7 @@
      "label_te": "సరిగ్గా లేని గొంతు"
     }
    ],
-   "seed_beat": 82
+   "seed_beat": 84
   },
   {
    "narration": "ఇంకో ఎంపీ ప్రకారం, ఒక యాక్సిడెంట్‌లో అతని పుర్రె పగిలి, మాట కూడా సరిగ్గా రాలేదు.",
@@ -3164,11 +3239,11 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 83
+   "seed_beat": 85
   },
   {
-   "narration": "ఆ డబ్బు పెట్టె బరువు దాదాపు అరవై రెండు కిలోలు అని కూడా ఆయన అన్నారు. అంటే, ఒక మనిషి బరువు.",
-   "narration_roman": "Aa dabbu pette baruvu dhaadhaapu aravai rendu kilolu ani koodaa aayana annaaru. Ante, oka manishi baruvu.",
+   "narration": "డబ్బు పెట్టె బరువు దాదాపు అరవై రెండు కిలోలు అని కూడా ఆయన అన్నారు. అంటే, ఒక మనిషంత బరువు.",
+   "narration_roman": "Dabbu pette baruvu dhaadhaapu aravai rendu kilolu ani koodaa aayana annaaru. Ante, oka manishantha baruvu.",
    "chapter": 5,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -3191,11 +3266,11 @@
      "label": "62 KG"
     }
    ],
-   "seed_beat": 84
+   "seed_beat": 86
   },
   {
-   "narration": "ఆ ఎంపీ అన్న మాటలు, పార్లమెంట్ రికార్డులో ఇలాగే ఉన్నాయి.",
-   "narration_roman": "Aa MP anna maatalu, Parliament recordlo ilaage unnaayi.",
+   "narration": "పార్లమెంట్ రికార్డులో ఆ ఎంపీ మాటలు, ఇలాగే ఉన్నాయి.",
+   "narration_roman": "Parliament recordlo aa MP maatalu, ilaage unnaayi.",
    "chapter": 5,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -3214,7 +3289,7 @@
      ]
     }
    },
-   "seed_beat": 85
+   "seed_beat": 87
   },
   {
    "narration": "ప్రభుత్వం వైపు ఎంపీ మాత్రం సింపుల్‌గా అన్నారు. ఒకడు మోసం చేశాడు, దొరికాడు, అంతే.",
@@ -3240,7 +3315,7 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 86
+   "seed_beat": 88
   },
   {
    "narration": "ఫైనాన్స్ మినిస్టర్ చవాన్ కూడా ఒప్పుకున్నారు... ఇది ఇంతకుముందెప్పుడూ జరగని, ఫెంటాస్టిక్ ఘటన అని.",
@@ -3268,7 +3343,7 @@
      "label_te": "ఎప్పుడూ జరగనిది"
     }
    ],
-   "seed_beat": 87
+   "seed_beat": 89
   },
   {
    "narration": "మరి ఆ ఫోన్ వెనక నిజం ఏంటి? అప్పట్లో వినిపించిన మాటలు ఇవి.",
@@ -3300,7 +3375,7 @@
      ]
     }
    },
-   "seed_beat": 88
+   "seed_beat": 90
   },
   {
    "narration": "బంగ్లాదేశ్ కోసం ఇంటెలిజెన్స్ డబ్బు అని కొంతమంది అంటారు. దానికి ప్రూఫ్ ఎవరూ చూపించలేదు.",
@@ -3326,7 +3401,7 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 89
+   "seed_beat": 91
   },
   {
    "narration": "రా సంస్థ పెద్దలు కావ్, నాయర్ దాన్ని పూర్తిగా ఖండించారని ఒక పుస్తకం రాసింది.",
@@ -3354,7 +3429,7 @@
      "label_te": "రా ఖండించింది"
     }
    ],
-   "seed_beat": 90
+   "seed_beat": 92
   },
   {
    "narration": "బంగ్లాదేశ్ పనులకి డబ్బుకి ఏ కొరతా లేదని, నాయర్ ఒక టేప్ ఇంటర్వ్యూలో అన్నారట.",
@@ -3380,7 +3455,7 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 91
+   "seed_beat": 93
   },
   {
    "narration": "నైంటీన్ సెవెంటీ సెవెన్‌లో ఢిల్లీలో ప్రభుత్వం మారింది. ఈ కేస్ ఫైల్ మళ్ళీ తెరుచుకుంది.",
@@ -3407,7 +3482,7 @@
      "label": "1977"
     }
    ],
-   "seed_beat": 92
+   "seed_beat": 94
   },
   {
    "narration": "కొత్త ప్రభుత్వం, జస్టిస్ పి. జగన్మోహన్ రెడ్డి నాయకత్వంలో, ఒక ఎంక్వైరీ కమిషన్ వేసింది.",
@@ -3435,7 +3510,7 @@
      "label_te": "రెడ్డి కమిషన్"
     }
    ],
-   "seed_beat": 93
+   "seed_beat": 95
   },
   {
    "narration": "ఈ జస్టిస్ పి. జగన్మోహన్ రెడ్డి గారు, అంతకుముందు సుప్రీం కోర్టు జడ్జిగా పనిచేశారు.",
@@ -3454,7 +3529,7 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 94
+   "seed_beat": 96
   },
   {
    "narration": "కమిషన్ రిపోర్ట్ ఏం చెప్పిందో, అప్పటి ఒక మ్యాగజైన్ ఇలా రాసింది.",
@@ -3477,11 +3552,11 @@
      ]
     }
    },
-   "seed_beat": 95
+   "seed_beat": 97
   },
   {
-   "narration": "ప్రధాని సెక్రటేరియట్‌లో కొందరు ఆఫీసర్లు, దర్యాప్తు త్వరగా ముగించమని పోలీసులకి చెప్పారని కమిషన్ రాసింది.",
-   "narration_roman": "Pradhaani secretariat lo kondharu officerlu, dharyaapthu thvaragaa muginchamani poleesulaki cheppaarani commission raasindhi.",
+   "narration": "కేస్ త్వరగా ముగించండి అని, పీఎం సెక్రటేరియట్ ఆఫీసర్లు కొందరు పోలీసులకి చెప్పారట. కమిషన్ రాసింది.",
+   "narration_roman": "Case thvaragaa muginchandi ani, PM secretariat officerlu kondharu poleesulaki cheppaarata. Commission raasindhi.",
    "chapter": 5,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -3505,7 +3580,7 @@
      "label_te": "త్వరగా ముగించండి"
     }
    ],
-   "seed_beat": 96
+   "seed_beat": 98
   },
   {
    "narration": "మొరార్జీ దేశాయ్, ఇందిరా గాంధీ, ఇద్దరూ ఆ కమిషన్ ముందుకు వచ్చి సాక్ష్యం చెప్పారు.",
@@ -3531,11 +3606,11 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 97
+   "seed_beat": 99
   },
   {
-   "narration": "ఆ డబ్బు బ్యాంకుదే, ఏదో సీక్రెట్ అవసరానికి తీశారు అని కమిషన్ చెప్పింది.",
-   "narration_roman": "Aa dabbu bankudhe, edho secret avasaraaniki theesaaru ani commission cheppindhi.",
+   "narration": "ఒక్క మాటలో, ఆ డబ్బు బ్యాంకుదే, ఏదో సీక్రెట్ అవసరానికి తీశారు అని కమిషన్ చెప్పింది.",
+   "narration_roman": "Okka maatalo, aa dabbu bankudhe, edho secret avasaraaniki theesaaru ani commission cheppindhi.",
    "chapter": 5,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -3557,11 +3632,11 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 98
+   "seed_beat": 100
   },
   {
-   "narration": "మల్హోత్రా ఇలాంటి లావాదేవీలు ఇంతకుముందు కూడా చేశారని, కమిషన్ క్రాస్ ఎగ్జామినేషన్‌లో తేలింది.",
-   "narration_roman": "Malhotra ilaanti laavaadhevilu inthakumundhu koodaa chesaarani, commission cross examination lo thelindhi.",
+   "narration": "అసలు ట్విస్ట్ ఇక్కడే. మల్హోత్రా ఇలాంటి లావాదేవీలు ఇంతకుముందు కూడా చేశారని తేలింది.",
+   "narration_roman": "Asalu twist ikkade. Malhotra ilaanti laavaadhevilu inthakumundhu koodaa chesaarani thelindhi.",
    "chapter": 5,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -3584,11 +3659,11 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 99
+   "seed_beat": 101
   },
   {
-   "narration": "ఇలా బ్యాంకు నుంచి డబ్బు బయటికి తీసే అలవాటు, ఈ కేస్ కంటే ముందే ఉందని కూడా తేలింది.",
-   "narration_roman": "Ilaa bank nunchi dabbu bayatiki theese alavaatu, ee case kante mundhe undhani koodaa thelindhi.",
+   "narration": "ఇలా బ్యాంకు డబ్బు బయటికి వెళ్ళే అలవాటు, ఈ కేస్ కంటే ముందే ఉంది. అది కూడా తేలింది.",
+   "narration_roman": "Ilaa bank dabbu bayatiki velle alavaatu, ee case kante mundhe undhi. Adhi koodaa thelindhi.",
    "chapter": 5,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -3610,7 +3685,7 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 100
+   "seed_beat": 102
   },
   {
    "narration": "నాగర్‌వాలా, మల్హోత్రా ముందే ఒకరికొకరు తెలుసు అనడానికి సాక్ష్యాలు ఉన్నాయని కూడా అంది.",
@@ -3638,7 +3713,7 @@
      "label_te": "ముందే తెలుసా?"
     }
    ],
-   "seed_beat": 101
+   "seed_beat": 103
   },
   {
    "narration": "కానీ ఎవరు ఆ డబ్బు అడిగారు, ఎందుకు, అనేది మాత్రం కమిషన్ కూడా కనుక్కోలేకపోయింది.",
@@ -3665,7 +3740,7 @@
      "label": "DARK SPOTS"
     }
    ],
-   "seed_beat": 102
+   "seed_beat": 104
   },
   {
    "narration": "అంటే... ఆ ఫోన్ ఎవరు చేశారు అన్న ప్రశ్న, ఇప్పటికీ తెరిచే ఉంది.",
@@ -3699,7 +3774,7 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 103
+   "seed_beat": 105
   },
   {
    "narration": "యాభై ఏళ్ళ తర్వాత కూడా, ఈ కేస్ మీద కొత్త పుస్తకాలు వస్తూనే ఉన్నాయి.",
@@ -3718,7 +3793,7 @@
      "motion": "pan_left"
     }
    ],
-   "seed_beat": 104
+   "seed_beat": 106
   },
   {
    "narration": "మల్హోత్రా, నాగర్‌వాలా, కశ్యప్... ముగ్గురి కథల్లోనూ, ఒక్కో ముక్క ఇప్పటికీ దొరకలేదు.",
@@ -3744,7 +3819,7 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 105
+   "seed_beat": 107
   },
   {
    "narration": "కానీ ఆ కేస్ నేర్పిన పాఠం మాత్రం సింపుల్. ఒక పెద్ద పేరు, ఒక ఫోన్ కాల్, ఒక హడావిడి.",
@@ -3772,7 +3847,39 @@
      "label_te": "అదే ట్రిక్"
     }
    ],
-   "seed_beat": 106
+   "seed_beat": 108
+  },
+  {
+   "narration": "అప్పుడు ల్యాండ్‌లైన్, ఇప్పుడు మొబైల్. ట్రిక్ మాత్రం మారలేదు. పెద్ద పేరు, అర్జెంట్, సీక్రెట్.",
+   "narration_roman": "Appudu landline, ippudu mobile. Trick maathram maaraledhu. Peddha peru, urgent, secret.",
+   "chapter": 6,
+   "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+   "visual_type": "ai_image",
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "THE SAME TRICK",
+     "items": [
+      {
+       "text": "A big name",
+       "ok": false,
+       "at": 1.6
+      },
+      {
+       "text": "Hurry",
+       "ok": false,
+       "at": 2.4
+      },
+      {
+       "text": "Keep it secret",
+       "ok": false,
+       "at": 3.2
+      }
+     ]
+    }
+   },
+   "seed_beat": 109
   },
   {
    "narration": "ఈ రోజు కూడా ఎవరైనా ఫోన్‌లో పెద్ద పేరు చెప్పి డబ్బు అడిగితే, ఒక్క నిమిషం ఆగండి.",
@@ -3798,7 +3905,7 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 107
+   "seed_beat": 110
   },
   {
    "narration": "ఫోన్ పెట్టేసి, ఆ ఆఫీస్ అసలు నంబర్‌కి మీరే తిరిగి ఫోన్ చేసి చెక్ చేసుకోండి.",
@@ -3817,7 +3924,7 @@
      "motion": "pan_right"
     }
    ],
-   "seed_beat": 108
+   "seed_beat": 111
   },
   {
    "narration": "ఫోన్‌లో ఎవరు ఓటీపీ, పిన్, పాస్‌వర్డ్ అడిగినా, పేరు ఎంత పెద్దదైనా, చెప్పకండి.",
@@ -3845,7 +3952,7 @@
      "label_te": "ఓటీపీ చెప్పొద్దు"
     }
    ],
-   "seed_beat": 109
+   "seed_beat": 112
   },
   {
    "narration": "మల్హోత్రా నిజంగా మోసపోయారా? లేక ఆ రోజు ఇంకెవరో తెర వెనక ఉన్నారా?",
@@ -3881,7 +3988,7 @@
      "hero": true
     }
    ],
-   "seed_beat": 110
+   "seed_beat": 113
   },
   {
    "narration": "మీ ఊహ ఏంటి? ఆ ఫోన్ ఎవరు చేశారనుకుంటున్నారు? కామెంట్‌లో చెప్పండి.",
@@ -3907,7 +4014,7 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 111
+   "seed_beat": 114
   },
   {
    "narration": "పెద్ద పేరు ఉన్న గొంతుకి భయపడటం సహజం. కానీ ఒక్క నిమిషం ఆగితే, మన డబ్బు మనకే ఉంటుంది.",
@@ -3933,7 +4040,7 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 112
+   "seed_beat": 115
   },
   {
    "narration": "చరిత్ర దాచిన ఇలాంటి నిజమైన కేసుల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -3952,33 +4059,33 @@
      "motion": "zoom_out"
     }
    ],
-   "seed_beat": 113
+   "seed_beat": 116
   }
  ],
  "shorts": [
   {
-   "from": 7,
-   "to": 23,
-   "title": "ప్రధాని పేరుతో ఫోన్... 60 లక్షలు ఇచ్చేశాడు! | Nagarwala Case Telugu",
+   "from": 8,
+   "to": 16,
+   "title": "పీఎం పేరుతో ఫోన్... 60 లక్షలు ఇచ్చేశాడు! | Nagarwala Case Telugu",
    "comment": "ఇలాంటి ఫోన్ మీకు వస్తే, మీరు ఏం చేస్తారు?"
   },
   {
-   "from": 32,
+   "from": 36,
    "to": 44,
    "title": "8 గంటల్లో 60 లక్షల దొంగ దొరికాడు! | Delhi 1971 Telugu",
    "comment": "ఢిల్లీ పోలీసులు ఎనిమిది గంటల్లో ఎలా పట్టుకున్నారని అనుకుంటున్నారు?"
   },
   {
-   "from": 47,
-   "to": 58,
-   "title": "3 రోజుల్లో శిక్ష... తర్వాత రద్దు! | Nagarwala Trial Telugu",
+   "from": 48,
+   "to": 56,
+   "title": "3 రోజుల్లో శిక్ష... ఎందుకంత హడావిడి? | Nagarwala Trial Telugu",
    "comment": "మూడు రోజుల్లో తీర్పు... ఇది న్యాయమా, హడావిడా?"
   },
   {
-   "from": 67,
-   "to": 80,
-   "title": "ఒకే ఏడాదిలో రెండు మరణాలు! | Nagarwala Mystery Telugu",
-   "comment": "ఈ రెండు మరణాలు యాదృచ్ఛికమేనా? మీ అభిప్రాయం ఏంటి?"
+   "from": 69,
+   "to": 75,
+   "title": "దర్యాప్తు ఆఫీసర్ యాక్సిడెంట్... యాదృచ్ఛికమా? | Nagarwala Mystery Telugu",
+   "comment": "ఈ యాక్సిడెంట్ కేవలం యాదృచ్ఛికమేనా? మీ అభిప్రాయం ఏంటి?"
   }
  ]
 }
