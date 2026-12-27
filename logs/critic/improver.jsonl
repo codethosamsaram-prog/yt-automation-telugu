@@ -35,3 +35,4 @@
 {"at": "20261227-1501", "branch": "improve/20261227-render-overview", "result": "merged", "change": "Pictures of a coming video can now be looked at before the render, so wrong ones are found in time", "selfcheck_tail": ""}
 {"at": "20261227-1506", "branch": "improve/20261227-render-realclips", "result": "merged", "change": "Real video clips are searched by the place name again, so a video no longer ends up with 1 real clip instead of 10", "selfcheck_tail": ""}
 {"at": "20261227-1517", "branch": "improve/20261227-render-endcard", "result": "merged", "change": "A Short that ends on a list or document no longer shows two texts over each other", "selfcheck_tail": ""}
+{"at": "20261227-1520", "branch": "improve/20261227-render-premakeagain", "result": "merged", "change": "Pictures can also be made ahead for a video that is repaired and made again", "selfcheck_tail": ""}
