@@ -4,6 +4,7 @@ Runs in thumbmodel.yml on GitHub, never on his laptop.
     python -m ytauto.thumb_model collect [--few 6]    # channels, videos, their marks -> work/videos.json
     python -m ytauto.thumb_model look <k> <n>         # part k of n: fetch the pictures, measure them -> work/part<k>.npz
     python -m ytauto.thumb_model learn [--few 1]      # compare, test on unseen channels -> data/thumb_model.json, research/THUMB_MODEL.md
+    python -m ytauto.thumb_model learn --ours         # the same on videos like ours only -> data/thumb_model_ours.json, research/THUMB_MODEL_OURS.md
 
 THE CLICK RATE OF OTHER CHANNELS IS PRIVATE: YouTube shows it to the owner only. The mark here = views against the same channel's normal at that time
 (topic_model.marks). Views also depend on the topic, so every number is given twice: as it is, and after taking away what the TITLE alone explains.
@@ -13,6 +14,7 @@ from __future__ import annotations
 
 import io
 import json
+import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
@@ -49,6 +51,24 @@ LOOKS = {
     "a mystery shape": ("a mysterious hidden silhouette in shadow", "a clear well-lit subject"),
     "before and after or a question": ("a thumbnail with a big question mark", "a thumbnail without a question mark"),
 }
+# Seen on the sheets of the first full run (2026-12-27): these picked the wrong pictures (plants and phones as "an animal"), so nobody may learn from them.
+BROKEN = {"an animal", "a person looking at you", "one single big subject", "before and after or a question"}
+# Yes/no looks: the picture must fit the first line better than all the others together. The sheet shows a random sample of the "yes" pictures.
+OTHERS = ("a photo of a person", "a photo of plants or food", "a photo of a phone or a machine", "a slide with only text", "a modern building or a street", "a landscape")
+KINDS = {
+    "an animal (yes/no)": ("a photo of a wild animal such as a tiger, snake, shark or elephant",),
+    "a skull or skeleton": ("a human skull or a skeleton",),
+    "an alien or monster": ("an alien or a monster creature",),
+    "a stone statue or carving": ("an ancient stone statue or stone carving",),
+    "an old temple or ruin": ("an ancient stone temple or ruins",),
+    "a painted god or hero": ("a painting of a Hindu god or a mythological warrior",),
+    "a collage of many photos": ("a collage of many small photos",),
+}
+# "Videos like ours" by title: these themes of topic_model.THEMES, and none of the words of lessons, songs, films, horoscopes, phones and children's stories.
+OURS = ("what if", "secret, spies, operations", "experiments", "mystery, unsolved", "survival", "escape, prison", "crime, murder", "heist, fraud", "disaster, crash", "war, army", "space", "body, mind, death", "temples, gods",
+        "epics", "kings, history", "real person's life", "animals")
+NOT_LIKE_OURS = (r"class\b|syllabus|exam|model paper|constable|appsc|tspsc|\bdsc\b|group.?[1-4]\b|current affairs|\bgk\b|\bquiz|\bbits?\b|recruit|\bjobs?\b|\bsongs?\b|bhakti|stotra|trailer|teaser|full movie|movie scene|\bscenes?\b|\blive\b|"
+                 r"rasi|horoscope|unboxing|review|mobile|phone|\b5g\b|kids|cartoon|rhymes|moral stor|recipe|stock market|trading|పాటలు|స్తోత్ర|రాశి|జాతక|నీతి కథ|కరెంట్ అఫైర్స్")
 PIXEL = ("bright", "strong contrast", "strong colours", "much red", "much yellow", "much blue", "much black", "busy, many details", "has a face", "faces (number)", "a big face", "text area", "text pieces (number)", "height of the biggest text")
 SHARE = {"has a face"}      # yes/no; the others compare each channel's top third with its bottom third
 
@@ -212,17 +232,21 @@ def spread(rows: list[dict], order, per: int = 2, n: int = 42) -> list[dict]:
     return out
 
 
-def learn(few: int) -> int:
+def like_ours(title: str) -> bool:
+    return not re.search(NOT_LIKE_OURS, title, re.I) and any(re.search(tm.THEMES[k], title, re.I) for k in OURS)
+
+
+def learn(few: int, ours: bool = False) -> int:
     import numpy as np
     from sentence_transformers import SentenceTransformer
     src = json.loads((WORK / "videos.json").read_text(encoding="utf-8"))
     parts = [np.load(p) for p in sorted(WORK.glob("part*.npz"))]
     at = {v: k for k, v in enumerate(np.concatenate([p["ids"] for p in parts]))}
     emb, px = np.concatenate([p["emb"] for p in parts]).astype("float64"), np.concatenate([p["px"] for p in parts]).astype("float64")
-    rows = [r for r in src["rows"] if r["id"] in at]
+    rows = [r for r in src["rows"] if r["id"] in at and (not ours or like_ours(r["title"]))]
     k = [at[r["id"]] for r in rows]
     emb, px, y, g = emb[k], px[k], np.array([r["mark"] for r in rows]), [r["channel"] for r in rows]
-    if len(rows) < (100 if few else 20000):
+    if len(rows) < (100 if few else 3000 if ours else 20000):
         print(f"::warning::[thumb] only {len(rows)} pictures: nothing saved")
         return 1
     by = {n: np.where(np.array(g) == n)[0] for n in sorted(set(g))}
@@ -238,10 +262,20 @@ def learn(few: int) -> int:
     recent = {n: i[new[i]] for n, i in by.items()}
     feats = [(n, px[:, j], n in SHARE) for j, n in enumerate(PIXEL)]
     for n, pair in LOOKS.items():
+        if n in BROKEN:
+            continue
         q = clip.encode(list(pair), normalize_embeddings=True).astype("float64")
         s = emb @ (q[0] - q[1])
         feats.append((n, s, False))
         sheet(spread(rows, np.argsort(-s)), "look_" + "".join(c if c.isalnum() else "_" for c in n))
+    no = clip.encode(list(OTHERS), normalize_embeddings=True).astype("float64")
+    for n, yes in KINDS.items():
+        a = np.exp(100 * (emb @ np.vstack([clip.encode(list(yes), normalize_embeddings=True).astype("float64"), no]).T))
+        s = a[:, 0] / a.sum(axis=1) - .5
+        feats.append((n, s, True))
+        some = np.random.default_rng(5).permutation(np.where(s > 0)[0])
+        print(f"[thumb] {n}: {len(some):,} pictures")
+        sheet(spread(rows, some), "kind_" + "".join(c if c.isalnum() else "_" for c in n))
     out = []
     for n, x, yn in feats:
         a, b, c = effect(x, y, by, yn), effect(x, rest, by, yn), effect(x, rest, recent, yn)
@@ -251,18 +285,18 @@ def learn(few: int) -> int:
     big = np.array([r["views"] >= 50_000 for r in rows])
     sheet(spread(rows, [i for i in np.argsort(-rest) if big[i]]), "winners")
     sheet(spread(rows, np.argsort(rest)), "losers")
-    d = {"date": f"{datetime.now(settings.TZ):%Y-%m-%d}", "thumbnails": len(rows), "channels": len(by), "since_2025": int(new.sum()), "seen": src["seen"], "units": src["units"], "test": {n: round(v, 3) for n, v in test.items()}, "looks": out}
+    d = {"date": f"{datetime.now(settings.TZ):%Y-%m-%d}", "thumbnails": len(rows), "channels": len(by), "since_2025": int(new.sum()), "seen": src["seen"], "units": src["units"], "test": {n: round(v, 3) for n, v in test.items()}, "looks": out, "ours": ours}
     print(page(d))
     if not few:
-        PAGE.write_text(page(d), encoding="utf-8")
-        OUT.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        PAGE.with_stem(PAGE.stem + "_OURS" * ours).write_text(page(d), encoding="utf-8")
+        OUT.with_stem(OUT.stem + "_ours" * ours).write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return 0
 
 
 def page(d: dict) -> str:
     f = lambda e: f"{e['times']:.2f}x ({e['low']:.2f}-{e['high']:.2f})" if e else "-"  # noqa: E731
     return "\n".join(["# What winning Telugu thumbnails have in common (learned, not guessed)", "", "Written by `ytauto/thumb_model.py` in the cloud. Do not edit by hand. Our own A/B tests and the owner's word win.", "",
-                      f"**{d['date']}:** {d['thumbnails']:,} thumbnails of full videos, {d['channels']} Telugu channels ({d['since_2025']:,} since 2025).", "",
+                      f"**{d['date']}:** {d['thumbnails']:,} thumbnails of full videos, {d['channels']} Telugu channels ({d['since_2025']:,} since 2025)." + (" ONLY videos like ours (temples, history, mysteries, true stories, science), chosen by title." if d.get("ours") else ""), "",
                       "Other channels' click rate is private. The measure is VIEWS against the same channel's normal; \"picture only\" takes away what the title explains. In brackets: the range that chance allows (95%). "
                       "A range that contains 1.00 = no proof of any effect.", "",
                       "**Test on channels it never saw** (0 = luck, 1 = perfect): " + ", ".join(f"{n} {v:.2f}" for n, v in d["test"].items()), "",
@@ -276,7 +310,7 @@ def main() -> int:
         sys.stdout.reconfigure(encoding="utf-8")
     a = sys.argv
     few = int(a[a.index("--few") + 1]) if "--few" in a else 0
-    return collect(few) if a[1] == "collect" else look(int(a[2]), int(a[3])) if a[1] == "look" else learn(few)
+    return collect(few) if a[1] == "collect" else look(int(a[2]), int(a[3])) if a[1] == "look" else learn(few, "--ours" in a)
 
 
 if __name__ == "__main__":

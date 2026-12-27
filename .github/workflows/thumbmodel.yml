@@ -2,12 +2,13 @@
 # it uses up to 6,500 of the 10,000 daily YouTube units, so a start in the two hours before 13:31 IST waits until they are new again.
 name: thumb-model
 on:
-  workflow_dispatch: { inputs: { few: { description: "only this many channels, saves nothing (a try)", default: "" } } }
+  workflow_dispatch: { inputs: { few: { description: "only this many channels, saves nothing (a try)", default: "" }, from_run: { description: "learn again from the pictures of this run (kept 1 day), only from videos like ours", default: "" } } }
 concurrency: { group: thumb-model, cancel-in-progress: false }
-permissions: { contents: write }
+permissions: { contents: write, actions: read }
 env: { PYTHONIOENCODING: utf-8, FEW: "${{ inputs.few }}" }
 jobs:
   collect:
+    if: inputs.from_run == ''
     runs-on: ubuntu-latest
     timeout-minutes: 200
     env:
@@ -49,6 +50,7 @@ jobs:
         with: { name: "thumb-part-${{ matrix.k }}", path: "work/part*.npz", retention-days: 1 }
   learn:
     needs: look
+    if: ${{ !cancelled() && (needs.look.result == 'success' || inputs.from_run != '') }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -58,8 +60,8 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install -q sentence-transformers requests numpy pillow
       - uses: actions/download-artifact@v4
-        with: { pattern: "thumb-*", path: work, merge-multiple: true }
-      - run: python -m ytauto.thumb_model learn ${FEW:+--few "$FEW"}
+        with: { pattern: "thumb-*", path: work, merge-multiple: true, run-id: "${{ inputs.from_run || github.run_id }}", github-token: "${{ github.token }}" }
+      - run: python -m ytauto.thumb_model learn ${FEW:+--few "$FEW"} ${{ inputs.from_run && '--ours' || '' }}
       - uses: actions/upload-artifact@v4
         with: { name: sheets, path: "work/sheet_*.jpg", retention-days: 2 }
       - name: Save what was learned
@@ -67,5 +69,5 @@ jobs:
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
           [ -f work/wide.json ] && cp work/wide.json data/telugu_channels_wide.json
-          git add data/telugu_channels_wide.json data/thumb_model.json research/THUMB_MODEL.md
+          git add data/telugu_channels_wide.json data/thumb_model*.json research/THUMB_MODEL*.md
           git diff --cached --quiet || { git commit -qm "Learned what winning Telugu thumbnails have in common [skip ci]" && bash tools/push_retry.sh; }
