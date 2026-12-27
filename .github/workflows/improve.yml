@@ -23,6 +23,7 @@ jobs:
       - run: pip install -q -r requirements.txt -r requirements-cloud.txt --extra-index-url https://download.pytorch.org/whl/cpu
       - name: Self-check
         id: check
+        shell: bash      # = with pipefail. Without it `| tee` hid every failed self-check and all branches were merged (found 27 Dec 2026)
         run: python -m ytauto.selfcheck 2>&1 | tee selfcheck.log
       - name: Merge into main (or log the failure)
         if: always()
