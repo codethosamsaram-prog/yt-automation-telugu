@@ -610,16 +610,16 @@
    "shots": [
     {
      "still": {
-      "subject": "the inside of a small stone sanctum filled with still green water up to the ceiling, seen underwater",
-      "moment": "the flooded sanctum, the dark smooth pillar standing still under the water",
+      "subject": "one smooth solid upright dark wooden pillar with straight sides and a rounded dome top, on a low round stone base, standing alone under still green water in a small stone room",
+      "moment": "the flooded room, nothing moves",
       "people": "no people visible",
-      "setting": "a small dim granite sanctum of an old Andhra Shiva temple: a dark wooden Shiva linga, one smooth solid upright pillar with straight sides and a rounded dome top, on a low round stone base, brass oil lamps, a wet stone floor, marigold garlands",
+      "setting": "a small dim granite room with bare block walls, an empty stone doorway behind the pillar, nothing else in the room",
       "weather": "still air inside, dust in the light",
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "underwater wide shot, 20 mm lens",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "silt drifting, a stone doorway frame, faint shafts of light from above the water",
-      "avoid": "pots, jars, lids on the linga, English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
+      "details": "silt drifting, a few marigold petals floating, faint shafts of light from above",
+      "avoid": "statues, figures, faces, Buddha, pots, jars, lids, a second pillar, English text, plastic, cartoon style, skulls"
      },
      "motion": "zoom_in"
     }
@@ -2679,16 +2679,16 @@
    "shots": [
     {
      "still": {
-      "subject": "a village house drawn as numbered pieces floating apart in the air, like an exploded diagram",
-      "moment": "a home in pieces",
+      "subject": "a small old village house taken apart on open ground: the bare mud walls still stand, the wooden beams, the door and the roof tiles lie in neat rows beside it",
+      "moment": "a home in pieces, ready to be moved",
       "people": "no people visible",
       "setting": "the wide Krishna river between the low rocky Nallamala hills of Rayalaseema, Andhra Pradesh: green-brown water, dry scrub forest on the slopes, sandbanks",
       "weather": "hot dry summer air, a little haze",
       "light": "low golden-hour sun, long shadows",
       "camera": "medium-wide shot, 35 mm lens",
       "grade": "warm earth tones, gentle contrast, natural documentary look",
-      "details": "tiles, beams, a door, each with a small number",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
+      "details": "small chalk marks on the beams, stacked red tiles, a door lying flat on the grass",
+      "avoid": "anything floating in the air, English text, readable signs, domes, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in"
     }
@@ -3931,16 +3931,16 @@
    "shots": [
     {
      "still": {
-      "subject": "a paper rubbing of an old inscription spread on a table with a ruler",
-      "moment": "the 8th-century letters",
+      "subject": "three rolled black paper rubbings tied with string beside a rough broken granite slab, seen from the side",
+      "moment": "the evidence comes to the office",
       "people": "no people visible",
-      "setting": "a 1980 government drawing office: a large drafting table with ink drawings of a temple elevation, set squares, a brass lamp, files tied with red tape",
+      "setting": "a 1980 Indian government office: a large wooden table, files tied with red tape, a brass lamp, a plain wall",
       "weather": "still air inside, dust in the light",
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "top-down shot, 50 mm lens",
       "grade": "slightly faded 1970s colour film look, warm and grainy",
-      "details": "black rubbing paper, chalk, a ruler",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, modern phones, plastic, cartoon style, skulls, gore"
+      "details": "an ink pad, a soft brush, black dust on the wood",
+      "avoid": "writing, letters, drawings of buildings, pagoda roofs, English text, modern phones, plastic, cartoon style"
      },
      "motion": "zoom_in",
      "label": "8TH CENTURY"
