@@ -38,3 +38,4 @@
 {"at": "20261227-1520", "branch": "improve/20261227-render-premakeagain", "result": "merged", "change": "Pictures can also be made ahead for a video that is repaired and made again", "selfcheck_tail": ""}
 {"at": "20261227-1643", "branch": "improve/20261227-publish-fix-quota", "result": "merged", "change": "The publish check waits for YouTube's daily allowance instead of using up its six tries in the night", "selfcheck_tail": ""}
 {"at": "20261227-1707", "branch": "improve/20261227-publish-playlist", "result": "merged", "change": "A video whose playlist was missed at upload gets it when it is scheduled", "selfcheck_tail": ""}
+{"at": "20261227-1722", "branch": "improve/20261227-publish-allowance", "result": "merged", "change": "A big study can no longer use up the YouTube allowance that publishing needs", "selfcheck_tail": ""}
