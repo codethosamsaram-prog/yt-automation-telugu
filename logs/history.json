@@ -190,5 +190,24 @@
     "privacy": "private",
     "thumbnail_set": true,
     "synthetic": true
+  },
+  {
+    "date": "20261227",
+    "topic": "Voyager 1: the farthest machine carries a Telugu greeting (Golden Record, 2026 silence)",
+    "title": "ఏలియన్స్ కోసం తెలుగులో మెసేజ్ పంపిన నాసా! | Voyager 1 Golden Record Telugu",
+    "duration": 706.47,
+    "status": "awaiting_review",
+    "music": [
+      "floating_cities",
+      "half_mystery",
+      "lightless_dawn"
+    ],
+    "video_id": "8wQ7yBiYr8c",
+    "url": "https://youtu.be/8wQ7yBiYr8c",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true
   }
 ]

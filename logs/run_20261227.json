@@ -1,96 +1,101 @@
 {
   "date": "20261227",
-  "started": "2026-12-27T09:04:12+05:30",
+  "started": "2026-12-27T10:53:51+05:30",
   "events": [
     {
-      "t": "2026-12-27T09:04:12+05:30",
+      "t": "2026-12-27T10:53:51+05:30",
       "step": "enhance",
       "msg": "evidence scenes: +5 documents from the claims table (critic T8): b64, b73, b55, b118, b101"
     },
     {
-      "t": "2026-12-27T09:04:12+05:30",
+      "t": "2026-12-27T10:53:51+05:30",
       "step": "validate",
       "msg": "126 beats, 1378 words, visuals {'ai_video': 0, 'ai_image': 126, 'stock_video': 0}"
     },
     {
-      "t": "2026-12-27T09:04:12+05:30",
+      "t": "2026-12-27T10:53:51+05:30",
       "step": "validate",
       "msg": "warning: beat 57: 10 beats in a row without a graphic scene (map/document/checklist/split); add one every 5-9 beats"
     },
     {
-      "t": "2026-12-27T09:04:12+05:30",
+      "t": "2026-12-27T10:53:51+05:30",
       "step": "validate",
       "msg": "warning: 98/154 shots are real photos; aim for 40-50% real, rest AI scenes"
     },
     {
-      "t": "2026-12-27T09:04:13+05:30",
+      "t": "2026-12-27T10:53:51+05:30",
+      "step": "validate",
+      "msg": "warning: beat 122: the photo 'The Earth seen from Apollo 17.jpg' is already in beat 58; name another photo or another close-up of it (#NN)"
+    },
+    {
+      "t": "2026-12-27T10:53:52+05:30",
       "step": "clips",
       "msg": "uploaded 0 first-frame images for image+text clips"
     },
     {
-      "t": "2026-12-27T09:04:15+05:30",
+      "t": "2026-12-27T10:53:54+05:30",
       "step": "clips",
       "msg": "posted 8 clip jobs for the college GPU (board voyager1)"
     },
     {
-      "t": "2026-12-27T09:04:15+05:30",
+      "t": "2026-12-27T10:53:55+05:30",
       "step": "clips",
       "msg": "college GPU: 8/8 clips ready after 0 min"
     },
     {
-      "t": "2026-12-27T09:04:23+05:30",
+      "t": "2026-12-27T10:54:08+05:30",
       "step": "clips",
       "msg": "clip check: no broken clips"
     },
     {
-      "t": "2026-12-27T09:04:23+05:30",
+      "t": "2026-12-27T10:54:08+05:30",
       "step": "clips",
       "msg": "college GPU delivered 8/8 clips"
     },
     {
-      "t": "2026-12-27T09:06:57+05:30",
+      "t": "2026-12-27T10:56:24+05:30",
       "step": "voice",
       "msg": "narrator takes for 126/126 beats"
     },
     {
-      "t": "2026-12-27T09:06:57+05:30",
+      "t": "2026-12-27T10:56:24+05:30",
       "step": "motion",
       "msg": "133 scenes: story=109, photo=0, map=3, document=12, checklist=1, split=1, chapter=7; AI shots {'generated': 0, 'cached': 94, 'failed': 0, 'providers': {}}; hero clips {'made': 8, 'cached': 0, 'failed': 0, 'by': {}}"
     },
     {
-      "t": "2026-12-27T09:06:57+05:30",
+      "t": "2026-12-27T10:56:24+05:30",
       "step": "music",
       "msg": "library (floating_cities.wav), volume 0.15, duck 0.45"
     },
     {
-      "t": "2026-12-27T09:06:57+05:30",
+      "t": "2026-12-27T10:56:24+05:30",
       "step": "music",
       "msg": "acts: floating_cities@scene0 -> half_mystery@scene39 -> lightless_dawn@scene95 -> floating_cities@scene120"
     },
     {
-      "t": "2026-12-27T09:43:04+05:30",
+      "t": "2026-12-27T11:31:36+05:30",
       "step": "render",
-      "msg": "motion engine: 133 scenes, 208.1 MB, 85 archive credits, 76 AI images"
+      "msg": "motion engine: 133 scenes, 208.4 MB, 86 archive credits, 75 AI images"
     },
     {
-      "t": "2026-12-27T09:43:22+05:30",
+      "t": "2026-12-27T11:31:53+05:30",
       "step": "thumbnail",
       "msg": "owner-approved design (simple first), 2 real photos, 2 variants"
     },
     {
-      "t": "2026-12-27T09:43:57+05:30",
+      "t": "2026-12-27T11:32:27+05:30",
       "step": "verify",
-      "msg": "ok: 706.47s, 208.1 MB, mean -16.8 dB",
+      "msg": "ok: 706.47s, 208.4 MB, mean -16.8 dB",
       "report": {
         "duration": 706.47,
-        "size_mb": 208.1,
+        "size_mb": 208.4,
         "video": {
           "codec_name": "h264",
           "codec_type": "video",
           "width": 1920,
           "height": 1080,
           "r_frame_rate": "30/1",
-          "bit_rate": "2155677"
+          "bit_rate": "2158581"
         },
         "audio": {
           "codec_name": "aac",
@@ -104,9 +109,9 @@
       }
     },
     {
-      "t": "2026-12-27T09:44:40+05:30",
+      "t": "2026-12-27T11:33:09+05:30",
       "step": "qa",
-      "msg": "FAILED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=FAIL, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 19.2 dB over music",
+      "msg": "PASSED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 19.2 dB over music",
       "report": {
         "video": "final_video.mp4",
         "engine": "motion",
@@ -123,25 +128,23 @@
         "checks": {
           "a_ai_images": {
             "pass": true,
-            "made": 76,
+            "made": 75,
             "planned": 55,
             "floor": 0.5
           },
           "a_photos_resolved": {
             "pass": true,
             "photos": 147,
-            "archive_credits": 85,
-            "ai_images": 76
+            "archive_credits": 86,
+            "ai_images": 75
           },
           "a_no_repeated_photo": {
             "pass": true,
             "repeated": []
           },
           "b_motion": {
-            "pass": false,
-            "frozen_at_s": [
-              "26.366667"
-            ]
+            "pass": true,
+            "frozen_at_s": []
           },
           "c_loudness": {
             "pass": true,
@@ -160,7 +163,7 @@
             "leaks": []
           }
         },
-        "passed": false,
+        "passed": true,
         "frames": [
           "qa_frame_1.png @ 58.9s",
           "qa_frame_2.png @ 176.6s",
@@ -173,12 +176,118 @@
       }
     },
     {
-      "t": "2026-12-27T09:44:40+05:30",
-      "step": "qa",
-      "msg": "not uploading: fix what output/qa/report.json flags and re-run (see CLAUDE.md, QA loop)"
+      "t": "2026-12-27T11:42:52+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-27T11:42:58+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/8wQ7yBiYr8c privacy=private"
+    },
+    {
+      "t": "2026-12-27T11:47:55+05:30",
+      "step": "captions",
+      "msg": "subtitle tracks ['te', 'en', 'hi']; localized title/description ['hi']"
+    },
+    {
+      "t": "2026-12-27T11:47:56+05:30",
+      "step": "growth",
+      "msg": "added to playlist 'అంతరిక్ష రహస్యాలు | Space Mysteries'"
+    },
+    {
+      "t": "2026-12-27T11:47:56+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-27T11:47:58+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/TXIJDFS70ZA privacy=private"
+    },
+    {
+      "t": "2026-12-27T11:47:58+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-27T11:48:00+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/i7AoDasOrK0 privacy=private"
+    },
+    {
+      "t": "2026-12-27T11:48:00+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-27T11:48:03+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/KSOeuurfN8o privacy=private"
+    },
+    {
+      "t": "2026-12-27T11:48:03+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-27T11:48:05+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/soukhI_GMHo privacy=private"
     }
   ],
-  "status": "qa_failed",
+  "status": "awaiting_review",
   "topic": "Voyager 1: the farthest machine carries a Telugu greeting (Golden Record, 2026 silence)",
-  "title": "ఏలియన్స్ కోసం తెలుగులో మెసేజ్ పంపిన నాసా! | Voyager 1 Golden Record Telugu"
+  "title": "ఏలియన్స్ కోసం తెలుగులో మెసేజ్ పంపిన నాసా! | Voyager 1 Golden Record Telugu",
+  "youtube": {
+    "video_id": "8wQ7yBiYr8c",
+    "url": "https://youtu.be/8wQ7yBiYr8c",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true,
+    "captions": {
+      "tracks": [
+        "te",
+        "en",
+        "hi"
+      ],
+      "localized": [
+        "hi"
+      ]
+    },
+    "playlist": "PLa_M78OECvWk",
+    "comment": "ఆ బంగారు రికార్డులో మీ గొంతు ఉంటే, ఏలియన్స్‌కి ఏం చెప్పేవాళ్లు? ఒక్క లైన్‌లో రాయండి.",
+    "shorts": [
+      {
+        "video_id": "TXIJDFS70ZA",
+        "url": "https://youtu.be/TXIJDFS70ZA",
+        "title": "భూమి ఆఖరి ఫోటో... ఒక్క చుక్క! | Pale Blue Dot",
+        "file": "short_1.mp4",
+        "full_url": "https://youtu.be/8wQ7yBiYr8c"
+      },
+      {
+        "video_id": "i7AoDasOrK0",
+        "url": "https://youtu.be/i7AoDasOrK0",
+        "title": "మూగబోయిన వాయేజర్‌ని బతికించిన పాత నోట్! | Voyager 1",
+        "file": "short_2.mp4",
+        "full_url": "https://youtu.be/8wQ7yBiYr8c"
+      },
+      {
+        "video_id": "KSOeuurfN8o",
+        "url": "https://youtu.be/KSOeuurfN8o",
+        "title": "ఏలియన్స్‌కి తెలుగులో నమస్తే! | Golden Record",
+        "file": "short_3.mp4",
+        "full_url": "https://youtu.be/8wQ7yBiYr8c"
+      },
+      {
+        "video_id": "soukhI_GMHo",
+        "url": "https://youtu.be/soukhI_GMHo",
+        "title": "మ్యూజియంలో వినిపించిన నాన్న గొంతు! | Voyager Record",
+        "file": "short_4.mp4",
+        "full_url": "https://youtu.be/8wQ7yBiYr8c"
+      }
+    ]
+  }
 }

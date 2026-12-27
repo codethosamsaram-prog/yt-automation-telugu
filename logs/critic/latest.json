@@ -1,16 +1,14 @@
 {
  "board": "voyager1",
  "topic": "Voyager 1: the farthest machine carries a Telugu greeting (Golden Record, 2026 silence)",
- "at": "20261227-0416",
- "run": "52050126395",
- "commit": "5cddec494cafe473b1317ea6e52d46d06353baab",
- "score": 64.0,
+ "at": "20261227-0620",
+ "run": "52061335677",
+ "commit": "2ef7435b4403e462f8a4688c047693e3341f33e2",
+ "score": 84.0,
  "metrics": {
   "T1": {
-   "pass": false,
-   "failed": [
-    "b_motion"
-   ]
+   "pass": true,
+   "failed": []
   },
   "T2": {
    "pass": true,
@@ -38,7 +36,7 @@
   },
   "T13": {
    "pass": true,
-   "real_videos": 21,
+   "real_videos": 20,
    "target": 10
   },
   "T7": {
@@ -63,7 +61,7 @@
   "T11": {
    "pass": true,
    "polish": 8.0,
-   "bad_frames": 1
+   "bad_frames": 0
   },
   "T12": {
    "pass": false,
@@ -72,38 +70,14 @@
  },
  "gaps": [
   {
-   "target": "T1",
-   "severity": "critical",
-   "gap": "QA check b_motion failed",
-   "evidence": {
-    "pass": false,
-    "frozen_at_s": [
-     "26.366667"
-    ]
-   },
-   "next_step": "fix the cause in the audio/visual code, not the threshold",
-   "where": "ytauto/qa.py + the step it checks"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "beat 67: Hindi store signs ('rama store') visible in what should be an authentic Telugu/Udupi context.",
-   "evidence": {
-    "frame": 8,
-    "beat": 67
-   },
-   "next_step": "Update prompt to generate or swap in storefront signs with clear regional South Indian text/Telugu-Kannada script aesthetics.",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 7.0/10: Text mixing English and Telugu ('ALIENS కి తెలుగు MESSAGE?') inside a tilted red box looks cluttered and hard to read at 160px.; English title 'VOYAGER 1' at the top is redundant with the main thumbnail text and distracts from the focal point.",
+   "gap": "thumbnail 7.0/10: Text layout uses English and Telugu mixed awkwardly ('ALIENS కి తెలుగు MESSAGE?'), which can look cluttered at small mobile size.; English title 'VOYAGER 1' at the top adds unnecessary text clutter when the focus should be on the main hook.",
    "evidence": [
-    "Text mixing English and Telugu ('ALIENS కి తెలుగు MESSAGE?') inside a tilted red box looks cluttered and hard to read at 160px.",
-    "English title 'VOYAGER 1' at the top is redundant with the main thumbnail text and distracts from the focal point."
+    "Text layout uses English and Telugu mixed awkwardly ('ALIENS కి తెలుగు MESSAGE?'), which can look cluttered at small mobile size.",
+    "English title 'VOYAGER 1' at the top adds unnecessary text clutter when the focus should be on the main hook."
    ],
-   "next_step": "Remove the top English text. Simplify the text on the red box to purely bold native Telugu like 'ఏలియన్స్ కి తెలుగు మెసేజ్?' and make it horizontal for better mobile legibility.",
+   "next_step": "Remove the top 'VOYAGER 1' text. Combine the main hook into native Telugu on the red box (e.g., 'ఏలియన్స్‌కు తెలుగులో మెసేజ్?') using bold, clean font for maximum mobile readability.",
    "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
   },
   {
@@ -143,8 +117,8 @@
   }
  ],
  "next_steps": [
-  "fix the cause in the audio/visual code, not the threshold",
-  "Update prompt to generate or swap in storefront signs with clear regional South Indian text/Telugu-Kannada script aesthetics.",
-  "Remove the top English text. Simplify the text on the red box to purely bold native Telugu like 'ఏలియన్స్ కి తెలుగు మెసేజ్?' and make it horizontal for better mobile legibility."
+  "Remove the top 'VOYAGER 1' text. Combine the main hook into native Telugu on the red box (e.g., 'ఏలియన్స్‌కు తెలుగులో మెసేజ్?') using bold, clean font for maximum mobile readability.",
+  "writer: pick more/fewer archive shots",
+  "writer: 5-7 chapters, each under 3 min, each opening on a mini-question"
  ]
 }
