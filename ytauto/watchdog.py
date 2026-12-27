@@ -98,12 +98,12 @@ def quota_only(log: str) -> bool:
     return bool(errs) and all("youtube" in e and ("quotaExceeded" in e or "exceeded your" in e) for e in errs)
 
 
-def quota_wait(created: float, now: float) -> bool:
+def quota_wait(created: float, now: float, late: int = 3) -> bool:
     """The allowance comes back at midnight in California (13:30 IST in winter). Until 3 h after that, a run that failed only for it is
     no problem for the owner (2026-12-25: he got a mail one minute before the next run worked); after that it is mailed as before."""
     from zoneinfo import ZoneInfo
     d = datetime.fromtimestamp(created, ZoneInfo("America/Los_Angeles"))
-    return now < (d.replace(hour=0, minute=0, second=0, microsecond=0) + timedelta(days=1)).timestamp() + 3 * 3600
+    return now < (d.replace(hour=0, minute=0, second=0, microsecond=0) + timedelta(days=1)).timestamp() + late * 3600
 
 
 def load() -> dict:
@@ -167,7 +167,13 @@ def _youtube_token() -> str | None:
 
 def _publish(st: dict, renders: list[dict], now: float, dry: bool) -> list[str]:
     from . import autopublish
-    if os.getenv("AUTO_PUBLISH") == "false" or any(r["status"] != "completed" for r in _runs("publish.yml", 10)):
+    last = _runs("publish.yml", 10)
+    if os.getenv("AUTO_PUBLISH") == "false" or any(r["status"] != "completed" for r in last):
+        return []
+    # Barbarika, 27 Dec 2026: with the daily allowance used up, hourly tries would all be gone before it comes back at 13:30 IST
+    if last and last[0]["conclusion"] == "failure" and quota_wait(_ts(last[0]["createdAt"]), now, late=0) \
+            and quota_only(_gh("run", "view", str(last[0]["databaseId"]), "--log-failed")):
+        print("[watchdog] publish: YouTube's daily allowance is used up; checked again after the reset")
         return []
     state, out, tries = autopublish.load(), [], st.setdefault("publish", {})
     known = {str(r.get("run")): r for r in state.values()}
@@ -248,10 +254,10 @@ def check(dry: bool = False) -> dict:
         if key in [k for k, _ in alerts]:
             st["reported"].append(str(r["databaseId"]))
             continue
-        if r["name"] == "promote" and quota_wait(_ts(r["createdAt"]), now):
+        if r["name"] in ("promote", "publish") and quota_wait(_ts(r["createdAt"]), now):
             try:
                 if quota_only(_gh("run", "view", str(r["databaseId"]), "--log-failed")):
-                    print(f"[watchdog] promote {r['databaseId']}: YouTube's daily allowance is used up; looking again after the reset")
+                    print(f"[watchdog] {r['name']} {r['databaseId']}: YouTube's daily allowance is used up; looking again after the reset")
                     continue               # not marked as reported: mailed later if no run works after the reset
             except Exception:  # noqa: BLE001 - no log: report it as before
                 pass

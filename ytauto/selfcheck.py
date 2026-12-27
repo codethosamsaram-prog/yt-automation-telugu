@@ -160,6 +160,18 @@ def main() -> int:
     if not _wd.quota_only(_q1) or _wd.quota_only(_q1 + "\nx\t2026-12-25T07:12:21.3Z KeyError: 'a'") or _wd.quota_only("") \
             or not _wd.quota_wait(_t0, _t0 + 3600) or _wd.quota_wait(_t0, _t0 + 4 * 3600):
         bad.append("watchdog: hides a real promote failure, or mails a used-up daily allowance")
+    _runs, _gh, _calls = _wd._runs, _wd._gh, []
+    try:      # 2026-12-27: a publish check that failed for the allowance only is not tried again before the reset; any other failure is
+        _wd._runs = lambda *a, **k: [{"status": "completed", "conclusion": "failure", "createdAt": "2026-12-27T16:35:00Z", "databaseId": 1}]
+        _ren = [{"databaseId": 987654321, "number": 1, "conclusion": "success", "updatedAt": "2026-12-27T16:00:00Z"}]
+        os.environ.setdefault("GITHUB_REPOSITORY", "x/y")
+        for _log, _hour, _want in ((_q1, 17, False), ("x\t2026-12-27T16:36:00.1Z KeyError: 'a'", 17, True), (_q1, 33, True)):
+            _wd._gh = lambda *a, _l=_log: _l if a[:2] == ("run", "view") else "shortslist-1"
+            _now = _wd._ts("2026-12-27T00:00:00Z") + _hour * 3600
+            if bool(_wd._publish({}, _ren, _now, True)) != _want:
+                bad.append(f"watchdog: publish retry after a used-up allowance is wrong ({_hour} h, expected {_want})")
+    finally:
+        _wd._runs, _wd._gh = _runs, _gh
     import os as _os
     from ytauto import scenes as _sc    # 2026-12-25: far-away scripts used up the free pictures of the next video
     _was, _e = _os.environ.get("CACHED_PICTURES_ONLY"), []
