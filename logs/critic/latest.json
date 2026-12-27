@@ -1,9 +1,9 @@
 {
  "board": "barbarika",
  "topic": "Barbarika (Khatu Shyam): the warrior Krishna beheaded before Kurukshetra",
- "at": "20261227-1456",
- "run": "52114384053",
- "commit": "e97cdf347f8cada389b52359e19d037d79d02f4d",
+ "at": "20261227-1634",
+ "run": "52130234507",
+ "commit": "b747f81c1a1a2041318f9d35f4f30da66229f185",
  "score": 73.0,
  "metrics": {
   "T1": {
@@ -31,12 +31,12 @@
   },
   "T6": {
    "pass": true,
-   "rendered": 6,
+   "rendered": 5,
    "planned": 157
   },
   "T13": {
    "pass": false,
-   "real_videos": 1,
+   "real_videos": 3,
    "target": 10
   },
   "T7": {
@@ -72,67 +72,67 @@
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 41: European palace interior and rapier-style sword mismatch ancient Indian setting.",
+   "gap": "beat 41: Static sword visual misses action described in narration",
    "evidence": {
     "frame": 4,
     "beat": 41
    },
-   "next_step": "Specify ancient Indian court and warrior Talwar/Khanda in prompt.",
+   "next_step": "Prompt for character action shot with sword",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 51: Modern paper, graphite pencil, and hand styling feel out of place.",
+   "gap": "beat 51: Modern pencil featured in historical writing scene",
    "evidence": {
     "frame": 5,
     "beat": 51
    },
-   "next_step": "Prompt for ancient palm leaf manuscript or traditional Indian scribe scholar setup.",
+   "next_step": "Change prompt to quill or traditional reed pen",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 71: Character hair styling leans overly modern/anime aesthetic.",
+   "gap": "beat 61: Modern metal roofing structure contradicts period setting",
+   "evidence": {
+    "frame": 6,
+    "beat": 61
+   },
+   "next_step": "Replace photo with ancient stone temple visual",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 71: Modern spiky hairstyle on historical character",
    "evidence": {
     "frame": 7,
     "beat": 71
    },
-   "next_step": "Adjust prompt for classical Indian hairstyle and traditional ascetic features.",
+   "next_step": "Adjust hair style in prompt for historical accuracy",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 91: Anatomical glitches, unnatural character stacking, and confused limb geometry.",
-   "evidence": {
-    "frame": 9,
-    "beat": 91
-   },
-   "next_step": "Simplify prompt to focus on goddess group surrounding central deity without acrobatic poses.",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "beat 111: Bowstring draws unnaturally across the body with intersecting lines.",
+   "gap": "beat 111: Spiky hair and overlapping bowstring visual glitch",
    "evidence": {
     "frame": 11,
     "beat": 111
    },
-   "next_step": "Add negative prompts for dual bowstrings and incorrect archery posture.",
+   "next_step": "Fix bow string rendering and update character hair",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 142: Character holds a trident instead of standard Vishnu attributes described.",
+   "gap": "beat 142: Deity attributes and weapon hands show rendering artifacts",
    "evidence": {
     "frame": 14,
     "beat": 142
    },
-   "next_step": "Specify Vishnu iconography clearly: Sudarshana Chakra, Kaustubha gem, and crown without trident.",
+   "next_step": "Refine prompt for correct Vishnu iconography and clean hands",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
@@ -143,20 +143,20 @@
     {
      "frame": 0,
      "ok": true,
-     "problem": "None. Dramatic hero silhouette fits narration.",
-     "fix": "Maintain current prompt style."
+     "problem": "None",
+     "fix": "None"
     },
     {
      "frame": 1,
      "ok": true,
-     "problem": "None. Authentic traditional artwork depicting Shiva's boon.",
-     "fix": "No change needed."
+     "problem": "Low image clarity on traditional artwork frame",
+     "fix": "Upscale source image resolution"
     },
     {
      "frame": 2,
      "ok": true,
-     "problem": "None. Clean document proof slide with accurate text highlighting.",
-     "fix": "No change needed."
+     "problem": "None",
+     "fix": "None"
     }
    ],
    "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
@@ -165,12 +165,13 @@
   {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 4.0/10: Cluttered layout with too many English text badges and inset photos; Multiple visual distractions weaken the main focal point at small display sizes",
+   "gap": "thumbnail 4.0/10: Excessive text clutter and inset photos cause severe visual noise at 160px; Telugu text is small and overpowered by large English headers; Multiple visual elements distract from a single focal subject",
    "evidence": [
-    "Cluttered layout with too many English text badges and inset photos",
-    "Multiple visual distractions weaken the main focal point at small display sizes"
+    "Excessive text clutter and inset photos cause severe visual noise at 160px",
+    "Telugu text is small and overpowered by large English headers",
+    "Multiple visual elements distract from a single focal subject"
    ],
-   "next_step": "Remove secondary text badges and inset images to focus solely on the eerie character silhouette and bold Telugu text.",
+   "next_step": "Remove all English text labels and inset photos. Enlarge the main character and scale up the Telugu text box for quick readability on small screens.",
    "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
   },
   {
@@ -188,10 +189,10 @@
   {
    "target": "T13",
    "severity": "medium",
-   "gap": "only 1 real video clips (target 10+)",
+   "gap": "only 3 real video clips (target 10+)",
    "evidence": {
     "pass": false,
-    "real_videos": 1,
+    "real_videos": 3,
     "target": 10
    },
    "next_step": "writer: 6-12 footage shots; check footage-check workflow / Commons + Pixabay",
@@ -211,8 +212,8 @@
   }
  ],
  "next_steps": [
-  "Specify ancient Indian court and warrior Talwar/Khanda in prompt.",
-  "Prompt for ancient palm leaf manuscript or traditional Indian scribe scholar setup.",
-  "Adjust prompt for classical Indian hairstyle and traditional ascetic features."
+  "Prompt for character action shot with sword",
+  "Change prompt to quill or traditional reed pen",
+  "Replace photo with ancient stone temple visual"
  ]
 }
