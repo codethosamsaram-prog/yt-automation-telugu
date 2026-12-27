@@ -25,3 +25,4 @@
 {"at": "20261226-2151", "branch": "improve/20261227-0325-publish-grow-yaganti", "result": "merged", "change": "The Yaganti story no longer says the same thing three times in its second minute, where viewers leave", "selfcheck_tail": ""}
 {"at": "20261227-0220", "branch": "improve/20261227-0748-publish-grow-map", "result": "merged", "change": "The Ramappa video no longer shows a made-up map of the Telugu land in its second minute", "selfcheck_tail": ""}
 {"at": "20261227-0354", "branch": "improve/20261227-0921-publish-grow-voyager", "result": "merged", "change": "The Voyager video no longer shows an almost black screen half a minute in, which had stopped it from being published", "selfcheck_tail": ""}
+{"at": "20261227-0633", "branch": "improve/20261227-T10", "result": "merged", "change": "improve(T10): writer warns on 8 chapters (target 5-7); critic voyager1 20261227-0620 had 8, 3 queued boards also have 8", "selfcheck_tail": ""}
