@@ -832,7 +832,7 @@
       "camera": "medium close-up, 50 mm lens, slow push",
       "grade": "realistic 1970s documentary look, faded Kodachrome colours, fine film grain",
       "details": "string-tied bundles, a steel tag, a cash register book",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "Gandhi portrait, modern banknotes, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
      },
      "motion": "zoom_in",
      "label": "RS 60 LAKH",
@@ -1110,7 +1110,7 @@
       "camera": "close-up, 50 mm lens",
       "grade": "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain",
       "details": "two steel latches, string-tied bundles, a brass padlock",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "Gandhi portrait, modern banknotes, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
      },
      "motion": "zoom_in",
      "label": "12:30 PM",
@@ -1850,7 +1850,7 @@
       "camera": "top-down shot, 35 mm lens",
       "grade": "realistic 1970s documentary look, faded Kodachrome colours, fine film grain",
       "details": "a register, a steel trunk with open lid, a table lamp",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "Gandhi portrait, modern banknotes, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
      },
      "motion": "zoom_in",
      "label": "RS 5,700 MISSING",
@@ -1877,7 +1877,7 @@
       "camera": "close-up, 50 mm lens",
       "grade": "realistic 1970s documentary look, faded Kodachrome colours, fine film grain",
       "details": "a steel almirah, a calendar, a policeman's cap on the table",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "Gandhi portrait, modern banknotes, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
      },
      "motion": "zoom_in"
     }
@@ -2308,7 +2308,7 @@
    "shots": [
     {
      "still": {
-      "subject": "a single desk lamp lighting a closed case file with a question-shaped shadow of a bent pen across it",
+      "subject": "a single desk lamp lighting a closed case file, a pen on it throwing a long thin shadow",
       "moment": "a case closed too neatly",
       "people": "no people visible",
       "setting": "a dusty government record room: tall steel shelves, bundles of old files tied with red cloth tape, yellowed pages, a desk lamp",
@@ -3592,7 +3592,7 @@
       "camera": "close-up, 50 mm lens",
       "grade": "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain",
       "details": "string ties, a steel tag without writing, dust",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "Gandhi portrait, modern banknotes, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
      },
      "motion": "zoom_in"
     }
