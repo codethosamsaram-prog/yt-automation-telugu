@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-27 18:17 (the owner's pick, the 1971 phone call script)
+- Found: it is released next of the queue but had 21 of 121 real photos, both small thumbnail photos were the same street picture, one line at about 0:25 only announced the stories, and the fourth Short opened on an unknown officer's name.
+- Changed (boards/queue/one-call-60-lakh.json): 4 real photos looked at (Ambassador cars, Delhi Gate, Supreme Court, Morarji Desai), a second thumbnail photo, both lines rewritten from facts already in the claims (beats 6 and 69). Clips unchanged.
+- Will see: share still watching at 0:30 against Konark 60% and Roopkund 48%, and the fourth Short's share watched against its other three. A hint only.
+- Rejected: an Indira Gandhi photo and a Parliament photo (Wikimedia refused more requests; try later, never on the line about the woman's voice). Still 24 of 121 real photos.
+
 ## 2026-12-27 15:18 (two slow Short openings in the Chaya Someswara script)
 - Found: Shorts bring nearly all views and many swipe away at once (47% on 23 Dec). In the newest script one Short opened on "Some lingas there..." (means nothing to a stranger, the writer missed it) and one on "Imagine once".
 - Changed (boards/queue/chaya-someswara.json, beats 68, 112, 113, both narration lines): each now opens on something happening. Same facts, clips and prompts unchanged. ytauto/writer.py now also warns on a Short that starts with "there" or "then".

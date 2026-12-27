@@ -57,9 +57,9 @@
     "caption": "REAL: SANSAD MARG"
    },
    {
-    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
-    "title_has": "Sansad Marg",
-    "caption": "REAL: NEW DELHI TODAY"
+    "search": "File:Hindustan Ambassador cars parked outside Secretariat Building, New Delhi.jpg",
+    "title_has": "Ambassador cars",
+    "caption": "REAL: AMBASSADOR CARS"
    }
   ]
  },
@@ -254,6 +254,7 @@
   {
    "claim": "By about 10.30 pm the same day Rustom Sohrab Nagarwala was arrested and the entire amount except Rs 5,700 was recovered; the Finance Minister later said it took eight hours.",
    "beats": [
+    6,
     36,
     37,
     41,
@@ -726,8 +727,8 @@
    ]
   },
   {
-   "narration": "ఫోన్ ఎత్తిన మనిషి నుంచి, డబ్బు పట్టుకెళ్ళిన మనిషి వరకు... ఒక్కొక్కరి కథ చూద్దాం.",
-   "narration_roman": "Phone etthina manishi nunchi, dabbu pattukellina manishi varaku... okkokkari katha choodhdhaam.",
+   "narration": "డబ్బు పట్టుకెళ్ళిన మనిషి ఆ రాత్రే దొరికాడు... అయినా అసలు కథ అక్కడే మొదలైంది.",
+   "narration_roman": "Dabbu pattukellina manishi aa raathre dhorikaadu... ayinaa asalu katha akkade modhalaindhi.",
    "chapter": 0,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -1176,21 +1177,9 @@
    "visual": "a white 1960s Ambassador car parked at the kerb outside a colonnaded Delhi building, its boot open",
    "shots": [
     {
-     "still": {
-      "subject": "a white 1960s Ambassador car parked at the kerb outside a colonnaded Delhi building, its boot open",
-      "moment": "the trunk is loaded into the bank's car",
-      "people": "no people visible",
-      "setting": "a wide 1971 New Delhi avenue: white colonial colonnades of Connaught Place style, neem trees, a few black-and-yellow Ambassador taxis, cycle rickshaws",
-      "weather": "clear hot summer afternoon, hazy sky",
-      "light": "hard midday sunlight, crisp shadows",
-      "camera": "wide shot, 35 mm lens, eye level",
-      "grade": "realistic 1970s documentary look, faded Kodachrome colours, fine film grain",
-      "details": "a steel trunk inside the boot, a neem tree shadow",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
-     },
-     "motion": "zoom_in",
-     "label": "STAFF CAR",
-     "label_te": "బ్యాంక్ కారు"
+     "search": "File:Hindustan Ambassador cars parked outside Secretariat Building, New Delhi.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
     },
     {
      "footage": "new delhi street",
@@ -1747,25 +1736,14 @@
    "narration": "అతను పాత ఢిల్లీలో, ఢిల్లీ గేట్ దగ్గర ఉన్న ఒక పార్సీ ధర్మశాలలో ఉన్నాడు.",
    "narration_roman": "Athanu paatha Delhi lo, Delhi Gate dhaggara unna oka Parsi dharmashaala lo unnaadu.",
    "chapter": 2,
-   "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+   "search": "File:Delhi Gate Front.jpg",
    "visual_type": "ai_image",
    "visual": "the arched red stone Delhi Gate of the old city at night with a few lamps",
    "shots": [
     {
-     "still": {
-      "subject": "the arched red stone Delhi Gate of the old city at night with a few lamps",
-      "moment": "near the hiding place",
-      "people": "no people visible",
-      "setting": "the old red sandstone Delhi Gate in the walls of Old Delhi in 1971, a road passing beside it",
-      "weather": "clear warm night",
-      "light": "sodium street light, deep blue shadows",
-      "camera": "wide shot, 28 mm lens",
-      "grade": "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain",
-      "details": "old stone arch, a horse cart, sodium street light",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
-     },
-     "motion": "zoom_in",
-     "label": "DELHI GATE"
+     "search": "File:Delhi Gate Front.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
     },
     {
      "still": {
@@ -2634,8 +2612,8 @@
    "seed_beat": 67
   },
   {
-   "narration": "యువ పోలీస్ ఆఫీసర్ డి. కె. కశ్యప్, ఈ అరవై లక్షల కేస్ మొత్తం దర్యాప్తు చేశారు.",
-   "narration_roman": "Yuva police officer D. K. Kashyap, ee aravai lakshala case motham dharyaapthu chesaaru.",
+   "narration": "అరవై లక్షల కేస్ దర్యాప్తు చేసిన ఆఫీసర్‌కే ప్రమాదం జరిగింది. పేరు డి. కె. కశ్యప్, ఒక యువ పోలీస్.",
+   "narration_roman": "Aravai lakshala case dharyaapthu chesina officer ke pramaadham jarigindhi. Peru D. K. Kashyap, oka yuva police.",
    "chapter": 4,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
@@ -3516,16 +3494,13 @@
    "narration": "ఈ జస్టిస్ పి. జగన్మోహన్ రెడ్డి గారు, అంతకుముందు సుప్రీం కోర్టు జడ్జిగా పనిచేశారు.",
    "narration_roman": "Ee Justice P. Jaganmohan Reddy gaaru, anthakumundhu Supreme Court judge gaa panichesaaru.",
    "chapter": 5,
-   "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+   "search": "File:Supreme Court of India 01.jpg",
    "visual_type": "ai_image",
    "visual": "File:Sansad Marg, a street in New Delhi, India 13.jpg#60",
    "shots": [
     {
-     "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg#60",
+     "search": "File:Supreme Court of India 01.jpg",
      "pick": 1,
-     "sources": [
-      "wikimedia"
-     ],
      "motion": "zoom_in"
     }
    ],
@@ -3586,23 +3561,13 @@
    "narration": "మొరార్జీ దేశాయ్, ఇందిరా గాంధీ, ఇద్దరూ ఆ కమిషన్ ముందుకు వచ్చి సాక్ష్యం చెప్పారు.",
    "narration_roman": "Morarji Desai, Indira Gandhi, iddharoo aa commission mundhuku vacchi saakshyam cheppaaru.",
    "chapter": 5,
-   "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+   "search": "File:Oppositieleider Morarji Desai (Janata Partij), Bestanddeelnr 929-0810.jpg",
    "visual_type": "ai_image",
    "visual": "a witness chair beside a long inquiry table, a glass of water and a microphone in front of it",
    "shots": [
     {
-     "still": {
-      "subject": "a witness chair beside a long inquiry table, a glass of water and a microphone in front of it",
-      "moment": "two leaders before the commission",
-      "people": "no people visible",
-      "setting": "a 1977 government inquiry hall in New Delhi with tall windows",
-      "weather": "still air indoors",
-      "light": "hard midday sunlight, crisp shadows",
-      "camera": "medium shot, 35 mm lens",
-      "grade": "realistic 1970s documentary look, faded Kodachrome colours, fine film grain",
-      "details": "stacks of files, a stenographer's typewriter, tall windows",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
-     },
+     "search": "File:Oppositieleider Morarji Desai (Janata Partij), Bestanddeelnr 929-0810.jpg",
+     "pick": 1,
      "motion": "zoom_in"
     }
    ],
