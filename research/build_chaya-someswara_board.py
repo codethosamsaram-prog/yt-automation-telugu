@@ -999,10 +999,12 @@ claims = [
     CL("Sculptures from the area are kept in the museum in the Pachala Someswara compound; some lingas there came "
        "from Yelleswaram, a village submerged when the Nagarjuna Sagar dam was built.", ["museum", "yelleswaram"],
        "fact", [NLG, ORG],
-       "which was submerged during the construction of Nagarjuna Sagar Dam"),
+       "Some of the ancient shivalingas preserved in the museum were collected from a village called Yelleswaram, "
+       "which was submerged during the construction of"),
     CL("The Udayasamudram beside the temple is today a balancing reservoir at Panagal that supplies water to the "
-       "area.", ["tank"], "fact", [MCR, DC, H18],
-       "pumping water from the Udhaya Samudram Balancing Reservoir at Panagal"),
+       "area.", ["tank"], "fact", [H18, DC, MCR],
+       "The Panagal Tank, also known as Udaysamudram, is a balancing reservoir that today meets the irrigation and "
+       "drinking water needs of over five hundred villages near here."),
     CL("For the Krishna Pushkaralu 2016 the Telangana government sanctioned Rs 16 lakh for water supply at the "
        "temple, and the temple was cleaned up for the occasion.", ["pushkar"], "fact", [GO16, H19],
        "Administrative sanction for an amount of Rs. 16.00 lakhs for providing water supply arrangements at Chaya "
