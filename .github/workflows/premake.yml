@@ -3,7 +3,7 @@
 name: premake-pictures
 on:
   schedule: [{ cron: "35 1,5,9,13,17,21 * * *" }]
-  workflow_dispatch: { inputs: { board: { description: "one board file (default: the waiting one that renders first)", default: "" } } }
+  workflow_dispatch: { inputs: { board: { description: "one board file (default: all waiting ones, the one that renders first at the front)", default: "" } } }
 concurrency: { group: premake, cancel-in-progress: false }
 permissions: { contents: read, actions: read }
 jobs:
@@ -41,13 +41,18 @@ jobs:
       - id: b
         run: |
           [ "$(gh run list -w render.yml -L 10 --json status --jq '[.[]|select(.status!="completed")]|length')" = "0" ] || { echo "a render is running, it needs the pictures itself"; exit 0; }
-          b="${BOARD:-$(python -m ytauto.premake next)}"; [ -f "$b" ] || { echo "no video waits"; exit 0; }
-          echo "board=$b" >> "$GITHUB_OUTPUT"; echo "stem=$(basename "$b" .json)" >> "$GITHUB_OUTPUT"
+          b="${BOARD:-$(python -m ytauto.premake next)}"; [ -f "${b%% *}" ] || { echo "no video waits"; exit 0; }
+          echo "board=$b" >> "$GITHUB_OUTPUT"
       - if: steps.b.outputs.board != ''
         uses: actions/cache/restore@v4
-        with: { path: cache/scenes, key: "stills-${{ steps.b.outputs.stem }}-${{ github.run_id }}", restore-keys: "stills-${{ steps.b.outputs.stem }}-" }
+        with:
+          path: cache/scenes
+          key: "stills-all-${{ github.run_id }}"
+          restore-keys: |
+            stills-all-
+            stills-
       - if: steps.b.outputs.board != ''
-        run: python -m ytauto.premake make "${{ steps.b.outputs.board }}"
+        run: python -m ytauto.premake make ${{ steps.b.outputs.board }}
       - if: always() && steps.b.outputs.board != '' && hashFiles('cache/scenes/*.jpg') != ''
         uses: actions/cache/save@v4
-        with: { path: cache/scenes, key: "stills-${{ steps.b.outputs.stem }}-${{ github.run_id }}" }
+        with: { path: cache/scenes, key: "stills-all-${{ github.run_id }}" }

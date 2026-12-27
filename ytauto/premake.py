@@ -2,8 +2,8 @@
 A picture is cached by its prompt and seed, so the render finds it and spends nothing. Cloudflare's free pictures come back about 24 h after they
 were used: quota that lies unused at night is lost, and a render that gets too few pictures is held for a day (Matsya 6000, 25 December).
 
-    python -m ytauto.premake next               # the waiting board that renders soonest (nothing printed = none waits)
-    python -m ytauto.premake make <board.json>  # its missing stills -> cache/scenes (premake.yml keeps that folder for render.yml)
+    python -m ytauto.premake next                  # the waiting boards, the one that renders first at the front
+    python -m ytauto.premake make <board.json> ... # their missing stills -> cache/scenes (premake.yml keeps that folder for render.yml)
 """
 
 from __future__ import annotations
@@ -38,33 +38,53 @@ def stills(board: dict) -> list[tuple[str, int]]:
     return [(p, s) for _, _, p, s in sorted(out, key=lambda x: x[:2])]
 
 
-def make(path: Path) -> int:
-    from . import scenes, writer
+def tidy(days: int = 10) -> None:
+    """Pictures of videos made long ago leave the kept folder."""
+    from . import scenes
+    for f in scenes.CACHE.glob("*.*"):
+        if time.time() - f.stat().st_mtime > days * 86400:
+            f.unlink()
+
+
+def make(path: Path, t0: float) -> bool:
+    """True = every picture of this board is there, so the next board may use what is left."""
+    from . import scenes, thumb_v3, writer
     board = writer.load(path)
-    chars, todo, t0, misses = board.get("characters") or {}, stills(board), time.time(), 0
+    chars, todo, misses, there = board.get("characters") or {}, stills(board), 0, 0
+    before = dict(scenes.stats)
     errors: list[str] = []
     for n, (prompt, seed) in enumerate(todo):
         if time.time() - t0 > LIMIT_S:
             print("[premake] time is up, the next run goes on", flush=True)
             break
-        misses = 0 if scenes.shot(prompt, chars, seed=seed, errors=errors) else misses + 1
+        ok = scenes.shot(prompt, chars, seed=seed, errors=errors)
+        misses, there = (0, there + 1) if ok else (misses + 1, there)
         if misses >= 5:          # the free quota is out: asking 80 more times changes nothing
             print("[premake] five refusals in a row: the free pictures are used up for now", flush=True)
             break
-    st = scenes.stats
-    print(f"[premake] {path.name}: {st['generated']} new, {st['cached']} were there already, {len(todo)} needed; {st['providers']}", flush=True)
+    design = board.get("thumbnail_design")
+    if design and there == len(todo):        # the two pictures of the thumbnail, asked for as thumb_v3.make does
+        scenes.shot(design["scene"], {}, seed=design.get("scene_seed", 1700), errors=errors, style=thumb_v3.PHOTO_STYLE)
+        scenes.shot(design["subject"], {}, seed=1800, errors=errors, style=thumb_v3.STYLES[design.get("subject_style", "photo")])
+    st = {k: scenes.stats[k] - before[k] for k in ("generated", "cached")}
+    print(f"[premake] {path.name}: {st['generated']} new, {st['cached']} were there already, {there} of {len(todo)} stills ready; so far {scenes.stats['providers']}", flush=True)
     for e in dict.fromkeys(errors):
         print(f"[premake] refused: {e[:200]}", flush=True)
-    return 0
+    return there == len(todo)
 
 
 def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     if sys.argv[1] == "next":
-        print("\n".join(waiting()[:1]))
+        print(" ".join(waiting()))
         return 0
-    return make(Path(sys.argv[2]))
+    t0 = time.time()
+    tidy()
+    for b in sys.argv[2:]:
+        if not make(Path(b), t0):
+            break
+    return 0
 
 
 if __name__ == "__main__":
