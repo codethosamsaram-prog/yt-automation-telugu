@@ -1,0 +1,177 @@
+{
+ "board": "voyager1",
+ "topic": "Voyager 1: the farthest machine carries a Telugu greeting (Golden Record, 2026 silence)",
+ "at": "20261227-0212",
+ "run": "52035632436",
+ "commit": "ea24490f4a7dbd461664e717aa0947d6aad96b04",
+ "score": 49.0,
+ "metrics": {
+  "T1": {
+   "pass": false,
+   "failed": [
+    "b_motion"
+   ]
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 706
+  },
+  "T3": {
+   "pass": true,
+   "median_shot_s": 2.83,
+   "long_share": 0.045
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 9.5,
+   "first_chapter_s": 38.9
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 8,
+   "planned": 147
+  },
+  "T13": {
+   "pass": true,
+   "real_videos": 21,
+   "target": 10
+  },
+  "T7": {
+   "pass": false,
+   "real_share": 0.626
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 17,
+   "longest_gap_beats": 10
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.055,
+   "back_to_back": 0
+  },
+  "T10": {
+   "pass": false,
+   "chapters": 8,
+   "longest_s": 121
+  },
+  "T11": {
+   "pass": false,
+   "polish": 6.0,
+   "bad_frames": 1
+  },
+  "T12": {
+   "pass": false,
+   "score": 6.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T1",
+   "severity": "critical",
+   "gap": "QA check b_motion failed",
+   "evidence": {
+    "pass": false,
+    "frozen_at_s": [
+     "26.366667"
+    ]
+   },
+   "next_step": "fix the cause in the audio/visual code, not the threshold",
+   "where": "ytauto/qa.py + the step it checks"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 58: Hindi street signs mismatch Telugu context.",
+   "evidence": {
+    "frame": 7,
+    "beat": 58
+   },
+   "next_step": "Use South Indian village imagery.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "visual polish 6.0/10 (target 8+)",
+   "evidence": [
+    {
+     "frame": 0,
+     "ok": true,
+     "problem": "None.",
+     "fix": "None."
+    },
+    {
+     "frame": 1,
+     "ok": true,
+     "problem": "None.",
+     "fix": "None."
+    },
+    {
+     "frame": 2,
+     "ok": true,
+     "problem": "None.",
+     "fix": "None."
+    }
+   ],
+   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
+   "where": "ytauto/prompts.py, motion/"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 6.0/10: Text spans three visual lines total, creating clutter at 160px; Telugu script size is slightly small for quick mobile reading",
+   "evidence": [
+    "Text spans three visual lines total, creating clutter at 160px",
+    "Telugu script size is slightly small for quick mobile reading"
+   ],
+   "next_step": "Remove the top 'VOYAGER 1' text to simplify visual hierarchy and enlarge the remaining text.",
+   "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T7",
+   "severity": "medium",
+   "gap": "real photos 63% of shots (target 30-55%)",
+   "evidence": {
+    "pass": false,
+    "real_share": 0.626
+   },
+   "next_step": "writer: pick more/fewer archive shots",
+   "where": "CLAUDE.md, research/build_*_board.py"
+  },
+  {
+   "target": "T10",
+   "severity": "medium",
+   "gap": "8 chapters, longest 2.0 min",
+   "evidence": {
+    "pass": false,
+    "chapters": 8,
+    "longest_s": 121
+   },
+   "next_step": "writer: 5-7 chapters, each under 3 min, each opening on a mini-question",
+   "where": "CLAUDE.md"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 6% of story beats, 0 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.055,
+    "back_to_back": 0
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "fix the cause in the audio/visual code, not the threshold",
+  "Use South Indian village imagery.",
+  "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)"
+ ]
+}
