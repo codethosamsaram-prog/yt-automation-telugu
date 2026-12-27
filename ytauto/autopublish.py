@@ -293,6 +293,20 @@ def _schedule(yt, vid: str, at: datetime) -> None:
     yt.videos().update(part="status", body={"id": vid, "status": {**keep, "privacyStatus": "private", "publishAt": _utc(at)}}).execute()
 
 
+def playlist_later(yt, art: Path, pub: dict, vid: str) -> str | None:
+    """The playlist that the render could not reach (YouTube's daily allowance was used up, Barbarika 27 Dec 2026). Never stops a publish."""
+    if pub.get("playlist"):
+        return pub["playlist"]
+    from types import SimpleNamespace
+    from . import growth
+    try:
+        board = json.loads(next(art.rglob("storyboard.built.json")).read_text(encoding="utf-8"))
+        return growth.add_to_playlist(yt, vid, board, SimpleNamespace(event=lambda step, msg, **k: print(f"[{step}] {msg}")))
+    except Exception as exc:  # noqa: BLE001
+        print(f"[publish] playlist skipped: {str(exc)[:160]}")
+        return None
+
+
 def _taken(yt, vids: list[dict]) -> dict[str, datetime]:
     out, ids = {}, [v["id"] for v in vids if not v["public"]]
     for k in range(0, len(ids), 50):
@@ -358,6 +372,7 @@ def check(art: Path, run_id: str, number: str, dry: bool = False, send=None) -> 
     rec.update(status="scheduled", problems=[], publish_at=full.isoformat(), shorts_at=[t.isoformat() for t in times])
     st[vid] = rec
     save(st)
+    playlist_later(yt, art, pub, vid)      # after the date is saved: a missing playlist never costs the day
     if _timely(rec["board"]) and (other := jump(st, vid, datetime.now(settings.TZ))):
         for v in (other, vid):
             for s, t in zip(st[v]["shorts"], st[v]["shorts_at"]):

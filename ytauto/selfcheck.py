@@ -98,6 +98,19 @@ def main() -> int:
     if "publish.yml" not in yml or "ytauto.notify review" not in yml:
         bad.append("render.yml lost the publish check or its off switch, the review email")
     from datetime import datetime, timezone
+    from ytauto import growth as _gr
+    from ytauto.autopublish import playlist_later as _pl
+    _add, _seen = _gr.add_to_playlist, []
+    with tempfile.TemporaryDirectory() as _d:      # 2026-12-27: a playlist the render missed is filled in at publishing, one it has is left alone
+        try:
+            _gr.add_to_playlist = lambda yt, vid, board, log: _seen.append((vid, board["category"])) or "P"
+            _none = _pl(None, Path(_d), {"playlist": None}, "v0")
+            (Path(_d) / "output").mkdir()
+            (Path(_d) / "output" / "storyboard.built.json").write_text('{"category": "mahabharata"}', encoding="utf-8")
+            if _none is not None or _pl(None, Path(_d), {"playlist": "X"}, "v1") != "X" or _pl(None, Path(_d), {"playlist": None}, "v2") != "P" or _seen != [("v2", "mahabharata")]:
+                bad.append("autopublish.playlist_later: a missed playlist is not filled in, or one is added twice")
+        finally:
+            _gr.add_to_playlist = _add
     from ytauto import autopublish as ap   # publishing without the owner (2026-12-24): right hours, never on top of another video
     full, sh = ap.plan(4, [datetime(2026, 12, 25, 12, 30, tzinfo=timezone.utc)], datetime(2026, 12, 25, 4, 0, tzinfo=timezone.utc))
     if [f"{t:%d %H:%M}" for t in (full, *sh)] != ["26 18:00", "26 19:30", "26 21:00", "27 13:00", "27 16:00"]:
