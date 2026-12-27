@@ -33,3 +33,4 @@
 {"at": "20261227-1305", "branch": "improve/20261227-render-frozenphoto", "result": "merged", "change": "An almost black photo is swapped before the render, so a finished video is no longer thrown away for a frozen screen", "selfcheck_tail": ""}
 {"at": "20261227-1321", "branch": "improve/20261227-render-premaketest", "result": "merged", "change": "A daily test now proves that pictures made ahead are the same ones the video asks for", "selfcheck_tail": ""}
 {"at": "20261227-1501", "branch": "improve/20261227-render-overview", "result": "merged", "change": "Pictures of a coming video can now be looked at before the render, so wrong ones are found in time", "selfcheck_tail": ""}
+{"at": "20261227-1506", "branch": "improve/20261227-render-realclips", "result": "merged", "change": "Real video clips are searched by the place name again, so a video no longer ends up with 1 real clip instead of 10", "selfcheck_tail": ""}
