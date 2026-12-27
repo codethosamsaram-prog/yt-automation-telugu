@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-27 13:30 (new stories like the three the owner marked "More like this")
+- Found: full videos hold few viewers (30 s: Konark 60%, Roopkund 48%); the owner's taste is the best topic guide we have, and his three "More like this" marks had 0 new stories in the pool.
+- Changed (data/picks/pool.json): 9 new true stories, 3 like each mark, all looked for on YouTube itself (no well-watched Telugu video found). They come first in the next mail. Facts are leads; the writer proves them.
+- Will see: whether he picks or marks any of the 9, and later that video's 30 s and subscribers against Konark.
+- Rejected: hypnic jerk (a Telugu doctor video on it already has 80,000 views); a second channel change this run.
+
 ## 2026-12-27 11:40
 - Owner: take the topics out of the queue that will not get many views. Moved to boards/rejected: salarjung, amaravati-marbles, khasi, richest (money/richest 0.93x, places 0.99x on Telugu channels;
   museums and customs were not measured, so those are a judgement). Kept 7: no-sleep, yaganti, lepakshi, ashwatthama, ramappa, padmanabhaswamy, betaal-heads.
