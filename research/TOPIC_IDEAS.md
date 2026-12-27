@@ -90,3 +90,12 @@ PROOF RULES, label legends as legends, and drop a topic when strong sources are 
 - **More disputed points:** the third shrine is Surya in The Hans India too; the tank is 1124 CE by Udayaraju in the 1967 District Census Handbook (seen only through Wikipedia: open the original first), "four hundred years" in The Hans India.
 - **Not usable:** archive.org tdl.25757 (Inscriptions of AP, Nalgonda district, vol. 1): its text layer was read as Tamil and cannot be searched; open the page pictures.
 - **Photo lists:** Commons categories "Sri Chaya Someswara Temple" (89 files), "Sri Pacchala Someswara Temple" (162), "Panagal" (10): listed, NOT looked at yet.
+
+## LEADS FROM THE FASTEST NEW TELUGU CHANNELS (28 Dec 2026, see the last part of `research/growth_study.md`)
+The pull is ordinary people's daily life in a named past year, or a true disaster / accident in a Telugu town everybody knows, told as one family's or one night's
+story. Never their subjects (Hussain Sagar Buddha, the 1908 Musi flood, a 1929 wedding, food of 1526). These are only our own leads: search YouTube in Telugu and English and
+find strong sources first, no Nizam anywhere.
+- The Diviseema cyclone, November 1977: one night in one village.
+- Going to Tirumala on foot before the ghat road was built: how many days, what people ate, what they feared.
+- The Dowleswaram barrage years (1840s-50s): a hungry Godavari district before the water, and after.
+- One day of a village doctor or midwife a hundred years ago, from district reports.

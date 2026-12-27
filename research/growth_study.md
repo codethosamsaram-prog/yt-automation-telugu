@@ -30,3 +30,19 @@ Their titles: a Telugu question or shocking statement + the place name + "Telugu
 - One video usually makes a young channel: often 40-90% of all its views. More good tries matter more than polishing one.
 - Shorts length: no clear answer inside the same channel (18-40 s beat 41-60 s on 9 of 15, lost to 61-180 s on 9 of 13). Change nothing.
 - Festival and place stories (Tirumala, Vaikuntha Ekadashi, Subrahmanya Shashthi) come up again and again: `manager.FESTIVALS`.
+
+# Our channel against 126 young Telugu channels (28 Dec 2026, public pages, no API units)
+
+Found through YouTube search of the most viewed videos of the month and year, so winners are over-represented. "Young" = joined at most 400 days ago.
+
+| Age | Channels | Middle: subscribers | views | videos | views per video | subscribers per 1,000 views |
+|---|---|---|---|---|---|---|
+| up to 45 days | 28 | 342 | 211,524 | 23 | 11,132 | 2.4 |
+| 46-120 days | 26 | 1,850 | 681,881 | 50 | 14,847 | 2.1 |
+| 121-400 days | 72 | 3,580 | 1,534,882 | 80 | 30,882 | 2.0 |
+| **ours (joined 27 Nov, first public stories about 22 Dec)** | | 29 | 19,809 | 27 | 734 | 1.5 |
+
+- What made the best new STORY channels: one full video of 10-23 minutes with most of all their views. Asalu Katha (58 days, 5 videos, 7,870 subscribers): a 1990
+  accident in Hyderabad 2.7M, a 1908 flood 910K, a wedding of 1929 799K. Alanati Prapancham (17 days, 4 videos, 4,510): food of 1526 1.1M.
+- The pull: DAILY LIFE of ordinary people in a named past year, and a true DISASTER in a city the viewer knows. They post few and long videos (16-23 minutes).
+- Unknown: whether any of them paid for promotion. A few winners out of many tries; no promise.
