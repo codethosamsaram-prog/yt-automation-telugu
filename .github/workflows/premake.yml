@@ -52,10 +52,17 @@ jobs:
             stills-all-
             stills-
       - if: steps.b.outputs.board != ''
+        run: bash tools/stills_set.sh get
+      - if: steps.b.outputs.board != ''
         run: python -m ytauto.premake make ${{ steps.b.outputs.board }}
       - if: always() && steps.b.outputs.board != '' && hashFiles('cache/scenes/*.jpg') != ''
         uses: actions/cache/save@v4
         with: { path: cache/scenes, key: "stills-all-${{ github.run_id }}" }
+      - if: always() && steps.b.outputs.board != '' && hashFiles('cache/scenes/*.jpg') != ''
+        run: bash tools/stills_set.sh pack
+      - if: always() && steps.b.outputs.board != '' && hashFiles('stills-set.tar') != ''
+        uses: actions/upload-artifact@v4
+        with: { name: stills-set, path: stills-set.tar, retention-days: 7, compression-level: 0 }
       - if: always() && steps.b.outputs.board != ''
         uses: actions/upload-artifact@v4
         with: { name: stills-overview, path: output/premake/*.jpg, retention-days: 3, if-no-files-found: ignore }

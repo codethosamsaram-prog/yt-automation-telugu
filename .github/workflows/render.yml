@@ -118,6 +118,9 @@ jobs:
           restore-keys: |
             stills-${{ steps.stem.outputs.stem }}-
             stills-all-
+      - name: Pictures made ahead (also when the cache lost them)
+        continue-on-error: true
+        run: bash tools/stills_set.sh get
       # after the cache: image+text clips upload their first frame (AI still or archive photo), reusing cached images
       - name: Post clip jobs to the GPU queue (pull mode; it starts while we make the voice + stills)
         run: python -m ytauto.gpu_pull publish "$STORYBOARD" || true
