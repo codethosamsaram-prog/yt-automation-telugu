@@ -86,8 +86,8 @@
  ],
  "chapters": [
   "కదలని నీడ",
-  "గుడి లోపల",
   "లింగం వెనక నీడ",
+  "గుడి లోపల",
   "ఎవరు కట్టారు? ఎప్పుడు?",
   "నీడ పరీక్ష",
   "అసలు నిజం",
@@ -133,7 +133,7 @@
     0,
     1,
     2,
-    39,
+    14,
     72,
     85
    ],
@@ -163,8 +163,8 @@
   {
    "claim": "The temple is named after the shadow: chaya means shadow in Telugu.",
    "beats": [
-    39,
-    40
+    14,
+    15
    ],
    "status": "fact",
    "sources": [
@@ -178,7 +178,7 @@
    "claim": "It looks like the shadow of one pillar but is not the shadow of any single pillar; it is the consolidated shadow of the four pillars in front of the sanctum.",
    "beats": [
     4,
-    25,
+    32,
     77,
     80,
     84,
@@ -252,8 +252,8 @@
   {
    "claim": "It is a trikuta: three shrines sharing one common hall.",
    "beats": [
-    12,
-    13
+    19,
+    20
    ],
    "status": "fact",
    "sources": [
@@ -266,8 +266,8 @@
   {
    "claim": "The hall's pillars carry relief sculpture of episodes from the Ramayana and the Mahabharata.",
    "beats": [
-    26,
-    27
+    33,
+    34
    ],
    "status": "fact",
    "sources": [
@@ -280,8 +280,8 @@
   {
    "claim": "The hall's ceiling is an Ashta-Dikpala ceiling with Nataraja (Natesa) in the centre.",
    "beats": [
-    33,
-    34,
+    40,
+    41,
     53
    ],
    "status": "fact",
@@ -295,7 +295,7 @@
   {
    "claim": "Besides the main temple there are six subsidiary shrines inside the compound wall.",
    "beats": [
-    35
+    42
    ],
    "status": "fact",
    "sources": [
@@ -307,10 +307,10 @@
   {
    "claim": "Dhaky: the plain cube-form shrine of the Chaya Someswara temple has its origin in the indigenous dolmen tradition of pre- and proto-historic times.",
    "beats": [
-    16,
-    17,
-    18,
-    19
+    23,
+    24,
+    25,
+    26
    ],
    "status": "fact",
    "sources": [
@@ -322,9 +322,9 @@
   {
    "claim": "The hall's base carries a gajapatti, a band of elephants moving in file, a new element in that period, with frolicking bhutas above.",
    "beats": [
-    20,
-    21,
-    22
+    27,
+    28,
+    29
    ],
    "status": "fact",
    "sources": [
@@ -336,7 +336,7 @@
   {
    "claim": "The sanctum doorways have dvarapalas on the jambs and Gajalakshmi on the lintel.",
    "beats": [
-    24
+    31
    ],
    "status": "fact",
    "sources": [
@@ -348,10 +348,10 @@
   {
    "claim": "Dhaky finds the hall's pillars 'still far away from perfection' (the cube part too large, the part above too narrow); the perfect form of this pillar came in the late 12th and early 13th centuries, in the Kakatiya period.",
    "beats": [
-    29,
-    30,
-    31,
-    32
+    36,
+    37,
+    38,
+    39
    ],
    "status": "fact",
    "sources": [
@@ -363,7 +363,7 @@
   {
    "claim": "The complex is enclosed by a prakara of large blocks, virtually intact (Dhaky), partly ruined (2021 paper).",
    "beats": [
-    36
+    43
    ],
    "status": "fact",
    "sources": [
@@ -438,7 +438,7 @@
    "claim": "Dhaky (AIIS Encyclopaedia, 1996) dates the temple to the Telugu Codas, mid 11th century: its Ashta-Dikpala ceiling, the last one in Telangana, points to 'late in the sixties of the 11th rather than the 12th'; others date it to the 12th century; the district page says 11th-12th centuries.",
    "beats": [
     8,
-    17,
+    24,
     54,
     55,
     56,
@@ -911,640 +911,9 @@
    ]
   },
   {
-   "narration": "గేటు దాటగానే, మూడు రాతి గోపురాలు ఒకే వరుసలో ఎదురవుతాయి.",
-   "narration_roman": "Gaetu dhaataganee, moodu raathi gopuraalu oke varusalo edhuravuthaayi.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 18.jpg",
-   "visual_type": "ai_image",
-   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 18.jpg",
-   "shots": [
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 18.jpg#35",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 68.jpg",
-     "pick": 1,
-     "motion": "zoom_out"
-    }
-   ]
-  },
-  {
-   "narration": "మూడు గర్భగుడులు, మధ్యలో ఒకే ఒక మండపం. దీన్ని త్రికూటాలయం అంటారు.",
-   "narration_roman": "Moodu garbhagudulu, madhyalo oke oka mandapam. Dheenni thrikootaalayam antaaru.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 21.jpg",
-   "visual_type": "ai_image",
-   "visual": "three plain cube shrines with stepped stone towers joined by one flat-roofed hall",
-   "shots": [
-    {
-     "still": {
-      "subject": "three plain cube shrines with stepped stone towers joined by one flat-roofed hall",
-      "moment": "the three towers in a row against the sky",
-      "people": "no people visible",
-      "setting": "an 11th-century trikuta temple in Telangana: three plain cube shrines with stepped pyramid towers of stone layers, a flat-roofed hall between them, an open stone courtyard, a low compound wall",
-      "weather": "dry clear air, a little haze",
-      "light": "warm low evening sun, long shadows",
-      "camera": "wide frontal shot, 24 mm lens",
-      "grade": "warm earth tones, gentle contrast, natural documentary look",
-      "details": "stone layers like steps, a small finial on each top",
-      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
-     },
-     "motion": "zoom_in",
-     "label": "3 SHRINES",
-     "label_te": "మూడు గర్భగుడులు"
-    },
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 21.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    }
-   ]
-  },
-  {
-   "narration": "ఆ గోపురాలు చూడండి. పైకి వెళ్ళే కొద్దీ చిన్నవయ్యే రాతి వరుసలు, మెట్లలా.",
-   "narration_roman": "Aa gopuraalu choodandi. Paiki velle koddhee chinnavayye raathi varusalu, metlalaa.",
-   "chapter": 1,
-   "search": "File:Sri Chaya Someswara Temple Gopuram(dome).JPG",
-   "visual_type": "ai_image",
-   "visual": "File:Sri Chaya Someswara Temple Gopuram(dome).JPG",
-   "shots": [
-    {
-     "search": "File:Sri Chaya Someswara Temple Gopuram(dome).JPG",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "footage": "temple tower stone",
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 38.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    }
-   ]
-  },
-  {
-   "narration": "గోడలు మాత్రం సింపుల్. బయట పెద్దగా బొమ్మలు లేవు.",
-   "narration_roman": "Godalu maathram simple. Bayata peddhagaa bommalu levu.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 68.jpg",
-   "visual_type": "ai_image",
-   "visual": "the plain smooth stone wall of a cube shrine under a stepped tower",
-   "shots": [
-    {
-     "still": {
-      "subject": "the plain smooth stone wall of a cube shrine under a stepped tower",
-      "moment": "midday sun on bare stone",
-      "people": "no people visible",
-      "setting": "an 11th-century trikuta temple in Telangana: three plain cube shrines with stepped pyramid towers of stone layers, a flat-roofed hall between them, an open stone courtyard, a low compound wall",
-      "weather": "dry clear air, a little haze",
-      "light": "warm low evening sun, long shadows",
-      "camera": "close medium shot, 50 mm lens",
-      "grade": "warm earth tones, gentle contrast, natural documentary look",
-      "details": "big neat blocks, a thin line of moss",
-      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
-     },
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 68.jpg#35",
-     "pick": 1,
-     "motion": "zoom_in"
-    }
-   ]
-  },
-  {
-   "narration": "ఈ బాక్స్ లాంటి సింపుల్ గర్భగుడి ఆకారం, నిజానికి చాలా చాలా పాతది.",
-   "narration_roman": "Ee box laanti simple garbhagudi aakaaram, nijaaniki chaalaa chaalaa paathadhi.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 38.jpg",
-   "visual_type": "ai_image",
-   "visual": "a plain stone cube shrine with a stepped tower, seen square-on like a box",
-   "shots": [
-    {
-     "still": {
-      "subject": "a plain stone cube shrine with a stepped tower, seen square-on like a box",
-      "moment": "the plain cube in sun",
-      "people": "no people visible",
-      "setting": "an 11th-century trikuta temple in Telangana: three plain cube shrines with stepped pyramid towers of stone layers, a flat-roofed hall between them, an open stone courtyard, a low compound wall",
-      "weather": "dry clear air, a little haze",
-      "light": "warm low evening sun, long shadows",
-      "camera": "frontal shot, 50 mm lens",
-      "grade": "warm earth tones, gentle contrast, natural documentary look",
-      "details": "neat big blocks, no carvings, a shadow line at the base",
-      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
-     },
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 38.jpg#35",
-     "pick": 1,
-     "motion": "zoom_in"
-    }
-   ]
-  },
-  {
-   "narration": "గుడుల మీద పెద్ద ఎన్‌సైక్లోపీడియా రాసిన ఎం. ఏ. ఢాకీ, దీని మూలం డోల్మెన్స్ అన్నారు.",
-   "narration_roman": "Gudula meedha peddha encyclopaedia raasina M. A. Dhaky, dheeni moolam dolmens annaaru.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 38.jpg",
-   "visual_type": "ai_image",
-   "visual": "document graphic",
-   "scene": {
-    "type": "document",
-    "fact": {
-     "title": "Encyclopaedia of Indian Temple Architecture, Upper Dravidadesa, Later Phase (AIIS, 1996), p. 447",
-     "source": "https://archive.org/details/zqpz_encyclopaedia-of-indian-temple-architecture-south-india-upper-dravidadesa-l_202511",
-     "headline": "FROM THE DOLMENS",
-     "paragraphs": [
-      "The plain cubi-form vimana, as at Chayasomesvara temple at Panagal, has its origin in the indigenous dolmen tradition of the pre-and proto-historical times and will be frequently encountered in the buildings of Telingana."
-     ],
-     "highlight": [
-      "has its origin in the indigenous dolmen tradition"
-     ]
-    }
-   }
-  },
-  {
-   "narration": "డోల్మెన్ అంటే, చరిత్రకి ముందు కాలంలో పెద్ద బండరాళ్ళతో కట్టిన రాతి గదులు.",
-   "narration_roman": "Dolmen ante, charithraki mundhu kaalamlo peddha bandaraallatho kattina raathi gadhulu.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 38.jpg",
-   "visual_type": "ai_image",
-   "visual": "an ancient dolmen of huge rough stone slabs, a flat capstone on upright slabs, in dry scrub",
-   "shots": [
-    {
-     "still": {
-      "subject": "an ancient dolmen of huge rough stone slabs, a flat capstone on upright slabs, in dry scrub",
-      "moment": "the dolmen at dawn",
-      "people": "no people visible",
-      "setting": "green paddy fields around a small old stone temple near Nalgonda, Telangana: palm trees, a low hill on the horizon, a mud path",
-      "weather": "thin morning mist over the fields",
-      "light": "soft early morning light",
-      "camera": "low wide shot, 24 mm lens",
-      "grade": "warm earth tones, gentle contrast, natural documentary look",
-      "details": "lichen, thorn bushes, a rocky hill behind",
-      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
-     },
-     "motion": "zoom_in",
-     "label": "DOLMEN",
-     "label_te": "పురాతన రాతి గది"
-    }
-   ]
-  },
-  {
-   "narration": "అంటే వేల ఏళ్ళ నాటి ఆ రాతి గది ఆకారమే, ఈ గుడిలో మళ్ళీ నిలబడింది.",
-   "narration_roman": "Ante vela ella naati aa raathi gadhi aakaarame, ee gudilo malli nilabadindhi.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 68.jpg",
-   "visual_type": "ai_image",
-   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 68.jpg",
-   "shots": [
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 68.jpg#15",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "still": {
-      "subject": "a rough ancient stone chamber and a neat stone temple cube side by side in one field",
-      "moment": "old and new shapes together",
-      "people": "no people visible",
-      "setting": "green paddy fields around a small old stone temple near Nalgonda, Telangana: palm trees, a low hill on the horizon, a mud path",
-      "weather": "thin morning mist over the fields",
-      "light": "soft early morning light",
-      "camera": "wide shot, 35 mm lens",
-      "grade": "warm earth tones, gentle contrast, natural documentary look",
-      "details": "the same box shape, morning light",
-      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
-     },
-     "motion": "zoom_in",
-     "cue": "గుడిలో"
-    }
-   ]
-  },
-  {
-   "narration": "మండపం బయటి అంచు మీద, ఏనుగుల వరుస నడుస్తున్నట్టు చెక్కారు.",
-   "narration_roman": "Mandapam bayati anchu meedha, enugula varusa nadusthunnattu chekkaaru.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 55.jpg",
-   "visual_type": "ai_image",
-   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 55.jpg",
-   "shots": [
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 55.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 39.jpg",
-     "pick": 1,
-     "motion": "pan_right"
-    }
-   ]
-  },
-  {
-   "narration": "ఈ డిజైన్‌ని గజపట్టి అంటారు. అప్పటి తెలంగాణ గుడుల్లో అది కొత్తగా వచ్చిన స్టైల్.",
-   "narration_roman": "Ee design ni gajapatti antaaru. Appati Telangana gudullo adhi kotthagaa vacchina style.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 55.jpg",
-   "visual_type": "ai_image",
-   "visual": "a long carved stone band of small elephants walking in a line along a temple base",
-   "shots": [
-    {
-     "still": {
-      "subject": "a long carved stone band of small elephants walking in a line along a temple base",
-      "moment": "the elephants in file",
-      "people": "no people visible",
-      "setting": "an 11th-century trikuta temple in Telangana: three plain cube shrines with stepped pyramid towers of stone layers, a flat-roofed hall between them, an open stone courtyard, a low compound wall",
-      "weather": "dry clear air, a little haze",
-      "light": "warm low evening sun, long shadows",
-      "camera": "close side shot, 85 mm lens",
-      "grade": "warm earth tones, gentle contrast, natural documentary look",
-      "details": "worn trunks and legs, warm sun",
-      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
-     },
-     "motion": "zoom_in",
-     "label": "GAJAPATTI",
-     "label_te": "ఏనుగుల వరుస"
-    }
-   ]
-  },
-  {
-   "narration": "దాని పైన చిన్న చిన్న భూతగణాలు, ఆడుకుంటున్నట్టు ఉంటాయి.",
-   "narration_roman": "Dhaani paina chinna chinna bhoothaganaalu, aadukuntunnattu untaayi.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 37.jpg",
-   "visual_type": "ai_image",
-   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 37.jpg",
-   "shots": [
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 37.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 27.jpg",
-     "pick": 1,
-     "motion": "zoom_out"
-    }
-   ]
-  },
-  {
-   "narration": "బయట గోడలు సింపుల్. కానీ లోపలికి అడుగుపెడితే, సీన్ రివర్స్.",
-   "narration_roman": "Bayata godalu simple. Kaani lopaliki adugupedithe, scene reverse.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 75.jpg",
-   "visual_type": "ai_image",
-   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 75.jpg",
-   "shots": [
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 75.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "still": {
-      "subject": "a dim hall opening up behind a carved doorway, polished pillars shining",
-      "moment": "the first step inside",
-      "people": "no people visible",
-      "setting": "the pillared hall of an 11th-century Telangana temple: four tall dark polished granite pillars with lathe-turned rings and carved bands, a low stone bench round the edge, light coming in from the open sides",
-      "weather": "still air inside, dust floating in the light",
-      "light": "dim light from one doorway, deep shadows",
-      "camera": "wide shot from the door, 24 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "a worn threshold, a brass bell",
-      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
-     },
-     "motion": "zoom_in",
-     "cue": "లోపలికి"
-    }
-   ]
-  },
-  {
-   "narration": "ప్రతీ గర్భగుడి ద్వారం పైన, గజలక్ష్మి బొమ్మ. కింద రెండు వైపులా ద్వారపాలకులు.",
-   "narration_roman": "Prathee garbhagudi dhvaaram paina, Gajalakshmi bomma. Kindha rendu vaipulaa dhvaarapaalakulu.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 19.jpg",
-   "visual_type": "ai_image",
-   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 19.jpg",
-   "shots": [
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 19.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 41.jpg",
-     "pick": 1,
-     "motion": "zoom_out"
-    }
-   ]
-  },
-  {
-   "narration": "మండపం మధ్యలో, నాలుగు నల్లని రాతి స్తంభాలు. బాగా పాలిష్ చేసినట్టు మెరుస్తాయి.",
-   "narration_roman": "Mandapam madhyalo, naalugu nallani raathi sthambhaalu. Baagaa polish chesinattu merusthaayi.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 70.jpg",
-   "visual_type": "ai_image",
-   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 70.jpg",
-   "shots": [
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 70.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 12.jpg",
-     "pick": 1,
-     "motion": "zoom_out"
-    }
-   ]
-  },
-  {
-   "narration": "ఆ స్తంభాల మీద, రామాయణం, మహాభారతం కథలు చిన్న చిన్న బొమ్మలుగా చెక్కారు.",
-   "narration_roman": "Aa sthambhaala meedha, Raamaayanam, Mahaabhaaratham kathalu chinna chinna bommalugaa chekkaaru.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 35.jpg",
-   "visual_type": "ai_image",
-   "visual": "document graphic",
-   "scene": {
-    "type": "document",
-    "fact": {
-     "title": "Chaya Someshwaralayam, Nalgonda District, Govt. of Telangana",
-     "source": "https://nalgonda.telangana.gov.in/tourist-place/chaya-someshwaralayam/",
-     "headline": "EPICS IN STONE",
-     "paragraphs": [
-      "The pillars of the temple are decorated in great detail with relief sculpture of episodes from Ramayana and Mahabharata."
-     ],
-     "highlight": [
-      "relief sculpture of episodes from Ramayana and Mahabharata"
-     ]
-    }
-   }
-  },
-  {
-   "narration": "ఒక వరుసలో యుద్ధం, ఇంకో వరుసలో గుర్రాలు, ఏనుగుల మీద వీరులు.",
-   "narration_roman": "Oka varusalo yuddham, inko varusalo gurraalu, enugula meedha veerulu.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 69.jpg",
-   "visual_type": "ai_image",
-   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 69.jpg",
-   "shots": [
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 69.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 8.jpg",
-     "pick": 1,
-     "motion": "zoom_out"
-    }
-   ]
-  },
-  {
-   "narration": "ఒక్కో బొమ్మ, మన అరచేయి కంటే చిన్నది. అయినా ముఖాలు, ఆయుధాలు కనిపిస్తాయి.",
-   "narration_roman": "Okko bomma, mana arachei kante chinnadhi. Ainaa mukhaalu, aayudhaalu kanipisthaayi.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 35.jpg",
-   "visual_type": "ai_image",
-   "visual": "a palm-sized carved panel of a warrior on a pillar band, worn but sharp",
-   "shots": [
-    {
-     "still": {
-      "subject": "a palm-sized carved panel of a warrior on a pillar band, worn but sharp",
-      "moment": "a tiny carved battle",
-      "people": "no people visible",
-      "setting": "the pillared hall of an 11th-century Telangana temple: four tall dark polished granite pillars with lathe-turned rings and carved bands, a low stone bench round the edge, light coming in from the open sides",
-      "weather": "still air inside, dust floating in the light",
-      "light": "dim light from one doorway, deep shadows",
-      "camera": "macro shot, 100 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "chisel marks, a crack, dark polish",
-      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
-     },
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 35.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    }
-   ]
-  },
-  {
-   "narration": "కానీ ఢాకీ మాత్రం, ఈ స్తంభాలకి ఫుల్ మార్కులు ఇవ్వలేదు.",
-   "narration_roman": "Kaani Dhaky maathram, ee sthambhaalaki full maarkulu ivvaledhu.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 11.jpg",
-   "visual_type": "ai_image",
-   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 11.jpg",
-   "shots": [
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 11.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    }
-   ]
-  },
-  {
-   "narration": "మధ్యలో క్యూబ్ భాగం మరీ పెద్దది, దాని పైభాగం మరీ సన్నగా ఉంది అని రాశారు.",
-   "narration_roman": "Madhyalo cube bhaagam maree peddhadhi, dhaani paibhaagam maree sannagaa undhi ani raasaaru.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 15.jpg",
-   "visual_type": "ai_image",
-   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 15.jpg",
-   "shots": [
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 15.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "still": {
-      "subject": "a dark granite pillar with a big plain cube in the middle and a thin neck above it",
-      "moment": "the cube and the thin neck",
-      "people": "no people visible",
-      "setting": "the pillared hall of an 11th-century Telangana temple: four tall dark polished granite pillars with lathe-turned rings and carved bands, a low stone bench round the edge, light coming in from the open sides",
-      "weather": "still air inside, dust floating in the light",
-      "light": "dim light from one doorway, deep shadows",
-      "camera": "close low shot, 50 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "chisel marks, polish, a crack",
-      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
-     },
-     "motion": "zoom_in",
-     "cue": "సన్నగా"
-    }
-   ]
-  },
-  {
-   "narration": "ఈ రకం స్తంభం పర్ఫెక్ట్ అయ్యింది, ఆ తర్వాత వంద ఏళ్ళకి పైగా గడిచాక. కాకతీయుల కాలంలో.",
-   "narration_roman": "Ee rakam sthambham perfect ayyindhi, aa tharvaatha vandha ellaki paigaa gadichaaka. Kaakatheeyula kaalamlo.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 11.jpg",
-   "visual_type": "ai_image",
-   "visual": "an elegant slender black polished pillar with sharp lathe-turned rings in a Kakatiya temple hall",
-   "shots": [
-    {
-     "still": {
-      "subject": "an elegant slender black polished pillar with sharp lathe-turned rings in a Kakatiya temple hall",
-      "moment": "the finished form",
-      "people": "no people visible",
-      "setting": "the pillared hall of an 11th-century Telangana temple: four tall dark polished granite pillars with lathe-turned rings and carved bands, a low stone bench round the edge, light coming in from the open sides",
-      "weather": "still air inside, dust floating in the light",
-      "light": "dim light from one doorway, deep shadows",
-      "camera": "low shot, 35 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "mirror-like polish, a lamp reflection",
-      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
-     },
-     "motion": "zoom_in",
-     "label": "KAKATIYA PILLARS"
-    }
-   ]
-  },
-  {
-   "narration": "ఒక రకంగా చూస్తే, రామప్ప లాంటి గుడుల స్తంభాలకి ఇది తొలి ప్రాక్టీస్ లాంటిది.",
-   "narration_roman": "Oka rakangaa choosthe, Raamappa laanti gudula sthambhaalaki idhi tholi practice laantidhi.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 70.jpg",
-   "visual_type": "ai_image",
-   "visual": "split graphic",
-   "scene": {
-    "type": "split",
-    "split": {
-     "left": {
-      "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 70.jpg#20",
-      "pick": 1,
-      "label": "PANAGAL, 11TH C."
-     },
-     "right": {
-      "search": "File:Ramappa Temple- Every Pillar carved.jpg",
-      "pick": 1,
-      "label": "RAMAPPA, 13TH C."
-     }
-    }
-   }
-  },
-  {
-   "narration": "ఇక పైకప్పు చూడండి. మధ్యలో నాట్యం చేసే శివుడు, నటరాజు.",
-   "narration_roman": "Ika paikappu choodandi. Madhyalo naatyam chese Shivudu, Nataraaju.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 47.jpg",
-   "visual_type": "ai_image",
-   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 47.jpg",
-   "shots": [
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 47.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "still": {
-      "subject": "a carved stone ceiling panel with a dancing figure in the centre and eight figures around",
-      "moment": "looking straight up at the ceiling",
-      "people": "no people visible",
-      "setting": "the pillared hall of an 11th-century Telangana temple: four tall dark polished granite pillars with lathe-turned rings and carved bands, a low stone bench round the edge, light coming in from the open sides",
-      "weather": "still air inside, dust floating in the light",
-      "light": "dim light from one doorway, deep shadows",
-      "camera": "straight-up shot, 24 mm lens",
-      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "square frames, lotus borders, soot from old lamps",
-      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
-     },
-     "motion": "zoom_in",
-     "label": "NATARAJA"
-    }
-   ]
-  },
-  {
-   "narration": "చుట్టూ ఎనిమిది దిక్కుల దేవతలు, అష్టదిక్పాలకులు. ఈ పైకప్పు గుర్తుపెట్టుకోండి, తర్వాత పనికొస్తుంది.",
-   "narration_roman": "Chuttuu enimidhi dhikkula dhevathalu, Ashtadhikpaalakulu. Ee paikappu gurthupettukondi, tharvaatha panikosthundhi.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 3.jpg",
-   "visual_type": "ai_image",
-   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 3.jpg",
-   "shots": [
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 3.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 47.jpg#35",
-     "pick": 1,
-     "motion": "zoom_out"
-    }
-   ]
-  },
-  {
-   "narration": "గుడి లోపల ఇంకో ఆరు చిన్న ఉపాలయాలు కూడా ఉన్నాయి.",
-   "narration_roman": "Gudi lopala inko aaru chinna upaalayaalu kuudaa unnaayi.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 77.jpg",
-   "visual_type": "ai_image",
-   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 77.jpg",
-   "shots": [
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 77.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "still": {
-      "subject": "a small plain stone subsidiary shrine on a low platform inside a temple courtyard",
-      "moment": "an empty shrine in the afternoon",
-      "people": "no people visible",
-      "setting": "an 11th-century trikuta temple in Telangana: three plain cube shrines with stepped pyramid towers of stone layers, a flat-roofed hall between them, an open stone courtyard, a low compound wall",
-      "weather": "dry clear air, a little haze",
-      "light": "warm low evening sun, long shadows",
-      "camera": "medium wide shot, 35 mm lens",
-      "grade": "warm earth tones, gentle contrast, natural documentary look",
-      "details": "a broken step, grass in the joints",
-      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
-     },
-     "motion": "zoom_in",
-     "label": "6 SHRINES",
-     "label_te": "ఆరు ఉపాలయాలు"
-    }
-   ]
-  },
-  {
-   "narration": "అన్నిటి చుట్టూ, పెద్ద రాళ్ళతో కట్టిన ప్రాకారం. అది ఇప్పటికీ చాలా వరకు నిలబడి ఉంది.",
-   "narration_roman": "Annitii chuttuu, peddha raallatho kattina praakaaram. Adhi ippatikee chaalaa varaku nilabadi undhi.",
-   "chapter": 1,
-   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 72.jpg",
-   "visual_type": "ai_image",
-   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 72.jpg",
-   "shots": [
-    {
-     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 72.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "still": {
-      "subject": "a compound wall of huge rough stone blocks round an old temple courtyard",
-      "moment": "the wall in long evening light",
-      "people": "no people visible",
-      "setting": "an 11th-century trikuta temple in Telangana: three plain cube shrines with stepped pyramid towers of stone layers, a flat-roofed hall between them, an open stone courtyard, a low compound wall",
-      "weather": "dry clear air, a little haze",
-      "light": "warm low evening sun, long shadows",
-      "camera": "long side shot, 50 mm lens",
-      "grade": "warm earth tones, gentle contrast, natural documentary look",
-      "details": "blocks the size of a cot, grass at the foot",
-      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
-     },
-     "motion": "zoom_in"
-    }
-   ]
-  },
-  {
    "narration": "ఇప్పుడు అసలు చోటు. పడమటి వైపు గర్భగుడి, తూర్పు వైపు చూస్తుంది.",
    "narration_roman": "Ippudu asalu chotu. Padamati vaipu garbhagudi, thoorpu vaipu choosthundhi.",
-   "chapter": 2,
+   "chapter": 1,
    "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 62.jpg",
    "visual_type": "ai_image",
    "visual": "checklist graphic",
@@ -1575,7 +944,7 @@
   {
    "narration": "అక్కడే సోమేశ్వరుడు, లింగ రూపంలో ఉన్నాడు.",
    "narration_roman": "Akkade Someshwarudu, linga roopamlo unnaadu.",
-   "chapter": 2,
+   "chapter": 1,
    "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 62.jpg",
    "visual_type": "ai_image",
    "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 62.jpg",
@@ -1605,7 +974,7 @@
   {
    "narration": "ఆ లింగం వెనక గోడ మీద, నిలువుగా ఒక నల్లని పట్టీ. అదే ఛాయ.",
    "narration_roman": "Aa lingam venaka goda meedha, niluvugaa oka nallani pattee. Adhe chhaaya.",
-   "chapter": 2,
+   "chapter": 1,
    "search": "File:Chayasomeshwara Temple 01.jpg",
    "visual_type": "ai_image",
    "visual": "File:Chayasomeshwara Temple 01.jpg",
@@ -1626,7 +995,7 @@
   {
    "narration": "ఛాయ అంటే నీడ. ఆ నీడ వల్లే, ఈ గుడికి ఛాయా సోమేశ్వరాలయం అని పేరు.",
    "narration_roman": "Chhaaya ante needa. Aa needa valle, ee gudiki Chhaayaa Someshwaraalayam ani peru.",
-   "chapter": 2,
+   "chapter": 1,
    "search": "File:Chayasomeshwara Temple 02.jpg",
    "visual_type": "ai_image",
    "visual": "a dark shadow band on a pale wall above a linga, a single lamp at the base",
@@ -1658,7 +1027,7 @@
   {
    "narration": "ఆ పట్టీ ఎంత నల్లగా ఉంటుందంటే, ఎవరో పెయింట్ వేశారేమో అనిపిస్తుంది.",
    "narration_roman": "Aa pattee entha nallagaa untundhante, evaro paint vesaaremo anipisthundhi.",
-   "chapter": 2,
+   "chapter": 1,
    "search": "File:Chayasomeshwara Temple 03.jpg",
    "visual_type": "ai_image",
    "visual": "File:Chayasomeshwara Temple 03.jpg",
@@ -1688,7 +1057,7 @@
   {
    "narration": "కానీ చెయ్యి అడ్డం పెడితే, ఆ నీడ చేతి మీదకి కూడా పడుతుంది.",
    "narration_roman": "Kaani cheyyi addam pedithe, aa needa chethi meedhaki kuudaa padutundhi.",
-   "chapter": 2,
+   "chapter": 1,
    "search": "File:Chayasomeshwara Temple 01.jpg",
    "visual_type": "ai_image",
    "visual": "a hand held in front of a sanctum wall with a dark shadow band falling across the palm",
@@ -1713,7 +1082,7 @@
   {
    "narration": "అంటే అది రంగు కాదు, నిజంగా వెలుగు అడ్డుపడటం వల్ల వచ్చిన నీడే.",
    "narration_roman": "Ante adhi rangu kaadhu, nijangaa velugu addupadatam valla vacchina neede.",
-   "chapter": 2,
+   "chapter": 1,
    "search": "File:Chayasomeshwara Temple 04.jpg",
    "visual_type": "ai_image",
    "visual": "File:Chayasomeshwara Temple 04.jpg",
@@ -1728,6 +1097,637 @@
      "search": "File:Chayasomeshwara Temple 01.jpg#15",
      "pick": 1,
      "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "గేటు దాటగానే, మూడు రాతి గోపురాలు ఒకే వరుసలో ఎదురవుతాయి.",
+   "narration_roman": "Gaetu dhaataganee, moodu raathi gopuraalu oke varusalo edhuravuthaayi.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 18.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 18.jpg",
+   "shots": [
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 18.jpg#35",
+     "pick": 1,
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 68.jpg",
+     "pick": 1,
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "మూడు గర్భగుడులు, మధ్యలో ఒకే ఒక మండపం. దీన్ని త్రికూటాలయం అంటారు.",
+   "narration_roman": "Moodu garbhagudulu, madhyalo oke oka mandapam. Dheenni thrikootaalayam antaaru.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 21.jpg",
+   "visual_type": "ai_image",
+   "visual": "three plain cube shrines with stepped stone towers joined by one flat-roofed hall",
+   "shots": [
+    {
+     "still": {
+      "subject": "three plain cube shrines with stepped stone towers joined by one flat-roofed hall",
+      "moment": "the three towers in a row against the sky",
+      "people": "no people visible",
+      "setting": "an 11th-century trikuta temple in Telangana: three plain cube shrines with stepped pyramid towers of stone layers, a flat-roofed hall between them, an open stone courtyard, a low compound wall",
+      "weather": "dry clear air, a little haze",
+      "light": "warm low evening sun, long shadows",
+      "camera": "wide frontal shot, 24 mm lens",
+      "grade": "warm earth tones, gentle contrast, natural documentary look",
+      "details": "stone layers like steps, a small finial on each top",
+      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
+     },
+     "motion": "zoom_in",
+     "label": "3 SHRINES",
+     "label_te": "మూడు గర్భగుడులు"
+    },
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 21.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ గోపురాలు చూడండి. పైకి వెళ్ళే కొద్దీ చిన్నవయ్యే రాతి వరుసలు, మెట్లలా.",
+   "narration_roman": "Aa gopuraalu choodandi. Paiki velle koddhee chinnavayye raathi varusalu, metlalaa.",
+   "chapter": 2,
+   "search": "File:Sri Chaya Someswara Temple Gopuram(dome).JPG",
+   "visual_type": "ai_image",
+   "visual": "File:Sri Chaya Someswara Temple Gopuram(dome).JPG",
+   "shots": [
+    {
+     "search": "File:Sri Chaya Someswara Temple Gopuram(dome).JPG",
+     "pick": 1,
+     "motion": "zoom_in"
+    },
+    {
+     "footage": "temple tower stone",
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 38.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "గోడలు మాత్రం సింపుల్. బయట పెద్దగా బొమ్మలు లేవు.",
+   "narration_roman": "Godalu maathram simple. Bayata peddhagaa bommalu levu.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 68.jpg",
+   "visual_type": "ai_image",
+   "visual": "the plain smooth stone wall of a cube shrine under a stepped tower",
+   "shots": [
+    {
+     "still": {
+      "subject": "the plain smooth stone wall of a cube shrine under a stepped tower",
+      "moment": "midday sun on bare stone",
+      "people": "no people visible",
+      "setting": "an 11th-century trikuta temple in Telangana: three plain cube shrines with stepped pyramid towers of stone layers, a flat-roofed hall between them, an open stone courtyard, a low compound wall",
+      "weather": "dry clear air, a little haze",
+      "light": "warm low evening sun, long shadows",
+      "camera": "close medium shot, 50 mm lens",
+      "grade": "warm earth tones, gentle contrast, natural documentary look",
+      "details": "big neat blocks, a thin line of moss",
+      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 68.jpg#35",
+     "pick": 1,
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఈ బాక్స్ లాంటి సింపుల్ గర్భగుడి ఆకారం, నిజానికి చాలా చాలా పాతది.",
+   "narration_roman": "Ee box laanti simple garbhagudi aakaaram, nijaaniki chaalaa chaalaa paathadhi.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 38.jpg",
+   "visual_type": "ai_image",
+   "visual": "a plain stone cube shrine with a stepped tower, seen square-on like a box",
+   "shots": [
+    {
+     "still": {
+      "subject": "a plain stone cube shrine with a stepped tower, seen square-on like a box",
+      "moment": "the plain cube in sun",
+      "people": "no people visible",
+      "setting": "an 11th-century trikuta temple in Telangana: three plain cube shrines with stepped pyramid towers of stone layers, a flat-roofed hall between them, an open stone courtyard, a low compound wall",
+      "weather": "dry clear air, a little haze",
+      "light": "warm low evening sun, long shadows",
+      "camera": "frontal shot, 50 mm lens",
+      "grade": "warm earth tones, gentle contrast, natural documentary look",
+      "details": "neat big blocks, no carvings, a shadow line at the base",
+      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 38.jpg#35",
+     "pick": 1,
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "గుడుల మీద పెద్ద ఎన్‌సైక్లోపీడియా రాసిన ఎం. ఏ. ఢాకీ, దీని మూలం డోల్మెన్స్ అన్నారు.",
+   "narration_roman": "Gudula meedha peddha encyclopaedia raasina M. A. Dhaky, dheeni moolam dolmens annaaru.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 38.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Encyclopaedia of Indian Temple Architecture, Upper Dravidadesa, Later Phase (AIIS, 1996), p. 447",
+     "source": "https://archive.org/details/zqpz_encyclopaedia-of-indian-temple-architecture-south-india-upper-dravidadesa-l_202511",
+     "headline": "FROM THE DOLMENS",
+     "paragraphs": [
+      "The plain cubi-form vimana, as at Chayasomesvara temple at Panagal, has its origin in the indigenous dolmen tradition of the pre-and proto-historical times and will be frequently encountered in the buildings of Telingana."
+     ],
+     "highlight": [
+      "has its origin in the indigenous dolmen tradition"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "డోల్మెన్ అంటే, చరిత్రకి ముందు కాలంలో పెద్ద బండరాళ్ళతో కట్టిన రాతి గదులు.",
+   "narration_roman": "Dolmen ante, charithraki mundhu kaalamlo peddha bandaraallatho kattina raathi gadhulu.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 38.jpg",
+   "visual_type": "ai_image",
+   "visual": "an ancient dolmen of huge rough stone slabs, a flat capstone on upright slabs, in dry scrub",
+   "shots": [
+    {
+     "still": {
+      "subject": "an ancient dolmen of huge rough stone slabs, a flat capstone on upright slabs, in dry scrub",
+      "moment": "the dolmen at dawn",
+      "people": "no people visible",
+      "setting": "green paddy fields around a small old stone temple near Nalgonda, Telangana: palm trees, a low hill on the horizon, a mud path",
+      "weather": "thin morning mist over the fields",
+      "light": "soft early morning light",
+      "camera": "low wide shot, 24 mm lens",
+      "grade": "warm earth tones, gentle contrast, natural documentary look",
+      "details": "lichen, thorn bushes, a rocky hill behind",
+      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
+     },
+     "motion": "zoom_in",
+     "label": "DOLMEN",
+     "label_te": "పురాతన రాతి గది"
+    }
+   ]
+  },
+  {
+   "narration": "అంటే వేల ఏళ్ళ నాటి ఆ రాతి గది ఆకారమే, ఈ గుడిలో మళ్ళీ నిలబడింది.",
+   "narration_roman": "Ante vela ella naati aa raathi gadhi aakaarame, ee gudilo malli nilabadindhi.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 68.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 68.jpg",
+   "shots": [
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 68.jpg#15",
+     "pick": 1,
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a rough ancient stone chamber and a neat stone temple cube side by side in one field",
+      "moment": "old and new shapes together",
+      "people": "no people visible",
+      "setting": "green paddy fields around a small old stone temple near Nalgonda, Telangana: palm trees, a low hill on the horizon, a mud path",
+      "weather": "thin morning mist over the fields",
+      "light": "soft early morning light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "warm earth tones, gentle contrast, natural documentary look",
+      "details": "the same box shape, morning light",
+      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
+     },
+     "motion": "zoom_in",
+     "cue": "గుడిలో"
+    }
+   ]
+  },
+  {
+   "narration": "మండపం బయటి అంచు మీద, ఏనుగుల వరుస నడుస్తున్నట్టు చెక్కారు.",
+   "narration_roman": "Mandapam bayati anchu meedha, enugula varusa nadusthunnattu chekkaaru.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 55.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 55.jpg",
+   "shots": [
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 55.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 39.jpg",
+     "pick": 1,
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "ఈ డిజైన్‌ని గజపట్టి అంటారు. అప్పటి తెలంగాణ గుడుల్లో అది కొత్తగా వచ్చిన స్టైల్.",
+   "narration_roman": "Ee design ni gajapatti antaaru. Appati Telangana gudullo adhi kotthagaa vacchina style.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 55.jpg",
+   "visual_type": "ai_image",
+   "visual": "a long carved stone band of small elephants walking in a line along a temple base",
+   "shots": [
+    {
+     "still": {
+      "subject": "a long carved stone band of small elephants walking in a line along a temple base",
+      "moment": "the elephants in file",
+      "people": "no people visible",
+      "setting": "an 11th-century trikuta temple in Telangana: three plain cube shrines with stepped pyramid towers of stone layers, a flat-roofed hall between them, an open stone courtyard, a low compound wall",
+      "weather": "dry clear air, a little haze",
+      "light": "warm low evening sun, long shadows",
+      "camera": "close side shot, 85 mm lens",
+      "grade": "warm earth tones, gentle contrast, natural documentary look",
+      "details": "worn trunks and legs, warm sun",
+      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
+     },
+     "motion": "zoom_in",
+     "label": "GAJAPATTI",
+     "label_te": "ఏనుగుల వరుస"
+    }
+   ]
+  },
+  {
+   "narration": "దాని పైన చిన్న చిన్న భూతగణాలు, ఆడుకుంటున్నట్టు ఉంటాయి.",
+   "narration_roman": "Dhaani paina chinna chinna bhoothaganaalu, aadukuntunnattu untaayi.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 37.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 37.jpg",
+   "shots": [
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 37.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 27.jpg",
+     "pick": 1,
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "బయట గోడలు సింపుల్. కానీ లోపలికి అడుగుపెడితే, సీన్ రివర్స్.",
+   "narration_roman": "Bayata godalu simple. Kaani lopaliki adugupedithe, scene reverse.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 75.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 75.jpg",
+   "shots": [
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 75.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a dim hall opening up behind a carved doorway, polished pillars shining",
+      "moment": "the first step inside",
+      "people": "no people visible",
+      "setting": "the pillared hall of an 11th-century Telangana temple: four tall dark polished granite pillars with lathe-turned rings and carved bands, a low stone bench round the edge, light coming in from the open sides",
+      "weather": "still air inside, dust floating in the light",
+      "light": "dim light from one doorway, deep shadows",
+      "camera": "wide shot from the door, 24 mm lens",
+      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+      "details": "a worn threshold, a brass bell",
+      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
+     },
+     "motion": "zoom_in",
+     "cue": "లోపలికి"
+    }
+   ]
+  },
+  {
+   "narration": "ప్రతీ గర్భగుడి ద్వారం పైన, గజలక్ష్మి బొమ్మ. కింద రెండు వైపులా ద్వారపాలకులు.",
+   "narration_roman": "Prathee garbhagudi dhvaaram paina, Gajalakshmi bomma. Kindha rendu vaipulaa dhvaarapaalakulu.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 19.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 19.jpg",
+   "shots": [
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 19.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 41.jpg",
+     "pick": 1,
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "మండపం మధ్యలో, నాలుగు నల్లని రాతి స్తంభాలు. బాగా పాలిష్ చేసినట్టు మెరుస్తాయి.",
+   "narration_roman": "Mandapam madhyalo, naalugu nallani raathi sthambhaalu. Baagaa polish chesinattu merusthaayi.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 70.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 70.jpg",
+   "shots": [
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 70.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 12.jpg",
+     "pick": 1,
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ స్తంభాల మీద, రామాయణం, మహాభారతం కథలు చిన్న చిన్న బొమ్మలుగా చెక్కారు.",
+   "narration_roman": "Aa sthambhaala meedha, Raamaayanam, Mahaabhaaratham kathalu chinna chinna bommalugaa chekkaaru.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 35.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Chaya Someshwaralayam, Nalgonda District, Govt. of Telangana",
+     "source": "https://nalgonda.telangana.gov.in/tourist-place/chaya-someshwaralayam/",
+     "headline": "EPICS IN STONE",
+     "paragraphs": [
+      "The pillars of the temple are decorated in great detail with relief sculpture of episodes from Ramayana and Mahabharata."
+     ],
+     "highlight": [
+      "relief sculpture of episodes from Ramayana and Mahabharata"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఒక వరుసలో యుద్ధం, ఇంకో వరుసలో గుర్రాలు, ఏనుగుల మీద వీరులు.",
+   "narration_roman": "Oka varusalo yuddham, inko varusalo gurraalu, enugula meedha veerulu.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 69.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 69.jpg",
+   "shots": [
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 69.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 8.jpg",
+     "pick": 1,
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "ఒక్కో బొమ్మ, మన అరచేయి కంటే చిన్నది. అయినా ముఖాలు, ఆయుధాలు కనిపిస్తాయి.",
+   "narration_roman": "Okko bomma, mana arachei kante chinnadhi. Ainaa mukhaalu, aayudhaalu kanipisthaayi.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 35.jpg",
+   "visual_type": "ai_image",
+   "visual": "a palm-sized carved panel of a warrior on a pillar band, worn but sharp",
+   "shots": [
+    {
+     "still": {
+      "subject": "a palm-sized carved panel of a warrior on a pillar band, worn but sharp",
+      "moment": "a tiny carved battle",
+      "people": "no people visible",
+      "setting": "the pillared hall of an 11th-century Telangana temple: four tall dark polished granite pillars with lathe-turned rings and carved bands, a low stone bench round the edge, light coming in from the open sides",
+      "weather": "still air inside, dust floating in the light",
+      "light": "dim light from one doorway, deep shadows",
+      "camera": "macro shot, 100 mm lens",
+      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+      "details": "chisel marks, a crack, dark polish",
+      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 35.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "కానీ ఢాకీ మాత్రం, ఈ స్తంభాలకి ఫుల్ మార్కులు ఇవ్వలేదు.",
+   "narration_roman": "Kaani Dhaky maathram, ee sthambhaalaki full maarkulu ivvaledhu.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 11.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 11.jpg",
+   "shots": [
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 11.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "మధ్యలో క్యూబ్ భాగం మరీ పెద్దది, దాని పైభాగం మరీ సన్నగా ఉంది అని రాశారు.",
+   "narration_roman": "Madhyalo cube bhaagam maree peddhadhi, dhaani paibhaagam maree sannagaa undhi ani raasaaru.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 15.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 15.jpg",
+   "shots": [
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 15.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a dark granite pillar with a big plain cube in the middle and a thin neck above it",
+      "moment": "the cube and the thin neck",
+      "people": "no people visible",
+      "setting": "the pillared hall of an 11th-century Telangana temple: four tall dark polished granite pillars with lathe-turned rings and carved bands, a low stone bench round the edge, light coming in from the open sides",
+      "weather": "still air inside, dust floating in the light",
+      "light": "dim light from one doorway, deep shadows",
+      "camera": "close low shot, 50 mm lens",
+      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+      "details": "chisel marks, polish, a crack",
+      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
+     },
+     "motion": "zoom_in",
+     "cue": "సన్నగా"
+    }
+   ]
+  },
+  {
+   "narration": "ఈ రకం స్తంభం పర్ఫెక్ట్ అయ్యింది, ఆ తర్వాత వంద ఏళ్ళకి పైగా గడిచాక. కాకతీయుల కాలంలో.",
+   "narration_roman": "Ee rakam sthambham perfect ayyindhi, aa tharvaatha vandha ellaki paigaa gadichaaka. Kaakatheeyula kaalamlo.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 11.jpg",
+   "visual_type": "ai_image",
+   "visual": "an elegant slender black polished pillar with sharp lathe-turned rings in a Kakatiya temple hall",
+   "shots": [
+    {
+     "still": {
+      "subject": "an elegant slender black polished pillar with sharp lathe-turned rings in a Kakatiya temple hall",
+      "moment": "the finished form",
+      "people": "no people visible",
+      "setting": "the pillared hall of an 11th-century Telangana temple: four tall dark polished granite pillars with lathe-turned rings and carved bands, a low stone bench round the edge, light coming in from the open sides",
+      "weather": "still air inside, dust floating in the light",
+      "light": "dim light from one doorway, deep shadows",
+      "camera": "low shot, 35 mm lens",
+      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+      "details": "mirror-like polish, a lamp reflection",
+      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
+     },
+     "motion": "zoom_in",
+     "label": "KAKATIYA PILLARS"
+    }
+   ]
+  },
+  {
+   "narration": "ఒక రకంగా చూస్తే, రామప్ప లాంటి గుడుల స్తంభాలకి ఇది తొలి ప్రాక్టీస్ లాంటిది.",
+   "narration_roman": "Oka rakangaa choosthe, Raamappa laanti gudula sthambhaalaki idhi tholi practice laantidhi.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 70.jpg",
+   "visual_type": "ai_image",
+   "visual": "split graphic",
+   "scene": {
+    "type": "split",
+    "split": {
+     "left": {
+      "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 70.jpg#20",
+      "pick": 1,
+      "label": "PANAGAL, 11TH C."
+     },
+     "right": {
+      "search": "File:Ramappa Temple- Every Pillar carved.jpg",
+      "pick": 1,
+      "label": "RAMAPPA, 13TH C."
+     }
+    }
+   }
+  },
+  {
+   "narration": "ఇక పైకప్పు చూడండి. మధ్యలో నాట్యం చేసే శివుడు, నటరాజు.",
+   "narration_roman": "Ika paikappu choodandi. Madhyalo naatyam chese Shivudu, Nataraaju.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 47.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 47.jpg",
+   "shots": [
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 47.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a carved stone ceiling panel with a dancing figure in the centre and eight figures around",
+      "moment": "looking straight up at the ceiling",
+      "people": "no people visible",
+      "setting": "the pillared hall of an 11th-century Telangana temple: four tall dark polished granite pillars with lathe-turned rings and carved bands, a low stone bench round the edge, light coming in from the open sides",
+      "weather": "still air inside, dust floating in the light",
+      "light": "dim light from one doorway, deep shadows",
+      "camera": "straight-up shot, 24 mm lens",
+      "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
+      "details": "square frames, lotus borders, soot from old lamps",
+      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
+     },
+     "motion": "zoom_in",
+     "label": "NATARAJA"
+    }
+   ]
+  },
+  {
+   "narration": "చుట్టూ ఎనిమిది దిక్కుల దేవతలు, అష్టదిక్పాలకులు. ఈ పైకప్పు గుర్తుపెట్టుకోండి, తర్వాత పనికొస్తుంది.",
+   "narration_roman": "Chuttuu enimidhi dhikkula dhevathalu, Ashtadhikpaalakulu. Ee paikappu gurthupettukondi, tharvaatha panikosthundhi.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 3.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 3.jpg",
+   "shots": [
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 3.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 47.jpg#35",
+     "pick": 1,
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "గుడి లోపల ఇంకో ఆరు చిన్న ఉపాలయాలు కూడా ఉన్నాయి.",
+   "narration_roman": "Gudi lopala inko aaru chinna upaalayaalu kuudaa unnaayi.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 77.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 77.jpg",
+   "shots": [
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 77.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a small plain stone subsidiary shrine on a low platform inside a temple courtyard",
+      "moment": "an empty shrine in the afternoon",
+      "people": "no people visible",
+      "setting": "an 11th-century trikuta temple in Telangana: three plain cube shrines with stepped pyramid towers of stone layers, a flat-roofed hall between them, an open stone courtyard, a low compound wall",
+      "weather": "dry clear air, a little haze",
+      "light": "warm low evening sun, long shadows",
+      "camera": "medium wide shot, 35 mm lens",
+      "grade": "warm earth tones, gentle contrast, natural documentary look",
+      "details": "a broken step, grass in the joints",
+      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
+     },
+     "motion": "zoom_in",
+     "label": "6 SHRINES",
+     "label_te": "ఆరు ఉపాలయాలు"
+    }
+   ]
+  },
+  {
+   "narration": "అన్నిటి చుట్టూ, పెద్ద రాళ్ళతో కట్టిన ప్రాకారం. అది ఇప్పటికీ చాలా వరకు నిలబడి ఉంది.",
+   "narration_roman": "Annitii chuttuu, peddha raallatho kattina praakaaram. Adhi ippatikee chaalaa varaku nilabadi undhi.",
+   "chapter": 2,
+   "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 72.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 72.jpg",
+   "shots": [
+    {
+     "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 72.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a compound wall of huge rough stone blocks round an old temple courtyard",
+      "moment": "the wall in long evening light",
+      "people": "no people visible",
+      "setting": "an 11th-century trikuta temple in Telangana: three plain cube shrines with stepped pyramid towers of stone layers, a flat-roofed hall between them, an open stone courtyard, a low compound wall",
+      "weather": "dry clear air, a little haze",
+      "light": "warm low evening sun, long shadows",
+      "camera": "long side shot, 50 mm lens",
+      "grade": "warm earth tones, gentle contrast, natural documentary look",
+      "details": "blocks the size of a cot, grass at the foot",
+      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
+     },
+     "motion": "zoom_in"
     }
    ]
   },
