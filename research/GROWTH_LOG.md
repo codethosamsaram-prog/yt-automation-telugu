@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-28 01:18 (the Gandikota script gave away at 0:40 that its big question has no answer)
+- Found: full videos lose most viewers early (still watching at 0:30: Konark 60%, Roopkund 48%, Chandrayaan 27%). The next-but-one video asks why six idols would not melt, and line 11 then said it is "a mystery to this day".
+- Changed (boards/2026-12-27.json, beat 10, both narration lines): now asks what became of the melting plan (the answer comes at beats 111-113). Clips, pictures, claims unchanged; the honest "his book has no answer" stays near the end. One rule for it in SCRIPT_PLAYBOOK.
+- Will see: share still watching at 0:30 and 1:00 against Konark 60% and Roopkund 48%. One line, so only a hint.
+- Rejected: the Nagarwala line "full answer not found yet" (a crime mystery hook, and that video does answer how); removing the 2.5 s logo at 13 s (the owner's choice, and our curve points are 7 s apart, too coarse to blame it); a writer warning (one case).
+
 ## 2026-12-27 23:20 (side-by-side pictures in Shorts showed only a thin strip of each photo)
 - Found: Shorts bring nearly all views (12 subscribers from about 13,000; the full videos 5 from 480). In a Short, a side-by-side scene kept the two halves side by side, so each photo was cut to a narrow strip (a test frame of Lepakshi's first Short lost the statue's wings and most of the temple) and the two names sat at the top, under the hook title. 3 queued Shorts have such a scene.
 - Changed (motion/src/components/Overlays.tsx): in a Short the two pictures now sit one above the other, names at the middle line. The full video is unchanged. Test frames drawn before and after. A plain mistake fix.
