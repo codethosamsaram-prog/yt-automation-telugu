@@ -15,6 +15,13 @@
    "pct": 0,
    "ready": false
   },
+  "boards/queue/chaya-someswara.json": {
+   "board_id": "chaya-someswara",
+   "done": 0,
+   "total": 8,
+   "pct": 0,
+   "ready": false
+  },
   "boards/queue/lepakshi.json": {
    "board_id": "lepakshi",
    "done": 6,
