@@ -24,29 +24,34 @@ export const AnchorBadge: React.FC<{ text: string; duration: number }> = ({ text
 /** Split screen: then vs now, divider wipes in, labels pop. */
 export const SplitCompare: React.FC<{ split: z.infer<typeof Split>; duration: number }> = ({ split, duration }) => {
   const frame = useCurrentFrame();
-  const { fps, width } = useVideoConfig();
+  const { fps, width, height } = useVideoConfig();
+  // a Short: two tall halves showed only a narrow strip of each photo, and the labels sat under the hook title, so the
+  // pictures go one above the other with both labels at the middle line (clear of the title above and the captions below)
+  const tall = height > width;
   const wipe = interpolate(frame / fps - split.at, [0, 0.7], [0, 1], { easing: expoOut, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const drift = interpolate(frame, [0, duration], [1.08, 1.14]);
   const label = (txt: string, side: "l" | "r", delay: number) => {
     const s = spring({ frame: frame - Math.round((split.at + delay) * fps), fps, config: POP });
     return (
-      <div style={{ position: "absolute", top: 90, [side === "l" ? "left" : "right"]: 80, transform: `scale(${s})`,
+      <div style={{ position: "absolute", ...(tall ? { top: height / 2 + (side === "l" ? -116 : 28), left: 60 }
+        : { top: 90, [side === "l" ? "left" : "right"]: 80 }), transform: `scale(${s})`,
         background: side === "l" ? "rgba(9,9,11,0.85)" : C.badge, color: side === "l" ? "#fff" : C.ink,
         fontFamily: oswald, fontWeight: 700, fontSize: 54, padding: "6px 24px", letterSpacing: 2 }}>{txt}</div>
     );
   };
   const half = (src: string, gray: boolean) => (
-    <div style={{ flex: 1, overflow: "hidden", position: "relative" }}>
+    <div style={{ flex: 1, minHeight: 0, overflow: "hidden", position: "relative" }}>
       <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${drift})`,
         filter: gray ? "grayscale(0.9) sepia(0.2) contrast(1.1)" : "none" }} />
     </div>
   );
   return (
-    <AbsoluteFill style={{ flexDirection: "row" }}>
+    <AbsoluteFill style={{ flexDirection: tall ? "column" : "row" }}>
       {half(split.left.src, true)}
       <div style={{ width: 0 }} />
       {half(split.right.src, false)}
-      <div style={{ position: "absolute", left: width / 2 - 3, top: 0, width: 6, height: `${wipe * 100}%`, background: C.badge,
+      <div style={{ position: "absolute", ...(tall ? { left: 0, top: height / 2 - 3, width: `${wipe * 100}%`, height: 6 }
+        : { left: width / 2 - 3, top: 0, width: 6, height: `${wipe * 100}%` }), background: C.badge,
         boxShadow: `0 0 24px ${C.badge}` }} />
       {label(split.left.label, "l", 0.35)}
       {label(split.right.label, "r", 0.55)}

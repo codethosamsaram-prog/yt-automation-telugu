@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-27 23:20 (side-by-side pictures in Shorts showed only a thin strip of each photo)
+- Found: Shorts bring nearly all views (12 subscribers from about 13,000; the full videos 5 from 480). In a Short, a side-by-side scene kept the two halves side by side, so each photo was cut to a narrow strip (a test frame of Lepakshi's first Short lost the statue's wings and most of the temple) and the two names sat at the top, under the hook title. 3 queued Shorts have such a scene.
+- Changed (motion/src/components/Overlays.tsx): in a Short the two pictures now sit one above the other, names at the middle line. The full video is unchanged. Test frames drawn before and after. A plain mistake fix.
+- Will see: look at this scene in Lepakshi Short 1, Yaganti Short 3 and Padmanabhaswamy Short 3 after their renders; their share watched is only a hint.
+- Rejected: list cards in Shorts (already scaled to fit); new search words or titles (queued ones carry them, thumbnail test running).
+
 ## 2026-12-27 18:17 (the owner's pick, the 1971 phone call script)
 - Found: it is released next of the queue but had 21 of 121 real photos, both small thumbnail photos were the same street picture, one line at about 0:25 only announced the stories, and the fourth Short opened on an unknown officer's name.
 - Changed (boards/queue/one-call-60-lakh.json): 4 real photos looked at (Ambassador cars, Delhi Gate, Supreme Court, Morarji Desai), a second thumbnail photo, both lines rewritten from facts already in the claims (beats 6 and 69). Clips unchanged.
