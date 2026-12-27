@@ -196,5 +196,43 @@
    "2026-12-28T16:00:00+05:30"
   ],
   "commented": true
+ },
+ "jYBMSbmywe8": {
+  "title": "కృష్ణుడే తల నరికిన ఆ వీరుడు ఎవరు?! | Barbarika Mahabharatam Telugu Story",
+  "topic": "Barbarika (Khatu Shyam): the warrior Krishna beheaded before Kurukshetra",
+  "board": "boards/2026-12-24.json",
+  "run": "52114384053",
+  "number": "58",
+  "shorts": [
+   "luVtYJqXtF8",
+   "oNNHhPZjySQ",
+   "QoycmVmf-us",
+   "dIHMhYSZqgI"
+  ],
+  "comment": "బర్బరీకుడి తల నరకడం న్యాయమేనా? ప్రజల కథ, పురాణ కథ... మీకు ఏది నమ్మదగినదిగా అనిపిస్తుంది?",
+  "score": 73.0,
+  "wrong_pictures": [
+   {
+    "file": "final_video.mp4",
+    "sec": 432.1,
+    "line": "story scene, narration \"Barbareekudu Bheemudini paikeththi... samudhramloki visireyadaaniki theesukellaadu! Mari thaathanu nijamgaane visire",
+    "kind": "unrelated",
+    "why": "The frame shows a generic modern stock photo of a person playing with a child on a beach, which has nothing to do with the Mahabharata story of Barbarika and Bheema."
+   },
+   {
+    "file": "short_1.mp4",
+    "sec": 53.2,
+    "line": "a vertical Short that tells ONE episode of this video, called \"చిక్కు ప్రశ్నతో పెళ్లి గెలిచాడు! | Ghatotkacha's riddle wedding\"; a red banne",
+    "kind": "cut",
+    "why": "The text inside the central box is cut off at the left and bottom edges, making it unreadable."
+   }
+  ],
+  "checked": "2026-12-27T20:38+05:30",
+  "status": "failed",
+  "problems": [
+   "wrong picture in final_video.mp4 at 432.1 s (unrelated): The frame shows a generic modern stock photo of a person playing with a child on a beach, which has nothing to do with the Mahabharata story of Barbarika and Bheema.",
+   "wrong picture in short_1.mp4 at 53.2 s (cut): The text inside the central box is cut off at the left and bottom edges, making it unreadable."
+  ],
+  "looks": 1
  }
 }
