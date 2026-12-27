@@ -4,6 +4,45 @@ Written by `ytauto/study.py` every day at 11:30 IST. Do not edit by hand.
 **Videos of other channels:** (length and subject checked against the real video) take the technique, never the words, the story or the pictures. Our own numbers (LESSONS.md) and CLAUDE.md win.
 **Projects:** suggestions only. Nothing here is installed, downloaded or run without the owner's yes.
 
+## 2026-12-27
+
+**Subjects taking off now** (full videos of similar channels, under 45 days old; a lead for a topic, never copy the title or the story):
+
+- 😱 మోపిదేవి ఆలయ రహస్యం ఏమిటి? నాగరూపంలో సుబ్రహ్మణ్య స్వామి తపస్సు చేసిన క్షేత్రం! 🐍 god devotional (ss vighnu, 840,813 views in 39 days, 999.2x its normal, youtu.be/3iaJ4CgsrDA)
+- సంగమేశ్వరాలయం యొక్క పూర్తి చరిత్ర సప్త నదీ సంగమం Sangameshwara Temple Mystery kurnool (Thej Darpan, 1,046,376 views in 20 days, 57.0x its normal, youtu.be/WsvX1AnHIeA)
+- భూమిలోకి వెళ్లే ముందు సీతాదేవి చెప్పిన రహస్యం విని రాముడు కూడా ఏడ్చాడు! 😢 రామాయణం (Telugu Lens, 196,710 views in 14 days, 37.3x its normal, youtu.be/jePHjPg2rEU)
+- తాటక ఎవరు? 16 ఏళ్ల రాముడు వెయ్య ఏనుగుల బలం ఉన్న రాక్షసిని ఎలా చంపాడు? 🏹 Tataka Vadh Mythology Telugu (GSK stories, 442,564 views in 35 days, 24.1x its normal, youtu.be/bkZzPdAG27k)
+- రావణుడు చనిపోయే ముందు మందోదరితో ఏం చెప్పాడు? 😢 రావణుడి చివరి క్షణాలు రామాయణం తెలుగు (Telugu Lens, 114,240 views in 22 days, 21.7x its normal, youtu.be/UQI5EWDkX-o)
+- Gandikota Fort History in Telugu jammalamadugu పెమ్మసాని రామలింగ నాయుడు వీరగాథ Vijayanagara (Thej Darpan, 287,285 views in 43 days, 15.6x its normal, youtu.be/Tqzs3ouw8PY)
+- భస్మాసురుడు 🔱శివుడినే ప్రాణభయంతో పరుగులు పెట్టించిన రాక్షసుడు Bhasmasura Mythology Telugu (GSK stories, 228,794 views in 33 days, 12.5x its normal, youtu.be/ukpXk-4AGrM)
+- 😱 పాంబనూరు సుబ్రహ్మణ్య స్వామి ఆలయ చరిత్ర ఏమిటో తెలుసా? 🔱 స్వామి మహిమ వెనుక అసలు కథ! devotional god (ss vighnu, 8,462 views in 32 days, 10.1x its normal, youtu.be/RVeTn_J5wmc)
+
+**ss vighnu: The mythological origin and legends of Lord Subrahmanya and his wives.** (youtu.be/4jFsRU5FxeA, 172,808 views, 205.4x that channel's normal)
+
+- To use: Use AI-generated cinematic mythological art to bring rare Puranic stories to life.
+- To use: Structure epics with a clear narrative arc starting from a crisis to a divine resolution.
+- To use: Include a practical guide or ritual guide at the end of religious stories for high engagement.
+- Opening: It starts with a high-stakes defeat of the gods and a terrifying demon villain, then promises a secret about his downfall.
+- Structure: The story flows chronologically from the demon's rise (0:00), the birth of Subrahmanya (1:36), his youth and marriage to Devasena (7:14), the parallel story of Valli (8:14), up to the final snake worship traditions (15:46) and weekly puja guide (17:00).
+- Voice: The narrator speaks in a calm, dramatic, and engaging tone, using rhetorical questions to keep curiosity alive.
+- Pictures: AI-generated cinematic mythological imagery and drone shots of temples, with frequent scene cuts every 3 to 5 seconds and Telugu subtitles.
+- Ending: It ends with a devotional wrap-up, weekly puja guide, and asks viewers to like, share, and subscribe.
+- Weak: The video is too long and repetitive in the middle sections covering Valli's romance.
+
+**History Facts Telugu: The rise, wealth, and mysterious dispersal of the last Nizam of Hyderabad** (youtu.be/txHwmTRcBaY, 230,912 views, 32.0x that channel's normal)
+
+- To use: Hook viewers in the first ten seconds with a superlative claim about the subject.
+- To use: Use AI-animated historical portraits to blend old stories with modern motion.
+- To use: Incorporate clear timeline maps to trace territorial and wealth changes.
+- Opening: It opens with striking AI-animated royal portraits, a dramatic musical bed, and a hook that sets up the richest man alive claim.
+- Structure: 0:00 hook; 0:25 Nizam history; 1:00 wealth sources; 2:00 lifestyle contradiction; 2:48 Operation Polo fallout; 4:00 jewelry purchase by India; 5:00 dispersion of remaining wealth; 6:40 ongoing mysteries; 7:37 summary and call to action.
+- Voice: The narrator uses a steady pace, dramatic tone, rhetorical questions, and conversational engagement.
+- Pictures: Historical paintings, AI concept art, vintage newspapers, maps, archival photos, museum display cases. Cuts change every 3 to 5 seconds with subtle particle overlays.
+- Ending: It summarizes the mystery of the wealth and asks viewers to like, share, subscribe, hit the bell, and comment.
+- Weak: Some AI-generated transition scenes look repetitive or overly glossy compared to the actual archival photos.
+
+- No new project worth a look.
+
 ## 2026-12-26
 
 **Subjects taking off now** (full videos of similar channels, under 45 days old; a lead for a topic, never copy the title or the story):

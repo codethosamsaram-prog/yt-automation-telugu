@@ -1,43 +1,43 @@
 {
- "at": "20261226-1728",
- "week_ending": "2026-12-26",
+ "at": "20261227-0704",
+ "week_ending": "2026-12-27",
  "videos": [
   {
    "video": "Vv2Vh7ycSKE",
    "title": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery Telugu",
    "thumb_ctr": 1.22,
-   "home_ctr": 4.58,
-   "averageViewPercentage": 33.61,
-   "subs_per_1k": 9.52,
-   "likes_per_1k": 23.81,
-   "ret30": 0.61
+   "home_ctr": 4.23,
+   "averageViewPercentage": 33.12,
+   "subs_per_1k": 8.26,
+   "likes_per_1k": 24.79,
+   "ret30": 0.6
   },
   {
    "video": "shWwP1Kq72E",
    "title": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | Roopkund Skeleton Lake Telugu",
-   "thumb_ctr": 1.89,
-   "home_ctr": 4.12,
-   "averageViewPercentage": 21.53,
+   "thumb_ctr": 1.94,
+   "home_ctr": 4.11,
+   "averageViewPercentage": 22.83,
    "subs_per_1k": 0.0,
-   "likes_per_1k": 15.62,
-   "ret30": 0.51
+   "likes_per_1k": 11.98,
+   "ret30": 0.48
   },
   {
    "video": "1oVyFUIoeDE",
    "title": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full Story Telugu",
-   "thumb_ctr": 1.74,
+   "thumb_ctr": 2.51,
    "home_ctr": null,
-   "averageViewPercentage": 13.05,
-   "subs_per_1k": 90.91,
-   "likes_per_1k": 151.52,
-   "ret30": 0.25
+   "averageViewPercentage": 14.01,
+   "subs_per_1k": 63.83,
+   "likes_per_1k": 106.38,
+   "ret30": 0.27
   }
  ],
  "gaps": [
   {
    "target": "C1",
    "severity": "high",
-   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: thumbnail CTR % on the home page 4.58 < 5.0",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: thumbnail CTR % on the home page 4.23 < 5.0",
    "evidence": {
     "video": "Vv2Vh7ycSKE",
     "biggest_drops(at_ratio)": [
@@ -51,7 +51,7 @@
   {
    "target": "C2",
    "severity": "high",
-   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: share still watching at 0:30 0.61 < 0.65",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: share still watching at 0:30 0.60 < 0.65",
    "evidence": {
     "video": "Vv2Vh7ycSKE",
     "biggest_drops(at_ratio)": [
@@ -65,7 +65,7 @@
   {
    "target": "C3",
    "severity": "high",
-   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: average % viewed 33.61 < 40.0",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: average % viewed 33.12 < 40.0",
    "evidence": {
     "video": "Vv2Vh7ycSKE",
     "biggest_drops(at_ratio)": [
@@ -79,7 +79,7 @@
   {
    "target": "C5",
    "severity": "high",
-   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: likes per 1k views 23.81 < 40.0",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: likes per 1k views 24.79 < 40.0",
    "evidence": {
     "video": "Vv2Vh7ycSKE",
     "biggest_drops(at_ratio)": [
@@ -93,7 +93,7 @@
   {
    "target": "C1",
    "severity": "high",
-   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : thumbnail CTR % on the home page 4.12 < 5.0",
+   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : thumbnail CTR % on the home page 4.11 < 5.0",
    "evidence": {
     "video": "shWwP1Kq72E",
     "biggest_drops(at_ratio)": [
@@ -107,7 +107,7 @@
   {
    "target": "C2",
    "severity": "high",
-   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : share still watching at 0:30 0.51 < 0.65",
+   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : share still watching at 0:30 0.48 < 0.65",
    "evidence": {
     "video": "shWwP1Kq72E",
     "biggest_drops(at_ratio)": [
@@ -121,7 +121,7 @@
   {
    "target": "C3",
    "severity": "high",
-   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : average % viewed 21.53 < 40.0",
+   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : average % viewed 22.83 < 40.0",
    "evidence": {
     "video": "shWwP1Kq72E",
     "biggest_drops(at_ratio)": [
@@ -149,7 +149,7 @@
   {
    "target": "C5",
    "severity": "high",
-   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : likes per 1k views 15.62 < 40.0",
+   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : likes per 1k views 11.98 < 40.0",
    "evidence": {
     "video": "shWwP1Kq72E",
     "biggest_drops(at_ratio)": [
@@ -163,12 +163,12 @@
   {
    "target": "C2",
    "severity": "high",
-   "gap": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full St: share still watching at 0:30 0.25 < 0.65",
+   "gap": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full St: share still watching at 0:30 0.27 < 0.65",
    "evidence": {
     "video": "1oVyFUIoeDE",
     "biggest_drops(at_ratio)": [
      0.01,
-     0.02
+     0.03
     ]
    },
    "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
@@ -177,12 +177,12 @@
   {
    "target": "C3",
    "severity": "high",
-   "gap": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full St: average % viewed 13.05 < 40.0",
+   "gap": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full St: average % viewed 14.01 < 40.0",
    "evidence": {
     "video": "1oVyFUIoeDE",
     "biggest_drops(at_ratio)": [
      0.01,
-     0.02
+     0.03
     ]
    },
    "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
