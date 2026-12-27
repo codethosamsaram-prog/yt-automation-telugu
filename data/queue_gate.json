@@ -14,5 +14,15 @@
   "sha": "3d7eee3dd41b077d47ed33b6cc84fa7f3ebe3351",
   "result": "merged",
   "problems": []
+ },
+ {
+  "at": "2026-12-27T12:21+05:30",
+  "file": "boards/queue/chaya-someswara.json",
+  "branch": "claude/trusting-heisenberg-uqyg9p",
+  "sha": "35f187a06170b762a7035648177ec65a62a1a747",
+  "result": "refused",
+  "problems": [
+   "1 quotes do not stand word for word on their pages (python research/quote_check.py chaya-someswara)"
+  ]
  }
 ]
