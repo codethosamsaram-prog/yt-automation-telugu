@@ -107,6 +107,12 @@ jobs:
           restore-keys: |
             media-${{ hashFiles(env.STORYBOARD) }}-
             media-
+      # 2026-12-27: stills made ahead with left-over free quota (premake.yml); none there = as before
+      - id: stem
+        run: echo "stem=$(basename "$STORYBOARD" .json)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v4
+        continue-on-error: true
+        with: { path: cache/scenes, key: "stills-${{ steps.stem.outputs.stem }}-${{ github.run_id }}", restore-keys: "stills-${{ steps.stem.outputs.stem }}-" }
       # after the cache: image+text clips upload their first frame (AI still or archive photo), reusing cached images
       - name: Post clip jobs to the GPU queue (pull mode; it starts while we make the voice + stills)
         run: python -m ytauto.gpu_pull publish "$STORYBOARD" || true
