@@ -1,0 +1,881 @@
+{
+ "date": "2026-12-27",
+ "thumbnails": 99780,
+ "channels": 132,
+ "since_2025": 33267,
+ "seen": 142028,
+ "units": 6500,
+ "test": {
+  "title": 0.073,
+  "picture": 0.088,
+  "both": 0.097,
+  "picture, title taken away": 0.064,
+  "chance": 0.013
+ },
+ "looks": [
+  {
+   "look": "busy, many details",
+   "raw": {
+    "times": 1.133,
+    "low": 1.044,
+    "high": 1.182,
+    "agree": 0.67,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 1.125,
+    "low": 1.049,
+    "high": 1.171,
+    "agree": 0.68,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 1.098,
+    "low": 1.01,
+    "high": 1.153,
+    "agree": 0.64,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "a temple or god",
+   "raw": {
+    "times": 1.152,
+    "low": 1.083,
+    "high": 1.183,
+    "agree": 0.71,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 1.118,
+    "low": 1.07,
+    "high": 1.181,
+    "agree": 0.68,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 1.069,
+    "low": 1.023,
+    "high": 1.16,
+    "agree": 0.69,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "an attractive woman",
+   "raw": {
+    "times": 1.127,
+    "low": 1.088,
+    "high": 1.179,
+    "agree": 0.7,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 1.109,
+    "low": 1.071,
+    "high": 1.161,
+    "agree": 0.7,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 1.098,
+    "low": 1.035,
+    "high": 1.213,
+    "agree": 0.68,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "real photo, not drawn",
+   "raw": {
+    "times": 1.072,
+    "low": 1.019,
+    "high": 1.126,
+    "agree": 0.61,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 1.068,
+    "low": 1.013,
+    "high": 1.128,
+    "agree": 0.6,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 1.084,
+    "low": 1.014,
+    "high": 1.197,
+    "agree": 0.64,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "height of the biggest text",
+   "raw": {
+    "times": 1.037,
+    "low": 0.996,
+    "high": 1.113,
+    "agree": 0.58,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 1.04,
+    "low": 1.003,
+    "high": 1.104,
+    "agree": 0.58,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 1.016,
+    "low": 0.931,
+    "high": 1.068,
+    "agree": 0.53,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "much yellow",
+   "raw": {
+    "times": 1.018,
+    "low": 0.959,
+    "high": 1.06,
+    "agree": 0.52,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 1.018,
+    "low": 0.976,
+    "high": 1.06,
+    "agree": 0.52,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.989,
+    "low": 0.92,
+    "high": 1.046,
+    "agree": 0.46,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "an old photo",
+   "raw": {
+    "times": 1.018,
+    "low": 0.956,
+    "high": 1.066,
+    "agree": 0.51,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 1.014,
+    "low": 0.966,
+    "high": 1.059,
+    "agree": 0.52,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 1.005,
+    "low": 0.941,
+    "high": 1.066,
+    "agree": 0.52,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "much red",
+   "raw": {
+    "times": 1.003,
+    "low": 0.979,
+    "high": 1.048,
+    "agree": 0.52,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 1.01,
+    "low": 0.984,
+    "high": 1.059,
+    "agree": 0.52,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 1.003,
+    "low": 0.952,
+    "high": 1.058,
+    "agree": 0.52,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "faces (number)",
+   "raw": {
+    "times": 1.007,
+    "low": 0.959,
+    "high": 1.051,
+    "agree": 0.51,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 1.008,
+    "low": 0.97,
+    "high": 1.048,
+    "agree": 0.52,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 1.01,
+    "low": 0.956,
+    "high": 1.048,
+    "agree": 0.54,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "bright",
+   "raw": {
+    "times": 1.01,
+    "low": 0.956,
+    "high": 1.062,
+    "agree": 0.53,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 1.006,
+    "low": 0.963,
+    "high": 1.043,
+    "agree": 0.52,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 1.052,
+    "low": 0.988,
+    "high": 1.12,
+    "agree": 0.59,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "has a face",
+   "raw": {
+    "times": 0.993,
+    "low": 0.949,
+    "high": 1.059,
+    "agree": 0.48,
+    "channels": 109,
+    "videos": 91397
+   },
+   "picture_only": {
+    "times": 0.996,
+    "low": 0.97,
+    "high": 1.076,
+    "agree": 0.5,
+    "channels": 109,
+    "videos": 91397
+   },
+   "since_2025": {
+    "times": 0.91,
+    "low": 0.845,
+    "high": 1.039,
+    "agree": 0.38,
+    "channels": 53,
+    "videos": 18484
+   }
+  },
+  {
+   "look": "a dark night scene",
+   "raw": {
+    "times": 0.987,
+    "low": 0.953,
+    "high": 1.033,
+    "agree": 0.45,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.994,
+    "low": 0.944,
+    "high": 1.029,
+    "agree": 0.48,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.966,
+    "low": 0.899,
+    "high": 1.01,
+    "agree": 0.42,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "text area",
+   "raw": {
+    "times": 0.986,
+    "low": 0.945,
+    "high": 1.027,
+    "agree": 0.47,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.991,
+    "low": 0.952,
+    "high": 1.023,
+    "agree": 0.46,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.967,
+    "low": 0.91,
+    "high": 1.009,
+    "agree": 0.44,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "a red arrow or circle",
+   "raw": {
+    "times": 0.987,
+    "low": 0.907,
+    "high": 1.006,
+    "agree": 0.45,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.989,
+    "low": 0.911,
+    "high": 1.009,
+    "agree": 0.46,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.949,
+    "low": 0.871,
+    "high": 1.02,
+    "agree": 0.42,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "a big face",
+   "raw": {
+    "times": 0.986,
+    "low": 0.922,
+    "high": 1.022,
+    "agree": 0.48,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.987,
+    "low": 0.938,
+    "high": 1.031,
+    "agree": 0.48,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 1.0,
+    "low": 0.912,
+    "high": 1.061,
+    "agree": 0.51,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "much black",
+   "raw": {
+    "times": 0.976,
+    "low": 0.943,
+    "high": 1.005,
+    "agree": 0.42,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.981,
+    "low": 0.945,
+    "high": 1.012,
+    "agree": 0.45,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.99,
+    "low": 0.914,
+    "high": 1.026,
+    "agree": 0.48,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "a mystery shape",
+   "raw": {
+    "times": 0.993,
+    "low": 0.948,
+    "high": 1.036,
+    "agree": 0.47,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.981,
+    "low": 0.943,
+    "high": 1.043,
+    "agree": 0.47,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 1.064,
+    "low": 0.987,
+    "high": 1.097,
+    "agree": 0.57,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "danger, fire, blood",
+   "raw": {
+    "times": 0.961,
+    "low": 0.925,
+    "high": 0.993,
+    "agree": 0.4,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.97,
+    "low": 0.934,
+    "high": 1.002,
+    "agree": 0.42,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.917,
+    "low": 0.869,
+    "high": 0.997,
+    "agree": 0.38,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "strong colours",
+   "raw": {
+    "times": 0.958,
+    "low": 0.907,
+    "high": 1.001,
+    "agree": 0.42,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.967,
+    "low": 0.912,
+    "high": 1.002,
+    "agree": 0.42,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.911,
+    "low": 0.834,
+    "high": 0.975,
+    "agree": 0.35,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "strong contrast",
+   "raw": {
+    "times": 0.955,
+    "low": 0.923,
+    "high": 1.0,
+    "agree": 0.42,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.964,
+    "low": 0.928,
+    "high": 1.002,
+    "agree": 0.42,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.99,
+    "low": 0.954,
+    "high": 1.012,
+    "agree": 0.43,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "a shocked or scared face",
+   "raw": {
+    "times": 0.962,
+    "low": 0.928,
+    "high": 0.995,
+    "agree": 0.42,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.964,
+    "low": 0.94,
+    "high": 0.989,
+    "agree": 0.41,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.965,
+    "low": 0.893,
+    "high": 1.027,
+    "agree": 0.45,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "much blue",
+   "raw": {
+    "times": 0.952,
+    "low": 0.903,
+    "high": 0.997,
+    "agree": 0.41,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.963,
+    "low": 0.904,
+    "high": 1.008,
+    "agree": 0.45,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.936,
+    "low": 0.898,
+    "high": 0.994,
+    "agree": 0.38,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "before and after or a question",
+   "raw": {
+    "times": 0.958,
+    "low": 0.933,
+    "high": 0.994,
+    "agree": 0.41,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.956,
+    "low": 0.939,
+    "high": 0.989,
+    "agree": 0.4,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.902,
+    "low": 0.85,
+    "high": 0.973,
+    "agree": 0.39,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "two things side by side",
+   "raw": {
+    "times": 0.946,
+    "low": 0.906,
+    "high": 0.996,
+    "agree": 0.41,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.95,
+    "low": 0.917,
+    "high": 0.986,
+    "agree": 0.38,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.94,
+    "low": 0.914,
+    "high": 1.014,
+    "agree": 0.45,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "money or gold",
+   "raw": {
+    "times": 0.947,
+    "low": 0.906,
+    "high": 0.975,
+    "agree": 0.38,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.948,
+    "low": 0.919,
+    "high": 0.988,
+    "agree": 0.39,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.927,
+    "low": 0.885,
+    "high": 1.007,
+    "agree": 0.41,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "one single big subject",
+   "raw": {
+    "times": 0.951,
+    "low": 0.908,
+    "high": 0.993,
+    "agree": 0.42,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.946,
+    "low": 0.908,
+    "high": 1.003,
+    "agree": 0.42,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.976,
+    "low": 0.899,
+    "high": 1.063,
+    "agree": 0.45,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "space",
+   "raw": {
+    "times": 0.943,
+    "low": 0.868,
+    "high": 0.978,
+    "agree": 0.37,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.941,
+    "low": 0.87,
+    "high": 0.98,
+    "agree": 0.39,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.907,
+    "low": 0.866,
+    "high": 0.976,
+    "agree": 0.37,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "text pieces (number)",
+   "raw": {
+    "times": 0.927,
+    "low": 0.894,
+    "high": 0.969,
+    "agree": 0.36,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.937,
+    "low": 0.89,
+    "high": 0.981,
+    "agree": 0.34,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.939,
+    "low": 0.859,
+    "high": 0.99,
+    "agree": 0.38,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "a map",
+   "raw": {
+    "times": 0.928,
+    "low": 0.879,
+    "high": 0.954,
+    "agree": 0.34,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.93,
+    "low": 0.887,
+    "high": 0.968,
+    "agree": 0.33,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.893,
+    "low": 0.855,
+    "high": 0.971,
+    "agree": 0.34,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "an animal",
+   "raw": {
+    "times": 0.935,
+    "low": 0.905,
+    "high": 0.969,
+    "agree": 0.36,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.929,
+    "low": 0.899,
+    "high": 0.966,
+    "agree": 0.35,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.994,
+    "low": 0.944,
+    "high": 1.064,
+    "agree": 0.49,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "a person looking at you",
+   "raw": {
+    "times": 0.93,
+    "low": 0.866,
+    "high": 0.966,
+    "agree": 0.37,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.924,
+    "low": 0.871,
+    "high": 0.979,
+    "agree": 0.39,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.976,
+    "low": 0.886,
+    "high": 1.054,
+    "agree": 0.46,
+    "channels": 99,
+    "videos": 21936
+   }
+  },
+  {
+   "look": "glowing fantasy look",
+   "raw": {
+    "times": 0.892,
+    "low": 0.824,
+    "high": 0.939,
+    "agree": 0.33,
+    "channels": 132,
+    "videos": 66444
+   },
+   "picture_only": {
+    "times": 0.887,
+    "low": 0.828,
+    "high": 0.944,
+    "agree": 0.36,
+    "channels": 132,
+    "videos": 66444
+   },
+   "since_2025": {
+    "times": 0.897,
+    "low": 0.819,
+    "high": 0.946,
+    "agree": 0.32,
+    "channels": 99,
+    "videos": 21936
+   }
+  }
+ ]
+}
