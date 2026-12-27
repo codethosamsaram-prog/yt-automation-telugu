@@ -193,8 +193,8 @@ class Beat(BaseModel):
 
 
 # A Short is seen by strangers: 47% swiped ours away (YouTube Studio, 2026-12-23), and many were cut to open mid-story on
-# "this stone...", "the other two...", "now let's go back to..."
-VAGUE_START = re.compile(r"(?:ఈ|ఆ|ఆమె|ఆయన|అతను|వాళ్ళు|అది|ఇది|అదే|మిగతా|సరే|ఇప్పుడు|అప్పుడే|తర్వాత|ఆ తర్వాత|ఇక్కడే|రెండో|అందులో|అంటే)"
+# "this stone...", "the other two...", "now let's go back to...", "there, some lingas..."
+VAGUE_START = re.compile(r"(?:ఈ|ఆ|ఆమె|ఆయన|అతను|వాళ్ళు|అది|ఇది|అదే|మిగతా|సరే|ఇప్పుడు|అప్పుడే|తర్వాత|ఆ తర్వాత|ఇక్కడే|రెండో|అందులో|అంటే|అక్కడ|అప్పుడు)"
                          r"(?=[\s,.])")
 
 

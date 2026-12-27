@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-27 15:18 (two slow Short openings in the Chaya Someswara script)
+- Found: Shorts bring nearly all views and many swipe away at once (47% on 23 Dec). In the newest script one Short opened on "Some lingas there..." (means nothing to a stranger, the writer missed it) and one on "Imagine once".
+- Changed (boards/queue/chaya-someswara.json, beats 68, 112, 113, both narration lines): each now opens on something happening. Same facts, clips and prompts unchanged. ytauto/writer.py now also warns on a Short that starts with "there" or "then".
+- Will see: share watched of these 2 Shorts against this video's other 2. Small numbers, a hint only.
+- Rejected: changing the full video's opening (read, strong); Shorts openings in the other queued scripts (checked, no new warning).
+
 ## 2026-12-27 13:30 (new stories like the three the owner marked "More like this")
 - Found: full videos hold few viewers (30 s: Konark 60%, Roopkund 48%); the owner's taste is the best topic guide we have, and his three "More like this" marks had 0 new stories in the pool.
 - Changed (data/picks/pool.json): 9 new true stories, 3 like each mark, all looked for on YouTube itself (no well-watched Telugu video found). They come first in the next mail. Facts are leads; the writer proves them.
