@@ -514,6 +514,9 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
         if n > 330:
             board["warnings"].append(f"chapter {ch}: {n} words (~{n / 1.95 / 60:.1f} min); critic T10 wants every "
                                      "chapter under 3 min: split it with another chapter (max 7)")
+    nch = len(board.get("chapters") or [])
+    if nch > 7:   # critic T10 wants 5-7 chapters; render 2026-12-27 (voyager1) had 8, and 3 queued boards do too
+        board["warnings"].append(f"{nch} chapters; critic T10 wants 5-7: merge two neighbouring chapters")
     for i, b in enumerate(board["beats"]):   # cue words must be in the line, else the cut falls back to the split
         toks = [t.strip(" .,!?…'\"‘’“”") for t in b["narration"].split()]
         for sh in b["shots"][1:]:
