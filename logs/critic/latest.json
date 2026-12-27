@@ -1,10 +1,10 @@
 {
  "board": "voyager1",
  "topic": "Voyager 1: the farthest machine carries a Telugu greeting (Golden Record, 2026 silence)",
- "at": "20261227-0212",
- "run": "52035632436",
- "commit": "ea24490f4a7dbd461664e717aa0947d6aad96b04",
- "score": 49.0,
+ "at": "20261227-0416",
+ "run": "52050126395",
+ "commit": "5cddec494cafe473b1317ea6e52d46d06353baab",
+ "score": 64.0,
  "metrics": {
   "T1": {
    "pass": false,
@@ -61,13 +61,13 @@
    "longest_s": 121
   },
   "T11": {
-   "pass": false,
-   "polish": 6.0,
+   "pass": true,
+   "polish": 8.0,
    "bad_frames": 1
   },
   "T12": {
    "pass": false,
-   "score": 6.0
+   "score": 7.0
   }
  },
  "gaps": [
@@ -87,50 +87,23 @@
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 58: Hindi street signs mismatch Telugu context.",
+   "gap": "beat 67: Hindi store signs ('rama store') visible in what should be an authentic Telugu/Udupi context.",
    "evidence": {
-    "frame": 7,
-    "beat": 58
+    "frame": 8,
+    "beat": 67
    },
-   "next_step": "Use South Indian village imagery.",
+   "next_step": "Update prompt to generate or swap in storefront signs with clear regional South Indian text/Telugu-Kannada script aesthetics.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "visual polish 6.0/10 (target 8+)",
-   "evidence": [
-    {
-     "frame": 0,
-     "ok": true,
-     "problem": "None.",
-     "fix": "None."
-    },
-    {
-     "frame": 1,
-     "ok": true,
-     "problem": "None.",
-     "fix": "None."
-    },
-    {
-     "frame": 2,
-     "ok": true,
-     "problem": "None.",
-     "fix": "None."
-    }
-   ],
-   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
-   "where": "ytauto/prompts.py, motion/"
   },
   {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 6.0/10: Text spans three visual lines total, creating clutter at 160px; Telugu script size is slightly small for quick mobile reading",
+   "gap": "thumbnail 7.0/10: Text mixing English and Telugu ('ALIENS కి తెలుగు MESSAGE?') inside a tilted red box looks cluttered and hard to read at 160px.; English title 'VOYAGER 1' at the top is redundant with the main thumbnail text and distracts from the focal point.",
    "evidence": [
-    "Text spans three visual lines total, creating clutter at 160px",
-    "Telugu script size is slightly small for quick mobile reading"
+    "Text mixing English and Telugu ('ALIENS కి తెలుగు MESSAGE?') inside a tilted red box looks cluttered and hard to read at 160px.",
+    "English title 'VOYAGER 1' at the top is redundant with the main thumbnail text and distracts from the focal point."
    ],
-   "next_step": "Remove the top 'VOYAGER 1' text to simplify visual hierarchy and enlarge the remaining text.",
+   "next_step": "Remove the top English text. Simplify the text on the red box to purely bold native Telugu like 'ఏలియన్స్ కి తెలుగు మెసేజ్?' and make it horizontal for better mobile legibility.",
    "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
   },
   {
@@ -171,7 +144,7 @@
  ],
  "next_steps": [
   "fix the cause in the audio/visual code, not the threshold",
-  "Use South Indian village imagery.",
-  "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)"
+  "Update prompt to generate or swap in storefront signs with clear regional South Indian text/Telugu-Kannada script aesthetics.",
+  "Remove the top English text. Simplify the text on the red box to purely bold native Telugu like 'ఏలియన్స్ కి తెలుగు మెసేజ్?' and make it horizontal for better mobile legibility."
  ]
 }
