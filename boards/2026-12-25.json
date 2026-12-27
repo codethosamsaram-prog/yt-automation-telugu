@@ -937,7 +937,7 @@
      "pick": 1
     },
     {
-     "search": "File:Voyager 1 Radio Signal 21 Feb 2013.jpg",
+     "search": "File:Goldstone 70-Meter.jpeg",
      "sources": [
       "wikimedia"
      ],
@@ -2290,13 +2290,11 @@
    "visual": "real archive picture: File:The Earth seen from Apollo 17.jpg",
    "shots": [
     {
-     "footage": "india crowd",
      "search": "File:The Earth seen from Apollo 17.jpg",
      "sources": [
       "wikimedia"
      ],
      "motion": "zoom_in",
-     "footage_pick": 1,
      "pick": 1
     },
     {

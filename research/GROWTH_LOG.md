@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-27 09:21 (the Voyager video failed its render: a black screen at 0:26)
+- Found: render 55 showed 3.5 s of near-black with one blue dot (the radio-signal picture, beat 4; seen in the run's video, 26.4-29.8 s). QA b_motion refused the video, the first one of the Telugu-link test. The review also saw Hindi street signs in a stock clip at beat 58.
+- Changed (boards/2026-12-25.json): that picture is now a lit Goldstone antenna at night (public domain); beat 58 keeps its Earth photo without the stock clip. Words, clips and prompts unchanged.
+- Will see: the next render passes b_motion and no Hindi signs. Render 56, started before this fix, may still fail the same way.
+- Rejected: a new writer or QA rule for dark photos (one case so far); thumbnail notes from the review (thumbnail test running).
+
 ## 2026-12-27 07:48 (an invented map in the Ramappa video, at about 1:00)
 - Found: line 22 ("the Telugu land came under one rule") showed an AI-painted map, which draws places wrong; the writer warns on it. It falls where viewers leave (Konark 61% at 30 s).
 - Changed (boards/queue/ramappa.json): that one still is now a river-and-villages scene. Words, label, beat numbers and the 8 made clips unchanged.
