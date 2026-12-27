@@ -36,3 +36,4 @@
 {"at": "20261227-1506", "branch": "improve/20261227-render-realclips", "result": "merged", "change": "Real video clips are searched by the place name again, so a video no longer ends up with 1 real clip instead of 10", "selfcheck_tail": ""}
 {"at": "20261227-1517", "branch": "improve/20261227-render-endcard", "result": "merged", "change": "A Short that ends on a list or document no longer shows two texts over each other", "selfcheck_tail": ""}
 {"at": "20261227-1520", "branch": "improve/20261227-render-premakeagain", "result": "merged", "change": "Pictures can also be made ahead for a video that is repaired and made again", "selfcheck_tail": ""}
+{"at": "20261227-1643", "branch": "improve/20261227-publish-fix-quota", "result": "merged", "change": "The publish check waits for YouTube's daily allowance instead of using up its six tries in the night", "selfcheck_tail": ""}
