@@ -1,0 +1,283 @@
+{
+  "date": "20261227",
+  "started": "2026-12-27T19:01:50+05:30",
+  "events": [
+    {
+      "t": "2026-12-27T19:08:03+05:30",
+      "step": "enhance",
+      "msg": "footage: +1 real video shots (had 0, want 10): b9 'Jaipur'"
+    },
+    {
+      "t": "2026-12-27T19:08:03+05:30",
+      "step": "validate",
+      "msg": "153 beats, 1438 words, visuals {'ai_video': 0, 'ai_image': 153, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-12-27T19:08:03+05:30",
+      "step": "validate",
+      "msg": "warning: thinned 1 on-screen labels (target: 25-35% of story beats, never two beats in a row)"
+    },
+    {
+      "t": "2026-12-27T19:08:04+05:30",
+      "step": "clips",
+      "msg": "uploaded 0 first-frame images for image+text clips"
+    },
+    {
+      "t": "2026-12-27T19:08:05+05:30",
+      "step": "clips",
+      "msg": "posted 6 clip jobs for the college GPU (board barbarika)"
+    },
+    {
+      "t": "2026-12-27T19:08:07+05:30",
+      "step": "clips",
+      "msg": "college GPU: 6/6 clips ready after 0 min"
+    },
+    {
+      "t": "2026-12-27T19:08:22+05:30",
+      "step": "clips",
+      "msg": "clip check: no broken clips"
+    },
+    {
+      "t": "2026-12-27T19:08:22+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 6/6 clips"
+    },
+    {
+      "t": "2026-12-27T19:10:06+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 153/153 beats"
+    },
+    {
+      "t": "2026-12-27T19:10:06+05:30",
+      "step": "motion",
+      "msg": "159 scenes: story=126, photo=0, map=7, document=15, checklist=3, split=2, chapter=6; AI shots {'generated': 0, 'cached': 168, 'failed': 0, 'providers': {}}; hero clips {'made': 6, 'cached': 0, 'failed': 0, 'by': {}}"
+    },
+    {
+      "t": "2026-12-27T19:10:08+05:30",
+      "step": "music",
+      "msg": "library (eastern_thought.wav), volume 0.15, duck 0.45"
+    },
+    {
+      "t": "2026-12-27T19:10:08+05:30",
+      "step": "music",
+      "msg": "acts: eastern_thought@scene0 -> ritual@scene54 -> shamanistic@scene99 -> eastern_thought@scene128"
+    },
+    {
+      "t": "2026-12-27T19:54:18+05:30",
+      "step": "render",
+      "msg": "motion engine: 159 scenes, 251.7 MB, 85 archive credits, 91 AI images"
+    },
+    {
+      "t": "2026-12-27T19:55:11+05:30",
+      "step": "thumbnail",
+      "msg": "owner-approved design (full first), 2 real photos, 2 variants"
+    },
+    {
+      "t": "2026-12-27T19:55:58+05:30",
+      "step": "verify",
+      "msg": "ok: 775.15s, 251.7 MB, mean -16.8 dB",
+      "report": {
+        "duration": 775.15,
+        "size_mb": 251.7,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "2397031"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "192619"
+        },
+        "mean_volume_db": -16.8,
+        "problems": []
+      }
+    },
+    {
+      "t": "2026-12-27T19:56:56+05:30",
+      "step": "qa",
+      "msg": "PASSED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 18.7 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 775.15,
+        "scenes": {
+          "story": 126,
+          "photo": 0,
+          "map": 7,
+          "document": 15,
+          "checklist": 3,
+          "split": 2,
+          "chapter": 6
+        },
+        "checks": {
+          "a_ai_images": {
+            "pass": true,
+            "made": 91,
+            "planned": 90,
+            "floor": 0.5
+          },
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 156,
+            "archive_credits": 85,
+            "ai_images": 91
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 2.1,
+            "true_peak_dbfs": -1.7
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.5,
+            "music_lufs": -33.2,
+            "voice_over_music_db": 18.7
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": true,
+        "frames": [
+          "qa_frame_1.png @ 64.6s",
+          "qa_frame_2.png @ 193.8s",
+          "qa_frame_3.png @ 323.0s",
+          "qa_frame_4.png @ 452.2s",
+          "qa_frame_5.png @ 581.4s",
+          "qa_frame_6.png @ 710.6s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2026-12-27T20:09:38+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-27T20:09:43+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/jYBMSbmywe8 privacy=private"
+    },
+    {
+      "t": "2026-12-27T20:25:28+05:30",
+      "step": "captions",
+      "msg": "subtitle tracks ['te', 'en', 'hi']; localized title/description ['hi']"
+    },
+    {
+      "t": "2026-12-27T20:25:29+05:30",
+      "step": "growth",
+      "msg": "playlist skipped: <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=snippet%2Cstatus&playlistId=PLa6d_7Y6Per0&maxResults=50&alt=json returned \"The playlist identified with the "
+    },
+    {
+      "t": "2026-12-27T20:25:29+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-27T20:25:30+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/luVtYJqXtF8 privacy=private"
+    },
+    {
+      "t": "2026-12-27T20:25:30+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-27T20:25:32+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/oNNHhPZjySQ privacy=private"
+    },
+    {
+      "t": "2026-12-27T20:25:32+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-27T20:25:34+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/QoycmVmf-us privacy=private"
+    },
+    {
+      "t": "2026-12-27T20:25:34+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-27T20:25:36+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/dIHMhYSZqgI privacy=private"
+    }
+  ],
+  "status": "awaiting_review",
+  "topic": "Barbarika (Khatu Shyam): the warrior Krishna beheaded before Kurukshetra",
+  "title": "కృష్ణుడే తల నరికిన ఆ వీరుడు ఎవరు?! | Barbarika Mahabharatam Telugu Story",
+  "youtube": {
+    "video_id": "jYBMSbmywe8",
+    "url": "https://youtu.be/jYBMSbmywe8",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true,
+    "captions": {
+      "tracks": [
+        "te",
+        "en",
+        "hi"
+      ],
+      "localized": [
+        "hi"
+      ]
+    },
+    "playlist": null,
+    "comment": "బర్బరీకుడి తల నరకడం న్యాయమేనా? ప్రజల కథ, పురాణ కథ... మీకు ఏది నమ్మదగినదిగా అనిపిస్తుంది?",
+    "shorts": [
+      {
+        "video_id": "luVtYJqXtF8",
+        "url": "https://youtu.be/luVtYJqXtF8",
+        "title": "చిక్కు ప్రశ్నతో పెళ్లి గెలిచాడు! | Ghatotkacha's riddle wedding",
+        "file": "short_1.mp4",
+        "full_url": "https://youtu.be/jYBMSbmywe8"
+      },
+      {
+        "video_id": "oNNHhPZjySQ",
+        "url": "https://youtu.be/oNNHhPZjySQ",
+        "title": "మనవడితోనే ఓడిన భీముడు?! | Bhima vs Barbarika",
+        "file": "short_2.mp4",
+        "full_url": "https://youtu.be/jYBMSbmywe8"
+      },
+      {
+        "video_id": "QoycmVmf-us",
+        "url": "https://youtu.be/QoycmVmf-us",
+        "title": "ఒక్క బాణం... అందరి మర్మస్థానాలు! | Barbarika's ash arrow",
+        "file": "short_3.mp4",
+        "full_url": "https://youtu.be/jYBMSbmywe8"
+      },
+      {
+        "video_id": "dIHMhYSZqgI",
+        "url": "https://youtu.be/dIHMhYSZqgI",
+        "title": "తెగిన తల చూసిన దేవుడు! | What Barbarika's head saw",
+        "file": "short_4.mp4",
+        "full_url": "https://youtu.be/jYBMSbmywe8"
+      }
+    ]
+  }
+}
