@@ -159,13 +159,24 @@ def _ask_at(props: dict, start: float, end: float) -> float:
     return round(min(free, key=lambda t: abs(t - best)), 2) if free else best
 
 
+def _ends_on_card(props: dict, start: float, end: float) -> bool:
+    """Is a list, map or document on screen while the end card shows (the last 3 s)?"""
+    from .motion_engine import _scene_starts
+    sc, fps = props["scenes"], props["fps"]
+    edges = [x / fps for x in _scene_starts(props)] + [10 ** 9]
+    return any(s.get("type") not in ("story", "photo", "chapter", None) and edges[n] < end and edges[n + 1] > end - 2.8 for n, s in enumerate(sc))
+
+
 def _ass(title: str, path: Path, dur: float = 600.0, caps: list[str] | None = None, full: str = "",
-         mid: float | None = None) -> None:
+         mid: float | None = None, cover: bool = False) -> None:
     hook = title.split("|")[0].strip()
     hook = re.sub(r"[{}\\]", "", hook)
     mid = dur * 0.55 if mid is None else mid
     ask = (f"Dialogue: 2,{_t(mid)},{_t(mid + 3.0)},Mid,,0,0,0,,{{\\pos(540,1130)\\fad(200,200)}}{MID_TEXT}\n"
            if 20 <= dur < 600 else "")
+    # the Short ends on a list, map or document: its text would shine through the end card (2026-12-27, Barbarika's 1st Short)
+    dark = (f"Dialogue: 0,{_t(max(0.0, dur - 3.0))},{_t(dur)},Hook,,0,0,0,,{{\\an7\\pos(0,0)\\fad(150,0)\\bord0\\shad0"
+            f"\\1c&H000000&\\1a&H0C&\\p1}}m 0 420 l 1080 420 1080 1390 0 1390{{\\p0}}\n" if cover else "")
     path.write_text(f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
@@ -185,7 +196,7 @@ Style: Cap,Ramabhadra,136,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,10
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.00,0:10:00.00,Hook,,0,0,0,,{hook}
 Dialogue: 0,0:00:00.00,{_t(max(0.0, dur - 3.0))},Top,,0,0,0,,{TOP_TEXT}
-Dialogue: 0,{_t(max(0.0, dur - 3.0))},{_t(dur)},End,,0,0,0,,{{\\pos(540,{END_Y})\\fad(250,0)}}{end_text(full)}
+{dark}Dialogue: 1,{_t(max(0.0, dur - 3.0))},{_t(dur)},End,,0,0,0,,{{\\pos(540,{END_Y})\\fad(250,0)}}{end_text(full)}
 {ask}""" + "\n".join(caps or []) + "\n", encoding="utf-8")
 
 
@@ -216,7 +227,8 @@ def cut(final: Path, r: dict, out: Path, work: Path, props: dict | None = None, 
     # captions run to the very last word: the end card sits above them (2026-12-25: they stopped 3 s early, so a muted
     # viewer never read the last line, which is each Short's payoff or open question)
     caps = _captions(words_in(props, r["start"], r["end"])) if props else []
-    _ass(r["title"], ass, dur, caps, full, _ask_at(props, r["start"], r["end"]) if props else None)
+    _ass(r["title"], ass, dur, caps, full, _ask_at(props, r["start"], r["end"]) if props else None,
+         bool(props) and _ends_on_card(props, r["start"], r["end"]))
     # Ramabhadra from assets/fonts, like the thumbnails: with the runner's Noto Sans Telugu every joined letter fell
     # apart in all Shorts until 2026-12-23
     esc = lambda x: str(x).replace("\\", "/").replace(":", "\\:")          # noqa: E731
