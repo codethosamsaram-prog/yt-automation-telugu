@@ -306,6 +306,18 @@ def main() -> int:
     _tk = [{"id": f"{k}{n}", "kind": k, "offered": []} for k in "abc" for n in range(4)]
     if [x["id"] for x in _pk.choose(_tk, set(), 3, score={"a2": 90, "b3": 80, "c0": 10, "c1": 70})] != ["a2", "b3", "c1"]:
         bad.append("picks.choose does not put the best learned topic of a kind first")
+    import tempfile as _tf
+    from PIL import Image as _Im
+    sys.path.insert(0, str(settings.ROOT / "motion"))
+    from pipeline import archive as _ar
+    with _tf.TemporaryDirectory() as _td:   # 2026-12-27: a black photo stopped Voyager 1 twice, after the whole render
+        _b, _n = Path(_td) / "black.png", Path(_td) / "night.png"
+        _Im.new("RGB", (1200, 800), (1, 1, 1)).save(_b)
+        if not _ar.looks_frozen(_b):
+            bad.append("archive.looks_frozen lets a black photo through")
+        _Im.effect_noise((1200, 800), 60).convert("RGB").save(_n)
+        if _ar.looks_frozen(_n):
+            bad.append("archive.looks_frozen refuses a normal photo")
     from . import topic_model as _tm
     import numpy as _np
     _r = _np.random.default_rng(0)

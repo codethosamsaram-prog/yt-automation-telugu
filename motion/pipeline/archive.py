@@ -400,6 +400,21 @@ def mark(c: dict, used: set[str]) -> None:
         used.add(f"h:{h:x}")
 
 
+STILL = 0.3   # grey levels (0-255) a slow 3 % push-in must change; ytauto/qa.py calls about 0.26 a frozen video
+
+
+def looks_frozen(path: Path) -> bool:
+    """An (almost) black or empty photo: the camera moves over it and nothing changes, so QA fails the finished video as frozen. 2026-12-27:
+    a radio signal chart (0.007) cost Voyager 1 two renders; the stillest of 900 other pictures had 0.79."""
+    import numpy as np
+    try:
+        im = Image.open(path).convert("RGB").resize((960, 540))
+        near = im.resize((960, 540), Image.BICUBIC, box=(14, 8, 946, 532))
+        return float(np.abs(np.asarray(im, dtype=np.int16) - np.asarray(near, dtype=np.int16)).mean()) < STILL
+    except OSError:
+        return False   # an unreadable file is handled where it is opened
+
+
 def full(c: dict) -> str | None:
     """Full-resolution file for a candidate: downloaded on first use, cached next to its preview.
     None if it's unavailable or too small for 1080p."""
@@ -408,6 +423,9 @@ def full(c: dict) -> str | None:
     prev = ROOT / c["preview_file"]
     dst = prev.with_name(prev.stem + "_full.jpg")
     if dst.exists() or _download_full(c, dst):
+        if looks_frozen(dst):
+            print(f"[archive] {c.get('title', '')[:60]!r} is (nearly) one flat colour: it would look like a frozen screen, not used", flush=True)
+            return None
         c["file"] = _rel(dst)
         return c["file"]
     return None
