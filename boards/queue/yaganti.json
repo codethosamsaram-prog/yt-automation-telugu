@@ -1559,8 +1559,9 @@
       "pick": 1
      },
      "right": {
-      "search": "Vijayanagara temple gopuram",
-      "label": "15TH CENTURY?"
+      "search": "File:Hampi - Vittala Temple - Entrance Gopuram Top.jpg",
+      "label": "15TH CENTURY?",
+      "pick": 1
      }
     }
    }
@@ -4496,8 +4497,9 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "Yaganti Nandi",
-      "label": "BELIEF: IT GROWS"
+      "search": "File:Yaganti Basavanna.jpg#15",
+      "label": "BELIEF: IT GROWS",
+      "pick": 1
      },
      "right": {
       "search": "File:15th century Yaganti Umamahesvara temple, Andhra Pradesh India - 199.jpg",

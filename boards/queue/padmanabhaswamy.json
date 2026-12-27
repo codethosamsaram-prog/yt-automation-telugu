@@ -4286,8 +4286,9 @@
       "label": "కాగడాలు"
      },
      "right": {
-      "search": "vintage electric bulb",
-      "label": "కరెంటు లైట్లు"
+      "search": "File:Light Bulb 3.jpg",
+      "label": "కరెంటు లైట్లు",
+      "pick": 1
      }
     }
    },

@@ -3206,8 +3206,9 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "Sanskrit manuscript",
-      "label": "సంస్కృతం: తల"
+      "search": "File:5th to 6th century Bower manuscript, Sanskrit, early Gupta script, Kucha Xinjiang China, 4 folio pages.jpg",
+      "label": "సంస్కృతం: తల",
+      "pick": 1
      },
      "right": {
       "search": "File:Vedas palm leaf manuscript, Tamil Grantha Script, Sanskrit, Tamil Nadu.jpg",
