@@ -2898,32 +2898,23 @@
    "chapter": 4,
    "search": "Gujarat sea storm",
    "visual_type": "ai_image",
-   "visual": "@barbarika carrying @bhima over his head towards stormy waves",
+   "visual": "Bhima's bronze mace on the storm beach, giant footprints leading into the sea",
    "reveal": true,
    "shots": [
     {
      "still": {
-      "subject": "the dark silhouette of a tall strong man standing at the edge of the sea, both arms raised straight up, holding another man lying flat above his head",
-      "moment": "on the way to throw him into the sea",
-      "people": "two men only, seen as dark silhouettes from the side, no faces",
-      "setting": "an empty wide sandy beach in Gujarat, grey waves ahead, nothing else",
-      "weather": "dark storm clouds with one bright gap at the horizon",
-      "light": "bright pale light behind them, both men completely dark",
-      "camera": "wide side shot, 50 mm lens, the silhouette in the centre, lots of empty sky",
-      "grade": "deep crimson and black with gold highlights, tense and dramatic",
-      "details": "white foam at his feet, wet sand mirroring the light",
-      "avoid": "modern buildings, cars, phones, plastic, cement, tube lights, Western medieval armour, Chinese or Japanese style, English text, gore, blood, severed body parts shown graphically"
+      "subject": "one enormous ancient bronze war mace with a round ribbed head, lying half sunk in wet sand at the edge of a stormy sea",
+      "moment": "its owner has just been carried away: one line of huge deep bare footprints leads from the mace straight into the waves",
+      "people": "no people visible",
+      "setting": "an empty wild Gujarat seashore at the mouth of the Mahi river, grey waves, wind-bent trees far away, nothing man-made except the mace",
+      "weather": "dark storm clouds, strong wind, sea spray",
+      "light": "one shaft of pale evening light falling on the bronze and the wet footprints",
+      "camera": "low wide shot, 28 mm lens, the mace large in the lower left, the footprints leading the eye to the sea",
+      "grade": "deep blue-grey and bronze, tense and dramatic",
+      "details": "water filling the footprints, foam sliding around the bronze, scratches and engraved lotus lines on the mace",
+      "avoid": "people, silhouettes, modern clothes, buildings, boats, plastic, cement, English text, blood"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "the dark silhouette stands still at the edge of the waves, holding the other man above his head.",
-      "t1": "a wave rolls slowly in towards his feet.",
-      "t2": "dark clouds drift slowly behind them.",
-      "camera": "locked wide side shot",
-      "physics": "solid things and faces keep their exact shape; the same people and objects stay in the frame; only what is described moves",
-      "sound": "crashing waves, thunder, heavy footsteps"
-     },
-     "clip_from": "still"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 82
