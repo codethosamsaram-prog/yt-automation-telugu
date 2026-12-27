@@ -22,13 +22,6 @@
    "pct": 0,
    "ready": false
   },
-  "boards/queue/gandikota.json": {
-   "board_id": "gandikota",
-   "done": 9,
-   "total": 9,
-   "pct": 100,
-   "ready": true
-  },
   "boards/queue/khasi.json": {
    "board_id": "khasi",
    "done": 0,
@@ -96,6 +89,13 @@
    "board_id": "sangameswaram",
    "done": 8,
    "total": 8,
+   "pct": 100,
+   "ready": true
+  },
+  "boards/2026-12-27.json": {
+   "board_id": "gandikota",
+   "done": 9,
+   "total": 9,
    "pct": 100,
    "ready": true
   }
