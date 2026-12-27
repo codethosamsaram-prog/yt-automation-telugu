@@ -169,5 +169,31 @@
    "2026-12-27T16:00:00+05:30"
   ],
   "commented": true
+ },
+ "8wQ7yBiYr8c": {
+  "title": "ఏలియన్స్ కోసం తెలుగులో మెసేజ్ పంపిన నాసా! | Voyager 1 Golden Record Telugu",
+  "topic": "Voyager 1: the farthest machine carries a Telugu greeting (Golden Record, 2026 silence)",
+  "board": "boards/2026-12-25.json",
+  "run": "52061335677",
+  "number": "57",
+  "shorts": [
+   "TXIJDFS70ZA",
+   "i7AoDasOrK0",
+   "KSOeuurfN8o",
+   "soukhI_GMHo"
+  ],
+  "comment": "ఆ బంగారు రికార్డులో మీ గొంతు ఉంటే, ఏలియన్స్‌కి ఏం చెప్పేవాళ్లు? ఒక్క లైన్‌లో రాయండి.",
+  "score": 84.0,
+  "wrong_pictures": [],
+  "checked": "2026-12-27T12:10+05:30",
+  "status": "scheduled",
+  "problems": [],
+  "publish_at": "2026-12-27T18:00:00+05:30",
+  "shorts_at": [
+   "2026-12-27T19:30:00+05:30",
+   "2026-12-27T21:00:00+05:30",
+   "2026-12-28T13:00:00+05:30",
+   "2026-12-28T16:00:00+05:30"
+  ]
  }
 }
