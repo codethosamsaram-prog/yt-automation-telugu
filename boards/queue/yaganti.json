@@ -1554,8 +1554,9 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "Uma-Maheswaraswami Temple Yaganti",
-      "label": "5TH-6TH CENTURY?"
+      "search": "File:15th century Yaganti Umamahesvara temple, Andhra Pradesh India - 186.jpg",
+      "label": "5TH-6TH CENTURY?",
+      "pick": 1
      },
      "right": {
       "search": "Vijayanagara temple gopuram",
@@ -2129,12 +2130,14 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "Uma-Maheswaraswami Temple Yaganti",
-      "label": "THE QUESTION"
+      "search": "File:15th century Yaganti Umamahesvara temple, Andhra Pradesh India - 63.jpg",
+      "label": "THE QUESTION",
+      "pick": 1
      },
      "right": {
-      "search": "Ardhanarishvara sculpture",
-      "label": "THE IDOL"
+      "search": "File:6th century Ravanaphadi cave temple, Ardhanarishvara (half Shiva, half Parvati), Aihole Hindu monuments Karnataka.jpg",
+      "label": "HALF SHIVA, HALF PARVATI",
+      "pick": 1
      }
     }
    }
@@ -4497,8 +4500,9 @@
       "label": "BELIEF: IT GROWS"
      },
      "right": {
-      "search": "Yaganti temple mandapam",
-      "label": "RECORD: THE BEAM BROKE"
+      "search": "File:15th century Yaganti Umamahesvara temple, Andhra Pradesh India - 199.jpg",
+      "label": "RECORD: THE BEAM BROKE",
+      "pick": 1
      }
     }
    },
