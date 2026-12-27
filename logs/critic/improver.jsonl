@@ -27,3 +27,4 @@
 {"at": "20261227-0354", "branch": "improve/20261227-0921-publish-grow-voyager", "result": "merged", "change": "The Voyager video no longer shows an almost black screen half a minute in, which had stopped it from being published", "selfcheck_tail": ""}
 {"at": "20261227-0633", "branch": "improve/20261227-T10", "result": "merged", "change": "improve(T10): writer warns on 8 chapters (target 5-7); critic voyager1 20261227-0620 had 8, 3 queued boards also have 8", "selfcheck_tail": ""}
 {"at": "20261227-0751", "branch": "improve/20261227-1319-publish-grow-similar", "result": "merged", "change": "The next topic mail brings nine new true stories like the three you marked More like this", "selfcheck_tail": ""}
+{"at": "20261227-0950", "branch": "improve/20261227-1518-publish-grow-shortstart", "result": "merged", "change": "Two Shorts from the coming Chaya Someswara temple story now start with something happening, so fewer people swipe away", "selfcheck_tail": ""}
