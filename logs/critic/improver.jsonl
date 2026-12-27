@@ -32,3 +32,4 @@
 {"at": "20261227-1250", "branch": "improve/20261227-1817-publish-grow-phonecall", "result": "merged", "change": "The coming 1971 phone call video now shows more real photos, a stronger line in the first half minute and a clearer Short opening", "selfcheck_tail": ""}
 {"at": "20261227-1305", "branch": "improve/20261227-render-frozenphoto", "result": "merged", "change": "An almost black photo is swapped before the render, so a finished video is no longer thrown away for a frozen screen", "selfcheck_tail": ""}
 {"at": "20261227-1321", "branch": "improve/20261227-render-premaketest", "result": "merged", "change": "A daily test now proves that pictures made ahead are the same ones the video asks for", "selfcheck_tail": ""}
+{"at": "20261227-1501", "branch": "improve/20261227-render-overview", "result": "merged", "change": "Pictures of a coming video can now be looked at before the render, so wrong ones are found in time", "selfcheck_tail": ""}
