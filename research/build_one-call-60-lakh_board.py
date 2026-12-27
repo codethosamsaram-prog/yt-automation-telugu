@@ -30,8 +30,9 @@ PROOF FIRST, every source opened in the writing session (2026-12-27):
   officer, the investigating officer's car accident in November 1971, the Commission's report).
 - NOT reachable from this session: eparlib.nic.in / eparlib.sansad.in / rsdebate.nic.in (502/503/timeouts), ThePrint
   and Business Standard (403), India Today (blocked). Not cited.
-Photos: Wikimedia's search API was rate-limited (429) for most of the session; photo shots name exact Commons files
-found through api.wikimedia.org (see PH below). Never a photo of a real person; no AI likeness of a real person: every
+Photos: Wikimedia's APIs answered 429 (rate limit) for almost the whole session, so only one exact Commons file could
+be found (via api.wikimedia.org): Sansad Marg, used as several close-ups. The rest are AI stills and free footage;
+enhance.py tops real photos up at render time. Never a photo of a real person; no AI likeness of a real person: every
 person is a role seen from behind, in shadow or as hands.
 """
 import json
@@ -248,7 +249,7 @@ B("cashier", "ఫోన్ ఎత్తింది వేద్ ప్రకా
     S("a bank officer's desk in a 1971 bank hall, a nameplate turned away, a cash register book and keys",
       "the chief cashier at his desk just before noon", "a big ring of vault keys, a fountain pen, a ledger",
       "wide shot, 28 mm lens, eye level", label="CHIEF CASHIER", te="ప్రధాన క్యాషియర్"),
-    P(PH["parl"], "pan_right", cue="పార్లమెంట్")])
+    P(PH["parl"]+'#15', "pan_right", cue="పార్లమెంట్")])
 B("haksar", "ఫోన్‌లో గొంతు ఒక పెద్ద పేరు చెప్పింది. హక్సర్, ప్రధానమంత్రికి కుడిభుజం. ఇది మల్హోత్రా చెప్పిన మాట.",
   "Phone lo gonthu oka peddha peru cheppindhi. Haksar, Pradhaanamanthriki kudibhujam. Idhi Malhotra cheppina maata.", 1, [
     S("a telephone cord stretched across a bank desk towards a man's ear, his face hidden by his raised arm",
@@ -382,7 +383,7 @@ B("pmhouse", "మల్హోత్రా రసీదు కోసం ప్ర
       "bungalows behind low walls in 1971")])
 B("parlhouse", "అక్కడి నుంచి నేరుగా పార్లమెంట్ హౌస్‌కి. అక్కడ ప్రిన్సిపల్ సెక్రటరీ హక్సర్‌నే కలిశారు.",
   "Akkadi nunchi neruga Parliament House ki. Akkada principal secretary Haksar ne kalisaaru.", 1, [
-    P(PH["parl"], "zoom_out"),
+    P(PH["parl"]+'#30', "zoom_out"),
     S("a long corridor of pale sandstone pillars inside Parliament House, a lone man walking fast",
       "the cashier hurrying to find the secretary", "polished floor, shafts of sunlight between pillars",
       "wide shot from behind, 28 mm lens", cue="హక్సర్")])
@@ -701,7 +702,7 @@ B("debate", "మే ముప్ఫై, నైంటీన్ సెవెంట
       "the big debate", "wooden desks, microphones on stalks, a clock on the wall",
       "wide shot from the back, 24 mm lens", Sx=PARL + ", inside the Lok Sabha chamber with green benches",
       label="30 MAY 1972"),
-    P(PH["parl"], "pan_left")])
+    P(PH["parl"]+'#45', "pan_left")])
 B("guessing", "ఏడాదిగా దేశం మొత్తం ఊహించుకుంటూనే ఉంది అని ఎంపీ జ్యోతిర్మయ్ బసు చర్చ మొదలుపెట్టారు.",
   "Edaadhigaa dhesham motham oohinchukuntoone undhi ani MP Jyotirmoy Bosu charcha modhalupettaaru.", 5, [
     S("a member of parliament standing at his desk with papers raised, seen from far behind the benches",
@@ -785,7 +786,7 @@ B("commission", "కొత్త ప్రభుత్వం, జస్టిస
       P=NOBODY, label="REDDY COMMISSION", te="రెడ్డి కమిషన్")])
 B("telugu_judge", "ఈ జస్టిస్ పి. జగన్మోహన్ రెడ్డి గారు, అంతకుముందు సుప్రీం కోర్టు జడ్జిగా పనిచేశారు.",
   "Ee Justice P. Jaganmohan Reddy gaaru, anthakumundhu Supreme Court judge gaa panichesaaru.", 5, [
-    P(PH["parl"], "zoom_in")])
+    P(PH["parl"]+'#60', "zoom_in")])
 B("doc_cm", "కమిషన్ రిపోర్ట్ ఏం చెప్పిందో, అప్పటి ఒక మ్యాగజైన్ ఇలా రాసింది.",
   "Commission report em cheppindho, appati oka magazine ilaa raasindhi.", 5,
   scene=DOC("The Competition Master: Nagarwala Fraud Report",
@@ -847,10 +848,9 @@ B("books", "యాభై ఏళ్ళ తర్వాత కూడా, ఈ క�
   "Yaabhai ella tharvaatha koodaa, ee case meedha kotha pusthakaalu vasthoone unnaayi.", 6, [
     F("old books", PH["parl"], "pan_left")])
 B("pieces", "మల్హోత్రా, నాగర్‌వాలా, కశ్యప్... ముగ్గురి కథల్లోనూ, ఒక్కో ముక్క ఇప్పటికీ దొరకలేదు.",
-  "Malhotra, Nagarwala, Kashyap... mugguri kathallonoo, okko mukka ippatikee dhorakaledhu.", 6, [
-    S("three old case files laid side by side on a dark desk, each with a missing corner, a lamp above",
-      "three stories with missing pieces", "red tape, dust, a magnifying glass",
-      "top-down shot, 35 mm lens", Sx=ARCHIVE, L=LAMP, G=G_NOIR)])
+  "Malhotra, Nagarwala, Kashyap... mugguri kathallonoo, okko mukka ippatikee dhorakaledhu.", 6,
+  scene=CHECK("STILL MISSING", [("Who made the call?", False, 0.8), ("Whose money was it?", False, 2.0),
+                                ("Why did two men die so soon?", False, 3.2)]))
 B("lesson", "కానీ ఆ కేస్ నేర్పిన పాఠం మాత్రం సింపుల్. ఒక పెద్ద పేరు, ఒక ఫోన్ కాల్, ఒక హడావిడి.",
   "Kaani aa case nerpina paatam maathram simple. Oka peddha peru, oka phone call, oka hadaavidi.", 6, [
     S("a 1971 rotary telephone and a modern-looking plain smartphone shape side by side as dark silhouettes",
@@ -898,7 +898,7 @@ B("thought", "పెద్ద పేరు ఉన్న గొంతుకి �
       "close-up, 50 mm lens", Sx=BANK, L=SUN, G=G_DOC)])
 B("subscribe", "చరిత్ర దాచిన ఇలాంటి నిజమైన కేసుల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
   "Charithra dhaachina ilaanti nijamaina kesula kosam, subscribe chesukondi.", 6, [
-    P(PH["parl"], "zoom_out")])
+    P(PH["parl"]+'#25', "zoom_out")])
 
 
 # ================================================================ PROOF TABLE

@@ -776,7 +776,7 @@
      "label_te": "ప్రధాన క్యాషియర్"
     },
     {
-     "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+     "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg#15",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -1459,10 +1459,10 @@
    "chapter": 1,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
-   "visual": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+   "visual": "File:Sansad Marg, a street in New Delhi, India 13.jpg#30",
    "shots": [
     {
-     "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+     "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg#30",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -3097,7 +3097,7 @@
      "label": "30 MAY 1972"
     },
     {
-     "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+     "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg#45",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -3518,10 +3518,10 @@
    "chapter": 5,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
-   "visual": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+   "visual": "File:Sansad Marg, a street in New Delhi, India 13.jpg#60",
    "shots": [
     {
-     "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+     "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg#60",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -3801,24 +3801,30 @@
    "chapter": 6,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
-   "visual": "three old case files laid side by side on a dark desk, each with a missing corner, a lamp above",
-   "shots": [
-    {
-     "still": {
-      "subject": "three old case files laid side by side on a dark desk, each with a missing corner, a lamp above",
-      "moment": "three stories with missing pieces",
-      "people": "no people visible",
-      "setting": "a dusty government record room: tall steel shelves, bundles of old files tied with red cloth tape, yellowed pages, a desk lamp",
-      "weather": "still air indoors",
-      "light": "one warm desk lamp, deep shadows",
-      "camera": "top-down shot, 35 mm lens",
-      "grade": "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain",
-      "details": "red tape, dust, a magnifying glass",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
-     },
-     "motion": "zoom_in"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "STILL MISSING",
+     "items": [
+      {
+       "text": "Who made the call?",
+       "ok": false,
+       "at": 0.8
+      },
+      {
+       "text": "Whose money was it?",
+       "ok": false,
+       "at": 2.0
+      },
+      {
+       "text": "Why did two men die so soon?",
+       "ok": false,
+       "at": 3.2
+      }
+     ]
     }
-   ],
+   },
    "seed_beat": 107
   },
   {
@@ -4048,10 +4054,10 @@
    "chapter": 6,
    "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "visual_type": "ai_image",
-   "visual": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+   "visual": "File:Sansad Marg, a street in New Delhi, India 13.jpg#25",
    "shots": [
     {
-     "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
+     "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg#25",
      "pick": 1,
      "sources": [
       "wikimedia"
