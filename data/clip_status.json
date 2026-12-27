@@ -38,9 +38,9 @@
   },
   "boards/queue/one-call-60-lakh.json": {
    "board_id": "one-call-60-lakh",
-   "done": 6,
+   "done": 9,
    "total": 9,
-   "pct": 67,
+   "pct": 100,
    "ready": true
   },
   "boards/queue/padmanabhaswamy.json": {
