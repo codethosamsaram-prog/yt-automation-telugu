@@ -258,9 +258,6 @@ B("మన నల్గొండ పక్కనే ఒక శివాలయం.
 B("పొద్దున్న చూసినా, మధ్యాహ్నం చూసినా, సాయంత్రం చూసినా... ఆ నీడ అక్కడే.",
   "Podhdhunna choosinaa, madhyaahnam choosinaa, saayanthram choosinaa... aa needa akkade.", 0, [
     P(SHADOW), P(SHADOW2, "zoom_out")], tag=["hook", "allday"], search=SHADOW)
-B("సూర్యుడు ఆకాశంలో కదులుతాడు. కానీ ఈ నీడ మాత్రం కదలదు.",
-  "Sooryudu aakaashamlo kadhuluthaadu. Kaani ee needa maathram kadhaladhu.", 0, [
-    F("sun sky clouds", THREE, "pan_right"), P(SHADOW3)], tag=["hook", "sunpos"], search=THREE)
 B("రెండు వేల ఇరవై ఒకటిలో, ఒక రీసెర్చ్ పేపర్ కూడా ఇదే రాసింది.",
   "Rendu vela iravai okatilo, oka research paper kuudaa idhe raasindhi.", 0,
   scene=DOC("Chaya Someshwara Temple: The Magnificent Architectural Engineering and Art Grandeur (IJIEMR, 2021)",
@@ -270,6 +267,9 @@ B("రెండు వేల ఇరవై ఒకటిలో, ఒక రీస�
              "A square beam of shadow above the Linga on the wall is observed throughout the year."],
             "A square beam of shadow above the Linga on the wall is observed throughout the year."),
   tag=["hook", "allday", "paper"], search=SHADOW)
+B("సూర్యుడు ఆకాశంలో కదులుతాడు. కానీ ఈ నీడ మాత్రం కదలదు.",
+  "Sooryudu aakaashamlo kadhuluthaadu. Kaani ee needa maathram kadhaladhu.", 0, [
+    F("sun sky clouds", THREE, "pan_right"), P(SHADOW3)], tag=["hook", "sunpos"], search=THREE)
 B("చూస్తే ముందున్న ఒక స్తంభం నీడలా ఉంటుంది. కానీ అది ఏ ఒక్క స్తంభం నీడా కాదు.",
   "Choosthe mundhunna oka sthambham needalaa untundhi. Kaani adhi e okka sthambham needaa kaadhu.", 0, [
     P(PILLAR), S("hall", "a dark carved pillar in a dim hall, the sanctum door far behind it",
@@ -289,10 +289,9 @@ B("ఈ వీడియో చివరికి, ఆ నీడ ఎవరిద�
       "light and shade striping the floor", "dust in the light, a broom against the bench",
       "wide shot, 24 mm lens", motion="pan_left")], search=PILLAR2)
 B("దారిలో ఇంకో చిక్కు ఉంది. ఈ గుడి ఎప్పుడు కట్టారో కూడా, సరిగ్గా ఎవరికీ తెలీదు.",
-  "Dhaarilo inko chikku undhi. Ee gudi eppudu kattaaro kuudaa, sariggaa evarikee theleedhu.", 0, [
-    P(THREE2), S("study", "two old books open side by side with different dates underlined", "two answers that clash",
-                 "a red pencil, a magnifying glass", "top-down shot, 50 mm lens", label="WHEN?",
-                 label_te="ఎప్పుడు కట్టారు?")], tag="datedispute", search=THREE2)
+  "Dhaarilo inko chikku undhi. Ee gudi eppudu kattaaro kuudaa, sariggaa evarikee theleedhu.", 0,
+  scene=CHECK("మూడు ప్రశ్నలు", [("ఆ నీడ ఎవరిది?", False, 0.5), ("గుడి ఎప్పుడు కట్టారు?", False, 1.6),
+                              ("మీ నీడ రెండుగా?", False, 2.7)]), tag="datedispute", search=THREE2)
 B("ఇంకా, ఆ గర్భగుడి ముందు నిలబడితే, మీ నీడే రెండుగా చీలిపోతుందని అంటారు.",
   "Inkaa, aa garbhagudi mundhu nilabadithe, mee neede rendugaa cheelipothundhani antaaru.", 0, [
     S("sanctum", "a man's own shadow on a sanctum wall, split into two dark halves", "the split shadow",
@@ -314,8 +313,8 @@ B("ఆ ఊరి పేరు పానగల్. దాని పాత పే�
   tag="panugallu", search=GATE)
 
 # ================================================================ 1 INSIDE
-B("ముందు లోపలికి వెళ్దాం. గేటు దాటగానే, మూడు రాతి గోపురాలు కనిపిస్తాయి.",
-  "Mundhu lopaliki veldhaam. Gaetu dhaataganee, moodu raathi gopuraalu kanipisthaayi.", 1, [
+B("గేటు దాటగానే, మూడు రాతి గోపురాలు ఒకే వరుసలో ఎదురవుతాయి.",
+  "Gaetu dhaataganee, moodu raathi gopuraalu oke varusalo edhuravuthaayi.", 1, [
     P(THREE), P(THREE3, "zoom_out")], tag="trikuta", search=THREE)
 B("మూడు గర్భగుడులు, మధ్యలో ఒకే ఒక మండపం. దీన్ని త్రికూటాలయం అంటారు.",
   "Moodu garbhagudulu, madhyalo oke oka mandapam. Dheenni thrikootaalayam antaaru.", 1, [
@@ -376,8 +375,11 @@ B("మండపం మధ్యలో, నాలుగు నల్లని ర
   "Mandapam madhyalo, naalugu nallani raathi sthambhaalu. Baagaa polish chesinattu merusthaayi.", 1, [
     P(PILLAR2), P(CAPITAL, "zoom_out")], tag="fourpillars", search=PILLAR2)
 B("ఆ స్తంభాల మీద, రామాయణం, మహాభారతం కథలు చిన్న చిన్న బొమ్మలుగా చెక్కారు.",
-  "Aa sthambhaala meedha, Raamaayanam, Mahaabhaaratham kathalu chinna chinna bommalugaa chekkaaru.", 1, [
-    P(EPIC), P(EPIC3)], tag="epics", search=EPIC)
+  "Aa sthambhaala meedha, Raamaayanam, Mahaabhaaratham kathalu chinna chinna bommalugaa chekkaaru.", 1,
+  scene=DOC("Chaya Someshwaralayam, Nalgonda District, Govt. of Telangana", NLG, "EPICS IN STONE",
+            ["The pillars of the temple are decorated in great detail with relief sculpture of episodes from "
+             "Ramayana and Mahabharata."],
+            "relief sculpture of episodes from Ramayana and Mahabharata"), tag="epics", search=EPIC)
 B("ఒక వరుసలో యుద్ధం, ఇంకో వరుసలో గుర్రాలు, ఏనుగుల మీద వీరులు.",
   "Oka varusalo yuddham, inko varusalo gurraalu, enugula meedha veerulu.", 1, [
     P(EPIC2), P(EPIC4, "zoom_out")], tag="epics", search=EPIC2)
@@ -398,8 +400,9 @@ B("ఈ రకం స్తంభం పర్ఫెక్ట్ అయ్యి�
       "the finished form", "mirror-like polish, a lamp reflection", "low shot, 35 mm lens", label="KAKATIYA PILLARS")],
   tag="draft", search=PILLAR3)
 B("ఒక రకంగా చూస్తే, రామప్ప లాంటి గుడుల స్తంభాలకి ఇది తొలి ప్రాక్టీస్ లాంటిది.",
-  "Oka rakangaa choosthe, Raamappa laanti gudula sthambhaalaki idhi tholi practice laantidhi.", 1, [
-    P(PILLAR2), P(CAPITAL, "zoom_out")], tag="draft", search=PILLAR2)
+  "Oka rakangaa choosthe, Raamappa laanti gudula sthambhaalaki idhi tholi practice laantidhi.", 1,
+  scene=SPLIT(PILLAR2 + "#20", "PANAGAL, 11TH C.", "File:Ramappa Temple- Every Pillar carved.jpg", "RAMAPPA, 13TH C."),
+  tag="draft", search=PILLAR2)
 B("ఇక పైకప్పు చూడండి. మధ్యలో నాట్యం చేసే శివుడు, నటరాజు.",
   "Ika paikappu choodandi. Madhyalo naatyam chese Shivudu, Nataraaju.", 1, [
     P(CEIL), S("hall", "a carved stone ceiling panel with a dancing figure in the centre and eight figures around",
@@ -508,8 +511,8 @@ B("తెలంగాణలో అలాంటి పైకప్పు, చి�
              "evidence of its early date, at least late in the sixties of the 11th rather than the 12th as had "
              "been surmised by some scholars."],
             "late in the sixties of the 11th rather than the 12th"), tag=["dhaky", "datedispute"], search=CEIL)
-B("ఆయన లెక్క ప్రకారం, గుడి దాదాపు పది అరవైల నాటిది. అంటే తొమ్మిది వందల ఏళ్ళ పైనే.",
-  "Aayana lekka prakaaram, gudi dhaadhaapu padhi aravaila naatidhi. Ante thommidhi vandala ella paine.", 2, [
+B("ఆయన లెక్క ప్రకారం, గుడి దాదాపు పది అరవైల నాటిది. అంటే తొమ్మిది వందల ఏళ్ళ పైనే. మరి ఆ నీడ ఇన్నేళ్ళు ఎలా నిలిచింది?",
+  "Aayana lekka prakaaram, gudi dhaadhaapu padhi aravaila naatidhi. Ante thommidhi vandala ella paine. Mari aa needa innellu elaa nilichindhi?", 2, [
     S("study", "an old timeline drawn on paper with a mark near the 1060s", "the date marked",
       "a pencil, an eraser, a calendar page", "top-down shot, 50 mm lens", label="c. 1060s")],
   tag=["dhaky", "datedispute"], search=CEIL)
@@ -538,7 +541,7 @@ B("ఇంకో చిక్కు. మిగతా రెండు గర్భ
   "Inko chikku. Migathaa rendu garbhagudulu evarivi?", 2, [P(DOOR2)], tag="deities", search=DOOR2)
 B("జిల్లా సైట్ బ్రహ్మ, విష్ణు అంటుంది. ఇంకో రిపోర్ట్ విష్ణు, సూర్యుడు అంటుంది.",
   "Jillaa site Brahma, Vishnu antundhi. Inko report Vishnu, Sooryudu antundhi.", 2,
-  scene=SPLIT(M_VISHNU, "VISHNU", M_SURYA, "SURYA?"), tag="deities", search=M_VISHNU)
+  scene=SPLIT(M_VISHNU + "#20", "VISHNU", M_SURYA + "#20", "SURYA?"), tag="deities", search=M_YALI)
 B("ఏది ఏమైనా, అసలు స్టార్ మాత్రం పడమటి గుడిలోని ఆ నీడే.",
   "Edhi emainaa, asalu star maathram padamati gudiloni aa neede.", 2, [P(SHADOW)], search=SHADOW)
 
@@ -566,8 +569,8 @@ B("కానీ ఈ గుడిలో ఆ రూల్ పనిచేయదు
     P(SHADOW2), S("sanctum", "the dark shadow band on the sanctum wall in the same place as before",
                   "the shadow unchanged at noon", "a fresh flower, the lamp", "frontal shot, 50 mm lens")],
   tag="sunpos", search=SHADOW2)
-B("సూర్యుడు ఎక్కడ ఉన్నా, అదే నీడ, అదే చోట. రోజంతా.",
-  "Sooryudu ekkada unnaa, adhe needa, adhe chota. Rojanthaa.", 3,
+B("సూర్యుడు ఎక్కడ ఉన్నా, అదే నీడ, అదే చోట. రోజంతా. ఇది ఎలా సాధ్యం?",
+  "Sooryudu ekkada unnaa, adhe needa, adhe chota. Rojanthaa. Idhi elaa saadhyam?", 3,
   scene=DOC("Temple of spirituality and architectural marvel (The Hans India, 19 Sept 2021)", H21, "ALL DAY",
             ["The Pillars of Ardhamandapa and open spaces near the central Shiva temple were designed in such a way "
              "as to cast a unified Shadow (Chaya) constantly on the lingam throughout the day, irrespective of "
@@ -589,7 +592,7 @@ B("భక్తులకి అది శివుడి మహిమ. ఆ న�
           "slow lateral slide", "only the flames move, the steps never move", "soft wind, distant bell"))],
   search=TANKP)
 B("కానీ చాలామంది తల పట్టుకున్నారు. మ్యాథ్స్, ఫిజిక్స్ లెక్కలు వేశారు.",
-  "Kaani chaalaamandhi thala pattukunnaaru. Maths, physics lekkalu vesaaru.", 3, [
+  "Kaani chaalaamandhi thala pattukunnaaru. Maaths, phijiks lekkalu vesaaru.", 3, [
     S("study", "a notebook full of sun-angle sketches and lines drawn between four squares", "the sums on paper",
       "a protractor, a pencil, an eraser", "top-down shot, 50 mm lens")], tag="theories", search=SHADOW)
 B("రెండు వేల పద్దెనిమిదిలో ఒక పత్రిక రాసింది: ఈ నీడ మూలం, ఇంకా తేలని చిక్కుముడి అని.",
@@ -634,12 +637,12 @@ B("ఎందుకు? వెలుతురు అడ్డు లేకుం�
   tag="lowwall", search=PILLAR2)
 
 # ================================================================ 4 THE ANSWER
-B("ఇక్కడే అసలు కథ మొదలైంది. జిల్లా ప్రభుత్వం సైట్ ఏం రాసిందో చూడండి.",
-  "Ikkade asalu katha modhalaindhi. Jillaa prabhuthvam site em raasindho choodandi.", 4, [
+B("నల్గొండ గుడిలో రోజంతా కదలని ఆ నీడ ఎవరిది? ఇక్కడే అసలు కథ మొదలైంది.",
+  "Nalgonda gudilo rojanthaa kadhalani aa needa evaridhi? Ikkade asalu katha modhalaindhi.", 4, [
     S("study", "a government web page printed on paper with one paragraph highlighted in yellow",
       "the paragraph found", "a highlighter, a cup of chai", "top-down shot, 50 mm lens")], search=SHADOW)
-B("ఆ నీడ ఏ ఒక్క స్తంభానిదీ కాదు. నాలుగు స్తంభాల నీడలు కలిసి, ఒకే నీడ అయ్యాయి.",
-  "Aa needa e okka sthambhaanidhee kaadhu. Naalugu sthambhaala needalu kalisi, oke needa ayyaayi.", 4,
+B("జిల్లా ప్రభుత్వం సైట్ ప్రకారం, ఆ నీడ ఏ ఒక్క స్తంభానిదీ కాదు. నాలుగు స్తంభాల నీడలు కలిసి, ఒకే నీడ అయ్యాయి.",
+  "Jillaa prabhuthvam site prakaaram, aa needa e okka sthambhaanidhee kaadhu. Naalugu sthambhaala needalu kalisi, oke needa ayyaayi.", 4,
   scene=DOC("Chaya Someshwaralayam, Nalgonda District, Govt. of Telangana", NLG, "FOUR PILLARS",
             ["The chaya that falls on the deity looks like a shadow of one of the pillars carved in front of the "
              "sacred chamber. But it is not actually the shadow of any pillar.",
@@ -662,8 +665,8 @@ B("కానీ అన్నీ ఒక చోట మాత్రం, ఒకద�
     S("model", "four thin shadows crossing and overlapping in one dark band on a small card wall",
       "the overlap turning dark", "the rest of the card pale", "close-up, 85 mm lens")], tag="howjoin",
   search=PILLAR)
-B("ఆ ఒక్క చోటే, లింగం వెనక గోడ. అందుకే అక్కడ నీడ చిక్కగా ఉంటుంది.",
-  "Aa okka chote, lingam venaka goda. Andhuke akkada needa chikkagaa untundhi.", 4, [
+B("ఆ ఒక్క చోటే, లింగం వెనక గోడ. అందుకే అక్కడ నీడ చిక్కగా ఉంటుంది. మరి సూర్యుడు కదిలితే?",
+  "Aa okka chote, lingam venaka goda. Andhuke akkada needa chikkagaa untundhi. Mari sooryudu kadhilithe?", 4, [
     P(SHADOW), P(SHADOW3, "zoom_out")], reveal=True, tag="howjoin", search=SHADOW)
 B("అంటే నాలుగు టార్చ్‌లైట్లు నాలుగు వైపుల నుంచి వేసినా, మధ్యలో ఒకే చీకటి మిగిలినట్టు.",
   "Ante naalugu torchlightlu naalugu vaipula nunchi vesinaa, madhyalo oke cheekati migilinattu.", 4, [
@@ -676,11 +679,11 @@ B("ఇంకా సింపుల్‌గా, నలుగురు ఫ్ర�
       "the shadows lined up", "a dark table, a pencil", "low side shot, 50 mm lens")], tag="howjoin", search=PILLAR)
 B("లైట్ కొంచెం జరిపితే, ఒక్కొక్కరి నీడ పక్కకి జరుగుతుంది. కానీ నలుగురి నీడలు కలిసే చోటు, చీకటిగానే ఉంటుంది.",
   "Light konchem jaripithe, okkokkari needa pakkaki jaruguthundhi. Kaani naluguri needalu kalise chotu, cheekatigaane "
-  "untundhi.", 4, [
-    S("model", "four overlapping figure shadows on a white card, the darkest part where all four meet",
-      "the darkest overlap", "soft edges, one deep centre", "close-up, 85 mm lens")], tag="howjoin", search=PILLAR)
-B("సూర్యుడు కదిలితే, ఒక్కో నీడ కొంచెం కదులుతుంది. కానీ కలిసే చోటు మాత్రం దాదాపు అదే.",
-  "Sooryudu kadhilithe, okko needa konchem kadhuluthundhi. Kaani kalise chotu maathram dhaadhaapu adhe.", 4, [
+  "untundhi.", 4,
+  scene=CHECK("లైట్ జరిపితే?", [("ఒక్కొక్కరి నీడ పక్కకి జరుగుతుంది", True, 0.8),
+                               ("నలుగురి నీడలు కలిసే చోటు: చీకటి", True, 2.6)]), tag="howjoin", search=PILLAR)
+B("సూర్యుడు కదిలితే, ఒక్కో నీడ కొంచెం కదులుతుంది. కానీ కలిసే చోటు మాత్రం దాదాపు అదే. ఎందుకు?",
+  "Sooryudu kadhilithe, okko needa konchem kadhuluthundhi. Kaani kalise chotu maathram dhaadhaapu adhe. Endhuku?", 4, [
     S("model", "the four thin shadows shifted a little, their dark overlap still in the same place",
       "the overlap holding", "lamp moved, a pencil mark on the card", "top-down shot, 35 mm lens", v=(
           "four small stone pillars stand in a row on a white sheet, a joined dark shadow on a card behind.",
@@ -752,7 +755,7 @@ B("పానగల్‌లో గుడులు ఈ రెండే కాద�
   "Paanagal lo gudulu ee rende kaadhu. Census handbook Chennakeshavaswaami gudi peru kuudaa raasindhi.", 5, [
     P(M_VISHNU), S("village", "small old stone temples scattered among fields and palms around a big tank",
                    "temples dotting the landscape", "evening haze, a cart track", "very wide shot, 24 mm lens")],
-  tag="moretemples", search=M_VISHNU)
+  tag="moretemples", search=M_YALI)
 B("ఢాకీ పుస్తకంలో అక్కడి వేంకటేశ్వర గుడి కూడా ఉంది. అదీ అదే చోడుల స్టైల్.",
   "Dhaky pusthakamlo akkadi Venkateshwara gudi kuudaa undhi. Adhee adhe Chodula style.", 5, [
     S("study", "an architecture book open at a photo plate of a small plain old temple", "the plate found",
@@ -769,7 +772,7 @@ B("ఢాకీ లెక్కలో అది ఇంకా పాతది. �
   search=OLDBOOK)
 B("ఆ గుడి ఆవరణలో ఒక చిన్న మ్యూజియం. పాత విగ్రహాలు, వీరగల్లులు అక్కడ ఉన్నాయి.",
   "Aa gudi aavaranalo oka chinna museum. Paatha vigrahaalu, veeragallulu akkada unnaayi.", 5, [
-    P(M_VISHNU), P(M_YALI, "zoom_out")], tag="museum", search=M_VISHNU)
+    P(M_VISHNU), P(M_YALI, "zoom_out")], tag="museum", search=M_YALI)
 B("వీరగల్లు అంటే, ఊరి కోసం పోరాడి చనిపోయిన వీరుడి గుర్తుగా నిలబెట్టే రాయి.",
   "Veeragallu ante, oori kosam poraadi chanipoyina veerudi gurthugaa nilabette raayi.", 5, [
     P(M_HERO), P("File:Hero stone, Viragal Panagal, Telangana India 2.jpg", "zoom_out")], search=M_HERO)
@@ -787,8 +790,8 @@ B("కానీ ఆ ఊరు ఇప్పుడు లేదు. నాగా�
           "the camera drifts slowly forward over the water; the light stays steady.",
           "slow forward drift", "gentle ripples and birds, the shore never moves", "water lapping, birds")),
     F("dam reservoir india", FIELD)], reveal=True, tag="yelleswaram", search=FIELD)
-B("ఆ మునిగిన ఊరి దేవుళ్ళు, ఇప్పుడు పానగల్‌లో ఆశ్రయం పొందారు.",
-  "Aa munigina oori dhevullu, ippudu Paanagal lo aashrayam pondhaaru.", 5, [P(M_HERO), P(M_SURYA)],
+B("ఆ మునిగిన ఊరి దేవుళ్ళు, ఇప్పుడు పానగల్‌లో ఉన్నారు. పక్కనే ఉన్న గుడిలో, నీడ ఎందుకు కదలదు?",
+  "Aa munigina oori dhevullu, ippudu Paanagal lo unnaaru. Pakkane unna gudilo, needa endhuku kadhaladhu?", 5, [P(M_HERO), P(M_SURYA)],
   tag="yelleswaram", search=M_HERO)
 B("ఛాయా సోమేశ్వరాలయం పక్కనే, ఉదయసముద్రం అనే పెద్ద చెరువు ఉంది.",
   "Chhaayaa Someshwaraalayam pakkane, Udhayasamudhram ane peddha cheruvu undhi.", 5, [
@@ -831,8 +834,8 @@ B("ఇప్పుడు మొదటి ప్రశ్నకి వద్ద�
 B("ఏ దేవుడిదో, ఏ దెయ్యానిదో కాదు. నాలుగు స్తంభాలదీ కలిపి.",
   "E dhevudidho, e dheyyaanidho kaadhu. Naalugu sthambhaaladhee kalipi.", 5, [
     P(PILLAR), P(PILLAR3, "zoom_out")], tag="fourpillars", search=PILLAR)
-B("కానీ అది అంత అందంగా, అంత ఖచ్చితంగా పడటమే అసలు అద్భుతం.",
-  "Kaani adhi antha andhangaa, antha khacchithangaa padatame asalu adbhutham.", 5, [
+B("కానీ అది అంత అందంగా, అంత ఎగ్జాక్ట్‌గా పడటమే అసలు అద్భుతం.",
+  "Kaani adhi antha andhangaa, antha exact gaa padatame asalu adbhutham.", 5, [
     P(SHADOW2), P(CEIL, "zoom_out")], search=SHADOW2)
 B("ఆ శిల్పులు కావాలనే ప్లాన్ చేశారా? లేక, అదృష్టం కొద్దీ అలా కుదిరిందా?",
   "Aa shilpulu kaavaalane plan chesaaraa? Leka, adhrushtam koddhee alaa kudhirindhaa?", 5, [
@@ -863,6 +866,25 @@ for _b in beats:
     for _s in _b.get("shots") or []:
         if _s.get("clip_from") == "photo":
             _s["search"], _s["pick"] = THREE, 1
+
+
+# chapter 1 is too long (critic T10): the sanctum and the shadow become a chapter of their own
+_cut = next(i for i, b in enumerate(beats) if b["narration"].startswith("ఇప్పుడు అసలు చోటు"))
+for _b in beats[_cut:]:
+    _b["chapter"] += 1
+
+# A photo used again shows another close-up of itself ("File:X.jpg#NN" = a wide cut starting NN% down), so no
+# frame repeats (writer warning); the first use shows it whole.
+_seen = {}
+_CUTS = (35, 15, 55, 25, 45, 5, 65)
+for _b in beats:
+    for _s in _b.get("shots") or []:
+        _f = _s.get("search", "")
+        if _f.startswith("File:") and "still" not in _s:
+            _k = _seen.get(_f, 0)
+            _seen[_f] = _k + 1
+            if _k:
+                _s["search"] = f"{_f}#{_CUTS[(_k - 1) % len(_CUTS)]}"
 
 
 # ================================================================ PROOF TABLE
@@ -927,7 +949,7 @@ claims = [
        "The whole complex is surrounded by a prakara-wall of large blocks, now partly ruined."),
     CL("Panagal has more old temples: the 1981 Census Handbook names Chennakesavaswamy besides the two Someswara "
        "shrines, and Dhaky describes a Venkatesvara temple there in the Telugu Codas' style.", ["moretemples"], "fact",
-       [CEN81, DHAKY],
+       [CEN81, DHAKY, NLG],
        "Chhaya Someswaraswamy and Chennakesavaswamy are the most important"),
     CL("The other two shrines are named differently: Brahma and Vishnu (district page) or Vishnu and Surya (The Hans "
        "India, 2021).", ["deities"], "disputed", [NLG, H21],
@@ -1035,7 +1057,7 @@ board = {
              "Chaya Someshwaralayam", "Nalgonda temples", "shadow temple Telangana", "Pachala Someswara temple",
              "Panagal museum", "Telangana temples history", "Kunduru Chodas", "Kakatiya temples",
              "temple mystery Telugu", "Telugu documentary", "Telugu facts", "Indian temple architecture"],
-    "chapters": ["కదలని నీడ", "గుడి లోపల", "ఎవరు కట్టారు? ఎప్పుడు?", "నీడ పరీక్ష", "అసలు నిజం", "చుట్టూ, ఈరోజు"],
+    "chapters": ["కదలని నీడ", "గుడి లోపల", "లింగం వెనక నీడ", "ఎవరు కట్టారు? ఎప్పుడు?", "నీడ పరీక్ష", "అసలు నిజం", "చుట్టూ, ఈరోజు"],
     "sources": [
         {"title": "Nalgonda District, Govt. of Telangana: Chaya Someshwaralayam", "url": NLG},
         {"title": "M. A. Dhaky, Encyclopaedia of Indian Temple Architecture, South India, Upper Dravidadesa, Later "
@@ -1063,10 +1085,10 @@ board["shorts"] = [
     {"from": at("ఒక్కసారి ఊహించండి"), "to": at("సూర్యుడు ఎక్కడ ఉన్నా"),
      "title": "సూర్యుడు కదిలినా నీడ కదలదు! | Chaya Someswara Shadow Telugu",
      "comment": "కర్ర నీడ కదులుతుంది, ఈ గుడి నీడ ఎందుకు కదలదు అనిపిస్తోంది?"},
-    {"from": at("ఆ నీడ ఏ ఒక్క"), "to": at("సూర్యుడు కదిలితే"),
+    {"from": at("నల్గొండ గుడిలో రోజంతా"), "to": at("ఆ ఒక్క చోటే"),
      "title": "నాలుగు స్తంభాలు, ఒకే నీడ! | Panagal Temple Shadow Secret Telugu",
      "comment": "నాలుగు స్తంభాల నీడ ఒకే చోట, ఇది ప్లానా అదృష్టమా?"},
-    {"from": at("గుడుల మీద పెద్ద"), "to": at("కానీ కొందరు"),
+    {"from": at("ఒక గుడి వయసుని"), "to": at("ఆయన లెక్క ప్రకారం"),
      "title": "ఒక పైకప్పు గుడి వయసు చెప్పింది! | Chaya Someswara History Telugu",
      "comment": "ఒక పైకప్పు వయసు చెప్పగలదా? మీకేమనిపిస్తోంది?"},
     {"from": at("అక్కడ కొన్ని శివలింగాలు"), "to": at("ఆ మునిగిన ఊరి"),
