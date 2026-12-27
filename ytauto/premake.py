@@ -49,6 +49,24 @@ def tidy(days: int = 10) -> None:
             f.unlink()
 
 
+def sheets(stem: str, made: list[tuple[int, str]], out: Path) -> int:
+    """Small overview pictures (30 stills each, with the number of the beat), so wrong ones are seen BEFORE the render."""
+    from PIL import Image, ImageDraw
+    out.mkdir(parents=True, exist_ok=True)
+    made = sorted(made)
+    for n in range(0, len(made), 30):
+        page = Image.new("RGB", (5 * 384, 6 * 236), "white")
+        d = ImageDraw.Draw(page)
+        for j, (seed, f) in enumerate(made[n:n + 30]):
+            x, y = j % 5 * 384, j // 5 * 236
+            im = Image.open(f).convert("RGB")
+            im.thumbnail((380, 214))
+            page.paste(im, (x, y + 18))
+            d.text((x + 4, y + 3), f"beat {(seed - 1000) // 10}  picture {(seed - 1000) % 10 + 1}", fill="black")
+        page.save(out / f"{stem}_{n // 30 + 1}.jpg", quality=82)
+    return len(made)
+
+
 def make(path: Path, t0: float) -> bool:
     """True = every picture of this board is there, so the next board may use what is left."""
     from . import scenes, thumb_v3, writer
@@ -56,12 +74,15 @@ def make(path: Path, t0: float) -> bool:
     chars, todo, misses, there = board.get("characters") or {}, stills(board), 0, 0
     before = dict(scenes.stats)
     errors: list[str] = []
+    made: list[tuple[int, str]] = []
     for n, (prompt, seed) in enumerate(todo):
         if time.time() - t0 > LIMIT_S:
             print("[premake] time is up, the next run goes on", flush=True)
             break
         ok = scenes.shot(prompt, chars, seed=seed, errors=errors)
         misses, there = (0, there + 1) if ok else (misses + 1, there)
+        if ok:
+            made.append((seed, ok["file"]))
         if misses >= 5:          # the free quota is out: asking 80 more times changes nothing
             print("[premake] five refusals in a row: the free pictures are used up for now", flush=True)
             break
@@ -71,6 +92,10 @@ def make(path: Path, t0: float) -> bool:
         scenes.shot(design["subject"], {}, seed=1800, errors=errors, style=thumb_v3.STYLES[design.get("subject_style", "photo")])
     st = {k: scenes.stats[k] - before[k] for k in ("generated", "cached")}
     print(f"[premake] {path.name}: {st['generated']} new, {st['cached']} were there already, {there} of {len(todo)} stills ready; so far {scenes.stats['providers']}", flush=True)
+    try:
+        sheets(path.stem, made, settings.ROOT / "output" / "premake")
+    except Exception as exc:  # noqa: BLE001 - only an overview: the pictures themselves are safe
+        print(f"[premake] no overview sheet: {exc}", flush=True)
     for e in dict.fromkeys(errors):
         print(f"[premake] refused: {e[:200]}", flush=True)
     return there == len(todo)
