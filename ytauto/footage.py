@@ -89,14 +89,15 @@ def _generic_queries() -> set[str]:
 def commons(query: str) -> list[dict]:
     """Wikimedia Commons videos whose TITLE shares a word with the query (its full-text search is noisy:
     'Hampi' returned clinical-trial explainers)."""
-    for k in range(4):   # 'cirrussearch-too-busy-error' hits GitHub's shared runners now and then (2026-12-19)
+    for k in range(3):   # 'cirrussearch-too-busy-error' hits GitHub's shared runners now and then (2026-12-19)
         js = _get("https://commons.wikimedia.org/w/api.php", params={
             "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
             "gsrsearch": f"{query} filetype:video", "gsrlimit": 20, "prop": "videoinfo",
             "viprop": "url|size|mediatype|extmetadata"}).json()
         if "too-busy" not in str((js.get("error") or {}).get("code", "")):
             break
-        time.sleep(5 * 2 ** k)
+        if k < 2:            # it also waited after the last try: 75 s for each busy search ate the whole time (2026-12-27)
+            time.sleep(5 * 2 ** k)
     if "error" in js or "query" not in js:
         print(f"[footage] commons {query!r}: {str(js.get('error') or 'no results')[:120]}", flush=True)
     out = []
@@ -159,6 +160,17 @@ def candidates(query: str) -> list[dict]:
         except Exception as exc:  # noqa: BLE001 - one source down must not hide the others
             print(f"[footage] {fn.__name__}: {type(exc).__name__} {str(exc)[:80]}", flush=True)
     return out
+
+
+def exists(query: str) -> bool:
+    """Is there any clip? The quick library is asked first, so a busy Commons does not use up the time."""
+    for fn in (pixabay, commons):
+        try:
+            if fn(query):
+                return True
+        except Exception as exc:  # noqa: BLE001
+            print(f"[footage] {fn.__name__}: {type(exc).__name__} {str(exc)[:80]}", flush=True)
+    return False
 
 
 # owner 2026-12-19: "if exact real video is not available take some random related video of it". A word in the query

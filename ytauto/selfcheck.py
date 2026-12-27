@@ -330,6 +330,11 @@ def main() -> int:
         _sc.shot = _real
     if len(_asked) != 12 or set(_asked) != set(_pm.stills(_bd)):
         bad.append(f"premake makes other pictures than the render asks for: {set(_asked) ^ set(_pm.stills(_bd))}")
+    from . import enhance as _eh   # 2026-12-27: whole file names were searched as video, Barbarika got 1 real clip instead of 10
+    if _eh.file_queries("File:7th century Sangameshwara Temple, Alampur, Telangana India - 52.jpg#8", {"Alampur": 5, "Temple": 9}) != ["Sangameshwara Temple", "Alampur"]:
+        bad.append("enhance.file_queries does not find the place in a photo's file name")
+    if _eh.file_queries("File:Gandikota Fort Cuddapah Andhra Pradesh PIC 0044.JPG", {"Gandikota": 20, "Pradesh": 20}) != ["Gandikota"]:
+        bad.append("enhance.file_queries searches a whole file name as video")
     from . import topic_model as _tm
     import numpy as _np
     _r = _np.random.default_rng(0)

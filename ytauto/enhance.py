@@ -314,6 +314,26 @@ FOOTAGE_GAP = 4                                        # beats between auto foot
 PLACE_KINDS = {"india temple", "rajasthan fort", "stone carving india"}
 
 
+def file_queries(search: str, names: dict[str, int]) -> list[str]:
+    """What to look for as VIDEO when the photo is named by its file. "Fight with Ghatotkacha, Scene From the Story of ..., LACMA M.82"
+    found nothing, so Barbarika got 1 real clip instead of 10 (2026-12-27). Kept: the first short name in it, and the name that
+    stands in most photos of this video (Gandikota, Srisailam)."""
+    t = re.sub(r"(?i)^file:|(?:\.\w{3,4})?(?:#\d+)?$", "", search.strip())
+    first = re.split(r",| - |\(|\b(?:from|at|behind|in|with|and|of the|PIC|IMG|DSC\w*)\b", t)[0]
+    words = [w for w in first.replace("_", " ").split() if not re.search(r"\d", w)]
+    while words and (words[0][:1].islower() or words[0] in ("A", "An", "The")):
+        words.pop(0)
+    out = [" ".join(words)] if 2 <= len(words) <= 4 and any(w[:1].isupper() for w in words[1:]) else []
+    main = [w for w in re.findall(r"[A-Z][a-z]{4,}", t) if names.get(w, 0) >= 3 and w not in NOT_A_PLACE]
+    return list(dict.fromkeys(out + sorted(main, key=lambda w: -names[w])[:1]))
+
+
+# words of file names that name no place: alone they would bring any clip (a god's name brings dance shows)
+NOT_A_PLACE = {"Temple", "Temples", "India", "Indian", "Pradesh", "Andhra", "Telangana", "River", "Reservoir", "Museum", "Hindu", "Folio", "Scene", "Story", "Statue",
+               "Sculpture", "Mahabharata", "Krishna", "Shiva", "Vishnu", "Century", "View", "Painting", "Illustrated", "Razmnama", "Persian", "Translation", "Karnataka",
+               "Bhima", "Arjuna", "Karna", "Shyam", "Drona", "Duryodhana", "Kurukshetra", "Rama", "Ravana", "Hanuman", "Ganesha", "Nandi", "Durga"}
+
+
 def footage_shots(board: dict[str, Any], log=None, dry: bool = False, probe=None) -> int:
     """Every video gets at least FOOTAGE_MIN real video shots: real-photo shots (the script's own or real_photos')
     become `footage` shots, query = the photo's own search (the place) with the line as the related-kind hint, so a
@@ -334,7 +354,7 @@ def footage_shots(board: dict[str, Any], log=None, dry: bool = False, probe=None
             if time.time() > t_end:
                 return False
             try:
-                known[q] = bool(probe(q) if probe else footage.candidates(q))
+                known[q] = bool(probe(q) if probe else footage.exists(q))
             except Exception:  # noqa: BLE001 - a search outage = no footage for this query
                 known[q] = False
         return known[q]
@@ -342,6 +362,17 @@ def footage_shots(board: dict[str, Any], log=None, dry: bool = False, probe=None
     def hint(b: dict) -> str:   # never "setting"/"weather": "a few white clouds" gave monsoon clips, then a frog (Kailasa)
         st = (b.get("shots") or [{}])[0].get("still") or {}
         return " ".join(str(st.get(k, "")) for k in ("subject", "moment"))
+
+    names: dict[str, int] = {}
+    for f in {sh["search"] for b in beats for sh in (b.get("shots") or []) if str(sh.get("search") or "").lower().startswith("file:")}:
+        for w in set(re.findall(r"[A-Z][a-z]{4,}", f)):
+            names[w] = names.get(w, 0) + 1
+
+    def queries(sh: dict, b: dict) -> list[str]:
+        if not sh["search"].lower().startswith("file:"):
+            return footage.related_queries(sh["search"], hint(b))
+        own = file_queries(sh["search"], names)
+        return own + [q for q in footage.related_queries(" ".join(own), hint(b) + " " + sh["search"]) if q in {r for _, r in footage.RELATED}]
 
     cands = []
     for i, b in enumerate(beats):
@@ -363,7 +394,7 @@ def footage_shots(board: dict[str, Any], log=None, dry: bool = False, probe=None
         if any(abs(i - t) < FOOTAGE_GAP for t in taken):
             continue
         sh = beats[i]["shots"][k]
-        qs = [q for q in footage.related_queries(re.sub(r"(?i)^file:|\.\w{3,4}$", "", sh["search"]), hint(beats[i])) if q not in PLACE_KINDS]
+        qs = [q for q in queries(sh, beats[i]) if q not in PLACE_KINDS]
         # one theme at most twice: 5 of Kailasa's 10 were "night sky stars" (2026-12-24)
         q = next((q for q in qs[:4] if (q == sh["search"] or sum(q == a for _, a in added) < 2) and ok(q)), None)
         if not q:
