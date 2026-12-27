@@ -3,6 +3,10 @@
   "boards/2026-12-19.json": {
    "n": 1,
    "at": 1797794860.8434255
+  },
+  "boards/2026-12-25.json": {
+   "n": 1,
+   "at": 1798341772.7868147
   }
  },
  "reported": [
@@ -24,7 +28,7 @@
   "pictures:2026-12-23:1798243800"
  ],
  "last_actions": [
-  "2026-12-25 00:43 IST publish: render 48 is not decided yet -> checked again"
+  "2026-12-27 08:52 IST render boards/2026-12-25.json (retry 1/2: no video, not held, no render running)"
  ],
  "publish": {
   "51633285701": 1
