@@ -1,11 +1,11 @@
 {
- "at": "2026-12-27T20:52+05:30",
+ "at": "2026-12-27T21:06+05:30",
  "subscribers": 27,
  "winners": [
   {
    "id": "Q3iuPE-b1OU",
    "title": "ఇస్రో 700 సార్లు ట్రై చేసింది! | ISRO's Titanium Ball, Matsya 6000 Telugu #Shorts",
-   "views": 2149,
+   "views": 2161,
    "age_h": 24
   },
   {
@@ -25,6 +25,12 @@
    "title": "చనిపోయిన విక్రమ్ జవాబిచ్చింది! | NASA Pings Vikram, Chandrayaan 3 Telugu #Shorts",
    "views": 1510,
    "age_h": 98
+  },
+  {
+   "id": "mHRp9g4vtYE",
+   "title": "నందాదేవి కోపం కథ | The legend of Roopkund Telugu #Shorts",
+   "views": 1417,
+   "age_h": 123
   }
  ],
  "linked": [
@@ -47,9 +53,11 @@
   "Q3iuPE-b1OU",
   "bNYvYmeVfTk",
   "h6_v3hdSUN4",
-  "TXIJDFS70ZA"
+  "TXIJDFS70ZA",
+  "i7AoDasOrK0"
  ],
  "public_shorts": [
+  "i7AoDasOrK0",
   "TXIJDFS70ZA",
   "h6_v3hdSUN4",
   "bNYvYmeVfTk",
@@ -75,7 +83,7 @@
   {
    "id": "Q3iuPE-b1OU",
    "title": "ఇస్రో 700 సార్లు ట్రై చేసింది! | ISRO's Titanium Ball, Matsya 6000 Telugu #Shorts",
-   "views": 2149,
+   "views": 2161,
    "age_h": 24
   },
   {
@@ -123,7 +131,7 @@
   {
    "id": "mxeiwPF98oo",
    "title": "చంద్రుడి మీద నిప్పుల సముద్రం! | Moon's Magma Ocean, Chandrayaan 3 Telugu #Shorts",
-   "views": 1260,
+   "views": 1261,
    "age_h": 98
   },
   {
@@ -141,20 +149,20 @@
   {
    "id": "G53EDHaQeeU",
    "title": "ఈ గుడిని చూసి శిల్పే ఆశ్చర్యపోయాడు! | Kailasa's copper plate Telugu #Shorts",
-   "views": 956,
+   "views": 990,
    "age_h": 48
   },
   {
    "id": "78l_t73eAtU",
    "title": "రక్తం నుంచి పుట్టే రాక్షసుడు! | The demon born from blood, Kailasa temple Telugu #Shorts",
-   "views": 786,
-   "age_h": 49
+   "views": 791,
+   "age_h": 50
   },
   {
    "id": "HwL4XA89QfY",
    "title": "టైటాన్ ఎందుకు పగిలింది? | Why Titan Imploded, Matsya 6000 Telugu #Shorts",
-   "views": 589,
-   "age_h": 25
+   "views": 593,
+   "age_h": 26
   },
   {
    "id": "pasKRZGD__M",
@@ -163,9 +171,15 @@
    "age_h": 75
   },
   {
+   "id": "h6_v3hdSUN4",
+   "title": "సూర్యుడు లేని చోట ప్రాణం! | Black Smokers, Matsya 6000 Telugu #Shorts",
+   "views": 103,
+   "age_h": 5
+  },
+  {
    "id": "bNYvYmeVfTk",
    "title": "షార్క్ పన్ను నుంచి నిధి?! | Metal Nodules, Matsya 6000 Telugu #Shorts",
-   "views": 59,
+   "views": 79,
    "age_h": 8
   },
   {
@@ -181,16 +195,16 @@
    "age_h": 32
   },
   {
-   "id": "h6_v3hdSUN4",
-   "title": "సూర్యుడు లేని చోట ప్రాణం! | Black Smokers, Matsya 6000 Telugu #Shorts",
-   "views": 17,
-   "age_h": 5
-  },
-  {
    "id": "TXIJDFS70ZA",
    "title": "భూమి ఆఖరి ఫోటో... ఒక్క చుక్క! | Pale Blue Dot, Voyager 1 Telugu #Shorts",
-   "views": 4,
-   "age_h": 1
+   "views": 11,
+   "age_h": 2
+  },
+  {
+   "id": "i7AoDasOrK0",
+   "title": "మూగబోయిన వాయేజర్‌ని బతికించిన పాత నోట్! | Voyager 1 Telugu #Shorts",
+   "views": 0,
+   "age_h": 0
   }
  ],
  "videos": [
@@ -221,13 +235,13 @@
   {
    "id": "Y8UdvV3SxxM",
    "title": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samudrayaan Telugu",
-   "views": 69,
+   "views": 70,
    "age_h": 27
   },
   {
    "id": "8wQ7yBiYr8c",
    "title": "ఏలియన్స్ కోసం తెలుగులో మెసేజ్ పంపిన నాసా! | Voyager 1 Golden Record Telugu",
-   "views": 62,
+   "views": 60,
    "age_h": 3
   }
  ],
