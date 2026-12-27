@@ -770,7 +770,7 @@
       "camera": "wide shot, 28 mm lens, eye level",
       "grade": "realistic 1970s documentary look, faded Kodachrome colours, fine film grain",
       "details": "a big ring of vault keys, a fountain pen, a ledger",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "air conditioner, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
      },
      "motion": "zoom_in",
      "label": "CHIEF CASHIER",
@@ -823,16 +823,16 @@
    "shots": [
     {
      "still": {
-      "subject": "neat bundles of old Indian hundred-rupee notes stacked on steel vault racks",
+      "subject": "square money parcels wrapped in plain brown paper, tied with string and closed with red wax seals, stacked on steel vault racks",
       "moment": "the money that the voice asks for",
       "people": "no people visible",
-      "setting": "a 1971 Indian bank strong room: a heavy steel vault door, steel racks, bundles of old Indian hundred-rupee notes tied with string, a large dark steel trunk on the floor",
+      "setting": "a 1971 Indian bank strong room: a heavy steel vault door, steel racks filled with parcels wrapped in plain brown paper and tied with string, a large dark steel trunk on the floor",
       "weather": "still air indoors",
       "light": "one warm desk lamp, deep shadows",
       "camera": "medium close-up, 50 mm lens, slow push",
       "grade": "realistic 1970s documentary look, faded Kodachrome colours, fine film grain",
       "details": "string-tied bundles, a steel tag, a cash register book",
-      "avoid": "Gandhi portrait, modern banknotes, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "dollars, green banknotes, portraits on paper, Gandhi portrait, modern banknotes, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
      },
      "motion": "zoom_in",
      "label": "RS 60 LAKH",
@@ -1128,7 +1128,7 @@
    "shots": [
     {
      "still": {
-      "subject": "a steel trunk resting in the open boot of a white 1960s Ambassador car in a bank's back yard",
+      "subject": "the back of a round old white 1960s Hindustan Ambassador sedan, its small boot lid raised, a dark steel trunk lying flat inside the boot",
       "moment": "the box goes into the car",
       "people": "no people visible",
       "setting": "a wide 1971 New Delhi avenue: white colonial colonnades of Connaught Place style, neem trees, a few black-and-yellow Ambassador taxis, cycle rickshaws",
@@ -1137,7 +1137,7 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "realistic 1970s documentary look, faded Kodachrome colours, fine film grain",
       "details": "a brick wall, a neem tree, a watchman's stool",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "station wagon, hatchback, van, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
      },
      "motion": "zoom_in"
     }
@@ -1716,7 +1716,7 @@
    "shots": [
     {
      "still": {
-      "subject": "a Delhi police jeep of 1971 parked at night outside an old city gate, its headlights on",
+      "subject": "a small old open-top khaki 1960s military jeep with round headlights and a flat folded windscreen, parked at night outside an old city gate, its headlights on",
       "moment": "the police at work through the night",
       "people": "no people visible",
       "setting": "a road beside the old walls of Delhi in 1971",
@@ -1725,7 +1725,7 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain",
       "details": "a police cap on the seat, a torch, a radio set",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "SUV, closed car roof, modern jeep, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
      },
      "motion": "zoom_in",
      "label": "WONDERFUL JOB"
@@ -3150,13 +3150,13 @@
       "subject": "a thick strong-room register open on a steel desk, columns of handwritten entries blurred, a lamp",
       "moment": "the register nobody showed",
       "people": "no people visible",
-      "setting": "a 1971 Indian bank strong room: a heavy steel vault door, steel racks, bundles of old Indian hundred-rupee notes tied with string, a large dark steel trunk on the floor",
+      "setting": "a 1971 Indian bank strong room: a heavy steel vault door, steel racks filled with parcels wrapped in plain brown paper and tied with string, a large dark steel trunk on the floor",
       "weather": "still air indoors",
       "light": "one warm desk lamp, deep shadows",
       "camera": "top-down shot, 50 mm lens",
       "grade": "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain",
       "details": "a steel ruler, a rubber stamp, an inkpot",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "dollars, green banknotes, portraits on paper, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
      },
      "motion": "zoom_in",
      "label": "VAULT REGISTER"
@@ -3232,13 +3232,13 @@
       "subject": "a large dark steel trunk on an old platform weighing scale, the needle pointing high",
       "moment": "the weight of sixty lakh in notes",
       "people": "no people visible",
-      "setting": "a 1971 Indian bank strong room: a heavy steel vault door, steel racks, bundles of old Indian hundred-rupee notes tied with string, a large dark steel trunk on the floor",
+      "setting": "a 1971 Indian bank strong room: a heavy steel vault door, steel racks filled with parcels wrapped in plain brown paper and tied with string, a large dark steel trunk on the floor",
       "weather": "still air indoors",
       "light": "one warm desk lamp, deep shadows",
       "camera": "medium shot, 35 mm lens",
       "grade": "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain",
       "details": "a brass weight, a steel latch, a dusty floor",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "dollars, green banknotes, portraits on paper, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
      },
      "motion": "zoom_in",
      "label": "62 KG"
@@ -3539,7 +3539,7 @@
    "shots": [
     {
      "still": {
-      "subject": "a telephone receiver held to an ear in a high-ceilinged government office, seen from behind, files piled up",
+      "subject": "an Indian officer of 1971 holding a black telephone receiver to his ear, seen from behind, only paper files and a black rotary telephone on his desk",
       "moment": "a call to hurry the case",
       "people": "an Indian officer of 1971 in a white shirt seen from behind, no face",
       "setting": "a 1971 New Delhi government office with tall windows",
@@ -3548,7 +3548,7 @@
       "camera": "medium shot from behind, 35 mm lens",
       "grade": "realistic 1970s documentary look, faded Kodachrome colours, fine film grain",
       "details": "tall windows, a brass lamp, red tape bundles",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "laptop, screens, monitors, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
      },
      "motion": "zoom_in",
      "label": "FINISH IT FAST",
@@ -3639,13 +3639,13 @@
       "subject": "a row of old steel cash trunks along a vault wall, some with their lids open and empty",
       "moment": "it had happened before",
       "people": "no people visible",
-      "setting": "a 1971 Indian bank strong room: a heavy steel vault door, steel racks, bundles of old Indian hundred-rupee notes tied with string, a large dark steel trunk on the floor",
+      "setting": "a 1971 Indian bank strong room: a heavy steel vault door, steel racks filled with parcels wrapped in plain brown paper and tied with string, a large dark steel trunk on the floor",
       "weather": "still air indoors",
       "light": "one warm desk lamp, deep shadows",
       "camera": "wide shot, 28 mm lens",
       "grade": "noir crime look, teal shadows and warm amber highlights, crushed blacks, fine film grain",
       "details": "steel racks, dust, a single hanging bulb",
-      "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
+      "avoid": "dollars, green banknotes, portraits on paper, a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
      },
      "motion": "zoom_in"
     }
