@@ -36,13 +36,6 @@
    "pct": 0,
    "ready": false
   },
-  "boards/queue/one-call-60-lakh.json": {
-   "board_id": "one-call-60-lakh",
-   "done": 9,
-   "total": 9,
-   "pct": 100,
-   "ready": true
-  },
   "boards/queue/padmanabhaswamy.json": {
    "board_id": "padmanabhaswamy",
    "done": 0,
@@ -73,6 +66,13 @@
   },
   "boards/2026-12-27.json": {
    "board_id": "gandikota",
+   "done": 9,
+   "total": 9,
+   "pct": 100,
+   "ready": true
+  },
+  "boards/2026-12-28.json": {
+   "board_id": "one-call-60-lakh",
    "done": 9,
    "total": 9,
    "pct": 100,
