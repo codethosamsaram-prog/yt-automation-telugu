@@ -40,3 +40,4 @@
 {"at": "20261227-1707", "branch": "improve/20261227-publish-playlist", "result": "merged", "change": "A video whose playlist was missed at upload gets it when it is scheduled", "selfcheck_tail": ""}
 {"at": "20261227-1722", "branch": "improve/20261227-publish-allowance", "result": "merged", "change": "A big study can no longer use up the YouTube allowance that publishing needs", "selfcheck_tail": ""}
 {"at": "20261227-1725", "branch": "improve/20261227-publish-timezone", "result": "merged", "change": "The guard for the YouTube allowance no longer crashes (a missing import)", "selfcheck_tail": ""}
+{"at": "20261227-1753", "branch": "improve/20261227-2320-publish-grow-shortphotos", "result": "merged", "change": "Shorts now show both photos of a side-by-side scene whole, one above the other, instead of thin strips", "selfcheck_tail": ""}
