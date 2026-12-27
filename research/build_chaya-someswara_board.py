@@ -733,9 +733,14 @@ B("ఇక ఆ రెండు ముక్కల నీడ సంగతి? అ�
       "the gap in the shadow", "a lamp, the carved doorframe", "from behind, 35 mm lens", P=VISITOR)],
   tag="split", search=DOOR)
 B("నిజానికి ఆ పేపర్ కూడా, దాన్ని ఒక చెప్పుకునే వింతగానే రాసింది.",
-  "Nijaaniki aa paper kuudaa, dhaanni oka cheppukune vinthagaane raasindhi.", 4, [
-    S("study", "a printed journal page with one sentence underlined, a lamp beside it", "the line underlined",
-      "pencil marks, a coffee ring", "macro shot, 85 mm lens")], tag="split", search=DOOR)
+  "Nijaaniki aa paper kuudaa, dhaanni oka cheppukune vinthagaane raasindhi.", 4,
+  scene=DOC("Chaya Someshwara Temple: The Magnificent Architectural Engineering and Art Grandeur (IJIEMR, 2021)",
+            IJ, "TWO SHADOWS",
+            ["Another architectural wonder apart from the shadow that falls on the deity, if one stands in front of "
+             "the Shiva Linga in the inner sanctum, they will find their own shadow divided into two parts behind "
+             "the wall of the deity."],
+            "they will find their own shadow divided into two parts behind the wall of the deity"),
+  tag="split", search=DOOR)
 B("మీరు పానగల్ వెళ్తే, ఆ రెండు నీడలు చెక్ చేసి కామెంట్‌లో చెప్పండి.",
   "Meeru Paanagal velthe, aa rendu needalu check chesi commentlo cheppandi.", 4, [
     F("india temple", FIELD), P(DOOR2)], search=DOOR2)
@@ -751,6 +756,11 @@ B("దాని పేరు పచ్చల సోమేశ్వరాలయ�
     S("outside", "an 11th-century temple with four shrines around one long pillared hall, carved outer walls",
       "the long hall seen from the side", "carved bands, a broken roof edge", "wide shot, 24 mm lens",
       label="4 SHRINES", label_te="నాలుగు గర్భగుడులు")], tag="pachala", search=FIELD)
+B("ఢాకీ లెక్కలో అది ఇంకా పాతది. దాదాపు పదకొండో శతాబ్దం మొదటి సగం.",
+  "Dhaky lekkalo adhi inkaa paathadhi. Dhaadhaapu padhakondo shathaabdham modhati sagam.", 5, [
+    S("study", "the same thick architecture book open at a four-shrine temple plan", "the older plan",
+      "a pencil mark, a bookmark", "top-down shot, 50 mm lens", label="c. 1025-1050")], tag="pachala",
+  search=OLDBOOK)
 B("పానగల్‌లో గుడులు ఈ రెండే కాదు. సెన్సస్ హ్యాండ్‌బుక్ చెన్నకేశవస్వామి గుడి పేరు కూడా రాసింది.",
   "Paanagal lo gudulu ee rende kaadhu. Census handbook Chennakeshavaswaami gudi peru kuudaa raasindhi.", 5, [
     P(M_VISHNU), S("village", "small old stone temples scattered among fields and palms around a big tank",
@@ -765,14 +775,13 @@ B("అంటే ఒకప్పుడు పానగల్, గుడులత�
     S("village", "an 11th-century temple town at dusk with many stone towers and a big tank", "the old capital",
       "lamps on the towers, carts", "very wide shot, 24 mm lens"), P(GATE)], tag=["moretemples", "codas"],
   search=GATE)
-B("ఢాకీ లెక్కలో అది ఇంకా పాతది. దాదాపు పదకొండో శతాబ్దం మొదటి సగం.",
-  "Dhaky lekkalo adhi inkaa paathadhi. Dhaadhaapu padhakondo shathaabdham modhati sagam.", 5, [
-    S("study", "the same thick architecture book open at a four-shrine temple plan", "the older plan",
-      "a pencil mark, a bookmark", "top-down shot, 50 mm lens", label="c. 1025-1050")], tag="pachala",
-  search=OLDBOOK)
 B("ఆ గుడి ఆవరణలో ఒక చిన్న మ్యూజియం. పాత విగ్రహాలు, వీరగల్లులు అక్కడ ఉన్నాయి.",
-  "Aa gudi aavaranalo oka chinna museum. Paatha vigrahaalu, veeragallulu akkada unnaayi.", 5, [
-    P(M_VISHNU), P(M_YALI, "zoom_out")], tag="museum", search=M_YALI)
+  "Aa gudi aavaranalo oka chinna museum. Paatha vigrahaalu, veeragallulu akkada unnaayi.", 5,
+  scene=DOC("Chaya Someshwaralayam, Nalgonda District, Govt. of Telangana", NLG, "THE MUSEUM",
+            ["Several sculptures collected from this area are preserved at the museum constructed in the compound "
+             "of Pachala Someswara Swamy temple."],
+            "preserved at the museum constructed in the compound of Pachala Someswara Swamy temple"),
+  tag="museum", search=M_YALI)
 B("వీరగల్లు అంటే, ఊరి కోసం పోరాడి చనిపోయిన వీరుడి గుర్తుగా నిలబెట్టే రాయి.",
   "Veeragallu ante, oori kosam poraadi chanipoyina veerudi gurthugaa nilabette raayi.", 5, [
     P(M_HERO), P("File:Hero stone, Viragal Panagal, Telangana India 2.jpg", "zoom_out")], search=M_HERO)
@@ -830,7 +839,11 @@ B("మీరు నల్గొండ వెళ్తే, ఈ రెండు �
   "Meeru Nalgonda velthe, ee rendu guduluu oke roju choodocchu. Madhyalo dhooram kilometer paine.", 5, [
     F("india village road", FIELD), P(SIDE)], tag="pachala", search=SIDE)
 B("ఇప్పుడు మొదటి ప్రశ్నకి వద్దాం. ఆ నీడ ఎవరిది?",
-  "Ippudu modhati prashnaki vaddhaam. Aa needa evaridhi?", 5, [P(SHADOW)], search=SHADOW)
+  "Ippudu modhati prashnaki vaddhaam. Aa needa evaridhi?", 5,
+  scene=CHECK("మూడు ప్రశ్నలు: జవాబులు", [("నీడ: నాలుగు స్తంభాలు కలిపి", True, 0.5),
+                                          ("కట్టింది: పదకొండో శతాబ్దం? ఇంకా చర్చ", False, 1.6),
+                                          ("రెండు నీడలు: చెప్పుకునే వింత", False, 2.7)]),
+  tag=["fourpillars", "datedispute", "split"], search=SHADOW)
 B("ఏ దేవుడిదో, ఏ దెయ్యానిదో కాదు. నాలుగు స్తంభాలదీ కలిపి.",
   "E dhevudidho, e dheyyaanidho kaadhu. Naalugu sthambhaaladhee kalipi.", 5, [
     P(PILLAR), P(PILLAR3, "zoom_out")], tag="fourpillars", search=PILLAR)

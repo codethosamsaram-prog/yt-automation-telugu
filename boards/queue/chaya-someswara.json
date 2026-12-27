@@ -191,6 +191,7 @@
     91,
     92,
     97,
+    123,
     124
    ],
    "status": "fact",
@@ -374,9 +375,9 @@
   {
    "claim": "Panagal has more old temples: the 1981 Census Handbook names Chennakesavaswamy besides the two Someswara shrines, and Dhaky describes a Venkatesvara temple there in the Telugu Codas' style.",
    "beats": [
-    106,
     107,
-    108
+    108,
+    109
    ],
    "status": "fact",
    "sources": [
@@ -408,7 +409,7 @@
     50,
     51,
     52,
-    108
+    109
    ],
    "status": "fact",
    "sources": [
@@ -424,7 +425,7 @@
     50,
     51,
     52,
-    108
+    109
    ],
    "status": "fact",
    "sources": [
@@ -441,7 +442,8 @@
     54,
     55,
     56,
-    57
+    57,
+    123
    ],
    "status": "disputed",
    "sources": [
@@ -495,7 +497,8 @@
     9,
     44,
     101,
-    102
+    102,
+    123
    ],
    "status": "legend",
    "sources": [
@@ -508,7 +511,7 @@
    "beats": [
     104,
     105,
-    109,
+    106,
     122
    ],
    "status": "fact",
@@ -3333,24 +3336,21 @@
    "chapter": 5,
    "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 62.jpg",
    "visual_type": "ai_image",
-   "visual": "a printed journal page with one sentence underlined, a lamp beside it",
-   "shots": [
-    {
-     "still": {
-      "subject": "a printed journal page with one sentence underlined, a lamp beside it",
-      "moment": "the line underlined",
-      "people": "no people visible",
-      "setting": "a researcher's desk: a printed journal paper, a large old encyclopaedia of temple architecture open at a temple plan, a pencil, a brass lamp",
-      "weather": "still air inside, dust floating in the light",
-      "light": "warm oil-lamp glow, deep shadows",
-      "camera": "macro shot, 85 mm lens",
-      "grade": "slightly faded colour film look, warm and grainy",
-      "details": "pencil marks, a coffee ring",
-      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
-     },
-     "motion": "zoom_in"
+   "visual": "document graphic",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Chaya Someshwara Temple: The Magnificent Architectural Engineering and Art Grandeur (IJIEMR, 2021)",
+     "source": "https://doi.org/10.48047/IJIEMR/V10/I09/21",
+     "headline": "TWO SHADOWS",
+     "paragraphs": [
+      "Another architectural wonder apart from the shadow that falls on the deity, if one stands in front of the Shiva Linga in the inner sanctum, they will find their own shadow divided into two parts behind the wall of the deity."
+     ],
+     "highlight": [
+      "they will find their own shadow divided into two parts behind the wall of the deity"
+     ]
     }
-   ],
+   },
    "seed_beat": 99
   },
   {
@@ -3436,6 +3436,33 @@
    "seed_beat": 102
   },
   {
+   "narration": "ఢాకీ లెక్కలో అది ఇంకా పాతది. దాదాపు పదకొండో శతాబ్దం మొదటి సగం.",
+   "narration_roman": "Dhaky lekkalo adhi inkaa paathadhi. Dhaadhaapu padhakondo shathaabdham modhati sagam.",
+   "chapter": 6,
+   "search": "File:Sangraha Andhra Vijnana Kosham Volume Three (page 856 crop).jpg",
+   "visual_type": "ai_image",
+   "visual": "the same thick architecture book open at a four-shrine temple plan",
+   "shots": [
+    {
+     "still": {
+      "subject": "the same thick architecture book open at a four-shrine temple plan",
+      "moment": "the older plan",
+      "people": "no people visible",
+      "setting": "a researcher's desk: a printed journal paper, a large old encyclopaedia of temple architecture open at a temple plan, a pencil, a brass lamp",
+      "weather": "still air inside, dust floating in the light",
+      "light": "warm oil-lamp glow, deep shadows",
+      "camera": "top-down shot, 50 mm lens",
+      "grade": "slightly faded colour film look, warm and grainy",
+      "details": "a pencil mark, a bookmark",
+      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
+     },
+     "motion": "zoom_in",
+     "label": "c. 1025-1050"
+    }
+   ],
+   "seed_beat": 103
+  },
+  {
    "narration": "పానగల్‌లో గుడులు ఈ రెండే కాదు. సెన్సస్ హ్యాండ్‌బుక్ చెన్నకేశవస్వామి గుడి పేరు కూడా రాసింది.",
    "narration_roman": "Paanagal lo gudulu ee rende kaadhu. Census handbook Chennakeshavaswaami gudi peru kuudaa raasindhi.",
    "chapter": 6,
@@ -3464,7 +3491,7 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 103
+   "seed_beat": 104
   },
   {
    "narration": "ఢాకీ పుస్తకంలో అక్కడి వేంకటేశ్వర గుడి కూడా ఉంది. అదీ అదే చోడుల స్టైల్.",
@@ -3490,7 +3517,7 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 104
+   "seed_beat": 105
   },
   {
    "narration": "అంటే ఒకప్పుడు పానగల్, గుడులతో నిండిన ఒక రాజధాని. ఈరోజు అది నల్గొండ పక్కన ఒక చిన్న ఏరియా.",
@@ -3521,33 +3548,6 @@
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 105
-  },
-  {
-   "narration": "ఢాకీ లెక్కలో అది ఇంకా పాతది. దాదాపు పదకొండో శతాబ్దం మొదటి సగం.",
-   "narration_roman": "Dhaky lekkalo adhi inkaa paathadhi. Dhaadhaapu padhakondo shathaabdham modhati sagam.",
-   "chapter": 6,
-   "search": "File:Sangraha Andhra Vijnana Kosham Volume Three (page 856 crop).jpg",
-   "visual_type": "ai_image",
-   "visual": "the same thick architecture book open at a four-shrine temple plan",
-   "shots": [
-    {
-     "still": {
-      "subject": "the same thick architecture book open at a four-shrine temple plan",
-      "moment": "the older plan",
-      "people": "no people visible",
-      "setting": "a researcher's desk: a printed journal paper, a large old encyclopaedia of temple architecture open at a temple plan, a pencil, a brass lamp",
-      "weather": "still air inside, dust floating in the light",
-      "light": "warm oil-lamp glow, deep shadows",
-      "camera": "top-down shot, 50 mm lens",
-      "grade": "slightly faded colour film look, warm and grainy",
-      "details": "a pencil mark, a bookmark",
-      "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
-     },
-     "motion": "zoom_in",
-     "label": "c. 1025-1050"
-    }
-   ],
    "seed_beat": 106
   },
   {
@@ -3556,19 +3556,21 @@
    "chapter": 6,
    "search": "File:Decorative Yali sculpture at Panagal Museum.jpg",
    "visual_type": "ai_image",
-   "visual": "File:10th century Vishnu with Dasa Avatara arching around crown, Panagal Group of Temples Telangana.jpg",
-   "shots": [
-    {
-     "search": "File:10th century Vishnu with Dasa Avatara arching around crown, Panagal Group of Temples Telangana.jpg#35",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:Decorative Yali sculpture at Panagal Museum.jpg",
-     "pick": 1,
-     "motion": "zoom_out"
+   "visual": "document graphic",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Chaya Someshwaralayam, Nalgonda District, Govt. of Telangana",
+     "source": "https://nalgonda.telangana.gov.in/tourist-place/chaya-someshwaralayam/",
+     "headline": "THE MUSEUM",
+     "paragraphs": [
+      "Several sculptures collected from this area are preserved at the museum constructed in the compound of Pachala Someswara Swamy temple."
+     ],
+     "highlight": [
+      "preserved at the museum constructed in the compound of Pachala Someswara Swamy temple"
+     ]
     }
-   ],
+   },
    "seed_beat": 107
   },
   {
@@ -3900,14 +3902,30 @@
    "chapter": 6,
    "search": "File:Chayasomeshwara Temple 01.jpg",
    "visual_type": "ai_image",
-   "visual": "File:Chayasomeshwara Temple 01.jpg",
-   "shots": [
-    {
-     "search": "File:Chayasomeshwara Temple 01.jpg#45",
-     "pick": 1,
-     "motion": "zoom_in"
+   "visual": "checklist graphic",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "మూడు ప్రశ్నలు: జవాబులు",
+     "items": [
+      {
+       "text": "నీడ: నాలుగు స్తంభాలు కలిపి",
+       "ok": true,
+       "at": 0.5
+      },
+      {
+       "text": "కట్టింది: పదకొండో శతాబ్దం? ఇంకా చర్చ",
+       "ok": false,
+       "at": 1.6
+      },
+      {
+       "text": "రెండు నీడలు: చెప్పుకునే వింత",
+       "ok": false,
+       "at": 2.7
+      }
+     ]
     }
-   ],
+   },
    "seed_beat": 120
   },
   {
@@ -4041,7 +4059,7 @@
    "visual": "File:Chayasomeshwara Temple 01.jpg",
    "shots": [
     {
-     "search": "File:Chayasomeshwara Temple 01.jpg#5",
+     "search": "File:Chayasomeshwara Temple 01.jpg#45",
      "pick": 1,
      "motion": "zoom_in"
     },
