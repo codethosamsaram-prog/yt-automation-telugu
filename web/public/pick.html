@@ -27,11 +27,11 @@
   .msg { text-align:center; padding:40px 12px; font-size:18px; line-height:1.5; }
   .note { color:var(--dim); font-size:13px; margin-top:6px; }
   h2 { font-size:16px; margin:22px 0 4px; } .h2sub { color:var(--dim); font-size:13px; margin:0 0 10px; }
-  .t { cursor:default; } .t.off { opacity:.5; }
+  .t { cursor:default; }
   .row { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
   .b { width:auto; flex:1 1 auto; margin:0; padding:12px 10px; min-height:44px; font:600 14px Inter,sans-serif; background:var(--bg); border:2px solid var(--line); border-radius:12px; }
   .b.make { flex-basis:100%; } .b.make.on { background:var(--green); border-color:var(--green); }
-  .b[data-w=more].on { border-color:var(--blue); background:#1b2547; } .b[data-w=less].on { border-color:var(--red); background:#3a1a1c; }
+  .b[data-w=more].on { border-color:var(--blue); background:#1b2547; }
   .ask { background:var(--card); border:2px solid var(--line); border-radius:16px; padding:16px; margin-top:20px; line-height:1.5; } .ask ol { margin:8px 0; padding-left:22px; }
   .ask button { margin-top:12px; }
 </style>
@@ -42,7 +42,7 @@
 const q = new URLSearchParams(location.search), api = `/api/pick?d=${q.get("d")}&k=${q.get("k")}`;
 const app = document.getElementById("app");
 const esc = (s) => String(s || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const state = { picks: [], more: [], less: [] };
+const state = { picks: [], more: [] };
 let topics = [];
 
 function done(text) { app.innerHTML = `<p class="msg">${text}</p>`; }
@@ -51,11 +51,7 @@ const name = (id) => topics.find((t) => t.id === id)?.title_en || id;
 function tap(what, id) {
   const on = state[what].includes(id);
   state[what] = state[what].filter((x) => x !== id);
-  if (!on) {
-    state[what].push(id);
-    if (what === "less") { state.picks = state.picks.filter((x) => x !== id); state.more = state.more.filter((x) => x !== id); }
-    else state.less = state.less.filter((x) => x !== id);
-  }
+  if (!on) state[what].push(id);
   refresh();
 }
 
@@ -63,7 +59,6 @@ function refresh() {
   const own = document.getElementById("custom").value.trim(), go = document.getElementById("go");
   document.querySelectorAll(".t").forEach((el) => {
     el.classList.toggle("sel", state.picks.includes(el.dataset.id));
-    el.classList.toggle("off", state.less.includes(el.dataset.id));
     el.querySelectorAll("[data-w]").forEach((b) => {
       const on = state[b.dataset.w].includes(el.dataset.id);
       b.classList.toggle("on", on); b.setAttribute("aria-pressed", on);
@@ -71,7 +66,7 @@ function refresh() {
     });
   });
   const videos = [...state.picks.map(name), ...(own.length >= 3 ? [own] : [])];
-  const marks = [state.more.length ? `${state.more.length} marked more like this` : "", state.less.length ? `${state.less.length} marked less like this` : ""].filter(Boolean);
+  const marks = state.more.length ? [`${state.more.length} marked more like this`] : [];
   document.getElementById("sum").innerHTML = videos.length
     ? `<b>Make ${videos.length === 1 ? "this video" : `these ${videos.length} videos, in this order`}?</b><ol>${videos.map((v) => `<li>${esc(v)}</li>`).join("")}</ol>${esc(marks.join(", "))}`
     : marks.length ? `<b>No video chosen.</b> Only your taste is saved: ${esc(marks.join(", "))}.` : "Nothing chosen yet.";
@@ -84,10 +79,10 @@ async function load() {
   if (!r.ok) return done(esc(j.error));
   topics = j.topics;
   const ch = j.choice;
-  if (ch) for (const w of ["picks", "more", "less"]) state[w] = (ch[w] || []).map((t) => t.id);
+  if (ch) for (const w of ["picks", "more"]) state[w] = (ch[w] || []).map((t) => t.id);
   app.innerHTML = `
     <h1>Which videos should we make?</h1>
-    <p class="sub">Choose one or more, or type your own title. Mark the others with More or Less, and the next mails follow your taste.</p>
+    <p class="sub">Choose one or more, or type your own title. Tap "More like this" and the next mails bring new, similar stories. No topic is shown to you twice.</p>
     ${ch ? `<p class="note">You chose before; it is shown below. You can change it as long as the script is not written yet.</p>` : ""}
     <label for="custom">✍️ Your own title</label>
     <input id="custom" maxlength="200" placeholder="e.g. What if you fell into a volcano?">
@@ -101,7 +96,6 @@ async function load() {
         <div class="row">
           <button type="button" class="b make" data-w="picks">🎬 Make this</button>
           <button type="button" class="b" data-w="more">👍 More like this</button>
-          <button type="button" class="b" data-w="less">👎 Less like this</button>
         </div>
       </div>`).join("")}
     <label for="notes">Notes (optional)</label>
@@ -121,7 +115,7 @@ async function load() {
           ok = r.ok; j = await r.json(); } catch {}
     if (!ok) { go.disabled = false; go.textContent = j.error || "Could not save. Tap to try again."; return; }
     const n = state.picks.length + (custom.value.trim().length >= 3 ? 1 : 0);
-    done(`✅ Saved!<br>${n > 1 ? `Your ${n} videos are written next, one after the other.` : n ? "Your video is written next." : "The next mails follow your taste."}<br>You can close this page.`);
+    done(`✅ Saved!<br>${n > 1 ? `Your ${n} videos are written next, one after the other.` : n ? "Your video is written next." : "The next mails bring similar new topics."}<br>You can close this page.`);
   };
 }
 load().catch(() => done("Couldn't load. Check your connection and open the link again."));

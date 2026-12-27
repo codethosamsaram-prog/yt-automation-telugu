@@ -292,8 +292,10 @@ def main() -> int:
     from ytauto import topics as _tp0
     from ytauto import picks as _pk        # the owner's daily topic mail (2026-12-26)
     _pt = [{"id": i, "offered": o} for i, o in (("old", ["2026-12-20"]), ("new", []), ("soon", ["2026-12-28"]), ("mine", []), ("older", ["2026-12-10"]))]
-    if [x["id"] for x in _pk.choose(_pt, {"mine"})] != ["new", "older", "old", "soon"]:
-        bad.append("picks.choose offers a taken topic, or an old one before a new one")
+    if [x["id"] for x in _pk.choose(_pt, {"mine"})] != ["new"]:
+        bad.append("picks.choose offers a taken topic, or one he has seen before")
+    if [x["id"] for x in _pk.choose([{"id": "p", "offered": []}, {"id": "q", "offered": [], "like": "m"}, {"id": "m", "offered": ["2026-12-27"]}], set(), 2, more={"m"})] != ["q", "p"]:
+        bad.append("picks.choose: stories like the ones he marked More do not come first, or the marked one comes again")
     if [x["id"] for x in _pk.choose([{"id": i, "kind": i[0], "offered": []} for i in ("a1", "a2", "a3", "b1", "c1")], set(), 4)] != ["a1", "b1", "c1", "a2"]:
         bad.append("picks.choose: a mail is not a mix of kinds")
     _keep = _pk.items, _pk.boards

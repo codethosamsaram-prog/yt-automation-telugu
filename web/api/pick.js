@@ -1,6 +1,6 @@
 // The owner's daily topic pick (2026-12-26; the mail comes from ytauto/picks.py).
 // GET  /api/pick?d=&k=   -> that day's topics (data/picks/<d>.topics.json) + his choice, if any
-// POST /api/pick?d=&k=   {picks: [id...], custom: "<his own title>", more: [id...], less: [id...], notes}
+// POST /api/pick?d=&k=   {picks: [id...], custom: "<his own title>", more: [id...], notes}
 //                        -> writes data/picks/<d>.choice.json; the cloud script writer makes his picks next, in his order
 import { gh, ok, rawBody, sign } from "./_lib.js";
 
@@ -33,12 +33,11 @@ export default async function handler(req, res) {
     const known = new Map((topics.data.topics || []).map((t) => [t.id, t]));
     const list = (x) => [...new Set(Array.isArray(x) ? x : [])].map((id) => known.get(id)).filter(Boolean);
     const custom = typeof body.custom === "string" ? body.custom.trim().slice(0, 200) : "";
-    const picks = list(body.picks), less = list(body.less).filter((t) => !picks.includes(t));
-    const more = list(body.more).filter((t) => !less.includes(t));
-    if (!picks.length && !more.length && !less.length && custom.length < 3) {
+    const picks = list(body.picks), more = list(body.more);
+    if (!picks.length && !more.length && custom.length < 3) {
       return res.status(400).json({ error: "Choose a topic or type your own title." });
     }
-    const choice = { picks, custom: custom.length >= 3 ? custom : "", more, less, notes, at: new Date().toISOString(),
+    const choice = { picks, custom: custom.length >= 3 ? custom : "", more, notes, at: new Date().toISOString(),
                      ...(old?.data.cannot ? { cannot: old.data.cannot } : {}) };
     await gh(path(d, "choice"), {
       method: "PUT",
