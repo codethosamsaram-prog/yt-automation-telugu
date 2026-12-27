@@ -390,6 +390,16 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
    - `tag` (place | century), `chips` (2 x number + words; every number proven by `claims`), `photos` (2 REAL photos:
      `search` + `title_has` = part of the exact title you saw in `python -m pipeline.archive` + an English `caption` that
      says only what the photo shows).
+   - **LEARNED FROM TELUGU THUMBNAILS (owner 2026-12-27: "at least learn something from them"; 25,983 thumbnails of videos like ours on 129 Telugu
+     channels, `research/THUMB_MODEL_OURS.md`).** For the pictures of every NEW script (both styles of the running test get them alike; scripts already
+     written stay as they are). Small effects that go together with views, no proof of cause; the owner's word and our own tests win:
+     1. **It must look like a real photograph** (1.07x, since 2025 1.15x), in ordinary light: daylight, evening sun, one lamp. **No glowing fantasy look**
+        (0.89x, since 2025 0.85x): no magic glow, light beams, energy, sparks or blazing edges in `subject` and `scene`. Only an alien or spirit may keep its glowing eyes.
+     2. **Temple or god story: show the temple or the god itself, big and easy to recognise** (1.10x), never only a stone, a door or a dark hall.
+     3. **Natural colours** (strong colours since 2025 0.82x) and **few separate texts** (many pieces since 2025 0.83x): short `label`, short `chips`.
+     4. **No fire, explosion or blood as the main thing** (0.94x), and no map (0.92x, unsure). A space story shows a real thing (the craft, the dish, the people's place)
+        before planets and stars (space pictures 0.90x).
+     No proven difference, so never argue with them: big or shocked face, red arrow or circle, dark scene, yellow, old photo.
    `thumbnail_text`/`thumbnail_visual` stay required as the fallback when the image quota is out. `thumbnail_variants[].text`
    become the other questions tried after 48 h on the same pictures (their `visual` is only used by the fallback).
    Never use stock/watermarked pictures. Try one without rendering: `gh workflow run thumbsample.yml -f boards="<board>"`.

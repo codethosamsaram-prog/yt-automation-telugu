@@ -233,9 +233,10 @@ class ThumbDesign(BaseModel):
     """The owner-approved thumbnail (2026-12-22, ytauto/thumb_v3.py)."""
     subject: str = Field(min_length=60, max_length=900, description=(
         "ONE huge close-up on the left (statue head, creature, skull, cobra, object), whole inside the frame with empty "
-        "space around it, plain dark background. No shocked human faces, never a real person's likeness."))
+        "space around it, plain dark background. A real photograph in ordinary light, natural colours, no magic glow (CLAUDE.md rule 7, LEARNED). "
+        "No shocked human faces, never a real person's likeness."))
     subject_style: Literal["photo", "creature", "figure"] = "photo"
-    scene: str = Field(min_length=60, max_length=900, description="The real place as a realistic photo, wide, open sky on the right.")
+    scene: str = Field(min_length=60, max_length=900, description="The real place as a realistic photo in ordinary light (no glow, beams or fire), a temple clearly recognisable, wide, open sky on the right.")
     big: list[tuple[str, Literal["white", "yellow"]]] = Field(min_length=1, max_length=3, description=(
         "The place's / hero's NAME in English, up to ~18 letters: [['KAILASA','white'],[' TEMPLE','yellow']]."))
     label: str = Field(min_length=4, max_length=40, description="The curiosity question (Telugu, English words welcome), ends in ? (or a proud ! line, owner 2026-12-23)")

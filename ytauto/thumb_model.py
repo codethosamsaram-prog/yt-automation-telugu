@@ -53,17 +53,7 @@ LOOKS = {
 }
 # Seen on the sheets of the first full run (2026-12-27): these picked the wrong pictures (plants and phones as "an animal"), so nobody may learn from them.
 BROKEN = {"an animal", "a person looking at you", "one single big subject", "before and after or a question"}
-# Yes/no looks: the picture must fit the first line better than all the others together. The sheet shows a random sample of the "yes" pictures.
-OTHERS = ("a photo of a person", "a photo of plants or food", "a photo of a phone or a machine", "a slide with only text", "a modern building or a street", "a landscape")
-KINDS = {
-    "an animal (yes/no)": ("a photo of a wild animal such as a tiger, snake, shark or elephant",),
-    "a skull or skeleton": ("a human skull or a skeleton",),
-    "an alien or monster": ("an alien or a monster creature",),
-    "a stone statue or carving": ("an ancient stone statue or stone carving",),
-    "an old temple or ruin": ("an ancient stone temple or ruins",),
-    "a painted god or hero": ("a painting of a Hindu god or a mythological warrior",),
-    "a collage of many photos": ("a collage of many small photos",),
-}
+# Yes/no groups (skull, statue, alien, animal, collage, ruin, painted god) were tried the same day and also picked the wrong pictures: 19,304 of 25,983 were "an animal". Removed.
 # "Videos like ours" by title: these themes of topic_model.THEMES, and none of the words of lessons, songs, films, horoscopes, phones and children's stories.
 OURS = ("what if", "secret, spies, operations", "experiments", "mystery, unsolved", "survival", "escape, prison", "crime, murder", "heist, fraud", "disaster, crash", "war, army", "space", "body, mind, death", "temples, gods",
         "epics", "kings, history", "real person's life", "animals")
@@ -268,14 +258,6 @@ def learn(few: int, ours: bool = False) -> int:
         s = emb @ (q[0] - q[1])
         feats.append((n, s, False))
         sheet(spread(rows, np.argsort(-s)), "look_" + "".join(c if c.isalnum() else "_" for c in n))
-    no = clip.encode(list(OTHERS), normalize_embeddings=True).astype("float64")
-    for n, yes in KINDS.items():
-        a = np.exp(100 * (emb @ np.vstack([clip.encode(list(yes), normalize_embeddings=True).astype("float64"), no]).T))
-        s = a[:, 0] / a.sum(axis=1) - .5
-        feats.append((n, s, True))
-        some = np.random.default_rng(5).permutation(np.where(s > 0)[0])
-        print(f"[thumb] {n}: {len(some):,} pictures")
-        sheet(spread(rows, some), "kind_" + "".join(c if c.isalnum() else "_" for c in n))
     out = []
     for n, x, yn in feats:
         a, b, c = effect(x, y, by, yn), effect(x, rest, by, yn), effect(x, rest, recent, yn)
