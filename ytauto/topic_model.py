@@ -32,6 +32,15 @@ NOT_OURS = re.compile(r"infobells|duniya|scary town|nxt|saregama|warangal pilla|
 TELUGU = re.compile(r"[\u0c00-\u0c7f]|telugu", re.I)
 
 
+def allowance(units: int, now: datetime | None = None) -> int:
+    """YouTube gives 10,000 units a day, new at midnight in California (13:30 IST in winter), and publishing needs them first. On 27 Dec 2026 a study took
+    6,500 in the first minutes of the day and the evening's video could not get its date. So a big study gets its units only in the last 3 hours before
+    the reset, when they would be lost anyway; at any other time 1,500."""
+    from zoneinfo import ZoneInfo
+    hour = (now or datetime.now(timezone.utc)).astimezone(ZoneInfo("America/Los_Angeles")).hour
+    return units if hour >= 21 else min(units, 1500)
+
+
 def find_channels(yt) -> list[dict]:
     """The biggest Telugu story and fact channels, by YouTube's own search; asked once, then read from the file (delete it to search again)."""
     if FOUND.exists():

@@ -167,6 +167,9 @@ def main() -> int:
     _pb.OPEN, _pb.ANSWERS, _pb.DIR = _keep
     if not all((_pb.settings.ROOT / ".github" / "workflows" / f).exists() for f in _pb.RERUN.values()):
         bad.append("problems.RERUN names a workflow that does not exist")
+    from ytauto import topic_model as _tm
+    if [_tm.allowance(6500, datetime(2026, 12, 27, h, 5, tzinfo=timezone.utc)) for h in (4, 5, 7, 8, 12)] != [1500, 6500, 6500, 1500, 1500] or _tm.allowance(300) != 300:
+        bad.append("topic_model.allowance: a study may take YouTube's daily allowance away from publishing")
     from ytauto import watchdog as _wd   # 2026-12-25: a used-up YouTube allowance is mailed only if it lasts past the reset
     _q1 = 'x\t2026-12-25T07:12:20.3Z googleapiclient.errors.HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/x returned "you have exceeded your quota">'
     _t0 = datetime(2026, 12, 25, 7, 11, tzinfo=timezone.utc).timestamp()

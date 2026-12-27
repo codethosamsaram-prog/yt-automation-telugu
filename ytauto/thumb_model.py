@@ -90,7 +90,7 @@ def collect(few: int) -> int:
     from . import uploader
     yt = uploader.service()
     chs = [c for c in (json.loads(tm.FOUND.read_text(encoding="utf-8"))["channels"] if few else channels(yt)) if "zee" not in c["name"].lower()]
-    tm.UNITS, tm.PER_CHANNEL, tm.find_channels = (few * 12 if few else UNITS), (300 if few else PER_CHANNEL), lambda _yt: chs
+    tm.UNITS, tm.PER_CHANNEL, tm.find_channels = (few * 12 if few else tm.allowance(UNITS)), (300 if few else PER_CHANNEL), lambda _yt: chs
     keep, tm.FOUND = tm.FOUND, WORK / "good.json"          # collect() writes the channels that passed its Telugu check there
     WORK.mkdir(exist_ok=True)
     videos, info = tm.collect(yt, few)
