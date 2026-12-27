@@ -4,6 +4,11 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-27 11:40
+- Owner: take the topics out of the queue that will not get many views. Moved to boards/rejected: salarjung, amaravati-marbles, khasi, richest (money/richest 0.93x, places 0.99x on Telugu channels;
+  museums and customs were not measured, so those are a judgement). Kept 7: no-sleep, yaganti, lepakshi, ashwatthama, ramappa, padmanabhaswamy, betaal-heads.
+- For the writer: 4 places are free, fill them with his picks, then body, real lives, animals, mystery.
+
 ## 2026-12-27 09:21 (the Voyager video failed its render: a black screen at 0:26)
 - Found: render 55 showed 3.5 s of near-black with one blue dot (the radio-signal picture, beat 4; seen in the run's video, 26.4-29.8 s). QA b_motion refused the video, the first one of the Telugu-link test. The review also saw Hindi street signs in a stock clip at beat 58.
 - Changed (boards/2026-12-25.json): that picture is now a lit Goldstone antenna at night (public domain); beat 58 keeps its Earth photo without the stock clip. Words, clips and prompts unchanged.

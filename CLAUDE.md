@@ -333,6 +333,10 @@ Greyhounds video feel urgent.
 **No multi-part videos (owner 2026-12-01) until the channel has reach:** every video is complete on its own; never
 "Part 1/2", never "to be continued". A big subject gets one tight 10+ min video, not a series.
 
+**REMOVED FOR LOW VIEWS (owner 2026-12-27: "remove the topics which you dont feel that get more views").** Salar Jung Museum, Amaravati Marbles, Khasi root bridges and the
+richest-person list are in `boards/rejected/` (`salarjung`, `amaravati-marbles`, `khasi`, `richest`). Never write or release them again unless he asks. Write no new `museum`, `culture` or `richest`
+script (also no Mansa Musa) unless HE picks one; this wins over the paragraph below and the TOPIC MIX rows. Fill the free places with his picks and with body, real lives, animals, mystery and epics.
+
 These categories are the owner's explicit choice and override FINDINGS.md's "foreign topics flop" for `museum`,
 `richest` and `culture`; still give every foreign topic an Indian hook in beats 0-3.
 
