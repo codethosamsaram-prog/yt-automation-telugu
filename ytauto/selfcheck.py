@@ -318,6 +318,18 @@ def main() -> int:
         _Im.effect_noise((1200, 800), 60).convert("RGB").save(_n)
         if _ar.looks_frozen(_n):
             bad.append("archive.looks_frozen refuses a normal photo")
+    from . import motion_engine as _me, premake as _pm, scenes as _sc   # 2026-12-27: pictures made ahead only help if the render asks for the same ones
+    _bd = {"characters": {}, "beats": [{"narration": f"line {i}", "visual": "v", "motion": "zoom_in", "shots": [
+        {"prompt": f"picture {i} {k}", "motion": "zoom_in"} for k in range(2)]} for i in range(6)]}
+    _asked, _real = [], _sc.shot
+    try:
+        _sc.shot = lambda p, c, seed=0, errors=None, style=None: _asked.append((p, seed))
+        for _i, _b1 in enumerate(_bd["beats"]):
+            _me._story_shots(_bd, _b1, _i, [], None)
+    finally:
+        _sc.shot = _real
+    if len(_asked) != 12 or set(_asked) != set(_pm.stills(_bd)):
+        bad.append(f"premake makes other pictures than the render asks for: {set(_asked) ^ set(_pm.stills(_bd))}")
     from . import topic_model as _tm
     import numpy as _np
     _r = _np.random.default_rng(0)

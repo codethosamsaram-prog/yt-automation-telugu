@@ -9,6 +9,7 @@ were used: quota that lies unused at night is lost, and a render that gets too f
 from __future__ import annotations
 
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -41,6 +42,8 @@ def stills(board: dict) -> list[tuple[str, int]]:
 def tidy(days: int = 10) -> None:
     """Pictures of videos made long ago leave the kept folder."""
     from . import scenes
+    if not os.environ.get("GITHUB_ACTIONS"):      # never empties the picture folder of the owner's computer
+        return
     for f in scenes.CACHE.glob("*.*"):
         if time.time() - f.stat().st_mtime > days * 86400:
             f.unlink()
