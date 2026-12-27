@@ -92,13 +92,6 @@
    "pct": 100,
    "ready": true
   },
-  "boards/2026-12-25.json": {
-   "board_id": "voyager1",
-   "done": 8,
-   "total": 8,
-   "pct": 100,
-   "ready": true
-  },
   "boards/2026-12-26.json": {
    "board_id": "sangameswaram",
    "done": 8,
