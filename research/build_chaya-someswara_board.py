@@ -363,8 +363,8 @@ B("ఈ డిజైన్‌ని గజపట్టి అంటారు. అ
 B("దాని పైన చిన్న చిన్న భూతగణాలు, ఆడుకుంటున్నట్టు ఉంటాయి.",
   "Dhaani paina chinna chinna bhoothaganaalu, aadukuntunnattu untaayi.", 1, [
     P(C.format(37)), P(C.format(27), "zoom_out")], tag="gaja", search=C.format(37))
-B("కానీ లోపలికి అడుగుపెడితే, సీన్ రివర్స్ అయ్యింది.",
-  "Kaani lopaliki adugupedithe, scene reverse ayyindhi.", 1, [
+B("బయట గోడలు సింపుల్. కానీ లోపలికి అడుగుపెడితే, సీన్ రివర్స్.",
+  "Bayata godalu simple. Kaani lopaliki adugupedithe, scene reverse.", 1, [
     P(DOOR2), S("hall", "a dim hall opening up behind a carved doorway, polished pillars shining",
                 "the first step inside", "a worn threshold, a brass bell", "wide shot from the door, 24 mm lens",
                 cue="లోపలికి")], search=DOOR2)
@@ -466,8 +466,8 @@ B("సరే, ఇంత తెలివిగా ఈ గుడిని ఎవ�
     S("study", "a huge old encyclopaedia of temple architecture open at a temple plan with three shrines",
       "the plan under a lamp", "a ruler, notes in pencil, a bookmark", "top-down shot, 35 mm lens"), P(THREE)],
   search=THREE)
-B("నల్గొండ నుంచి నాలుగు కిలోమీటర్లు, హైదరాబాద్ నుంచి నూట నాలుగు కిలోమీటర్లు.",
-  "Nalgonda nunchi naalugu kilometerlu, Hyderabad nunchi noota naalugu kilometerlu.", 2,
+B("ముందు ఈ ఊరు ఎక్కడుందో చూద్దాం. నల్గొండ నుంచి నాలుగు, హైదరాబాద్ నుంచి నూట నాలుగు కిలోమీటర్లు.",
+  "Mundhu ee ooru ekkadundho chooddhaam. Nalgonda nunchi naalugu, Hyderabad nunchi noota naalugu kilometerlu.", 2,
   scene=MAP([(HYD, "HYDERABAD", 0.3), (NALGONDA, "NALGONDA", 1.4), (TEMPLE_LL, "PANAGAL", 2.2)],
             [[78.3, 16.9], [79.5, 17.5]], [(HYD, TEMPLE_LL, 2.6)]), tag="place", search=FIELD)
 B("ఈ పానగల్‌ని పాత శాసనాల్లో, పానుగల్లు అని రాశారు.",
@@ -534,8 +534,8 @@ B("పానగల్‌లో దొరికిన ఒక శాసనంల�
     S("study", "an old Telugu stone inscription slab in a temple courtyard, one name lit by the sun",
       "the name catching the light", "lichen, chalk on the letters, a flower", "close-up, 50 mm lens",
       label="PRATAPARUDRA")], tag="prataparudra", search=M_HERO)
-B("బహుశా చోడులు కట్టారు, కాకతీయులు దాన్ని ఇంకా పెంచారు. ఒక్క మాటలో చెప్పాలంటే, రెండూ నిజం కావచ్చు.",
-  "Bahushaa Chodulu kattaaru, Kaakatheeyulu dhaanni inkaa penchaaru. Okka maatalo cheppaalante, renduu nijam kaavacchu.",
+B("బహుశా చోడులు కట్టారు, తర్వాతి రాజులు దాన్ని ఇంకా తీర్చిదిద్దారు. ఒక్క మాటలో చెప్పాలంటే, రెండూ నిజం కావచ్చు.",
+  "Bahushaa Chodulu kattaaru, tharvaathi raajulu dhaanni inkaa theerchidhiddhaaru. Okka maatalo cheppaalante, renduu nijam kaavacchu.",
   2, [P(THREE3), F("ancient temple india", THREE)], tag=["builders"], search=THREE3)
 B("ఇంకో చిక్కు. మిగతా రెండు గర్భగుడులు ఎవరివి?",
   "Inko chikku. Migathaa rendu garbhagudulu evarivi?", 2, [P(DOOR2)], tag="deities", search=DOOR2)
@@ -719,8 +719,8 @@ B("జిల్లా సైట్ మాటల్లో, ఎండ ఒకే �
     S("village", "11th-century stone carvers setting a tall pillar upright with ropes and a wooden frame",
       "the pillar lowered into place", "a plumb line, chisels, a stone base", "medium wide shot, 35 mm lens",
       P=SCULPTORS)], tag="planned", search=PILLAR)
-B("మరి వెయ్యేళ్ళ కిందట, కంప్యూటర్ లేకుండా ఈ లెక్క ఎలా వేశారు?",
-  "Mari veyyella kindhata, computer lekundaa ee lekka elaa vesaaru?", 4, [
+B("మరి తొమ్మిది వందల ఏళ్ళ కిందట, కంప్యూటర్ లేకుండా ఈ లెక్క ఎలా వేశారు?",
+  "Mari thommidhi vandala ella kindhata, computer lekundaa ee lekka elaa vesaaru?", 4, [
     S("village", "a master builder drawing lines with a cord and charcoal on a stone floor at dawn",
       "the lines being drawn", "a cord, pegs, a charcoal stick, a small lamp", "top-down shot, 35 mm lens",
       P="an 11th-century Telugu master builder seen from behind, white dhoti, head cloth")], search=T_FRONT)
@@ -813,7 +813,7 @@ B("ఈ రోజుకీ ఆ చెరువు నుంచి, చుట్�
                  "a sluice gate, green rice, a footpath", "wide shot, 35 mm lens")], tag="tank", search=TANKP2)
 B("గుడి కోనేరులో కూడా స్టెప్స్ ఉన్నాయి. పండగల్లో అక్కడ దీపాలు వెలుగుతాయి.",
   "Gudi konerulo kuudaa steps unnaayi. Pandagallo akkada dheepaalu veluguthaayi.", 5, [
-    P(TANKP), F("diya lamp", TANKP, "zoom_out")], search=TANKP)
+    P(TANKP), F("diya lamp", TANKP, "zoom_out")], tag="shivaratri", search=TANKP)
 B("రెండు వేల పదహారు కృష్ణా పుష్కరాలకి, గుడికి నీళ్ళ పైప్‌లైన్ కోసం పదహారు లక్షలు ఇచ్చారు.",
   "Rendu vela padhahaaru Krishnaa Pushkaraalaki, gudiki neella pipeline kosam padhahaaru lakshalu icchaaru.", 5,
   scene=DOC("G.O. Rt. No. 485, MA&UD (C) Dept., Govt. of Telangana, 14 July 2016", GO16, "KRISHNA PUSHKARALU 2016",
@@ -844,8 +844,8 @@ B("ఇప్పుడు మొదటి ప్రశ్నకి వద్ద�
                                           ("కట్టింది: పదకొండో శతాబ్దం? ఇంకా చర్చ", False, 1.6),
                                           ("రెండు నీడలు: చెప్పుకునే వింత", False, 2.7)]),
   tag=["fourpillars", "datedispute", "split"], search=SHADOW)
-B("ఏ దేవుడిదో, ఏ దెయ్యానిదో కాదు. నాలుగు స్తంభాలదీ కలిపి.",
-  "E dhevudidho, e dheyyaanidho kaadhu. Naalugu sthambhaaladhee kalipi.", 5, [
+B("అది ఏ మాయా కాదు. నాలుగు స్తంభాల నీడలు కలిసిన, ఒకే నీడ.",
+  "Adhi e maayaa kaadhu. Naalugu sthambhaala needalu kalisina, oke needa.", 5, [
     P(PILLAR), P(PILLAR3, "zoom_out")], tag="fourpillars", search=PILLAR)
 B("కానీ అది అంత అందంగా, అంత ఎగ్జాక్ట్‌గా పడటమే అసలు అద్భుతం.",
   "Kaani adhi antha andhangaa, antha exact gaa padatame asalu adbhutham.", 5, [

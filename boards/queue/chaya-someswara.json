@@ -567,6 +567,7 @@
   {
    "claim": "Sivaratri at Panagal attracts thousands of devotees; crowds also come on Karthika Pournami.",
    "beats": [
+    117,
     120,
     121
    ],
@@ -1190,8 +1191,8 @@
    ]
   },
   {
-   "narration": "కానీ లోపలికి అడుగుపెడితే, సీన్ రివర్స్ అయ్యింది.",
-   "narration_roman": "Kaani lopaliki adugupedithe, scene reverse ayyindhi.",
+   "narration": "బయట గోడలు సింపుల్. కానీ లోపలికి అడుగుపెడితే, సీన్ రివర్స్.",
+   "narration_roman": "Bayata godalu simple. Kaani lopaliki adugupedithe, scene reverse.",
    "chapter": 1,
    "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 75.jpg",
    "visual_type": "ai_image",
@@ -1803,8 +1804,8 @@
    ]
   },
   {
-   "narration": "నల్గొండ నుంచి నాలుగు కిలోమీటర్లు, హైదరాబాద్ నుంచి నూట నాలుగు కిలోమీటర్లు.",
-   "narration_roman": "Nalgonda nunchi naalugu kilometerlu, Hyderabad nunchi noota naalugu kilometerlu.",
+   "narration": "ముందు ఈ ఊరు ఎక్కడుందో చూద్దాం. నల్గొండ నుంచి నాలుగు, హైదరాబాద్ నుంచి నూట నాలుగు కిలోమీటర్లు.",
+   "narration_roman": "Mundhu ee ooru ekkadundho chooddhaam. Nalgonda nunchi naalugu, Hyderabad nunchi noota naalugu kilometerlu.",
    "chapter": 3,
    "search": "File:Chaya Someswara Temple.jpg",
    "visual_type": "ai_image",
@@ -2197,8 +2198,8 @@
    ]
   },
   {
-   "narration": "బహుశా చోడులు కట్టారు, కాకతీయులు దాన్ని ఇంకా పెంచారు. ఒక్క మాటలో చెప్పాలంటే, రెండూ నిజం కావచ్చు.",
-   "narration_roman": "Bahushaa Chodulu kattaaru, Kaakatheeyulu dhaanni inkaa penchaaru. Okka maatalo cheppaalante, renduu nijam kaavacchu.",
+   "narration": "బహుశా చోడులు కట్టారు, తర్వాతి రాజులు దాన్ని ఇంకా తీర్చిదిద్దారు. ఒక్క మాటలో చెప్పాలంటే, రెండూ నిజం కావచ్చు.",
+   "narration_roman": "Bahushaa Chodulu kattaaru, tharvaathi raajulu dhaanni inkaa theerchidhiddhaaru. Okka maatalo cheppaalante, renduu nijam kaavacchu.",
    "chapter": 3,
    "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 68.jpg",
    "visual_type": "ai_image",
@@ -3263,8 +3264,8 @@
    "seed_beat": 95
   },
   {
-   "narration": "మరి వెయ్యేళ్ళ కిందట, కంప్యూటర్ లేకుండా ఈ లెక్క ఎలా వేశారు?",
-   "narration_roman": "Mari veyyella kindhata, computer lekundaa ee lekka elaa vesaaru?",
+   "narration": "మరి తొమ్మిది వందల ఏళ్ళ కిందట, కంప్యూటర్ లేకుండా ఈ లెక్క ఎలా వేశారు?",
+   "narration_roman": "Mari thommidhi vandala ella kindhata, computer lekundaa ee lekka elaa vesaaru?",
    "chapter": 5,
    "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 46.jpg",
    "visual_type": "ai_image",
@@ -3929,8 +3930,8 @@
    "seed_beat": 120
   },
   {
-   "narration": "ఏ దేవుడిదో, ఏ దెయ్యానిదో కాదు. నాలుగు స్తంభాలదీ కలిపి.",
-   "narration_roman": "E dhevudidho, e dheyyaanidho kaadhu. Naalugu sthambhaaladhee kalipi.",
+   "narration": "అది ఏ మాయా కాదు. నాలుగు స్తంభాల నీడలు కలిసిన, ఒకే నీడ.",
+   "narration_roman": "Adhi e maayaa kaadhu. Naalugu sthambhaala needalu kalisina, oke needa.",
    "chapter": 6,
    "search": "File:11th 12th century Chaya Someshwara Temple, Panagal Telangana India - 14.jpg",
    "visual_type": "ai_image",
