@@ -233,6 +233,7 @@
    "wrong picture in final_video.mp4 at 432.1 s (unrelated): The frame shows a generic modern stock photo of a person playing with a child on a beach, which has nothing to do with the Mahabharata story of Barbarika and Bheema.",
    "wrong picture in short_1.mp4 at 53.2 s (cut): The text inside the central box is cut off at the left and bottom edges, making it unreadable."
   ],
-  "looks": 1
+  "looks": 1,
+  "note": "Repaired and rendered again: NN52t9bLhU0 (render 52130234507, number 59) passed every check on 27 Dec 22:32 IST. Only the publish date is missing, because YouTube's daily allowance was used up. Do NOT render again; after 13:30 IST on 28 Dec run publish.yml with run=52130234507 number=59."
  }
 }
