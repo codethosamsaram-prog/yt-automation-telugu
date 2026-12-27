@@ -1,12 +1,12 @@
 {
- "at": "20261227-0704",
+ "at": "20261227-0743",
  "week_ending": "2026-12-27",
  "videos": [
   {
    "video": "Vv2Vh7ycSKE",
    "title": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery Telugu",
-   "thumb_ctr": 1.22,
-   "home_ctr": 4.23,
+   "thumb_ctr": null,
+   "home_ctr": null,
    "averageViewPercentage": 33.12,
    "subs_per_1k": 8.26,
    "likes_per_1k": 24.79,
@@ -15,8 +15,8 @@
   {
    "video": "shWwP1Kq72E",
    "title": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | Roopkund Skeleton Lake Telugu",
-   "thumb_ctr": 1.94,
-   "home_ctr": 4.11,
+   "thumb_ctr": null,
+   "home_ctr": null,
    "averageViewPercentage": 22.83,
    "subs_per_1k": 0.0,
    "likes_per_1k": 11.98,
@@ -25,7 +25,7 @@
   {
    "video": "1oVyFUIoeDE",
    "title": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full Story Telugu",
-   "thumb_ctr": 2.51,
+   "thumb_ctr": null,
    "home_ctr": null,
    "averageViewPercentage": 14.01,
    "subs_per_1k": 63.83,
@@ -34,20 +34,6 @@
   }
  ],
  "gaps": [
-  {
-   "target": "C1",
-   "severity": "high",
-   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: thumbnail CTR % on the home page 4.23 < 5.0",
-   "evidence": {
-    "video": "Vv2Vh7ycSKE",
-    "biggest_drops(at_ratio)": [
-     0.01,
-     0.02
-    ]
-   },
-   "next_step": "a clearer picture or a stronger question in the title (the running thumbnail test decides the style)",
-   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
-  },
   {
    "target": "C2",
    "severity": "high",
@@ -88,20 +74,6 @@
     ]
    },
    "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
-   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
-  },
-  {
-   "target": "C1",
-   "severity": "high",
-   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : thumbnail CTR % on the home page 4.11 < 5.0",
-   "evidence": {
-    "video": "shWwP1Kq72E",
-    "biggest_drops(at_ratio)": [
-     0.01,
-     0.02
-    ]
-   },
-   "next_step": "a clearer picture or a stronger question in the title (the running thumbnail test decides the style)",
    "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
   },
   {
