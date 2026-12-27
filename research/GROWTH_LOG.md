@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-27 07:48 (an invented map in the Ramappa video, at about 1:00)
+- Found: line 22 ("the Telugu land came under one rule") showed an AI-painted map, which draws places wrong; the writer warns on it. It falls where viewers leave (Konark 61% at 30 s).
+- Changed (boards/queue/ramappa.json): that one still is now a river-and-villages scene. Words, label, beat numbers and the 8 made clips unchanged.
+- Will see: nothing measurable from one picture; check the render has no wrong-map complaint. Rejected: a map card there (the next line already is a map).
+- Rejected this round: adding real photos to the 11-days-without-sleep script (23 of 117 shots) and naming exact photos for Yaganti's 6 split pictures: Wikimedia refused our searches (too many requests). Do both another time.
+
 ## 2026-12-27 03:25 (Yaganti repeated itself just where viewers leave)
 - Found: Konark keeps 74 % at 0:20 and 48 % at 1:08. Yaganti (third in line) said "water that never stops" three times between about 1:00 and 1:45, on top of a line about a small road.
 - Changed (boards/queue/yaganti.json, beats 13, 14, 15, 17, both narration lines): now a new question, the second old temple in the caves, a callback question about the water, and the 1886 book's word "permanent". Pictures, clips and sources unchanged.

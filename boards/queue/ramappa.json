@@ -1415,19 +1415,19 @@
    "chapter": 2,
    "search": "Ramappa temple",
    "visual_type": "ai_image",
-   "visual": "a map-like aerial painting of the Telugu lands in the 13th century: rivers, hills, a walled capital",
+   "visual": "a wide river winding past farm villages and stone temple towers toward a walled town, 13th century Telugu country",
    "shots": [
     {
      "still": {
-      "subject": "a map-like aerial painting of the Telugu lands in the 13th century: rivers, hills, a walled capital",
-      "moment": "light spreads from the capital across the land",
+      "subject": "a wide river winding past farm villages and stone temple towers toward a walled town, 13th century Telugu country",
+      "moment": "the sunrise light spreads across the fields",
       "people": "no people visible",
       "setting": "the Deccan plateau and the Telugu coast in the 13th century",
       "weather": "clear weather, deep blue sky, a few white clouds",
       "light": "golden-hour light, long shadows, glowing rim light",
       "camera": "high aerial view, 24 mm lens",
       "grade": "warm ochre, rose sandstone and dolerite-black tones, gentle contrast",
-      "details": "the Godavari and Krishna rivers, forts, temple towers",
+      "details": "paddy fields, palm trees, small wooden boats, stone temple towers",
       "avoid": "tall painted modern gopuram, North Indian shikhara, marble, tiles, plastic, tourists' phones, English text, readable signs, a real person's face, gore"
      },
      "motion": "zoom_in",
