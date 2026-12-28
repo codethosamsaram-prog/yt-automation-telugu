@@ -4,6 +4,13 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-28 19:20 (Lepakshi turned to a Ramayana story without saying why)
+- Found: viewers leave in the first 70 seconds (still watching at 0:30: 36-61%, target 65%). Lepakshi is next with all 6 clips made; at about 0:30 it left the hanging pillar for the Jatayu story, and only about 11 beats later said that this is where the name comes from.
+- Changed (boards/queue/lepakshi.json, beat 8, both narration lines): the chapter now opens on "how did the name Lepakshi come?", still told as a story (legend). Same claim, 6 of 6 clips kept.
+- Will see: share still watching at 1:00 against Konark, Kailasa and Roopkund. One line, so only a hint.
+- Rejected: adding "Kurnool" to Sangameswaram's search words (about 12 hours before its render, left alone); Gandikota search words (already carry Kadapa, Jammalamadugu and the siege); openings of the three waiting videos and the other queued ones (read, fine).
+- For the manager: similar channels' Sangameswaram (about 1 million views) and Gandikota (about 290,000) videos are taking off now (research/DAILY_FINDS.md), so compare ours closely for the topic test.
+
 ## 2026-12-28 15:18 (two Ramappa Shorts began with a dull statement)
 - Found: Shorts bring most subscribers (14 from about 14,400 views, full videos 6 from about 730). Ramappa is made and waiting; its Short 2 opened "to everyone this is Ramappa temple", its Short 4 "the tower bricks are light", where nothing happens.
 - Changed (boards/queue/ramappa.json, beats 37 and 89, both narration lines): Short 2 now opens on a sculptor's name staying with the temple, Short 4 on a brick that does not sink. Same facts (beat 89 added to the float claim), 8 of 8 clips kept.
