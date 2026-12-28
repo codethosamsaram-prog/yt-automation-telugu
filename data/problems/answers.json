@@ -8,5 +8,10 @@
   "status": "fixed",
   "did": "The YouTube connection had died while the check looked at the pictures for over 30 minutes; it now opens a fresh connection afterwards, and the repeated check passed and scheduled the video for 26 December 18:00 IST with its 4 Shorts.",
   "at": 1798268889
+ },
+ "run:52236027116": {
+  "status": "fixed",
+  "did": "YouTube's daily allowance was used up (a big study took it on 27 December; that is already capped), so today's lessons could not be made; the watchdog now makes them by itself once the allowance is back at 13:30 IST, and no longer reports this as a fault before that.",
+  "at": 1798438047
  }
 }

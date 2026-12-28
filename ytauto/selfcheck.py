@@ -186,6 +186,13 @@ def main() -> int:
             _now = _wd._ts("2026-12-27T00:00:00Z") + _hour * 3600
             if bool(_wd._publish({}, _ren, _now, True)) != _want:
                 bad.append(f"watchdog: publish retry after a used-up allowance is wrong ({_hour} h, expected {_want})")
+        # 2026-12-28: lessons lost to a used-up allowance are made once it is back (08:00 UTC), and only then; other failures are not restarted
+        for _log, _hour, _end, _want in ((_q1, 7, "failure", False), (_q1, 9, "failure", True), (_q1, 9, "success", False),
+                                         ("x\t2026-12-28T06:02:00.1Z KeyError: 'a'", 9, "failure", False)):
+            _wd._gh = lambda *a, _l=_log: _l
+            _day = [{"status": "completed", "conclusion": _end, "createdAt": "2026-12-28T06:01:12Z", "databaseId": 1}]
+            if _wd.learn_again(_day, _wd._ts("2026-12-28T00:00:00Z") + _hour * 3600) != _want:
+                bad.append(f"watchdog: lessons after a used-up allowance are wrong ({_hour} h, {_end}, expected {_want})")
     finally:
         _wd._runs, _wd._gh = _runs, _gh
     import os as _os

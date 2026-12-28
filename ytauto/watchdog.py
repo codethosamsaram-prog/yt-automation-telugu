@@ -106,6 +106,14 @@ def quota_wait(created: float, now: float, late: int = 3) -> bool:
     return now < (d.replace(hour=0, minute=0, second=0, microsecond=0) + timedelta(days=1)).timestamp() + late * 3600
 
 
+def learn_again(today: list[dict], now: float) -> bool:
+    """28 Dec 2026: the lessons run at 11:30 IST, two hours before the allowance comes back, so on a day it is used up they were lost until
+    tomorrow. True once the allowance is back. The new run counts as today's newest, so this starts one run a day at most."""
+    last = today[0] if today else None
+    return bool(last and last["status"] == "completed" and last["conclusion"] == "failure" and not quota_wait(_ts(last["createdAt"]), now, late=0)
+                and quota_only(_gh("run", "view", str(last["databaseId"]), "--log-failed")))
+
+
 def load() -> dict:
     try:
         return json.loads(STATE.read_text(encoding="utf-8"))
@@ -242,6 +250,7 @@ def check(dry: bool = False) -> dict:
     # 2. failed workflow runs (new ones only)
     recent = _runs(None, 80)
     promote_ok = max((_ts(r["createdAt"]) for r in recent if r["name"] == "promote" and r["conclusion"] == "success"), default=0)
+    learn_ok = max((_ts(r["createdAt"]) for r in recent if r["name"] == "learn" and r["conclusion"] == "success"), default=0)
     for r in recent:
         if r["conclusion"] != "failure" or r["name"] not in WATCH or now - _ts(r["createdAt"]) > 24 * 3600:
             continue
@@ -254,7 +263,8 @@ def check(dry: bool = False) -> dict:
         if key in [k for k, _ in alerts]:
             st["reported"].append(str(r["databaseId"]))
             continue
-        if r["name"] in ("promote", "publish") and quota_wait(_ts(r["createdAt"]), now):
+        if r["name"] in ("promote", "publish", "learn") and (quota_wait(_ts(r["createdAt"]), now)
+                                                             or (r["name"] == "learn" and _ts(r["createdAt"]) < learn_ok)):
             try:
                 if quota_only(_gh("run", "view", str(r["databaseId"]), "--log-failed")):
                     print(f"[watchdog] {r['name']} {r['databaseId']}: YouTube's daily allowance is used up; looking again after the reset")
@@ -318,6 +328,10 @@ def check(dry: bool = False) -> dict:
         today = [r for r in _runs("learn.yml", 5) if datetime.fromtimestamp(_ts(r["createdAt"]), settings.TZ).date() == ist.date()]
         if ist.hour >= 12 and not today:
             actions.append("learn: no lessons run today -> started one")
+            if not dry:
+                _gh("workflow", "run", "learn.yml")
+        elif learn_again(today, now):
+            actions.append("learn: YouTube's daily allowance is back -> today's lessons are made now")
             if not dry:
                 _gh("workflow", "run", "learn.yml")
         from . import picks
