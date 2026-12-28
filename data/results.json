@@ -232,6 +232,10 @@
    "24h": {
     "views": 64,
     "age_h": 24
+   },
+   "48h": {
+    "views": 91,
+    "age_h": 48
    }
   }
  },
@@ -343,7 +347,12 @@
   "title": "ఏలియన్స్ కోసం తెలుగులో మెసేజ్ పంపిన నాసా! | Voyager 1 Golden Record Telugu",
   "short": false,
   "published": "2026-12-27T12:30:25Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 279,
+    "age_h": 24
+   }
+  }
  },
  "TXIJDFS70ZA": {
   "title": "భూమి ఆఖరి ఫోటో... ఒక్క చుక్క! | Pale Blue Dot, Voyager 1 Telugu #Shorts",
@@ -367,6 +376,12 @@
   "title": "మ్యూజియంలో వినిపించిన నాన్న గొంతు! | Voyager Record Telugu #Shorts",
   "short": true,
   "published": "2026-12-28T10:30:37Z",
+  "marks": {}
+ },
+ "NN52t9bLhU0": {
+  "title": "కృష్ణుడే తల నరికిన ఆ వీరుడు ఎవరు?! | Barbarika Mahabharatam Telugu Story",
+  "short": false,
+  "published": "2026-12-28T12:30:03Z",
   "marks": {}
  }
 }
