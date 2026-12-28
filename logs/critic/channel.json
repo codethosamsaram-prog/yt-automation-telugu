@@ -1,48 +1,72 @@
 {
- "at": "20261227-0743",
- "week_ending": "2026-12-27",
+ "at": "20261228-0601",
+ "week_ending": "2026-12-28",
  "videos": [
   {
    "video": "Vv2Vh7ycSKE",
    "title": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery Telugu",
-   "thumb_ctr": null,
-   "home_ctr": null,
-   "averageViewPercentage": 33.12,
-   "subs_per_1k": 8.26,
-   "likes_per_1k": 24.79,
-   "ret30": 0.6
+   "thumb_ctr": 1.27,
+   "home_ctr": 4.43,
+   "averageViewPercentage": 31.71,
+   "subs_per_1k": 7.43,
+   "likes_per_1k": 22.3,
+   "ret30": 0.61
   },
   {
    "video": "shWwP1Kq72E",
    "title": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | Roopkund Skeleton Lake Telugu",
-   "thumb_ctr": null,
-   "home_ctr": null,
-   "averageViewPercentage": 22.83,
+   "thumb_ctr": 2.05,
+   "home_ctr": 4.11,
+   "averageViewPercentage": 21.07,
    "subs_per_1k": 0.0,
-   "likes_per_1k": 11.98,
-   "ret30": 0.48
+   "likes_per_1k": 11.63,
+   "ret30": 0.45
+  },
+  {
+   "video": "8-miXoeIRJM",
+   "title": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery Telugu",
+   "thumb_ctr": 3.91,
+   "home_ctr": 3.93,
+   "averageViewPercentage": 20.96,
+   "subs_per_1k": 5.92,
+   "likes_per_1k": 11.83,
+   "ret30": 0.41
   },
   {
    "video": "1oVyFUIoeDE",
    "title": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full Story Telugu",
-   "thumb_ctr": null,
-   "home_ctr": null,
-   "averageViewPercentage": 14.01,
-   "subs_per_1k": 63.83,
-   "likes_per_1k": 106.38,
-   "ret30": 0.27
+   "thumb_ctr": 2.29,
+   "home_ctr": 5.02,
+   "averageViewPercentage": 22.37,
+   "subs_per_1k": 30.61,
+   "likes_per_1k": 51.02,
+   "ret30": 0.36
   }
  ],
  "gaps": [
   {
-   "target": "C2",
+   "target": "C1",
    "severity": "high",
-   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: share still watching at 0:30 0.60 < 0.65",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: thumbnail CTR % on the home page 4.43 < 5.0",
    "evidence": {
     "video": "Vv2Vh7ycSKE",
     "biggest_drops(at_ratio)": [
-     0.01,
-     0.02
+     0.02,
+     0.01
+    ]
+   },
+   "next_step": "a clearer picture or a stronger question in the title (the running thumbnail test decides the style)",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C2",
+   "severity": "high",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: share still watching at 0:30 0.61 < 0.65",
+   "evidence": {
+    "video": "Vv2Vh7ycSKE",
+    "biggest_drops(at_ratio)": [
+     0.02,
+     0.01
     ]
    },
    "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
@@ -51,12 +75,12 @@
   {
    "target": "C3",
    "severity": "high",
-   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: average % viewed 33.12 < 40.0",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: average % viewed 31.71 < 40.0",
    "evidence": {
     "video": "Vv2Vh7ycSKE",
     "biggest_drops(at_ratio)": [
-     0.01,
-     0.02
+     0.02,
+     0.01
     ]
    },
    "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
@@ -65,21 +89,35 @@
   {
    "target": "C5",
    "severity": "high",
-   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: likes per 1k views 24.79 < 40.0",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: likes per 1k views 22.30 < 40.0",
    "evidence": {
     "video": "Vv2Vh7ycSKE",
     "biggest_drops(at_ratio)": [
-     0.01,
-     0.02
+     0.02,
+     0.01
     ]
    },
    "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
    "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
   },
   {
+   "target": "C1",
+   "severity": "high",
+   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : thumbnail CTR % on the home page 4.11 < 5.0",
+   "evidence": {
+    "video": "shWwP1Kq72E",
+    "biggest_drops(at_ratio)": [
+     0.01,
+     0.02
+    ]
+   },
+   "next_step": "a clearer picture or a stronger question in the title (the running thumbnail test decides the style)",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
    "target": "C2",
    "severity": "high",
-   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : share still watching at 0:30 0.48 < 0.65",
+   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : share still watching at 0:30 0.45 < 0.65",
    "evidence": {
     "video": "shWwP1Kq72E",
     "biggest_drops(at_ratio)": [
@@ -93,7 +131,7 @@
   {
    "target": "C3",
    "severity": "high",
-   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : average % viewed 22.83 < 40.0",
+   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : average % viewed 21.07 < 40.0",
    "evidence": {
     "video": "shWwP1Kq72E",
     "biggest_drops(at_ratio)": [
@@ -121,7 +159,7 @@
   {
    "target": "C5",
    "severity": "high",
-   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : likes per 1k views 11.98 < 40.0",
+   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : likes per 1k views 11.63 < 40.0",
    "evidence": {
     "video": "shWwP1Kq72E",
     "biggest_drops(at_ratio)": [
@@ -133,9 +171,65 @@
    "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
   },
   {
+   "target": "C1",
+   "severity": "high",
+   "gap": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery : thumbnail CTR % on the home page 3.93 < 5.0",
+   "evidence": {
+    "video": "8-miXoeIRJM",
+    "biggest_drops(at_ratio)": [
+     0.02,
+     0.04
+    ]
+   },
+   "next_step": "a clearer picture or a stronger question in the title (the running thumbnail test decides the style)",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
    "target": "C2",
    "severity": "high",
-   "gap": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full St: share still watching at 0:30 0.27 < 0.65",
+   "gap": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery : share still watching at 0:30 0.41 < 0.65",
+   "evidence": {
+    "video": "8-miXoeIRJM",
+    "biggest_drops(at_ratio)": [
+     0.02,
+     0.04
+    ]
+   },
+   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C3",
+   "severity": "high",
+   "gap": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery : average % viewed 20.96 < 40.0",
+   "evidence": {
+    "video": "8-miXoeIRJM",
+    "biggest_drops(at_ratio)": [
+     0.02,
+     0.04
+    ]
+   },
+   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C5",
+   "severity": "high",
+   "gap": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery : likes per 1k views 11.83 < 40.0",
+   "evidence": {
+    "video": "8-miXoeIRJM",
+    "biggest_drops(at_ratio)": [
+     0.02,
+     0.04
+    ]
+   },
+   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C2",
+   "severity": "high",
+   "gap": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full St: share still watching at 0:30 0.36 < 0.65",
    "evidence": {
     "video": "1oVyFUIoeDE",
     "biggest_drops(at_ratio)": [
@@ -149,7 +243,7 @@
   {
    "target": "C3",
    "severity": "high",
-   "gap": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full St: average % viewed 14.01 < 40.0",
+   "gap": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full St: average % viewed 22.37 < 40.0",
    "evidence": {
     "video": "1oVyFUIoeDE",
     "biggest_drops(at_ratio)": [
