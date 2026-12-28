@@ -236,5 +236,31 @@
   ],
   "looks": 1,
   "note": "Repaired and rendered again: NN52t9bLhU0 (render 52130234507, number 59) passed every check on 27 Dec 22:32 IST. Only the publish date is missing, because YouTube's daily allowance was used up. Do NOT render again; after 13:30 IST on 28 Dec run publish.yml with run=52130234507 number=59."
+ },
+ "NN52t9bLhU0": {
+  "title": "కృష్ణుడే తల నరికిన ఆ వీరుడు ఎవరు?! | Barbarika Mahabharatam Telugu Story",
+  "topic": "Barbarika (Khatu Shyam): the warrior Krishna beheaded before Kurukshetra",
+  "board": "boards/2026-12-24.json",
+  "run": "52130234507",
+  "number": "59",
+  "shorts": [
+   "DjYXq8kz6mQ",
+   "oKCQ3CvgMwk",
+   "85HoPgvlc5Y",
+   "tLb8cAmrijA"
+  ],
+  "comment": "బర్బరీకుడి తల నరకడం న్యాయమేనా? ప్రజల కథ, పురాణ కథ... మీకు ఏది నమ్మదగినదిగా అనిపిస్తుంది?",
+  "score": 73.0,
+  "wrong_pictures": [],
+  "checked": "2026-12-28T14:36+05:30",
+  "status": "scheduled",
+  "problems": [],
+  "publish_at": "2026-12-28T18:00:00+05:30",
+  "shorts_at": [
+   "2026-12-28T19:30:00+05:30",
+   "2026-12-28T21:00:00+05:30",
+   "2026-12-29T13:00:00+05:30",
+   "2026-12-29T16:00:00+05:30"
+  ]
  }
 }
