@@ -4,6 +4,33 @@ Written by `ytauto/study.py` every day at 11:30 IST. Do not edit by hand.
 **Videos of other channels:** (length and subject checked against the real video) take the technique, never the words, the story or the pictures. Our own numbers (LESSONS.md) and CLAUDE.md win.
 **Projects:** suggestions only. Nothing here is installed, downloaded or run without the owner's yes.
 
+## 2026-12-28
+
+**Subjects taking off now** (full videos of similar channels, under 45 days old; a lead for a topic, never copy the title or the story):
+
+- 😱 మోపిదేవి ఆలయ రహస్యం ఏమిటి? నాగరూపంలో సుబ్రహ్మణ్య స్వామి తపస్సు చేసిన క్షేత్రం! 🐍 god devotional (ss vighnu, 843,766 views in 40 days, 962.1x its normal, youtu.be/3iaJ4CgsrDA)
+- సంగమేశ్వరాలయం యొక్క పూర్తి చరిత్ర సప్త నదీ సంగమం Sangameshwara Temple Mystery kurnool (Thej Darpan, 1,085,287 views in 21 days, 59.1x its normal, youtu.be/WsvX1AnHIeA)
+- భూమిలోకి వెళ్లే ముందు సీతాదేవి చెప్పిన రహస్యం విని రాముడు కూడా ఏడ్చాడు! 😢 రామాయణం (Telugu Lens, 197,851 views in 15 days, 37.4x its normal, youtu.be/jePHjPg2rEU)
+- తాటక ఎవరు? 16 ఏళ్ల రాముడు వెయ్య ఏనుగుల బలం ఉన్న రాక్షసిని ఎలా చంపాడు? 🏹 Tataka Vadh Mythology Telugu (GSK stories, 442,906 views in 36 days, 24.3x its normal, youtu.be/bkZzPdAG27k)
+- రావణుడు చనిపోయే ముందు మందోదరితో ఏం చెప్పాడు? 😢 రావణుడి చివరి క్షణాలు రామాయణం తెలుగు (Telugu Lens, 114,318 views in 23 days, 21.6x its normal, youtu.be/UQI5EWDkX-o)
+- Gandikota Fort History in Telugu jammalamadugu పెమ్మసాని రామలింగ నాయుడు వీరగాథ Vijayanagara (Thej Darpan, 287,879 views in 44 days, 15.7x its normal, youtu.be/Tqzs3ouw8PY)
+- భస్మాసురుడు 🔱శివుడినే ప్రాణభయంతో పరుగులు పెట్టించిన రాక్షసుడు Bhasmasura Mythology Telugu (GSK stories, 230,992 views in 34 days, 12.7x its normal, youtu.be/ukpXk-4AGrM)
+- ముస్లిం కోటలో త్రిశూల ఫిరంగి ఎందుకుంది? Medak Fort (History Facts Telugu, 103,314 views in 4 days, 10.9x its normal, youtu.be/MoqEMRaTOuU)
+
+**Osm Dhruva: The real financial reality and expenses behind a $100K US salary** (youtu.be/nsBexjPD2VI, 1,260,466 views, 32.0x that channel's normal)
+
+- To use: Use animated waterfall charts and visual receipts to make complex financial or historical figures easy to follow.
+- To use: Break long-form videos into numbered visual chapters to maintain pacing and retention.
+- To use: Contrast popular misconceptions directly with detailed, step-by-step reality checks.
+- Opening: It starts by contrasting the pride of parents back home about a son earning dollars with the actual month-end financial struggle of living in the US.
+- Structure: 0:00 Hook and contrast between perceived wealth and actual savings; 0:54 The initial dream, education loans, and landing the job; 1:42 Federal tax and mandatory Social Security breakdowns; 3:10 State tax variations, health insurance, and 401k deductions; 4:56 Major living expenses including rent, utilities, and mandatory car costs; 6:54 The heavy impact of repaying Indian education loans; 7:40 Sending money home and post-marriage cost surges; 9:05 Hidden non-financial stress like H-1B visas and 
+- Voice: Direct, empathetic, and analytical, using rhetorical questions to guide the audience through calculations.
+- Pictures: Combines dynamic waterfall charts, custom pay-stub animations, maps, animated receipts, and relevant stock footage.
+- Ending: Summarizes the net savings recap and asks viewers to share their own experiences in the comments while prompting them to subscribe.
+- Weak: Repeatedly returning to the same pay-stub graphic after every chapter creates slight visual monotony in the middle segment.
+
+- Project github.com/openai/whisper (116,563 stars, MIT): An open-source neural network for speech recognition, language identification, and audio transcription. Helps: Generating accurate timecoded subtitle files (SRT) for Telugu audio tracks to overlay in Remotion timeline scripts. Needs: CPU or minimal GPU memory, Python/PyTorch, no API keys Doubt: none seen
+
 ## 2026-12-27
 
 **Subjects taking off now** (full videos of similar channels, under 45 days old; a lead for a topic, never copy the title or the story):
