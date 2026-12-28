@@ -719,13 +719,13 @@
    "narration": "ఎడారిలో కాదు. పచ్చని పొలాల మధ్య, ఒక పెద్ద నది ఒడ్డున.",
    "narration_roman": "Edaarilo kaadhu. Pachchani polaala madhya, oka pedhdha nadhi odduna.",
    "chapter": 0,
-   "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
+   "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg#0",
    "visual_type": "ai_image",
    "visual": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
    "shots": [
     {
      "footage": "india river sunset",
-     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
+     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg#0",
      "pick": 1,
      "motion": "pan_right"
     },
@@ -787,7 +787,7 @@
      "label_te": "శాపం"
     },
     {
-     "search": "File:Vaidyeshvara Temple (1000 AD) at Talakad.JPG",
+     "search": "File:Vaidyeshvara Temple (1000 AD) at Talakad.JPG#0",
      "pick": 1,
      "motion": "zoom_in"
     }
@@ -828,8 +828,18 @@
    "visual": "File:A temple buried in the sand, Talakadu.jpg",
    "shots": [
     {
-     "search": "File:A temple buried in the sand, Talakadu.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "old granite temple walls half buried in a pale sand dune",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "low angle, 35 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_in"
     },
     {
@@ -881,8 +891,18 @@
    "visual": "File:A Temple in Talakadu.jpg",
    "shots": [
     {
-     "search": "File:A Temple in Talakadu.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "old granite temple walls half buried in a pale sand dune",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_in"
     },
     {
@@ -967,7 +987,7 @@
    "narration": "ఆ జవాబు ఈ వీడియో చివర్లో ఉంది. అది మీరు ఊహించనిది.",
    "narration_roman": "Aa javaabu ee video chivarlo undhi. Adhi meeru oohinchanidhi.",
    "chapter": 0,
-   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "search": "File:Vaidyanatheshwara Temple (7727168374).jpg",
    "visual_type": "ai_image",
    "visual": "File:Vaidyanatheshwara Temple (7727168374).jpg",
    "shots": [
@@ -978,8 +998,7 @@
     },
     {
      "footage": "sand dunes wind",
-     "search": "File:A temple buried in the sand, Talakadu.jpg",
-     "pick": 1,
+     "search": "Talakadu sand",
      "motion": "pan_left"
     }
    ]
@@ -1057,8 +1076,18 @@
    "visual": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "shots": [
     {
-     "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "the carved granite outer wall and pillared porch of an old Dravidian temple",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "a twelfth-century granite temple of southern Karnataka in Dravidian style: outer walls carved with miniature towers and pilasters, a flat-roofed pillared porch, a stone-paved courtyard",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_in"
     },
     {
@@ -1091,11 +1120,6 @@
      },
      "motion": "zoom_in",
      "label": "TIRUMALA RAJA"
-    },
-    {
-     "search": "File:TalakaduTemple1.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
     }
    ]
   },
@@ -1298,8 +1322,18 @@
    "visual": "File:A temple from Talakadu, Karnataka.jpg",
    "shots": [
     {
-     "search": "File:A temple from Talakadu, Karnataka.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "old granite temple walls half buried in a pale sand dune",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "pan_left"
     },
     {
@@ -1394,7 +1428,7 @@
     },
     {
      "footage": "kaveri river",
-     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
+     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg#25",
      "pick": 1,
      "motion": "pan_right"
     }
@@ -1492,8 +1526,18 @@
    "visual": "File:A temple buried in the sand, Talakadu.jpg",
    "shots": [
     {
-     "search": "File:A temple buried in the sand, Talakadu.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "old granite temple walls half buried in a pale sand dune",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_in"
     },
     {
@@ -1565,7 +1609,7 @@
    "narration": "ఇక్కడ ఒక చిన్న ట్విస్ట్ ఉంది. పాత గెజెటీర్‌లో, రాణి పేరు అలమేలమ్మ కాదు.",
    "narration_roman": "Ikkada oka chinna twist undhi. Paatha gazetteerlo, raani peru Alamelamma kaadhu.",
    "chapter": 1,
-   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "search": "File:Close up view of relief on outerwall at Vaidyeshwara Temple at Talakad.jpg",
    "visual_type": "ai_image",
    "visual": "File:Close up view of relief on outerwall at Vaidyeshwara Temple at Talakad.jpg",
    "shots": [
@@ -1622,14 +1666,23 @@
    "visual": "File:A Temple in Talakadu.jpg",
    "shots": [
     {
-     "search": "File:A Temple in Talakadu.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "old granite temple walls half buried in a pale sand dune",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_out"
     },
     {
      "footage": "sand dunes",
-     "search": "File:A temple buried in the sand, Talakadu.jpg",
-     "pick": 1,
+     "search": "Talakadu sand",
      "motion": "pan_right"
     }
    ]
@@ -1707,11 +1760,6 @@
      "motion": "zoom_in",
      "label": "1 MILE",
      "label_te": "ఒక మైలు"
-    },
-    {
-     "search": "File:A Temple in Talakadu.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
     }
    ]
   },
@@ -1786,14 +1834,8 @@
    "shots": [
     {
      "footage": "monsoon clouds wind",
-     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
-     "pick": 1,
+     "search": "Kaveri river",
      "motion": "pan_left"
-    },
-    {
-     "search": "File:A temple buried in the sand, Talakadu.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
     }
    ]
   },
@@ -1851,7 +1893,7 @@
    "narration": "మరి ఆ ఇసుకని ఎవరూ ఆపలేదా? ఇక్కడే కథ అడ్డం తిరిగింది.",
    "narration_roman": "Mari aa isukani evaruu aapaledhaa? Ikkade katha addam thirigindhi.",
    "chapter": 2,
-   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "search": "File:Vaidyanatheshwara Temple (7727170382).jpg",
    "visual_type": "ai_image",
    "visual": "File:Vaidyanatheshwara Temple (7727170382).jpg",
    "shots": [
@@ -1862,8 +1904,7 @@
     },
     {
      "footage": "desert sand wind",
-     "search": "File:A temple buried in the sand, Talakadu.jpg",
-     "pick": 1,
+     "search": "Talakadu sand",
      "motion": "pan_right"
     }
    ]
@@ -1953,14 +1994,8 @@
    "shots": [
     {
      "footage": "eucalyptus trees wind",
-     "search": "File:A Temple in Talakadu.jpg",
-     "pick": 1,
+     "search": "Talakadu sand",
      "motion": "pan_right"
-    },
-    {
-     "search": "File:A Temple in Talakadu.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
     }
    ]
   },
@@ -1973,14 +2008,19 @@
    "visual": "File:A temple buried in the sand, Talakadu.jpg",
    "shots": [
     {
-     "search": "File:A temple buried in the sand, Talakadu.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "old granite temple walls half buried in a pale sand dune",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "low angle, 35 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "pan_left"
-    },
-    {
-     "search": "File:A Temple in Talakadu.jpg",
-     "pick": 1,
-     "motion": "zoom_out"
     }
    ]
   },
@@ -2016,8 +2056,7 @@
    "shots": [
     {
      "footage": "football field aerial",
-     "search": "File:A Temple in Talakadu.jpg",
-     "pick": 1,
+     "search": "Talakadu sand",
      "motion": "zoom_out"
     }
    ]
@@ -2058,8 +2097,18 @@
    "visual": "File:A Temple in Talakadu.jpg",
    "shots": [
     {
-     "search": "File:A Temple in Talakadu.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "old granite temple walls half buried in a pale sand dune",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_in"
     },
     {
@@ -2176,8 +2225,18 @@
    "visual": "File:SculptureTalakaduTemple.jpg",
    "shots": [
     {
-     "search": "File:SculptureTalakaduTemple.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "old granite temple walls half buried in a pale sand dune",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "low angle, 35 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_in"
     }
    ]
@@ -2352,18 +2411,18 @@
    "narration": "ఇప్పుడు ఆ గుళ్ళలోకి వెళ్దాం. మొదట, ఇసుకకి దొరక్కుండా నిలిచిన గుడి.",
    "narration_roman": "Ippudu aa gullaloki veldhaam. Modhata, isukaki dhorakkundaa nilichina gudi.",
    "chapter": 3,
-   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "search": "File:Vaidyanatheshwara Temple (7727168374).jpg#0",
    "visual_type": "ai_image",
    "visual": "File:Vaidyanatheshwara Temple (7727168374).jpg",
    "shots": [
     {
      "footage": "ancient temple india",
-     "search": "File:Vaidyanatheshwara Temple (7727168374).jpg",
+     "search": "File:Vaidyanatheshwara Temple (7727168374).jpg#0",
      "pick": 1,
      "motion": "pan_right"
     },
     {
-     "search": "File:Vaidyanatheshwara Temple (7727168374).jpg",
+     "search": "File:Vaidyanatheshwara Temple (7727168374).jpg#15",
      "pick": 1,
      "motion": "zoom_in"
     }
@@ -2373,19 +2432,14 @@
    "narration": "అదే వైద్యేశ్వర గుడి. మొత్తం గ్రానైట్ రాయితో కట్టారు.",
    "narration_roman": "Adhe Vaidhyeshwara gudi. Mottham granite raayitho kattaaru.",
    "chapter": 3,
-   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "search": "File:Vaidyanatheshwara Temple (7727170382).jpg#0",
    "visual_type": "ai_image",
    "visual": "File:Vaidyanatheshwara Temple (7727170382).jpg",
    "shots": [
     {
-     "search": "File:Vaidyanatheshwara Temple (7727170382).jpg",
+     "search": "File:Vaidyanatheshwara Temple (7727170382).jpg#0",
      "pick": 1,
      "motion": "zoom_in"
-    },
-    {
-     "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
-     "pick": 1,
-     "motion": "pan_left"
     }
    ]
   },
@@ -2398,12 +2452,12 @@
    "visual": "File:Outer wall articulation with aediculae at Vaidyeshwara temple in Talakad.jpg",
    "shots": [
     {
-     "search": "File:Outer wall articulation with aediculae at Vaidyeshwara temple in Talakad.jpg",
+     "search": "File:Outer wall articulation with aediculae at Vaidyeshwara temple in Talakad.jpg#0",
      "pick": 1,
      "motion": "pan_right"
     },
     {
-     "search": "File:Close up view of relief on outerwall at Vaidyeshwara Temple at Talakad.jpg",
+     "search": "File:Close up view of relief on outerwall at Vaidyeshwara Temple at Talakad.jpg#0",
      "pick": 1,
      "motion": "zoom_in"
     }
@@ -2423,7 +2477,7 @@
      "motion": "zoom_out"
     },
     {
-     "search": "File:Ornate porch entrance into the Vaidyeshwara temple at Talakad.jpg",
+     "search": "File:Ornate porch entrance into the Vaidyeshwara temple at Talakad.jpg#0",
      "pick": 1,
      "motion": "zoom_in"
     }
@@ -2438,14 +2492,9 @@
    "visual": "File:Profile of Dwarapalakas (door keepers to the shrine) in Vaidyeshwara temple at Talakad.jpg",
    "shots": [
     {
-     "search": "File:Profile of Dwarapalakas (door keepers to the shrine) in Vaidyeshwara temple at Talakad.jpg",
+     "search": "File:Profile of Dwarapalakas (door keepers to the shrine) in Vaidyeshwara temple at Talakad.jpg#0",
      "pick": 1,
      "motion": "zoom_in"
-    },
-    {
-     "search": "File:SculptureTalakaduTemple.jpg",
-     "pick": 1,
-     "motion": "pan_left"
     }
    ]
   },
@@ -2511,18 +2560,18 @@
    "narration": "మిగిలిన రెండు దగ్గర్లోనే. విజయపురలో అర్కేశ్వర, ముడుకుతొరెలో మల్లికార్జున.",
    "narration_roman": "Migilina rendu dhaggarlone. Vijayapuralo Arkeshwara, Mudukuthorelo Mallikaarjuna.",
    "chapter": 3,
-   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "search": "File:Talakadu Shri Vaidhyanatheshwara Temple0.jpg#0",
    "visual_type": "ai_image",
    "visual": "File:Talakadu Shri Vaidhyanatheshwara Temple0.jpg",
    "shots": [
     {
      "footage": "temple tower stone",
-     "search": "File:Talakadu Shri Vaidhyanatheshwara Temple0.jpg",
+     "search": "File:Talakadu Shri Vaidhyanatheshwara Temple0.jpg#0",
      "pick": 1,
      "motion": "pan_right"
     },
     {
-     "search": "File:Talakadu Shri Vaidhyanatheshwara Temple0.jpg",
+     "search": "File:Talakadu Shri Vaidhyanatheshwara Temple0.jpg#15",
      "pick": 1,
      "motion": "zoom_in"
     }
@@ -2553,8 +2602,7 @@
     },
     {
      "footage": "diya lamp",
-     "search": "File:Vaidyanatheshwara Temple (7727168374).jpg",
-     "pick": 1,
+     "search": "Talakadu temple",
      "motion": "zoom_in"
     }
    ]
@@ -2700,17 +2748,17 @@
    "narration": "ఇప్పుడు ఇంకో గుడి కథ. ఇది ఇసుక కింద నుంచి బయటికి తీసిన గుడి.",
    "narration_roman": "Ippudu inko gudi katha. Idhi isuka kindha nunchi bayatiki theesina gudi.",
    "chapter": 4,
-   "search": "File:Keerthinarayana Temple, Talakadu - panoramio.jpg",
+   "search": "File:Keerthinarayana Temple, Talakadu - panoramio.jpg#0",
    "visual_type": "ai_image",
    "visual": "File:Keerthinarayana Temple, Talakadu - panoramio.jpg",
    "shots": [
     {
-     "search": "File:Keerthinarayana Temple, Talakadu - panoramio.jpg",
+     "search": "File:Keerthinarayana Temple, Talakadu - panoramio.jpg#0",
      "pick": 1,
      "motion": "zoom_in"
     },
     {
-     "search": "File:Talakadu Shri Keerthinarayana Swamy Temple0.jpg",
+     "search": "File:Talakadu Shri Keerthinarayana Swamy Temple0.jpg#0",
      "pick": 1,
      "motion": "pan_right"
     }
@@ -2792,11 +2840,6 @@
       "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "File:A Temple in Talakadu.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
     }
    ],
    "seed_beat": 77
@@ -2836,46 +2879,42 @@
    "chapter": 4,
    "search": "File:Talakadu Shri Keerthinarayana Swamy Temple1.jpg",
    "visual_type": "ai_image",
-   "visual": "numbered carved stone blocks laid in rows on the sand beside a temple base being rebuilt",
-   "shots": [
-    {
-     "still": {
-      "subject": "numbered carved stone blocks laid in rows on the sand beside a temple base being rebuilt",
-      "moment": "a block lowered by a chain hoist",
-      "people": "Indian restoration workers of 2010 seen from behind, helmets and work shirts",
-      "setting": "a 1990s Indian archaeological excavation in deep pale sand: a big square pit, old granite temple walls at the bottom, wooden ladders, cane baskets of sand, string lines on pegs",
-      "weather": "hot dry air, a little haze",
-      "light": "clear hard daylight",
-      "camera": "wide shot, 35 mm lens",
-      "grade": "slightly faded warm film look, soft grain, realistic",
-      "details": "chalk numbers on the stones, a wooden tripod",
-      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
-     },
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:Talakadu Shri Keerthinarayana Swamy Temple1.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
+   "visual": "document graphic",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Talakadu: Buried in sands of time rich, historic Treasures emerge out these dunes",
+     "source": "https://www.deccanchronicle.com/nation/current-affairs/210719/talakadu-buried-in-sands-of-time-rich-historic-treasures-emerge-out.html",
+     "headline": "DISMANTLED FROM THE FOUNDATION",
+     "paragraphs": [
+      "Its restoration was taken up in 2009-10 and completed in 2012.",
+      "The ASI officials say that the entire structure was dismantled from the foundation and after careful documentation of the stones."
+     ],
+     "highlight": [
+      "the entire structure was dismantled from the foundation"
+     ],
+     "style": "news",
+     "outlet": "Deccan Chronicle",
+     "date": "21 Jul 2019"
     }
-   ],
+   },
    "seed_beat": 79
   },
   {
    "narration": "రెండు వేల పన్నెండుకి, కీర్తినారాయణుడి గుడి మళ్ళీ నిలబడింది.",
    "narration_roman": "Rendu vela pannenduki, Keerthinaaraayanudi gudi malli nilabadindhi.",
    "chapter": 4,
-   "search": "File:Talakadu Shri Keerthinarayana Swamy Temple0.jpg",
+   "search": "File:Talakadu Shri Keerthinarayana Swamy Temple0.jpg#15",
    "visual_type": "ai_image",
    "visual": "File:Talakadu Shri Keerthinarayana Swamy Temple0.jpg",
    "shots": [
     {
-     "search": "File:Talakadu Shri Keerthinarayana Swamy Temple0.jpg",
+     "search": "File:Talakadu Shri Keerthinarayana Swamy Temple0.jpg#15",
      "pick": 1,
      "motion": "zoom_out"
     },
     {
-     "search": "File:Keerthinarayana Temple, Talakadu - panoramio.jpg",
+     "search": "File:Keerthinarayana Temple, Talakadu - panoramio.jpg#25",
      "pick": 1,
      "motion": "pan_left"
     }
@@ -2971,8 +3010,18 @@
    "visual": "File:TalakaduTemple1.jpg",
    "shots": [
     {
-     "search": "File:TalakaduTemple1.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "old granite temple walls half buried in a pale sand dune",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_in"
     }
    ],
@@ -2987,8 +3036,18 @@
    "visual": "File:A temple buried in the sand, Talakadu.jpg",
    "shots": [
     {
-     "search": "File:A temple buried in the sand, Talakadu.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "old granite temple walls half buried in a pale sand dune",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_in"
     },
     {
@@ -3019,14 +3078,8 @@
    "shots": [
     {
      "footage": "kaveri river",
-     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
-     "pick": 1,
+     "search": "Kaveri river",
      "motion": "pan_right"
-    },
-    {
-     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
     }
    ],
    "seed_beat": 86
@@ -3072,22 +3125,57 @@
    "narration": "దాని పేరు మాధవమంత్రి ఆనకట్ట. దాని కాలువే, తలకాడు పొలాలకి నీళ్ళు ఇస్తుంది.",
    "narration_roman": "Dhaani peru Maadhavamanthri aanakatta. Dhaani kaaluve, Thalakaadu polaalaki neellu isthundhi.",
    "chapter": 5,
-   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
    "visual_type": "ai_image",
-   "visual": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
-   "shots": [
-    {
-     "footage": "india village farmer field",
-     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
-     "pick": 1,
-     "motion": "pan_left"
-    },
-    {
-     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
-     "pick": 1,
-     "motion": "zoom_out"
+   "visual": "map graphic",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        77.0177,
+        12.2165
+       ],
+       "label": "MADHAVAMANTRI DAM",
+       "at": 0.4
+      },
+      {
+       "lonlat": [
+        77.0294,
+        12.192
+       ],
+       "label": "TALAKADU",
+       "at": 1.6
+      }
+     ],
+     "routes": [
+      {
+       "from": [
+        77.0177,
+        12.2165
+       ],
+       "to": [
+        77.0294,
+        12.192
+       ],
+       "at": 2.4,
+       "color": "#38BDF8",
+       "dashed": true
+      }
+     ],
+     "focus": [
+      [
+       76.95,
+       12.15
+      ],
+      [
+       77.08,
+       12.25
+      ]
+     ]
     }
-   ],
+   },
    "seed_beat": 88
   },
   {
@@ -3228,8 +3316,7 @@
     },
     {
      "footage": "sand dunes wind",
-     "search": "File:A temple buried in the sand, Talakadu.jpg",
-     "pick": 1,
+     "search": "Talakadu sand",
      "motion": "pan_right"
     }
    ],
@@ -3320,8 +3407,18 @@
    "visual": "File:A Temple in Talakadu.jpg",
    "shots": [
     {
-     "search": "File:A Temple in Talakadu.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "old granite temple walls half buried in a pale sand dune",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_out"
     },
     {
@@ -3346,19 +3443,18 @@
    "narration": "కానీ ఇక్కడ లెక్క తప్పింది. ఆనకట్ట కట్టిన ఏడాది ఎప్పుడు?",
    "narration_roman": "Kaani ikkada lekka thappindhi. Aanakatta kattina edaadhi eppudu?",
    "chapter": 5,
-   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "search": "File:Vaidyeshvara Temple (1000 AD) at Talakad.JPG#25",
    "visual_type": "ai_image",
    "visual": "File:Vaidyeshvara Temple (1000 AD) at Talakad.JPG",
    "shots": [
     {
-     "search": "File:Vaidyeshvara Temple (1000 AD) at Talakad.JPG",
+     "search": "File:Vaidyeshvara Temple (1000 AD) at Talakad.JPG#25",
      "pick": 1,
      "motion": "zoom_in"
     },
     {
      "footage": "river water flowing rocks",
-     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
-     "pick": 1,
+     "search": "Kaveri river",
      "motion": "pan_left"
     }
    ],
@@ -3431,8 +3527,18 @@
    "visual": "File:TalakaduTemple1.jpg",
    "shots": [
     {
-     "search": "File:TalakaduTemple1.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "old granite temple walls half buried in a pale sand dune",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "low angle, 35 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_in"
     }
    ],
@@ -3447,8 +3553,18 @@
    "visual": "File:A temple buried in the sand, Talakadu.jpg",
    "shots": [
     {
-     "search": "File:A temple buried in the sand, Talakadu.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "old granite temple walls half buried in a pale sand dune",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "pan_right"
     },
     {
@@ -3530,13 +3646,18 @@
    "visual": "File:A temple buried in the sand, Talakadu.jpg",
    "shots": [
     {
-     "search": "File:A temple buried in the sand, Talakadu.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:SculptureTalakaduTemple.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "old granite temple walls half buried in a pale sand dune",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_in"
     }
    ],
@@ -3564,11 +3685,6 @@
       "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "File:A Temple in Talakadu.jpg",
-     "pick": 1,
-     "motion": "zoom_out"
     }
    ],
    "seed_beat": 106
@@ -3742,14 +3858,8 @@
    "shots": [
     {
      "footage": "river aerial india",
-     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
-     "pick": 1,
+     "search": "Kaveri river",
      "motion": "zoom_out"
-    },
-    {
-     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
-     "pick": 1,
-     "motion": "pan_right"
     }
    ],
    "seed_beat": 113
@@ -3763,12 +3873,22 @@
    "visual": "File:Keerthinarayana Temple, Talakadu - panoramio.jpg",
    "shots": [
     {
-     "search": "File:Keerthinarayana Temple, Talakadu - panoramio.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "the stepped brick tower and stone hall of a Hoysala Vishnu temple beside sand",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "a Hoysala-style Vishnu temple of 1117 in southern Karnataka half buried in pale sand: a stepped brick tower above the sanctum, a stone hall with lathe-turned pillars, sand up to the roof",
+      "weather": "hot dry air, a little haze",
+      "light": "clear hard daylight",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "slightly faded warm film look, soft grain, realistic",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_in"
     },
     {
-     "search": "File:Talakadu Shri Keerthinarayana Swamy Temple1.jpg",
+     "search": "File:Talakadu Shri Keerthinarayana Swamy Temple1.jpg#0",
      "pick": 1,
      "motion": "zoom_out"
     }
@@ -3810,7 +3930,7 @@
    "visual": "File:View of shrine and porch with ornate pillars in Vaidyeshwara temple at Talakad.jpg",
    "shots": [
     {
-     "search": "File:View of shrine and porch with ornate pillars in Vaidyeshwara temple at Talakad.jpg",
+     "search": "File:View of shrine and porch with ornate pillars in Vaidyeshwara temple at Talakad.jpg#0",
      "pick": 1,
      "motion": "zoom_in"
     }
@@ -3950,8 +4070,18 @@
    "visual": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
    "shots": [
     {
-     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "the wide Kaveri river at evening with a coracle boat",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "the wide Kaveri river in southern Karnataka at a sharp bend: a pale sandbank on the inner side, a hard dark rocky bank opposite, coconut palms, a round coracle boat",
+      "weather": "still humid air",
+      "light": "low golden evening sun, long shadows",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_in"
     },
     {
@@ -4111,13 +4241,13 @@
    "narration": "దగ్గరి బంధువుల మధ్య పెళ్ళిళ్ళ వల్ల వచ్చే జన్యు సమస్యలే, కారణం కావచ్చని ఆయన అంచనా.",
    "narration_roman": "Dhaggari bandhuvula madhya pellilla valla vachche janyu samasyale, kaaranam kaavachchani aayana anchanaa.",
    "chapter": 6,
-   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "search": "File:Vaidyanatheshwara Temple (7727170382).jpg#15",
    "visual_type": "ai_image",
    "visual": "File:Vaidyanatheshwara Temple (7727170382).jpg",
    "shots": [
     {
      "footage": "diya lamp",
-     "search": "File:Vaidyanatheshwara Temple (7727170382).jpg",
+     "search": "File:Vaidyanatheshwara Temple (7727170382).jpg#15",
      "pick": 1,
      "motion": "zoom_in"
     }
@@ -4159,8 +4289,18 @@
    "visual": "File:A temple buried in the sand, Talakadu.jpg",
    "shots": [
     {
-     "search": "File:A temple buried in the sand, Talakadu.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "old granite temple walls half buried in a pale sand dune",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_in"
     }
    ],
@@ -4202,8 +4342,18 @@
    "visual": "File:SculptureTalakaduTemple.jpg",
    "shots": [
     {
-     "search": "File:SculptureTalakaduTemple.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "old granite temple walls half buried in a pale sand dune",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "low angle, 35 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_in"
     },
     {
@@ -4291,14 +4441,19 @@
    "visual": "File:Vaidyanatheshwara Temple (7727168374).jpg",
    "shots": [
     {
-     "search": "File:Vaidyanatheshwara Temple (7727168374).jpg",
-     "pick": 1,
+     "still": {
+      "subject": "the carved granite outer wall and pillared porch of an old Dravidian temple",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "a twelfth-century granite temple of southern Karnataka in Dravidian style: outer walls carved with miniature towers and pilasters, a flat-roofed pillared porch, a stone-paved courtyard",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "low angle, 35 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_out"
-    },
-    {
-     "search": "File:A Temple in Talakadu.jpg",
-     "pick": 1,
-     "motion": "pan_right"
     }
    ],
    "seed_beat": 134
@@ -4313,14 +4468,8 @@
    "shots": [
     {
      "footage": "india river sunset",
-     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
-     "pick": 1,
+     "search": "Kaveri river",
      "motion": "zoom_out"
-    },
-    {
-     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
-     "pick": 1,
-     "motion": "zoom_in"
     }
    ],
    "seed_beat": 135
@@ -4370,8 +4519,18 @@
    "visual": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "shots": [
     {
-     "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
-     "pick": 1,
+     "still": {
+      "subject": "the carved granite outer wall and pillared porch of an old Dravidian temple",
+      "moment": "a quiet moment at the site",
+      "people": "no people visible",
+      "setting": "a twelfth-century granite temple of southern Karnataka in Dravidian style: outer walls carved with miniature towers and pilasters, a flat-roofed pillared porch, a stone-paved courtyard",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "low angle, 35 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "carved stone, sand, trees",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_out"
     }
    ],

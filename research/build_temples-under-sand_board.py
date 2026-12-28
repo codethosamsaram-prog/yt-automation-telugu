@@ -223,6 +223,7 @@ OI = ("https://www.oneindia.com/2006/11/20/"
 HANS = "https://thehansindia.com/karnataka/minister-somashekar-reviews-preparations-for-panchalinga-darshan-654892"
 
 TALAKADU, MYSURU, SRIRANGA = [77.0294, 12.192], [76.653, 12.3041], [76.6849, 12.4226]
+HEMMIGE = [77.0177, 12.2165]   # Hemmige, T. Narsipur taluk: the Gazetteer puts the dam "near the village of Henimige"
 
 Q_THIRTY = "More than thirty temples, it is stated, are beneath the sand."
 Q_BURIED = ("The old city of Talkad is completely buried beneath the hills of sand stretching for nearly a mile in "
@@ -634,11 +635,14 @@ B("అంత కష్టపడి బయటికి తీశారు. కా
       "dust still hanging over the fallen stones", "cracked beams, a fallen lathe-turned pillar",
       "wide shot, 35 mm lens", label="COLLAPSED, 2000", label_te="కుప్పకూలింది")], reveal=True, tag="collapse")
 B("తర్వాత ఏ ఎస్ ఐ, ఆ గుడిని పునాది నుంచి విప్పి, రాయి రాయిగా మళ్ళీ కట్టింది.",
-  "Tharvaatha A S I, aa gudini punaadhi nunchi vippi, raayi raayigaa malli kattindhi.", 4, [
-    S("dig", "numbered carved stone blocks laid in rows on the sand beside a temple base being rebuilt",
-      "a block lowered by a chain hoist", "chalk numbers on the stones, a wooden tripod",
-      "wide shot, 35 mm lens", P="Indian restoration workers of 2010 seen from behind, helmets and work shirts"),
-    P(K_1, "zoom_in")], search=K_1, tag="rebuilt")
+  "Tharvaatha A S I, aa gudini punaadhi nunchi vippi, raayi raayigaa malli kattindhi.", 4,
+  scene=DOC("Talakadu: Buried in sands of time rich, historic Treasures emerge out these dunes", DC19,
+            "DISMANTLED FROM THE FOUNDATION",
+            ["Its restoration was taken up in 2009-10 and completed in 2012.",
+             "The ASI officials say that the entire structure was dismantled from the foundation and after careful "
+             "documentation of the stones."],
+            "the entire structure was dismantled from the foundation",
+            style="news", outlet="Deccan Chronicle", date="21 Jul 2019"), search=K_1, tag="rebuilt")
 B("రెండు వేల పన్నెండుకి, కీర్తినారాయణుడి గుడి మళ్ళీ నిలబడింది.",
   "Rendu vela pannenduki, Keerthinaaraayanudi gudi malli nilabadindhi.", 4, [
     P(K_0, "zoom_out"), P(K_PANO, "pan_left")], search=K_0, tag="rebuilt")
@@ -679,8 +683,9 @@ B("తలకాడుకి కొంచెం పైన, కావేరి మ
          "the camera pans very slowly along the weir; the dawn light stays steady to the end.",
          "slow pan right", "only water and mist move, the stones never move", "rushing water"))], tag="dam")
 B("దాని పేరు మాధవమంత్రి ఆనకట్ట. దాని కాలువే, తలకాడు పొలాలకి నీళ్ళు ఇస్తుంది.",
-  "Dhaani peru Maadhavamanthri aanakatta. Dhaani kaaluve, Thalakaadu polaalaki neellu isthundhi.", 5, [
-    F("india village farmer field", R_SUN, "pan_left"), P(R_SUN, "zoom_out")], tag="dam")
+  "Dhaani peru Maadhavamanthri aanakatta. Dhaani kaaluve, Thalakaadu polaalaki neellu isthundhi.", 5,
+  scene=MAP([(HEMMIGE, "MADHAVAMANTRI DAM", 0.4), (TALAKADU, "TALAKADU", 1.6)],
+            [[76.95, 12.15], [77.08, 12.25]], [(HEMMIGE, TALAKADU, 2.4)]), search=R_SUN, tag="dam")
 B("ఇంకో వింత. ఆ కాలువ ఒకప్పుడు ఊరి మధ్య నుంచి వెళ్ళేది. ఇసుక దెబ్బకి, దాని దారే మారిపోయింది.",
   "Inko vintha. Aa kaaluva okappudu oori madhya nunchi velledhi. Isuka dhebbaki, dhaani dhaare maaripoyindhi.", 5, [
     S("town", "a narrow stone-lined irrigation canal choked with drifted sand in a village lane", "sand in the canal",
@@ -910,6 +915,75 @@ B("నాలుగొందల ఏళ్ళుగా తలకాడు, ఆ మ
 B("ప్రపంచం దాచిన ఇలాంటి నిజమైన కథల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
   "Prapancham dhaachina ilaanti nijamaina kathala kosam, subscribe chesukondi.", 6, [
     P(V_WIDE, "zoom_out")])
+
+
+# ---------------------------------------------------------------- one photo, shown once (or as a different close-up)
+# Commons answered HTTP 429 for every further search on 2026-12-28, so the 19 photos above are all there is; a repeat
+# becomes a close-up cut of another part of the same photo ("#NN", top or bottom band), then an AI still.
+SLACK = {V_OLD: 25, V_DVARA: 25, V_PORCH: 25, V_WALL: 25, V_RELIEF: 25, K_PANO: 25, R_SUN: 25,
+         V_HDR1: 15, V_HDR2: 15, V_TOWER: 15, V_SHRINE: 15, K_1: 15, K_0: 15}
+ALT = {"V": ("temple", "the carved granite outer wall and pillared porch of an old Dravidian temple"),
+       "K": ("hoy", "the stepped brick tower and stone hall of a Hoysala Vishnu temple beside sand"),
+       "T": ("dunes", "old granite temple walls half buried in a pale sand dune"),
+       "R": ("river", "the wide Kaveri river at evening with a coracle boat")}
+KEY = {v: k[0] for k, v in globals().items() if isinstance(v, str) and v.startswith("File:") and k[:2] in
+       ("V_", "K_", "T_", "R_")}
+
+
+def _variants(f):
+    out = [f]
+    if f in SLACK:
+        out += [f"{f}#0", f"{f}#{SLACK[f]}"]
+    return out
+
+
+used = {}
+
+
+def _take(f):
+    for v in _variants(f):
+        if v not in used:
+            used[v] = 1
+            return v
+    return None
+
+
+for b in beats:
+    sc = b.get("scene") or {}
+    if sc.get("type") == "split":
+        for side in ("left", "right"):
+            got = _take(sc["split"][side]["search"])
+            if got:
+                sc["split"][side]["search"] = got
+new_beats_shots = []
+for i, b in enumerate(beats):
+    keep = []
+    for sh in b.get("shots", []):
+        f = sh.get("search")
+        if not (f or "").startswith("File:"):
+            keep.append(sh)
+            continue
+        got = _take(f)
+        if got:
+            sh["search"] = got
+            keep.append(sh)
+        elif sh.get("footage"):
+            sh.pop("pick", None)
+            sh["search"] = {"V": "Talakadu temple", "K": "Kirtinarayana temple", "T": "Talakadu sand",
+                            "R": "Kaveri river"}[KEY[f]]
+            keep.append(sh)
+        elif len(b.get("shots", [])) > 1 and keep:
+            continue
+        else:
+            pre, subj = ALT[KEY[f]]
+            keep.append(S(pre, subj, "a quiet moment at the site", "carved stone, sand, trees",
+                          ["wide shot, 24 mm lens", "medium shot, 50 mm lens", "low angle, 35 mm lens"][i % 3],
+                          motion=sh.get("motion", "zoom_in")))
+    if b.get("shots"):
+        b["shots"] = keep
+    first = keep[0] if keep else None
+    if first and first.get("search", "").startswith("File:") and len(first["search"]) <= 80:
+        b["search"] = first["search"]
 
 
 # ================================================================ PROOF TABLE
