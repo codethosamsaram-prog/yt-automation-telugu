@@ -66,9 +66,9 @@
   },
   "boards/2026-12-27.json": {
    "board_id": "gandikota",
-   "done": 9,
+   "done": 7,
    "total": 9,
-   "pct": 100,
+   "pct": 78,
    "ready": true
   },
   "boards/2026-12-28.json": {
