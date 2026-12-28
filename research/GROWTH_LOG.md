@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-28 11:35 (the 1971 phone call video asked for stock clips that show other countries and today)
+- Found: the script had 13 stock clip shots with loose search words. Looked up today, "courtroom" gives a US court and a Bangladesh protest, "old telephone" a US police chase. A wrong picture fails the video check (Matsya, Barbarika) and it is the owner's pick.
+- Changed (boards/2026-12-28.json, beats 48, 108, 114): two of these stock clips are gone (the drawn picture stays for the whole line), the third is now a drawn picture of a hand dialling an old telephone. 10 stock clips left; words, made clips and prompts unchanged.
+- Will see: no wrong stock clip of a court or telephone in this video's check. The other 10 are not proven (the search was too busy): the publisher check's look still decides.
+- Rejected: dropping all 13 (the top-up would add its own clips from looser words); a stricter search rule in ytauto/footage.py (not tried against past renders; worth doing when the search answers).
+
 ## 2026-12-28 09:35 (the Sangameswaram video said the same fact again in its third line)
 - Found: full videos lose viewers most in the first 30 s (still watching: Konark 60%, Roopkund 48%, Chandrayaan 27%). The next video to render said "under water, comes up in summer" in line 1 and again in line 3.
 - Changed (boards/2026-12-26.json, beat 3, both narration lines): now the size of it, for some months even the temple's tower cannot be seen (already in the claims, beats 98-101). Pictures and clips unchanged. One rule for this in SCRIPT_PLAYBOOK.

@@ -2043,14 +2043,6 @@
      "motion": "zoom_in",
      "label": "CONFESSION",
      "label_te": "నేరం ఒప్పుకోలు"
-    },
-    {
-     "footage": "courtroom",
-     "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in"
     }
    ]
   },
@@ -3729,14 +3721,6 @@
       "avoid": "a real person's face, recognisable faces, smartphones, computers, modern cars, modern buildings, readable text, logos, watermark, cartoon look, gore, blood, guns"
      },
      "motion": "zoom_in"
-    },
-    {
-     "footage": "old telephone",
-     "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in"
     }
    ],
    "seed_beat": 105
@@ -3887,12 +3871,19 @@
    "visual": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
    "shots": [
     {
-     "footage": "phone call",
-     "search": "File:Sansad Marg, a street in New Delhi, India 13.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right"
+     "still": {
+      "subject": "a man's right hand turning the round dial of an old black rotary telephone, the receiver held in the other hand",
+      "moment": "calling the office back on its real number to check",
+      "people": "only the two hands of an adult Indian man, white cotton shirt cuffs, no face visible",
+      "setting": "a plain wooden desk in a 1971 Indian office, a small paper diary with a handwritten number lying open beside the telephone",
+      "weather": "indoors, a calm morning",
+      "light": "soft daylight from a window on the left, gentle shadows on the desk",
+      "camera": "close-up from slightly above, 50 mm lens, the dial and the fingers sharp, background softly blurred",
+      "grade": "natural colours, warm and clean, a real photograph",
+      "details": "scratches on the black telephone body, a coiled cord, one finger inside a dial hole, grain of the old wood",
+      "avoid": "mobile phones, computers, modern push-button telephones, faces, extra fingers, readable text, banknotes"
+     },
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 111
