@@ -307,6 +307,10 @@
    "24h": {
     "views": 589,
     "age_h": 24
+   },
+   "48h": {
+    "views": 684,
+    "age_h": 48
    }
   }
  },
@@ -358,7 +362,12 @@
   "title": "భూమి ఆఖరి ఫోటో... ఒక్క చుక్క! | Pale Blue Dot, Voyager 1 Telugu #Shorts",
   "short": true,
   "published": "2026-12-27T14:00:15Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 78,
+    "age_h": 24
+   }
+  }
  },
  "KSOeuurfN8o": {
   "title": "ఏలియన్స్‌కి తెలుగులో నమస్తే! | Golden Record, Voyager 1 Telugu #Shorts",
@@ -382,6 +391,12 @@
   "title": "కృష్ణుడే తల నరికిన ఆ వీరుడు ఎవరు?! | Barbarika Mahabharatam Telugu Story",
   "short": false,
   "published": "2026-12-28T12:30:03Z",
+  "marks": {}
+ },
+ "DjYXq8kz6mQ": {
+  "title": "చిక్కు ప్రశ్నతో పెళ్లి గెలిచాడు! | Ghatotkacha's riddle wedding, Barbarika Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-28T14:00:16Z",
   "marks": {}
  }
 }
