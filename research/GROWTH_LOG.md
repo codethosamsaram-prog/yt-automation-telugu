@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-28 07:19 (Ramappa stopped at 1:10 to say who had written the story down)
+- Found: full videos lose viewers early (still watching at 0:30: Konark 60%, Roopkund 48%, Chandrayaan 27%). Ramappa, made and waiting in the queue, had two lines at about 1:10 about a report and in whose words the story is recorded.
+- Changed (boards/queue/ramappa.json, beats 18-19, both narration lines): one line now puts the two strange facts side by side, the other asks how a stone temple stands on sand. Same facts, 8 of 8 clips kept.
+- Will see: share still watching at 1:00 on Ramappa against Konark and Roopkund. Two lines, so only a hint.
+- Rejected: a code change for Barbarika's unrelated beach picture (the run log shows it was the AI picture itself, already replaced); Lepakshi and no-sleep openings (read, fine).
+
 ## 2026-12-28 01:18 (the Gandikota script gave away at 0:40 that its big question has no answer)
 - Found: full videos lose most viewers early (still watching at 0:30: Konark 60%, Roopkund 48%, Chandrayaan 27%). The next-but-one video asks why six idols would not melt, and line 11 then said it is "a mystery to this day".
 - Changed (boards/2026-12-27.json, beat 10, both narration lines): now asks what became of the melting plan (the answer comes at beats 111-113). Clips, pictures, claims unchanged; the honest "his book has no answer" stays near the end. One rule for it in SCRIPT_PLAYBOOK.
