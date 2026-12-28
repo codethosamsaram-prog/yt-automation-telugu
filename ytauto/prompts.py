@@ -32,7 +32,9 @@ _OLD_ERA = __import__("re").compile(
     r"\b(ancient|medieval|mughal|vijayanagara|kakatiya|chola|maurya|gupta|british raj|colonial|victorian|vedic|"
     r"epic|mahabharata|ramayana|stone age|bronze age|king|queen|emperor|nizam|sultan|maharaja)\b", 2)  # 2 = IGNORECASE
 PERIOD = ("modern clothes on people of the past: business suits, neckties, jeans, T-shirts, hoodies, sneakers, "
-          "wristwatches, modern eyeglasses, zips, plastic, phones")
+          "wristwatches, modern eyeglasses, zips, plastic, phones, pencils or ballpoint pens (use palm-leaf and a "
+          "reed or quill stylus), spiky, gelled or fashion haircuts (use long tied hair or a topknot), corrugated "
+          "metal or tin roofs, steel or glass structures")
 
 
 def period_avoid(s: dict) -> str:
