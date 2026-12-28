@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-29 01:18 (a Talakadu Short began with "but the story did not stop here")
+- Found: Shorts bring most subscribers (14 from about 14,400 views) and are seen by strangers. The first Short of Talakadu, next new script in the queue, opened on "But the story did not stop here", which means nothing to them; the writer did not warn. Also checked search: the waiting and queued titles, search words and Short titles already carry the names with "Telugu".
+- Changed (boards/queue/temples-under-sand.json, beats 20-21, both narration lines): now "one nose jewel changed a town's fate, they say", and "the king" is the Mysore king. Same legend claim; no made clips yet, pictures unchanged. ytauto/writer.py now warns on a Short that starts with "but".
+- Will see: share watched of this Short against the video's other 3. Small numbers, a hint only.
+- Rejected: new titles or search words (nothing clearly missing); other Short openings (only this one had the fault).
+
 ## 2026-12-28 23:25 (three new stories like the hidden painting the owner marked)
 - Found: full videos hold few viewers (30 s: Konark 61%, Roopkund 45%) and the owner's taste is our best topic guide; his "More like this" mark on the hidden painting had no new stories yet.
 - Changed (data/picks/pool.json): 3 true stories with the same pull (two gold medals dissolved in acid, seed guards who starved, palace treasure on the run), looked for on YouTube itself in English and Telugu. They come in a next mail. Facts are leads; the writer proves them.
