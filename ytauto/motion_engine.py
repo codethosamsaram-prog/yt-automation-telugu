@@ -40,13 +40,13 @@ def _more_searches(board: dict[str, Any]) -> list[str]:
     return list(dict.fromkeys(q for q in out if q))
 
 def _transition(i: int, scene: dict, prev: dict | None) -> str:
-    """Transitions carry meaning: paper = new document, burn = into the archive, fade = reflective, whip = jump."""
+    """Transitions carry meaning: focus = new document, burn = into the archive, fade = reflective, whip = jump."""
     if i == 0:
         return "cut"
     if scene["type"] == "chapter":
         return "fade"
     if scene["type"] == "document":
-        return "paper"
+        return "focus"
     if scene.get("photo", {}).get("era") == "archival" and (prev or {}).get("photo", {}).get("era") != "archival":
         return "burn"
     return "whip" if i % 3 else "fade"
@@ -207,7 +207,7 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
         elif b.get("scene"):
             spec = dict(b["scene"])
             kind = spec.pop("type")
-            scene = {"type": kind, **base, "background": spec.pop("background", "desk" if kind == "document" else "grid")}
+            scene = {"type": kind, **base, "background": spec.pop("background", "grid")}
             if kind == "document" and "fact" in spec:
                 scene["fact"] = spec.pop("fact")
             if kind in spec:
@@ -416,7 +416,7 @@ def _cuts(scenes: list[dict]) -> None:
     fades, ~100 animated transitions a video, the "template" look editors warn about. Modern films are nearly all
     hard cuts and keep dissolves/fades for time jumps (Cutting, DeLong & Brunick 2011, Psychology of Aesthetics,
     Creativity, and the Arts 5(2)); a plain cut on continuing sound goes unnoticed (Smith & Henderson 2008).
-    Kept: chapter fade, document paper, archive burn; a whip only where energy is high (hook, climax), WHIP_GAP
+    Kept: chapter fade, document focus pull, archive burn; a whip only where energy is high (hook, climax), WHIP_GAP
     apart; a fade into the last 2 scenes (the closing thought). MOTION_TRANSITIONS=classic restores the old mix."""
     import os
     if os.getenv("MOTION_TRANSITIONS", "cuts") == "classic":

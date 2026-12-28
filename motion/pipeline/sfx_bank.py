@@ -1,5 +1,6 @@
-"""Foley bank. Since 2026-12-22 the 10 committed wavs in motion/public/sfx are REAL recordings from wyzowl/sfx-kit (CC0, research/sfx_kit_import.py); the synth functions below only fill in a missing file. Originally synthesized (royalty-free): whoosh, whoosh_soft, paper_slide, shutter, ui_pop, marker, tick,
-tick_low, bass_hit. Written to motion/public/sfx/*.wav once; Remotion's timeline.ts places them."""
+"""Foley bank. Since 2026-12-22 the committed wavs in motion/public/sfx are REAL recordings from wyzowl/sfx-kit (CC0, research/sfx_kit_import.py); the synth functions below only fill in a missing file. Originally synthesized (royalty-free): shutter, ui_pop, marker, tick,
+tick_low, bass_hit. Written to motion/public/sfx/*.wav once; Remotion's timeline.ts places them.
+Owner 2026-12-28: whoosh, whoosh_soft, riser and paper_slide were removed. Do not bring them back."""
 
 from __future__ import annotations
 
@@ -32,22 +33,6 @@ def _t(sec: float) -> np.ndarray:
 
 def _noise(n: int, seed: int) -> np.ndarray:
     return np.random.default_rng(seed).normal(0, 1, n)
-
-
-def whoosh(soft: bool = False) -> np.ndarray:
-    d = 0.55 if soft else 0.45
-    t = _t(d)
-    env = np.sin(np.pi * t / d) ** (3 if soft else 2)
-    lo, hi = _band(_noise(len(t), 1), 200, 1500), _band(_noise(len(t), 2), 1500, 6000)
-    sweep = np.sin(np.pi * t / d)
-    return (lo * (1 - sweep) + hi * sweep * (0.6 if soft else 1.0)) * env * (0.5 if soft else 1)
-
-
-def paper_slide() -> np.ndarray:
-    t = _t(0.5)
-    grain = _band(_noise(len(t), 3), 1200, 9000)
-    flutter = 0.6 + 0.4 * np.abs(np.sin(2 * np.pi * 23 * t))
-    return grain * flutter * np.exp(-t / 0.25) * np.minimum(1, t / 0.02)
 
 
 def shutter() -> np.ndarray:
@@ -84,25 +69,11 @@ def bass_hit() -> np.ndarray:
     return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.5) + _noise(len(t), 8) * np.exp(-t / 0.005) * 0.2
 
 
-def riser() -> np.ndarray:
-    """1.6 s tension swell into a reveal: filtered noise opening up + a rising sine, cut dead at the end
-    (the reveal's bass hit lands right there)."""
-    t = _t(1.6)
-    prog = t / 1.6
-    noise = _noise(len(t), 9)
-    dark, bright = _band(noise, 200, 900), _band(noise, 900, 6000)
-    swell = (dark * (1 - prog) + bright * prog) * prog ** 2.2
-    tone = np.sin(2 * np.pi * np.cumsum(110 * 2 ** (prog * 1.5)) / SR) * prog ** 3 * 0.5
-    sig = swell / (np.abs(swell).max() + 1e-9) * 0.8 + tone
-    sig[-int(0.015 * SR):] *= np.linspace(1, 0, int(0.015 * SR))
-    return sig / np.abs(sig).max() * 0.7
+AMB_S = 12.0
 
 
 # ---- ambience beds (owner 2026-12-19 "find new techniques"): place sound under the picture. 12 s seamless loops,
 # chosen per scene by keywords in its shot description (build._ambience), played far under the voice.
-AMB_S = 12.0
-
-
 def _loop(sig: np.ndarray, fade: float = 1.5) -> np.ndarray:
     """Seamless loop: the tail is crossfaded into the head (equal power)."""
     n = int(fade * SR)
@@ -188,7 +159,7 @@ AMBIENCE = {"wind": amb_wind, "water": amb_water, "rain": amb_rain, "fire": amb_
             "temple": amb_temple}
 
 
-BANK = {"riser": riser, "whoosh": lambda: whoosh(), "whoosh_soft": lambda: whoosh(True), "paper_slide": paper_slide, "shutter": shutter,
+BANK = {"shutter": shutter,
         "ui_pop": ui_pop, "marker": marker, "tick": lambda: tick(), "tick_low": lambda: tick(True), "bass_hit": bass_hit}
 
 

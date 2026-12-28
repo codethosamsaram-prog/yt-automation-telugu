@@ -28,7 +28,8 @@ export const Highlight = z.object({
 export const Document = z.object({
   src: z.string(),
   highlights: z.array(Highlight).default([]),
-  headline: z.string().optional(), // crisp vector headline cut-out above the scan
+  dark: z.boolean().optional(), // our own dark proof card (fact_sheet.py); a real scan is light
+  headline: z.string().optional(), // small amber title above the card
   aspect: z.number().positive().optional(), // width/height of the page image (a news clipping is wide): the card follows it
 });
 
@@ -86,7 +87,7 @@ export const Scene = z.object({
   type: z.enum(["photo", "story", "document", "map", "split", "checklist", "chapter"]),
   durationInFrames: z.number().int().positive(), // written by build.py from the narration length
   background: z.enum(["grid", "desk", "topo", "none"]).default("grid"),
-  transitionIn: z.enum(["cut", "whip", "paper", "burn", "fade"]).default("whip"),
+  transitionIn: z.enum(["cut", "whip", "focus", "burn", "fade"]).default("whip"),
   badge: z.string().max(32).optional(), // 2-4 English words, uppercase
   reveal: z.boolean().default(false), // bass hit at the start
   ambience: z.enum(["wind", "water", "rain", "fire", "night", "temple"]).optional(), // bed under the scene (sfx/amb_*.wav)

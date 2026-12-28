@@ -6,7 +6,7 @@ import { C, expoOut, marker, oswald, POP } from "../theme";
 
 type D = z.infer<typeof Document>;
 
-/** Layer B+C: a real document scan on the desk; yellow marker sweeps; the camera leans toward each highlight. */
+/** Layer B+C: a proof card (dark, straight, rounded: no paper look, owner 2026-12-28) or a real scan; yellow marker sweeps; the camera leans toward each highlight. */
 export const DocumentHighlight: React.FC<{ doc: D; duration: number }> = ({ doc, duration }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
@@ -29,8 +29,9 @@ export const DocumentHighlight: React.FC<{ doc: D; duration: number }> = ({ doc,
 
   return (
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
-      <div style={{ transform: `translate(${tall ? 0 : tx * lean}px, ${ty * lean}px) scale(${zoom}) rotate(-1.5deg)`, position: "relative" }}>
-        <div style={{ width: W, height: H, background: C.paper, boxShadow: "0 40px 80px rgba(0,0,0,0.6), 0 8px 18px rgba(0,0,0,0.45)",
+      <div style={{ transform: `translate(${tall ? 0 : tx * lean}px, ${ty * lean}px) scale(${zoom})`, position: "relative" }}>
+        <div style={{ width: W, height: H, background: doc.dark ? "#10141B" : C.paper, borderRadius: 22,
+          boxShadow: "0 40px 90px rgba(0,0,0,0.65), 0 0 0 2px rgba(255,255,255,0.14)",
           position: "relative", overflow: "hidden" }}>
           <Img src={staticFile(doc.src)} style={{ width: "100%", height: "100%", objectFit: "contain", filter: "contrast(1.05)" }} />
           {doc.highlights.map((h, i) => {
@@ -38,17 +39,17 @@ export const DocumentHighlight: React.FC<{ doc: D; duration: number }> = ({ doc,
             return (
               <div key={i} style={{
                 position: "absolute", left: `${h.x * 100}%`, top: `${h.y * 100}%`, width: `${h.w * prog * 100}%`,
-                height: `${h.h * 100}%`, background: C.marker, mixBlendMode: "multiply", borderRadius: 6,
-                transform: "skewX(-6deg)",
+                height: `${h.h * 100}%`, background: doc.dark ? "rgba(250,204,21,0.36)" : C.marker,
+                mixBlendMode: doc.dark ? "screen" : "multiply", borderRadius: 6,
               }} />
             );
           })}
         </div>
         {doc.headline && (
           <div style={{
-            position: "absolute", top: -70, left: -40, padding: "14px 26px", background: C.ink, color: "#fff",
+            position: "absolute", top: -78, left: 4, color: C.badge,
             fontFamily: oswald, fontWeight: 700, fontSize: 52, textTransform: "uppercase", letterSpacing: 1,
-            transform: `rotate(-3deg) scale(${head})`, boxShadow: "0 18px 30px rgba(0,0,0,0.5)",
+            opacity: head, transform: `translateY(${(1 - head) * 16}px)`, textShadow: "0 3px 14px rgba(0,0,0,0.9)",
           }}>{doc.headline}</div>
         )}
       </div>

@@ -1,7 +1,7 @@
-"""Typeset a real source excerpt as a document page, and return exact highlight boxes for chosen sentences.
+"""Typeset a real source excerpt as a dark proof card, and return exact highlight boxes for chosen sentences.
 
 Used when no scan of a real document is available: it's honest (the text is quoted from the cited source
-and the source is printed on the page), and the marker sweeps land exactly on the sentence.
+and the source is printed on the card), and the marker sweeps land exactly on the sentence.
 
     python -m pipeline.fact_sheet  # writes examples/assets/fact_sheet.jpg + prints highlight boxes
 """
@@ -12,13 +12,13 @@ import json
 import platform
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFont
 
 
 def _font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont:
-    cands = (["C:/Windows/Fonts/courbd.ttf" if bold else "C:/Windows/Fonts/cour.ttf"] if platform.system() == "Windows"
-             else ["/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf" if bold
-                   else "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"])
+    cands = (["C:/Windows/Fonts/segoeuib.ttf" if bold else "C:/Windows/Fonts/segoeui.ttf"] if platform.system() == "Windows"
+             else ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold
+                   else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"])
     for c in cands:
         if Path(c).exists():
             return ImageFont.truetype(c, size)
@@ -57,6 +57,10 @@ def _wrap(d: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont, width
     return lines + ([cur] if cur else [])
 
 
+# Owner 2026-12-28: no paper look (cream sheet, typewriter letters, paper grain). One dark card, amber accent.
+CARD, TITLE, BODY, DIM, ACCENT = (16, 20, 27), (255, 255, 255), (232, 236, 242), (156, 166, 180), (250, 204, 21)
+
+
 def _marks(lines: list[str], highlight: list[str]) -> list[tuple[int, int] | None]:
     """Per line, the letters (from, to) that belong to a highlighted sentence. 2026-12-24: only lines lying WHOLLY inside the
     sentence were marked, so 25 of 164 cards had no marker at all and many a half one."""
@@ -87,22 +91,21 @@ def news(title: str, source: str, paragraphs: list[str], highlight: list[str], o
     highlighted). Plain typeset text, never the outlet's logo or design: the outlet's NAME, the date, the headline and
     lead quoted verbatim, the source printed under it (the same honesty rule as the fact sheet)."""
     W, H = size
-    img = Image.new("RGB", size, (250, 249, 245))
+    img = Image.new("RGB", size, CARD)
     d = ImageDraw.Draw(img)
     m, y = 80, 70
-    d.text((m, y), outlet.upper(), font=_serif(34, True), fill=(20, 20, 20))
+    d.text((m, y), outlet.upper(), font=_font(34, True), fill=ACCENT)
     if date:
         dw = d.textlength(date, font=_serif(24))
-        d.text((W - m - dw, y + 8), date, font=_serif(24), fill=(110, 110, 110))
+        d.text((W - m - dw, y + 8), date, font=_serif(24), fill=DIM)
     y += 60
-    d.line([(m, y), (W - m, y)], fill=(20, 20, 20), width=3)
-    d.line([(m, y + 7), (W - m, y + 7)], fill=(20, 20, 20), width=1)
+    d.line([(m, y), (W - m, y)], fill=ACCENT, width=3)
     y += 40
     hf, line_h = _serif(54, True), 64
     boxes: list[dict] = []
     lines = _wrap(d, title, hf, W - 2 * m)
     for line, mark in zip(lines, _marks(lines, highlight)):
-        d.text((m, y), line, font=hf, fill=(15, 15, 15))
+        d.text((m, y), line, font=hf, fill=TITLE)
         if mark:
             boxes.append(_box(d, line, mark, hf, m, y + 4, line_h - 2, W, H))
         y += line_h
@@ -114,13 +117,13 @@ def news(title: str, source: str, paragraphs: list[str], highlight: list[str], o
     for para in paragraphs:
         lines = _wrap(d, para, bf, W - 2 * m)
         for line, mark in zip(lines, _marks(lines, highlight)):
-            d.text((m, y), line, font=bf, fill=(45, 45, 45))
+            d.text((m, y), line, font=bf, fill=BODY)
             if mark:
                 boxes.append(_box(d, line, mark, bf, m, y + 2, line_h - 4, W, H))
             y += line_h
         y += 22
     for line in _wrap(d, f"Source: {source}", _font(22), W - 2 * m)[:2]:
-        d.text((m, min(y + 10, H - 40)), line, font=_font(22), fill=(100, 100, 100))
+        d.text((m, min(y + 10, H - 40)), line, font=_font(22), fill=DIM)
         y += 30
     y -= 30
     hc = min(H, max(620, y + 90))                     # a clipping is as tall as its text, not a blank page
@@ -135,7 +138,7 @@ def make(title: str, source: str, paragraphs: list[str], highlight: list[str], o
     """The words fill the page (2026-12-24): fixed 30 px letters left two thirds of the paper blank and could not be read on
     a phone, and a title over 44 letters ran off the edge. Now the biggest letters that fit; long titles wrap."""
     W, H = size
-    img = Image.new("RGB", size, (243, 238, 226))
+    img = Image.new("RGB", size, CARD)
     d = ImageDraw.Draw(img)
     m, top = 80, 96
     width = W - 2 * m
@@ -150,15 +153,15 @@ def make(title: str, source: str, paragraphs: list[str], highlight: list[str], o
             break
     y = top
     for line in titles:
-        d.text((m, y), line, font=head, fill=(25, 25, 25))
+        d.text((m, y), line, font=head, fill=TITLE)
         y += head_h
     y += 14
-    d.line([(m, y), (W - m, y)], fill=(40, 40, 40), width=3)
+    d.line([(m, y), (m + 180, y)], fill=ACCENT, width=6)
     y += 40
     boxes = []
     for lines in paras:
         for line, mark in zip(lines, _marks(lines, highlight)):
-            d.text((m, y), line, font=body, fill=(30, 30, 30))
+            d.text((m, y), line, font=body, fill=BODY)
             if mark:
                 boxes.append(_box(d, line, mark, body, m, y - 2, line_h - 4, W, H))
             y += line_h
@@ -166,11 +169,8 @@ def make(title: str, source: str, paragraphs: list[str], highlight: list[str], o
     # Right under the text, not at the page foot: the bottom ~20% of the frame is the caption band.
     y += 10
     for line in src:
-        d.text((m, min(y, H - 44)), line, font=small, fill=(90, 90, 90))
+        d.text((m, min(y, H - 44)), line, font=small, fill=DIM)
         y += 38
-    # a little paper texture
-    noise = Image.effect_noise(size, 18).convert("L").filter(ImageFilter.GaussianBlur(0.6))
-    img = Image.composite(img, Image.new("RGB", size, (228, 221, 205)), noise.point(lambda v: 255 - v // 6))
     hc = min(H, max(1030, y + 50))        # never flatter than this: a wider card would be cut at the sides of a Short
     for b in boxes:
         b["y"], b["h"] = b["y"] * H / hc, b["h"] * H / hc

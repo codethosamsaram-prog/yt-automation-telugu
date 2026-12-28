@@ -447,21 +447,6 @@ def piano_track(path: Path, chords: list[list[int]], bar: float, pattern: list[i
     return path
 
 
-def soft_whoosh(path: Path) -> Path:
-    """Airy band-passed sweep (~300 Hz -> 4 kHz -> 300 Hz), no top-end hiss: QA's spectrogram caught the old
-    broadband version smearing noise up to 19 kHz."""
-    n = int(0.6 * SR)
-    t = np.arange(n) / SR
-    noise = np.random.default_rng(3).normal(0, 1, n)
-    env = np.sin(np.pi * np.clip(t / 0.6, 0, 1)) ** 3
-    sweep = np.sin(np.pi * t / 0.6)  # 0 -> 1 -> 0: how bright the band is
-    dark, bright = _lowpass(noise, 70), _lowpass(noise, 6) - _lowpass(noise, 70)
-    sig = (dark * (1 - sweep) * 3 + bright * sweep * 1.2) * env
-    sig = _band(_reverb(sig / np.abs(sig).max(), 1.0, 0.25, 4), 150, 5000)
-    _write_wav(path, sig / np.abs(sig).max() * 0.5)
-    return path
-
-
 def _band(x: np.ndarray, lo: float, hi: float) -> np.ndarray:
     """Zero-phase FFT band-pass with smooth (raised-cosine, one octave) skirts."""
     f = np.fft.rfftfreq(len(x), 1 / SR)
@@ -616,7 +601,7 @@ def ensure_assets() -> dict[str, Path]:
         if not p.exists():
             fn(p)
         out[name] = p
-    for name, fn in (("soft_whoosh", soft_whoosh), ("bass_swell", bass_swell)):
+    for name, fn in (("bass_swell", bass_swell),):
         p = SFX_DIR / f"{name}.wav"
         if not p.exists():
             fn(p)
@@ -633,9 +618,9 @@ def pick_music() -> Path:
 
 
 def sfx_track(board: dict[str, Any], total: float, work: Path) -> Path:
-    """Soft whoosh + bass swell into each chapter card, a swell under reveals, a light whoosh on callouts."""
+    """A bass swell into each chapter card and under reveals. No whoosh (owner 2026-12-28)."""
     assets = ensure_assets()
-    clips = {k: _read(assets[k]) for k in ("soft_whoosh", "bass_swell")}
+    clips = {k: _read(assets[k]) for k in ("bass_swell",)}
     track = np.zeros(int((total + 3) * SR), np.float32)
     cues = []
 
@@ -649,12 +634,9 @@ def sfx_track(board: dict[str, Any], total: float, work: Path) -> Path:
     for i, b in enumerate(beats):
         if i and b["chapter"] != beats[i - 1]["chapter"]:
             card = b["start"] - A.get("chapter_pause", 0.55)
-            put("soft_whoosh", card - 0.45, 0.6)
             put("bass_swell", card - 0.9, 0.7)
         elif b.get("reveal"):
             put("bass_swell", b["start"] - 0.6, 0.5)
-        if b.get("callout"):
-            put("soft_whoosh", b["start"] - 0.2, 0.28)
     out = work / "sfx.wav"
     _write_wav(out, track[: int(total * SR)])
     board["sfx_cues"] = cues

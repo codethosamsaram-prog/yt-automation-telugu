@@ -15,19 +15,14 @@ const Whip: React.FC<TransitionPresentationComponentProps<NoProps>> = ({ childre
   );
 };
 
-/** Paper flip: the new page swings in around its left edge over the old one (new evidence). */
-const Paper: React.FC<TransitionPresentationComponentProps<NoProps>> = ({ children, presentationProgress: p, presentationDirection }) => {
-  if (presentationDirection === "exiting") {
-    return <AbsoluteFill style={{ filter: `brightness(${1 - 0.5 * p})` }}>{children}</AbsoluteFill>;
-  }
-  const angle = (1 - p) * -95;
-  return (
-    <AbsoluteFill style={{ perspective: 2400 }}>
-      <AbsoluteFill style={{ transform: `rotateY(${angle}deg)`, transformOrigin: "left center",
-        boxShadow: `0 0 ${80 * (1 - p)}px rgba(0,0,0,0.8)` }}>{children}</AbsoluteFill>
-    </AbsoluteFill>
+/** Focus pull into a proof card: the picture softens and the card comes sharp over it. Silent. Replaced the paper page
+ *  flip (owner 2026-12-28: no paper editing). */
+const Focus: React.FC<TransitionPresentationComponentProps<NoProps>> = ({ children, presentationProgress: p, presentationDirection }) =>
+  presentationDirection === "exiting" ? (
+    <AbsoluteFill style={{ filter: `blur(${14 * p}px) brightness(${1 - 0.4 * p})` }}>{children}</AbsoluteFill>
+  ) : (
+    <AbsoluteFill style={{ opacity: p, filter: `blur(${14 * (1 - p)}px)`, transform: `scale(${1.05 - 0.05 * p})` }}>{children}</AbsoluteFill>
   );
-};
 
 /** Film burn: warm light leak blooms over a crossfade (into an archival era). */
 const Burn: React.FC<TransitionPresentationComponentProps<NoProps>> = ({ children, presentationProgress: p, presentationDirection }) => {
@@ -51,7 +46,7 @@ const make = (component: React.FC<TransitionPresentationComponentProps<NoProps>>
 export const presentationFor = (kind: string): TransitionPresentation<any> => {
   switch (kind) {
     case "whip": return make(Whip);
-    case "paper": return make(Paper);
+    case "focus": return make(Focus);
     case "burn": return make(Burn);
     default: return fade();
   }

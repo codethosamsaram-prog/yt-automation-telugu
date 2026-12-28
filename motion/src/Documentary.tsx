@@ -135,7 +135,7 @@ export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
     const lift = 1 + 0.33 * Math.max(0, Math.min(1, (energyAt(f) - 1) / 0.4)) * (1 - talk);
     return (1 - (1 - props.musicDuck) * talk) * lift * revealDip(f);
   };
-  // "silence before the payoff": the music drops to 20 % over the 0.7 s before each reveal lands (under the riser),
+  // "silence before the payoff": the music drops to 20 % over the 0.7 s before each reveal lands (no riser since 2026-12-28),
   // then returns over 0.4 s with the hit. Tense music drives suspense arousal (Bente et al. 2022, skin conductance);
   // the drop makes the reveal's hit the loudest moment around it.
   const reveals = props.scenes.flatMap((s, i) => (s.reveal && i > 0 ? [starts[i] + T] : []));

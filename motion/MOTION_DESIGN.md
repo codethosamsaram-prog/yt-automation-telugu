@@ -36,12 +36,12 @@ edge ever shows.
 **Visual resets every 2.5–3.5 s** happen inside a scene too (pin drops, highlight sweeps, checklist
 items), so a 9 s map shot still has three micro-events. This is the main thing that keeps a 12-minute video moving.
 
-**Transitions carry meaning.** Whip-pan = jump in place or time. Paper flip = a new document or
+**Transitions carry meaning.** Whip-pan = jump in place or time. Focus pull (never a paper flip, owner 2026-12-28) = a new document or
 evidence. Film burn = into an archival era. Fade = reflective beat. The audience learns the
 grammar within a minute and anticipates it.
 
-**Sound design is the glue.** Every visual event has a sound, scaled to its importance: whoosh
-(whip), paper slide (flip), shutter (archival photo lands), UI pop (badge/pin), typewriter tick
+**Sound design is the glue.** A visual event may have a sound, scaled to its importance. **Never a
+whoosh, a rising swell or a paper slide (owner 2026-12-28).** Shutter (archival photo lands), UI pop (badge/pin), typewriter tick
 (checklist item), marker squeak-tick (highlighter), deep bass hit (reveal), all 12–20 dB under the
 voice. The cue list is **derived from the scene JSON**, not edited by hand, so picture and sound can never
 drift apart.
@@ -53,7 +53,7 @@ modern scenes stay clean. That contrast tells the viewer "then vs now" without a
 
 - **0:00–0:08 hook:** a parallax hero image, a bass hit on the paradox line, and a badge carrying the question.
 - **0:08–0:45:** the promise. Map or document evidence that sets the stakes; resets every ~3 s.
-- **Each chapter (~2 min):** open on a paper-flip into a document highlight. Middle: map routes and
+- **Each chapter (~2 min):** open on a focus pull into a document highlight. Middle: map routes and
   a split comparison. Close: a checklist or reveal with a bass hit and a whip into the next chapter.
 - **Every 60–90 s:** a pattern change of scene type, so no two adjacent scenes share a layout.
 - **Last 30 s:** callback to the hook image (same parallax planes, reversed move) for closure.

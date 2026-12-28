@@ -68,7 +68,7 @@
   },
   {
    "type": "document",
-   "transitionIn": "paper",
+   "transitionIn": "focus",
    "background": "desk",
    "badge": "THE ONLY DEFENCE",
    "document": {

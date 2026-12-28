@@ -345,6 +345,9 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
 
 ## OWNER'S STANDING RULES (2026-11-30): every video, until he changes them
 
+- **Editing (owner 2026-12-28): no whoosh and no paper look.** No whoosh, rising swell or paper-slide sound, no page flip, no cream paper
+  sheet. Proof cards are dark with an amber accent and come in with a silent focus pull (`transitions.tsx` Focus, `fact_sheet.py`).
+
 1. **Length: 10+ minutes, always.** 1,300-1,500 Telugu words (owner 2026-12-18: the Kiran AI voice reads ~1.95 words/s incl. cards, 969 words rendered only 8.3 min; the writer refuses under 1,250 and warns under 1,300), 95-150 beats, 5-7 chapters (the writer refuses less).
 2. **Full details of the subject.** Cover it completely: origin/legend, history, names and meanings, the people
    who run it, unusual facts, the main event minute by minute, aftermath, open mystery. Every fact sourced.
