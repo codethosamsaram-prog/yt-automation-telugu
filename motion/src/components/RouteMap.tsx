@@ -67,13 +67,17 @@ export const RouteMap: React.FC<{ map: M; duration: number }> = ({ map, duration
 
   // where each pin's name goes: above the pin; if it would cover another name or pin, higher, else below the pin.
   // (12 of 60 maps in the coming scripts had one name on top of another, 2026-12-26.) Lowest pin first, so lines go up.
+  // A name near the right edge slides left so it stays on screen: in a Short "DEFENCE COLONY: THE MONEY" showed as
+  // "DEFENCE COLO" (2026-12-28). The edges allow for both slow zooms (the map's 8 % and the scene's 6 %) and its drift.
   const labels = useMemo(() => {
+    const edge = (width / 2) * (1 - 1 / 1.145) + 20;
     const at = map.pins.map((p) => project(p.lonlat as [number, number]) ?? [0, 0]);
     const taken = at.map(([x, y]) => [x - 10, y - 10, x + 10, y + 10]);   // the pin dots
     const top: number[] = [];                                              // box top, relative to its pin
+    const left = map.pins.map((p, i) => Math.max(edge - at[i][0], Math.min(-8, width - edge - at[i][0] - (p.label.length * 19 + 32))));
     map.pins.map((_, i) => i).sort((a, b) => at[b][1] - at[a][1]).forEach((i) => {
       const [x, y] = at[i];
-      const box = (dy: number) => [x - 8, y + dy, x + map.pins[i].label.length * 19 + 24, y + dy + 50];
+      const box = (dy: number) => [x + left[i], y + dy, x + left[i] + map.pins[i].label.length * 19 + 32, y + dy + 50];
       const free = (dy: number) => {
         const [x0, y0, x1, y1] = box(dy);
         return y0 > 60 && y1 < height - 40 && taken.every(([a, b, c, d]) => x1 <= a || c <= x0 || y1 <= b || d <= y0);
@@ -81,8 +85,8 @@ export const RouteMap: React.FC<{ map: M; duration: number }> = ({ map, duration
       top[i] = [-108, -166, -224, 30, 88, -282].find(free) ?? -108;
       taken.push(box(top[i]));
     });
-    return top;
-  }, [map, project, height]);
+    return { top, left };
+  }, [map, project, width, height]);
 
   // slow expo push toward the action
   const zoom = 1 + 0.08 * interpolate(frame, [0, duration], [0, 1], { easing: expoOut });
@@ -148,13 +152,13 @@ export const RouteMap: React.FC<{ map: M; duration: number }> = ({ map, duration
           const s = spring({ frame: frame - Math.round(p.at * fps), fps, config: POP });
           const [x, y] = project(p.lonlat) ?? [0, 0];
           const pulse = ((t - p.at) % 1.6) / 1.6;
-          const top = labels[i];
+          const top = labels.top[i], left = labels.left[i];
           return (
             <g key={`${names}${i}`} transform={`translate(${x},${y}) scale(${s})`}>
               {names ? (
                 <>
-                  <rect x={-8} y={top} width={p.label.length * 19 + 32} height={50} rx={6} fill="rgba(9,9,11,0.82)" />
-                  <text x={8} y={top + 34} fill="#fff" fontFamily={inter} fontWeight={800} fontSize={30}>{p.label}</text>
+                  <rect x={left} y={top} width={p.label.length * 19 + 32} height={50} rx={6} fill="rgba(9,9,11,0.82)" />
+                  <text x={left + 16} y={top + 34} fill="#fff" fontFamily={inter} fontWeight={800} fontSize={30}>{p.label}</text>
                 </>
               ) : (
                 <>

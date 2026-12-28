@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-28 13:20 (place names on maps ran off the edge of the phone screen in Shorts)
+- Found: Shorts bring nearly all views and subscribers (14 from about 14,400). Test pictures of the next 1971 video's Short maps showed "DEFENCE COLO" and "PARLIA" instead of the full names; a few other coming maps had names slightly past the edge.
+- Changed (motion/src/components/RouteMap.tsx): a name that would cross the right edge now slides left and stays whole. Test pictures drawn before and after, upright and wide. A plain mistake fix; words, clips and the thumbnail test untouched.
+- Will see: look at the map in the 1971 call's Short 2 after its render. Share watched against its other Shorts is only a hint.
+- Rejected: rewriting more openings (done three times today, the next ones read fine); more Short first lines (reworked on 26 and 27 Dec, nothing clearly weak); shortening the names in one script (would not fix the next map).
+
 ## 2026-12-28 11:35 (the 1971 phone call video asked for stock clips that show other countries and today)
 - Found: the script had 13 stock clip shots with loose search words. Looked up today, "courtroom" gives a US court and a Bangladesh protest, "old telephone" a US police chase. A wrong picture fails the video check (Matsya, Barbarika) and it is the owner's pick.
 - Changed (boards/2026-12-28.json, beats 48, 108, 114): two of these stock clips are gone (the drawn picture stays for the whole line), the third is now a drawn picture of a hand dialling an old telephone. 10 stock clips left; words, made clips and prompts unchanged.
