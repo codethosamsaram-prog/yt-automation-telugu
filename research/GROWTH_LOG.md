@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-29 03:25 (Talakadu stopped at about 1:30 to give distances)
+- Found: full videos lose viewers early (still watching at 0:30: 36-61%, target 65%). Talakadu, the next new script, had "45 km from Mysore, Srirangapatnam next to it" at about 1:30, which also sounded as if Srirangapatna is next to Talakadu.
+- Changed (boards/queue/temples-under-sand.json, beat 17, both narration lines): now a story line, he came to Talakadu and there his throne was shaken. The map stays; the unused distance claim removed. No clips were made yet.
+- Will see: share still watching at 1:30 on this video. One line, so hardly measurable.
+- Rejected: more real photos for it (Wikimedia refused our searches, and its good Talakadu photos are already used in many cuts); new titles or search words (the coming videos carry them).
+
 ## 2026-12-29 01:18 (a Talakadu Short began with "but the story did not stop here")
 - Found: Shorts bring most subscribers (14 from about 14,400 views) and are seen by strangers. The first Short of Talakadu, next new script in the queue, opened on "But the story did not stop here", which means nothing to them; the writer did not warn. Also checked search: the waiting and queued titles, search words and Short titles already carry the names with "Telugu".
 - Changed (boards/queue/temples-under-sand.json, beats 20-21, both narration lines): now "one nose jewel changed a town's fate, they say", and "the king" is the Mysore king. Same legend claim; no made clips yet, pictures unchanged. ytauto/writer.py now warns on a Short that starts with "but".

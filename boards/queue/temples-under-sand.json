@@ -324,19 +324,6 @@
    "quote": "His wife Rangamma was left in charge of the Government of Seringapatam"
   },
   {
-   "claim": "Talakadu is about 45 km (28 miles) from Mysore, near Seringapatam.",
-   "beats": [
-    17
-   ],
-   "status": "fact",
-   "sources": [
-    "https://archive.org/details/in.ernet.dli.2015.11584",
-    "https://karnatakatourism.org/destinations/talakadu",
-    "https://www.deccanchronicle.com/131202/news-current-affairs/article/thousands-visit-talakkad-town"
-   ],
-   "quote": "Known for its sand dunes, Talakkad is located about 45 km from Mysore"
-  },
-  {
    "claim": "Talakad was the Ganga capital, where their kings were crowned; around 1004 the Cholas captured it and named it Rajarajapura.",
    "beats": [
     52,
@@ -1174,8 +1161,8 @@
    ]
   },
   {
-   "narration": "తలకాడు, మైసూరుకి దాదాపు నలభై ఐదు కిలోమీటర్ల దూరం. శ్రీరంగపట్నం, దాని పక్కనే.",
-   "narration_roman": "Thalakaadu, Mysoreki dhaadhaapu nalabhai aidhu kilometerla dhooram. Sreerangapatnam, dhaani pakkane.",
+   "narration": "ఆయన ఇటు తలకాడుకి వచ్చేశాక... అటు ఆయన గద్దె కదిలిపోయింది.",
+   "narration_roman": "Aayana itu Thalakaaduki vachchesaaka... atu aayana gadhdhe kadhilipoyindhi.",
    "chapter": 1,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
