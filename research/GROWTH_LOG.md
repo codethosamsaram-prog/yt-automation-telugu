@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-28 23:25 (three new stories like the hidden painting the owner marked)
+- Found: full videos hold few viewers (30 s: Konark 61%, Roopkund 45%) and the owner's taste is our best topic guide; his "More like this" mark on the hidden painting had no new stories yet.
+- Changed (data/picks/pool.json): 3 true stories with the same pull (two gold medals dissolved in acid, seed guards who starved, palace treasure on the run), looked for on YouTube itself in English and Telugu. They come in a next mail. Facts are leads; the writer proves them.
+- Will see: whether he picks or marks one of them.
+- Rejected: the Srirangam idol kept at Tirumala (a Telugu video has about 875,000 views); Puri idols hidden in Chilika lake (about 853,000 views); Madras museum treasures moved in 1942 (no source found that it happened).
+
 ## 2026-12-28 19:20 (Lepakshi turned to a Ramayana story without saying why)
 - Found: viewers leave in the first 70 seconds (still watching at 0:30: 36-61%, target 65%). Lepakshi is next with all 6 clips made; at about 0:30 it left the hanging pillar for the Jatayu story, and only about 11 beats later said that this is where the name comes from.
 - Changed (boards/queue/lepakshi.json, beat 8, both narration lines): the chapter now opens on "how did the name Lepakshi come?", still told as a story (legend). Same claim, 6 of 6 clips kept.
