@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-28 09:35 (the Sangameswaram video said the same fact again in its third line)
+- Found: full videos lose viewers most in the first 30 s (still watching: Konark 60%, Roopkund 48%, Chandrayaan 27%). The next video to render said "under water, comes up in summer" in line 1 and again in line 3.
+- Changed (boards/2026-12-26.json, beat 3, both narration lines): now the size of it, for some months even the temple's tower cannot be seen (already in the claims, beats 98-101). Pictures and clips unchanged. One rule for this in SCRIPT_PLAYBOOK.
+- Will see: share still watching at 0:30 on Sangameswaram against Konark 60% and Roopkund 48%. One line, so only a hint.
+- Rejected: moving the 2.5 s logo (the code places it on a chapter card or cut near 13 s, the owner's choice); Short end cards (fixed by others on 27 Dec); web search again for growth tips (only general advice before).
+
 ## 2026-12-28 07:19 (Ramappa stopped at 1:10 to say who had written the story down)
 - Found: full videos lose viewers early (still watching at 0:30: Konark 60%, Roopkund 48%, Chandrayaan 27%). Ramappa, made and waiting in the queue, had two lines at about 1:10 about a report and in whose words the story is recorded.
 - Changed (boards/queue/ramappa.json, beats 18-19, both narration lines): one line now puts the two strange facts side by side, the other asks how a stone temple stands on sand. Same facts, 8 of 8 clips kept.

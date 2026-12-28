@@ -156,6 +156,7 @@
   {
    "claim": "Each monsoon the Srisailam reservoir fills from the upstream floods; the water climbs the steps, enters the sanctum and finally covers the tower.",
    "beats": [
+    3,
     98,
     99,
     100,
@@ -583,8 +584,8 @@
    }
   },
   {
-   "narration": "ఏడాదిలో ఎక్కువ రోజులు శ్రీశైలం బ్యాక్‌వాటర్‌లో మునిగే ఉంటుంది. సమ్మర్‌లో బయటపడుతుంది.",
-   "narration_roman": "Edaadhilo ekkuva rojulu Srisailam backwater lo munige untundhi. Summer lo bayatapaduthundhi.",
+   "narration": "ఎంతగా అంటే, కొన్ని నెలలు గుడి శిఖరం కూడా నీళ్ళ పైన కనిపించదు!",
+   "narration_roman": "Enthagaa ante, konni nelalu gudi shikharam kooda neella paina kanipinchadhu!",
    "chapter": 0,
    "search": "Krishna river Andhra Pradesh",
    "visual_type": "ai_image",

@@ -29,6 +29,8 @@ retell the same video. YouTube treats that as reused content, and it's their wor
 - "కానీ" (but) about once a minute: each turn of the story is a "but".
 - **In the first 90 s never say that the title's own question has no answer** ("అది ఈ రోజుకీ ఒక మిస్టరీనే"): the viewer learns there
   is nothing to wait for. Ask it there; say honestly near the end what is not known (found in the Gandikota script, 28 Dec).
+- **In beats 0-12 every line adds something new**: one fact is never said twice (Sangameswaram said "under water, up in summer" in lines 1 and 3).
+  A line that only repeats becomes the next size of it, a detail or the next question.
 - Every 2-3 minutes, end a section on an open question or a cut-away ("ఆ రాత్రి ఏం జరిగిందో ఎవరికీ తెలియదు...").
 - Concrete specifics carry it: exact dates, distances, money, names of the people involved. Vague = boring.
 - Simple spoken Telugu with everyday English words (జైల్, సెక్యూరిటీ, స్నైపర్స్). Long flowing sentences are fine
