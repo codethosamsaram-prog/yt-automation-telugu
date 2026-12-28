@@ -657,7 +657,7 @@ B("అప్పట్లో ఆ గుడి దగ్గర ఉన్న ఒక
     S("temple", "an old inscribed stone slab standing by a house, dark and shiny with oil", "oil running down the slab",
       "old Kannada letters, a small oil can, flowers at the foot", "close shot, 50 mm lens")], tag="oil")
 B("ఆ నూనెని కాన్పు నొప్పుల్లో ఉన్న ఆడవాళ్ళ కడుపుకి రాస్తే, కాన్పు సులువు అవుతుందని నమ్మకం.",
-  "Aa noone kaanpu noppullo unna aadavaalla kadupuki raasthe, kaanpu suluvu avuthundhani nammakam.", 4, [
+  "Aa nooneni kaanpu noppullo unna aadavaalla kadupuki raasthe, kaanpu suluvu avuthundhani nammakam.", 4, [
     S("temple", "a small brass bowl of oil set on a stone step beside the inscribed slab", "a hand lifting the bowl",
       "drops of oil, marigolds", "macro shot, 100 mm lens", P="one woman's hand with glass bangles only")], tag="oil")
 B("ఆ నూనె దెబ్బకే, శాసనం మధ్య భాగం చదవలేనంతగా అరిగిపోయిందని గెజెటీర్ రాసింది.",
