@@ -145,7 +145,7 @@ def _fact_document(fact: dict, idx: int, dur: float, t_in: float) -> dict:
     start, span = t_in + 0.9, max(0.6, dur * 0.7 - 0.9)
     for i, b in enumerate(boxes):
         b["at"] = round(start + span * i / max(1, len(boxes)), 2)
-    doc = {"src": f"run/{out.name}", "highlights": boxes}
+    doc = {"src": f"run/{out.name}", "highlights": boxes, "dark": True}
     try:
         from PIL import Image
         with Image.open(out) as im:
@@ -224,7 +224,7 @@ def _hook_end(scenes: list[dict]) -> int:
     clock, best = 0, None
     for i, s in enumerate(scenes):
         ok = s.get("transitionIn", "whip") == "cut" or (s.get("type") == "chapter" and not s.get("voice"))
-        if i and ok and lo <= clock <= hi and not s.get("reveal"):   # a reveal's riser must not be split by the logo
+        if i and ok and lo <= clock <= hi and not s.get("reveal"):   # a reveal's music drop must not be split by the logo
             rank = (s.get("type") != "chapter", abs(clock - ideal))
             if best is None or rank < best[0]:
                 best = (rank, i, clock)

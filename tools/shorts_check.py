@@ -34,7 +34,7 @@ def card() -> dict:
                             ["Virabhadra, six-armed, with damru, trisula, and bowl to catch the blood of Ratnasura, for every drop of it "
                              "that fell to the ground produced another demon like himself"], ["bowl to catch the blood"], f)
     w, h = Image.open(f).size
-    return {"src": "run/card.jpg", "aspect": w / h, "headline": "Record", "highlights": [{**m, "at": 0.6} for m in marks]}
+    return {"src": "run/card.jpg", "dark": True, "aspect": w / h, "headline": "Record", "highlights": [{**m, "at": 0.6} for m in marks]}
 
 
 def scenes() -> list[dict]:

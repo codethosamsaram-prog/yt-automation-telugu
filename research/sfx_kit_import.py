@@ -4,7 +4,7 @@ https://github.com/wyzowl/sfx-kit), owner 2026-12-22. Same file names, so timeli
 Each sound is trimmed so its sync point (sounds.json "sync.at") lands where our cue frame expects it, then scaled to
 the RMS loudness of the file it replaces (the mix volumes in timeline.ts were tuned to those), written 48 kHz mono 16-bit.
 
-    python research/sfx_kit_import.py            # downloads 10 wavs, overwrites motion/public/sfx/<name>.wav
+    python research/sfx_kit_import.py            # downloads the wavs, overwrites motion/public/sfx/<name>.wav
 """
 import io, json, sys, urllib.request
 from pathlib import Path
@@ -16,12 +16,8 @@ OUT = Path(__file__).resolve().parent.parent / "motion" / "public" / "sfx"
 SR = 48000
 # our name: (kit id, seconds of the kit sound BEFORE its sync point to keep; None = keep from the start)
 MAP = {
-    "whoosh":      ("whoosh-medium-soft", 0.133),   # cue 4 frames before the cut; the swell's peak lands on the cut
-    "whoosh_soft": ("whoosh-slow-soft", None),      # map routes / split: the long soft breath follows the move
     "bass_hit":    ("boom-hit-medium", 0.0),        # chapter + reveal hits: the boom starts on the frame
-    "riser":       ("riser-2s-soft", 1.6),          # cue 1.6 s before the reveal: the rise peaks ON the reveal
     "ui_pop":      ("pop-small-in", 0.0),           # labels, pins, badges
-    "paper_slide": ("foley-paper-slide", 0.0),      # insets, document headlines
     "marker":      ("writing-highlighter", None),   # highlighter sweep on document lines
     "tick":        ("writing-pen-tick", 0.03),      # checklist OK
     "tick_low":    ("notification-failure-knock", 0.0),  # checklist cross

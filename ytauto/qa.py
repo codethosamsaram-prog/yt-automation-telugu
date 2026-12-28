@@ -112,7 +112,7 @@ def balance(video: Path, board: dict[str, Any]) -> dict[str, float]:
         if i + 1 < len(beats):  # the gap is the last chapter/beat pause before the next start
             gap = 0.55 if beats[i + 1]["chapter"] != b["chapter"] else 0.2
             g0, g1 = beats[i + 1]["start"] - gap + 0.05, beats[i + 1]["start"] - 0.03
-            near_sfx = any(c - 0.2 < g1 and g0 < c + 2.4 for c in cues)  # whoosh/swell would read as "music"
+            near_sfx = any(c - 0.2 < g1 and g0 < c + 2.4 for c in cues)  # a swell would read as "music"
             if g1 > g0 and not near_sfx:
                 pauses.append(x[int(g0 * sr):int(g1 * sr)])
     s = db(np.concatenate(speech)) if speech else -99.0
@@ -186,15 +186,11 @@ def _motion_sfx_times(props: dict[str, Any]) -> list[tuple[float, str]]:
     for i, (s, t0) in enumerate(zip(props["scenes"], _scene_starts(props))):
         t = t0 / fps
         out.append((t, "transition"))
-        if s.get("reveal") and i > 0:
-            out += [(t - 1.6 + k * 0.4, "riser") for k in range(5)]
         ats = [h["at"] for h in (s.get("document") or {}).get("highlights", [])]
         ats += [p.get("at", 0.2) for p in (s.get("map") or {}).get("pins", [])]
-        ats += [r.get("at", 0.4) for r in (s.get("map") or {}).get("routes", [])]
         ats += [it["at"] for it in (s.get("checklist") or {}).get("items", [])]
-        ats += [(s.get("split") or {}).get("at", 0.3)] if s.get("split") else []
-        # AI-scene shots: keyword labels pop (ui_pop) and archive insets slide in (paper_slide)
-        ats += [sh.get("from", 0) / fps for sh in s.get("shots") or [] if sh.get("label") or sh.get("inset")]
+        # AI-scene shots: keyword labels pop (ui_pop)
+        ats += [sh.get("from", 0) / fps for sh in s.get("shots") or [] if sh.get("label")]
         out += [(t + a, "fx") for a in ats]
     return out
 

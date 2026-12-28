@@ -106,25 +106,19 @@
    "id": "d1",
    "type": "document",
    "durationInFrames": 90,
-   "transitionIn": "cut",
+   "transitionIn": "focus",
    "backdrop": "test/photo.jpg",
    "document": {
     "src": "test/news.jpg",
-    "aspect": 2.0,
+    "aspect": 1.9165,
+    "dark": true,
     "highlights": [
      {
-      "x": 0.058,
-      "y": 0.532,
-      "w": 0.655,
-      "h": 0.068,
+      "x": 0.26370967741935486,
+      "y": 0.616692426584235,
+      "w": 0.5556451612903226,
+      "h": 0.10046367851622875,
       "at": 0.8
-     },
-     {
-      "x": 0.058,
-      "y": 0.606,
-      "w": 0.383,
-      "h": 0.068,
-      "at": 1.2
      }
     ]
    }

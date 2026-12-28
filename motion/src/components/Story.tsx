@@ -56,7 +56,7 @@ export const QuoteCard: React.FC<{ text: string; duration: number }> = ({ text, 
   );
 };
 
-/** Evidence inset: a real archive photo in a white print frame that springs in on the right. */
+/** Evidence inset: a real archive photo in a thin clean frame that springs in on the right (no paper print, owner 2026-12-28). */
 export const InsetCard: React.FC<{ src: string; label?: string; mono?: boolean; duration: number }> = ({ src, label, mono, duration }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -68,17 +68,17 @@ export const InsetCard: React.FC<{ src: string; label?: string; mono?: boolean; 
   const tall = height > width;
   return (
     <div style={{ position: "absolute", right: tall ? 190 : 96, top: tall ? 600 : 170, width: tall ? 700 : 660, opacity: Math.min(s, out),
-      transform: `rotate(${2.2 - s}deg) scale(${0.6 + 0.4 * s})`, transformOrigin: "80% 20%" }}>
-      <div style={{ background: "#F4EFE3", padding: 14, paddingBottom: label ? 10 : 14,
-        boxShadow: "0 30px 70px rgba(0,0,0,0.7), 0 0 0 1px rgba(0,0,0,0.3)" }}>
+      transform: `scale(${0.6 + 0.4 * s})`, transformOrigin: "80% 20%" }}>
+      <div style={{ background: "#10141B", borderRadius: 18, overflow: "hidden",
+        boxShadow: "0 30px 70px rgba(0,0,0,0.7), 0 0 0 3px rgba(255,255,255,0.85)" }}>
         <div style={{ width: "100%", height: 400, overflow: "hidden" }}>
           <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${drift})`,
             // archive print look: old photos fully b/w, colour photos slightly aged so they read as evidence
             filter: mono ? "grayscale(1) contrast(1.12) brightness(1.02)" : "saturate(0.85) contrast(1.04) sepia(0.08)" }} />
         </div>
         {label && (
-          <div style={{ fontFamily: oswald, fontWeight: 700, fontSize: 30, color: "#1F1F1F", letterSpacing: 2,
-            marginTop: 8, textTransform: "uppercase" }}>{label}</div>
+          <div style={{ fontFamily: oswald, fontWeight: 700, fontSize: 30, color: "#fff", letterSpacing: 2,
+            padding: "8px 16px", textTransform: "uppercase" }}>{label}</div>
         )}
       </div>
     </div>
