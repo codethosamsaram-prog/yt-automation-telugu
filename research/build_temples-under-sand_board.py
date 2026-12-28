@@ -87,9 +87,8 @@ G_DOC = "natural colours, warm earth tones, gentle contrast, realistic documenta
 G_MYST = "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph"
 G_PAST = "slightly faded warm film look, soft grain, realistic"
 
-AVOID = ("English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, "
-         "pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern "
-         "phones, plastic, cartoon style, gore")
+AVOID = ("English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, "
+         "face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore")
 
 PRE = {
     "dunes": dict(P=NOBODY, S=DUNES, W=DRY, L=GOLDEN, G=G_DOC),
@@ -165,7 +164,7 @@ beats = []
 TAGS = {}
 
 
-def B(te, ro, ch, shots=None, scene=None, reveal=False, search=V_WIDE, tag=None):
+def B(te, ro, ch, shots=None, scene=None, reveal=False, search=V_WIDE, tag=None, callout="", sub=""):
     b = {"narration": te, "narration_roman": ro, "chapter": ch, "search": search, "visual_type": "ai_image",
          "visual": (shots[0].get("still", {}).get("subject", shots[0].get("search", ""))[:120] if shots
                     else f"{scene['type']} graphic")}
@@ -175,6 +174,10 @@ def B(te, ro, ch, shots=None, scene=None, reveal=False, search=V_WIDE, tag=None)
         b["shots"] = shots
     if scene:
         b["scene"] = scene
+    if callout:
+        b["callout"] = callout
+        if sub:
+            b["callout_sub"] = sub
     beats.append(b)
     for t in ([tag] if isinstance(tag, str) else tag or []):
         TAGS.setdefault(t, []).append(len(beats) - 1)
@@ -261,7 +264,8 @@ B("ఎడారిలో కాదు. పచ్చని పొలాల మధ
 B("దాదాపు వందేళ్ళ క్రితం ఒక గవర్నమెంట్ పుస్తకమే రాసింది, ముప్పైకి పైగా గుళ్ళు ఇసుక కింద ఉన్నాయట.",
   "Dhaadhaapu vandhella kritham oka government pusthakame raasindhi, muppaiki paigaa gullu isuka kindha unnaayata.",
   0, scene=DOC(f"{GAZ_T}, Talkad, p. 844", GAZ, "MORE THAN THIRTY TEMPLES",
-               [Q_BURIED, Q_THIRTY], Q_THIRTY), search=T_BURIED, tag=["thirty", "buried"])
+               [Q_BURIED, Q_THIRTY], Q_THIRTY), search=T_BURIED, tag=["thirty", "buried"],
+  callout="30+", sub="గుళ్ళు ఇసుక కింద")
 B("ఊళ్ళో వాళ్ళు చెప్పే కారణం ఒక్కటే... ఒక రాణి పెట్టిన శాపం.",
   "Oollo vaallu cheppe kaaranam okkate... oka raani pettina shaapam.", 0, [
     S("river", "a lone woman in a deep red silk saree standing on the river bank, seen from far behind",
@@ -273,14 +277,13 @@ B("ఆ రాణి నదిలో దూకే ముందు, మూడు �
     S("whirl", "dark river water turning in one slow circle beside black rocks", "the swirl at the foot of the rocks",
       "foam lines curving inward, a fallen jasmine flower turning", "top-down shot, 24 mm lens", motion="zoom_in",
       cue="మూడు")], search=R_SUN, tag="curse_legend")
-B("ఈ ఊరు ఇసుక అవ్వాలి. అవతలి ఒడ్డున ఉన్న ఊరు, సుడిగుండం అవ్వాలి.",
-  "Ee ooru isuka avvaali. Avathali odduna unna ooru, sudigundam avvaali.", 0, [
-    P(T_BURIED, "zoom_in"), F("river water flowing rocks", R_SUN, "pan_left")], tag="curse_legend")
-B("మూడోది ఇంకా భయంకరం. ఈ రాజులకి, పిల్లలు పుట్టకూడదు.",
-  "Moododhi inkaa bhayankaram. Ee raajulaki, pillalu puttakoodadhu.", 0, [
+B("ఈ ఊరు ఇసుక అవ్వాలి. అవతలి ఊరు సుడిగుండం అవ్వాలి. ఈ రాజులకి, పిల్లలు పుట్టకూడదు.",
+  "Ee ooru isuka avvaali. Avathali ooru sudigundam avvaali. Ee raajulaki, pillalu puttakoodadhu.", 0, [
+    P(T_BURIED, "zoom_in"),
     S("court", "an empty low royal throne platform in a dark carved wooden hall, one brass lamp beside it",
       "the empty throne in the lamp light", "silk cushions, a folded shawl, carved lions on the pillars",
-      "slow wide shot, 35 mm lens", label="NO HEIRS", label_te="వారసులు లేరు")], tag="curse_legend")
+      "slow wide shot, 35 mm lens", label="NO HEIRS", label_te="వారసులు లేరు", cue="రాజులకి")],
+  tag="curse_legend")
 B("నమ్మడం కష్టమే. రండి, మీతో కలిసి నేనూ ఒక్కొక్కటీ చెక్ చేస్తాను.",
   "Nammadam kashtame. Randi, meetho kalisi nenuu okkokkatee check chesthaanu.", 0, [
     P(V_WIDE, "pan_right"), P(T_CARVE, "zoom_in")])
@@ -326,6 +329,10 @@ B("ఆయన పేరు తిరుమల రాజు. విజయనగర
     S("court", "a carved wooden royal hall with an empty seat and a silver betel box", "papers sealed with wax",
       "palm-leaf letters tied with thread, a seal ring", "medium shot, 50 mm lens", label="TIRUMALA RAJA"),
     P(T_BW, "zoom_in")], tag="tirumala")
+B("ఆయనకి వచ్చిన జబ్బుని, రాజపుండు అని పిలిచేవాళ్ళని పాత కథ చెబుతుంది.",
+  "Aayanaki vachchina jabbuni, raajapundu ani pilichevaallani paatha katha chebuthundhi.", 1, [
+    S("court", "a physician's brass tray of herbs, oils and cloth bandages beside a carved cot", "oil poured into a bowl",
+      "a mortar and pestle, neem leaves, a lamp", "close shot, 50 mm lens")], tag="boil")
 B("ఆయన భార్య రాణి, అలమేలమ్మ అని అంటారు. భర్త చనిపోతున్నాడని తెలిసి, ఆమె కూడా బయల్దేరింది.",
   "Aayana bhaarya raani, Alamelamma ani antaaru. Bharththa chanipothunnaadani thelisi, aame kuudaa bayaldherindhi.",
   1, [S("river", "a covered palanquin carried along a sandy river path by four bearers, seen from far behind",
@@ -364,6 +371,10 @@ B("రాణి ఇవ్వనంది. దాంతో సైన్యం, �
     S("town", "a line of soldiers with spears and banners crossing a dry plain toward a temple town",
       "dust rising behind the marching line", "palm trees, a temple tower far away", "very wide shot, 24 mm lens",
       P=SOLDIERS)], tag="jewel")
+B("సైన్యం గోడలెక్కి తలకాడుని పట్టుకుంది. అక్కడి రాజు, ఆ యుద్ధంలోనే పడిపోయాడు.",
+  "Sainyam godalekki Thalakaaduni pattukundhi. Akkadi raaju, aa yuddhamlone padipoyaadu.", 1, [
+    S("town", "bamboo ladders leaning on a stone town wall under smoke, seen from far away", "the ladders on the wall",
+      "smoke over the towers, fallen banners", "very wide shot, 24 mm lens", P=SOLDIERS)], tag="jewel")
 B("ఇక దారి లేదు. రాణి నగని పట్టుకుని, కావేరి ఒడ్డుకి పరిగెత్తింది.",
   "Ika dhaari ledhu. Raani nagani pattukuni, Kaaveri oddukki parigeththindhi.", 1, [
     S("river", "a woman in a red silk saree running along a wet rocky river bank, seen from far behind",
@@ -394,8 +405,8 @@ B("తలకాడు ఇసుక అవ్వాలి. మాలంగి స
     P(T_BURIED, "zoom_in"), S("whirl", "a slow whirlpool in dark river water", "the water circling",
                                "foam spirals, dark rocks", "top-down shot, 24 mm lens", motion="zoom_in")],
   tag="curse_legend")
-B("మైసూరు రాజులకి, పిల్లలు పుట్టకూడదు.",
-  "Mysore raajulaki, pillalu puttakoodadhu.", 1, [
+B("మైసూరు రాజులకి, పిల్లలు పుట్టకూడదు. ఇది నిజంగా జరిగిందా?",
+  "Mysore raajulaki, pillalu puttakoodadhu. Idhi nijamgaa jarigindhaa?", 1, [
     S("court", "a small empty silver cradle in a dark palace room, one lamp", "the cradle standing still",
       "silk cloth folded in it, dust in the lamp light", "slow wide shot, 35 mm lens", motion="zoom_in")],
   tag="curse_legend")
@@ -425,14 +436,14 @@ B("ఆ ఇసుక ఎంత పెద్దది? దాదాపు వం�
 B("పాత ఊరు మొత్తం ఇసుక కొండల కింద. బయటికి కనిపించేది, రెండు గోపురాల పైభాగాలు మాత్రమే.",
   "Paatha ooru mottham isuka kondala kindha. Bayatiki kanipinchedhi, rendu gopuraala paibhaagaalu maathrame.", 2,
   scene=DOC(f"{GAZ_T}, Talkad, p. 844", GAZ, "ONLY THE TOPS OF TWO PAGODAS", [Q_BURIED], Q_BURIED),
-  search=T_BURIED, tag="buried")
+  search=T_BURIED, tag="buried", callout="1 MILE", sub="ఇసుక కొండల పొడవు")
 B("ఆ ఇసుక కొండలు దాదాపు ఒక మైలు పొడవు. అంటే, ఇరవై నిమిషాల నడక.",
   "Aa isuka kondalu dhaadhaapu oka mile podavu. Ante, iravai nimishaala nadaka.", 2, [
     S("dunes", "a long empty sand ridge running into the distance with a single footpath along it",
       "a lone path over the sand", "eucalyptus shadows, sand ripples", "long lens, 85 mm", label="1 MILE",
       label_te="ఒక మైలు"), P(T_PIT, "zoom_in")], tag="buried")
-B("తలకాడులో ఇసుక, ప్రతి ఏడాది తొమ్మిది పది అడుగులు ఊరి వైపు జరిగేది.",
-  "Thalakaadulo isuka, prathi edaadhi thommidhi padhi adugulu oori vaipu jarigedhi.", 2, [
+B("ఒక ఊరి మీదకి, ఇసుక నడిచి వచ్చింది. ప్రతి ఏడాది, తొమ్మిది పది అడుగులు.",
+  "Oka oori meedhaki, isuka nadichi vachchindhi. Prathi edaadhi, thommidhi padhi adugulu.", 2, [
     S("town", "a sand dune edge creeping over a low stone wall into a lane of tiled houses",
       "sand sliding over the wall", "a wooden door half buried, a broom against the wall",
       "low shot, 35 mm lens", P=NOBODY, label="10 FEET A YEAR", label_te="ఏడాదికి పది అడుగులు",
@@ -441,8 +452,8 @@ B("తలకాడులో ఇసుక, ప్రతి ఏడాది తొ
          "the camera holds still; the grey light stays steady to the end.",
          "locked-off, steady", "only the sand moves, the wall and door never move", "wind and falling sand"))],
   tag="rate")
-B("అంటే ఏడాదికి ఒక పెద్ద గది పొడవు. పది ఏళ్ళలో, వంద అడుగులు.",
-  "Ante edaadhiki oka pedhdha gadhi podavu. Padhi ellalo, vandha adugulu.", 2, [
+B("ఇది మామూలు విషయం కాదు. ఏడాదికి ఒక గది పొడవు. పది ఏళ్ళలో, వంద అడుగులు.",
+  "Idhi maamoolu vishayam kaadhu. Edaadhiki oka gadhi podavu. Padhi ellalo, vandha adugulu.", 2, [
     S("town", "a row of tiled houses with sand piled up to the windows", "sand to the window sills",
       "a cot left outside, a clay stove half filled with sand", "wide shot, 28 mm lens", P=NOBODY)], tag="rate")
 B("ఎక్కువగా వానాకాలంలో, నైరుతి రుతుపవనాల గాలులప్పుడు ఇది జరిగేది.",
@@ -461,8 +472,8 @@ B("ఒక్కసారి ఊహించండి. పొద్దున్�
 B("మరి ఆ ఇసుకని ఎవరూ ఆపలేదా? ఇక్కడే కథ అడ్డం తిరిగింది.",
   "Mari aa isukani evaruu aapaledhaa? Ikkade katha addam thirigindhi.", 2, [
     P(V_HDR2, "zoom_in"), F("desert sand wind", T_BURIED, "pan_right")], tag="fate")
-B("జనం దాన్ని రాణి శాపం అనుకున్నారు. విధితో పోరాడి లాభం లేదనుకున్నారు.",
-  "Janam dhaanni raani shaapam anukunnaaru. Vidhitho poraadi laabham ledhanukunnaaru.", 2, [
+B("జనం దాన్ని రాణి శాపం అనుకున్నారు. విధితో పోరాడి లాభం లేదనుకున్నారు. నిజంగా శాపమేనా?",
+  "Janam dhaanni raani shaapam anukunnaaru. Vidhitho poraadi laabham ledhanukunnaaru. Nijamgaa shaapamenaa?", 2, [
     S("town", "an old man sitting on a stone step looking at a dune covering the end of his lane, seen from behind",
       "his shoulders dropping as the wind blows sand", "a walking stick, a tiled roof, dust", "medium shot, 50 mm",
       P="an old Karnataka villager of the 1600s in a white dhoti and shoulder cloth, seen from behind")],
@@ -484,10 +495,11 @@ B("ఈరోజు చూస్తే, పచ్చని చెట్ల మధ
   "Eeroju choosthe, pachchani chetla madhya oka pedhdha isuka dhibba.", 2, [
     P(T_BURIED, "pan_left"), P(T_PIT, "zoom_out")], tag="mound")
 B("జియాలజిస్ట్స్ కొలిస్తే, ఆ దిబ్బ దాదాపు నాలుగున్నర చదరపు కిలోమీటర్లు.",
-  "Geologists kolisthe, aa dhibba dhaadhaapu naalugunnara chadharapu kilometerlu.", 2, [
-    S("dunes", "an aerial view of a lens-shaped pale sand mound among green trees beside a curving river",
-      "the mound seen from high above", "the river bend, field patterns, eucalyptus", "aerial top-down shot",
-      label="4.5 SQ KM", label_te="నాలుగున్నర చదరపు కిలోమీటర్లు", motion="zoom_out")], tag="mound")
+  "Geologists kolisthe, aa dhibba dhaadhaapu naalugunnara chadharapu kilometerlu.", 2,
+  scene=DOC("Roy and Sethumadhav, Current Science 107(2), 2014, p. 246", CS14, "4.5 SQ. KM OF SEDIMENT",
+            ["A huge pile of sediment covering an area of around 4.5 sq. km forms a low-lying ridge-like hump on the "
+             "left bank of the meandering Kaveri River at Talakad in the Mysore District of Karnataka."],
+            "A huge pile of sediment covering an area of around 4.5 sq. km"), search=T_PIT, tag="mound")
 B("అంటే దాదాపు ఆరు వందల ఫుట్‌బాల్ గ్రౌండ్లు.",
   "Ante dhaadhaapu aaru vandhala football groundlu.", 2, [
     F("football field aerial", T_PIT, "zoom_out")], tag="mound")
@@ -509,8 +521,26 @@ B("వాళ్ళ రాజులకి, ఇక్కడే పట్టాభ�
     S("court", "a gold crown resting on a silk cushion on a stone platform in a temple hall", "the crown in the lamp light",
       "flower garlands, a conch, a brass plate of rice", "close shot, 50 mm lens", label="GANGA CAPITAL",
       label_te="గంగ రాజుల రాజధాని")], tag="ganga")
-B("తర్వాత చోళులు వచ్చారు. తలకాడుని గెలిచి, దానికి రాజరాజపురం అని పేరు పెట్టారు.",
-  "Tharvaatha Cholulu vachchaaru. Thalakaaduni gelichi, dhaaniki Raajaraajapuram ani peru pettaaru.", 3, [
+B("ఈ ఊరి పేరు వెనక కూడా ఒక కథ ఉంది. తల, కాడు అనే ఇద్దరు వేటగాళ్ళు.",
+  "Ee oori peru venaka kuudaa oka katha undhi. Thala, Kaadu ane iddharu vetagaallu.", 3, [
+    S("temple", "two old weathered stone figures of hunters with bows standing one behind the other before a temple",
+      "the figures in evening light", "folded hands, bows and arrows carved, moss", "medium shot, 50 mm lens",
+      label="TALA & KADU")], tag="name")
+B("అడవి ఏనుగులు ఒక చెట్టుని పూజించడం చూసి, వాళ్ళు ఆ చెట్టుని నరికారట.",
+  "Adavi enugulu oka chettuni poojinchadam choosi, vaallu aa chettuni narikaarata.", 3, [
+    S("river", "a huge old tree in a misty riverside forest at dawn, its trunk wide and gnarled", "mist around the trunk",
+      "hanging roots, ferns, the river behind", "low wide shot, 24 mm lens")], tag="name")
+B("చెట్టు లోపల దేవుడి విగ్రహం కనిపించిందని, అలా ఊరికి తలకాడు అనే పేరు వచ్చిందని కథ.",
+  "Chettu lopala dhevudi vigraham kanipinchindhani, alaa ooriki Thalakaadu ane peru vachchindhani katha.", 3, [
+    P(T_SCULPT, "zoom_in")], tag="name")
+B("ఆ ఇద్దరు వేటగాళ్ళవి అని చెప్పే రెండు రాతి బొమ్మల్ని, ఇప్పటికీ ఒక గుడి ముందు చూపిస్తారు.",
+  "Aa iddharu vetagaallavi ani cheppe rendu raathi bommalni, ippatikee oka gudi mundhu choopisthaaru.", 3, 
+  scene=DOC(f"{GAZ_T}, Talkad, p. 846", GAZ, "TALA AND KADA",
+            ["The two figures in front of this temple, standing one behind the other at an interval of a few feet "
+             "with folded hands and armed with bows and arrows, are said to represent the hunters Tala and Kada"],
+            "are said to represent the hunters Tala and Kada"), search=T_CARVE, tag="name")
+B("గంగ రాజుల తర్వాత చోళులు వచ్చారు. తలకాడుని గెలిచి, దానికి రాజరాజపురం అని పేరు పెట్టారు.",
+  "Ganga raajula tharvaatha Cholulu vachchaaru. Thalakaaduni gelichi, dhaaniki Raajaraajapuram ani peru pettaaru.", 3, [
     S("town", "an army camp of the 1000s by a river with tall banners with a tiger emblem, seen from far away",
       "banners going up at dawn", "tents, war elephants small in the distance, smoke", "very wide shot, 24 mm",
       P=SOLDIERS, label="RAJARAJAPURA")], tag="chola")
@@ -581,49 +611,66 @@ B("దాన్నే పంచలింగ దర్శనం అంటార�
             "Lakhs of devotees queue up to get a glimpse of the five shivalingas",
             style="news", outlet="Deccan Chronicle", date="2 Dec 2013"), search=V_HDR1, tag="darshan")
 B("ఇప్పుడు ఇంకో గుడి కథ. ఇది ఇసుక కింద నుంచి బయటికి తీసిన గుడి.",
-  "Ippudu inko gudi katha. Idhi isuka kindha nunchi bayatiki theesina gudi.", 3, [
+  "Ippudu inko gudi katha. Idhi isuka kindha nunchi bayatiki theesina gudi.", 4, [
     P(K_PANO, "zoom_in"), P(K_0, "pan_right")], search=K_PANO)
 B("కీర్తినారాయణ గుడి. వందేళ్ళ క్రితం, దాని గోపురం పైభాగం మాత్రమే కనిపించేది.",
-  "Keerthinaaraayana gudi. Vandhella kritham, dhaani gopuram paibhaagam maathrame kanipinchedhi.", 3, [
+  "Keerthinaaraayana gudi. Vandhella kritham, dhaani gopuram paibhaagam maathrame kanipinchedhi.", 4, [
     S("hoy", "a stepped brick temple tower rising out of a pale sand dune, the hall below fully buried",
       "the tower top above the sand", "sand drifting at the tower base, eucalyptus", "wide shot, 35 mm lens",
       label="KIRTINARAYANA")], search=K_PANO, tag="kirti_buried")
 B("పూజ చేయాలంటే, గుమ్మం దగ్గర ఇసుక తవ్వి లోపలికి దారి చేసేవాళ్ళు.",
-  "Pooja cheyaalante, gummam dhaggara isuka thavvi lopaliki dhaari chesevaallu.", 3, [
+  "Pooja cheyaalante, gummam dhaggara isuka thavvi lopaliki dhaari chesevaallu.", 4, [
     S("hoy", "a narrow trench dug through sand down to a stone temple doorway, a lamp inside",
       "a priest stepping down the sand trench, seen from behind", "sand walls of the trench, a brass lamp",
       "medium shot, 35 mm lens", P=PRIEST)], search=K_PANO, tag="kirti_buried")
 B("తొంభైలలో ఆర్కియాలజీ డిపార్ట్‌మెంట్, ఆ గుడిని ఇసుక నుంచి పూర్తిగా బయటికి తీసింది.",
-  "Thombhailalo archaeology department, aa gudini isuka nunchi poorthigaa bayatiki theesindhi.", 3, [
+  "Thombhailalo archaeology department, aa gudini isuka nunchi poorthigaa bayatiki theesindhi.", 4, [
     S("dig", "workers lifting baskets of sand out of a deep pit around a carved stone temple hall",
       "a basket of sand handed up the ladder", "string lines, numbered pegs, a measuring staff",
       "high wide shot, 24 mm lens"), P(T_PIT, "zoom_in")], search=T_PIT, tag="dug")
-B("అంత కష్టపడి బయటికి తీశారు. కానీ రెండు వేల సంవత్సరంలో... ఆ గుడి కుప్పకూలింది.",
-  "Antha kashtapadi bayatiki theeshaaru. Kaani rendu vela samvathsaramlo... aa gudi kuppakoolindhi.", 3, [
+B("అంత కష్టపడి బయటికి తీశారు. కానీ రెండు వేల సంవత్సరంలో... ఆ గుడి కుప్పకూలింది. ఎందుకు?",
+  "Antha kashtapadi bayatiki theeshaaru. Kaani rendu vela samvathsaramlo... aa gudi kuppakoolindhi. Endhuku?", 4, [
     S("ruin", "a collapsed stone temple hall, pillars broken and roof slabs fallen into the sand",
       "dust still hanging over the fallen stones", "cracked beams, a fallen lathe-turned pillar",
       "wide shot, 35 mm lens", label="COLLAPSED, 2000", label_te="కుప్పకూలింది")], reveal=True, tag="collapse")
 B("తర్వాత ఏ ఎస్ ఐ, ఆ గుడిని పునాది నుంచి విప్పి, రాయి రాయిగా మళ్ళీ కట్టింది.",
-  "Tharvaatha A S I, aa gudini punaadhi nunchi vippi, raayi raayigaa malli kattindhi.", 3, [
+  "Tharvaatha A S I, aa gudini punaadhi nunchi vippi, raayi raayigaa malli kattindhi.", 4, [
     S("dig", "numbered carved stone blocks laid in rows on the sand beside a temple base being rebuilt",
       "a block lowered by a chain hoist", "chalk numbers on the stones, a wooden tripod",
       "wide shot, 35 mm lens", P="Indian restoration workers of 2010 seen from behind, helmets and work shirts"),
     P(K_1, "zoom_in")], search=K_1, tag="rebuilt")
 B("రెండు వేల పన్నెండుకి, కీర్తినారాయణుడి గుడి మళ్ళీ నిలబడింది.",
-  "Rendu vela pannenduki, Keerthinaaraayanudi gudi malli nilabadindhi.", 3, [
+  "Rendu vela pannenduki, Keerthinaaraayanudi gudi malli nilabadindhi.", 4, [
     P(K_0, "zoom_out"), P(K_PANO, "pan_left")], search=K_0, tag="rebuilt")
+B("లోపల విష్ణువు విగ్రహం, దాదాపు ఎనిమిది అడుగుల ఎత్తు. చేతుల్లో చక్రం, శంఖం, పద్మం, గద.",
+  "Lopala Vishnuvu vigraham, dhaadhaapu enimidhi adugula eththu. Chethullo chakram, shankham, padhmam, gadha.", 4, [
+    S("sanc", "a tall dark stone standing Vishnu image, crowned and four-armed, holding a discus and a conch, in a "
+      "lamp-lit sanctum", "the lamp raised before the image", "flower garlands, a brass lamp, a silk cloth",
+      "low medium shot, 50 mm lens", P=PRIEST, label="8 FEET", label_te="ఎనిమిది అడుగులు")], search=K_0,
+  tag="vishnu")
+B("అప్పట్లో ఆ గుడి దగ్గర ఉన్న ఒక శాసనం రాయి మీద, జనం నూనె పోసేవాళ్ళు.",
+  "Appatlo aa gudi dhaggara unna oka shaasanam raayi meedha, janam noone posevaallu.", 4, [
+    S("temple", "an old inscribed stone slab standing by a house, dark and shiny with oil", "oil running down the slab",
+      "old Kannada letters, a small oil can, flowers at the foot", "close shot, 50 mm lens")], tag="oil")
+B("ఆ నూనెని కాన్పు నొప్పుల్లో ఉన్న ఆడవాళ్ళ కడుపుకి రాస్తే, కాన్పు సులువు అవుతుందని నమ్మకం.",
+  "Aa noone kaanpu noppullo unna aadavaalla kadupuki raasthe, kaanpu suluvu avuthundhani nammakam.", 4, [
+    S("temple", "a small brass bowl of oil set on a stone step beside the inscribed slab", "a hand lifting the bowl",
+      "drops of oil, marigolds", "macro shot, 100 mm lens", P="one woman's hand with glass bangles only")], tag="oil")
+B("ఆ నూనె దెబ్బకే, శాసనం మధ్య భాగం చదవలేనంతగా అరిగిపోయిందని గెజెటీర్ రాసింది.",
+  "Aa noone dhebbake, shaasanam madhya bhaagam chadhavalenanthagaa arigipoyindhani gazetteer raasindhi.", 4, [
+    P(T_BW, "zoom_in")], tag="oil")
 B("కానీ ఒక ప్రశ్న మిగిలింది. ఇసుక కింద ఉన్న గుళ్ళు, ఎందుకు అంత దెబ్బ తిన్నాయి?",
-  "Kaani oka prashna migilindhi. Isuka kindha unna gullu, endhuku antha dhebba thinnaayi?", 3, [
+  "Kaani oka prashna migilindhi. Isuka kindha unna gullu, endhuku antha dhebba thinnaayi?", 4, [
     P(T_BURIED, "zoom_in"), S("ruin", "broken carved stones half in the sand under a grey sky",
                                "wind moving sand over the broken stones", "a carved lotus fragment, cracks",
                                "close shot, 50 mm lens", motion="zoom_in")])
 
 # ================================================================ 4 THE DAM
 B("ఇప్పుడు శాపాన్ని పక్కన పెట్టి, సైన్స్ ఏం చెబుతుందో చూద్దాం.",
-  "Ippudu shaapaanni pakkana petti, science em chebuthundho choodhdhaam.", 4, [
+  "Ippudu shaapaanni pakkana petti, science em chebuthundho choodhdhaam.", 5, [
     F("kaveri river", R_SUN, "pan_right"), P(R_SUN, "zoom_in")], search=R_SUN)
 B("తలకాడుకి కొంచెం పైన, కావేరి మీద ఒక పాత ఆనకట్ట ఉంది.",
-  "Thalakaaduki konchem paina, Kaaveri meedha oka paatha aanakatta undhi.", 4, [
+  "Thalakaaduki konchem paina, Kaaveri meedha oka paatha aanakatta undhi.", 5, [
     S("weir", "a long low old weir of rough granite blocks across a wide river, water spilling over",
       "the water pouring over the stones at dawn", "foam lines, a heron on the stones, a canal head",
       "wide low shot, 35 mm lens", label="MADHAVAMANTRI DAM", label_te="మాధవమంత్రి ఆనకట్ట",
@@ -632,24 +679,28 @@ B("తలకాడుకి కొంచెం పైన, కావేరి మ
          "the camera pans very slowly along the weir; the dawn light stays steady to the end.",
          "slow pan right", "only water and mist move, the stones never move", "rushing water"))], tag="dam")
 B("దాని పేరు మాధవమంత్రి ఆనకట్ట. దాని కాలువే, తలకాడు పొలాలకి నీళ్ళు ఇస్తుంది.",
-  "Dhaani peru Maadhavamanthri aanakatta. Dhaani kaaluve, Thalakaadu polaalaki neellu isthundhi.", 4, [
+  "Dhaani peru Maadhavamanthri aanakatta. Dhaani kaaluve, Thalakaadu polaalaki neellu isthundhi.", 5, [
     F("india village farmer field", R_SUN, "pan_left"), P(R_SUN, "zoom_out")], tag="dam")
+B("ఇంకో వింత. ఆ కాలువ ఒకప్పుడు ఊరి మధ్య నుంచి వెళ్ళేది. ఇసుక దెబ్బకి, దాని దారే మారిపోయింది.",
+  "Inko vintha. Aa kaaluva okappudu oori madhya nunchi velledhi. Isuka dhebbaki, dhaani dhaare maaripoyindhi.", 5, [
+    S("town", "a narrow stone-lined irrigation canal choked with drifted sand in a village lane", "sand in the canal",
+      "a footbridge slab, palms, a dry channel", "medium shot, 35 mm lens", P=NOBODY)], tag="canal")
 B("కట్టింది విజయనగర కాలంలో, మాధవమంత్రి అనే మంత్రి అని చెబుతారు.",
-  "Kattindhi Vijayanagara kaalamlo, Maadhavamanthri ane manthri ani chebuthaaru.", 4, [
+  "Kattindhi Vijayanagara kaalamlo, Maadhavamanthri ane manthri ani chebuthaaru.", 5, [
     S("court", "a palm-leaf manuscript with old Kannada letters open on a wooden stand, a brass lamp",
       "the manuscript in the lamp light", "an iron stylus, a silk cloth", "close shot, 50 mm lens")], tag="dam")
 B("ఆనకట్ట కట్టాక, నది నీళ్ళు ఒక కాలువ వైపు మళ్ళాయి.",
-  "Aanakatta kattaaka, nadhi neellu oka kaaluva vaipu mallaayi.", 4,
+  "Aanakatta kattaaka, nadhi neellu oka kaaluva vaipu mallaayi.", 5,
   scene=DOC("Roy and Sethumadhav, Current Science 107(2), 2014, p. 247", CS14, "A DAM UPSTREAM",
             ["It is thought to have originated due to an \u2018eco-disaster\u2019 that lashed the region during the "
              "17th century.", Q_DAM], Q_DAM), search=R_SUN, tag="dam_effect")
 B("కిందకి వచ్చే నీళ్ళు తగ్గాయి. నది మలుపులో ఉన్న ఇసుక తిన్నెలు, ఎండకి బయటపడ్డాయి.",
-  "Kindhaki vachche neellu thaggaayi. Nadhi malupulo unna isuka thinnelu, endaki bayatapaddaayi.", 4, [
+  "Kindhaki vachche neellu thaggaayi. Nadhi malupulo unna isuka thinnelu, endaki bayatapaddaayi.", 5, [
     S("river", "a wide dry pale sandbank on the inner side of a river bend, the water shrunk to a thin channel",
       "heat shimmer over the dry sand", "cracked mud at the edge, a stranded coracle", "wide shot, 24 mm lens",
       label="DRY SANDBANK", label_te="ఎండిన ఇసుక తిన్నె")], tag="dam_effect")
 B("వానాకాలం గాలులు, ఆ ఇసుకని ఎత్తుకుని తలకాడు మీద పోశాయి.",
-  "Vaanaakaalam gaalulu, aa isukani eththukuni Thalakaadu meedha poshaayi.", 4, [
+  "Vaanaakaalam gaalulu, aa isukani eththukuni Thalakaadu meedha poshaayi.", 5, [
     S("river", "wind lifting long streams of fine sand off a dry river sandbank toward distant temple towers",
       "sand streaming off the bank", "palms bending, dark clouds", "low wide shot, 24 mm lens",
       v=("wind lifts thin streams of fine sand off a dry riverbank sandbar.",
@@ -658,45 +709,45 @@ B("వానాకాలం గాలులు, ఆ ఇసుకని ఎత్
          "locked-off, steady", "only sand and palm leaves move", "strong wind")),
     F("sand dunes wind", T_BURIED, "pan_right")], tag="wind")
 B("ఒక సైంటిస్ట్, నది దగ్గర్నుంచి ఊరి దాకా ఇసుకని పరీక్షించాడు.",
-  "Oka scientist, nadhi dhaggarnunchi oori dhaakaa isukani pareekshinchaadu.", 4, [
+  "Oka scientist, nadhi dhaggarnunchi oori dhaakaa isukani pareekshinchaadu.", 5, [
     S("dunes", "sand samples in small glass jars lined up on a wooden board on the dune",
       "a hand writing a label on a jar", "a sieve, a notebook, a measuring tape", "close shot, 50 mm lens",
       P="a scientist's hands only, khaki sleeves")], tag="grains")
 B("నది దగ్గర గులకరాళ్ళు ఎక్కువ. ఊరి వైపు వెళ్ళే కొద్దీ, సన్నని ఇసుక, మట్టి.",
-  "Nadhi dhaggara gulakaraallu ekkuva. Oori vaipu velle koddhee, sannani isuka, matti.", 4,
+  "Nadhi dhaggara gulakaraallu ekkuva. Oori vaipu velle koddhee, sannani isuka, matti.", 5,
   scene=SPLIT(R_SUN, "RIVER: GRAVEL", T_BURIED, "TOWN: FINE SAND"), search=T_BURIED, tag="grains")
 B("దిబ్బల్లోని ఇసుక పసుపు రంగులో, ఒకే సైజులో ఉంటుంది. గాలి తెచ్చిన ఇసుకకి గుర్తు అదే.",
-  "Dhibballoni isuka pasupu rangulo, oke sizulo untundhi. Gaali thechchina isukaki gurthu adhe.", 4, [
+  "Dhibballoni isuka pasupu rangulo, oke sizulo untundhi. Gaali thechchina isukaki gurthu adhe.", 5, [
     S("dunes", "a hand letting fine yellow sand run through the fingers above a dune", "the sand falling",
       "uniform fine grains, sunlight on them", "macro shot, 100 mm lens", P="one hand only",
       label="WIND-BLOWN SAND", label_te="గాలి తెచ్చిన ఇసుక")], tag="wind")
 B("అంటే శాపం కాదు. ఒక ఆనకట్ట వల్ల మొదలైన, పర్యావరణ ప్రమాదం అన్నమాట.",
-  "Ante shaapam kaadhu. Oka aanakatta valla modhalaina, paryaavarana pramaadham annamaata.", 4, [
+  "Ante shaapam kaadhu. Oka aanakatta valla modhalaina, paryaavarana pramaadham annamaata.", 5, [
     P(T_PIT, "zoom_out"), S("weir", "the old granite weir seen from far away with the pale dunes on the horizon",
                              "the river and the dunes in one frame", "the canal, fields, eucalyptus",
                              "very wide shot, 24 mm lens", motion="zoom_out")], tag="eco")
 B("కానీ ఇక్కడ లెక్క తప్పింది. ఆనకట్ట కట్టిన ఏడాది ఎప్పుడు?",
-  "Kaani ikkada lekka thappindhi. Aanakatta kattina edaadhi eppudu?", 4, [
+  "Kaani ikkada lekka thappindhi. Aanakatta kattina edaadhi eppudu?", 5, [
     P(V_OLD, "zoom_in"), F("river water flowing rocks", R_SUN, "pan_left")], tag="dam_date")
 B("ఒక పేపర్ పదమూడు వందల ముప్పై ఆరు అంటుంది. ఇంకో పేపర్, పదిహేడో శతాబ్దం అంటుంది.",
-  "Oka paper padhamoodu vandhala muppai aaru antundhi. Inko paper, padhihedo shathaabdham antundhi.", 4,
+  "Oka paper padhamoodu vandhala muppai aaru antundhi. Inko paper, padhihedo shathaabdham antundhi.", 5,
   scene=CHECK("ఆనకట్ట ఎప్పుడు?", [("1336?", False, 1.2), ("పదిహేడో శతాబ్దం?", False, 3.4),
                                    ("ఇంకా ముందా?", False, 5.0)]), search=V_OLD, tag="dam_date")
 B("ఒక పాత తాళపత్రం అయితే, ఇంకా ఐదొందల ఏళ్ళ ముందే కట్టారని రాసింది.",
-  "Oka paatha thaalapathram aithe, inkaa aidhondhala ella mundhe kattaarani raasindhi.", 4, [
+  "Oka paatha thaalapathram aithe, inkaa aidhondhala ella mundhe kattaarani raasindhi.", 5, [
     S("court", "an old bundle of palm-leaf manuscripts untied on a mat", "one leaf lifted to the light",
       "frayed thread, old Kannada letters, a lamp", "close shot, 50 mm lens")], tag="dam_date")
-B("కానీ ఆ తాళపత్రాల్లోని లెక్కల్ని, పండితులే నమ్మలేదు.",
-  "Kaani aa thaalapathraalloni lekkalni, pandithule nammaledhu.", 4, [
+B("కానీ ఆ తాళపత్రాల్లోని లెక్కల్ని, పండితులే నమ్మలేదు. తల పట్టుకునే లెక్కలు అవి.",
+  "Kaani aa thaalapathraalloni lekkalni, pandithule nammaledhu. Thala pattukune lekkalu avi.", 5, [
     P(T_BW, "zoom_in")], tag="dam_date")
 B("ఇసుక ఎప్పుడు మొదలైంది అన్నదానిపైనా, ఒకే మాట లేదు.",
-  "Isuka eppudu modhalaindhi annadhaanipainaa, oke maata ledhu.", 4, [
+  "Isuka eppudu modhalaindhi annadhaanipainaa, oke maata ledhu.", 5, [
     P(T_BURIED, "pan_right"), S("dunes", "an excavation wall of sand showing many thin layers, one dark layer",
                                  "a finger pointing at the dark layer", "sand layers, a small trowel",
                                  "close shot, 50 mm lens", P="one hand only")], tag="sand_date")
 B("ఒక పేపర్, పదహారో శతాబ్దం చివర్లో అంటుంది. తవ్వకాల టీమ్, పదిహేడో శతాబ్దం మధ్యలో అంటుంది.",
   "Oka paper, padhahaaro shathaabdham chivarlo antundhi. Thavvakaala team, padhihedo shathaabdham madhyalo antundhi.",
-  4, scene=DOC("Talakadu: Buried in sands of time rich, historic Treasures emerge out these dunes", DC19,
+  5, scene=DOC("Talakadu: Buried in sands of time rich, historic Treasures emerge out these dunes", DC19,
                "MID-17TH CENTURY",
                ["Archaeological investigations have proved that the dunes formed in the town during the middle of "
                 "the 17th century when south India faced a severe famine and drought with the south-westerly winds "
@@ -704,11 +755,11 @@ B("ఒక పేపర్, పదహారో శతాబ్దం చివర
                "the dunes formed in the town during the middle of the 17th century",
                style="news", outlet="Deccan Chronicle", date="21 Jul 2019"), search=T_PIT, tag="sand_date")
 B("అంటే రాణి కథకి ముందే, ఇసుక కదలడం మొదలై ఉండొచ్చు. ఈ విషయం గుర్తుంచుకోండి.",
-  "Ante raani kathaki mundhe, isuka kadhaladam modhalai undochchu. Ee vishayam gurthunchukondi.", 4, [
+  "Ante raani kathaki mundhe, isuka kadhaladam modhalai undochchu. Ee vishayam gurthunchukondi.", 5, [
     S("dunes", "a thin tongue of sand crossing a stone temple courtyard", "the first sand on the paving",
       "a carved step, a fallen flower", "low close shot, 35 mm lens")], tag="sand_date")
 B("కానీ ఇంకో సైంటిస్ట్ టీమ్, ఇసుకొక్కటే దోషి కాదంటోంది.",
-  "Kaani inko scientist team, isukokkate dhoshi kaadhantondhi.", 4, [
+  "Kaani inko scientist team, isukokkate dhoshi kaadhantondhi.", 5, [
     P(T_BURIED, "zoom_in"), P(T_SCULPT, "zoom_in")])
 
 # ================================================================ 5 AN EARTHQUAKE?
@@ -805,7 +856,7 @@ B("ఆ సైంటిస్ట్, ప్యాలెస్ హెరిటే�
 B("పందొమ్మిది తరాల్లో, పది తరాలకి వారసుల సమస్య వచ్చిందని లెక్క తేల్చాడు.",
   "Pandhommidhi tharaallo, padhi tharaalaki vaarasula samasya vachchindhani lekka thelchaadu.", 6,
   scene=CHECK("పందొమ్మిది తరాలు", [("పది తరాలు: సమస్య", True, 1.4), ("తొమ్మిది తరాలు: లేదు", False, 3.0)]),
-  search=V_OLD, tag="heirs")
+  search=V_OLD, tag="heirs", callout="10 / 19", sub="తరాల్లో వారసుల సమస్య")
 B("కానీ ఆయన జవాబు వేరు. చాలా దత్తతలు, దగ్గరి బంధువుల్లోనుంచే జరిగాయి.",
   "Kaani aayana javaabu veru. Chaalaa dhaththathalu, dhaggari bandhuvullonunche jarigaayi.", 6, [
     S("court", "two small silver rings and a betel leaf on a plate, a ceremony set out in a lamp-lit hall",
@@ -891,6 +942,18 @@ claims = [
       "to die there.", ["tirumala"], "fact", [GAZ, CS07, DC19],
       "being afflicted with an incurable disease, came to Talkad for the purpose of offering sacrifices in the temple "
       "of Vedesvara."),
+    C("The prevailing tale says the viceroy suffered from the Rajpora, the 'royal boil'.", ["boil"], "legend",
+      [GAZ], "being afflicted with the Rdjpora, or royal boil"),
+    C("Legend of the name: two hunters, Tala and Kadu, cut a tree that wild elephants worshipped and found a god "
+      "inside; two stone figures said to be them stand before a temple.", ["name"], "legend", [GAZ],
+      "one tradition is that its name was derived from two Kirata brothers, Tala and Kadu"),
+    C("Kirtinarayana's image is about 8 feet high and holds a discus, a conch, a lotus and a mace.", ["vishnu"],
+      "fact", [GAZ, DC19],
+      "The figure of Kirtinarayana, about 8 feet high, is well carved and stands on a high pedestal."),
+    C("Oil poured on the inscription stone T.-Narsipur 5 was believed to ease childbirth; the oil made the middle of "
+      "the inscription illegible.", ["oil"], "legend", [GAZ],
+      "rendered illegible owing to the oil that is constantly poured over it in the belief that some of the oil in "
+      "contact with the stone"),
     C("Raja Wodeyar of Mysore took Seringapatam in 1610.", ["y1610"], "fact", [GAZ, CS07, LHI], Q_1610),
     C("The queen's name and the date differ: the popular story says Alamelamma and 1610, the 1930 Gazetteer's Talkad "
       "entry says Rangamma and 1634.", ["names", "queen"], "disputed", [GAZ, CS07, LHI],
@@ -929,8 +992,9 @@ claims = [
     C("The ASI dismantled Kirtinarayana from its foundation and rebuilt it; work taken up in 2009-10 was completed in "
       "2012.", ["rebuilt"], "fact", [DC19, CS14],
       "Its restoration was taken up in 2009-10 and completed in 2012."),
-    C("Fields around Talakad are watered by the Madhavamantri anicut and channel on the Kaveri just above the town.",
-      ["dam"], "fact", [GAZ, CS07],
+    C("Fields around Talakad are watered by the Madhavamantri anicut and channel on the Kaveri just above the town; "
+      "the channel once ran through the town, but sand pushed its course a few hundred yards north.",
+      ["dam", "canal"], "fact", [GAZ, CS07],
       "derived from the Madhavamantri anicut and channel."),
     C("A dam upstream diverted the Kaveri's water; the river's point bar dried, and monsoon winds carried the sand "
       "onto Talakad (the ecological-disaster explanation).", ["dam_effect", "wind", "eco"], "disputed",
@@ -1034,8 +1098,8 @@ board = {
              "Mysore Wodeyar curse", "temples buried in sand", "Vaidyeshwara temple Talakadu",
              "Kirtinarayana temple", "Panchalinga Darshana", "Karnataka temples", "Kaveri river",
              "temple mystery Telugu", "Telugu documentary", "Telugu facts"],
-    "chapters": ["ఇసుకలో గుళ్ళు", "రాణి శాపం", "ఇసుక వచ్చింది", "ఇసుక కింద రాజధాని", "ఒక ఆనకట్ట",
-                 "భూకంపమా?", "మిగిలిన రెండు శాపాలు"],
+    "chapters": ["ఇసుకలో గుళ్ళు", "రాణి శాపం", "ఇసుక వచ్చింది", "ఇసుక కింద రాజధాని", "తవ్వి తీసిన గుడి",
+                 "సైన్స్ ఏం చెబుతుంది?", "మిగిలిన రెండు శాపాలు"],
     "sources": [
         {"title": "Mysore Gazetteer, Vol. V (C. Hayavadana Rao, 1930): Talkad, pp. 842-849", "url": GAZ},
         {"title": "K. N. Ganeshaiah, The Thalakaadu phenomenon: a miracle or an ecological disaster?, Current "
@@ -1064,10 +1128,10 @@ board["shorts"] = [
     {"from": at("కానీ కథ ఇక్కడితో"), "to": at("మైసూరు రాజులకి, పిల్లలు"),
      "title": "రాణి పెట్టిన మూడు శాపాలు! | Talakadu Curse Story Telugu",
      "comment": "ఆ రాణి శాపం నిజంగా పని చేసిందంటారా? మీ మాట చెప్పండి."},
-    {"from": at("తలకాడులో ఇసుక, ప్రతి"), "to": at("జనం దాన్ని రాణి శాపం"),
+    {"from": at("ఒక ఊరి మీదకి, ఇసుక"), "to": at("జనం దాన్ని రాణి శాపం"),
      "title": "ఏడాదికి పది అడుగులు కదిలే ఇసుక! | Talakadu Sand Dunes Telugu",
      "comment": "మీ ఊరి మీదకి ఇసుక వస్తుంటే మీరేం చేసేవారు?"},
-    {"from": at("కీర్తినారాయణ గుడి. వందేళ్ళ"), "to": at("కానీ ఒక ప్రశ్న మిగిలింది"),
+    {"from": at("కీర్తినారాయణ గుడి. వందేళ్ళ"), "to": at("అంత కష్టపడి బయటికి"),
      "title": "ఇసుక నుంచి తీశారు... కూలిపోయింది! | Kirtinarayana Temple Talakadu Telugu",
      "comment": "ఇసుక కింద ఇంకా ఎన్ని గుళ్ళు ఉండొచ్చు అనుకుంటున్నారు?"},
     {"from": at("మాలంగి దగ్గర కావేరిలో"), "to": at("ఇక ఆఖరి శాపం"),

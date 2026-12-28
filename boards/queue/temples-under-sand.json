@@ -81,8 +81,8 @@
   "రాణి శాపం",
   "ఇసుక వచ్చింది",
   "ఇసుక కింద రాజధాని",
-  "ఒక ఆనకట్ట",
-  "భూకంపమా?",
+  "తవ్వి తీసిన గుడి",
+  "సైన్స్ ఏం చెబుతుంది?",
   "మిగిలిన రెండు శాపాలు"
  ],
  "sources": [
@@ -142,9 +142,9 @@
    "claim": "The old city of Talakad was buried beneath hills of sand nearly a mile long, with only the tops of two pagodas visible.",
    "beats": [
     2,
-    33,
     34,
-    35
+    35,
+    36
    ],
    "status": "fact",
    "sources": [
@@ -157,11 +157,11 @@
   {
    "claim": "The sand hills advanced on the town about 9-10 feet a year, mainly in the south-west monsoon, and people abandoned their houses and moved inland.",
    "beats": [
-    36,
     37,
     38,
     39,
-    40
+    40,
+    41
    ],
    "status": "fact",
    "sources": [
@@ -174,11 +174,11 @@
   {
    "claim": "The Gazetteer says people treated the sand as the curse and would do nothing without the Government; planting binding plants and casuarinas checked the drift with a good deal of success.",
    "beats": [
-    41,
     42,
     43,
     44,
-    45
+    45,
+    46
    ],
    "status": "fact",
    "sources": [
@@ -193,13 +193,12 @@
     3,
     4,
     5,
-    6,
-    24,
     25,
     26,
     27,
     28,
-    29
+    29,
+    30
    ],
    "status": "legend",
    "sources": [
@@ -215,7 +214,8 @@
    "beats": [
     20,
     21,
-    22
+    22,
+    23
    ],
    "status": "legend",
    "sources": [
@@ -228,10 +228,10 @@
   {
    "claim": "The ailing viceroy Tirumala Raja (Sri Ranga Raya) of Seringapatam went to the temple at Talakad to be cured or to die there.",
    "beats": [
+    11,
     12,
     13,
-    14,
-    15
+    14
    ],
    "status": "fact",
    "sources": [
@@ -240,6 +240,56 @@
     "https://www.deccanchronicle.com/nation/current-affairs/210719/talakadu-buried-in-sands-of-time-rich-historic-treasures-emerge-out.html"
    ],
    "quote": "being afflicted with an incurable disease, came to Talkad for the purpose of offering sacrifices in the temple of Vedesvara."
+  },
+  {
+   "claim": "The prevailing tale says the viceroy suffered from the Rajpora, the 'royal boil'.",
+   "beats": [
+    15
+   ],
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.11584"
+   ],
+   "quote": "being afflicted with the Rdjpora, or royal boil"
+  },
+  {
+   "claim": "Legend of the name: two hunters, Tala and Kadu, cut a tree that wild elephants worshipped and found a god inside; two stone figures said to be them stand before a temple.",
+   "beats": [
+    54,
+    55,
+    56,
+    57
+   ],
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.11584"
+   ],
+   "quote": "one tradition is that its name was derived from two Kirata brothers, Tala and Kadu"
+  },
+  {
+   "claim": "Kirtinarayana's image is about 8 feet high and holds a discus, a conch, a lotus and a mace.",
+   "beats": [
+    84
+   ],
+   "status": "fact",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.11584",
+    "https://www.deccanchronicle.com/nation/current-affairs/210719/talakadu-buried-in-sands-of-time-rich-historic-treasures-emerge-out.html"
+   ],
+   "quote": "The figure of Kirtinarayana, about 8 feet high, is well carved and stands on a high pedestal."
+  },
+  {
+   "claim": "Oil poured on the inscription stone T.-Narsipur 5 was believed to ease childbirth; the oil made the middle of the inscription illegible.",
+   "beats": [
+    85,
+    86,
+    87
+   ],
+   "status": "legend",
+   "sources": [
+    "https://archive.org/details/in.ernet.dli.2015.11584"
+   ],
+   "quote": "rendered illegible owing to the oil that is constantly poured over it in the belief that some of the oil in contact with the stone"
   },
   {
    "claim": "Raja Wodeyar of Mysore took Seringapatam in 1610.",
@@ -260,10 +310,10 @@
    "beats": [
     16,
     20,
-    23,
-    30,
+    24,
     31,
-    32
+    32,
+    33
    ],
    "status": "disputed",
    "sources": [
@@ -289,10 +339,10 @@
   {
    "claim": "Talakad was the Ganga capital, where their kings were crowned; around 1004 the Cholas captured it and named it Rajarajapura.",
    "beats": [
-    51,
     52,
     53,
-    54
+    58,
+    59
    ],
    "status": "fact",
    "sources": [
@@ -305,9 +355,9 @@
   {
    "claim": "The Hoysala king Vishnuvardhana drove the Cholas out and set up Kirtinarayana at Talakad in 1117, the same year as the god at Belur.",
    "beats": [
-    55,
-    56,
-    57
+    60,
+    61,
+    62
    ],
    "status": "fact",
    "sources": [
@@ -321,7 +371,7 @@
   {
    "claim": "After the Hoysala conquest Talkad was made up of seven towns and five mathas.",
    "beats": [
-    58
+    63
    ],
    "status": "fact",
    "sources": [
@@ -333,8 +383,8 @@
   {
    "claim": "The Vaidyesvara temple is built of granite; its outer walls carry miniature turrets, pilasters and figures of gods.",
    "beats": [
-    60,
-    61
+    65,
+    66
    ],
    "status": "fact",
    "sources": [
@@ -346,8 +396,8 @@
   {
    "claim": "The dvarapalakas of the Vaidyesvara temple are about 10 feet high.",
    "beats": [
-    62,
-    63
+    67,
+    68
    ],
    "status": "fact",
    "sources": [
@@ -359,9 +409,9 @@
   {
    "claim": "The five lingas: Vaidyesvara, Patalesvara and Maralesvara at Talkad, Arkesvara at Vijayapura and Mallikarjuna at Mudukuthore.",
    "beats": [
-    64,
-    65,
-    66
+    69,
+    70,
+    71
    ],
    "status": "fact",
    "sources": [
@@ -374,8 +424,8 @@
   {
    "claim": "Every few years, on a rare day, pilgrims visit all five temples in one day (Panchalinga Darshana); sand is cleared for it and lakhs come.",
    "beats": [
-    67,
-    68
+    72,
+    73
    ],
    "status": "fact",
    "sources": [
@@ -389,8 +439,8 @@
   {
    "claim": "A century ago Kirtinarayana was mostly buried, only its tower and the top of the front visible; sand was removed at the entrance so people could enter.",
    "beats": [
-    70,
-    71
+    78,
+    79
    ],
    "status": "fact",
    "sources": [
@@ -402,7 +452,7 @@
   {
    "claim": "Excavations by the Karnataka archaeology department with the University of Mysore in the 1990s exposed the temples; Kirtinarayana was recovered in the mid-nineties.",
    "beats": [
-    72
+    80
    ],
    "status": "fact",
    "sources": [
@@ -415,9 +465,9 @@
   {
    "claim": "The excavated Kirtinarayana temple collapsed in 2000.",
    "beats": [
-    73,
-    104,
-    105
+    81,
+    117,
+    118
    ],
    "status": "fact",
    "sources": [
@@ -429,8 +479,8 @@
   {
    "claim": "The ASI dismantled Kirtinarayana from its foundation and rebuilt it; work taken up in 2009-10 was completed in 2012.",
    "beats": [
-    74,
-    75
+    82,
+    83
    ],
    "status": "fact",
    "sources": [
@@ -440,11 +490,12 @@
    "quote": "Its restoration was taken up in 2009-10 and completed in 2012."
   },
   {
-   "claim": "Fields around Talakad are watered by the Madhavamantri anicut and channel on the Kaveri just above the town.",
+   "claim": "Fields around Talakad are watered by the Madhavamantri anicut and channel on the Kaveri just above the town; the channel once ran through the town, but sand pushed its course a few hundred yards north.",
    "beats": [
-    78,
-    79,
-    80
+    90,
+    91,
+    92,
+    93
    ],
    "status": "fact",
    "sources": [
@@ -456,11 +507,11 @@
   {
    "claim": "A dam upstream diverted the Kaveri's water; the river's point bar dried, and monsoon winds carried the sand onto Talakad (the ecological-disaster explanation).",
    "beats": [
-    81,
-    82,
-    83,
-    86,
-    87
+    94,
+    95,
+    96,
+    99,
+    100
    ],
    "status": "disputed",
    "sources": [
@@ -473,10 +524,10 @@
   {
    "claim": "Sand grains change from gravel near the river to fine particles toward the town; the dune sand is uniformly fine and yellow, as wind-blown sand is.",
    "beats": [
-    83,
-    84,
-    85,
-    86
+    96,
+    97,
+    98,
+    99
    ],
    "status": "fact",
    "sources": [
@@ -489,10 +540,10 @@
   {
    "claim": "The dam's date is disputed: 1336 (Ganeshaiah), the 17th century (Roy and Sethumadhav), and a manuscript verse giving a date nearly 500 years before Vidyaranya, which the Gazetteer's epigraphist called valueless.",
    "beats": [
-    88,
-    89,
-    90,
-    91
+    101,
+    102,
+    103,
+    104
    ],
    "status": "disputed",
    "sources": [
@@ -505,9 +556,9 @@
   {
    "claim": "When the sand began is disputed: the end of the 16th century (Ganeshaiah) or the middle of the 17th century (Deccan Chronicle, citing archaeological work).",
    "beats": [
-    92,
-    93,
-    94
+    105,
+    106,
+    107
    ],
    "status": "disputed",
    "sources": [
@@ -519,10 +570,10 @@
   {
    "claim": "The mound covers about 4.5 sq km; about 10 m of dune sand lies where Old Talakad stood.",
    "beats": [
-    46,
     47,
     48,
-    49
+    49,
+    50
    ],
    "status": "fact",
    "sources": [
@@ -534,14 +585,14 @@
   {
    "claim": "Roy and Sethumadhav (2014): near the top of the mound sand is almost absent over badly damaged temples, so sand alone did not destroy them; they propose repeated earthquakes. Others disagree.",
    "beats": [
-    96,
-    97,
-    98,
-    99,
-    100,
-    101,
-    102,
-    106
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    119
    ],
    "status": "disputed",
    "sources": [
@@ -554,7 +605,7 @@
   {
    "claim": "A fault zone runs along the Kaveri in this region (Ganeshaiah; Roy and Sethumadhav cite Valdiya).",
    "beats": [
-    103
+    116
    ],
    "status": "fact",
    "sources": [
@@ -567,9 +618,9 @@
   {
    "claim": "Excavations exposed older structures: under Kirtinarayana a wall, inscriptions and drainage pipes; elsewhere ring wells, a Jain basadi and a wind-breaker wall; at least two levels of the town.",
    "beats": [
-    107,
-    108,
-    109
+    120,
+    121,
+    122
    ],
    "status": "fact",
    "sources": [
@@ -581,9 +632,9 @@
   {
    "claim": "A whirlpool exists at Malangi; Ganeshaiah argues it already existed and may have prompted her to jump there.",
    "beats": [
-    110,
-    111,
-    112
+    123,
+    124,
+    125
    ],
    "status": "disputed",
    "sources": [
@@ -596,12 +647,12 @@
   {
    "claim": "Ganeshaiah examined the royal family tree kept at the Palace heritage division: lineage problems in 10 of 19 generations; adoptions from close kin may explain it (inbreeding depression); an heir was born a few years after the curse but died later.",
    "beats": [
-    113,
-    114,
-    115,
-    116,
-    117,
-    118
+    126,
+    127,
+    128,
+    129,
+    130,
+    131
    ],
    "status": "disputed",
    "sources": [
@@ -613,11 +664,11 @@
   {
    "claim": "Ganeshaiah's thesis: the three 'curses' were already visible when the story arose, and the curse was intelligently moulded onto an ecological disaster.",
    "beats": [
+    7,
     8,
-    9,
-    120,
-    121,
-    122
+    133,
+    134,
+    135
    ],
    "status": "disputed",
    "sources": [
@@ -647,7 +698,7 @@
       "camera": "low wide shot, 35 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "sand ripples, a few dry leaves, the stone tiers of the tower edged with sand",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "TALAKADU",
@@ -706,7 +757,9 @@
       "More than thirty temples, it is stated, are beneath the sand."
      ]
     }
-   }
+   },
+   "callout": "30+",
+   "callout_sub": "గుళ్ళు ఇసుక కింద"
   },
   {
    "narration": "ఊళ్ళో వాళ్ళు చెప్పే కారణం ఒక్కటే... ఒక రాణి పెట్టిన శాపం.",
@@ -727,7 +780,7 @@
       "camera": "long lens from behind, 85 mm",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "her saree edge moving, jasmine in her braid, dark water",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "THE CURSE",
@@ -759,7 +812,7 @@
       "camera": "top-down shot, 24 mm lens",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
       "details": "foam lines curving inward, a fallen jasmine flower turning",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "cue": "మూడు"
@@ -767,8 +820,8 @@
    ]
   },
   {
-   "narration": "ఈ ఊరు ఇసుక అవ్వాలి. అవతలి ఒడ్డున ఉన్న ఊరు, సుడిగుండం అవ్వాలి.",
-   "narration_roman": "Ee ooru isuka avvaali. Avathali odduna unna ooru, sudigundam avvaali.",
+   "narration": "ఈ ఊరు ఇసుక అవ్వాలి. అవతలి ఊరు సుడిగుండం అవ్వాలి. ఈ రాజులకి, పిల్లలు పుట్టకూడదు.",
+   "narration_roman": "Ee ooru isuka avvaali. Avathali ooru sudigundam avvaali. Ee raajulaki, pillalu puttakoodadhu.",
    "chapter": 0,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
@@ -780,22 +833,6 @@
      "motion": "zoom_in"
     },
     {
-     "footage": "river water flowing rocks",
-     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
-     "pick": 1,
-     "motion": "pan_left"
-    }
-   ]
-  },
-  {
-   "narration": "మూడోది ఇంకా భయంకరం. ఈ రాజులకి, పిల్లలు పుట్టకూడదు.",
-   "narration_roman": "Moododhi inkaa bhayankaram. Ee raajulaki, pillalu puttakoodadhu.",
-   "chapter": 0,
-   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
-   "visual_type": "ai_image",
-   "visual": "an empty low royal throne platform in a dark carved wooden hall, one brass lamp beside it",
-   "shots": [
-    {
      "still": {
       "subject": "an empty low royal throne platform in a dark carved wooden hall, one brass lamp beside it",
       "moment": "the empty throne in the lamp light",
@@ -806,11 +843,12 @@
       "camera": "slow wide shot, 35 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "silk cushions, a folded shawl, carved lions on the pillars",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "NO HEIRS",
-     "label_te": "వారసులు లేరు"
+     "label_te": "వారసులు లేరు",
+     "cue": "రాజులకి"
     }
    ]
   },
@@ -858,7 +896,7 @@
       "camera": "wide shot, 24 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "eucalyptus trunks, footprints in the sand",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_out"
     }
@@ -914,7 +952,7 @@
       "camera": "close shot, 50 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "carved lotus on the lintel, sand ripples",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     },
@@ -965,7 +1003,7 @@
       "camera": "low wide shot, 35 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "a brass lamp, herbs on a plate, a silk shawl",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     },
@@ -995,7 +1033,7 @@
       "camera": "close shot, 50 mm lens",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
       "details": "flowers, a brass bell, smoke curling up",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "clip": {
@@ -1049,7 +1087,7 @@
       "camera": "medium shot, 50 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "palm-leaf letters tied with thread, a seal ring",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "TIRUMALA RAJA"
@@ -1057,6 +1095,31 @@
     {
      "search": "File:TalakaduTemple1.jpg",
      "pick": 1,
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆయనకి వచ్చిన జబ్బుని, రాజపుండు అని పిలిచేవాళ్ళని పాత కథ చెబుతుంది.",
+   "narration_roman": "Aayanaki vachchina jabbuni, raajapundu ani pilichevaallani paatha katha chebuthundhi.",
+   "chapter": 1,
+   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "visual_type": "ai_image",
+   "visual": "a physician's brass tray of herbs, oils and cloth bandages beside a carved cot",
+   "shots": [
+    {
+     "still": {
+      "subject": "a physician's brass tray of herbs, oils and cloth bandages beside a carved cot",
+      "moment": "oil poured into a bowl",
+      "people": "no people visible",
+      "setting": "a seventeenth-century South Indian royal hall: carved wooden pillars, brass lamps, silk curtains, a low throne platform",
+      "weather": "still air inside, dust floating in the light",
+      "light": "warm flickering oil-lamp light, deep shadows",
+      "camera": "close shot, 50 mm lens",
+      "grade": "slightly faded warm film look, soft grain, realistic",
+      "details": "a mortar and pestle, neem leaves, a lamp",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
      "motion": "zoom_in"
     }
    ]
@@ -1080,7 +1143,7 @@
       "camera": "long wide shot, 70 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "red silk curtains, dust from the bearers' feet",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
@@ -1169,7 +1232,7 @@
       "camera": "wide low shot, 35 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "flags on bamboo poles, guards small on the walls",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "RAJA WODEYAR"
@@ -1218,7 +1281,7 @@
       "camera": "macro shot, 100 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "a carved wooden jewel box, a silk cloth",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "NOSE JEWEL",
@@ -1250,7 +1313,7 @@
       "camera": "close shot, 50 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "brass hinges, a ring of keys",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
@@ -1275,7 +1338,32 @@
       "camera": "very wide shot, 24 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "palm trees, a temple tower far away",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "సైన్యం గోడలెక్కి తలకాడుని పట్టుకుంది. అక్కడి రాజు, ఆ యుద్ధంలోనే పడిపోయాడు.",
+   "narration_roman": "Sainyam godalekki Thalakaaduni pattukundhi. Akkadi raaju, aa yuddhamlone padipoyaadu.",
+   "chapter": 1,
+   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "visual_type": "ai_image",
+   "visual": "bamboo ladders leaning on a stone town wall under smoke, seen from far away",
+   "shots": [
+    {
+     "still": {
+      "subject": "bamboo ladders leaning on a stone town wall under smoke, seen from far away",
+      "moment": "the ladders on the wall",
+      "people": "seventeenth-century South Indian soldiers seen small and far away: white turbans, spears, round shields, horses",
+      "setting": "an old South Indian temple town of the 1600s on the Kaveri bank, southern Karnataka: low tiled houses, granite temple towers, coconut palms, a sandy lane with sand piling against the doors",
+      "weather": "strong monsoon wind lifting fine sand in streams",
+      "light": "flat grey overcast light",
+      "camera": "very wide shot, 24 mm lens",
+      "grade": "slightly faded warm film look, soft grain, realistic",
+      "details": "smoke over the towers, fallen banners",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
@@ -1300,7 +1388,7 @@
       "camera": "long lens, 85 mm",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "the saree edge flying, footprints on wet sand",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     },
@@ -1331,7 +1419,7 @@
       "camera": "underwater close shot, 50 mm",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
       "details": "tiny bubbles, a thread of light from above",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "clip": {
@@ -1367,7 +1455,7 @@
       "camera": "high wide shot, 35 mm lens",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
       "details": "a jasmine string floating, black rocks",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
@@ -1419,15 +1507,15 @@
       "camera": "top-down shot, 24 mm lens",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
       "details": "foam spirals, dark rocks",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "మైసూరు రాజులకి, పిల్లలు పుట్టకూడదు.",
-   "narration_roman": "Mysore raajulaki, pillalu puttakoodadhu.",
+   "narration": "మైసూరు రాజులకి, పిల్లలు పుట్టకూడదు. ఇది నిజంగా జరిగిందా?",
+   "narration_roman": "Mysore raajulaki, pillalu puttakoodadhu. Idhi nijamgaa jarigindhaa?",
    "chapter": 1,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
@@ -1444,7 +1532,7 @@
       "camera": "slow wide shot, 35 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "silk cloth folded in it, dust in the lamp light",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
@@ -1497,7 +1585,7 @@
       "camera": "close shot, 50 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "a magnifying glass, ink stains",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "RANGAMMA?"
@@ -1565,7 +1653,7 @@
       "camera": "very wide shot, 24 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "eucalyptus line, a bullock cart track",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "pan_right"
     }
@@ -1591,7 +1679,9 @@
       "The old city of Talkad is completely buried beneath the hills of sand stretching for nearly a mile in length, only the tops of two pagodas being visible."
      ]
     }
-   }
+   },
+   "callout": "1 MILE",
+   "callout_sub": "ఇసుక కొండల పొడవు"
   },
   {
    "narration": "ఆ ఇసుక కొండలు దాదాపు ఒక మైలు పొడవు. అంటే, ఇరవై నిమిషాల నడక.",
@@ -1612,7 +1702,7 @@
       "camera": "long lens, 85 mm",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "eucalyptus shadows, sand ripples",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "1 MILE",
@@ -1626,8 +1716,8 @@
    ]
   },
   {
-   "narration": "తలకాడులో ఇసుక, ప్రతి ఏడాది తొమ్మిది పది అడుగులు ఊరి వైపు జరిగేది.",
-   "narration_roman": "Thalakaadulo isuka, prathi edaadhi thommidhi padhi adugulu oori vaipu jarigedhi.",
+   "narration": "ఒక ఊరి మీదకి, ఇసుక నడిచి వచ్చింది. ప్రతి ఏడాది, తొమ్మిది పది అడుగులు.",
+   "narration_roman": "Oka oori meedhaki, isuka nadichi vachchindhi. Prathi edaadhi, thommidhi padhi adugulu.",
    "chapter": 2,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
@@ -1644,7 +1734,7 @@
       "camera": "low shot, 35 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "a wooden door half buried, a broom against the wall",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "10 FEET A YEAR",
@@ -1662,8 +1752,8 @@
    ]
   },
   {
-   "narration": "అంటే ఏడాదికి ఒక పెద్ద గది పొడవు. పది ఏళ్ళలో, వంద అడుగులు.",
-   "narration_roman": "Ante edaadhiki oka pedhdha gadhi podavu. Padhi ellalo, vandha adugulu.",
+   "narration": "ఇది మామూలు విషయం కాదు. ఏడాదికి ఒక గది పొడవు. పది ఏళ్ళలో, వంద అడుగులు.",
+   "narration_roman": "Idhi maamoolu vishayam kaadhu. Edaadhiki oka gadhi podavu. Padhi ellalo, vandha adugulu.",
    "chapter": 2,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
@@ -1680,7 +1770,7 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "a cot left outside, a clay stove half filled with sand",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
@@ -1726,7 +1816,7 @@
       "camera": "wide shot, 35 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "a bullock cart with pots and mats, sand on the doorstep",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
@@ -1751,7 +1841,7 @@
       "camera": "low close shot, 35 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "a brass water pot by the door, rangoli buried in sand",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
@@ -1779,8 +1869,8 @@
    ]
   },
   {
-   "narration": "జనం దాన్ని రాణి శాపం అనుకున్నారు. విధితో పోరాడి లాభం లేదనుకున్నారు.",
-   "narration_roman": "Janam dhaanni raani shaapam anukunnaaru. Vidhitho poraadi laabham ledhanukunnaaru.",
+   "narration": "జనం దాన్ని రాణి శాపం అనుకున్నారు. విధితో పోరాడి లాభం లేదనుకున్నారు. నిజంగా శాపమేనా?",
+   "narration_roman": "Janam dhaanni raani shaapam anukunnaaru. Vidhitho poraadi laabham ledhanukunnaaru. Nijamgaa shaapamenaa?",
    "chapter": 2,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
@@ -1797,7 +1887,7 @@
       "camera": "medium shot, 50 mm",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "a walking stick, a tiled roof, dust",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
@@ -1845,7 +1935,7 @@
       "camera": "wide shot, 35 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "creeping green plants on the sand, a water pot",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "CASUARINA",
@@ -1898,28 +1988,23 @@
    "narration": "జియాలజిస్ట్స్ కొలిస్తే, ఆ దిబ్బ దాదాపు నాలుగున్నర చదరపు కిలోమీటర్లు.",
    "narration_roman": "Geologists kolisthe, aa dhibba dhaadhaapu naalugunnara chadharapu kilometerlu.",
    "chapter": 2,
-   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "search": "File:A Temple in Talakadu.jpg",
    "visual_type": "ai_image",
-   "visual": "an aerial view of a lens-shaped pale sand mound among green trees beside a curving river",
-   "shots": [
-    {
-     "still": {
-      "subject": "an aerial view of a lens-shaped pale sand mound among green trees beside a curving river",
-      "moment": "the mound seen from high above",
-      "people": "no people visible",
-      "setting": "pale fine yellow sand dunes beside the wide Kaveri river in southern Karnataka, tall eucalyptus and casuarina trees, the carved granite top of an old South Indian temple tower showing out of the sand",
-      "weather": "hot dry air, a little haze",
-      "light": "low golden evening sun, long shadows",
-      "camera": "aerial top-down shot",
-      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
-      "details": "the river bend, field patterns, eucalyptus",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
-     },
-     "motion": "zoom_out",
-     "label": "4.5 SQ KM",
-     "label_te": "నాలుగున్నర చదరపు కిలోమీటర్లు"
+   "visual": "document graphic",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Roy and Sethumadhav, Current Science 107(2), 2014, p. 246",
+     "source": "https://www.currentscience.ac.in/Volumes/107/02/0246.pdf",
+     "headline": "4.5 SQ. KM OF SEDIMENT",
+     "paragraphs": [
+      "A huge pile of sediment covering an area of around 4.5 sq. km forms a low-lying ridge-like hump on the left bank of the meandering Kaveri River at Talakad in the Mysore District of Karnataka."
+     ],
+     "highlight": [
+      "A huge pile of sediment covering an area of around 4.5 sq. km"
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "అంటే దాదాపు ఆరు వందల ఫుట్‌బాల్ గ్రౌండ్లు.",
@@ -1956,7 +2041,7 @@
       "camera": "low wide shot, 24 mm",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "a wooden ladder, layers in the sand",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "10 METRES",
@@ -2023,7 +2108,7 @@
       "camera": "close shot, 50 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "flower garlands, a conch, a brass plate of rice",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "GANGA CAPITAL",
@@ -2032,8 +2117,96 @@
    ]
   },
   {
-   "narration": "తర్వాత చోళులు వచ్చారు. తలకాడుని గెలిచి, దానికి రాజరాజపురం అని పేరు పెట్టారు.",
-   "narration_roman": "Tharvaatha Cholulu vachchaaru. Thalakaaduni gelichi, dhaaniki Raajaraajapuram ani peru pettaaru.",
+   "narration": "ఈ ఊరి పేరు వెనక కూడా ఒక కథ ఉంది. తల, కాడు అనే ఇద్దరు వేటగాళ్ళు.",
+   "narration_roman": "Ee oori peru venaka kuudaa oka katha undhi. Thala, Kaadu ane iddharu vetagaallu.",
+   "chapter": 3,
+   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "visual_type": "ai_image",
+   "visual": "two old weathered stone figures of hunters with bows standing one behind the other before a temple",
+   "shots": [
+    {
+     "still": {
+      "subject": "two old weathered stone figures of hunters with bows standing one behind the other before a temple",
+      "moment": "the figures in evening light",
+      "people": "no people visible",
+      "setting": "a twelfth-century granite temple of southern Karnataka in Dravidian style: outer walls carved with miniature towers and pilasters, a flat-roofed pillared porch, a stone-paved courtyard",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "folded hands, bows and arrows carved, moss",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
+     "motion": "zoom_in",
+     "label": "TALA & KADU"
+    }
+   ]
+  },
+  {
+   "narration": "అడవి ఏనుగులు ఒక చెట్టుని పూజించడం చూసి, వాళ్ళు ఆ చెట్టుని నరికారట.",
+   "narration_roman": "Adavi enugulu oka chettuni poojinchadam choosi, vaallu aa chettuni narikaarata.",
+   "chapter": 3,
+   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "visual_type": "ai_image",
+   "visual": "a huge old tree in a misty riverside forest at dawn, its trunk wide and gnarled",
+   "shots": [
+    {
+     "still": {
+      "subject": "a huge old tree in a misty riverside forest at dawn, its trunk wide and gnarled",
+      "moment": "mist around the trunk",
+      "people": "no people visible",
+      "setting": "the wide Kaveri river in southern Karnataka at a sharp bend: a pale sandbank on the inner side, a hard dark rocky bank opposite, coconut palms, a round coracle boat",
+      "weather": "still humid air",
+      "light": "low golden evening sun, long shadows",
+      "camera": "low wide shot, 24 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "hanging roots, ferns, the river behind",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "చెట్టు లోపల దేవుడి విగ్రహం కనిపించిందని, అలా ఊరికి తలకాడు అనే పేరు వచ్చిందని కథ.",
+   "narration_roman": "Chettu lopala dhevudi vigraham kanipinchindhani, alaa ooriki Thalakaadu ane peru vachchindhani katha.",
+   "chapter": 3,
+   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:SculptureTalakaduTemple.jpg",
+   "shots": [
+    {
+     "search": "File:SculptureTalakaduTemple.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ ఇద్దరు వేటగాళ్ళవి అని చెప్పే రెండు రాతి బొమ్మల్ని, ఇప్పటికీ ఒక గుడి ముందు చూపిస్తారు.",
+   "narration_roman": "Aa iddharu vetagaallavi ani cheppe rendu raathi bommalni, ippatikee oka gudi mundhu choopisthaaru.",
+   "chapter": 3,
+   "search": "File:A temple from Talakadu, Karnataka.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Mysore Gazetteer, Vol. V (C. Hayavadana Rao, 1930), Talkad, p. 846",
+     "source": "https://archive.org/details/in.ernet.dli.2015.11584",
+     "headline": "TALA AND KADA",
+     "paragraphs": [
+      "The two figures in front of this temple, standing one behind the other at an interval of a few feet with folded hands and armed with bows and arrows, are said to represent the hunters Tala and Kada"
+     ],
+     "highlight": [
+      "are said to represent the hunters Tala and Kada"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "గంగ రాజుల తర్వాత చోళులు వచ్చారు. తలకాడుని గెలిచి, దానికి రాజరాజపురం అని పేరు పెట్టారు.",
+   "narration_roman": "Ganga raajula tharvaatha Cholulu vachchaaru. Thalakaaduni gelichi, dhaaniki Raajaraajapuram ani peru pettaaru.",
    "chapter": 3,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
@@ -2050,7 +2223,7 @@
       "camera": "very wide shot, 24 mm",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "tents, war elephants small in the distance, smoke",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "RAJARAJAPURA"
@@ -2099,7 +2272,7 @@
       "camera": "very wide shot, 24 mm",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "spray from the hooves, palms on the bank",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
@@ -2167,7 +2340,7 @@
       "camera": "very wide shot, 24 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "tanks of water, palm groves, flags on the towers",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "7 TOWNS",
@@ -2295,7 +2468,7 @@
       "camera": "close shot, 50 mm lens",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
       "details": "brass lamps, camphor smoke, a bell",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "PANCHALINGA",
@@ -2374,7 +2547,7 @@
       "camera": "wide shot, 35 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "oil lamps along the path, flower plates",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     },
@@ -2413,9 +2586,120 @@
    }
   },
   {
+   "narration": "ఇక్కడిదాకా చూశారంటే, మీరు మా ఫ్యామిలీనే. మన గుడులు, స్పేస్, హిస్టరీ, సైన్స్... రోజూ కలిసి నాలెడ్జ్ పెంచుకుందాం. దయచేసి లైక్ చేసి, సబ్‌స్క్రైబ్ చేసుకోండి.",
+   "narration_roman": "Ikkadidaakaa choosaarante, meeru maa family ne. Mana gudulu, Space, History, Science... rojuu kalisi knowledge penchukundaam. Dayachesi like chesi, subscribe chesukondi.",
+   "chapter": 3,
+   "search": "Palm-leaf manuscript",
+   "visual_type": "ai_image",
+   "visual": "a brass telescope under a starry sky near an old stone temple, no people",
+   "shots": [
+    {
+     "still": {
+      "subject": "a brass telescope on a tripod pointing at a sky full of stars above an old stone temple",
+      "moment": "the Milky Way glows over the temple tower",
+      "people": "no people visible",
+      "setting": "a quiet rocky hilltop in Andhra Pradesh at night, an old South Indian stone temple on the next hill",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, weathered granite, tiny oil lamps glowing at the temple",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
+     },
+     "motion": "zoom_in",
+     "label": "JOIN OUR FAMILY"
+    },
+    {
+     "still": {
+      "subject": "a brass compass, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "moment": "the lamp lights them one beside the other",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "నచ్చితే మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో పెట్టండి. మీ ఒక్క షేర్‌తో ఇంకొంతమందికి మన నిజమైన చరిత్ర తెలుస్తుంది. మన మూలాల్ని ఎవరూ మర్చిపోకూడదు.",
+   "narration_roman": "Nachithe mee WhatsApp status lo, Insta, Facebook storyllo pettandi. Mee okka share tho inkonthamandhiki mana nijamaina charithra thelusthundhi. Mana moolaalni evaruu marchipokoodadhu.",
+   "chapter": 3,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "మీకేం అనిపిస్తుందో కామెంట్ చేయండి. ప్రతి ఒక్కటీ నేనే చదువుతాను. ఆధారాలన్నీ డిస్క్రిప్షన్‌లో ఇచ్చాను. సరే, మళ్ళీ కథలోకి.",
+   "narration_roman": "Meekem anipisthundo comment cheyandi. Prathi okkatii nene chaduvuthaanu. Aadhaaraalannii description lo ichaanu. Sare, mallii kathaloki.",
+   "chapter": 3,
+   "search": "Old books library",
+   "visual_type": "ai_image",
+   "visual": "a glowing phone beside a glass of tea, then a desk with books and research papers, no people",
+   "shots": [
+    {
+     "still": {
+      "subject": "a phone lying on a desk beside a glass of tea, its screen a plain soft glow",
+      "moment": "the phone lights up in the quiet room",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "steam rising from the tea, a closed notebook, warm reflections on the wood",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a stack of old books, research papers and an open notebook with a pen on a desk",
+      "moment": "the evidence behind the story lies ready to read",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "worn book spines without readable words, paper clips, a magnifying glass",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "cta": true,
+   "seed_beat": 75
+  },
+  {
    "narration": "ఇప్పుడు ఇంకో గుడి కథ. ఇది ఇసుక కింద నుంచి బయటికి తీసిన గుడి.",
    "narration_roman": "Ippudu inko gudi katha. Idhi isuka kindha nunchi bayatiki theesina gudi.",
-   "chapter": 3,
+   "chapter": 4,
    "search": "File:Keerthinarayana Temple, Talakadu - panoramio.jpg",
    "visual_type": "ai_image",
    "visual": "File:Keerthinarayana Temple, Talakadu - panoramio.jpg",
@@ -2430,12 +2714,13 @@
      "pick": 1,
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 74
   },
   {
    "narration": "కీర్తినారాయణ గుడి. వందేళ్ళ క్రితం, దాని గోపురం పైభాగం మాత్రమే కనిపించేది.",
    "narration_roman": "Keerthinaaraayana gudi. Vandhella kritham, dhaani gopuram paibhaagam maathrame kanipinchedhi.",
-   "chapter": 3,
+   "chapter": 4,
    "search": "File:Keerthinarayana Temple, Talakadu - panoramio.jpg",
    "visual_type": "ai_image",
    "visual": "a stepped brick temple tower rising out of a pale sand dune, the hall below fully buried",
@@ -2451,17 +2736,18 @@
       "camera": "wide shot, 35 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "sand drifting at the tower base, eucalyptus",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "KIRTINARAYANA"
     }
-   ]
+   ],
+   "seed_beat": 75
   },
   {
    "narration": "పూజ చేయాలంటే, గుమ్మం దగ్గర ఇసుక తవ్వి లోపలికి దారి చేసేవాళ్ళు.",
    "narration_roman": "Pooja cheyaalante, gummam dhaggara isuka thavvi lopaliki dhaari chesevaallu.",
-   "chapter": 3,
+   "chapter": 4,
    "search": "File:Keerthinarayana Temple, Talakadu - panoramio.jpg",
    "visual_type": "ai_image",
    "visual": "a narrow trench dug through sand down to a stone temple doorway, a lamp inside",
@@ -2477,16 +2763,17 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "sand walls of the trench, a brass lamp",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 76
   },
   {
    "narration": "తొంభైలలో ఆర్కియాలజీ డిపార్ట్‌మెంట్, ఆ గుడిని ఇసుక నుంచి పూర్తిగా బయటికి తీసింది.",
    "narration_roman": "Thombhailalo archaeology department, aa gudini isuka nunchi poorthigaa bayatiki theesindhi.",
-   "chapter": 3,
+   "chapter": 4,
    "search": "File:A Temple in Talakadu.jpg",
    "visual_type": "ai_image",
    "visual": "workers lifting baskets of sand out of a deep pit around a carved stone temple hall",
@@ -2502,7 +2789,7 @@
       "camera": "high wide shot, 24 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "string lines, numbered pegs, a measuring staff",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     },
@@ -2511,12 +2798,13 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 77
   },
   {
-   "narration": "అంత కష్టపడి బయటికి తీశారు. కానీ రెండు వేల సంవత్సరంలో... ఆ గుడి కుప్పకూలింది.",
-   "narration_roman": "Antha kashtapadi bayatiki theeshaaru. Kaani rendu vela samvathsaramlo... aa gudi kuppakoolindhi.",
-   "chapter": 3,
+   "narration": "అంత కష్టపడి బయటికి తీశారు. కానీ రెండు వేల సంవత్సరంలో... ఆ గుడి కుప్పకూలింది. ఎందుకు?",
+   "narration_roman": "Antha kashtapadi bayatiki theeshaaru. Kaani rendu vela samvathsaramlo... aa gudi kuppakoolindhi. Endhuku?",
+   "chapter": 4,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
    "visual": "a collapsed stone temple hall, pillars broken and roof slabs fallen into the sand",
@@ -2533,18 +2821,19 @@
       "camera": "wide shot, 35 mm lens",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
       "details": "cracked beams, a fallen lathe-turned pillar",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "COLLAPSED, 2000",
      "label_te": "కుప్పకూలింది"
     }
-   ]
+   ],
+   "seed_beat": 78
   },
   {
    "narration": "తర్వాత ఏ ఎస్ ఐ, ఆ గుడిని పునాది నుంచి విప్పి, రాయి రాయిగా మళ్ళీ కట్టింది.",
    "narration_roman": "Tharvaatha A S I, aa gudini punaadhi nunchi vippi, raayi raayigaa malli kattindhi.",
-   "chapter": 3,
+   "chapter": 4,
    "search": "File:Talakadu Shri Keerthinarayana Swamy Temple1.jpg",
    "visual_type": "ai_image",
    "visual": "numbered carved stone blocks laid in rows on the sand beside a temple base being rebuilt",
@@ -2560,7 +2849,7 @@
       "camera": "wide shot, 35 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "chalk numbers on the stones, a wooden tripod",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     },
@@ -2569,12 +2858,13 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 79
   },
   {
    "narration": "రెండు వేల పన్నెండుకి, కీర్తినారాయణుడి గుడి మళ్ళీ నిలబడింది.",
    "narration_roman": "Rendu vela pannenduki, Keerthinaaraayanudi gudi malli nilabadindhi.",
-   "chapter": 3,
+   "chapter": 4,
    "search": "File:Talakadu Shri Keerthinarayana Swamy Temple0.jpg",
    "visual_type": "ai_image",
    "visual": "File:Talakadu Shri Keerthinarayana Swamy Temple0.jpg",
@@ -2589,12 +2879,109 @@
      "pick": 1,
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 80
+  },
+  {
+   "narration": "లోపల విష్ణువు విగ్రహం, దాదాపు ఎనిమిది అడుగుల ఎత్తు. చేతుల్లో చక్రం, శంఖం, పద్మం, గద.",
+   "narration_roman": "Lopala Vishnuvu vigraham, dhaadhaapu enimidhi adugula eththu. Chethullo chakram, shankham, padhmam, gadha.",
+   "chapter": 4,
+   "search": "File:Talakadu Shri Keerthinarayana Swamy Temple0.jpg",
+   "visual_type": "ai_image",
+   "visual": "a tall dark stone standing Vishnu image, crowned and four-armed, holding a discus and a conch, in a lamp-lit sanctum",
+   "shots": [
+    {
+     "still": {
+      "subject": "a tall dark stone standing Vishnu image, crowned and four-armed, holding a discus and a conch, in a lamp-lit sanctum",
+      "moment": "the lamp raised before the image",
+      "people": "an elderly Karnataka temple priest in a white dhoti, sacred thread, vibhuti lines, seen from behind",
+      "setting": "a small dim granite sanctum of an old Karnataka Shiva temple: one smooth solid upright pillar with straight sides and a rounded dome top on a low round stone base, brass oil lamps, flowers",
+      "weather": "still air inside, dust floating in the light",
+      "light": "warm flickering oil-lamp light, deep shadows",
+      "camera": "low medium shot, 50 mm lens",
+      "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
+      "details": "flower garlands, a brass lamp, a silk cloth",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
+     "motion": "zoom_in",
+     "label": "8 FEET",
+     "label_te": "ఎనిమిది అడుగులు"
+    }
+   ],
+   "seed_beat": 81
+  },
+  {
+   "narration": "అప్పట్లో ఆ గుడి దగ్గర ఉన్న ఒక శాసనం రాయి మీద, జనం నూనె పోసేవాళ్ళు.",
+   "narration_roman": "Appatlo aa gudi dhaggara unna oka shaasanam raayi meedha, janam noone posevaallu.",
+   "chapter": 4,
+   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "visual_type": "ai_image",
+   "visual": "an old inscribed stone slab standing by a house, dark and shiny with oil",
+   "shots": [
+    {
+     "still": {
+      "subject": "an old inscribed stone slab standing by a house, dark and shiny with oil",
+      "moment": "oil running down the slab",
+      "people": "no people visible",
+      "setting": "a twelfth-century granite temple of southern Karnataka in Dravidian style: outer walls carved with miniature towers and pilasters, a flat-roofed pillared porch, a stone-paved courtyard",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "close shot, 50 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "old Kannada letters, a small oil can, flowers at the foot",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
+     "motion": "zoom_in"
+    }
+   ],
+   "seed_beat": 82
+  },
+  {
+   "narration": "ఆ నూనెని కాన్పు నొప్పుల్లో ఉన్న ఆడవాళ్ళ కడుపుకి రాస్తే, కాన్పు సులువు అవుతుందని నమ్మకం.",
+   "narration_roman": "Aa noone kaanpu noppullo unna aadavaalla kadupuki raasthe, kaanpu suluvu avuthundhani nammakam.",
+   "chapter": 4,
+   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "visual_type": "ai_image",
+   "visual": "a small brass bowl of oil set on a stone step beside the inscribed slab",
+   "shots": [
+    {
+     "still": {
+      "subject": "a small brass bowl of oil set on a stone step beside the inscribed slab",
+      "moment": "a hand lifting the bowl",
+      "people": "one woman's hand with glass bangles only",
+      "setting": "a twelfth-century granite temple of southern Karnataka in Dravidian style: outer walls carved with miniature towers and pilasters, a flat-roofed pillared porch, a stone-paved courtyard",
+      "weather": "hot dry air, a little haze",
+      "light": "low golden evening sun, long shadows",
+      "camera": "macro shot, 100 mm lens",
+      "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
+      "details": "drops of oil, marigolds",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
+     "motion": "zoom_in"
+    }
+   ],
+   "seed_beat": 83
+  },
+  {
+   "narration": "ఆ నూనె దెబ్బకే, శాసనం మధ్య భాగం చదవలేనంతగా అరిగిపోయిందని గెజెటీర్ రాసింది.",
+   "narration_roman": "Aa noone dhebbake, shaasanam madhya bhaagam chadhavalenanthagaa arigipoyindhani gazetteer raasindhi.",
+   "chapter": 4,
+   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "visual_type": "ai_image",
+   "visual": "File:TalakaduTemple1.jpg",
+   "shots": [
+    {
+     "search": "File:TalakaduTemple1.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
+    }
+   ],
+   "seed_beat": 84
   },
   {
    "narration": "కానీ ఒక ప్రశ్న మిగిలింది. ఇసుక కింద ఉన్న గుళ్ళు, ఎందుకు అంత దెబ్బ తిన్నాయి?",
    "narration_roman": "Kaani oka prashna migilindhi. Isuka kindha unna gullu, endhuku antha dhebba thinnaayi?",
-   "chapter": 3,
+   "chapter": 4,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
    "visual": "File:A temple buried in the sand, Talakadu.jpg",
@@ -2615,16 +3002,17 @@
       "camera": "close shot, 50 mm lens",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
       "details": "a carved lotus fragment, cracks",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 85
   },
   {
    "narration": "ఇప్పుడు శాపాన్ని పక్కన పెట్టి, సైన్స్ ఏం చెబుతుందో చూద్దాం.",
    "narration_roman": "Ippudu shaapaanni pakkana petti, science em chebuthundho choodhdhaam.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
    "visual_type": "ai_image",
    "visual": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
@@ -2640,12 +3028,13 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 86
   },
   {
    "narration": "తలకాడుకి కొంచెం పైన, కావేరి మీద ఒక పాత ఆనకట్ట ఉంది.",
    "narration_roman": "Thalakaaduki konchem paina, Kaaveri meedha oka paatha aanakatta undhi.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
    "visual": "a long low old weir of rough granite blocks across a wide river, water spilling over",
@@ -2661,7 +3050,7 @@
       "camera": "wide low shot, 35 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "foam lines, a heron on the stones, a canal head",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "MADHAVAMANTRI DAM",
@@ -2676,12 +3065,13 @@
      },
      "clip_from": "still"
     }
-   ]
+   ],
+   "seed_beat": 87
   },
   {
    "narration": "దాని పేరు మాధవమంత్రి ఆనకట్ట. దాని కాలువే, తలకాడు పొలాలకి నీళ్ళు ఇస్తుంది.",
    "narration_roman": "Dhaani peru Maadhavamanthri aanakatta. Dhaani kaaluve, Thalakaadu polaalaki neellu isthundhi.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
    "visual": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
@@ -2697,12 +3087,39 @@
      "pick": 1,
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 88
+  },
+  {
+   "narration": "ఇంకో వింత. ఆ కాలువ ఒకప్పుడు ఊరి మధ్య నుంచి వెళ్ళేది. ఇసుక దెబ్బకి, దాని దారే మారిపోయింది.",
+   "narration_roman": "Inko vintha. Aa kaaluva okappudu oori madhya nunchi velledhi. Isuka dhebbaki, dhaani dhaare maaripoyindhi.",
+   "chapter": 5,
+   "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
+   "visual_type": "ai_image",
+   "visual": "a narrow stone-lined irrigation canal choked with drifted sand in a village lane",
+   "shots": [
+    {
+     "still": {
+      "subject": "a narrow stone-lined irrigation canal choked with drifted sand in a village lane",
+      "moment": "sand in the canal",
+      "people": "no people visible",
+      "setting": "an old South Indian temple town of the 1600s on the Kaveri bank, southern Karnataka: low tiled houses, granite temple towers, coconut palms, a sandy lane with sand piling against the doors",
+      "weather": "strong monsoon wind lifting fine sand in streams",
+      "light": "flat grey overcast light",
+      "camera": "medium shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, realistic",
+      "details": "a footbridge slab, palms, a dry channel",
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+     },
+     "motion": "zoom_in"
+    }
+   ],
+   "seed_beat": 89
   },
   {
    "narration": "కట్టింది విజయనగర కాలంలో, మాధవమంత్రి అనే మంత్రి అని చెబుతారు.",
    "narration_roman": "Kattindhi Vijayanagara kaalamlo, Maadhavamanthri ane manthri ani chebuthaaru.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
    "visual": "a palm-leaf manuscript with old Kannada letters open on a wooden stand, a brass lamp",
@@ -2718,16 +3135,17 @@
       "camera": "close shot, 50 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "an iron stylus, a silk cloth",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 90
   },
   {
    "narration": "ఆనకట్ట కట్టాక, నది నీళ్ళు ఒక కాలువ వైపు మళ్ళాయి.",
    "narration_roman": "Aanakatta kattaaka, nadhi neellu oka kaaluva vaipu mallaayi.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
    "visual_type": "ai_image",
    "visual": "document graphic",
@@ -2745,12 +3163,13 @@
       "That was the time when the normal flow of the Kaveri River was impeded because of the construction of a dam on the upstream side, north of Talakad and subsequent diversion of water in a different direction."
      ]
     }
-   }
+   },
+   "seed_beat": 91
   },
   {
    "narration": "కిందకి వచ్చే నీళ్ళు తగ్గాయి. నది మలుపులో ఉన్న ఇసుక తిన్నెలు, ఎండకి బయటపడ్డాయి.",
    "narration_roman": "Kindhaki vachche neellu thaggaayi. Nadhi malupulo unna isuka thinnelu, endaki bayatapaddaayi.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
    "visual": "a wide dry pale sandbank on the inner side of a river bend, the water shrunk to a thin channel",
@@ -2766,18 +3185,19 @@
       "camera": "wide shot, 24 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "cracked mud at the edge, a stranded coracle",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "DRY SANDBANK",
      "label_te": "ఎండిన ఇసుక తిన్నె"
     }
-   ]
+   ],
+   "seed_beat": 92
   },
   {
    "narration": "వానాకాలం గాలులు, ఆ ఇసుకని ఎత్తుకుని తలకాడు మీద పోశాయి.",
    "narration_roman": "Vaanaakaalam gaalulu, aa isukani eththukuni Thalakaadu meedha poshaayi.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
    "visual": "wind lifting long streams of fine sand off a dry river sandbank toward distant temple towers",
@@ -2793,7 +3213,7 @@
       "camera": "low wide shot, 24 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "palms bending, dark clouds",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "clip": {
@@ -2812,12 +3232,13 @@
      "pick": 1,
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 93
   },
   {
    "narration": "ఒక సైంటిస్ట్, నది దగ్గర్నుంచి ఊరి దాకా ఇసుకని పరీక్షించాడు.",
    "narration_roman": "Oka scientist, nadhi dhaggarnunchi oori dhaakaa isukani pareekshinchaadu.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
    "visual": "sand samples in small glass jars lined up on a wooden board on the dune",
@@ -2833,16 +3254,17 @@
       "camera": "close shot, 50 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "a sieve, a notebook, a measuring tape",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 94
   },
   {
    "narration": "నది దగ్గర గులకరాళ్ళు ఎక్కువ. ఊరి వైపు వెళ్ళే కొద్దీ, సన్నని ఇసుక, మట్టి.",
    "narration_roman": "Nadhi dhaggara gulakaraallu ekkuva. Oori vaipu velle koddhee, sannani isuka, matti.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:A temple buried in the sand, Talakadu.jpg",
    "visual_type": "ai_image",
    "visual": "split graphic",
@@ -2858,12 +3280,13 @@
       "label": "TOWN: FINE SAND"
      }
     }
-   }
+   },
+   "seed_beat": 95
   },
   {
    "narration": "దిబ్బల్లోని ఇసుక పసుపు రంగులో, ఒకే సైజులో ఉంటుంది. గాలి తెచ్చిన ఇసుకకి గుర్తు అదే.",
    "narration_roman": "Dhibballoni isuka pasupu rangulo, oke sizulo untundhi. Gaali thechchina isukaki gurthu adhe.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
    "visual": "a hand letting fine yellow sand run through the fingers above a dune",
@@ -2879,18 +3302,19 @@
       "camera": "macro shot, 100 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "uniform fine grains, sunlight on them",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "WIND-BLOWN SAND",
      "label_te": "గాలి తెచ్చిన ఇసుక"
     }
-   ]
+   ],
+   "seed_beat": 96
   },
   {
    "narration": "అంటే శాపం కాదు. ఒక ఆనకట్ట వల్ల మొదలైన, పర్యావరణ ప్రమాదం అన్నమాట.",
    "narration_roman": "Ante shaapam kaadhu. Oka aanakatta valla modhalaina, paryaavarana pramaadham annamaata.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
    "visual": "File:A Temple in Talakadu.jpg",
@@ -2911,16 +3335,17 @@
       "camera": "very wide shot, 24 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "the canal, fields, eucalyptus",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 97
   },
   {
    "narration": "కానీ ఇక్కడ లెక్క తప్పింది. ఆనకట్ట కట్టిన ఏడాది ఎప్పుడు?",
    "narration_roman": "Kaani ikkada lekka thappindhi. Aanakatta kattina edaadhi eppudu?",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
    "visual": "File:Vaidyeshvara Temple (1000 AD) at Talakad.JPG",
@@ -2936,12 +3361,13 @@
      "pick": 1,
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 98
   },
   {
    "narration": "ఒక పేపర్ పదమూడు వందల ముప్పై ఆరు అంటుంది. ఇంకో పేపర్, పదిహేడో శతాబ్దం అంటుంది.",
    "narration_roman": "Oka paper padhamoodu vandhala muppai aaru antundhi. Inko paper, padhihedo shathaabdham antundhi.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:Vaidyeshvara Temple (1000 AD) at Talakad.JPG",
    "visual_type": "ai_image",
    "visual": "checklist graphic",
@@ -2967,12 +3393,13 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 99
   },
   {
    "narration": "ఒక పాత తాళపత్రం అయితే, ఇంకా ఐదొందల ఏళ్ళ ముందే కట్టారని రాసింది.",
    "narration_roman": "Oka paatha thaalapathram aithe, inkaa aidhondhala ella mundhe kattaarani raasindhi.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
    "visual": "an old bundle of palm-leaf manuscripts untied on a mat",
@@ -2988,16 +3415,17 @@
       "camera": "close shot, 50 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "frayed thread, old Kannada letters, a lamp",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 100
   },
   {
-   "narration": "కానీ ఆ తాళపత్రాల్లోని లెక్కల్ని, పండితులే నమ్మలేదు.",
-   "narration_roman": "Kaani aa thaalapathraalloni lekkalni, pandithule nammaledhu.",
-   "chapter": 4,
+   "narration": "కానీ ఆ తాళపత్రాల్లోని లెక్కల్ని, పండితులే నమ్మలేదు. తల పట్టుకునే లెక్కలు అవి.",
+   "narration_roman": "Kaani aa thaalapathraalloni lekkalni, pandithule nammaledhu. Thala pattukune lekkalu avi.",
+   "chapter": 5,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
    "visual": "File:TalakaduTemple1.jpg",
@@ -3007,12 +3435,13 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 101
   },
   {
    "narration": "ఇసుక ఎప్పుడు మొదలైంది అన్నదానిపైనా, ఒకే మాట లేదు.",
    "narration_roman": "Isuka eppudu modhalaindhi annadhaanipainaa, oke maata ledhu.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
    "visual": "File:A temple buried in the sand, Talakadu.jpg",
@@ -3033,16 +3462,17 @@
       "camera": "close shot, 50 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "sand layers, a small trowel",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 102
   },
   {
    "narration": "ఒక పేపర్, పదహారో శతాబ్దం చివర్లో అంటుంది. తవ్వకాల టీమ్, పదిహేడో శతాబ్దం మధ్యలో అంటుంది.",
    "narration_roman": "Oka paper, padhahaaro shathaabdham chivarlo antundhi. Thavvakaala team, padhihedo shathaabdham madhyalo antundhi.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:A Temple in Talakadu.jpg",
    "visual_type": "ai_image",
    "visual": "document graphic",
@@ -3062,12 +3492,13 @@
      "outlet": "Deccan Chronicle",
      "date": "21 Jul 2019"
     }
-   }
+   },
+   "seed_beat": 103
   },
   {
    "narration": "అంటే రాణి కథకి ముందే, ఇసుక కదలడం మొదలై ఉండొచ్చు. ఈ విషయం గుర్తుంచుకోండి.",
    "narration_roman": "Ante raani kathaki mundhe, isuka kadhaladam modhalai undochchu. Ee vishayam gurthunchukondi.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
    "visual": "a thin tongue of sand crossing a stone temple courtyard",
@@ -3083,16 +3514,17 @@
       "camera": "low close shot, 35 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "a carved step, a fallen flower",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 104
   },
   {
    "narration": "కానీ ఇంకో సైంటిస్ట్ టీమ్, ఇసుకొక్కటే దోషి కాదంటోంది.",
    "narration_roman": "Kaani inko scientist team, isukokkate dhoshi kaadhantondhi.",
-   "chapter": 4,
+   "chapter": 5,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
    "visual": "File:A temple buried in the sand, Talakadu.jpg",
@@ -3107,7 +3539,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 105
   },
   {
    "narration": "రెండు వేల పద్నాలుగులో, ఇద్దరు జియాలజిస్ట్స్ ఈ దిబ్బ మీద ఫీల్డ్ స్టడీ చేశారు.",
@@ -3128,7 +3561,7 @@
       "camera": "close shot, 50 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "a field notebook, a map, eucalyptus shade",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     },
@@ -3137,7 +3570,8 @@
      "pick": 1,
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 106
   },
   {
    "narration": "వాళ్ళకి ఒక వింత కనిపించింది. దిబ్బ పైభాగంలో, ఇసుక దాదాపు లేదు.",
@@ -3158,11 +3592,12 @@
       "camera": "low close shot, 35 mm lens",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
       "details": "broken brick pieces in the clay, a few stones",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 107
   },
   {
    "narration": "కానీ అక్కడి గుళ్ళు కూడా, ముక్కలు ముక్కలుగా పడిపోయి ఉన్నాయి.",
@@ -3183,13 +3618,14 @@
       "camera": "wide shot, 35 mm lens",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
       "details": "a carved moulding piece upside down, dry grass",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "RUINS",
      "label_te": "శిథిలాలు"
     }
-   ]
+   ],
+   "seed_beat": 108
   },
   {
    "narration": "ఇసుక బరువు వల్ల మాత్రమే, ఈ గుళ్ళు పడిపోలేదని వాళ్ళు రాశారు.",
@@ -3212,7 +3648,8 @@
       "Virtual absence of sand deposits over some severely damaged temples occurring near the top suggests that destruction could not have taken place only because of the load of the overlying sands."
      ]
     }
-   }
+   },
+   "seed_beat": 109
   },
   {
    "narration": "ఒక జైన బసది దగ్గర, రాళ్ళు అటూ ఇటూ చెల్లాచెదురుగా పడి ఉన్నాయి.",
@@ -3233,11 +3670,12 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
       "details": "eucalyptus trunks, dry leaves, a broken lintel",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 110
   },
   {
    "narration": "మట్టి పొరల్లో, ఇటుక ముక్కలు, రాతి ముక్కలు, నది గులకరాళ్ళు కలిసిపోయి ఉన్నాయి.",
@@ -3258,11 +3696,12 @@
       "camera": "close shot, 50 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "string line, a label tag",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 111
   },
   {
    "narration": "వాళ్ళ జవాబు... ఇక్కడ పెద్ద భూకంపాలు వచ్చి ఉండొచ్చు.",
@@ -3284,13 +3723,14 @@
       "camera": "low wide shot, 24 mm lens",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
       "details": "fractured bricks, a leaning arch, sand at the base",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "EARTHQUAKE?",
      "label_te": "భూకంపమా?"
     }
-   ]
+   ],
+   "seed_beat": 112
   },
   {
    "narration": "కావేరి వెంట ఒక ఫాల్ట్ జోన్ ఉందని, రెండు పేపర్లూ చెబుతున్నాయి.",
@@ -3311,7 +3751,8 @@
      "pick": 1,
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 113
   },
   {
    "narration": "ఇదే నిజమైతే, కీర్తినారాయణ గుడి ఎందుకు కూలిందో కూడా అర్థమవుతుంది.",
@@ -3331,7 +3772,8 @@
      "pick": 1,
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 114
   },
   {
    "narration": "ఆ గుడి అప్పటికే, ఒక పాత భూకంపం దెబ్బ తిని ఉండొచ్చని వాళ్ళ అంచనా.",
@@ -3352,11 +3794,12 @@
       "camera": "close shot, 50 mm lens",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
       "details": "shifted stone courses, sand in the gap",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 115
   },
   {
    "narration": "కానీ ఈ భూకంపం థియరీని అందరూ ఒప్పుకోలేదు. ఇది ఇంకా చర్చలోనే ఉంది.",
@@ -3371,7 +3814,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 116
   },
   {
    "narration": "ఇంకో విషయం దిమ్మతిరిగేలా చేస్తుంది. కీర్తినారాయణ గుడి కిందే, ఇంకా పాత కట్టడాలు ఉన్నాయి.",
@@ -3392,11 +3836,12 @@
       "camera": "top-down shot, 24 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "wet sand walls, an older wall at the bottom",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 117
   },
   {
    "narration": "గోడలు, శాసనాలు, డ్రైనేజ్ పైపులు. చుట్టుపక్కల బావులు, ఒక జైన బసది, గాలిని ఆపే గోడ కూడా.",
@@ -3427,7 +3872,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 118
   },
   {
    "narration": "అంటే ఈ ఇసుక కింద ఒక్క ఊరు కాదు. ఒకదాని మీద ఒకటి, ఊళ్ళ పొరలు.",
@@ -3448,13 +3894,14 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "sand layers, a ladder",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "TWO LEVELS",
      "label_te": "రెండు పొరలు"
     }
-   ]
+   ],
+   "seed_beat": 119
   },
   {
    "narration": "మాలంగి దగ్గర కావేరిలో, నిజంగానే ఒక సుడిగుండం ఉంది.",
@@ -3475,7 +3922,7 @@
       "camera": "high wide shot, 35 mm lens",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
       "details": "foam rings, floating leaves, black rocks",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "MALANGI",
@@ -3491,7 +3938,8 @@
      "clip_from": "still",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 120
   },
   {
    "narration": "ఒక సైంటిస్ట్ లాజిక్ సింపుల్. సుడిగుండం ముందే ఉంది కాబట్టే, రాణి అక్కడ దూకి ఉండొచ్చు.",
@@ -3517,11 +3965,12 @@
       "camera": "medium shot, 50 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "wet rocks, a jasmine string caught on a stone",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 121
   },
   {
    "narration": "అంటే శాపం సుడిగుండాన్ని పుట్టించలేదు. సుడిగుండమే, శాపంలోకి వచ్చింది.",
@@ -3542,11 +3991,12 @@
       "camera": "water-level shot, 24 mm lens",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
       "details": "spray, black water, grey sky",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 122
   },
   {
    "narration": "ఇక ఆఖరి శాపం. మైసూరు రాజ కుటుంబంలో, వారసుల కష్టం నిజమేనా?",
@@ -3567,13 +4017,14 @@
       "camera": "top-down shot, 35 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "many names in boxes and lines, a brass paperweight",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "label": "FAMILY TREE",
      "label_te": "వంశవృక్షం"
     }
-   ]
+   ],
+   "seed_beat": 123
   },
   {
    "narration": "ఆ సైంటిస్ట్, ప్యాలెస్ హెరిటేజ్ విభాగంలో ఉన్న ఫ్యామిలీ ట్రీని చెక్ చేశాడు.",
@@ -3594,11 +4045,12 @@
       "camera": "macro shot, 100 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "names, lines, a reading glass",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 124
   },
   {
    "narration": "పందొమ్మిది తరాల్లో, పది తరాలకి వారసుల సమస్య వచ్చిందని లెక్క తేల్చాడు.",
@@ -3624,7 +4076,10 @@
       }
      ]
     }
-   }
+   },
+   "callout": "10 / 19",
+   "callout_sub": "తరాల్లో వారసుల సమస్య",
+   "seed_beat": 125
   },
   {
    "narration": "కానీ ఆయన జవాబు వేరు. చాలా దత్తతలు, దగ్గరి బంధువుల్లోనుంచే జరిగాయి.",
@@ -3645,11 +4100,12 @@
       "camera": "close shot, 50 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "flowers, turmeric, a brass lamp",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 126
   },
   {
    "narration": "దగ్గరి బంధువుల మధ్య పెళ్ళిళ్ళ వల్ల వచ్చే జన్యు సమస్యలే, కారణం కావచ్చని ఆయన అంచనా.",
@@ -3665,7 +4121,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 127
   },
   {
    "narration": "శాపం తర్వాత కొన్నేళ్ళకే, రాజుకి ఒక వారసుడు పుట్టాడని కూడా ఆయన రాశాడు. తర్వాత ఆ బాబు చనిపోయాడు.",
@@ -3686,11 +4143,12 @@
       "camera": "close shot, 50 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "a folded silk cloth, a string of beads",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 128
   },
   {
    "narration": "ఇప్పుడు ఈ కథలో అతి పెద్ద ట్విస్ట్.",
@@ -3705,7 +4163,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 129
   },
   {
    "narration": "శాపం పెట్టినప్పుడే, ఈ మూడు సంకేతాలు ఊళ్ళో కనిపిస్తూ ఉండొచ్చు.",
@@ -3727,11 +4186,12 @@
       "camera": "wide shot, 35 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "a temple tower, palms, a cart",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 130
   },
   {
    "narration": "కనిపిస్తున్న వాటినే ఎవరో తెలివిగా, ఒక శాపం కథగా అల్లారని ఆయన వాదన.",
@@ -3757,11 +4217,12 @@
       "camera": "wide shot, 35 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
       "details": "the lamp, the leaves, a village wall",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 131
   },
   {
    "narration": "మూడు శాపాలు, మూడు జవాబులు. ఇసుక, సుడిగుండం, వారసులు.",
@@ -3792,7 +4253,8 @@
       }
      ]
     }
-   }
+   },
+   "seed_beat": 132
   },
   {
    "narration": "అయినా ఒక ప్రశ్న మిగిలే ఉంది. ఈ దిబ్బ కింద, ఇంకా ఎన్ని గుళ్ళు నిద్రపోతున్నాయి?",
@@ -3813,11 +4275,12 @@
       "camera": "low wide shot, 24 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "a single stone finial showing, eucalyptus",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 133
   },
   {
    "narration": "ఇసుకా, భూకంపమా, మనుషుల తప్పా... ఏది ఎంత కారణం అన్నది, ఇంకా తేలలేదు.",
@@ -3837,7 +4300,8 @@
      "pick": 1,
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 134
   },
   {
    "narration": "ఒక్క మాటలో చెప్పాలంటే, ప్రకృతిని మనం మార్చితే, అది మన ఊళ్ళని మార్చేస్తుంది.",
@@ -3858,7 +4322,8 @@
      "pick": 1,
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 135
   },
   {
    "narration": "నాలుగొందల ఏళ్ళుగా తలకాడు, ఆ మాటని ఇసుక రూపంలో చెబుతూనే ఉంది.",
@@ -3879,7 +4344,7 @@
       "camera": "wide shot, 35 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
       "details": "long shadows on the sand, birds over the river",
-      "avoid": "English text, readable signs, North Indian or Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, a face on the linga, standing Nandi, walking statues, glowing magic light, modern phones, plastic, cartoon style, gore"
+      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
      "clip": {
@@ -3893,7 +4358,8 @@
      "clip_from": "still",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 136
   },
   {
    "narration": "ప్రపంచం దాచిన ఇలాంటి నిజమైన కథల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -3908,31 +4374,32 @@
      "pick": 1,
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 137
   }
  ],
  "shorts": [
   {
    "from": 20,
-   "to": 28,
+   "to": 29,
    "title": "రాణి పెట్టిన మూడు శాపాలు! | Talakadu Curse Story Telugu",
    "comment": "ఆ రాణి శాపం నిజంగా పని చేసిందంటారా? మీ మాట చెప్పండి."
   },
   {
-   "from": 36,
-   "to": 42,
+   "from": 37,
+   "to": 43,
    "title": "ఏడాదికి పది అడుగులు కదిలే ఇసుక! | Talakadu Sand Dunes Telugu",
    "comment": "మీ ఊరి మీదకి ఇసుక వస్తుంటే మీరేం చేసేవారు?"
   },
   {
-   "from": 70,
-   "to": 76,
+   "from": 78,
+   "to": 81,
    "title": "ఇసుక నుంచి తీశారు... కూలిపోయింది! | Kirtinarayana Temple Talakadu Telugu",
    "comment": "ఇసుక కింద ఇంకా ఎన్ని గుళ్ళు ఉండొచ్చు అనుకుంటున్నారు?"
   },
   {
-   "from": 110,
-   "to": 113,
+   "from": 123,
+   "to": 126,
    "title": "శాపం ముందా, సుడిగుండం ముందా? | Malangi Whirlpool Telugu",
    "comment": "సుడిగుండం ముందే ఉండి ఉంటుందా? మీకేమనిపిస్తోంది?"
   }
