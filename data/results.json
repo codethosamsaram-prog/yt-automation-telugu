@@ -254,6 +254,10 @@
    "24h": {
     "views": 24,
     "age_h": 24
+   },
+   "48h": {
+    "views": 25,
+    "age_h": 49
    }
   }
  },
@@ -319,7 +323,12 @@
   "title": "షార్క్ పన్ను నుంచి నిధి?! | Metal Nodules, Matsya 6000 Telugu #Shorts",
   "short": true,
   "published": "2026-12-27T07:30:31Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 210,
+    "age_h": 25
+   }
+  }
  },
  "8wQ7yBiYr8c": {
   "title": "ఏలియన్స్ కోసం తెలుగులో మెసేజ్ పంపిన నాసా! | Voyager 1 Golden Record Telugu",
@@ -331,6 +340,18 @@
   "title": "భూమి ఆఖరి ఫోటో... ఒక్క చుక్క! | Pale Blue Dot, Voyager 1 Telugu #Shorts",
   "short": true,
   "published": "2026-12-27T14:00:15Z",
+  "marks": {}
+ },
+ "KSOeuurfN8o": {
+  "title": "ఏలియన్స్‌కి తెలుగులో నమస్తే! | Golden Record, Voyager 1 Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-28T07:30:26Z",
+  "marks": {}
+ },
+ "i7AoDasOrK0": {
+  "title": "మూగబోయిన వాయేజర్‌ని బతికించిన పాత నోట్! | Voyager 1 Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-27T15:30:14Z",
   "marks": {}
  }
 }
