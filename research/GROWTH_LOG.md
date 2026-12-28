@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-28 15:18 (two Ramappa Shorts began with a dull statement)
+- Found: Shorts bring most subscribers (14 from about 14,400 views, full videos 6 from about 730). Ramappa is made and waiting; its Short 2 opened "to everyone this is Ramappa temple", its Short 4 "the tower bricks are light", where nothing happens.
+- Changed (boards/queue/ramappa.json, beats 37 and 89, both narration lines): Short 2 now opens on a sculptor's name staying with the temple, Short 4 on a brick that does not sink. Same facts (beat 89 added to the float claim), 8 of 8 clips kept.
+- Will see: share watched of these two against Ramappa's other two Shorts. Small numbers, a hint only.
+- Rejected: opening lines of the other queued Shorts (all first sentences are 8 words or fewer); new search words (queued titles carry the names people type); the lesson against "strange event" openings (4 videos, mixed with other differences).
+
 ## 2026-12-28 13:20 (place names on maps ran off the edge of the phone screen in Shorts)
 - Found: Shorts bring nearly all views and subscribers (14 from about 14,400). Test pictures of the next 1971 video's Short maps showed "DEFENCE COLO" and "PARLIA" instead of the full names; a few other coming maps had names slightly past the edge.
 - Changed (motion/src/components/RouteMap.tsx): a name that would cross the right edge now slides left and stays whole. Test pictures drawn before and after, upright and wide. A plain mistake fix; words, clips and the thumbnail test untouched.

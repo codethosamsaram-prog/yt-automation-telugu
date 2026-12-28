@@ -154,6 +154,7 @@
    "beats": [
     0,
     2,
+    89,
     96,
     97,
     98,
@@ -1797,8 +1798,8 @@
    ]
   },
   {
-   "narration": "అందరికీ ఇది రామప్ప గుడి. ఆ పేరు దీన్ని చెక్కిన శిల్పిదని, ప్రభుత్వ ప్రెస్ నోట్ చెబుతోంది.",
-   "narration_roman": "Andharikii idhi Raamappa gudi. Aa peru dheenni chekkina shilpidhani, prabhuthva press note chebuthondhi.",
+   "narration": "ఒక శిల్పి పేరే ఈ గుడికి నిలిచిపోయింది! అందరూ దీన్ని రామప్ప గుడి అంటారు. ఆ పేరు చెక్కిన శిల్పిదని, ప్రభుత్వ ప్రెస్ నోట్ చెబుతోంది.",
+   "narration_roman": "Oka shilpi pere ee gudiki nilichipoyindhi! Andharuu dheenni Raamappa gudi antaaru. Aa peru chekkina shilpidhani, prabhuthva press note chebuthondhi.",
    "chapter": 2,
    "search": "Ramappa temple",
    "visual_type": "ai_image",
@@ -3041,8 +3042,8 @@
    "seed_beat": 87
   },
   {
-   "narration": "రామప్ప గుడి గోపురం ఇటుకలు తేలికైనవి. బరువు తగ్గించడానికే అలా కట్టారు.",
-   "narration_roman": "Ramappa gudi gopuram itukalu thelikainavi. Baruvu thagginchadaanikey alaa kattaaru.",
+   "narration": "రామప్ప ఇటుకని నీళ్లలో వేస్తే, మునగదు! గోపురం బరువు తగ్గించడానికే, ఇలాంటి ఇటుకలు వాడారు.",
+   "narration_roman": "Ramappa itukani neellalo vesthe, munagadhu! Gopuram baruvu thagginchadaanikey, ilaanti itukalu vaadaaru.",
    "chapter": 5,
    "search": "Ramappa temple",
    "visual_type": "ai_image",
