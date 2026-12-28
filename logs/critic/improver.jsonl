@@ -45,3 +45,4 @@
 {"at": "20261228-0151", "branch": "improve/20261228-0719-publish-grow-ramappa", "result": "merged", "change": "The Ramappa video now asks how the temple stands on sand, instead of telling who wrote the report, one minute in", "selfcheck_tail": ""}
 {"at": "20261228-0351", "branch": "improve/20261228-0935-publish-grow-opening", "result": "merged", "change": "The Sangameswaram video no longer repeats in its third line what the first line already said", "selfcheck_tail": ""}
 {"at": "20261228-0606", "branch": "improve/20261228-1133-publish-grow-stockclips", "result": "merged", "change": "The 1971 phone call video no longer asks for stock clips that could show a foreign court or a police chase", "selfcheck_tail": ""}
+{"at": "20261228-0610", "branch": "improve/20261228-publish-fix-lessons", "result": "merged", "change": "Lessons missed because YouTube's daily allowance was used up are made the same day, as soon as it is back", "selfcheck_tail": ""}
