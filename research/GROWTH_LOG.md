@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-30 03:18 (three lines in the Mangalyaan script that viewers would catch as wrong)
+- Found: ISRO and space bring the most followers (12 from about 8,400 Short views). The waiting Mangalyaan script called Japan "our neighbouring country", gave 23 minutes as 3 T20 overs (it is about 5), and said "that question" in Nature journal before asking any (the source is Nature India).
+- Changed (boards/queue/mangalyaan-sleeping-engine.json, beats 2, 43, 93, both narration lines): all three put right; beat 43 also opens a Short. Pictures and clips unchanged.
+- Will see: no such correction in the comments once it is public, and watching at 0:30 (one line, so only a hint).
+- Rejected: new titles or search words for waiting videos (they already carry the searched words; the plan asks for no visible change); openings of the Talakadu, sleep and palace scripts (read, nothing clearly weak).
+
 ## 2026-12-30 01:19 (the next space video had an empty promise at about 0:40 and an "air" check on the Moon)
 - Found: full videos lose 30-50 points early. The next script (lost Chandrayaan-1) said "see that count and you will be amazed" with no count; later "checking the air" at the Moon, and "until the earlier orbit" in a Short's opening.
 - Changed (boards/queue/lost-chandrayaan-1.json, beats 11, 36, 49, both narration lines): beat 11 now gives the real number (over 3,000 rounds of the Moon, in the claims); the other two are said plainly. Pictures and clips unchanged.
