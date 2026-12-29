@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-29 13:35 (queued Shorts whose first line meant nothing to a new viewer)
+- Found: Shorts gave 20 of 26 new subscribers in 28 days; 47% once swiped ours away. 6 queued Short openings named nothing a stranger knows ("the treasure that went south", "a warehouse", a bare temple name).
+- Changed (temples-under-sand, palace-treasure-on-the-run): the first line of those 6 now says what it is and that something happens, both narration lines; facts, pictures and clips unchanged. `research/short_openings_20261229.py`.
+- Will see: share watched of these Shorts against the other Shorts of the same two videos. Small numbers, a hint only.
+- Rejected: moving a Short to the video's opening beats (new scripts may do that, these read well where they are); titles, pictures or thumbnails (the manager asked for no other visible change now).
+
 ## 2026-12-29 12:30 (one main kind of story; the owner's yes)
 - Found: 33 subscribers from about 25,000 views; topics jump between temples, space, war and the sea. On 80 Telugu channels real lives, animals, mystery and the body beat space and war (a hint).
 - Changed (CLAUDE.md FOCUS, QUEUE_WRITER.md, `supply.order`): the next 10 new scripts are true stories with a mystery; the queue may grow to 14 for them; a ready focus story is released before the others.
