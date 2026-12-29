@@ -83,5 +83,13 @@
    "photo not on Commons: File:Chandryaan1modelatNSPD24TVM2.jpg",
    "4 quotes do not stand word for word on their pages (python research/quote_check.py lost-chandrayaan-1)"
   ]
+ },
+ {
+  "at": "2026-12-29T21:20+05:30",
+  "file": "boards/queue/temples-under-sand.json",
+  "branch": "claude/trusting-heisenberg-7bcujn",
+  "sha": "cd6346712877fb71d8f278d536e3d20cdedf7d20",
+  "result": "merged",
+  "problems": []
  }
 ]
