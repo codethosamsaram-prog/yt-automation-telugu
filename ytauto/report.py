@@ -44,6 +44,17 @@ def snapshot(stats: dict, vids: list[dict], ana: dict, now: datetime) -> dict:
                        for v in vids if v["public"]}}
 
 
+def last_known(state: list[dict]) -> dict | None:
+    """The last snapshot, plus the last numbers of every video YouTube left out of it. On 29 Dec 2026 its list missed
+    three public videos once: the next mail would have counted all their old views as new."""
+    if not state:
+        return None
+    videos: dict = {}
+    for s in state:
+        videos |= s["videos"]
+    return state[-1] | {"videos": videos}
+
+
 def moved(old: dict, new: dict) -> list[dict]:
     """What every public video gained between two snapshots; a video that was not there before starts at zero.
     YouTube's view counter can step back a little between two readings: that is not a loss."""
@@ -158,7 +169,7 @@ def main() -> int:
     stats, vids = promote.channel(uploader.service())
     f = settings.ROOT / "data" / "analytics.json"
     ana = {v["video"]: v for v in (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get("videos", [])}
-    old, new = state[-1] if state else None, snapshot(stats, vids, ana, now)
+    old, new = last_known(state), snapshot(stats, vids, ana, now)
     since = datetime.fromisoformat(old["at"]) if old else now - timedelta(hours=24)
     log, told = settings.ROOT / "research" / "GROWTH_LOG.md", [x for s in state for x in s.get("told", [])]
     yours = for_owner(log.read_text(encoding="utf-8") if log.exists() else "", told)[:3]
