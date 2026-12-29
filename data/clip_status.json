@@ -52,10 +52,10 @@
   },
   "boards/queue/temples-under-sand.json": {
    "board_id": "temples-under-sand",
-   "done": 0,
+   "done": 6,
    "total": 8,
-   "pct": 0,
-   "ready": false
+   "pct": 75,
+   "ready": true
   },
   "boards/queue/yaganti.json": {
    "board_id": "yaganti",
@@ -73,9 +73,9 @@
   },
   "boards/2026-12-27.json": {
    "board_id": "gandikota",
-   "done": 7,
+   "done": 9,
    "total": 9,
-   "pct": 78,
+   "pct": 100,
    "ready": true
   },
   "boards/2026-12-28.json": {
