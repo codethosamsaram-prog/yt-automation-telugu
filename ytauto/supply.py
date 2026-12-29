@@ -65,7 +65,10 @@ def order(queue: dict[str, dict], clips: dict[str, dict], last_category: str, fi
     def key(rel: str):
         b, c = queue[rel], clips.get(rel, {})
         slug = Path(rel).stem
-        return (first.index(slug) if slug in first else len(first), not c.get("ready"), not b.get("focus"), b.get("category") == last_category, b.get("queue_order", 99))
+        # 2026-12-29: a remake of an old video has its clips by nature; "ready first" put Lepakshi and Ramappa before every new true and ISRO
+        # story, the ones that bring followers. A released story still gets its clips (due boards first), and 3 videos are on the way meanwhile.
+        ready = c.get("ready") and not b.get("remake")
+        return (first.index(slug) if slug in first else len(first), not ready, not b.get("focus"), b.get("category") == last_category, b.get("queue_order", 99))
     return sorted(queue, key=key)
 
 

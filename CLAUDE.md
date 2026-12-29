@@ -250,6 +250,7 @@ pool `id` (`data/picks/pool.json`; the text there is a lead, never proof):
   3. `slv3-fall-and-rise`: the 1979 rocket that fell into the sea, who took the blame, and the second try in 1980.
   4. `church-that-became-a-rocket-station`: Thumba, 1963, the first rocket from an Indian fishing village.
   5. `satellite-on-a-bullock-cart`: APPLE, 1981, and the real reason for the cart.
+  A ready remake of an old video (Lepakshi, Ramappa) no longer goes before these and the FOCUS stories (`supply.order`, 2026-12-29).
   Each needs 4 Shorts that stand alone and open on the event itself (the ship, the engine, the silence), never on background.
 - **FOLLOW THE HITS (2026-12-29; the owner lifted his rule of 23 Dec "dont write scripts from the most liked shorts" for the goal of 2,000 subscribers in a month):** read "Hits to follow" in
   `research/LESSONS.md`. About every 4th new script (never two in a row) is a NEW true story with the same PULL as the top hit there: the same feeling, question or kind of hero, another event, person and
