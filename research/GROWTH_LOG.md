@@ -4,6 +4,13 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-29 19:18 (the robot video, the next ISRO one, had no extra Shorts)
+- Found: ISRO and space Shorts brought 12 subscribers from about 8,400 views, the most watched temple ones 5 from 6,600. Ten Shorts a day started today, but the Gaganyaan robot video (boards/2026-12-29.json) listed no `more_shorts`, and neither did any queued script.
+- Changed: 7 further moments added to that board (robot in the seat, it introduces itself, the chimp, crew escape, Shukla, when it flies, the robot alone). Narration and pictures unchanged; the full video is not touched. `ytauto/writer.py` now warns when a script has none.
+- Will see: views and subscribers of these 7 after the video is public, against the 1.3 subscribers per 1,000 views of earlier Shorts. Small numbers, a hint only.
+- Rejected: narration or title edits on the waiting videos (the plan asks for no other visible change). Next: the queued scripts still list none (temples-under-sand, palace, dead-on-paper first).
+- Seen: the old branch improve/20261229-1155-publish-grow-photos is still on GitHub as "conflict"; its pictures are on main, so it was not treated as waiting.
+
 ## 2026-12-29 17:30 (a coming video said "according to the time" where it meant TIME magazine)
 - Found: full videos lose viewers early (30-50 points gone by 0:28). The newest script (Lal Bihari, dead on paper) named TIME magazine only as "టైమ్" in 5 lines, which is heard as "the time"; its second line began "a science magazine wrote like this" before the man's name.
 - Changed (boards/queue/alive-on-earth-dead-on-paper.json, 7 lines, both narration lines): "TIME magazine", "Open magazine", and the name now comes first. Facts, pictures and clips unchanged. `ytauto/writer.py` now warns on a bare "టైమ్" for the magazine.
