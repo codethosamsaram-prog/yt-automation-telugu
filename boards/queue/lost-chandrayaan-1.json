@@ -402,6 +402,7 @@
   {
    "claim": "It had completed 312 days in orbit and more than 3,400 orbits; the mission was planned for two years; about 95% of its objectives were done.",
    "beats": [
+    11,
     54,
     55,
     56,
@@ -1059,8 +1060,8 @@
    ]
   },
   {
-   "narration": "కానీ లెక్క వేరే ఉంది. ఆ లెక్క చూస్తే, మీరే ఆశ్చర్యపోతారు.",
-   "narration_roman": "Kaani lekka vere undhi. Aa lekka chooste, meere aashcharyapothaaru.",
+   "narration": "కానీ లెక్క వేరే ఉంది. అప్పటికే అది చంద్రుడిని మూడు వేల సార్లకు పైగా చుట్టేసింది!",
+   "narration_roman": "Kaani lekka vere undhi. Appatike adhi chandrudini moodu vela saarlaku paigaa chuttesindhi!",
    "chapter": 1,
    "search": "File:Chandrayaan-1-02.jpg",
    "visual_type": "ai_image",
@@ -1770,8 +1771,8 @@
    ]
   },
   {
-   "narration": "ఇరవై అయిదు నిమిషాలు అది పడుతూనే ఉంది. ఎత్తు కొలుస్తూ, గాలిని చెక్ చేస్తూ.",
-   "narration_roman": "Iravai aidhu nimishaalu adhi paduthoone undhi. Etthu kolusthoo, gaalini check chesthoo.",
+   "narration": "ఇరవై అయిదు నిమిషాలు అది పడుతూనే ఉంది. ఎత్తు కొలుస్తూ, చుట్టూ ఉన్న పలచటి గ్యాస్‌ని చెక్ చేస్తూ.",
+   "narration_roman": "Iravai aidhu nimishaalu adhi paduthoone undhi. Etthu kolusthoo, chuttoo unna palachati gas ni check chesthoo.",
    "chapter": 2,
    "search": "File:On the Way Down (3036669129).jpg#40",
    "visual_type": "ai_image",
@@ -2092,8 +2093,8 @@
    ]
   },
   {
-   "narration": "చంద్రయాన్ ఆఖరి రాత్రి. ఆగస్ట్ ఇరవై ఎనిమిది, ముందు ఆర్బిట్ దాకా డేటా బాగానే వచ్చింది.",
-   "narration_roman": "Chandrayaan aakhari raathri. August iravai enimidhi, mundhu orbit dhaakaa data baagaane vachchindhi.",
+   "narration": "చంద్రయాన్ ఆఖరి రాత్రి. ఆగస్ట్ ఇరవై ఎనిమిది, అంతకు ముందు చుట్టు దాకా డేటా బాగానే వచ్చింది.",
+   "narration_roman": "Chandrayaan aakhari raathri. August iravai enimidhi, anthaku mundhu chuttu dhaakaa data baagaane vachchindhi.",
    "chapter": 3,
    "search": "File:Chandrayaan-1.jpg",
    "visual_type": "ai_image",
