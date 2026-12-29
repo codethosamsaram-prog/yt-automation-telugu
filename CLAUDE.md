@@ -258,7 +258,7 @@ pool `id` (`data/picks/pool.json`; the text there is a lead, never proof):
   Short, which the channel posts under it once (`promote.py ask_under_shorts`; no `"comment"` = nothing is posted).
 - **Every Short's FIRST line must make sense to a stranger** (47% swiped ours away, YouTube Studio 2026-12-23): start `from`
   on a named person, a question or something happening, never on "this/that/he/then/now back to..." or a bare date ("Seventh century."); the writer warns. Keep it under 110 words.
-  A Short cannot use beats 0-3 (the channel logo sits there).
+  Since 2026-12-29 one Short may start on beats 0-3, the strongest moment (no channel logo there any more), if it tells ONE quest to its open question; a list of teasers is no Short.
 - **One quest, one question per Short** (YouTube Studio, 2026-12-24, share of the Short watched): "the man who found Vikram"
   94%, "will Vikram answer NASA" 76%, "where does Moon soil come from" 73%, all three still growing after a day; explanations
   and Shorts that change subject 51-66% and flat (sundial, sand, magma ocean). Length did not decide it (26 s: 58%, 50 s: 76%).
