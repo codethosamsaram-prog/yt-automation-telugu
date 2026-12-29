@@ -242,6 +242,9 @@ pool `id` (`data/picks/pool.json`; the text there is a lead, never proof):
 - **ISRO FIRST (2026-12-29, for the owner's goal of followers; until these are written or skipped it wins over "about every 4th" below and over the next FOCUS story):** ISRO and space Shorts brought 12
   subscribers from about 8,400 views, the most watched temple and legend ones 5 from about 6,600, and no waiting script was about ISRO. So the next new scripts alternate: one of this list, then one
   FOCUS story. `"category": "space"`, `"focus": "hit"`, `queue_order` 1. LEADS only, every fact proved as always; look first that no well-watched Telugu video tells it from the same angle:
+  0. **First of all, with a clock:** `vyommitra-first-gaganyaan`: why ISRO sends a robot before a person. The minister gave January-March 2027 for the first flight without crew (G1); no day is named, so
+     check ISRO, PIB and The Hindu again on the day of writing and never state a date that is not official. The pull is the human one: what must not go wrong, how the crew gets out if it does (the abort
+     test), what the robot feels and reports. It should be public BEFORE the launch, so it wins over every other unwritten story except his pick; write it so that it stays true after the launch too.
   1. `lost-chandrayaan-1`: contact was lost in 2009, and NASA's radar found the silent orbiter again in 2017 (the pull of "one pixel found Vikram").
   2. `mangalyaan-sleeping-engine`: would an engine that slept for about 300 days on the way to Mars wake up in September 2014?
   3. `slv3-fall-and-rise`: the 1979 rocket that fell into the sea, who took the blame, and the second try in 1980.
