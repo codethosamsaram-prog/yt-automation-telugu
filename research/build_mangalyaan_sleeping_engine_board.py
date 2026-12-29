@@ -13,6 +13,9 @@ Every source below was opened on 2026-12-29. Left out because no STRONG page was
 shut-off during orbit raising (only news and blogs), the "Plan B" with the eight small thrusters, the exact length of
 the 1 Dec 2013 burn, the battery and eclipse numbers of 2022 (unnamed sources), the Hollywood-film comparison (a
 politician's line). No AI likeness of any real person: engineers only from behind, small, faces not visible.
+After this script: `python -m ytauto.cta boards/queue/mangalyaan-sleeping-engine.json`, then move every `more_shorts`
+entry that starts at or after the inserted ask by the number of inserted beats (ytauto/cta.py moves `shorts` and
+`claims`, not `more_shorts`; done by hand on 2026-12-29: +3 from beat 58).
 """
 import sys
 
@@ -179,8 +182,8 @@ B("ante", "అంటే మన హైదరాబాద్ నుంచి వ�
     S("a long empty highway between green paddy fields in Andhra at dawn, one red state bus far away", "a road that never seems to end",
       "white road markings, a milestone stone, mist over the fields", "wide shot, 24 mm lens", setting="a highway through paddy fields in Andhra Pradesh",
       weather="morning mist", light="soft dawn light", grade="natural greens and warm dawn colours", people="no people visible")])
-B("days", "ఆ దారిలో దాదాపు మూడు వందల రోజులు, మెయిన్ ఇంజన్ మౌనంగా ఉండిపోయింది.",
-  "Aa dhaarilo dhaadhaapu moodu vandhala rojulu, main engine mounangaa undipoyindhi.", 1, [
+B("days", "మార్స్ వెళ్ళే దారిలో దాదాపు మూడు వందల రోజులు, మంగళయాన్ మెయిన్ ఇంజన్ మౌనంగా ఉండిపోయింది.",
+  "Mars velle dhaarilo dhaadhaapu moodu vandhala rojulu, Mangalyaan main engine mounangaa undipoyindhi.", 1, [
     S(CRAFT + ", tiny in the middle of endless black space between a small blue dot and a small red dot", "a long silent cruise",
       "the blue dot far left, the red dot far right, nothing in between", "very wide shot, 24 mm lens", label="300 DAYS", te="మూడు వందల రోజులు")])
 B("challenge", "ఇస్రో తమ లిస్ట్‌లోనే ఇది పెద్ద ఛాలెంజ్ అని రాసింది. చూడండి.",
@@ -429,8 +432,8 @@ B("joy", "ఒక్కసారిగా గదిలో చప్పట్ల�
   "Okkasaarigaa gadhilo chappatlu, kougilinthalu, sweets. Udhayam enimidhiki ISRO adhikaarikangaa prakatinchindhi.", 4, [
     S("a plate of laddus on a desk in front of bright monitors, a few hands reaching for them at the edge", "sweets in the control room",
       "the laddus golden, a steel plate, papers on the desk", "tight close-up, 50 mm lens", **{**ROOM, "people": "hands only at the edge of the frame, no faces"})])
-B("record", "అలా మొదటి ప్రయత్నంలోనే మార్స్ చేరిన మొదటి దేశం మనదే. రికార్డులన్నీ బద్దలు.",
-  "Alaa modhati prayathnamlone Mars cherina modhati dhesham manadhe. Recordlanni baddhalu.", 4,
+B("record", "మొదటి ప్రయత్నంలోనే మార్స్ చేరిన మొదటి దేశం మనదే. రికార్డులన్నీ బద్దలు.",
+  "Modhati prayathnamlone Mars cherina modhati dhesham manadhe. Recordlanni baddhalu.", 4,
   scene=doc("President of India Congratulates ISRO", "Rashtrapati Bhavan, 24.09.2014: " + PRES, "FIRST IN THE MAIDEN ATTEMPT",
             ["The success has made India the first Asian country and ISRO the fourth space agency to send a satellite to the red planet.",
              "ISRO is also the first to enter the Martian Orbit in it’s maiden attempt."],
@@ -453,8 +456,8 @@ b.look(**MARS, search="File:Mars - Valles Marineris - December 5 2014 (236068226
 B("q5", "ఇక్కడితో ఆగలేదు. ఆరు నెలల కోసం కట్టిన మెషిన్, ఎంత కాలం బతికిందో తెలుసా?",
   "Ikkaditho aagaledhu. Aaru nelala kosam kattina machine, entha kaalam bathikindho thelusaa?", 5, [
     P("Mars - Valles Marineris - December 5 2014 (23606822658).jpg")])
-B("eyes", "అది మార్స్‌ని తన కలర్ కెమెరాతో చూడటం మొదలుపెట్టింది. మొదటి ఫోటోలు రాగానే, మళ్ళీ అదే ఆనందం.",
-  "Adhi Mars ni thana colour camera tho choodatam modhalupettindhi. Modhati photos raagaane, malli adhe aanandham.", 5, [
+B("eyes", "మంగళయాన్ మార్స్‌ని తన కలర్ కెమెరాతో చూడటం మొదలుపెట్టింది. మొదటి ఫోటోలు రాగానే, మళ్ళీ ఆనందం.",
+  "Mangalyaan Mars ni thana colour camera tho choodatam modhalupettindhi. Modhati photos raagaane, malli aanandham.", 5, [
     S("a small square camera lens on the side of the gold craft pointing down at the red surface of Mars", "the camera opens its eye",
       "the lens ring reflecting red light, foil around it", "tight close-up, 85 mm lens")])
 B("full", "పొడవాటి చుట్టు వల్ల, మార్స్ మొత్తం గుండ్రంగా ఒకే ఫ్రేమ్‌లో వచ్చే ఫోటోలు తీసింది.",
@@ -483,8 +486,8 @@ B("lost", "ఆ తర్వాత భూమితో కనెక్షన్ �
             ["It was declared that the spacecraft is non-recoverable, and attained its end-of-life."],
             "It was declared that the spacecraft is non-recoverable, and attained its end-of-life."),
   search="File:Mars Orbiter Mission Over Mars (15237158879).jpg")
-B("still", "ఈరోజు కూడా అది మౌనంగా మార్స్ చుట్టూనే ఉందని నమ్మకం. ఎవరూ మళ్ళీ చెక్ చేయలేదు.",
-  "Eeroju koodaa adhi mounangaa Mars chuttoone undhani nammakam. Evaroo malli check cheyaledhu.", 5, [
+B("still", "ఈరోజు కూడా అది మౌనంగా మార్స్ చుట్టూనే ఉందని నమ్మకం. కానీ ఎవరూ మళ్ళీ చెక్ చేయలేదు.",
+  "Eeroju koodaa adhi mounangaa Mars chuttoone undhani nammakam. Kaani evaroo malli check cheyaledhu.", 5, [
     S(CRAFT + " half in shadow above the red planet, its dish turned away from Earth", "silent, still circling", "a faint rim of light on the foil",
       "medium shot, 50 mm lens")])
 B("cost", "ఇంకో లెక్క. ఈ మొత్తం మిషన్ ఖర్చు దాదాపు నాలుగు వందల యాభై కోట్ల రూపాయలు అని ఇస్రో అంచనా.",

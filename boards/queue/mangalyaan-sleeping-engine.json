@@ -812,20 +812,20 @@
    "comment": "నలభై నిమిషాల ఆలస్యం! అంత దూరం నుంచి మెషిన్‌ని ఎలా నడుపుతారు?"
   },
   {
-   "from": 95,
-   "to": 98,
+   "from": 98,
+   "to": 101,
    "title": "మొదటి ప్రయత్నంలోనే మార్స్! | India First Mars Telugu",
    "comment": "జపాన్‌కి దక్కనిది మనకి దక్కింది. ఈ రోజు మీకు గుర్తుందా?"
   },
   {
-   "from": 100,
-   "to": 104,
+   "from": 103,
+   "to": 107,
    "title": "మార్స్ చిన్న చంద్రుడి వెనక వైపు! | Mangalyaan Photos Telugu",
    "comment": "డైమోస్ వెనక వైపుని మొదట చూసింది మన కెమెరానే. ఇది మీకు తెలుసా?"
   },
   {
-   "from": 105,
-   "to": 109,
+   "from": 108,
+   "to": 112,
    "title": "ఆరు నెలలకి కట్టారు, ఎనిమిదేళ్ళు బతికింది! | Mangalyaan Telugu",
    "comment": "ఆరు నెలల మెషిన్ ఎనిమిదేళ్ళు పని చేసింది. దీని సీక్రెట్ ఏంటని మీ అభిప్రాయం?"
   }
@@ -1537,8 +1537,8 @@
    ]
   },
   {
-   "narration": "ఆ దారిలో దాదాపు మూడు వందల రోజులు, మెయిన్ ఇంజన్ మౌనంగా ఉండిపోయింది.",
-   "narration_roman": "Aa dhaarilo dhaadhaapu moodu vandhala rojulu, main engine mounangaa undipoyindhi.",
+   "narration": "మార్స్ వెళ్ళే దారిలో దాదాపు మూడు వందల రోజులు, మంగళయాన్ మెయిన్ ఇంజన్ మౌనంగా ఉండిపోయింది.",
+   "narration_roman": "Mars velle dhaarilo dhaadhaapu moodu vandhala rojulu, Mangalyaan main engine mounangaa undipoyindhi.",
    "chapter": 1,
    "search": "File:MOM-2.jpg",
    "visual_type": "ai_image",
@@ -3369,8 +3369,8 @@
    "seed_beat": 94
   },
   {
-   "narration": "అలా మొదటి ప్రయత్నంలోనే మార్స్ చేరిన మొదటి దేశం మనదే. రికార్డులన్నీ బద్దలు.",
-   "narration_roman": "Alaa modhati prayathnamlone Mars cherina modhati dhesham manadhe. Recordlanni baddhalu.",
+   "narration": "మొదటి ప్రయత్నంలోనే మార్స్ చేరిన మొదటి దేశం మనదే. రికార్డులన్నీ బద్దలు.",
+   "narration_roman": "Modhati prayathnamlone Mars cherina modhati dhesham manadhe. Recordlanni baddhalu.",
    "chapter": 4,
    "search": "File:Mars Orbiter Mission Over Mars (15237158879).jpg",
    "visual_type": "ai_image",
@@ -3486,8 +3486,8 @@
    "seed_beat": 99
   },
   {
-   "narration": "అది మార్స్‌ని తన కలర్ కెమెరాతో చూడటం మొదలుపెట్టింది. మొదటి ఫోటోలు రాగానే, మళ్ళీ అదే ఆనందం.",
-   "narration_roman": "Adhi Mars ni thana colour camera tho choodatam modhalupettindhi. Modhati photos raagaane, malli adhe aanandham.",
+   "narration": "మంగళయాన్ మార్స్‌ని తన కలర్ కెమెరాతో చూడటం మొదలుపెట్టింది. మొదటి ఫోటోలు రాగానే, మళ్ళీ ఆనందం.",
+   "narration_roman": "Mangalyaan Mars ni thana colour camera tho choodatam modhalupettindhi. Modhati photos raagaane, malli aanandham.",
    "chapter": 5,
    "search": "File:Mars - Valles Marineris - December 5 2014 (23606822658).jpg",
    "visual_type": "ai_image",
@@ -3708,8 +3708,8 @@
    "seed_beat": 108
   },
   {
-   "narration": "ఈరోజు కూడా అది మౌనంగా మార్స్ చుట్టూనే ఉందని నమ్మకం. ఎవరూ మళ్ళీ చెక్ చేయలేదు.",
-   "narration_roman": "Eeroju koodaa adhi mounangaa Mars chuttoone undhani nammakam. Evaroo malli check cheyaledhu.",
+   "narration": "ఈరోజు కూడా అది మౌనంగా మార్స్ చుట్టూనే ఉందని నమ్మకం. కానీ ఎవరూ మళ్ళీ చెక్ చేయలేదు.",
+   "narration_roman": "Eeroju koodaa adhi mounangaa Mars chuttoone undhani nammakam. Kaani evaroo malli check cheyaledhu.",
    "chapter": 5,
    "search": "File:Mars - Valles Marineris - December 5 2014 (23606822658).jpg",
    "visual_type": "ai_image",
