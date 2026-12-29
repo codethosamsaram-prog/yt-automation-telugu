@@ -43,6 +43,13 @@
    "pct": 0,
    "ready": false
   },
+  "boards/queue/palace-treasure-on-the-run.json": {
+   "board_id": "palace-treasure-on-the-run",
+   "done": 0,
+   "total": 10,
+   "pct": 0,
+   "ready": false
+  },
   "boards/queue/ramappa.json": {
    "board_id": "ramappa",
    "done": 8,
