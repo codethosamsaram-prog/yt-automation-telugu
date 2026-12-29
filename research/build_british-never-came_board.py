@@ -278,7 +278,7 @@ IDX["nadir"] = B("సెవెంటీన్ థర్టీ నైన్‌ల
                     label="1739", ), reveal=True)
 B("పంజాబ్‌లో సిక్కులు, ఇటు బెంగాల్, మైసూరు, అవధ్... ఒక్కొక్కరూ సొంత బలం పెంచుకున్నారు.",
   "Punjab lo Sikkulu, itu Bengal, Mysuru, Avadh... okkokkaruu sontha balam penchukunnaaru.",
-  ph("India in 1785.png", "zoom_in"))
+  ph("India in 1700.png#20", "zoom_in"))
 B("ఆ గొడవల మధ్యలోకి, సముద్రం దాటి, యూరప్ వ్యాపారులు వచ్చారు.",
   "Aa godavala madhyaloki, samudhram dhaati, Europe vyaapaarulu vachaaru.",
   ph("Indiaman Royal George.jpg#20", "pan_left"))
@@ -416,10 +416,10 @@ IDX["europe"] = B("ఈ కరువు వార్తలు యూరప్ ద
 CH[0] = 3
 B("ఇప్పుడు మన ప్రశ్నకి వద్దాం. బ్రిటిష్ వాళ్ళు రాకపోతే, ఇండియా మ్యాప్ ఎలా ఉండేది?",
   "Ippudu mana prashnaki vaddhaam. British vaallu raakapothe, India map elaa undedhi?",
-  ph("India in 1785.png", "zoom_out"))
+  ph("India in 1700.png#40", "zoom_out"))
 B("జరిగిన నిజం ఇది. కంపెనీ మెల్లగా ఒక్కో ముక్క తీసుకుంది.",
   "Jarigina nijam idhi. Company mellagaa okko mukka theesukundhi.",
-  ph("India in 1856.png", "zoom_in"))
+  ph("Fort St. George, Chennai.jpg#40", "zoom_in"))
 IDX["conquest"] = B("సెవెంటీన్ ఫిఫ్టీ సెవెన్‌లో బెంగాల్. ఎయిటీన్ ఓ త్రీ నాటికి మద్రాస్, బొంబాయి. ఎయిటీన్ ఫార్టీ ఎయిట్‌లో పంజాబ్.",
                     "Seventeen fifty seven lo Bengal. Eighteen o three naatiki Madras, Bombay. Eighteen forty eight lo Punjab.",
                     scene={"type": "map", "map": {"pins": [{"lonlat": [88.36, 22.57], "label": "BENGAL 1757", "at": 0.5},
@@ -427,7 +427,7 @@ IDX["conquest"] = B("సెవెంటీన్ ఫిఫ్టీ సెవె
                                                            {"lonlat": [72.83, 18.94], "label": "BOMBAY 1803", "at": 3.4},
                                                            {"lonlat": [75.85, 30.90], "label": "PUNJAB 1848", "at": 5.0}],
                                                   "focus": [[68.0, 8.0], [92.0, 33.0]]}},
-                    search="File:India in 1856.png")
+                    search="File:Fort St. George, Chennai.jpg")
 B("దాదాపు తొంభై ఏళ్ళలో, ఒక వ్యాపార కంపెనీ, ఉపఖండాన్నే మింగేసింది.",
   "Dhaadhaapu thombhai ellalo, oka vyaapaara company, upakhandaanne mingesindhi.",
   ph("East India House by Thomas Malton the Younger.jpg#20", "zoom_in"), reveal=True)
@@ -440,7 +440,7 @@ B("ఇక్కడి నుంచి నేను చెప్పేది ఊ�
      label="A GUESS", label_te="ఇది ఊహ"))
 B("కంపెనీ రాకపోతే, పంజాబ్, మైసూరు, బెంగాల్... ఇవి వేర్వేరు దేశాలుగా మిగిలేవేమో.",
   "Company raakapothe, Punjab, Mysuru, Bengal... ivi veru veru dheshaalugaa migilevemo.",
-  ph("India in 1785.png#20", "pan_right"))
+  ph("Maratha darbar.jpg#40", "pan_right"))
 B("ఇవాళ్టి యూరప్ లాగా. ఫ్రాన్స్, జర్మనీ, ఇటలీ... పక్కపక్కనే, వేర్వేరు భాషలు, వేర్వేరు డబ్బులు.",
   "Ivaalti Europe laagaa. France, Germany, Italy... pakkapakkane, veru veru bhaashalu, veru veru dabbulu.",
   ai("a row of old coins from different kingdoms laid out on dark cloth, each a different metal and shape",
@@ -468,7 +468,7 @@ IDX["french"] = B("మ్యాడిసన్ కూడా తన పుస్�
                              "to late nineteenth century, it seems unlikely that a modernising elite or the legal and "
                              "institutional framework for its operation would have emerged from the ruins of the Moghul Empire."],
                             "if the British (or their French rivals) had not ruled India"),
-                  search="File:India in 1785.png")
+                  search="File:Fort St. George, Chennai.jpg")
 B("కానీ ఒక విషయం పక్కా. మన రాజ్యాలు అప్పట్లో ఖాళీగా కూర్చోలేదు.",
   "Kaani oka vishayam pakkaa. Mana raajyaalu appatlo khaaliigaa koorcholedhu.",
   ph("Mysore rocket man, by Robert Home (watercolour).jpg", "zoom_in"))
@@ -537,7 +537,7 @@ B("దూరం ముప్పై నాలుగు కిలోమీటర�
      avoid="modern trains, overhead wires, people", motion="pan_right"))
 B("తర్వాత ట్రాక్‌లు దేశమంతా పాకాయి. కానీ ఎవరి కోసం?",
   "Tharvaatha tracklu dheshamanthaa paakaayi. Kaani evari kosam?",
-  ph("IndianRailways1871b.jpg", "zoom_in"))
+  ph("Dapoorie viaduct, Poona, 1858.jpg#10", "zoom_in"))
 B("ఈ పాత బొమ్మ చూడండి. బొంబాయి స్టేషన్‌లో, ఇంగ్లాండ్‌కి పంపడానికి పేర్చిన పత్తి బేళ్ళు.",
   "Ee paatha bomma choodandi. Bombay station lo, England ki pampadaaniki perchina patthi bellu.",
   ph("Cotton bales lying at the Bombay Terminus of the Great Indian Peninsular Railway ready for shipment to England.jpg", "zoom_in"))
@@ -553,10 +553,20 @@ B("వాళ్ళ టార్గెట్ ఒక్కటే. పశ్చి�
      avoid="faces, modern machines", motion="zoom_in"))
 IDX["japtrain"] = B("ఎయిటీన్ సెవెంటీ టూ, అక్టోబర్ పద్నాలుగు. టోక్యో నుంచి యోకోహామాకి, జపాన్ మొదటి రైలు.",
                     "Eighteen seventy two, October padhnaalugu. Tokyo nunchi Yokohama ki, Japan modhati railu.",
-                    ph("Shinbashi eki.jpg", "zoom_in"))
+                    ai("a small dark green steam locomotive of the 1870s with a tall funnel at a simple wooden station platform with a "
+                       "Japanese tiled roof, steam drifting", "the first train in Japan, 1872",
+                       people="a few small distant figures in kimono seen from behind, no faces",
+                       setting="a simple 1870s railway platform in Tokyo with wooden posts and a tiled roof",
+                       weather="clear autumn day", light="soft morning light", camera="wide shot, 35 mm lens",
+                       details="brass fittings, wooden carriages, light steam", avoid="modern trains, wires, faces",
+                       motion="zoom_in", label="1872"))
 B("షాకింగ్ విషయం ఏంటంటే, దాని నిర్మాణం చూసింది బ్రిటిష్ ఇంజనీర్. ఇంజన్లు బ్రిటన్‌వి, అప్పు కూడా బ్రిటన్‌దే.",
   "Shocking vishayam entante, dhaani nirmaanam choosindhi British engineer. Enginlu Britain vi, appu kooda Britain dhe.",
-  ph("Shinbashi eki.jpg#25", "pan_right"))
+  ai("wooden crates and iron locomotive parts being unloaded from a tall sailing ship onto a stone quay at a Japanese harbour",
+     "British-made engines arriving in Japan", people="small distant dock workers seen from behind, no faces",
+     setting="a nineteenth-century harbour in Yokohama with wooden warehouses", weather="calm grey day",
+     light="soft overcast light", camera="wide shot, 35 mm lens", details="ropes, iron wheels, crates", avoid="modern ships, faces",
+     motion="pan_right"))
 IDX["japdoc"] = B("కానీ ఒక్క తేడా. సాయం బ్రిటిష్‌ది. రైల్వేని నడిపింది మాత్రం జపాన్ ప్రభుత్వమే.",
                   "Kaani okka thedaa. Saayam British dhi. Railway ni nadipindhi maathram Japan prabhuthvame.",
                   scene=doc("Express Train to Industrialization: Japan's First Railway Line", "Nippon.com: " + NIPPON,
@@ -564,7 +574,7 @@ IDX["japdoc"] = B("కానీ ఒక్క తేడా. సాయం బ్�
                             ["At the urging of Harry Parkes, the British consul general to Japan, the Meiji government "
                              "decided that while it would turn to the British for help, it would run the railway independently."],
                             "it would run the railway independently"),
-                  search="File:Shinbashi eki.jpg", reveal=True)
+                  search="File:The New fighting the Old in early Meiji Japan circa 1870.jpg", reveal=True)
 B("జపాన్ చూపించిన దారి ఇదే. టెక్నాలజీ తెచ్చుకుంది, పగ్గాలు మాత్రం తన చేతిలోనే ఉంచుకుంది.",
   "Japan choopinchina dhaari idhe. Technology thechukundhi, paggaalu maathram thana chethilone unchukundhi.",
   ai("a pair of leather horse reins held firmly in one hand in the foreground, an old steam engine blurred far behind",
@@ -573,7 +583,7 @@ B("జపాన్ చూపించిన దారి ఇదే. టెక్
      details="worn leather, brass fittings", avoid="faces, modern trains", motion="zoom_in"))
 B("మరి ఇండియా కూడా అలా చేసేదా? జపాన్ అప్పుడు ఒకే దేశం. మన దగ్గర ఎన్నో రాజ్యాలు.",
   "Mari India kooda alaa chesedhaa? Japan appudu oke dhesham. Mana dhaggara enno raajyaalu.",
-  ph("India in 1785.png#40", "zoom_in"))
+  ph("Dapoorie viaduct, Poona, 1858.jpg#40", "zoom_in"))
 B("అందుకే ఈ పోలిక సగమే సరిపోతుంది. ఒక దేశాన్ని ఇంకో దేశంతో పోల్చడం ఈజీ కాదు, అది కూడా నిజాయితీగా చెప్పాలి.",
   "Andhuke ee polika sagame saripothundhi. Oka dheshaanni inko dheshamtho polchadam easy kaadhu, adhi kooda nijaayitheegaa cheppaali.",
   ph("Chatrapati Shivaji Terminus (Victoria Terminus Station).jpg#20", "pan_left"))
@@ -639,12 +649,12 @@ B("కానీ కథ ఇక్కడితో ఆగలేదు. ఈ ప్�
      avoid="readable text, faces", motion="zoom_in", label="TWO VIEWS", label_te="రెండు వాదనలు"))
 B("మ్యాడిసన్ దగ్గరకి మళ్ళీ వెళ్దాం. ఆయన డ్రెయిన్‌ని కూడా లెక్కేశాడు.",
   "Maddison dhaggaraki mallii veldhaam. Aayana drain ni kooda lekkeshaadu.",
-  ph("India in 1856.png#30", "pan_right"))
+  ph("Indiaman Royal George.jpg#40", "pan_right"))
 IDX["mdrain"] = B("ఆయన అంచనా ఇది. ఎయిటీన్ సిక్స్టీ ఎయిట్ నుంచి నైంటీన్ థర్టీల దాకా, ఏటా జాతీయ ఆదాయంలో ఒక శాతం చుట్టూ.",
                   "Aayana anchanaa idhi. Eighteen sixty eight nunchi nineteen thirtyl dhaakaa, eta jaatheeya aadhaayamlo oka shaatham chuttuu.",
                   scene=checklist("THE DRAIN, 1868-1930s (MADDISON'S ESTIMATE)",
                                   [("ఏటా: జాతీయ ఆదాయంలో 0.9 - 1.3%", True, 1.2), ("పొదుపులో: దాదాపు ఐదో వంతు", True, 3.4)]),
-                  search="File:India in 1856.png", callout="0.9-1.3%")
+                  search="File:Indiaman Royal George.jpg", callout="0.9-1.3%")
 B("చిన్నగా అనిపిస్తుందా? కానీ అది ఇండియా నికర పొదుపులో, దాదాపు ఐదో వంతు.",
   "Chinnagaa anipisthundhaa? Kaani adhi India nikara podhupulo, dhaadhaapu aidho vanthu.",
   ai("five small cloth money pouches on a wooden table, one of them being pulled away by a string toward the edge",
@@ -691,10 +701,10 @@ B("వాళ్ళ లెక్కలో, సిక్స్టీన్ హం�
   "Vaalla lekkalo, sixteen hundred lo oka Indian sagatu aadhaayam, British vaadilo aravai shaatham paine.",
   scene=checklist("INDIA'S INCOME PER PERSON, AS A SHARE OF BRITAIN'S",
                   [("1600: 60% కంటే ఎక్కువ", True, 1.2), ("1871: 15% కంటే తక్కువ", False, 3.6)]),
-  search="File:IndianRailways1871b.jpg", callout="60% → 15%")
+  search="File:Woman spinning, Jaura, India.jpg", callout="60% → 15%")
 IDX["fall"] = B("ఎయిటీన్ సెవెంటీ వన్ నాటికి, అది పదిహేను శాతం కంటే కిందకి పడిపోయింది.",
                 "Eighteen seventy one naatiki, adhi padhihenu shaatham kante kindhaki padipoyindhi.",
-                ph("IndianRailways1871b.jpg", "zoom_out"))
+                ph("Woman spinning, Jaura, India.jpg#30", "zoom_out"))
 B("కానీ వాళ్ళ ట్విస్ట్ ఇది. ఈ పతనం, బ్రిటిష్ పాలన రాకముందే, సెవెంటీన్త్ సెంచరీలోనే మొదలైంది.",
   "Kaani vaalla twist idhi. Ee pathanam, British paalana raakamundhe, seventeenth century lone modalaindhi.",
   ph("Maratha darbar.jpg#20", "zoom_in"), reveal=True)
@@ -732,7 +742,7 @@ B("మరి మన ప్రశ్నకి జవాబు? నిజాయి
   ph("Taj Mahal (Edited).jpeg#20", "zoom_in"))
 B("ఒకే ఇండియా ఉండేదా, ఎన్నో దేశాలా? జపాన్‌లా ఎదిగేవాళ్ళమా? ఇవన్నీ ఊహలే.",
   "Oke India undedhaa, enno dheshaalaa? Japan laa edhigevaallamaa? Ivannii oohale.",
-  ph("India in 1785.png#30", "zoom_out"))
+  ph("Plassey1757max.jpg#30", "zoom_out"))
 IDX["end_rain"] = B("కానీ ఒక్కటి మాత్రం నిజం. ఒక వర్షం మధ్యాహ్నం, ఒక సేనాని మౌనం, చరిత్రని ఒక వైపు తిప్పేశాయి.",
                     "Kaani okkati maathram nijam. Oka varsham madhyaahnam, oka senaani mounam, charithrani oka vaipu thippeshaayi.",
                     ai("monsoon rain falling on a wide calm river at dusk, a mango grove dark on the far bank",
