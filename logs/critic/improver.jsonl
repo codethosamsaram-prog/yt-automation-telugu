@@ -75,3 +75,4 @@
 {"at": "20261229-1101", "branch": "improve/20261229-new-stories-first", "result": "merged", "change": "New true stories and ISRO stories now come out before the remakes of old videos", "selfcheck_tail": ""}
 {"at": "20261229-1114", "branch": "improve/20261229-manager-notes", "result": "merged", "change": "Notes for the growth plan: end buttons added, Voyager welcomes new visitors, Gaganyaan story first", "selfcheck_tail": ""}
 {"at": "20261229-1150", "branch": "improve/20261229-1730-publish-grow-magazine", "result": "merged", "change": "The dead-on-paper video now says TIME magazine clearly, and names the man before the magazine", "selfcheck_tail": ""}
+{"at": "20261229-1259", "branch": "improve/20261229-linked-shorts", "result": "merged", "change": "The Gaganyaan robot Short now opens on the robot itself, and six Shorts are linked to their full videos", "selfcheck_tail": ""}
