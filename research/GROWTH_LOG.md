@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-29 21:19 (the three videos after the robot one would have brought no extra Shorts)
+- Found: Shorts brought 20 of 26 new subscribers in 28 days. The next queued videos (Talakadu, the palace treasure, Lal Bihari) were written before `more_shorts` and listed none.
+- Changed: 8 further moments added to those three boards (2, 3, 3), each one small story, a stranger can follow its first line, with its own question. Narration, pictures and clips unchanged.
+- Will see: views and subscribers of these 8 after their videos are public, against the daily Shorts of the same videos. Small numbers, a hint only.
+- Rejected: fillers to reach 4-6 (most other moments open on "this" or "he"); second pictures in the Lal Bihari first minute (the plan asks for no visible change now); questions for the waiting extra Shorts (all have one).
+
 ## 2026-12-29 19:18 (the robot video, the next ISRO one, had no extra Shorts)
 - Found: ISRO and space Shorts brought 12 subscribers from about 8,400 views, the most watched temple ones 5 from 6,600. Ten Shorts a day started today, but the Gaganyaan robot video (boards/2026-12-29.json) listed no `more_shorts`, and neither did any queued script.
 - Changed: 7 further moments added to that board (robot in the seat, it introduces itself, the chimp, crew escape, Shukla, when it flies, the robot alone). Narration and pictures unchanged; the full video is not touched. `ytauto/writer.py` now warns when a script has none.
