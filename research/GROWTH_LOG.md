@@ -4,6 +4,15 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-29 17:00 (Voyager 1, our best full video: YouTube itself pushed it, nobody outside did)
+- Found in Studio, 46 h after it went public: 661 views, 65% from the home page and 30% from suggested videos; all outside sites 0.3%, so the Facebook group link did not do it. 74.3% still watching at
+  0:30 (Konark 60%), 39% of the video watched (the others 20-24%), 69% of the watch time on TVs, recorded viewers men of 35-54. +2 subscribers.
+- Its opening: line 1 puts something of the VIEWER'S OWN (a Telugu voice) at the edge of the unknown, line 4 breaks it (the machine goes silent), line 6 promises where the voice is now.
+- Changed: ISRO FIRST in CLAUDE.md (true ISRO stories in turn with the focus list; the Gaganyaan robot first, before its launch in January-March 2027). New scripts should copy that order of the first
+  six lines, never the words.
+- Will see: watching at 0:30 of the first ISRO scripts against 74%. One video is a hint, not proof.
+- For the manager: less effort on Facebook group links, more on what the home page likes. On a TV a small button is not pressed: the spoken request matters there.
+
 ## 2026-12-29 16:30 (owner's goal: followers. Extra ISRO and space Shorts, and the banner asks for the follow)
 - Found: space and ISRO Shorts brought 12 subscribers from about 8,400 views; the 5 most watched temple and legend ones 5 from about 6,600. The banner on every
   Short asked for the full video: 1 recorded tap from 18,457 Shorts views. YouTube uploads have their own allowance now (100 a day).
