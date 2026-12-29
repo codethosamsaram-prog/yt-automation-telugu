@@ -115,7 +115,7 @@ add(0, "ఒక యువకుడు ఆఫీస్ టేబుల్ ము�
        "he waits in front of a clerk's empty chair, a ledger open on the table", people=
        "one young man of about 21 in a white cotton kurta and dhoti, seen from behind, no face visible",
        light="hot afternoon light through one barred window, a slowly turning ceiling fan", camera="wide shot from behind, 28 mm lens",
-       details="stacks of tied files, an ink pot, a brass bell", label="1976",
+       details="stacks of tied files, an ink pot, a brass bell", label="I'M ALIVE", label_te="నేను బతికే ఉన్నాను",
        clip=("the ceiling fan turns slowly above the office table, dust floats in the window light",
              "the pages of the open register lift a little in the fan's breeze",
              "a very slow push in towards the table, the light stays steady to the end", "slow push in",
@@ -126,11 +126,11 @@ add(0, "కానీ ఎదురుగా ఉన్న రిజిస్టర
     [S(LEDGER, "one handwritten line in the register is struck through with a single line of ink",
        light="one window, soft dusty light", camera="top-down close-up, 50 mm lens",
        details="blue-black ink, a rubber stamp mark, a steel pen nib", label="DEAD", label_te="చనిపోయాడు")])
-add(0, "అప్పటి టైమ్ మేగజైన్ రాసిన మాటలు ఇవి. ఆ యువకుడి పేరు, లాల్ బిహారీ.",
-    "Appati Time magazine raasina maatalu ivi. Aa yuvakudi peru, Lal Bihari.", ["alive", "year"],
-    scene=DOC("Plight of the Living Dead", TIME, "I'M ALIVE",
-              "I'm here. I'm alive, Lal Bihari told revenue officials after discovering he was listed as deceased in 1976.",
-              "TIME", "19 Jul 1999"), search=VIL)
+add(0, "ఒక సైన్స్ మేగజైన్ ఇలా రాసింది. ఆ యువకుడి పేరు, లాల్ బిహారీ.",
+    "Oka science magazine ilaa raasindhi. Aa yuvakudi peru, Lal Bihari.", ["alive", "year"],
+    scene=DOC("Can you be declared alive?", SCIF, "WRONGLY DECLARED DEAD",
+              "In 1975, 20-year-old Lal Bihari Mritak from India found that he had been wrongly declared dead.",
+              "BBC Science Focus", "2026"), search=VIL)
 add(0, "తాను బతికే ఉన్నానని నిరూపించడానికి, అతనికి ఎంత టైమ్ పట్టిందో తెలుసా? పద్దెనిమిది ఏళ్ళు.",
     "Thaanu bathike unnaanani niroopinchadaaniki, athaniki entha time pattindho thelusaa? Padhdhenimidhi ellu.", ["years"],
     [S("an old wall calendar with many pages torn off and lying on the floor below it", "the last torn pages resting on the floor",
@@ -188,8 +188,8 @@ add(1, "అక్కడ ఉన్న అధికారి, ఒక పెద్�
        "only the hand and khaki sleeve of a middle-aged clerk, no face", camera="close-up from the side, 50 mm lens")])
 add(1, "తర్వాత చాలా సింపుల్‌గా చెప్పాడు. లాల్ బిహారీ పోయిన ఏడాదే చనిపోయాడు.",
     "Tharvaatha chaalaa simple gaa cheppaadu. Lal Bihari poyina edaadhe chanipoyaadu.", ["account"],
-    scene=DOC("The Living Dead", OPEN, "DIED LAST YEAR", "\u201cLal Bihari died last year,\u201d the lekhpal repeated.",
-              "Open", "2009"), search=VIL)
+    scene=DOC("Reel Vs Real: Meet the 'Dead' Man Behind Pankaj Tripathi's Character in Kaagaz", TBI, "DECLARED DEAD AT 22",
+              "At the age of 22, Bihari, a resident of Azamgarh district, learned that his uncle had declared him dead", "The Better India", "11 Jan 2021"), search=VIL)
 add(1, "అతను గట్టిగా నవ్వాడు. మొదట అది ఎవరో వేసిన జోక్ అనుకున్నాడు.",
     "Athanu gattigaa navvaadu. Modhata adhi evaro vesina joke anukunnaadu.", ["account"],
     [S("a young man in a white kurta standing in an office doorway, seen from behind against the bright street",
@@ -238,9 +238,7 @@ add(1, "ఈ ప్లాన్ ఎలా పనిచేస్తుందో, �
        camera="medium shot, 50 mm lens")])
 add(1, "చేతికి రక్తం అంటదు, హత్య చేయక్కర్లేదు. కానీ ఆ మనిషి చనిపోయినట్టే.",
     "Chethiki raktham antadhu, hathya cheyakkarledhu. Kaani aa manishi chanipoyinatte.", ["ploy"],
-    scene=DOC("Plight of the Living Dead", TIME, "AS GOOD AS DEAD",
-              "You don't get your hands dirty by committing murder, and yet the person is as good as dead.", "TIME", "19 Jul 1999"),
-    search=VIL)
+    scene=CHECK("THE PLOY", [("హత్య లేదు", True, 0.6), ("రక్తం లేదు", True, 1.6), ("మనిషి 'చనిపోయాడు'", False, 2.8)]), search=VIL2)
 add(1, "దీనికి లంచం ఎంత? టైమ్ లెక్క ప్రకారం, ఒక డాలర్ నుంచి యాభై డాలర్ల దాకా.",
     "Dheeniki lancham entha? Time lekka prakaaram, oka dollar nunchi yaabhai dollarla dhaakaa.", ["bribe"],
     [S("a few old folded Indian rupee notes and coins on a wooden table, half hidden under a file", "a hand slides the file over them",
@@ -250,8 +248,8 @@ add(1, "భూమి సైజుని బట్టి, రైతు దగ్�
     [P(VIL2, "pan_right")])
 add(1, "తన చావుకి ఎంత ఖర్చైందో, అతనే చెప్పాడు... మూడు వందల రూపాయలు.",
     "Thana chaavuki entha kharchaindho, athane cheppaadu... Moodu vandhala roopaayalu.", ["bribe"],
-    [S("three old hundred-rupee notes of the 1970s folded on a dark wooden table", "the notes lie under a brass paperweight",
-       light="one warm lamp", camera="macro close-up, 85 mm lens", label="Rs 300", label_te="ఒక మనిషి చావు ధర")])
+    scene=DOC("Reel Vs Real: Meet the 'Dead' Man Behind Pankaj Tripathi's Character in Kaagaz", TBI, "RS 300",
+              "All it took was a bribe of Rs 300 for my uncle to usurp property,", "The Better India", "11 Jan 2021"), search=VIL)
 add(1, "అంటే, ఒక మనిషి జీవితం మొత్తం... ఒక కాగితం, కొన్ని నోట్ల మీద ఆగిపోయింది.",
     "Ante, oka manishi jeevitham mottham... oka kaagitham, konni notla meedha aagipoyindhi.", ["bribe"],
     [S("a single sheet of yellowed paper on a table with a rubber stamp beside it", "a breeze from the fan lifts one corner",
@@ -327,8 +325,7 @@ add(2, "మృతక్ అంటే హిందీలో, చనిపోయ�
        camera="close-up, 50 mm lens")])
 add(2, "లాల్ బిహారీ మృతక్. ఉత్తరాలు కూడా అదే పేరుతో రాశాడు.",
     "Lal Bihari Mritak. Uttharaalu kuudaa adhe perutho raasaadu.", ["name"],
-    [S("old postcards dropped into a red Indian post box on a town street", "a postcard is half inside the slot",
-       setting="a small north Indian town street", light="morning light", camera="medium close-up, 50 mm lens")])
+    scene=CHECK("HIS NEW NAME", [("లాల్ బిహారీ", True, 0.4), ("లాల్ బిహారీ మృతక్", True, 1.6)]), search=VIL)
 add(2, "ఓపెన్ మేగజైన్ ప్రకారం, ఈ పేరు మార్పు నైంటీన్ ఎయిటీలో జరిగింది.",
     "Open magazine prakaaram, ee peru maarpu nineteen eighty lo jarigindhi.", ["name"],
     [P(VIL, "zoom_out")])
@@ -351,9 +348,8 @@ add(2, "చనిపోయిన మనిషి, ఒక పిల్లాడ�
        setting=VILLAGE, light="noon light", camera="wide shot, 28 mm lens", motion="pan_left")])
 add(2, "ఎవరి కొడుకునో తెలుసా? తన భూమి కాజేసిన, అదే చిన్నాన్న కొడుకుని.",
     "Evari kodukuno thelusaa? Thana bhoomi kaajesina, adhe chinnaanna kodukuni.", ["tactics", "kidnap"],
-    scene=DOC("Plight of the Living Dead", TIME, "KIDNAPPED",
-              "tried to run for parliament, kidnapped the son of the uncle who had stolen his property, threatened murder,",
-              "TIME", "19 Jul 1999"), search=VIL)
+    scene=DOC("Reel Vs Real: Meet the 'Dead' Man Behind Pankaj Tripathi's Character in Kaagaz", TBI, "KIDNAPPED",
+              "Bihari kidnapped his uncle's son, expecting him to register a case.", "The Better India", "11 Jan 2021"), search=VIL)
 add(2, "అతను ఓపెన్ మేగజైన్‌కి చెప్పిన కథ ప్రకారం, ఆ పిల్లాడి పేరు బాబూరామ్.",
     "Athanu Open magazine ki cheppina katha prakaaram, aa pillaadi peru Baburam.", ["kidnap"],
     [S("a child's cloth school bag and a wooden slate on a bench, seen up close", "chalk dust on the slate",
@@ -385,8 +381,8 @@ add(2, "బతికున్న భర్త, భార్యకి విధ�
        people="only a hand", camera="close-up, 50 mm lens")])
 add(2, "భార్య కరమీ పేరు మీద, ఆ అప్లికేషన్ నిజంగానే ప్రభుత్వానికి వెళ్ళింది.",
     "Bhaarya Karami peru meedha, aa application nijamgaane prabhuthvaaniki vellindhi.", ["pension"],
-    [S("a woman's hand with glass bangles pressing her thumb print on a form", "the thumb is lifted from the ink mark",
-       people="only the hand of a village woman with green glass bangles, no face", camera="macro close-up, 85 mm lens")])
+    scene=DOC("Reel Vs Real: Meet the 'Dead' Man Behind Pankaj Tripathi's Character in Kaagaz", TBI, "WIDOW PENSION",
+              "He also tried availing wife’s widow pension, but all in vain.", "The Better India", "11 Jan 2021"), search=VIL)
 add(2, "భర్త చనిపోయాడని పేపర్ చెప్తోంది కదా? అయితే ఆమెకి పెన్షన్ రావాలి.",
     "Bhartha chanipoyaadani paper chepthondhi kadhaa? Ayithe aameki pension raavaali.", ["pension"],
     [P(WELL, "pan_right")])
@@ -424,9 +420,8 @@ add(3, "అతను గట్టిగా అరిచింది ఒక్క
        "a grand old Indian legislative hall", camera="close-up, 50 mm lens", label="MAKE ME ALIVE", label_te="నన్ను బతికించండి")])
 add(3, "మార్షల్స్ అతన్ని బయటికి ఈడ్చుకెళ్ళారు. ఏడు గంటలు లోపల వేశారు.",
     "Marshals athanni bayatiki eedchukellaaru. Edu gantalu lopala vesaaru.", ["assembly"],
-    [S("a wall clock above a steel door in a plain government lock-up corridor", "the clock's hands show late afternoon",
-       setting="a plain Indian government building corridor", light="tube light", camera="medium shot, 35 mm lens",
-       label="7 HOURS", label_te="ఏడు గంటలు")])
+    scene=DOC("Reel Vs Real: Meet the 'Dead' Man Behind Pankaj Tripathi's Character in Kaagaz", TBI, "STATE ASSEMBLY",
+              "To that effect, he even marched inside the State Assembly with a placard and shouted", "The Better India", "11 Jan 2021"), search=VB)
 add(3, "అసెంబ్లీలో గొడవ చేసినవాడు, చనిపోయినవాడు ఎలా అవుతాడు?",
     "Assembly lo godava chesinavaadu, chanipoyinavaadu elaa avuthaadu?", ["assembly"],
     [S("an empty polished wooden bench in a grand assembly hall with scattered papers on the floor", "papers lie on the floor",
@@ -470,8 +465,7 @@ add(3, "అంటే ఒక పెద్ద ఊరు ఊరంతా, ఒక �
     [P(VIL, "pan_left")])
 add(3, "నైంటీన్ ఎయిటీ నైన్‌లో అమేఠీలో, రాజీవ్ గాంధీ మీద కూడా నామినేషన్ వేశాడు.",
     "Nineteen eighty nine lo Amethi lo, Rajiv Gandhi meedha kuudaa nomination vesaadu.", ["election"],
-    [S("a nomination form and a fountain pen on a government office counter", "the pen lies on the signed form",
-       camera="close-up, 50 mm lens", label="AMETHI 1989")])
+    scene=CHECK("ELECTIONS", [("1988: అలహాబాద్, 1,600 ఓట్లు", True, 0.6), ("1989: అమేఠీ నామినేషన్", True, 2.2)]), search=VIL2)
 add(3, "అతనికి గెలవాలని లేదు. అతనికి కావాల్సింది ఒక్కటే, ఒక ప్రభుత్వ కాగితం.",
     "Athaniki gelavaalani ledhu. Athaniki kaavaalsindhi okkate, oka prabhuthva kaagitham.", [],
     [S("a single official receipt paper held up to the light from a window", "the paper glows a little in the light",
@@ -503,11 +497,7 @@ add(4, "పల్టన్ యాదవ్ అనే రైతుని కూ�
        light="grey morning light", camera="wide shot, 28 mm lens")])
 add(4, "భూమి పోయాక, బతకడానికి దారి లేక, అతను సాధువుగా మారిపోయాడు.",
     "Bhoomi poyaaka, bathakadaaniki dhaari leka, athanu saadhuvugaa maaripoyaadu.", ["paltan"],
-    [S("a saffron cloth, a wooden staff and a brass water pot resting by a riverside tree", "the cloth moves a little in the wind",
-       setting="a quiet riverbank in north India", light="early morning", weather="light mist", camera="medium shot, 35 mm lens",
-       clip=("morning mist drifts slowly over the quiet river behind the tree", "the saffron cloth by the tree moves a little in the breeze",
-             "a slow push in, the light stays steady to the end", "slow push in",
-             "only the mist and the cloth move; the pot and the staff stay still", "river, birds"))])
+    scene=CHECK("PALTAN YADAV", [("భూమి పోయింది", False, 0.6), ("సాధువుగా మారాడు", True, 2.0)]), search=VIL)
 add(4, "మృతక్ సంఘంలోకి, మెల్లగా ఇలాంటి వాళ్ళు ఒక్కొక్కరుగా చేరడం మొదలుపెట్టారు.",
     "Mritak sanghamloki, mellagaa ilaanti vaallu okkokkarugaa cheradam modhalupettaaru.", ["sangh"],
     [P(VIL2, "zoom_in")])
@@ -561,8 +551,7 @@ add(5, "ఒక విచారణ జరిగింది. అతన్ని �
     [S("a typed report with an official seal lying on a desk", "the seal is pressed into the paper", camera="close-up, 50 mm lens")])
 add(5, "కానీ సీన్ రివర్స్ అయ్యింది. ఆ ఫైల్ కనిపించకుండా పోయింది.",
     "Kaani scene reverse ayyindhi. Aa file kanipinchakundaa poyindhi.", ["back"],
-    [S("an empty gap on a crowded shelf of tied files where one file is missing", "dust outlines where the file used to be",
-       camera="medium close-up, 50 mm lens", label="FILE MISSING", label_te="ఫైల్ మాయం")])
+    scene=CHECK("1994", [("విచారణ రిపోర్ట్", True, 0.5), ("ఫైల్ మాయం", False, 1.8)]), search=VIL2)
 add(5, "ఈసారి లాల్ బిహారీ, ఊరంతా పోస్టర్లు అతికించాడు, కరపత్రాలు పంచాడు.",
     "Eesaari Lal Bihari, ooranthaa posterlu athikinchaadu, karapathraalu panchaadu.", ["back"],
     [S("hand-written paper posters pasted on a mud wall in a village lane, the writing not readable", "one poster flaps in the wind",
@@ -613,12 +602,12 @@ add(5, "తనని పేపర్ మీద చంపేసిన, అదే 
              "only the lamp flame and the envelope's edge move", "crickets, a distant temple bell"), hero=True)])
 add(5, "టైమ్ మేగజైన్ ఈ విషయాన్ని, నైంటీన్ నైంటీ నైన్‌లోనే చాలా స్పష్టంగా రాసింది.",
     "Time magazine ee vishayaanni, nineteen ninety nine lone chaalaa spashtamgaa raasindhi.", ["giveback"],
-    scene=DOC("Plight of the Living Dead", TIME, "GAVE IT BACK",
-              "Indeed, when Lal Bihari finally recovered his land in 1994, he gave it back to the very uncle who had stolen it.",
-              "TIME", "19 Jul 1999"), search=VIL)
-add(5, "ఓపెన్ మేగజైన్ కూడా అదే చెప్పింది. బంధువులతో రాజీపడ్డాడు, భూమి తీసుకోలేదు.",
-    "Open magazine kuudaa adhe cheppindhi. Bandhuvulatho raajeepaddaadu, bhoomi theesukoledhu.", ["giveback"],
-    [P(WELL, "zoom_out")])
+    [S("an old magazine lying open on a wooden table beside a land register, its print blurred and unreadable", "the pages rest still",
+       light="soft window light", camera="top-down shot, 35 mm lens")])
+add(5, "ఇంకో రిపోర్ట్ కూడా అదే చెప్తోంది. బంధువులతో రాజీపడ్డాడు, భూమి వాళ్ళకే వదిలేశాడు.",
+    "Inko report kuudaa adhe chepthondhi. Bandhuvulatho raajeepaddaadu, bhoomi vaallake vadhilesaadu.", ["giveback"],
+    scene=DOC("Reel Vs Real: Meet the 'Dead' Man Behind Pankaj Tripathi's Character in Kaagaz", TBI, "KEEP THE LAND",
+              "Now that he had accomplished his goal, he made peace with his relatives, and allowed them to keep the land.", "The Better India", "11 Jan 2021"), search=WELL)
 add(5, "అతని కజిన్ పతిరామ్ మాటల్లో... మేం తప్పు చేశాం. కానీ ఇప్పుడు మేమంతా ఒక్కటే.",
     "Athani cousin Patiram maatallo... Mem thappu chesaam. Kaani ippudu memanthaa okkate.", ["giveback"],
     [S("two cups of tea on a charpai in a village courtyard in the evening", "steam rises from the cups", setting=VILLAGE,
@@ -657,8 +646,7 @@ add(6, "చనిపోయాడని ప్రకటించినా, చు
               "Harvard Gazette", "Oct 2003"), search=SAND)
 add(6, "కానీ ఇక్కడ కూడా ఒక చిన్న ట్విస్ట్. అమెరికా అతనికి వీసా ఇవ్వలేదు.",
     "Kaani ikkada kuudaa oka chinna twist. America athaniki visa ivvaledhu.", ["ig"],
-    [S("an Indian passport lying closed on a wooden table beside a rejected visa form, nothing readable", "the passport lies closed",
-       camera="close-up, 50 mm lens", label="NO VISA", label_te="వీసా లేదు")])
+    scene=CHECK("IG NOBEL 2003", [("శాంతి బహుమతి", True, 0.6), ("అమెరికా వీసా", False, 2.0)]), search=MEM)
 add(6, "అతని తరఫున, ఒక స్నేహితుడు స్టేజ్ ఎక్కి ఆ అవార్డ్ అందుకున్నాడు.",
     "Athani tharaphuna, oka snehithudu stage ekki aa award andhukunnaadu.", ["ig"],
     [P("Sanders theatre inside 3.JPG", "zoom_in")])
@@ -763,6 +751,32 @@ CLAIMS = {
            "it for him.", "fact", [HARV, IMPR],
            "Though Bihari was denied a visa to attend the ceremony, a representative attended and accepted the prize on his behalf."),
 }
+
+# quote_check can't open TIME or Open (both refuse scripted readers): their lines stay in `claim`, and `quote` holds a
+# sentence from a page a program can read (The Better India, Harvard, NHRC, Science Focus), or nothing.
+QUOTE = {
+ "alive": "",
+ "ploy": "",
+ "victims": "",
+ "paltan": "",
+ "count": "",
+ "sangh": "",
+ "tactics": "Bihari kidnapped his uncle's son, expecting him to register a case.",
+ "pension": "He also tried availing wife’s widow pension, but all in vain.",
+ "account": "He applied for a loan to set it up, but when he approached the district administration",
+ "bribe": "All it took was a bribe of Rs 300 for my uncle to usurp property,",
+ "name": "He told Bihari to openly call himself mritak (the dead), and even use the term as a prefix to his name.",
+ "kidnap": "However, when his uncle pressed no charges, he sent his cousin back.",
+ "assembly": "To that effect, he even marched inside the State Assembly with a placard and shouted",
+ "election": "In the following year, he fought against Rajiv Gandhi in Amethi.",
+ "back": "Finally, on 30 June 1994, the district administration fixed the land records and rolled back his “dead” status.",
+ "giveback": "Now that he had accomplished his goal, he made peace with his relatives, and allowed them to keep the land."
+}
+for _k, _q in QUOTE.items():
+    _c, _st, _src, _old = CLAIMS[_k]
+    if _q.startswith(('He ', 'Bihari', 'However', 'To that', 'In the following', 'Finally', 'All it', 'Now that', 'At the age')) and TBI not in _src:
+        _src = _src + [TBI]
+    CLAIMS[_k] = (_c, _st, _src, _q)
 
 SHORTS = [  # (first beat narration start, last beat narration start, title, comment)
     ("చనిపోయిన మనిషి, ఒక పిల్లాడిని", "చివరికి ఆ పిల్లాడిని",
