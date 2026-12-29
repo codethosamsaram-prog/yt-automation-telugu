@@ -11,7 +11,7 @@ jobs:
   promote:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    permissions: { contents: write, actions: read }
+    permissions: { contents: write, actions: write }   # write: extra.py starts extrashorts.yml
     env:
       YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
       YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
@@ -34,7 +34,7 @@ jobs:
         if: ${{ !cancelled() }}
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }   # the English line under our comments
         run: python -m ytauto.autopublish after
-      - name: Extra Shorts from full videos that are already public (at most 2 a day, 08:30 and 10:30)
+      - name: Extra Shorts from full videos that are already public (6 a day beside the daily 4)
         if: ${{ !cancelled() }}
         env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
         run: python -m ytauto.extra post

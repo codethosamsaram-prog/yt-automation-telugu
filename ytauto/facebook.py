@@ -8,7 +8,8 @@ Nothing happens until the owner has made a Page and saved the secrets FB_PAGE_ID
     python -m ytauto.facebook check     # is the key fine, which Page is it?
 
 Only Shorts that are already PUBLIC on YouTube (the owner's "Yes, publish" stays the gate), only from renders since
-2026-12-24 (artifact "shorts-<run>"; older Shorts had broken Telugu letters), 4 a day at most, 3 hours apart, 08-22 IST.
+2026-12-24 (artifact "shorts-<run>"; older Shorts had broken Telugu letters). Until 2026-12-29 4 a day, 3 hours apart; since then 10 a day,
+one per hourly run, 07-23 IST, the extra Shorts too (owner: "do more than 8 and post on both facebook and youtube"). Facebook allows 30 a day.
 Owner 2026-12-29 ("do it"): also our most watched older Shorts, one a day, on top of the 4: data/facebook_best.json, in its order
 (cut again with correct letters by recut.yml).
 Every Reel carries Facebook's own "made with AI" mark.
@@ -30,7 +31,7 @@ API = "https://graph.facebook.com/v27.0"
 STATE = settings.ROOT / "data" / "facebook.json"
 BEST = settings.ROOT / "data" / "facebook_best.json"
 REPO = os.getenv("GITHUB_REPOSITORY", "codethosamsaram-prog/yt-automation-telugu")
-PER_DAY, GAP_H, HOURS = 4, 3, range(8, 22)
+PER_DAY, GAP_H, HOURS = 10, 0.75, range(7, 23)
 
 
 def text(title: str, full_url: str) -> str:
@@ -41,7 +42,7 @@ def text(title: str, full_url: str) -> str:
 
 def pick(files: list[dict], public: set[str], state: dict, now: datetime, best: list[dict] = ()) -> dict | None:
     """The next Short to post, or None. `files` = every Short with a stored file, newest render first. `best` = older hits: the first one
-    not posted yet goes out once a day, before the new ones, and does not use up one of their 4 places."""
+    not posted yet goes out once a day, before the new ones, and does not use up one of their places."""
     posted = state.get("posted", {})
     times = [datetime.fromisoformat(p["at"]) for p in posted.values()]
     hits = {b["video_id"] for b in best}
@@ -72,6 +73,12 @@ def _files(limit: int = 12) -> list[dict]:
             for s in json.loads((Path(d) / "shorts.json").read_text(encoding="utf-8")):
                 out.append({**s, "run": a["workflow_run"]["id"], "artifact": a["name"].replace("shortslist-", "shorts-")})
     return out
+
+
+def extras(items: list[dict]) -> list[dict]:
+    """The extra Shorts (ytauto/extra.py) in the form of _files(), in the order they were uploaded."""
+    return [{"video_id": i["video_id"], "title": i.get("upload_title") or i["title"], "file": i["file"], "full_url": f"https://youtu.be/{i['full']}",
+             "run": i["cut_run"], "artifact": f"extra-{i['number']}"} for i in items if i.get("video_id") and i.get("file") and i.get("cut_run")]
 
 
 def _call(method: str, url: str, **kw) -> dict:
@@ -110,7 +117,8 @@ def post() -> int:
     promo = json.loads((settings.ROOT / "data" / "promote.json").read_text(encoding="utf-8"))
     now = datetime.now(settings.TZ)
     best = json.loads(BEST.read_text(encoding="utf-8")) if BEST.exists() else []
-    s = pick(_files(), set(promo.get("public_shorts") or []), state, now, best)
+    from . import extra
+    s = pick(_files() + extras(extra.load()), set(promo.get("public_shorts") or []), state, now, best)
     if not s:
         print("[facebook] nothing to post now")
         return 0
