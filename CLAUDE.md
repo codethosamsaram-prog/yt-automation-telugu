@@ -240,8 +240,11 @@ pool `id` (`data/picks/pool.json`; the text there is a lead, never proof):
 - Before choosing a NEW queue topic, read `search_ideas` in `data/promote.json` (updated every morning) = what people type
   into YouTube; prefer a topic found there when it fits the FOCUS, and use those words in the English half of the title.
 - **ISRO FIRST (2026-12-29, for the owner's goal of followers; until these are written or skipped it wins over "about every 4th" below and over the next FOCUS story):** ISRO and space Shorts brought 12
-  subscribers from about 8,400 views, the most watched temple and legend ones 5 from about 6,600, and no waiting script was about ISRO. So the next new scripts alternate: one of this list, then one
-  FOCUS story. `"category": "space"`, `"focus": "hit"`, `queue_order` 1. LEADS only, every fact proved as always; look first that no well-watched Telugu video tells it from the same angle:
+  subscribers from about 8,400 views, the most watched temple and legend ones 5 from about 6,600, and no waiting script was about ISRO. **Until 2027-01-12 (owner's yes, 2026-12-29) 2 of every 3 new
+  scripts are ISRO or space, the third is a FOCUS story; after that one of each in turn.** Two space scripts may stand in a row, never three. When this list is used up, take other true space stories
+  with one person or machine in trouble and an Indian link where there is one; same proof rules. Release follows it (`data/owner_order.json`, `supply.wishes`): the Gaganyaan robot goes first, even before
+  his older picks; Ashwatthama and Vikram-Betaal are held until 2027-01-06, and no new mythology script is written before then (the four Barbarika Shorts had 14, 6, 3 and 0 views on their first day; look
+  again on 6 January). His NEW picks and a `timely` story still come first, but no mythology story is named `timely` before 6 January (Bhishma and Sankranti: from that day on). `"category": "space"`, `"focus": "hit"`, `queue_order` 1. LEADS only, every fact proved as always; look first that no well-watched Telugu video tells it from the same angle:
   0. **First of all, with a clock:** `vyommitra-first-gaganyaan`: why ISRO sends a robot before a person. The minister gave January-March 2027 for the first flight without crew (G1); no day is named, so
      check ISRO, PIB and The Hindu again on the day of writing and never state a date that is not official. The pull is the human one: what must not go wrong, how the crew gets out if it does (the abort
      test), what the robot feels and reports. It should be public BEFORE the launch, so it wins over every other unwritten story except his pick; write it so that it stays true after the launch too.

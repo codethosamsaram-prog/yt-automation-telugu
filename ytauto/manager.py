@@ -89,7 +89,9 @@ def first_slugs(plan: dict | None = None, today: date | None = None) -> list[str
     """Queued scripts to release first: the owner's own picks (2026-12-26), the timely one while it is timely, then the ones put in front."""
     if plan is None:
         from . import picks
-        mine = picks.slugs()
+        from . import supply
+        top = supply.wishes(today or datetime.now(settings.TZ).date())[0]      # his yes of 2026-12-29: even before his older picks
+        mine = top + [s for s in picks.slugs() if s not in top]
         return mine + [s for s in first_slugs(load(), today) if s not in mine]
     plan, today = load() if plan is None else plan, today or datetime.now(settings.TZ).date()
     return timely_slugs(plan, today) + list(plan.get("front") or [])

@@ -16,7 +16,7 @@ import os
 import subprocess
 import sys
 import time
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from . import autopublish, manager, settings
@@ -58,6 +58,24 @@ def free_name(now: datetime, taken: set[str]) -> str | None:
     return next((str(day + timedelta(days=k)) for k in range(MAX_NAMES) if str(day + timedelta(days=k)) not in taken), None)
 
 
+def wishes(today: date, w: dict | None = None) -> tuple[list[str], set[str], bool]:
+    """data/owner_order.json, what the owner said yes to on 2026-12-29: (first of all, held back today, two of three videos are space)."""
+    w = _load(ROOT / "data" / "owner_order.json", {}) if w is None else w
+    return (list(w.get("first") or []), {s for s, until in (w.get("hold") or {}).items() if str(today) < until},
+            str(today) < str(w.get("space_two_of_three_until") or ""))
+
+
+def last_of(cats: list[str], two: bool) -> str:
+    """The category the next video should not have. Two of three = one space video may follow another, never a third."""
+    last = cats[-1] if cats else ""
+    return "" if two and last == "space" and cats[-2:-1] != ["space"] else last
+
+
+def _cats() -> list[str]:
+    """Categories of the last two released scripts."""
+    return [_load(f, {}).get("category", "") for f in sorted((ROOT / "boards").glob("20??-??-??.json"))[-2:]]
+
+
 def order(queue: dict[str, dict], clips: dict[str, dict], last_category: str, first: list[str] = ()) -> list[str]:
     """The growth manager's picks, then scripts whose clips are ready, then the FOCUS stories ("focus" in the board, owner 2026-12-29),
     then another category than the last video, then queue_order. Ready comes first so that no day stays empty.
@@ -78,12 +96,12 @@ def line() -> list[str]:
     boards = ROOT / "boards"
     queue = {f.relative_to(ROOT).as_posix(): _load(f, {}) for f in (boards / "queue").glob("*.json")}
     clips = _load(ROOT / "data" / "clip_status.json", {}).get("boards", {})
-    days = sorted(f.stem for f in boards.glob("20??-??-??.json"))
-    last = _load(boards / f"{days[-1]}.json", {}).get("category", "") if days else ""
-    out = []
+    _, held, two = wishes(datetime.now(settings.TZ).date())
+    cats, out = _cats(), []
     while queue:
-        rel = order(queue, clips, last, manager.first_slugs())[0]
-        last = queue.pop(rel).get("category", "")
+        free = {k: b for k, b in queue.items() if Path(k).stem not in held} or queue      # held ones stand at the very end
+        rel = order(free, clips, last_of(cats, two), manager.first_slugs())[0]
+        cats.append(queue.pop(rel).get("category", ""))
         out.append(rel)
     return out
 
@@ -103,7 +121,9 @@ def release(now: datetime) -> str | None:
     done |= {_head(_load(ROOT / h.get("storyboard", ""), {}).get("title", "")) for h in _holds()}
     queue = {f.relative_to(ROOT).as_posix(): _load(f, {}) for f in (boards / "queue").glob("*.json")}
     queue = {k: b for k, b in queue.items() if b and _head(b.get("title", "")) not in done and len(b.get("claims") or []) >= 15}
-    last = _load(boards / f"{days[-1]}.json", {}).get("category", "") if days else ""
+    _, held, two = wishes(now.date())
+    queue = {k: b for k, b in queue.items() if Path(k).stem not in held}
+    last = last_of(_cats(), two)
     for rel in order(queue, _load(ROOT / "data" / "clip_status.json", {}).get("boards", {}), last, manager.first_slugs()):
         r = subprocess.run([sys.executable, "-m", "ytauto.writer", rel], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
         if r.returncode or not r.stdout.startswith("OK"):

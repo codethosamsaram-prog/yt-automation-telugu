@@ -242,6 +242,11 @@ def main() -> int:
     _r = {**_f, "l3": {"category": "temple", "queue_order": 3, "remake": True}}
     if _su.order(_r, {"l3": {"ready": True}}, "x") != ["h2", "h5", "t1", "l3"]:
         bad.append("supply.order: the remake of an old video goes before a new true story")
+    from datetime import date as _dt
+    _w = {"first": ["a"], "hold": {"b": "2027-01-06"}, "space_two_of_three_until": "2027-01-12"}
+    if _su.wishes(_dt(2027, 1, 5), _w) != (["a"], {"b"}, True) or _su.wishes(_dt(2027, 1, 12), _w) != (["a"], set(), False) \
+            or [_su.last_of(c, True) for c in ([], ["x", "space"], ["space", "space"], ["space", "x"])] != ["", "", "space", "x"] or _su.last_of(["space"], False) != "space":
+        bad.append("supply.wishes: the owner's order, a held script or two space videos of three go wrong")
     _l = _su.line()
     if len(_l) != len(set(_l)) or len(_l) != len(list((_su.ROOT / "boards" / "queue").glob("*.json"))):
         bad.append("supply.line loses or repeats a queued script")
