@@ -585,6 +585,8 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
                                      "that the full video answers")
     if len(board.get("shorts") or []) < 4:
         board["warnings"].append(f"{len(board.get('shorts') or [])} shorts: write 4 (the rest are auto-cut around reveals)")
+    if not raw.get("more_shorts"):
+        board["warnings"].append("no 'more_shorts': add 4-6 further moments (6-8 for ISRO and space), else this video brings no extra Shorts")
     first: dict[str, int] = {}
     for i, b in enumerate(board["beats"]):
         for sh in b.get("shots") or []:
