@@ -116,6 +116,10 @@
    "48h": {
     "views": 1378,
     "age_h": 53
+   },
+   "7d": {
+    "views": 1417,
+    "age_h": 168
    }
   }
  },
@@ -387,6 +391,10 @@
    "24h": {
     "views": 279,
     "age_h": 24
+   },
+   "48h": {
+    "views": 652,
+    "age_h": 48
    }
   }
  },
@@ -438,7 +446,12 @@
   "title": "కృష్ణుడే తల నరికిన ఆ వీరుడు ఎవరు?! | Barbarika Mahabharatam Telugu Story",
   "short": false,
   "published": "2026-12-28T12:30:03Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 244,
+    "age_h": 24
+   }
+  }
  },
  "DjYXq8kz6mQ": {
   "title": "చిక్కు ప్రశ్నతో పెళ్లి గెలిచాడు! | Ghatotkacha's riddle wedding, Barbarika Telugu #Shorts",
