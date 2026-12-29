@@ -1,0 +1,164 @@
+{
+ "board": "sangameswaram",
+ "topic": "Sangameswaram: the temple under the Srisailam backwater and its twin moved stone by stone to Alampur",
+ "at": "20261229-0336",
+ "run": "52429908010",
+ "commit": "c692ef9907da6433b6287b6ece87f98c52961acb",
+ "score": 77.0,
+ "metrics": {
+  "T1": {
+   "pass": true,
+   "failed": []
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 684
+  },
+  "T3": {
+   "pass": true,
+   "median_shot_s": 2.73,
+   "long_share": 0.041
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 10.4,
+   "first_chapter_s": 68.5
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 8,
+   "planned": 142
+  },
+  "T13": {
+   "pass": false,
+   "real_videos": 5,
+   "target": 10
+  },
+  "T7": {
+   "pass": true,
+   "real_share": 0.43
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 25,
+   "longest_gap_beats": 9
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.071,
+   "back_to_back": 0
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 7,
+   "longest_s": 148
+  },
+  "T11": {
+   "pass": false,
+   "polish": 6.0,
+   "bad_frames": 2
+  },
+  "T12": {
+   "pass": false,
+   "score": 4.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 37: Awkward text overlap and inaccurate surveyor attire",
+   "evidence": {
+    "frame": 4,
+    "beat": 37
+   },
+   "next_step": "Specify standard ASI field uniforms and reposition text overlay",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 110: Literal fruit imagery feels out of place for documentary tone",
+   "evidence": {
+    "frame": 12,
+    "beat": 110
+   },
+   "next_step": "Replace stock-style metaphor with contextual historical visual",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "visual polish 6.0/10 (target 8+)",
+   "evidence": [
+    {
+     "frame": 0,
+     "ok": true,
+     "problem": "None",
+     "fix": "None"
+    },
+    {
+     "frame": 1,
+     "ok": true,
+     "problem": "None",
+     "fix": "None"
+    },
+    {
+     "frame": 2,
+     "ok": true,
+     "problem": "None",
+     "fix": "None"
+    }
+   ],
+   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
+   "where": "ytauto/prompts.py, motion/"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 4.0/10: Too much clutter: 4 separate text blocks and 3 competing focal points (Shiva Lingam, submerged temple, and inset photo).; Bottom-right inset photo will be completely covered by YouTube's timestamp badge.; Lacks an eerie/suspicious mystery tone; bright colors, flower garlands, and bullet-point tags make it look like a travel infographic.",
+   "evidence": [
+    "Too much clutter: 4 separate text blocks and 3 competing focal points (Shiva Lingam, submerged temple, and inset photo).",
+    "Bottom-right inset photo will be completely covered by YouTube's timestamp badge.",
+    "Lacks an eerie/suspicious mystery tone; bright colors, flower garlands, and bullet-point tags make it look like a travel infographic.",
+    "Telugu text in the red box is too small to read quickly at 160px width."
+   ],
+   "next_step": "Delete all English text badges and the bottom-right inset photo. Make the submerged temple in dark, misty water the sole dominant subject, and place bold, 2-line Telugu text (e.g., 'నీళ్ళ కింద రహస్యం?') in large high-contrast font on one side.",
+   "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T13",
+   "severity": "medium",
+   "gap": "only 5 real video clips (target 10+)",
+   "evidence": {
+    "pass": false,
+    "real_videos": 5,
+    "target": 10
+   },
+   "next_step": "writer: 6-12 footage shots; check footage-check workflow / Commons + Pixabay",
+   "where": "ytauto/enhance.py footage_shots, ytauto/footage.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 7% of story beats, 0 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.071,
+    "back_to_back": 0
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "Specify standard ASI field uniforms and reposition text overlay",
+  "Replace stock-style metaphor with contextual historical visual",
+  "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)"
+ ]
+}

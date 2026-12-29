@@ -1,0 +1,303 @@
+{
+  "date": "20261229",
+  "started": "2026-12-29T07:45:51+05:30",
+  "events": [
+    {
+      "t": "2026-12-29T07:47:09+05:30",
+      "step": "enhance",
+      "msg": "footage: +7 real video shots (had 3, want 10): b11 'india market', b17 'india river', b41 'River Krishna', b51 'india market', b109 'diya lamp', b118 'india river', b132 'Back Water View'"
+    },
+    {
+      "t": "2026-12-29T07:47:09+05:30",
+      "step": "validate",
+      "msg": "138 beats, 1379 words, visuals {'ai_video': 0, 'ai_image': 138, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-12-29T07:47:09+05:30",
+      "step": "validate",
+      "msg": "warning: thinned 1 on-screen labels (target: 25-35% of story beats, never two beats in a row)"
+    },
+    {
+      "t": "2026-12-29T07:47:10+05:30",
+      "step": "clips",
+      "msg": "uploaded 0 first-frame images for image+text clips"
+    },
+    {
+      "t": "2026-12-29T07:47:12+05:30",
+      "step": "clips",
+      "msg": "posted 8 clip jobs for the college GPU (board sangameswaram)"
+    },
+    {
+      "t": "2026-12-29T07:47:16+05:30",
+      "step": "clips",
+      "msg": "college GPU: 8/8 clips ready after 0 min"
+    },
+    {
+      "t": "2026-12-29T07:47:32+05:30",
+      "step": "clips",
+      "msg": "clip check: no broken clips"
+    },
+    {
+      "t": "2026-12-29T07:47:32+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 8/8 clips"
+    },
+    {
+      "t": "2026-12-29T07:47:56+05:30",
+      "step": "scenes",
+      "msg": "beat 11: no footage for 'india market': photo instead"
+    },
+    {
+      "t": "2026-12-29T07:48:57+05:30",
+      "step": "scenes",
+      "msg": "beat 34: no footage for 'srisailam dam': photo instead"
+    },
+    {
+      "t": "2026-12-29T07:50:21+05:30",
+      "step": "scenes",
+      "msg": "beat 41: no footage for 'River Krishna': photo instead"
+    },
+    {
+      "t": "2026-12-29T07:51:03+05:30",
+      "step": "scenes",
+      "msg": "beat 51: no footage for 'india market': photo instead"
+    },
+    {
+      "t": "2026-12-29T07:53:29+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 138/138 beats"
+    },
+    {
+      "t": "2026-12-29T07:53:29+05:30",
+      "step": "motion",
+      "msg": "144 scenes: story=113, photo=0, map=7, document=11, checklist=6, split=1, chapter=6; AI shots {'generated': 0, 'cached': 146, 'failed': 0, 'providers': {}}; hero clips {'made': 8, 'cached': 0, 'failed': 0, 'by': {}}"
+    },
+    {
+      "t": "2026-12-29T07:53:30+05:30",
+      "step": "music",
+      "msg": "library (mystery_bazaar.wav), volume 0.15, duck 0.45"
+    },
+    {
+      "t": "2026-12-29T07:53:30+05:30",
+      "step": "music",
+      "msg": "acts: mystery_bazaar@scene0 -> heart_of_nowhere@scene35 -> oppressive_gloom@scene66 -> mystery_bazaar@scene100"
+    },
+    {
+      "t": "2026-12-29T08:35:31+05:30",
+      "step": "render",
+      "msg": "motion engine: 144 scenes, 313.0 MB, 68 archive credits, 87 AI images"
+    },
+    {
+      "t": "2026-12-29T08:36:00+05:30",
+      "step": "thumbnail",
+      "msg": "owner-approved design (full first), 1 real photos, 2 variants"
+    },
+    {
+      "t": "2026-12-29T08:36:47+05:30",
+      "step": "verify",
+      "msg": "ok: 684.25s, 313.0 MB, mean -16.8 dB",
+      "report": {
+        "duration": 684.25,
+        "size_mb": 313.0,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "3458931"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "192440"
+        },
+        "mean_volume_db": -16.8,
+        "problems": []
+      }
+    },
+    {
+      "t": "2026-12-29T08:37:43+05:30",
+      "step": "qa",
+      "msg": "PASSED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 18.9 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 684.25,
+        "scenes": {
+          "story": 113,
+          "photo": 0,
+          "map": 7,
+          "document": 11,
+          "checklist": 6,
+          "split": 1,
+          "chapter": 6
+        },
+        "checks": {
+          "a_ai_images": {
+            "pass": true,
+            "made": 87,
+            "planned": 81,
+            "floor": 0.5
+          },
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 140,
+            "archive_credits": 68,
+            "ai_images": 87
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 2.2,
+            "true_peak_dbfs": -1.4
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.8,
+            "music_lufs": -33.7,
+            "voice_over_music_db": 18.9
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": true,
+        "frames": [
+          "qa_frame_1.png @ 57.0s",
+          "qa_frame_2.png @ 171.1s",
+          "qa_frame_3.png @ 285.1s",
+          "qa_frame_4.png @ 399.1s",
+          "qa_frame_5.png @ 513.2s",
+          "qa_frame_6.png @ 627.2s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2026-12-29T08:48:42+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-29T08:48:47+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/6rBpahs99Qk privacy=private"
+    },
+    {
+      "t": "2026-12-29T09:03:18+05:30",
+      "step": "captions",
+      "msg": "subtitle tracks ['te', 'en', 'hi']; localized title/description ['hi']"
+    },
+    {
+      "t": "2026-12-29T09:03:19+05:30",
+      "step": "growth",
+      "msg": "added to playlist 'ఆలయ రహస్యాలు | Temple Mysteries'"
+    },
+    {
+      "t": "2026-12-29T09:03:19+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-29T09:03:21+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/Itcyqvnwduw privacy=private"
+    },
+    {
+      "t": "2026-12-29T09:03:21+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-29T09:03:23+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/CFTDPb24HCQ privacy=private"
+    },
+    {
+      "t": "2026-12-29T09:03:23+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-29T09:03:25+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/jGRIdH8cG7U privacy=private"
+    },
+    {
+      "t": "2026-12-29T09:03:25+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-29T09:03:26+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/bI3xNiLpSgw privacy=private"
+    }
+  ],
+  "status": "awaiting_review",
+  "topic": "Sangameswaram: the temple under the Srisailam backwater and its twin moved stone by stone to Alampur",
+  "title": "నీళ్ళలో మునిగే సంగమేశ్వరం గుడి?! | Sangameswaram Temple Mystery Telugu",
+  "youtube": {
+    "video_id": "6rBpahs99Qk",
+    "url": "https://youtu.be/6rBpahs99Qk",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true,
+    "captions": {
+      "tracks": [
+        "te",
+        "en",
+        "hi"
+      ],
+      "localized": [
+        "hi"
+      ]
+    },
+    "playlist": "PLOivx5rH_ofM",
+    "comment": "మీరైతే గుడిని తరలించేవారా, నీళ్ళకే వదిలేసేవారా? కామెంట్‌లో చెప్పండి.",
+    "shorts": [
+      {
+        "video_id": "Itcyqvnwduw",
+        "url": "https://youtu.be/Itcyqvnwduw",
+        "title": "గుడి కింద రోమన్ బంగారం! | Roman Gold Under a Telugu Temple",
+        "file": "short_1.mp4",
+        "full_url": "https://youtu.be/6rBpahs99Qk"
+      },
+      {
+        "video_id": "CFTDPb24HCQ",
+        "url": "https://youtu.be/CFTDPb24HCQ",
+        "title": "వేప చెక్క శివలింగం?! | Sangameswaram Neem Linga Telugu",
+        "file": "short_2.mp4",
+        "full_url": "https://youtu.be/6rBpahs99Qk"
+      },
+      {
+        "video_id": "jGRIdH8cG7U",
+        "url": "https://youtu.be/jGRIdH8cG7U",
+        "title": "గుడిని రాయి రాయిగా విప్పేశారు! | Temple Moved Stone by Stone Telugu",
+        "file": "short_3.mp4",
+        "full_url": "https://youtu.be/6rBpahs99Qk"
+      },
+      {
+        "video_id": "bI3xNiLpSgw",
+        "url": "https://youtu.be/bI3xNiLpSgw",
+        "title": "గుడిని తరలించాలా, వదిలేయాలా? | Two Sangameswara Temples Telugu",
+        "file": "short_4.mp4",
+        "full_url": "https://youtu.be/6rBpahs99Qk"
+      }
+    ]
+  }
+}

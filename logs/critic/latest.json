@@ -1,10 +1,10 @@
 {
- "board": "barbarika",
- "topic": "Barbarika (Khatu Shyam): the warrior Krishna beheaded before Kurukshetra",
- "at": "20261227-1634",
- "run": "52130234507",
- "commit": "b747f81c1a1a2041318f9d35f4f30da66229f185",
- "score": 73.0,
+ "board": "sangameswaram",
+ "topic": "Sangameswaram: the temple under the Srisailam backwater and its twin moved stone by stone to Alampur",
+ "at": "20261229-0336",
+ "run": "52429908010",
+ "commit": "c692ef9907da6433b6287b6ece87f98c52961acb",
+ "score": 77.0,
  "metrics": {
   "T1": {
    "pass": true,
@@ -12,12 +12,12 @@
   },
   "T2": {
    "pass": true,
-   "seconds": 775
+   "seconds": 684
   },
   "T3": {
    "pass": true,
-   "median_shot_s": 2.93,
-   "long_share": 0.034
+   "median_shot_s": 2.73,
+   "long_share": 0.041
   },
   "T4": {
    "pass": true,
@@ -26,42 +26,42 @@
   "T5": {
    "pass": true,
    "beat0_clip": true,
-   "proof_at_s": 10.5,
-   "first_chapter_s": 40.8
+   "proof_at_s": 10.4,
+   "first_chapter_s": 68.5
   },
   "T6": {
    "pass": true,
-   "rendered": 5,
-   "planned": 157
+   "rendered": 8,
+   "planned": 142
   },
   "T13": {
    "pass": false,
-   "real_videos": 3,
+   "real_videos": 5,
    "target": 10
   },
   "T7": {
    "pass": true,
-   "real_share": 0.427
+   "real_share": 0.43
   },
   "T8": {
    "pass": true,
-   "graphics": 27,
-   "longest_gap_beats": 10
+   "graphics": 25,
+   "longest_gap_beats": 9
   },
   "T9": {
    "pass": false,
-   "label_share": 0.127,
+   "label_share": 0.071,
    "back_to_back": 0
   },
   "T10": {
-   "pass": false,
+   "pass": true,
    "chapters": 7,
-   "longest_s": 189
+   "longest_s": 148
   },
   "T11": {
    "pass": false,
    "polish": 6.0,
-   "bad_frames": 6
+   "bad_frames": 2
   },
   "T12": {
    "pass": false,
@@ -72,67 +72,23 @@
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 41: Static sword visual misses action described in narration",
+   "gap": "beat 37: Awkward text overlap and inaccurate surveyor attire",
    "evidence": {
     "frame": 4,
-    "beat": 41
+    "beat": 37
    },
-   "next_step": "Prompt for character action shot with sword",
+   "next_step": "Specify standard ASI field uniforms and reposition text overlay",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 51: Modern pencil featured in historical writing scene",
+   "gap": "beat 110: Literal fruit imagery feels out of place for documentary tone",
    "evidence": {
-    "frame": 5,
-    "beat": 51
+    "frame": 12,
+    "beat": 110
    },
-   "next_step": "Change prompt to quill or traditional reed pen",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "beat 61: Modern metal roofing structure contradicts period setting",
-   "evidence": {
-    "frame": 6,
-    "beat": 61
-   },
-   "next_step": "Replace photo with ancient stone temple visual",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "beat 71: Modern spiky hairstyle on historical character",
-   "evidence": {
-    "frame": 7,
-    "beat": 71
-   },
-   "next_step": "Adjust hair style in prompt for historical accuracy",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "beat 111: Spiky hair and overlapping bowstring visual glitch",
-   "evidence": {
-    "frame": 11,
-    "beat": 111
-   },
-   "next_step": "Fix bow string rendering and update character hair",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "beat 142: Deity attributes and weapon hands show rendering artifacts",
-   "evidence": {
-    "frame": 14,
-    "beat": 142
-   },
-   "next_step": "Refine prompt for correct Vishnu iconography and clean hands",
+   "next_step": "Replace stock-style metaphor with contextual historical visual",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
@@ -149,8 +105,8 @@
     {
      "frame": 1,
      "ok": true,
-     "problem": "Low image clarity on traditional artwork frame",
-     "fix": "Upscale source image resolution"
+     "problem": "None",
+     "fix": "None"
     },
     {
      "frame": 2,
@@ -165,34 +121,23 @@
   {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 4.0/10: Excessive text clutter and inset photos cause severe visual noise at 160px; Telugu text is small and overpowered by large English headers; Multiple visual elements distract from a single focal subject",
+   "gap": "thumbnail 4.0/10: Too much clutter: 4 separate text blocks and 3 competing focal points (Shiva Lingam, submerged temple, and inset photo).; Bottom-right inset photo will be completely covered by YouTube's timestamp badge.; Lacks an eerie/suspicious mystery tone; bright colors, flower garlands, and bullet-point tags make it look like a travel infographic.",
    "evidence": [
-    "Excessive text clutter and inset photos cause severe visual noise at 160px",
-    "Telugu text is small and overpowered by large English headers",
-    "Multiple visual elements distract from a single focal subject"
+    "Too much clutter: 4 separate text blocks and 3 competing focal points (Shiva Lingam, submerged temple, and inset photo).",
+    "Bottom-right inset photo will be completely covered by YouTube's timestamp badge.",
+    "Lacks an eerie/suspicious mystery tone; bright colors, flower garlands, and bullet-point tags make it look like a travel infographic.",
+    "Telugu text in the red box is too small to read quickly at 160px width."
    ],
-   "next_step": "Remove all English text labels and inset photos. Enlarge the main character and scale up the Telugu text box for quick readability on small screens.",
+   "next_step": "Delete all English text badges and the bottom-right inset photo. Make the submerged temple in dark, misty water the sole dominant subject, and place bold, 2-line Telugu text (e.g., 'నీళ్ళ కింద రహస్యం?') in large high-contrast font on one side.",
    "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
-  },
-  {
-   "target": "T10",
-   "severity": "medium",
-   "gap": "7 chapters, longest 3.2 min",
-   "evidence": {
-    "pass": false,
-    "chapters": 7,
-    "longest_s": 189
-   },
-   "next_step": "writer: 5-7 chapters, each under 3 min, each opening on a mini-question",
-   "where": "CLAUDE.md"
   },
   {
    "target": "T13",
    "severity": "medium",
-   "gap": "only 3 real video clips (target 10+)",
+   "gap": "only 5 real video clips (target 10+)",
    "evidence": {
     "pass": false,
-    "real_videos": 3,
+    "real_videos": 5,
     "target": 10
    },
    "next_step": "writer: 6-12 footage shots; check footage-check workflow / Commons + Pixabay",
@@ -201,10 +146,10 @@
   {
    "target": "T9",
    "severity": "low",
-   "gap": "labels on 13% of story beats, 0 back-to-back",
+   "gap": "labels on 7% of story beats, 0 back-to-back",
    "evidence": {
     "pass": false,
-    "label_share": 0.127,
+    "label_share": 0.071,
     "back_to_back": 0
    },
    "next_step": "writer: labels on 1 beat in 3, never two in a row",
@@ -212,8 +157,8 @@
   }
  ],
  "next_steps": [
-  "Prompt for character action shot with sword",
-  "Change prompt to quill or traditional reed pen",
-  "Replace photo with ancient stone temple visual"
+  "Specify standard ASI field uniforms and reposition text overlay",
+  "Replace stock-style metaphor with contextual historical visual",
+  "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)"
  ]
 }
