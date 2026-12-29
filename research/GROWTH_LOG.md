@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-30 01:19 (the next space video had an empty promise at about 0:40 and an "air" check on the Moon)
+- Found: full videos lose 30-50 points early. The next script (lost Chandrayaan-1) said "see that count and you will be amazed" with no count; later "checking the air" at the Moon, and "until the earlier orbit" in a Short's opening.
+- Changed (boards/queue/lost-chandrayaan-1.json, beats 11, 36, 49, both narration lines): beat 11 now gives the real number (over 3,000 rounds of the Moon, in the claims); the other two are said plainly. Pictures and clips unchanged.
+- Will see: share still watching at 1:00 on this video. One line, so only a hint.
+- Rejected: splitting long chapters in the Talakadu and palace scripts (a new chapter card is a visible change the plan asks to wait on); more extra Shorts (done twice just before).
+
 ## 2026-12-29 23:18 (the 21:19 extra Shorts never reached main)
 - Found: branch ...2119-publish-grow-shorts ended as "conflict" (temples-under-sand got its own list on main meanwhile), so the palace treasure and Lal Bihari scripts still had 0 extra Shorts. Shorts brought 20 of 26 new subscribers in 28 days.
 - Changed: added only those two boards again (3 and 4 moments); the packing one now starts a line earlier, one new one on the 303 dead-on-paper cases (beats 96-107). Nothing else in the scripts.
