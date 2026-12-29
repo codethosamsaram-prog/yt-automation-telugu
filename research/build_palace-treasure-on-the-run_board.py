@@ -253,8 +253,8 @@ b.beat("20000", "అంటే మొత్తం దాదాపు ఇరవై
                                  label="20,000 CRATES", te="ఇరవై వేల పెట్టెలు", cue="ట్రంకు")])
 
 # ---------------------------------------------------------------- 2: south, to Shanghai, London and Nanjing
-b.beat("feb33", "ఫిబ్రవరిలో, ఒక గడ్డకట్టే రాత్రి. మొదటి విడత పెట్టెలు బయలుదేరాయి.",
-       "February lo, oka gaddakatte raathri. Modhati vidatha pettelu bayaludheraayi.", 2,
+b.beat("feb33", "పంతొమ్మిది వందల ముప్పై మూడు, ఫిబ్రవరి. ఒక గడ్డకట్టే రాత్రి, మొదటి విడత పెట్టెలు బయలుదేరాయి.",
+       "Panthommidhi vandhala muppai moodu, February. Oka gaddakatte raathri, modhati vidatha pettelu bayaludheraayi.", 2,
        [b.photo(P_GATE_SNOW), b.photo(P_GATE, cue="మొదటి")])
 b.beat("yard", "మ్యూజియం ముందు ఉన్న పెద్ద ప్రాంగణం, పెట్టెలతో, బళ్ళతో, మనుషులతో నిండిపోయింది.",
        "Museum mundhu unna pedhdha praanganam, pettelatho, ballatho, manushulatho nindipoyindhi.", 2,
@@ -270,8 +270,8 @@ b.beat("carts", "చిరిగిన దూది చొక్కాల కూ
                    "the lantern light flickers on the crates, breath rises as mist in the cold air",
                    "the camera drifts slowly closer, the light stays steady to the end", "slow drift forward",
                    "only the lantern light and the breath mist move", "creaking wood, footsteps"), frm="still")])
-b.beat("train", "స్టేషన్‌లో పెట్టెల్ని రైలు బోగీల్లోకి ఎక్కించారు. రైలు నేరుగా వెళ్ళలేదు.",
-       "Station lo pettelni railu boggeelloki ekkinchaaru. Railu neruga vellaledhu.", 2,
+b.beat("train", "స్టేషన్‌లో పెట్టెల్ని, రైలు బోగీల్లోకి ఎక్కించారు.",
+       "Station lo pettelni, railu boggeelloki ekkinchaaru.", 2,
        [b.ai("an old steam locomotive and closed wooden freight wagons standing at a dark station platform",
              "steam drifting along the platform", "crates stacked by the wagon doors, lanterns", "low wide shot, 24 mm lens",
              setting="a 1930s railway station platform in north China", light=NIGHT,
@@ -280,8 +280,8 @@ b.beat("train", "స్టేషన్‌లో పెట్టెల్ని �
                    "the steam keeps drifting, the light stays steady to the end", "locked-off camera",
                    "the train does not move; only steam and lamp light move", "hissing steam"), frm="still"),
         b.film("steam train", P_HARBOR)])
-b.beat("detour", "జాగ్రత్త కోసం, నేరుగా కాకుండా చుట్టు దారుల్లో తిరిగి తిరిగి వెళ్ళింది.",
-       "Jaagraththa kosam, neruga kaakundaa chuttu dhaarullo thirigi thirigi vellindhi.", 2,
+b.beat("detour", "రైలు నేరుగా వెళ్ళలేదు. జాగ్రత్త కోసం, చుట్టు దారుల్లో తిరిగి తిరిగి వెళ్ళింది.",
+       "Railu neruga vellaledhu. Jaagraththa kosam, chuttu dhaarullo thirigi thirigi vellindhi.", 2,
        [b.film("train countryside", P_CRATES)])
 b.beat("shanghai", "ఐదు విడతలు. మే నెల కల్లా, ఆఖరి పెట్టె కూడా షాంఘై చేరింది.",
        "Aidhu vidathalu. May nela kallaa, aakhari pette kuudaa Shanghai cherindhi.", 2,
@@ -315,8 +315,8 @@ b.beat("first", "చైనా బయట, అంత పెద్ద చైనా 
        [b.ai("a carved Chinese jade piece on a velvet stand in a glass case, a crowd blurred in the background",
              "the case lit from above", "velvet, glass, a small blank card", "tight close-up, 85 mm lens",
              setting="a grand 1930s London art gallery hall", light="soft grey skylight light")])
-b.beat("nanjing", "అన్నీ క్షేమంగా తిరిగొచ్చాయి. ఇంతలో నాన్జింగ్‌లో, వాటి కోసమే ఒక కొత్త గోదాము కట్టారు.",
-       "Annee kshemangaa thirigochchaayi. Inthalo Nanjing lo, vaati kosame oka kotha godhaamu kattaaru.", 2,
+b.beat("nanjing", "తిరిగొచ్చాక, నాన్జింగ్‌లో ఇంకో ఎగ్జిబిషన్ పెట్టారు. అదే నాన్జింగ్‌లో, వాటి కోసమే కొత్త గోదాము కట్టారు.",
+       "Thirigochchaaka, Nanjing lo inko egzibishan pettaaru. Adhe Nanjing lo, vaati kosame kotha godhaamu kattaaru.", 2,
        [b.photo(P_NJ3), b.photo(P_NJ, cue="గోదాము")])
 b.beat("second", "చైనాలో అలా కట్టిన మ్యూజియం స్టోర్లలో, అది రెండోది మాత్రమే.",
        "Chainaalo alaa kattina museum storlalo, adhi rendodhi maathrame.", 2,
@@ -415,8 +415,8 @@ b.beat("swedish", "పడవలు చోంగ్‌చింగ్ నగర�
              setting="a hilly Chinese river city of the 1930s on the Yangtze, old brick warehouses on the bank",
              weather="thick river fog", light="soft grey light"),
         b.photo(P_GORGE04)])
-b.beat("flag", "ఒక గోదాము పైకప్పు మీద, స్వీడన్ జెండా పరిచారు. ఎందుకు?",
-       "Oka godhaamu paikappu meedha, Sweden jenda parichaaru. Endhuku?", 3,
+b.beat("flag", "ఒక గోదాము పైకప్పు మీద, స్వీడన్ జెండా పెట్టారు. ఎందుకు?",
+       "Oka godhaamu paikappu meedha, Sweden jenda pettaaru. Endhuku?", 3,
        [b.ai("a large plain blue cloth with a yellow cross laid flat on a warehouse roof, seen from above", "the cloth stirring in the wind",
              "old roof tiles, a river below", "high top-down shot, 35 mm lens",
              setting="the roof of an old brick riverside warehouse in a hilly Chinese city", light="soft grey light",
@@ -442,8 +442,8 @@ b.beat("baoji", "పట్టాలు ఎక్కడ ఆగిపోయాయ�
        "Pattaalu ekkada aagipoyaayo, akkada dhigaaru. Baoji ane ooru.", 3,
        scene=geomap([(NANJING, "NANJING", 0.2), (BAOJI, "BAOJI", 1.6), (HANZHONG, "HANZHONG", 2.6)],
                     [(NANJING, BAOJI, 0.9), (BAOJI, HANZHONG, 2.2)]), search=P_CRATES)
-b.beat("na", "ఒక యువకుడు, ఖజానా లారీలతో మంచు కొండలు దాటాడు. పేరు, నా జీలియాంగ్.",
-       "Oka yuvakudu, khajaanaa laareelatho manchu kondalu dhaataadu. Peru, Na Zhiliang.", 3,
+b.beat("na", "ఒక యువకుడు, ఖజానా లారీలతో కొండ దారుల్లో బయలుదేరాడు. పేరు, నా జీలియాంగ్.",
+       "Oka yuvakudu, khajaanaa laareelatho konda dhaarullo bayaludheraadu. Peru, Na Zhiliang.", 3,
        [b.photo(P_CRATES)], search="File:那志良.jpg")
 b.beat("nacourier", "మ్యూజియం స్టాఫ్‌లో ఒకడు. ఈ ప్రయాణంలో, ఎన్నో పెట్టెల్ని దగ్గరుండి గమ్యం చేర్చాడు.",
        "Museum staff lo okadu. Ee prayaanamlo, enno pettelni dhaggarundi gamyam cherchaadu.", 3,
@@ -451,8 +451,8 @@ b.beat("nacourier", "మ్యూజియం స్టాఫ్‌లో ఒక
              "him looking at the mountain road ahead", "crates under canvas, a muddy road", "wide shot from behind, 35 mm lens",
              people="a young 1930s Chinese museum worker in a long dark gown, seen only from behind (a role, never a portrait)",
              setting="a muddy mountain road in west China", light="soft grey light", label="NA ZHILIANG")])
-b.beat("lorries", "అక్కడి నుంచి లారీలు. మంచు కొండల మీదుగా, ఇరుకు దారుల్లో.",
-       "Akkadi nunchi laareelu. Manchu kondala meedhugaa, iruku dhaarullo.", 3,
+b.beat("lorries", "బావోజీ నుంచి లారీలు. మంచు కొండల మీదుగా, ఇరుకు దారుల్లో.",
+       "Baoji nunchi laareelu. Manchu kondala meedhugaa, iruku dhaarullo.", 3,
        [b.photo(P_CRATES), b.ai("an old 1930s lorry loaded with crates under canvas parked on a narrow snowy mountain road",
                                  "snow falling softly on the canvas", "a stone cliff, a drop on one side, tyre tracks",
                                  "wide shot, 28 mm lens", setting="a narrow mountain road in the Qinling mountains of west China, snow on the slopes",
