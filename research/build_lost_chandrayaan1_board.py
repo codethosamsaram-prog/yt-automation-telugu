@@ -74,6 +74,7 @@ W09 = "https://www.jpl.nasa.gov/news/nasa-instruments-reveal-water-molecules-on-
 BROWN = "https://archive2.news.brown.edu/2007-2015/articles/2009/09/moonwater.html"
 ICE18 = "https://www.jpl.nasa.gov/news/ice-confirmed-at-the-moons-poles/"
 HAWAII = "https://manoa.hawaii.edu/news/article.php?aId=9457"
+BROWN18 = "https://www.brown.edu/news/2018-08-21/moon"
 SD17 = "https://www.sciencedaily.com/releases/2017/03/170312102758.htm"   # JPL release, reprinted
 SAR = "https://science.nasa.gov/missions/mini-rf/nasa-radar-finds-ice-deposits-at-moons-north-pole/"
 SMITH10 = "https://www.smithsonianmag.com/daily-planet/ice-at-the-north-pole-of-the-moon-154952473/"
@@ -191,7 +192,7 @@ B("six", "అమెరికా, బ్రిటన్, జర్మనీ, స�
   search="File:Chandrayaan-1-01.jpg")
 B("world", "అంటే మొదటి మూన్ మిషన్‌కే, ప్రపంచం మనతో కలిసి చంద్రుడి వైపు చూసింది.",
   "Ante modhati Moon mission ke, prapancham manatho kalisi chandrudi vaipu choosindhi.", 1, [
-    F("night sky stars", 2, "FullMoon2010.jpg#25"), P("Chandryaan1modelatNSPD24TVM2.jpg", cue="ప్రపంచం")])
+    F("night sky stars", 2, "FullMoon2010.jpg#25"), P("Chandrayaan1modelatNSPD24TVM2.jpg", cue="ప్రపంచం")])
 B("mass", "మొత్తం బరువు వెయ్యి మూడు వందల ఎనభై కిలోలు. అంటే, దాదాపు ఒక మామూలు కారు అంత.",
   "Mottham baruvu veyyi moodu vandhala enabhai kilolu. Ante, dhaadhaapu oka maamoolu car antha.", 1, [
     P("Chandrayaan-1-03.jpg"), S("a plain white family sedan car parked on a quiet Hyderabad street in the evening", "about as heavy as a family car",
@@ -295,11 +296,11 @@ B("130", "తర్వాత ఒంటిగంటన్నరకి... అం�
           "one desk lamp flickers once, softly.",
           "the camera moves slowly closer to the screen, the light stays steady to the end.",
           "very slow push in", "no person moves suddenly, faces never turn to the camera", "a low air-conditioner hum"), **ROOM)], reveal=True)
-B("esa", "ఆ సమయం యూరప్ స్పేస్ ఏజెన్సీ కూడా రాసి పెట్టింది. ఇదిగో వాళ్ళ మాటల్లోనే.",
-  "Aa samayam Europe Space Agency koodaa raasi pettindhi. Idhigo vaalla maatallone.", 3,
-  scene=doc("Chandrayaan-1 loses radio contact", ESA, "1:30 AM, 29 AUGUST",
-            ["Radio contact with Chandrayaan-1 was lost at 22:00 CEST on 28 August (1:30 local time on 29 August)."],
-            "1:30 local time on 29 August", style="news", outlet="ESA", date="1 Sep 2009"),
+B("esa", "ఆ రోజే న్యూస్ ఏజెన్సీ ఏ పీ రిపోర్ట్ చేసింది. ఇదిగో వాళ్ళ మాటల్లోనే.",
+  "Aa roje news agency AP report chesindhi. Idhigo vaalla maatallone.", 3,
+  scene=doc("India loses control of $80M lunar satellite", AP, "1:30 A.M., SATURDAY",
+            ["Radio contacts with Chandrayaan-1 spacecraft were abruptly lost at 1:30 a.m. Saturday, the Indian Space Research Organization said."],
+            "abruptly lost at 1:30 a.m. Saturday", style="news", outlet="AP / ABC News", date="29 Aug 2009"),
   search="File:Chandrayaan-1-01.jpg")
 B("cause", "అసలు ఏమైంది? ఇస్రో డేటా చెక్ చేసింది. వేడి వల్ల పవర్ సప్లై పోయి ఉండొచ్చు అని నాసా అంచనా.",
   "Asalu emaindhi? ISRO data check chesindhi. Vedi valla power supply poyi undochchu ani NASA anchanaa.", 3,
@@ -390,9 +391,9 @@ B("2018", "తొమ్మిదేళ్ళ తర్వాత, ట్వంట
       "high angle, 35 mm lens"), P("Water Detected at High Latitudes on the Moon.jpg#20", cue="ప్రూఫ్")])
 B("icedoc", "చంద్రుడి ధ్రువాల మీద, నేల పైనే మంచు ఉంది. ఆ టీమ్ మాటల్లోనే.",
   "Chandrudi dhruvaala meedha, nela paine manchu undhi. Aa team maatallone.", 4,
-  scene=doc("Direct evidence of ice on Moon surface discovered", HAWAII, "ICE AT THE SURFACE",
-            ["A team of scientists led by researchers from the University of Hawai‘i at Mānoa School of Ocean and Earth Science and Technology (SOEST) found the first direct evidence for the surface exposed water ice in permanently shaded regions (PSRs) of the Moon."],
-            "found the first direct evidence for the surface exposed water ice in permanently shaded regions (PSRs) of the Moon.", style="news", outlet="University of Hawaii", date="22 Aug 2018"),
+  scene=doc("Researchers discover exposed ice deposits on Moon’s surface", BROWN18, "ICE AT THE SURFACE",
+            ["Researchers have made the first definitive detection of water ice exposed at the uppermost surface of the Moon."],
+            "the first definitive detection of water ice exposed at the uppermost surface of the Moon.", style="news", outlet="Brown University", date="21 Aug 2018"),
   search="File:Water Detected at High Latitudes on the Moon.jpg")
 B("gift2", "ఇదే ఆ మెషిన్ మనకి ఇచ్చిన గిఫ్ట్. ఈరోజు చాలా దేశాల మిషన్లు, చంద్రుడి సౌత్ పోల్ వైపే చూస్తున్నాయి.",
   "Idhe aa machine manaki ichchina gift. Eeroju chaalaa dheshaala missions, chandrudi south pole vaipe choosthunnaayi.", 4, [
@@ -561,7 +562,7 @@ claims = [
     C("Communication with the spacecraft was lost on 29 August 2009, at 1:30 am local time, and the mission was concluded.", "silent proof 130 esa night", "fact", [ISRO, ESA, AP],
       "the mission was concluded when the communication with the spacecraft was lost on August 29, 2009."),
     C("ISRO's ground station near Bengaluru (Byalalu) no longer received data and the craft no longer took commands; data came in on the orbit before.", "byalalu night 130 map0", "fact", [ESA, AP, ISRO, SD08],
-      "The Indian Space Research Organisation’s (ISRO) Deep Space Network at Byalalu near Bangalore, India, received data from Chandrayaan-1 during its previous orbit until 20:55 CEST."),
+      "The agency's monitoring unit near the southern city of Bangalore is no longer receiving data from the spacecraft"),
     C("It carried 11 scientific instruments built in India, USA, UK, Germany, Sweden and Bulgaria; five were Indian.", "eleven six", "fact", [ISRO, NASA],
       "The spacecraft carried 11 scientific instruments built in India, USA, UK, Germany, Sweden and Bulgaria."),
     C("Its mass at lift-off was 1,380 kg.", "mass", "fact", [ISRO, NASA], "Weight 1380 kg (Mass at lift off)"),
@@ -592,7 +593,7 @@ claims = [
     C("ISRO studied the telemetry; NASA calls a power-supply failure due to overheating the most likely cause.", "cause why200", "fact", [NASA, ESA, AP],
       "The most likely cause of the end of the mission was the failure of the power supply due to overheating."),
     C("It had completed 312 days in orbit and more than 3,400 orbits; the mission was planned for two years; about 95% of its objectives were done.", "real 312 95 notfail", "fact", [ESA, NASA, AP, ISRO],
-      "The satellite had completed 312 days in orbit, totalling more than 3400 orbits around the Moon"),
+      "The spacecraft had completed 312 days in orbit and orbited the moon more than 3,400 times."),
     C("In September 2009 NASA's M3 instrument on Chandrayaan-1 found signs of water molecules and hydroxyl on the Moon's surface, stronger at high latitudes.", "sep m3 map", "fact", [W09, BROWN, NASA],
       "The discovery came from a paper published in Science detailing findings from the Moon Mineralogy Mapper (M3), a NASA instrument aboard the Indian spacecraft Chandrayaan-1."),
     C("It is not lakes or puddles: molecules bound with rock and dust in the top millimetres of the surface.", "nolake dust", "fact", [W09, BROWN],
@@ -601,8 +602,8 @@ claims = [
       "harvesting one ton of the top layer of the moon’s surface would yield as much as 32 ounces of water"),
     C("NASA's Mini-SAR radar on Chandrayaan-1 found more than 40 small craters near the north pole with water ice, estimated at 600 million metric tons depending on thickness.", "ice 40 600", "fact", [SAR, SMITH10],
       "it's estimated there could be at least 1.3 trillion pounds (600 million metric tons) of water ice"),
-    C("In 2018 M3 data gave definitive evidence of water ice at the surface in the darkest, coldest polar regions.", "2018 icedoc", "fact", [ICE18, HAWAII],
-      "found the first direct evidence for the surface exposed water ice in permanently shaded regions (PSRs) of the Moon"),
+    C("In 2018 M3 data gave definitive evidence of water ice at the surface in the darkest, coldest polar regions.", "2018 icedoc", "fact", [ICE18, HAWAII, BROWN18],
+      "Researchers have made the first definitive detection of water ice exposed at the uppermost surface of the Moon."),
     C("Optical telescopes cannot find small objects in the Moon's glare; mascons (heavier lumps) can change an orbit over time and even make a craft crash.", "glare lumps mascon crash mystery", "fact", [JPL, SMITH, SD17],
       "the moon is riddled with mascons (regions with higher-than-average gravitational pull) that can dramatically affect a spacecraft's orbit over time, and even cause it to have crashed into the moon"),
     C("NASA JPL's radar test found both NASA's LRO and Chandrayaan-1; LRO was easy because its orbit was known, Chandrayaan-1 needed 'a bit more detective work'.", "echo nasaq jpl test lro hard", "fact", [JPL, SPC, SMITH, SD17],
@@ -665,7 +666,7 @@ b.write("lost-chandrayaan-1", {
     "sources": [{"title": t, "url": u} for t, u in [
         ("Chandrayaan-1 - ISRO", ISRO), ("Chandrayaan-1 science - ISRO", ISROS), ("Chandrayaan-1 / Moon Impact Probe - NASA Science", NASA),
         ("New NASA radar technique finds lost lunar spacecraft - NASA JPL (2017)", JPL), ("Chandrayaan-1 loses radio contact - ESA (2009)", ESA),
-        ("NASA instruments reveal water molecules on lunar surface - NASA JPL (2009)", W09), ("Ice confirmed at the Moon's poles - NASA JPL (2018)", ICE18),
+        ("NASA instruments reveal water molecules on lunar surface - NASA JPL (2009)", W09), ("Ice confirmed at the Moon's poles - NASA JPL (2018)", ICE18), ("Exposed ice deposits on Moon's surface - Brown University (2018)", BROWN18),
         ("NASA radar finds ice deposits at Moon's north pole - NASA (2010)", SAR), ("Brown scientists announce finding of water on the Moon - Brown University", BROWN),
         ("NASA spots India's long-lost lunar orbiter - Smithsonian Magazine", SMITH)]],
     "comment": "ఏడేళ్ళు మౌనంగా ఉన్న మన చంద్రయాన్ ఇంకా తిరుగుతోందా? మీరేమనుకుంటున్నారు?",

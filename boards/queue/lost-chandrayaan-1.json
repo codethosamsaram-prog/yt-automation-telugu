@@ -119,6 +119,10 @@
    "url": "https://www.jpl.nasa.gov/news/ice-confirmed-at-the-moons-poles/"
   },
   {
+   "title": "Exposed ice deposits on Moon's surface - Brown University (2018)",
+   "url": "https://www.brown.edu/news/2018-08-21/moon"
+  },
+  {
    "title": "NASA radar finds ice deposits at Moon's north pole - NASA (2010)",
    "url": "https://science.nasa.gov/missions/mini-rf/nasa-radar-finds-ice-deposits-at-moons-north-pole/"
   },
@@ -192,7 +196,7 @@
     "https://www.isro.gov.in/Chandrayaan_1.html",
     "https://sciencedaily.com/releases/2008/11/081117132956.htm"
    ],
-   "quote": "The Indian Space Research Organisation’s (ISRO) Deep Space Network at Byalalu near Bangalore, India, received data from Chandrayaan-1 during its previous orbit until 20:55 CEST."
+   "quote": "The agency's monitoring unit near the southern city of Bangalore is no longer receiving data from the spacecraft"
   },
   {
    "claim": "It carried 11 scientific instruments built in India, USA, UK, Germany, Sweden and Bulgaria; five were Indian.",
@@ -410,7 +414,7 @@
     "https://abcnews.go.com/Technology/story?id=8457652",
     "https://www.isro.gov.in/Chandrayaan_1.html"
    ],
-   "quote": "The satellite had completed 312 days in orbit, totalling more than 3400 orbits around the Moon"
+   "quote": "The spacecraft had completed 312 days in orbit and orbited the moon more than 3,400 times."
   },
   {
    "claim": "In September 2009 NASA's M3 instrument on Chandrayaan-1 found signs of water molecules and hydroxyl on the Moon's surface, stronger at high latitudes.",
@@ -476,9 +480,10 @@
    "status": "fact",
    "sources": [
     "https://www.jpl.nasa.gov/news/ice-confirmed-at-the-moons-poles/",
-    "https://manoa.hawaii.edu/news/article.php?aId=9457"
+    "https://manoa.hawaii.edu/news/article.php?aId=9457",
+    "https://www.brown.edu/news/2018-08-21/moon"
    ],
-   "quote": "found the first direct evidence for the surface exposed water ice in permanently shaded regions (PSRs) of the Moon"
+   "quote": "Researchers have made the first definitive detection of water ice exposed at the uppermost surface of the Moon."
   },
   {
    "claim": "Optical telescopes cannot find small objects in the Moon's glare; mascons (heavier lumps) can change an orbit over time and even make a craft crash.",
@@ -1482,7 +1487,7 @@
      "pick": 1
     },
     {
-     "search": "File:Chandryaan1modelatNSPD24TVM2.jpg",
+     "search": "File:Chandrayaan1modelatNSPD24TVM2.jpg",
      "sources": [
       "wikimedia"
      ],
@@ -2147,8 +2152,8 @@
    ]
   },
   {
-   "narration": "ఆ సమయం యూరప్ స్పేస్ ఏజెన్సీ కూడా రాసి పెట్టింది. ఇదిగో వాళ్ళ మాటల్లోనే.",
-   "narration_roman": "Aa samayam Europe Space Agency koodaa raasi pettindhi. Idhigo vaalla maatallone.",
+   "narration": "ఆ రోజే న్యూస్ ఏజెన్సీ ఏ పీ రిపోర్ట్ చేసింది. ఇదిగో వాళ్ళ మాటల్లోనే.",
+   "narration_roman": "Aa roje news agency AP report chesindhi. Idhigo vaalla maatallone.",
    "chapter": 3,
    "search": "File:Chandrayaan-1-01.jpg",
    "visual_type": "ai_image",
@@ -2156,18 +2161,18 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "Chandrayaan-1 loses radio contact",
-     "source": "https://esa.int/Science_Exploration/Space_Science/Chandrayaan-1_loses_radio_contact",
-     "headline": "1:30 AM, 29 AUGUST",
+     "title": "India loses control of $80M lunar satellite",
+     "source": "https://abcnews.go.com/Technology/story?id=8457652",
+     "headline": "1:30 A.M., SATURDAY",
      "paragraphs": [
-      "Radio contact with Chandrayaan-1 was lost at 22:00 CEST on 28 August (1:30 local time on 29 August)."
+      "Radio contacts with Chandrayaan-1 spacecraft were abruptly lost at 1:30 a.m. Saturday, the Indian Space Research Organization said."
      ],
      "highlight": [
-      "1:30 local time on 29 August"
+      "abruptly lost at 1:30 a.m. Saturday"
      ],
      "style": "news",
-     "outlet": "ESA",
-     "date": "1 Sep 2009"
+     "outlet": "AP / ABC News",
+     "date": "29 Aug 2009"
     }
    }
   },
@@ -2874,18 +2879,18 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "Direct evidence of ice on Moon surface discovered",
-     "source": "https://manoa.hawaii.edu/news/article.php?aId=9457",
+     "title": "Researchers discover exposed ice deposits on Moon’s surface",
+     "source": "https://www.brown.edu/news/2018-08-21/moon",
      "headline": "ICE AT THE SURFACE",
      "paragraphs": [
-      "A team of scientists led by researchers from the University of Hawai‘i at Mānoa School of Ocean and Earth Science and Technology (SOEST) found the first direct evidence for the surface exposed water ice in permanently shaded regions (PSRs) of the Moon."
+      "Researchers have made the first definitive detection of water ice exposed at the uppermost surface of the Moon."
      ],
      "highlight": [
-      "found the first direct evidence for the surface exposed water ice in permanently shaded regions (PSRs) of the Moon."
+      "the first definitive detection of water ice exposed at the uppermost surface of the Moon."
      ],
      "style": "news",
-     "outlet": "University of Hawaii",
-     "date": "22 Aug 2018"
+     "outlet": "Brown University",
+     "date": "21 Aug 2018"
     }
    },
    "seed_beat": 73
