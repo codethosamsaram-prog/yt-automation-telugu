@@ -7,7 +7,8 @@ on:
   push:
     branches: ["improve/**"]
 
-concurrency: { group: improve, cancel-in-progress: false }
+# one lane per branch: in one shared lane GitHub keeps a single waiting run and silently cancels the older one (29 Dec 2026)
+concurrency: { group: "improve-${{ github.ref }}", cancel-in-progress: false }
 
 jobs:
   gate:
@@ -52,7 +53,11 @@ jobs:
           open("logs/critic/improver.jsonl", "a", encoding="utf-8").write(json.dumps(rec, ensure_ascii=False) + "\n")
           EOF
           git add logs/critic/improver.jsonl && git commit -qm "chore(improve): $BR $OK"
-          git pull -q --rebase origin main && git push -q origin main
+          for k in 1 2 3 4 5; do   # two gates may finish together: merge again on the newest main, never rebase the merge away
+            git push -q origin main && break
+            [ $k = 5 ] && { echo "::error::push failed after 5 tries"; exit 1; }
+            sleep $((k * 5)); git fetch -q origin main && git merge -q -X ours --no-edit origin/main || { git merge --abort; exit 1; }
+          done
           [ "$OK" = merged ] && git push -q origin --delete "$BR" || true
           # a repaired video waits in data/pending_clips/: render it now, not at the next timer (2026-12-24)
           if [ "$OK" = merged ] && ls data/pending_clips/*.json >/dev/null 2>&1; then GH_TOKEN="${{ github.token }}" gh workflow run pendingrender.yml || true; fi

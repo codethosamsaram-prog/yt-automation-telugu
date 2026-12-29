@@ -302,6 +302,23 @@ def _channel_montage(n: int) -> list[dict]:
     return out if len(out) == n else []
 
 
+def _follow_hint(scenes: list[dict]) -> dict | None:
+    """Where the small silent subscribe pill shows (4 s at most): the plain picture scene nearest 80 s, between 60 and 150 s, with no label,
+    badge, proof photo or reveal, so it never covers something to read. No such scene = no pill."""
+    clock, best = 0, None
+    for i, s in enumerate(scenes):
+        if i and s.get("transitionIn", "whip") != "cut":
+            clock -= T
+        start, n = clock + (T if i else 0), s["durationInFrames"] - 2 * T
+        plain = s.get("type") in ("story", "photo") and not s.get("badge") and not s.get("reveal") and not any(
+            sh.get("label") or sh.get("inset") or sh.get("quote") for sh in s.get("shots") or [])
+        if plain and n >= 3 * FPS and 60 * FPS <= start <= 150 * FPS and (best is None or abs(start - 80 * FPS) < abs(best[0] - 80 * FPS)):
+            best = (start, min(n, 4 * FPS))
+        clock += s["durationInFrames"]
+    logo = PUBLIC / settings.CFG.get("intro", {}).get("logo", "brand/emblem.jpg")
+    return {"from": best[0], "frames": best[1], "logo": logo.relative_to(PUBLIC).as_posix()} if best and logo.exists() else None
+
+
 def _intro(scenes: list[dict], script: dict) -> dict | None:
     """Cold-open montage + channel sting before scene 0 (config.json "intro"; a board may set "intro": false)."""
     cfg = settings.CFG.get("intro", {})
@@ -789,6 +806,9 @@ def build(script_path: Path) -> Path:
     intro = _intro(scenes, script)
     if intro:
         props["intro"] = intro
+    hint = _follow_hint(scenes)
+    if hint:
+        props["followHint"] = hint
     if not props["music"]:
         props.pop("music")
     out = RUN / "props.json"

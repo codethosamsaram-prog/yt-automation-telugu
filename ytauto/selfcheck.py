@@ -273,6 +273,11 @@ def main() -> int:
     if [learn.next_hour(S(3, "18:00"), {}), learn.next_hour({**S(6, "18:00"), **S(3, "19:30")}, R)] != [(18, 0), (19, 30)]:
         bad.append("learn.next_hour no longer picks the better publish hour")
     from pipeline import archive as _ar
+    from pipeline import build as _pb   # the early subscribe pill: a plain picture scene near 80 s, never over something to read
+    _sc = [{"type": "story", "transitionIn": "cut", "durationInFrames": 300, "shots": [{}]} for _ in range(14)]
+    _sc[8] = _sc[8] | {"shots": [{"label": "GATE"}]}
+    if (_pb._follow_hint(_sc) or {}).get("from") not in (70 * 30 + 9, 90 * 30 + 9) or _pb._follow_hint(_sc[:5]) or _pb._follow_hint([x | {"type": "document"} for x in _sc]):
+        bad.append("build._follow_hint puts the subscribe pill in a wrong place")
     if [_ar.wrong_place({"title": t, "provider": "artic"}, "Kailasa temple Ellora staircase") for t in ("Park at Versailles: Staircase", "Rock-Hewn Temple, Ellora")] != [True, False]:
         bad.append("a museum picture of another place can stand for an Indian one")
     from ytauto import shorts as _sh
