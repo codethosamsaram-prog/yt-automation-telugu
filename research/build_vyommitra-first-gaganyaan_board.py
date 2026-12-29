@@ -18,7 +18,15 @@ from board_dsl import Board, doc, check, geomap
 ORDER = int(sys.argv[1]) if len(sys.argv) > 1 else 1
 b = Board(avoid="readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, "
                 "light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens")
-S, B, C = b.ai, b.beat, b.claim
+S, C = b.ai, b.claim
+
+
+def B(key, te, ro, ch, shots=None, scene=None, search="", **kw):
+    """b.beat, with a short fallback photo when the first shot's file name is too long for the beat's 80-letter search field."""
+    first = next((s.get("search", "") for s in shots or [] if s.get("search")), "")
+    if len(search) > 80 or (not search and (not first or len(first) > 80)):
+        search = "File:" + STACK
+    b.beat(key, te, ro, ch, shots, scene, search=search, **kw)
 
 
 def P(name, cue=""):
@@ -43,8 +51,8 @@ CESM = "Scaled-down model of the Crew Escape System (CES).jpg"
 MS10 = "Image of the Soyuz MS-10 launch as seen from the International Space Station.jpg"
 PULI = "Pulicat Lake.jpg"
 
-ROBOT = ("a half-humanoid robot: only a head, neck, two arms and an upper body that stops at the waist, no legs, a smooth pale "
-         "grey face panel with calm simple features, short dark synthetic hair, a plain light-blue uniform top")
+ROBOT = ("a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, "
+         "light-blue uniform top")
 CAB = dict(setting="inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square "
                    "buttons, one small round window, cables tied neatly along the walls",
            weather="still air inside a sealed cabin", light="soft white cabin lights and small green and amber panel lamps",
@@ -107,6 +115,8 @@ NASA10 = "https://www.nasa.gov/blogs/spacestation/2018/10/11/statement-on-soyuz-
 PLAN10 = "https://www.planetary.org/articles/soyuz-crew-abort"
 HAMN = "https://www.nasa.gov/image-article/chimpanzee-ham-with-trainers/"
 HAMS = "https://www.space.com/16065-space-chimp-ham.html"
+TRIBG1 = "https://www.tribuneindia.com/news/india/isro-to-launch-gaganyaans-first-uncrewed-mission-g1-with-robot-vyommitra-in-december/"
+TRIB24 = "https://www.tribuneindia.com/news/india/pm-reveals-names-of-gaganyaan-astronauts-595172"
 SPIADT = "https://www.space.com/space-exploration/human-spaceflight/india-tests-parachutes-for-1st-ever-human-spaceflight-mission-in-2027-photos"
 
 # ================================================================ 0 HOOK
@@ -161,6 +171,10 @@ B("desk", "ఆ టేబుల్ దగ్గర, యూనిఫామ్ వ�
   "Aa table dhaggara, uniform vesukuni, medalo ID card tho... oka robot koorchuni undhi.", 1, [
     S(ROBOT + ", seated at a desk with a white cloth, a plain identity badge on a lanyard", "the robot sits at the desk like a guest",
       "a blank badge card, a microphone in front of it", "medium shot, 50 mm lens", label="ID CARD", te="గుర్తింపు కార్డు")])
+B("sivan", "అది చైర్మన్‌కే స్వయంగా తనని పరిచయం చేసుకుంది. హాల్ మొత్తం ఆశ్చర్యపోయింది.",
+  "Adhi chairman ke swayangaa thanani parichayam chesukundhi. Hall motham aashcharyapoyindhi.", 1, [
+    S("a crowd of reporters leaning forward with phones raised toward a stage desk", "the hall is surprised",
+      "raised phones with dark screens, a tangle of microphones", "wide shot from behind, 28 mm lens")])
 B("tells", "తను ఏం చేయగలదో అది తనే చెప్పింది. స్విచ్ ప్యానెల్స్ ఆపరేట్ చేస్తాను అంది.",
   "Thanu em cheyagaladho adhi thane cheppindhi. Switch panels operate chesthaanu andhi.", 1, [
     S("a grey capsule switch panel with rows of small toggle switches and covered buttons", "the panel the robot can work",
@@ -230,6 +244,10 @@ B("ham", "నైంటీన్ సిక్స్టీ వన్ జనవర�
   "Nineteen sixty one January lo, America Ham ane oka chimpanzee ni paiki pampindhi.", 2, [
     S("a small padded couch shaped like a box with straps, inside an open test capsule", "the seat made for the chimpanzee",
       "canvas straps, a small padded headrest, steel frame", "tight close-up, 85 mm lens", label="HAM, 1961")])
+B("couch", "దాన్ని ఒక చిన్న పెట్టె లాంటి సీట్‌లో పడుకోబెట్టి, బెల్టులతో కట్టి పంపారు.",
+  "Dhaanni oka chinna pette laanti seat lo padukobetti, beltulatho katti pampaaru.", 2, [
+    S("a small closed box-shaped couch with a round window lid on a workbench, belts hanging from its side", "the box that flew",
+      "leather belts, steel buckles, a round porthole lid", "medium close-up, 50 mm lens")])
 B("three", "దాని వయసు మూడేళ్ళు. అంటే మన ఇళ్ళల్లో ఎల్కేజీకి వెళ్ళే పిల్లాడి వయసు.",
   "Dhaani vayasu moodellu. Ante mana illallo LKG ki velle pillaadi vayasu.", 2, [
     S("a small Indian school bag and a tiny water bottle on a wooden bench", "the age of a small child",
@@ -298,7 +316,7 @@ B("fall", "అంటే... రాకెట్ కిందకి పడిపో
 B("abort", "వెంటనే ఎమర్జెన్సీ సిస్టమ్ పని చేసింది. క్యాప్సూల్ రాకెట్ నుంచి విడిపోయింది.",
   "Ventane emergency system pani chesindhi. Capsule rocket nunchi vidipoyindhi.", 3, [
     S("a small capsule separating from a rocket high in the sky, the rocket falling away below", "the capsule breaks free",
-      "a gap of sky between capsule and rocket", "telephoto shot, 200 mm lens", light="bright day", setting="high blue sky",
+      "a gap of sky between capsule and rocket", "telephoto shot, 200 mm lens", light="bright day", setting="high blue sky over a dry steppe",
       weather="clear sky", label="ABORT", te="ఆపేయ్")])
 B("7g", "కిందకి దిగేటప్పుడు, వాళ్ళ మీద దాదాపు ఏడు రెట్ల బరువు పడింది.",
   "Kindhaki dhigetappudu, vaalla meedha dhaadhaapu edu retla baruvu padindhi.", 3, [
@@ -328,10 +346,6 @@ B("where", "ప్యాడ్ మీద అయినా, పైకి వెళ
   "Pad meedha ainaa, paiki velthunnappudu ainaa... capsule ni dhooramgaa laagesthaayi.", 3, [
     S("a launch pad seen from far away across flat scrub, the rocket tiny against a hazy sky", "safety distance",
       "casuarina trees in front, haze over the sea", "wide shot, 24 mm lens", **PAD)])
-B("zip", "పైగా ప్యాడ్ దగ్గర టవర్‌కి, ఆస్ట్రోనాట్స్ జారి దిగిపోయే ఒక జిప్ లైన్ కూడా కట్టారు.",
-  "Paigaa pad dhaggara tower ki, astronauts jaari dhigipoye oka zip line kuudaa kattaaru.", 3, [
-    S("a steel cable running down at a steep angle from a tall launch tower toward the ground", "a quick way down from the tower",
-      "the thin cable, a small seat basket on it, the tower's steel lattice", "low angle, 28 mm lens", label="ZIP LINE", te="జారే తాడు", **PAD)])
 B("testq", "కానీ ఒక ప్రశ్న. ఈ సిస్టమ్ పని చేస్తుందని, మనిషిని కూర్చోబెట్టకుండా ఎలా తెలుస్తుంది?",
   "Kaani oka prashna. Ee system pani chesthundhani, manishini koorchobettakundaa elaa thelusthundhi?", 3, [P(CESM + "#15")])
 
@@ -357,10 +371,17 @@ B("tall", "దాని పొడవు దాదాపు ముప్పై �
   "Dhaani podavu dhaadhaapu muppai aidhu meetarlu. Ante pannendu anthasthula building antha.", 4, [
     S("the test rocket on its pad next to a twelve-storey apartment block drawn as a faint outline beside it for scale", "how tall it stands",
       "a thin dotted outline of the building, the rocket in sunlight", "wide shot, 24 mm lens", label="35 METRES", te="పన్నెండు అంతస్తులు")])
+B("44t", "బయలుదేరేటప్పుడు దాని బరువు నలభై నాలుగు టన్నులు. అంటే దాదాపు పది ఏనుగుల బరువు.",
+  "Bayaludheretappudu dhaani baruvu nalabhai naalugu tannulu. Ante dhaadhaapu padhi enugula baruvu.", 4, [P(TRUCK + "#30")])
+B("cm45", "పైన ఉన్న ఆ ఖాళీ క్యాప్సూల్ ఒక్కటే, నాలుగు వేల ఐదు వందల కిలోలు.",
+  "Paina unna aa khaalee capsule okkate, naalugu vela aidhu vandhala kilolu.", 4, [P(STACK + "#10")])
 B("late", "ముందు వాతావరణం వల్ల లాంచ్ కొంచెం లేట్ అయ్యింది. తర్వాత కౌంట్‌డౌన్ మళ్ళీ మొదలైంది.",
   "Mundhu vaathaavaranam valla launch konchem late ayyindhi. Tharvaatha countdown malli modhalaindhi.", 4, [
     F("rain clouds sky", PADN), S("a big digital countdown clock in a control room, its digits blurred", "the countdown runs again",
                                  "blurred red digits, a wall of screens", "medium shot, 35 mm lens", cue="కౌంట్‌డౌన్", **ROOM)])
+B("eight", "నిజానికి ముందు అనుకున్న టైమ్, ఉదయం ఎనిమిది గంటలు.", "Nijaaniki mundhu anukunna time, udhayam enimidhi gantalu.", 4, [
+    S("a wall clock in a control room showing eight o'clock, monitors glowing below it", "the planned time", "the clock hands at eight, no numbers readable",
+      "medium shot, 35 mm lens", **ROOM)])
 B("5s", "సరిగ్గా ఐదు సెకన్లు మిగిలి ఉండగా... కంప్యూటర్ లాంచ్‌ని ఆపేసింది.",
   "Sariggaa aidhu secanlu migili undagaa... computer launch ni aapesindhi.", 4, [
     S("a control room monitor showing a flat stopped curve and one red block", "the computer stops the launch at five seconds",
@@ -421,6 +442,10 @@ B("splash", "నీళ్ళని తాకేటప్పుడు దాన�
                     "small waves lift it gently up and down.",
                     "the camera holds, the sun glints on the water and the light stays steady.",
                     "locked-off camera", "gentle swell only", "small waves lapping"), **SEA)])
+B("float", "అది మునిగిపోకుండా లోపల తేలే బ్లాకులు పెట్టారు. ఎక్కడుందో చెప్పడానికి, ఒక లొకేషన్ ట్రాన్స్‌మిటర్ కూడా ఉంది.",
+  "Adhi munigipokundaa lopala thele blocklu pettaaru. Ekkadundho cheppadaaniki, oka location transmitter kuudaa undhi.", 4, [
+    S("a bright orange sea-marker dye patch spreading on blue water beside a floating white capsule", "the capsule tells where it is",
+      "the orange dye, a small antenna on the capsule", "high angle, 35 mm lens", **SEA)])
 B("navy", "అక్కడే ఎదురుచూస్తున్న నేవీ, దాన్ని పట్టుకుని ఒడ్డుకి తెచ్చింది.",
   "Akkade edhuruchoosthunna Navy, dhaanni pattukuni odduki thechchindhi.", 4, [P(SHIP), P(DECK, cue="ఒడ్డుకి")])
 B("isrodoc", "ఆ రోజు ఇస్రో తన వెబ్‌సైట్‌లో, చాలా సింపుల్‌గా ఒకే లైన్ రాసింది.",
@@ -447,8 +472,12 @@ B("chinook", "ట్వంటీ ట్వంటీ ఫైవ్ ఆగస్ట
           "slow pan right", "steady flight, nothing falls yet", "deep rotor thump"))])
 B("3km", "మూడు కిలోమీటర్ల ఎత్తు నుంచి, దాన్ని కిందకి వదిలేశారు. అంటే చార్మినార్‌ని దాదాపు అరవై సార్లు పేర్చినంత ఎత్తు.",
   "Moodu kilometarla etthu nunchi, dhaanni kindhaki vadhilesaaru. Ante Charminar ni dhaadhaapu aravai saarlu perchinantha etthu.", 5, [
-    S("a white capsule falling free in the sky just after release, a helicopter small above it", "the drop", "clear sky, the empty cable above",
+    S("a white capsule falling free in the sky just after release, a helicopter small above it", "the capsule is let go", "clear sky, the empty cable above",
       "low angle telephoto, 200 mm lens", weather="clear sky")])
+B("25m", "అందులో ఒక్కో మెయిన్ పారాచూట్ వెడల్పు ఇరవై ఐదు మీటర్లు. అంటే ఒక క్రికెట్ పిచ్ కంటే ఎక్కువ.",
+  "Andhulo okko main paarachoot vedalpu iravai aidhu meetarlu. Ante oka cricket pitch kante ekkuva.", 5, [
+    S("one huge orange-and-white parachute canopy fully open seen from right below", "how big one parachute is",
+      "the canopy panels, the lines meeting at the centre", "low angle, 24 mm lens", label="25 METRES", te="ఇరవై ఐదు మీటర్లు")])
 B("open", "పారాచూట్లు వరుసగా తెరుచుకున్నాయి. క్యాప్సూల్ సముద్రంలో క్షేమంగా దిగింది.",
   "Paarachootlu varusagaa therachukunnaayi. Capsule samudhramlo kshemangaa dhigindhi.", 5, [P(CHUTE + "#10")])
 B("anvesha", "తర్వాత దాన్ని ఒక నేవీ షిప్‌లో చెన్నై పోర్ట్‌కి తీసుకెళ్ళారు.",
@@ -488,6 +517,9 @@ B("iss", "వాళ్ళలో శుభాంశు శుక్లా, ట్
   "Vaallalo Shubhanshu Shukla, twenty twenty five lo International Space Station ki velli vachchaaru.", 5, [
     S("the International Space Station seen against the curved Earth, solar panels shining", "the station he reached",
       "the long solar wings, thin blue air line", "wide shot, 35 mm lens", label="18 DAYS", te="పద్దెనిమిది రోజులు", **ORBIT)])
+B("firstiss", "అక్కడికి వెళ్ళిన మొదటి ఇండియన్ ఆయనే.", "Akkadiki vellina modhati Indian aayane.", 5, [
+    S("the station's long solar panels catching the sun above a dark Earth", "the first Indian there", "solar panels gleaming, city lights below",
+      "telephoto shot, 135 mm lens", **ORBIT)])
 B("18", "పద్దెనిమిది రోజులు అక్కడే ఉండి, మన సైంటిస్ట్స్ పంపిన ఏడు ఎక్స్‌పెరిమెంట్స్ చేశారు.",
   "Padhdhenimidhi rojulu akkade undi, mana scientists pampina edu experiments chesaaru.", 5, [
     S("small clear experiment boxes with green algae and seed trays strapped to a white station wall", "seven Indian experiments",
@@ -513,7 +545,7 @@ B("money", "దీని కోసం ప్రభుత్వం, ఇరవై 
     S("a neat stack of closed government files tied with red ribbon on a wooden desk", "a big budget", "red cloth ribbon, a brass paperweight",
       "tight close-up, 85 mm lens", setting="a Delhi government office", light="soft window light", grade="natural colours",
       people="no people visible", weather="still air indoors", label="₹20,193 CRORE", te="ఇరవై వేల కోట్లు")])
-B("eight", "అంటే ఎనిమిది మిషన్లకి కలిపి. ఒక్కో మిషన్‌కి సగటున దాదాపు రెండు వేల ఐదు వందల కోట్లు.",
+B("eightm", "అంటే ఎనిమిది మిషన్లకి కలిపి. ఒక్కో మిషన్‌కి సగటున దాదాపు రెండు వేల ఐదు వందల కోట్లు.",
   "Ante enimidhi missions ki kalipi. Okko mission ki sagatuna dhaadhaapu rendu vela aidhu vandhala kotlu.", 5, [P(LIFT)])
 
 # ================================================================ 6 G1: THE ROBOT'S TURN
@@ -549,14 +581,8 @@ B("h1", "అవి కూడా బాగా జరిగితేనే, మన
   "Avi kuudaa baagaa jarigithene, manushulatho modhati flight H one. Target, twenty twenty eight.", 6, [
     S("four empty padded seats in a capsule with helmets resting on them", "the seats for the crew", "four helmets, straps ready",
       "medium wide shot, 35 mm lens", label="H1: 2028")])
-B("slow", "ఇంత నెమ్మదిగా ఎందుకు? మంత్రి ముందే ఒక మాట అన్నారు.",
-  "Intha nemmadhigaa endhuku? Manthri mundhe oka maata annaaru.", 6, [F("sea waves", SHIP)])
-B("caution", "మనుషుల్ని పంపే ఫ్లైట్‌కి, విపరీతమైన జాగ్రత్త కావాలి. నేవీతో సహా అందరూ కలిసి పని చేయాలి.",
-  "Manushulni pampe flight ki, vipareethamaina jaagraththa kaavaali. Navy tho sahaa andharuu kalisi pani cheyaali.", 6,
-  scene=doc("Dr Jitendra Singh interacts with journalists at Media Round Table", PIBN, "EXTREME CAUTION",
-            ["He emphasised that human spaceflight demands extreme caution and multi-agency coordination, including the Navy and other "
-             "national stakeholders, to ensure safe recovery."],
-            "human spaceflight demands extreme caution", outlet="PIB", date="21 Jan 2026"), search="File:" + DECK)
+B("slow", "ఇంత నెమ్మదిగా ఎందుకు? ఎందుకంటే ఇక్కడ ఒక్క చిన్న తప్పుకి, మనిషి ప్రాణమే ధర.",
+  "Intha nemmadhigaa endhuku? Endhukante ikkada okka chinna thappuki, manishi praaname dhara.", 6, [F("sea waves", SHIP)])
 B("imagine", "ఇప్పుడు ఆ రోజుని ఒక్కసారి ఊహించండి. క్యాప్సూల్ లోపల, వ్యోమమిత్ర ఒంటరిగా కూర్చుని ఉంది.",
   "Ippudu aa rojuni okkasaari oohinchandi. Capsule lopala, Vyommitra ontarigaa koorchuni undhi.", 6, [
     S(ROBOT + ", alone in a dim capsule, strapped into the seat, panel lamps around it", "alone in the capsule before launch",
@@ -574,6 +600,10 @@ B("touch", "ఇస్రో సైంటిస్ట్ చెప్పినట
     S("a large ground station dish antenna pointing up at a clear evening sky", "always in touch", "the big dish, a thin crescent moon",
       "low angle, 24 mm lens", setting="a ground station on the edge of an Indian city", weather="clear evening", light="soft dusk light",
       grade="natural colours, realistic photograph", people="no people visible")])
+B("gcc", "ఆ కమాండ్ సెంటర్‌కి కూడా ఒక పేరు ఉంది. గగన్‌యాన్ కంట్రోల్ సెంటర్.",
+  "Aa command center ki kuudaa oka peru undhi. Gaganyaan control center.", 6, [
+    S("a large new mission control hall with curved rows of empty desks facing a big dark wall screen", "the control centre waits",
+      "empty chairs, screens on standby", "wide shot, 24 mm lens", **ROOM)])
 B("orbit", "పైకి వెళ్ళాక, కిటికీ బయట మన భూమి తిరుగుతూ ఉంటుంది. బంగాళాఖాతం, మన తీరం.",
   "Paiki vellaaka, kitikee bayata mana bhoomi thiruguthuu untundhi. Bangaalaakhaatham, mana theeram.", 6, [
     S("the Indian east coast and the Bay of Bengal seen from orbit through a small round window", "home seen from above",
@@ -582,7 +612,7 @@ B("orbit", "పైకి వెళ్ళాక, కిటికీ బయట మ
           "white clouds drift over the Indian coastline below.",
           "the camera holds on the window, the sunlight stays steady to the end.",
           "locked-off camera", "slow steady drift of the Earth", "soft cabin hum"), **ORBIT)])
-B("fear", "కానీ ఒక్కటి మాత్రం అది చెప్పలేదు. భయం.", "Kaani okkati maathram adhi cheppaledhu. Bhayam.", 6, [
+B("nofear", "కానీ ఒక్కటి మాత్రం అది చెప్పలేదు. భయం.", "Kaani okkati maathram adhi cheppaledhu. Bhayam.", 6, [
     S(ROBOT + ", its calm face lit by a blue window light, eyes still", "a machine feels no fear", "the calm face panel, a reflection of Earth",
       "tight close-up, 85 mm lens")], reveal=True)
 B("ours", "ఆ భయం మనది. మన ఆస్ట్రోనాట్స్‌ది. ఆ భయాన్ని తగ్గించేది, అది పంపే లెక్కలే.",
@@ -601,6 +631,10 @@ B("found", "ఎందుకంటే ఆ తప్పు... మనిషి క�
       "buckled straps, a small checklist clipped beside it", "medium close-up, 50 mm lens")], reveal=True)
 B("answer", "అదే మన ప్రశ్నకి జవాబు. రోబో ముందు వెళ్ళేది, మనిషి తర్వాత క్షేమంగా తిరిగి రావడానికే.",
   "Adhe mana prashnaki javaabu. Robot mundhu velledhi, manishi tharvaatha kshemangaa thirigi raavadaanike.", 6, [P(DECK + "#10")])
+B("bas", "ఈ కల అక్కడితో ఆగదు. ట్వంటీ థర్టీ ఫైవ్ కల్లా, మన సొంత స్పేస్ స్టేషన్ ప్లాన్ కూడా ఉంది.",
+  "Ee kala akkadithoo aagadhu. Twenty thirty five kallaa, mana sontha space station plan kuudaa undhi.", 6, [
+    S("a small space station of five connected white modules orbiting above the Indian Ocean", "the next dream", "five modules, solar panels",
+      "wide shot, 35 mm lens", label="2035")])
 B("open2", "కానీ ఒక ప్రశ్న మిగిలే ఉంది. జీ వన్ రోజు, ఆ రోబో పంపే మొదటి మాట ఏంటి?",
   "Kaani oka prashna migile undhi. G one roju, aa robot pampe modhati maata enti?", 6, [
     S("a ground station dish at night under a sky full of stars", "waiting for the first word", "the dish, faint Milky Way",
@@ -619,6 +653,14 @@ B("sub", "మన ఇస్రో కథల్ని మనమే తెలుస
 
 # ================================================================ CLAIMS
 claims = [
+    C("ISRO plans the Bharatiya Antariksh Station by 2035, ", "bas", "fact", [PIBA, SPO],
+      "Bharatiya Antariksh Station (BAS) is planned to be operationalised by 2035"),
+    C("A Gaganyaan Control Centre has been set up.", "gcc", "fact", [PIBA, TRIBG1], "Gaganyaan Control Centre"),
+    C("The IADT main parachutes are 25 m across (three of them).", "25m", "fact", [IADT, SPIADT], "Main parachutes (Ø 25 m - 3nos.)"),
+    C("TV-D1 weighed 44 t at liftoff; its crew module 4,520 kg, with flotation blocks, sea markers and a location transmitter; the launch had been set for 08:00.",
+      "44t cm45 float eight", "fact", [TVD1, SPO], "Liftoff mass: 44 T"),
+    C("On 22 January 2020 Vyommitra introduced herself to ISRO's chairman at the symposium.", "sivan", "fact", [HINDU, IT20, PIBA],
+      "Vyommitra created a sensation as she introduced herself to ISRO Chairman K. Sivan"),
     C("Vyommitra is ISRO's half-humanoid robot: its body stops at the torso and it has no legs; it was shown in Bengaluru in January 2020 and said 'I am Vyommitra'.",
       "seat nolegs proof why half legsdoc job", "fact", [PIBA, HINDU, IT20], "“I am Vyommitra,” the half-humanoid tells her visitors."),
     C("An ISRO scientist said it is called a half humanoid because it has no legs and can only bend sideways and forward.", "legsdoc job", "fact",
@@ -639,7 +681,7 @@ claims = [
       "ecl small", "fact", [PIBJ, ISROG, IT26],
       "Flight demonstration of reduced version of ECLSS is planned in uncrewed Gaganyaan missions."),
     C("Animals were the first living creatures sent into space; on 31 January 1961 the US flew a three-year-old chimpanzee, Ham, on Mercury-Redstone 2, "
-      "before the first American astronaut.", "before animals ham three shep", "fact", [HAMN, HAMS, BBC],
+      "before the first American astronaut.", "before animals ham couch three shep", "fact", [HAMN, HAMS, BBC],
       "A three-year-old chimpanzee, named Ham, in the biopack couch for the MR-2 suborbital test flight."),
     C("India will not fly animals; it flies humanoid robots to understand what weightlessness and radiation do to the human body.",
       "india bbc radi norisk", "fact", [BBC, PIBA, IEX],
@@ -655,8 +697,6 @@ claims = [
     C("Gaganyaan's rocket has a Crew Escape System powered by quick-acting, high-burn-rate solid motors that take the crew module to a safe distance "
       "on the pad or during ascent.", "lesson ces motors where", "fact", [ISROG, PIBJ, SCROLL],
       "Crew Escape System (CES) powered by a set of quick acting, high burn rate solid motors"),
-    C("A crew access arm, bubble lift and zip line system were added to the umbilical tower of the Second Launch Pad for crewed missions.", "zip",
-      "fact", [PIBJ, PIBA], "Crew Access Arm, bubble lift and zip line system are augmented at Umbilical Tower of Second Launch Pad"),
     C("Sriharikota (SDSC SHAR) in Andhra Pradesh is India's spaceport; Gaganyaan missions launch from its Second Launch Pad.", "ap map", "fact",
       [SDSC, PIBJ, SCROLL], "Satish Dhawan Space Centre (SDSC) SHAR, Sriharikota, the Spaceport of India"),
     C("TV-D1 flew on 21 October 2023 from Sriharikota: a single-stage test vehicle (about 35 m long) with the crew module and escape system on top.",
@@ -674,23 +714,21 @@ claims = [
     C("Two integrated air drop tests (IADT-01 and IADT-02) have been completed.", "two", "fact", [PIBJ, PIBA, DH],
       "have been completed successfully"),
     C("On 27 February 2024 at VSSC, Thiruvananthapuram, the four astronaut-designates were named and the Prime Minister gave them astronaut wings: "
-      "Prasanth Balakrishnan Nair, Ajit Krishnan, Angad Prathap and Shubhanshu Shukla.", "whom feb24 names wings", "fact", [PMV, PMI],
+      "Prasanth Balakrishnan Nair, Ajit Krishnan, Angad Prathap and Shubhanshu Shukla.", "whom feb24 names wings", "fact", [PMV, PMI, TRIB24],
       "Group Captains from Airforce Prasanth Balakrishnan Nair, Ajith Krishnan, Angad Prathap, and Wing commander Shubhanshu Shukla received the patches."),
     C("The Astronaut Training Facility in Bengaluru includes yoga in its training; the Gaganyatris completed generic training at Glavkosmos, Russia.",
       "blr russia", "fact", [ISROG, PIBJ, DH], "Aero medical training, Periodical flying practice and Yoga are also included as part of the training."),
     C("Shubhanshu Shukla flew to the ISS on Axiom-4 (launched 25 June 2025 on SpaceX Dragon), stayed 18 days and did seven Indian experiments.",
-      "iss 18 dragon", "fact", [AX4, DTE], "he returned after a historic 18-day scientific mission aboard the International Space Station (ISS)"),
+      "iss firstiss 18 dragon", "fact", [AX4, DTE], "he returned after a historic 18-day scientific mission aboard the International Space Station (ISS)"),
     C("Gaganyaan plans a crew of 3 to a 400 km orbit for 3 days, landing in Indian sea waters.", "dream plan 400", "fact", [ISROG, SCROLL, PIBA],
       "launching crew of 3 members to an orbit of 400 km for a 3 days mission"),
-    C("In September 2024 the Union Cabinet approved ₹20,193 crore for eight missions of the Human Spaceflight Programme.", "money eight", "fact",
-      [PIBA, DDN], "the Union Cabinet approved a budgetary allocation of ₹20,193 crore in September 2024 for the execution of eight missions"),
+    C("In September 2024 the Union Cabinet approved ₹20,193 crore for eight missions of the Human Spaceflight Programme.", "money eightm", "fact",
+      [PIBA, DH], "the Union Cabinet approved a budgetary allocation of ₹20,193 crore in September 2024 for the execution of eight missions"),
     C("LVM3 was reconfigured for human rating (HLVM3); all its stages and the Crew Escape System motors are ready for G1.", "hlvm ready", "fact",
       [ISROG, PIBJ, HANS], "All stages of HLVM3 viz. HS200, L110 and C32 and CES motors ready."),
     C("On 23 December 2026 the minister's written Lok Sabha reply targeted G1 in Q1 2027, then two uncrewed missions G2 and G3, and the first crewed "
       "mission H1 by 2028; in August 2026 the target had been Q4 2026.", "when q1 g2g3 h1", "fact", [DH, DDI, HANS, PIBA],
       "The first uncrewed experimental mission G1 is targeted in Q1 of 2027."),
-    C("The minister said human spaceflight demands extreme caution and multi-agency coordination, including the Navy, to ensure safe recovery.",
-      "slow caution", "fact", [PIBN, PIBA], "human spaceflight demands extreme caution and multi-agency coordination"),
     C("Vyommitra simulates astronaut functions and monitors the environment, staying in touch with the ISRO command centre.", "report touch shake",
       "fact", [IT26, IT20, HINDU, PIBA], "It will carry out certain experiments and will always remain in touch with the Isro command centre"),
     C("The crew module is double-walled with a thermal protection system and is designed for re-entry.", "wall same", "fact", [ISROG, PIBJ, SCROLL],
