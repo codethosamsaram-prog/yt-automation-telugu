@@ -436,6 +436,10 @@
    "24h": {
     "views": 1035,
     "age_h": 24
+   },
+   "48h": {
+    "views": 1126,
+    "age_h": 48
    }
   }
  },
@@ -476,7 +480,12 @@
   "title": "మనవడితోనే ఓడిన భీముడు?! | Bhima vs Barbarika Telugu #Shorts",
   "short": true,
   "published": "2026-12-28T15:30:12Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 6,
+    "age_h": 24
+   }
+  }
  },
  "85HoPgvlc5Y": {
   "title": "ఒక్క బాణం... అందరి మర్మస్థానాలు! | Barbarika's ash arrow Telugu #Shorts",
@@ -494,6 +503,12 @@
   "title": "నీళ్ళలో మునిగే సంగమేశ్వరం గుడి?! | Sangameswaram Temple Mystery Telugu",
   "short": false,
   "published": "2026-12-29T12:30:19Z",
+  "marks": {}
+ },
+ "Itcyqvnwduw": {
+  "title": "గుడి కింద రోమన్ బంగారం! | Roman Gold Under a Telugu Temple, Sangameswaram temple #Shorts",
+  "short": true,
+  "published": "2026-12-29T14:00:33Z",
   "marks": {}
  }
 }
