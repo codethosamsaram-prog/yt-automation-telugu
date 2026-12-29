@@ -4,6 +4,16 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-29 17:15 (the best video had no subscribe button at its end; what a new visitor sees first)
+- Found: Voyager 1 (652 views) and Barbarika had NO end screen, so nobody who watched to the end was offered the channel or a next video. The channel page still welcomed new visitors with
+  Konark (60-64% watching at 0:30) instead of Voyager (74%). Ready remakes of old videos (Lepakshi, Ramappa) stood before every new ISRO story in the release line.
+- Changed: end screen (best video for the viewer + subscribe) on Voyager, Barbarika and, ahead of time, Sangameswaram; all 7 public full videos have one now. Welcome video for new visitors = Voyager,
+  the playlist Space Mysteries stands first. `supply.order`: a remake waits behind the new true stories. The first two extra Shorts lead to their full videos (Related video).
+- Will see: Studio traffic "end screens", and new subscribers of Voyager per 1,000 views from 30 December against 3 before. Small numbers, a hint only.
+- Known cost: Lepakshi and Ramappa come out later. To take back: the `remake` part of `supply.order`; the welcome video in Studio, Customization.
+- For the manager: Gaganyaan's first flight without crew is reported for January-March 2027 (press, a statement in parliament in December; no official day), not April. `vyommitra-first-gaganyaan` is the
+  first of CLAUDE.md ISRO FIRST: put it in `front` as soon as it is in the queue, also beside the Bhishma story as `timely`. Never let a script state a launch day.
+
 ## 2026-12-29 17:00 (Voyager 1, our best full video: YouTube itself pushed it, nobody outside did)
 - Found in Studio, 46 h after it went public: 661 views, 65% from the home page and 30% from suggested videos; all outside sites 0.3%, so the Facebook group link did not do it. 74.3% still watching at
   0:30 (Konark 60%), 39% of the video watched (the others 20-24%), 69% of the watch time on TVs, recorded viewers men of 35-54. +2 subscribers.
