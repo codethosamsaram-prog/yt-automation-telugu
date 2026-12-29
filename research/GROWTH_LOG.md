@@ -10,6 +10,16 @@ Never repeat an idea that is here. A line that starts with `For the owner:` = ne
 - Will see: views at 48 h, watching at 0:30 and new subscribers per 1,000 views of the videos with `focus` in their board, against the older ones.
 - For the manager: the Telugu-link test goes on with Gandikota; a wish for a local story waits until the FOCUS list is written.
 
+## 2026-12-29 12:20 (the logo break, following hits, an early subscribe button; the owner asked for 2,000 subscribers in a month and lifted rules that slow growth)
+- Found: all four full videos with data lose 30-50 points between 0:07 and 0:28 and little after it. Kailasa's biggest loss (83 to 64 %) is between 0:14 and 0:21, around the 2.5 s
+  logo. The spoken request to subscribe comes at 5:30-7:00, when only 16-28 % still watch. Shorts: epic legends got 6, 14 and 25 views (two of them only hours old), real discoveries 1,000-3,000.
+- Changed, for every video rendered from now on: no logo break (`config.json` intro.enabled false; true brings it back); a small silent subscribe pill for 4 s at about 1:20 on a plain
+  picture (`build._follow_hint`). New scripts: about every 4th follows the pull of a hit (CLAUDE.md FOLLOW THE HITS, list in LESSONS.md).
+- Will see: share still watching at 0:30 on Gandikota and the 1971 call (target 65 %), and subscribers per 1,000 views on full videos.
+- For the manager: these are several visible changes at once, on purpose, against the one-change-at-a-time rule. So a better 0:30 on Gandikota can NOT be credited to one of them (new opening, no logo). Keep the
+  pictures, titles and thumbnails of the next two videos as they are.
+- Rejected: buying or trading subscribers; multi-part videos (each must stay complete); moving the epic stories (already last in line, and four Shorts prove little).
+
 ## 2026-12-29 11:45 (openings of Gandikota and the 1971 phone call; the owner asked for it)
 - Found: only 36-61 % still watch at 0:30 on the four full videos with data. Gandikota repeated its hook at 0:22 and had filler at 0:39; the call opened on a
   date and gave a job title and an address at 0:39. It also said Parliament took it up "the next day": the record says 26 May, two days later.
