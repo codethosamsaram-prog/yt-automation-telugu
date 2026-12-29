@@ -1,11 +1,11 @@
 {
- "at": "2026-12-29T19:06+05:30",
+ "at": "2026-12-29T19:12+05:30",
  "subscribers": 34,
  "winners": [
   {
    "id": "Q3iuPE-b1OU",
    "title": "ఇస్రో 700 సార్లు ట్రై చేసింది! | ISRO's Titanium Ball, Matsya 6000 Telugu #Shorts",
-   "views": 3276,
+   "views": 3270,
    "age_h": 70
   },
   {
@@ -39,16 +39,16 @@
    "age_h": 75
   },
   {
+   "id": "AFDY2fEAMEI",
+   "title": "రాతి చక్రమే గడియారం! | Konark's stone sundial Telugu #Shorts",
+   "views": 1283,
+   "age_h": 175
+  },
+  {
    "id": "mxeiwPF98oo",
    "title": "చంద్రుడి మీద నిప్పుల సముద్రం! | Moon's Magma Ocean, Chandrayaan 3 Telugu #Shorts",
    "views": 1262,
    "age_h": 144
-  },
-  {
-   "id": "3-z3p8pLeMA",
-   "title": "12 ఏళ్ల పిల్లాడు పూర్తి చేసిన గుడి! | The Dharmapada legend, Konark Telugu #Shorts",
-   "views": 1228,
-   "age_h": 175
   }
  ],
  "linked": [
@@ -102,10 +102,10 @@
   "0-998s2LpII",
   "mxeiwPF98oo",
   "gYJh3MkCdL8",
-  "7T0IYvpOoF4",
   "pasKRZGD__M",
   "7T0IYvpOoF4",
   "mHRp9g4vtYE",
+  "AFDY2fEAMEI",
   "3-z3p8pLeMA",
   "c7xQTn-jqlA"
  ],
@@ -113,7 +113,7 @@
   {
    "id": "Q3iuPE-b1OU",
    "title": "ఇస్రో 700 సార్లు ట్రై చేసింది! | ISRO's Titanium Ball, Matsya 6000 Telugu #Shorts",
-   "views": 3276,
+   "views": 3270,
    "age_h": 70
   },
   {
@@ -145,6 +145,12 @@
    "title": "2 లక్షల టన్నుల రాయి ఎక్కడికి? | 200,000 tons of rock gone, Kailasa temple Telugu #Shorts",
    "views": 1354,
    "age_h": 75
+  },
+  {
+   "id": "AFDY2fEAMEI",
+   "title": "రాతి చక్రమే గడియారం! | Konark's stone sundial Telugu #Shorts",
+   "views": 1283,
+   "age_h": 175
   },
   {
    "id": "mxeiwPF98oo",
@@ -191,7 +197,7 @@
   {
    "id": "HwL4XA89QfY",
    "title": "టైటాన్ ఎందుకు పగిలింది? | Why Titan Imploded, Matsya 6000 Telugu #Shorts",
-   "views": 689,
+   "views": 690,
    "age_h": 72
   },
   {
@@ -237,12 +243,6 @@
    "age_h": 145
   },
   {
-   "id": "7T0IYvpOoF4",
-   "title": "ఒకే విపత్తు కాదు... రెండు! | Two events, 1000 years apart, Roopkund Telugu #Shorts",
-   "views": 45,
-   "age_h": 145
-  },
-  {
    "id": "JlThTpcOQDg",
    "title": "కైలాసాన్నే ఎత్తిన రావణుడు! | Ravana lifts Kailasa Telugu #Shorts",
    "views": 25,
@@ -277,7 +277,7 @@
   {
    "id": "8wQ7yBiYr8c",
    "title": "ఏలియన్స్ కోసం తెలుగులో మెసేజ్ పంపిన నాసా! | Voyager 1 Golden Record Telugu",
-   "views": 652,
+   "views": 650,
    "age_h": 49
   },
   {
@@ -295,20 +295,20 @@
   {
    "id": "8-miXoeIRJM",
    "title": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery Telugu",
-   "views": 223,
+   "views": 216,
    "age_h": 97
-  },
-  {
-   "id": "Y8UdvV3SxxM",
-   "title": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samudrayaan Telugu",
-   "views": 180,
-   "age_h": 73
   },
   {
    "id": "shWwP1Kq72E",
    "title": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | Roopkund Skeleton Lake Telugu",
    "views": 179,
    "age_h": 187
+  },
+  {
+   "id": "Y8UdvV3SxxM",
+   "title": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samudrayaan Telugu",
+   "views": 178,
+   "age_h": 73
   },
   {
    "id": "1oVyFUIoeDE",
@@ -374,8 +374,8 @@
    "mistaris in telugu"
   ],
   "telugu facts": [
-   "telugu facts menu",
    "telugu facts shorts",
+   "telugu facts menu",
    "telugu facts tech",
    "telugu facts temple",
    "telugu facts videos",
@@ -383,10 +383,7 @@
    "telugu facts stories"
   ],
   "చరిత్ర రహస్యాలు": [
-   "తెలుగు చరిత్ర",
-   "చరిత్ర",
-   "దేవుడు చరిత్ర",
-   "రహస్యాలు"
+   "రాణి రుద్రమదేవి చరిత్ర"
   ],
   "karna story telugu": [
    "karna pishachini story telugu",
