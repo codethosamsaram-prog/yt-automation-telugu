@@ -4,8 +4,10 @@
     python -m ytauto.extra post                                       # promote.yml, hourly: uploads the next one that was looked at
 
 Why: ISRO and space Shorts brought 12 subscribers from 8,400 views, the most watched temple ones 5 from 6,600 (29 Dec 2026).
-The list is data/extra_shorts.json. "ok": true = its pictures were looked at; nothing goes up without it. At most PER_DAY a day, at
-hours the daily video's own Shorts never use, never the same title twice.
+The list is data/extra_shorts.json. "ok": true = its pictures were looked at by a person; without it the cutting job's own look must have found
+nothing wrong. At most PER_DAY a day, at hours the daily video's own Shorts never use, never the same title twice.
+Owner 2026-12-29: "do more than 8 and post on both facebook and youtube": 6 extra + the daily 4 = 10 a day, all on the Page too (facebook.py).
+New videos bring their own: `more_shorts` in the board (same form as `shorts`) joins the list by itself once the full video is public.
 """
 
 from __future__ import annotations
@@ -20,8 +22,8 @@ from pathlib import Path
 from . import settings, shorts
 
 LIST = settings.ROOT / "data" / "extra_shorts.json"
-SLOTS = [(8, 30), (10, 30)]          # IST; the daily ones are 13:00, 16:00, 19:30, 21:00 (autopublish.SHORTS_AT)
-PER_DAY = 2
+SLOTS = [(7, 0), (8, 30), (10, 30), (11, 45), (14, 30), (17, 0)]          # IST; the daily ones are 13:00, 16:00, 19:30, 21:00 (autopublish.SHORTS_AT)
+PER_DAY = 6
 hook = lambda t: t.split("|")[0].replace("#Shorts", "").strip()  # noqa: E731
 
 
@@ -69,7 +71,7 @@ def cut(folder: str, number: str) -> int:
     work.mkdir(parents=True, exist_ok=True)
     made = []
     for k, item in enumerate(load(), 1):
-        if item["number"] != number:
+        if item["number"] != number or item.get("cut_run") or item.get("video_id"):
             continue
         got = shorts.ranges({**board, "shorts": [spec(item, board["beats"])] * shorts.WANT}, props)   # full list: no automatic ones added
         if not got:
@@ -80,14 +82,100 @@ def cut(folder: str, number: str) -> int:
         made.append({"hook": hook(item["title"]), "file": f.name, "seconds": round(r["end"] - r["start"], 1),
                      "title": shorts.upload_title(r, board), "description": shorts.description(r, board, f"https://youtu.be/{item['full']}"),
                      "tags": board.get("tags") or []})
+        if not item.get("ok"):
+            made[-1]["wrong"] = _wrong(f, made[-1], str(board.get("topic") or ""), work)
         print(made[-1]["file"], made[-1]["seconds"], made[-1]["title"])
     (out / "list.json").write_text(json.dumps(made, ensure_ascii=False, indent=1), encoding="utf-8")
     return 0 if made else 1
 
 
+def _wrong(f: Path, m: dict, topic: str, work: Path) -> list[dict]:
+    """The publisher's own look, a picture every 5 seconds. No answer = nothing found: every picture of the full video was checked before."""
+    from . import autopublish
+    try:
+        return autopublish.look(f, [(s + 0.5, m["title"]) for s in range(0, int(m["seconds"]) - 1, 5)], topic, work) or []
+    except Exception as exc:  # noqa: BLE001
+        print(f"[extra] no look: {type(exc).__name__}")
+        return []
+
+
+def new_items(items: list[dict], videos: dict[str, dict], boards: dict[str, dict]) -> list[dict]:
+    """`more_shorts` of public full videos that are not in the list yet."""
+    have, out = {hook(i["title"]) for i in items}, []
+    for vid, r in videos.items():
+        b = boards.get(r.get("board") or "") or {}
+        if r["status"] != "published" or not r.get("run"):
+            continue
+        for s in b.get("more_shorts") or []:
+            if hook(s["title"]) in have or not 0 <= s["from"] <= s["to"] < len(b["beats"]) or s["to"] - s["from"] > 12:
+                continue
+            have.add(hook(s["title"]))
+            out.append({"title": s["title"], "number": str(r["number"]), "run": str(r["run"]), "full": vid, "comment": s.get("comment", ""),
+                        "first": b["beats"][s["from"]]["narration"].strip(), "last": b["beats"][s["to"]]["narration"].strip()})
+    return out
+
+
+def mix(items: list[dict]) -> list[dict]:
+    """The waiting ones take turns between the full videos, the newest video first: never six of one story on one day."""
+    done, wait = [i for i in items if i.get("video_id")], [i for i in items if not i.get("video_id")]
+    turn, keyed = {}, []
+    for i in wait:
+        turn[i["full"]] = turn.get(i["full"], -1) + 1
+        keyed.append((turn[i["full"]], -int(i["number"]), i))
+    return done + [i for _, _, i in sorted(keyed, key=lambda k: k[:2])]
+
+
+def _gh(*args: str) -> str:
+    return subprocess.run(["gh", *args], check=True, capture_output=True, text=True, encoding="utf-8", timeout=240).stdout
+
+
+def _files(run: str, number: str) -> list[dict]:
+    with tempfile.TemporaryDirectory() as d:
+        _gh("run", "download", str(run), "-n", f"extra-{number}", "-D", d)
+        return json.loads((Path(d) / "list.json").read_text(encoding="utf-8"))
+
+
+def refill(items: list[dict], now: datetime) -> list[dict]:
+    """New moments join the list, uncut ones are sent to extrashorts.yml, finished cuts are found again."""
+    from . import autopublish
+    st = autopublish.load()
+    boards = {r["board"]: json.loads((settings.ROOT / r["board"]).read_text(encoding="utf-8")) for r in st.values()
+              if r.get("board") and (settings.ROOT / r["board"]).exists()}
+    if new := new_items(items, st, boards):
+        items = mix(items + new)
+        print(f"[extra] {len(new)} new moments from {len({i['full'] for i in new})} videos")
+    for number in {i["number"] for i in items if not i.get("cut_run") and not i.get("video_id") and i.get("ok") is not False}:
+        mine = [i for i in items if i["number"] == number and not i.get("cut_run") and not i.get("video_id") and i.get("ok") is not False]
+        arts = [a for a in json.loads(_gh("api", f"repos/{{owner}}/{{repo}}/actions/artifacts?name=extra-{number}&per_page=5"))["artifacts"] if not a["expired"]]
+        if arts:
+            run = max(arts, key=lambda a: a["created_at"])["workflow_run"]["id"]
+            made = {m["hook"]: m for m in _files(run, number)}
+            for i in mine:
+                if m := made.get(hook(i["title"])):
+                    i["cut_run"] = str(run)
+                    if not i.get("ok"):
+                        i["ok"] = not m.get("wrong")
+                        if m.get("wrong"):
+                            i["why"] = str(m["wrong"][0].get("why"))[:200]
+                            print(f"[extra] stays back: {i['title']}: {i['why']}")
+        left = [i for i in mine if not i.get("cut_run")]
+        asked = max((i.get("asked", "") for i in left), default="")
+        if left and (not asked or now - datetime.fromisoformat(asked) > timedelta(hours=6)) and max(i.get("tries", 0) for i in left) < 3:
+            _gh("workflow", "run", "extrashorts.yml", "-f", f"number={number}", "-f", f"run={left[0]['run']}")
+            for i in left:
+                i.update(asked=now.isoformat(timespec="minutes"), tries=i.get("tries", 0) + 1)
+            print(f"[extra] cutting {len(left)} moments of video {number}")
+    return items
+
+
 def post() -> int:
     from . import autopublish, promote, uploader
     items, now = load(), datetime.now(settings.TZ)
+    try:
+        items = refill(items, now)
+    except (subprocess.SubprocessError, OSError, ValueError, KeyError) as exc:   # GitHub did not answer: post what is ready, look again in an hour
+        print(f"[extra] refill later: {type(exc).__name__}")
+    save(items)
     item = next((i for i in items if i.get("ok") and i.get("cut_run") and not i.get("video_id")), None)
     today = sum(1 for i in items if str(i.get("uploaded", "")).startswith(str(now.date())))
     at = free_slot(items, now)
@@ -106,6 +194,7 @@ def post() -> int:
             class Log:
                 event = staticmethod(lambda step, msg, **k: print(f"[{step}] {msg}"))
             vid = uploader.upload(Path(d) / m["file"], None, title=item.get("upload_title") or m["title"], description=m["description"], tags=m["tags"], synthetic=True, log=Log)["video_id"]
+            item["file"] = m["file"]
     item.update(video_id=vid, uploaded=now.isoformat(timespec="minutes"), publish_at=at.isoformat())
     save(items)
     autopublish._schedule(yt, vid, at)

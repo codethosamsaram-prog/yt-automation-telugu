@@ -26,6 +26,7 @@ jobs:
       - run: pip install -q -r requirements.txt
       - run: gh run download "$RUN" -n "video-$N" -D old
       - run: python -m ytauto.extra cut old "$N"
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }   # its own look at the pictures
       - name: Pictures to look at
         run: |
           for f in output/extra/extra_*.mp4; do

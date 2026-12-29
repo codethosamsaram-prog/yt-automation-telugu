@@ -130,7 +130,7 @@ def short_question(title: str, boards: list[dict]) -> str:
     Never one picked out of the narration: tried 2026-12-24, it read like a robot."""
     hook = title.split("|")[0].replace("#Shorts", "").strip()
     for b in boards:
-        for s in b.get("shorts") or []:
+        for s in (b.get("shorts") or []) + (b.get("more_shorts") or []):
             if s.get("title", "").split("|")[0].strip() == hook and s.get("comment"):
                 return s["comment"].strip()[:300]
     f = settings.ROOT / "data" / "short_questions.json"

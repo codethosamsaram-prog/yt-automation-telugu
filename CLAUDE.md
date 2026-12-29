@@ -268,9 +268,10 @@ pool `id` (`data/picks/pool.json`; the text there is a lead, never proof):
   "watch the full video", 24-29 Dec, brought 1 recorded tap from 18,457 views; the end card still names the full video). The channel's
   one comment under it names and links the full video once that is public (`promote.ask_under_shorts`). YouTube makes links
   under Shorts untappable; only "Related video" (set by hand in Studio) can be tapped.
-- **Extra Shorts** (2026-12-29, `ytauto/extra.py`, `data/extra_shorts.json`): strong moments of public full videos that were never cut, at most 2 a
-  day at 08:30 and 10:30, beside the daily 4. `extrashorts.yml` cuts them, someone looks at the pictures and sets `"ok": true` + `"cut_run"`, then
-  promote.yml uploads and schedules them. Prefer ISRO, space and India-achievement moments (12 subscribers from 8,400 views on 29 Dec).
+- **Extra Shorts** (2026-12-29, `ytauto/extra.py`, `data/extra_shorts.json`): strong moments of public full videos that were never cut. **Owner, same
+  evening: "do more than 8 and post on both facebook and youtube"**: 6 extra a day beside the daily 4 = 10, and all of them as Facebook Reels. **Every new board has `"more_shorts"`**: 4-6
+  further moments (6-8 for ISRO and space), same form as `shorts` with `title` + `comment`, 5-12 beats, no beat of a `shorts` entry or of the subscribe lines, one small story each with an opening a
+  stranger understands. Only strong ones: fewer is better than a filler. When the full video is public they are cut (`extrashorts.yml`), looked at and scheduled by themselves. Prefer ISRO, space and India-achievement moments (12 subscribers from 8,400 views on 29 Dec).
 - Every Short ends on an open question that the full video answers. Give each one a `"comment"` too: one question about THAT
   Short, which the channel posts under it once (`promote.py ask_under_shorts`; no `"comment"` = nothing is posted).
 - **Every Short's FIRST line must make sense to a stranger** (47% swiped ours away, YouTube Studio 2026-12-23): start `from`

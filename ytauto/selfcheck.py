@@ -452,29 +452,35 @@ def main() -> int:
     if once != promote.scrub(promote.with_related(once, rel, "https://a.in/x")) or once.count(promote.MARK) != 1:
         bad.append("promote.with_related adds its block again every day")
     from datetime import datetime, timedelta
-    from ytauto import facebook   # Reels: public only, never twice, 3 h apart, 4 a day, daytime
+    from ytauto import facebook   # Reels: public only, never twice, one an hour, 10 a day, daytime
     n0 = datetime(2026, 12, 25, 12, 0, tzinfo=settings.TZ)
     fs, done = [{"video_id": "x"}, {"video_id": "y"}], lambda h: {"posted": {"x": {"at": (n0 - timedelta(hours=h)).isoformat()}}}  # noqa: E731
     got = [facebook.pick(fs, {"x", "y"}, {}, n0), facebook.pick(fs, {"y"}, {}, n0), facebook.pick(fs, {"x", "y"}, done(4), n0),
-           facebook.pick(fs, {"x", "y"}, done(1), n0), facebook.pick(fs, set(), {}, n0), facebook.pick(fs, {"x"}, {}, n0.replace(hour=2))]
+           facebook.pick(fs, {"x", "y"}, done(0.5), n0), facebook.pick(fs, set(), {}, n0), facebook.pick(fs, {"x"}, {}, n0.replace(hour=2))]
     if [g and g["video_id"] for g in got] != ["x", "y", "y", None, None, None]:
         bad.append("facebook.pick breaks its rules")
-    P = lambda *a: {"posted": {k: {"at": (n0 - timedelta(hours=h)).isoformat()} for k, h in a}}  # noqa: E731  older hits: one a day, beside the 4 new ones
+    P = lambda *a: {"posted": {k: {"at": (n0 - timedelta(hours=h)).isoformat()} for k, h in a}}  # noqa: E731  older hits: one a day, beside the 10 new ones
     n0, hits, pub = n0.replace(hour=21), [{"video_id": "h1"}, {"video_id": "h2"}], {"x", "y", "h1", "h2"}
-    four = [(k, h) for k, h in zip("abcd", (13, 10, 7, 4))]
+    four = [(k, h) for k, h in zip("abcdefghij", (13, 12, 11, 10, 9, 8, 7, 6, 5, 4))]
     got = [facebook.pick(fs, pub, P(), n0, hits), facebook.pick(fs, pub, P(("h1", 4)), n0, hits), facebook.pick(fs, pub, P(("h1", 24)), n0, hits),
            facebook.pick(fs, pub, P(*four), n0, hits), facebook.pick(fs, pub, P(*four[1:], ("h1", 13)), n0, hits),
-           facebook.pick(fs, pub, P(*four, ("h1", 12)), n0, hits), facebook.pick(fs, pub, P(("h1", 1)), n0, hits), facebook.pick(fs, {"x"}, P(), n0, hits)]
+           facebook.pick(fs, pub, P(*four, ("h1", 12)), n0, hits), facebook.pick(fs, pub, P(("h1", 0.5)), n0, hits), facebook.pick(fs, {"x"}, P(), n0, hits)]
     if [g and g["video_id"] for g in got] != ["h1", "x", "h2", "h1", "x", None, None, "x"]:
         bad.append("facebook.pick: the daily older hit breaks the rules")
-    from ytauto import extra   # extra Shorts: found by their words, two hours a day that the daily Shorts never use
+    from ytauto import extra   # extra Shorts: found by their words, six hours a day that the daily Shorts never use
     _bs, _x = [{"narration": c} for c in "abcdefgh"], {"first": "c", "last": "e", "title": "t"}
     _n1 = datetime(2026, 12, 29, 17, 0, tzinfo=settings.TZ)
     _s1 = extra.free_slot([], _n1)
     _s2 = extra.free_slot([{"publish_at": _s1.isoformat()}], _n1)
-    if extra.spec(_x, _bs) != {"from": 2, "to": 4, "title": "t"} or [f"{s:%d %H:%M}" for s in (_s1, _s2)] != ["30 08:30", "30 10:30"] \
+    if extra.spec(_x, _bs) != {"from": 2, "to": 4, "title": "t"} or [f"{s:%d %H:%M}" for s in (_s1, _s2)] != ["30 07:00", "30 08:30"] \
             or {(h, m) for h, m in extra.SLOTS} & {(h, m) for _, h, m in ap.SHORTS_AT} | {h for h in extra.SLOTS if h == ap.FULL_AT}:
         bad.append("extra: wrong lines or a wrong hour for an extra Short")
+    _b = {"beats": _bs, "more_shorts": [{"from": 1, "to": 3, "title": "n | N"}, {"from": 0, "to": 2, "title": "t | T"}, {"from": 6, "to": 9, "title": "z | Z"}]}
+    _v = {"v1": {"status": "published", "board": "b", "run": 1, "number": 7}, "v2": {"status": "scheduled", "board": "b", "run": 1, "number": 8}}
+    if [(i["title"], i["first"], i["last"], i["full"]) for i in extra.new_items([_x], _v, {"b": _b})] != [("n | N", "b", "d", "v1")]:
+        bad.append("extra.new_items: takes a wrong moment, one twice, or one of a video that is not public")
+    if [i["n"] for i in extra.mix([{"full": f, "number": m, "n": n} for f, m, n in (("a", "1", 1), ("a", "1", 2), ("b", "2", 3), ("b", "2", 4))])] != [3, 1, 4, 2]:
+        bad.append("extra.mix: two of one video in a row")
     if any(not {"title", "number", "run", "full", "first", "last"} <= set(i) or len(extra.hook(i["title"])) > 60 for i in extra.load()):
         bad.append("data/extra_shorts.json has an incomplete entry")
     from ytauto import captions, translate   # an "en" title hid the Telugu one from English phones (2026-12-23)
