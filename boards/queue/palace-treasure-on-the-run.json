@@ -156,10 +156,10 @@
     "https://www.sixthtone.com/news/1006218",
     "https://global.chinadaily.com.cn/a/202510/01/WS68dc6f6ca310f735438b33d8.html"
    ],
-   "quote": "All night long gangs of coolies in ragged padded cotton clothing passed down that roadway dragging creaking carts and wheelbarrows piled high with boxes and packing cases."
+   "quote": "At 8 that night, the road from Tiananmen Square through the Great Qing Gate to Zhengyangmen West Train Station was put under martial law."
   },
   {
-   "claim": "TIME in 1933 called the Forbidden City treasure the greatest assemblage of treasure since the fall of the Mogul Empire in India.",
+   "claim": "TIME (20 Feb 1933, opened by hand; it refuses scripted readers) wrote that the Forbidden City \"contained the greatest assemblage of treasure: gold, jade, precious stone, porcelain, ancient paintings, carvings, that the world has seen since the fall of the Mogul Empire in India.\"",
    "beats": [
     3
    ],
@@ -169,13 +169,13 @@
     "https://bowers.org/index.php/collection/collections-blog/the-crate-escape-protecting-china-s-cultural-patrimony-from-imperial-japan",
     "https://intl.dpm.org.cn/about_us/126.html"
    ],
-   "quote": "it contained the greatest assemblage of treasure: gold, jade, precious stone, porcelain, ancient paintings, carvings, that the world has seen since the fall of the Mogul Empire in India."
+   "quote": ""
   },
   {
    "claim": "The crates held ancient books and documents, bronze, jade, ceramics, paintings and calligraphy; it took over a year to pack the selected artifacts into more than 13,000 wooden crates.",
    "beats": [
-    4,
     5,
+    6,
     32
    ],
    "status": "fact",
@@ -189,7 +189,7 @@
   {
    "claim": "The evacuation lasted over a decade and crossed thousands of miles, by train, boat and lorry, through mountains and across rivers.",
    "beats": [
-    5,
+    6,
     7,
     8
    ],
@@ -352,11 +352,11 @@
   {
    "claim": "In 1937 Japan launched its full-scale invasion; after the attack on Shanghai the collection left Nanjing along three routes (south, west up the Yangtze, north by rail).",
    "beats": [
-    58,
-    59,
-    60,
     61,
-    62
+    62,
+    63,
+    64,
+    65
    ],
    "status": "fact",
    "sources": [
@@ -370,14 +370,14 @@
   {
    "claim": "The southern batch was kept in the basement of the Hunan University library in Changsha, left after Japanese air raids began, and the library was destroyed by Japanese bombing in April 1938; four of its columns still stand.",
    "beats": [
-    63,
-    64,
-    65,
     66,
     67,
     68,
     69,
-    70
+    70,
+    71,
+    72,
+    73
    ],
    "status": "fact",
    "sources": [
@@ -391,11 +391,13 @@
   {
    "claim": "9,331 boxes went up the Yangtze to Chongqing on the middle route, on the way to the Sichuan stores; 3,694 of them were stored in warehouses of the Swedish firm Anderson, which flew a Swedish flag on its roof and was not bombed.",
    "beats": [
-    71,
-    72,
+    74,
     75,
-    76,
-    77
+    78,
+    79,
+    80,
+    81,
+    82
    ],
    "status": "fact",
    "sources": [
@@ -410,10 +412,10 @@
   {
    "claim": "Within weeks Shanghai and Nanjing fell; Japanese troops sacked Nanjing in December 1937 (the Nanjing Massacre); Beijing was under Japanese occupation from 1937 to 1945.",
    "beats": [
-    73,
-    74,
-    81,
-    100
+    76,
+    77,
+    86,
+    105
    ],
    "status": "fact",
    "sources": [
@@ -425,8 +427,8 @@
   {
    "claim": "After Chongqing was bombed in 1939 the crates were moved to Leshan; small local wooden boats were hired to carry them in batches.",
    "beats": [
-    78,
-    79
+    83,
+    84
    ],
    "status": "fact",
    "sources": [
@@ -439,14 +441,14 @@
   {
    "claim": "The northern batch of more than 7,000 crates left by train five days before Nanjing fell, went to Baoji, then by lorry over snowy mountain passes, through deep water and across rivers on ferries into Sichuan.",
    "beats": [
-    80,
-    81,
-    82,
-    83,
-    84,
     85,
     86,
-    87
+    87,
+    90,
+    91,
+    92,
+    93,
+    94
    ],
    "status": "fact",
    "sources": [
@@ -461,8 +463,8 @@
    "beats": [
     88,
     89,
-    90,
-    119
+    95,
+    124
    ],
    "status": "fact",
    "sources": [
@@ -475,12 +477,12 @@
   {
    "claim": "The crates ended the war in three places in Sichuan: Baxian, Emei and Leshan; mountains, gorges and rivers made Sichuan a natural fortress; in Emei a converted temple was used as a warehouse; families of the staff lived near the stores.",
    "beats": [
-    92,
-    93,
-    94,
-    95,
-    96,
-    97
+    97,
+    98,
+    99,
+    100,
+    101,
+    102
    ],
    "status": "fact",
    "sources": [
@@ -495,8 +497,8 @@
   {
    "claim": "The staff who guarded the collection were not soldiers; they cherished the artifacts like their own lives.",
    "beats": [
-    98,
-    125
+    103,
+    130
    ],
    "status": "fact",
    "sources": [
@@ -509,8 +511,8 @@
   {
    "claim": "Japan surrendered in August 1945; the crates were gathered in Chongqing in 1946 and returned to Nanjing in 1947.",
    "beats": [
-    101,
-    102
+    106,
+    107
    ],
    "status": "fact",
    "sources": [
@@ -523,9 +525,9 @@
   {
    "claim": "The Palace Museum says none of the treasures were lost or damaged during the decade of war; a US museum notes this is often repeated.",
    "beats": [
-    103,
-    104,
-    105
+    108,
+    109,
+    110
    ],
    "status": "disputed",
    "sources": [
@@ -539,15 +541,15 @@
   {
    "claim": "From late 1948 to early 1949, during the civil war between Nationalists and Communists, the Kuomintang shipped 2,972 crates (about one fifth) to Taiwan; they were stored first at the Taichung sugar mill and later in purpose-built stores; the Taipei Palace Museum opened in 1965. The separation was meant to be temporary but has lasted.",
    "beats": [
-    106,
-    107,
-    108,
-    109,
-    110,
     111,
     112,
     113,
-    120
+    114,
+    115,
+    116,
+    117,
+    118,
+    125
    ],
    "status": "fact",
    "sources": [
@@ -561,12 +563,12 @@
   {
    "claim": "By 1958 more than 10,000 boxes in Nanjing had gone back to Beijing; 2,221 stayed and became the core of the Nanjing Museum's collection; the collection is still divided between Beijing, Taipei and Nanjing, with two Palace Museums.",
    "beats": [
-    114,
-    115,
-    116,
-    117,
-    118,
-    121
+    119,
+    120,
+    121,
+    122,
+    123,
+    126
    ],
    "status": "fact",
    "sources": [
@@ -580,9 +582,9 @@
   {
    "claim": "Exhibitions now tell the story of the evacuation and old crates are shown as exhibits; in 2021 the old Anderson warehouse in Chongqing became a memorial; the Palace Museum director called the journey a miraculous achievement.",
    "beats": [
-    122,
-    123,
-    124
+    127,
+    128,
+    129
    ],
    "status": "fact",
    "sources": [
@@ -597,26 +599,26 @@
  ],
  "shorts": [
   {
-   "from": 63,
-   "to": 70,
+   "from": 66,
+   "to": 73,
    "title": "ఖజానా వెళ్ళిన 3 నెలలకి బాంబు! | Changsha Library Bombing Telugu",
    "comment": "ఇంకొన్ని రోజులు ఆలస్యమై ఉంటే ఏమయ్యేది అనుకుంటున్నారు?"
   },
   {
-   "from": 76,
-   "to": 79,
+   "from": 79,
+   "to": 84,
    "title": "గోదాము మీద స్వీడన్ జెండా ఎందుకు? | Chongqing Swedish Warehouse Telugu",
    "comment": "ఒక జెండా ఒక ఖజానాని కాపాడిందంటే నమ్ముతారా?"
   },
   {
    "from": 88,
-   "to": 91,
+   "to": 96,
    "title": "నాన్న చనిపోయినా పెట్టెల దగ్గరే! | Na Zhiliang Story Telugu",
    "comment": "మీరైతే ఇంటికి వెళ్ళేవాళ్ళా, పెట్టెల దగ్గరే ఉండేవాళ్ళా?"
   },
   {
-   "from": 103,
-   "to": 111,
+   "from": 108,
+   "to": 116,
    "title": "ఒక్క పెట్టె కూడా పోలేదా? | Forbidden City Treasure Count Telugu",
    "comment": "ఐదో వంతు పెట్టెలు ఎక్కడికి వెళ్ళాయో ఊహించగలరా?"
   }
@@ -660,41 +662,8 @@
    ]
   },
   {
-   "narration": "రోడ్డు పొడవునా, తుపాకులు పట్టిన సైనికులు. మామూలు జనానికి, ఆ దారిలో నో ఎంట్రీ.",
-   "narration_roman": "Roddu podavunaa, thupaakulu pattina sainikulu. Maamuulu janaaniki, aa dhaarilo no entry.",
-   "chapter": 0,
-   "search": "File:Meridian Gate Beijing Pre 1900.jpg",
-   "visual_type": "ai_image",
-   "visual": "a long empty old city road at night lined on both sides by soldiers standing in a row, seen from far behind",
-   "shots": [
-    {
-     "still": {
-      "subject": "a long empty old city road at night lined on both sides by soldiers standing in a row, seen from far behind",
-      "moment": "the soldiers standing still while carts roll past in the distance",
-      "people": "1930s Chinese soldiers in padded winter uniforms seen from far behind, no faces",
-      "setting": "a wide old Beijing street of the 1930s beside a high red city wall",
-      "weather": "cold dry winter air",
-      "light": "dark winter night, lantern light, deep shadows",
-      "camera": "high wide shot, 35 mm lens",
-      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
-      "details": "padded winter uniforms, rifles on shoulders, lanterns, a city wall",
-      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
-     },
-     "motion": "zoom_out",
-     "cue": "సైనికులు"
-    },
-    {
-     "search": "File:Meridian Gate Beijing Pre 1900.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left"
-    }
-   ]
-  },
-  {
-   "narration": "అప్పటి టైమ్ మేగజైన్ రాసింది, ఆ ఒక్క రాత్రే మూడు వేల పెట్టెలు వెళ్ళాయని.",
-   "narration_roman": "Appati Time magazine raasindhi, aa okka raathre moodu vela pettelu vellaayani.",
+   "narration": "ఆ రాత్రి ఎనిమిదికి, స్టేషన్ దాకా ఉన్న రోడ్డు మొత్తం మార్షల్ లా కిందకి వెళ్ళింది.",
+   "narration_roman": "Aa raathri enimidhiki, station dhaakaa unna roddu mottham martial law kindhaki vellindhi.",
    "chapter": 0,
    "search": "File:Meridian Gate Beijing Pre 1900.jpg",
    "visual_type": "ai_image",
@@ -702,25 +671,24 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "Art: Forbidden City",
-     "source": "https://time.com/archive/6863201/art-forbidden-city/",
-     "headline": "ONE NIGHT, 3,000 CASES",
+     "title": "Journey to the South: How China Saved Its Most Precious Artifacts",
+     "source": "https://www.sixthtone.com/news/1006218",
+     "headline": "MARTIAL LAW",
      "paragraphs": [
-      "Troops with fixed bayonets lined the road.",
-      "Three thousand separate cases went that night, 882 more went the next day."
+      "At 8 that night, the road from Tiananmen Square through the Great Qing Gate to Zhengyangmen West Train Station was put under martial law."
      ],
      "highlight": [
-      "Three thousand separate cases went that night, 882 more went the next day."
+      "At 8 that night, the road from Tiananmen Square through the Great Qing Gate to Zhengyangmen West Train Station was put under martial law."
      ],
      "style": "news",
-     "outlet": "TIME",
-     "date": "20 Feb 1933"
+     "outlet": "Sixth Tone",
+     "date": "2 Oct 2020"
     }
    }
   },
   {
-   "narration": "అదే మేగజైన్, అంత పెద్ద ఖజానా... మన మొఘల్ సామ్రాజ్యం తర్వాత, ప్రపంచం చూడలేదని రాసింది.",
-   "narration_roman": "Adhe magazine, antha pedhdha khajaanaa... mana Mughal saamraajyam tharvaatha, prapancham chuudaledhani raasindhi.",
+   "narration": "అప్పటి టైమ్ మేగజైన్ రాసింది, ఆ ఒక్క రాత్రే మూడు వేల పెట్టెలు వెళ్ళాయని.",
+   "narration_roman": "Appati Time magazine raasindhi, aa okka raathre moodu vela pettelu vellaayani.",
    "chapter": 0,
    "search": "File:Gugong Wumen September 1984.jpg",
    "visual_type": "ai_image",
@@ -731,15 +699,64 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     },
+    {
+     "still": {
+      "subject": "stacks of plain wooden crates with iron corner bands and paper seal strips piled high on a long line of handcarts in a dark street",
+      "moment": "the line of carts stretching away",
+      "people": "no people visible",
+      "setting": "a wide old Beijing street of the 1930s",
+      "weather": "cold dry winter air",
+      "light": "dark winter night, lantern light, deep shadows",
+      "camera": "high wide shot, 28 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "lanterns on poles, frost, rope",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "pan_left",
+     "cue": "మూడు"
+    }
+   ]
+  },
+  {
+   "narration": "అదే మేగజైన్, అంత పెద్ద ఖజానా... మన మొఘల్ సామ్రాజ్యం తర్వాత, ప్రపంచం చూడలేదని రాసింది.",
+   "narration_roman": "Adhe magazine, antha pedhdha khajaanaa... mana Mughal saamraajyam tharvaatha, prapancham chuudaledhani raasindhi.",
+   "chapter": 0,
+   "search": "File:Jade cabbage, Qing dynasty.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:Jade cabbage, Qing dynasty.jpg",
+   "shots": [
     {
      "search": "File:Jade cabbage, Qing dynasty.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
-     "cue": "ఖజానా"
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "నమ్మడం కష్టమే... రండి, ఈ ప్రయాణాన్ని మీతో కలిసి నేనూ ఒక్కో అడుగు వెంబడిస్తాను.",
+   "narration_roman": "Nammadam kashtame... randi, ee prayaanaanni meetho kalisi nenuu okko adugu vembadisthaanu.",
+   "chapter": 0,
+   "search": "File:Meridian Gate in snow (20220213153145).jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:Meridian Gate in snow (20220213153145).jpg",
+   "shots": [
+    {
+     "search": "File:Meridian Gate in snow (20220213153145).jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    },
+    {
+     "search": "File:Forbidden City in snow.jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -764,7 +781,7 @@
       "details": "cotton padding, straw, a folded paper list, iron corner bands",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "label": "NOT GOLD",
      "label_te": "బంగారం కాదు"
     },
@@ -773,7 +790,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "cue": "కంచు"
     }
    ]
@@ -791,7 +808,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "pan_right"
     },
     {
      "footage": "old steam train",
@@ -799,31 +816,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
-    }
-   ]
-  },
-  {
-   "narration": "నమ్మడం కష్టమే... రండి, ఈ ప్రయాణాన్ని మీతో కలిసి నేనూ ఒక్కో అడుగు వెంబడిస్తాను.",
-   "narration_roman": "Nammadam kashtame... randi, ee prayaanaanni meetho kalisi nenuu okko adugu vembadisthaanu.",
-   "chapter": 0,
-   "search": "File:Meridian Gate in snow (20220213153145).jpg",
-   "visual_type": "ai_image",
-   "visual": "real archive picture: File:Meridian Gate in snow (20220213153145).jpg",
-   "shots": [
-    {
-     "search": "File:Meridian Gate in snow (20220213153145).jpg",
-     "sources": [
-      "wikimedia"
-     ],
      "motion": "zoom_out"
-    },
-    {
-     "search": "File:Forbidden City in snow.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left"
     }
    ]
   },
@@ -833,25 +826,104 @@
    "chapter": 0,
    "search": "File:Cliffs and a boat on the Yangtze river.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Cliffs and a boat on the Yangtze river.jpg",
-   "shots": [
-    {
-     "footage": "yangtze river gorge boat",
-     "search": "File:Cliffs and a boat on the Yangtze river.jpg",
-     "sources": [
-      "wikimedia"
+   "visual": "map graphic scene",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        116.4,
+        39.91
+       ],
+       "label": "BEIJING",
+       "at": 0.3
+      },
+      {
+       "lonlat": [
+        121.47,
+        31.23
+       ],
+       "label": "SHANGHAI",
+       "at": 0.9
+      },
+      {
+       "lonlat": [
+        118.8,
+        32.06
+       ],
+       "label": "NANJING",
+       "at": 1.5
+      },
+      {
+       "lonlat": [
+        103.76,
+        29.55
+       ],
+       "label": "SICHUAN",
+       "at": 2.4
+      },
+      {
+       "lonlat": [
+        121.56,
+        25.04
+       ],
+       "label": "TAIWAN",
+       "at": 3.2
+      }
      ],
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:National Palace Treasure Crates 1930s.jpg",
-     "sources": [
-      "wikimedia"
+     "routes": [
+      {
+       "from": [
+        116.4,
+        39.91
+       ],
+       "to": [
+        121.47,
+        31.23
+       ],
+       "at": 0.6,
+       "color": "#F59E0B",
+       "dashed": true
+      },
+      {
+       "from": [
+        118.8,
+        32.06
+       ],
+       "to": [
+        103.76,
+        29.55
+       ],
+       "at": 2.0,
+       "color": "#F59E0B",
+       "dashed": true
+      }
      ],
-     "motion": "pan_right",
-     "cue": "లారీల్లో"
+     "focus": [
+      [
+       116.4,
+       39.91
+      ],
+      [
+       121.47,
+       31.23
+      ],
+      [
+       118.8,
+       32.06
+      ],
+      [
+       103.76,
+       29.55
+      ],
+      [
+       121.56,
+       25.04
+      ]
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "వెనకాలే బాంబులు. ముందు తెలియని దారి. ఆగితే, అంతా అయిపోతుంది.",
@@ -874,7 +946,7 @@
       "details": "mud, rocks, a broken wooden bridge rail",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ]
   },
@@ -891,14 +963,14 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "zoom_in"
     },
     {
      "search": "File:1936 in Nanjing,20251227.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ]
   },
@@ -923,7 +995,7 @@
       "details": "paper seal strips, chalk numbers on the wood",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -940,7 +1012,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "pan_left"
     },
     {
      "footage": "beijing forbidden city",
@@ -948,7 +1020,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -973,7 +1045,7 @@
       "details": "red lacquered pillars, gold dragons, a closed door",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ]
   },
@@ -990,15 +1062,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
-    },
-    {
-     "search": "File:Inside the Palace of Tranquil Longevity (Stone Drum Exhibition Hall) of the Palace Museum, 2017-05-21.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out",
-     "cue": "మ్యూజియం"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1032,7 +1096,7 @@
      ]
     }
    },
-   "callout": "1.86 MILLION",
+   "callout": "18 LAKH",
    "callout_sub": "వస్తువులు"
   },
   {
@@ -1056,7 +1120,7 @@
       "details": "roof dragons, crows in the sky",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1137,7 +1201,7 @@
       "details": "bare winter trees, a distant stone wall",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "label": "THE ENEMY",
      "label_te": "శత్రువు"
     }
@@ -1164,7 +1228,7 @@
       "details": "watchtowers, dry grass, snow patches",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "label": "THE GREAT WALL",
      "label_te": "మహా గోడ"
     }
@@ -1191,7 +1255,7 @@
       "details": "papers on a desk, an inkstone, a lamp",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1203,13 +1267,6 @@
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Forbidden City in snow.jpg",
    "shots": [
-    {
-     "search": "File:Forbidden City in snow.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out"
-    },
     {
      "still": {
       "subject": "old scroll paintings rolled and stacked on wooden shelves in a dark storeroom",
@@ -1223,7 +1280,7 @@
       "details": "silk wrappers, ivory rollers, paper labels",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "cue": "చరిత్ర"
     }
    ]
@@ -1249,7 +1306,7 @@
       "details": "an inkstone, a seal, paper labels",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1274,7 +1331,7 @@
       "details": "dry palm leaves with faint script, string, a brass lamp",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ]
   },
@@ -1284,26 +1341,30 @@
    "chapter": 1,
    "search": "File:Meridian Gate (Forbidden City) 2015 December.jpg",
    "visual_type": "ai_image",
-   "visual": "a crowd of people at a city gate holding paper banners, seen from far behind",
-   "shots": [
-    {
-     "still": {
-      "subject": "a crowd of people at a city gate holding paper banners, seen from far behind",
-      "moment": "the crowd standing in the cold",
-      "people": "1930s Beijing townspeople in padded jackets seen from far behind, no faces",
-      "setting": "an old Beijing city gate of the 1930s",
-      "weather": "cold dry winter air",
-      "light": "low winter evening light",
-      "camera": "high wide shot, 35 mm lens",
-      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
-      "details": "padded jackets, felt hats, blank paper banners",
-      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
-     },
-     "motion": "pan_right",
-     "label": "PROTESTS",
-     "label_te": "నిరసనలు"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "THE FEARS",
+     "items": [
+      {
+       "text": "పగిలిపోతే?",
+       "ok": false,
+       "at": 1.0
+      },
+      {
+       "text": "అమ్మేస్తే?",
+       "ok": false,
+       "at": 1.8
+      },
+      {
+       "text": "పోగొట్టుకుంటే?",
+       "ok": false,
+       "at": 2.6
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "దేశం కోసం ప్రాణాలు ఇస్తుంటే, పాత సామాన్ల కోసం ఇంత హడావుడా అని... కొందరు నిలదీశారు.",
@@ -1438,14 +1499,6 @@
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
      "motion": "zoom_out"
-    },
-    {
-     "search": "File:National Palace Treasure Crates 1930s.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left",
-     "cue": "వరి"
     }
    ]
   },
@@ -1545,10 +1598,18 @@
    "visual": "real archive picture: File:Inside the Palace of Tranquil Longevity (Stone Drum Exhibition Hall) of the Palace Museum, 20",
    "shots": [
     {
-     "search": "File:Inside the Palace of Tranquil Longevity (Stone Drum Exhibition Hall) of the Palace Museum, 2017-05-21.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a quiet corner of a vast palace courtyard with red walls and a bare winter tree",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "the Forbidden City in Beijing in the 1930s: a vast stone-paved courtyard, red walls, yellow glazed roof tiles, carved white marble balustrades",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
      "motion": "zoom_out"
     }
    ]
@@ -1575,13 +1636,6 @@
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
      "motion": "zoom_out"
-    },
-    {
-     "search": "File:Gugong Wumen September 1984.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left"
     }
    ],
    "callout": "13,427",
@@ -1595,13 +1649,6 @@
    "visual_type": "ai_image",
    "visual": "real archive picture: File:National Palace Treasure Crates 1930s.jpg",
    "shots": [
-    {
-     "search": "File:National Palace Treasure Crates 1930s.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in"
-    },
     {
      "still": {
       "subject": "one plain wooden crate with iron corner bands standing beside an old leather trunk of the same size",
@@ -1629,23 +1676,7 @@
    "search": "File:Meridian Gate in snow (20220213153145).jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Meridian Gate in snow (20220213153145).jpg",
-   "shots": [
-    {
-     "search": "File:Meridian Gate in snow (20220213153145).jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out"
-    },
-    {
-     "search": "File:Meridian Gate (Forbidden City) 2015 December.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left",
-     "cue": "మొదటి"
-    }
-   ]
+   "shots": []
   },
   {
    "narration": "మ్యూజియం ముందు ఉన్న పెద్ద ప్రాంగణం, పెట్టెలతో, బళ్ళతో, మనుషులతో నిండిపోయింది.",
@@ -1762,7 +1793,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1873,11 +1904,19 @@
    "visual": "real archive picture: File:Shanghai. The Bund, circa 1935.jpg",
    "shots": [
     {
-     "search": "File:Shanghai. The Bund, circa 1935.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in"
+     "still": {
+      "subject": "a busy 1930s river harbour with old steamships and wooden sampans in grey light",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "the Huangpu river harbour of Shanghai in the 1930s",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "pan_left"
     }
    ]
   },
@@ -1994,11 +2033,19 @@
    "visual": "real archive picture: File:HMS Suffolk (55).jpg",
    "shots": [
     {
-     "search": "File:HMS Suffolk (55).jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right"
+     "still": {
+      "subject": "a busy 1930s river harbour with old steamships and wooden sampans in grey light",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "the Huangpu river harbour of Shanghai in the 1930s",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2054,7 +2101,7 @@
       "details": "straw spilling out, a typed list, a long table",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2092,11 +2139,19 @@
    "visual": "real archive picture: File:HMS Suffolk anchored in the Whampoa River off Shanghai, China, with the French armoured cruis",
    "shots": [
     {
-     "search": "File:HMS Suffolk anchored in the Whampoa River off Shanghai, China, with the French armoured cruiser Waldeck Rousseau in the background 1930. (49613473203).jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left"
+     "still": {
+      "subject": "a busy 1930s river harbour with old steamships and wooden sampans in grey light",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "the Huangpu river harbour of Shanghai in the 1930s",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "pan_right"
     }
    ]
   },
@@ -2114,14 +2169,6 @@
       "wikimedia"
      ],
      "motion": "zoom_out"
-    },
-    {
-     "search": "File:1936 in Nanjing,20251227.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left",
-     "cue": "గోదాము"
     }
    ]
   },
@@ -2148,16 +2195,30 @@
    "chapter": 2,
    "search": "File:19360415 in Nanjing,03.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:19360415 in Nanjing,03.jpg",
-   "shots": [
-    {
-     "search": "File:19360415 in Nanjing,03.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "NANJING STORE, 1936",
+     "items": [
+      {
+       "text": "డబ్బు తక్కువ",
+       "ok": false,
+       "at": 0.6
+      },
+      {
+       "text": "సిమెంట్ గోడలు",
+       "ok": true,
+       "at": 1.8
+      },
+      {
+       "text": "చైనాలో రెండోది",
+       "ok": true,
+       "at": 2.8
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "ఆ ఏడాది చివర్లో, పెట్టెలన్నీ అక్కడికి చేరాయి. హమ్మయ్య అనుకున్నారు.",
@@ -2167,13 +2228,6 @@
    "visual_type": "ai_image",
    "visual": "real archive picture: File:1936 in Nanjing,20251227.jpg",
    "shots": [
-    {
-     "search": "File:1936 in Nanjing,20251227.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right"
-    },
     {
      "still": {
       "subject": "stacks of plain wooden crates with iron corner bands and paper seal strips neatly stacked in a long clean concrete storeroom",
@@ -2218,6 +2272,117 @@
    ]
   },
   {
+   "narration": "ఒక చిన్న రిక్వెస్ట్. హిస్టరీ, స్పేస్, సైన్స్, మన గుడులు... ఈ నాలెడ్జ్ ఇంకా కావాలంటే, సబ్‌స్క్రైబ్ చేసుకోండి. మీ ఒక్క లైక్ మాకు ఎంతో ధైర్యం. మన ఫ్యామిలీలో మీరూ ఒకరు అవ్వండి.",
+   "narration_roman": "Oka chinna request. History, Space, Science, Mana gudulu... ee knowledge inkaa kaavaalante, subscribe chesukondi. Mee okka like maaku entho dhairyam. Mana family lo meeruu okaru avvandi.",
+   "chapter": 2,
+   "search": "Palm-leaf manuscript",
+   "visual_type": "ai_image",
+   "visual": "a brass telescope under a starry sky near an old stone temple, no people",
+   "shots": [
+    {
+     "still": {
+      "subject": "a brass telescope on a tripod pointing at a sky full of stars above an old stone temple",
+      "moment": "the Milky Way glows over the temple tower",
+      "people": "no people visible",
+      "setting": "a quiet rocky hilltop in Andhra Pradesh at night, an old South Indian stone temple on the next hill",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, weathered granite, tiny oil lamps glowing at the temple",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
+     },
+     "motion": "zoom_in",
+     "label": "JOIN OUR FAMILY"
+    },
+    {
+     "still": {
+      "subject": "a brass compass, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "moment": "the lamp lights them one beside the other",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "ఈ వీడియోని మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో షేర్ చేస్తారు కదా? మన పిల్లలకీ మన అసలు చరిత్ర తెలియాలి. ఎంత ఎదిగినా, మన మూలాల్ని మర్చిపోకూడదు.",
+   "narration_roman": "Ee video ni mee WhatsApp status lo, Insta, Facebook storyllo share chesthaaru kadhaa? Mana pillalakii mana asalu charithra theliyaali. Entha edhiginaa, mana moolaalni marchipokoodadhu.",
+   "chapter": 2,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
+   "narration_roman": "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki.",
+   "chapter": 2,
+   "search": "Old books library",
+   "visual_type": "ai_image",
+   "visual": "a glowing phone beside a glass of tea, then a desk with books and research papers, no people",
+   "shots": [
+    {
+     "still": {
+      "subject": "a phone lying on a desk beside a glass of tea, its screen a plain soft glow",
+      "moment": "the phone lights up in the quiet room",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "steam rising from the tea, a closed notebook, warm reflections on the wood",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a stack of old books, research papers and an open notebook with a pen on a desk",
+      "moment": "the evidence behind the story lies ready to read",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "worn book spines without readable words, paper clips, a magnifying glass",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "cta": true,
+   "seed_beat": 59
+  },
+  {
    "narration": "పంతొమ్మిది వందల ముప్పై ఏడులో, జపాన్ పూర్తి స్థాయి యుద్ధం మొదలుపెట్టింది.",
    "narration_roman": "Panthommidhi vandhala muppai edulo, Japan poorthi sthaayi yudhdham modhalupettindhi.",
    "chapter": 3,
@@ -2225,13 +2390,6 @@
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Shanghai Harbor 1937.jpg",
    "shots": [
-    {
-     "search": "File:Shanghai Harbor 1937.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in"
-    },
     {
      "still": {
       "subject": "old warplanes flying in a row high over a river city, seen from far below as small dark shapes",
@@ -2248,7 +2406,8 @@
      "motion": "pan_right",
      "cue": "యుద్ధం"
     }
-   ]
+   ],
+   "seed_beat": 58
   },
   {
    "narration": "షాంఘై మీద దాడి మొదలైంది. నాన్జింగ్, అక్కడికి మూడొందల కిలోమీటర్ల దూరమే.",
@@ -2304,7 +2463,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 59
   },
   {
    "narration": "పెట్టెలు మళ్ళీ రోడ్డెక్కాల్సి వచ్చింది. ఈసారి, మూడు వేర్వేరు దారుల్లో.",
@@ -2313,23 +2473,8 @@
    "search": "File:1936 in Nanjing,20251227.jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:1936 in Nanjing,20251227.jpg",
-   "shots": [
-    {
-     "search": "File:1936 in Nanjing,20251227.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out"
-    },
-    {
-     "search": "File:National Palace Treasure Crates 1930s.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left",
-     "cue": "మూడు"
-    }
-   ]
+   "shots": [],
+   "seed_beat": 60
   },
   {
    "narration": "ఒక దారి దక్షిణానికి. ఒకటి యాంగ్సీ నది మీదుగా పడమరకి. ఇంకోటి రైలులో ఉత్తరానికి.",
@@ -2435,7 +2580,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 61
   },
   {
    "narration": "అన్నీ ఒక్క చోట ఉంటే, ఒక్క దెబ్బతో అంతా పోవచ్చు.",
@@ -2460,11 +2606,12 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 62
   },
   {
-   "narration": "దక్షిణ దారి పెట్టెల్ని, చాంగ్షా అనే ఊళ్ళో... ఒక యూనివర్సిటీ లైబ్రరీ కింద దాచారు.",
-   "narration_roman": "Dhakshina dhaari pettelni, Changsha ane oollo... oka university library kindha dhaachaaru.",
+   "narration": "దక్షిణానికి వెళ్ళిన ఖజానాని, ఒక యూనివర్సిటీ లైబ్రరీ కింద దాచారు. ఆ ఊరు, చాంగ్షా.",
+   "narration_roman": "Dhakshinaaniki vellina khajaanaani, oka university library kindha dhaachaaru. Aa ooru, Changsha.",
    "chapter": 3,
    "search": "File:Meridian Gate (Forbidden City) 2015 December.jpg",
    "visual_type": "ai_image",
@@ -2487,7 +2634,8 @@
      "label": "CHANGSHA",
      "label_te": "చాంగ్షా"
     }
-   ]
+   ],
+   "seed_beat": 63
   },
   {
    "narration": "మ్యూజియం డైరెక్టర్ మా హెంగ్, దగ్గర్లోని కొండని తొలిచి, రాతి గదులు కట్టాలనుకున్నాడు.",
@@ -2510,9 +2658,10 @@
       "details": "stone steps, pine trees, a pavilion roof",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 64
   },
   {
    "narration": "కొన్ని నెలలకే, ఆ ఊరి మీద జపాన్ విమానాలు బాంబులు వేయడం మొదలుపెట్టాయి.",
@@ -2537,7 +2686,8 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 65
   },
   {
    "narration": "పెట్టెల్ని మళ్ళీ ఎక్కించి, ఇంకా లోపలికి, కొండల ప్రాంతానికి పంపారు.",
@@ -2562,7 +2712,8 @@
      ],
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 66
   },
   {
    "narration": "ముందు గుయిలిన్, తర్వాత గుయాంగ్. నాన్జింగ్ నుంచి దాదాపు పదిహేను వందల కిలోమీటర్లు.",
@@ -2668,7 +2819,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 67
   },
   {
    "narration": "అవి వెళ్ళిన మూడు నెలలకి... ఆ లైబ్రరీ మీద బాంబు పడింది. బిల్డింగ్ మొత్తం కుప్పకూలిపోయింది.",
@@ -2703,7 +2855,8 @@
      },
      "clip_from": "still"
     }
-   ]
+   ],
+   "seed_beat": 68
   },
   {
    "narration": "ఇప్పుడు అక్కడ, నాలుగు రాతి స్తంభాలు మాత్రమే మిగిలాయి.",
@@ -2728,11 +2881,12 @@
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 69
   },
   {
-   "narration": "ఇంకొన్ని రోజులు ఆలస్యం అయ్యుంటే, ఏమయ్యేదో ఆలోచిస్తేనే ఒళ్ళు జలదరిస్తుంది.",
-   "narration_roman": "Inkonni rojulu aalasyam ayyunte, emayyedho aalochisthene ollu jaladharisthundhi.",
+   "narration": "ఇంకొన్ని రోజులు ఆలస్యం అయ్యుంటే, ఒళ్ళు జలదరిస్తుంది. మరి ఆ పెట్టెలు తర్వాత ఎక్కడ దాక్కున్నాయి?",
+   "narration_roman": "Inkonni rojulu aalasyam ayyunte, ollu jaladharisthundhi. Mari aa pettelu tharvaatha ekkada dhaakkunnaayi?",
    "chapter": 3,
    "search": "File:China - Emei Shan 1 - lush misty forest (135959880).jpg",
    "visual_type": "ai_image",
@@ -2745,7 +2899,8 @@
      ],
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 70
   },
   {
    "narration": "రెండో దారి అన్నిటికంటే పెద్దది. తొమ్మిది వేల మూడొందలకు పైగా పెట్టెలు, నది పడవల్లో.",
@@ -2753,26 +2908,83 @@
    "chapter": 3,
    "search": "File:Cliffs and a boat on the Yangtze river.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Cliffs and a boat on the Yangtze river.jpg",
-   "shots": [
-    {
-     "search": "File:Cliffs and a boat on the Yangtze river.jpg",
-     "sources": [
-      "wikimedia"
+   "visual": "map graphic scene",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        118.8,
+        32.06
+       ],
+       "label": "NANJING",
+       "at": 0.3
+      },
+      {
+       "lonlat": [
+        111.29,
+        30.69
+       ],
+       "label": "YICHANG",
+       "at": 1.4
+      },
+      {
+       "lonlat": [
+        106.55,
+        29.56
+       ],
+       "label": "CHONGQING",
+       "at": 2.4
+      }
      ],
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:Wu Gorge on Yangtze.jpg",
-     "sources": [
-      "wikimedia"
+     "routes": [
+      {
+       "from": [
+        118.8,
+        32.06
+       ],
+       "to": [
+        111.29,
+        30.69
+       ],
+       "at": 0.9,
+       "color": "#F59E0B",
+       "dashed": true
+      },
+      {
+       "from": [
+        111.29,
+        30.69
+       ],
+       "to": [
+        106.55,
+        29.56
+       ],
+       "at": 1.9,
+       "color": "#F59E0B",
+       "dashed": true
+      }
      ],
-     "motion": "pan_right",
-     "cue": "పడవల్లో"
+     "focus": [
+      [
+       118.8,
+       32.06
+      ],
+      [
+       111.29,
+       30.69
+      ],
+      [
+       106.55,
+       29.56
+      ]
+     ]
     }
-   ],
+   },
    "callout": "9,331",
-   "callout_sub": "పెట్టెలు"
+   "callout_sub": "పెట్టెలు",
+   "seed_beat": 71
   },
   {
    "narration": "యాంగ్సీ నది మీద, పైకి... ఇంకా పైకి... కొండల మధ్యకి.",
@@ -2795,7 +3007,7 @@
       "details": "steep cliffs, green slopes, crates under canvas",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "clip": {
       "t0": "an old wooden river steamer sits on calm water in a narrow misty gorge",
       "t1": "mist drifts slowly along the tall cliffs, the water ripples gently past the hull",
@@ -2807,31 +3019,26 @@
      "clip_from": "still",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 72
   },
   {
    "narration": "అవి వెళ్ళిన కొన్ని వారాలకే, షాంఘై పడిపోయింది. నాన్జింగ్ కూడా శత్రువు చేతిలో పడింది.",
    "narration_roman": "Avi vellina konni vaaraalake, Shanghai padipoyindhi. Nanjing kuudaa shathruvu chethilo padindhi.",
    "chapter": 3,
-   "search": "File:Shanghai Harbor 1937.jpg",
+   "search": "File:Wu Gorge on Yangtze.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Shanghai Harbor 1937.jpg",
+   "visual": "real archive picture: File:Wu Gorge on Yangtze.jpg",
    "shots": [
     {
-     "search": "File:Shanghai Harbor 1937.jpg",
+     "search": "File:Wu Gorge on Yangtze.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
-    },
-    {
-     "search": "File:19360415 in Nanjing,01.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 73
   },
   {
    "narration": "అక్కడ జరిగిన దారుణం, చరిత్రలో నాన్జింగ్ మారణకాండగా మిగిలిపోయింది.",
@@ -2854,9 +3061,10 @@
       "details": "a closed wooden door, bare trees",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 74
   },
   {
    "narration": "పడవలు చోంగ్‌చింగ్ నగరం చేరాయి. అక్కడ ఒక స్వీడన్ కంపెనీ గోదాముల్లో దాచారు.",
@@ -2879,20 +3087,21 @@
       "details": "stone steps, wooden doors, a hill city behind",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     },
     {
      "search": "File:Upstream on the Yangtze Gorge about 2004 before the dam.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 75
   },
   {
-   "narration": "చోంగ్‌చింగ్‌లో ఆ గోదాము పైకప్పు మీద, ఒక స్వీడన్ జెండా ఎందుకు పెట్టారు?",
-   "narration_roman": "Chongqing lo aa godhaamu paikappu meedha, oka Sweden jenda endhuku pettaaru?",
+   "narration": "ఒక గోదాము పైకప్పు మీద, స్వీడన్ జెండా పరిచారు. ఎందుకు?",
+   "narration_roman": "Oka godhaamu paikappu meedha, Sweden jenda parichaaru. Endhuku?",
    "chapter": 3,
    "search": "File:Meridian Gate (Forbidden City) 2015 December.jpg",
    "visual_type": "ai_image",
@@ -2911,9 +3120,10 @@
       "details": "old roof tiles, a river below",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 76
   },
   {
    "narration": "యుద్ధంలో స్వీడన్ ఎవరి పక్షమూ కాదు. అందుకే ఆ జెండాని, బాంబులు వేసేవాళ్ళు వదిలేశారు.",
@@ -2924,13 +3134,68 @@
    "visual": "real archive picture: File:Upstream on the Yangtze Gorge about 2004 before the dam.jpg",
    "shots": [
     {
+     "still": {
+      "subject": "a narrow muddy mountain road winding through steep green hills in mist",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "a mountain road in west China in the 1930s",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "zoom_out"
+    }
+   ],
+   "seed_beat": 77
+  },
+  {
+   "narration": "తొమ్మిది వేల పెట్టెల్లో, మూడు వేల ఆరొందలకు పైగా ఆ గోదాముల్లోనే ఉన్నాయి.",
+   "narration_roman": "Thommidhi vela pettello, moodu vela aarondhalaku paigaa aa godhaamullone unnaayi.",
+   "chapter": 3,
+   "search": "File:Meridian Gate (Forbidden City) 2015 December.jpg",
+   "visual_type": "ai_image",
+   "visual": "stacks of plain wooden crates with iron corner bands and paper seal strips stacked to the roof beams inside an old brick",
+   "shots": [
+    {
+     "still": {
+      "subject": "stacks of plain wooden crates with iron corner bands and paper seal strips stacked to the roof beams inside an old brick riverside warehouse",
+      "moment": "fog light through a high window",
+      "people": "no people visible",
+      "setting": "an old brick trading-company warehouse on the Yangtze bank in a hilly Chinese city",
+      "weather": "cold dry winter air",
+      "light": "soft grey light",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "wooden beams, stone floor, chalk numbers",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "zoom_out",
+     "label": "3,694 CRATES"
+    }
+   ],
+   "seed_beat": 78
+  },
+  {
+   "narration": "ఆ జెండా పని చేసింది. ఆ గోదాముల మీద, ఒక్క బాంబు కూడా పడలేదు.",
+   "narration_roman": "Aa jenda pani chesindhi. Aa godhaamula meedha, okka baambu kuudaa padaledhu.",
+   "chapter": 3,
+   "search": "File:Upstream on the Yangtze Gorge about 2004 before the dam.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:Upstream on the Yangtze Gorge about 2004 before the dam.jpg",
+   "shots": [
+    {
+     "footage": "foggy river city",
      "search": "File:Upstream on the Yangtze Gorge about 2004 before the dam.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 79
   },
   {
    "narration": "కానీ బాంబులు ఆ నగరాన్ని వదల్లేదు. పెట్టెలు మళ్ళీ కదిలాయి, లేషాన్ వైపు.",
@@ -2986,11 +3251,12 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 80
   },
   {
-   "narration": "ఈసారి పెద్ద ఓడలు దొరకలేదు. చిన్న చెక్క పడవల్లో, విడతలు విడతలుగా తీసుకెళ్ళారు.",
-   "narration_roman": "Eesaari pedhdha odalu dhorakaledhu. Chinna chekka padavallo, vidathalu vidathalugaa theesukellaaru.",
+   "narration": "పెద్ద ఓడలు దొరకలేదు. చిన్న చెక్క పడవల్లో, విడతలుగా తీసుకెళ్ళారు. అక్కడైనా అవి సేఫ్‌గా ఉన్నాయా?",
+   "narration_roman": "Pedhdha odalu dhorakaledhu. Chinna chekka padavallo, vidathalugaa theesukellaaru. Akkadainaa avi safe gaa unnaayaa?",
    "chapter": 3,
    "search": "File:China - Leshan 16 - river view (135958537).jpg",
    "visual_type": "ai_image",
@@ -3002,16 +3268,17 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     },
     {
      "search": "File:Leshan-Giant-Buddha and Min-River.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 81
   },
   {
    "narration": "మూడో దారి, అన్నిటికంటే భయంకరమైనది. ఏడు వేలకు పైగా పెట్టెలు, రైలులో.",
@@ -3027,9 +3294,10 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 82
   },
   {
    "narration": "ఆ రైలు బయలుదేరిన ఐదు రోజులకే, నాన్జింగ్ పడిపోయింది.",
@@ -3052,9 +3320,10 @@
       "details": "rails, frost, a signal post",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 83
   },
   {
    "narration": "పట్టాలు ఎక్కడ ఆగిపోయాయో, అక్కడ దిగారు. బావోజీ అనే ఊరు.",
@@ -3135,7 +3404,61 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 84
+  },
+  {
+   "narration": "ఒక యువకుడు, ఖజానా లారీలతో మంచు కొండలు దాటాడు. పేరు, నా జీలియాంగ్.",
+   "narration_roman": "Oka yuvakudu, khajaanaa laareelatho manchu kondalu dhaataadu. Peru, Na Zhiliang.",
+   "chapter": 3,
+   "search": "File:那志良.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:National Palace Treasure Crates 1930s.jpg",
+   "shots": [
+    {
+     "still": {
+      "subject": "a narrow muddy mountain road winding through steep green hills in mist",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "a mountain road in west China in the 1930s",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "seed_beat": 85
+  },
+  {
+   "narration": "మ్యూజియం స్టాఫ్‌లో ఒకడు. ఈ ప్రయాణంలో, ఎన్నో పెట్టెల్ని దగ్గరుండి గమ్యం చేర్చాడు.",
+   "narration_roman": "Museum staff lo okadu. Ee prayaanamlo, enno pettelni dhaggarundi gamyam cherchaadu.",
+   "chapter": 3,
+   "search": "File:Meridian Gate (Forbidden City) 2015 December.jpg",
+   "visual_type": "ai_image",
+   "visual": "a young man in a long dark gown standing beside an old lorry loaded with crates, seen from far behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "a young man in a long dark gown standing beside an old lorry loaded with crates, seen from far behind",
+      "moment": "him looking at the mountain road ahead",
+      "people": "a young 1930s Chinese museum worker in a long dark gown, seen only from behind (a role, never a portrait)",
+      "setting": "a muddy mountain road in west China",
+      "weather": "cold dry winter air",
+      "light": "soft grey light",
+      "camera": "wide shot from behind, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "crates under canvas, a muddy road",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "pan_right",
+     "label": "NA ZHILIANG"
+    }
+   ],
+   "seed_beat": 86
   },
   {
    "narration": "అక్కడి నుంచి లారీలు. మంచు కొండల మీదుగా, ఇరుకు దారుల్లో.",
@@ -3145,13 +3468,6 @@
    "visual_type": "ai_image",
    "visual": "real archive picture: File:National Palace Treasure Crates 1930s.jpg",
    "shots": [
-    {
-     "search": "File:National Palace Treasure Crates 1930s.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out"
-    },
     {
      "still": {
       "subject": "an old 1930s lorry loaded with crates under canvas parked on a narrow snowy mountain road",
@@ -3177,7 +3493,8 @@
      },
      "clip_from": "still"
     }
-   ]
+   ],
+   "seed_beat": 87
   },
   {
    "narration": "కొండచరియలు విరిగిపడే దారులు. కొన్ని చోట్ల, లారీలు లోతైన నీళ్ళలోంచి వెళ్ళాయి.",
@@ -3185,24 +3502,31 @@
    "chapter": 3,
    "search": "File:National Palace Treasure Crates 1930s.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:National Palace Treasure Crates 1930s.jpg",
-   "shots": [
-    {
-     "footage": "mountain river water",
-     "search": "File:National Palace Treasure Crates 1930s.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in"
-    },
-    {
-     "search": "File:National Palace Treasure Crates 1930s.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "THE NORTH ROAD",
+     "items": [
+      {
+       "text": "మంచు కొండలు",
+       "ok": true,
+       "at": 0.6
+      },
+      {
+       "text": "కొండచరియలు",
+       "ok": true,
+       "at": 1.4
+      },
+      {
+       "text": "లోతైన నీళ్ళు",
+       "ok": true,
+       "at": 2.4
+      }
+     ]
     }
-   ]
+   },
+   "seed_beat": 88
   },
   {
    "narration": "బ్రిడ్జిలు లేని నదుల్ని, లారీల్నే చిన్న పడవల మీద ఎక్కించి దాటించారు.",
@@ -3225,27 +3549,21 @@
       "details": "bamboo poles, ropes, muddy banks",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "label": "NO BRIDGE",
      "label_te": "బ్రిడ్జి లేదు"
     }
-   ]
+   ],
+   "seed_beat": 89
   },
   {
-   "narration": "ముప్పై తొమ్మిదిలో, వేల బుద్ధుల కొండ అనే రాతి గోడ పక్కనుంచి ఆ లారీలు వెళ్ళిన ఫోటో, ఇప్పటికీ ఉంది.",
-   "narration_roman": "Muppai thommidhilo, vela budhdhula konda ane raathi goda pakkanunchi aa laareelu vellina photo, ippatikee undhi.",
+   "narration": "ముప్పై తొమ్మిదిలో తీసిన ఒక ఫోటో ఉంది. వేల బుద్ధుల కొండ పక్కనుంచి, ఆ లారీలు వెళ్తున్నాయి.",
+   "narration_roman": "Muppai thommidhilo theesina oka photo undhi. Vela budhdhula konda pakkanunchi, aa laareelu velthunnaayi.",
    "chapter": 3,
    "search": "File:National Palace Treasure Crates 1930s.jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:National Palace Treasure Crates 1930s.jpg",
    "shots": [
-    {
-     "search": "File:National Palace Treasure Crates 1930s.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out"
-    },
     {
      "still": {
       "subject": "an old dirt road running along the foot of a tall cliff carved with rows of small niches",
@@ -3259,10 +3577,11 @@
       "details": "a river below, rocks, dust",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "cue": "కొండ"
     }
-   ]
+   ],
+   "seed_beat": 90
   },
   {
    "narration": "హాన్‌జోంగ్ చేరాక, అక్కడా బాంబుల భయమే. నెల తిరక్కుండానే, మళ్ళీ ప్రయాణం.",
@@ -3278,52 +3597,10 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
-   ]
-  },
-  {
-   "narration": "ఆ లారీల ముందు నిలబడిన, ఒక యువకుడి ఫోటో ఉంది. పేరు, నా జీలియాంగ్.",
-   "narration_roman": "Aa laareela mundhu nilabadina, oka yuvakudi photo undhi. Peru, Na Zhiliang.",
-   "chapter": 3,
-   "search": "File:那志良.jpg",
-   "visual_type": "ai_image",
-   "visual": "real archive picture: File:National Palace Treasure Crates 1930s.jpg",
-   "shots": [
-    {
-     "search": "File:National Palace Treasure Crates 1930s.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left"
-    }
-   ]
-  },
-  {
-   "narration": "మ్యూజియం స్టాఫ్‌లో ఒకడు. ఈ ప్రయాణంలో, ఎన్నో పెట్టెల్ని దగ్గరుండి గమ్యం చేర్చాడు.",
-   "narration_roman": "Museum staff lo okadu. Ee prayaanamlo, enno pettelni dhaggarundi gamyam cherchaadu.",
-   "chapter": 3,
-   "search": "File:Meridian Gate (Forbidden City) 2015 December.jpg",
-   "visual_type": "ai_image",
-   "visual": "a young man in a long dark gown standing beside an old lorry loaded with crates, seen from far behind",
-   "shots": [
-    {
-     "still": {
-      "subject": "a young man in a long dark gown standing beside an old lorry loaded with crates, seen from far behind",
-      "moment": "him looking at the mountain road ahead",
-      "people": "a young 1930s Chinese museum worker in a long dark gown, seen only from behind (a role, never a portrait)",
-      "setting": "a muddy mountain road in west China",
-      "weather": "cold dry winter air",
-      "light": "soft grey light",
-      "camera": "wide shot from behind, 35 mm lens",
-      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
-      "details": "crates under canvas, a muddy road",
-      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
-     },
-     "motion": "zoom_in",
-     "label": "NA ZHILIANG"
-    }
-   ]
+   ],
+   "seed_beat": 91
   },
   {
    "narration": "ఈ హడావుడిలో, ఆయన నాన్న చనిపోయారు. ఆ విషయం, గండం గడిచాకే ఆయనకి తెలిసింది.",
@@ -3348,7 +3625,8 @@
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 92
   },
   {
    "narration": "మీరైతే ఏం చేసేవాళ్ళు? ఇంటికి వెళ్ళేవాళ్ళా, పెట్టెల దగ్గరే ఉండేవాళ్ళా?",
@@ -3359,13 +3637,22 @@
    "visual": "real archive picture: File:China - Emei Shan 9 - misty mountains (135961844).jpg",
    "shots": [
     {
-     "search": "File:China - Emei Shan 9 - misty mountains (135961844).jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out"
+     "still": {
+      "subject": "a narrow muddy mountain road winding through steep green hills in mist",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "a mountain road in west China in the 1930s",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 93
   },
   {
    "narration": "చివరికి మూడు దారుల పెట్టెలూ, సిచువాన్ కొండల్లో తల దాచుకున్నాయి.",
@@ -3376,13 +3663,6 @@
    "visual": "real archive picture: File:China - Emei Shan 1 - lush misty forest (135959880).jpg",
    "shots": [
     {
-     "search": "File:China - Emei Shan 1 - lush misty forest (135959880).jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left"
-    },
-    {
      "footage": "misty mountains forest",
      "search": "File:China - Emei Shan 9 - misty mountains (135961844).jpg",
      "sources": [
@@ -3390,7 +3670,8 @@
      ],
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 94
   },
   {
    "narration": "బాషియన్, ఎమెయ్, లేషాన్... మూడు చోట్ల దాచారు.",
@@ -3444,7 +3725,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 95
   },
   {
    "narration": "ఎత్తైన కొండలు, లోతైన లోయలు, మెలికలు తిరిగే నదులు. అది ఒక సహజమైన కోట.",
@@ -3455,13 +3737,6 @@
    "visual": "real archive picture: File:China - Emei Shan 9 - misty mountains (135961844).jpg",
    "shots": [
     {
-     "search": "File:China - Emei Shan 9 - misty mountains (135961844).jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right"
-    },
-    {
      "search": "File:China - Leshan 16 - river view (135958537).jpg",
      "sources": [
       "wikimedia"
@@ -3469,7 +3744,8 @@
      "motion": "zoom_out",
      "cue": "నదులు"
     }
-   ]
+   ],
+   "seed_beat": 96
   },
   {
    "narration": "ఎమెయ్ కొండ మీద, ఒక పాత గుడి లాంటి భవనమే గోదాము అయ్యింది.",
@@ -3503,7 +3779,8 @@
      },
      "clip_from": "still"
     }
-   ]
+   ],
+   "seed_beat": 97
   },
   {
    "narration": "ఎమెయ్ కొండ మీద ఆ గోదాము ఫోటో, పంతొమ్మిది వందల నలభై నాటిది. చుట్టూ దట్టమైన అడవి.",
@@ -3514,13 +3791,22 @@
    "visual": "real archive picture: File:China - Emei Shan 1 - lush misty forest (135959880).jpg",
    "shots": [
     {
-     "search": "File:China - Emei Shan 1 - lush misty forest (135959880).jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "misty forested mountain slopes with an old tiled temple roof among the trees",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "Mount Emei in Sichuan, west China",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 98
   },
   {
    "narration": "కాపలా ఉన్న వాళ్ళ కుటుంబాలు కూడా, అక్కడే చిన్న ఇళ్ళలో ఉండిపోయాయి.",
@@ -3544,15 +3830,9 @@
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
      "motion": "zoom_in"
-    },
-    {
-     "search": "File:China - Emei Shan 1 - lush misty forest (135959880).jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 99
   },
   {
    "narration": "వాళ్ళకి తుపాకీ పట్టడం కూడా రాదు. కానీ ఆ పెట్టెల్ని, ప్రాణం కంటే ఎక్కువగా చూసుకున్నారు.",
@@ -3579,7 +3859,8 @@
      "label": "GUARDIANS",
      "label_te": "కాపలాదారులు"
     }
-   ]
+   ],
+   "seed_beat": 100
   },
   {
    "narration": "ఏళ్ళు గడిచాయి. బయట యుద్ధం, లోపల నిశ్శబ్దం. పెట్టెలు మాత్రం కదలకుండా ఎదురుచూశాయి.",
@@ -3588,22 +3869,8 @@
    "search": "File:China - Emei Shan 9 - misty mountains (135961844).jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:China - Emei Shan 9 - misty mountains (135961844).jpg",
-   "shots": [
-    {
-     "search": "File:China - Emei Shan 9 - misty mountains (135961844).jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out"
-    },
-    {
-     "search": "File:China - Leshan 16 - river view (135958537).jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left"
-    }
-   ]
+   "shots": [],
+   "seed_beat": 101
   },
   {
    "narration": "చూడండి, వాళ్ళు వదిలి వచ్చిన బీజింగ్... ఎనిమిదేళ్ళు శత్రువు చేతిలోనే ఉంది.",
@@ -3614,13 +3881,22 @@
    "visual": "real archive picture: File:Forbidden City in snow.jpg",
    "shots": [
     {
-     "search": "File:Forbidden City in snow.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in"
+     "still": {
+      "subject": "misty forested mountain slopes with an old tiled temple roof among the trees",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "Mount Emei in Sichuan, west China",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 102
   },
   {
    "narration": "పంతొమ్మిది వందల నలభై ఐదు, ఆగస్టు. జపాన్ లొంగిపోయింది. యుద్ధం ముగిసింది. వాళ్ళ ఊపిరి కుదుటపడింది.",
@@ -3638,7 +3914,8 @@
      ],
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 103
   },
   {
    "narration": "పెట్టెలన్నీ ముందు చోంగ్‌చింగ్‌లో కలిశాయి. తర్వాత ఏడాది, మళ్ళీ నాన్జింగ్ చేరాయి.",
@@ -3719,11 +3996,12 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 104
   },
   {
-   "narration": "పదేళ్ళ పరుగు తర్వాత, వాళ్ళు లెక్క పెట్టారు. ఎన్ని పోయాయి? ఎన్ని పగిలాయి?",
-   "narration_roman": "Padhella parugu tharvaatha, vaallu lekka pettaaru. Enni poyaayi? Enni pagilaayi?",
+   "narration": "పదేళ్ళ పరుగు తర్వాత, మ్యూజియం స్టాఫ్ పెట్టెల్ని లెక్క పెట్టారు. ఎన్ని పోయాయి? ఎన్ని పగిలాయి?",
+   "narration_roman": "Padhella parugu tharvaatha, museum staff pettelni lekka pettaaru. Enni poyaayi? Enni pagilaayi?",
    "chapter": 4,
    "search": "File:Meridian Gate (Forbidden City) 2015 December.jpg",
    "visual_type": "ai_image",
@@ -3744,7 +4022,8 @@
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 105
   },
   {
    "narration": "మ్యూజియం సొంత మాట ప్రకారం... ఒక్కటి కూడా పోలేదు. ఒక్కటి కూడా పాడవలేదు.",
@@ -3767,7 +4046,8 @@
       "During this tumultuous decade of war and revolution, none of the treasures were lost or damaged, in spite of the incredible quantity of antiquities."
      ]
     }
-   }
+   },
+   "seed_beat": 106
   },
   {
    "narration": "ఒక అమెరికా మ్యూజియం కూడా, ఈ మాట ఎన్నోసార్లు వినిపిస్తుందని రాసింది. నమ్మలేకపోతున్నారా? లెక్క అదే.",
@@ -3778,13 +4058,22 @@
    "visual": "real archive picture: File:National Palace Treasure Crates 1930s.jpg",
    "shots": [
     {
-     "search": "File:National Palace Treasure Crates 1930s.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right"
+     "still": {
+      "subject": "misty forested mountain slopes with an old tiled temple roof among the trees",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "Mount Emei in Sichuan, west China",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 107
   },
   {
    "narration": "కానీ కథ ఇక్కడితో ఆగలేదు. చైనాలో ఇంకో యుద్ధం మొదలైంది, సొంత దేశంలోనే.",
@@ -3795,13 +4084,22 @@
    "visual": "real archive picture: File:Shanghai Harbor 1937.jpg",
    "shots": [
     {
-     "search": "File:Shanghai Harbor 1937.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out"
+     "still": {
+      "subject": "a grey sea horizon at dusk with low clouds",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "the open sea off the coast of south China",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 108
   },
   {
    "narration": "పంతొమ్మిది వందల నలభై ఎనిమిది చివర్లో, ఓడిపోతున్న ప్రభుత్వం ఒక నిర్ణయం తీసుకుంది.",
@@ -3826,7 +4124,8 @@
      },
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 109
   },
   {
    "narration": "బెస్ట్ వస్తువుల్ని ఎంచి, సముద్రం అవతల ఉన్న తైవాన్ దీవికి పంపాలి.",
@@ -3882,7 +4181,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 110
   },
   {
    "narration": "నలభై తొమ్మిది మొదట్లో కూడా, ఓడలు సముద్రం దాటుతూనే ఉన్నాయి.",
@@ -3917,7 +4217,8 @@
      "clip_from": "still",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 111
   },
   {
    "narration": "దాదాపు మూడు వేల పెట్టెలు. అంటే మొత్తంలో దాదాపు ఐదో వంతు.",
@@ -3945,11 +4246,12 @@
     }
    },
    "callout": "2,972",
-   "callout_sub": "పెట్టెలు తైవాన్‌కి"
+   "callout_sub": "పెట్టెలు తైవాన్‌కి",
+   "seed_beat": 112
   },
   {
-   "narration": "అంటే ప్రతి ఐదు పెట్టెల్లో ఒకటి, బీజింగ్‌కి తిరిగి రానేలేదు.",
-   "narration_roman": "Ante prathi aidhu pettello okati, Beijing ki thirigi raanelehdhu.",
+   "narration": "అంటే ప్రతి ఐదు పెట్టెల్లో ఒకటి, బీజింగ్‌కి తిరిగి రానేలేదు. మరి అవి ఇప్పుడు ఎక్కడ?",
+   "narration_roman": "Ante prathi aidhu pettello okati, Beijing ki thirigi raanele dhu. Mari avi ippudu ekkada?",
    "chapter": 5,
    "search": "File:Meridian Gate (Forbidden City) 2015 December.jpg",
    "visual_type": "ai_image",
@@ -3963,7 +4265,8 @@
      ],
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 113
   },
   {
    "narration": "తైవాన్‌లో ముందు ఒక చక్కెర ఫ్యాక్టరీ గోదాములో. తర్వాత, వాటి కోసమే కట్టిన స్టోర్లలో.",
@@ -3988,7 +4291,8 @@
      "motion": "pan_left",
      "cue": "స్టోర్లలో"
     }
-   ]
+   ],
+   "seed_beat": 114
   },
   {
    "narration": "పంతొమ్మిది వందల అరవై ఐదులో, తైపేలో వాటికి కొత్త మ్యూజియం తెరిచారు.",
@@ -4004,16 +4308,9 @@
       "wikimedia"
      ],
      "motion": "zoom_in"
-    },
-    {
-     "search": "File:National Palace Museum 2026 6K.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right",
-     "cue": "మ్యూజియం"
     }
-   ]
+   ],
+   "seed_beat": 115
   },
   {
    "narration": "మిగిలినవి? పదివేలకు పైగా పెట్టెలు, యాభై ఎనిమిది కల్లా బీజింగ్ తిరిగి వెళ్ళాయి.",
@@ -4022,22 +4319,8 @@
    "search": "File:Meridian Gate (Forbidden City) 2015 December.jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Meridian Gate (Forbidden City) 2015 December.jpg",
-   "shots": [
-    {
-     "search": "File:Meridian Gate (Forbidden City) 2015 December.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out"
-    },
-    {
-     "search": "File:Gugong Wumen September 1984.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left"
-    }
-   ]
+   "shots": [],
+   "seed_beat": 116
   },
   {
    "narration": "రెండు వేల రెండొందల ఇరవై ఒక్క పెట్టెలు మాత్రం, నాన్జింగ్‌లోనే ఉండిపోయాయి.",
@@ -4048,15 +4331,24 @@
    "visual": "real archive picture: File:1936 in Nanjing,20251227.jpg",
    "shots": [
     {
-     "search": "File:1936 in Nanjing,20251227.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in"
+     "still": {
+      "subject": "a grey sea horizon at dusk with low clouds",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "the open sea off the coast of south China",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "pan_right"
     }
    ],
    "callout": "2,221",
-   "callout_sub": "పెట్టెలు నాన్జింగ్‌లో"
+   "callout_sub": "పెట్టెలు నాన్జింగ్‌లో",
+   "seed_beat": 117
   },
   {
    "narration": "అవి ఇప్పుడు, నాన్జింగ్ మ్యూజియం ఖజానాలో ముఖ్యమైన భాగం.",
@@ -4067,13 +4359,22 @@
    "visual": "real archive picture: File:19360415 in Nanjing,01.jpg",
    "shots": [
     {
-     "search": "File:19360415 in Nanjing,01.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right"
+     "still": {
+      "subject": "a grey sea horizon at dusk with low clouds",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "the open sea off the coast of south China",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 118
   },
   {
    "narration": "ఒకే ఖజానా... ఇప్పుడు మూడు నగరాల్లో. బీజింగ్, తైపే, నాన్జింగ్.",
@@ -4127,7 +4428,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 119
   },
   {
    "narration": "బీజింగ్‌లో ఒక ప్యాలెస్ మ్యూజియం. సముద్రం అవతల, ఇంకో ప్యాలెస్ మ్యూజియం.",
@@ -4140,15 +4442,16 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "File:Meridian Gate (Forbidden City) 2015 December.jpg",
+      "search": "File:Meridian Gate 1, Forbidden City, Beijing.jpg",
       "label": "BEIJING"
      },
      "right": {
-      "search": "File:National Palace Museum, Taipei, Taiwan 2023.jpg",
+      "search": "File:Taiwan's National Palace Museum.jpg",
       "label": "TAIPEI"
      }
     }
-   }
+   },
+   "seed_beat": 120
   },
   {
    "narration": "నా జీలియాంగ్ కూడా, ఆ పెట్టెలతో పాటే సముద్రం దాటాడు.",
@@ -4159,13 +4462,22 @@
    "visual": "real archive picture: File:Members of the Joint Administration at the newly constructed cave storage.jpg",
    "shots": [
     {
-     "search": "File:Members of the Joint Administration at the newly constructed cave storage.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right"
+     "still": {
+      "subject": "a grey sea horizon at dusk with low clouds",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "the open sea off the coast of south China",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 121
   },
   {
    "narration": "వెళ్ళినవాళ్ళు అనుకున్నది, కొన్నాళ్ళే అని. కానీ ఆ దూరం, ఇప్పటికీ తీరలేదు.",
@@ -4176,13 +4488,22 @@
    "visual": "real archive picture: File:National Palace Museum, Taipei, Taiwan 2023.jpg",
    "shots": [
     {
-     "search": "File:National Palace Museum, Taipei, Taiwan 2023.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a grey sea horizon at dusk with low clouds",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "the open sea off the coast of south China",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 122
   },
   {
    "narration": "ఆ ఖజానా ఇప్పటికీ ఒక్కటి కాలేదు. ఎప్పటికైనా కలుస్తుందా? ఎవరికీ తెలియదు.",
@@ -4191,22 +4512,8 @@
    "search": "File:National Palace Museum 2026 6K.jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:National Palace Museum 2026 6K.jpg",
-   "shots": [
-    {
-     "search": "File:National Palace Museum 2026 6K.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out"
-    },
-    {
-     "search": "File:Meridian Gate in snow (20220213153145).jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left"
-    }
-   ]
+   "shots": [],
+   "seed_beat": 123
   },
   {
    "narration": "ఇప్పుడు ఆ ప్రయాణం మీదే, మ్యూజియంలలో ఎగ్జిబిషన్లు పెడుతున్నారు. ఆ పాత పెట్టెలే అక్కడ ఎగ్జిబిట్స్.",
@@ -4241,7 +4548,8 @@
      "clip_from": "still",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 124
   },
   {
    "narration": "రెండు వేల ఇరవై ఒకటిలో, చోంగ్‌చింగ్‌లోని ఆ పాత స్వీడన్ గోదామే, ఒక మెమోరియల్ అయ్యింది.",
@@ -4252,13 +4560,22 @@
    "visual": "real archive picture: File:Upstream on the Yangtze Gorge about 2004 before the dam.jpg",
    "shots": [
     {
-     "search": "File:Upstream on the Yangtze Gorge about 2004 before the dam.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out"
+     "still": {
+      "subject": "an old wooden crate with iron corner bands in a quiet dark museum gallery",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "a modern dark museum gallery",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 125
   },
   {
    "narration": "వేల కిలోమీటర్ల ఆ ప్రయాణం, ఒక అద్భుతం అని... ఇప్పటి మ్యూజియం డైరెక్టర్ అన్నారు.",
@@ -4269,13 +4586,22 @@
    "visual": "real archive picture: File:Meridian Gate in snow (20220213153145).jpg",
    "shots": [
     {
-     "search": "File:Meridian Gate in snow (20220213153145).jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left"
+     "still": {
+      "subject": "an old wooden crate with iron corner bands in a quiet dark museum gallery",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "a modern dark museum gallery",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 126
   },
   {
    "narration": "ఆ ఖజానాని కాపాడింది సైనికులు కాదు. కాగితం, దూది, ఓపిక ఉన్న మ్యూజియం ఉద్యోగులు.",
@@ -4283,23 +4609,36 @@
    "chapter": 6,
    "search": "File:National Palace Treasure Crates 1930s.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:National Palace Treasure Crates 1930s.jpg",
-   "shots": [
-    {
-     "search": "File:National Palace Treasure Crates 1930s.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right"
-    },
-    {
-     "search": "File:19360415 in Nanjing,01.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "WHO SAVED IT?",
+     "items": [
+      {
+       "text": "సైనికులు",
+       "ok": false,
+       "at": 0.6
+      },
+      {
+       "text": "కాగితం",
+       "ok": true,
+       "at": 1.8
+      },
+      {
+       "text": "దూది",
+       "ok": true,
+       "at": 2.4
+      },
+      {
+       "text": "ఓపిక",
+       "ok": true,
+       "at": 3.0
+      }
+     ]
     }
-   ]
+   },
+   "seed_beat": 127
   },
   {
    "narration": "ఒక దేశం భూమిని పోగొట్టుకోవచ్చు. కానీ తన జ్ఞాపకాన్ని కాపాడుకుంటే, మళ్ళీ లేచి నిలబడుతుంది.",
@@ -4308,22 +4647,8 @@
    "search": "File:Meridian Gate (Forbidden City) 2015 December.jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Inside the Palace of Tranquil Longevity (Stone Drum Exhibition Hall) of the Palace Museum, 20",
-   "shots": [
-    {
-     "search": "File:Inside the Palace of Tranquil Longevity (Stone Drum Exhibition Hall) of the Palace Museum, 2017-05-21.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left"
-    },
-    {
-     "search": "File:Jade cabbage, Qing dynasty.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in"
-    }
-   ]
+   "shots": [],
+   "seed_beat": 128
   },
   {
    "narration": "మొఘల్ ఖజానాతో పోల్చిన ఆ సంపద, ఈ రోజు నిలిచి ఉందంటే... కారణం కొన్ని పెట్టెలు, కొంతమంది మనుషులు.",
@@ -4332,22 +4657,8 @@
    "search": "File:National Palace Treasure Crates 1930s.jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:National Palace Treasure Crates 1930s.jpg",
-   "shots": [
-    {
-     "search": "File:National Palace Treasure Crates 1930s.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right"
-    },
-    {
-     "search": "File:Gugong Wumen September 1984.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out"
-    }
-   ]
+   "shots": [],
+   "seed_beat": 129
   },
   {
    "narration": "మన గుళ్ళూ, మన శాసనాలూ కూడా అలాంటి జ్ఞాపకాలే. వాటిని మనం ఎలా కాపాడుకుంటున్నాం?",
@@ -4363,9 +4674,10 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 130
   },
   {
    "narration": "ప్రపంచం దాచిన ఇలాంటి నిజమైన కథల కోసం, మన ఛానెల్‌ని సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -4376,13 +4688,22 @@
    "visual": "real archive picture: File:Meridian Gate in snow (20220213153145).jpg",
    "shots": [
     {
-     "search": "File:Meridian Gate in snow (20220213153145).jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out"
+     "still": {
+      "subject": "an old wooden crate with iron corner bands in a quiet dark museum gallery",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "a modern dark museum gallery",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 131
   },
   {
    "narration": "ఆ ఇరవై వేల పెట్టెల్లో, మీరు ఏ ఒక్కదాన్ని తెరిచి చూడాలనుకుంటారు? కామెంట్‌లో చెప్పండి.",
@@ -4393,13 +4714,22 @@
    "visual": "real archive picture: File:National Palace Treasure Crates 1930s.jpg",
    "shots": [
     {
-     "search": "File:National Palace Treasure Crates 1930s.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left"
+     "still": {
+      "subject": "an old wooden crate with iron corner bands in a quiet dark museum gallery",
+      "moment": "a quiet still moment",
+      "people": "no people visible",
+      "setting": "a modern dark museum gallery",
+      "weather": "cold dry winter air",
+      "light": "soft natural light",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
+      "details": "natural textures, soft shadows",
+      "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
+     },
+     "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 132
   }
  ]
 }

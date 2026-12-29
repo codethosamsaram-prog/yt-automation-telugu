@@ -96,24 +96,25 @@ b.beat("night", "ఒక రాత్రంతా... ఒక రాజభవనం
                    "a slow push in towards the carts, the light stays steady to the end",
                    "slow push in", "only the lantern flames and their light move; carts and crates stay still",
                    "wind, a lantern creaking"), hero=True, frm="still", light=NIGHT)], search=P_GATE_SNOW)
-b.beat("guards", "రోడ్డు పొడవునా, తుపాకులు పట్టిన సైనికులు. మామూలు జనానికి, ఆ దారిలో నో ఎంట్రీ.",
-       "Roddu podavunaa, thupaakulu pattina sainikulu. Maamuulu janaaniki, aa dhaarilo no entry.", 0,
-       [b.ai("a long empty old city road at night lined on both sides by soldiers standing in a row, seen from far behind",
-             "the soldiers standing still while carts roll past in the distance", "padded winter uniforms, rifles on shoulders, "
-             "lanterns, a city wall", "high wide shot, 35 mm lens", people="1930s Chinese soldiers in padded winter uniforms "
-             "seen from far behind, no faces", setting="a wide old Beijing street of the 1930s beside a high red city wall",
-             light=NIGHT, cue="సైనికులు"),
-        b.photo(P_GATE_OLD)])
+b.beat("law", "ఆ రాత్రి ఎనిమిదికి, స్టేషన్ దాకా ఉన్న రోడ్డు మొత్తం మార్షల్ లా కిందకి వెళ్ళింది.",
+       "Aa raathri enimidhiki, station dhaakaa unna roddu mottham martial law kindhaki vellindhi.", 0,
+       scene=doc("Journey to the South: How China Saved Its Most Precious Artifacts", SIX1, "MARTIAL LAW",
+                 ["At 8 that night, the road from Tiananmen Square through the Great Qing Gate to Zhengyangmen West Train "
+                  "Station was put under martial law."],
+                 "At 8 that night, the road from Tiananmen Square through the Great Qing Gate to Zhengyangmen West Train "
+                 "Station was put under martial law.",
+                 style="news", outlet="Sixth Tone", date="2 Oct 2020"), search=P_GATE_OLD)
 b.beat("time33", "అప్పటి టైమ్ మేగజైన్ రాసింది, ఆ ఒక్క రాత్రే మూడు వేల పెట్టెలు వెళ్ళాయని.",
        "Appati Time magazine raasindhi, aa okka raathre moodu vela pettelu vellaayani.", 0,
-       scene=doc("Art: Forbidden City", TIME33, "ONE NIGHT, 3,000 CASES",
-                 ["Troops with fixed bayonets lined the road.",
-                  "Three thousand separate cases went that night, 882 more went the next day."],
-                 "Three thousand separate cases went that night, 882 more went the next day.",
-                 style="news", outlet="TIME", date="20 Feb 1933"), search=P_GATE_OLD)
+       [b.photo(P_GATE84), b.ai(f"{CRATE} piled high on a long line of handcarts in a dark street", "the line of carts stretching away",
+                                 "lanterns on poles, frost, rope", "high wide shot, 28 mm lens", setting="a wide old Beijing street of the 1930s",
+                                 light=NIGHT, cue="మూడు")])
 b.beat("mogul", "అదే మేగజైన్, అంత పెద్ద ఖజానా... మన మొఘల్ సామ్రాజ్యం తర్వాత, ప్రపంచం చూడలేదని రాసింది.",
        "Adhe magazine, antha pedhdha khajaanaa... mana Mughal saamraajyam tharvaatha, prapancham chuudaledhani raasindhi.", 0,
-       [b.photo(P_GATE84), b.photo(P_CABBAGE, cue="ఖజానా")])
+       [b.photo(P_CABBAGE)])
+b.beat("humble", "నమ్మడం కష్టమే... రండి, ఈ ప్రయాణాన్ని మీతో కలిసి నేనూ ఒక్కో అడుగు వెంబడిస్తాను.",
+       "Nammadam kashtame... randi, ee prayaanaanni meetho kalisi nenuu okko adugu vembadisthaanu.", 0,
+       [b.photo(P_GATE_SNOW), b.photo(P_WALL_SNOW)])
 b.beat("whatin", "వాటిలో ఉన్నది డబ్బు కాదు. వందల ఏళ్ళ నాటి పెయింటింగ్స్, పింగాణీ, కంచు పాత్రలు.",
        "Vaatilo unnadhi dabbu kaadhu. Vandhala ella naati paintings, pingaani, kanchu paathralu.", 0,
        [b.ai("an old Chinese porcelain vase and a bronze ritual vessel resting on cotton inside an open wooden crate",
@@ -123,12 +124,10 @@ b.beat("whatin", "వాటిలో ఉన్నది డబ్బు కా�
 b.beat("decade", "అది మొదలు మాత్రమే. ఆ పెట్టెలు పదేళ్ళకు పైగా, ఒక్క చోట ఆగకుండా పరిగెడుతూనే ఉన్నాయి.",
        "Adhi modhalu maathrame. Aa pettelu padhellaku paigaa, okka chota aagakundaa parigeduthune unnaayi.", 0,
        [b.photo(P_CRATES), b.film("old steam train", P_HARBOR)])
-b.beat("humble", "నమ్మడం కష్టమే... రండి, ఈ ప్రయాణాన్ని మీతో కలిసి నేనూ ఒక్కో అడుగు వెంబడిస్తాను.",
-       "Nammadam kashtame... randi, ee prayaanaanni meetho kalisi nenuu okko adugu vembadisthaanu.", 0,
-       [b.photo(P_GATE_SNOW), b.photo(P_WALL_SNOW)])
 b.beat("ways", "రైళ్ళలో, చిన్న పడవల్లో, లారీల్లో. మంచు కొండల మీదుగా, నదుల మీదుగా.",
        "Raillalo, chinna padavallo, laareello. Manchu kondala meedhugaa, nadhula meedhugaa.", 0,
-       [b.film("yangtze river gorge boat", P_GORGE), b.photo(P_CRATES, cue="లారీల్లో")])
+       scene=geomap([(BEIJING, "BEIJING", 0.3), (SHANGHAI, "SHANGHAI", 0.9), (NANJING, "NANJING", 1.5), (LESHAN, "SICHUAN", 2.4),
+                     (TAIPEI, "TAIWAN", 3.2)], [(BEIJING, SHANGHAI, 0.6), (NANJING, LESHAN, 2.0)]), search=P_GORGE)
 b.beat("bombs", "వెనకాలే బాంబులు. ముందు తెలియని దారి. ఆగితే, అంతా అయిపోతుంది.", "Venakaale baambulu. Mundhu theliyani dhaari. Aagithe, anthaa ayipothundhi.", 0,
        [b.ai("a dark winding mountain road at dusk with distant smoke rising over the hills behind it", "the empty road ahead",
              "mud, rocks, a broken wooden bridge rail", "wide shot, 28 mm lens",
@@ -159,7 +158,7 @@ b.beat("museum", "రాజులు పోయాక, ఆ భవనం ఒక �
 b.beat("count", "లోపల దాదాపు పద్దెనిమిది లక్షల వస్తువులు. అంటే రోజుకు వెయ్యి చూసినా, ఐదేళ్ళు పడుతుంది.",
        "Lopala dhaadhaapu padhdhenimidhi lakshala vasthuvulu. Ante rojuku veyyi chuusinaa, aidhellu padathundhi.", 1,
        scene=check("THE PALACE MUSEUM, 1925", ("18 లక్షల వస్తువులు", True, 0.8), ("రోజుకు వెయ్యి", True, 2.2),
-                   ("ఐదేళ్ళు", True, 3.6)), search=P_GATE, callout="1.86 MILLION", callout_sub="వస్తువులు")
+                   ("ఐదేళ్ళు", True, 3.6)), search=P_GATE, callout="18 LAKH", callout_sub="వస్తువులు")
 b.beat("war", "కానీ బయట, ఒక పెద్ద యుద్ధం మెల్లగా దగ్గర పడుతోంది.", "Kaani bayata, oka pedhdha yudhdham mellagaa dhaggara paduthondhi.", 1,
        [b.ai("dark storm clouds gathering over the yellow roofs of a vast palace", "the first wind before the storm",
              "roof dragons, crows in the sky", "wide shot, 24 mm lens", weather="heavy grey storm clouds",
@@ -193,10 +192,8 @@ b.beat("decide", "అప్పుడు ఒక పెద్ద నిర్ణ�
              setting="a 1930s office inside an old Chinese palace hall", light="warm lamp light")])
 b.beat("fears", "కానీ అందరూ ఒప్పుకోలేదు. దారిలో పగిలిపోతే? ఎవరైనా అమ్మేస్తే? పోగొట్టుకుంటే?",
        "Kaani andharuu oppukoledhu. Dhaarilo pagilipothe? Evaraina ammesthe? Pogottukunte?", 1,
-       [b.ai("a crowd of people at a city gate holding paper banners, seen from far behind", "the crowd standing in the cold",
-             "padded jackets, felt hats, blank paper banners", "high wide shot, 35 mm lens",
-             people="1930s Beijing townspeople in padded jackets seen from far behind, no faces",
-             setting="an old Beijing city gate of the 1930s", label="PROTESTS", te="నిరసనలు")])
+       scene=check("THE FEARS", ("పగిలిపోతే?", False, 1.0), ("అమ్మేస్తే?", False, 1.8), ("పోగొట్టుకుంటే?", False, 2.6)),
+       search=P_GATE)
 b.beat("antiques", "దేశం కోసం ప్రాణాలు ఇస్తుంటే, పాత సామాన్ల కోసం ఇంత హడావుడా అని... కొందరు నిలదీశారు.",
        "Dhesham kosam praanaalu isthunte, paatha saamaanla kosam intha hadaavudaa ani... kondharu niladheeshaaru.", 1,
        [b.ai("an old printed newspaper page lying on a wooden table beside a cup of tea", "steam rising from the tea",
@@ -356,8 +353,8 @@ b.beat("onehit", "అన్నీ ఒక్క చోట ఉంటే, ఒక్
        [b.ai(f"{CRATE} split into three separate groups on a wide riverside wharf", "porters moving the three groups apart",
              "ropes, a gangplank, a river barge", "high wide shot, 28 mm lens", people=PORTERS,
              setting="a 1930s Yangtze riverside wharf with wooden barges", weather="grey river mist", light="flat grey light")])
-b.beat("library", "దక్షిణ దారి పెట్టెల్ని, చాంగ్షా అనే ఊళ్ళో... ఒక యూనివర్సిటీ లైబ్రరీ కింద దాచారు.",
-       "Dhakshina dhaari pettelni, Changsha ane oollo... oka university library kindha dhaachaaru.", 3,
+b.beat("library", "దక్షిణానికి వెళ్ళిన ఖజానాని, ఒక యూనివర్సిటీ లైబ్రరీ కింద దాచారు. ఆ ఊరు, చాంగ్షా.",
+       "Dhakshinaaniki vellina khajaanaani, oka university library kindha dhaachaaru. Aa ooru, Changsha.", 3,
        [b.ai("a grand 1930s university library building with tall stone columns at the front", "students' bicycles by the steps",
              "four tall stone columns, wide steps, trees", "wide shot, 24 mm lens",
              setting="a 1930s university campus in Changsha, south China, at the foot of a green hill", light="soft afternoon light",
@@ -384,12 +381,14 @@ b.beat("columns", "ఇప్పుడు అక్కడ, నాలుగు ర
        [b.ai("four weathered Ionic stone columns standing on a quiet green campus lawn", "students walking past far away",
              "moss on the stone, trees, a path", "medium shot, 50 mm lens", setting="a modern Chinese university campus with trees",
              light="soft daylight", people="students seen from far away, no faces")])
-b.beat("chill", "ఇంకొన్ని రోజులు ఆలస్యం అయ్యుంటే, ఏమయ్యేదో ఆలోచిస్తేనే ఒళ్ళు జలదరిస్తుంది.",
-       "Inkonni rojulu aalasyam ayyunte, emayyedho aalochisthene ollu jaladharisthundhi.", 3,
+b.beat("chill", "ఇంకొన్ని రోజులు ఆలస్యం అయ్యుంటే, ఒళ్ళు జలదరిస్తుంది. మరి ఆ పెట్టెలు తర్వాత ఎక్కడ దాక్కున్నాయి?",
+       "Inkonni rojulu aalasyam ayyunte, ollu jaladharisthundhi. Mari aa pettelu tharvaatha ekkada dhaakkunnaayi?", 3,
        [b.photo(P_EMEI)])
 b.beat("9331", "రెండో దారి అన్నిటికంటే పెద్దది. తొమ్మిది వేల మూడొందలకు పైగా పెట్టెలు, నది పడవల్లో.",
        "Rendo dhaari annitikante pedhdhadhi. Thommidhi vela moodondhalaku paigaa pettelu, nadhi padavallo.", 3,
-       [b.photo(P_GORGE), b.photo(P_WUGORGE, cue="పడవల్లో")], callout="9,331", callout_sub="పెట్టెలు")
+       scene=geomap([(NANJING, "NANJING", 0.3), ([111.29, 30.69], "YICHANG", 1.4), (CHONGQING, "CHONGQING", 2.4)],
+                    [(NANJING, [111.29, 30.69], 0.9), ([111.29, 30.69], CHONGQING, 1.9)]), search=P_GORGE,
+       callout="9,331", callout_sub="పెట్టెలు")
 b.beat("upriver", "యాంగ్సీ నది మీద, పైకి... ఇంకా పైకి... కొండల మధ్యకి.",
        "Yangtze nadhi meedha, paiki... inkaa paiki... kondala madhyaki.", 3,
        [b.ai("an old wooden river steamer with crates on its deck moving slowly through a narrow misty river gorge",
@@ -403,7 +402,7 @@ b.beat("upriver", "యాంగ్సీ నది మీద, పైకి... �
              hero=True, frm="still")])
 b.beat("nanjingfall", "అవి వెళ్ళిన కొన్ని వారాలకే, షాంఘై పడిపోయింది. నాన్జింగ్ కూడా శత్రువు చేతిలో పడింది.",
        "Avi vellina konni vaaraalake, Shanghai padipoyindhi. Nanjing kuudaa shathruvu chethilo padindhi.", 3,
-       [b.photo(P_HARBOR), b.photo(P_NJ1)])
+       [b.photo(P_WUGORGE), b.photo(P_NJ1)])
 b.beat("massacre", "అక్కడ జరిగిన దారుణం, చరిత్రలో నాన్జింగ్ మారణకాండగా మిగిలిపోయింది.",
        "Akkada jarigina dhaarunam, charithralo Nanjing maaranakaandagaa migilipoyindhi.", 3,
        [b.ai("an empty old city gate in grey winter light with fallen leaves on the stones", "the gate standing silent",
@@ -416,8 +415,8 @@ b.beat("swedish", "పడవలు చోంగ్‌చింగ్ నగర�
              setting="a hilly Chinese river city of the 1930s on the Yangtze, old brick warehouses on the bank",
              weather="thick river fog", light="soft grey light"),
         b.photo(P_GORGE04)])
-b.beat("flag", "చోంగ్‌చింగ్‌లో ఆ గోదాము పైకప్పు మీద, ఒక స్వీడన్ జెండా ఎందుకు పెట్టారు?",
-       "Chongqing lo aa godhaamu paikappu meedha, oka Sweden jenda endhuku pettaaru?", 3,
+b.beat("flag", "ఒక గోదాము పైకప్పు మీద, స్వీడన్ జెండా పరిచారు. ఎందుకు?",
+       "Oka godhaamu paikappu meedha, Sweden jenda parichaaru. Endhuku?", 3,
        [b.ai("a large plain blue cloth with a yellow cross laid flat on a warehouse roof, seen from above", "the cloth stirring in the wind",
              "old roof tiles, a river below", "high top-down shot, 35 mm lens",
              setting="the roof of an old brick riverside warehouse in a hilly Chinese city", light="soft grey light",
@@ -428,8 +427,8 @@ b.beat("neutral", "యుద్ధంలో స్వీడన్ ఎవరి �
 b.beat("leshanmove", "కానీ బాంబులు ఆ నగరాన్ని వదల్లేదు. పెట్టెలు మళ్ళీ కదిలాయి, లేషాన్ వైపు.",
        "Kaani baambulu aa nagaraanni vadhalledhu. Pettelu malli kadhilaayi, Leshan vaipu.", 3,
        scene=geomap([(CHONGQING, "CHONGQING", 0.3), (LESHAN, "LESHAN", 1.8)], [(CHONGQING, LESHAN, 1.0)]), search=P_LESHAN)
-b.beat("smallboats", "ఈసారి పెద్ద ఓడలు దొరకలేదు. చిన్న చెక్క పడవల్లో, విడతలు విడతలుగా తీసుకెళ్ళారు.",
-       "Eesaari pedhdha odalu dhorakaledhu. Chinna chekka padavallo, vidathalu vidathalugaa theesukellaaru.", 3,
+b.beat("smallboats", "పెద్ద ఓడలు దొరకలేదు. చిన్న చెక్క పడవల్లో, విడతలుగా తీసుకెళ్ళారు. అక్కడైనా అవి సేఫ్‌గా ఉన్నాయా?",
+       "Pedhdha odalu dhorakaledhu. Chinna chekka padavallo, vidathalugaa theesukellaaru. Akkadainaa avi safe gaa unnaayaa?", 3,
        [b.film("wooden boat river china", P_LESHAN2), b.photo(P_LESHAN)])
 b.beat("north", "మూడో దారి, అన్నిటికంటే భయంకరమైనది. ఏడు వేలకు పైగా పెట్టెలు, రైలులో.",
        "Moodo dhaari, annitikante bhayankaramainadhi. Edu velaku paigaa pettelu, railulo.", 3,
@@ -443,6 +442,15 @@ b.beat("baoji", "పట్టాలు ఎక్కడ ఆగిపోయాయ�
        "Pattaalu ekkada aagipoyaayo, akkada dhigaaru. Baoji ane ooru.", 3,
        scene=geomap([(NANJING, "NANJING", 0.2), (BAOJI, "BAOJI", 1.6), (HANZHONG, "HANZHONG", 2.6)],
                     [(NANJING, BAOJI, 0.9), (BAOJI, HANZHONG, 2.2)]), search=P_CRATES)
+b.beat("na", "ఒక యువకుడు, ఖజానా లారీలతో మంచు కొండలు దాటాడు. పేరు, నా జీలియాంగ్.",
+       "Oka yuvakudu, khajaanaa laareelatho manchu kondalu dhaataadu. Peru, Na Zhiliang.", 3,
+       [b.photo(P_CRATES)], search="File:那志良.jpg")
+b.beat("nacourier", "మ్యూజియం స్టాఫ్‌లో ఒకడు. ఈ ప్రయాణంలో, ఎన్నో పెట్టెల్ని దగ్గరుండి గమ్యం చేర్చాడు.",
+       "Museum staff lo okadu. Ee prayaanamlo, enno pettelni dhaggarundi gamyam cherchaadu.", 3,
+       [b.ai("a young man in a long dark gown standing beside an old lorry loaded with crates, seen from far behind",
+             "him looking at the mountain road ahead", "crates under canvas, a muddy road", "wide shot from behind, 35 mm lens",
+             people="a young 1930s Chinese museum worker in a long dark gown, seen only from behind (a role, never a portrait)",
+             setting="a muddy mountain road in west China", light="soft grey light", label="NA ZHILIANG")])
 b.beat("lorries", "అక్కడి నుంచి లారీలు. మంచు కొండల మీదుగా, ఇరుకు దారుల్లో.",
        "Akkadi nunchi laareelu. Manchu kondala meedhugaa, iruku dhaarullo.", 3,
        [b.photo(P_CRATES), b.ai("an old 1930s lorry loaded with crates under canvas parked on a narrow snowy mountain road",
@@ -455,22 +463,14 @@ b.beat("lorries", "అక్కడి నుంచి లారీలు. మం
                                  frm="still", cue="మంచు")])
 b.beat("water", "కొండచరియలు విరిగిపడే దారులు. కొన్ని చోట్ల, లారీలు లోతైన నీళ్ళలోంచి వెళ్ళాయి.",
        "Kondachariyalu virigipade dhaarulu. Konni chotla, laareelu lothaina neellalonchi vellaayi.", 3,
-       [b.film("mountain river water", P_CRATES), b.photo(P_CRATES)])
+       scene=check("THE NORTH ROAD", ("మంచు కొండలు", True, 0.6), ("కొండచరియలు", True, 1.4), ("లోతైన నీళ్ళు", True, 2.4)),
+       search=P_CRATES)
 b.beat("ferry", "బ్రిడ్జిలు లేని నదుల్ని, లారీల్నే చిన్న పడవల మీద ఎక్కించి దాటించారు.",
        "Bridgelu leni nadhulni, laareelne chinna padavala meedha ekkinchi dhaatinchaaru.", 3,
        [b.ai("two old 1930s lorries with crates standing on a flat wooden ferry raft on a wide brown river", "the raft tied at the bank",
              "bamboo poles, ropes, muddy banks", "wide shot, 28 mm lens", people="boatmen in straw hats seen from far behind",
              setting="a wide brown river in west China with low green hills", weather="humid haze", light="soft grey light",
              label="NO BRIDGE", te="బ్రిడ్జి లేదు")])
-b.beat("na", "ఆ లారీల ముందు నిలబడిన, ఒక యువకుడి ఫోటో ఉంది. పేరు, నా జీలియాంగ్.",
-       "Aa laareela mundhu nilabadina, oka yuvakudi photo undhi. Peru, Na Zhiliang.", 3,
-       [b.photo(P_CRATES)], search="File:那志良.jpg")
-b.beat("nacourier", "మ్యూజియం స్టాఫ్‌లో ఒకడు. ఈ ప్రయాణంలో, ఎన్నో పెట్టెల్ని దగ్గరుండి గమ్యం చేర్చాడు.",
-       "Museum staff lo okadu. Ee prayaanamlo, enno pettelni dhaggarundi gamyam cherchaadu.", 3,
-       [b.ai("a young man in a long dark gown standing beside an old lorry loaded with crates, seen from far behind",
-             "him looking at the mountain road ahead", "crates under canvas, a muddy road", "wide shot from behind, 35 mm lens",
-             people="a young 1930s Chinese museum worker in a long dark gown, seen only from behind (a role, never a portrait)",
-             setting="a muddy mountain road in west China", light="soft grey light", label="NA ZHILIANG")])
 b.beat("father", "ఈ హడావుడిలో, ఆయన నాన్న చనిపోయారు. ఆ విషయం, గండం గడిచాకే ఆయనకి తెలిసింది.",
        "Ee hadaavudilo, aayana naanna chanipoyaaru. Aa vishayam, gandam gadichaake aayanaki thelisindhi.", 3,
        [b.ai("an unopened letter in a paper envelope lying on top of a wooden crate", "rain drops on the envelope",
@@ -519,8 +519,8 @@ b.beat("back", "పెట్టెలన్నీ ముందు చోంగ�
        "Pettelannee mundhu Chongqing lo kalishaayi. Tharvaatha edaadhi, malli Nanjing cheraayi.", 4,
        scene=geomap([(LESHAN, "LESHAN", 0.2), (CHONGQING, "CHONGQING", 1.0), (NANJING, "NANJING", 2.4)],
                     [(LESHAN, CHONGQING, 0.6), (CHONGQING, NANJING, 1.8)]), search=P_NJ)
-b.beat("count2", "పదేళ్ళ పరుగు తర్వాత, వాళ్ళు లెక్క పెట్టారు. ఎన్ని పోయాయి? ఎన్ని పగిలాయి?",
-       "Padhella parugu tharvaatha, vaallu lekka pettaaru. Enni poyaayi? Enni pagilaayi?", 4,
+b.beat("count2", "పదేళ్ళ పరుగు తర్వాత, మ్యూజియం స్టాఫ్ పెట్టెల్ని లెక్క పెట్టారు. ఎన్ని పోయాయి? ఎన్ని పగిలాయి?",
+       "Padhella parugu tharvaatha, museum staff pettelni lekka pettaaru. Enni poyaayi? Enni pagilaayi?", 4,
        [b.ai(f"{CRATE} in long rows, a man with a ledger walking between them, seen from far behind", "his lamp moving along the rows",
              "chalk numbers, ledgers, paper seals", "high wide shot, 28 mm lens", people=STAFF,
              setting="the long concrete museum storeroom in Nanjing, 1947", light="soft daylight from high windows")])
@@ -562,8 +562,8 @@ b.beat("3000", "దాదాపు మూడు వేల పెట్టెల�
        "Dhaadhaapu moodu vela pettelu. Ante motthamlo dhaadhaapu aidho vanthu.", 5,
        scene=check("TO TAIWAN, 1948-1949", ("2,972 పెట్టెలు", True, 0.6), ("ఐదో వంతు", True, 1.8)), search=P_NPM,
        callout="2,972", callout_sub="పెట్టెలు తైవాన్‌కి")
-b.beat("onein5", "అంటే ప్రతి ఐదు పెట్టెల్లో ఒకటి, బీజింగ్‌కి తిరిగి రానేలేదు.",
-       "Ante prathi aidhu pettello okati, Beijing ki thirigi raanelehdhu.", 5,
+b.beat("onein5", "అంటే ప్రతి ఐదు పెట్టెల్లో ఒకటి, బీజింగ్‌కి తిరిగి రానేలేదు. మరి అవి ఇప్పుడు ఎక్కడ?",
+       "Ante prathi aidhu pettello okati, Beijing ki thirigi raanele dhu. Mari avi ippudu ekkada?", 5,
        [b.photo(P_CAVE)], reveal=True)
 b.beat("sugar", "తైవాన్‌లో ముందు ఒక చక్కెర ఫ్యాక్టరీ గోదాములో. తర్వాత, వాటి కోసమే కట్టిన స్టోర్లలో.",
        "Taiwan lo mundhu oka chakkera factory godhaamulo. Tharvaatha, vaati kosame kattina storlalo.", 5,
@@ -582,7 +582,7 @@ b.beat("threecities", "ఒకే ఖజానా... ఇప్పుడు మూ
        scene=geomap([(BEIJING, "BEIJING", 0.4), (TAIPEI, "TAIPEI", 1.4), (NANJING, "NANJING", 2.4)]), search=P_NPM)
 b.beat("twomuseums", "బీజింగ్‌లో ఒక ప్యాలెస్ మ్యూజియం. సముద్రం అవతల, ఇంకో ప్యాలెస్ మ్యూజియం.",
        "Beijing lo oka Palace Museum. Samudhram avathala, inko Palace Museum.", 5,
-       scene=split(P_GATE, "BEIJING", P_NPM, "TAIPEI"), search=P_GATE)
+       scene=split("File:Meridian Gate 1, Forbidden City, Beijing.jpg", "BEIJING", "File:Taiwan's National Palace Museum.jpg", "TAIPEI"), search=P_GATE)
 b.beat("naTaiwan", "నా జీలియాంగ్ కూడా, ఆ పెట్టెలతో పాటే సముద్రం దాటాడు.",
        "Na Zhiliang kuudaa, aa pettelatho paate samudhram dhaataadu.", 5,
        [b.photo(P_CAVE)])
@@ -601,7 +601,8 @@ b.beat("exhibit", "ఇప్పుడు ఆ ప్రయాణం మీదే,
                    "slow push in", "only the dust moves; the crate stays still", "quiet room tone"), hero=True, frm="still")])
 b.beat("soldiers", "ఆ ఖజానాని కాపాడింది సైనికులు కాదు. కాగితం, దూది, ఓపిక ఉన్న మ్యూజియం ఉద్యోగులు.",
        "Aa khajaanaani kaapaadindhi sainikulu kaadhu. Kaagitham, dhoodhi, opika unna museum udhyogulu.", 6,
-       [b.photo(P_CRATES), b.photo(P_NJ1)])
+       scene=check("WHO SAVED IT?", ("సైనికులు", False, 0.6), ("కాగితం", True, 1.8), ("దూది", True, 2.4), ("ఓపిక", True, 3.0)),
+       search=P_CRATES)
 b.beat("thought", "ఒక దేశం భూమిని పోగొట్టుకోవచ్చు. కానీ తన జ్ఞాపకాన్ని కాపాడుకుంటే, మళ్ళీ లేచి నిలబడుతుంది.",
        "Oka dhesham bhoomini pogottukovachchu. Kaani thana gnaapakaanni kaapaadukunte, malli lechi nilabaduthundhi.", 6,
        [b.photo(P_DRUMHALL), b.photo(P_CABBAGE)])
@@ -651,7 +652,8 @@ I("first", "diplomacy", "అంటే యుద్ధం మధ్యలో క�
   [b.photo(P_SUFFOLK)], search=P_SUFFOLK2)
 I("second", "funds", "చేతిలో డబ్బులు చాలా తక్కువ. అయినా సిమెంట్ గోడలతో, గట్టి గోదాము కట్టించారు.",
   "Chethilo dabbulu chaalaa thakkuva. Ayinaa cement godalatho, gatti godhaamu kattinchaaru.",
-  [b.photo(P_NJ3)])
+  scene=check("NANJING STORE, 1936", ("డబ్బు తక్కువ", False, 0.6), ("సిమెంట్ గోడలు", True, 1.8), ("చైనాలో రెండోది", True, 2.8)),
+  search=P_NJ3)
 I("library", "maheng", "మ్యూజియం డైరెక్టర్ మా హెంగ్, దగ్గర్లోని కొండని తొలిచి, రాతి గదులు కట్టాలనుకున్నాడు.",
   "Museum director Ma Heng, dhaggarloni kondani tholichi, raathi gadhulu kattaalanukunnaadu.",
   [b.ai("a green forested hill above a river city with a small old pavilion near its top", "mist on the slopes",
@@ -663,8 +665,8 @@ I("moved", "guiyang", "ముందు గుయిలిన్, తర్వా
                 ([106.63, 26.65], "GUIYANG", 2.6)],
                [(NANJING, CHANGSHA, 0.6), (CHANGSHA, [110.29, 25.27], 1.4), ([110.29, 25.27], [106.63, 26.65], 2.2)]),
   search=P_EMEI2)
-I("ferry", "guangyuan", "ముప్పై తొమ్మిదిలో, వేల బుద్ధుల కొండ అనే రాతి గోడ పక్కనుంచి ఆ లారీలు వెళ్ళిన ఫోటో, ఇప్పటికీ ఉంది.",
-  "Muppai thommidhilo, vela budhdhula konda ane raathi goda pakkanunchi aa laareelu vellina photo, ippatikee undhi.",
+I("ferry", "guangyuan", "ముప్పై తొమ్మిదిలో తీసిన ఒక ఫోటో ఉంది. వేల బుద్ధుల కొండ పక్కనుంచి, ఆ లారీలు వెళ్తున్నాయి.",
+  "Muppai thommidhilo theesina oka photo undhi. Vela budhdhula konda pakkanunchi, aa laareelu velthunnaayi.",
   [b.photo(P_CRATES), b.ai("an old dirt road running along the foot of a tall cliff carved with rows of small niches", "a lorry far away on the road",
                             "a river below, rocks, dust", "wide shot, 28 mm lens",
                             setting="a cliff road in Guangyuan, north Sichuan, in the 1930s, the cliff full of small carved niches",
@@ -681,6 +683,15 @@ I("guards2", "waiting", "ఏళ్ళు గడిచాయి. బయట యు
 I("waiting", "occupied", "చూడండి, వాళ్ళు వదిలి వచ్చిన బీజింగ్... ఎనిమిదేళ్ళు శత్రువు చేతిలోనే ఉంది.",
   "Chuudandi, vaallu vadhili vachchina Beijing... enimidhellu shathruvu chethilone undhi.",
   [b.photo(P_WALL_SNOW)])
+I("neutral", "3694", "తొమ్మిది వేల పెట్టెల్లో, మూడు వేల ఆరొందలకు పైగా ఆ గోదాముల్లోనే ఉన్నాయి.",
+  "Thommidhi vela pettello, moodu vela aarondhalaku paigaa aa godhaamullone unnaayi.",
+  [b.ai(f"{CRATE} stacked to the roof beams inside an old brick riverside warehouse", "fog light through a high window",
+        "wooden beams, stone floor, chalk numbers", "wide shot, 24 mm lens",
+        setting="an old brick trading-company warehouse on the Yangtze bank in a hilly Chinese city", light="soft grey light",
+        label="3,694 CRATES")])
+I("3694", "nohit", "ఆ జెండా పని చేసింది. ఆ గోదాముల మీద, ఒక్క బాంబు కూడా పడలేదు.",
+  "Aa jenda pani chesindhi. Aa godhaamula meedha, okka baambu kuudaa padaledhu.",
+  [b.film("foggy river city", P_GORGE04)])
 I("2221", "njmuseum", "అవి ఇప్పుడు, నాన్జింగ్ మ్యూజియం ఖజానాలో ముఖ్యమైన భాగం.",
   "Avi ippudu, Nanjing museum khajaanaalo mukhyamaina bhaagam.",
   [b.photo(P_NJ1)])
@@ -702,13 +713,11 @@ C = b.claim
 claims = [
     C("On the night the first crates left the Forbidden City in February 1933, troops lined the road to the Peiping railway station, "
       "all other traffic was cut off and carts carried the cases all night; TIME counted about 3,000 cases that night and 882 the next day.",
-      "night guards time33 carts", "fact", [TIME33, SIX1, CD25],
-      "All night long gangs of coolies in ragged padded cotton clothing passed down that roadway dragging creaking carts and "
-      "wheelbarrows piled high with boxes and packing cases."),
-    C("TIME in 1933 called the Forbidden City treasure the greatest assemblage of treasure since the fall of the Mogul Empire in India.",
-      "mogul", "fact", [TIME33, BOW, DPM],
-      "it contained the greatest assemblage of treasure: gold, jade, precious stone, porcelain, ancient paintings, carvings, that "
-      "the world has seen since the fall of the Mogul Empire in India."),
+      "night law time33 carts", "fact", [TIME33, SIX1, CD25],
+      "At 8 that night, the road from Tiananmen Square through the Great Qing Gate to Zhengyangmen West Train Station was put "
+      "under martial law."),
+    C("TIME (20 Feb 1933, opened by hand; it refuses scripted readers) wrote that the Forbidden City \"contained the greatest assemblage of treasure: gold, jade, precious stone, porcelain, ancient paintings, carvings, that the world has seen since the fall of the Mogul Empire in India.\"",
+      "mogul", "fact", [TIME33, BOW, DPM]),
     C("The crates held ancient books and documents, bronze, jade, ceramics, paintings and calligraphy; it took over a year to pack the "
       "selected artifacts into more than 13,000 wooden crates.",
       "whatin decade packyear", "fact", [SH, BOW, SIX1],
@@ -767,7 +776,7 @@ claims = [
       "four Ionic columns rise from the former site of the university library, destroyed in April 1938."),
     C("9,331 boxes went up the Yangtze to Chongqing on the middle route, on the way to the Sichuan stores; 3,694 of them were stored in warehouses of the Swedish firm "
       "Anderson, which flew a Swedish flag on its roof and was not bombed.",
-      "9331 upriver swedish flag neutral", "fact", [CDW2, SH, CDW3, PEO, SIX3],
+      "9331 upriver swedish flag neutral 3694 nohit", "fact", [CDW2, SH, CDW3, PEO, SIX3],
       "Consequently, 9,331 boxes of the cultural relics arrived in Chongqing that year through the middle route."),
     C("Within weeks Shanghai and Nanjing fell; Japanese troops sacked Nanjing in December 1937 (the Nanjing Massacre); Beijing was under Japanese occupation from 1937 to 1945.",
       "nanjingfall massacre fivedays occupied", "fact", [DUR, SIX3],
@@ -908,7 +917,42 @@ board["shorts"] = [
      "comment": "ఐదో వంతు పెట్టెలు ఎక్కడికి వెళ్ళాయో ఊహించగలరా?"},
 ]
 
+
+# one photo, one place: a photo already shown is dropped from a beat that has another shot, or swapped for a plain AI still
+POOL = {0: ("old wooden crates with iron bands stacked in a dark warehouse", PALACE),
+        1: ("a quiet corner of a vast palace courtyard with red walls and a bare winter tree", PALACE),
+        2: ("a busy 1930s river harbour with old steamships and wooden sampans in grey light", "the Huangpu river harbour of Shanghai in the 1930s"),
+        3: ("a narrow muddy mountain road winding through steep green hills in mist", "a mountain road in west China in the 1930s"),
+        4: ("misty forested mountain slopes with an old tiled temple roof among the trees", "Mount Emei in Sichuan, west China"),
+        5: ("a grey sea horizon at dusk with low clouds", "the open sea off the coast of south China"),
+        6: ("an old wooden crate with iron corner bands in a quiet dark museum gallery", "a modern dark museum gallery")}
+seen = set()
+for x in b.beats:
+    keep = []
+    for sh in x.get("shots") or []:
+        name = sh.get("search", "") if not sh.get("still") and not sh.get("footage") else ""
+        if name.startswith("File:"):
+            base = name.split("#")[0]
+            if base in seen:
+                if len(x["shots"]) > 1:
+                    continue
+                subj, sett = POOL[x["chapter"]]
+                sh = b.ai(subj, "a quiet still moment", "natural textures, soft shadows", "wide shot, 35 mm lens", setting=sett,
+                          light="soft natural light")
+            seen.add(base)
+        keep.append(sh)
+    if x.get("shots"):
+        x["shots"] = keep
+for x in b.beats:
+    sp = (x.get("scene") or {}).get("split")
+    if sp:
+        seen |= {sp["left"]["search"], sp["right"]["search"]}
+
 for x in b.beats:
     if len(x["search"]) > 80:
         x["search"] = P_GATE
 b.write(SLUG, board)
+
+# the warm mid-video ask + the WhatsApp line (CLAUDE.md: run once on the final script)
+import subprocess  # noqa: E402
+subprocess.run([sys.executable, "-m", "ytauto.cta", f"boards/queue/{SLUG}.json"], cwd=Path(__file__).resolve().parents[1], check=True)
