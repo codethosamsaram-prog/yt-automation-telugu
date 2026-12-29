@@ -173,6 +173,10 @@
    "48h": {
     "views": 1209,
     "age_h": 59
+   },
+   "7d": {
+    "views": 1228,
+    "age_h": 175
    }
   }
  },
@@ -406,6 +410,10 @@
    "24h": {
     "views": 78,
     "age_h": 24
+   },
+   "48h": {
+    "views": 224,
+    "age_h": 48
    }
   }
  },
@@ -457,7 +465,12 @@
   "title": "చిక్కు ప్రశ్నతో పెళ్లి గెలిచాడు! | Ghatotkacha's riddle wedding, Barbarika Telugu #Shorts",
   "short": true,
   "published": "2026-12-28T14:00:16Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 14,
+    "age_h": 24
+   }
+  }
  },
  "oKCQ3CvgMwk": {
   "title": "మనవడితోనే ఓడిన భీముడు?! | Bhima vs Barbarika Telugu #Shorts",
@@ -475,6 +488,12 @@
   "title": "తెగిన తల చూసిన దేవుడు! | What Barbarika's head saw Telugu #Shorts",
   "short": true,
   "published": "2026-12-29T10:30:03Z",
+  "marks": {}
+ },
+ "6rBpahs99Qk": {
+  "title": "నీళ్ళలో మునిగే సంగమేశ్వరం గుడి?! | Sangameswaram Temple Mystery Telugu",
+  "short": false,
+  "published": "2026-12-29T12:30:19Z",
   "marks": {}
  }
 }

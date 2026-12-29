@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T18:42+05:30",
+ "at": "2026-12-29T19:06+05:30",
  "subscribers": 34,
  "winners": [
   {
@@ -33,12 +33,6 @@
    "age_h": 169
   },
   {
-   "id": "mHRp9g4vtYE",
-   "title": "నందాదేవి కోపం కథ | The legend of Roopkund Telugu #Shorts",
-   "views": 1417,
-   "age_h": 169
-  },
-  {
    "id": "5a2dtXDDbyY",
    "title": "2 లక్షల టన్నుల రాయి ఎక్కడికి? | 200,000 tons of rock gone, Kailasa temple Telugu #Shorts",
    "views": 1354,
@@ -49,6 +43,12 @@
    "title": "చంద్రుడి మీద నిప్పుల సముద్రం! | Moon's Magma Ocean, Chandrayaan 3 Telugu #Shorts",
    "views": 1262,
    "age_h": 144
+  },
+  {
+   "id": "3-z3p8pLeMA",
+   "title": "12 ఏళ్ల పిల్లాడు పూర్తి చేసిన గుడి! | The Dharmapada legend, Konark Telugu #Shorts",
+   "views": 1228,
+   "age_h": 175
   }
  ],
  "linked": [
@@ -103,10 +103,10 @@
   "mxeiwPF98oo",
   "gYJh3MkCdL8",
   "7T0IYvpOoF4",
-  "mHRp9g4vtYE",
   "pasKRZGD__M",
   "7T0IYvpOoF4",
   "mHRp9g4vtYE",
+  "3-z3p8pLeMA",
   "c7xQTn-jqlA"
  ],
  "shorts": [
@@ -141,12 +141,6 @@
    "age_h": 169
   },
   {
-   "id": "mHRp9g4vtYE",
-   "title": "నందాదేవి కోపం కథ | The legend of Roopkund Telugu #Shorts",
-   "views": 1417,
-   "age_h": 169
-  },
-  {
    "id": "5a2dtXDDbyY",
    "title": "2 లక్షల టన్నుల రాయి ఎక్కడికి? | 200,000 tons of rock gone, Kailasa temple Telugu #Shorts",
    "views": 1354,
@@ -157,6 +151,12 @@
    "title": "చంద్రుడి మీద నిప్పుల సముద్రం! | Moon's Magma Ocean, Chandrayaan 3 Telugu #Shorts",
    "views": 1262,
    "age_h": 144
+  },
+  {
+   "id": "3-z3p8pLeMA",
+   "title": "12 ఏళ్ల పిల్లాడు పూర్తి చేసిన గుడి! | The Dharmapada legend, Konark Telugu #Shorts",
+   "views": 1228,
+   "age_h": 175
   },
   {
    "id": "c7xQTn-jqlA",
@@ -186,13 +186,13 @@
    "id": "78l_t73eAtU",
    "title": "రక్తం నుంచి పుట్టే రాక్షసుడు! | The demon born from blood, Kailasa temple Telugu #Shorts",
    "views": 799,
-   "age_h": 95
+   "age_h": 96
   },
   {
    "id": "HwL4XA89QfY",
    "title": "టైటాన్ ఎందుకు పగిలింది? | Why Titan Imploded, Matsya 6000 Telugu #Shorts",
-   "views": 690,
-   "age_h": 71
+   "views": 689,
+   "age_h": 72
   },
   {
    "id": "bNYvYmeVfTk",
@@ -222,7 +222,7 @@
    "id": "TXIJDFS70ZA",
    "title": "భూమి ఆఖరి ఫోటో... ఒక్క చుక్క! | Pale Blue Dot, Voyager 1 Telugu #Shorts",
    "views": 224,
-   "age_h": 47
+   "age_h": 48
   },
   {
    "id": "h6_v3hdSUN4",
@@ -252,7 +252,7 @@
    "id": "DjYXq8kz6mQ",
    "title": "చిక్కు ప్రశ్నతో పెళ్లి గెలిచాడు! | Ghatotkacha's riddle wedding, Barbarika Telugu #Shorts",
    "views": 14,
-   "age_h": 23
+   "age_h": 24
   },
   {
    "id": "oKCQ3CvgMwk",
@@ -277,7 +277,7 @@
   {
    "id": "8wQ7yBiYr8c",
    "title": "ఏలియన్స్ కోసం తెలుగులో మెసేజ్ పంపిన నాసా! | Voyager 1 Golden Record Telugu",
-   "views": 662,
+   "views": 652,
    "age_h": 49
   },
   {
@@ -301,7 +301,7 @@
   {
    "id": "Y8UdvV3SxxM",
    "title": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samudrayaan Telugu",
-   "views": 206,
+   "views": 180,
    "age_h": 73
   },
   {
@@ -371,10 +371,7 @@
    "space telugu stories"
   ],
   "ancient mystery telugu": [
-   "mistaris in telugu",
-   "mysteries in telugu",
-   "telugu mystery stories",
-   "mystery in telugu"
+   "mistaris in telugu"
   ],
   "telugu facts": [
    "telugu facts menu",
@@ -388,8 +385,8 @@
   "చరిత్ర రహస్యాలు": [
    "తెలుగు చరిత్ర",
    "చరిత్ర",
-   "రహస్యాలు",
-   "దేవుడు చరిత్ర"
+   "దేవుడు చరిత్ర",
+   "రహస్యాలు"
   ],
   "karna story telugu": [
    "karna pishachini story telugu",
