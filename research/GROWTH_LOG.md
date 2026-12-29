@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-30 05:17 (the owner asked for topics like two he liked, and none were added yet)
+- Found: `picks open` said ADD SIMILAR for the guarded seeds and the palace treasure (his "More like this"); his own choice of topics is our best guide to what gets made.
+- Changed (data/picks/pool.json): 6 new true stories, 3 like each (Khejarli trees, Eyam village, Titanic's engineers; Puri's gods in hiding, the Kabul gold, the Timbuktu books), each searched on YouTube first. They come first in his next mails.
+- Will see: whether he picks or marks any of them, and later how that video does. Leads only, every fact to be proved before writing.
+- Rejected: the hidden Srirangam idol (a Telugu video with 880,000 views tells it); Britain's gold to Canada (a money and war story, below normal on Telugu channels).
+
 ## 2026-12-30 03:18 (three lines in the Mangalyaan script that viewers would catch as wrong)
 - Found: ISRO and space bring the most followers (12 from about 8,400 Short views). The waiting Mangalyaan script called Japan "our neighbouring country", gave 23 minutes as 3 T20 overs (it is about 5), and said "that question" in Nature journal before asking any (the source is Nature India).
 - Changed (boards/queue/mangalyaan-sleeping-engine.json, beats 2, 43, 93, both narration lines): all three put right; beat 43 also opens a Short. Pictures and clips unchanged.
