@@ -59,9 +59,9 @@
   },
   "boards/queue/temples-under-sand.json": {
    "board_id": "temples-under-sand",
-   "done": 6,
+   "done": 8,
    "total": 8,
-   "pct": 75,
+   "pct": 100,
    "ready": true
   },
   "boards/queue/yaganti.json": {
