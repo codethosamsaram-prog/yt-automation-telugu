@@ -239,6 +239,15 @@ pool `id` (`data/picks/pool.json`; the text there is a lead, never proof):
 `analytics.yml`):**
 - Before choosing a NEW queue topic, read `search_ideas` in `data/promote.json` (updated every morning) = what people type
   into YouTube; prefer a topic found there when it fits the FOCUS, and use those words in the English half of the title.
+- **ISRO FIRST (2026-12-29, for the owner's goal of followers; until these are written or skipped it wins over "about every 4th" below and over the next FOCUS story):** ISRO and space Shorts brought 12
+  subscribers from about 8,400 views, the most watched temple and legend ones 5 from about 6,600, and no waiting script was about ISRO. So the next new scripts alternate: one of this list, then one
+  FOCUS story. `"category": "space"`, `"focus": "hit"`, `queue_order` 1. LEADS only, every fact proved as always; look first that no well-watched Telugu video tells it from the same angle:
+  1. `lost-chandrayaan-1`: contact was lost in 2009, and NASA's radar found the silent orbiter again in 2017 (the pull of "one pixel found Vikram").
+  2. `mangalyaan-sleeping-engine`: would an engine that slept for about 300 days on the way to Mars wake up in September 2014?
+  3. `slv3-fall-and-rise`: the 1979 rocket that fell into the sea, who took the blame, and the second try in 1980.
+  4. `church-that-became-a-rocket-station`: Thumba, 1963, the first rocket from an Indian fishing village.
+  5. `satellite-on-a-bullock-cart`: APPLE, 1981, and the real reason for the cart.
+  Each needs 4 Shorts that stand alone and open on the event itself (the ship, the engine, the silence), never on background.
 - **FOLLOW THE HITS (2026-12-29; the owner lifted his rule of 23 Dec "dont write scripts from the most liked shorts" for the goal of 2,000 subscribers in a month):** read "Hits to follow" in
   `research/LESSONS.md`. About every 4th new script (never two in a row) is a NEW true story with the same PULL as the top hit there: the same feeling, question or kind of hero, another event, person and
   place. Never the same story again, never a stretched-out Short. All proof rules stay. His picks and a `timely` story still come first; it may stand between two FOCUS stories and gets `"focus": "hit"`.
