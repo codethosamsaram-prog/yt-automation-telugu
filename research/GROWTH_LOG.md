@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-29 09:18 (old gold coins were asking for clips of a modern market)
+- Found: the last Sangameswaram render had 5 real video clips (target 10+). The top-up asked for "india market" for lines about old gold coins (31 of 32 such matches in coming scripts came from "gold", "money" or "trade", not a market), and "River Krishna" was shortened to "Krishna", which brought butterflies. The check dropped them all, so the places stayed still photos.
+- Changed (ytauto/footage.py): only "market" or "bazaar" now asks for a market clip, and a river's name is no longer searched alone. Limits and the clip check unchanged.
+- Will see: real video clips in logs/critic/ on the next renders (T13, 10+) and no market footage on coin or treasure lines. Wikimedia being busy also lowers the count; this does not fix that.
+- Rejected: topping up again at render time after a dropped clip (bigger change, try if T13 stays low); thumbnail remarks of the review (test running); more opening-line edits (done many times lately).
+
 ## 2026-12-29 07:40 (a long Short could lose its last line, the open question)
 - Found: Shorts bring most subscribers (14 from about 14,400 views). A Short over 59 s was cut at the last whole line that fitted, so its ending went. The next no-sleep video's second Short has 109 words (about 54-62 s at our voice's measured 1.77-2.09 words a second), so it could end before its question.
 - Changed (ytauto/shorts.py): a story up to 10% too long now plays that little bit faster, picture, voice and captions together, and keeps its ending. The 59 s limit stays; longer ones are still trimmed. Tried on test videos (63 s came out at 59 s with the end card).

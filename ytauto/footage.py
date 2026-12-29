@@ -175,11 +175,12 @@ def exists(query: str) -> bool:
 
 # owner 2026-12-19: "if exact real video is not available take some random related video of it". A word in the query
 # (or the line's English gloss) -> a broad Indian b-roll search that stock sites DO have.
+# 2026-12-29: 'gold', 'money' and 'trade' no longer mean a market: an old gold coin or temple treasure got a modern street
 RELATED = [(r"temple|shrine|mandir|gudi|god|deity|puja|pooja", "india temple"), (r"lamp|diya|deepam|aarti", "diya lamp"),
            (r"river|ganga|ganges|godavari|krishna", "india river"), (r"sea|coast|beach|ocean|ship|bay", "india beach"),
            (r"mountain|himalaya|peak|snow|glacier", "himalaya"), (r"forest|jungle|tiger|adivasi|tribal", "india forest"),
            (r"rain|monsoon|storm|flood|cloud", "india monsoon"), (r"village|farm|farmer|field|paddy", "india village"),
-           (r"fort|palace|king|raja|empire|army|war|battle", "rajasthan fort"), (r"market|bazaar|trade|money|gold", "india market"),
+           (r"fort|palace|king|raja|empire|army|war|battle", "rajasthan fort"), (r"market|bazaar", "india market"),
            (r"city|hyderabad|delhi|mumbai|street|traffic", "india city"), (r"lake|pond|water", "india lake"),
            (r"sun|sunrise|sunset|dawn|sky", "sunrise india"), (r"fire|flame|burn", "fire flames"),
            (r"stone|rock|carving|sculpture|statue", "stone carving india"),
@@ -203,8 +204,10 @@ def related_queries(query: str, hint: str = "") -> list[str]:
     # a shorter query must keep a proper noun of the original (a place or name: 'Ellora', 'Lucknow'); dropping words
     # from 'radiocarbon dating' or 'Nanda Devi peak' gave 'dating' / 'peak' = unrelated stock (probe 2026-12-20)
     proper = {w for w in words[1:] if w[:1].isupper() and w.lower() not in generic}
+    # a river's name alone is often a god's name: 'River Krishna' -> 'Krishna' brought butterflies (Sangameswaram, 2026-12-29)
     out = [query] + [" ".join(words[k:]) for k in range(1, len(words))
-                     if specific(" ".join(words[k:])) and proper & set(words[k:])]
+                     if specific(" ".join(words[k:])) and proper & set(words[k:])
+                     and not (words[k - 1].lower() == "river" and k == len(words) - 1)]
     text = f"{query} {hint}".lower()
     # whole words only (Kailasa 2026-12-24: "sea" in "seated goddess" and "seasons" put a beach on a temple line)
     out += [q for pat, q in RELATED if re.search(rf"\b(?:{pat})(?:s|es)?\b", text)]
