@@ -239,6 +239,9 @@ def main() -> int:
     _f = {"t1": {"category": "temple", "queue_order": 1}, "h5": {"category": "history", "queue_order": 5, "focus": "person"}, "h2": {"category": "history", "queue_order": 2, "focus": "animal"}}
     if _su.order(_f, {"t1": {"ready": True}, "h5": {"ready": True}}, "history") != ["h5", "t1", "h2"]:
         bad.append("supply.order: a ready focus story does not go before the others, or an unready one does")
+    _r = {**_f, "l3": {"category": "temple", "queue_order": 3, "remake": True}}
+    if _su.order(_r, {"l3": {"ready": True}}, "x") != ["h2", "h5", "t1", "l3"]:
+        bad.append("supply.order: the remake of an old video goes before a new true story")
     _l = _su.line()
     if len(_l) != len(set(_l)) or len(_l) != len(list((_su.ROOT / "boards" / "queue").glob("*.json"))):
         bad.append("supply.line loses or repeats a queued script")
