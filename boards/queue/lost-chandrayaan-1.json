@@ -189,7 +189,8 @@
    "sources": [
     "https://esa.int/Science_Exploration/Space_Science/Chandrayaan-1_loses_radio_contact",
     "https://abcnews.go.com/Technology/story?id=8457652",
-    "https://www.isro.gov.in/Chandrayaan_1.html"
+    "https://www.isro.gov.in/Chandrayaan_1.html",
+    "https://sciencedaily.com/releases/2008/11/081117132956.htm"
    ],
    "quote": "The Indian Space Research Organisation’s (ISRO) Deep Space Network at Byalalu near Bangalore, India, received data from Chandrayaan-1 during its previous orbit until 20:55 CEST."
   },
@@ -257,7 +258,7 @@
     "https://archive2.news.brown.edu/2007-2015/articles/2009/09/moonwater.html",
     "https://science.nasa.gov/mission/chandrayaan-1/"
    ],
-   "quote": "Data from the Visual and Infrared Mapping Spectrometer, or VIMS, on NASA's Cassini spacecraft, and the High-Resolution Infrared Imaging Spectrometer on NASA's Epoxi spacecraft contributed to confirmation of the finding."
+   "quote": "the Visual and Infrared Mapping Spectrometer (VIMS) on the Cassini spacecraft and the High-Resolution Infrared Imaging Spectrometer on the EPOXI spacecraft"
   },
   {
    "claim": "The ice lies in polar craters whose floors never get sunlight.",
@@ -267,9 +268,10 @@
    "status": "fact",
    "sources": [
     "https://www.jpl.nasa.gov/news/ice-confirmed-at-the-moons-poles/",
+    "https://science.nasa.gov/missions/mini-rf/nasa-radar-finds-ice-deposits-at-moons-north-pole/",
     "https://www.smithsonianmag.com/daily-planet/ice-at-the-north-pole-of-the-moon-154952473/"
    ],
-   "quote": "Because of the very small tilt of the Moon's rotation axis, sunlight never reaches these regions."
+   "quote": "Their interiors are also in permanent sun shadow."
   },
   {
    "claim": "The orbiter's beam was about 200 km wide at the Moon, and the echo flashed strong and weak from the craft's flat metal sides.",
@@ -282,7 +284,7 @@
     "https://www.jpl.nasa.gov/news/new-nasa-radar-technique-finds-lost-lunar-spacecraft/",
     "https://www.space.com/35999-lost-indian-moon-probe-found-radar.html"
    ],
-   "quote": "The 120-mile (200-kilometer) wide purple circle represents the width of the Goldstone radar beam at lunar distance."
+   "quote": "The 124-mile (200 kilometers) wide purple circle represents the width of the Goldstone radar beam at lunar distance."
   },
   {
    "claim": "From the echoes the team estimated its speed and distance and updated its orbit.",
@@ -297,9 +299,10 @@
    "quote": "The team used data from the return signal to estimate its velocity and the distance to the target."
   },
   {
-   "claim": "It orbited about 100 km above the lunar surface.",
+   "claim": "It orbited about 100 km above the lunar surface (about Hyderabad to Nalgonda by road: our comparison).",
    "beats": [
-    31
+    31,
+    32
    ],
    "status": "fact",
    "sources": [
@@ -422,7 +425,7 @@
     "https://archive2.news.brown.edu/2007-2015/articles/2009/09/moonwater.html",
     "https://science.nasa.gov/mission/chandrayaan-1/"
    ],
-   "quote": "NASA's Moon Mineralogy Mapper, or M3, instrument reported the observations."
+   "quote": "The discovery came from a paper published in Science detailing findings from the Moon Mineralogy Mapper (M3), a NASA instrument aboard the Indian spacecraft Chandrayaan-1."
   },
   {
    "claim": "It is not lakes or puddles: molecules bound with rock and dust in the top millimetres of the surface.",
@@ -448,7 +451,7 @@
     "https://www.jpl.nasa.gov/news/nasa-instruments-reveal-water-molecules-on-lunar-surface/",
     "https://archive2.news.brown.edu/2007-2015/articles/2009/09/moonwater.html"
    ],
-   "quote": "if you harvested one ton of the top layer of the moon's surface, you could get as much as 32 ounces of water"
+   "quote": "harvesting one ton of the top layer of the moon’s surface would yield as much as 32 ounces of water"
   },
   {
    "claim": "NASA's Mini-SAR radar on Chandrayaan-1 found more than 40 small craters near the north pole with water ice, estimated at 600 million metric tons depending on thickness.",
@@ -475,7 +478,7 @@
     "https://www.jpl.nasa.gov/news/ice-confirmed-at-the-moons-poles/",
     "https://manoa.hawaii.edu/news/article.php?aId=9457"
    ],
-   "quote": "a team of scientists has directly observed definitive evidence of water ice on the Moon's surface"
+   "quote": "found the first direct evidence for the surface exposed water ice in permanently shaded regions (PSRs) of the Moon"
   },
   {
    "claim": "Optical telescopes cannot find small objects in the Moon's glare; mascons (heavier lumps) can change an orbit over time and even make a craft crash.",
@@ -489,7 +492,8 @@
    "status": "fact",
    "sources": [
     "https://www.jpl.nasa.gov/news/new-nasa-radar-technique-finds-lost-lunar-spacecraft/",
-    "https://www.smithsonianmag.com/smart-news/nasa-finally-found-lost-lunar-orbiter-180962521/"
+    "https://www.smithsonianmag.com/smart-news/nasa-finally-found-lost-lunar-orbiter-180962521/",
+    "https://www.sciencedaily.com/releases/2017/03/170312102758.htm"
    ],
    "quote": "the moon is riddled with mascons (regions with higher-than-average gravitational pull) that can dramatically affect a spacecraft's orbit over time, and even cause it to have crashed into the moon"
   },
@@ -507,7 +511,8 @@
    "sources": [
     "https://www.jpl.nasa.gov/news/new-nasa-radar-technique-finds-lost-lunar-spacecraft/",
     "https://www.space.com/35999-lost-indian-moon-probe-found-radar.html",
-    "https://www.smithsonianmag.com/smart-news/nasa-finally-found-lost-lunar-orbiter-180962521/"
+    "https://www.smithsonianmag.com/smart-news/nasa-finally-found-lost-lunar-orbiter-180962521/",
+    "https://www.sciencedaily.com/releases/2017/03/170312102758.htm"
    ],
    "quote": "Finding India's Chandrayaan-1 required a bit more detective work because the last contact with the spacecraft was in August of 2009."
   },
@@ -520,7 +525,8 @@
    "sources": [
     "https://www.jpl.nasa.gov/news/new-nasa-radar-technique-finds-lost-lunar-spacecraft/",
     "https://www.smithsonianmag.com/smart-news/nasa-finally-found-lost-lunar-orbiter-180962521/",
-    "https://www.space.com/35999-lost-indian-moon-probe-found-radar.html"
+    "https://www.space.com/35999-lost-indian-moon-probe-found-radar.html",
+    "https://www.sciencedaily.com/releases/2017/03/170312102758.htm"
    ],
    "quote": "a cube about five feet (1.5 meters) on each side"
   },
@@ -550,7 +556,8 @@
    "sources": [
     "https://www.jpl.nasa.gov/news/new-nasa-radar-technique-finds-lost-lunar-spacecraft/",
     "https://www.space.com/35999-lost-indian-moon-probe-found-radar.html",
-    "https://www.smithsonianmag.com/smart-news/nasa-finally-found-lost-lunar-orbiter-180962521/"
+    "https://www.smithsonianmag.com/smart-news/nasa-finally-found-lost-lunar-orbiter-180962521/",
+    "https://www.sciencedaily.com/releases/2017/03/170312102758.htm"
    ],
    "quote": "JPL's team used NASA's 70-meter (230-foot) antenna at NASA's Goldstone Deep Space Communications Complex in California"
   },
@@ -596,7 +603,8 @@
    "sources": [
     "https://www.jpl.nasa.gov/news/new-nasa-radar-technique-finds-lost-lunar-spacecraft/",
     "https://www.space.com/35999-lost-indian-moon-probe-found-radar.html",
-    "https://www.smithsonianmag.com/smart-news/nasa-finally-found-lost-lunar-orbiter-180962521/"
+    "https://www.smithsonianmag.com/smart-news/nasa-finally-found-lost-lunar-orbiter-180962521/",
+    "https://www.sciencedaily.com/releases/2017/03/170312102758.htm"
    ],
    "quote": "It turns out that we needed to shift the location of Chandrayaan-1 by about 180 degrees, or half a cycle from the old orbital estimates from 2009"
   },
@@ -610,12 +618,13 @@
    "sources": [
     "https://www.jpl.nasa.gov/news/new-nasa-radar-technique-finds-lost-lunar-spacecraft/",
     "https://www.smithsonianmag.com/smart-news/nasa-finally-found-lost-lunar-orbiter-180962521/",
-    "https://www.space.com/35999-lost-indian-moon-probe-found-radar.html"
+    "https://www.space.com/35999-lost-indian-moon-probe-found-radar.html",
+    "https://www.sciencedaily.com/releases/2017/03/170312102758.htm"
    ],
    "quote": "Radar echoes from the spacecraft were obtained seven more times over three months"
   },
   {
-   "claim": "NASA JPL announced the find on 9 March 2017.",
+   "claim": "NASA JPL announced the find in March 2017 (its release is dated 9 March 2017).",
    "beats": [
     106
    ],
@@ -625,7 +634,7 @@
     "https://www.space.com/35999-lost-indian-moon-probe-found-radar.html",
     "https://www.sciencedaily.com/releases/2017/03/170312102758.htm"
    ],
-   "quote": "March 9, 2017"
+   "quote": "Published 10 March 2017"
   },
   {
    "claim": "Such radars could help future Moon missions as a collision-hazard tool and to find craft with navigation or communication trouble.",
@@ -1336,8 +1345,8 @@
    ]
   },
   {
-   "narration": "బంగాళాఖాతం ఒడ్డున శ్రీహరికోట. ఆ రాకెట్‌ని కంట్రోల్ చేసింది, బెంగళూరు దగ్గర టీమ్.",
-   "narration_roman": "Bangaalaakhaatham odduna Sriharikota. Aa rocket ni control chesindhi, Bengaluru dhaggara team.",
+   "narration": "బంగాళాఖాతం ఒడ్డున శ్రీహరికోట. పైకి వెళ్ళాక ఆ స్పేస్‌క్రాఫ్ట్‌ని నడిపింది, బెంగళూరు దగ్గర టీమ్.",
+   "narration_roman": "Bangaalaakhaatham odduna Sriharikota. Paiki vellaaka aa spacecraft ni nadipindhi, Bengaluru dhaggara team.",
    "chapter": 1,
    "search": "File:PSLV-C11 SLP.jpg",
    "visual_type": "ai_image",
@@ -1484,8 +1493,8 @@
    ]
   },
   {
-   "narration": "మొత్తం బరువు వెయ్యి మూడు వందల ఎనభై కిలోలు. అంటే, దాదాపు ఒక చిన్న కారు అంత.",
-   "narration_roman": "Mottham baruvu veyyi moodu vandhala enabhai kilolu. Ante, dhaadhaapu oka chinna car antha.",
+   "narration": "మొత్తం బరువు వెయ్యి మూడు వందల ఎనభై కిలోలు. అంటే, దాదాపు ఒక మామూలు కారు అంత.",
+   "narration_roman": "Mottham baruvu veyyi moodu vandhala enabhai kilolu. Ante, dhaadhaapu oka maamoolu car antha.",
    "chapter": 1,
    "search": "File:Chandrayaan-1-03.jpg",
    "visual_type": "ai_image",
@@ -1501,8 +1510,8 @@
     },
     {
      "still": {
-      "subject": "a small white hatchback car parked on a quiet Hyderabad street in the evening",
-      "moment": "about as heavy as a small car",
+      "subject": "a plain white family sedan car parked on a quiet Hyderabad street in the evening",
+      "moment": "about as heavy as a family car",
       "people": "no people visible",
       "setting": "a quiet Hyderabad street with low shops",
       "weather": "warm clear night",
@@ -1638,8 +1647,8 @@
    "callout_sub": "ఎత్తు"
   },
   {
-   "narration": "అంటే, హైదరాబాద్ నుంచి యాదాద్రి దాకా ఉన్నంత దూరం. చంద్రుడికి అంత దగ్గరగా.",
-   "narration_roman": "Ante, Hyderabad nunchi Yaadhaadhri dhaakaa unnantha dhooram. Chandrudiki antha dhaggaragaa.",
+   "narration": "అంటే, హైదరాబాద్ నుంచి నల్గొండ దాకా ఉన్నంత దూరం. చంద్రుడికి అంత దగ్గరగా.",
+   "narration_roman": "Ante, Hyderabad nunchi Nalgonda dhaakaa unnantha dhooram. Chandrudiki antha dhaggaragaa.",
    "chapter": 2,
    "search": "File:Chandrayaan-1-MIP1.jpg",
    "visual_type": "ai_image",
@@ -1776,8 +1785,8 @@
    "callout_sub": "నిమిషాలు"
   },
   {
-   "narration": "ఆ ఆల్టిమీటర్‌తో, రేపు చంద్రుడి మీద మెల్లగా దిగే టెక్నాలజీ టెస్ట్ చేశారు.",
-   "narration_roman": "Aa altimeter tho, repu chandrudi meedha mellagaa dhige technology test chesaaru.",
+   "narration": "ఆ ఆల్టిమీటర్‌తో, తర్వాత చంద్రుడి మీద మెల్లగా దిగే టెక్నాలజీ టెస్ట్ చేశారు.",
+   "narration_roman": "Aa altimeter tho, tharvaatha chandrudi meedha mellagaa dhige technology test chesaaru.",
    "chapter": 2,
    "search": "File:Chandrayaan-1-MIP1.jpg#30",
    "visual_type": "ai_image",
@@ -1841,28 +1850,23 @@
    "narration": "పడుతూ అది పంపిన డేటాలో, ఒక చిన్న హింట్ ఉంది. అక్కడ నీటి ఆనవాళ్ళు!",
    "narration_roman": "Paduthoo adhi pampina data lo, oka chinna hint undhi. Akkada neeti aanavaallu!",
    "chapter": 2,
-   "search": "File:Chandrayaan-1-MIP1.jpg",
+   "search": "File:Chandrayaan-1-MIP2.jpg#40",
    "visual_type": "ai_image",
-   "visual": "a thin trace of white frost along the shadowed inner wall of a lunar crater",
-   "shots": [
-    {
-     "still": {
-      "subject": "a thin trace of white frost along the shadowed inner wall of a lunar crater",
-      "moment": "a first hint of water",
-      "people": "no people visible",
-      "setting": "black space close above the grey cratered Moon, the curved lunar horizon below",
-      "weather": "no air, perfectly still vacuum",
-      "light": "hard white sunlight from one side, deep black shadows, the light stays steady",
-      "camera": "tight close-up, 85 mm lens",
-      "grade": "cold greys and blacks with warm gold highlights, realistic space documentary look",
-      "details": "fine frost crystals on grey rock, total darkness beyond",
-      "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
-     },
-     "motion": "zoom_out",
-     "label": "WATER?",
-     "label_te": "నీళ్ళా?"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Chandrayaan-1 Science",
+     "source": "ISRO: https://www.isro.gov.in/Chandrayaan-1_science.html",
+     "headline": "A FIRST HINT OF WATER",
+     "paragraphs": [
+      "Direct’ evidence for water (H2O) in the sunlit ambience from CHACE on MIP of Chandrayaan-I."
+     ],
+     "highlight": [
+      "evidence for water (H2O) in the sunlit ambience"
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "ఆ హింట్ నిజమేనా? దానికి జవాబు, ఆ పెట్టె కాదు. పైన తిరుగుతున్న ఆ మెషిన్ ఇవ్వాలి.",
@@ -1885,7 +1889,7 @@
       "details": "long shadows across the polar craters below",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1911,7 +1915,7 @@
       "details": "heat shimmer on nothing, hard white light on one side, black on the other",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "TOO HOT",
      "label_te": "విపరీతమైన వేడి"
     }
@@ -1938,7 +1942,7 @@
       "details": "worn steel switches, one small green lamp lit",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1963,14 +1967,14 @@
       "details": "more of the Moon visible below, calm dark sky",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     },
     {
      "search": "File:Chandrayaan-1-02.jpg#40",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "cue": "పెంచారు",
      "pick": 1
     }
@@ -1991,7 +1995,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     }
    ]
@@ -2010,7 +2014,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "footage_pick": 1,
      "pick": 1
     },
@@ -2019,15 +2023,15 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "cue": "స్టార్",
      "pick": 1
     }
    ]
   },
   {
-   "narration": "తొమ్మిది నెలలకి ఆ సెన్సర్ పోయింది. బ్యాకప్ సెన్సర్ కూడా, కొద్ది రోజుల్లోనే పోయింది.",
-   "narration_roman": "Thommidhi nelalaki aa sensor poyindhi. Backup sensor koodaa, koddhi rojullone poyindhi.",
+   "narration": "తొమ్మిది నెలలకి ఆ సెన్సర్ పోయింది. బ్యాకప్ సెన్సర్ కూడా, ఆ తర్వాత కొన్నాళ్ళకే పోయింది.",
+   "narration_roman": "Thommidhi nelalaki aa sensor poyindhi. Backup sensor koodaa, aa tharvaatha konnaallake poyindhi.",
    "chapter": 3,
    "search": "File:Chandrayaan-1.jpg#20",
    "visual_type": "ai_image",
@@ -2078,7 +2082,7 @@
       "details": "pencils, a calculator, a steel tea glass",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2103,7 +2107,7 @@
       "details": "a wall clock in the dark, desk lamps",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ]
   },
@@ -2129,7 +2133,7 @@
       "details": "hands on heads, a phone on the desk",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "clip": {
       "t0": "the engineers sit still before the wall screen with its flat line.",
       "t1": "one desk lamp flickers once, softly.",
@@ -2190,8 +2194,8 @@
    }
   },
   {
-   "narration": "ఎవరి తప్పూ లేదు. మొదటిసారి చంద్రుడి దగ్గర, ఆ వేడి ఎంతో మనకి పక్కాగా తెలియదు.",
-   "narration_roman": "Evari thappoo ledhu. Modhatisaari chandrudi dhaggara, aa vedi entho manaki pakkaagaa theliyadhu.",
+   "narration": "ఇది ఎవరినో తప్పు పట్టే కథ కాదు. మొదటిసారి చంద్రుడి దగ్గరికి వెళ్ళిన మెషిన్‌కి, ప్రతి రోజూ ఒక కొత్త పరీక్షే.",
+   "narration_roman": "Idhi evarino thappu patte katha kaadhu. Modhatisaari chandrudi dhaggariki vellina machine ki, prathi rojoo oka kottha pareekshe.",
    "chapter": 3,
    "search": "File:Chandrayaan-1.jpg",
    "visual_type": "ai_image",
@@ -2210,7 +2214,7 @@
       "details": "hard light, soft reflection of the Moon on the foil",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -2264,7 +2268,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "footage_pick": 2,
      "pick": 1
     },
@@ -2273,7 +2277,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "cue": "చుట్టలు",
      "pick": 1
     }
@@ -2302,7 +2306,7 @@
       "details": "blue ink ticks, a paper clip, a steel desk",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "callout": "95%",
@@ -2321,7 +2325,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     }
    ]
@@ -2443,28 +2447,24 @@
    "chapter": 4,
    "search": "File:Chandrayaan1 Spacecraft Discovery Moon Water.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Chandrayaan1 Spacecraft Discovery Moon Water.jpg",
-   "shots": [
-    {
-     "footage": "newspaper printing",
-     "search": "File:Chandrayaan1 Spacecraft Discovery Moon Water.jpg",
-     "sources": [
-      "wikimedia"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Brown Scientists Announce Finding of Water on the Moon",
+     "source": "https://archive2.news.brown.edu/2007-2015/articles/2009/09/moonwater.html",
+     "headline": "WATER ON THE MOON",
+     "paragraphs": [
+      "Brown University scientists have made a major discovery: The moon has distinct signatures of water."
      ],
-     "motion": "pan_left",
-     "footage_pick": 1,
-     "pick": 1
-    },
-    {
-     "search": "File:Chandrayaan1 Spacecraft Discovery Moon Water.jpg",
-     "sources": [
-      "wikimedia"
+     "highlight": [
+      "The moon has distinct signatures of water."
      ],
-     "motion": "zoom_in",
-     "cue": "వార్త",
-     "pick": 1
+     "style": "news",
+     "outlet": "Brown University",
+     "date": "23 Sep 2009"
     }
-   ],
+   },
    "seed_beat": 58
   },
   {
@@ -2481,7 +2481,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "pick": 1
     },
     {
@@ -2489,7 +2489,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "cue": "నీటి",
      "pick": 1
     }
@@ -2509,7 +2509,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "pick": 1
     },
     {
@@ -2517,7 +2517,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "cue": "ధ్రువాల",
      "pick": 1
     }
@@ -2537,7 +2537,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "pick": 1
     },
     {
@@ -2545,7 +2545,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "cue": "కల",
      "pick": 1
     }
@@ -2573,7 +2573,7 @@
       "details": "the Moon small and bright, stars sharp",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 62
@@ -2625,7 +2625,7 @@
       "details": "tiny glassy beads, sharp grains, no puddles",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "label": "IN THE DUST",
      "label_te": "మట్టిలోనే"
     }
@@ -2653,14 +2653,14 @@
       "details": "fine grey dust on the bottle, hard sunlight",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_right"
+     "motion": "zoom_out"
     },
     {
      "search": "File:Cassini and Chandrayaan-1 Agree.jpg#40",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "cue": "సైంటిస్ట్స్",
      "pick": 1
     }
@@ -2670,27 +2670,27 @@
    "seed_beat": 65
   },
   {
-   "narration": "అంటే, ఒక ట్రాక్టర్ నిండా మట్టి జల్లిస్తే, ఒక బాటిల్ మాత్రమే. కానీ అది కూడా పెద్ద విషయమే.",
-   "narration_roman": "Ante, oka tractor nindaa matti jallisthe, oka bottle maathrame. Kaani adhi koodaa pedda vishayame.",
+   "narration": "అంటే, ఒక ఎడ్ల బండి నిండా మట్టి జల్లిస్తే, ఒక బాటిల్ మాత్రమే. కానీ అది కూడా పెద్ద విషయమే.",
+   "narration_roman": "Ante, oka edla bandi nindaa matti jallisthe, oka bottle maathrame. Kaani adhi koodaa pedda vishayame.",
    "chapter": 4,
    "search": "File:Chandrayaan1 Spacecraft Discovery Moon Water.jpg",
    "visual_type": "ai_image",
-   "visual": "a red tractor trolley full of dry grey soil standing in an Andhra village field",
+   "visual": "a wooden bullock cart full of dry grey soil standing in an Andhra village field, the bullocks resting",
    "shots": [
     {
      "still": {
-      "subject": "a red tractor trolley full of dry grey soil standing in an Andhra village field",
-      "moment": "a trolley of soil for one bottle",
+      "subject": "a wooden bullock cart full of dry grey soil standing in an Andhra village field, the bullocks resting",
+      "moment": "a cartload of soil for one bottle",
       "people": "no people visible",
       "setting": "a village field in coastal Andhra",
       "weather": "warm clear night",
       "light": "soft evening sun",
       "camera": "wide shot, 35 mm lens",
       "grade": "warm natural colours",
-      "details": "a neem tree, dry furrows, a bullock cart far away",
+      "details": "a neem tree, dry furrows, a steel water bottle on the cart",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 66
@@ -2709,7 +2709,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "footage_pick": 2,
      "pick": 1
     }
@@ -2729,7 +2729,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -2756,7 +2756,7 @@
       "details": "low grazing sunlight on the rims only",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "label": "40+ CRATERS"
     }
    ],
@@ -2785,7 +2785,7 @@
       "details": "a thin bright line on the rim, black floor below",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "label": "NO SUNLIGHT",
      "label_te": "ఎండ పడదు"
     }
@@ -2813,7 +2813,7 @@
       "details": "frost on boulders, total darkness beyond the rim",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "clip": {
       "t0": "the dark crater floor lies still, a pale sheet of ice in the grey soil.",
       "t1": "a thin line of light from the far rim moves very slowly along the ice.",
@@ -2850,14 +2850,14 @@
       "details": "pale blue-white frost on grey rock",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_right"
+     "motion": "zoom_out"
     },
     {
      "search": "File:Water Detected at High Latitudes on the Moon.jpg#20",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "cue": "ప్రూఫ్",
      "pick": 1
     }
@@ -2865,8 +2865,8 @@
    "seed_beat": 72
   },
   {
-   "narration": "చంద్రుడి ధ్రువాల మీద, నేల పైనే మంచు ఉంది. నాసా మాటల్లోనే.",
-   "narration_roman": "Chandrudi dhruvaala meedha, nela paine manchu undhi. NASA maatallone.",
+   "narration": "చంద్రుడి ధ్రువాల మీద, నేల పైనే మంచు ఉంది. ఆ టీమ్ మాటల్లోనే.",
+   "narration_roman": "Chandrudi dhruvaala meedha, nela paine manchu undhi. Aa team maatallone.",
    "chapter": 4,
    "search": "File:Water Detected at High Latitudes on the Moon.jpg",
    "visual_type": "ai_image",
@@ -2874,25 +2874,25 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "Ice Confirmed at the Moon's Poles",
-     "source": "https://www.jpl.nasa.gov/news/ice-confirmed-at-the-moons-poles/",
+     "title": "Direct evidence of ice on Moon surface discovered",
+     "source": "https://manoa.hawaii.edu/news/article.php?aId=9457",
      "headline": "ICE AT THE SURFACE",
      "paragraphs": [
-      "In the darkest and coldest parts of its polar regions, a team of scientists has directly observed definitive evidence of water ice on the Moon's surface."
+      "A team of scientists led by researchers from the University of Hawai‘i at Mānoa School of Ocean and Earth Science and Technology (SOEST) found the first direct evidence for the surface exposed water ice in permanently shaded regions (PSRs) of the Moon."
      ],
      "highlight": [
-      "directly observed definitive evidence of water ice on the Moon's surface."
+      "found the first direct evidence for the surface exposed water ice in permanently shaded regions (PSRs) of the Moon."
      ],
      "style": "news",
-     "outlet": "NASA JPL",
-     "date": "20 Aug 2018"
+     "outlet": "University of Hawaii",
+     "date": "22 Aug 2018"
     }
    },
    "seed_beat": 73
   },
   {
-   "narration": "ఇదే ఆ మెషిన్ మనకి ఇచ్చిన గిఫ్ట్. ఈరోజు ప్రపంచమంతా చంద్రుడి సౌత్ పోల్ వైపు చూస్తోంది.",
-   "narration_roman": "Idhe aa machine manaki ichchina gift. Eeroju prapanchamanthaa chandrudi south pole vaipu choosthondhi.",
+   "narration": "ఇదే ఆ మెషిన్ మనకి ఇచ్చిన గిఫ్ట్. ఈరోజు చాలా దేశాల మిషన్లు, చంద్రుడి సౌత్ పోల్ వైపే చూస్తున్నాయి.",
+   "narration_roman": "Idhe aa machine manaki ichchina gift. Eeroju chaalaa dheshaala missions, chandrudi south pole vaipe choosthunnaayi.",
    "chapter": 4,
    "search": "File:FullMoon2010.jpg#65",
    "visual_type": "ai_image",
@@ -2904,7 +2904,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "footage_pick": 3,
      "pick": 1
     },
@@ -2913,7 +2913,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "cue": "సౌత్",
      "pick": 1
     }
@@ -2941,7 +2941,7 @@
       "details": "the craft tiny, half in shadow",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 75
@@ -2959,7 +2959,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "pick": 1
     },
     {
@@ -2975,7 +2975,7 @@
       "details": "a mug, a laptop with plain curves, pencils",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "cue": "ఐడియా"
     }
    ],
@@ -2994,7 +2994,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -3021,7 +3021,7 @@
       "details": "sharp shadows on the box, craters below",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 78
@@ -3039,7 +3039,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
@@ -3058,7 +3058,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "pick": 1
     },
     {
@@ -3074,7 +3074,7 @@
       "details": "steel vessels, a calendar on the wall",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "cue": "ఫ్రిజ్"
     }
    ],
@@ -3096,7 +3096,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "footage_pick": 1,
      "pick": 1
     },
@@ -3105,7 +3105,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "cue": "చీకట్లో",
      "pick": 1
     }
@@ -3120,24 +3120,30 @@
    "chapter": 5,
    "search": "File:Goldstone DSN antenna.jpg",
    "visual_type": "ai_image",
-   "visual": "a traffic police speed gun resting on the bonnet of a jeep on a highway at dusk",
-   "shots": [
-    {
-     "still": {
-      "subject": "a traffic police speed gun resting on the bonnet of a jeep on a highway at dusk",
-      "moment": "a small radar for cars",
-      "people": "no people visible",
-      "setting": "an Indian highway at dusk",
-      "weather": "warm clear night",
-      "light": "orange dusk light",
-      "camera": "medium shot, 50 mm lens",
-      "grade": "deep blue night with warm yellow lamp light, natural look",
-      "details": "headlights far away, a reflective jacket on the seat",
-      "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
-     },
-     "motion": "pan_left"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "RADAR RANGE",
+     "items": [
+      {
+       "text": "పోలీస్ గన్: ~1.5 కి.మీ.",
+       "ok": true,
+       "at": 0.6
+      },
+      {
+       "text": "ఎయిర్‌పోర్ట్: ~100 కి.మీ.",
+       "ok": true,
+       "at": 1.8
+      },
+      {
+       "text": "చంద్రయాన్: 3,80,000 కి.మీ.",
+       "ok": true,
+       "at": 3.0
+      }
+     ]
     }
-   ],
+   },
    "seed_beat": 82
   },
   {
@@ -3492,27 +3498,30 @@
    "chapter": 5,
    "search": "File:Goldstone DSN antenna.jpg",
    "visual_type": "ai_image",
-   "visual": "a wall clock in a dark control room, its hands near two o'clock",
-   "reveal": true,
-   "shots": [
-    {
-     "still": {
-      "subject": "a wall clock in a dark control room, its hands near two o'clock",
-      "moment": "the gap between two echoes",
-      "people": "no people visible",
-      "setting": "a small Indian satellite control room at night in 2009: rows of desks, old square monitors with plain green curves, a big dark wall screen",
-      "weather": "still air indoors",
-      "light": "blue monitor glow and small warm desk lamps",
-      "camera": "tight close-up, 85 mm lens",
-      "grade": "teal shadows, warm highlights, tense documentary look",
-      "details": "a red second hand, a printed orbit chart below",
-      "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
-     },
-     "motion": "zoom_out"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "TWO ECHOES",
+     "items": [
+      {
+       "text": "ఎకో 1",
+       "ok": true,
+       "at": 0.5
+      },
+      {
+       "text": "ఎకో 2",
+       "ok": true,
+       "at": 1.5
+      },
+      {
+       "text": "మధ్య టైమ్: 2 గం 8 ని",
+       "ok": true,
+       "at": 2.6
+      }
+     ]
     }
-   ],
-   "callout": "2 గం 8 ని",
-   "callout_sub": "ఒక చుట్టు",
+   },
    "seed_beat": 94
   },
   {
@@ -3536,7 +3545,7 @@
       "details": "every fold of gold foil sharp, the panel catching light",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "FOUND",
      "label_te": "దొరికింది",
      "clip": {
@@ -3574,7 +3583,7 @@
       "details": "a calculator, a pencil, a cold coffee",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 96
@@ -3593,7 +3602,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
@@ -3647,7 +3656,7 @@
       "details": "a lone pair of slippers on the grass, mist",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 99
@@ -3665,7 +3674,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -3684,7 +3693,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     },
     {
@@ -3692,7 +3701,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "cue": "ఎకో",
      "pick": 1
     }
@@ -3714,7 +3723,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -3726,35 +3735,31 @@
    "chapter": 5,
    "search": "File:Goldstone DSN antenna.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Goldstone DSN antenna.jpg",
-   "shots": [
-    {
-     "footage": "newspaper",
-     "search": "File:Goldstone DSN antenna.jpg",
-     "sources": [
-      "wikimedia"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "New NASA Radar Technique Finds Lost Lunar Spacecraft",
+     "source": "https://www.jpl.nasa.gov/news/new-nasa-radar-technique-finds-lost-lunar-spacecraft/",
+     "headline": "ONE ACTIVE, ONE DORMANT",
+     "paragraphs": [
+      "A new technological application of interplanetary radar pioneered by JPL scientists has successfully located spacecraft orbiting the moon -- one active, and one dormant."
      ],
-     "motion": "pan_left",
-     "footage_pick": 2,
-     "pick": 1
-    },
-    {
-     "search": "File:Goldstone DSN antenna.jpg#30",
-     "sources": [
-      "wikimedia"
+     "highlight": [
+      "one active, and one dormant."
      ],
-     "motion": "zoom_in",
-     "cue": "నాసా",
-     "pick": 1
+     "style": "news",
+     "outlet": "NASA JPL",
+     "date": "9 Mar 2017"
     }
-   ],
+   },
    "seed_beat": 103
   },
   {
    "narration": "ఇది మనకి ఎందుకు ముఖ్యం? చంద్రుడి చుట్టూ ఇప్పుడు చాలా మెషిన్లు తిరుగుతున్నాయి.",
    "narration_roman": "Idhi manaki endhuku mukhyam? Chandrudi chuttoo ippudu chaalaa machine lu thiruguthunnaayi.",
    "chapter": 6,
-   "search": "File:Chandrayaan-1-01.jpg",
+   "search": "File:Goldstone DSN antenna.jpg",
    "visual_type": "ai_image",
    "visual": "three small spacecraft at different heights above the grey Moon, far apart",
    "shots": [
@@ -3763,15 +3768,15 @@
       "subject": "three small spacecraft at different heights above the grey Moon, far apart",
       "moment": "the Moon is getting crowded",
       "people": "no people visible",
-      "setting": "black space close above the grey cratered Moon, the curved lunar horizon below",
-      "weather": "no air, perfectly still vacuum",
-      "light": "hard white sunlight from one side, deep black shadows, the light stays steady",
+      "setting": "the Mojave desert in California: dry brown hills, low creosote bushes, one huge white radio dish on a steel mount",
+      "weather": "dry clear night air",
+      "light": "cold starlight and one small warm lamp at the dish base",
       "camera": "very wide shot, 24 mm lens",
-      "grade": "cold greys and blacks with warm gold highlights, realistic space documentary look",
+      "grade": "deep blue night, natural look, fine grain",
       "details": "each craft a small bright point with a solar panel",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 104
@@ -3782,35 +3787,28 @@
    "chapter": 6,
    "search": "File:Goldstone Deep Space Communications Complex 25.06.2013.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Goldstone Deep Space Communications Complex 25.06.2013.jpg",
-   "shots": [
-    {
-     "search": "File:Goldstone Deep Space Communications Complex 25.06.2013.jpg",
-     "sources": [
-      "wikimedia"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "New NASA Radar Technique Finds Lost Lunar Spacecraft",
+     "source": "https://www.jpl.nasa.gov/news/new-nasa-radar-technique-finds-lost-lunar-spacecraft/",
+     "headline": "A SAFETY NET FOR THE MOON",
+     "paragraphs": [
+      "Ground-based radars could possibly play a part in future robotic and human missions to the moon, both for a collisional hazard assessment tool and as a safety mechanism for spacecraft that encounter navigation or communication issues."
      ],
-     "motion": "zoom_out",
-     "pick": 1
-    },
-    {
-     "footage": "night sky stars",
-     "search": "File:Goldstone DSN antenna.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left",
-     "cue": "జాగ్రత్త",
-     "footage_pick": 1,
-     "pick": 1
+     "highlight": [
+      "as a safety mechanism for spacecraft that encounter navigation or communication issues."
+     ]
     }
-   ],
+   },
    "seed_beat": 105
   },
   {
    "narration": "అంటే మన చంద్రయాన్, మౌనంగా ఉండి కూడా ఒక కొత్త టెక్నాలజీకి మొదటి పరీక్ష అయింది.",
    "narration_roman": "Ante mana Chandrayaan, mounangaa undi koodaa oka kottha technology ki modhati pareeksha ayindhi.",
    "chapter": 6,
-   "search": "File:Chandrayaan-1-01.jpg",
+   "search": "File:Goldstone DSN antenna.jpg",
    "visual_type": "ai_image",
    "visual": "a small cube-shaped lunar orbiter wrapped in crinkled gold foil, one flat dark-blue solar panel on a short arm, one smal",
    "shots": [
@@ -3819,15 +3817,15 @@
       "subject": "a small cube-shaped lunar orbiter wrapped in crinkled gold foil, one flat dark-blue solar panel on a short arm, one small round dish antenna on a thin boom above the Moon with the small blue Earth rising behind the lunar horizon",
       "moment": "silent, yet useful again",
       "people": "no people visible",
-      "setting": "black space close above the grey cratered Moon, the curved lunar horizon below",
-      "weather": "no air, perfectly still vacuum",
-      "light": "hard white sunlight from one side, deep black shadows, the light stays steady",
+      "setting": "the Mojave desert in California: dry brown hills, low creosote bushes, one huge white radio dish on a steel mount",
+      "weather": "dry clear night air",
+      "light": "cold starlight and one small warm lamp at the dish base",
       "camera": "medium wide shot, 35 mm lens",
-      "grade": "cold greys and blacks with warm gold highlights, realistic space documentary look",
+      "grade": "deep blue night, natural look, fine grain",
       "details": "the thin blue Earth, gold light on the foil",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "STILL USEFUL",
      "label_te": "ఇప్పటికీ ఉపయోగం"
     }
@@ -3847,7 +3845,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
@@ -3857,7 +3855,7 @@
    "narration": "చంద్రయాన్ వన్ ఈరోజు ఎక్కడుంది? ట్వంటీ సెవెన్టీన్ తర్వాత కొత్త చెక్ రిపోర్ట్, నాకు దొరకలేదు.",
    "narration_roman": "Chandrayaan one eeroju ekkadundhi? Twenty seventeen tharvaatha kottha check report, naaku dhorakaledhu.",
    "chapter": 6,
-   "search": "File:Chandrayaan-1-01.jpg",
+   "search": "File:Goldstone DSN antenna.jpg",
    "visual_type": "ai_image",
    "visual": "a small cube-shaped lunar orbiter wrapped in crinkled gold foil, one flat dark-blue solar panel on a short arm, one smal",
    "shots": [
@@ -3866,15 +3864,15 @@
       "subject": "a small cube-shaped lunar orbiter wrapped in crinkled gold foil, one flat dark-blue solar panel on a short arm, one small round dish antenna on a thin boom half in shadow above the Moon, only its gold edge lit",
       "moment": "nobody has checked again",
       "people": "no people visible",
-      "setting": "black space close above the grey cratered Moon, the curved lunar horizon below",
-      "weather": "no air, perfectly still vacuum",
-      "light": "hard white sunlight from one side, deep black shadows, the light stays steady",
+      "setting": "the Mojave desert in California: dry brown hills, low creosote bushes, one huge white radio dish on a steel mount",
+      "weather": "dry clear night air",
+      "light": "cold starlight and one small warm lamp at the dish base",
       "camera": "medium shot, 50 mm lens",
-      "grade": "cold greys and blacks with warm gold highlights, realistic space documentary look",
+      "grade": "deep blue night, natural look, fine grain",
       "details": "the panel dark, a faint rim of light on the foil",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 108
@@ -3883,7 +3881,7 @@
    "narration": "ఆ బరువైన ముద్దలు దాన్ని కిందికి లాగేశాయా? లేక ఇంకా తిరుగుతోందా? అది ఇంకా ఓపెన్ ప్రశ్నే.",
    "narration_roman": "Aa baruvaina muddhalu dhaanni kindhiki laagesaayaa? Leka inkaa thiruguthondhaa? Adhi inkaa open prashne.",
    "chapter": 6,
-   "search": "File:Chandrayaan-1-01.jpg",
+   "search": "File:Goldstone DSN antenna.jpg",
    "visual_type": "ai_image",
    "visual": "a long faint orbit line drawn as a thin curve of light dots around the grey Moon, one dot of gold on it",
    "shots": [
@@ -3892,15 +3890,15 @@
       "subject": "a long faint orbit line drawn as a thin curve of light dots around the grey Moon, one dot of gold on it",
       "moment": "still up there, or not",
       "people": "no people visible",
-      "setting": "black space close above the grey cratered Moon, the curved lunar horizon below",
-      "weather": "no air, perfectly still vacuum",
-      "light": "hard white sunlight from one side, deep black shadows, the light stays steady",
+      "setting": "the Mojave desert in California: dry brown hills, low creosote bushes, one huge white radio dish on a steel mount",
+      "weather": "dry clear night air",
+      "light": "cold starlight and one small warm lamp at the dish base",
       "camera": "very wide shot, 24 mm lens",
-      "grade": "cold greys and blacks with warm gold highlights, realistic space documentary look",
+      "grade": "deep blue night, natural look, fine grain",
       "details": "no labels, the curve fading into shadow",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 109
@@ -3918,7 +3916,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     },
     {
@@ -3927,7 +3925,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "cue": "విక్రమ్",
      "footage_pick": 2,
      "pick": 1
@@ -3949,7 +3947,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "footage_pick": 3,
      "pick": 1
     }
@@ -3960,7 +3958,7 @@
    "narration": "ఈ రాత్రి మీ డాబా మీద నుంచి చంద్రుడిని చూడండి. ఆ వెలుగులో ఎక్కడో, మన మొదటి మెషిన్ ఉంది.",
    "narration_roman": "Ee raathri mee daabaa meedha nunchi chandrudini choodandi. Aa velugulo ekkado, mana modhati machine undhi.",
    "chapter": 6,
-   "search": "File:Chandrayaan-1-01.jpg",
+   "search": "File:Goldstone DSN antenna.jpg",
    "visual_type": "ai_image",
    "visual": "a bright full Moon over a quiet Telugu town terrace, a plastic chair facing the sky",
    "shots": [
@@ -3977,7 +3975,7 @@
       "details": "a clothes line, a tulsi pot, the water tank",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "clip": {
       "t0": "the full Moon shines over the quiet terrace, the chair empty.",
       "t1": "a thin cloud drifts slowly past the Moon.",
@@ -3996,7 +3994,7 @@
    "narration": "పని పూర్తి చేసి, ఎవరికీ చెప్పకుండా మౌనంగా తిరుగుతున్న ఒక మిత్రుడు లాగా. కదా?",
    "narration_roman": "Pani poorthi chesi, evarikee cheppakundaa mounangaa thiruguthunna oka mithrudu laagaa. Kadhaa?",
    "chapter": 6,
-   "search": "File:Chandrayaan-1-01.jpg",
+   "search": "File:Goldstone DSN antenna.jpg",
    "visual_type": "ai_image",
    "visual": "a small cube-shaped lunar orbiter wrapped in crinkled gold foil, one flat dark-blue solar panel on a short arm, one smal",
    "shots": [
@@ -4005,15 +4003,15 @@
       "subject": "a small cube-shaped lunar orbiter wrapped in crinkled gold foil, one flat dark-blue solar panel on a short arm, one small round dish antenna on a thin boom small and calm above the bright curved horizon of the Moon",
       "moment": "a quiet friend in orbit",
       "people": "no people visible",
-      "setting": "black space close above the grey cratered Moon, the curved lunar horizon below",
-      "weather": "no air, perfectly still vacuum",
-      "light": "hard white sunlight from one side, deep black shadows, the light stays steady",
+      "setting": "the Mojave desert in California: dry brown hills, low creosote bushes, one huge white radio dish on a steel mount",
+      "weather": "dry clear night air",
+      "light": "cold starlight and one small warm lamp at the dish base",
       "camera": "wide shot, 35 mm lens",
-      "grade": "cold greys and blacks with warm gold highlights, realistic space documentary look",
+      "grade": "deep blue night, natural look, fine grain",
       "details": "soft light on the foil, the Earth a small blue dot far away",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 113
@@ -4031,7 +4029,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],

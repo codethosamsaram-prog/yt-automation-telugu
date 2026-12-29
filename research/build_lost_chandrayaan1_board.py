@@ -178,8 +178,8 @@ B("first", "ఇండియా నుంచి భూమి కక్ష్య �
     P("PSLV-C11 launch1.jpg"), F("earth from space", 1, "Looking Homeward (3003323872).jpg", cue="చంద్రుడి")])
 B("pad", "లాంచ్‌కి ముందు రాత్రి, లైట్ల మధ్య ఆ రాకెట్ ఇలా నిలబడి ఉంది.",
   "Launch ki mundhu raathri, lightla madhya aa rocket ilaa nilabadi undhi.", 1, [P("PSLV-C11 SLP.jpg")])
-B("map0", "బంగాళాఖాతం ఒడ్డున శ్రీహరికోట. ఆ రాకెట్‌ని కంట్రోల్ చేసింది, బెంగళూరు దగ్గర టీమ్.",
-  "Bangaalaakhaatham odduna Sriharikota. Aa rocket ni control chesindhi, Bengaluru dhaggara team.", 1,
+B("map0", "బంగాళాఖాతం ఒడ్డున శ్రీహరికోట. పైకి వెళ్ళాక ఆ స్పేస్‌క్రాఫ్ట్‌ని నడిపింది, బెంగళూరు దగ్గర టీమ్.",
+  "Bangaalaakhaatham odduna Sriharikota. Paiki vellaaka aa spacecraft ni nadipindhi, Bengaluru dhaggara team.", 1,
   scene=geomap([([80.2304, 13.7199], "SRIHARIKOTA", 0.5), ([77.3686, 12.9025], "BYALALU", 1.8), ([77.5946, 12.9716], "BENGALURU", 2.6)]),
   search="File:PSLV-C11 SLP.jpg")
 B("eleven", "దాని లోపల పదకొండు సైన్స్ పరికరాలు. ఇండియావి ఐదు, మిగతావి వేరే దేశాలవి.",
@@ -192,9 +192,9 @@ B("six", "అమెరికా, బ్రిటన్, జర్మనీ, స�
 B("world", "అంటే మొదటి మూన్ మిషన్‌కే, ప్రపంచం మనతో కలిసి చంద్రుడి వైపు చూసింది.",
   "Ante modhati Moon mission ke, prapancham manatho kalisi chandrudi vaipu choosindhi.", 1, [
     F("night sky stars", 2, "FullMoon2010.jpg#25"), P("Chandryaan1modelatNSPD24TVM2.jpg", cue="ప్రపంచం")])
-B("mass", "మొత్తం బరువు వెయ్యి మూడు వందల ఎనభై కిలోలు. అంటే, దాదాపు ఒక చిన్న కారు అంత.",
-  "Mottham baruvu veyyi moodu vandhala enabhai kilolu. Ante, dhaadhaapu oka chinna car antha.", 1, [
-    P("Chandrayaan-1-03.jpg"), S("a small white hatchback car parked on a quiet Hyderabad street in the evening", "about as heavy as a small car",
+B("mass", "మొత్తం బరువు వెయ్యి మూడు వందల ఎనభై కిలోలు. అంటే, దాదాపు ఒక మామూలు కారు అంత.",
+  "Mottham baruvu veyyi moodu vandhala enabhai kilolu. Ante, dhaadhaapu oka maamoolu car antha.", 1, [
+    P("Chandrayaan-1-03.jpg"), S("a plain white family sedan car parked on a quiet Hyderabad street in the evening", "about as heavy as a family car",
                                  "wet road, a tea stall light far behind", "medium shot, 35 mm lens", cue="కారు",
                                  **{**NIGHT, "setting": "a quiet Hyderabad street with low shops"})], callout="1,380", callout_sub="కిలోలు")
 
@@ -217,8 +217,8 @@ B("lunarorb", "నవంబర్ ఎనిమిదిన, చంద్రు�
 B("100km", "తర్వాత నెమ్మదిగా కిందికి దిగి, చంద్రుడి నేల నుంచి వంద కిలోమీటర్ల ఎత్తులో సెటిల్ అయింది.",
   "Tharvaatha nemmadhigaa kindhiki dhigi, chandrudi nela nunchi vandha kilometerla etthulo settle ayindhi.", 2, [
     P("On the Way Down (3036669129).jpg"), F("moon surface", 1, "FullMoon2010.jpg", cue="వంద")], callout="100 KM", callout_sub="ఎత్తు")
-B("hyd", "అంటే, హైదరాబాద్ నుంచి యాదాద్రి దాకా ఉన్నంత దూరం. చంద్రుడికి అంత దగ్గరగా.",
-  "Ante, Hyderabad nunchi Yaadhaadhri dhaakaa unnantha dhooram. Chandrudiki antha dhaggaragaa.", 2, [
+B("hyd", "అంటే, హైదరాబాద్ నుంచి నల్గొండ దాకా ఉన్నంత దూరం. చంద్రుడికి అంత దగ్గరగా.",
+  "Ante, Hyderabad nunchi Nalgonda dhaakaa unnantha dhooram. Chandrudiki antha dhaggaragaa.", 2, [
     S("a long empty highway at dawn through dry Telangana fields with rocky hills ahead", "that is how close it flew", "palm trees, white road markings, mist low on the fields",
       "wide shot, 24 mm lens", **{**NIGHT, "setting": "a highway in Telangana", "light": "soft blue dawn light"})])
 B("box", "మన చంద్రయాన్ నుంచి ఒక చిన్న పెట్టె విడిపోయింది. నవంబర్ పధ్నాలుగున. దాని పేరు, మూన్ ఇంపాక్ట్ ప్రోబ్.",
@@ -239,8 +239,8 @@ B("fall", "దాని పని ఒక్కటే. చంద్రుడి �
 B("25min", "ఇరవై అయిదు నిమిషాలు అది పడుతూనే ఉంది. ఎత్తు కొలుస్తూ, గాలిని చెక్ చేస్తూ.",
   "Iravai aidhu nimishaalu adhi paduthoone undhi. Etthu kolusthoo, gaalini check chesthoo.", 2, [
     P("On the Way Down (3036669129).jpg#40")], callout="25", callout_sub="నిమిషాలు")
-B("lesson1", "ఆ ఆల్టిమీటర్‌తో, రేపు చంద్రుడి మీద మెల్లగా దిగే టెక్నాలజీ టెస్ట్ చేశారు.",
-  "Aa altimeter tho, repu chandrudi meedha mellagaa dhige technology test chesaaru.", 2, [
+B("lesson1", "ఆ ఆల్టిమీటర్‌తో, తర్వాత చంద్రుడి మీద మెల్లగా దిగే టెక్నాలజీ టెస్ట్ చేశారు.",
+  "Aa altimeter tho, tharvaatha chandrudi meedha mellagaa dhige technology test chesaaru.", 2, [
     P("Chandrayaan-1-MIP1.jpg#30")])
 B("hit", "రాత్రి ఎనిమిదిన్నర దాటాక, అది దక్షిణ ధ్రువం దగ్గర షాకిల్టన్ క్రేటర్ పక్కన పడింది.",
   "Raathri enimidhinnara dhaataaka, adhi dhakshina dhruvam dhaggara Shackleton crater pakkana padindhi.", 2, [
@@ -249,9 +249,10 @@ B("hit", "రాత్రి ఎనిమిదిన్నర దాటాక, 
 B("touch", "మన దేశంలో తయారైన ఒక వస్తువు, మొదటిసారి చంద్రుడిని తాకింది.",
   "Mana dheshamlo thayaaraina oka vasthuvu, modhatisaari chandrudini thaakindhi.", 2, [P("Chandrayaan-1-MIP2.jpg#20")])
 B("hint", "పడుతూ అది పంపిన డేటాలో, ఒక చిన్న హింట్ ఉంది. అక్కడ నీటి ఆనవాళ్ళు!",
-  "Paduthoo adhi pampina data lo, oka chinna hint undhi. Akkada neeti aanavaallu!", 2, [
-    S("a thin trace of white frost along the shadowed inner wall of a lunar crater", "a first hint of water", "fine frost crystals on grey rock, total darkness beyond",
-      "tight close-up, 85 mm lens", label="WATER?", te="నీళ్ళా?")])
+  "Paduthoo adhi pampina data lo, oka chinna hint undhi. Akkada neeti aanavaallu!", 2,
+  scene=doc("Chandrayaan-1 Science", "ISRO: " + ISROS, "A FIRST HINT OF WATER",
+            ["Direct’ evidence for water (H2O) in the sunlit ambience from CHACE on MIP of Chandrayaan-I."],
+            "evidence for water (H2O) in the sunlit ambience"), search="File:Chandrayaan-1-MIP2.jpg#40")
 B("hintq", "ఆ హింట్ నిజమేనా? దానికి జవాబు, ఆ పెట్టె కాదు. పైన తిరుగుతున్న ఆ మెషిన్ ఇవ్వాలి.",
   "Aa hint nijamenaa? Dhaaniki javaabu, aa petti kaadhu. Paina thiruguthunna aa machine ivvaali.", 2, [
     S(CRAFT + " passing high over the south pole", "the orbiter must answer", "long shadows across the polar craters below", "high angle, 35 mm lens")])
@@ -275,8 +276,8 @@ B("why200", "కారణం, వేడిని తట్టుకోవడా�
 B("stars", "అది దారి తెలుసుకునేది నక్షత్రాలని చూసి. అందుకు స్టార్ సెన్సర్ అనే కళ్ళు ఉన్నాయి.",
   "Adhi dhaari thelusukunedhi nakshathraalani choosi. Andhuku star sensor ane kallu unnaayi.", 3, [
     F("stars night sky", 1, "FullMoon2010.jpg#45"), P("Chandrayaan-1.jpg", cue="స్టార్")])
-B("blind", "తొమ్మిది నెలలకి ఆ సెన్సర్ పోయింది. బ్యాకప్ సెన్సర్ కూడా, కొద్ది రోజుల్లోనే పోయింది.",
-  "Thommidhi nelalaki aa sensor poyindhi. Backup sensor koodaa, koddhi rojullone poyindhi.", 3,
+B("blind", "తొమ్మిది నెలలకి ఆ సెన్సర్ పోయింది. బ్యాకప్ సెన్సర్ కూడా, ఆ తర్వాత కొన్నాళ్ళకే పోయింది.",
+  "Thommidhi nelalaki aa sensor poyindhi. Backup sensor koodaa, aa tharvaatha konnaallake poyindhi.", 3,
   scene=check("ITS EYES", ("స్టార్ సెన్సర్", False, 0.6), ("బ్యాకప్ సెన్సర్", False, 1.8), ("గైరోస్కోప్‌లు", True, 3.0)), search="File:Chandrayaan-1.jpg#20", reveal=True)
 B("gyro", "మన టీమ్ తల పట్టుకుంది, కానీ వదల్లేదు. గైరోస్కోప్‌లతో దాన్ని పట్టి ఉంచారు. కానీ ఎన్ని రోజులు?",
   "Mana team thala pattukundhi, kaani vadhalledhu. Gyroscope latho dhaanni patti unchaaru. Kaani enni rojulu?", 3, [
@@ -305,8 +306,8 @@ B("cause", "అసలు ఏమైంది? ఇస్రో డేటా చె
   scene=doc("Chandrayaan-1 / Moon Impact Probe", "NASA Science: " + NASA, "MOST LIKELY CAUSE",
             ["The most likely cause of the end of the mission was the failure of the power supply due to overheating."],
             "failure of the power supply due to overheating"), search="File:Chandrayaan-1.jpg")
-B("nobody", "ఎవరి తప్పూ లేదు. మొదటిసారి చంద్రుడి దగ్గర, ఆ వేడి ఎంతో మనకి పక్కాగా తెలియదు.",
-  "Evari thappoo ledhu. Modhatisaari chandrudi dhaggara, aa vedi entho manaki pakkaagaa theliyadhu.", 3, [
+B("nobody", "ఇది ఎవరినో తప్పు పట్టే కథ కాదు. మొదటిసారి చంద్రుడి దగ్గరికి వెళ్ళిన మెషిన్‌కి, ప్రతి రోజూ ఒక కొత్త పరీక్షే.",
+  "Idhi evarino thappu patte katha kaadhu. Modhatisaari chandrudi dhaggariki vellina machine ki, prathi rojoo oka kottha pareekshe.", 3, [
     S(CRAFT + " alone in sunlight above the bright Moon", "a first time is always hard", "hard light, soft reflection of the Moon on the foil",
       "medium wide shot, 35 mm lens")])
 B("real", "ఇప్పుడు ఆ లెక్క చూద్దాం. ఫెయిల్ అయిందా? లేదా?",
@@ -326,8 +327,11 @@ B("notfail", "ఒక్క మాటలో, అది ఫెయిల్ కా�
 # ================================================================ 4 WATER
 b.look(search="File:Chandrayaan1 Spacecraft Discovery Moon Water.jpg", **SPACE)
 B("sep", "సెప్టెంబర్ టూ థౌజండ్ నైన్. అది మూగబోయిన నెల రోజులకి, ఒక వార్త ప్రపంచాన్నే కుదిపేసింది.",
-  "September two thousand nine. Adhi moogaboyina nela rojulaki, oka vaartha prapanchaanne kudhipesindhi.", 4, [
-    F("newspaper printing", 1, "Chandrayaan1 Spacecraft Discovery Moon Water.jpg"), P("Chandrayaan1 Spacecraft Discovery Moon Water.jpg", cue="వార్త")])
+  "September two thousand nine. Adhi moogaboyina nela rojulaki, oka vaartha prapanchaanne kudhipesindhi.", 4,
+  scene=doc("Brown Scientists Announce Finding of Water on the Moon", BROWN, "WATER ON THE MOON",
+            ["Brown University scientists have made a major discovery: The moon has distinct signatures of water."],
+            "The moon has distinct signatures of water.", style="news", outlet="Brown University", date="23 Sep 2009"),
+  search="File:Chandrayaan1 Spacecraft Discovery Moon Water.jpg")
 B("m3", "దానిపై ఉన్న నాసా పరికరం, ఎం త్రీ. చంద్రుడి నేల మీద నీటి గుర్తులు చూసింది.",
   "Dhaanipai unna NASA parikaram, M three. Chandrudi nela meedha neeti gurthulu choosindhi.", 4, [
     P("Moon Mineralogy Mapper left.jpg#30"), P("Chandrayaan1 Spacecraft Discovery Moon Water.jpg#30", cue="నీటి")], reveal=True)
@@ -355,9 +359,9 @@ B("ton", "ఒక టన్ను పై మట్టి తవ్వండి. �
   "Oka tonnu pai matti thavvandi. Dhaadhaapu oka litre bottle neellu raavachchu, scientists anchanaa.", 4, [
     S("one steel water bottle standing on a heap of grey lunar dust", "a ton of soil, one bottle of water", "fine grey dust on the bottle, hard sunlight",
       "medium shot, 50 mm lens"), P("Cassini and Chandrayaan-1 Agree.jpg#40", cue="సైంటిస్ట్స్")], callout="~1 L", callout_sub="టన్ను మట్టికి")
-B("ante", "అంటే, ఒక ట్రాక్టర్ నిండా మట్టి జల్లిస్తే, ఒక బాటిల్ మాత్రమే. కానీ అది కూడా పెద్ద విషయమే.",
-  "Ante, oka tractor nindaa matti jallisthe, oka bottle maathrame. Kaani adhi koodaa pedda vishayame.", 4, [
-    S("a red tractor trolley full of dry grey soil standing in an Andhra village field", "a trolley of soil for one bottle", "a neem tree, dry furrows, a bullock cart far away",
+B("ante", "అంటే, ఒక ఎడ్ల బండి నిండా మట్టి జల్లిస్తే, ఒక బాటిల్ మాత్రమే. కానీ అది కూడా పెద్ద విషయమే.",
+  "Ante, oka edla bandi nindaa matti jallisthe, oka bottle maathrame. Kaani adhi koodaa pedda vishayame.", 4, [
+    S("a wooden bullock cart full of dry grey soil standing in an Andhra village field, the bullocks resting", "a cartload of soil for one bottle", "a neem tree, dry furrows, a steel water bottle on the cart",
       "wide shot, 35 mm lens", **{**NIGHT, "setting": "a village field in coastal Andhra", "light": "soft evening sun", "grade": "warm natural colours"})])
 B("why", "ఎందుకంటే చంద్రుడి మీద మనుషులు ఉండాలంటే, భూమి నుంచి నీళ్ళు మోసుకెళ్ళడం చాలా ఖర్చు. మరి మంచు?",
   "Endhukante chandrudi meedha manushulu undaalante, bhoomi nunchi neellu mosukelladam chaalaa kharchu. Mari manchu?", 4, [
@@ -384,14 +388,14 @@ B("2018", "తొమ్మిదేళ్ళ తర్వాత, ట్వంట
   "Thommidhella tharvaatha, twenty eighteen lo, adhe M three data tho pakkaa proof vachchindhi.", 4, [
     S("a dark polar crater floor on the Moon with scattered bright patches of frost", "the proof comes nine years later", "pale blue-white frost on grey rock",
       "high angle, 35 mm lens"), P("Water Detected at High Latitudes on the Moon.jpg#20", cue="ప్రూఫ్")])
-B("icedoc", "చంద్రుడి ధ్రువాల మీద, నేల పైనే మంచు ఉంది. నాసా మాటల్లోనే.",
-  "Chandrudi dhruvaala meedha, nela paine manchu undhi. NASA maatallone.", 4,
-  scene=doc("Ice Confirmed at the Moon's Poles", ICE18, "ICE AT THE SURFACE",
-            ["In the darkest and coldest parts of its polar regions, a team of scientists has directly observed definitive evidence of water ice on the Moon's surface."],
-            "directly observed definitive evidence of water ice on the Moon's surface.", style="news", outlet="NASA JPL", date="20 Aug 2018"),
+B("icedoc", "చంద్రుడి ధ్రువాల మీద, నేల పైనే మంచు ఉంది. ఆ టీమ్ మాటల్లోనే.",
+  "Chandrudi dhruvaala meedha, nela paine manchu undhi. Aa team maatallone.", 4,
+  scene=doc("Direct evidence of ice on Moon surface discovered", HAWAII, "ICE AT THE SURFACE",
+            ["A team of scientists led by researchers from the University of Hawai‘i at Mānoa School of Ocean and Earth Science and Technology (SOEST) found the first direct evidence for the surface exposed water ice in permanently shaded regions (PSRs) of the Moon."],
+            "found the first direct evidence for the surface exposed water ice in permanently shaded regions (PSRs) of the Moon.", style="news", outlet="University of Hawaii", date="22 Aug 2018"),
   search="File:Water Detected at High Latitudes on the Moon.jpg")
-B("gift2", "ఇదే ఆ మెషిన్ మనకి ఇచ్చిన గిఫ్ట్. ఈరోజు ప్రపంచమంతా చంద్రుడి సౌత్ పోల్ వైపు చూస్తోంది.",
-  "Idhe aa machine manaki ichchina gift. Eeroju prapanchamanthaa chandrudi south pole vaipu choosthondhi.", 4, [
+B("gift2", "ఇదే ఆ మెషిన్ మనకి ఇచ్చిన గిఫ్ట్. ఈరోజు చాలా దేశాల మిషన్లు, చంద్రుడి సౌత్ పోల్ వైపే చూస్తున్నాయి.",
+  "Idhe aa machine manaki ichchina gift. Eeroju chaalaa dheshaala missions, chandrudi south pole vaipe choosthunnaayi.", 4, [
     F("moon", 3, "FullMoon2010.jpg#65"), P("Water Detected at High Latitudes on the Moon.jpg#40", cue="సౌత్")])
 B("butlost", "కానీ ఇంత ఇచ్చిన ఆ మెషిన్ ఎక్కడుంది? ఏడేళ్ళు, ఎవరికీ తెలియదు.",
   "Kaani intha ichchina aa machine ekkadundhi? Edellu, evarikee theliyadhu.", 4, [
@@ -423,9 +427,8 @@ B("far", "అది ఉన్నది మూడు లక్షల ఎనభై
   "Adhi unnadhi moodu lakshala enabhai vela kilometerla dhooramlo. Cheekatlo oka fridge ni vethakadam!", 5, [
     F("earth moon space", 1, "On the Way Down (3036669129).jpg#20"), P("Looking Homeward (3003323872).jpg#30", cue="చీకట్లో")], callout="3,80,000 KM", callout_sub="దూరం")
 B("police", "ఊహించండి. పోలీస్ స్పీడ్ గన్ రాడార్ దాదాపు ఒకటిన్నర కిలోమీటర్ల దాకానే చూస్తుంది.",
-  "Oohinchandi. Police speed gun radar dhaadhaapu okatinnara kilometerla dhaakaane choosthundhi.", 5, [
-    S("a traffic police speed gun resting on the bonnet of a jeep on a highway at dusk", "a small radar for cars", "headlights far away, a reflective jacket on the seat",
-      "medium shot, 50 mm lens", **{**NIGHT, "setting": "an Indian highway at dusk", "light": "orange dusk light"})])
+  "Oohinchandi. Police speed gun radar dhaadhaapu okatinnara kilometerla dhaakaane choosthundhi.", 5,
+  scene=check("RADAR RANGE", ("పోలీస్ గన్: ~1.5 కి.మీ.", True, 0.6), ("ఎయిర్‌పోర్ట్: ~100 కి.మీ.", True, 1.8), ("చంద్రయాన్: 3,80,000 కి.మీ.", True, 3.0)), search="File:Goldstone DSN antenna.jpg")
 B("atc", "ఎయిర్‌పోర్ట్ రాడార్ దాదాపు వంద కిలోమీటర్లు. మరి ఇక్కడ? వాటికి వేల రెట్లు ఎక్కువ.",
   "Airport radar dhaadhaapu vandha kilometerlu. Mari ikkada? Vaatiki vela retlu ekkuva.", 5, [
     F("airport radar", 1, "Goldstone Deep Space Communications Complex 25.06.2013.jpg")])
@@ -471,9 +474,8 @@ B("flat", "ఆ ఎకో ఒకసారి బలంగా, ఒకసారి 
     S(CRAFT + " turning one flat gold side towards the viewer", "flat metal walls flash the echo", "one flat side bright, the next side dark",
       "medium shot, 50 mm lens", **SPACE)])
 B("208", "రెండు సార్ల మధ్య టైమ్, రెండు గంటల ఎనిమిది నిమిషాలు. అదే చంద్రయాన్ ఒక చుట్టు టైమ్!",
-  "Rendu saarla madhya time, rendu gantala enimidhi nimishaalu. Adhe Chandrayaan oka chuttu time!", 5, [
-    S("a wall clock in a dark control room, its hands near two o'clock", "the gap between two echoes", "a red second hand, a printed orbit chart below",
-      "tight close-up, 85 mm lens", **{**ROOM, "people": "no people visible"})], reveal=True, callout="2 గం 8 ని", callout_sub="ఒక చుట్టు")
+  "Rendu saarla madhya time, rendu gantala enimidhi nimishaalu. Adhe Chandrayaan oka chuttu time!", 5,
+  scene=check("TWO ECHOES", ("ఎకో 1", True, 0.5), ("ఎకో 2", True, 1.5), ("మధ్య టైమ్: 2 గం 8 ని", True, 2.6)), search="File:Goldstone DSN antenna.jpg")
 B("found", "చుక్కలు చూపించిన వేట అయిపోయింది. మన చంద్రయాన్ దొరికింది! కానీ ఎక్కడ?",
   "Chukkalu choopinchina veta ayipoyindhi. Mana Chandrayaan dhorikindhi! Kaani ekkada?", 5, [
     S(CRAFT + " lit by the Sun above the Moon's north pole, clearly seen at last", "the lost craft is found at last", "every fold of gold foil sharp, the panel catching light",
@@ -506,18 +508,15 @@ B("seven2", "తర్వాత మూడు నెలల్లో, ఇంకో
 B("arecibo", "కొన్ని సార్లు ప్యూర్టో రికోలోని ఆరెసిబో డిష్ కూడా సాయం చేసింది. ఆ రోజుల్లో అదే అతి పవర్‌ఫుల్ రాడార్.",
   "Konni saarlu Puerto Rico loni Arecibo dish koodaa saayam chesindhi. Aa rojullo adhe athi powerful radar.", 5, [P("Arecibo Observatory Aerial View.jpg#30")])
 B("announce", "మార్చ్ తొమ్మిది, ట్వంటీ సెవెన్టీన్. నాసా ఈ వార్త ప్రపంచానికి చెప్పింది.",
-  "March thommidhi, twenty seventeen. NASA ee vaartha prapanchaaniki cheppindhi.", 5, [
-    F("newspaper", 2, "Goldstone DSN antenna.jpg"), P("Goldstone DSN antenna.jpg#30", cue="నాసా")])
-
-# ================================================================ 6 STILL CIRCLING
-b.look(search="File:Chandrayaan-1-01.jpg", **SPACE)
+  "March thommidhi, twenty seventeen. NASA ee vaartha prapanchaaniki cheppindhi.", 5,
+  scene=doc("New NASA Radar Technique Finds Lost Lunar Spacecraft", JPL, "ONE ACTIVE, ONE DORMANT", ["A new technological application of interplanetary radar pioneered by JPL scientists has successfully located spacecraft orbiting the moon -- one active, and one dormant."], "one active, and one dormant.", style="news", outlet="NASA JPL", date="9 Mar 2017"), search="File:Goldstone DSN antenna.jpg")
 B("matter", "ఇది మనకి ఎందుకు ముఖ్యం? చంద్రుడి చుట్టూ ఇప్పుడు చాలా మెషిన్లు తిరుగుతున్నాయి.",
   "Idhi manaki endhuku mukhyam? Chandrudi chuttoo ippudu chaalaa machine lu thiruguthunnaayi.", 6, [
     S("three small spacecraft at different heights above the grey Moon, far apart", "the Moon is getting crowded", "each craft a small bright point with a solar panel",
       "very wide shot, 24 mm lens")])
 B("safe", "ఏదైనా మెషిన్ మాట్లాడకపోతే, భూమి మీద నుంచే దాన్ని వెతకొచ్చు. ఢీకొట్టకుండా జాగ్రత్త పడొచ్చు.",
-  "Edhainaa machine maatlaadakapothe, bhoomi meedha nunche dhaanni vethakochchu. Dheekottakundaa jaagraththa padochchu.", 6, [
-    P("Goldstone Deep Space Communications Complex 25.06.2013.jpg"), F("night sky stars", 1, "Goldstone DSN antenna.jpg", cue="జాగ్రత్త")])
+  "Edhainaa machine maatlaadakapothe, bhoomi meedha nunche dhaanni vethakochchu. Dheekottakundaa jaagraththa padochchu.", 6,
+  scene=doc("New NASA Radar Technique Finds Lost Lunar Spacecraft", JPL, "A SAFETY NET FOR THE MOON", ["Ground-based radars could possibly play a part in future robotic and human missions to the moon, both for a collisional hazard assessment tool and as a safety mechanism for spacecraft that encounter navigation or communication issues."], "as a safety mechanism for spacecraft that encounter navigation or communication issues."), search="File:Goldstone Deep Space Communications Complex 25.06.2013.jpg")
 B("first2", "అంటే మన చంద్రయాన్, మౌనంగా ఉండి కూడా ఒక కొత్త టెక్నాలజీకి మొదటి పరీక్ష అయింది.",
   "Ante mana Chandrayaan, mounangaa undi koodaa oka kottha technology ki modhati pareeksha ayindhi.", 6, [
     S(CRAFT + " above the Moon with the small blue Earth rising behind the lunar horizon", "silent, yet useful again", "the thin blue Earth, gold light on the foil",
@@ -561,7 +560,7 @@ claims = [
       "This was India's first deep space mission (and first trip to the Moon)."),
     C("Communication with the spacecraft was lost on 29 August 2009, at 1:30 am local time, and the mission was concluded.", "silent proof 130 esa night", "fact", [ISRO, ESA, AP],
       "the mission was concluded when the communication with the spacecraft was lost on August 29, 2009."),
-    C("ISRO's ground station near Bengaluru (Byalalu) no longer received data and the craft no longer took commands; data came in on the orbit before.", "byalalu night 130 map0", "fact", [ESA, AP, ISRO],
+    C("ISRO's ground station near Bengaluru (Byalalu) no longer received data and the craft no longer took commands; data came in on the orbit before.", "byalalu night 130 map0", "fact", [ESA, AP, ISRO, SD08],
       "The Indian Space Research Organisation’s (ISRO) Deep Space Network at Byalalu near Bangalore, India, received data from Chandrayaan-1 during its previous orbit until 20:55 CEST."),
     C("It carried 11 scientific instruments built in India, USA, UK, Germany, Sweden and Bulgaria; five were Indian.", "eleven six", "fact", [ISRO, NASA],
       "The spacecraft carried 11 scientific instruments built in India, USA, UK, Germany, Sweden and Bulgaria."),
@@ -571,14 +570,14 @@ claims = [
     C("The impact probe carried a video imaging system, a radar altimeter (also to qualify technology for future landings) and a mass spectrometer for the thin lunar atmosphere.", "three lesson1", "fact", [ISROS, NASA, SD08],
       "Radar Altimeter – for measurement of altitude of the Moon Impact Probe and for qualifying technologies for future landing missions"),
     C("Two more NASA craft, Cassini and EPOXI, confirmed the M3 water finding.", "two", "fact", [W09, BROWN, NASA],
-      "Data from the Visual and Infrared Mapping Spectrometer, or VIMS, on NASA's Cassini spacecraft, and the High-Resolution Infrared Imaging Spectrometer on NASA's Epoxi spacecraft contributed to confirmation of the finding."),
-    C("The ice lies in polar craters whose floors never get sunlight.", "cold", "fact", [ICE18, SMITH10],
-      "Because of the very small tilt of the Moon's rotation axis, sunlight never reaches these regions."),
+      "the Visual and Infrared Mapping Spectrometer (VIMS) on the Cassini spacecraft and the High-Resolution Infrared Imaging Spectrometer on the EPOXI spacecraft"),
+    C("The ice lies in polar craters whose floors never get sunlight.", "cold", "fact", [ICE18, SAR, SMITH10],
+      "Their interiors are also in permanent sun shadow."),
     C("The orbiter's beam was about 200 km wide at the Moon, and the echo flashed strong and weak from the craft's flat metal sides.", "beam flat", "fact", [JPL, SPC],
-      "The 120-mile (200-kilometer) wide purple circle represents the width of the Goldstone radar beam at lunar distance."),
+      "The 124-mile (200 kilometers) wide purple circle represents the width of the Goldstone radar beam at lunar distance."),
     C("From the echoes the team estimated its speed and distance and updated its orbit.", "speed", "fact", [JPL, SD17],
       "The team used data from the return signal to estimate its velocity and the distance to the target."),
-    C("It orbited about 100 km above the lunar surface.", "100km", "fact", [ISRO, NASA], "The spacecraft was orbiting around the Moon at a height of 100 km from the lunar surface"),
+    C("It orbited about 100 km above the lunar surface (about Hyderabad to Nalgonda by road: our comparison).", "100km hyd", "fact", [ISRO, NASA], "The spacecraft was orbiting around the Moon at a height of 100 km from the lunar surface"),
     C("On 14 November 2008 the Moon Impact Probe separated; during a 25-minute descent it took pictures and measurements and hit near Shackleton crater at the south pole at 20:31 IST; it was the first Indian-built object to reach the Moon.",
       "box fall 25min hit touch", "fact", [NASA, SD08, PLAN08],
       "until it crashed onto the lunar surface at 15:01 UT near the Shackleton Crater at the lunar south pole"),
@@ -595,33 +594,33 @@ claims = [
     C("It had completed 312 days in orbit and more than 3,400 orbits; the mission was planned for two years; about 95% of its objectives were done.", "real 312 95 notfail", "fact", [ESA, NASA, AP, ISRO],
       "The satellite had completed 312 days in orbit, totalling more than 3400 orbits around the Moon"),
     C("In September 2009 NASA's M3 instrument on Chandrayaan-1 found signs of water molecules and hydroxyl on the Moon's surface, stronger at high latitudes.", "sep m3 map", "fact", [W09, BROWN, NASA],
-      "NASA's Moon Mineralogy Mapper, or M3, instrument reported the observations."),
+      "The discovery came from a paper published in Science detailing findings from the Moon Mineralogy Mapper (M3), a NASA instrument aboard the Indian spacecraft Chandrayaan-1."),
     C("It is not lakes or puddles: molecules bound with rock and dust in the top millimetres of the surface.", "nolake dust", "fact", [W09, BROWN],
       "When we say 'water on the moon,' we are not talking about lakes, oceans or even puddles."),
     C("Scientists estimate one ton of the top soil could give as much as 32 ounces of water, about one litre (our conversion).", "ton ante", "fact", [W09, BROWN],
-      "if you harvested one ton of the top layer of the moon's surface, you could get as much as 32 ounces of water"),
+      "harvesting one ton of the top layer of the moon’s surface would yield as much as 32 ounces of water"),
     C("NASA's Mini-SAR radar on Chandrayaan-1 found more than 40 small craters near the north pole with water ice, estimated at 600 million metric tons depending on thickness.", "ice 40 600", "fact", [SAR, SMITH10],
       "it's estimated there could be at least 1.3 trillion pounds (600 million metric tons) of water ice"),
     C("In 2018 M3 data gave definitive evidence of water ice at the surface in the darkest, coldest polar regions.", "2018 icedoc", "fact", [ICE18, HAWAII],
-      "a team of scientists has directly observed definitive evidence of water ice on the Moon's surface"),
-    C("Optical telescopes cannot find small objects in the Moon's glare; mascons (heavier lumps) can change an orbit over time and even make a craft crash.", "glare lumps mascon crash mystery", "fact", [JPL, SMITH],
+      "found the first direct evidence for the surface exposed water ice in permanently shaded regions (PSRs) of the Moon"),
+    C("Optical telescopes cannot find small objects in the Moon's glare; mascons (heavier lumps) can change an orbit over time and even make a craft crash.", "glare lumps mascon crash mystery", "fact", [JPL, SMITH, SD17],
       "the moon is riddled with mascons (regions with higher-than-average gravitational pull) that can dramatically affect a spacecraft's orbit over time, and even cause it to have crashed into the moon"),
-    C("NASA JPL's radar test found both NASA's LRO and Chandrayaan-1; LRO was easy because its orbit was known, Chandrayaan-1 needed 'a bit more detective work'.", "echo nasaq jpl test lro hard", "fact", [JPL, SPC, SMITH],
+    C("NASA JPL's radar test found both NASA's LRO and Chandrayaan-1; LRO was easy because its orbit was known, Chandrayaan-1 needed 'a bit more detective work'.", "echo nasaq jpl test lro hard", "fact", [JPL, SPC, SMITH, SD17],
       "Finding India's Chandrayaan-1 required a bit more detective work because the last contact with the spacecraft was in August of 2009."),
-    C("Chandrayaan-1 is a cube about 1.5 m on each side (refrigerator-sized).", "small", "fact", [JPL, SMITH, SPC], "a cube about five feet (1.5 meters) on each side"),
+    C("Chandrayaan-1 is a cube about 1.5 m on each side (refrigerator-sized).", "small", "fact", [JPL, SMITH, SPC, SD17], "a cube about five feet (1.5 meters) on each side"),
     C("It is about 380,000 km away; a police radar gun reaches about a mile, air traffic control radar about 60 miles.", "far police atc", "fact", [JPL, SD17],
       "The average police radar gun has an operational range of about one mile, while air traffic control radar goes to about 60 miles."),
-    C("The 70 m Goldstone antenna sent the microwaves, the 100 m Green Bank Telescope in West Virginia received the echoes.", "ds70 gbt usmap seven", "fact", [JPL, SPC, SMITH],
+    C("The 70 m Goldstone antenna sent the microwaves, the 100 m Green Bank Telescope in West Virginia received the echoes.", "ds70 gbt usmap seven", "fact", [JPL, SPC, SMITH, SD17],
       "JPL's team used NASA's 70-meter (230-foot) antenna at NASA's Goldstone Deep Space Communications Complex in California"),
     C("Because it is in a polar orbit, on 2 July 2016 the team aimed about 160 km above the north pole and waited.", "trick gate wait where", "fact", [JPL, SMITH, SD17],
       "on July 2, 2016, the team pointed Goldstone and Green Bank at a location about 100 miles (160 kilometers) above the moon's north pole"),
     C("Something crossed the beam twice in four hours, matching its predicted orbit of 2 hours 8 minutes.", "blip 208 found", "fact", [JPL, SD17],
       "Chandrayaan-1 was predicted to complete one orbit around the moon every two hours and 8 minutes."),
-    C("Its position had to be shifted by about 180 degrees, half a cycle, from the 2009 estimates; the orbit's shape was as expected.", "twist 180 track shape", "fact", [JPL, SPC, SMITH],
+    C("Its position had to be shifted by about 180 degrees, half a cycle, from the 2009 estimates; the orbit's shape was as expected.", "twist 180 track shape", "fact", [JPL, SPC, SMITH, SD17],
       "It turns out that we needed to shift the location of Chandrayaan-1 by about 180 degrees, or half a cycle from the old orbital estimates from 2009"),
-    C("Echoes came seven more times over three months, some with the Arecibo Observatory, then the most powerful astronomical radar.", "seven2 arecibo", "fact", [JPL, SMITH, SPC],
+    C("Echoes came seven more times over three months, some with the Arecibo Observatory, then the most powerful astronomical radar.", "seven2 arecibo", "fact", [JPL, SMITH, SPC, SD17],
       "Radar echoes from the spacecraft were obtained seven more times over three months"),
-    C("NASA JPL announced the find on 9 March 2017.", "announce", "fact", [JPL, SPC, SD17], "March 9, 2017"),
+    C("NASA JPL announced the find in March 2017 (its release is dated 9 March 2017).", "announce", "fact", [JPL, SPC, SD17], "Published 10 March 2017"),
     C("Such radars could help future Moon missions as a collision-hazard tool and to find craft with navigation or communication trouble.", "matter safe first2", "fact", [JPL, SD17],
       "Ground-based radars could possibly play a part in future robotic and human missions to the moon, both for a collisional hazard assessment tool and as a safety mechanism"),
 ]
