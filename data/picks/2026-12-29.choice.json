@@ -7,6 +7,78 @@
    "title_te": "వేల పెట్టెల రాజ ఖజానా... ఏళ్ల తరబడి దాక్కుంటూ ప్రయాణం!",
    "why": "China, 1933. The treasures of the emperor's palace were packed into thousands of crates and moved from place to place for years.",
    "found": "No popular video about this rescue found, in Telugu or English"
+  },
+  {
+   "id": "british-never-came",
+   "kind": "whatif",
+   "title_en": "What if the British had never come to India?",
+   "title_te": "బ్రిటిష్ వాళ్ళు ఇండియాకి రాకపోతే?!",
+   "why": "Would there be one India at all? Trains, borders, money and language, all different.",
+   "found": "YouTube, 30 Dec 2026: an English one has 17 lakh views; a Telugu one on what was taken has 10 lakh. Needs our own angle",
+   "notes": "Say clearly what is known history and what is a guess, and give more than one historian's view. Never blame a people of today, no party politics, no mention of the Nizams."
+  },
+  {
+   "id": "indus-silent-cities",
+   "kind": "mystery",
+   "title_en": "Ancient India: the cities that went silent, and a script nobody can read",
+   "title_te": "4,500 ఏళ్ళ క్రితం నగరాలు... ఆ రాత ఇప్పటికీ ఎవరూ చదవలేదు!",
+   "why": "Planned streets, drains and wells about 4,500 years ago. Then the cities emptied.",
+   "found": "YouTube, 30 Dec 2026: a Telugu video on ancient India has 5.8 lakh views, one on the Indus cities 3.3 lakh",
+   "notes": "One of three separate stories he asked for as 'ancient India, a few parts'. Complete on its own: never 'Part 1' or 'to be continued'. Lead: Harappa, Mohenjo-daro, Dholavira. The reasons for the end are debated: say so."
+  },
+  {
+   "id": "after-world-war-3",
+   "kind": "whatif",
+   "title_en": "What would the world look like after World War 3?",
+   "title_te": "మూడో ప్రపంచ యుద్ధం తర్వాత భూమి ఎలా ఉంటుంది?!",
+   "why": "The day after, the first winter, ten years later: what scientists really calculated.",
+   "found": "YouTube, 30 Dec 2026: an English short film has 1.3 crore views; the Telugu ones have 28,000 to 65,000",
+   "notes": "He asked for this one himself on 30 Dec 2026; that wins over the older 'never nuclear war' note. Start AFTER the war: climate and food studies. No prediction that it will come, no country named as the guilty one, no leaders, no panic, nothing on weapons."
+  },
+  {
+   "id": "crueler-than-hitler",
+   "kind": "person",
+   "title_en": "Was this man even more cruel than Hitler?",
+   "title_te": "హిట్లర్ కంటే క్రూరుడు?! చరిత్ర దాచిన ఆ మనిషి...",
+   "why": "A ruler few people here have heard of, and what he did to millions.",
+   "found": "YouTube, 30 Dec 2026: King Leopold II has 24 lakh views in English, but the Telugu video found has only 669",
+   "notes": "First choice: King Leopold II and the Congo (almost nothing in Telugu); only if the proof fails, Pol Pot. Keep it a question: death counts are disputed, say the range, and never make Hitler's crimes look smaller. No gore. Never a Nizam."
+  },
+  {
+   "id": "pataliputra-greek-guest",
+   "kind": "history",
+   "title_en": "Ancient India: a Greek guest saw our capital 2,300 years ago",
+   "title_te": "2,300 ఏళ్ళ క్రితం మన రాజధాని చూసి షాకైన గ్రీకు అతిథి!",
+   "why": "Megasthenes came to Pataliputra and wrote down what he saw. Some of it nobody believed.",
+   "found": "YouTube, 30 Dec 2026: a Telugu video on how a great Indian empire fell has 4.4 lakh views",
+   "notes": "One of three separate stories he asked for as 'ancient India, a few parts'. Complete on its own: never 'Part 1' or 'to be continued'. His book is lost: we only have what later writers quoted. Say so."
+  },
+  {
+   "id": "north-korea-punishments",
+   "kind": "secret",
+   "title_en": "North Korea: punished for what your grandfather did",
+   "title_te": "తాత చేసిన తప్పుకి మనవడికి శిక్ష! ఉత్తర కొరియా...",
+   "why": "Rules and punishments that people who escaped described to the United Nations.",
+   "found": "YouTube, 30 Dec 2026: Telugu videos on its rules have 13 lakh to 44 lakh views. Needs our own angle, not another list",
+   "notes": "Main proof: the United Nations inquiry report of 2014 and named testimony. Some famous stories were wrong or changed later (Shin Dong-hyuk): leave them out or say so. No gore, no AI likeness of a living leader."
+  },
+  {
+   "id": "humans-vanish",
+   "kind": "whatif",
+   "title_en": "What if all humans vanished tomorrow?",
+   "title_te": "రేపు మనుషులంతా మాయమైపోతే?!",
+   "why": "A big city empty after 1 day, 1 year and 100 years. The strongest pictures.",
+   "found": "YouTube, 30 Dec 2026: English ones have up to 92 lakh views; the best Telugu one has 1 lakh. Needs our own angle",
+   "notes": "Our own angle: an Indian city and an Indian dam, hour by hour, then year by year."
+  },
+  {
+   "id": "nalanda-lost-library",
+   "kind": "history",
+   "title_en": "Ancient India: the university whose library was lost",
+   "title_te": "ప్రపంచం మొత్తం చదువుకోవడానికి ఇక్కడికే వచ్చేది... తర్వాత ఏమైంది?!",
+   "why": "Students came from China and beyond. Then the books were gone.",
+   "found": "YouTube, 30 Dec 2026: Telugu videos have up to 1.4 lakh views, one English one 7.6 lakh",
+   "notes": "One of three separate stories he asked for as 'ancient India, a few parts'. Complete on its own: never 'Part 1' or 'to be continued'. The nine million books and the months of burning are later stories: mark them as told, not proved. Neutral about religions."
   }
  ],
  "custom": "",
@@ -29,5 +101,6 @@
   }
  ],
  "notes": "",
- "at": "2026-12-29T06:15:18.194Z"
+ "at": "2026-12-29T06:15:18.194Z",
+ "added_in_chat": "2026-12-30: the owner asked for these eight in the chat"
 }

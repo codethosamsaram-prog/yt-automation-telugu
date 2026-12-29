@@ -19,7 +19,7 @@ import time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
-from . import autopublish, manager, settings
+from . import autopublish, manager, picks, settings
 
 ROOT = settings.ROOT
 STATE = ROOT / "data" / "supply.json"      # {"released": {board: day it was released}, "again": [video ids rendered again]}
@@ -71,6 +71,16 @@ def last_of(cats: list[str], two: bool) -> str:
     return "" if two and last == "space" and cats[-2:-1] != ["space"] else last
 
 
+def lead(first: list[str], queue: dict[str, dict], cats: list[str], two: bool, picked: set[str]) -> list[str]:
+    """2026-12-30: eight picks of the owner at once would push out his "two of three videos are space". Until that day ends the waiting space
+    scripts go before his picks, except after two space videos in a row. No space script waiting = his picks come at once."""
+    i = next((n for n, s in enumerate(first) if s in picked), None)
+    if not two or i is None or cats[-2:] == ["space", "space"]:
+        return list(first)
+    space = [Path(k).stem for k, b in sorted(queue.items(), key=lambda x: x[1].get("queue_order", 99)) if b.get("category") == "space"]
+    return first[:i] + [s for s in space if s not in first[:i]] + [s for s in first[i:] if s not in space]
+
+
 def _cats() -> list[str]:
     """Categories of the last two released scripts."""
     return [_load(f, {}).get("category", "") for f in sorted((ROOT / "boards").glob("20??-??-??.json"))[-2:]]
@@ -98,9 +108,10 @@ def line() -> list[str]:
     clips = _load(ROOT / "data" / "clip_status.json", {}).get("boards", {})
     _, held, two = wishes(datetime.now(settings.TZ).date())
     cats, out = _cats(), []
+    first, picked = manager.first_slugs(), set(picks.slugs())
     while queue:
         free = {k: b for k, b in queue.items() if Path(k).stem not in held} or queue      # held ones stand at the very end
-        rel = order(free, clips, last_of(cats, two), manager.first_slugs())[0]
+        rel = order(free, clips, last_of(cats, two), lead(first, free, cats, two, picked))[0]
         cats.append(queue.pop(rel).get("category", ""))
         out.append(rel)
     return out
@@ -124,7 +135,8 @@ def release(now: datetime) -> str | None:
     _, held, two = wishes(now.date())
     queue = {k: b for k, b in queue.items() if Path(k).stem not in held}
     last = last_of(_cats(), two)
-    for rel in order(queue, _load(ROOT / "data" / "clip_status.json", {}).get("boards", {}), last, manager.first_slugs()):
+    first = lead(manager.first_slugs(), queue, _cats(), two, set(picks.slugs()))
+    for rel in order(queue, _load(ROOT / "data" / "clip_status.json", {}).get("boards", {}), last, first):
         r = subprocess.run([sys.executable, "-m", "ytauto.writer", rel], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
         if r.returncode or not r.stdout.startswith("OK"):
             print(f"[supply] {rel} is not ready: {(r.stdout or r.stderr).strip()[:200]}")

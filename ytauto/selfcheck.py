@@ -247,6 +247,9 @@ def main() -> int:
     if _su.wishes(_dt(2027, 1, 5), _w) != (["a"], {"b"}, True) or _su.wishes(_dt(2027, 1, 12), _w) != (["a"], set(), False) \
             or [_su.last_of(c, True) for c in ([], ["x", "space"], ["space", "space"], ["space", "x"])] != ["", "", "space", "x"] or _su.last_of(["space"], False) != "space":
         bad.append("supply.wishes: the owner's order, a held script or two space videos of three go wrong")
+    _lq = {"q/s.json": {"category": "space"}, "q/p.json": {"category": "history"}}
+    if [_su.lead(["t", "p"], _lq, c, two, {"p"}) for c, two in ((["x", "space"], True), (["space", "space"], True), (["x", "space"], False))] != [["t", "s", "p"], ["t", "p"], ["t", "p"]]:
+        bad.append("supply.lead: his picks push out the two space videos of three")
     _l = _su.line()
     if len(_l) != len(set(_l)) or len(_l) != len(list((_su.ROOT / "boards" / "queue").glob("*.json"))):
         bad.append("supply.line loses or repeats a queued script")

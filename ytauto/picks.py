@@ -87,7 +87,7 @@ def items() -> dict[str, dict]:
     out = {}
     for d, c in choices().items():
         for t in c.get("picks") or []:
-            out[f"{d}:{t['id']}"] = {"topic": t, "notes": c.get("notes", "")}
+            out[f"{d}:{t['id']}"] = {"topic": t, "notes": " ".join(x for x in (t.get("notes"), c.get("notes")) if x)}
         if c.get("custom"):
             out[f"{d}:own-{hashlib.sha1(c['custom'].encode()).hexdigest()[:8]}"] = {"custom": c["custom"], "notes": c.get("notes", "")}
     return out

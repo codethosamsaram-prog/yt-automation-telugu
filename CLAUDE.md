@@ -314,6 +314,10 @@ top-level `"category"`: one of the ids below. Phase A's 5 topic ideas must span 
 | `whatif` | "What if ...?" (owner 2026-12-26: topics "that attract people very very much", instead of hot news) | all humans vanish, 11 days without sleep, the Moon disappears; list "WHAT IF AND BIG CURIOSITY" in `research/TOPIC_IDEAS.md` (it names three topics the owner does NOT want) | see WHAT IF RULES below the table |
 | `news` | The deep story behind a recent news event | Matsya 6000's 503 m trial (Dec 2026) and the 6,000 m dive | a news clipping in beats 1-3; date every status line, facts age; no ongoing court cases, no politics |
 
+**EIGHT TOPICS FROM THE OWNER (2026-12-30, in the chat; in `data/picks/2026-12-29.choice.json`):** the British never came, three separate ancient India stories, the world after World War 3, a man
+crueler than Hitler, North Korea's punishments, a world without humans. Written in that order; `picks open` prints the notes for each. Until 2027-01-12 waiting space scripts still take two of three
+places before his picks (`supply.lead`).
+
 **THE OWNER PICKS (owner 2026-12-26: "from tomorrow send me a mail for selecting topics, I will pick one or enter a small title, you work on that").** `ytauto/picks.py`
 mails him 12 topics (was 8; owner 27 Dec: "from now send more topics like this": body, real lives, animals, mystery, mostly Indian) every day at 11:30 IST; he may take several, type his own title, and mark topics "more like this" (`data/picks/<day>.choice.json`). **The queue writer's FIRST job in every run, before repairs, remakes and
 any new script, also when the queue is full:** `python -m ytauto.picks open`. If a choice waits, write the oldest one as `boards/queue/<slug>.json` with `"pick_of": "<the key that picks open prints, <day>:<id>>"`,
