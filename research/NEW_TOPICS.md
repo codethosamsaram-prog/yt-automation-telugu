@@ -3,6 +3,16 @@
 Written by `ytauto/topics.py` every day at 11:30 IST. Do not edit by hand. Rules: CLAUDE.md, WHAT IF RULES.
 Leads only: nothing is proved. Before writing one, search the web and YouTube for it in Telugu; if a well-watched Telugu video already asks the same, change the question or take the next.
 
+## 2026-12-29
+
+**Why videos are getting famous now:**
+
+- Existential scale & cosmic terror: Promising revelations about massive celestial anomalies, climate collapse, or AI dominance triggers deep survival anxiety and curiosity.
+- Bizarre physical limits & body miracles: Framing extreme biological survival, medical anomalies, or surreal physical phenomena as personally testable or unbelievable truths.
+- Forbidden legends & dark local thrillers: Combining real-world crime plans or ancient sacred mysteries with fear, hidden masterplans, and unexplainable occurrences.
+
+No idea passed the strict look today: invent your own from the reasons above (CLAUDE.md, WHAT IF RULES).
+
 ## 2026-12-27
 
 **Why videos are getting famous now:**
