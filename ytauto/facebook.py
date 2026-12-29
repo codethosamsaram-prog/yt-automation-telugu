@@ -9,6 +9,8 @@ Nothing happens until the owner has made a Page and saved the secrets FB_PAGE_ID
 
 Only Shorts that are already PUBLIC on YouTube (the owner's "Yes, publish" stays the gate), only from renders since
 2026-12-24 (artifact "shorts-<run>"; older Shorts had broken Telugu letters), 4 a day at most, 3 hours apart, 08-22 IST.
+Owner 2026-12-29 ("do it"): also our most watched older Shorts, one a day, on top of the 4: data/facebook_best.json, in its order
+(cut again with correct letters by recut.yml).
 Every Reel carries Facebook's own "made with AI" mark.
 """
 
@@ -26,6 +28,7 @@ from . import settings
 
 API = "https://graph.facebook.com/v27.0"
 STATE = settings.ROOT / "data" / "facebook.json"
+BEST = settings.ROOT / "data" / "facebook_best.json"
 REPO = os.getenv("GITHUB_REPOSITORY", "codethosamsaram-prog/yt-automation-telugu")
 PER_DAY, GAP_H, HOURS = 4, 3, range(8, 22)
 
@@ -36,13 +39,20 @@ def text(title: str, full_url: str) -> str:
     return f"{te}\n{en}\n\nపూర్తి కథ YouTube లో, ఛానెల్: TeluguDiscoverX\nFull story on YouTube, channel: TeluguDiscoverX\n{full_url}\n\n🔔 ఇలాంటి కథలు ఇంకా కావాలంటే, YouTube లో సబ్‌స్క్రైబ్ చేసుకోండి\nSubscribe on YouTube for more stories like this\n\n#Telugu #TeluguStories #TeluguFacts".replace("\n\n\n", "\n\n")
 
 
-def pick(files: list[dict], public: set[str], state: dict, now: datetime) -> dict | None:
-    """The next Short to post, or None. `files` = every Short with a stored file, newest render first."""
+def pick(files: list[dict], public: set[str], state: dict, now: datetime, best: list[dict] = ()) -> dict | None:
+    """The next Short to post, or None. `files` = every Short with a stored file, newest render first. `best` = older hits: the first one
+    not posted yet goes out once a day, before the new ones, and does not use up one of their 4 places."""
     posted = state.get("posted", {})
     times = [datetime.fromisoformat(p["at"]) for p in posted.values()]
-    if now.hour not in HOURS or sum(t.date() == now.date() for t in times) >= PER_DAY:
+    hits = {b["video_id"] for b in best}
+    today = [k for k, p in posted.items() if datetime.fromisoformat(p["at"]).date() == now.date()]
+    if now.hour not in HOURS or (times and now - max(times) < timedelta(hours=GAP_H)):
         return None
-    if times and now - max(times) < timedelta(hours=GAP_H):
+    if not hits & set(today):
+        hit = next((b for b in best if b["video_id"] in public and b["video_id"] not in posted), None)
+        if hit:
+            return hit
+    if len(set(today) - hits) >= PER_DAY:
         return None
     return next((f for f in files if f["video_id"] in public and f["video_id"] not in posted), None)
 
@@ -99,7 +109,8 @@ def post() -> int:
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     promo = json.loads((settings.ROOT / "data" / "promote.json").read_text(encoding="utf-8"))
     now = datetime.now(settings.TZ)
-    s = pick(_files(), set(promo.get("public_shorts") or []), state, now)
+    best = json.loads(BEST.read_text(encoding="utf-8")) if BEST.exists() else []
+    s = pick(_files(), set(promo.get("public_shorts") or []), state, now, best)
     if not s:
         print("[facebook] nothing to post now")
         return 0

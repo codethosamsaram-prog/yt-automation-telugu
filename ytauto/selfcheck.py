@@ -456,6 +456,14 @@ def main() -> int:
            facebook.pick(fs, {"x", "y"}, done(1), n0), facebook.pick(fs, set(), {}, n0), facebook.pick(fs, {"x"}, {}, n0.replace(hour=2))]
     if [g and g["video_id"] for g in got] != ["x", "y", "y", None, None, None]:
         bad.append("facebook.pick breaks its rules")
+    P = lambda *a: {"posted": {k: {"at": (n0 - timedelta(hours=h)).isoformat()} for k, h in a}}  # noqa: E731  older hits: one a day, beside the 4 new ones
+    n0, hits, pub = n0.replace(hour=21), [{"video_id": "h1"}, {"video_id": "h2"}], {"x", "y", "h1", "h2"}
+    four = [(k, h) for k, h in zip("abcd", (13, 10, 7, 4))]
+    got = [facebook.pick(fs, pub, P(), n0, hits), facebook.pick(fs, pub, P(("h1", 4)), n0, hits), facebook.pick(fs, pub, P(("h1", 24)), n0, hits),
+           facebook.pick(fs, pub, P(*four), n0, hits), facebook.pick(fs, pub, P(*four[1:], ("h1", 13)), n0, hits),
+           facebook.pick(fs, pub, P(*four, ("h1", 12)), n0, hits), facebook.pick(fs, pub, P(("h1", 1)), n0, hits), facebook.pick(fs, {"x"}, P(), n0, hits)]
+    if [g and g["video_id"] for g in got] != ["h1", "x", "h2", "h1", "x", None, None, "x"]:
+        bad.append("facebook.pick: the daily older hit breaks the rules")
     from ytauto import captions, translate   # an "en" title hid the Telugu one from English phones (2026-12-23)
     _batch, translate.batch = translate.batch, (lambda texts, lang, **k: [f"{lang}:{x}" for x in texts])
     try:
