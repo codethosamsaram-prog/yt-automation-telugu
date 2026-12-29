@@ -78,3 +78,4 @@
 {"at": "20261229-1259", "branch": "improve/20261229-linked-shorts", "result": "merged", "change": "The Gaganyaan robot Short now opens on the robot itself, and six Shorts are linked to their full videos", "selfcheck_tail": ""}
 {"at": "20261229-1311", "branch": "improve/20261229-ten-shorts-a-day", "result": "merged", "change": "Ten Shorts a day on YouTube and Facebook: 31 new moments, and every new video brings its own extra ones", "selfcheck_tail": ""}
 {"at": "20261229-1314", "branch": "improve/20261229-space-two-of-three", "result": "merged", "change": "Owner's yes: the Gaganyaan robot video comes next, two of three new videos are space until 12 January, mythology waits until 6 January", "selfcheck_tail": ""}
+{"at": "20261229-1335", "branch": "improve/20261229-extra-look-words", "result": "merged", "change": "The picture check of extra Shorts now knows the spoken words, and a too short one is not cut again", "selfcheck_tail": ""}
