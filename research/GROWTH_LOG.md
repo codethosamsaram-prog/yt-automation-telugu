@@ -4,6 +4,13 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-29 11:45 (openings of Gandikota and the 1971 phone call; the owner asked for it)
+- Found: only 36-61 % still watch at 0:30 on the four full videos with data. Gandikota repeated its hook at 0:22 and had filler at 0:39; the call opened on a
+  date and gave a job title and an address at 0:39. It also said Parliament took it up "the next day": the record says 26 May, two days later.
+- Changed (boards 2026-12-27 and 2026-12-28, narration only, 4 lines each, `research/openings_20261229.py`): a new true surprise in each of those places
+  (two guns, 12,000 diggers and five bags, the priests threatened; one call worth 60 lakh). Pictures, clips, titles and thumbnails are untouched.
+- Will see: share still watching at 0:30 (target 65 %) against Konark 61, Roopkund 45, Kailasa 42, Chandrayaan 36. A hint only: topics differ too.
+
 ## 2026-12-29 09:18 (old gold coins were asking for clips of a modern market)
 - Found: the last Sangameswaram render had 5 real video clips (target 10+). The top-up asked for "india market" for lines about old gold coins (31 of 32 such matches in coming scripts came from "gold", "money" or "trade", not a market), and "River Krishna" was shortened to "Krishna", which brought butterflies. The check dropped them all, so the places stayed still photos.
 - Changed (ytauto/footage.py): only "market" or "bazaar" now asks for a market clip, and a river's name is no longer searched alone. Limits and the clip check unchanged.
