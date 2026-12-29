@@ -222,10 +222,18 @@ themselves after the checks (AUTOMATIC PUBLISHING). A run started as "Improver m
 
 ## TOPIC MIX (owner 2026-12-01): not only temples
 
-**FOCUS for the next 30 videos (owner 2026-12-23, "more views and subscribers"):** about 8 of 10 new scripts from
-`mahabharata`, `temple` and `space` (ISRO first), alternating between them, so YouTube learns who the channel is for; the
-rest from the other categories. `museum` scripts wait at the end of the queue. New queue scripts in the three focus
-categories get a lower `queue_order` than the others.
+**FOCUS (owner 2026-12-29, "make real mysteries and true stories the main focus"; replaces the mahabharata/temple/space focus of 23 Dec):** the next 10 new
+scripts are TRUE stories with a mystery or a turn nobody expects, about one person, animal, place or object, mostly Indian. Goal: YouTube and viewers learn what this channel is for. In this order, by
+pool `id` (`data/picks/pool.json`; the text there is a lead, never proof):
+`palace-treasure-on-the-run` (his pick), `alive-on-earth-dead-on-paper`, `champawat-tigress`, `prince-from-pyre`, `monk-mummy-spiti`, `frozen-in-sleep`, `taj-mahal-vanished`, `birds-of-jatinga`,
+`gods-under-the-soil`, `raised-by-wolves`.
+- His picks still come first, then a `timely` story, then this list. It wins over LOCAL FIRST, the every-third-`whatif` rule and the topic lists in `research/QUEUE_WRITER.md` until all ten are written or skipped.
+- Each gets top-level `"focus": "<kind>"` (`person`, `animal`, `mystery`, `body`, `secret` ...), the category that fits (mostly `history`) and `queue_order` 2-7. `supply.order` then releases it before the
+  other scripts as soon as its clips are ready. "Never two in a row from one category" does not count between them: here never two of the same `focus` kind in a row.
+- **Room for them:** until the list is done the writer may go up to 14 queued scripts, instead of 8 or 11.
+- All proof rules stay. Say what is proved, what is only told and what nobody knows; a solved mystery gets its true answer. If strong sources can't carry a story, skip it, say why in the commit message and
+  take another true story of the same kind from the pool. Living people: public facts only, no AI likeness. No gore, no mocking of the ill or of a belief.
+- `temple` and `mahabharata` scripts already queued stay and fill the gaps. When the list is done: compare these videos with the older ones (views at 48 h, watching at 0:30, new subscribers per 1,000 views) before the next focus is chosen.
 
 **PROMOTION (owner 2026-12-23: "keep on promoting my channel 24/7", free, anonymous; tool `ytauto/promote.py`, daily in
 `analytics.yml`):**
@@ -258,7 +266,7 @@ categories get a lower `queue_order` than the others.
   descriptions, comments, logs or commit messages. Only the channel name and telugufiles07@gmail.com are public. The channel is called **TeluguDiscoverX** (@TeluguDiscoverX) since 2026-12-25; before: TeluguHiddenKnowledge.
 - Never: view bots, sub-for-sub, comments or links on other channels.
 
-**LOCAL FIRST (measured 2026-12-23, `research/growth_study.md`):** for Telugu channels under 5,000 subscribers, full
+**LOCAL FIRST (after the FOCUS list above; measured 2026-12-23, `research/growth_study.md`):** for Telugu channels under 5,000 subscribers, full
 videos on Andhra/Telangana temples and forts got about twice the views of far-away ones. So a new `temple` script (and
 a `history` one about a fort) takes the next open topic from "LOCAL TELUGU PLACES" in `research/TOPIC_IDEAS.md`. That
 list and the `mahabharata` row come BEFORE any topic list inside a routine's own prompt (that list still names a Nizam
@@ -267,7 +275,7 @@ up to 11 queued scripts instead of 8. A new local script gets the lowest free `q
 The searched place name stands in the title in Telugu AND English ("... | Gandikota Fort Mystery Telugu").
 
 The owner said: "why only temples?" Rotate through these categories (table below). **Never two scripts in a row from the same
-category** (check the last 2 boards in `boards/` and `boards/queue/`, field `"category"`). Every board JSON gets a
+category** (FOCUS stories: see there; check the last 2 boards in `boards/` and `boards/queue/`, field `"category"`). Every board JSON gets a
 top-level `"category"`: one of the ids below. Phase A's 5 topic ideas must span at least 4 categories.
 
 | id | Category | Examples | Rules |
