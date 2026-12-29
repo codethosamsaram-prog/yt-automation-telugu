@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-29 17:30 (a coming video said "according to the time" where it meant TIME magazine)
+- Found: full videos lose viewers early (30-50 points gone by 0:28). The newest script (Lal Bihari, dead on paper) named TIME magazine only as "టైమ్" in 5 lines, which is heard as "the time"; its second line began "a science magazine wrote like this" before the man's name.
+- Changed (boards/queue/alive-on-earth-dead-on-paper.json, 7 lines, both narration lines): "TIME magazine", "Open magazine", and the name now comes first. Facts, pictures and clips unchanged. `ytauto/writer.py` now warns on a bare "టైమ్" for the magazine.
+- Will see: share still watching at 0:30 on this video. A few words, so hardly measurable; it is a plain mistake removed.
+- Rejected: more real photos for it (26 of 124; no good free photos of this man were searched this run), new search words or titles, any visible change to the next two videos (the plan asks to wait).
+
 ## 2026-12-29 17:15 (the best video had no subscribe button at its end; what a new visitor sees first)
 - Found: Voyager 1 (652 views) and Barbarika had NO end screen, so nobody who watched to the end was offered the channel or a next video. The channel page still welcomed new visitors with
   Konark (60-64% watching at 0:30) instead of Voyager (74%). Ready remakes of old videos (Lepakshi, Ramappa) stood before every new ISRO story in the release line.
