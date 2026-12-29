@@ -264,5 +264,39 @@
    "2026-12-29T16:00:00+05:30"
   ],
   "commented": true
+ },
+ "6rBpahs99Qk": {
+  "title": "నీళ్ళలో మునిగే సంగమేశ్వరం గుడి?! | Sangameswaram Temple Mystery Telugu",
+  "topic": "Sangameswaram: the temple under the Srisailam backwater and its twin moved stone by stone to Alampur",
+  "board": "boards/2026-12-26.json",
+  "run": "52429908010",
+  "number": "60",
+  "shorts": [
+   "Itcyqvnwduw",
+   "CFTDPb24HCQ",
+   "jGRIdH8cG7U",
+   "bI3xNiLpSgw"
+  ],
+  "comment": "మీరైతే గుడిని తరలించేవారా, నీళ్ళకే వదిలేసేవారా? కామెంట్‌లో చెప్పండి.",
+  "score": 77.0,
+  "wrong_pictures": [
+   {
+    "file": "final_video.mp4",
+    "sec": 554.0,
+    "line": "document scene, narration \"August okatina, gudi mallii neellaloki vellipoyindhi. Newslo kuudaa vachindhi.\"",
+    "kind": "cut",
+    "why": "The header text and date at the top edge of the frame ('DECCAN CHRONICLE') are cut off by the border of the video."
+   }
+  ],
+  "checked": "2026-12-29T09:21+05:30",
+  "status": "scheduled",
+  "problems": [],
+  "publish_at": "2026-12-29T18:00:00+05:30",
+  "shorts_at": [
+   "2026-12-29T19:30:00+05:30",
+   "2026-12-29T21:00:00+05:30",
+   "2026-12-30T13:00:00+05:30",
+   "2026-12-30T16:00:00+05:30"
+  ]
  }
 }
