@@ -479,6 +479,12 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     if "telugu" not in board["title"].lower():   # people search "<name> telugu" (2026-12-23)
         board["warnings"].append('title: put the word "Telugu" in its English half, that is how people search')
     board["warnings"] += spoken_problems([b["narration"] for b in board["beats"]])
+    # "టైమ్ ప్రకారం" sounds like "according to the time": a board citing TIME must say "టైమ్ మేగజైన్" (2026-12-29)
+    if any("time.com/" in s for c in board.get("claims") or [] for s in c.get("sources") or []):
+        bare = [i for i, b in enumerate(board["beats"])
+                if re.search(r"టైమ్ (?!మేగజైన్)(?:\S+ ){0,5}?(?:ప్రకారం|రాసింది)", b["narration"])]
+        if bare:
+            board["warnings"].append(f'beats {bare}: TIME the magazine is heard as "the time": say "టైమ్ మేగజైన్"')
     if len(leak := opening_leaks([b["narration"] for b in board["beats"]])) >= 2:
         board["warnings"].append(f"beats {leak}: directions, dates, dynasties or talk about sources in the first 90 s, where "
                                  "Konark lost half its viewers; keep the story moving there and tell those later")
