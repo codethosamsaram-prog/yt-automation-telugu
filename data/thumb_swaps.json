@@ -97,8 +97,16 @@
   ]
  },
  "Y8UdvV3SxxM": {
-  "current": "a",
-  "history": []
+  "current": "b",
+  "history": [
+   {
+    "from": "a",
+    "to": "b",
+    "at": "2026-12-29T08:47+00:00",
+    "why": "CTR 3.38% on 325 home page impressions",
+    "ctr": 3.38
+   }
+  ]
  },
  "rtktZwGPyRw": {
   "current": "a",
@@ -113,6 +121,10 @@
   "history": []
  },
  "NN52t9bLhU0": {
+  "current": "a",
+  "history": []
+ },
+ "6rBpahs99Qk": {
   "current": "a",
   "history": []
  }
