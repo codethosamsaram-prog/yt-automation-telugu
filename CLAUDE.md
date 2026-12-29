@@ -239,8 +239,9 @@ pool `id` (`data/picks/pool.json`; the text there is a lead, never proof):
 `analytics.yml`):**
 - Before choosing a NEW queue topic, read `search_ideas` in `data/promote.json` (updated every morning) = what people type
   into YouTube; prefer a topic found there when it fits the FOCUS, and use those words in the English half of the title.
-- **Never choose or write a script because a Short was liked** (owner 2026-12-23: "dont write scripts from the most liked
-  shorts"). `winners` in that file is only for the owner's weekly mail. Topics come from the FOCUS and TOPIC MIX.
+- **FOLLOW THE HITS (2026-12-29; the owner lifted his rule of 23 Dec "dont write scripts from the most liked shorts" for the goal of 2,000 subscribers in a month):** read "Hits to follow" in
+  `research/LESSONS.md`. About every 4th new script (never two in a row) is a NEW true story with the same PULL as the top hit there: the same feeling, question or kind of hero, another event, person and
+  place. Never the same story again, never a stretched-out Short. All proof rules stay. His picks and a `timely` story still come first; it may stand between two FOCUS stories and gets `"focus": "hit"`.
 - Every new board has `"title_b"`: a second true title from another angle with the searched words (e.g. "... | Barbarik
   Story in Telugu"). `analytics.py` tries it once when few people click and no thumbnail is left. The first `title` too
   must hold the main searched name in English.
@@ -573,7 +574,7 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   - 0:00-0:05 (beat 0): a visual pattern interrupt that shows the EXACT mystery on the thumbnail. Make it a hero clip
     (`"video": true` on its first shot). No greeting, no channel name, no logo in the beats themselves.
   - **The opening (owner 2026-12-23, "more views": the story starts at once):** no intro before beat 0. The first ~13 s
-    (beats 0-3) ARE the hook: open on the strangest moment, promise the answer, no greeting. Then the renderer plays a 2.5 s
+    (beats 0-3) ARE the hook: open on the strangest moment, promise the answer, no greeting. No logo break since 2026-12-29 (`config.json` intro.enabled false: Kailasa lost 83 -> 64 % around it); when it is on, the renderer plays a 2.5 s
     channel logo by itself (`build._hook_end`: the hard cut or chapter card nearest 13 s) and the story goes on. Nothing to
     write for it; `"intro": false` turns it off. The old 9 s topic montage is still there (config.json intro.montage
     "channel"). Every timestamp (chapters, Shorts, QA) follows it (`motion_engine._scene_starts`).

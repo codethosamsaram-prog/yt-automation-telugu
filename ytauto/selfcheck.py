@@ -222,6 +222,10 @@ def main() -> int:
             bad.append("scenes: the log hides why the pictures were refused")
     _set.CF_ACCOUNTS, _sc._cf_one = _acc, _one
     _sc._cf_out.clear(); _sc._cf_out.update(_outs)
+    from ytauto import learn as _le
+    _h = [{"id": k, "title": k, "short": True, "views": v, "subs": n} for k, v, n in (("a", 1000, 0), ("b", 900, 0), ("big", 3000, None), ("won", 1500, 5), ("c", 1100, 1))]
+    if [r["id"] for r in _le.hits(_h)] != ["won", "big"] or _le.hits(_h[:3]):
+        bad.append("learn.hits names the wrong videos to follow")
     from ytauto import supply as _su   # three videos on the way, whatever the nightly writer does
     _n = datetime(2026, 12, 25, 18, 40, tzinfo=timezone(_td(hours=5, minutes=30)))
     _s = {"a": {"status": "scheduled", "publish_at": "2026-12-26T18:00:00+05:30"}, "b": {"status": "published", "publish_at": "2026-12-25T18:00:00+05:30"},
