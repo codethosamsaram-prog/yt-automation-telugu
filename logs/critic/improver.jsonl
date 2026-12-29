@@ -72,3 +72,4 @@
 {"at": "20261229-1044", "branch": "improve/20261229-extra-approved", "result": "merged", "change": "The ten extra ISRO and space Shorts were looked at and may go out, two a day", "selfcheck_tail": ""}
 {"at": "20261229-1044", "branch": "improve/20261229-gaganyaan-first", "result": "merged", "change": "Write the Gaganyaan robot story first, so it is out before the launch", "selfcheck_tail": ""}
 {"at": "20261229-1047", "branch": "improve/20261229-voyager-lesson", "result": "merged", "change": "What made the Voyager video our best one, written down for the next scripts", "selfcheck_tail": ""}
+{"at": "20261229-1101", "branch": "improve/20261229-new-stories-first", "result": "merged", "change": "New true stories and ISRO stories now come out before the remakes of old videos", "selfcheck_tail": ""}
