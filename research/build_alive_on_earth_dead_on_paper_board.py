@@ -27,8 +27,8 @@ IMPR = "https://improbable.com/ig/winners/"
 SCIF = "https://www.sciencefocus.com/science/can-you-be-declared-alive"
 TBI = "https://www.thebetterindia.com/246941/uttar-pradesh-lal-bihari-pankaj-tripathi-kaagaz-real-story-fake-court-case-dead-man-alive-india-gop94/"
 
-AVOID = ("English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, "
-         "magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look")
+AVOID = ("readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, "
+         "sparks, any visible face, portraits, Buddha statues, anime look")
 GRADE = "natural colours, soft film grain, realistic documentary photograph"
 OFFICE = "a small 1970s north Indian government revenue office: lime-washed walls, wooden tables, steel almirahs, a ceiling fan"
 VILLAGE = "a flat north Indian village in Uttar Pradesh: mud-brick houses, mango trees, wheat fields, a dirt lane"
@@ -135,6 +135,10 @@ add(0, "తాను బతికే ఉన్నానని నిరూపి
     "Thaanu bathike unnaanani niroopinchadaaniki, athaniki entha time pattindho thelusaa? Padhdhenimidhi ellu.", ["years"],
     [S("an old wall calendar with many pages torn off and lying on the floor below it", "the last torn pages resting on the floor",
        light="late afternoon light, long shadows", camera="medium shot, 35 mm lens", label="18 YEARS", label_te="పద్దెనిమిది ఏళ్ళు")])
+add(0, "రండి, ఆ పద్దెనిమిది ఏళ్ళ పాత పేపర్లని, మీతో కలిసి నేనూ ఒక్కొక్కటిగా తిరగేస్తాను.",
+    "Randi, aa padhdhenimidhi ella paatha paperlani, meetho kalisi nenuu okkokkatigaa thiragesthaanu.", [],
+    [S("a hand turning the yellowed page of an old land register", "the page is half turned", camera="close-up, 50 mm lens",
+       people=HANDS + ", only the hand is visible", motion="zoom_in")])
 add(0, "ఆ పద్దెనిమిది ఏళ్ళలో, అతను తనని అరెస్ట్ చేయమని పోలీసుల్నే అడిగాడు.",
     "Aa padhdhenimidhi ellalo, athanu thanani arrest cheyamani police lne adigaadu.", ["tactics"],
     [S("an empty 1970s police station verandah in a small north Indian town, a wooden bench and a hanging lantern",
@@ -144,14 +148,12 @@ add(0, "తన సొంత భార్యకి, విధవ పెన్ష�
     "Thana sontha bhaaryaki, vidhava pension kosam application pettaadu.", ["pension"],
     [S("a handwritten application form and a thumb-print ink pad on a wooden table", "a pen lies across the unsigned form",
        camera="close-up, 50 mm lens", label="WIDOW PENSION", label_te="విధవ పెన్షన్")])
-add(0, "ఒక పిల్లాడిని, కిడ్నాప్ కూడా చేశాడు.", "Oka pillaadini, kidnap kuudaa chesaadu.", ["tactics"],
+add(0, "అంతేకాదు, ఒక చిన్న పిల్లాడిని... కిడ్నాప్ కూడా చేశాడు.", "Anthekaadhu, oka chinna pillaadini... kidnap kuudaa chesaadu.", ["tactics"],
     [S("a small school slate and a cloth school bag lying on a village lane", "the bag lies alone on the dirt lane",
        setting=VILLAGE, light="soft morning light", camera="low close-up, 35 mm lens", details="dust, a neem tree's shadow")])
 add(0, "నమ్మలేకపోతున్నారా? కానీ ఇదే నిజం. ఇవన్నీ, తాను బతికున్నానని చూపించడానికే.",
     "Nammalekapothunnaaraa? Kaani idhe nijam. Ivanni, thaanu bathikunnaanani choopinchadaanike.", ["tactics"],
-    [P(VIL2, "zoom_out"),
-     S("a stack of old tied government files on a steel almirah shelf", "dust on the topmost file",
-       camera="medium shot, 50 mm lens", cue="ఇవన్నీ", motion="pan_right")])
+    scene=CHECK("18 YEARS, ONE AIM", [("అరెస్ట్ అడిగాడు", True, 0.6), ("విధవ పెన్షన్", True, 1.8), ("కిడ్నాప్", True, 3.0)]), search=VIL2)
 add(0, "ఫైనల్‌గా అతని భూమి అతనికి తిరిగొచ్చింది. కానీ దాంతో అతను ఏం చేశాడో తెలుసా?",
     "Final gaa athani bhoomi athaniki thirigochindhi. Kaani dhaantho athanu em chesaado thelusaa?", ["giveback"],
     [S("a small green wheat field at the edge of a village at sunset, a low mud boundary ridge", "wind moves the wheat",
@@ -162,10 +164,6 @@ add(0, "ఫైనల్‌గా అతని భూమి అతనికి �
 add(0, "అది వింటే మీరు షాక్ అవుతారు. అది చివర్లో చెప్తాను.",
     "Adhi vinte meeru shock avuthaaru. Adhi chivarlo chepthaanu.", [],
     [F("india village farmer", VIL, "zoom_in")])
-add(0, "నమ్మడం కష్టమే... రండి, మీతో కలిసి నేనూ ఆ పాత పేపర్లు ఒక్కొక్కటిగా తిరగేస్తాను.",
-    "Nammadam kashtame... Randi, meetho kalisi nenuu aa paatha paperlu okkokkatigaa thiragesthaanu.", [],
-    [S("a hand turning the yellowed page of an old land register", "the page is half turned", camera="close-up, 50 mm lens",
-       people=HANDS + ", only the hand is visible", motion="zoom_in")])
 
 # ---------------- chapter 1: death on paper ----------------
 add(1, "అతనికి ఒక మగ్గం ఉండేది. బట్టలు నేసి, కుటుంబాన్ని నడిపేవాడు.",
@@ -176,8 +174,8 @@ add(1, "అతనికి ఒక మగ్గం ఉండేది. బట్�
        clip=("light falls on the threads of the wooden handloom, a few loose threads stir in the air",
              "dust drifts slowly through the window light", "a slow push in, the light stays steady to the end",
              "slow push in", "only the loose threads and the dust move; the loom stays still", "soft room tone, birds outside"))])
-add(1, "పని ఇంకొంచెం పెంచాలనుకున్నాడు. దానికి బ్యాంక్ లోన్ కావాలి.",
-    "Pani inkonchem penchaalanukunnaadu. Dhaaniki bank loan kaavaali.", ["account"],
+add(1, "ఆ పని ఇంకొంచెం పెంచాలనుకున్నాడు. దానికోసం ఒక చిన్న బ్యాంక్ లోన్ కావాలి.",
+    "Aa pani inkonchem penchaalanukunnaadu. Dhaanikosam oka chinna bank loan kaavaali.", ["account"],
     [S("an old small-town bank counter with a wooden grille and a brass nameplate without text", "the counter waits, empty",
        setting="a 1970s small-town bank in north India, wooden counters", camera="medium shot, 35 mm lens")])
 add(1, "లోన్‌కి కొన్ని సర్టిఫికెట్లు కావాలి. అందుకే రెవెన్యూ ఆఫీస్‌కి వెళ్ళాడు.",
@@ -190,10 +188,10 @@ add(1, "అక్కడ ఉన్న అధికారి, ఒక పెద్�
        "only the hand and khaki sleeve of a middle-aged clerk, no face", camera="close-up from the side, 50 mm lens")])
 add(1, "తర్వాత చాలా సింపుల్‌గా చెప్పాడు. లాల్ బిహారీ పోయిన ఏడాదే చనిపోయాడు.",
     "Tharvaatha chaalaa simple gaa cheppaadu. Lal Bihari poyina edaadhe chanipoyaadu.", ["account"],
-    [S("a steel pen resting across one struck-out line of a register", "the ink is still wet", camera="macro close-up, 85 mm lens",
-       light="one window, deep shadows")])
-add(1, "అతను నవ్వాడు. మొదట అది ఒక జోక్ అనుకున్నాడు.",
-    "Athanu navvaadu. Modhata adhi oka joke anukunnaadu.", ["account"],
+    scene=DOC("The Living Dead", OPEN, "DIED LAST YEAR", "\u201cLal Bihari died last year,\u201d the lekhpal repeated.",
+              "Open", "2009"), search=VIL)
+add(1, "అతను గట్టిగా నవ్వాడు. మొదట అది ఎవరో వేసిన జోక్ అనుకున్నాడు.",
+    "Athanu gattigaa navvaadu. Modhata adhi evaro vesina joke anukunnaadu.", ["account"],
     [S("a young man in a white kurta standing in an office doorway, seen from behind against the bright street",
        "he stands still in the doorway", people="one young man in a white kurta, seen from behind as a dark silhouette, no face",
        light="bright street light behind him, a dim office", camera="wide shot, 28 mm lens")])
@@ -202,13 +200,13 @@ add(1, "కానీ నేను మీ ముందే నిలబడి ఉ�
     [S("two shadows on a lime-washed office wall, one standing and one seated behind a table",
        "the standing shadow raises a hand", people="only shadows on the wall, no people visible",
        light="low window light casting long shadows", camera="medium shot, 35 mm lens")])
-add(1, "అధికారి కదల్లేదు. పేపర్ మీద చనిపోయాడంటే, చనిపోయినట్టే.",
-    "Adhikaari kadhalledhu. Paper meedha chanipoyaadante, chanipoyinatte.", ["account"],
+add(1, "కానీ అధికారి కొంచెం కూడా కదల్లేదు. పేపర్ మీద చనిపోయాడంటే, చనిపోయినట్టే.",
+    "Kaani adhikaari konchem kuudaa kadhalledhu. Paper meedha chanipoyaadante, chanipoyinatte.", ["account"],
     [S(LEDGER, "the heavy register is closed with a thud, dust rises", camera="low close-up, 35 mm lens", motion="zoom_out")])
 add(1, "ఓపెన్ మేగజైన్‌కి అతను తర్వాత చెప్పిన కథ, సరిగ్గా ఇదే.",
     "Open magazine ki athanu tharvaatha cheppina katha, sariggaa idhe.", ["account"],
-    scene=DOC("The Living Dead", OPEN, "DIED LAST YEAR", "\u201cLal Bihari died last year,\u201d the lekhpal repeated.",
-              "Open", "2009"), search=VIL)
+    [S("a young man in a white kurta sitting on a charpai under a neem tree, seen from far behind", "he sits still, looking at the fields",
+       people="one small figure seen from behind, no face", setting=VILLAGE, light="soft evening light", camera="wide shot, 28 mm lens")])
 add(1, "ఇక్కడే అసలు కథ మొదలైంది.", "Ikkade asalu katha modhalaindhi.", [],
     [P(WELL, "zoom_in")])
 add(1, "అతని పేరు మీద ఒక చిన్న భూమి ఉంది. ఒక బిఘా... అంటే ఎకరంలో ఐదో వంతు.",
@@ -220,11 +218,18 @@ add(1, "అతను చనిపోయాడని రాయగానే, ఆ �
     [S(LEDGER, "a new name is being written into the next column with a steel pen", people="only a hand holding a pen",
        camera="close-up, 50 mm lens"),
      P(VIL, "pan_left", cue="భూమి")])
+add(1, "అంటే ఒక పెన్ను గీతతో, భూమి ఒకరి పేరు నుంచి ఇంకొకరి పేరుకి మారిపోయింది.",
+    "Ante oka pennu geethatho, bhoomi okari peru nunchi inkokari peruki maaripoyindhi.", ["uncle"],
+    scene=CHECK("THE LAND REGISTER", [("లాల్ బిహారీ: మృతుడు", False, 0.6), ("భూమి: బంధువుల పేరు మీద", True, 2.2)]), search=VIL)
+add(1, "ఊరి భూముల ఆ రిజిస్టర్‌ని అక్కడ ఖతౌనీ అంటారు. అందులో ఒక్క లైన్ మారిస్తే చాలు.",
+    "Oori bhoomula aa register ni akkada khatauni antaaru. Andhulo okka line maaristhe chaalu.", ["ploy"],
+    [S("a tall pile of old cloth-bound land registers on a wooden shelf in a village office", "dust on the spines",
+       camera="medium shot, 35 mm lens", label="KHATAUNI", label_te="భూముల రిజిస్టర్")])
 add(1, "ఎవరు చేశారు ఇది? టైమ్ ప్రకారం, ఆ భూమి కాజేసింది అతని సొంత చిన్నాన్న.",
     "Evaru chesaaru idhi? Time prakaaram, aa bhoomi kaajesindhi athani sontha chinnaanna.", ["uncle"],
     [S("an old village courtyard house with a wooden door slightly open, a charpai outside", "the door stands half open",
        setting=VILLAGE, light="evening light", camera="medium wide shot, 35 mm lens", motion="pan_right")])
-add(1, "బతికున్న మనిషిని, చంపకుండానే చంపేశారు.", "Bathikunna manishini, champakundaane champesaaru.", ["ploy"],
+add(1, "బతికున్న మనిషిని, ఒక్క దెబ్బ కూడా కొట్టకుండానే చంపేశారు.", "Bathikunna manishini, okka dhebba kuudaa kottakundaane champesaaru.", ["ploy"],
     [S("an empty charpai under a neem tree with a folded white cloth on it", "the cloth lies still", setting=VILLAGE,
        light="grey evening light", camera="wide shot, 28 mm lens")])
 add(1, "ఈ ప్లాన్ ఎలా పనిచేస్తుందో, లాల్ బిహారీ తర్వాత ఒక మాటలో చెప్పాడు.",
@@ -258,6 +263,10 @@ add(1, "ఇది ఏ ఏడాది జరిగిందో కూడా, ర
 add(1, "టైమ్ నైంటీన్ సెవెంటీ సిక్స్ అని రాసింది. ఇంకొన్ని రిపోర్టులు సెవెంటీ ఫైవ్ అంటున్నాయి.",
     "Time nineteen seventy six ani raasindhi. Inkonni reportulu seventy five antunnaayi.", ["year"],
     scene=CHECK("WHEN WAS HE 'DEAD'?", [("1976: TIME", True, 0.8), ("1975: ఇతర రిపోర్టులు", True, 2.4)]), search=VIL)
+add(1, "ఏ ఏడాది అయినా, అప్పుడు అతని వయసు ఇరవై ఏళ్ళ చుట్టూనే.",
+    "Ae edaadhi ayinaa, appudu athani vayasu iravai ella chuttune.", ["year"],
+    [S("a young man's hands resting on a wooden handloom frame", "the hands rest still on the frame",
+       people=HANDS + ", only the hands are visible", setting="a village weaver's room in Uttar Pradesh", camera="close-up, 50 mm lens")])
 add(1, "ఇదంతా జరిగింది ఉత్తరప్రదేశ్‌లోని ఆజంగఢ్ జిల్లాలో. అతని ఊరి పేరు, అమిలో.",
     "Idhantha jarigindhi Uttar Pradesh loni Azamgarh jillaalo. Athani oori peru, Amilo.", ["place"],
     scene=MAP([(AZ, "AZAMGARH", 0.5), (LKO, "LUCKNOW", 2.0)], focus=[AZ, LKO, [77.2, 28.6], [88.3, 22.6]]), search=AZM)
@@ -284,7 +293,7 @@ add(2, "కానీ ప్రతి ఫైల్ ఒకే మాట చెప�
     "Kaani prathi file oke maata cheppindhi. Ee manishi ledu.", ["fought"],
     [S("a rubber stamp being pressed on a file", "the stamp is lifted from the paper", people="only a hand",
        camera="macro close-up, 85 mm lens", label="NOT ALIVE", label_te="బతికి లేడు")])
-add(2, "అప్పుడు అతనికి ఒక వింత ఐడియా వచ్చింది.", "Appudu athaniki oka vintha idea vachindhi.", [],
+add(2, "అప్పుడు అతని మనసులో, ఒక వింత ఐడియా పుట్టింది.", "Appudu athani manasulo, oka vintha idea puttindhi.", [],
     [S("a kerosene lantern burning on a window sill at night in a mud house", "the flame flickers", setting=VILLAGE,
        light="night, one lantern", camera="close-up, 50 mm lens",
        clip=("the lantern flame flickers softly on the window sill at night", "moths circle slowly in the warm light",
@@ -297,34 +306,37 @@ add(2, "చనిపోయినవాడు ఏదైనా తప్పు చ
 add(2, "కేసు పెడితే, పేపర్ మీద అతను బతికున్నట్టే. ఇదే అతని ప్లాన్.",
     "Case pedithe, paper meedha athanu bathikunnatte. Idhe athani plan.", [],
     [S(LEDGER, "a pen hovers over an empty line of a police register", people="only a hand", camera="close-up, 50 mm lens")])
-add(2, "టైమ్ రాసింది, అతను తనని అరెస్ట్ చేయమని అడిగాడని.",
-    "Time raasindhi, athanu thanani arrest cheyamani adigaadani.", ["tactics"],
+add(2, "టైమ్ మేగజైన్ రాసింది, అతను తనని అరెస్ట్ చేయమని స్వయంగా అడిగాడని.",
+    "Time magazine raasindhi, athanu thanani arrest cheyamani swayamgaa adigaadani.", ["tactics"],
     [S("an empty small police lock-up with iron bars and a wooden bench", "light falls through the bars",
        setting="a small north Indian town police station", light="afternoon light through iron bars", camera="medium shot, 35 mm lens")])
 add(2, "ఇది అతని లిస్ట్. బతికే ఉన్నానని చెప్పడానికి, ఒకదాని తర్వాత ఒకటి.",
     "Idhi athani list. Bathike unnaanani cheppadaaniki, okadhaani tharvaatha okati.", ["tactics", "pension", "name"],
     scene=CHECK("TO PROVE HE WAS ALIVE", [("అరెస్ట్ అడిగాడు", True, 0.5), ("పేరు మార్చాడు", True, 1.4),
                                           ("కిడ్నాప్", True, 2.3), ("విధవ పెన్షన్", True, 3.2)]), search=VIL)
+add(2, "ప్రతి ప్లాన్ వెనక ఒకటే లాజిక్. ప్రభుత్వమే నన్ను గుర్తుపట్టాలి.",
+    "Prathi plan venaka okate logic. Prabhuthvame nannu gurthupattaali.", [],
+    [S("a government seal and an ink pad on a clerk's empty table", "the seal waits on the ink pad", camera="close-up, 50 mm lens")])
 add(2, "మొదటిది, తన పేరు. పేరు పక్కన, మృతక్ అనే మాట చేర్చుకున్నాడు.",
     "Modhatidhi, thana peru. Peru pakkana, Mritak ane maata cherchukunnaadu.", ["name"],
     [S("a hand writing a name on a postcard with a fountain pen", "the pen is mid-stroke, the writing not readable",
        people="only a hand", camera="macro close-up, 85 mm lens", label="MRITAK", label_te="మృతక్")])
-add(2, "మృతక్ అంటే హిందీలో, చనిపోయినవాడు అని అర్థం.",
-    "Mritak ante Hindi lo, chanipoyinavaadu ani artham.", ["name"],
+add(2, "మృతక్ అంటే హిందీలో, చనిపోయినవాడు అని అర్థం. అదే అతని కొత్త పేరు.",
+    "Mritak ante Hindi lo, chanipoyinavaadu ani artham. Adhe athani kottha peru.", ["name"],
     [S("a pile of old inland letters and postcards tied with string on a desk", "the string is being untied",
        camera="close-up, 50 mm lens")])
 add(2, "లాల్ బిహారీ మృతక్. ఉత్తరాలు కూడా అదే పేరుతో రాశాడు.",
     "Lal Bihari Mritak. Uttharaalu kuudaa adhe perutho raasaadu.", ["name"],
     [S("old postcards dropped into a red Indian post box on a town street", "a postcard is half inside the slot",
        setting="a small north Indian town street", light="morning light", camera="medium close-up, 50 mm lens")])
-add(2, "ఓపెన్ మేగజైన్ ప్రకారం, ఇది నైంటీన్ ఎయిటీలో జరిగింది.",
-    "Open magazine prakaaram, idhi nineteen eighty lo jarigindhi.", ["name"],
+add(2, "ఓపెన్ మేగజైన్ ప్రకారం, ఈ పేరు మార్పు నైంటీన్ ఎయిటీలో జరిగింది.",
+    "Open magazine prakaaram, ee peru maarpu nineteen eighty lo jarigindhi.", ["name"],
     [P(VIL, "zoom_out")])
 add(2, "అదే ఏడాది ఒక సంఘం కూడా పెట్టాడు. దాని పేరు, మృతక్ సంఘ్.",
     "Adhe edaadhi oka sangham kuudaa pettaadu. Dhaani peru, Mritak Sangh.", ["sangh"],
     [S("a hand-painted cloth banner rolled up and leaning against a mud wall, its letters not readable", "the banner is half unrolled",
        setting=VILLAGE, camera="medium shot, 35 mm lens", label="MRITAK SANGH", label_te="చనిపోయిన వాళ్ళ సంఘం")])
-add(2, "అంటే, చనిపోయిన వాళ్ళ సంఘం.", "Ante, chanipoyina vaalla sangham.", ["sangh"],
+add(2, "అంటే, చనిపోయిన వాళ్ళ కోసం, చనిపోయిన వాళ్ళే పెట్టుకున్న సంఘం.", "Ante, chanipoyina vaalla kosam, chanipoyina vaalle pettukunna sangham.", ["sangh"],
     [S("a row of empty plastic-free wooden chairs in a small village room", "the chairs wait, empty", setting=VILLAGE,
        light="soft window light", camera="wide shot, 28 mm lens")])
 add(2, "ఒక చిన్న ప్రాబ్లమ్. ఆ సంఘంలో అతను తప్ప, ఇంకెవ్వరూ లేరు.",
@@ -333,8 +345,8 @@ add(2, "ఒక చిన్న ప్రాబ్లమ్. ఆ సంఘంల�
        light="one lantern", camera="wide shot, 28 mm lens")])
 add(2, "రెండోది, ఇంకా షాకింగ్. కథ అడ్డం తిరిగింది.", "Rendodhi, inkaa shocking. Katha addam thirigindhi.", [],
     [F("india village road", VIL2, "zoom_in")])
-add(2, "పేపర్ మీద చనిపోయిన లాల్ బిహారీ, ఒక పిల్లాడిని కిడ్నాప్ చేశాడు.",
-    "Paper meedha chanipoyina Lal Bihari, oka pillaadini kidnap chesaadu.", ["tactics", "kidnap"],
+add(2, "చనిపోయిన మనిషి, ఒక పిల్లాడిని కిడ్నాప్ చేశాడు. అతనే లాల్ బిహారీ.",
+    "Chanipoyina manishi, oka pillaadini kidnap chesaadu. Athane Lal Bihari.", ["tactics", "kidnap"],
     [S("a village school building with a verandah and a school bell hanging from a beam", "the bell hangs still, no children",
        setting=VILLAGE, light="noon light", camera="wide shot, 28 mm lens", motion="pan_left")])
 add(2, "ఎవరి కొడుకునో తెలుసా? తన భూమి కాజేసిన, అదే చిన్నాన్న కొడుకుని.",
@@ -346,8 +358,8 @@ add(2, "అతను ఓపెన్ మేగజైన్‌కి చెప్
     "Athanu Open magazine ki cheppina katha prakaaram, aa pillaadi peru Baburam.", ["kidnap"],
     [S("a child's cloth school bag and a wooden slate on a bench, seen up close", "chalk dust on the slate",
        camera="close-up, 50 mm lens", setting=VILLAGE)])
-add(2, "భయపడకండి. ఆ పిల్లాడిని రోజూ సినిమాకి తీసుకెళ్ళాడట.",
-    "Bhayapadakandi. Aa pillaadini roju cinema ki theesukellaadata.", ["kidnap"],
+add(2, "భయపడకండి. ఆ పిల్లాడిని రోజూ సినిమాకి తీసుకెళ్ళేవాడని, అతనే చెప్పాడు.",
+    "Bhayapadakandi. Aa pillaadini roju cinema ki theesukellevaadani, athane cheppaadu.", ["kidnap"],
     [S("an old single-screen cinema hall in a small north Indian town at dusk, a hand-painted poster without readable text",
        "people's shadows at the ticket window", setting="a small north Indian town in the 1980s", light="dusk, warm bulbs",
        camera="wide shot, 28 mm lens", people="a few small figures far away from behind, no faces",
@@ -358,26 +370,28 @@ add(2, "అతని లెక్క ఒక్కటే. కేసు పడి�
     "Athani lekka okkate. Case padithe, police lu thanani bathikunna manishigaa raayaali.", ["kidnap"],
     [S("an empty police complaint register open on a desk with a pen beside it", "the page is blank", people="no people visible",
        setting="a small north Indian police station", camera="close-up, 50 mm lens")])
-add(2, "కానీ లెక్క తప్పింది. ఎవరూ కేసే పెట్టలేదు.", "Kaani lekka thappindhi. Evaruu case e pettaledhu.", ["kidnap"],
-    [S("the same empty police register closed with dust on it", "dust on the closed cover", camera="close-up, 50 mm lens",
-       setting="a small north Indian police station", label="NO CASE", label_te="కేసే లేదు")])
+add(2, "కానీ లెక్క తప్పింది. ఆ కిడ్నాప్ మీద, ఎవరూ కేసే పెట్టలేదు.", "Kaani lekka thappindhi. Aa kidnap meedha, evaruu case e pettaledhu.", ["kidnap"],
+    scene=CHECK("THE PLAN", [("కిడ్నాప్", True, 0.5), ("పోలీస్ కేసు", False, 1.6), ("బతికున్నట్టు రికార్డు", False, 2.8)]), search=WELL)
 add(2, "చివరికి ఆ పిల్లాడిని, మళ్ళీ ఇంటికి పంపేశాడు. మరి తర్వాతి ప్లాన్ ఏంటి?",
     "Chivariki aa pillaadini, mallii intiki pampesaadu. Mari tharvaathi plan enti?", ["kidnap"],
     [S("a village lane at sunset with a small school bag hanging on a house door", "the bag hangs on the door",
        setting=VILLAGE, light="warm sunset", camera="medium shot, 35 mm lens")])
-add(2, "చనిపోయాడని రాసిన ప్రభుత్వానికి, లాల్ బిహారీ ఒక తెలివైన ఉచ్చు వేశాడు.",
-    "Chanipoyaadani raasina prabhuthvaaniki, Lal Bihari oka thelivaina ucchu vesaadu.", ["pension"],
+add(2, "పిల్లాడు ఇంటికెళ్ళాడు. కానీ లాల్ బిహారీ మాత్రం, పేపర్ మీద ఇంకా శవమే.",
+    "Pillaadu intikellaadu. Kaani Lal Bihari maathram, paper meedha inkaa shavame.", ["fought"],
+    [S(LEDGER, "the struck-out line in the register, untouched", camera="top-down close-up, 50 mm lens", light="dim window light")])
+add(2, "బతికున్న భర్త, భార్యకి విధవ పెన్షన్ అడిగించాడు. ఇదే లాల్ బిహారీ వేసిన ఉచ్చు.",
+    "Bathikunna bhartha, bhaaryaki vidhava pension adiginchaadu. Idhe Lal Bihari vesina ucchu.", ["pension"],
     [S("a hand placing a handwritten application into a wooden tray marked only with a number", "the paper settles in the tray",
        people="only a hand", camera="close-up, 50 mm lens")])
-add(2, "తన భార్య కరమీ తరఫున, విధవ పెన్షన్‌కి అప్లికేషన్ పెట్టించాడు.",
-    "Thana bhaarya Karami tharaphuna, vidhava pension ki application pettinchaadu.", ["pension"],
+add(2, "భార్య కరమీ పేరు మీద, ఆ అప్లికేషన్ నిజంగానే ప్రభుత్వానికి వెళ్ళింది.",
+    "Bhaarya Karami peru meedha, aa application nijamgaane prabhuthvaaniki vellindhi.", ["pension"],
     [S("a woman's hand with glass bangles pressing her thumb print on a form", "the thumb is lifted from the ink mark",
        people="only the hand of a village woman with green glass bangles, no face", camera="macro close-up, 85 mm lens")])
 add(2, "భర్త చనిపోయాడని పేపర్ చెప్తోంది కదా? అయితే ఆమెకి పెన్షన్ రావాలి.",
     "Bhartha chanipoyaadani paper chepthondhi kadhaa? Ayithe aameki pension raavaali.", ["pension"],
     [P(WELL, "pan_right")])
-add(2, "వాళ్ళు కాదంటే, అతను బతికున్నాడని వాళ్ళే ఒప్పుకున్నట్టు.",
-    "Vaallu kaadhante, athanu bathikunnaadani vaalle oppukunnattu.", ["pension"],
+add(2, "వాళ్ళు పెన్షన్ కాదంటే, అతను బతికే ఉన్నాడని వాళ్ళే రాసిచ్చినట్టు.",
+    "Vaallu pension kaadhante, athanu bathike unnaadani vaalle raasicchinattu.", ["pension"],
     [S("an official reply letter in an envelope lying on a charpai", "the envelope is unopened", setting=VILLAGE,
        camera="close-up, 50 mm lens")])
 add(2, "కానీ వచ్చిన జవాబులో, అతని పేరే లేదు. మరి ఇప్పుడు ఏం చేయాలి?",
@@ -386,12 +400,12 @@ add(2, "కానీ వచ్చిన జవాబులో, అతని ప�
        setting=VILLAGE, camera="close-up, 50 mm lens")])
 
 # ---------------- chapter 3: the assembly and the elections ----------------
-add(3, "అయినా అతను ఆగలేదు. ఈసారి నేరుగా లక్నోకి వెళ్ళాడు.",
-    "Ayinaa athanu aagaledhu. Eesaari neruga Lucknow ki vellaadu.", ["assembly"],
+add(3, "అయినా అతను ఆగలేదు. ఈసారి నేరుగా రాష్ట్ర రాజధాని లక్నోకి వెళ్ళాడు.",
+    "Ayinaa athanu aagaledhu. Eesaari neruga raashtra raajadhaani Lucknow ki vellaadu.", ["assembly"],
     scene=MAP([(AZ, "AZAMGARH", 0.3), (LKO, "LUCKNOW", 1.8)], routes=[{"from": AZ, "to": LKO, "at": 1.0, "color": "#F59E0B",
                                                                        "dashed": True}]), search=VB)
-add(3, "ఉత్తరప్రదేశ్ అసెంబ్లీ. రాష్ట్రాన్ని నడిపే నాయకులు కూర్చునే చోటు.",
-    "Uttar Pradesh assembly. Raashtraanni nadipe naayakulu koorchune chotu.", ["assembly"],
+add(3, "ఉత్తరప్రదేశ్ అసెంబ్లీ. రాష్ట్రాన్ని నడిపే నాయకులు, చట్టాలు చేసే చోటు.",
+    "Uttar Pradesh assembly. Raashtraanni nadipe naayakulu, chattaalu chese chotu.", ["assembly"],
     [P(VB, "zoom_in")])
 add(3, "అక్కడ అతను తన కంప్లైంట్ల కాగితాల్ని, ఎమ్మెల్యేల మీదకి విసిరేశాడు.",
     "Akkada athanu thana complaint la kaagithaalni, MLA la meedhaki visiresaadu.", ["assembly"],
@@ -404,8 +418,8 @@ add(3, "అక్కడ అతను తన కంప్లైంట్ల క�
 add(3, "ఓపెన్ మేగజైన్ ప్రకారం, ఇది నైంటీన్ ఎయిటీ సిక్స్‌లో జరిగింది.",
     "Open magazine prakaaram, idhi nineteen eighty six lo jarigindhi.", ["assembly"],
     [P(VB, "pan_left")])
-add(3, "అతను అరిచింది ఒక్కటే మాట. నన్ను బతికించండి.",
-    "Athanu arichindhi okkate maata. Nannu bathikinchandi.", ["assembly"],
+add(3, "అతను గట్టిగా అరిచింది ఒక్కటే మాట... నన్ను బతికించండి.",
+    "Athanu gattigaa arichindhi okkate maata... Nannu bathikinchandi.", ["assembly"],
     [S("a leaflet lying on a polished wooden assembly bench", "the leaflet rests still", setting=
        "a grand old Indian legislative hall", camera="close-up, 50 mm lens", label="MAKE ME ALIVE", label_te="నన్ను బతికించండి")])
 add(3, "మార్షల్స్ అతన్ని బయటికి ఈడ్చుకెళ్ళారు. ఏడు గంటలు లోపల వేశారు.",
@@ -413,12 +427,16 @@ add(3, "మార్షల్స్ అతన్ని బయటికి ఈడ
     [S("a wall clock above a steel door in a plain government lock-up corridor", "the clock's hands show late afternoon",
        setting="a plain Indian government building corridor", light="tube light", camera="medium shot, 35 mm lens",
        label="7 HOURS", label_te="ఏడు గంటలు")])
+add(3, "అసెంబ్లీలో గొడవ చేసినవాడు, చనిపోయినవాడు ఎలా అవుతాడు?",
+    "Assembly lo godava chesinavaadu, chanipoyinavaadu elaa avuthaadu?", ["assembly"],
+    [S("an empty polished wooden bench in a grand assembly hall with scattered papers on the floor", "papers lie on the floor",
+       setting="a grand old Indian legislative hall", camera="low wide shot, 24 mm lens")])
 add(3, "ఒక్కసారి ఊహించండి. ఆ ఏడు గంటల జైలు, అతనికి ఒక గెలుపు.",
     "Okkasaari oohinchandi. Aa edu gantala jail, athaniki oka gelupu.", ["assembly"],
     [S("light falling through iron bars onto an empty wooden bench", "the bar shadows lie across the bench",
        setting="a small Indian lock-up room", light="warm light through bars", camera="medium shot, 35 mm lens")])
-add(3, "ఎందుకంటే, చనిపోయినవాడిని ఎవరూ జైల్లో వేయరు కదా.",
-    "Endhukante, chanipoyinavaadini evaruu jaillo veyaru kadhaa.", [],
+add(3, "ఎందుకంటే, చనిపోయినవాడిని ఎవరూ జైల్లో వేయరు కదా. జైలుకి వెళ్ళాడంటే బతికున్నట్టే.",
+    "Endhukante, chanipoyinavaadini evaruu jaillo veyaru kadhaa. Jail ki vellaadante bathikunnatte.", [],
     [S("an open iron lock-up door with a big old padlock hanging open", "the padlock hangs open", camera="close-up, 50 mm lens",
        setting="a small Indian lock-up room", light="soft light")])
 add(3, "కానీ పేపర్ మాత్రం మారలేదు. రిజిస్టర్‌లో అతను ఇంకా చనిపోయినవాడే.",
@@ -436,14 +454,14 @@ add(3, "టైమ్ కూడా రాసింది, అతను పార�
 add(3, "ఓపెన్ రిపోర్ట్ ప్రకారం, నైంటీన్ ఎయిటీ ఎయిట్‌లో అలహాబాద్ నుంచి నిలబడ్డాడు.",
     "Open report prakaaram, nineteen eighty eight lo Allahabad nunchi nilabaddaadu.", ["election"],
     scene=MAP([(AZ, "AZAMGARH", 0.3), (ALD, "ALLAHABAD", 1.5), (AME, "AMETHI", 3.0)]), search=VIL)
-add(3, "ఎవరి మీద తెలుసా? వి పి సింగ్ మీద.", "Evari meedha thelusaa? V P Singh meedha.", ["election"],
+add(3, "ఎవరి మీద పోటీకి దిగాడో తెలుసా? వి పి సింగ్ మీద.", "Evari meedha potiki dhigaado thelusaa? V P Singh meedha.", ["election"],
     [S("a crowd's paper flags and a stage with a microphone stand at an empty election ground at dusk",
-       "the stage is empty", setting="a dusty election rally ground in north India", light="dusk", camera="wide shot, 24 mm lens")])
-add(3, "దానికోసం, తన దగ్గర ఉన్న ఆస్తిని కూడా అమ్మేశాడు.",
-    "Dhaanikosam, thana dhaggara unna aasthini kuudaa ammesaadu.", ["election"],
+       "the stage is empty", setting="a dusty election rally ground in north India", light="soft dusk light", camera="wide shot, 24 mm lens")])
+add(3, "ఆ ఎన్నికల ఖర్చు కోసం, తన పేరు మీద ఉన్న ఆస్తిని అమ్మేశాడు.",
+    "Aa ennikala kharchu kosam, thana peru meedha unna aasthini ammesaadu.", ["election"],
     [S("a small bundle of rupee notes and a sale deed paper tied with string", "the string is pulled tight",
        people="only two hands", camera="close-up, 50 mm lens")])
-add(3, "అతనికి దాదాపు వెయ్యి ఆరొందల ఓట్లు పడ్డాయి.", "Athaniki dhaadhaapu veyyi aarondhala votlu paddaayi.", ["election"],
+add(3, "రిజల్ట్ వచ్చింది. అతనికి దాదాపు వెయ్యి ఆరొందల ఓట్లు పడ్డాయి.", "Result vachindhi. Athaniki dhaadhaapu veyyi aarondhala votlu paddaayi.", ["election"],
     [S("heaps of paper ballots on a counting table under a tube light", "the heaps wait to be counted",
        setting="an Indian vote counting hall", camera="top-down shot, 35 mm lens", label="1,600 VOTES",
        label_te="వెయ్యి ఆరొందల ఓట్లు")])
@@ -454,21 +472,21 @@ add(3, "నైంటీన్ ఎయిటీ నైన్‌లో అమేఠ
     "Nineteen eighty nine lo Amethi lo, Rajiv Gandhi meedha kuudaa nomination vesaadu.", ["election"],
     [S("a nomination form and a fountain pen on a government office counter", "the pen lies on the signed form",
        camera="close-up, 50 mm lens", label="AMETHI 1989")])
-add(3, "అతనికి గెలవాలని లేదు. కావాల్సింది ఒక్కటే, ఒక కాగితం.",
-    "Athaniki gelavaalani ledhu. Kaavaalsindhi okkate, oka kaagitham.", [],
+add(3, "అతనికి గెలవాలని లేదు. అతనికి కావాల్సింది ఒక్కటే, ఒక ప్రభుత్వ కాగితం.",
+    "Athaniki gelavaalani ledhu. Athaniki kaavaalsindhi okkate, oka prabhuthva kaagitham.", [],
     [S("a single official receipt paper held up to the light from a window", "the paper glows a little in the light",
        people="only two hands", camera="close-up, 50 mm lens")])
-add(3, "నామినేషన్ ఒప్పుకుంటే, తాను బతికున్నాడని ప్రభుత్వమే ఒప్పుకున్నట్టు.",
-    "Nomination oppukunte, thaanu bathikunnaadani prabhuthvame oppukunnattu.", [],
+add(3, "నామినేషన్ పేపర్ ఒప్పుకుంటే, తాను బతికున్నాడని ప్రభుత్వమే ఒప్పుకున్నట్టు కదా.",
+    "Nomination paper oppukunte, thaanu bathikunnaadani prabhuthvame oppukunnattu kadhaa.", [],
     [S("a stamped receipt pinned to a file", "the stamp ink shines", camera="macro close-up, 85 mm lens")])
-add(3, "అయినా రెవెన్యూ రిజిస్టర్‌లో, అతని పేరు పక్కన అదే మాట. చనిపోయాడు.",
-    "Ayinaa revenue register lo, athani peru pakkana adhe maata. Chanipoyaadu.", ["fought"],
+add(3, "అయినా రెవెన్యూ రిజిస్టర్‌లో, అతని పేరు పక్కన అదే మాట. చనిపోయాడు. ఇంకేం చేయగలడు?",
+    "Ayinaa revenue register lo, athani peru pakkana adhe maata. Chanipoyaadu. Inkem cheyagaladu?", ["fought"],
     [S(LEDGER, "the struck-out line in the register, covered by a thin layer of dust", camera="top-down close-up, 50 mm lens",
        label="STILL DEAD", label_te="ఇంకా చనిపోయినవాడే")])
 
 # ---------------- chapter 4: not the only one ----------------
-add(4, "ఇన్నేళ్ళ పోరాటంలో, లాల్ బిహారీకి ఒక విషయం అర్థమైంది.",
-    "Innella poraatamlo, Lal Bihari ki oka vishayam arthamaindhi.", [],
+add(4, "ఇన్నేళ్ళ పోరాటంలో, ఊళ్ళు తిరుగుతూ, లాల్ బిహారీకి ఒక విషయం అర్థమైంది.",
+    "Innella poraatamlo, oollu thiruguthuu, Lal Bihari ki oka vishayam arthamaindhi.", [],
     [F("india village evening", VIL2, "zoom_out")])
 add(4, "ఈ దెబ్బ తనకి ఒక్కడికే కాదు. చాలా మందికి తగిలింది.",
     "Ee dhebba thanaki okkadike kaadhu. Chaalaa mandhiki thagilindhi.", ["victims"],
@@ -490,8 +508,8 @@ add(4, "భూమి పోయాక, బతకడానికి దారి �
        clip=("morning mist drifts slowly over the quiet river behind the tree", "the saffron cloth by the tree moves a little in the breeze",
              "a slow push in, the light stays steady to the end", "slow push in",
              "only the mist and the cloth move; the pot and the staff stay still", "river, birds"))])
-add(4, "మృతక్ సంఘంలోకి, మెల్లగా ఇలాంటి వాళ్ళు చేరడం మొదలుపెట్టారు.",
-    "Mritak sanghamloki, mellagaa ilaanti vaallu cheradam modhalupettaaru.", ["sangh"],
+add(4, "మృతక్ సంఘంలోకి, మెల్లగా ఇలాంటి వాళ్ళు ఒక్కొక్కరుగా చేరడం మొదలుపెట్టారు.",
+    "Mritak sanghamloki, mellagaa ilaanti vaallu okkokkarugaa cheradam modhalupettaaru.", ["sangh"],
     [P(VIL2, "zoom_in")])
 add(4, "ఎంత మంది ఉన్నారో, లాల్ బిహారీకే సరిగ్గా తెలీదని టైమ్ రాసింది.",
     "Entha mandhi unnaaro, Lal Bihari ke sariggaa theleedhani Time raasindhi.", ["sangh"],
@@ -516,7 +534,7 @@ add(4, "కమిషన్ యూపీ అంతటా లెక్క అడ�
        setting="an Indian government record room with steel racks", camera="wide shot, 28 mm lens", motion="pan_right")])
 add(4, "టూ థౌజండ్ సెవెన్ నాటికి, ఆ లెక్క మూడు వందల మూడు కేసులకి చేరింది.",
     "Two thousand seven naatiki, aa lekka moodu vandhala moodu case laki cherindhi.", ["count"],
-    scene=CHECK("UTTAR PRADESH, 2007", [("303 కేసులు", True, 0.8), ("91 మంది ఉద్యోగుల మీద చర్యలు", True, 2.2)]), search=VIL)
+    extra={"callout": "303 CASES"}, scene=CHECK("UTTAR PRADESH, 2007", [("303 కేసులు", True, 0.8), ("91 మంది ఉద్యోగుల మీద చర్యలు", True, 2.2)]), search=VIL)
 add(4, "అంటే ఒక పెద్ద స్కూల్‌లో పిల్లలందరూ, పేపర్ మీద చనిపోయినట్టు.",
     "Ante oka pedhdha school lo pillalandharuu, paper meedha chanipoyinattu.", ["count"],
     [S("rows of empty wooden school benches in a big village school hall", "the benches are empty", setting=VILLAGE,
@@ -538,29 +556,29 @@ add(5, "ఇప్పుడు మళ్ళీ లాల్ బిహారీ �
     "Ippudu mallii Lal Bihari dhaggariki veldhaam. Nineteen ninety four.", ["back"],
     [S("an old wall calendar on a lime-washed wall with only a few pages left", "a breeze moves the last pages",
        setting=OFFICE, camera="medium shot, 35 mm lens", label="1994")])
-add(5, "ఒక విచారణలో, అతన్ని బతికున్నట్టు ప్రకటించాలని రిపోర్ట్ వచ్చింది.",
-    "Oka vichaaranalo, athanni bathikunnattu prakatinchaalani report vachindhi.", ["back"],
+add(5, "ఒక విచారణ జరిగింది. అతన్ని బతికున్నట్టు ప్రకటించాలని, రిపోర్ట్ కూడా వచ్చింది.",
+    "Oka vichaarana jarigindhi. Athanni bathikunnattu prakatinchaalani, report kuudaa vachindhi.", ["back"],
     [S("a typed report with an official seal lying on a desk", "the seal is pressed into the paper", camera="close-up, 50 mm lens")])
 add(5, "కానీ సీన్ రివర్స్ అయ్యింది. ఆ ఫైల్ కనిపించకుండా పోయింది.",
     "Kaani scene reverse ayyindhi. Aa file kanipinchakundaa poyindhi.", ["back"],
     [S("an empty gap on a crowded shelf of tied files where one file is missing", "dust outlines where the file used to be",
        camera="medium close-up, 50 mm lens", label="FILE MISSING", label_te="ఫైల్ మాయం")])
-add(5, "ఈసారి లాల్ బిహారీ, ఊరంతా పోస్టర్లు అతికించాడు.",
-    "Eesaari Lal Bihari, ooranthaa posterlu athikinchaadu.", ["back"],
+add(5, "ఈసారి లాల్ బిహారీ, ఊరంతా పోస్టర్లు అతికించాడు, కరపత్రాలు పంచాడు.",
+    "Eesaari Lal Bihari, ooranthaa posterlu athikinchaadu, karapathraalu panchaadu.", ["back"],
     [S("hand-written paper posters pasted on a mud wall in a village lane, the writing not readable", "one poster flaps in the wind",
        setting=VILLAGE, light="morning light", camera="medium shot, 35 mm lens", weather="light breeze")])
-add(5, "తహసీల్దార్ ఆఫీస్‌ని, నేనే స్వాధీనం చేసుకుంటాను అని.",
-    "Tahsildar office ni, nene swaadheenam chesukuntaanu ani.", ["back"],
+add(5, "అందులో ఒకే మాట. తహసీల్దార్ ఆఫీస్‌ని, నేనే స్వాధీనం చేసుకుంటాను.",
+    "Andhulo oke maata. Tahsildar office ni, nene swaadheenam chesukuntaanu.", ["back"],
     [S("the closed wooden door of a small district revenue office with a padlock", "the morning light falls on the door",
        setting="a small north Indian tehsil office building", camera="medium shot, 35 mm lens")])
-add(5, "తర్వాత నెలలోనే, తహసీల్దార్ ఒక ఆర్డర్ ఇచ్చాడు.",
-    "Tharvaatha nelalone, Tahsildar oka order icchaadu.", ["back"],
+add(5, "తర్వాత నెలలోనే, తహసీల్దార్ ఒక ఆర్డర్ మీద సంతకం పెట్టాడు.",
+    "Tharvaatha nelalone, Tahsildar oka order meedha santhakam pettaadu.", ["back"],
     [S("an official order paper being stamped and signed on a desk", "the stamp comes down", people="only hands",
        camera="close-up, 50 mm lens",
        clip=("a hand lifts a rubber stamp from an ink pad above an official paper", "the stamp presses down on the paper and lifts",
              "the fresh ink mark shines, the light stays steady to the end", "static close-up",
              "only the hand and the stamp move, slowly", "stamp thud, fan hum"))])
-add(5, "లాల్ బిహారీ, బతికే ఉన్నాడు.", "Lal Bihari, bathike unnaadu.", ["back"],
+add(5, "అందులో రాసింది ఒక్కటే. లాల్ బిహారీ, బతికే ఉన్నాడు.", "Andhulo raasindhi okkate. Lal Bihari, bathike unnaadu.", ["back"],
     [S(LEDGER, "a fresh line of ink written below the old struck-out line", camera="top-down close-up, 50 mm lens",
        light="bright morning window light", label="ALIVE", label_te="బతికే ఉన్నాడు")])
 add(5, "హార్వర్డ్ యూనివర్సిటీ పేపర్ కూడా ఇదే రాసింది. నైంటీన్ నైంటీ ఫోర్‌లో, అధికారికంగా మళ్ళీ బతికాడు.",
@@ -568,15 +586,15 @@ add(5, "హార్వర్డ్ యూనివర్సిటీ పేప�
     scene=DOC("Ducks, sheep, and chickens, oh my!", HARV, "REINSTATED, 1994",
               "Bihari fought the Indian governmental bureaucracy for years before being reinstated, officially, as a living person in 1994.",
               "Harvard Gazette", "Oct 2003"), search=MEM)
-add(5, "పద్దెనిమిది ఏళ్ళ తర్వాత, ఒక కాగితం అతనికి మళ్ళీ ప్రాణం పోసింది.",
-    "Padhdhenimidhi ella tharvaatha, oka kaagitham athaniki mallii praanam posindhi.", ["years"],
+add(5, "ఒక్క కాగితం, అతనికి మళ్ళీ ప్రాణం పోసింది.",
+    "Okka kaagitham, athaniki mallii praanam posindhi.", ["years"],
     [S("one fresh official paper held in two hands against the morning sun", "the paper glows a little",
        people="only two hands of a man in a white kurta", setting=VILLAGE, light="morning sun", camera="close-up, 50 mm lens")])
 add(5, "అంటే ఒక బిడ్డ పుట్టి, ఓటు వేసే వయసు వచ్చేంత టైమ్.",
     "Ante oka bidda putti, votu vese vayasu vachentha time.", ["years"],
     [S("a voter's ink-marked finger beside a ballot box", "the ink mark on the finger", people="only a hand",
        camera="macro close-up, 85 mm lens", label="18 YEARS")])
-add(5, "ఇప్పుడు అతని భూమి, అతనికి తిరిగొచ్చింది.", "Ippudu athani bhoomi, athaniki thirigochindhi.", ["giveback"],
+add(5, "లాల్ బిహారీకి భూమి తిరిగొచ్చింది. పద్దెనిమిది ఏళ్ళ పోరాటం తర్వాత.", "Lal Bihari ki bhoomi thirigochindhi. Padhdhenimidhi ella poraatam tharvaatha.", ["giveback"],
     [F("wheat field wind", VIL2, "pan_right")])
 add(5, "అసలు ట్విస్ట్ ఇక్కడే ఉంది.", "Asalu twist ikkade undhi.", [],
     [S("a small wheat field at dusk with one young man in a white kurta standing at its edge, seen from far behind",
@@ -584,7 +602,7 @@ add(5, "అసలు ట్విస్ట్ ఇక్కడే ఉంది.",
        light="deep dusk", camera="wide shot, 24 mm lens")])
 add(5, "ఆ భూమిని అతను ఎవరికి ఇచ్చాడో తెలుసా?", "Aa bhoomini athanu evariki icchaado thelusaa?", ["giveback"],
     [S("an old land document in an envelope held out by one hand towards another", "the envelope is between two hands",
-       people="only two hands, no faces", setting=VILLAGE, light="dusk", camera="close-up, 50 mm lens")])
+       people="only two hands, no faces", setting=VILLAGE, light="soft dusk light", camera="close-up, 50 mm lens")])
 add(5, "తనని పేపర్ మీద చంపేసిన, అదే చిన్నాన్నకి... తిరిగి ఇచ్చేశాడు.",
     "Thanani paper meedha champesina, adhe chinnaannaki... thirigi icchesaadu.", ["giveback"],
     [S("an open wooden village door at dusk with lamp light inside, an envelope resting on the doorstep",
@@ -593,8 +611,8 @@ add(5, "తనని పేపర్ మీద చంపేసిన, అదే 
        clip=("the oil lamp inside the open doorway flickers softly at dusk", "a light breeze moves the edge of the envelope on the doorstep",
              "a slow push in towards the doorway, the light stays steady to the end", "slow push in",
              "only the lamp flame and the envelope's edge move", "crickets, a distant temple bell"), hero=True)])
-add(5, "టైమ్ మేగజైన్ ఈ విషయాన్ని, చాలా స్పష్టంగా రాసింది.",
-    "Time magazine ee vishayaanni, chaalaa spashtamgaa raasindhi.", ["giveback"],
+add(5, "టైమ్ మేగజైన్ ఈ విషయాన్ని, నైంటీన్ నైంటీ నైన్‌లోనే చాలా స్పష్టంగా రాసింది.",
+    "Time magazine ee vishayaanni, nineteen ninety nine lone chaalaa spashtamgaa raasindhi.", ["giveback"],
     scene=DOC("Plight of the Living Dead", TIME, "GAVE IT BACK",
               "Indeed, when Lal Bihari finally recovered his land in 1994, he gave it back to the very uncle who had stolen it.",
               "TIME", "19 Jul 1999"), search=VIL)
@@ -612,13 +630,13 @@ add(5, "తన పేరు కోసం. తాను బతికే ఉన్
     "Thana peru kosam. Thaanu bathike unnaanani, prapancham oppukovadam kosam.", [],
     [S("a man's hand writing a name with a fountain pen on a clean page", "the pen moves along the line",
        people="only a hand", camera="macro close-up, 85 mm lens")])
-add(5, "ఒక్క మాటలో చెప్పాలంటే, అతను గెలిచింది భూమి కాదు... తన ఉనికి.",
-    "Okka maatalo cheppaalante, athanu gelichindhi bhoomi kaadhu... thana uniki.", [],
+add(5, "ఒక్క మాటలో చెప్పాలంటే, అతను గెలిచింది భూమి కాదు... తన ఉనికి. మీరైతే ఆ భూమి వదిలేసేవాళ్ళా?",
+    "Okka maatalo cheppaalante, athanu gelichindhi bhoomi kaadhu... thana uniki. Meeraithe aa bhoomi vadhilesevaallaa?", [],
     [S("the small wheat field at sunrise with mist lifting over it", "the first sunlight touches the wheat", setting=VILLAGE,
        light="soft sunrise", weather="light mist", camera="wide shot, 24 mm lens")])
 
 # ---------------- chapter 6: all the way to Harvard ----------------
-add(6, "ఇది ఇక్కడితో ఆగలేదు. ఈ కథ సముద్రాలు దాటింది.", "Idhi ikkaditho aagaledhu. Ee katha samudhraalu dhaatindhi.", [],
+add(6, "ఇది ఇక్కడితో ఆగలేదు. ఈ వింత కథ, సముద్రాలు దాటి వెళ్ళింది.", "Idhi ikkaditho aagaledhu. Ee vintha katha, samudhraalu dhaati vellindhi.", [],
     scene=MAP([(AZ, "AZAMGARH", 0.4), ([-71.12, 42.37], "HARVARD, USA", 2.0)],
               routes=[{"from": AZ, "to": [-71.12, 42.37], "at": 1.0, "color": "#F59E0B", "dashed": True}]), search=MEM)
 add(6, "టూ థౌజండ్ త్రీ. అమెరికాలోని హార్వర్డ్ యూనివర్సిటీలో, ఒక వింత అవార్డ్ ఫంక్షన్.",
@@ -644,6 +662,9 @@ add(6, "కానీ ఇక్కడ కూడా ఒక చిన్న ట్�
 add(6, "అతని తరఫున, ఒక స్నేహితుడు స్టేజ్ ఎక్కి ఆ అవార్డ్ అందుకున్నాడు.",
     "Athani tharaphuna, oka snehithudu stage ekki aa award andhukunnaadu.", ["ig"],
     [P("Sanders theatre inside 3.JPG", "zoom_in")])
+add(6, "ఒక చిన్న ఊరి చేనేత మనిషి పేరు, అలా ప్రపంచం అంతా తెలిసింది.",
+    "Oka chinna oori chenetha manishi peru, alaa prapancham anthaa thelisindhi.", ["ig"],
+    [P(SAND, "zoom_out")])
 add(6, "ఇన్నేళ్ళు కాగితాల కోసం పోరాడిన మనిషిని, చివరికి ఆపింది కూడా ఒక కాగితమే.",
     "Innellu kaagithaala kosam poraadina manishini, chivariki aapindhi kuudaa oka kaagithame.", ["ig"],
     [S("an Indian passport and a single sheet of paper on a dark table under a lamp", "the lamp light falls on the paper",
@@ -655,20 +676,20 @@ add(6, "సరైన లెక్క ఎవరికీ తెలీదు. ఈ 
     "Saraina lekka evarikii theleedhu. Ee kathalo inkaa therachukoni file adhe.", [],
     [S("a closed old file on a dusty shelf in a dim record room, tied with string", "dust lies on the closed file",
        setting="an Indian government record room with steel racks", light="dim light", camera="close-up, 50 mm lens")])
-add(6, "మనిషి బతికున్నాడా లేదా, కొన్నిసార్లు ఒక పెన్ను నిర్ణయిస్తుంది.",
-    "Manishi bathikunnaadaa ledhaa, konnisaarlu oka pennu nirnayisthundhi.", [],
+add(6, "ఒక మనిషి బతికున్నాడా లేదా, కొన్నిసార్లు ఒక ఆఫీసులో ఒక పెన్ను నిర్ణయిస్తుంది.",
+    "Oka manishi bathikunnaadaa ledhaa, konnisaarlu oka office lo oka pennu nirnayisthundhi.", [],
     [S("a steel-nib pen resting on an open register in a quiet office at dusk", "the pen rests still", light="dusk window light",
        camera="macro close-up, 85 mm lens")])
-add(6, "లాల్ బిహారీ అదే పెన్నుతో పోరాడాడు. పద్దెనిమిది ఏళ్ళు.",
-    "Lal Bihari adhe pennutho poraadaadu. Padhdhenimidhi ellu.", ["years"],
+add(6, "లాల్ బిహారీ అదే పెన్నుతో, అదే పేపర్లతో పోరాడాడు. పద్దెనిమిది ఏళ్ళు.",
+    "Lal Bihari adhe pennutho, adhe paperlatho poraadaadu. Padhdhenimidhi ellu.", ["years"],
     [S("a young man in a white kurta walking along the edge of a wheat field at sunrise, seen far from behind",
        "he walks slowly along the field", people="one small figure far away, seen from behind, no face", setting=VILLAGE,
        light="soft sunrise", camera="wide shot, 24 mm lens", motion="zoom_out")])
 add(6, "ప్రపంచం దాచిన ఇలాంటి నిజమైన కథల కోసం, మన ఛానెల్‌ని సబ్‌స్క్రైబ్ చేసుకోండి.",
     "Prapancham dhaachina ilaanti nijamaina kathala kosam, mana channel ni subscribe chesukondi.", [],
     [P(VIL2, "zoom_out")])
-add(6, "మీరైతే ఏం చేసేవాళ్ళు? ఆ భూమి తిరిగి ఇచ్చేసేవాళ్ళా? కామెంట్‌లో చెప్పండి.",
-    "Meeraithe em chesevaallu? Aa bhoomi thirigi icchesevaallaa? Comment lo cheppandi.", [],
+add(6, "మీకు తెలిసిన ఊళ్ళో ఇలాంటి కథ ఏదైనా ఉందా? కామెంట్‌లో చెప్పండి.",
+    "Meeku thelisina oollo ilaanti katha edhainaa undhaa? Comment lo cheppandi.", [],
     [S("the small wheat field at sunset with a low mud ridge in front", "wind moves over the wheat", setting=VILLAGE,
        light="warm sunset", weather="light breeze", camera="wide shot, 24 mm lens",
        clip=("wind moves softly over the wheat in the small field at sunset", "the warm light lies on the low mud ridge",
@@ -744,23 +765,23 @@ CLAIMS = {
 }
 
 SHORTS = [  # (first beat narration start, last beat narration start, title, comment)
-    ("పేపర్ మీద చనిపోయిన లాల్ బిహారీ, ఒక పిల్లాడిని", "చివరికి ఆ పిల్లాడిని",
+    ("చనిపోయిన మనిషి, ఒక పిల్లాడిని", "చివరికి ఆ పిల్లాడిని",
      "చనిపోయిన మనిషి చేసిన కిడ్నాప్! | Lal Bihari Mritak Story Telugu",
      "బతికున్నానని నిరూపించడానికి మీరైతే ఏం చేసేవాళ్ళు?"),
-    ("చనిపోయాడని రాసిన ప్రభుత్వానికి", "కానీ వచ్చిన జవాబులో",
+    ("బతికున్న భర్త, భార్యకి", "కానీ వచ్చిన జవాబులో",
      "బతికున్న భర్త... భార్యకి విధవ పెన్షన్?! | Dead On Paper Telugu",
      "ఆ జవాబులో అతని పేరు ఎందుకు లేదనుకుంటున్నారు?"),
     ("చనిపోయిన మనిషి ఎన్నికల్లో", "అయినా రెవెన్యూ రిజిస్టర్‌లో",
      "చనిపోయిన మనిషికి 1600 ఓట్లు! | Lal Bihari Election Story Telugu",
      "ఒక చనిపోయిన మనిషికి మీరు ఓటేస్తారా?"),
-    ("ఇప్పుడు అతని భూమి", "ఒక్క మాటలో చెప్పాలంటే",
+    ("లాల్ బిహారీకి భూమి తిరిగొచ్చింది", "ఒక్క మాటలో చెప్పాలంటే",
      "18 ఏళ్ళ పోరాటం... భూమి ఎవరికిచ్చాడు?! | Lal Bihari Mritak Telugu",
      "మీరైతే ఆ భూమి తిరిగి ఇచ్చేసేవాళ్ళా?"),
 ]
 
 
 def build():
-    beats, keymap = [], {}
+    beats, keymap, used = [], {}, {}
     for i, b in enumerate(B):
         beat = {"narration": b["te"], "narration_roman": b["ro"], "chapter": b["ch"], "search": b["search"],
                 "visual_type": "ai_image"}
@@ -774,6 +795,13 @@ def build():
             if "still" not in first:
                 beat["search"] = first["search"]
             beat["shots"] = b["shots"]
+        for sh in beat.get("shots", []):
+            if "still" not in sh and "search" in sh and "footage" not in sh:
+                n = used.get(sh["search"], 0)
+                used[sh["search"]] = n + 1
+                if n:
+                    sh["search"] += f"#{(12 * n) % 48 + 6}"
+        beat.update(b["extra"])
         beats.append(beat)
         for k in b["keys"]:
             keymap.setdefault(k, []).append(i)
@@ -824,7 +852,7 @@ def build():
             "chips": [["18 YRS", "TO PROVE ALIVE"], ["303", "SUCH CASES"]],
             "photos": [
                 {"search": f"File:{VIL}", "title_has": "Village Scene - Mau - Chitrakoot",
-                 "caption": "A VILLAGE IN UTTAR PRADESH"},
+                 "caption": "UTTAR PRADESH VILLAGE"},
                 {"search": f"File:{VB}", "title_has": "Lucknow Vidhan Bhawan", "caption": "UP ASSEMBLY, LUCKNOW"},
             ],
         },

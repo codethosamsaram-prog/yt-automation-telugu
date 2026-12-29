@@ -49,7 +49,7 @@
    {
     "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
     "title_has": "Village Scene - Mau - Chitrakoot",
-    "caption": "A VILLAGE IN UTTAR PRADESH"
+    "caption": "UTTAR PRADESH VILLAGE"
    },
    {
     "search": "File:Lucknow Vidhan Bhawan.jpg",
@@ -137,8 +137,9 @@
    "claim": "TIME gives 1976 as the year he was listed as deceased; other reports (BBC Science Focus) give 1975.",
    "beats": [
     2,
-    31,
-    32
+    33,
+    34,
+    35
    ],
    "status": "disputed",
    "sources": [
@@ -152,9 +153,9 @@
    "claim": "It took him about 18 years (NHRC: almost two decades) to be accepted as alive and to get his land back.",
    "beats": [
     3,
-    108,
-    109,
-    131
+    117,
+    118,
+    141
    ],
    "status": "fact",
    "sources": [
@@ -167,13 +168,13 @@
   {
    "claim": "To prove he was alive he sought arrest, tried to run for parliament, kidnapped the son of the uncle who had stolen his property, threw leaflets at legislators and demanded a widow's pension for his wife.",
    "beats": [
-    4,
-    6,
+    5,
     7,
-    42,
-    43,
-    52,
-    53
+    8,
+    45,
+    46,
+    56,
+    57
    ],
    "status": "fact",
    "sources": [
@@ -186,13 +187,13 @@
   {
    "claim": "He had a widow's pension sought for his wife Karami; the reply did not mention him (his account to Open).",
    "beats": [
-    5,
-    43,
-    59,
-    60,
-    61,
-    62,
-    63
+    6,
+    46,
+    64,
+    65,
+    66,
+    67,
+    68
    ],
    "status": "fact",
    "sources": [
@@ -227,7 +228,8 @@
    "beats": [
     1,
     22,
-    23
+    23,
+    25
    ],
    "status": "fact",
    "sources": [
@@ -242,8 +244,9 @@
    "claim": "TIME quotes him: 'It is a clever ploy... You don't get your hands dirty by committing murder, and yet the person is as good as dead.'",
    "beats": [
     24,
-    25,
-    26
+    26,
+    27,
+    28
    ],
    "status": "fact",
    "sources": [
@@ -255,10 +258,10 @@
   {
    "claim": "TIME: such a bribe to land records officials cost between $1 and $50; he told Open the price of his death was Rs 300.",
    "beats": [
-    27,
-    28,
     29,
-    30
+    30,
+    31,
+    32
    ],
    "status": "fact",
    "sources": [
@@ -270,8 +273,8 @@
   {
    "claim": "It happened in Azamgarh district, Uttar Pradesh, where land is scarce; his village is Amilo.",
    "beats": [
-    33,
-    34
+    36,
+    37
    ],
    "status": "fact",
    "sources": [
@@ -284,11 +287,11 @@
   {
    "claim": "He added the word Mritak ('dead') to his name; Open dates it to 1980 and says he wrote letters with it.",
    "beats": [
-    43,
-    44,
-    45,
     46,
-    47
+    48,
+    49,
+    50,
+    51
    ],
    "status": "fact",
    "sources": [
@@ -300,11 +303,11 @@
   {
    "claim": "He founded the Association of Dead People (Mritak Sangh), in 1980 per Open, with no members but himself at first; other 'dead' people joined, and TIME says he was not sure how many members it had.",
    "beats": [
-    48,
-    49,
-    50,
-    89,
-    90
+    52,
+    53,
+    54,
+    98,
+    99
    ],
    "status": "fact",
    "sources": [
@@ -318,13 +321,13 @@
   {
    "claim": "He took the uncle's son (Baburam, per his account to Open), took him to the cinema, no case was filed and the boy was sent home.",
    "beats": [
-    52,
-    53,
-    54,
-    55,
     56,
     57,
-    58
+    58,
+    59,
+    60,
+    61,
+    62
    ],
    "status": "legend",
    "sources": [
@@ -337,10 +340,11 @@
   {
    "claim": "He fought the bureaucracy for years while the records still showed him dead.",
    "beats": [
-    37,
-    38,
-    72,
-    83
+    40,
+    41,
+    63,
+    81,
+    92
    ],
    "status": "fact",
    "sources": [
@@ -353,13 +357,14 @@
   {
    "claim": "He threw leaflets listing his complaints at legislators in the Uttar Pradesh assembly; Open dates it to 1986, says he shouted 'make me alive' and was held for seven hours.",
    "beats": [
-    64,
-    65,
-    66,
-    67,
-    68,
-    69,
-    70
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
    ],
    "status": "fact",
    "sources": [
@@ -371,14 +376,14 @@
   {
    "claim": "He tried to run for parliament (TIME); Open: he sold property to contest the 1988 Lok Sabha election from Allahabad against V. P. Singh, got about 1,600 votes, and filed papers against Rajiv Gandhi in Amethi in 1989.",
    "beats": [
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89
    ],
    "status": "fact",
    "sources": [
@@ -390,8 +395,8 @@
   {
    "claim": "Most victims are widows, or the sick or simple, Lal Bihari told TIME; Open lists many other such cases.",
    "beats": [
-    85,
-    86
+    94,
+    95
    ],
    "status": "fact",
    "sources": [
@@ -403,8 +408,8 @@
   {
    "claim": "Paltan Yadav was shown dead, lost his land and became a holy man (sadhu).",
    "beats": [
-    87,
-    88
+    96,
+    97
    ],
    "status": "fact",
    "sources": [
@@ -416,10 +421,10 @@
   {
    "claim": "The matter reached the Allahabad High Court through Lal Bihari 'Mritak'; the NHRC took it up on a petition of 14 Feb 2000 and records that it took him almost two decades.",
    "beats": [
-    91,
-    92,
-    93,
-    99
+    100,
+    101,
+    102,
+    108
    ],
    "status": "fact",
    "sources": [
@@ -431,10 +436,10 @@
   {
    "claim": "By 2007 the cases of living landholders shown dead in UP revenue records counted 303; proceedings began against 91 revenue officials.",
    "beats": [
-    94,
-    95,
-    96,
-    97
+    103,
+    104,
+    105,
+    106
    ],
    "status": "fact",
    "sources": [
@@ -446,14 +451,14 @@
   {
    "claim": "In 1994, after an inquiry file went missing and he threatened to capture the tehsil office, the tehsildar ordered him alive; Harvard Gazette: reinstated officially as a living person in 1994.",
    "beats": [
-    100,
-    101,
-    102,
-    103,
-    104,
-    105,
-    106,
-    107
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
    ],
    "status": "fact",
    "sources": [
@@ -466,13 +471,13 @@
   {
    "claim": "When he recovered his land in 1994 he gave it back to the uncle who had stolen it (TIME); Open: he made peace with his relatives and did not take back his land; cousin Patiram: 'We made a mistake. But we are one now.'",
    "beats": [
-    8,
-    110,
-    112,
-    113,
-    114,
-    115,
-    116
+    9,
+    119,
+    121,
+    122,
+    123,
+    124,
+    125
    ],
    "status": "fact",
    "sources": [
@@ -484,13 +489,14 @@
   {
    "claim": "He won the 2003 Ig Nobel Peace Prize at Harvard; he was denied a US visa and a friend/representative accepted it for him.",
    "beats": [
-    121,
-    122,
-    123,
-    124,
-    125,
-    126,
-    127
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137
    ],
    "status": "fact",
    "sources": [
@@ -502,26 +508,26 @@
  ],
  "shorts": [
   {
-   "from": 52,
-   "to": 58,
+   "from": 56,
+   "to": 62,
    "title": "చనిపోయిన మనిషి చేసిన కిడ్నాప్! | Lal Bihari Mritak Story Telugu",
    "comment": "బతికున్నానని నిరూపించడానికి మీరైతే ఏం చేసేవాళ్ళు?"
   },
   {
-   "from": 59,
-   "to": 63,
+   "from": 64,
+   "to": 68,
    "title": "బతికున్న భర్త... భార్యకి విధవ పెన్షన్?! | Dead On Paper Telugu",
    "comment": "ఆ జవాబులో అతని పేరు ఎందుకు లేదనుకుంటున్నారు?"
   },
   {
-   "from": 73,
-   "to": 83,
+   "from": 82,
+   "to": 92,
    "title": "చనిపోయిన మనిషికి 1600 ఓట్లు! | Lal Bihari Election Story Telugu",
    "comment": "ఒక చనిపోయిన మనిషికి మీరు ఓటేస్తారా?"
   },
   {
-   "from": 110,
-   "to": 119,
+   "from": 119,
+   "to": 128,
    "title": "18 ఏళ్ళ పోరాటం... భూమి ఎవరికిచ్చాడు?! | Lal Bihari Mritak Telugu",
    "comment": "మీరైతే ఆ భూమి తిరిగి ఇచ్చేసేవాళ్ళా?"
   }
@@ -547,7 +553,7 @@
       "camera": "wide shot from behind, 28 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "stacks of tied files, an ink pot, a brass bell",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "1976",
@@ -583,7 +589,7 @@
       "camera": "top-down close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "blue-black ink, a rubber stamp mark, a steel pen nib",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "DEAD",
@@ -635,11 +641,36 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "18 YEARS",
      "label_te": "పద్దెనిమిది ఏళ్ళు"
+    }
+   ]
+  },
+  {
+   "narration": "రండి, ఆ పద్దెనిమిది ఏళ్ళ పాత పేపర్లని, మీతో కలిసి నేనూ ఒక్కొక్కటిగా తిరగేస్తాను.",
+   "narration_roman": "Randi, aa padhdhenimidhi ella paatha paperlani, meetho kalisi nenuu okkokkatigaa thiragesthaanu.",
+   "chapter": 0,
+   "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
+   "visual_type": "ai_image",
+   "visual": "a hand turning the yellowed page of an old land register",
+   "shots": [
+    {
+     "still": {
+      "subject": "a hand turning the yellowed page of an old land register",
+      "moment": "the page is half turned",
+      "people": "the hands of a young village man in a plain white cotton kurta, only the hand is visible",
+      "setting": "a small 1970s north Indian government revenue office: lime-washed walls, wooden tables, steel almirahs, a ceiling fan",
+      "weather": "still, dry air",
+      "light": "soft daylight from one window",
+      "camera": "close-up, 50 mm lens",
+      "grade": "natural colours, soft film grain, realistic documentary photograph",
+      "details": "dust in the air, worn wood",
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
+     },
+     "motion": "zoom_in"
     }
    ]
   },
@@ -662,7 +693,7 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "a lantern, a notice board without readable text",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "pan_left"
     }
@@ -687,7 +718,7 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "WIDOW PENSION",
@@ -696,8 +727,8 @@
    ]
   },
   {
-   "narration": "ఒక పిల్లాడిని, కిడ్నాప్ కూడా చేశాడు.",
-   "narration_roman": "Oka pillaadini, kidnap kuudaa chesaadu.",
+   "narration": "అంతేకాదు, ఒక చిన్న పిల్లాడిని... కిడ్నాప్ కూడా చేశాడు.",
+   "narration_roman": "Anthekaadhu, oka chinna pillaadini... kidnap kuudaa chesaadu.",
    "chapter": 0,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -714,7 +745,7 @@
       "camera": "low close-up, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust, a neem tree's shadow",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -724,34 +755,32 @@
    "narration": "నమ్మలేకపోతున్నారా? కానీ ఇదే నిజం. ఇవన్నీ, తాను బతికున్నానని చూపించడానికే.",
    "narration_roman": "Nammalekapothunnaaraa? Kaani idhe nijam. Ivanni, thaanu bathikunnaanani choopinchadaanike.",
    "chapter": 0,
-   "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5689.JPG",
+   "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5689.JPG",
    "visual_type": "ai_image",
-   "visual": "real archive picture: Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5689.JPG",
-   "shots": [
-    {
-     "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5689.JPG",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out"
-    },
-    {
-     "still": {
-      "subject": "a stack of old tied government files on a steel almirah shelf",
-      "moment": "dust on the topmost file",
-      "people": "no people visible",
-      "setting": "a small 1970s north Indian government revenue office: lime-washed walls, wooden tables, steel almirahs, a ceiling fan",
-      "weather": "still, dry air",
-      "light": "soft daylight from one window",
-      "camera": "medium shot, 50 mm lens",
-      "grade": "natural colours, soft film grain, realistic documentary photograph",
-      "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
-     },
-     "motion": "pan_right",
-     "cue": "ఇవన్నీ"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "18 YEARS, ONE AIM",
+     "items": [
+      {
+       "text": "అరెస్ట్ అడిగాడు",
+       "ok": true,
+       "at": 0.6
+      },
+      {
+       "text": "విధవ పెన్షన్",
+       "ok": true,
+       "at": 1.8
+      },
+      {
+       "text": "కిడ్నాప్",
+       "ok": true,
+       "at": 3.0
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "ఫైనల్‌గా అతని భూమి అతనికి తిరిగొచ్చింది. కానీ దాంతో అతను ఏం చేశాడో తెలుసా?",
@@ -772,7 +801,7 @@
       "camera": "wide shot, 24 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "clip": {
@@ -806,31 +835,6 @@
    ]
   },
   {
-   "narration": "నమ్మడం కష్టమే... రండి, మీతో కలిసి నేనూ ఆ పాత పేపర్లు ఒక్కొక్కటిగా తిరగేస్తాను.",
-   "narration_roman": "Nammadam kashtame... Randi, meetho kalisi nenuu aa paatha paperlu okkokkatigaa thiragesthaanu.",
-   "chapter": 0,
-   "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
-   "visual_type": "ai_image",
-   "visual": "a hand turning the yellowed page of an old land register",
-   "shots": [
-    {
-     "still": {
-      "subject": "a hand turning the yellowed page of an old land register",
-      "moment": "the page is half turned",
-      "people": "the hands of a young village man in a plain white cotton kurta, only the hand is visible",
-      "setting": "a small 1970s north Indian government revenue office: lime-washed walls, wooden tables, steel almirahs, a ceiling fan",
-      "weather": "still, dry air",
-      "light": "soft daylight from one window",
-      "camera": "close-up, 50 mm lens",
-      "grade": "natural colours, soft film grain, realistic documentary photograph",
-      "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
-     },
-     "motion": "zoom_in"
-    }
-   ]
-  },
-  {
    "narration": "అతనికి ఒక మగ్గం ఉండేది. బట్టలు నేసి, కుటుంబాన్ని నడిపేవాడు.",
    "narration_roman": "Athaniki oka maggam undedhi. Battalu nesi, kutumbaanni nadipevaadu.",
    "chapter": 1,
@@ -849,7 +853,7 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "cotton threads, a wooden shuttle, a reed comb",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "clip": {
@@ -865,8 +869,8 @@
    ]
   },
   {
-   "narration": "పని ఇంకొంచెం పెంచాలనుకున్నాడు. దానికి బ్యాంక్ లోన్ కావాలి.",
-   "narration_roman": "Pani inkonchem penchaalanukunnaadu. Dhaaniki bank loan kaavaali.",
+   "narration": "ఆ పని ఇంకొంచెం పెంచాలనుకున్నాడు. దానికోసం ఒక చిన్న బ్యాంక్ లోన్ కావాలి.",
+   "narration_roman": "Aa pani inkonchem penchaalanukunnaadu. Dhaanikosam oka chinna bank loan kaavaali.",
    "chapter": 1,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -883,7 +887,7 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -908,7 +912,7 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "pan_right"
     }
@@ -933,7 +937,7 @@
       "camera": "close-up from the side, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -945,28 +949,28 @@
    "chapter": 1,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
-   "visual": "a steel pen resting across one struck-out line of a register",
-   "shots": [
-    {
-     "still": {
-      "subject": "a steel pen resting across one struck-out line of a register",
-      "moment": "the ink is still wet",
-      "people": "no people visible",
-      "setting": "a small 1970s north Indian government revenue office: lime-washed walls, wooden tables, steel almirahs, a ceiling fan",
-      "weather": "still, dry air",
-      "light": "one window, deep shadows",
-      "camera": "macro close-up, 85 mm lens",
-      "grade": "natural colours, soft film grain, realistic documentary photograph",
-      "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
-     },
-     "motion": "zoom_in"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "The Living Dead",
+     "source": "https://openthemagazine.com/features/india/the-living-dead",
+     "headline": "DIED LAST YEAR",
+     "paragraphs": [
+      "“Lal Bihari died last year,” the lekhpal repeated."
+     ],
+     "highlight": [
+      "“Lal Bihari died last year,” the lekhpal repeated."
+     ],
+     "style": "news",
+     "outlet": "Open",
+     "date": "2009"
     }
-   ]
+   }
   },
   {
-   "narration": "అతను నవ్వాడు. మొదట అది ఒక జోక్ అనుకున్నాడు.",
-   "narration_roman": "Athanu navvaadu. Modhata adhi oka joke anukunnaadu.",
+   "narration": "అతను గట్టిగా నవ్వాడు. మొదట అది ఎవరో వేసిన జోక్ అనుకున్నాడు.",
+   "narration_roman": "Athanu gattigaa navvaadu. Modhata adhi evaro vesina joke anukunnaadu.",
    "chapter": 1,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -983,7 +987,7 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -1008,15 +1012,15 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "అధికారి కదల్లేదు. పేపర్ మీద చనిపోయాడంటే, చనిపోయినట్టే.",
-   "narration_roman": "Adhikaari kadhalledhu. Paper meedha chanipoyaadante, chanipoyinatte.",
+   "narration": "కానీ అధికారి కొంచెం కూడా కదల్లేదు. పేపర్ మీద చనిపోయాడంటే, చనిపోయినట్టే.",
+   "narration_roman": "Kaani adhikaari konchem kuudaa kadhalledhu. Paper meedha chanipoyaadante, chanipoyinatte.",
    "chapter": 1,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -1033,7 +1037,7 @@
       "camera": "low close-up, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_out"
     }
@@ -1045,24 +1049,24 @@
    "chapter": 1,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
-   "visual": "document graphic scene",
-   "scene": {
-    "type": "document",
-    "fact": {
-     "title": "The Living Dead",
-     "source": "https://openthemagazine.com/features/india/the-living-dead",
-     "headline": "DIED LAST YEAR",
-     "paragraphs": [
-      "“Lal Bihari died last year,” the lekhpal repeated."
-     ],
-     "highlight": [
-      "“Lal Bihari died last year,” the lekhpal repeated."
-     ],
-     "style": "news",
-     "outlet": "Open",
-     "date": "2009"
+   "visual": "a young man in a white kurta sitting on a charpai under a neem tree, seen from far behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "a young man in a white kurta sitting on a charpai under a neem tree, seen from far behind",
+      "moment": "he sits still, looking at the fields",
+      "people": "one small figure seen from behind, no face",
+      "setting": "a flat north Indian village in Uttar Pradesh: mud-brick houses, mango trees, wheat fields, a dirt lane",
+      "weather": "still, dry air",
+      "light": "soft evening light",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "natural colours, soft film grain, realistic documentary photograph",
+      "details": "dust in the air, worn wood",
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
+     },
+     "motion": "zoom_in"
     }
-   }
+   ]
   },
   {
    "narration": "ఇక్కడే అసలు కథ మొదలైంది.",
@@ -1100,7 +1104,7 @@
       "camera": "high wide shot, 24 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "1 BIGHA",
@@ -1127,7 +1131,7 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     },
@@ -1138,6 +1142,59 @@
      ],
      "motion": "pan_left",
      "cue": "భూమి"
+    }
+   ]
+  },
+  {
+   "narration": "అంటే ఒక పెన్ను గీతతో, భూమి ఒకరి పేరు నుంచి ఇంకొకరి పేరుకి మారిపోయింది.",
+   "narration_roman": "Ante oka pennu geethatho, bhoomi okari peru nunchi inkokari peruki maaripoyindhi.",
+   "chapter": 1,
+   "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
+   "visual_type": "ai_image",
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "THE LAND REGISTER",
+     "items": [
+      {
+       "text": "లాల్ బిహారీ: మృతుడు",
+       "ok": false,
+       "at": 0.6
+      },
+      {
+       "text": "భూమి: బంధువుల పేరు మీద",
+       "ok": true,
+       "at": 2.2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ఊరి భూముల ఆ రిజిస్టర్‌ని అక్కడ ఖతౌనీ అంటారు. అందులో ఒక్క లైన్ మారిస్తే చాలు.",
+   "narration_roman": "Oori bhoomula aa register ni akkada khatauni antaaru. Andhulo okka line maaristhe chaalu.",
+   "chapter": 1,
+   "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
+   "visual_type": "ai_image",
+   "visual": "a tall pile of old cloth-bound land registers on a wooden shelf in a village office",
+   "shots": [
+    {
+     "still": {
+      "subject": "a tall pile of old cloth-bound land registers on a wooden shelf in a village office",
+      "moment": "dust on the spines",
+      "people": "no people visible",
+      "setting": "a small 1970s north Indian government revenue office: lime-washed walls, wooden tables, steel almirahs, a ceiling fan",
+      "weather": "still, dry air",
+      "light": "soft daylight from one window",
+      "camera": "medium shot, 35 mm lens",
+      "grade": "natural colours, soft film grain, realistic documentary photograph",
+      "details": "dust in the air, worn wood",
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
+     },
+     "motion": "zoom_in",
+     "label": "KHATAUNI",
+     "label_te": "భూముల రిజిస్టర్"
     }
    ]
   },
@@ -1160,15 +1217,15 @@
       "camera": "medium wide shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "pan_right"
     }
    ]
   },
   {
-   "narration": "బతికున్న మనిషిని, చంపకుండానే చంపేశారు.",
-   "narration_roman": "Bathikunna manishini, champakundaane champesaaru.",
+   "narration": "బతికున్న మనిషిని, ఒక్క దెబ్బ కూడా కొట్టకుండానే చంపేశారు.",
+   "narration_roman": "Bathikunna manishini, okka dhebba kuudaa kottakundaane champesaaru.",
    "chapter": 1,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -1185,7 +1242,7 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -1210,7 +1267,7 @@
       "camera": "medium shot, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -1260,7 +1317,7 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "$1 - $50",
@@ -1304,7 +1361,7 @@
       "camera": "macro close-up, 85 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "Rs 300",
@@ -1331,7 +1388,7 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -1356,7 +1413,7 @@
       "camera": "top-down shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -1387,6 +1444,31 @@
      ]
     }
    }
+  },
+  {
+   "narration": "ఏ ఏడాది అయినా, అప్పుడు అతని వయసు ఇరవై ఏళ్ళ చుట్టూనే.",
+   "narration_roman": "Ae edaadhi ayinaa, appudu athani vayasu iravai ella chuttune.",
+   "chapter": 1,
+   "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
+   "visual_type": "ai_image",
+   "visual": "a young man's hands resting on a wooden handloom frame",
+   "shots": [
+    {
+     "still": {
+      "subject": "a young man's hands resting on a wooden handloom frame",
+      "moment": "the hands rest still on the frame",
+      "people": "the hands of a young village man in a plain white cotton kurta, only the hands are visible",
+      "setting": "a village weaver's room in Uttar Pradesh",
+      "weather": "still, dry air",
+      "light": "soft daylight from one window",
+      "camera": "close-up, 50 mm lens",
+      "grade": "natural colours, soft film grain, realistic documentary photograph",
+      "details": "dust in the air, worn wood",
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
+     },
+     "motion": "zoom_in"
+    }
+   ]
   },
   {
    "narration": "ఇదంతా జరిగింది ఉత్తరప్రదేశ్‌లోని ఆజంగఢ్ జిల్లాలో. అతని ఊరి పేరు, అమిలో.",
@@ -1482,7 +1564,7 @@
       "camera": "wide shot, 24 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -1507,7 +1589,7 @@
       "camera": "wide shot, 24 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_out"
     }
@@ -1532,7 +1614,7 @@
       "camera": "deep wide shot, 28 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -1557,7 +1639,7 @@
       "camera": "macro close-up, 85 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "NOT ALIVE",
@@ -1566,8 +1648,8 @@
    ]
   },
   {
-   "narration": "అప్పుడు అతనికి ఒక వింత ఐడియా వచ్చింది.",
-   "narration_roman": "Appudu athaniki oka vintha idea vachindhi.",
+   "narration": "అప్పుడు అతని మనసులో, ఒక వింత ఐడియా పుట్టింది.",
+   "narration_roman": "Appudu athani manasulo, oka vintha idea puttindhi.",
    "chapter": 2,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -1584,7 +1666,7 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "clip": {
@@ -1618,7 +1700,7 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -1643,15 +1725,15 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "టైమ్ రాసింది, అతను తనని అరెస్ట్ చేయమని అడిగాడని.",
-   "narration_roman": "Time raasindhi, athanu thanani arrest cheyamani adigaadani.",
+   "narration": "టైమ్ మేగజైన్ రాసింది, అతను తనని అరెస్ట్ చేయమని స్వయంగా అడిగాడని.",
+   "narration_roman": "Time magazine raasindhi, athanu thanani arrest cheyamani swayamgaa adigaadani.",
    "chapter": 2,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -1668,7 +1750,7 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -1711,6 +1793,31 @@
    }
   },
   {
+   "narration": "ప్రతి ప్లాన్ వెనక ఒకటే లాజిక్. ప్రభుత్వమే నన్ను గుర్తుపట్టాలి.",
+   "narration_roman": "Prathi plan venaka okate logic. Prabhuthvame nannu gurthupattaali.",
+   "chapter": 2,
+   "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
+   "visual_type": "ai_image",
+   "visual": "a government seal and an ink pad on a clerk's empty table",
+   "shots": [
+    {
+     "still": {
+      "subject": "a government seal and an ink pad on a clerk's empty table",
+      "moment": "the seal waits on the ink pad",
+      "people": "no people visible",
+      "setting": "a small 1970s north Indian government revenue office: lime-washed walls, wooden tables, steel almirahs, a ceiling fan",
+      "weather": "still, dry air",
+      "light": "soft daylight from one window",
+      "camera": "close-up, 50 mm lens",
+      "grade": "natural colours, soft film grain, realistic documentary photograph",
+      "details": "dust in the air, worn wood",
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
    "narration": "మొదటిది, తన పేరు. పేరు పక్కన, మృతక్ అనే మాట చేర్చుకున్నాడు.",
    "narration_roman": "Modhatidhi, thana peru. Peru pakkana, Mritak ane maata cherchukunnaadu.",
    "chapter": 2,
@@ -1729,7 +1836,7 @@
       "camera": "macro close-up, 85 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "MRITAK",
@@ -1738,8 +1845,8 @@
    ]
   },
   {
-   "narration": "మృతక్ అంటే హిందీలో, చనిపోయినవాడు అని అర్థం.",
-   "narration_roman": "Mritak ante Hindi lo, chanipoyinavaadu ani artham.",
+   "narration": "మృతక్ అంటే హిందీలో, చనిపోయినవాడు అని అర్థం. అదే అతని కొత్త పేరు.",
+   "narration_roman": "Mritak ante Hindi lo, chanipoyinavaadu ani artham. Adhe athani kottha peru.",
    "chapter": 2,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -1756,7 +1863,7 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -1781,22 +1888,22 @@
       "camera": "medium close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "ఓపెన్ మేగజైన్ ప్రకారం, ఇది నైంటీన్ ఎయిటీలో జరిగింది.",
-   "narration_roman": "Open magazine prakaaram, idhi nineteen eighty lo jarigindhi.",
+   "narration": "ఓపెన్ మేగజైన్ ప్రకారం, ఈ పేరు మార్పు నైంటీన్ ఎయిటీలో జరిగింది.",
+   "narration_roman": "Open magazine prakaaram, ee peru maarpu nineteen eighty lo jarigindhi.",
    "chapter": 2,
    "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
    "visual": "real archive picture: Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "shots": [
     {
-     "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
+     "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG#18",
      "sources": [
       "wikimedia"
      ],
@@ -1823,7 +1930,7 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "MRITAK SANGH",
@@ -1832,8 +1939,8 @@
    ]
   },
   {
-   "narration": "అంటే, చనిపోయిన వాళ్ళ సంఘం.",
-   "narration_roman": "Ante, chanipoyina vaalla sangham.",
+   "narration": "అంటే, చనిపోయిన వాళ్ళ కోసం, చనిపోయిన వాళ్ళే పెట్టుకున్న సంఘం.",
+   "narration_roman": "Ante, chanipoyina vaalla kosam, chanipoyina vaalle pettukunna sangham.",
    "chapter": 2,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -1850,7 +1957,7 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -1875,7 +1982,7 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -1900,8 +2007,8 @@
    ]
   },
   {
-   "narration": "పేపర్ మీద చనిపోయిన లాల్ బిహారీ, ఒక పిల్లాడిని కిడ్నాప్ చేశాడు.",
-   "narration_roman": "Paper meedha chanipoyina Lal Bihari, oka pillaadini kidnap chesaadu.",
+   "narration": "చనిపోయిన మనిషి, ఒక పిల్లాడిని కిడ్నాప్ చేశాడు. అతనే లాల్ బిహారీ.",
+   "narration_roman": "Chanipoyina manishi, oka pillaadini kidnap chesaadu. Athane Lal Bihari.",
    "chapter": 2,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -1918,7 +2025,7 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "pan_left"
     }
@@ -1968,15 +2075,15 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "భయపడకండి. ఆ పిల్లాడిని రోజూ సినిమాకి తీసుకెళ్ళాడట.",
-   "narration_roman": "Bhayapadakandi. Aa pillaadini roju cinema ki theesukellaadata.",
+   "narration": "భయపడకండి. ఆ పిల్లాడిని రోజూ సినిమాకి తీసుకెళ్ళేవాడని, అతనే చెప్పాడు.",
+   "narration_roman": "Bhayapadakandi. Aa pillaadini roju cinema ki theesukellevaadani, athane cheppaadu.",
    "chapter": 2,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -1993,7 +2100,7 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "clip": {
@@ -2027,38 +2134,42 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "కానీ లెక్క తప్పింది. ఎవరూ కేసే పెట్టలేదు.",
-   "narration_roman": "Kaani lekka thappindhi. Evaruu case e pettaledhu.",
+   "narration": "కానీ లెక్క తప్పింది. ఆ కిడ్నాప్ మీద, ఎవరూ కేసే పెట్టలేదు.",
+   "narration_roman": "Kaani lekka thappindhi. Aa kidnap meedha, evaruu case e pettaledhu.",
    "chapter": 2,
-   "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
+   "search": "Public well in Surouli Bujurg Village, Uttar Pradesh, India.jpg",
    "visual_type": "ai_image",
-   "visual": "the same empty police register closed with dust on it",
-   "shots": [
-    {
-     "still": {
-      "subject": "the same empty police register closed with dust on it",
-      "moment": "dust on the closed cover",
-      "people": "no people visible",
-      "setting": "a small north Indian police station",
-      "weather": "still, dry air",
-      "light": "soft daylight from one window",
-      "camera": "close-up, 50 mm lens",
-      "grade": "natural colours, soft film grain, realistic documentary photograph",
-      "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
-     },
-     "motion": "zoom_in",
-     "label": "NO CASE",
-     "label_te": "కేసే లేదు"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "THE PLAN",
+     "items": [
+      {
+       "text": "కిడ్నాప్",
+       "ok": true,
+       "at": 0.5
+      },
+      {
+       "text": "పోలీస్ కేసు",
+       "ok": false,
+       "at": 1.6
+      },
+      {
+       "text": "బతికున్నట్టు రికార్డు",
+       "ok": false,
+       "at": 2.8
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "చివరికి ఆ పిల్లాడిని, మళ్ళీ ఇంటికి పంపేశాడు. మరి తర్వాతి ప్లాన్ ఏంటి?",
@@ -2079,15 +2190,40 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "చనిపోయాడని రాసిన ప్రభుత్వానికి, లాల్ బిహారీ ఒక తెలివైన ఉచ్చు వేశాడు.",
-   "narration_roman": "Chanipoyaadani raasina prabhuthvaaniki, Lal Bihari oka thelivaina ucchu vesaadu.",
+   "narration": "పిల్లాడు ఇంటికెళ్ళాడు. కానీ లాల్ బిహారీ మాత్రం, పేపర్ మీద ఇంకా శవమే.",
+   "narration_roman": "Pillaadu intikellaadu. Kaani Lal Bihari maathram, paper meedha inkaa shavame.",
+   "chapter": 2,
+   "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
+   "visual_type": "ai_image",
+   "visual": "a thick old cloth-bound land register lying open on a wooden table, pages of faded handwritten columns",
+   "shots": [
+    {
+     "still": {
+      "subject": "a thick old cloth-bound land register lying open on a wooden table, pages of faded handwritten columns",
+      "moment": "the struck-out line in the register, untouched",
+      "people": "no people visible",
+      "setting": "a small 1970s north Indian government revenue office: lime-washed walls, wooden tables, steel almirahs, a ceiling fan",
+      "weather": "still, dry air",
+      "light": "dim window light",
+      "camera": "top-down close-up, 50 mm lens",
+      "grade": "natural colours, soft film grain, realistic documentary photograph",
+      "details": "dust in the air, worn wood",
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "బతికున్న భర్త, భార్యకి విధవ పెన్షన్ అడిగించాడు. ఇదే లాల్ బిహారీ వేసిన ఉచ్చు.",
+   "narration_roman": "Bathikunna bhartha, bhaaryaki vidhava pension adiginchaadu. Idhe Lal Bihari vesina ucchu.",
    "chapter": 2,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -2104,15 +2240,15 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "తన భార్య కరమీ తరఫున, విధవ పెన్షన్‌కి అప్లికేషన్ పెట్టించాడు.",
-   "narration_roman": "Thana bhaarya Karami tharaphuna, vidhava pension ki application pettinchaadu.",
+   "narration": "భార్య కరమీ పేరు మీద, ఆ అప్లికేషన్ నిజంగానే ప్రభుత్వానికి వెళ్ళింది.",
+   "narration_roman": "Bhaarya Karami peru meedha, aa application nijamgaane prabhuthvaaniki vellindhi.",
    "chapter": 2,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -2129,7 +2265,7 @@
       "camera": "macro close-up, 85 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -2144,7 +2280,7 @@
    "visual": "real archive picture: Public well in Surouli Bujurg Village, Uttar Pradesh, India.jpg",
    "shots": [
     {
-     "search": "File:Public well in Surouli Bujurg Village, Uttar Pradesh, India.jpg",
+     "search": "File:Public well in Surouli Bujurg Village, Uttar Pradesh, India.jpg#18",
      "sources": [
       "wikimedia"
      ],
@@ -2153,8 +2289,8 @@
    ]
   },
   {
-   "narration": "వాళ్ళు కాదంటే, అతను బతికున్నాడని వాళ్ళే ఒప్పుకున్నట్టు.",
-   "narration_roman": "Vaallu kaadhante, athanu bathikunnaadani vaalle oppukunnattu.",
+   "narration": "వాళ్ళు పెన్షన్ కాదంటే, అతను బతికే ఉన్నాడని వాళ్ళే రాసిచ్చినట్టు.",
+   "narration_roman": "Vaallu pension kaadhante, athanu bathike unnaadani vaalle raasicchinattu.",
    "chapter": 2,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -2171,7 +2307,7 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
@@ -2196,15 +2332,126 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "అయినా అతను ఆగలేదు. ఈసారి నేరుగా లక్నోకి వెళ్ళాడు.",
-   "narration_roman": "Ayinaa athanu aagaledhu. Eesaari neruga Lucknow ki vellaadu.",
+   "narration": "మీతో ఒక్క చిన్న మాట. హిస్టరీ, స్పేస్, సైన్స్, మన గుడులు... ఇలాంటి నాలెడ్జ్ మీకూ, మీ పిల్లలకీ ఉపయోగపడుతుంది. నచ్చితే ప్లీజ్, ఒక లైక్ చేయండి. సబ్‌స్క్రైబ్ చేసుకుని మన ఫ్యామిలీలోకి రండి.",
+   "narration_roman": "Meetho okka chinna maata. History, Space, Science, Mana gudulu... ilaanti knowledge meekuu, mee pillalakii upayogapaduthundi. Nachithe please, oka like cheyandi. Subscribe chesukuni mana family loki randi.",
+   "chapter": 2,
+   "search": "Palm-leaf manuscript",
+   "visual_type": "ai_image",
+   "visual": "a brass telescope under a starry sky near an old stone temple, no people",
+   "shots": [
+    {
+     "still": {
+      "subject": "a brass telescope on a tripod pointing at a sky full of stars above an old stone temple",
+      "moment": "the Milky Way glows over the temple tower",
+      "people": "no people visible",
+      "setting": "a quiet rocky hilltop in Andhra Pradesh at night, an old South Indian stone temple on the next hill",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, weathered granite, tiny oil lamps glowing at the temple",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
+     },
+     "motion": "zoom_in",
+     "label": "JOIN OUR FAMILY"
+    },
+    {
+     "still": {
+      "subject": "a brass compass, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "moment": "the lamp lights them one beside the other",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "ఇంకో మాట. ఈ వీడియోని మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో షేర్ చేయండి. మన అసలు చరిత్ర మన వాళ్ళందరికీ తెలియాలి. మన మూలాల్ని మనం మర్చిపోకూడదు.",
+   "narration_roman": "Inko maata. Ee video ni mee WhatsApp status lo, Insta, Facebook storyllo share cheyandi. Mana asalu charithra mana vaallandharikii theliyaali. Mana moolaalni manam marchipokoodadhu.",
+   "chapter": 2,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "మీ మనసులో మాట కామెంట్‌లో రాయండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలన్నీ డిస్క్రిప్షన్‌లో ఉన్నాయి. ఇక కథలోకి వెళ్దాం.",
+   "narration_roman": "Mee manasulo maata comment lo raayandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalannii description lo unnaayi. Ika kathaloki veldaam.",
+   "chapter": 2,
+   "search": "Old books library",
+   "visual_type": "ai_image",
+   "visual": "a glowing phone beside a glass of tea, then a desk with books and research papers, no people",
+   "shots": [
+    {
+     "still": {
+      "subject": "a phone lying on a desk beside a glass of tea, its screen a plain soft glow",
+      "moment": "the phone lights up in the quiet room",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "steam rising from the tea, a closed notebook, warm reflections on the wood",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a stack of old books, research papers and an open notebook with a pen on a desk",
+      "moment": "the evidence behind the story lies ready to read",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "worn book spines without readable words, paper clips, a magnifying glass",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "cta": true,
+   "seed_beat": 70
+  },
+  {
+   "narration": "అయినా అతను ఆగలేదు. ఈసారి నేరుగా రాష్ట్ర రాజధాని లక్నోకి వెళ్ళాడు.",
+   "narration_roman": "Ayinaa athanu aagaledhu. Eesaari neruga raashtra raajadhaani Lucknow ki vellaadu.",
    "chapter": 3,
    "search": "Lucknow Vidhan Bhawan.jpg",
    "visual_type": "ai_image",
@@ -2256,11 +2503,12 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 69
   },
   {
-   "narration": "ఉత్తరప్రదేశ్ అసెంబ్లీ. రాష్ట్రాన్ని నడిపే నాయకులు కూర్చునే చోటు.",
-   "narration_roman": "Uttar Pradesh assembly. Raashtraanni nadipe naayakulu koorchune chotu.",
+   "narration": "ఉత్తరప్రదేశ్ అసెంబ్లీ. రాష్ట్రాన్ని నడిపే నాయకులు, చట్టాలు చేసే చోటు.",
+   "narration_roman": "Uttar Pradesh assembly. Raashtraanni nadipe naayakulu, chattaalu chese chotu.",
    "chapter": 3,
    "search": "File:Lucknow Vidhan Bhawan.jpg",
    "visual_type": "ai_image",
@@ -2273,7 +2521,8 @@
      ],
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 70
   },
   {
    "narration": "అక్కడ అతను తన కంప్లైంట్ల కాగితాల్ని, ఎమ్మెల్యేల మీదకి విసిరేశాడు.",
@@ -2294,7 +2543,7 @@
       "camera": "wide shot, 24 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "clip": {
@@ -2308,7 +2557,8 @@
      "clip_from": "still",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 71
   },
   {
    "narration": "ఓపెన్ మేగజైన్ ప్రకారం, ఇది నైంటీన్ ఎయిటీ సిక్స్‌లో జరిగింది.",
@@ -2319,17 +2569,18 @@
    "visual": "real archive picture: Lucknow Vidhan Bhawan.jpg",
    "shots": [
     {
-     "search": "File:Lucknow Vidhan Bhawan.jpg",
+     "search": "File:Lucknow Vidhan Bhawan.jpg#18",
      "sources": [
       "wikimedia"
      ],
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 72
   },
   {
-   "narration": "అతను అరిచింది ఒక్కటే మాట. నన్ను బతికించండి.",
-   "narration_roman": "Athanu arichindhi okkate maata. Nannu bathikinchandi.",
+   "narration": "అతను గట్టిగా అరిచింది ఒక్కటే మాట... నన్ను బతికించండి.",
+   "narration_roman": "Athanu gattigaa arichindhi okkate maata... Nannu bathikinchandi.",
    "chapter": 3,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -2346,13 +2597,14 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "MAKE ME ALIVE",
      "label_te": "నన్ను బతికించండి"
     }
-   ]
+   ],
+   "seed_beat": 73
   },
   {
    "narration": "మార్షల్స్ అతన్ని బయటికి ఈడ్చుకెళ్ళారు. ఏడు గంటలు లోపల వేశారు.",
@@ -2373,13 +2625,40 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "7 HOURS",
      "label_te": "ఏడు గంటలు"
     }
-   ]
+   ],
+   "seed_beat": 74
+  },
+  {
+   "narration": "అసెంబ్లీలో గొడవ చేసినవాడు, చనిపోయినవాడు ఎలా అవుతాడు?",
+   "narration_roman": "Assembly lo godava chesinavaadu, chanipoyinavaadu elaa avuthaadu?",
+   "chapter": 3,
+   "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
+   "visual_type": "ai_image",
+   "visual": "an empty polished wooden bench in a grand assembly hall with scattered papers on the floor",
+   "shots": [
+    {
+     "still": {
+      "subject": "an empty polished wooden bench in a grand assembly hall with scattered papers on the floor",
+      "moment": "papers lie on the floor",
+      "people": "no people visible",
+      "setting": "a grand old Indian legislative hall",
+      "weather": "still, dry air",
+      "light": "soft daylight from one window",
+      "camera": "low wide shot, 24 mm lens",
+      "grade": "natural colours, soft film grain, realistic documentary photograph",
+      "details": "dust in the air, worn wood",
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
+     },
+     "motion": "zoom_in"
+    }
+   ],
+   "seed_beat": 75
   },
   {
    "narration": "ఒక్కసారి ఊహించండి. ఆ ఏడు గంటల జైలు, అతనికి ఒక గెలుపు.",
@@ -2400,15 +2679,16 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 76
   },
   {
-   "narration": "ఎందుకంటే, చనిపోయినవాడిని ఎవరూ జైల్లో వేయరు కదా.",
-   "narration_roman": "Endhukante, chanipoyinavaadini evaruu jaillo veyaru kadhaa.",
+   "narration": "ఎందుకంటే, చనిపోయినవాడిని ఎవరూ జైల్లో వేయరు కదా. జైలుకి వెళ్ళాడంటే బతికున్నట్టే.",
+   "narration_roman": "Endhukante, chanipoyinavaadini evaruu jaillo veyaru kadhaa. Jail ki vellaadante bathikunnatte.",
    "chapter": 3,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -2425,11 +2705,12 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 77
   },
   {
    "narration": "కానీ పేపర్ మాత్రం మారలేదు. రిజిస్టర్‌లో అతను ఇంకా చనిపోయినవాడే.",
@@ -2450,11 +2731,12 @@
       "camera": "top-down close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 78
   },
   {
    "narration": "చనిపోయిన మనిషి ఎన్నికల్లో నిలబడితే? లాల్ బిహారీ అదే చేశాడు.",
@@ -2475,13 +2757,14 @@
       "camera": "medium close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "ELECTION",
      "label_te": "ఎన్నికలు"
     }
-   ]
+   ],
+   "seed_beat": 79
   },
   {
    "narration": "టైమ్ కూడా రాసింది, అతను పార్లమెంట్‌కి పోటీ చేయాలని చూశాడని.",
@@ -2502,11 +2785,12 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 80
   },
   {
    "narration": "ఓపెన్ రిపోర్ట్ ప్రకారం, నైంటీన్ ఎయిటీ ఎయిట్‌లో అలహాబాద్ నుంచి నిలబడ్డాడు.",
@@ -2560,11 +2844,12 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 81
   },
   {
-   "narration": "ఎవరి మీద తెలుసా? వి పి సింగ్ మీద.",
-   "narration_roman": "Evari meedha thelusaa? V P Singh meedha.",
+   "narration": "ఎవరి మీద పోటీకి దిగాడో తెలుసా? వి పి సింగ్ మీద.",
+   "narration_roman": "Evari meedha potiki dhigaado thelusaa? V P Singh meedha.",
    "chapter": 3,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -2577,19 +2862,20 @@
       "people": "no people visible",
       "setting": "a dusty election rally ground in north India",
       "weather": "still, dry air",
-      "light": "dusk",
+      "light": "soft dusk light",
       "camera": "wide shot, 24 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 82
   },
   {
-   "narration": "దానికోసం, తన దగ్గర ఉన్న ఆస్తిని కూడా అమ్మేశాడు.",
-   "narration_roman": "Dhaanikosam, thana dhaggara unna aasthini kuudaa ammesaadu.",
+   "narration": "ఆ ఎన్నికల ఖర్చు కోసం, తన పేరు మీద ఉన్న ఆస్తిని అమ్మేశాడు.",
+   "narration_roman": "Aa ennikala kharchu kosam, thana peru meedha unna aasthini ammesaadu.",
    "chapter": 3,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -2606,15 +2892,16 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 83
   },
   {
-   "narration": "అతనికి దాదాపు వెయ్యి ఆరొందల ఓట్లు పడ్డాయి.",
-   "narration_roman": "Athaniki dhaadhaapu veyyi aarondhala votlu paddaayi.",
+   "narration": "రిజల్ట్ వచ్చింది. అతనికి దాదాపు వెయ్యి ఆరొందల ఓట్లు పడ్డాయి.",
+   "narration_roman": "Result vachindhi. Athaniki dhaadhaapu veyyi aarondhala votlu paddaayi.",
    "chapter": 3,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -2631,13 +2918,14 @@
       "camera": "top-down shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "1,600 VOTES",
      "label_te": "వెయ్యి ఆరొందల ఓట్లు"
     }
-   ]
+   ],
+   "seed_beat": 84
   },
   {
    "narration": "అంటే ఒక పెద్ద ఊరు ఊరంతా, ఒక చనిపోయిన మనిషికి ఓటేసినట్టు.",
@@ -2648,13 +2936,14 @@
    "visual": "real archive picture: Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "shots": [
     {
-     "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
+     "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG#30",
      "sources": [
       "wikimedia"
      ],
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 85
   },
   {
    "narration": "నైంటీన్ ఎయిటీ నైన్‌లో అమేఠీలో, రాజీవ్ గాంధీ మీద కూడా నామినేషన్ వేశాడు.",
@@ -2675,16 +2964,17 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "AMETHI 1989"
     }
-   ]
+   ],
+   "seed_beat": 86
   },
   {
-   "narration": "అతనికి గెలవాలని లేదు. కావాల్సింది ఒక్కటే, ఒక కాగితం.",
-   "narration_roman": "Athaniki gelavaalani ledhu. Kaavaalsindhi okkate, oka kaagitham.",
+   "narration": "అతనికి గెలవాలని లేదు. అతనికి కావాల్సింది ఒక్కటే, ఒక ప్రభుత్వ కాగితం.",
+   "narration_roman": "Athaniki gelavaalani ledhu. Athaniki kaavaalsindhi okkate, oka prabhuthva kaagitham.",
    "chapter": 3,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -2701,15 +2991,16 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 87
   },
   {
-   "narration": "నామినేషన్ ఒప్పుకుంటే, తాను బతికున్నాడని ప్రభుత్వమే ఒప్పుకున్నట్టు.",
-   "narration_roman": "Nomination oppukunte, thaanu bathikunnaadani prabhuthvame oppukunnattu.",
+   "narration": "నామినేషన్ పేపర్ ఒప్పుకుంటే, తాను బతికున్నాడని ప్రభుత్వమే ఒప్పుకున్నట్టు కదా.",
+   "narration_roman": "Nomination paper oppukunte, thaanu bathikunnaadani prabhuthvame oppukunnattu kadhaa.",
    "chapter": 3,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -2726,15 +3017,16 @@
       "camera": "macro close-up, 85 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 88
   },
   {
-   "narration": "అయినా రెవెన్యూ రిజిస్టర్‌లో, అతని పేరు పక్కన అదే మాట. చనిపోయాడు.",
-   "narration_roman": "Ayinaa revenue register lo, athani peru pakkana adhe maata. Chanipoyaadu.",
+   "narration": "అయినా రెవెన్యూ రిజిస్టర్‌లో, అతని పేరు పక్కన అదే మాట. చనిపోయాడు. ఇంకేం చేయగలడు?",
+   "narration_roman": "Ayinaa revenue register lo, athani peru pakkana adhe maata. Chanipoyaadu. Inkem cheyagaladu?",
    "chapter": 3,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -2751,17 +3043,18 @@
       "camera": "top-down close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "STILL DEAD",
      "label_te": "ఇంకా చనిపోయినవాడే"
     }
-   ]
+   ],
+   "seed_beat": 89
   },
   {
-   "narration": "ఇన్నేళ్ళ పోరాటంలో, లాల్ బిహారీకి ఒక విషయం అర్థమైంది.",
-   "narration_roman": "Innella poraatamlo, Lal Bihari ki oka vishayam arthamaindhi.",
+   "narration": "ఇన్నేళ్ళ పోరాటంలో, ఊళ్ళు తిరుగుతూ, లాల్ బిహారీకి ఒక విషయం అర్థమైంది.",
+   "narration_roman": "Innella poraatamlo, oollu thiruguthuu, Lal Bihari ki oka vishayam arthamaindhi.",
    "chapter": 4,
    "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5689.JPG",
    "visual_type": "ai_image",
@@ -2775,7 +3068,8 @@
      ],
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 90
   },
   {
    "narration": "ఈ దెబ్బ తనకి ఒక్కడికే కాదు. చాలా మందికి తగిలింది.",
@@ -2796,11 +3090,12 @@
       "camera": "low close-up, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 91
   },
   {
    "narration": "అతని మాటల్లో, ఎక్కువగా దెబ్బ తిన్నది విధవలు, జబ్బు పడినవాళ్ళు, అమాయకులు.",
@@ -2821,11 +3116,12 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 92
   },
   {
    "narration": "పల్టన్ యాదవ్ అనే రైతుని కూడా, అలాగే పేపర్ మీద చంపేశారు.",
@@ -2846,11 +3142,12 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 93
   },
   {
    "narration": "భూమి పోయాక, బతకడానికి దారి లేక, అతను సాధువుగా మారిపోయాడు.",
@@ -2871,7 +3168,7 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "clip": {
@@ -2884,24 +3181,26 @@
      },
      "clip_from": "still"
     }
-   ]
+   ],
+   "seed_beat": 94
   },
   {
-   "narration": "మృతక్ సంఘంలోకి, మెల్లగా ఇలాంటి వాళ్ళు చేరడం మొదలుపెట్టారు.",
-   "narration_roman": "Mritak sanghamloki, mellagaa ilaanti vaallu cheradam modhalupettaaru.",
+   "narration": "మృతక్ సంఘంలోకి, మెల్లగా ఇలాంటి వాళ్ళు ఒక్కొక్కరుగా చేరడం మొదలుపెట్టారు.",
+   "narration_roman": "Mritak sanghamloki, mellagaa ilaanti vaallu okkokkarugaa cheradam modhalupettaaru.",
    "chapter": 4,
    "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5689.JPG",
    "visual_type": "ai_image",
    "visual": "real archive picture: Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5689.JPG",
    "shots": [
     {
-     "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5689.JPG",
+     "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5689.JPG#18",
      "sources": [
       "wikimedia"
      ],
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 95
   },
   {
    "narration": "ఎంత మంది ఉన్నారో, లాల్ బిహారీకే సరిగ్గా తెలీదని టైమ్ రాసింది.",
@@ -2922,11 +3221,12 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 96
   },
   {
    "narration": "ఈ పోరాటం కోర్టు దాకా వెళ్ళింది. అలహాబాద్ హైకోర్ట్ దాకా.",
@@ -2947,11 +3247,12 @@
       "camera": "deep wide shot, 24 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 97
   },
   {
    "narration": "జాతీయ మానవ హక్కుల కమిషన్ రికార్డుల్లో, ఈ మాటలు ఇప్పటికీ ఉన్నాయి.",
@@ -2973,7 +3274,8 @@
       "who was, like many others, shown to be dead in the revenue records and it took him almost 2 decades"
      ]
     }
-   }
+   },
+   "seed_beat": 98
   },
   {
    "narration": "రెండు వేల సంవత్సరంలో, ఈ కేసు ఆ కమిషన్ ముందుకి వచ్చింది.",
@@ -2994,12 +3296,13 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "2000"
     }
-   ]
+   ],
+   "seed_beat": 99
   },
   {
    "narration": "కమిషన్ యూపీ అంతటా లెక్క అడిగింది. ఇలాంటి వాళ్ళు ఎంత మంది?",
@@ -3020,11 +3323,12 @@
       "camera": "wide shot, 28 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 100
   },
   {
    "narration": "టూ థౌజండ్ సెవెన్ నాటికి, ఆ లెక్క మూడు వందల మూడు కేసులకి చేరింది.",
@@ -3050,7 +3354,9 @@
       }
      ]
     }
-   }
+   },
+   "callout": "303 CASES",
+   "seed_beat": 101
   },
   {
    "narration": "అంటే ఒక పెద్ద స్కూల్‌లో పిల్లలందరూ, పేపర్ మీద చనిపోయినట్టు.",
@@ -3071,11 +3377,12 @@
       "camera": "wide shot, 24 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 102
   },
   {
    "narration": "తొంభై ఒక్క మంది రెవెన్యూ ఉద్యోగుల మీద, చర్యలు మొదలయ్యాయి.",
@@ -3096,13 +3403,14 @@
       "camera": "medium shot, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "91 OFFICIALS",
      "label_te": "తొంభై ఒక్క మంది"
     }
-   ]
+   ],
+   "seed_beat": 103
   },
   {
    "narration": "కానీ ఇవి బయటికొచ్చిన కేసులే. బయటికి రానివి ఎన్నో, ఎవరికీ తెలీదు.",
@@ -3113,13 +3421,14 @@
    "visual": "real archive picture: Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "shots": [
     {
-     "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
+     "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG#42",
      "sources": [
       "wikimedia"
      ],
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 104
   },
   {
    "narration": "ఈ లెక్కలన్నింటికీ మొదలు, ఆ ఒక్క మనిషి కోర్టుకి వెళ్ళడమే.",
@@ -3140,11 +3449,12 @@
       "camera": "low close-up, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 105
   },
   {
    "narration": "ఇప్పుడు మళ్ళీ లాల్ బిహారీ దగ్గరికి వెళ్దాం. నైంటీన్ నైంటీ ఫోర్.",
@@ -3165,16 +3475,17 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "1994"
     }
-   ]
+   ],
+   "seed_beat": 106
   },
   {
-   "narration": "ఒక విచారణలో, అతన్ని బతికున్నట్టు ప్రకటించాలని రిపోర్ట్ వచ్చింది.",
-   "narration_roman": "Oka vichaaranalo, athanni bathikunnattu prakatinchaalani report vachindhi.",
+   "narration": "ఒక విచారణ జరిగింది. అతన్ని బతికున్నట్టు ప్రకటించాలని, రిపోర్ట్ కూడా వచ్చింది.",
+   "narration_roman": "Oka vichaarana jarigindhi. Athanni bathikunnattu prakatinchaalani, report kuudaa vachindhi.",
    "chapter": 5,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -3191,11 +3502,12 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 107
   },
   {
    "narration": "కానీ సీన్ రివర్స్ అయ్యింది. ఆ ఫైల్ కనిపించకుండా పోయింది.",
@@ -3216,17 +3528,18 @@
       "camera": "medium close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "FILE MISSING",
      "label_te": "ఫైల్ మాయం"
     }
-   ]
+   ],
+   "seed_beat": 108
   },
   {
-   "narration": "ఈసారి లాల్ బిహారీ, ఊరంతా పోస్టర్లు అతికించాడు.",
-   "narration_roman": "Eesaari Lal Bihari, ooranthaa posterlu athikinchaadu.",
+   "narration": "ఈసారి లాల్ బిహారీ, ఊరంతా పోస్టర్లు అతికించాడు, కరపత్రాలు పంచాడు.",
+   "narration_roman": "Eesaari Lal Bihari, ooranthaa posterlu athikinchaadu, karapathraalu panchaadu.",
    "chapter": 5,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -3243,15 +3556,16 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 109
   },
   {
-   "narration": "తహసీల్దార్ ఆఫీస్‌ని, నేనే స్వాధీనం చేసుకుంటాను అని.",
-   "narration_roman": "Tahsildar office ni, nene swaadheenam chesukuntaanu ani.",
+   "narration": "అందులో ఒకే మాట. తహసీల్దార్ ఆఫీస్‌ని, నేనే స్వాధీనం చేసుకుంటాను.",
+   "narration_roman": "Andhulo oke maata. Tahsildar office ni, nene swaadheenam chesukuntaanu.",
    "chapter": 5,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -3268,15 +3582,16 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 110
   },
   {
-   "narration": "తర్వాత నెలలోనే, తహసీల్దార్ ఒక ఆర్డర్ ఇచ్చాడు.",
-   "narration_roman": "Tharvaatha nelalone, Tahsildar oka order icchaadu.",
+   "narration": "తర్వాత నెలలోనే, తహసీల్దార్ ఒక ఆర్డర్ మీద సంతకం పెట్టాడు.",
+   "narration_roman": "Tharvaatha nelalone, Tahsildar oka order meedha santhakam pettaadu.",
    "chapter": 5,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -3293,7 +3608,7 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "clip": {
@@ -3306,11 +3621,12 @@
      },
      "clip_from": "still"
     }
-   ]
+   ],
+   "seed_beat": 111
   },
   {
-   "narration": "లాల్ బిహారీ, బతికే ఉన్నాడు.",
-   "narration_roman": "Lal Bihari, bathike unnaadu.",
+   "narration": "అందులో రాసింది ఒక్కటే. లాల్ బిహారీ, బతికే ఉన్నాడు.",
+   "narration_roman": "Andhulo raasindhi okkate. Lal Bihari, bathike unnaadu.",
    "chapter": 5,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -3327,13 +3643,14 @@
       "camera": "top-down close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "ALIVE",
      "label_te": "బతికే ఉన్నాడు"
     }
-   ]
+   ],
+   "seed_beat": 112
   },
   {
    "narration": "హార్వర్డ్ యూనివర్సిటీ పేపర్ కూడా ఇదే రాసింది. నైంటీన్ నైంటీ ఫోర్‌లో, అధికారికంగా మళ్ళీ బతికాడు.",
@@ -3358,11 +3675,12 @@
      "outlet": "Harvard Gazette",
      "date": "Oct 2003"
     }
-   }
+   },
+   "seed_beat": 113
   },
   {
-   "narration": "పద్దెనిమిది ఏళ్ళ తర్వాత, ఒక కాగితం అతనికి మళ్ళీ ప్రాణం పోసింది.",
-   "narration_roman": "Padhdhenimidhi ella tharvaatha, oka kaagitham athaniki mallii praanam posindhi.",
+   "narration": "ఒక్క కాగితం, అతనికి మళ్ళీ ప్రాణం పోసింది.",
+   "narration_roman": "Okka kaagitham, athaniki mallii praanam posindhi.",
    "chapter": 5,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -3379,11 +3697,12 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 114
   },
   {
    "narration": "అంటే ఒక బిడ్డ పుట్టి, ఓటు వేసే వయసు వచ్చేంత టైమ్.",
@@ -3404,16 +3723,17 @@
       "camera": "macro close-up, 85 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "18 YEARS"
     }
-   ]
+   ],
+   "seed_beat": 115
   },
   {
-   "narration": "ఇప్పుడు అతని భూమి, అతనికి తిరిగొచ్చింది.",
-   "narration_roman": "Ippudu athani bhoomi, athaniki thirigochindhi.",
+   "narration": "లాల్ బిహారీకి భూమి తిరిగొచ్చింది. పద్దెనిమిది ఏళ్ళ పోరాటం తర్వాత.",
+   "narration_roman": "Lal Bihari ki bhoomi thirigochindhi. Padhdhenimidhi ella poraatam tharvaatha.",
    "chapter": 5,
    "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5689.JPG",
    "visual_type": "ai_image",
@@ -3427,7 +3747,8 @@
      ],
      "motion": "pan_right"
     }
-   ]
+   ],
+   "seed_beat": 116
   },
   {
    "narration": "అసలు ట్విస్ట్ ఇక్కడే ఉంది.",
@@ -3448,11 +3769,12 @@
       "camera": "wide shot, 24 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 117
   },
   {
    "narration": "ఆ భూమిని అతను ఎవరికి ఇచ్చాడో తెలుసా?",
@@ -3469,15 +3791,16 @@
       "people": "only two hands, no faces",
       "setting": "a flat north Indian village in Uttar Pradesh: mud-brick houses, mango trees, wheat fields, a dirt lane",
       "weather": "still, dry air",
-      "light": "dusk",
+      "light": "soft dusk light",
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 118
   },
   {
    "narration": "తనని పేపర్ మీద చంపేసిన, అదే చిన్నాన్నకి... తిరిగి ఇచ్చేశాడు.",
@@ -3498,7 +3821,7 @@
       "camera": "medium shot, 35 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "GAVE IT BACK",
@@ -3514,11 +3837,12 @@
      "clip_from": "still",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 119
   },
   {
-   "narration": "టైమ్ మేగజైన్ ఈ విషయాన్ని, చాలా స్పష్టంగా రాసింది.",
-   "narration_roman": "Time magazine ee vishayaanni, chaalaa spashtamgaa raasindhi.",
+   "narration": "టైమ్ మేగజైన్ ఈ విషయాన్ని, నైంటీన్ నైంటీ నైన్‌లోనే చాలా స్పష్టంగా రాసింది.",
+   "narration_roman": "Time magazine ee vishayaanni, nineteen ninety nine lone chaalaa spashtamgaa raasindhi.",
    "chapter": 5,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -3539,7 +3863,8 @@
      "outlet": "TIME",
      "date": "19 Jul 1999"
     }
-   }
+   },
+   "seed_beat": 120
   },
   {
    "narration": "ఓపెన్ మేగజైన్ కూడా అదే చెప్పింది. బంధువులతో రాజీపడ్డాడు, భూమి తీసుకోలేదు.",
@@ -3550,13 +3875,14 @@
    "visual": "real archive picture: Public well in Surouli Bujurg Village, Uttar Pradesh, India.jpg",
    "shots": [
     {
-     "search": "File:Public well in Surouli Bujurg Village, Uttar Pradesh, India.jpg",
+     "search": "File:Public well in Surouli Bujurg Village, Uttar Pradesh, India.jpg#30",
      "sources": [
       "wikimedia"
      ],
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 121
   },
   {
    "narration": "అతని కజిన్ పతిరామ్ మాటల్లో... మేం తప్పు చేశాం. కానీ ఇప్పుడు మేమంతా ఒక్కటే.",
@@ -3577,11 +3903,12 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 122
   },
   {
    "narration": "అంటే అతను పోరాడింది, ఒక బిఘా భూమి కోసం కాదు.",
@@ -3592,13 +3919,14 @@
    "visual": "real archive picture: Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5689.JPG",
    "shots": [
     {
-     "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5689.JPG",
+     "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5689.JPG#30",
      "sources": [
       "wikimedia"
      ],
      "motion": "pan_left"
     }
-   ]
+   ],
+   "seed_beat": 123
   },
   {
    "narration": "తన పేరు కోసం. తాను బతికే ఉన్నానని, ప్రపంచం ఒప్పుకోవడం కోసం.",
@@ -3619,15 +3947,16 @@
       "camera": "macro close-up, 85 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 124
   },
   {
-   "narration": "ఒక్క మాటలో చెప్పాలంటే, అతను గెలిచింది భూమి కాదు... తన ఉనికి.",
-   "narration_roman": "Okka maatalo cheppaalante, athanu gelichindhi bhoomi kaadhu... thana uniki.",
+   "narration": "ఒక్క మాటలో చెప్పాలంటే, అతను గెలిచింది భూమి కాదు... తన ఉనికి. మీరైతే ఆ భూమి వదిలేసేవాళ్ళా?",
+   "narration_roman": "Okka maatalo cheppaalante, athanu gelichindhi bhoomi kaadhu... thana uniki. Meeraithe aa bhoomi vadhilesevaallaa?",
    "chapter": 5,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -3644,15 +3973,16 @@
       "camera": "wide shot, 24 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 125
   },
   {
-   "narration": "ఇది ఇక్కడితో ఆగలేదు. ఈ కథ సముద్రాలు దాటింది.",
-   "narration_roman": "Idhi ikkaditho aagaledhu. Ee katha samudhraalu dhaatindhi.",
+   "narration": "ఇది ఇక్కడితో ఆగలేదు. ఈ వింత కథ, సముద్రాలు దాటి వెళ్ళింది.",
+   "narration_roman": "Idhi ikkaditho aagaledhu. Ee vintha katha, samudhraalu dhaati vellindhi.",
    "chapter": 6,
    "search": "Harvard University Memorial Hall (2639465492).jpg",
    "visual_type": "ai_image",
@@ -3704,7 +4034,8 @@
       ]
      ]
     }
-   }
+   },
+   "seed_beat": 126
   },
   {
    "narration": "టూ థౌజండ్ త్రీ. అమెరికాలోని హార్వర్డ్ యూనివర్సిటీలో, ఒక వింత అవార్డ్ ఫంక్షన్.",
@@ -3729,7 +4060,8 @@
      "motion": "pan_left",
      "cue": "అవార్డ్"
     }
-   ]
+   ],
+   "seed_beat": 127
   },
   {
    "narration": "దాని పేరు ఇగ్ నోబెల్. నోబెల్ ప్రైజ్‌కి ఒక సరదా పేరడీ లాంటిది.",
@@ -3746,7 +4078,8 @@
      ],
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 128
   },
   {
    "narration": "ఆ ఏడాది శాంతి బహుమతి, ఎవరికి వెళ్ళిందో తెలుసా? లాల్ బిహారీకి.",
@@ -3767,13 +4100,14 @@
       "camera": "medium close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "IG NOBEL PEACE PRIZE",
      "label_te": "శాంతి బహుమతి"
     }
-   ]
+   ],
+   "seed_beat": 129
   },
   {
    "narration": "చనిపోయాడని ప్రకటించినా, చురుగ్గా బతికినందుకు ఇచ్చారు, అని వాళ్ళ రికార్డు చెప్తోంది.",
@@ -3798,7 +4132,8 @@
      "outlet": "Harvard Gazette",
      "date": "Oct 2003"
     }
-   }
+   },
+   "seed_beat": 130
   },
   {
    "narration": "కానీ ఇక్కడ కూడా ఒక చిన్న ట్విస్ట్. అమెరికా అతనికి వీసా ఇవ్వలేదు.",
@@ -3819,13 +4154,14 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "label": "NO VISA",
      "label_te": "వీసా లేదు"
     }
-   ]
+   ],
+   "seed_beat": 131
   },
   {
    "narration": "అతని తరఫున, ఒక స్నేహితుడు స్టేజ్ ఎక్కి ఆ అవార్డ్ అందుకున్నాడు.",
@@ -3842,7 +4178,26 @@
      ],
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 132
+  },
+  {
+   "narration": "ఒక చిన్న ఊరి చేనేత మనిషి పేరు, అలా ప్రపంచం అంతా తెలిసింది.",
+   "narration_roman": "Oka chinna oori chenetha manishi peru, alaa prapancham anthaa thelisindhi.",
+   "chapter": 6,
+   "search": "File:Sanders Theater, Memorial Hall, Harvard.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: Sanders Theater, Memorial Hall, Harvard.jpg",
+   "shots": [
+    {
+     "search": "File:Sanders Theater, Memorial Hall, Harvard.jpg#18",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
+    }
+   ],
+   "seed_beat": 133
   },
   {
    "narration": "ఇన్నేళ్ళు కాగితాల కోసం పోరాడిన మనిషిని, చివరికి ఆపింది కూడా ఒక కాగితమే.",
@@ -3863,11 +4218,12 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 134
   },
   {
    "narration": "ఇప్పుడు ఒక్కసారి ఆలోచించండి. ఇలాంటి వాళ్ళు ఈ రోజుకీ ఎంత మంది ఉన్నారు?",
@@ -3885,7 +4241,8 @@
      ],
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 135
   },
   {
    "narration": "సరైన లెక్క ఎవరికీ తెలీదు. ఈ కథలో ఇంకా తెరుచుకోని ఫైల్ అదే.",
@@ -3906,15 +4263,16 @@
       "camera": "close-up, 50 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 136
   },
   {
-   "narration": "మనిషి బతికున్నాడా లేదా, కొన్నిసార్లు ఒక పెన్ను నిర్ణయిస్తుంది.",
-   "narration_roman": "Manishi bathikunnaadaa ledhaa, konnisaarlu oka pennu nirnayisthundhi.",
+   "narration": "ఒక మనిషి బతికున్నాడా లేదా, కొన్నిసార్లు ఒక ఆఫీసులో ఒక పెన్ను నిర్ణయిస్తుంది.",
+   "narration_roman": "Oka manishi bathikunnaadaa ledhaa, konnisaarlu oka office lo oka pennu nirnayisthundhi.",
    "chapter": 6,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -3931,15 +4289,16 @@
       "camera": "macro close-up, 85 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in"
     }
-   ]
+   ],
+   "seed_beat": 137
   },
   {
-   "narration": "లాల్ బిహారీ అదే పెన్నుతో పోరాడాడు. పద్దెనిమిది ఏళ్ళు.",
-   "narration_roman": "Lal Bihari adhe pennutho poraadaadu. Padhdhenimidhi ellu.",
+   "narration": "లాల్ బిహారీ అదే పెన్నుతో, అదే పేపర్లతో పోరాడాడు. పద్దెనిమిది ఏళ్ళు.",
+   "narration_roman": "Lal Bihari adhe pennutho, adhe paperlatho poraadaadu. Padhdhenimidhi ellu.",
    "chapter": 6,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -3956,11 +4315,12 @@
       "camera": "wide shot, 24 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 138
   },
   {
    "narration": "ప్రపంచం దాచిన ఇలాంటి నిజమైన కథల కోసం, మన ఛానెల్‌ని సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -3971,17 +4331,18 @@
    "visual": "real archive picture: Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5689.JPG",
    "shots": [
     {
-     "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5689.JPG",
+     "search": "File:Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5689.JPG#42",
      "sources": [
       "wikimedia"
      ],
      "motion": "zoom_out"
     }
-   ]
+   ],
+   "seed_beat": 139
   },
   {
-   "narration": "మీరైతే ఏం చేసేవాళ్ళు? ఆ భూమి తిరిగి ఇచ్చేసేవాళ్ళా? కామెంట్‌లో చెప్పండి.",
-   "narration_roman": "Meeraithe em chesevaallu? Aa bhoomi thirigi icchesevaallaa? Comment lo cheppandi.",
+   "narration": "మీకు తెలిసిన ఊళ్ళో ఇలాంటి కథ ఏదైనా ఉందా? కామెంట్‌లో చెప్పండి.",
+   "narration_roman": "Meeku thelisina oollo ilaanti katha edhainaa undhaa? Comment lo cheppandi.",
    "chapter": 6,
    "search": "Village Scene - Mau - Chitrakoot - Uttar Pradesh - 2014-07-04 5688.JPG",
    "visual_type": "ai_image",
@@ -3998,7 +4359,7 @@
       "camera": "wide shot, 24 mm lens",
       "grade": "natural colours, soft film grain, realistic documentary photograph",
       "details": "dust in the air, worn wood",
-      "avoid": "English text, signs, letters on paper that can be read, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, close-up faces, portraits, Buddha statues, anime look"
+      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
      },
      "motion": "zoom_in",
      "clip": {
@@ -4012,7 +4373,8 @@
      "clip_from": "still",
      "hero": true
     }
-   ]
+   ],
+   "seed_beat": 140
   }
  ]
 }
