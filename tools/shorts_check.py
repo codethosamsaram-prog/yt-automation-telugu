@@ -79,6 +79,7 @@ def main() -> int:
     tone(PUB / "run" / "music.wav", 220, 5, 0.5)
     props = {"fps": 30, "transitionFrames": 9, "music": "run/music.wav", "musicVolume": 0.2, "musicCues": [], "musicDuck": 1,
              "sfxVolume": 0, "ambienceVolume": 0, "romanCaptions": True, "scenes": sc}
+    settings.CFG.setdefault("intro", {})["enabled"] = True   # off in real videos since 2026-12-29; this still tests it
     props["intro"] = mbuild._intro(sc, {})
     at, n = props["intro"]["at"], props["intro"]["frames"]
     print("logo plays at", at / 30, "s for", n / 30, "s")
