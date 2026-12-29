@@ -4,11 +4,34 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-29 12:30 (one main kind of story; the owner's yes)
+- Found: 33 subscribers from about 25,000 views; topics jump between temples, space, war and the sea. On 80 Telugu channels real lives, animals, mystery and the body beat space and war (a hint).
+- Changed (CLAUDE.md FOCUS, QUEUE_WRITER.md, `supply.order`): the next 10 new scripts are true stories with a mystery; the queue may grow to 14 for them; a ready focus story is released before the others.
+- Will see: views at 48 h, watching at 0:30 and new subscribers per 1,000 views of the videos with `focus` in their board, against the older ones.
+- For the manager: the Telugu-link test goes on with Gandikota; a wish for a local story waits until the FOCUS list is written.
+
+## 2026-12-29 12:20 (the logo break, following hits, an early subscribe button; the owner asked for 2,000 subscribers in a month and lifted rules that slow growth)
+- Found: all four full videos with data lose 30-50 points between 0:07 and 0:28 and little after it. Kailasa's biggest loss (83 to 64 %) is between 0:14 and 0:21, around the 2.5 s
+  logo. The spoken request to subscribe comes at 5:30-7:00, when only 16-28 % still watch. Shorts: epic legends got 6, 14 and 25 views (two of them only hours old), real discoveries 1,000-3,000.
+- Changed, for every video rendered from now on: no logo break (`config.json` intro.enabled false; true brings it back); a small silent subscribe pill for 4 s at about 1:20 on a plain
+  picture (`build._follow_hint`). New scripts: about every 4th follows the pull of a hit (CLAUDE.md FOLLOW THE HITS, list in LESSONS.md).
+- Will see: share still watching at 0:30 on Gandikota and the 1971 call (target 65 %), and subscribers per 1,000 views on full videos.
+- For the manager: these are several visible changes at once, on purpose, against the one-change-at-a-time rule. So a better 0:30 on Gandikota can NOT be credited to one of them (new opening, no logo). Keep the
+  pictures, titles and thumbnails of the next two videos as they are.
+- Rejected: buying or trading subscribers; multi-part videos (each must stay complete); moving the epic stories (already last in line, and four Shorts prove little).
+
 ## 2026-12-29 11:55 (the no-sleep video changed pictures too slowly in its first minute)
 - Found: full videos lose viewers early (still watching at 0:30: 36-61%, target 65%). The no-sleep video, second in the queue, held one picture for a whole line in most of its first ten lines; only 23 of 117 pictures were real photos (rule: about 40%).
 - Changed (boards/queue/no-sleep-11-days.json): a second, real photo on beats 1, 4, 5, 7, 8 and 21 (eye, coffee, brain-wave test, old books, hospital bed, stopwatch), each looked at and fetched with the renderer's own code. Words, clips and prompts unchanged.
 - Will see: share still watching at 0:30 and 1:00 on this video. Many things differ between videos, so only a hint.
 - Rejected: new search words or titles (checked the coming videos, the names people type are there); AI-picture complaints from the video reviews (modern pencil, hairstyle: changing the prompt builder could throw away made clips). Still thin on real photos: 29 of 123 here; Wikimedia refused more searches.
+
+## 2026-12-29 11:45 (openings of Gandikota and the 1971 phone call; the owner asked for it)
+- Found: only 36-61 % still watch at 0:30 on the four full videos with data. Gandikota repeated its hook at 0:22 and had filler at 0:39; the call opened on a
+  date and gave a job title and an address at 0:39. It also said Parliament took it up "the next day": the record says 26 May, two days later.
+- Changed (boards 2026-12-27 and 2026-12-28, narration only, 4 lines each, `research/openings_20261229.py`): a new true surprise in each of those places
+  (two guns, 12,000 diggers and five bags, the priests threatened; one call worth 60 lakh). Pictures, clips, titles and thumbnails are untouched.
+- Will see: share still watching at 0:30 (target 65 %) against Konark 61, Roopkund 45, Kailasa 42, Chandrayaan 36. A hint only: topics differ too.
 
 ## 2026-12-29 09:18 (old gold coins were asking for clips of a modern market)
 - Found: the last Sangameswaram render had 5 real video clips (target 10+). The top-up asked for "india market" for lines about old gold coins (31 of 32 such matches in coming scripts came from "gold", "money" or "trade", not a market), and "River Krishna" was shortened to "Krishna", which brought butterflies. The check dropped them all, so the places stayed still photos.

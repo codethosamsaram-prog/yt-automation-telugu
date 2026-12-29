@@ -10,7 +10,7 @@ import { ParallaxPhoto } from "./components/ParallaxPhoto";
 import { DocumentHighlight } from "./components/DocumentHighlight";
 import { RouteMap } from "./components/RouteMap";
 import { Story } from "./components/Story";
-import { AnchorBadge, Captions, ChapterCard, Checklist, RomanCaptions, SplitCompare } from "./components/Overlays";
+import { AnchorBadge, Captions, ChapterCard, Checklist, FollowHint, RomanCaptions, SplitCompare } from "./components/Overlays";
 import { ArcCtx } from "./components/arc";
 
 /** Layers A (surface) -> B (hero media) -> C (vector telemetry) -> D (anchor badge) + captions. */
@@ -155,6 +155,11 @@ export const Documentary: React.FC<DocumentaryPropsT> = (props) => {
   const body = (
     <>
       <Scenes p={props} captions={props.captions} roman={props.romanCaptions} />
+      {props.followHint && (
+        <Sequence from={props.followHint.from} durationInFrames={props.followHint.frames}>
+          <FollowHint logo={props.followHint.logo} duration={props.followHint.frames} />
+        </Sequence>
+      )}
 
       {/* narration: each scene's voice starts once its transition has landed */}
       {props.scenes.map((s, i) =>

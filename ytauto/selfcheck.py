@@ -222,6 +222,10 @@ def main() -> int:
             bad.append("scenes: the log hides why the pictures were refused")
     _set.CF_ACCOUNTS, _sc._cf_one = _acc, _one
     _sc._cf_out.clear(); _sc._cf_out.update(_outs)
+    from ytauto import learn as _le
+    _h = [{"id": k, "title": k, "short": True, "views": v, "subs": n} for k, v, n in (("a", 1000, 0), ("b", 900, 0), ("big", 3000, None), ("won", 1500, 5), ("c", 1100, 1))]
+    if [r["id"] for r in _le.hits(_h)] != ["won", "big"] or _le.hits(_h[:3]):
+        bad.append("learn.hits names the wrong videos to follow")
     from ytauto import supply as _su   # three videos on the way, whatever the nightly writer does
     _n = datetime(2026, 12, 25, 18, 40, tzinfo=timezone(_td(hours=5, minutes=30)))
     _s = {"a": {"status": "scheduled", "publish_at": "2026-12-26T18:00:00+05:30"}, "b": {"status": "published", "publish_at": "2026-12-25T18:00:00+05:30"},
@@ -232,6 +236,9 @@ def main() -> int:
     _q = {"t1": {"category": "temple", "queue_order": 1}, "s2": {"category": "space", "queue_order": 2}, "t9": {"category": "temple", "queue_order": 9}}
     if _su.order(_q, {"t1": {"ready": True}, "s2": {"ready": True}, "t9": {"pct": 40}}, "temple") != ["s2", "t1", "t9"]:
         bad.append("supply.order releases the wrong script first")
+    _f = {"t1": {"category": "temple", "queue_order": 1}, "h5": {"category": "history", "queue_order": 5, "focus": "person"}, "h2": {"category": "history", "queue_order": 2, "focus": "animal"}}
+    if _su.order(_f, {"t1": {"ready": True}, "h5": {"ready": True}}, "history") != ["h5", "t1", "h2"]:
+        bad.append("supply.order: a ready focus story does not go before the others, or an unready one does")
     _l = _su.line()
     if len(_l) != len(set(_l)) or len(_l) != len(list((_su.ROOT / "boards" / "queue").glob("*.json"))):
         bad.append("supply.line loses or repeats a queued script")
@@ -266,6 +273,11 @@ def main() -> int:
     if [learn.next_hour(S(3, "18:00"), {}), learn.next_hour({**S(6, "18:00"), **S(3, "19:30")}, R)] != [(18, 0), (19, 30)]:
         bad.append("learn.next_hour no longer picks the better publish hour")
     from pipeline import archive as _ar
+    from pipeline import build as _pb   # the early subscribe pill: a plain picture scene near 80 s, never over something to read
+    _sc = [{"type": "story", "transitionIn": "cut", "durationInFrames": 300, "shots": [{}]} for _ in range(14)]
+    _sc[8] = _sc[8] | {"shots": [{"label": "GATE"}]}
+    if (_pb._follow_hint(_sc) or {}).get("from") not in (70 * 30 + 9, 90 * 30 + 9) or _pb._follow_hint(_sc[:5]) or _pb._follow_hint([x | {"type": "document"} for x in _sc]):
+        bad.append("build._follow_hint puts the subscribe pill in a wrong place")
     if [_ar.wrong_place({"title": t, "provider": "artic"}, "Kailasa temple Ellora staircase") for t in ("Park at Versailles: Staircase", "Rock-Hewn Temple, Ellora")] != [True, False]:
         bad.append("a museum picture of another place can stand for an Indian one")
     from ytauto import shorts as _sh

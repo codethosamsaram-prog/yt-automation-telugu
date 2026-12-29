@@ -381,6 +381,7 @@
   {
    "claim": "Tavernier describes one road 20-25 feet wide (7-8 in places) with a precipice and a river on the right, one gate on the plain side fortified with three walls of cut stone and stone-faced ditches, 400-500 paces to guard, and only two iron guns, one on the gate.",
    "beats": [
+    7,
     8,
     64,
     65,
@@ -437,6 +438,7 @@
   {
    "claim": "On 10 September 1652 Mir Jumla showed five small bags of small, dark diamonds (mostly 1 or half a carat); 12,000 men had dug for a year and found only these, so he stopped the mining and sent them back to tillage.",
    "beats": [
+    9,
     91,
     92,
     93,
@@ -490,7 +492,6 @@
     0,
     4,
     5,
-    9,
     10,
     109,
     110,
@@ -603,8 +604,8 @@
  ],
  "beats": [
   {
-   "narration": "కొండ అంచున గండికోట. ఈ కోట గుడిలోని ఆరు రాగి విగ్రహాలు... నిప్పులో వేసినా కరగలేదట!",
-   "narration_roman": "Konda anchuna Gandikota. Ee kota gudiloni aaru raagi vigrahaalu... nippulo vesinaa karagaledhata!",
+   "narration": "ఆరు రాగి విగ్రహాలు... నిప్పులో ఎంత కాల్చినా కరగలేదట! ఇది మన గండికోటలో జరిగిన కథ.",
+   "narration_roman": "Aaru raagi vigrahaalu... nippulo entha kaalchinaa karagaledhata! Idhi mana Gandikotalo jarigina katha.",
    "chapter": 0,
    "search": "Gandikota fort",
    "visual_type": "ai_image",
@@ -722,8 +723,8 @@
    ]
   },
   {
-   "narration": "ఇంకా షాకింగ్ విషయం... ఎంత ఖర్చు పెట్టినా, ఆ ఆరు విగ్రహాలు కరగనే లేదట. ఎందుకు?",
-   "narration_roman": "Inkaa shocking vishayam... entha kharchu pettinaa, aa aaru vigrahaalu karagane ledhata. Endhuku?",
+   "narration": "ఇంకా షాకింగ్ విషయం... విగ్రహాలు కరగకపోతే, మీరే మంత్రం వేశారని పూజారులనే బెదిరించారట!",
+   "narration_roman": "Inkaa shocking vishayam... vigrahaalu karagakapothe, meere manthram vesaarani poojaarulane bedhirinchaarata!",
    "chapter": 0,
    "search": "Temple Gandikota 172133",
    "visual_type": "ai_image",
@@ -800,8 +801,8 @@
    ]
   },
   {
-   "narration": "కానీ ఆ పాత కోట అసలు కథ, మన రాయలసీమలో కూడా చాలామందికి తెలీదు.",
-   "narration_roman": "Kaani aa paatha kota asalu katha, mana Raayalaseemalo kuudaa chaalaamandhiki theliidhu.",
+   "narration": "ఇంత పెద్ద కోటలో తుపాకులు ఎన్నో తెలుసా? రెండే రెండు! ఆ వ్యాపారే రాసుకున్నాడు.",
+   "narration_roman": "Intha peddha kotalo thupaakulu enno thelusaa? Rende rendu! Aa vyaapaare raasukunnaadu.",
    "chapter": 0,
    "search": "Gandikota Fort Cuddapah PIC 0054",
    "visual_type": "ai_image",
@@ -897,8 +898,8 @@
    }
   },
   {
-   "narration": "విగ్రహాలు కరగకపోతే, మీరే మంత్రం వేశారని పూజారులనే బెదిరించారు. ఇదీ ఆ పుస్తకంలోనే ఉంది.",
-   "narration_roman": "Vigrahaalu karagakapothe, meere manthram vesaarani poojaarulane bedhirinchaaru. Idhee aa pusthakamlone undhi.",
+   "narration": "పన్నెండు వేల మంది, ఏడాదంతా వజ్రాల కోసం తవ్వారు. దొరికింది ఐదు చిన్న సంచులే! ఇదీ ఆ పుస్తకంలోనే ఉంది.",
+   "narration_roman": "Pannendu vela mandhi, edaadhanthaa vajraala kosam thavvaaru. Dhorikindhi aidhu chinna sanchule! Idhee aa pusthakamlone undhi.",
    "chapter": 0,
    "search": "Gandikota fort",
    "visual_type": "ai_image",

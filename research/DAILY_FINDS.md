@@ -4,6 +4,21 @@ Written by `ytauto/study.py` every day at 11:30 IST. Do not edit by hand.
 **Videos of other channels:** (length and subject checked against the real video) take the technique, never the words, the story or the pictures. Our own numbers (LESSONS.md) and CLAUDE.md win.
 **Projects:** suggestions only. Nothing here is installed, downloaded or run without the owner's yes.
 
+## 2026-12-29
+
+**Subjects taking off now** (full videos of similar channels, under 45 days old; a lead for a topic, never copy the title or the story):
+
+- 😱 మోపిదేవి ఆలయ రహస్యం ఏమిటి? నాగరూపంలో సుబ్రహ్మణ్య స్వామి తపస్సు చేసిన క్షేత్రం! 🐍 god devotional (ss vighnu, 846,815 views in 41 days, 937.8x its normal, youtu.be/3iaJ4CgsrDA)
+- సంగమేశ్వరాలయం యొక్క పూర్తి చరిత్ర సప్త నదీ సంగమం Sangameshwara Temple Mystery kurnool (Thej Darpan, 1,116,467 views in 22 days, 60.8x its normal, youtu.be/WsvX1AnHIeA)
+- భూమిలోకి వెళ్లే ముందు సీతాదేవి చెప్పిన రహస్యం విని రాముడు కూడా ఏడ్చాడు! 😢 రామాయణం (Telugu Lens, 198,736 views in 16 days, 40.9x its normal, youtu.be/jePHjPg2rEU)
+- తాటక ఎవరు? 16 ఏళ్ల రాముడు వెయ్య ఏనుగుల బలం ఉన్న రాక్షసిని ఎలా చంపాడు? 🏹 Tataka Vadh Mythology Telugu (GSK stories, 443,166 views in 37 days, 24.2x its normal, youtu.be/bkZzPdAG27k)
+- కర్ణుడికి అంత్యక్రియలు చేయడానికి ఎవరూ ముందుకు రాలేదా? 😢 కృష్ణుడే ఎందుకు ఏడ్చాడు? KarnaLastRites (Telugu Lens, 111,996 views in 20 days, 23.1x its normal, youtu.be/QlJiJVtNwbA)
+- భస్మాసురుడు 🔱శివుడినే ప్రాణభయంతో పరుగులు పెట్టించిన రాక్షసుడు Bhasmasura Mythology Telugu (GSK stories, 233,478 views in 35 days, 12.8x its normal, youtu.be/ukpXk-4AGrM)
+- ముస్లిం కోటలో త్రిశూల ఫిరంగి ఎందుకుంది? Medak Fort (History Facts Telugu, 108,274 views in 5 days, 12.7x its normal, youtu.be/MoqEMRaTOuU)
+- పాల పొడి నిజంగా పాలేనా లేక కెమికలా? అసలు నిజం! How Milk Powder Is Made (Think Deep, 1,103,561 views in 22 days, 9.8x its normal, youtu.be/At2zv6wZacM)
+
+- No new project worth a look.
+
 ## 2026-12-28
 
 **Subjects taking off now** (full videos of similar channels, under 45 days old; a lead for a topic, never copy the title or the story):
