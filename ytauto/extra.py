@@ -76,6 +76,7 @@ def cut(folder: str, number: str) -> int:
         got = shorts.ranges({**board, "shorts": [spec(item, board["beats"])] * shorts.WANT}, props)   # full list: no automatic ones added
         if not got:
             print(f"[extra] too short: {item['title']}")
+            made.append({"hook": hook(item["title"]), "wrong": [{"why": "shorter than 15 seconds"}]})      # said once, never cut again
             continue
         r = {**got[0], "n": k}
         f = shorts.cut(final, r, out / f"extra_{k}.mp4", work, props, None, str(board.get("title") or ""))
@@ -83,17 +84,21 @@ def cut(folder: str, number: str) -> int:
                      "title": shorts.upload_title(r, board), "description": shorts.description(r, board, f"https://youtu.be/{item['full']}"),
                      "tags": board.get("tags") or []})
         if not item.get("ok"):
-            made[-1]["wrong"] = _wrong(f, made[-1], str(board.get("topic") or ""), work)
+            s = spec(item, board["beats"])
+            said = " ".join(b.get("narration_roman") or b["narration"] for b in board["beats"][s["from"]:s["to"] + 1])
+            made[-1]["wrong"] = _wrong(f, made[-1], str(board.get("topic") or ""), said, work)
         print(made[-1]["file"], made[-1]["seconds"], made[-1]["title"])
     (out / "list.json").write_text(json.dumps(made, ensure_ascii=False, indent=1), encoding="utf-8")
     return 0 if made else 1
 
 
-def _wrong(f: Path, m: dict, topic: str, work: Path) -> list[dict]:
-    """The publisher's own look, a picture every 5 seconds. No answer = nothing found: every picture of the full video was checked before."""
+def _wrong(f: Path, m: dict, topic: str, said: str, work: Path) -> list[dict]:
+    """The publisher's own look, a picture every 5 seconds. No answer = nothing found: every picture of the full video was checked before.
+    It gets the spoken words (2026-12-29: with the title alone it refused the mangoes of "a season, like mangoes")."""
     from . import autopublish
     try:
-        return autopublish.look(f, [(s + 0.5, m["title"]) for s in range(0, int(m["seconds"]) - 1, 5)], topic, work) or []
+        return autopublish.look(f, [(s + 0.5, f"about {s} s into a {m['seconds']:.0f} s Short that says: \"{said[:900]}\"")
+                                       for s in range(0, int(m["seconds"]) - 1, 5)], topic, work) or []
     except Exception as exc:  # noqa: BLE001
         print(f"[extra] no look: {type(exc).__name__}")
         return []
