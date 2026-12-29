@@ -21,6 +21,25 @@ export const AnchorBadge: React.FC<{ text: string; duration: number }> = ({ text
   );
 };
 
+/** A quiet request to follow, top right, no sound: by the spoken one in the middle only 16-28 % still watch (2026-12-29). */
+export const FollowHint: React.FC<{ logo: string; duration: number }> = ({ logo, duration }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const inP = spring({ frame, fps, config: POP });
+  const out = interpolate(frame, [duration - 10, duration], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <div style={{ position: "absolute", top: 70, right: 70, display: "flex", alignItems: "center", gap: 20, padding: "12px 30px 12px 12px",
+      borderRadius: 999, background: "rgba(9,9,11,0.82)", boxShadow: "0 12px 28px rgba(0,0,0,0.45)",
+      opacity: Math.min(inP, 1 - out), transform: `translateX(${(1 - inP) * 60 + out * 40}px)` }}>
+      <Img src={staticFile(logo)} style={{ width: 84, height: 84, borderRadius: "50%", objectFit: "cover" }} />
+      <div style={{ color: "#fff", fontFamily: telugu, fontWeight: 700, fontSize: 34, lineHeight: 1.25 }}>
+        ఇలాంటి నిజమైన కథల కోసం
+        <div style={{ color: C.badge, fontFamily: oswald, fontSize: 40, letterSpacing: 2 }}>SUBSCRIBE</div>
+      </div>
+    </div>
+  );
+};
+
 /** Split screen: then vs now, divider wipes in, labels pop. */
 export const SplitCompare: React.FC<{ split: z.infer<typeof Split>; duration: number }> = ({ split, duration }) => {
   const frame = useCurrentFrame();

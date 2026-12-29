@@ -132,6 +132,8 @@ export const DocumentaryProps = z.object({
     bgm: z.string().optional(),                     // the channel's own montage + sting track (pipeline/intro_bgm.py)
     bgmSkip: z.number().int().nonnegative().optional(),   // no montage: start the track at its BRAAM
   }).optional(),
+  // a small silent "subscribe" pill in the corner, once, about 80 s in (build._follow_hint, 2026-12-29); frames of the main timeline
+  followHint: z.object({ from: z.number().int().nonnegative(), frames: z.number().int().positive(), logo: z.string() }).optional(),
   scenes: z.array(Scene),
   // ShortView only (ytauto/shorts.py): the part of the main timeline (no intro) drawn as a full-screen 9:16 Short
   short: z.object({ from: z.number().int().nonnegative(), len: z.number().int().positive() }).optional(),

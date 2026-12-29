@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-29 12:30 (one main kind of story; the owner's yes)
+- Found: 33 subscribers from about 25,000 views; topics jump between temples, space, war and the sea. On 80 Telugu channels real lives, animals, mystery and the body beat space and war (a hint).
+- Changed (CLAUDE.md FOCUS, QUEUE_WRITER.md, `supply.order`): the next 10 new scripts are true stories with a mystery; the queue may grow to 14 for them; a ready focus story is released before the others.
+- Will see: views at 48 h, watching at 0:30 and new subscribers per 1,000 views of the videos with `focus` in their board, against the older ones.
+- For the manager: the Telugu-link test goes on with Gandikota; a wish for a local story waits until the FOCUS list is written.
+
 ## 2026-12-29 11:45 (openings of Gandikota and the 1971 phone call; the owner asked for it)
 - Found: only 36-61 % still watch at 0:30 on the four full videos with data. Gandikota repeated its hook at 0:22 and had filler at 0:39; the call opened on a
   date and gave a job title and an address at 0:39. It also said Parliament took it up "the next day": the record says 26 May, two days later.

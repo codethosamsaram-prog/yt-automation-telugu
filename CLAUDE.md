@@ -222,17 +222,26 @@ themselves after the checks (AUTOMATIC PUBLISHING). A run started as "Improver m
 
 ## TOPIC MIX (owner 2026-12-01): not only temples
 
-**FOCUS for the next 30 videos (owner 2026-12-23, "more views and subscribers"):** about 8 of 10 new scripts from
-`mahabharata`, `temple` and `space` (ISRO first), alternating between them, so YouTube learns who the channel is for; the
-rest from the other categories. `museum` scripts wait at the end of the queue. New queue scripts in the three focus
-categories get a lower `queue_order` than the others.
+**FOCUS (owner 2026-12-29, "make real mysteries and true stories the main focus"; replaces the mahabharata/temple/space focus of 23 Dec):** the next 10 new
+scripts are TRUE stories with a mystery or a turn nobody expects, about one person, animal, place or object, mostly Indian. Goal: YouTube and viewers learn what this channel is for. In this order, by
+pool `id` (`data/picks/pool.json`; the text there is a lead, never proof):
+`palace-treasure-on-the-run` (his pick), `alive-on-earth-dead-on-paper`, `champawat-tigress`, `prince-from-pyre`, `monk-mummy-spiti`, `frozen-in-sleep`, `taj-mahal-vanished`, `birds-of-jatinga`,
+`gods-under-the-soil`, `raised-by-wolves`.
+- His picks still come first, then a `timely` story, then this list. It wins over LOCAL FIRST, the every-third-`whatif` rule and the topic lists in `research/QUEUE_WRITER.md` until all ten are written or skipped.
+- Each gets top-level `"focus": "<kind>"` (`person`, `animal`, `mystery`, `body`, `secret` ...), the category that fits (mostly `history`) and `queue_order` 2-7. `supply.order` then releases it before the
+  other scripts as soon as its clips are ready. "Never two in a row from one category" does not count between them: here never two of the same `focus` kind in a row.
+- **Room for them:** until the list is done the writer may go up to 14 queued scripts, instead of 8 or 11.
+- All proof rules stay. Say what is proved, what is only told and what nobody knows; a solved mystery gets its true answer. If strong sources can't carry a story, skip it, say why in the commit message and
+  take another true story of the same kind from the pool. Living people: public facts only, no AI likeness. No gore, no mocking of the ill or of a belief.
+- `temple` and `mahabharata` scripts already queued stay and fill the gaps. When the list is done: compare these videos with the older ones (views at 48 h, watching at 0:30, new subscribers per 1,000 views) before the next focus is chosen.
 
 **PROMOTION (owner 2026-12-23: "keep on promoting my channel 24/7", free, anonymous; tool `ytauto/promote.py`, daily in
 `analytics.yml`):**
 - Before choosing a NEW queue topic, read `search_ideas` in `data/promote.json` (updated every morning) = what people type
   into YouTube; prefer a topic found there when it fits the FOCUS, and use those words in the English half of the title.
-- **Never choose or write a script because a Short was liked** (owner 2026-12-23: "dont write scripts from the most liked
-  shorts"). `winners` in that file is only for the owner's weekly mail. Topics come from the FOCUS and TOPIC MIX.
+- **FOLLOW THE HITS (2026-12-29; the owner lifted his rule of 23 Dec "dont write scripts from the most liked shorts" for the goal of 2,000 subscribers in a month):** read "Hits to follow" in
+  `research/LESSONS.md`. About every 4th new script (never two in a row) is a NEW true story with the same PULL as the top hit there: the same feeling, question or kind of hero, another event, person and
+  place. Never the same story again, never a stretched-out Short. All proof rules stay. His picks and a `timely` story still come first; it may stand between two FOCUS stories and gets `"focus": "hit"`.
 - Every new board has `"title_b"`: a second true title from another angle with the searched words (e.g. "... | Barbarik
   Story in Telugu"). `analytics.py` tries it once when few people click and no thumbnail is left. The first `title` too
   must hold the main searched name in English.
@@ -258,7 +267,7 @@ categories get a lower `queue_order` than the others.
   descriptions, comments, logs or commit messages. Only the channel name and telugufiles07@gmail.com are public. The channel is called **TeluguDiscoverX** (@TeluguDiscoverX) since 2026-12-25; before: TeluguHiddenKnowledge.
 - Never: view bots, sub-for-sub, comments or links on other channels.
 
-**LOCAL FIRST (measured 2026-12-23, `research/growth_study.md`):** for Telugu channels under 5,000 subscribers, full
+**LOCAL FIRST (after the FOCUS list above; measured 2026-12-23, `research/growth_study.md`):** for Telugu channels under 5,000 subscribers, full
 videos on Andhra/Telangana temples and forts got about twice the views of far-away ones. So a new `temple` script (and
 a `history` one about a fort) takes the next open topic from "LOCAL TELUGU PLACES" in `research/TOPIC_IDEAS.md`. That
 list and the `mahabharata` row come BEFORE any topic list inside a routine's own prompt (that list still names a Nizam
@@ -267,7 +276,7 @@ up to 11 queued scripts instead of 8. A new local script gets the lowest free `q
 The searched place name stands in the title in Telugu AND English ("... | Gandikota Fort Mystery Telugu").
 
 The owner said: "why only temples?" Rotate through these categories (table below). **Never two scripts in a row from the same
-category** (check the last 2 boards in `boards/` and `boards/queue/`, field `"category"`). Every board JSON gets a
+category** (FOCUS stories: see there; check the last 2 boards in `boards/` and `boards/queue/`, field `"category"`). Every board JSON gets a
 top-level `"category"`: one of the ids below. Phase A's 5 topic ideas must span at least 4 categories.
 
 | id | Category | Examples | Rules |
@@ -565,7 +574,7 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   - 0:00-0:05 (beat 0): a visual pattern interrupt that shows the EXACT mystery on the thumbnail. Make it a hero clip
     (`"video": true` on its first shot). No greeting, no channel name, no logo in the beats themselves.
   - **The opening (owner 2026-12-23, "more views": the story starts at once):** no intro before beat 0. The first ~13 s
-    (beats 0-3) ARE the hook: open on the strangest moment, promise the answer, no greeting. Then the renderer plays a 2.5 s
+    (beats 0-3) ARE the hook: open on the strangest moment, promise the answer, no greeting. No logo break since 2026-12-29 (`config.json` intro.enabled false: Kailasa lost 83 -> 64 % around it); when it is on, the renderer plays a 2.5 s
     channel logo by itself (`build._hook_end`: the hard cut or chapter card nearest 13 s) and the story goes on. Nothing to
     write for it; `"intro": false` turns it off. The old 9 s topic montage is still there (config.json intro.montage
     "channel"). Every timestamp (chapters, Shorts, QA) follows it (`motion_engine._scene_starts`).

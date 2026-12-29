@@ -168,6 +168,22 @@ def rows(videos: list[dict]) -> list[dict]:
     return out
 
 
+def hits(done: list[dict]) -> list[dict]:
+    """Videos strangers clearly wanted: twice the usual views of their type, or 3+ new subscribers at 1.2 or more per 1,000 views.
+    The queue writer follows their PULL with another true story (CLAUDE.md FOLLOW THE HITS, 2026-12-29)."""
+    out = []
+    for short in (True, False):
+        part = [r for r in done if r["short"] == short and r["views"]]
+        if len(part) < 5:
+            continue
+        usual = stat.median(r["views"] for r in part)
+        for r in part:
+            per = 1000 * (r["subs"] or 0) / r["views"]
+            if r["views"] >= 2 * usual or ((r["subs"] or 0) >= 3 and per >= 1.2):
+                out.append(r | {"times": round(r["views"] / usual, 1), "per1000": round(per, 1)})
+    return sorted(out, key=lambda r: (-(r["subs"] or 0), -r["times"]))
+
+
 def digest() -> int:
     from . import promote, uploader
     videos = promote.channel(uploader.service())[1]
@@ -177,7 +193,7 @@ def digest() -> int:
     out = ["# Lessons from our own videos", "",
            f"Written by `ytauto/learn.py` every day at 11:30 IST; last {datetime.now(settings.TZ):%d %b %Y, %H:%M}. Do not edit by hand.",
            "**Sure** = enough videos on both sides: follow it. **Hint** = few videos: use it only to choose between two equal ideas.",
-           "About 1 video in 5 may try something new on purpose. Hard rules in CLAUDE.md always win; never pick a topic because a Short was liked.", ""]
+           "About 1 video in 5 may try something new on purpose. Hard rules in CLAUDE.md always win.", ""]
     for kind, short in (("Full videos", False), ("Shorts", True)):
         part = [r for r in done if r["short"] == short]
         judged = [r for r in part if r["views48"] is not None]
@@ -195,7 +211,10 @@ def digest() -> int:
             f = lambda x, u="": "-" if x is None else f"{x:.1f}{u}" if isinstance(x, float) else f"{x}{u}"  # noqa: E731
             out.append(f"| {r['title'].replace('|', ' ')} | {f(r['views48'])} | {r['views']} | {f(r['ctr'], '%')} | {f(r['home'], '%')} | {f(r['watched'], '%')} | {f(r['subs'])} |")
         out.append("")
-    out += ["## Thumbnail test: simple (one picture, name, one question) against full", "", *thumb_test(done), ""]
+    out += ["## Hits to follow (the same pull, another true story)", ""]
+    out += [f"- {r['title']} ({'Short' if r['short'] else 'full video'}): {r['views']} views, {r['times']}x the usual, {r['subs'] or 0} new subscribers "
+            f"({r['per1000']} per 1,000 views)" for r in hits(done)[:6]] or ["- None yet."]
+    out += ["", "## Thumbnail test: simple (one picture, name, one question) against full", "", *thumb_test(done), ""]
     if chan.get("gaps"):
         out += ["## Going wrong now (against EXPECTED_OUTPUT.md)", ""] + [f"- {g['gap']}. Fix: {g['next_step']}" for g in chan["gaps"][:8]] + [""]
     LESSONS.write_text("\n".join(out), encoding="utf-8", newline="\n")

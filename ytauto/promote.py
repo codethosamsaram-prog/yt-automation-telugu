@@ -3,7 +3,7 @@
 Runs all day in .github/workflows/promote.yml (and every morning in analytics.yml):
 * viewers' comments are answered by ytauto/replies.py (2026-12-25); what needs a person goes to the owner by mail.
 * `daily`: public full videos get "watch next" links to our closest other public videos; data/promote.json gets fresh search phrases for the script writers (CLAUDE.md, PROMOTION) and the most
-  watched Shorts, for the weekly mail only (owner 2026-12-23: no scripts from liked Shorts).
+  watched Shorts, for the weekly mail; what to follow stands in LESSONS.md (learn.hits).
 * `mail`: the weekly numbers, in plain words.
 main.py uses with_related() + scrub() before every upload. Search suggestions are for choosing topics and titles, never
 added as tags by code (2026-12-23 trial: "black pagoda lipstick plant" for Konark).

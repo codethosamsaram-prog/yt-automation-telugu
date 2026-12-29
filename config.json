@@ -1,9 +1,9 @@
 {
  "engine": "motion",
  "intro": {
-  "enabled": true,
+  "enabled": false,
   "logo": "brand/emblem.jpg",
-  "note": "owner 2026-12-23 (more views): the story starts at once; after the hook (~13 s, build._hook_end) a 2.5 s logo sting plays, then the story goes on. montage: \"none\" = this; \"channel\" = the old 9 s opening with the topic montage; \"video\" = a glimpse of its own clips",
+  "note": "OFF since 2026-12-29 (goal: subscribers): Kailasa lost 83 -> 64 % of its viewers in the 7 seconds around the logo, its biggest loss. true = the logo is back. Before: owner 2026-12-23 (more views): the story starts at once; after the hook (~13 s, build._hook_end) a 2.5 s logo sting plays, then the story goes on. montage: \"none\" = this; \"channel\" = the old 9 s opening with the topic montage; \"video\" = a glimpse of its own clips",
   "montage": "none", "sting_frames": 75
  },
  "channel_name": "Deep Telugu Explained",

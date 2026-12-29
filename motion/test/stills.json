@@ -123,5 +123,10 @@
     ]
    }
   }
- ]
+ ],
+ "followHint": {
+  "from": 236,
+  "frames": 120,
+  "logo": "brand/emblem.jpg"
+ }
 }
