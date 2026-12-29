@@ -45,9 +45,9 @@
   },
   "boards/queue/lost-chandrayaan-1.json": {
    "board_id": "lost-chandrayaan-1",
-   "done": 0,
+   "done": 4,
    "total": 8,
-   "pct": 0,
+   "pct": 50,
    "ready": false
   },
   "boards/queue/mangalyaan-sleeping-engine.json": {
@@ -115,9 +115,9 @@
   },
   "boards/2026-12-29.json": {
    "board_id": "vyommitra-first-gaganyaan",
-   "done": 6,
+   "done": 8,
    "total": 8,
-   "pct": 75,
+   "pct": 100,
    "ready": true
   }
  }
