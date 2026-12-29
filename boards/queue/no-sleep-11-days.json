@@ -209,7 +209,8 @@
   {
    "claim": "Three friends (Randy, Bruce McAllister, Joe Marciano); a coin toss chose Randy; the two others took turns monitoring him and his reaction times.",
    "beats": [
-    11, 16,
+    11,
+    16,
     17,
     18,
     19,
@@ -741,6 +742,12 @@
      "motion": "zoom_out",
      "label": "264 HOURS",
      "label_te": "నిద్ర లేని గంటలు"
+    },
+    {
+     "search": "File:Iris Macro, Eye close-up (11622304153).jpg",
+     "pick": 1,
+     "motion": "zoom_in",
+     "cue": "మేల్కొనే"
     }
    ]
   },
@@ -806,6 +813,12 @@
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Brickendon The Farmers Boy pub cup of coffee Hertfordshire England 01.jpg",
+     "pick": 1,
+     "motion": "zoom_in",
+     "cue": "మర్నాడు"
     }
    ]
   },
@@ -831,6 +844,12 @@
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
      "motion": "pan_right"
+    },
+    {
+     "search": "File:Brain-computer interface experiment.jpg",
+     "pick": 1,
+     "motion": "pan_right",
+     "cue": "ఒంటికి"
     }
    ]
   },
@@ -873,6 +892,12 @@
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
      "motion": "pan_left"
+    },
+    {
+     "search": "File:Closeup of old books in the library.jpg",
+     "pick": 1,
+     "motion": "pan_left",
+     "cue": "పేపర్లు"
     }
    ]
   },
@@ -898,6 +923,12 @@
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
      "motion": "zoom_in"
+    },
+    {
+     "search": "File:Banská Bystrica - FNsP FDR - interiér -005.jpg",
+     "pick": 1,
+     "motion": "zoom_in",
+     "cue": "ప్రాణానికే"
     }
    ]
   },
@@ -1256,6 +1287,12 @@
       "details": "a 1960s stopwatch, pencil marks on a sheet",
       "avoid": "the face of a real person, a recognisable face, smartphones, modern cars, LED screens, text, logos, watermark, cartoon look, gore, blood, pills, syringes, horror monster"
      },
+     "motion": "zoom_in",
+     "cue": "రియాక్షన్"
+    },
+    {
+     "search": "File:Analog stopwatch.jpg",
+     "pick": 1,
      "motion": "zoom_in",
      "cue": "రియాక్షన్"
     }

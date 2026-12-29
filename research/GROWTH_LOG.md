@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-29 11:55 (the no-sleep video changed pictures too slowly in its first minute)
+- Found: full videos lose viewers early (still watching at 0:30: 36-61%, target 65%). The no-sleep video, second in the queue, held one picture for a whole line in most of its first ten lines; only 23 of 117 pictures were real photos (rule: about 40%).
+- Changed (boards/queue/no-sleep-11-days.json): a second, real photo on beats 1, 4, 5, 7, 8 and 21 (eye, coffee, brain-wave test, old books, hospital bed, stopwatch), each looked at and fetched with the renderer's own code. Words, clips and prompts unchanged.
+- Will see: share still watching at 0:30 and 1:00 on this video. Many things differ between videos, so only a hint.
+- Rejected: new search words or titles (checked the coming videos, the names people type are there); AI-picture complaints from the video reviews (modern pencil, hairstyle: changing the prompt builder could throw away made clips). Still thin on real photos: 29 of 123 here; Wikimedia refused more searches.
+
 ## 2026-12-29 09:18 (old gold coins were asking for clips of a modern market)
 - Found: the last Sangameswaram render had 5 real video clips (target 10+). The top-up asked for "india market" for lines about old gold coins (31 of 32 such matches in coming scripts came from "gold", "money" or "trade", not a market), and "River Krishna" was shortened to "Krishna", which brought butterflies. The check dropped them all, so the places stayed still photos.
 - Changed (ytauto/footage.py): only "market" or "bazaar" now asks for a market clip, and a river's name is no longer searched alone. Limits and the clip check unchanged.
