@@ -1,0 +1,4135 @@
+{
+ "topic": "Vyommitra: why ISRO sends a robot before the first Gaganyaan astronauts (G1, crew escape)",
+ "category": "space",
+ "focus": "hit",
+ "angle": "A legless half-humanoid robot goes to space before any Indian astronaut: what must not go wrong (1983 and 2018 Soyuz aborts), how ISRO tested the escape (TV-D1, its five-second hold, ten parachutes, the Chinook drop), who waits, and what the robot reports on G1",
+ "title": "మనిషి కంటే ముందు రోబో ఎందుకు?! | Vyommitra Gaganyaan Robot Telugu",
+ "title_b": "కాళ్ళు లేని ఈ రోబోనే ముందు అంతరిక్షంలోకి! | Gaganyaan G1 Vyommitra Story in Telugu",
+ "search_te": "వ్యోమమిత్ర రోబో, గగన్‌యాన్ జీ వన్ తెలుగు",
+ "thumbnail_text": "మనిషి కంటే|ముందు రోబో?!",
+ "thumbnail_visual": "a calm half-humanoid robot with no legs strapped into a padded seat inside a small Indian space capsule, the blue Earth in a round window behind it; one clear detail: the empty space where its legs should be",
+ "thumbnail_badge": "నిజమైన కథ",
+ "thumbnail_variants": [
+  {
+   "text": "ఐదు సెకన్లు|మిగిలుండగా ఆగింది!",
+   "visual": "a slim white test rocket standing silent on a coastal launch pad, no smoke"
+  },
+  {
+   "text": "పది పారాచూట్లు|ఎందుకు?",
+   "visual": "a white capsule under three big parachutes over the sea"
+  }
+ ],
+ "thumbnail_design": {
+  "subject": "close-up photograph of a half-humanoid space robot: a smooth pale grey face panel with calm simple features, short dark synthetic hair, a plain light-blue uniform top, the body ending at the waist on a flat metal base, no legs, facing the camera, head and chest whole inside the frame with space above, ordinary soft white light from one side, plain dark background",
+  "subject_style": "photo",
+  "scene": "real photograph of a white rocket on a coastal launch pad at Sriharikota in daylight: tall steel umbilical tower, flat sandy scrub and casuarina trees, wide angle, a calm open sky on the right",
+  "big": [
+   [
+    "VYOM",
+    "white"
+   ],
+   [
+    "MITRA",
+    "yellow"
+   ]
+  ],
+  "label": "మనిషి కంటే ముందు ROBOT?",
+  "tag": "ISRO  |  GAGANYAAN G1",
+  "chips": [
+   [
+    "10",
+    "PARACHUTES"
+   ],
+   [
+    "400 KM",
+    "ORBIT"
+   ]
+  ],
+  "photos": [
+   {
+    "search": "File:TV-D1 mission stacking operations 01.jpg",
+    "title_has": "TV-D1 mission stacking operations 01",
+    "caption": "REAL: TV-D1 CREW MODULE"
+   },
+   {
+    "search": "File:Gaganyaan TV-D1 successfully secured on deck 01.jpg",
+    "title_has": "Gaganyaan TV-D1 successfully secured on deck 01",
+    "caption": "REAL: 2023 RECOVERY"
+   }
+  ]
+ },
+ "description": [
+  "మన గగన్‌యాన్‌లో మొదట అంతరిక్షంలోకి వెళ్ళేది మనిషి కాదు, కాళ్ళు లేని ఒక హాఫ్ హ్యూమనాయిడ్ రోబో... వ్యోమమిత్ర. ఇస్రో ఎందుకు రోబోని ముందు పంపుతోంది, నైంటీన్ ఎయిటీ త్రీ, ట్వంటీ ఎయిటీన్ సోయుజ్ ఎమర్జెన్సీల్లో ఆస్ట్రోనాట్స్ ఎలా బతికారు, మన క్రూ ఎస్కేప్ సిస్టమ్ ఎలా పని చేస్తుందో ఈ వీడియోలో చూడండి.",
+  "శ్రీహరికోటలో టీవీ డీ వన్ టెస్ట్, ఐదు సెకన్ల ముందు ఆగిన కౌంట్‌డౌన్, పది పారాచూట్లు, చినూక్ హెలికాప్టర్ డ్రాప్ టెస్ట్, ఎదురుచూస్తున్న నలుగురు పైలట్లు, జీ వన్ ఫ్లైట్‌లో రోబో ఏం చెప్తుంది: అన్నీ ఇస్రో, పీఐబీ ఆధారాలతో.",
+  "Why ISRO sends the half-humanoid robot Vyommitra before any Indian astronaut, told in Telugu: the robot without legs shown in 2020, why India flies robots instead of animals, the 1983 and 2018 Soyuz aborts, Gaganyaan's Crew Escape System, the TV-D1 test from Sriharikota on 21 October 2023 with its five-second hold and ten parachutes, the 2025 Chinook air-drop test, the four astronaut-designates and the G1 mission (targeted for Q1 2027 as of 23 December 2026). Main sources: ISRO (Gaganyaan, TV-D1, IADT-01 pages), PIB (July and August 2026 parliament replies), NASA, National Geographic, The Hindu."
+ ],
+ "tags": [
+  "Vyommitra",
+  "Vyommitra Telugu",
+  "Gaganyaan",
+  "Gaganyaan Telugu",
+  "Gaganyaan G1",
+  "ISRO robot",
+  "ISRO Telugu",
+  "half humanoid robot",
+  "Crew Escape System",
+  "TV-D1 test",
+  "Sriharikota",
+  "Indian astronauts",
+  "Space Telugu",
+  "Telugu documentary",
+  "Telugu facts"
+ ],
+ "chapters": [
+  "కాళ్ళు లేని ఆస్ట్రోనాట్",
+  "హాల్‌లో మాట్లాడిన రోబో",
+  "ముందు జంతువులా?",
+  "ఏది తప్పు జరగకూడదు?",
+  "ఐదు సెకన్లు",
+  "నలుగురు పైలట్లు",
+  "జీ వన్: రోబో వంతు"
+ ],
+ "sources": [
+  {
+   "title": "Gaganyaan - ISRO",
+   "url": "https://www.isro.gov.in/Gaganyaan.html"
+  },
+  {
+   "title": "Gaganyaan TV-D1 Mission - ISRO",
+   "url": "https://www.isro.gov.in/Gaganyaan_TV-D1_Mission.html"
+  },
+  {
+   "title": "First Integrated Air Drop Test - ISRO",
+   "url": "https://www.isro.gov.in/Integrated_Air_Drop_Test_for_Gaganyaan_Missions.html"
+  },
+  {
+   "title": "Gaganyaan milestones, Rajya Sabha (6 Aug 2026) - PIB",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1"
+  },
+  {
+   "title": "Development activities for Gaganyaan (29 Jul 2026) - PIB",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2291083"
+  },
+  {
+   "title": "Meet Vyommitra (22 Jan 2020) - The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/science/isro-to-send-lady-robot-vyomamitra-in-unmanned-gaganyaan-spacecraft-ahead-of-human-spaceflight/article30625261.ece"
+  },
+  {
+   "title": "Statement on Soyuz MS-10 launch abort - NASA",
+   "url": "https://www.nasa.gov/blogs/spacestation/2018/10/11/statement-on-soyuz-ms-10-launch-abort/"
+  },
+  {
+   "title": "Soyuz rocket accidents - National Geographic",
+   "url": "https://www.nationalgeographic.com/science/article/news-soyuz-rockets-accidents-iss-roscosmos-nasa-space"
+  },
+  {
+   "title": "PM visits VSSC, astronaut-designates (27 Feb 2024) - ISRO",
+   "url": "https://www.isro.gov.in/PM_Visited_VSSC_2024.html"
+  },
+  {
+   "title": "Axiom-4 mission concluded - ISRO",
+   "url": "https://www.isro.gov.in/Axiom04_mission_successfully_concluded_return_ISRO_Gaganyatri_ShubhanshuShukla.html"
+  },
+  {
+   "title": "Gaganyaan targets, Lok Sabha reply (23 Dec 2026) - Deccan Herald",
+   "url": "https://www.deccanherald.com/india/lsq-gaganyaan-4265235"
+  }
+ ],
+ "comment": "మన మొదటి ఆస్ట్రోనాట్ పక్కన కూర్చునే అవకాశం వస్తే, మీరు వెళ్తారా? కామెంట్‌లో చెప్పండి.",
+ "queue_order": 1,
+ "claims": [
+  {
+   "claim": "ISRO plans the Bharatiya Antariksh Station by 2035, ",
+   "beats": [
+    124
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1",
+    "https://spacepolicyonline.com/?p=65810"
+   ],
+   "quote": "Bharatiya Antariksh Station (BAS) is planned to be operationalised by 2035"
+  },
+  {
+   "claim": "A Gaganyaan Control Centre has been set up.",
+   "beats": [
+    115
+   ],
+   "status": "fact",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2291083",
+    "https://www.tribuneindia.com/news/india/isro-to-launch-gaganyaans-first-uncrewed-mission-g1-with-robot-vyommitra-in-december/",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1"
+   ],
+   "quote": "Gaganyaan Control Centre"
+  },
+  {
+   "claim": "The IADT main parachutes are 25 m across (three of them).",
+   "beats": [
+    83
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Integrated_Air_Drop_Test_for_Gaganyaan_Missions.html",
+    "https://www.space.com/space-exploration/human-spaceflight/india-tests-parachutes-for-1st-ever-human-spaceflight-mission-in-2027-photos"
+   ],
+   "quote": "Main parachutes (Ø 25 m - 3nos.)"
+  },
+  {
+   "claim": "TV-D1 weighed 44 t at liftoff; its crew module 4,520 kg, with flotation blocks, sea markers and a location transmitter; the launch had been set for 08:00.",
+   "beats": [
+    57,
+    58,
+    73,
+    60
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Gaganyaan_TV-D1_Mission.html",
+    "https://spacepolicyonline.com/?p=65810"
+   ],
+   "quote": "Liftoff mass: 44 T"
+  },
+  {
+   "claim": "On 22 January 2020 Vyommitra introduced herself to ISRO's chairman at the symposium.",
+   "beats": [
+    10
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.thehindu.com/sci-tech/science/isro-to-send-lady-robot-vyomamitra-in-unmanned-gaganyaan-spacecraft-ahead-of-human-spaceflight/article30625261.ece",
+    "https://www.indiatoday.in/science/story/gaganyaan-vyommitra-talking-humanoid-isro-space-1639077-2020-01-22",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1"
+   ],
+   "quote": "Vyommitra created a sensation as she introduced herself to ISRO Chairman K. Sivan"
+  },
+  {
+   "claim": "Vyommitra is ISRO's half-humanoid robot: its body stops at the torso and it has no legs; it was shown in Bengaluru in January 2020 and said 'I am Vyommitra'.",
+   "beats": [
+    0,
+    1,
+    2,
+    3,
+    13,
+    14,
+    15
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1",
+    "https://www.thehindu.com/sci-tech/science/isro-to-send-lady-robot-vyomamitra-in-unmanned-gaganyaan-spacecraft-ahead-of-human-spaceflight/article30625261.ece",
+    "https://www.indiatoday.in/science/story/gaganyaan-vyommitra-talking-humanoid-isro-space-1639077-2020-01-22"
+   ],
+   "quote": "“I am Vyommitra,” the half-humanoid tells her visitors."
+  },
+  {
+   "claim": "An ISRO scientist said it is called a half humanoid because it has no legs and can only bend sideways and forward.",
+   "beats": [
+    14,
+    15
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.indiatoday.in/science/story/gaganyaan-vyommitra-talking-humanoid-isro-space-1639077-2020-01-22",
+    "https://www.thehindu.com/sci-tech/science/isro-to-send-lady-robot-vyomamitra-in-unmanned-gaganyaan-spacecraft-ahead-of-human-spaceflight/article30625261.ece",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1"
+   ],
+   "quote": "It's called a half humanoid because it doesn't have legs."
+  },
+  {
+   "claim": "At the 2020 symposium Vyommitra sat at a desk in a uniform with an ISRO identity badge and said it can do switch panel operations and ECLSS functions, converse with astronauts, recognise them and respond to their queries.",
+   "beats": [
+    8,
+    9,
+    11,
+    12,
+    22
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.thehindu.com/sci-tech/science/isro-to-send-lady-robot-vyomamitra-in-unmanned-gaganyaan-spacecraft-ahead-of-human-spaceflight/article30625261.ece",
+    "https://www.indiatoday.in/science/story/gaganyaan-vyommitra-talking-humanoid-isro-space-1639077-2020-01-22",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1"
+   ],
+   "quote": "I can do switch panel operations, ECLSS [environment control and life support systems] functions"
+  },
+  {
+   "claim": "It can warn when the cabin environment gets uncomfortable and change the air condition; it was built in about a year by the ISRO Inertial Systems Unit, Thiruvananthapuram.",
+   "beats": [
+    16,
+    17
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.thehindu.com/sci-tech/science/isro-to-send-lady-robot-vyomamitra-in-unmanned-gaganyaan-spacecraft-ahead-of-human-spaceflight/article30625261.ece",
+    "https://indianexpress.com/article/cities/bangalore/isro-design-skull-humanoid-gaganyaan-mission-9534361/lite/",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1"
+   ],
+   "quote": "She can detect and give out warnings if environmental changes within the cabin get uncomfortable to astronauts and change the air condition"
+  },
+  {
+   "claim": "In January 2020 the first uncrewed flight with the humanoid was planned for around December 2020; it had not flown by the end of 2026.",
+   "beats": [
+    18,
+    19,
+    20,
+    21
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.thehindu.com/sci-tech/science/isro-to-send-lady-robot-vyomamitra-in-unmanned-gaganyaan-spacecraft-ahead-of-human-spaceflight/article30625261.ece",
+    "https://www.indiatoday.in/science/story/gaganyaan-vyommitra-talking-humanoid-isro-space-1639077-2020-01-22",
+    "https://www.deccanherald.com/india/lsq-gaganyaan-4265235",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1"
+   ],
+   "quote": "Two trial flights without crew will take place with a humanoid — the first around December 2020 and the second around July 2021."
+  },
+  {
+   "claim": "The first uncrewed Gaganyaan mission carries the Vyommitra half-humanoid to validate technologies developed for the first time under the programme.",
+   "beats": [
+    3,
+    4,
+    103,
+    102
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1",
+    "https://ddnews.gov.in/en/india-targets-first-uncrewed-gaganyaan-mission-with-vyommitra-in-late-2026-human-spaceflight-programme-achieves-major-milestones/",
+    "https://www.indiatoday.in/science/story/gaganyaan-isro-integrating-vyommitra-in-crew-module-key-safety-tests-underway-2902675-2026-04-28"
+   ],
+   "quote": "the first uncrewed experimental Gaganyaan mission carrying the Vyommitra half-humanoid is targeted during the fourth quarter of 2026"
+  },
+  {
+   "claim": "ECLSS keeps temperature, humidity, pressure and carbon dioxide levels in the crew module; a reduced version is to be flight-demonstrated on uncrewed missions.",
+   "beats": [
+    23,
+    24
+   ],
+   "status": "fact",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2291083",
+    "https://www.isro.gov.in/Gaganyaan.html",
+    "https://www.indiatoday.in/science/story/gaganyaan-isro-integrating-vyommitra-in-crew-module-key-safety-tests-underway-2902675-2026-04-28"
+   ],
+   "quote": "Flight demonstration of reduced version of ECLSS is planned in uncrewed Gaganyaan missions."
+  },
+  {
+   "claim": "Animals were the first living creatures sent into space; on 31 January 1961 the US flew a three-year-old chimpanzee, Ham, on Mercury-Redstone 2, before the first American astronaut.",
+   "beats": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.nasa.gov/image-article/chimpanzee-ham-with-trainers/",
+    "https://www.space.com/16065-space-chimp-ham.html",
+    "https://www.bbc.com/news/world-asia-india-48918280"
+   ],
+   "quote": "A three-year-old chimpanzee, named Ham, in the biopack couch for the MR-2 suborbital test flight."
+  },
+  {
+   "claim": "India will not fly animals; it flies humanoid robots to understand what weightlessness and radiation do to the human body.",
+   "beats": [
+    31,
+    32,
+    33,
+    34
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.bbc.com/news/world-asia-india-48918280",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1",
+    "https://indianexpress.com/article/cities/bangalore/isro-design-skull-humanoid-gaganyaan-mission-9534361/lite/"
+   ],
+   "quote": "India will not fly animals into space. Instead, it will fly humanoid robots for a better understanding of what weightlessness and radiation do to the human body"
+  },
+  {
+   "claim": "In 1983 a Soyuz rocket caught fire just before launch; the tower escape system pulled the capsule away and the cosmonauts were unharmed.",
+   "beats": [
+    36,
+    37,
+    38,
+    39
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.nationalgeographic.com/science/article/news-soyuz-rockets-accidents-iss-roscosmos-nasa-space",
+    "https://www.planetary.org/articles/soyuz-crew-abort"
+   ],
+   "quote": "it hasn't seen a crewed launch failure since 1983, when a Soyuz rocket caught fire just before launch. Those cosmonauts safely aborted and were unharmed"
+  },
+  {
+   "claim": "On 11 October 2018 (Soyuz MS-10), almost two minutes after liftoff the crew felt weightless as the rocket began to fall; the abort system jettisoned the capsule and the crew endured nearly seven times the force of gravity.",
+   "beats": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.nationalgeographic.com/science/article/news-soyuz-rockets-accidents-iss-roscosmos-nasa-space",
+    "https://www.nasa.gov/blogs/spacestation/2018/10/11/statement-on-soyuz-ms-10-launch-abort/",
+    "https://www.planetary.org/articles/soyuz-crew-abort"
+   ],
+   "quote": "almost two minutes after liftoff, Hague and Ovchinin reported feeling weightless"
+  },
+  {
+   "claim": "NASA said Nick Hague and Alexey Ovchinin were in good condition after the aborted launch.",
+   "beats": [
+    46
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.nasa.gov/blogs/spacestation/2018/10/11/statement-on-soyuz-ms-10-launch-abort/",
+    "https://www.nationalgeographic.com/science/article/news-soyuz-rockets-accidents-iss-roscosmos-nasa-space",
+    "https://www.planetary.org/articles/soyuz-crew-abort"
+   ],
+   "quote": "NASA astronaut Nick Hague and Russian cosmonaut Alexey Ovchinin are in good condition following today’s aborted launch."
+  },
+  {
+   "claim": "Gaganyaan's rocket has a Crew Escape System powered by quick-acting, high-burn-rate solid motors that take the crew module to a safe distance on the pad or during ascent.",
+   "beats": [
+    47,
+    48,
+    49,
+    50
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Gaganyaan.html",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2291083",
+    "https://scroll.in/latest/1057911/scroll_in"
+   ],
+   "quote": "Crew Escape System (CES) powered by a set of quick acting, high burn rate solid motors"
+  },
+  {
+   "claim": "Sriharikota (SDSC SHAR) in Andhra Pradesh is India's spaceport; Gaganyaan missions launch from its Second Launch Pad.",
+   "beats": [
+    52,
+    53
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/SDSC.html",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2291083",
+    "https://scroll.in/latest/1057911/scroll_in"
+   ],
+   "quote": "Satish Dhawan Space Centre (SDSC) SHAR, Sriharikota, the Spaceport of India"
+  },
+  {
+   "claim": "TV-D1 flew on 21 October 2023 from Sriharikota: a single-stage test vehicle (about 35 m long) with the crew module and escape system on top.",
+   "beats": [
+    54,
+    55,
+    56
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Gaganyaan_TV-D1_Mission.html",
+    "https://scroll.in/latest/1057911/scroll_in",
+    "https://spacepolicyonline.com/?p=65810"
+   ],
+   "quote": "Length: 34.954 m"
+  },
+  {
+   "claim": "The launch was delayed by weather; the countdown stopped automatically at 5 seconds; ISRO's chairman called it a monitoring anomaly; it lifted off at 10:00.",
+   "beats": [
+    59,
+    61,
+    62,
+    63,
+    64,
+    65
+   ],
+   "status": "fact",
+   "sources": [
+    "https://spacepolicyonline.com/?p=65810",
+    "https://scroll.in/latest/1057911/scroll_in",
+    "https://www.isro.gov.in/Gaganyaan_TV-D1_Mission.html"
+   ],
+   "quote": "The countdown resumed and got as far as 5 seconds before liftoff when the automated launch sequence stopped the launch."
+  },
+  {
+   "claim": "The abort was made at Mach 1.2 at 11.7 km; the crew module separated from the escape system at about 17 km and used 10 parachutes; touchdown speed 8.5 m/s.",
+   "beats": [
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Gaganyaan_TV-D1_Mission.html",
+    "https://spacepolicyonline.com/?p=65810",
+    "https://scroll.in/latest/1057911/scroll_in"
+   ],
+   "quote": "Total of 10 parachutes with pyro systems"
+  },
+  {
+   "claim": "The crew module splashed into the Bay of Bengal and was recovered by the Indian Navy; ISRO wrote that the Crew Escape System performed as intended.",
+   "beats": [
+    74,
+    75,
+    76
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Gaganyaan_TV-D1_Mission.html",
+    "https://www.tribuneindia.com/news/india/test-vehicle-launch-crew-module-successfully-recovered-says-isro-chief-555382",
+    "https://spacepolicyonline.com/?p=65810"
+   ],
+   "quote": "TV D1 Test Flight is accomplished. Crew Escape System performed as intended."
+  },
+  {
+   "claim": "On 24 August 2025 (IADT-01) an IAF Chinook released a ~4.8 t simulated crew module from about 3 km; its parachutes worked and it was taken to Chennai port on INS Anvesha.",
+   "beats": [
+    80,
+    81,
+    82,
+    84,
+    85
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Integrated_Air_Drop_Test_for_Gaganyaan_Missions.html",
+    "https://www.space.com/space-exploration/human-spaceflight/india-tests-parachutes-for-1st-ever-human-spaceflight-mission-in-2027-photos",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2291083"
+   ],
+   "quote": "the simulated Crew module (~4.8 t) with Parachute system was released from an altitude of about 3 km using Indian Air Force's Chinook Heavy lift helicopter"
+  },
+  {
+   "claim": "Two integrated air drop tests (IADT-01 and IADT-02) have been completed.",
+   "beats": [
+    86
+   ],
+   "status": "fact",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2291083",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1",
+    "https://www.deccanherald.com/india/lsq-gaganyaan-4265235"
+   ],
+   "quote": "have been completed successfully"
+  },
+  {
+   "claim": "On 27 February 2024 at VSSC, Thiruvananthapuram, the four astronaut-designates were named and the Prime Minister gave them astronaut wings: Prasanth Balakrishnan Nair, Ajit Krishnan, Angad Prathap and Shubhanshu Shukla.",
+   "beats": [
+    87,
+    88,
+    89,
+    90
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/PM_Visited_VSSC_2024.html",
+    "https://www.pmindia.gov.in/en/news_updates/pm-visits-vikram-sarabhai-space-center-vssc-in-thiruvananthapuram-kerala/",
+    "https://www.tribuneindia.com/news/india/pm-reveals-names-of-gaganyaan-astronauts-595172"
+   ],
+   "quote": "Group Captains from Airforce Prasanth Balakrishnan Nair, Ajith Krishnan, Angad Prathap, and Wing commander Shubhanshu Shukla received the patches."
+  },
+  {
+   "claim": "The Astronaut Training Facility in Bengaluru includes yoga in its training; the Gaganyatris completed generic training at Glavkosmos, Russia.",
+   "beats": [
+    91,
+    92
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Gaganyaan.html",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2291083",
+    "https://www.deccanherald.com/india/lsq-gaganyaan-4265235"
+   ],
+   "quote": "Aero medical training, Periodical flying practice and Yoga are also included as part of the training."
+  },
+  {
+   "claim": "Shubhanshu Shukla flew to the ISS on Axiom-4 (launched 25 June 2025 on SpaceX Dragon), stayed 18 days and did seven Indian experiments.",
+   "beats": [
+    93,
+    94,
+    95,
+    96
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Axiom04_mission_successfully_concluded_return_ISRO_Gaganyatri_ShubhanshuShukla.html",
+    "https://www.downtoearth.org.in/science-technology/shubhanshu-shukla-all-set-to-make-history-as-part-of-axiom-mission-4-ax-4"
+   ],
+   "quote": "he returned after a historic 18-day scientific mission aboard the International Space Station (ISS)"
+  },
+  {
+   "claim": "Gaganyaan plans a crew of 3 to a 400 km orbit for 3 days, landing in Indian sea waters.",
+   "beats": [
+    97,
+    98,
+    99
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Gaganyaan.html",
+    "https://scroll.in/latest/1057911/scroll_in",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1"
+   ],
+   "quote": "launching crew of 3 members to an orbit of 400 km for a 3 days mission"
+  },
+  {
+   "claim": "In September 2024 the Union Cabinet approved ₹20,193 crore for eight missions of the Human Spaceflight Programme.",
+   "beats": [
+    100,
+    101
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1",
+    "https://www.deccanherald.com/india/lsq-gaganyaan-4265235"
+   ],
+   "quote": "the Union Cabinet approved a budgetary allocation of ₹20,193 crore in September 2024 for the execution of eight missions"
+  },
+  {
+   "claim": "LVM3 was reconfigured for human rating (HLVM3); all its stages and the Crew Escape System motors are ready for G1.",
+   "beats": [
+    104,
+    105
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Gaganyaan.html",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2291083",
+    "https://www.thehansindia.com/business/indias-1st-human-space-mission-gaganyaan-scheduled-for-2028-dr-jitendra-singh-1154891"
+   ],
+   "quote": "All stages of HLVM3 viz. HS200, L110 and C32 and CES motors ready."
+  },
+  {
+   "claim": "On 23 December 2026 the minister's written Lok Sabha reply targeted G1 in Q1 2027, then two uncrewed missions G2 and G3, and the first crewed mission H1 by 2028; in August 2026 the target had been Q4 2026.",
+   "beats": [
+    106,
+    107,
+    108,
+    109
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.deccanherald.com/india/lsq-gaganyaan-4265235",
+    "https://ddindia.co.in/2026/12/indias-first-human-space-mission-gaganyaan-scheduled-for-2028-jitendra-singh/",
+    "https://www.thehansindia.com/business/indias-1st-human-space-mission-gaganyaan-scheduled-for-2028-dr-jitendra-singh-1154891",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1"
+   ],
+   "quote": "with the first uncrewed experimental mission targeted for the first quarter of 2027"
+  },
+  {
+   "claim": "Vyommitra simulates astronaut functions and monitors the environment, staying in touch with the ISRO command centre.",
+   "beats": [
+    113,
+    114,
+    112
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.indiatoday.in/science/story/gaganyaan-isro-integrating-vyommitra-in-crew-module-key-safety-tests-underway-2902675-2026-04-28",
+    "https://www.indiatoday.in/science/story/gaganyaan-vyommitra-talking-humanoid-isro-space-1639077-2020-01-22",
+    "https://www.thehindu.com/sci-tech/science/isro-to-send-lady-robot-vyomamitra-in-unmanned-gaganyaan-spacecraft-ahead-of-human-spaceflight/article30625261.ece",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1"
+   ],
+   "quote": "It will carry out certain experiments and will always remain in touch with the Isro command centre"
+  },
+  {
+   "claim": "The crew module is double-walled with a thermal protection system and is designed for re-entry.",
+   "beats": [
+    119,
+    120
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.isro.gov.in/Gaganyaan.html",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2291083",
+    "https://scroll.in/latest/1057911/scroll_in"
+   ],
+   "quote": "It is of double walled construction consisting of pressurized metallic Inner Structure and unpressurised External Structure with Thermal Protection System"
+  }
+ ],
+ "shorts": [
+  {
+   "from": 61,
+   "to": 70,
+   "title": "ఐదు సెకన్ల ముందు ఆగిన రాకెట్! | Gaganyaan TV-D1 Telugu",
+   "comment": "ఆ ఐదు సెకన్లలో మీరు అక్కడ ఉంటే ఏం అనిపించేది?"
+  },
+  {
+   "from": 41,
+   "to": 46,
+   "title": "రాకెట్ పడిపోతుంటే ఆస్ట్రోనాట్స్ ఎలా బతికారు? | Soyuz Abort Telugu",
+   "comment": "ఏడు రెట్ల బరువు... మీరు తట్టుకోగలరా?"
+  },
+  {
+   "from": 13,
+   "to": 19,
+   "title": "కాళ్ళు లేని ఆస్ట్రోనాట్! | Vyommitra ISRO Robot Telugu",
+   "comment": "రోబోకి కాళ్ళు ఎందుకు అవసరం లేదనుకుంటున్నారు?"
+  },
+  {
+   "from": 80,
+   "to": 86,
+   "title": "హెలికాప్టర్ నుంచి క్యాప్సూల్‌ని వదిలేశారు! | Gaganyaan Air Drop Test Telugu",
+   "comment": "పది పారాచూట్లలో ఒకటి తెరుచుకోకపోతే ఏం జరుగుతుంది?"
+  }
+ ],
+ "clip_board": "vyommitra-first-gaganyaan",
+ "beats": [
+  {
+   "narration": "ఒక స్పేస్ క్యాప్సూల్‌లో, మనిషి కూర్చోవాల్సిన సీట్‌లో... ఒక రోబో కూర్చుని ఉంది.",
+   "narration_roman": "Oka space capsule lo, manishi koorchovaalsina seat lo... oka robot koorchuni undhi.",
+   "chapter": 0,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, ",
+   "shots": [
+    {
+     "still": {
+      "subject": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, light-blue uniform top, sitting still in a padded capsule seat, seen from the side in soft shadow",
+      "moment": "the robot waits alone where an astronaut should sit",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "medium shot from the side, 35 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "seat straps across its chest, small panel lamps glowing",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right",
+     "label": "NOT A HUMAN",
+     "label_te": "మనిషి కాదు",
+     "clip": {
+      "t0": "the robot sits still in the capsule seat, panel lamps glowing softly.",
+      "t1": "one small amber lamp on the panel blinks slowly twice.",
+      "t2": "the camera moves a little closer to the seat, the light stays steady to the end.",
+      "camera": "very slow push in",
+      "physics": "no movement of the robot, only the lamp blinks",
+      "sound": "a low steady cabin hum"
+     },
+     "clip_from": "still",
+     "hero": true
+    }
+   ]
+  },
+  {
+   "narration": "దానికి ముఖం ఉంది, రెండు చేతులు ఉన్నాయి. కానీ కాళ్ళు మాత్రం లేవు.",
+   "narration_roman": "Dhaaniki mukham undhi, rendu chethulu unnaayi. Kaani kaallu maathram levu.",
+   "chapter": 0,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, ",
+   "shots": [
+    {
+     "still": {
+      "subject": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, light-blue uniform top, the body ends at the waist on a flat metal base",
+      "moment": "a robot that has no legs at all",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "low three-quarter angle, 28 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "the flat base, cables at the waist, folded hands",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out",
+     "cue": "కాళ్ళు"
+    }
+   ]
+  },
+  {
+   "narration": "ఇస్రో దాన్ని మొదటిసారి చూపించినప్పుడు, అది తనని తానే ఇలా పరిచయం చేసుకుంది.",
+   "narration_roman": "ISRO dhaanni modhatisaari choopinchinappudu, adhi thanani thaane ilaa parichayam chesukundhi.",
+   "chapter": 0,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "reveal": true,
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Meet Vyommitra, first Indian 'woman' to ride to space",
+     "source": "https://www.thehindu.com/sci-tech/science/isro-to-send-lady-robot-vyomamitra-in-unmanned-gaganyaan-spacecraft-ahead-of-human-spaceflight/article30625261.ece",
+     "headline": "THE ROBOT SPEAKS",
+     "paragraphs": [
+      "“I am Vyommitra,” the half-humanoid tells her visitors. Her body stops at the torso and has no legs."
+     ],
+     "highlight": [
+      "“I am Vyommitra,” the half-humanoid tells her visitors."
+     ],
+     "style": "news",
+     "outlet": "The Hindu",
+     "date": "22 Jan 2020"
+    }
+   }
+  },
+  {
+   "narration": "దాని పేరు వ్యోమమిత్ర. మన ఆస్ట్రోనాట్స్ కంటే ముందు, అదే అంతరిక్షంలోకి వెళ్తుంది.",
+   "narration_roman": "Dhaani peru Vyommitra. Mana astronauts kante mundhu, adhe antharikshamloki velthundhi.",
+   "chapter": 0,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, ",
+   "shots": [
+    {
+     "still": {
+      "subject": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, light-blue uniform top, seen from behind, facing a small round capsule window with the blue Earth outside",
+      "moment": "the robot looks out at the Earth",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "over-the-shoulder shot, 35 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "the round window frame, blue light on its shoulders",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left",
+     "label": "VYOMMITRA"
+    }
+   ]
+  },
+  {
+   "narration": "మనిషిని కాకుండా, ఒక రోబోని ముందు ఎందుకు పంపుతున్నారు? అదే నా ప్రశ్న కూడా.",
+   "narration_roman": "Manishini kaakundaa, oka robot ni mundhu endhuku pamputhunnaaru? Adhe naa prashna kuudaa.",
+   "chapter": 0,
+   "search": "File:TV-D1 mission stacking operations 01.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:TV-D1 mission stacking operations 01.jpg",
+   "shots": [
+    {
+     "search": "File:TV-D1 mission stacking operations 01.jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in",
+     "pick": 1
+    },
+    {
+     "still": {
+      "subject": "an empty padded capsule seat with its straps lying open",
+      "moment": "the seat waits for its first rider",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "tight close-up, 85 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "open straps, a folded checklist card",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right",
+     "cue": "రోబోని"
+    }
+   ]
+  },
+  {
+   "narration": "ఎందుకంటే ఆ ఫ్లైట్‌లో, ఏది తప్పు జరగకూడదో... ముందు దాన్నే పరీక్షించాలి.",
+   "narration_roman": "Endhukante aa flight lo, edhi thappu jaragakoodadho... mundhu dhaanne pareekshinchaali.",
+   "chapter": 0,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:LVM3 M4, Chandrayaan-3 - Launch vehicle lifting off from the Second Launch Pad (SLP) of SDSC-",
+   "shots": [
+    {
+     "search": "File:LVM3 M4, Chandrayaan-3 - Launch vehicle lifting off from the Second Launch Pad (SLP) of SDSC-SHAR, Sriharikota (edit).jpg#30",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out",
+     "pick": 1
+    },
+    {
+     "still": {
+      "subject": "rows of engineers watching a wall screen with one rising curve",
+      "moment": "everyone watches the climb",
+      "people": "engineers in their 30s-50s in shirts, seen only from behind, faces not visible",
+      "setting": "an Indian mission control room: rows of desks with monitors showing plain curves, a big dark wall screen",
+      "weather": "still air indoors",
+      "light": "blue monitor glow and small warm desk lamps",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "teal shadows, warm highlights",
+      "details": "hands near keyboards, a headset on a desk",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left",
+     "cue": "పరీక్షించాలి"
+    }
+   ]
+  },
+  {
+   "narration": "నిజం చెప్పాలంటే, ఈ కథ చదువుతుంటే నాకే ఒళ్ళు జలదరించింది. మీతో పంచుకుంటాను.",
+   "narration_roman": "Nijam cheppaalante, ee katha chadhuvuthunte naake ollu jaladharinchindhi. Meetho panchukuntaanu.",
+   "chapter": 0,
+   "search": "File:Pulicat Lake.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:Pulicat Lake.jpg",
+   "shots": [
+    {
+     "footage": "ocean waves sunrise",
+     "search": "File:Pulicat Lake.jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in",
+     "footage_pick": 1,
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "ఆ రోబో పైన ఏం చూస్తుంది, కిందకి ఏం చెప్తుంది... ఈ కథ చివర్లో తెలుస్తుంది.",
+   "narration_roman": "Aa robot paina em choosthundhi, kindhaki em chepthundhi... ee katha chivarlo thelusthundhi.",
+   "chapter": 0,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "the curved Earth seen through a small round capsule window, the Indian coastline under thin clouds",
+   "shots": [
+    {
+     "still": {
+      "subject": "the curved Earth seen through a small round capsule window, the Indian coastline under thin clouds",
+      "moment": "the view the robot will have",
+      "people": "no people visible",
+      "setting": "low Earth orbit about 400 km up, the curved Earth below with clouds and the Indian coastline, thin blue air line",
+      "weather": "no air, perfectly still vacuum",
+      "light": "hard white sunlight from one side, deep black space",
+      "camera": "wide shot through the window, 24 mm lens",
+      "grade": "natural Earth colours, realistic space photograph",
+      "details": "window frame edge, a faint reflection of panel lamps",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "బెంగళూరులో ఒక పెద్ద హాల్. కెమెరాలన్నీ ఒకే టేబుల్ వైపు తిరిగి ఉన్నాయి.",
+   "narration_roman": "Bengaluru lo oka peddha hall. Cameraalannee oke table vaipu thirigi unnaayi.",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a long desk on a stage with microphones, a crowd of reporters holding cameras toward it",
+   "shots": [
+    {
+     "still": {
+      "subject": "a long desk on a stage with microphones, a crowd of reporters holding cameras toward it",
+      "moment": "all cameras turn to one desk",
+      "people": "reporters and officials in their 30s-50s in shirts and saris, seen only from behind, faces not visible",
+      "setting": "a 2020 conference hall in Bengaluru: a long desk with a white cloth, microphones, rows of chairs, a plain blue backdrop",
+      "weather": "still air indoors",
+      "light": "bright even stage lights",
+      "camera": "wide shot from the back of the hall, 24 mm lens",
+      "grade": "natural colours, realistic news photograph",
+      "details": "camera flashes frozen as small white dots, name cards without text",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ టేబుల్ దగ్గర, యూనిఫామ్ వేసుకుని, మెడలో ఐడీ కార్డుతో... ఒక రోబో కూర్చుని ఉంది.",
+   "narration_roman": "Aa table dhaggara, uniform vesukuni, medalo ID card tho... oka robot koorchuni undhi.",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, ",
+   "shots": [
+    {
+     "still": {
+      "subject": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, light-blue uniform top, seated at a desk with a white cloth, a plain identity badge on a lanyard",
+      "moment": "the robot sits at the desk like a guest",
+      "people": "reporters and officials in their 30s-50s in shirts and saris, seen only from behind, faces not visible",
+      "setting": "a 2020 conference hall in Bengaluru: a long desk with a white cloth, microphones, rows of chairs, a plain blue backdrop",
+      "weather": "still air indoors",
+      "light": "bright even stage lights",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "natural colours, realistic news photograph",
+      "details": "a blank badge card, a microphone in front of it",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left",
+     "label": "ID CARD",
+     "label_te": "గుర్తింపు కార్డు"
+    }
+   ]
+  },
+  {
+   "narration": "అది చైర్మన్‌కే స్వయంగా తనని పరిచయం చేసుకుంది. హాల్ మొత్తం ఆశ్చర్యపోయింది.",
+   "narration_roman": "Adhi chairman ke swayangaa thanani parichayam chesukundhi. Hall motham aashcharyapoyindhi.",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a crowd of reporters leaning forward with phones raised toward a stage desk",
+   "shots": [
+    {
+     "still": {
+      "subject": "a crowd of reporters leaning forward with phones raised toward a stage desk",
+      "moment": "the hall is surprised",
+      "people": "reporters and officials in their 30s-50s in shirts and saris, seen only from behind, faces not visible",
+      "setting": "a 2020 conference hall in Bengaluru: a long desk with a white cloth, microphones, rows of chairs, a plain blue backdrop",
+      "weather": "still air indoors",
+      "light": "bright even stage lights",
+      "camera": "wide shot from behind, 28 mm lens",
+      "grade": "natural colours, realistic news photograph",
+      "details": "raised phones with dark screens, a tangle of microphones",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "తను ఏం చేయగలదో అది తనే చెప్పింది. స్విచ్ ప్యానెల్స్ ఆపరేట్ చేస్తాను అంది.",
+   "narration_roman": "Thanu em cheyagaladho adhi thane cheppindhi. Switch panels operate chesthaanu andhi.",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Meet Vyommitra, first Indian 'woman' to ride to space",
+     "source": "https://www.thehindu.com/sci-tech/science/isro-to-send-lady-robot-vyomamitra-in-unmanned-gaganyaan-spacecraft-ahead-of-human-spaceflight/article30625261.ece",
+     "headline": "IN HER OWN WORDS",
+     "paragraphs": [
+      "Detailing her functions, she says, “I can do switch panel operations, ECLSS [environment control and life support systems] functions, be a companion, converse with the astronauts, recognise them and also respond to their queries.”"
+     ],
+     "highlight": [
+      "“I can do switch panel operations"
+     ],
+     "style": "news",
+     "outlet": "The Hindu",
+     "date": "22 Jan 2020"
+    }
+   }
+  },
+  {
+   "narration": "ఆస్ట్రోనాట్స్‌ని గుర్తుపడతాను, వాళ్ళతో మాట్లాడతాను, వాళ్ళ ప్రశ్నలకి జవాబిస్తాను అంది.",
+   "narration_roman": "Astronauts ni gurthupadathaanu, vaallatho maatlaadathaanu, vaalla prashnalaki javaabisthaanu andhi.",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, ",
+   "shots": [
+    {
+     "still": {
+      "subject": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, light-blue uniform top, turning its head slightly toward an empty seat beside it",
+      "moment": "it is ready to talk to a crew",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "medium two-shot, 35 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "two seats side by side, soft cabin light",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "మరి కాళ్ళు ఎందుకు లేవు? ఒక ఇస్రో సైంటిస్ట్ చాలా సింపుల్‌గా చెప్పారు.",
+   "narration_roman": "Mari kaallu endhuku levu? Oka ISRO scientist chaalaa simple gaa cheppaaru.",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:TV-D1 mission stacking operations 08.jpg",
+   "shots": [
+    {
+     "search": "File:TV-D1 mission stacking operations 08.jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out",
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "కాళ్ళు లేవు కాబట్టే దాన్ని హాఫ్ హ్యూమనాయిడ్ అంటారు. అది పక్కకి, ముందుకి మాత్రమే వంగుతుంది.",
+   "narration_roman": "Kaallu levu kaabatte dhaanni half humanoid antaaru. Adhi pakkaki, mundhuki maathrame vanguthundhi.",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Gaganyaan mission: Meet Vyommitra, the talking human robot that Isro will send to space",
+     "source": "https://www.indiatoday.in/science/story/gaganyaan-vyommitra-talking-humanoid-isro-space-1639077-2020-01-22",
+     "headline": "HALF HUMANOID",
+     "paragraphs": [
+      "\"It's called a half humanoid because it doesn't have legs. It can only bend sidewards and forward.\""
+     ],
+     "highlight": [
+      "\"It's called a half humanoid because it doesn't have legs."
+     ],
+     "style": "news",
+     "outlet": "India Today",
+     "date": "22 Jan 2020"
+    }
+   }
+  },
+  {
+   "narration": "అంటే దాని పని నడవడం కాదు. సీట్‌లో కూర్చుని, అన్నీ గమనించి, కిందకి చెప్పడం.",
+   "narration_roman": "Ante dhaani pani nadavadam kaadhu. Seat lo koorchuni, annee gamaninchi, kindhaki cheppadam.",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, ",
+   "shots": [
+    {
+     "still": {
+      "subject": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, light-blue uniform top, sitting in the capsule seat with one hand resting on the switch panel",
+      "moment": "the robot at work",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "medium close-up, 50 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "its fingers on a covered switch, a small screen with a plain curve",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "లోపల గాలి ఇబ్బందిగా మారితే, ముందే హెచ్చరిస్తుంది. అవసరమైతే గాలిని కూడా మారుస్తుంది.",
+   "narration_roman": "Lopala gaali ibbandhigaa maarithe, mundhe hechcharisthundhi. Avasaramaithe gaalini kuudaa maaruthundhi.",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "one amber warning lamp glowing on a capsule panel beside a small air vent",
+   "shots": [
+    {
+     "still": {
+      "subject": "one amber warning lamp glowing on a capsule panel beside a small air vent",
+      "moment": "a warning before the air goes wrong",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "tight close-up, 85 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "the vent grille, a thin thread fluttering in the air flow",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in",
+     "label": "AIR WARNING",
+     "label_te": "గాలి హెచ్చరిక"
+    }
+   ]
+  },
+  {
+   "narration": "దీన్ని తయారు చేసింది తిరువనంతపురంలోని ఇస్రో యూనిట్. ఒక ఏడాది కష్టం ఇది.",
+   "narration_roman": "Dheenni thayaaru chesindhi Thiruvananthapuram loni ISRO unit. Oka edaadhi kashtam idhi.",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "an Indian electronics workbench with robot arm parts, small motors and wires laid out neatly",
+   "shots": [
+    {
+     "still": {
+      "subject": "an Indian electronics workbench with robot arm parts, small motors and wires laid out neatly",
+      "moment": "a year of building",
+      "people": "no people visible",
+      "setting": "a clean electronics lab in Thiruvananthapuram, Kerala, white benches, a window with coconut palms",
+      "weather": "still air indoors",
+      "light": "soft daylight and white lab lamps",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "natural colours, realistic news photograph",
+      "details": "a soldering iron, a robot hand without its cover, coconut trees seen through the window",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "అదే రోజు చైర్మన్ ఒక మాట చెప్పారు. రోబోతో మొదటి ఫ్లైట్, ట్వంటీ ట్వంటీ డిసెంబర్ ప్రాంతంలో.",
+   "narration_roman": "Adhe roju chairman oka maata cheppaaru. Robot tho modhati flight, twenty twenty December praanthamlo.",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a desk calendar turned to December on a stage desk, a microphone beside it",
+   "shots": [
+    {
+     "still": {
+      "subject": "a desk calendar turned to December on a stage desk, a microphone beside it",
+      "moment": "a date is promised",
+      "people": "reporters and officials in their 30s-50s in shirts and saris, seen only from behind, faces not visible",
+      "setting": "a 2020 conference hall in Bengaluru: a long desk with a white cloth, microphones, rows of chairs, a plain blue backdrop",
+      "weather": "still air indoors",
+      "light": "bright even stage lights",
+      "camera": "tight close-up, 85 mm lens",
+      "grade": "natural colours, realistic news photograph",
+      "details": "the calendar has no readable text, only a red ring around one square",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out",
+     "label": "DECEMBER 2020"
+    }
+   ]
+  },
+  {
+   "narration": "కానీ కథ అడ్డం తిరిగింది. ఆ డిసెంబర్ వచ్చింది, వెళ్ళింది. రోబో భూమి మీదే ఉంది. ఎందుకు?",
+   "narration_roman": "Kaani katha addam thirigindhi. Aa December vachindhi, vellindhi. Robot bhoomi meedhe undhi. Endhuku?",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, ",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, light-blue uniform top, sitting under a dust cover sheet in a dim store room, only its shoulders and head shape visible",
+      "moment": "the robot still waits on the ground",
+      "people": "no people visible",
+      "setting": "a dim clean store room with metal racks",
+      "weather": "still air indoors",
+      "light": "one slanted beam of daylight from a high window",
+      "camera": "medium shot, 35 mm lens",
+      "grade": "natural colours, realistic news photograph",
+      "details": "a thin plastic cover, dust in a slanted light",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ రోజు నుంచి ఆరేళ్ళు గడిచాయి. ట్వంటీ ట్వంటీ సిక్స్ చివరికి కూడా, అది ఇంకా ఇక్కడే ఉంది.",
+   "narration_roman": "Aa roju nunchi aarellu gadichaayi. Twenty twenty six chivariki kuudaa, adhi inkaa ikkade undhi.",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg#20",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:TV-D1 mission stacking operations 08.jpg#20",
+   "shots": [
+    {
+     "search": "File:TV-D1 mission stacking operations 08.jpg#20",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in",
+     "pick": 1
+    },
+    {
+     "footage": "clouds time sky",
+     "search": "File:02 GSLV Mk III D2 with GSAT-29 on Second Launch Pad of Satish Dhawan Space Centre, Sriharikota (SDSC SHAR).jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right",
+     "cue": "ట్వంటీ",
+     "footage_pick": 1,
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "ఒక రోబో కోసం ఇంత లేట్ ఎందుకు? ఎందుకంటే దాని ఫ్లైట్, నిజానికి మనుషుల ఫ్లైట్‌కి రిహార్సల్.",
+   "narration_roman": "Oka robot kosam intha late endhuku? Endhukante dhaani flight, nijaaniki manushula flight ki rehearsal.",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a capsule simulator with an open hatch and steps leading up to it",
+   "shots": [
+    {
+     "still": {
+      "subject": "a capsule simulator with an open hatch and steps leading up to it",
+      "moment": "a rehearsal for the real crew",
+      "people": "pilots in blue flight suits seen only from behind, faces not visible",
+      "setting": "an Indian astronaut training hall in Bengaluru: a capsule simulator, padded mats, a centrifuge arm in the back",
+      "weather": "still air indoors",
+      "light": "even white overhead light",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "natural colours, realistic documentary photograph",
+      "details": "the open hatch, a padded seat inside",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "దాని లిస్ట్‌లో ఉన్న పనులు చూడండి.",
+   "narration_roman": "Dhaani list lo unna panulu choodandi.",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "VYOMMITRA'S JOBS",
+     "items": [
+      {
+       "text": "స్విచ్ ప్యానెల్స్",
+       "ok": true,
+       "at": 0.5
+      },
+      {
+       "text": "లైఫ్ సపోర్ట్ చెక్",
+       "ok": true,
+       "at": 1.3
+      },
+      {
+       "text": "ఆస్ట్రోనాట్స్‌తో మాటలు",
+       "ok": true,
+       "at": 2.1
+      },
+      {
+       "text": "కాళ్ళతో నడక",
+       "ok": false,
+       "at": 2.9
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "లైఫ్ సపోర్ట్ అంటే, లోపల వేడి, తేమ, గాలి ఒత్తిడి, కార్బన్ డయాక్సైడ్... అన్నీ సరిగ్గా ఉంచే సిస్టమ్.",
+   "narration_roman": "Life support ante, lopala vedi, thema, gaali otthidi, carbon dioxide... annee sariggaa unche system.",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a compact grey life-support unit with small fans, pipes and a gauge, mounted inside a capsule wall",
+   "shots": [
+    {
+     "still": {
+      "subject": "a compact grey life-support unit with small fans, pipes and a gauge, mounted inside a capsule wall",
+      "moment": "the machine that keeps the air alive",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "medium close-up, 50 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "a small round pressure gauge, neatly bundled pipes",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left",
+     "label": "LIFE SUPPORT"
+    }
+   ]
+  },
+  {
+   "narration": "ఆ సిస్టమ్‌లో ఒక చిన్న వెర్షన్‌ని, మనిషి లేని ఫ్లైట్లలోనే పరీక్షిస్తారు.",
+   "narration_roman": "Aa system lo oka chinna version ni, manishi leni flight lalone pareekshisthaaru.",
+   "chapter": 1,
+   "search": "File:TV-D1 mission stacking operations 08.jpg#45",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:TV-D1 mission stacking operations 08.jpg#45",
+   "shots": [
+    {
+     "search": "File:TV-D1 mission stacking operations 08.jpg#45",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in",
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "ఇప్పుడు ఒక్కసారి వెనక్కి వెళ్దాం. అంతరిక్షంలోకి మనుషుల కంటే ముందు వెళ్ళింది ఎవరు?",
+   "narration_roman": "Ippudu okkasaari venakki veldhaam. Antharikshamloki manushula kante mundhu vellindhi evaru?",
+   "chapter": 2,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:Image of the Soyuz MS-10 launch as seen from the International Space Station.jpg",
+   "shots": [
+    {
+     "footage": "night sky stars",
+     "search": "File:Image of the Soyuz MS-10 launch as seen from the International Space Station.jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right",
+     "footage_pick": 1,
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "మనుషులు కాదు, జంతువులు. అంతరిక్షంలోకి వెళ్ళిన మొదటి ప్రాణులు అవే.",
+   "narration_roman": "Manushulu kaadhu, janthuvulu. Antharikshamloki vellina modhati praanulu ave.",
+   "chapter": 2,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a small white bell-shaped test capsule standing on a gantry on a sandy coast",
+   "shots": [
+    {
+     "still": {
+      "subject": "a small white bell-shaped test capsule standing on a gantry on a sandy coast",
+      "moment": "a capsule built for an animal",
+      "people": "technicians in white coats seen only from far behind, faces not visible",
+      "setting": "a 1961 American rocket test site on a flat sandy coast, a small white capsule on a gantry",
+      "weather": "clear winter morning",
+      "light": "hard low sun",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "faded 1960s colour film with grain",
+      "details": "rivets, a small round hatch, sea wind on the grass",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out",
+     "label": "ANIMALS FIRST",
+     "label_te": "ముందు జంతువులు"
+    }
+   ]
+  },
+  {
+   "narration": "నైంటీన్ సిక్స్టీ వన్ జనవరిలో, అమెరికా హామ్ అనే ఒక చింపాంజీని పైకి పంపింది.",
+   "narration_roman": "Nineteen sixty one January lo, America Ham ane oka chimpanzee ni paiki pampindhi.",
+   "chapter": 2,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a small padded couch shaped like a box with straps, inside an open test capsule",
+   "shots": [
+    {
+     "still": {
+      "subject": "a small padded couch shaped like a box with straps, inside an open test capsule",
+      "moment": "the seat made for the chimpanzee",
+      "people": "technicians in white coats seen only from far behind, faces not visible",
+      "setting": "a 1961 American rocket test site on a flat sandy coast, a small white capsule on a gantry",
+      "weather": "clear winter morning",
+      "light": "hard low sun",
+      "camera": "tight close-up, 85 mm lens",
+      "grade": "faded 1960s colour film with grain",
+      "details": "canvas straps, a small padded headrest, steel frame",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left",
+     "label": "HAM, 1961"
+    }
+   ]
+  },
+  {
+   "narration": "దాన్ని ఒక చిన్న పెట్టె లాంటి సీట్‌లో పడుకోబెట్టి, బెల్టులతో కట్టి పంపారు.",
+   "narration_roman": "Dhaanni oka chinna pette laanti seat lo padukobetti, beltulatho katti pampaaru.",
+   "chapter": 2,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a small closed box-shaped couch with a round window lid on a workbench, belts hanging from its side",
+   "shots": [
+    {
+     "still": {
+      "subject": "a small closed box-shaped couch with a round window lid on a workbench, belts hanging from its side",
+      "moment": "the box that flew",
+      "people": "technicians in white coats seen only from far behind, faces not visible",
+      "setting": "a 1961 American rocket test site on a flat sandy coast, a small white capsule on a gantry",
+      "weather": "clear winter morning",
+      "light": "hard low sun",
+      "camera": "medium close-up, 50 mm lens",
+      "grade": "faded 1960s colour film with grain",
+      "details": "leather belts, steel buckles, a round porthole lid",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "దాని వయసు మూడేళ్ళు. అంటే మన ఇళ్ళల్లో ఎల్కేజీకి వెళ్ళే పిల్లాడి వయసు.",
+   "narration_roman": "Dhaani vayasu moodellu. Ante mana illallo LKG ki velle pillaadi vayasu.",
+   "chapter": 2,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a small Indian school bag and a tiny water bottle on a wooden bench",
+   "shots": [
+    {
+     "still": {
+      "subject": "a small Indian school bag and a tiny water bottle on a wooden bench",
+      "moment": "the age of a small child",
+      "people": "no people visible",
+      "setting": "a small Telugu town verandah in the morning",
+      "weather": "clear winter morning",
+      "light": "soft morning sun",
+      "camera": "tight close-up, 85 mm lens",
+      "grade": "warm natural colours, realistic photograph",
+      "details": "a cloth school bag, a steel water bottle, morning light",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "అది క్షేమంగా తిరిగొచ్చాకే, మొదటి అమెరికన్ మనిషి అంతరిక్షంలోకి వెళ్ళాడు.",
+   "narration_roman": "Adhi kshemangaa thirigochchaake, modhati American manishi antharikshamloki vellaadu.",
+   "chapter": 2,
+   "search": "File:Gaganyaan TV-D1 successfully secured on deck 04.jpg",
+   "visual_type": "ai_image",
+   "visual": "a recovery ship deck at sea with a small white capsule lifted on a crane",
+   "shots": [
+    {
+     "still": {
+      "subject": "a recovery ship deck at sea with a small white capsule lifted on a crane",
+      "moment": "the chimpanzee comes back safe",
+      "people": "technicians in white coats seen only from far behind, faces not visible",
+      "setting": "the deck of a 1961 navy recovery ship in the Atlantic",
+      "weather": "clear winter morning",
+      "light": "bright afternoon sun",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "faded 1960s colour film with grain",
+      "details": "sailors seen far away from behind, the sea calm",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out"
+    },
+    {
+     "footage": "ocean waves",
+     "search": "File:Gaganyaan TV-D1 successfully secured on deck 04.jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left",
+     "cue": "మనిషి",
+     "footage_pick": 1,
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "కానీ మన ఇస్రో తేల్చి చెప్పింది. జంతువులు కాదు, హ్యూమనాయిడ్ రోబోలు.",
+   "narration_roman": "Kaani mana ISRO thelchi cheppindhi. Janthuvulu kaadhu, humanoid robots.",
+   "chapter": 2,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, ",
+   "shots": [
+    {
+     "still": {
+      "subject": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, light-blue uniform top, standing on a lab trolley under bright clean-room light",
+      "moment": "India's answer: a robot",
+      "people": "no people visible",
+      "setting": "an ISRO clean room with white walls and blue floor",
+      "weather": "clear winter morning",
+      "light": "bright even white light",
+      "camera": "medium shot, 35 mm lens",
+      "grade": "clean natural colours, realistic photograph",
+      "details": "white clean-room walls, a trolley with soft straps",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in",
+     "label": "NO ANIMALS",
+     "label_te": "జంతువులు లేవు"
+    }
+   ]
+  },
+  {
+   "narration": "బీబీసీ కూడా రాసింది. మనం జంతువుల్ని పంపం, రోబోల్ని పంపుతాం అని.",
+   "narration_roman": "BBC kuudaa raasindhi. Manam janthuvulni pampam, robots ni pamputhaam ani.",
+   "chapter": 2,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Why is India sending humanoid robots into space?",
+     "source": "https://www.bbc.com/news/world-asia-india-48918280",
+     "headline": "NO ANIMALS",
+     "paragraphs": [
+      "But, unlike other nations that have carried out human space flights, India will not fly animals into space."
+     ],
+     "highlight": [
+      "India will not fly animals into space."
+     ],
+     "style": "news",
+     "outlet": "BBC News",
+     "date": "25 Jul 2019"
+    }
+   }
+  },
+  {
+   "narration": "బరువు లేని స్థితి, రేడియేషన్... ఇవి మనిషి శరీరాన్ని ఏం చేస్తాయో తెలుసుకోవడానికే ఇది.",
+   "narration_roman": "Baruvu leni sthithi, radiation... ivi manishi shareeraanni em chesthaayo thelusukovadaanike idhi.",
+   "chapter": 2,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a pen and a small notebook floating freely inside a capsule cabin",
+   "shots": [
+    {
+     "still": {
+      "subject": "a pen and a small notebook floating freely inside a capsule cabin",
+      "moment": "weightless inside the cabin",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "medium close-up, 50 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "the pen drifting, a strap loose in the air",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "రోబో అయితే, ఏ ప్రాణానికీ రిస్క్ లేదు. పైగా అది ప్రతి క్షణం లెక్కలు చెప్తూనే ఉంటుంది.",
+   "narration_roman": "Robot aithe, e praanaanikee risk ledhu. Paigaa adhi prathi kshanam lekkalu chepthoone untundhi.",
+   "chapter": 2,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a monitor in a control room showing many small steady curves",
+   "shots": [
+    {
+     "still": {
+      "subject": "a monitor in a control room showing many small steady curves",
+      "moment": "the numbers keep coming",
+      "people": "engineers in their 30s-50s in shirts, seen only from behind, faces not visible",
+      "setting": "an Indian mission control room: rows of desks with monitors showing plain curves, a big dark wall screen",
+      "weather": "still air indoors",
+      "light": "blue monitor glow and small warm desk lamps",
+      "camera": "tight close-up, 85 mm lens",
+      "grade": "teal shadows, warm highlights",
+      "details": "plain curves, no readable text",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "ఇప్పుడు అసలు భయం గురించి మాట్లాడుకుందాం. రాకెట్ పైకి లేస్తుండగానే ఏదైనా తప్పు జరిగితే?",
+   "narration_roman": "Ippudu asalu bhayam gurinchi maatlaadukundhaam. Rocket paiki lesthundagaane edhainaa thappu jarigithe?",
+   "chapter": 3,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a tall rocket standing alone on a launch pad at night under floodlights",
+   "shots": [
+    {
+     "still": {
+      "subject": "a tall rocket standing alone on a launch pad at night under floodlights",
+      "moment": "the moment before a launch",
+      "people": "no people visible",
+      "setting": "a flat Central Asian steppe launch site, a lone steel launch gantry, dry grass to the horizon",
+      "weather": "cold dry night, light wind",
+      "light": "dark night, one distant orange glow low on the horizon",
+      "camera": "low angle, 24 mm lens",
+      "grade": "deep blue night, faded 1980s film look with grain",
+      "details": "floodlights, thin vapour drifting from the rocket's side",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left",
+     "label": "WHAT IF?",
+     "label_te": "తప్పు జరిగితే?"
+    }
+   ]
+  },
+  {
+   "narration": "నైంటీన్ ఎయిటీ త్రీలో, సోవియట్ యూనియన్‌లో సరిగ్గా అదే జరిగింది.",
+   "narration_roman": "Nineteen eighty three lo, Soviet Union lo sariggaa adhe jarigindhi.",
+   "chapter": 3,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a lone steel launch gantry on a flat steppe at night, a distant orange glow at its base",
+   "shots": [
+    {
+     "still": {
+      "subject": "a lone steel launch gantry on a flat steppe at night, a distant orange glow at its base",
+      "moment": "a night launch goes wrong",
+      "people": "no people visible",
+      "setting": "a flat Central Asian steppe launch site, a lone steel launch gantry, dry grass to the horizon",
+      "weather": "cold dry night, light wind",
+      "light": "dark night, one distant orange glow low on the horizon",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "deep blue night, faded 1980s film look with grain",
+      "details": "smoke drifting low across the ground, the glow far away",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in",
+     "clip": {
+      "t0": "the gantry stands still on the dark steppe, a faint orange glow at its base.",
+      "t1": "low smoke drifts slowly across the ground from left to right.",
+      "t2": "the camera holds, the glow stays steady and the night stays dark to the end.",
+      "camera": "locked-off camera",
+      "physics": "only smoke moves, nothing collapses",
+      "sound": "wind and a distant low rumble"
+     },
+     "clip_from": "still"
+    }
+   ]
+  },
+  {
+   "narration": "లాంచ్‌కి కొన్ని క్షణాల ముందు, ఆ సోయుజ్ రాకెట్‌కి మంటలు అంటుకున్నాయి.",
+   "narration_roman": "Launch ki konni kshanaala mundhu, aa Soyuz rocket ki mantalu antukunnaayi.",
+   "chapter": 3,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "the base of a rocket on a launch pad lit orange from below, thick smoke rising",
+   "shots": [
+    {
+     "still": {
+      "subject": "the base of a rocket on a launch pad lit orange from below, thick smoke rising",
+      "moment": "fire at the foot of the rocket",
+      "people": "no people visible",
+      "setting": "a flat Central Asian steppe launch site, a lone steel launch gantry, dry grass to the horizon",
+      "weather": "cold dry night, light wind",
+      "light": "dark night, one distant orange glow low on the horizon",
+      "camera": "low close angle, 35 mm lens",
+      "grade": "deep blue night, faded 1980s film look with grain",
+      "details": "smoke, steel beams, orange light on metal",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "అప్పుడు పైన ఉన్న చిన్న ఎస్కేప్ టవర్ మండింది. క్యాప్సూల్‌ని రాకెట్ నుంచి లాగేసింది.",
+   "narration_roman": "Appudu paina unna chinna escape tower mandindhi. Capsule ni rocket nunchi laagesindhi.",
+   "chapter": 3,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "the tip of a rocket at night with a thin escape tower on top, small rocket nozzles around it",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "the tip of a rocket at night with a thin escape tower on top, small rocket nozzles around it",
+      "moment": "the tower that pulls the crew away",
+      "people": "no people visible",
+      "setting": "a flat Central Asian steppe launch site, a lone steel launch gantry, dry grass to the horizon",
+      "weather": "cold dry night, light wind",
+      "light": "dark night, one distant orange glow low on the horizon",
+      "camera": "telephoto close-up, 135 mm lens",
+      "grade": "deep blue night, faded 1980s film look with grain",
+      "details": "the slim tower, the nose cone, dark sky",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out",
+     "label": "ESCAPE TOWER",
+     "label_te": "తప్పించుకునే టవర్"
+    }
+   ]
+  },
+  {
+   "narration": "లోపల ఉన్న కాస్మోనాట్స్... ఏమీ కాకుండా ప్రాణాలతో బయటపడ్డారు.",
+   "narration_roman": "Lopala unna cosmonauts... emee kaakundaa praanaalatho bayatapaddaaru.",
+   "chapter": 3,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Soyuz rocket failure: What it means for the International Space Station",
+     "source": "https://www.nationalgeographic.com/science/article/news-soyuz-rockets-accidents-iss-roscosmos-nasa-space",
+     "headline": "UNHARMED",
+     "paragraphs": [
+      "The Russian space program has not had a crew fatality since 1971, and it hasn't seen a crewed launch failure since 1983, when a Soyuz rocket caught fire just before launch. Those cosmonauts safely aborted and were unharmed."
+     ],
+     "highlight": [
+      "Those cosmonauts safely aborted and were unharmed."
+     ],
+     "style": "news",
+     "outlet": "National Geographic",
+     "date": "11 Oct 2018"
+    }
+   }
+  },
+  {
+   "narration": "ఇది ఇక్కడితో ఆగలేదు. ట్వంటీ ఎయిటీన్ అక్టోబర్‌లో, మళ్ళీ ఇలాంటిదే జరిగింది.",
+   "narration_roman": "Idhi ikkadithoo aagaledhu. Twenty eighteen October lo, malli ilaantidhe jarigindhi.",
+   "chapter": 3,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:Image of the Soyuz MS-10 launch as seen from the International Space Station.jpg",
+   "shots": [
+    {
+     "search": "File:Image of the Soyuz MS-10 launch as seen from the International Space Station.jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left",
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "ఆస్ట్రోనాట్స్‌కి సడన్‌గా బరువు లేనట్టు అనిపించింది. లాంచ్ అయిన దాదాపు రెండు నిమిషాలకే.",
+   "narration_roman": "Astronauts ki sudden gaa baruvu lenattu anipinchindhi. Launch aina dhaadhaapu rendu nimishaalake.",
+   "chapter": 3,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "two empty spacesuit gloves floating up slightly inside a dim capsule",
+   "shots": [
+    {
+     "still": {
+      "subject": "two empty spacesuit gloves floating up slightly inside a dim capsule",
+      "moment": "the cabin goes weightless too early",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "medium close-up, 50 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "gloves drifting, a strap rising, warning lamps",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "లెక్క తప్పింది. అంటే... రాకెట్ కిందకి పడిపోవడం మొదలైంది.",
+   "narration_roman": "Lekka thappindhi. Ante... rocket kindhaki padipovadam modhalaindhi.",
+   "chapter": 3,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a rocket's white exhaust trail in a blue sky bending sharply off its straight line",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "a rocket's white exhaust trail in a blue sky bending sharply off its straight line",
+      "moment": "the climb breaks",
+      "people": "no people visible",
+      "setting": "the sky high above a Central Asian steppe",
+      "weather": "clear sky",
+      "light": "bright day",
+      "camera": "telephoto shot, 200 mm lens",
+      "grade": "deep blue night, faded 1980s film look with grain",
+      "details": "the bent trail, clear blue sky",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "వెంటనే ఎమర్జెన్సీ సిస్టమ్ పని చేసింది. క్యాప్సూల్ రాకెట్ నుంచి విడిపోయింది.",
+   "narration_roman": "Ventane emergency system pani chesindhi. Capsule rocket nunchi vidipoyindhi.",
+   "chapter": 3,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a small capsule separating from a rocket high in the sky, the rocket falling away below",
+   "shots": [
+    {
+     "still": {
+      "subject": "a small capsule separating from a rocket high in the sky, the rocket falling away below",
+      "moment": "the capsule breaks free",
+      "people": "no people visible",
+      "setting": "high blue sky over a dry steppe",
+      "weather": "clear sky",
+      "light": "bright day",
+      "camera": "telephoto shot, 200 mm lens",
+      "grade": "deep blue night, faded 1980s film look with grain",
+      "details": "a gap of sky between capsule and rocket",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out",
+     "label": "ABORT",
+     "label_te": "ఆపేయ్"
+    }
+   ]
+  },
+  {
+   "narration": "కిందకి దిగేటప్పుడు, వాళ్ళ మీద దాదాపు ఏడు రెట్ల బరువు పడింది.",
+   "narration_roman": "Kindhaki dhigetappudu, vaalla meedha dhaadhaapu edu retla baruvu padindhi.",
+   "chapter": 3,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a capsule under one orange-and-white parachute above a flat steppe",
+   "shots": [
+    {
+     "still": {
+      "subject": "a capsule under one orange-and-white parachute above a flat steppe",
+      "moment": "a hard ride down",
+      "people": "no people visible",
+      "setting": "above a flat dry steppe",
+      "weather": "clear windy day",
+      "light": "bright day",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "deep blue night, faded 1980s film look with grain",
+      "details": "the parachute lines tight, dust below",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "అంటే మీ బరువు డెబ్బై కిలోలు అయితే, ఒక్కసారిగా నాలుగు వందల తొంభై కిలోలు.",
+   "narration_roman": "Ante mee baruvu debbai kilolu aithe, okkasaarigaa naalugu vandhala thombhai kilolu.",
+   "chapter": 3,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "SEVEN TIMES YOUR WEIGHT",
+     "items": [
+      {
+       "text": "మీ బరువు: డెబ్బై కిలోలు",
+       "ok": true,
+       "at": 0.6
+      },
+      {
+       "text": "ఏడు రెట్లు",
+       "ok": true,
+       "at": 1.6
+      },
+      {
+       "text": "నాలుగు వందల తొంభై కిలోలు",
+       "ok": true,
+       "at": 2.6
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "కొన్ని గంటల్లోనే నాసా ప్రకటించింది. ఇద్దరూ క్షేమంగా ఉన్నారు. మరి మన గగన్‌యాన్‌లో ఏర్పాటు ఏంటి?",
+   "narration_roman": "Konni gantallone NASA prakatinchindhi. Iddharuu kshemangaa unnaaru. Mari mana Gaganyaan lo erpaatu enti?",
+   "chapter": 3,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "reveal": true,
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Statement on Soyuz MS-10 Launch Abort",
+     "source": "https://www.nasa.gov/blogs/spacestation/2018/10/11/statement-on-soyuz-ms-10-launch-abort/",
+     "headline": "BOTH SAFE",
+     "paragraphs": [
+      "NASA astronaut Nick Hague and Russian cosmonaut Alexey Ovchinin are in good condition following today's aborted launch."
+     ],
+     "highlight": [
+      "are in good condition following today's aborted launch."
+     ],
+     "outlet": "NASA",
+     "date": "11 Oct 2018"
+    }
+   }
+  },
+  {
+   "narration": "ఒక్క మాటలో చెప్పాలంటే... రాకెట్ ఫెయిల్ అవ్వచ్చు. కానీ మనిషి బతకాలి.",
+   "narration_roman": "Okka maatalo cheppaalante... rocket fail avvachchu. Kaani manishi bathakaali.",
+   "chapter": 3,
+   "search": "File:Scaled-down model of the Crew Escape System (CES).jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:Scaled-down model of the Crew Escape System (CES).jpg",
+   "shots": [
+    {
+     "search": "File:Scaled-down model of the Crew Escape System (CES).jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in",
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "అందుకే మన గగన్‌యాన్ రాకెట్ పైన కూడా, ఒక క్రూ ఎస్కేప్ సిస్టమ్ ఉంటుంది.",
+   "narration_roman": "Andhuke mana Gaganyaan rocket paina kuudaa, oka crew escape system untundhi.",
+   "chapter": 3,
+   "search": "File:TV-D1 mission stacking operations 01.jpg#15",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:TV-D1 mission stacking operations 01.jpg#15",
+   "shots": [
+    {
+     "search": "File:TV-D1 mission stacking operations 01.jpg#15",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right",
+     "pick": 1
+    },
+    {
+     "still": {
+      "subject": "the tall pointed escape tower on top of a white crew capsule, small motor nozzles around its base",
+      "moment": "our own escape tower",
+      "people": "no people visible",
+      "setting": "a coastal rocket launch pad on Sriharikota island, Andhra Pradesh: tall steel umbilical tower, flat sandy scrub, casuarina trees, the Bay of Bengal behind",
+      "weather": "humid morning, light sea haze",
+      "light": "soft morning sun through haze",
+      "camera": "low angle close-up, 85 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "nozzle rings, white paint, rivets",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out",
+     "cue": "క్రూ"
+    }
+   ]
+  },
+  {
+   "narration": "అందులో చాలా వేగంగా మండే సాలిడ్ మోటార్లు ఉంటాయి. క్షణాల్లో పని చేస్తాయి.",
+   "narration_roman": "Andhulo chaalaa vegangaa mande solid motors untaayi. Kshanaallo pani chesthaayi.",
+   "chapter": 3,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a row of four short thick solid rocket motors on a test stand in a hangar",
+   "shots": [
+    {
+     "still": {
+      "subject": "a row of four short thick solid rocket motors on a test stand in a hangar",
+      "moment": "the motors that fire in a blink",
+      "people": "no people visible",
+      "setting": "a clean ISRO motor test hangar with a high roof",
+      "weather": "cold dry night, light wind",
+      "light": "even white hangar light",
+      "camera": "medium shot, 35 mm lens",
+      "grade": "natural colours, realistic photograph",
+      "details": "steel casings, nozzles, safety tags",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left",
+     "label": "SOLID MOTORS"
+    }
+   ]
+  },
+  {
+   "narration": "ప్యాడ్ మీద అయినా, పైకి వెళ్తున్నప్పుడు అయినా... క్యాప్సూల్‌ని దూరంగా లాగేస్తాయి.",
+   "narration_roman": "Pad meedha ainaa, paiki velthunnappudu ainaa... capsule ni dhooramgaa laagesthaayi.",
+   "chapter": 3,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a launch pad seen from far away across flat scrub, the rocket tiny against a hazy sky",
+   "shots": [
+    {
+     "still": {
+      "subject": "a launch pad seen from far away across flat scrub, the rocket tiny against a hazy sky",
+      "moment": "safety distance",
+      "people": "no people visible",
+      "setting": "a coastal rocket launch pad on Sriharikota island, Andhra Pradesh: tall steel umbilical tower, flat sandy scrub, casuarina trees, the Bay of Bengal behind",
+      "weather": "humid morning, light sea haze",
+      "light": "soft morning sun through haze",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "casuarina trees in front, haze over the sea",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "కానీ ఒక ప్రశ్న. ఈ సిస్టమ్ పని చేస్తుందని, మనిషిని కూర్చోబెట్టకుండా ఎలా తెలుస్తుంది?",
+   "narration_roman": "Kaani oka prashna. Ee system pani chesthundhani, manishini koorchobettakundaa elaa thelusthundhi?",
+   "chapter": 3,
+   "search": "File:Scaled-down model of the Crew Escape System (CES).jpg#15",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:Scaled-down model of the Crew Escape System (CES).jpg#15",
+   "shots": [
+    {
+     "search": "File:Scaled-down model of the Crew Escape System (CES).jpg#15",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right",
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "ఇక్కడే అసలు కథ మొదలైంది. జవాబు మన ఆంధ్రప్రదేశ్ తీరంలోనే దొరికింది. శ్రీహరికోటలో.",
+   "narration_roman": "Ikkade asalu katha modhalaindhi. Javaabu mana Andhra Pradesh theeramlone dhorikindhi. Sriharikota lo.",
+   "chapter": 4,
+   "search": "File:Pulicat Lake.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:Pulicat Lake.jpg",
+   "shots": [
+    {
+     "search": "File:Pulicat Lake.jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out",
+     "pick": 1
+    },
+    {
+     "footage": "sea waves coast",
+     "search": "File:Pulicat Lake.jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left",
+     "cue": "శ్రీహరికోటలో",
+     "footage_pick": 1,
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "సముద్రం పక్కనే ఉన్న ఈ దీవే, ఇండియా స్పేస్‌పోర్ట్. ఇక్కడి నుంచే గగన్‌యాన్ వెళ్తుంది.",
+   "narration_roman": "Samudhram pakkane unna ee dheeve, India spaceport. Ikkadi nunche Gaganyaan velthundhi.",
+   "chapter": 4,
+   "search": "File:Pulicat Lake.jpg",
+   "visual_type": "ai_image",
+   "visual": "map graphic scene",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        80.2256,
+        13.6281
+       ],
+       "label": "SRIHARIKOTA",
+       "at": 0.6
+      },
+      {
+       "lonlat": [
+        80.2707,
+        13.0827
+       ],
+       "label": "CHENNAI",
+       "at": 1.8
+      },
+      {
+       "lonlat": [
+        79.9865,
+        14.4426
+       ],
+       "label": "NELLORE",
+       "at": 2.6
+      }
+     ],
+     "routes": [],
+     "focus": [
+      [
+       80.2256,
+       13.6281
+      ],
+      [
+       80.2707,
+       13.0827
+      ],
+      [
+       79.9865,
+       14.4426
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "narration": "ట్వంటీ ట్వంటీ త్రీ, అక్టోబర్ ట్వంటీ ఫస్ట్. ఉదయం ఒక ప్రత్యేకమైన రాకెట్ రెడీగా ఉంది.",
+   "narration_roman": "Twenty twenty three, October twenty first. Udhayam oka prathyekamaina rocket readygaa undhi.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a slim white single-stage test rocket on a coastal launch pad, a pointed capsule and tower on its top",
+   "shots": [
+    {
+     "still": {
+      "subject": "a slim white single-stage test rocket on a coastal launch pad, a pointed capsule and tower on its top",
+      "moment": "the test rocket waits",
+      "people": "no people visible",
+      "setting": "a coastal rocket launch pad on Sriharikota island, Andhra Pradesh: tall steel umbilical tower, flat sandy scrub, casuarina trees, the Bay of Bengal behind",
+      "weather": "humid morning, light sea haze",
+      "light": "soft morning sun through haze",
+      "camera": "low angle, 24 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "the white body, the dark escape tower on top, haze",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in",
+     "label": "TV-D1",
+     "clip": {
+      "t0": "the slim rocket stands still on the pad in morning haze.",
+      "t1": "thin sea mist drifts slowly across the base of the pad.",
+      "t2": "the camera tilts up slowly to the capsule on top, the light stays steady.",
+      "camera": "slow tilt up",
+      "physics": "only mist moves, the rocket stays still",
+      "sound": "sea wind and distant birds"
+     },
+     "clip_from": "still",
+     "hero": true
+    }
+   ]
+  },
+  {
+   "narration": "దాని పేరు టీవీ డీ వన్. పైన ఒక ఖాళీ క్యాప్సూల్, దాని పైన ఎస్కేప్ సిస్టమ్.",
+   "narration_roman": "Dhaani peru TV D one. Paina oka khaalee capsule, dhaani paina escape system.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 01.jpg#55",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:TV-D1 mission stacking operations 01.jpg#55",
+   "shots": [
+    {
+     "search": "File:TV-D1 mission stacking operations 01.jpg#55",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right",
+     "pick": 1
+    },
+    {
+     "search": "File:TV-D1 mission stacking operations 08.jpg#50",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out",
+     "cue": "క్యాప్సూల్",
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "దాని పొడవు దాదాపు ముప్పై ఐదు మీటర్లు. అంటే పన్నెండు అంతస్తుల బిల్డింగ్ అంత.",
+   "narration_roman": "Dhaani podavu dhaadhaapu muppai aidhu meetarlu. Ante pannendu anthasthula building antha.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "the test rocket on its pad next to a twelve-storey apartment block drawn as a faint outline beside it for scale",
+   "shots": [
+    {
+     "still": {
+      "subject": "the test rocket on its pad next to a twelve-storey apartment block drawn as a faint outline beside it for scale",
+      "moment": "how tall it stands",
+      "people": "no people visible",
+      "setting": "a coastal rocket launch pad on Sriharikota island, Andhra Pradesh: tall steel umbilical tower, flat sandy scrub, casuarina trees, the Bay of Bengal behind",
+      "weather": "humid morning, light sea haze",
+      "light": "soft morning sun through haze",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "a thin dotted outline of the building, the rocket in sunlight",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left",
+     "label": "35 METRES",
+     "label_te": "పన్నెండు అంతస్తులు"
+    }
+   ]
+  },
+  {
+   "narration": "బయలుదేరేటప్పుడు దాని బరువు నలభై నాలుగు టన్నులు. అంటే దాదాపు పది ఏనుగులు. మామూలు విషయం కాదు.",
+   "narration_roman": "Bayaludheretappudu dhaani baruvu nalabhai naalugu tannulu. Ante dhaadhaapu padhi enugulu. Maamoolu vishayam kaadhu.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 01.jpg#30",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:TV-D1 mission stacking operations 01.jpg#30",
+   "shots": [
+    {
+     "search": "File:TV-D1 mission stacking operations 01.jpg#30",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in",
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "పైన ఉన్న ఆ ఖాళీ క్యాప్సూల్ ఒక్కటే, నాలుగు వేల ఐదు వందల కిలోలు.",
+   "narration_roman": "Paina unna aa khaalee capsule okkate, naalugu vela aidhu vandhala kilolu.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg#10",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:TV-D1 mission stacking operations 08.jpg#10",
+   "shots": [
+    {
+     "search": "File:TV-D1 mission stacking operations 08.jpg#10",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right",
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "ముందు వాతావరణం వల్ల లాంచ్ కొంచెం లేట్ అయ్యింది. తర్వాత కౌంట్‌డౌన్ మళ్ళీ మొదలైంది.",
+   "narration_roman": "Mundhu vaathaavaranam valla launch konchem late ayyindhi. Tharvaatha countdown malli modhalaindhi.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:02 GSLV Mk III D2 with GSAT-29 on Second Launch Pad of Satish Dhawan Space Centre, Sriharikot",
+   "shots": [
+    {
+     "footage": "rain clouds sky",
+     "search": "File:02 GSLV Mk III D2 with GSAT-29 on Second Launch Pad of Satish Dhawan Space Centre, Sriharikota (SDSC SHAR).jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out",
+     "footage_pick": 1,
+     "pick": 1
+    },
+    {
+     "still": {
+      "subject": "a big digital countdown clock in a control room, its digits blurred",
+      "moment": "the countdown runs again",
+      "people": "engineers in their 30s-50s in shirts, seen only from behind, faces not visible",
+      "setting": "an Indian mission control room: rows of desks with monitors showing plain curves, a big dark wall screen",
+      "weather": "still air indoors",
+      "light": "blue monitor glow and small warm desk lamps",
+      "camera": "medium shot, 35 mm lens",
+      "grade": "teal shadows, warm highlights",
+      "details": "blurred red digits, a wall of screens",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left",
+     "cue": "కౌంట్‌డౌన్"
+    }
+   ]
+  },
+  {
+   "narration": "నిజానికి ముందు అనుకున్న టైమ్, ఉదయం ఎనిమిది గంటలు.",
+   "narration_roman": "Nijaaniki mundhu anukunna time, udhayam enimidhi gantalu.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a wall clock in a control room showing eight o'clock, monitors glowing below it",
+   "shots": [
+    {
+     "still": {
+      "subject": "a wall clock in a control room showing eight o'clock, monitors glowing below it",
+      "moment": "the planned time",
+      "people": "engineers in their 30s-50s in shirts, seen only from behind, faces not visible",
+      "setting": "an Indian mission control room: rows of desks with monitors showing plain curves, a big dark wall screen",
+      "weather": "still air indoors",
+      "light": "blue monitor glow and small warm desk lamps",
+      "camera": "medium shot, 35 mm lens",
+      "grade": "teal shadows, warm highlights",
+      "details": "the clock hands at eight, no numbers readable",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "సరిగ్గా ఐదు సెకన్లు మిగిలి ఉండగా... కంప్యూటర్ లాంచ్‌ని ఆపేసింది.",
+   "narration_roman": "Sariggaa aidhu secanlu migili undagaa... computer launch ni aapesindhi.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a control room monitor showing a flat stopped curve and one red block",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "a control room monitor showing a flat stopped curve and one red block",
+      "moment": "the computer stops the launch at five seconds",
+      "people": "engineers in their 30s-50s in shirts, seen only from behind, faces not visible",
+      "setting": "an Indian mission control room: rows of desks with monitors showing plain curves, a big dark wall screen",
+      "weather": "still air indoors",
+      "light": "blue monitor glow and small warm desk lamps",
+      "camera": "tight close-up, 85 mm lens",
+      "grade": "teal shadows, warm highlights",
+      "details": "the red block, a hand frozen above a keyboard",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right",
+     "label": "T-5 SECONDS",
+     "label_te": "ఐదు సెకన్లు"
+    }
+   ]
+  },
+  {
+   "narration": "లైవ్‌లో అందరూ చూస్తుండగానే, రాకెట్ కదల్లేదు. పొగ కూడా రాలేదు.",
+   "narration_roman": "Live lo andharuu choosthundagaane, rocket kadhalledhu. Poga kuudaa raaledhu.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "the test rocket standing silent on its pad, no smoke at all, birds flying past",
+   "shots": [
+    {
+     "still": {
+      "subject": "the test rocket standing silent on its pad, no smoke at all, birds flying past",
+      "moment": "nothing moves on the pad",
+      "people": "no people visible",
+      "setting": "a coastal rocket launch pad on Sriharikota island, Andhra Pradesh: tall steel umbilical tower, flat sandy scrub, casuarina trees, the Bay of Bengal behind",
+      "weather": "humid morning, light sea haze",
+      "light": "soft morning sun through haze",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "still air, a few birds",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "తర్వాత ఇస్రో చైర్మన్ చెప్పారు. అది ఒక మానిటరింగ్ లోపం అని.",
+   "narration_roman": "Tharvaatha ISRO chairman cheppaaru. Adhi oka monitoring lopam ani.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 01.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "India Aces Crew Capsule Abort Test",
+     "source": "https://spacepolicyonline.com/?p=65810",
+     "headline": "A MONITORING ANOMALY",
+     "paragraphs": [
+      "The countdown resumed and got as far as 5 seconds before liftoff when the automated launch sequence stopped the launch."
+     ],
+     "highlight": [
+      "got as far as 5 seconds before liftoff when the automated launch sequence stopped the launch."
+     ],
+     "style": "news",
+     "outlet": "SpacePolicyOnline",
+     "date": "21 Oct 2023"
+    }
+   }
+  },
+  {
+   "narration": "లోపం కనిపెట్టారు, సరి చేశారు. కొత్త టైమ్, ఉదయం పది గంటలు.",
+   "narration_roman": "Lopam kanipettaaru, sari chesaaru. Kottha time, udhayam padhi gantalu.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "engineers at desks leaning toward one screen, one of them pointing at a single line",
+   "shots": [
+    {
+     "still": {
+      "subject": "engineers at desks leaning toward one screen, one of them pointing at a single line",
+      "moment": "the fault is found",
+      "people": "engineers in their 30s-50s in shirts, seen only from behind, faces not visible",
+      "setting": "an Indian mission control room: rows of desks with monitors showing plain curves, a big dark wall screen",
+      "weather": "still air indoors",
+      "light": "blue monitor glow and small warm desk lamps",
+      "camera": "medium shot from behind, 35 mm lens",
+      "grade": "teal shadows, warm highlights",
+      "details": "a pointing hand, coffee cups, headsets",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
+   "narration": "పది గంటలకి... ఈసారి రాకెట్ నిజంగానే పైకి లేచింది.",
+   "narration_roman": "Padhi gantalaki... eesaari rocket nijangaane paiki lechindhi.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:LVM3 M4, Chandrayaan-3 - Launch vehicle lifting off from the Second Launch Pad (SLP) of SDSC-",
+   "shots": [
+    {
+     "search": "File:LVM3 M4, Chandrayaan-3 - Launch vehicle lifting off from the Second Launch Pad (SLP) of SDSC-SHAR, Sriharikota (edit).jpg#40",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in",
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "శబ్దం కంటే వేగంగా వెళ్తూ, దాదాపు పన్నెండు కిలోమీటర్ల ఎత్తుకి చేరింది.",
+   "narration_roman": "Shabdham kante vegangaa velthuu, dhaadhaapu pannendu kilometarla etthuki cherindhi.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a slim rocket climbing fast through a thin cloud layer, a white trail behind it",
+   "shots": [
+    {
+     "still": {
+      "subject": "a slim rocket climbing fast through a thin cloud layer, a white trail behind it",
+      "moment": "faster than sound",
+      "people": "no people visible",
+      "setting": "the sky high above the Andhra Pradesh coast",
+      "weather": "clear sky with thin clouds",
+      "light": "bright morning sun",
+      "camera": "telephoto shot, 200 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "the trail, the cloud layer below",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right",
+     "label": "MACH 1.2"
+    }
+   ]
+  },
+  {
+   "narration": "అంటే మనం ఎక్కే విమానాలు ఎగిరే ఎత్తు. అక్కడే ఇంజనీర్లు కావాలని ఒక ఎమర్జెన్సీ సృష్టించారు.",
+   "narration_roman": "Ante manam ekke vimaanaalu egire etthu. Akkade engineers kaavaalani oka emergency srushtinchaaru.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a passenger jet far away at cruising height above white clouds, a thin rocket trail crossing far behind it",
+   "shots": [
+    {
+     "still": {
+      "subject": "a passenger jet far away at cruising height above white clouds, a thin rocket trail crossing far behind it",
+      "moment": "the height where jets fly",
+      "people": "no people visible",
+      "setting": "high above the clouds",
+      "weather": "clear sky",
+      "light": "bright morning sun",
+      "camera": "telephoto shot, 200 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "two contrails, the cloud sea below",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "ఎస్కేప్ మోటార్లు మండాయి. క్యాప్సూల్ రాకెట్ నుంచి దూరంగా వెళ్ళిపోయింది.",
+   "narration_roman": "Escape motors mandaayi. Capsule rocket nunchi dhooramgaa vellipoyindhi.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a white capsule with its tower pulling away from a rocket body high in the sky, small white exhaust plumes",
+   "shots": [
+    {
+     "still": {
+      "subject": "a white capsule with its tower pulling away from a rocket body high in the sky, small white exhaust plumes",
+      "moment": "the capsule escapes",
+      "people": "no people visible",
+      "setting": "the sky high above the sea",
+      "weather": "clear sky",
+      "light": "bright morning sun",
+      "camera": "telephoto shot, 200 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "a growing gap of blue sky, exhaust plumes",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left",
+     "label": "ESCAPE",
+     "label_te": "తప్పించుకుంది"
+    }
+   ]
+  },
+  {
+   "narration": "దాదాపు పదిహేడు కిలోమీటర్ల ఎత్తులో, క్యాప్సూల్ ఆ టవర్ నుంచి కూడా విడిపోయింది.",
+   "narration_roman": "Dhaadhaapu padhihedu kilometarla etthulo, capsule aa tower nunchi kuudaa vidipoyindhi.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a cone-shaped white capsule falling alone high above the sea, the empty tower flying away above it",
+   "shots": [
+    {
+     "still": {
+      "subject": "a cone-shaped white capsule falling alone high above the sea, the empty tower flying away above it",
+      "moment": "the capsule is on its own",
+      "people": "no people visible",
+      "setting": "high above the Bay of Bengal",
+      "weather": "clear sky",
+      "light": "bright morning sun",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "the tower small above, the sea far below",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "తర్వాత ఒకదాని వెనక ఒకటి, మొత్తం పది పారాచూట్లు తెరుచుకున్నాయి. క్యాప్సూల్ ఎక్కడ దిగింది?",
+   "narration_roman": "Tharvaatha okadhaani venaka okati, motham padhi paarachootlu therachukunnaayi. Capsule ekkada dhigindhi?",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a white cone-shaped capsule hanging under three huge orange-and-white main parachutes over the sea",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "a white cone-shaped capsule hanging under three huge orange-and-white main parachutes over the sea",
+      "moment": "ten parachutes, one after another",
+      "people": "no people visible",
+      "setting": "the open Bay of Bengal off the Andhra Pradesh coast, grey-blue water, low swell",
+      "weather": "warm breezy day with scattered clouds",
+      "light": "bright midday sun on the water",
+      "camera": "wide low angle, 28 mm lens",
+      "grade": "natural sea blues, realistic documentary photograph",
+      "details": "the canopies full of air, lines taut, the sea below",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right",
+     "label": "10 PARACHUTES",
+     "label_te": "పది పారాచూట్లు",
+     "clip": {
+      "t0": "the capsule hangs under three big parachutes over the sea.",
+      "t1": "the parachute cloth ripples gently in the wind.",
+      "t2": "the capsule sways a little and sinks slowly lower, the light stays steady.",
+      "camera": "slow tilt down",
+      "physics": "gentle sway, nothing tears or appears",
+      "sound": "wind in the canopies"
+     },
+     "clip_from": "still",
+     "hero": true
+    }
+   ]
+  },
+  {
+   "narration": "ఆ రోజు టెస్ట్‌లో ఏం జరిగిందో ఒక్కసారి చూడండి.",
+   "narration_roman": "Aa roju test lo em jarigindho okkasaari choodandi.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "TV-D1, 21 OCT 2023",
+     "items": [
+      {
+       "text": "శబ్దం కంటే వేగం",
+       "ok": true,
+       "at": 0.4
+      },
+      {
+       "text": "ఎస్కేప్",
+       "ok": true,
+       "at": 1.1
+      },
+      {
+       "text": "పది పారాచూట్లు",
+       "ok": true,
+       "at": 1.8
+      },
+      {
+       "text": "సముద్రంలో దిగింది",
+       "ok": true,
+       "at": 2.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "narration": "నీళ్ళని తాకేటప్పుడు దాని వేగం, సెకనుకి ఎనిమిదిన్నర మీటర్లు మాత్రమే. అంటే ఒక వేగమైన సైకిల్ అంత.",
+   "narration_roman": "Neellani thaaketappudu dhaani vegam, secanuki enimidhinnara meetarlu maathrame. Ante oka vegamaina cycle antha.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:The Crew Module, part the Crew Escape System (CES), floating back to earth under its parachut",
+   "shots": [
+    {
+     "search": "File:The Crew Module, part the Crew Escape System (CES), floating back to earth under its parachutes over the Bay of Bengal about 2.9 km from the Satish Dhawan Space Centre, Sriharikota.JPG",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out",
+     "pick": 1
+    },
+    {
+     "still": {
+      "subject": "a white capsule floating on grey-blue sea water, small waves around it",
+      "moment": "the capsule rests on the sea",
+      "people": "no people visible",
+      "setting": "the open Bay of Bengal off the Andhra Pradesh coast, grey-blue water, low swell",
+      "weather": "warm breezy day with scattered clouds",
+      "light": "bright midday sun on the water",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "natural sea blues, realistic documentary photograph",
+      "details": "white foam ring, the deflated parachute floating",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left",
+     "cue": "నీళ్ళని",
+     "clip": {
+      "t0": "the capsule floats still on the sea.",
+      "t1": "small waves lift it gently up and down.",
+      "t2": "the camera holds, the sun glints on the water and the light stays steady.",
+      "camera": "locked-off camera",
+      "physics": "gentle swell only",
+      "sound": "small waves lapping"
+     },
+     "clip_from": "still"
+    }
+   ]
+  },
+  {
+   "narration": "అది మునిగిపోకుండా లోపల తేలే బ్లాకులు పెట్టారు. ఎక్కడుందో చెప్పడానికి, ఒక లొకేషన్ ట్రాన్స్‌మిటర్ కూడా ఉంది.",
+   "narration_roman": "Adhi munigipokundaa lopala thele blocklu pettaaru. Ekkadundho cheppadaaniki, oka location transmitter kuudaa undhi.",
+   "chapter": 4,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a bright orange sea-marker dye patch spreading on blue water beside a floating white capsule",
+   "shots": [
+    {
+     "still": {
+      "subject": "a bright orange sea-marker dye patch spreading on blue water beside a floating white capsule",
+      "moment": "the capsule tells where it is",
+      "people": "no people visible",
+      "setting": "the open Bay of Bengal off the Andhra Pradesh coast, grey-blue water, low swell",
+      "weather": "warm breezy day with scattered clouds",
+      "light": "bright midday sun on the water",
+      "camera": "high angle, 35 mm lens",
+      "grade": "natural sea blues, realistic documentary photograph",
+      "details": "the orange dye, a small antenna on the capsule",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "అక్కడే ఎదురుచూస్తున్న నేవీ, దాన్ని పట్టుకుని ఒడ్డుకి తెచ్చింది.",
+   "narration_roman": "Akkade edhuruchoosthunna Navy, dhaanni pattukuni odduki thechchindhi.",
+   "chapter": 4,
+   "search": "File:Gaganyaan TV-D1 successfully secured on deck 04.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:Gaganyaan TV-D1 successfully secured on deck 04.jpg",
+   "shots": [
+    {
+     "search": "File:Gaganyaan TV-D1 successfully secured on deck 04.jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right",
+     "pick": 1
+    },
+    {
+     "search": "File:Gaganyaan TV-D1 successfully secured on deck 01.jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out",
+     "cue": "ఒడ్డుకి",
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "ఆ రోజు ఇస్రో తన వెబ్‌సైట్‌లో, చాలా సింపుల్‌గా ఒకే లైన్ రాసింది.",
+   "narration_roman": "Aa roju ISRO thana website lo, chaalaa simple gaa oke line raasindhi.",
+   "chapter": 4,
+   "search": "File:Gaganyaan TV-D1 successfully secured on deck 01.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "reveal": true,
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Gaganyaan TV-D1 Mission",
+     "source": "https://www.isro.gov.in/Gaganyaan_TV-D1_Mission.html",
+     "headline": "IT WORKED",
+     "paragraphs": [
+      "TV D1 Test Flight is accomplished. Crew Escape System performed as intended."
+     ],
+     "highlight": [
+      "Crew Escape System performed as intended."
+     ],
+     "outlet": "ISRO",
+     "date": "2023"
+    }
+   }
+  },
+  {
+   "narration": "ఆ క్యాప్సూల్ లోపల ఎవరూ లేరు. కానీ రేపు అదే చోట, మన వాళ్ళు ఉంటారు.",
+   "narration_roman": "Aa capsule lopala evaruu leru. Kaani repu adhe chota, mana vaallu untaaru.",
+   "chapter": 4,
+   "search": "File:Gaganyaan TV-D1 successfully secured on deck 01.jpg#25",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:Gaganyaan TV-D1 successfully secured on deck 01.jpg#25",
+   "shots": [
+    {
+     "search": "File:Gaganyaan TV-D1 successfully secured on deck 01.jpg#25",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left",
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "మీతో ఒక్క చిన్న మాట. స్పేస్, హిస్టరీ, సైన్స్, మన గుడులు... ఇలాంటి నాలెడ్జ్ మీకూ, మీ పిల్లలకీ ఉపయోగపడుతుంది. నచ్చితే ప్లీజ్, ఒక లైక్ చేయండి. సబ్‌స్క్రైబ్ చేసుకుని మన ఫ్యామిలీలోకి రండి.",
+   "narration_roman": "Meetho okka chinna maata. Space, History, Science, Mana gudulu... ilaanti knowledge meekuu, mee pillalakii upayogapaduthundi. Nachithe please, oka like cheyandi. Subscribe chesukuni mana family loki randi.",
+   "chapter": 4,
+   "search": "Palm-leaf manuscript",
+   "visual_type": "ai_image",
+   "visual": "a brass telescope under a starry sky near an old stone temple, no people",
+   "shots": [
+    {
+     "still": {
+      "subject": "a brass telescope on a tripod pointing at a sky full of stars above an old stone temple",
+      "moment": "the Milky Way glows over the temple tower",
+      "people": "no people visible",
+      "setting": "a quiet rocky hilltop in Andhra Pradesh at night, an old South Indian stone temple on the next hill",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, weathered granite, tiny oil lamps glowing at the temple",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
+     },
+     "motion": "zoom_in",
+     "label": "JOIN OUR FAMILY"
+    },
+    {
+     "still": {
+      "subject": "a brass compass, a palm-leaf manuscript, a small stone temple model and a globe together on a desk",
+      "moment": "the lamp lights them one beside the other",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "fine brass scratches, dry palm-leaf edges, dust in the lamp light",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "ఇంకో మాట. ఈ వీడియోని మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో షేర్ చేయండి. మన అసలు చరిత్ర మన వాళ్ళందరికీ తెలియాలి. మన మూలాల్ని మనం మర్చిపోకూడదు.",
+   "narration_roman": "Inko maata. Ee video ni mee WhatsApp status lo, Insta, Facebook storyllo share cheyandi. Mana asalu charithra mana vaallandharikii theliyaali. Mana moolaalni manam marchipokoodadhu.",
+   "chapter": 4,
+   "search": "Banyan tree roots India",
+   "visual_type": "ai_image",
+   "visual": "a great old banyan tree and its roots in red soil, no people",
+   "shots": [
+    {
+     "search": "File:A tree with it's prodigious wealth.jpg#20",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
+    },
+    {
+     "search": "File:An old Banyan tree near Kummaripalem 01.jpg#14",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
+    }
+   ],
+   "cta": true
+  },
+  {
+   "narration": "మీ మనసులో మాట కామెంట్‌లో రాయండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలన్నీ డిస్క్రిప్షన్‌లో ఉన్నాయి. ఇక కథలోకి వెళ్దాం.",
+   "narration_roman": "Mee manasulo maata comment lo raayandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalannii description lo unnaayi. Ika kathaloki veldaam.",
+   "chapter": 4,
+   "search": "Old books library",
+   "visual_type": "ai_image",
+   "visual": "a glowing phone beside a glass of tea, then a desk with books and research papers, no people",
+   "shots": [
+    {
+     "still": {
+      "subject": "a phone lying on a desk beside a glass of tea, its screen a plain soft glow",
+      "moment": "the phone lights up in the quiet room",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "steam rising from the tea, a closed notebook, warm reflections on the wood",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
+     },
+     "motion": "zoom_in"
+    },
+    {
+     "still": {
+      "subject": "a stack of old books, research papers and an open notebook with a pen on a desk",
+      "moment": "the evidence behind the story lies ready to read",
+      "people": "no people visible",
+      "setting": "a wooden study desk in a modern Telugu home at night, present day, bookshelf behind",
+      "weather": "calm clear night",
+      "light": "warm lamp light with soft shadows",
+      "camera": "eye level, 35 mm lens, shallow depth of field",
+      "grade": "warm amber, cosy documentary look",
+      "details": "worn book spines without readable words, paper clips, a magnifying glass",
+      "avoid": "people, family, faces, hands, text, letters, logos, app icons, watermarks"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "cta": true,
+   "seed_beat": 78
+  },
+  {
+   "narration": "ఒక హెలికాప్టర్ క్యాప్సూల్‌ని ఆకాశంలోంచి వదిలేసింది. పారాచూట్ల కోసం ఇస్రో చేసిన వింత టెస్ట్ ఇది.",
+   "narration_roman": "Oka helicopter capsule ni aakaashamlonchi vadhilesindhi. Paarachootla kosam ISRO chesina vintha test idhi.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "the twin-rotor helicopter climbing with the capsule swinging gently below it",
+   "shots": [
+    {
+     "still": {
+      "subject": "the twin-rotor helicopter climbing with the capsule swinging gently below it",
+      "moment": "carrying almost five tonnes",
+      "people": "no people visible",
+      "setting": "the open Bay of Bengal off the Andhra Pradesh coast, grey-blue water, low swell",
+      "weather": "warm breezy day with scattered clouds",
+      "light": "bright midday sun on the water",
+      "camera": "telephoto shot, 135 mm lens",
+      "grade": "natural sea blues, realistic documentary photograph",
+      "details": "the cable taut, the capsule small below",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in",
+     "clip": {
+      "t0": "the helicopter hangs in the sky with the capsule below it on a cable.",
+      "t1": "the capsule sways gently on the cable.",
+      "t2": "the camera holds as the helicopter moves very slowly to the right, the light stays steady.",
+      "camera": "slow pan right",
+      "physics": "steady flight, nothing falls yet",
+      "sound": "deep rotor thump"
+     },
+     "clip_from": "still"
+    }
+   ],
+   "seed_beat": 77
+  },
+  {
+   "narration": "ట్వంటీ ట్వంటీ ఫైవ్ ఆగస్ట్. ఎయిర్ ఫోర్స్ చినూక్ హెలికాప్టర్ పైకి లేచింది. కింద, దాదాపు నాలుగు పాయింట్ ఎనిమిది టన్నుల డమ్మీ క్యాప్సూల్.",
+   "narration_roman": "Twenty twenty five August. Air Force Chinook helicopter paiki lechindhi. Kindha, dhaadhaapu naalugu point enimidhi tannula dummy capsule.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "ISRO accomplishes first Integrated Air Drop Test for Gaganyaan Missions successfully",
+     "source": "https://www.isro.gov.in/Integrated_Air_Drop_Test_for_Gaganyaan_Missions.html",
+     "headline": "DROPPED FROM 3 KM",
+     "paragraphs": [
+      "In IADT-01, the simulated Crew module (~4.8 t) with Parachute system was released from an altitude of about 3 km using Indian Air Force's Chinook Heavy lift helicopter."
+     ],
+     "highlight": [
+      "released from an altitude of about 3 km"
+     ],
+     "outlet": "ISRO",
+     "date": "24 Aug 2025"
+    }
+   },
+   "seed_beat": 78
+  },
+  {
+   "narration": "మూడు కిలోమీటర్ల ఎత్తు నుంచి, దాన్ని కిందకి వదిలేశారు. అంటే చార్మినార్‌ని యాభై సార్లకి పైగా పేర్చినంత ఎత్తు.",
+   "narration_roman": "Moodu kilometarla etthu nunchi, dhaanni kindhaki vadhilesaaru. Ante Charminar ni yaabhai saarlaki paigaa perchinantha etthu.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a white capsule falling free in the sky just after release, a helicopter small above it",
+   "shots": [
+    {
+     "still": {
+      "subject": "a white capsule falling free in the sky just after release, a helicopter small above it",
+      "moment": "the capsule is let go",
+      "people": "no people visible",
+      "setting": "the open Bay of Bengal off the Andhra Pradesh coast, grey-blue water, low swell",
+      "weather": "clear sky",
+      "light": "bright midday sun on the water",
+      "camera": "low angle telephoto, 200 mm lens",
+      "grade": "natural sea blues, realistic documentary photograph",
+      "details": "clear sky, the empty cable above",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "seed_beat": 79
+  },
+  {
+   "narration": "అందులో ఒక్కో మెయిన్ పారాచూట్ వెడల్పు ఇరవై ఐదు మీటర్లు. అంటే ఒక క్రికెట్ పిచ్ కంటే ఎక్కువ.",
+   "narration_roman": "Andhulo okko main paarachoot vedalpu iravai aidhu meetarlu. Ante oka cricket pitch kante ekkuva.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "one huge orange-and-white parachute canopy fully open seen from right below",
+   "shots": [
+    {
+     "still": {
+      "subject": "one huge orange-and-white parachute canopy fully open seen from right below",
+      "moment": "how big one parachute is",
+      "people": "no people visible",
+      "setting": "the open Bay of Bengal off the Andhra Pradesh coast, grey-blue water, low swell",
+      "weather": "warm breezy day with scattered clouds",
+      "light": "bright midday sun on the water",
+      "camera": "low angle, 24 mm lens",
+      "grade": "natural sea blues, realistic documentary photograph",
+      "details": "the canopy panels, the lines meeting at the centre",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out",
+     "label": "25 METRES",
+     "label_te": "ఇరవై ఐదు మీటర్లు"
+    }
+   ],
+   "seed_beat": 80
+  },
+  {
+   "narration": "పారాచూట్లు వరుసగా తెరుచుకున్నాయి. క్యాప్సూల్ సముద్రంలో క్షేమంగా దిగింది.",
+   "narration_roman": "Paarachootlu varusagaa therachukunnaayi. Capsule samudhramlo kshemangaa dhigindhi.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:The Crew Module, part the Crew Escape System (CES), floating back to earth under its parachut",
+   "shots": [
+    {
+     "search": "File:The Crew Module, part the Crew Escape System (CES), floating back to earth under its parachutes over the Bay of Bengal about 2.9 km from the Satish Dhawan Space Centre, Sriharikota.JPG#10",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left",
+     "pick": 1
+    }
+   ],
+   "seed_beat": 81
+  },
+  {
+   "narration": "తర్వాత దాన్ని ఒక నేవీ షిప్‌లో చెన్నై పోర్ట్‌కి తీసుకెళ్ళారు.",
+   "narration_roman": "Tharvaatha dhaanni oka Navy ship lo Chennai port ki theesukellaaru.",
+   "chapter": 5,
+   "search": "File:Gaganyaan TV-D1 successfully secured on deck 04.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:Gaganyaan TV-D1 successfully secured on deck 04.jpg",
+   "shots": [
+    {
+     "footage": "ship sea",
+     "search": "File:Gaganyaan TV-D1 successfully secured on deck 04.jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in",
+     "footage_pick": 1,
+     "pick": 1
+    }
+   ],
+   "seed_beat": 82
+  },
+  {
+   "narration": "ఇలాంటి ఎయిర్ డ్రాప్ టెస్టులు రెండు అయిపోయాయని మంత్రి చెప్పారు. ఇదంతా ఎవరి కోసం?",
+   "narration_roman": "Ilaanti air drop testulu rendu ayipoyaayani manthri cheppaaru. Idhantha evari kosam?",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Development activities for Gaganyaan mission",
+     "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2291083",
+     "headline": "TWO AIR DROPS DONE",
+     "paragraphs": [
+      "Integrated Air Drop Test- 01 (IADT-01) and Integrated Air Drop Test- 02 (IADT-02) with simulated Crew Module for validation of deceleration system have been completed successfully."
+     ],
+     "highlight": [
+      "have been completed successfully."
+     ],
+     "outlet": "PIB",
+     "date": "29 Jul 2026"
+    }
+   },
+   "seed_beat": 83
+  },
+  {
+   "narration": "జవాబు, నలుగురు ఎయిర్ ఫోర్స్ పైలట్లు. వాళ్ళే మన మొదటి ఆస్ట్రోనాట్స్ అవ్వబోతున్నారు.",
+   "narration_roman": "Javaabu, naluguru Air Force pilotlu. Vaalle mana modhati astronauts avvabothunnaaru.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "four Indian Air Force pilots in blue flight suits walking away down a long corridor, seen only from behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "four Indian Air Force pilots in blue flight suits walking away down a long corridor, seen only from behind",
+      "moment": "four pilots who wait",
+      "people": "pilots in blue flight suits seen only from behind, faces not visible",
+      "setting": "an Indian astronaut training hall in Bengaluru: a capsule simulator, padded mats, a centrifuge arm in the back",
+      "weather": "still air indoors",
+      "light": "even white overhead light",
+      "camera": "wide shot from behind, 28 mm lens",
+      "grade": "natural colours, realistic documentary photograph",
+      "details": "four shadows on the floor, helmets in their hands",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right",
+     "label": "FOUR PILOTS",
+     "label_te": "నలుగురు పైలట్లు"
+    }
+   ],
+   "seed_beat": 84
+  },
+  {
+   "narration": "ట్వంటీ ట్వంటీ ఫోర్ ఫిబ్రవరిలో, తిరువనంతపురంలో వాళ్ళ పేర్లని దేశానికి చెప్పారు.",
+   "narration_roman": "Twenty twenty four February lo, Thiruvananthapuram lo vaalla perlani dheshaaniki cheppaaru.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a large auditorium stage with a blue backdrop and an empty row of four chairs under spotlights",
+   "shots": [
+    {
+     "still": {
+      "subject": "a large auditorium stage with a blue backdrop and an empty row of four chairs under spotlights",
+      "moment": "the names are told to the country",
+      "people": "reporters and officials in their 30s-50s in shirts and saris, seen only from behind, faces not visible",
+      "setting": "a 2020 conference hall in Bengaluru: a long desk with a white cloth, microphones, rows of chairs, a plain blue backdrop",
+      "weather": "still air indoors",
+      "light": "bright even stage lights",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "natural colours, realistic news photograph",
+      "details": "four empty chairs, spotlights, audience heads in darkness",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out"
+    }
+   ],
+   "seed_beat": 85
+  },
+  {
+   "narration": "ప్రశాంత్ బాలకృష్ణన్ నాయర్, అజిత్ కృష్ణన్, అంగద్ ప్రతాప్, శుభాంశు శుక్లా.",
+   "narration_roman": "Prasanth Balakrishnan Nair, Ajit Krishnan, Angad Prathap, Shubhanshu Shukla.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 01.jpg",
+   "visual_type": "ai_image",
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "GAGANYAAN ASTRONAUT-DESIGNATES",
+     "items": [
+      {
+       "text": "ప్రశాంత్ బాలకృష్ణన్ నాయర్",
+       "ok": true,
+       "at": 0.5
+      },
+      {
+       "text": "అజిత్ కృష్ణన్",
+       "ok": true,
+       "at": 1.3
+      },
+      {
+       "text": "అంగద్ ప్రతాప్",
+       "ok": true,
+       "at": 2.1
+      },
+      {
+       "text": "శుభాంశు శుక్లా",
+       "ok": true,
+       "at": 2.9
+      }
+     ]
+    }
+   },
+   "seed_beat": 86
+  },
+  {
+   "narration": "ప్రధాని వాళ్ళ యూనిఫామ్ మీద, ఆస్ట్రోనాట్ వింగ్స్ బ్యాడ్జ్‌లు పెట్టారు.",
+   "narration_roman": "Pradhaani vaalla uniform meedha, astronaut wings badgelu pettaaru.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a golden wings badge pinned on a blue flight suit chest, close up",
+   "shots": [
+    {
+     "still": {
+      "subject": "a golden wings badge pinned on a blue flight suit chest, close up",
+      "moment": "the wings on the uniform",
+      "people": "pilots in blue flight suits seen only from behind, faces not visible",
+      "setting": "an Indian astronaut training hall in Bengaluru: a capsule simulator, padded mats, a centrifuge arm in the back",
+      "weather": "still air indoors",
+      "light": "even white overhead light",
+      "camera": "macro close-up, 100 mm lens",
+      "grade": "natural colours, realistic documentary photograph",
+      "details": "fabric weave, the shiny pin",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "seed_beat": 87
+  },
+  {
+   "narration": "బెంగళూరులో వాళ్ళ కోసం ఒక ఆస్ట్రోనాట్ ట్రైనింగ్ సెంటర్ ఉంది. అక్కడ యోగా కూడా ట్రైనింగ్‌లో భాగమే.",
+   "narration_roman": "Bengaluru lo vaalla kosam oka astronaut training center undhi. Akkada yoga kuudaa training lo bhaagame.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a quiet training hall with blue yoga mats laid in a row beside a capsule simulator",
+   "shots": [
+    {
+     "still": {
+      "subject": "a quiet training hall with blue yoga mats laid in a row beside a capsule simulator",
+      "moment": "even yoga is training",
+      "people": "pilots in blue flight suits seen only from behind, faces not visible",
+      "setting": "an Indian astronaut training hall in Bengaluru: a capsule simulator, padded mats, a centrifuge arm in the back",
+      "weather": "still air indoors",
+      "light": "even white overhead light",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "natural colours, realistic documentary photograph",
+      "details": "four rolled mats, the simulator hatch",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in"
+    }
+   ],
+   "seed_beat": 88
+  },
+  {
+   "narration": "రష్యాలో కూడా వాళ్ళు స్పేస్ ఫ్లైట్ ట్రైనింగ్ పూర్తి చేశారు.",
+   "narration_roman": "Russia lo kuudaa vaallu space flight training poorthi chesaaru.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a snowy training ground outside a large grey building, footprints in fresh snow",
+   "shots": [
+    {
+     "still": {
+      "subject": "a snowy training ground outside a large grey building, footprints in fresh snow",
+      "moment": "training in the Russian winter",
+      "people": "no people visible",
+      "setting": "a cosmonaut training centre near Moscow in winter",
+      "weather": "cold winter morning, light snow",
+      "light": "flat grey winter light",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "cold natural colours",
+      "details": "fresh snow, bare birch trees",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "seed_beat": 89
+  },
+  {
+   "narration": "వాళ్ళలో శుభాంశు శుక్లా, ట్వంటీ ట్వంటీ ఫైవ్‌లో ఇంటర్నేషనల్ స్పేస్ స్టేషన్‌కి వెళ్ళి వచ్చారు.",
+   "narration_roman": "Vaallalo Shubhanshu Shukla, twenty twenty five lo International Space Station ki velli vachchaaru.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "the International Space Station seen against the curved Earth, solar panels shining",
+   "shots": [
+    {
+     "still": {
+      "subject": "the International Space Station seen against the curved Earth, solar panels shining",
+      "moment": "the station he reached",
+      "people": "no people visible",
+      "setting": "low Earth orbit about 400 km up, the curved Earth below with clouds and the Indian coastline, thin blue air line",
+      "weather": "no air, perfectly still vacuum",
+      "light": "hard white sunlight from one side, deep black space",
+      "camera": "wide shot, 35 mm lens",
+      "grade": "natural Earth colours, realistic space photograph",
+      "details": "the long solar wings, thin blue air line",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out",
+     "label": "18 DAYS",
+     "label_te": "పద్దెనిమిది రోజులు"
+    }
+   ],
+   "seed_beat": 90
+  },
+  {
+   "narration": "అక్కడికి వెళ్ళిన మొదటి ఇండియన్ ఆయనే.",
+   "narration_roman": "Akkadiki vellina modhati Indian aayane.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "the station's long solar panels catching the sun above a dark Earth",
+   "shots": [
+    {
+     "still": {
+      "subject": "the station's long solar panels catching the sun above a dark Earth",
+      "moment": "the first Indian there",
+      "people": "no people visible",
+      "setting": "low Earth orbit about 400 km up, the curved Earth below with clouds and the Indian coastline, thin blue air line",
+      "weather": "no air, perfectly still vacuum",
+      "light": "hard white sunlight from one side, deep black space",
+      "camera": "telephoto shot, 135 mm lens",
+      "grade": "natural Earth colours, realistic space photograph",
+      "details": "solar panels gleaming, city lights below",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "seed_beat": 91
+  },
+  {
+   "narration": "పద్దెనిమిది రోజులు అక్కడే ఉండి, మన సైంటిస్ట్స్ పంపిన ఏడు ఎక్స్‌పెరిమెంట్స్ చేశారు.",
+   "narration_roman": "Padhdhenimidhi rojulu akkade undi, mana scientists pampina edu experiments chesaaru.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "small clear experiment boxes with green algae and seed trays strapped to a white station wall",
+   "shots": [
+    {
+     "still": {
+      "subject": "small clear experiment boxes with green algae and seed trays strapped to a white station wall",
+      "moment": "seven Indian experiments",
+      "people": "no people visible",
+      "setting": "inside a space station lab module, white padded walls",
+      "weather": "no air movement",
+      "light": "soft white panel light",
+      "camera": "tight close-up, 85 mm lens",
+      "grade": "clean natural colours, realistic photograph",
+      "details": "green algae in a small bag, tiny sprouts",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in"
+    }
+   ],
+   "seed_beat": 92
+  },
+  {
+   "narration": "కానీ అది అమెరికా కంపెనీ క్యాప్సూల్‌లో. మన సొంత క్యాప్సూల్‌లో కాదు.",
+   "narration_roman": "Kaani adhi America company capsule lo. Mana sontha capsule lo kaadhu.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg#60",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:TV-D1 mission stacking operations 08.jpg#60",
+   "shots": [
+    {
+     "search": "File:TV-D1 mission stacking operations 08.jpg#60",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right",
+     "pick": 1
+    }
+   ],
+   "seed_beat": 93
+  },
+  {
+   "narration": "మన గడ్డ మీద నుంచి, మన రాకెట్‌లో, మన వాళ్ళు... అదే గగన్‌యాన్ కల.",
+   "narration_roman": "Mana gadda meedha nunchi, mana rocket lo, mana vaallu... adhe Gaganyaan kala.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:02 GSLV Mk III D2 with GSAT-29 on Second Launch Pad of Satish Dhawan Space Centre, Sriharikot",
+   "shots": [
+    {
+     "search": "File:02 GSLV Mk III D2 with GSAT-29 on Second Launch Pad of Satish Dhawan Space Centre, Sriharikota (SDSC SHAR).jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out",
+     "pick": 1
+    }
+   ],
+   "seed_beat": 94
+  },
+  {
+   "narration": "ప్లాన్ ఇది. ముగ్గురు ఆస్ట్రోనాట్స్, నాలుగు వందల కిలోమీటర్ల ఎత్తు, మూడు రోజులు.",
+   "narration_roman": "Plan idhi. Mugguru astronauts, naalugu vandhala kilometarla etthu, moodu rojulu.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "GAGANYAAN PLAN",
+     "items": [
+      {
+       "text": "ముగ్గురు ఆస్ట్రోనాట్స్",
+       "ok": true,
+       "at": 0.5
+      },
+      {
+       "text": "నాలుగు వందల కిలోమీటర్లు",
+       "ok": true,
+       "at": 1.4
+      },
+      {
+       "text": "మూడు రోజులు",
+       "ok": true,
+       "at": 2.3
+      },
+      {
+       "text": "మన సముద్రంలో ల్యాండింగ్",
+       "ok": true,
+       "at": 3.1
+      }
+     ]
+    }
+   },
+   "callout": "400 KM",
+   "callout_sub": "ORBIT, 3 DAYS",
+   "seed_beat": 95
+  },
+  {
+   "narration": "నాలుగు వందల కిలోమీటర్లు అంటే, మన రోడ్ మీద దాదాపు ఆరు గంటల జర్నీ. కానీ ఇది నిలువుగా పైకి.",
+   "narration_roman": "Naalugu vandhala kilometarlu ante, mana road meedha dhaadhaapu aaru gantala journey. Kaani idhi niluvugaa paiki.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "an APSRTC-style bus on a long empty highway at dawn, the road running straight to the horizon",
+   "shots": [
+    {
+     "still": {
+      "subject": "an APSRTC-style bus on a long empty highway at dawn, the road running straight to the horizon",
+      "moment": "six hours of road",
+      "people": "no people visible",
+      "setting": "a highway through Andhra Pradesh farmland",
+      "weather": "clear dawn",
+      "light": "soft dawn light",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "warm natural colours, realistic photograph",
+      "details": "the long straight road, paddy fields on both sides",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left"
+    },
+    {
+     "still": {
+      "subject": "the curved Earth from 400 km up, a thin blue line of air on the edge",
+      "moment": "the same distance, straight up",
+      "people": "no people visible",
+      "setting": "low Earth orbit about 400 km up, the curved Earth below with clouds and the Indian coastline, thin blue air line",
+      "weather": "no air, perfectly still vacuum",
+      "light": "hard white sunlight from one side, deep black space",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "natural Earth colours, realistic space photograph",
+      "details": "clouds over India below",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in",
+     "cue": "నిలువుగా"
+    }
+   ],
+   "seed_beat": 96
+  },
+  {
+   "narration": "దీని కోసం ప్రభుత్వం, ఇరవై వేల నూట తొంభై మూడు కోట్ల రూపాయలు ఆమోదించింది.",
+   "narration_roman": "Dheeni kosam prabhuthvam, iravai vela noota thombhai moodu kotla roopaayalu aamodhinchindhi.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a neat stack of closed government files tied with red ribbon on a wooden desk",
+   "shots": [
+    {
+     "still": {
+      "subject": "a neat stack of closed government files tied with red ribbon on a wooden desk",
+      "moment": "a big budget",
+      "people": "no people visible",
+      "setting": "a Delhi government office",
+      "weather": "still air indoors",
+      "light": "soft window light",
+      "camera": "tight close-up, 85 mm lens",
+      "grade": "natural colours",
+      "details": "red cloth ribbon, a brass paperweight",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right",
+     "label": "₹20,193 CRORE",
+     "label_te": "ఇరవై వేల కోట్లు"
+    }
+   ],
+   "seed_beat": 97
+  },
+  {
+   "narration": "అంటే ఎనిమిది మిషన్లకి కలిపి. ఒక్కో మిషన్‌కి సగటున దాదాపు రెండు వేల ఐదు వందల కోట్లు.",
+   "narration_roman": "Ante enimidhi missions ki kalipi. Okko mission ki sagatuna dhaadhaapu rendu vela aidhu vandhala kotlu.",
+   "chapter": 5,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:LVM3 M4, Chandrayaan-3 - Launch vehicle lifting off from the Second Launch Pad (SLP) of SDSC-",
+   "shots": [
+    {
+     "search": "File:LVM3 M4, Chandrayaan-3 - Launch vehicle lifting off from the Second Launch Pad (SLP) of SDSC-SHAR, Sriharikota (edit).jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out",
+     "pick": 1
+    }
+   ],
+   "seed_beat": 98
+  },
+  {
+   "narration": "ఇప్పుడు మళ్ళీ మన రోబో దగ్గరికి వద్దాం. ఆ నలుగురి కంటే ముందు, వ్యోమమిత్ర వెళ్ళాలి.",
+   "narration_roman": "Ippudu malli mana robot dhaggariki vaddhaam. Aa naluguri kante mundhu, Vyommitra vellaali.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, ",
+   "shots": [
+    {
+     "still": {
+      "subject": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, light-blue uniform top, sitting in the capsule seat, its face turned up toward the hatch",
+      "moment": "the robot's turn comes first",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "low angle, 28 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "the closed hatch above, soft lamps",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "seed_beat": 99
+  },
+  {
+   "narration": "ఆ ఫ్లైట్ పేరు జీ వన్. మనిషి లేకుండా గగన్‌యాన్ చేసే మొదటి ఫ్లైట్.",
+   "narration_roman": "Aa flight peru G one. Manishi lekundaa Gaganyaan chese modhati flight.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg#30",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:TV-D1 mission stacking operations 08.jpg#30",
+   "shots": [
+    {
+     "search": "File:TV-D1 mission stacking operations 08.jpg#30",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in",
+     "pick": 1
+    },
+    {
+     "search": "File:TV-D1 mission stacking operations 01.jpg#40",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right",
+     "cue": "మొదటి",
+     "pick": 1
+    }
+   ],
+   "seed_beat": 100
+  },
+  {
+   "narration": "దాని కోసం ఇస్రో పెద్ద రాకెట్ ఎల్ వీ ఎం త్రీని, మనుషుల్ని మోసేలా మళ్ళీ తీర్చిదిద్దింది.",
+   "narration_roman": "Dhaani kosam ISRO peddha rocket LVM three ni, manushulni mosela malli theerchidhiddhindhi.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:02 GSLV Mk III D2 with GSAT-29 on Second Launch Pad of Satish Dhawan Space Centre, Sriharikot",
+   "shots": [
+    {
+     "search": "File:02 GSLV Mk III D2 with GSAT-29 on Second Launch Pad of Satish Dhawan Space Centre, Sriharikota (SDSC SHAR).jpg#30",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out",
+     "pick": 1
+    },
+    {
+     "footage": "night clouds",
+     "search": "File:02 GSLV Mk III D2 with GSAT-29 on Second Launch Pad of Satish Dhawan Space Centre, Sriharikota (SDSC SHAR).jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left",
+     "cue": "మనుషుల్ని",
+     "footage_pick": 1,
+     "pick": 1
+    }
+   ],
+   "seed_beat": 101
+  },
+  {
+   "narration": "రాకెట్ అన్ని స్టేజెస్, ఎస్కేప్ మోటార్లు రెడీ అని ప్రభుత్వం పార్లమెంట్‌లో చెప్పింది.",
+   "narration_roman": "Rocket anni stages, escape motors ready ani prabhuthvam Parliament lo cheppindhi.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "rocket stage segments lying on transport cradles in a huge assembly building",
+   "shots": [
+    {
+     "still": {
+      "subject": "rocket stage segments lying on transport cradles in a huge assembly building",
+      "moment": "the stages are ready",
+      "people": "no people visible",
+      "setting": "a tall rocket assembly building at Sriharikota",
+      "weather": "still air indoors",
+      "light": "even white hangar light",
+      "camera": "wide shot, 24 mm lens",
+      "grade": "natural colours, realistic photograph",
+      "details": "steel cradles, white segments",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in"
+    }
+   ],
+   "seed_beat": 102
+  },
+  {
+   "narration": "మరి ఎప్పుడు? ట్వంటీ ట్వంటీ సిక్స్ డిసెంబర్ ట్వంటీ థర్డ్‌న, మంత్రి లోక్‌సభలో రాసిన జవాబులో చెప్పారు.",
+   "narration_roman": "Mari eppudu? Twenty twenty six December twenty third na, manthri Lok Sabha lo raasina javaabulo cheppaaru.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a written reply sheet on a desk in a parliament office, text blurred, a pen beside it",
+   "shots": [
+    {
+     "still": {
+      "subject": "a written reply sheet on a desk in a parliament office, text blurred, a pen beside it",
+      "moment": "the written answer",
+      "people": "no people visible",
+      "setting": "a parliament office",
+      "weather": "still air indoors",
+      "light": "soft desk lamp",
+      "camera": "tight close-up, 85 mm lens",
+      "grade": "natural colours",
+      "details": "blurred lines, a fountain pen",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "seed_beat": 103
+  },
+  {
+   "narration": "జీ వన్ టార్గెట్, ట్వంటీ ట్వంటీ సెవెన్ మొదటి మూడు నెలలు. కచ్చితమైన రోజు అప్పటికి చెప్పలేదు.",
+   "narration_roman": "G one target, twenty twenty seven modhati moodu nelalu. Kachchithamaina roju appatiki cheppaledhu.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "reveal": true,
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "India’s First Human Space Mission Gaganyaan Scheduled for 2028: Jitendra Singh",
+     "source": "https://ddindia.co.in/2026/12/indias-first-human-space-mission-gaganyaan-scheduled-for-2028-jitendra-singh/",
+     "headline": "TARGET: FIRST QUARTER OF 2027",
+     "paragraphs": [
+      "India’s first human spaceflight mission, Gaganyaan, is scheduled for 2028, with the first uncrewed experimental mission targeted for the first quarter of 2027, Union Minister of State for the Prime Minister’s Office Jitendra Singh informed the Lok Sabha on Wednesday."
+     ],
+     "highlight": [
+      "with the first uncrewed experimental mission targeted for the first quarter of 2027"
+     ],
+     "style": "news",
+     "outlet": "DD India",
+     "date": "23 Dec 2026"
+    }
+   },
+   "seed_beat": 104
+  },
+  {
+   "narration": "దాని తర్వాత ఇంకో రెండు, మనిషి లేని ఫ్లైట్లు. జీ టూ, జీ త్రీ.",
+   "narration_roman": "Dhaani tharvaatha inko rendu, manishi leni flightlu. G two, G three.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:LVM3 M4, Chandrayaan-3 - Launch vehicle lifting off from the Second Launch Pad (SLP) of SDSC-",
+   "shots": [
+    {
+     "search": "File:LVM3 M4, Chandrayaan-3 - Launch vehicle lifting off from the Second Launch Pad (SLP) of SDSC-SHAR, Sriharikota (edit).jpg#20",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out",
+     "pick": 1
+    }
+   ],
+   "seed_beat": 105
+  },
+  {
+   "narration": "అవి కూడా బాగా జరిగితేనే, మనుషులతో మొదటి ఫ్లైట్ హెచ్ వన్. టార్గెట్, ట్వంటీ ట్వంటీ ఎయిట్.",
+   "narration_roman": "Avi kuudaa baagaa jarigithene, manushulatho modhati flight H one. Target, twenty twenty eight.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "four empty padded seats in a capsule with helmets resting on them",
+   "shots": [
+    {
+     "still": {
+      "subject": "four empty padded seats in a capsule with helmets resting on them",
+      "moment": "the seats for the crew",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "medium wide shot, 35 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "four helmets, straps ready",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left",
+     "label": "H1: 2028"
+    }
+   ],
+   "seed_beat": 106
+  },
+  {
+   "narration": "ఇంత నెమ్మదిగా ఎందుకు? ఎందుకంటే ఇక్కడ ఒక్క చిన్న తప్పుకి, మనిషి ప్రాణమే ధర.",
+   "narration_roman": "Intha nemmadhigaa endhuku? Endhukante ikkada okka chinna thappuki, manishi praaname dhara.",
+   "chapter": 6,
+   "search": "File:Gaganyaan TV-D1 successfully secured on deck 04.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:Gaganyaan TV-D1 successfully secured on deck 04.jpg",
+   "shots": [
+    {
+     "footage": "sea waves",
+     "search": "File:Gaganyaan TV-D1 successfully secured on deck 04.jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in",
+     "footage_pick": 1,
+     "pick": 1
+    }
+   ],
+   "seed_beat": 107
+  },
+  {
+   "narration": "ఇప్పుడు ఆ రోజుని ఒక్కసారి ఊహించండి. క్యాప్సూల్ లోపల, వ్యోమమిత్ర ఒంటరిగా కూర్చుని ఉంది.",
+   "narration_roman": "Ippudu aa rojuni okkasaari oohinchandi. Capsule lopala, Vyommitra ontarigaa koorchuni undhi.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, ",
+   "shots": [
+    {
+     "still": {
+      "subject": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, light-blue uniform top, alone in a dim capsule, strapped into the seat, panel lamps around it",
+      "moment": "alone in the capsule before launch",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "medium shot, 35 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "straps, lamps, the closed hatch",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right",
+     "label": "ALONE",
+     "label_te": "ఒంటరిగా"
+    }
+   ],
+   "seed_beat": 108
+  },
+  {
+   "narration": "రాకెట్ మండుతుంది. క్యాప్సూల్ మొత్తం వణుకుతుంది. ప్యానెల్ మీద లైట్లు వెలుగుతాయి.",
+   "narration_roman": "Rocket manduthundhi. Capsule motham vanukuthundhi. Panel meedha lightlu veluguthaayi.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a capsule control panel with many small lamps lit green and amber, a loose strap blurred by shaking",
+   "shots": [
+    {
+     "still": {
+      "subject": "a capsule control panel with many small lamps lit green and amber, a loose strap blurred by shaking",
+      "moment": "the cabin shakes",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "tight close-up, 85 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "motion blur on the strap, steady lamps",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out"
+    }
+   ],
+   "seed_beat": 109
+  },
+  {
+   "narration": "లోపల వేడి ఎంత, గాలి ఒత్తిడి ఎంత, ఏ సిస్టమ్ ఎలా పని చేస్తోంది... అది కిందకి చెప్తూనే ఉంటుంది.",
+   "narration_roman": "Lopala vedi entha, gaali otthidi entha, e system elaa pani chesthondhi... adhi kindhaki chepthoone untundhi.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "WHAT VYOMMITRA REPORTS",
+     "items": [
+      {
+       "text": "లోపల వేడి",
+       "ok": true,
+       "at": 0.6
+      },
+      {
+       "text": "గాలి ఒత్తిడి",
+       "ok": true,
+       "at": 1.6
+      },
+      {
+       "text": "సిస్టమ్స్ పని తీరు",
+       "ok": true,
+       "at": 2.8
+      }
+     ]
+    }
+   },
+   "seed_beat": 110
+  },
+  {
+   "narration": "ఇస్రో సైంటిస్ట్ చెప్పినట్టే, అది ఎప్పుడూ కమాండ్ సెంటర్‌తో టచ్‌లోనే ఉంటుంది.",
+   "narration_roman": "ISRO scientist cheppinatte, adhi eppuduu command center tho touch lone untundhi.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a large ground station dish antenna pointing up at a clear evening sky",
+   "shots": [
+    {
+     "still": {
+      "subject": "a large ground station dish antenna pointing up at a clear evening sky",
+      "moment": "always in touch",
+      "people": "no people visible",
+      "setting": "a ground station on the edge of an Indian city",
+      "weather": "clear evening",
+      "light": "soft dusk light",
+      "camera": "low angle, 24 mm lens",
+      "grade": "natural colours, realistic photograph",
+      "details": "the big dish, a thin crescent moon",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "seed_beat": 111
+  },
+  {
+   "narration": "ఆ కమాండ్ సెంటర్‌కి కూడా ఒక పేరు ఉంది. గగన్‌యాన్ కంట్రోల్ సెంటర్.",
+   "narration_roman": "Aa command center ki kuudaa oka peru undhi. Gaganyaan control center.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Development activities for Gaganyaan mission",
+     "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2291083",
+     "headline": "CONTROL CENTRE READY",
+     "paragraphs": [
+      "Infrastructure established: Orbital Module Preparation Facility, Gaganyaan Control Centre, Gaganyaan Control facility, Crew training facility, Second Launch pad modifications have been realised."
+     ],
+     "highlight": [
+      "Gaganyaan Control Centre"
+     ],
+     "outlet": "PIB",
+     "date": "29 Jul 2026"
+    }
+   },
+   "seed_beat": 112
+  },
+  {
+   "narration": "పైకి వెళ్ళాక, కిటికీ బయట మన భూమి తిరుగుతూ ఉంటుంది. బంగాళాఖాతం, మన తీరం.",
+   "narration_roman": "Paiki vellaaka, kitikee bayata mana bhoomi thiruguthuu untundhi. Bangaalaakhaatham, mana theeram.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "the Indian east coast and the Bay of Bengal seen from orbit through a small round window",
+   "shots": [
+    {
+     "still": {
+      "subject": "the Indian east coast and the Bay of Bengal seen from orbit through a small round window",
+      "moment": "home seen from above",
+      "people": "no people visible",
+      "setting": "low Earth orbit about 400 km up, the curved Earth below with clouds and the Indian coastline, thin blue air line",
+      "weather": "no air, perfectly still vacuum",
+      "light": "hard white sunlight from one side, deep black space",
+      "camera": "wide shot through the window, 24 mm lens",
+      "grade": "natural Earth colours, realistic space photograph",
+      "details": "the window rim, white clouds over the coast",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_in",
+     "clip": {
+      "t0": "the Earth turns slowly past the round window.",
+      "t1": "white clouds drift over the Indian coastline below.",
+      "t2": "the camera holds on the window, the sunlight stays steady to the end.",
+      "camera": "locked-off camera",
+      "physics": "slow steady drift of the Earth",
+      "sound": "soft cabin hum"
+     },
+     "clip_from": "still"
+    }
+   ],
+   "seed_beat": 113
+  },
+  {
+   "narration": "కానీ ఒక్కటి మాత్రం అది చెప్పలేదు. భయం.",
+   "narration_roman": "Kaani okkati maathram adhi cheppaledhu. Bhayam.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, ",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, light-blue uniform top, its calm face lit by a blue window light, eyes still",
+      "moment": "a machine feels no fear",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "tight close-up, 85 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "the calm face panel, a reflection of Earth",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "seed_beat": 114
+  },
+  {
+   "narration": "ఆ భయం మనది. మన ఆస్ట్రోనాట్స్‌ది. ఆ భయాన్ని తగ్గించేది, అది పంపే లెక్కలే.",
+   "narration_roman": "Aa bhayam manadhi. Mana astronauts dhi. Aa bhayaanni thagginchedhi, adhi pampe lekkale.",
+   "chapter": 6,
+   "search": "File:Gaganyaan TV-D1 successfully secured on deck 01.jpg#40",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:Gaganyaan TV-D1 successfully secured on deck 01.jpg#40",
+   "shots": [
+    {
+     "search": "File:Gaganyaan TV-D1 successfully secured on deck 01.jpg#40",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out",
+     "pick": 1
+    }
+   ],
+   "seed_beat": 115
+  },
+  {
+   "narration": "తిరిగి వచ్చేటప్పుడు, క్యాప్సూల్‌కి రెండు గోడలు కాపాడుతాయి. బయటి గోడ వేడిని తట్టుకుంటుంది.",
+   "narration_roman": "Thirigi vachchetappudu, capsule ki rendu godalu kaapaaduthaayi. Bayati goda vedini thattukuntundhi.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "the dark heat-shield side of a cone-shaped capsule, its thick outer skin close up",
+   "shots": [
+    {
+     "still": {
+      "subject": "the dark heat-shield side of a cone-shaped capsule, its thick outer skin close up",
+      "moment": "the outer wall takes the heat",
+      "people": "no people visible",
+      "setting": "a clean room at an ISRO centre",
+      "weather": "still air indoors",
+      "light": "even white light",
+      "camera": "tight close-up, 85 mm lens",
+      "grade": "natural colours, realistic photograph",
+      "details": "thick protective tiles, scorch marks",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left",
+     "label": "TWO WALLS",
+     "label_te": "రెండు గోడలు"
+    }
+   ],
+   "seed_beat": 116
+  },
+  {
+   "narration": "తర్వాత అవే పారాచూట్లు. అదే మన సముద్రం. అదే నేవీ.",
+   "narration_roman": "Tharvaatha ave paarachootlu. Adhe mana samudhram. Adhe Navy.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:The Crew Module, part the Crew Escape System (CES), floating back to earth under its parachut",
+   "shots": [
+    {
+     "search": "File:The Crew Module, part the Crew Escape System (CES), floating back to earth under its parachutes over the Bay of Bengal about 2.9 km from the Satish Dhawan Space Centre, Sriharikota.JPG#5",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in",
+     "pick": 1
+    },
+    {
+     "search": "File:Gaganyaan TV-D1 successfully secured on deck 04.jpg#30",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right",
+     "cue": "నేవీ",
+     "pick": 1
+    }
+   ],
+   "seed_beat": 117
+  },
+  {
+   "narration": "ఒకవేళ ఏదైనా తప్పు జరిగితే? అప్పుడు కూడా అది ఒక గెలుపే.",
+   "narration_roman": "Okavela edhainaa thappu jarigithe? Appudu kuudaa adhi oka gelupe.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg#35",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:TV-D1 mission stacking operations 08.jpg#35",
+   "shots": [
+    {
+     "search": "File:TV-D1 mission stacking operations 08.jpg#35",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out",
+     "pick": 1
+    }
+   ],
+   "seed_beat": 118
+  },
+  {
+   "narration": "అసలు ట్విస్ట్ ఇక్కడే ఉంది. ఆ తప్పు... మనిషి కూర్చోక ముందే దొరికింది.",
+   "narration_roman": "Asalu twist ikkade undhi. Aa thappu... manishi koorchoka mundhe dhorikindhi.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "an empty capsule seat with its straps neatly buckled, seen in soft light",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "an empty capsule seat with its straps neatly buckled, seen in soft light",
+      "moment": "the seat is still empty, and safe",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "medium close-up, 50 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "buckled straps, a small checklist clipped beside it",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "seed_beat": 119
+  },
+  {
+   "narration": "అదే మన ప్రశ్నకి జవాబు. రోబో ముందు వెళ్ళేది, మనిషి తర్వాత క్షేమంగా తిరిగి రావడానికే.",
+   "narration_roman": "Adhe mana prashnaki javaabu. Robot mundhu velledhi, manishi tharvaatha kshemangaa thirigi raavadaanike.",
+   "chapter": 6,
+   "search": "File:Gaganyaan TV-D1 successfully secured on deck 01.jpg#10",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:Gaganyaan TV-D1 successfully secured on deck 01.jpg#10",
+   "shots": [
+    {
+     "search": "File:Gaganyaan TV-D1 successfully secured on deck 01.jpg#10",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in",
+     "pick": 1
+    }
+   ],
+   "seed_beat": 120
+  },
+  {
+   "narration": "ఈ కల అక్కడితో ఆగదు. ట్వంటీ థర్టీ ఫైవ్ కల్లా, మన సొంత స్పేస్ స్టేషన్ ప్లాన్ కూడా ఉంది.",
+   "narration_roman": "Ee kala akkadithoo aagadhu. Twenty thirty five kallaa, mana sontha space station plan kuudaa undhi.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Dr. Jitendra Singh Informs Rajya Sabha of Key Milestones in Gaganyaan and India's Human Space Exploration Roadmap",
+     "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295557&reg=48&lang=1",
+     "headline": "SPACE STATION BY 2035",
+     "paragraphs": [
+      "Sharing the Government's long-term vision for human space exploration, Dr. Jitendra Singh said Bharatiya Antariksh Station (BAS) is planned to be operationalised by 2035."
+     ],
+     "highlight": [
+      "Bharatiya Antariksh Station (BAS) is planned to be operationalised by 2035."
+     ],
+     "outlet": "PIB",
+     "date": "6 Aug 2026"
+    }
+   },
+   "seed_beat": 121
+  },
+  {
+   "narration": "కానీ ఒక ప్రశ్న మిగిలే ఉంది. జీ వన్ రోజు, ఆ రోబో పంపే మొదటి మాట ఏంటి?",
+   "narration_roman": "Kaani oka prashna migile undhi. G one roju, aa robot pampe modhati maata enti?",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a ground station dish at night under a sky full of stars",
+   "shots": [
+    {
+     "still": {
+      "subject": "a ground station dish at night under a sky full of stars",
+      "moment": "waiting for the first word",
+      "people": "no people visible",
+      "setting": "a ground station in south India",
+      "weather": "clear night",
+      "light": "starlight",
+      "camera": "low angle, 24 mm lens",
+      "grade": "deep blue night, natural look",
+      "details": "the dish, faint Milky Way",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "pan_right"
+    }
+   ],
+   "seed_beat": 122
+  },
+  {
+   "narration": "ఏదో ఒక రోజు, మన ఆస్ట్రోనాట్ ఆ సీట్‌లో కూర్చుంటారు. ఆ సీట్‌ని ముందుగా పరీక్షించింది, కాళ్ళు లేని ఒక మిత్ర.",
+   "narration_roman": "Edho oka roju, mana astronaut aa seat lo koorchuntaaru. Aa seat ni mundhugaa pareekshinchindhi, kaallu leni oka mithra.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, ",
+   "shots": [
+    {
+     "still": {
+      "subject": "a half-humanoid robot, head, arms and upper body only, no legs, smooth pale grey face panel, short dark synthetic hair, light-blue uniform top, sitting beside an empty seat in the capsule, one hand resting on the empty seat's armrest",
+      "moment": "the friend who went first",
+      "people": "no people visible",
+      "setting": "inside a small cone-shaped Indian space capsule: padded seats in a row, grey control panels with small square buttons, one small round window, cables tied neatly along the walls",
+      "weather": "still air inside a sealed cabin",
+      "light": "soft white cabin lights and small green and amber panel lamps",
+      "camera": "medium wide shot, 35 mm lens",
+      "grade": "cool grey-blue with warm panel highlights, realistic documentary photograph",
+      "details": "the empty seat, soft warm light",
+      "avoid": "readable text or letters, logos, flags, famous faces, any real person's face, cartoon look, magic glow, light beams, sparks, energy effects, legs on the robot, extra arms, Buddha statues, aliens"
+     },
+     "motion": "zoom_out",
+     "label": "SPACE FRIEND",
+     "label_te": "అంతరిక్ష మిత్ర",
+     "clip": {
+      "t0": "the robot sits still beside the empty seat in soft light.",
+      "t1": "a small panel lamp glows a little brighter.",
+      "t2": "the camera pulls back slowly, the light stays steady to the end.",
+      "camera": "slow pull back",
+      "physics": "no movement of the robot, only the lamp glows",
+      "sound": "a low warm hum"
+     },
+     "clip_from": "still",
+     "hero": true
+    }
+   ],
+   "seed_beat": 123
+  },
+  {
+   "narration": "మన ఇస్రో కథల్ని మనమే తెలుసుకోవాలి అనుకుంటే, ఈ ఛానెల్‌ని సబ్‌స్క్రైబ్ చేసుకోండి.",
+   "narration_roman": "Mana ISRO kathalni maname thelusukovaali anukunte, ee channel ni subscribe chesukondi.",
+   "chapter": 6,
+   "search": "File:TV-D1 mission stacking operations 08.jpg",
+   "visual_type": "ai_image",
+   "visual": "real archive picture: File:LVM3 M4, Chandrayaan-3 - Launch vehicle lifting off from the Second Launch Pad (SLP) of SDSC-",
+   "shots": [
+    {
+     "search": "File:LVM3 M4, Chandrayaan-3 - Launch vehicle lifting off from the Second Launch Pad (SLP) of SDSC-SHAR, Sriharikota (edit).jpg#10",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left",
+     "pick": 1
+    }
+   ],
+   "seed_beat": 124
+  }
+ ]
+}
