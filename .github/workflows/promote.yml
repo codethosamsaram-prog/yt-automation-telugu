@@ -34,6 +34,10 @@ jobs:
         if: ${{ !cancelled() }}
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }   # the English line under our comments
         run: python -m ytauto.autopublish after
+      - name: Extra Shorts from full videos that are already public (at most 2 a day, 08:30 and 10:30)
+        if: ${{ !cancelled() }}
+        env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
+        run: python -m ytauto.extra post
       - name: The 6-hour mail about likes and subscribers (03, 09, 15, 21 IST)
         if: ${{ !cancelled() }}
         env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
@@ -57,5 +61,5 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
-          for f in data/promote.json data/promote_days.json data/promote_seen.json data/replies.json data/site.json data/facebook.json data/telegram.json data/autopublish.json data/daily_guard.json data/results.json data/report_state.json; do git add "$f" 2>/dev/null || true; done
+          for f in data/promote.json data/promote_days.json data/promote_seen.json data/replies.json data/site.json data/facebook.json data/telegram.json data/autopublish.json data/daily_guard.json data/results.json data/report_state.json data/extra_shorts.json; do git add "$f" 2>/dev/null || true; done
           git commit -qm "chore(promote): $(TZ=Asia/Kolkata date +'%F %H:%M') [skip ci]" && bash tools/push_retry.sh || true

@@ -501,15 +501,18 @@ def connected() -> list[str]:
 
 def to_connect(st: dict, done: list[str], now: datetime) -> list[tuple[str, str]]:
     """(Short, full video) for every Short that is public by now and not connected yet."""
+    from . import extra
     return [(s, vid) for vid, r in st.items() if r["status"] in ("scheduled", "published") and r.get("publish_at") and r.get("shorts_at")
             and datetime.fromisoformat(r["publish_at"]) <= now
-            for s, t in zip(r["shorts"], r["shorts_at"]) if datetime.fromisoformat(t) <= now and s not in done]
+            for s, t in zip(r["shorts"], r["shorts_at"]) if datetime.fromisoformat(t) <= now and s not in done] \
+        + [(s, vid) for s, vid, t in extra.pairs() if datetime.fromisoformat(t) <= now and s not in done]
 
 
 def connect(ids: list[str]) -> int:
     done, st = connected(), load()
     if ids:
-        known = {s for r in st.values() for s in r.get("shorts") or []}
+        from . import extra
+        known = {s for r in st.values() for s in r.get("shorts") or []} | {s for s, _, _ in extra.pairs()}
         if bad := [i for i in ids if i not in known]:
             print(f"[connect] not one of our Shorts: {bad}")
             return 1
@@ -518,7 +521,7 @@ def connect(ids: list[str]) -> int:
         return 0
     todo = to_connect(st, done, datetime.now(settings.TZ))
     for s, vid in todo:
-        print(f"https://studio.youtube.com/video/{s}/edit  ->  {vid}  {st[vid]['title']}")
+        print(f"https://studio.youtube.com/video/{s}/edit  ->  {vid}  {st.get(vid, {}).get('title', '')}")
     print(f"[connect] {len(todo)} to connect")
     return 0
 

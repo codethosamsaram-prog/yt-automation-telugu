@@ -464,6 +464,16 @@ def main() -> int:
            facebook.pick(fs, pub, P(*four, ("h1", 12)), n0, hits), facebook.pick(fs, pub, P(("h1", 1)), n0, hits), facebook.pick(fs, {"x"}, P(), n0, hits)]
     if [g and g["video_id"] for g in got] != ["h1", "x", "h2", "h1", "x", None, None, "x"]:
         bad.append("facebook.pick: the daily older hit breaks the rules")
+    from ytauto import extra   # extra Shorts: found by their words, two hours a day that the daily Shorts never use
+    _bs, _x = [{"narration": c} for c in "abcdefgh"], {"first": "c", "last": "e", "title": "t"}
+    _n1 = datetime(2026, 12, 29, 17, 0, tzinfo=settings.TZ)
+    _s1 = extra.free_slot([], _n1)
+    _s2 = extra.free_slot([{"publish_at": _s1.isoformat()}], _n1)
+    if extra.spec(_x, _bs) != {"from": 2, "to": 4, "title": "t"} or [f"{s:%d %H:%M}" for s in (_s1, _s2)] != ["30 08:30", "30 10:30"] \
+            or {(h, m) for h, m in extra.SLOTS} & {(h, m) for _, h, m in ap.SHORTS_AT} | {h for h in extra.SLOTS if h == ap.FULL_AT}:
+        bad.append("extra: wrong lines or a wrong hour for an extra Short")
+    if any(not {"title", "number", "run", "full", "first", "last"} <= set(i) or len(extra.hook(i["title"])) > 60 for i in extra.load()):
+        bad.append("data/extra_shorts.json has an incomplete entry")
     from ytauto import captions, translate   # an "en" title hid the Telugu one from English phones (2026-12-23)
     _batch, translate.batch = translate.batch, (lambda texts, lang, **k: [f"{lang}:{x}" for x in texts])
     try:

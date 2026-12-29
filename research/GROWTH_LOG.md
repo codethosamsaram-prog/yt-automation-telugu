@@ -4,6 +4,14 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-29 16:30 (owner's goal: followers. Extra ISRO and space Shorts, and the banner asks for the follow)
+- Found: space and ISRO Shorts brought 12 subscribers from about 8,400 views; the 5 most watched temple and legend ones 5 from about 6,600. The banner on every
+  Short asked for the full video: 1 recorded tap from 18,457 Shorts views. YouTube uploads have their own allowance now (100 a day).
+- Changed: 10 uncut moments of the Chandrayaan, Matsya and Voyager videos become extra Shorts, 2 a day at 08:30 and 10:30, after their pictures were looked at.
+  The banner of new Shorts now says "one true story a day, SUBSCRIBE".
+- Will see: subscribers per 1,000 views of Shorts made from now, against 1.3 before; views of the extra ones against 1,300-3,200. Small numbers: a hint.
+- Known cost: two things change at once, so the banner and the topic cannot be told apart on the extra Shorts; the daily Shorts show the banner alone.
+
 ## 2026-12-29 13:35 (queued Shorts whose first line meant nothing to a new viewer)
 - Found: Shorts gave 20 of 26 new subscribers in 28 days; 47% once swiped ours away. 6 queued Short openings named nothing a stranger knows ("the treasure that went south", "a warehouse", a bare temple name).
 - Changed (temples-under-sand, palace-treasure-on-the-run): the first line of those 6 now says what it is and that something happens, both narration lines; facts, pictures and clips unchanged. `research/short_openings_20261229.py`.

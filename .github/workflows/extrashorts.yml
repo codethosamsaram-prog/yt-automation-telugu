@@ -1,0 +1,39 @@
+# Cut strong moments that were never a Short out of a stored full video (ytauto/extra.py), and take pictures of each to look at.
+name: extrashorts
+on:
+  workflow_dispatch:
+    inputs:
+      number: { description: "number of the render (artifact video-N)", required: true }
+      run: { description: "id of that run", required: true }
+permissions: { contents: read, actions: read }
+jobs:
+  cut:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env: { PYTHONIOENCODING: utf-8, GH_TOKEN: "${{ github.token }}", N: "${{ inputs.number }}", RUN: "${{ inputs.run }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - name: System packages (same step as render.yml)
+        run: |
+          for try in 1 2 3; do
+            sudo timeout -k 10 90 apt-get -o Acquire::http::Timeout=20 -o Acquire::Retries=3 update -qq || true
+            sudo timeout -k 10 300 apt-get -o Acquire::http::Timeout=20 -o Acquire::Retries=3 install -y -qq ffmpeg > /dev/null && break
+            echo "::warning::system packages: try $try failed"; sudo dpkg --configure -a || true; sleep 10
+          done
+          command -v ffmpeg
+      - run: pip install -q -r requirements.txt
+      - run: gh run download "$RUN" -n "video-$N" -D old
+      - run: python -m ytauto.extra cut old "$N"
+      - name: Pictures to look at
+        run: |
+          for f in output/extra/extra_*.mp4; do
+            ffmpeg -loglevel error -y -i "$f" -vf "fps=1/5,scale=270:-2,tile=6x2" -frames:v 1 "${f%.mp4}.jpg"
+            ffmpeg -loglevel error -y -sseof -2 -i "$f" -vf scale=540:-2 -frames:v 1 "${f%.mp4}.end.jpg"
+          done
+          ls -l output/extra
+      - uses: actions/upload-artifact@v4
+        with: { name: "extra-${{ inputs.number }}", retention-days: 45, path: "output/extra/extra_*.mp4\noutput/extra/list.json" }
+      - uses: actions/upload-artifact@v4
+        with: { name: "extralook-${{ inputs.number }}", retention-days: 7, path: "output/extra/*.j*" }
