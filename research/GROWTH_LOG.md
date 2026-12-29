@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-29 07:40 (a long Short could lose its last line, the open question)
+- Found: Shorts bring most subscribers (14 from about 14,400 views). A Short over 59 s was cut at the last whole line that fitted, so its ending went. The next no-sleep video's second Short has 109 words (about 54-62 s at our voice's measured 1.77-2.09 words a second), so it could end before its question.
+- Changed (ytauto/shorts.py): a story up to 10% too long now plays that little bit faster, picture, voice and captions together, and keeps its ending. The 59 s limit stays; longer ones are still trimmed. Tried on test videos (63 s came out at 59 s with the end card).
+- Will see: "[shorts] short_N" over 59 s in a render log means it was used; look that the Short ends on its question and sounds natural.
+- Rejected: opening lines of Chaya Someswara, Padmanabhaswamy, Ashwatthama and Yaganti (read, nothing clearly wrong); cutting words from that one Short (would fix only one); new titles or search words (thumbnail test running, names already there).
+
 ## 2026-12-29 03:25 (Talakadu stopped at about 1:30 to give distances)
 - Found: full videos lose viewers early (still watching at 0:30: 36-61%, target 65%). Talakadu, the next new script, had "45 km from Mysore, Srirangapatnam next to it" at about 1:30, which also sounded as if Srirangapatna is next to Talakadu.
 - Changed (boards/queue/temples-under-sand.json, beat 17, both narration lines): now a story line, he came to Talakadu and there his throne was shaken. The map stays; the unused distance claim removed. No clips were made yet.
