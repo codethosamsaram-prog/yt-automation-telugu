@@ -251,9 +251,13 @@ pool `id` (`data/picks/pool.json`; the text there is a lead, never proof):
 - Every new board has `"search_te"`: the words Telugu people type into Google for this story, max 60 letters, the name first
   (e.g. "గండికోట చరిత్ర, రహస్యం"). Our website's page is titled with it (`ytauto/site.py`,
   telugu-hidden-knowledge.vercel.app); only words the story really answers.
-- Owner 2026-12-24: every Short shows a small "watch the full video" banner on top (`shorts.TOP_TEXT`), and the channel's
+- Every Short shows a small banner on top (`shorts.TOP_TEXT`): since 2026-12-29 "one true story a day, SUBSCRIBE" (owner's goal is followers;
+  "watch the full video", 24-29 Dec, brought 1 recorded tap from 18,457 views; the end card still names the full video). The channel's
   one comment under it names and links the full video once that is public (`promote.ask_under_shorts`). YouTube makes links
   under Shorts untappable; only "Related video" (set by hand in Studio) can be tapped.
+- **Extra Shorts** (2026-12-29, `ytauto/extra.py`, `data/extra_shorts.json`): strong moments of public full videos that were never cut, at most 2 a
+  day at 08:30 and 10:30, beside the daily 4. `extrashorts.yml` cuts them, someone looks at the pictures and sets `"ok": true` + `"cut_run"`, then
+  promote.yml uploads and schedules them. Prefer ISRO, space and India-achievement moments (12 subscribers from 8,400 views on 29 Dec).
 - Every Short ends on an open question that the full video answers. Give each one a `"comment"` too: one question about THAT
   Short, which the channel posts under it once (`promote.py ask_under_shorts`; no `"comment"` = nothing is posted).
 - **Every Short's FIRST line must make sense to a stranger** (47% swiped ours away, YouTube Studio 2026-12-23): start `from`

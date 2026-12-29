@@ -104,8 +104,10 @@ MID_TEXT = "ఇలాంటి కథలు ఇంకా కావాలా? SUB
 END_TEXT = r"పూర్తి కథ ఛానెల్‌లో...\N{\fs78\c&H00E5FF&}ఇలాంటి కథల కోసం SUBSCRIBE చేయండి"
 
 
-# owner 2026-12-24: "please watch full" at the top of every Short; small, above the hook, gone when the end card starts
-TOP_TEXT = "పూర్తి వీడియో తప్పకుండా చూడండి"
+# At the top of every Short; small, above the hook, gone when the end card starts. Until 2026-12-29 it said "watch the full video"
+# (owner 2026-12-24): 1 recorded tap from 18,457 Shorts views. The owner's goal is followers now, so it says what they get and asks for
+# that. The end card still names the full video.
+TOP_TEXT = "రోజుకో నిజమైన కథ... SUBSCRIBE చేయండి"
 
 
 def end_text(full: str = "") -> str:
