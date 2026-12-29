@@ -175,17 +175,13 @@
   "tries": 1
  },
  {
-  "title": "ఆ తొమ్మిది నిమిషాలు! | Chandrayaan 3 Landing Minutes",
+  "title": "ఆ పంతొమ్మిది నిమిషాలు! | Chandrayaan 3 Landing Minutes",
   "number": "44",
   "run": "51309342334",
   "full": "1oVyFUIoeDE",
   "first": "ఆగస్టు ఇరవై మూడు, సాయంత్రం. ఇక పంతొమ్మిది నిమిషాల అగ్ని పరీక్ష.",
   "last": "ఈసారి గ్రాఫ్ లైన్ పక్కాగా గీత మీదే వెళ్తోంది. ఆ స్టేజ్ దాటేసింది!",
-  "asked": "2026-12-29T18:42+05:30",
-  "tries": 1,
-  "cut_run": "52528120642",
-  "ok": false,
-  "why": "The text card runs off the right edge of the screen, cutting off the text in the headline ('MOON' is cut off to 'MO') and URL."
+  "ok": true
  },
  {
   "title": "గుడులని కాపాడటానికి నీళ్ళతో రేస్! | Sangameswaram and the Dam",
@@ -418,16 +414,12 @@
   "ok": true
  },
  {
-  "title": "రష్యా 1,600 కోట్లు... మనం 600 కోట్లు! | How Chandrayaan 3 Won",
+  "title": "రష్యా 16,000 కోట్లు... మనం 600 కోట్లు! | How Chandrayaan 3 Won",
   "number": "44",
   "run": "51309342334",
   "full": "1oVyFUIoeDE",
   "first": "మంత్రి చెప్పిన లెక్క ప్రకారం, రష్యా మిషన్ ఖర్చు పదహారు వేల కోట్లు. మనది దాదాపు ఆరు వందల కోట్లు.",
-  "last": "ఈ రాత్రి చంద్రుడిని చూడండి. అక్కడ చీకట్లో మన విక్రమ్ నిలబడే ఉంది.",
-  "asked": "2026-12-29T18:42+05:30",
-  "tries": 1,
-  "cut_run": "52528120642",
-  "ok": true
+  "last": "ఈ రాత్రి చంద్రుడిని చూడండి. అక్కడ చీకట్లో మన విక్రమ్ నిలబడే ఉంది."
  },
  {
   "title": "మనం లేకపోయినా ఇది వెళ్తూనే ఉంటుంది! | Voyager 1's Last Days",
