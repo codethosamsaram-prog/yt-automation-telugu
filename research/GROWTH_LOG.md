@@ -20,6 +20,12 @@ Never repeat an idea that is here. A line that starts with `For the owner:` = ne
   pictures, titles and thumbnails of the next two videos as they are.
 - Rejected: buying or trading subscribers; multi-part videos (each must stay complete); moving the epic stories (already last in line, and four Shorts prove little).
 
+## 2026-12-29 11:55 (the no-sleep video changed pictures too slowly in its first minute)
+- Found: full videos lose viewers early (still watching at 0:30: 36-61%, target 65%). The no-sleep video, second in the queue, held one picture for a whole line in most of its first ten lines; only 23 of 117 pictures were real photos (rule: about 40%).
+- Changed (boards/queue/no-sleep-11-days.json): a second, real photo on beats 1, 4, 5, 7, 8 and 21 (eye, coffee, brain-wave test, old books, hospital bed, stopwatch), each looked at and fetched with the renderer's own code. Words, clips and prompts unchanged.
+- Will see: share still watching at 0:30 and 1:00 on this video. Many things differ between videos, so only a hint.
+- Rejected: new search words or titles (checked the coming videos, the names people type are there); AI-picture complaints from the video reviews (modern pencil, hairstyle: changing the prompt builder could throw away made clips). Still thin on real photos: 29 of 123 here; Wikimedia refused more searches.
+
 ## 2026-12-29 11:45 (openings of Gandikota and the 1971 phone call; the owner asked for it)
 - Found: only 36-61 % still watch at 0:30 on the four full videos with data. Gandikota repeated its hook at 0:22 and had filler at 0:39; the call opened on a
   date and gave a job title and an address at 0:39. It also said Parliament took it up "the next day": the record says 26 May, two days later.
