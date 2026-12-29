@@ -360,6 +360,10 @@
    "24h": {
     "views": 210,
     "age_h": 25
+   },
+   "48h": {
+    "views": 324,
+    "age_h": 48
    }
   }
  },
@@ -389,7 +393,12 @@
   "title": "ఏలియన్స్‌కి తెలుగులో నమస్తే! | Golden Record, Voyager 1 Telugu #Shorts",
   "short": true,
   "published": "2026-12-28T07:30:26Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 845,
+    "age_h": 24
+   }
+  }
  },
  "i7AoDasOrK0": {
   "title": "మూగబోయిన వాయేజర్‌ని బతికించిన పాత నోట్! | Voyager 1 Telugu #Shorts",
@@ -424,6 +433,12 @@
   "title": "మనవడితోనే ఓడిన భీముడు?! | Bhima vs Barbarika Telugu #Shorts",
   "short": true,
   "published": "2026-12-28T15:30:12Z",
+  "marks": {}
+ },
+ "85HoPgvlc5Y": {
+  "title": "ఒక్క బాణం... అందరి మర్మస్థానాలు! | Barbarika's ash arrow Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-29T07:30:32Z",
   "marks": {}
  }
 }
