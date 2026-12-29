@@ -101,10 +101,10 @@
   },
   "boards/2026-12-29.json": {
    "board_id": "vyommitra-first-gaganyaan",
-   "done": 0,
+   "done": 6,
    "total": 8,
-   "pct": 0,
-   "ready": false
+   "pct": 75,
+   "ready": true
   }
  }
 }
