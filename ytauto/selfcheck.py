@@ -500,6 +500,9 @@ def main() -> int:
         bad.append("writer.same_opening: misses a repeated opening line, or flags a new one")
     if writer.extra_short_problems(["మన చంద్రయాన్ మాయమైంది.", "అది దొరికిందా?"], 0, 1) or len(writer.extra_short_problems(["ఇంకోసారి అదే జరిగింది.", "మాట " * 120], 0, 1)) != 2:
         bad.append("writer.extra_short_problems: misses a vague or too long extra Short, or flags a good one")
+    if (any(writer.VAGUE_START.match(x) or writer.DATE_START.match(x) for x in ("ఈ రోజు కూడా ఎవరైనా ఫోన్ చేస్తే, ఆగండి.", "ఓడిపోయిన టీమే మళ్ళీ కూర్చుంది."))
+            or not writer.VAGUE_START.match("ఈ గుడి చాలా పాతది.") or not writer.DATE_START.match("రెండు వేల మూడు, మే పది.")):
+        bad.append("writer.VAGUE_START / DATE_START: a clear first line is flagged, or a vague one is missed")
     _r = lambda a, z: {"from": a, "to": z}   # noqa: E731
     if len(writer.shared_short_beats([_r(1, 5)], [_r(5, 9), _r(9, 12), _r(13, 15)])) != 2 or writer.shared_short_beats([_r(1, 5)], [_r(6, 9)]):
         bad.append("writer.shared_short_beats: misses an extra Short that repeats another one, or flags a good one")
