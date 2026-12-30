@@ -1372,7 +1372,7 @@
       "details": "a metal tray, soft window light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ]
   },
@@ -1452,7 +1452,7 @@
       "details": "a broom in the corner, dust",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "label": "IMPURE ELEMENTS",
      "label_te": "మలినమైన మనుషులు"
     }
@@ -1479,7 +1479,7 @@
       "details": "a closed window, a cold morning",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1702,7 +1702,7 @@
       "details": "a wooden door, a lamp",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1904,7 +1904,7 @@
       "details": "closed shutters, an empty bench",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ]
   },
@@ -2392,7 +2392,7 @@
       "details": "frost on the wires, grey sky",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2625,26 +2625,32 @@
    "chapter": 3,
    "search": "iss038e038300",
    "visual_type": "ai_image",
-   "visual": "a small heap of dried corn kernels on a cloth beside seven empty bowls",
-   "shots": [
-    {
-     "still": {
-      "subject": "a small heap of dried corn kernels on a cloth beside seven empty bowls",
-      "moment": "food for seven, for a month",
-      "people": "no people visible",
-      "setting": "a remote mountain valley with rows of low grey wooden barracks and a coal mine entrance, a tall wire fence on concrete posts along the ridge",
-      "weather": "cold winter day, light snow",
-      "light": "flat grey winter light, steady to the end",
-      "camera": "top-down, 35 mm lens",
-      "grade": "cold blue-grey, muted, documentary photograph",
-      "details": "a worn cloth, a tin cup",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
-     },
-     "motion": "zoom_in",
-     "label": "4.5 KG / MONTH",
-     "label_te": "ఏడుగురికి నెలకి"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "ఏడుగురికి నెలకి ఏం దొరికేది?",
+     "items": [
+      {
+       "text": "మొక్కజొన్న, దాదాపు 4.5 కిలోలు",
+       "ok": true,
+       "at": 0.6
+      },
+      {
+       "text": "బెరడు, గడ్డి గంజి",
+       "ok": true,
+       "at": 1.8
+      },
+      {
+       "text": "తెల్ల అన్నం",
+       "ok": false,
+       "at": 3.0
+      }
+     ]
     }
-   ]
+   },
+   "callout": "4.5 కిలోలు",
+   "callout_sub": "7 PEOPLE, 1 MONTH"
   },
   {
    "narration": "అంటే మన ఇంట్లో ఒక్క వారానికి సరిపోయే బియ్యం కూడా కాదు.",
@@ -2667,7 +2673,7 @@
       "details": "a jute sack, morning light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2692,7 +2698,7 @@
       "details": "smoke, a dented pot, frost on the ground",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -2717,7 +2723,7 @@
       "details": "frost flowers on the glass",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2743,7 +2749,7 @@
       "details": "a pair of wooden chopsticks, dark background",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "ONE BOWL OF RICE",
      "label_te": "ఒక్క గిన్నె అన్నం",
      "clip": {
@@ -2780,7 +2786,7 @@
       "details": "snow outside the glass",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ]
   },
@@ -2805,7 +2811,7 @@
       "details": "wooden props, wet black walls",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "label": "BLACK LUNG",
      "label_te": "నల్ల దుమ్ము"
     }
@@ -2817,24 +2823,30 @@
    "chapter": 3,
    "search": "iss038e038300",
    "visual_type": "ai_image",
-   "visual": "three small stones placed in a row on a snowy hillside under bare trees",
-   "shots": [
-    {
-     "still": {
-      "subject": "three small stones placed in a row on a snowy hillside under bare trees",
-      "moment": "the family she lost",
-      "people": "no people visible",
-      "setting": "a remote mountain valley with rows of low grey wooden barracks and a coal mine entrance, a tall wire fence on concrete posts along the ridge",
-      "weather": "cold winter day, light snow",
-      "light": "flat grey winter light, steady to the end",
-      "camera": "wide shot, 35 mm lens",
-      "grade": "cold blue-grey, muted, documentary photograph",
-      "details": "dry grass through the snow, grey sky",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
-     },
-     "motion": "zoom_out"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "క్యాంప్‌లో ఆమె కోల్పోయింది",
+     "items": [
+      {
+       "text": "నానమ్మ",
+       "ok": false,
+       "at": 0.5
+      },
+      {
+       "text": "అమ్మ",
+       "ok": false,
+       "at": 1.4
+      },
+      {
+       "text": "బ్రదర్",
+       "ok": false,
+       "at": 2.3
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "భర్త కూడా అక్కడే పోయాడు. రికార్డుల్లో మాత్రం వాటిని ప్రమాదాలు అని రాశారు.",
@@ -2857,7 +2869,7 @@
       "details": "a lamp, an ink stamp",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ]
   },
@@ -2882,7 +2894,7 @@
       "details": "melting snow, a crow on the post",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2907,7 +2919,7 @@
       "details": "a cracked teapot, a small window",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ]
   },
@@ -2915,21 +2927,58 @@
    "narration": "కొరియా యుద్ధం టైమ్‌లో, ఆమె తాత దక్షిణానికి వెళ్ళిపోయాడు. అంతే.",
    "narration_roman": "Korea yuddham time lo, aame thaatha dakshinaaniki vellipoyaadu. Anthe.",
    "chapter": 3,
-   "search": "iss073e0824280",
+   "search": "iss038e038300",
    "visual_type": "ai_image",
-   "visual": "real archive picture: iss073e0824280",
+   "visual": "map graphic scene",
    "reveal": true,
-   "shots": [
-    {
-     "search": "iss073e0824280",
-     "pick": 1,
-     "sources": [
-      "nasa"
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        126.3009,
+        39.5719
+       ],
+       "label": "CAMP 18",
+       "at": 0.4
+      },
+      {
+       "lonlat": [
+        126.9783,
+        37.5667
+       ],
+       "label": "SOUTH (SEOUL)",
+       "at": 2.0
+      }
      ],
-     "motion": "zoom_out",
-     "cue": "దక్షిణానికి"
+     "routes": [
+      {
+       "from": [
+        126.3009,
+        39.5719
+       ],
+       "to": [
+        126.9783,
+        37.5667
+       ],
+       "at": 1.2,
+       "color": "#F59E0B",
+       "dashed": true
+      }
+     ],
+     "focus": [
+      [
+       126.3009,
+       39.5719
+      ],
+      [
+       126.9783,
+       37.5667
+      ]
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "కానీ అప్పటికి, కంప్లైంట్ చేయడానికి కూడా ఆమెకు ఏ దారీ లేదు.",
@@ -2952,7 +3001,7 @@
       "details": "bare trees, grey sky",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2977,7 +3026,7 @@
       "details": "name card holders with no names, wooden panels",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ]
   },
@@ -3113,7 +3162,7 @@
       "details": "red curtains, dust in the light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "label": "KIM YOUNG-SOON"
     }
    ],
@@ -3140,7 +3189,7 @@
       "details": "a dried flower, dust on the frame",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 77
@@ -3166,7 +3215,7 @@
       "details": "fallen leaves, satchels",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 78
@@ -3192,7 +3241,7 @@
       "details": "a long wall, bare trees",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 79
@@ -3203,26 +3252,21 @@
    "chapter": 4,
    "search": "File:Commission of Inquiry on the DPRK Presents Report-2.jpg",
    "visual_type": "ai_image",
-   "visual": "a small diary closed with a leather strap on a bedside table",
-   "shots": [
-    {
-     "still": {
-      "subject": "a small diary closed with a leather strap on a bedside table",
-      "moment": "she knew the secret",
-      "people": "no people visible",
-      "setting": "a plain city apartment room in 1970: wooden floor, low table, a radio, thin curtains",
-      "weather": "quiet summer night",
-      "light": "one warm bulb, deep shadows",
-      "camera": "tight close-up, 85 mm lens",
-      "grade": "warm amber and dark brown, faded 1970s film",
-      "details": "a lamp, a teacup",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
-     },
-     "motion": "pan_right",
-     "label": "STATE SECRET",
-     "label_te": "దేశ రహస్యం"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Detailed findings of the commission of inquiry on human rights in the DPRK (A/HRC/25/CRP.1, 2014)",
+     "source": "https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/CoIDPRK/Report/A.HRC.25.CRP.1_ENG.doc",
+     "headline": "A STATE SECRET",
+     "paragraphs": [
+      "Ms Kim Young-soon knew about the relationship in 1969 when it was still a state secret."
+     ],
+     "highlight": [
+      "when it was still a state secret"
+     ]
     }
-   ],
+   },
    "seed_beat": 80
   },
   {
@@ -3327,7 +3371,7 @@
       "details": "the rest of the stack in shadow",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 84
@@ -3467,7 +3511,7 @@
       "details": "broken stalks, frost",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 89
@@ -3519,7 +3563,7 @@
       "details": "ice at the edges, bare willows",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 91
@@ -3571,7 +3615,7 @@
       "details": "a lit window, wet road",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 93
@@ -3702,27 +3746,27 @@
    "narration": "రెండు వేల ఒకటిలో ఆమె పారిపోయింది. ఎనిమిది మంది కుటుంబంలో, బతికి బయటపడింది ఇద్దరే.",
    "narration_roman": "Rendu vela okatilo aame paaripoyindi. Enimidi mandi kutumbamlo, bathiki bayatapadindi iddare.",
    "chapter": 4,
-   "search": "File:Commission of Inquiry on the DPRK Presents Report-2.jpg",
+   "search": "iss038e038300",
    "visual_type": "ai_image",
-   "visual": "a frozen river at night with a line of footprints in the snow crossing to the far bank",
-   "shots": [
-    {
-     "still": {
-      "subject": "a frozen river at night with a line of footprints in the snow crossing to the far bank",
-      "moment": "two out of eight",
-      "people": "no people visible",
-      "setting": "a frozen border river between hills at night",
-      "weather": "cold clear night",
-      "light": "low moonlight, steady to the end",
-      "camera": "wide shot, 28 mm lens",
-      "grade": "deep blue and silver, natural photograph",
-      "details": "dark trees on the far side, a low moon",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
-     },
-     "motion": "pan_left",
-     "label": "2 OF 8"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "ఎనిమిది మంది కుటుంబం",
+     "items": [
+      {
+       "text": "బతికి బయటపడినవాళ్ళు: ఇద్దరు",
+       "ok": true,
+       "at": 0.8
+      },
+      {
+       "text": "మిగతా ఆరుగురు",
+       "ok": false,
+       "at": 2.4
+      }
+     ]
     }
-   ],
+   },
    "seed_beat": 99
   },
   {
@@ -3739,7 +3783,7 @@
      "sources": [
       "nasa"
      ],
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 100
@@ -3758,7 +3802,7 @@
      "sources": [
       "nasa"
      ],
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 101
@@ -3778,7 +3822,7 @@
      "sources": [
       "nasa"
      ],
-     "motion": "zoom_out"
+     "motion": "pan_right"
     },
     {
      "search": "iss038e038300",
@@ -3786,7 +3830,7 @@
      "sources": [
       "nasa"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "cue": "చీకటి"
     }
    ],
@@ -3806,7 +3850,7 @@
      "sources": [
       "nasa"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "footage_pick": 1,
      "pick": 1
     },
@@ -3823,7 +3867,7 @@
       "details": "dry grass, a small hut",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "cue": "ప్రపంచం"
     }
    ],
@@ -3842,7 +3886,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -3861,7 +3905,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -3880,7 +3924,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     },
     {
@@ -3888,7 +3932,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "cue": "ఇద్దరు",
      "pick": 1
     }
@@ -3899,26 +3943,23 @@
    "narration": "ఉత్తర కొరియా ఏమంది? ఈ కమిషన్‌ని మేం పూర్తిగా తిరస్కరిస్తున్నాం.",
    "narration_roman": "Uttara Korea emandi? Ee commission ni mem poorthigaa thiraskaristhunnaam.",
    "chapter": 5,
-   "search": "iss038e038300",
+   "search": "File:Commission of Inquiry on the DPRK Presents Report-2.jpg",
    "visual_type": "ai_image",
-   "visual": "a closed steel border gate in a high fence on an empty road, mountains behind",
-   "shots": [
-    {
-     "still": {
-      "subject": "a closed steel border gate in a high fence on an empty road, mountains behind",
-      "moment": "the door stays shut",
-      "people": "no people visible",
-      "setting": "a remote mountain valley with rows of low grey wooden barracks and a coal mine entrance, a tall wire fence on concrete posts along the ridge",
-      "weather": "cold winter day, light snow",
-      "light": "flat grey winter light, steady to the end",
-      "camera": "eye level wide, 35 mm lens",
-      "grade": "cold blue-grey, muted, documentary photograph",
-      "details": "a red and white barrier pole, snow",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
-     },
-     "motion": "pan_right"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Report of the commission of inquiry on human rights in the DPRK (A/HRC/25/63, 2014)",
+     "source": "https://documents.un.org/api/symbol/access?s=A/HRC/25/63&l=en&t=pdf",
+     "headline": "REJECTED",
+     "paragraphs": [
+      "In a letter dated 10 May 2013, it informed the President of the Human Rights Council that it “totally and categorically rejects the commission of inquiry”."
+     ],
+     "highlight": [
+      "totally and categorically rejects the commission of inquiry"
+     ]
     }
-   ],
+   },
    "seed_beat": 107
   },
   {
@@ -3942,7 +3983,7 @@
       "details": "water glasses, folders, soft light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 108
@@ -3968,7 +4009,7 @@
       "details": "a curtain, a cold cup of tea",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 109
@@ -3988,7 +4029,7 @@
      "sources": [
       "nasa"
      ],
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 110
@@ -4107,7 +4148,7 @@
       "details": "headphones, folders, water glasses",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right",
+     "motion": "pan_left",
      "label": "CRIMES AGAINST HUMANITY",
      "label_te": "మానవత్వానికి వ్యతిరేక నేరాలు"
     }
@@ -4135,7 +4176,7 @@
       "details": "headphones on a desk, a closed folder",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "label": "NO EXCUSE",
      "label_te": "సాకు లేదు"
     }
@@ -4156,7 +4197,7 @@
      "sources": [
       "nasa"
      ],
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 115
@@ -4175,7 +4216,7 @@
      "sources": [
       "nasa"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "footage_pick": 1,
      "pick": 1
     },
@@ -4192,7 +4233,7 @@
       "details": "bare trees, a dirt track",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 116
@@ -4218,7 +4259,7 @@
       "details": "low clouds, a cold blue sky",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "label": "6 CAMPS (2023)",
      "label_te": "ఆరు క్యాంపులు"
     }
@@ -4246,7 +4287,7 @@
       "details": "a lamp, a fountain pen",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 118
@@ -4273,7 +4314,7 @@
       "details": "a torch, a cloth bag, a dark room",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "label": "DEATH PENALTY",
      "label_te": "మరణశిక్ష"
     }
@@ -4286,24 +4327,24 @@
    "chapter": 6,
    "search": "iss038e038300",
    "visual_type": "ai_image",
-   "visual": "a small battery radio and a torch on a table in a dark room with the curtains drawn tight",
-   "shots": [
-    {
-     "still": {
-      "subject": "a small battery radio and a torch on a table in a dark room with the curtains drawn tight",
-      "moment": "listening in secret",
-      "people": "no people visible",
-      "setting": "a bare 1960s government records room with steel shelves full of brown cardboard folders and one wooden desk",
-      "weather": "still dusty air indoors",
-      "light": "one hanging bulb, soft shadows",
-      "camera": "tight close-up, 85 mm lens",
-      "grade": "muted brown and grey, faded film look, soft grain",
-      "details": "a blanket over the window, a cup",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
-     },
-     "motion": "zoom_out"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "DPR Korea: UN report finds human rights situation still dire, a decade on (UN News, 12 September 2025)",
+     "source": "https://news.un.org/en/story/2025/09/1165837",
+     "headline": "EXECUTED FOR SHARING",
+     "paragraphs": [
+      "We do have credible evidence that individuals have been executed – not just for watching K-dramas. The crime is for distributing at a certain level, foreign information, foreign media,"
+     ],
+     "highlight": [
+      "individuals have been executed"
+     ],
+     "style": "news",
+     "outlet": "UN News",
+     "date": "12 Sep 2025"
     }
-   ],
+   },
    "seed_beat": 120
   },
   {
@@ -4327,7 +4368,7 @@
       "details": "a pillow, a fan, a window",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 121
@@ -4353,7 +4394,7 @@
       "details": "a cracked window, a small stove",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 122
@@ -4379,7 +4420,7 @@
       "details": "reeds in the snow, mist over the ice",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 123
@@ -4388,19 +4429,107 @@
    "narration": "చివరికి రెండు వేల తొమ్మిదిలో, చైనా, లావోస్, థాయిలాండ్ దాటి దక్షిణ కొరియా చేరింది.",
    "narration_roman": "Chivariki rendu vela thommidilo, China, Laos, Thailand daati Dakshina Korea cherindi.",
    "chapter": 6,
-   "search": "iss062e082060",
+   "search": "iss038e038300",
    "visual_type": "ai_image",
-   "visual": "real archive picture: iss062e082060",
-   "shots": [
-    {
-     "search": "iss062e082060",
-     "pick": 1,
-     "sources": [
-      "nasa"
+   "visual": "map graphic scene",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        124.3822,
+        40.1238
+       ],
+       "label": "CHINA",
+       "at": 0.4
+      },
+      {
+       "lonlat": [
+        102.6134,
+        17.9641
+       ],
+       "label": "LAOS",
+       "at": 1.5
+      },
+      {
+       "lonlat": [
+        100.4935,
+        13.7525
+       ],
+       "label": "THAILAND",
+       "at": 2.5
+      },
+      {
+       "lonlat": [
+        126.9783,
+        37.5667
+       ],
+       "label": "SEOUL",
+       "at": 3.6
+      }
      ],
-     "motion": "zoom_in"
+     "routes": [
+      {
+       "from": [
+        124.3822,
+        40.1238
+       ],
+       "to": [
+        102.6134,
+        17.9641
+       ],
+       "at": 1.0,
+       "color": "#F59E0B",
+       "dashed": true
+      },
+      {
+       "from": [
+        102.6134,
+        17.9641
+       ],
+       "to": [
+        100.4935,
+        13.7525
+       ],
+       "at": 2.0,
+       "color": "#F59E0B",
+       "dashed": true
+      },
+      {
+       "from": [
+        100.4935,
+        13.7525
+       ],
+       "to": [
+        126.9783,
+        37.5667
+       ],
+       "at": 3.0,
+       "color": "#F59E0B",
+       "dashed": true
+      }
+     ],
+     "focus": [
+      [
+       124.3822,
+       40.1238
+      ],
+      [
+       102.6134,
+       17.9641
+      ],
+      [
+       100.4935,
+       13.7525
+      ],
+      [
+       126.9783,
+       37.5667
+      ]
+     ]
     }
-   ],
+   },
    "seed_beat": 124
   },
   {
@@ -4424,7 +4553,7 @@
       "details": "falling snow, a dark fence line",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "clip": {
       "t0": "two small lit windows glow in a dark barrack far away in a snowy valley.",
       "t1": "snow falls slowly across the dark valley.",
@@ -4453,7 +4582,7 @@
      "sources": [
       "nasa"
      ],
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 126
@@ -4479,7 +4608,7 @@
       "details": "frost on the glass, a cracked sill",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 127
@@ -4505,7 +4634,7 @@
       "details": "bare trees, a thin path",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "clip": {
       "t0": "a mountain valley at dawn with mist lying on a river.",
       "t1": "the mist lifts slowly off the water.",
@@ -4534,7 +4663,7 @@
      "sources": [
       "nasa"
      ],
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 129
