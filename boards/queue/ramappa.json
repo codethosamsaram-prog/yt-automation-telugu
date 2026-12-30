@@ -1929,8 +1929,8 @@
    ]
   },
   {
-   "narration": "రామప్ప గుడి వాలు అంచుల కింద, నల్లరాతి అమ్మాయిల బొమ్మలు నిలబడి ఉన్నాయి. వాటి పేరు మదనికలు.",
-   "narration_roman": "Ramappa gudi vaalu anchula kinda, nallaraathi ammaayila bommalu nilabadi unnaayi. Vaati peru madanikalu.",
+   "narration": "గుడి బయట వాలు అంచుల కింద, నల్లరాతి అమ్మాయిల బొమ్మలు నిలబడి ఉన్నాయి. వాటి పేరు మదనికలు.",
+   "narration_roman": "Gudi bayata vaalu anchula kinda, nallaraathi ammaayila bommalu nilabadi unnaayi. Vaati peru madhanikalu.",
    "chapter": 3,
    "search": "Ramappa temple",
    "visual_type": "ai_image",
@@ -3773,8 +3773,8 @@
    "seed_beat": 115
   },
   {
-   "narration": "మన దేశం నుంచి రామప్ప గుడి ఒక్కటే! రెండు వేల పందొమ్మిదిలో యునెస్కోకి పంపిన నామినేషన్ ఇదే.",
-   "narration_roman": "Mana desam nunchi Ramappa gudi okkate! Rendu vela pandommidilo UNESCO ki pampina nomination ide.",
+   "narration": "రెండు వేల పందొమ్మిదిలో, మన దేశం యునెస్కోకి పంపిన ఒకే ఒక్క నామినేషన్ ఇదే.",
+   "narration_roman": "Rendu vela pandhommidhilo, mana dhesham UNESCO ki pampina okey okka nomination idhey.",
    "chapter": 6,
    "search": "Ramappa temple",
    "visual_type": "ai_image",
@@ -3996,8 +3996,8 @@
    "seed_beat": 124
   },
   {
-   "narration": "మార్కో పోలో రామప్ప గుడిని పొగిడాడా? అలా ఒక కథ బాగా తిరుగుతోంది.",
-   "narration_roman": "Marco Polo Ramappa gudini pogidaadaa? Alaa oka katha baagaa tirugutondi.",
+   "narration": "ఇంకో విషయం. మార్కో పోలో ఈ గుడిని పొగిడాడని, ఒక కథ బాగా తిరుగుతోంది.",
+   "narration_roman": "Inko vishayam. Marco Polo ee gudini pogidaadani, oka katha baagaa thiruguthondhi.",
    "chapter": 6,
    "search": "Ramappa temple",
    "visual_type": "ai_image",
@@ -4293,28 +4293,28 @@
  ],
  "more_shorts": [
   {
-   "from": 43,
-   "to": 50,
-   "title": "హై హీల్స్ వేసుకున్న 800 ఏళ్ల శిల్పం! | Ramappa Madanika Telugu",
-   "comment": "ఈ బొమ్మల్లో మీకు ఏది నచ్చింది? వేటగత్తెనా, నాగినినా, నర్తకినా?"
-  },
-  {
    "from": 67,
-   "to": 76,
-   "title": "ఇసుక మీద ఇంత పెద్ద గుడా?! | Ramappa Sandbox Foundation Telugu",
-   "comment": "ఇసుక మీద ఇంత బరువు ఎందుకు పెట్టారని మీ గెస్?"
+   "to": 75,
+   "title": "ఆరు మీటర్ల ఇసుక మీద గుడి! | Ramappa Sand Foundation Telugu",
+   "comment": "ఇసుక మీద గుడి కట్టడం ధైర్యమా, తెలివా? మీరేమంటారు?"
   },
   {
-   "from": 117,
-   "to": 124,
-   "title": "ప్రపంచం గుర్తించిన మన గుడి! | Ramappa UNESCO Telugu",
-   "comment": "ఈ గుర్తింపు తర్వాత ఏ గుడికి రావాలి? మీ ఊరి గుడి పేరు చెప్పండి."
+   "from": 43,
+   "to": 51,
+   "title": "ఎనిమిది శతాబ్దాల క్రితమే హై హీల్స్?! | Ramappa Madanika Telugu",
+   "comment": "హై హీల్స్ వేసుకున్న ఆ రాతి బొమ్మని మీరు చూశారా?"
   },
   {
-   "from": 126,
-   "to": 130,
-   "title": "మార్కో పోలో నిజంగా అన్నాడా? | Ramappa Marco Polo Telugu",
-   "comment": "ఈ మార్కో పోలో కథ మీరు ముందే విన్నారా?"
+   "from": 27,
+   "to": 31,
+   "title": "ఈ రోజుకీ నీళ్లిచ్చే కాకతీయ చెరువు! | Ramappa Lake Telugu",
+   "comment": "మీ ఊరి చెరువు ఎంత పాతదో మీకు తెలుసా?"
+  },
+  {
+   "from": 107,
+   "to": 111,
+   "title": "సుల్తానుల దాడులు దాటి నిలిచిన గుడి | Ramappa Temple History Telugu",
+   "comment": "ఇన్ని దాడుల తర్వాత కూడా గుడి నిలవడం మీకు ఏమనిపిస్తోంది?"
   }
  ]
 }

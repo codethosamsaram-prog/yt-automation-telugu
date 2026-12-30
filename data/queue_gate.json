@@ -1,23 +1,5 @@
 [
  {
-  "at": "2026-12-30T12:25+05:30",
-  "file": "boards/queue/pataliputra-greek-guest.json",
-  "branch": "claude/trusting-heisenberg-j9pz8o",
-  "sha": "70c38734ace31c28c944d81e5435fb5dde7b4c46",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:03+05:30",
-  "file": "boards/queue/alien-planet-k2-18b.json",
-  "branch": "claude/alien-planet-k2-18b",
-  "sha": "080e9f7f880cac739f49ee444c84d3e86d7dca76",
-  "result": "refused",
-  "problems": [
-   "2 quotes do not stand word for word on their pages (python research/quote_check.py alien-planet-k2-18b)"
-  ]
- },
- {
   "at": "2026-12-30T14:08+05:30",
   "file": "boards/queue/alien-planet-k2-18b.json",
   "branch": "claude/alien-planet-k2-18b",
@@ -329,6 +311,22 @@
   "file": "boards/queue/chaya-someswara.json",
   "branch": "claude/chaya-one-line",
   "sha": "4a9cb0d99969b10b3091573d10c59d9202e92cd3",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T15:24+05:30",
+  "file": "boards/queue/after-world-war-3.json",
+  "branch": "claude/trusting-heisenberg-g71kt3",
+  "sha": "083b959e40ae56eb82cbf2ee2fd22805b302b7a6",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T15:24+05:30",
+  "file": "boards/queue/ramappa.json",
+  "branch": "claude/trusting-heisenberg-g71kt3",
+  "sha": "3cd8efda32049cd41f79446840cdb51ef4c0ccee",
   "result": "merged",
   "problems": []
  }
