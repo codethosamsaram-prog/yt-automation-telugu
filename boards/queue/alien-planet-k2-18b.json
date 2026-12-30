@@ -1066,33 +1066,17 @@
    "narration": "నక్షత్రం ముందు నుంచి గ్రహం వెళ్తే, వెలుగు కొంచెం తగ్గుతుంది. అంతే, దొరికిపోయినట్టే!",
    "narration_roman": "Nakshatram mundu nunchi graham velthe, velugu konchem thagguthundi. Anthe, dorikipoyinatte!",
    "chapter": 1,
-   "search": "File:Backside of the Kepler space telescope.jpg",
+   "search": "File:NASA's SDO Satellite Captures First Image of 2012 Venus Transit (Close-Up).jpg",
    "visual_type": "ai_image",
-   "visual": "a huge dim orange-red star that fills most of the frame, with one tiny black dot near its left side, the dot twenty times smaller than the star",
+   "visual": "real archive picture: File:NASA's SDO Satellite Captures First Image of 2012 Venus Transit (Close-Up).jpg",
    "shots": [
     {
-     "still": {
-      "subject": "a huge dim orange-red star that fills most of the frame, with one tiny black dot near its left side, the dot twenty times smaller than the star",
-      "moment": "a tiny shadow gives the planet away",
-      "people": "no people visible",
-      "setting": "deep space beside a small dim red star, black sky with fine sharp stars",
-      "weather": "no air, still vacuum",
-      "light": "soft dim reddish light from one side, steady to the end, deep shadows",
-      "camera": "straight on, 85 mm lens",
-      "grade": "muted blue, grey and rust, realistic space documentary look",
-      "details": "soft textured star surface from edge to edge, one tiny sharp black dot",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, extra moons, spaceships with windows"
-     },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "a tiny black dot sits near the left side of the huge red star.",
-      "t1": "the tiny dot slides slowly a little to the right.",
-      "t2": "the tiny dot stays sharp and dark on the red surface.",
-      "camera": "locked camera",
-      "physics": "slow even movement, star stays the same size",
-      "sound": "low steady hum"
-     },
-     "clip_from": "still"
+     "search": "File:NASA's SDO Satellite Captures First Image of 2012 Venus Transit (Close-Up).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
