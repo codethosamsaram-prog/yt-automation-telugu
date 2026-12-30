@@ -11,7 +11,7 @@
   "boards/queue/alien-planet-k2-18b.json": {
    "board_id": "alien-planet-k2-18b",
    "done": 0,
-   "total": 9,
+   "total": 8,
    "pct": 0,
    "ready": false
   },
@@ -136,10 +136,11 @@
   },
   "boards/2026-12-29.json": {
    "board_id": "vyommitra-first-gaganyaan",
-   "done": 8,
-   "total": 8,
-   "pct": 100,
-   "ready": true
+   "done": 0,
+   "total": 0,
+   "pct": 0,
+   "ready": false,
+   "invalid": "403 Client Error: rate limit exceeded for url: https://api.github.com/repos/codethosamsaram-prog/yt-automation-telugu/releases/assets/971191592"
   }
  }
 }
