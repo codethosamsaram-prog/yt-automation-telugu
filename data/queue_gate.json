@@ -1,13 +1,5 @@
 [
  {
-  "at": "2026-12-30T15:20+05:30",
-  "file": "boards/queue/yaganti.json",
-  "branch": "claude/yaganti-two-lines",
-  "sha": "3826c501e317eba4bbb908fcdf4d433708f448e6",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-30T15:22+05:30",
   "file": "boards/queue/chaya-someswara.json",
   "branch": "claude/chaya-one-line",
@@ -330,5 +322,15 @@
   "sha": "ea7988761fda5047cee79c173db21615c4b92fed",
   "result": "merged",
   "problems": []
+ },
+ {
+  "at": "2026-12-31T00:52+05:30",
+  "file": "boards/queue/nalanda-lost-library.json",
+  "branch": "claude/short-endings-2",
+  "sha": "9f2bf17eb320f68f7709d65c1a889612ed4d055c",
+  "result": "refused",
+  "problems": [
+   "4 quotes do not stand word for word on their pages (python research/quote_check.py nalanda-lost-library)"
+  ]
  }
 ]
