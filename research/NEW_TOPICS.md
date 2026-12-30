@@ -3,6 +3,18 @@
 Written by `ytauto/topics.py` every day at 11:30 IST. Do not edit by hand. Rules: CLAUDE.md, WHAT IF RULES.
 Leads only: nothing is proved. Before writing one, search the web and YouTube for it in Telugu; if a well-watched Telugu video already asks the same, change the question or take the next.
 
+## 2026-12-30
+
+**Why videos are getting famous now:**
+
+- Cosmic Terror & Unimaginable Scale: Titles that reveal mind-bending space anomalies or planetary threats beyond human control.
+- First-Person Astonishment & Wonder: Titles framing extreme scientific or physical phenomena as a direct personal, visual experience ('with my own eyes').
+- Extreme Local Crime & Masterminds: Real-world, step-by-step unraveling of a shocking local crime executed by an unexpected figure.
+- Radical Time-Travel / Existential Scenarios: Posing drastic 'what if' situations jumping billions of years into the future or changing Earth's state overnight.
+- Unbelievable Medical Breakthroughs & Survival: Human-driven stories of defying fatal odds or solving medical impossibilities against conventional wisdom.
+
+No idea passed the strict look today: invent your own from the reasons above (CLAUDE.md, WHAT IF RULES).
+
 ## 2026-12-29
 
 **Why videos are getting famous now:**

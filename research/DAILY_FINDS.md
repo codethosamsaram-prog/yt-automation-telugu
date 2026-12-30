@@ -4,6 +4,34 @@ Written by `ytauto/study.py` every day at 11:30 IST. Do not edit by hand.
 **Videos of other channels:** (length and subject checked against the real video) take the technique, never the words, the story or the pictures. Our own numbers (LESSONS.md) and CLAUDE.md win.
 **Projects:** suggestions only. Nothing here is installed, downloaded or run without the owner's yes.
 
+## 2026-12-30
+
+**Subjects taking off now** (full videos of similar channels, under 45 days old; a lead for a topic, never copy the title or the story):
+
+- 😱 మోపిదేవి ఆలయ రహస్యం ఏమిటి? నాగరూపంలో సుబ్రహ్మణ్య స్వామి తపస్సు చేసిన క్షేత్రం! 🐍 god devotional (ss vighnu, 850,177 views in 42 days, 888.8x its normal, youtu.be/3iaJ4CgsrDA)
+- భూమిలోకి వెళ్లే ముందు సీతాదేవి చెప్పిన రహస్యం విని రాముడు కూడా ఏడ్చాడు! 😢 రామాయణం (Telugu Lens, 199,884 views in 17 days, 76.0x its normal, youtu.be/jePHjPg2rEU)
+- సంగమేశ్వరాలయం యొక్క పూర్తి చరిత్ర సప్త నదీ సంగమం Sangameshwara Temple Mystery kurnool (Thej Darpan, 1,153,678 views in 23 days, 62.8x its normal, youtu.be/WsvX1AnHIeA)
+- కర్ణుడికి అంత్యక్రియలు చేయడానికి ఎవరూ ముందుకు రాలేదా? 😢 కృష్ణుడే ఎందుకు ఏడ్చాడు? KarnaLastRites (Telugu Lens, 112,025 views in 21 days, 42.6x its normal, youtu.be/QlJiJVtNwbA)
+- తాటక ఎవరు? 16 ఏళ్ల రాముడు వెయ్య ఏనుగుల బలం ఉన్న రాక్షసిని ఎలా చంపాడు? 🏹 Tataka Vadh Mythology Telugu (GSK stories, 443,592 views in 38 days, 24.2x its normal, youtu.be/bkZzPdAG27k)
+- ముస్లిం కోటలో త్రిశూల ఫిరంగి ఎందుకుంది? Medak Fort (History Facts Telugu, 114,554 views in 6 days, 13.4x its normal, youtu.be/MoqEMRaTOuU)
+- భస్మాసురుడు 🔱శివుడినే ప్రాణభయంతో పరుగులు పెట్టించిన రాక్షసుడు Bhasmasura Mythology Telugu (GSK stories, 236,033 views in 36 days, 12.9x its normal, youtu.be/ukpXk-4AGrM)
+- పాల పొడి నిజంగా పాలేనా లేక కెమికలా? అసలు నిజం! How Milk Powder Is Made (Think Deep, 1,134,354 views in 24 days, 10.0x its normal, youtu.be/At2zv6wZacM)
+
+**History Facts Telugu: The mystery of Bhairavakona cave temples and their astronomical design.** (youtu.be/Ss3x68duBMo, 581,889 views, 67.8x that channel's normal)
+
+- To use: Hook viewers in the first 30 seconds with a specific celestial mystery tied to a temple.
+- To use: Contrast local folklore with archaeological evidence to build narrative tension.
+- To use: Use dramatic lighting and slow zoom-ins on stone carvings to emphasize fine details.
+- Opening: It starts with a cinematic, moody drone shot of foggy cliffs at night, a dramatic voiceover about a secret waterfall and full moon alignment, posing an immediate historical puzzle.
+- Structure: 0:00 Introduction of Bhairavakona caves and the mystery; 0:54 Location and physical features; 1:48 Local folklore of the cowherd; 3:34 The eight lingas and architectural anomalies; 5:08 Two-phase construction theory and inscriptions; 6:32 Triple-decker deity sculptures; 8:07 The climactic full-moon alignment reveal; 9:28 Secret jungle streams and healing waters; 10:36 Pilgrimage crowds and final summary.
+- Voice: Deep, theatrical, steady Telugu baritone, pacing deliberately, using dramatic pauses and direct questions to engage the viewer.
+- Pictures: High-contrast cinematic AI-generated historical recreations and dramatic cave lighting, changing every 3 to 6 seconds, with Telugu title overlays and historical text callouts.
+- Ending: It concludes with sweeping drone shots of the cave temples at sunrise, a final thought on ancient architectural genius, and a call to subscribe and comment.
+- Weak: The narrative occasionally repeats the same historical questions and cave dimensions too many times, dragging the middle section.
+
+- Project github.com/dayuwang401/VidRouteBench (302 stars, Apache-2.0): Provides a benchmark for budgeted video-generation routing to optimize clip and config selection under resource constraints. Helps: Makes Wan video generation more cost-effective and reliable within free resource limits. Needs: CPU Doubt: None seen
+- Project github.com/8toy/antigravity-skills (142 stars, MIT): Offers modular AI agent skills and Rust CLIs specifically tailored for creating film styles, layered documentaries, and automated video workflows. Helps: Improves the structuring and generation of documentary scripts and video workflows on free GitHub machines. Needs: CPU Doubt: Mixed licenses (MIT/CC BY-NC 4.0)
+
 ## 2026-12-29
 
 **Subjects taking off now** (full videos of similar channels, under 45 days old; a lead for a topic, never copy the title or the story):
