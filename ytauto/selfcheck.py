@@ -410,6 +410,15 @@ def main() -> int:
             _me._story_shots(_bd, _b1, _i, [], None)
     finally:
         _sc.shot = _real
+    # 2026-12-30: a photo named twice was swapped for palm-leaf manuscripts from the subscribe lines
+    _two = {"topic": "t", "beats": [{"search": "File:A.jpg", "narration": "x", "shots": [{"search": "File:A.jpg", "pick": 1, "motion": "zoom_in"},
+            {"search": "File:B.jpg", "pick": 1, "motion": "zoom_in"}]} for _ in range(2)] + [{"cta": True, "search": "Palm-leaf manuscript", "shots": []}]}
+    _me.PHOTOS_SHOWN.clear()
+    _log = type("L", (), {"event": lambda *a: None})()
+    _got = [len(_me._story_shots(_two, _two["beats"][_i], _i, [], _log) or []) for _i in range(2)]
+    _me.PHOTOS_SHOWN.clear()
+    if _got != [2, 1] or "Palm-leaf manuscript" in _me._more_searches(_two):
+        bad.append(f"motion_engine repeats a photo or borrows one from the subscribe lines: {_got}")
     if len(_asked) != 12 or set(_asked) != set(_pm.stills(_bd)):
         bad.append(f"premake makes other pictures than the render asks for: {set(_asked) ^ set(_pm.stills(_bd))}")
     from . import enhance as _eh   # 2026-12-27: whole file names were searched as video, Barbarika got 1 real clip instead of 10
