@@ -29,6 +29,13 @@ DHARMA = "https://archive.org/details/iuto_biography-of-dharmasvamin-by-g.-roeri
 TABAQAT = "https://archive.org/details/in.ernet.dli.2015.23988"
 UNESCO = "https://whc.unesco.org/en/list/1502/"
 DOSSIER = "https://whc.unesco.org/uploads/nominations/1502.pdf"
+# the claims cite each book's own text file on archive.org (the checker reads it whole; the PDFs are too big to fetch)
+LIFE_T = "https://archive.org/download/lifeofhuuentsian00sham/lifeofhuuentsian00sham_djvu.txt"
+SIYUKI_T = "https://archive.org/download/siyukibuddhistr00bealgoog/siyukibuddhistr00bealgoog_djvu.txt"
+ITSING_T = "https://archive.org/download/arecordbuddhist01takagoog/arecordbuddhist01takagoog_djvu.txt"
+DHARMA_T = ("https://archive.org/download/iuto_biography-of-dharmasvamin-by-g.-roerich-moscow-ed-by-a.-s.-altekar-k.-p.-jayaswa/"
+            "Biography%20Of%20Dharmasvamin%20By%20G.%20Roerich%20Moscow%20Ed%20By%20A.S.%20Altekar%20K.P.%20Jayaswal%20Series%20Vol.%202%201959%20Patna%20-%20K.P.%20Jayaswal%20Research%20Institute_djvu.txt")
+TABAQAT_T = "https://archive.org/download/in.ernet.dli.2015.23988/2015.23988.Tabakat-i-nasiri--Vol1_djvu.txt"
 EBSCO = "https://www.ebsco.com/research-starters/history/turkish-raiders-destroy-buddhist-university-nalanda"
 TABAQAT2 = "https://distantreader.org/stacks/trust/yul/yul_12265780_001_00.txt"
 JW = "https://journeytothewestresearch.com/2025/08/09/origin-of-the-white-turtle-accident-in-journey-to-the-west-chapters-98-and-99/"
@@ -643,10 +650,10 @@ b.beat("u7", "ప్రతి గది గోడలో పుస్తకాల
        [b.photo(P["niche"]), b.photo(P["well"], cue="బావులు")])
 b.beat("u8", "ఇరవై మూడు హెక్టార్ల ఈ చోటుని, ట్వెంటీ సిక్స్టీన్‌లో యునెస్కో వరల్డ్ హెరిటేజ్‌గా ప్రకటించింది.",
        "Iravai moodu hectarla ee chotuni, twenty sixteenlo UNESCO World Heritagegaa prakatinchindhi.", 6,
-       scene=doc("Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar", "UNESCO World Heritage Centre, inscribed 2016: " + UNESCO, "UNESCO, 2016",
-                 ["Nalanda stands out as the most ancient university of the Indian Subcontinent.",
-                  "It engaged in the organized transmission of knowledge over an uninterrupted period of 800 years."],
-                 "Nalanda stands out as the most ancient university of the Indian Subcontinent."), search=P["pano"])
+       scene=doc("Three Sites in India Inscribed in World Heritage List", "Embassy of India, Astana, 28 July 2016: " + EMBASSY, "UNESCO, 2016",
+                 ["The Nalanda Mahavihara, founded in 5th century CE, was an international centre for organized learning.",
+                  "It attracted scholars from Indian subcontinent and beyond and received patronage of local rulers and foreign kings for unbroken period of 800 years."],
+                 "The Nalanda Mahavihara, founded in 5th century CE, was an international centre for organized learning."), search=P["pano"])
 b.beat("u9", "నలంద లైబ్రరీ కథ మీరు వినే ఉంటారు. తొమ్మిది అంతస్తులు, తొంభై లక్షల పుస్తకాలు.",
        "Nalanda library katha meeru vine untaaru. Thommidhi anthasthulu, thombhai lakshala pusthakaalu.", 6,
        [b.photo(P["corridor"])])
@@ -690,55 +697,55 @@ b.beat("u20", "మన చరిత్రలో దాగిన ఇలాంట�
 C = b.claim
 claims = [
     C("In 1235 the Tibetan monk Dharmasvamin was at Nalanda; the head teacher Rahula Sribhadra was more than ninety years old and about seventy monks studied there.",
-      "h1 h2 l0 l3 l4", "fact", [DHARMA, DOSSIER], "There resided a venerable and learned monk who was more than ninety years old"),
+      "h1 h2 l0 l3 l4", "fact", [DHARMA_T, DOSSIER], "There resided a venerable and learned monk who was more than ninety years old"),
     C("Warned that soldiers would kill them, the old teacher told the others to flee; Dharmasvamin carried him on his shoulders to a shrine nearby with rice, sugar and books; some three hundred soldiers came, did not find them and went back.",
-      "h0 h3 h4 l5 l6 l7 l8 l9 l10 l11 l12 l13 l14 l15 l16", "fact", [DHARMA, EBSCO],
+      "h0 h3 h4 l5 l6 l7 l8 l9 l10 l11 l12 l13 l14 l15 l16", "fact", [DHARMA_T, EBSCO],
       "While they were staying there, suddenly some three hundred Turushka soldiers appeared, armed and ready for battle."),
     C("Of the 84 viharas many were damaged and nobody looked after them; only two were in a serviceable condition in 1235.",
-      "l1 l2", "fact", [DHARMA, DOSSIER], "The Dha-na-ba and Ghuna-bha were still in a useable condition."),
+      "l1 l2", "fact", [DHARMA_T, DOSSIER], "The Dha-na-ba and Ghuna-bha were still in a useable condition."),
     C("Dharmasvamin's account is the last description of Nalanda while it was in use; by 1235 it had been ravaged at least three times.",
-      "l17 k12", "fact", [DOSSIER, DHARMA], "By 1235 CE the Nalanda Mahavihara had been ravaged at least thrice"),
+      "l17 k12", "fact", [DOSSIER, DHARMA_T], "By 1235 CE the Nalanda Mahavihara had been ravaged at least thrice"),
     C("Students from abroad had to pass hard questions from the keeper of the gate; seven or eight in ten failed, two or three were admitted.",
-      "g1 g2 g3 g4 g5", "fact", [SIYUKI, SCROLL], "No more than two or three out of ten were admitted"),
+      "g1 g2 g3 g4 g5", "fact", [SIYUKI_T, SCROLL], "No more than two or three out of ten were admitted"),
     C("Xuanzang (Hiuen Tsiang) travelled about three years to reach India and was met near Nalanda by two hundred priests and some thousand lay people with standards, umbrellas, flowers and perfumes.",
-      "g7 g8 g9 g10 g11 d12", "fact", [LIFE, SCROLL], "with two hundred priests and some thousand lay patrons"),
+      "g7 g8 g9 g10 g11 d12", "fact", [LIFE_T, SCROLL], "with two hundred priests and some thousand lay patrons"),
     C("The head of Nalanda was Silabhadra, whom the community did not call by his name out of respect; Xuanzang came to learn the Yoga-sastra.",
-      "d0 d1 d2 d3", "fact", [LIFE, SCROLL], "do not venture to call him by his name"),
+      "d0 d1 d2 d3", "fact", [LIFE_T, SCROLL], "do not venture to call him by his name"),
     C("Silabhadra's disciple told that the teacher had suffered colic for over twenty years, wished to starve himself, and in a dream saw three figures of gold, crystal and silver who told him a priest from China would come to study with him; after that the pain stopped. This is a story told in Xuanzang's biography.",
-      "d4 d5 d6 d7 d8 d9 d10 d11 d13", "legend", [LIFE, SCROLL],
+      "d4 d5 d6 d7 d8 d9 d10 d11 d13", "legend", [LIFE_T, SCROLL],
       "Do not overlook that there is a priest of the country of China who delights in examining the great Law and is desirous to study with you"),
     C("Xuanzang received each day 120 jambiras, 20 areca nuts, 20 nutmegs, an ounce of camphor and Mahasali rice that grows only in Magadha and is given to the king or great religious men; three measures of oil a month, butter daily, and a riding elephant.",
-      "t0 t1 t2 t3 t4 t5", "fact", [LIFE, SCROLL], "Each day he received 120 Jambiras"),
+      "t0 t1 t2 t3 t4 t5", "fact", [LIFE_T, SCROLL], "Each day he received 120 Jambiras"),
     C("The king remitted the revenues of about 100 villages to the monastery; 200 householders brought rice, butter and milk daily, so the students did not need to ask for anything.",
-      "t6 t7 t8", "fact", [LIFE, DOSSIER, ITSING], "has remitted the revenues of about 100 villages for the endowment of the convent"),
+      "t6 t7 t8", "fact", [LIFE_T, DOSSIER, ITSING_T], "has remitted the revenues of about 100 villages for the endowment of the convent"),
     C("Xuanzang's biography gives about 10,000 priests at Nalanda; Yijing, who lived there ten years, gives more than 3,000 and more than 200 villages.",
-      "t9 t10 t11 f6", "fact", [LIFE, ITSING, SCROLL], "the number of the residents is great and exceeds 3,000"),
+      "t9 t10 t11 f6", "fact", [LIFE_T, ITSING_T, SCROLL], "the number of the residents is great and exceeds 3,000"),
     C("Besides Buddhist books they studied the Vedas, logic (Hetuvidya), grammar (Sabdavidya), medicine (Chikitsavidya) and other subjects; about 100 pulpits for preaching were set up daily and debates ran from morning till night.",
-      "t12 t13 t14 t15", "fact", [LIFE, DOSSIER, SIYUKI], "Within the Temple they arrange every day about 100 pulpits for preaching"),
+      "t12 t13 t14 t15", "fact", [LIFE_T, DOSSIER, SIYUKI_T], "Within the Temple they arrange every day about 100 pulpits for preaching"),
     C("Nalanda used a clepsydra (water clock); the hours were announced by striking a drum in a loft.",
-      "t16", "fact", [ITSING, DOSSIER], "followed the measure of time by a clepsydra (water clock)"),
+      "t16", "fact", [ITSING_T, DOSSIER], "followed the measure of time by a clepsydra (water clock)"),
     C("Xuanzang's biography says the whole establishment was surrounded by a brick wall with one gate, that the upper rooms towered above the clouds, with ponds of blue lotus and mango groves, and that six kings in succession built it; the ASI dossier also describes a gated wall.",
-      "t17 t18 t19 t20", "fact", [LIFE, DOSSIER], "Thus six kings in connected succession added to these structures."),
+      "t17 t18 t19 t20", "fact", [LIFE_T, DOSSIER], "Thus six kings in connected succession added to these structures."),
     C("At the founding a soothsayer is said to have foretold that the monastery would flourish for a thousand years (a story recorded by Xuanzang).",
-      "t21", "legend", [SIYUKI, SCROLL], "For a period of a thousand years it will flourish still"),
+      "t21", "legend", [SIYUKI_T, SCROLL], "For a period of a thousand years it will flourish still"),
     C("Nalanda carried on organized teaching over an uninterrupted period of about 800 years and is the most ancient university of the Indian subcontinent (UNESCO).",
-      "t22 u8", "fact", [UNESCO, DOSSIER, SCROLL], "It engaged in the organized transmission of knowledge over an uninterrupted period of 800 years."),
+      "t22 u8", "fact", [UNESCO, EMBASSY, DOSSIER, SCROLL], "received patronage of local rulers and foreign kings for unbroken period of 800 years"),
     C("Balaputradeva, king of Suvarnadvipa (Sumatra), had a vihara built at Nalanda and the revenue of five villages was granted for it (copper plate of Devapala, 9th century).",
       "f0 f1 f2 f3", "fact", [DOSSIER, SCROLL], "Balaputradeva of Suvarnadvipa who enabled the construction of a vihara"),
     C("Nagarjuna was said to have taught at Nalanda, but evidence for this is scant.",
       "f4 f5", "legend", [SCROLL], "was said to have taught here in the second century CE (though evidence for this is scant)"),
     C("Crossing the river Sindhu on the way home, a storm nearly sank the boat; the keeper of the books fell in and was rescued, but fifty manuscript copies of sutras and the flower seeds were lost; the king said rivers punish those who carry flower seeds.",
-      "r0 r1 r2 r3 r4 r5 r6", "fact", [LIFE, JW], "there were lost fifty manuscript copies of Sutras"),
+      "r0 r1 r2 r3 r4 r5 r6", "fact", [LIFE_T, JW], "there were lost fifty manuscript copies of Sutras"),
     C("Xuanzang brought back 657 volumes carried on twenty horses and translated seventy-four of them into Chinese.",
-      "r7 r8 r9 r10", "fact", [LIFE, NLB], "comprising 657 distinct volumes, carried upon twenty horses."),
+      "r7 r8 r9 r10", "fact", [LIFE_T, NLB], "comprising 657 distinct volumes, carried upon twenty horses."),
     C("The writings of Xuanzang and Yijing are the chief sources for Nalanda.",
       "r11", "fact", [SCROLL, DOSSIER], "Our chief sources for Nalanda are the writings of Xuanzang and Yijing"),
     C("Patronage dwindled with the fall of the regional powers, and the Khilji armies in the 13th century became consequential to the monasteries.",
       "k0 k1 k2", "fact", [DOSSIER, SCROLL], "the dwindling patronage and political instability"),
     C("Minhaj-us-Siraj's Tabakat-i-Nasiri tells, from a soldier who was there (Samsam-ud-Din), that Muhammad-i-Bakhtyar attacked a fortress with two hundred horsemen; its people had shaven heads and were slain; many books were found, nobody was left to read them, and the fortress and city proved to be a college called Bihar.",
-      "k3 k4 k5 k6 k7 k8", "fact", [TABAQAT, TABAQAT2], "it was found that the whole of that fortress and city was a college"),
+      "k3 k4 k5 k6 k7 k8", "fact", [TABAQAT_T, TABAQAT2], "it was found that the whole of that fortress and city was a college"),
     C("The chronicle does not name Nalanda; it speaks of Bihar, where the Odantapuri mahavihara stood (today's Bihar Sharif); historians differ on whether the raid it describes hit Nalanda.",
-      "k9 k10 k11", "disputed", [TABAQAT, CC, DHARMA, DOSSIER], "A military force had been stationed at Odantapuri (Bihar Sharif)"),
+      "k9 k10 k11", "disputed", [TABAQAT_T, CC, DHARMA_T, DOSSIER], "A military force had been stationed at Odantapuri (Bihar Sharif)"),
     C("For more than 700 years the site was not mentioned until British surveyors (Buchanan-Hamilton, Kittoe) identified the mounds at Bargaon; Cunningham's survey (1862) confirmed them; the remains lay under the earth for over seven centuries.",
       "u0 u1 u3 u4", "fact", [DOSSIER, UNESCO, SCROLL], "For more than 700 years no mention of the site was made"),
     C("Stanislas Julien's French translation of Xuanzang (1853) led archaeologists to the site.",
@@ -746,11 +753,11 @@ claims = [
     C("The ASI excavated the site for about twenty years from 1916 (to 1938), from under 8 feet of earth; eleven viharas were found; cells had wall niches for books, and wells, drains and stoves.",
       "u5 u6 u7", "fact", [DOSSIER, SCROLL], "excavated the site between 1916 and 1938"),
     C("UNESCO inscribed the 23-hectare Archaeological Site of Nalanda Mahavihara on the World Heritage List in 2016.",
-      "u8", "fact", [UNESCO, EMBASSY, DOSSIER], "Spread over an area of 23 hectares"),
+      "u8", "fact", [UNESCO, EMBASSY, DOSSIER], "The 23 HA property-limits of the Property enclose all surviving remains"),
     C("Later tradition names three libraries (Ratnasagara, Ratnodadhi, Ratnaranjaka); a Tibetan source speaks of nine storeys, which seems implausible for the building technology of the day; no remains of these libraries have been found and the location is uncertain.",
       "h8 u9 u10 u11 u12 u14", "legend", [DOSSIER, SCROLL], "no remains of the famed libraries- Ratnasagara, Ratnadodhi and Ratnaranjak has been found"),
     C("The 'nine million books' and 'burned for months' stories are not in the old eyewitness and chronicle accounts read for this script (Xuanzang, Yijing, Minhaj, Dharmasvamin); they are later stories.",
-      "h8 u13", "disputed", [LIFE, ITSING, TABAQAT, DHARMA, SCROLL], "the library\u2019s location remains uncertain"),
+      "h8 u13", "disputed", [LIFE_T, ITSING_T, TABAQAT_T, DHARMA_T, SCROLL], "the library\u2019s location remains uncertain"),
 ]
 
 board = {
