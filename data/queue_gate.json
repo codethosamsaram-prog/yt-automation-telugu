@@ -211,5 +211,55 @@
   "problems": [
    "16 quotes do not stand word for word on their pages (python research/quote_check.py slv3-fall-and-rise)"
   ]
+ },
+ {
+  "at": "2026-12-30T14:39+05:30",
+  "file": "boards/queue/british-never-came.json",
+  "branch": "claude/openings-not-alike",
+  "sha": "9874f3a37a15c2a12e492cbce2c5871e64ecba38",
+  "result": "refused",
+  "problems": [
+   "opening: no humble, warm line to the viewer in beats 1-6 (CLAUDE.md, Opening)"
+  ]
+ },
+ {
+  "at": "2026-12-30T14:39+05:30",
+  "file": "boards/queue/chaya-someswara.json",
+  "branch": "claude/openings-not-alike",
+  "sha": "7515f4bf52da471471f73290c97352c092815b5e",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T14:39+05:30",
+  "file": "boards/queue/lepakshi.json",
+  "branch": "claude/openings-not-alike",
+  "sha": "c6906cd8186b4fd05caa40cdc4a7ce509b1ff3d7",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T14:39+05:30",
+  "file": "boards/queue/palace-treasure-on-the-run.json",
+  "branch": "claude/openings-not-alike",
+  "sha": "913f7483cc0a6a2b4a5a8a3e1095726c1d9f5afa",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T14:39+05:30",
+  "file": "boards/queue/pataliputra-greek-guest.json",
+  "branch": "claude/openings-not-alike",
+  "sha": "1868c66e633b941807457869c47234b59e112775",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T14:39+05:30",
+  "file": "boards/queue/temples-under-sand.json",
+  "branch": "claude/openings-not-alike",
+  "sha": "34f211d3432453b5185c562f7ee939ef386f0e24",
+  "result": "merged",
+  "problems": []
  }
 ]
