@@ -544,6 +544,8 @@ It also checks every `document` / news card: those lines are on screen as the so
 **Same name, other place:** many temples share a name (Commons' "Sangam sangameswaramTemple.jpg" is in Srikakulam, not Nandyal). Before a photo
 `search` is used, open the contact sheet and the photo's own page; no photo of THIS place = the river, the hills or an AI still, never a namesake.
 
+**Different photos, from the story's own year (2026-12-30):** the 1971 bank video named one modern Delhi street 15 times; each time it was used up another photo took its place (palm leaves, tree roots) and the video failed its checks twice. Name a different exact file for every photo shot, also for the `search` behind a `footage` shot. For a story after about 1850 search Commons with the year first ("Delhi 1971" gave ten real street photos from that very year). In a picture prompt never write "ring", "crown" or "inscribed" for something else than a planet's ring, a European crown or readable letters: describe the shape.
+
 **Facts that age (2026-12-30):** a line that says "still", "now", "today", "nobody yet" or names a living company, prize, court case, planned launch or record can turn false while the script waits.
 Search this month's news for each such line when you write it AND again when you touch the script. Found that day in one waiting script: "the East India Company name lives on in a London shop", while the
 shop's company had been wound up in October 2025 (London Gazette). Say what was true at a named date instead of "now". A date in a search summary is not proof either: open the page and read its own date.
