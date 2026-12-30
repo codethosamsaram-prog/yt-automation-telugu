@@ -123,3 +123,4 @@
 {"at": "20261230-1804", "branch": "improve/20261230-2331-publish-grow-realphotos", "result": "merged", "change": "Coming videos keep their real photos even when the photo library's search is too busy", "selfcheck_tail": ""}
 {"at": "20261230-1819", "branch": "improve/20261230-temple-hooks", "result": "merged", "change": "Rule: temple thumbnails use a different hook each time, not just the temple's name", "selfcheck_tail": ""}
 {"at": "20261230-1902", "branch": "improve/20261231-few-words", "result": "merged", "change": "Few-words thumbnail layout for temple videos; every extra Short must end on an open question", "selfcheck_tail": ""}
+{"at": "20261230-1937", "branch": "improve/20261231-thumb-retry", "result": "merged", "change": "Merge check: read a quote's page again before refusing; a run started by hand judges a refused script again", "selfcheck_tail": ""}
