@@ -500,6 +500,9 @@ def main() -> int:
         bad.append("writer.same_opening: misses a repeated opening line, or flags a new one")
     if writer.extra_short_problems(["మన చంద్రయాన్ మాయమైంది.", "అది దొరికిందా?"], 0, 1) or len(writer.extra_short_problems(["ఇంకోసారి అదే జరిగింది.", "మాట " * 120], 0, 1)) != 2:
         bad.append("writer.extra_short_problems: misses a vague or too long extra Short, or flags a good one")
+    _r = lambda a, z: {"from": a, "to": z}   # noqa: E731
+    if len(writer.shared_short_beats([_r(1, 5)], [_r(5, 9), _r(9, 12), _r(13, 15)])) != 2 or writer.shared_short_beats([_r(1, 5)], [_r(6, 9)]):
+        bad.append("writer.shared_short_beats: misses an extra Short that repeats another one, or flags a good one")
     _lg = lambda w, **k: {"shots": [{"still": {"subject": w}, "clip": {"t0": "a flame sways"}, **k}]}   # noqa: E731
     if len(writer.lingam_clips([_lg("a dark stone linga"), _lg("a Shivalingam"), _lg("lingering smoke"), _lg("a linga", clip_from="photo"), {"shots": [{"still": {"subject": "a linga"}}]}])) != 2:
         bad.append("writer.lingam_clips: misses an AI lingam in a clip, or flags a photo, a still or another word")
