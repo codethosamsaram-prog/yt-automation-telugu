@@ -586,26 +586,26 @@
    "chapter": 0,
    "search": "File:Chayasomeshwara Temple 01.jpg",
    "visual_type": "ai_image",
-   "visual": "a dark vertical band of shadow on the pale back wall of a small stone sanctum, the linga below it",
+   "visual": "one dark vertical band of shadow on the pale bare back wall of a small stone sanctum, a small oil lamp on the floor below",
    "shots": [
     {
      "still": {
-      "subject": "a dark vertical band of shadow on the pale back wall of a small stone sanctum, the linga below it",
+      "subject": "one dark vertical band of shadow on the pale bare back wall of a small stone sanctum, a small oil lamp on the floor below",
       "moment": "the shadow standing still while an oil lamp flickers",
       "people": "no people visible",
-      "setting": "a small dark 11th-century stone sanctum in Telangana: plain grey stone walls, a carved dark doorframe, a dark vertical band of shadow on the pale back wall above one smooth solid upright black stone pillar with straight sides and a rounded dome top, on a low round stone base with a spout",
+      "setting": "a small dark 11th-century stone sanctum in Telangana: plain grey stone walls, a carved dark doorframe, a dark vertical band of shadow on the pale back wall, an empty stone floor below it",
       "weather": "still air inside, dust floating in the light",
       "light": "warm oil-lamp glow, deep shadows",
       "camera": "slow push through the carved doorway, 35 mm lens, shadow in the centre",
       "grade": "moody teal shadows with warm amber highlights, crushed blacks, mysterious documentary look",
-      "details": "a brass lamp, flowers, a sacred thread on the base",
+      "details": "a brass lamp, a few flowers on the floor",
       "avoid": "English text, readable signs, pots, jars, lids, a face on the linga, standing Nandi, walking statues, curved North Indian towers, modern vehicles, plastic, cartoon style, real faces"
      },
      "motion": "zoom_in",
      "label": "CHAYA SOMESWARA",
      "label_te": "ఛాయా సోమేశ్వరాలయం",
      "clip": {
-      "t0": "a small oil lamp flickers at the foot of a dark stone linga inside a dim sanctum.",
+      "t0": "a small oil lamp flickers on the stone floor in front of the pale back wall of a dim sanctum.",
       "t1": "the flame sways gently; the dark vertical shadow on the wall behind stays exactly where it is.",
       "t2": "the camera eases slowly closer through the doorway; the light stays steady to the end.",
       "camera": "slow push in, steady",

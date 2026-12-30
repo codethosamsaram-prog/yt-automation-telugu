@@ -285,5 +285,23 @@
   "sha": "a22777c2d66b9dd4b887cc8f6dc4df982feb3378",
   "result": "merged",
   "problems": []
+ },
+ {
+  "at": "2026-12-30T14:46+05:30",
+  "file": "boards/queue/ashwatthama.json",
+  "branch": "claude/no-ai-lingam-clips",
+  "sha": "6b06d476619cb115ccb62780e548aae4077a425d",
+  "result": "refused",
+  "problems": [
+   "1 quotes do not stand word for word on their pages (python research/quote_check.py ashwatthama)"
+  ]
+ },
+ {
+  "at": "2026-12-30T14:46+05:30",
+  "file": "boards/queue/chaya-someswara.json",
+  "branch": "claude/no-ai-lingam-clips",
+  "sha": "be0bea0b39025a98638574e7ffcd45ef55232dfa",
+  "result": "merged",
+  "problems": []
  }
 ]
