@@ -63,7 +63,17 @@
    }
   ],
   "few_words": true,
-  "scene_only": true
+  "scene_only": true,
+  "scene_photo": {
+   "search": "File:Hanging Pillar Of Lepakshi.jpg",
+   "title_has": "Hanging Pillar Of Lepakshi",
+   "caption": "HANGING PILLAR",
+   "crop": [
+    0.286,
+    0.4,
+    0.714
+   ]
+  }
  },
  "description": [
   "లేపాక్షి వీరభద్ర గుడిలో నేల తాకని స్తంభం నిజంగా గాల్లో వేలాడుతోందా? పంతొమ్మిది వందల ఐదు నాటి అనంతపురం గెజిటీర్ ఆ స్తంభం గురించి ఏం రాసిందో, గుడ్డ ట్రిక్ వెనుక నిజం ఏంటో ఈ వీడియోలో చూడండి. జటాయువు, సీతమ్మ పాదం, విరుపణ్ణ కళ్ల మరకల కథలను కథలుగానే చెప్పాం.",
