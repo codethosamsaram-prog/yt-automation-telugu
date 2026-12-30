@@ -425,6 +425,10 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
      shadow). If the question is about aliens, SHOW the alien. No shocked human faces/avatars, no real person's likeness.
    - `scene`: the real place as a realistic photograph, wide, calm sky on the right (the words go there).
    - `big`: the temple's/place's/hero's NAME in English, max 20 letters (`KAILASA TEMPLE`, `VAULT B`), one part yellow.
+     **Temple videos: never just "<NAME> TEMPLE" (owner 2026-12-30: boring; "2000 years history of this ___ temple", "not every time, keep random similar to it").**
+     `big` = a short hook, a DIFFERENT kind from the temple videos before it: its age (`400-YEAR CURSE`, `800 YEARS ON SAND`), a warning (`DO NOT OPEN`),
+     a question (`WHOSE SHADOW?`), the strange thing (`HANGING PILLAR`). The age is the temple's REAL one, proven by `claims`, never a round 2,000. The
+     temple's name goes in `label` (Telugu) or `tag`; `label` must work alone, the simple style drops the tag.
    - `label`: the curiosity QUESTION in the red box, Telugu mixed with English, ends in `?` (`ALIENS కట్టారా?`).
      Sensational questions are welcome, but a question only, never a false statement, and **the script must answer it**.
    - `tag` (place | century), `chips` (2 x number + words; every number proven by `claims`), `photos` (2 REAL photos:

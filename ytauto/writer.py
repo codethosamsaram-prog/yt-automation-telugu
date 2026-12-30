@@ -262,7 +262,8 @@ class ThumbDesign(BaseModel):
     subject_style: Literal["photo", "creature", "figure"] = "photo"
     scene: str = Field(min_length=60, max_length=900, description="The real place as a realistic photo in ordinary light (no glow, beams or fire), a temple clearly recognisable, wide, open sky on the right.")
     big: list[tuple[str, Literal["white", "yellow"]]] = Field(min_length=1, max_length=3, description=(
-        "The place's / hero's NAME in English, up to ~18 letters: [['KAILASA','white'],[' TEMPLE','yellow']]."))
+        "The place's / hero's NAME in English, up to ~18 letters: [['KAILASA','white'],[' TEMPLE','yellow']]. "
+        "A temple video: a short hook instead, another kind each time (400-YEAR CURSE, WHOSE SHADOW?, DO NOT OPEN), real age only."))
     label: str = Field(min_length=4, max_length=40, description="The curiosity question (Telugu, English words welcome), ends in ? (or a proud ! line, owner 2026-12-23)")
     tag: str = Field(default="", max_length=28, description="Yellow tag: place | century.")
     chips: list[tuple[str, str]] = Field(min_length=1, max_length=2, description="[[number, 'WORDS']], each proven by `claims`.")
