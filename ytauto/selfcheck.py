@@ -440,6 +440,10 @@ def main() -> int:
         bad.append("enhance._queries takes its searches from the subscribe lines")
     if not _n[0] or _n[1]:
         bad.append(f"enhance.real_photos uses photos that do not fit the line: {_n}")
+    from . import prompts as _pr   # 2026-12-30: temples stood under a space telescope, the prompt itself named them
+    _sf = {k: "x" for k in ("subject", "moment", "people", "weather", "light", "camera", "grade", "details")}
+    if "temple" in _pr.still({**_sf, "setting": "deep space beside a small red star"}).lower() or "gopuram" not in _pr.still({**_sf, "setting": "a village"}):
+        bad.append("prompts.still names temples in a space picture (or no longer guards temple pictures)")
     from . import topic_model as _tm
     import numpy as _np
     _r = _np.random.default_rng(0)
