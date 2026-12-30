@@ -8,7 +8,8 @@ on:
   workflow_dispatch:
     inputs:
       branch: { description: "claude/* branch to check", required: true }
-concurrency: { group: queue-merge, cancel-in-progress: false }
+# One waiting line per branch (2026-12-30): with one line for all, GitHub silently cancels the middle one of three scripts. push_retry.sh settles two at once.
+concurrency: { group: "queue-merge-${{ github.ref }}-${{ inputs.branch }}", cancel-in-progress: false }
 jobs:
   gate:
     runs-on: ubuntu-latest
