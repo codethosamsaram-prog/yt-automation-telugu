@@ -92,32 +92,31 @@ B("years", "తర్వాత ఇరవై ఎనిమిదేళ్ళు, �
   "Tharvaatha iravai enimidellu, oka current kanche venaka camp lo bathikindi.", 0, [
     S("a tall wire fence on concrete posts running along a snowy ridge above grey barracks", "the fence that held her for decades", "white insulators on the posts, snow on the wires",
       "long lens from far, 135 mm", label="28 YEARS", te="ఇరవై ఎనిమిదేళ్ళు", **CAMP)])
-B("why", "ఎందుకు తీసుకెళ్ళారు? ఆ ప్రశ్న అడిగితే చాలు, అక్కడ చంపేస్తారు.",
-  "Enduku theesukellaaru? Aa prashna adigithe chaalu, akkada champesthaaru.", 0, [
-    S("one bare wooden door of a grey barrack, shut, snow on the step", "a question nobody may ask", "an iron bolt, frost on the wood", "tight shot, 85 mm lens", **CAMP)], reveal=True)
 B("proof", "బయటికి వచ్చాక, అమెరికా కాంగ్రెస్ ముందు ఆమె చెప్పిన మాట ఇదే.",
   "Bayatiki vachaaka, America Congress mundu aame cheppina maata ide.", 0,
   scene=doc("Human Rights in North Korea: Challenges and Opportunities (House hearing, 20 September 2011)", H11, "WHY SHE WAS SENT",
             ["I only found out after I was out of that hell-on-earth camp number 18 why I was sent to the prison camp: Because my grandfather had defected South Korea during the Korean War."],
-            "Because my grandfather had defected South Korea during the Korean War."), search="File:" + PANEL)
+            "Because my grandfather had defected South Korea during the Korean War."), search="File:" + PANEL, callout="28 ఏళ్ళు", callout_sub="CAMP 18")
 B("nofault", "ఆమె చేసిన తప్పు ఏమీ లేదు. శిక్ష... ఆమె తాత చేసిన పనికి.",
   "Aame chesina thappu emee ledu. Shiksha... aame thaatha chesina paniki.", 0, [
     S("an old black and white family photograph lying on a wooden table, the face of the grandfather in it scratched away", "the man the punishment was for",
       "bent photo corners, dust, a cracked glass frame beside it", "top-down close-up, 50 mm lens", label="HER GRANDFATHER", te="ఆమె తాత", **HOME70)], reveal=True)
-B("south", "ఆ తాత చేసిందల్లా, యుద్ధం టైమ్‌లో దక్షిణ కొరియాకి వెళ్ళిపోవడం.",
-  "Aa thaatha chesindallaa, yuddham time lo Dakshina Korea ki vellipovadam.", 0, [
+B("south", "తాత చేసిందల్లా, యుద్ధం టైమ్‌లో దక్షిణ కొరియాకి వెళ్ళిపోవడం. అంతే.",
+  "Thaatha chesindallaa, yuddham time lo Dakshina Korea ki vellipovadam. Anthe.", 0, [
     N(BORDER), S("a long empty country road leading south through bare winter hills, one old wooden cart left at the side", "the road south in wartime",
                  "frozen puddles, a torn straw mat on the cart", "wide shot, 24 mm lens", cue="దక్షిణ",
                  setting="bare hills of the Korean countryside in 1951, no houses", weather="cold winter morning, low cloud", light="flat pale light",
                  grade="black and white war-era photograph look, soft grain", people="no people visible")])
+B("why", "లోపల ఉన్నప్పుడు ఎందుకని అడిగితే చాలు, అక్కడ చంపేస్తారు.",
+  "Lopala unnappudu endukani adigithe chaalu, akkada champesthaaru.", 0, [
+    S("one bare wooden door of a grey barrack, shut, snow on the step", "a question nobody may ask", "an iron bolt, frost on the wood", "tight shot, 85 mm lens", **CAMP)], reveal=True)
 B("humble", "వినడానికే బరువుగా ఉంది కదా. రండి, ఈ కథ మీతో కలిసి నేనూ మెల్లగా తెలుసుకుంటాను.",
   "Vinadaanike baruvugaa undi kadaa. Randi, ee katha meetho kalisi nenoo mellagaa thelusukuntaanu.", 0, [N(DARK)])
 B("rule", "ఒకరి పనికి, మూడు తరాలకి శిక్ష వేసే ఆ రూల్ ఎలా పుట్టింది?",
-  "Okari paniki, moodu tharaalaki shiksha vese aa rule elaa puttindi?", 0, [
-    S("three empty chairs of different sizes in a row in a bare room, an old man's coat on the first, a child's coat on the last", "three generations, one punishment",
-      "worn wooden chairs, dust in the light", "eye level wide, 35 mm lens", label="3 GENERATIONS", te="మూడు తరాలు", **HOME70)])
-B("name", "ఆ అమ్మాయి పేరు కిమ్ హే సూక్. ఆమెకు చివరికి ఏమైందో, వీడియో చివర్లో చెప్తాను.",
-  "Aa ammaayi peru Kim Hye Sook. Aameku chivariki emaindo, video chivarlo chepthaanu.", 0, [
+  "Okari paniki, moodu tharaalaki shiksha vese aa rule elaa puttindi?", 0,
+  scene=check("ఒకరి పనికి శిక్ష ఎవరికి?", ("తాత", True, 0.5), ("కొడుకు", True, 1.5), ("మనవరాలు", True, 2.6)), search="iss038e038300")
+B("name", "కిమ్ హే సూక్, అదే ఆ అమ్మాయి పేరు. చివరికి ఆమెకు ఏమైంది? వీడియో చివర్లో చెప్తాను.",
+  "Kim Hye Sook, ade aa ammaayi peru. Chivariki aameku emaindi? Video chivarlo chepthaanu.", 0, [
     S("a schoolgirl standing alone at the edge of a misty mountain valley, seen from behind", "the girl whose story this is", "a cloth bag, bare trees, the valley below in mist",
       "wide shot from behind, 35 mm lens", people=GIRL, label="KIM HYE-SOOK")])
 
@@ -133,8 +132,8 @@ B("ask", "ఆయన యుద్ధంలో ఎటు వైపు ఉన్న
   "Aayana yuddhamlo etu vaipu unnaadu? Aasthi undaa? Ye devunni nammaadu?", 1, [
     S("an open file folder on a wooden desk with a small old photo clipped to the first page", "questions about a grandfather", "a fountain pen, a rubber stamp, a brass desk lamp",
       "top-down close-up, 50 mm lens")])
-B("songbun", "ఆ జవాబులతో మీకు ఒక ముద్ర పడుతుంది. ఆ ముద్ర పేరు, సోంగ్‌బున్.",
-  "Aa javaabulatho meeku oka mudra paduthundi. Aa mudra peru, Songbun.", 1, [
+B("songbun", "జవాబులన్నీ కలిపి, మీ మీద ఒక ముద్ర పడుతుంది. దాని పేరు సోంగ్‌బున్.",
+  "Javaabulannee kalipi, mee meeda oka mudra paduthundi. Daani peru Songbun.", 1, [
     S("a heavy rubber stamp held over a page in a file", "the mark that decides a life", "an ink pad, a worn wooden handle, a small shadow on the paper",
       "tight close-up, 85 mm lens", label="SONGBUN", te="పుట్టుక ముద్ర")])
 B("decides", "అది మీరు ఎక్కడ ఉండాలో, ఏ ఉద్యోగం చేయాలో డిసైడ్ చేస్తుంది.",
@@ -156,8 +155,8 @@ B("hostile", "కింద ఉన్న మూడో గ్రూప్ పే�
   "Kinda unna moodo group peru vinte shock avuthaaru. Shathruvula class!", 1, [
     S("one thin folder tied with black string set apart at the far end of an empty desk", "the third group", "a long shadow from the lamp", "tight close-up, 85 mm lens",
       label="HOSTILE CLASS", te="శత్రువుల క్లాస్")], reveal=True)
-B("fiftyone", "ఆ మూడు గ్రూపుల లోపల, మళ్ళీ యాభై ఒక్క రకాల లెక్కలు.",
-  "Aa moodu groupula lopala, malli yaabhai okka rakaala lekkalu.", 1, [
+B("fiftyone", "మూడు గ్రూపుల లోపల మళ్ళీ యాభై ఒక్క రకాలు. కళ్లు తిరిగే లెక్క.",
+  "Moodu groupula lopala malli yaabhai okka rakaalu. Kallu thirige lekka.", 1, [
     S("a wall of small wooden index drawers, each with a blank brass label holder", "fifty-one boxes for people", "brass handles, worn wood", "wide shot, 28 mm lens", label="51 CATEGORIES",
       te="యాభై ఒక్క రకాలు")])
 B("report", "రెండు వేల పన్నెండులో, ఒక రీసెర్చ్ రిపోర్ట్ ఈ సిస్టమ్‌ని ఇలా రాసింది.",
@@ -182,9 +181,10 @@ B("y1964", "నైంటీన్ సిక్స్టీ ఫోర్‌లో
     S("a clerk's hands writing in a thick ledger under a desk lamp, a tall pile of forms beside it", "every citizen investigated", "an inkwell, carbon paper, a rubber stamp",
       "tight close-up, 85 mm lens", people="only the hands of an office clerk in a dark 1960s jacket sleeve, no face")])
 B("cousins", "మూడు తరాల దాకా వెతికారు. సెకండ్ కజిన్స్, భార్య వైపు బాబాయిలు కూడా.",
-  "Moodu tharaala daakaa vethikaaru. Second cousins, bhaarya vaipu baabaayilu kooda.", 1, [
-    S("a hand-drawn family tree on a large sheet of paper pinned to a board, many boxes joined by lines, no readable writing", "three generations searched", "pins, a pencil, dust",
-      "high angle, 35 mm lens", label="3 GENERATIONS", te="మూడు తరాలు")])
+  "Moodu tharaala daakaa vethikaaru. Second cousins, bhaarya vaipu baabaayilu kooda.", 1,
+  scene=doc("Marked for Life: Songbun, North Korea's Social Classification System (HRNK, 2012)", SONG, "THREE GENERATIONS",
+            ["directives for investigating each individual, reaching out as far as three generations, to second cousins, to a spouse's uncles and aunts, and to similar levels for the mother's side of the family."],
+            "reaching out as far as three generations"), search="iss038e038300")
 B("copies", "ప్రతి రిపోర్ట్‌కి మూడు కాపీలు. ఒకటి పార్టీకి, రెండు పోలీసులకి.",
   "Prathi report ki moodu copylu. Okati party ki, rendu police ki.", 1, [
     S("three identical carbon copies of one typed report fanned out on a desk", "one file, three copies", "carbon paper, a paper clip, a typewriter edge",
@@ -205,9 +205,8 @@ B("vanish", "రాజకీయంగా పెద్ద తప్పు చే�
     S("an empty chair at a dinner table, a bowl of soup still steaming in front of it", "the man who did not come home", "chopsticks, a small radio, a coat on the hook",
       "eye level, 35 mm lens", **HOME70)])
 B("notrial", "కోర్ట్ లేదు, తీర్పు లేదు. ఇంట్లో వాళ్ళకి కూడా ఏమీ చెప్పరు.",
-  "Court ledu, theerpu ledu. Intlo vaallaki kooda emee chepparu.", 2, [
-    S("an empty courtroom with dusty benches and no judge, a single shaft of grey window light", "no court, no verdict", "empty benches, a closed wooden gate",
-      "wide shot, 24 mm lens", setting="an old empty courtroom", weather="still air", light="grey window light", grade="muted grey, faded film look", people="no people visible")])
+  "Court ledu, theerpu ledu. Intlo vaallaki kooda emee chepparu.", 2,
+  scene=check("మాయమైన మనిషికి ఏం దొరుకుతుంది?", ("కోర్ట్", False, 0.4), ("తీర్పు", False, 1.4), ("ఇంటికి కబురు", False, 2.6)), search="iss038e038300")
 B("kwanliso", "అతను వెళ్ళేది ఒక రాజకీయ ఖైదీల క్యాంప్‌కి. దాన్ని క్వాన్లిసో అంటారు.",
   "Athanu vellendi oka raajakeeya khaideela camp ki. Daanni kwanliso antaaru.", 2, [
     S("rows of low grey barracks in a snowy valley seen from a ridge", "a camp for political prisoners", "smoke from a few chimneys, a dirt track", "high wide shot, 28 mm lens",
@@ -219,7 +218,7 @@ B("unreport", "రెండు వేల పద్నాలుగులో, ఐ�
   "Rendu vela padnaalugulo, Aikyaraajyasamithi commission report ee maata raasindi.", 2,
   scene=doc("Report of the commission of inquiry on human rights in the DPRK (A/HRC/25/63, 2014)", COI, "TO THE THIRD GENERATION",
             ["In the past, it was common that the authorities sent entire families to political prison camps for political crimes committed by close relatives (including forebears, to the third generation) on the basis of the principle of guilt by association."],
-            "to the third generation"), search="File:" + PANEL)
+            "to the third generation"), search="File:" + PANEL, callout="3 తరాలు", callout_sub="GUILT BY ASSOCIATION")
 B("yeon", "కొరియన్ భాషలో దానికి ఒక పేరుంది. యోన్ జ్వా జే, అంటే బంధుత్వంతో వచ్చే నేరం.",
   "Korean bhaashalo daaniki oka perundi. Yeon jwa je, ante bandhuthvamtho vache neram.", 2, [
     S("an old wooden family altar shelf with three small framed photos turned face down", "guilt that comes with a family name", "a candle stub, dust", "medium close-up, 50 mm lens",
@@ -228,17 +227,17 @@ B("everyone", "తాత తప్పు చేస్తే కొడుకు, 
   "Thaatha thappu chesthe koduku, manavadu, manavaraalu... andaroo lopalike.", 2, [
     S("three pairs of shoes in a row at a barrack door, a man's boots, a woman's shoes, a child's small shoes, snow around them", "three generations inside", "frost, a wooden step",
       "low close-up, 50 mm lens")])
-B("life", "ఆ క్యాంప్‌లో శిక్ష చాలావరకు జీవితాంతం. బయటికి వచ్చే దారి ఉండదు.",
-  "Aa camp lo shiksha chaalaavaraku jeevithaantham. Bayatiki vache daari undadu.", 2, [
+B("life", "క్యాంప్‌లో శిక్ష చాలావరకు జీవితాంతం. బయటికి వచ్చే దారి ఉండదు.",
+  "Camp lo shiksha chaalaavaraku jeevithaantham. Bayatiki vache daari undadu.", 2, [
     F("snow mountains", BAEKTU), S("a closed iron gate in a high fence at the end of a snowy track", "no road out", "a padlock, snow on the bars", "eye level, 50 mm lens", cue="దారి")])
-B("howmany", "ఇప్పుడు ఎంత మంది లోపల ఉన్నారు? కరెక్ట్ లెక్క ఎవరికీ తెలియదు.",
-  "Ippudu entha mandi lopala unnaaru? Correct lekka evarikee theliyadu.", 2, [N(BORDER2)])
-B("estimate", "బయటి సంస్థల అంచనా ప్రకారం, ఎనభై వేల నుంచి లక్షా ఇరవై వేల మంది.",
-  "Bayati samsthala anchanaa prakaaram, enabhai vela nunchi lakshaa iravai vela mandi.", 2, [
+B("howmany", "ఉత్తర కొరియా క్యాంపుల్లో ఇప్పుడు ఎంత మంది ఉన్నారు? కరెక్ట్ లెక్క ఎవరికీ తెలియదు.",
+  "Uttara Korea campullo ippudu entha mandi unnaaru? Correct lekka evarikee theliyadu.", 2, [N(BORDER2)])
+B("estimate", "బయటి అంచనా, ఎనభై వేల నుంచి లక్షా ఇరవై వేల మంది. మామూలు విషయం కాదు.",
+  "Bayati anchanaa, enabhai vela nunchi lakshaa iravai vela mandi. Maamoolu vishayam kaadu.", 2, [
     S("hundreds of thin grey blankets folded in long rows on wooden bunks in a cold barrack", "tens of thousands inside", "rough wood, frost on a small window", "wide shot, 24 mm lens",
       label="80,000 - 1,20,000", te="ఖైదీల అంచనా")])
-B("one200", "అంటే ఆ దేశంలో ప్రతి రెండొందల మందిలో, ఒకరు ఆ క్యాంపుల్లోనే.",
-  "Ante aa deshamlo prathi rendondala mandilo, okaru aa campullone.", 2, [
+B("one200", "అంటే ఆ దేశంలో ప్రతి రెండొందల మందిలో ఒకరు క్యాంప్‌లో. దిమ్మతిరిగే లెక్క.",
+  "Ante aa deshamlo prathi rendondala mandilo okaru camp lo. Dimmathirige lekka.", 2, [
     S("a crowded school assembly ground seen from high above, one small empty gap in the rows", "one in every two hundred", "dust, a flagless pole, morning shadows",
       "very high top-down, 24 mm lens", setting="a big school ground in a small town", weather="clear morning", light="soft early sun", grade="natural muted colours",
       people="many schoolchildren in plain uniforms seen from very high above, tiny, no faces", label="1 IN 200", te="రెండొందల మందిలో ఒకరు")], reveal=True)
@@ -252,7 +251,7 @@ B("deny", "కానీ ప్రభుత్వం ఏమంటుంది? �
     S("a thick fog covering a whole mountain valley, only the top of one fence post visible", "they say there are no camps", "grey fog, a crow on the post", "long lens, 135 mm")])
 B("satmap", "కానీ పై నుంచి తీసిన శాటిలైట్ ఫోటోల్లో, ఆ క్యాంపులు క్లియర్‌గా కనిపిస్తున్నాయి.",
   "Kaani pai nunchi theesina satellite photollo, aa campulu clear gaa kanipisthunnaayi.", 2,
-  scene=geomap([([125.7526, 39.0197], "PYONGYANG", 0.4), ([126.3009, 39.5719], "CAMP 18", 1.6), ([126.95, 39.6385], "CAMP 15", 2.8)]), search="iss038e038300")
+  scene=geomap([([125.7526, 39.0197], "PYONGYANG", 0.4), ([126.3009, 39.5719], "CAMP 18", 1.6), ([126.95, 39.6385], "CAMP 15", 2.8)]), search="iss038e038300", callout="80,000+", callout_sub="POLITICAL PRISONERS")
 B("camp18", "అందులో ఒకటి, క్యాంప్ నంబర్ ఎయిటీన్. మన కిమ్ హే సూక్ కథ అక్కడే.",
   "Andulo okati, camp number eighteen. Mana Kim Hye Sook katha akkade.", 2, [
     S("a grey valley with a coal heap and barracks under low snow clouds", "the valley of Camp 18", "a mine tower, a black coal heap, snow", "wide shot, 24 mm lens", label="CAMP 18")])
@@ -282,8 +281,8 @@ B("fence", "చుట్టూ ఎత్తైన కరెంట్ కంచ�
       "low angle, 35 mm lens", label="3,000 VOLTS", te="కరెంట్ కంచె",
       **clip("a tall wire fence on concrete posts stands in a snowy valley.", "snow falls slowly past the wires.", "the snow keeps falling, the fence stays still, the light stays steady to the end.",
              "very slow push forward", "only the falling snow moves", "wind, a faint electric hum"))])
-B("tenrules", "లోపలికి అడుగుపెట్టగానే, ఆ క్యాంప్‌లోని పది రూల్స్ కంఠతా పట్టమని చెప్పారు.",
-  "Lopaliki adugupettagaane, aa camp loni padi rules kanthathaa pattamani cheppaaru.", 3, [
+B("tenrules", "లోపలికి రాగానే పది రూల్స్ కంఠతా పట్టించారు. పిల్లలతో సహా అందరికీ.",
+  "Lopaliki raagaane padi rules kanthathaa pattinchaaru. Pillalatho sahaa andarikee.", 3, [
     S("a bare wooden board on a barrack wall with ten blank paper sheets pinned on it", "ten rules to learn by heart", "rusty pins, frost on the wall", "eye level, 50 mm lens",
       label="10 RULES", te="పది రూల్స్")])
 B("onerule", "అందులో ఒక్క రూల్ వింటే చాలు, ఎవరికైనా ఒళ్ళు జలదరిస్తుంది.",
@@ -294,8 +293,8 @@ B("theruledoc", "మీరు ఇక్కడికి ఎందుకు వచ
   scene=doc("Testimony of Kim Hye Sook, US House hearing, 20 September 2011", H11, "RULE: DO NOT ASK WHY",
             ["One of the rules was that the prisoners were not supposed to know the reason for ending up in the prison camp, and those found violating this rule will be relentlessly executed by a firing squad."],
             "not supposed to know the reason"), search="File:" + PANEL, reveal=True)
-B("imagine", "ఒక్కసారి ఊహించండి. పదమూడేళ్ళ పిల్ల, ఎందుకని కూడా అడగలేదు.",
-  "Okkasaari oohinchandi. Padamoodella pilla, endukani kooda adagaledu.", 3, [
+B("imagine", "ఒక్కసారి ఊహించండి. పదమూడేళ్ళ పిల్ల, ఎందుకని కూడా అడగలేకపోయింది. మీరైతే ఏం చేసేవాళ్ళు?",
+  "Okkasaari oohinchandi. Padamoodella pilla, endukani kooda adagalekapoyindi. Meeraithe em chesevaallu?", 3, [
     S("a schoolgirl sitting on a bunk in a dim barrack, seen from behind, looking at a small frosted window", "she could not even ask", "a thin blanket, frost on the glass",
       "medium shot from behind, 50 mm lens", people=GIRL)])
 B("lessons", "చిన్న పిల్లలకి కొంచెం చదువు. కొరియన్ అక్షరాలు, అంతే.",
@@ -325,11 +324,11 @@ B("ourrice", "అంటే మన ఇంట్లో ఒక్క వారా�
 B("bark", "మిగతాది చెట్టు బెరడు, గడ్డి కలిపిన గంజి. రోజుకి ఒక్క పూటే.",
   "Migathaadi chettu beradu, gaddi kalipina ganji. Rojuki okka poote.", 3, [
     S("a pot of thin green-grey gruel with grass and strips of tree bark on a small fire", "bark and grass", "smoke, a dented pot, frost on the ground", "tight close-up, 85 mm lens")])
-B("wish", "ఆ పాపకి ఒకే ఒక్క కోరిక ఉండేది. ఏంటో ఊహించగలరా?",
-  "Aa paapaki oke okka koorika undedi. Ento oohinchagalaraa?", 3, [
+B("wish", "లోపల ఆ పాపకి ఒకే ఒక్క కోరిక ఉండేది. ఏంటో గెస్ చేయగలరా?",
+  "Lopala aa paapaki oke okka koorika undedi. Ento guess cheyagalaraa?", 3, [
     S("a schoolgirl sitting alone at a barrack window at night, seen from behind, looking at the dark", "her one single wish", "frost flowers on the glass", "medium shot from behind, 50 mm lens", people=GIRL)])
-B("rice", "ఒక్క పూట, ఒక్క గిన్నె నిండా తెల్ల అన్నం తినాలి... అంతే.",
-  "Okka poota, okka ginne nindaa thella annam thinaali... anthe.", 3, [
+B("rice", "ఒక్క పూట, ఒక్క గిన్నె నిండా తెల్ల అన్నం... ఆ కోరిక తీరిందా?",
+  "Okka poota, okka ginne nindaa thella annam... aa koorika theerindaa?", 3, [
     S("one plain bowl full of hot white rice on a bare wooden table, steam rising", "her only wish", "a pair of wooden chopsticks, dark background", "tight close-up, 85 mm lens", hero=True,
       label="ONE BOWL OF RICE", te="ఒక్క గిన్నె అన్నం", setting="a bare dark room", weather="still air", light="one soft warm light from the side", grade="warm and simple, natural photograph",
       people="no people visible",
@@ -338,8 +337,8 @@ B("rice", "ఒక్క పూట, ఒక్క గిన్నె నిండ�
 B("lungs", "బొగ్గు గనిలో పన్నెండేళ్ళకు పైగా పని. ఊపిరితిత్తుల్లో నల్ల దుమ్ము నిండిపోయింది.",
   "Boggu ganilo pannendellaku paigaa pani. Oopirithitthullo nalla dummu nindipoyindi.", 3, [
     S("black coal dust hanging in the air inside a low mine tunnel lit by one lamp", "black dust", "wooden props, wet black walls", "medium shot, 35 mm lens", label="BLACK LUNG", te="నల్ల దుమ్ము")])
-B("lost", "ఆ క్యాంప్‌లోనే ఆమె నానమ్మ, అమ్మ, బ్రదర్ చనిపోయారు.",
-  "Aa camp lone aame naanamma, amma, brother chanipoyaaru.", 3, [
+B("lost", "అదే క్యాంప్‌లో ఆమె నానమ్మ, అమ్మ, బ్రదర్ చనిపోయారు.",
+  "Ade camp lo aame naanamma, amma, brother chanipoyaaru.", 3, [
     S("three small stones placed in a row on a snowy hillside under bare trees", "the family she lost", "dry grass through the snow, grey sky", "wide shot, 35 mm lens")])
 B("accident", "భర్త కూడా అక్కడే పోయాడు. రికార్డుల్లో మాత్రం వాటిని ప్రమాదాలు అని రాశారు.",
   "Bhartha kooda akkade poyaadu. Recordullo maathram vaatini pramaadaalu ani raashaaru.", 3, [
@@ -379,12 +378,12 @@ B("friend", "ఆమెకు ఒక స్కూల్ ఫ్రెండ్ ఉ
     S("two schoolgirls in 1950s school uniforms walking together down a tree-lined path, seen from behind", "two friends", "fallen leaves, satchels", "wide shot from behind, 35 mm lens",
       setting="a tree-lined school path in 1950s Pyongyang", weather="autumn afternoon", light="soft gold light", grade="faded 1950s colour film",
       people="two Korean schoolgirls in plain dark uniforms seen only from behind, faces never visible")])
-B("secretlove", "ఆ ఫ్రెండ్, ఎవరికీ తెలియకుండా, అప్పటి నాయకుడి కొడుకు కిమ్ జోంగ్ ఇల్ జీవితంలోకి వెళ్ళింది.",
-  "Aa friend, evarikee theliyakundaa, appati naayakudi koduku Kim Jong Il jeevithamloki vellindi.", 4, [
+B("secretlove", "తర్వాత ఆ ఫ్రెండ్, ఎవరికీ తెలియకుండా, అప్పటి నాయకుడి కొడుకు కిమ్ జోంగ్ ఇల్ జీవితంలోకి వెళ్ళింది.",
+  "Tharvaatha aa friend, evarikee theliyakundaa, appati naayakudi koduku Kim Jong Il jeevithamloki vellindi.", 4, [
     S("a tall closed gate of a guarded villa at night behind trees, one window lit", "a hidden life behind a gate", "a long wall, bare trees", "long lens, 135 mm",
       setting="a walled villa among trees in 1969", weather="quiet night", light="one lit window and moonlight", grade="dark blue, faded film look", people="no people visible")])
-B("statesecret", "ఆ విషయం అప్పుడు దేశంలోనే పెద్ద సీక్రెట్. కిమ్ యంగ్ సూన్‌కి అది తెలుసు.",
-  "Aa vishayam appudu deshamlone pedda secret. Kim Young Soon ki adi thelusu.", 4, [
+B("statesecret", "అప్పట్లో అది దేశంలోనే పెద్ద సీక్రెట్. కిమ్ యంగ్ సూన్‌కి మాత్రం అది తెలుసు.",
+  "Appatlo adi deshamlone pedda secret. Kim Young Soon ki maathram adi thelusu.", 4, [
     S("a small diary closed with a leather strap on a bedside table", "she knew the secret", "a lamp, a teacup", "tight close-up, 85 mm lens",
       label="STATE SECRET", te="దేశ రహస్యం")])
 B("car", "నైంటీన్ సెవెంటీ, ఆగస్ట్ ఒకటి. ఆమెని బలవంతంగా ఒక కారులో ఎక్కించారు.",
@@ -410,8 +409,8 @@ B("labels", "అక్కడ ఖైదీలకి రెండు లేబు�
   scene=doc("Testimony of Kim Young Soon, US House hearing, 20 September 2011", H11, "TWO KINDS OF PRISONERS",
             ["The person who committed the crime was labeled the conspirator or ring leader, while those taken along for yeon-jwa-jweh, a Korean word for guilt by association, were labeled nonprincipal criminals"],
             "those taken along"), search="File:" + PANEL)
-B("kids", "ఆ వెంట వచ్చినవాళ్ళలో ఆమె అమ్మానాన్న, ఇంకా నలుగురు చిన్న పిల్లలు.",
-  "Aa venta vachinavaallalo aame ammaanaanna, inkaa naluguru chinna pillalu.", 4, [
+B("kids", "వెంట వచ్చినవాళ్ళలో ఆమె అమ్మానాన్న, ఇంకా నలుగురు చిన్న పిల్లలు.",
+  "Venta vachinavaallalo aame ammaanaanna, inkaa naluguru chinna pillalu.", 4, [
     S("four pairs of small children's shoes of different sizes in a row on a barrack step in the snow", "her four children", "frost, a wooden step", "low close-up, 50 mm lens",
       label="AGES 3, 5, 7, 10", **CAMP)])
 B("dawn", "అక్కడ రోజు ఇలా మొదలు. తెల్లవారుజామున మూడున్నరకే లేవాలి, నాలుగున్నరకి పని.",
@@ -426,21 +425,23 @@ B("y1979", "తొమ్మిదేళ్ళ తర్వాత, నైంట�
       **{**CAMP, "weather": "early spring, melting snow"})])
 B("noreason", "కానీ ఎందుకు జైలుకి వెళ్ళిందో, అప్పటికీ ఎవరూ చెప్పలేదు.",
   "Kaani enduku jailu ki vellindo, appatikee evaroo cheppaledu.", 4, [N(SEOUL)])
-B("y1989", "పదేళ్ళ తర్వాత, నైంటీన్ ఎయిటీ నైన్‌లో, ఒక సెక్యూరిటీ ఏజెంట్ ఆమెని కలిశాడు.",
-  "Padella tharvaatha, nineteen eighty nine lo, oka security agent aameni kalishaadu.", 4, [
+B("y1989", "పదేళ్ళ తర్వాత ఒక సెక్యూరిటీ ఏజెంట్ ఆమెను కలిశాడు. అది నైంటీన్ ఎయిటీ నైన్.",
+  "Padella tharvaatha oka security agent aamenu kalishaadu. Adi nineteen eighty nine.", 4, [
     S("a man in a plain dark 1980s overcoat waiting by a lamp post on an empty summer evening street, seen only from behind", "the agent who came back", "long shadows, a closed shop",
       "wide shot from behind, 35 mm lens", setting="an empty city street in 1989", weather="warm summer evening", light="one street lamp", grade="faded 1980s colour film",
       people="one man in a dark overcoat seen only from behind, no face")])
-B("rumour", "ఆ ఏజెంట్ చెప్పిన మాట వింటే, కథ మొత్తం అడ్డం తిరుగుతుంది.",
-  "Aa agent cheppina maata vinte, katha mottham addam thiruguthundi.", 4,
+B("rumour", "ఏజెంట్ చెప్పిన మాట వింటే, సీన్ మొత్తం రివర్స్ అయిపోతుంది.",
+  "Agent cheppina maata vinte, scene mottham reverse aipothundi.", 4,
   scene=doc("Testimony of Kim Young Soon, US House hearing, 20 September 2011", H11, "WHAT THE AGENT SAID",
             ["Sung Hae Rim was not the wife of Kim Jong Il nor did she bear him a son. These are all groundless rumors. If you mention anything about this again you will not be forgiven."],
             "These are all groundless rumors."), search="File:" + PANEL, reveal=True)
-B("forrumour", "అంటే, అది పుకారు అట. ఆ పుకారు కోసం ఏడుగురి కుటుంబం క్యాంప్‌కి.",
-  "Ante, adi pukaaru ata. Aa pukaaru kosam eduguri kutumbam camp ki.", 4, [
+B("forrumour", "ఒక్క మాటలో చెప్పాలంటే, పుకారు కోసం ఏడుగురి కుటుంబం క్యాంప్‌కి. నిజంగా పుకారేనా?",
+  "Okka maatalo cheppaalante, pukaaru kosam eduguri kutumbam camp ki. Nijangaa pukaarenaa?", 4, [
     S("seven empty wooden chairs around a family table in a dark abandoned room", "seven people for a rumour", "cobwebs, a cracked bowl", "wide shot, 28 mm lens")])
-B("truth", "కానీ ఆ ఫ్రెండ్, కిమ్ జోంగ్ ఇల్ భార్యే అని, తర్వాత ఐక్యరాజ్యసమితి రిపోర్ట్ రాసింది.",
-  "Kaani aa friend, Kim Jong Il bhaaryae ani, tharvaatha Aikyaraajyasamithi report raasindi.", 4, [P(PANEL)], reveal=True)
+B("truth", "ఇంకా షాకింగ్ విషయం. ఆ ఫ్రెండ్ కిమ్ జోంగ్ ఇల్ భార్యే అని ఐక్యరాజ్యసమితి రిపోర్ట్ రాసింది.",
+  "Inkaa shocking vishayam. Aa friend Kim Jong Il bhaaryae ani Aikyaraajyasamithi report raasindi.", 4, [
+    S("a thick bound report with a plain pale-blue cover lying open on a wooden desk, its pages too small to read", "the report that said otherwise", "a pen, reading glasses",
+      "top-down close-up, 50 mm lens", **HALL)], reveal=True)
 B("escape", "రెండు వేల ఒకటిలో ఆమె పారిపోయింది. ఎనిమిది మంది కుటుంబంలో, బతికి బయటపడింది ఇద్దరే.",
   "Rendu vela okatilo aame paaripoyindi. Enimidi mandi kutumbamlo, bathiki bayatapadindi iddare.", 4, [
     S("a frozen river at night with a line of footprints in the snow crossing to the far bank", "two out of eight", "dark trees on the far side, a low moon", "wide shot, 28 mm lens",
@@ -455,14 +456,14 @@ B("space", "రాత్రిపూట స్పేస్ నుంచి ఆ �
   "Raathripoota space nunchi aa deshaanni choosthe, oka vintha kanipisthundi.", 5, [N(DARK)])
 B("darkness", "కింద దక్షిణ కొరియా లైట్లతో మెరుస్తుంది. పైన ఉత్తర కొరియా... దాదాపు చీకటి.",
   "Kinda Dakshina Korea lightlatho merusthundi. Paina Uttara Korea... daadaapu cheekati.", 5, [N(VIIRS), N(DARK, cue="చీకటి")], reveal=True)
-B("tried", "ఆ చీకటి లోపల ఏం జరుగుతోందో చూడటానికి, బయటి ప్రపంచం చాలా ఏళ్ళు ప్రయత్నించింది.",
-  "Aa cheekati lopala em jaruguthondo choodataaniki, bayati prapancham chaalaa ellu prayathninchindi.", 5, [
+B("tried", "చీకటి లోపల ఏం జరుగుతోందో చూడటానికి, బయటి ప్రపంచం చాలా ఏళ్ళు ప్రయత్నించింది.",
+  "Cheekati lopala em jaruguthondo choodataaniki, bayati prapancham chaalaa ellu prayathninchindi.", 5, [
     F("night city lights", SEOUL), S("a satellite dish on a hill under a night sky full of stars", "the world trying to look in", "dry grass, a small hut", "wide shot, 24 mm lens", cue="ప్రపంచం",
                                     setting="a quiet hill at night", weather="clear cold night", light="starlight", grade="deep blue, natural night photo", people="no people visible")])
 B("commission", "చివరికి ఐక్యరాజ్యసమితి ఒక స్పెషల్ కమిషన్ పెట్టింది. దాని పేరు కమిషన్ ఆఫ్ ఇంక్వైరీ.",
   "Chivariki Aikyaraajyasamithi oka special commission pettindi. Daani peru Commission of Inquiry.", 5, [P(PANEL)])
 B("kirby", "దానికి హెడ్, ఆస్ట్రేలియాకి చెందిన జడ్జ్ మైకేల్ కర్బీ. ఆయనతో పాటు ఇంకో ఇద్దరు.",
-  "Daaniki head, Australia ki chendina judge Michael Kirby. Aayanatho paatu inko iddaru.", 5, [P(KIRBY), P(PANEL, cue="ఇద్దరు")])
+  "Daaniki head, Australia ki chendina judge Michael Kirby. Aayanatho paatu inko iddaru.", 5, [P(KIRBY + "#18"), P(PANEL + "#30", cue="ఇద్దరు")])
 B("reject", "ఉత్తర కొరియా ఏమంది? ఈ కమిషన్‌ని మేం పూర్తిగా తిరస్కరిస్తున్నాం.",
   "Uttara Korea emandi? Ee commission ni mem poorthigaa thiraskaristhunnaam.", 5, [
     S("a closed steel border gate in a high fence on an empty road, mountains behind", "the door stays shut", "a red and white barrier pole, snow", "eye level wide, 35 mm lens", **CAMP)])
@@ -479,13 +480,15 @@ B("feb2014", "రెండు వేల పద్నాలుగు, ఫిబ�
   "Rendu vela padnaalugu, February. Commission report bayatiki vachindi.", 5,
   scene=geomap([([125.7526, 39.0197], "PYONGYANG", 0.4), ([126.9783, 37.5667], "SEOUL", 1.4), ([6.1466, 46.2018], "GENEVA", 2.6)],
                 [([126.9783, 37.5667], [6.1466, 46.2018], 2.0)]), search="iss038e038300")
-B("totalit", "ఆ దేశాన్ని ఇలా రాసింది. ప్రజల జీవితంలో ప్రతి విషయాన్నీ భయంతో కంట్రోల్ చేసే దేశం.",
-  "Aa deshaanni ilaa raasindi. Prajala jeevithamlo prathi vishayaannee bhayamtho control chese desham.", 5,
+B("totalit", "రిపోర్ట్ ఆ దేశాన్ని ఇలా రాసింది. ప్రజల జీవితంలో ప్రతి విషయాన్నీ భయంతో కంట్రోల్ చేసే దేశం.",
+  "Report aa deshaanni ilaa raasindi. Prajala jeevithamlo prathi vishayaannee bhayamtho control chese desham.", 5,
   scene=doc("Report of the commission of inquiry on human rights in the DPRK (A/HRC/25/63, 2014)", COI, "A TOTALITARIAN STATE",
             ["a State that does not content itself with ensuring the authoritarian rule of a small group of people, but seeks to dominate every aspect of its citizens’ lives and terrorizes them from within."],
             "terrorizes them from within"), search="File:" + PANEL)
-B("crimes", "ఇవి మామూలు తప్పులు కాదు. మానవత్వానికి వ్యతిరేకమైన నేరాలు అని తేల్చారు.",
-  "Ivi maamoolu thappulu kaadu. Maanavathvaaniki vyathirekamaina neraalu ani thelchaaru.", 5, [P(KIRBY)], reveal=True)
+B("crimes", "ఇవి చిన్న తప్పులు కాదు. మానవత్వానికి వ్యతిరేకమైన నేరాలు అని కమిషన్ తేల్చి చెప్పింది.",
+  "Ivi chinna thappulu kaadu. Maanavathvaaniki vyathirekamaina neraalu ani commission thelchi cheppindi.", 5, [
+    S("a large conference hall full of light wooden desks with many small microphones, every seat empty, one desk lamp on", "the verdict of the report", "headphones, folders, water glasses",
+      "very wide shot, 24 mm lens", label="CRIMES AGAINST HUMANITY", te="మానవత్వానికి వ్యతిరేక నేరాలు")], reveal=True)
 B("noexcuse", "కర్బీ ఒక మాట అన్నారు. ఇప్పుడు ఎవరికీ సాకు లేదు, ఎందుకంటే మనకు తెలుసు.",
   "Kirby oka maata annaaru. Ippudu evarikee saaku ledu, endukante manaku thelusu.", 5, [
     S("a large empty conference hall after a meeting, papers left on the desks, one microphone light still on", "now we know", "headphones on a desk, a closed folder",
@@ -502,8 +505,8 @@ B("six", "రెండు వేల ఇరవై మూడు అమెరిక
   "Rendu vela iravai moodu America report prakaaram, aaru pedda campulu inkaa naduusthunnaayi.", 6, [
     S("six thin plumes of smoke rising from far-apart valleys in a range of snowy mountains seen from a high ridge", "six camps still running", "low clouds, a cold blue sky", "very wide shot, 24 mm lens",
       label="6 CAMPS (2023)", te="ఆరు క్యాంపులు")])
-B("law", "ఇంకో కొత్త రూల్ కూడా వచ్చింది. రెండు వేల ఇరవైలో ఒక కొత్త చట్టం.",
-  "Inko kotha rule kooda vachindi. Rendu vela iravailo oka kotha chattam.", 6, [
+B("law", "ఉత్తర కొరియాలో రెండు వేల ఇరవైలో, ఇంకో కొత్త చట్టం వచ్చింది.",
+  "Uttara Korea lo rendu vela iravailo, inko kotha chattam vachindi.", 6, [
     S("a thick new law book lying closed on a bare desk beside a small radio", "a new law arrives", "a lamp, a fountain pen", "tight close-up, 85 mm lens", **FILES)])
 B("death", "విదేశీ సినిమాలు, డ్రామాలు పంచితే, మరణశిక్ష వరకు వేయొచ్చు.",
   "Videshee cinemalu, dramalu panchithe, maranashiksha varaku veyochu.", 6, [
@@ -563,8 +566,8 @@ I("copies", "police", "అంటే మీ వీధి పోలీసుకి
 I("family", "fearplan", "మనుషుల్ని ఇలా మాయం చేయడం కావాలనే చేసే పని, జనంలో భయం పెంచడానికి అని కమిషన్ రాసింది.",
   "Manushulni ilaa maayam cheyyadam kaavaalane chese pani, janamlo bhayam penchadaaniki ani commission raasindi.", [
     S("a row of houses on a village street at dusk with every window shut and dark", "fear is the plan", "closed shutters, an empty bench", "wide shot, 28 mm lens", **ROAD)])
-I("fence", "noescape", "ఆ కంచె దాటి పారిపోవడం, ఊహించడానికి కూడా వీల్లేని విషయం అని ఆమె మాట.",
-  "Aa kanche daati paaripovadam, oohinchadaanikee veelleni vishayam ani aame maata.", [
+I("fence", "noescape", "కంచె దాటి పారిపోవడమా? అది ఊహించడానికి కూడా వీల్లేని విషయం, అని ఆమె మాట.",
+  "Kanche daati paaripovadamaa? Adi oohinchadaanikee veelleni vishayam, ani aame maata.", [
     S("deep untouched snow along the bottom of a tall wire fence, no footprints anywhere", "nobody crosses", "frost on the wires, grey sky", "low angle, 35 mm lens")])
 I("rice", "neverfed", "కానీ ఇరవై ఎనిమిదేళ్ళలో, ఆ ఆకలి ఒక్క రోజు కూడా తీరలేదు.",
   "Kaani iravai enimidellalo, aa aakali okka roju kooda theeraledu.", [
@@ -572,8 +575,8 @@ I("rice", "neverfed", "కానీ ఇరవై ఎనిమిదేళ్ళ�
 I("dawn", "group", "పని లెక్క కొంచెం తగ్గితే చాలు, మొత్తం గ్రూప్‌కే శిక్ష పడేది.",
   "Pani lekka konchem thaggithe chaalu, mottham group ke shiksha padedi.", [
     S("a row of empty wooden hand carts left in a muddy field at dusk, one tipped over", "the whole group punished", "broken stalks, frost", "wide shot, 28 mm lens", **CAMP)])
-I("honest", "onepage", "ఆ ఒక్క పేజీయే, ఆమె మొత్తం కుటుంబాన్ని క్యాంప్‌కి లాక్కెళ్ళింది.",
-  "Aa okka pejeeye, aame mottham kutumbaanni camp ki laakkellindi.", [
+I("honest", "onepage", "ఒక్క పేజీ... ఆమె మొత్తం కుటుంబాన్ని క్యాంప్‌కి లాక్కెళ్ళింది.",
+  "Okka pejee... aame mottham kutumbaanni camp ki laakkellindi.", [
     S("one handwritten page lifted out of a stack and laid alone under a lamp", "the one page that mattered", "the rest of the stack in shadow", "top-down, 50 mm lens")], reveal=True)
 I("parents", "river", "ఆమె కొడుకుల్లో ఒకడు, క్యాంప్ దగ్గర నదిలో మునిగిపోయాడు. వాడికి తొమ్మిదేళ్ళు.",
   "Aame kodukullo okadu, camp daggara nadilo munigipoyaadu. Vaadiki thommidellu.", [
@@ -582,8 +585,8 @@ I("y1979", "watched", "బయటికి వచ్చినా నిఘా ఆ
   "Bayatiki vachinaa nighaa aagaledu. Prabhuthva vyathireki ane mudra alaage undi.", [
     S("a man in a dark coat standing under a street lamp across the road from a small house at night, seen from behind", "still watched", "a lit window, wet road", "long lens, 135 mm",
       setting="a quiet town street in 1980", weather="damp night", light="one street lamp", grade="faded film, dark blue", people="one man in a dark coat seen only from behind, no face")])
-I("commission", "job", "ఆ కమిషన్ పని ఒక్కటే. అక్కడ జరుగుతున్నవి మానవత్వానికి వ్యతిరేకమైన నేరాలా, కాదా?",
-  "Aa commission pani okkate. Akkada jaruguthunnavi maanavathvaaniki vyathirekamaina neraalaa, kaadaa?", [P(KIRBY)])
+I("commission", "job", "కమిషన్ పని ఒక్కటే. అక్కడ జరుగుతున్నవి మానవత్వానికి వ్యతిరేకమైన నేరాలా, కాదా?",
+  "Commission pani okkate. Akkada jaruguthunnavi maanavathvaaniki vyathirekamaina neraalaa, kaadaa?", [P(KIRBY)])
 I("death", "executed", "రెండు వేల ఇరవై ఐదులో ఐక్యరాజ్యసమితి చెప్పింది, విదేశీ వీడియోలు పంచినవాళ్ళకి మరణశిక్షలు అమలు చేశారని.",
   "Rendu vela iravai aidulo Aikyaraajyasamithi cheppindi, videshee videolu panchinavaallaki maranashikshalu amalu chesaarani.", [
     S("a small battery radio and a torch on a table in a dark room with the curtains drawn tight", "listening in secret", "a blanket over the window, a cup", "tight close-up, 85 mm lens", **FILES)])
@@ -594,7 +597,7 @@ claims = [
     C("Kim Hye Sook was 13 when she was taken to political prison camp No. 18 (Bukchang) in February 1975, with her family.", "girl feb75 dragged name", FACT, [H11, CRP, H11B],
       "In February 1975 for reasons that were unknown to me at that time, I was dragged with my parents to the prison camp. I was 13 years old at the time."),
     C("The UN commission recorded that she was arrested just as she returned from school.", "girl", FACT, [CRP, H11], "Ms Kim Hye-sook was 13 years old, when SSD agents arrested her just as she returned from school."),
-    C("She was held in Camp 18 for 28 years.", "years released camp18", FACT, [H11, CRP, H11B], "incarcerated in political prison camp number 18, Bukchang prison camp, in Bukchang-gun South Pyongang Province for 28 years"),
+    C("She was held in Camp 18 for 28 years.", "years released camp18 proof", FACT, [H11, CRP, H11B], "incarcerated in political prison camp number 18, Bukchang prison camp, in Bukchang-gun South Pyongang Province for 28 years"),
     C("Only after her release did she learn she was sent there because her grandfather defected to South Korea during the Korean War.", "proof nofault south reason relative", FACT, [H11, CRP, H11B],
       "Because my grandfather had defected South Korea during the Korean War."),
     C("One camp rule was that prisoners must not know why they were there; breaking it meant execution.", "why theruledoc tenrules onerule imagine", FACT, [H11, CRP, H11B],
@@ -615,7 +618,7 @@ claims = [
       "Persons who are found to have engaged in major political crimes are “disappeared”, without trial or judicial order, to political prison camps (kwanliso)."),
     C("The Korean term for guilt by association is yeon-jwa-je.", "yeon", FACT, [H11, GUL], "yeon-jwa-jweh, a Korean word for guilt by association"),
     C("Incarceration in a kwanliso is in most cases for life.", "life", FACT, [SD23, CRP], "Incarceration in a kwanliso was in most cases for life and in many cases included three generations of the prisoner’s family."),
-    C("No definitive count exists; most estimates put political prisoners at 80,000 to 120,000, about 1 in every 200 citizens.", "howmany estimate one200", FACT, [SD23, COI, GUL],
+    C("No definitive count exists; most estimates put political prisoners at 80,000 to 120,000, about 1 in every 200 citizens.", "howmany estimate one200 satmap", FACT, [SD23, COI, GUL],
       "most external estimates were between 80,000 and 120,000"),
     C("North Korea denies that the political prison camps exist, but they are visible on satellite imagery.", "deny satmap", FACT, [GUL, COI],
       "North Korea has long, formally and officially, denied that these political prison camps even exist"),
@@ -728,7 +731,7 @@ b.write("north-korea-punishments", {
         {"from": K["girl"], "to": K["name"], "title": "తాత తప్పుకి మనవరాలికి 28 ఏళ్ళ శిక్ష! | North Korea Telugu", "comment": "ఆ తాత చేసింది నిజంగా తప్పేనా?"},
         {"from": K["tenrules"], "to": K["imagine"], "title": "ఎందుకని అడిగితే కాల్చేసే రూల్! | North Korea Camp Telugu", "comment": "ఇలాంటి రూల్ ఎందుకు పెట్టి ఉంటారు?"},
         {"from": K["food"], "to": K["rice"], "title": "28 ఏళ్ళ కల... ఒక్క గిన్నె అన్నం! | North Korea Telugu", "comment": "ఈ రోజు మీ ప్లేట్‌లో అన్నం చూసి ఏమనిపిస్తోంది?"},
-        {"from": K["y1989"], "to": K["truth"], "title": "ఒక పుకారు కోసం ఏడుగురికి జైలు! | North Korea Secret Telugu", "comment": "ఆ ఏజెంట్ ఎందుకు అలా చెప్పాడు అనుకుంటున్నారు?"}],
+        {"from": K["y1989"], "to": K["forrumour"], "title": "ఒక పుకారు కోసం ఏడుగురికి జైలు! | North Korea Secret Telugu", "comment": "ఆ ఏజెంట్ ఎందుకు అలా చెప్పాడు అనుకుంటున్నారు?"}],
     "more_shorts": [
         {"from": K["file"], "to": K["hostile"], "title": "పుట్టగానే శత్రువు అని ముద్ర! | Songbun North Korea Telugu", "comment": "మీ తాత పనికి మిమ్మల్ని లెక్కేస్తే ఎలా ఉంటుంది?"},
         {"from": K["speech"], "to": K["twenty"], "title": "వంద మందిలో ఇరవై మంది శత్రువులు?! | North Korea Telugu", "comment": "పుట్టకముందే ఒకరిని అనుమానించడం న్యాయమా?"},
