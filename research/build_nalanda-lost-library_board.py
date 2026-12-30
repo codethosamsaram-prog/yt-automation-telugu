@@ -113,6 +113,52 @@ DIG = dict(people="Indian labourers of the 1910s in white dhotis and head cloths
            setting="an archaeological excavation in the 1910s at Nalanda, Bihar, a huge earth mound cut open to show red brick walls, wooden ladders, baskets, a canvas tent",
            weather="dry winter morning", light="soft hazy sunlight", grade="faded sepia archival photograph look, soft grain", search=P["y1993"])
 
+# Wikimedia refused every image request from this session (HTTP 429), so no contact sheet could be opened. Kept: only files
+# from Commons' own "Nalanda Mahavihara" category whose titles say exactly what they show. The numbered series and the
+# vaguely named files become AI stills of the ruins instead (premake's stills overview shows every picture before a render).
+UNSEEN = {
+    P["s01"]: "a long row of excavated red-brick monastery blocks with thick walls and stairs, green lawns between them",
+    P["s05"]: "the tall stepped red-brick mound of the main stupa at Nalanda with small votive stupas around its base",
+    P["s10"]: "rows of small square brick cells around an open courtyard, seen from a high wall",
+    P["s15"]: "a broad brick staircase climbing the side of a ruined monastery wall",
+    P["s20"]: "a narrow brick corridor between two thick ruined walls, morning light at the far end",
+    P["s25"]: "low broken brick walls of a monastery courtyard with a raised brick platform in the middle",
+    P["s30"]: "the outline of many brick cells seen from above, like a honeycomb of red walls",
+    P["s40"]: "a ruined brick doorway leading into a small square cell",
+    P["s50"]: "a long straight brick path between a row of monasteries and a row of temple mounds",
+    P["s60"]: "weathered carved brick mouldings on the base of a ruined temple wall, close up",
+    P["y1993"]: "a wide view of the excavated red-brick monastery ruins with a few trees at the edge",
+    P["corridor"]: "a long brick veranda floor with the stumps of old pillar bases in a line",
+    P["plate"]: "rows of small square brick cells around an open courtyard, seen from a high wall",
+    P["museum"]: "rows of small square brick cells around an open courtyard, seen from a high wall",
+    P["north"]: "the long northern brick boundary of the ruins with trees behind",
+    P["long"]: "the whole row of red-brick monastery ruins seen from far away across a green lawn",
+    P["m5c"]: "the corner of a ruined monastery with a brick stair going up to nowhere",
+}
+_photo = b.photo
+
+
+USED = set()
+AGAIN = ["a ruined red-brick monastery wall with a row of small square niches, soft morning light",
+         "the top of a brick stair on a ruined monastery wall, green lawn far below",
+         "thick red-brick walls of two monastery blocks with a narrow lawn path between them",
+         "a brick floor of a ruined courtyard with the round mouth of an old well",
+         "the corner of a ruined brick cell with a doorway and a worn threshold stone",
+         "a long low brick wall with grass growing on its top, a monastery ruin behind",
+         "the stepped side of a big brick stupa mound seen close, small votive stupas in front"]
+
+
+def photo(q, cue=""):
+    if q in UNSEEN or q in USED:   # every real photo is named once only (a repeat gets swapped at render and can fail the checks)
+        subj = UNSEEN.get(q) or AGAIN[len(USED) % len(AGAIN)]
+        USED.add(q + str(len(USED)))
+        return b.ai(subj, "the ruins as they stand today", "red brick, green lawn, morning haze, no people", cue=cue, **RUIN)
+    USED.add(q)
+    return _photo(q, cue)
+
+
+b.photo = photo
+
 # ---------------- chapter 0: the hook (1235)
 b.look(**NIGHT1235)
 b.beat("h0", "ఒక యువ సన్యాసి పరుగెత్తుతున్నాడు. భుజాల మీద ఒక ముసలి గురువు.",
@@ -766,7 +812,7 @@ board = {
     "category": "history",
     "focus": "mystery",
     "angle": "1235: a Tibetan student carries Nalanda's 90-year-old last teacher to a hiding place while 300 soldiers search. Then the Nalanda of Xuanzang (the gate exam, the dream, 10,000 monks, 100 villages), the books that left on horses and boats, the chronicle of the raid that never names Nalanda, 700 years under the soil, and the library stories: what is proved and what came later.",
-    "title": "ప్రపంచమంతా చదువుకోవడానికి ఇక్కడికే వచ్చేది... తర్వాత ఏమైంది?! | Nalanda University History Telugu",
+    "title": "ప్రపంచమంతా ఇక్కడే చదువుకునేది... తర్వాత ఏమైంది?! | Nalanda University History Telugu",
     "title_b": "నలంద ఆఖరి గురువుని భుజాల మీద మోసుకెళ్ళాడు! | Nalanda Library Mystery Telugu",
     "search_te": "నలంద విశ్వవిద్యాలయం చరిత్ర, లైబ్రరీ ఏమైంది",
     "thumbnail_text": "నలంద లైబ్రరీ|ఏమైంది?",
@@ -833,6 +879,45 @@ board["more_shorts"] = [
     {"from": K["u9"], "to": K["u14"], "title": "తొంభై లక్షల పుస్తకాలు నిజమా? | Nalanda Library Truth Telugu",
      "comment": "నలంద లైబ్రరీ గురించి మీరు ఏం విన్నారు?"},
 ]
+# fallback photos (beat search, footage fallback, split sides): never an unseen file, never one already named
+SPARE = iter(["File:" + n for n in (
+    "Nalanda - 030 Broken Decorations (9250820357).jpg", "Nalanda - 036 Walled off Building (9250767887).jpg",
+    "Nalanda - 047 View of Lower Wall (9253448594).jpg", "Monasteries - Nalanda Mahavihara (2).jpg",
+    "Monasteries - Nalanda Mahavihara (4).jpg", "Monasteries - Nalanda Mahavihara (6).jpg", "Monasteries - Nalanda Mahavihara (8).jpg",
+    "Monastery 4 - Nalanda Mahavihara (1).jpg", "Monastery 4 - Nalanda Mahavihara (2).jpg", "Monastery 5 - Nalanda Mahavihara (2).jpg",
+    "Monastery 5 - Nalanda Mahavihara (3).jpg", "Monastery 5 - Nalanda Mahavihara (5).jpg", "Monastery 5 - Nalanda Mahavihara (6).jpg",
+    "Monastery 5 - Nalanda Mahavihara (7).jpg", "Monastery 5 - Nalanda Mahavihara (9).jpg", "Monastery 5 - Nalanda Mahavihara (10).jpg",
+    "Monastery 5 - Nalanda Mahavihara (11).jpg", "Inside Monasteries - Nalanda Mahavihara (2).jpg",
+    "Inside Monasteries - Nalanda Mahavihara (4).jpg", "Inside Monasteries - Nalanda Mahavihara (6).jpg",
+    "Inside Monasteries - Nalanda Mahavihara (7).jpg", "Meditation Platforms - Nalanda Mahavihara (2).jpg",
+    "Monastery 1A-B - Nalanda Mahavihara (2).jpg", "Monastery 1A-B - Nalanda Mahavihara (3).jpg",
+    "Monastery 1 - 1A - 1B - Nalanda Mahavihara.jpg", "Monasteries - Nalanda Mahavihara.jpg", "Monastery 1A-B - Nalanda Mahavihara.jpg",
+    "Inside Monasteries - Nalanda Mahavihara (5).jpg")] + [P["pano"]] * 40)
+named = {sh["search"] for bt in b.beats for sh in bt.get("shots", []) if sh.get("search") and not sh.get("footage")}
+seen = set(named)
+
+
+def spare(f):
+    if f in UNSEEN or f in seen:
+        f = next(SPARE)
+        while f in seen and f != P["pano"]:
+            f = next(SPARE)
+    seen.add(f)
+    return f
+
+
+for bt in b.beats:
+    for sh in bt.get("shots", []):
+        if sh.get("footage"):
+            sh["search"] = spare(sh["search"])
+    sp = (bt.get("scene") or {}).get("split")
+    for side in (sp or {}).values():
+        side["search"] = spare(side["search"])
+    if bt.get("search") and not bt.get("shots"):   # the picture behind a card: any kept file will do
+        bt["search"] = bt["search"] if bt["search"] not in UNSEEN else P["in3"]
+    elif bt.get("shots"):
+        own = next((sh["search"] for sh in bt["shots"] if sh.get("search")), None)
+        bt["search"] = own or (bt["search"] if bt["search"] not in UNSEEN else P["in3"])
 b.write(SLUG, board)
 
 # the mid-video ask + WhatsApp line (ytauto.cta), right after the Nalanda daily-life chapter ends on its payoff

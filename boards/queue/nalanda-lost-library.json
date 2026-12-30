@@ -4,7 +4,7 @@
  "category": "history",
  "focus": "mystery",
  "angle": "1235: a Tibetan student carries Nalanda's 90-year-old last teacher to a hiding place while 300 soldiers search. Then the Nalanda of Xuanzang (the gate exam, the dream, 10,000 monks, 100 villages), the books that left on horses and boats, the chronicle of the raid that never names Nalanda, 700 years under the soil, and the library stories: what is proved and what came later.",
- "title": "ప్రపంచమంతా చదువుకోవడానికి ఇక్కడికే వచ్చేది... తర్వాత ఏమైంది?! | Nalanda University History Telugu",
+ "title": "ప్రపంచమంతా ఇక్కడే చదువుకునేది... తర్వాత ఏమైంది?! | Nalanda University History Telugu",
  "title_b": "నలంద ఆఖరి గురువుని భుజాల మీద మోసుకెళ్ళాడు! | Nalanda Library Mystery Telugu",
  "search_te": "నలంద విశ్వవిద్యాలయం చరిత్ర, లైబ్రరీ ఏమైంది",
  "thumbnail_text": "నలంద లైబ్రరీ|ఏమైంది?",
@@ -1236,13 +1236,13 @@
    "narration": "మూడేళ్ళ పాటు ఎడారులు, మంచు కొండలు దాటి, ఇండియా వరకు ప్రయాణం చేశాడు.",
    "narration_roman": "Moodella paatu edaarulu, manchu kondalu dhaati, India varaku prayaanam chesaadu.",
    "chapter": 1,
-   "search": "File:Nalanda Mahavihara Archaeological Site 05.jpg",
+   "search": "File:Nalanda - 030 Broken Decorations (9250820357).jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 05.jpg",
    "shots": [
     {
      "footage": "desert sand dunes wind",
-     "search": "File:Nalanda Mahavihara Archaeological Site 05.jpg",
+     "search": "File:Nalanda - 030 Broken Decorations (9250820357).jpg",
      "sources": [
       "wikimedia"
      ],
@@ -1292,13 +1292,13 @@
    "narration": "వెనక వేల మంది జనం. గొడుగులు, జెండాలు, పూలు, సువాసనలతో ఒక పెద్ద ఊరేగింపు.",
    "narration_roman": "Venaka vela mandhi janam. Godugulu, jendaalu, poolu, suvaasanalatho oka peddha ooregimpu.",
    "chapter": 1,
-   "search": "File:Monasteries - Nalanda Mahavihara (5).jpg",
+   "search": "File:Nalanda - 036 Walled off Building (9250767887).jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Monasteries - Nalanda Mahavihara (5).jpg",
    "shots": [
     {
      "footage": "india festival procession umbrellas",
-     "search": "File:Monasteries - Nalanda Mahavihara (5).jpg",
+     "search": "File:Nalanda - 036 Walled off Building (9250767887).jpg",
      "sources": [
       "wikimedia"
      ],
@@ -1630,15 +1630,23 @@
    "narration": "గురువు అడిగారు, ఎన్నేళ్ళుగా ప్రయాణం చేస్తున్నావు? జవాబు వచ్చింది, మూడేళ్ళు.",
    "narration_roman": "Guruvu adigaaru, ennellugaa prayaanam chesthunnaavu? Javaabu vachchindhi, moodellu.",
    "chapter": 2,
-   "search": "File:Nalanda Library Corridor (3751289941).jpg",
+   "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda Library Corridor (3751289941).jpg",
+   "visual": "a long brick veranda floor with the stumps of old pillar bases in a line",
    "shots": [
     {
-     "search": "File:Nalanda Library Corridor (3751289941).jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a long brick veranda floor with the stumps of old pillar bases in a line",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_left"
     }
    ]
@@ -1725,13 +1733,13 @@
    "narration": "ఇంకా మగధలో మాత్రమే పండే, పెద్ద గింజల మహాశాలి బియ్యం.",
    "narration_roman": "Inkaa Magadhalo maathrame pande, peddha ginjala Mahaashaali biyyam.",
    "chapter": 3,
-   "search": "File:Nalanda Mahavihara Archaeological Site 15.jpg",
+   "search": "File:Nalanda - 047 View of Lower Wall (9253448594).jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 15.jpg",
    "shots": [
     {
      "footage": "rice field bihar",
-     "search": "File:Nalanda Mahavihara Archaeological Site 15.jpg",
+     "search": "File:Nalanda - 047 View of Lower Wall (9253448594).jpg",
      "sources": [
       "wikimedia"
      ],
@@ -1759,15 +1767,23 @@
    "narration": "మహాశాలి బియ్యాన్ని రాజులకీ, పెద్ద పండితులకీ మాత్రమే ఇచ్చేవాళ్ళట.",
    "narration_roman": "Mahaashaali biyyaanni raajulakee, peddha pandithulakee maathrame ichchevaallata.",
    "chapter": 3,
-   "search": "File:Nalanda Mahavihara Archaeological Site 20.jpg",
+   "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 20.jpg",
+   "visual": "a narrow brick corridor between two thick ruined walls, morning light at the far end",
    "shots": [
     {
-     "search": "File:Nalanda Mahavihara Archaeological Site 20.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a narrow brick corridor between two thick ruined walls, morning light at the far end",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_in"
     }
    ]
@@ -1803,15 +1819,23 @@
    "narration": "ఒక స్టూడెంట్‌కి సొంత ఏనుగు... మరి ఈ ఖర్చంతా ఎవరు భరించేవాళ్ళు?",
    "narration_roman": "Oka studentki sontha enugu... mari ee kharchanthaa evaru bharinchevaallu?",
    "chapter": 3,
-   "search": "File:Nalanda Mahavihara Archaeological Site 25.jpg",
+   "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 25.jpg",
+   "visual": "low broken brick walls of a monastery courtyard with a raised brick platform in the middle",
    "shots": [
     {
-     "search": "File:Nalanda Mahavihara Archaeological Site 25.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "low broken brick walls of a monastery courtyard with a raised brick platform in the middle",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_out"
     }
    ]
@@ -1820,13 +1844,13 @@
    "narration": "రాజు దాదాపు వంద గ్రామాల పన్నును, నలంద కోసమే వదిలేశాడు.",
    "narration_roman": "Raaju dhaadhaapu vandha graamaala pannunu, Nalanda kosame vadhileshaadu.",
    "chapter": 3,
-   "search": "File:Nalanda Mahavihara Archaeological Site 30.jpg",
+   "search": "File:Monasteries - Nalanda Mahavihara (2).jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 30.jpg",
    "shots": [
     {
      "footage": "india village farmer bullock",
-     "search": "File:Nalanda Mahavihara Archaeological Site 30.jpg",
+     "search": "File:Monasteries - Nalanda Mahavihara (2).jpg",
      "sources": [
       "wikimedia"
      ],
@@ -1856,13 +1880,13 @@
    "narration": "ఆ ఊళ్ళలోని రెండు వందల కుటుంబాలు, రోజూ బియ్యం, వెన్న, పాలు పంపేవి.",
    "narration_roman": "Aa oollalo rendu vandhala kutumbaalu, rojoo biyyam, venna, paalu pampevi.",
    "chapter": 3,
-   "search": "File:Nalanda Mahavihara Archaeological Site 40.jpg",
+   "search": "File:Monasteries - Nalanda Mahavihara (4).jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 40.jpg",
    "shots": [
     {
      "footage": "milk pots india village",
-     "search": "File:Nalanda Mahavihara Archaeological Site 40.jpg",
+     "search": "File:Monasteries - Nalanda Mahavihara (4).jpg",
      "sources": [
       "wikimedia"
      ],
@@ -1874,7 +1898,7 @@
    "narration": "అందుకే అక్కడి స్టూడెంట్స్‌కి, ఏదీ అడుక్కోవాల్సిన పని ఉండేది కాదు.",
    "narration_roman": "Andhuke akkadi studentski, edhee adukkovaalsina pani undedhi kaadhu.",
    "chapter": 3,
-   "search": "File:Nalanda Mahavihara Archaeological Site 20.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "document graphic scene",
    "scene": {
@@ -1932,15 +1956,23 @@
    "narration": "ఇత్సింగ్ అనే చైనా యాత్రికుడు, తర్వాత పదేళ్ళు ఇక్కడే ఉన్నాడు. అతని లెక్క, మూడు వేలకు పైనే.",
    "narration_roman": "Itsing ane China yaathrikudu, tharvaatha padhellu ikkade unnaadu. Athani lekka, moodu velaku paine.",
    "chapter": 3,
-   "search": "File:Nalanda Mahavihara Archaeological Site 50.jpg",
+   "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 50.jpg",
+   "visual": "a long straight brick path between a row of monasteries and a row of temple mounds",
    "shots": [
     {
-     "search": "File:Nalanda Mahavihara Archaeological Site 50.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a long straight brick path between a row of monasteries and a row of temple mounds",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_left"
     }
    ],
@@ -1951,15 +1983,23 @@
    "narration": "లెక్కల్లో తేడా ఉంది. కానీ ఒక చిన్న టౌన్ అంత మంది, ఒకే క్యాంపస్‌లో.",
    "narration_roman": "Lekkallo thedaa undhi. Kaani oka chinna town antha mandhi, oke campuslo.",
    "chapter": 3,
-   "search": "File:Long view nalanda.JPG",
+   "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Long view nalanda.JPG",
+   "visual": "the whole row of red-brick monastery ruins seen from far away across a green lawn",
    "shots": [
     {
-     "search": "File:Long view nalanda.JPG",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "the whole row of red-brick monastery ruins seen from far away across a green lawn",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_in"
     }
    ]
@@ -2004,15 +2044,23 @@
    "narration": "రోజూ దాదాపు వంద చోట్ల క్లాసులు. ఒక్క నిమిషం కూడా ఎవరూ మిస్ అయ్యేవాళ్ళు కాదట.",
    "narration_roman": "Rojoo dhaadhaapu vandha chotla classulu. Okka nimisham kooda evaroo miss ayyevaallu kaadhata.",
    "chapter": 3,
-   "search": "File:Nalanda - 043 Teaching Platform (9253479492).jpg",
+   "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda - 043 Teaching Platform (9253479492).jpg",
+   "visual": "a ruined red-brick monastery wall with a row of small square niches, soft morning light",
    "shots": [
     {
-     "search": "File:Nalanda - 043 Teaching Platform (9253479492).jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a ruined red-brick monastery wall with a row of small square niches, soft morning light",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_right"
     },
     {
@@ -2062,15 +2110,23 @@
    "narration": "త్రిపిటకం మీద వాదించలేని వాళ్ళు, సిగ్గుతో దాక్కోవాల్సి వచ్చేదట.",
    "narration_roman": "Thripitakam meedha vaadhinchaleni vaallu, siggutho dhaakkovaalsi vachchedhata.",
    "chapter": 3,
-   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
+   "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
+   "visual": "the top of a brick stair on a ruined monastery wall, green lawn far below",
    "shots": [
     {
-     "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "the top of a brick stair on a ruined monastery wall, green lawn far below",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_in"
     }
    ]
@@ -2115,15 +2171,23 @@
    "narration": "క్యాంపస్ చుట్టూ ఒకే ఇటుక గోడ. లోపలికి ఒకే పెద్ద గేటు.",
    "narration_roman": "Campus chuttoo oke itika goda. Lopaliki oke peddha gate.",
    "chapter": 3,
-   "search": "File:Nalanda enclosure north.JPG",
+   "search": "File:Nalanda - 039 Monastic Wall and Trees (9250741035).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda enclosure north.JPG",
+   "visual": "the long northern brick boundary of the ruins with trees behind",
    "shots": [
     {
-     "search": "File:Nalanda enclosure north.JPG",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "the long northern brick boundary of the ruins with trees behind",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_out"
     },
     {
@@ -2162,13 +2226,13 @@
    "narration": "లోతైన చెరువుల్లో నీలి కలువలు, ఎర్రటి పూలు, చుట్టూ మామిడి తోటల నీడ.",
    "narration_roman": "Lothaina cheruvullo neeli kaluvalu, errati poolu, chuttoo maamidi thotala needa.",
    "chapter": 3,
-   "search": "File:Ancient well inside the Nalanda Mahavihara.jpg",
+   "search": "File:Monasteries - Nalanda Mahavihara (6).jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Ancient well inside the Nalanda Mahavihara.jpg",
    "shots": [
     {
      "footage": "lotus pond india",
-     "search": "File:Ancient well inside the Nalanda Mahavihara.jpg",
+     "search": "File:Monasteries - Nalanda Mahavihara (6).jpg",
      "sources": [
       "wikimedia"
      ],
@@ -2176,7 +2240,7 @@
     },
     {
      "footage": "mango tree orchard",
-     "search": "File:Nalanda Mahavihara Archaeological Site 60.jpg",
+     "search": "File:Monasteries - Nalanda Mahavihara (8).jpg",
      "sources": [
       "wikimedia"
      ],
@@ -2189,15 +2253,23 @@
    "narration": "ఇంత పెద్ద క్యాంపస్‌ని, ఆరుగురు రాజులు ఒకరి తర్వాత ఒకరు కట్టారు.",
    "narration_roman": "Intha peddha campusni, aaruguru raajulu okari tharvaatha okaru kattaaru.",
    "chapter": 3,
-   "search": "File:Nalanda Mahavihara Archaeological Site 01.jpg",
+   "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 01.jpg",
+   "visual": "a long row of excavated red-brick monastery blocks with thick walls and stairs, green lawns between them",
    "shots": [
     {
-     "search": "File:Nalanda Mahavihara Archaeological Site 01.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a long row of excavated red-brick monastery blocks with thick walls and stairs, green lawns between them",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_out"
     }
    ]
@@ -2231,15 +2303,23 @@
    "narration": "ఆ జోస్యం దాదాపు నిజమైంది. ఈ చోటు దాదాపు ఎనిమిది వందల ఏళ్ళు నడిచింది.",
    "narration_roman": "Aa jyosyam dhaadhaapu nijamaindhi. Ee chotu dhaadhaapu enimidhi vandhala ellu nadichindhi.",
    "chapter": 3,
-   "search": "File:Nalanda Mahavihara Archaeological Site 05.jpg",
+   "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 05.jpg",
+   "visual": "the tall stepped red-brick mound of the main stupa at Nalanda with small votive stupas around its base",
    "shots": [
     {
-     "search": "File:Nalanda Mahavihara Archaeological Site 05.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "the tall stepped red-brick mound of the main stupa at Nalanda with small votive stupas around its base",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_in"
     }
    ],
@@ -2250,13 +2330,13 @@
    "narration": "ఈ క్యాంపస్ పేరు ఇండియా దాటి, సముద్రాలు కూడా దాటి వెళ్ళింది.",
    "narration_roman": "Ee campus peru India dhaati, samudhraalu kooda dhaati vellindhi.",
    "chapter": 4,
-   "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
+   "search": "File:Monastery 4 - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 10.jpg",
    "shots": [
     {
      "footage": "ocean waves sailing ship",
-     "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
+     "search": "File:Monastery 4 - Nalanda Mahavihara (1).jpg",
      "sources": [
       "wikimedia"
      ],
@@ -2268,7 +2348,7 @@
    "narration": "సుమత్రా దీవిని ఏలిన బాలపుత్రదేవుడు అనే రాజు, ఇక్కడ ఒక విహారం కట్టించాడు.",
    "narration_roman": "Sumathra dheevini elina Baalaputhradhevudu ane raaju, ikkada oka vihaaram kattinchaadu.",
    "chapter": 4,
-   "search": "File:Nalanda Mahavihara Archaeological Site 15.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "map graphic scene",
    "scene": {
@@ -2343,15 +2423,23 @@
    "narration": "అంటే పన్నెండు వందల ఏళ్ళ క్రితమే, ఇంటర్నేషనల్ క్యాంపస్. దిమ్మతిరిగే నిజం.",
    "narration_roman": "Ante pannendu vandhala ella krithame, international campus. Dhimmathirige nijam.",
    "chapter": 4,
-   "search": "File:Monastery 5 - Nalanda Mahavihara (8).jpg",
+   "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Monastery 5 - Nalanda Mahavihara (8).jpg",
+   "visual": "the corner of a ruined monastery with a brick stair going up to nowhere",
    "shots": [
     {
-     "search": "File:Monastery 5 - Nalanda Mahavihara (8).jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "the corner of a ruined monastery with a brick stair going up to nowhere",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_left"
     }
    ]
@@ -2385,15 +2473,23 @@
    "narration": "కానీ ఆ మాటకి ప్రూఫ్ చాలా తక్కువ అని, చరిత్రకారులే రాస్తున్నారు.",
    "narration_roman": "Kaani aa maataki proof chaala thakkuva ani, charithrakaarule raasthunnaaru.",
    "chapter": 4,
-   "search": "File:Nalanda Mahavihara Archaeological Site 15.jpg",
+   "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 15.jpg",
+   "visual": "a broad brick staircase climbing the side of a ruined monastery wall",
    "shots": [
     {
-     "search": "File:Nalanda Mahavihara Archaeological Site 15.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a broad brick staircase climbing the side of a ruined monastery wall",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_right"
     }
    ]
@@ -2409,11 +2505,11 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "File:Inside Monasteries - Nalanda Mahavihara (1).jpg",
+      "search": "File:Monastery 4 - Nalanda Mahavihara (2).jpg",
       "label": "XUANZANG"
      },
      "right": {
-      "search": "File:Monastery 5 - Nalanda Mahavihara (8).jpg",
+      "search": "File:Monastery 5 - Nalanda Mahavihara (2).jpg",
       "label": "YIJING: 10 YEARS"
      }
     }
@@ -2568,7 +2664,7 @@
    "narration": "పుస్తకాల మూటలు ఒక పడవ ఎక్కాయి. షువాన్‌జాంగ్ చైనాకి తిరిగి వెళ్తున్నాడు.",
    "narration_roman": "Pusthakaala mootalu oka padava ekkaayi. Xuanzang Chinaki thirigi velthunnaadu.",
    "chapter": 4,
-   "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
+   "search": "File:Monastery 5 - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "cloth-wrapped book bundles being loaded onto a wooden ferry boat at a river bank, boatmen seen from behind",
    "shots": [
@@ -2589,7 +2685,7 @@
     },
     {
      "footage": "river boat india",
-     "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
+     "search": "File:Monastery 5 - Nalanda Mahavihara (3).jpg",
      "sources": [
       "wikimedia"
      ],
@@ -2603,7 +2699,7 @@
    "narration": "పెద్ద నది సింధు. పుస్తకాలకి కాపలాగా, ఒక మనిషి పడవలోనే కూర్చున్నాడు.",
    "narration_roman": "Peddha nadhi Sindhu. Pusthakaalaki kaapalaagaa, oka manishi padavalone koorchunnaadu.",
    "chapter": 4,
-   "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "map graphic scene",
    "scene": {
@@ -2685,7 +2781,7 @@
    "narration": "నది మధ్యలోకి రాగానే, ఒక్కసారిగా గాలి, అలలు లేచాయి.",
    "narration_roman": "Nadhi madhyaloki raagaane, okkasaarigaa gaali, alalu lechaayi.",
    "chapter": 4,
-   "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "a loaded wooden ferry boat tossing on rough brown waves in the middle of a wide river, seen from far",
    "shots": [
@@ -2721,7 +2817,7 @@
    "narration": "పడవ ఊగిపోయింది. కాపలా మనిషికి ముచ్చెమటలు పట్టాయి, నీళ్ళలో పడిపోయాడు.",
    "narration_roman": "Padava oogipoyindhi. Kaapalaa manishiki muchchematalu pattaayi, neellalo padipoyaadu.",
    "chapter": 4,
-   "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "rough brown water splashing over the side of a wooden boat, a hand reaching out from the water towards the boat edge, cl",
    "shots": [
@@ -2747,7 +2843,7 @@
    "narration": "అతన్ని కాపాడారు. కానీ యాభై పుస్తకాల ప్రతులు, నదిలో కొట్టుకుపోయాయి.",
    "narration_roman": "Athanni kaapaadaaru. Kaani yaabhai pusthakaala prathulu, nadhilo kottukupoyaayi.",
    "chapter": 4,
-   "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "a few cloth-wrapped bundles floating away on rough brown water, seen from a boat",
    "reveal": true,
@@ -2776,13 +2872,13 @@
    "narration": "ఒడ్డుకి వచ్చిన రాజు అన్నాడట, పూల విత్తనాలు తీసుకెళ్తే ఈ నది ఇలాగే చేస్తుంది అని.",
    "narration_roman": "Odduki vachchina raaju annaadata, poola vitthanaalu theesukelthe ee nadhi ilaage chesthundhi ani.",
    "chapter": 4,
-   "search": "File:Nalanda Mahavihara Archaeological Site 30.jpg",
+   "search": "File:Monastery 5 - Nalanda Mahavihara (5).jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 30.jpg",
    "shots": [
     {
      "footage": "river waves india",
-     "search": "File:Nalanda Mahavihara Archaeological Site 30.jpg",
+     "search": "File:Monastery 5 - Nalanda Mahavihara (5).jpg",
      "sources": [
       "wikimedia"
      ],
@@ -2795,7 +2891,7 @@
    "narration": "మిగతా పుస్తకాలు కాపాడుకున్నారు. మరి నలందలో మిగిలిన పుస్తకాల సంగతి ఏంటి?",
    "narration_roman": "Migathaa pusthakaalu kaapaadukunnaaru. Mari Nalandalo migilina pusthakaala sangathi enti?",
    "chapter": 4,
-   "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "wet cloth-wrapped bundles laid out to dry on a sandy river bank in weak sunshine",
    "shots": [
@@ -2821,7 +2917,7 @@
    "narration": "చైనా చేరేసరికి, అతని దగ్గర ఆరు వందల యాభై ఏడు పుస్తకాలు ఉన్నాయి.",
    "narration_roman": "China cheresariki, athani dhaggara aaru vandhala yaabhai edu pusthakaalu unnaayi.",
    "chapter": 4,
-   "search": "File:Archaeological Museum Nalanda.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "document graphic scene",
    "scene": {
@@ -2846,7 +2942,7 @@
    "narration": "వాటిని మోయడానికి ఇరవై గుర్రాలు కావాల్సి వచ్చాయి. కళ్లు తిరిగే లెక్క.",
    "narration_roman": "Vaatini moyadaaniki iravai gurraalu kaavaalsi vachchaayi. Kallu thirige lekka.",
    "chapter": 4,
-   "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "a long line of twenty loaded horses walking on a dusty road, each carrying cloth-wrapped bundles, seen from behind",
    "shots": [
@@ -2874,7 +2970,7 @@
    "narration": "వాటిలో డెబ్బై నాలుగు పుస్తకాలను, అతనే స్వయంగా చైనా భాషలోకి అనువదించాడు.",
    "narration_roman": "Vaatilo debbai naalugu pusthakaalanu, athane swayamgaa China bhaashaloki anuvadhinchaadu.",
    "chapter": 4,
-   "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "an old monk's hand writing Chinese brush strokes on a long paper scroll beside an open palm-leaf book, close up",
    "shots": [
@@ -2902,15 +2998,23 @@
    "narration": "ఈ ట్విస్ట్ గుర్తుపెట్టుకోండి. ఇక్కడ నేర్చుకున్న జ్ఞానంలో కొంత, నలంద బయటే బతికింది.",
    "narration_roman": "Ee twist gurthupettukondi. Ikkada nerchukunna gnaanamlo kontha, Nalanda bayate bathikindhi.",
    "chapter": 4,
-   "search": "File:Archaeological Museum Nalanda.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Archaeological Museum Nalanda.jpg",
+   "visual": "rows of small square brick cells around an open courtyard, seen from a high wall",
    "shots": [
     {
-     "search": "File:Archaeological Museum Nalanda.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "rows of small square brick cells around an open courtyard, seen from a high wall",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_in"
     }
    ],
@@ -2920,15 +3024,23 @@
    "narration": "ఇలాంటి యాత్రికుల రాతల వల్లే, మనకి ఇప్పుడు నలంద గురించి ఇంత తెలుసు.",
    "narration_roman": "Ilaanti yaathrikula raathala valle, manaki ippudu Nalanda gurinchi intha thelusu.",
    "chapter": 4,
-   "search": "File:Nalanda Mahavihara Archaeological Site 40.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 40.jpg",
+   "visual": "a ruined brick doorway leading into a small square cell",
    "shots": [
     {
-     "search": "File:Nalanda Mahavihara Archaeological Site 40.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a ruined brick doorway leading into a small square cell",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_right"
     }
    ],
@@ -2979,7 +3091,7 @@
    "narration": "అందులో ఒక సేనాని పేరు బఖ్తియార్ ఖిల్జీ. ఈ పేరు మీరు వినే ఉంటారు.",
    "narration_roman": "Andhulo oka senaani peru Bakhtiyar Khilji. Ee peru meeru vine untaaru.",
    "chapter": 5,
-   "search": "File:Nalanda enclosure north.JPG",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "the silhouette of one horseman on a hill against a hazy sky, seen from behind",
    "shots": [
@@ -3006,7 +3118,7 @@
    "narration": "అతని దాడి గురించి, ఆ కాలంలోనే బతికిన మిన్హాజ్ అనే చరిత్రకారుడు రాశాడు.",
    "narration_roman": "Athani dhaadi gurinchi, aa kaalamlone bathikina Minhaj ane charithrakaarudu raashaadu.",
    "chapter": 5,
-   "search": "File:Nalanda enclosure north.JPG",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "an old handwritten Persian book lying open on a carpet under a lamp, the lines blurred, close up",
    "shots": [
@@ -3033,15 +3145,23 @@
    "narration": "అతను ఈ కథని, దాడిలో పాల్గొన్న ఒక సైనికుడి నోటి నుంచే విన్నాడు.",
    "narration_roman": "Athanu ee kathani, dhaadilo paalgonna oka sainikudi noti nunchey vinnaadu.",
    "chapter": 5,
-   "search": "File:Nalanda Mahavihara Archaeological Site 25.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 25.jpg",
+   "visual": "low broken brick walls of a monastery courtyard with a raised brick platform in the middle",
    "shots": [
     {
-     "search": "File:Nalanda Mahavihara Archaeological Site 25.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "low broken brick walls of a monastery courtyard with a raised brick platform in the middle",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_right"
     }
    ],
@@ -3051,7 +3171,7 @@
    "narration": "ఒక కోట మీద హఠాత్తుగా దాడి. రెండు వందల గుర్రపు సైనికులు.",
    "narration_roman": "Oka kota meedha hataatthugaa dhaadi. Rendu vandhala gurrapu sainikulu.",
    "chapter": 5,
-   "search": "File:Nalanda enclosure north.JPG",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "a tall brick gateway of a walled monastery on the plain, dust rising in front of it, seen from far away",
    "shots": [
@@ -3079,15 +3199,23 @@
    "narration": "అక్కడ ఉన్న వాళ్ళు తల గుండు చేసుకున్న వాళ్ళు. వాళ్ళను చంపేశారని ఆ పుస్తకమే రాసింది.",
    "narration_roman": "Akkada unna vaallu thala gundu chesukunna vaallu. Vaallanu champeshaarani aa pusthakame raasindhi.",
    "chapter": 5,
-   "search": "File:Nalanda - 046 View of Lower Wall (9250673485).jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda - 046 View of Lower Wall (9250673485).jpg",
+   "visual": "the stepped side of a big brick stupa mound seen close, small votive stupas in front",
    "shots": [
     {
-     "search": "File:Nalanda - 046 View of Lower Wall (9250673485).jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "the stepped side of a big brick stupa mound seen close, small votive stupas in front",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_left"
     }
    ],
@@ -3097,7 +3225,7 @@
    "narration": "అక్కడ చాలా పుస్తకాలు దొరికాయి. కానీ చదివి చెప్పేవాళ్ళు ఎవరూ మిగల్లేదు.",
    "narration_roman": "Akkada chaalaa pusthakaalu dhorikaayi. Kaani chadhivi cheppevaallu evaroo migalledhu.",
    "chapter": 5,
-   "search": "File:Nalanda enclosure north.JPG",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "scattered palm-leaf pages lying on a dusty brick floor in an empty hall, close up",
    "shots": [
@@ -3123,7 +3251,7 @@
    "narration": "తర్వాత వాళ్ళకి అర్థమైంది. ఆ కోట మొత్తం, ఒక కాలేజీ అని.",
    "narration_roman": "Tharvaatha vaallaki arthamaindhi. Aa kota motham, oka college ani.",
    "chapter": 5,
-   "search": "File:Nalanda enclosure north.JPG",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "document graphic scene",
    "reveal": true,
@@ -3148,16 +3276,24 @@
    "narration": "కానీ అసలు ట్విస్ట్ ఇది. ఆ పుస్తకంలో నలంద అనే పేరే లేదు.",
    "narration_roman": "Kaani asalu twist idhi. Aa pusthakamlo Nalanda ane pere ledhu.",
    "chapter": 5,
-   "search": "File:Nalanda Mahavihara Archaeological Site 50.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 50.jpg",
+   "visual": "a long straight brick path between a row of monasteries and a row of temple mounds",
    "reveal": true,
    "shots": [
     {
-     "search": "File:Nalanda Mahavihara Archaeological Site 50.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a long straight brick path between a row of monasteries and a row of temple mounds",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_right"
     }
    ],
@@ -3167,7 +3303,7 @@
    "narration": "అతను రాసింది బీహార్ అనే చోటు గురించి. అక్కడ ఒదంతపురి అనే ఇంకో పెద్ద విహారం ఉండేది.",
    "narration_roman": "Athanu raasindhi Bihar ane chotu gurinchi. Akkada Odhanthapuri ane inko peddha vihaaram undedhi.",
    "chapter": 5,
-   "search": "File:Nalanda enclosure north.JPG",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "map graphic scene",
    "scene": {
@@ -3222,15 +3358,23 @@
    "narration": "అందుకే ఆ దాడి నలంద మీదేనా, ఒదంతపురి మీదా? చరిత్రకారులు ఒకే మాట మీద లేరు.",
    "narration_roman": "Andhuke aa dhaadi Nalanda meedhenaa, Odhanthapuri meedhaa? Charithrakaarulu oke maata meedha leru.",
    "chapter": 5,
-   "search": "File:Monasteries - Nalanda Mahavihara (7).jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Monasteries - Nalanda Mahavihara (7).jpg",
+   "visual": "the top of a brick stair on a ruined monastery wall, green lawn far below",
    "shots": [
     {
-     "search": "File:Monasteries - Nalanda Mahavihara (7).jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "the top of a brick stair on a ruined monastery wall, green lawn far below",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_out"
     }
    ],
@@ -3240,15 +3384,23 @@
    "narration": "నలంద ఒక్క రోజులో పడిపోలేదు. పన్నెండు ముప్పై ఐదు నాటికి, కనీసం మూడు సార్లు దాడులు జరిగాయి.",
    "narration_roman": "Nalanda okka rojulo padipoledhu. Pannendu muppai aidhu naatiki, kaneesam moodu saarlu dhaadulu jarigaayi.",
    "chapter": 5,
-   "search": "File:Nalanda - 040 Ruins of Monasteries (9253511832).jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda - 040 Ruins of Monasteries (9253511832).jpg",
+   "visual": "thick red-brick walls of two monastery blocks with a narrow lawn path between them",
    "shots": [
     {
-     "search": "File:Nalanda - 040 Ruins of Monasteries (9253511832).jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "thick red-brick walls of two monastery blocks with a narrow lawn path between them",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_left"
     }
    ],
@@ -3260,15 +3412,23 @@
    "narration": "అయినా అది పూర్తిగా చనిపోలేదు. ఇక్కడే మన మొదటి సీన్ తిరిగి వస్తుంది.",
    "narration_roman": "Ayinaa adhi poorthigaa chanipoledhu. Ikkade mana modhati scene thirigi vasthundhi.",
    "chapter": 5,
-   "search": "File:Inside Monasteries - Nalanda Mahavihara (5).jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Inside Monasteries - Nalanda Mahavihara (5).jpg",
+   "visual": "a brick floor of a ruined courtyard with the round mouth of an old well",
    "shots": [
     {
-     "search": "File:Inside Monasteries - Nalanda Mahavihara (5).jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a brick floor of a ruined courtyard with the round mouth of an old well",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_in"
     }
    ],
@@ -3305,22 +3465,38 @@
    "narration": "అక్కడ ఎనభై నాలుగు విహారాలు ఉన్నాయి. చాలా వాటిని సైనికులు పాడు చేశారు.",
    "narration_roman": "Akkada enabhai naalugu vihaaraalu unnaayi. Chaalaa vaatini sainikulu paadu chesaaru.",
    "chapter": 5,
-   "search": "File:Nalanda Mahavihara Archaeological Site 60.jpg",
+   "search": "File:Nalanda - 040 Ruins of Monasteries (9253511832).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 60.jpg",
+   "visual": "weathered carved brick mouldings on the base of a ruined temple wall, close up",
    "shots": [
     {
-     "search": "File:Nalanda Mahavihara Archaeological Site 60.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "weathered carved brick mouldings on the base of a ruined temple wall, close up",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_out"
     },
     {
-     "search": "File:Nalanda - 042 Ruins of Monastery (9250708291).jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a long low brick wall with grass growing on its top, a monastery ruin behind",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_left",
      "cue": "పాడు"
     }
@@ -3455,15 +3631,23 @@
    "narration": "గురువుకి అండగా ఉన్న జయదేవుడు అనే భక్తుడిని, సైన్యం అధికారి బంధించాడు.",
    "narration_roman": "Guruvuki andagaa unna Jayadhevudu ane bhakthudini, sainyam adhikaari bandhinchaadu.",
    "chapter": 5,
-   "search": "File:Nalanda - 046 View of Lower Wall (9250673485).jpg",
+   "search": "File:Nalanda - 040 Ruins of Monasteries (9253511832).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda - 046 View of Lower Wall (9250673485).jpg",
+   "visual": "the stepped side of a big brick stupa mound seen close, small votive stupas in front",
    "shots": [
     {
-     "search": "File:Nalanda - 046 View of Lower Wall (9250673485).jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "the stepped side of a big brick stupa mound seen close, small votive stupas in front",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_left"
     }
    ],
@@ -3574,15 +3758,23 @@
    "narration": "గురువు సంతోషించి అడిగాడు, నన్ను మోసుకెళ్తావా? అయితే ఇద్దరం వెళ్దాం.",
    "narration_roman": "Guruvu santhoshinchi adigaadu, nannu mosukelthaavaa? Ayithe iddharam veldhaam.",
    "chapter": 5,
-   "search": "File:Nalanda - 038 Kuti Wall Niche (9253532448).jpg",
+   "search": "File:Nalanda - 040 Ruins of Monasteries (9253511832).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda - 038 Kuti Wall Niche (9253532448).jpg",
+   "visual": "a ruined red-brick monastery wall with a row of small square niches, soft morning light",
    "shots": [
     {
-     "search": "File:Nalanda - 038 Kuti Wall Niche (9253532448).jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a ruined red-brick monastery wall with a row of small square niches, soft morning light",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_left"
     }
    ],
@@ -3772,7 +3964,7 @@
    "narration": "తర్వాత నలంద పేరు, దాదాపు ఏడు వందల ఏళ్ళు ఎక్కడా వినిపించలేదు.",
    "narration_roman": "Tharvaatha Nalanda peru, dhaadhaapu edu vandhala ellu ekkadaa vinipinchaledhu.",
    "chapter": 6,
-   "search": "File:Famed Buddhist Nalanda University ruins, 1993.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "a wide low grassy mound with a few bricks showing through, cattle grazing, a village of mud houses far behind",
    "shots": [
@@ -3809,15 +4001,23 @@
    "narration": "ఎర్ర ఇటుకల గోడల మీద మట్టి పేరుకుని, అవి దిబ్బలుగా మారిపోయాయి.",
    "narration_roman": "Erra itukala godala meedha matti perukuni, avi dhibbalugaa maaripoyaayi.",
    "chapter": 6,
-   "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 10.jpg",
+   "visual": "rows of small square brick cells around an open courtyard, seen from a high wall",
    "shots": [
     {
-     "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "rows of small square brick cells around an open courtyard, seen from a high wall",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_left"
     }
    ],
@@ -3827,7 +4027,7 @@
    "narration": "ఎయిటీన్ ఫిఫ్టీ త్రీలో, షువాన్‌జాంగ్ పుస్తకం ఫ్రెంచ్ భాషలోకి వచ్చింది. అదే ఒక మ్యాప్‌లా పనిచేసింది.",
    "narration_roman": "Eighteen fifty threelo, Xuanzang pusthakam French bhaashaloki vachchindhi. Adhe oka maplaa panichesindhi.",
    "chapter": 6,
-   "search": "File:Famed Buddhist Nalanda University ruins, 1993.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "an old printed book in French lying open on a wooden desk beside a brass compass and a hand-drawn map, close up",
    "shots": [
@@ -3854,15 +4054,23 @@
    "narration": "బర్గావ్ అనే ఊరి దగ్గరి దిబ్బలే నలంద అని, బ్రిటిష్ అధికారులు గుర్తించారు.",
    "narration_roman": "Bargaon ane oori dhaggari dhibbale Nalanda ani, British adhikaarulu gurthinchaaru.",
    "chapter": 6,
-   "search": "File:Long view nalanda.JPG",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Long view nalanda.JPG",
+   "visual": "the whole row of red-brick monastery ruins seen from far away across a green lawn",
    "shots": [
     {
-     "search": "File:Long view nalanda.JPG",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "the whole row of red-brick monastery ruins seen from far away across a green lawn",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_right"
     }
    ],
@@ -3872,15 +4080,23 @@
    "narration": "ఎయిటీన్ సిక్స్టీ టూలో, అలెగ్జాండర్ కన్నింగ్‌హామ్ ఈ చోటుని సర్వే చేశాడు.",
    "narration_roman": "Eighteen sixty twolo, Alexander Cunningham ee chotuni survey chesaadu.",
    "chapter": 6,
-   "search": "File:Famed Buddhist Nalanda University ruins, 1993.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Famed Buddhist Nalanda University ruins, 1993.jpg",
+   "visual": "a wide view of the excavated red-brick monastery ruins with a few trees at the edge",
    "shots": [
     {
-     "search": "File:Famed Buddhist Nalanda University ruins, 1993.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a wide view of the excavated red-brick monastery ruins with a few trees at the edge",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_out"
     }
    ],
@@ -3892,7 +4108,7 @@
    "narration": "నైన్టీన్ సిక్స్టీన్ నుంచి దాదాపు ఇరవై ఏళ్ళు, ఏఎస్ఐ తవ్వకాలు జరిపింది.",
    "narration_roman": "Nineteen sixteen nunchi dhaadhaapu iravai ellu, ASI thavvakaalu jaripindhi.",
    "chapter": 6,
-   "search": "File:Famed Buddhist Nalanda University ruins, 1993.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "labourers carrying baskets of earth up wooden ladders out of a deep cut in a big mound, red brick walls showing in the c",
    "shots": [
@@ -3947,15 +4163,23 @@
    "narration": "ప్రతి గది గోడలో పుస్తకాలు పెట్టుకునే గూళ్ళు. బావులు, మురుగు కాలువలు, వంట పొయ్యిలు.",
    "narration_roman": "Prathi gadhi godalo pusthakaalu pettukune goollu. Baavulu, murugu kaaluvalu, vanta poyyilu.",
    "chapter": 6,
-   "search": "File:Nalanda - 038 Kuti Wall Niche (9253532448).jpg",
+   "search": "File:Ancient well inside the Nalanda Mahavihara.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda - 038 Kuti Wall Niche (9253532448).jpg",
+   "visual": "the stepped side of a big brick stupa mound seen close, small votive stupas in front",
    "shots": [
     {
-     "search": "File:Nalanda - 038 Kuti Wall Niche (9253532448).jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "the stepped side of a big brick stupa mound seen close, small votive stupas in front",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_out"
     },
     {
@@ -3997,15 +4221,23 @@
    "narration": "నలంద లైబ్రరీ కథ మీరు వినే ఉంటారు. తొమ్మిది అంతస్తులు, తొంభై లక్షల పుస్తకాలు.",
    "narration_roman": "Nalanda library katha meeru vine untaaru. Thommidhi anthasthulu, thombhai lakshala pusthakaalu.",
    "chapter": 6,
-   "search": "File:Nalanda Library Corridor (3751289941).jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda Library Corridor (3751289941).jpg",
+   "visual": "a long brick veranda floor with the stumps of old pillar bases in a line",
    "shots": [
     {
-     "search": "File:Nalanda Library Corridor (3751289941).jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a long brick veranda floor with the stumps of old pillar bases in a line",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_in"
     }
    ],
@@ -4015,7 +4247,7 @@
    "narration": "రత్నసాగర, రత్నోదధి, రత్నరంజక అనే మూడు లైబ్రరీలు ఉండేవని చెబుతారు.",
    "narration_roman": "Rathnasaagara, Rathnodhadhi, Rathnaranjaka ane moodu librarylu undevani chebuthaaru.",
    "chapter": 6,
-   "search": "File:Famed Buddhist Nalanda University ruins, 1993.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "three tall red-brick buildings with tiled roofs in soft morning mist, their outlines faint, seen from far away",
    "shots": [
@@ -4043,15 +4275,23 @@
    "narration": "తొమ్మిది అంతస్తుల మాట, ఒక టిబెట్ పుస్తకం నుంచి వచ్చింది.",
    "narration_roman": "Thommidhi anthasthula maata, oka Tibet pusthakam nunchi vachchindhi.",
    "chapter": 6,
-   "search": "File:Another view of the Stupa of ancient Nalanda Mahavihara.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Another view of the Stupa of ancient Nalanda Mahavihara.jpg",
+   "visual": "thick red-brick walls of two monastery blocks with a narrow lawn path between them",
    "shots": [
     {
-     "search": "File:Another view of the Stupa of ancient Nalanda Mahavihara.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "thick red-brick walls of two monastery blocks with a narrow lawn path between them",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "medium shot, 35 mm lens, eye level",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_out"
     }
    ],
@@ -4061,15 +4301,23 @@
    "narration": "ఆ రోజుల్లో ఇటుకలతో అంత ఎత్తు కట్టడం కష్టమే అని, ఒక రీసెర్చర్ రాశాడు.",
    "narration_roman": "Aa rojullo itukalatho antha etthu kattadam kashtame ani, oka researcher raashaadu.",
    "chapter": 6,
-   "search": "File:Nalanda - 044 Carved Brick Pattern (9253469696).jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda - 044 Carved Brick Pattern (9253469696).jpg",
+   "visual": "a brick floor of a ruined courtyard with the round mouth of an old well",
    "shots": [
     {
-     "search": "File:Nalanda - 044 Carved Brick Pattern (9253469696).jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a brick floor of a ruined courtyard with the round mouth of an old well",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_left"
     }
    ],
@@ -4079,7 +4327,7 @@
    "narration": "తొంభై లక్షలు, నెలల తరబడి మంటలు... నేను చదివిన పాత రికార్డుల్లో, ఈ లెక్కలు ఎక్కడా లేవు.",
    "narration_roman": "Thombhai lakshalu, nelala tharabadi mantalu... nenu chadhivina paatha recordullo, ee lekkalu ekkadaa levu.",
    "chapter": 6,
-   "search": "File:Nalanda Library Corridor (3751289941).jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "checklist graphic scene",
    "reveal": true,
@@ -4117,15 +4365,23 @@
    "narration": "లైబ్రరీల ఆనవాళ్ళు తవ్వకాల్లో దొరకలేదు. అవి ఎక్కడ ఉండేవో ఇంకా తెలియదు.",
    "narration_roman": "Libraryla aanavaallu thavvakaallo dhorakaledhu. Avi ekkada undevo inkaa theliyadhu.",
    "chapter": 6,
-   "search": "File:Nalanda Mahavihara Archaeological Site 01.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 01.jpg",
+   "visual": "a long row of excavated red-brick monastery blocks with thick walls and stairs, green lawns between them",
    "shots": [
     {
-     "search": "File:Nalanda Mahavihara Archaeological Site 01.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a long row of excavated red-brick monastery blocks with thick walls and stairs, green lawns between them",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_in"
     }
    ],
@@ -4135,13 +4391,13 @@
    "narration": "కానీ నలంద జ్ఞానం మొత్తం చనిపోలేదు. కొంత గుర్రాల మీద, పడవల మీద బయటికి వెళ్ళింది.",
    "narration_roman": "Kaani Nalanda gnaanam motham chanipoledhu. Kontha gurraala meedha, padavala meedha bayatiki vellindhi.",
    "chapter": 6,
-   "search": "File:Nalanda Mahavihara Archaeological Site 30.jpg",
+   "search": "File:Monastery 5 - Nalanda Mahavihara (6).jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 30.jpg",
    "shots": [
     {
      "footage": "horses walking dust",
-     "search": "File:Nalanda Mahavihara Archaeological Site 30.jpg",
+     "search": "File:Monastery 5 - Nalanda Mahavihara (6).jpg",
      "sources": [
       "wikimedia"
      ],
@@ -4154,15 +4410,23 @@
    "narration": "షువాన్‌జాంగ్ మోసుకెళ్ళిన పుస్తకాలు, ధర్మస్వామి మోసుకెళ్ళిన గురువు... రెండూ ఒకే మాట చెబుతాయి.",
    "narration_roman": "Xuanzang mosukellina pusthakaalu, Dharmaswaami mosukellina guruvu... rendoo oke maata chebuthaayi.",
    "chapter": 6,
-   "search": "File:A panoramic view of Nalanda.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:A panoramic view of Nalanda.jpg",
+   "visual": "a long low brick wall with grass growing on its top, a monastery ruin behind",
    "shots": [
     {
-     "search": "File:A panoramic view of Nalanda.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a long low brick wall with grass growing on its top, a monastery ruin behind",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_out"
     }
    ],
@@ -4172,7 +4436,7 @@
    "narration": "ఒక్క మాటలో చెప్పాలంటే, లైబ్రరీని తగలబెట్టొచ్చు. మోసుకెళ్ళే మనుషుల్ని ఆపడం కష్టం.",
    "narration_roman": "Okka maatalo cheppaalante, libraryni thagalabettochchu. Mosukelle manushulni aapadam kashtam.",
    "chapter": 6,
-   "search": "File:Famed Buddhist Nalanda University ruins, 1993.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
    "visual": "the long shadow of a monk carrying another monk on his back falling across ancient red-brick ruins at sunrise",
    "shots": [
@@ -4207,15 +4471,23 @@
    "narration": "లైబ్రరీ ఎక్కడ ఉండేదో, మీకేమైనా ఐడియా ఉందా? కామెంట్‌లో రాయండి.",
    "narration_roman": "Library ekkada undedho, meekemainaa idea undhaa? Commentlo raayandi.",
    "chapter": 6,
-   "search": "File:Nalanda Mahavihara Archaeological Site 20.jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 20.jpg",
+   "visual": "a narrow brick corridor between two thick ruined walls, morning light at the far end",
    "shots": [
     {
-     "search": "File:Nalanda Mahavihara Archaeological Site 20.jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a narrow brick corridor between two thick ruined walls, morning light at the far end",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "zoom_in"
     }
    ],
@@ -4225,15 +4497,23 @@
    "narration": "మన చరిత్రలో దాగిన ఇలాంటి నిజమైన కథల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
    "narration_roman": "Mana charithralo dhaagina ilaanti nijamaina kathala kosam, subscribe chesukondi.",
    "chapter": 6,
-   "search": "File:Monasteries - Nalanda Mahavihara (1).jpg",
+   "search": "File:Inside Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Monasteries - Nalanda Mahavihara (1).jpg",
+   "visual": "a ruined red-brick monastery wall with a row of small square niches, soft morning light",
    "shots": [
     {
-     "search": "File:Monasteries - Nalanda Mahavihara (1).jpg",
-     "sources": [
-      "wikimedia"
-     ],
+     "still": {
+      "subject": "a ruined red-brick monastery wall with a row of small square niches, soft morning light",
+      "moment": "the ruins as they stand today",
+      "people": "no people visible",
+      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
+      "weather": "dry winter morning, light haze",
+      "light": "soft low morning sun",
+      "camera": "high three-quarter angle, 28 mm lens",
+      "grade": "natural warm colours, realistic documentary photograph",
+      "details": "red brick, green lawn, morning haze, no people",
+      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+     },
      "motion": "pan_right"
     }
    ],
