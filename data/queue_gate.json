@@ -1,53 +1,5 @@
 [
  {
-  "at": "2026-12-30T14:42+05:30",
-  "file": "boards/queue/british-never-came.json",
-  "branch": "claude/british-opening",
-  "sha": "1bf1ba6a7048083da741a6c6c9fa8651509adc11",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:44+05:30",
-  "file": "boards/queue/temples-under-sand.json",
-  "branch": "claude/sand-two-clips",
-  "sha": "a22777c2d66b9dd4b887cc8f6dc4df982feb3378",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:46+05:30",
-  "file": "boards/queue/slv3-fall-and-rise.json",
-  "branch": "claude/kalam-title",
-  "sha": "278feda95ce2068a9f5987185d3096c9a5c3a3a0",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:47+05:30",
-  "file": "boards/queue/pataliputra-greek-guest.json",
-  "branch": "claude/chandragupta-title",
-  "sha": "da965fef3966c72c15df16a9010ebc7162ca7a8d",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:49+05:30",
-  "file": "boards/queue/alien-planet-k2-18b.json",
-  "branch": "claude/short-first-lines",
-  "sha": "7ce3f3d05effc09b8fc658873e01613f41c207f0",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:49+05:30",
-  "file": "boards/queue/british-never-came.json",
-  "branch": "claude/short-first-lines",
-  "sha": "e1b0b9aa13195d788b92bdac087cf7b2906898aa",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-30T14:49+05:30",
   "file": "boards/queue/lost-chandrayaan-1.json",
   "branch": "claude/short-first-lines",
@@ -327,5 +279,55 @@
   "sha": "23d4efaa21e18892020fe535e73451d5d0bcc696",
   "result": "merged",
   "problems": []
+ },
+ {
+  "at": "2026-12-30T23:52+05:30",
+  "file": "boards/queue/chaya-someswara.json",
+  "branch": "claude/temple-hooks",
+  "sha": "0d123bf2473621bbdbba2e33c910d73f56bece26",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T23:52+05:30",
+  "file": "boards/queue/lepakshi.json",
+  "branch": "claude/temple-hooks",
+  "sha": "c5485547a338dd4c835829fdebfed5518880c758",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T23:52+05:30",
+  "file": "boards/queue/padmanabhaswamy.json",
+  "branch": "claude/temple-hooks",
+  "sha": "48c7e8828f269303eb9f0fcacd9833215731942e",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T23:52+05:30",
+  "file": "boards/queue/ramappa.json",
+  "branch": "claude/temple-hooks",
+  "sha": "53702d50147cc5fb10b7f6c0d6a2afdf0b6011de",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T23:52+05:30",
+  "file": "boards/queue/temples-under-sand.json",
+  "branch": "claude/temple-hooks",
+  "sha": "f8d593ca3305d9ca050369dbac6c20a9c99d9157",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T23:52+05:30",
+  "file": "boards/queue/yaganti.json",
+  "branch": "claude/temple-hooks",
+  "sha": "",
+  "result": "refused",
+  "problems": [
+   "check could not run: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&titles=File%3AAn+old+Banyan+tree+near+Kummaripalem+01.jpg%7CFile%3AAndhra%"
+  ]
  }
 ]
