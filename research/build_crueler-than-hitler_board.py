@@ -102,7 +102,7 @@ B("school", "మన స్కూల్ బుక్స్‌లో హిట్�
       "medium close shot, 50 mm lens", setting="an Indian government school classroom, wooden benches, green blackboard, ceiling fan", weather="warm afternoon", light="soft window light",
       grade="natural warm colours, realistic photograph", people="no people visible")])
 B("question", "అందుకే ఒక ప్రశ్న. ఇతను హిట్లర్ కంటే క్రూరుడా?", "Anduke oka prashna. Ithanu Hitler kante kroorudaa?", 0, [P(STATUE2)])
-B("humble", "నేను జడ్జిని కాదు. ఆధారాలు మీ ముందు పెడతాను, తీర్పు మీదే.", "Nenu judge ni kaadu. Aadhaaraalu mee mundu pedathaanu, theerpu meede.", 0, [
+B("humble", "నేను జడ్జిని కాదు. ఆధారాలు మీ ముందు పెడతాను, తీర్పు మీరే చెప్పండి.", "Nenu judge ni kaadu. Aadhaaraalu mee mundu pedathaanu, theerpu meere cheppandi.", 0, [
     S("old yellowed letters, a printed report and a magnifying glass laid out on a dark desk", "the evidence, one paper at a time", "worn paper edges, faded ink, a brass lamp", "high three-quarter angle, 35 mm lens", **DESK)])
 B("promise", "ఈ కథలో ఒక మామూలు క్లర్క్, ఒక రాజుని ఎలా పట్టుకున్నాడో... చివర్లో తెలుస్తుంది.", "Ee kathalo oka maamoolu clerk, oka raajuni elaa pattukunnaado... chivarlo thelusthundi.", 0, [
     S("a young man in an 1890s coat and cap standing on a foggy stone quay with a ledger under his arm, watching a steamship", "one ordinary clerk", "wet cobblestones, coiled ropes, crates",
@@ -120,8 +120,8 @@ B("french", "అతనికి ఫ్రెంచ్ బాగా వచ్చ�
     S("a small steamer crossing a grey sea channel, one figure in a long coat standing at the rail", "the crossing every few weeks", "spray, a wooden deck, a leather bag at his feet", "medium wide shot, 35 mm lens",
       setting="the English Channel around 1898, a small passenger steamer", weather="cold wind, grey waves", light="flat grey daylight", grade="faded sepia and grey, old photograph look",
       people="one man in an 1890s long coat seen from behind, face not visible")])
-B("monopoly", "కాంగోకి వెళ్ళే సరుకు, అక్కడి నుంచి వచ్చే సరుకు, అంతా ఈ కంపెనీ ఓడల్లోనే.", "Congo ki velle saruku, akkadi nunchi vachche saruku, anthaa ee company odallone.", 1, [
-    S("rows of wooden crates and barrels on a stone quay beside a steamship's gangway", "every crate passes through his hands", "chalk marks on crates, rope nets, a hand cart", "high three-quarter angle, 28 mm lens")])
+B("monopoly", "కాంగోకి వెళ్ళే సరుకు, అక్కడి నుంచి వచ్చే సరుకు, అంతా ఈ కంపెనీ ఓడల్లోనే.", "Congo ki velle saruku, akkadi nunchi vachche saruku, anthaa ee company odallone.", 1,
+  scene=geomap([((-2.98, 53.41), "LIVERPOOL", 0.4), ((4.40, 51.22), "ANTWERP", 1.2), ((13.05, -5.85), "BOMA, CONGO", 2.4)], [((4.40, 51.22), (13.05, -5.85), 2.0)]), search="File:" + MOREL)
 B("incoming", "కాంగో నుంచి వచ్చే ఓడలు నిండుగా ఉండేవి. రబ్బర్ ముద్దలు, ఏనుగు దంతాలు.", "Congo nunchi vachche odalu ninduga undevi. Rubber muddalu, enugu danthaalu.", 1, [
     S("a ship's hold piled high with dark round balls of raw rubber and long pale elephant tusks", "the hold is full to the top", "rough dark rubber lumps, curved ivory, wooden beams",
       "medium shot, 35 mm lens", label="RUBBER + IVORY", te="రబ్బర్, దంతాలు", light="lamp light inside a dark ship's hold", people="no people visible")])
@@ -139,23 +139,23 @@ B("records", "లివర్‌పూల్‌లో కంపెనీ రి�
       **clip("an open ledger lies under a brass lamp on a desk.", "the lamp flame flickers softly, dust drifts in its light.", "the dust keeps drifting, the pages stay still, the light stays steady to the end.",
              "slow push in", "only the flame and dust move", "rain on a window, a clock ticking"))])
 B("forced", "బలవంతపు చాకిరీ తప్ప, ఇంత లాభానికి వేరే కారణం లేదు అనుకున్నాడు.", "Balavanthapu chaakiree thappa, intha laabhaaniki vere kaaranam ledu anukunnaadu.", 1, [P(MOREL + "#18")])
-B("gang", "అతని మాటల్లో... తను ఒక హత్యని కాదు, రాజే నడిపే హంతకుల ముఠానే పట్టుకున్నాడు.", "Athani maatallo... thanu oka hathyani kaadu, raaje nadipe hanthakula mutaane pattukunnaadu.", 1, [
-    S("a single lamp-lit window high in a dark stone office building on a rainy night", "the night he understood", "rain streaks, a dark street below, wet stones", "low angle, 35 mm lens", **OFFICE)], reveal=True)
+B("gang", "అతని మాటల్లో... తను ఒక హత్యని కాదు, రాజే నడిపే హంతకుల ముఠానే పట్టుకున్నాడు.", "Athani maatallo... thanu oka hathyani kaadu, raaje nadipe hanthakula mutaane pattukunnaadu.", 1,
+  scene=doc("The men who exposed the horrors of Leopold's Congo, by Adam Hochschild", BT, "MOREL'S OWN WORDS", ["I had stumbled upon a secret society of murderers with a King for a croniman."], "a secret society of murderers"), search="File:" + MOREL, reveal=True)
 B("quit", "అప్పటి నుంచి మోరెల్ చేతిలో ఆయుధం ఒక్కటే. ఒక పెన్ను, దాంతో రాసిన పుస్తకాలు.", "Appati nunchi Morel chethilo aayudham okkate. Oka pennu, daantho raasina pusthakaalu.", 1, [
     S("a fountain pen lying on a blank sheet of paper beside a closed ledger", "he leaves the ledgers for the pen", "fresh ink drop, a blotter, morning light on the paper", "tight close-up, 85 mm lens", **DESK)])
 B("war", "ఒక క్లర్క్, ఒక రాజుతో యుద్ధం. కానీ ముందు ఆ రాజు ఎవరో చూద్దాం.", "Oka clerk, oka raajutho yuddham. Kaani mundu aa raaju evaro choodaam.", 1, [P(LEO + "#8")])
 
 # ================================================================ 2 the king who bought a forest
 b.look(search="File:" + LEO, **PALACE)
-B("small", "లియోపోల్డ్ రాజు అయ్యింది ఎయిటీన్ సిక్స్టీ ఫైవ్‌లో. దేశం చిన్నది, అతని ఆశ మాత్రం చాలా పెద్దది.", "Leopold raaju ayyindi eighteen sixty five lo. Desham chinnadi, athani aasha maathram chaalaa peddadi.", 2, [P(LEO2), P(CINQ, cue="ఆశ")])
+B("small", "లియోపోల్డ్ రాజు అయ్యింది ఎయిటీన్ సిక్స్టీ ఫైవ్‌లో. దేశం చిన్నది, అతని ఆశ మాత్రం చాలా పెద్దది.", "Leopold raaju ayyindi eighteen sixty five lo. Desham chinnadi, athani aasha maathram chaalaa peddadi.", 2, [P(LEO2 + "#3"), P(CINQ, cue="ఆశ")])
 B("cage", "చిన్న రాజ్యం అతనికి పంజరంలా అనిపించింది. అతనికి ఒక కాలనీ కావాలి.", "Chinna raajyam athaniki panjaramlaa anipinchindi. Athaniki oka colony kaavaali.", 2, [
-    S("a large world globe beside a desk covered in old maps of Africa, a gold pen lying across them", "a king looking for a colony", "brass globe stand, rolled maps, a wax seal", "medium shot, 50 mm lens")])
+    S("a gold pen and a red wax seal lying on a royal desk beside rolled old papers", "a king looking for a colony", "brass globe stand, rolled maps, a wax seal", "medium shot, 50 mm lens")])
 B("people", "కానీ బెల్జియం ప్రజలకి కాలనీ అక్కర్లేదు. అందుకే అతను సొంతంగా పని మొదలుపెట్టాడు.", "Kaani Belgium prajalaki colony akkarledu. Anduke athanu sonthangaa pani modalupettaadu.", 2, [P(CINQ + "#20")])
 B("stanley", "హెన్రీ స్టాన్లీ అనే ఎక్స్‌ప్లోరర్‌ని పనిలో పెట్టుకున్నాడు. కాంగో నది దాకా వెళ్ళగలిగిన మనిషి.", "Henry Stanley ane explorer ni panilo pettukunnaadu. Congo nadi daakaa vellagaligina manishi.", 2, [
     S("a small expedition camp of canvas tents on a high riverbank above a wide brown river", "the explorer's camp", "wooden boxes, a flagpole with no flag, cooking smoke", "wide shot, 28 mm lens", **RIVER)])
-B("mask", "పైకి చెప్పింది వేరు. బానిస వ్యాపారం ఆపుతాను, అక్కడి ప్రజలకి మంచి చేస్తాను, అని.", "Paiki cheppindi veru. Baanisa vyaapaaram aaputhaanu, akkadi prajalaki manchi chesthaanu, ani.", 2, [
-    S("a golden theatre mask lying on a dark velvet cloth beside a royal seal", "the kind face he showed Europe", "gold leaf, red velvet, a heavy wax seal", "tight close-up, 85 mm lens", label="THE MASK", te="ముసుగు")])
-B("treaty", "అక్కడి నాయకులతో ఒప్పందాల మీద సంతకాలు చేయించారు. ఎలా? ఒక ట్రిక్‌తో.", "Akkadi naayakulatho oppandaala meeda santhakaalu cheyinchaaru. Elaa? Oka trick tho.", 2, [
+B("mask", "పైకి చెప్పింది వేరు. బానిస వ్యాపారం ఆపుతాను, అక్కడి ప్రజలకి మంచి చేస్తాను, అని.", "Paiki cheppindi veru. Baanisa vyaapaaram aaputhaanu, akkadi prajalaki manchi chesthaanu, ani.", 2,
+  scene=check("WHAT HE PROMISED EUROPE", ("STOP THE SLAVE TRADE", True, 0.8), ("BRING THE BIBLE", True, 2.0), ("HELP THE PEOPLE", True, 3.2)), search="File:" + LEO)
+B("treaty", "కాంగో నాయకులతో, రాజు మనుషులు ఒప్పందాల మీద సంతకాలు చేయించారు. ఎలా? ఒక ట్రిక్‌తో.", "Congo naayakulatho, raaju manushulu oppandaala meeda santhakaalu cheyinchaaru. Elaa? Oka trick tho.", 2, [
     S("an old treaty paper with a row of cross marks instead of names, a quill beside it", "marks on a paper they could not read", "faded ink crosses, a torn edge, a wax seal", "high angle, 35 mm lens", **DESK)])
 B("lens", "ఒక తెల్లవాడు భూతద్దంతో, ఎండలో సిగార్ వెలిగించాడు. సూర్యుడితో తనకి దోస్తీ అన్నాడు.", "Oka thellavaadu bhoothaddamtho, endalo cigar veliginchaadu. Sooryuditho thanaki dosthee annaadu.", 2, [
     S("a brass magnifying glass held up in bright sunlight, its bright spot on the tip of a cigar, a thin curl of smoke", "the sun trick", "a hand in a white cuff, dry grass below, harsh sunlight",
@@ -165,20 +165,20 @@ B("lens", "ఒక తెల్లవాడు భూతద్దంతో, ఎ�
              "locked close-up", "only the smoke moves", "insects, dry wind"))])
 B("gin", "ఇలాంటి ట్రిక్కులతో, కొన్ని జిన్ పెట్టెలతో, ఊళ్ళకి ఊళ్ళు రాజు పేరు మీద రాసేశారు.", "Ilaanti trickkulatho, konni gin pettelatho, oollaki oollu raaju peru meeda raasesaaru.", 2, [
     S("a few wooden boxes of gin bottles stacked on a riverbank beside a paper weighed down by a stone", "whole villages for a few boxes", "green glass bottles, straw packing, a river behind", "medium shot, 35 mm lens", **RIVER)])
-B("who", "ఈ మాట రాసింది ఒక అమెరికన్, జార్జ్ వాషింగ్టన్ విలియమ్స్. ఆయన గురించి తర్వాత.", "Ee maata raasindi oka American, George Washington Williams. Aayana gurinchi tharvaatha.", 2,
+B("who", "ఈ మాట రాసింది ఒక అమెరికన్, జార్జ్ వాషింగ్టన్ విలియమ్స్. అతను అక్కడ ఇంకా ఏం చూశాడు?", "Ee maata raasindi oka American, George Washington Williams. Athanu akkada inkaa em choosaadu?", 2,
   scene=doc("An Open Letter to His Serene Majesty Leopold II, by George W. Williams (1890)", GW, "WHOLE VILLAGES, FOR GIN", ["and a few boxes of gin, whole villages have been signed away to your Majesty."],
             "whole villages have been signed away"), search="File:" + LEO)
 B("usa", "ఎయిటీన్ ఎయిటీ ఫోర్‌లో, రాజు సంస్థని అందరికంటే ముందు అమెరికా గుర్తించింది. వెంటనే ప్రపంచం కూడా ఒప్పుకుంది.", "Eighteen eighty four lo, raaju samsthani andarikante mundu America gurthinchindi. Ventane prapancham kooda oppukundi.", 2, [P(BERLIN)])
 B("praise", "యూరప్ నాయకులు అతని ప్లాన్‌ని పొగిడారు. అతను మంచి మనిషి అనుకున్నారు.", "Europe naayakulu athani plan ni pogidaaru. Athanu manchi manishi anukunnaaru.", 2, [P(BERLIN + "#15")])
 B("born", "ఎయిటీన్ ఎయిటీ ఫైవ్‌లో కాంగో ఫ్రీ స్టేట్ పుట్టింది. పేరులో ఫ్రీ ఉంది, నిజంలో లేదు.", "Eighteen eighty five lo Congo Free State puttindi. Perulo free undi, nijamlo ledu.", 2, [
-    S("a printed old map of central Africa on a desk with a wide area shaded in one colour", "a new state on paper", "fine engraved rivers, a compass, a ruler", "high angle, 35 mm lens", label="CONGO FREE STATE", te="కాంగో ఫ్రీ స్టేట్")], reveal=True)
-B("size", "దాని సైజ్ బెల్జియం కంటే డెబ్భై ఆరు రెట్లు. అంటే ఒక గది ఉన్నవాడు, డెబ్భై ఆరు గదుల బంగ్లా సొంతం చేసుకున్నట్టు.", "Daani size Belgium kante debbhai aaru retlu. Ante oka gadi unnavaadu, debbhai aaru gadula banglaa sontham chesukunnattu.", 2,
+    S("a freshly printed official decree with a large red wax seal lying on a dark desk", "a new state on paper", "no readable words, a quill, a ribbon", "high angle, 35 mm lens", label="CONGO FREE STATE", te="కాంగో ఫ్రీ స్టేట్")], reveal=True)
+B("size", "దాని సైజ్ ఊహించండి. బెల్జియం కంటే డెబ్భై ఆరు రెట్లు. అంటే ఒక గది ఉన్నవాడు, డెబ్భై ఆరు గదుల బంగ్లా సొంతం చేసుకున్నట్టు.", "Daani size oohinchandi. Belgium kante debbhai aaru retlu. Ante oka gadi unnavaadu, debbhai aaru gadula banglaa sontham chesukunnattu.", 2,
   scene=geomap([((4.35, 50.85), "BRUSSELS", 0.4), ((13.05, -5.85), "BOMA", 1.6), ((15.31, -4.32), "LEOPOLDVILLE", 2.4), ((25.19, 0.52), "STANLEY FALLS", 3.2)], [((4.40, 51.22), (13.05, -5.85), 1.2)]),
-  search="File:" + LEO)
+  search="File:" + LEO, callout="76x", callout_sub="BELGIUM")
 B("own", "అది బెల్జియం దేశానిది కాదు. రాజు ఒక్కడిదే, అతని పర్సనల్ ప్రాపర్టీ.", "Adi Belgium deshaanidi kaadu. Raaju okkadide, athani personal property.", 2, [P(LEO + "#14")])
 B("never", "అయినా అతను ఒక్కసారి కూడా అక్కడికి వెళ్ళలేదు. బ్రసెల్స్ నుంచే అంతా నడిపాడు.", "Ainaa athanu okkasaari kooda akkadiki vellaledu. Brussels nunche anthaa nadipaadu.", 2, [
     S("an empty royal desk with a large map of Africa pinned above it and a telegraph key on the desk", "ruled from a desk in Europe", "ink pot, sealed letters, heavy curtains", "medium wide shot, 35 mm lens")])
-B("turn", "ఇక్కడే కథ అడ్డం తిరిగింది. ఒక సైకిల్ టైర్ వల్ల.", "Ikkade katha addam thirigindi. Oka cycle tyre valla.", 2, [
+B("turn", "ఒక సైకిల్ టైర్ వల్ల, కాంగో కథ అడ్డం తిరిగింది.", "Oka cycle tyre valla, Congo katha addam thirigindi.", 2, [
     S("an old black bicycle leaning on a brick wall, its inflated rubber tyre in sharp focus", "a tyre changed everything", "a worn leather saddle, a cobbled street", "low close shot, 50 mm lens",
       setting="a quiet European street around 1895, brick wall, cobblestones", weather="dry morning", light="soft morning sun", grade="faded colour photograph look", people="no people visible")], reveal=True)
 
@@ -195,11 +195,11 @@ B("vines", "కాంగో అడవుల్లో అడవి రబ్బ�
       "tight close-up, 85 mm lens", label="WILD RUBBER", te="అడవి రబ్బర్",
       **clip("a thick vine on a huge tree trunk, one white drop of sap on its bark.", "the white drop slowly grows and slides down the bark.", "the drop keeps sliding slowly, leaves stay still, the light stays steady to the end.",
              "locked close-up, very slow push in", "only the sap drop moves, slow and heavy", "rain drops on leaves, insects"))])
-B("quota", "ప్రతి ఊరికి ఒక టార్గెట్. ఇంత రబ్బర్ తేవాలి, లేకపోతే శిక్ష.", "Prathi ooriki oka target. Intha rubber thevaali, lekapothe shiksha.", 3, [
-    S("a crude wooden weighing scale with dark rubber lumps on one side in a village clearing", "the rubber is weighed", "rope, a stone weight, baskets", "medium shot, 35 mm lens", label="QUOTA", te="టార్గెట్", **VILLAGE)])
+B("quota", "ప్రతి ఊరికి ఒక టార్గెట్. ఇంత రబ్బర్ తేవాలి, లేకపోతే శిక్ష.", "Prathi ooriki oka target. Intha rubber thevaali, lekapothe shiksha.", 3,
+  scene=check("EVERY VILLAGE", ("A RUBBER TARGET", True, 0.6), ("TARGET MET: SAFE", True, 1.8), ("SHORT: PUNISHMENT", False, 3.0)), search="File:" + PUNCH)
 B("men", "మగవాళ్ళని బలవంతంగా అడవిలోకి పంపారు. రోజులు, వారాలు.", "Magavaallani balavanthangaa adaviloki pampaaru. Rojulu, vaaraalu.", 3, [
     S("a narrow muddy path disappearing into dark rainforest, a woven basket left at its edge", "the road into the forest", "deep footprints in mud, hanging vines", "low wide shot, 24 mm lens")])
-B("hostage", "వాళ్ళు తప్పకుండా వెళ్ళాలని, ఒక దారుణమైన దారి. వాళ్ళ భార్యల్ని బందీలుగా పట్టుకున్నారు.", "Vaallu thappakundaa vellaalani, oka daarunamaina daari. Vaalla bhaaryalni bandeeluga pattukunnaaru.", 3, [
+B("hostage", "మగవాళ్ళు తప్పకుండా అడవికి వెళ్ళాలని, ఒక దారుణమైన దారి. వాళ్ళ భార్యల్ని బందీలుగా పట్టుకున్నారు.", "Magavaallu thappakundaa adaviki vellaalani, oka daarunamaina daari. Vaalla bhaaryalni bandeeluga pattukunnaaru.", 3, [
     S("a closed wooden gate of a fenced compound at dusk, an empty stool beside it", "where the wives were kept", "rough poles, a dim lamp, long shadows", "wide shot, 28 mm lens", label="HOSTAGES", te="బందీలు", **VILLAGE)], reveal=True)
 B("casementsaw", "రోజర్ కేస్‌మెంట్ అనే బ్రిటిష్ కాన్సుల్, అలాంటి బందీల్ని తన కళ్ళతో చూసి రాశాడు.", "Roger Casement ane British consul, alaanti bandeelni thana kallatho choosi raasaadu.", 3, [P(CASE)])
 B("form", "దీనికి ప్రింటెడ్ ఫారాలు కూడా ఉండేవి. ఈ నెలలో బందీలు ఎంతమంది, అని.", "Deeniki printed faaraalu kooda undevi. Ee nelalo bandeelu enthamandi, ani.", 3,
@@ -209,7 +209,7 @@ B("whip", "రబ్బర్ తక్కువైతే చికోట్. �
     S("a coiled dark leather whip lying on a rough wooden table, nothing else", "the chicotte", "twisted dried hide, a worn handle", "tight close-up, 85 mm lens", label="CHICOTTE", te="కొరడా", **DESK)])
 B("complain", "ఒక మనిషి తన దెబ్బలు చూపించి కేస్‌మెంట్‌తో అన్నాడు. కంప్లైంట్ ఇస్తే, ఇంకా ఎక్కువే తగుల్తాయి.", "Oka manishi thana debbalu choopinchi Casement tho annaadu. Complaint isthe, inkaa ekkuve thagulthaayi.", 3,
   scene=doc("The Casement Report (1904)", CR2, "A MAN TO CASEMENT", ["If I complained I should only get more of these."], "only get more of these"), search="File:" + CASE)
-B("bullets", "సైనికులకి తుపాకులు, బుల్లెట్లు ఇచ్చేవాళ్ళు. ప్రతి బుల్లెట్‌కి లెక్క చెప్పాలి.", "Sainikulaki thupaakulu, bulletlu ichchevaallu. Prathi bullet ki lekka cheppaali.", 3, [
+B("bullets", "ఇది ఇక్కడితో ఆగలేదు. సైనికులకి ఇచ్చిన ప్రతి బుల్లెట్‌కి లెక్క చెప్పాలి.", "Idi ikkaditho aagaledu. Sainikulaki ichchina prathi bullet ki lekka cheppaali.", 3, [
     S("a small open wooden box of old brass cartridges on a table beside a ledger", "every bullet counted", "dull brass, a pencil, tally marks too small to read", "tight close-up, 85 mm lens", **DESK)])
 B("hand", "వాడిన ప్రతి బుల్లెట్‌కి ప్రూఫ్‌గా... ఒక కుడి చెయ్యి తేవాలి.", "Vaadina prathi bullet ki proof gaa... oka kudi cheyyi thevaali.", 3,
   scene=doc("The Casement Report (1904)", CR, "WHAT AN OFFICER TOLD CASEMENT", ["for every one used, he must bring back a right hand."], "bring back a right hand"), search="File:" + CASE, reveal=True)
@@ -244,20 +244,21 @@ B("steamer", "అతను ఒక స్టీమర్ అద్దెకి �
     S("a small steamboat moored at a muddy riverbank at dusk, a lamp lit on its deck", "months on the river", "a gangplank, a folding chair, a notebook on the chair", "medium wide shot, 35 mm lens", **RIVER)])
 B("report", "నైంటీన్ ఓ ఫోర్‌లో అతని రిపోర్ట్ బయటికి వచ్చింది. బ్రిటిష్ ప్రభుత్వం దాన్ని ప్రింట్ చేసింది.", "Nineteen O four lo athani report bayatiki vachchindi. British prabhuthvam daanni print chesindi.", 4, [
     S("a thin printed government report with a plain grey cover lying on a desk", "the report is out", "printed lines too small to read, a paper knife", "high angle, 35 mm lens", label="CASEMENT REPORT", te="కేస్‌మెంట్ రిపోర్ట్", **DESK)])
-B("camera", "ఇంకో సాక్షి కూడా వచ్చింది. మిషనరీల చేతిలో కెమెరా.", "Inko saakshi kooda vachchindi. Missionaryla chethilo camera.", 4, [
+B("camera", "కాంగోలో మిషనరీల చేతికి కెమెరాలు వచ్చాయి. అవే కొత్త సాక్షులు.", "Congo lo missionaryla chethiki cameralu vachchaayi. Ave kotha saakshulu.", 4, [
     S("an old wooden box camera on a tripod standing in a quiet mission yard near a river", "a witness made of wood and glass", "brass lens, black cloth hood, a whitewashed wall", "medium shot, 50 mm lens",
       setting="a small mission station near a central African river around 1904, whitewashed walls, palm trees", weather="hot still afternoon", light="soft afternoon light", grade="faded sepia photograph look", people="no people visible",
       **clip("an old wooden box camera stands on a tripod in a quiet yard.", "the black cloth hood over the camera moves slightly in a breeze.", "the cloth keeps moving gently, palm leaves sway a little, the light stays steady to the end.",
              "slow push in", "only the cloth and leaves move", "soft wind, distant birds"))])
-B("slides", "ఆ ఫోటోలు యూరప్ అంతా తిరిగాయి. మోరెల్ మీటింగుల్లో దాదాపు అరవై ఫోటోల స్లైడ్ షో వేసేవాడు.", "Aa photolu Europe anthaa thirigaayi. Morel meetingullo daadaapu aravai photola slide show vesevaadu.", 4, [
+B("slides", "ఆ ఫోటోలు యూరప్ అంతా తిరిగాయి. మోరెల్ మీటింగుల్లో అరవై ఫోటోల స్లైడ్ షో. రాజు అడ్డంగా దొరికిపోయాడు.", "Aa photolu Europe anthaa thirigaayi. Morel meetingullo aravai photola slide show. Raaju addangaa dorikipoyaadu.", 4, [
     S("a dark meeting hall where an old magic lantern projector throws a pale square of light on a white sheet", "the slide show", "a brass projector, rows of empty wooden chairs, smoke in the beam", "wide shot from the back, 28 mm lens",
       setting="a large Victorian meeting hall in England around 1906", weather="still air indoors", light="one pale projector beam in the dark", grade="faded sepia photograph look", people="no people visible")])
-B("halls", "హాళ్ళకి హాళ్ళు నిండిపోయాయి. నైంటీన్ ఓ సెవెన్ నాటికి, ఏడాదికి దాదాపు మూడు వందల మీటింగులు.", "Haallaki haallu nindipoyaayi. Nineteen O seven naatiki, edaadiki daadaapu moodu vandala meetingulu.", 4, [P(MOREL2 + "#10")])
+B("halls", "హాళ్ళకి హాళ్ళు నిండిపోయాయి. నైంటీన్ ఓ సెవెన్ నాటికి, ఏడాదికి దాదాపు మూడు వందల మీటింగులు.", "Haallaki haallu nindipoyaayi. Nineteen O seven naatiki, edaadiki daadaapu moodu vandala meetingulu.", 4,
+  scene=check("THE CAMPAIGN GROWS", ("CASEMENT REPORT, 1904", True, 0.6), ("REFORM ASSOCIATION, 1904", True, 1.8), ("300 MEETINGS A YEAR, 1907", True, 3.0)), search="File:" + MOREL2)
 B("twain", "మార్క్ ట్వైన్ కూడా కలం పట్టాడు. నైంటీన్ ఓ ఫైవ్‌లో, ఈ రాజు గొంతుతోనే ఒక వ్యంగ్య రచన.", "Mark Twain kooda kalam pattaadu. Nineteen O five lo, ee raaju gonthuthone oka vyangya rachana.", 4, [P(PUNCH + "#10")])
-B("kodak", "అందులో రాజు ఏడుస్తాడు. ఈ కెమెరా ఒక్కటే, నేను లంచం ఇవ్వలేకపోయిన సాక్షి.", "Andulo raaju edusthaadu. Ee camera okkate, nenu lancham ivvalekapoyina saakshi.", 4,
+B("kodak", "అందులో రాజు ఏడుస్తాడు. ఈ కెమెరా ఒక్కటే, నేను లంచం ఇవ్వలేకపోయిన సాక్షి. మరి నిజం రాజు ఏం చేశాడు?", "Andulo raaju edusthaadu. Ee camera okkate, nenu lancham ivvalekapoyina saakshi. Mari nijam raaju em chesaadu?", 4,
   scene=doc("King Leopold's Soliloquy, by Mark Twain (1905)", TW, "THE KING COMPLAINS", ["The only witness I have encountered in my long experience that I couldn't bribe."],
             "that I couldn't bribe"), search="File:" + PUNCH, reveal=True)
-B("press", "ఒత్తిడి పెరిగింది. రాజు ఏం చేశాడు? కాగితాలకి నిప్పు పెట్టాడు.", "Ottidi perigindi. Raaju em chesaadu? Kaagithaalaki nippu pettaadu.", 4, [
+B("press", "ఒత్తిడి పెరిగింది, రాజుకి ముచ్చెమటలు పట్టాయి. ఫైళ్ళ దగ్గరే మంటలు మొదలయ్యాయి.", "Ottidi perigindi, raajuki muchchematalu pattaayi. Faillaa daggare mantalu modalayyaayi.", 4, [
     S("a single sheet of old paper curling at one edge as a small orange glow spreads along it on a dark iron grate", "the papers begin to burn", "grey ash, a curl of smoke", "tight close-up, 85 mm lens", **PALACE)])
 
 # ================================================================ 5 the burned papers
@@ -265,7 +266,7 @@ b.look(search="File:" + FUNERAL, **PALACE)
 B("handover", "నైంటీన్ ఓ ఎయిట్‌లో రాజు కాంగోని బెల్జియం ప్రభుత్వానికి అప్పగించాడు.", "Nineteen O eight lo raaju Congo ni Belgium prabhuthvaaniki appaginchaadu.", 5, [P(LEO + "#20")])
 B("colony", "అప్పటి నుంచి అది బెల్జియం కాలనీ. కానీ బలవంతపు పని, ఇంకా చాలా ఏళ్ళు నడిచింది.", "Appati nunchi adi Belgium colony. Kaani balavanthapu pani, inkaa chaalaa ellu nadichindi.", 5, [
     S("a colonial river station of brick buildings with tin roofs beside a wide river around 1910", "a new flag, the same work", "a wooden jetty, stacked baskets, a steam launch", "wide shot, 28 mm lens", **RIVER)])
-B("fire", "అదే టైమ్‌లో, కాంగో ఫైళ్ళలో పెద్ద భాగం మంటల్లో కాలిపోయింది.", "Ade time lo, Congo faillalo pedda bhaagam mantallo kaalipoyindi.", 5, [
+B("fire", "ఒక రాజు ఫైళ్ళు మంటల్లో కాలిపోయాయి. నైంటీన్ ఓ ఎయిట్ ప్రాంతం, లియోపోల్డ్ కాంగో రికార్డుల్లో పెద్ద భాగం.", "Oka raaju faillu mantallo kaalipoyaayi. Nineteen O eight praantham, Leopold Congo recordullo pedda bhaagam.", 5, [
     S("an old iron stove door half open in a dark stone room, bundles of tied papers waiting on the floor beside it", "the archive goes into the fire", "string-tied files, a soft orange glow in the stove, ash on the floor",
       "low wide shot, 28 mm lens", hero=True, label="ARCHIVES BURNED", te="ఫైళ్ళు కాలిపోయాయి",
       **clip("an iron stove door stands half open in a dark room, paper bundles beside it.", "a soft orange glow flickers inside the stove, thin smoke rises.", "the glow keeps flickering gently, the bundles stay still, the light stays steady to the end.",
@@ -273,14 +274,14 @@ B("fire", "అదే టైమ్‌లో, కాంగో ఫైళ్ళల�
 B("museumsays", "ఈ మాట చెప్పింది ఎవరో కాదు. బెల్జియం సొంత ఆఫ్రికా మ్యూజియం పుస్తకం.", "Ee maata cheppindi evaro kaadu. Belgium sontha Africa museum pusthakam.", 5,
   scene=doc("No Documents, No History (Royal Museum for Central Africa)", AM, "BELGIUM'S OWN MUSEUM", ["Leopold II himself had burned part of the archives of the Congo Free State"],
             "Leopold II himself had burned part of the archives"), search="File:" + CINQ, reveal=True)
-B("what", "ఏ కాగితాలు కాలిపోయాయి? ఎగ్జాక్ట్‌గా ఈ రోజుకీ ఎవరికీ తెలియదు.", "E kaagithaalu kaalipoyaayi? Exact gaa ee rojukee evarikee theliyadu.", 5, [
+B("what", "ఏ కాగితాలు బూడిదైపోయాయి? ఎగ్జాక్ట్‌గా ఈ రోజుకీ ఎవరికీ తెలియదు.", "E kaagithaalu boodidaipoyaayi? Exact gaa ee rojukee evarikee theliyadu.", 5, [
     S("a cold empty iron stove full of grey ash with one scorched corner of paper left", "what was lost", "fine ash, a scorched paper edge with no readable words", "tight close-up, 85 mm lens")])
-B("money", "ఒక రీసెర్చర్ అంచనా ప్రకారం, దాచాలనుకుంది చావుల లెక్క కాకపోవచ్చు. రాజు డబ్బు లెక్కలు కావచ్చు.", "Oka researcher anchanaa prakaaram, daachaalanukundi chaavula lekka kaakapovachchu. Raaju dabbu lekkalu kaavachchu.", 5, [
+B("money", "ఒక రీసెర్చర్ అంచనా ప్రకారం, దాచాలనుకుంది చావుల లెక్క కాకపోవచ్చు. రాజు డబ్బు లెక్కలు కావచ్చు. మరి నిజం ఏంటి?", "Oka researcher anchanaa prakaaram, daachaalanukundi chaavula lekka kaakapovachchu. Raaju dabbu lekkalu kaavachchu. Mari nijam enti?", 5, [
     S("an old ledger with a heavy brass lock on its cover lying on a palace desk", "the locked accounts", "leather cover, a small key missing, dust", "medium close shot, 50 mm lens")])
 B("death", "నైంటీన్ ఓ నైన్‌లో లియోపోల్డ్ చనిపోయాడు.", "Nineteen O nine lo Leopold chanipoyaadu.", 5, [P(FUNERAL)])
-B("count", "ఇప్పుడు అందరిదీ ఒకే ప్రశ్న. అక్కడ ఎంత మంది చనిపోయారు?", "Ippudu andaridee oke prashna. Akkada entha mandi chanipoyaaru?", 5, [
+B("count", "లియోపోల్డ్ కాంగోలో ఎంత మంది చనిపోయారు? ఇదే అందరి ప్రశ్న.", "Leopold Congo lo entha mandi chanipoyaaru? Ide andari prashna.", 5, [
     S("a long empty dirt path through tall grass to an abandoned village in the evening", "how many died here?", "broken fences, grass on the roofs", "wide shot, 24 mm lens", **VILLAGE)])
-B("ten", "నేషనల్ జియోగ్రాఫిక్, టైమ్ పత్రికలు చెప్పే అంచనా, దాదాపు కోటి మంది.", "National Geographic, Time pathrikalu cheppe anchanaa, daadaapu koti mandi.", 5, [
+B("ten", "నేషనల్ జియోగ్రాఫిక్, టైమ్ మేగజైన్ చెప్పే అంచనా, దాదాపు కోటి మంది.", "National Geographic, Time magazine cheppe anchanaa, daadaapu koti mandi.", 5, [
     S("a vast misty rainforest seen from above at dawn, no villages, no roads", "an estimate, not a count", "endless tree tops, rivers like threads", "high wide shot, 24 mm lens", label="10 MILLION?", te="కోటి మంది?", **FOREST)])
 B("how", "అందులో చాలా మంది తుపాకుల వల్ల కాదు. ఆకలి, రోగాలు, దారుణమైన చాకిరీ వల్ల.", "Andulo chaalaa mandi thupaakula valla kaadu. Aakali, rogaalu, daarunamaina chaakiree valla.", 5, [
     S("an empty clay cooking pot and a cold fire place in a deserted village yard", "hunger came first", "dry grass, a broken basket", "medium close shot, 50 mm lens", **VILLAGE)])
@@ -289,11 +290,11 @@ B("nocount", "కానీ అప్పట్లో ఎవరూ జనాభా
 B("camps", "అందుకే చరిత్రకారుల్లో రెండు వర్గాలు. కొందరు కోట్లలో అంటారు, కొందరు ఆ లెక్కలు నమ్మలేం అంటారు.", "Anduke charithrakaarullo rendu vargaalu. Kondaru kotlalo antaaru, kondaru aa lekkalu nammalem antaaru.", 5,
   scene=check("HOW MANY DIED?", ("ABOUT 10 MILLION: SOME", True, 0.6), ("5 TO 8 MILLION: OLDER BOOKS", True, 1.8), ("EXACT COUNT: NOBODY", False, 3.0)), search="File:" + FUNERAL)
 B("range", "ఆ రోజుల ఉద్యమ పుస్తకాలు, యాభై నుంచి ఎనభై లక్షలు అని రాశాయి.", "Aa rojula udyama pusthakaalu, yaabhai nunchi enabhai lakshalu ani raasaayi.", 5, [P(MOREL + "#25")])
-B("same", "కానీ ఒక్క విషయంలో అందరూ ఒకటే. లెక్క తగ్గించినా, అది దారుణమైన సిస్టమే.", "Kaani okka vishayamlo andaroo okate. Lekka thagginchinaa, adi daarunamaina systeme.", 5,
+B("same", "కానీ ఒక్క మాటలో అందరూ ఒకటే. లెక్క తగ్గించినా, అది దారుణమైన సిస్టమే.", "Kaani okka maatalo andaroo okate. Lekka thagginchinaa, adi daarunamaina systeme.", 5,
   scene=doc("A. Roes, Towards a History of Mass Violence in the Etat Indépendant du Congo (2010)", WR, "BOTH SIDES AGREE",
             ["even a serious downward revision of the estimated 10 million victims forwarded by Morel, Hochschild and others does not substantially alter the picture of a brutal colonial system"],
             "does not substantially alter the picture of a brutal colonial system"), search="File:" + FUNERAL, reveal=True)
-B("back", "ఇప్పుడు మన మొదటి ప్రశ్నకి వద్దాం. ఇతను హిట్లర్ కంటే క్రూరుడా?", "Ippudu mana modati prashnaki vaddaam. Ithanu Hitler kante kroorudaa?", 5, [P(STATUE)])
+B("back", "ఇప్పుడు మన మొదటి ప్రశ్నకి వద్దాం. ఇతను హిట్లర్ కంటే క్రూరుడా?", "Ippudu mana modati prashnaki vaddaam. Ithanu Hitler kante kroorudaa?", 5, [P(STATUE + "#35")])
 
 # ================================================================ 6 crueler than Hitler?
 b.look(search="File:" + STATUE, **DESK)
@@ -309,14 +310,15 @@ B("aim", "వాళ్ళ లక్ష్యం ఒక జాతి మొత్
 B("leoaim", "లియోపోల్డ్ సిస్టమ్ లక్ష్యం వేరు. దానికి కావాల్సింది రబ్బర్, డబ్బు.", "Leopold system lakshyam veru. Daaniki kaavaalsindi rubber, dabbu.", 6, [P(LEO2 + "#5")])
 B("cost", "మనుషులు చచ్చిపోతున్నా, ఆ మెషిన్ ఆగలేదు. లాభం ముందు, మనిషి ప్రాణం ఒక ఖర్చు మాత్రమే.", "Manushulu chachchipothunnaa, aa machine aagaledu. Laabham mundu, manishi praanam oka kharchu maathrame.", 6, [
     S("a heavy old iron balance scale with gold coins on one pan and a single wilted flower on the other", "profit against a life", "dark iron, worn brass, a dark background", "tight close-up, 85 mm lens")])
-B("rank", "మరి ఎవరు ఎక్కువ క్రూరుడు? నిజానికి ఇది ర్యాంకుల పోటీ కాదు.", "Mari evaru ekkuva kroorudu? Nijaaniki idi rankula poti kaadu.", 6, [P(STATUE2 + "#10")])
+B("rank", "మరి ఎవరు ఎక్కువ క్రూరుడు? నిజానికి ఇది ర్యాంకుల పోటీ కాదు.", "Mari evaru ekkuva kroorudu? Nijaaniki idi rankula poti kaadu.", 6,
+  scene=check("TWO CRIMES", ("HOLOCAUST: A PEOPLE MURDERED BY PLAN", True, 0.6), ("CONGO: LIVES SPENT FOR PROFIT", True, 1.8), ("RANK THEM? NO", False, 3.0)), search="File:" + STATUE2)
 B("both", "ఒకరి నేరం, ఇంకొకరి నేరాన్ని చిన్నది చేయదు. రెండూ మానవత్వం మీద నేరాలే.", "Okari neram, inkokari neraanni chinnadi cheyadu. Rendoo maanavathvam meeda neraale.", 6, [
     S("two candles burning side by side on a dark stone ledge", "two crimes, side by side", "steady flames, wax, dark stone", "medium close shot, 50 mm lens", setting="a quiet stone memorial hall", weather="still air",
       light="two small flames, steady", grade="dark warm amber and black", people="no people visible")], reveal=True)
 B("twist", "కానీ ఇక్కడే అసలు తేడా. హిట్లర్ పేరుని ప్రపంచం మొత్తం ఛీ కొట్టింది.", "Kaani ikkade asalu thedaa. Hitler peruni prapancham mottham chhee kottindi.", 6, [
     S("a dusty old history book open on a library table, light from a high window", "one name the world never forgot", "worn pages with no readable words, dust in the light", "medium shot, 50 mm lens",
       setting="a quiet old library", weather="still air", light="soft light from a high window", grade="warm brown, realistic photograph", people="no people visible")])
-B("statues", "లియోపోల్డ్‌కి మాత్రం బెల్జియంలో విగ్రహాలు పెట్టారు. బిల్డర్ కింగ్ అని పొగిడారు.", "Leopold ki maathram Belgium lo vigrahaalu pettaaru. Builder King ani pogidaaru.", 6, [P(STATUE), P(CINQ, cue="బిల్డర్")])
+B("statues", "లియోపోల్డ్‌కి మాత్రం బెల్జియంలో విగ్రహాలు పెట్టారు. బిల్డర్ కింగ్ అని పొగిడారు.", "Leopold ki maathram Belgium lo vigrahaalu pettaaru. Builder King ani pogidaaru.", 6, [P(STATUE + "#25"), P(CINQ + "#40", cue="బిల్డర్")])
 B("paint", "టూ థౌజండ్ ట్వెంటీలో, ఒక విగ్రహం మీద నిరసనకారులు ఎర్ర రంగు పూశారు.", "Two thousand twenty lo, oka vigraham meeda nirasanakaarulu erra rangu pooshaaru.", 6, [
     S("a dark bronze bust on a stone pedestal splashed with red paint, in a city park at dusk", "red paint on the bust", "dripping red paint, wet grass, a park bench", "medium shot, 50 mm lens",
       setting="a small city park in Belgium in 2020", weather="cloudy evening", light="soft grey evening light", grade="natural colours, news photograph look", people="no people visible")])
@@ -330,7 +332,7 @@ B("regret", "ఆ గాయాలకి నా లోతైన విచారం
             "my deepest regrets for these wounds of the past", style="news", outlet="Euronews", date="30 Jun 2020"), search="File:" + STATUE)
 B("notsorry", "విచారం చెప్పారు, కానీ అధికారికంగా సారీ మాత్రం చెప్పలేదు.", "Vichaaram cheppaaru, kaani adhikaarikangaa sorry maathram cheppaledu.", 6, [P(STATUE2 + "#20")])
 B("casementend", "కేస్‌మెంట్ కథ ఇంకా విచిత్రం. ఐర్లాండ్ స్వాతంత్ర్యం కోసం పోరాడి, నైంటీన్ సిక్స్టీన్‌లో ఉరి తీయబడ్డాడు.", "Casement katha inkaa vichithram. Ireland swaathanthryam kosam poraadi, nineteen sixteen lo uri theeyabaddaadu.", 6, [P(CASE + "#15")])
-B("morelend", "మోరెల్ ఉద్యమం గురించి చరిత్రకారులు ఈ రోజుకీ రాస్తున్నారు. ఒక క్లర్క్ లేవనెత్తిన ప్రశ్న అది.", "Morel udyamam gurinchi charithrakaarulu ee rojukee raasthunnaaru. Oka clerk levanetthina prashna adi.", 6, [P(MOREL2)])
+B("morelend", "మోరెల్ ఉద్యమం గురించి చరిత్రకారులు ఈ రోజుకీ రాస్తున్నారు. ఒక క్లర్క్ లేవనెత్తిన ప్రశ్న అది.", "Morel udyamam gurinchi charithrakaarulu ee rojukee raasthunnaaru. Oka clerk levanetthina prashna adi.", 6, [P(MOREL2 + "#30")])
 B("close", "ఒక రాజు, ప్యాలెస్‌లో కూర్చుని ఒక అడవిని పిండేశాడు. ఒక క్లర్క్, ఓడల లెక్కలతో దాన్ని పట్టుకున్నాడు.", "Oka raaju, palace lo koorchuni oka adavini pindesaadu. Oka clerk, odala lekkalatho daanni pattukunnaadu.", 6, [
     S("a black steamship leaving a foggy harbour at dawn, seen from the end of a stone pier", "the ship leaves, the question stays", "calm water, a lamp post, coiled rope", "wide shot, 24 mm lens", **DOCK, hero=True,
       **clip("a black steamship sits far out in a foggy harbour at dawn.", "fog drifts slowly between the pier and the ship.", "the fog keeps drifting, the water stays calm, the light stays steady to the end.",
@@ -339,7 +341,7 @@ B("mystery", "కానీ ఒక్క ప్రశ్నకి జవాబు
     S("a cold iron stove in a dark empty room, one thin line of morning light across the floor", "the fire left no answer", "grey ash, a closed door, dust", "wide shot, 28 mm lens", **PALACE)])
 B("thought", "లెక్క తప్పినప్పుడు ఒక్కరు అడిగినా చాలు. చరిత్ర మారుతుంది.", "Lekka thappinappudu okkaru adiginaa chaalu. Charithra maaruthundi.", 6, [
     S("an open ledger with one line of figures circled by hand in pencil", "one question is enough", "a pencil, soft lamp light, the rest of the page blurred", "tight close-up, 85 mm lens", **OFFICE)])
-B("ask", "మీరు అయితే ఎవరిని ఎక్కువ క్రూరుడు అంటారు? లేక పోల్చకూడదు అంటారా? కామెంట్‌లో రాయండి.", "Meeru aithe evarini ekkuva kroorudu antaaru? Leka polchakoodadu antaaraa? Comment lo raayandi.", 6, [P(STATUE + "#15")])
+B("ask", "మీరైతే ఎవరిని ఎక్కువ క్రూరుడు అంటారు? లేక పోల్చకూడదు అంటారా? కామెంట్‌లో రాయండి.", "Meeraithe evarini ekkuva kroorudu antaaru? Leka polchakoodadu antaaraa? Comment lo raayandi.", 6, [P(STATUE + "#15")])
 B("sub", "ప్రపంచం మర్చిపోయిన ఇలాంటి నిజమైన కథల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.", "Prapancham marchipoyina ilaanti nijamaina kathala kosam, subscribe chesukondi.", 6, [
     S("a wide brown river in the rainforest at sunrise, mist lifting off the water", "the river remembers", "calm water, birds over the trees", "high wide shot, 24 mm lens", **RIVER)])
 
@@ -360,11 +362,11 @@ b.insert("whip", "diary", "ఒక మిషనరీ తన డైరీలో �
 b.insert("williams", "historian", "తర్వాత అతను ఓహియో రాష్ట్ర శాసనసభలో పని చేశాడు. నల్లజాతి అమెరికన్ల చరిత్ర రాసిన చరిత్రకారుడు అయ్యాడు.", "Tharvaatha athanu Ohio raashtra shaasanasabhalo pani chesaadu. Nallajaathi Americanla charithra raasina charithrakaarudu ayyaadu.", [
     S("two thick old history volumes standing on a shelf beside a quill pen in an ink stand", "a historian's books", "gilt lettering worn away, leather spines, a candle", "medium close shot, 50 mm lens", **DESK)])
 b.insert("report", "cra", "అదే ఏడాది మోరెల్, తెర వెనక కేస్‌మెంట్ సాయంతో, కాంగో రిఫార్మ్ అసోసియేషన్ మొదలుపెట్టాడు.", "Ade edaadi Morel, thera venaka Casement saayamtho, Congo Reform Association modalupettaadu.", [P(MOREL2 + "#20")])
-b.insert("halls", "liverpool", "లివర్‌పూల్‌లో ఒక మీటింగ్‌కి, మూడు వేల సీట్ల హాలు నిండి, పక్కన రెండు హాళ్ళూ నిండిపోయాయి.", "Liverpool lo oka meeting ki, moodu vela seetla haalu nindi, pakkana rendu haalloo nindipoyaayi.", [
+b.insert("halls", "liverpool", "లివర్‌పూల్‌లో ఒక మీటింగ్‌కి, మూడు వేల సీట్ల హాలు నిండి, పక్కన రెండు హాళ్ళూ నిండిపోయాయి. ఉద్యమం రాజుకి చుక్కలు చూపించింది.", "Liverpool lo oka meeting ki, moodu vela seetla haalu nindi, pakkana rendu haalloo nindipoyaayi. Udyamam raajuki chukkalu choopinchindi.", [
     S("a huge Victorian meeting hall with curved balconies, every seat filled, seen from the very back so no faces show", "three thousand seats are not enough", "gas lamps, a stage far away, hats and coats",
       "wide shot from behind, 24 mm lens", setting="a large Victorian meeting hall in Liverpool around 1907", weather="still air indoors", light="warm gas light", grade="faded sepia photograph look",
       people="a big crowd of men and women in 1900s coats and hats seen only from behind, tiny and far, no faces")])
-b.insert("range", "time35", "నైంటీన్ థర్టీ ఫైవ్‌లో టైమ్ పత్రిక ఇంకా పెద్ద లెక్క రాసింది. రెండు కోట్ల జనాభాలో, సగమే మిగిలారని.", "Nineteen thirty five lo Time pathrika inkaa pedda lekka raasindi. Rendu kotla janaabhaalo, sagame migilaarani.", [P(LEO2 + "#18")])
+b.insert("range", "time35", "నైంటీన్ థర్టీ ఫైవ్‌లో టైమ్ మేగజైన్ ఇంకా పెద్ద లెక్క రాసింది. రెండు కోట్ల జనాభాలో, సగమే మిగిలారని.", "Nineteen thirty five lo Time magazine inkaa pedda lekka raasindi. Rendu kotla janaabhaalo, sagame migilaarani.", [P(LEO2 + "#18")])
 b.insert("same", "footnote", "ఈ కథని మళ్ళీ ప్రపంచం ముందుకి తెచ్చింది ఆడమ్ హోక్‌షీల్డ్ అనే రచయిత పుస్తకం. ఆయనకి మొదట దొరికింది ఒక పాత పుస్తకంలో చిన్న ఫుట్‌నోట్.", "Ee kathani mallee prapancham munduki thechchindi Adam Hochschild ane rachayitha pusthakam. Aayanaki modata dorikindi oka paatha pusthakamlo chinna footnote.", [
     S("a small printed footnote at the bottom of an old book page under a reading lamp, the rest of the page out of focus", "a footnote starts a search", "yellowed paper, a pencil mark in the margin", "tight close-up, 85 mm lens", **DESK)])
 b.insert("incoming", "quay", "మోరెల్ తర్వాత రాశాడు. ఆ రేవు మీద నిలబడి, ఓడ కడుపులోంచి రబ్బర్ దిగుతుంటే చూశాను, అని.", "Morel tharvaatha raasaadu. Aa revu meeda nilabadi, oda kadupulonchi rubber diguthunte choosaanu, ani.", [
@@ -494,13 +496,13 @@ b.write("crueler-than-hitler", {
     "comment": "ఒక క్రూరత్వాన్ని ఇంకో క్రూరత్వంతో పోల్చొచ్చా? మీ మాట కామెంట్‌లో రాయండి.",
     "queue_order": ORDER, "claims": claims,
     "shorts": [
-        {"from": K["dock"], "to": K["quote"], "title": "ఓడల లెక్కతో రాజు బండారం బయటపెట్టిన క్లర్క్! | King Leopold Telugu", "comment": "మీరు ఆ క్లర్క్ స్థానంలో ఉంటే ఏం చేసేవాళ్లు?"},
+        {"from": K["incoming"], "to": K["free"], "title": "ఓడల లెక్కతో రాజు బండారం బయటపెట్టిన క్లర్క్! | King Leopold Telugu", "comment": "మీరు ఆ క్లర్క్ స్థానంలో ఉంటే ఏం చేసేవాళ్లు?"},
         {"from": K["treaty"], "to": K["who"], "title": "భూతద్దంతో ఊళ్ళు రాయించుకున్నారు! | Congo Free State Telugu", "comment": "ఇలాంటి మోసం ఇంకెక్కడైనా విన్నారా?"},
         {"from": K["camera"], "to": K["kodak"], "title": "రాజు లంచం ఇవ్వలేకపోయిన ఒకే సాక్షి! | Mark Twain Leopold Telugu", "comment": "ఒక ఫోటో నిజాన్ని మార్చగలదా?"},
         {"from": K["fire"], "to": K["money"], "title": "రాజు కాల్చేసిన ఫైళ్ళలో ఏముంది? | Leopold II Mystery Telugu", "comment": "ఆ ఫైళ్ళలో ఏముండి ఉంటుందని మీ అనుమానం?"}],
     "more_shorts": [
-        {"from": K["turn"], "to": K["vines"], "title": "మన సైకిల్ టైర్ వెనక ఒక దారుణం! | Rubber Boom Telugu", "comment": "సైకిల్ టైర్ వెనక ఈ కథ ఉందని ముందే తెలుసా?"},
+        {"from": K["turn"], "to": K["quota"], "title": "మన సైకిల్ టైర్ వెనక ఒక దారుణం! | Rubber Boom Telugu", "comment": "సైకిల్ టైర్ వెనక ఈ కథ ఉందని ముందే తెలుసా?"},
         {"from": K["williams"], "to": K["nuremberg"], "title": "మానవత్వం మీద నేరాలు: ఈ మాట మొదట వాడింది ఇతనే! | George Washington Williams Telugu", "comment": "విలియమ్స్ పేరు ఇంతకు ముందు విన్నారా?"},
-        {"from": K["consul"], "to": K["report"], "title": "మూడు నెలలు నది మీద తిరిగిన కాన్సుల్! | Roger Casement Telugu", "comment": "కేస్‌మెంట్ చేసింది సరైన పనేనా?"},
+        {"from": K["hostage"], "to": K["complain"], "title": "భార్యల్ని బందీలుగా పెట్టి రబ్బర్ వసూలు! | Congo Free State Telugu", "comment": "ఈ నిజం మీకు ముందే తెలుసా?"},
         {"from": K["count"], "to": K["same"], "title": "కాంగోలో ఎంత మంది చనిపోయారు? | Congo Death Toll Telugu", "comment": "లెక్క తెలియకపోతే చరిత్ర ఎలా తీర్పు చెప్పాలి?"}],
 })

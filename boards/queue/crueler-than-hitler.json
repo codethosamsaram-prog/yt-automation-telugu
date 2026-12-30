@@ -886,8 +886,8 @@
  ],
  "shorts": [
   {
-   "from": 8,
-   "to": 19,
+   "from": 14,
+   "to": 20,
    "title": "ఓడల లెక్కతో రాజు బండారం బయటపెట్టిన క్లర్క్! | King Leopold Telugu",
    "comment": "మీరు ఆ క్లర్క్ స్థానంలో ఉంటే ఏం చేసేవాళ్లు?"
   },
@@ -913,7 +913,7 @@
  "more_shorts": [
   {
    "from": 42,
-   "to": 45,
+   "to": 46,
    "title": "మన సైకిల్ టైర్ వెనక ఒక దారుణం! | Rubber Boom Telugu",
    "comment": "సైకిల్ టైర్ వెనక ఈ కథ ఉందని ముందే తెలుసా?"
   },
@@ -924,10 +924,10 @@
    "comment": "విలియమ్స్ పేరు ఇంతకు ముందు విన్నారా?"
   },
   {
-   "from": 70,
-   "to": 72,
-   "title": "మూడు నెలలు నది మీద తిరిగిన కాన్సుల్! | Roger Casement Telugu",
-   "comment": "కేస్‌మెంట్ చేసింది సరైన పనేనా?"
+   "from": 48,
+   "to": 53,
+   "title": "భార్యల్ని బందీలుగా పెట్టి రబ్బర్ వసూలు! | Congo Free State Telugu",
+   "comment": "ఈ నిజం మీకు ముందే తెలుసా?"
   },
   {
    "from": 89,
@@ -1104,8 +1104,8 @@
    ]
   },
   {
-   "narration": "నేను జడ్జిని కాదు. ఆధారాలు మీ ముందు పెడతాను, తీర్పు మీదే.",
-   "narration_roman": "Nenu judge ni kaadu. Aadhaaraalu mee mundu pedathaanu, theerpu meede.",
+   "narration": "నేను జడ్జిని కాదు. ఆధారాలు మీ ముందు పెడతాను, తీర్పు మీరే చెప్పండి.",
+   "narration_roman": "Nenu judge ni kaadu. Aadhaaraalu mee mundu pedathaanu, theerpu meere cheppandi.",
    "chapter": 0,
    "search": "File:Belgique - Bruxelles - Statue équestre de Léopold II - 01.jpg",
    "visual_type": "ai_image",
@@ -1245,7 +1245,7 @@
       "details": "a teapot, a framed picture, a clock",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1280,24 +1280,67 @@
    "chapter": 1,
    "search": "File:E.D Morel, ca. 1900-1915 (IMP-CSCNWW33-OS10-23).jpg",
    "visual_type": "ai_image",
-   "visual": "rows of wooden crates and barrels on a stone quay beside a steamship's gangway",
-   "shots": [
-    {
-     "still": {
-      "subject": "rows of wooden crates and barrels on a stone quay beside a steamship's gangway",
-      "moment": "every crate passes through his hands",
-      "people": "dock workers in 1890s caps and coats seen from behind and far away, faces not visible",
-      "setting": "the port of Antwerp in Belgium around 1898, a stone quay, a black-hulled steamship, iron cranes, wooden crates, cobblestones",
-      "weather": "cold grey morning, light fog",
-      "light": "flat grey daylight",
-      "camera": "high three-quarter angle, 28 mm lens",
-      "grade": "faded sepia and grey, old photograph look, soft grain",
-      "details": "chalk marks on crates, rope nets, a hand cart",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
-     },
-     "motion": "pan_left"
+   "visual": "map graphic scene",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        -2.98,
+        53.41
+       ],
+       "label": "LIVERPOOL",
+       "at": 0.4
+      },
+      {
+       "lonlat": [
+        4.4,
+        51.22
+       ],
+       "label": "ANTWERP",
+       "at": 1.2
+      },
+      {
+       "lonlat": [
+        13.05,
+        -5.85
+       ],
+       "label": "BOMA, CONGO",
+       "at": 2.4
+      }
+     ],
+     "routes": [
+      {
+       "from": [
+        4.4,
+        51.22
+       ],
+       "to": [
+        13.05,
+        -5.85
+       ],
+       "at": 2.0,
+       "color": "#F59E0B",
+       "dashed": true
+      }
+     ],
+     "focus": [
+      [
+       -2.98,
+       53.41
+      ],
+      [
+       4.4,
+       51.22
+      ],
+      [
+       13.05,
+       -5.85
+      ]
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "ఆ రోజుల్లో యూరప్ పేపర్లు ఈ రాజుని పొగిడేవి. ఆఫ్రికా కోసం సొంత డబ్బు ఖర్చు పెడుతున్నాడని.",
@@ -1320,7 +1363,7 @@
       "details": "no readable words, a spoon, morning light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1345,7 +1388,7 @@
       "details": "rough dark rubber lumps, curved ivory, wooden beams",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "RUBBER + IVORY",
      "label_te": "రబ్బర్, దంతాలు"
     }
@@ -1372,7 +1415,7 @@
       "details": "rope, a crane hook, wet stones, fog",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ]
   },
@@ -1397,7 +1440,7 @@
       "details": "rope slings, iron hooks, plain crates with no labels readable",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     },
     {
      "still": {
@@ -1412,7 +1455,7 @@
       "details": "flags hidden, peaked caps, fog",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "cue": "ఆర్మీ"
     }
    ]
@@ -1438,7 +1481,7 @@
       "details": "brass horns, a drum, wet planks",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ]
   },
@@ -1517,7 +1560,7 @@
       "details": "ink figures too small to read, a pen",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1542,7 +1585,7 @@
       "details": "dust in the lamp light, worn spines, a blotter",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "clip": {
       "t0": "an open ledger lies under a brass lamp on a desk.",
       "t1": "the lamp flame flickers softly, dust drifts in its light.",
@@ -1568,7 +1611,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "pick": 1
     }
    ]
@@ -1579,25 +1622,22 @@
    "chapter": 1,
    "search": "File:E.D Morel, ca. 1900-1915 (IMP-CSCNWW33-OS10-23).jpg",
    "visual_type": "ai_image",
-   "visual": "a single lamp-lit window high in a dark stone office building on a rainy night",
+   "visual": "document graphic scene",
    "reveal": true,
-   "shots": [
-    {
-     "still": {
-      "subject": "a single lamp-lit window high in a dark stone office building on a rainy night",
-      "moment": "the night he understood",
-      "people": "no people visible",
-      "setting": "a shipping company office in England around 1900, tall wooden desks, thick leather ledgers, a brass oil lamp, a window with rain",
-      "weather": "rainy evening",
-      "light": "warm lamp light and grey window light",
-      "camera": "low angle, 35 mm lens",
-      "grade": "warm brown and cream, old photograph look",
-      "details": "rain streaks, a dark street below, wet stones",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
-     },
-     "motion": "zoom_out"
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "The men who exposed the horrors of Leopold's Congo, by Adam Hochschild",
+     "source": "https://brusselstimes.com/1602653/the-men-who-exposed-the-horrors-of-leopolds-congo",
+     "headline": "MOREL'S OWN WORDS",
+     "paragraphs": [
+      "I had stumbled upon a secret society of murderers with a King for a croniman."
+     ],
+     "highlight": [
+      "a secret society of murderers"
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "అప్పటి నుంచి మోరెల్ చేతిలో ఆయుధం ఒక్కటే. ఒక పెన్ను, దాంతో రాసిన పుస్తకాలు.",
@@ -1620,7 +1660,7 @@
       "details": "fresh ink drop, a blotter, morning light on the paper",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1637,7 +1677,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ]
@@ -1646,16 +1686,16 @@
    "narration": "లియోపోల్డ్ రాజు అయ్యింది ఎయిటీన్ సిక్స్టీ ఫైవ్‌లో. దేశం చిన్నది, అతని ఆశ మాత్రం చాలా పెద్దది.",
    "narration_roman": "Leopold raaju ayyindi eighteen sixty five lo. Desham chinnadi, athani aasha maathram chaalaa peddadi.",
    "chapter": 2,
-   "search": "File:Koning Leopold II (1835-1909).jpg",
+   "search": "File:Koning Leopold II (1835-1909).jpg#3",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Koning Leopold II (1835-1909).jpg",
+   "visual": "real archive picture: File:Koning Leopold II (1835-1909).jpg#3",
    "shots": [
     {
-     "search": "File:Koning Leopold II (1835-1909).jpg",
+     "search": "File:Koning Leopold II (1835-1909).jpg#3",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     },
     {
@@ -1663,7 +1703,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "cue": "ఆశ",
      "pick": 1
     }
@@ -1675,11 +1715,11 @@
    "chapter": 2,
    "search": "File:Leopold II, King of the Belgians by Alexander Bassano (1889).jpg",
    "visual_type": "ai_image",
-   "visual": "a large world globe beside a desk covered in old maps of Africa, a gold pen lying across them",
+   "visual": "a gold pen and a red wax seal lying on a royal desk beside rolled old papers",
    "shots": [
     {
      "still": {
-      "subject": "a large world globe beside a desk covered in old maps of Africa, a gold pen lying across them",
+      "subject": "a gold pen and a red wax seal lying on a royal desk beside rolled old papers",
       "moment": "a king looking for a colony",
       "people": "no people visible",
       "setting": "a grand royal study in Brussels around 1890, dark wood panels, a large desk with maps and papers, a marble fireplace, tall curtained windows",
@@ -1690,7 +1730,7 @@
       "details": "brass globe stand, rolled maps, a wax seal",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1707,7 +1747,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ]
@@ -1733,7 +1773,7 @@
       "details": "wooden boxes, a flagpole with no flag, cooking smoke",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ]
   },
@@ -1743,26 +1783,30 @@
    "chapter": 2,
    "search": "File:Leopold II, King of the Belgians by Alexander Bassano (1889).jpg",
    "visual_type": "ai_image",
-   "visual": "a golden theatre mask lying on a dark velvet cloth beside a royal seal",
-   "shots": [
-    {
-     "still": {
-      "subject": "a golden theatre mask lying on a dark velvet cloth beside a royal seal",
-      "moment": "the kind face he showed Europe",
-      "people": "no people visible",
-      "setting": "a grand royal study in Brussels around 1890, dark wood panels, a large desk with maps and papers, a marble fireplace, tall curtained windows",
-      "weather": "still air indoors",
-      "light": "soft lamp light and grey window light",
-      "camera": "tight close-up, 85 mm lens",
-      "grade": "dark gold and brown, old oil painting mood but realistic photograph",
-      "details": "gold leaf, red velvet, a heavy wax seal",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
-     },
-     "motion": "zoom_out",
-     "label": "THE MASK",
-     "label_te": "ముసుగు"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "WHAT HE PROMISED EUROPE",
+     "items": [
+      {
+       "text": "STOP THE SLAVE TRADE",
+       "ok": true,
+       "at": 0.8
+      },
+      {
+       "text": "BRING THE BIBLE",
+       "ok": true,
+       "at": 2.0
+      },
+      {
+       "text": "HELP THE PEOPLE",
+       "ok": true,
+       "at": 3.2
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "అతను ప్రచారంలో మాస్టర్. యూరప్ లగ్జరీ రైళ్ళలో, బైబిల్ పక్కనే తన కాంగో పుస్తకం పెట్టించాడని ఒక కథనం.",
@@ -1785,13 +1829,13 @@
       "details": "polished wood panels, a brass lamp, velvet curtains",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "అక్కడి నాయకులతో ఒప్పందాల మీద సంతకాలు చేయించారు. ఎలా? ఒక ట్రిక్‌తో.",
-   "narration_roman": "Akkadi naayakulatho oppandaala meeda santhakaalu cheyinchaaru. Elaa? Oka trick tho.",
+   "narration": "కాంగో నాయకులతో, రాజు మనుషులు ఒప్పందాల మీద సంతకాలు చేయించారు. ఎలా? ఒక ట్రిక్‌తో.",
+   "narration_roman": "Congo naayakulatho, raaju manushulu oppandaala meeda santhakaalu cheyinchaaru. Elaa? Oka trick tho.",
    "chapter": 2,
    "search": "File:Leopold II, King of the Belgians by Alexander Bassano (1889).jpg",
    "visual_type": "ai_image",
@@ -1810,7 +1854,7 @@
       "details": "faded ink crosses, a torn edge, a wax seal",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1835,7 +1879,7 @@
       "details": "a hand in a white cuff, dry grass below, harsh sunlight",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "clip": {
       "t0": "a hand holds a magnifying glass over a cigar tip in bright sun.",
       "t1": "a thin curl of white smoke rises from the cigar tip.",
@@ -1869,13 +1913,13 @@
       "details": "green glass bottles, straw packing, a river behind",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ]
   },
   {
-   "narration": "ఈ మాట రాసింది ఒక అమెరికన్, జార్జ్ వాషింగ్టన్ విలియమ్స్. ఆయన గురించి తర్వాత.",
-   "narration_roman": "Ee maata raasindi oka American, George Washington Williams. Aayana gurinchi tharvaatha.",
+   "narration": "ఈ మాట రాసింది ఒక అమెరికన్, జార్జ్ వాషింగ్టన్ విలియమ్స్. అతను అక్కడ ఇంకా ఏం చూశాడు?",
+   "narration_roman": "Ee maata raasindi oka American, George Washington Williams. Athanu akkada inkaa em choosaadu?",
    "chapter": 2,
    "search": "File:Leopold II, King of the Belgians by Alexander Bassano (1889).jpg",
    "visual_type": "ai_image",
@@ -1908,7 +1952,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "pick": 1
     }
    ]
@@ -1926,7 +1970,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "pick": 1
     }
    ]
@@ -1937,12 +1981,12 @@
    "chapter": 2,
    "search": "File:Leopold II, King of the Belgians by Alexander Bassano (1889).jpg",
    "visual_type": "ai_image",
-   "visual": "a printed old map of central Africa on a desk with a wide area shaded in one colour",
+   "visual": "a freshly printed official decree with a large red wax seal lying on a dark desk",
    "reveal": true,
    "shots": [
     {
      "still": {
-      "subject": "a printed old map of central Africa on a desk with a wide area shaded in one colour",
+      "subject": "a freshly printed official decree with a large red wax seal lying on a dark desk",
       "moment": "a new state on paper",
       "people": "no people visible",
       "setting": "a grand royal study in Brussels around 1890, dark wood panels, a large desk with maps and papers, a marble fireplace, tall curtained windows",
@@ -1950,18 +1994,18 @@
       "light": "soft lamp light and grey window light",
       "camera": "high angle, 35 mm lens",
       "grade": "dark gold and brown, old oil painting mood but realistic photograph",
-      "details": "fine engraved rivers, a compass, a ruler",
+      "details": "no readable words, a quill, a ribbon",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "label": "CONGO FREE STATE",
      "label_te": "కాంగో ఫ్రీ స్టేట్"
     }
    ]
   },
   {
-   "narration": "దాని సైజ్ బెల్జియం కంటే డెబ్భై ఆరు రెట్లు. అంటే ఒక గది ఉన్నవాడు, డెబ్భై ఆరు గదుల బంగ్లా సొంతం చేసుకున్నట్టు.",
-   "narration_roman": "Daani size Belgium kante debbhai aaru retlu. Ante oka gadi unnavaadu, debbhai aaru gadula banglaa sontham chesukunnattu.",
+   "narration": "దాని సైజ్ ఊహించండి. బెల్జియం కంటే డెబ్భై ఆరు రెట్లు. అంటే ఒక గది ఉన్నవాడు, డెబ్భై ఆరు గదుల బంగ్లా సొంతం చేసుకున్నట్టు.",
+   "narration_roman": "Daani size oohinchandi. Belgium kante debbhai aaru retlu. Ante oka gadi unnavaadu, debbhai aaru gadula banglaa sontham chesukunnattu.",
    "chapter": 2,
    "search": "File:Leopold II, King of the Belgians by Alexander Bassano (1889).jpg",
    "visual_type": "ai_image",
@@ -2037,7 +2081,9 @@
       ]
      ]
     }
-   }
+   },
+   "callout": "76x",
+   "callout_sub": "BELGIUM"
   },
   {
    "narration": "అది బెల్జియం దేశానిది కాదు. రాజు ఒక్కడిదే, అతని పర్సనల్ ప్రాపర్టీ.",
@@ -2052,7 +2098,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "pick": 1
     }
    ]
@@ -2078,13 +2124,13 @@
       "details": "ink pot, sealed letters, heavy curtains",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ]
   },
   {
-   "narration": "ఇక్కడే కథ అడ్డం తిరిగింది. ఒక సైకిల్ టైర్ వల్ల.",
-   "narration_roman": "Ikkade katha addam thirigindi. Oka cycle tyre valla.",
+   "narration": "ఒక సైకిల్ టైర్ వల్ల, కాంగో కథ అడ్డం తిరిగింది.",
+   "narration_roman": "Oka cycle tyre valla, Congo katha addam thirigindi.",
    "chapter": 2,
    "search": "File:Leopold II, King of the Belgians by Alexander Bassano (1889).jpg",
    "visual_type": "ai_image",
@@ -2104,7 +2150,7 @@
       "details": "a worn leather saddle, a cobbled street",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2129,7 +2175,7 @@
       "details": "brass lamps, spoked wheels, dust",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ]
   },
@@ -2154,7 +2200,7 @@
       "details": "worn rubber grips, a bell, a dusty lane",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2179,7 +2225,7 @@
       "details": "moss, wet bark, ferns, white milky sap",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "label": "WILD RUBBER",
      "label_te": "అడవి రబ్బర్",
      "clip": {
@@ -2200,26 +2246,30 @@
    "chapter": 3,
    "search": "File:Punch congo rubber cartoon.jpg",
    "visual_type": "ai_image",
-   "visual": "a crude wooden weighing scale with dark rubber lumps on one side in a village clearing",
-   "shots": [
-    {
-     "still": {
-      "subject": "a crude wooden weighing scale with dark rubber lumps on one side in a village clearing",
-      "moment": "the rubber is weighed",
-      "people": "no people visible",
-      "setting": "a small village of round mud-walled houses with thatched roofs in a rainforest clearing in central Africa around 1900",
-      "weather": "still humid air, thin smoke from a cooking fire",
-      "light": "soft evening light",
-      "camera": "medium shot, 35 mm lens",
-      "grade": "muted earth colours, natural documentary photograph",
-      "details": "rope, a stone weight, baskets",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
-     },
-     "motion": "pan_left",
-     "label": "QUOTA",
-     "label_te": "టార్గెట్"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "EVERY VILLAGE",
+     "items": [
+      {
+       "text": "A RUBBER TARGET",
+       "ok": true,
+       "at": 0.6
+      },
+      {
+       "text": "TARGET MET: SAFE",
+       "ok": true,
+       "at": 1.8
+      },
+      {
+       "text": "SHORT: PUNISHMENT",
+       "ok": false,
+       "at": 3.0
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "మగవాళ్ళని బలవంతంగా అడవిలోకి పంపారు. రోజులు, వారాలు.",
@@ -2247,8 +2297,8 @@
    ]
   },
   {
-   "narration": "వాళ్ళు తప్పకుండా వెళ్ళాలని, ఒక దారుణమైన దారి. వాళ్ళ భార్యల్ని బందీలుగా పట్టుకున్నారు.",
-   "narration_roman": "Vaallu thappakundaa vellaalani, oka daarunamaina daari. Vaalla bhaaryalni bandeeluga pattukunnaaru.",
+   "narration": "మగవాళ్ళు తప్పకుండా అడవికి వెళ్ళాలని, ఒక దారుణమైన దారి. వాళ్ళ భార్యల్ని బందీలుగా పట్టుకున్నారు.",
+   "narration_roman": "Magavaallu thappakundaa adaviki vellaalani, oka daarunamaina daari. Vaalla bhaaryalni bandeeluga pattukunnaaru.",
    "chapter": 3,
    "search": "File:Punch congo rubber cartoon.jpg",
    "visual_type": "ai_image",
@@ -2362,7 +2412,7 @@
       "details": "ink blots, a cracked leather cover",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ]
   },
@@ -2389,8 +2439,8 @@
    }
   },
   {
-   "narration": "సైనికులకి తుపాకులు, బుల్లెట్లు ఇచ్చేవాళ్ళు. ప్రతి బుల్లెట్‌కి లెక్క చెప్పాలి.",
-   "narration_roman": "Sainikulaki thupaakulu, bulletlu ichchevaallu. Prathi bullet ki lekka cheppaali.",
+   "narration": "ఇది ఇక్కడితో ఆగలేదు. సైనికులకి ఇచ్చిన ప్రతి బుల్లెట్‌కి లెక్క చెప్పాలి.",
+   "narration_roman": "Idi ikkaditho aagaledu. Sainikulaki ichchina prathi bullet ki lekka cheppaali.",
    "chapter": 3,
    "search": "File:Punch congo rubber cartoon.jpg",
    "visual_type": "ai_image",
@@ -2683,7 +2733,7 @@
       "details": "gilt lettering worn away, leather spines, a candle",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 61
@@ -2913,15 +2963,15 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
    "seed_beat": 70
   },
   {
-   "narration": "ఇంకో సాక్షి కూడా వచ్చింది. మిషనరీల చేతిలో కెమెరా.",
-   "narration_roman": "Inko saakshi kooda vachchindi. Missionaryla chethilo camera.",
+   "narration": "కాంగోలో మిషనరీల చేతికి కెమెరాలు వచ్చాయి. అవే కొత్త సాక్షులు.",
+   "narration_roman": "Congo lo missionaryla chethiki cameralu vachchaayi. Ave kotha saakshulu.",
    "chapter": 4,
    "search": "File:Casement Roger.jpg",
    "visual_type": "ai_image",
@@ -2955,8 +3005,8 @@
    "seed_beat": 71
   },
   {
-   "narration": "ఆ ఫోటోలు యూరప్ అంతా తిరిగాయి. మోరెల్ మీటింగుల్లో దాదాపు అరవై ఫోటోల స్లైడ్ షో వేసేవాడు.",
-   "narration_roman": "Aa photolu Europe anthaa thirigaayi. Morel meetingullo daadaapu aravai photola slide show vesevaadu.",
+   "narration": "ఆ ఫోటోలు యూరప్ అంతా తిరిగాయి. మోరెల్ మీటింగుల్లో అరవై ఫోటోల స్లైడ్ షో. రాజు అడ్డంగా దొరికిపోయాడు.",
+   "narration_roman": "Aa photolu Europe anthaa thirigaayi. Morel meetingullo aravai photola slide show. Raaju addangaa dorikipoyaadu.",
    "chapter": 4,
    "search": "File:Casement Roger.jpg",
    "visual_type": "ai_image",
@@ -2984,24 +3034,37 @@
    "narration": "హాళ్ళకి హాళ్ళు నిండిపోయాయి. నైంటీన్ ఓ సెవెన్ నాటికి, ఏడాదికి దాదాపు మూడు వందల మీటింగులు.",
    "narration_roman": "Haallaki haallu nindipoyaayi. Nineteen O seven naatiki, edaadiki daadaapu moodu vandala meetingulu.",
    "chapter": 4,
-   "search": "File:E. D. Morel, c1905 (6950307678).jpg#10",
+   "search": "File:E. D. Morel, c1905 (6950307678).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:E. D. Morel, c1905 (6950307678).jpg#10",
-   "shots": [
-    {
-     "search": "File:E. D. Morel, c1905 (6950307678).jpg#10",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left",
-     "pick": 1
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "THE CAMPAIGN GROWS",
+     "items": [
+      {
+       "text": "CASEMENT REPORT, 1904",
+       "ok": true,
+       "at": 0.6
+      },
+      {
+       "text": "REFORM ASSOCIATION, 1904",
+       "ok": true,
+       "at": 1.8
+      },
+      {
+       "text": "300 MEETINGS A YEAR, 1907",
+       "ok": true,
+       "at": 3.0
+      }
+     ]
     }
-   ],
+   },
    "seed_beat": 73
   },
   {
-   "narration": "లివర్‌పూల్‌లో ఒక మీటింగ్‌కి, మూడు వేల సీట్ల హాలు నిండి, పక్కన రెండు హాళ్ళూ నిండిపోయాయి.",
-   "narration_roman": "Liverpool lo oka meeting ki, moodu vela seetla haalu nindi, pakkana rendu haalloo nindipoyaayi.",
+   "narration": "లివర్‌పూల్‌లో ఒక మీటింగ్‌కి, మూడు వేల సీట్ల హాలు నిండి, పక్కన రెండు హాళ్ళూ నిండిపోయాయి. ఉద్యమం రాజుకి చుక్కలు చూపించింది.",
+   "narration_roman": "Liverpool lo oka meeting ki, moodu vela seetla haalu nindi, pakkana rendu haalloo nindipoyaayi. Udyamam raajuki chukkalu choopinchindi.",
    "chapter": 4,
    "search": "File:Belgique - Bruxelles - Statue équestre de Léopold II - 01.jpg",
    "visual_type": "ai_image",
@@ -3020,7 +3083,7 @@
       "details": "gas lamps, a stage far away, hats and coats",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 74
@@ -3038,15 +3101,15 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
    "seed_beat": 75
   },
   {
-   "narration": "అందులో రాజు ఏడుస్తాడు. ఈ కెమెరా ఒక్కటే, నేను లంచం ఇవ్వలేకపోయిన సాక్షి.",
-   "narration_roman": "Andulo raaju edusthaadu. Ee camera okkate, nenu lancham ivvalekapoyina saakshi.",
+   "narration": "అందులో రాజు ఏడుస్తాడు. ఈ కెమెరా ఒక్కటే, నేను లంచం ఇవ్వలేకపోయిన సాక్షి. మరి నిజం రాజు ఏం చేశాడు?",
+   "narration_roman": "Andulo raaju edusthaadu. Ee camera okkate, nenu lancham ivvalekapoyina saakshi. Mari nijam raaju em chesaadu?",
    "chapter": 4,
    "search": "File:Punch congo rubber cartoon.jpg",
    "visual_type": "ai_image",
@@ -3069,8 +3132,8 @@
    "seed_beat": 76
   },
   {
-   "narration": "ఒత్తిడి పెరిగింది. రాజు ఏం చేశాడు? కాగితాలకి నిప్పు పెట్టాడు.",
-   "narration_roman": "Ottidi perigindi. Raaju em chesaadu? Kaagithaalaki nippu pettaadu.",
+   "narration": "ఒత్తిడి పెరిగింది, రాజుకి ముచ్చెమటలు పట్టాయి. ఫైళ్ళ దగ్గరే మంటలు మొదలయ్యాయి.",
+   "narration_roman": "Ottidi perigindi, raajuki muchchematalu pattaayi. Faillaa daggare mantalu modalayyaayi.",
    "chapter": 4,
    "search": "File:Casement Roger.jpg",
    "visual_type": "ai_image",
@@ -3089,7 +3152,7 @@
       "details": "grey ash, a curl of smoke",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 77
@@ -3107,7 +3170,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -3134,14 +3197,14 @@
       "details": "a wooden jetty, stacked baskets, a steam launch",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 79
   },
   {
-   "narration": "అదే టైమ్‌లో, కాంగో ఫైళ్ళలో పెద్ద భాగం మంటల్లో కాలిపోయింది.",
-   "narration_roman": "Ade time lo, Congo faillalo pedda bhaagam mantallo kaalipoyindi.",
+   "narration": "ఒక రాజు ఫైళ్ళు మంటల్లో కాలిపోయాయి. నైంటీన్ ఓ ఎయిట్ ప్రాంతం, లియోపోల్డ్ కాంగో రికార్డుల్లో పెద్ద భాగం.",
+   "narration_roman": "Oka raaju faillu mantallo kaalipoyaayi. Nineteen O eight praantham, Leopold Congo recordullo pedda bhaagam.",
    "chapter": 5,
    "search": "File:Solemn Funeral of the King.jpg",
    "visual_type": "ai_image",
@@ -3160,7 +3223,7 @@
       "details": "string-tied files, a soft orange glow in the stove, ash on the floor",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "ARCHIVES BURNED",
      "label_te": "ఫైళ్ళు కాలిపోయాయి",
      "clip": {
@@ -3202,8 +3265,8 @@
    "seed_beat": 81
   },
   {
-   "narration": "ఏ కాగితాలు కాలిపోయాయి? ఎగ్జాక్ట్‌గా ఈ రోజుకీ ఎవరికీ తెలియదు.",
-   "narration_roman": "E kaagithaalu kaalipoyaayi? Exact gaa ee rojukee evarikee theliyadu.",
+   "narration": "ఏ కాగితాలు బూడిదైపోయాయి? ఎగ్జాక్ట్‌గా ఈ రోజుకీ ఎవరికీ తెలియదు.",
+   "narration_roman": "E kaagithaalu boodidaipoyaayi? Exact gaa ee rojukee evarikee theliyadu.",
    "chapter": 5,
    "search": "File:Solemn Funeral of the King.jpg",
    "visual_type": "ai_image",
@@ -3222,14 +3285,14 @@
       "details": "fine ash, a scorched paper edge with no readable words",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 82
   },
   {
-   "narration": "ఒక రీసెర్చర్ అంచనా ప్రకారం, దాచాలనుకుంది చావుల లెక్క కాకపోవచ్చు. రాజు డబ్బు లెక్కలు కావచ్చు.",
-   "narration_roman": "Oka researcher anchanaa prakaaram, daachaalanukundi chaavula lekka kaakapovachchu. Raaju dabbu lekkalu kaavachchu.",
+   "narration": "ఒక రీసెర్చర్ అంచనా ప్రకారం, దాచాలనుకుంది చావుల లెక్క కాకపోవచ్చు. రాజు డబ్బు లెక్కలు కావచ్చు. మరి నిజం ఏంటి?",
+   "narration_roman": "Oka researcher anchanaa prakaaram, daachaalanukundi chaavula lekka kaakapovachchu. Raaju dabbu lekkalu kaavachchu. Mari nijam enti?",
    "chapter": 5,
    "search": "File:Solemn Funeral of the King.jpg",
    "visual_type": "ai_image",
@@ -3248,7 +3311,7 @@
       "details": "leather cover, a small key missing, dust",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 83
@@ -3266,7 +3329,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -3285,15 +3348,15 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
    "seed_beat": 85
   },
   {
-   "narration": "ఇప్పుడు అందరిదీ ఒకే ప్రశ్న. అక్కడ ఎంత మంది చనిపోయారు?",
-   "narration_roman": "Ippudu andaridee oke prashna. Akkada entha mandi chanipoyaaru?",
+   "narration": "లియోపోల్డ్ కాంగోలో ఎంత మంది చనిపోయారు? ఇదే అందరి ప్రశ్న.",
+   "narration_roman": "Leopold Congo lo entha mandi chanipoyaaru? Ide andari prashna.",
    "chapter": 5,
    "search": "File:Solemn Funeral of the King.jpg",
    "visual_type": "ai_image",
@@ -3312,14 +3375,14 @@
       "details": "broken fences, grass on the roofs",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 86
   },
   {
-   "narration": "నేషనల్ జియోగ్రాఫిక్, టైమ్ పత్రికలు చెప్పే అంచనా, దాదాపు కోటి మంది.",
-   "narration_roman": "National Geographic, Time pathrikalu cheppe anchanaa, daadaapu koti mandi.",
+   "narration": "నేషనల్ జియోగ్రాఫిక్, టైమ్ మేగజైన్ చెప్పే అంచనా, దాదాపు కోటి మంది.",
+   "narration_roman": "National Geographic, Time magazine cheppe anchanaa, daadaapu koti mandi.",
    "chapter": 5,
    "search": "File:Solemn Funeral of the King.jpg",
    "visual_type": "ai_image",
@@ -3338,7 +3401,7 @@
       "details": "endless tree tops, rivers like threads",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "label": "10 MILLION?",
      "label_te": "కోటి మంది?"
     }
@@ -3366,7 +3429,7 @@
       "details": "dry grass, a broken basket",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 88
@@ -3392,7 +3455,7 @@
       "details": "empty ruled columns, a dry ink pot",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 89
@@ -3442,15 +3505,15 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
    "seed_beat": 91
   },
   {
-   "narration": "నైంటీన్ థర్టీ ఫైవ్‌లో టైమ్ పత్రిక ఇంకా పెద్ద లెక్క రాసింది. రెండు కోట్ల జనాభాలో, సగమే మిగిలారని.",
-   "narration_roman": "Nineteen thirty five lo Time pathrika inkaa pedda lekka raasindi. Rendu kotla janaabhaalo, sagame migilaarani.",
+   "narration": "నైంటీన్ థర్టీ ఫైవ్‌లో టైమ్ మేగజైన్ ఇంకా పెద్ద లెక్క రాసింది. రెండు కోట్ల జనాభాలో, సగమే మిగిలారని.",
+   "narration_roman": "Nineteen thirty five lo Time magazine inkaa pedda lekka raasindi. Rendu kotla janaabhaalo, sagame migilaarani.",
    "chapter": 5,
    "search": "File:Koning Leopold II (1835-1909).jpg#18",
    "visual_type": "ai_image",
@@ -3461,15 +3524,15 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
    "seed_beat": 92
   },
   {
-   "narration": "కానీ ఒక్క విషయంలో అందరూ ఒకటే. లెక్క తగ్గించినా, అది దారుణమైన సిస్టమే.",
-   "narration_roman": "Kaani okka vishayamlo andaroo okate. Lekka thagginchinaa, adi daarunamaina systeme.",
+   "narration": "కానీ ఒక్క మాటలో అందరూ ఒకటే. లెక్క తగ్గించినా, అది దారుణమైన సిస్టమే.",
+   "narration_roman": "Kaani okka maatalo andaroo okate. Lekka thagginchinaa, adi daarunamaina systeme.",
    "chapter": 5,
    "search": "File:Solemn Funeral of the King.jpg",
    "visual_type": "ai_image",
@@ -3512,7 +3575,7 @@
       "details": "yellowed paper, a pencil mark in the margin",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 94
@@ -3521,16 +3584,16 @@
    "narration": "ఇప్పుడు మన మొదటి ప్రశ్నకి వద్దాం. ఇతను హిట్లర్ కంటే క్రూరుడా?",
    "narration_roman": "Ippudu mana modati prashnaki vaddaam. Ithanu Hitler kante kroorudaa?",
    "chapter": 5,
-   "search": "File:Belgique - Bruxelles - Statue équestre de Léopold II - 01.jpg",
+   "search": "File:Belgique - Bruxelles - Statue équestre de Léopold II - 01.jpg#35",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Belgique - Bruxelles - Statue équestre de Léopold II - 01.jpg",
+   "visual": "real archive picture: File:Belgique - Bruxelles - Statue équestre de Léopold II - 01.jpg#35",
    "shots": [
     {
-     "search": "File:Belgique - Bruxelles - Statue équestre de Léopold II - 01.jpg",
+     "search": "File:Belgique - Bruxelles - Statue équestre de Léopold II - 01.jpg#35",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
@@ -3557,7 +3620,7 @@
       "details": "small steady flames, dark stone, no writing",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "label": "6 MILLION",
      "label_te": "అరవై లక్షలు"
     }
@@ -3585,7 +3648,7 @@
       "details": "dark stone, wax drips",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 97
@@ -3611,7 +3674,7 @@
       "details": "rusted rails, wooden sleepers, frost on the grass",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 98
@@ -3629,7 +3692,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
@@ -3656,7 +3719,7 @@
       "details": "dark iron, worn brass, a dark background",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 100
@@ -3665,19 +3728,32 @@
    "narration": "మరి ఎవరు ఎక్కువ క్రూరుడు? నిజానికి ఇది ర్యాంకుల పోటీ కాదు.",
    "narration_roman": "Mari evaru ekkuva kroorudu? Nijaaniki idi rankula poti kaadu.",
    "chapter": 6,
-   "search": "File:Statue équestre de Léopold II - 01.JPG#10",
+   "search": "File:Statue équestre de Léopold II - 01.JPG",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Statue équestre de Léopold II - 01.JPG#10",
-   "shots": [
-    {
-     "search": "File:Statue équestre de Léopold II - 01.JPG#10",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left",
-     "pick": 1
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "TWO CRIMES",
+     "items": [
+      {
+       "text": "HOLOCAUST: A PEOPLE MURDERED BY PLAN",
+       "ok": true,
+       "at": 0.6
+      },
+      {
+       "text": "CONGO: LIVES SPENT FOR PROFIT",
+       "ok": true,
+       "at": 1.8
+      },
+      {
+       "text": "RANK THEM? NO",
+       "ok": false,
+       "at": 3.0
+      }
+     ]
     }
-   ],
+   },
    "seed_beat": 101
   },
   {
@@ -3702,7 +3778,7 @@
       "details": "steady flames, wax, dark stone",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 102
@@ -3728,7 +3804,7 @@
       "details": "worn pages with no readable words, dust in the light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 103
@@ -3737,24 +3813,24 @@
    "narration": "లియోపోల్డ్‌కి మాత్రం బెల్జియంలో విగ్రహాలు పెట్టారు. బిల్డర్ కింగ్ అని పొగిడారు.",
    "narration_roman": "Leopold ki maathram Belgium lo vigrahaalu pettaaru. Builder King ani pogidaaru.",
    "chapter": 6,
-   "search": "File:Belgique - Bruxelles - Statue équestre de Léopold II - 01.jpg",
+   "search": "File:Belgique - Bruxelles - Statue équestre de Léopold II - 01.jpg#25",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Belgique - Bruxelles - Statue équestre de Léopold II - 01.jpg",
+   "visual": "real archive picture: File:Belgique - Bruxelles - Statue équestre de Léopold II - 01.jpg#25",
    "shots": [
     {
-     "search": "File:Belgique - Bruxelles - Statue équestre de Léopold II - 01.jpg",
+     "search": "File:Belgique - Bruxelles - Statue équestre de Léopold II - 01.jpg#25",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "pick": 1
     },
     {
-     "search": "File:Brussels Cinquantenaire R02.jpg",
+     "search": "File:Brussels Cinquantenaire R02.jpg#40",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "cue": "బిల్డర్",
      "pick": 1
     }
@@ -3782,7 +3858,7 @@
       "details": "dripping red paint, wet grass, a park bench",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 105
@@ -3808,7 +3884,7 @@
       "details": "soot marks, a few dry flowers, cobblestones",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 106
@@ -3834,7 +3910,7 @@
       "details": "no readable writing, a wax seal, a soft shadow",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 107
@@ -3878,7 +3954,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -3897,7 +3973,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -3907,16 +3983,16 @@
    "narration": "మోరెల్ ఉద్యమం గురించి చరిత్రకారులు ఈ రోజుకీ రాస్తున్నారు. ఒక క్లర్క్ లేవనెత్తిన ప్రశ్న అది.",
    "narration_roman": "Morel udyamam gurinchi charithrakaarulu ee rojukee raasthunnaaru. Oka clerk levanetthina prashna adi.",
    "chapter": 6,
-   "search": "File:E. D. Morel, c1905 (6950307678).jpg",
+   "search": "File:E. D. Morel, c1905 (6950307678).jpg#30",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:E. D. Morel, c1905 (6950307678).jpg",
+   "visual": "real archive picture: File:E. D. Morel, c1905 (6950307678).jpg#30",
    "shots": [
     {
-     "search": "File:E. D. Morel, c1905 (6950307678).jpg",
+     "search": "File:E. D. Morel, c1905 (6950307678).jpg#30",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
@@ -3943,7 +4019,7 @@
       "details": "calm water, a lamp post, coiled rope",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "clip": {
       "t0": "a black steamship sits far out in a foggy harbour at dawn.",
       "t1": "fog drifts slowly between the pier and the ship.",
@@ -3979,7 +4055,7 @@
       "details": "grey ash, a closed door, dust",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 113
@@ -4005,14 +4081,14 @@
       "details": "a pencil, soft lamp light, the rest of the page blurred",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 114
   },
   {
-   "narration": "మీరు అయితే ఎవరిని ఎక్కువ క్రూరుడు అంటారు? లేక పోల్చకూడదు అంటారా? కామెంట్‌లో రాయండి.",
-   "narration_roman": "Meeru aithe evarini ekkuva kroorudu antaaru? Leka polchakoodadu antaaraa? Comment lo raayandi.",
+   "narration": "మీరైతే ఎవరిని ఎక్కువ క్రూరుడు అంటారు? లేక పోల్చకూడదు అంటారా? కామెంట్‌లో రాయండి.",
+   "narration_roman": "Meeraithe evarini ekkuva kroorudu antaaru? Leka polchakoodadu antaaraa? Comment lo raayandi.",
    "chapter": 6,
    "search": "File:Belgique - Bruxelles - Statue équestre de Léopold II - 01.jpg#15",
    "visual_type": "ai_image",
@@ -4023,7 +4099,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
@@ -4050,7 +4126,7 @@
       "details": "calm water, birds over the trees",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 116
