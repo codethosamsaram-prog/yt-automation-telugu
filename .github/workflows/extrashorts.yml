@@ -25,6 +25,14 @@ jobs:
           command -v ffmpeg
       - run: pip install -q -r requirements.txt
       - run: gh run download "$RUN" -n "video-$N" -D old
+      - name: Wait for the list
+        # promote.yml starts this job and saves the list a few seconds later (30 Dec 2026: 11 s too early, nothing was cut)
+        run: |
+          for try in 1 2 3 4 5 6 7 8; do
+            git pull -q origin main || true
+            grep -q "\"number\": \"$N\"" data/extra_shorts.json && break
+            sleep 15
+          done
       - run: python -m ytauto.extra cut old "$N"
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }   # its own look at the pictures
       - name: Pictures to look at
