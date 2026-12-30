@@ -97,3 +97,4 @@
 {"at": "20261230-0838", "branch": "improve/2026-12-30-k2-18b-open-sources", "result": "merged", "change": "chore(research): open copies of two papers the publisher hides from GitHub", "selfcheck_tail": ""}
 {"at": "20261230-0843", "branch": "improve/20261230-publish-fix-gate", "result": "merged", "change": "The merge gate starts again by itself when a package server was down, and three waiting topics are taken in", "selfcheck_tail": ""}
 {"at": "20261230-0845", "branch": "improve/2026-12-30-slv3-brief", "result": "merged", "change": "chore(research): facts and sources for the SLV-3 story (1979 fall, 1980 success)", "selfcheck_tail": ""}
+{"at": "20261230-0903", "branch": "improve/2026-12-30-slv3-builder", "result": "merged", "change": "chore(research): builder of the SLV-3 script", "selfcheck_tail": ""}
