@@ -1,13 +1,5 @@
 [
  {
-  "at": "2026-12-30T14:39+05:30",
-  "file": "boards/queue/temples-under-sand.json",
-  "branch": "claude/openings-not-alike",
-  "sha": "34f211d3432453b5185c562f7ee939ef386f0e24",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-30T14:41+05:30",
   "file": "boards/queue/slv3-fall-and-rise.json",
   "branch": "claude/slv3-fall-and-rise",
@@ -327,5 +319,13 @@
   "problems": [
    "INVALID: schema: beats.10.search: String should have at most 80 characters"
   ]
+ },
+ {
+  "at": "2026-12-30T18:50+05:30",
+  "file": "boards/queue/alien-planet-k2-18b.json",
+  "branch": "claude/planet-real-transit",
+  "sha": "98887c20a2d0ada713443f8b40e3a5add2be1ff2",
+  "result": "merged",
+  "problems": []
  }
 ]
