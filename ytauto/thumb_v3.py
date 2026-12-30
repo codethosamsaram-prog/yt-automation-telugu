@@ -326,6 +326,14 @@ def clean(design: dict) -> dict:
     return {**design, "chips": [], "tag": "", "photos": [], "layout": "story"}
 
 
+def lean(design: dict) -> dict:
+    """`"few_words": true` (temple videos, owner's yes 2026-12-31): the hook, the red box and ONE real photo, no chips, no tag.
+    Seven separate texts stood on each temple sample; many pieces of text go with fewer views (CLAUDE.md rule 7, LEARNED)."""
+    if not design.get("few_words"):
+        return design
+    return {**design, "chips": [], "tag": "", "photos": (design.get("photos") or [])[:1], "layout": "story"}
+
+
 TEST_FROM, WINNER = "2026-12-23", ROOT / "data" / "thumb_test.json"
 
 
