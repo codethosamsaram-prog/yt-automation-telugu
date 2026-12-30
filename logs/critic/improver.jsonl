@@ -120,3 +120,4 @@
 {"at": "20261230-1330", "branch": "improve/2026-12-30-keep-made-clips", "result": "merged", "change": "Clips already made keep counting after the space picture change (no clip is paid for twice)", "selfcheck_tail": ""}
 {"at": "20261230-1418", "branch": "improve/20261230-1945-publish-grow-photos", "result": "merged", "change": "Coming videos get a warning when one photo is planned twice, so viewers see a new picture more often", "selfcheck_tail": ""}
 {"at": "20261230-1555", "branch": "improve/20261230-2121-publish-grow-facts", "result": "merged", "change": "The coming Abdul Kalam rocket video no longer says the 1980 satellite is still in orbit, and it now mentions Britain before calling India sixth", "selfcheck_tail": ""}
+{"at": "20261230-1804", "branch": "improve/20261230-2331-publish-grow-realphotos", "result": "merged", "change": "Coming videos keep their real photos even when the photo library's search is too busy", "selfcheck_tail": ""}
