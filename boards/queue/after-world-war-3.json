@@ -1407,8 +1407,8 @@
    "callout": "WEEK 1"
   },
   {
-   "narration": "రెండు వారాల్లో, దక్షిణ భాగానికీ పాకింది. దాక్కునే చోటు ఎక్కడా లేదు.",
-   "narration_roman": "Rendu vaaraallo, dhakshina bhaagaanikii paakindhi. Dhaakkune chotu ekkadaa ledhu.",
+   "narration": "రెండు వారాల్లో, దక్షిణ భాగానికీ చేరింది. దాక్కునే చోటు ఎక్కడా లేదు.",
+   "narration_roman": "Rendu vaaraallo, dhakshina bhaagaanikii cherindhi. Dhaakkune chotu ekkadaa ledhu.",
    "chapter": 0,
    "search": "File:Mosaic of the Arctic.jpg",
    "visual_type": "ai_image",
@@ -3030,7 +3030,7 @@
      "source": "Louisiana State University, 7 July 2022: https://www.lsu.edu/mediacenter/news/2022/07/07docs_harrison_aguadvances.php",
      "headline": "THOUSANDS OF YEARS",
      "paragraphs": [
-      "In the largest U.S.-Russia scenario, ocean recovery is likely to take decades at the surface and hundreds of years at depth, while changes to Arctic sea ice will likely last thousands of years and effectively be a “Nuclear Little Ice Age.”"
+      "changes to Arctic sea ice will likely last thousands of years and effectively be a “Nuclear Little Ice Age.”"
      ],
      "highlight": [
       "changes to Arctic sea ice will likely last thousands of years"
@@ -3982,19 +3982,23 @@
    "chapter": 6,
    "search": "File:Crop fields in Yeditha village.jpg",
    "visual_type": "ai_image",
-   "visual": "document graphic scene",
+   "visual": "checklist graphic scene",
    "reveal": true,
    "scene": {
-    "type": "document",
-    "fact": {
-     "title": "Global food insecurity and famine ... (Nature Food, 2022)",
-     "source": "Xia et al., Nature Food (2022): https://www.nature.com/articles/s43016-022-00573-0",
-     "headline": "WARM LANDS LOSE LESS",
-     "paragraphs": [
-      "The nuclear-armed nations in mid- to high latitude regions (China, Russia, United States, France, North Korea and United Kingdom) show calorie reductions from 30% to 86%, and in lower latitudes (India, Pakistan and Israel), the reduction is less than 10%"
-     ],
-     "highlight": [
-      "in lower latitudes (India, Pakistan and Israel), the reduction is less than 10%"
+    "type": "checklist",
+    "checklist": {
+     "title": "CALORIES LOST, A MID-SIZE CASE (NATURE FOOD)",
+     "items": [
+      {
+       "text": "చల్లని ఉత్తర దేశాలు: 30% - 86%",
+       "ok": false,
+       "at": 1.0
+      },
+      {
+       "text": "భూమధ్యరేఖ దగ్గర, ఇండియా లాంటివి: 10% లోపు",
+       "ok": true,
+       "at": 3.6
+      }
      ]
     }
    },
@@ -4059,7 +4063,8 @@
      "source": "Rutgers University, 15 August 2022: https://www.rutgers.edu/news/nuclear-war-would-cause-global-famine-and-kill-billions-rutgers-led-study-finds",
      "headline": "TRADE STOPS",
      "paragraphs": [
-      "Crop declines would be the most severe in the mid-high latitude nations, including major exporting countries such as Russia and the U.S., which could trigger export restrictions and cause severe disruptions in import-dependent countries in Africa and the Middle East."
+      "Crop declines would be the most severe in the mid-high latitude nations, including major exporting countries",
+      "which could trigger export restrictions and cause severe disruptions in import-dependent countries in Africa and the Middle East."
      ],
      "highlight": [
       "could trigger export restrictions"

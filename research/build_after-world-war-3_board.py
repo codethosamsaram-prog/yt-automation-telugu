@@ -180,7 +180,7 @@ B("week", "పెద్ద యుద్ధం మోడల్‌లో, ఒక�
       **clip("the curved Earth turns slowly under a thin grey veil over its northern half.", "the grey veil spreads a little further across the clouds.",
              "the planet keeps turning slowly, the light stays steady to the end.", "locked camera in orbit", "only the slow turn and the drifting haze", "deep quiet hum"))],
   callout="WEEK 1")
-B("south", "రెండు వారాల్లో, దక్షిణ భాగానికీ పాకింది. దాక్కునే చోటు ఎక్కడా లేదు.", "Rendu vaaraallo, dhakshina bhaagaanikii paakindhi. Dhaakkune chotu ekkadaa ledhu.", 1, [P(MOS)])
+B("south", "రెండు వారాల్లో, దక్షిణ భాగానికీ చేరింది. దాక్కునే చోటు ఎక్కడా లేదు.", "Rendu vaaraallo, dhakshina bhaagaanikii cherindhi. Dhaakkune chotu ekkadaa ledhu.", 1, [P(MOS)])
 B("every", "ఒక ఓషన్ సైంటిస్ట్ మాటల్లో చెప్పాలంటే, పైకి వెళ్ళిన పొగ అందరిదీ.", "Oka ocean scientist maatallo cheppaalante, paiki vellina poga andharidhii.", 1,
   scene=doc("How Nuclear War Would Affect Earth Today", "Louisiana State University, 7 July 2022 (Cheryl Harrison): " + LSU, "IT AFFECTS EVERYONE",
             ["Once the smoke is released into the upper atmosphere, it spreads globally and affects everyone."], "it spreads globally and affects everyone"),
@@ -352,7 +352,7 @@ B("ports", "ఉత్తరాన కోపెన్‌హేగన్ లాం
 B("lia", "సైంటిస్ట్స్ దీనికి పెట్టిన పేరు... న్యూక్లియర్ లిటిల్ ఐస్ ఏజ్.", "Scientists dheeniki pettina peru... Nuclear Little Ice Age.", 4, [P(MOS)])
 B("1000y", "ఆ మంచు మార్పులు వేల ఏళ్లు ఉండొచ్చని వాళ్ళ అంచనా.", "Aa manchu maarpulu vela ellu undochani vaalla anchanaa.", 4,
   scene=doc("How Nuclear War Would Affect Earth Today", "Louisiana State University, 7 July 2022: " + LSU, "THOUSANDS OF YEARS",
-            ["In the largest U.S.-Russia scenario, ocean recovery is likely to take decades at the surface and hundreds of years at depth, while changes to Arctic sea ice will likely last thousands of years and effectively be a “Nuclear Little Ice Age.”"],
+            ["changes to Arctic sea ice will likely last thousands of years and effectively be a “Nuclear Little Ice Age.”"],
             "changes to Arctic sea ice will likely last thousands of years"), search="File:" + THIN)
 B("algae", "వెలుగు లేక, సముద్రంలో చిన్న చిన్న నాచు మొక్కలు చచ్చిపోతాయి. చేపలకి అదే మొదటి తిండి.",
   "Velugu leka, samudhramlo chinna chinna naachu mokkalu chachipothaayi. Chepalaki adhe modhati thindi.", 4, [P(BLOOM), P(HOKK, cue="చేపలకి")])
@@ -443,15 +443,14 @@ B("north", "ఒక మధ్యస్థ యుద్ధం లెక్క చ�
   "Oka madhyastha yuddham lekka choodandi. Challani utthara dheshaallo, thindi muppai nunchi enabhai aaru shaatham thaggindhi.", 6, [P(FLOE)], callout="-30% to -86%")
 B("equator", "కానీ భూమధ్యరేఖకి దగ్గరగా ఉన్న ఇండియా లాంటి దేశాల్లో, పది శాతం కంటే తక్కువ!",
   "Kaani bhoomadhyarekhaki dhaggaragaa unna India laanti dheshaallo, padhi shaatham kante thakkuva!", 6,
-  scene=doc("Global food insecurity and famine ... (Nature Food, 2022)", "Xia et al., Nature Food (2022): " + XIA, "WARM LANDS LOSE LESS",
-            ["The nuclear-armed nations in mid- to high latitude regions (China, Russia, United States, France, North Korea and United Kingdom) show calorie reductions from 30% to 86%, and in lower latitudes (India, Pakistan and Israel), the reduction is less than 10%"],
-            "in lower latitudes (India, Pakistan and Israel), the reduction is less than 10%"), search="File:" + YED, reveal=True)
+  scene=check("CALORIES LOST, A MID-SIZE CASE (NATURE FOOD)", ("చల్లని ఉత్తర దేశాలు: 30% - 86%", False, 1.0), ("భూమధ్యరేఖ దగ్గర, ఇండియా లాంటివి: 10% లోపు", True, 3.6)),
+  search="File:" + YED, reveal=True)
 B("warm", "వేడి నేల, కొంత కాపాడుతుంది. కానీ ఇది ఇక్కడితో ఆగలేదు.", "Vedi nela, kontha kaapaaduthundhi. Kaani idhi ikkaditho aagaledhu.", 6, [P(GMORN)])
 B("export", "ధాన్యం ఎక్కువ అమ్మే ఉత్తర దేశాలే ఎక్కువ దెబ్బ తింటాయి. అవి అమ్మకాలు ఆపేయొచ్చు.",
   "Dhaanyam ekkuva amme utthara dheshaale ekkuva dhebba thintaayi. Avi ammakaalu aapeyochu.", 6, [P(VIZ), P(CARGO, cue="అమ్మకాలు")])
 B("import", "అప్పుడు దిగుమతుల మీద బతికే దేశాలకి, తిండి దారే మూసుకుపోతుంది.", "Appudu dhigumathula meedha bathike dheshaalaki, thindi dhaare moosukupothundhi.", 6,
   scene=doc("Nuclear War Would Cause a Global Famine and Kill Billions, Rutgers-Led Study Finds", "Rutgers University, 15 August 2022: " + RUT22, "TRADE STOPS",
-            ["Crop declines would be the most severe in the mid-high latitude nations, including major exporting countries such as Russia and the U.S., which could trigger export restrictions and cause severe disruptions in import-dependent countries in Africa and the Middle East."],
+            ["Crop declines would be the most severe in the mid-high latitude nations, including major exporting countries", "which could trigger export restrictions and cause severe disruptions in import-dependent countries in Africa and the Middle East."],
             "could trigger export restrictions"), search="File:" + VIZ)
 B("alone", "అంటే, ఏ ఒక్క ఊరూ ఒంటరి కాదు. పొగలాగే, ఆకలి కూడా అందరిదీ.", "Ante, ae okka ooruu ontari kaadhu. Pogalaage, aakali kooda andharidhii.", 6, [P(KONA)])
 B("why2", "మరి ఈ స్టడీలు ఎందుకు చేశారు? భయపెట్టడానికి కాదు.", "Mari ee studylu endhuku chesaaru? Bhayapettadaaniki kaadhu.", 6, [P(RICE)])
