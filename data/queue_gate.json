@@ -1,15 +1,5 @@
 [
  {
-  "at": "2026-12-30T03:20+05:30",
-  "file": "boards/queue/yaganti.json",
-  "branch": "claude/trusting-heisenberg-b36ja9",
-  "sha": "813e52b88d071aac2f3c9e3b5c64db01c420f1d0",
-  "result": "refused",
-  "problems": [
-   "12 quotes do not stand word for word on their pages (python research/quote_check.py yaganti)"
-  ]
- },
- {
   "at": "2026-12-30T06:02+05:30",
   "file": "boards/queue/yaganti.json",
   "branch": "claude/trusting-heisenberg-43jmrk",
@@ -307,25 +297,40 @@
  },
  {
   "at": "2026-12-30T15:06+05:30",
-  "file": "boards/queue/chaya-someswara.json",
-  "branch": "claude/shorts-name-place",
-  "sha": "57bef3f0d2bf22338cb1d62073b7ae1f5da1d0b3",
-  "result": "merged",
-  "problems": []
+  "file": "boards/queue/ashwatthama.json",
+  "branch": "claude/older-four",
+  "sha": "76736bf79c30ec16128682a7e071fa3b99bf5521",
+  "result": "refused",
+  "problems": [
+   "beat 0: an AI lingam in a clip turns into a pot; show lamps, the wall, the tower, or a real photo of the lingam",
+   "1 quotes do not stand word for word on their pages (python research/quote_check.py ashwatthama)"
+  ]
  },
  {
   "at": "2026-12-30T15:06+05:30",
-  "file": "boards/queue/lepakshi.json",
-  "branch": "claude/shorts-name-place",
-  "sha": "9d0f0067d9c33285a72bbc756340789b15941f8d",
-  "result": "merged",
-  "problems": []
+  "file": "boards/queue/betaal-heads.json",
+  "branch": "claude/older-four",
+  "sha": "46fc4d8270b3aa560d6d41bf129db3f05a62ea9d",
+  "result": "refused",
+  "problems": [
+   "4 quotes do not stand word for word on their pages (python research/quote_check.py betaal-heads)"
+  ]
  },
  {
-  "at": "2026-12-30T15:06+05:30",
-  "file": "boards/queue/yaganti.json",
-  "branch": "claude/shorts-name-place",
-  "sha": "f22a53e6a9968f717d51e7db7379856566e50471",
+  "at": "2026-12-30T15:07+05:30",
+  "file": "boards/queue/padmanabhaswamy.json",
+  "branch": "claude/older-four",
+  "sha": "9d6ce619b5d87f7fd0ebe0bfaabd8f73c236a761",
+  "result": "refused",
+  "problems": [
+   "1 quotes do not stand word for word on their pages (python research/quote_check.py padmanabhaswamy)"
+  ]
+ },
+ {
+  "at": "2026-12-30T15:07+05:30",
+  "file": "boards/queue/ramappa.json",
+  "branch": "claude/older-four",
+  "sha": "0c57fcf880536dcc9989f19b85e916451d099f98",
   "result": "merged",
   "problems": []
  }
