@@ -18,7 +18,8 @@
   "51745330969",
   "51905305318",
   "52236027116",
-  "52706164086"
+  "52706164086",
+  "52735762077"
  ],
  "alerts": [
   "run:50584503569",
@@ -28,15 +29,16 @@
   "run:50938512382",
   "run:promote:2026-12-25",
   "pictures:2026-12-23:1798243800",
-  "modal:2026-12:0.8"
+  "modal:2026-12:0.8",
+  "run:52735762077"
  ],
  "last_actions": [
-  "2026-12-30 12:18 IST learn: no lessons run today -> started one",
-  "2026-12-30 12:18 IST picks: today's topic mail was not sent -> started it"
+  "2026-12-30 16:54 IST publish: render 62 is not decided yet -> checked again"
  ],
  "publish": {
   "51633285701": 1,
-  "52130234507": 1
+  "52130234507": 1,
+  "52720144535": 1
  },
  "answered": [
   "pictures:2026-12-23:1798243800@1798192630",
