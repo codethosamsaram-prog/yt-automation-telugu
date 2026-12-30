@@ -6,7 +6,7 @@ ANGLE: the owner's own wish, told the way he asked: it starts AFTER the war. No 
 as the one to blame, no leaders, nothing on weapons, no panic. One imagined Konaseema farmer and his daughter live through the
 clock (first week, first months, year 2, year 10) while every consequence comes from the climate and food studies themselves:
 Xia et al. 2022 (Nature Food), Harrison et al. 2022 (AGU Advances, via LSU and Rutgers), Bardeen et al. 2021 (via Rutgers),
-Coupe et al. 2019 (via Eos). The other side is told too: Los Alamos (Reisner et al. 2018, OSTI) found no nuclear winter, and the
+Coupe et al. 2019 (JGR, Rutgers copy). The other side is told too: Los Alamos (Reisner et al. 2018, OSTI) found no nuclear winter, and the
 US National Academies (2025, via Arms Control Today) found too many unknowns. The true twist: hunger, not fire, is the big killer
 (Table 1 of Xia et al.), and the cold hurts the grain-selling north most while warm countries lose less, yet trade stops.
 Every source below was opened on 2026-12-30. Not reachable from this session: science.org, wiley.com, pnas.org, britannica.com and
@@ -66,7 +66,9 @@ RUTOZ = "https://www.rutgers.edu/news/climate-change-nuclear-wars-smoke-could-th
 LSU = "https://www.lsu.edu/mediacenter/news/2022/07/07docs_harrison_aguadvances.php"
 UCAROC = "https://news.ucar.edu/132850/new-study-focuses-impact-nuclear-war-oceans"
 WISC = "https://news.wisc.edu/nuclear-war-would-turn-oceans-upside-down-crash-food-web/"
-EOS = "https://eos.org/articles/nuclear-winter-may-bring-a-decade-of-destruction"
+COUPE = "https://climate.envsci.rutgers.edu/pdf/CoupeNWjgr.pdf"
+RUTNW = "https://www.rutgers.edu/news/nuclear-winter-would-threaten-nearly-everyone-earth"
+SD19 = "https://www.sciencedaily.com/releases/2019/08/190828080543.htm"
 OSTI = "https://www.osti.gov/biblio/1422919-climate-impact-regional-nuclear-weapons-exchange-improved-assessment-based-detailed-source-calculations"
 ACA = "https://www.armscontrol.org/index%2Ephp/node/14913"
 NASA = "https://earthobservatory.nasa.gov/images/146235/australian-smoke-plume-sets-records"
@@ -146,10 +148,10 @@ B("soot", "సైంటిస్ట్స్ దాన్ని సూట్ అ
 B("lift", "ఆ మసి ఎండని పీల్చుకుని వేడెక్కుతుంది. వేడి గాలి, బుడగలా పైకి లేస్తుంది.", "Aa masi endani peelchukuni vedekkuthundhi. Vedi gaali, budagalaa paiki lesthundhi.", 1, [
     P(PYRO), S("a dark grey layer of haze spread high above white clouds, seen from the edge of space", "the smoke climbs above the weather",
                "thin dark haze band over bright clouds, black sky above", cue="పైకి")])
-B("stay", "మేఘాలు దాటి, వర్షం అందని ఎత్తుకి చేరుతుంది. అక్కడ ఏళ్ల తరబడి ఉంటుంది.", "Meghaalu dhaati, varsham andhani etthuki cheruthundhi. Akkada ella tharabadi untundhi.", 1,
-  scene=doc("Nuclear winter may bring a decade of destruction", "Eos (AGU), 27 September 2019: " + EOS, "ABOVE THE RAIN",
-            ["Coupe said that once black carbon is in the stratosphere, it can last for years, triggering a long-term, global climate response."],
-            "once black carbon is in the stratosphere, it can last for years"), search="File:" + AUISS)
+B("stay", "మేఘాలు దాటి, వర్షం అందని ఎత్తుకి చేరుతుంది. అక్కడ నెలలు, ఏళ్ల తరబడి ఉంటుంది.", "Meghaalu dhaati, varsham andhani etthuki cheruthundhi. Akkada nelalu, ella tharabadi untundhi.", 1,
+  scene=doc("Nuclear Winter Would Threaten Nearly Everyone on Earth", "Rutgers University, 27 August 2019: " + RUTNW, "MONTHS TO YEARS",
+            ["Such a war could send 150 million tons of black smoke from fires in cities and industrial areas into the lower and upper atmosphere, where it could linger for months to years and block sunlight."],
+            "where it could linger for months to years and block sunlight"), search="File:" + AUISS)
 B("word", "ఈ భయం కొత్తది కాదు. నైంటీన్ ఎయిటీ త్రీలోనే, ఐదుగురు సైంటిస్ట్‌లు దీనికి పేరు పెట్టారు.",
   "Ee bhayam kotthadhi kaadhu. Nineteen eighty three lone, aiduguru scientists dheeniki peru pettaaru.", 1, [P(ARC)])
 B("winter", "ఆ పేరే న్యూక్లియర్ వింటర్. వాళ్ళలో ఒకరు, ఆస్ట్రానమర్ కార్ల్ సేగన్.", "Aa pere nuclear winter. Vaallalo okaru, astronomer Carl Sagan.", 1, [
@@ -172,7 +174,7 @@ B("months", "ఆస్ట్రేలియా పొగ ప్రపంచం �
 B("confid", "ఆ స్టడీ రాసిన సైంటిస్ట్‌లకి, తమ లెక్కల మీద నమ్మకం పెంచింది అదే.", "Aa study raasina scientists ki, thama lekkala meedha nammakam penchindhi adhe.", 1, [
     S("a scientist at a desk looking at a printed satellite picture of a smoke band over an ocean", "the smoke that made them trust their models",
       "a satellite print, a pencil, a cup of tea", "medium shot from behind, 35 mm lens", **LAB)])
-B("week", "పెద్ద యుద్ధం మోడల్‌లో, మొదటి వారంలోనే, భూమి ఉత్తర భాగాన్ని పొగ కమ్మేసింది.", "Pedda yuddham model lo, modhati vaaramlone, bhoomi utthara bhaagaanni poga kammesindhi.", 1, [
+B("week", "పెద్ద యుద్ధం మోడల్‌లో, ఒక్క వారంలోనే, భూమి ఉత్తర భాగంలో చాలా వరకు పొగ పాకింది.", "Pedda yuddham model lo, okka vaaramlone, bhoomi utthara bhaagamlo chaalaa varaku poga paakindhi.", 1, [
     S("the curved Earth from high orbit with a thin dark grey veil spreading over the northern half", "a veil spreads over half the planet",
       "dark haze over clouds and land, a bright blue edge of air", "high wide view, 24 mm lens", hero=False,
       **clip("the curved Earth turns slowly under a thin grey veil over its northern half.", "the grey veil spreads a little further across the clouds.",
@@ -219,9 +221,9 @@ B("rain", "తొలకరి వర్షాలు, నారుమళ్ళు
 B("monsoon", "ఈ స్టడీలో ఒక లైన్, మనకోసమే రాసినట్టు ఉంటుంది.", "Ee study lo oka line, manakosame raasinattu untundhi.", 2,
   scene=doc("Global food insecurity and famine ... (Nature Food, 2022)", "Xia et al., Nature Food (2022): " + XIA, "THE MONSOON",
             ["The cooling also reduces precipitation over summer monsoon regions."], "reduces precipitation over summer monsoon regions"), search="File:" + CLOUDS)
-B("gone", "పెద్ద యుద్ధం మోడల్‌లో, మాన్సూన్‌లు బలహీనపడ్డాయి. కొన్ని చోట్ల మాయమయ్యాయి కూడా.",
-  "Pedda yuddham model lo, monsoonlu balaheenapaddaayi. Konni chotla maayamayyaayi kooda.", 2, [P(DOWL)])
-B("season", "ఉత్తర దేశాల్లో చాలా చోట్ల, పంట పండే కాలం తొంభై శాతం తగ్గింది.", "Utthara dheshaallo chaalaa chotla, panta pande kaalam thombhai shaatham thaggindhi.", 2, [P(FROST2)], callout="-90%")
+B("gone", "పెద్ద యుద్ధం మోడల్స్‌లో, భూమి నీటి చక్రమే నెమ్మదిస్తుంది. వేసవి మాన్సూన్ వర్షం తగ్గుతుంది.",
+  "Pedda yuddham models lo, bhoomi neeti chakrame nemmadhisthundhi. Vesavi monsoon varsham thagguthundhi.", 2, [P(DOWL)])
+B("season", "ఉత్తర దేశాల్లో కొన్ని చోట్ల, పంట పండే కాలం దాదాపు తొంభై శాతం తగ్గింది.", "Utthara dheshaallo konni chotla, panta pande kaalam dhaadhaapu thombhai shaatham thaggindhi.", 2, [P(FROST2)], callout="-90%")
 B("100days", "అంటే, వంద రోజుల పంట కాలం... పది రోజులకి.", "Ante, vandha rojula panta kaalam... padhi rojulaki.", 2, [
     S("a single young rice plant standing in cold grey water, its leaf tips white with frost", "a crop with no time to grow",
       "white frost crystals on green leaf tips, still grey water", "tight close-up, 85 mm lens",
@@ -282,11 +284,11 @@ B("shelley", "అదే చీకటి వేసవిలో, పద్దె�
              "the flame steadies, the rain keeps running, the light stays steady to the end.", "locked close-up camera", "only the flame and the rain move", "rain and a far thunder roll"))])
 B("onlyone", "ఒక్క అగ్నిపర్వతం, ఒక్క సంవత్సరం. ఇంత జరిగింది. మరి పదేళ్లు ఉండే పొగకి ఏమవుతుంది?",
   "Okka agniparvatham, okka samvathsaram. Intha jarigindhi. Mari padhellu unde pogaki emavuthundhi?", 3, [P(TCAL)])
-B("decade2", "తేడా ఇదే. అగ్నిపర్వతం బూడిద ఒకటి రెండేళ్లు. ఈ మసి అయితే, పదేళ్ల దాకా.", "Thedaa idhe. Agniparvatham boodidha okati rendellu. Ee masi aithe, padhella dhaakaa.", 3,
-  scene=doc("Nuclear winter may bring a decade of destruction", "Eos (AGU), 27 September 2019: " + EOS, "UP TO A DECADE",
-            ["“Volcanoes produce sulfate aerosols that don’t absorb much radiation,” he said, and “because they don’t absorb as much, their lifetime is somewhere between 1 and 2 years.”",
-             "Comparatively, he said their research shows nuclear-produced soot lasts up to a decade."],
-            "nuclear-produced soot lasts up to a decade"), search="File:" + TCAL)
+B("decade2", "తేడా ఇదే. పెద్ద అగ్నిపర్వతం మేఘం దాదాపు ఒక ఏడాది. ఈ మసి మాత్రం, పదేళ్ల పాటు నెమ్మదిగా తగ్గుతుంది.", "Thedaa idhe. Pedda agniparvatham megham dhaadhaapu oka edaadhi. Ee masi maathram, padhella paatu nemmadhigaa thagguthundhi.", 3,
+  scene=doc("Coupe et al. 2019, Nuclear winter responses to nuclear war between the United States and Russia", "J. Geophys. Res. Atmos. (2019), Rutgers copy: " + COUPE, "A YEAR, OR A DECADE",
+            ["Simulations of volcanic clouds including particle growth show that large volcanic eruptions, such as that of Mt. Pinatubo with 35 Tg of sulfate aerosols, produce clouds with lifetimes of about 1 year, as observed",
+             "The initial injection of soot is followed by a gradual decline over the course of a decade."],
+            "The initial injection of soot is followed by a gradual decline over the course of a decade."), search="File:" + TCAL)
 B("smaller", "అంతెందుకు, టంబోరా చలి, ఈ స్టడీలోని అన్ని యుద్ధాల లెక్కల కంటే తక్కువే.", "Anthendhuku, Tambora chali, ee study loni anni yuddhaala lekkala kante thakkuve.", 3, [P(TAMB)])
 
 # ================================================================ 4 year two: the plate
@@ -398,11 +400,12 @@ B("low", "వాళ్ళ లెక్కలో, మసిలో ఎక్కు
             "the vast majority of the black carbon never reaches an altitude above weather systems"), search="File:" + CEIL)
 B("washed", "వర్షం దాన్ని కడిగేసింది. అందుకే వాళ్ళ లెక్కలో, చలి చాలా తక్కువ.", "Varsham dhaanni kadigesindhi. Andhuke vaalla lekkalo, chali chaalaa thakkuva.", 5, [P(CLOUDS)])
 B("nowinter", "వాళ్ళ ఒక్క సిమ్యులేషన్‌లో కూడా, న్యూక్లియర్ వింటర్ రాలేదు! కథ అడ్డం తిరిగింది.", "Vaalla okka simulation lo kooda, nuclear winter raaledhu! Katha addam thirigindhi.", 5, [P(GMORN)], reveal=True)
-B("reisner", "ఆ ల్యాబ్ సైంటిస్ట్ జాన్ రైస్నర్ ఇంకో మాట కూడా అన్నారు. ఈ ప్రశ్న ఇంకా తేలలేదు అని.",
-  "Aa lab scientist Jon Reisner inko maata kooda annaaru. Ee prashna inkaa thelaledhu ani.", 5,
-  scene=doc("Nuclear winter may bring a decade of destruction", "Eos (AGU), 27 September 2019: " + EOS, "STILL UNRESOLVED",
-            ["“The impact on climate from a nuclear exchange is still an unresolved issue,” Reisner said."], "still an unresolved issue"), search="File:" + PYRO)
-B("direct", "కానీ ఆయనే అన్నారు, నేరుగా జరిగే నష్టాన్ని మాత్రం తక్కువ చేసి చూడలేం.", "Kaani aayane annaaru, neerugaa jarige nashtaanni maathram thakkuva chesi choodalem.", 5, [P(CEIL)])
+B("reisner", "వాళ్ళ ముగింపు? చిన్న యుద్ధంతో ప్రపంచం బాగా చల్లబడటం, చాలా అరుదు అని.",
+  "Vaalla mugimpu? Chinna yuddhamtho prapancham baagaa challabadatam, chaalaa arudhu ani.", 5,
+  scene=doc("Climate impact of a regional nuclear weapons exchange: An improved assessment based on detailed source calculations",
+            "Reisner et al., J. Geophys. Res. Atmos. (2018), OSTI 1422919: " + OSTI, "HIGHLY UNLIKELY",
+            ["Lastly, our analysis demonstrates that the probability of significant global cooling from a limited exchange scenario as envisioned in the previous studies is highly unlikely, a conclusion supported by examination of natural analogs, such as large forest fires and volcanic eruptions."],
+            "is highly unlikely"), search="File:" + PYRO)
 B("nas", "టూ థౌజండ్ ట్వంటీ ఫైవ్‌లో, అమెరికా నేషనల్ అకాడమీస్, ఈ స్టడీలన్నీ కలిపి చదివింది.",
   "Two thousand twenty five lo, America National Academies, ee studylannii kalipi chadhivindhi.", 5, [
     S("a long wooden table covered with open reports and printed climate maps in a quiet library hall", "a panel reads every study",
@@ -512,7 +515,7 @@ REPL = {
                dict(weather="heavy rain", light="dim grey storm light")),
     "nowinter": (FIELD, "ordinary green paddy fields and palm trees under a normal cloudy sky", "in their model no winter came", "green rice, palm trees, soft clouds",
                  dict(light="normal soft daylight", weather="mild cloudy day")),
-    "direct": (LAB, "a scientist's desk with an open notebook and a closed laptop, rain on the window", "the direct harm can't be downplayed", "a pen on the notebook, lamp light"),
+    "_unused_direct": (LAB, "a scientist's desk with an open notebook and a closed laptop, rain on the window", "the direct harm can't be downplayed", "a pen on the notebook, lamp light"),
     "agree": (ORBIT, "the Earth from orbit with a thick dark veil high above the northern clouds", "if the soot goes high, the world cools", "dark veil, dimmed clouds, thin blue edge"),
     "nobody": (LAB, "an empty office chair at a desk with two open reports and a lamp still on", "nobody knows yet", "two reports, a cold cup of tea, rain on the window"),
     "killer": (FIELD, "a farmer standing alone at the edge of an empty field at dusk, seen from behind", "what is the real danger?", "bare field, palm trees, dim dusk light",
@@ -577,16 +580,16 @@ claims = [
     C("Xia et al. (Nature Food, 2022) used climate, crop and fishery models for six soot scenarios and estimated the food left in each nation after stored food is eaten.",
       "proof notwar", "fact", [XIA, RUT22], "Here, we use climate, crop and fishery models to estimate the impacts arising from six scenarios of stratospheric soot injection"),
     C("Firestorms in burning cities would put soot (black carbon) into the upper atmosphere, where sunlight heats it and lifts it higher.",
-      "smoke soot lift", "fact", [XIA, EOS], "In a nuclear war, bombs targeted on cities and industrial areas would start firestorms, injecting large amounts of soot into the upper atmosphere, which would spread globally and rapidly cool the planet"),
-    C("Once in the stratosphere, black carbon can stay for years.", "stay", "fact", [EOS, RUTOZ], "once black carbon is in the stratosphere, it can last for years"),
+      "smoke soot lift", "fact", [XIA, COUPE], "In a nuclear war, bombs targeted on cities and industrial areas would start firestorms, injecting large amounts of soot into the upper atmosphere, which would spread globally and rapidly cool the planet"),
+    C("Smoke lofted above the weather can linger for months to years and block sunlight.", "stay", "fact", [RUTNW, ACA], "where it could linger for months to years and block sunlight"),
     C("The term nuclear winter comes from the 1983 Science paper by Turco, Toon, Ackerman, Pollack and Sagan; scientists in the early 1980s first modelled it.",
       "word winter", "fact", [XIA, ACA], "Turco, R. P., Toon, O. B., Ackerman, T. P., Pollack, J. B. & Sagan, C. Nuclear winter: global consequences of multiple nuclear explosions. Science 222 , 1283–1292 (1983)."),
     C("The 2019-20 Australian bushfire smoke rose into the stratosphere; within two weeks its top reached 25 km, the highest wildfire plume CALIPSO tracked, lifted by sunlight heating the soot.",
       "aus 25km sun", "fact", [NASA, XIA], "Within two weeks, the top of the plume had risen as high as 25 kilometers"),
     C("That smoke went around the world and lasted for months, which the Xia team says adds confidence to their simulations.", "months confid", "fact", [XIA, NASA],
       "The smoke was transported around the world and lasted for many months. This adds confidence to our simulations"),
-    C("In the large-war model the soot covered almost the whole Northern Hemisphere within a week and reached the Southern Hemisphere in two weeks.", "week south", "fact", [EOS, LSU],
-      "They found that after simulated nuclear blasts, almost the entire Northern Hemisphere was engulfed in stratospheric soot within the first week. In 2 weeks, soot had invaded the Southern Hemisphere."),
+    C("In the large-war model the soot covered almost the whole Northern Hemisphere within a week and reached the Southern Hemisphere in two weeks.", "week south", "fact", [COUPE, LSU],
+      "After a week, soot can be found throughout most of the Northern Hemisphere (NH), and after 2 weeks it drifts into the Southern Hemisphere."),
     C("Cheryl Harrison (LSU): once the smoke is in the upper atmosphere it spreads globally and affects everyone.", "every", "fact", [LSU, RUTOC],
       "Once the smoke is released into the upper atmosphere, it spreads globally and affects everyone."),
     C("In the large-war scenario sunlight was cut by 70% and global surface temperature fell about 7 °C in the first months, a larger change than the last Ice Age.",
@@ -595,10 +598,10 @@ claims = [
       "For comparison, during the last Ice Age 20,000 years ago, global average surface temperatures were about 5 °C cooler than present."),
     C("Over crop regions the largest cooling ranges from 1.5 °C (smallest case) to 14.8 °C (largest), peaking within 1-2 years and lasting more than 10 years.",
       "15deg 1.5 decade", "fact", [XIA, RUT22], "the maximum average 2 m air temperature reductions range from 1.5 °C (5 Tg soot injection) to 14.8 °C (150 Tg soot injection), peaking within 1–2 years after the war, with temperature reduction lasting for more than 10 years"),
-    C("The cooling also cuts rain over summer monsoon regions; in the large-war model monsoons weakened or disappeared.", "rain monsoon gone", "fact", [XIA, EOS],
+    C("The cooling also cuts rain over summer monsoon regions; the water cycle becomes far less active.", "rain monsoon gone", "fact", [XIA, COUPE],
       "The cooling also reduces precipitation over summer monsoon regions."),
-    C("In the large-war model the growing season fell by 90% in many mid-latitude regions (100 days to 10 days is our picture of 90%).", "season 100days", "fact", [EOS, RUT22],
-      "a 90% reduction in the growing season across many parts of the midlatitudes"),
+    C("In the large-war model the growing season fell by nearly 90% in some areas (100 days to 10 days is our picture of 90%).", "season 100days", "fact", [RUTNW, COUPE, SD19],
+      "with the growing season slashed by nearly 90 percent in some areas"),
     C("Mount Tambora erupted from April 1815, the largest volcanic explosion in recorded history; its fine particles reached the stratosphere and spread worldwide.",
       "tambora largest ash", "fact", [UCART, JST, XIA], "Over the following four months the volcano exploded - the largest volcanic explosion in recorded history."),
     C("1816 became the Year Without a Summer in Europe and North America; New England called it Eighteen-hundred-and-Froze-to-Death.", "1816 name froze", "fact", [JST, UCART],
@@ -609,8 +612,8 @@ claims = [
       "This may have been one of the factors that inspired a German man named Karl Drais to invent a way to get around without a horse: the bicycle."),
     C("Mary Shelley, eighteen, began Frankenstein in that gloomy summer of 1816 at Lake Geneva.", "shelley", "fact", [JST, UCART],
       "House-bound in miserable weather on the shores of Lake Geneva, Switzerland, eighteen-year-old Mary Shelley told a horror story that became the genesis of Frankenstein"),
-    C("Volcanic sulfate lasts 1-2 years in the stratosphere; nuclear soot up to a decade; Tambora's cooling was smaller than any of the war scenarios.", "decade2 smaller onlyone", "fact", [EOS, XIA],
-      "Even though the temperature changes were smaller than modelled in any of the nuclear war scenarios here"),
+    C("Big volcanic clouds last about a year; the soot declines gradually over a decade.", "decade2 onlyone", "fact", [COUPE, XIA], "produce clouds with lifetimes of about 1 year"),
+    C("Tambora's cooling was smaller than in any of the war scenarios.", "smaller", "fact", [XIA, UCART], "Even though the temperature changes were smaller than modelled in any of the nuclear war scenarios here"),
     C("The study assumes all stored food is eaten in Year 1 and looks at Year 2.", "year1 stored year2", "fact", [XIA, RUT22],
       "Our scenarios assume that all stored food is consumed in Year 1 and we present analysis of the remaining food in Year 2."),
     C("The crops modelled were maize, rice, spring wheat and soybean.", "four", "fact", [RUT22, XIA], "productivity of major crops (maize, rice, spring wheat and soybean)"),
@@ -634,9 +637,9 @@ claims = [
     C("Large war: ozone falls up to 75% globally and 65% in the tropics; strong UV starts after about 8 years (large war) or within a year (small war), because the smoke first blocks it; UV raises cancer and cataracts.",
       "ozone umbr 75oz wait block 8y uv", "fact", [RUTOZ, XIA], "For a global nuclear war, heating in the stratosphere and other factors would cause a 15 year-long reduction in the ozone column, with a peak loss of 75 percent globally and 65 percent in the tropics."),
     C("Los Alamos scientists (Reisner et al. 2018) simulated the firestorm and found most black carbon stays below about 12 km, is washed out, and no simulation produced a nuclear winter.",
-      "lanl fire low washed nowinter", "disputed", [OSTI, EOS], "None of the simulations produced a nuclear winter effect."),
-    C("Jon Reisner said the climate impact is still unresolved, and that the direct impacts cannot be downplayed.", "reisner direct", "fact", [EOS, OSTI, ACA],
-      "“The impact on climate from a nuclear exchange is still an unresolved issue,” Reisner said."),
+      "lanl fire low washed nowinter", "disputed", [OSTI, ACA], "None of the simulations produced a nuclear winter effect."),
+    C("The Los Alamos team concluded that significant global cooling from a limited exchange is highly unlikely.", "reisner", "disputed", [OSTI, ACA],
+      "the probability of significant global cooling from a limited exchange scenario as envisioned in the previous studies is highly unlikely"),
     C("The US National Academies' 2025 report found too many uncertainties; studies agree that soot lofted high would cool the world but conflict on whether it gets that high.",
       "nas unknown agree fight nobody", "disputed", [ACA, OSTI], "Studies conflicted, however, on whether substantial amounts of soot and smoke would be lofted so high."),
     C("Table 1 (largest case): about 360 million direct deaths and about 5.34 billion without food by the end of Year 2 (about 15 times more; our arithmetic); smallest case 27 million and 255 million (about 10 times).",
@@ -682,14 +685,14 @@ b.write("after-world-war-3", {
         "What happens after World War 3, explained in Telugu, only from the climate and food studies: soot from burning cities rising into the stratosphere (Xia et al., Nature Food 2022; Coupe et al. 2019), "
         "up to 7 °C of cooling in the first months, weaker monsoons, the Year Without a Summer after Tambora (1815-16), global calories down 7% to 90%, Arctic sea ice up 10 million km² "
         "(Harrison et al. 2022), ozone loss (Bardeen et al. 2021), and the other side: Los Alamos found no nuclear winter (Reisner et al. 2018) and the US National Academies (2025) found too many unknowns. "
-        "An imagined situation, no prediction. Main sources: Nature Food; Rutgers University; Louisiana State University; Eos; OSTI; NASA Earth Observatory; UCAR."],
+        "An imagined situation, no prediction. Main sources: Nature Food; Rutgers University; Louisiana State University; JGR Atmospheres; OSTI; NASA Earth Observatory; UCAR."],
     "tags": ["what happens after world war 3", "world war 3 telugu", "world war 3 explained in telugu", "nuclear winter", "nuclear winter telugu", "what if telugu", "after world war 3",
              "year without a summer", "mount tambora", "nature food study", "food crisis telugu", "ozone layer telugu", "science telugu", "telugu documentary", "telugu facts"],
     "chapters": ["మధ్యాహ్నం చీకటి", "జూన్‌లో చలి", "వేసవి లేని సంవత్సరం", "రెండో ఏడాది: కంచం", "సముద్రం, ఓజోన్", "సైంటిస్ట్‌లే ఒప్పుకోరు", "అసలు ప్రమాదం"],
     "sources": [{"title": t, "url": u} for t, u in [
         ("Xia et al. 2022, Global food insecurity and famine ... nuclear war soot injection - Nature Food", XIA), ("Rutgers University: Nuclear war would cause a global famine (2022)", RUT22),
         ("Rutgers University: Nuclear war would rewire the oceans (2022)", RUTOC), ("Rutgers University: Nuclear war's smoke, ozone and UV (2021)", RUTOZ),
-        ("Louisiana State University: How nuclear war would affect Earth today (2022)", LSU), ("Eos: Nuclear winter may bring a decade of destruction (2019)", EOS),
+        ("Louisiana State University: How nuclear war would affect Earth today (2022)", LSU), ("Coupe et al. 2019, Nuclear winter responses (JGR Atmospheres) - Rutgers copy", COUPE), ("Rutgers University: Nuclear winter would threaten nearly everyone (2019)", RUTNW),
         ("Reisner et al. 2018, Climate impact of a regional exchange - OSTI", OSTI), ("Arms Control Today: Scientists are divided (2025)", ACA),
         ("NASA Earth Observatory: Australian smoke plume sets records (2020)", NASA), ("UCAR: Mount Tambora and the Year Without a Summer", UCART),
         ("JSTOR Daily: Tambora felt around the world", JST), ("UCAR News: impact of nuclear war on oceans", UCAROC)]],

@@ -61,7 +61,7 @@
  "description": [
   "మూడో ప్రపంచ యుద్ధం తర్వాత భూమి ఎలా ఉంటుంది? ఇది ఒక ఊహ మాత్రమే: యుద్ధం గురించి కాదు, ఆ తర్వాత వచ్చే చలి, చీకటి, ఆకలి గురించి. కోనసీమలో ఒక రైతు కుటుంబం కళ్ళతో, మొదటి వారం నుంచి పదేళ్ల దాకా.",
   "నేచర్ ఫుడ్ స్టడీ, రట్జర్స్, ఎల్ ఎస్ యు సైంటిస్ట్‌ల లెక్కలు, టంబోరా అగ్నిపర్వతం తర్వాత వేసవి లేని సంవత్సరం, ఆస్ట్రేలియా పొగ, లాస్ అలమోస్ ల్యాబ్ వ్యతిరేక వాదన, నేషనల్ అకాడమీస్ తీర్పు: అన్నీ ఆధారాలతో.",
-  "What happens after World War 3, explained in Telugu, only from the climate and food studies: soot from burning cities rising into the stratosphere (Xia et al., Nature Food 2022; Coupe et al. 2019), up to 7 °C of cooling in the first months, weaker monsoons, the Year Without a Summer after Tambora (1815-16), global calories down 7% to 90%, Arctic sea ice up 10 million km² (Harrison et al. 2022), ozone loss (Bardeen et al. 2021), and the other side: Los Alamos found no nuclear winter (Reisner et al. 2018) and the US National Academies (2025) found too many unknowns. An imagined situation, no prediction. Main sources: Nature Food; Rutgers University; Louisiana State University; Eos; OSTI; NASA Earth Observatory; UCAR."
+  "What happens after World War 3, explained in Telugu, only from the climate and food studies: soot from burning cities rising into the stratosphere (Xia et al., Nature Food 2022; Coupe et al. 2019), up to 7 °C of cooling in the first months, weaker monsoons, the Year Without a Summer after Tambora (1815-16), global calories down 7% to 90%, Arctic sea ice up 10 million km² (Harrison et al. 2022), ozone loss (Bardeen et al. 2021), and the other side: Los Alamos found no nuclear winter (Reisner et al. 2018) and the US National Academies (2025) found too many unknowns. An imagined situation, no prediction. Main sources: Nature Food; Rutgers University; Louisiana State University; JGR Atmospheres; OSTI; NASA Earth Observatory; UCAR."
  ],
  "tags": [
   "what happens after world war 3",
@@ -111,8 +111,12 @@
    "url": "https://www.lsu.edu/mediacenter/news/2022/07/07docs_harrison_aguadvances.php"
   },
   {
-   "title": "Eos: Nuclear winter may bring a decade of destruction (2019)",
-   "url": "https://eos.org/articles/nuclear-winter-may-bring-a-decade-of-destruction"
+   "title": "Coupe et al. 2019, Nuclear winter responses (JGR Atmospheres) - Rutgers copy",
+   "url": "https://climate.envsci.rutgers.edu/pdf/CoupeNWjgr.pdf"
+  },
+  {
+   "title": "Rutgers University: Nuclear winter would threaten nearly everyone (2019)",
+   "url": "https://www.rutgers.edu/news/nuclear-winter-would-threaten-nearly-everyone-earth"
   },
   {
    "title": "Reisner et al. 2018, Climate impact of a regional exchange - OSTI",
@@ -165,21 +169,21 @@
    "status": "fact",
    "sources": [
     "https://www.nature.com/articles/s43016-022-00573-0",
-    "https://eos.org/articles/nuclear-winter-may-bring-a-decade-of-destruction"
+    "https://climate.envsci.rutgers.edu/pdf/CoupeNWjgr.pdf"
    ],
    "quote": "In a nuclear war, bombs targeted on cities and industrial areas would start firestorms, injecting large amounts of soot into the upper atmosphere, which would spread globally and rapidly cool the planet"
   },
   {
-   "claim": "Once in the stratosphere, black carbon can stay for years.",
+   "claim": "Smoke lofted above the weather can linger for months to years and block sunlight.",
    "beats": [
     13
    ],
    "status": "fact",
    "sources": [
-    "https://eos.org/articles/nuclear-winter-may-bring-a-decade-of-destruction",
-    "https://www.rutgers.edu/news/climate-change-nuclear-wars-smoke-could-threaten-global-food-supplies-human-health"
+    "https://www.rutgers.edu/news/nuclear-winter-would-threaten-nearly-everyone-earth",
+    "https://www.armscontrol.org/index%2Ephp/node/14913"
    ],
-   "quote": "once black carbon is in the stratosphere, it can last for years"
+   "quote": "where it could linger for months to years and block sunlight"
   },
   {
    "claim": "The term nuclear winter comes from the 1983 Science paper by Turco, Toon, Ackerman, Pollack and Sagan; scientists in the early 1980s first modelled it.",
@@ -229,10 +233,10 @@
    ],
    "status": "fact",
    "sources": [
-    "https://eos.org/articles/nuclear-winter-may-bring-a-decade-of-destruction",
+    "https://climate.envsci.rutgers.edu/pdf/CoupeNWjgr.pdf",
     "https://www.lsu.edu/mediacenter/news/2022/07/07docs_harrison_aguadvances.php"
    ],
-   "quote": "They found that after simulated nuclear blasts, almost the entire Northern Hemisphere was engulfed in stratospheric soot within the first week. In 2 weeks, soot had invaded the Southern Hemisphere."
+   "quote": "After a week, soot can be found throughout most of the Northern Hemisphere (NH), and after 2 weeks it drifts into the Southern Hemisphere."
   },
   {
    "claim": "Cheryl Harrison (LSU): once the smoke is in the upper atmosphere it spreads globally and affects everyone.",
@@ -287,7 +291,7 @@
    "quote": "the maximum average 2 m air temperature reductions range from 1.5 °C (5 Tg soot injection) to 14.8 °C (150 Tg soot injection), peaking within 1–2 years after the war, with temperature reduction lasting for more than 10 years"
   },
   {
-   "claim": "The cooling also cuts rain over summer monsoon regions; in the large-war model monsoons weakened or disappeared.",
+   "claim": "The cooling also cuts rain over summer monsoon regions; the water cycle becomes far less active.",
    "beats": [
     38,
     39,
@@ -296,22 +300,23 @@
    "status": "fact",
    "sources": [
     "https://www.nature.com/articles/s43016-022-00573-0",
-    "https://eos.org/articles/nuclear-winter-may-bring-a-decade-of-destruction"
+    "https://climate.envsci.rutgers.edu/pdf/CoupeNWjgr.pdf"
    ],
    "quote": "The cooling also reduces precipitation over summer monsoon regions."
   },
   {
-   "claim": "In the large-war model the growing season fell by 90% in many mid-latitude regions (100 days to 10 days is our picture of 90%).",
+   "claim": "In the large-war model the growing season fell by nearly 90% in some areas (100 days to 10 days is our picture of 90%).",
    "beats": [
     41,
     42
    ],
    "status": "fact",
    "sources": [
-    "https://eos.org/articles/nuclear-winter-may-bring-a-decade-of-destruction",
-    "https://www.rutgers.edu/news/nuclear-war-would-cause-global-famine-and-kill-billions-rutgers-led-study-finds"
+    "https://www.rutgers.edu/news/nuclear-winter-would-threaten-nearly-everyone-earth",
+    "https://climate.envsci.rutgers.edu/pdf/CoupeNWjgr.pdf",
+    "https://www.sciencedaily.com/releases/2019/08/190828080543.htm"
    ],
-   "quote": "a 90% reduction in the growing season across many parts of the midlatitudes"
+   "quote": "with the growing season slashed by nearly 90 percent in some areas"
   },
   {
    "claim": "Mount Tambora erupted from April 1815, the largest volcanic explosion in recorded history; its fine particles reached the stratosphere and spread worldwide.",
@@ -381,16 +386,27 @@
    "quote": "House-bound in miserable weather on the shores of Lake Geneva, Switzerland, eighteen-year-old Mary Shelley told a horror story that became the genesis of Frankenstein"
   },
   {
-   "claim": "Volcanic sulfate lasts 1-2 years in the stratosphere; nuclear soot up to a decade; Tambora's cooling was smaller than any of the war scenarios.",
+   "claim": "Big volcanic clouds last about a year; the soot declines gradually over a decade.",
    "beats": [
     59,
-    60,
     58
    ],
    "status": "fact",
    "sources": [
-    "https://eos.org/articles/nuclear-winter-may-bring-a-decade-of-destruction",
+    "https://climate.envsci.rutgers.edu/pdf/CoupeNWjgr.pdf",
     "https://www.nature.com/articles/s43016-022-00573-0"
+   ],
+   "quote": "produce clouds with lifetimes of about 1 year"
+  },
+  {
+   "claim": "Tambora's cooling was smaller than in any of the war scenarios.",
+   "beats": [
+    60
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.nature.com/articles/s43016-022-00573-0",
+    "https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer"
    ],
    "quote": "Even though the temperature changes were smaller than modelled in any of the nuclear war scenarios here"
   },
@@ -574,32 +590,30 @@
    "status": "disputed",
    "sources": [
     "https://www.osti.gov/biblio/1422919-climate-impact-regional-nuclear-weapons-exchange-improved-assessment-based-detailed-source-calculations",
-    "https://eos.org/articles/nuclear-winter-may-bring-a-decade-of-destruction"
+    "https://www.armscontrol.org/index%2Ephp/node/14913"
    ],
    "quote": "None of the simulations produced a nuclear winter effect."
   },
   {
-   "claim": "Jon Reisner said the climate impact is still unresolved, and that the direct impacts cannot be downplayed.",
+   "claim": "The Los Alamos team concluded that significant global cooling from a limited exchange is highly unlikely.",
    "beats": [
-    107,
-    108
+    107
    ],
-   "status": "fact",
+   "status": "disputed",
    "sources": [
-    "https://eos.org/articles/nuclear-winter-may-bring-a-decade-of-destruction",
     "https://www.osti.gov/biblio/1422919-climate-impact-regional-nuclear-weapons-exchange-improved-assessment-based-detailed-source-calculations",
     "https://www.armscontrol.org/index%2Ephp/node/14913"
    ],
-   "quote": "“The impact on climate from a nuclear exchange is still an unresolved issue,” Reisner said."
+   "quote": "the probability of significant global cooling from a limited exchange scenario as envisioned in the previous studies is highly unlikely"
   },
   {
    "claim": "The US National Academies' 2025 report found too many uncertainties; studies agree that soot lofted high would cool the world but conflict on whether it gets that high.",
    "beats": [
+    108,
     109,
     110,
     111,
-    112,
-    113
+    112
    ],
    "status": "disputed",
    "sources": [
@@ -611,11 +625,11 @@
   {
    "claim": "Table 1 (largest case): about 360 million direct deaths and about 5.34 billion without food by the end of Year 2 (about 15 times more; our arithmetic); smallest case 27 million and 255 million (about 10 times).",
    "beats": [
+    115,
     116,
     117,
     118,
-    119,
-    120
+    119
    ],
    "status": "fact",
    "sources": [
@@ -628,9 +642,9 @@
   {
    "claim": "In a mid-size case, mid- and high-latitude nations lose 30-86% of calories, lower-latitude ones such as India less than 10%.",
    "beats": [
+    121,
     122,
-    123,
-    124
+    123
    ],
    "status": "fact",
    "sources": [
@@ -642,9 +656,9 @@
   {
    "claim": "Crop losses would be worst in big grain exporters, which could stop exports and cut off import-dependent countries.",
    "beats": [
+    124,
     125,
-    126,
-    127
+    126
    ],
    "status": "fact",
    "sources": [
@@ -656,8 +670,8 @@
   {
    "claim": "Alan Robock: the data tell us we must prevent a nuclear war from ever happening; he says such studies helped end the arms race of the 1980s.",
    "beats": [
-    129,
-    130
+    128,
+    129
    ],
    "status": "fact",
    "sources": [
@@ -688,8 +702,8 @@
    "comment": "చీకటి కంటే ఎండే ప్రమాదం అవుతుందని మీరు ఊహించారా?"
   },
   {
-   "from": 114,
-   "to": 121,
+   "from": 113,
+   "to": 120,
    "title": "యుద్ధం తర్వాత అసలు ప్రమాదం మంటలు కాదు! | World War 3 Telugu",
    "comment": "అసలు దెబ్బ ఆకలి అని మీకు ముందే అనిపించిందా?"
   }
@@ -720,8 +734,8 @@
    "comment": "ఏ టీమ్ లెక్క నిజమని మీకు అనిపిస్తోంది?"
   },
   {
-   "from": 122,
-   "to": 127,
+   "from": 121,
+   "to": 126,
    "title": "చల్లని దేశాలకే ఎక్కువ దెబ్బ, మరి మనం? | World War 3 Food Telugu",
    "comment": "మన పొలాలు బతికినా, మనం సేఫ్ అంటారా?"
   }
@@ -937,7 +951,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ]
@@ -1083,12 +1097,12 @@
       "setting": "the Earth seen from very high above, a thin blue band of air at the edge, clouds below",
       "weather": "no weather up here, still",
       "light": "hard sunlight from one side, steady to the end",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "natural blue, white and grey, realistic satellite photo look",
       "details": "dark specks, bright cloud tops, thin blue air",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     },
     {
      "still": {
@@ -1111,14 +1125,14 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     }
    ]
   },
   {
-   "narration": "మేఘాలు దాటి, వర్షం అందని ఎత్తుకి చేరుతుంది. అక్కడ ఏళ్ల తరబడి ఉంటుంది.",
-   "narration_roman": "Meghaalu dhaati, varsham andhani etthuki cheruthundhi. Akkada ella tharabadi untundhi.",
+   "narration": "మేఘాలు దాటి, వర్షం అందని ఎత్తుకి చేరుతుంది. అక్కడ నెలలు, ఏళ్ల తరబడి ఉంటుంది.",
+   "narration_roman": "Meghaalu dhaati, varsham andhani etthuki cheruthundhi. Akkada nelalu, ella tharabadi untundhi.",
    "chapter": 0,
    "search": "File:Australian bushfires as viewed from the ISS.jpg",
    "visual_type": "ai_image",
@@ -1126,14 +1140,14 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "Nuclear winter may bring a decade of destruction",
-     "source": "Eos (AGU), 27 September 2019: https://eos.org/articles/nuclear-winter-may-bring-a-decade-of-destruction",
-     "headline": "ABOVE THE RAIN",
+     "title": "Nuclear Winter Would Threaten Nearly Everyone on Earth",
+     "source": "Rutgers University, 27 August 2019: https://www.rutgers.edu/news/nuclear-winter-would-threaten-nearly-everyone-earth",
+     "headline": "MONTHS TO YEARS",
      "paragraphs": [
-      "Coupe said that once black carbon is in the stratosphere, it can last for years, triggering a long-term, global climate response."
+      "Such a war could send 150 million tons of black smoke from fires in cities and industrial areas into the lower and upper atmosphere, where it could linger for months to years and block sunlight."
      ],
      "highlight": [
-      "once black carbon is in the stratosphere, it can last for years"
+      "where it could linger for months to years and block sunlight"
      ]
     }
    }
@@ -1224,12 +1238,12 @@
       "setting": "the Earth seen from very high above, a thin blue band of air at the edge, clouds below",
       "weather": "no weather up here, still",
       "light": "hard sunlight from one side, steady to the end",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "natural blue, white and grey, realistic satellite photo look",
       "details": "brown-grey smoke, blue hills, no flames visible",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1302,7 +1316,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "pick": 1
     }
    ]
@@ -1323,12 +1337,12 @@
       "setting": "the Earth seen from very high above, a thin blue band of air at the edge, clouds below",
       "weather": "no weather up here, still",
       "light": "hard sunlight from one side, steady to the end",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "natural blue, white and grey, realistic satellite photo look",
       "details": "faint brown streak over blue ocean and white clouds",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1358,8 +1372,8 @@
    ]
   },
   {
-   "narration": "పెద్ద యుద్ధం మోడల్‌లో, మొదటి వారంలోనే, భూమి ఉత్తర భాగాన్ని పొగ కమ్మేసింది.",
-   "narration_roman": "Pedda yuddham model lo, modhati vaaramlone, bhoomi utthara bhaagaanni poga kammesindhi.",
+   "narration": "పెద్ద యుద్ధం మోడల్‌లో, ఒక్క వారంలోనే, భూమి ఉత్తర భాగంలో చాలా వరకు పొగ పాకింది.",
+   "narration_roman": "Pedda yuddham model lo, okka vaaramlone, bhoomi utthara bhaagamlo chaalaa varaku poga paakindhi.",
    "chapter": 0,
    "search": "File:Australian bushfires as viewed from the ISS.jpg",
    "visual_type": "ai_image",
@@ -1478,7 +1492,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ]
@@ -1499,12 +1513,12 @@
       "setting": "flat green paddy fields of the Godavari delta in Andhra Pradesh, rows of tall palm trees, a small canal, a few tiled village houses far away",
       "weather": "still air, a thin grey haze over everything",
       "light": "dim flat noon light, a small pale orange sun behind haze, steady to the end",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
       "grade": "muted greens and greys, natural realistic photograph",
       "details": "rusty metal rim, a red needle, grey haze behind",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1536,7 +1550,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -1582,7 +1596,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ]
@@ -1666,12 +1680,12 @@
       "setting": "flat green paddy fields of the Godavari delta in Andhra Pradesh, rows of tall palm trees, a small canal, a few tiled village houses far away",
       "weather": "still air, a thin grey haze over everything",
       "light": "dim flat noon light, a small pale orange sun behind haze, steady to the end",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "muted greens and greys, natural realistic photograph",
       "details": "thin seedlings, muddy water, a bamboo stick",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ]
   },
@@ -1774,8 +1788,8 @@
    }
   },
   {
-   "narration": "పెద్ద యుద్ధం మోడల్‌లో, మాన్సూన్‌లు బలహీనపడ్డాయి. కొన్ని చోట్ల మాయమయ్యాయి కూడా.",
-   "narration_roman": "Pedda yuddham model lo, monsoonlu balaheenapaddaayi. Konni chotla maayamayyaayi kooda.",
+   "narration": "పెద్ద యుద్ధం మోడల్స్‌లో, భూమి నీటి చక్రమే నెమ్మదిస్తుంది. వేసవి మాన్సూన్ వర్షం తగ్గుతుంది.",
+   "narration_roman": "Pedda yuddham models lo, bhoomi neeti chakrame nemmadhisthundhi. Vesavi monsoon varsham thagguthundhi.",
    "chapter": 1,
    "search": "File:Dowleswaram Barrage.jpg",
    "visual_type": "ai_image",
@@ -1792,8 +1806,8 @@
    ]
   },
   {
-   "narration": "ఉత్తర దేశాల్లో చాలా చోట్ల, పంట పండే కాలం తొంభై శాతం తగ్గింది.",
-   "narration_roman": "Utthara dheshaallo chaalaa chotla, panta pande kaalam thombhai shaatham thaggindhi.",
+   "narration": "ఉత్తర దేశాల్లో కొన్ని చోట్ల, పంట పండే కాలం దాదాపు తొంభై శాతం తగ్గింది.",
+   "narration_roman": "Utthara dheshaallo konni chotla, panta pande kaalam dhaadhaapu thombhai shaatham thaggindhi.",
    "chapter": 1,
    "search": "File:Feuilles-avec-glace-leaves-with-ice-1.jpg",
    "visual_type": "ai_image",
@@ -1807,12 +1821,12 @@
       "setting": "a flat wheat plain in a cold northern country with a wooden barn",
       "weather": "cold still air, frost",
       "light": "weak grey daylight",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "cold grey and pale gold, realistic photograph",
       "details": "frosted stalks, grey sky, a lone barn",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "callout": "-90%"
@@ -1898,19 +1912,19 @@
       "setting": "flat green paddy fields of the Godavari delta in Andhra Pradesh, rows of tall palm trees, a small canal, a few tiled village houses far away",
       "weather": "still air, a thin grey haze over everything",
       "light": "dim flat noon light, a small pale orange sun behind haze, steady to the end",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "muted greens and greys, natural realistic photograph",
       "details": "mud on the fingers, pale green shoots, cold water",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     },
     {
      "search": "File:Paddy crop near Malkapuram, Eluru.jpg#35",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     }
    ]
@@ -2045,7 +2059,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
@@ -2067,12 +2081,12 @@
       "setting": "a small wooden farmhouse and a stone wall beside a field in New England in 1816, bare hills behind",
       "weather": "cold grey summer day, light frost on the ground",
       "light": "flat grey daylight",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "faded muted colours like an old painting turned into a photograph, soft grain",
       "details": "white snow on green blades, grey sky",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2114,12 +2128,12 @@
       "setting": "a small wooden farmhouse and a stone wall beside a field in New England in 1816, bare hills behind",
       "weather": "cold grey summer day, light frost on the ground",
       "light": "flat grey daylight",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
       "grade": "faded muted colours like an old painting turned into a photograph, soft grain",
       "details": "frost on brown leaves, a wooden fence, grey sky",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     },
     {
      "still": {
@@ -2279,18 +2293,18 @@
       "setting": "the Earth seen from very high above, a thin blue band of air at the edge, clouds below",
       "weather": "no weather up here, still",
       "light": "hard sunlight from one side, steady to the end",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "natural blue, white and grey, realistic satellite photo look",
       "details": "grey veil, dark water, thin blue air",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
   {
-   "narration": "తేడా ఇదే. అగ్నిపర్వతం బూడిద ఒకటి రెండేళ్లు. ఈ మసి అయితే, పదేళ్ల దాకా.",
-   "narration_roman": "Thedaa idhe. Agniparvatham boodidha okati rendellu. Ee masi aithe, padhella dhaakaa.",
+   "narration": "తేడా ఇదే. పెద్ద అగ్నిపర్వతం మేఘం దాదాపు ఒక ఏడాది. ఈ మసి మాత్రం, పదేళ్ల పాటు నెమ్మదిగా తగ్గుతుంది.",
+   "narration_roman": "Thedaa idhe. Pedda agniparvatham megham dhaadhaapu oka edaadhi. Ee masi maathram, padhella paatu nemmadhigaa thagguthundhi.",
    "chapter": 2,
    "search": "File:Caldera Mt Tambora Sumbawa Indonesia.jpg",
    "visual_type": "ai_image",
@@ -2298,15 +2312,15 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "Nuclear winter may bring a decade of destruction",
-     "source": "Eos (AGU), 27 September 2019: https://eos.org/articles/nuclear-winter-may-bring-a-decade-of-destruction",
-     "headline": "UP TO A DECADE",
+     "title": "Coupe et al. 2019, Nuclear winter responses to nuclear war between the United States and Russia",
+     "source": "J. Geophys. Res. Atmos. (2019), Rutgers copy: https://climate.envsci.rutgers.edu/pdf/CoupeNWjgr.pdf",
+     "headline": "A YEAR, OR A DECADE",
      "paragraphs": [
-      "“Volcanoes produce sulfate aerosols that don’t absorb much radiation,” he said, and “because they don’t absorb as much, their lifetime is somewhere between 1 and 2 years.”",
-      "Comparatively, he said their research shows nuclear-produced soot lasts up to a decade."
+      "Simulations of volcanic clouds including particle growth show that large volcanic eruptions, such as that of Mt. Pinatubo with 35 Tg of sulfate aerosols, produce clouds with lifetimes of about 1 year, as observed",
+      "The initial injection of soot is followed by a gradual decline over the course of a decade."
      ],
      "highlight": [
-      "nuclear-produced soot lasts up to a decade"
+      "The initial injection of soot is followed by a gradual decline over the course of a decade."
      ]
     }
    }
@@ -2327,12 +2341,12 @@
       "setting": "a quiet university office at night, a desk with printed climate maps, a computer screen with plain coloured bands of a world map",
       "weather": "still air indoors, rain on the window",
       "light": "one desk lamp and soft screen light",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "warm amber and deep blue, documentary look",
       "details": "papers, a pencil, the lamp light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -2398,7 +2412,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ]
@@ -2441,12 +2455,12 @@
       "setting": "flat green paddy fields of the Godavari delta in Andhra Pradesh, rows of tall palm trees, a small canal, a few tiled village houses far away",
       "weather": "still air, a thin grey haze over everything",
       "light": "dim flat noon light, a small pale orange sun behind haze, steady to the end",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "muted greens and greys, natural realistic photograph",
       "details": "thin short stalks, a small bundle, grey light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "callout": "YEAR 2"
@@ -2503,12 +2517,12 @@
       "setting": "a large old grain warehouse in Andhra Pradesh, high tin roof, long stacks of white jute sacks",
       "weather": "still dusty air",
       "light": "thin beams of grey daylight from high windows",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "muted beige and grey, realistic documentary photograph",
       "details": "brass weights, jute sacks behind, dust",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "callout": "-7%"
@@ -2570,12 +2584,12 @@
       "setting": "a large old grain warehouse in Andhra Pradesh, high tin roof, long stacks of white jute sacks",
       "weather": "still dusty air",
       "light": "thin beams of grey daylight from high windows",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
       "grade": "muted beige and grey, realistic documentary photograph",
       "details": "empty floor, high tin roof, grey light from windows",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "callout": "-90%"
@@ -2622,12 +2636,12 @@
       "setting": "a small town market street in coastal Andhra Pradesh with tiled roofs and wooden stalls",
       "weather": "still air, a thin grey haze over everything",
       "light": "dim flat noon light, a small pale orange sun behind haze, steady to the end",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "muted greens and greys, natural realistic photograph",
       "details": "bare tables, folded tarps, haze in the air",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -2683,12 +2697,12 @@
       "setting": "a thatched cattle shed in a Godavari delta village",
       "weather": "still air, a thin grey haze over everything",
       "light": "dim flat noon light, a small pale orange sun behind haze, steady to the end",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "muted greens and greys, natural realistic photograph",
       "details": "dry straw, a wooden post, soft grey light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2992,12 +3006,12 @@
       "setting": "a grey northern sea with flat broken sea ice drifting on dark water, low grey coast far away",
       "weather": "cold calm air, light mist over the water",
       "light": "dim grey daylight, steady to the end",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "cold blue-grey, natural realistic photograph",
       "details": "ice plates, dark cracks, low mist",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 82
@@ -3069,19 +3083,19 @@
       "setting": "a grey northern sea with flat broken sea ice drifting on dark water, low grey coast far away",
       "weather": "cold calm air, light mist over the water",
       "light": "dim grey daylight, steady to the end",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "cold blue-grey, natural realistic photograph",
       "details": "flat dark water, faint mist, no life",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     },
     {
      "search": "File:Spring Bloom Colors the Pacific Near Hokkaido.jpg#30",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
@@ -3144,7 +3158,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -3238,12 +3252,12 @@
       "setting": "the Earth seen from very high above, a thin blue band of air at the edge, clouds below",
       "weather": "no weather up here, still",
       "light": "hard sunlight from one side, steady to the end",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
       "grade": "natural blue, white and grey, realistic satellite photo look",
       "details": "a faint blue line, clouds below, black space",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "callout": "-25%",
@@ -3265,12 +3279,12 @@
       "setting": "the Earth seen from very high above, a thin blue band of air at the edge, clouds below",
       "weather": "no weather up here, still",
       "light": "hard sunlight from one side, steady to the end",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "natural blue, white and grey, realistic satellite photo look",
       "details": "dark veil, dim clouds, the sun as a small dot",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 92
@@ -3291,12 +3305,12 @@
       "setting": "the Earth seen from very high above, a thin blue band of air at the edge, clouds below",
       "weather": "no weather up here, still",
       "light": "hard sunlight from one side, steady to the end",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "natural blue, white and grey, realistic satellite photo look",
       "details": "thinning haze, brighter clouds",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 93
@@ -3317,12 +3331,12 @@
       "setting": "flat green paddy fields of the Godavari delta in Andhra Pradesh, rows of tall palm trees, a small canal, a few tiled village houses far away",
       "weather": "dry hot still air",
       "light": "harsh bright white sunlight, hard shadows",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "bleached pale colours, realistic photograph",
       "details": "cracked earth, a faded hat, white sky",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 94
@@ -3366,12 +3380,12 @@
       "setting": "flat green paddy fields of the Godavari delta in Andhra Pradesh, rows of tall palm trees, a small canal, a few tiled village houses far away",
       "weather": "still air, a thin grey haze over everything",
       "light": "harsh bright white sunlight",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "muted greens and greys, natural realistic photograph",
       "details": "white sky, dry bund, a towel over his head",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 96
@@ -3418,12 +3432,12 @@
       "setting": "a quiet university office at night, a desk with printed climate maps, a computer screen with plain coloured bands of a world map",
       "weather": "still air indoors, rain on the window",
       "light": "one desk lamp and soft screen light",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
       "grade": "warm amber and deep blue, documentary look",
       "details": "the screen glow, a coffee cup, papers",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 98
@@ -3471,12 +3485,12 @@
       "setting": "a quiet university office at night, a desk with printed climate maps, a computer screen with plain coloured bands of a world map",
       "weather": "still air indoors, rain on the window",
       "light": "one desk lamp and soft screen light",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "warm amber and deep blue, documentary look",
       "details": "grey swirling plume, no flames, no text",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 100
@@ -3520,12 +3534,12 @@
       "setting": "flat green paddy fields of the Godavari delta in Andhra Pradesh, rows of tall palm trees, a small canal, a few tiled village houses far away",
       "weather": "heavy rain",
       "light": "dim grey storm light",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "muted greens and greys, natural realistic photograph",
       "details": "rain streaks, dark clouds, wet fields",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 102
@@ -3547,19 +3561,19 @@
       "setting": "flat green paddy fields of the Godavari delta in Andhra Pradesh, rows of tall palm trees, a small canal, a few tiled village houses far away",
       "weather": "mild cloudy day",
       "light": "normal soft daylight",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "muted greens and greys, natural realistic photograph",
       "details": "green rice, palm trees, soft clouds",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 103
   },
   {
-   "narration": "ఆ ల్యాబ్ సైంటిస్ట్ జాన్ రైస్నర్ ఇంకో మాట కూడా అన్నారు. ఈ ప్రశ్న ఇంకా తేలలేదు అని.",
-   "narration_roman": "Aa lab scientist Jon Reisner inko maata kooda annaaru. Ee prashna inkaa thelaledhu ani.",
+   "narration": "వాళ్ళ ముగింపు? చిన్న యుద్ధంతో ప్రపంచం బాగా చల్లబడటం, చాలా అరుదు అని.",
+   "narration_roman": "Vaalla mugimpu? Chinna yuddhamtho prapancham baagaa challabadatam, chaalaa arudhu ani.",
    "chapter": 5,
    "search": "File:Picture of a pyro-cumulonimbus taken from a commercial airliner.jpg",
    "visual_type": "ai_image",
@@ -3567,44 +3581,18 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "Nuclear winter may bring a decade of destruction",
-     "source": "Eos (AGU), 27 September 2019: https://eos.org/articles/nuclear-winter-may-bring-a-decade-of-destruction",
-     "headline": "STILL UNRESOLVED",
+     "title": "Climate impact of a regional nuclear weapons exchange: An improved assessment based on detailed source calculations",
+     "source": "Reisner et al., J. Geophys. Res. Atmos. (2018), OSTI 1422919: https://www.osti.gov/biblio/1422919-climate-impact-regional-nuclear-weapons-exchange-improved-assessment-based-detailed-source-calculations",
+     "headline": "HIGHLY UNLIKELY",
      "paragraphs": [
-      "“The impact on climate from a nuclear exchange is still an unresolved issue,” Reisner said."
+      "Lastly, our analysis demonstrates that the probability of significant global cooling from a limited exchange scenario as envisioned in the previous studies is highly unlikely, a conclusion supported by examination of natural analogs, such as large forest fires and volcanic eruptions."
      ],
      "highlight": [
-      "still an unresolved issue"
+      "is highly unlikely"
      ]
     }
    },
    "seed_beat": 104
-  },
-  {
-   "narration": "కానీ ఆయనే అన్నారు, నేరుగా జరిగే నష్టాన్ని మాత్రం తక్కువ చేసి చూడలేం.",
-   "narration_roman": "Kaani aayane annaaru, neerugaa jarige nashtaanni maathram thakkuva chesi choodalem.",
-   "chapter": 5,
-   "search": "File:SmokeCeilingInLochcarron.jpg",
-   "visual_type": "ai_image",
-   "visual": "real archive picture: File:SmokeCeilingInLochcarron.jpg",
-   "shots": [
-    {
-     "still": {
-      "subject": "a scientist's desk with an open notebook and a closed laptop, rain on the window",
-      "moment": "the direct harm can't be downplayed",
-      "people": "one adult scientist in a sweater seen only from behind, face not visible",
-      "setting": "a quiet university office at night, a desk with printed climate maps, a computer screen with plain coloured bands of a world map",
-      "weather": "still air indoors, rain on the window",
-      "light": "one desk lamp and soft screen light",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
-      "grade": "warm amber and deep blue, documentary look",
-      "details": "a pen on the notebook, lamp light",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
-     },
-     "motion": "pan_left"
-    }
-   ],
-   "seed_beat": 105
   },
   {
    "narration": "టూ థౌజండ్ ట్వంటీ ఫైవ్‌లో, అమెరికా నేషనల్ అకాడమీస్, ఈ స్టడీలన్నీ కలిపి చదివింది.",
@@ -3627,11 +3615,11 @@
       "details": "stacks of reports, reading lamps, tall shelves",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "callout": "2025",
-   "seed_beat": 106
+   "seed_beat": 105
   },
   {
    "narration": "వాళ్ళ తీర్పు? తెలియనివి ఇంకా చాలా ఉన్నాయి.",
@@ -3654,7 +3642,7 @@
      ]
     }
    },
-   "seed_beat": 107
+   "seed_beat": 106
   },
   {
    "narration": "కానీ ఒక్క దాంట్లో అందరూ ఒప్పుకున్నారు. మసి అంత పైకి చేరితే, ప్రపంచం బాగా చల్లబడుతుంది.",
@@ -3672,15 +3660,15 @@
       "setting": "the Earth seen from very high above, a thin blue band of air at the edge, clouds below",
       "weather": "no weather up here, still",
       "light": "hard sunlight from one side, steady to the end",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "natural blue, white and grey, realistic satellite photo look",
       "details": "dark veil, dimmed clouds, thin blue edge",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
-   "seed_beat": 108
+   "seed_beat": 107
   },
   {
    "narration": "గొడవంతా ఒకే ప్రశ్న మీద. ఎంత మసి, ఎంత ఎత్తుకి?",
@@ -3704,7 +3692,7 @@
      ]
     }
    },
-   "seed_beat": 109
+   "seed_beat": 108
   },
   {
    "narration": "ఆ జవాబు, ఇప్పటికీ ఎవరికీ పక్కాగా తెలియదు.",
@@ -3722,15 +3710,15 @@
       "setting": "a quiet university office at night, a desk with printed climate maps, a computer screen with plain coloured bands of a world map",
       "weather": "still air indoors, rain on the window",
       "light": "one desk lamp and soft screen light",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
       "grade": "warm amber and deep blue, documentary look",
       "details": "two reports, a cold cup of tea, rain on the window",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
-   "seed_beat": 110
+   "seed_beat": 109
   },
   {
    "narration": "యుద్ధం తర్వాత ఎక్కువ మందిని తీసుకెళ్ళేది మంటలా? కాదు అంటోంది ఈ స్టడీ.",
@@ -3748,23 +3736,23 @@
       "setting": "flat green paddy fields of the Godavari delta in Andhra Pradesh, rows of tall palm trees, a small canal, a few tiled village houses far away",
       "weather": "still air, a thin grey haze over everything",
       "light": "dim flat noon light, a small pale orange sun behind haze, steady to the end",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "muted greens and greys, natural realistic photograph",
       "details": "bare field, palm trees, dim dusk light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     },
     {
      "search": "File:Aerial view of Godavari River near Ayodhyalanka, Konaseema, Andhra Pradesh.jpg#30",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
-   "seed_beat": 111
+   "seed_beat": 110
   },
   {
    "narration": "అందులో ఒక టేబుల్ ఉంది. రెండు సంఖ్యలు, పక్కపక్కనే.",
@@ -3782,15 +3770,15 @@
       "setting": "a quiet university office at night, a desk with printed climate maps, a computer screen with plain coloured bands of a world map",
       "weather": "still air indoors, rain on the window",
       "light": "one desk lamp and soft screen light",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "warm amber and deep blue, documentary look",
       "details": "blurred columns, a red pencil mark",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
-   "seed_beat": 112
+   "seed_beat": 111
   },
   {
    "narration": "పెద్ద యుద్ధంలో నేరుగా చనిపోయేవాళ్ళు, దాదాపు ముప్పై ఆరు కోట్ల మంది అని వాళ్ళ అంచనా.",
@@ -3808,16 +3796,16 @@
       "setting": "an ordinary Indian city street with closed shops and power lines",
       "weather": "still air, a thin grey haze over everything",
       "light": "dim flat noon light, a small pale orange sun behind haze, steady to the end",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "muted greens and greys, natural realistic photograph",
       "details": "closed shutters, a quiet road, haze",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "callout": "360 million",
-   "seed_beat": 113
+   "seed_beat": 112
   },
   {
    "narration": "రెండో సంవత్సరం చివరికి, తిండి దొరకని వాళ్ళు... ఐదు వందల ముప్పై కోట్లకు పైగా.",
@@ -3845,7 +3833,7 @@
      ]
     }
    },
-   "seed_beat": 114
+   "seed_beat": 113
   },
   {
    "narration": "అంటే, మంటల కంటే దాదాపు పదిహేను రెట్లు ఎక్కువ మంది ప్రాణాలు, ఆకలిలో.",
@@ -3863,16 +3851,16 @@
       "setting": "a large old grain warehouse in Andhra Pradesh, high tin roof, long stacks of white jute sacks",
       "weather": "still dusty air",
       "light": "thin beams of grey daylight from high windows",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "muted beige and grey, realistic documentary photograph",
       "details": "bare steel, a few grains, a small light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "callout": "~15x",
-   "seed_beat": 115
+   "seed_beat": 114
   },
   {
    "narration": "చిన్న యుద్ధం లెక్కలో కూడా, ఆ తేడా దాదాపు పది రెట్లు.",
@@ -3890,15 +3878,15 @@
       "setting": "a large old grain warehouse in Andhra Pradesh, high tin roof, long stacks of white jute sacks",
       "weather": "still dusty air",
       "light": "thin beams of grey daylight from high windows",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
       "grade": "muted beige and grey, realistic documentary photograph",
       "details": "slumped sacks, a broom, dust in the air",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
-   "seed_beat": 116
+   "seed_beat": 115
   },
   {
    "narration": "అంటే, అసలు దెబ్బ కొట్టేది మంట కాదు. ఖాళీ కంచం.",
@@ -3922,10 +3910,10 @@
       "details": "a clean plate, no food, a lamp flame",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
-   "seed_beat": 117
+   "seed_beat": 116
   },
   {
    "narration": "మరి మన పొలాల సంగతేంటి? ఇక్కడే ఇంకో ట్విస్ట్ ఉంది.",
@@ -3943,23 +3931,23 @@
       "setting": "flat green paddy fields of the Godavari delta in Andhra Pradesh, rows of tall palm trees, a small canal, a few tiled village houses far away",
       "weather": "still air, a thin grey haze over everything",
       "light": "dim flat noon light, a small pale orange sun behind haze, steady to the end",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "muted greens and greys, natural realistic photograph",
       "details": "rice rows, a canal, palm trunks",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     },
     {
      "search": "File:Crop fields in Yeditha village.jpg#45",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
-   "seed_beat": 118
+   "seed_beat": 117
   },
   {
    "narration": "ఒక మధ్యస్థ యుద్ధం లెక్క చూడండి. చల్లని ఉత్తర దేశాల్లో, తిండి ముప్పై నుంచి ఎనభై ఆరు శాతం తగ్గింది.",
@@ -3977,16 +3965,16 @@
       "setting": "a cold northern farm by a frozen sea",
       "weather": "cold calm air, light mist over the water",
       "light": "dim grey daylight, steady to the end",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "cold blue-grey, natural realistic photograph",
       "details": "snow on the stalks, a frozen shore",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "callout": "-30% to -86%",
-   "seed_beat": 119
+   "seed_beat": 118
   },
   {
    "narration": "కానీ భూమధ్యరేఖకి దగ్గరగా ఉన్న ఇండియా లాంటి దేశాల్లో, పది శాతం కంటే తక్కువ!",
@@ -4010,7 +3998,7 @@
      ]
     }
    },
-   "seed_beat": 120
+   "seed_beat": 119
   },
   {
    "narration": "వేడి నేల, కొంత కాపాడుతుంది. కానీ ఇది ఇక్కడితో ఆగలేదు.",
@@ -4028,15 +4016,15 @@
       "setting": "flat green paddy fields of the Godavari delta in Andhra Pradesh, rows of tall palm trees, a small canal, a few tiled village houses far away",
       "weather": "still air, a thin grey haze over everything",
       "light": "soft warm daylight through thin haze",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "muted greens and greys, natural realistic photograph",
       "details": "green rice, a little warmth in the light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
-   "seed_beat": 121
+   "seed_beat": 120
   },
   {
    "narration": "ధాన్యం ఎక్కువ అమ్మే ఉత్తర దేశాలే ఎక్కువ దెబ్బ తింటాయి. అవి అమ్మకాలు ఆపేయొచ్చు.",
@@ -4051,11 +4039,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
-   "seed_beat": 122
+   "seed_beat": 121
   },
   {
    "narration": "అప్పుడు దిగుమతుల మీద బతికే దేశాలకి, తిండి దారే మూసుకుపోతుంది.",
@@ -4078,7 +4066,7 @@
      ]
     }
    },
-   "seed_beat": 123
+   "seed_beat": 122
   },
   {
    "narration": "అంటే, ఏ ఒక్క ఊరూ ఒంటరి కాదు. పొగలాగే, ఆకలి కూడా అందరిదీ.",
@@ -4096,15 +4084,15 @@
       "setting": "flat green paddy fields of the Godavari delta in Andhra Pradesh, rows of tall palm trees, a small canal, a few tiled village houses far away",
       "weather": "still air, a thin grey haze over everything",
       "light": "dim flat noon light, a small pale orange sun behind haze, steady to the end",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "muted greens and greys, natural realistic photograph",
       "details": "dusty road, palm trees, haze",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
-   "seed_beat": 124
+   "seed_beat": 123
   },
   {
    "narration": "మరి ఈ స్టడీలు ఎందుకు చేశారు? భయపెట్టడానికి కాదు.",
@@ -4122,15 +4110,15 @@
       "setting": "a quiet university office at night, a desk with printed climate maps, a computer screen with plain coloured bands of a world map",
       "weather": "still air indoors, rain on the window",
       "light": "one desk lamp and soft screen light",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
       "grade": "warm amber and deep blue, documentary look",
       "details": "papers, a lamp, a pencil",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
-   "seed_beat": 125
+   "seed_beat": 124
   },
   {
    "narration": "అలన్ రోబక్ అనే సైంటిస్ట్ మాట ఒక్కటే. అలాంటి యుద్ధం, ఎప్పటికీ జరగకూడదు.",
@@ -4153,7 +4141,7 @@
      ]
     }
    },
-   "seed_beat": 126
+   "seed_beat": 125
   },
   {
    "narration": "ఎయిటీస్‌లో ఇలాంటి స్టడీలే, ఆయుధాల పోటీ ఆగడానికి ఒక కారణం అయ్యాయని ఆయన చెప్తారు.",
@@ -4171,15 +4159,15 @@
       "setting": "a quiet university office at night, a desk with printed climate maps, a computer screen with plain coloured bands of a world map",
       "weather": "still air indoors, rain on the window",
       "light": "one desk lamp and soft screen light",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "warm amber and deep blue, documentary look",
       "details": "folded printouts, paper maps, a desk lamp",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
-   "seed_beat": 127
+   "seed_beat": 126
   },
   {
    "narration": "సత్యం పొలం మీద, మామూలు ఎండ. ఈ కథ ఎప్పటికీ ఊహగానే ఉండాలి.",
@@ -4202,7 +4190,7 @@
       "details": "shining water between rice rows, blue sky, white clouds",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "clip": {
       "t0": "green paddy fields shine under a bright clear sky, palm trees stand still.",
       "t1": "a light breeze moves across the rice in soft waves.",
@@ -4219,11 +4207,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
-   "seed_beat": 128
+   "seed_beat": 127
   },
   {
    "narration": "మీరైతే ఏమంటారు? ఎంత మసి పైకి వెళ్తుందో తెలియకపోయినా, ఆ రిస్క్ తీసుకోవచ్చా?",
@@ -4241,15 +4229,15 @@
       "setting": "flat green paddy fields of the Godavari delta in Andhra Pradesh, rows of tall palm trees, a small canal, a few tiled village houses far away",
       "weather": "clear calm morning",
       "light": "soft golden sunrise light",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "muted greens and greys, natural realistic photograph",
       "details": "golden sunrise, palm trees, water in the field",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
-   "seed_beat": 129
+   "seed_beat": 128
   },
   {
    "narration": "ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -4267,23 +4255,23 @@
       "setting": "the wide Godavari river in Andhra Pradesh at sunrise",
       "weather": "clear calm morning",
       "light": "soft golden sunrise light",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "muted greens and greys, natural realistic photograph",
       "details": "golden water, a far shore, a small boat",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, weapons, soldiers, uniforms, ruins, dead bodies, blood, famous faces, crowds"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     },
     {
      "search": "File:Early morning in Godavari 02.jpg#50",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
-   "seed_beat": 130
+   "seed_beat": 129
   }
  ]
 }
