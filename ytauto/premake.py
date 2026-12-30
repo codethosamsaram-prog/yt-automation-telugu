@@ -89,7 +89,7 @@ def make(path: Path, t0: float) -> bool:
     design = board.get("thumbnail_design")
     if design and there == len(todo):        # the two pictures of the thumbnail, asked for as thumb_v3.make does
         scenes.shot(design["scene"], {}, seed=design.get("scene_seed", 1700), errors=errors, style=thumb_v3.PHOTO_STYLE)
-        scenes.shot(design["subject"], {}, seed=1800, errors=errors, style=thumb_v3.STYLES[design.get("subject_style", "photo")])
+        design.get("scene_only") or scenes.shot(design["subject"], {}, seed=1800, errors=errors, style=thumb_v3.STYLES[design.get("subject_style", "photo")])
     st = {k: scenes.stats[k] - before[k] for k in ("generated", "cached")}
     print(f"[premake] {path.name}: {st['generated']} new, {st['cached']} were there already, {there} of {len(todo)} stills ready; so far {scenes.stats['providers']}", flush=True)
     try:
