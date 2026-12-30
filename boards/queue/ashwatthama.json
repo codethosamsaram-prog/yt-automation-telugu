@@ -988,8 +988,8 @@
    }
   },
   {
-   "narration": "పుట్టగానే పేరు దొరికింది. కానీ ఇంట్లో పిల్లాడికి సరిపడా తిండి లేదు.",
-   "narration_roman": "Puttagaane peru dhorikindhi. Kaani intlo pillaadiki saripadaa thindi ledhu.",
+   "narration": "పుట్టగానే పేరు దొరికింది. కానీ ఇంట్లో పిల్లాడికి సరిపడా తిండి లేదు. ఆ పిల్లాడి ఆకలి ఎలా తీరింది?",
+   "narration_roman": "Puttagaane peru dhorikindhi. Kaani intlo pillaadiki saripadaa thindi ledhu. Aa pillaadi aakali elaa theerindhi?",
    "chapter": 1,
    "search": "Indian clay pot kitchen",
    "visual_type": "ai_image",
@@ -1897,8 +1897,8 @@
    ]
   },
   {
-   "narration": "అశ్వత్థామ మొదటి ప్రతీకారం అలా విఫలమైంది. కానీ ఆ కోపం మాత్రం చల్లారలేదు.",
-   "narration_roman": "Ashwatthaama modhati pratheekaaram alaa viphalamaindhi. Kaani aa kopam maathram challaaraledhu.",
+   "narration": "అశ్వత్థామ మొదటి ప్రతీకారం అలా విఫలమైంది. కానీ ఆ కోపం మాత్రం చల్లారలేదు. ఆ కోపం ఎవరిని కాల్చింది?",
+   "narration_roman": "Ashwatthaama modhati pratheekaaram alaa viphalamaindhi. Kaani aa kopam maathram challaaraledhu. Aa kopam evarini kaalchindhi?",
    "chapter": 2,
    "search": "Ashwatthama painting",
    "visual_type": "ai_image",
@@ -3349,8 +3349,8 @@
    "seed_beat": 97
   },
   {
-   "narration": "వ్యాసుడు ఒక భయంకర నిజం చెప్పాడు. ఈ అస్త్రాలు ఢీకొన్న చోట పన్నెండేళ్ళు వాన పడదు.",
-   "narration_roman": "Vyaasudu oka bhayankara nijam cheppaadu. Ee asthraalu dheekonna chota pannendellu vaana padadhu.",
+   "narration": "వ్యాసుడు ఒక భయంకర నిజం చెప్పాడు. ఈ అస్త్రాలు ఢీకొన్న చోట పన్నెండేళ్ళు వాన పడదు. మరి ముందు ఎవరు వెనక్కి తగ్గారు?",
+   "narration_roman": "Vyaasudu oka bhayankara nijam cheppaadu. Ee asthraalu dheekonna chota pannendellu vaana padadhu. Mari mundhu evaru venakki thaggaaru?",
    "chapter": 5,
    "search": "drought India",
    "visual_type": "ai_image",
@@ -4186,8 +4186,8 @@
    "seed_beat": 130
   },
   {
-   "narration": "ఇంకా బతికే ఉన్నాడనేది ప్రజల నమ్మకం. గ్రంథంలోని ఆ శ్లోకం చెప్పిన మాట కాదు.",
-   "narration_roman": "Inkaa bathike unnaadanedhi prajala nammakam. Granthamloni aa shlokam cheppina maata kaadhu.",
+   "narration": "ఇంకా బతికే ఉన్నాడనేది ప్రజల నమ్మకం. గ్రంథంలోని ఆ శ్లోకం చెప్పిన మాట కాదు. మరి ఆ నమ్మకం ఎక్కడ పుట్టింది?",
+   "narration_roman": "Inkaa bathike unnaadanedhi prajala nammakam. Granthamloni aa shlokam cheppina maata kaadhu. Mari aa nammakam ekkada puttindhi?",
    "chapter": 7,
    "search": "Asirgarh fort",
    "visual_type": "ai_image",

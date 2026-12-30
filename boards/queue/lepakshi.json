@@ -2241,8 +2241,8 @@
    ]
   },
   {
-   "narration": "అంటే గుడి కట్టిన మనిషి, ఇప్పటికీ ఆ పైకప్పు మీదే ఉన్నాడు.",
-   "narration_roman": "Ante gudi kattina manishi, ippatikii aa paikappu meedhe unnaadu.",
+   "narration": "అంటే గుడి కట్టిన మనిషి, ఇప్పటికీ ఆ పైకప్పు మీదే ఉన్నాడు. ఆ పైకప్పు మీద ఇంకేం ఉంది?",
+   "narration_roman": "Ante gudi kattina manishi, ippatikii aa paikappu meedhe unnaadu. Aa paikappu meedha inkem undhi?",
    "chapter": 3,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",
@@ -3185,8 +3185,8 @@
    "seed_beat": 94
   },
   {
-   "narration": "ఇంత పనిని, భోజనం కోసం ఎదురుచూస్తూ ఖాళీ టైమ్‌లో చెక్కేశారని కథ!",
-   "narration_roman": "Intha panini, bhojanam kosam edhuruchuusthuu khaalii timelo chekkesaarani katha!",
+   "narration": "ఇంత పనిని, భోజనం కోసం ఎదురుచూస్తూ ఖాళీ టైమ్‌లో చెక్కేశారని కథ! అది నిజమేనా?",
+   "narration_roman": "Intha panini, bhojanam kosam edhuruchuusthuu khaalii timelo chekkesaarani katha! Adhi nijamenaa?",
    "chapter": 5,
    "search": "Lepakshi temple",
    "visual_type": "ai_image",

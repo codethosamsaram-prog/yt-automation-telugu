@@ -1100,8 +1100,8 @@
    }
   },
   {
-   "narration": "అతను ఇక్కడ చూసింది, విన్నది, అంతా ఒక పుస్తకంగా రాశాడు. దాని పేరు ఇండికా.",
-   "narration_roman": "Athanu ikkada choosindhi, vinnadhi, anthaa oka pusthakamgaa raashaadu. Dhaani peru Indica.",
+   "narration": "అతను ఇక్కడ చూసింది, విన్నది, అంతా ఒక పుస్తకంగా రాశాడు. దాని పేరు ఇండికా. ఆ పుస్తకం ఇప్పుడు ఎక్కడ ఉంది?",
+   "narration_roman": "Athanu ikkada choosindhi, vinnadhi, anthaa oka pusthakamgaa raashaadu. Dhaani peru Indica. Aa pusthakam ippudu ekkada undhi?",
    "chapter": 1,
    "search": "File:Pataliputra capital, Bihar Museum, Patna, 3rd century BCE.jpg",
    "visual_type": "ai_image",
@@ -1953,8 +1953,8 @@
    ]
   },
   {
-   "narration": "వాడెల్ తన రిపోర్ట్ లో రాసిన మాట ఇదే.",
-   "narration_roman": "Waddell thana report lo raasina maata idhe.",
+   "narration": "వాడెల్ తన రిపోర్ట్ లో రాసిన మాట ఇదే. ఆ గోడ వెనక ఎవరు ఉండేవాళ్ళు?",
+   "narration_roman": "Waddell thana report lo raasina maata idhe. Aa goda venaka evaru undevaallu?",
    "chapter": 2,
    "search": "File:Kumhrar - Patna (5).jpg",
    "visual_type": "ai_image",
@@ -2734,8 +2734,8 @@
    "seed_beat": 73
   },
   {
-   "narration": "రాయడమే తెలీదు, అంతా జ్ఞాపకం మీదే నడుస్తుంది అన్నాడు.",
-   "narration_roman": "Raayadame theleedhu, anthaa gnaapakam meedhe nadusthundhi annaadu.",
+   "narration": "రాయడమే తెలీదు, అంతా జ్ఞాపకం మీదే నడుస్తుంది అన్నాడు. అది నిజమేనా?",
+   "narration_roman": "Raayadame theleedhu, anthaa gnaapakam meedhe nadusthundhi annaadu. Adhi nijamenaa?",
    "chapter": 4,
    "search": "File:Kumhrar - Patna (13).jpg",
    "visual_type": "ai_image",
@@ -3403,8 +3403,8 @@
    "seed_beat": 99
   },
   {
-   "narration": "అంటే, ఆ కథ గ్రీకుడు కల్పించింది కాకపోవచ్చు. ఇక్కడే విన్న కథ కావచ్చు.",
-   "narration_roman": "Ante, aa katha Greekudu kalpinchindhi kaakapovachhu. Ikkade vinna katha kaavachhu.",
+   "narration": "అంటే, ఆ కథ గ్రీకుడు కల్పించింది కాకపోవచ్చు. ఇక్కడే విన్న కథ కావచ్చు. మరి అతని మాటల్లో ఏది నమ్మాలి?",
+   "narration_roman": "Ante, aa katha Greekudu kalpinchindhi kaakapovachhu. Ikkade vinna katha kaavachhu. Mari athani maatallo edhi nammaali?",
    "chapter": 5,
    "search": "File:Pataliputra capital, Bihar Museum, Patna, 3rd century BCE.jpg",
    "visual_type": "ai_image",
