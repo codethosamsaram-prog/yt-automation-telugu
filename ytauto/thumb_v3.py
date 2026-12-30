@@ -334,6 +334,14 @@ def lean(design: dict) -> dict:
     return {**design, "chips": [], "tag": "", "photos": (design.get("photos") or [])[:1], "layout": "story"}
 
 
+def lean(design: dict) -> dict:
+    """`"few_words": true` (temple videos, owner's yes 2026-12-31): the hook, the red box and ONE real photo, no chips, no tag.
+    Seven separate texts stood on each temple sample; many pieces of text go with fewer views (CLAUDE.md rule 7, LEARNED)."""
+    if not design.get("few_words"):
+        return design
+    return {**design, "chips": [], "tag": "", "photos": (design.get("photos") or [])[:1], "layout": "story"}
+
+
 TEST_FROM, WINNER = "2026-12-23", ROOT / "data" / "thumb_test.json"
 
 
@@ -355,6 +363,7 @@ def make(design: dict, work: Path, out: Path, labels: list[tuple[str, Path]] = (
     subject so the scene on the right stays open; design["scene_seed"] picks the scene.
     Raises RuntimeError when no AI image is available (the caller falls back to editor.thumbnail)."""
     from . import scenes as ai_scenes
+    design = lean(design)
     work.mkdir(parents=True, exist_ok=True)
     errs: list[str] = []
     bg = ai_scenes.shot(design["scene"], {}, seed=scene_seed or design.get("scene_seed", 1700), errors=errs, style=PHOTO_STYLE)

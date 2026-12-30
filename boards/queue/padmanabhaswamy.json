@@ -4833,8 +4833,8 @@
   }
  ],
  "thumbnail_design": {
-  "subject": "close-up photograph of a huge king cobra rearing up with its hood fully open, wet dark scales, sharp golden eyes on the viewer, mouth closed, one warm golden light from behind, whole inside the frame with empty space above and on both sides, plain dark background",
-  "scene": "real photograph of a massive ancient iron-bound vault door deep in a granite passage under a Kerala temple, one large carved serpent emblem on the door, thin blazing golden light leaking around its edges, burning oil lamps, dust in the air, wide angle",
+  "subject": "close-up photograph of a huge king cobra rearing up with its hood fully open, dark scales, eyes on the viewer, mouth closed, ordinary soft daylight, natural colours, whole inside the frame with empty space above and on both sides, plain dark background",
+  "scene": "real photograph of a massive old rusted iron double door with heavy bolts and rivets, tightly shut, in the thick granite wall of a stone passage under a Kerala temple, one small oil lamp on the floor, dust on the iron, ordinary dim light, natural colours, wide angle, plain stone wall on the right",
   "big": [
    [
     "DO NOT ",
@@ -4845,7 +4845,7 @@
     "yellow"
    ]
   ],
-  "label": "VAULT B వెనుక ఏముంది?",
+  "label": "పద్మనాభస్వామి VAULT B లో ఏముంది?",
   "tag": "PADMANABHASWAMY | KERALA",
   "chips": [
    [
@@ -4873,7 +4873,8 @@
     "title_has": "Sree Padmanabhaswamy Temple night",
     "caption": "THE TEMPLE AT NIGHT"
    }
-  ]
+  ],
+  "few_words": true
  },
  "search_te": "పద్మనాభస్వామి గుడి, బి గది రహస్యం",
  "more_shorts": [

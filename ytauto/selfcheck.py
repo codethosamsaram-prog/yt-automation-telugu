@@ -620,6 +620,9 @@ def main() -> int:
     if analytics.sum_reach(rr, by_source=True) != {"k": {"home_impressions": 400, "home_ctr": 4.5, "suggested_impressions": 7000, "suggested_ctr": 1.0}} \
             or analytics.sum_reach(rr, {"k": "20261223"}, True):
         bad.append("analytics.sum_reach mixes home page clicks with other places")
+    le = thumb_v3.lean({"few_words": True, "big": [["X", "white"]], "label": "q", "chips": [["1", "A"]], "tag": "T", "photos": [{"a": 1}, {"a": 2}]})
+    if le["chips"] or le["tag"] or le["photos"] != [{"a": 1}] or thumb_v3.lean({"chips": [1]}) != {"chips": [1]}:
+        bad.append("thumb_v3.lean must keep one photo and drop chips and tag, only with few_words")
     cl = thumb_v3.clean({"big": [["X", "white"]], "label": "q", "chips": [["1", "A"]], "tag": "T", "photos": [{}]})
     if cl["chips"] or cl["tag"] or cl["photos"] or cl["label"] != "q":
         bad.append("thumb_v3.clean must drop the small print and keep the question")
