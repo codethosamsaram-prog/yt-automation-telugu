@@ -141,7 +141,7 @@ B("records", "లివర్‌పూల్‌లో కంపెనీ రి�
 B("forced", "బలవంతపు చాకిరీ తప్ప, ఇంత లాభానికి వేరే కారణం లేదు అనుకున్నాడు.", "Balavanthapu chaakiree thappa, intha laabhaaniki vere kaaranam ledu anukunnaadu.", 1, [P(MOREL + "#18")])
 B("gang", "అతని మాటల్లో... తను ఒక హత్యని కాదు, రాజే నడిపే హంతకుల ముఠానే పట్టుకున్నాడు.", "Athani maatallo... thanu oka hathyani kaadu, raaje nadipe hanthakula mutaane pattukunnaadu.", 1, [
     S("a single lamp-lit window high in a dark stone office building on a rainy night", "the night he understood", "rain streaks, a dark street below, wet stones", "low angle, 35 mm lens", **OFFICE)], reveal=True)
-B("quit", "నైంటీన్ ఓ వన్‌లో, ఇరవై ఎనిమిదేళ్ళ మోరెల్ ఉద్యోగం మానేశాడు. చేతిలో మిగిలింది ఒక పెన్ను.", "Nineteen O one lo, iravai enimidella Morel udyogam maanesaadu. Chethilo migilindi oka pennu.", 1, [
+B("quit", "అప్పటి నుంచి మోరెల్ చేతిలో ఆయుధం ఒక్కటే. ఒక పెన్ను, దాంతో రాసిన పుస్తకాలు.", "Appati nunchi Morel chethilo aayudham okkate. Oka pennu, daantho raasina pusthakaalu.", 1, [
     S("a fountain pen lying on a blank sheet of paper beside a closed ledger", "he leaves the ledgers for the pen", "fresh ink drop, a blotter, morning light on the paper", "tight close-up, 85 mm lens", **DESK)])
 B("war", "ఒక క్లర్క్, ఒక రాజుతో యుద్ధం. కానీ ముందు ఆ రాజు ఎవరో చూద్దాం.", "Oka clerk, oka raajutho yuddham. Kaani mundu aa raaju evaro choodaam.", 1, [P(LEO + "#8")])
 
@@ -195,7 +195,6 @@ B("vines", "కాంగో అడవుల్లో అడవి రబ్బ�
       "tight close-up, 85 mm lens", label="WILD RUBBER", te="అడవి రబ్బర్",
       **clip("a thick vine on a huge tree trunk, one white drop of sap on its bark.", "the white drop slowly grows and slides down the bark.", "the drop keeps sliding slowly, leaves stay still, the light stays steady to the end.",
              "locked close-up, very slow push in", "only the sap drop moves, slow and heavy", "rain drops on leaves, insects"))])
-B("hurry", "రాజుకి తొందర. వేరే దేశాల్లో రబ్బర్ తోటలు పెరిగే లోపే, డబ్బు గుంజుకోవాలి.", "Raajuki thondara. Vere deshaallo rubber thotalu perige lope, dabbu gunjukovaali.", 3, [P(LEO2 + "#10")])
 B("quota", "ప్రతి ఊరికి ఒక టార్గెట్. ఇంత రబ్బర్ తేవాలి, లేకపోతే శిక్ష.", "Prathi ooriki oka target. Intha rubber thevaali, lekapothe shiksha.", 3, [
     S("a crude wooden weighing scale with dark rubber lumps on one side in a village clearing", "the rubber is weighed", "rope, a stone weight, baskets", "medium shot, 35 mm lens", label="QUOTA", te="టార్గెట్", **VILLAGE)])
 B("men", "మగవాళ్ళని బలవంతంగా అడవిలోకి పంపారు. రోజులు, వారాలు.", "Magavaallani balavanthangaa adaviloki pampaaru. Rojulu, vaaraalu.", 3, [
@@ -215,7 +214,7 @@ B("bullets", "సైనికులకి తుపాకులు, బుల్
 B("hand", "వాడిన ప్రతి బుల్లెట్‌కి ప్రూఫ్‌గా... ఒక కుడి చెయ్యి తేవాలి.", "Vaadina prathi bullet ki proof gaa... oka kudi cheyyi thevaali.", 3,
   scene=doc("The Casement Report (1904)", CR, "WHAT AN OFFICER TOLD CASEMENT", ["for every one used, he must bring back a right hand."], "bring back a right hand"), search="File:" + CASE, reveal=True)
 B("told", "ఈ మాట ఒక ఆఫీసరే స్వయంగా కేస్‌మెంట్‌కి చెప్పాడు. దాన్ని దాచాలని కూడా అనుకోలేదు.", "Ee maata oka officere swayamgaa Casement ki cheppaadu. Daanni daachaalani kooda anukoledu.", 3, [P(CASE + "#12")])
-B("sixk", "ఒకే నది దగ్గర, ఆరు నెలల్లో ఆరు వేల బుల్లెట్లు వాడామని అతనే చెప్పాడు. అంటే రోజుకి దాదాపు ముప్పై మూడు.", "Oke nadi daggara, aaru nelallo aaru vela bulletlu vaadaamani athane cheppaadu. Ante rojuki daadaapu muppai moodu.", 3, [
+B("sixk", "అతని కథనం ప్రకారం, ఒకే నది దగ్గర ఆరు నెలల్లో ఆరు వేల బుల్లెట్లు వాడారు. అంటే రోజుకి దాదాపు ముప్పై మూడు.", "Athani kathanam prakaaram, oke nadi daggara aaru nelallo aaru vela bulletlu vaadaaru. Ante rojuki daadaapu muppai moodu.", 3, [
     S("a calm narrow river in the rainforest at dusk, one empty dugout canoe pulled up on the mud bank", "one river, six months", "still water, roots, an abandoned paddle", "wide shot, 28 mm lens", label="6,000 BULLETS", te="ఆరు వేల బుల్లెట్లు", **RIVER)])
 B("profit", "ఈ రబ్బర్‌తో రాజు కోట్లు సంపాదించాడు. ఈ రోజు లెక్కలో వంద కోట్ల డాలర్లకి పైనే, అని ఒక చరిత్రకారుడి అంచనా.", "Ee rubber tho raaju kotlu sampaadinchaadu. Ee roju lekkalo vanda kotla daalarlaki paine, ani oka charithrakaarudi anchanaa.", 3, [
     S("tall stacks of old gold coins and banknotes on a polished palace table under a chandelier", "the king's profits", "gold coins, ribbon-tied papers, a crown seal", "medium shot, 50 mm lens", label="$1.1 BILLION?", **PALACE)])
@@ -280,7 +279,7 @@ B("money", "ఒక రీసెర్చర్ అంచనా ప్రకా�
     S("an old ledger with a heavy brass lock on its cover lying on a palace desk", "the locked accounts", "leather cover, a small key missing, dust", "medium close shot, 50 mm lens")])
 B("death", "నైంటీన్ ఓ నైన్‌లో లియోపోల్డ్ చనిపోయాడు.", "Nineteen O nine lo Leopold chanipoyaadu.", 5, [P(FUNERAL)])
 B("count", "ఇప్పుడు అందరిదీ ఒకే ప్రశ్న. అక్కడ ఎంత మంది చనిపోయారు?", "Ippudu andaridee oke prashna. Akkada entha mandi chanipoyaaru?", 5, [
-    S("a long empty dirt path through tall grass to an abandoned village in the evening", "how many?", "broken fences, grass on the roofs", "wide shot, 24 mm lens", **VILLAGE)])
+    S("a long empty dirt path through tall grass to an abandoned village in the evening", "how many died here?", "broken fences, grass on the roofs", "wide shot, 24 mm lens", **VILLAGE)])
 B("ten", "నేషనల్ జియోగ్రాఫిక్, టైమ్ పత్రికలు చెప్పే అంచనా, దాదాపు కోటి మంది.", "National Geographic, Time pathrikalu cheppe anchanaa, daadaapu koti mandi.", 5, [
     S("a vast misty rainforest seen from above at dawn, no villages, no roads", "an estimate, not a count", "endless tree tops, rivers like threads", "high wide shot, 24 mm lens", label="10 MILLION?", te="కోటి మంది?", **FOREST)])
 B("how", "అందులో చాలా మంది తుపాకుల వల్ల కాదు. ఆకలి, రోగాలు, దారుణమైన చాకిరీ వల్ల.", "Andulo chaalaa mandi thupaakula valla kaadu. Aakali, rogaalu, daarunamaina chaakiree valla.", 5, [
@@ -324,7 +323,7 @@ B("paint", "టూ థౌజండ్ ట్వెంటీలో, ఒక వి
 B("removed", "ఇంకో ఊళ్ళో విగ్రహానికి నిప్పు పెట్టారు. తర్వాత దాన్ని తీసేశారు.", "Inko oollo vigrahaaniki nippu pettaaru. Tharvaatha daanni theesesaaru.", 6, [
     S("an empty stone pedestal in a city square with dark scorch marks on its base", "only the pedestal is left", "soot marks, a few dry flowers, cobblestones", "low wide shot, 28 mm lens",
       setting="a city square in Belgium in 2020", weather="grey morning", light="flat grey daylight", grade="natural colours, news photograph look", people="no people visible")])
-B("philippe", "అదే ఏడాది జూన్ ముప్పైన, బెల్జియం రాజు ఫిలిప్ కాంగో ప్రెసిడెంట్‌కి ఒక లెటర్ రాశారు.", "Ade edaadi June muppaina, Belgium raaju Philippe Congo president ki oka letter raasaaru.", 6, [
+B("philippe", "అదే ఏడాది జూన్ ముప్పైన, కాంగో స్వాతంత్ర్యానికి అరవై ఏళ్ళు. ఆ రోజు బెల్జియం రాజు ఫిలిప్, కాంగో ప్రెసిడెంట్‌కి ఒక లెటర్ రాశారు.", "Ade edaadi June muppaina, Congo swaathanthryaaniki aravai ellu. Aa roju Belgium raaju Philippe, Congo president ki oka letter raasaaru.", 6, [
     S("a sealed cream envelope with a plain royal crest shape on a desk beside a fountain pen", "a letter from a king", "no readable writing, a wax seal, a soft shadow", "tight close-up, 85 mm lens", **DESK)])
 B("regret", "ఆ గాయాలకి నా లోతైన విచారం, అని రాశారు.", "Aa gaayaalaki naa lothaina vichaaram, ani raasaaru.", 6,
   scene=doc("Belgian king expresses 'deepest regret' for colonial-era cruelty", EU, "KING PHILIPPE, 30 JUNE 2020", ["I would like to express my deepest regrets for these wounds of the past"],
@@ -344,6 +343,34 @@ B("ask", "మీరు అయితే ఎవరిని ఎక్కువ క
 B("sub", "ప్రపంచం మర్చిపోయిన ఇలాంటి నిజమైన కథల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.", "Prapancham marchipoyina ilaanti nijamaina kathala kosam, subscribe chesukondi.", 6, [
     S("a wide brown river in the rainforest at sunrise, mist lifting off the water", "the river remembers", "calm water, birds over the trees", "high wide shot, 24 mm lens", **RIVER)])
 
+# ---- more beats (all from the sources above), placed where they continue the story
+b.insert("clerk", "family", "పెద్ద హీరో ఏమీ కాదు. ఇంట్లో జబ్బుపడ్డ అమ్మ, భార్య, పెరుగుతున్న పిల్లలు ఉన్న మామూలు ఉద్యోగి.", "Pedda hero emee kaadu. Intlo jabbupadda amma, bhaarya, peruguthunna pillalu unna maamoolu udyogi.", [
+    S("a small lamp-lit family room in an English terrace house around 1898, a shawl on an armchair and children's shoes by the door", "an ordinary home", "a teapot, a framed picture, a clock",
+      "medium shot, 35 mm lens", setting="a small terrace house in England around 1898", weather="cold evening", light="warm lamp light", grade="warm sepia, old photograph look", people="no people visible")])
+b.insert("monopoly", "praised", "ఆ రోజుల్లో యూరప్ పేపర్లు ఈ రాజుని పొగిడేవి. ఆఫ్రికా కోసం సొంత డబ్బు ఖర్చు పెడుతున్నాడని.", "Aa rojullo Europe paperlu ee raajuni pogidevi. Africa kosam sontha dabbu kharchu peduthunnaadani.", [
+    S("a folded old European newspaper on a café table beside a cup of coffee, a blurred engraving of a bearded king on it", "the papers praise the king", "no readable words, a spoon, morning light", "tight close-up, 85 mm lens",
+      setting="a café in Brussels around 1898", weather="still morning", light="soft window light", grade="faded sepia photograph look", people="no people visible")])
+b.insert("outgoing", "band", "రేవు మీద మిలిటరీ బ్యాండ్ మోగుతుంటే, యూనిఫామ్ వేసుకున్న కుర్రాళ్ళు ఓడ ఎక్కేవాళ్ళు.", "Revu meeda military band moguthunte, uniform vesukunna kurraallu oda ekkevaallu.", [
+    S("brass instruments of a military band shining on a foggy pier beside a steamship's gangway", "music for the ship to Congo", "brass horns, a drum, wet planks", "medium shot, 50 mm lens")])
+b.insert("mask", "train", "అతను ప్రచారంలో మాస్టర్. యూరప్ లగ్జరీ రైళ్ళలో, బైబిల్ పక్కనే తన కాంగో పుస్తకం పెట్టించాడని ఒక కథనం.", "Athanu prachaaramlo master. Europe lagzaree raillalo, Bible pakkane thana Congo pusthakam pettinchaadani oka kathanam.", [
+    S("a small pamphlet lying beside a leather Bible on the folded bed of a luxury sleeping compartment of an old train", "the king's pamphlet on every bed", "polished wood panels, a brass lamp, velvet curtains",
+      "tight close-up, 85 mm lens", setting="a luxury sleeping car of a European train around 1900", weather="still air", light="warm lamp light", grade="warm brown and gold, old photograph look", people="no people visible")])
+b.insert("whip", "diary", "ఒక మిషనరీ తన డైరీలో రాశాడు. రబ్బర్ కోసం ఎంతమంది చనిపోయారో చెప్పలేను, కానీ ఆ సంఖ్య పెద్దది.", "Oka missionary thana diary lo raasaadu. Rubber kosam enthamandi chanipoyaaro cheppalenu, kaani aa sankhya peddadi.", [
+    S("an open old diary with faded handwriting too small to read, a candle burning low beside it", "a missionary's diary", "ink blots, a cracked leather cover", "tight close-up, 85 mm lens", **DESK)])
+b.insert("williams", "historian", "తర్వాత అతను ఓహియో రాష్ట్ర శాసనసభలో పని చేశాడు. నల్లజాతి అమెరికన్ల చరిత్ర రాసిన చరిత్రకారుడు అయ్యాడు.", "Tharvaatha athanu Ohio raashtra shaasanasabhalo pani chesaadu. Nallajaathi Americanla charithra raasina charithrakaarudu ayyaadu.", [
+    S("two thick old history volumes standing on a shelf beside a quill pen in an ink stand", "a historian's books", "gilt lettering worn away, leather spines, a candle", "medium close shot, 50 mm lens", **DESK)])
+b.insert("report", "cra", "అదే ఏడాది మోరెల్, తెర వెనక కేస్‌మెంట్ సాయంతో, కాంగో రిఫార్మ్ అసోసియేషన్ మొదలుపెట్టాడు.", "Ade edaadi Morel, thera venaka Casement saayamtho, Congo Reform Association modalupettaadu.", [P(MOREL2 + "#20")])
+b.insert("halls", "liverpool", "లివర్‌పూల్‌లో ఒక మీటింగ్‌కి, మూడు వేల సీట్ల హాలు నిండి, పక్కన రెండు హాళ్ళూ నిండిపోయాయి.", "Liverpool lo oka meeting ki, moodu vela seetla haalu nindi, pakkana rendu haalloo nindipoyaayi.", [
+    S("a huge Victorian meeting hall with curved balconies, every seat filled, seen from the very back so no faces show", "three thousand seats are not enough", "gas lamps, a stage far away, hats and coats",
+      "wide shot from behind, 24 mm lens", setting="a large Victorian meeting hall in Liverpool around 1907", weather="still air indoors", light="warm gas light", grade="faded sepia photograph look",
+      people="a big crowd of men and women in 1900s coats and hats seen only from behind, tiny and far, no faces")])
+b.insert("range", "time35", "నైంటీన్ థర్టీ ఫైవ్‌లో టైమ్ పత్రిక ఇంకా పెద్ద లెక్క రాసింది. రెండు కోట్ల జనాభాలో, సగమే మిగిలారని.", "Nineteen thirty five lo Time pathrika inkaa pedda lekka raasindi. Rendu kotla janaabhaalo, sagame migilaarani.", [P(LEO2 + "#18")])
+b.insert("same", "footnote", "ఈ కథని మళ్ళీ ప్రపంచం ముందుకి తెచ్చింది ఆడమ్ హోక్‌షీల్డ్ అనే రచయిత పుస్తకం. ఆయనకి మొదట దొరికింది ఒక పాత పుస్తకంలో చిన్న ఫుట్‌నోట్.", "Ee kathani mallee prapancham munduki thechchindi Adam Hochschild ane rachayitha pusthakam. Aayanaki modata dorikindi oka paatha pusthakamlo chinna footnote.", [
+    S("a small printed footnote at the bottom of an old book page under a reading lamp, the rest of the page out of focus", "a footnote starts a search", "yellowed paper, a pencil mark in the margin", "tight close-up, 85 mm lens", **DESK)])
+b.insert("incoming", "quay", "మోరెల్ తర్వాత రాశాడు. ఆ రేవు మీద నిలబడి, ఓడ కడుపులోంచి రబ్బర్ దిగుతుంటే చూశాను, అని.", "Morel tharvaatha raasaadu. Aa revu meeda nilabadi, oda kadupulonchi rubber diguthunte choosaanu, ani.", [
+    S("dark lumps of raw rubber pouring down a wooden chute from a ship's side onto a stone quay", "the rubber comes out of the ship", "rope, a crane hook, wet stones, fog", "low wide shot, 28 mm lens")])
+b.insert("death", "grave", "రాజు సమాధి అయ్యాడు. కానీ అతను వదిలిన ప్రశ్నలు మాత్రం, ఈ రోజుకీ సమాధి కాలేదు.", "Raaju samaadhi ayyaadu. Kaani athanu vadilina prashnalu maathram, ee rojukee samaadhi kaaledu.", [P(FUNERAL + "#15")])
+
 K = b.keys
 claims = [
     C("Morel wrote in 1906 that the Congo estate was claimed by one man living in Europe who had never set foot in it.", "hook proof never", "fact", [RR, EU2],
@@ -355,10 +382,10 @@ claims = [
       "Because Morel speaks fluent French, his company sends him to Belgium every few weeks to supervise the loading and unloading of ships on the Congo run."),
     C("At Antwerp the ships came in full of rubber and ivory and went back mostly with army officers, firearms and ammunition.", "dock incoming outgoing sum", "fact", [BT, RR],
       "what they carry is mostly army officers, firearms, and ammunition"),
-    C("Morel: nothing was going in to pay for what was coming out.", "quote", "fact", [BT, HC], "Nothing was going in to pay for what was coming out."),
+    C("Morel stood on the Antwerp quay and saw the rubber unloaded; he concluded that nothing was going in to pay for what was coming out.", "quote quay", "fact", [BT, RR, HC], "Nothing was going in to pay for what was coming out."),
     C("From his company's records in Liverpool Morel deduced forced labour: a secret society of murderers with a King for a croniman.", "records forced gang", "fact", [BT, RR],
       "Forced labour of a terrible and continuous kind could alone explain such unheard of profits"),
-    C("In 1901 Morel, aged 28, quit his job to expose the system.", "quit", "fact", [BT, HC], "In 1901 Morel quit his job and took up his pen"),
+    C("Morel took up his pen against the Congo system; his books include Red Rubber (1906).", "quit", "fact", [RR, BT, HC], "In 1901 Morel quit his job and took up his pen"),
     C("Leopold saw his small kingdom as a cage; the people of Belgium did not want the Congo; he worked on his own and employed Stanley.", "cage people stanley", "fact", [T35, BT],
       "Leopold II regarded his little kingdom as a cage"),
     C("The early work was done behind humanitarian phrases about suppressing the slave trade.", "mask", "fact", [T35, DY], "The early work was done behind a screen of humanitarian phrases about suppressing the slave trade"),
@@ -371,15 +398,14 @@ claims = [
     C("The Congo Free State was some 76 times the size of Belgium (Morel: nearly one million square miles).", "size", "fact", [BT, RR], "an estate in Africa covering nearly one million square miles"),
     C("The inflatable bicycle tyre and then the car set off a worldwide rubber boom; Congo's forest was rich in wild rubber vines.", "turn tyre ours vines", "fact", [BT, NG],
       "The invention of the inflatable bicycle tyre, followed by that of the automobile, had set off a worldwide rubber boom."),
-    C("Leopold wanted the rubber quickly, before plantations elsewhere matured.", "hurry", "fact", [BT, HC], "before plantations of rubber trees in other countries grew to maturity"),
     C("Failure to meet quotas was punished, including by hostage taking.", "quota men", "fact", [WR, BT], "failure to meet set quotas was countered by corporal punishment and hostage taking"),
     C("Women were held hostage to make their husbands bring in rubber; Casement saw such hostages himself.", "hostage casementsaw", "fact", [CR, BT],
       "Mr. Casement had found women hostages tied up and guarded by two sentries of that Company"),
     C("A printed form listed natives under bodily detention during the month.", "form", "fact", [BT, WR], "natives under bodily detention during the month of"),
-    C("The chicotte was a hippopotamus-hide whip; a man told Casement that if he complained he would only get more.", "whip complain", "fact", [CR2, DY], "flogging with the chicotte—or hippopotamus-hide whip"),
+    C("The chicotte was a hippopotamus-hide whip; a man told Casement that if he complained he would only get more.", "whip complain", "fact", [CR2, DY, WR], "flogging with the chicotte—or hippopotamus-hide whip"),
     C("An officer told Casement that soldiers had to account for cartridges and bring back a right hand for every one used.", "bullets hand told", "fact", [CR, EU2],
       "He must bring back all not used ; and for every one used, he must bring baek a right hand."),
-    C("The same officer said 6,000 cartridges were used in six months on the Momboyo River.", "sixk", "fact", [CR, CR2], "in six months they, the State, on the Momboyo River, had used 6,000 cartridges"),
+    C("The same officer said 6,000 cartridges were used in six months on the Momboyo River.", "sixk", "legend", [CR, CR2], "in six months they, the State, on the Momboyo River, had used 6,000 cartridges"),
     C("Leopold made millions from red rubber; historian Jules Marchal estimated his profits at over $1.1 billion in today's dollars.", "profit", "disputed", [T35, BT, HC],
       "the late Belgian historian Jules Marchal estimated those profits as being well over $1.1 billion in today's dollars"),
     C("George Washington Williams joined the US Civil War at 14.", "williams", "fact", [YA, JD], "which he ran away from home to join at the young age of fourteen"),
@@ -413,6 +439,19 @@ claims = [
       "I would like to express my deepest regrets for these wounds of the past"),
     C("Casement later fought for Irish independence and was hanged for treason in 1916.", "casementend", "fact", [T65, BT], "Casement was convicted and hanged as a traitor to England."),
     C("Morel's Congo reform campaign was one of the great human rights movements of its time.", "morelend", "fact", [BT, WR], "gave birth to one of the great human rights movements of his time"),
+    C("Morel had an ailing mother, a wife and a growing family; for over a decade European papers had praised Leopold for investing his fortune in Africa.", "family praised", "fact", [BT, T35],
+      "With an ailing mother and a wife and growing family to support"),
+    C("Military bands played on the pier and young men in uniform lined the rails as the ships left for the Congo.", "band", "fact", [BT, RR], "while military bands play on the pier and young men in uniform line the ships' rails"),
+    C("Leopold was a master of propaganda; his pamphlet was reportedly placed next to the Bible on luxury trains.", "train", "fact", [RR, T35, HC],
+      "He ordered that a copy of his propagandist pamphlet, The Truth about the Congo, be placed next to the Bible in the sleeping compartment of every luxury train in Europe."),
+    C("A missionary wrote: how many people have been slain for the sake of rubber I cannot tell, but the number is large.", "diary", "fact", [RR, WR], "How many people have been slain for the sake of rubber I cannot tell, but the number is large."),
+    C("Williams served in the Ohio state legislature and wrote a history of Black America.", "historian", "fact", [YA, HC, JD], "served in the State Legislature of Ohio"),
+    C("In 1904 Morel organised the Congo Reform Association, helped quietly by Casement.", "cra", "fact", [BT, WR], "behind the scenes quietly helped him organise the Congo Reform Association in 1904"),
+    C("In Liverpool an audience overflowed an auditorium of nearly 3,000 seats and two adjoining halls.", "liverpool", "fact", [BT, WR], "an audience overflowed an auditorium which seated nearly 3,000 and filled two adjoining halls"),
+    C("TIME in 1935 repeated the old claim that of some 20 million people only 10 million were left by 1909.", "time35", "disputed", [T35, WR],
+      "of a population of some 20,000,000 blacks living along the Congo when Henry M. Stanley first traced the river from source to sea only 10,000,000 were left alive when Leopold died in 1909"),
+    C("Adam Hochschild's book King Leopold's Ghost brought the story back; he had first read of it in a footnote.", "footnote", "fact", [WR, HC, BT], "he learned about the atrocities in the Congo from a"),
+    C("King Philippe's letter marked the 60th anniversary of Congo's independence.", "philippe", "fact", [EU, SM], "to mark the 60th anniversary of the African country's independence"),
 ]
 b.write("crueler-than-hitler", {
     "topic": "King Leopold II and the Congo Free State: the shipping clerk who found the rubber terror, and was he crueler than Hitler",
