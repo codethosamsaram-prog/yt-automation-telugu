@@ -568,6 +568,7 @@
    "status": "fact",
    "sources": [
     "https://doi.org/10.3847/2041-8213/adafa7",
+    "https://arxiv.org/abs/2501.08892",
     "https://www.astronomy.com/science/k2-18-b-could-have-dimethyl-sulfide-in-its-air-but-is-it-a-sign-of-life/"
    ],
    "quote": "we report the first detection of this organosulfur species in the interstellar medium"
@@ -582,6 +583,7 @@
    "status": "fact",
    "sources": [
     "https://doi.org/10.3847/2041-8213/ad74da",
+    "https://api.crossref.org/works/10.3847/2041-8213/ad74da",
     "https://www.scientificamerican.com/article/what-is-dimethyl-sulfide-the-chemical-found-on-exoplanet-k2-18-b/"
    ],
    "quote": "Through laboratory photochemical experiments, we show the abiotic production of organosulfur gases, including DMS"
