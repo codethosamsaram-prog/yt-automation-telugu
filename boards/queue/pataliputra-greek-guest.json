@@ -197,7 +197,7 @@
     "https://archive.org/details/ancientindiaasd02mccrgoog",
     "https://www.thehindu.com/books/hercules-lived-here-megastheness-indika/article32292473.ece"
    ],
-   "quote": "who being sent by Seleukos Nikator on an embassy to Sandrakottos (Chandragupta), the king of the Prasii, whose capital was Palibothra"
+   "quote": "sent his envoy, Megasthenes, to the court of Chandragupta Maurya in Patna around 300 BC"
   },
   {
    "claim": "Seleucus gave land to Chandragupta under a marriage contract and received 500 elephants in return.",
@@ -485,7 +485,7 @@
     "https://archive.org/details/in.ernet.dli.2015.208869",
     "https://www.drishtiias.com/daily-updates/daily-news-analysis/80-pillar-assembly-hall-of-kumhrar-and-mauryan-architecture"
    ],
-   "quote": "not of one huge monolithic edict column, but of an extensive building of some sort"
+   "quote": "The inference was thus inevitable that the ground we were excavating covered the remains"
   },
   {
    "claim": "The Kumrahar hall is described as having 80 sandstone pillars and a wooden roof; the first excavation found one pillar and pits, thick ash layers suggest fire; four more pillars came up in 1961-65; the ASI covered the site with soil in 2004-05 because of rising water and in 2024 began to uncover it again.",
@@ -1521,33 +1521,30 @@
    "chapter": 2,
    "search": "File:Kumhrar - Patna (1).jpg#20",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Kumhrar - Patna (1).jpg#20",
-   "shots": [
-    {
-     "search": "File:Kumhrar - Patna (1).jpg#20",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right",
-     "pick": 1
-    },
-    {
-     "still": {
-      "subject": "an aerial view of a long rectangular city inside a dark log wall beside a river",
-      "moment": "the city's shape from above",
-      "people": "Indian townspeople around 300 BCE in plain cotton dhotis and draped cotton saris, seen small or from behind, faces not visible",
-      "setting": "the ancient Mauryan city of Pataliputra around 300 BCE on the bank of the wide Ganga river in Bihar, a tall wall of upright dark sal-wood logs, wooden towers, thatched and timber houses behind",
-      "weather": "warm dry haze over the river",
-      "light": "warm late-afternoon sun from the side",
-      "camera": "high aerial view, 24 mm lens",
-      "grade": "natural muted documentary colours, soft film grain, realistic photograph",
-      "details": "straight wall lines, square towers, the river bending",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
-     },
-     "motion": "zoom_out",
-     "cue": "చెక్క"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "THE CITY, BY MEGASTHENES",
+     "items": [
+      {
+       "text": "80 x 15 స్టేడియాలు",
+       "ok": true,
+       "at": 0.8
+      },
+      {
+       "text": "దీర్ఘచతురస్రం",
+       "ok": true,
+       "at": 1.8
+      },
+      {
+       "text": "చెక్క గోడ",
+       "ok": true,
+       "at": 3.0
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "ఆ గోడలో, బాణాలు వేయడానికి చిన్న చిన్న రంధ్రాలు ఉండేవి.",
@@ -1570,7 +1567,7 @@
       "details": "rough bark, rope lashings, light through the slit",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_left",
+     "motion": "pan_right",
      "label": "ARROW SLITS",
      "label_te": "బాణాల రంధ్రాలు"
     }
@@ -1597,7 +1594,7 @@
       "details": "green still water, reeds, a log bridge far away",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "clip": {
       "t0": "a wide still moat runs along the foot of a tall log wall.",
       "t1": "small ripples spread slowly across the green water.",
@@ -1632,7 +1629,7 @@
       "details": "planks, wet stones, dark water trickling",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_right",
+     "motion": "pan_left",
      "label": "DRAINAGE",
      "label_te": "మురుగు కాలువ"
     }
@@ -1659,7 +1656,7 @@
       "details": "water, reeds, the shadow of the tower",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "callout": "600",
@@ -1678,7 +1675,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ]
@@ -1704,7 +1701,7 @@
       "details": "rough wood, notches, a cotton sleeve",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1729,7 +1726,7 @@
       "details": "thatched tower roofs, flags without symbols, the river beside",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_right",
+     "motion": "pan_left",
      "label": "570 TOWERS"
     },
     {
@@ -1745,7 +1742,7 @@
       "details": "iron studs, worn threshold, morning shadows",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "label": "64 GATES",
      "cue": "అరవై"
     }
@@ -1774,7 +1771,7 @@
       "details": "dust lit gold, baskets of vegetables, a goat",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1799,7 +1796,7 @@
       "details": "milestone pillars without writing, ox carts far away, dust",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "label": "ROYAL ROAD",
      "label_te": "రాజమార్గం"
     }
@@ -1874,7 +1871,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     }
    ]
@@ -1900,7 +1897,7 @@
       "details": "rope, measuring tape, wet timber tops far below",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1925,7 +1922,7 @@
       "details": "rope and bucket, wet earth, a sliver of sky",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1951,7 +1948,7 @@
       "details": "loose earth heap, a dropped spade, evening shadows",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1998,7 +1995,7 @@
       "details": "brass scales, sacks of rice, a cow resting in the shade",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_right",
+     "motion": "pan_left",
      "clip": {
       "t0": "a timber market street with cloth awnings in morning sun.",
       "t1": "the cloth awnings sway gently in the breeze.",
@@ -2032,7 +2029,7 @@
       "details": "palm leaves, a brass lamp, a low wooden desk",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "label": "6 BOARDS x 5"
     }
    ],
@@ -2060,7 +2057,7 @@
       "details": "wet clay, wood shavings, a small fire",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ]
   },
@@ -2085,7 +2082,7 @@
       "details": "rope cot, clay water pot, woven mat",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "label": "FOREIGNERS",
      "label_te": "విదేశీయులు"
     }
@@ -2112,7 +2109,7 @@
       "details": "leather bags, scrolls, doorway shadow",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_right",
+     "motion": "pan_left",
      "cue": "కన్ను"
     }
    ]
@@ -2138,7 +2135,7 @@
       "details": "steam from the cup, a small lamp, dried herbs",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2163,7 +2160,7 @@
       "details": "clay seal without letters, rope knots, cart wheel",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_left",
+     "motion": "pan_right",
      "label": "LIKE AN EMBASSY"
     }
    ]
@@ -2190,7 +2187,7 @@
       "details": "palm leaves, a stylus, lamp light",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "label": "BIRTHS & DEATHS",
      "label_te": "పుట్టుక, చావు లెక్కలు",
      "clip": {
@@ -2249,7 +2246,7 @@
       "details": "soft cotton, a marigold garland, morning light",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ]
   },
@@ -2266,7 +2263,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "pick": 1
     }
    ]
@@ -2292,7 +2289,7 @@
       "details": "polished stone weights, rice grains, a cloth sack",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_left",
+     "motion": "pan_right",
      "label": "WEIGHTS",
      "label_te": "తూకాలు"
     }
@@ -2319,7 +2316,7 @@
       "details": "stacked pots, a straw roof, coins on a cloth",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "cue": "డబుల్"
     }
    ]
@@ -2345,7 +2342,7 @@
       "details": "bright brass, worn brass, a cloth divider",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ]
   },
@@ -2370,7 +2367,7 @@
       "details": "brass glint, a cloth tag, market dust",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2395,7 +2392,7 @@
       "details": "punch-marked copper coins, a wooden box, a cloth bag",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_left",
+     "motion": "pan_right",
      "label": "10% TAX"
     }
    ],
@@ -2423,7 +2420,7 @@
       "details": "cold stone, shadow, a wooden staff leaning on the seat",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2476,7 +2473,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     }
    ]
@@ -2613,7 +2610,7 @@
       "details": "bundles, pots, lamps glowing, no guards",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "label": "NO THIEVES?"
     }
    ],
@@ -2640,7 +2637,7 @@
       "details": "smoke from cooking fires, elephants small in the distance",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "callout": "4,00,000",
@@ -2660,7 +2657,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -2670,27 +2667,23 @@
    "narration": "అక్కడ ఒక్క రోజులో రిపోర్ట్ అయిన దొంగతనాల విలువ, రెండు వందల డ్రాక్మాలు దాటలేదట.",
    "narration_roman": "Akkada okka rojulo report ayina dhongathanaala viluva, rendu vandhala drachmaalu dhaataledhata.",
    "chapter": 4,
-   "search": "File:Kumhrar - Patna (13).jpg",
+   "search": "File:Pataliputra capital, Bihar Museum, Patna, 3rd century BCE.jpg",
    "visual_type": "ai_image",
-   "visual": "a small handful of old silver coins lying on a dark cloth",
-   "shots": [
-    {
-     "still": {
-      "subject": "a small handful of old silver coins lying on a dark cloth",
-      "moment": "the value of a whole day's thefts",
-      "people": "no people visible",
-      "setting": "the ancient Mauryan city of Pataliputra around 300 BCE on the bank of the wide Ganga river in Bihar, a tall wall of upright dark sal-wood logs, wooden towers, thatched and timber houses behind",
-      "weather": "warm dry haze over the river",
-      "light": "warm late-afternoon sun from the side",
-      "camera": "macro close-up, 100 mm lens",
-      "grade": "natural muted documentary colours, soft film grain, realistic photograph",
-      "details": "worn silver coins without readable letters, cloth weave",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
-     },
-     "motion": "pan_right",
-     "label": "200 DRACHMAE"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "The Geography of Strabo, Book XV",
+     "source": "Strabo, Geography XV.1.53 (tr. H. C. Hamilton): https://www.gutenberg.org/files/44886/44886-h/44886-h.htm",
+     "headline": "200 DRACHMAE A DAY",
+     "paragraphs": [
+      "Megasthenes, who was in the camp of Sandrocottus, which consisted of 400,000 men, did not witness on any day thefts reported, which exceeded the sum of two hundred drachmæ"
+     ],
+     "highlight": [
+      "did not witness on any day thefts reported, which exceeded the sum of two hundred drachmæ"
+     ]
     }
-   ],
+   },
    "callout": "200",
    "callout_sub": "డ్రాక్మాలు",
    "seed_beat": 71
@@ -2708,7 +2701,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
@@ -2735,7 +2728,7 @@
       "details": "banyan roots, a woven mat, a brass water pot",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 73
@@ -2761,7 +2754,7 @@
       "details": "wrinkled hands, a cotton dhoti, a string of beads",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 74
@@ -2779,7 +2772,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -2806,7 +2799,7 @@
       "details": "weathered carving, lichen, a low railing",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "label": "ASHOKA'S EDICTS",
      "label_te": "అశోకుడి శాసనాలు"
     },
@@ -2815,7 +2808,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "cue": "శాసనాలు",
      "pick": 1
     }
@@ -2835,7 +2828,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "pick": 1
     },
     {
@@ -2843,7 +2836,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "cue": "తెలీదు",
      "pick": 1
     }
@@ -2871,7 +2864,7 @@
       "details": "swept floor, a palm-leaf fan, long shadows",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 78
@@ -2897,7 +2890,7 @@
       "details": "cotton cloth, coin edges, warm light",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 79
@@ -2906,26 +2899,23 @@
    "narration": "ఇళ్ళకి, ఆస్తికి కాపలా ఉండేది కాదట.",
    "narration_roman": "Illaki, aasthiki kaapalaa undedhi kaadhata.",
    "chapter": 4,
-   "search": "File:Kumhrar - Patna (13).jpg",
+   "search": "File:Kumhrar - Patna (11).jpg",
    "visual_type": "ai_image",
-   "visual": "an open wooden house door with no lock, a courtyard and a tulasi plant inside",
-   "shots": [
-    {
-     "still": {
-      "subject": "an open wooden house door with no lock, a courtyard and a tulasi plant inside",
-      "moment": "the house is left open",
-      "people": "no people visible",
-      "setting": "the ancient Mauryan city of Pataliputra around 300 BCE on the bank of the wide Ganga river in Bihar, a tall wall of upright dark sal-wood logs, wooden towers, thatched and timber houses behind",
-      "weather": "warm dry haze over the river",
-      "light": "warm late-afternoon sun from the side",
-      "camera": "medium shot, 35 mm lens",
-      "grade": "natural muted documentary colours, soft film grain, realistic photograph",
-      "details": "wooden door latch, swept courtyard, clay pots",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
-     },
-     "motion": "zoom_in"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "The Geography of Strabo, Book XV",
+     "source": "Strabo, Geography XV.1.53 (tr. H. C. Hamilton): https://www.gutenberg.org/files/44886/44886-h/44886-h.htm",
+     "headline": "NO GUARDS",
+     "paragraphs": [
+      "nor do they require witnesses or seals, but make their deposits, and confide in one another. Their houses and property are unguarded."
+     ],
+     "highlight": [
+      "Their houses and property are unguarded."
+     ]
     }
-   ],
+   },
    "seed_beat": 80
   },
   {
@@ -2989,24 +2979,21 @@
    "chapter": 4,
    "search": "File:Kumhrar - Patna (13).jpg",
    "visual_type": "ai_image",
-   "visual": "two scrolls lying crossed on a table, one rolled shut, one open",
-   "shots": [
-    {
-     "still": {
-      "subject": "two scrolls lying crossed on a table, one rolled shut, one open",
-      "moment": "two writers disagree",
-      "people": "a Greek man in his forties in a plain white wool cloak, seen only from behind, face not visible",
-      "setting": "a plain Hellenistic Greek house around 300 BCE, whitewashed walls, a wooden table, clay oil lamps",
-      "weather": "still air indoors",
-      "light": "one warm clay oil lamp, deep shadows",
-      "camera": "top-down shot, 50 mm lens",
-      "grade": "warm amber and brown, realistic historical photograph look",
-      "details": "papyrus, cord, lamp light",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
-     },
-     "motion": "pan_left"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "The Geography of Strabo, Book XV",
+     "source": "Strabo, Geography XV.1.54 (tr. H. C. Hamilton): https://www.gutenberg.org/files/44886/44886-h/44886-h.htm",
+     "headline": "NO SLAVES?",
+     "paragraphs": [
+      "Megasthenes says, that none of the Indians employ slaves. But, according to Onesicritus, this is peculiar to the people in the territory of Musicanus."
+     ],
+     "highlight": [
+      "But, according to Onesicritus, this is peculiar to the people in the territory of Musicanus."
+     ]
     }
-   ],
+   },
    "seed_beat": 83
   },
   {
@@ -3022,7 +3009,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
@@ -3049,7 +3036,7 @@
       "details": "mirror-smooth pillars, dust in the light, wooden beams",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "clip": {
       "t0": "a long hall of polished stone pillars, sunlight slanting across the floor.",
       "t1": "dust floats slowly through the beams of sunlight.",
@@ -3085,7 +3072,7 @@
       "details": "bronze spear tips, wooden doorway, lamps",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "label": "WOMEN GUARDS",
      "label_te": "మహిళా కాపలా"
     }
@@ -3096,26 +3083,23 @@
    "narration": "సైనికులు, మిగతా సైన్యం, బయట గేట్ల దగ్గరే ఉండేవారు.",
    "narration_roman": "Sainikulu, migathaa sainyam, bayata gatela dhaggare undevaaru.",
    "chapter": 4,
-   "search": "File:Kumhrar - Patna (13).jpg",
+   "search": "File:Pataliputra capital (volume).jpg",
    "visual_type": "ai_image",
-   "visual": "soldiers with shields standing outside tall palace gates",
-   "shots": [
-    {
-     "still": {
-      "subject": "soldiers with shields standing outside tall palace gates",
-      "moment": "the army waits outside",
-      "people": "soldiers seen from behind, faces not visible",
-      "setting": "the ancient Mauryan city of Pataliputra around 300 BCE on the bank of the wide Ganga river in Bihar, a tall wall of upright dark sal-wood logs, wooden towers, thatched and timber houses behind",
-      "weather": "warm dry haze over the river",
-      "light": "warm late-afternoon sun from the side",
-      "camera": "wide shot, 28 mm lens",
-      "grade": "natural muted documentary colours, soft film grain, realistic photograph",
-      "details": "wooden shields, iron-bound gates, dust",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
-     },
-     "motion": "pan_left"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "The Geography of Strabo, Book XV",
+     "source": "Strabo, Geography XV.1.55 (tr. H. C. Hamilton): https://www.gutenberg.org/files/44886/44886-h/44886-h.htm",
+     "headline": "WOMEN GUARD THE KING",
+     "paragraphs": [
+      "The care of the king’s person is committed to women, who are also purchased of their parents. The body-guard, and the rest of the military, are stationed without the gates."
+     ],
+     "highlight": [
+      "The care of the king’s person is committed to women"
+     ]
     }
-   ],
+   },
    "seed_beat": 87
   },
   {
@@ -3139,7 +3123,7 @@
       "details": "silk cushions, carved wood, long shadows",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "label": "NEW BED EACH NIGHT"
     }
    ],
@@ -3166,7 +3150,7 @@
       "details": "rows of people sitting, pillars, a canopy",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 89
@@ -3192,7 +3176,7 @@
       "details": "polished wooden rollers, oil, a silk cushion",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 90
@@ -3210,7 +3194,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -3237,7 +3221,7 @@
       "details": "yellowed pages, lamp flame bending",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 92
@@ -3263,7 +3247,7 @@
       "details": "brown ink lines, parchment stains, no writing",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_right",
+     "motion": "pan_left",
      "label": "FABLES",
      "label_te": "కల్పిత కథలు"
     }
@@ -3291,7 +3275,7 @@
       "details": "sand grains, glints of gold, low sun",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 94
@@ -3317,7 +3301,7 @@
       "details": "broken seal, scroll, quill",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 95
@@ -3359,7 +3343,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -3386,7 +3370,7 @@
       "details": "clay jars, gold dust, carpets",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_right",
+     "motion": "pan_left",
      "label": "MAHABHARATA"
     }
    ],
@@ -3413,7 +3397,7 @@
       "details": "gold grains spilling, terracotta pots, lamp light",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 99
@@ -3439,7 +3423,7 @@
       "details": "fire glow, a shawl, night sky",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 100
@@ -3489,7 +3473,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -3516,7 +3500,7 @@
       "details": "water in the channel, green rice, egrets",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 103
@@ -3609,7 +3593,7 @@
       "details": "a lone road, mist on the plain",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 105
@@ -3627,7 +3611,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -3654,7 +3638,7 @@
       "details": "brown, grey and black layers, roots, a small trowel",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 107
@@ -3680,7 +3664,7 @@
       "details": "wet wood, mud, puddles reflecting sky",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 108
@@ -3706,7 +3690,7 @@
       "details": "ghostly logs, wet posts below",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 109
@@ -3732,7 +3716,7 @@
       "details": "black wood, mud up to their knees, sky above",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_left",
+     "motion": "pan_right",
      "label": "GATE POSTS"
     }
    ],
@@ -3759,7 +3743,7 @@
       "details": "silver coins, inkwell, a brass desk lamp",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "callout": "20,000",
@@ -3779,7 +3763,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     },
     {
@@ -3795,7 +3779,7 @@
       "details": "baskets, ladders, heaps of soil",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "label": "KUMRAHAR, 1912",
      "cue": "కుమ్రహార్"
     }
@@ -3815,7 +3799,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     },
     {
@@ -3823,7 +3807,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "cue": "ముక్కలు",
      "pick": 1
     }
@@ -3836,17 +3820,30 @@
    "chapter": 6,
    "search": "File:Kumhrar - Patna (1).jpg#5",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Kumhrar - Patna (1).jpg#5",
-   "shots": [
-    {
-     "search": "File:Kumhrar - Patna (1).jpg#5",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right",
-     "pick": 1
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "KUMRAHAR, 1912-13",
+     "items": [
+      {
+       "text": "మెరిసే ముక్కలు: ప్రతి కందకంలో",
+       "ok": true,
+       "at": 0.8
+      },
+      {
+       "text": "రంగులు: ఎరుపు నుంచి బూడిద",
+       "ok": true,
+       "at": 2.0
+      },
+      {
+       "text": "ఒక్కటే స్తంభమా?",
+       "ok": false,
+       "at": 3.2
+      }
+     ]
     }
-   ],
+   },
    "seed_beat": 114
   },
   {
@@ -3871,7 +3868,7 @@
       "details": "polished shafts, wooden beams, soft light",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "label": "PILLARED HALL",
      "label_te": "స్తంభాల హాలు"
     }
@@ -3914,7 +3911,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
@@ -3943,7 +3940,7 @@
       "details": "stone column bases, mountain behind, dry grass",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 118
@@ -3969,7 +3966,7 @@
       "details": "grey ash, charcoal flecks, a trowel stuck in the soil",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "label": "ASH LAYER",
      "label_te": "బూడిద పొర"
     }
@@ -3989,7 +3986,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
@@ -4008,7 +4005,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "pick": 1
     },
     {
@@ -4016,7 +4013,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "cue": "మట్టితో",
      "pick": 1
     }
@@ -4036,7 +4033,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -4063,7 +4060,7 @@
       "details": "dusty road, carved stone gateway, banyan tree",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 123
@@ -4089,7 +4086,7 @@
       "details": "deep carvings of lotus and vines, huge stone blocks",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 124
@@ -4130,7 +4127,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -4181,7 +4178,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -4208,7 +4205,7 @@
       "details": "dry palm leaf, soil grains, soft light",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 129
@@ -4234,7 +4231,7 @@
       "details": "sand ripples, long shadows",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 130
@@ -4252,7 +4249,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -4279,7 +4276,7 @@
       "details": "earth layers, old logs far below, street lamps above",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 132
@@ -4305,7 +4302,7 @@
       "details": "wet soil, old black wood, a rope",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "clip": {
       "t0": "a spade rests in dark wet soil at the bottom of a narrow well, an old wooden beam edge showing.",
       "t1": "a little water seeps slowly from the soil around the wood.",
@@ -4341,7 +4338,7 @@
       "details": "golden river, towers in silhouette",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 134
@@ -4359,7 +4356,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "pick": 1
     },
     {
@@ -4375,7 +4372,7 @@
       "details": "mist, still water, trees",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, plastic, glowing magic light, Greek marble temples, Buddha statues"
      },
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "cue": "మట్టి"
     }
    ],
@@ -4394,7 +4391,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "pick": 1
     }
    ],

@@ -258,9 +258,9 @@ B("walk", "అంటే, ఒక చివర నుంచి మరో చివ
     S("a long straight dusty street inside log walls, houses on both sides fading into haze", "a city you walk for hours",
       "thatched roofs, timber balconies, a water carrier far away", "low angle, 50 mm lens")])
 B("shape", "ఆకారం ఒక పొడవాటి దీర్ఘచతురస్రం. చుట్టూ, బలమైన చెక్క గోడ.",
-  "Aakaaram oka podavaati dheergha chathurasram. Chuttoo, balamaina chekka goda.", 2, [
-    P(KUM_SHED + "#20"), S("an aerial view of a long rectangular city inside a dark log wall beside a river", "the city's shape from above",
-                          "straight wall lines, square towers, the river bending", "high aerial view, 24 mm lens", cue="చెక్క")])
+  "Aakaaram oka podavaati dheergha chathurasram. Chuttoo, balamaina chekka goda.", 2,
+  scene=check("THE CITY, BY MEGASTHENES", ("80 x 15 స్టేడియాలు", True, 0.8), ("దీర్ఘచతురస్రం", True, 1.8), ("చెక్క గోడ", True, 3.0)),
+  search="File:" + KUM_SHED + "#20")
 B("slits", "ఆ గోడలో, బాణాలు వేయడానికి చిన్న చిన్న రంధ్రాలు ఉండేవి.",
   "Aa godalo, baanaalu veyadaaniki chinna chinna randhraalu undevi.", 2, [
     S("close view of thick upright logs with narrow slits cut between them, a bow resting on a wooden ledge inside",
@@ -445,10 +445,11 @@ B("town", "అంటే, ఒక పెద్ద పట్టణం జనాభ�
   "Ante, oka pedda pattanam janaabhaa anthaa, oke camp lo.", 4, [
     P(KUM_TREE + "#15")])
 B("200", "అక్కడ ఒక్క రోజులో రిపోర్ట్ అయిన దొంగతనాల విలువ, రెండు వందల డ్రాక్మాలు దాటలేదట.",
-  "Akkada okka rojulo report ayina dhongathanaala viluva, rendu vandhala drachmaalu dhaataledhata.", 4, [
-    S("a small handful of old silver coins lying on a dark cloth", "the value of a whole day's thefts",
-      "worn silver coins without readable letters, cloth weave", "macro close-up, 100 mm lens", label="200 DRACHMAE",
-      people="no people visible")], callout="200", callout_sub="డ్రాక్మాలు")
+  "Akkada okka rojulo report ayina dhongathanaala viluva, rendu vandhala drachmaalu dhaataledhata.", 4,
+  scene=doc("The Geography of Strabo, Book XV", "Strabo, Geography XV.1.53 (tr. H. C. Hamilton): " + STR3, "200 DRACHMAE A DAY",
+            ["Megasthenes, who was in the camp of Sandrocottus, which consisted of 400,000 men, did not witness on any day thefts reported, which exceeded the sum of two hundred drachmæ"],
+            "did not witness on any day thefts reported, which exceeded the sum of two hundred drachmæ"),
+  search="File:" + CAP, callout="200", callout_sub="డ్రాక్మాలు")
 B("drachma", "డ్రాక్మా అంటే గ్రీకుల వెండి నాణెం. నాలుగు లక్షల మందిలో, అంతే.",
   "Drachma ante Greekula vendi naanem. Naalugu lakshala mandhilo, anthe.", 4, [
     P(SEL + "#10")])
@@ -482,9 +483,11 @@ B("trust", "దాచమని డబ్బు ఇస్తే, సాక్ష�
     S("one hand passing a small cloth purse of coins into another hand", "a deposit without witnesses",
       "cotton cloth, coin edges, warm light", "close-up, 85 mm lens", **{**MARKET, "people": "two Indian hands only, no faces"})])
 B("unguarded", "ఇళ్ళకి, ఆస్తికి కాపలా ఉండేది కాదట.",
-  "Illaki, aasthiki kaapalaa undedhi kaadhata.", 4, [
-    S("an open wooden house door with no lock, a courtyard and a tulasi plant inside", "the house is left open",
-      "wooden door latch, swept courtyard, clay pots", "medium shot, 35 mm lens", **{**CITY, "people": "no people visible"})])
+  "Illaki, aasthiki kaapalaa undedhi kaadhata.", 4,
+  scene=doc("The Geography of Strabo, Book XV", "Strabo, Geography XV.1.53 (tr. H. C. Hamilton): " + STR3, "NO GUARDS",
+            ["nor do they require witnesses or seals, but make their deposits, and confide in one another. Their houses and property are unguarded."],
+            "Their houses and property are unguarded."),
+  search="File:" + KUM_TREE)
 B("seven", "సమాజాన్ని ఏడు వర్గాలుగా రాశాడు. పండితులు, రైతులు, పశువుల కాపర్లు, సైనికులు...",
   "Samaajaanni edu vargaalugaa raashaadu. Pandithulu, raithulu, pashuvula kaaparlu, sainikulu...", 4, [
     S("farmers ploughing a wide green field with oxen near a river village", "the farmers, one of seven groups",
@@ -496,9 +499,11 @@ B("slaves", "అతని ఇంకో మాట: ఇండియాలో ఒ�
       "hoes on shoulders, dust, setting sun", "wide shot from behind, 28 mm lens", label="NO SLAVES?",
       **{**CITY, "people": "workers in dhotis seen from behind"})])
 B("onesi", "కానీ అప్పటి ఇంకో గ్రీకు రచయిత, అది ఒక్క ప్రాంతానికే నిజం అన్నాడు.",
-  "Kaani appati inko Greeku rachayitha, adhi okka praanthaaniki nijam annaadu.", 4, [
-    S("two scrolls lying crossed on a table, one rolled shut, one open", "two writers disagree",
-      "papyrus, cord, lamp light", "top-down shot, 50 mm lens", **GREEK)])
+  "Kaani appati inko Greeku rachayitha, adhi okka praanthaaniki nijam annaadu.", 4,
+  scene=doc("The Geography of Strabo, Book XV", "Strabo, Geography XV.1.54 (tr. H. C. Hamilton): " + STR3, "NO SLAVES?",
+            ["Megasthenes says, that none of the Indians employ slaves. But, according to Onesicritus, this is peculiar to the people in the territory of Musicanus."],
+            "But, according to Onesicritus, this is peculiar to the people in the territory of Musicanus."),
+  search="File:" + KUM_HALL)
 B("debate", "అంటే ఈ మాట మీద, అప్పుడే వాదన మొదలైంది.",
   "Ante ee maata meedha, appude vaadhana modhalaindhi.", 4, [
     P(KUM_HALL)])
@@ -516,9 +521,11 @@ B("women", "రాజు శరీరాన్ని కాపాడేది �
       "bronze spear tips, wooden doorway, lamps", "medium shot from behind, 35 mm lens", label="WOMEN GUARDS",
       te="మహిళా కాపలా", **{**COURT, "people": "women guards in cotton saris seen only from behind, faces not visible"})], reveal=True)
 B("outside", "సైనికులు, మిగతా సైన్యం, బయట గేట్ల దగ్గరే ఉండేవారు.",
-  "Sainikulu, migathaa sainyam, bayata gatela dhaggare undevaaru.", 4, [
-    S("soldiers with shields standing outside tall palace gates", "the army waits outside",
-      "wooden shields, iron-bound gates, dust", "wide shot, 28 mm lens", **{**CITY, "people": "soldiers seen from behind, faces not visible"})])
+  "Sainikulu, migathaa sainyam, bayata gatela dhaggare undevaaru.", 4,
+  scene=doc("The Geography of Strabo, Book XV", "Strabo, Geography XV.1.55 (tr. H. C. Hamilton): " + STR3, "WOMEN GUARD THE KING",
+            ["The care of the king’s person is committed to women, who are also purchased of their parents. The body-guard, and the rest of the military, are stationed without the gates."],
+            "The care of the king’s person is committed to women"),
+  search="File:" + CAP2)
 B("sleep", "రాజు పగలు నిద్రపోకూడదు. రాత్రి, కుట్రలకి భయపడి, మధ్య మధ్యలో పడక మార్చేవాడు.",
   "Raaju pagalu nidhrapokoodadhu. Raathri, kutralaki bhayapadi, madhya madhyalo padaka maarchevaadu.", 4, [
     S("an empty carved bed in a dark palace room, a second bed in the next room, one lamp burning", "a different bed every night",
@@ -636,8 +643,9 @@ B("polish", "కుమ్రహార్‌లో తవ్వితే, అద�
   "Kumrahar lo thavvithe, addhamlaa merise raathi mukkalu dhorikaayi. Prathi kandhakamlo.", 6, [
     P(KUM_BITS + "#18"), P(KUM_BITS2 + "#12", cue="ముక్కలు")])
 B("many", "ముందు ఒక పెద్ద స్తంభం అనుకున్నారు. కానీ ముక్కలు మరీ ఎక్కువ, రంగులు కూడా వేరు.",
-  "Mundhu oka pedda sthambham anukunnaaru. Kaani mukkalu maree ekkuva, rangulu koodaa veru.", 6, [
-    P(KUM_SHED + "#5")])
+  "Mundhu oka pedda sthambham anukunnaaru. Kaani mukkalu maree ekkuva, rangulu koodaa veru.", 6,
+  scene=check("KUMRAHAR, 1912-13", ("మెరిసే ముక్కలు: ప్రతి కందకంలో", True, 0.8), ("రంగులు: ఎరుపు నుంచి బూడిద", True, 2.0),
+              ("ఒక్కటే స్తంభమా?", False, 3.2)), search="File:" + KUM_SHED + "#5")
 B("building", "లెక్కలు వేస్తే తేలింది... ఇది ఒక్క స్తంభం కాదు, స్తంభాల మీద నిలిచిన పెద్ద భవనం.",
   "Lekkalu vesthe thelindhi... idhi okka sthambham kaadhu, sthambhaala meedha nilichina pedda bhavanam.", 6, [
     S("rows of smooth sandstone pillars standing in a grid in an open hall, a wooden roof above", "a hall of many pillars",
@@ -752,7 +760,7 @@ claims = [
       "and that the wall was crowned with five hundred and seventy towers and had four-and- sixty gates"),
     C("Megasthenes was sent by Seleucus Nicator as envoy to Sandrokottos (Chandragupta), king of the Prasii, whose capital was Palibothra (Pataliputra, now Patna), around 300 BC.",
       "seleucus sandro envoy 300bc patna", "fact", [MCC, HINDU],
-      "who being sent by Seleukos Nikator on an embassy to Sandrakottos (Chandragupta), the king of the Prasii, whose capital was Palibothra"),
+      "sent his envoy, Megasthenes, to the court of Chandragupta Maurya in Patna around 300 BC"),
     C("Seleucus gave land to Chandragupta under a marriage contract and received 500 elephants in return.", "deal elephants", "fact", [STR3, MCC],
       "But Seleucus Nicator gave them to Sandrocottus in consequence of a marriage contract, and received in return five hundred elephants."),
     C("His work, the Indika, is lost; it survives only through quotations in later writers such as Strabo, Pliny and Arrian, and it was the main source of later writers on India.",
@@ -799,7 +807,7 @@ claims = [
       "announced his willingness to devote a sum of Es. 20,000 a year, for an unspecified number of years, to this purpose"),
     C("At Kumrahar polished pillar fragments turned up in every trench; there were too many, of different colours, for one column: it was an extensive pillared building.",
       "polish many building asiquote", "fact", [ASI, DRISHTI],
-      "not of one huge monolithic edict column, but of an extensive building of some sort"),
+      "The inference was thus inevitable that the ground we were excavating covered the remains"),
     C("The Kumrahar hall is described as having 80 sandstone pillars and a wooden roof; the first excavation found one pillar and pits, thick ash layers suggest fire; "
       "four more pillars came up in 1961-65; the ASI covered the site with soil in 2004-05 because of rising water and in 2024 began to uncover it again.",
       "80pillars ash 1961 covered 2024", "fact", [DRISHTI, ASI],
