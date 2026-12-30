@@ -697,6 +697,22 @@ _LEAK = re.compile(r"జిల్లా|మండలం|కిలోమీటర
                    r"అని అర్థం|శాంక్షన్|దగ్గర్లో ఉంది|దగ్గర్లో,|నుంచి (?:ఉత్తర|దక్షిణ|తూర్పు|పడమ)|ప్రధాని |ఎకరాల ప్రాంగణం")
 
 
+def same_opening(lines: list[str], others: dict[str, list[str]]) -> list[str]:
+    """Sentences of the first 8 beats that another waiting script says (almost) word for word (2026-12-30: "hard to
+    believe... come" opened five waiting stories; a viewer who comes back hears a machine)."""
+    import difflib
+    cut = lambda ls: [(i, re.sub(r"[^\u0c00-\u0c7f ]", "", t).strip()) for i, x in enumerate(ls[:8]) for t in re.split(r"(?<=[.?!])\s+", x)]   # noqa: E731
+    out = []
+    for i, t in cut(lines):
+        if len(t.split()) < 2 or len(t) < 12:
+            continue
+        for name, ls in others.items():
+            if any(difflib.SequenceMatcher(None, t, u, autojunk=False).ratio() > 0.85 for _, u in cut(ls)):
+                out.append(f"beat {i}: {t!r} also opens {name}; say it another way")
+                break
+    return out
+
+
 def opening_leaks(lines: list[str]) -> list[int]:
     """Beats between ~13 s (the hook ends) and ~90 s (1.95 words a second) that stop the story for facts a stranger does not need yet."""
     out, words = [], 0
@@ -888,5 +904,8 @@ if __name__ == "__main__":
     print(f"OK: {len(b['beats'])} beats, {b['est_words']} words, visuals {b['visual_counts']}")
     if not mins and not any(x.get("cta") and "వాట్సాప్" in x["narration"] for x in b["beats"]):   # owner 2026-12-25
         print(f"warning: the line about sharing in stories is missing: run python -m ytauto.cta {args[0]}")
+    others = {f.stem: [x.get("narration", "") for x in json.loads(f.read_text(encoding="utf-8"))["beats"][:8]]
+              for f in sorted((settings.ROOT / "boards" / "queue").glob("*.json")) if f.stem != Path(args[0]).stem}
+    b["warnings"] += same_opening([x["narration"] for x in b["beats"]], others)
     for w in b["warnings"]:
         print("warning:", w)
