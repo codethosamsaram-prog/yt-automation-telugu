@@ -69,6 +69,8 @@ IMP = "https://www.imperial.ac.uk/concrete-durability/research/reinforced-concre
 UNSW = "https://unsw.edu.au/newsroom/news/2016/06/the-problem-with-reinforced-concrete0"
 HAMPI = "https://whc.unesco.org/en/list/241/"
 PENN = "https://penn.museum/sites/VRP/html/Vijay_Hist.html"
+NGH = "https://www.nationalgeographic.com/travel/article/pilgrimage-rock-hewn-temples-hampi-india"
+VF = "https://science.nasa.gov/mission/voyager/voyager-1/"
 PIB = "https://pib.gov.in/PressReleasePage.aspx?PRID=1914350"
 DC = "https://www.deccanchronicle.com/nation/current-affairs/180618/nagarjunasagar-dam-loses-25-per-cent-storage.html"
 NASA_CO2 = "https://science.nasa.gov/earth/climate-change/greenhouse-gases/the-atmosphere-getting-a-handle-on-carbon-dioxide/"
@@ -114,9 +116,9 @@ B("tea", "టీ బండి స్టవ్ ఆరిపోయింది. �
     S("an empty red city bus standing in the middle of a wide road with its doors open", "a bus with nobody inside", "open doors, empty seats seen through the windows, a dropped umbrella", "wide shot, 28 mm lens", cue="బస్సుల్లో")])
 B("gone", "ఈ ఊహలో మనుషులంతా ఒక్క రాత్రిలో మాయం. జవాబులు మాత్రం సైన్స్‌వి.", "Ee oohalo manushulanthaa okka raathrilo maayam. Javaabulu maathram science vi.", 0, [P(HYD_NANA)])
 B("proof", "మనుషులు వదిలేసిన ఒక నిజమైన చోటుని, సైంటిస్ట్స్ ఏళ్ళ తరబడి లెక్కపెట్టి చూశారు.", "Manushulu vadilesina oka nijamaina chotuni, scientists ella tharabadi lekkapetti choosaaru.", 0,
-  scene=doc("Life after Chernobyl", UGA, "UNIVERSITY OF GEORGIA, 2016",
-            ["“Our data are a testament to the resiliency of wildlife when freed from direct human pressures such as habitat loss, fragmentation and persecution,” said Beasley, a co-author on the study."],
-            "the resiliency of wildlife when freed from direct human pressures"), search="File:" + PR_AIR, reveal=True)
+  scene=doc("Chernobyl: At site of world's worst nuclear disaster, the animals have returned", SD, "CURRENT BIOLOGY STUDY, 2015",
+            ["Now, researchers reporting in the Cell Press journal Current Biology on October 5 have found that the Chernobyl site looks less like a disaster zone and more like a nature preserve, teeming with elk, roe deer, red deer, wild boar, and wolves."],
+            "looks less like a disaster zone and more like a nature preserve"), search="File:" + PR_AIR, reveal=True)
 B("humble", "నిజం చెప్పాలంటే, ఇవి చదివినప్పుడు నాకూ నమ్మబుద్ధి కాలేదు. మీతో పాటే నేనూ ఈ గడియారాన్ని ఫాలో అవుతాను.", "Nijam cheppaalante, ivi chadivinappudu naakoo nammabuddhi kaaledu. Meetho paate nenoo ee gadiyaaraanni follow avuthaanu.", 0, [P(PR_WHEEL)])
 B("promise", "చివర్లో ఒక ప్రశ్నకి జవాబు దొరుకుతుంది. మనిషి చేసిన వాటిలో, అన్నిటికంటే ఎక్కువ కాలం ఏది బతుకుతుంది?", "Chivarlo oka prashnaki javaabu dorukuthundi. Manishi chesina vaatilo, annitikante ekkuva kaalam edi brathukuthundi?", 0, [
     S("a single small golden disc floating alone in black space among faint stars", "the last thing left", "soft reflections on the gold surface, tiny grooves", "tight close-up, 85 mm lens", **SPACE)])
@@ -202,8 +204,8 @@ B("chernobyl", "మోతీ బతుకుతుందా? దీనికి 
 b.look(search="File:" + PR_AIR, **ZONE)
 B("blast", "ఏప్రిల్, నైన్టీన్ ఎయిటీ సిక్స్. చెర్నోబిల్ న్యూక్లియర్ ప్లాంట్‌లో పేలుడు, మంటలు.", "April, nineteen eighty six. Chernobyl nuclear plant lo peludu, mantalu.", 3, [P(PR_VIEW), P(PR_ROOF + "#5", cue="ప్లాంట్‌లో")])
 B("buses", "మరుసటి రోజు మధ్యాహ్నం, వెయ్యికి పైగా బస్సులు పక్కనే ఉన్న ప్రిప్యాట్ ఊరికి వచ్చాయి.", "Marusati roju madhyaahnam, veyyiki paigaa bussulu pakkane unna Pripyat ooriki vachchaayi.", 3,
-  scene=doc("P.P. Volkov's Report to the Central Committee of the Ukrainian Communist Party, 27 April 1986", WIL, "WILSON CENTER DIGITAL ARCHIVE",
-            ["Evacuation of Pripyat began at 13.30 on April 27."], "Evacuation of Pripyat began at 13.30 on April 27."), search="File:" + PR_AIR)
+  scene=doc("Chernobyl Disaster: Timeline of Nuclear Accident", HIS, "HISTORY.COM",
+            ["The evacuation of 47,000 inhabitants of Pripyat in over a thousand buses only took a few hours."], "in over a thousand buses only took a few hours"), search="File:" + PR_AIR)
 B("hours", "కొన్ని గంటల్లోనే ఊరు మొత్తం ఖాళీ అయిపోయింది.", "Konni gantallone ooru mottham khaali aipoyindi.", 3, [
     S("a long line of 1980s yellow and white buses on a road between concrete apartment blocks", "the town leaves in one afternoon", "dusty road, birch trees, open bus doors", "wide shot, 28 mm lens",
       setting="a Soviet town of concrete apartment blocks in northern Ukraine in 1986", weather="warm spring afternoon", light="soft afternoon sun", grade="faded 1980s colour film, soft grain")])
@@ -230,9 +232,9 @@ B("wolves", "షాకింగ్ ఏంటంటే, తోడేళ్ళు.
       label="7 TIMES MORE", te="ఏడు రెట్లు")], reveal=True)
 B("how", "రేడియేషన్ ఉన్న చోటే! ఇదెలా సాధ్యం?", "Radiation unna chote! Idelaa saadhyam?", 3, [P(PR_AIR)])
 B("smith", "ప్రొఫెసర్ జిమ్ స్మిత్ మాట ఇది. రేడియేషన్ జంతువులకి మంచిదని కాదు.", "Professor Jim Smith maata idi. Radiation janthuvulaki manchidani kaadu.", 3,
-  scene=doc("Life after Chernobyl", UGA, "UNIVERSITY OF GEORGIA, 2016",
-            ["“This doesn’t mean radiation is good for wildlife, just that the effects of human habitation, including hunting, farming and forestry, are a lot worse,” said Jim Smith, a professor of environmental science at the University of Portsmouth"],
-            "the effects of human habitation, including hunting, farming and forestry, are a lot worse"), search="File:" + PR_AIR)
+  scene=doc("Chernobyl: At site of world's worst nuclear disaster, the animals have returned", SD, "PROF. JIM SMITH, UNIVERSITY OF PORTSMOUTH",
+            ["\"This doesn't mean radiation is good for wildlife, just that the effects of human habitation, including hunting, farming, and forestry, are a lot worse."],
+            "the effects of human habitation, including hunting, farming, and forestry, are a lot worse"), search="File:" + PR_AIR)
 B("worse", "వేట, వ్యవసాయం, చెట్లు నరకడం... మనుషులు చేసే ఆ నష్టం, రేడియేషన్ కంటే చాలా ఎక్కువ.", "Veta, vyavasaayam, chetlu narakadam... Manushulu chese aa nashtam, radiation kante chaalaa ekkuva.", 3, [
     S("a long row of freshly cut tree stumps at the edge of a forest with tractor tracks in the mud", "what people do to a forest", "fresh sawdust, deep tyre marks, a broken branch", "wide shot, 28 mm lens",
       setting="a farmed forest edge in eastern Europe", weather="cool cloudy day", light="flat grey daylight", grade="muted natural colours, realistic photograph")])
@@ -252,7 +254,8 @@ B("grass", "రోడ్ల పగుళ్ళలో గడ్డి. ఫుట�
     S("green moss and small plants growing along a cracked grey concrete wall of an Indian apartment block", "the city turns green", "black water stains, a peepal sapling in a crack, a rusty pipe", "tight close-up, 85 mm lens"), P(PR_ROOF + "#40", cue="బిల్డింగ్")])
 B("pripyatnow", "ఊహ కాదు, ప్రిప్యాట్ ఫోటోలు చూడండి. ఊరి మధ్యలో ఇప్పుడు అడవి పెరిగింది.", "Ooha kaadu, Pripyat photolu choodandi. Oori madhyalo ippudu adavi perigindi.", 4, [P(PR_AIR + "#55")])
 B("towers", "హైదరాబాద్ టవర్లు మనుషులు లేకుండా ఎన్నాళ్ళు నిలుస్తాయి? జవాబు, లోపలి ఇనుప కడ్డీల్లో ఉంది.", "Hyderabad towerlu manushulu lekunda ennaallu nilusthaayi? Javaabu, lopali inupa kaddeello undi.", 4, [P(HYD_FIN + "#25")])
-B("rcc", "మన బిల్డింగ్‌ల కాంక్రీట్ లోపల స్టీల్ కడ్డీలు ఉంటాయి. దీన్ని ఆర్ సీ సీ అని పిలుస్తారు.", "Mana building la concrete lopala steel kaddeelu untaayi. Deenni R C C ani pilusthaaru.", 4, [P(REBAR)])
+B("rcc", "మన బిల్డింగ్‌ల కాంక్రీట్ లోపల స్టీల్ కడ్డీలు ఉంటాయి. దీన్ని ఆర్ సీ సీ అని పిలుస్తారు.", "Mana building la concrete lopala steel kaddeelu untaayi. Deenni R C C ani pilusthaaru.", 4, None,
+  check("INSIDE OUR BUILDINGS", ("CONCRETE", True, 0.6), ("STEEL BARS", True, 1.6), ("RAIN WATER", False, 3.0)), search="File:" + REBAR)
 B("water", "వర్షం నీళ్ళు చిన్న చిన్న పగుళ్ళలోకి దిగుతాయి. లోపలి స్టీల్‌కి తుప్పు పడుతుంది.", "Varsham neellu chinna chinna pagullaloki digutaayi. Lopali steel ki thuppu paduthundi.", 4, [
     S("rain water running down a cracked grey concrete column with a brown rust stain leaking out of the crack", "water finds the steel", "drops on the crack, a rust streak, peeling paint", "tight close-up, 85 mm lens",
       weather="steady monsoon rain", **clip("rain water runs slowly down a cracked concrete column.", "a thin brown rust stain spreads slowly along the wet crack.", "the water keeps running, the column stays still, the light stays steady to the end.",
@@ -269,20 +272,20 @@ B("decades", "సాదా కాంక్రీట్ వందల ఏళ్ళ
 B("before", "అంటే, మన కళ్ళముందే కట్టిన ఈ కొత్త టవర్లు, పాత రాతి గుళ్ళ కంటే ముందే పడిపోవచ్చు.", "Ante, mana kallamunde kattina ee kottha towerlu, paatha raathi gulla kante munde padipovachchu.", 4, [P(HYD_RAJA + "#30")])
 B("hampi", "నమ్మడం కష్టంగా ఉందా? మన దక్షిణాదిలోనే దీనికి ఒక పెద్ద రుజువు ఉంది. హంపి.", "Nammadam kashtamgaa undaa? Mana dakshinaadilone deeniki oka pedda rujuvu undi. Hampi.", 4, [P(HAMPI1)])
 B("capital", "ఒకప్పుడు విజయనగర సామ్రాజ్యానికి చివరి రాజధాని. ప్రపంచ యాత్రికులు మెచ్చుకున్న నగరం.", "Okappudu Vijayanagara saamraajyaaniki chivari raajadhaani. Prapancha yaathrikulu mechchukunna nagaram.", 4, [P(HAMPI3)])
-B("fifteen", "పదిహేను వందల అరవై ఐదులో యుద్ధం తర్వాత, ఆరు నెలల పాటు దోచుకున్నారు. తర్వాత నగరాన్ని వదిలేశారు.", "Padihenu vandala aravai aidulo yuddham tharvaatha, aaru nelala paatu dochukunnaaru. Tharvaatha nagaraanni vadilesaaru.", 4,
-  scene=doc("Group of Monuments at Hampi", HAMPI, "UNESCO WORLD HERITAGE CENTRE",
-            ["Conquered by the Deccan Muslim confederacy in 1565, the city was pillaged over a period of six months before being abandoned."], "pillaged over a period of six months before being abandoned"),
+B("fifteen", "పదిహేను వందల అరవై ఐదులో యుద్ధం తర్వాత, నెలల తరబడి దోచుకున్నారు. తర్వాత నగరాన్ని వదిలేశారు.", "Padihenu vandala aravai aidulo yuddham tharvaatha, nelala tharabadi dochukunnaaru. Tharvaatha nagaraanni vadilesaaru.", 4,
+  scene=doc("Photo story: a pilgrimage to the rock-hewn temples of Hampi, India", NGH, "NATIONAL GEOGRAPHIC",
+            ["Conquered by a group of sultanates known as the Deccan Confederation in 1565, the city was plundered for months before being abandoned."], "the city was plundered for months before being abandoned"),
   search="File:" + HAMPI1)
 B("stood", "నాలుగున్నర శతాబ్దాల తర్వాత కూడా, అక్కడ వెయ్యికి పైగా రాతి కట్టడాలు నిలబడి ఉన్నాయి. కొన్ని సగం కూలిపోయి.", "Naalugunnara shathaabdaala tharvaatha kooda, akkada veyyiki paigaa raathi kattadaalu nilabadi unnaayi. Konni sagam koolipoyi.", 4, [P(HAMPI2), P(HAMPI4, cue="కొన్ని")])
 B("stone", "మనుషులు లేని నగరంలో, చివరిదాకా నిలిచేది రాయే. స్టీల్ కాదు.", "Manushulu leni nagaramlo, chivaridaakaa nilichedi raaye. Steel kaadu.", 4, [P(HAMPI3 + "#20")])
 
 # ================================================================ 5 the dam on the Krishna
-b.look(search="File:" + KRISHNA1, **DAM)
+b.look(search="File:" + KRISHNA2, **DAM)
 B("sagar", "కృష్ణా నది మీద నాగార్జున సాగర్ డ్యామ్. మనుషులు లేని రోజు, దీనికి ఏమవుతుంది?", "Krishnaa nadi meeda Naagaarjuna Saagar dam. Manushulu leni roju, deeniki emavuthundi?", 5, [
     S("a long grey stone dam with a row of steel spillway gates holding back a huge calm lake among dry hills", "the giant wall on the Krishna", "wet stone, closed steel gates, a road on top of the dam", "wide establishing shot, 24 mm lens",
       hero=True, label="NAGARJUNA SAGAR",
       **clip("a long stone dam holds back a calm lake under heavy clouds.", "low grey clouds drift slowly over the dam and the hills.", "the clouds keep drifting, the dam stays still, the light stays steady to the end.",
-             "locked wide camera, very slow push in", "only the clouds and small ripples move", "wind, water lapping")), P(KRISHNA1, cue="కృష్ణా")])
+             "locked wide camera, very slow push in", "only the clouds and small ripples move", "wind, water lapping"))])
 B("drink", "హైదరాబాద్ తాగే నీళ్ళలో ఎక్కువ భాగం కూడా ఈ సాగర్ నుంచే వస్తాయి.", "Hyderabad thaage neellalo ekkuva bhaagam kooda ee Saagar nunche vasthaayi.", 5, [
     S("a big steel water pipeline running across dry fields toward a city on the horizon", "the city's water line", "riveted steel, dry grass, a pump house far away", "wide shot, 28 mm lens",
       setting="dry fields of Telangana between a big reservoir and Hyderabad", weather="hot dry day", light="bright flat daylight", grade="natural warm colours, realistic photograph")])
@@ -300,12 +303,12 @@ B("silt", "కానీ ఒక విషయం మాత్రం ఖాయం. 
 B("settle", "ఆ మట్టి డ్యామ్ వెనక అడుగున కూర్చుంటుంది. నీళ్ళు పట్టే చోటు తగ్గిపోతుంది.", "Aa matti dam venaka aduguna koorchuntundi. Neellu patte chotu thaggipothundi.", 5,
   scene=doc("Desilting of Rivers and Water Bodies", PIB, "PIB, MINISTRY OF JAL SHAKTI, 2023",
             ["However, the accumulation of silt in reservoirs / water bodies leads to reduction of their water storage capacity."], "leads to reduction of their water storage capacity"),
-  search="File:" + KRISHNA1)
+  search="File:" + KRISHNA2)
 B("quarter", "రెండు వేల పద్దెనిమిది నాటి ఒక పేపర్ రిపోర్ట్ చూడండి. సాగర్ అప్పటికే నాలుగో వంతు చోటు మట్టికి కోల్పోయింది. అంటే ఎంత?", "Rendu vela paddhenimidi naati oka paper report choodandi. Saagar appatike naalugo vanthu chotu mattiki kolpoyindi. Ante entha?", 5,
   scene=doc("Nagarjunasagar dam loses 25 per cent storage", DC, "DECCAN CHRONICLE, 18 JUNE 2018",
             ["Hyderabad: The Nagarjunasagar dam has lost as much as 25 per cent of its storage capacity due to the accumulation of silt over the years."],
             "lost as much as 25 per cent of its storage capacity", style="news", outlet="Deccan Chronicle", date="18 Jun 2018"),
-  search="File:" + KRISHNA1, reveal=True)
+  search="File:" + KRISHNA2, reveal=True)
 B("pots", "అంటే, నాలుగు బిందెలు పట్టే చోట, మూడే పడుతున్నాయి.", "Ante, naalugu bindelu patte chota, moode paduthunnaayi.", 5, [
     S("four brass water pots in a row on a stone floor, three full of water and one filled with brown mud", "one pot in four is mud", "shining brass, water reflections, wet mud", "medium close shot, 50 mm lens",
       setting="a village courtyard in Telangana", weather="dry warm air", light="soft morning sunlight", grade="warm natural colours, realistic photograph")])
@@ -323,7 +326,7 @@ B("co2", "కానీ మనం వదిలిన ఒకటి మాత్ర
 B("thousand", "నాసా లెక్క ప్రకారం, అది మూడు వందల నుంచి వెయ్యి ఏళ్ళ వరకు గాల్లోనే తిరుగుతుంది.", "NASA lekka prakaaram, adi moodu vandala nunchi veyyi ella varaku gaallone thiruguthundi.", 5,
   scene=doc("The Atmosphere: Getting a Handle on Carbon Dioxide", NASA_CO2, "NASA",
             ["Once it’s added to the atmosphere, it hangs around, for a long time: between 300 to 1,000 years."], "between 300 to 1,000 years"), search="File:" + DOT)
-B("tens", "పూర్తిగా పాత స్థాయికి రావాలంటే, పదుల వేల ఏళ్ళు కూడా సరిపోవని ఇంకో లెక్క చెబుతోంది.", "Poorthigaa paatha sthaayiki raavaalante, padula vela ellu kooda saripovani inko lekka chebuthondi.", 5, [
+B("tens", "అంటే, మన తర్వాత పది తరాలు గడిచినా, మనం వదిలిన పొగ గాల్లోనే తిరుగుతూ ఉంటుంది.", "Ante, mana tharvaatha padi tharaalu gadichinaa, manam vadilina poga gaallone thiruguthoo untundi.", 5, [
     S("a calm wide blue sky over a green forest that has grown over an old city, seen from a hill", "the air still remembers us", "tree tops, a faint haze, old towers covered in green far away", "wide establishing shot, 24 mm lens", **GREEN)])
 
 # ================================================================ 6 what lasts longest
@@ -403,8 +406,8 @@ I("thousand", "slow", "చెట్లు, సముద్రం దాన్న
 
 K = b.keys
 claims = [
-    C("A University of Georgia co-author said the Chernobyl census data show how wildlife recovers when freed from direct human pressures.", "proof", "fact", [UGA, SD],
-      "“Our data are a testament to the resiliency of wildlife when freed from direct human pressures such as habitat loss, fragmentation and persecution,” said Beasley, a co-author on the study."),
+    C("A 2015 Current Biology study found that the Chernobyl site, left by people, looks more like a nature preserve full of elk, deer, wild boar and wolves.", "proof", "fact", [SD, UGA],
+      "the Chernobyl site looks less like a disaster zone and more like a nature preserve, teeming with elk, roe deer, red deer, wild boar, and wolves"),
     C("In July 2012 the Indian grid collapsed on two days; more than 600 million people (620 million by one count) lost power.", "blackout sixty paper engineers", "fact", [BRU, PBS], "The power outage affected 620 million people in India."),
     C("Three regional grids collapsed and more than half the country was blacked out; the press called it the world's worst blackout.", "blackout sixty worst", "fact", [PBS, BRU],
       "A massive power failure hit India for the second day running as three regional power grids collapsed, blacking out more than half the country in a crisis affecting more than 600 million people."),
@@ -413,7 +416,7 @@ claims = [
     C("Heavy rain in late March 2020 also helped clear the air; NASA's Pawan Gupta said aerosol levels did not go up again after the rain.", "rain gupta", "fact", [NASA_AIR, DTE],
       "“After the rainfall, I was really impressed that aerosol levels didn’t go up and return to normal,” Gupta added."),
     C("The Chernobyl accident (explosion and fire) happened in April 1986.", "blast", "fact", [NGD, HIS, NBC], "The dogs were assumed to be descendants of those abandoned after the devastating April 26, 1986, explosions and fire at the plant"),
-    C("The evacuation of Pripyat began at 13:30 on 27 April 1986 with a column of about 1,100 buses; it took only a few hours.", "buses hours", "fact", [WIL, HIS], "Evacuation of Pripyat began at 13.30 on April 27."),
+    C("The evacuation of Pripyat began at 13:30 on 27 April 1986 with a column of about 1,100 buses; it took only a few hours.", "buses hours", "fact", [WIL, HIS], "The evacuation of 47,000 inhabitants of Pripyat in over a thousand buses only took a few hours."),
     C("Many residents had to leave their pets behind.", "pets never", "fact", [NGD, NBC], "People were forced to leave their beloved pets behind and many never returned to the 1,000-square-mile Chernobyl Exclusion Zone."),
     C("Free-roaming dogs still live in the zone; a genetic study found they descend from the dogs there at the time of the accident (mostly the pets left behind).", "still heirs", "fact", [NGD, NBC],
       "The study revealed that the dogs are descendants of those present at the time of the accident."),
@@ -421,7 +424,7 @@ claims = [
     C("Elk, roe deer, red deer and wild boar in the exclusion zone are about as abundant as in four uncontaminated nature reserves.", "deer lesson", "fact", [SD, UGA],
       "The relative abundance of elk, roe deer, red deer, and wild boar within the exclusion zone are now similar to those in four uncontaminated nature reserves in the region, the researchers report."),
     C("The wolf numbers in and around Chernobyl are more than seven times those in the nearby reserves.", "wolves how", "fact", [UGA, SD],
-      "The census data on wolves in the area indicate they are at least seven times greater in number than those living in the nearby reserves."),
+      "The number of wolves living in and around the Chernobyl site is more than seven times greater than can be found in those nature reserves."),
     C("Jim Smith (University of Portsmouth): radiation is not good for wildlife, but hunting, farming and forestry are a lot worse.", "smith worse story", "fact", [UGA, SD],
       "“This doesn’t mean radiation is good for wildlife, just that the effects of human habitation, including hunting, farming and forestry, are a lot worse,” said Jim Smith"),
     C("Endangered Przewalski's horses were introduced into the area around Chernobyl in 1998.", "horses", "fact", [NG16, UGA],
@@ -432,22 +435,20 @@ claims = [
       "Corrosion causes cracking and spalling of the concrete cover, loss of load bearing capacity and ultimately structural collapse."),
     C("Plain concrete can last for centuries, but reinforced concrete can rust and deteriorate in decades.", "decades before", "fact", [UNSW, IMP],
       "But unlike plain concrete, which can last for centuries, reinforced concrete can succumb to rust, deteriorating in decades, writes Guy Keulemans."),
-    C("Hampi was the last capital of the Vijayanagara empire; after its conquest in 1565 the city was pillaged for six months and abandoned; more than 1,000 standing or partly ruined structures remain.",
-      "capital fifteen stood", "fact", [HAMPI, PENN],
-      "Conquered by the Deccan Muslim confederacy in 1565, the city was pillaged over a period of six months before being abandoned."),
+    C("Hampi was the last capital of the Vijayanagara empire; after its conquest in 1565 the city was plundered for months (six, says UNESCO) and abandoned; more than 1,000 standing or partly ruined structures remain.",
+      "capital fifteen stood", "fact", [NGH, HAMPI, PENN],
+      "Conquered by a group of sultanates known as the Deccan Confederation in 1565, the city was plundered for months before being abandoned."),
     C("Rivers carry silt; silt settling in reservoirs reduces their storage capacity; de-silting is mainly the job of the dam owners.", "silt settle owners fill", "fact", [PIB, DC],
       "However, the accumulation of silt in reservoirs / water bodies leads to reduction of their water storage capacity."),
     C("A 2018 Deccan Chronicle report, citing a Central Water Commission remote-sensing study, said Nagarjunasagar had lost as much as 25 per cent of its storage to silt; the dam also supplies drinking water to Hyderabad.",
       "quarter pots drink", "fact", [DC, PIB], "The Nagarjunasagar dam has lost as much as 25 per cent of its storage capacity due to the accumulation of silt over the years."),
-    C("Carbon dioxide added to the atmosphere stays for a long time: 300 to 1,000 years (NASA); plants and the ocean absorb it only slowly.", "thousand slow", "fact", [NASA_CO2, USGS], "Once it’s added to the atmosphere, it hangs around, for a long time: between 300 to 1,000 years."),
-    C("Even tens of thousands of years later the atmosphere would not return to pre-industrial CO2 levels (NASA graph, USGS).", "tens", "fact", [USGS, NASA_CO2],
-      "The atmosphere would then not return to pre-industrial levels even tens of thousands of years into the future."),
+    C("Carbon dioxide added to the atmosphere stays for a long time: 300 to 1,000 years (NASA); plants and the ocean absorb it only slowly.", "thousand slow tens", "fact", [NASA_CO2, USGS], "Once it’s added to the atmosphere, it hangs around, for a long time: between 300 to 1,000 years."),
     C("The Delhi iron pillar is about 1,600 years old, about 6 tons in weight, rising about 17 feet above the platform, and is famous for its corrosion resistance.", "pillar age rustnot", "fact", [JOM, QUTB, BOOK],
       "The design and construction of the decorative bell capital of the 1,600 year old Delhi iron pillar attests to the high degree of skill of the ancient Indian blacksmiths in working iron."),
     C("R. Balasubramaniam (IIT Kanpur) explained the pillar's corrosion resistance by a protective passive film; others credit Delhi's mild, dry climate.", "bala film dry", "disputed", [BOOK, JOM, QUTB],
       "the process of formation of the protective passive film (which is responsible for the superior corrosion resistance of the pillar) is explained"),
-    C("NASA launched the two Voyager spacecraft in 1977; both are now in interstellar space.", "voyager beyond", "fact", [JPL, SPC],
-      "Humanity’s only probes in interstellar space, Voyager 1 and its twin, Voyager 2, launched in 1977 to take advantage of a rare planetary alignment."),
+    C("NASA launched the two Voyager spacecraft in 1977; both are now in interstellar space.", "voyager beyond", "fact", [VF, SPC, JPL],
+      "Launched in 1977 to fly by Jupiter and Saturn, Voyager 1 crossed into interstellar space in August 2012 and continues to collect data."),
     C("Each Voyager carries a golden record with sounds, music and greetings in 55 languages.", "record", "fact", [GREET, USC], "In addition to pictures and music and sounds from earth, greetings in 55 languages were included."),
     C("One greeting is in Telugu; NASA gives its meaning as 'Greetings. Best wishes from Telugu-speaking people.' The page names no speaker.", "voice greet travel nobodyname", "fact", [GREET, USC], "Best wishes from Telugu-speaking people."),
     C("President Jimmy Carter's message on the record says it is likely to survive a billion years.", "carter billion", "fact", [CARTER, USC], "It is likely to survive a billion years into our future"),

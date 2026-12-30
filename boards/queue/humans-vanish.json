@@ -160,16 +160,16 @@
  "queue_order": 1,
  "claims": [
   {
-   "claim": "A University of Georgia co-author said the Chernobyl census data show how wildlife recovers when freed from direct human pressures.",
+   "claim": "A 2015 Current Biology study found that the Chernobyl site, left by people, looks more like a nature preserve full of elk, deer, wild boar and wolves.",
    "beats": [
     3
    ],
    "status": "fact",
    "sources": [
-    "https://research.uga.edu/news/?p=16880",
-    "https://www.sciencedaily.com/releases/2015/10/151005132553.htm"
+    "https://www.sciencedaily.com/releases/2015/10/151005132553.htm",
+    "https://research.uga.edu/news/?p=16880"
    ],
-   "quote": "“Our data are a testament to the resiliency of wildlife when freed from direct human pressures such as habitat loss, fragmentation and persecution,” said Beasley, a co-author on the study."
+   "quote": "the Chernobyl site looks less like a disaster zone and more like a nature preserve, teeming with elk, roe deer, red deer, wild boar, and wolves"
   },
   {
    "claim": "In July 2012 the Indian grid collapsed on two days; more than 600 million people (620 million by one count) lost power.",
@@ -251,7 +251,7 @@
     "https://digitalarchive.umd.edu/document/102673/download",
     "https://www.history.com/articles/chernobyl-disaster-timeline"
    ],
-   "quote": "Evacuation of Pripyat began at 13.30 on April 27."
+   "quote": "The evacuation of 47,000 inhabitants of Pripyat in over a thousand buses only took a few hours."
   },
   {
    "claim": "Many residents had to leave their pets behind.",
@@ -315,7 +315,7 @@
     "https://research.uga.edu/news/?p=16880",
     "https://www.sciencedaily.com/releases/2015/10/151005132553.htm"
    ],
-   "quote": "The census data on wolves in the area indicate they are at least seven times greater in number than those living in the nearby reserves."
+   "quote": "The number of wolves living in and around the Chernobyl site is more than seven times greater than can be found in those nature reserves."
   },
   {
    "claim": "Jim Smith (University of Portsmouth): radiation is not good for wildlife, but hunting, farming and forestry are a lot worse.",
@@ -383,7 +383,7 @@
    "quote": "But unlike plain concrete, which can last for centuries, reinforced concrete can succumb to rust, deteriorating in decades, writes Guy Keulemans."
   },
   {
-   "claim": "Hampi was the last capital of the Vijayanagara empire; after its conquest in 1565 the city was pillaged for six months and abandoned; more than 1,000 standing or partly ruined structures remain.",
+   "claim": "Hampi was the last capital of the Vijayanagara empire; after its conquest in 1565 the city was plundered for months (six, says UNESCO) and abandoned; more than 1,000 standing or partly ruined structures remain.",
    "beats": [
     75,
     76,
@@ -391,10 +391,11 @@
    ],
    "status": "fact",
    "sources": [
+    "https://www.nationalgeographic.com/travel/article/pilgrimage-rock-hewn-temples-hampi-india",
     "https://whc.unesco.org/en/list/241/",
     "https://penn.museum/sites/VRP/html/Vijay_Hist.html"
    ],
-   "quote": "Conquered by the Deccan Muslim confederacy in 1565, the city was pillaged over a period of six months before being abandoned."
+   "quote": "Conquered by a group of sultanates known as the Deccan Confederation in 1565, the city was plundered for months before being abandoned."
   },
   {
    "claim": "Rivers carry silt; silt settling in reservoirs reduces their storage capacity; de-silting is mainly the job of the dam owners.",
@@ -429,7 +430,8 @@
    "claim": "Carbon dioxide added to the atmosphere stays for a long time: 300 to 1,000 years (NASA); plants and the ocean absorb it only slowly.",
    "beats": [
     94,
-    95
+    95,
+    96
    ],
    "status": "fact",
    "sources": [
@@ -437,18 +439,6 @@
     "https://www.usgs.gov/media/images/nasa-graph-atmospheric-carbon-dioxide-rise"
    ],
    "quote": "Once it’s added to the atmosphere, it hangs around, for a long time: between 300 to 1,000 years."
-  },
-  {
-   "claim": "Even tens of thousands of years later the atmosphere would not return to pre-industrial CO2 levels (NASA graph, USGS).",
-   "beats": [
-    96
-   ],
-   "status": "fact",
-   "sources": [
-    "https://www.usgs.gov/media/images/nasa-graph-atmospheric-carbon-dioxide-rise",
-    "https://science.nasa.gov/earth/climate-change/greenhouse-gases/the-atmosphere-getting-a-handle-on-carbon-dioxide/"
-   ],
-   "quote": "The atmosphere would then not return to pre-industrial levels even tens of thousands of years into the future."
   },
   {
    "claim": "The Delhi iron pillar is about 1,600 years old, about 6 tons in weight, rising about 17 feet above the platform, and is famous for its corrosion resistance.",
@@ -488,10 +478,11 @@
    ],
    "status": "fact",
    "sources": [
-    "https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
-    "https://www.space.com/space-exploration/voyager/1-light-day-from-earth-nasas-voyager-1-probe-hits-huge-milestone-in-interstellar-space"
+    "https://science.nasa.gov/mission/voyager/voyager-1/",
+    "https://www.space.com/space-exploration/voyager/1-light-day-from-earth-nasas-voyager-1-probe-hits-huge-milestone-in-interstellar-space",
+    "https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
    ],
-   "quote": "Humanity’s only probes in interstellar space, Voyager 1 and its twin, Voyager 2, launched in 1977 to take advantage of a rare planetary alignment."
+   "quote": "Launched in 1977 to fly by Jupiter and Saturn, Voyager 1 crossed into interstellar space in August 2012 and continues to collect data."
   },
   {
    "claim": "Each Voyager carries a golden record with sounds, music and greetings in 55 languages.",
@@ -703,14 +694,14 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "Life after Chernobyl",
-     "source": "https://research.uga.edu/news/?p=16880",
-     "headline": "UNIVERSITY OF GEORGIA, 2016",
+     "title": "Chernobyl: At site of world's worst nuclear disaster, the animals have returned",
+     "source": "https://www.sciencedaily.com/releases/2015/10/151005132553.htm",
+     "headline": "CURRENT BIOLOGY STUDY, 2015",
      "paragraphs": [
-      "“Our data are a testament to the resiliency of wildlife when freed from direct human pressures such as habitat loss, fragmentation and persecution,” said Beasley, a co-author on the study."
+      "Now, researchers reporting in the Cell Press journal Current Biology on October 5 have found that the Chernobyl site looks less like a disaster zone and more like a nature preserve, teeming with elk, roe deer, red deer, wild boar, and wolves."
      ],
      "highlight": [
-      "the resiliency of wildlife when freed from direct human pressures"
+      "looks less like a disaster zone and more like a nature preserve"
      ]
     }
    }
@@ -822,7 +813,7 @@
       "details": "a crumpled wrapper, dew on the stone, a shut steel shutter",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ]
   },
@@ -1238,7 +1229,7 @@
       "details": "a dark bulb, steel vessels on the counter, a calendar",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1548,7 +1539,7 @@
       "details": "tall grass, a dry canal, far towers",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1657,14 +1648,14 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "P.P. Volkov's Report to the Central Committee of the Ukrainian Communist Party, 27 April 1986",
-     "source": "https://digitalarchive.umd.edu/document/102673/download",
-     "headline": "WILSON CENTER DIGITAL ARCHIVE",
+     "title": "Chernobyl Disaster: Timeline of Nuclear Accident",
+     "source": "https://www.history.com/articles/chernobyl-disaster-timeline",
+     "headline": "HISTORY.COM",
      "paragraphs": [
-      "Evacuation of Pripyat began at 13.30 on April 27."
+      "The evacuation of 47,000 inhabitants of Pripyat in over a thousand buses only took a few hours."
      ],
      "highlight": [
-      "Evacuation of Pripyat began at 13.30 on April 27."
+      "in over a thousand buses only took a few hours"
      ]
     }
    }
@@ -1707,7 +1698,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ]
@@ -1988,14 +1979,14 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "Life after Chernobyl",
-     "source": "https://research.uga.edu/news/?p=16880",
-     "headline": "UNIVERSITY OF GEORGIA, 2016",
+     "title": "Chernobyl: At site of world's worst nuclear disaster, the animals have returned",
+     "source": "https://www.sciencedaily.com/releases/2015/10/151005132553.htm",
+     "headline": "PROF. JIM SMITH, UNIVERSITY OF PORTSMOUTH",
      "paragraphs": [
-      "“This doesn’t mean radiation is good for wildlife, just that the effects of human habitation, including hunting, farming and forestry, are a lot worse,” said Jim Smith, a professor of environmental science at the University of Portsmouth"
+      "\"This doesn't mean radiation is good for wildlife, just that the effects of human habitation, including hunting, farming, and forestry, are a lot worse."
      ],
      "highlight": [
-      "the effects of human habitation, including hunting, farming and forestry, are a lot worse"
+      "the effects of human habitation, including hunting, farming, and forestry, are a lot worse"
      ]
     }
    }
@@ -2123,7 +2114,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     }
    ]
@@ -2330,7 +2321,7 @@
       "details": "broken concrete, wet soil, a fallen leaf",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 61
@@ -2379,17 +2370,30 @@
    "chapter": 4,
    "search": "File:Funchal Carbonatation Rebar.JPG",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Funchal Carbonatation Rebar.JPG",
-   "shots": [
-    {
-     "search": "File:Funchal Carbonatation Rebar.JPG",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right",
-     "pick": 1
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "INSIDE OUR BUILDINGS",
+     "items": [
+      {
+       "text": "CONCRETE",
+       "ok": true,
+       "at": 0.6
+      },
+      {
+       "text": "STEEL BARS",
+       "ok": true,
+       "at": 1.6
+      },
+      {
+       "text": "RAIN WATER",
+       "ok": false,
+       "at": 3.0
+      }
+     ]
     }
-   ],
+   },
    "seed_beat": 64
   },
   {
@@ -2413,7 +2417,7 @@
       "details": "drops on the crack, a rust streak, peeling paint",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "clip": {
       "t0": "rain water runs slowly down a cracked concrete column.",
       "t1": "a thin brown rust stain spreads slowly along the wet crack.",
@@ -2440,7 +2444,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -2490,7 +2494,7 @@
       "details": "dry paint, leaves, a rusted railing",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 68
@@ -2531,7 +2535,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
@@ -2550,7 +2554,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -2569,15 +2573,15 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
    "seed_beat": 72
   },
   {
-   "narration": "పదిహేను వందల అరవై ఐదులో యుద్ధం తర్వాత, ఆరు నెలల పాటు దోచుకున్నారు. తర్వాత నగరాన్ని వదిలేశారు.",
-   "narration_roman": "Padihenu vandala aravai aidulo yuddham tharvaatha, aaru nelala paatu dochukunnaaru. Tharvaatha nagaraanni vadilesaaru.",
+   "narration": "పదిహేను వందల అరవై ఐదులో యుద్ధం తర్వాత, నెలల తరబడి దోచుకున్నారు. తర్వాత నగరాన్ని వదిలేశారు.",
+   "narration_roman": "Padihenu vandala aravai aidulo yuddham tharvaatha, nelala tharabadi dochukunnaaru. Tharvaatha nagaraanni vadilesaaru.",
    "chapter": 4,
    "search": "File:Hampi Bazaar.jpg",
    "visual_type": "ai_image",
@@ -2585,14 +2589,14 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "Group of Monuments at Hampi",
-     "source": "https://whc.unesco.org/en/list/241/",
-     "headline": "UNESCO WORLD HERITAGE CENTRE",
+     "title": "Photo story: a pilgrimage to the rock-hewn temples of Hampi, India",
+     "source": "https://www.nationalgeographic.com/travel/article/pilgrimage-rock-hewn-temples-hampi-india",
+     "headline": "NATIONAL GEOGRAPHIC",
      "paragraphs": [
-      "Conquered by the Deccan Muslim confederacy in 1565, the city was pillaged over a period of six months before being abandoned."
+      "Conquered by a group of sultanates known as the Deccan Confederation in 1565, the city was plundered for months before being abandoned."
      ],
      "highlight": [
-      "pillaged over a period of six months before being abandoned"
+      "the city was plundered for months before being abandoned"
      ]
     }
    },
@@ -2611,7 +2615,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     },
     {
@@ -2619,7 +2623,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "cue": "కొన్ని",
      "pick": 1
     }
@@ -2639,7 +2643,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -2649,7 +2653,7 @@
    "narration": "కృష్ణా నది మీద నాగార్జున సాగర్ డ్యామ్. మనుషులు లేని రోజు, దీనికి ఏమవుతుంది?",
    "narration_roman": "Krishnaa nadi meeda Naagaarjuna Saagar dam. Manushulu leni roju, deeniki emavuthundi?",
    "chapter": 5,
-   "search": "File:River Krishna at Srisailam Reservoir.jpg",
+   "search": "File:Afternoon in Nallamalla forest Krishna River.jpg",
    "visual_type": "ai_image",
    "visual": "a long grey stone dam with a row of steel spillway gates holding back a huge calm lake among dry hills",
    "shots": [
@@ -2666,7 +2670,7 @@
       "details": "wet stone, closed steel gates, a road on top of the dam",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "NAGARJUNA SAGAR",
      "clip": {
       "t0": "a long stone dam holds back a calm lake under heavy clouds.",
@@ -2678,15 +2682,6 @@
      },
      "clip_from": "still",
      "hero": true
-    },
-    {
-     "search": "File:River Krishna at Srisailam Reservoir.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in",
-     "cue": "కృష్ణా",
-     "pick": 1
     }
    ],
    "seed_beat": 76
@@ -2695,7 +2690,7 @@
    "narration": "హైదరాబాద్ తాగే నీళ్ళలో ఎక్కువ భాగం కూడా ఈ సాగర్ నుంచే వస్తాయి.",
    "narration_roman": "Hyderabad thaage neellalo ekkuva bhaagam kooda ee Saagar nunche vasthaayi.",
    "chapter": 5,
-   "search": "File:River Krishna at Srisailam Reservoir.jpg",
+   "search": "File:Afternoon in Nallamalla forest Krishna River.jpg",
    "visual_type": "ai_image",
    "visual": "a big steel water pipeline running across dry fields toward a city on the horizon",
    "shots": [
@@ -2712,7 +2707,7 @@
       "details": "riveted steel, dry grass, a pump house far away",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 77
@@ -2738,7 +2733,7 @@
       "details": "brown water, foam, uprooted branches",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "clip": {
       "t0": "a wide brown river flows fast between rocky hills.",
       "t1": "the brown water rolls and foams over hidden rocks.",
@@ -2754,7 +2749,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "cue": "డ్యామ్",
      "pick": 1
     }
@@ -2765,7 +2760,7 @@
    "narration": "గేట్లు ఎవరు ఎత్తుతారు? కంట్రోల్ రూమ్‌లో ఒక్కరూ లేరు.",
    "narration_roman": "Gaetlu evaru etthuthaaru? Control room lo okkaroo leru.",
    "chapter": 5,
-   "search": "File:River Krishna at Srisailam Reservoir.jpg",
+   "search": "File:Afternoon in Nallamalla forest Krishna River.jpg",
    "visual_type": "ai_image",
    "visual": "a row of closed steel spillway gates on a stone dam with water rising high behind them",
    "shots": [
@@ -2782,7 +2777,7 @@
       "details": "rust spots on steel, wet stone, rising water",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 79
@@ -2808,7 +2803,7 @@
       "details": "a dry rock band, calm water, a far stone wall",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 80
@@ -2817,7 +2812,7 @@
    "narration": "ఆ రోజు ఏం జరుగుతుందో, పక్కాగా చెప్పడం కష్టం. ప్రతి డ్యామ్ డిజైన్, ప్రతి వరద వేరు.",
    "narration_roman": "Aa roju em jaruguthundo, pakkaagaa cheppadam kashtam. Prathi dam design, prathi varada veru.",
    "chapter": 5,
-   "search": "File:River Krishna at Srisailam Reservoir.jpg",
+   "search": "File:Afternoon in Nallamalla forest Krishna River.jpg",
    "visual_type": "ai_image",
    "visual": "brown flood water pouring over the top of closed steel gates on a long stone dam under dark clouds",
    "shots": [
@@ -2834,7 +2829,7 @@
       "details": "white spray, wet stone, dark sky",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 81
@@ -2843,7 +2838,7 @@
    "narration": "కానీ ఒక విషయం మాత్రం ఖాయం. నది నీళ్ళతో పాటు మట్టిని కూడా మోసుకొస్తుంది.",
    "narration_roman": "Kaani oka vishayam maathram khaayam. Nadi neellatho paatu mattini kooda mosukosthundi.",
    "chapter": 5,
-   "search": "File:River Krishna at Srisailam Reservoir.jpg",
+   "search": "File:Afternoon in Nallamalla forest Krishna River.jpg",
    "visual_type": "ai_image",
    "visual": "muddy river water carrying fine brown silt into the calm edge of a reservoir, seen from above",
    "shots": [
@@ -2860,7 +2855,7 @@
       "details": "swirls of brown silt meeting green water",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 82
@@ -2869,7 +2864,7 @@
    "narration": "ఆ మట్టి డ్యామ్ వెనక అడుగున కూర్చుంటుంది. నీళ్ళు పట్టే చోటు తగ్గిపోతుంది.",
    "narration_roman": "Aa matti dam venaka aduguna koorchuntundi. Neellu patte chotu thaggipothundi.",
    "chapter": 5,
-   "search": "File:River Krishna at Srisailam Reservoir.jpg",
+   "search": "File:Afternoon in Nallamalla forest Krishna River.jpg",
    "visual_type": "ai_image",
    "visual": "document graphic scene",
    "scene": {
@@ -2892,7 +2887,7 @@
    "narration": "రెండు వేల పద్దెనిమిది నాటి ఒక పేపర్ రిపోర్ట్ చూడండి. సాగర్ అప్పటికే నాలుగో వంతు చోటు మట్టికి కోల్పోయింది. అంటే ఎంత?",
    "narration_roman": "Rendu vela paddhenimidi naati oka paper report choodandi. Saagar appatike naalugo vanthu chotu mattiki kolpoyindi. Ante entha?",
    "chapter": 5,
-   "search": "File:River Krishna at Srisailam Reservoir.jpg",
+   "search": "File:Afternoon in Nallamalla forest Krishna River.jpg",
    "visual_type": "ai_image",
    "visual": "document graphic scene",
    "reveal": true,
@@ -2919,7 +2914,7 @@
    "narration": "అంటే, నాలుగు బిందెలు పట్టే చోట, మూడే పడుతున్నాయి.",
    "narration_roman": "Ante, naalugu bindelu patte chota, moode paduthunnaayi.",
    "chapter": 5,
-   "search": "File:River Krishna at Srisailam Reservoir.jpg",
+   "search": "File:Afternoon in Nallamalla forest Krishna River.jpg",
    "visual_type": "ai_image",
    "visual": "four brass water pots in a row on a stone floor, three full of water and one filled with brown mud",
    "shots": [
@@ -2936,7 +2931,7 @@
       "details": "shining brass, water reflections, wet mud",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 85
@@ -2954,7 +2949,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -2964,7 +2959,7 @@
    "narration": "మనుషులు లేకపోతే, ఆ పని ఎవరూ చేయరు. ప్రతి వరదకీ, సరస్సు ఇంకొంచెం నిండుతుంది... మట్టితో.",
    "narration_roman": "Manushulu lekapothe, aa pani evaroo cheyaru. Prathi varadakee, sarassu inkonchem ninduthundi... Mattitho.",
    "chapter": 5,
-   "search": "File:River Krishna at Srisailam Reservoir.jpg",
+   "search": "File:Afternoon in Nallamalla forest Krishna River.jpg",
    "visual_type": "ai_image",
    "visual": "a shallow muddy lake edge with new green reeds growing on wide mud banks in front of a distant stone dam",
    "shots": [
@@ -2981,7 +2976,7 @@
       "details": "cracked mud, young reeds, a water bird",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 87
@@ -2990,7 +2985,7 @@
    "narration": "మనం ఊహిస్తే, కొన్ని శతాబ్దాలకి ఆ సరస్సు చోట, ఒక చిత్తడి నేల కనిపించొచ్చు.",
    "narration_roman": "Manam oohisthe, konni shathaabdaalaki aa sarassu chota, oka chiththadi nela kanipinchochu.",
    "chapter": 5,
-   "search": "File:River Krishna at Srisailam Reservoir.jpg",
+   "search": "File:Afternoon in Nallamalla forest Krishna River.jpg",
    "visual_type": "ai_image",
    "visual": "a wide green marsh with reeds and small pools in a valley, an old grey dam wall half hidden by trees at the far end",
    "shots": [
@@ -3007,7 +3002,7 @@
       "details": "reeds, small pools, birds, trees on the old wall",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 88
@@ -3025,7 +3020,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -3035,7 +3030,7 @@
    "narration": "కానీ మనం వదిలిన ఒకటి మాత్రం, అంత తేలిగ్గా పోదు. గాల్లో కలిపిన కార్బన్ డయాక్సైడ్.",
    "narration_roman": "Kaani manam vadilina okati maathram, antha theliggaa podu. Gaallo kalipina carbon dioxide.",
    "chapter": 5,
-   "search": "File:River Krishna at Srisailam Reservoir.jpg",
+   "search": "File:Afternoon in Nallamalla forest Krishna River.jpg",
    "visual_type": "ai_image",
    "visual": "a cold empty power station with tall chimneys and no smoke against a pale sky",
    "shots": [
@@ -3052,7 +3047,7 @@
       "details": "rust on pipes, birds on the chimney top, dry grass",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 90
@@ -3101,16 +3096,16 @@
       "details": "small waves, a line of trees, soft haze",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 92
   },
   {
-   "narration": "పూర్తిగా పాత స్థాయికి రావాలంటే, పదుల వేల ఏళ్ళు కూడా సరిపోవని ఇంకో లెక్క చెబుతోంది.",
-   "narration_roman": "Poorthigaa paatha sthaayiki raavaalante, padula vela ellu kooda saripovani inko lekka chebuthondi.",
+   "narration": "అంటే, మన తర్వాత పది తరాలు గడిచినా, మనం వదిలిన పొగ గాల్లోనే తిరుగుతూ ఉంటుంది.",
+   "narration_roman": "Ante, mana tharvaatha padi tharaalu gadichinaa, manam vadilina poga gaallone thiruguthoo untundi.",
    "chapter": 5,
-   "search": "File:River Krishna at Srisailam Reservoir.jpg",
+   "search": "File:Afternoon in Nallamalla forest Krishna River.jpg",
    "visual_type": "ai_image",
    "visual": "a calm wide blue sky over a green forest that has grown over an old city, seen from a hill",
    "shots": [
@@ -3127,7 +3122,7 @@
       "details": "tree tops, a faint haze, old towers covered in green far away",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 93
@@ -3153,7 +3148,7 @@
       "details": "vines, moss, a heron on the lake shore",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "clip": {
       "t0": "a green forest stands on a hill beside a big calm lake.",
       "t1": "a light wind moves the tree tops and the vines.",
@@ -3181,7 +3176,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -3208,7 +3203,7 @@
       "details": "smooth dark metal, old stone floor, soft shadows",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "label": "IRON PILLAR"
     }
    ],
@@ -3235,14 +3230,14 @@
       "details": "dark smooth metal, tiny pits, warm light",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     },
     {
      "search": "File:Funchal Carbonatation Rebar.JPG#60",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "cue": "తుప్పు",
      "pick": 1
     }
@@ -3294,7 +3289,7 @@
       "details": "worn pages, pencil notes, warm lamp light",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 99
@@ -3320,7 +3315,7 @@
       "details": "fine texture, soft reflections",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 100
@@ -3346,7 +3341,7 @@
       "details": "dry leaves on stone, pale sky",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 101
@@ -3364,7 +3359,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
@@ -3384,7 +3379,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -3403,7 +3398,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -3430,7 +3425,7 @@
       "details": "thin antenna booms, a dish catching faint light",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "pan_right",
+     "motion": "pan_left",
      "clip": {
       "t0": "a small spacecraft with a white dish drifts in black space.",
       "t1": "the faint stars behind it stay still while it turns very slowly.",
@@ -3457,7 +3452,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "pick": 1
     },
     {
@@ -3465,7 +3460,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "cue": "యాభై",
      "pick": 1
     }
@@ -3486,7 +3481,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -3536,7 +3531,7 @@
       "details": "cream paper, a pen, soft lamp light",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 109
@@ -3578,7 +3573,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
@@ -3605,7 +3600,7 @@
       "details": "gold surface catching faint starlight, thin antenna booms",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 112
@@ -3623,7 +3618,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -3642,7 +3637,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -3661,7 +3656,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
@@ -3688,7 +3683,7 @@
       "details": "faint stars, deep black",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 116
@@ -3706,7 +3701,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -3733,7 +3728,7 @@
       "details": "calm water, warm sky, the dog small in the frame",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 118
