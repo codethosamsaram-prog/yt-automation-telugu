@@ -1,16 +1,6 @@
 [
  {
   "at": "2026-12-30T14:39+05:30",
-  "file": "boards/queue/british-never-came.json",
-  "branch": "claude/openings-not-alike",
-  "sha": "9874f3a37a15c2a12e492cbce2c5871e64ecba38",
-  "result": "refused",
-  "problems": [
-   "opening: no humble, warm line to the viewer in beats 1-6 (CLAUDE.md, Opening)"
-  ]
- },
- {
-  "at": "2026-12-30T14:39+05:30",
   "file": "boards/queue/chaya-someswara.json",
   "branch": "claude/openings-not-alike",
   "sha": "7515f4bf52da471471f73290c97352c092815b5e",
@@ -325,6 +315,14 @@
   "file": "boards/queue/alien-planet-k2-18b.json",
   "branch": "claude/planet-telescope-pictures",
   "sha": "9ffea3fac7d74b867d89c302135867b420d43544",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T18:28+05:30",
+  "file": "boards/queue/temples-under-sand.json",
+  "branch": "claude/sand-three-pictures",
+  "sha": "4d97723c7c99c652ebc7c970e7a46f77f03f5087",
   "result": "merged",
   "problems": []
  }
