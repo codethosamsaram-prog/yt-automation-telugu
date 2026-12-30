@@ -325,10 +325,10 @@
   "problems": []
  },
  {
-  "at": "2026-12-30T14:54+05:30",
-  "file": "boards/queue/indus-silent-cities.json",
-  "branch": "claude/indus-samples",
-  "sha": "909ac014da505244785343f0bd478c376de7f60e",
+  "at": "2026-12-30T14:55+05:30",
+  "file": "boards/queue/mangalyaan-sleeping-engine.json",
+  "branch": "claude/mangalyaan-minutes",
+  "sha": "a4f4a31d08abed05e7373bf8f2005b6ec904e369",
   "result": "merged",
   "problems": []
  }
