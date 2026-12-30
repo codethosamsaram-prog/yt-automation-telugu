@@ -1,172 +1,5 @@
 [
  {
-  "at": "2026-12-30T14:49+05:30",
-  "file": "boards/queue/mangalyaan-sleeping-engine.json",
-  "branch": "claude/short-first-lines",
-  "sha": "eba07acce011a25bc0d6902f88ade65deab6333a",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:49+05:30",
-  "file": "boards/queue/slv3-fall-and-rise.json",
-  "branch": "claude/short-first-lines",
-  "sha": "cb1e19faec38d90b4b6e2fabbc76216cf4206151",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:49+05:30",
-  "file": "boards/queue/temples-under-sand.json",
-  "branch": "claude/short-first-lines",
-  "sha": "06efbe389c10eb322851e35e34ef76fbe883f84e",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:51+05:30",
-  "file": "boards/queue/chaya-someswara.json",
-  "branch": "claude/extra-shorts-clear",
-  "sha": "004b585cc8d8adc369ad8a2cf010418ac823986f",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:51+05:30",
-  "file": "boards/queue/indus-silent-cities.json",
-  "branch": "claude/extra-shorts-clear",
-  "sha": "1b2133db5610a2df679aa549d08187b66a80f92b",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:51+05:30",
-  "file": "boards/queue/mangalyaan-sleeping-engine.json",
-  "branch": "claude/extra-shorts-clear",
-  "sha": "15eea5675422f896e92af37cca83516ce4858863",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:51+05:30",
-  "file": "boards/queue/no-sleep-11-days.json",
-  "branch": "claude/extra-shorts-clear",
-  "sha": "c6d27f04496da6ab7d2f3386649a59a73ce9a7d3",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:51+05:30",
-  "file": "boards/queue/pataliputra-greek-guest.json",
-  "branch": "claude/extra-shorts-clear",
-  "sha": "a9a08abb685d308ec5953a8e55135ab46eff96f1",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:51+05:30",
-  "file": "boards/queue/slv3-fall-and-rise.json",
-  "branch": "claude/extra-shorts-clear",
-  "sha": "b102528799df67e3be69dcc0ab2e2d5b274596a7",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:55+05:30",
-  "file": "boards/queue/mangalyaan-sleeping-engine.json",
-  "branch": "claude/mangalyaan-minutes",
-  "sha": "a4f4a31d08abed05e7373bf8f2005b6ec904e369",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:56+05:30",
-  "file": "boards/queue/alive-on-earth-dead-on-paper.json",
-  "branch": "claude/no-sleep-warning",
-  "sha": "44988a0956abf12d70b995a9a91b06769155a834",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:56+05:30",
-  "file": "boards/queue/no-sleep-11-days.json",
-  "branch": "claude/no-sleep-warning",
-  "sha": "52352c68556837dd583dc7af29b9f158d55f2c6c",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T15:00+05:30",
-  "file": "boards/queue/british-never-came.json",
-  "branch": "claude/british-facts",
-  "sha": "ac796611310eed3ed6fe2ee39b3ffddd4156a09b",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T15:06+05:30",
-  "file": "boards/queue/ashwatthama.json",
-  "branch": "claude/older-four",
-  "sha": "76736bf79c30ec16128682a7e071fa3b99bf5521",
-  "result": "refused",
-  "problems": [
-   "beat 0: an AI lingam in a clip turns into a pot; show lamps, the wall, the tower, or a real photo of the lingam",
-   "1 quotes do not stand word for word on their pages (python research/quote_check.py ashwatthama)"
-  ]
- },
- {
-  "at": "2026-12-30T15:06+05:30",
-  "file": "boards/queue/betaal-heads.json",
-  "branch": "claude/older-four",
-  "sha": "46fc4d8270b3aa560d6d41bf129db3f05a62ea9d",
-  "result": "refused",
-  "problems": [
-   "4 quotes do not stand word for word on their pages (python research/quote_check.py betaal-heads)"
-  ]
- },
- {
-  "at": "2026-12-30T15:07+05:30",
-  "file": "boards/queue/padmanabhaswamy.json",
-  "branch": "claude/older-four",
-  "sha": "9d6ce619b5d87f7fd0ebe0bfaabd8f73c236a761",
-  "result": "refused",
-  "problems": [
-   "1 quotes do not stand word for word on their pages (python research/quote_check.py padmanabhaswamy)"
-  ]
- },
- {
-  "at": "2026-12-30T15:07+05:30",
-  "file": "boards/queue/ramappa.json",
-  "branch": "claude/older-four",
-  "sha": "0c57fcf880536dcc9989f19b85e916451d099f98",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T15:15+05:30",
-  "file": "boards/queue/ashwatthama.json",
-  "branch": "claude/older-three",
-  "sha": "2443fce591991ef431983c3fe189dce2e635b08a",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T15:16+05:30",
-  "file": "boards/queue/betaal-heads.json",
-  "branch": "claude/older-three",
-  "sha": "016f62a6ec3fcd775d45a344e88b171d615d7831",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T15:17+05:30",
-  "file": "boards/queue/padmanabhaswamy.json",
-  "branch": "claude/older-three",
-  "sha": "e02bf45498ba1bd16bb8bea2690ef517d11be59c",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-30T15:20+05:30",
   "file": "boards/queue/yaganti.json",
   "branch": "claude/yaganti-two-lines",
@@ -327,6 +160,174 @@
   "file": "boards/queue/yaganti.json",
   "branch": "claude/temple-hooks",
   "sha": "3ef5cb5b7b49b00a2a4b8d97d90c14052684558d",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T00:31+05:30",
+  "file": "boards/queue/after-world-war-3.json",
+  "branch": "claude/short-endings",
+  "sha": "d95a344ba5f4decbe91d05568639a8f58667763e",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T00:31+05:30",
+  "file": "boards/queue/alien-planet-k2-18b.json",
+  "branch": "claude/short-endings",
+  "sha": "02ec8f383bd565fc1ff5338f33588d37ae91f962",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T00:31+05:30",
+  "file": "boards/queue/alive-on-earth-dead-on-paper.json",
+  "branch": "claude/short-endings",
+  "sha": "ba2484a02f4d4cbe9834b936d6d4fc7835e0fdd3",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T00:32+05:30",
+  "file": "boards/queue/ashwatthama.json",
+  "branch": "claude/short-endings",
+  "sha": "1ee8827414386f3234d5b4fe0763456fc4fa2aa4",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T00:36+05:30",
+  "file": "boards/queue/betaal-heads.json",
+  "branch": "claude/short-endings",
+  "sha": "8b989e5f9e12a2da19ce13297d19e7c378f9431a",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T00:36+05:30",
+  "file": "boards/queue/british-never-came.json",
+  "branch": "claude/short-endings",
+  "sha": "0b36c4d7c5ebdf4161c2269bacdfb6ccf8361763",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T00:37+05:30",
+  "file": "boards/queue/chaya-someswara.json",
+  "branch": "claude/short-endings",
+  "sha": "f1dcf04d942da09a246eda802fe430b567f7fb01",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T00:38+05:30",
+  "file": "boards/queue/crueler-than-hitler.json",
+  "branch": "claude/short-endings",
+  "sha": "89a8cd5b333de7b959dd68dbadc8f31a49365504",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T00:39+05:30",
+  "file": "boards/queue/indus-silent-cities.json",
+  "branch": "claude/short-endings",
+  "sha": "b4e3ea0d47cd9887e470d2c26f8675b5921d9f8c",
+  "result": "refused",
+  "problems": [
+   "1 quotes do not stand word for word on their pages (python research/quote_check.py indus-silent-cities)"
+  ]
+ },
+ {
+  "at": "2026-12-31T00:40+05:30",
+  "file": "boards/queue/lepakshi.json",
+  "branch": "claude/short-endings",
+  "sha": "9aedc403bb579fd4562c3c2a963aa7bc6ee30520",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T00:40+05:30",
+  "file": "boards/queue/mangalyaan-sleeping-engine.json",
+  "branch": "claude/short-endings",
+  "sha": "f8bc9fe309be2e265589eaeb441e6e2fd6f92c9f",
+  "result": "refused",
+  "problems": [
+   "3 quotes do not stand word for word on their pages (python research/quote_check.py mangalyaan-sleeping-engine)"
+  ]
+ },
+ {
+  "at": "2026-12-31T00:41+05:30",
+  "file": "boards/queue/no-sleep-11-days.json",
+  "branch": "claude/short-endings",
+  "sha": "d8a040025b78ed240fdecfc81ec7822815c5d186",
+  "result": "refused",
+  "problems": [
+   "4 quotes do not stand word for word on their pages (python research/quote_check.py no-sleep-11-days)"
+  ]
+ },
+ {
+  "at": "2026-12-31T00:41+05:30",
+  "file": "boards/queue/north-korea-punishments.json",
+  "branch": "claude/short-endings",
+  "sha": "b3889b44fadd714b68776eb359f2565d985cf342",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T00:42+05:30",
+  "file": "boards/queue/padmanabhaswamy.json",
+  "branch": "claude/short-endings",
+  "sha": "4ec2df53cf0b263653ba3720385ad342726fce8a",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T00:42+05:30",
+  "file": "boards/queue/palace-treasure-on-the-run.json",
+  "branch": "claude/short-endings",
+  "sha": "5ac4ad95cec2da7dd7a719db5e6e0107fef96b6a",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T00:42+05:30",
+  "file": "boards/queue/pataliputra-greek-guest.json",
+  "branch": "claude/short-endings",
+  "sha": "07ffd43753baa3ebc8a169a3a11158b3dd2b3ee4",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T00:45+05:30",
+  "file": "boards/queue/ramappa.json",
+  "branch": "claude/short-endings",
+  "sha": "76e4e11f983ca0bb10280cd6da6fa6d3d04ba7a0",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T00:45+05:30",
+  "file": "boards/queue/slv3-fall-and-rise.json",
+  "branch": "claude/short-endings",
+  "sha": "d5e61d7164432a5edb831d68ef21636e99d4caa7",
+  "result": "refused",
+  "problems": [
+   "1 quotes do not stand word for word on their pages (python research/quote_check.py slv3-fall-and-rise)"
+  ]
+ },
+ {
+  "at": "2026-12-31T00:45+05:30",
+  "file": "boards/queue/temples-under-sand.json",
+  "branch": "claude/short-endings",
+  "sha": "0ebc5411bd1ce98b2230a533ced5fdd8846e6654",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T00:48+05:30",
+  "file": "boards/queue/yaganti.json",
+  "branch": "claude/short-endings",
+  "sha": "ea7988761fda5047cee79c173db21615c4b92fed",
   "result": "merged",
   "problems": []
  }

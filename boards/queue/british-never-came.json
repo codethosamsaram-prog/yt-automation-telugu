@@ -534,7 +534,8 @@
    "status": "fact",
    "sources": [
     "https://www.thegazette.co.uk/notice/4984497",
-    "https://thefederal.com/category/business/east-india-company-shuts-down-again-231737", "https://find-and-update.company-information.service.gov.uk/company/04068868/insolvency"
+    "https://thefederal.com/category/business/east-india-company-shuts-down-again-231737",
+    "https://find-and-update.company-information.service.gov.uk/company/04068868/insolvency"
    ],
    "quote": "THAT the Company be wound up voluntarily"
   }
@@ -1609,8 +1610,8 @@
    "callout": "22"
   },
   {
-   "narration": "మీర్ జాఫర్ కొత్త నవాబు అయ్యాడు. కానీ పేరుకే నవాబు. తాళం చెవి కంపెనీ చేతిలో.",
-   "narration_roman": "Mir Jafar kotha navaabu ayyaadu. Kaani perukee navaabu. Thaalam chevi company chethilo.",
+   "narration": "మీర్ జాఫర్ కొత్త నవాబు అయ్యాడు. కానీ పేరుకే నవాబు. తాళం చెవి కంపెనీ చేతిలో. తర్వాత కంపెనీ ఏం అడిగింది?",
+   "narration_roman": "Mir Jafar kotha navaabu ayyaadu. Kaani perukee navaabu. Thaalam chevi company chethilo. Tharvaatha company em adigindhi?",
    "chapter": 2,
    "visual_type": "ai_image",
    "search": "File:Lord Clive meeting with Mir Jafar after the Battle of Plassey.jpg#13",
@@ -1729,8 +1730,8 @@
    "reveal": true
   },
   {
-   "narration": "మీనా లాంటి నేతగాళ్ళకి, వాళ్ళ డబ్బుతోనే వాళ్ళ బట్ట కొన్నట్టు అయింది.",
-   "narration_roman": "Meena laanti nethagaallaki, vaalla dabbuthone vaalla batta konnattu ayindhi.",
+   "narration": "మీనా లాంటి నేతగాళ్ళకి, వాళ్ళ డబ్బుతోనే వాళ్ళ బట్ట కొన్నట్టు అయింది. ఆ తర్వాత బెంగాల్‌కి ఏమైంది?",
+   "narration_roman": "Meena laanti nethagaallaki, vaalla dabbuthone vaalla batta konnattu ayindhi. Aa tharvaatha Bengal ki emaindhi?",
    "chapter": 2,
    "visual_type": "ai_image",
    "search": "File:Bhagirathi River Behind Hazarduari Palace Murshidabad.JPG#30",
@@ -2241,8 +2242,8 @@
    "visual": "real archive picture: File:Congreve rocket img 2950.jpg"
   },
   {
-   "narration": "ఇలాంటి రాజ్యాలు సొంతంగా ఎదిగుంటే ఏమయ్యేది? ఆసక్తికరమైన ఊహ. కానీ రుజువు లేని ఊహ.",
-   "narration_roman": "Ilaanti raajyaalu sonthangaa edhigunte emayyedhi? Aasakthikaramaina ooha. Kaani rujuvu leni ooha.",
+   "narration": "ఇలాంటి రాజ్యాలు సొంతంగా ఎదిగుంటే ఏమయ్యేది? ఆసక్తికరమైన ఊహ. కానీ రుజువు లేని ఊహ. రుజువు ఎక్కడైనా ఉందా?",
+   "narration_roman": "Ilaanti raajyaalu sonthangaa edhigunte emayyedhi? Aasakthikaramaina ooha. Kaani rujuvu leni ooha. Rujuvu ekkadainaa undhaa?",
    "chapter": 3,
    "visual_type": "ai_image",
    "search": "File:Mysore rocket man, by Robert Home (watercolour).jpg#13",
@@ -2721,8 +2722,8 @@
    "seed_beat": 80
   },
   {
-   "narration": "మరి ఇండియా కూడా అలా చేసేదా? జపాన్ అప్పుడు ఒకే దేశం. మన దగ్గర ఎన్నో రాజ్యాలు.",
-   "narration_roman": "Mari India kooda alaa chesedhaa? Japan appudu oke dhesham. Mana dhaggara enno raajyaalu.",
+   "narration": "జపాన్ అప్పుడు ఒకే దేశం. మన దగ్గర ఎన్నో రాజ్యాలు. మరి ఇండియా కూడా అలా చేసేదా?",
+   "narration_roman": "Japan appudu oke dhesham. Mana dhaggara enno raajyaalu. Mari India kooda alaa chesedhaa?",
    "chapter": 4,
    "visual_type": "ai_image",
    "search": "File:Dapoorie viaduct, Poona, 1858.jpg#40",
@@ -2874,8 +2875,8 @@
    "seed_beat": 86
   },
   {
-   "narration": "ఇండియన్ నేషనలిస్టులకి, ఈ డ్రెయిన్ మాటే పెద్ద ఆయుధం అయింది.",
-   "narration_roman": "Indian nationalistlaki, ee drain maate pedda aayudham ayindhi.",
+   "narration": "ఇండియన్ నేషనలిస్టులకి, ఈ డ్రెయిన్ మాటే పెద్ద ఆయుధం అయింది. మరి మన మగ్గాలకి ఏమైంది?",
+   "narration_roman": "Indian nationalistlaki, ee drain maate pedda aayudham ayindhi. Mari mana maggaalaki emaindhi?",
    "chapter": 4,
    "visual_type": "ai_image",
    "search": "File:Dadabhai Naoroji 1889.jpg#15",
@@ -3313,8 +3314,8 @@
    "seed_beat": 105
   },
   {
-   "narration": "మ్యాడిసన్ కూడా అదే రాశాడు. మొఘల్ రాజ్యం కూలుతుండగానే, ఆదాయం పడిపోవడం మొదలైందని.",
-   "narration_roman": "Maddison kooda adhe raashaadu. Mughal raajyam kooluthundagaane, aadhaayam padipovadam modalaindhani.",
+   "narration": "మ్యాడిసన్ కూడా అదే రాశాడు. మొఘల్ రాజ్యం కూలుతుండగానే, ఆదాయం పడిపోవడం మొదలైందని. మరి అసలు దెబ్బ ఎవరిది?",
+   "narration_roman": "Maddison kooda adhe raashaadu. Mughal raajyam kooluthundagaane, aadhaayam padipovadam modalaindhani. Mari asalu dhebba evaridhi?",
    "chapter": 5,
    "visual_type": "ai_image",
    "search": "File:India in 1700.png#33",
