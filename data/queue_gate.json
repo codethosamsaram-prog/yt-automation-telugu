@@ -1,55 +1,5 @@
 [
  {
-  "at": "2026-12-27T12:21+05:30",
-  "file": "boards/queue/chaya-someswara.json",
-  "branch": "claude/trusting-heisenberg-uqyg9p",
-  "sha": "35f187a06170b762a7035648177ec65a62a1a747",
-  "result": "refused",
-  "problems": [
-   "1 quotes do not stand word for word on their pages (python research/quote_check.py chaya-someswara)"
-  ]
- },
- {
-  "at": "2026-12-27T12:24+05:30",
-  "file": "boards/queue/chaya-someswara.json",
-  "branch": "claude/trusting-heisenberg-uqyg9p",
-  "sha": "97321a563112928a5dd4e2ad21d949582c7eed61",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-27T15:22+05:30",
-  "file": "boards/queue/one-call-60-lakh.json",
-  "branch": "claude/trusting-heisenberg-3zoay8",
-  "sha": "5c351dc48344e2b63cdcd304806ae15af6e42178",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-29T00:23+05:30",
-  "file": "boards/queue/temples-under-sand.json",
-  "branch": "claude/trusting-heisenberg-03k9t2",
-  "sha": "4a08b51a0626cc6fa3c16c0bba188c86a551dffc",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-29T12:26+05:30",
-  "file": "boards/queue/palace-treasure-on-the-run.json",
-  "branch": "claude/trusting-heisenberg-e8kf1c",
-  "sha": "65708120bbd8c8162e7c7c8a840b1a7f1437bfb8",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-29T15:34+05:30",
-  "file": "boards/queue/alive-on-earth-dead-on-paper.json",
-  "branch": "claude/trusting-heisenberg-lrxpuv",
-  "sha": "157e44bca1a586e11fadb4ed3910129929718216",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-29T18:20+05:30",
   "file": "boards/queue/vyommitra-first-gaganyaan.json",
   "branch": "claude/trusting-heisenberg-vdpxkk",
@@ -331,6 +281,54 @@
   "file": "boards/queue/temples-under-sand.json",
   "branch": "claude/short-first-lines",
   "sha": "06efbe389c10eb322851e35e34ef76fbe883f84e",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T14:51+05:30",
+  "file": "boards/queue/chaya-someswara.json",
+  "branch": "claude/extra-shorts-clear",
+  "sha": "004b585cc8d8adc369ad8a2cf010418ac823986f",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T14:51+05:30",
+  "file": "boards/queue/indus-silent-cities.json",
+  "branch": "claude/extra-shorts-clear",
+  "sha": "1b2133db5610a2df679aa549d08187b66a80f92b",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T14:51+05:30",
+  "file": "boards/queue/mangalyaan-sleeping-engine.json",
+  "branch": "claude/extra-shorts-clear",
+  "sha": "15eea5675422f896e92af37cca83516ce4858863",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T14:51+05:30",
+  "file": "boards/queue/no-sleep-11-days.json",
+  "branch": "claude/extra-shorts-clear",
+  "sha": "c6d27f04496da6ab7d2f3386649a59a73ce9a7d3",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T14:51+05:30",
+  "file": "boards/queue/pataliputra-greek-guest.json",
+  "branch": "claude/extra-shorts-clear",
+  "sha": "a9a08abb685d308ec5953a8e55135ab46eff96f1",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T14:51+05:30",
+  "file": "boards/queue/slv3-fall-and-rise.json",
+  "branch": "claude/extra-shorts-clear",
+  "sha": "b102528799df67e3be69dcc0ab2e2d5b274596a7",
   "result": "merged",
   "problems": []
  }
