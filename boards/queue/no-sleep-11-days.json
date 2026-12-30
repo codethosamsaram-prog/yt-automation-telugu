@@ -1750,8 +1750,8 @@
    }
   },
   {
-   "narration": "బండి నడుపుతూ, దారిలో కొంత భాగం అసలు గుర్తు లేదా? అది మైక్రోస్లీప్ అయ్యుండొచ్చు.",
-   "narration_roman": "Bandi naduputhoo, dhaarilo kontha bhaagam asalu gurthu ledhaa? Adhi microsleep ayyundochu.",
+   "narration": "బండి నడుపుతూ, దారిలో కొంత భాగం అసలు గుర్తు లేదా? అది మైక్రోస్లీప్ అయ్యుండొచ్చు. నాలుగో రోజుకి రాండీకి ఏమైంది?",
+   "narration_roman": "Bandi naduputhoo, dhaarilo kontha bhaagam asalu gurthu ledhaa? Adhi microsleep ayyundochu. Naalugo rojuki Randy ki emaindhi?",
    "chapter": 2,
    "search": "File:Sandiego gaslampquarter (cropped).JPG",
    "visual_type": "ai_image",
@@ -3107,8 +3107,8 @@
    "seed_beat": 87
   },
   {
-   "narration": "హ్యాపీ ఎండింగ్ లా ఉంది కదా? ఆగండి. కథ ఇక్కడితో ఆగలేదు.",
-   "narration_roman": "Happy ending laa undhi kadhaa? Aagandi. Katha ikkaditho aagaledhu.",
+   "narration": "హ్యాపీ ఎండింగ్ లా ఉంది కదా? ఆగండి. కథ ఇక్కడితో ఆగలేదు. మరి ఆ రికార్డు ఏమైంది?",
+   "narration_roman": "Happy ending laa undhi kadhaa? Aagandi. Katha ikkaditho aagaledhu. Mari aa record emaindhi?",
    "chapter": 4,
    "search": "File:OBnightimecliffs.jpg",
    "visual_type": "ai_image",
@@ -3360,8 +3360,8 @@
    "seed_beat": 97
   },
   {
-   "narration": "ఒంట్లో శక్తి, మామూలు కంటే రెండింతలకి పైగా ఖర్చయిపోయింది. ఇంజన్ ఆపకుండా తిప్పుతున్న బండిలా.",
-   "narration_roman": "Ontlo shakthi, maamoolu kante rendinthalaki paigaa kharchayipoyindhi. Engine aapakundaa thipputhunna bandilaa.",
+   "narration": "ఒంట్లో శక్తి, మామూలు కంటే రెండింతలకి పైగా ఖర్చయిపోయింది. ఇంజన్ ఆపకుండా తిప్పుతున్న బండిలా. అదే మనిషికి జరిగితే?",
+   "narration_roman": "Ontlo shakthi, maamoolu kante rendinthalaki paigaa kharchayipoyindhi. Engine aapakundaa thipputhunna bandilaa. Adhe manishiki jarigithe?",
    "chapter": 5,
    "search": "File:OBnightimecliffs.jpg",
    "visual_type": "ai_image",
@@ -3803,8 +3803,8 @@
    "seed_beat": 114
   },
   {
-   "narration": "కారణం ఏంటి? రాండీ మాటల్లో... అది ఆ పదకొండు రోజులకి కర్మ ఫలం.",
-   "narration_roman": "Kaaranam enti? Randy maatallo... adhi aa padakondu rojulaki karma phalam.",
+   "narration": "కారణం ఏంటి? రాండీ మాటల్లో... అది ఆ పదకొండు రోజులకి కర్మ ఫలం. మరి సైన్స్ ఏమంటుంది?",
+   "narration_roman": "Kaaranam enti? Randy maatallo... adhi aa padakondu rojulaki karma phalam. Mari science emantundhi?",
    "chapter": 6,
    "search": "File:OBnightimecliffs.jpg",
    "visual_type": "ai_image",
@@ -4179,7 +4179,7 @@
   },
   {
    "from": 103,
-   "to": 110,
+   "to": 111,
    "title": "నిద్రలో మెదడు ఇల్లు ఊడుస్తుంది! | Brain and Sleep Telugu",
    "comment": "ఈ రాత్రి నుంచి మీరు ఎన్ని గంటలు పడుకుంటారు?"
   }
