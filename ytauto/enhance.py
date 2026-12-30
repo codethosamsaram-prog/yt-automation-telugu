@@ -30,6 +30,7 @@ SOURCES = ["wikimedia"]      # the history archive; NASA/Met/etc. rarely have In
 GENERIC = {"temple", "temples", "the", "of", "and", "in", "at", "fort", "palace", "india", "indian", "old", "ancient",
            "ruins", "village", "river", "statue", "museum", "sri", "shri", "a", "an", "photo", "real", "city", "cave",
            "caves", "hill", "lake", "district", "state", "near", "inside", "outside", "view", "pillar", "pillars"}
+TITLE_WORDS = {"what", "when", "after", "before", "lost", "world", "food", "nature", "forbidden", "company", "story", "case", "with"}   # say nothing about a place
 STATES = {"andhra", "pradesh", "telangana", "karnataka", "tamil", "nadu", "kerala", "odisha", "orissa", "maharashtra",
           "gujarat", "rajasthan", "uttarakhand", "bengal", "rayalaseema", "india", "south", "north"}
 SPACE_SOURCES = ["wikimedia", "nasa"]   # critic T7 (chandrayaan3 render 2026-12-23: 9% real photos): space/news boards also draw on NASA's public-domain library
@@ -44,12 +45,15 @@ MOTIONS = ["pan_left", "zoom_out", "pan_right", "zoom_in"]
 
 def _queries(board: dict) -> tuple[list[str], set[str]]:
     """Archive queries for the place + the distinctive words a photo title must contain."""
-    searches = [b.get("search", "").strip() for b in board["beats"] if b.get("search")]
-    searches += [sh.get("search", "").strip() for b in board["beats"] for sh in (b.get("shots") or []) if sh.get("search")]
+    # never the subscribe / share lines (2026-12-30): in a script that names exact files theirs are the only free searches, so the
+    # 1971 bank call was filled with banyan roots, palm leaves and old books
+    story = [b for b in board["beats"] if not b.get("cta")]
+    searches = [b.get("search", "").strip() for b in story if b.get("search")]
+    searches += [sh.get("search", "").strip() for b in story for sh in (b.get("shots") or []) if sh.get("search")]
     searches = list(dict.fromkeys(s for s in searches if s and not s.lower().startswith("file:")))   # an exact file is not a search
     tokens = {w.lower() for s in searches for w in re.findall(r"[A-Za-z]{4,}", s)} - GENERIC
     if not tokens:   # no searches on the board: use the topic's proper nouns
-        tokens = {w.lower() for w in re.findall(r"\b[A-Z][a-z]{3,}", board.get("topic", ""))} - GENERIC
+        tokens = {w.lower() for w in re.findall(r"\b[A-Z][a-z]{3,}", board.get("topic", ""))} - GENERIC - TITLE_WORDS
     queries = searches + sorted(t.capitalize() for t in tokens)
     # owner 2026-12-18 "more real photos": also "<place> <thing>" for the names in the shots' own descriptions
     # (Lepakshi Nandi, Lepakshi Durga, Lepakshi mandapa ...); the title must still contain a place token
@@ -97,6 +101,43 @@ def _pool(board: dict, used: set[str], log=None, need: int = 10 ** 6) -> list[tu
 
 
 SERIES_MAX = 3
+PHOTO_CHECKS = 60            # pictures looked at per render at most
+PHOTO_PROMPT = """A real photo that may be shown in a documentary about: {topic}.
+While it is on screen the narrator says (Telugu): "{line}"
+The line's own picture shows: {gloss}
+The photo's title: {title}
+Would a viewer accept this photo as a natural picture for that line? A clear photo of the documentary's own place, person or object fits.
+Trees, plants, animals, a landscape, another building or another subject that the line does not speak about is NOT fine, also when it was taken in the same city.
+A story about a past year: a photo that plainly shows today (modern cars, phones, tourists) is NOT fine, unless the line speaks about today.
+Reply ONLY JSON: {{"shows":"<what is in the photo>","fits":true|false}}"""
+
+
+def photo_fits(board: dict, beat: dict, query: str, pick: int, title: str) -> bool | None:
+    """Look at a photo together with the line it would stand on. None = no answer. The 1971 bank call (2026-12-30) got
+    a jungle on "60 lakh was gone" and tree roots on a jail line: the titles shared one word with some search."""
+    if not os.getenv("GEMINI_API_KEY"):
+        return None
+    import tempfile
+    from pathlib import Path
+    from PIL import Image
+    from . import clip_judge
+    try:
+        c = next((c for c in archive.search(query, n=30, sources=_sources(board)) if c["n"] == pick), None)
+        f = archive.full(c) if c else None
+        if not f:
+            return None
+        st = ((beat.get("shots") or [{}])[0]).get("still") or {}
+        with tempfile.TemporaryDirectory() as td:
+            jpg = Path(td) / "p.jpg"
+            im = Image.open(settings.ROOT / f).convert("RGB")
+            im.thumbnail((768, 768))
+            im.save(jpg, quality=80)
+            v = clip_judge.ask(jpg, PHOTO_PROMPT.format(topic=str(board.get("topic", ""))[:120], line=beat.get("narration", "")[:300],
+                                                        gloss=str(st.get("subject", ""))[:200] or "-", title=title[:120]), tries=2)
+    except Exception as exc:  # noqa: BLE001 - a failed check must never stop a render
+        print(f"[enhance] photo check: {type(exc).__name__} {str(exc)[:80]}", flush=True)
+        return None
+    return v["fits"] is True if v and "fits" in v else None
 STOP = {"the", "and", "with", "from", "that", "this", "near", "view", "photo", "real", "india", "indian", "telangana",
         "andhra", "pradesh", "jpg", "png", "jpeg", "group", "file", "image", "century", "inside", "outside", "temple",
         "temples"}
@@ -107,7 +148,7 @@ def series(title: str) -> str:
     return re.sub(r"[\d\W_]+", " ", re.sub(r"\.\w+$", "", title.lower())).strip()
 
 
-def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
+def real_photos(board: dict[str, Any], log=None, dry: bool = False, look=None) -> int:
     """Add real-photo second shots until real photos are ~TARGET_SHARE of all shots. Returns how many were added."""
     beats = board["beats"]
     shots = [sh for b in beats for sh in (b.get("shots") or [])]
@@ -164,6 +205,8 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
                                         if w.lower() in tokens).most_common(2)}
     per_series: dict[str, int] = {}
     added, taken = [], set()
+    look = look or (lambda b, q, n, t: photo_fits(board, b, q, n, t))
+    asked, refused = 0, set()
     # critic T7 (render 2026-12-22: wanted 76 photos, strict fit gave 24 = 17% of shots vs the 30-55% target): the 3rd
     # pass lets the place's OWN photos (title shares the place name) go on beats whose AI shot has no people, even with
     # no word overlap; an outside photo still needs a real fit
@@ -171,7 +214,7 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
         relax = k >= 2 * len(cands)
         if len(added) >= want or not free:
             break
-        if i in taken or (len(added) < want // 2 and (i - 1 in taken or i + 1 in taken)):
+        if i in taken or i in refused or (len(added) < want // 2 and (i - 1 in taken or i + 1 in taken)):
             continue
         bw = beat_words(i)
         # the photo whose title shares the most words with this beat (hanging pillar -> the hanging-pillar photo)
@@ -184,12 +227,19 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
             # no photo fits this line and the line isn't about the place itself: a generic temple photo on "the
             # kingdom united" or "hills and fields" reads as wrong (critic T11, test render 2026-12-18)
             continue
-        q, pick, title = free.pop(best)
+        q, pick, title = free[best]
         ser = series(title)
         # the place's own photo sets (dozens of views of the temple) are fine; an outside series is capped
         if not local and per_series.get(ser, 0) >= SERIES_MAX:     # 16 photos of one 2023 conference stage = one repeated look
             free = [x for x in free if series(x[2]) != ser]
             continue
+        # look at it on this line; no answer (or the limit is reached): only a photo of the story's own place stays
+        seen = look(beats[i], q, pick, title) if not dry and asked < PHOTO_CHECKS else None
+        asked += 1
+        if seen is False or (seen is None and not dry and not local):
+            refused.add(i)          # the photo stays in the pool: it may fit another line
+            continue
+        free.pop(best)
         per_series[ser] = per_series.get(ser, 0) + 1
         shot = {"search": q, "pick": pick, "sources": _sources(board), "motion": MOTIONS[len(added) % len(MOTIONS)],
                 "prompt": "", "label": "", "quote": "", "video": False, "enhanced": "real_photo"}
@@ -205,7 +255,7 @@ def real_photos(board: dict[str, Any], log=None, dry: bool = False) -> int:
         added.append((i, title))
     if log:
         log.event("enhance", f"real photos: +{len(added)} second shots (wanted {want}, {len(pool)} relevant Commons "
-                             f"photos): " + ", ".join(f"b{i}" for i, _ in added))
+                             f"photos, {len(refused)} did not fit their line): " + ", ".join(f"b{i}" for i, _ in added))
     if dry:
         for i, t in added:
             print(f"beat {i:3d}: {t}")

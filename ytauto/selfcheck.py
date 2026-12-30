@@ -412,6 +412,20 @@ def main() -> int:
         bad.append("enhance.file_queries does not find the place in a photo's file name")
     if _eh.file_queries("File:Gandikota Fort Cuddapah Andhra Pradesh PIC 0044.JPG", {"Gandikota": 20, "Pradesh": 20}) != ["Gandikota"]:
         bad.append("enhance.file_queries searches a whole file name as video")
+    # 2026-12-30: a jungle and tree roots stood on lines of the 1971 bank call; a photo that does not fit its line stays out
+    _ph = {"topic": "t", "beats": [{"narration": "ఇది ఒక పరీక్ష కోసం రాసిన కొంచెం పొడవైన వాక్యం, ఇందులో కోట గురించి చెబుతున్నాం", "narration_roman": "gandikota wall",
+           "shots": [{"still": {"subject": "gandikota stone wall gate", "people": "no people visible"}, "motion": "zoom_in"}]} for _ in range(6)]}
+    _pool0, _q0 = _eh._pool, _eh._queries
+    try:
+        _eh._pool = lambda *a, **k: [("gandikota", n, f"Gandikota stone wall gate {n}.jpg") for n in range(1, 9)]
+        _eh._queries = lambda b: (["gandikota"], {"gandikota"})
+        _n = [_eh.real_photos(json.loads(json.dumps(_ph)), look=lambda *a, v=v: v) for v in (True, False)]
+    finally:
+        _eh._pool, _eh._queries = _pool0, _q0
+    if "roots" in _eh._queries({"topic": "Nagarwala case", "beats": [{"cta": True, "shots": [{"search": "Banyan tree roots India"}]}]})[1]:
+        bad.append("enhance._queries takes its searches from the subscribe lines")
+    if not _n[0] or _n[1]:
+        bad.append(f"enhance.real_photos uses photos that do not fit the line: {_n}")
     from . import topic_model as _tm
     import numpy as _np
     _r = _np.random.default_rng(0)
