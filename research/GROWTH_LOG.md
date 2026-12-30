@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-31 01:25 (extra Shorts of the next two space videos ended with no question)
+- Found: space Shorts bring the most followers (ISRO and space: 12 from about 8,400 views on 29 Dec). In the Vyommitra and lost Chandrayaan-1 scripts, 6 extra Shorts ended on a finished line, so nothing led to the full video (the owner's rule since 30 Dec asks for a question).
+- Changed (boards/2026-12-29.json beats 7, 12, 99, 118; 2026-12-30.json beats 84, 113): one short question each, answered by the next beats, both narration lines. No new fact, clips 8/8 kept, neither video voiced yet.
+- Will see: after their release, taps to the full video and share watched of these 6 Shorts against the other extra Shorts. Small numbers, a hint only.
+- Still open: repeated photos in both scripts (Wikimedia refused this session's searches again, "too many requests"). Rejected: swapping in photos I could not look at.
+
 ## 2026-12-30 23:31 (videos came out with few real photos: the search was "too busy")
 - Found: the 1971 call rendered with 15% real photos (rule about 40%). Commons search answered "too busy" on GitHub, so the robot added 0 of the 48 photos it wanted (also 0 of 45 in one Kalam-time render of 28 Dec, 7 in the next).
 - Changed (ytauto/enhance.py, a test in selfcheck.py): when the search gives nothing, the photos of the place's own Commons category are used; each is still looked at against its line. Live check with the search refusing: Talakadu 17 photos, the robot video 9.
