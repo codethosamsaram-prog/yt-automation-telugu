@@ -194,7 +194,7 @@ class Beat(BaseModel):
 
 # A Short is seen by strangers: 47% swiped ours away (YouTube Studio, 2026-12-23), and many were cut to open mid-story on
 # "this stone...", "the other two...", "now let's go back to...", "there, some lingas..."
-VAGUE_START = re.compile(r"(?:ఈ|ఆ|ఆమె|ఆయన|అతను|వాళ్ళు|అది|ఇది|అదే|మిగతా|సరే|ఇప్పుడు|అప్పుడే|తర్వాత|ఆ తర్వాత|ఇక్కడే|రెండో|అందులో|అంటే|అక్కడ|అప్పుడు|కానీ|అయితే)"
+VAGUE_START = re.compile(r"(?:ఈ|ఆ|ఆమె|ఆయన|అతను|వాళ్ళు|అది|ఇది|అదే|మిగతా|సరే|ఇప్పుడు|అప్పుడే|తర్వాత|ఆ తర్వాత|ఇక్కడే|రెండో|అందులో|అంటే|అక్కడ|అప్పుడు|కానీ|అయితే|ఇంకో|ఇంకోసారి|ఈసారి)"
                          r"(?=[\s,.])")
 
 
@@ -207,6 +207,19 @@ DATE_START = re.compile(r"^[^.!?]*(?:శతాబ్దం|జనవరి|ఫ�
 # 63% "ISRO called. Called again. No answer came." / 61% "This rock is light. It floats on lava like cream." against
 # 53% "OK, but they had to test on moon soil..." / 50% "Now see the real magic in these wheels..."
 SHORT_OPENING = "the first sentence is 8 words or fewer and something HAPPENS in it; names, dates and places come after"
+
+
+def extra_short_problems(lines: list[str], a: int, z: int) -> list[str]:
+    """What is wrong with an extra Short (beats a-z): cut off before its last lines, or a first line no stranger can follow."""
+    first, n, out = lines[a].strip(), sum(len(x.split()) for x in lines[a:z + 1]), []
+    if n > 112:
+        out.append(f"is about {n // 2} s long: it stops at 59 s, before its last lines; keep it under 110 words and end on the payoff")
+    head = DATE_START.match(first)
+    if head and len(head.group().split()) <= 5:
+        out.append(f"opens on a date: \"{first[:60]}\"; say what happened first, the date after it")
+    if VAGUE_START.match(first):
+        out.append(f"opens on a line a stranger can't follow: \"{first[:60]}\"; name the person, place or thing, or start on another beat")
+    return out
 
 
 class ShortSpec(BaseModel):
@@ -595,6 +608,9 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
                                      "that the full video answers")
     if len(board.get("shorts") or []) < 4:
         board["warnings"].append(f"{len(board.get('shorts') or [])} shorts: write 4 (the rest are auto-cut around reveals)")
+    for k, sp in enumerate(raw.get("more_shorts") or []):      # 2026-12-30: 6 of the 10 Shorts a day, and nobody checked their first line or length
+        for w in extra_short_problems([b["narration"] for b in board["beats"]], sp["from"], sp["to"]):
+            board["warnings"].append(f"more_shorts[{k}] {w}")
     if not raw.get("more_shorts"):
         board["warnings"].append("no 'more_shorts': add 4-6 further moments (6-8 for ISRO and space), else this video brings no extra Shorts")
     first: dict[str, int] = {}
