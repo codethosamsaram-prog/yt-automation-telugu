@@ -106,10 +106,17 @@
    "pct": 100,
    "ready": true
   },
+  "boards/queue/slv3-fall-and-rise.json": {
+   "board_id": "slv3-fall-and-rise",
+   "done": 0,
+   "total": 10,
+   "pct": 0,
+   "ready": false
+  },
   "boards/queue/temples-under-sand.json": {
    "board_id": "temples-under-sand",
-   "done": 8,
-   "total": 8,
+   "done": 6,
+   "total": 6,
    "pct": 100,
    "ready": true
   },
@@ -120,19 +127,13 @@
    "pct": 0,
    "ready": false
   },
-  "boards/2026-12-28.json": {
-   "board_id": "one-call-60-lakh",
-   "done": 9,
-   "total": 9,
-   "pct": 100,
-   "ready": true
-  },
   "boards/2026-12-29.json": {
    "board_id": "vyommitra-first-gaganyaan",
-   "done": 8,
-   "total": 8,
-   "pct": 100,
-   "ready": true
+   "done": 0,
+   "total": 0,
+   "pct": 0,
+   "ready": false,
+   "invalid": "404 Client Error: Not Found for url: https://api.github.com/repos/codethosamsaram-prog/yt-automation-telugu/releases/assets/970862117"
   }
  }
 }
