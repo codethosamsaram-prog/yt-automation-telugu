@@ -22,7 +22,8 @@ S, C = b.ai, b.claim
 
 def B(*a, search="", **k):
     first = next((s["search"] for s in (a[4] if len(a) > 4 else None) or [] if s.get("search")), "")
-    b.beat(*a, search=search or (first if first and len(first) <= 80 else b.cur["search"]), **k)
+    pick = search or (first if first and len(first) <= 80 else b.cur["search"])
+    b.beat(*a, search=pick if len(pick) <= 80 else "File:" + HYD_ROAD, **k)
 
 
 def P(name, cue=""):
@@ -101,19 +102,18 @@ DELHI = dict(setting="a stone courtyard of an old ruined mosque and temple compl
 
 # ================================================================ 0 one morning
 b.look(search="File:" + HYD_ROAD, **CITY)
-B("dawn", "రేపు ఉదయం ఆరు గంటలు. హైదరాబాద్ ట్యాంక్ బండ్ మీద ఒక్క హారన్ కూడా వినిపించట్లేదు.", "Repu udayam aaru gantalu. Hyderabad Tank Bund meeda okka horn kooda vinipinchatledu.", 0, [
+B("dawn", "రేపు ఉదయం ఆరు గంటలు. హైదరాబాద్‌లో ఒక్క హారన్ లేదు.", "Repu udayam aaru gantalu. Hyderabad lo okka horn ledu.", 0, [
     S("an empty wide lakeside road at dawn with old street lamps still glowing and mist over the water", "a city road with nobody on it", "wet asphalt, a row of lamps, calm lake water, far towers in mist",
       "wide establishing shot, 24 mm lens, low angle", hero=True, label="NOBODY?",
       **clip("an empty lakeside road lies still at dawn, lamps glowing in mist.", "thin mist drifts slowly across the calm lake water.", "the mist keeps drifting, the road stays empty, the light stays steady to the end.",
              "locked wide camera, very slow push in", "only mist and water move", "soft wind, water lapping, no traffic")),
     P(HYD_ROAD, cue="హారన్")])
-B("tea", "టీ బండి దగ్గర స్టవ్ ఆరిపోయింది. బస్సులు రోడ్డు మధ్యలోనే ఆగిపోయాయి... లోపల ఒక్కరూ లేరు.", "Tea bandi daggara stove aaripoyindi. Bussulu roddu madhyalone aagipoyaayi... Lopala okkaroo leru.", 0, [
+B("tea", "టీ బండి స్టవ్ ఆరిపోయింది. బస్సుల్లో... ఎవరూ లేరు.", "Tea bandi stove aaripoyindi. Bussullo... Evaroo leru.", 0, [
     S("a small roadside tea cart with steel kettles and glass cups left on a wooden counter, nobody near it", "the tea is still in the cups", "dented steel kettle, small glass cups, a folded newspaper",
       "medium shot, 35 mm lens, eye level"),
-    S("an empty red city bus standing in the middle of a wide road with its doors open", "a bus with nobody inside", "open doors, empty seats seen through the windows, a dropped umbrella", "wide shot, 28 mm lens", cue="బస్సులు")])
-B("gone", "ఈ ఊహలో, భూమి మీద ఉన్న మనుషులంతా ఒక్క రాత్రిలో మాయమైపోయారు.", "Ee oohalo, bhoomi meeda unna manushulanthaa okka raathrilo maayamaipoyaaru.", 0, [P(HYD_NANA)])
-B("real", "ఇది ఒక ఊహ మాత్రమే. కానీ దీనికి వచ్చే జవాబులు, ఊహలు కావు.", "Idi oka ooha maathrame. Kaani deeniki vachche javaabulu, oohalu kaavu.", 0, [P(PR_ROOF)])
-B("proof", "ఎందుకంటే, మనుషులు వదిలేసిన ఒక చోటుని, సైంటిస్ట్స్ ఏళ్ళ తరబడి లెక్కపెట్టి చూశారు.", "Endukante, manushulu vadilesina oka chotuni, scientists ella tharabadi lekkapetti choosaaru.", 0,
+    S("an empty red city bus standing in the middle of a wide road with its doors open", "a bus with nobody inside", "open doors, empty seats seen through the windows, a dropped umbrella", "wide shot, 28 mm lens", cue="బస్సుల్లో")])
+B("gone", "ఈ ఊహలో మనుషులంతా ఒక్క రాత్రిలో మాయం. జవాబులు మాత్రం సైన్స్‌వి.", "Ee oohalo manushulanthaa okka raathrilo maayam. Javaabulu maathram science vi.", 0, [P(HYD_NANA)])
+B("proof", "మనుషులు వదిలేసిన ఒక నిజమైన చోటుని, సైంటిస్ట్స్ ఏళ్ళ తరబడి లెక్కపెట్టి చూశారు.", "Manushulu vadilesina oka nijamaina chotuni, scientists ella tharabadi lekkapetti choosaaru.", 0,
   scene=doc("Life after Chernobyl", UGA, "UNIVERSITY OF GEORGIA, 2016",
             ["“Our data are a testament to the resiliency of wildlife when freed from direct human pressures such as habitat loss, fragmentation and persecution,” said Beasley, a co-author on the study."],
             "the resiliency of wildlife when freed from direct human pressures"), search="File:" + PR_AIR, reveal=True)
@@ -126,7 +126,7 @@ B("moti", "ఈ కథలో మనతో ఉండేది ఒకే ఒక్�
 
 # ================================================================ 1 the first hours: the power
 b.look(search="File:" + HYD_ROAD, **NIGHT)
-B("lights", "మొదట మోతీకి ఏ తేడా తెలియలేదు. స్ట్రీట్ లైట్లు ఇంకా వెలుగుతూనే ఉన్నాయి.", "Modata Moti ki e thedaa theliyaledu. Street lights inkaa veluguthoone unnaayi.", 1, [
+B("lights", "మొదట మోతీకి ఏ తేడా తెలియలేదు. ఇదిగో చూడండి, స్ట్రీట్ లైట్లు ఇంకా వెలుగుతూనే ఉన్నాయి.", "Modata Moti ki e thedaa theliyaledu. Idigo choodandi, street lights inkaa veluguthoone unnaayi.", 1, [
     S("a row of street lamps still burning along an empty city road in early morning", "the lights do not know", "orange lamps, empty lanes, a closed petrol pump", "wide shot, 28 mm lens",
       **CITY), P(HYD_FIN, cue="లైట్లు")])
 B("fans", "ఇళ్ళలో ఫ్యాన్లు తిరుగుతున్నాయి. ఫ్రిజ్‌లు నడుస్తున్నాయి. ఈ కరెంట్ ఎవరు పంపిస్తున్నారు?", "Illalo fanlu thiruguthunnaayi. Fridge lu naduusthunnaayi. Ee current evaru pampisthunnaaru?", 1, [
@@ -139,12 +139,12 @@ B("balance", "కరెంట్ ఎంత తయారవుతోంది, �
       setting="a big electricity grid control room in India", weather="cool air conditioned air", light="blue screen light in a dim room", grade="cool blue and grey, realistic photograph")])
 B("people", "ఆ బ్యాలెన్స్‌ని రోజంతా చూసుకునేది మనుషులే. పవర్ స్టేషన్లలో, కంట్రోల్ రూముల్లో.", "Aa balance ni rojanthaa choosukunedi manushule. Power stationlalo, control roomullo.", 1, [
     S("a tall power line tower against a grey morning sky with cables stretching away", "the wires still hum", "steel lattice, insulators, birds on the cables", "low angle wide shot, 24 mm lens", **CITY)])
-B("tilt", "ఆ బ్యాలెన్స్ తప్పితే ఏమవుతుంది? మన దేశం దాన్ని ఒకసారి నిజంగానే చూసింది.", "Aa balance thappithe emavuthundi? Mana desham daanni okasaari nijamgaane choosindi.", 1, [
+B("tilt", "కరెంట్ బ్యాలెన్స్ తప్పితే ఏమవుతుంది? మన దేశం దాన్ని ఒకసారి నిజంగానే చూసింది.", "Current balance thappithe emavuthundi? Mana desham daanni okasaari nijamgaane choosindi.", 1, [
     S("a dark Indian railway platform at night with a stopped electric train and no lights", "the day the grid fell", "dark signals, a stopped train, an empty platform", "wide shot, 28 mm lens",
       setting="a big Indian railway station in the north", weather="hot humid summer night", light="no electric light, only faint moonlight", grade="dark blue and grey, realistic photograph")])
-B("blackout", "ఒక వేసవిలో, రెండు రోజుల్లో, మూడు రీజనల్ గ్రిడ్‌లు కుప్పకూలాయి.", "Oka vesavilo, rendu rojullo, moodu regional gridlu kuppakoolaayi.", 1, None,
-  check("WHEN THE GRID FELL", ("DAY 1: GRID DOWN", False, 0.6), ("DAY 2: THREE GRIDS DOWN", False, 1.8), ("HALF OF INDIA DARK", False, 3.0)), search="File:" + HYD_FIN)
-B("sixty", "అరవై కోట్ల మందికి పైగా కరెంట్ లేకుండా ఉండిపోయారు. అంటే, అప్పటి దేశంలో దాదాపు సగం మంది.", "Aravai kotla mandiki paigaa current lekunda undipoyaaru. Ante, appati deshamlo daadaapu sagam mandi.", 1, [
+B("blackout", "ఒక వేసవిలో, రెండు రోజుల్లో, ఒక్క దెబ్బతో మూడు రీజనల్ గ్రిడ్‌లు కుప్పకూలిపోయాయి.", "Oka vesavilo, rendu rojullo, okka debbatho moodu regional gridlu kuppakoolipoyaayi.", 1, None,
+  check("WHEN THE GRID FELL", ("DAY 1: GRID DOWN", False, 0.6), ("DAY 2: THREE GRIDS DOWN", False, 1.8), ("HALF OF INDIA DARK", False, 3.0)), search="File:" + HYD_ROAD)
+B("sixty", "కళ్లు తిరిగే నంబర్. అరవై కోట్ల మందికి పైగా కరెంట్ లేదు. అంటే, అప్పటి దేశంలో దాదాపు సగం మంది.", "Kallu thirige number. Aravai kotla mandiki paigaa current ledu. Ante, appati deshamlo daadaapu sagam mandi.", 1, [
     S("a dark Indian city street at night with shops shut and no lights in any window", "a city without power", "dark shop boards, a parked scooter, faint moonlight", "medium shot, 35 mm lens"), P(HYD_RAJA)], reveal=True)
 B("paper", "అది జూలై, రెండు వేల పన్నెండు. రైళ్ళు ఆగిపోయాయి, ట్రాఫిక్ లైట్లు ఆరిపోయాయి.", "Adi July, rendu vela pannendu. Raillu aagipoyaayi, traffic lights aaripoyaayi.", 1,
   scene=doc("Investigation on July 2012 Indian Blackout", BRU, "BRUNEL UNIVERSITY LONDON", ["The power outage affected 620 million people in India."], "affected 620 million people"),
@@ -152,11 +152,11 @@ B("paper", "అది జూలై, రెండు వేల పన్నెం
 B("worst", "అప్పట్లో పేపర్లు దాన్ని ప్రపంచంలోనే అతి పెద్ద బ్లాక్‌అవుట్ అన్నాయి.", "Appatlo paperlu daanni prapanchamlone athi pedda blackout annaayi.", 1, [
     S("a stack of old folded newspapers on a wooden bench beside a burnt-out candle", "the morning after", "faded paper, wax drops, a steel tumbler", "tight close-up, 85 mm lens",
       setting="a small Indian home in 2012", weather="still warm air", light="soft early daylight from a door", grade="natural muted colours, realistic photograph")])
-B("engineers", "ఆ రోజు వేల మంది ఇంజనీర్లు పని చేస్తూనే ఉన్నారు. అయినా గ్రిడ్ రెండుసార్లు పడిపోయింది.", "Aa roju vela mandi engineerlu pani chesthoone unnaaru. Ainaa grid rendusaarlu padipoyindi.", 1, [
+B("engineers", "వేల మంది ఇంజనీర్లు పని చేస్తుండగానే, గ్రిడ్ రెండుసార్లు పడిపోయింది. మనుషులే లేకపోతే?", "Vela mandi engineerlu pani chesthundagaane, grid rendusaarlu padipoyindi. Manushule lekapothe?", 1, [
     S("an empty office chair in front of a dark control desk with a telephone off its hook", "nobody left to call", "a coiled phone cord, a cold cup of tea, papers", "medium close shot, 50 mm lens",
       setting="a grid control room in India", weather="still air", light="dim emergency light", grade="dark grey and green, realistic photograph")])
-B("nobody", "మరి ఒక్క మనిషి కూడా లేని రోజు? ఆ బ్యాలెన్స్‌ని ఎవరూ పట్టించుకోరు.", "Mari okka manishi kooda leni roju? Aa balance ni evaroo pattinchukoru.", 1, [P(HYD_NANA + "#10")])
-B("dark", "మన ఊహలో, అది ఎక్కువ రోజులు నిలవదు. ఒక రాత్రి... హైదరాబాద్ మొత్తం చీకటి.", "Mana oohalo, adi ekkuva rojulu nilavadu. Oka raathri... Hyderabad mottham cheekati.", 1, [
+B("nobody", "అప్పుడు ఆ బ్యాలెన్స్‌ని ఎవరూ పట్టించుకోరు. ఏ స్విచ్ ఎవరూ నొక్కరు.", "Appudu aa balance ni evaroo pattinchukoru. E switch evaroo nokkaru.", 1, [P(HYD_NANA + "#10")])
+B("dark", "ఊహించండి. అది ఎక్కువ రోజులు నిలవదు. ఒక రాత్రి... హైదరాబాద్ మొత్తం చీకటి.", "Oohinchandi. Adi ekkuva rojulu nilavadu. Oka raathri... Hyderabad mottham cheekati.", 1, [
     S("a city of tall apartment towers at night with every window dark under a starry sky", "the first night without power", "black window rows, a thin moon, the Milky Way faintly over the towers", "wide establishing shot, 24 mm lens",
       hero=True, label="LIGHTS OUT",
       **clip("dark apartment towers stand under a starry night sky.", "a few thin clouds drift slowly past the moon.", "the clouds keep drifting, the towers stay dark, the light stays steady to the end.",
@@ -173,7 +173,8 @@ B("clean", "వాహనాలు లేవు, ఫ్యాక్టరీల �
 B("lockdown", "దీనికీ మన దేశంలోనే ఒక నిజమైన జవాబు ఉంది. లాక్‌డౌన్ గుర్తుందా?", "Deenikee mana deshamlone oka nijamaina javaabu undi. Lockdown gurthundaa?", 2, [
     S("a wide empty city road with closed shops and a single stray cow walking down the middle", "the year the roads went quiet", "shuttered shops, an empty bus stop, clear sky", "wide shot, 28 mm lens",
       light="soft clear daylight", grade="natural colours, realistic photograph")])
-B("twenty", "మార్చి, రెండు వేల ఇరవై. దేశమంతా ఇళ్ళలోనే. రోడ్లు ఖాళీ, ఫ్యాక్టరీలు బంద్.", "March, rendu vela iravai. Deshamanthaa illalone. Roadlu khaali, factorylu bandh.", 2, [P(HYD_CLOUD + "#20")])
+B("twenty", "మార్చి, రెండు వేల ఇరవై. దేశమంతా ఇళ్ళలోనే. రోడ్లు ఖాళీ, ఫ్యాక్టరీలు బంద్.", "March, rendu vela iravai. Deshamanthaa illalone. Roadlu khaali, factorylu bandh.", 2, None,
+  check("INDIA, MARCH 2020", ("ROADS EMPTY", True, 0.8), ("FACTORIES SHUT", True, 2.2)), search="File:" + HYD_CLOUD)
 B("nasa", "అప్పుడు నాసా శాటిలైట్లు ఉత్తర భారతం మీద గాల్లోని దుమ్ము, పొగ కణాల్ని కొలిచాయి.", "Appudu NASA satellites uttara bhaaratham meeda gaalloni dummu, poga kanaalni kolichaayi.", 2, [
     S("a satellite high above the Earth looking down at northern India with the Himalaya snow line and the plains below", "a satellite measures the haze", "solar panels, a thin blue atmosphere edge", "wide shot, 35 mm lens",
       setting="low Earth orbit above northern India", weather="no air, still vacuum", light="hard white sunlight from one side, steady to the end", grade="natural blue, white and black, realistic space photograph")])
@@ -184,10 +185,10 @@ B("week", "ఒక్క వారం. అంతే. ఆ కణాలు, ఇర�
 B("rain", "నిజాయితీగా చెప్పాలంటే, అదే వారం ఉత్తరాదిలో భారీ వర్షం కూడా పడింది. అదీ గాలిని కడిగేసింది.", "Nijaayitheegaa cheppaalante, ade vaaram uttaraadilo bhaaree varsham kooda padindi. Adee gaalini kadigesindi.", 2, [
     S("heavy rain falling on an empty wide road in a north Indian town with trees bending", "the rain helped", "puddles, falling drops, a closed tea stall", "medium shot, 35 mm lens",
       setting="a town in the plains of north India", weather="heavy rain", light="grey rainy daylight", grade="natural muted colours, realistic photograph")])
-B("gupta", "కానీ వర్షం తర్వాత కూడా, పొల్యూషన్ మళ్ళీ పెరగలేదు. అది చూసి నేను ఇంప్రెస్ అయ్యాను, అన్నారు నాసా సైంటిస్ట్ పవన్ గుప్తా.", "Kaani varsham tharvaatha kooda, pollution mallee peragaledu. Adi choosi nenu impress ayyaanu, annaaru NASA scientist Pawan Gupta.", 2, [
+B("gupta", "వర్షం తర్వాత కూడా పొల్యూషన్ పెరగలేదు, అని నాసా సైంటిస్ట్ పవన్ గుప్తా చెప్పారు. మనం పూర్తిగా లేకపోతే?", "Varsham tharvaatha kooda pollution peragaledu, ani NASA scientist Pawan Gupta cheppaaru. Manam poorthigaa lekapothe?", 2, [
     S("a sharp clear view of snowy mountains far beyond green fields under a deep blue sky", "the air after the rain", "fields, a line of trees, sharp white peaks", "wide establishing shot, 24 mm lens",
       setting="green fields of Punjab with the Himalaya far behind", weather="very clear dry air", light="bright clear morning light", grade="natural clear colours, realistic photograph")])
-B("half", "అది మనుషులు కొన్ని రోజులు ఆగితేనే. మనం పూర్తిగా మాయమైతే, ఆ మార్పు ఇంకా వేగంగా వస్తుందని ఊహించొచ్చు.", "Adi manushulu konni rojulu aagithene. Manam poorthigaa maayamaithe, aa maarpu inkaa vegamgaa vasthundani oohinchochu.", 2, [P(HYD_FIN + "#8")])
+B("half", "అది మనుషులు కొన్ని రోజులు ఆగితేనే. ఎప్పటికీ ఆగిపోతే, ఆ మార్పు ఇంకా పెద్దగా ఉంటుందని ఊహించొచ్చు.", "Adi manushulu konni rojulu aagithene. Eppatikee aagipothe, aa maarpu inkaa peddagaa untundani oohinchochu.", 2, [P(HYD_FIN + "#8")])
 B("bins", "మోతీకి మాత్రం కొత్త కష్టం. చెత్త కుండీల్లో తిండి రోజురోజుకీ తగ్గిపోతోంది.", "Moti ki maathram kottha kashtam. Chettha kundeello thindi rojurojukee thaggipothondi.", 2, [
     S(DOG + " sniffing at an empty overturned plastic dustbin on a quiet street", "nothing left to eat", "an empty bin, dry leaves, a closed shop shutter", "medium shot, 35 mm lens, eye level of the dog", **GREEN)])
 B("biryani", "బిర్యానీ హోటళ్ళ వెనక మిగిలే ఎముకలు లేవు. రోజూ అన్నం పెట్టే ఆంటీ లేదు.", "Biryani hotel la venaka migile emukalu levu. Roju annam pette aunty ledu.", 2, [
@@ -212,18 +213,19 @@ B("pets", "చాలా మంది తమ పెంపుడు కుక్�
 B("still", "ఈరోజుకీ ఆ జోన్‌లో వీధి కుక్కలు బతుకుతున్నాయి. సైంటిస్ట్స్ వాటి డీ ఎన్ ఏ పరిశీలించారు.", "Eerojukee aa zone lo veedhi kukkalu brathukuthunnaayi. Scientists vaati D N A parisheelinchaaru.", 3, [
     S("a scientist's gloved hands holding a small labelled blood sample tube in front of a blurred field station", "the dogs are tested", "white gloves, a small tube, a clipboard", "tight close-up, 85 mm lens",
       people="two adult hands in blue gloves only, no face")])
-B("heirs", "వాటిలో చాలావరకు, ఆ రోజు వదిలేసిన పెంపుడు కుక్కల వారసులే.", "Vaatilo chaalaavaraku, aa roju vadilesina pempudu kukkala vaarasule.", 3, [
-    S("two light brown dogs resting on cracked concrete in front of an abandoned grey apartment block among trees", "the grandchildren of the pets", "weeds, broken windows behind, birch leaves", "wide shot, 35 mm lens")], reveal=True)
-B("chance", "అంటే మోతీ లాంటి కుక్కలకీ ఒక ఛాన్స్ ఉంది. కానీ సులువుగా మాత్రం కాదు.", "Ante Moti laanti kukkalakee oka chance undi. Kaani suluvugaa maathram kaadu.", 3, [
+B("heirs", "వాటిలో చాలావరకు, ఆ రోజు వదిలేసిన పెంపుడు కుక్కల వారసులే. మరి మోతీ సంగతి?", "Vaatilo chaalaavaraku, aa roju vadilesina pempudu kukkala vaarasule. Mari Moti sangathi?", 3, [
+    S("two light brown dogs resting on cracked concrete in front of an abandoned grey apartment block among trees", "the grandchildren of the pets", "weeds, broken windows behind, birch leaves", "wide shot, 35 mm lens"),
+    P("Radioactive dog (38600487211).jpg", cue="వారసులే")], reveal=True)
+B("chance", "మోతీ లాంటి కుక్కలకీ ఒక ఛాన్స్ ఉంది. కానీ సులువుగా మాత్రం కాదు.", "Moti laanti kukkalakee oka chance undi. Kaani suluvugaa maathram kaadu.", 3, [
     S(DOG + " drinking from a rain puddle in a cracked empty street with grass in the cracks", "Moti learns to live alone", "grass in the cracks, a faded shop sign, puddle reflections", "medium shot, 35 mm lens", **GREEN)])
-B("twist", "ఇప్పుడు పెద్ద ట్విస్ట్. మనుషులు లేని ఆ అడవుల్లో, ఇంకేం పెరిగాయి?", "Ippudu pedda twist. Manushulu leni aa adavullo, inkem perigaayi?", 3, [P(PR_RIVER)])
+B("twist", "చెర్నోబిల్ అడవుల్లో, మనుషులు లేని చోట, ఇంకేం పెరిగాయి? ఇక్కడే పెద్ద ట్విస్ట్.", "Chernobyl adavullo, manushulu leni chota, inkem perigaayi? Ikkade pedda twist.", 3, [P(PR_RIVER)])
 B("census", "సైంటిస్ట్స్ హెలికాప్టర్ల నుంచి, చెట్లకి కట్టిన కెమెరాల నుంచి జంతువుల్ని లెక్కపెట్టారు.", "Scientists helicopterla nunchi, chetlaki kattina cameraala nunchi janthuvulni lekkapettaaru.", 3, [
     S("a small trail camera strapped to a birch tree trunk in a quiet forest clearing", "a camera that waits", "green moss, a strap, dry leaves on the ground", "tight close-up, 85 mm lens",
       **clip("a small trail camera hangs still on a birch trunk in a quiet forest.", "a few leaves fall slowly past the camera.", "the leaves keep falling, the camera stays still, the light stays steady to the end.",
              "locked camera, very slow push in", "only falling leaves move", "soft wind, birdsong"))])
-B("deer", "ఎల్క్ దుప్పులు, జింకలు, అడవి పందులు... అన్నీ మామూలు అడవుల్లో ఉన్నంత సంఖ్యలో ఉన్నాయి.", "Elk duppulu, jinkalu, adavi pandulu... Annee maamoolu adavullo unnantha sankhyalo unnaayi.", 3, [
-    S("a large elk standing at the edge of a birch forest beside an abandoned concrete building", "the forest is full again", "tall grass, a broken window, morning mist", "wide shot, 35 mm lens")])
-B("wolves", "తోడేళ్ళ సంగతి వేరు. పక్కనే ఉన్న నేచర్ రిజర్వుల కంటే, ఏడు రెట్లు ఎక్కువ.", "Thodella sangathi veru. Pakkane unna nature reservula kante, edu retlu ekkuva.", 3, [
+B("deer", "ఎల్క్ దుప్పులు, జింకలు, అడవి పందులు... అన్నీ మామూలు అడవుల్లో ఉన్నంత సంఖ్యలో ఉన్నాయి.", "Elk duppulu, jinkalu, adavi pandulu... Annee maamoolu adavullo unnantha sankhyalo unnaayi.", 3, None,
+  check("CHERNOBYL ZONE TODAY", ("ELK", True, 0.6), ("DEER", True, 1.4), ("WILD BOAR", True, 2.2)), search="File:" + PR_AIR)
+B("wolves", "షాకింగ్ ఏంటంటే, తోడేళ్ళు. పక్కనే ఉన్న నేచర్ రిజర్వుల కంటే, ఏడు రెట్లు ఎక్కువ.", "Shocking entante, thodellu. Pakkane unna nature reservula kante, edu retlu ekkuva.", 3, [
     S("a grey wolf standing still on an empty cracked road between birch trees, seen from far away", "more wolves than anywhere near", "faded road lines, tall weeds, a rusty sign", "wide shot, 50 mm lens",
       label="7 TIMES MORE", te="ఏడు రెట్లు")], reveal=True)
 B("how", "రేడియేషన్ ఉన్న చోటే! ఇదెలా సాధ్యం?", "Radiation unna chote! Idelaa saadhyam?", 3, [P(PR_AIR)])
@@ -234,13 +236,14 @@ B("smith", "ప్రొఫెసర్ జిమ్ స్మిత్ మా�
 B("worse", "వేట, వ్యవసాయం, చెట్లు నరకడం... మనుషులు చేసే ఆ నష్టం, రేడియేషన్ కంటే చాలా ఎక్కువ.", "Veta, vyavasaayam, chetlu narakadam... Manushulu chese aa nashtam, radiation kante chaalaa ekkuva.", 3, [
     S("a long row of freshly cut tree stumps at the edge of a forest with tractor tracks in the mud", "what people do to a forest", "fresh sawdust, deep tyre marks, a broken branch", "wide shot, 28 mm lens",
       setting="a farmed forest edge in eastern Europe", weather="cool cloudy day", light="flat grey daylight", grade="muted natural colours, realistic photograph")])
-B("story", "కథ అడ్డం తిరిగింది. ఆ జంతువులకి పెద్ద ప్రమాదం, ప్లాంట్ కాదు... మనమే.", "Katha addam thirigindi. Aa janthuvulaki pedda pramaadam, plant kaadu... Maname.", 3, [P(PR_HAMMER)], reveal=True)
-B("horses", "అక్కడ ఇంకో వింత. అంతరించిపోతున్న ప్రెవాల్స్కీ అడవి గుర్రాల్ని, నైన్టీన్ నైన్టీ ఎయిట్‌లో ఆ జోన్‌లో వదిలారు.", "Akkada inko vintha. Antharinchipothunna Przewalski adavi gurraalni, nineteen ninety eight lo aa zone lo vadilaaru.", 3, [P(HORSE1), P(HORSE2, cue="ఆ")])
+B("story", "కథ అడ్డం తిరిగింది. జంతువులకి పెద్ద ప్రమాదం ప్లాంట్ కాదు... మనమే. మరి అంతా బాగుందా?", "Katha addam thirigindi. Janthuvulaki pedda pramaadam plant kaadu... Maname. Mari anthaa baagundaa?", 3, [P(PR_HAMMER)], reveal=True)
 B("doubt", "అయితే అన్నీ బాగున్నాయని కాదు. జంతువులు అక్కడ ఎంత బాగున్నాయో, సైంటిస్ట్స్ మధ్యే తేడాలు ఉన్నాయి.", "Aithe annee baagunnaayani kaadu. Janthuvulu akkada entha baagunnaayo, scientists madhye thedaalu unnaayi.", 3, [P(PR_SHIP)])
-B("lesson", "కానీ ఒక్కటి మాత్రం స్పష్టం. మనుషులు తప్పుకుంటే, అడవి చాలా త్వరగా తిరిగొస్తుంది.", "Kaani okkati maathram spashtam. Manushulu thappukunte, adavi chaalaa thvaragaa thirigosthundi.", 3, [P(PR_AIR + "#30")])
+B("horses", "కథ ఇక్కడితో ఆగలేదు. అంతరించిపోతున్న ప్రెవాల్స్కీ అడవి గుర్రాల్ని, నైన్టీన్ నైన్టీ ఎయిట్‌లో ఆ జోన్‌లో వదిలారు.", "Katha ikkaditho aagaledu. Antharinchipothunna Przewalski adavi gurraalni, nineteen ninety eight lo aa zone lo vadilaaru.", 3, [P(HORSE1), P(HORSE2, cue="ఆ")])
+B("lesson", "ఒక్క మాటలో చెప్పాలంటే, మనుషులు తప్పుకుంటే, అడవి చాలా త్వరగా తిరిగొస్తుంది.", "Okka maatalo cheppaalante, manushulu thappukunte, adavi chaalaa thvaragaa thirigosthundi.", 3, None,
+  scene=split("File:" + PR_HAMMER + "#30", "1986: A TOWN", "File:" + PR_AIR + "#80", "NOW: A FOREST"), search="File:" + PR_AIR)
 
 # ================================================================ 4 the concrete city
-b.look(search="File:" + HYD_NANA, **GREEN)
+b.look(search="File:" + HYD_ROAD, **GREEN)
 B("tenyears", "మళ్ళీ హైదరాబాద్. పదేళ్ళు గడిచాయి. మోతీ లేదు, కానీ దాని మనవళ్ళు తిరుగుతున్నాయి.", "Mallee Hyderabad. Padellu gadichaayi. Moti ledu, kaani daani manavallu thiruguthunnaayi.", 4, [
     S("three young light brown street dogs walking together down an overgrown city road with grass and young trees in the cracks", "Moti's grandchildren", "faded zebra crossing, a rusted car with weeds, shuttered shops", "wide shot, 28 mm lens",
       **clip("three dogs stand on an overgrown city road among weeds.", "the grass around them sways in a light wind.", "the grass keeps swaying, the dogs stay where they are, the light stays steady to the end.",
@@ -248,7 +251,7 @@ B("tenyears", "మళ్ళీ హైదరాబాద్. పదేళ్ళ�
 B("grass", "రోడ్ల పగుళ్ళలో గడ్డి. ఫుట్‌పాత్‌ల మీద చిన్న చెట్లు. బిల్డింగ్ గోడల మీద నాచు.", "Roadla pagullalo gaddi. Footpath la meeda chinna chetlu. Building godala meeda naachu.", 4, [
     S("green moss and small plants growing along a cracked grey concrete wall of an Indian apartment block", "the city turns green", "black water stains, a peepal sapling in a crack, a rusty pipe", "tight close-up, 85 mm lens"), P(PR_ROOF + "#40", cue="బిల్డింగ్")])
 B("pripyatnow", "ఊహ కాదు, ప్రిప్యాట్ ఫోటోలు చూడండి. ఊరి మధ్యలో ఇప్పుడు అడవి పెరిగింది.", "Ooha kaadu, Pripyat photolu choodandi. Oori madhyalo ippudu adavi perigindi.", 4, [P(PR_AIR + "#55")])
-B("towers", "మరి ఈ టవర్లు ఎన్నాళ్ళు నిలుస్తాయి? జవాబు, వాటి లోపల ఉన్న ఇనుప కడ్డీల్లో ఉంది.", "Mari ee towerlu ennaallu nilusthaayi? Javaabu, vaati lopala unna inupa kaddeello undi.", 4, [P(HYD_FIN + "#25")])
+B("towers", "హైదరాబాద్ టవర్లు మనుషులు లేకుండా ఎన్నాళ్ళు నిలుస్తాయి? జవాబు, లోపలి ఇనుప కడ్డీల్లో ఉంది.", "Hyderabad towerlu manushulu lekunda ennaallu nilusthaayi? Javaabu, lopali inupa kaddeello undi.", 4, [P(HYD_FIN + "#25")])
 B("rcc", "మన బిల్డింగ్‌ల కాంక్రీట్ లోపల స్టీల్ కడ్డీలు ఉంటాయి. దీన్ని ఆర్ సీ సీ అని పిలుస్తారు.", "Mana building la concrete lopala steel kaddeelu untaayi. Deenni R C C ani pilusthaaru.", 4, [P(REBAR)])
 B("water", "వర్షం నీళ్ళు చిన్న చిన్న పగుళ్ళలోకి దిగుతాయి. లోపలి స్టీల్‌కి తుప్పు పడుతుంది.", "Varsham neellu chinna chinna pagullaloki digutaayi. Lopali steel ki thuppu paduthundi.", 4, [
     S("rain water running down a cracked grey concrete column with a brown rust stain leaking out of the crack", "water finds the steel", "drops on the crack, a rust streak, peeling paint", "tight close-up, 85 mm lens",
@@ -261,8 +264,8 @@ B("imperial", "లండన్ ఇంపీరియల్ కాలేజ్ �
   search="File:" + REBAR)
 B("paint", "మనం ఉన్నప్పుడు, ఎవరో ఒకరు పెయింట్ వేస్తారు, లీకులు ఆపుతారు. ఎవరూ లేకపోతే, ఆ పని ఆగిపోతుంది.", "Manam unnappudu, evaro okaru paint vesthaaru, leakulu aaputhaaru. Evaroo lekapothe, aa pani aagipothundi.", 4, [
     S("a dry paint roller and an empty paint bucket left on a balcony floor covered in dead leaves", "no one to fix it", "dry paint, leaves, a rusted railing", "medium close shot, 50 mm lens")])
-B("decades", "సాదా కాంక్రీట్ వందల ఏళ్ళు నిలవగలదు. కానీ స్టీల్ ఉన్న కాంక్రీట్, తుప్పు పడితే దశాబ్దాల్లోనే పాడవ్వచ్చు.", "Saadaa concrete vandala ellu nilavagaladu. Kaani steel unna concrete, thuppu padithe dashaabdaallone paadavvachchu.", 4,
-  scene=split("File:" + HAMPI4, "STONE: CENTURIES", "File:" + REBAR, "STEEL + CONCRETE: DECADES"), search="File:" + REBAR, reveal=True)
+B("decades", "సాదా కాంక్రీట్ వందల ఏళ్ళు నిలుస్తుంది. స్టీల్ ఉన్నది, తుప్పు పడితే దశాబ్దాల్లోనే పాడవ్వచ్చు. మరి మన టవర్లు?", "Saadaa concrete vandala ellu nilusthundi. Steel unnadi, thuppu padithe dashaabdaallone paadavvachchu. Mari mana towerlu?", 4,
+  scene=split("File:" + HAMPI4 + "#45", "STONE: CENTURIES", "File:" + REBAR + "#50", "STEEL + CONCRETE: DECADES"), search="File:" + REBAR, reveal=True)
 B("before", "అంటే, మన కళ్ళముందే కట్టిన ఈ కొత్త టవర్లు, పాత రాతి గుళ్ళ కంటే ముందే పడిపోవచ్చు.", "Ante, mana kallamunde kattina ee kottha towerlu, paatha raathi gulla kante munde padipovachchu.", 4, [P(HYD_RAJA + "#30")])
 B("hampi", "నమ్మడం కష్టంగా ఉందా? మన దక్షిణాదిలోనే దీనికి ఒక పెద్ద రుజువు ఉంది. హంపి.", "Nammadam kashtamgaa undaa? Mana dakshinaadilone deeniki oka pedda rujuvu undi. Hampi.", 4, [P(HAMPI1)])
 B("capital", "ఒకప్పుడు విజయనగర సామ్రాజ్యానికి చివరి రాజధాని. ప్రపంచ యాత్రికులు మెచ్చుకున్న నగరం.", "Okappudu Vijayanagara saamraajyaaniki chivari raajadhaani. Prapancha yaathrikulu mechchukunna nagaram.", 4, [P(HAMPI3)])
@@ -275,7 +278,7 @@ B("stone", "మనుషులు లేని నగరంలో, చివర�
 
 # ================================================================ 5 the dam on the Krishna
 b.look(search="File:" + KRISHNA1, **DAM)
-B("sagar", "ఇప్పుడు ఈ కథలో రెండో పెద్ద పాత్ర. కృష్ణా నది మీద నాగార్జున సాగర్ డ్యామ్.", "Ippudu ee kathalo rendo pedda paathra. Krishnaa nadi meeda Naagaarjuna Saagar dam.", 5, [
+B("sagar", "కృష్ణా నది మీద నాగార్జున సాగర్ డ్యామ్. మనుషులు లేని రోజు, దీనికి ఏమవుతుంది?", "Krishnaa nadi meeda Naagaarjuna Saagar dam. Manushulu leni roju, deeniki emavuthundi?", 5, [
     S("a long grey stone dam with a row of steel spillway gates holding back a huge calm lake among dry hills", "the giant wall on the Krishna", "wet stone, closed steel gates, a road on top of the dam", "wide establishing shot, 24 mm lens",
       hero=True, label="NAGARJUNA SAGAR",
       **clip("a long stone dam holds back a calm lake under heavy clouds.", "low grey clouds drift slowly over the dam and the hills.", "the clouds keep drifting, the dam stays still, the light stays steady to the end.",
@@ -289,7 +292,8 @@ B("flood", "వానాకాలం వచ్చింది. పైనుం�
              "locked wide camera, slow pan right", "only the water moves fast", "roar of flood water")), P(KRISHNA2, cue="డ్యామ్")])
 B("gates", "గేట్లు ఎవరు ఎత్తుతారు? కంట్రోల్ రూమ్‌లో ఒక్కరూ లేరు.", "Gaetlu evaru etthuthaaru? Control room lo okkaroo leru.", 5, [
     S("a row of closed steel spillway gates on a stone dam with water rising high behind them", "nobody to open them", "rust spots on steel, wet stone, rising water", "low angle medium shot, 35 mm lens")])
-B("unknown", "ఆ రోజు ఏం జరుగుతుందో, ఖచ్చితంగా చెప్పడం కష్టం. ప్రతి డ్యామ్ డిజైన్, ప్రతి వరద వేరు.", "Aa roju em jaruguthundo, khachchithamgaa cheppadam kashtam. Prathi dam design, prathi varada veru.", 5, [P(KRISHNA1 + "#20")])
+B("unknown", "ఆ రోజు ఏం జరుగుతుందో, పక్కాగా చెప్పడం కష్టం. ప్రతి డ్యామ్ డిజైన్, ప్రతి వరద వేరు.", "Aa roju em jaruguthundo, pakkaagaa cheppadam kashtam. Prathi dam design, prathi varada veru.", 5, [
+    S("brown flood water pouring over the top of closed steel gates on a long stone dam under dark clouds", "nobody knows exactly", "white spray, wet stone, dark sky", "low angle wide shot, 24 mm lens")])
 B("silt", "కానీ ఒక విషయం మాత్రం ఖాయం. నది నీళ్ళతో పాటు మట్టిని కూడా మోసుకొస్తుంది.", "Kaani oka vishayam maathram khaayam. Nadi neellatho paatu mattini kooda mosukosthundi.", 5, [
     S("muddy river water carrying fine brown silt into the calm edge of a reservoir, seen from above", "the river brings the soil", "swirls of brown silt meeting green water", "high three-quarter angle, 28 mm lens",
       weather="calm after rain")])
@@ -297,7 +301,7 @@ B("settle", "ఆ మట్టి డ్యామ్ వెనక అడుగు
   scene=doc("Desilting of Rivers and Water Bodies", PIB, "PIB, MINISTRY OF JAL SHAKTI, 2023",
             ["However, the accumulation of silt in reservoirs / water bodies leads to reduction of their water storage capacity."], "leads to reduction of their water storage capacity"),
   search="File:" + KRISHNA1)
-B("quarter", "రెండు వేల పద్దెనిమిది నాటి ఒక పేపర్ రిపోర్ట్ ప్రకారం, సాగర్ అప్పటికే నాలుగో వంతు చోటు మట్టికి కోల్పోయింది.", "Rendu vela paddhenimidi naati oka paper report prakaaram, Saagar appatike naalugo vanthu chotu mattiki kolpoyindi.", 5,
+B("quarter", "రెండు వేల పద్దెనిమిది నాటి ఒక పేపర్ రిపోర్ట్ చూడండి. సాగర్ అప్పటికే నాలుగో వంతు చోటు మట్టికి కోల్పోయింది. అంటే ఎంత?", "Rendu vela paddhenimidi naati oka paper report choodandi. Saagar appatike naalugo vanthu chotu mattiki kolpoyindi. Ante entha?", 5,
   scene=doc("Nagarjunasagar dam loses 25 per cent storage", DC, "DECCAN CHRONICLE, 18 JUNE 2018",
             ["Hyderabad: The Nagarjunasagar dam has lost as much as 25 per cent of its storage capacity due to the accumulation of silt over the years."],
             "lost as much as 25 per cent of its storage capacity", style="news", outlet="Deccan Chronicle", date="18 Jun 2018"),
@@ -312,7 +316,7 @@ B("fill", "మనుషులు లేకపోతే, ఆ పని ఎవర�
 B("marsh", "మనం ఊహిస్తే, కొన్ని శతాబ్దాలకి ఆ సరస్సు చోట, ఒక చిత్తడి నేల కనిపించొచ్చు.", "Manam oohisthe, konni shathaabdaalaki aa sarassu chota, oka chiththadi nela kanipinchochu.", 5, [
     S("a wide green marsh with reeds and small pools in a valley, an old grey dam wall half hidden by trees at the far end", "a lake that became land", "reeds, small pools, birds, trees on the old wall", "wide establishing shot, 24 mm lens",
       weather="soft morning mist", light="soft early light")])
-B("takes", "మనిషి కట్టిన అతి పెద్ద వాటిని కూడా, నది నెమ్మదిగా వెనక్కి తీసుకుంటుంది.", "Manishi kattina athi pedda vaatini kooda, nadi nemmadigaa venakki theesukuntundi.", 5, [P(KRISHNA2)])
+B("takes", "మనిషి కట్టిన అతి పెద్ద వాటిని కూడా, నది నెమ్మదిగా వెనక్కి తీసుకుంటుంది.", "Manishi kattina athi pedda vaatini kooda, nadi nemmadigaa venakki theesukuntundi.", 5, [P(KRISHNA2 + "#40")])
 B("co2", "కానీ మనం వదిలిన ఒకటి మాత్రం, అంత తేలిగ్గా పోదు. గాల్లో కలిపిన కార్బన్ డయాక్సైడ్.", "Kaani manam vadilina okati maathram, antha theliggaa podu. Gaallo kalipina carbon dioxide.", 5, [
     S("a cold empty power station with tall chimneys and no smoke against a pale sky", "the chimneys are cold", "rust on pipes, birds on the chimney top, dry grass", "wide shot, 28 mm lens",
       setting="an old coal power station on flat land in India", weather="still hazy air", light="pale flat daylight", grade="muted grey and brown, realistic photograph")])
@@ -333,7 +337,7 @@ B("pillar", "భూమి మీద ఒక జవాబు, ఢిల్లీ�
     S("one tall dark smooth iron pillar standing alone in an old stone courtyard, a plain bell-shaped top, carved stone arches behind", "the iron that does not rust", "smooth dark metal, old stone floor, soft shadows", "low angle wide shot, 24 mm lens", label="IRON PILLAR")])
 B("rustnot", "ఇనుముకి తుప్పు పడుతుందని ఇప్పుడే చూశాం కదా. కానీ ఈ స్తంభం వేరు.", "Inumuki thuppu paduthundani ippude choosaam kadaa. Kaani ee sthambham veru.", 6, [
     S("a close view of the smooth dark grey iron surface of an ancient pillar with a faint old inscription band, no rust flakes", "smooth after centuries", "dark smooth metal, tiny pits, warm light", "tight close-up, 85 mm lens"), P(REBAR + "#60", cue="తుప్పు")])
-B("age", "దాదాపు పదహారు వందల ఏళ్ళ పాతది. ఎత్తు పదిహేడు అడుగులు, బరువు సుమారు ఆరు టన్నులు.", "Daadaapu padahaaru vandala ella paathadi. Etthu padihedu adugulu, baruvu sumaaru aaru tannulu.", 6,
+B("age", "మామూలు విషయం కాదు. దాదాపు పదహారు వందల ఏళ్ళ పాతది, బరువు దాదాపు ఆరు టన్నులు.", "Maamoolu vishayam kaadu. Daadaapu padahaaru vandala ella paathadi, baruvu daadaapu aaru tannulu.", 6,
   scene=doc("The Decorative Bell Capital of the Delhi Iron Pillar", JOM, "R. BALASUBRAMANIAM, IIT KANPUR",
             ["The design and construction of the decorative bell capital of the 1,600 year old Delhi iron pillar attests to the high degree of skill of the ancient Indian blacksmiths in working iron."],
             "the 1,600 year old Delhi iron pillar"), search="File:" + HAMPI4, reveal=True)
@@ -342,11 +346,11 @@ B("bala", "ఐ ఐ టీ కాన్పూర్ ప్రొఫెసర్ �
       setting="a quiet university study room in India", weather="still air indoors", light="warm desk lamp light", grade="warm brown and cream, realistic photograph")])
 B("film", "ఆయన ప్రకారం, ఆ ఇనుము మీద ఒక పలుచని పొర ఏర్పడి, దాన్ని కాపాడుతోంది.", "Aayana prakaaram, aa inumu meeda oka paluchani pora erpadi, daanni kaapaaduthondi.", 6, [
     S("an extreme close view of a thin smooth dark layer on old iron catching a little light", "a skin that protects", "fine texture, soft reflections", "tight close-up, 100 mm macro lens")])
-B("dry", "ఢిల్లీ పొడి వాతావరణం కూడా కారణం అని ఇంకొందరి వాదన. ఇద్దరూ కలిసే పని చేస్తుండొచ్చు.", "Dhilli podi vaathaavaranam kooda kaaranam ani inkondari vaadana. Iddaroo kalise pani chesthundochu.", 6, [
+B("dry", "ఢిల్లీ పొడి వాతావరణం కూడా కారణం అని ఇంకొందరి వాదన. మరి ఇది ఎన్నాళ్ళు నిలుస్తుంది?", "Dhilli podi vaathaavaranam kooda kaaranam ani inkondari vaadana. Mari idi ennaallu nilusthundi?", 6, [
     S("dry winter haze over an old stone courtyard with a tall iron pillar in the middle and bare trees", "dry air helps too", "dry leaves on stone, pale sky", "wide shot, 28 mm lens")])
 B("longer", "మనుషులు లేకపోయినా, ఈ స్తంభం ఇంకా చాలా కాలం నిలబడొచ్చు. కానీ ఇదీ చివరిది కాదు.", "Manushulu lekapoyinaa, ee sthambham inkaa chaalaa kaalam nilabadochu. Kaani idee chivaridi kaadu.", 6, [P(HAMPI2 + "#20")])
-B("notearth", "చివరిది అసలు భూమి మీదే లేదు...", "Chivaridi asalu bhoomi meede ledu...", 6, [P(DOT)], reveal=True)
-B("voyager", "నైన్టీన్ సెవెంటీ సెవెన్‌లో, నాసా వాయేజర్ అనే రెండు స్పేస్‌క్రాఫ్ట్‌లని పంపింది.", "Nineteen seventy seven lo, NASA Voyager ane rendu spacecraft lani pampindi.", 6, [P(VOY_ART)])
+B("notearth", "చివరిది భూమి మీదే లేదు... అది ఇప్పుడు ఎక్కడుందో తెలుసుకుంటే షాక్ అవుతారు.", "Chivaridi bhoomi meede ledu... Adi ippudu ekkadundo thelusukunte shock avuthaaru.", 6, [P(DOT)], reveal=True)
+B("voyager", "రెండు చిన్న స్పేస్‌క్రాఫ్ట్‌లు భూమిని వదిలి వెళ్ళిపోయాయి. నైన్టీన్ సెవెంటీ సెవెన్‌లో నాసా పంపిన వాయేజర్లు.", "Rendu chinna spacecraft lu bhoomini vadili vellipoyaayi. Nineteen seventy seven lo NASA pampina Voyagerlu.", 6, [P(VOY_ART)])
 B("beyond", "ఈరోజు అవి సూర్యుడి బుడగ దాటి, నక్షత్రాల మధ్య ఖాళీలోకి వెళ్ళిపోయాయి.", "Eeroju avi sooryudi budaga daati, nakshathraala madhya khaaleeloki vellipoyaayi.", 6, [
     S("a small spacecraft with a big white dish antenna drifting alone in black space among faint stars", "far beyond every planet", "thin antenna booms, a dish catching faint light", "wide shot, 35 mm lens", **SPACE,
       **clip("a small spacecraft with a white dish drifts in black space.", "the faint stars behind it stay still while it turns very slowly.", "it keeps turning slowly, the stars stay still, the light stays steady to the end.",
@@ -364,15 +368,38 @@ B("billion", "అది వంద కోట్ల ఏళ్ళ వరకు న�
             ["It is likely to survive a billion years into our future, when our civilization is profoundly altered and the surface of the Earth may be vastly changed."],
             "It is likely to survive a billion years into our future"), search="File:" + REC_GOLD, reveal=True)
 B("after", "అంటే, హైదరాబాద్ అడవి అయిపోయి, సాగర్ మట్టితో నిండి, ఢిల్లీ స్తంభం కూడా పోయిన తర్వాత కూడా...", "Ante, Hyderabad adavi aipoyi, Saagar mattitho nindi, Dhilli sthambham kooda poyina tharvaatha kooda...", 6, [P(PR_AIR + "#70")])
-B("travel", "చీకటి అంతరిక్షంలో, ఒక చిన్న రికార్డ్ మీద, మన తెలుగు పలకరింపు ప్రయాణిస్తూనే ఉంటుంది.", "Cheekati antharikshamlo, oka chinna record meeda, mana Telugu palakarimpu prayaanisthoone untundi.", 6, [
+B("travel", "చీకటి అంతరిక్షంలో, ఒక చిన్న రికార్డ్ మీద, మన తెలుగు పలకరింపు ప్రయాణిస్తూనే ఉంటుంది. ఆ గొంతు ఎవరిది?", "Cheekati antharikshamlo, oka chinna record meeda, mana Telugu palakarimpu prayaanisthoone untundi. Aa gonthu evaridi?", 6, [
     S("a small golden disc fixed to the side of a small spacecraft drifting far away in black space", "a Telugu hello among the stars", "gold surface catching faint starlight, thin antenna booms", "tight close-up, 85 mm lens", **SPACE)])
 B("forget", "మనుషులు మాయమైతే, భూమి మనల్ని త్వరగా మర్చిపోతుంది. గాలి, అడవి, జంతువులు... అన్నీ తిరిగొస్తాయి.", "Manushulu maayamaithe, bhoomi manalni thvaragaa marchipothundi. Gaali, adavi, janthuvulu... Annee thirigosthaayi.", 6, [P(HORSE1 + "#20")])
 B("small", "చెర్నోబిల్ నేర్పిన పాఠం అదే. మనం కొంచెం తప్పుకుంటే చాలు, ప్రకృతి త్వరగా లేచి నిలబడుతుంది.", "Chernobyl nerpina paatham ade. Manam konchem thappukunte chaalu, prakruthi thvaragaa lechi nilabaduthundi.", 6, [P(PR_RIVER + "#20")])
 B("open", "కానీ ఒక్క ప్రశ్నకి మాత్రం జవాబు లేదు. ఆ రికార్డ్‌ని ఎవరైనా, ఎప్పుడైనా వింటారా?", "Kaani okka prashnaki maathram javaabu ledu. Aa record ni evarainaa, eppudainaa vintaaraa?", 6, [
     S("the tiny dot of a spacecraft far away against a field of countless stars", "will anyone ever hear it?", "faint stars, deep black", "wide establishing shot, 24 mm lens", **SPACE)])
-B("think", "మనం ఉండగానే, మనం వదిలే గుర్తు ఏంటో ఒక్కసారి ఆలోచించాలి. ఒక పలకరింపా, ఒక మట్టి కుప్పా?", "Manam undagaane, manam vadile gurthu ento okkasaari aalochinchaali. Oka palakarimpaa, oka matti kuppaa?", 6, [P(HYD_ROAD + "#20")])
+B("think", "మీరైతే, మన తర్వాత ఏ గుర్తు మిగలాలని కోరుకుంటారు? ఒక పలకరింపా, ఒక మట్టి కుప్పా?", "Meeraithe, mana tharvaatha e gurthu migalaalani korukuntaaru? Oka palakarimpaa, oka matti kuppaa?", 6, [P(HYD_ROAD + "#20")])
 B("sub", "ఇలాంటి నిజాలను సైన్స్ లెక్కలతో తెలుసుకోవాలనుకునేవాళ్ళు, మన ఛానెల్‌కి సబ్‌స్క్రైబ్ చేసుకోండి.", "Ilaanti nijaalanu science lekkalatho thelusukovaalanukunevaallu, mana channel ki subscribe chesukondi.", 6, [
     S(DOG + " sitting on a quiet lake embankment at sunset, looking out at the water", "Moti's last evening", "calm water, warm sky, the dog small in the frame", "wide shot, 35 mm lens", **CITY)])
+
+# ---- more story beats (length), each placed where the story goes on
+I = b.insert
+I("moti", "biscuit", "మోతీకి ఇవేమీ తెలియవు. దానికి తెలిసింది ఒక్కటే. ఈ ఉదయం ఎవరూ ఒక్క బిస్కెట్ కూడా వేయలేదు.", "Moti ki ivemee theliyavu. Daaniki thelisindi okkate. Ee udayam evaroo okka biscuit kooda veyaledu.", [
+    S("a torn empty biscuit packet lying on a stone step beside a closed tea stall at dawn", "nobody fed Moti today", "a crumpled wrapper, dew on the stone, a shut steel shutter", "tight close-up, 85 mm lens", **CITY)])
+I("fans", "pumps", "నీళ్ళ పంపులు కూడా కరెంట్ మీదే నడుస్తాయి. అవి ఆగితే, మేడ మీద ట్యాంకులు నిండవు.", "Neella pampulu kooda current meede nadusthaayi. Avi aagithe, meda meeda tankulu nindavu.", None,
+  check("WHAT RUNS ON POWER", ("STREET LIGHTS", True, 0.5), ("WATER PUMPS", True, 1.5), ("ROOFTOP TANKS", False, 3.2)), search="File:" + HYD_ROAD)
+I("stars", "fridge", "ఫ్రిజ్‌లో పాలు, కూరగాయలు... రెండు మూడు రోజుల్లో పాడవ్వడం మొదలవుతుంది. ఇళ్ళ నుంచి వాసన మొదలు.", "Fridge lo paalu, kooragaayalu... Rendu moodu rojullo paadavvadam modalavuthundi. Illa nunchi vaasana modalu.", [
+    S("an open dark fridge in an empty Indian kitchen with a milk packet and wilted vegetables inside", "the food starts to spoil", "a dark bulb, steel vessels on the counter, a calendar", "medium shot, 35 mm lens",
+      setting="a small kitchen in a Hyderabad flat", weather="warm still air", light="dim daylight from a small window", grade="natural muted colours, realistic photograph")])
+I("count", "hunt", "మన ఊహలో, కొన్ని కుక్కలు ఊరి బయటి పొలాల వైపు వెళ్తాయి. ఎలుకలు, పిట్టల్ని పట్టుకోవడం నేర్చుకుంటాయి.", "Mana oohalo, konni kukkalu oori bayati polaala vaipu velthaayi. Elukalu, pittalni pattukovadam nerchukuntaayi.", [
+    S(DOG + " trotting along a dusty path beside green paddy fields at the edge of a city", "Moti goes to the fields", "tall grass, a dry canal, far towers", "wide shot, 28 mm lens",
+      setting="paddy fields at the edge of Hyderabad", weather="humid morning", light="soft morning sun", grade="natural greens, realistic photograph")])
+I("hours", "never", "చాలామంది మళ్ళీ తిరిగి రానే లేదు. ఊరు అలాగే ఉండిపోయింది.", "Chaalaamandi mallee thirigi raane ledu. Ooru alaage undipoyindi.", [P(PR_ROOF + "#20")])
+I("lesson", "city", "మరి మనం కట్టిన సిటీల సంగతేంటి? అడవి వాటినీ ఇలాగే మింగేస్తుందా?", "Mari manam kattina citeela sangathenti? Adavi vaatinee ilaage mingesthundaa?", [P(HYD_RAJA + "#35")], search="File:" + HYD_ROAD)
+I("grass", "roots", "ప్రతి వర్షాకాలం, ఆ వేర్లు పగుళ్ళలోకి దిగుతాయి. పగుళ్ళు ఏటా కొంచెం కొంచెం పెద్దవవుతాయి.", "Prathi varshaakaalam, aa verlu pagullaloki digutaayi. Pagullu etaa konchem konchem peddavavuthaayi.", [
+    S("the roots of a young peepal tree splitting a cracked concrete footpath beside a wall", "roots open the cracks", "broken concrete, wet soil, a fallen leaf", "tight close-up, 85 mm lens")])
+I("gates", "rise", "వర్షం ఎక్కువైతే, నీళ్ళు గేట్ల దాకా లేస్తాయి. తక్కువైతే, ఎండకి సరస్సు తగ్గిపోతుంది.", "Varsham ekkuvaithe, neellu gaetla daakaa lesthaayi. Thakkuvaithe, endaki sarassu thaggipothundi.", [
+    S("a wide reservoir with a long pale band of dry rock showing above the water line below dry hills", "the lake rises and falls", "a dry rock band, calm water, a far stone wall", "wide shot, 28 mm lens", weather="hot dry day", light="bright flat daylight")])
+I("travel", "nobodyname", "ఆ తెలుగు గొంతు ఎవరిదో, నాసా పేజీ పేరు చెప్పదు. ఒక పలకరింపు, అంతే.", "Aa Telugu gonthu evarido, NASA page peru cheppadu. Oka palakarimpu, anthe.", [P(REC_HOLD + "#15")])
+I("thousand", "slow", "చెట్లు, సముద్రం దాన్ని కొంచెం కొంచెం పీల్చుకుంటాయి. కానీ ఆ పని చాలా నెమ్మదిగా జరుగుతుంది.", "Chetlu, samudram daanni konchem konchem peelchukuntaayi. Kaani aa pani chaalaa nemmadigaa jaruguthundi.", [
+    S("a calm wide sea under a pale sky with a green forested coast in the distance", "the sea and the trees drink slowly", "small waves, a line of trees, soft haze", "wide establishing shot, 24 mm lens",
+      setting="a quiet coast of the Bay of Bengal with forest", weather="calm air", light="soft hazy daylight", grade="natural blues and greens, realistic photograph")])
 
 K = b.keys
 claims = [
@@ -387,7 +414,7 @@ claims = [
       "“After the rainfall, I was really impressed that aerosol levels didn’t go up and return to normal,” Gupta added."),
     C("The Chernobyl accident (explosion and fire) happened in April 1986.", "blast", "fact", [NGD, HIS, NBC], "The dogs were assumed to be descendants of those abandoned after the devastating April 26, 1986, explosions and fire at the plant"),
     C("The evacuation of Pripyat began at 13:30 on 27 April 1986 with a column of about 1,100 buses; it took only a few hours.", "buses hours", "fact", [WIL, HIS], "Evacuation of Pripyat began at 13.30 on April 27."),
-    C("Many residents had to leave their pets behind.", "pets", "fact", [NGD, NBC], "People were forced to leave their beloved pets behind and many never returned to the 1,000-square-mile Chernobyl Exclusion Zone."),
+    C("Many residents had to leave their pets behind.", "pets never", "fact", [NGD, NBC], "People were forced to leave their beloved pets behind and many never returned to the 1,000-square-mile Chernobyl Exclusion Zone."),
     C("Free-roaming dogs still live in the zone; a genetic study found they descend from the dogs there at the time of the accident (mostly the pets left behind).", "still heirs", "fact", [NGD, NBC],
       "The study revealed that the dogs are descendants of those present at the time of the accident."),
     C("Researchers counted animals with helicopter surveys and motion-activated cameras on trees.", "census", "fact", [UGA, SD], "Helicopter survey data also reveal rising trends in the abundance of elk, roe deer, and wild boar from 1 to 10 years after the accident."),
@@ -412,17 +439,17 @@ claims = [
       "However, the accumulation of silt in reservoirs / water bodies leads to reduction of their water storage capacity."),
     C("A 2018 Deccan Chronicle report, citing a Central Water Commission remote-sensing study, said Nagarjunasagar had lost as much as 25 per cent of its storage to silt; the dam also supplies drinking water to Hyderabad.",
       "quarter pots drink", "fact", [DC, PIB], "The Nagarjunasagar dam has lost as much as 25 per cent of its storage capacity due to the accumulation of silt over the years."),
-    C("Carbon dioxide added to the atmosphere stays for a long time: 300 to 1,000 years (NASA).", "thousand", "fact", [NASA_CO2, USGS], "Once it’s added to the atmosphere, it hangs around, for a long time: between 300 to 1,000 years."),
+    C("Carbon dioxide added to the atmosphere stays for a long time: 300 to 1,000 years (NASA); plants and the ocean absorb it only slowly.", "thousand slow", "fact", [NASA_CO2, USGS], "Once it’s added to the atmosphere, it hangs around, for a long time: between 300 to 1,000 years."),
     C("Even tens of thousands of years later the atmosphere would not return to pre-industrial CO2 levels (NASA graph, USGS).", "tens", "fact", [USGS, NASA_CO2],
       "The atmosphere would then not return to pre-industrial levels even tens of thousands of years into the future."),
     C("The Delhi iron pillar is about 1,600 years old, about 6 tons in weight, rising about 17 feet above the platform, and is famous for its corrosion resistance.", "pillar age rustnot", "fact", [JOM, QUTB, BOOK],
       "The design and construction of the decorative bell capital of the 1,600 year old Delhi iron pillar attests to the high degree of skill of the ancient Indian blacksmiths in working iron."),
-    C("R. Balasubramaniam (IIT Kanpur) explained the pillar's corrosion resistance by a protective passive film; others credit Delhi's mild, dry climate.", "bala film dry", "disputed", [BOOK, JOM],
+    C("R. Balasubramaniam (IIT Kanpur) explained the pillar's corrosion resistance by a protective passive film; others credit Delhi's mild, dry climate.", "bala film dry", "disputed", [BOOK, JOM, QUTB],
       "the process of formation of the protective passive film (which is responsible for the superior corrosion resistance of the pillar) is explained"),
     C("NASA launched the two Voyager spacecraft in 1977; both are now in interstellar space.", "voyager beyond", "fact", [JPL, SPC],
       "Humanity’s only probes in interstellar space, Voyager 1 and its twin, Voyager 2, launched in 1977 to take advantage of a rare planetary alignment."),
     C("Each Voyager carries a golden record with sounds, music and greetings in 55 languages.", "record", "fact", [GREET, USC], "In addition to pictures and music and sounds from earth, greetings in 55 languages were included."),
-    C("One greeting is in Telugu; NASA gives its meaning as 'Greetings. Best wishes from Telugu-speaking people.'", "voice greet travel", "fact", [GREET, USC], "Best wishes from Telugu-speaking people."),
+    C("One greeting is in Telugu; NASA gives its meaning as 'Greetings. Best wishes from Telugu-speaking people.' The page names no speaker.", "voice greet travel nobodyname", "fact", [GREET, USC], "Best wishes from Telugu-speaking people."),
     C("President Jimmy Carter's message on the record says it is likely to survive a billion years.", "carter billion", "fact", [CARTER, USC], "It is likely to survive a billion years into our future"),
 ]
 b.write("humans-vanish", {
@@ -466,12 +493,11 @@ b.write("humans-vanish", {
     "shorts": [
         {"from": K["chernobyl"], "to": K["heirs"], "title": "వదిలేసిన కుక్కల వారసులు ఇంకా అక్కడే! | Chernobyl Dogs Telugu", "comment": "మోతీ లాంటి మన వీధి కుక్కలు బతకగలవా?"},
         {"from": K["twist"], "to": K["story"], "title": "మనుషులు లేని చోట ఏడు రెట్లు తోడేళ్ళు! | Chernobyl Wolves Telugu", "comment": "జంతువులకి పెద్ద ప్రమాదం మనమేనా? మీ మాట?"},
-        {"from": K["sagar"], "to": K["fill"], "title": "గేట్లు ఎత్తేవాళ్ళు లేకపోతే సాగర్ ఏమవుతుంది? | Nagarjuna Sagar Telugu", "comment": "సాగర్ నీళ్ళు మీ ఊరికి వస్తాయా?"},
+        {"from": K["sagar"], "to": K["quarter"], "title": "గేట్లు ఎత్తేవాళ్ళు లేకపోతే సాగర్ ఏమవుతుంది? | Nagarjuna Sagar Telugu", "comment": "సాగర్ నీళ్ళు మీ ఊరికి వస్తాయా?"},
         {"from": K["voyager"], "to": K["travel"], "title": "అంతరిక్షంలో ఇంకా ప్రయాణిస్తున్న తెలుగు మాట! | Voyager Telugu Greeting", "comment": "ఆ రికార్డ్‌లో మీరైతే ఏం చెప్పేవాళ్ళు?"}],
     "more_shorts": [
         {"from": K["tilt"], "to": K["engineers"], "title": "అరవై కోట్ల మందికి ఒకేసారి కరెంట్ పోయిన రోజు! | 2012 India Blackout Telugu", "comment": "ఆ రోజు మీకు గుర్తుందా?"},
         {"from": K["lockdown"], "to": K["gupta"], "title": "ఒక్క వారంలో మారిపోయిన గాలి! | Lockdown NASA Telugu", "comment": "లాక్‌డౌన్‌లో మీ ఊరి ఆకాశం ఎలా ఉంది?"},
         {"from": K["towers"], "to": K["decades"], "title": "ఈ టవర్లు గుళ్ళ కంటే ముందే పడిపోతాయా? | Concrete Rust Telugu", "comment": "మీ ఇంటి గోడల్లో ఇలాంటి పగుళ్ళు చూశారా?"},
-        {"from": K["pillar"], "to": K["dry"], "title": "పదహారు వందల ఏళ్ళుగా తుప్పు పట్టని ఇనుము! | Delhi Iron Pillar Telugu", "comment": "ఈ స్తంభాన్ని మీరు చూశారా?"},
-        {"from": K["blast"], "to": K["pets"], "title": "కొన్ని గంటల్లో ఖాళీ అయిన ఊరు! | Pripyat Story Telugu", "comment": "మీ ఊరిని ఇలా వదిలేయాల్సి వస్తే?"}],
+        {"from": K["pillar"], "to": K["dry"], "title": "పదహారు వందల ఏళ్ళుగా తుప్పు పట్టని ఇనుము! | Delhi Iron Pillar Telugu", "comment": "ఈ స్తంభాన్ని మీరు చూశారా?"}],
 })
