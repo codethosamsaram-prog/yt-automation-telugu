@@ -493,6 +493,8 @@ def main() -> int:
     _v = {"v1": {"status": "published", "board": "b", "run": 1, "number": 7}, "v2": {"status": "scheduled", "board": "b", "run": 1, "number": 8}}
     if [(i["title"], i["first"], i["last"], i["full"]) for i in extra.new_items([_x], _v, {"b": _b})] != [("n | N", "b", "d", "v1")]:
         bad.append("extra.new_items: takes a wrong moment, one twice, or one of a video that is not public")
+    if [i["title"] for i in extra.new_items([_x], _v, {"b": {**_b, "shorts": [{"from": 2, "to": 5}]}})] or len(extra.new_items([_x], _v, {"b": {**_b, "shorts": [{"from": 3, "to": 5}]}})) != 1:
+        bad.append("extra.new_items: repeats a daily Short, or refuses one that only touches it")
     if [i["n"] for i in extra.mix([{"full": f, "number": m, "n": n} for f, m, n in (("a", "1", 1), ("a", "1", 2), ("b", "2", 3), ("b", "2", 4))])] != [3, 1, 4, 2]:
         bad.append("extra.mix: two of one video in a row")
     if [i["n"] for i in extra.mix([{"full": "a", "number": "1", "n": n, **r} for n, r in ((1, {"rank": 2}), (2, {}), (3, {"rank": 0}))])] != [3, 2, 1]:

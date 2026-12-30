@@ -4,6 +4,16 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-30 13:03 (Shorts compared at the same age; the first day of ten a day)
+- Found: views of each Short after about a day: 22-23 Dec about 1,200-1,750; 24 Dec 45 and 200; 25-26 Dec 24 to 2,160; 27 Dec 60 to 1,030; 28 Dec 7 to 850 (Barbarika 14, 7);
+  29 Dec Barbarika 9 and 1, Sangameswaram 186 and 351 after 17 h. So the fall started on 24 Dec, BEFORE ten a day, and the story decides more than the hour. Settings of weak and
+  strong ones are the same (language, category, no restriction): no technical fault found. The cause is not known.
+- First extra Shorts (30 Dec): 45 views after 6 h, 0 after 4 h, 1 after 2 h, 0 after 1 h. Too early: good ones also had 0-60 in the first 2 hours. Judge on 3-4 January.
+- Subscribers per 1,000 views, all time: full videos about 6-7, Shorts about 1. "Related video" on Shorts: 2 taps in all, so it is not worth daily work by hand.
+- Changed: the owner's typed note without a ticked topic is a topic now (K2-18b, brief in research/briefs/); waiting extra Shorts go strongest first (`rank`); an extra Short
+  that repeats more than half of a daily one is dropped.
+- Rejected: fewer Shorts a day (the owner's order until the check on 3-4 January); new openings for the next four videos (read, strong).
+
 ## 2026-12-30 09:21 (two titles on top of each other inside Shorts)
 - Found: Shorts bring most followers (20 of 26 in 28 days). The picture check marked Gandikota's 2nd Short "broken": a proof card's English headline sat under the Short's Telugu title (35.6 s). Drawn again here, same result. It passed the gate and is scheduled.
 - Changed (motion/src/components/DocumentHighlight.tsx): in Shorts only, the card has no own headline and sits between the title and the captions. Test frame before and after looked at; the long video is drawn as before. A mistake fix, no running test touched.
