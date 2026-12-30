@@ -4837,12 +4837,16 @@
   "scene": "real photograph of a massive ancient iron-bound vault door deep in a granite passage under a Kerala temple, one large carved serpent emblem on the door, thin blazing golden light leaking around its edges, burning oil lamps, dust in the air, wide angle",
   "big": [
    [
-    "VAULT B",
+    "1,100-YEAR ",
+    "white"
+   ],
+   [
+    "TEMPLE",
     "yellow"
    ]
   ],
-  "label": "ఎందుకు తెరవరు?",
-  "tag": "PADMANABHASWAMY TEMPLE",
+  "label": "VAULT B ఎందుకు తెరవరు?",
+  "tag": "PADMANABHASWAMY | KERALA",
   "chips": [
    [
     "6",
