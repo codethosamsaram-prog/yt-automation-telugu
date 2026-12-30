@@ -115,3 +115,4 @@
 {"at": "20261230-1128", "branch": "improve/20261230-publish-fix-packages", "result": "merged", "change": "A hung package server can no longer hold up a finished video for long, and such a stop is no longer reported as a fault", "selfcheck_tail": ""}
 {"at": "20261230-1151", "branch": "improve/20261230-1718-publish-grow-search", "result": "merged", "change": "The coming alien planet and Chandragupta videos now carry the words people really type when they search", "selfcheck_tail": ""}
 {"at": "20261230-1306", "branch": "improve/2026-12-30-no-stranger-photos", "result": "merged", "change": "A photo that was already shown is no longer swapped for an unrelated one", "selfcheck_tail": ""}
+{"at": "20261230-1309", "branch": "improve/2026-12-30-space-only", "result": "merged", "change": "Pictures in space no longer show Indian temple towers", "selfcheck_tail": ""}
