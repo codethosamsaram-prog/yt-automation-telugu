@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-30 21:23 (two lines in the rocket script that viewers would catch as wrong)
+- Found: the SLV-3 script, the next space story the plan asks for, said the 1980 satellite "is now going round the Earth" (it came down in May 1981), and asked viewers to name the five countries before India while leaving out Britain (own rocket, 1971). One of its Shorts carries both lines. Space Shorts bring followers, so a correction in the comments would hurt.
+- Changed (boards/queue/slv3-fall-and-rise.json): beat 115 says it started going round that day; beat 117 says "by ISRO's count sixth" and that Britain sent one and stopped (Science Museum, ESA). Clips and prompts unchanged.
+- Will see: no correction comments on the video and that Short. Read in full too: crueler-than-hitler and both openings, nothing weak found.
+- Rejected: new photos for the palace story (Wikimedia still refuses searches, "too many requests").
+
 ## 2026-12-30 19:45 (the same photo named many times in waiting scripts)
 - Found: full videos lose viewers early (still watching at 0:30: 43-74%, target 65%). The render never shows one photo twice, so a line then keeps one picture longer or gets another one. Repeats: K2-18b 18, the palace treasure 14, Mangalyaan 10; five more scripts 1-6.
 - Changed (ytauto/writer.py): a warning names each photo used twice and its beats, so new and reworked scripts name their own files. It blocks nothing; no video or script changed.

@@ -61,7 +61,7 @@
  "description": [
   "నలభై సెకన్ల ముందు కంప్యూటర్ లాంచ్‌ని ఆపేసింది. మనుషులు వినలేదు. ఇస్రో మొదటి ఎస్ ఎల్ వీ త్రీ రాకెట్ బంగాళాఖాతంలో పడిపోయింది. పదకొండు నెలల తర్వాత, అదే శ్రీహరికోటలో, ఒక టెక్నీషియన్ టవర్ ఎక్కి కేబుల్‌ని తన్నాడు... ఈ నిజమైన కథ చూడండి.",
   "అబ్దుల్ కలాం, సతీశ్ ధావన్, బాపయ్య, రోహిణి శాటిలైట్: ఆ రోజు అక్కడే ఉన్న ఇంజనీర్ల పుస్తకాలు, కలాం ప్రసంగాలు, ఇస్రో పేజీల ఆధారంగా.",
-  "The story of SLV-3, India's first satellite launch vehicle, in Telugu. On 10 August 1979 a computer hold was overruled and the rocket fell into the Bay of Bengal after 317 seconds: a stuck valve had drained the control propellant before lift-off. On 18 July 1980, after a rehearsal scare, a lost TV balloon, rain and a jammed cable that technician Bapiah kicked loose, SLV-3 put the 35 kg Rohini RS-1 into orbit and India became the sixth space-faring nation. Main sources: ISRO; R. Aravamudan, ISRO: A Personal History; V.P. Sandlas, The Leapfroggers; A.P.J. Abdul Kalam, Wings of Fire and his speeches; R. Nagappa, Astropolitics (2016)."
+  "The story of SLV-3, India's first satellite launch vehicle, in Telugu. On 10 August 1979 a computer hold was overruled and the rocket fell into the Bay of Bengal after 317 seconds: a stuck valve had drained the control propellant before lift-off. On 18 July 1980, after a rehearsal scare, a lost TV balloon, rain and a jammed cable that technician Bapiah kicked loose, SLV-3 put the 35 kg Rohini RS-1 into orbit and, by ISRO's count, India became the sixth space-faring nation. Main sources: ISRO; R. Aravamudan, ISRO: A Personal History; V.P. Sandlas, The Leapfroggers; A.P.J. Abdul Kalam, Wings of Fire and his speeches; R. Nagappa, Astropolitics (2016)."
  ],
  "tags": [
   "SLV-3",
@@ -845,7 +845,7 @@
    "quote": "announcing the success to Prime Minister Indira Gandhi"
   },
   {
-   "claim": "India became the sixth space-faring nation; before it the Soviet Union, USA, France, Japan and China.",
+   "claim": "ISRO counts India as the sixth space-faring nation; the five it means are the Soviet Union, USA, France, Japan and China.",
    "beats": [
     117
    ],
@@ -911,6 +911,19 @@
     "https://madrasmusings.com/vol-28-no-1/sriharikota-days/"
    ],
    "quote": "The first launch of PSLV vehicle had failed."
+  },
+  {
+   "claim": "Britain also launched a satellite on its own rocket (Prospero on Black Arrow, 28 October 1971), once; the national rocket programme had already been dropped. ISRO's count of India as sixth does not include it.",
+   "beats": [
+    117
+   ],
+   "status": "fact",
+   "sources": [
+    "https://journal.sciencemuseum.ac.uk/article/black-arrow-r4-the-object-behind-the-screen/",
+    "https://esa.int/Science_Exploration/Space_Science/28_October",
+    "https://www.astronomy.com/today-in-the-history-of-astronomy/oct-28-1971-the-u-k-launches-a-satellite/"
+   ],
+   "quote": "the only launch to date of a British satellite by a British rocket, performed on 28 October 1971"
   }
  ],
  "shorts": [
@@ -940,7 +953,12 @@
   }
  ],
  "more_shorts": [
-  {"from": 21, "to": 25, "title": "సారీ సార్, మీ పని లేట్ అవ్వనివ్వను! | ISRO True Story Telugu", "comment": "కాలిన గాయాలతో కూడా పని గురించే ఆలోచించాడు. మీరైతే ఏం అనేవాళ్లు?"},
+  {
+   "from": 21,
+   "to": 25,
+   "title": "సారీ సార్, మీ పని లేట్ అవ్వనివ్వను! | ISRO True Story Telugu",
+   "comment": "కాలిన గాయాలతో కూడా పని గురించే ఆలోచించాడు. మీరైతే ఏం అనేవాళ్లు?"
+  },
   {
    "from": 27,
    "to": 29,
@@ -4095,8 +4113,8 @@
    "seed_beat": 111
   },
   {
-   "narration": "దాని పేరు రోహిణి. బరువు ముప్పై ఐదు కిలోలు. ఇప్పుడు అది భూమి చుట్టూ తిరుగుతోంది.",
-   "narration_roman": "Daani peru Rohini. Baruvu muppai aidu kilolu. Ippudu adi bhoomi chuttoo thiruguthondi.",
+   "narration": "దాని పేరు రోహిణి. బరువు ముప్పై ఐదు కిలోలు. ఆ రోజు అది భూమి చుట్టూ తిరగడం మొదలుపెట్టింది.",
+   "narration_roman": "Daani peru Rohini. Baruvu muppai aidu kilolu. Aa roju adi bhoomi chuttoo thiragadam modalupettindi.",
    "chapter": 6,
    "search": "File:ISS065-E-78018 - View of Earth.jpg",
    "visual_type": "ai_image",
@@ -4134,7 +4152,7 @@
       "wikimedia"
      ],
      "motion": "zoom_in",
-     "cue": "ఇప్పుడు",
+     "cue": "భూమి",
      "pick": 1
     }
    ],
@@ -4160,8 +4178,8 @@
    "seed_beat": 113
   },
   {
-   "narration": "సొంత రాకెట్‌తో శాటిలైట్‌ని పంపిన ఆరో దేశం ఇండియా! ముందున్న ఐదు దేశాలు ఏవో తెలుసా?",
-   "narration_roman": "Sontha rocket tho satellite ni pampina aaro desham India! Mundunna aidu deshaalu evo thelusaa?",
+   "narration": "ఇస్రో లెక్కలో, సొంత రాకెట్‌తో శాటిలైట్ పంపిన ఆరో దేశం ఇండియా! బ్రిటన్ ఒక్కసారి పంపి, ఆ రాకెట్ ఆపేసింది. మిగతా ఐదు దేశాలు ఏవో తెలుసా?",
+   "narration_roman": "ISRO lekkalo, sontha rocket tho satellite pampina aaro desham India! Britain okkasaari pampi, aa rocket aapesindi. Migathaa aidu deshaalu evo thelusaa?",
    "chapter": 6,
    "search": "File:SLV-3 launch.jpg",
    "visual_type": "ai_image",
