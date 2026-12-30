@@ -1,29 +1,5 @@
 [
  {
-  "at": "2026-12-30T18:28+05:30",
-  "file": "boards/queue/temples-under-sand.json",
-  "branch": "claude/sand-three-pictures",
-  "sha": "4d97723c7c99c652ebc7c970e7a46f77f03f5087",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T18:32+05:30",
-  "file": "boards/queue/crueler-than-hitler.json",
-  "branch": "claude/trusting-heisenberg-5qzzl8",
-  "sha": "cb54de66da25ffce78c38c40e082822c34d0296b",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T18:36+05:30",
-  "file": "boards/queue/alien-planet-k2-18b.json",
-  "branch": "claude/planet-two-pictures",
-  "sha": "614c028be27c917d1d67bce33292f5c5911c1cc1",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-30T18:42+05:30",
   "file": "boards/queue/alien-planet-k2-18b.json",
   "branch": "claude/planet-small-dot",
@@ -336,6 +312,30 @@
   "file": "boards/queue/no-sleep-11-days.json",
   "branch": "claude/short-endings-2",
   "sha": "d8a040025b78ed240fdecfc81ec7822815c5d186",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T01:18+05:30",
+  "file": "boards/queue/indus-silent-cities.json",
+  "branch": "claude/short-endings-2",
+  "sha": "99d5498b0b9c0de39c121cf9708e68ce2537b964",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T01:18+05:30",
+  "file": "boards/queue/mangalyaan-sleeping-engine.json",
+  "branch": "claude/short-endings-2",
+  "sha": "d3294c2e52388d39f62d4fb9e7a9bb1090492339",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T01:20+05:30",
+  "file": "boards/queue/nalanda-lost-library.json",
+  "branch": "claude/short-endings-2",
+  "sha": "bbbb10e212425a3f13f7cafcf454b9bf50fe928e",
   "result": "merged",
   "problems": []
  }

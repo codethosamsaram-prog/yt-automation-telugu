@@ -460,7 +460,8 @@
    "status": "fact",
    "sources": [
     "https://www.nature.com/articles/nature.2014.14800",
-    "https://www.cam.ac.uk/research/news/decline-of-bronze-age-megacities-linked-to-climate-change"
+    "https://www.cam.ac.uk/research/news/decline-of-bronze-age-megacities-linked-to-climate-change",
+    "https://web.archive.org/web/20210618180049/https://www.nature.com/articles/nature.2014.14800"
    ],
    "quote": "The decline of Bronze-Age civilizations in Egypt, Greece and Mesopotamia has been attributed to a long-term drought that began around 2000 bc."
   },
@@ -1093,8 +1094,8 @@
    "callout": "~100 MILES"
   },
   {
-   "narration": "అంటే, హైదరాబాద్ నుంచి దాదాపు వరంగల్ దాకా... పట్టాల కింద, ఒక పురాతన నగరం.",
-   "narration_roman": "Ante, Hyderabad nunchi dhaadhaapu Warangal dhaakaa... pattaala kindha, oka puraathana nagaram.",
+   "narration": "అంటే, హైదరాబాద్ నుంచి దాదాపు వరంగల్ దాకా... పట్టాల కింద, ఒక పురాతన నగరం. ఆ నగరం ఎవరిది?",
+   "narration_roman": "Ante, Hyderabad nunchi dhaadhaapu Warangal dhaakaa... pattaala kindha, oka puraathana nagaram. Aa nagaram evaridhi?",
    "chapter": 1,
    "visual_type": "ai_image",
    "shots": [
@@ -1782,8 +1783,8 @@
    "search": "File:Other side of Moenjodaro by Usman Ghani.jpg"
   },
   {
-   "narration": "ఆలోచించండి. నాలుగున్నర వేల ఏళ్ళ క్రితం, ఇంట్లోనే బావి, స్నానాల గది. ఇది మామూలు విషయం కాదు.",
-   "narration_roman": "Aalochinchandi. Naalugunnara vela ella kritham, intlone baavi, snaanaala gadhi. Idhi maamoolu vishayam kaadhu.",
+   "narration": "ఆలోచించండి. నాలుగున్నర వేల ఏళ్ళ క్రితం, ఇంట్లోనే బావి, స్నానాల గది. ఇది మామూలు విషయం కాదు. మరి ఊరి మధ్యలో ఏముంది?",
+   "narration_roman": "Aalochinchandi. Naalugunnara vela ella kritham, intlone baavi, snaanaala gadhi. Idhi maamoolu vishayam kaadhu. Mari oori madhyalo emundhi?",
    "chapter": 2,
    "visual_type": "ai_image",
    "shots": [
@@ -2532,8 +2533,8 @@
    "search": "File:Indus script.jpg"
   },
   {
-   "narration": "ఈ రాతని చదివి చూపిస్తే, ఒక మిలియన్ డాలర్లు. అంటే, దాదాపు ఎనిమిదిన్నర కోట్ల రూపాయలు.",
-   "narration_roman": "Ee raathani chadhivi choopisthe, oka million dollarlu. Ante, dhaadhaapu enimidhinnara kotla roopaayalu.",
+   "narration": "ఈ రాతని చదివితే మిలియన్ డాలర్లు. దాదాపు ఎనిమిదిన్నర కోట్ల రూపాయలు. ఎవరైనా గెలిచారా?",
+   "narration_roman": "Ee raathani chadhivithe million dollarlu. Dhaadhaapu enimidhinnara kotla roopaayalu. Evarainaa gelichaaraa?",
    "chapter": 3,
    "visual_type": "ai_image",
    "shots": [
@@ -2908,8 +2909,8 @@
    "seed_beat": 83
   },
   {
-   "narration": "ఒక్క మనిషి డీఎన్ఏ తో, అందరి కథా తేలిపోదు. కానీ ఇది మొదటి సాక్ష్యం.",
-   "narration_roman": "Okka manishi DNA tho, andhari kathaa thelipodhu. Kaani idhi modhati saakshyam.",
+   "narration": "ఒక్క మనిషి డీఎన్ఏ తో, అందరి కథా తేలిపోదు. కానీ ఇది మొదటి సాక్ష్యం. వీళ్ళకి బయటి ప్రపంచం తెలుసా?",
+   "narration_roman": "Okka manishi DNA tho, andhari kathaa thelipodhu. Kaani idhi modhati saakshyam. Veellaki bayati prapancham thelusaa?",
    "chapter": 4,
    "visual_type": "ai_image",
    "shots": [
@@ -3386,8 +3387,8 @@
    "seed_beat": 102
   },
   {
-   "narration": "ఈ రోజు చాలా మంది సైంటిస్ట్స్, ఒక్క దాడి కంటే, ఇంకో కారణం వైపు చూస్తున్నారు.",
-   "narration_roman": "Ee roju chaalaa mandhi scientists, okka dhaadi kante, inko kaaranam vaipu choosthunnaaru.",
+   "narration": "ఈ రోజు చాలా మంది సైంటిస్ట్స్, ఒక్క దాడి కంటే, ఇంకో కారణం వైపు చూస్తున్నారు. ఏంటా కారణం?",
+   "narration_roman": "Ee roju chaalaa mandhi scientists, okka dhaadi kante, inko kaaranam vaipu choosthunnaaru. Entaa kaaranam?",
    "chapter": 5,
    "visual_type": "ai_image",
    "shots": [

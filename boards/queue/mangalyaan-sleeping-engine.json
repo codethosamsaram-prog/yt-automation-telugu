@@ -610,7 +610,8 @@
    "status": "fact",
    "sources": [
     "https://www.nature.com/articles/nature.2013.14110",
-    "https://www.isro.gov.in/MOM.html"
+    "https://www.isro.gov.in/MOM.html",
+    "https://web.archive.org/web/20240605180507/https://www.nature.com/articles/nature.2013.14110"
    ],
    "quote": "ISRO used its Polar Satellite Launch Vehicle C-25, a proven workhorse, rather than its more powerful Geosynchronous Satellite Launch Vehicle, which has suffered repeated failures since 2001."
   },
@@ -674,7 +675,8 @@
    "status": "fact",
    "sources": [
     "https://www.nature.com/articles/nature.2014.15997",
-    "https://www.nationalgeographic.com/science/article/131106-india-mars-probe-science-planet-space"
+    "https://www.nationalgeographic.com/science/article/131106-india-mars-probe-science-planet-space",
+    "https://web.archive.org/web/20230223220835/https://www.nature.com/articles/nature.2014.15997"
    ],
    "quote": "China and Japan have previously made ill-fated attempts to reach Mars, with the Yinghuo-1 and Nozomi probes respectively."
   },
@@ -761,7 +763,8 @@
    "status": "fact",
    "sources": [
     "https://www.nature.com/articles/nature.2013.14110",
-    "https://www.isro.gov.in/mission_celebrating_one_year_of_mars_orbiter.html"
+    "https://www.isro.gov.in/mission_celebrating_one_year_of_mars_orbiter.html",
+    "https://web.archive.org/web/20240605180507/https://www.nature.com/articles/nature.2013.14110"
    ],
    "quote": "a mostly home-grown effort assembled by several thousand personnel over two years"
   }
@@ -1353,8 +1356,8 @@
    ]
   },
   {
-   "narration": "ఆ ఒక్క తోపుతో, మంగళయాన్ భూమి పట్టు వదిలించుకుని సూర్యుడి చుట్టూ దారిలో పడింది.",
-   "narration_roman": "Aa okka thoputho, Mangalyaan bhoomi pattu vadhilinchukuni sooryudi chuttoo dhaarilo padindhi.",
+   "narration": "ఆ ఒక్క తోపుతో, మంగళయాన్ భూమి పట్టు వదిలించుకుని సూర్యుడి చుట్టూ దారిలో పడింది. మరి దాని లోపల ఏముంది?",
+   "narration_roman": "Aa okka thoputho, Mangalyaan bhoomi pattu vadhilinchukuni sooryudi chuttoo dhaarilo padindhi. Mari dhaani lopala emundhi?",
    "chapter": 1,
    "search": "File:MOM-2.jpg",
    "visual_type": "ai_image",
@@ -1683,8 +1686,8 @@
    ]
   },
   {
-   "narration": "అందుకే మన ఇంజనీర్లు ముందే జాగ్రత్త పడ్డారు. చలి, వేడి, రేడియేషన్ తట్టుకునే రక్షణ పెట్టారు.",
-   "narration_roman": "Andhuke mana engineers mundhe jaagrattha paddaaru. Chali, vedi, radiation thattukune rakshana pettaaru.",
+   "narration": "అందుకే మన ఇంజనీర్లు ముందే జాగ్రత్త పడ్డారు. చలి, వేడి, రేడియేషన్ తట్టుకునే రక్షణ పెట్టారు. అది సరిపోతుందా?",
+   "narration_roman": "Andhuke mana engineers mundhe jaagrattha paddaaru. Chali, vedi, radiation thattukune rakshana pettaaru. Adhi saripothundhaa?",
    "chapter": 1,
    "search": "File:MOM-2.jpg",
    "visual_type": "ai_image",
@@ -2191,8 +2194,8 @@
    }
   },
   {
-   "narration": "అమెరికాలో నాసా పెద్ద డిష్‌లు కూడా, మంగళయాన్ గొంతు వినడానికి సాయం చేశాయి.",
-   "narration_roman": "America lo NASA peddha dishes koodaa, Mangalyaan gonthu vinadaaniki saayam chesaayi.",
+   "narration": "అమెరికాలో నాసా పెద్ద డిష్‌లు కూడా, మంగళయాన్ గొంతు వినడానికి సాయం చేశాయి. మరి మన సొంత డిష్ ఎక్కడ?",
+   "narration_roman": "America lo NASA peddha dishes koodaa, Mangalyaan gonthu vinadaaniki saayam chesaayi. Mari mana sontha dish ekkada?",
    "chapter": 2,
    "search": "File:Goldstone DSN antenna.jpg#30",
    "visual_type": "ai_image",
@@ -3582,8 +3585,8 @@
    "seed_beat": 103
   },
   {
-   "narration": "మార్స్ వాతావరణంలో వాయువులు, దుమ్ము తుఫాను, ధ్రువాల మంచు... ఎన్నో కొలతలు.",
-   "narration_roman": "Mars vaathaavaranamlo vaayuvulu, dhummu thuphaanu, dhruvaala manchu... enno kolathalu.",
+   "narration": "మార్స్ వాతావరణంలో వాయువులు, దుమ్ము తుఫాను, ధ్రువాల మంచు... ఎన్నో కొలతలు. ఇంతకీ అది ఎన్నాళ్ళు బతికింది?",
+   "narration_roman": "Mars vaathaavaranamlo vaayuvulu, dhummu thuphaanu, dhruvaala manchu... enno kolathalu. Inthakee adhi ennaallu bathikindhi?",
    "chapter": 5,
    "search": "File:Mars - Valles Marineris - December 5 2014 (23606822658).jpg#30",
    "visual_type": "ai_image",
@@ -3708,8 +3711,8 @@
    "seed_beat": 108
   },
   {
-   "narration": "ఈరోజు కూడా అది మౌనంగా మార్స్ చుట్టూనే ఉందని నమ్మకం. కానీ ఎవరూ మళ్ళీ చెక్ చేయలేదు.",
-   "narration_roman": "Eeroju koodaa adhi mounangaa Mars chuttoone undhani nammakam. Kaani evaroo malli check cheyaledhu.",
+   "narration": "ఈరోజు కూడా అది మౌనంగా మార్స్ చుట్టూనే ఉందని నమ్మకం. కానీ ఎవరూ మళ్ళీ చెక్ చేయలేదు. మరి ఈ మిషన్ ఖర్చెంత?",
+   "narration_roman": "Eeroju koodaa adhi mounangaa Mars chuttoone undhani nammakam. Kaani evaroo malli check cheyaledhu. Mari ee mission kharchentha?",
    "chapter": 5,
    "search": "File:Mars - Valles Marineris - December 5 2014 (23606822658).jpg",
    "visual_type": "ai_image",
