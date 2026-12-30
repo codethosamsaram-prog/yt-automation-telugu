@@ -114,6 +114,19 @@ def learn_again(today: list[dict], now: float) -> bool:
                 and quota_only(_gh("run", "view", str(last["databaseId"]), "--log-failed")))
 
 
+def gate_again(run: str) -> bool:
+    """30 Dec 2026: Ubuntu's package servers were down for ten minutes, the merge gate stopped before its self-check and a good improvement lay
+    unmerged. True = the check never ran and the branch still ends at that very commit, so the whole gate may start again (3 tries in all).
+    A failed self-check is never started again."""
+    repo = f"repos/{os.environ['GITHUB_REPOSITORY']}"
+    r = json.loads(_gh("api", f"{repo}/actions/runs/{run}"))
+    steps = [s for j in json.loads(_gh("api", f"{repo}/actions/runs/{run}/jobs"))["jobs"] for s in j["steps"]]
+    if r["run_attempt"] >= 3 or [s["conclusion"] for s in steps if s["name"] == "Self-check"] != ["skipped"]:
+        return False
+    refs = json.loads(_gh("api", f"{repo}/git/matching-refs/heads/{r['head_branch']}"))
+    return any(x["ref"] == f"refs/heads/{r['head_branch']}" and x["object"]["sha"] == r["head_sha"] for x in refs)
+
+
 def load() -> dict:
     try:
         return json.loads(STATE.read_text(encoding="utf-8"))
@@ -258,6 +271,15 @@ def check(dry: bool = False) -> dict:
             continue
         if r["name"] == "promote" and _ts(r["createdAt"]) < promote_ok:   # a later run worked: already fixed
             continue
+        if r["name"] == "improve":
+            try:
+                if gate_again(str(r["databaseId"])):
+                    actions.append(f"improve {r['databaseId']}: stopped before its self-check -> started again")
+                    if not dry:
+                        _gh("api", "-X", "POST", f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{r['databaseId']}/rerun-failed-jobs")
+                    continue               # not marked as reported: handed over if the third try fails too
+            except Exception as exc:  # noqa: BLE001 - can't tell: report it as before
+                print(f"[watchdog] improve {r['databaseId']}: not started again: {str(exc)[:200]}")
         # promote runs every hour: one mail a day, not one per failed run
         key = f"run:promote:{r['createdAt'][:10]}" if r["name"] == "promote" else f"run:{r['databaseId']}"
         if key in [k for k, _ in alerts]:

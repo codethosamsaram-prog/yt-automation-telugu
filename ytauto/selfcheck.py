@@ -195,6 +195,17 @@ def main() -> int:
             _day = [{"status": "completed", "conclusion": _end, "createdAt": "2026-12-28T06:01:12Z", "databaseId": 1}]
             if _wd.learn_again(_day, _wd._ts("2026-12-28T00:00:00Z") + _hour * 3600) != _want:
                 bad.append(f"watchdog: lessons after a used-up allowance are wrong ({_hour} h, {_end}, expected {_want})")
+        # 2026-12-30: a merge gate that broke before its self-check starts again; never after a failed check, a new commit or three tries
+        for _chk, _try, _sha, _want in (("skipped", 1, "a", True), ("failure", 1, "a", False), ("skipped", 3, "a", False), ("skipped", 1, "b", False)):
+            def _gate(*a, _c=_chk, _t=_try, _s=_sha):
+                if a[1].endswith("/jobs"):
+                    return json.dumps({"jobs": [{"steps": [{"name": "Self-check", "conclusion": _c}]}]})
+                if "matching-refs" in a[1]:
+                    return json.dumps([{"ref": "refs/heads/improve/x", "object": {"sha": _s}}])
+                return json.dumps({"run_attempt": _t, "head_branch": "improve/x", "head_sha": "a"})
+            _wd._gh = _gate
+            if _wd.gate_again("1") != _want:
+                bad.append(f"watchdog: a broken merge gate is handled wrong (check {_chk}, try {_try}, commit {_sha}, expected {_want})")
     finally:
         _wd._runs, _wd._gh = _runs, _gh
     import os as _os

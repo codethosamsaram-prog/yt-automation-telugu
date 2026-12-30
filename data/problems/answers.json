@@ -13,5 +13,10 @@
   "status": "fixed",
   "did": "YouTube's daily allowance was used up (a big study took it on 27 December; that is already capped), so today's lessons could not be made; the watchdog now makes them by itself once the allowance is back at 13:30 IST, and no longer reports this as a fault before that.",
   "at": 1798438047
+ },
+ "run:52706164086": {
+  "status": "fixed",
+  "did": "Ubuntu's package servers were down for ten minutes, so the merge gate stopped before its check and three new topics stayed out; they are taken in with this repair, and the watchdog now starts such a broken gate again by itself (up to 3 tries in all, never after a failed check).",
+  "at": 1798620045
  }
 }
