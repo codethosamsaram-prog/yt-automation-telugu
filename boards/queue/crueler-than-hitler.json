@@ -166,18 +166,18 @@
    "quote": "This estate is claimed by one man — although he has never set foot in it — living in Europe, as his exclusive property"
   },
   {
-   "claim": "Leopold II, King of the Belgians 1865-1909, ruled the Congo Free State and never visited it.",
+   "claim": "Leopold II, King of the Belgians, ruled the Congo Free State from Europe and never visited it.",
    "beats": [
     1,
-    26,
     41
    ],
    "status": "fact",
    "sources": [
+    "https://archive.org/details/redrubberstoryof00more_0",
     "https://time.com/5850135/edward-colston-statue-slave-trader-protests/",
     "https://www.euronews.com/2020/06/08/king-leopold-ii-who-was-belgium-s-colonial-era-monarch-and-why-do-some-want-his-statues-re"
    ],
-   "quote": "As King of Belgium from 1865 to 1909, Leopold oversaw the genocide of an estimated 10 million people in the Congo Free State"
+   "quote": "claimed by one man — although he has never set foot in it — living in Europe"
   },
   {
    "claim": "Estimates of the deaths under Leopold's rule go up to about 10 million; the figure is an estimate and disputed.",
@@ -267,7 +267,7 @@
    "quote": "In 1901 Morel quit his job and took up his pen"
   },
   {
-   "claim": "Leopold saw his small kingdom as a cage; the people of Belgium did not want the Congo; he worked on his own and employed Stanley.",
+   "claim": "Leopold set up the International African Association, almost entirely Belgian with the King as President, and enrolled Stanley as an agent after his 1878 journey.",
    "beats": [
     27,
     28,
@@ -275,22 +275,22 @@
    ],
    "status": "fact",
    "sources": [
-    "https://time.com/archive/6895681/books-congo-king/",
-    "https://brusselstimes.com/1602653/the-men-who-exposed-the-horrors-of-leopolds-congo"
+    "https://archive.org/details/crimeofcongo00doyliala",
+    "https://time.com/archive/6895681/books-congo-king/"
    ],
-   "quote": "Leopold II regarded his little kingdom as a cage"
+   "quote": "the so-called International African Association, which, in spite of its name, was almost entirely a Belgian body, with the Belgian King as President"
   },
   {
-   "claim": "The early work was done behind humanitarian phrases about suppressing the slave trade.",
+   "claim": "The early work was done behind humanitarian phrases about suppressing the slave trade and spreading civilization.",
    "beats": [
     30
    ],
    "status": "fact",
    "sources": [
-    "https://time.com/archive/6895681/books-congo-king/",
-    "https://archive.org/details/crimeofcongo00doyliala"
+    "https://archive.org/details/crimeofcongo00doyliala",
+    "https://time.com/archive/6895681/books-congo-king/"
    ],
-   "quote": "The early work was done behind a screen of humanitarian phrases about suppressing the slave trade"
+   "quote": "Its professed object was the exploration of the country and the founding of stations which should be rest-houses for travellers and centres of civilization."
   },
   {
    "claim": "Williams (1890): treaties were got by tricks such as lighting a cigar with a lens and claiming friendship with the sun, and with boxes of gin.",
@@ -599,7 +599,7 @@
    "beats": [
     85,
     86,
-    116
+    115
    ],
    "status": "fact",
    "sources": [
@@ -615,10 +615,10 @@
    ],
    "status": "fact",
    "sources": [
-    "https://time.com/archive/6895681/books-congo-king/",
-    "https://brusselstimes.com/1602653/the-men-who-exposed-the-horrors-of-leopolds-congo"
+    "https://brusselstimes.com/1602653/the-men-who-exposed-the-horrors-of-leopolds-congo",
+    "https://time.com/archive/6895681/books-congo-king/"
    ],
-   "quote": "only 10,000,000 were left alive when Leopold died in 1909"
+   "quote": "He died the following year."
   },
   {
    "claim": "Deaths came from famine, disease and brutality.",
@@ -660,7 +660,7 @@
   {
    "claim": "Even a serious downward revision of the 10 million estimate does not change the picture of a brutal system.",
    "beats": [
-    96
+    95
    ],
    "status": "fact",
    "sources": [
@@ -672,9 +672,9 @@
   {
    "claim": "The Holocaust was the systematic, state-sponsored murder of six million European Jews, nearly two of every three in Europe.",
    "beats": [
+    98,
     99,
-    100,
-    101
+    100
    ],
    "status": "fact",
    "sources": [
@@ -686,8 +686,8 @@
   {
    "claim": "Leopold's forced labour system was built mainly to gather rubber.",
    "beats": [
-    102,
-    103
+    101,
+    102
    ],
    "status": "fact",
    "sources": [
@@ -699,58 +699,60 @@
   {
    "claim": "Statues were put up to Leopold in Belgium and he was called the Builder King; Belgium glorified him after his death.",
    "beats": [
-    107
+    106
    ],
    "status": "fact",
    "sources": [
-    "https://www.euronews.com/2020/06/08/king-leopold-ii-who-was-belgium-s-colonial-era-monarch-and-why-do-some-want-his-statues-re",
-    "https://eprints.whiterose.ac.uk/id/eprint/74340/2/roesAW2.pdf"
+    "https://eprints.whiterose.ac.uk/id/eprint/74340/2/roesAW2.pdf",
+    "https://www.euronews.com/2020/06/08/king-leopold-ii-who-was-belgium-s-colonial-era-monarch-and-why-do-some-want-his-statues-re"
    ],
-   "quote": "a number of statues were erected in his honour in Belgium"
+   "quote": "In Belgium, a posthumous glorification of Leopold served both national and colonial interests"
   },
   {
    "claim": "In June 2020 a bust of Leopold in Ghent was daubed with red paint, a statue in Antwerp was set on fire and later removed.",
    "beats": [
-    108,
-    109
+    107,
+    108
    ],
    "status": "fact",
    "sources": [
     "https://time.com/5850135/edward-colston-statue-slave-trader-protests/",
-    "https://www.euronews.com/2020/06/30/belgian-king-expresses-deepest-regret-for-colonial-era-cruelty"
+    "https://www.euronews.com/2020/06/30/belgian-king-expresses-deepest-regret-for-colonial-era-cruelty",
+    "https://brusselstimes.com/1602653/the-men-who-exposed-the-horrors-of-leopolds-congo"
    ],
-   "quote": "a bust of Leopold was defaced in the city of Ghent , daubed with red paint"
+   "quote": "the removal of a statue of King Leopold II of Belgium in Gent, Tuesday 30 June 2020"
   },
   {
    "claim": "On 30 June 2020 King Philippe wrote to the Congo's president expressing his deepest regrets, without a formal apology.",
    "beats": [
+    109,
     110,
-    111,
-    112
+    111
    ],
    "status": "fact",
    "sources": [
-    "https://www.euronews.com/2020/06/30/belgian-king-expresses-deepest-regret-for-colonial-era-cruelty",
-    "https://www.smithsonianmag.com/smart-news/dutch-king-apology-netherlands-slave-trade-180982473/"
+    "https://www.smithsonianmag.com/smart-news/dutch-king-apology-netherlands-slave-trade-180982473/",
+    "https://www.voanews.com/europe/belgian-king-expresses-regret-colonial-abuses-congo-countrys-independence-day",
+    "https://www.euronews.com/2020/06/30/belgian-king-expresses-deepest-regret-for-colonial-era-cruelty"
    ],
-   "quote": "I would like to express my deepest regrets for these wounds of the past"
+   "quote": "I want to express my deepest regret for these past injuries"
   },
   {
    "claim": "Casement later fought for Irish independence and was hanged for treason in 1916.",
    "beats": [
-    113
+    112
    ],
    "status": "fact",
    "sources": [
     "https://time.com/archive/6633393/ireland-closing-the-account/",
     "https://brusselstimes.com/1602653/the-men-who-exposed-the-horrors-of-leopolds-congo"
    ],
-   "quote": "Casement was convicted and hanged as a traitor to England."
+   "quote": "In 1916, he was hanged."
   },
   {
    "claim": "Morel's Congo reform campaign was one of the great human rights movements of its time.",
    "beats": [
-    114
+    113
    ],
    "status": "fact",
    "sources": [
@@ -847,21 +849,9 @@
    "quote": "an audience overflowed an auditorium which seated nearly 3,000 and filled two adjoining halls"
   },
   {
-   "claim": "TIME in 1935 repeated the old claim that of some 20 million people only 10 million were left by 1909.",
-   "beats": [
-    95
-   ],
-   "status": "disputed",
-   "sources": [
-    "https://time.com/archive/6895681/books-congo-king/",
-    "https://eprints.whiterose.ac.uk/id/eprint/74340/2/roesAW2.pdf"
-   ],
-   "quote": "of a population of some 20,000,000 blacks living along the Congo when Henry M. Stanley first traced the river from source to sea only 10,000,000 were left alive when Leopold died in 1909"
-  },
-  {
    "claim": "Adam Hochschild's book King Leopold's Ghost brought the story back; he had first read of it in a footnote.",
    "beats": [
-    97
+    96
    ],
    "status": "fact",
    "sources": [
@@ -874,14 +864,14 @@
   {
    "claim": "King Philippe's letter marked the 60th anniversary of Congo's independence.",
    "beats": [
-    110
+    109
    ],
    "status": "fact",
    "sources": [
-    "https://www.euronews.com/2020/06/30/belgian-king-expresses-deepest-regret-for-colonial-era-cruelty",
+    "https://www.voanews.com/europe/belgian-king-expresses-regret-colonial-abuses-congo-countrys-independence-day",
     "https://www.smithsonianmag.com/smart-news/dutch-king-apology-netherlands-slave-trade-180982473/"
    ],
-   "quote": "to mark the 60th anniversary of the African country's independence"
+   "quote": "The king spoke on the African country's 60th anniversary of independence."
   }
  ],
  "shorts": [
@@ -931,7 +921,7 @@
   },
   {
    "from": 89,
-   "to": 96,
+   "to": 95,
    "title": "కాంగోలో ఎంత మంది చనిపోయారు? | Congo Death Toll Telugu",
    "comment": "లెక్క తెలియకపోతే చరిత్ర ఎలా తీర్పు చెప్పాలి?"
   }
@@ -1245,7 +1235,7 @@
       "details": "a teapot, a framed picture, a clock",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1363,7 +1353,7 @@
       "details": "no readable words, a spoon, morning light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1415,7 +1405,7 @@
       "details": "rope, a crane hook, wet stones, fog",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1481,7 +1471,7 @@
       "details": "brass horns, a drum, wet planks",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1683,8 +1673,8 @@
    ]
   },
   {
-   "narration": "లియోపోల్డ్ రాజు అయ్యింది ఎయిటీన్ సిక్స్టీ ఫైవ్‌లో. దేశం చిన్నది, అతని ఆశ మాత్రం చాలా పెద్దది.",
-   "narration_roman": "Leopold raaju ayyindi eighteen sixty five lo. Desham chinnadi, athani aasha maathram chaalaa peddadi.",
+   "narration": "లియోపోల్డ్ ఏలింది బెల్జియం అనే చిన్న దేశం. కానీ అతని ఆశ మాత్రం చాలా పెద్దది.",
+   "narration_roman": "Leopold elindi Belgium ane chinna desham. Kaani athani aasha maathram chaalaa peddadi.",
    "chapter": 2,
    "search": "File:Koning Leopold II (1835-1909).jpg#3",
    "visual_type": "ai_image",
@@ -1710,8 +1700,8 @@
    ]
   },
   {
-   "narration": "చిన్న రాజ్యం అతనికి పంజరంలా అనిపించింది. అతనికి ఒక కాలనీ కావాలి.",
-   "narration_roman": "Chinna raajyam athaniki panjaramlaa anipinchindi. Athaniki oka colony kaavaali.",
+   "narration": "అతనికి ఒక కాలనీ కావాలి. ముందుగా ఒక అంతర్జాతీయ సంస్థ పెట్టాడు.",
+   "narration_roman": "Athaniki oka colony kaavaali. Mundugaa oka antharjaatheeya samstha pettaadu.",
    "chapter": 2,
    "search": "File:Leopold II, King of the Belgians by Alexander Bassano (1889).jpg",
    "visual_type": "ai_image",
@@ -1735,8 +1725,8 @@
    ]
   },
   {
-   "narration": "కానీ బెల్జియం ప్రజలకి కాలనీ అక్కర్లేదు. అందుకే అతను సొంతంగా పని మొదలుపెట్టాడు.",
-   "narration_roman": "Kaani Belgium prajalaki colony akkarledu. Anduke athanu sonthangaa pani modalupettaadu.",
+   "narration": "పేరుకే అంతర్జాతీయం. దాదాపు అంతా బెల్జియం మనుషులే, దానికి అధ్యక్షుడు రాజే.",
+   "narration_roman": "Peruke antharjaatheeyam. Daadaapu anthaa Belgium manushule, daaniki adhyakshudu raaje.",
    "chapter": 2,
    "search": "File:Brussels Cinquantenaire R02.jpg#20",
    "visual_type": "ai_image",
@@ -1753,8 +1743,8 @@
    ]
   },
   {
-   "narration": "హెన్రీ స్టాన్లీ అనే ఎక్స్‌ప్లోరర్‌ని పనిలో పెట్టుకున్నాడు. కాంగో నది దాకా వెళ్ళగలిగిన మనిషి.",
-   "narration_roman": "Henry Stanley ane explorer ni panilo pettukunnaadu. Congo nadi daakaa vellagaligina manishi.",
+   "narration": "హెన్రీ స్టాన్లీ అనే ఎక్స్‌ప్లోరర్‌ని ఏజెంట్‌గా పెట్టుకున్నాడు. కాంగో నది మొత్తం తిరిగొచ్చిన మనిషి.",
+   "narration_roman": "Henry Stanley ane explorer ni agent gaa pettukunnaadu. Congo nadi mottham thirigochchina manishi.",
    "chapter": 2,
    "search": "File:Leopold II, King of the Belgians by Alexander Bassano (1889).jpg",
    "visual_type": "ai_image",
@@ -1829,7 +1819,7 @@
       "details": "polished wood panels, a brass lamp, velvet curtains",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ]
   },
@@ -2412,7 +2402,7 @@
       "details": "ink blots, a cracked leather cover",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2537,25 +2527,21 @@
    "chapter": 3,
    "search": "File:Punch congo rubber cartoon.jpg",
    "visual_type": "ai_image",
-   "visual": "tall stacks of old gold coins and banknotes on a polished palace table under a chandelier",
-   "shots": [
-    {
-     "still": {
-      "subject": "tall stacks of old gold coins and banknotes on a polished palace table under a chandelier",
-      "moment": "the king's profits",
-      "people": "no people visible",
-      "setting": "a grand royal study in Brussels around 1890, dark wood panels, a large desk with maps and papers, a marble fireplace, tall curtained windows",
-      "weather": "still air indoors",
-      "light": "soft lamp light and grey window light",
-      "camera": "medium shot, 50 mm lens",
-      "grade": "dark gold and brown, old oil painting mood but realistic photograph",
-      "details": "gold coins, ribbon-tied papers, a crown seal",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
-     },
-     "motion": "pan_left",
-     "label": "$1.1 BILLION?"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "The men who exposed the horrors of Leopold's Congo, by Adam Hochschild",
+     "source": "https://brusselstimes.com/1602653/the-men-who-exposed-the-horrors-of-leopolds-congo",
+     "headline": "AN ESTIMATE OF HIS PROFITS",
+     "paragraphs": [
+      "the late Belgian historian Jules Marchal estimated those profits as being well over $1.1 billion in today's dollars."
+     ],
+     "highlight": [
+      "well over $1.1 billion"
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "కానీ ఇంత దారుణం యూరప్‌కి ఎలా తెలిసింది? ఎవరు బయటపెట్టారు?",
@@ -2570,7 +2556,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     }
    ]
@@ -2707,7 +2693,7 @@
       "details": "brass buttons, worn cloth, a candle",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 60
@@ -2733,7 +2719,7 @@
       "details": "gilt lettering worn away, leather spines, a candle",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 61
@@ -2759,7 +2745,7 @@
       "details": "smoke from the funnel, a paddle wheel, mist",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "clip": {
       "t0": "a small steamboat moves slowly on a wide brown river between forests.",
       "t1": "smoke drifts from its thin funnel, the water ripples behind it.",
@@ -2818,7 +2804,7 @@
       "details": "a steel nib pen, blotting paper, candle light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "CRIMES AGAINST HUMANITY",
      "label_te": "మానవత్వం మీద నేరాలు"
     }
@@ -2846,7 +2832,7 @@
       "details": "dust in the light, headphones on the benches, microphones",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 65
@@ -2872,7 +2858,7 @@
       "details": "pencil notes too small to read, a brass compass",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 66
@@ -2890,7 +2876,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -2917,7 +2903,7 @@
       "details": "a gangplank, a folding chair, a notebook on the chair",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 68
@@ -2943,7 +2929,7 @@
       "details": "printed lines too small to read, a paper knife",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "CASEMENT REPORT",
      "label_te": "కేస్‌మెంట్ రిపోర్ట్"
     }
@@ -2963,7 +2949,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -2990,7 +2976,7 @@
       "details": "brass lens, black cloth hood, a whitewashed wall",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "clip": {
       "t0": "an old wooden box camera stands on a tripod in a quiet yard.",
       "t1": "the black cloth hood over the camera moves slightly in a breeze.",
@@ -3025,7 +3011,7 @@
       "details": "a brass projector, rows of empty wooden chairs, smoke in the beam",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 72
@@ -3083,7 +3069,7 @@
       "details": "gas lamps, a stage far away, hats and coats",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 74
@@ -3101,7 +3087,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -3152,7 +3138,7 @@
       "details": "grey ash, a curl of smoke",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 77
@@ -3170,7 +3156,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
@@ -3197,7 +3183,7 @@
       "details": "a wooden jetty, stacked baskets, a steam launch",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 79
@@ -3223,7 +3209,7 @@
       "details": "string-tied files, a soft orange glow in the stove, ash on the floor",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "ARCHIVES BURNED",
      "label_te": "ఫైళ్ళు కాలిపోయాయి",
      "clip": {
@@ -3285,7 +3271,7 @@
       "details": "fine ash, a scorched paper edge with no readable words",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 82
@@ -3311,7 +3297,7 @@
       "details": "leather cover, a small key missing, dust",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 83
@@ -3329,7 +3315,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -3348,7 +3334,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -3375,7 +3361,7 @@
       "details": "broken fences, grass on the roofs",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 86
@@ -3401,7 +3387,7 @@
       "details": "endless tree tops, rivers like threads",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "10 MILLION?",
      "label_te": "కోటి మంది?"
     }
@@ -3429,7 +3415,7 @@
       "details": "dry grass, a broken basket",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 88
@@ -3455,7 +3441,7 @@
       "details": "empty ruled columns, a dry ink pot",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 89
@@ -3505,30 +3491,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
    "seed_beat": 91
-  },
-  {
-   "narration": "నైంటీన్ థర్టీ ఫైవ్‌లో టైమ్ మేగజైన్ ఇంకా పెద్ద లెక్క రాసింది. రెండు కోట్ల జనాభాలో, సగమే మిగిలారని.",
-   "narration_roman": "Nineteen thirty five lo Time magazine inkaa pedda lekka raasindi. Rendu kotla janaabhaalo, sagame migilaarani.",
-   "chapter": 5,
-   "search": "File:Koning Leopold II (1835-1909).jpg#18",
-   "visual_type": "ai_image",
-   "visual": "real archive picture: File:Koning Leopold II (1835-1909).jpg#18",
-   "shots": [
-    {
-     "search": "File:Koning Leopold II (1835-1909).jpg#18",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right",
-     "pick": 1
-    }
-   ],
-   "seed_beat": 92
   },
   {
    "narration": "కానీ ఒక్క మాటలో అందరూ ఒకటే. లెక్క తగ్గించినా, అది దారుణమైన సిస్టమే.",
@@ -3552,7 +3519,7 @@
      ]
     }
    },
-   "seed_beat": 93
+   "seed_beat": 92
   },
   {
    "narration": "ఈ కథని మళ్ళీ ప్రపంచం ముందుకి తెచ్చింది ఆడమ్ హోక్‌షీల్డ్ అనే రచయిత పుస్తకం. ఆయనకి మొదట దొరికింది ఒక పాత పుస్తకంలో చిన్న ఫుట్‌నోట్.",
@@ -3575,10 +3542,10 @@
       "details": "yellowed paper, a pencil mark in the margin",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
-   "seed_beat": 94
+   "seed_beat": 93
   },
   {
    "narration": "ఇప్పుడు మన మొదటి ప్రశ్నకి వద్దాం. ఇతను హిట్లర్ కంటే క్రూరుడా?",
@@ -3593,11 +3560,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
-   "seed_beat": 95
+   "seed_beat": 94
   },
   {
    "narration": "హిట్లర్ నాజీ ప్రభుత్వం, అరవై లక్షల మంది యూదుల్ని ప్లాన్ చేసి చంపింది.",
@@ -3620,12 +3587,12 @@
       "details": "small steady flames, dark stone, no writing",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "label": "6 MILLION",
      "label_te": "అరవై లక్షలు"
     }
    ],
-   "seed_beat": 96
+   "seed_beat": 95
   },
   {
    "narration": "అంటే యూరప్‌లోని ప్రతి ముగ్గురు యూదుల్లో, దాదాపు ఇద్దరు.",
@@ -3648,10 +3615,10 @@
       "details": "dark stone, wax drips",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
-   "seed_beat": 97
+   "seed_beat": 96
   },
   {
    "narration": "వాళ్ళ లక్ష్యం ఒక జాతి మొత్తాన్ని తుడిచిపెట్టడం. పుట్టుక వల్లే మనిషిని చంపడం.",
@@ -3674,10 +3641,10 @@
       "details": "rusted rails, wooden sleepers, frost on the grass",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
-   "seed_beat": 98
+   "seed_beat": 97
   },
   {
    "narration": "లియోపోల్డ్ సిస్టమ్ లక్ష్యం వేరు. దానికి కావాల్సింది రబ్బర్, డబ్బు.",
@@ -3692,11 +3659,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
-   "seed_beat": 99
+   "seed_beat": 98
   },
   {
    "narration": "మనుషులు చచ్చిపోతున్నా, ఆ మెషిన్ ఆగలేదు. లాభం ముందు, మనిషి ప్రాణం ఒక ఖర్చు మాత్రమే.",
@@ -3719,10 +3686,10 @@
       "details": "dark iron, worn brass, a dark background",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
-   "seed_beat": 100
+   "seed_beat": 99
   },
   {
    "narration": "మరి ఎవరు ఎక్కువ క్రూరుడు? నిజానికి ఇది ర్యాంకుల పోటీ కాదు.",
@@ -3754,7 +3721,7 @@
      ]
     }
    },
-   "seed_beat": 101
+   "seed_beat": 100
   },
   {
    "narration": "ఒకరి నేరం, ఇంకొకరి నేరాన్ని చిన్నది చేయదు. రెండూ మానవత్వం మీద నేరాలే.",
@@ -3778,10 +3745,10 @@
       "details": "steady flames, wax, dark stone",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
-   "seed_beat": 102
+   "seed_beat": 101
   },
   {
    "narration": "కానీ ఇక్కడే అసలు తేడా. హిట్లర్ పేరుని ప్రపంచం మొత్తం ఛీ కొట్టింది.",
@@ -3804,10 +3771,10 @@
       "details": "worn pages with no readable words, dust in the light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
-   "seed_beat": 103
+   "seed_beat": 102
   },
   {
    "narration": "లియోపోల్డ్‌కి మాత్రం బెల్జియంలో విగ్రహాలు పెట్టారు. బిల్డర్ కింగ్ అని పొగిడారు.",
@@ -3822,7 +3789,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     },
     {
@@ -3830,12 +3797,12 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "cue": "బిల్డర్",
      "pick": 1
     }
    ],
-   "seed_beat": 104
+   "seed_beat": 103
   },
   {
    "narration": "టూ థౌజండ్ ట్వెంటీలో, ఒక విగ్రహం మీద నిరసనకారులు ఎర్ర రంగు పూశారు.",
@@ -3858,10 +3825,10 @@
       "details": "dripping red paint, wet grass, a park bench",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
-   "seed_beat": 105
+   "seed_beat": 104
   },
   {
    "narration": "ఇంకో ఊళ్ళో విగ్రహానికి నిప్పు పెట్టారు. తర్వాత దాన్ని తీసేశారు.",
@@ -3884,10 +3851,10 @@
       "details": "soot marks, a few dry flowers, cobblestones",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
-   "seed_beat": 106
+   "seed_beat": 105
   },
   {
    "narration": "అదే ఏడాది జూన్ ముప్పైన, కాంగో స్వాతంత్ర్యానికి అరవై ఏళ్ళు. ఆ రోజు బెల్జియం రాజు ఫిలిప్, కాంగో ప్రెసిడెంట్‌కి ఒక లెటర్ రాశారు.",
@@ -3910,14 +3877,14 @@
       "details": "no readable writing, a wax seal, a soft shadow",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
-   "seed_beat": 107
+   "seed_beat": 106
   },
   {
-   "narration": "ఆ గాయాలకి నా లోతైన విచారం, అని రాశారు.",
-   "narration_roman": "Aa gaayaalaki naa lothaina vichaaram, ani raasaaru.",
+   "narration": "గతంలోని ఆ గాయాలకి నా లోతైన విచారం, అని రాశారు.",
+   "narration_roman": "Gathamloni aa gaayaalaki naa lothaina vichaaram, ani raasaaru.",
    "chapter": 6,
    "search": "File:Belgique - Bruxelles - Statue équestre de Léopold II - 01.jpg",
    "visual_type": "ai_image",
@@ -3925,21 +3892,21 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "Belgian king expresses 'deepest regret' for colonial-era cruelty",
-     "source": "https://www.euronews.com/2020/06/30/belgian-king-expresses-deepest-regret-for-colonial-era-cruelty",
+     "title": "Belgian King Expresses Regret for Colonial Abuses in Congo on Country's Independence Day",
+     "source": "https://www.voanews.com/europe/belgian-king-expresses-regret-colonial-abuses-congo-countrys-independence-day",
      "headline": "KING PHILIPPE, 30 JUNE 2020",
      "paragraphs": [
-      "I would like to express my deepest regrets for these wounds of the past"
+      "I want to express my deepest regret for these past injuries"
      ],
      "highlight": [
-      "my deepest regrets for these wounds of the past"
+      "my deepest regret for these past injuries"
      ],
      "style": "news",
-     "outlet": "Euronews",
+     "outlet": "VOA",
      "date": "30 Jun 2020"
     }
    },
-   "seed_beat": 108
+   "seed_beat": 107
   },
   {
    "narration": "విచారం చెప్పారు, కానీ అధికారికంగా సారీ మాత్రం చెప్పలేదు.",
@@ -3954,11 +3921,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
-   "seed_beat": 109
+   "seed_beat": 108
   },
   {
    "narration": "కేస్‌మెంట్ కథ ఇంకా విచిత్రం. ఐర్లాండ్ స్వాతంత్ర్యం కోసం పోరాడి, నైంటీన్ సిక్స్టీన్‌లో ఉరి తీయబడ్డాడు.",
@@ -3973,11 +3940,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
-   "seed_beat": 110
+   "seed_beat": 109
   },
   {
    "narration": "మోరెల్ ఉద్యమం గురించి చరిత్రకారులు ఈ రోజుకీ రాస్తున్నారు. ఒక క్లర్క్ లేవనెత్తిన ప్రశ్న అది.",
@@ -3992,11 +3959,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
-   "seed_beat": 111
+   "seed_beat": 110
   },
   {
    "narration": "ఒక రాజు, ప్యాలెస్‌లో కూర్చుని ఒక అడవిని పిండేశాడు. ఒక క్లర్క్, ఓడల లెక్కలతో దాన్ని పట్టుకున్నాడు.",
@@ -4019,7 +3986,7 @@
       "details": "calm water, a lamp post, coiled rope",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "clip": {
       "t0": "a black steamship sits far out in a foggy harbour at dawn.",
       "t1": "fog drifts slowly between the pier and the ship.",
@@ -4032,7 +3999,7 @@
      "hero": true
     }
    ],
-   "seed_beat": 112
+   "seed_beat": 111
   },
   {
    "narration": "కానీ ఒక్క ప్రశ్నకి జవాబు ఎప్పటికీ దొరకదేమో. ఆ మంటల్లో ఏమేం కాలిపోయాయి?",
@@ -4055,10 +4022,10 @@
       "details": "grey ash, a closed door, dust",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
-   "seed_beat": 113
+   "seed_beat": 112
   },
   {
    "narration": "లెక్క తప్పినప్పుడు ఒక్కరు అడిగినా చాలు. చరిత్ర మారుతుంది.",
@@ -4081,10 +4048,10 @@
       "details": "a pencil, soft lamp light, the rest of the page blurred",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
-   "seed_beat": 114
+   "seed_beat": 113
   },
   {
    "narration": "మీరైతే ఎవరిని ఎక్కువ క్రూరుడు అంటారు? లేక పోల్చకూడదు అంటారా? కామెంట్‌లో రాయండి.",
@@ -4099,11 +4066,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
-   "seed_beat": 115
+   "seed_beat": 114
   },
   {
    "narration": "ప్రపంచం మర్చిపోయిన ఇలాంటి నిజమైన కథల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -4126,10 +4093,10 @@
       "details": "calm water, birds over the trees",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, severed limbs, chains, modern objects"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
-   "seed_beat": 116
+   "seed_beat": 115
   }
  ]
 }

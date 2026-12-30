@@ -62,6 +62,7 @@ JD = "https://daily.jstor.org/george-washington-williams-and-the-origins-of-anti
 YA = "https://andovernewton.yale.edu/node/1206"
 EU = "https://www.euronews.com/2020/06/30/belgian-king-expresses-deepest-regret-for-colonial-era-cruelty"
 EU2 = "https://www.euronews.com/2020/06/08/king-leopold-ii-who-was-belgium-s-colonial-era-monarch-and-why-do-some-want-his-statues-re"
+VO = "https://www.voanews.com/europe/belgian-king-expresses-regret-colonial-abuses-congo-countrys-independence-day"
 SM = "https://www.smithsonianmag.com/smart-news/dutch-king-apology-netherlands-slave-trade-180982473/"
 NA = "https://www.archives.gov/news/topics/holocaust-remembrance-day"
 US = "https://encyclopedia.ushmm.org/narrative/72/en"
@@ -147,11 +148,11 @@ B("war", "ఒక క్లర్క్, ఒక రాజుతో యుద్�
 
 # ================================================================ 2 the king who bought a forest
 b.look(search="File:" + LEO, **PALACE)
-B("small", "లియోపోల్డ్ రాజు అయ్యింది ఎయిటీన్ సిక్స్టీ ఫైవ్‌లో. దేశం చిన్నది, అతని ఆశ మాత్రం చాలా పెద్దది.", "Leopold raaju ayyindi eighteen sixty five lo. Desham chinnadi, athani aasha maathram chaalaa peddadi.", 2, [P(LEO2 + "#3"), P(CINQ, cue="ఆశ")])
-B("cage", "చిన్న రాజ్యం అతనికి పంజరంలా అనిపించింది. అతనికి ఒక కాలనీ కావాలి.", "Chinna raajyam athaniki panjaramlaa anipinchindi. Athaniki oka colony kaavaali.", 2, [
+B("small", "లియోపోల్డ్ ఏలింది బెల్జియం అనే చిన్న దేశం. కానీ అతని ఆశ మాత్రం చాలా పెద్దది.", "Leopold elindi Belgium ane chinna desham. Kaani athani aasha maathram chaalaa peddadi.", 2, [P(LEO2 + "#3"), P(CINQ, cue="ఆశ")])
+B("cage", "అతనికి ఒక కాలనీ కావాలి. ముందుగా ఒక అంతర్జాతీయ సంస్థ పెట్టాడు.", "Athaniki oka colony kaavaali. Mundugaa oka antharjaatheeya samstha pettaadu.", 2, [
     S("a gold pen and a red wax seal lying on a royal desk beside rolled old papers", "a king looking for a colony", "brass globe stand, rolled maps, a wax seal", "medium shot, 50 mm lens")])
-B("people", "కానీ బెల్జియం ప్రజలకి కాలనీ అక్కర్లేదు. అందుకే అతను సొంతంగా పని మొదలుపెట్టాడు.", "Kaani Belgium prajalaki colony akkarledu. Anduke athanu sonthangaa pani modalupettaadu.", 2, [P(CINQ + "#20")])
-B("stanley", "హెన్రీ స్టాన్లీ అనే ఎక్స్‌ప్లోరర్‌ని పనిలో పెట్టుకున్నాడు. కాంగో నది దాకా వెళ్ళగలిగిన మనిషి.", "Henry Stanley ane explorer ni panilo pettukunnaadu. Congo nadi daakaa vellagaligina manishi.", 2, [
+B("people", "పేరుకే అంతర్జాతీయం. దాదాపు అంతా బెల్జియం మనుషులే, దానికి అధ్యక్షుడు రాజే.", "Peruke antharjaatheeyam. Daadaapu anthaa Belgium manushule, daaniki adhyakshudu raaje.", 2, [P(CINQ + "#20")])
+B("stanley", "హెన్రీ స్టాన్లీ అనే ఎక్స్‌ప్లోరర్‌ని ఏజెంట్‌గా పెట్టుకున్నాడు. కాంగో నది మొత్తం తిరిగొచ్చిన మనిషి.", "Henry Stanley ane explorer ni agent gaa pettukunnaadu. Congo nadi mottham thirigochchina manishi.", 2, [
     S("a small expedition camp of canvas tents on a high riverbank above a wide brown river", "the explorer's camp", "wooden boxes, a flagpole with no flag, cooking smoke", "wide shot, 28 mm lens", **RIVER)])
 B("mask", "పైకి చెప్పింది వేరు. బానిస వ్యాపారం ఆపుతాను, అక్కడి ప్రజలకి మంచి చేస్తాను, అని.", "Paiki cheppindi veru. Baanisa vyaapaaram aaputhaanu, akkadi prajalaki manchi chesthaanu, ani.", 2,
   scene=check("WHAT HE PROMISED EUROPE", ("STOP THE SLAVE TRADE", True, 0.8), ("BRING THE BIBLE", True, 2.0), ("HELP THE PEOPLE", True, 3.2)), search="File:" + LEO)
@@ -216,8 +217,9 @@ B("hand", "వాడిన ప్రతి బుల్లెట్‌కి ప
 B("told", "ఈ మాట ఒక ఆఫీసరే స్వయంగా కేస్‌మెంట్‌కి చెప్పాడు. దాన్ని దాచాలని కూడా అనుకోలేదు.", "Ee maata oka officere swayamgaa Casement ki cheppaadu. Daanni daachaalani kooda anukoledu.", 3, [P(CASE + "#12")])
 B("sixk", "అతని కథనం ప్రకారం, ఒకే నది దగ్గర ఆరు నెలల్లో ఆరు వేల బుల్లెట్లు వాడారు. అంటే రోజుకి దాదాపు ముప్పై మూడు.", "Athani kathanam prakaaram, oke nadi daggara aaru nelallo aaru vela bulletlu vaadaaru. Ante rojuki daadaapu muppai moodu.", 3, [
     S("a calm narrow river in the rainforest at dusk, one empty dugout canoe pulled up on the mud bank", "one river, six months", "still water, roots, an abandoned paddle", "wide shot, 28 mm lens", label="6,000 BULLETS", te="ఆరు వేల బుల్లెట్లు", **RIVER)])
-B("profit", "ఈ రబ్బర్‌తో రాజు కోట్లు సంపాదించాడు. ఈ రోజు లెక్కలో వంద కోట్ల డాలర్లకి పైనే, అని ఒక చరిత్రకారుడి అంచనా.", "Ee rubber tho raaju kotlu sampaadinchaadu. Ee roju lekkalo vanda kotla daalarlaki paine, ani oka charithrakaarudi anchanaa.", 3, [
-    S("tall stacks of old gold coins and banknotes on a polished palace table under a chandelier", "the king's profits", "gold coins, ribbon-tied papers, a crown seal", "medium shot, 50 mm lens", label="$1.1 BILLION?", **PALACE)])
+B("profit", "ఈ రబ్బర్‌తో రాజు కోట్లు సంపాదించాడు. ఈ రోజు లెక్కలో వంద కోట్ల డాలర్లకి పైనే, అని ఒక చరిత్రకారుడి అంచనా.", "Ee rubber tho raaju kotlu sampaadinchaadu. Ee roju lekkalo vanda kotla daalarlaki paine, ani oka charithrakaarudi anchanaa.", 3,
+  scene=doc("The men who exposed the horrors of Leopold's Congo, by Adam Hochschild", BT, "AN ESTIMATE OF HIS PROFITS", ["the late Belgian historian Jules Marchal estimated those profits as being well over $1.1 billion in today's dollars."],
+            "well over $1.1 billion"), search="File:" + PUNCH)
 B("howknown", "కానీ ఇంత దారుణం యూరప్‌కి ఎలా తెలిసింది? ఎవరు బయటపెట్టారు?", "Kaani intha daarunam Europe ki elaa thelisindi? Evaru bayatapettaaru?", 3, [P(PUNCH)])
 
 # ================================================================ 4 the witness nobody could bribe
@@ -327,9 +329,9 @@ B("removed", "ఇంకో ఊళ్ళో విగ్రహానికి న
       setting="a city square in Belgium in 2020", weather="grey morning", light="flat grey daylight", grade="natural colours, news photograph look", people="no people visible")])
 B("philippe", "అదే ఏడాది జూన్ ముప్పైన, కాంగో స్వాతంత్ర్యానికి అరవై ఏళ్ళు. ఆ రోజు బెల్జియం రాజు ఫిలిప్, కాంగో ప్రెసిడెంట్‌కి ఒక లెటర్ రాశారు.", "Ade edaadi June muppaina, Congo swaathanthryaaniki aravai ellu. Aa roju Belgium raaju Philippe, Congo president ki oka letter raasaaru.", 6, [
     S("a sealed cream envelope with a plain royal crest shape on a desk beside a fountain pen", "a letter from a king", "no readable writing, a wax seal, a soft shadow", "tight close-up, 85 mm lens", **DESK)])
-B("regret", "ఆ గాయాలకి నా లోతైన విచారం, అని రాశారు.", "Aa gaayaalaki naa lothaina vichaaram, ani raasaaru.", 6,
-  scene=doc("Belgian king expresses 'deepest regret' for colonial-era cruelty", EU, "KING PHILIPPE, 30 JUNE 2020", ["I would like to express my deepest regrets for these wounds of the past"],
-            "my deepest regrets for these wounds of the past", style="news", outlet="Euronews", date="30 Jun 2020"), search="File:" + STATUE)
+B("regret", "గతంలోని ఆ గాయాలకి నా లోతైన విచారం, అని రాశారు.", "Gathamloni aa gaayaalaki naa lothaina vichaaram, ani raasaaru.", 6,
+  scene=doc("Belgian King Expresses Regret for Colonial Abuses in Congo on Country's Independence Day", VO, "KING PHILIPPE, 30 JUNE 2020", ["I want to express my deepest regret for these past injuries"],
+            "my deepest regret for these past injuries", style="news", outlet="VOA", date="30 Jun 2020"), search="File:" + STATUE)
 B("notsorry", "విచారం చెప్పారు, కానీ అధికారికంగా సారీ మాత్రం చెప్పలేదు.", "Vichaaram cheppaaru, kaani adhikaarikangaa sorry maathram cheppaledu.", 6, [P(STATUE2 + "#20")])
 B("casementend", "కేస్‌మెంట్ కథ ఇంకా విచిత్రం. ఐర్లాండ్ స్వాతంత్ర్యం కోసం పోరాడి, నైంటీన్ సిక్స్టీన్‌లో ఉరి తీయబడ్డాడు.", "Casement katha inkaa vichithram. Ireland swaathanthryam kosam poraadi, nineteen sixteen lo uri theeyabaddaadu.", 6, [P(CASE + "#15")])
 B("morelend", "మోరెల్ ఉద్యమం గురించి చరిత్రకారులు ఈ రోజుకీ రాస్తున్నారు. ఒక క్లర్క్ లేవనెత్తిన ప్రశ్న అది.", "Morel udyamam gurinchi charithrakaarulu ee rojukee raasthunnaaru. Oka clerk levanetthina prashna adi.", 6, [P(MOREL2 + "#30")])
@@ -366,7 +368,6 @@ b.insert("halls", "liverpool", "లివర్‌పూల్‌లో ఒక �
     S("a huge Victorian meeting hall with curved balconies, every seat filled, seen from the very back so no faces show", "three thousand seats are not enough", "gas lamps, a stage far away, hats and coats",
       "wide shot from behind, 24 mm lens", setting="a large Victorian meeting hall in Liverpool around 1907", weather="still air indoors", light="warm gas light", grade="faded sepia photograph look",
       people="a big crowd of men and women in 1900s coats and hats seen only from behind, tiny and far, no faces")])
-b.insert("range", "time35", "నైంటీన్ థర్టీ ఫైవ్‌లో టైమ్ మేగజైన్ ఇంకా పెద్ద లెక్క రాసింది. రెండు కోట్ల జనాభాలో, సగమే మిగిలారని.", "Nineteen thirty five lo Time magazine inkaa pedda lekka raasindi. Rendu kotla janaabhaalo, sagame migilaarani.", [P(LEO2 + "#18")])
 b.insert("same", "footnote", "ఈ కథని మళ్ళీ ప్రపంచం ముందుకి తెచ్చింది ఆడమ్ హోక్‌షీల్డ్ అనే రచయిత పుస్తకం. ఆయనకి మొదట దొరికింది ఒక పాత పుస్తకంలో చిన్న ఫుట్‌నోట్.", "Ee kathani mallee prapancham munduki thechchindi Adam Hochschild ane rachayitha pusthakam. Aayanaki modata dorikindi oka paatha pusthakamlo chinna footnote.", [
     S("a small printed footnote at the bottom of an old book page under a reading lamp, the rest of the page out of focus", "a footnote starts a search", "yellowed paper, a pencil mark in the margin", "tight close-up, 85 mm lens", **DESK)])
 b.insert("incoming", "quay", "మోరెల్ తర్వాత రాశాడు. ఆ రేవు మీద నిలబడి, ఓడ కడుపులోంచి రబ్బర్ దిగుతుంటే చూశాను, అని.", "Morel tharvaatha raasaadu. Aa revu meeda nilabadi, oda kadupulonchi rubber diguthunte choosaanu, ani.", [
@@ -377,7 +378,7 @@ K = b.keys
 claims = [
     C("Morel wrote in 1906 that the Congo estate was claimed by one man living in Europe who had never set foot in it.", "hook proof never", "fact", [RR, EU2],
       "This estate is claimed by one man — although he has never set foot in it — living in Europe, as his exclusive property"),
-    C("Leopold II, King of the Belgians 1865-1909, ruled the Congo Free State and never visited it.", "king small never", "fact", [T20, EU2], "As King of Belgium from 1865 to 1909, Leopold oversaw the genocide of an estimated 10 million people in the Congo Free State"),
+    C("Leopold II, King of the Belgians, ruled the Congo Free State from Europe and never visited it.", "king never", "fact", [RR, T20, EU2], "claimed by one man — although he has never set foot in it — living in Europe"),
     C("Estimates of the deaths under Leopold's rule go up to about 10 million; the figure is an estimate and disputed.", "toll ten camps", "disputed", [NG, T20, EU, WR],
       "An estimated 10 million people were killed as a result of famine, disease, and the colonizers' brutality."),
     C("Morel worked for the Elder Dempster line, whose subsidiary had the monopoly on Congo cargo; he spoke French and was sent to Belgium every few weeks, around 1897-98.", "clerk french monopoly", "fact", [BT, HC, WR],
@@ -388,9 +389,9 @@ claims = [
     C("From his company's records in Liverpool Morel deduced forced labour: a secret society of murderers with a King for a croniman.", "records forced gang", "fact", [BT, RR],
       "Forced labour of a terrible and continuous kind could alone explain such unheard of profits"),
     C("Morel took up his pen against the Congo system; his books include Red Rubber (1906).", "quit", "fact", [RR, BT, HC], "In 1901 Morel quit his job and took up his pen"),
-    C("Leopold saw his small kingdom as a cage; the people of Belgium did not want the Congo; he worked on his own and employed Stanley.", "cage people stanley", "fact", [T35, BT],
-      "Leopold II regarded his little kingdom as a cage"),
-    C("The early work was done behind humanitarian phrases about suppressing the slave trade.", "mask", "fact", [T35, DY], "The early work was done behind a screen of humanitarian phrases about suppressing the slave trade"),
+    C("Leopold set up the International African Association, almost entirely Belgian with the King as President, and enrolled Stanley as an agent after his 1878 journey.", "cage people stanley", "fact", [DY, T35],
+      "the so-called International African Association, which, in spite of its name, was almost entirely a Belgian body, with the Belgian King as President"),
+    C("The early work was done behind humanitarian phrases about suppressing the slave trade and spreading civilization.", "mask", "fact", [DY, T35], "Its professed object was the exploration of the country and the founding of stations which should be rest-houses for travellers and centres of civilization."),
     C("Williams (1890): treaties were got by tricks such as lighting a cigar with a lens and claiming friendship with the sun, and with boxes of gin.", "treaty lens gin who", "fact", [GW, JD],
       "By such means as these, too silly and disgusting to mention, and a few boxes of gin, whole villages have been signed away to your Majesty."),
     C("The United States recognized Leopold's enterprise first, in 1884, and the rest of the world followed.", "usa", "fact", [DY, T35],
@@ -426,7 +427,7 @@ claims = [
       "Leopold II himself had burned part of the archives of the Congo Free State"),
     C("It is not clear exactly what was destroyed; the cover-up may have aimed at the King's finances rather than the human cost.", "what money mystery", "fact", [WR, AM],
       "It seems likely that what Leopold‟s collaborators aimed to cover up was not the human cost of his administration, but the King‟s financial machinations."),
-    C("Leopold died in 1909.", "death", "fact", [T35, BT], "only 10,000,000 were left alive when Leopold died in 1909"),
+    C("Leopold died in 1909.", "death", "fact", [BT, T35], "He died the following year."),
     C("Deaths came from famine, disease and brutality.", "how", "fact", [NG, WR], "An estimated 10 million people were killed as a result of famine, disease, and the colonizers' brutality."),
     C("Population data of the time are unreliable and rudimentary; minimalists question the figures.", "nocount camps", "disputed", [WR, NG], "stresses the unreliable and extremely rudimentary nature of available demographic data"),
     C("Writings of the protest movement put the toll at an estimated 5 to 8 million lives.", "range", "disputed", [HC, WR], "protesting atrocities in the Congo that had taken an estimated 5 to 8 million lives"),
@@ -435,11 +436,11 @@ claims = [
     C("The Holocaust was the systematic, state-sponsored murder of six million European Jews, nearly two of every three in Europe.", "hitler twothirds aim", "fact", [NA, US],
       "By the end of World War II, the Holocaust had claimed the lives of over 6 million Jewish people—nearly two out of every three in Europe."),
     C("Leopold's forced labour system was built mainly to gather rubber.", "leoaim cost", "fact", [BT, T35], "that Leopold had constructed his forced labour system"),
-    C("Statues were put up to Leopold in Belgium and he was called the Builder King; Belgium glorified him after his death.", "statues", "fact", [EU2, WR], "a number of statues were erected in his honour in Belgium"),
-    C("In June 2020 a bust of Leopold in Ghent was daubed with red paint, a statue in Antwerp was set on fire and later removed.", "paint removed", "fact", [T20, EU], "a bust of Leopold was defaced in the city of Ghent , daubed with red paint"),
-    C("On 30 June 2020 King Philippe wrote to the Congo's president expressing his deepest regrets, without a formal apology.", "philippe regret notsorry", "fact", [EU, SM],
-      "I would like to express my deepest regrets for these wounds of the past"),
-    C("Casement later fought for Irish independence and was hanged for treason in 1916.", "casementend", "fact", [T65, BT], "Casement was convicted and hanged as a traitor to England."),
+    C("Statues were put up to Leopold in Belgium and he was called the Builder King; Belgium glorified him after his death.", "statues", "fact", [WR, EU2], "In Belgium, a posthumous glorification of Leopold served both national and colonial interests"),
+    C("In June 2020 a bust of Leopold in Ghent was daubed with red paint, a statue in Antwerp was set on fire and later removed.", "paint removed", "fact", [T20, EU, BT], "the removal of a statue of King Leopold II of Belgium in Gent, Tuesday 30 June 2020"),
+    C("On 30 June 2020 King Philippe wrote to the Congo's president expressing his deepest regrets, without a formal apology.", "philippe regret notsorry", "fact", [SM, VO, EU],
+      "I want to express my deepest regret for these past injuries"),
+    C("Casement later fought for Irish independence and was hanged for treason in 1916.", "casementend", "fact", [T65, BT], "In 1916, he was hanged."),
     C("Morel's Congo reform campaign was one of the great human rights movements of its time.", "morelend", "fact", [BT, WR], "gave birth to one of the great human rights movements of his time"),
     C("Morel had an ailing mother, a wife and a growing family; for over a decade European papers had praised Leopold for investing his fortune in Africa.", "family praised", "fact", [BT, T35],
       "With an ailing mother and a wife and growing family to support"),
@@ -450,10 +451,8 @@ claims = [
     C("Williams served in the Ohio state legislature and wrote a history of Black America.", "historian", "fact", [YA, HC, JD], "served in the State Legislature of Ohio"),
     C("In 1904 Morel organised the Congo Reform Association, helped quietly by Casement.", "cra", "fact", [BT, WR], "behind the scenes quietly helped him organise the Congo Reform Association in 1904"),
     C("In Liverpool an audience overflowed an auditorium of nearly 3,000 seats and two adjoining halls.", "liverpool", "fact", [BT, WR], "an audience overflowed an auditorium which seated nearly 3,000 and filled two adjoining halls"),
-    C("TIME in 1935 repeated the old claim that of some 20 million people only 10 million were left by 1909.", "time35", "disputed", [T35, WR],
-      "of a population of some 20,000,000 blacks living along the Congo when Henry M. Stanley first traced the river from source to sea only 10,000,000 were left alive when Leopold died in 1909"),
     C("Adam Hochschild's book King Leopold's Ghost brought the story back; he had first read of it in a footnote.", "footnote", "fact", [WR, HC, BT], "he learned about the atrocities in the Congo from a"),
-    C("King Philippe's letter marked the 60th anniversary of Congo's independence.", "philippe", "fact", [EU, SM], "to mark the 60th anniversary of the African country's independence"),
+    C("King Philippe's letter marked the 60th anniversary of Congo's independence.", "philippe", "fact", [VO, SM], "The king spoke on the African country's 60th anniversary of independence."),
 ]
 b.write("crueler-than-hitler", {
     "topic": "King Leopold II and the Congo Free State: the shipping clerk who found the rubber terror, and was he crueler than Hitler",
