@@ -1,24 +1,5 @@
 [
  {
-  "at": "2026-12-29T21:19+05:30",
-  "file": "boards/queue/lost-chandrayaan-1.json",
-  "branch": "claude/trusting-heisenberg-7bcujn",
-  "sha": "24557190027eac645fe32876657265dbd438fcb3",
-  "result": "refused",
-  "problems": [
-   "photo not on Commons: File:Chandryaan1modelatNSPD24TVM2.jpg",
-   "4 quotes do not stand word for word on their pages (python research/quote_check.py lost-chandrayaan-1)"
-  ]
- },
- {
-  "at": "2026-12-29T21:20+05:30",
-  "file": "boards/queue/temples-under-sand.json",
-  "branch": "claude/trusting-heisenberg-7bcujn",
-  "sha": "cd6346712877fb71d8f278d536e3d20cdedf7d20",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-29T21:25+05:30",
   "file": "boards/queue/lost-chandrayaan-1.json",
   "branch": "claude/trusting-heisenberg-7bcujn",
@@ -329,6 +310,22 @@
   "file": "boards/queue/mangalyaan-sleeping-engine.json",
   "branch": "claude/mangalyaan-minutes",
   "sha": "a4f4a31d08abed05e7373bf8f2005b6ec904e369",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T14:56+05:30",
+  "file": "boards/queue/alive-on-earth-dead-on-paper.json",
+  "branch": "claude/no-sleep-warning",
+  "sha": "44988a0956abf12d70b995a9a91b06769155a834",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T14:56+05:30",
+  "file": "boards/queue/no-sleep-11-days.json",
+  "branch": "claude/no-sleep-warning",
+  "sha": "52352c68556837dd583dc7af29b9f158d55f2c6c",
   "result": "merged",
   "problems": []
  }
