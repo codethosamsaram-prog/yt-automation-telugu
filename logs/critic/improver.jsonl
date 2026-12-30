@@ -125,3 +125,4 @@
 {"at": "20261230-1902", "branch": "improve/20261231-few-words", "result": "merged", "change": "Few-words thumbnail layout for temple videos; every extra Short must end on an open question", "selfcheck_tail": ""}
 {"at": "20261230-1937", "branch": "improve/20261231-thumb-retry", "result": "merged", "change": "Merge check: read a quote's page again before refusing; a run started by hand judges a refused script again", "selfcheck_tail": ""}
 {"at": "20261230-1952", "branch": "improve/20261231-0125-publish-grow-questions", "result": "merged", "change": "Six extra Shorts from the next two space videos now end on a question that leads viewers to the full video", "selfcheck_tail": ""}
+{"at": "20261230-2151", "branch": "improve/20261231-0319-publish-grow-openings", "result": "merged", "change": "Five coming Shorts now say in their first line who or which place they are about", "selfcheck_tail": ""}
