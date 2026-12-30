@@ -19,5 +19,12 @@
   "at": 1798437949,
   "what": " learn  failed 2026-12-28 06:01 UTC (https://github.com/codethosamsaram-prog/yt-automation-telugu/actions/runs/52236027116)  Traceback (most recent call last): raise HttpError(resp, content, uri=self.uri) googleapiclient.errors.HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=contentDetails%2Cstatistics&mine=true&alt=json returned \"The request cannot be completed because yo ##[error]Process completed with exit code 1. ",
   "errors": "Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/learn.py\", line 233, in <module>\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/learn.py\", line 229, in main\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/learn.py\", line 173, in digest\n  File \"/home/runner/work/yt-automation-telugu/yt-automation-telugu/ytauto/promote.py\", line 97, in channel\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/_helpers.py\", line 130, in positional_wrapper\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/http.py\", line 1044, in execute\ngoogleapiclient.errors.HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=contentDetails%2Cstatistics&mine=true&alt=json returned \"The request cannot be completed because you have exceeded your <a href=\"/youtube/data/getting-started#quota\">quota</a>.\". \n##[error]Process completed with exit code 1."
+ },
+ {
+  "id": "run:52706164086",
+  "family": "run:improve",
+  "at": 1798619929,
+  "what": " improve  failed 2026-12-30 07:49 UTC (https://github.com/codethosamsaram-prog/yt-automation-telugu/actions/runs/52706164086)  ^[[36;1mtail = open(\"selfcheck.log\", encoding=\"utf-8\", errors=\"ignore\").read()[-1500:]^[[0m ^[[36;1m  [ $k = 5 ] && { echo \"::error::push failed after 5 tries\"; exit 1; }^[[0m Traceback (most recent call last): FileNotFoundError: [Errno 2] No such file or directory: 'selfcheck.log' ",
+  "errors": "##[error]Process completed with exit code 1.\nTraceback (most recent call last):\n  File \"<stdin>\", line 2, in <module>\nFileNotFoundError: [Errno 2] No such file or directory: 'selfcheck.log'\n##[error]Process completed with exit code 1."
  }
 ]
