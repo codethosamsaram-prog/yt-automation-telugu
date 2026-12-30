@@ -425,6 +425,10 @@
    "24h": {
     "views": 845,
     "age_h": 24
+   },
+   "48h": {
+    "views": 862,
+    "age_h": 48
    }
   }
  },
@@ -491,7 +495,12 @@
   "title": "ఒక్క బాణం... అందరి మర్మస్థానాలు! | Barbarika's ash arrow Telugu #Shorts",
   "short": true,
   "published": "2026-12-29T07:30:32Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 9,
+    "age_h": 24
+   }
+  }
  },
  "tLb8cAmrijA": {
   "title": "తెగిన తల చూసిన దేవుడు! | What Barbarika's head saw Telugu #Shorts",
@@ -509,6 +518,36 @@
   "title": "గుడి కింద రోమన్ బంగారం! | Roman Gold Under a Telugu Temple, Sangameswaram temple #Shorts",
   "short": true,
   "published": "2026-12-29T14:00:33Z",
+  "marks": {}
+ },
+ "taYFv83ptIs": {
+  "title": "దిగిన విక్రమ్‌ని మళ్ళీ పైకి లేపారు! | Vikram's Hop on the Moon, Chandrayaan 3 Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-30T06:15:20Z",
+  "marks": {}
+ },
+ "LzcPah6A9r4": {
+  "title": "5 కిలోమీటర్ల లోతులో మన జెండా! | Indians at 5,002 Metres, Matsya 6000 Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-30T05:00:38Z",
+  "marks": {}
+ },
+ "egtOe35dM2c": {
+  "title": "ఎవ్వరూ చెప్పలేదు... విక్రమే పక్కకి జరిగింది! | Vikram Lander, Chandrayaan 3 Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-30T03:00:07Z",
+  "marks": {}
+ },
+ "oB_kLG7t1_w": {
+  "title": "మూడున్నర సెకన్ల ఇంధనమే మిగిలింది! | How Voyager 1 Almost Failed Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-30T01:30:35Z",
+  "marks": {}
+ },
+ "CFTDPb24HCQ": {
+  "title": "వేప చెక్క శివలింగం?! | Sangameswaram Neem Linga Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-29T15:30:38Z",
   "marks": {}
  }
 }
