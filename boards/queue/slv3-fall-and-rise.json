@@ -923,7 +923,7 @@
     "https://esa.int/Science_Exploration/Space_Science/28_October",
     "https://www.astronomy.com/today-in-the-history-of-astronomy/oct-28-1971-the-u-k-launches-a-satellite/"
    ],
-   "quote": "the only launch to date of a British satellite by a British rocket, performed on 28 October 1971"
+   "quote": "Prospero was the only satellite launched by a British rocket."
   }
  ],
  "shorts": [
@@ -1481,8 +1481,8 @@
    ]
   },
   {
-   "narration": "నువ్వు అసలు పుట్టేవాడివే కాదు! హాల్ మొత్తం నవ్వులు. పని మాత్రం ముందుకి కదిలింది.",
-   "narration_roman": "Nuvvu asalu puttevaadive kaadu! Hall mottham navvulu. Pani maathram munduki kadilindi.",
+   "narration": "నువ్వు అసలు పుట్టేవాడివే కాదు! హాల్ మొత్తం నవ్వులు. పని మాత్రం ముందుకి కదిలింది. ఇంతకీ ఈ టీమ్‌లో ఎవరున్నారు?",
+   "narration_roman": "Nuvvu asalu puttevaadive kaadu! Hall mottham navvulu. Pani maathram munduki kadilindi. Inthakee ee team lo evarunnaaru?",
    "chapter": 1,
    "search": "File:Vikram Sarabhai Space Exhibition.JPG",
    "visual_type": "ai_image",
@@ -1634,8 +1634,8 @@
    }
   },
   {
-   "narration": "తెల్లవారుజామున మూడింటికి, ఒకాయనకి మెలకువ వచ్చింది. మొదటి మాట... సారీ సార్, మీ పని లేట్ అవ్వనివ్వను!",
-   "narration_roman": "Thellavaarujaamuna moodintiki, okaayanaki melakuva vachindi. Modati maata... sorry sir, mee pani late avvanivvanu!",
+   "narration": "తెల్లవారుజామున మూడింటికి, ఒకాయనకి మెలకువ వచ్చింది. మొదటి మాట... సారీ సార్, మీ పని లేట్ అవ్వనివ్వను! మరి ఆ రాకెట్ ఎగిరిందా?",
+   "narration_roman": "Thellavaarujaamuna moodintiki, okaayanaki melakuva vachindi. Modati maata... sorry sir, mee pani late avvanivvanu! Mari aa rocket egirindhaa?",
    "chapter": 1,
    "search": "File:TERLS-01.jpg",
    "visual_type": "ai_image",
@@ -1727,8 +1727,8 @@
    ]
   },
   {
-   "narration": "చివరికి పొగలోంచి బయటికి వచ్చారు. గుండెలకి హత్తుకుని... రాకెట్ పార్ట్!",
-   "narration_roman": "Chivariki pogalonchi bayatiki vachaaru. Gundelaki hatthukuni... rocket part!",
+   "narration": "చివరికి పొగలోంచి బయటికి వచ్చారు. గుండెలకి హత్తుకుని... రాకెట్ పార్ట్! లాంచ్ రోజు ఏమైంది?",
+   "narration_roman": "Chivariki pogalonchi bayatiki vachaaru. Gundelaki hatthukuni... rocket part! Launch roju emaindhi?",
    "chapter": 1,
    "search": "File:A. P. J. Abdul Kalam.jpg",
    "visual_type": "ai_image",
@@ -2449,8 +2449,8 @@
    ]
   },
   {
-   "narration": "లీడర్ అంటే ఎవరో, ఆ రోజు కలాం నేర్చుకున్నారు. ఓటమి తనది, గెలుపు టీమ్‌ది.",
-   "narration_roman": "Leader ante evaro, aa roju Kalam nerchukunnaaru. Otami thanadi, gelupu team di.",
+   "narration": "లీడర్ అంటే ఎవరో, ఆ రోజు కలాం నేర్చుకున్నారు. ఓటమి తనది, గెలుపు టీమ్‌ది. మరి కలాం ఆ ఓటమి నుంచి ఎలా లేచారు?",
+   "narration_roman": "Leader ante evaro, aa roju Kalam nerchukunnaaru. Otami thanadi, gelupu team di. Mari Kalam aa otami nunchi elaa lechaaru?",
    "chapter": 3,
    "search": "File:S Dhawan official Portrait ISRO.webp",
    "visual_type": "ai_image",
@@ -3089,8 +3089,8 @@
    "seed_beat": 74
   },
   {
-   "narration": "ఒక్కసారి ఊహించండి. పదిహేడు టన్నుల రాకెట్‌ని, ఒక చిన్న మురికి ఒక్క దెబ్బతో పడేసింది.",
-   "narration_roman": "Okkasaari oohinchandi. Padihedu tannula rocket ni, oka chinna muriki okka debbatho padesindi.",
+   "narration": "ఒక్కసారి ఊహించండి. పదిహేడు టన్నుల రాకెట్‌ని, ఒక చిన్న మురికి ఒక్క దెబ్బతో పడేసింది. ఆ తప్పు ఎవరి మీద పడింది?",
+   "narration_roman": "Okkasaari oohinchandi. Padihedu tannula rocket ni, oka chinna muriki okka debbatho padesindi. Aa thappu evari meedha padindhi?",
    "chapter": 4,
    "search": "File:Nitrogen dioxide.jpg",
    "visual_type": "ai_image",
@@ -3625,8 +3625,8 @@
    "seed_beat": 94
   },
   {
-   "narration": "మేఘాలు విడిపోయాయి. ఇక ఎగరడమే అనుకుంటుండగా... ఆ కేబుల్ ఊడి రాలేదు.",
-   "narration_roman": "Meghaalu vidipoyaayi. Ika egaradame anukuntundagaa... aa cable oodi raaledu.",
+   "narration": "మేఘాలు విడిపోయాయి. ఇక ఎగరడమే అనుకుంటుండగా... ఆ కేబుల్ ఊడి రాలేదు. దగ్గరికి వెళ్ళేది ఎవరు?",
+   "narration_roman": "Meghaalu vidipoyaayi. Ika egaradame anukuntundagaa... aa cable oodi raaledu. Dhaggariki velledhi evaru?",
    "chapter": 5,
    "search": "File:SLV-3-construction.jpg",
    "visual_type": "ai_image",
@@ -3790,8 +3790,8 @@
    "seed_beat": 100
   },
   {
-   "narration": "ఊడిపోయింది! కోట్ల రూపాయల మిషన్‌ని, ఒక్క తన్ను కాపాడింది.",
-   "narration_roman": "Oodipoyindi! Kotla roopaayala mission ni, okka thannu kaapaadindi.",
+   "narration": "ఊడిపోయింది! కోట్ల రూపాయల మిషన్‌ని, ఒక్క తన్ను కాపాడింది. మరి ఈసారి రాకెట్ నిలబడిందా?",
+   "narration_roman": "Oodipoyindi! Kotla roopaayala mission ni, okka thannu kaapaadindi. Mari eesaari rocket nilabadindhaa?",
    "chapter": 5,
    "search": "File:SLV-3-construction.jpg",
    "visual_type": "ai_image",
@@ -4361,8 +4361,8 @@
    "seed_beat": 120
   },
   {
-   "narration": "అంత అందమైన రోజు అంతకు ముందు చూడలేదని, కలాం ఎప్పటికీ చెప్పుకున్నారు.",
-   "narration_roman": "Antha andamaina roju anthaku mundu choodaledani, Kalam eppatikee cheppukunnaaru.",
+   "narration": "అంత అందమైన రోజు అంతకు ముందు చూడలేదని, కలాం ఎప్పటికీ చెప్పుకున్నారు. ఆ చిన్న రాకెట్ తర్వాత ఏం పుట్టింది?",
+   "narration_roman": "Antha andamaina roju anthaku mundu choodaledani, Kalam eppatikee cheppukunnaaru. Aa chinna rocket tharvaatha em puttindhi?",
    "chapter": 6,
    "search": "File:A. P. J. Abdul Kalam in 2008.jpg#6",
    "visual_type": "ai_image",
