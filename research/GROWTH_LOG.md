@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-30 07:20 (the proof cards lost their top, in the first 30 seconds of every video)
+- Found: the picture check saw "DECCAN CHRONICLE" and the date cut off (Sangameswaram, 554 s). Cause: the camera zoomed a tall card up to 1.28x, higher than the screen, so the outlet, date and headline left the frame. Test frames drawn before and after confirm it, for both card kinds. A card sits at beats 1-3 of most videos, where viewers leave.
+- Changed (motion/src/components/DocumentHighlight.tsx): in the 16:9 video the zoom and lean stop before the card or its headline leaves the frame. Short cards move as before. Shorts untouched. A mistake fix, so no running test is touched.
+- Will see: no more "cut" findings on document scenes in data/autopublish.json; the whole card visible in the next render. Share watched is too noisy to show it.
+- Rejected: script or opening changes (the next videos were edited many times; the manager asks to fix only real mistakes until Gandikota and the 1971 call have 48 h); british-never-came (read in full, no mistake found).
+
 ## 2026-12-30 05:17 (the owner asked for topics like two he liked, and none were added yet)
 - Found: `picks open` said ADD SIMILAR for the guarded seeds and the palace treasure (his "More like this"); his own choice of topics is our best guide to what gets made.
 - Changed (data/picks/pool.json): 6 new true stories, 3 like each (Khejarli trees, Eyam village, Titanic's engineers; Puri's gods in hiding, the Kabul gold, the Timbuktu books), each searched on YouTube first. They come first in his next mails.
