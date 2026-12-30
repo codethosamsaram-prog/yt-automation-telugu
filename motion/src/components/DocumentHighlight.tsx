@@ -23,13 +23,21 @@ export const DocumentHighlight: React.FC<{ doc: D; duration: number }> = ({ doc,
   // a Short: the card already fills ~84 % of the phone's width, so leaning in cut the ends of every line
   // (Kailasa Short 1, 2026-12-24). There it only drifts and moves up/down to the marked line.
   const tall = height > width;
-  const zoom = 1 + (tall ? 0.03 : 0.06) * interpolate(frame, [0, duration], [0, 1], { easing: expoOut }) + (tall ? 0 : 0.22 * lean);
+  const wanted = 1 + (tall ? 0.03 : 0.06) * interpolate(frame, [0, duration], [0, 1], { easing: expoOut }) + (tall ? 0 : 0.22 * lean);
+  // The card and its headline stay on screen. 2026-12-30: a tall card (82 % of the frame) zoomed to 1.28 was higher than the
+  // frame, so the outlet's name, the date and the headline were cut off. `edge` leaves room for the scene's own slow push.
+  const edge = height * 0.055;
+  const above = doc.headline ? 78 : 0;
+  const zoom = tall ? wanted : Math.min(wanted, (height - 2 * edge) / (H + above), (width - 2 * edge) / W);
+  const keep = (v: number, lo: number, hi: number) => Math.min(Math.max(v, lo), hi);
+  const shiftX = tall ? 0 : keep(tx * lean, (W * zoom) / 2 + edge - width / 2, width / 2 - edge - (W * zoom) / 2);
+  const shiftY = tall ? ty * lean : keep(ty * lean, (H / 2 + above) * zoom + edge - height / 2, height / 2 - edge - (H / 2) * zoom);
 
   const head = spring({ frame: frame - 6, fps, config: POP });
 
   return (
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
-      <div style={{ transform: `translate(${tall ? 0 : tx * lean}px, ${ty * lean}px) scale(${zoom})`, position: "relative" }}>
+      <div style={{ transform: `translate(${shiftX}px, ${shiftY}px) scale(${zoom})`, position: "relative" }}>
         <div style={{ width: W, height: H, background: doc.dark ? "#10141B" : C.paper, borderRadius: 22,
           boxShadow: "0 40px 90px rgba(0,0,0,0.65), 0 0 0 2px rgba(255,255,255,0.14)",
           position: "relative", overflow: "hidden" }}>
