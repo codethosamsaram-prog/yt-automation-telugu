@@ -48,6 +48,7 @@ def clip(t0, t1, t2, cam, phys, snd):
 KIRBY, PANEL = "Michael Kirby, Chairman of the UN Commission of Inquiry on the DPRK.jpg", "Commission of Inquiry on the DPRK Presents Report-2.jpg"
 DARK, VIIRS, BORDER, BORDER2, ISS49 = "iss038e038300", "GSFC_20171208_Archive_e001639", "iss073e0824280", "iss073e0842436", "iss049e008889"
 BAEKTU, SEOUL = "PIA18507", "iss062e082060"
+NIGHT = "Korean Peninsula at night from space.jpg"   # looked at 2026-12-30 (Commons thumbnail)
 
 # ---- sources (all opened 2026-12-30)
 COI = "https://documents.un.org/api/symbol/access?s=A/HRC/25/63&l=en&t=pdf"
@@ -103,7 +104,7 @@ B("nofault", "ఆమె చేసిన తప్పు ఏమీ లేదు. 
       "bent photo corners, dust, a cracked glass frame beside it", "top-down close-up, 50 mm lens", label="HER GRANDFATHER", te="ఆమె తాత", **HOME70)], reveal=True)
 B("south", "తాత చేసిందల్లా, యుద్ధం టైమ్‌లో దక్షిణ కొరియాకి వెళ్ళిపోవడం. అంతే.",
   "Thaatha chesindallaa, yuddham time lo Dakshina Korea ki vellipovadam. Anthe.", 0, [
-    N(BORDER), S("a long empty country road leading south through bare winter hills, one old wooden cart left at the side", "the road south in wartime",
+    S("a long empty country road leading south through bare winter hills, one old wooden cart left at the side", "the road south in wartime",
                  "frozen puddles, a torn straw mat on the cart", "wide shot, 24 mm lens", cue="దక్షిణ",
                  setting="bare hills of the Korean countryside in 1951, no houses", weather="cold winter morning, low cloud", light="flat pale light",
                  grade="black and white war-era photograph look, soft grain", people="no people visible")])
@@ -111,17 +112,18 @@ B("why", "లోపల ఉన్నప్పుడు ఎందుకని అ�
   "Lopala unnappudu endukani adigithe chaalu, akkada champesthaaru.", 0, [
     S("one bare wooden door of a grey barrack, shut, snow on the step", "a question nobody may ask", "an iron bolt, frost on the wood", "tight shot, 85 mm lens", **CAMP)], reveal=True)
 B("humble", "వినడానికే బరువుగా ఉంది కదా. రండి, ఈ కథ మీతో కలిసి నేనూ మెల్లగా తెలుసుకుంటాను.",
-  "Vinadaanike baruvugaa undi kadaa. Randi, ee katha meetho kalisi nenoo mellagaa thelusukuntaanu.", 0, [N(DARK)])
+  "Vinadaanike baruvugaa undi kadaa. Randi, ee katha meetho kalisi nenoo mellagaa thelusukuntaanu.", 0, [
+    S("a narrow snowy mountain path at dusk with one small lantern glowing on a wooden post", "walking into the story together", "soft falling snow, bare trees", "wide shot, 28 mm lens")])
 B("rule", "ఒకరి పనికి, మూడు తరాలకి శిక్ష వేసే ఆ రూల్ ఎలా పుట్టింది?",
   "Okari paniki, moodu tharaalaki shiksha vese aa rule elaa puttindi?", 0,
-  scene=check("ఒకరి పనికి శిక్ష ఎవరికి?", ("తాత", True, 0.5), ("కొడుకు", True, 1.5), ("మనవరాలు", True, 2.6)), search="iss038e038300")
+  scene=check("ఒకరి పనికి శిక్ష ఎవరికి?", ("తాత", True, 0.5), ("కొడుకు", True, 1.5), ("మనవరాలు", True, 2.6)), search="File:" + NIGHT)
 B("name", "కిమ్ హే సూక్, అదే ఆ అమ్మాయి పేరు. చివరికి ఆమెకు ఏమైంది? వీడియో చివర్లో చెప్తాను.",
   "Kim Hye Sook, ade aa ammaayi peru. Chivariki aameku emaindi? Video chivarlo chepthaanu.", 0, [
     S("a schoolgirl standing alone at the edge of a misty mountain valley, seen from behind", "the girl whose story this is", "a cloth bag, bare trees, the valley below in mist",
       "wide shot from behind, 35 mm lens", people=GIRL, label="KIM HYE-SOOK")])
 
 # ================================================================ 1 a mark from birth
-b.look(search="iss038e038300", **FILES)
+b.look(search="File:" + NIGHT, **FILES)
 B("file", "ఉత్తర కొరియాలో ప్రతి కుటుంబానికి ఒక ఫైల్ ఉంటుంది. అందులో మీ తాత కూడా ఉంటాడు.",
   "Uttara Korea lo prathi kutumbaaniki oka file untundi. Andulo mee thaatha kooda untaadu.", 1, [
     S("long steel shelves packed with brown cardboard folders tied with string", "every family has a file", "faded paper labels, dust on the shelves",
@@ -137,11 +139,12 @@ B("songbun", "జవాబులన్నీ కలిపి, మీ మీద �
     S("a heavy rubber stamp held over a page in a file", "the mark that decides a life", "an ink pad, a worn wooden handle, a small shadow on the paper",
       "tight close-up, 85 mm lens", label="SONGBUN", te="పుట్టుక ముద్ర")])
 B("decides", "అది మీరు ఎక్కడ ఉండాలో, ఏ ఉద్యోగం చేయాలో డిసైడ్ చేస్తుంది.",
-  "Adi meeru ekkada undaalo, ye udyogam cheyyaalo decide chesthundi.", 1, [N(VIIRS)])
+  "Adi meeru ekkada undaalo, ye udyogam cheyyaalo decide chesthundi.", 1, [
+    S("rows of identical grey apartment blocks on a wide empty avenue, one small low house far outside the city", "where you may live", "bare trees, a cold clear sky", "high wide shot, 24 mm lens", setting="a planned city of grey blocks in the 1960s", weather="cold clear day", light="flat winter sun", grade="muted grey, faded film", people="no people visible")])
 B("all", "కాలేజీ సీట్ వస్తుందా, రేషన్ ఎంత, ఎవర్ని పెళ్ళి చేసుకోవచ్చు... అన్నీ అదే.",
   "College seat vasthundaa, ration entha, evarni pelli chesukovachu... annee ade.", 1,
   scene=check("ఈ ముద్ర ఏం డిసైడ్ చేస్తుంది?", ("ఎక్కడ ఉండాలి", True, 0.5), ("ఏ ఉద్యోగం", True, 1.4), ("ఎంత తిండి", True, 2.6), ("ఎవరితో పెళ్ళి", True, 3.8)),
-  search="iss038e038300")
+  search="File:" + NIGHT)
 B("ration", "మన దగ్గర రేషన్ కార్డ్ మార్చుకోవచ్చు. ఆ ముద్ర మాత్రం మనవళ్ళ దాకా వెళ్తుంది.",
   "Mana daggara ration card maarchukovachu. Aa mudra maathram manavalla daakaa velthundi.", 1, [
     S("a pale pink ration card lying on a steel plate beside a small heap of rice in an Indian kitchen", "our card can change", "a steel tumbler, a jute bag, morning light on a red floor",
@@ -163,7 +166,7 @@ B("report", "రెండు వేల పన్నెండులో, ఒక �
   "Rendu vela pannendulo, oka research report ee system ni ilaa raasindi.", 1,
   scene=doc("Marked for Life: Songbun, North Korea's Social Classification System (HRNK, 2012)", SONG, "51 CATEGORIES",
             ["These many categories are grouped into three broad castes: the core, wavering, and hostile classes."],
-            "the core, wavering, and hostile classes"), search="iss038e038300")
+            "the core, wavering, and hostile classes"), search="File:" + NIGHT)
 B("speech", "నైంటీన్ ఫిఫ్టీ ఎయిట్‌లో, అప్పటి నాయకుడు కిమ్ ఇల్ సుంగ్ ఒక లెక్క చెప్పాడు.",
   "Nineteen fifty eight lo, appati naayakudu Kim Il Sung oka lekka cheppaadu.", 1, [
     S("an old valve radio on a shelf in a dim room, its dial glowing faintly", "a speech on the radio", "a lace cloth under the radio, a clock on the wall", "medium shot, 50 mm lens",
@@ -184,7 +187,7 @@ B("cousins", "మూడు తరాల దాకా వెతికారు. �
   "Moodu tharaala daakaa vethikaaru. Second cousins, bhaarya vaipu baabaayilu kooda.", 1,
   scene=doc("Marked for Life: Songbun, North Korea's Social Classification System (HRNK, 2012)", SONG, "THREE GENERATIONS",
             ["directives for investigating each individual, reaching out as far as three generations, to second cousins, to a spouse's uncles and aunts, and to similar levels for the mother's side of the family."],
-            "reaching out as far as three generations"), search="iss038e038300")
+            "reaching out as far as three generations"), search="File:" + NIGHT)
 B("copies", "ప్రతి రిపోర్ట్‌కి మూడు కాపీలు. ఒకటి పార్టీకి, రెండు పోలీసులకి.",
   "Prathi report ki moodu copylu. Okati party ki, rendu police ki.", 1, [
     S("three identical carbon copies of one typed report fanned out on a desk", "one file, three copies", "carbon paper, a paper clip, a typewriter edge",
@@ -193,10 +196,11 @@ B("marry", "కింద గ్రూప్ వాళ్ళతో పెళ్�
   "Kinda group vaallatho pelli? Adi oohinchaleni vishayam ani aa report raasindi.", 1, [
     S("two plain wedding cups on a low table, one of them tipped over", "a marriage that cannot happen", "a folded red cloth, rice grains spilled", "tight close-up, 85 mm lens", **HOME70)])
 B("apart", "కొందరు రీసెర్చర్స్ దీన్ని దక్షిణాఫ్రికా అపార్థైడ్‌తో పోల్చారు. అక్కడ రంగు, ఇక్కడ తాత.",
-  "Kondaru researchers deenni Dakshina Africa apartheid tho polchaaru. Akkada rangu, ikkada thaatha.", 1, [N(ISS49)], reveal=True)
+  "Kondaru researchers deenni Dakshina Africa apartheid tho polchaaru. Akkada rangu, ikkada thaatha.", 1, [
+    S("an old family photo album lying open on a table, one photo missing and only a pale square left where it was", "the grandfather decides", "faded paper corners, dust", "top-down close-up, 50 mm lens", **HOME70)], reveal=True)
 
 # ================================================================ 2 families that vanish
-b.look(search="iss038e038300", **CAMP)
+b.look(search="File:" + NIGHT, **CAMP)
 B("twist", "కానీ ఇక్కడే కథ అడ్డం తిరుగుతుంది. ఫైల్‌లో మరక పడితే ఏమవుతుంది?",
   "Kaani ikkade katha addam thiruguthundi. File lo maraka padithe emavuthundi?", 2, [
     S("a single drop of black ink spreading on a page in an open file", "one stain on a file", "a pen lying beside it, lamp light", "macro close-up, 100 mm lens", **FILES)])
@@ -206,7 +210,7 @@ B("vanish", "రాజకీయంగా పెద్ద తప్పు చే�
       "eye level, 35 mm lens", **HOME70)])
 B("notrial", "కోర్ట్ లేదు, తీర్పు లేదు. ఇంట్లో వాళ్ళకి కూడా ఏమీ చెప్పరు.",
   "Court ledu, theerpu ledu. Intlo vaallaki kooda emee chepparu.", 2,
-  scene=check("మాయమైన మనిషికి ఏం దొరుకుతుంది?", ("కోర్ట్", False, 0.4), ("తీర్పు", False, 1.4), ("ఇంటికి కబురు", False, 2.6)), search="iss038e038300")
+  scene=check("మాయమైన మనిషికి ఏం దొరుకుతుంది?", ("కోర్ట్", False, 0.4), ("తీర్పు", False, 1.4), ("ఇంటికి కబురు", False, 2.6)), search="File:" + NIGHT)
 B("kwanliso", "అతను వెళ్ళేది ఒక రాజకీయ ఖైదీల క్యాంప్‌కి. దాన్ని క్వాన్లిసో అంటారు.",
   "Athanu vellendi oka raajakeeya khaideela camp ki. Daanni kwanliso antaaru.", 2, [
     S("rows of low grey barracks in a snowy valley seen from a ridge", "a camp for political prisoners", "smoke from a few chimneys, a dirt track", "high wide shot, 28 mm lens",
@@ -229,9 +233,10 @@ B("everyone", "తాత తప్పు చేస్తే కొడుకు, 
       "low close-up, 50 mm lens")])
 B("life", "క్యాంప్‌లో శిక్ష చాలావరకు జీవితాంతం. బయటికి వచ్చే దారి ఉండదు.",
   "Camp lo shiksha chaalaavaraku jeevithaantham. Bayatiki vache daari undadu.", 2, [
-    F("snow mountains", BAEKTU), S("a closed iron gate in a high fence at the end of a snowy track", "no road out", "a padlock, snow on the bars", "eye level, 50 mm lens", cue="దారి")])
+    F("snow mountains", "File:" + NIGHT + "#5"), S("a closed iron gate in a high fence at the end of a snowy track", "no road out", "a padlock, snow on the bars", "eye level, 50 mm lens", cue="దారి")])
 B("howmany", "ఉత్తర కొరియా క్యాంపుల్లో ఇప్పుడు ఎంత మంది ఉన్నారు? కరెక్ట్ లెక్క ఎవరికీ తెలియదు.",
-  "Uttara Korea campullo ippudu entha mandi unnaaru? Correct lekka evarikee theliyadu.", 2, [N(BORDER2)])
+  "Uttara Korea campullo ippudu entha mandi unnaaru? Correct lekka evarikee theliyadu.", 2, [
+    S("a dark snowy valley at night with a few faint lights scattered far apart", "how many inside?", "falling snow, black hills", "long lens, 135 mm", **{**CAMP, "light": "a few faint distant lights in deep blue night, steady to the end"})])
 B("estimate", "బయటి అంచనా, ఎనభై వేల నుంచి లక్షా ఇరవై వేల మంది. మామూలు విషయం కాదు.",
   "Bayati anchanaa, enabhai vela nunchi lakshaa iravai vela mandi. Maamoolu vishayam kaadu.", 2, [
     S("hundreds of thin grey blankets folded in long rows on wooden bunks in a cold barrack", "tens of thousands inside", "rough wood, frost on a small window", "wide shot, 24 mm lens",
@@ -251,13 +256,13 @@ B("deny", "కానీ ప్రభుత్వం ఏమంటుంది? �
     S("a thick fog covering a whole mountain valley, only the top of one fence post visible", "they say there are no camps", "grey fog, a crow on the post", "long lens, 135 mm")])
 B("satmap", "కానీ పై నుంచి తీసిన శాటిలైట్ ఫోటోల్లో, ఆ క్యాంపులు క్లియర్‌గా కనిపిస్తున్నాయి.",
   "Kaani pai nunchi theesina satellite photollo, aa campulu clear gaa kanipisthunnaayi.", 2,
-  scene=geomap([([125.7526, 39.0197], "PYONGYANG", 0.4), ([126.3009, 39.5719], "CAMP 18", 1.6), ([126.95, 39.6385], "CAMP 15", 2.8)]), search="iss038e038300", callout="80,000+", callout_sub="POLITICAL PRISONERS")
+  scene=geomap([([125.7526, 39.0197], "PYONGYANG", 0.4), ([126.3009, 39.5719], "CAMP 18", 1.6), ([126.95, 39.6385], "CAMP 15", 2.8)]), search="File:" + NIGHT, callout="80,000+", callout_sub="POLITICAL PRISONERS")
 B("camp18", "అందులో ఒకటి, క్యాంప్ నంబర్ ఎయిటీన్. మన కిమ్ హే సూక్ కథ అక్కడే.",
   "Andulo okati, camp number eighteen. Mana Kim Hye Sook katha akkade.", 2, [
     S("a grey valley with a coal heap and barracks under low snow clouds", "the valley of Camp 18", "a mine tower, a black coal heap, snow", "wide shot, 24 mm lens", label="CAMP 18")])
 
 # ================================================================ 3 camp eighteen
-b.look(search="iss038e038300", **CAMP)
+b.look(search="File:" + NIGHT, **CAMP)
 B("father", "నైంటీన్ సెవెంటీ ఫోర్, డిసెంబర్. స్టేట్ సెక్యూరిటీ వాళ్ళు ఆమె నాన్నని తీసుకెళ్ళారు.",
   "Nineteen seventy four, December. State security vaallu aame naannani theesukellaaru.", 3, [
     S("an old dark sedan car parked in an empty snowy street at night, headlights on, one door open", "the night her father was taken", "falling snow in the headlights, a dark doorway",
@@ -308,7 +313,7 @@ B("mine", "పదహారు, పదిహేడేళ్ళు రాగాన
              "the dust keeps drifting, the tunnel stays dark, the light stays steady to the end.", "locked camera", "only the lamp and dust move", "dripping water, a far echo"))])
 B("hours", "రోజుకి పదహారు నుంచి పద్దెనిమిది గంటల పని. సెలవు అనే మాటే లేదు.",
   "Rojuki padahaaru nunchi paddenimidi gantala pani. Selavu ane maate ledu.", 3, [
-    F("coal mine", BORDER), S("a row of empty coal carts on narrow rails outside a mine at night under one floodlight", "work without rest", "coal dust, frost", "wide shot, 28 mm lens",
+    F("coal mine", "File:" + NIGHT + "#25"), S("a row of empty coal carts on narrow rails outside a mine at night under one floodlight", "work without rest", "coal dust, frost", "wide shot, 28 mm lens",
                              label="16-18 HOURS", te="రోజుకి పని")])
 B("food", "ఇక తిండి సంగతి వింటే, మీకు నమ్మబుద్ధి కూడా కాదు.",
   "Ika thindi sangathi vinte, meeku nammabuddhi kooda kaadu.", 3, [
@@ -316,7 +321,7 @@ B("food", "ఇక తిండి సంగతి వింటే, మీకు 
 B("corn", "ఏడుగురు ఉన్న కుటుంబానికి, నెలకి దాదాపు ఐదు కిలోల మొక్కజొన్న.",
   "Edugurunna kutumbaaniki, nelaki daadaapu aidu kilola mokkajonna.", 3,
   scene=check("ఏడుగురికి నెలకి ఏం దొరికేది?", ("మొక్కజొన్న, దాదాపు 4.5 కిలోలు", True, 0.6), ("బెరడు, గడ్డి గంజి", True, 1.8), ("తెల్ల అన్నం", False, 3.0)),
-  search="iss038e038300", callout="4.5 కిలోలు", callout_sub="7 PEOPLE, 1 MONTH")
+  search="File:" + NIGHT, callout="4.5 కిలోలు", callout_sub="7 PEOPLE, 1 MONTH")
 B("ourrice", "అంటే మన ఇంట్లో ఒక్క వారానికి సరిపోయే బియ్యం కూడా కాదు.",
   "Ante mana intlo okka vaaraaniki saripoye biyyam kooda kaadu.", 3, [
     S("a steel drum of rice in a Telugu kitchen with a small steel measure on top", "less than our one week", "a jute sack, morning light", "medium close-up, 50 mm lens",
@@ -339,7 +344,7 @@ B("lungs", "బొగ్గు గనిలో పన్నెండేళ్ళ
     S("black coal dust hanging in the air inside a low mine tunnel lit by one lamp", "black dust", "wooden props, wet black walls", "medium shot, 35 mm lens", label="BLACK LUNG", te="నల్ల దుమ్ము")])
 B("lost", "అదే క్యాంప్‌లో ఆమె నానమ్మ, అమ్మ, బ్రదర్ చనిపోయారు.",
   "Ade camp lo aame naanamma, amma, brother chanipoyaaru.", 3,
-  scene=check("క్యాంప్‌లో ఆమె కోల్పోయింది", ("నానమ్మ", False, 0.5), ("అమ్మ", False, 1.4), ("బ్రదర్", False, 2.3)), search="iss038e038300")
+  scene=check("క్యాంప్‌లో ఆమె కోల్పోయింది", ("నానమ్మ", False, 0.5), ("అమ్మ", False, 1.4), ("బ్రదర్", False, 2.3)), search="File:" + NIGHT)
 B("accident", "భర్త కూడా అక్కడే పోయాడు. రికార్డుల్లో మాత్రం వాటిని ప్రమాదాలు అని రాశారు.",
   "Bhartha kooda akkade poyaadu. Recordullo maathram vaatini pramaadaalu ani raashaaru.", 3, [
     S("an open register on a desk with a few short lines of handwriting, too blurred to read, a stamp beside it", "written down as accidents", "a lamp, an ink stamp",
@@ -354,7 +359,7 @@ B("relative", "అప్పుడే ఒక బంధువు నోటి న�
 B("reason", "కొరియా యుద్ధం టైమ్‌లో, ఆమె తాత దక్షిణానికి వెళ్ళిపోయాడు. అంతే.",
   "Korea yuddham time lo, aame thaatha dakshinaaniki vellipoyaadu. Anthe.", 3,
   scene=geomap([([126.3009, 39.5719], "CAMP 18", 0.4), ([126.9783, 37.5667], "SOUTH (SEOUL)", 2.0)], [([126.3009, 39.5719], [126.9783, 37.5667], 1.2)]),
-  search="iss038e038300", reveal=True)
+  search="File:" + NIGHT, reveal=True)
 B("nowhere", "కానీ అప్పటికి, కంప్లైంట్ చేయడానికి కూడా ఆమెకు ఏ దారీ లేదు.",
   "Kaani appatiki, complaint cheyyadaaniki kooda aameku ye daaree ledu.", 3, [
     S("a woman's thin silhouette standing at a crossroads of empty snowy roads, seen from far behind", "nowhere to go", "bare trees, grey sky", "very wide shot, 24 mm lens",
@@ -417,7 +422,7 @@ B("kids", "వెంట వచ్చినవాళ్ళలో ఆమె అమ
       label="AGES 3, 5, 7, 10", **CAMP)])
 B("dawn", "అక్కడ రోజు ఇలా మొదలు. తెల్లవారుజామున మూడున్నరకే లేవాలి, నాలుగున్నరకి పని.",
   "Akkada roju ilaa modalu. Thellavaarujaamuna moodunnarake levaali, naalugunnaraki pani.", 4, [
-    F("dark winter morning", ISS49), S("a dark barrack window before dawn with a clock showing half past three", "half past three", "frost on the glass, a cold stove", "tight shot, 85 mm lens", cue="తెల్లవారుజామున", **CAMP)])
+    F("dark winter morning", "File:" + NIGHT + "#35"), S("a dark barrack window before dawn with a clock showing half past three", "half past three", "frost on the glass, a cold stove", "tight shot, 85 mm lens", cue="తెల్లవారుజామున", **CAMP)])
 B("parents", "ఆకలితో ఆమె అమ్మానాన్న ఇద్దరూ, ఆ క్యాంప్‌లోనే కన్నుమూశారు. ఒక కొడుకు కూడా.",
   "Aakalitho aame ammaanaanna iddaroo, aa camp lone kannumooshaaru. Oka koduku kooda.", 4, [
     S("two worn straw sandals and a child's cap left on a snowy grave mound under a bare tree", "the family she lost", "dry grass, grey sky", "wide shot, 35 mm lens", **CAMP)])
@@ -426,7 +431,8 @@ B("y1979", "తొమ్మిదేళ్ళ తర్వాత, నైంట�
     S("a muddy road leading out of a mountain valley in early spring, melting snow at the sides", "out after nine years", "a broken fence post, a crow", "wide shot, 24 mm lens",
       **{**CAMP, "weather": "early spring, melting snow"})])
 B("noreason", "కానీ ఎందుకు జైలుకి వెళ్ళిందో, అప్పటికీ ఎవరూ చెప్పలేదు.",
-  "Kaani enduku jailu ki vellindo, appatikee evaroo cheppaledu.", 4, [N(SEOUL)])
+  "Kaani enduku jailu ki vellindo, appatikee evaroo cheppaledu.", 4, [
+    S("the shadow of a woman sitting by a window falling on a bare wall of a small room", "still no reason", "a teacup, a thin curtain", "medium shot, 50 mm lens", **HOME70)])
 B("y1989", "పదేళ్ళ తర్వాత ఒక సెక్యూరిటీ ఏజెంట్ ఆమెను కలిశాడు. అది నైంటీన్ ఎయిటీ నైన్.",
   "Padella tharvaatha oka security agent aamenu kalishaadu. Adi nineteen eighty nine.", 4, [
     S("a man in a plain dark 1980s overcoat waiting by a lamp post on an empty summer evening street, seen only from behind", "the agent who came back", "long shadows, a closed shop",
@@ -446,19 +452,20 @@ B("truth", "ఇంకా షాకింగ్ విషయం. ఆ ఫ్రె
       "top-down close-up, 50 mm lens", **HALL)], reveal=True)
 B("escape", "రెండు వేల ఒకటిలో ఆమె పారిపోయింది. ఎనిమిది మంది కుటుంబంలో, బతికి బయటపడింది ఇద్దరే.",
   "Rendu vela okatilo aame paaripoyindi. Enimidi mandi kutumbamlo, bathiki bayatapadindi iddare.", 4,
-  scene=check("ఎనిమిది మంది కుటుంబం", ("బతికి బయటపడినవాళ్ళు: ఇద్దరు", True, 0.8), ("మిగతా ఆరుగురు", False, 2.4)), search="iss038e038300")
+  scene=check("ఎనిమిది మంది కుటుంబం", ("బతికి బయటపడినవాళ్ళు: ఇద్దరు", True, 0.8), ("మిగతా ఆరుగురు", False, 2.4)), search="File:" + NIGHT)
 
 # ================================================================ 5 the day the world listened
-b.look(search="iss038e038300", **HALL)
+b.look(search="File:" + NIGHT, **HALL)
 B("howout", "ఇలాంటి కథలు బయటికి ఎలా వచ్చాయి? ఆ దేశంలోకి ఎవరినీ రానివ్వరు కదా.",
-  "Ilaanti kathalu bayatiki elaa vachaayi? Aa deshamloki evarinee raanivvaru kadaa.", 5, [N(BORDER2)])
+  "Ilaanti kathalu bayatiki elaa vachaayi? Aa deshamloki evarinee raanivvaru kadaa.", 5, [
+    S("a sealed brown envelope lying on a wooden table under a desk lamp in a dark room", "how did the stories get out?", "a pen, a cup of tea", "tight close-up, 85 mm lens", **FILES)])
 B("space", "రాత్రిపూట స్పేస్ నుంచి ఆ దేశాన్ని చూస్తే, ఒక వింత కనిపిస్తుంది.",
-  "Raathripoota space nunchi aa deshaanni choosthe, oka vintha kanipisthundi.", 5, [N(DARK)])
+  "Raathripoota space nunchi aa deshaanni choosthe, oka vintha kanipisthundi.", 5, [P(NIGHT)])
 B("darkness", "కింద దక్షిణ కొరియా లైట్లతో మెరుస్తుంది. పైన ఉత్తర కొరియా... దాదాపు చీకటి.",
-  "Kinda Dakshina Korea lightlatho merusthundi. Paina Uttara Korea... daadaapu cheekati.", 5, [N(VIIRS), N(DARK, cue="చీకటి")], reveal=True)
+  "Kinda Dakshina Korea lightlatho merusthundi. Paina Uttara Korea... daadaapu cheekati.", 5, [P(NIGHT + "#55"), P(NIGHT + "#12", cue="చీకటి")], reveal=True)
 B("tried", "చీకటి లోపల ఏం జరుగుతోందో చూడటానికి, బయటి ప్రపంచం చాలా ఏళ్ళు ప్రయత్నించింది.",
   "Cheekati lopala em jaruguthondo choodataaniki, bayati prapancham chaalaa ellu prayathninchindi.", 5, [
-    F("night city lights", SEOUL), S("a satellite dish on a hill under a night sky full of stars", "the world trying to look in", "dry grass, a small hut", "wide shot, 24 mm lens", cue="ప్రపంచం",
+    F("night city lights", "File:" + NIGHT + "#45"), S("a satellite dish on a hill under a night sky full of stars", "the world trying to look in", "dry grass, a small hut", "wide shot, 24 mm lens", cue="ప్రపంచం",
                                     setting="a quiet hill at night", weather="clear cold night", light="starlight", grade="deep blue, natural night photo", people="no people visible")])
 B("commission", "చివరికి ఐక్యరాజ్యసమితి ఒక స్పెషల్ కమిషన్ పెట్టింది. దాని పేరు కమిషన్ ఆఫ్ ఇంక్వైరీ.",
   "Chivariki Aikyaraajyasamithi oka special commission pettindi. Daani peru Commission of Inquiry.", 5, [P(PANEL)])
@@ -477,11 +484,12 @@ B("fear", "చాలామంది నోరు విప్పలేదు. �
     S("a telephone on a small table in a dark room, the receiver lifted off and lying beside it", "afraid to speak", "a curtain, a cold cup of tea", "tight close-up, 85 mm lens",
       setting="a small apartment at night", weather="rain on the window", light="one dim lamp", grade="dark blue and amber", people="no people visible")])
 B("again", "చూశారా, అదే బంధుత్వపు శిక్ష, దేశం బయట కూడా వాళ్ళ నోళ్ళు మూయించింది.",
-  "Choosaaraa, ade bandhuthvapu shiksha, desham bayata kooda vaalla nollu mooyinchindi.", 5, [N(ISS49)], reveal=True)
+  "Choosaaraa, ade bandhuthvapu shiksha, desham bayata kooda vaalla nollu mooyinchindi.", 5, [
+    S("an empty witness chair in front of a microphone in a dark side room, the microphone light off", "the witness who stayed silent", "a glass of water, a closed door", "medium shot, 50 mm lens")], reveal=True)
 B("feb2014", "రెండు వేల పద్నాలుగు, ఫిబ్రవరి. కమిషన్ రిపోర్ట్ బయటికి వచ్చింది.",
   "Rendu vela padnaalugu, February. Commission report bayatiki vachindi.", 5,
   scene=geomap([([125.7526, 39.0197], "PYONGYANG", 0.4), ([126.9783, 37.5667], "SEOUL", 1.4), ([6.1466, 46.2018], "GENEVA", 2.6)],
-                [([126.9783, 37.5667], [6.1466, 46.2018], 2.0)]), search="iss038e038300")
+                [([126.9783, 37.5667], [6.1466, 46.2018], 2.0)]), search="File:" + NIGHT)
 B("totalit", "రిపోర్ట్ ఆ దేశాన్ని ఇలా రాసింది. ప్రజల జీవితంలో ప్రతి విషయాన్నీ భయంతో కంట్రోల్ చేసే దేశం.",
   "Report aa deshaanni ilaa raasindi. Prajala jeevithamlo prathi vishayaannee bhayamtho control chese desham.", 5,
   scene=doc("Report of the commission of inquiry on human rights in the DPRK (A/HRC/25/63, 2014)", COI, "A TOTALITARIAN STATE",
@@ -497,12 +505,13 @@ B("noexcuse", "కర్బీ ఒక మాట అన్నారు. ఇప్
       "wide shot, 24 mm lens", label="NO EXCUSE", te="సాకు లేదు")])
 
 # ================================================================ 6 and now?
-b.look(search="iss038e038300", **CAMP)
+b.look(search="File:" + NIGHT, **CAMP)
 B("now", "మరి ఇప్పుడు పరిస్థితి ఏంటి? ఆ మూడు తరాల రూల్ మారిందా?",
-  "Mari ippudu paristhithi enti? Aa moodu tharaala rule maarindaa?", 6, [N(BORDER)])
+  "Mari ippudu paristhithi enti? Aa moodu tharaala rule maarindaa?", 6, [
+    S("a snowy mountain valley at first light with low grey barracks far below", "what about today?", "thin smoke, a dirt track", "very wide shot, 24 mm lens")])
 B("still", "అలాంటి కేసులు ఇంకా జరుగుతున్నాయి, కానీ ముందుకంటే తక్కువ అని కమిషన్ రాసింది.",
   "Alaanti casulu inkaa jaruguthunnaayi, kaani mundukante thakkuva ani commission raasindi.", 6, [
-    F("snow valley", BAEKTU), S("a quiet snowy valley with a thin line of smoke from a few low roofs", "fewer, but still", "bare trees, a dirt track", "long lens, 135 mm")])
+    F("snow valley", "File:" + NIGHT + "#65"), S("a quiet snowy valley with a thin line of smoke from a few low roofs", "fewer, but still", "bare trees, a dirt track", "long lens, 135 mm")])
 B("six", "రెండు వేల ఇరవై మూడు అమెరికా రిపోర్ట్ ప్రకారం, ఆరు పెద్ద క్యాంపులు ఇంకా నడుస్తున్నాయి.",
   "Rendu vela iravai moodu America report prakaaram, aaru pedda campulu inkaa naduusthunnaayi.", 6, [
     S("six thin plumes of smoke rising from far-apart valleys in a range of snowy mountains seen from a high ridge", "six camps still running", "low clouds, a cold blue sky", "very wide shot, 24 mm lens",
@@ -528,7 +537,7 @@ B("hyesook", "మరి కిమ్ హే సూక్? బయటికి వ
 B("y2009", "చివరికి రెండు వేల తొమ్మిదిలో, చైనా, లావోస్, థాయిలాండ్ దాటి దక్షిణ కొరియా చేరింది.",
   "Chivariki rendu vela thommidilo, China, Laos, Thailand daati Dakshina Korea cherindi.", 6,
   scene=geomap([([124.3822, 40.1238], "CHINA", 0.4), ([102.6134, 17.9641], "LAOS", 1.5), ([100.4935, 13.7525], "THAILAND", 2.5), ([126.9783, 37.5667], "SEOUL", 3.6)],
-               [([124.3822, 40.1238], [102.6134, 17.9641], 1.0), ([102.6134, 17.9641], [100.4935, 13.7525], 2.0), ([100.4935, 13.7525], [126.9783, 37.5667], 3.0)]), search="iss038e038300")
+               [([124.3822, 40.1238], [102.6134, 17.9641], 1.0), ([102.6134, 17.9641], [100.4935, 13.7525], 2.0), ([100.4935, 13.7525], [126.9783, 37.5667], 3.0)]), search="File:" + NIGHT)
 B("siblings", "రెండు వేల పదకొండులో ఆమె చెప్పింది, తన తమ్ముడు, చెల్లి ఇంకా క్యాంప్ ఎయిటీన్‌లోనే ఉన్నారని.",
   "Rendu vela padakondulo aame cheppindi, thana thammudu, chelli inkaa camp eighteen lone unnaarani.", 6, [
     S("two small lit windows in a dark barrack far away in a snowy valley at night", "two still inside", "falling snow, a dark fence line", "long lens, 135 mm", hero=True,
@@ -536,7 +545,8 @@ B("siblings", "రెండు వేల పదకొండులో ఆమె �
       **clip("two small lit windows glow in a dark barrack far away in a snowy valley.", "snow falls slowly across the dark valley.",
              "the snow keeps falling, the windows stay lit, the light stays steady to the end.", "locked camera, very slow push", "only the falling snow moves", "wind, silence"))])
 B("unknown", "వాళ్ళకి తర్వాత ఏమైంది? మేము వెతికిన ఏ రిపోర్ట్‌లోనూ, ఆ జవాబు దొరకలేదు.",
-  "Vaallaki tharvaatha emaindi? Memu vethikina ye report lonoo, aa javaabu dorakaledu.", 6, [N(DARK)])
+  "Vaallaki tharvaatha emaindi? Memu vethikina ye report lonoo, aa javaabu dorakaledu.", 6, [
+    S("two lines of small footprints in fresh snow leading up to a closed iron gate and stopping there", "no answer yet", "falling snow, a dark fence", "low angle, 35 mm lens")])
 B("comment", "మీ ఉద్దేశంలో, ఒకరి తప్పుకి మొత్తం కుటుంబాన్ని శిక్షించడం ఎప్పుడైనా న్యాయమా? కామెంట్‌లో రాయండి.",
   "Mee uddheshamlo, okari thappuki mottham kutumbaanni shikshinchadam eppudainaa nyaayamaa? Comment lo raayandi.", 6, [
     S("a small clay oil lamp burning on a window sill at night, snow outside the glass", "a light for those inside", "frost on the glass, a cracked sill", "tight close-up, 85 mm lens",
@@ -549,7 +559,8 @@ B("moral", "ఒక్క మాట మాత్రం గుర్తుపె�
       **clip("a mountain valley at dawn with mist lying on a river.", "the mist lifts slowly off the water.", "the mist keeps thinning, the hills stay still, the light stays steady to the end.",
              "very slow push forward", "only the mist moves", "a far bird, soft wind"))])
 B("subscribe", "ప్రపంచం దాచిన ఇలాంటి నిజమైన కథల కోసం, మన ఛానెల్‌ని సబ్‌స్క్రైబ్ చేసుకోండి.",
-  "Prapancham daachina ilaanti nijamaina kathala kosam, mana channel ni subscribe chesukondi.", 6, [N(VIIRS)])
+  "Prapancham daachina ilaanti nijamaina kathala kosam, mana channel ni subscribe chesukondi.", 6, [
+    S("a small brass oil lamp burning on a wooden desk beside a closed notebook at night", "more true stories", "a window with soft rain, warm light", "tight close-up, 85 mm lens", setting="a quiet study in a Telugu home at night", weather="soft rain outside", light="one warm lamp flame", grade="warm amber, cosy documentary look", people="no people visible")])
 
 # ---- added beats (sources as the claims below)
 I = b.insert
@@ -595,7 +606,7 @@ I("death", "executed", "రెండు వేల ఇరవై ఐదులో �
   "Rendu vela iravai aidulo Aikyaraajyasamithi cheppindi, videshee videolu panchinavaallaki maranashikshalu amalu chesaarani.",
   scene=doc("DPR Korea: UN report finds human rights situation still dire, a decade on (UN News, 12 September 2025)", UN25, "EXECUTED FOR SHARING",
             ["We do have credible evidence that individuals have been executed – not just for watching K-dramas. The crime is for distributing at a certain level, foreign information, foreign media,"],
-            "individuals have been executed", style="news", outlet="UN News", date="12 Sep 2025"), search="iss038e038300")
+            "individuals have been executed", style="news", outlet="UN News", date="12 Sep 2025"), search="File:" + NIGHT)
 
 K = b.keys
 FACT = "fact"

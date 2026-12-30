@@ -1053,18 +1053,10 @@
    "narration": "తాత చేసిందల్లా, యుద్ధం టైమ్‌లో దక్షిణ కొరియాకి వెళ్ళిపోవడం. అంతే.",
    "narration_roman": "Thaatha chesindallaa, yuddham time lo Dakshina Korea ki vellipovadam. Anthe.",
    "chapter": 0,
-   "search": "iss073e0824280",
+   "search": "File:Commission of Inquiry on the DPRK Presents Report-2.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: iss073e0824280",
+   "visual": "a long empty country road leading south through bare winter hills, one old wooden cart left at the side",
    "shots": [
-    {
-     "search": "iss073e0824280",
-     "pick": 1,
-     "sources": [
-      "nasa"
-     ],
-     "motion": "pan_right"
-    },
     {
      "still": {
       "subject": "a long empty country road leading south through bare winter hills, one old wooden cart left at the side",
@@ -1078,7 +1070,7 @@
       "details": "frozen puddles, a torn straw mat on the cart",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "cue": "దక్షిణ"
     }
    ]
@@ -1105,7 +1097,7 @@
       "details": "an iron bolt, frost on the wood",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1113,17 +1105,24 @@
    "narration": "వినడానికే బరువుగా ఉంది కదా. రండి, ఈ కథ మీతో కలిసి నేనూ మెల్లగా తెలుసుకుంటాను.",
    "narration_roman": "Vinadaanike baruvugaa undi kadaa. Randi, ee katha meetho kalisi nenoo mellagaa thelusukuntaanu.",
    "chapter": 0,
-   "search": "iss038e038300",
+   "search": "File:Commission of Inquiry on the DPRK Presents Report-2.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: iss038e038300",
+   "visual": "a narrow snowy mountain path at dusk with one small lantern glowing on a wooden post",
    "shots": [
     {
-     "search": "iss038e038300",
-     "pick": 1,
-     "sources": [
-      "nasa"
-     ],
-     "motion": "zoom_in"
+     "still": {
+      "subject": "a narrow snowy mountain path at dusk with one small lantern glowing on a wooden post",
+      "moment": "walking into the story together",
+      "people": "no people visible",
+      "setting": "a narrow dirt road between low grey tile-roofed houses in a bare mountain valley in North Korea in the 1970s",
+      "weather": "late winter, cold thin mist",
+      "light": "flat grey dusk light, steady to the end",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "muted greys and browns, faded 1970s colour film, soft grain",
+      "details": "soft falling snow, bare trees",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
+     },
+     "motion": "pan_left"
     }
    ]
   },
@@ -1131,7 +1130,7 @@
    "narration": "ఒకరి పనికి, మూడు తరాలకి శిక్ష వేసే ఆ రూల్ ఎలా పుట్టింది?",
    "narration_roman": "Okari paniki, moodu tharaalaki shiksha vese aa rule elaa puttindi?",
    "chapter": 0,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "checklist graphic scene",
    "scene": {
@@ -1179,7 +1178,7 @@
       "details": "a cloth bag, bare trees, the valley below in mist",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "label": "KIM HYE-SOOK"
     }
    ]
@@ -1188,7 +1187,7 @@
    "narration": "ఉత్తర కొరియాలో ప్రతి కుటుంబానికి ఒక ఫైల్ ఉంటుంది. అందులో మీ తాత కూడా ఉంటాడు.",
    "narration_roman": "Uttara Korea lo prathi kutumbaaniki oka file untundi. Andulo mee thaatha kooda untaadu.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "long steel shelves packed with brown cardboard folders tied with string",
    "shots": [
@@ -1205,7 +1204,7 @@
       "details": "faded paper labels, dust on the shelves",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "label": "THE FILE",
      "label_te": "కుటుంబ ఫైల్",
      "clip": {
@@ -1224,7 +1223,7 @@
    "narration": "ఆయన యుద్ధంలో ఎటు వైపు ఉన్నాడు? ఆస్తి ఉందా? ఏ దేవుణ్ణి నమ్మాడు?",
    "narration_roman": "Aayana yuddhamlo etu vaipu unnaadu? Aasthi undaa? Ye devunni nammaadu?",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "an open file folder on a wooden desk with a small old photo clipped to the first page",
    "shots": [
@@ -1241,7 +1240,7 @@
       "details": "a fountain pen, a rubber stamp, a brass desk lamp",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1249,7 +1248,7 @@
    "narration": "జవాబులన్నీ కలిపి, మీ మీద ఒక ముద్ర పడుతుంది. దాని పేరు సోంగ్‌బున్.",
    "narration_roman": "Javaabulannee kalipi, mee meeda oka mudra paduthundi. Daani peru Songbun.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a heavy rubber stamp held over a page in a file",
    "shots": [
@@ -1266,7 +1265,7 @@
       "details": "an ink pad, a worn wooden handle, a small shadow on the paper",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "SONGBUN",
      "label_te": "పుట్టుక ముద్ర"
     }
@@ -1276,17 +1275,24 @@
    "narration": "అది మీరు ఎక్కడ ఉండాలో, ఏ ఉద్యోగం చేయాలో డిసైడ్ చేస్తుంది.",
    "narration_roman": "Adi meeru ekkada undaalo, ye udyogam cheyyaalo decide chesthundi.",
    "chapter": 1,
-   "search": "GSFC_20171208_Archive_e001639",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: GSFC_20171208_Archive_e001639",
+   "visual": "rows of identical grey apartment blocks on a wide empty avenue, one small low house far outside the city",
    "shots": [
     {
-     "search": "GSFC_20171208_Archive_e001639",
-     "pick": 1,
-     "sources": [
-      "nasa"
-     ],
-     "motion": "pan_right"
+     "still": {
+      "subject": "rows of identical grey apartment blocks on a wide empty avenue, one small low house far outside the city",
+      "moment": "where you may live",
+      "people": "no people visible",
+      "setting": "a planned city of grey blocks in the 1960s",
+      "weather": "cold clear day",
+      "light": "flat winter sun",
+      "camera": "high wide shot, 24 mm lens",
+      "grade": "muted grey, faded film",
+      "details": "bare trees, a cold clear sky",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
+     },
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1294,7 +1300,7 @@
    "narration": "కాలేజీ సీట్ వస్తుందా, రేషన్ ఎంత, ఎవర్ని పెళ్ళి చేసుకోవచ్చు... అన్నీ అదే.",
    "narration_roman": "College seat vasthundaa, ration entha, evarni pelli chesukovachu... annee ade.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "checklist graphic scene",
    "scene": {
@@ -1330,7 +1336,7 @@
    "narration": "మన దగ్గర రేషన్ కార్డ్ మార్చుకోవచ్చు. ఆ ముద్ర మాత్రం మనవళ్ళ దాకా వెళ్తుంది.",
    "narration_roman": "Mana daggara ration card maarchukovachu. Aa mudra maathram manavalla daakaa velthundi.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a pale pink ration card lying on a steel plate beside a small heap of rice in an Indian kitchen",
    "shots": [
@@ -1347,7 +1353,7 @@
       "details": "a steel tumbler, a jute bag, morning light on a red floor",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1355,7 +1361,7 @@
    "narration": "అక్కడ ఈ ముద్రని మీరు మార్చుకోలేరు. మీరు ఎవరి ఇంట్లో పుట్టారో, అదే డిసైడ్ చేస్తుంది.",
    "narration_roman": "Akkada ee mudrani meeru maarchukoleru. Meeru evari intlo puttaaro, ade decide chesthundi.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a newborn's tiny cloth wristband lying on a folded white hospital sheet beside a brown file",
    "shots": [
@@ -1372,7 +1378,7 @@
       "details": "a metal tray, soft window light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1380,7 +1386,7 @@
    "narration": "మొత్తం జనాన్ని మూడు గ్రూపులుగా విడదీశారు. పైన నమ్మకస్తులు, మధ్యలో ఊగిసలాడేవాళ్ళు.",
    "narration_roman": "Mottham janaanni moodu groupulugaa vidadeeshaaru. Paina nammakasthulu, madhyalo oogisalaadevaallu.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "three stacks of brown folders on a desk, one tall, one middle, one small, each tied with a different coloured string",
    "shots": [
@@ -1397,7 +1403,7 @@
       "details": "red, grey and black strings",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "CORE  |  WAVERING",
      "label_te": "నమ్మకస్తులు | ఊగిసలాట"
     }
@@ -1407,7 +1413,7 @@
    "narration": "కింద ఉన్న మూడో గ్రూప్ పేరు వింటే షాకవుతారు. శత్రువుల క్లాస్!",
    "narration_roman": "Kinda unna moodo group peru vinte shock avuthaaru. Shathruvula class!",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "one thin folder tied with black string set apart at the far end of an empty desk",
    "reveal": true,
@@ -1425,7 +1431,7 @@
       "details": "a long shadow from the lamp",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "HOSTILE CLASS",
      "label_te": "శత్రువుల క్లాస్"
     }
@@ -1435,7 +1441,7 @@
    "narration": "వాళ్ళని ఇంప్యూర్ ఎలిమెంట్స్ అంటారు. అంటే, మలినమైన మనుషులు అని అర్థం.",
    "narration_roman": "Vaallani impure elements antaaru. Ante, malinamaina manushulu ani artham.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a single grey folder dropped on a dusty floor under a desk, apart from the others",
    "shots": [
@@ -1452,7 +1458,7 @@
       "details": "a broom in the corner, dust",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "IMPURE ELEMENTS",
      "label_te": "మలినమైన మనుషులు"
     }
@@ -1462,7 +1468,7 @@
    "narration": "ఉద్యోగం, ఆర్మీ, చదువు, తిండి, ఇల్లు, హాస్పిటల్... ప్రతి చోటా వాళ్ళకే చివరి వరుస.",
    "narration_roman": "Udyogam, army, chaduvu, thindi, illu, hospital... prathi chotaa vaallake chivari varusa.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a long queue of worn shoes on a dusty road outside a closed wooden ration hut, the last pair far behind",
    "shots": [
@@ -1479,7 +1485,7 @@
       "details": "a closed window, a cold morning",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1487,7 +1493,7 @@
    "narration": "మూడు గ్రూపుల లోపల మళ్ళీ యాభై ఒక్క రకాలు. కళ్లు తిరిగే లెక్క.",
    "narration_roman": "Moodu groupula lopala malli yaabhai okka rakaalu. Kallu thirige lekka.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a wall of small wooden index drawers, each with a blank brass label holder",
    "shots": [
@@ -1504,7 +1510,7 @@
       "details": "brass handles, worn wood",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "label": "51 CATEGORIES",
      "label_te": "యాభై ఒక్క రకాలు"
     }
@@ -1514,7 +1520,7 @@
    "narration": "రెండు వేల పన్నెండులో, ఒక రీసెర్చ్ రిపోర్ట్ ఈ సిస్టమ్‌ని ఇలా రాసింది.",
    "narration_roman": "Rendu vela pannendulo, oka research report ee system ni ilaa raasindi.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "document graphic scene",
    "scene": {
@@ -1536,7 +1542,7 @@
    "narration": "నైంటీన్ ఫిఫ్టీ ఎయిట్‌లో, అప్పటి నాయకుడు కిమ్ ఇల్ సుంగ్ ఒక లెక్క చెప్పాడు.",
    "narration_roman": "Nineteen fifty eight lo, appati naayakudu Kim Il Sung oka lekka cheppaadu.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "an old valve radio on a shelf in a dim room, its dial glowing faintly",
    "shots": [
@@ -1553,7 +1559,7 @@
       "details": "a lace cloth under the radio, a clock on the wall",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1561,7 +1567,7 @@
    "narration": "నమ్మకస్తులు పాతిక శాతం, మధ్యలో యాభై ఐదు, శత్రువులు ఇరవై శాతం.",
    "narration_roman": "Nammakasthulu paathika shaatham, madhyalo yaabhai aidu, shathruvulu iravai shaatham.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "three neat piles of grain on a dark wooden table, one middle-sized, one very large, one small",
    "shots": [
@@ -1578,7 +1584,7 @@
       "details": "a wooden scoop, a lamp from one side",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "25%  |  55%  |  20%"
     }
    ]
@@ -1587,7 +1593,7 @@
    "narration": "అంటే వంద మందిలో ఇరవై మంది, పుట్టకముందే అనుమానితులు.",
    "narration_roman": "Ante vanda mandilo iravai mandi, puttakamunde anumaanithulu.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a row of small empty baby cots in a bare hospital room, one cot in the shadow",
    "reveal": true,
@@ -1605,7 +1611,7 @@
       "details": "white iron cots, folded blankets",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ]
   },
@@ -1613,7 +1619,7 @@
    "narration": "నైంటీన్ సిక్స్టీ ఫోర్‌లో, దేశంలో ప్రతి మనిషి మీద ఎంక్వైరీ మొదలైంది.",
    "narration_roman": "Nineteen sixty four lo, deshamlo prathi manishi meeda enquiry modalaindi.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a clerk's hands writing in a thick ledger under a desk lamp, a tall pile of forms beside it",
    "shots": [
@@ -1630,7 +1636,7 @@
       "details": "an inkwell, carbon paper, a rubber stamp",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1638,7 +1644,7 @@
    "narration": "మూడు తరాల దాకా వెతికారు. సెకండ్ కజిన్స్, భార్య వైపు బాబాయిలు కూడా.",
    "narration_roman": "Moodu tharaala daakaa vethikaaru. Second cousins, bhaarya vaipu baabaayilu kooda.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "document graphic scene",
    "scene": {
@@ -1660,7 +1666,7 @@
    "narration": "ప్రతి రిపోర్ట్‌కి మూడు కాపీలు. ఒకటి పార్టీకి, రెండు పోలీసులకి.",
    "narration_roman": "Prathi report ki moodu copylu. Okati party ki, rendu police ki.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "three identical carbon copies of one typed report fanned out on a desk",
    "shots": [
@@ -1677,7 +1683,7 @@
       "details": "carbon paper, a paper clip, a typewriter edge",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1685,7 +1691,7 @@
    "narration": "అంటే మీ వీధి పోలీసుకి కూడా, మీ తాత కథ మొత్తం తెలుసు.",
    "narration_roman": "Ante mee veedhi police ki kooda, mee thaatha katha mottham thelusu.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a small local police post at a street corner at night, one lit window, a bicycle leaning on the wall",
    "shots": [
@@ -1702,7 +1708,7 @@
       "details": "a wooden door, a lamp",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1710,7 +1716,7 @@
    "narration": "కింద గ్రూప్ వాళ్ళతో పెళ్ళి? అది ఊహించలేని విషయం అని ఆ రిపోర్ట్ రాసింది.",
    "narration_roman": "Kinda group vaallatho pelli? Adi oohinchaleni vishayam ani aa report raasindi.",
    "chapter": 1,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "two plain wedding cups on a low table, one of them tipped over",
    "shots": [
@@ -1727,7 +1733,7 @@
       "details": "a folded red cloth, rice grains spilled",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1735,18 +1741,25 @@
    "narration": "కొందరు రీసెర్చర్స్ దీన్ని దక్షిణాఫ్రికా అపార్థైడ్‌తో పోల్చారు. అక్కడ రంగు, ఇక్కడ తాత.",
    "narration_roman": "Kondaru researchers deenni Dakshina Africa apartheid tho polchaaru. Akkada rangu, ikkada thaatha.",
    "chapter": 1,
-   "search": "iss049e008889",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: iss049e008889",
+   "visual": "an old family photo album lying open on a table, one photo missing and only a pale square left where it was",
    "reveal": true,
    "shots": [
     {
-     "search": "iss049e008889",
-     "pick": 1,
-     "sources": [
-      "nasa"
-     ],
-     "motion": "zoom_in"
+     "still": {
+      "subject": "an old family photo album lying open on a table, one photo missing and only a pale square left where it was",
+      "moment": "the grandfather decides",
+      "people": "no people visible",
+      "setting": "a plain city apartment room in 1970: wooden floor, low table, a radio, thin curtains",
+      "weather": "quiet summer night",
+      "light": "one warm bulb, deep shadows",
+      "camera": "top-down close-up, 50 mm lens",
+      "grade": "warm amber and dark brown, faded 1970s film",
+      "details": "faded paper corners, dust",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
+     },
+     "motion": "pan_left"
     }
    ]
   },
@@ -1754,7 +1767,7 @@
    "narration": "కానీ ఇక్కడే కథ అడ్డం తిరుగుతుంది. ఫైల్‌లో మరక పడితే ఏమవుతుంది?",
    "narration_roman": "Kaani ikkade katha addam thiruguthundi. File lo maraka padithe emavuthundi?",
    "chapter": 2,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a single drop of black ink spreading on a page in an open file",
    "shots": [
@@ -1771,7 +1784,7 @@
       "details": "a pen lying beside it, lamp light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1779,7 +1792,7 @@
    "narration": "రాజకీయంగా పెద్ద తప్పు చేశారని అనుమానం వస్తే, ఆ మనిషి మాయమవుతాడు.",
    "narration_roman": "Raajakeeyamgaa pedda thappu chesaarani anumaanam vasthe, aa manishi maayamavuthaadu.",
    "chapter": 2,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "an empty chair at a dinner table, a bowl of soup still steaming in front of it",
    "shots": [
@@ -1796,7 +1809,7 @@
       "details": "chopsticks, a small radio, a coat on the hook",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1804,7 +1817,7 @@
    "narration": "కోర్ట్ లేదు, తీర్పు లేదు. ఇంట్లో వాళ్ళకి కూడా ఏమీ చెప్పరు.",
    "narration_roman": "Court ledu, theerpu ledu. Intlo vaallaki kooda emee chepparu.",
    "chapter": 2,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "checklist graphic scene",
    "scene": {
@@ -1835,7 +1848,7 @@
    "narration": "అతను వెళ్ళేది ఒక రాజకీయ ఖైదీల క్యాంప్‌కి. దాన్ని క్వాన్లిసో అంటారు.",
    "narration_roman": "Athanu vellendi oka raajakeeya khaideela camp ki. Daanni kwanliso antaaru.",
    "chapter": 2,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "rows of low grey barracks in a snowy valley seen from a ridge",
    "shots": [
@@ -1852,7 +1865,7 @@
       "details": "smoke from a few chimneys, a dirt track",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "KWANLISO",
      "label_te": "రాజకీయ ఖైదీల క్యాంప్"
     }
@@ -1862,7 +1875,7 @@
    "narration": "చాలాసార్లు అతనితో పాటు, మొత్తం కుటుంబాన్ని కూడా తీసుకెళ్ళేవాళ్ళు.",
    "narration_roman": "Chaalaasaarlu athanitho paatu, mottham kutumbaanni kooda theesukellevaallu.",
    "chapter": 2,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a pile of small cloth bundles and one child's shoe left at the door of an empty house",
    "shots": [
@@ -1879,7 +1892,7 @@
       "details": "an open door, snow blowing in",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ]
   },
@@ -1887,7 +1900,7 @@
    "narration": "మనుషుల్ని ఇలా మాయం చేయడం కావాలనే చేసే పని, జనంలో భయం పెంచడానికి అని కమిషన్ రాసింది.",
    "narration_roman": "Manushulni ilaa maayam cheyyadam kaavaalane chese pani, janamlo bhayam penchadaaniki ani commission raasindi.",
    "chapter": 2,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a row of houses on a village street at dusk with every window shut and dark",
    "shots": [
@@ -1904,7 +1917,7 @@
       "details": "closed shutters, an empty bench",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1936,7 +1949,7 @@
    "narration": "కొరియన్ భాషలో దానికి ఒక పేరుంది. యోన్ జ్వా జే, అంటే బంధుత్వంతో వచ్చే నేరం.",
    "narration_roman": "Korean bhaashalo daaniki oka perundi. Yeon jwa je, ante bandhuthvamtho vache neram.",
    "chapter": 2,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "an old wooden family altar shelf with three small framed photos turned face down",
    "shots": [
@@ -1953,7 +1966,7 @@
       "details": "a candle stub, dust",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "label": "GUILT BY ASSOCIATION",
      "label_te": "బంధుత్వపు శిక్ష"
     }
@@ -1963,7 +1976,7 @@
    "narration": "తాత తప్పు చేస్తే కొడుకు, మనవడు, మనవరాలు... అందరూ లోపలికే.",
    "narration_roman": "Thaatha thappu chesthe koduku, manavadu, manavaraalu... andaroo lopalike.",
    "chapter": 2,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "three pairs of shoes in a row at a barrack door, a man's boots, a woman's shoes, a child's small shoes, snow around them",
    "shots": [
@@ -1980,7 +1993,7 @@
       "details": "frost, a wooden step",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1988,17 +2001,17 @@
    "narration": "క్యాంప్‌లో శిక్ష చాలావరకు జీవితాంతం. బయటికి వచ్చే దారి ఉండదు.",
    "narration_roman": "Camp lo shiksha chaalaavaraku jeevithaantham. Bayatiki vache daari undadu.",
    "chapter": 2,
-   "search": "PIA18507",
+   "search": "File:Korean Peninsula at night from space.jpg#5",
    "visual_type": "ai_image",
-   "visual": "real archive picture: PIA18507",
+   "visual": "real archive picture: File:Korean Peninsula at night from space.jpg#5",
    "shots": [
     {
      "footage": "snow mountains",
-     "search": "PIA18507",
+     "search": "File:Korean Peninsula at night from space.jpg#5",
      "sources": [
-      "nasa"
+      "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "footage_pick": 1,
      "pick": 1
     },
@@ -2015,7 +2028,7 @@
       "details": "a padlock, snow on the bars",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "cue": "దారి"
     }
    ]
@@ -2024,17 +2037,24 @@
    "narration": "ఉత్తర కొరియా క్యాంపుల్లో ఇప్పుడు ఎంత మంది ఉన్నారు? కరెక్ట్ లెక్క ఎవరికీ తెలియదు.",
    "narration_roman": "Uttara Korea campullo ippudu entha mandi unnaaru? Correct lekka evarikee theliyadu.",
    "chapter": 2,
-   "search": "iss073e0842436",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: iss073e0842436",
+   "visual": "a dark snowy valley at night with a few faint lights scattered far apart",
    "shots": [
     {
-     "search": "iss073e0842436",
-     "pick": 1,
-     "sources": [
-      "nasa"
-     ],
-     "motion": "pan_right"
+     "still": {
+      "subject": "a dark snowy valley at night with a few faint lights scattered far apart",
+      "moment": "how many inside?",
+      "people": "no people visible",
+      "setting": "a remote mountain valley with rows of low grey wooden barracks and a coal mine entrance, a tall wire fence on concrete posts along the ridge",
+      "weather": "cold winter day, light snow",
+      "light": "a few faint distant lights in deep blue night, steady to the end",
+      "camera": "long lens, 135 mm",
+      "grade": "cold blue-grey, muted, documentary photograph",
+      "details": "falling snow, black hills",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
+     },
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2042,7 +2062,7 @@
    "narration": "బయటి అంచనా, ఎనభై వేల నుంచి లక్షా ఇరవై వేల మంది. మామూలు విషయం కాదు.",
    "narration_roman": "Bayati anchanaa, enabhai vela nunchi lakshaa iravai vela mandi. Maamoolu vishayam kaadu.",
    "chapter": 2,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "hundreds of thin grey blankets folded in long rows on wooden bunks in a cold barrack",
    "shots": [
@@ -2059,7 +2079,7 @@
       "details": "rough wood, frost on a small window",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "label": "80,000 - 1,20,000",
      "label_te": "ఖైదీల అంచనా"
     }
@@ -2069,7 +2089,7 @@
    "narration": "అంటే ఆ దేశంలో ప్రతి రెండొందల మందిలో ఒకరు క్యాంప్‌లో. దిమ్మతిరిగే లెక్క.",
    "narration_roman": "Ante aa deshamlo prathi rendondala mandilo okaru camp lo. Dimmathirige lekka.",
    "chapter": 2,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a crowded school assembly ground seen from high above, one small empty gap in the rows",
    "reveal": true,
@@ -2087,7 +2107,7 @@
       "details": "dust, a flagless pole, morning shadows",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "1 IN 200",
      "label_te": "రెండొందల మందిలో ఒకరు"
     }
@@ -2097,7 +2117,7 @@
    "narration": "మన ఊరి స్కూల్‌లో ఐదు క్లాసుల పిల్లలు ఉంటే, అందులో ఒకరు మాయం.",
    "narration_roman": "Mana oori school lo aidu classula pillalu unte, andulo okaru maayam.",
    "chapter": 2,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "an empty wooden school bench in a sunny Telugu village classroom, a slate and a chalk left on it",
    "shots": [
@@ -2114,7 +2134,7 @@
       "details": "a blackboard behind, a tiffin box on the floor",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ]
   },
@@ -2122,7 +2142,7 @@
    "narration": "కానీ ప్రభుత్వం ఏమంటుంది? అలాంటి క్యాంపులే లేవు అని.",
    "narration_roman": "Kaani prabhuthvam emantundi? Alaanti campule levu ani.",
    "chapter": 2,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a thick fog covering a whole mountain valley, only the top of one fence post visible",
    "shots": [
@@ -2139,7 +2159,7 @@
       "details": "grey fog, a crow on the post",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2147,7 +2167,7 @@
    "narration": "కానీ పై నుంచి తీసిన శాటిలైట్ ఫోటోల్లో, ఆ క్యాంపులు క్లియర్‌గా కనిపిస్తున్నాయి.",
    "narration_roman": "Kaani pai nunchi theesina satellite photollo, aa campulu clear gaa kanipisthunnaayi.",
    "chapter": 2,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "map graphic scene",
    "scene": {
@@ -2203,7 +2223,7 @@
    "narration": "అందులో ఒకటి, క్యాంప్ నంబర్ ఎయిటీన్. మన కిమ్ హే సూక్ కథ అక్కడే.",
    "narration_roman": "Andulo okati, camp number eighteen. Mana Kim Hye Sook katha akkade.",
    "chapter": 2,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a grey valley with a coal heap and barracks under low snow clouds",
    "shots": [
@@ -2220,7 +2240,7 @@
       "details": "a mine tower, a black coal heap, snow",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "label": "CAMP 18"
     }
    ]
@@ -2229,7 +2249,7 @@
    "narration": "నైంటీన్ సెవెంటీ ఫోర్, డిసెంబర్. స్టేట్ సెక్యూరిటీ వాళ్ళు ఆమె నాన్నని తీసుకెళ్ళారు.",
    "narration_roman": "Nineteen seventy four, December. State security vaallu aame naannani theesukellaaru.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "an old dark sedan car parked in an empty snowy street at night, headlights on, one door open",
    "shots": [
@@ -2246,7 +2266,7 @@
       "details": "falling snow in the headlights, a dark doorway",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "clip": {
       "t0": "an old dark car stands in an empty snowy street at night with its headlights on.",
       "t1": "snow falls slowly through the beams of the headlights.",
@@ -2263,7 +2283,7 @@
    "narration": "ఆయన మళ్ళీ కనిపించలేదు. ఏమైందో తెలియదని, ముప్పై ఏళ్ళ తర్వాత కూడా చెప్పింది.",
    "narration_roman": "Aayana malli kanipinchaledu. Emaindo theliyadani, muppai ella tharvaatha kooda cheppindi.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a man's coat still hanging on a hook by a door in an empty room",
    "shots": [
@@ -2280,7 +2300,7 @@
       "details": "a hat on the shelf, dust",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ]
   },
@@ -2288,7 +2308,7 @@
    "narration": "రెండు నెలల తర్వాత, ఫిబ్రవరి నైంటీన్ సెవెంటీ ఫైవ్. ఇప్పుడు ఆ పదమూడేళ్ళ అమ్మాయి వంతు.",
    "narration_roman": "Rendu nelala tharvaatha, February nineteen seventy five. Ippudu aa padamoodella ammaayi vanthu.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a schoolgirl standing still on a snowy road, a dark car waiting further down",
    "shots": [
@@ -2305,7 +2325,7 @@
       "details": "her cloth bag, tyre tracks in the snow",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2313,7 +2333,7 @@
    "narration": "ఆమెని, ఇంట్లో వాళ్ళని, బుక్‌చాంగ్ అనే చోట ఉన్న క్యాంప్‌కి లాక్కెళ్ళారు.",
    "narration_roman": "Aameni, intlo vaallani, Bukchang ane chota unna camp ki laakkellaaru.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "an old covered army truck parked at a camp gate in the snow, its back open and empty",
    "shots": [
@@ -2330,7 +2350,7 @@
       "details": "tyre tracks, a wooden gate, a guard hut with a small light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "label": "BUKCHANG"
     }
    ]
@@ -2339,7 +2359,7 @@
    "narration": "చుట్టూ ఎత్తైన కరెంట్ కంచె. మూడు వేల వోల్ట్స్ కంటే ఎక్కువ, అని ఆమె చెప్పింది.",
    "narration_roman": "Chuttoo etthaina current kanche. Moodu vela volts kante ekkuva, ani aame cheppindi.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a tall electric fence of many tight wires on concrete posts with white ceramic insulators, snow falling",
    "shots": [
@@ -2356,7 +2376,7 @@
       "details": "snow gathering on the wires, a dark mountain behind",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "3,000 VOLTS",
      "label_te": "కరెంట్ కంచె",
      "clip": {
@@ -2375,7 +2395,7 @@
    "narration": "కంచె దాటి పారిపోవడమా? అది ఊహించడానికి కూడా వీల్లేని విషయం, అని ఆమె మాట.",
    "narration_roman": "Kanche daati paaripovadamaa? Adi oohinchadaanikee veelleni vishayam, ani aame maata.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "deep untouched snow along the bottom of a tall wire fence, no footprints anywhere",
    "shots": [
@@ -2392,7 +2412,7 @@
       "details": "frost on the wires, grey sky",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ]
   },
@@ -2400,7 +2420,7 @@
    "narration": "లోపలికి రాగానే పది రూల్స్ కంఠతా పట్టించారు. పిల్లలతో సహా అందరికీ.",
    "narration_roman": "Lopaliki raagaane padi rules kanthathaa pattinchaaru. Pillalatho sahaa andarikee.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a bare wooden board on a barrack wall with ten blank paper sheets pinned on it",
    "shots": [
@@ -2417,7 +2437,7 @@
       "details": "rusty pins, frost on the wall",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "10 RULES",
      "label_te": "పది రూల్స్"
     }
@@ -2427,7 +2447,7 @@
    "narration": "అందులో ఒక్క రూల్ వింటే చాలు, ఎవరికైనా ఒళ్ళు జలదరిస్తుంది.",
    "narration_roman": "Andulo okka rule vinte chaalu, evarikainaa ollu jaladharisthundi.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "one paper sheet on the board lit by a small lamp while the others stay in shadow",
    "shots": [
@@ -2444,7 +2464,7 @@
       "details": "a single pin, torn edges",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2475,7 +2495,7 @@
    "narration": "ఒక్కసారి ఊహించండి. పదమూడేళ్ళ పిల్ల, ఎందుకని కూడా అడగలేకపోయింది. మీరైతే ఏం చేసేవాళ్ళు?",
    "narration_roman": "Okkasaari oohinchandi. Padamoodella pilla, endukani kooda adagalekapoyindi. Meeraithe em chesevaallu?",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a schoolgirl sitting on a bunk in a dim barrack, seen from behind, looking at a small frosted window",
    "shots": [
@@ -2492,7 +2512,7 @@
       "details": "a thin blanket, frost on the glass",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -2500,7 +2520,7 @@
    "narration": "చిన్న పిల్లలకి కొంచెం చదువు. కొరియన్ అక్షరాలు, అంతే.",
    "narration_roman": "Chinna pillalaki konchem chaduvu. Korean aksharaalu, anthe.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a few worn slates and chalk pieces on a rough wooden bench in a cold barrack room",
    "shots": [
@@ -2517,7 +2537,7 @@
       "details": "a broken chalk stick, a small stove",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2525,7 +2545,7 @@
    "narration": "పదహారు, పదిహేడేళ్ళు రాగానే, ఒక్కరూ మిగలకుండా అందరూ బొగ్గు గనిలోకి.",
    "narration_roman": "Padahaaru, padihedellu raagaane, okkaroo migalakundaa andaroo boggu ganiloki.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "the dark mouth of a coal mine tunnel in a hillside, wooden supports, a lamp hanging at the entrance",
    "shots": [
@@ -2542,7 +2562,7 @@
       "details": "rail tracks, black dust, snow on the hill",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "COAL MINE",
      "label_te": "బొగ్గు గని",
      "clip": {
@@ -2561,17 +2581,17 @@
    "narration": "రోజుకి పదహారు నుంచి పద్దెనిమిది గంటల పని. సెలవు అనే మాటే లేదు.",
    "narration_roman": "Rojuki padahaaru nunchi paddenimidi gantala pani. Selavu ane maate ledu.",
    "chapter": 3,
-   "search": "iss073e0824280",
+   "search": "File:Korean Peninsula at night from space.jpg#25",
    "visual_type": "ai_image",
-   "visual": "real archive picture: iss073e0824280",
+   "visual": "real archive picture: File:Korean Peninsula at night from space.jpg#25",
    "shots": [
     {
      "footage": "coal mine",
-     "search": "iss073e0824280",
+     "search": "File:Korean Peninsula at night from space.jpg#25",
      "sources": [
-      "nasa"
+      "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "footage_pick": 1,
      "pick": 1
     },
@@ -2588,7 +2608,7 @@
       "details": "coal dust, frost",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "label": "16-18 HOURS",
      "label_te": "రోజుకి పని"
     }
@@ -2598,7 +2618,7 @@
    "narration": "ఇక తిండి సంగతి వింటే, మీకు నమ్మబుద్ధి కూడా కాదు.",
    "narration_roman": "Ika thindi sangathi vinte, meeku nammabuddhi kooda kaadu.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "an empty dented tin bowl on a rough wooden table",
    "shots": [
@@ -2615,7 +2635,7 @@
       "details": "a wooden spoon, a crack in the table",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2623,7 +2643,7 @@
    "narration": "ఏడుగురు ఉన్న కుటుంబానికి, నెలకి దాదాపు ఐదు కిలోల మొక్కజొన్న.",
    "narration_roman": "Edugurunna kutumbaaniki, nelaki daadaapu aidu kilola mokkajonna.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "checklist graphic scene",
    "scene": {
@@ -2656,7 +2676,7 @@
    "narration": "అంటే మన ఇంట్లో ఒక్క వారానికి సరిపోయే బియ్యం కూడా కాదు.",
    "narration_roman": "Ante mana intlo okka vaaraaniki saripoye biyyam kooda kaadu.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a steel drum of rice in a Telugu kitchen with a small steel measure on top",
    "shots": [
@@ -2673,7 +2693,7 @@
       "details": "a jute sack, morning light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ]
   },
@@ -2681,7 +2701,7 @@
    "narration": "మిగతాది చెట్టు బెరడు, గడ్డి కలిపిన గంజి. రోజుకి ఒక్క పూటే.",
    "narration_roman": "Migathaadi chettu beradu, gaddi kalipina ganji. Rojuki okka poote.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a pot of thin green-grey gruel with grass and strips of tree bark on a small fire",
    "shots": [
@@ -2698,7 +2718,7 @@
       "details": "smoke, a dented pot, frost on the ground",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2706,7 +2726,7 @@
    "narration": "లోపల ఆ పాపకి ఒకే ఒక్క కోరిక ఉండేది. ఏంటో గెస్ చేయగలరా?",
    "narration_roman": "Lopala aa paapaki oke okka koorika undedi. Ento guess cheyagalaraa?",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a schoolgirl sitting alone at a barrack window at night, seen from behind, looking at the dark",
    "shots": [
@@ -2723,7 +2743,7 @@
       "details": "frost flowers on the glass",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -2731,7 +2751,7 @@
    "narration": "ఒక్క పూట, ఒక్క గిన్నె నిండా తెల్ల అన్నం... ఆ కోరిక తీరిందా?",
    "narration_roman": "Okka poota, okka ginne nindaa thella annam... aa koorika theerindaa?",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "one plain bowl full of hot white rice on a bare wooden table, steam rising",
    "reveal": true,
@@ -2749,7 +2769,7 @@
       "details": "a pair of wooden chopsticks, dark background",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "ONE BOWL OF RICE",
      "label_te": "ఒక్క గిన్నె అన్నం",
      "clip": {
@@ -2769,7 +2789,7 @@
    "narration": "కానీ ఇరవై ఎనిమిదేళ్ళలో, ఆ ఆకలి ఒక్క రోజు కూడా తీరలేదు.",
    "narration_roman": "Kaani iravai enimidellalo, aa aakali okka roju kooda theeraledu.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "an empty tin bowl and a pair of chopsticks on a frosty window sill",
    "shots": [
@@ -2786,7 +2806,7 @@
       "details": "snow outside the glass",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2794,7 +2814,7 @@
    "narration": "బొగ్గు గనిలో పన్నెండేళ్ళకు పైగా పని. ఊపిరితిత్తుల్లో నల్ల దుమ్ము నిండిపోయింది.",
    "narration_roman": "Boggu ganilo pannendellaku paigaa pani. Oopirithitthullo nalla dummu nindipoyindi.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "black coal dust hanging in the air inside a low mine tunnel lit by one lamp",
    "shots": [
@@ -2811,7 +2831,7 @@
       "details": "wooden props, wet black walls",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "BLACK LUNG",
      "label_te": "నల్ల దుమ్ము"
     }
@@ -2821,7 +2841,7 @@
    "narration": "అదే క్యాంప్‌లో ఆమె నానమ్మ, అమ్మ, బ్రదర్ చనిపోయారు.",
    "narration_roman": "Ade camp lo aame naanamma, amma, brother chanipoyaaru.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "checklist graphic scene",
    "scene": {
@@ -2852,7 +2872,7 @@
    "narration": "భర్త కూడా అక్కడే పోయాడు. రికార్డుల్లో మాత్రం వాటిని ప్రమాదాలు అని రాశారు.",
    "narration_roman": "Bhartha kooda akkade poyaadu. Recordullo maathram vaatini pramaadaalu ani raashaaru.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "an open register on a desk with a few short lines of handwriting, too blurred to read, a stamp beside it",
    "shots": [
@@ -2869,7 +2889,7 @@
       "details": "a lamp, an ink stamp",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2877,7 +2897,7 @@
    "narration": "ఇలా ఇరవై ఎనిమిదేళ్ళు గడిచాయి. ఒక రోజు ఆమెని బయటికి వదిలేశారు.",
    "narration_roman": "Ilaa iravai enimidellu gadichaayi. Oka roju aameni bayatiki vadileshaaru.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "an iron camp gate standing open on a snowy road, the road going away into mist",
    "shots": [
@@ -2894,7 +2914,7 @@
       "details": "melting snow, a crow on the post",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -2902,7 +2922,7 @@
    "narration": "అప్పుడే ఒక బంధువు నోటి నుంచి, ఆ కారణం మొదటిసారి తెలిసింది.",
    "narration_roman": "Appude oka bandhuvu noti nunchi, aa kaaranam modatisaari thelisindi.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "two cups of tea on a low table in a small poor room, a hand resting on the table",
    "shots": [
@@ -2919,7 +2939,7 @@
       "details": "a cracked teapot, a small window",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2927,7 +2947,7 @@
    "narration": "కొరియా యుద్ధం టైమ్‌లో, ఆమె తాత దక్షిణానికి వెళ్ళిపోయాడు. అంతే.",
    "narration_roman": "Korea yuddham time lo, aame thaatha dakshinaaniki vellipoyaadu. Anthe.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "map graphic scene",
    "reveal": true,
@@ -2984,7 +3004,7 @@
    "narration": "కానీ అప్పటికి, కంప్లైంట్ చేయడానికి కూడా ఆమెకు ఏ దారీ లేదు.",
    "narration_roman": "Kaani appatiki, complaint cheyyadaaniki kooda aameku ye daaree ledu.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a woman's thin silhouette standing at a crossroads of empty snowy roads, seen from far behind",
    "shots": [
@@ -3001,7 +3021,7 @@
       "details": "bare trees, grey sky",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ]
   },
@@ -3009,7 +3029,7 @@
    "narration": "అదే రోజు, అదే కమిటీ ముందు, ఇంకో కిమ్ కూడా మాట్లాడింది. ఆమె కథ ఇంకా వింత.",
    "narration_roman": "Ade roju, ade committee mundu, inko Kim kooda maatlaadindi. Aame katha inkaa vintha.",
    "chapter": 3,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "an empty witness table with two microphones and two glasses of water in a hearing room",
    "shots": [
@@ -3026,7 +3046,7 @@
       "details": "name card holders with no names, wooden panels",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -3162,7 +3182,7 @@
       "details": "red curtains, dust in the light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "label": "KIM YOUNG-SOON"
     }
    ],
@@ -3189,7 +3209,7 @@
       "details": "a dried flower, dust on the frame",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 77
@@ -3215,7 +3235,7 @@
       "details": "fallen leaves, satchels",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 78
@@ -3241,7 +3261,7 @@
       "details": "a long wall, bare trees",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 79
@@ -3290,7 +3310,7 @@
       "details": "wet road, a dropped handbag on the pavement",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 81
@@ -3316,7 +3336,7 @@
       "details": "a bare bulb, a metal chair",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "2 MONTHS",
      "label_te": "రెండు నెలలు"
     }
@@ -3344,7 +3364,7 @@
       "details": "pencil shavings, the edge of a metal table",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 83
@@ -3353,7 +3373,7 @@
    "narration": "ఒక్క పేజీ... ఆమె మొత్తం కుటుంబాన్ని క్యాంప్‌కి లాక్కెళ్ళింది.",
    "narration_roman": "Okka pejee... aame mottham kutumbaanni camp ki laakkellindi.",
    "chapter": 4,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "one handwritten page lifted out of a stack and laid alone under a lamp",
    "reveal": true,
@@ -3371,7 +3391,7 @@
       "details": "the rest of the stack in shadow",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 84
@@ -3397,7 +3417,7 @@
       "details": "dust, a fallen curtain",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "label": "YODOK  |  7 PEOPLE"
     }
    ],
@@ -3447,7 +3467,7 @@
       "details": "frost, a wooden step",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "label": "AGES 3, 5, 7, 10"
     }
    ],
@@ -3457,17 +3477,17 @@
    "narration": "అక్కడ రోజు ఇలా మొదలు. తెల్లవారుజామున మూడున్నరకే లేవాలి, నాలుగున్నరకి పని.",
    "narration_roman": "Akkada roju ilaa modalu. Thellavaarujaamuna moodunnarake levaali, naalugunnaraki pani.",
    "chapter": 4,
-   "search": "iss049e008889",
+   "search": "File:Korean Peninsula at night from space.jpg#35",
    "visual_type": "ai_image",
-   "visual": "real archive picture: iss049e008889",
+   "visual": "real archive picture: File:Korean Peninsula at night from space.jpg#35",
    "shots": [
     {
      "footage": "dark winter morning",
-     "search": "iss049e008889",
+     "search": "File:Korean Peninsula at night from space.jpg#35",
      "sources": [
-      "nasa"
+      "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "footage_pick": 1,
      "pick": 1
     },
@@ -3484,7 +3504,7 @@
       "details": "frost on the glass, a cold stove",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "cue": "తెల్లవారుజామున"
     }
    ],
@@ -3494,7 +3514,7 @@
    "narration": "పని లెక్క కొంచెం తగ్గితే చాలు, మొత్తం గ్రూప్‌కే శిక్ష పడేది.",
    "narration_roman": "Pani lekka konchem thaggithe chaalu, mottham group ke shiksha padedi.",
    "chapter": 4,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a row of empty wooden hand carts left in a muddy field at dusk, one tipped over",
    "shots": [
@@ -3511,7 +3531,7 @@
       "details": "broken stalks, frost",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 89
@@ -3537,7 +3557,7 @@
       "details": "dry grass, grey sky",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 90
@@ -3546,7 +3566,7 @@
    "narration": "ఆమె కొడుకుల్లో ఒకడు, క్యాంప్ దగ్గర నదిలో మునిగిపోయాడు. వాడికి తొమ్మిదేళ్ళు.",
    "narration_roman": "Aame kodukullo okadu, camp daggara nadilo munigipoyaadu. Vaadiki thommidellu.",
    "chapter": 4,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a cold grey river running fast between snowy banks near a valley, a small cap caught on a reed",
    "shots": [
@@ -3563,7 +3583,7 @@
       "details": "ice at the edges, bare willows",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 91
@@ -3589,7 +3609,7 @@
       "details": "a broken fence post, a crow",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 92
@@ -3598,7 +3618,7 @@
    "narration": "బయటికి వచ్చినా నిఘా ఆగలేదు. ప్రభుత్వ వ్యతిరేకి అనే ముద్ర అలాగే ఉంది.",
    "narration_roman": "Bayatiki vachinaa nighaa aagaledu. Prabhuthva vyathireki ane mudra alaage undi.",
    "chapter": 4,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a man in a dark coat standing under a street lamp across the road from a small house at night, seen from behind",
    "shots": [
@@ -3615,7 +3635,7 @@
       "details": "a lit window, wet road",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 93
@@ -3624,17 +3644,24 @@
    "narration": "కానీ ఎందుకు జైలుకి వెళ్ళిందో, అప్పటికీ ఎవరూ చెప్పలేదు.",
    "narration_roman": "Kaani enduku jailu ki vellindo, appatikee evaroo cheppaledu.",
    "chapter": 4,
-   "search": "iss062e082060",
+   "search": "File:Commission of Inquiry on the DPRK Presents Report-2.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: iss062e082060",
+   "visual": "the shadow of a woman sitting by a window falling on a bare wall of a small room",
    "shots": [
     {
-     "search": "iss062e082060",
-     "pick": 1,
-     "sources": [
-      "nasa"
-     ],
-     "motion": "pan_left"
+     "still": {
+      "subject": "the shadow of a woman sitting by a window falling on a bare wall of a small room",
+      "moment": "still no reason",
+      "people": "no people visible",
+      "setting": "a plain city apartment room in 1970: wooden floor, low table, a radio, thin curtains",
+      "weather": "quiet summer night",
+      "light": "one warm bulb, deep shadows",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "warm amber and dark brown, faded 1970s film",
+      "details": "a teacup, a thin curtain",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
+     },
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 94
@@ -3660,7 +3687,7 @@
       "details": "long shadows, a closed shop",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 95
@@ -3710,7 +3737,7 @@
       "details": "cobwebs, a cracked bowl",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 97
@@ -3737,7 +3764,7 @@
       "details": "a pen, reading glasses",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 98
@@ -3746,7 +3773,7 @@
    "narration": "రెండు వేల ఒకటిలో ఆమె పారిపోయింది. ఎనిమిది మంది కుటుంబంలో, బతికి బయటపడింది ఇద్దరే.",
    "narration_roman": "Rendu vela okatilo aame paaripoyindi. Enimidi mandi kutumbamlo, bathiki bayatapadindi iddare.",
    "chapter": 4,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "checklist graphic scene",
    "scene": {
@@ -3773,17 +3800,24 @@
    "narration": "ఇలాంటి కథలు బయటికి ఎలా వచ్చాయి? ఆ దేశంలోకి ఎవరినీ రానివ్వరు కదా.",
    "narration_roman": "Ilaanti kathalu bayatiki elaa vachaayi? Aa deshamloki evarinee raanivvaru kadaa.",
    "chapter": 5,
-   "search": "iss073e0842436",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: iss073e0842436",
+   "visual": "a sealed brown envelope lying on a wooden table under a desk lamp in a dark room",
    "shots": [
     {
-     "search": "iss073e0842436",
-     "pick": 1,
-     "sources": [
-      "nasa"
-     ],
-     "motion": "pan_left"
+     "still": {
+      "subject": "a sealed brown envelope lying on a wooden table under a desk lamp in a dark room",
+      "moment": "how did the stories get out?",
+      "people": "no people visible",
+      "setting": "a bare 1960s government records room with steel shelves full of brown cardboard folders and one wooden desk",
+      "weather": "still dusty air indoors",
+      "light": "one hanging bulb, soft shadows",
+      "camera": "tight close-up, 85 mm lens",
+      "grade": "muted brown and grey, faded film look, soft grain",
+      "details": "a pen, a cup of tea",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
+     },
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 100
@@ -3792,17 +3826,17 @@
    "narration": "రాత్రిపూట స్పేస్ నుంచి ఆ దేశాన్ని చూస్తే, ఒక వింత కనిపిస్తుంది.",
    "narration_roman": "Raathripoota space nunchi aa deshaanni choosthe, oka vintha kanipisthundi.",
    "chapter": 5,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: iss038e038300",
+   "visual": "real archive picture: File:Korean Peninsula at night from space.jpg",
    "shots": [
     {
-     "search": "iss038e038300",
-     "pick": 1,
+     "search": "File:Korean Peninsula at night from space.jpg",
      "sources": [
-      "nasa"
+      "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "pan_left",
+     "pick": 1
     }
    ],
    "seed_beat": 101
@@ -3811,27 +3845,27 @@
    "narration": "కింద దక్షిణ కొరియా లైట్లతో మెరుస్తుంది. పైన ఉత్తర కొరియా... దాదాపు చీకటి.",
    "narration_roman": "Kinda Dakshina Korea lightlatho merusthundi. Paina Uttara Korea... daadaapu cheekati.",
    "chapter": 5,
-   "search": "GSFC_20171208_Archive_e001639",
+   "search": "File:Korean Peninsula at night from space.jpg#55",
    "visual_type": "ai_image",
-   "visual": "real archive picture: GSFC_20171208_Archive_e001639",
+   "visual": "real archive picture: File:Korean Peninsula at night from space.jpg#55",
    "reveal": true,
    "shots": [
     {
-     "search": "GSFC_20171208_Archive_e001639",
-     "pick": 1,
+     "search": "File:Korean Peninsula at night from space.jpg#55",
      "sources": [
-      "nasa"
+      "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "zoom_in",
+     "pick": 1
     },
     {
-     "search": "iss038e038300",
-     "pick": 1,
+     "search": "File:Korean Peninsula at night from space.jpg#12",
      "sources": [
-      "nasa"
+      "wikimedia"
      ],
-     "motion": "zoom_out",
-     "cue": "చీకటి"
+     "motion": "pan_right",
+     "cue": "చీకటి",
+     "pick": 1
     }
    ],
    "seed_beat": 102
@@ -3840,17 +3874,17 @@
    "narration": "చీకటి లోపల ఏం జరుగుతోందో చూడటానికి, బయటి ప్రపంచం చాలా ఏళ్ళు ప్రయత్నించింది.",
    "narration_roman": "Cheekati lopala em jaruguthondo choodataaniki, bayati prapancham chaalaa ellu prayathninchindi.",
    "chapter": 5,
-   "search": "iss062e082060",
+   "search": "File:Korean Peninsula at night from space.jpg#45",
    "visual_type": "ai_image",
-   "visual": "real archive picture: iss062e082060",
+   "visual": "real archive picture: File:Korean Peninsula at night from space.jpg#45",
    "shots": [
     {
      "footage": "night city lights",
-     "search": "iss062e082060",
+     "search": "File:Korean Peninsula at night from space.jpg#45",
      "sources": [
-      "nasa"
+      "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "footage_pick": 1,
      "pick": 1
     },
@@ -3867,7 +3901,7 @@
       "details": "dry grass, a small hut",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "cue": "ప్రపంచం"
     }
    ],
@@ -3886,7 +3920,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
@@ -3905,7 +3939,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -3924,7 +3958,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     },
     {
@@ -3932,7 +3966,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "cue": "ఇద్దరు",
      "pick": 1
     }
@@ -3966,7 +4000,7 @@
    "narration": "లోపలికి రానివ్వలేదు. అందుకే బయటికి వచ్చిన వాళ్ళ దగ్గరికే కమిషన్ వెళ్ళింది.",
    "narration_roman": "Lopaliki raanivvaledu. Anduke bayatiki vachina vaalla daggarike commission vellindi.",
    "chapter": 5,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "rows of empty chairs facing a long table with microphones in a public hearing room",
    "shots": [
@@ -3983,7 +4017,7 @@
       "details": "water glasses, folders, soft light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 108
@@ -3992,7 +4026,7 @@
    "narration": "చాలామంది నోరు విప్పలేదు. కారణం? లోపల మిగిలిపోయిన కుటుంబానికి ఏమవుతుందో అని.",
    "narration_roman": "Chaalaamandi noru vippaledu. Kaaranam? Lopala migilipoyina kutumbaaniki emavuthundo ani.",
    "chapter": 5,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a telephone on a small table in a dark room, the receiver lifted off and lying beside it",
    "shots": [
@@ -4009,7 +4043,7 @@
       "details": "a curtain, a cold cup of tea",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 109
@@ -4018,18 +4052,25 @@
    "narration": "చూశారా, అదే బంధుత్వపు శిక్ష, దేశం బయట కూడా వాళ్ళ నోళ్ళు మూయించింది.",
    "narration_roman": "Choosaaraa, ade bandhuthvapu shiksha, desham bayata kooda vaalla nollu mooyinchindi.",
    "chapter": 5,
-   "search": "iss049e008889",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: iss049e008889",
+   "visual": "an empty witness chair in front of a microphone in a dark side room, the microphone light off",
    "reveal": true,
    "shots": [
     {
-     "search": "iss049e008889",
-     "pick": 1,
-     "sources": [
-      "nasa"
-     ],
-     "motion": "zoom_out"
+     "still": {
+      "subject": "an empty witness chair in front of a microphone in a dark side room, the microphone light off",
+      "moment": "the witness who stayed silent",
+      "people": "no people visible",
+      "setting": "a large modern conference hall with curved rows of light wooden desks and small microphones, a high plain beige wall",
+      "weather": "still air indoors",
+      "light": "soft even white light",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "clean beige and wood, natural documentary photograph",
+      "details": "a glass of water, a closed door",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
+     },
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 110
@@ -4038,7 +4079,7 @@
    "narration": "రెండు వేల పద్నాలుగు, ఫిబ్రవరి. కమిషన్ రిపోర్ట్ బయటికి వచ్చింది.",
    "narration_roman": "Rendu vela padnaalugu, February. Commission report bayatiki vachindi.",
    "chapter": 5,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "map graphic scene",
    "scene": {
@@ -4130,7 +4171,7 @@
    "narration": "ఇవి చిన్న తప్పులు కాదు. మానవత్వానికి వ్యతిరేకమైన నేరాలు అని కమిషన్ తేల్చి చెప్పింది.",
    "narration_roman": "Ivi chinna thappulu kaadu. Maanavathvaaniki vyathirekamaina neraalu ani commission thelchi cheppindi.",
    "chapter": 5,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a large conference hall full of light wooden desks with many small microphones, every seat empty, one desk lamp on",
    "reveal": true,
@@ -4148,7 +4189,7 @@
       "details": "headphones, folders, water glasses",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "CRIMES AGAINST HUMANITY",
      "label_te": "మానవత్వానికి వ్యతిరేక నేరాలు"
     }
@@ -4159,7 +4200,7 @@
    "narration": "కర్బీ ఒక మాట అన్నారు. ఇప్పుడు ఎవరికీ సాకు లేదు, ఎందుకంటే మనకు తెలుసు.",
    "narration_roman": "Kirby oka maata annaaru. Ippudu evarikee saaku ledu, endukante manaku thelusu.",
    "chapter": 5,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a large empty conference hall after a meeting, papers left on the desks, one microphone light still on",
    "shots": [
@@ -4176,7 +4217,7 @@
       "details": "headphones on a desk, a closed folder",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "NO EXCUSE",
      "label_te": "సాకు లేదు"
     }
@@ -4187,17 +4228,24 @@
    "narration": "మరి ఇప్పుడు పరిస్థితి ఏంటి? ఆ మూడు తరాల రూల్ మారిందా?",
    "narration_roman": "Mari ippudu paristhithi enti? Aa moodu tharaala rule maarindaa?",
    "chapter": 6,
-   "search": "iss073e0824280",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: iss073e0824280",
+   "visual": "a snowy mountain valley at first light with low grey barracks far below",
    "shots": [
     {
-     "search": "iss073e0824280",
-     "pick": 1,
-     "sources": [
-      "nasa"
-     ],
-     "motion": "pan_right"
+     "still": {
+      "subject": "a snowy mountain valley at first light with low grey barracks far below",
+      "moment": "what about today?",
+      "people": "no people visible",
+      "setting": "a remote mountain valley with rows of low grey wooden barracks and a coal mine entrance, a tall wire fence on concrete posts along the ridge",
+      "weather": "cold winter day, light snow",
+      "light": "flat grey winter light, steady to the end",
+      "camera": "very wide shot, 24 mm lens",
+      "grade": "cold blue-grey, muted, documentary photograph",
+      "details": "thin smoke, a dirt track",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
+     },
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 115
@@ -4206,17 +4254,17 @@
    "narration": "అలాంటి కేసులు ఇంకా జరుగుతున్నాయి, కానీ ముందుకంటే తక్కువ అని కమిషన్ రాసింది.",
    "narration_roman": "Alaanti casulu inkaa jaruguthunnaayi, kaani mundukante thakkuva ani commission raasindi.",
    "chapter": 6,
-   "search": "PIA18507",
+   "search": "File:Korean Peninsula at night from space.jpg#65",
    "visual_type": "ai_image",
-   "visual": "real archive picture: PIA18507",
+   "visual": "real archive picture: File:Korean Peninsula at night from space.jpg#65",
    "shots": [
     {
      "footage": "snow valley",
-     "search": "PIA18507",
+     "search": "File:Korean Peninsula at night from space.jpg#65",
      "sources": [
-      "nasa"
+      "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "footage_pick": 1,
      "pick": 1
     },
@@ -4233,7 +4281,7 @@
       "details": "bare trees, a dirt track",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 116
@@ -4242,7 +4290,7 @@
    "narration": "రెండు వేల ఇరవై మూడు అమెరికా రిపోర్ట్ ప్రకారం, ఆరు పెద్ద క్యాంపులు ఇంకా నడుస్తున్నాయి.",
    "narration_roman": "Rendu vela iravai moodu America report prakaaram, aaru pedda campulu inkaa naduusthunnaayi.",
    "chapter": 6,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "six thin plumes of smoke rising from far-apart valleys in a range of snowy mountains seen from a high ridge",
    "shots": [
@@ -4259,7 +4307,7 @@
       "details": "low clouds, a cold blue sky",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "6 CAMPS (2023)",
      "label_te": "ఆరు క్యాంపులు"
     }
@@ -4270,7 +4318,7 @@
    "narration": "ఉత్తర కొరియాలో రెండు వేల ఇరవైలో, ఇంకో కొత్త చట్టం వచ్చింది.",
    "narration_roman": "Uttara Korea lo rendu vela iravailo, inko kotha chattam vachindi.",
    "chapter": 6,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a thick new law book lying closed on a bare desk beside a small radio",
    "shots": [
@@ -4287,7 +4335,7 @@
       "details": "a lamp, a fountain pen",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 118
@@ -4296,7 +4344,7 @@
    "narration": "విదేశీ సినిమాలు, డ్రామాలు పంచితే, మరణశిక్ష వరకు వేయొచ్చు.",
    "narration_roman": "Videshee cinemalu, dramalu panchithe, maranashiksha varaku veyochu.",
    "chapter": 6,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a small pile of plain unmarked USB sticks and old DVD discs in a cloth bag on a table",
    "reveal": true,
@@ -4314,7 +4362,7 @@
       "details": "a torch, a cloth bag, a dark room",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "label": "DEATH PENALTY",
      "label_te": "మరణశిక్ష"
     }
@@ -4325,7 +4373,7 @@
    "narration": "రెండు వేల ఇరవై ఐదులో ఐక్యరాజ్యసమితి చెప్పింది, విదేశీ వీడియోలు పంచినవాళ్ళకి మరణశిక్షలు అమలు చేశారని.",
    "narration_roman": "Rendu vela iravai aidulo Aikyaraajyasamithi cheppindi, videshee videolu panchinavaallaki maranashikshalu amalu chesaarani.",
    "chapter": 6,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "document graphic scene",
    "scene": {
@@ -4351,7 +4399,7 @@
    "narration": "మనం రాత్రి ఫోన్‌లో ఒక కొరియన్ డ్రామా చూసి పడుకుంటాం. అక్కడ అది నేరం.",
    "narration_roman": "Manam raathri phone lo oka Korean drama choosi padukuntaam. Akkada adi neram.",
    "chapter": 6,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a phone screen glowing in a dark bedroom on a cot, its picture blurred and unreadable",
    "shots": [
@@ -4368,7 +4416,7 @@
       "details": "a pillow, a fan, a window",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 121
@@ -4377,7 +4425,7 @@
    "narration": "తక్కువ ముద్ర ఉన్నవాళ్ళ పిల్లలకి, పై చదువులు కూడా చాలాసార్లు దొరకవు.",
    "narration_roman": "Thakkuva mudra unnavaalla pillalaki, pai chaduvulu kooda chaalaasaarlu dorakavu.",
    "chapter": 6,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "an empty classroom desk with a child's cloth bag hanging on it in a cold grey classroom",
    "shots": [
@@ -4394,7 +4442,7 @@
       "details": "a cracked window, a small stove",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 122
@@ -4403,7 +4451,7 @@
    "narration": "మరి కిమ్ హే సూక్? బయటికి వచ్చాక చైనాకి వెళ్ళింది, మళ్ళీ పట్టుబడింది.",
    "narration_roman": "Mari Kim Hye Sook? Bayatiki vachaaka China ki vellindi, malli pattubadindi.",
    "chapter": 6,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a woman seen from far behind walking along a frozen riverbank at dawn",
    "shots": [
@@ -4420,7 +4468,7 @@
       "details": "reeds in the snow, mist over the ice",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 123
@@ -4429,7 +4477,7 @@
    "narration": "చివరికి రెండు వేల తొమ్మిదిలో, చైనా, లావోస్, థాయిలాండ్ దాటి దక్షిణ కొరియా చేరింది.",
    "narration_roman": "Chivariki rendu vela thommidilo, China, Laos, Thailand daati Dakshina Korea cherindi.",
    "chapter": 6,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "map graphic scene",
    "scene": {
@@ -4536,7 +4584,7 @@
    "narration": "రెండు వేల పదకొండులో ఆమె చెప్పింది, తన తమ్ముడు, చెల్లి ఇంకా క్యాంప్ ఎయిటీన్‌లోనే ఉన్నారని.",
    "narration_roman": "Rendu vela padakondulo aame cheppindi, thana thammudu, chelli inkaa camp eighteen lone unnaarani.",
    "chapter": 6,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "two small lit windows in a dark barrack far away in a snowy valley at night",
    "shots": [
@@ -4553,7 +4601,7 @@
       "details": "falling snow, a dark fence line",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "clip": {
       "t0": "two small lit windows glow in a dark barrack far away in a snowy valley.",
       "t1": "snow falls slowly across the dark valley.",
@@ -4572,17 +4620,24 @@
    "narration": "వాళ్ళకి తర్వాత ఏమైంది? మేము వెతికిన ఏ రిపోర్ట్‌లోనూ, ఆ జవాబు దొరకలేదు.",
    "narration_roman": "Vaallaki tharvaatha emaindi? Memu vethikina ye report lonoo, aa javaabu dorakaledu.",
    "chapter": 6,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: iss038e038300",
+   "visual": "two lines of small footprints in fresh snow leading up to a closed iron gate and stopping there",
    "shots": [
     {
-     "search": "iss038e038300",
-     "pick": 1,
-     "sources": [
-      "nasa"
-     ],
-     "motion": "pan_left"
+     "still": {
+      "subject": "two lines of small footprints in fresh snow leading up to a closed iron gate and stopping there",
+      "moment": "no answer yet",
+      "people": "no people visible",
+      "setting": "a remote mountain valley with rows of low grey wooden barracks and a coal mine entrance, a tall wire fence on concrete posts along the ridge",
+      "weather": "cold winter day, light snow",
+      "light": "flat grey winter light, steady to the end",
+      "camera": "low angle, 35 mm lens",
+      "grade": "cold blue-grey, muted, documentary photograph",
+      "details": "falling snow, a dark fence",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
+     },
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 126
@@ -4591,7 +4646,7 @@
    "narration": "మీ ఉద్దేశంలో, ఒకరి తప్పుకి మొత్తం కుటుంబాన్ని శిక్షించడం ఎప్పుడైనా న్యాయమా? కామెంట్‌లో రాయండి.",
    "narration_roman": "Mee uddheshamlo, okari thappuki mottham kutumbaanni shikshinchadam eppudainaa nyaayamaa? Comment lo raayandi.",
    "chapter": 6,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a small clay oil lamp burning on a window sill at night, snow outside the glass",
    "shots": [
@@ -4608,7 +4663,7 @@
       "details": "frost on the glass, a cracked sill",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 127
@@ -4617,7 +4672,7 @@
    "narration": "ఒక్క మాట మాత్రం గుర్తుపెట్టుకోండి. ఒకరి తప్పు, వాళ్ళదే. వాళ్ళ మనవళ్ళది కాదు.",
    "narration_roman": "Okka maata maathram gurthupettukondi. Okari thappu, vaalladhe. Vaalla manavalladi kaadu.",
    "chapter": 6,
-   "search": "iss038e038300",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
    "visual": "a mountain valley at dawn, mist slowly lifting off a river, warm light on the far hills",
    "shots": [
@@ -4634,7 +4689,7 @@
       "details": "bare trees, a thin path",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "clip": {
       "t0": "a mountain valley at dawn with mist lying on a river.",
       "t1": "the mist lifts slowly off the water.",
@@ -4653,17 +4708,24 @@
    "narration": "ప్రపంచం దాచిన ఇలాంటి నిజమైన కథల కోసం, మన ఛానెల్‌ని సబ్‌స్క్రైబ్ చేసుకోండి.",
    "narration_roman": "Prapancham daachina ilaanti nijamaina kathala kosam, mana channel ni subscribe chesukondi.",
    "chapter": 6,
-   "search": "GSFC_20171208_Archive_e001639",
+   "search": "File:Korean Peninsula at night from space.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: GSFC_20171208_Archive_e001639",
+   "visual": "a small brass oil lamp burning on a wooden desk beside a closed notebook at night",
    "shots": [
     {
-     "search": "GSFC_20171208_Archive_e001639",
-     "pick": 1,
-     "sources": [
-      "nasa"
-     ],
-     "motion": "zoom_out"
+     "still": {
+      "subject": "a small brass oil lamp burning on a wooden desk beside a closed notebook at night",
+      "moment": "more true stories",
+      "people": "no people visible",
+      "setting": "a quiet study in a Telugu home at night",
+      "weather": "soft rain outside",
+      "light": "one warm lamp flame",
+      "camera": "tight close-up, 85 mm lens",
+      "grade": "warm amber, cosy documentary look",
+      "details": "a window with soft rain, warm light",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, blood, wounds, dead bodies, weapons, chains, portraits, posters"
+     },
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 129
