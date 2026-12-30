@@ -127,7 +127,8 @@ def mix(items: list[dict]) -> list[dict]:
     for i in wait:
         turn[i["full"]] = turn.get(i["full"], -1) + 1
         keyed.append((turn[i["full"]], -int(i["number"]), i))
-    return done + [i for _, _, i in sorted(keyed, key=lambda k: k[:2])]
+    # "rank" 0 = a rescue, a loss, a person; 2 = an explanation or a description (legends 900-1,300 views, a "how it works" one 98); none = 1
+    return done + [i for _, _, i in sorted(keyed, key=lambda k: (k[2].get("rank", 1), *k[:2]))]
 
 
 def _gh(*args: str) -> str:
