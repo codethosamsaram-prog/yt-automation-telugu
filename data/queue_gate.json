@@ -1,13 +1,5 @@
 [
  {
-  "at": "2026-12-30T12:22+05:30",
-  "file": "boards/queue/lepakshi.json",
-  "branch": "claude/trusting-heisenberg-j9pz8o",
-  "sha": "30dab50cf633fbcb27608a09fc0a44d417e70f78",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-30T12:25+05:30",
   "file": "boards/queue/pataliputra-greek-guest.json",
   "branch": "claude/trusting-heisenberg-j9pz8o",
@@ -329,6 +321,14 @@
   "file": "boards/queue/yaganti.json",
   "branch": "claude/yaganti-two-lines",
   "sha": "3826c501e317eba4bbb908fcdf4d433708f448e6",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T15:22+05:30",
+  "file": "boards/queue/chaya-someswara.json",
+  "branch": "claude/chaya-one-line",
+  "sha": "4a9cb0d99969b10b3091573d10c59d9202e92cd3",
   "result": "merged",
   "problems": []
  }
