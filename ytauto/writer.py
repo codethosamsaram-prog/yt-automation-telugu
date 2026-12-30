@@ -713,6 +713,20 @@ def same_opening(lines: list[str], others: dict[str, list[str]]) -> list[str]:
     return out
 
 
+def lingam_clips(beats: list[dict]) -> list[str]:
+    """AI video clips that draw a Shiva lingam (26 and 30 Dec 2026: the model made a pot of it, twice, with careful words too)."""
+    out = []
+    for i, x in enumerate(beats):
+        for s in x.get("shots") or []:
+            if not s.get("clip") or s.get("clip_from") == "photo":
+                continue
+            still = s.get("still") or {}
+            text = " ".join(str(still.get(k, "")) for k in ("subject", "moment", "setting", "details")) + " " + " ".join(map(str, s["clip"].values()))
+            if re.search(r"\b(?:shiva?[ -]?)?linga?m?s?\b", text, re.I):
+                out.append(f"beat {i}: an AI lingam in a clip turns into a pot; show lamps, the wall, the tower, or a real photo of the lingam")
+    return out
+
+
 def opening_leaks(lines: list[str]) -> list[int]:
     """Beats between ~13 s (the hook ends) and ~90 s (1.95 words a second) that stop the story for facts a stranger does not need yet."""
     out, words = [], 0
@@ -907,5 +921,6 @@ if __name__ == "__main__":
     others = {f.stem: [x.get("narration", "") for x in json.loads(f.read_text(encoding="utf-8"))["beats"][:8]]
               for f in sorted((settings.ROOT / "boards" / "queue").glob("*.json")) if f.stem != Path(args[0]).stem}
     b["warnings"] += same_opening([x["narration"] for x in b["beats"]], others)
+    b["warnings"] += lingam_clips(json.loads(Path(args[0]).read_text(encoding="utf-8"))["beats"])
     for w in b["warnings"]:
         print("warning:", w)
