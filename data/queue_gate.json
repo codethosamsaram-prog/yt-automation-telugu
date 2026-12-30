@@ -1,5 +1,15 @@
 [
  {
+  "at": "2026-12-30T14:32+05:30",
+  "file": "boards/queue/slv3-fall-and-rise.json",
+  "branch": "claude/slv3-fall-and-rise",
+  "sha": "81288d26f50f0434399301b58f16ac879ab560c6",
+  "result": "refused",
+  "problems": [
+   "16 quotes do not stand word for word on their pages (python research/quote_check.py slv3-fall-and-rise)"
+  ]
+ },
+ {
   "at": "2026-12-30T14:39+05:30",
   "file": "boards/queue/british-never-came.json",
   "branch": "claude/openings-not-alike",
@@ -313,18 +323,10 @@
   "problems": []
  },
  {
-  "at": "2026-12-30T15:29+05:30",
-  "file": "boards/queue/alien-planet-k2-18b.json",
-  "branch": "claude/planet-two-settings",
-  "sha": "faf61c8e9c0de46043549ab254447ef53a633928",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-30T15:31+05:30",
-  "file": "boards/queue/pataliputra-greek-guest.json",
-  "branch": "claude/planet-two-settings",
-  "sha": "4ac0def10aafd58d359d0cffbc1e96aed5d91c3a",
+  "file": "boards/queue/mangalyaan-sleeping-engine.json",
+  "branch": "claude/mangalyaan-burn-minutes",
+  "sha": "ad2530d53ab9b4e0bec8261ca7a4d15817a10b96",
   "result": "merged",
   "problems": []
  }
