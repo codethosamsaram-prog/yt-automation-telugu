@@ -174,6 +174,10 @@
   {
    "title": "Arab News: East India Company which once owned India now owned by Indian",
    "url": "https://www.arabnews.com/node/1730776"
+  },
+  {
+   "title": "The London Gazette, 22 October 2025: The East India Company Lifestyle Limited, winding-up",
+   "url": "https://www.thegazette.co.uk/notice/4984497"
   }
  ],
  "comment": "బ్రిటిష్ వాళ్ళు రాకపోతే ఇండియా ఒకే దేశంగా ఉండేదా, ఎన్నో దేశాలుగా ఉండేదా? మీ ఊహ కామెంట్‌లో రాయండి.",
@@ -231,7 +235,7 @@
    "quote": "By the end of the day Clive was in a position to rout the Nawab’s disheartened forces, inflicting over 500 casualties for the loss of only 22 men killed and 50 wounded."
   },
   {
-   "claim": "Plassey led to the Company becoming the greatest economic and military power in India; the Company conquered Bengal in 1757, took Madras and Bombay by 1803 and the Punjab in 1848.",
+   "claim": "Plassey led to the Company becoming the greatest economic and military power in India; the Company conquered Bengal in 1757, took Madras and Bombay by 1803 and annexed the Punjab on 29 March 1849.",
    "beats": [
     6,
     51,
@@ -242,9 +246,10 @@
    "sources": [
     "https://www.stat.berkeley.edu/~aldous/157/Papers/world_economy.pdf",
     "https://archive.org/details/maddison-the-world-economy-a-millennial",
-    "https://www.nam.ac.uk/explore/battle-plassey"
+    "https://www.nam.ac.uk/explore/battle-plassey",
+    "https://www.nam.ac.uk/explore/second-sikh-war"
    ],
-   "quote": "They conquered the Moghul province of Bengal in 1757, took over the provinces of Madras and Bombay in 1803, and seized the Punjab from the Sikhs in 1848."
+   "quote": "The Punjab and the North-West Frontier were both annexed by the British Empire on 29 March 1849."
   },
   {
    "claim": "On 31 December 1600 Queen Elizabeth I granted a charter to the London merchants trading to the East Indies, to break the Dutch monopoly of the spice trade; the Company was formed by royal charter in 1600.",
@@ -512,8 +517,7 @@
     120,
     121,
     122,
-    123,
-    124
+    123
    ],
    "status": "fact",
    "sources": [
@@ -521,6 +525,18 @@
     "https://www.arabnews.com/node/1730776"
    ],
    "quote": "Born in 1961 in a family of diamond traders, he graduated from Sydenham College in Mumbai and was part of the executive education programme at IIMA in 1984 on family businesses."
+  },
+  {
+   "claim": "The company that ran the shop at 97 New Bond Street, London (The East India Company Lifestyle Limited, director Sanjiv Mehta) passed a resolution on 17 October 2025 to be wound up. Whether the brand itself goes on is open: the script only says the shop's company closed.",
+   "beats": [
+    124
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.thegazette.co.uk/notice/4984497",
+    "https://thefederal.com/category/business/east-india-company-shuts-down-again-231737", "https://find-and-update.company-information.service.gov.uk/company/04068868/insolvency"
+   ],
+   "quote": "THAT the Company be wound up voluntarily"
   }
  ],
  "shorts": [
@@ -546,7 +562,7 @@
    "from": 119,
    "to": 124,
    "title": "ఈస్ట్ ఇండియా కంపెనీని కొన్న ఇండియన్! | East India Company Telugu",
-   "comment": "ఈ ట్విస్ట్ మీకు ముందే తెలుసా?"
+   "comment": "ఇండియాని ఏలిన ఆ పేరుని, మళ్ళీ ఎవరైనా బతికిస్తారా? మీరేమంటారు?"
   }
  ],
  "beats": [
@@ -1871,8 +1887,8 @@
    "visual": "real archive picture: File:Fort St. George, Chennai.jpg#40"
   },
   {
-   "narration": "సెవెంటీన్ ఫిఫ్టీ సెవెన్‌లో బెంగాల్. ఎయిటీన్ ఓ త్రీ నాటికి మద్రాస్, బొంబాయి. ఎయిటీన్ ఫార్టీ ఎయిట్‌లో పంజాబ్.",
-   "narration_roman": "Seventeen fifty seven lo Bengal. Eighteen o three naatiki Madras, Bombay. Eighteen forty eight lo Punjab.",
+   "narration": "సెవెంటీన్ ఫిఫ్టీ సెవెన్‌లో బెంగాల్. ఎయిటీన్ ఓ త్రీ నాటికి మద్రాస్, బొంబాయి. ఎయిటీన్ ఫార్టీ నైన్‌లో పంజాబ్.",
+   "narration_roman": "Seventeen fifty seven lo Bengal. Eighteen o three naatiki Madras, Bombay. Eighteen forty nine lo Punjab.",
    "chapter": 3,
    "visual_type": "ai_image",
    "search": "File:Fort St. George, Chennai.jpg",
@@ -1909,7 +1925,7 @@
         75.85,
         30.9
        ],
-       "label": "PUNJAB 1848",
+       "label": "PUNJAB 1849",
        "at": 5.0
       }
      ],
@@ -3571,8 +3587,8 @@
    "seed_beat": 118
   },
   {
-   "narration": "ఆయన మాట ఇది. ఒకప్పుడు ఇండియాని సొంతం చేసుకున్న కంపెనీని, ఇప్పుడు ఒక ఇండియన్ సొంతం చేసుకున్నాడు.",
-   "narration_roman": "Aayana maata idhi. Okappudu India ni sontham chesukunna company ni, ippudu oka Indian sontham chesukunnaadu.",
+   "narration": "అప్పట్లో ఆయన అన్న మాట ఇది. ఒకప్పుడు ఇండియాని సొంతం చేసుకున్న కంపెనీ, ఇప్పుడు ఒక ఇండియన్ సొంతం.",
+   "narration_roman": "Appatlo aayana anna maata idhi. Okappudu India ni sontham chesukunna company, ippudu oka Indian sontham.",
    "chapter": 6,
    "visual_type": "ai_image",
    "search": "File:Plassey Monument.jpg",
@@ -3632,23 +3648,28 @@
    "seed_beat": 120
   },
   {
-   "narration": "మిరియాల కోసం వచ్చిన పేరు, చివరికి మళ్ళీ టీ, మసాలా డబ్బాల మీదే మిగిలింది. ఎంత విచిత్రం కదా?",
-   "narration_roman": "Miriyaala kosam vachina peru, chivariki mallii tea, masaalaa dabbaala meedhe migilindhi. Entha vichithram kadhaa?",
+   "narration": "కానీ ట్వెంటీ ట్వెంటీ ఫైవ్‌లో, ఆ షాప్ నడిపిన కంపెనీ కూడా మూతపడింది. ఆ పేరు మళ్ళీ లేస్తుందా?",
+   "narration_roman": "Kaani twenty twenty five lo, aa shop nadipina company kudaa moothapadindhi. Aa peru mallii lesthundhaa?",
    "chapter": 6,
    "visual_type": "ai_image",
    "search": "File:Microcosm of London Plate 045 - India House, the Sale Room.jpg#13",
-   "shots": [
-    {
-     "search": "File:Microcosm of London Plate 045 - India House, the Sale Room.jpg#13",
-     "pick": 1,
-     "sources": [
-      "wikimedia"
+   "visual": "document graphic scene",
+   "seed_beat": 121,
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "THE EAST INDIA COMPANY LIFESTYLE LIMITED: Resolutions for Winding-up",
+     "source": "The London Gazette, 22 October 2025: https://www.thegazette.co.uk/notice/4984497",
+     "headline": "CLOSED AGAIN, 2025",
+     "paragraphs": [
+      "Notice is hereby given that the following resolution was passed on 17 October 2025 as a special resolution:",
+      "\"THAT the Company be wound up voluntarily\""
      ],
-     "motion": "zoom_out"
+     "highlight": [
+      "\"THAT the Company be wound up voluntarily\""
+     ]
     }
-   ],
-   "visual": "real archive picture: File:Microcosm of London Plate 045 - India House, the Sale Room.jpg#13",
-   "seed_beat": 121
+   }
   },
   {
    "narration": "జరిగినదాన్ని మార్చలేం. కానీ నిజంగా ఏం జరిగిందో తెలుసుకోవడం, మన చేతుల్లోనే ఉంది.",
