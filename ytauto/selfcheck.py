@@ -498,6 +498,9 @@ def main() -> int:
     _o = {"x": ["నమ్మడం కష్టమే... రండి, కలిసి చూద్దాం."]}
     if len(writer.same_opening(["ఒక రాజు కథ.", "నమ్మడం కష్టమే. కొత్త మాట ఇది."], _o)) != 1 or writer.same_opening(["ఒక రాజు కథ ఇది.", "రండి."], _o):
         bad.append("writer.same_opening: misses a repeated opening line, or flags a new one")
+    _lg = lambda w, **k: {"shots": [{"still": {"subject": w}, "clip": {"t0": "a flame sways"}, **k}]}   # noqa: E731
+    if len(writer.lingam_clips([_lg("a dark stone linga"), _lg("a Shivalingam"), _lg("lingering smoke"), _lg("a linga", clip_from="photo"), {"shots": [{"still": {"subject": "a linga"}}]}])) != 2:
+        bad.append("writer.lingam_clips: misses an AI lingam in a clip, or flags a photo, a still or another word")
     _bs, _x = [{"narration": c} for c in "abcdefgh"], {"first": "c", "last": "e", "title": "t"}
     _n1 = datetime(2026, 12, 29, 17, 0, tzinfo=settings.TZ)
     _s1 = extra.free_slot([], _n1)
