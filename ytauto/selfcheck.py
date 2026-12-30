@@ -361,6 +361,12 @@ def main() -> int:
     if _pk.slugs() != ["z", "a"]:
         bad.append("picks.slugs forgets the order the owner chose")
     _pk.items, _pk.boards = _keep
+    _ch, _pk.choices = _pk.choices, lambda: {"d1": {"picks": [], "custom": "", "notes": " a planet "}, "d2": {"picks": [{"id": "x"}], "notes": "short"}, "d3": {"custom": "T", "notes": "n"}, "d4": {}}
+    try:
+        if [(v.get("custom"), v["notes"]) for v in _pk.items().values()] != [("a planet", ""), (None, "short"), ("T", "n")]:
+            bad.append("picks.items: a note without a topic is lost, or a note became a topic of its own")
+    finally:
+        _pk.choices = _ch
     _tk = [{"id": f"{k}{n}", "kind": k, "offered": []} for k in "abc" for n in range(4)]
     if [x["id"] for x in _pk.choose(_tk, set(), 3, score={"a2": 90, "b3": 80, "c0": 10, "c1": 70})] != ["a2", "b3", "c1"]:
         bad.append("picks.choose does not put the best learned topic of a kind first")
@@ -489,6 +495,8 @@ def main() -> int:
         bad.append("extra.new_items: takes a wrong moment, one twice, or one of a video that is not public")
     if [i["n"] for i in extra.mix([{"full": f, "number": m, "n": n} for f, m, n in (("a", "1", 1), ("a", "1", 2), ("b", "2", 3), ("b", "2", 4))])] != [3, 1, 4, 2]:
         bad.append("extra.mix: two of one video in a row")
+    if [i["n"] for i in extra.mix([{"full": "a", "number": "1", "n": n, **r} for n, r in ((1, {"rank": 2}), (2, {}), (3, {"rank": 0}))])] != [3, 2, 1]:
+        bad.append("extra.mix: the strongest moments do not come first")
     if any(not {"title", "number", "run", "full", "first", "last"} <= set(i) or len(extra.hook(i["title"])) > 60 for i in extra.load()):
         bad.append("data/extra_shorts.json has an incomplete entry")
     from ytauto import captions, translate   # an "en" title hid the Telugu one from English phones (2026-12-23)

@@ -88,8 +88,10 @@ def items() -> dict[str, dict]:
     for d, c in choices().items():
         for t in c.get("picks") or []:
             out[f"{d}:{t['id']}"] = {"topic": t, "notes": " ".join(x for x in (t.get("notes"), c.get("notes")) if x)}
-        if c.get("custom"):
-            out[f"{d}:own-{hashlib.sha1(c['custom'].encode()).hexdigest()[:8]}"] = {"custom": c["custom"], "notes": c.get("notes", "")}
+        # 2026-12-30: "aliens planet that scientists identified" typed into the notes box, with no topic ticked, was dropped without a word
+        own, notes = (c["custom"], c.get("notes", "")) if c.get("custom") else ("" if c.get("picks") else (c.get("notes") or "").strip(), "")
+        if own:
+            out[f"{d}:own-{hashlib.sha1(own.encode()).hexdigest()[:8]}"] = {"custom": own, "notes": " ".join(x for x in (notes, c.get("own_notes")) if x)}
     return out
 
 
