@@ -495,6 +495,9 @@ def main() -> int:
     if [g and g["video_id"] for g in got] != ["h1", "x", "h2", "h1", "x", None, None, "x"]:
         bad.append("facebook.pick: the daily older hit breaks the rules")
     from ytauto import extra   # extra Shorts: found by their words, six hours a day that the daily Shorts never use
+    _o = {"x": ["నమ్మడం కష్టమే... రండి, కలిసి చూద్దాం."]}
+    if len(writer.same_opening(["ఒక రాజు కథ.", "నమ్మడం కష్టమే. కొత్త మాట ఇది."], _o)) != 1 or writer.same_opening(["ఒక రాజు కథ ఇది.", "రండి."], _o):
+        bad.append("writer.same_opening: misses a repeated opening line, or flags a new one")
     _bs, _x = [{"narration": c} for c in "abcdefgh"], {"first": "c", "last": "e", "title": "t"}
     _n1 = datetime(2026, 12, 29, 17, 0, tzinfo=settings.TZ)
     _s1 = extra.free_slot([], _n1)
