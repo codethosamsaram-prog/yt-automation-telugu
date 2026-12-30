@@ -881,6 +881,10 @@ if __name__ == "__main__":
     if not mins and not any(x.get("cta") for x in b["beats"]):   # owner 2026-12-23: in every video
         print(f"INVALID: the mid-video subscribe request is missing: run python -m ytauto.cta {args[0]}")
         sys.exit(1)
+    asks = {i for i, x in enumerate(b["beats"]) if x.get("cta")}   # 2026-12-30: an extra Short began on the subscribe request
+    if hit := [s["title"] for s in (b.get("shorts") or []) + (b.get("more_shorts") or []) if asks & set(range(s["from"], s["to"] + 1))]:
+        print(f"INVALID: a Short runs over the mid-video request (beats {min(asks)}-{max(asks)}): " + "; ".join(hit))
+        sys.exit(1)
     print(f"OK: {len(b['beats'])} beats, {b['est_words']} words, visuals {b['visual_counts']}")
     if not mins and not any(x.get("cta") and "వాట్సాప్" in x["narration"] for x in b["beats"]):   # owner 2026-12-25
         print(f"warning: the line about sharing in stories is missing: run python -m ytauto.cta {args[0]}")
