@@ -264,6 +264,9 @@ pool `id` (`data/picks/pool.json`; the text there is a lead, never proof):
 - **The word "Telugu" stands in the English half of every `title`** ("... | Konark Sun Temple Magnet Mystery Telugu"): measured
   2026-12-23, people search "<name> telugu" and our titles without it were not found. YouTube gets no separate English title
   (`ytauto/captions.py`): it hid the Telugu hook from everyone whose phone is in English.
+- **Ask YouTube before you fix the title (2026-12-30):** `python -m ytauto.promote suggest "abdul kalam telugu" "slv3 telugu"` prints what people really type. Try 3-5 names of the story (the person, the place,
+  the event) and put the one with real suggestions in the English half. Found that day: nobody types "slv3 telugu" or "megasthenes pataliputra", many type "abdul kalam telugu story" and "chandragupta maurya
+  telugu story". Only a name the video is really about; a word whose suggestions are all films or songs does not count.
 - Every new board has `"search_te"`: the words Telugu people type into Google for this story, max 60 letters, the name first
   (e.g. "గండికోట చరిత్ర, రహస్యం"). Our website's page is titled with it (`ytauto/site.py`,
   telugu-hidden-knowledge.vercel.app); only words the story really answers.
