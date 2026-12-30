@@ -412,6 +412,10 @@ def main() -> int:
         bad.append("enhance.file_queries does not find the place in a photo's file name")
     if _eh.file_queries("File:Gandikota Fort Cuddapah Andhra Pradesh PIC 0044.JPG", {"Gandikota": 20, "Pradesh": 20}) != ["Gandikota"]:
         bad.append("enhance.file_queries searches a whole file name as video")
+    from . import prompts as _pr   # 2026-12-30: temples stood under a space telescope, the prompt itself named them
+    _sf = {k: "x" for k in ("subject", "moment", "people", "weather", "light", "camera", "grade", "details")}
+    if "temple" in _pr.still({**_sf, "setting": "deep space beside a small red star"}).lower() or "gopuram" not in _pr.still({**_sf, "setting": "a village"}):
+        bad.append("prompts.still names temples in a space picture (or no longer guards temple pictures)")
     from . import topic_model as _tm
     import numpy as _np
     _r = _np.random.default_rng(0)
