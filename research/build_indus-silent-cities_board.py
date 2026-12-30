@@ -25,6 +25,7 @@ SRC = {
     "natgeo": "https://www.nationalgeographic.com/history/article/mohenjo-daro",
     "hssc": "https://www.nature.com/articles/s41599-023-02320-7",
     "scroll": "https://scroll.in/latest/1077596/tamil-nadu-announces-1-million-prize-for-deciphering-indus-valley-civilisation-script",
+    "tribune_prize": "https://www.tribuneindia.com/news/stalin-announces-1-mn-prize-for-deciphering-indus-valley-script",
     "smithsonian": "https://www.smithsonianmag.com/smart-news/officials-are-offering-1-million-to-anyone-who-can-decode-this-ancient-script-180985922/",
     "nindia": "https://www.nature.com/articles/nindia.2019.121",
     "sciencedaily": "https://www.sciencedaily.com/releases/2019/09/190905145348.htm",
@@ -516,9 +517,9 @@ B("language", "వాళ్ళు ఏ భాష మాట్లాడారో �
       "the seal left unfinished on the table", "an ancient workshop in a brick house, around 2500 BCE",
       light="warm light from a doorway", camera="close-up, 50 mm lens", details="stone chips, bronze graver, clay lamp",
       avoid="readable writing, people")])
-B("100tries", "గత వంద ఏళ్ళలో, వందకు పైగా ప్రయత్నాలు జరిగాయి.",
-  "Gatha vandha ellalo, vandhaku paigaa prayathnaalu jarigaayi.", 3,
-  [ph("kolkata", 30, motion="zoom_in")], callout="100+ ATTEMPTS")
+B("100tries", "వంద ఏళ్ళు దాటింది. ఎంతో మంది ఎన్నో రకాలుగా ప్రయత్నించారు.",
+  "Vandha ellu dhaatindhi. Entho mandhi enno rakaalugaa prayathninchaaru.", 3,
+  [ph("kolkata", 30, motion="zoom_in")], callout="100 YEARS UNREAD")
 B("experts", "ఆర్కియాలజిస్టులు, భాషా నిపుణులు, కంప్యూటర్ ఎక్స్‌పర్ట్స్... అందరికీ చుక్కలు కనిపించాయి.",
   "Archaeologistlu, bhaashaa nipunulu, computer experts... andharikee chukkalu kanipinchaayi.", 3,
   [ai("a dim study table covered with photographs of small square seals, a notebook full of sketched signs and a laptop",
@@ -527,10 +528,11 @@ B("experts", "ఆర్కియాలజిస్టులు, భాషా న
       avoid="readable screen text, people")])
 B("prize_doc", "ట్వంటీ ట్వంటీ ఫైవ్ లో, తమిళనాడు ప్రభుత్వం ఒక ఆఫర్ ప్రకటించింది.",
   "Twenty twenty five lo, Tamil Nadu prabhuthvam oka offer prakatinchindhi.", 3,
-  scene=doc("Tamil Nadu announces $1 million prize for deciphering Indus Valley Civilisation script",
-            SRC["scroll"], "$1 MILLION PRIZE",
-            ["However, the Indus script used by the civilisation has not been deciphered."],
-            ["has not been deciphered."], style="news", outlet="Scroll", date="5 Jan 2025"), search=F["script"])
+  scene=doc("Stalin announces $1 mn prize for deciphering Indus Valley script",
+            SRC["tribune_prize"], "$1 MILLION PRIZE",
+            ["This announcement was made during the inaugural ceremony of the International Seminar on the Centenary of the Discovery of the Indus Valley Civilisation, held at the Government Museum at Egmore on Sunday."],
+            ["International Seminar on the Centenary of the Discovery of the Indus Valley Civilisation"],
+            style="news", outlet="The Tribune", date="6 Jan 2025"), search=F["script"])
 B("million", "ఈ రాతని చదివి చూపిస్తే, ఒక మిలియన్ డాలర్లు. అంటే, దాదాపు ఎనిమిదిన్నర కోట్ల రూపాయలు.",
   "Ee raathani chadhivi choopisthe, oka million dollarlu. Ante, dhaadhaapu enimidhinnara kotla roopaayalu.", 3,
   [ph("unicorn", 70, motion="zoom_out")], callout="$1 MILLION")
@@ -844,10 +846,10 @@ CLAIMS = [
      "beats": k("noone", "tiny", "five", "animal", "ten", "hssc_doc", "bilingual", "rosetta", "language"), "status": "fact",
      "sources": [SRC["hssc"], SRC["scroll"]],
      "quote": "the briefness of ISC inscriptions (average length around five signs, less than 50 inscription-lines contain ten or more signs); uncertainties about ISC’s underlying language(s)"},
-    {"claim": "In January 2025 the Tamil Nadu government announced a $1 million (about Rs 8.5 crore) prize for deciphering the Indus script; more than 100 attempts over a century have failed and the script is still unread.",
+    {"claim": "In January 2025, at the seminar marking 100 years since the discovery of the Indus civilisation, the Tamil Nadu Chief Minister announced a $1 million (about Rs 8.5 crore) prize for deciphering the Indus script; a century of attempts by archaeologists, linguists and computer experts has not deciphered it.",
      "beats": k("100tries", "experts", "prize_doc", "million", "open"), "status": "fact",
-     "sources": [SRC["scroll"], SRC["smithsonian"]],
-     "quote": "In the past century, more than 100 attempts have been made by archaeologists, epigraphists, linguists, historians, scientists and others to decipher the script."},
+     "sources": [SRC["tribune_prize"], SRC["smithsonian"], SRC["scroll"]],
+     "quote": "Tamil Nadu Chief Minister MK Stalin has announced a prize of one million US dollars for archaeologists who can decipher and provide a coherent understanding of the Indus Valley Civilisation scirpt."},
     {"claim": "The Harappa mounds were dug for railway ballast (from 1856); Cunningham wrote that their bricks sufficed for about 100 miles of the Lahore and Multan Railway and that contractors had cleared the surface.",
      "beats": k("ballast", "mound", "dug", "harappa", "100mi", "warangal", "cunning_doc", "cleared", "sketches"), "status": "fact",
      "sources": [SRC["cunningham"], SRC["doam_har"]],
@@ -988,7 +990,7 @@ board = {
         "big": [["INDUS", "yellow"], [" SCRIPT", "white"]],
         "label": "ఈ రాత ఎవరిది?",
         "tag": "MOHENJO-DARO | 2500 BCE",
-        "chips": [["100+", "ATTEMPTS FAILED"], ["$1M", "PRIZE, 2025"]],
+        "chips": [["100 YRS", "STILL UNREAD"], ["$1M", "PRIZE, 2025"]],
         "photos": [
             {"search": F["seals"], "title_has": "IndusValleySeals", "caption": "REAL: INDUS SEALS"},
             {"search": F["sign"], "title_has": "Ten Indus Scripts", "caption": "REAL: DHOLAVIRA SIGNS"},

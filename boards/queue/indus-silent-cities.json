@@ -38,8 +38,8 @@
   "tag": "MOHENJO-DARO | 2500 BCE",
   "chips": [
    [
-    "100+",
-    "ATTEMPTS FAILED"
+    "100 YRS",
+    "STILL UNREAD"
    ],
    [
     "$1M",
@@ -193,7 +193,7 @@
    "quote": "the briefness of ISC inscriptions (average length around five signs, less than 50 inscription-lines contain ten or more signs); uncertainties about ISC’s underlying language(s)"
   },
   {
-   "claim": "In January 2025 the Tamil Nadu government announced a $1 million (about Rs 8.5 crore) prize for deciphering the Indus script; more than 100 attempts over a century have failed and the script is still unread.",
+   "claim": "In January 2025, at the seminar marking 100 years since the discovery of the Indus civilisation, the Tamil Nadu Chief Minister announced a $1 million (about Rs 8.5 crore) prize for deciphering the Indus script; a century of attempts by archaeologists, linguists and computer experts has not deciphered it.",
    "beats": [
     71,
     72,
@@ -203,10 +203,11 @@
    ],
    "status": "fact",
    "sources": [
-    "https://scroll.in/latest/1077596/tamil-nadu-announces-1-million-prize-for-deciphering-indus-valley-civilisation-script",
-    "https://www.smithsonianmag.com/smart-news/officials-are-offering-1-million-to-anyone-who-can-decode-this-ancient-script-180985922/"
+    "https://www.tribuneindia.com/news/stalin-announces-1-mn-prize-for-deciphering-indus-valley-script",
+    "https://www.smithsonianmag.com/smart-news/officials-are-offering-1-million-to-anyone-who-can-decode-this-ancient-script-180985922/",
+    "https://scroll.in/latest/1077596/tamil-nadu-announces-1-million-prize-for-deciphering-indus-valley-civilisation-script"
    ],
-   "quote": "In the past century, more than 100 attempts have been made by archaeologists, epigraphists, linguists, historians, scientists and others to decipher the script."
+   "quote": "Tamil Nadu Chief Minister MK Stalin has announced a prize of one million US dollars for archaeologists who can decipher and provide a coherent understanding of the Indus Valley Civilisation scirpt."
   },
   {
    "claim": "The Harappa mounds were dug for railway ballast (from 1856); Cunningham wrote that their bricks sufficed for about 100 miles of the Lahore and Multan Railway and that contractors had cleared the surface.",
@@ -2462,8 +2463,8 @@
    "search": "Mohenjo-daro ruins"
   },
   {
-   "narration": "గత వంద ఏళ్ళలో, వందకు పైగా ప్రయత్నాలు జరిగాయి.",
-   "narration_roman": "Gatha vandha ellalo, vandhaku paigaa prayathnaalu jarigaayi.",
+   "narration": "వంద ఏళ్ళు దాటింది. ఎంతో మంది ఎన్నో రకాలుగా ప్రయత్నించారు.",
+   "narration_roman": "Vandha ellu dhaatindhi. Entho mandhi enno rakaalugaa prayathninchaaru.",
    "chapter": 3,
    "visual_type": "ai_image",
    "shots": [
@@ -2478,7 +2479,7 @@
    ],
    "visual": "real archive picture: File:Seal, 3rd-2nd Millennium BCE Mohenjodaro Harappa, Indian Museum Kolkata.jpg#30",
    "search": "File:Seal, 3rd-2nd Millennium BCE Mohenjodaro Harappa, Indian Museum Kolkata.jpg",
-   "callout": "100+ ATTEMPTS"
+   "callout": "100 YEARS UNREAD"
   },
   {
    "narration": "ఆర్కియాలజిస్టులు, భాషా నిపుణులు, కంప్యూటర్ ఎక్స్‌పర్ట్స్... అందరికీ చుక్కలు కనిపించాయి.",
@@ -2513,18 +2514,18 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "Tamil Nadu announces $1 million prize for deciphering Indus Valley Civilisation script",
-     "source": "https://scroll.in/latest/1077596/tamil-nadu-announces-1-million-prize-for-deciphering-indus-valley-civilisation-script",
+     "title": "Stalin announces $1 mn prize for deciphering Indus Valley script",
+     "source": "https://www.tribuneindia.com/news/stalin-announces-1-mn-prize-for-deciphering-indus-valley-script",
      "headline": "$1 MILLION PRIZE",
      "paragraphs": [
-      "However, the Indus script used by the civilisation has not been deciphered."
+      "This announcement was made during the inaugural ceremony of the International Seminar on the Centenary of the Discovery of the Indus Valley Civilisation, held at the Government Museum at Egmore on Sunday."
      ],
      "highlight": [
-      "has not been deciphered."
+      "International Seminar on the Centenary of the Discovery of the Indus Valley Civilisation"
      ],
      "style": "news",
-     "outlet": "Scroll",
-     "date": "5 Jan 2025"
+     "outlet": "The Tribune",
+     "date": "6 Jan 2025"
     }
    },
    "visual": "document graphic scene",
