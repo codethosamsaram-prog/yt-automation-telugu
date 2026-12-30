@@ -413,5 +413,67 @@
    "wrong picture in short_2.mp4 at 17.0 s (unrelated): The image shows ancient palm-leaf manuscripts, which has nothing to do with a 1971 bank fraud case in Delhi."
   ],
   "looks": 1
+ },
+ "c0duEhgJc48": {
+  "title": "ఒక్క ఫోన్ కాల్... బ్యాంకు నుంచి 60 లక్షలు మాయం! | Nagarwala Case 1971 Telugu",
+  "topic": "Nagarwala case 1971: the Rs 60 lakh phone call",
+  "board": "boards/2026-12-28.json",
+  "run": "52737469873",
+  "number": "63",
+  "shorts": [
+   "BsyrvYa3IQk",
+   "KUNH141hNfU",
+   "uvVmv1PWJfQ",
+   "SVyfAXLRcJw"
+  ],
+  "comment": "ఒక్క ఫోన్ కాల్‌కి అరవై లక్షలు... ఆ ఫోన్ నిజంగా ఎవరు చేశారని మీరు అనుకుంటున్నారు?",
+  "score": 73.0,
+  "wrong_pictures": [
+   {
+    "file": "final_video.mp4",
+    "sec": 108.8,
+    "line": "story scene, narration \"Madhyaahnam pannendunnaraki, aayana currency chest nunchi aravai lakshalu bayatiki theesaaru.\"",
+    "kind": "broken",
+    "why": "The person standing near the vault has a heavily distorted, melted body and head due to AI generation artifacts."
+   },
+   {
+    "file": "final_video.mp4",
+    "sec": 139.6,
+    "line": "story scene, narration \"Sardar Patel Marg dhaggara, dabbu pettenu oka taxi loki maarchaaru.\"",
+    "kind": "unrelated",
+    "why": "The image shows the Palmleaf Manuscripts Museum in Kerala, which is unrelated to the Nagarwala case and the scene at Sardar Patel Marg."
+   },
+   {
+    "file": "final_video.mp4",
+    "sec": 158.0,
+    "line": "story scene, narration \"Akkadi nunchi neruga Parliament House ki. Akkada principal secretary Haksar ne kalisaaru.\"",
+    "kind": "unrelated",
+    "why": "The image shows a bundle of palm-leaf manuscripts, which is unrelated to Parliament House and Principal Secretary Haksar."
+   },
+   {
+    "file": "final_video.mp4",
+    "sec": 195.7,
+    "line": "story scene, narration \"Delhi poleesulu city motham jalleda pattaaru. Taxilu, hotellu, sathraalu.\"",
+    "kind": "unrelated",
+    "why": "The image shows open palm-leaf manuscripts, which is unrelated to Delhi police searching the city."
+   },
+   {
+    "file": "final_video.mp4",
+    "sec": 634.8,
+    "line": "story scene, narration \"Charithra dhaachina ilaanti nijamaina kesula kosam, subscribe chesukondi.\"",
+    "kind": "unrelated",
+    "why": "The frame shows modern tourists in shorts under a banyan tree, completely unrelated to the 1971 Nagarwala case or the documentary topic."
+   }
+  ],
+  "checked": "2026-12-30T18:25+05:30",
+  "status": "failed",
+  "problems": [
+   "wrong picture in final_video.mp4 at 108.8 s (broken): The person standing near the vault has a heavily distorted, melted body and head due to AI generation artifacts.",
+   "wrong picture in final_video.mp4 at 139.6 s (unrelated): The image shows the Palmleaf Manuscripts Museum in Kerala, which is unrelated to the Nagarwala case and the scene at Sardar Patel Marg.",
+   "wrong picture in final_video.mp4 at 158.0 s (unrelated): The image shows a bundle of palm-leaf manuscripts, which is unrelated to Parliament House and Principal Secretary Haksar.",
+   "wrong picture in final_video.mp4 at 195.7 s (unrelated): The image shows open palm-leaf manuscripts, which is unrelated to Delhi police searching the city.",
+   "wrong picture in final_video.mp4 at 634.8 s (unrelated): The frame shows modern tourists in shorts under a banyan tree, completely unrelated to the 1971 Nagarwala case or the documentary topic."
+  ],
+  "looks": 1
  }
 }
