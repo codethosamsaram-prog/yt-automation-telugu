@@ -19,7 +19,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from board_dsl import Board, doc, check, geomap  # noqa: E402
+from board_dsl import Board, doc, check, geomap, split  # noqa: E402
 
 SLUG = "nalanda-lost-library"
 LIFE = "https://archive.org/details/lifeofhuuentsian00sham"
@@ -108,8 +108,8 @@ DIG = dict(people="Indian labourers of the 1910s in white dhotis and head cloths
 
 # ---------------- chapter 0: the hook (1235)
 b.look(**NIGHT1235)
-b.beat("h0", "ఒక ముసలి గురువుని భుజాల మీద ఎత్తుకుని, ఒక యువ సన్యాసి పరుగెత్తుతున్నాడు.",
-       "Oka musali guruvuni bhujaala meedha etthukuni, oka yuva sanyaasi parugetthuthunnaadu.", 0,
+b.beat("h0", "ఒక యువ సన్యాసి పరుగెత్తుతున్నాడు. భుజాల మీద ఒక ముసలి గురువు.",
+       "Oka yuva sanyaasi parugetthuthunnaadu. Bhujaala meedha oka musali guruvu.", 0,
        [b.ai("a young monk in a dark maroon robe walking fast between broken red-brick walls with a very old monk in a saffron robe on his back, both seen from behind",
              "the young monk hurries away down a ruined brick corridor", "dust hanging in the air, broken bricks on the ground, a cloth bag on his shoulder",
              cam="slow tracking view from behind, 35 mm lens", label="NALANDA, 1235",
@@ -117,22 +117,22 @@ b.beat("h0", "ఒక ముసలి గురువుని భుజాల �
                    "he keeps walking slowly, dust drifts in the still air.", "he walks on, the light stays steady to the end.",
                    "camera follows slowly from behind", "slow walking steps, drifting dust", "quiet footsteps, distant birds"),
              hero=True, frm="still")])
-b.beat("h1", "ఆ గురువు వయసు తొంభై ఏళ్ళు దాటింది. చుట్టూ పాడుబడిన ఎర్ర ఇటుకల గదులు.",
-       "Aa guruvu vayasu thombhai ellu daatindhi. Chuttoo paadubadina erra itukala gadhulu.", 0,
+b.beat("h1", "గురువు వయసు తొంభై ఏళ్ళు దాటింది. చుట్టూ పాడుబడిన ఎర్ర ఇటుకల గదులు.",
+       "Guruvu vayasu thombhai ellu daatindhi. Chuttoo paadubadina erra itukala gadhulu.", 0,
        [b.ai("a very thin old monk's wrinkled hand holding the maroon cloth on a young man's shoulder, close up",
              "the old man holds on tight", "thin wrist, wooden prayer beads, rough maroon cloth", cam="tight close-up, 85 mm lens, shallow depth of field"),
         b.photo(P["ruins40"], cue="పాడుబడిన")])
-b.beat("h2", "ఇది ట్వెల్వ్ థర్టీ ఫైవ్, బీహార్‌లోని నలంద. ఆ యువకుడు టిబెట్ నుంచి వచ్చాడు.",
-       "Idhi twelve thirty five, Biharloni Nalanda. Aa yuvakudu Tibet nunchi vachchaadu.", 0,
-       [b.photo(P["pano"]),
-        b.ai("a young monk in a dark maroon robe with a cloth bag standing small at the end of a ruined brick courtyard, seen from behind",
-             "he looks around the empty courtyard", "weeds between bricks, a dark doorway, a broken stair", cue="టిబెట్")])
 b.beat("h3", "ఈ సంఘటన అతని జీవిత చరిత్రలోనే రాసి ఉంది. మీరే చదవండి.",
        "Ee sanghatana athani jeevitha charithraloney raasi undhi. Meere chadhavandi.", 0,
        scene=doc("Biography of Dharmasvamin (1959)", "G. Roerich (tr.), K. P. Jayaswal Research Institute, Patna 1959, p. 94: " + DHARMA,
                  "NALANDA, 1235",
                  ["While they were staying there, suddenly some three hundred Turushka soldiers appeared, armed and ready for battle."],
                  "suddenly some three hundred Turushka soldiers appeared, armed and ready for battle."), search=P["ruins40"])
+b.beat("h2", "ఇది ట్వెల్వ్ థర్టీ ఫైవ్, బీహార్‌లోని నలంద. ఆ యువకుడు టిబెట్ నుంచి వచ్చాడు.",
+       "Idhi twelve thirty five, Biharloni Nalanda. Aa yuvakudu Tibet nunchi vachchaadu.", 0,
+       [b.photo(P["pano"]),
+        b.ai("a young monk in a dark maroon robe with a cloth bag standing small at the end of a ruined brick courtyard, seen from behind",
+             "he looks around the empty courtyard", "weeds between bricks, a dark doorway, a broken stair", cue="టిబెట్")])
 b.beat("h4", "వాళ్ళ వెనక, ఆయుధాలతో దాదాపు మూడు వందల మంది సైనికులు వెతుకుతున్నారు.",
        "Vaalla venaka, aayudhaalatho dhaadhaapu moodu vandhala mandhi sainikulu vethukuthunnaaru.", 0,
        [b.ai("a line of spear tips and round shields seen far away over a broken brick wall against an evening sky",
@@ -140,8 +140,8 @@ b.beat("h4", "వాళ్ళ వెనక, ఆయుధాలతో దాద�
              label="300 SOLDIERS", te="మూడు వందల సైనికులు")])
 b.beat("h5", "కానీ ఒకప్పుడు ఇదే చోటికి, దూర దేశాల నుంచి చదువుకోవడానికి వచ్చేవాళ్ళు.",
        "Kaani okappudu idhe chotiki, dhoora dheshaala nunchi chadhuvukovadaaniki vachchevaallu.", 0,
-       [b.photo(P["mon3"]), b.ai("a long line of monks in saffron and brown robes walking towards tall red-brick halls on a sunny morning, seen from behind",
-                                  "students arrive at the great monastery", "mango trees, a lotus pond, banners on poles", cue="చదువుకోవడానికి", **OLD)])
+       scene=geomap([([85.4439, 25.1367], "Nalanda", 0.3), ([108.94, 34.34], "Chang'an (China)", 1.4), ([91.17, 29.65], "Tibet", 2.4)],
+                    [([108.94, 34.34], [85.4439, 25.1367], 1.8), ([91.17, 29.65], [85.4439, 25.1367], 2.8)]), search=P["mon3"])
 b.beat("h6", "చైనా నుంచి, టిబెట్ నుంచి కూడా. ఇక్కడ చోటు దొరకడమే ఒక గౌరవం.",
        "China nunchi, Tibet nunchi kooda. Ikkada chotu dhorakadame oka gauravam.", 0,
        [b.photo(P["in3"]), b.photo(P["stupa"], cue="గౌరవం")])
@@ -186,8 +186,8 @@ b.beat("g3", "ఈ రూల్ గురించి, అక్కడ చది�
                  ["the keeper of the gate proposes some hard questions; many are unable to answer, and retire.",
                   "those who fail compared with those who succeed are as seven or eight to ten."],
                  "those who fail compared with those who succeed are as seven or eight to ten."), search=P["stairs"])
-b.beat("g4", "బయటి నుంచి వచ్చిన పదిమందిలో, ఏడెనిమిది మంది ఫెయిల్ అయ్యేవాళ్ళు.",
-       "Bayati nunchi vachchina padhimandhilo, edenimidhi mandhi fail ayyevaallu.", 1,
+b.beat("g4", "బయటి నుంచి వచ్చిన పదిమందిలో, ఏడెనిమిది మంది ఉత్త చేతులతో వెనక్కి వెళ్ళేవాళ్ళు.",
+       "Bayati nunchi vachchina padhimandhilo, edenimidhi mandhi uttha chethulatho venakki vellevaallu.", 1,
        scene=check("THE GATE EXAM", ("10 వచ్చారు", True, 0.6), ("7-8 వెనక్కి", False, 2.0), ("2-3 లోపలికి", True, 3.4)), search=P["lower"])
 b.beat("g5", "అంటే పది మంది వస్తే, ఇద్దరు ముగ్గురికే లోపలికి ఎంట్రీ.",
        "Ante padhi mandhi vasthe, iddharu mugguriki lopaliki entry.", 1,
@@ -211,9 +211,9 @@ b.beat("g8", "మూడేళ్ళ పాటు ఎడారులు, మం�
              weather="cold windy day, blowing snow", light="flat white daylight", people="one monk in a brown robe, tiny and seen from behind", cue="మంచు")])
 b.beat("g9", "నలంద దగ్గరికి రాగానే, రెండు వందల మంది సన్యాసులు ఎదురొచ్చారు.",
        "Nalanda dhaggariki raagaane, rendu vandhala mandhi sanyaasulu edhurochchaaru.", 1,
-       [b.ai("a crowd of monks in saffron robes walking out along a village road to meet a traveller, seen from behind, umbrellas and banners raised",
-             "two hundred monks come out to receive him", "white parasols, coloured cloth banners, flower garlands", cam="high three-quarter angle, 28 mm lens",
-             label="200 MONKS", te="రెండు వందల సన్యాసులు")])
+       scene=doc("The Life of Hiuen-Tsiang by the Shaman Hwui Li", "tr. Samuel Beal (1911), Book III p. 106: " + LIFE, "THE WELCOME",
+                 ["with two hundred priests and some thousand lay patrons, who surrounded him as he went, recounting his praises, and carrying standards, umbrellas, flowers and perfumes"],
+                 "with two hundred priests and some thousand lay patrons"), search=P["mon3"])
 b.beat("g10", "వెనక వేల మంది జనం. గొడుగులు, జెండాలు, పూలు, సువాసనలతో ఒక పెద్ద ఊరేగింపు.",
        "Venaka vela mandhi janam. Godugulu, jendaalu, poolu, suvaasanalatho oka peddha ooregimpu.", 1,
        [b.film("india festival procession umbrellas", P["mon5"]), b.photo(P["mon1"], cue="ఊరేగింపు")])
@@ -235,12 +235,12 @@ b.beat("d1", "ఆయన్ని చూడగానే, షువాన్‌జ
 b.beat("d2", "గురువు అడిగారు, ఎక్కడి నుంచి వచ్చావు? చైనా నుంచి, యోగశాస్త్రం నేర్చుకోవడానికి.",
        "Guruvu adigaaru, ekkadi nunchi vachchaavu? China nunchi, Yogashaasthram nerchukovadaaniki.", 2,
        [b.photo(P["platform"])])
-b.beat("d3", "ఆ మాట వినగానే, ఆ ముసలి గురువు కళ్ళలో నీళ్ళు తిరిగాయి.",
-       "Aa maata vinagaane, aa musali guruvu kallalo neellu thirigaayi.", 2,
+b.beat("d3", "మాట వినగానే, ముసలి గురువు కళ్ళలో నీళ్ళు తిరిగాయి.",
+       "Maata vinagaane, musali guruvu kallalo neellu thirigaayi.", 2,
        [b.ai("an old man's hand wiping his eye with the edge of a saffron robe, close up, face hidden",
              "tears come to the old teacher", "wrinkled hand, rough cotton cloth, soft lamp light", cam="tight close-up, 85 mm lens, shallow depth of field")])
-b.beat("d4", "ఆయన శిష్యుడు, మూడేళ్ళ కిందటి ఒక కథ అందరి ముందు చెప్పడం మొదలుపెట్టాడు.",
-       "Aayana shishyudu, moodella kindhati oka katha andhari mundhu cheppadam modhalupettaadu.", 2,
+b.beat("d4", "శీలభద్రుడి శిష్యుడు, మూడేళ్ళ కిందటి ఒక కథ అందరి ముందు చెప్పడం మొదలుపెట్టాడు.",
+       "Sheelabhadhrudi shishyudu, moodella kindhati oka katha andhari mundhu cheppadam modhalupettaadu.", 2,
        [b.ai("a grey-haired monk standing and speaking in a hall full of seated monks, seen from behind the rows",
              "the disciple tells the story", "rows of shaven heads, a lamp on a stand"), b.photo(P["in5"])])
 b.beat("d5", "ఇరవై ఏళ్ళకు పైగా, గురువుని ఒక భయంకరమైన కడుపు నొప్పి వేధించింది.",
@@ -253,10 +253,7 @@ b.beat("d6", "నొప్పి తట్టుకోలేక, తిండి
              "he has stopped eating", "a full brass bowl, dust, a lamp burning low", **{**CELL, "people": "no people visible"})])
 b.beat("d7", "ఆ రాత్రి కలలో, బంగారం, స్ఫటికం, వెండి రంగుల్లో ముగ్గురు కనిపించారని కథ.",
        "Aa raathri kalalo, bangaaram, sphatikam, vendi rangullo mugguru kanipinchaarani katha.", 2,
-       [b.ai("three tall figures in shining gold, crystal-clear and silver robes standing in soft mist at the foot of a sleeping mat, seen from far behind, faces hidden",
-             "the dream of the three", "soft mist on the floor, a lamp burning low", cam="medium shot, 35 mm lens, eye level",
-             **{**CELL, "people": "three tall figures in gold, clear crystal and silver robes, faces hidden in mist, and one old monk asleep"},
-             label="A DREAM", te="ఒక కల")])
+       scene=check("THE DREAM (A STORY)", ("బంగారం రంగు", True, 1.6), ("స్ఫటికం రంగు", True, 2.4), ("వెండి రంగు", True, 3.2)), search=P["medit"])
 b.beat("d8", "వాళ్ళు చెప్పారట, చైనా నుంచి ఒక సన్యాసి నీ దగ్గర నేర్చుకోవడానికి వస్తున్నాడు.",
        "Vaallu cheppaarata, China nunchi oka sanyaasi nee dhaggara nerchukovadaaniki vasthunnaadu.", 2,
        [b.ai("a tiny figure of a traveller monk walking on a long road towards a far brick monastery at dawn, seen from very far",
@@ -264,8 +261,8 @@ b.beat("d8", "వాళ్ళు చెప్పారట, చైనా ను�
 b.beat("d9", "అతనికి జాగ్రత్తగా నేర్పించు, అప్పుడు నీ నొప్పి తగ్గిపోతుంది అని.",
        "Athaniki jaagratthagaa nerpinchu, appudu nee noppi thaggipothundhi ani.", 2,
        [b.photo(P["medit"])])
-b.beat("d10", "ఆ రోజు నుంచే నొప్పి ఆగిపోయిందని, ఆ శిష్యుడు అందరి ముందు చెప్పాడు.",
-       "Aa roju nunchey noppi aagipoyindhani, aa shishyudu andhari mundhu cheppaadu.", 2,
+b.beat("d10", "అదే రోజు నుంచి నొప్పి ఆగిపోయిందని, ఆ శిష్యుడు అందరి ముందు చెప్పాడు.",
+       "Adhe roju nunchi noppi aagipoyindhani, aa shishyudu andhari mundhu cheppaadu.", 2,
        [b.ai("morning light falling through a doorway onto an old monk sitting up straight on his mat, seen from behind",
              "the pain has gone", "a rolled mat, an empty bowl, dust in the light", **{**CELL, "people": "one very old monk in a saffron robe sitting up, seen from behind", "light": "soft morning light through a doorway"})])
 b.beat("d11", "కల నిజమా కాదా, మనం చెప్పలేం. కానీ ఈ కథ షువాన్‌జాంగ్ జీవిత చరిత్రలోనే ఉంది.",
@@ -283,22 +280,19 @@ b.beat("d13", "కలలో విన్న లెక్క సరిపోయ�
 
 # ---------------- chapter 3: ten thousand under one roof
 b.look(**OLD)
-b.beat("t0", "ఇప్పుడు షువాన్‌జాంగ్‌కి రోజూ ఏం ఇచ్చేవాళ్ళో వింటే, షాక్ అవుతారు.",
-       "Ippudu Xuanzangki rojoo em ichchevaallo vinte, shock avuthaaru.", 3,
+b.beat("t0", "నలందలో షువాన్‌జాంగ్‌కి రోజూ ఏం ఇచ్చేవాళ్ళో, ఒక్కసారి ఊహించండి.",
+       "Nalandalo Xuanzangki rojoo em ichchevaallo, okkasaari oohinchandi.", 3,
        [b.photo(P["fresh"])])
 b.beat("t1", "రోజుకి నూట ఇరవై పండ్లు, ఇరవై వక్కలు, ఇరవై జాజికాయలు, కొంచెం కర్పూరం.",
        "Rojuki noota iravai pandlu, iravai vakkalu, iravai jaajikaayalu, konchem karpooram.", 3,
-       [b.ai("a wide brass tray on a brick floor holding a heap of round yellow fruits, a small pile of areca nuts, nutmegs and a lump of white camphor",
-             "the daily gift for one student", "neatly arranged piles, a banana leaf under them", cam="high angle top view, 35 mm lens",
-             people="no people visible", light="warm morning sun from a doorway", label="120 FRUITS", te="రోజుకి")],
-       callout="120 + 20 + 20", callout_sub="ఒక్క రోజుకి")
+       scene=check("ONE DAY'S GIFT", ("120 పండ్లు", True, 0.8), ("20 వక్కలు", True, 1.8), ("20 జాజికాయలు", True, 2.8), ("కర్పూరం", True, 3.8)), search=P["fresh"])
 b.beat("t2", "ఇంకా మగధలో మాత్రమే పండే, పెద్ద గింజల మహాశాలి బియ్యం.",
        "Inkaa Magadhalo maathrame pande, peddha ginjala Mahaashaali biyyam.", 3,
        [b.film("rice field bihar", P["s15"]),
         b.ai("a heap of long shining cooked rice grains in a clay bowl, close up", "the rare rice", "steam, a banana leaf, a brass spoon",
              cam="tight close-up, 85 mm lens, shallow depth of field", people="no people visible", cue="బియ్యం")])
-b.beat("t3", "ఆ బియ్యం రాజులకీ, పెద్ద పండితులకీ మాత్రమే ఇచ్చేవాళ్ళట.",
-       "Aa biyyam raajulakee, peddha pandithulakee maathrame ichchevaallata.", 3,
+b.beat("t3", "మహాశాలి బియ్యాన్ని రాజులకీ, పెద్ద పండితులకీ మాత్రమే ఇచ్చేవాళ్ళట.",
+       "Mahaashaali biyyaanni raajulakee, peddha pandithulakee maathrame ichchevaallata.", 3,
        [b.photo(P["s20"])])
 b.beat("t4", "నెలకి మూడు కొలతల నూనె, రోజూ వెన్న. తిరగడానికి ఒక ఏనుగు కూడా.",
        "Nelaki moodu kolathala noone, rojoo venna. Thiragadaaniki oka enugu kooda.", 3,
@@ -315,7 +309,7 @@ b.beat("t6", "రాజు దాదాపు వంద గ్రామాల �
              "the villages send food", "clay pots, cane baskets, green paddy", cam="wide establishing shot, 24 mm lens, low angle",
              people="village men in dhotis and women in cotton saris of the 7th century, seen from behind", cue="గ్రామాల")],
        callout="100", callout_sub="గ్రామాలు")
-b.beat("t7", "ఆ ఊళ్ళలో రెండు వందల కుటుంబాలు, రోజూ బియ్యం, వెన్న, పాలు పంపేవి.",
+b.beat("t7", "ఆ ఊళ్ళలోని రెండు వందల కుటుంబాలు, రోజూ బియ్యం, వెన్న, పాలు పంపేవి.",
        "Aa oollalo rendu vandhala kutumbaalu, rojoo biyyam, venna, paalu pampevi.", 3,
        [b.film("milk pots india village", P["s40"])])
 b.beat("t8", "అందుకే అక్కడి స్టూడెంట్స్‌కి, ఏదీ అడుక్కోవాల్సిన పని ఉండేది కాదు.",
@@ -323,15 +317,15 @@ b.beat("t8", "అందుకే అక్కడి స్టూడెంట్�
        scene=doc("The Life of Hiuen-Tsiang by the Shaman Hwui Li", "tr. Samuel Beal (1911), Book III p. 112: " + LIFE, "100 VILLAGES",
                  ["The king of the country respects and honours the priests, and has remitted the revenues of about 100 villages for the endowment of the convent."],
                  "has remitted the revenues of about 100 villages for the endowment of the convent."), search=P["s20"])
-b.beat("t9", "లోపల ఎంత మంది ఉండేవాళ్ళు? షువాన్‌జాంగ్ లెక్క ప్రకారం, ఎప్పుడూ పది వేల మంది.",
-       "Lopala entha mandhi undevaallu? Xuanzang lekka prakaaram, eppudoo padhi vela mandhi.", 3,
+b.beat("t9", "లోపల ఎంత మంది? షువాన్‌జాంగ్ లెక్క ప్రకారం, పది వేల మంది. మామూలు విషయం కాదు.",
+       "Lopala entha mandhi? Xuanzang lekka prakaaram, padhi vela mandhi. Maamoolu vishayam kaadhu.", 3,
        [b.ai("a huge brick courtyard full of seated monks in saffron robes, seen from a high balcony behind them",
              "the whole community gathered", "thousands of shaven heads, wooden balconies all around", cam="high three-quarter angle, 28 mm lens",
              clip=("a vast brick courtyard full of seated monks seen from high above and behind.", "a light breeze moves the cloth banners on the balconies.",
                    "the banners keep moving softly, the light stays steady to the end.", "locked camera, very slow push in", "cloth moving in a breeze", "soft wind, a low bell"),
              frm="still", label="10,000", te="పది వేల మంది")])
-b.beat("t10", "ఇత్సింగ్ అనే ఇంకో చైనా యాత్రికుడు, తర్వాత పదేళ్ళు ఇక్కడే ఉండి, మూడు వేలకు పైనే అని రాశాడు.",
-       "Itsing ane inko China yaathrikudu, tharvaatha padhellu ikkade undi, moodu velaku paine ani raashaadu.", 3,
+b.beat("t10", "ఇత్సింగ్ అనే చైనా యాత్రికుడు, తర్వాత పదేళ్ళు ఇక్కడే ఉన్నాడు. అతని లెక్క, మూడు వేలకు పైనే.",
+       "Itsing ane China yaathrikudu, tharvaatha padhellu ikkade unnaadu. Athani lekka, moodu velaku paine.", 3,
        [b.photo(P["s50"])], callout="3,000+", callout_sub="ఇత్సింగ్ లెక్క")
 b.beat("t11", "లెక్కల్లో తేడా ఉంది. కానీ ఒక చిన్న టౌన్ అంత మంది, ఒకే క్యాంపస్‌లో.",
        "Lekkallo thedaa undhi. Kaani oka chinna town antha mandhi, oke campuslo.", 3,
@@ -363,9 +357,8 @@ b.beat("t17", "క్యాంపస్ చుట్టూ ఒకే ఇటు�
        [b.photo(P["north"]), b.photo(P["walltrees"], cue="గేటు")])
 b.beat("t18", "పై అంతస్తుల గదులు మేఘాలను తాకుతున్నట్టు ఉండేవని, ఆ బయోగ్రఫీ రాసింది.",
        "Pai anthasthula gadhulu meghaalanu thaakuthunnattu undevani, aa biography raasindhi.", 3,
-       [b.ai("tall plastered red-brick halls of four storeys with wooden balconies and tiled roofs rising into low morning cloud",
-             "the upper rooms in the clouds", "carved wooden eaves, red pillars, clouds drifting", cam="wide establishing shot, 24 mm lens, low angle",
-             weather="low morning cloud and mist", label="ABOVE THE CLOUDS", te="మేఘాల పైన")])
+       scene=doc("The Life of Hiuen-Tsiang by the Shaman Hwui Li", "tr. Samuel Beal (1911), Book III p. 111: " + LIFE, "ABOVE THE CLOUDS",
+                 ["and the upper rooms tower above the clouds."], "and the upper rooms tower above the clouds."), search=P["walltrees"])
 b.beat("t19", "లోతైన చెరువుల్లో నీలి కలువలు, ఎర్రటి పూలు, చుట్టూ మామిడి తోటల నీడ.",
        "Lothaina cheruvullo neeli kaluvalu, errati poolu, chuttoo maamidi thotala needa.", 3,
        [b.film("lotus pond india", P["well"]), b.film("mango tree orchard", P["s60"], cue="మామిడి")])
@@ -377,37 +370,36 @@ b.beat("t21", "పునాది తవ్వుతుంటే, ఇది వ�
        [b.ai("workers in dhotis digging a foundation trench in red earth while an old man in a white shawl stands watching, all seen from behind",
              "a prophecy at the foundation", "baskets of earth, bamboo poles, a mango grove", people="labourers in dhotis and one old man in a white shawl, seen from behind",
              light="warm late afternoon sun")])
-b.beat("t22", "ఆ మాట దాదాపు నిజమైంది. ఈ చోటు దాదాపు ఎనిమిది వందల ఏళ్ళు నడిచింది.",
-       "Aa maata dhaadhaapu nijamaindhi. Ee chotu dhaadhaapu enimidhi vandhala ellu nadichindhi.", 3,
+b.beat("t22", "ఆ జోస్యం దాదాపు నిజమైంది. ఈ చోటు దాదాపు ఎనిమిది వందల ఏళ్ళు నడిచింది.",
+       "Aa jyosyam dhaadhaapu nijamaindhi. Ee chotu dhaadhaapu enimidhi vandhala ellu nadichindhi.", 3,
        [b.photo(P["s05"])], callout="800", callout_sub="ఏళ్ళు")
 
 # ---------------- chapter 4: guests from far away
 b.beat("f0", "ఈ క్యాంపస్ పేరు ఇండియా దాటి, సముద్రాలు కూడా దాటి వెళ్ళింది.",
-       "Ee campus peru India dhaati, samudhraalu kooda dhaati vellindhi.", 3,
+       "Ee campus peru India dhaati, samudhraalu kooda dhaati vellindhi.", 4,
        [b.film("ocean waves sailing ship", P["s10"])])
 b.beat("f1", "సుమత్రా దీవిని ఏలిన బాలపుత్రదేవుడు అనే రాజు, ఇక్కడ ఒక విహారం కట్టించాడు.",
-       "Sumathra dheevini elina Baalaputhradhevudu ane raaju, ikkada oka vihaaram kattinchaadu.", 3,
+       "Sumathra dheevini elina Baalaputhradhevudu ane raaju, ikkada oka vihaaram kattinchaadu.", 4,
        scene=geomap([([85.4439, 25.1367], "Nalanda", 0.4), ([101.4, -0.6], "Sumatra", 1.6)], [([101.4, -0.6], [85.4439, 25.1367], 2.2)]), search=P["plate"])
 b.beat("f2", "ఆ విహారం ఖర్చుల కోసం, ఐదు ఊళ్ళ ఆదాయం ఇచ్చారు. ఆ రాగి రేకు ఇదే.",
-       "Aa vihaaram kharchula kosam, aidhu oolla aadhaayam ichchaaru. Aa raagi reku idhe.", 3,
+       "Aa vihaaram kharchula kosam, aidhu oolla aadhaayam ichchaaru. Aa raagi reku idhe.", 4,
        [b.photo(P["plate"])], callout="5", callout_sub="ఊళ్ళు")
-b.beat("f3", "అంటే పన్నెండు వందల ఏళ్ళ క్రితమే, ఇది ఒక ఇంటర్నేషనల్ క్యాంపస్.",
-       "Ante pannendu vandhala ella krithame, idhi oka international campus.", 3,
+b.beat("f3", "అంటే పన్నెండు వందల ఏళ్ళ క్రితమే, ఇంటర్నేషనల్ క్యాంపస్. దిమ్మతిరిగే నిజం.",
+       "Ante pannendu vandhala ella krithame, international campus. Dhimmathirige nijam.", 4,
        [b.photo(P["m5c"])])
 b.beat("f4", "ఇంకో కథ కూడా ఉంది. నాగార్జునుడు ఇక్కడ పాఠాలు చెప్పాడని అంటారు.",
-       "Inko katha kooda undhi. Naagaarjunudu ikkada paataalu cheppaadani antaaru.", 3,
+       "Inko katha kooda undhi. Naagaarjunudu ikkada paataalu cheppaadani antaaru.", 4,
        [b.ai("an old teacher in a simple saffron robe seated under a large tree teaching a few students, seen from far behind",
              "the old story of a great teacher", "a palm-leaf book, roots of the tree, soft dust", people="Buddhist monks of ancient times in saffron robes, seen from far behind, faces not visible",
              light="soft golden afternoon light")])
 b.beat("f5", "కానీ ఆ మాటకి ప్రూఫ్ చాలా తక్కువ అని, చరిత్రకారులే రాస్తున్నారు.",
-       "Kaani aa maataki proof chaala thakkuva ani, charithrakaarule raasthunnaaru.", 3,
+       "Kaani aa maataki proof chaala thakkuva ani, charithrakaarule raasthunnaaru.", 4,
        [b.photo(P["s15"])])
 b.beat("f6", "షువాన్‌జాంగ్ ఇక్కడ రెండు మూడేళ్ళు చదివాడు. ఇత్సింగ్ అయితే పదేళ్ళు ఉన్నాడు.",
-       "Xuanzang ikkada rendu moodellu chadhivaadu. Itsing ayithe padhellu unnaadu.", 3,
-       [b.photo(P["in1"]), b.ai("a monk writing on a palm leaf with a stylus by a small oil lamp, seen from behind his shoulder",
-                                "years of study", "a stack of palm leaves tied with string, an ink pot", cue="ఇత్సింగ్", **CELL)])
-b.beat("f7", "ఆ తర్వాత వచ్చిన ప్రశ్న ఒక్కటే. ఈ జ్ఞానం అంతా ఇంటికి ఎలా మోసుకెళ్ళాలి?",
-       "Aa tharvaatha vachchina prashna okkate. Ee gnaanam anthaa intiki elaa mosukellaali?", 3,
+       "Xuanzang ikkada rendu moodellu chadhivaadu. Itsing ayithe padhellu unnaadu.", 4,
+       scene=split(P["in1"], "XUANZANG: 2-3 YEARS", P["m5c"], "YIJING: 10 YEARS"), search=P["in1"])
+b.beat("f7", "చదువు అయిపోయాక ఒకటే ప్రశ్న. ఈ జ్ఞానం అంతా ఇంటికి ఎలా మోసుకెళ్ళాలి?",
+       "Chadhuvu ayipoyaaka okate prashna. Ee gnaanam anthaa intiki elaa mosukellaali?", 4,
        [b.ai("bundles of palm-leaf books wrapped in red cloth and tied with cord, stacked on a brick floor beside a bamboo backpack",
              "packing to go home", "red cloth, wooden covers, cord knots", cam="high angle top view, 35 mm lens", **{**CELL, "people": "no people visible"},
              clip=("cloth-wrapped bundles of palm-leaf books lie stacked beside a backpack in lamp light.", "the lamp flame flickers softly.",
@@ -416,15 +408,15 @@ b.beat("f7", "ఆ తర్వాత వచ్చిన ప్రశ్న ఒ�
 
 # ---------------- chapter 5: the river that swallowed books
 b.look(**RIVER)
-b.beat("r0", "షువాన్‌జాంగ్ చైనాకి తిరిగి వెళ్ళేటప్పుడు, పుస్తకాల మూటలు ఒక పడవ ఎక్కించారు.",
-       "Xuanzang Chinaki thirigi vellettappudu, pusthakaala mootalu oka padava ekkinchaaru.", 4,
+b.beat("r0", "పుస్తకాల మూటలు ఒక పడవ ఎక్కాయి. షువాన్‌జాంగ్ చైనాకి తిరిగి వెళ్తున్నాడు.",
+       "Pusthakaala mootalu oka padava ekkaayi. Xuanzang Chinaki thirigi velthunnaadu.", 4,
        [b.ai("cloth-wrapped book bundles being loaded onto a wooden ferry boat at a river bank, boatmen seen from behind",
              "the books go on the boat", "ropes, wet planks, a bamboo pole", light="pale grey morning light", weather="calm grey morning"),
         b.film("river boat india", P["s10"], cue="పడవ")])
 b.beat("r1", "పెద్ద నది సింధు. పుస్తకాలకి కాపలాగా, ఒక మనిషి పడవలోనే కూర్చున్నాడు.",
        "Peddha nadhi Sindhu. Pusthakaalaki kaapalaagaa, oka manishi padavalone koorchunnaadu.", 4,
-       [b.ai("a man in a white dhoti sitting on top of cloth-wrapped bundles in a wooden boat, holding them with both arms, seen from behind",
-             "the book keeper on the boat", "wet cloth, ropes, the wide brown river ahead", label="SINDHU", te="సింధు నది")])
+       scene=geomap([([85.4439, 25.1367], "Nalanda", 0.3), ([72.43, 34.03], "Sindhu crossing", 1.4), ([108.94, 34.34], "Chang'an (China)", 2.6)],
+                    [([85.4439, 25.1367], [72.43, 34.03], 0.8), ([72.43, 34.03], [108.94, 34.34], 2.0)]), search=P["s10"])
 b.beat("r2", "నది మధ్యలోకి రాగానే, ఒక్కసారిగా గాలి, అలలు లేచాయి.",
        "Nadhi madhyaloki raagaane, okkasaarigaa gaali, alalu lechaayi.", 4,
        [b.ai("a loaded wooden ferry boat tossing on rough brown waves in the middle of a wide river, seen from far",
@@ -432,8 +424,8 @@ b.beat("r2", "నది మధ్యలోకి రాగానే, ఒక్�
              clip=("a wooden boat loaded with bundles rocks on rough brown river waves under grey clouds.", "the waves lift the boat and spray flies.",
                    "the boat keeps rocking, the light stays steady to the end.", "slow drift sideways", "rough waves, wind-blown spray", "howling wind, splashing water"),
              hero=True, frm="still")])
-b.beat("r3", "పడవ ఊగిపోయింది. భయంతో ఆ కాపలా మనిషి నీళ్ళలో పడిపోయాడు.",
-       "Padava oogipoyindhi. Bhayamtho aa kaapalaa manishi neellalo padipoyaadu.", 4,
+b.beat("r3", "పడవ ఊగిపోయింది. కాపలా మనిషికి ముచ్చెమటలు పట్టాయి, నీళ్ళలో పడిపోయాడు.",
+       "Padava oogipoyindhi. Kaapalaa manishiki muchchematalu pattaayi, neellalo padipoyaadu.", 4,
        [b.ai("rough brown water splashing over the side of a wooden boat, a hand reaching out from the water towards the boat edge, close up",
              "the keeper falls in", "spray, a rope trailing in the water", cam="tight close-up, 85 mm lens, shallow depth of field")])
 b.beat("r4", "అతన్ని కాపాడారు. కానీ యాభై పుస్తకాల ప్రతులు, నదిలో కొట్టుకుపోయాయి.",
@@ -441,11 +433,11 @@ b.beat("r4", "అతన్ని కాపాడారు. కానీ యా�
        [b.ai("a few cloth-wrapped bundles floating away on rough brown water, seen from a boat",
              "the books float away", "red cloth darkened by water, foam", cam="medium shot, 35 mm lens, eye level", label="50 LOST", te="యాభై పోయాయి")],
        reveal=True)
-b.beat("r5", "ఆ ఊరి రాజు అన్నాడట, పూల విత్తనాలు తీసుకెళ్తే ఈ నది ఇలాగే చేస్తుంది అని.",
-       "Aa oori raaju annaadata, poola vitthanaalu theesukelthe ee nadhi ilaage chesthundhi ani.", 4,
+b.beat("r5", "ఒడ్డుకి వచ్చిన రాజు అన్నాడట, పూల విత్తనాలు తీసుకెళ్తే ఈ నది ఇలాగే చేస్తుంది అని.",
+       "Odduki vachchina raaju annaadata, poola vitthanaalu theesukelthe ee nadhi ilaage chesthundhi ani.", 4,
        [b.film("river waves india", P["s30"])])
-b.beat("r6", "నమ్మకం ఏదైనా, మిగతా పుస్తకాలు, సామాను అంతా కష్టపడి కాపాడుకున్నారు.",
-       "Nammakam edhainaa, migathaa pusthakaalu, saamaanu anthaa kashtapadi kaapaadukunnaaru.", 4,
+b.beat("r6", "మిగతా పుస్తకాలు కాపాడుకున్నారు. మరి నలందలో మిగిలిన పుస్తకాల సంగతి ఏంటి?",
+       "Migathaa pusthakaalu kaapaadukunnaaru. Mari Nalandalo migilina pusthakaala sangathi enti?", 4,
        [b.ai("wet cloth-wrapped bundles laid out to dry on a sandy river bank in weak sunshine",
              "what was saved", "footprints in the sand, a wooden boat pulled up", light="weak sun breaking through clouds", weather="clearing after a storm")])
 b.beat("r7", "చైనా చేరేసరికి, అతని దగ్గర ఆరు వందల యాభై ఏడు పుస్తకాలు ఉన్నాయి.",
@@ -453,8 +445,8 @@ b.beat("r7", "చైనా చేరేసరికి, అతని దగ్�
        scene=doc("The Life of Hiuen-Tsiang by the Shaman Hwui Li", "tr. Samuel Beal (1911), Book VI: " + LIFE, "657 BOOKS",
                  ["altogether 520 fasciculi, comprising 657 distinct volumes, carried upon twenty horses."],
                  "comprising 657 distinct volumes, carried upon twenty horses."), search=P["museum"], callout="657", callout_sub="పుస్తకాలు")
-b.beat("r8", "వాటిని మోయడానికి ఇరవై గుర్రాలు కావాల్సి వచ్చాయి. అంటే ఒక చిన్న లారీ లోడ్ అంత.",
-       "Vaatini moyadaaniki iravai gurraalu kaavaalsi vachchaayi. Ante oka chinna lorry load antha.", 4,
+b.beat("r8", "వాటిని మోయడానికి ఇరవై గుర్రాలు కావాల్సి వచ్చాయి. కళ్లు తిరిగే లెక్క.",
+       "Vaatini moyadaaniki iravai gurraalu kaavaalsi vachchaayi. Kallu thirige lekka.", 4,
        [b.ai("a long line of twenty loaded horses walking on a dusty road, each carrying cloth-wrapped bundles, seen from behind",
              "the caravan of books", "dust, packs tied with rope, low hills", cam="wide establishing shot, 24 mm lens, low angle",
              people="a few travellers in brown robes walking beside the horses, seen from behind", setting="a dusty caravan road in Central Asia, low brown hills",
@@ -473,13 +465,14 @@ b.beat("r11", "ఇలాంటి యాత్రికుల రాతల వ�
 
 # ---------------- chapter 6: the fortress that was a college
 b.look(**FORT)
-b.beat("k0", "ఇప్పుడు కథ అడ్డం తిరుగుతుంది. పోషించే రాజులు మెల్లగా బలహీనమయ్యారు.",
-       "Ippudu katha addam thiruguthundhi. Poshinche raajulu mellagaa balaheenamayyaaru.", 5,
+b.beat("k0", "ఇక్కడే కథ అడ్డం తిరిగింది. పోషించే రాజులు మెల్లగా బలహీనమయ్యారు.",
+       "Ikkade katha addam thirigindhi. Poshinche raajulu mellagaa balaheenamayyaaru.", 5,
        [b.photo(P["ruins42"])])
 b.beat("k1", "డబ్బు ఇచ్చే వాళ్ళు తగ్గారు. ఆ తర్వాత, కొత్త సైన్యాలు బీహార్ వైపు వచ్చాయి.",
        "Dabbu ichche vaallu thaggaaru. Aa tharvaatha, kottha sainyaalu Bihar vaipu vachchaayi.", 5,
-       [b.ai("a column of horsemen riding across dry plains towards far palm trees, seen from far behind as dark shapes in dust",
-             "new armies arrive", "a long dust cloud, banners", cam="wide establishing shot, 24 mm lens, low angle")])
+       scene=doc("Nomination of Nalanda Mahavihara, World Heritage List", "Archaeological Survey of India for UNESCO (2015): " + DOSSIER, "THE LAST YEARS",
+                 ["Furthermore, the growing power of the Khilji army by 13th century CE became consequential to the existence of the Mahaviharas."],
+                 "the growing power of the Khilji army by 13th century CE became consequential to the existence of the Mahaviharas."), search=P["ruins42"])
 b.beat("k2", "అందులో ఒక సేనాని పేరు బఖ్తియార్ ఖిల్జీ. ఈ పేరు మీరు వినే ఉంటారు.",
        "Andhulo oka senaani peru Bakhtiyar Khilji. Ee peru meeru vine untaaru.", 5,
        [b.ai("the silhouette of one horseman on a hill against a hazy sky, seen from behind", "the general", "a spear, a flag, dust",
@@ -493,8 +486,8 @@ b.beat("k3", "అతని దాడి గురించి, ఆ కాలం�
 b.beat("k4", "అతను ఈ కథని, దాడిలో పాల్గొన్న ఒక సైనికుడి నోటి నుంచే విన్నాడు.",
        "Athanu ee kathani, dhaadilo paalgonna oka sainikudi noti nunchey vinnaadu.", 5,
        [b.photo(P["s25"])])
-b.beat("k5", "రెండు వందల గుర్రపు సైనికులతో, ఒక కోట మీద హఠాత్తుగా దాడి చేశారు.",
-       "Rendu vandhala gurrapu sainikulatho, oka kota meedha hataatthugaa dhaadi chesaaru.", 5,
+b.beat("k5", "ఒక కోట మీద హఠాత్తుగా దాడి. రెండు వందల గుర్రపు సైనికులు.",
+       "Oka kota meedha hataatthugaa dhaadi. Rendu vandhala gurrapu sainikulu.", 5,
        [b.ai("a tall brick gateway of a walled monastery on the plain, dust rising in front of it, seen from far away",
              "the sudden attack on the gate", "dust clouds, small dark shapes of riders, palm trees", cam="wide establishing shot, 24 mm lens, low angle",
              label="200 HORSEMEN", te="రెండు వందల గుర్రాలు")])
@@ -512,15 +505,15 @@ b.beat("k8", "తర్వాత వాళ్ళకి అర్థమైంద�
                  ["There were a great number of books there",
                   "it was found that the whole of that fortress and city was a college, and in the Hindui tongue, they call a college Bihar."],
                  "the whole of that fortress and city was a college"), search=P["north"], reveal=True)
-b.beat("k9", "కానీ ఇక్కడే ఒక పెద్ద ట్విస్ట్. ఆ పుస్తకంలో నలంద అనే పేరే లేదు.",
-       "Kaani ikkade oka peddha twist. Aa pusthakamlo Nalanda ane pere ledhu.", 5,
+b.beat("k9", "కానీ అసలు ట్విస్ట్ ఇది. ఆ పుస్తకంలో నలంద అనే పేరే లేదు.",
+       "Kaani asalu twist idhi. Aa pusthakamlo Nalanda ane pere ledhu.", 5,
        [b.photo(P["s50"])], reveal=True)
 b.beat("k10", "అతను రాసింది బీహార్ అనే చోటు గురించి. అక్కడ ఒదంతపురి అనే ఇంకో పెద్ద విహారం ఉండేది.",
        "Athanu raasindhi Bihar ane chotu gurinchi. Akkada Odhanthapuri ane inko peddha vihaaram undedhi.", 5,
        scene=geomap([([85.4439, 25.1367], "Nalanda", 0.4), ([85.5236, 25.1982], "Odantapuri (Bihar Sharif)", 1.6), ([85.4210, 25.0300], "Rajgir", 2.6)]),
        search=P["north"])
-b.beat("k11", "అందుకే ఆ దాడి నలంద మీదేనా, ఒదంతపురి మీదా అని చరిత్రకారులు ఒకే మాట మీద లేరు.",
-       "Andhuke aa dhaadi Nalanda meedhenaa, Odhanthapuri meedhaa ani charithrakaarulu oke maata meedha leru.", 5,
+b.beat("k11", "అందుకే ఆ దాడి నలంద మీదేనా, ఒదంతపురి మీదా? చరిత్రకారులు ఒకే మాట మీద లేరు.",
+       "Andhuke aa dhaadi Nalanda meedhenaa, Odhanthapuri meedhaa? Charithrakaarulu oke maata meedha leru.", 5,
        [b.photo(P["mon7"])])
 b.beat("k12", "నలంద ఒక్క రోజులో పడిపోలేదు. పన్నెండు ముప్పై ఐదు నాటికి, కనీసం మూడు సార్లు దాడులు జరిగాయి.",
        "Nalanda okka rojulo padipoledhu. Pannendu muppai aidhu naatiki, kaneesam moodu saarlu dhaadulu jarigaayi.", 5,
@@ -540,7 +533,7 @@ b.beat("l1", "అక్కడ ఎనభై నాలుగు విహారా
        [b.photo(P["s60"]), b.photo(P["ruins42"], cue="పాడు")], callout="84", callout_sub="విహారాలు")
 b.beat("l2", "రెండే విహారాలు వాడుకునేలా మిగిలాయి. చూసుకునే వాళ్ళు, పూజ చేసే వాళ్ళు ఎవరూ లేరు.",
        "Rende vihaaraalu vaadukunelaa migilaayi. Choosukune vaallu, pooja chese vaallu evaroo leru.", 5,
-       [b.photo(P["in1"])])
+       scene=check("NALANDA, 1235", ("84 విహారాలు", True, 0.8), ("చాలా పాడయ్యాయి", False, 2.0), ("2 మాత్రమే పనికొచ్చేవి", True, 3.2)), search=P["in1"])
 b.beat("l3", "అయినా ఒక గురువు అక్కడే ఉండిపోయాడు. పేరు రాహుల శ్రీభద్రుడు.",
        "Ayinaa oka guruvu akkade undipoyaadu. Peru Raahula Shreebhadhrudu.", 5,
        [b.ai("a very old thin monk in a faded saffron robe sitting alone on a mat under a mosquito curtain in a damaged brick cell, seen from behind",
@@ -552,8 +545,8 @@ b.beat("l4", "వయసు తొంభై దాటింది. అయిన�
              clip=("monks sit quietly in rows around an old teacher in a ruined brick hall, seen from behind.", "the small lamp flames flicker softly.",
                    "the flames keep flickering, the light stays steady to the end.", "locked camera, very slow push in", "flickering small flames", "a low voice, crickets"),
              frm="still", label="70 STUDENTS", te="డెబ్బై మంది")])
-b.beat("l5", "ఒక రోజు, పక్క ఊరి జైలు నుంచి ఒక సీక్రెట్ మెసేజ్ వచ్చింది.",
-       "Oka roju, pakka oori jail nunchi oka secret message vachchindhi.", 5,
+b.beat("l5", "నలంద ఆఖరి గురువుకి, ఒక రోజు జైలు నుంచి సీక్రెట్ మెసేజ్ వచ్చింది.",
+       "Nalanda aakhari guruvuki, oka roju jail nunchi secret message vachchindhi.", 5,
        [b.ai("a traveller in a white dhoti handing a folded cloth note to a monk at a dark doorway, both seen from the side as shadows",
              "a secret message arrives", "a lamp behind them, dust", cam="medium shot, 35 mm lens, eye level",
              people="a traveller in a white dhoti and one monk in a maroon robe, faces not visible")])
@@ -615,8 +608,8 @@ b.beat("l17", "నలంద పని చేస్తున్నప్పుడ
 
 # ---------------- chapter 8: 700 years under the soil
 b.look(**DIG)
-b.beat("u0", "ఆ తర్వాత నలంద పేరు, దాదాపు ఏడు వందల ఏళ్ళు ఎక్కడా వినిపించలేదు.",
-       "Aa tharvaatha Nalanda peru, dhaadhaapu edu vandhala ellu ekkadaa vinipinchaledhu.", 6,
+b.beat("u0", "తర్వాత నలంద పేరు, దాదాపు ఏడు వందల ఏళ్ళు ఎక్కడా వినిపించలేదు.",
+       "Tharvaatha Nalanda peru, dhaadhaapu edu vandhala ellu ekkadaa vinipinchaledhu.", 6,
        [b.ai("a wide low grassy mound with a few bricks showing through, cattle grazing, a village of mud houses far behind",
              "the ruins have become a hill", "palm trees, cow dung cakes on a wall, dry grass", cam="wide establishing shot, 24 mm lens, low angle",
              people="a cowherd boy in a dhoti seen tiny and from behind", setting="the flat plains of Bihar in the 1800s, a mud-walled village",
@@ -624,8 +617,8 @@ b.beat("u0", "ఆ తర్వాత నలంద పేరు, దాదాప�
              clip=("a grassy mound with bricks showing through stands on flat plains, cattle grazing near it.", "the grass moves in a light breeze.",
                    "the grass keeps moving softly, the light stays steady to the end.", "very slow pan right", "grass in the breeze", "distant cattle bells, birds"),
              frm="still")], callout="700", callout_sub="ఏళ్ళు")
-b.beat("u1", "ఆ ఎర్ర ఇటుకల గోడల మీద మట్టి పేరుకుని, అవి దిబ్బలుగా మారిపోయాయి.",
-       "Aa erra itukala godala meedha matti perukuni, avi dhibbalugaa maaripoyaayi.", 6,
+b.beat("u1", "ఎర్ర ఇటుకల గోడల మీద మట్టి పేరుకుని, అవి దిబ్బలుగా మారిపోయాయి.",
+       "Erra itukala godala meedha matti perukuni, avi dhibbalugaa maaripoyaayi.", 6,
        [b.photo(P["s10"])])
 b.beat("u2", "ఎయిటీన్ ఫిఫ్టీ త్రీలో, షువాన్‌జాంగ్ పుస్తకం ఫ్రెంచ్ భాషలోకి వచ్చింది. అదే ఒక మ్యాప్‌లా పనిచేసింది.",
        "Eighteen fifty threelo, Xuanzang pusthakam French bhaashaloki vachchindhi. Adhe oka maplaa panichesindhi.", 6,
@@ -654,8 +647,8 @@ b.beat("u8", "ఇరవై మూడు హెక్టార్ల ఈ చో�
                  ["Nalanda stands out as the most ancient university of the Indian Subcontinent.",
                   "It engaged in the organized transmission of knowledge over an uninterrupted period of 800 years."],
                  "Nalanda stands out as the most ancient university of the Indian Subcontinent."), search=P["pano"])
-b.beat("u9", "ఇప్పుడు మొదటి ప్రశ్నకి వద్దాం. తొమ్మిది అంతస్తుల లైబ్రరీ, తొంభై లక్షల పుస్తకాలు.",
-       "Ippudu modhati prashnaki vadhdhaam. Thommidhi anthasthula library, thombhai lakshala pusthakaalu.", 6,
+b.beat("u9", "నలంద లైబ్రరీ కథ మీరు వినే ఉంటారు. తొమ్మిది అంతస్తులు, తొంభై లక్షల పుస్తకాలు.",
+       "Nalanda library katha meeru vine untaaru. Thommidhi anthasthulu, thombhai lakshala pusthakaalu.", 6,
        [b.photo(P["corridor"])])
 b.beat("u10", "రత్నసాగర, రత్నోదధి, రత్నరంజక అనే మూడు లైబ్రరీలు ఉండేవని చెబుతారు.",
        "Rathnasaagara, Rathnodhadhi, Rathnaranjaka ane moodu librarylu undevani chebuthaaru.", 6,
@@ -671,8 +664,8 @@ b.beat("u13", "తొంభై లక్షలు, నెలల తరబడి 
        "Thombhai lakshalu, nelala tharabadi mantalu... nenu chadhivina paatha recordullo, ee lekkalu ekkadaa levu.", 6,
        scene=check("THE OLD RECORDS", ("షువాన్‌జాంగ్: లేదు", False, 1.0), ("ఇత్సింగ్: లేదు", False, 2.2), ("మిన్హాజ్: లేదు", False, 3.4), ("ధర్మస్వామి: లేదు", False, 4.6)),
        search=P["corridor"], reveal=True)
-b.beat("u14", "ఆ లైబ్రరీల ఆనవాళ్ళు తవ్వకాల్లో దొరకలేదు. అవి ఎక్కడ ఉండేవో ఇంకా తెలియదు.",
-       "Aa libraryla aanavaallu thavvakaallo dhorakaledhu. Avi ekkada undevo inkaa theliyadhu.", 6,
+b.beat("u14", "లైబ్రరీల ఆనవాళ్ళు తవ్వకాల్లో దొరకలేదు. అవి ఎక్కడ ఉండేవో ఇంకా తెలియదు.",
+       "Libraryla aanavaallu thavvakaallo dhorakaledhu. Avi ekkada undevo inkaa theliyadhu.", 6,
        [b.photo(P["s01"])])
 b.beat("u15", "కానీ నలంద జ్ఞానం మొత్తం చనిపోలేదు. కొంత గుర్రాల మీద, పడవల మీద బయటికి వెళ్ళింది.",
        "Kaani Nalanda gnaanam motham chanipoledhu. Kontha gurraala meedha, padavala meedha bayatiki vellindhi.", 6,
@@ -680,15 +673,15 @@ b.beat("u15", "కానీ నలంద జ్ఞానం మొత్తం �
 b.beat("u17", "షువాన్‌జాంగ్ మోసుకెళ్ళిన పుస్తకాలు, ధర్మస్వామి మోసుకెళ్ళిన గురువు... రెండూ ఒకే మాట చెబుతాయి.",
        "Xuanzang mosukellina pusthakaalu, Dharmaswaami mosukellina guruvu... rendoo oke maata chebuthaayi.", 6,
        [b.photo(P["pano"])])
-b.beat("u18", "ఒక లైబ్రరీని తగలబెట్టొచ్చు. కానీ దాన్ని మోసుకెళ్ళే మనుషుల్ని ఆపడం కష్టం.",
-       "Oka libraryni thagalabettochchu. Kaani dhaanni mosukelle manushulni aapadam kashtam.", 6,
+b.beat("u18", "ఒక్క మాటలో చెప్పాలంటే, లైబ్రరీని తగలబెట్టొచ్చు. మోసుకెళ్ళే మనుషుల్ని ఆపడం కష్టం.",
+       "Okka maatalo cheppaalante, libraryni thagalabettochchu. Mosukelle manushulni aapadam kashtam.", 6,
        [b.ai("the long shadow of a monk carrying another monk on his back falling across ancient red-brick ruins at sunrise",
              "the closing thought", "long shadows, dew on the grass", cam="wide establishing shot, 24 mm lens, low angle", **RUIN,
              clip=("a long shadow of one man carrying another on his back lies across red-brick ruins at sunrise.", "the light grows a little warmer.",
                    "the light keeps growing softly, it stays steady to the end.", "very slow push in", "slowly warming light, a little mist", "birds at dawn"),
              frm="still")])
-b.beat("u19", "ఆ లైబ్రరీ ఎక్కడ ఉండేదో, మీకేమైనా ఐడియా ఉందా? కామెంట్‌లో రాయండి.",
-       "Aa library ekkada undedho, meekemainaa idea undhaa? Commentlo raayandi.", 6,
+b.beat("u19", "లైబ్రరీ ఎక్కడ ఉండేదో, మీకేమైనా ఐడియా ఉందా? కామెంట్‌లో రాయండి.",
+       "Library ekkada undedho, meekemainaa idea undhaa? Commentlo raayandi.", 6,
        [b.photo(P["s20"])])
 b.beat("u20", "మన చరిత్రలో దాగిన ఇలాంటి నిజమైన కథల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
        "Mana charithralo dhaagina ilaanti nijamaina kathala kosam, subscribe chesukondi.", 6,
@@ -796,7 +789,7 @@ board = {
     ],
     "tags": ["Nalanda", "Nalanda University", "Nalanda University history Telugu", "Nalanda library", "Nalanda Telugu", "Xuanzang", "Hiuen Tsang Telugu",
              "Dharmasvamin", "Bakhtiyar Khilji Nalanda", "Odantapuri", "ancient India Telugu", "Indian history Telugu", "Bihar history", "Telugu documentary", "Telugu history facts"],
-    "chapters": ["ఆఖరి గురువు", "గేటు దగ్గరే పరీక్ష", "కలలో చెప్పిన విద్యార్థి", "పది వేల మంది ఒకే చోట", "నది మింగిన పుస్తకాలు",
+    "chapters": ["ఆఖరి గురువు", "గేటు దగ్గరే పరీక్ష", "కలలో చెప్పిన విద్యార్థి", "పది వేల మంది ఒకే చోట", "దేశాలు దాటిన పుస్తకాలు",
                  "కోట కాదు, కాలేజీ", "మట్టి కింద ఏడు వందల ఏళ్ళు"],
     "sources": [
         {"title": "The Life of Hiuen-Tsiang by the Shaman Hwui Li, tr. Samuel Beal (1911), archive.org", "url": LIFE},
@@ -818,9 +811,9 @@ board["shorts"] = [
      "comment": "ఆ గురువు బతికాడా? మీ గెస్ ఏంటి?"},
     {"from": K["g0"], "to": K["g6"], "title": "పదిలో ఏడెనిమిది మంది ఫెయిల్! | Nalanda Entrance Exam Telugu",
      "comment": "ఆ గేటు పరీక్షలో మీరు పాస్ అవుతారా?"},
-    {"from": K["r0"], "to": K["r8"], "title": "నది మింగిన యాభై పుస్తకాలు! | Xuanzang Nalanda Books Telugu",
+    {"from": K["r0"], "to": K["r6"], "title": "నది మింగిన యాభై పుస్తకాలు! | Xuanzang Nalanda Books Telugu",
      "comment": "అన్ని పుస్తకాలు ఒక్కసారిగా పోతే ఎలా అనిపిస్తుంది?"},
-    {"from": K["k3"], "to": K["k11"], "title": "ఆ పుస్తకంలో నలంద పేరే లేదు?! | Bakhtiyar Khilji Nalanda Telugu",
+    {"from": K["k5"], "to": K["k11"], "title": "ఆ పుస్తకంలో నలంద పేరే లేదు?! | Bakhtiyar Khilji Nalanda Telugu",
      "comment": "ఆ దాడి నలంద మీదా, ఒదంతపురి మీదా? మీరేమంటారు?"},
 ]
 board["more_shorts"] = [
@@ -828,7 +821,7 @@ board["more_shorts"] = [
      "comment": "ఈ కల కథని మీరు నమ్ముతారా?"},
     {"from": K["t0"], "to": K["t8"], "title": "ఒక స్టూడెంట్‌కి సొంత ఏనుగు! | Nalanda Student Life Telugu",
      "comment": "ఇలాంటి హాస్టల్ ఉంటే మీరు చేరతారా?"},
-    {"from": K["l3"], "to": K["l16"], "title": "తొంభై ఏళ్ళ గురువు, మూడు వందల సైనికులు! | Nalanda 1235 Telugu",
+    {"from": K["l5"], "to": K["l16"], "title": "తొంభై ఏళ్ళ గురువు, మూడు వందల సైనికులు! | Nalanda 1235 Telugu",
      "comment": "ఆ టిబెట్ శిష్యుడి స్థానంలో మీరుంటే ఏం చేసేవాళ్ళు?"},
     {"from": K["u9"], "to": K["u14"], "title": "తొంభై లక్షల పుస్తకాలు నిజమా? | Nalanda Library Truth Telugu",
      "comment": "నలంద లైబ్రరీ గురించి మీరు ఏం విన్నారు?"},

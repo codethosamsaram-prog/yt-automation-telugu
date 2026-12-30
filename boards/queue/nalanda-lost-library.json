@@ -86,7 +86,7 @@
   "గేటు దగ్గరే పరీక్ష",
   "కలలో చెప్పిన విద్యార్థి",
   "పది వేల మంది ఒకే చోట",
-  "నది మింగిన పుస్తకాలు",
+  "దేశాలు దాటిన పుస్తకాలు",
   "కోట కాదు, కాలేజీ",
   "మట్టి కింద ఏడు వందల ఏళ్ళు"
  ],
@@ -131,7 +131,7 @@
    "claim": "In 1235 the Tibetan monk Dharmasvamin was at Nalanda; the head teacher Rahula Sribhadra was more than ninety years old and about seventy monks studied there.",
    "beats": [
     1,
-    2,
+    3,
     97,
     100,
     101
@@ -147,7 +147,7 @@
    "claim": "Warned that soldiers would kill them, the old teacher told the others to flee; Dharmasvamin carried him on his shoulders to a shrine nearby with rice, sugar and books; some three hundred soldiers came, did not find them and went back.",
    "beats": [
     0,
-    3,
+    2,
     4,
     102,
     103,
@@ -603,12 +603,12 @@
   },
   {
    "from": 71,
-   "to": 79,
+   "to": 77,
    "title": "నది మింగిన యాభై పుస్తకాలు! | Xuanzang Nalanda Books Telugu",
    "comment": "అన్ని పుస్తకాలు ఒక్కసారిగా పోతే ఎలా అనిపిస్తుంది?"
   },
   {
-   "from": 86,
+   "from": 88,
    "to": 94,
    "title": "ఆ పుస్తకంలో నలంద పేరే లేదు?! | Bakhtiyar Khilji Nalanda Telugu",
    "comment": "ఆ దాడి నలంద మీదా, ఒదంతపురి మీదా? మీరేమంటారు?"
@@ -628,7 +628,7 @@
    "comment": "ఇలాంటి హాస్టల్ ఉంటే మీరు చేరతారా?"
   },
   {
-   "from": 100,
+   "from": 102,
    "to": 113,
    "title": "తొంభై ఏళ్ళ గురువు, మూడు వందల సైనికులు! | Nalanda 1235 Telugu",
    "comment": "ఆ టిబెట్ శిష్యుడి స్థానంలో మీరుంటే ఏం చేసేవాళ్ళు?"
@@ -643,8 +643,8 @@
  "clip_board": "nalanda-lost-library",
  "beats": [
   {
-   "narration": "ఒక ముసలి గురువుని భుజాల మీద ఎత్తుకుని, ఒక యువ సన్యాసి పరుగెత్తుతున్నాడు.",
-   "narration_roman": "Oka musali guruvuni bhujaala meedha etthukuni, oka yuva sanyaasi parugetthuthunnaadu.",
+   "narration": "ఒక యువ సన్యాసి పరుగెత్తుతున్నాడు. భుజాల మీద ఒక ముసలి గురువు.",
+   "narration_roman": "Oka yuva sanyaasi parugetthuthunnaadu. Bhujaala meedha oka musali guruvu.",
    "chapter": 0,
    "search": "File:Nalanda - 040 Ruins of Monasteries (9253511832).jpg",
    "visual_type": "ai_image",
@@ -679,8 +679,8 @@
    ]
   },
   {
-   "narration": "ఆ గురువు వయసు తొంభై ఏళ్ళు దాటింది. చుట్టూ పాడుబడిన ఎర్ర ఇటుకల గదులు.",
-   "narration_roman": "Aa guruvu vayasu thombhai ellu daatindhi. Chuttoo paadubadina erra itukala gadhulu.",
+   "narration": "గురువు వయసు తొంభై ఏళ్ళు దాటింది. చుట్టూ పాడుబడిన ఎర్ర ఇటుకల గదులు.",
+   "narration_roman": "Guruvu vayasu thombhai ellu daatindhi. Chuttoo paadubadina erra itukala gadhulu.",
    "chapter": 0,
    "search": "File:Nalanda - 040 Ruins of Monasteries (9253511832).jpg",
    "visual_type": "ai_image",
@@ -710,6 +710,28 @@
      "cue": "పాడుబడిన"
     }
    ]
+  },
+  {
+   "narration": "ఈ సంఘటన అతని జీవిత చరిత్రలోనే రాసి ఉంది. మీరే చదవండి.",
+   "narration_roman": "Ee sanghatana athani jeevitha charithraloney raasi undhi. Meere chadhavandi.",
+   "chapter": 0,
+   "search": "File:Nalanda - 040 Ruins of Monasteries (9253511832).jpg",
+   "visual_type": "ai_image",
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Biography of Dharmasvamin (1959)",
+     "source": "G. Roerich (tr.), K. P. Jayaswal Research Institute, Patna 1959, p. 94: https://archive.org/details/iuto_biography-of-dharmasvamin-by-g.-roerich-moscow-ed-by-a.-s.-altekar-k.-p.-jayaswa",
+     "headline": "NALANDA, 1235",
+     "paragraphs": [
+      "While they were staying there, suddenly some three hundred Turushka soldiers appeared, armed and ready for battle."
+     ],
+     "highlight": [
+      "suddenly some three hundred Turushka soldiers appeared, armed and ready for battle."
+     ]
+    }
+   }
   },
   {
    "narration": "ఇది ట్వెల్వ్ థర్టీ ఫైవ్, బీహార్‌లోని నలంద. ఆ యువకుడు టిబెట్ నుంచి వచ్చాడు.",
@@ -745,28 +767,6 @@
    ]
   },
   {
-   "narration": "ఈ సంఘటన అతని జీవిత చరిత్రలోనే రాసి ఉంది. మీరే చదవండి.",
-   "narration_roman": "Ee sanghatana athani jeevitha charithraloney raasi undhi. Meere chadhavandi.",
-   "chapter": 0,
-   "search": "File:Nalanda - 040 Ruins of Monasteries (9253511832).jpg",
-   "visual_type": "ai_image",
-   "visual": "document graphic scene",
-   "scene": {
-    "type": "document",
-    "fact": {
-     "title": "Biography of Dharmasvamin (1959)",
-     "source": "G. Roerich (tr.), K. P. Jayaswal Research Institute, Patna 1959, p. 94: https://archive.org/details/iuto_biography-of-dharmasvamin-by-g.-roerich-moscow-ed-by-a.-s.-altekar-k.-p.-jayaswa",
-     "headline": "NALANDA, 1235",
-     "paragraphs": [
-      "While they were staying there, suddenly some three hundred Turushka soldiers appeared, armed and ready for battle."
-     ],
-     "highlight": [
-      "suddenly some three hundred Turushka soldiers appeared, armed and ready for battle."
-     ]
-    }
-   }
-  },
-  {
    "narration": "వాళ్ళ వెనక, ఆయుధాలతో దాదాపు మూడు వందల మంది సైనికులు వెతుకుతున్నారు.",
    "narration_roman": "Vaalla venaka, aayudhaalatho dhaadhaapu moodu vandhala mandhi sainikulu vethukuthunnaaru.",
    "chapter": 0,
@@ -799,32 +799,80 @@
    "chapter": 0,
    "search": "File:Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Monasteries - Nalanda Mahavihara (3).jpg",
-   "shots": [
-    {
-     "search": "File:Monasteries - Nalanda Mahavihara (3).jpg",
-     "sources": [
-      "wikimedia"
+   "visual": "map graphic scene",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        85.4439,
+        25.1367
+       ],
+       "label": "Nalanda",
+       "at": 0.3
+      },
+      {
+       "lonlat": [
+        108.94,
+        34.34
+       ],
+       "label": "Chang'an (China)",
+       "at": 1.4
+      },
+      {
+       "lonlat": [
+        91.17,
+        29.65
+       ],
+       "label": "Tibet",
+       "at": 2.4
+      }
      ],
-     "motion": "pan_left"
-    },
-    {
-     "still": {
-      "subject": "a long line of monks in saffron and brown robes walking towards tall red-brick halls on a sunny morning, seen from behind",
-      "moment": "students arrive at the great monastery",
-      "people": "Indian and Chinese Buddhist monks of the 7th century in saffron and brown robes with shaven heads, seen small, from behind or in three-quarter view with faces in shadow",
-      "setting": "Nalanda monastery in the 7th century, tall plastered red-brick halls of four storeys with wooden balconies, brick courtyards, a stone well, mango trees, lotus ponds",
-      "weather": "clear warm morning",
-      "light": "warm morning sun, long soft shadows",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
-      "grade": "natural warm colours, realistic cinematic film still",
-      "details": "mango trees, a lotus pond, banners on poles",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "zoom_in",
-     "cue": "చదువుకోవడానికి"
+     "routes": [
+      {
+       "from": [
+        108.94,
+        34.34
+       ],
+       "to": [
+        85.4439,
+        25.1367
+       ],
+       "at": 1.8,
+       "color": "#F59E0B",
+       "dashed": true
+      },
+      {
+       "from": [
+        91.17,
+        29.65
+       ],
+       "to": [
+        85.4439,
+        25.1367
+       ],
+       "at": 2.8,
+       "color": "#F59E0B",
+       "dashed": true
+      }
+     ],
+     "focus": [
+      [
+       85.4439,
+       25.1367
+      ],
+      [
+       108.94,
+       34.34
+      ],
+      [
+       91.17,
+       29.65
+      ]
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "చైనా నుంచి, టిబెట్ నుంచి కూడా. ఇక్కడ చోటు దొరకడమే ఒక గౌరవం.",
@@ -839,14 +887,14 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "pan_left"
     },
     {
      "search": "File:Another view of the Stupa of ancient Nalanda Mahavihara.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "cue": "గౌరవం"
     }
    ]
@@ -872,7 +920,7 @@
       "details": "crumbling plaster, a spider web, dust",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ]
   },
@@ -892,12 +940,12 @@
       "setting": "Nalanda monastery in the 7th century, tall plastered red-brick halls of four storeys with wooden balconies, brick courtyards, a stone well, mango trees, lotus ponds",
       "weather": "clear warm morning",
       "light": "warm morning sun, long soft shadows",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "natural warm colours, realistic cinematic film still",
       "details": "mist, a dark outline only, mango trees in front",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "label": "9 STOREYS?",
      "label_te": "తొమ్మిది అంతస్తులా?"
     }
@@ -916,14 +964,14 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "pan_left"
     },
     {
      "search": "File:Nalanda - 044 Carved Brick Pattern (9253469696).jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "cue": "ఒక్కొక్కటీ"
     }
    ]
@@ -944,12 +992,12 @@
       "setting": "half-ruined red-brick monastery courtyards of Nalanda in 1235, broken walls, weeds between bricks, a few dark doorways",
       "weather": "hot still summer evening, dust in the air",
       "light": "last blue light after sunset, one small oil lamp far away",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
       "grade": "muted dark blue and brown, realistic film still",
       "details": "weeds, broken step, the bead string",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ]
   },
@@ -974,7 +1022,7 @@
       "details": "carved wooden doors, a brick arch, a bell hanging",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "clip": {
       "t0": "a traveller monk stands still before a tall wooden gate in a brick wall, seen from behind.",
       "t1": "morning mist drifts slowly along the wall.",
@@ -1003,12 +1051,12 @@
       "setting": "Nalanda monastery in the 7th century, tall plastered red-brick halls of four storeys with wooden balconies, brick courtyards, a stone well, mango trees, lotus ponds",
       "weather": "clear warm morning",
       "light": "warm morning sun, long soft shadows",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "natural warm colours, realistic cinematic film still",
       "details": "a palm-leaf book on his knee, a brass water pot",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_right",
+     "motion": "pan_left",
      "cue": "పండితుడిని"
     },
     {
@@ -1016,7 +1064,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1036,19 +1084,19 @@
       "setting": "Nalanda monastery in the 7th century, tall plastered red-brick halls of four storeys with wooden balconies, brick courtyards, a stone well, mango trees, lotus ponds",
       "weather": "clear warm morning",
       "light": "warm morning sun, long soft shadows",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "natural warm colours, realistic cinematic film still",
       "details": "dust on the step, a bamboo backpack on the ground",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     },
     {
      "search": "File:Nalanda - 046 View of Lower Wall (9250673485).jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "cue": "వెనక్కి"
     }
    ]
@@ -1077,8 +1125,8 @@
    }
   },
   {
-   "narration": "బయటి నుంచి వచ్చిన పదిమందిలో, ఏడెనిమిది మంది ఫెయిల్ అయ్యేవాళ్ళు.",
-   "narration_roman": "Bayati nunchi vachchina padhimandhilo, edenimidhi mandhi fail ayyevaallu.",
+   "narration": "బయటి నుంచి వచ్చిన పదిమందిలో, ఏడెనిమిది మంది ఉత్త చేతులతో వెనక్కి వెళ్ళేవాళ్ళు.",
+   "narration_roman": "Bayati nunchi vachchina padhimandhilo, edenimidhi mandhi uttha chethulatho venakki vellevaallu.",
    "chapter": 1,
    "search": "File:Nalanda - 046 View of Lower Wall (9250673485).jpg",
    "visual_type": "ai_image",
@@ -1120,7 +1168,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "pan_left"
     },
     {
      "still": {
@@ -1130,12 +1178,12 @@
       "setting": "Nalanda monastery in the 7th century, tall plastered red-brick halls of four storeys with wooden balconies, brick courtyards, a stone well, mango trees, lotus ponds",
       "weather": "clear warm morning",
       "light": "warm morning sun, long soft shadows",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "natural warm colours, realistic cinematic film still",
       "details": "dust on the road, long shadows",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "cue": "ఇద్దరు"
     }
    ]
@@ -1153,7 +1201,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1173,12 +1221,12 @@
       "setting": "a stony mountain path in Central Asia, pine trees, snowy peaks far away",
       "weather": "cold clear day",
       "light": "bright cold sunlight",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "natural warm colours, realistic cinematic film still",
       "details": "a walking stick, a small lamp hanging from the backpack, rocks and pines",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "label": "XUANZANG"
     }
    ]
@@ -1197,7 +1245,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "pan_left"
     },
     {
      "still": {
@@ -1207,12 +1255,12 @@
       "setting": "a high snowy mountain pass in Central Asia",
       "weather": "cold windy day, blowing snow",
       "light": "flat white daylight",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "natural warm colours, realistic cinematic film still",
       "details": "footprints in snow, wind-blown powder",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "cue": "మంచు"
     }
    ]
@@ -1221,28 +1269,23 @@
    "narration": "నలంద దగ్గరికి రాగానే, రెండు వందల మంది సన్యాసులు ఎదురొచ్చారు.",
    "narration_roman": "Nalanda dhaggariki raagaane, rendu vandhala mandhi sanyaasulu edhurochchaaru.",
    "chapter": 1,
-   "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
+   "search": "File:Monasteries - Nalanda Mahavihara (3).jpg",
    "visual_type": "ai_image",
-   "visual": "a crowd of monks in saffron robes walking out along a village road to meet a traveller, seen from behind, umbrellas and ",
-   "shots": [
-    {
-     "still": {
-      "subject": "a crowd of monks in saffron robes walking out along a village road to meet a traveller, seen from behind, umbrellas and banners raised",
-      "moment": "two hundred monks come out to receive him",
-      "people": "Indian and Chinese Buddhist monks of the 7th century in saffron and brown robes with shaven heads, seen small, from behind or in three-quarter view with faces in shadow",
-      "setting": "Nalanda monastery in the 7th century, tall plastered red-brick halls of four storeys with wooden balconies, brick courtyards, a stone well, mango trees, lotus ponds",
-      "weather": "clear warm morning",
-      "light": "warm morning sun, long soft shadows",
-      "camera": "high three-quarter angle, 28 mm lens",
-      "grade": "natural warm colours, realistic cinematic film still",
-      "details": "white parasols, coloured cloth banners, flower garlands",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "pan_left",
-     "label": "200 MONKS",
-     "label_te": "రెండు వందల సన్యాసులు"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "The Life of Hiuen-Tsiang by the Shaman Hwui Li",
+     "source": "tr. Samuel Beal (1911), Book III p. 106: https://archive.org/details/lifeofhuuentsian00sham",
+     "headline": "THE WELCOME",
+     "paragraphs": [
+      "with two hundred priests and some thousand lay patrons, who surrounded him as he went, recounting his praises, and carrying standards, umbrellas, flowers and perfumes"
+     ],
+     "highlight": [
+      "with two hundred priests and some thousand lay patrons"
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "వెనక వేల మంది జనం. గొడుగులు, జెండాలు, పూలు, సువాసనలతో ఒక పెద్ద ఊరేగింపు.",
@@ -1258,14 +1301,14 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "pan_right"
     },
     {
      "search": "File:Monasteries - Nalanda Mahavihara (1).jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "cue": "ఊరేగింపు"
     }
    ]
@@ -1283,7 +1326,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ]
   },
@@ -1308,7 +1351,7 @@
       "details": "palm-leaf books on a low table, a brass lamp",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "label": "SILABHADRA"
     }
    ]
@@ -1334,7 +1377,7 @@
       "details": "the teacher's bare feet on a mat, a bamboo backpack set aside",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1351,13 +1394,13 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ]
   },
   {
-   "narration": "ఆ మాట వినగానే, ఆ ముసలి గురువు కళ్ళలో నీళ్ళు తిరిగాయి.",
-   "narration_roman": "Aa maata vinagaane, aa musali guruvu kallalo neellu thirigaayi.",
+   "narration": "మాట వినగానే, ముసలి గురువు కళ్ళలో నీళ్ళు తిరిగాయి.",
+   "narration_roman": "Maata vinagaane, musali guruvu kallalo neellu thirigaayi.",
    "chapter": 2,
    "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
@@ -1376,13 +1419,13 @@
       "details": "wrinkled hand, rough cotton cloth, soft lamp light",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ]
   },
   {
-   "narration": "ఆయన శిష్యుడు, మూడేళ్ళ కిందటి ఒక కథ అందరి ముందు చెప్పడం మొదలుపెట్టాడు.",
-   "narration_roman": "Aayana shishyudu, moodella kindhati oka katha andhari mundhu cheppadam modhalupettaadu.",
+   "narration": "శీలభద్రుడి శిష్యుడు, మూడేళ్ళ కిందటి ఒక కథ అందరి ముందు చెప్పడం మొదలుపెట్టాడు.",
+   "narration_roman": "Sheelabhadhrudi shishyudu, moodella kindhati oka katha andhari mundhu cheppadam modhalupettaadu.",
    "chapter": 2,
    "search": "File:Inside Monasteries - Nalanda Mahavihara (5).jpg",
    "visual_type": "ai_image",
@@ -1396,19 +1439,19 @@
       "setting": "a large hall of the 7th century at Nalanda, plastered brick walls, wooden pillars painted red, cotton mats on a brick floor",
       "weather": "clear warm morning",
       "light": "warm light from tall doorways, soft shadows",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "natural warm colours, realistic cinematic film still",
       "details": "rows of shaven heads, a lamp on a stand",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     },
     {
      "search": "File:Inside Monasteries - Nalanda Mahavihara (5).jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1428,12 +1471,12 @@
       "setting": "a small square monastery cell of plastered brick at Nalanda, a niche cut into the thick wall holding palm-leaf books, a low wooden seat, a clay oil lamp",
       "weather": "calm night",
       "light": "one small clay oil lamp, warm steady light, deep shadows",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "warm amber and brown, realistic film still",
       "details": "a clay water pot, a folded robe, a small lamp",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1453,12 +1496,12 @@
       "setting": "a small square monastery cell of plastered brick at Nalanda, a niche cut into the thick wall holding palm-leaf books, a low wooden seat, a clay oil lamp",
       "weather": "calm night",
       "light": "one small clay oil lamp, warm steady light, deep shadows",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "warm amber and brown, realistic film still",
       "details": "a full brass bowl, dust, a lamp burning low",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ]
   },
@@ -1466,28 +1509,32 @@
    "narration": "ఆ రాత్రి కలలో, బంగారం, స్ఫటికం, వెండి రంగుల్లో ముగ్గురు కనిపించారని కథ.",
    "narration_roman": "Aa raathri kalalo, bangaaram, sphatikam, vendi rangullo mugguru kanipinchaarani katha.",
    "chapter": 2,
-   "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
+   "search": "File:Meditation Platforms - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
-   "visual": "three tall figures in shining gold, crystal-clear and silver robes standing in soft mist at the foot of a sleeping mat, ",
-   "shots": [
-    {
-     "still": {
-      "subject": "three tall figures in shining gold, crystal-clear and silver robes standing in soft mist at the foot of a sleeping mat, seen from far behind, faces hidden",
-      "moment": "the dream of the three",
-      "people": "three tall figures in gold, clear crystal and silver robes, faces hidden in mist, and one old monk asleep",
-      "setting": "a small square monastery cell of plastered brick at Nalanda, a niche cut into the thick wall holding palm-leaf books, a low wooden seat, a clay oil lamp",
-      "weather": "calm night",
-      "light": "one small clay oil lamp, warm steady light, deep shadows",
-      "camera": "medium shot, 35 mm lens, eye level",
-      "grade": "warm amber and brown, realistic film still",
-      "details": "soft mist on the floor, a lamp burning low",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "pan_left",
-     "label": "A DREAM",
-     "label_te": "ఒక కల"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "THE DREAM (A STORY)",
+     "items": [
+      {
+       "text": "బంగారం రంగు",
+       "ok": true,
+       "at": 1.6
+      },
+      {
+       "text": "స్ఫటికం రంగు",
+       "ok": true,
+       "at": 2.4
+      },
+      {
+       "text": "వెండి రంగు",
+       "ok": true,
+       "at": 3.2
+      }
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "వాళ్ళు చెప్పారట, చైనా నుంచి ఒక సన్యాసి నీ దగ్గర నేర్చుకోవడానికి వస్తున్నాడు.",
@@ -1532,8 +1579,8 @@
    ]
   },
   {
-   "narration": "ఆ రోజు నుంచే నొప్పి ఆగిపోయిందని, ఆ శిష్యుడు అందరి ముందు చెప్పాడు.",
-   "narration_roman": "Aa roju nunchey noppi aagipoyindhani, aa shishyudu andhari mundhu cheppaadu.",
+   "narration": "అదే రోజు నుంచి నొప్పి ఆగిపోయిందని, ఆ శిష్యుడు అందరి ముందు చెప్పాడు.",
+   "narration_roman": "Adhe roju nunchi noppi aagipoyindhani, aa shishyudu andhari mundhu cheppaadu.",
    "chapter": 2,
    "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
@@ -1547,7 +1594,7 @@
       "setting": "a small square monastery cell of plastered brick at Nalanda, a niche cut into the thick wall holding palm-leaf books, a low wooden seat, a clay oil lamp",
       "weather": "calm night",
       "light": "soft morning light through a doorway",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
       "grade": "warm amber and brown, realistic film still",
       "details": "a rolled mat, an empty bowl, dust in the light",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
@@ -1621,8 +1668,8 @@
    ]
   },
   {
-   "narration": "ఇప్పుడు షువాన్‌జాంగ్‌కి రోజూ ఏం ఇచ్చేవాళ్ళో వింటే, షాక్ అవుతారు.",
-   "narration_roman": "Ippudu Xuanzangki rojoo em ichchevaallo vinte, shock avuthaaru.",
+   "narration": "నలందలో షువాన్‌జాంగ్‌కి రోజూ ఏం ఇచ్చేవాళ్ళో, ఒక్కసారి ఊహించండి.",
+   "narration_roman": "Nalandalo Xuanzangki rojoo em ichchevaallo, okkasaari oohinchandi.",
    "chapter": 3,
    "search": "File:Nalanda - Fresh Students Quarters.jpg",
    "visual_type": "ai_image",
@@ -1641,30 +1688,37 @@
    "narration": "రోజుకి నూట ఇరవై పండ్లు, ఇరవై వక్కలు, ఇరవై జాజికాయలు, కొంచెం కర్పూరం.",
    "narration_roman": "Rojuki noota iravai pandlu, iravai vakkalu, iravai jaajikaayalu, konchem karpooram.",
    "chapter": 3,
-   "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
+   "search": "File:Nalanda - Fresh Students Quarters.jpg",
    "visual_type": "ai_image",
-   "visual": "a wide brass tray on a brick floor holding a heap of round yellow fruits, a small pile of areca nuts, nutmegs and a lump",
-   "shots": [
-    {
-     "still": {
-      "subject": "a wide brass tray on a brick floor holding a heap of round yellow fruits, a small pile of areca nuts, nutmegs and a lump of white camphor",
-      "moment": "the daily gift for one student",
-      "people": "no people visible",
-      "setting": "Nalanda monastery in the 7th century, tall plastered red-brick halls of four storeys with wooden balconies, brick courtyards, a stone well, mango trees, lotus ponds",
-      "weather": "clear warm morning",
-      "light": "warm morning sun from a doorway",
-      "camera": "high angle top view, 35 mm lens",
-      "grade": "natural warm colours, realistic cinematic film still",
-      "details": "neatly arranged piles, a banana leaf under them",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "zoom_out",
-     "label": "120 FRUITS",
-     "label_te": "రోజుకి"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "ONE DAY'S GIFT",
+     "items": [
+      {
+       "text": "120 పండ్లు",
+       "ok": true,
+       "at": 0.8
+      },
+      {
+       "text": "20 వక్కలు",
+       "ok": true,
+       "at": 1.8
+      },
+      {
+       "text": "20 జాజికాయలు",
+       "ok": true,
+       "at": 2.8
+      },
+      {
+       "text": "కర్పూరం",
+       "ok": true,
+       "at": 3.8
+      }
+     ]
     }
-   ],
-   "callout": "120 + 20 + 20",
-   "callout_sub": "ఒక్క రోజుకి"
+   }
   },
   {
    "narration": "ఇంకా మగధలో మాత్రమే పండే, పెద్ద గింజల మహాశాలి బియ్యం.",
@@ -1680,7 +1734,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "zoom_out"
     },
     {
      "still": {
@@ -1695,14 +1749,14 @@
       "details": "steam, a banana leaf, a brass spoon",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "cue": "బియ్యం"
     }
    ]
   },
   {
-   "narration": "ఆ బియ్యం రాజులకీ, పెద్ద పండితులకీ మాత్రమే ఇచ్చేవాళ్ళట.",
-   "narration_roman": "Aa biyyam raajulakee, peddha pandithulakee maathrame ichchevaallata.",
+   "narration": "మహాశాలి బియ్యాన్ని రాజులకీ, పెద్ద పండితులకీ మాత్రమే ఇచ్చేవాళ్ళట.",
+   "narration_roman": "Mahaashaali biyyaanni raajulakee, peddha pandithulakee maathrame ichchevaallata.",
    "chapter": 3,
    "search": "File:Nalanda Mahavihara Archaeological Site 20.jpg",
    "visual_type": "ai_image",
@@ -1713,7 +1767,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1738,7 +1792,7 @@
       "details": "a brass bell on the elephant, dust, a rope",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "label": "1 ELEPHANT",
      "label_te": "ఒక ఏనుగు"
     }
@@ -1757,7 +1811,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -1775,7 +1829,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "pan_left"
     },
     {
      "still": {
@@ -1790,7 +1844,7 @@
       "details": "clay pots, cane baskets, green paddy",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "cue": "గ్రామాల"
     }
    ],
@@ -1798,7 +1852,7 @@
    "callout_sub": "గ్రామాలు"
   },
   {
-   "narration": "ఆ ఊళ్ళలో రెండు వందల కుటుంబాలు, రోజూ బియ్యం, వెన్న, పాలు పంపేవి.",
+   "narration": "ఆ ఊళ్ళలోని రెండు వందల కుటుంబాలు, రోజూ బియ్యం, వెన్న, పాలు పంపేవి.",
    "narration_roman": "Aa oollalo rendu vandhala kutumbaalu, rojoo biyyam, venna, paalu pampevi.",
    "chapter": 3,
    "search": "File:Nalanda Mahavihara Archaeological Site 40.jpg",
@@ -1811,7 +1865,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -1838,8 +1892,8 @@
    }
   },
   {
-   "narration": "లోపల ఎంత మంది ఉండేవాళ్ళు? షువాన్‌జాంగ్ లెక్క ప్రకారం, ఎప్పుడూ పది వేల మంది.",
-   "narration_roman": "Lopala entha mandhi undevaallu? Xuanzang lekka prakaaram, eppudoo padhi vela mandhi.",
+   "narration": "లోపల ఎంత మంది? షువాన్‌జాంగ్ లెక్క ప్రకారం, పది వేల మంది. మామూలు విషయం కాదు.",
+   "narration_roman": "Lopala entha mandhi? Xuanzang lekka prakaaram, padhi vela mandhi. Maamoolu vishayam kaadhu.",
    "chapter": 3,
    "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
@@ -1858,7 +1912,7 @@
       "details": "thousands of shaven heads, wooden balconies all around",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "10,000",
      "label_te": "పది వేల మంది",
      "clip": {
@@ -1874,8 +1928,8 @@
    ]
   },
   {
-   "narration": "ఇత్సింగ్ అనే ఇంకో చైనా యాత్రికుడు, తర్వాత పదేళ్ళు ఇక్కడే ఉండి, మూడు వేలకు పైనే అని రాశాడు.",
-   "narration_roman": "Itsing ane inko China yaathrikudu, tharvaatha padhellu ikkade undi, moodu velaku paine ani raashaadu.",
+   "narration": "ఇత్సింగ్ అనే చైనా యాత్రికుడు, తర్వాత పదేళ్ళు ఇక్కడే ఉన్నాడు. అతని లెక్క, మూడు వేలకు పైనే.",
+   "narration_roman": "Itsing ane China yaathrikudu, tharvaatha padhellu ikkade unnaadu. Athani lekka, moodu velaku paine.",
    "chapter": 3,
    "search": "File:Nalanda Mahavihara Archaeological Site 50.jpg",
    "visual_type": "ai_image",
@@ -1886,7 +1940,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "callout": "3,000+",
@@ -1905,7 +1959,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1958,7 +2012,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "pan_right"
     },
     {
      "still": {
@@ -1973,7 +2027,7 @@
       "details": "palm-leaf books on laps, a neem tree",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "cue": "క్లాసులు"
     }
    ]
@@ -1999,7 +2053,7 @@
       "details": "oil lamps being lit along the veranda",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ]
   },
@@ -2016,7 +2070,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2041,7 +2095,7 @@
       "details": "ripples on the water, a drum on a shelf behind",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "label": "WATER CLOCK",
      "label_te": "నీళ్ళ గడియారం",
      "clip": {
@@ -2069,14 +2123,14 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "zoom_out"
     },
     {
      "search": "File:Nalanda - 039 Monastic Wall and Trees (9250741035).jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "cue": "గేటు"
     }
    ]
@@ -2085,28 +2139,23 @@
    "narration": "పై అంతస్తుల గదులు మేఘాలను తాకుతున్నట్టు ఉండేవని, ఆ బయోగ్రఫీ రాసింది.",
    "narration_roman": "Pai anthasthula gadhulu meghaalanu thaakuthunnattu undevani, aa biography raasindhi.",
    "chapter": 3,
-   "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
+   "search": "File:Nalanda - 039 Monastic Wall and Trees (9250741035).jpg",
    "visual_type": "ai_image",
-   "visual": "tall plastered red-brick halls of four storeys with wooden balconies and tiled roofs rising into low morning cloud",
-   "shots": [
-    {
-     "still": {
-      "subject": "tall plastered red-brick halls of four storeys with wooden balconies and tiled roofs rising into low morning cloud",
-      "moment": "the upper rooms in the clouds",
-      "people": "Indian and Chinese Buddhist monks of the 7th century in saffron and brown robes with shaven heads, seen small, from behind or in three-quarter view with faces in shadow",
-      "setting": "Nalanda monastery in the 7th century, tall plastered red-brick halls of four storeys with wooden balconies, brick courtyards, a stone well, mango trees, lotus ponds",
-      "weather": "low morning cloud and mist",
-      "light": "warm morning sun, long soft shadows",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
-      "grade": "natural warm colours, realistic cinematic film still",
-      "details": "carved wooden eaves, red pillars, clouds drifting",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "pan_right",
-     "label": "ABOVE THE CLOUDS",
-     "label_te": "మేఘాల పైన"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "The Life of Hiuen-Tsiang by the Shaman Hwui Li",
+     "source": "tr. Samuel Beal (1911), Book III p. 111: https://archive.org/details/lifeofhuuentsian00sham",
+     "headline": "ABOVE THE CLOUDS",
+     "paragraphs": [
+      "and the upper rooms tower above the clouds."
+     ],
+     "highlight": [
+      "and the upper rooms tower above the clouds."
+     ]
     }
-   ]
+   }
   },
   {
    "narration": "లోతైన చెరువుల్లో నీలి కలువలు, ఎర్రటి పూలు, చుట్టూ మామిడి తోటల నీడ.",
@@ -2122,7 +2171,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     },
     {
      "footage": "mango tree orchard",
@@ -2130,7 +2179,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "cue": "మామిడి"
     }
    ]
@@ -2148,7 +2197,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2168,18 +2217,18 @@
       "setting": "Nalanda monastery in the 7th century, tall plastered red-brick halls of four storeys with wooden balconies, brick courtyards, a stone well, mango trees, lotus ponds",
       "weather": "clear warm morning",
       "light": "warm late afternoon sun",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
       "grade": "natural warm colours, realistic cinematic film still",
       "details": "baskets of earth, bamboo poles, a mango grove",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ]
   },
   {
-   "narration": "ఆ మాట దాదాపు నిజమైంది. ఈ చోటు దాదాపు ఎనిమిది వందల ఏళ్ళు నడిచింది.",
-   "narration_roman": "Aa maata dhaadhaapu nijamaindhi. Ee chotu dhaadhaapu enimidhi vandhala ellu nadichindhi.",
+   "narration": "ఆ జోస్యం దాదాపు నిజమైంది. ఈ చోటు దాదాపు ఎనిమిది వందల ఏళ్ళు నడిచింది.",
+   "narration_roman": "Aa jyosyam dhaadhaapu nijamaindhi. Ee chotu dhaadhaapu enimidhi vandhala ellu nadichindhi.",
    "chapter": 3,
    "search": "File:Nalanda Mahavihara Archaeological Site 05.jpg",
    "visual_type": "ai_image",
@@ -2190,7 +2239,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "callout": "800",
@@ -2199,7 +2248,7 @@
   {
    "narration": "ఈ క్యాంపస్ పేరు ఇండియా దాటి, సముద్రాలు కూడా దాటి వెళ్ళింది.",
    "narration_roman": "Ee campus peru India dhaati, samudhraalu kooda dhaati vellindhi.",
-   "chapter": 3,
+   "chapter": 4,
    "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 10.jpg",
@@ -2210,14 +2259,14 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ]
   },
   {
    "narration": "సుమత్రా దీవిని ఏలిన బాలపుత్రదేవుడు అనే రాజు, ఇక్కడ ఒక విహారం కట్టించాడు.",
    "narration_roman": "Sumathra dheevini elina Baalaputhradhevudu ane raaju, ikkada oka vihaaram kattinchaadu.",
-   "chapter": 3,
+   "chapter": 4,
    "search": "File:Nalanda Inscription of Devapāla Obverse.jpg",
    "visual_type": "ai_image",
    "visual": "map graphic scene",
@@ -2273,7 +2322,7 @@
   {
    "narration": "ఆ విహారం ఖర్చుల కోసం, ఐదు ఊళ్ళ ఆదాయం ఇచ్చారు. ఆ రాగి రేకు ఇదే.",
    "narration_roman": "Aa vihaaram kharchula kosam, aidhu oolla aadhaayam ichchaaru. Aa raagi reku idhe.",
-   "chapter": 3,
+   "chapter": 4,
    "search": "File:Nalanda Inscription of Devapāla Obverse.jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Nalanda Inscription of Devapāla Obverse.jpg",
@@ -2283,16 +2332,16 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "callout": "5",
    "callout_sub": "ఊళ్ళు"
   },
   {
-   "narration": "అంటే పన్నెండు వందల ఏళ్ళ క్రితమే, ఇది ఒక ఇంటర్నేషనల్ క్యాంపస్.",
-   "narration_roman": "Ante pannendu vandhala ella krithame, idhi oka international campus.",
-   "chapter": 3,
+   "narration": "అంటే పన్నెండు వందల ఏళ్ళ క్రితమే, ఇంటర్నేషనల్ క్యాంపస్. దిమ్మతిరిగే నిజం.",
+   "narration_roman": "Ante pannendu vandhala ella krithame, international campus. Dhimmathirige nijam.",
+   "chapter": 4,
    "search": "File:Monastery 5 - Nalanda Mahavihara (8).jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Monastery 5 - Nalanda Mahavihara (8).jpg",
@@ -2302,14 +2351,14 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ]
   },
   {
    "narration": "ఇంకో కథ కూడా ఉంది. నాగార్జునుడు ఇక్కడ పాఠాలు చెప్పాడని అంటారు.",
    "narration_roman": "Inko katha kooda undhi. Naagaarjunudu ikkada paataalu cheppaadani antaaru.",
-   "chapter": 3,
+   "chapter": 4,
    "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
    "visual": "an old teacher in a simple saffron robe seated under a large tree teaching a few students, seen from far behind",
@@ -2322,19 +2371,19 @@
       "setting": "Nalanda monastery in the 7th century, tall plastered red-brick halls of four storeys with wooden balconies, brick courtyards, a stone well, mango trees, lotus ponds",
       "weather": "clear warm morning",
       "light": "soft golden afternoon light",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
       "grade": "natural warm colours, realistic cinematic film still",
       "details": "a palm-leaf book, roots of the tree, soft dust",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ]
   },
   {
    "narration": "కానీ ఆ మాటకి ప్రూఫ్ చాలా తక్కువ అని, చరిత్రకారులే రాస్తున్నారు.",
    "narration_roman": "Kaani aa maataki proof chaala thakkuva ani, charithrakaarule raasthunnaaru.",
-   "chapter": 3,
+   "chapter": 4,
    "search": "File:Nalanda Mahavihara Archaeological Site 15.jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Nalanda Mahavihara Archaeological Site 15.jpg",
@@ -2344,47 +2393,35 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ]
   },
   {
    "narration": "షువాన్‌జాంగ్ ఇక్కడ రెండు మూడేళ్ళు చదివాడు. ఇత్సింగ్ అయితే పదేళ్ళు ఉన్నాడు.",
    "narration_roman": "Xuanzang ikkada rendu moodellu chadhivaadu. Itsing ayithe padhellu unnaadu.",
-   "chapter": 3,
+   "chapter": 4,
    "search": "File:Inside Monasteries - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Inside Monasteries - Nalanda Mahavihara (1).jpg",
-   "shots": [
-    {
-     "search": "File:Inside Monasteries - Nalanda Mahavihara (1).jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in"
-    },
-    {
-     "still": {
-      "subject": "a monk writing on a palm leaf with a stylus by a small oil lamp, seen from behind his shoulder",
-      "moment": "years of study",
-      "people": "one Buddhist monk of the 7th century in a brown robe, seen from behind or as a dark silhouette, face not visible",
-      "setting": "a small square monastery cell of plastered brick at Nalanda, a niche cut into the thick wall holding palm-leaf books, a low wooden seat, a clay oil lamp",
-      "weather": "calm night",
-      "light": "one small clay oil lamp, warm steady light, deep shadows",
-      "camera": "medium shot, 35 mm lens, eye level",
-      "grade": "warm amber and brown, realistic film still",
-      "details": "a stack of palm leaves tied with string, an ink pot",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
+   "visual": "split graphic scene",
+   "scene": {
+    "type": "split",
+    "split": {
+     "left": {
+      "search": "File:Inside Monasteries - Nalanda Mahavihara (1).jpg",
+      "label": "XUANZANG: 2-3 YEARS"
      },
-     "motion": "pan_right",
-     "cue": "ఇత్సింగ్"
+     "right": {
+      "search": "File:Monastery 5 - Nalanda Mahavihara (8).jpg",
+      "label": "YIJING: 10 YEARS"
+     }
     }
-   ]
+   }
   },
   {
-   "narration": "ఆ తర్వాత వచ్చిన ప్రశ్న ఒక్కటే. ఈ జ్ఞానం అంతా ఇంటికి ఎలా మోసుకెళ్ళాలి?",
-   "narration_roman": "Aa tharvaatha vachchina prashna okkate. Ee gnaanam anthaa intiki elaa mosukellaali?",
-   "chapter": 3,
+   "narration": "చదువు అయిపోయాక ఒకటే ప్రశ్న. ఈ జ్ఞానం అంతా ఇంటికి ఎలా మోసుకెళ్ళాలి?",
+   "narration_roman": "Chadhuvu ayipoyaaka okate prashna. Ee gnaanam anthaa intiki elaa mosukellaali?",
+   "chapter": 4,
    "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
    "visual": "bundles of palm-leaf books wrapped in red cloth and tied with cord, stacked on a brick floor beside a bamboo backpack",
@@ -2418,7 +2455,7 @@
   {
    "narration": "ఒక చిన్న రిక్వెస్ట్. హిస్టరీ, స్పేస్, సైన్స్, మన గుడులు... ఈ నాలెడ్జ్ ఇంకా కావాలంటే, సబ్‌స్క్రైబ్ చేసుకోండి. మీ ఒక్క లైక్ మాకు ఎంతో ధైర్యం. మన ఫ్యామిలీలో మీరూ ఒకరు అవ్వండి.",
    "narration_roman": "Oka chinna request. History, Space, Science, Mana gudulu... ee knowledge inkaa kaavaalante, subscribe chesukondi. Mee okka like maaku entho dhairyam. Mana family lo meeruu okaru avvandi.",
-   "chapter": 3,
+   "chapter": 4,
    "search": "Palm-leaf manuscript",
    "visual_type": "ai_image",
    "visual": "a brass telescope under a starry sky near an old stone temple, no people",
@@ -2460,7 +2497,7 @@
   {
    "narration": "ఈ వీడియోని మీ వాట్సాప్ స్టేటస్‌లో, ఇన్‌స్టా, ఫేస్‌బుక్ స్టోరీల్లో షేర్ చేస్తారు కదా? మన పిల్లలకీ మన అసలు చరిత్ర తెలియాలి. ఎంత ఎదిగినా, మన మూలాల్ని మర్చిపోకూడదు.",
    "narration_roman": "Ee video ni mee WhatsApp status lo, Insta, Facebook storyllo share chesthaaru kadhaa? Mana pillalakii mana asalu charithra theliyaali. Entha edhiginaa, mana moolaalni marchipokoodadhu.",
-   "chapter": 3,
+   "chapter": 4,
    "search": "Banyan tree roots India",
    "visual_type": "ai_image",
    "visual": "a great old banyan tree and its roots in red soil, no people",
@@ -2487,7 +2524,7 @@
   {
    "narration": "ఏ ప్రశ్న ఉన్నా కామెంట్‌లో అడగండి. ప్రతి కామెంట్ నేను చదువుతాను. ఆధారాలు డిస్క్రిప్షన్‌లో చూడొచ్చు. ఇప్పుడు మళ్ళీ కథలోకి.",
    "narration_roman": "Ae prashna unnaa comment lo adagandi. Prathi comment nenu chaduvuthaanu. Aadhaaraalu description lo choodochu. Ippudu mallii kathaloki.",
-   "chapter": 3,
+   "chapter": 4,
    "search": "Old books library",
    "visual_type": "ai_image",
    "visual": "a glowing phone beside a glass of tea, then a desk with books and research papers, no people",
@@ -2527,8 +2564,8 @@
    "seed_beat": 69
   },
   {
-   "narration": "షువాన్‌జాంగ్ చైనాకి తిరిగి వెళ్ళేటప్పుడు, పుస్తకాల మూటలు ఒక పడవ ఎక్కించారు.",
-   "narration_roman": "Xuanzang Chinaki thirigi vellettappudu, pusthakaala mootalu oka padava ekkinchaaru.",
+   "narration": "పుస్తకాల మూటలు ఒక పడవ ఎక్కాయి. షువాన్‌జాంగ్ చైనాకి తిరిగి వెళ్తున్నాడు.",
+   "narration_roman": "Pusthakaala mootalu oka padava ekkaayi. Xuanzang Chinaki thirigi velthunnaadu.",
    "chapter": 4,
    "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
    "visual_type": "ai_image",
@@ -2542,7 +2579,7 @@
       "setting": "a wide brown river in north-west India in the 7th century, a wooden ferry boat loaded with cloth-wrapped bundles of palm-leaf books, low dry hills on the far bank",
       "weather": "calm grey morning",
       "light": "pale grey morning light",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "cold grey and brown, realistic film still",
       "details": "ropes, wet planks, a bamboo pole",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
@@ -2567,26 +2604,80 @@
    "chapter": 4,
    "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
    "visual_type": "ai_image",
-   "visual": "a man in a white dhoti sitting on top of cloth-wrapped bundles in a wooden boat, holding them with both arms, seen from ",
-   "shots": [
-    {
-     "still": {
-      "subject": "a man in a white dhoti sitting on top of cloth-wrapped bundles in a wooden boat, holding them with both arms, seen from behind",
-      "moment": "the book keeper on the boat",
-      "people": "a Chinese Buddhist monk of the 7th century in a brown robe and a few boatmen in white dhotis, seen small and from behind, faces not visible",
-      "setting": "a wide brown river in north-west India in the 7th century, a wooden ferry boat loaded with cloth-wrapped bundles of palm-leaf books, low dry hills on the far bank",
-      "weather": "strong wind, grey storm clouds, rough water",
-      "light": "grey stormy daylight",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
-      "grade": "cold grey and brown, realistic film still",
-      "details": "wet cloth, ropes, the wide brown river ahead",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "pan_right",
-     "label": "SINDHU",
-     "label_te": "సింధు నది"
+   "visual": "map graphic scene",
+   "scene": {
+    "type": "map",
+    "map": {
+     "pins": [
+      {
+       "lonlat": [
+        85.4439,
+        25.1367
+       ],
+       "label": "Nalanda",
+       "at": 0.3
+      },
+      {
+       "lonlat": [
+        72.43,
+        34.03
+       ],
+       "label": "Sindhu crossing",
+       "at": 1.4
+      },
+      {
+       "lonlat": [
+        108.94,
+        34.34
+       ],
+       "label": "Chang'an (China)",
+       "at": 2.6
+      }
+     ],
+     "routes": [
+      {
+       "from": [
+        85.4439,
+        25.1367
+       ],
+       "to": [
+        72.43,
+        34.03
+       ],
+       "at": 0.8,
+       "color": "#F59E0B",
+       "dashed": true
+      },
+      {
+       "from": [
+        72.43,
+        34.03
+       ],
+       "to": [
+        108.94,
+        34.34
+       ],
+       "at": 2.0,
+       "color": "#F59E0B",
+       "dashed": true
+      }
+     ],
+     "focus": [
+      [
+       85.4439,
+       25.1367
+      ],
+      [
+       72.43,
+       34.03
+      ],
+      [
+       108.94,
+       34.34
+      ]
+     ]
     }
-   ],
+   },
    "seed_beat": 69
   },
   {
@@ -2610,7 +2701,7 @@
       "details": "white spray, dark clouds, a bundle about to slide",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "clip": {
       "t0": "a wooden boat loaded with bundles rocks on rough brown river waves under grey clouds.",
       "t1": "the waves lift the boat and spray flies.",
@@ -2626,8 +2717,8 @@
    "seed_beat": 70
   },
   {
-   "narration": "పడవ ఊగిపోయింది. భయంతో ఆ కాపలా మనిషి నీళ్ళలో పడిపోయాడు.",
-   "narration_roman": "Padava oogipoyindhi. Bhayamtho aa kaapalaa manishi neellalo padipoyaadu.",
+   "narration": "పడవ ఊగిపోయింది. కాపలా మనిషికి ముచ్చెమటలు పట్టాయి, నీళ్ళలో పడిపోయాడు.",
+   "narration_roman": "Padava oogipoyindhi. Kaapalaa manishiki muchchematalu pattaayi, neellalo padipoyaadu.",
    "chapter": 4,
    "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
    "visual_type": "ai_image",
@@ -2646,7 +2737,7 @@
       "details": "spray, a rope trailing in the water",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 71
@@ -2673,7 +2764,7 @@
       "details": "red cloth darkened by water, foam",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "50 LOST",
      "label_te": "యాభై పోయాయి"
     }
@@ -2681,8 +2772,8 @@
    "seed_beat": 72
   },
   {
-   "narration": "ఆ ఊరి రాజు అన్నాడట, పూల విత్తనాలు తీసుకెళ్తే ఈ నది ఇలాగే చేస్తుంది అని.",
-   "narration_roman": "Aa oori raaju annaadata, poola vitthanaalu theesukelthe ee nadhi ilaage chesthundhi ani.",
+   "narration": "ఒడ్డుకి వచ్చిన రాజు అన్నాడట, పూల విత్తనాలు తీసుకెళ్తే ఈ నది ఇలాగే చేస్తుంది అని.",
+   "narration_roman": "Odduki vachchina raaju annaadata, poola vitthanaalu theesukelthe ee nadhi ilaage chesthundhi ani.",
    "chapter": 4,
    "search": "File:Nalanda Mahavihara Archaeological Site 30.jpg",
    "visual_type": "ai_image",
@@ -2694,14 +2785,14 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 73
   },
   {
-   "narration": "నమ్మకం ఏదైనా, మిగతా పుస్తకాలు, సామాను అంతా కష్టపడి కాపాడుకున్నారు.",
-   "narration_roman": "Nammakam edhainaa, migathaa pusthakaalu, saamaanu anthaa kashtapadi kaapaadukunnaaru.",
+   "narration": "మిగతా పుస్తకాలు కాపాడుకున్నారు. మరి నలందలో మిగిలిన పుస్తకాల సంగతి ఏంటి?",
+   "narration_roman": "Migathaa pusthakaalu kaapaadukunnaaru. Mari Nalandalo migilina pusthakaala sangathi enti?",
    "chapter": 4,
    "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
    "visual_type": "ai_image",
@@ -2715,12 +2806,12 @@
       "setting": "a wide brown river in north-west India in the 7th century, a wooden ferry boat loaded with cloth-wrapped bundles of palm-leaf books, low dry hills on the far bank",
       "weather": "clearing after a storm",
       "light": "weak sun breaking through clouds",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "cold grey and brown, realistic film still",
       "details": "footprints in the sand, a wooden boat pulled up",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 74
@@ -2751,8 +2842,8 @@
    "seed_beat": 75
   },
   {
-   "narration": "వాటిని మోయడానికి ఇరవై గుర్రాలు కావాల్సి వచ్చాయి. అంటే ఒక చిన్న లారీ లోడ్ అంత.",
-   "narration_roman": "Vaatini moyadaaniki iravai gurraalu kaavaalsi vachchaayi. Ante oka chinna lorry load antha.",
+   "narration": "వాటిని మోయడానికి ఇరవై గుర్రాలు కావాల్సి వచ్చాయి. కళ్లు తిరిగే లెక్క.",
+   "narration_roman": "Vaatini moyadaaniki iravai gurraalu kaavaalsi vachchaayi. Kallu thirige lekka.",
    "chapter": 4,
    "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
    "visual_type": "ai_image",
@@ -2771,7 +2862,7 @@
       "details": "dust, packs tied with rope, low hills",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "20 HORSES",
      "label_te": "ఇరవై గుర్రాలు"
     }
@@ -2799,7 +2890,7 @@
       "details": "an ink stone, a brush, a palm-leaf book held open with a stone",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "callout": "74",
@@ -2819,7 +2910,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 78
@@ -2837,14 +2928,14 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 79
   },
   {
-   "narration": "ఇప్పుడు కథ అడ్డం తిరుగుతుంది. పోషించే రాజులు మెల్లగా బలహీనమయ్యారు.",
-   "narration_roman": "Ippudu katha addam thiruguthundhi. Poshinche raajulu mellagaa balaheenamayyaaru.",
+   "narration": "ఇక్కడే కథ అడ్డం తిరిగింది. పోషించే రాజులు మెల్లగా బలహీనమయ్యారు.",
+   "narration_roman": "Ikkade katha addam thirigindhi. Poshinche raajulu mellagaa balaheenamayyaaru.",
    "chapter": 5,
    "search": "File:Nalanda - 042 Ruins of Monastery (9250708291).jpg",
    "visual_type": "ai_image",
@@ -2855,7 +2946,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 80
@@ -2864,26 +2955,23 @@
    "narration": "డబ్బు ఇచ్చే వాళ్ళు తగ్గారు. ఆ తర్వాత, కొత్త సైన్యాలు బీహార్ వైపు వచ్చాయి.",
    "narration_roman": "Dabbu ichche vaallu thaggaaru. Aa tharvaatha, kottha sainyaalu Bihar vaipu vachchaayi.",
    "chapter": 5,
-   "search": "File:Nalanda enclosure north.JPG",
+   "search": "File:Nalanda - 042 Ruins of Monastery (9250708291).jpg",
    "visual_type": "ai_image",
-   "visual": "a column of horsemen riding across dry plains towards far palm trees, seen from far behind as dark shapes in dust",
-   "shots": [
-    {
-     "still": {
-      "subject": "a column of horsemen riding across dry plains towards far palm trees, seen from far behind as dark shapes in dust",
-      "moment": "new armies arrive",
-      "people": "horsemen of the late 12th century in quilted armour and turbans, seen small and from far behind as dark shapes, faces not visible",
-      "setting": "a walled brick monastery-fortress on the plains of Bihar around 1200, a tall brick gateway, palm trees, dry fields",
-      "weather": "dusty dry season",
-      "light": "harsh midday sun, haze",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
-      "grade": "faded earthy brown, realistic film still",
-      "details": "a long dust cloud, banners",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "zoom_in"
+   "visual": "document graphic scene",
+   "scene": {
+    "type": "document",
+    "fact": {
+     "title": "Nomination of Nalanda Mahavihara, World Heritage List",
+     "source": "Archaeological Survey of India for UNESCO (2015): https://whc.unesco.org/uploads/nominations/1502.pdf",
+     "headline": "THE LAST YEARS",
+     "paragraphs": [
+      "Furthermore, the growing power of the Khilji army by 13th century CE became consequential to the existence of the Mahaviharas."
+     ],
+     "highlight": [
+      "the growing power of the Khilji army by 13th century CE became consequential to the existence of the Mahaviharas."
+     ]
     }
-   ],
+   },
    "seed_beat": 81
   },
   {
@@ -2907,7 +2995,7 @@
       "details": "a spear, a flag, dust",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_right",
+     "motion": "pan_left",
      "label": "BAKHTIYAR KHILJI"
     }
    ],
@@ -2934,7 +3022,7 @@
       "details": "worn leather cover, a reed pen",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "label": "TABAQAT-I-NASIRI"
     }
    ],
@@ -2953,14 +3041,14 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 84
   },
   {
-   "narration": "రెండు వందల గుర్రపు సైనికులతో, ఒక కోట మీద హఠాత్తుగా దాడి చేశారు.",
-   "narration_roman": "Rendu vandhala gurrapu sainikulatho, oka kota meedha hataatthugaa dhaadi chesaaru.",
+   "narration": "ఒక కోట మీద హఠాత్తుగా దాడి. రెండు వందల గుర్రపు సైనికులు.",
+   "narration_roman": "Oka kota meedha hataatthugaa dhaadi. Rendu vandhala gurrapu sainikulu.",
    "chapter": 5,
    "search": "File:Nalanda enclosure north.JPG",
    "visual_type": "ai_image",
@@ -2979,7 +3067,7 @@
       "details": "dust clouds, small dark shapes of riders, palm trees",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "label": "200 HORSEMEN",
      "label_te": "రెండు వందల గుర్రాలు"
     }
@@ -2999,7 +3087,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 86
@@ -3025,7 +3113,7 @@
       "details": "broken cord, wooden covers, dust",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 87
@@ -3056,8 +3144,8 @@
    "seed_beat": 88
   },
   {
-   "narration": "కానీ ఇక్కడే ఒక పెద్ద ట్విస్ట్. ఆ పుస్తకంలో నలంద అనే పేరే లేదు.",
-   "narration_roman": "Kaani ikkade oka peddha twist. Aa pusthakamlo Nalanda ane pere ledhu.",
+   "narration": "కానీ అసలు ట్విస్ట్ ఇది. ఆ పుస్తకంలో నలంద అనే పేరే లేదు.",
+   "narration_roman": "Kaani asalu twist idhi. Aa pusthakamlo Nalanda ane pere ledhu.",
    "chapter": 5,
    "search": "File:Nalanda Mahavihara Archaeological Site 50.jpg",
    "visual_type": "ai_image",
@@ -3069,7 +3157,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 89
@@ -3130,8 +3218,8 @@
    "seed_beat": 90
   },
   {
-   "narration": "అందుకే ఆ దాడి నలంద మీదేనా, ఒదంతపురి మీదా అని చరిత్రకారులు ఒకే మాట మీద లేరు.",
-   "narration_roman": "Andhuke aa dhaadi Nalanda meedhenaa, Odhanthapuri meedhaa ani charithrakaarulu oke maata meedha leru.",
+   "narration": "అందుకే ఆ దాడి నలంద మీదేనా, ఒదంతపురి మీదా? చరిత్రకారులు ఒకే మాట మీద లేరు.",
+   "narration_roman": "Andhuke aa dhaadi Nalanda meedhenaa, Odhanthapuri meedhaa? Charithrakaarulu oke maata meedha leru.",
    "chapter": 5,
    "search": "File:Monasteries - Nalanda Mahavihara (7).jpg",
    "visual_type": "ai_image",
@@ -3142,7 +3230,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 91
@@ -3160,7 +3248,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
    "callout": "3",
@@ -3180,7 +3268,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 93
@@ -3206,7 +3294,7 @@
       "details": "a cloth bag, a walking staff, weeds",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_left",
+     "motion": "pan_right",
      "label": "DHARMASVAMIN"
     }
    ],
@@ -3225,14 +3313,14 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     },
     {
      "search": "File:Nalanda - 042 Ruins of Monastery (9250708291).jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "cue": "పాడు"
     }
    ],
@@ -3246,16 +3334,30 @@
    "chapter": 5,
    "search": "File:Inside Monasteries - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Inside Monasteries - Nalanda Mahavihara (1).jpg",
-   "shots": [
-    {
-     "search": "File:Inside Monasteries - Nalanda Mahavihara (1).jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out"
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "NALANDA, 1235",
+     "items": [
+      {
+       "text": "84 విహారాలు",
+       "ok": true,
+       "at": 0.8
+      },
+      {
+       "text": "చాలా పాడయ్యాయి",
+       "ok": false,
+       "at": 2.0
+      },
+      {
+       "text": "2 మాత్రమే పనికొచ్చేవి",
+       "ok": true,
+       "at": 3.2
+      }
+     ]
     }
-   ],
+   },
    "seed_beat": 96
   },
   {
@@ -3274,12 +3376,12 @@
       "setting": "half-ruined red-brick monastery courtyards of Nalanda in 1235, broken walls, weeds between bricks, a few dark doorways",
       "weather": "hot still summer evening, dust in the air",
       "light": "last blue light after sunset, one small oil lamp far away",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "muted dark blue and brown, realistic film still",
       "details": "a thin cloth curtain, a small lamp, cracked plaster",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "label": "RAHULA SRIBHADRA"
     }
    ],
@@ -3301,12 +3403,12 @@
       "setting": "half-ruined red-brick monastery courtyards of Nalanda in 1235, broken walls, weeds between bricks, a few dark doorways",
       "weather": "hot still summer evening, dust in the air",
       "light": "last blue light after sunset, one small oil lamp far away",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "muted dark blue and brown, realistic film still",
       "details": "palm-leaf books, broken walls, a few oil lamps",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "label": "70 STUDENTS",
      "label_te": "డెబ్బై మంది",
      "clip": {
@@ -3323,8 +3425,8 @@
    "seed_beat": 98
   },
   {
-   "narration": "ఒక రోజు, పక్క ఊరి జైలు నుంచి ఒక సీక్రెట్ మెసేజ్ వచ్చింది.",
-   "narration_roman": "Oka roju, pakka oori jail nunchi oka secret message vachchindhi.",
+   "narration": "నలంద ఆఖరి గురువుకి, ఒక రోజు జైలు నుంచి సీక్రెట్ మెసేజ్ వచ్చింది.",
+   "narration_roman": "Nalanda aakhari guruvuki, oka roju jail nunchi secret message vachchindhi.",
    "chapter": 5,
    "search": "File:Nalanda - 040 Ruins of Monasteries (9253511832).jpg",
    "visual_type": "ai_image",
@@ -3343,7 +3445,7 @@
       "details": "a lamp behind them, dust",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 99
@@ -3361,7 +3463,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 100
@@ -3387,7 +3489,7 @@
       "details": "rough cloth, a cord, dust",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 101
@@ -3408,12 +3510,12 @@
       "setting": "half-ruined red-brick monastery courtyards of Nalanda in 1235, broken walls, weeds between bricks, a few dark doorways",
       "weather": "hot still summer evening, dust in the air",
       "light": "last blue light after sunset, one small oil lamp far away",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "muted dark blue and brown, realistic film still",
       "details": "dust kicked up, lamps left behind",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 102
@@ -3457,12 +3559,12 @@
       "setting": "half-ruined red-brick monastery courtyards of Nalanda in 1235, broken walls, weeds between bricks, a few dark doorways",
       "weather": "hot still summer evening, dust in the air",
       "light": "last blue light after sunset, one small oil lamp far away",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "muted dark blue and brown, realistic film still",
       "details": "a lamp between them, cracked walls",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 104
@@ -3480,7 +3582,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 105
@@ -3506,7 +3608,7 @@
       "details": "rough cane, red cord, dust",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     },
     {
      "still": {
@@ -3516,12 +3618,12 @@
       "setting": "half-ruined red-brick monastery courtyards of Nalanda in 1235, broken walls, weeds between bricks, a few dark doorways",
       "weather": "hot still summer evening, dust in the air",
       "light": "last blue light after sunset, one small oil lamp far away",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "muted dark blue and brown, realistic film still",
       "details": "a lamp left on the floor behind",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "cue": "భుజాల"
     }
    ],
@@ -3548,7 +3650,7 @@
       "details": "loose bricks, a thorny bush, the first stars",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "clip": {
       "t0": "a small broken brick shrine stands among weeds at dusk, its doorway dark.",
       "t1": "the weeds sway a little in a warm breeze.",
@@ -3584,7 +3686,7 @@
       "details": "spear tips against the sky, dust",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 108
@@ -3611,7 +3713,7 @@
       "details": "trampled weeds, footprints, a dropped torch stick unlit",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 109
@@ -3632,12 +3734,12 @@
       "setting": "half-ruined red-brick monastery courtyards of Nalanda in 1235, broken walls, weeds between bricks, a few dark doorways",
       "weather": "hot still summer evening, dust in the air",
       "light": "soft first light of dawn",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "muted dark blue and brown, realistic film still",
       "details": "first light on the bricks, a basket beside them",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 110
@@ -3666,8 +3768,8 @@
    "seed_beat": 111
   },
   {
-   "narration": "ఆ తర్వాత నలంద పేరు, దాదాపు ఏడు వందల ఏళ్ళు ఎక్కడా వినిపించలేదు.",
-   "narration_roman": "Aa tharvaatha Nalanda peru, dhaadhaapu edu vandhala ellu ekkadaa vinipinchaledhu.",
+   "narration": "తర్వాత నలంద పేరు, దాదాపు ఏడు వందల ఏళ్ళు ఎక్కడా వినిపించలేదు.",
+   "narration_roman": "Tharvaatha Nalanda peru, dhaadhaapu edu vandhala ellu ekkadaa vinipinchaledhu.",
    "chapter": 6,
    "search": "File:Famed Buddhist Nalanda University ruins, 1993.jpg",
    "visual_type": "ai_image",
@@ -3686,7 +3788,7 @@
       "details": "palm trees, cow dung cakes on a wall, dry grass",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_right",
+     "motion": "zoom_out",
      "clip": {
       "t0": "a grassy mound with bricks showing through stands on flat plains, cattle grazing near it.",
       "t1": "the grass moves in a light breeze.",
@@ -3703,8 +3805,8 @@
    "seed_beat": 112
   },
   {
-   "narration": "ఆ ఎర్ర ఇటుకల గోడల మీద మట్టి పేరుకుని, అవి దిబ్బలుగా మారిపోయాయి.",
-   "narration_roman": "Aa erra itukala godala meedha matti perukuni, avi dhibbalugaa maaripoyaayi.",
+   "narration": "ఎర్ర ఇటుకల గోడల మీద మట్టి పేరుకుని, అవి దిబ్బలుగా మారిపోయాయి.",
+   "narration_roman": "Erra itukala godala meedha matti perukuni, avi dhibbalugaa maaripoyaayi.",
    "chapter": 6,
    "search": "File:Nalanda Mahavihara Archaeological Site 10.jpg",
    "visual_type": "ai_image",
@@ -3715,7 +3817,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 113
@@ -3741,7 +3843,7 @@
       "details": "yellowed paper, a pencil, a magnifying glass",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "label": "1853"
     }
    ],
@@ -3760,7 +3862,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 115
@@ -3778,7 +3880,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ],
    "callout": "1862",
@@ -3806,7 +3908,7 @@
       "details": "baskets, ladders, a canvas tent, measuring poles",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "label": "1916-1938"
     }
    ],
@@ -3825,14 +3927,14 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "zoom_in"
     },
     {
      "search": "File:Monastery 1A-B - Nalanda Mahavihara (1).jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "cue": "పదకొండు"
     }
    ],
@@ -3853,14 +3955,14 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "zoom_out"
     },
     {
      "search": "File:Ancient well inside the Nalanda Mahavihara.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "cue": "బావులు"
     }
    ],
@@ -3891,8 +3993,8 @@
    "seed_beat": 120
   },
   {
-   "narration": "ఇప్పుడు మొదటి ప్రశ్నకి వద్దాం. తొమ్మిది అంతస్తుల లైబ్రరీ, తొంభై లక్షల పుస్తకాలు.",
-   "narration_roman": "Ippudu modhati prashnaki vadhdhaam. Thommidhi anthasthula library, thombhai lakshala pusthakaalu.",
+   "narration": "నలంద లైబ్రరీ కథ మీరు వినే ఉంటారు. తొమ్మిది అంతస్తులు, తొంభై లక్షల పుస్తకాలు.",
+   "narration_roman": "Nalanda library katha meeru vine untaaru. Thommidhi anthasthulu, thombhai lakshala pusthakaalu.",
    "chapter": 6,
    "search": "File:Nalanda Library Corridor (3751289941).jpg",
    "visual_type": "ai_image",
@@ -3903,7 +4005,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 121
@@ -3924,12 +4026,12 @@
       "setting": "Nalanda monastery in the 7th century, tall plastered red-brick halls of four storeys with wooden balconies, brick courtyards, a stone well, mango trees, lotus ponds",
       "weather": "clear warm morning",
       "light": "warm morning sun, long soft shadows",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "natural warm colours, realistic cinematic film still",
       "details": "mango trees, a lotus pond in front, mist",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_in",
+     "motion": "pan_right",
      "label": "3 LIBRARIES?",
      "label_te": "మూడు లైబ్రరీలా?"
     }
@@ -3949,7 +4051,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 123
@@ -3967,7 +4069,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 124
@@ -4011,8 +4113,8 @@
    "seed_beat": 125
   },
   {
-   "narration": "ఆ లైబ్రరీల ఆనవాళ్ళు తవ్వకాల్లో దొరకలేదు. అవి ఎక్కడ ఉండేవో ఇంకా తెలియదు.",
-   "narration_roman": "Aa libraryla aanavaallu thavvakaallo dhorakaledhu. Avi ekkada undevo inkaa theliyadhu.",
+   "narration": "లైబ్రరీల ఆనవాళ్ళు తవ్వకాల్లో దొరకలేదు. అవి ఎక్కడ ఉండేవో ఇంకా తెలియదు.",
+   "narration_roman": "Libraryla aanavaallu thavvakaallo dhorakaledhu. Avi ekkada undevo inkaa theliyadhu.",
    "chapter": 6,
    "search": "File:Nalanda Mahavihara Archaeological Site 01.jpg",
    "visual_type": "ai_image",
@@ -4023,7 +4125,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 126
@@ -4042,7 +4144,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 127
@@ -4060,14 +4162,14 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 128
   },
   {
-   "narration": "ఒక లైబ్రరీని తగలబెట్టొచ్చు. కానీ దాన్ని మోసుకెళ్ళే మనుషుల్ని ఆపడం కష్టం.",
-   "narration_roman": "Oka libraryni thagalabettochchu. Kaani dhaanni mosukelle manushulni aapadam kashtam.",
+   "narration": "ఒక్క మాటలో చెప్పాలంటే, లైబ్రరీని తగలబెట్టొచ్చు. మోసుకెళ్ళే మనుషుల్ని ఆపడం కష్టం.",
+   "narration_roman": "Okka maatalo cheppaalante, libraryni thagalabettochchu. Mosukelle manushulni aapadam kashtam.",
    "chapter": 6,
    "search": "File:Famed Buddhist Nalanda University ruins, 1993.jpg",
    "visual_type": "ai_image",
@@ -4086,7 +4188,7 @@
       "details": "long shadows, dew on the grass",
       "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
      },
-     "motion": "zoom_out",
+     "motion": "pan_left",
      "clip": {
       "t0": "a long shadow of one man carrying another on his back lies across red-brick ruins at sunrise.",
       "t1": "the light grows a little warmer.",
@@ -4101,8 +4203,8 @@
    "seed_beat": 129
   },
   {
-   "narration": "ఆ లైబ్రరీ ఎక్కడ ఉండేదో, మీకేమైనా ఐడియా ఉందా? కామెంట్‌లో రాయండి.",
-   "narration_roman": "Aa library ekkada undedho, meekemainaa idea undhaa? Commentlo raayandi.",
+   "narration": "లైబ్రరీ ఎక్కడ ఉండేదో, మీకేమైనా ఐడియా ఉందా? కామెంట్‌లో రాయండి.",
+   "narration_roman": "Library ekkada undedho, meekemainaa idea undhaa? Commentlo raayandi.",
    "chapter": 6,
    "search": "File:Nalanda Mahavihara Archaeological Site 20.jpg",
    "visual_type": "ai_image",
@@ -4113,7 +4215,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 130
@@ -4131,7 +4233,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 131
