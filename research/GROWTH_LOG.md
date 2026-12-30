@@ -4,6 +4,14 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-30 15:25 (extra Shorts: the first line, in the stock already cut)
+- Found: the first-line check of today only looks at new scripts. Of 28 extra Shorts still waiting from the first five videos, 11 opened on a line no stranger can follow
+  ("Then Saturn", "One of those", a bare date).
+- Changed (data/extra_shorts.json): 8 start on another line of the same recording and were cut again, each looked at. Two stay back: one hid its statue under the end card, one showed a
+  paper card with its words cut off. "40 days to the Moon" keeps its old start (the better one was under 15 s).
+- Also: the writer now warns when an extra Short repeats lines of another Short of the video (three did, repaired).
+- Will see: from 1 January on, share watched of these 8 against the other extra Shorts. Ten Shorts a day is still being tested, so only a hint.
+
 ## 2026-12-30 15:35 (a Short that says Mangalyaan still orbits; a Short title that says more than the video)
 - Found: Shorts bring most followers (20 of 26 in 28 days). Mangalyaan's first-Mars Short ended on "now it goes round Mars every three days", but contact was lost in 2022, and it asked nothing. A Short title said an Indian "bought the East India Company"; the script says he bought the name.
 - Changed: beat 101 is in the past tense and that Short now ends on the next line, "how long did it live?" (both narration lines); the other Short's title says "bought the name". Clips and prompts unchanged.
