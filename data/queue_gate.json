@@ -1,21 +1,5 @@
 [
  {
-  "at": "2026-12-30T06:02+05:30",
-  "file": "boards/queue/yaganti.json",
-  "branch": "claude/trusting-heisenberg-43jmrk",
-  "sha": "b5d792dcda9c3602c630e11c27c960c8bbf321f3",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T09:23+05:30",
-  "file": "boards/queue/chaya-someswara.json",
-  "branch": "claude/trusting-heisenberg-8qbiuj",
-  "sha": "640ec89bcb95f4f4485e7fa8088a6e142720ccd6",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-30T09:24+05:30",
   "file": "boards/queue/indus-silent-cities.json",
   "branch": "claude/trusting-heisenberg-8qbiuj",
@@ -331,6 +315,22 @@
   "file": "boards/queue/ramappa.json",
   "branch": "claude/older-four",
   "sha": "0c57fcf880536dcc9989f19b85e916451d099f98",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T15:15+05:30",
+  "file": "boards/queue/lost-chandrayaan-1.json",
+  "branch": "claude/shorts-no-repeat",
+  "sha": "5aae1839b5dee2c6b8e7360ea5edf938899eca2e",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T15:16+05:30",
+  "file": "boards/queue/pataliputra-greek-guest.json",
+  "branch": "claude/shorts-no-repeat",
+  "sha": "e9b78706a17be8f56950eb87e82005bc091bbe66",
   "result": "merged",
   "problems": []
  }

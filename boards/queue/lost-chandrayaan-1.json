@@ -667,7 +667,7 @@
   {
    "from": 90,
    "to": 98,
-   "title": "ఏడేళ్ళ తర్వాత చంద్రయాన్ దొరికింది! | Lost Chandrayaan-1 Found",
+   "title": "ఏడేళ్ళ తర్వాత చంద్రయాన్ దొరికింది! | Lost Chandrayaan-1 Telugu",
    "comment": "రెండు గంటల ఎనిమిది నిమిషాల క్లూతో దొరికింది. మీరైతే ఎలా వెతికేవాళ్ళు?"
   },
   {
@@ -703,14 +703,14 @@
    "comment": "మూడు లక్షల ఎనభై వేల కిలోమీటర్లు! ఇంత దూరం రాడార్ చూస్తుందని ఊహించారా?"
   },
   {
-   "from": 68,
-   "to": 75,
+   "from": 72,
+   "to": 78,
    "title": "చంద్రుడి ధ్రువాల్లో మంచు! | Chandrayaan-1 Ice Telugu",
    "comment": "చంద్రుడి మీద మంచు ఉంటే, అక్కడ ఇల్లు కట్టుకుంటారా?"
   },
   {
-   "from": 96,
-   "to": 100,
+   "from": 99,
+   "to": 103,
    "title": "సగం చుట్టు వెనక దొరికిన చంద్రయాన్! | Chandrayaan-1 Found Telugu",
    "comment": "పాత లెక్క నూట ఎనభై డిగ్రీలు తప్పింది. ఇలాంటి డిటెక్టివ్ కథలు మీకు ఇష్టమా?"
   },
@@ -2742,8 +2742,8 @@
    "seed_beat": 68
   },
   {
-   "narration": "ఉత్తర ధ్రువం దగ్గర, నలభైకి పైగా చిన్న క్రేటర్లలో అది మంచు గుర్తులు చూసింది.",
-   "narration_roman": "Utthara dhruvam dhaggara, nalabhaiki paigaa chinna craterlalo adhi manchu gurthulu choosindhi.",
+   "narration": "చంద్రుడి ఉత్తర ధ్రువం దగ్గర, నలభైకి పైగా చిన్న క్రేటర్లలో అది మంచు గుర్తులు చూసింది.",
+   "narration_roman": "Chandrudi uttara dhruvam daggara, nalabhaiki paigaa chinna crater lalo adi manchu gurthulu choosindi.",
    "chapter": 4,
    "search": "File:Chandrayaan1 Spacecraft Discovery Moon Water.jpg",
    "visual_type": "ai_image",
@@ -2897,8 +2897,8 @@
    "seed_beat": 73
   },
   {
-   "narration": "ఇదే ఆ మెషిన్ మనకి ఇచ్చిన గిఫ్ట్. ఈరోజు చాలా దేశాల మిషన్లు, చంద్రుడి సౌత్ పోల్ వైపే చూస్తున్నాయి.",
-   "narration_roman": "Idhe aa machine manaki ichchina gift. Eeroju chaalaa dheshaala missions, chandrudi south pole vaipe choosthunnaayi.",
+   "narration": "ఇదే చంద్రయాన్ మనకి ఇచ్చిన గిఫ్ట్. ఈరోజు చాలా దేశాల మిషన్లు, చంద్రుడి సౌత్ పోల్ వైపే చూస్తున్నాయి.",
+   "narration_roman": "Ide Chandrayaan manaki ichchina gift. Eeroju chaalaa desaala missionlu, chandrudi south pole vaipe choosthunnaayi.",
    "chapter": 4,
    "search": "File:FullMoon2010.jpg#65",
    "visual_type": "ai_image",
@@ -3569,8 +3569,8 @@
    "seed_beat": 95
   },
   {
-   "narration": "నాసా టీమ్ ఆ ఎకో నుంచి వేగం, దూరం కొలిచింది. కొత్త ఆర్బిట్ లెక్క వేసింది.",
-   "narration_roman": "NASA team aa echo nunchi vegam, dhooram kolichindhi. Kottha orbit lekka vesindhi.",
+   "narration": "నాసా టీమ్, చంద్రయాన్ నుంచి తిరిగొచ్చిన ఎకోతో వేగం, దూరం కొలిచింది. కొత్త ఆర్బిట్ లెక్క వేసింది.",
+   "narration_roman": "NASA team, Chandrayaan nunchi thirigochchina echo tho vegam, dooram kolichindi. Kottha orbit lekka vesindi.",
    "chapter": 5,
    "search": "File:Goldstone DSN antenna.jpg",
    "visual_type": "ai_image",
