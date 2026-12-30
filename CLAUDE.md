@@ -430,6 +430,7 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
      a question (`WHOSE SHADOW?`), the strange thing (`HANGING PILLAR`). The age is the temple's REAL one, proven by `claims`, never a round 2,000. The
      temple's name goes in `label` (Telugu) or `tag`; `label` must work alone, the simple style drops the tag.
      Every temple video also gets `"few_words": true` in `thumbnail_design` (owner's yes 2026-12-31): only the hook, the red box and the FIRST of `photos`; outside the simple/full test.
+     A mystery that is no single object (a shadow, a gap): `"scene_only": true`, and `scene` shows it big on the left half, a calm right half.
    - `label`: the curiosity QUESTION in the red box, Telugu mixed with English, ends in `?` (`ALIENS కట్టారా?`).
      Sensational questions are welcome, but a question only, never a false statement, and **the script must answer it**.
    - `tag` (place | century), `chips` (2 x number + words; every number proven by `claims`), `photos` (2 REAL photos:
