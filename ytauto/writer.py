@@ -219,6 +219,8 @@ def extra_short_problems(lines: list[str], a: int, z: int) -> list[str]:
         out.append(f"opens on a date: \"{first[:60]}\"; say what happened first, the date after it")
     if VAGUE_START.match(first):
         out.append(f"opens on a line a stranger can't follow: \"{first[:60]}\"; name the person, place or thing, or start on another beat")
+    if "?" not in lines[z]:   # 2026-12-31: 60 of the waiting extra Shorts ended on a finished line, only `shorts` were checked
+        out.append(f"ends on a finished line: add a short open question to beat {z} (voice and caption) that the next beats answer")
     return out
 
 

@@ -278,7 +278,7 @@ pool `id` (`data/picks/pool.json`; the text there is a lead, never proof):
   evening: "do more than 8 and post on both facebook and youtube"**: 6 extra a day beside the daily 4 = 10, and all of them as Facebook Reels. **Every new board has `"more_shorts"`**: 4-6
   further moments (6-8 for ISRO and space), same form as `shorts` with `title` + `comment`, 5-12 beats, no beat of a `shorts` entry or of the subscribe lines, one small story each with an opening a
   stranger understands. Only strong ones: fewer is better than a filler. Every number in a title is checked against the spoken line (2026-12-29: 1,600 crore stood where the voice says 16,000). When the full video is public they are cut (`extrashorts.yml`), looked at and scheduled by themselves. Prefer ISRO, space and India-achievement moments (12 subscribers from 8,400 views on 29 Dec).
-- Every Short ends on an open question that the full video answers. Give each one a `"comment"` too: one question about THAT
+- Every Short, `shorts` AND `more_shorts`, ends on a short open question that the NEXT beats of the full video answer (owner's yes 2026-12-31; not the same words the next beat asks; voice and caption alike). Give each one a `"comment"` too: one question about THAT
   Short, which the channel posts under it once (`promote.py ask_under_shorts`; no `"comment"` = nothing is posted).
 - **Every Short's FIRST line must make sense to a stranger** (47% swiped ours away, YouTube Studio 2026-12-23): start `from`
   on a named person, a question or something happening, never on "this/that/he/then/now back to..." or a bare date ("Seventh century."); the writer warns. Keep it under 110 words.
@@ -429,6 +429,7 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
      `big` = a short hook, a DIFFERENT kind from the temple videos before it: its age (`400-YEAR CURSE`, `800 YEARS ON SAND`), a warning (`DO NOT OPEN`),
      a question (`WHOSE SHADOW?`), the strange thing (`HANGING PILLAR`). The age is the temple's REAL one, proven by `claims`, never a round 2,000. The
      temple's name goes in `label` (Telugu) or `tag`; `label` must work alone, the simple style drops the tag.
+     Every temple video also gets `"few_words": true` in `thumbnail_design` (owner's yes 2026-12-31): only the hook, the red box and the FIRST of `photos`; outside the simple/full test.
    - `label`: the curiosity QUESTION in the red box, Telugu mixed with English, ends in `?` (`ALIENS కట్టారా?`).
      Sensational questions are welcome, but a question only, never a false statement, and **the script must answer it**.
    - `tag` (place | century), `chips` (2 x number + words; every number proven by `claims`), `photos` (2 REAL photos:

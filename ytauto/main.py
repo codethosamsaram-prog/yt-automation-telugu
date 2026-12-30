@@ -64,7 +64,7 @@ def _design_thumbnail(board: dict, work: Path, dst: Path, log) -> tuple[list[Pat
     labels = [(v["text"].replace("|", " "), settings.OUTPUT / "thumb_c.jpg")
               for v in (board.get("thumbnail_variants") or [])[:1]]
     full = board["thumbnail_design"]
-    first, other = (thumb_v3.clean(full), full) if board.get("_thumb") == "simple" else (full, thumb_v3.clean(full))
+    first, other = (thumb_v3.clean(full), full) if board.get("_thumb") == "simple" and not full.get("few_words") else (full, thumb_v3.clean(full))
     try:
         credits = thumb_v3.make(first, work / "thumb_v3", dst, labels)
     except Exception as exc:  # noqa: BLE001
