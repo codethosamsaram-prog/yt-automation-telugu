@@ -88,3 +88,4 @@
 {"at": "20261229-1951", "branch": "improve/20261230-0119-publish-grow-clearer", "result": "merged", "change": "The lost Chandrayaan video now gives a real surprising number early instead of an empty promise, and two unclear lines are fixed", "selfcheck_tail": ""}
 {"at": "20261229-2151", "branch": "improve/20261230-0318-publish-grow-facts", "result": "merged", "change": "Three wrong or muddled lines in the coming Mangalyaan video are put right, so viewers can trust it", "selfcheck_tail": ""}
 {"at": "20261229-2351", "branch": "improve/20261230-0519-publish-grow-topics", "result": "merged", "change": "Your next topic mails now bring six new true stories like the two you asked for more of", "selfcheck_tail": ""}
+{"at": "20261230-0152", "branch": "improve/20261230-0720-publish-grow-proofcards", "result": "merged", "change": "News and proof cards in new videos now show their headline and source name instead of cutting off the top", "selfcheck_tail": ""}
