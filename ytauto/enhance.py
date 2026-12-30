@@ -73,10 +73,31 @@ def _queries(board: dict) -> tuple[list[str], set[str]]:
     return list(dict.fromkeys(queries))[:18], tokens
 
 
+CATEGORY_PHOTOS = 12        # per place, when the search gives nothing
+
+
+def category_files(name: str) -> list[str]:
+    """The photos of Commons' own category "<name>" as exact "File:..." names. A plain database list, not the search, so
+    it answers when the search says "too busy" (2026-12-30: on GitHub's runners the 1971 bank call got 0 of the 48
+    real photos it wanted). [] = no such category or no answer."""
+    try:
+        js = archive._get("https://commons.wikimedia.org/w/api.php", params={
+            "action": "query", "format": "json", "list": "categorymembers", "cmtitle": f"Category:{name}",
+            "cmtype": "file", "cmlimit": 60}).json()
+        return [m["title"] for m in js["query"]["categorymembers"] if re.search(r"(?i)\.(jpe?g|png)$", m["title"])]
+    except Exception as exc:  # noqa: BLE001 - a missing photo must never stop a render
+        print(f"[enhance] category {name!r}: {type(exc).__name__} {str(exc)[:80]}", flush=True)
+        return []
+
+
 def _pool(board: dict, used: set[str], log=None, need: int = 10 ** 6) -> list[tuple[str, int, str]]:
     """(query, pick, title) for usable, relevant, not-yet-used photos; stops once `need` are found."""
     queries, tokens = _queries(board)
     pool, seen = [], set(used)
+    # the files the script names itself: its own shot shows them, a second time they are only swapped away
+    named = {re.sub(r"(?i)^file:|#\d+$", "", sh["search"]).strip() for b in board["beats"]
+             for sh in (b.get("shots") or []) if str(sh.get("search", "")).lower().startswith("file:")}
+    seen |= {re.sub(r"\W+", "", re.sub(r"\.(jpe?g|png)$", "", t.lower())) for t in named}
     for q in queries:
         try:
             if len(pool) >= need:
@@ -85,8 +106,16 @@ def _pool(board: dict, used: set[str], log=None, need: int = 10 ** 6) -> list[tu
         except Exception as exc:  # noqa: BLE001
             if log:
                 log.event("enhance", f"archive search {q!r} failed: {exc}")
-            continue
-        for c in cands:
+            cands = []
+        found = [(q, c) for c in cands]
+        if not any(c.get("provider", "wikimedia") == "wikimedia" for c in cands):   # search busy, or nothing found
+            names = [t for t in category_files(q) if any(w in t.lower() for w in tokens) and t[5:] not in named]
+            for name in names[:CATEGORY_PHOTOS]:
+                try:
+                    found += [(name, c) for c in archive.search(name, n=1, sources=SOURCES)]
+                except Exception:  # noqa: BLE001
+                    continue
+        for query, c in found:
             k = re.sub(r"\W+", "", re.sub(r"\.(jpe?g|png)$", "", c["title"].lower()))  # same file from 2 queries
             if k in seen or not any(t in c["title"].lower() for t in tokens):
                 continue
@@ -96,7 +125,7 @@ def _pool(board: dict, used: set[str], log=None, need: int = 10 ** 6) -> list[tu
             except Exception:  # noqa: BLE001
                 continue
             seen.add(k)
-            pool.append((q, c["n"], c["title"]))
+            pool.append((query, c["n"], c["title"]))
     return pool
 
 

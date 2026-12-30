@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-30 23:31 (videos came out with few real photos: the search was "too busy")
+- Found: the 1971 call rendered with 15% real photos (rule about 40%). Commons search answered "too busy" on GitHub, so the robot added 0 of the 48 photos it wanted (also 0 of 45 in one Kalam-time render of 28 Dec, 7 in the next).
+- Changed (ytauto/enhance.py, a test in selfcheck.py): when the search gives nothing, the photos of the place's own Commons category are used; each is still looked at against its line. Live check with the search refusing: Talakadu 17 photos, the robot video 9.
+- Will see: the "[enhance] real photos: +N" line and the real-photo share of the next renders. A mistake fix; no script, title, thumbnail or test touched.
+- Rejected: new photos by hand for the palace story (searches refused again); retrying the search longer (it already tries 5 times).
+
 ## 2026-12-30 21:23 (two lines in the rocket script that viewers would catch as wrong)
 - Found: the SLV-3 script, the next space story the plan asks for, said the 1980 satellite "is now going round the Earth" (it came down in May 1981), and asked viewers to name the five countries before India while leaving out Britain (own rocket, 1971). One of its Shorts carries both lines. Space Shorts bring followers, so a correction in the comments would hurt.
 - Changed (boards/queue/slv3-fall-and-rise.json): beat 115 says it started going round that day; beat 117 says "by ISRO's count sixth" and that Britain sent one and stopped (Science Museum, ESA). Clips and prompts unchanged.
