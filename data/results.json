@@ -470,6 +470,10 @@
    "24h": {
     "views": 244,
     "age_h": 24
+   },
+   "48h": {
+    "views": 411,
+    "age_h": 48
    }
   }
  },
@@ -521,7 +525,12 @@
   "title": "నీళ్ళలో మునిగే సంగమేశ్వరం గుడి?! | Sangameswaram Temple Mystery Telugu",
   "short": false,
   "published": "2026-12-29T12:30:19Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 212,
+    "age_h": 24
+   }
+  }
  },
  "Itcyqvnwduw": {
   "title": "గుడి కింద రోమన్ బంగారం! | Roman Gold Under a Telugu Temple, Sangameswaram temple #Shorts",
@@ -575,6 +584,12 @@
   "title": "గుడిని రాయి రాయిగా విప్పేశారు! | Temple Moved Stone by Stone Telugu, Sangameswaram temple #Shorts",
   "short": true,
   "published": "2026-12-30T07:30:31Z",
+  "marks": {}
+ },
+ "ZmyOFgkT23Q": {
+  "title": "హిందూ మహాసముద్రంలో ఇండియాకే హక్కు! | India's 75,000 sq km, Matsya 6000 Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-30T11:30:21Z",
   "marks": {}
  }
 }
