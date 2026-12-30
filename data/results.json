@@ -455,6 +455,10 @@
    "24h": {
     "views": 248,
     "age_h": 24
+   },
+   "48h": {
+    "views": 250,
+    "age_h": 48
    }
   }
  },
@@ -506,7 +510,12 @@
   "title": "తెగిన తల చూసిన దేవుడు! | What Barbarika's head saw Telugu #Shorts",
   "short": true,
   "published": "2026-12-29T10:30:03Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 1,
+    "age_h": 24
+   }
+  }
  },
  "6rBpahs99Qk": {
   "title": "నీళ్ళలో మునిగే సంగమేశ్వరం గుడి?! | Sangameswaram Temple Mystery Telugu",
@@ -548,6 +557,24 @@
   "title": "వేప చెక్క శివలింగం?! | Sangameswaram Neem Linga Telugu #Shorts",
   "short": true,
   "published": "2026-12-29T15:30:38Z",
+  "marks": {}
+ },
+ "EK-UOT1p5AY": {
+  "title": "గుడిలోకి నీళ్ళు ఇలా వస్తాయి! | Sangameswaram Goes Under Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-30T09:00:22Z",
+  "marks": {}
+ },
+ "jGRIdH8cG7U": {
+  "title": "గుడిని రాయి రాయిగా విప్పేశారు! | Temple Moved Stone by Stone Telugu, Sangameswaram temple #Shorts",
+  "short": true,
+  "published": "2026-12-30T07:30:31Z",
+  "marks": {}
+ },
+ "bI3xNiLpSgw": {
+  "title": "గుడిని తరలించాలా, వదిలేయాలా? | Two Sangameswara Temples Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-30T10:30:00Z",
   "marks": {}
  }
 }
