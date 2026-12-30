@@ -141,5 +141,23 @@
   "sha": "b5d792dcda9c3602c630e11c27c960c8bbf321f3",
   "result": "merged",
   "problems": []
+ },
+ {
+  "at": "2026-12-30T09:23+05:30",
+  "file": "boards/queue/chaya-someswara.json",
+  "branch": "claude/trusting-heisenberg-8qbiuj",
+  "sha": "640ec89bcb95f4f4485e7fa8088a6e142720ccd6",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T09:24+05:30",
+  "file": "boards/queue/indus-silent-cities.json",
+  "branch": "claude/trusting-heisenberg-8qbiuj",
+  "sha": "45587ff890c41654553db1c65957b5d61eccafed",
+  "result": "refused",
+  "problems": [
+   "2 quotes do not stand word for word on their pages (python research/quote_check.py indus-silent-cities)"
+  ]
  }
 ]
