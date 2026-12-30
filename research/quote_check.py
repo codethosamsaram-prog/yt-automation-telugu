@@ -13,6 +13,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 import requests
@@ -58,6 +59,11 @@ def page(u: str) -> set | None:
         return None
 
 
+def share(g: list[tuple], c: dict, pages: dict) -> float:
+    """The part of a quote found on its best single source; 0 when none could be read."""
+    return max((sum(x in pages[u] for x in g) / len(g) for u in c["sources"] if pages[u]), default=0)
+
+
 def main(name: str) -> dict:
     path = Path(name) if name.endswith(".json") else Path(__file__).resolve().parents[1] / "boards" / "queue" / f"{name}.json"
     board = json.loads(path.read_text(encoding="utf-8"))
@@ -70,6 +76,15 @@ def main(name: str) -> dict:
         pages = dict(zip(urls, ex.map(page, urls)))
         again = [u for u in pages if pages[u] is None]   # big book downloads make small pages time out: one more try
         pages.update(zip(again, ex.map(page, again)))
+        # 2026-12-31: Nature and others now and then answer a program with an empty page (4 quotes missing, 0 a few minutes later, nothing
+        # changed): the pages of missing quotes are read again. The quote must still stand there word for word.
+        for wait in (20, 45):
+            weak = sorted({u for c in claims if (g := groups(words(c.get("quote", "")))) and share(g, c, pages) < .75 for u in c["sources"]})
+            if not weak:
+                break
+            time.sleep(wait)
+            for u, p in zip(weak, ex.map(page, weak)):
+                pages[u] = (pages[u] or set()) | (p or set()) or None
     count = {"OK": 0, "CHECK": 0, "UNREADABLE": 0, "no quote": 0}
     for i, c in enumerate(claims):
         g = groups(words(c.get("quote", "")))

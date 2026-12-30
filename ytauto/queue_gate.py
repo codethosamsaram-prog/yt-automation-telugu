@@ -10,6 +10,7 @@ workflows, checks, dated boards or settings. A refused script keeps its reasons 
 from __future__ import annotations
 
 import json
+import os
 import re
 import subprocess
 import sys
@@ -88,7 +89,8 @@ def main(branch: str) -> int:
     passed = []
     for f in files:
         sha = _git("rev-parse", f"{ref}:{f}").strip()
-        if any(x["sha"] == sha for x in log):
+        # started by hand = a refused script is judged again: its pages may answer now (2026-12-31)
+        if any(x["sha"] == sha and (x["result"] == "merged" or os.environ.get("GITHUB_EVENT_NAME") != "workflow_dispatch") for x in log):
             continue                         # judged already
         old = (ROOT / f).read_bytes() if (ROOT / f).exists() else None
         if old is not None and _git("log", "-1", "--format=%ct", "origin/main", "--", f) > _git("log", "-1", "--format=%ct", ref, "--", f):

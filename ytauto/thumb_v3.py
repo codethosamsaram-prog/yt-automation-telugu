@@ -225,13 +225,13 @@ def _label_lines(base: Path, label: str, work: Path, max_w: float, max_h: float,
 
 
 def render(base: Path, big: list[tuple[str, str]], label: str, tag: str, work: Path, out: Path,
-           compact: bool = False, story: bool = False) -> Path:
+           compact: bool = False, story: bool = False, wide: bool = False) -> Path:
     """Right side: the 1-3 BIG words (top), a red label box with the Telugu question under them, a yellow tag."""
     work.mkdir(parents=True, exist_ok=True)
     side_cx = W * 0.745                                # centre of the right half (the subject has the left)
     bb = _segs(big)
     x0, y0, x1, y1 = _ink(base, bb, 100, work)
-    bsize = int(100 * min((500 if story else 590) / max(x1 - x0, 1), (150 if compact else 210) / max(y1 - y0, 1)))
+    bsize = int(100 * min((500 if story and not wide else 590) / max(x1 - x0, 1), (150 if compact else 210) / max(y1 - y0, 1)))
     bx0, by0, bx1, by1 = _ink(base, bb, bsize, work)
     lines, lsize = _label_lines(base, label, work, 580 if story else 540, 88 if story else 78 if compact else 88,
                                 wrap=story or not compact)
@@ -319,11 +319,28 @@ def _evidence(photos: list[dict]) -> tuple[list[tuple[Path, str]], list[dict]]:
     return cards, credits
 
 
+def _real_scene(ph: dict, out: Path) -> tuple[Path, list[dict]] | None:
+    """`scene_photo` {search, title_has, caption, crop: [x, y, width] as shares of the photo} -> (16:9 picture, credits); None = not found,
+    the AI `scene` is used. 2026-12-31: no AI picture showed Lepakshi's hanging pillar right, a free real photo did."""
+    cards, credits = _evidence([ph])
+    if not cards:
+        return None
+    im = _open(cards[0][0]).convert("RGB")
+    x, y, w = ph.get("crop") or (0, 0, 1)
+    pw = min(w * im.width, im.width * (1 - x), im.height * (1 - y) * W / H)
+    im.crop((round(x * im.width), round(y * im.height), round(x * im.width + pw), round(y * im.height + pw * H / W))).resize((W, H), Image.LANCZOS).save(out, quality=95)
+    return out, credits
+
+
 def clean(design: dict) -> dict:
     """The same design without the small print (chips, tag, photo cards) and with the bigger question: the swap candidate
     that is really different. Konark's full design got 1.2% of 7,200 impressions (2026-12-24): most people see a
     thumbnail about 170 px wide, where eight small items are noise and the ship, the actual hook, disappears."""
     return {**design, "chips": [], "tag": "", "photos": [], "layout": "story"}
+
+
+# 2026-12-31: one picture that could not be cut out (Yaganti's Nandi, fine the day before) meant the old thumbnail style for the whole video
+SUBJECT_SEEDS = (1800, 1801, 1802)
 
 
 def lean(design: dict) -> dict:
@@ -353,25 +370,35 @@ def make(design: dict, work: Path, out: Path, labels: list[tuple[str, Path]] = (
     labels = [(other question, other file)]: the 48 h swap candidates, same pictures with another question.
     Optional design["layout"] = "story" (Konark, owner 2026-12-22): bigger question, smaller name, one card beside the
     subject so the scene on the right stays open; design["scene_seed"] picks the scene.
+    design["scene_only"] = true: no cut-out, the scene itself shows the mystery on its left half (a shadow, a gap under a pillar).
     Raises RuntimeError when no AI image is available (the caller falls back to editor.thumbnail)."""
     from . import scenes as ai_scenes
     design = lean(design)
     work.mkdir(parents=True, exist_ok=True)
     errs: list[str] = []
-    bg = ai_scenes.shot(design["scene"], {}, seed=scene_seed or design.get("scene_seed", 1700), errors=errs, style=PHOTO_STYLE)
-    sub = ai_scenes.shot(design["subject"], {}, seed=1800, errors=errs, style=STYLES[design.get("subject_style", "photo")])
-    if not bg or not sub:
+    real = _real_scene(design["scene_photo"], work / "v3_scene.jpg") if design.get("scene_photo") else None
+    if real:                                           # the real thing fills the picture: no AI, no cut-out, no card
+        design = {**design, "scene_only": True, "photos": []}
+    bg = {"file": real[0]} if real else ai_scenes.shot(design["scene"], {}, seed=scene_seed or design.get("scene_seed", 1700), errors=errs, style=PHOTO_STYLE)
+    subject = None
+    for seed in () if design.get("scene_only") else SUBJECT_SEEDS:
+        sub = ai_scenes.shot(design["subject"], {}, seed=seed, errors=errs, style=STYLES[design.get("subject_style", "photo")])
+        subject = cutout(Path(sub["file"])) if sub else None
+        if subject is not None:
+            break
+        print(f"[v3] subject picture {seed} is no use, trying another", flush=True)
+    if not bg:
         raise RuntimeError(f"no AI image for the thumbnail ({'; '.join(errs)[:200]})")
-    subject = cutout(Path(sub["file"]))
-    if subject is None:
-        raise RuntimeError("the subject could not be cut out")
-    story = design.get("layout") == "story"
+    if subject is None and not design.get("scene_only"):
+        raise RuntimeError(f"no subject could be cut out ({'; '.join(errs)[:200]})")
+    story, few = design.get("layout") == "story", bool(design.get("few_words"))
     cards, credits = _evidence(design.get("photos") or [])
+    credits += real[1] if real else []
     pl = plate(Path(bg["file"]), subject, tuple(design.get("glow") or (130, 180, 215)), None, work / "v3_plate.jpg",
-               cards=cards or None, chips=[tuple(c) for c in design.get("chips") or []], story=story)
+               cards=cards or None, chips=[tuple(c) for c in design.get("chips") or []], story=story and not few)   # few words: the photo goes under them
     big = [tuple(x) for x in design["big"]]
     for label, dst in [(design["label"], out), *labels]:
-        render(pl, big, label, design.get("tag", ""), work, dst, compact=bool(cards), story=story)
+        render(pl, big, label, design.get("tag", ""), work, dst, compact=bool(cards) and not few, story=story, wide=few)
     print(f"[v3] {out.name}: {len(cards)} real photos, {out.stat().st_size // 1024} KB", flush=True)
     return credits
 
