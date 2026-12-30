@@ -127,6 +127,13 @@ def gate_again(run: str) -> bool:
     return any(x["ref"] == f"refs/heads/{r['head_branch']}" and x["object"]["sha"] == r["head_sha"] for x in refs)
 
 
+def publish_unstarted(run: str) -> bool:
+    """30 Dec 2026: a hung package server stopped the publish run before its check. True = the check never ran, so nothing was decided or changed
+    and _publish starts it again by itself. A check that ran and failed is always handed over."""
+    jobs = json.loads(_gh("api", f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{run}/jobs"))["jobs"]
+    return [s["conclusion"] for j in jobs for s in j["steps"] if s["name"] == "Check, then schedule"] == ["skipped"]
+
+
 def load() -> dict:
     try:
         return json.loads(STATE.read_text(encoding="utf-8"))
@@ -264,6 +271,7 @@ def check(dry: bool = False) -> dict:
     recent = _runs(None, 80)
     promote_ok = max((_ts(r["createdAt"]) for r in recent if r["name"] == "promote" and r["conclusion"] == "success"), default=0)
     learn_ok = max((_ts(r["createdAt"]) for r in recent if r["name"] == "learn" and r["conclusion"] == "success"), default=0)
+    publish_ok = max((_ts(r["createdAt"]) for r in recent if r["name"] == "publish" and r["conclusion"] == "success"), default=0)
     for r in recent:
         if r["conclusion"] != "failure" or r["name"] not in WATCH or now - _ts(r["createdAt"]) > 24 * 3600:
             continue
@@ -280,6 +288,13 @@ def check(dry: bool = False) -> dict:
                     continue               # not marked as reported: handed over if the third try fails too
             except Exception as exc:  # noqa: BLE001 - can't tell: report it as before
                 print(f"[watchdog] improve {r['databaseId']}: not started again: {str(exc)[:200]}")
+        if r["name"] == "publish" and (now - _ts(r["createdAt"]) < 3 * 3600 or _ts(r["createdAt"]) < publish_ok):
+            try:
+                if publish_unstarted(str(r["databaseId"])):
+                    print(f"[watchdog] publish {r['databaseId']}: stopped before its check; it is started again by itself")
+                    continue               # not marked as reported: handed over if no later run gets through within 3 h
+            except Exception as exc:  # noqa: BLE001 - can't tell: report it as before
+                print(f"[watchdog] publish {r['databaseId']}: {str(exc)[:200]}")
         # promote runs every hour: one mail a day, not one per failed run
         key = f"run:promote:{r['createdAt'][:10]}" if r["name"] == "promote" else f"run:{r['databaseId']}"
         if key in [k for k, _ in alerts]:
