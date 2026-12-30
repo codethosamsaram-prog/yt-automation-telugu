@@ -610,7 +610,8 @@
    "status": "fact",
    "sources": [
     "https://www.nature.com/articles/nature.2013.14110",
-    "https://www.isro.gov.in/MOM.html"
+    "https://www.isro.gov.in/MOM.html",
+    "https://web.archive.org/web/20240605180507/https://www.nature.com/articles/nature.2013.14110"
    ],
    "quote": "ISRO used its Polar Satellite Launch Vehicle C-25, a proven workhorse, rather than its more powerful Geosynchronous Satellite Launch Vehicle, which has suffered repeated failures since 2001."
   },
@@ -674,7 +675,8 @@
    "status": "fact",
    "sources": [
     "https://www.nature.com/articles/nature.2014.15997",
-    "https://www.nationalgeographic.com/science/article/131106-india-mars-probe-science-planet-space"
+    "https://www.nationalgeographic.com/science/article/131106-india-mars-probe-science-planet-space",
+    "https://web.archive.org/web/20230223220835/https://www.nature.com/articles/nature.2014.15997"
    ],
    "quote": "China and Japan have previously made ill-fated attempts to reach Mars, with the Yinghuo-1 and Nozomi probes respectively."
   },
@@ -761,7 +763,8 @@
    "status": "fact",
    "sources": [
     "https://www.nature.com/articles/nature.2013.14110",
-    "https://www.isro.gov.in/mission_celebrating_one_year_of_mars_orbiter.html"
+    "https://www.isro.gov.in/mission_celebrating_one_year_of_mars_orbiter.html",
+    "https://web.archive.org/web/20240605180507/https://www.nature.com/articles/nature.2013.14110"
    ],
    "quote": "a mostly home-grown effort assembled by several thousand personnel over two years"
   }
