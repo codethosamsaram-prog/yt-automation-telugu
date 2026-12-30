@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-30 13:30 (the owner marked the Spiti monk "More like this")
+- Found: `picks open` said ADD SIMILAR for monk-mummy-spiti; his marks are our best guide to what gets made.
+- Changed (data/picks/pool.json): 3 new true stories with the same pull (time did not destroy it, why?): Lady Dai, the Tollund man, the Bhattiprolu crystal casket (Andhra). Searched on YouTube in English and Telugu; leads only, to be proved before writing.
+- Will see: whether he picks or marks any of them, and later how that video does.
+- Rejected: Baba Harbhajan Singh and Ramanujacharya's preserved body (Telugu videos with about 1 million views tell them); the lama Itigilov (too close to the monk, and an English video with 6.6 million views).
+
 ## 2026-12-30 13:03 (Shorts compared at the same age; the first day of ten a day)
 - Found: views of each Short after about a day: 22-23 Dec about 1,200-1,750; 24 Dec 45 and 200; 25-26 Dec 24 to 2,160; 27 Dec 60 to 1,030; 28 Dec 7 to 850 (Barbarika 14, 7);
   29 Dec Barbarika 9 and 1, Sangameswaram 186 and 351 after 17 h. So the fall started on 24 Dec, BEFORE ten a day, and the story decides more than the hour. Settings of weak and
