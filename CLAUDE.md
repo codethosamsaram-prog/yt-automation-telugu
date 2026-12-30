@@ -544,6 +544,10 @@ It also checks every `document` / news card: those lines are on screen as the so
 **Same name, other place:** many temples share a name (Commons' "Sangam sangameswaramTemple.jpg" is in Srikakulam, not Nandyal). Before a photo
 `search` is used, open the contact sheet and the photo's own page; no photo of THIS place = the river, the hills or an AI still, never a namesake.
 
+**Facts that age (2026-12-30):** a line that says "still", "now", "today", "nobody yet" or names a living company, prize, court case, planned launch or record can turn false while the script waits.
+Search this month's news for each such line when you write it AND again when you touch the script. Found that day in one waiting script: "the East India Company name lives on in a London shop", while the
+shop's company had been wound up in October 2025 (London Gazette). Say what was true at a named date instead of "now". A date in a search summary is not proof either: open the page and read its own date.
+
 How to research: fetch the source page yourself and copy the exact sentence into `quote`; never cite a page you didn't
 open. If strong proof isn't found, CUT the claim or mark it `disputed` / `legend` and say so on screen. When a popular
 "mystery" has a known explanation (e.g. the Konark magnet story, "floating" bricks = light porous bricks), the video
