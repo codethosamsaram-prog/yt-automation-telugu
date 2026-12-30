@@ -1,0 +1,145 @@
+{
+ "board": "gandikota",
+ "topic": "Gandikota fort: the 1652 siege, the diamonds and the idols that would not melt (Tavernier's account)",
+ "at": "20261230-0314",
+ "run": "52659175749",
+ "commit": "e12bd0167289b4af6025baeda3634e562943522b",
+ "score": 82.0,
+ "metrics": {
+  "T1": {
+   "pass": true,
+   "failed": []
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 656
+  },
+  "T3": {
+   "pass": false,
+   "median_shot_s": 2.4,
+   "long_share": 0.022
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 12.9,
+   "first_chapter_s": 63.9
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 9,
+   "planned": 174
+  },
+  "T13": {
+   "pass": false,
+   "real_videos": 5,
+   "target": 10
+  },
+  "T7": {
+   "pass": true,
+   "real_share": 0.402
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 21,
+   "longest_gap_beats": 10
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.162,
+   "back_to_back": 0
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 6,
+   "longest_s": 136
+  },
+  "T11": {
+   "pass": true,
+   "polish": 8.0,
+   "bad_frames": 0
+  },
+  "T12": {
+   "pass": false,
+   "score": 4.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T3",
+   "severity": "high",
+   "gap": "median shot 2.4 s, 2% of shots over 5.5 s",
+   "evidence": {
+    "longest(shot_s, beat)": [
+     [
+      7.0,
+      128
+     ],
+     [
+      6.6,
+      121
+     ],
+     [
+      6.3,
+      34
+     ],
+     [
+      5.9,
+      133
+     ],
+     [
+      5.6,
+      60
+     ]
+    ]
+   },
+   "next_step": "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
+   "where": "CLAUDE.md shots rule, ytauto/writer.py, ytauto/motion_engine.py"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 4.0/10: Thumbnail text ('GANDIKOTA FORT ఎలా పడింది?') completely mismatches the video title ('నిప్పులో కూడా కరగని ఆరు విగ్రహాలు?! - 6 statues that don't melt in fire'), causing viewer confusion.; The cannon in the foreground is awkwardly placed and doesn't clearly convey an eerie mystery or relate to the 'six indestructible statues' hook.; The Telugu text font style on the red banner lacks contrast/impact at mobile size.",
+   "evidence": [
+    "Thumbnail text ('GANDIKOTA FORT ఎలా పడింది?') completely mismatches the video title ('నిప్పులో కూడా కరగని ఆరు విగ్రహాలు?! - 6 statues that don't melt in fire'), causing viewer confusion.",
+    "The cannon in the foreground is awkwardly placed and doesn't clearly convey an eerie mystery or relate to the 'six indestructible statues' hook.",
+    "The Telugu text font style on the red banner lacks contrast/impact at mobile size."
+   ],
+   "next_step": "Remove the cannon and replace the main visual with a glowing, mysterious ancient idol/statue surrounded by fire or smoke. Change the thumbnail text in Telugu to match the title hook (e.g., 'నిప్పులో కరగని విగ్రహాలు?!' or 'అంతుచిక్కని రహస్యం') to create curiosity.",
+   "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T13",
+   "severity": "medium",
+   "gap": "only 5 real video clips (target 10+)",
+   "evidence": {
+    "pass": false,
+    "real_videos": 5,
+    "target": 10
+   },
+   "next_step": "writer: 6-12 footage shots; check footage-check workflow / Commons + Pixabay",
+   "where": "ytauto/enhance.py footage_shots, ytauto/footage.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 16% of story beats, 0 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.162,
+    "back_to_back": 0
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "split long beats into 2-3 shots (writer rule + motion_engine), shorten graphic scenes",
+  "Remove the cannon and replace the main visual with a glowing, mysterious ancient idol/statue surrounded by fire or smoke. Change the thumbnail text in Telugu to match the title hook (e.g., 'నిప్పులో కరగని విగ్రహాలు?!' or 'అంతుచిక్కని రహస్యం') to create curiosity.",
+  "writer: 6-12 footage shots; check footage-check workflow / Commons + Pixabay"
+ ]
+}

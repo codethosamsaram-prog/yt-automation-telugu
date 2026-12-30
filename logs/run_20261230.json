@@ -1,0 +1,308 @@
+{
+  "date": "20261230",
+  "started": "2026-12-30T07:42:24+05:30",
+  "events": [
+    {
+      "t": "2026-12-30T07:43:45+05:30",
+      "step": "enhance",
+      "msg": "footage: +10 real video shots (had 0, want 10): b13 'india river', b116 'india monsoon', b7 'old book', b17 'india river', b21 'sunrise india', b27 'india lake', b31 'fog forest', b36 'horse running', b41 'india village', b46 'india village'"
+    },
+    {
+      "t": "2026-12-30T07:43:45+05:30",
+      "step": "validate",
+      "msg": "138 beats, 1381 words, visuals {'ai_video': 0, 'ai_image': 138, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-12-30T07:43:45+05:30",
+      "step": "validate",
+      "msg": "warning: thinned 3 on-screen labels (target: 25-35% of story beats, never two beats in a row)"
+    },
+    {
+      "t": "2026-12-30T07:43:46+05:30",
+      "step": "clips",
+      "msg": "uploaded 0 first-frame images for image+text clips"
+    },
+    {
+      "t": "2026-12-30T07:43:48+05:30",
+      "step": "clips",
+      "msg": "posted 9 clip jobs for the college GPU (board gandikota)"
+    },
+    {
+      "t": "2026-12-30T07:43:53+05:30",
+      "step": "clips",
+      "msg": "college GPU: 9/9 clips ready after 0 min"
+    },
+    {
+      "t": "2026-12-30T07:44:05+05:30",
+      "step": "clips",
+      "msg": "clip check: no broken clips"
+    },
+    {
+      "t": "2026-12-30T07:44:05+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 9/9 clips"
+    },
+    {
+      "t": "2026-12-30T07:44:41+05:30",
+      "step": "scenes",
+      "msg": "beat 13: no footage for 'india river': photo instead"
+    },
+    {
+      "t": "2026-12-30T07:45:32+05:30",
+      "step": "scenes",
+      "msg": "beat 17: no footage for 'india river': photo instead"
+    },
+    {
+      "t": "2026-12-30T07:45:45+05:30",
+      "step": "scenes",
+      "msg": "beat 21: no footage for 'sunrise india': photo instead"
+    },
+    {
+      "t": "2026-12-30T07:47:06+05:30",
+      "step": "scenes",
+      "msg": "beat 31: no footage for 'fog forest': photo instead"
+    },
+    {
+      "t": "2026-12-30T07:47:35+05:30",
+      "step": "scenes",
+      "msg": "beat 36: no footage for 'horse running': photo instead"
+    },
+    {
+      "t": "2026-12-30T07:49:35+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 138/138 beats"
+    },
+    {
+      "t": "2026-12-30T07:49:35+05:30",
+      "step": "motion",
+      "msg": "143 scenes: story=117, photo=0, map=3, document=10, checklist=7, split=1, chapter=5; AI shots {'generated': 0, 'cached': 190, 'failed': 0, 'providers': {}}; hero clips {'made': 9, 'cached': 0, 'failed': 0, 'by': {}}"
+    },
+    {
+      "t": "2026-12-30T07:49:37+05:30",
+      "step": "music",
+      "msg": "library (the_pyre.wav), volume 0.15, duck 0.45"
+    },
+    {
+      "t": "2026-12-30T07:49:37+05:30",
+      "step": "music",
+      "msg": "acts: the_pyre@scene0 -> lost_frontier@scene60 -> tabuk@scene90 -> the_pyre@scene120"
+    },
+    {
+      "t": "2026-12-30T08:26:08+05:30",
+      "step": "render",
+      "msg": "motion engine: 143 scenes, 247.0 MB, 77 archive credits, 109 AI images"
+    },
+    {
+      "t": "2026-12-30T08:26:35+05:30",
+      "step": "thumbnail",
+      "msg": "owner-approved design (simple first), 2 real photos, 2 variants"
+    },
+    {
+      "t": "2026-12-30T08:27:21+05:30",
+      "step": "verify",
+      "msg": "ok: 656.17s, 247.0 MB, mean -16.8 dB",
+      "report": {
+        "duration": 656.17,
+        "size_mb": 247.0,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "2810358"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "192757"
+        },
+        "mean_volume_db": -16.8,
+        "problems": []
+      }
+    },
+    {
+      "t": "2026-12-30T08:28:18+05:30",
+      "step": "qa",
+      "msg": "PASSED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 22.0 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 656.17,
+        "scenes": {
+          "story": 117,
+          "photo": 0,
+          "map": 3,
+          "document": 10,
+          "checklist": 7,
+          "split": 1,
+          "chapter": 5
+        },
+        "checks": {
+          "a_ai_images": {
+            "pass": true,
+            "made": 109,
+            "planned": 104,
+            "floor": 0.5
+          },
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 173,
+            "archive_credits": 77,
+            "ai_images": 109
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 2.2,
+            "true_peak_dbfs": -1.6
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.5,
+            "music_lufs": -36.5,
+            "voice_over_music_db": 22.0
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": true,
+        "frames": [
+          "qa_frame_1.png @ 54.7s",
+          "qa_frame_2.png @ 164.0s",
+          "qa_frame_3.png @ 273.4s",
+          "qa_frame_4.png @ 382.8s",
+          "qa_frame_5.png @ 492.1s",
+          "qa_frame_6.png @ 601.5s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2026-12-30T08:38:25+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-30T08:38:32+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/U89O6Hg-FGg privacy=private"
+    },
+    {
+      "t": "2026-12-30T08:41:52+05:30",
+      "step": "captions",
+      "msg": "subtitle tracks ['te', 'en', 'hi']; localized title/description ['hi']"
+    },
+    {
+      "t": "2026-12-30T08:41:53+05:30",
+      "step": "growth",
+      "msg": "added to playlist 'చరిత్ర రహస్యాలు | History Mysteries'"
+    },
+    {
+      "t": "2026-12-30T08:41:53+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-30T08:41:54+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/JLE05FmTVdU privacy=private"
+    },
+    {
+      "t": "2026-12-30T08:41:54+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-30T08:41:57+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/_LE5eFXEIss privacy=private"
+    },
+    {
+      "t": "2026-12-30T08:41:57+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-30T08:41:58+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/0zfpugMDIzk privacy=private"
+    },
+    {
+      "t": "2026-12-30T08:41:58+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-30T08:42:00+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/wzmANzsL5Go privacy=private"
+    }
+  ],
+  "status": "awaiting_review",
+  "topic": "Gandikota fort: the 1652 siege, the diamonds and the idols that would not melt (Tavernier's account)",
+  "title": "నిప్పులో కూడా కరగని ఆరు విగ్రహాలు?! | Gandikota Fort Mystery Telugu",
+  "youtube": {
+    "video_id": "U89O6Hg-FGg",
+    "url": "https://youtu.be/U89O6Hg-FGg",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true,
+    "captions": {
+      "tracks": [
+        "te",
+        "en",
+        "hi"
+      ],
+      "localized": [
+        "hi"
+      ]
+    },
+    "playlist": "PLduXU4nA5DDQ",
+    "comment": "గండికోట మీరు చూశారా? ఆ ఆరు విగ్రహాలు ఏమయ్యాయని మీకు అనిపిస్తోంది? కామెంట్‌లో చెప్పండి.",
+    "shorts": [
+      {
+        "video_id": "JLE05FmTVdU",
+        "url": "https://youtu.be/JLE05FmTVdU",
+        "title": "కొండ ఎక్కిన తుపాకులు! | Gandikota Siege 1652 Telugu",
+        "file": "short_1.mp4",
+        "full_url": "https://youtu.be/U89O6Hg-FGg"
+      },
+      {
+        "video_id": "_LE5eFXEIss",
+        "url": "https://youtu.be/_LE5eFXEIss",
+        "title": "12,000 మంది, ఐదు సంచులే! | Gandikota Diamonds Telugu",
+        "file": "short_2.mp4",
+        "full_url": "https://youtu.be/U89O6Hg-FGg"
+      },
+      {
+        "video_id": "0zfpugMDIzk",
+        "url": "https://youtu.be/0zfpugMDIzk",
+        "title": "కరగని ఆరు విగ్రహాలు! | Gandikota Idols Mystery Telugu",
+        "file": "short_3.mp4",
+        "full_url": "https://youtu.be/U89O6Hg-FGg"
+      },
+      {
+        "video_id": "wzmANzsL5Go",
+        "url": "https://youtu.be/wzmANzsL5Go",
+        "title": "ఒకే దారి, ఒకే గేటు! | Gandikota Fort Secrets Telugu",
+        "file": "short_4.mp4",
+        "full_url": "https://youtu.be/U89O6Hg-FGg"
+      }
+    ]
+  }
+}
