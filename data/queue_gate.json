@@ -1,29 +1,5 @@
 [
  {
-  "at": "2026-12-30T00:27+05:30",
-  "file": "boards/queue/mangalyaan-sleeping-engine.json",
-  "branch": "claude/trusting-heisenberg-quzu39",
-  "sha": "4f187e5be4938bc6071ff46296334b309bb72a42",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T00:28+05:30",
-  "file": "boards/queue/no-sleep-11-days.json",
-  "branch": "claude/trusting-heisenberg-quzu39",
-  "sha": "ea1d9eb4dea32884152abd531a91e5173690155b",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T03:18+05:30",
-  "file": "boards/queue/british-never-came.json",
-  "branch": "claude/trusting-heisenberg-b36ja9",
-  "sha": "cc9eb9c9ad21388dbcf4df5522d6d89cfae32adf",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-30T03:20+05:30",
   "file": "boards/queue/yaganti.json",
   "branch": "claude/trusting-heisenberg-b36ja9",
@@ -326,6 +302,30 @@
   "file": "boards/queue/british-never-came.json",
   "branch": "claude/british-facts",
   "sha": "ac796611310eed3ed6fe2ee39b3ffddd4156a09b",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T15:06+05:30",
+  "file": "boards/queue/chaya-someswara.json",
+  "branch": "claude/shorts-name-place",
+  "sha": "57bef3f0d2bf22338cb1d62073b7ae1f5da1d0b3",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T15:06+05:30",
+  "file": "boards/queue/lepakshi.json",
+  "branch": "claude/shorts-name-place",
+  "sha": "9d0f0067d9c33285a72bbc756340789b15941f8d",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T15:06+05:30",
+  "file": "boards/queue/yaganti.json",
+  "branch": "claude/shorts-name-place",
+  "sha": "f22a53e6a9968f717d51e7db7379856566e50471",
   "result": "merged",
   "problems": []
  }
