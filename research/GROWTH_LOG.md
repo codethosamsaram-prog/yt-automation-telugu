@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-31 03:19 (Short openings in three new scripts that a stranger could not follow)
+- Found: Shorts bring most followers (20 of 26 in 28 days), and 47% once swiped ours away. In the North Korea, Indus and Pataliputra scripts, 5 Shorts opened on "as soon as inside", "her", "such stories", "the people" or "six committees", without saying whose.
+- Changed: those 5 first lines now name the camp, the dancer, the Indus cities or Pataliputra, both narration lines; same facts, clips and prompts unchanged, none of the three is voiced yet.
+- Will see: share watched of these 5 Shorts against the other Shorts of the same videos. Small numbers, a hint only.
+- Rejected: a YouTube Hype push (it needs 500 subscribers); general "post more Shorts" advice from web search (we post ten a day, being tested); new photos (Wikimedia still answers "too many requests"). Read in full, no mistake found: after-world-war-3, north-korea.
+
 ## 2026-12-31 01:25 (extra Shorts of the next two space videos ended with no question)
 - Found: space Shorts bring the most followers (ISRO and space: 12 from about 8,400 views on 29 Dec). In the Vyommitra and lost Chandrayaan-1 scripts, 6 extra Shorts ended on a finished line, so nothing led to the full video (the owner's rule since 30 Dec asks for a question).
 - Changed (boards/2026-12-29.json beats 7, 12, 99, 118; 2026-12-30.json beats 84, 113): one short question each, answered by the next beats, both narration lines. No new fact, clips 8/8 kept, neither video voiced yet.
