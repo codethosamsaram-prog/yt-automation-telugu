@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from board_dsl import Board, check, doc
+from board_dsl import Board, check, doc, geomap
 
 ORDER = int(sys.argv[1]) if len(sys.argv) > 1 else 1
 b = Board(avoid="text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, fire, explosions, mushroom clouds, "
@@ -106,20 +106,20 @@ B("noon", "జూన్ నెల, మిట్ట మధ్యాహ్నం. 
              "the haze keeps drifting, the fields stay still, the light stays steady to the end.", "locked wide camera, very slow push in",
              "only the haze moves slowly", "quiet wind, one far crow")),
     P(YED, cue="సూర్యుడు")])
-B("dark", "ఆకాశంలో మబ్బులు లేవు. వర్షం లేదు. అయినా పగలే, సాయంత్రంలా చీకటి.", "Aakaashamlo mabbulu levu. Varsham ledhu. Ainaa pagale, saayanthramlaa cheekati.", 0, [
+B("dark", "మబ్బులు లేవు, వర్షం లేదు. అయినా పగలే చీకటి.", "Mabbulu levu, varsham ledhu. Ainaa pagale cheekati.", 0, [
     P(KAR), S("an empty village road between paddy fields in strange dim daylight, palm trees fading into haze", "daytime that looks like evening",
               "dusty road, a lone bicycle leaning on a palm, dim sky", cue="చీకటి")])
-B("imagine", "ఇదంతా ఒక ఊహ మాత్రమే. ఎక్కడో దూరంగా ఒక పెద్ద యుద్ధం జరిగి, ముగిసిన తర్వాతి కథ.",
-  "Idhanthaa oka ooha maathrame. Ekkado dhooramgaa oka pedda yuddham jarigi, mugisina tharvaathi katha.", 0, [P(KONA)])
-B("proof", "కానీ ఈ కథలో ప్రతి లెక్క, నేచర్ ఫుడ్ అనే సైన్స్ జర్నల్ స్టడీ నుంచే.", "Kaani ee kathalo prathi lekka, Nature Food ane science journal study nunche.", 0,
+B("proof", "ఇది ఒక ఊహ. కానీ ప్రతి లెక్క, నేచర్ ఫుడ్ సైన్స్ జర్నల్ స్టడీ నుంచే.", "Idhi oka ooha. Kaani prathi lekka, Nature Food science journal study nunche.", 0,
   scene=doc("Global food insecurity and famine from reduced crop, marine fishery and livestock production due to climate disruption from nuclear war soot injection",
             "Xia et al., Nature Food (2022): " + XIA, "NATURE FOOD, 2022",
             ["Here, we use climate, crop and fishery models to estimate the impacts arising from six scenarios of stratospheric soot injection, predicting the total food calories available in each nation post-war after stored food is consumed."],
             "predicting the total food calories available in each nation post-war"), search="File:" + AUISS)
+B("imagine", "ఎక్కడో దూరంగా ఒక పెద్ద యుద్ధం జరిగి, ముగిసిన తర్వాతి కథ ఇది.",
+  "Ekkado dhooramgaa oka pedda yuddham jarigi, mugisina tharvaathi katha idhi.", 0, [P(KONA)])
 B("notwar", "యుద్ధం ఎవరు చేశారో కాదు, ఆయుధాల గురించీ కాదు. ఆ తర్వాత భూమికి ఏమవుతుంది, అంతే.",
   "Yuddham evaru chesaaro kaadhu, aayudhaala gurinchii kaadhu. Aa tharvaatha bhoomiki emavuthundhi, anthe.", 0, [P(AUISS)])
-B("humble", "నిజం చెప్పాలంటే, ఈ స్టడీలు చదివినప్పుడు నేనూ షాక్ అయ్యాను. రండి, కలిసి చూద్దాం.",
-  "Nijam cheppaalante, ee studylu chadhivinappudu nenuu shock ayyaanu. Randi, kalisi choodhaam.", 0, [
+B("humble", "నిజం చెప్పాలంటే, ఈ స్టడీలు చదివినప్పుడు నేనూ షాక్ అయ్యాను. ఆ లెక్కలు ఒక్కొక్కటిగా మీతో పంచుకుంటాను.",
+  "Nijam cheppaalante, ee studylu chadhivinappudu nenuu shock ayyaanu. Aa lekkalu okkokkatigaa meetho panchukuntaanu.", 0, [
     S("a desk lamp over printed world maps with soft coloured bands, a cup of tea going cold", "a long night of reading climate papers",
       "papers with plain coloured map bands, no readable text", "close-up, 50 mm lens", **LAB)])
 B("promise", "అసలు ప్రమాదం మంటలు కాదు అంటున్నారు సైంటిస్ట్స్. మరి ఏంటి? అది చివర్లో.",
@@ -130,7 +130,8 @@ B("satyam", "మన రైతుకి సత్యం అని పేరు �
       "his white towel on the shoulder, her plaited hair, palm trees ahead", "medium shot from behind, 35 mm lens",
       people="a Telugu farmer in his fifties in a white cotton shirt and lungi and his daughter of about twelve in a simple cotton frock, seen from behind, faces not visible")])
 B("far", "వాళ్ళ ఊరు, ఆ యుద్ధానికి వేల కిలోమీటర్ల దూరం. అక్కడ ఒక్క బాంబూ పడలేదు.",
-  "Vaalla ooru, aa yuddhaaniki vela kilometerla dhooram. Akkada okka bombuu padaledhu.", 0, [P(GMORN)])
+  "Vaalla ooru, aa yuddhaaniki vela kilometerla dhooram. Akkada okka bombuu padaledhu.", 0,
+  scene=geomap([([82.006, 16.579], "AMALAPURAM", 0.5), ([82.248, 16.989], "KAKINADA", 1.5), ([81.78, 16.99], "RAJAHMUNDRY", 2.5)]), search="File:" + GMORN)
 B("why", "అయినా వాళ్ళ జీవితం మొత్తం మారిపోబోతోంది. ఎందుకు?", "Ainaa vaalla jeevitham motham maaripobothondhi. Endhuku?", 0, [P(ELU)])
 
 # ================================================================ 1 the smoke rises
@@ -155,7 +156,7 @@ B("winter", "ఆ పేరే న్యూక్లియర్ వింటర�
     S("a frozen empty plain under a dark grey sky with a weak pale sun", "the idea of a winter that comes in summer",
       "white frost on dry grass, a faint sun disc, no life", "wide shot, 24 mm lens", setting="a wide empty grassland plain with low hills", weather="cold still air, light frost",
       light="weak pale grey daylight", grade="cold grey and white, realistic photograph", people="no people visible")], callout="1983")
-B("seen", "నమ్మడం కష్టంగా ఉందా? ఇది చిన్న సైజులో, మన కళ్ళ ముందే ఒకసారి జరిగింది.", "Nammadam kashtamgaa undhaa? Idhi chinna size lo, mana kalla mundhe okasaari jarigindhi.", 1, [P(AUSAT)])
+B("seen", "నమ్మలేకపోతున్నారా? ఇది చిన్న సైజులో, మన కళ్ళ ముందే ఒకసారి జరిగింది.", "Nammalekapothunnaaraa? Idhi chinna size lo, mana kalla mundhe okasaari jarigindhi.", 1, [P(AUSAT)])
 B("aus", "ఆస్ట్రేలియా అడవుల్లో, టూ థౌజండ్ ట్వంటీలో పెద్ద కార్చిచ్చు. ఆ పొగ ఆకాశాన్ని దాటి పైకి వెళ్ళింది.",
   "Australia adavullo, two thousand twenty lo pedda kaarchichu. Aa poga aakaashaanni dhaati paiki vellindhi.", 1, [P(AUJ4), P(AUISS, cue="పొగ")])
 B("25km", "నాసా శాటిలైట్ కొలిచింది. రెండు వారాల్లో, పొగ పై అంచు పాతిక కిలోమీటర్ల ఎత్తుకి ఎక్కింది.",
@@ -189,7 +190,7 @@ B("lakshmi", "లక్ష్మి అడుగుతుంది. నాన్
 
 # ================================================================ 2 cold in June
 b.look(search="File:" + YED, **FIELD)
-B("heat", "అసలు మలుపు ఇక్కడే. ఎండ తగ్గితే, భూమికి వేడి కూడా తగ్గుతుంది.", "Asalu malupu ikkade. Enda thaggithe, bhoomiki vedi kooda thagguthundhi.", 2, [P(KAR)])
+B("heat", "అసలు ట్విస్ట్ ఇక్కడే ఉంది. ఎండ తగ్గితే, భూమికి వేడి కూడా తగ్గుతుంది.", "Asalu twist ikkade undhi. Enda thaggithe, bhoomiki vedi kooda thagguthundhi.", 2, [P(KAR)])
 B("70", "పెద్ద యుద్ధం లెక్కలో, భూమిని చేరే సూర్యుడి వెలుగు డెబ్భై శాతం తగ్గింది.",
   "Pedda yuddham lekkalo, bhoomini chere sooryudi velugu debbhai shaatham thaggindhi.", 2, [
     S("a pale small sun barely showing through a thick grey sky over flat paddy fields and palm trees", "only a third of the sunlight is left",
@@ -200,7 +201,7 @@ B("iceage", "ఇరవై వేల ఏళ్ల క్రితం ఐస్ �
   "Iravai vela ella kritham ice age lo, bhoomi ippatikante aidhu degreele challagaa undedhi.", 2,
   scene=check("HOW MUCH COLDER THAN TODAY?", ("ICE AGE, 20,000 ఏళ్ల క్రితం: ~5°C", True, 1.2), ("పెద్ద యుద్ధం, మొదటి నెలలు: ~7°C", False, 3.6)),
   search="File:" + ARC)
-B("bigger", "అంటే, ఐస్ ఏజ్ కంటే పెద్ద చలి. అదీ ఏళ్లలో కాదు, కొన్ని వారాల్లో.", "Ante, ice age kante pedda chali. Adhii ellalo kaadhu, konni vaaraallo.", 2, [P(FLOE)], reveal=True)
+B("bigger", "అంటే, ఐస్ ఏజ్ కంటే పెద్ద చలి. మామూలు విషయం కాదు, అదీ కొన్ని వారాల్లో.", "Ante, ice age kante pedda chali. Maamoolu vishayam kaadhu, adhii konni vaaraallo.", 2, [P(FLOE)], reveal=True)
 B("15deg", "పంటలు పండే ప్రాంతాల్లో అయితే, గరిష్టంగా దాదాపు పదిహేను డిగ్రీలు తగ్గుతుందని లెక్క.",
   "Pantalu pande praanthaallo aithe, garishtamgaa dhaadhaapu padhihenu degreelu thagguthundhani lekka.", 2, [P(FROST2)])
 B("1.5", "చిన్న యుద్ధమైతే? ఒకటిన్నర డిగ్రీలు. వినడానికి చిన్నదే, పంటలకి మాత్రం కాదు.",
@@ -239,7 +240,10 @@ B("largest", "రికార్డయిన చరిత్రలోనే, అ
   scene=doc("Mount Tambora and the Year Without a Summer", "UCAR Center for Science Education: " + UCART, "TAMBORA, 1815",
             ["Over the following four months the volcano exploded - the largest volcanic explosion in recorded history."], "the largest volcanic explosion in recorded history"),
   search="File:" + TCAL)
-B("ash", "దాని సన్నటి బూడిద, స్ట్రాటోస్ఫియర్ దాకా ఎక్కి, ప్రపంచం మొత్తం పాకింది.", "Dhaani sannati boodidha, stratosphere dhaakaa ekki, prapancham motham paakindhi.", 3, [P(PIN2), P(PIN1)])
+B("ash", "దాని సన్నటి బూడిద, స్ట్రాటోస్ఫియర్ దాకా ఎక్కి, ప్రపంచం మొత్తం పాకింది.", "Dhaani sannati boodidha, stratosphere dhaakaa ekki, prapancham motham paakindhi.", 3, [
+    S("a vast grey ash cloud spreading high and flat over a tropical sea and a distant island, seen from very far away", "the ash climbs and spreads",
+      "flat grey ash layer, calm blue sea, a small dark island", "wide shot, 24 mm lens", setting="a tropical sea near a volcanic island in Indonesia in 1815",
+      weather="still air under a spreading ash cloud", light="dim grey daylight", grade="muted grey and blue, like an old painting turned into a photograph")])
 B("1816", "మరుసటి ఏడాది, ఎయిటీన్ సిక్స్టీన్. యూరప్, ఉత్తర అమెరికాల్లో వేసవే రాలేదు.", "Marusati edaadhi, eighteen sixteen. Europe, utthara Americaallo vesave raaledhu.", 3, [
     S("a small wooden farmhouse beside a stone wall and a field of dead brown crops under a grey summer sky", "a summer that never came",
       "frost on brown stalks, a closed door, bare trees", "wide shot, 28 mm lens",
@@ -258,13 +262,12 @@ B("crops", "మంచు కొట్టి, లేదా ఎండ లేక, �
 B("cattle", "మేత లేక, చాలా మంది రైతులు తమ పశువుల్ని అమ్మేసుకున్నారు.", "Metha leka, chaalaa mandhi raithulu thama pashuvulni ammesukunnaaru.", 3, [
     S("an empty wooden cow shed with a bare manger and a hanging rope, frost on the ground outside", "the cattle are gone",
       "empty manger, a loose rope, cold light through gaps", "medium shot, 35 mm lens")])
-B("famine", "ఇంకో నిజం చరిత్రకారులు రాశారు. పేలుడు కంటే, తర్వాత వచ్చిన కరువులే ఎక్కువ ప్రాణాలు తీశాయి.",
-  "Inko nijam charithrakaarulu raashaaru. Peludu kante, tharvaatha vachina karuvule ekkuva praanaalu theeshaayi.", 3,
+B("famine", "పేలుడు కంటే, తర్వాత వచ్చిన కరువులే ఎక్కువ ప్రాణాలు తీశాయి. యుద్ధం తర్వాత కూడా అదే జరుగుతుందా?",
+  "Peludu kante, tharvaatha vachina karuvule ekkuva praanaalu theeshaayi. Yuddham tharvaatha kooda adhe jaruguthundhaa?", 3,
   scene=doc("How the Tambora Volcano Was Felt Around the World", "JSTOR Daily: " + JST, "AFTER THE BLAST",
             ["Resulting famines in Europe and Asia had a toll that surpassed the lives lost to the blast’s local effects (figures in the Indonesian Archipelago range from 70,000-100,000 dead)."],
             "Resulting famines in Europe and Asia had a toll that surpassed the lives lost to the blast’s local effects"), search="File:" + TCAL)
-B("remember", "ఈ ఒక్క విషయం గుర్తుంచుకోండి. కథ చివర్లో, అదే మళ్ళీ వస్తుంది.", "Ee okka vishayam gurthunchukondi. Katha chivarlo, adhe malli vasthundhi.", 3, [P(TPAN)])
-B("oats", "ఇంకో వింత. గుర్రాలు తినే ఓట్స్ ధర పెరిగింది. ప్రయాణమే ఖరీదైపోయింది.", "Inko vintha. Gurraalu thine oats dhara perigindhi. Prayaaname khareedhaipoyindhi.", 3, [P(LAKI)])
+B("oats", "వేసవి లేని ఆ ఏడాది, గుర్రాలు తినే ఓట్స్ ధర పెరిగింది. ప్రయాణమే ఖరీదైపోయింది.", "Vesavi leni aa edaadhi, gurraalu thine oats dhara perigindhi. Prayaaname khareedhaipoyindhi.", 3, [P(LAKI)])
 B("bike", "అదే, కార్ల్ డ్రైస్ అనే జర్మన్ గుర్రం లేని బండి కనిపెట్టడానికి ఒక కారణం అయ్యుండొచ్చు అంటారు. సైకిల్‌కి మొదటి రూపం.",
   "Adhe, Karl Drais ane German gurram leni bandi kanipettadaaniki oka kaaranam ayyundochu antaaru. Cycle ki modhati roopam.", 3, [
     S("an early wooden running machine with two wooden wheels and no pedals leaning against a stone wall", "a strange new wooden machine",
@@ -283,7 +286,7 @@ B("decade2", "తేడా ఇదే. అగ్నిపర్వతం బూ�
   scene=doc("Nuclear winter may bring a decade of destruction", "Eos (AGU), 27 September 2019: " + EOS, "UP TO A DECADE",
             ["“Volcanoes produce sulfate aerosols that don’t absorb much radiation,” he said, and “because they don’t absorb as much, their lifetime is somewhere between 1 and 2 years.”",
              "Comparatively, he said their research shows nuclear-produced soot lasts up to a decade."],
-            "nuclear-produced soot lasts up to a decade"), search="File:" + PIN1)
+            "nuclear-produced soot lasts up to a decade"), search="File:" + TCAL)
 B("smaller", "అంతెందుకు, టంబోరా చలి, ఈ స్టడీలోని అన్ని యుద్ధాల లెక్కల కంటే తక్కువే.", "Anthendhuku, Tambora chali, ee study loni anni yuddhaala lekkala kante thakkuve.", 3, [P(TAMB)])
 
 # ================================================================ 4 year two: the plate
@@ -304,21 +307,21 @@ B("year2", "యుద్ధం తర్వాత రెండో సంవత�
 B("four", "సైంటిస్ట్స్ నాలుగు పంటలు లెక్కేశారు. మొక్కజొన్న, వరి, గోధుమ, సోయాబీన్.", "Scientists naalugu pantalu lekkesaaru. Mokkajonna, vari, godhuma, soybean.", 4,
   scene=check("THE FOUR CROPS THEY MODELLED", ("మొక్కజొన్న", True, 0.6), ("వరి", True, 1.2), ("గోధుమ", True, 1.8), ("సోయాబీన్", True, 2.4)), search="File:" + RICE)
 B("7pc", "చిన్న యుద్ధం లెక్కలో, ఐదేళ్లలో ప్రపంచం పండించే తిండి, ఏడు శాతం తగ్గింది.", "Chinna yuddham lekkalo, aidhellalo prapancham pandinche thindi, edu shaatham thaggindhi.", 4, [P(ELU)], callout="-7%")
-B("only7", "ఏడు శాతమేనా అనుకోకండి. ఈ ఒక్క వాక్యం చదవండి.", "Edu shaathamenaa anukokandi. Ee okka vaakyam chadhavandi.", 4, [P(KAR)])
-B("record", "నైంటీన్ సిక్స్టీ వన్ నుంచి ఉన్న రికార్డుల్లో, ఇంత పెద్ద పడిపోవడం ఎప్పుడూ లేదు.",
-  "Nineteen sixty one nunchi unna recordullo, intha pedda padipovadam eppuduu ledhu.", 4,
+B("only7", "ఏడు శాతమేనా అనుకోకండి. ఈ ఒక్క వాక్యం చదవండి.", "Edu shaathamenaa anukokandi. Ee okka vaakyam chadhavandi.", 4, [P(POLA)])
+B("record", "నైంటీన్ సిక్స్టీ వన్ నుంచి ఉన్న రికార్డులన్నీ బద్దలు. ఇంత పెద్ద పడిపోవడం ఎప్పుడూ లేదు.",
+  "Nineteen sixty one nunchi unna recordulannii baddhalu. Intha pedda padipovadam eppuduu ledhu.", 4,
   scene=doc("Nuclear War Would Cause a Global Famine and Kill Billions, Rutgers-Led Study Finds", "Rutgers University, 15 August 2022: " + RUT22, "NEVER SINCE 1961",
             ["Even a 7 percent global decline in crop yield would exceed the largest anomaly ever recorded since the beginning of Food and Agricultural Organization observational records in 1961."],
             "would exceed the largest anomaly ever recorded"), search="File:" + ELU, reveal=True)
 B("90pc", "ఇక పెద్ద యుద్ధం. మూడు నాలుగేళ్ల తర్వాత, ప్రపంచ తిండి ఉత్పత్తి దాదాపు తొంభై శాతం తగ్గింది.",
   "Ika pedda yuddham. Moodu naalugella tharvaatha, prapancha thindi uthpatthi dhaadhaapu thombhai shaatham thaggindhi.", 4, [P(YED)], callout="-90%")
-B("mudda", "అంటే, పది ముద్దలు తినే చోట... ఒక్క ముద్ద.", "Ante, padhi muddhalu thine chota... Okka muddha.", 4, [
+B("mudda", "కళ్లు తిరిగే లెక్క. పది ముద్దలు తినే చోట... ఒక్క ముద్ద.", "Kallu thirige lekka. Padhi muddhalu thine chota... Okka muddha.", 4, [
     S("a single small ball of rice on an empty steel plate on a mat", "one mouthful where there were ten", "a clean empty plate, one rice ball, the lamp light", "top-down close-up, 50 mm lens")],
   reveal=True)
 B("75pc", "రెండేళ్లలో, భూమి మీద డెబ్భై ఐదు శాతం మందికి పైగా ఆకలితో ఉంటారని అంచనా.",
   "Rendellalo, bhoomi meedha debbhai aidhu shaatham mandhiki paigaa aakalitho untaarani anchanaa.", 4, [P(KONA)])
-B("today", "ఇంకో లెక్క వినండి. యుద్ధం లేని టూ థౌజండ్ ట్వంటీలోనే, డెబ్భై రెండు నుంచి ఎనభై ఒక్క కోట్ల మంది సరిగ్గా తినలేకపోయారు.",
-  "Inko lekka vinandi. Yuddham leni two thousand twenty lone, debbhai rendu nunchi enabhai okka kotla mandhi sariggaa thinalekapoyaaru.", 4, [P(GMORN)])
+B("today", "ఇంకో లెక్క వినండి. టూ థౌజండ్ ట్వంటీలో యుద్ధం లేదు. అయినా డెబ్భై రెండు నుంచి ఎనభై ఒక్క కోట్ల మందికి సరైన తిండి లేదు.",
+  "Inko lekka vinandi. Two thousand twenty lo yuddham ledhu. Ainaa debbhai rendu nunchi enabhai okka kotla mandhiki saraina thindi ledhu.", 4, [P(GMORN)])
 B("unequal", "తిండి సరిపడా పండుతున్నప్పుడే అలా. అందుకే, యుద్ధం తర్వాత పంపకం సమానంగా ఉండదని స్టడీ అంటుంది.",
   "Thindi saripadaa pandutunnappude alaa. Andhuke, yuddham tharvaatha pampakam samaanamgaa undadhani study antundhi.", 4, [P(SVAL)])
 B("cows", "పశువుల మేతని మనుషులే తింటే? తిండి వేస్ట్ చేయకుండా ఉంటే?", "Pashuvula methani manushule thinte? Thindi waste cheyakundaa unte?", 4, [P(GMORN)])
@@ -330,141 +333,244 @@ B("fish", "మరి సముద్రం చేపలు ఆదుకుంట
 
 # ================================================================ 5 the sea and the sky
 b.look(search="File:" + ARC, **SEA)
-B("slow", "సముద్రం వేడిని ఎక్కువ దాచుకుంటుంది. అందుకే, నేలకంటే నెమ్మదిగా చల్లబడుతుంది.", "Samudhram vedini ekkuva dhaachukuntundhi. Andhuke, nelakante nemmadhigaa challabaduthundhi.", 5, [P(ANTAR)])
-B("noreturn", "కానీ ఒక్కసారి చల్లబడితే, పొగ పోయినా, పాత స్థితికి తిరిగి రాదు.", "Kaani okkasaari challabadithe, poga poyinaa, paatha sthithiki thirigi raadhu.", 5,
+B("slow", "సముద్రం వేడిని ఎక్కువ దాచుకుంటుంది. అందుకే, నేలకంటే నెమ్మదిగా చల్లబడుతుంది.", "Samudhram vedini ekkuva dhaachukuntundhi. Andhuke, nelakante nemmadhigaa challabaduthundhi.", 4, [P(ANTAR)])
+B("noreturn", "కానీ ఒక్కసారి చల్లబడితే, పొగ పోయినా, పాత స్థితికి తిరిగి రాదు.", "Kaani okkasaari challabadithe, poga poyinaa, paatha sthithiki thirigi raadhu.", 4,
   scene=doc("Nuclear War Would Rewire the Physical, Biological and Ecological States of Oceans", "Rutgers University, 7 July 2022: " + RUTOC, "NO RETURN",
             ["Instead, the ocean takes many decades to return to normal, and some parts of the ocean would likely stay in the new state for hundreds of years or longer."],
             "the ocean takes many decades to return to normal"), search="File:" + ARC)
-B("ice", "ఉత్తర సముద్రాల్లో మంచు, పది మిలియన్ చదరపు కిలోమీటర్లు పెరుగుతుంది.", "Utthara samudhraallo manchu, padhi million chadharapu kilometerlu peruguthundhi.", 5, [
+B("ice", "ఉత్తర సముద్రాల్లో మంచు, పది మిలియన్ చదరపు కిలోమీటర్లు పెరుగుతుంది.", "Utthara samudhraallo manchu, padhi million chadharapu kilometerlu peruguthundhi.", 4, [
     P(FLOE), S("flat white sea ice spreading across a dark grey sea up to a low grey coast", "new ice where there was open water",
                "broken plates of ice, dark water lanes, mist", "high wide view, 28 mm lens",
                **clip("flat plates of sea ice float on dark grey water.", "the ice plates drift slowly, mist moves over them.",
                       "the drift goes on, the light stays steady to the end.", "slow high camera, very slow push in", "only the ice and mist drift slowly", "low wind, soft creak of ice"),
                cue="మంచు")], callout="+10 million km²")
-B("half", "అంటే, ఇప్పుడున్న మంచు కంటే యాభై శాతం పైనే ఎక్కువ ప్రాంతం.", "Ante, ippudunna manchu kante yaabhai shaatham paine ekkuva praantham.", 5, [P(ICEMAX)])
-B("ports", "ఉత్తరాన కోపెన్‌హేగన్ లాంటి పెద్ద రేవులు, మంచులో చిక్కుకుంటాయి. ఓడలు కదలవు.", "Utthaaraana Copenhagen laanti pedda revulu, manchulo chikkukuntaayi. Odalu kadhalavu.", 5, [
+B("half", "అంటే, ఇప్పుడున్న మంచు కంటే యాభై శాతం పైనే ఎక్కువ ప్రాంతం.", "Ante, ippudunna manchu kante yaabhai shaatham paine ekkuva praantham.", 4, [P(ICEMAX)])
+B("ports", "ఉత్తరాన కోపెన్‌హేగన్ లాంటి పెద్ద రేవులు, మంచులో చిక్కుకుంటాయి. ఓడలు కదలవు.", "Utthaaraana Copenhagen laanti pedda revulu, manchulo chikkukuntaayi. Odalu kadhalavu.", 4, [
     P(CARGO), S("a large cargo ship standing still in a harbour full of flat white sea ice", "a ship that cannot move", "ice around the hull, cranes in grey mist", "wide shot, 28 mm lens", cue="ఓడలు")])
-B("lia", "సైంటిస్ట్స్ దీనికి పెట్టిన పేరు... న్యూక్లియర్ లిటిల్ ఐస్ ఏజ్.", "Scientists dheeniki pettina peru... Nuclear Little Ice Age.", 5, [P(MOS)])
-B("1000y", "ఆ మంచు మార్పులు వేల ఏళ్లు ఉండొచ్చని వాళ్ళ అంచనా.", "Aa manchu maarpulu vela ellu undochani vaalla anchanaa.", 5,
+B("lia", "సైంటిస్ట్స్ దీనికి పెట్టిన పేరు... న్యూక్లియర్ లిటిల్ ఐస్ ఏజ్.", "Scientists dheeniki pettina peru... Nuclear Little Ice Age.", 4, [P(MOS)])
+B("1000y", "ఆ మంచు మార్పులు వేల ఏళ్లు ఉండొచ్చని వాళ్ళ అంచనా.", "Aa manchu maarpulu vela ellu undochani vaalla anchanaa.", 4,
   scene=doc("How Nuclear War Would Affect Earth Today", "Louisiana State University, 7 July 2022: " + LSU, "THOUSANDS OF YEARS",
             ["In the largest U.S.-Russia scenario, ocean recovery is likely to take decades at the surface and hundreds of years at depth, while changes to Arctic sea ice will likely last thousands of years and effectively be a “Nuclear Little Ice Age.”"],
             "changes to Arctic sea ice will likely last thousands of years"), search="File:" + THIN)
 B("algae", "వెలుగు లేక, సముద్రంలో చిన్న చిన్న నాచు మొక్కలు చచ్చిపోతాయి. చేపలకి అదే మొదటి తిండి.",
-  "Velugu leka, samudhramlo chinna chinna naachu mokkalu chachipothaayi. Chepalaki adhe modhati thindi.", 5, [P(BLOOM), P(HOKK, cue="చేపలకి")])
-B("seafam", "అంటే, సముద్రంలో కూడా కరువు.", "Ante, samudhramlo kooda karuvu.", 5, [P(BLOOM)])
-B("20pc", "మొదటి పదేళ్లలో, చేపలు దాదాపు ఇరవై శాతం తగ్గుతాయని లెక్క.", "Modhati padhellalo, chepalu dhaadhaapu iravai shaatham thagguthaayani lekka.", 5, [P(KKDF)], callout="-20% FISH")
-B("boat", "కాకినాడ రేవులో, సత్యం తమ్ముడి పడవ ఖాళీ వలతో తిరిగి వస్తుంది.", "Kakinada revulo, Satyam thammudi padava khaalii valatho thirigi vasthundhi.", 5, [
+  "Velugu leka, samudhramlo chinna chinna naachu mokkalu chachipothaayi. Chepalaki adhe modhati thindi.", 4, [P(BLOOM), P(HOKK, cue="చేపలకి")])
+B("seafam", "అంటే, సముద్రంలో కూడా కరువు.", "Ante, samudhramlo kooda karuvu.", 4, [P(BLOOM)])
+B("20pc", "మొదటి పదేళ్లలో, చేపలు దాదాపు ఇరవై శాతం తగ్గుతాయని లెక్క.", "Modhati padhellalo, chepalu dhaadhaapu iravai shaatham thagguthaayani lekka.", 4, [P(KKDF)], callout="-20% FISH")
+B("boat", "కాకినాడ రేవులో, సత్యం తమ్ముడి పడవ ఉత్త చేతులతో తిరిగొస్తుంది.", "Kakinada revulo, Satyam thammudi padava uttha chethulatho thirigosthundhi.", 4, [
     S("an empty wooden fishing boat tied at a low jetty with a dry empty net folded inside, grey still water", "the net comes back empty",
       "folded empty net, coiled rope, palm trees in mist", "medium shot, 35 mm lens", **COAST,
       **clip("an empty wooden fishing boat rocks gently at a jetty in grey mist.", "the water laps softly, the boat moves a little.",
              "the boat settles, the mist stays, the light stays steady to the end.", "locked medium camera", "only the small waves and the boat move gently", "soft water lapping"))])
-B("ozone", "మనల్ని కాపాడే ఓజోన్ పొరకి, ఇలాంటి యుద్ధం తర్వాత ఏమవుతుంది?", "Manalni kaapaade ozone poraki, ilaanti yuddham tharvaatha emavuthundhi?", 5, [P(OZ)])
-B("umbr", "సూర్యుడి అల్ట్రావయొలెట్ కిరణాల నుంచి, ప్రాణాల్ని కాపాడేది ఆ పొరే.", "Sooryudi ultraviolet kiranaala nunchi, praanaalni kaapaadedhi aa pore.", 5, [
+B("ozone", "మనల్ని కాపాడే ఓజోన్ పొరకి, ఇలాంటి యుద్ధం తర్వాత ఏమవుతుంది?", "Manalni kaapaade ozone poraki, ilaanti yuddham tharvaatha emavuthundhi?", 4, [P(OZ)])
+B("umbr", "సూర్యుడి అల్ట్రావయొలెట్ కిరణాల నుంచి, ప్రాణాల్ని కాపాడేది ఆ పొరే.", "Sooryudi ultraviolet kiranaala nunchi, praanaalni kaapaadedhi aa pore.", 4, [
     S("the thin blue layer of air at the curved edge of the Earth seen from orbit", "the thin layer that protects life", "a fine blue line over clouds, black space above", "high wide view, 50 mm lens", **SKY)])
 B("75oz", "పెద్ద యుద్ధంలో, ఆ ఓజోన్ దాదాపు డెబ్భై ఐదు శాతం పోతుంది. మనలాంటి వేడి ప్రాంతాల మీద కూడా, అరవై ఐదు శాతం.",
-  "Pedda yuddhamlo, aa ozone dhaadhaapu debbhai aidhu shaatham pothundhi. Manalaanti vedi praanthaala meedha kooda, aravai aidhu shaatham.", 5,
+  "Pedda yuddhamlo, aa ozone dhaadhaapu debbhai aidhu shaatham pothundhi. Manalaanti vedi praanthaala meedha kooda, aravai aidhu shaatham.", 4,
   scene=check("OZONE LOST AT THE PEAK (BIG WAR)", ("ప్రపంచం సగటు: 75%", False, 1.2), ("వేడి ప్రాంతాలు: 65%", False, 4.0)), search="File:" + OZ)
 B("25oz", "చిన్న యుద్ధంలో కూడా, ఓజోన్ ఇరవై ఐదు శాతం తగ్గి, మళ్ళీ కోలుకోవడానికి పన్నెండేళ్లు పడుతుంది.",
-  "Chinna yuddhamlo kooda, ozone iravai aidhu shaatham thaggi, malli kolukovadaaniki pannendellu paduthundhi.", 5, [P(OZ)], callout="-25%")
-B("wait", "కానీ ఆ కిరణాలు మొదట్లో కిందకి రావు. ఎందుకో తెలుసా?", "Kaani aa kiranaalu modhatlo kindhaki raavu. Endhuko thelusaa?", 5, [P(AUISS)])
-B("block", "పైన ఉన్న పొగే వాటిని ఆపేస్తుంది. పొగ తగ్గాకే, అసలు దెబ్బ.", "Paina unna poge vaatini aapesthundhi. Poga thaggaake, asalu dhebba.", 5, [P(AUNZ)])
-B("8y", "పెద్ద యుద్ధంలో, దాదాపు ఎనిమిదేళ్ల తర్వాత. చిన్న దాంట్లో, ఏడాదిలోపే.", "Pedda yuddhamlo, dhaadhaapu enimidhella tharvaatha. Chinna dhaantlo, edaadhilope.", 5, [P(ARC)])
+  "Chinna yuddhamlo kooda, ozone iravai aidhu shaatham thaggi, malli kolukovadaaniki pannendellu paduthundhi.", 4, [P(OZ)], callout="-25%")
+B("wait", "కానీ ఆ కిరణాలు మొదట్లో కిందకి రావు. ఎందుకో తెలుసా?", "Kaani aa kiranaalu modhatlo kindhaki raavu. Endhuko thelusaa?", 4, [P(AUISS)])
+B("block", "పైన ఉన్న పొగే వాటిని ఆపేస్తుంది. పొగ తగ్గాకే, అసలు దెబ్బ.", "Paina unna poge vaatini aapesthundhi. Poga thaggaake, asalu dhebba.", 4, [P(AUNZ)])
+B("8y", "పెద్ద యుద్ధంలో, దాదాపు ఎనిమిదేళ్ల తర్వాత. చిన్న దాంట్లో, ఏడాదిలోపే.", "Pedda yuddhamlo, dhaadhaapu enimidhella tharvaatha. Chinna dhaantlo, edaadhilope.", 4, [P(ARC)])
 B("uv", "అప్పుడు ఆ కిరణాలు, మనకీ జంతువులకీ హాని. క్యాన్సర్, కంటి శుక్లాలు పెరుగుతాయి.",
-  "Appudu aa kiranaalu, manakii janthuvulakii haani. Cancer, kanti shuklaalu peruguthaayi.", 5,
+  "Appudu aa kiranaalu, manakii janthuvulakii haani. Cancer, kanti shuklaalu peruguthaayi.", 4,
   scene=doc("Climate Change from Nuclear War’s Smoke Could Threaten Global Food Supplies, Human Health", "Rutgers University, 15 September 2021: " + RUTOZ, "AFTER THE SMOKE",
             ["In addition, the ultraviolet light would damage animals, including us, increasing cancer and cataracts."], "increasing cancer and cataracts"), search="File:" + OZ)
-B("sunback", "చీకటి పోయి ఎండ వస్తే సంతోషం అనుకుంటాం. ఇక్కడ ఆ ఎండే ఇంకో సమస్య.", "Cheekati poyi enda vasthe santhosham anukuntaam. Ikkada aa ende inko samasya.", 5, [P(YED)])
+B("sunback", "చీకటి పోయి ఎండ వస్తే సంతోషం అనుకుంటాం. కానీ ఆ ఎండే ప్రమాదమైతే?", "Cheekati poyi enda vasthe santhosham anukuntaam. Kaani aa ende pramaadhamaithe?", 4, [P(YED)])
 
 # ================================================================ 6 scientists disagree
 b.look(search="File:" + PYRO, **LAB)
-B("other", "ఇంత వరకు చెప్పింది ఒక వైపు. ఇప్పుడు నిజాయితీగా, రెండో వైపు.", "Intha varaku cheppindhi oka vaipu. Ippudu nijaayitheegaa, rendo vaipu.", 6, [
+B("other", "ఇంత వరకు చెప్పింది ఒక వైపు. ఇప్పుడు నిజాయితీగా, రెండో వైపు.", "Intha varaku cheppindhi oka vaipu. Ippudu nijaayitheegaa, rendo vaipu.", 5, [
     S("two stacks of printed climate maps side by side on a desk, one with dark bands and one with pale bands", "two answers to one question",
       "two piles of paper, a pencil between them, the lamp light", "high three-quarter angle, 35 mm lens")])
 B("models", "ఈ లెక్కలన్నీ కంప్యూటర్ మోడల్స్. ఎవరూ దీన్ని నిజంగా కొలవలేదు, కొలవకూడదు కూడా.",
-  "Ee lekkalannii computer models. Evaruu dheenni nijamgaa kolavaledhu, kolavakoodadhu kooda.", 6, [P(MOS)])
+  "Ee lekkalannii computer models. Evaruu dheenni nijamgaa kolavaledhu, kolavakoodadhu kooda.", 5, [P(MOS)])
 B("lanl", "అమెరికాలోని లాస్ అలమోస్ ల్యాబ్ సైంటిస్ట్‌లు, ఇదే ప్రశ్నని వేరే విధంగా లెక్కేశారు.",
-  "Americaaloni Los Alamos lab scientists, idhe prashnani vere vidhamgaa lekkesaaru.", 6, [
+  "Americaaloni Los Alamos lab scientists, idhe prashnani vere vidhamgaa lekkesaaru.", 5, [
     S("a row of computer screens in a dark room showing plain swirling grey smoke patterns", "another team runs its own fire models",
       "dark room, screens with grey swirls, no readable text", "medium shot from behind, 35 mm lens")], callout="2018")
 B("fire", "నగరం మంటల్ని, మొదటి నుంచి చివరి దాకా సిమ్యులేట్ చేశారు. ఫలితం వేరుగా వచ్చింది.",
-  "Nagaram mantalni, modhati nunchi chivari dhaakaa simulate chesaaru. Phalitham verugaa vachindhi.", 6, [P(PYRO)])
-B("low", "వాళ్ళ లెక్కలో, మసిలో ఎక్కువ భాగం, వర్షం అందే ఎత్తు దాటి పైకి వెళ్ళలేదు.", "Vaalla lekkalo, masilo ekkuva bhaagam, varsham andhe etthu dhaati paiki vellaledhu.", 6,
+  "Nagaram mantalni, modhati nunchi chivari dhaakaa simulate chesaaru. Phalitham verugaa vachindhi.", 5, [P(PYRO)])
+B("low", "వాళ్ళ లెక్కలో, మసిలో ఎక్కువ భాగం, వర్షం అందే ఎత్తు దాటి పైకి వెళ్ళలేదు.", "Vaalla lekkalo, masilo ekkuva bhaagam, varsham andhe etthu dhaati paiki vellaledhu.", 5,
   scene=doc("Climate impact of a regional nuclear weapons exchange: An improved assessment based on detailed source calculations",
             "Reisner et al., J. Geophys. Res. Atmos. (2018), OSTI 1422919: " + OSTI, "LOS ALAMOS, 2018",
             ["we find that the vast majority of the black carbon never reaches an altitude above weather systems (approximately 12 km)."],
             "the vast majority of the black carbon never reaches an altitude above weather systems"), search="File:" + CEIL)
-B("washed", "వర్షం దాన్ని కడిగేసింది. అందుకే వాళ్ళ లెక్కలో, చలి చాలా తక్కువ.", "Varsham dhaanni kadigesindhi. Andhuke vaalla lekkalo, chali chaalaa thakkuva.", 6, [P(CLOUDS)])
-B("nowinter", "వాళ్ళ ఒక్క సిమ్యులేషన్‌లో కూడా, న్యూక్లియర్ వింటర్ రాలేదు!", "Vaalla okka simulation lo kooda, nuclear winter raaledhu!", 6, [P(GMORN)], reveal=True)
+B("washed", "వర్షం దాన్ని కడిగేసింది. అందుకే వాళ్ళ లెక్కలో, చలి చాలా తక్కువ.", "Varsham dhaanni kadigesindhi. Andhuke vaalla lekkalo, chali chaalaa thakkuva.", 5, [P(CLOUDS)])
+B("nowinter", "వాళ్ళ ఒక్క సిమ్యులేషన్‌లో కూడా, న్యూక్లియర్ వింటర్ రాలేదు! కథ అడ్డం తిరిగింది.", "Vaalla okka simulation lo kooda, nuclear winter raaledhu! Katha addam thirigindhi.", 5, [P(GMORN)], reveal=True)
 B("reisner", "ఆ ల్యాబ్ సైంటిస్ట్ జాన్ రైస్నర్ ఇంకో మాట కూడా అన్నారు. ఈ ప్రశ్న ఇంకా తేలలేదు అని.",
-  "Aa lab scientist Jon Reisner inko maata kooda annaaru. Ee prashna inkaa thelaledhu ani.", 6,
+  "Aa lab scientist Jon Reisner inko maata kooda annaaru. Ee prashna inkaa thelaledhu ani.", 5,
   scene=doc("Nuclear winter may bring a decade of destruction", "Eos (AGU), 27 September 2019: " + EOS, "STILL UNRESOLVED",
             ["“The impact on climate from a nuclear exchange is still an unresolved issue,” Reisner said."], "still an unresolved issue"), search="File:" + PYRO)
-B("direct", "కానీ ఆయనే అన్నారు, నేరుగా జరిగే నష్టాన్ని మాత్రం తక్కువ చేసి చూడలేం.", "Kaani aayane annaaru, neerugaa jarige nashtaanni maathram thakkuva chesi choodalem.", 6, [P(CEIL)])
+B("direct", "కానీ ఆయనే అన్నారు, నేరుగా జరిగే నష్టాన్ని మాత్రం తక్కువ చేసి చూడలేం.", "Kaani aayane annaaru, neerugaa jarige nashtaanni maathram thakkuva chesi choodalem.", 5, [P(CEIL)])
 B("nas", "టూ థౌజండ్ ట్వంటీ ఫైవ్‌లో, అమెరికా నేషనల్ అకాడమీస్, ఈ స్టడీలన్నీ కలిపి చదివింది.",
-  "Two thousand twenty five lo, America National Academies, ee studylannii kalipi chadhivindhi.", 6, [
+  "Two thousand twenty five lo, America National Academies, ee studylannii kalipi chadhivindhi.", 5, [
     S("a long wooden table covered with open reports and printed climate maps in a quiet library hall", "a panel reads every study",
       "stacks of reports, reading lamps, tall shelves", "wide shot, 28 mm lens", setting="a quiet old library hall with tall wooden shelves", weather="still air indoors",
       light="warm reading lamps", grade="warm brown and amber, documentary look", people="no people visible")], callout="2025")
-B("unknown", "వాళ్ళ తీర్పు? తెలియనివి ఇంకా చాలా ఉన్నాయి.", "Vaalla theerpu? Theliyanivi inkaa chaalaa unnaayi.", 6,
+B("unknown", "వాళ్ళ తీర్పు? తెలియనివి ఇంకా చాలా ఉన్నాయి.", "Vaalla theerpu? Theliyanivi inkaa chaalaa unnaayi.", 5,
   scene=doc("How Would Nuclear War Affect Climate? Scientists Are Divided", "Arms Control Today, October 2025: " + ACA, "TOO MANY UNKNOWNS",
             ["When reviewing the existing literature, the committee concluded that too many uncertainties remained to ascertain how nuclear war scenarios might impact climatic, ecological, and socioeconomic conditions."],
             "too many uncertainties remained"), search="File:" + MOS)
 B("agree", "కానీ ఒక్క దాంట్లో అందరూ ఒప్పుకున్నారు. మసి అంత పైకి చేరితే, ప్రపంచం బాగా చల్లబడుతుంది.",
-  "Kaani okka dhaantlo andharuu oppukunnaaru. Masi antha paiki cherithe, prapancham baagaa challabaduthundhi.", 6, [P(AUISS)])
-B("fight", "గొడవంతా ఒకే ప్రశ్న మీద. ఎంత మసి, ఎంత ఎత్తుకి?", "Godavanthaa oke prashna meedha. Entha masi, entha etthuki?", 6,
+  "Kaani okka dhaantlo andharuu oppukunnaaru. Masi antha paiki cherithe, prapancham baagaa challabaduthundhi.", 5, [P(AUISS)])
+B("fight", "గొడవంతా ఒకే ప్రశ్న మీద. ఎంత మసి, ఎంత ఎత్తుకి?", "Godavanthaa oke prashna meedha. Entha masi, entha etthuki?", 5,
   scene=doc("How Would Nuclear War Affect Climate? Scientists Are Divided", "Arms Control Today, October 2025: " + ACA, "THE ONE QUESTION",
             ["The existing literature largely agreed that if large volumes of particulate matter from urban fires reached the upper troposphere and stratosphere, then substantial climatic cooling would occur globally.",
              "Studies conflicted, however, on whether substantial amounts of soot and smoke would be lofted so high."],
             "Studies conflicted, however, on whether substantial amounts of soot and smoke would be lofted so high."), search="File:" + PYRO)
-B("nobody", "ఆ జవాబు, ఇప్పటికీ ఎవరికీ పక్కాగా తెలియదు.", "Aa javaabu, ippatikii evarikii pakkaagaa theliyadhu.", 6, [P(CEIL)])
+B("nobody", "ఆ జవాబు, ఇప్పటికీ ఎవరికీ పక్కాగా తెలియదు.", "Aa javaabu, ippatikii evarikii pakkaagaa theliyadhu.", 5, [P(CEIL)])
 
 # ================================================================ 7 the real danger
 b.look(search="File:" + YED, **FIELD)
-B("killer", "యుద్ధం తర్వాత ఎక్కువ మందిని తీసుకెళ్ళేది మంటలా? కాదు అంటోంది ఈ స్టడీ.", "Yuddham tharvaatha ekkuva mandhini theesukellaedhi mantalaa? Kaadhu antondhi ee study.", 7, [P(KONA)])
-B("table", "అందులో ఒక టేబుల్ ఉంది. రెండు సంఖ్యలు, పక్కపక్కనే.", "Andhulo oka table undhi. Rendu sankhyalu, pakkapakkane.", 7, [P(RICE)])
+B("killer", "యుద్ధం తర్వాత ఎక్కువ మందిని తీసుకెళ్ళేది మంటలా? కాదు అంటోంది ఈ స్టడీ.", "Yuddham tharvaatha ekkuva mandhini theesukellaedhi mantalaa? Kaadhu antondhi ee study.", 6, [P(KONA)])
+B("table", "అందులో ఒక టేబుల్ ఉంది. రెండు సంఖ్యలు, పక్కపక్కనే.", "Andhulo oka table undhi. Rendu sankhyalu, pakkapakkane.", 6, [P(RICE)])
 B("36cr", "పెద్ద యుద్ధంలో నేరుగా చనిపోయేవాళ్ళు, దాదాపు ముప్పై ఆరు కోట్ల మంది అని వాళ్ళ అంచనా.",
-  "Pedda yuddhamlo neerugaa chanipoyevaallu, dhaadhaapu muppai aaru kotla mandhi ani vaalla anchanaa.", 7, [P(MOS)], callout="360 million")
+  "Pedda yuddhamlo neerugaa chanipoyevaallu, dhaadhaapu muppai aaru kotla mandhi ani vaalla anchanaa.", 6, [P(MOS)], callout="360 million")
 B("534cr", "రెండో సంవత్సరం చివరికి, తిండి దొరకని వాళ్ళు... ఐదు వందల ముప్పై కోట్లకు పైగా.",
-  "Rendo samvathsaram chivariki, thindi dhorakani vaallu... Aidhu vandhala muppai kotlaku paigaa.", 7,
+  "Rendo samvathsaram chivariki, thindi dhorakani vaallu... Aidhu vandhala muppai kotlaku paigaa.", 6,
   scene=check("TABLE 1, BIGGEST CASE (ESTIMATES)", ("నేరుగా: ~36 కోట్లు", False, 1.0), ("తిండి లేక, 2వ ఏడాది చివరికి: ~534 కోట్లు", False, 3.4)), search="File:" + YED, reveal=True)
 B("15x", "అంటే, మంటల కంటే దాదాపు పదిహేను రెట్లు ఎక్కువ మంది ప్రాణాలు, ఆకలిలో.",
-  "Ante, mantala kante dhaadhaapu padhihenu retlu ekkuva mandhi praanaalu, aakalilo.", 7, [P(ELU)], callout="~15x")
-B("10x", "చిన్న యుద్ధం లెక్కలో కూడా, ఆ తేడా దాదాపు పది రెట్లు.", "Chinna yuddham lekkalo kooda, aa thedaa dhaadhaapu padhi retlu.", 7, [P(KAR)])
-B("plate2", "అంటే, అసలు దెబ్బ కొట్టేది మంట కాదు. ఖాళీ కంచం.", "Ante, asalu dhebba kottedhi manta kaadhu. Khaalii kancham.", 7, [
+  "Ante, mantala kante dhaadhaapu padhihenu retlu ekkuva mandhi praanaalu, aakalilo.", 6, [P(ELU)], callout="~15x")
+B("10x", "చిన్న యుద్ధం లెక్కలో కూడా, ఆ తేడా దాదాపు పది రెట్లు.", "Chinna yuddham lekkalo kooda, aa thedaa dhaadhaapu padhi retlu.", 6, [P(KAR)])
+B("plate2", "అంటే, అసలు దెబ్బ కొట్టేది మంట కాదు. ఖాళీ కంచం.", "Ante, asalu dhebba kottedhi manta kaadhu. Khaalii kancham.", 6, [
     S("an empty steel plate on a mat beside a brass pot, lit by one clay lamp", "an empty plate", "a clean plate, no food, a lamp flame", "top-down close-up, 50 mm lens", **HOME)], reveal=True)
-B("ours", "మరి మన పొలాల సంగతేంటి? ఇక్కడే ఇంకో ట్విస్ట్ ఉంది.", "Mari mana polaala sangathenti? Ikkade inko twist undhi.", 7, [P(YED)])
-B("north", "ఒక మధ్యస్థ యుద్ధం లెక్కలో, చల్లని ఉత్తర దేశాల్లో, తిండి ముప్పై నుంచి ఎనభై ఆరు శాతం తగ్గింది.",
-  "Oka madhyastha yuddham lekkalo, challani utthara dheshaallo, thindi muppai nunchi enabhai aaru shaatham thaggindhi.", 7, [P(FLOE)], callout="-30% to -86%")
+B("ours", "మరి మన పొలాల సంగతేంటి? ఇక్కడే ఇంకో ట్విస్ట్ ఉంది.", "Mari mana polaala sangathenti? Ikkade inko twist undhi.", 6, [P(YED)])
+B("north", "ఒక మధ్యస్థ యుద్ధం లెక్క చూడండి. చల్లని ఉత్తర దేశాల్లో, తిండి ముప్పై నుంచి ఎనభై ఆరు శాతం తగ్గింది.",
+  "Oka madhyastha yuddham lekka choodandi. Challani utthara dheshaallo, thindi muppai nunchi enabhai aaru shaatham thaggindhi.", 6, [P(FLOE)], callout="-30% to -86%")
 B("equator", "కానీ భూమధ్యరేఖకి దగ్గరగా ఉన్న ఇండియా లాంటి దేశాల్లో, పది శాతం కంటే తక్కువ!",
-  "Kaani bhoomadhyarekhaki dhaggaragaa unna India laanti dheshaallo, padhi shaatham kante thakkuva!", 7,
+  "Kaani bhoomadhyarekhaki dhaggaragaa unna India laanti dheshaallo, padhi shaatham kante thakkuva!", 6,
   scene=doc("Global food insecurity and famine ... (Nature Food, 2022)", "Xia et al., Nature Food (2022): " + XIA, "WARM LANDS LOSE LESS",
             ["The nuclear-armed nations in mid- to high latitude regions (China, Russia, United States, France, North Korea and United Kingdom) show calorie reductions from 30% to 86%, and in lower latitudes (India, Pakistan and Israel), the reduction is less than 10%"],
             "in lower latitudes (India, Pakistan and Israel), the reduction is less than 10%"), search="File:" + YED, reveal=True)
-B("warm", "వేడి నేల, కొంత కాపాడుతుంది. కానీ ఆగండి, కథ అక్కడితో ఆగదు.", "Vedi nela, kontha kaapaaduthundhi. Kaani aagandi, katha akkaditho aagadhu.", 7, [P(GMORN)])
+B("warm", "వేడి నేల, కొంత కాపాడుతుంది. కానీ ఇది ఇక్కడితో ఆగలేదు.", "Vedi nela, kontha kaapaaduthundhi. Kaani idhi ikkaditho aagaledhu.", 6, [P(GMORN)])
 B("export", "ధాన్యం ఎక్కువ అమ్మే ఉత్తర దేశాలే ఎక్కువ దెబ్బ తింటాయి. అవి అమ్మకాలు ఆపేయొచ్చు.",
-  "Dhaanyam ekkuva amme utthara dheshaale ekkuva dhebba thintaayi. Avi ammakaalu aapeyochu.", 7, [P(VIZ), P(CARGO, cue="అమ్మకాలు")])
-B("import", "అప్పుడు దిగుమతుల మీద బతికే దేశాలకి, తిండి దారే మూసుకుపోతుంది.", "Appudu dhigumathula meedha bathike dheshaalaki, thindi dhaare moosukupothundhi.", 7,
+  "Dhaanyam ekkuva amme utthara dheshaale ekkuva dhebba thintaayi. Avi ammakaalu aapeyochu.", 6, [P(VIZ), P(CARGO, cue="అమ్మకాలు")])
+B("import", "అప్పుడు దిగుమతుల మీద బతికే దేశాలకి, తిండి దారే మూసుకుపోతుంది.", "Appudu dhigumathula meedha bathike dheshaalaki, thindi dhaare moosukupothundhi.", 6,
   scene=doc("Nuclear War Would Cause a Global Famine and Kill Billions, Rutgers-Led Study Finds", "Rutgers University, 15 August 2022: " + RUT22, "TRADE STOPS",
             ["Crop declines would be the most severe in the mid-high latitude nations, including major exporting countries such as Russia and the U.S., which could trigger export restrictions and cause severe disruptions in import-dependent countries in Africa and the Middle East."],
             "could trigger export restrictions"), search="File:" + VIZ)
-B("alone", "అంటే, ఏ ఒక్క ఊరూ ఒంటరి కాదు. పొగలాగే, ఆకలి కూడా అందరిదీ.", "Ante, ae okka ooruu ontari kaadhu. Pogalaage, aakali kooda andharidhii.", 7, [P(KONA)])
-B("why2", "మరి ఈ స్టడీలు ఎందుకు చేశారు? భయపెట్టడానికి కాదు.", "Mari ee studylu endhuku chesaaru? Bhayapettadaaniki kaadhu.", 7, [P(RICE)])
-B("robock", "అలన్ రోబక్ అనే సైంటిస్ట్ మాట ఒక్కటే. అలాంటి యుద్ధం, ఎప్పటికీ జరగకూడదు.", "Alan Robock ane scientist maata okkate. Alaanti yuddham, eppatikii jaragakoodadhu.", 7,
+B("alone", "అంటే, ఏ ఒక్క ఊరూ ఒంటరి కాదు. పొగలాగే, ఆకలి కూడా అందరిదీ.", "Ante, ae okka ooruu ontari kaadhu. Pogalaage, aakali kooda andharidhii.", 6, [P(KONA)])
+B("why2", "మరి ఈ స్టడీలు ఎందుకు చేశారు? భయపెట్టడానికి కాదు.", "Mari ee studylu endhuku chesaaru? Bhayapettadaaniki kaadhu.", 6, [P(RICE)])
+B("robock", "అలన్ రోబక్ అనే సైంటిస్ట్ మాట ఒక్కటే. అలాంటి యుద్ధం, ఎప్పటికీ జరగకూడదు.", "Alan Robock ane scientist maata okkate. Alaanti yuddham, eppatikii jaragakoodadhu.", 6,
   scene=doc("Nuclear War Would Cause a Global Famine and Kill Billions, Rutgers-Led Study Finds", "Rutgers University, 15 August 2022: " + RUT22, "ONE THING",
             ["“The data tell us one thing: We must prevent a nuclear war from ever happening,” said Alan Robock"], "We must prevent a nuclear war from ever happening"),
   search="File:" + YED)
 B("80s", "ఎయిటీస్‌లో ఇలాంటి స్టడీలే, ఆయుధాల పోటీ ఆగడానికి ఒక కారణం అయ్యాయని ఆయన చెప్తారు.",
-  "Eighties lo ilaanti studyle, aayudhaala poti aagadaaniki oka kaaranam ayyaayani aayana chepthaaru.", 7, [P(ARC)])
-B("sunlight", "సత్యం పొలం మీద, మామూలు ఎండ. ఈ కథ ఎప్పటికీ ఊహగానే ఉండాలి.", "Satyam polam meedha, maamoolu enda. Ee katha eppatikii oohagaane undaali.", 7, [
+  "Eighties lo ilaanti studyle, aayudhaala poti aagadaaniki oka kaaranam ayyaayani aayana chepthaaru.", 6, [P(ARC)])
+B("sunlight", "సత్యం పొలం మీద, మామూలు ఎండ. ఈ కథ ఎప్పటికీ ఊహగానే ఉండాలి.", "Satyam polam meedha, maamoolu enda. Ee katha eppatikii oohagaane undaali.", 6, [
     S("bright clear sunlight over green paddy fields and tall palm trees, a girl in a cotton frock walking on the field bund far away, seen from behind", "an ordinary bright day",
       "shining water between rice rows, blue sky, white clouds", "wide shot, 24 mm lens", hero=True, setting=FIELD["setting"], weather="clear warm morning, light breeze",
       light="bright natural sunlight, steady to the end", grade="fresh natural greens and blue, realistic photograph", people="one small girl far away seen from behind, face not visible",
       **clip("green paddy fields shine under a bright clear sky, palm trees stand still.", "a light breeze moves across the rice in soft waves.",
              "the rice settles, the sun stays bright, the light stays steady to the end.", "locked wide camera, very slow push in", "only the rice leaves sway gently", "birds, light breeze")),
     P(YED, cue="ఊహగానే")])
-B("ask", "మీకు ఒక చిన్న ప్రశ్న. ఎంత మసి పైకి వెళ్తుందో తెలియకపోయినా, ఆ రిస్క్ తీసుకోవచ్చా?",
-  "Meeku oka chinna prashna. Entha masi paiki velthundho theliyakapoyinaa, aa risk theesukovachaa?", 7, [P(KAR)])
-B("sub", "ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.", "Prapancham dhaachina ilaanti asalu nijaala kosam, subscribe chesukondi.", 7, [P(GMORN)])
+B("ask", "మీరైతే ఏమంటారు? ఎంత మసి పైకి వెళ్తుందో తెలియకపోయినా, ఆ రిస్క్ తీసుకోవచ్చా?",
+  "Meeraithe emantaaru? Entha masi paiki velthundho theliyakapoyinaa, aa risk theesukovachaa?", 6, [P(KAR)])
+B("sub", "ప్రపంచం దాచిన ఇలాంటి అసలు నిజాల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.", "Prapancham dhaachina ilaanti asalu nijaala kosam, subscribe chesukondi.", 6, [P(GMORN)])
+
+
+# ---- a photo already shown earlier becomes an AI scene of what the line says (writer: no repeated photos; aim 40-50% real)
+NIGHT = dict(HOME)
+ORBIT = dict(SKY)
+REPL = {
+    "lift": (SKY, "fine black soot specks rising in a warm column of air above white clouds, seen from high above", "soot lifted by sunlight", "dark specks, bright cloud tops, thin blue air"),
+    "aus": (SKY, "a tall brown smoke column rising above a long eucalyptus forest ridge far away, seen from a high hill", "smoke climbing into the sky", "brown-grey smoke, blue hills, no flames visible"),
+    "months": (SKY, "a thin brown haze band wrapped around the southern half of the Earth seen from orbit", "the smoke circles the world", "faint brown streak over blue ocean and white clouds"),
+    "heat": (FIELD, "an old round wall thermometer hanging on a palm trunk beside a dim paddy field", "the heat goes down", "rusty metal rim, a red needle, grey haze behind"),
+    "1.5": (FIELD, "a rice nursery bed of small pale seedlings with yellow leaf tips in cool grey light", "a little cold is enough to hurt", "thin seedlings, muddy water, a bamboo stick"),
+    "season": (FIELD, "a short stunted wheat field covered in white frost on a flat northern plain with a wooden barn", "a growing season that is cut short",
+               "frosted stalks, grey sky, a lone barn", dict(setting="a flat wheat plain in a cold northern country with a wooden barn", weather="cold still air, frost",
+                                                             light="weak grey daylight", grade="cold grey and pale gold, realistic photograph")),
+    "nursery": (FIELD, "a farmer's weathered hand touching small weak rice seedlings in a nursery bed", "the seedlings will not grow", "mud on the fingers, pale green shoots, cold water",
+                dict(people="only the hand of an older Telugu farmer, no face")),
+    "name": (OLD, "green summer grass with a thin layer of snow beside a wooden fence and a stone wall", "snow in the middle of summer", "white snow on green blades, grey sky"),
+    "crops": (OLD, "dead brown corn stalks bent by frost in a small New England field", "the crops die", "frost on brown leaves, a wooden fence, grey sky"),
+    "onlyone": (SKY, "a wide grey veil of haze high over a quiet dark sea, seen from far above", "one eruption, one year", "grey veil, dark water, thin blue air"),
+    "smaller": (LAB, "two printed charts with plain coloured bands side by side on a desk, one much paler than the other", "Tambora was the smaller cold", "papers, a pencil, the lamp light"),
+    "year2": (FIELD, "an old farmer cutting a thin poor rice harvest with a sickle, seen from behind", "the second year, only what the field gives",
+              "thin short stalks, a small bundle, grey light", dict(people="a Telugu farmer in his fifties in a white cotton shirt and lungi, seen from behind, face not visible")),
+    "7pc": (STORE, "an old iron weighing scale in a village grain shop with a small heap of rice on one pan", "a little less food in the world", "brass weights, jute sacks behind, dust"),
+    "90pc": (STORE, "a huge grain warehouse almost empty, only three jute sacks left on the bare floor", "the food is almost gone", "empty floor, high tin roof, grey light from windows"),
+    "75pc": (FIELD, "empty wooden vegetable stalls in a small town market street at dusk, no people", "a market with nothing to sell", "bare tables, folded tarps, haze in the air",
+             dict(setting="a small town market street in coastal Andhra Pradesh with tiled roofs and wooden stalls")),
+    "today": (STORE, "a ration shop counter with a steel scale, a few rice sacks and a closed shutter half down", "hunger exists even today", "steel scale, jute sacks, plain walls"),
+    "cows": (FIELD, "two village cows eating dry straw in a thatched cattle shed", "the food we give to animals", "dry straw, a wooden post, soft grey light",
+             dict(setting="a thatched cattle shed in a Godavari delta village")),
+    "lia": (SEA, "a wide frozen bay with flat white sea ice up to a low grey coast", "a new little ice age", "ice plates, dark cracks, low mist"),
+    "seafam": (SEA, "a calm dark grey sea surface with no birds and no boats under a grey sky", "a famine in the sea", "flat dark water, faint mist, no life"),
+    "25oz": (ORBIT, "the thin blue band of air at the curved edge of the Earth, very faint and thin", "the shield grows thin", "a faint blue line, clouds below, black space"),
+    "wait": (ORBIT, "a dark grey veil of smoke high over bright clouds blocking the sunlight, seen from orbit", "the smoke blocks the rays at first", "dark veil, dim clouds, the sun as a small dot"),
+    "block": (ORBIT, "the dark haze veil thinning over the clouds and bright sunlight starting to pass through", "when the smoke goes, the rays come", "thinning haze, brighter clouds"),
+    "8y": (FIELD, "harsh bright sunlight over a dry cracked field with a straw hat hanging on a stick", "years later the sun is too strong", "cracked earth, a faded hat, white sky",
+           dict(light="harsh bright white sunlight, hard shadows", weather="dry hot still air", grade="bleached pale colours, realistic photograph")),
+    "sunback": (FIELD, "a Telugu farmer shading his eyes under a harsh white sun at the edge of a paddy field, seen from behind", "the sun that comes back is a danger",
+                "white sky, dry bund, a towel over his head", dict(light="harsh bright white sunlight", people="a Telugu farmer in his fifties in a white cotton shirt and lungi, seen from behind, face not visible")),
+    "models": (LAB, "a computer screen showing a plain globe with soft grey and blue bands, a scientist's hand on the mouse", "everything here is a computer model", "the screen glow, a coffee cup, papers"),
+    "fire": (LAB, "a row of screens showing a plain grey smoke plume rising in a simulation, dark room", "they simulated the fire from start to end", "grey swirling plume, no flames, no text"),
+    "washed": (FIELD, "heavy rain falling from dark low clouds over a wide flat plain, washing grey haze out of the air", "the rain washes the soot down", "rain streaks, dark clouds, wet fields",
+               dict(weather="heavy rain", light="dim grey storm light")),
+    "nowinter": (FIELD, "ordinary green paddy fields and palm trees under a normal cloudy sky", "in their model no winter came", "green rice, palm trees, soft clouds",
+                 dict(light="normal soft daylight", weather="mild cloudy day")),
+    "direct": (LAB, "a scientist's desk with an open notebook and a closed laptop, rain on the window", "the direct harm can't be downplayed", "a pen on the notebook, lamp light"),
+    "agree": (ORBIT, "the Earth from orbit with a thick dark veil high above the northern clouds", "if the soot goes high, the world cools", "dark veil, dimmed clouds, thin blue edge"),
+    "nobody": (LAB, "an empty office chair at a desk with two open reports and a lamp still on", "nobody knows yet", "two reports, a cold cup of tea, rain on the window"),
+    "killer": (FIELD, "a farmer standing alone at the edge of an empty field at dusk, seen from behind", "what is the real danger?", "bare field, palm trees, dim dusk light",
+               dict(people="a Telugu farmer in his fifties in a white cotton shirt and lungi, seen from behind, face not visible")),
+    "table": (LAB, "a printed table on a desk under a lamp, its numbers blurred and unreadable, a pencil beside it", "two numbers side by side", "blurred columns, a red pencil mark"),
+    "36cr": (FIELD, "an empty city street at dawn under thin grey haze, closed shops, no people", "the first count", "closed shutters, a quiet road, haze",
+             dict(setting="an ordinary Indian city street with closed shops and power lines")),
+    "15x": (STORE, "a big empty steel grain bin with only a few grains of rice at the bottom", "hunger takes far more", "bare steel, a few grains, a small light"),
+    "10x": (STORE, "a village granary room with half-empty jute sacks slumped against the wall", "even the small case", "slumped sacks, a broom, dust in the air"),
+    "ours": (FIELD, "green paddy fields with tall palm trees under a dim grey sky", "and our fields?", "rice rows, a canal, palm trunks"),
+    "north": (SEA, "a snow-covered wheat field beside a frozen grey coast with a wooden barn", "the cold north loses most", "snow on the stalks, a frozen shore",
+              dict(setting="a cold northern farm by a frozen sea")),
+    "warm": (FIELD, "warm light on young rice plants in a Godavari field", "warm land holds on", "green rice, a little warmth in the light", dict(light="soft warm daylight through thin haze")),
+    "alone": (FIELD, "a narrow village road between paddy fields and palm trees under a hazy sky, a bicycle leaning on a post", "no village is alone", "dusty road, palm trees, haze"),
+    "why2": (LAB, "a desk at night with stacks of climate papers and a desk lamp", "why did they do these studies?", "papers, a lamp, a pencil"),
+    "80s": (LAB, "old 1980s computer printouts and paper climate maps on a desk with a green-screen monitor", "studies from the 1980s", "folded printouts, paper maps, a desk lamp"),
+    "ask": (FIELD, "a young girl in a cotton frock looking at the sunrise over paddy fields, seen from behind", "what would you choose?", "golden sunrise, palm trees, water in the field",
+            dict(light="soft golden sunrise light", weather="clear calm morning", people="a girl of about twelve in a simple cotton frock seen from behind, face not visible")),
+    "sub": (FIELD, "sunrise over the wide Godavari river with a small wooden boat", "the start of a new day", "golden water, a far shore, a small boat",
+            dict(setting="the wide Godavari river in Andhra Pradesh at sunrise", light="soft golden sunrise light", weather="clear calm morning")),
+    "sunlight": None,
+    "ice": None,
+    "export": None,
+    "15deg": None,
+}
+seen = set()
+for key, idx in list(b.keys.items()):
+    pass
+for i, bt in enumerate(b.beats):
+    key = next(k for k, v in b.keys.items() if v == i)
+    new = []
+    for sh in bt.get("shots", []):
+        q = sh.get("search") if not sh.get("still") and not sh.get("footage") else None
+        if q and q in seen:
+            if key not in REPL:
+                raise SystemExit(f"repeated photo in beat {key}: {q}")
+            if REPL[key] is None:
+                continue
+            look, subj, mom, det, *extra = REPL[key]
+            new.append(b.ai(subj, mom, det, **{**look, **(extra[0] if extra else {})}))
+            continue
+        if q:
+            seen.add(q)
+        new.append(sh)
+    if "shots" in bt:
+        bt["shots"] = new
+
+
+# ---- second shots: other close-ups of photos already looked at (writer: a photo may give several close-ups, '#NN')
+for key, name in [("satyam", YED + "#25"), ("lakshmi", FRESH + "#20"), ("lift", AUSAT + "#30"), ("cities", AUNZ + "#40"), ("small", ARC + "#30"),
+                  ("70", KAR + "#30"), ("nursery", ELU + "#35"), ("1816", TPAN + "#20"), ("year1", SVAL + "#25"), ("boat", KKD + "#30"),
+                  ("seafam", HOKK + "#30"), ("killer", KONA + "#30"), ("ours", YED + "#45"), ("sunlight", GMORN + "#30"), ("sub", GMORN + "#50")]:
+    b.add(key, P(name))
+
+# chapters (writer: 5-7 chapters, each under 3 min): the hook and the smoke share one; food and the sea get one each
+for i, bt in enumerate(b.beats):
+    c = bt["chapter"]
+    bt["chapter"] = {0: 0, 1: 0, 2: 1, 3: 2, 4: 4 if i >= b.keys["slow"] else 3, 5: 5, 6: 6}[c]
 
 K = b.keys
 claims = [
@@ -514,7 +620,7 @@ claims = [
       "In the largest war scenario tested – a full-scale U.S.-Russia nuclear conflict – global average caloric production decreased by about 90 percent three to four years after the fighting."),
     C("In 2020, 720-811 million people were undernourished although enough food was produced, so post-war food distribution would likely be unequal.", "today unequal", "fact", [XIA, RUT22],
       "In 2020, 720 million–811 million people suffered from undernutrition worldwide 30 , despite food production being more than sufficient to nourish a larger world population."),
-    C("After Tambora the famines in Europe and Asia killed more than the blast itself (70,000-100,000 dead in the Indonesian Archipelago).", "famine remember", "fact", [JST, XIA],
+    C("After Tambora the famines in Europe and Asia killed more than the blast itself (70,000-100,000 dead in the Indonesian Archipelago).", "famine", "fact", [JST, XIA],
       "Resulting famines in Europe and Asia had a toll that surpassed the lives lost to the blast’s local effects"),
     C("A regional war would cut global column ozone by 25% with a 12-year recovery.", "25oz", "fact", [RUTOZ, XIA], "For a regional nuclear war, the global column ozone would be reduced by 25 percent with recovery taking 12 years."),
     C("Feeding livestock grain to people or cutting food waste would help little in the large cases.", "cows minimal", "fact", [XIA, RUT22],
@@ -579,7 +685,7 @@ b.write("after-world-war-3", {
         "An imagined situation, no prediction. Main sources: Nature Food; Rutgers University; Louisiana State University; Eos; OSTI; NASA Earth Observatory; UCAR."],
     "tags": ["what happens after world war 3", "world war 3 telugu", "world war 3 explained in telugu", "nuclear winter", "nuclear winter telugu", "what if telugu", "after world war 3",
              "year without a summer", "mount tambora", "nature food study", "food crisis telugu", "ozone layer telugu", "science telugu", "telugu documentary", "telugu facts"],
-    "chapters": ["మధ్యాహ్నం చీకటి", "పొగ పైకి ఎగిరింది", "జూన్‌లో చలి", "వేసవి లేని సంవత్సరం", "రెండో ఏడాది: కంచం", "సముద్రం, ఓజోన్", "సైంటిస్ట్‌లే ఒప్పుకోరు", "అసలు ప్రమాదం"],
+    "chapters": ["మధ్యాహ్నం చీకటి", "జూన్‌లో చలి", "వేసవి లేని సంవత్సరం", "రెండో ఏడాది: కంచం", "సముద్రం, ఓజోన్", "సైంటిస్ట్‌లే ఒప్పుకోరు", "అసలు ప్రమాదం"],
     "sources": [{"title": t, "url": u} for t, u in [
         ("Xia et al. 2022, Global food insecurity and famine ... nuclear war soot injection - Nature Food", XIA), ("Rutgers University: Nuclear war would cause a global famine (2022)", RUT22),
         ("Rutgers University: Nuclear war would rewire the oceans (2022)", RUTOC), ("Rutgers University: Nuclear war's smoke, ozone and UV (2021)", RUTOZ),
@@ -592,7 +698,7 @@ b.write("after-world-war-3", {
     "shorts": [
         {"from": K["aus"], "to": K["cities"], "title": "అడవి మంటల పొగ పాతిక కిలోమీటర్ల ఎత్తుకి! | Australia Smoke Telugu",
          "comment": "అడవి పొగే అంత పైకి వెళ్తే, నగరాల పొగ ఏమవుతుందని మీ ఊహ?"},
-        {"from": K["tambora"], "to": K["onlyone"], "title": "వేసవి రాని సంవత్సరం! | Year Without a Summer Telugu",
+        {"from": K["tambora"], "to": K["famine"], "title": "వేసవి రాని సంవత్సరం! | Year Without a Summer Telugu",
          "comment": "ఒక్క అగ్నిపర్వతం ప్రపంచాన్ని ఇంతగా మార్చగలదని మీకు తెలుసా?"},
         {"from": K["ozone"], "to": K["sunback"], "title": "ఎండ వస్తే సంతోషమా? ఓజోన్ ట్విస్ట్! | Ozone Layer Telugu",
          "comment": "చీకటి కంటే ఎండే ప్రమాదం అవుతుందని మీరు ఊహించారా?"},
@@ -600,7 +706,7 @@ b.write("after-world-war-3", {
          "comment": "అసలు దెబ్బ ఆకలి అని మీకు ముందే అనిపించిందా?"}],
     "more_shorts": [
         {"from": K["70"], "to": K["bigger"], "title": "ఐస్ ఏజ్ కంటే పెద్ద చలి, కొన్ని వారాల్లో? | Nuclear Winter Telugu", "comment": "ఏడు డిగ్రీలు అంటే ఇంత పెద్ద తేడా అని మీకు తెలుసా?"},
-        {"from": K["year2"], "to": K["cows"], "title": "రెండో సంవత్సరం, పది ముద్దలకు ఒక్క ముద్ద? | Food Crisis Telugu", "comment": "ఇలాంటప్పుడు మన ఊళ్లు ఎలా తట్టుకుంటాయి?"},
+        {"from": K["year2"], "to": K["mudda"], "title": "రెండో సంవత్సరం, పది ముద్దలకు ఒక్క ముద్ద? | Food Crisis Telugu", "comment": "ఇలాంటప్పుడు మన ఊళ్లు ఎలా తట్టుకుంటాయి?"},
         {"from": K["ice"], "to": K["1000y"], "title": "వేల ఏళ్లు ఉండే కొత్త మంచు! | Nuclear Little Ice Age Telugu", "comment": "ఓడలు కదలకపోతే, మన దగ్గరికి ఏవేవి రావు?"},
         {"from": K["lanl"], "to": K["reisner"], "title": "న్యూక్లియర్ వింటర్ రాదా? రెండో వాదన! | Nuclear Winter Debate Telugu", "comment": "ఏ టీమ్ లెక్క నిజమని మీకు అనిపిస్తోంది?"},
         {"from": K["north"], "to": K["alone"], "title": "చల్లని దేశాలకే ఎక్కువ దెబ్బ, మరి మనం? | World War 3 Food Telugu", "comment": "మన పొలాలు బతికినా, మనం సేఫ్ అంటారా?"}],
