@@ -288,8 +288,11 @@ def upload_title(r: dict, board: dict) -> str:
     subject = (board.get("tags") or [""])[0].replace("Telugu", "").strip()
     known = {w for w in re.findall(r"[a-z0-9]{4,}", en.lower())}
     names = [w for w in re.findall(r"[a-z0-9]{4,}", subject.lower()) if w not in ("temple", "museum", "story")]
+    if subject == subject.lower():  # a search phrase as first tag ("what happens after ...") reads as a title
+        subject = " ".join(w[:1].upper() + w[1:] for w in subject.split())
     parts = [en] if en else []
-    if subject and not any(n[:5] == k[:5] for n in names for k in known):
+    squash = lambda t: re.sub(r"[^a-z0-9]", "", t.lower())  # "K2-18b" has no word of four letters  # noqa: E731
+    if subject and squash(subject) not in squash(en) and not any(n[:5] == k[:5] for n in names for k in known):
         parts.append(subject)
     for body in (", ".join(parts), en, ""):
         body = body if "telugu" in body.lower() else f"{body} Telugu".strip()

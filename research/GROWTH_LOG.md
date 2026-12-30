@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-31 05:35 (coming Short titles that say the name twice)
+- Found: Shorts bring most followers (20 of 26 in 28 days) and their title is what search reads. The K2-18b Shorts would go out as "K2-18b Telugu, K2-18b #Shorts", and the world-war ones ended in small letters ("what happens after world war 3").
+- Changed (ytauto/shorts.py upload_title, a test in selfcheck.py): the name is not added when the title already has it, and a search phrase gets capital first letters. Only Shorts cut from now on; no script, picture or voice changed.
+- Will see: the titles of the K2-18b and world-war Shorts when they are cut. A mistake fix, too small to show in views.
+- Still open: repeated photos in the K2-18b, Mangalyaan and palace scripts (Wikimedia refused again, "too many requests"). Read the openings and Shorts of Talakadu and Nalanda: nothing clearly weak.
+
 ## 2026-12-31 03:19 (Short openings in three new scripts that a stranger could not follow)
 - Found: Shorts bring most followers (20 of 26 in 28 days), and 47% once swiped ours away. In the North Korea, Indus and Pataliputra scripts, 5 Shorts opened on "as soon as inside", "her", "such stories", "the people" or "six committees", without saying whose.
 - Changed: those 5 first lines now name the camp, the dancer, the Indus cities or Pataliputra, both narration lines; same facts, clips and prompts unchanged, none of the three is voiced yet.

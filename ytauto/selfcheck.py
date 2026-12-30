@@ -314,6 +314,9 @@ def main() -> int:
     if _sh._ask_at(_sp(["story"] * 4), 0, 40) != 22.0 or not 6 < _sh._ask_at(_sp(["story", "story", "document", "story"]), 0, 40) < 17 \
             or _sh._ask_at(_sp(["map"] * 4), 0, 40) != 22.0:
         bad.append("shorts._ask_at: the subscribe strip can lie over a document or map")
+    if _sh.upload_title({"title": "సముద్రం?! | K2-18b Telugu"}, {"tags": ["K2-18b"]}).count("K2-18b") != 1 \
+            or "What Happens" not in _sh.upload_title({"title": "చలి | Ozone Layer Telugu"}, {"tags": ["what happens after world war 3"]}):
+        bad.append("shorts.upload_title repeats the story's name or leaves a search phrase in small letters")
     import random as _rd
     import tempfile as _tf
     from PIL import Image as _Im
