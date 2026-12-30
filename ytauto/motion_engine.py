@@ -36,8 +36,24 @@ CHAPTER_SECONDS = 1.0  # + the two 0.3 s transitions = ~1.2 s on screen
 def _more_searches(board: dict[str, Any]) -> list[str]:
     """Every distinct photo search of the board: the last fallback when a shot's own search and the main subject's are
     used up (2026-12-18: the 40% real-photo top-up + an AI-image quota run-out exhausted 'Ramappa temple')."""
-    out = [b.get("search") for b in board["beats"]] + [sh.get("search") for b in board["beats"] for sh in b.get("shots") or []]
+    # never the subscribe lines' own (2026-12-30: a used-up Delhi street photo became palm-leaf manuscripts, five times)
+    story = [b for b in board["beats"] if not b.get("cta")]
+    out = [b.get("search") for b in story] + [sh.get("search") for b in story for sh in b.get("shots") or []]
     return list(dict.fromkeys(q for q in out if q))
+
+
+PHOTOS_SHOWN: set[str] = set()   # exact photo files already placed in this video (reset per board in to_script)
+
+
+def _shown_before(sh: dict) -> bool:
+    """An exact photo ("File:Name.jpg#20") that this video already shows: the picture search would swap it for a stranger."""
+    q = str(sh.get("search") or "").strip().lower()
+    if not q.startswith("file:"):
+        return False
+    seen = q in PHOTOS_SHOWN
+    PHOTOS_SHOWN.add(q)
+    return seen
+
 
 def _transition(i: int, scene: dict, prev: dict | None) -> str:
     """Transitions carry meaning: focus = new document, burn = into the archive, fade = reflective, whip = jump."""
@@ -126,6 +142,9 @@ def _story_shots(board: dict, b: dict, i: int, ai_credits: list[dict], log) -> l
             clips.stats["made"] += 1
             got = None
         else:
+            if sh.get("search") and _shown_before(sh) and (out or k + 1 < len(b["shots"])):
+                errors.append(f"{sh['search'][:60]!r} was already shown: the line keeps its other picture")
+                continue
             got = None if sh.get("search") else ai_scenes.shot(sh["prompt"], chars, seed=seed, errors=errors)
         if mine:
             pass
@@ -189,6 +208,7 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
         got -= clip_judge.drop_broken(gpu_pull._got, gpu_pull.jobs_for(board), board, log)
         log.event("clips", f"college GPU delivered {got}/{len(gpu_pull.jobs_for(board))} clips")
     FOOTAGE_USED.clear()
+    PHOTOS_SHOWN.clear()
     scenes: list[dict] = []
     ai_credits: list[dict] = []
     last_ch = 0
