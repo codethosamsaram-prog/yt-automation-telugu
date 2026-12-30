@@ -222,6 +222,17 @@ def extra_short_problems(lines: list[str], a: int, z: int) -> list[str]:
     return out
 
 
+def shared_short_beats(shorts: list[dict], more: list[dict]) -> list[str]:
+    """Extra Shorts that tell lines another Short of the video already tells (2026-12-30: three of them in two waiting scripts)."""
+    out, seen = [], {i: f"shorts[{k}]" for k, sp in enumerate(shorts) for i in range(sp["from"], sp["to"] + 1)}
+    for k, sp in enumerate(more):
+        both = [i for i in range(sp["from"], sp["to"] + 1) if i in seen]
+        if both:
+            out.append(f"more_shorts[{k}] repeats beats {both[0]}-{both[-1]} of {seen[both[0]]}: give it lines of its own")
+        seen.update({i: f"more_shorts[{k}]" for i in range(sp["from"], sp["to"] + 1) if i not in seen})
+    return out
+
+
 class ShortSpec(BaseModel):
     from_beat: int = Field(alias="from", ge=0)
     to_beat: int = Field(alias="to", ge=0)
@@ -611,6 +622,7 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     for k, sp in enumerate(raw.get("more_shorts") or []):      # 2026-12-30: 6 of the 10 Shorts a day, and nobody checked their first line or length
         for w in extra_short_problems([b["narration"] for b in board["beats"]], sp["from"], sp["to"]):
             board["warnings"].append(f"more_shorts[{k}] {w}")
+    board["warnings"] += shared_short_beats(raw.get("shorts") or [], raw.get("more_shorts") or [])
     if not raw.get("more_shorts"):
         board["warnings"].append("no 'more_shorts': add 4-6 further moments (6-8 for ISRO and space), else this video brings no extra Shorts")
     first: dict[str, int] = {}
