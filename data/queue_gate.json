@@ -1,13 +1,5 @@
 [
  {
-  "at": "2026-12-29T18:20+05:30",
-  "file": "boards/queue/vyommitra-first-gaganyaan.json",
-  "branch": "claude/trusting-heisenberg-vdpxkk",
-  "sha": "13ff5509e829f549ad0e4e4d8d0bb1735df50ccf",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-29T21:19+05:30",
   "file": "boards/queue/lost-chandrayaan-1.json",
   "branch": "claude/trusting-heisenberg-7bcujn",
@@ -329,6 +321,14 @@
   "file": "boards/queue/slv3-fall-and-rise.json",
   "branch": "claude/extra-shorts-clear",
   "sha": "b102528799df67e3be69dcc0ab2e2d5b274596a7",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T14:54+05:30",
+  "file": "boards/queue/indus-silent-cities.json",
+  "branch": "claude/indus-samples",
+  "sha": "909ac014da505244785343f0bd478c376de7f60e",
   "result": "merged",
   "problems": []
  }
