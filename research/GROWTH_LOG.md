@@ -4,6 +4,13 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-30 09:21 (two titles on top of each other inside Shorts)
+- Found: Shorts bring most followers (20 of 26 in 28 days). The picture check marked Gandikota's 2nd Short "broken": a proof card's English headline sat under the Short's Telugu title (35.6 s). Drawn again here, same result. It passed the gate and is scheduled.
+- Changed (motion/src/components/DocumentHighlight.tsx): in Shorts only, the card has no own headline and sits between the title and the captions. Test frame before and after looked at; the long video is drawn as before. A mistake fix, no running test touched.
+- Will see: no more "broken" or "cut" findings on proof cards in Shorts in data/autopublish.json (Nagarwala and Vyommitra Shorts are the next ones).
+- Rejected: new first lines or titles for waiting Shorts (done on 29 Dec; the plan asks for no other visible change).
+For the owner: Gandikota's second Short (30 Dec, 21:00) shows two titles on top of each other near its end; it is already on YouTube so I did not touch it, and you can delete it in Studio if you prefer.
+
 ## 2026-12-30 07:20 (the proof cards lost their top, in the first 30 seconds of every video)
 - Found: the picture check saw "DECCAN CHRONICLE" and the date cut off (Sangameswaram, 554 s). Cause: the camera zoomed a tall card up to 1.28x, higher than the screen, so the outlet, date and headline left the frame. Test frames drawn before and after confirm it, for both card kinds. A card sits at beats 1-3 of most videos, where viewers leave.
 - Changed (motion/src/components/DocumentHighlight.tsx): in the 16:9 video the zoom and lean stop before the card or its headline leaves the frame. Short cards move as before. Shorts untouched. A mistake fix, so no running test is touched.

@@ -28,10 +28,15 @@ export const DocumentHighlight: React.FC<{ doc: D; duration: number }> = ({ doc,
   // frame, so the outlet's name, the date and the headline were cut off. `edge` leaves room for the scene's own slow push.
   const edge = height * 0.055;
   const above = doc.headline ? 78 : 0;
-  const zoom = tall ? wanted : Math.min(wanted, (height - 2 * edge) / (H + above), (width - 2 * edge) / W);
+  // A Short has its own big title on top (down to ~30 % of the screen) and captions below (from ~68 %). 2026-12-30: the
+  // card's headline was drawn under that title, two texts on top of each other (Gandikota's 2nd Short). There the card has
+  // no headline and fits the band between them. SHORT_FIT is the scale Documentary.tsx puts around it.
+  const SHORT_FIT = 1.35;
+  const zoom = tall ? Math.min(wanted, (height * 0.365) / (H * SHORT_FIT))
+    : Math.min(wanted, (height - 2 * edge) / (H + above), (width - 2 * edge) / W);
   const keep = (v: number, lo: number, hi: number) => Math.min(Math.max(v, lo), hi);
   const shiftX = tall ? 0 : keep(tx * lean, (W * zoom) / 2 + edge - width / 2, width / 2 - edge - (W * zoom) / 2);
-  const shiftY = tall ? ty * lean : keep(ty * lean, (H / 2 + above) * zoom + edge - height / 2, height / 2 - edge - (H / 2) * zoom);
+  const shiftY = tall ? (height * -0.005) / SHORT_FIT : keep(ty * lean, (H / 2 + above) * zoom + edge - height / 2, height / 2 - edge - (H / 2) * zoom);
 
   const head = spring({ frame: frame - 6, fps, config: POP });
 
@@ -53,7 +58,7 @@ export const DocumentHighlight: React.FC<{ doc: D; duration: number }> = ({ doc,
             );
           })}
         </div>
-        {doc.headline && (
+        {doc.headline && !tall && (
           <div style={{
             position: "absolute", top: -78, left: 4, color: C.badge,
             fontFamily: oswald, fontWeight: 700, fontSize: 52, textTransform: "uppercase", letterSpacing: 1,
