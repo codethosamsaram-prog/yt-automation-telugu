@@ -74,7 +74,10 @@ def _source(sh: dict) -> str:
     if sh.get("clip_from") == "photo":
         return f"{sh.get('search', '')}#{sh.get('pick') or 1}"
     if sh.get("clip_from") == "still":
-        return sh.get("prompt", "")
+        # 2026-12-30: space pictures lost the temple words, and with them the made clips of two videos their ids
+        from . import prompts
+        p = sh.get("prompt", "")
+        return p.replace(f" {prompts.ONLY_SPACE}", "").replace(f"AVOID: {prompts.AVOID_SPACE}", f"AVOID: {prompts.AVOID}") if prompts.ONLY_SPACE in p else p
     return ""
 
 

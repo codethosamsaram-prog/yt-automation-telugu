@@ -444,6 +444,10 @@ def main() -> int:
     _sf = {k: "x" for k in ("subject", "moment", "people", "weather", "light", "camera", "grade", "details")}
     if "temple" in _pr.still({**_sf, "setting": "deep space beside a small red star"}).lower() or "gopuram" not in _pr.still({**_sf, "setting": "a village"}):
         bad.append("prompts.still names temples in a space picture (or no longer guards temple pictures)")
+    _old = _pr.still({**_sf, "setting": "deep space"}).replace(f" {_pr.ONLY_SPACE}", "").replace(_pr.AVOID_SPACE, _pr.AVOID)
+    from . import gpu_pull as _gpl
+    if _gpl._source({"clip_from": "still", "prompt": _pr.still({**_sf, "setting": "deep space"})}) != _old or _pr.ONLY_SPACE in _old:
+        bad.append("a made clip of a space picture loses its id")
     from . import topic_model as _tm
     import numpy as _np
     _r = _np.random.default_rng(0)
