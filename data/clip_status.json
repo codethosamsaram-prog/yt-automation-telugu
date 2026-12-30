@@ -11,7 +11,7 @@
   "boards/queue/alien-planet-k2-18b.json": {
    "board_id": "alien-planet-k2-18b",
    "done": 0,
-   "total": 8,
+   "total": 7,
    "pct": 0,
    "ready": false
   },
@@ -50,6 +50,13 @@
    "pct": 0,
    "ready": false
   },
+  "boards/queue/crueler-than-hitler.json": {
+   "board_id": "crueler-than-hitler",
+   "done": 0,
+   "total": 9,
+   "pct": 0,
+   "ready": false
+  },
   "boards/queue/indus-silent-cities.json": {
    "board_id": "indus-silent-cities",
    "done": 0,
@@ -61,13 +68,6 @@
    "board_id": "lepakshi",
    "done": 6,
    "total": 6,
-   "pct": 100,
-   "ready": true
-  },
-  "boards/queue/lost-chandrayaan-1.json": {
-   "board_id": "lost-chandrayaan-1",
-   "done": 8,
-   "total": 8,
    "pct": 100,
    "ready": true
   },
@@ -140,6 +140,13 @@
    "total": 8,
    "pct": 100,
    "ready": true
+  },
+  "boards/2026-12-30.json": {
+   "board_id": "lost-chandrayaan-1",
+   "done": 4,
+   "total": 8,
+   "pct": 50,
+   "ready": false
   }
  }
 }
