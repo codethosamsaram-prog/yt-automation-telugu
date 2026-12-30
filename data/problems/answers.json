@@ -18,5 +18,10 @@
   "status": "fixed",
   "did": "Ubuntu's package servers were down for ten minutes, so the merge gate stopped before its check and three new topics stayed out; they are taken in with this repair, and the watchdog now starts such a broken gate again by itself (up to 3 tries in all, never after a failed check).",
   "at": 1798620045
+ },
+ "run:52735762077": {
+  "status": "fixed",
+  "did": "Ubuntu's package server hung for 16 minutes, so the publish run stopped before it looked at the video; it has been started again by itself and got past that step, and the step now gives up on a hung server after 20 seconds and tries again.",
+  "at": 1798629997
  }
 }

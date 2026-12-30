@@ -206,6 +206,11 @@ def main() -> int:
             _wd._gh = _gate
             if _wd.gate_again("1") != _want:
                 bad.append(f"watchdog: a broken merge gate is handled wrong (check {_chk}, try {_try}, commit {_sha}, expected {_want})")
+        # 2026-12-30: a publish run that broke before its check is no problem for anyone (it starts again); a check that ran and failed is
+        for _chk, _want in (("skipped", True), ("failure", False), ("success", False), (None, False)):
+            _wd._gh = lambda *a, _c=_chk: json.dumps({"jobs": [{"steps": [{"name": "Check, then schedule", "conclusion": _c}]}]})
+            if _wd.publish_unstarted("1") != _want:
+                bad.append(f"watchdog: a broken publish run is handled wrong (check {_chk}, expected {_want})")
     finally:
         _wd._runs, _wd._gh = _runs, _gh
     import os as _os
