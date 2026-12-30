@@ -4129,8 +4129,8 @@
    "seed_beat": 127
   },
   {
-   "narration": "వ్యాసుడి గ్రంథంలో కృష్ణుడు చెప్పింది మూడు వేల సంవత్సరాలు. ఎప్పటికీ కాదు.",
-   "narration_roman": "Vyaasudi granthamlo Krishnudu cheppindhi moodu vela samvathsaraalu. Eppatikee kaadhu.",
+   "narration": "అశ్వత్థామకి కృష్ణుడి శాపం మూడు వేల సంవత్సరాలే! వ్యాసుడి గ్రంథంలో ఎప్పటికీ అని లేదు.",
+   "narration_roman": "Ashwatthamaki Krishnudi saapam moodu vela samvatsaraale! Vyasudi granthamlo eppatikee ani ledu.",
    "chapter": 7,
    "search": "palm leaf manuscript",
    "visual_type": "ai_image",
@@ -4518,22 +4518,26 @@
   {
    "from": 17,
    "to": 23,
-   "title": "పిండినీళ్ళనే పాలనుకున్న పిల్లాడు! | Ashwatthama's childhood"
+   "title": "పిండినీళ్ళనే పాలనుకున్న పిల్లాడు! | Ashwatthama Childhood Telugu",
+   "comment": "ఆ పిల్లాడి మీద మీకు జాలి కలిగిందా?"
   },
   {
    "from": 28,
    "to": 37,
-   "title": "ఒక్క అర్ధసత్యం... ఏనుగు పేరు! | Ashwatthama is dead?"
+   "title": "ఒక్క అర్ధసత్యం... ఏనుగు పేరు! | Drona Death Story Telugu",
+   "comment": "ధర్మరాజు చెప్పింది అబద్ధమేనా? మీరేమంటారు?"
   },
   {
    "from": 57,
    "to": 65,
-   "title": "గుడ్లగూబ నేర్పిన భయంకర పాఠం | The owl's lesson"
+   "title": "గుడ్లగూబ నేర్పిన భయంకర పాఠం! | Ashwatthama Night Attack Telugu",
+   "comment": "కృపుడి మాట విని ఉంటే ఏమయ్యేది?"
   },
   {
    "from": 117,
    "to": 124,
-   "title": "3000 ఏళ్ళ శాపం! | Krishna's curse on Ashwatthama"
+   "title": "3000 ఏళ్ళ శాపం! | Ashwatthama Curse Telugu",
+   "comment": "ఈ శాపం న్యాయమేనా?"
   }
  ],
  "thumbnail_design": {
@@ -4576,5 +4580,37 @@
    }
   ]
  },
- "search_te": "అశ్వత్థామ శాపం, బతికే ఉన్నాడా?"
+ "search_te": "అశ్వత్థామ శాపం, బతికే ఉన్నాడా?",
+ "more_shorts": [
+  {
+   "from": 0,
+   "to": 6,
+   "title": "తెల్లవారకముందే గుడికి వచ్చేది ఎవరు? | Asirgarh Ashwatthama Telugu",
+   "comment": "ఆ పూలు పెట్టేది ఎవరని మీరు అనుకుంటున్నారు?"
+  },
+  {
+   "from": 11,
+   "to": 16,
+   "title": "గుర్రంలా సకిలించిన బిడ్డ! | Ashwatthama Name Telugu",
+   "comment": "అశ్వత్థామ పేరుకి ఈ అర్థం మీకు ముందే తెలుసా?"
+  },
+  {
+   "from": 44,
+   "to": 49,
+   "title": "ఆయుధం పడేస్తేనే ప్రాణం దక్కుతుంది! | Narayanastra Telugu",
+   "comment": "భీముడి స్థానంలో మీరుంటే ఆయుధం వదిలేవాళ్ళా?"
+  },
+  {
+   "from": 94,
+   "to": 101,
+   "title": "ఒక గడ్డిపరకే మహా అస్త్రం! | Brahmashira Astra Telugu",
+   "comment": "వ్యాసుడు మధ్యలో నిలబడకపోతే ఏమయ్యేది?"
+  },
+  {
+   "from": 131,
+   "to": 134,
+   "title": "అశ్వత్థామ ఇంకా బతికే ఉన్నాడా? | Ashwatthama Alive Telugu",
+   "comment": "మీ నమ్మకం ఏంటి? అశ్వత్థామ ఇంకా ఉన్నాడా?"
+  }
+ ]
 }
