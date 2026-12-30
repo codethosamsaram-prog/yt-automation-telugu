@@ -940,6 +940,7 @@
   }
  ],
  "more_shorts": [
+  {"from": 21, "to": 25, "title": "సారీ సార్, మీ పని లేట్ అవ్వనివ్వను! | ISRO True Story Telugu", "comment": "కాలిన గాయాలతో కూడా పని గురించే ఆలోచించాడు. మీరైతే ఏం అనేవాళ్లు?"},
   {
    "from": 27,
    "to": 29,
@@ -948,7 +949,7 @@
   },
   {
    "from": 15,
-   "to": 26,
+   "to": 19,
    "title": "చేతితో గీసిన రాకెట్! | ISRO Old Days Telugu",
    "comment": "కంప్యూటర్ లేకుండా రాకెట్ కట్టగలరా?"
   },
@@ -959,8 +960,8 @@
    "comment": "ఇలాంటి బాస్ మీకు దొరికారా?"
   },
   {
-   "from": 66,
-   "to": 79,
+   "from": 73,
+   "to": 78,
    "title": "రాకెట్‌ని పడేసిన చిన్న మురికి! | SLV-3 Failure Telugu",
    "comment": "ఇంత చిన్న మురికి ఇంత పని చేస్తుందని అనుకున్నారా?"
   },
@@ -1505,8 +1506,8 @@
    ]
   },
   {
-   "narration": "దారి సులువుగా లేదు. మే నైన్టీన్ సెవెంటీ ఎయిట్‌లో, ఒక టెస్ట్‌కి ముందు యాసిడ్ లైన్‌లో తేడా వచ్చింది.",
-   "narration_roman": "Daari suluvugaa ledu. May nineteen seventy eight lo, oka test ki mundu acid line lo thedaa vachindi.",
+   "narration": "ఒక టెస్ట్‌కి ముందు, యాసిడ్ లైన్‌లో తేడా వచ్చింది. మే నైన్టీన్ సెవెంటీ ఎయిట్. దారి సులువుగా లేదు.",
+   "narration_roman": "Oka test ki mundu, acid line lo thedaa vachindi. May nineteen seventy eight. Daari suluvugaa ledu.",
    "chapter": 1,
    "search": "File:Nitrogen dioxide gas.jpg",
    "visual_type": "ai_image",
