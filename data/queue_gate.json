@@ -1,13 +1,5 @@
 [
  {
-  "at": "2026-12-29T21:25+05:30",
-  "file": "boards/queue/lost-chandrayaan-1.json",
-  "branch": "claude/trusting-heisenberg-7bcujn",
-  "sha": "f3733be00f5ca1c8c6a9d24c9a5490d2edf2a539",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-30T00:27+05:30",
   "file": "boards/queue/mangalyaan-sleeping-engine.json",
   "branch": "claude/trusting-heisenberg-quzu39",
@@ -326,6 +318,14 @@
   "file": "boards/queue/no-sleep-11-days.json",
   "branch": "claude/no-sleep-warning",
   "sha": "52352c68556837dd583dc7af29b9f158d55f2c6c",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T15:00+05:30",
+  "file": "boards/queue/british-never-came.json",
+  "branch": "claude/british-facts",
+  "sha": "ac796611310eed3ed6fe2ee39b3ffddd4156a09b",
   "result": "merged",
   "problems": []
  }
