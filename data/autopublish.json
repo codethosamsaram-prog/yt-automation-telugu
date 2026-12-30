@@ -475,5 +475,39 @@
    "wrong picture in final_video.mp4 at 634.8 s (unrelated): The frame shows modern tourists in shorts under a banyan tree, completely unrelated to the 1971 Nagarwala case or the documentary topic."
   ],
   "looks": 1
+ },
+ "G1m3Fr3-Tug": {
+  "title": "ఒక్క ఫోన్ కాల్... బ్యాంకు నుంచి 60 లక్షలు మాయం! | Nagarwala Case 1971 Telugu",
+  "topic": "Nagarwala case 1971: the Rs 60 lakh phone call",
+  "board": "boards/2026-12-28.json",
+  "run": "52756225540",
+  "number": "64",
+  "shorts": [
+   "LZBebOX6Yro",
+   "ZB7qkoW-KOI",
+   "d8f4WREIrVs",
+   "1FXcfev05ek"
+  ],
+  "comment": "ఒక్క ఫోన్ కాల్‌కి అరవై లక్షలు... ఆ ఫోన్ నిజంగా ఎవరు చేశారని మీరు అనుకుంటున్నారు?",
+  "score": 73.0,
+  "wrong_pictures": [
+   {
+    "file": "final_video.mp4",
+    "sec": 634.8,
+    "line": "story scene, narration \"Charithra dhaachina ilaanti nijamaina kesula kosam, subscribe chesukondi.\"",
+    "kind": "broken",
+    "why": "The rotary dial lettering and numbers (like WXY 9, TUV 8, PRS 7, etc.) are completely garbled, upside down, and mirrored in a nonsensical AI-generated way."
+   }
+  ],
+  "checked": "2026-12-30T20:10+05:30",
+  "status": "scheduled",
+  "problems": [],
+  "publish_at": "2026-12-31T19:30:00+05:30",
+  "shorts_at": [
+   "2026-12-31T21:00:00+05:30",
+   "2027-01-01T13:00:00+05:30",
+   "2027-01-01T16:00:00+05:30",
+   "2027-01-01T19:30:00+05:30"
+  ]
  }
 }
