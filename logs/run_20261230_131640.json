@@ -1,0 +1,328 @@
+{
+  "date": "20261230",
+  "started": "2026-12-30T18:46:40+05:30",
+  "events": [
+    {
+      "t": "2026-12-30T18:50:42+05:30",
+      "step": "enhance",
+      "msg": "real photos: +0 second shots (wanted 48, 0 relevant Commons photos, 0 did not fit their line): "
+    },
+    {
+      "t": "2026-12-30T18:50:43+05:30",
+      "step": "enhance",
+      "msg": "footage: +6 real video shots (had 4, want 10): b7 'Delhi', b83 'Parliament of India', b21 'Delhi', b29 'Parliament of India', b36 'india city', b99 'Supreme Court of India'"
+    },
+    {
+      "t": "2026-12-30T18:50:43+05:30",
+      "step": "validate",
+      "msg": "120 beats, 1314 words, visuals {'ai_video': 0, 'ai_image': 120, 'stock_video': 0}"
+    },
+    {
+      "t": "2026-12-30T18:50:43+05:30",
+      "step": "validate",
+      "msg": "warning: thinned 12 on-screen labels (target: 25-35% of story beats, never two beats in a row)"
+    },
+    {
+      "t": "2026-12-30T18:50:43+05:30",
+      "step": "validate",
+      "msg": "warning: 18/116 shots are real photos; aim for 40-50% real, rest AI scenes"
+    },
+    {
+      "t": "2026-12-30T18:50:43+05:30",
+      "step": "validate",
+      "msg": "warning: no callout cards: add 'callout' to the key stat/hook beats"
+    },
+    {
+      "t": "2026-12-30T18:50:49+05:30",
+      "step": "scenes",
+      "msg": "pictures refused: zimage-turbo: z-image: every token's ZeroGPU quota is used up (AppError: You have exceeded your free ZeroGPU quota (60s requested vs. 0s left).)"
+    },
+    {
+      "t": "2026-12-30T18:50:50+05:30",
+      "step": "clips",
+      "msg": "already-made video: reusing its 8 made clips, no new clips (owner rule)"
+    },
+    {
+      "t": "2026-12-30T18:50:51+05:30",
+      "step": "clips",
+      "msg": "uploaded 0 first-frame images for image+text clips"
+    },
+    {
+      "t": "2026-12-30T18:50:53+05:30",
+      "step": "clips",
+      "msg": "posted 8 clip jobs for the college GPU (board one-call-60-lakh)"
+    },
+    {
+      "t": "2026-12-30T18:50:53+05:30",
+      "step": "clips",
+      "msg": "college GPU: 8/8 clips ready after 0 min"
+    },
+    {
+      "t": "2026-12-30T18:51:07+05:30",
+      "step": "clips",
+      "msg": "clip check: 1 broken clips replaced by their still: 1665d22168c06ba9 3/10 A large white sheet suddenly appears from nowhere near the ceiling/window, billowing and floating in the air a"
+    },
+    {
+      "t": "2026-12-30T18:51:07+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 7/8 clips"
+    },
+    {
+      "t": "2026-12-30T18:52:20+05:30",
+      "step": "scenes",
+      "msg": "beat 7: no footage for 'Delhi': photo instead"
+    },
+    {
+      "t": "2026-12-30T18:53:37+05:30",
+      "step": "scenes",
+      "msg": "beat 21: no footage for 'Delhi': photo instead"
+    },
+    {
+      "t": "2026-12-30T18:55:04+05:30",
+      "step": "scenes",
+      "msg": "beat 29: no footage for 'Parliament of India': photo instead"
+    },
+    {
+      "t": "2026-12-30T18:56:58+05:30",
+      "step": "scenes",
+      "msg": "beat 83: no footage for 'Parliament of India': photo instead"
+    },
+    {
+      "t": "2026-12-30T18:57:29+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 120/120 beats"
+    },
+    {
+      "t": "2026-12-30T18:57:29+05:30",
+      "step": "motion",
+      "msg": "126 scenes: story=101, photo=0, map=3, document=9, checklist=7, split=0, chapter=6; AI shots {'generated': 1, 'cached': 180, 'failed': 0, 'providers': {'cf#1': 1, 'cf-flux2-klein': 1}}; hero clips {'made': 7, 'cached': 1, 'failed': 0, 'by': {}}"
+    },
+    {
+      "t": "2026-12-30T18:57:29+05:30",
+      "step": "music",
+      "msg": "library (teller_of_the_tales.wav), volume 0.15, duck 0.45"
+    },
+    {
+      "t": "2026-12-30T18:57:29+05:30",
+      "step": "music",
+      "msg": "acts: teller_of_the_tales@scene0 -> anguish@scene34 -> stay_the_course@scene87 -> teller_of_the_tales@scene113"
+    },
+    {
+      "t": "2026-12-30T19:31:53+05:30",
+      "step": "render",
+      "msg": "motion engine: 126 scenes, 187.1 MB, 21 archive credits, 104 AI images"
+    },
+    {
+      "t": "2026-12-30T19:32:11+05:30",
+      "step": "thumbnail",
+      "msg": "owner-approved design (full first), 2 real photos, 2 variants"
+    },
+    {
+      "t": "2026-12-30T19:32:42+05:30",
+      "step": "verify",
+      "msg": "ok: 636.74s, 187.1 MB, mean -16.8 dB",
+      "report": {
+        "duration": 636.74,
+        "size_mb": 187.1,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "2148551"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "193359"
+        },
+        "mean_volume_db": -16.8,
+        "problems": []
+      }
+    },
+    {
+      "t": "2026-12-30T19:33:20+05:30",
+      "step": "qa",
+      "msg": "PASSED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 20.7 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 636.74,
+        "scenes": {
+          "story": 101,
+          "photo": 0,
+          "map": 3,
+          "document": 9,
+          "checklist": 7,
+          "split": 0,
+          "chapter": 6
+        },
+        "checks": {
+          "a_ai_images": {
+            "pass": true,
+            "made": 104,
+            "planned": 98,
+            "floor": 0.5
+          },
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 116,
+            "archive_credits": 21,
+            "ai_images": 104
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 2.6,
+            "true_peak_dbfs": -1.6
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.6,
+            "music_lufs": -35.3,
+            "voice_over_music_db": 20.7
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": true,
+        "frames": [
+          "qa_frame_1.png @ 53.1s",
+          "qa_frame_2.png @ 159.2s",
+          "qa_frame_3.png @ 265.3s",
+          "qa_frame_4.png @ 371.4s",
+          "qa_frame_5.png @ 477.6s",
+          "qa_frame_6.png @ 583.7s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2026-12-30T19:43:43+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-30T19:43:47+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/G1m3Fr3-Tug privacy=private"
+    },
+    {
+      "t": "2026-12-30T19:56:05+05:30",
+      "step": "captions",
+      "msg": "subtitle tracks ['te', 'en', 'hi']; localized title/description ['hi']"
+    },
+    {
+      "t": "2026-12-30T19:56:06+05:30",
+      "step": "growth",
+      "msg": "added to playlist 'చరిత్ర రహస్యాలు | History Mysteries'"
+    },
+    {
+      "t": "2026-12-30T19:56:06+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-30T19:56:08+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/LZBebOX6Yro privacy=private"
+    },
+    {
+      "t": "2026-12-30T19:56:08+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-30T19:56:10+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/ZB7qkoW-KOI privacy=private"
+    },
+    {
+      "t": "2026-12-30T19:56:10+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-30T19:56:11+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/d8f4WREIrVs privacy=private"
+    },
+    {
+      "t": "2026-12-30T19:56:11+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2026-12-30T19:56:14+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/1FXcfev05ek privacy=private"
+    }
+  ],
+  "status": "awaiting_review",
+  "topic": "Nagarwala case 1971: the Rs 60 lakh phone call",
+  "title": "ఒక్క ఫోన్ కాల్... బ్యాంకు నుంచి 60 లక్షలు మాయం! | Nagarwala Case 1971 Telugu",
+  "youtube": {
+    "video_id": "G1m3Fr3-Tug",
+    "url": "https://youtu.be/G1m3Fr3-Tug",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true,
+    "captions": {
+      "tracks": [
+        "te",
+        "en",
+        "hi"
+      ],
+      "localized": [
+        "hi"
+      ]
+    },
+    "playlist": "PLduXU4nA5DDQ",
+    "comment": "ఒక్క ఫోన్ కాల్‌కి అరవై లక్షలు... ఆ ఫోన్ నిజంగా ఎవరు చేశారని మీరు అనుకుంటున్నారు?",
+    "shorts": [
+      {
+        "video_id": "LZBebOX6Yro",
+        "url": "https://youtu.be/LZBebOX6Yro",
+        "title": "పీఎం పేరుతో ఫోన్... 60 లక్షలు ఇచ్చేశాడు! | Nagarwala Case Telugu",
+        "file": "short_1.mp4",
+        "full_url": "https://youtu.be/G1m3Fr3-Tug"
+      },
+      {
+        "video_id": "ZB7qkoW-KOI",
+        "url": "https://youtu.be/ZB7qkoW-KOI",
+        "title": "8 గంటల్లో 60 లక్షల దొంగ దొరికాడు! | Delhi 1971 Telugu",
+        "file": "short_2.mp4",
+        "full_url": "https://youtu.be/G1m3Fr3-Tug"
+      },
+      {
+        "video_id": "d8f4WREIrVs",
+        "url": "https://youtu.be/d8f4WREIrVs",
+        "title": "3 రోజుల్లో శిక్ష... ఎందుకంత హడావిడి? | Nagarwala Trial Telugu",
+        "file": "short_3.mp4",
+        "full_url": "https://youtu.be/G1m3Fr3-Tug"
+      },
+      {
+        "video_id": "1FXcfev05ek",
+        "url": "https://youtu.be/1FXcfev05ek",
+        "title": "దర్యాప్తు ఆఫీసర్ యాక్సిడెంట్... యాదృచ్ఛికమా? | Nagarwala Mystery Telugu",
+        "file": "short_4.mp4",
+        "full_url": "https://youtu.be/G1m3Fr3-Tug"
+      }
+    ]
+  }
+}
