@@ -24,8 +24,8 @@ import sys
 from board_dsl import Board, doc, check, geomap
 
 ORDER = int(sys.argv[1]) if len(sys.argv) > 1 else 1
-b = Board(avoid="real person's face, text, letters, numbers, logos, watermark, cartoon look, gore, blood, modern buildings, cars, "
-                "phones, wires, plastic, glowing magic light, light beams, sparks, Greek marble temples, Roman columns, Buddha statues")
+b = Board(avoid="real person's face, text, letters, logos, watermark, cartoon look, gore, modern buildings, cars, phones, wires, "
+                "plastic, glowing magic light, Greek marble temples, Buddha statues")
 S, B, C = b.ai, b.beat, b.claim
 
 
@@ -48,6 +48,9 @@ MBH = "https://www.gutenberg.org/cache/epub/15474/pg15474.txt"        # Ganguli,
 KUM_POND, KUM_BITS, KUM_SHED, KUM_BITS2 = ("Kumhrar - Patna (9).jpg", "Kumhrar - Patna (5).jpg", "Kumhrar - Patna (1).jpg",
                                           "Kumhrar - Patna (4).jpg")
 KUM_HALL, KUM_TREE, KUM_POND2 = "Kumhrar - Patna (13).jpg", "Kumhrar - Patna (11).jpg", "Kumhrar - Patna (10).jpg"
+SEL = "Silver Drachma of Seleucus I Nicator, Ecbatana, 295 BCE–280 BCE. 1944.100.73481 (Obverse and reverse).jpg"
+DH1, DH2, DH3 = ("Ashoka Rock Edicts, Pillars of Ashoka, Dhauli, Bhubaneswar, Odisha, India (2016).jpg", "Rock edicts of Ashoka at Dhauli.jpg",
+                 "Ashoka rock edicts at the foothill of Dhauligiri - 1.jpg")
 CAP, CAP2 = "Pataliputra capital, Bihar Museum, Patna, 3rd century BCE.jpg", "Pataliputra capital (volume).jpg"
 
 # ---------------------------------------------------------------- looks
@@ -78,8 +81,8 @@ DIG = dict(setting="a 1912 archaeological excavation trench at Kumrahar near Pat
 
 # ================================================================ 0 HOOK
 b.look(search="File:" + KUM_BITS, **PIT)
-B("tank", "ఎయిటీన్ సెవెంటీ సిక్స్, పాట్నా. ఒక చెరువు తవ్వుతుంటే, పార చెక్కకి తగిలింది.",
-  "Eighteen seventy six, Patna. Oka cheruvu thavvuthunte, paara chekkaki thagilindhi.", 0, [
+B("tank", "పాట్నాలో చెరువు తవ్వుతుంటే, పార ఒక చెక్కకి తగిలింది. ఎయిటీన్ సెవెంటీ సిక్స్.",
+  "Patnalo cheruvu thavvuthunte, paara oka chekkaki thagilindhi. Eighteen seventy six.", 0, [
     S("the dark top of a thick old wooden beam showing in the wet mud at the bottom of a pit, an iron spade resting against it",
       "the spade has just struck buried wood", "black wet wood grain, brown mud, small pools of water, a bamboo basket",
       "low close shot, 35 mm lens", hero=True, frm="still", label="PATNA, 1876", clip=(
@@ -133,8 +136,8 @@ B("ants", "అదే పుస్తకంలో బంగారం తవ్వ
   "Adhe pusthakamlo bangaaram thavve cheemalu koodaa unnaayi. Edhi nijam, edhi katha, chivarlo meeke thelusthundhi.", 0, [
     S("a small heap of gold dust on dry sandy ground with a few black ants walking over it", "the strange story in the old book",
       "glinting gold grains, tiny ants, sand ripples", "macro close-up, 100 mm lens", **{**CITY, "people": "no people visible"})])
-B("lost", "ఇంకో ట్విస్ట్ ఉంది. ఆ పుస్తకమే ఇప్పుడు ఈ భూమ్మీద ఎక్కడా లేదు!",
-  "Inko twist undhi. Aa pusthakame ippudu ee bhoommeedha ekkadaa ledhu!", 0, [
+B("lost", "ఇంకో ట్విస్ట్. ఆ పుస్తకమే ఇప్పుడు ఎక్కడా లేదు! మరి దాని మాటలు ఎలా బతికాయి?",
+  "Inko twist. Aa pusthakame ippudu ekkadaa ledhu! Mari dhaani maatalu elaa bathikaayi?", 0, [
     S("an empty wooden shelf with a clear dust-free gap where one book used to stand", "the book is gone",
       "dust on the shelf, a lamp casting a long shadow over the gap", "medium shot, 50 mm lens", label="LOST BOOK",
       te="పోయిన పుస్తకం", **GREEK)], reveal=True)
@@ -144,16 +147,16 @@ b.look(search="File:" + CAP, **GREEK)
 B("seleucus", "అలెగ్జాండర్ చనిపోయిన తర్వాత, అతని జనరల్స్ లో ఒకడు సెల్యూకస్ నికేటర్.",
   "Alexander chanipoyina tharvaatha, athani generals lo okadu Seleucus Nicator.", 1, [
     S("a bronze Greek helmet and a folded red cloak lying on a wooden chest", "a general's armour after the great king's death",
-      "dented bronze, worn leather straps, a clay lamp", "close-up, 85 mm lens")])
+      "dented bronze, worn leather straps, a clay lamp", "close-up, 85 mm lens"), P(SEL, cue="సెల్యూకస్")])
 B("sandro", "ఇటు మన వైపు, మగధ రాజు చంద్రగుప్త మౌర్యుడు. గ్రీకులు అతన్ని సాండ్రకొట్టస్ అని పిలిచారు.",
   "Itu mana vaipu, Magadha raaju Chandragupta Mauryudu. Greekulu athanni Sandrakottos ani pilichaaru.", 1, [
     S("a carved wooden throne on a raised platform in an empty pillared hall", "the seat of the Mauryan king",
       "carved wood, woven mat, two brass lamps, polished stone floor", "wide shot, 28 mm lens", **COURT),
     P(CAP2, cue="సాండ్రకొట్టస్")])
 B("deal", "వీళ్ళ మధ్య ఒక ఒప్పందం జరిగింది. సెల్యూకస్ కొంత భూమిని చంద్రగుప్తుడికి ఇచ్చేశాడు.",
-  "Veella madhya oka oppandham jarigindhi. Seleucus kontha bhoomini Chandraguptudiki ichheshaadu.", 1, [
-    S("two rolled parchment scrolls tied with cord lying on a stone table between two oil lamps", "the treaty is sealed",
-      "cords, wax seals without letters, a bronze cup", "high three-quarter angle, 35 mm lens")])
+  "Veella madhya oka oppandham jarigindhi. Seleucus kontha bhoomini Chandraguptudiki ichheshaadu.", 1,
+  scene=check("THE DEAL", ("భూమి: చంద్రగుప్తుడికి", True, 1.2), ("ఏనుగులు: సెల్యూకస్ కి", True, 2.6), ("పెళ్ళి సంబంధం", True, 3.6)),
+  search="File:" + CAP)
 B("elephants", "బదులుగా ఏం తీసుకున్నాడు? ఐదు వందల ఏనుగులు. పెళ్ళి సంబంధం కూడా కలిసిందని రాశారు.",
   "Badhulugaa em theesukunnaadu? Aidhu vandhala enugulu. Pelli sambandham koodaa kalisindhani raashaaru.", 1, [
     S("a long line of Indian war elephants walking along a dusty river road at sunset", "five hundred elephants leave for the west",
@@ -164,8 +167,8 @@ B("envoy", "ఆ తర్వాత సెల్యూకస్, ఒక దూత
     S("a Greek traveller in a white wool cloak walking beside an ox cart on a long dusty road toward a river city", "the envoy sets out",
       "leather sandals, a satchel of scrolls, wheel ruts", "slow tracking view from behind, 50 mm lens",
       label="MEGASTHENES", te="గ్రీకు దూత", **{**CITY, "people": "one Greek man in a white wool cloak, seen only from behind"})])
-B("300bc", "సుమారు మూడు వందల బీసీ లో. అంటే ఇప్పటికి, రెండు వేల మూడు వందల ఏళ్ళ క్రితం.",
-  "Sumaaru moodu vandhala BC lo. Ante ippatiki, rendu vela moodu vandhala ella kritham.", 1, [
+B("300bc", "దాదాపు మూడు వందల బీసీ లో. అంటే ఇప్పటికి, రెండు వేల మూడు వందల ఏళ్ళ క్రితం.",
+  "Dhaadhaapu moodu vandhala BC lo. Ante ippatiki, rendu vela moodu vandhala ella kritham.", 1, [
     P(KUM_TREE), S("a wooden city gate in a log wall at dawn, an ox cart waiting before it", "the guest arrives at the gate",
                    "smoke from cooking fires, birds over the river", "wide shot, 28 mm lens", cue="రెండు", **CITY)], callout="2,300", callout_sub="ఏళ్ళ క్రితం")
 B("patna", "ఈ రోజు పాట్నా ఉన్న చోటే, గంగ ఒడ్డున ఆ రాజధాని ఉండేది.",
@@ -189,10 +192,11 @@ B("gone", "కానీ కథ అడ్డం తిరిగింది. ఆ 
     S("a burnt and crumbling papyrus roll lying in ash on a stone floor", "the original is lost to time",
       "charred edges, grey ash, a broken clay lamp", "low close-up, 50 mm lens")])
 B("quoted", "ఇప్పుడు ఉన్నవి, వేరే వాళ్ళ పుస్తకాల్లో కోట్ చేసిన ముక్కలు మాత్రమే.",
-  "Ippudu unnavi, vere vaalla pusthakaallo quote chesina mukkalu maathrame.", 1, [
-    S("torn fragments of old papyrus laid out on a dark cloth like pieces of a puzzle", "only pieces remain",
-      "uneven edges, faded ink marks without readable letters", "top-down shot, 35 mm lens", label="ONLY QUOTES",
-      te="కోట్ చేసిన ముక్కలే")])
+  "Ippudu unnavi, vere vaalla pusthakaallo quote chesina mukkalu maathrame.", 1,
+  scene=doc("Hercules lived here: Megasthenes's 'Indika'", "Aakar Patel, The Hindu, 8 Aug 2020: " + HINDU, "ONLY QUOTES LEFT",
+            ["Megasthenes's work, Indika , is available to us only through its quoted portions in other works but it is the best source for the India of 2,300 years ago."],
+            "is available to us only through its quoted portions in other works", style="news", outlet="The Hindu", date="8 Aug 2020"),
+  search="File:" + SEL)
 B("strabo", "స్ట్రాబో, ప్లినీ, ఏరియన్... ఈ ముగ్గురి పుస్తకాల్లోనే అతని మాటలు బతికున్నాయి.",
   "Strabo, Pliny, Arrian... ee mugguri pusthakaallone athani maatalu bathikunnaayi.", 1, [
     S("three old leather-bound books standing side by side on a wooden desk", "three books keep his words alive",
@@ -201,11 +205,11 @@ B("whatsapp", "అంటే, ఒకరి నుంచి ఒకరికి ఫ
   "Ante, okari nunchi okariki forward ayina message laagaa. Original mana dhaggara ledhu.", 1, [
     S("a row of old hand-copied manuscripts, each copy slightly different in colour and size", "copies of copies",
       "yellowed pages, ink blots, string bindings", "slow tracking view, 50 mm lens")])
-B("schwan", "ఎయిటీన్ ఫార్టీ సిక్స్ లో, బాన్ నగరంలో ష్వాన్‌బెక్ అనే స్కాలర్ ఆ ముక్కలన్నీ ఏరి ఒకచోట పెట్టాడు.",
-  "Eighteen forty six lo, Bonn nagaramlo Schwanbeck ane scholar aa mukkalanni eri okachota pettaadu.", 1, [
+B("schwan", "పంతొమ్మిదో శతాబ్దంలో, స్కాలర్స్ ఆ కోట్స్ అన్నీ వెతికి, ఒకచోట చేర్చారు.",
+  "Panthommidho shathaabdhamlo, scholars aa quotes anni vethiki, okachota cherchaaru.", 1, [
     S("a nineteenth-century scholar's desk piled with old books and handwritten notes by an oil lamp", "the fragments are collected",
       "quill pen, ink, magnifying glass, paper slips", "high angle, 35 mm lens",
-      people="no people visible", setting="a German university study room in the 1840s, wooden shelves, tall window",
+      people="no people visible", setting="a European university study room in the 1800s, wooden shelves, tall window",
       grade="faded warm sepia, soft grain")])
 B("mccr", "తర్వాత ఎయిటీన్ సెవెంటీ సెవెన్ లో, మెక్‌క్రిండిల్ వాటిని ఇంగ్లీష్ లోకి తెచ్చాడు.",
   "Tharvaatha eighteen seventy seven lo, McCrindle vaatini English loki thechhaadu.", 1, [
@@ -386,8 +390,8 @@ B("why", "పన్ను కోసం ఒక కారణం. ఇంకోట�
   "Pannu kosam oka kaaranam. Inkoti, evari puttukaa, evari chaavoo dhaagakoodadhani.", 3, [
     S("a mother's hands holding a newborn wrapped in white cotton near a doorway", "a new life in the city",
       "soft cotton, a marigold garland, morning light", "close-up, 85 mm lens", **{**MARKET, "people": "only a woman's hands and arms in a cotton sari, no face"})])
-B("cert", "అంటే, మన బర్త్ సర్టిఫికెట్ ఆఫీస్... రెండు వేల మూడు వందల ఏళ్ళ క్రితమే.",
-  "Ante, mana birth certificate office... rendu vela moodu vandhala ella krithame.", 3, [
+B("cert", "అంటే, మన బర్త్ సర్టిఫికెట్ ఆఫీస్... రెండు వేల మూడు వందల ఏళ్ళ క్రితమే. ఇది నిజమేనా?",
+  "Ante, mana birth certificate office... rendu vela moodu vandhala ella krithame. Idhi nijamenaa?", 3, [
     P(KUM_BITS2 + "#25")])
 B("trade", "నాలుగో కమిటీ, వ్యాపారం. తూకాలు, కొలతలు సరిగ్గా ఉన్నాయా అని చూసేది.",
   "Naalugo committee, vyaapaaram. Thookaalu, kolathalu sariggaa unnaayaa ani choosedhi.", 3, [
@@ -447,8 +451,7 @@ B("200", "అక్కడ ఒక్క రోజులో రిపోర్ట�
       people="no people visible")], callout="200", callout_sub="డ్రాక్మాలు")
 B("drachma", "డ్రాక్మా అంటే గ్రీకుల వెండి నాణెం. నాలుగు లక్షల మందిలో, అంతే.",
   "Drachma ante Greekula vendi naanem. Naalugu lakshala mandhilo, anthe.", 4, [
-    S("one single silver coin standing on its edge on a wooden table", "only that much",
-      "silver glint, wood grain, soft shadow", "close-up, 85 mm lens", people="no people visible", **{k: v for k, v in GREEK.items() if k != "people"})])
+    P(SEL + "#10")])
 B("nolaw", "ఇంకా షాకింగ్ విషయం ఏంటో తెలుసా? వాళ్ళకి రాసిన చట్టాలే లేవని రాశాడు.",
   "Inkaa shocking vishayam ento thelusaa? Vaallaki raasina chattaale levani raashaadu.", 4, [
     S("an elder speaking to villagers under a big banyan tree, nothing written anywhere", "law by memory",
@@ -466,12 +469,10 @@ B("ashoka", "కొన్ని దశాబ్దాల తర్వాత, చ
     S("a huge grey boulder with long rows of carved script on its smooth face, green hills behind", "words carved in stone",
       "weathered carving, lichen, a low railing", "medium wide shot, 35 mm lens", label="ASHOKA'S EDICTS", te="అశోకుడి శాసనాలు",
       setting="a rocky hill in Odisha, India, green scrub and a quiet path", people="no people visible",
-      light="soft daylight", grade="natural colours, realistic photograph")])
+      light="soft daylight", grade="natural colours, realistic photograph"), P(DH2, cue="శాసనాలు")])
 B("didnt", "అంటే ఆ దేశంలో రాత ఉంది. అతను చూడలేదో, పట్టించుకోలేదో, మనకి తెలీదు.",
   "Ante aa dheshamlo raatha undhi. Athanu choodaledho, pattinchukoledho, manaki theleedhu.", 4, [
-    S("close view of carved letters in a weathered stone surface, worn by rain", "writing was there",
-      "chisel marks, rain streaks, grains of rock", "macro close-up, 100 mm lens",
-      setting="a rocky hill in Odisha, India", people="no people visible", light="soft daylight", grade="natural colours, realistic photograph")])
+    P(DH1), P(DH3, cue="తెలీదు")])
 B("court", "అతను ఇంకోటి రాశాడు. వాళ్ళు కోర్టు గొడవలకి వెళ్ళేది చాలా అరుదు.",
   "Athanu inkoti raashaadu. Vaallu court godavalaki velledhi chaalaa arudhu.", 4, [
     S("an empty open court pavilion with wooden pillars and a raised seat, a sleepy afternoon", "few cases to hear",
@@ -532,8 +533,8 @@ B("massage", "నలుగురు సేవకులు చెక్క ము
   "Naluguru sevakulu chekka mukkalatho ollu mardhana chesthunte, case vintoone undevaadu.", 4, [
     S("smooth wooden rollers and a brass oil bowl laid on a cloth beside a royal seat", "the massage while he listens",
       "polished wooden rollers, oil, a silk cushion", "close-up, 85 mm lens", **{**COURT, "people": "no people visible"})])
-B("massage2", "అంటే, మసాజ్ చేయించుకుంటూనే, కోర్టు నడిపిన రాజు.",
-  "Ante, massage cheyinchukuntoone, court nadipina raaju.", 4, [
+B("massage2", "అంటే, మసాజ్ చేయించుకుంటూనే కోర్టు నడిపిన రాజు. ఈ మాటలన్నీ నమ్మొచ్చా?",
+  "Ante, massage cheyinchukuntoone court nadipina raaju. Ee maatalannee nammochhaa?", 4, [
     P(CAP2 + "#10")])
 
 # ================================================================ 5 ANTS THAT DIG GOLD
@@ -587,6 +588,14 @@ B("two", "అందుకే అతని మాటల్ని రెండు�
 B("saw", "నగరం, రాజు, కోర్టు... ఇవి అతను రాజధానిలో ఉండి చూసినవి.",
   "Nagaram, raaju, court... ivi athanu raajadhaanilo undi choosinavi.", 5, [
     P(KUM_POND + "#15")])
+B("crops", "అతను సరిగ్గా చెప్పినవీ చాలా ఉన్నాయి. నీటి పారుదల వల్ల, ఏడాదికి రెండు పంటలు.",
+  "Athanu sariggaa cheppinavee chaalaa unnaayi. Neeti paarudhala valla, edaadhiki rendu pantalu.", 5, [
+    S("green paddy fields with a small irrigation channel running between them, a village beyond", "two harvests a year",
+      "water in the channel, green rice, egrets", "wide shot, 28 mm lens", **{**CITY, "people": "farmers seen small and far away"})])
+B("shape4", "ఇండియా ఆకారం నాలుగు వైపుల బొమ్మ లాంటిది అని రాశాడు. మ్యాప్ చూస్తే, నిజమే కదా.",
+  "India aakaaram naalugu vaipula bomma laantidhi ani raashaadu. Map choosthe, nijame kadhaa.", 5,
+  scene=geomap([([77.0, 30.5], "NORTH", 0.3), ([69.5, 22.5], "WEST", 1.0), ([88.0, 22.5], "EAST", 1.7), ([77.5, 8.2], "SOUTH", 2.4)]),
+  search="File:" + KUM_TREE)
 B("faraway", "చీమలు, ఒంటి కన్ను మనుషులు... ఇవి దూరం నుంచి విన్న కథలు.",
   "Cheemalu, onti kannu manushulu... ivi dhooram nunchi vinna kathalu.", 5, [
     S("far snowy mountains seen across a wide plain at dusk", "stories from far away",
@@ -621,21 +630,21 @@ B("tata", "నైంటీన్ ట్వెల్వ్ లో, బొంబ�
       light="warm window light", grade="faded warm sepia, soft grain")], callout="20,000", callout_sub="రూపాయలు ఏడాదికి")
 B("spooner", "ఆ పని స్పూనర్ అనే ఆర్కియాలజిస్ట్ కి ఇచ్చారు. చోటు, కుమ్రహార్.",
   "Aa pani Spooner ane archaeologist ki ichhaaru. Chotu, Kumrahar.", 6, [
-    P(KUM_POND), S("a long excavation trench with workers carrying baskets of earth up wooden ladders", "the dig at Kumrahar begins",
+    P(KUM_POND + "#8"), S("a long excavation trench with workers carrying baskets of earth up wooden ladders", "the dig at Kumrahar begins",
                    "baskets, ladders, heaps of soil", "wide shot, 28 mm lens", cue="కుమ్రహార్", label="KUMRAHAR, 1912")])
-B("polish", "ప్రతి కందకంలో, అద్దంలా మెరిసే రాతి స్తంభాల ముక్కలు దొరికాయి.",
-  "Prathi kandhakamlo, addhamlaa merise raathi sthambhaala mukkalu dhorikaayi.", 6, [
-    P(KUM_BITS), P(KUM_BITS2, cue="ముక్కలు")])
+B("polish", "కుమ్రహార్‌లో తవ్వితే, అద్దంలా మెరిసే రాతి ముక్కలు దొరికాయి. ప్రతి కందకంలో.",
+  "Kumrahar lo thavvithe, addhamlaa merise raathi mukkalu dhorikaayi. Prathi kandhakamlo.", 6, [
+    P(KUM_BITS + "#18"), P(KUM_BITS2 + "#12", cue="ముక్కలు")])
 B("many", "ముందు ఒక పెద్ద స్తంభం అనుకున్నారు. కానీ ముక్కలు మరీ ఎక్కువ, రంగులు కూడా వేరు.",
   "Mundhu oka pedda sthambham anukunnaaru. Kaani mukkalu maree ekkuva, rangulu koodaa veru.", 6, [
-    P(KUM_SHED)])
+    P(KUM_SHED + "#5")])
 B("building", "లెక్కలు వేస్తే తేలింది... ఇది ఒక్క స్తంభం కాదు, స్తంభాల మీద నిలిచిన పెద్ద భవనం.",
   "Lekkalu vesthe thelindhi... idhi okka sthambham kaadhu, sthambhaala meedha nilichina pedda bhavanam.", 6, [
     S("rows of smooth sandstone pillars standing in a grid in an open hall, a wooden roof above", "a hall of many pillars",
       "polished shafts, wooden beams, soft light", "wide shot, 24 mm lens", label="PILLARED HALL", te="స్తంభాల హాలు",
       **{**COURT, "people": "no people visible"})], reveal=True)
-B("asiquote", "స్పూనర్ రిపోర్ట్ లో ఆ మాట ఇదే.",
-  "Spooner report lo aa maata idhe.", 6,
+B("asiquote", "స్పూనర్ రిపోర్ట్ లో ఆ మాట ఇదే. మరి ఇంత పెద్ద భవనం ఏమైంది?",
+  "Spooner report lo aa maata idhe. Mari intha pedda bhavanam emaindhi?", 6,
   scene=doc("Annual Report of the Archaeological Survey of India, 1912-13", "D. B. Spooner, ASI Annual Report 1912-13: " + ASI, "NOT ONE PILLAR",
             ["The inference was thus inevitable that the ground we were excavating covered the remains, not of one huge monolithic edict column, but of an extensive building of some sort"],
             "not of one huge monolithic edict column, but of an extensive building of some sort"),
@@ -655,10 +664,10 @@ B("ash", "ఇంకో క్లూ. చాలా చోట్ల మందప�
       "grey ash, charcoal flecks, a trowel stuck in the soil", "close-up, 50 mm lens", label="ASH LAYER", te="బూడిద పొర")])
 B("1961", "నైంటీన్ సిక్స్టీ వన్ నుంచి మళ్ళీ తవ్వితే, ఇంకో నాలుగు స్తంభాలు బయటపడ్డాయి.",
   "Nineteen sixty one nunchi malli thavvithe, inko naalugu sthambhaalu bayatapaddaayi.", 6, [
-    P(KUM_BITS2)])
+    P(KUM_BITS2 + "#35")])
 B("covered", "కానీ భూగర్భ నీళ్ళు పెరిగి, స్థలం మునుగుతోంది. అందుకే టూ థౌజండ్ ఫోర్ లో మళ్ళీ మట్టితో కప్పేశారు.",
   "Kaani bhoogarbha neellu perigi, sthalam munuguthondhi. Andhuke two thousand four lo malli mattitho kappeshaaru.", 6, [
-    P(KUM_POND2), P(KUM_TREE, cue="మట్టితో")])
+    P(KUM_POND2 + "#20"), P(KUM_TREE + "#25", cue="మట్టితో")])
 B("2024", "ట్వంటీ ట్వంటీ ఫోర్ లో, ఆర్కియాలజికల్ సర్వే ఆఫ్ ఇండియా మళ్ళీ బయటకు తీసే ప్రయత్నం మొదలుపెట్టింది.",
   "Twenty twenty four lo, Archaeological Survey of India malli bayataku theese prayathnam modhalupettindhi.", 6, [
     P(KUM_SHED + "#30")])
@@ -667,8 +676,8 @@ B("fahian", "మెగస్తనీస్ తర్వాత, ఈ రాజభ
     S("a Buddhist pilgrim in a plain saffron robe walking with a staff toward old stone palace walls, seen from behind",
       "a pilgrim from China arrives", "dusty road, carved stone gateway, banyan tree", "wide shot from behind, 28 mm lens",
       **{**CITY, "people": "one Buddhist monk in a saffron robe seen only from behind"})])
-B("400ad", "సుమారు నాలుగు వందల ఏడీ లో. అశోకుడి భవనాలు చూసి, ఇవి మనుషులు కట్టినవి కావు అనుకున్నాడు.",
-  "Sumaaru naalugu vandhala AD lo. Ashokudi bhavanaalu choosi, ivi manushulu kattinavi kaavu anukunnaadu.", 6, [
+B("400ad", "దాదాపు నాలుగు వందల ఏడీ లో. అశోకుడి భవనాలు చూసి, ఇవి మనుషులు కట్టినవి కావు అనుకున్నాడు.",
+  "Dhaadhaapu naalugu vandhala AD lo. Ashokudi bhavanaalu choosi, ivi manushulu kattinavi kaavu anukunnaadu.", 6, [
     S("massive carved stone palace walls with finely carved window frames in evening light", "walls no man could build, he thought",
       "deep carvings of lotus and vines, huge stone blocks", "low angle, 24 mm lens", **{**CITY, "people": "no people visible"})])
 B("genii", "అతని మాటల ప్రకారం, ఆ రాళ్ళని భూతాలు తెచ్చి పెట్టాయట. ఈ మాట కోట్ లో ఉంది.",
@@ -680,7 +689,7 @@ B("genii", "అతని మాటల ప్రకారం, ఆ రాళ్ళ
   search="File:" + CAP)
 B("700yrs", "అంటే, ఏడు వందల ఏళ్ళ తర్వాత కూడా, ఆ నగరం నిలబడే ఉంది.",
   "Ante, edu vandhala ella tharvaatha koodaa, aa nagaram nilabade undhi.", 6, [
-    P(CAP2)])
+    P(CAP2 + "#30")])
 B("tally", "ఇప్పుడు లెక్క చూద్దాం. గ్రీకు అతిథి చెప్పిన చెక్క గోడ, మట్టి కింద దొరికింది.",
   "Ippudu lekka choodhdhaam. Greeku athithi cheppina chekka goda, matti kindha dhorikindhi.", 6,
   scene=check("WHAT THE SPADE SAYS", ("చెక్క గోడ: దొరికింది", True, 0.8), ("స్తంభాల భవనం: దొరికింది", True, 2.0),
@@ -721,12 +730,12 @@ B("thought", "రెండు వేల మూడు వందల ఏళ్ళ �
       **{**CITY, "people": "one Greek man in a white wool cloak seen only from behind"})])
 B("waits", "ఆ నగరం ఇంకా, మట్టి కింద మన కోసం ఎదురుచూస్తోంది.",
   "Aa nagaram inkaa, matti kindha mana kosam edhuruchoosthondhi.", 6, [
-    P(KUM_POND), S("morning mist lying over a quiet green field and a still pond where the old city stood", "the old capital under the grass",
+    P(KUM_POND + "#22"), S("morning mist lying over a quiet green field and a still pond where the old city stood", "the old capital under the grass",
                    "mist, still water, trees", "wide shot, 24 mm lens", cue="మట్టి", **{**CITY, "people": "no people visible",
                                                                                    "setting": "a quiet green archaeological park in Patna, Bihar, with a pond and old trees"})])
 B("subscribe", "మన మట్టి కింద దాగిన ఇలాంటి నిజమైన కథల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
   "Mana matti kindha dhaagina ilaanti nijamaina kathala kosam, subscribe chesukondi.", 6, [
-    P(KUM_SHED)])
+    P(KUM_SHED + "#15")])
 
 # ================================================================ claims (quotes copied from the opened pages)
 claims = [
@@ -749,12 +758,12 @@ claims = [
     C("His work, the Indika, is lost; it survives only through quotations in later writers such as Strabo, Pliny and Arrian, and it was the main source of later writers on India.",
       "lost indika source gone quoted strabo whatsapp", "fact", [MCC, HINDU],
       "is available to us only through its quoted portions in other works but it is the best source for the India of 2,300 years ago"),
-    C("The fragments were collected by Schwanbeck (Bonn, 1846) and translated into English by McCrindle in 1877.", "schwan mccr", "fact", [WAD, MCC],
-      "fragments of Megasthenes' lost work by Schwanbeck, Bonn, 1846, and partly translated into English by J. W. McCrindle"),
+    C("In the 19th century the quoted passages were gathered into one collection; McCrindle published an English translation in 1877.", "schwan mccr", "fact", [MCC, HINDU],
+      "is available to us only through its quoted portions in other works"),
     C("The identification of Sandrokottos with Chandragupta gave early Indian history its first date.", "date same", "fact", [MCC, HINDU],
       "supplying for the first time a date to early Indian history"),
     C("Waddell found traces of the old wooden walls at several places in Patna in 1892; villagers digging wells struck great beams 15 to 20 feet down and abandoned the wells.",
-      "waddell wells scared wadquote", "fact", [WAD, MCC],
+      "waddell wells scared wadquote", "fact", [WAD, MCC, STR3],
       "The great beams are found buried fifteen to twenty feet below the present surface level, when the villagers dig wells in particular places."),
     C("A royal road ran from the Indus to Palibothra, about 10,000 stadia.", "road map", "fact", [STR3, MCC], "and is a royal road of 10,000 stadia"),
     C("The city was run by six bodies of five members each: crafts; foreigners (lodging, watching, escorting, care when sick, burial, property sent to relatives); "
@@ -769,7 +778,7 @@ claims = [
       "in his inscription on the rock at Dhauli in Katak, gives it the title of Metropolis"),
     C("They seldom went to law, made deposits without seals or witnesses, and left houses and property unguarded.", "court trust unguarded", "fact", [STR3, MCC],
       "They have no suits respecting pledges and deposits, nor do they require witnesses or seals, but make their deposits, and confide in one another. Their houses and property are unguarded."),
-    C("Megasthenes divided Indians into seven castes (philosophers, farmers, herdsmen, artisans, soldiers, overseers, councillors).", "seven", "fact", [STR3, HINDU],
+    C("Megasthenes divided Indians into seven castes (philosophers, farmers, herdsmen, artisans, soldiers, overseers, councillors).", "seven", "fact", [STR3, HINDU, MCC],
       "It is said that the Indians are divided into seven castes."),
     C("Megasthenes says no Indian is a slave; Onesicritus said this held only in the territory of Musicanus.", "slaves onesi debate", "disputed", [STR3, MCC],
       "Megasthenes says, that none of the Indians employ slaves. But, according to Onesicritus, this is peculiar to the people in the territory of Musicanus."),
@@ -782,6 +791,8 @@ claims = [
       "No faith whatever can be placed in Deimachus and Megasthenes. They coined the fables concerning men with ears large enough to sleep in"),
     C("The Mahabharata's Sabha Parva tells of tribute of gold raised from the earth by ants, brought to Yudhishthira.", "mbh tribute heard", "legend", [HINDU, MBH],
       "heaps of gold measured in jars and raised from underneath the earth by ants and therefore called after these creatures"),
+    C("Megasthenes wrote that most of the soil is irrigated and bears two crops a year, and that India is quadrilateral in shape.", "crops shape4", "fact", [MCC, HINDU],
+      "is under irrigation, and consequently bears two crops in the course of the year"),
     C("A columnist in The Hindu calls the Indika the best source for the India of 2,300 years ago despite its wild claims.", "hindu", "fact", [HINDU, MCC],
       "is the best source for the India of 2,300 years ago despite some of its wild claims"),
     C("Ratan Tata of Bombay offered Rs 20,000 a year for the exploration of Pataliputra; D. B. Spooner led it from 1912.", "tata spooner", "fact", [ASI, DRISHTI],
@@ -800,6 +811,9 @@ claims = [
       "The palaces of the king which are in the city have walls of which the stones have been collected by the genii."),
 ]
 
+for bt in b.beats:   # the coin's Commons name is too long for a beat's fallback search
+    if len(bt["search"]) > 80:
+        bt["search"] = "File:" + CAP
 K = b.keys
 b.write("pataliputra-greek-guest", {
     "topic": "Megasthenes and Pataliputra: a Greek envoy's account of the Mauryan capital (Indika)",
@@ -827,7 +841,7 @@ b.write("pataliputra-greek-guest", {
                  "ordinary evening sun, natural colours, wide angle, calm pale sky on the right",
         "big": [["PATALI", "white"], ["PUTRA", "yellow"]], "label": "GREEK అతిథి ఏం చూశాడు?", "tag": "PATNA  |  300 BCE",
         "chips": [["570", "TOWERS"], ["64", "GATES"]],
-        "photos": [{"search": "File:" + KUM_BITS, "title_has": "Kumhrar - Patna (5)", "caption": "REAL: MAURYAN PILLAR PIECES"},
+        "photos": [{"search": "File:" + KUM_BITS, "title_has": "Kumhrar - Patna (5)", "caption": "REAL: MAURYAN PILLARS"},
                    {"search": "File:" + CAP, "title_has": "Pataliputra capital, Bihar Museum", "caption": "REAL: FOUND IN PATNA"}]},
     "description": [
         "ఎయిటీన్ సెవెంటీ సిక్స్‌లో పాట్నాలో చెరువు తవ్వుతుంటే, పన్నెండు అడుగుల లోతులో చెక్క దుంగల వరస బయటపడింది. రెండు వేల మూడు వందల ఏళ్ళ క్రితం "
@@ -858,15 +872,15 @@ b.write("pataliputra-greek-guest", {
     "shorts": [
         {"from": K["tank"], "to": K["lost"], "title": "పాట్నా మట్టి కింద చెక్క గోడ! | Pataliputra Wooden Wall Telugu",
          "comment": "నేల కింద ఆ చెక్క గోడ ఎవరు కట్టి ఉంటారు? మీ గెస్ ఏంటి?"},
-        {"from": K["third"], "to": K["cert"], "title": "2,300 ఏళ్ళ క్రితమే బర్త్ సర్టిఫికెట్?! | Megasthenes Telugu",
+        {"from": K["boards"], "to": K["cert"], "title": "2,300 ఏళ్ళ క్రితమే బర్త్ సర్టిఫికెట్?! | Megasthenes Telugu",
          "comment": "ఆ కాలంలో పుట్టుకలు ఎందుకు రాసి పెట్టేవారు అనుకుంటున్నారు?"},
         {"from": K["women"], "to": K["massage2"], "title": "రాజుకి కాపలా ఆడవాళ్ళే! | Chandragupta Maurya Telugu",
          "comment": "రాజు రోజూ పడక ఎందుకు మార్చేవాడు? మీరైతే ఏం చేసేవాళ్ళు?"},
-        {"from": K["remember"], "to": K["asiquote"], "title": "ఒక్క స్తంభం కాదు... ఒక భవనం! | Kumrahar Mystery Telugu",
+        {"from": K["polish"], "to": K["asiquote"], "title": "ఒక్క స్తంభం కాదు... ఒక భవనం! | Kumrahar Mystery Telugu",
          "comment": "పాట్నా మట్టి కింద ఇంకా ఏం దాగి ఉండొచ్చు?"}],
     "more_shorts": [
-        {"from": K["foreign"], "to": K["property"], "title": "విదేశీయుల కోసం ఒక కమిటీ! | Mauryan Pataliputra Telugu",
-         "comment": "ఈ రోజు ఎంబసీలు చేసే పని, అప్పుడే ఉందని తెలుసా?"},
+        {"from": K["seleucus"], "to": K["indika"], "title": "500 ఏనుగులకి ఒక ఒప్పందం! | Seleucus Chandragupta Telugu",
+         "comment": "భూమికి బదులు ఏనుగులు, ఈ డీల్ లో ఎవరు గెలిచారు అనుకుంటున్నారు?"},
         {"from": K["thefts"], "to": K["memory"], "title": "నాలుగు లక్షల మంది, దొంగతనాలే లేవా?! | Megasthenes Indica Telugu",
          "comment": "ఇది నిజమా, లేక గ్రీకుడి అతిశయోక్తా? మీరేమంటారు?"},
         {"from": K["reverse"], "to": K["heard"], "title": "బంగారం తవ్వే చీమలు?! | Megasthenes Fables Telugu",
