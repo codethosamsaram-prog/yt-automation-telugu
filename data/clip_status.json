@@ -78,6 +78,13 @@
    "pct": 0,
    "ready": false
   },
+  "boards/queue/nalanda-lost-library.json": {
+   "board_id": "nalanda-lost-library",
+   "done": 0,
+   "total": 10,
+   "pct": 0,
+   "ready": false
+  },
   "boards/queue/no-sleep-11-days.json": {
    "board_id": "no-sleep-11-days",
    "done": 0,
