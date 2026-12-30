@@ -99,13 +99,6 @@
    "pct": 0,
    "ready": false
   },
-  "boards/2026-12-27.json": {
-   "board_id": "gandikota",
-   "done": 9,
-   "total": 9,
-   "pct": 100,
-   "ready": true
-  },
   "boards/2026-12-28.json": {
    "board_id": "one-call-60-lakh",
    "done": 9,
