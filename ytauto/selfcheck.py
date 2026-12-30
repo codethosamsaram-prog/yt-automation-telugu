@@ -440,6 +440,17 @@ def main() -> int:
         bad.append("enhance._queries takes its searches from the subscribe lines")
     if not _n[0] or _n[1]:
         bad.append(f"enhance.real_photos uses photos that do not fit the line: {_n}")
+    # 2026-12-30: the search said "too busy" and the video got none of its real photos; the place's category still answers
+    _s0, _f0, _c0 = _eh.archive.search, _eh.archive.full, _eh.category_files
+    try:
+        _eh.archive.search = lambda q, n=8, sources=None: [{"n": 1, "title": q[5:], "provider": "wikimedia"}] if q.startswith("File:") else []
+        _eh.archive.full = lambda c: "x.jpg"
+        _eh.category_files = lambda name: ["File:Gandikota gorge.jpg", "File:Gandikota named.jpg", "File:Other town.jpg"] if name == "Gandikota" else []
+        _cp = _eh._pool({"topic": "Gandikota", "beats": [{"shots": [{"search": "File:Gandikota named.jpg"}]}]}, set())
+    finally:
+        _eh.archive.search, _eh.archive.full, _eh.category_files = _s0, _f0, _c0
+    if _cp != [("File:Gandikota gorge.jpg", 1, "Gandikota gorge.jpg")]:
+        bad.append(f"enhance._pool finds no photos when the Commons search gives nothing: {_cp}")
     from . import prompts as _pr   # 2026-12-30: temples stood under a space telescope, the prompt itself named them
     _sf = {k: "x" for k in ("subject", "moment", "people", "weather", "light", "camera", "grade", "details")}
     if "temple" in _pr.still({**_sf, "setting": "deep space beside a small red star"}).lower() or "gopuram" not in _pr.still({**_sf, "setting": "a village"}):
