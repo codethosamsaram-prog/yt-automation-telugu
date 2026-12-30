@@ -1,14 +1,6 @@
 [
  {
   "at": "2026-12-30T14:39+05:30",
-  "file": "boards/queue/lepakshi.json",
-  "branch": "claude/openings-not-alike",
-  "sha": "c6906cd8186b4fd05caa40cdc4a7ce509b1ff3d7",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:39+05:30",
   "file": "boards/queue/palace-treasure-on-the-run.json",
   "branch": "claude/openings-not-alike",
   "sha": "913f7483cc0a6a2b4a5a8a3e1095726c1d9f5afa",
@@ -323,6 +315,14 @@
   "file": "boards/queue/crueler-than-hitler.json",
   "branch": "claude/trusting-heisenberg-5qzzl8",
   "sha": "cb54de66da25ffce78c38c40e082822c34d0296b",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T18:36+05:30",
+  "file": "boards/queue/alien-planet-k2-18b.json",
+  "branch": "claude/planet-two-pictures",
+  "sha": "614c028be27c917d1d67bce33292f5c5911c1cc1",
   "result": "merged",
   "problems": []
  }
