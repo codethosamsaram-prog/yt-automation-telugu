@@ -324,9 +324,9 @@
  },
  {
   "at": "2026-12-30T15:31+05:30",
-  "file": "boards/queue/mangalyaan-sleeping-engine.json",
-  "branch": "claude/mangalyaan-burn-minutes",
-  "sha": "ad2530d53ab9b4e0bec8261ca7a4d15817a10b96",
+  "file": "boards/queue/lepakshi.json",
+  "branch": "claude/lepakshi-pillar-count",
+  "sha": "a1420a9453284bc8f7ab0ca20666cb9c6c17c534",
   "result": "merged",
   "problems": []
  }
