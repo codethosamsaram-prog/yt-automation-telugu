@@ -112,6 +112,9 @@ def new_items(items: list[dict], videos: dict[str, dict], boards: dict[str, dict
         if r["status"] != "published" or not r.get("run"):
             continue
         for s in b.get("more_shorts") or []:
+            # more than half of it is already a daily Short of this video: the same scene twice (lost-chandrayaan-1, 30 Dec 2026)
+            if any(2 * (min(s["to"], x["to"]) - max(s["from"], x["from"]) + 1) > s["to"] - s["from"] + 1 for x in b.get("shorts") or []):
+                continue
             if hook(s["title"]) in have or not 0 <= s["from"] <= s["to"] < len(b["beats"]) or s["to"] - s["from"] > 12:
                 continue
             have.add(hook(s["title"]))
