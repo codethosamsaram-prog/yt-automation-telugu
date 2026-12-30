@@ -1,14 +1,6 @@
 [
  {
   "at": "2026-12-30T14:39+05:30",
-  "file": "boards/queue/pataliputra-greek-guest.json",
-  "branch": "claude/openings-not-alike",
-  "sha": "1868c66e633b941807457869c47234b59e112775",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:39+05:30",
   "file": "boards/queue/temples-under-sand.json",
   "branch": "claude/openings-not-alike",
   "sha": "34f211d3432453b5185c562f7ee939ef386f0e24",
@@ -325,5 +317,15 @@
   "sha": "8d7ce4c678ea812a40006e5c4d83543fe30e286e",
   "result": "merged",
   "problems": []
+ },
+ {
+  "at": "2026-12-30T18:49+05:30",
+  "file": "boards/queue/alien-planet-k2-18b.json",
+  "branch": "claude/planet-real-transit",
+  "sha": "afe344e1e070e9f36a4c9dc8758ecda8f3a23810",
+  "result": "refused",
+  "problems": [
+   "INVALID: schema: beats.10.search: String should have at most 80 characters"
+  ]
  }
 ]
