@@ -109,13 +109,18 @@ def has_share(board: dict) -> bool:
     return any(b.get("cta") and "వాట్సాప్" in b["narration"] for b in board["beats"])
 
 
+def _moments(board: dict) -> list[dict]:
+    """Daily and extra Shorts: both count beats (until 2026-12-30 the extra ones stayed behind and began 3 lines too early)."""
+    return (board.get("shorts") or []) + (board.get("more_shorts") or [])
+
+
 def _add(board: dict, at: int, new: list[dict]) -> None:
     """Puts beats in, and moves everything that counts beats. Clips keep their id through `seed_beat`."""
     beats, n = board["beats"], len(new)
     for i, b in enumerate(beats[at:], at):
         b.setdefault("seed_beat", i)
     beats[at:at] = new
-    for s in board.get("shorts") or []:
+    for s in _moments(board):
         if s["from"] >= at:
             s["from"], s["to"] = s["from"] + n, s["to"] + n
     for c in board.get("claims") or []:
@@ -144,7 +149,7 @@ def place(board: dict, target: float = 0.55) -> int:
         at = sum(words[:i]) / total
         if beats[i].get("chapter") == beats[i - 1].get("chapter") or not 0.4 <= at <= 0.7:
             continue
-        if any(s["from"] < i <= s["to"] for s in board.get("shorts") or []):
+        if any(s["from"] < i <= s["to"] for s in _moments(board)):
             continue
         if best is None or abs(at - target) < abs(best[0] - target):
             best = (at, i)
@@ -161,7 +166,7 @@ def insert(board: dict, before: int | None = None) -> int | None:
     at = place(board) if before is None else before
     if not 0 < at < len(beats):
         raise ValueError(f"--before {at} is out of range")
-    if any(s["from"] < at <= s["to"] for s in board.get("shorts") or []):
+    if any(s["from"] < at <= s["to"] for s in _moments(board)):
         raise ValueError(f"beat {at} is inside a Short")
     cat = ALIAS.get(board.get("category", ""), board.get("category", ""))
     order = sorted(FIELDS, key=lambda f: f[0] != cat)[:4]         # this video's own field is named first
