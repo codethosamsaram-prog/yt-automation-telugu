@@ -1,9 +1,9 @@
 {
  "board": "one-call-60-lakh",
  "topic": "Nagarwala case 1971: the Rs 60 lakh phone call",
- "at": "20261230-1057",
- "run": "52720144535",
- "commit": "347b0c444725ded50e1422579856f515b29916a4",
+ "at": "20261230-1218",
+ "run": "52737469873",
+ "commit": "60380d505b3674ccdc62a20c1a5683d0684b5c8b",
  "score": 73.0,
  "metrics": {
   "T1": {
@@ -16,7 +16,7 @@
   },
   "T3": {
    "pass": true,
-   "median_shot_s": 2.87,
+   "median_shot_s": 2.93,
    "long_share": 0.02
   },
   "T4": {
@@ -41,7 +41,7 @@
   },
   "T7": {
    "pass": false,
-   "real_share": 0.222
+   "real_share": 0.176
   },
   "T8": {
    "pass": true,
@@ -61,56 +61,34 @@
   "T11": {
    "pass": false,
    "polish": 6.0,
-   "bad_frames": 4
+   "bad_frames": 2
   },
   "T12": {
    "pass": false,
-   "score": 4.0
+   "score": 5.0
   }
  },
  "gaps": [
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 32: Visual mismatch; outdoor jungle scene does not fit financial fraud narrative.",
-   "evidence": {
-    "frame": 4,
-    "beat": 32
-   },
-   "next_step": "Change prompt to vintage money exchange or street handover.",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "beat 87: Irrelevant imagery; tree roots do not match MP speech context.",
-   "evidence": {
-    "frame": 11,
-    "beat": 87
-   },
-   "next_step": "Use prompt depicting Parliament or official testimony.",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
-  },
-  {
-   "target": "T11",
-   "severity": "high",
-   "gap": "beat 111: Anachronism; modern smartphone visible on desk in 1971 scene.",
+   "gap": "beat 111: Modern smartphone present in 1971 scene.",
    "evidence": {
     "frame": 14,
     "beat": 111
    },
-   "next_step": "Remove smartphone from prompt; keep only vintage rotary phone.",
+   "next_step": "Remove smartphone from prompt; enforce period accuracy.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 119: Tone disconnect; modern tourists ruin documentary mood.",
+   "gap": "beat 119: Modern tourist attire clashes with documentary aesthetic.",
    "evidence": {
     "frame": 15,
     "beat": 119
    },
-   "next_step": "Replace image with historical archive graphic or channel outro visual.",
+   "next_step": "Replace prompt with vintage Indian archival scene or studio desk.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
@@ -121,20 +99,20 @@
     {
      "frame": 0,
      "ok": true,
-     "problem": "None",
-     "fix": "None"
+     "problem": "None.",
+     "fix": "None."
     },
     {
      "frame": 1,
      "ok": true,
-     "problem": "None",
-     "fix": "None"
+     "problem": "None.",
+     "fix": "None."
     },
     {
      "frame": 2,
      "ok": true,
-     "problem": "None",
-     "fix": "None"
+     "problem": "None.",
+     "fix": "None."
     }
    ],
    "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
@@ -143,22 +121,22 @@
   {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 4.0/10: Too much visual clutter and competing text elements make it hard to read at 160px.; Telugu text is very small and poorly visible against the red banner.; Lacks one clear focal point and strong eerie visual hook.",
+   "gap": "thumbnail 5.0/10: Too cluttered with multiple text badges, polaroids, and competing visuals.; Telugu text is small, fragmented, and unreadable at 160px width.; Lacks a single prominent focal point due to visual noise.",
    "evidence": [
-    "Too much visual clutter and competing text elements make it hard to read at 160px.",
-    "Telugu text is very small and poorly visible against the red banner.",
-    "Lacks one clear focal point and strong eerie visual hook."
+    "Too cluttered with multiple text badges, polaroids, and competing visuals.",
+    "Telugu text is small, fragmented, and unreadable at 160px width.",
+    "Lacks a single prominent focal point due to visual noise."
    ],
-   "next_step": "Remove the polaroid insets and extra English text. Feature one central subject with large, high-contrast Telugu text.",
+   "next_step": "Remove the polaroids and extra English text boxes. Make the phone larger and feature 1-2 lines of large, high-contrast Telugu text.",
    "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
   },
   {
    "target": "T7",
    "severity": "medium",
-   "gap": "real photos 22% of shots (target 30-55%)",
+   "gap": "real photos 18% of shots (target 30-55%)",
    "evidence": {
     "pass": false,
-    "real_share": 0.222
+    "real_share": 0.176
    },
    "next_step": "writer: pick more/fewer archive shots",
    "where": "CLAUDE.md, research/build_*_board.py"
@@ -189,8 +167,8 @@
   }
  ],
  "next_steps": [
-  "Change prompt to vintage money exchange or street handover.",
-  "Use prompt depicting Parliament or official testimony.",
-  "Remove smartphone from prompt; keep only vintage rotary phone."
+  "Remove smartphone from prompt; enforce period accuracy.",
+  "Replace prompt with vintage Indian archival scene or studio desk.",
+  "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)"
  ]
 }

@@ -1,0 +1,174 @@
+{
+ "board": "one-call-60-lakh",
+ "topic": "Nagarwala case 1971: the Rs 60 lakh phone call",
+ "at": "20261230-1218",
+ "run": "52737469873",
+ "commit": "60380d505b3674ccdc62a20c1a5683d0684b5c8b",
+ "score": 73.0,
+ "metrics": {
+  "T1": {
+   "pass": true,
+   "failed": []
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 637
+  },
+  "T3": {
+   "pass": true,
+   "median_shot_s": 2.93,
+   "long_share": 0.02
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 12.7,
+   "first_chapter_s": 42.2
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 9,
+   "planned": 119
+  },
+  "T13": {
+   "pass": false,
+   "real_videos": 6,
+   "target": 10
+  },
+  "T7": {
+   "pass": false,
+   "real_share": 0.176
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 19,
+   "longest_gap_beats": 10
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.347,
+   "back_to_back": 2
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 7,
+   "longest_s": 125
+  },
+  "T11": {
+   "pass": false,
+   "polish": 6.0,
+   "bad_frames": 2
+  },
+  "T12": {
+   "pass": false,
+   "score": 5.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 111: Modern smartphone present in 1971 scene.",
+   "evidence": {
+    "frame": 14,
+    "beat": 111
+   },
+   "next_step": "Remove smartphone from prompt; enforce period accuracy.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 119: Modern tourist attire clashes with documentary aesthetic.",
+   "evidence": {
+    "frame": 15,
+    "beat": 119
+   },
+   "next_step": "Replace prompt with vintage Indian archival scene or studio desk.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "visual polish 6.0/10 (target 8+)",
+   "evidence": [
+    {
+     "frame": 0,
+     "ok": true,
+     "problem": "None.",
+     "fix": "None."
+    },
+    {
+     "frame": 1,
+     "ok": true,
+     "problem": "None.",
+     "fix": "None."
+    },
+    {
+     "frame": 2,
+     "ok": true,
+     "problem": "None.",
+     "fix": "None."
+    }
+   ],
+   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
+   "where": "ytauto/prompts.py, motion/"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 5.0/10: Too cluttered with multiple text badges, polaroids, and competing visuals.; Telugu text is small, fragmented, and unreadable at 160px width.; Lacks a single prominent focal point due to visual noise.",
+   "evidence": [
+    "Too cluttered with multiple text badges, polaroids, and competing visuals.",
+    "Telugu text is small, fragmented, and unreadable at 160px width.",
+    "Lacks a single prominent focal point due to visual noise."
+   ],
+   "next_step": "Remove the polaroids and extra English text boxes. Make the phone larger and feature 1-2 lines of large, high-contrast Telugu text.",
+   "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T7",
+   "severity": "medium",
+   "gap": "real photos 18% of shots (target 30-55%)",
+   "evidence": {
+    "pass": false,
+    "real_share": 0.176
+   },
+   "next_step": "writer: pick more/fewer archive shots",
+   "where": "CLAUDE.md, research/build_*_board.py"
+  },
+  {
+   "target": "T13",
+   "severity": "medium",
+   "gap": "only 6 real video clips (target 10+)",
+   "evidence": {
+    "pass": false,
+    "real_videos": 6,
+    "target": 10
+   },
+   "next_step": "writer: 6-12 footage shots; check footage-check workflow / Commons + Pixabay",
+   "where": "ytauto/enhance.py footage_shots, ytauto/footage.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 35% of story beats, 2 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.347,
+    "back_to_back": 2
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "Remove smartphone from prompt; enforce period accuracy.",
+  "Replace prompt with vintage Indian archival scene or studio desk.",
+  "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)"
+ ]
+}
