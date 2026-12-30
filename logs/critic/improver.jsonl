@@ -94,3 +94,4 @@
 {"at": "20261230-0733", "branch": "improve/20261230-note-is-a-topic", "result": "merged", "change": "owner's typed note is a topic (30 Dec: 'aliens planet' was dropped silently); strongest waiting Shorts first; K2-18b brief", "selfcheck_tail": ""}
 {"at": "20261230-0735", "branch": "improve/20261230-no-repeated-shorts", "result": "merged", "change": "extra Shorts never repeat a daily one; growth log: Shorts at the same age", "selfcheck_tail": ""}
 {"at": "20261230-0834", "branch": "improve/2026-12-30-extra-shorts-after-ask", "result": "merged", "change": "fix(cta): the subscribe request moves the extra Shorts too; no Short may run over it", "selfcheck_tail": ""}
+{"at": "20261230-0838", "branch": "improve/2026-12-30-k2-18b-open-sources", "result": "merged", "change": "chore(research): open copies of two papers the publisher hides from GitHub", "selfcheck_tail": ""}
