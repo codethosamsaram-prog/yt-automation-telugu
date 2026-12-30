@@ -498,6 +498,8 @@ def main() -> int:
     _o = {"x": ["నమ్మడం కష్టమే... రండి, కలిసి చూద్దాం."]}
     if len(writer.same_opening(["ఒక రాజు కథ.", "నమ్మడం కష్టమే. కొత్త మాట ఇది."], _o)) != 1 or writer.same_opening(["ఒక రాజు కథ ఇది.", "రండి."], _o):
         bad.append("writer.same_opening: misses a repeated opening line, or flags a new one")
+    if writer.extra_short_problems(["మన చంద్రయాన్ మాయమైంది.", "అది దొరికిందా?"], 0, 1) or len(writer.extra_short_problems(["ఇంకోసారి అదే జరిగింది.", "మాట " * 120], 0, 1)) != 2:
+        bad.append("writer.extra_short_problems: misses a vague or too long extra Short, or flags a good one")
     _lg = lambda w, **k: {"shots": [{"still": {"subject": w}, "clip": {"t0": "a flame sways"}, **k}]}   # noqa: E731
     if len(writer.lingam_clips([_lg("a dark stone linga"), _lg("a Shivalingam"), _lg("lingering smoke"), _lg("a linga", clip_from="photo"), {"shots": [{"still": {"subject": "a linga"}}]}])) != 2:
         bad.append("writer.lingam_clips: misses an AI lingam in a clip, or flags a photo, a still or another word")
