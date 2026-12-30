@@ -1,37 +1,5 @@
 [
  {
-  "at": "2026-12-30T15:24+05:30",
-  "file": "boards/queue/after-world-war-3.json",
-  "branch": "claude/trusting-heisenberg-g71kt3",
-  "sha": "083b959e40ae56eb82cbf2ee2fd22805b302b7a6",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T15:24+05:30",
-  "file": "boards/queue/ramappa.json",
-  "branch": "claude/trusting-heisenberg-g71kt3",
-  "sha": "3cd8efda32049cd41f79446840cdb51ef4c0ccee",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T15:31+05:30",
-  "file": "boards/queue/lepakshi.json",
-  "branch": "claude/lepakshi-pillar-count",
-  "sha": "a1420a9453284bc8f7ab0ca20666cb9c6c17c534",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T16:39+05:30",
-  "file": "boards/queue/alien-planet-k2-18b.json",
-  "branch": "claude/planet-telescope-pictures",
-  "sha": "9ffea3fac7d74b867d89c302135867b420d43544",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-30T18:28+05:30",
   "file": "boards/queue/temples-under-sand.json",
   "branch": "claude/sand-three-pictures",
@@ -330,6 +298,44 @@
   "file": "boards/queue/slv3-fall-and-rise.json",
   "branch": "claude/short-endings-2",
   "sha": "14681b7d9075659147fa56194f0ce504aaf0ce20",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T01:12+05:30",
+  "file": "boards/queue/indus-silent-cities.json",
+  "branch": "claude/short-endings-2",
+  "sha": "b4e3ea0d47cd9887e470d2c26f8675b5921d9f8c",
+  "result": "refused",
+  "problems": [
+   "1 quotes do not stand word for word on their pages (python research/quote_check.py indus-silent-cities)"
+  ]
+ },
+ {
+  "at": "2026-12-31T01:13+05:30",
+  "file": "boards/queue/mangalyaan-sleeping-engine.json",
+  "branch": "claude/short-endings-2",
+  "sha": "f8bc9fe309be2e265589eaeb441e6e2fd6f92c9f",
+  "result": "refused",
+  "problems": [
+   "3 quotes do not stand word for word on their pages (python research/quote_check.py mangalyaan-sleeping-engine)"
+  ]
+ },
+ {
+  "at": "2026-12-31T01:14+05:30",
+  "file": "boards/queue/nalanda-lost-library.json",
+  "branch": "claude/short-endings-2",
+  "sha": "9f2bf17eb320f68f7709d65c1a889612ed4d055c",
+  "result": "refused",
+  "problems": [
+   "4 quotes do not stand word for word on their pages (python research/quote_check.py nalanda-lost-library)"
+  ]
+ },
+ {
+  "at": "2026-12-31T01:15+05:30",
+  "file": "boards/queue/no-sleep-11-days.json",
+  "branch": "claude/short-endings-2",
+  "sha": "d8a040025b78ed240fdecfc81ec7822815c5d186",
   "result": "merged",
   "problems": []
  }
