@@ -387,10 +387,10 @@ b.beat("f0", "ఈ క్యాంపస్ పేరు ఇండియా ద�
        [b.film("ocean waves sailing ship", P["s10"])])
 b.beat("f1", "సుమత్రా దీవిని ఏలిన బాలపుత్రదేవుడు అనే రాజు, ఇక్కడ ఒక విహారం కట్టించాడు.",
        "Sumathra dheevini elina Baalaputhradhevudu ane raaju, ikkada oka vihaaram kattinchaadu.", 4,
-       scene=geomap([([85.4439, 25.1367], "Nalanda", 0.4), ([101.4, -0.6], "Sumatra", 1.6)], [([101.4, -0.6], [85.4439, 25.1367], 2.2)]), search=P["plate"])
-b.beat("f2", "ఆ విహారం ఖర్చుల కోసం, ఐదు ఊళ్ళ ఆదాయం ఇచ్చారు. ఆ రాగి రేకు ఇదే.",
-       "Aa vihaaram kharchula kosam, aidhu oolla aadhaayam ichchaaru. Aa raagi reku idhe.", 4,
-       [b.photo(P["plate"])], callout="5", callout_sub="ఊళ్ళు")
+       scene=geomap([([85.4439, 25.1367], "Nalanda", 0.4), ([101.4, -0.6], "Sumatra", 1.6)], [([101.4, -0.6], [85.4439, 25.1367], 2.2)]), search=P["s15"])
+b.beat("f2", "ఆ విహారం ఖర్చుల కోసం, ఐదు ఊళ్ళ ఆదాయం కూడా రాసిచ్చారు.",
+       "Aa vihaaram kharchula kosam, aidhu oolla aadhaayam kooda raasichchaaru.", 4,
+       [b.photo(P["mon7"])], callout="5", callout_sub="ఊళ్ళు")
 b.beat("f3", "అంటే పన్నెండు వందల ఏళ్ళ క్రితమే, ఇంటర్నేషనల్ క్యాంపస్. దిమ్మతిరిగే నిజం.",
        "Ante pannendu vandhala ella krithame, international campus. Dhimmathirige nijam.", 4,
        [b.photo(P["m5c"])])
@@ -402,9 +402,9 @@ b.beat("f4", "ఇంకో కథ కూడా ఉంది. నాగార్�
 b.beat("f5", "కానీ ఆ మాటకి ప్రూఫ్ చాలా తక్కువ అని, చరిత్రకారులే రాస్తున్నారు.",
        "Kaani aa maataki proof chaala thakkuva ani, charithrakaarule raasthunnaaru.", 4,
        [b.photo(P["s15"])])
-b.beat("f6", "షువాన్‌జాంగ్ ఇక్కడ రెండు మూడేళ్ళు చదివాడు. ఇత్సింగ్ అయితే పదేళ్ళు ఉన్నాడు.",
-       "Xuanzang ikkada rendu moodellu chadhivaadu. Itsing ayithe padhellu unnaadu.", 4,
-       scene=split(P["in1"], "XUANZANG: 2-3 YEARS", P["m5c"], "YIJING: 10 YEARS"), search=P["in1"])
+b.beat("f6", "షువాన్‌జాంగ్ ఇక్కడ ఏళ్ళ తరబడి చదివాడు. ఇత్సింగ్ అయితే పదేళ్ళు ఉన్నాడు.",
+       "Xuanzang ikkada ella tharabadi chadhivaadu. Itsing ayithe padhellu unnaadu.", 4,
+       scene=split(P["in1"], "XUANZANG", P["m5c"], "YIJING: 10 YEARS"), search=P["in1"])
 b.beat("f7", "చదువు అయిపోయాక ఒకటే ప్రశ్న. ఈ జ్ఞానం అంతా ఇంటికి ఎలా మోసుకెళ్ళాలి?",
        "Chadhuvu ayipoyaaka okate prashna. Ee gnaanam anthaa intiki elaa mosukellaali?", 4,
        [b.ai("bundles of palm-leaf books wrapped in red cloth and tied with cord, stacked on a brick floor beside a bamboo backpack",
@@ -463,8 +463,8 @@ b.beat("r9", "వాటిలో డెబ్బై నాలుగు పుస
        [b.ai("an old monk's hand writing Chinese brush strokes on a long paper scroll beside an open palm-leaf book, close up",
              "the long work of translation", "an ink stone, a brush, a palm-leaf book held open with a stone", cam="tight close-up, 85 mm lens, shallow depth of field",
              **{**CELL, "setting": "a quiet Chinese monastery study room of the 7th century, a low wooden desk"})], callout="74", callout_sub="అనువాదాలు")
-b.beat("r10", "ఈ ట్విస్ట్ గుర్తుపెట్టుకోండి. నలంద పుస్తకాల్లో కొన్ని, నలంద బయటే బతికాయి.",
-       "Ee twist gurthupettukondi. Nalanda pusthakaallo konni, Nalanda bayate bathikaayi.", 4,
+b.beat("r10", "ఈ ట్విస్ట్ గుర్తుపెట్టుకోండి. ఇక్కడ నేర్చుకున్న జ్ఞానంలో కొంత, నలంద బయటే బతికింది.",
+       "Ee twist gurthupettukondi. Ikkada nerchukunna gnaanamlo kontha, Nalanda bayate bathikindhi.", 4,
        [b.photo(P["museum"])])
 b.beat("r11", "ఇలాంటి యాత్రికుల రాతల వల్లే, మనకి ఇప్పుడు నలంద గురించి ఇంత తెలుసు.",
        "Ilaanti yaathrikula raathala valle, manaki ippudu Nalanda gurinchi intha thelusu.", 4,
@@ -730,7 +730,7 @@ claims = [
       "t21", "legend", [SIYUKI_T, SCROLL], "For a period of a thousand years it will flourish still"),
     C("Nalanda carried on organized teaching over an uninterrupted period of about 800 years and is the most ancient university of the Indian subcontinent (UNESCO).",
       "t22 u8", "fact", [UNESCO, EMBASSY, DOSSIER, SCROLL], "received patronage of local rulers and foreign kings for unbroken period of 800 years"),
-    C("Balaputradeva, king of Suvarnadvipa (Sumatra), had a vihara built at Nalanda and the revenue of five villages was granted for it (copper plate of Devapala, 9th century).",
+    C("Balaputradeva, king of Suvarnadvipa (Sumatra), had a vihara built at Nalanda and the revenue of five villages was granted for it (9th century).",
       "f0 f1 f2 f3", "fact", [DOSSIER, SCROLL], "Balaputradeva of Suvarnadvipa who enabled the construction of a vihara"),
     C("Nagarjuna was said to have taught at Nalanda, but evidence for this is scant.",
       "f4 f5", "legend", [SCROLL], "was said to have taught here in the second century CE (though evidence for this is scant)"),

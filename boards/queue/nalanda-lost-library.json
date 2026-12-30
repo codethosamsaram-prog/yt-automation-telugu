@@ -382,7 +382,7 @@
    "quote": "received patronage of local rulers and foreign kings for unbroken period of 800 years"
   },
   {
-   "claim": "Balaputradeva, king of Suvarnadvipa (Sumatra), had a vihara built at Nalanda and the revenue of five villages was granted for it (copper plate of Devapala, 9th century).",
+   "claim": "Balaputradeva, king of Suvarnadvipa (Sumatra), had a vihara built at Nalanda and the revenue of five villages was granted for it (9th century).",
    "beats": [
     60,
     61,
@@ -2268,7 +2268,7 @@
    "narration": "సుమత్రా దీవిని ఏలిన బాలపుత్రదేవుడు అనే రాజు, ఇక్కడ ఒక విహారం కట్టించాడు.",
    "narration_roman": "Sumathra dheevini elina Baalaputhradhevudu ane raaju, ikkada oka vihaaram kattinchaadu.",
    "chapter": 4,
-   "search": "File:Nalanda Inscription of Devapāla Obverse.jpg",
+   "search": "File:Nalanda Mahavihara Archaeological Site 15.jpg",
    "visual_type": "ai_image",
    "visual": "map graphic scene",
    "scene": {
@@ -2321,15 +2321,15 @@
    }
   },
   {
-   "narration": "ఆ విహారం ఖర్చుల కోసం, ఐదు ఊళ్ళ ఆదాయం ఇచ్చారు. ఆ రాగి రేకు ఇదే.",
-   "narration_roman": "Aa vihaaram kharchula kosam, aidhu oolla aadhaayam ichchaaru. Aa raagi reku idhe.",
+   "narration": "ఆ విహారం ఖర్చుల కోసం, ఐదు ఊళ్ళ ఆదాయం కూడా రాసిచ్చారు.",
+   "narration_roman": "Aa vihaaram kharchula kosam, aidhu oolla aadhaayam kooda raasichchaaru.",
    "chapter": 4,
-   "search": "File:Nalanda Inscription of Devapāla Obverse.jpg",
+   "search": "File:Monasteries - Nalanda Mahavihara (7).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Nalanda Inscription of Devapāla Obverse.jpg",
+   "visual": "real archive picture: File:Monasteries - Nalanda Mahavihara (7).jpg",
    "shots": [
     {
-     "search": "File:Nalanda Inscription of Devapāla Obverse.jpg",
+     "search": "File:Monasteries - Nalanda Mahavihara (7).jpg",
      "sources": [
       "wikimedia"
      ],
@@ -2399,8 +2399,8 @@
    ]
   },
   {
-   "narration": "షువాన్‌జాంగ్ ఇక్కడ రెండు మూడేళ్ళు చదివాడు. ఇత్సింగ్ అయితే పదేళ్ళు ఉన్నాడు.",
-   "narration_roman": "Xuanzang ikkada rendu moodellu chadhivaadu. Itsing ayithe padhellu unnaadu.",
+   "narration": "షువాన్‌జాంగ్ ఇక్కడ ఏళ్ళ తరబడి చదివాడు. ఇత్సింగ్ అయితే పదేళ్ళు ఉన్నాడు.",
+   "narration_roman": "Xuanzang ikkada ella tharabadi chadhivaadu. Itsing ayithe padhellu unnaadu.",
    "chapter": 4,
    "search": "File:Inside Monasteries - Nalanda Mahavihara (1).jpg",
    "visual_type": "ai_image",
@@ -2410,7 +2410,7 @@
     "split": {
      "left": {
       "search": "File:Inside Monasteries - Nalanda Mahavihara (1).jpg",
-      "label": "XUANZANG: 2-3 YEARS"
+      "label": "XUANZANG"
      },
      "right": {
       "search": "File:Monastery 5 - Nalanda Mahavihara (8).jpg",
@@ -2899,8 +2899,8 @@
    "seed_beat": 77
   },
   {
-   "narration": "ఈ ట్విస్ట్ గుర్తుపెట్టుకోండి. నలంద పుస్తకాల్లో కొన్ని, నలంద బయటే బతికాయి.",
-   "narration_roman": "Ee twist gurthupettukondi. Nalanda pusthakaallo konni, Nalanda bayate bathikaayi.",
+   "narration": "ఈ ట్విస్ట్ గుర్తుపెట్టుకోండి. ఇక్కడ నేర్చుకున్న జ్ఞానంలో కొంత, నలంద బయటే బతికింది.",
+   "narration_roman": "Ee twist gurthupettukondi. Ikkada nerchukunna gnaanamlo kontha, Nalanda bayate bathikindhi.",
    "chapter": 4,
    "search": "File:Archaeological Museum Nalanda.jpg",
    "visual_type": "ai_image",
