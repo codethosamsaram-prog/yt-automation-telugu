@@ -479,6 +479,16 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     if "telugu" not in board["title"].lower():   # people search "<name> telugu" (2026-12-23)
         board["warnings"].append('title: put the word "Telugu" in its English half, that is how people search')
     board["warnings"] += spoken_problems([b["narration"] for b in board["beats"]])
+    # the thumbnail question must belong to the title's hook (critic T12, gandikota 2026-12-30: "ఎలా పడింది?" over a title about
+    # statues that do not melt = 4/10 "completely mismatches"). Warning only; shares a Telugu word stem with the title's Telugu half.
+    td = board.get("thumbnail_design")
+    if td:
+        stop = {"ఎలా", "ఏంటి", "ఎందుకు", "నిజంగా", "అసలు", "కూడా", "అంటే"}
+        stems = lambda t: {w[:4] for w in re.findall(r"[\u0C00-\u0C7F]+", t) if len(w) >= 4 and w not in stop}
+        lab = td.label if hasattr(td, "label") else td.get("label", "")
+        if stems(lab) and not stems(lab) & stems(board["title"].split("|")[0]):
+            board["warnings"].append(f"thumbnail label {lab!r} shares no word with the title's hook: the picture must ask the same "
+                                     "question the title asks (critic T12 rated a mismatch 4/10)")
     # "టైమ్ ప్రకారం" sounds like "according to the time": a board citing TIME must say "టైమ్ మేగజైన్" (2026-12-29)
     if any("time.com/" in s for c in board.get("claims") or [] for s in c.get("sources") or []):
         bare = [i for i, b in enumerate(board["beats"])
