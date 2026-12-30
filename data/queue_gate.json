@@ -1,15 +1,5 @@
 [
  {
-  "at": "2026-12-30T09:24+05:30",
-  "file": "boards/queue/indus-silent-cities.json",
-  "branch": "claude/trusting-heisenberg-8qbiuj",
-  "sha": "45587ff890c41654553db1c65957b5d61eccafed",
-  "result": "refused",
-  "problems": [
-   "2 quotes do not stand word for word on their pages (python research/quote_check.py indus-silent-cities)"
-  ]
- },
- {
   "at": "2026-12-30T09:31+05:30",
   "file": "boards/queue/indus-silent-cities.json",
   "branch": "claude/trusting-heisenberg-8qbiuj",
@@ -320,17 +310,25 @@
  },
  {
   "at": "2026-12-30T15:15+05:30",
-  "file": "boards/queue/lost-chandrayaan-1.json",
-  "branch": "claude/shorts-no-repeat",
-  "sha": "5aae1839b5dee2c6b8e7360ea5edf938899eca2e",
+  "file": "boards/queue/ashwatthama.json",
+  "branch": "claude/older-three",
+  "sha": "2443fce591991ef431983c3fe189dce2e635b08a",
   "result": "merged",
   "problems": []
  },
  {
   "at": "2026-12-30T15:16+05:30",
-  "file": "boards/queue/pataliputra-greek-guest.json",
-  "branch": "claude/shorts-no-repeat",
-  "sha": "e9b78706a17be8f56950eb87e82005bc091bbe66",
+  "file": "boards/queue/betaal-heads.json",
+  "branch": "claude/older-three",
+  "sha": "016f62a6ec3fcd775d45a344e88b171d615d7831",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T15:17+05:30",
+  "file": "boards/queue/padmanabhaswamy.json",
+  "branch": "claude/older-three",
+  "sha": "e02bf45498ba1bd16bb8bea2690ef517d11be59c",
   "result": "merged",
   "problems": []
  }
