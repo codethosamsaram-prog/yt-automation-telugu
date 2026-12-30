@@ -138,9 +138,11 @@ def main() -> int:
     if _rp.for_owner("- `For the owner:` do A\n**For the owner:** do B\n`For the manager`: C\nwords For the owner: no", ["do B"]) != ["do A"]:
         bad.append("report.for_owner loses or repeats an idea")
     from ytauto import cta as _cta        # owner 2026-12-25: ask people to share it in their stories; nothing else may move
-    _bd = {"topic": "t", "beats": [{"narration": f"n{i}", "chapter": 0} for i in range(6)], "shorts": [{"from": 4, "to": 5}], "claims": [{"beats": [1, 4]}]}
+    _bd = {"topic": "t", "beats": [{"narration": f"n{i}", "chapter": 0} for i in range(6)], "shorts": [{"from": 4, "to": 5}],
+           "more_shorts": [{"from": 0, "to": 1}, {"from": 3, "to": 4}], "claims": [{"beats": [1, 4]}]}
     _bd["beats"][2]["cta"] = True
-    if _cta.share(_bd) != 3 or _cta.share(_bd) is not None or _bd["shorts"] != [{"from": 5, "to": 6}] or _bd["claims"][0]["beats"] != [1, 5] \
+    if _cta.share(_bd) != 3 or _cta.share(_bd) is not None or _bd["shorts"] != [{"from": 5, "to": 6}] \
+            or _bd["more_shorts"] != [{"from": 0, "to": 1}, {"from": 4, "to": 5}] or _bd["claims"][0]["beats"] != [1, 5] \
             or _bd["beats"][5]["seed_beat"] != 4 or not _cta.has_share(_bd):
         bad.append("cta.share: the share line is missing, doubled, or moves a Short, a proof or a clip")
     from ytauto import problems as _pb   # owner 2026-12-25: what needs Claude goes to the cloud Claude, not to him
