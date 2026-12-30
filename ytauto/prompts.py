@@ -63,8 +63,20 @@ def land_avoid(s: dict) -> str:
     return f", {INDIA_LAND}"
 
 
+# Planet K2-18b, 2026-12-30: the space telescope and a far star stood above Indian temple towers, because AVOID names
+# temples and gopurams and this picture model draws what it reads. In space nothing of that is named. Stills only (clip ids).
+_IN_SPACE = __import__("re").compile(r"\b(black|deep|outer|empty) space\b|\b(earth|lunar|mars) orbit\b|\bground of a small comet\b", 2)
+AVOID_SPACE = "any text, logo or watermark, CGI or cartoon look, underexposed muddy shadows"
+ONLY_SPACE = "FRAME: the subject alone, empty black sky behind it from edge to edge."
+
+
+def in_space(s: dict) -> bool:
+    return bool(_IN_SPACE.search(str(s.get("setting", ""))))
+
+
 def still(s: dict) -> str:
     extra = (f", {s['avoid']}" if s.get("avoid") else "") + period_avoid(s) + land_avoid(s)
+    space = in_space(s)
     return "\n".join([
         f"SUBJECT: {s['subject']}.",
         f"MOMENT: {s['moment']}.",
@@ -74,9 +86,9 @@ def still(s: dict) -> str:
         f"LIGHT: {s['light']}.",
         f"CAMERA: {s['camera']}.",
         f"COLOUR GRADE: {s['grade']}.",
-        f"DETAILS: {s['details']}.",
+        f"DETAILS: {s['details']}." + (f" {ONLY_SPACE}" if space else ""),
         STYLE_IMG,
-        f"AVOID: {AVOID}{extra}.",
+        f"AVOID: {AVOID_SPACE if space else AVOID}{extra}.",
     ])
 
 
