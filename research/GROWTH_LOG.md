@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-30 15:35 (a Short that says Mangalyaan still orbits; a Short title that says more than the video)
+- Found: Shorts bring most followers (20 of 26 in 28 days). Mangalyaan's first-Mars Short ended on "now it goes round Mars every three days", but contact was lost in 2022, and it asked nothing. A Short title said an Indian "bought the East India Company"; the script says he bought the name.
+- Changed: beat 101 is in the past tense and that Short now ends on the next line, "how long did it live?" (both narration lines); the other Short's title says "bought the name". Clips and prompts unchanged.
+- Will see: no correction in the comments, and share watched of the Mars Short against the other waiting Shorts once public. Small numbers, a hint only.
+- Looked at: search words of the waiting titles against YouTube's suggestions (nearly all typed; nothing typed for Lal Bihari or the Forbidden City, and no better name found). Waiting Shorts' first lines: nothing worth another change.
+
 ## 2026-12-30 14:50 (waiting stories that open alike; the hour of a Short)
 - Found: "hard to believe... come" stood in the first lines of five waiting stories and of the 1971 call, and "come, let us look together" in three. The owner's rule is a different warm line in every video.
 - Changed: six waiting scripts have their own line now, and the writer warns when two waiting scripts open with the same sentence (`writer.same_opening`). Titles, pictures and the next two videos untouched.
