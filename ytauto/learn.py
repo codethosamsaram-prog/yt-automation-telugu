@@ -95,7 +95,7 @@ def features(r: dict, boards: list[dict], history: list[dict]) -> dict:
             if not s and b.get("thumbnail_design"):
                 from .thumb_v3 import TEST_FROM, first_style
                 # the test compares the videos of the test only: older ones had other voices, openings and hours
-                if b.get("_day", "") >= TEST_FROM:
+                if b.get("_day", "") >= TEST_FROM and not b["thumbnail_design"].get("few_words"):   # that layout is outside the test
                     out["thumbnail"] = first_style(b["_day"])
             h = next((h for h in reversed(history) if h.get("topic") == b.get("topic") and h.get("music")), None)
             if h:

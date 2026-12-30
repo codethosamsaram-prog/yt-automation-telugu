@@ -545,7 +545,9 @@ def main() -> int:
     _o = {"x": ["నమ్మడం కష్టమే... రండి, కలిసి చూద్దాం."]}
     if len(writer.same_opening(["ఒక రాజు కథ.", "నమ్మడం కష్టమే. కొత్త మాట ఇది."], _o)) != 1 or writer.same_opening(["ఒక రాజు కథ ఇది.", "రండి."], _o):
         bad.append("writer.same_opening: misses a repeated opening line, or flags a new one")
-    if writer.extra_short_problems(["మన చంద్రయాన్ మాయమైంది.", "అది దొరికిందా?"], 0, 1) or len(writer.extra_short_problems(["ఇంకోసారి అదే జరిగింది.", "మాట " * 120], 0, 1)) != 2:
+    if not any("finished line" in x for x in writer.extra_short_problems(["మన చంద్రయాన్ మాయమైంది.", "అది దొరికింది."], 0, 1)):
+        bad.append("writer.extra_short_problems: an extra Short without a closing question passes")
+    if writer.extra_short_problems(["మన చంద్రయాన్ మాయమైంది.", "అది దొరికిందా?"], 0, 1) or len(writer.extra_short_problems(["ఇంకోసారి అదే జరిగింది.", "మాట " * 120 + "?"], 0, 1)) != 2:
         bad.append("writer.extra_short_problems: misses a vague or too long extra Short, or flags a good one")
     if (any(writer.VAGUE_START.match(x) or writer.DATE_START.match(x) for x in ("ఈ రోజు కూడా ఎవరైనా ఫోన్ చేస్తే, ఆగండి.", "ఓడిపోయిన టీమే మళ్ళీ కూర్చుంది."))
             or not writer.VAGUE_START.match("ఈ గుడి చాలా పాతది.") or not writer.DATE_START.match("రెండు వేల మూడు, మే పది.")):
@@ -620,6 +622,9 @@ def main() -> int:
     if analytics.sum_reach(rr, by_source=True) != {"k": {"home_impressions": 400, "home_ctr": 4.5, "suggested_impressions": 7000, "suggested_ctr": 1.0}} \
             or analytics.sum_reach(rr, {"k": "20261223"}, True):
         bad.append("analytics.sum_reach mixes home page clicks with other places")
+    le = thumb_v3.lean({"few_words": True, "big": [["X", "white"]], "label": "q", "chips": [["1", "A"]], "tag": "T", "photos": [{"a": 1}, {"a": 2}]})
+    if le["chips"] or le["tag"] or le["photos"] != [{"a": 1}] or thumb_v3.lean({"chips": [1]}) != {"chips": [1]}:
+        bad.append("thumb_v3.lean must keep one photo and drop chips and tag, only with few_words")
     cl = thumb_v3.clean({"big": [["X", "white"]], "label": "q", "chips": [["1", "A"]], "tag": "T", "photos": [{}]})
     if cl["chips"] or cl["tag"] or cl["photos"] or cl["label"] != "q":
         bad.append("thumb_v3.clean must drop the small print and keep the question")
