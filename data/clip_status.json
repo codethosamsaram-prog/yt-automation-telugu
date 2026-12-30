@@ -85,6 +85,13 @@
    "pct": 0,
    "ready": false
   },
+  "boards/queue/north-korea-punishments.json": {
+   "board_id": "north-korea-punishments",
+   "done": 0,
+   "total": 8,
+   "pct": 0,
+   "ready": false
+  },
   "boards/queue/padmanabhaswamy.json": {
    "board_id": "padmanabhaswamy",
    "done": 0,
