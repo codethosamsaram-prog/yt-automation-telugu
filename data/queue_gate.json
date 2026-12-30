@@ -1,13 +1,5 @@
 [
  {
-  "at": "2026-12-30T18:42+05:30",
-  "file": "boards/queue/alien-planet-k2-18b.json",
-  "branch": "claude/planet-small-dot",
-  "sha": "8d7ce4c678ea812a40006e5c4d83543fe30e286e",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-30T18:49+05:30",
   "file": "boards/queue/alien-planet-k2-18b.json",
   "branch": "claude/planet-real-transit",
@@ -336,6 +328,14 @@
   "file": "boards/queue/nalanda-lost-library.json",
   "branch": "claude/short-endings-2",
   "sha": "bbbb10e212425a3f13f7cafcf454b9bf50fe928e",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-31T03:25+05:30",
+  "file": "boards/queue/humans-vanish.json",
+  "branch": "claude/trusting-heisenberg-csmopn",
+  "sha": "b4d95a82444afb149a7e01facc044fe5e393acd4",
   "result": "merged",
   "problems": []
  }
