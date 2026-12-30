@@ -143,7 +143,6 @@
   {
    "claim": "An inventory of Kallara B has not been prepared; it was to be prepared only after an express direction of the court.",
    "beats": [
-    123,
     129
    ],
    "status": "fact",
@@ -661,7 +660,7 @@
    "quote": "As the primary object of the inventory is to ascertain what is available and not disposal or sale, there is no need to have a valuation."
   },
   {
-   "claim": "Security was raised: commandos posted at the gates, round-the-clock guard.",
+   "claim": "After the treasure was found, security was raised: police and commandos were posted at the temple.",
    "beats": [
     94
    ],
@@ -670,7 +669,7 @@
     "https://api.sci.gov.in/supremecourt/2011/10179/10179_2011_32_1501_22898_Judgement_13-Jul-2020.pdf",
     "https://www.thehindu.com/news/cities/Thiruvananthapuram/fivetier-security-system-for-padmanabhaswamy-temple/article2496807.ece"
    ],
-   "quote": "The temple will be guarded round-the-clock. Commandos have been posted to guard the gates."
+   "quote": "The Government has already stepped up security of the temple after discovery of the treasures by deploying police personnel and commandos."
   },
   {
    "claim": "An Expert Committee led by the Director General of the National Museum was set up and asked whether it was necessary to open Kallara B.",
@@ -722,11 +721,11 @@
    "status": "legend",
    "sources": [
     "https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/sree-padmanabhaswamy-temple",
-    "https://www.indiatvnews.com/news/india/opening-temple-vault-could-invite-deity-039-s-wrath-sc-told-9154.html",
+    "https://www.oneindia.com/2011/07/15/travancore-scion-puts-fear-of-god-on-supreme-court-aid0113.html",
     "https://www.tribuneindia.com/news/nation/sc-upholds-shebait-rights-of-travancore-royal-family-in-administration-of-sree-padmanabhaswamy-temple-112338",
     "https://www.deccanherald.com/india/kerala/mystery-over-treasure-trove-of-padmanabhaswamy-temples-b-vault-resurfaces-3672666"
    ],
-   "quote": "the sign of the ‘serpent' visible at the entrance indicates that it is not auspicious to open it"
+   "quote": "Opening without conducting deva prasnam will be contrary to the age old religious custom and practise."
   },
   {
    "claim": "Petitioner Sundararajan, 70, died in July 2011 after a fever; many believed it was divine wrath, his family said it was illness.",
@@ -800,6 +799,19 @@
     "https://www.thenewsminute.com/article/sc-upholds-travancore-royal-familys-admin-rights-over-sree-padmanabhaswamy-temple-128515"
    ],
    "quote": "The Supreme Court on Monday upheld the Shebait rights of the Travancore royal family in the administration of Shree Padmanabhaswamy Temple in Kerala."
+  },
+  {
+   "claim": "The Supreme Court left the question of opening Vault B to the temple's committees (2020); in August 2025 the state government's representative raised opening it again at a meeting of the Advisory and Administrative Committees.",
+   "beats": [
+    123
+   ],
+   "status": "fact",
+   "sources": [
+    "https://www.onmanorama.com/news/kerala/2025/08/08/sree-padmanabhaswamy-temple-vault-b-open-demand.amp.html",
+    "https://api.sci.gov.in/supremecourt/2011/10179/10179_2011_32_1501_22898_Judgement_13-Jul-2020.pdf",
+    "https://www.newkerala.com/news/o/temple-tantri-asked-decide-opening-vault-sree-padmanabhaswamy-temple-739"
+   ],
+   "quote": "A demand to open Vault B of the Sree Padmanabhaswamy Temple, which is believed to contain priceless treasure, was raised during a meeting of the Temple Advisory Committee and the Temple Administrative Committee."
   }
  ],
  "beats": [
@@ -1508,8 +1520,8 @@
    }
   },
   {
-   "narration": "ఇప్పుడు గర్భగుడిలో ఉన్న ఆ విగ్రహం... ఏకంగా పద్దెనిమిది అడుగుల పొడవు!",
-   "narration_roman": "Ippudu garbhagudilo unna aa vigraham... ekangaa paddhenimidhi adugula podavu!",
+   "narration": "పద్మనాభస్వామి విగ్రహం... ఏకంగా పద్దెనిమిది అడుగుల పొడవు!",
+   "narration_roman": "Padmanabhaswamy vigraham... ekangaa paddhenimidhi adugula podavu!",
    "chapter": 1,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -2636,8 +2648,8 @@
    ]
   },
   {
-   "narration": "అసలు ఈ నేలమాళిగల కథ... బయటకు ఎలా వచ్చింది? ఒక్క మనిషి వల్ల!",
-   "narration_roman": "Asalu ee nelamaaligala katha... bayataku elaa vachchindhi? Okka manishi valla!",
+   "narration": "పద్మనాభస్వామి గుడి నేలమాళిగల కథ బయటకు ఎలా వచ్చింది? ఒక్క మనిషి వల్ల!",
+   "narration_roman": "Padmanabhaswamy gudi nelamaaligala katha bayataku elaa vachindhi? Okka manishi valla!",
    "chapter": 4,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -3601,8 +3613,8 @@
    "seed_beat": 90
   },
   {
-   "narration": "గుడి చుట్టూ కమాండోలు. గేట్ల దగ్గర ఇరవై నాలుగు గంటల కాపలా.",
-   "narration_roman": "Gudi chuttoo commandolu. Gaetla dhaggara iravai naalugu gantala kaapalaa.",
+   "narration": "గుడి చుట్టూ కమాండోలు. పోలీసుల కాపలా కూడా బాగా పెంచారు.",
+   "narration_roman": "Gudi chuttuu commandolu. Police la kaapalaa kudaa baagaa penchaaru.",
    "chapter": 5,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -4120,8 +4132,8 @@
    "seed_beat": 109
   },
   {
-   "narration": "కానీ ఇక్కడే అసలు ట్విస్ట్... ఒక ఆడిట్ రిపోర్టు వచ్చింది.",
-   "narration_roman": "Kaani ikkade asalu twist... oka audit report vachchindhi.",
+   "narration": "పద్మనాభస్వామి గుడి బి గదిని ముందే తెరిచారా? ఒక ఆడిట్ రిపోర్టు... కథని తిప్పేసింది.",
+   "narration_roman": "Padmanabhaswamy gudi B gadhini mundhe therichaaraa? Oka audit report... kathani thippesindhi.",
    "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -4295,8 +4307,8 @@
    "seed_beat": 116
   },
   {
-   "narration": "ట్వెంటీ ట్వెంటీ జులై థర్టీన్. సుప్రీం కోర్టు తుది తీర్పు ఇచ్చింది.",
-   "narration_roman": "Twenty twenty July thirteen. Supreme Court thudhi theerpu ichchindhi.",
+   "narration": "పద్మనాభస్వామి గుడి కేసులో, సుప్రీం కోర్టు తుది తీర్పు ఇచ్చింది. ట్వెంటీ ట్వెంటీ, జులై థర్టీన్.",
+   "narration_roman": "Padmanabhaswamy gudi case lo, Supreme Court thudhi theerpu ichindhi. Twenty twenty, July thirteen.",
    "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -4389,8 +4401,8 @@
    "seed_beat": 119
   },
   {
-   "narration": "బి గది లెక్కలు ఇంకా తయారు కాలేదని కోర్టు రికార్డుల్లోనే ఉంది.",
-   "narration_roman": "B gadhi lekkalu inkaa thayaaru kaaledhani Court recordullone undhi.",
+   "narration": "ట్వెంటీ ట్వెంటీ ఫైవ్ ఆగస్ట్‌లో, ఆ గది తెరవాలన్న మాట, గుడి కమిటీల మీటింగ్‌లో మళ్ళీ లేచింది.",
+   "narration_roman": "Twenty twenty five August lo, aa gadhi theravaalanna maata, gudi committeela meeting lo mallii lechindhi.",
    "chapter": 7,
    "search": "Padmanabhaswamy Temple Thiruvananthapuram",
    "visual_type": "ai_image",
@@ -4798,22 +4810,26 @@
   {
    "from": 49,
    "to": 52,
-   "title": "నిధి గదిలో నాగుపాములు! | The cobras in the temple vault (1933)"
+   "title": "నిధి గదిలో నాగుపాములు! | Padmanabhaswamy Vault Cobras Telugu",
+   "comment": "ఆ పాములే నిధికి కాపలానా? మీరేమంటారు?"
   },
   {
    "from": 30,
    "to": 37,
-   "title": "రాజ్యాన్నే దేవుడికి ఇచ్చిన రాజు! | The king who gave his kingdom to God"
+   "title": "రాజ్యాన్నే దేవుడికి ఇచ్చిన రాజు! | Marthanda Varma Story Telugu",
+   "comment": "తన రాజ్యం మొత్తం దేవుడికి ఇచ్చిన రాజు గురించి మీకు ముందే తెలుసా?"
   },
   {
    "from": 80,
    "to": 89,
-   "title": "ఆ గదుల్లో ఏం దొరికింది? | What was inside the five vaults"
+   "title": "ఆ గదుల్లో ఏం దొరికింది? | Padmanabhaswamy Treasure Telugu",
+   "comment": "ఆ సంపద ఎవరికి చెందాలి అని మీ అభిప్రాయం?"
   },
   {
    "from": 102,
    "to": 109,
-   "title": "ఆ తలుపు ఎందుకు తెరవరు? | Why Vault B stays shut"
+   "title": "ఆ తలుపు ఎందుకు తెరవరు? | Vault B Mystery Telugu",
+   "comment": "ఆ తలుపు తెరవాలా, మూసే ఉంచాలా?"
   }
  ],
  "thumbnail_design": {
@@ -4855,5 +4871,31 @@
    }
   ]
  },
- "search_te": "పద్మనాభస్వామి గుడి, బి గది రహస్యం"
+ "search_te": "పద్మనాభస్వామి గుడి, బి గది రహస్యం",
+ "more_shorts": [
+  {
+   "from": 24,
+   "to": 29,
+   "title": "విగ్రహం లోపల 12,008 రాళ్ళు! | Padmanabhaswamy Idol Telugu",
+   "comment": "ఈ విగ్రహాన్ని మూడు ద్వారాల్లోంచి మీరు దర్శించుకున్నారా?"
+  },
+  {
+   "from": 62,
+   "to": 69,
+   "title": "ఒక్క మనిషి వల్ల బయటపడ్డ నిధి! | Padmanabhaswamy Case Telugu",
+   "comment": "ఆయన కేసు వేయడం సరైనదే అంటారా?"
+  },
+  {
+   "from": 113,
+   "to": 118,
+   "title": "ఆ గదిని ముందే తెరిచారా?! | Vault B Audit Report Telugu",
+   "comment": "ఆ రిపోర్టు నిజమే అని మీకు అనిపిస్తుందా?"
+  },
+  {
+   "from": 120,
+   "to": 124,
+   "title": "బి గది మీద చివరి మాట ఎవరిది? | Vault B Supreme Court Telugu",
+   "comment": "ఆ నిర్ణయం ఎవరు తీసుకోవాలి? కమిటీనా, పూజారులా, భక్తులా?"
+  }
+ ]
 }

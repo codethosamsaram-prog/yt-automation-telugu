@@ -207,7 +207,7 @@
     "https://archive.org/details/in.ernet.dli.2015.38725",
     "https://archive.org/download/in.ernet.dli.2015.38725/2015.38725.Ocean-Of-Story--Vol-6_djvu.txt"
    ],
-   "quote": "He places the hero of the Vetala tales in Pratishthana on the banks of the Godavari ... and so was probably connected with the Andhras (or Telugus), who under Satakarni had pushed northwards from their capital, Pratishthana"
+   "quote": "and so was probably connected with the Andhras (or Telugus)"
   },
   {
    "claim": "The Vetala tales were first translated from Sanskrit into Braj-bhasha (by Surati Misar, under orders from Jai Singh of Jaipur), then into Hindi as the Baital Pachisi, and also into Bengali, Kannada, Telugu, Tamil and other languages.",
@@ -221,7 +221,7 @@
     "https://www.gutenberg.org/ebooks/2400",
     "https://archive.org/download/in.ernet.dli.2015.38725/2015.38725.Ocean-Of-Story--Vol-6_djvu.txt"
    ],
-   "quote": "The first translation from the Sanskrit was into Braj-bhasha ... made by Surati Misar, under orders from Jai Singh Sawai, Raja of Jaipur ... There are also translations in Bengali, Kanarese, Telugu, Gujarati, Tamil, Marathi"
+   "quote": "There are also translations in Bengali, Kanarese, Telugu, Gujarati, Tamil, Marathi, and other vernaculars."
   },
   {
    "claim": "Penzer describes the Vetala of Hindu fiction as a mischievous, 'sporting' goblin who admires bravery, by no means an exact counterpart of the East European blood-sucking vampire.",
@@ -334,7 +334,7 @@
     "https://archive.org/details/in.ernet.dli.2015.38725",
     "https://archive.org/download/in.ernet.dli.2015.38725/2015.38725.Ocean-Of-Story--Vol-6_djvu.txt"
    ],
-   "quote": "after fastening his own head by his hair to the chain of the bell, he cut it off with the sword"
+   "quote": "he took from her inner shrine, which was empty of worshippers, a sword which had been long ago offered to her by some pilgrims"
   },
   {
    "claim": "In the story Madanasundari reproaches the goddess (who occupies half the body of Shiva) and asks that the two be her husband and brother in all future births.",
@@ -364,7 +364,7 @@
     "https://archive.org/details/in.ernet.dli.2015.38725",
     "https://archive.org/download/in.ernet.dli.2015.38725/2015.38725.Ocean-Of-Story--Vol-6_djvu.txt"
    ],
-   "quote": "Do not act rashly, my daughter! I am pleased with the exceeding courage which thou hast displayed"
+   "quote": "join the heads of thy husband and thy brother to their bodies, and by virtue of my favour they shall both rise up alive"
   },
   {
    "claim": "In Burton's Vikram and the Vampire the heads are cut off by forest robbers and the wife revives the men with the husband's thread and mantra; the Baital argues the wife belongs to the body, not the head; Penzer says Burton's work was not a translation but a very free adaptation.",
@@ -1484,8 +1484,8 @@
    }
   },
   {
-   "narration": "రాజు చెట్టెక్కి తాడు తెంచాడు. శవం కింద పడగానే, బాధగా అరిచింది!",
-   "narration_roman": "Raaju chettekki thaadu thenchaadu. Shavam kinda padagaane, baadhagaa arichindhi!",
+   "narration": "విక్రమ్ రాజు చెట్టెక్కి, శవం తాడు తెంచాడు. అది కింద పడగానే, బాధగా అరిచింది!",
+   "narration_roman": "Vikram raaju chettekki, savam taadu tenchaadu. Adi kinda padagaane, baadhagaa arichindi!",
    "chapter": 1,
    "search": "Indian miniature painting goddess",
    "visual_type": "ai_image",
@@ -4112,8 +4112,8 @@
    "seed_beat": 126
   },
   {
-   "narration": "ఆ సన్యాసి నిన్ను బలి ఇవ్వాలనుకుంటున్నాడు! అతనికి కావాల్సింది విద్యాధరుల సామ్రాజ్యం.",
-   "narration_roman": "Aa sanyaasi ninnu bali ivvaalanukuntunnaadu! Athaniki kaavaalsindhi Vidhyaadharula saamraajyam.",
+   "narration": "భేతాళుడు హెచ్చరించాడు. ఆ సన్యాసి నిన్ను బలి ఇస్తాడు రాజా! అతనికి కావాల్సింది విద్యాధరుల సామ్రాజ్యం.",
+   "narration_roman": "Bhetaaludu heccharinchaadu. Aa sanyaasi ninnu bali istaadu raajaa! Atanki kaavaalsindi Vidyaadharula saamraajyam.",
    "chapter": 6,
    "search": "Indian miniature painting goddess",
    "visual_type": "ai_image",
@@ -4485,22 +4485,26 @@
   {
    "from": 23,
    "to": 30,
-   "title": "పండులో రత్నం... పదేళ్ళ రహస్యం! | The jewel in the fruit"
+   "title": "పండులో రత్నం... పదేళ్ళ రహస్యం! | Vikram Betaal Telugu Story",
+   "comment": "పదేళ్ళు రోజూ పండు ఇచ్చిన సన్యాసికి ఏం కావాలనుకుంటున్నారు?"
   },
   {
    "from": 72,
    "to": 81,
-   "title": "దేవి వరం... ఒక్క పొరపాటు! | The swapped heads"
+   "title": "దేవి వరం... ఒక్క పొరపాటు! | Vikram Betaal Swapped Heads Telugu",
+   "comment": "ఇప్పుడు ఆమె భర్త ఎవరు? తల ఉన్నవాడా, శరీరం ఉన్నవాడా?"
   },
   {
    "from": 86,
    "to": 93,
-   "title": "భర్త ఎవరు? రాజు జవాబు! | Vikram's answer"
+   "title": "భర్త ఎవరు? రాజు జవాబు! | Vikram Betaal Answer Telugu",
+   "comment": "రాజు జవాబు మీకు సరైనదే అనిపించిందా?"
   },
   {
    "from": 122,
    "to": 129,
-   "title": "రాజు జవాబు చెప్పలేని ప్రశ్న! | The riddle Vikram couldn't answer"
+   "title": "రాజు జవాబు చెప్పలేని ప్రశ్న! | Vikram Betaal Last Riddle Telugu",
+   "comment": "ఈ చిక్కు ప్రశ్నకి మీ దగ్గర జవాబు ఉందా?"
   }
  ],
  "thumbnail_design": {
@@ -4542,5 +4546,25 @@
    }
   ]
  },
- "search_te": "విక్రమ్ బేతాళ్ కథ, మారిన తలలు"
+ "search_te": "విక్రమ్ బేతాళ్ కథ, మారిన తలలు",
+ "more_shorts": [
+  {
+   "from": 35,
+   "to": 41,
+   "title": "నవ్విన శవం! | Vikram Betaal Story Telugu",
+   "comment": "ఆ రాత్రి మీరుంటే పారిపోయేవాళ్ళా?"
+  },
+  {
+   "from": 112,
+   "to": 119,
+   "title": "తలలు మారిన నాటకం! | Hayavadana Girish Karnad Telugu",
+   "comment": "మనిషి అంటే తలా, శరీరమా? మీ మాట ఏంటి?"
+  },
+  {
+   "from": 130,
+   "to": 136,
+   "title": "సన్యాసి ఉచ్చు... రాజు తెలివి! | Vikram Betaal Climax Telugu",
+   "comment": "రాజు వేసిన ఆ ప్లాన్ మీకు నచ్చిందా?"
+  }
+ ]
 }
