@@ -57,6 +57,13 @@
    "pct": 0,
    "ready": false
   },
+  "boards/queue/humans-vanish.json": {
+   "board_id": "humans-vanish",
+   "done": 0,
+   "total": 10,
+   "pct": 0,
+   "ready": false
+  },
   "boards/queue/indus-silent-cities.json": {
    "board_id": "indus-silent-cities",
    "done": 0,
