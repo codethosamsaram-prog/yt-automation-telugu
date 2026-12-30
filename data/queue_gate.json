@@ -1,13 +1,5 @@
 [
  {
-  "at": "2026-12-30T09:31+05:30",
-  "file": "boards/queue/indus-silent-cities.json",
-  "branch": "claude/trusting-heisenberg-8qbiuj",
-  "sha": "22176af37c5d0c5c0d89f165b8032e31ae85c70a",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-30T12:22+05:30",
   "file": "boards/queue/lepakshi.json",
   "branch": "claude/trusting-heisenberg-j9pz8o",
@@ -329,6 +321,14 @@
   "file": "boards/queue/padmanabhaswamy.json",
   "branch": "claude/older-three",
   "sha": "e02bf45498ba1bd16bb8bea2690ef517d11be59c",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T15:20+05:30",
+  "file": "boards/queue/yaganti.json",
+  "branch": "claude/yaganti-two-lines",
+  "sha": "3826c501e317eba4bbb908fcdf4d433708f448e6",
   "result": "merged",
   "problems": []
  }
