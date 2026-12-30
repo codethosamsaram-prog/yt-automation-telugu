@@ -65,7 +65,7 @@
  "description": [
   "నంద్యాల జిల్లా యాగంటి ఉమామహేశ్వర స్వామి గుడిలోని నంది పెరుగుతోందని భక్తుల నమ్మకం. కలియుగం చివర్లో రాతి నంది కదులుతుందన్న కాలజ్ఞానం జోస్యం కూడా ఉంది. ఈ నమ్మకాలని నమ్మకాలుగానే చెప్పాం, రికార్డుల్లో ఏముందో చూపించాం.",
   "రెండు వేల ఇరవై ఒకటిలో నంది మండపం దూలం విరిగింది, అక్రమ బ్లాస్టింగ్‌లే కారణమని ఏ ఎస్ ఐ అధికారులు అన్నారు, కాదని ఇంకో టీమ్ రాసింది. గుడి వయసు మీద భిన్నాభిప్రాయాలు, లోయలోని రాతి బొమ్మలు, పక్కనే జ్వాలాపురంలో డెబ్బై నాలుగు వేల ఏళ్ళ నాటి టోబా బూడిద కథ కూడా ఈ వీడియోలో.",
-  "Does the Nandi of the Yaganti Uma Maheswara temple (Banaganapalle, Nandyal district, Andhra Pradesh) really grow? We tell the growth and the Kalagnanam prophecy as beliefs and check the records: the district's undated size, no published ASI growth measurement, the stone beam above the Nandi that broke in January 2021, the disputed age of the temple, the Yaganti valley rock art and the Toba super-eruption ash at Jwalapuram. Strongest sources: Rajya Sabha answers on centrally protected monuments (2007, 2008); Nandyal district, Govt. of AP; A Manual of the Kurnool District (1886); Boivin et al., Man in India 91 (2011); Petraglia et al., Science 317 (2007); The Hindu (27 Jan 2021)."
+  "Does the Nandi of the Yaganti Uma Maheswara temple (Banaganapalle, Nandyal district, Andhra Pradesh) really grow? We tell the growth and the Kalagnanam prophecy as beliefs and check the records: the district's undated size, no published ASI growth measurement, the stone beam above the Nandi that broke in January 2021, the disputed age of the temple, the Yaganti valley rock art and the Toba super-eruption ash at Jwalapuram. Strongest sources: Rajya Sabha answers on centrally protected monuments (2007, 2008); Hand Book of Statistics, Nandyal District; A Manual of the Kurnool District (1886); Boivin et al., Man in India 91 (2011); Petraglia et al., Science 317 (2007); The Hindu (27 Jan 2021)."
  ],
  "tags": [
   "Yaganti temple",
@@ -94,12 +94,8 @@
  ],
  "sources": [
   {
-   "title": "Nandyal District, Govt. of Andhra Pradesh: Places of Interest",
-   "url": "https://nandyal.ap.gov.in/places-of-interest"
-  },
-  {
    "title": "Hand Book of Statistics, Nandyal District 2019-20 (Chief Planning Officer)",
-   "url": "https://archive.org/details/district-handbook-of-statistics"
+   "url": "https://archive.org/download/district-handbook-of-statistics/ap-district-handbook-of-statistics/nandyal-2022040474_djvu.txt"
   },
   {
    "title": "Incredible India (Ministry of Tourism): A journey through Kurnool's spiritual sites",
@@ -130,8 +126,16 @@
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/yaganti-temple-mandapam-beam-breaks/article33670664.ece"
   },
   {
-   "title": "The New Indian Express (27 Jan 2021): Cracks appear on stone pillar beam of Yaganti temple",
-   "url": "https://www.newindianexpress.com/states/andhra-pradesh/2021/Jan/27/cracks-appear-on-stone-pillar-beam-of-yaganti-umamaheswara-swamy-templein-kurnool-district-2255557.html"
+   "title": "Deccan Chronicle (29 Jan 2021): Mining blasts did not damage Yaganti temple, says report",
+   "url": "https://www.deccanchronicle.com/nation/in-other-news/290121/mining-blasts-did-not-damage-yaganti-temple-says-report.html"
+  },
+  {
+   "title": "Deccan Chronicle (15 May 2025): Belum Caves, India's second-longest caves attract thousands",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/belum-caves-indias-second-longest-caves-attract-thousands-1879122"
+  },
+  {
+   "title": "Veerabrahmendra: the Precursor of Kalki (book, archive.org)",
+   "url": "https://archive.org/stream/Sanari-visweswara-swamy-Kalagnam/Veerabrahmendra-the-Precursor-of-Kalki%20%281%29_djvu.txt"
   }
  ],
  "comment": "నంది పెరుగుతోందని మీరు నమ్ముతారా? లేక ఎవరైనా ప్రతీ ఏడాది కొలవాలా? కామెంట్‌లో చెప్పండి.",
@@ -147,12 +151,11 @@
    ],
    "status": "fact",
    "sources": [
-    "https://nandyal.ap.gov.in/places-of-interest",
-    "https://archive.org/details/district-handbook-of-statistics",
+    "https://archive.org/download/district-handbook-of-statistics/ap-district-handbook-of-statistics/nandyal-2022040474_djvu.txt",
     "https://www.thehindu.com/news/national/andhra-pradesh/janardhan-reddy-performs-bhumi-puja-for-508-crore-pilgrim-facilities-at-yaganti-temple/article70853762.ece",
     "https://archive.org/details/in.ernet.dli.2015.279408"
    ],
-   "quote": "Yaganti lies at a distance of 11 Kms from Banganapally and 74 Kms from Nandyal situated admists natural scenery with caves and water falls around."
+   "quote": "Yaganti distance of 11Kms. from Banganapalli and 58 Kms from Nandyal situated admits natural scenery with caves and waterfalls around."
   },
   {
    "claim": "The presiding deity, Uma Maheswara, is a single-stone idol of Shiva and Parvati together, worshipped as an idol rather than a linga.",
@@ -168,7 +171,6 @@
    "status": "fact",
    "sources": [
     "https://www.incredibleindia.gov.in/en/andhra-pradesh/kurnool/a-journey-through-kurnools-spiritual-sites",
-    "https://nandyal.ap.gov.in/places-of-interest",
     "https://archive.org/details/dli.calcutta.06868"
    ],
    "quote": "worship is conducted in the form of an idol rather than the traditional Shiva Linga."
@@ -200,7 +202,6 @@
    "status": "fact",
    "sources": [
     "https://archive.org/details/in.ernet.dli.2015.279408",
-    "https://nandyal.ap.gov.in/places-of-interest",
     "https://www.incredibleindia.gov.in/en/andhra-pradesh/kurnool/a-journey-through-kurnools-spiritual-sites"
    ],
    "quote": "where a permanent spring rushes from the hills irrigating a fine garden of mango, cocoanut, and other fruit trees."
@@ -241,13 +242,12 @@
    "sources": [
     "https://www.incredibleindia.gov.in/en/andhra-pradesh/kurnool/a-journey-through-kurnools-spiritual-sites",
     "https://archive.org/details/dli.calcutta.06868",
-    "https://www.thehindu.com/news/national/andhra-pradesh/yaganti-temple-mandapam-beam-breaks/article33670664.ece",
-    "https://www.newindianexpress.com/states/andhra-pradesh/2021/Jan/27/cracks-appear-on-stone-pillar-beam-of-yaganti-umamaheswara-swamy-templein-kurnool-district-2255557.html"
+    "https://www.thehindu.com/news/national/andhra-pradesh/yaganti-temple-mandapam-beam-breaks/article33670664.ece"
    ],
    "quote": "some miscreants kept conducting blasts for illegal mining which was impacting the 15th century structure."
   },
   {
-   "claim": "The hills around Yaganti are limestone with natural caves; the Belum Caves in the same district were made known in 1982, are 3,229 m long and are called the second largest natural caves of the subcontinent by the district.",
+   "claim": "The hills around Yaganti are limestone with natural caves; the Belum Caves in the same district are 3,229 m long, called the second largest natural caves of the subcontinent; first recorded by Robert Bruce Foote in 1884, they were explored and mapped in the 1980s (the district says 'made known in 1982').",
    "beats": [
     28,
     29,
@@ -256,14 +256,14 @@
    ],
    "status": "fact",
    "sources": [
-    "https://nandyal.ap.gov.in/places-of-interest",
-    "https://archive.org/details/district-handbook-of-statistics",
+    "https://archive.org/download/district-handbook-of-statistics/ap-district-handbook-of-statistics/nandyal-2022040474_djvu.txt",
+    "https://www.deccanchronicle.com/southern-states/andhra-pradesh/belum-caves-indias-second-longest-caves-attract-thousands-1879122",
     "https://archive.org/details/dli.calcutta.06868"
    ],
    "quote": "Belum Caves made known in 1982 and which are the second largest natural caves in Indian Sub Continent after Meghalaya Caves."
   },
   {
-   "claim": "Tradition, recorded by the district: Veera Brahmam lived in this area, wrote the Kalagnanam on palm leaves, was sheltered by Garimireddy Achamma and worked as a cowherd in her house.",
+   "claim": "Tradition, told in his life story: Veera Brahmam wrote the Kalagnanam on palm leaves, came to Banaganapalle, was sheltered by Garima Reddy Achchamma and looked after her cows.",
    "beats": [
     47,
     48,
@@ -272,11 +272,9 @@
    ],
    "status": "legend",
    "sources": [
-    "https://nandyal.ap.gov.in/places-of-interest",
-    "https://archive.org/stream/Sanari-visweswara-swamy-Kalagnam/Veerabrahmendra-the-Precursor-of-Kalki%20%281%29_djvu.txt",
-    "https://archive.org/details/district-handbook-of-statistics"
+    "https://archive.org/stream/Sanari-visweswara-swamy-Kalagnam/Veerabrahmendra-the-Precursor-of-Kalki%20%281%29_djvu.txt"
    ],
-   "quote": "He lived in this area written “Kalagnanam” on palm leaves."
+   "quote": "He was the author of a book called “Kalagyanam’, which was written on the leaves of a palm tree."
   },
   {
    "claim": "In his traditional life story, Veerabrahmendra took Achchamma to the Yaganti temple and, asked whether the Supreme is female or male, answered that it is beyond form and gender.",
@@ -289,8 +287,7 @@
    ],
    "status": "legend",
    "sources": [
-    "https://archive.org/stream/Sanari-visweswara-swamy-Kalagnam/Veerabrahmendra-the-Precursor-of-Kalki%20%281%29_djvu.txt",
-    "https://nandyal.ap.gov.in/places-of-interest"
+    "https://archive.org/stream/Sanari-visweswara-swamy-Kalagnam/Veerabrahmendra-the-Precursor-of-Kalki%20%281%29_djvu.txt"
    ],
    "quote": "In Yaganti village they entered the temple of Lord ‘Sri Yaganteswara’ and worshiped him for a while."
   },
@@ -320,7 +317,7 @@
    "quote": "And stone idol of Nandi would move, making a sound ' Katakata'"
   },
   {
-   "claim": "The district lists the Nandi as 15' x 10' x 8' (feet) with no date of measurement.",
+   "claim": "The district statistics handbook lists the Nandi as 15' x 10' x 8' (feet) with no date of measurement.",
    "beats": [
     60,
     61,
@@ -331,13 +328,13 @@
    ],
    "status": "fact",
    "sources": [
-    "https://nandyal.ap.gov.in/places-of-interest",
-    "https://archive.org/details/district-handbook-of-statistics"
+    "https://archive.org/download/district-handbook-of-statistics/ap-district-handbook-of-statistics/nandyal-2022040474_djvu.txt",
+    "https://www.thehindu.com/news/national/andhra-pradesh/yaganti-temple-mandapam-beam-breaks/article33670664.ece"
    ],
-   "quote": "The most striking scenic at this temple is huge Nandi of size of 15’ X 10’ X 8’."
+   "quote": "The most striking scenic at this temple is huge Nandi of size of 15’ X 10” X 8."
   },
   {
-   "claim": "The two district texts give different distances from Nandyal: 58 km (temple tourism page, statistics handbook) and 74 km (places of interest page).",
+   "claim": "The handbook's Yaganti paragraph is a visiting-places note: it gives 11 km from Banaganapalli and 58 km from Nandyal, the deity and the Nandi's size, but not who measured it or how.",
    "beats": [
     65,
     66,
@@ -345,11 +342,10 @@
    ],
    "status": "fact",
    "sources": [
-    "https://nandyal.ap.gov.in/places-of-interest",
-    "https://nandyal.ap.gov.in/temple-tourism/",
-    "https://archive.org/details/district-handbook-of-statistics"
+    "https://archive.org/download/district-handbook-of-statistics/ap-district-handbook-of-statistics/nandyal-2022040474_djvu.txt",
+    "https://www.thehindu.com/news/national/andhra-pradesh/janardhan-reddy-performs-bhumi-puja-for-508-crore-pilgrim-facilities-at-yaganti-temple/article70853762.ece"
    ],
-   "quote": "Yaganti lies at a distance of 11 Kms. From Banganapally and 58 Kms from Nandyal"
+   "quote": "Yaganti distance of 11Kms. from Banganapalli and 58 Kms from Nandyal situated admits natural scenery with caves and waterfalls around."
   },
   {
    "claim": "No published ASI measurement of the Nandi's growth was found; the ASI work on record is protection and chemical preservation.",
@@ -392,7 +388,6 @@
    "status": "fact",
    "sources": [
     "https://www.thehindu.com/news/national/andhra-pradesh/yaganti-temple-mandapam-beam-breaks/article33670664.ece",
-    "https://www.newindianexpress.com/states/andhra-pradesh/2021/Jan/27/cracks-appear-on-stone-pillar-beam-of-yaganti-umamaheswara-swamy-templein-kurnool-district-2255557.html",
     "https://www.deccanchronicle.com/nation/in-other-news/260121/blasting-damages-centuries-old-yaganti-temple.html",
     "https://archive.org/details/rsdebate.nic.in.35430"
    ],
@@ -414,14 +409,13 @@
    "status": "fact",
    "sources": [
     "https://www.thehindu.com/news/national/andhra-pradesh/yaganti-temple-mandapam-beam-breaks/article33670664.ece",
-    "https://www.newindianexpress.com/states/andhra-pradesh/2021/Jan/27/cracks-appear-on-stone-pillar-beam-of-yaganti-umamaheswara-swamy-templein-kurnool-district-2255557.html",
     "https://www.deccanchronicle.com/nation/in-other-news/260121/blasting-damages-centuries-old-yaganti-temple.html",
     "https://archive.org/details/rsdebate.nic.in.35430"
    ],
    "quote": "Mining and Geology Assistant Director Venugopal expressed concern at the illegal mining activity continuing though 12 of the leases for mosaic chips/ colour stones, were cancelled."
   },
   {
-   "claim": "The cause is disputed: the mines and geology deputy director said no mining was going on in that area, and a three-member official team later concluded the damage was not due to mining blasts, naming the weathering of the sedimentary stone as a possible reason; a conservation activist questioned that team.",
+   "claim": "The cause is disputed: a three-member official team concluded the damage was not due to mining blasts, naming the weathering of the sedimentary stone as a possible reason; a conservation activist questioned that team.",
    "beats": [
     99,
     100,
@@ -431,12 +425,11 @@
    ],
    "status": "disputed",
    "sources": [
-    "https://www.newindianexpress.com/states/andhra-pradesh/2021/Jan/27/cracks-appear-on-stone-pillar-beam-of-yaganti-umamaheswara-swamy-templein-kurnool-district-2255557.html",
-    "https://www.thehindu.com/news/national/andhra-pradesh/yaganti-temple-mandapam-beam-breaks/article33670664.ece",
     "https://www.deccanchronicle.com/nation/in-other-news/290121/mining-blasts-did-not-damage-yaganti-temple-says-report.html",
+    "https://www.thehindu.com/news/national/andhra-pradesh/yaganti-temple-mandapam-beam-breaks/article33670664.ece",
     "https://archive.org/details/rsdebate.nic.in.35430"
    ],
-   "quote": "However, deputy director of mines and geology department Rajasekhar said that there was no mining going in that area."
+   "quote": "A team formed by Superintendent of Police Dr. Kaginelli Fakkeerappa to go into the damage at Yaganti temple concluded that it was not due to mining blasts carried out in the area."
   },
   {
    "claim": "Maha Sivaratri at Yaganti in 2016 ran from March 6 to 10 with Dhwajarohanam, Kalyanotsavam, Nandikola Utsavam and Rathotsavam; the festival draws large crowds.",
@@ -454,7 +447,7 @@
    "status": "fact",
    "sources": [
     "https://www.thehindu.com/news/cities/Vijayawada/pilgrim-rush-peaks-in-major-temples/article8319171.ece",
-    "https://nandyal.ap.gov.in/places-of-interest"
+    "https://archive.org/download/district-handbook-of-statistics/ap-district-handbook-of-statistics/nandyal-2022040474_djvu.txt"
    ],
    "quote": "Maha Sivaratri festivities will be held at Sri Uma Maheswara Swamy temple at Yaganti in Kurnool district from March 6 to 10."
   },
@@ -1429,8 +1422,8 @@
    }
   },
   {
-   "narration": "మూడు వేల రెండు వందల ఇరవై తొమ్మిది మీటర్ల పొడవు. ఇండియాలో రెండో పెద్ద సహజ గుహలు అని జిల్లా సైట్ చెప్తుంది.",
-   "narration_roman": "Moodu vela rendu vandhala iravai thommidhi meetarla podavu. Indialo rendo peddha sahaja guhalu ani jillaa site chepthundhi.",
+   "narration": "మూడు వేల రెండు వందల ఇరవై తొమ్మిది మీటర్ల పొడవు. ఇండియాలో రెండో పెద్ద సహజ గుహలు అని జిల్లా హ్యాండ్‌బుక్ చెప్తుంది.",
+   "narration_roman": "Moodu vela rendu vandhala iravai thommidhi meetarla podavu. Indialo rendo peddha sahaja guhalu ani jillaa handbook chepthundhi.",
    "chapter": 1,
    "search": "Belum Caves S-AP-255",
    "visual_type": "ai_image",
@@ -1457,8 +1450,8 @@
    "callout_sub": "బెలూం గుహలు"
   },
   {
-   "narration": "వింత ఏంటంటే... పంతొమ్మిది వందల ఎనభై రెండు దాకా, బయటి ప్రపంచానికి వీటి గురించి తెలియదు!",
-   "narration_roman": "Vintha entante... panthommidhi vandhala enabhai rendu dhaakaa, bayati prapanchaaniki veeti gurinchi theliyadhu!",
+   "narration": "వింత ఏంటంటే... ఈ గుహల్ని పూర్తిగా తిరిగి, మ్యాప్ గీసింది పంతొమ్మిది వందల ఎనభైలలోనే!",
+   "narration_roman": "Vintha entante... ee guhalni poorthigaa thirigi, map geesindhi panthommidhi vandhala enabhailalone!",
    "chapter": 1,
    "search": "Belum Caves",
    "visual_type": "ai_image",
@@ -1916,8 +1909,8 @@
    ]
   },
   {
-   "narration": "కాలజ్ఞానం రాసిన స్వామి, ఇక్కడే తిరిగారు! వీరబ్రహ్మేంద్రస్వామి గురించి, జిల్లా సైట్ చెప్తోంది ఇదే.",
-   "narration_roman": "Kaalagnaanam raasina swaami, ikkade thirigaaru! Veerabrahmendraswami gurinchi, jillaa site chepthondhi idhe.",
+   "narration": "కాలజ్ఞానం రాసిన స్వామి, ఇక్కడే తిరిగారు! ఆయన జీవిత కథ పుస్తకం చెప్తోంది ఇదే.",
+   "narration_roman": "Kaalagnaanam raasina swaami, ikkade thirigaaru! Aayana jeevitha katha pusthakam chepthondhi idhe.",
    "chapter": 2,
    "search": "Veerabrahmendra Swamy Banaganapalle",
    "visual_type": "ai_image",
@@ -1925,15 +1918,15 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "Nandyal District, Govt. of Andhra Pradesh: Places of Interest",
-     "source": "https://nandyal.ap.gov.in/places-of-interest",
-     "headline": "BRAMHAM GARI MATAM",
+     "title": "Veerabrahmendra: the Precursor of Kalki (book, archive.org)",
+     "source": "https://archive.org/stream/Sanari-visweswara-swamy-Kalagnam/Veerabrahmendra-the-Precursor-of-Kalki%20%281%29_djvu.txt",
+     "headline": "KALAGNANAM",
      "paragraphs": [
-      "Veera Bramham is well known saint.in this region. He lived in this area written “Kalagnanam” on palm leaves.",
-      "Garimireddy Achamma has provided shelter to Veera Bramham and became his disciple. He worked as a Gopala in her house."
+      "He was the author of a book called “Kalagyanam’, which was written on the leaves of a palm tree.",
+      "Finally he reached a village named “Banagana Palle’."
      ],
      "highlight": [
-      "He lived in this area written “Kalagnanam” on palm leaves."
+      "He was the author of a book called “Kalagyanam’, which was written on the leaves of a palm tree."
      ]
     }
    }
@@ -2284,8 +2277,8 @@
    ]
   },
   {
-   "narration": "యాగంటి నంది సైజ్ ఎంత? నంద్యాల జిల్లా సైట్‌లో, ఒక్క లైన్‌లో కొలతలు ఉన్నాయి.",
-   "narration_roman": "Yaaganti Nandi size entha? Nandhyaala jillaa site lo, okka line lo kolathalu unnaayi.",
+   "narration": "యాగంటి నంది సైజ్ ఎంత? జిల్లా గవర్నమెంట్ పుస్తకంలో, ఒక్క లైన్‌లో కొలతలు ఉన్నాయి.",
+   "narration_roman": "Yaaganti Nandi size entha? Jillaa Government pusthakamlo, okka line lo kolathalu unnaayi.",
    "chapter": 3,
    "search": "Yaganti Nandi",
    "visual_type": "ai_image",
@@ -2293,11 +2286,11 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "Nandyal District, Govt. of Andhra Pradesh: Places of Interest",
-     "source": "https://nandyal.ap.gov.in/places-of-interest",
+     "title": "Hand Book of Statistics, Nandyal District (Chief Planning Officer)",
+     "source": "https://archive.org/download/district-handbook-of-statistics/ap-district-handbook-of-statistics/nandyal-2022040474_djvu.txt",
      "headline": "THE HUGE NANDI",
      "paragraphs": [
-      "The presiding deity is Uma Maheswara Swamy popularly known as Yaganti Swamy.This deity is in the form of Statue and its tower posses beautiful sculptures.",
+      "The presiding deity is Uma Maheswara Swamy popularly known as Yaganti Swamy. This deity is in the form of Statue and its tower posses beautiful sculptures.",
       "The most striking scenic at this temple is huge Nandi of size of 15’ X 10’ X 8’."
      ],
      "highlight": [
@@ -2367,8 +2360,8 @@
    ]
   },
   {
-   "narration": "ఇదే లైన్, జిల్లా స్టాటిస్టిక్స్ హ్యాండ్‌బుక్‌లో కూడా అలాగే ఉంది.",
-   "narration_roman": "Idhe line, jillaa statistics handbook lo kuudaa alaage undhi.",
+   "narration": "ఈ లైన్, నంద్యాల జిల్లా స్టాటిస్టిక్స్ హ్యాండ్‌బుక్‌లోది. ప్లానింగ్ ఆఫీస్ పుస్తకం.",
+   "narration_roman": "Ee line, Nandhyaala jillaa statistics handbook lodhi. Planning office pusthakam.",
    "chapter": 3,
    "search": "Yaganti Nandi",
    "visual_type": "ai_image",
@@ -2392,8 +2385,8 @@
    ]
   },
   {
-   "narration": "ఇంకో చిన్న విషయం. ఒక పేజీ నంద్యాల నుంచి యాభై ఎనిమిది కిలోమీటర్లు అంటుంది.",
-   "narration_roman": "Inko chinna vishayam. Oka page Nandhyaala nunchi yaabhai enimidhi kilometerlu antundhi.",
+   "narration": "ఇంకో చిన్న విషయం. ఇదే పేరా, నంద్యాల నుంచి యాభై ఎనిమిది కిలోమీటర్లు అంటుంది.",
+   "narration_roman": "Inko chinna vishayam. Idhe paraa, Nandhyaala nunchi yaabhai enimidhi kilometerlu antundhi.",
    "chapter": 3,
    "search": "Yaganti Umamahesvara temple 08",
    "visual_type": "ai_image",
@@ -2401,8 +2394,8 @@
    "shots": [
     {
      "still": {
-      "subject": "two printed pages side by side with the same paragraph, one number circled on each",
-      "moment": "two numbers that should match",
+      "subject": "one printed page with a single paragraph, one number circled in red pencil",
+      "moment": "a travel line in a government book",
       "people": "no people visible",
       "setting": "a dusty government archive room: tall steel almirahs, old files tied with red tape, a desk lamp, a ruler and a measuring tape on the desk",
       "weather": "still air inside, dust in the light",
@@ -2425,8 +2418,8 @@
    ]
   },
   {
-   "narration": "ఇంకో పేజీ డెబ్బై నాలుగు అంటుంది. రెండూ గవర్నమెంట్ పేజీలే.",
-   "narration_roman": "Inko page debbai naalugu antundhi. Rendoo Government pagele.",
+   "narration": "అంటే ఇది ఊరికి దారి చెప్పే పేరా. సైజ్ ఉంది, కొలిచిన వాళ్ల పేరు లేదు.",
+   "narration_roman": "Ante idhi ooriki dhaari cheppe paraa. Size undhi, kolichina vaalla peru ledhu.",
    "chapter": 3,
    "search": "Uma-Maheswaraswami Temple Yaganti",
    "visual_type": "ai_image",
@@ -2434,25 +2427,25 @@
    "scene": {
     "type": "checklist",
     "checklist": {
-     "title": "SAME DISTRICT, TWO NUMBERS",
+     "title": "WHAT THE LINE GIVES",
      "items": [
       {
-       "text": "నంద్యాల నుంచి యాభై ఎనిమిది కిలోమీటర్లు",
+       "text": "సైజ్: పదిహేను, పది, ఎనిమిది అడుగులు",
        "ok": true,
-       "at": 0.8
+       "at": 3.5
       },
       {
-       "text": "నంద్యాల నుంచి డెబ్బై నాలుగు కిలోమీటర్లు",
-       "ok": true,
-       "at": 2.0
+       "text": "కొలిచిన వాళ్ల పేరు",
+       "ok": false,
+       "at": 5.2
       }
      ]
     }
    }
   },
   {
-   "narration": "ఒకే పేరాని కాపీ చేసి, నంబర్లు మాత్రం మారుస్తూ వచ్చారు. కొలతలు కూడా అలాగే వచ్చి ఉండొచ్చు.",
-   "narration_roman": "Oke paraani copy chesi, numberlu maathram maarusthoo vacchaaru. Kolathalu kuudaa alaage vacchi undocchu.",
+   "narration": "ఎలా కొలిచారో, ఏ టేప్‌తో కొలిచారో... ఆ పేరాలో ఒక్క మాట లేదు.",
+   "narration_roman": "Elaa kolichaaro, e tape tho kolichaaro... aa paraalo okka maata ledhu.",
    "chapter": 3,
    "search": "Uma-Maheswaraswami Temple Yaganti",
    "visual_type": "ai_image",
@@ -2460,8 +2453,8 @@
    "shots": [
     {
      "still": {
-      "subject": "a stack of photocopies of the same page, slightly different each time",
-      "moment": "copies of copies",
+      "subject": "a loose cloth measuring tape lying across an old printed page, no numbers readable",
+      "moment": "a measurement with no method written down",
       "people": "no people visible",
       "setting": "a dusty government archive room: tall steel almirahs, old files tied with red tape, a desk lamp, a ruler and a measuring tape on the desk",
       "weather": "still air inside, dust in the light",
@@ -3435,8 +3428,8 @@
    "seed_beat": 95
   },
   {
-   "narration": "ఇక్కడే ఇంకో ట్విస్ట్. మైన్స్ డిపార్ట్‌మెంట్ అధికారి వేరే మాట చెప్పారు.",
-   "narration_roman": "Ikkade inko twist. Mines department adhikaari vere maata cheppaaru.",
+   "narration": "ఇక్కడే ఇంకో ట్విస్ట్. కొన్ని రోజుల్లోనే, ఇంకో రిపోర్ట్ వేరే మాట చెప్పింది.",
+   "narration_roman": "Ikkade inko twist. Konni rojullone, inko report vere maata cheppindhi.",
    "chapter": 4,
    "search": "Uma-Maheswaraswami Temple Yaganti",
    "visual_type": "ai_image",
@@ -3461,8 +3454,8 @@
    "seed_beat": 96
   },
   {
-   "narration": "ఆ ఏరియాలో మైనింగే జరగట్లేదని, న్యూ ఇండియన్ ఎక్స్‌ప్రెస్ రాసింది.",
-   "narration_roman": "Aa area lo mininge jaragatledhani, New Indian Express raasindhi.",
+   "narration": "దూలం విరిగింది బ్లాస్టింగ్ వల్ల కాదని, ఒక టీమ్ తేల్చిందని డెక్కన్ క్రానికల్ రాసింది.",
+   "narration_roman": "Dhoolam virigindhi blasting valla kaadhani, oka team thelchindhani Deccan Chronicle raasindhi.",
    "chapter": 4,
    "search": "Uma-Maheswaraswami Temple Yaganti",
    "visual_type": "ai_image",
@@ -3470,26 +3463,26 @@
    "scene": {
     "type": "document",
     "fact": {
-     "title": "Cracks appear on stone pillar beam of Yaganti Umamaheswara Swamy temple in Kurnool district",
-     "source": "https://www.newindianexpress.com/states/andhra-pradesh/2021/Jan/27/cracks-appear-on-stone-pillar-beam-of-yaganti-umamaheswara-swamy-templein-kurnool-district-2255557.html",
+     "title": "Mining blasts did not damage Yaganti temple, says report",
+     "source": "https://www.deccanchronicle.com/nation/in-other-news/290121/mining-blasts-did-not-damage-yaganti-temple-says-report.html",
      "headline": "TWO VERSIONS",
      "paragraphs": [
-      "Archaeological Survey of India Kurnool district in-charge Dhaka Reddy said that though all the mines were closed two years ago, some miscreants are still conducting blasts for illegal mining.",
-      "However, deputy director of mines and geology department Rajasekhar said that there was no mining going in that area."
+      "A team formed by Superintendent of Police Dr. Kaginelli Fakkeerappa to go into the damage at Yaganti temple concluded that it was not due to mining blasts carried out in the area.",
+      "Members of the team were neither technically qualified to certify nor can absolve themselves of the responsibility, said a conservation activist."
      ],
      "highlight": [
-      "However, deputy director of mines and geology department Rajasekhar said that there was no mining going in that area."
+      "A team formed by Superintendent of Police Dr. Kaginelli Fakkeerappa to go into the damage at Yaganti temple concluded that it was not due to mining blasts carried out in the area."
      ],
      "style": "news",
-     "outlet": "The New Indian Express",
-     "date": "27 Jan 2021"
+     "outlet": "Deccan Chronicle",
+     "date": "29 Jan 2021"
     }
    },
    "seed_beat": 97
   },
   {
-   "narration": "ఒకే దూలం, రెండు డిపార్ట్‌మెంట్లు, రెండు మాటలు.",
-   "narration_roman": "Oke dhoolam, rendu departmentlu, rendu maatalu.",
+   "narration": "ఒకే దూలం, రెండు రిపోర్ట్‌లు, రెండు మాటలు.",
+   "narration_roman": "Oke dhoolam, rendu reportlu, rendu maatalu.",
    "chapter": 4,
    "search": "Yaganti Umamahesvara temple 42",
    "visual_type": "ai_image",
@@ -3522,8 +3515,8 @@
    "seed_beat": 98
   },
   {
-   "narration": "తర్వాత ముగ్గురి టీమ్ ఒకటి, ఇది బ్లాస్టింగ్ వల్ల కాదని రాసింది. ఆ రిపోర్ట్ మీదా డౌట్లు వచ్చాయి.",
-   "narration_roman": "Tharvaatha mugguri team okati, idhi blasting valla kaadhani raasindhi. Aa report meedhaa doubtlu vachhaayi.",
+   "narration": "ఆ టీమ్ ప్రకారం, రాయి వాతావరణానికి అరిగి పగలొచ్చు. ఆ రిపోర్ట్ మీదా డౌట్లు వచ్చాయి.",
+   "narration_roman": "Aa team prakaaram, raayi vaathaavaranaaniki arigi pagalocchu. Aa report meedhaa doubtlu vachhaayi.",
    "chapter": 4,
    "search": "Yaganti pushkarini",
    "visual_type": "ai_image",
@@ -4636,6 +4629,38 @@
    "to": 76,
    "title": "నంది పెరుగుతోందని ఎవరు కొలిచారు? | Yaganti Nandi Growing Truth Telugu",
    "comment": "నంది పెరుగుతోందని మీరు నమ్ముతారా? మీ ఊళ్ళో ఏమంటారు?"
+  }
+ ],
+ "more_shorts": [
+  {
+   "from": 61,
+   "to": 69,
+   "title": "15 అడుగుల నంది... కొలత తేదీ ఎక్కడ? | Yaganti Nandi Size Telugu",
+   "comment": "తేదీ లేని కొలతతో పెరుగుదలని నమ్మొచ్చా? మీరేమంటారు?"
+  },
+  {
+   "from": 94,
+   "to": 102,
+   "title": "యాగంటి దూలం: బ్లాస్టింగా, కాదా? | Yaganti Temple Mining Telugu",
+   "comment": "ఒకే దూలం, రెండు మాటలు. మీరు ఎవరి మాట నమ్ముతారు?"
+  },
+  {
+   "from": 111,
+   "to": 118,
+   "title": "గుడి కంటే పాత బొమ్మలు! | Yaganti Rock Art Telugu",
+   "comment": "మీ ఊరి దగ్గర కూడా ఇలాంటి పాత బొమ్మలు ఉన్నాయా?"
+  },
+  {
+   "from": 121,
+   "to": 128,
+   "title": "74,000 ఏళ్ళ క్రితం కురిసిన బూడిద! | Toba Ash Jwalapuram Telugu",
+   "comment": "ఇండోనేషియా బూడిద మన రాయలసీమ దాకా వచ్చిందంటే నమ్మగలరా?"
+  },
+  {
+   "from": 40,
+   "to": 46,
+   "title": "లింగం కాదు, శివపార్వతులు ఒకే రాతిలో! | Yaganti Uma Maheswara Telugu",
+   "comment": "శివపార్వతులు కలిసి ఉన్న విగ్రహం మీరు ఇంకెక్కడైనా చూశారా?"
   }
  ]
 }
