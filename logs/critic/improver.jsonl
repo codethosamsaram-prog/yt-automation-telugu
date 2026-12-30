@@ -103,3 +103,4 @@
 {"at": "20261230-0912", "branch": "improve/2026-12-30-growth-notes", "result": "merged", "change": "chore(growth): notes on openings that sound alike and on the hour of a Short", "selfcheck_tail": ""}
 {"at": "20261230-0917", "branch": "improve/2026-12-30-no-ai-lingam", "result": "merged", "change": "improve(clips): a script with an AI lingam in a video clip is sent back (the model made a pot of it twice)", "selfcheck_tail": ""}
 {"at": "20261230-0919", "branch": "improve/2026-12-30-ask-youtube-title", "result": "merged", "change": "improve(titles): writers ask YouTube which name people type before they fix a title", "selfcheck_tail": ""}
+{"at": "20261230-0921", "branch": "improve/2026-12-30-extra-shorts-check", "result": "merged", "change": "improve(shorts): extra Shorts get the same checks as the daily ones (first line, length)", "selfcheck_tail": ""}
