@@ -1410,17 +1410,17 @@
    "chapter": 1,
    "search": "File:20090408 Kepler mission.jpg",
    "visual_type": "ai_image",
-   "visual": "a large blue-grey planet with soft smooth hazy cloud bands seen close, its thick hazy air fading softly into black",
+   "visual": "one whole round blue-grey planet, a complete sphere with soft smooth hazy cloud bands, its thick hazy air fading softly into black",
    "shots": [
     {
      "still": {
-      "subject": "a large blue-grey planet with soft smooth hazy cloud bands seen close, its thick hazy air fading softly into black",
+      "subject": "one whole round blue-grey planet, a complete sphere with soft smooth hazy cloud bands, its thick hazy air fading softly into black",
       "moment": "more air or water than rock",
       "people": "no people visible",
       "setting": "deep space beside a small dim red star, black sky with fine sharp stars",
       "weather": "no air, still vacuum",
       "light": "soft dim reddish light from one side, steady to the end, deep shadows",
-      "camera": "close view of the edge, 85 mm lens",
+      "camera": "straight on, the whole sphere in the middle of the frame, 85 mm lens",
       "grade": "muted blue, grey and rust, realistic space documentary look",
       "details": "deep soft haze layers at the edge",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, extra moons, spaceships with windows"
@@ -1709,11 +1709,11 @@
    "chapter": 2,
    "search": "File:James Webb Primary Mirror.jpg",
    "visual_type": "ai_image",
-   "visual": "the dark night side of a planet with a very thin soft ring of lit air around its edge, a red star just behind it",
+   "visual": "the dark round night side of a planet, its thin air glowing softly red along the edge of the disc, a red star hidden just behind it",
    "shots": [
     {
      "still": {
-      "subject": "the dark night side of a planet with a very thin soft ring of lit air around its edge, a red star just behind it",
+      "subject": "the dark round night side of a planet, its thin air glowing softly red along the edge of the disc, a red star hidden just behind it",
       "moment": "starlight filters through the thin air",
       "people": "no people visible",
       "setting": "deep space beside a small dim red star, black sky with fine sharp stars",
@@ -1721,7 +1721,7 @@
       "light": "soft dim reddish light from one side, steady to the end, deep shadows",
       "camera": "straight on, 85 mm lens",
       "grade": "muted blue, grey and rust, realistic space documentary look",
-      "details": "fine hazy ring, dark disc",
+      "details": "a thin red glow touching the dark disc, nothing else around it",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, extra moons, spaceships with windows"
      },
      "motion": "pan_left",
