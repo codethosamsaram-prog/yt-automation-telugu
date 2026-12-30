@@ -183,5 +183,15 @@
   "sha": "70c38734ace31c28c944d81e5435fb5dde7b4c46",
   "result": "merged",
   "problems": []
+ },
+ {
+  "at": "2026-12-30T14:03+05:30",
+  "file": "boards/queue/alien-planet-k2-18b.json",
+  "branch": "claude/alien-planet-k2-18b",
+  "sha": "080e9f7f880cac739f49ee444c84d3e86d7dca76",
+  "result": "refused",
+  "problems": [
+   "2 quotes do not stand word for word on their pages (python research/quote_check.py alien-planet-k2-18b)"
+  ]
  }
 ]
