@@ -139,8 +139,8 @@ def B(key, te, roman, ch, shots=None, scene=None, callout="", reveal=False, sear
 
 
 # ======================= CHAPTER 0: the ten letters =======================
-B("hook", "ఒక పురాతన నగరం గేటు దగ్గర, మట్టిలో పది పెద్ద అక్షరాలు దొరికాయి.",
-  "Oka puraathana nagaram gate dhaggara, mattilo padhi pedda aksharaalu dhorikaayi.", 0,
+B("hook", "మట్టిలో పది పెద్ద అక్షరాలు బయటపడ్డాయి. ఒక పురాతన నగరం గేటు దగ్గరే.",
+  "Mattilo padhi pedda aksharaalu bayatapaddaayi. Oka puraathana nagaram gate dhaggare.", 0,
   [ai("a ruined stone city gateway of cut sandstone blocks at dawn, ten large white stone letters half buried in the sand before it",
       "the first light falling on the white letters lying in the dust", DH_SET, weather="light dry wind carrying fine sand",
       light="low warm dawn light from the side", camera="wide shot, 28 mm lens, low angle close to the ground",
@@ -149,8 +149,8 @@ B("hook", "ఒక పురాతన నగరం గేటు దగ్గర, 
                                    "fine sand drifts slowly across the white shapes in the wind.",
                                    "the sand keeps drifting, nothing else moves, the light stays steady to the end."),
       hero=True)])
-B("size", "ఒక్కో అక్షరం, దాదాపు ఒక అడుగు కంటే ఎక్కువ ఎత్తు. జిప్సం అనే తెల్లటి ఖనిజంతో చేసినవి.",
-  "Okko aksharam, dhaadhaapu oka adugu kante ekkuva etthu. Gypsum ane thellati khanijamtho chesinavi.", 0,
+B("size", "ఒక్కో అక్షరం, ఒక అడుగు కంటే ఎత్తు. జిప్సం అనే తెల్లటి ఖనిజంతో చేసినవి.",
+  "Okko aksharam, oka adugu kante etthu. Gypsum ane thellati khanijamtho chesinavi.", 0,
   [ph("sign", motion="pan_right"),
    ai("one large white gypsum letter shape lying on dark earth, about thirty-six centimetres tall, beside a measuring stick",
       "an excavator's measuring stick laid beside the white shape", DH_SET, camera="top-down close-up, 50 mm lens",
@@ -174,9 +174,12 @@ B("highway", "అంటే, ఇది ఒక నగరం బోర్డు. �
 B("noone", "కానీ ఆ బోర్డు మీద ఏం రాసుందో, ఈ రోజుకీ ఒక్కరికీ తెలీదు.",
   "Kaani aa board meedha em raasundho, ee rojukee okkarikee theleedhu.", 0,
   [ph("sign", 30, motion="zoom_in")])
-B("builders", "ఆ రాత రాసిన మనుషులు, నాలుగున్నర వేల ఏళ్ళ క్రితం, పెద్ద పెద్ద నగరాలు కట్టారు.",
-  "Aa raatha raasina manushulu, naalugunnara vela ella kritham, pedda pedda nagaraalu kattaaru.", 0,
-  [ph("md", motion="pan_left")])
+B("builders", "వాటిని రాసిన మనుషులు, నాలుగున్నర వేల ఏళ్ళ క్రితం, పెద్ద పెద్ద నగరాలు కట్టారు.",
+  "Vaatini raasina manushulu, naalugunnara vela ella kritham, pedda pedda nagaraalu kattaaru.", 0,
+  scene={"type": "map", "map": {"pins": [{"lonlat": HAR, "label": "Harappa", "at": 0.6},
+                                         {"lonlat": MD, "label": "Mohenjo-daro", "at": 1.4},
+                                         {"lonlat": DH, "label": "Dholavira", "at": 2.2}],
+                                "focus": [[66.0, 22.5], [76.5, 32.0]]}}, search=F["md"])
 B("drains0", "రోడ్ల పక్కన డ్రైనేజ్. ఇంటింటికీ స్నానాల గది. ఊరంతా బావులు.",
   "Roadla pakkana drainage. Intintikee snaanaala gadhi. Oorantha baavulu.", 0,
   [ai("a straight ancient street of baked brick with a covered brick drain running along its side",
@@ -196,7 +199,10 @@ B("three_q", "ఎందుకు? వాళ్ళు ఎవరు? ఆ పది
   [ph("seals", motion="zoom_in")])
 B("promise", "ఈ మూడు ప్రశ్నలకీ సైన్స్ ఇప్పటిదాకా ఏం కనిపెట్టిందో, వీడియో చివరికి మీ దగ్గర ఉంటుంది.",
   "Ee moodu prashnalakee science ippatidhaakaa em kanipettindho, video chivariki mee dhaggara untundhi.", 0,
-  [ph("unicorn", motion="zoom_in")])
+  scene={"type": "checklist", "checklist": {"title": "THREE QUESTIONS", "items": [
+      {"text": "నగరాలు ఎందుకు ఖాళీ అయ్యాయి?", "ok": False, "at": 0.8},
+      {"text": "వాళ్ళు ఎవరు?", "ok": False, "at": 2.2},
+      {"text": "ఆ పది అక్షరాల్లో ఏముంది?", "ok": False, "at": 3.6}]}}, search=F["unicorn"])
 B("humble", "నిజం చెప్పాలంటే, నాకూ అన్ని జవాబులు తెలీవు. రండి, కలిసి తెలుసుకుందాం.",
   "Nijam cheppaalante, naakoo anni javaabulu theleevu. Randi, kalisi thelusukundhaam.", 0,
   [ph("mdstupa", motion="pan_right")])
@@ -227,11 +233,11 @@ B("dug", "ఇంకేం... తవ్వి తవ్వి, ఆ ఇటుక�
       "a line of carts leaving a dug-out mound in a cloud of dust", "the plain of Punjab in the 1850s, cart tracks, dry fields",
       people="carters in white turbans seen from behind and far away", weather="dusty haze", light="hazy afternoon light",
       camera="wide shot, 35 mm lens", details="wooden cart wheels, bullocks, piles of bricks, dust")])
-B("harappa", "ఆ దిబ్బ పేరు, హరప్పా. ఇప్పుడు పాకిస్తాన్ లోని పంజాబ్ లో ఉంది.",
-  "Aa dhibba peru, Harappa. Ippudu Pakistan loni Punjab lo undhi.", 1,
+B("harappa", "దాని పేరు, హరప్పా. ఇప్పుడు పాకిస్తాన్ లోని పంజాబ్ లో ఉంది.",
+  "Dhaani peru, Harappa. Ippudu Pakistan loni Punjab lo undhi.", 1,
   [ph("hargranary", motion="zoom_out")], search=F["hargranary"])
-B("100mi", "ఎంత ఇటుక పోయిందో తెలుసా? దాదాపు వంద మైళ్ళ రైలు పట్టాలకు సరిపోయింది.",
-  "Entha itika poyindho thelusaa? Dhaadhaapu vandha mailla railu pattaalaku saripoyindhi.", 1,
+B("100mi", "ఎంత ఇటుక పోయిందో తెలుసా? దిమ్మతిరిగే లెక్క. దాదాపు వంద మైళ్ళ రైలు పట్టాలకు సరిపోయింది.",
+  "Entha itika poyindho thelusaa? Dhimmathirige lekka. Dhaadhaapu vandha mailla railu pattaalaku saripoyindhi.", 1,
   scene={"type": "map", "map": {"pins": [{"lonlat": [74.3587, 31.5204], "label": "Lahore", "at": 0.4},
                                          {"lonlat": HAR, "label": "Harappa", "at": 1.0},
                                          {"lonlat": [71.5249, 30.1575], "label": "Multan", "at": 1.6}],
@@ -244,8 +250,8 @@ B("warangal", "అంటే, హైదరాబాద్ నుంచి దా�
       "the rails vanishing into the distance", "flat Indian plain, telegraph-free 19th-century line, a few trees",
       light="golden late afternoon", camera="very wide shot, 24 mm lens, rails leading to the horizon",
       details="red brick ballast, wooden sleepers, long shadows", avoid="trains, people")], reveal=True)
-B("cunning_doc", "ఆ లెక్క రాసింది, ఆర్కియాలజికల్ సర్వే అధికారి, అలెగ్జాండర్ కన్నింగ్‌హామ్.",
-  "Aa lekka raasindhi, Archaeological Survey adhikaari, Alexander Cunningham.", 1,
+B("cunning_doc", "ఈ లెక్క రాసింది, ఆర్కియాలజికల్ సర్వే అధికారి, అలెగ్జాండర్ కన్నింగ్‌హామ్.",
+  "Ee lekka raasindhi, Archaeological Survey adhikaari, Alexander Cunningham.", 1,
   scene=doc("Archaeological Survey of India, Report for the year 1872-73, Vol. V (1875)",
             "A. Cunningham, ASI Reports Vol. V, p. 106-107 (archive.org): " + SRC["cunningham"], "100 MILES OF BALLAST",
             ["they have more than sufficed to furnish brick ballast for about 100 miles of the"],
@@ -258,8 +264,8 @@ B("sketches", "మిగిలిన కొన్ని రాతి పని�
   [ai("old pencil sketches of stone blades and broken clay pots on yellowed report pages, a small chert blade lying beside them",
       "the drawings and the real blade side by side", OFFICE, light="warm lamp light", camera="close-up from above, 50 mm lens",
       details="pencil lines, yellowed paper, cream-coloured stone blade, pottery shard", avoid="readable words")])
-B("seal", "కానీ ఒక చిన్న వస్తువు చూశారు. మేజర్ క్లార్క్ అనే ఆఫీసర్ దగ్గర ఉన్న, ఒక నల్ల రాతి సీల్.",
-  "Kaani oka chinna vasthuvu choosaaru. Major Clark ane officer dhaggara unna, oka nalla raathi seal.", 1,
+B("seal", "హరప్పాలో ఒక నల్ల రాతి సీల్ దొరికింది. మేజర్ క్లార్క్ అనే ఆఫీసర్ దగ్గర ఉండేది.",
+  "Harappalo oka nalla raathi seal dhorikindhi. Major Clark ane officer dhaggara undedhi.", 1,
   [ai("a small square black stone seal lying on an open notebook on a wooden desk beside an oil lamp",
       "the seal under the lamp light, a pencil beside it", OFFICE, light="warm flickering oil lamp light at night",
       camera="close-up, 85 mm lens, slightly from above", details="square seal with a carved bull, faded ink sketches, brass lamp",
@@ -284,11 +290,11 @@ B("foreign", "ఎద్దుకు మూపురం లేదు కాబట
       "the pen stopping over the page", OFFICE, people="only a man's hand in a dark 1870s coat sleeve, no face",
       light="warm lamp light", camera="close-up, 85 mm lens", details="ink pot, steel pen nib, square seal, yellowed paper",
       avoid="readable words")], reveal=True)
-B("wrong", "లెక్క తప్పింది. ఆయన చేతిలో ఉన్నది, ఈ నేల మీదే పుట్టిన రాత.",
-  "Lekka thappindhi. Aayana chethilo unnadhi, ee nela meedhe puttina raatha.", 1,
+B("wrong", "లెక్క తప్పింది. ఆయన చేతిలో ఉన్నది, ఈ నేల మీదే పుట్టిన రాత. మరి అది ఎవరిది?",
+  "Lekka thappindhi. Aayana chethilo unnadhi, ee nela meedhe puttina raatha. Mari adhi evaridhi?", 1,
   [ph("script", motion="pan_right")])
-B("70yrs", "ఆ తర్వాత, ఆ దిబ్బని దాదాపు డెబ్బై ఏళ్ళు ఎవరూ పట్టించుకోలేదు.",
-  "Aa tharvaatha, aa dhibbani dhaadhaapu debbai ellu evaru pattinchukoledhu.", 1,
+B("70yrs", "తర్వాత దాదాపు డెబ్బై ఏళ్ళు, ఆ దిబ్బని ఎవరూ పట్టించుకోలేదు.",
+  "Tharvaatha dhaadhaapu debbai ellu, aa dhibbani evaru pattinchukoledhu.", 1,
   [ph("harmounds", 40, motion="zoom_out")])
 B("sahni", "నైంటీన్ ట్వంటీ వన్ లో, దయా రామ్ సాహ్నీ హరప్పాలో సరైన తవ్వకం మొదలుపెట్టారు.",
   "Nineteen twenty one lo, Daya Ram Sahni Harappalo saraina thavvakam modhalupettaaru.", 1,
@@ -296,8 +302,8 @@ B("sahni", "నైంటీన్ ట్వంటీ వన్ లో, దయా
 B("banerji", "మరుసటి ఏడాది, సింధ్ లో, రాఖల్ దాస్ బెనర్జీ ఇంకో దిబ్బ తవ్వారు.",
   "Marusati edaadhi, Sindh lo, Rakhal Das Banerji inko dhibba thavvaaru.", 1,
   [ph("banerji", motion="zoom_in"), ph("md1924", motion="pan_right", cue="దిబ్బ")])
-B("mdname", "ఆ దిబ్బ పేరు మొహెంజొదారో. అక్కడా అవే సీల్స్, అవే గుర్తులు.",
-  "Aa dhibba peru Mohenjodaro. Akkadaa ave seals, ave gurthulu.", 1,
+B("mdname", "మొహెంజొదారో అనే ఆ దిబ్బలో కూడా, అవే సీల్స్, అవే గుర్తులు.",
+  "Mohenjodaro ane aa dhibbalo kooda, ave seals, ave gurthulu.", 1,
   [ph("mdruins", motion="zoom_in"), ph("seals", 35, motion="zoom_in", cue="సీల్స్")])
 B("twocity", "రెండు ఊర్లకీ మధ్య చాలా దూరం. కానీ ఒకే రకం వస్తువులు, ఒకే రకం రాత.",
   "Rendu oorlakee madhya chaalaa dhooram. Kaani oke rakam vasthuvulu, oke rakam raatha.", 1,
@@ -337,7 +343,7 @@ B("enter", "సరే, ఆ నగరం లోపల ఏముంది? రం�
       label="MOHENJO-DARO")])
 B("grid", "వీధులు చాలా పద్ధతిగా ఉన్నాయి. పక్కా ప్లాన్ తో గీసిన గ్రిడ్ లా.",
   "Veedhulu chaalaa paddhathigaa unnaayi. Pakkaa plan tho geesina grid laa.", 2,
-  [ph("md", 30, motion="zoom_out"),
+  [ph("md", motion="zoom_out"),
    ai("an aerial view of an ancient brick city laid out in straight blocks, streets crossing at right angles",
       "the city seen from high above at noon", MD_SET, light="clear noon sun", camera="high aerial view, 35 mm lens, looking down",
       details="flat brick roofs, straight streets, courtyards", avoid="modern roads", cue="గ్రిడ్")])
@@ -369,8 +375,8 @@ B("streetdrain", "వీధుల్లో కూడా, నీళ్ళు ప�
 B("wells", "ఇంకో విషయం. కాస్త పెద్ద ఇళ్ళకు, సొంత బావులు ఉండేవి.",
   "Inko vishayam. Kaastha pedda illaku, sontha baavulu undevi.", 2,
   [ph("mdother", 20, motion="zoom_in")])
-B("think", "ఆలోచించండి. నాలుగున్నర వేల ఏళ్ళ క్రితం, ఇంట్లోనే బావి, ఇంట్లోనే స్నానాల గది.",
-  "Aalochinchandi. Naalugunnara vela ella kritham, intlone baavi, intlone snaanaala gadhi.", 2,
+B("think", "ఆలోచించండి. నాలుగున్నర వేల ఏళ్ళ క్రితం, ఇంట్లోనే బావి, స్నానాల గది. ఇది మామూలు విషయం కాదు.",
+  "Aalochinchandi. Naalugunnara vela ella kritham, intlone baavi, snaanaala gadhi. Idhi maamoolu vishayam kaadhu.", 2,
   [ai("a round brick well in the courtyard of an ancient house, a rope and a clay pot on its rim",
       "water in the well catching the light", MD_SET, light="soft daylight", camera="medium shot, 35 mm lens, slightly from above",
       details="round brick lining, rope marks on the rim, clay pot",
@@ -378,8 +384,8 @@ B("think", "ఆలోచించండి. నాలుగున్నర వ�
                 "the water deep inside the well ripples gently and catches the light.",
                 "the ripples fade slowly, the light stays steady to the end.",
                 physics="only the water surface moves", sound="a soft drip of water"))])
-B("marshall_doc", "మార్షల్ కూడా ఆశ్చర్యపోయారు. ఆ కాలంలో ప్రపంచంలో ఎక్కడా లేని సౌకర్యం అని రాశారు.",
-  "Marshall kooda aashcharyapoyaaru. Aa kaalamlo prapanchamlo ekkadaa leni soukaryam ani raashaaru.", 2,
+B("marshall_doc", "జాన్ మార్షల్ ఏం రాశారో చూడండి. ఆ కాలంలో ప్రపంచంలో ఇంకెక్కడా లేని సౌకర్యం అట.",
+  "John Marshall em raashaaro choodandi. Aa kaalamlo prapanchamlo inkekkadaa leni soukaryam ata.", 2,
   scene=doc("Mohenjo-daro and the Indus Civilization, Vol. I (1931), Preface", "John Marshall, 1931 (archive.org): " + SRC["marshall"],
             "\"UNEXAMPLED\"",
             ["the ordinary townspeople enjoyed here a degree of comfort and luxury unexampled in other parts of the then civilized world."],
@@ -419,28 +425,28 @@ B("bricks_only", "ఇంత పెద్ద కట్టడంలో, ఒక్�
    ai("a long ancient wall of plain baked bricks in perfect courses, no carving anywhere",
       "afternoon light raking across the bricks", MD_SET, light="raking afternoon light", camera="close-up along the wall, 50 mm lens",
       details="thousands of plain bricks, thin mortar lines, worn edges", cue="ఇటుకలు")])
-B("palace_q", "ఇప్పుడు ఒక వింత. ఇంత పెద్ద నగరంలో, రాజభవనం ఎక్కడ?",
-  "Ippudu oka vintha. Intha pedda nagaramlo, raajabhavanam ekkada?", 2,
+B("palace_q", "ఇంత పెద్ద నగరంలో, రాజభవనం ఎక్కడ? ఇదొక వింత.",
+  "Intha pedda nagaramlo, raajabhavanam ekkada? Idhoka vintha.", 2,
   [ph("gb2", 30, motion="zoom_out")])
 B("noking", "రాజు సమాధి లేదు. పెద్ద గుడి లేదు. రాజు ఉన్నాడని ఒక్క ఆధారం కూడా లేదు.",
   "Raaju samaadhi ledhu. Pedda gudi ledhu. Raaju unnaadani okka aadhaaram kooda ledhu.", 2,
-  [ai("an empty open brick courtyard among ancient houses, no grand building anywhere, only plain walls of equal height",
-      "the quiet courtyard at midday", MD_SET, light="flat midday light", camera="wide shot, 28 mm lens",
-      details="plain brick walls, doorways, swept floor"),
-   ph("mdsindh", 50, motion="pan_right", cue="ఆధారం")], callout="NO PALACE")
+  scene={"type": "checklist", "checklist": {"title": "MOHENJO-DARO HAS NO...", "items": [
+      {"text": "రాజుల సమాధి", "ok": False, "at": 0.4},
+      {"text": "పెద్ద గుడి", "ok": False, "at": 1.4},
+      {"text": "రాజు ఉన్నాడని ఆధారం", "ok": False, "at": 2.6}]}}, callout="NO PALACE", search=F["mdsindh"])
 B("pyramids", "అదే కాలంలో ఈజిప్ట్ లో, రాజుల కోసం పిరమిడ్లు కడుతున్నారు.",
   "Adhe kaalamlo Egypt lo, raajula kosam pyramidlu kaduthunnaaru.", 2,
   [ai("the great stone pyramids of Giza standing in the desert under a hazy sky",
       "the pyramids at late afternoon", "the Giza plateau in Egypt, desert sand", light="hazy golden late afternoon",
       camera="very wide shot, 50 mm lens", details="limestone blocks, sand dunes, heat haze", avoid="people, camels, tourists")])
-B("citizens", "ఇక్కడ మాత్రం, బెస్ట్ కట్టడాలన్నీ సామాన్య జనం కోసమే.",
-  "Ikkada maathram, best kattadaalannee saamaanya janam kosame.", 2,
+B("citizens", "మార్షల్ మాటల్లో, ఇక్కడ బెస్ట్ కట్టడాలన్నీ సామాన్య జనం సౌకర్యం కోసమే.",
+  "Marshall maatallo, ikkada best kattadaalannee saamaanya janam soukaryam kosame.", 2,
   [ph("md1924", 30, motion="zoom_in")])
 B("priest", "ఒక చిన్న రాతి బొమ్మకు, ప్రీస్ట్ కింగ్ అని పేరు పెట్టారు.",
   "Oka chinna raathi bommaku, Priest King ani peru pettaaru.", 2,
   [ph("priest", motion="zoom_in")])
-B("karachi", "ఆ బొమ్మ ఇప్పుడు, కరాచీలోని నేషనల్ మ్యూజియం ఆఫ్ పాకిస్తాన్ లో ఉంది.",
-  "Aa bomma ippudu, Karachi loni National Museum of Pakistan lo undhi.", 2,
+B("karachi", "ఇప్పుడు ఆ బొమ్మ, కరాచీలోని నేషనల్ మ్యూజియం ఆఫ్ పాకిస్తాన్ లో ఉంది.",
+  "Ippudu aa bomma, Karachi loni National Museum of Pakistan lo undhi.", 2,
   [ai("a small ancient stone bust of a bearded man inside a glass museum case, seen from a distance in a dim gallery",
       "the case lit softly in an empty gallery", "a national museum gallery, dark walls, a single glass case",
       light="soft spotlight on the case", camera="medium wide shot, 50 mm lens", details="glass reflections, plinth, dark gallery",
@@ -454,9 +460,12 @@ B("dancer", "నైంటీన్ ట్వంటీ సిక్స్ లో,
 B("bangles", "చేతి నిండా గాజులు, నడుము మీద చెయ్యి. సైజు చిన్నదే, కానీ ఆ నిలబడిన తీరులో ఒక ధీమా ఉంది.",
   "Chethi nindaa gaajulu, nadumu meedha cheyyi. Size chinnadhe, kaani aa nilabadina theerulo oka dheemaa undhi.", 2,
   [ph("dancer", 30, motion="zoom_out")])
-B("faceless", "అందుకే ఒక నిపుణుడు అన్నారు... ఈ నగరానికి ముఖమే లేదు.",
-  "Andhuke oka nipunudu annaaru... ee nagaraaniki mukhame ledhu.", 2,
-  [ph("mdruins", 55, motion="zoom_out")], reveal=True)
+B("faceless", "గ్రెగరీ పోసెల్ అనే నిపుణుడు ఒక మాట అన్నారు... ఈ నగరానికి ముఖమే లేదు.",
+  "Gregory Possehl ane nipunudu oka maata annaaru... ee nagaraaniki mukhame ledhu.", 2,
+  scene=doc("Rediscovering the lost city of Mohenjo Daro", "National Geographic: " + SRC["natgeo"], "\"PRETTY FACELESS\"",
+            ["\"It's pretty faceless,\" says Indus expert Gregory Possehl of the University of Pennsylvania in Philadelphia.",
+             "There's no obvious central seat of government or evidence of a king or queen."],
+            ["\"It's pretty faceless,\""]), search=F["mdruins"], reveal=True)
 B("who_ran", "మరి ఈ ఊరిని ఎవరు నడిపారు? ఇది ఇప్పటికీ తేలని ప్రశ్న.",
   "Mari ee oorini evaru nadipaaru? Idhi ippatikee theleni prashna.", 2,
   [ai("an empty brick lane in an ancient city at evening, long shadows, one open doorway",
@@ -464,11 +473,11 @@ B("who_ran", "మరి ఈ ఊరిని ఎవరు నడిపారు? 
       details="brick walls, deep shadows, dust in the air")])
 
 # ======================= CHAPTER 3: the script nobody can read =======================
-B("answer_in", "ఆ ప్రశ్నకి జవాబు, వాళ్ళ రాతలోనే ఉండొచ్చు. కానీ చిక్కు ఏంటంటే...",
-  "Aa prashnaki javaabu, vaalla raathalone undochu. Kaani chikku entante...", 3,
-  [ph("unicorn", 40, motion="zoom_in")])
-B("tiny", "ఆ రాత చాలావరకు, ఒక పోస్టల్ స్టాంప్ అంత చిన్న సీల్స్ మీదే ఉంది.",
-  "Aa raatha chaalaavaraku, oka postal stamp antha chinna seals meedhe undhi.", 3,
+B("answer_in", "జవాబు వాళ్ళ రాతలోనే ఉండొచ్చు. కానీ చిక్కు ఏంటంటే...",
+  "Javaabu vaalla raathalone undochu. Kaani chikku entante...", 3,
+  [ph("unicorn", motion="zoom_in")])
+B("tiny", "ఈ రాత చాలావరకు, ఒక పోస్టల్ స్టాంప్ అంత చిన్న సీల్స్ మీదే ఉంది.",
+  "Ee raatha chaalaavaraku, oka postal stamp antha chinna seals meedhe undhi.", 3,
   [ph("susa", motion="pan_right"),
    ai("a small square carved stone seal held between a thumb and a finger, a carved animal and a row of signs on it",
       "the seal turned to the light", "a museum study room, plain grey cloth background", people="only a hand, no face",
@@ -525,8 +534,8 @@ B("prize_doc", "ట్వంటీ ట్వంటీ ఫైవ్ లో, త�
 B("million", "ఈ రాతని చదివి చూపిస్తే, ఒక మిలియన్ డాలర్లు. అంటే, దాదాపు ఎనిమిదిన్నర కోట్ల రూపాయలు.",
   "Ee raathani chadhivi choopisthe, oka million dollarlu. Ante, dhaadhaapu enimidhinnara kotla roopaayalu.", 3,
   [ph("unicorn", 70, motion="zoom_out")], callout="$1 MILLION")
-B("open", "ఆ డబ్బు ఇంకా ఎవరికీ రాలేదు. ఆ ఛాలెంజ్ ఇప్పటికీ ఓపెన్ గానే ఉంది.",
-  "Aa dabbu inkaa evarikee raaledhu. Aa challenge ippatikee open gaane undhi.", 3,
+B("open", "ప్రైజ్ డబ్బు ఇంకా ఎవరికీ రాలేదు. ఛాలెంజ్ ఇప్పటికీ ఓపెన్ గానే ఉంది.",
+  "Prize dabbu inkaa evarikee raaledhu. Challenge ippatikee open gaane undhi.", 3,
   [ph("sign", 60, motion="pan_left")])
 B("yourguess", "మీరు ఈ సీల్ చూస్తే, మొదట ఏ గుర్తుని ఏమనుకుంటారు? కామెంట్ లో రాయండి.",
   "Meeru ee seal choosthe, modhata e gurthuni emanukuntaaru? Comment lo raayandi.", 3,
@@ -561,8 +570,8 @@ B("one", "అరవై ఒక్కటిలో, ఒక్కదాంట్ల�
       "the one sample that worked", "a modern clean laboratory", people="only a gloved hand",
       light="bright white light", camera="macro close-up, 100 mm lens", details="clear tube, white label without writing, blue glove",
       avoid="bones, skulls, readable labels")], reveal=True)
-B("era", "ఆ స్త్రీని, దాదాపు నాలుగు నుంచి ఐదు వేల ఏళ్ళ క్రితం అక్కడ సమాధి చేశారు.",
-  "Aa sthreeni, dhaadhaapu naalugu nunchi aidhu vela ella kritham akkada samaadhi chesaaru.", 4,
+B("era", "నాలుగు నుంచి ఐదు వేల ఏళ్ళ క్రితం, ఆ స్త్రీని అక్కడ సమాధి చేశారు.",
+  "Naalugu nunchi aidhu vela ella kritham, aa sthreeni akkada samaadhi chesaaru.", 4,
   [ph("rakhi", 40, motion="zoom_in")])
 B("ancestors", "ఆమె పూర్వీకులు, ఈ నగరాల కంటే వేల ఏళ్ళ ముందునుంచే, దక్షిణ ఆసియాలో ఉన్నారని డేటా చెప్తోంది.",
   "Aame poorveekulu, ee nagaraala kante vela ella mundhununche, dhakshina Aasiyaalo unnaarani data chepthondhi.", 4,
@@ -597,7 +606,8 @@ B("gujarat", "ఇప్పుడు గుజరాత్ కి వెళ్ద
   [ph("dh_1", motion="zoom_in")])
 B("khadir", "ఉప్పు ఎడారి మధ్యలో, ఖదీర్ అనే దీవి మీద ఉంది.",
   "Uppu edaari madhyalo, Khadir ane dheevi meedha undhi.", 4,
-  [ph("rann", motion="pan_right")])
+  scene={"type": "map", "map": {"pins": [{"lonlat": DH, "label": "Dholavira (Khadir island)", "at": 0.8}],
+                                "focus": [[68.8, 23.0], [71.6, 24.6]]}}, search=F["rann"])
 B("water_less", "అక్కడ మంచి నీళ్ళు చాలా తక్కువ. అందుకే వాళ్ళు ఒక తెలివైన ప్లాన్ వేశారు.",
   "Akkada manchi neellu chaalaa thakkuva. Andhuke vaallu oka thelivaina plan veshaaru.", 4,
   [ai("dry cracked earth on a rocky island at the edge of a white salt flat, a few thorny bushes",
@@ -607,8 +617,8 @@ B("water_less", "అక్కడ మంచి నీళ్ళు చాలా �
 B("16res", "ఊరి చుట్టూ, పదహారు నీటి రిజర్వాయర్లు కట్టారు.",
   "Oori chuttoo, padhahaaru neeti reservoirlu kattaaru.", 4,
   [ph("dh1", motion="zoom_in"), ph("dh24", motion="pan_left", cue="రిజర్వాయర్లు")], callout="16 RESERVOIRS")
-B("ponds", "ఆ రిజర్వాయర్లు చూస్తే, మన ఊరి చెరువుల ప్లాన్ గుర్తొస్తుంది. కానీ ఇవి రాతితో కట్టినవి.",
-  "Aa reservoirlu choosthe, mana oori cheruvula plan gurthosthundhi. Kaani ivi raathitho kattinavi.", 4,
+B("ponds", "ఈ రిజర్వాయర్లు చూస్తే, మన ఊరి చెరువుల ప్లాన్ గుర్తొస్తుంది. కానీ ఇవి రాతితో కట్టినవి.",
+  "Ee reservoirlu choosthe, mana oori cheruvula plan gurthosthundhi. Kaani ivi raathitho kattinavi.", 4,
   [ph("dh1", 50, motion="pan_right")])
 B("checkdams", "చెక్ డ్యామ్ లు, కాలువలు కట్టి, వర్షం నీటిని దాచుకున్నారు.",
   "Check damlu, kaaluvalu katti, varsham neetini dhaachukunnaaru.", 4,
@@ -621,7 +631,7 @@ B("unesco", "ట్వంటీ ట్వంటీ వన్ లో, యున�
   [ph("dh", motion="zoom_out")], callout="UNESCO, 2021")
 B("whathappened", "అంత తెలివైన మనుషులు... మరి ఏమైపోయారు?",
   "Antha thelivaina manushulu... mari emaipoyaaru?", 4,
-  [ph("dh24", 40, motion="zoom_out")])
+  [ph("rann", motion="zoom_out")])
 
 # ======================= CHAPTER 5: why the cities emptied =======================
 B("skeletons", "మొహెంజొదారో ఆఖరి పొరల్లో, కొందరి అస్థిపంజరాలు దొరికాయి.",
@@ -633,8 +643,8 @@ B("wheeler1947", "నైంటీన్ ఫార్టీ సెవెన్ �
       "the report open at a page of notes, wind turning nothing", "an excavation camp in the 1940s, canvas tent, brick ruins behind",
       light="hot afternoon light", camera="close-up from above, 50 mm lens", details="typed pages, trowel, khaki sun hat",
       avoid="readable words, people")])
-B("wheeler_doc", "ఆయన రాసిన మాట ఇది. చివర్లో, దాడి చేసి చంపేశారని.",
-  "Aayana raasina maata idhi. Chivarlo, dhaadi chesi champeshaarani.", 5,
+B("wheeler_doc", "ఆయన రాసిన మాట ఇది. చివరి రోజుల్లో, అక్కడ మనుషుల్ని ఊచకోత కోసినట్టు కనిపిస్తోందని.",
+  "Aayana raasina maata idhi. Chivari rojullo, akkada manushulni oochakotha kosinattu kanipisthondhani.", 5,
   scene=doc("Harappa 1946: the defences and cemetery R 37, Ancient India No. 3 (1947)",
             "R. E. M. Wheeler, Ancient India No. 3, ASI 1947 (archive.org): " + SRC["wheeler"], "\"INDRA STANDS ACCUSED\"",
             ["It may be no mere chance that at a late period of Mohenjo-daro men, women and children appear to have been massacred there."],
@@ -651,8 +661,8 @@ B("twist", "కానీ తర్వాత, కథ అడ్డం తిరి
 B("cause", "ఈ రోజు చాలా మంది సైంటిస్ట్స్, ఒక్క దాడి కంటే, ఇంకో కారణం వైపు చూస్తున్నారు.",
   "Ee roju chaalaa mandhi scientists, okka dhaadi kante, inko kaaranam vaipu choosthunnaaru.", 5,
   [ph("harmounds", 70, motion="pan_right")])
-B("sky", "ఆ కారణం ఆకాశంలోనే ఉంది. వర్షాలు తగ్గిపోయాయి.",
-  "Aa kaaranam aakaashamlone undhi. Varshaalu thaggipoyaayi.", 5,
+B("sky", "కారణం ఆకాశంలోనే ఉంది. వర్షాలు తగ్గిపోయాయి.",
+  "Kaaranam aakaashamlone undhi. Varshaalu thaggipoyaayi.", 5,
   [ai("a cloudless pale sky over dry cracked fields and a thin empty river bed",
       "noon heat, no cloud anywhere", "the northwest Indian plain thousands of years ago, dry fields, dead trees",
       weather="hot dry air, no clouds", light="harsh white sunlight", camera="wide shot, 24 mm lens, low angle",
@@ -672,8 +682,8 @@ B("snails", "కేంబ్రిడ్జ్ సైంటిస్ట్స్
       "the shells just taken from a sediment core", "a field camp beside a dry lake bed", people="only a hand",
       light="soft daylight", camera="macro close-up, 100 mm lens", details="tiny pointed spiral shells, grey mud",
       label="SNAIL SHELLS", label_te="నత్త గుల్లలు")])
-B("shells_record", "ఆ గుల్లల్లో, అప్పటి నీళ్ళ లెక్క దాగి ఉంది.",
-  "Aa gullallo, appati neella lekka dhaagi undhi.", 5,
+B("shells_record", "ఈ చిన్న గుల్లల్లో, అప్పటి నీళ్ళ లెక్క దాగి ఉంది.",
+  "Ee chinna gullallo, appati neella lekka dhaagi undhi.", 5,
   [ai("a long sediment core cut open on a laboratory table, layers of grey and brown mud with tiny shells",
       "a researcher's tool pointing at one layer", "a university earth-science laboratory",
       people="only a gloved hand", light="even lab light", camera="close-up, 50 mm lens",
@@ -687,8 +697,8 @@ B("cam_doc", "నాలుగు వేల వంద ఏళ్ళ క్రి�
 B("200yrs", "అలా దాదాపు రెండు వందల ఏళ్ళు, మామూలు వర్షాలు సరిగ్గా రాలేదు.",
   "Alaa dhaadhaapu rendu vandhala ellu, maamoolu varshaalu sariggaa raaledhu.", 5,
   [ph("hargranary", 60, motion="zoom_out")], callout="~200 YEARS")
-B("plusminus", "అయితే ఈ తేదీల్లో, వంద ఏళ్ళు అటూ ఇటూ తేడా ఉండొచ్చని, ఆ టీమ్ లోని సైంటిస్టే చెప్పారు.",
-  "Aithe ee thedheello, vandha ellu atoo itoo thedaa undochani, aa team loni scientiste cheppaaru.", 5,
+B("plusminus", "అయితే ఈ తేదీల్లో, వంద ఏళ్ళు అటూ ఇటూ తేడా ఉండొచ్చు. ఆ టీమ్ సైంటిస్టే ఈ మాట చెప్పారు.",
+  "Aithe ee thedheello, vandha ellu atoo itoo thedaa undochu. Aa team scientiste ee maata cheppaaru.", 5,
   [ph("harsketch", 50, motion="zoom_in")])
 B("egypt", "దాదాపు అదే కాలంలో, ఈజిప్ట్, గ్రీస్, మెసొపొటేమియా పతనాలకు కూడా, ఒక పెద్ద కరువే కారణం అంటున్నారు.",
   "Dhaadhaapu adhe kaalamlo, Egypt, Greece, Mesopotamia pathanaalaku kooda, oka pedda karuve kaaranam antunnaaru.", 5,
@@ -696,8 +706,8 @@ B("egypt", "దాదాపు అదే కాలంలో, ఈజిప్ట�
       "midday heat over the empty jars", "an ancient river valley in a desert, mud-brick walls far away",
       weather="hot dry wind", light="harsh white noon light", camera="wide shot, 35 mm lens", details="cracked mud, empty jars, dry palm",
       avoid="people, pyramids, text")])
-B("generations", "అంటే, దాదాపు ఎనిమిది తరాలు. తాత నుంచి మునిమనవడి దాకా, కరువే.",
-  "Ante, dhaadhaapu enimidhi tharaalu. Thaatha nunchi munimanavadi dhaakaa, karuve.", 5,
+B("generations", "ఊహించండి. దాదాపు ఎనిమిది తరాలు. తాత నుంచి మునిమనవడి దాకా, కరువే.",
+  "Oohinchandi. Dhaadhaapu enimidhi tharaalu. Thaatha nunchi munimanavadi dhaakaa, karuve.", 5,
   [ai("an old farmer and a small boy standing at the edge of a dry field, looking at an empty sky",
       "both looking up, waiting for rain", "a village field in northwest India thousands of years ago, dry soil",
       people="an old man in a plain cotton wrap and a boy of eight, seen from behind, faces not visible",
@@ -709,8 +719,8 @@ B("cave", "హిమాలయాల్లో, పిథోరాగఢ్ దగ
       light="one steady headlamp beam in darkness", camera="medium shot, 35 mm lens, low angle",
       details="wet limestone, growth rings, drops of water", avoid="people, glowing crystals, fantasy light",
       label="STALAGMITE", label_te="గుహ రాతి స్తంభం")])
-B("3droughts", "ఆ కాలంలో, మూడు పెద్ద కరువులు. ఒక్కోటి ఇరవై ఐదు నుంచి తొంభై ఏళ్ళు.",
-  "Aa kaalamlo, moodu pedda karuvulu. Okkoti iravai aidhu nunchi thombhai ellu.", 5,
+B("3droughts", "మూడు పెద్ద కరువులు. ఒక్కోటి ఇరవై ఐదు నుంచి తొంభై ఏళ్ళు.",
+  "Moodu pedda karuvulu. Okkoti iravai aidhu nunchi thombhai ellu.", 5,
   scene={"type": "checklist", "checklist": {"title": "THREE DROUGHTS", "items": [
       {"text": "కరువు 1", "ok": False, "at": 0.5}, {"text": "కరువు 2", "ok": False, "at": 1.5},
       {"text": "కరువు 3: 25 నుంచి 90 ఏళ్ళ మధ్య", "ok": False, "at": 2.5}]}}, callout="25-90 YEARS EACH", search=F["dh24"])
@@ -740,7 +750,10 @@ B("slowly", "ఒక్క రాత్రిలో కాదు. ఎన్నో
   [ph("mdsindh", 75, motion="zoom_in")])
 B("1500bc", "క్రీస్తు పూర్వం దాదాపు పదిహేను వందల నాటికి, పెద్ద నగరాలన్నీ చిన్నవయ్యాయి, లేదా ఖాళీ అయ్యాయి.",
   "Kreesthu poorvam dhaadhaapu padhihenu vandhala naatiki, pedda nagaraalannee chinnavayyaayi, ledhaa khaali ayyaayi.", 5,
-  [ph("md1924", 60, motion="zoom_out")])
+  scene=doc("Decline of Bronze Age 'megacities' linked to climate change", "University of Cambridge: " + SRC["cam_2014"],
+            "SHRANK OR ABANDONED",
+            ["But, by the mid 2nd millennium BC, all of the great urban centres had dramatically reduced in size or been abandoned."],
+            ["dramatically reduced in size or been abandoned"]), search=F["md1924"])
 B("adapt", "వాళ్ళు చేతులు ముడుచుకుని కూర్చోలేదు. కొత్త పరిస్థితికి అలవాటు పడటానికి ప్రయత్నించారు.",
   "Vaallu chethulu mudusukuni koorcholedhu. Kottha paristhithiki alavaatu padataaniki prayathninchaaru.", 5,
   [ai("Indus farmers planting a field of millet in dry ground with wooden digging sticks",
@@ -765,8 +778,8 @@ B("verdict", "ఒక్క మాటలో, కరువు బలమైన అ�
       {"text": "వర్షాలు తగ్గడం: బలమైన ఆధారాలు", "ok": True, "at": 0.6},
       {"text": "నది దారి మారడం: కొందరి వాదన", "ok": True, "at": 2.0},
       {"text": "ఒక్క పెద్ద దాడి: ఆధారం బలహీనం", "ok": False, "at": 3.4}]}}, search=F["mdstupa"])
-B("nobody", "పోసెల్ మాటల్లో... దీని వెనక ఏముందో, ఎవరికీ తెలీదు.",
-  "Possehl maatallo... dheeni venaka emundho, evarikee theleedhu.", 5,
+B("nobody", "పోసెల్ మాటల్లో, దీని వెనక ఏముందో ఎవరికీ తెలీదు. మరి మీ అంచనా ఏంటి?",
+  "Possehl maatallo, dheeni venaka emundho evarikee theleedhu. Mari mee anchanaa enti?", 5,
   [ph("mdstupa", 70, motion="zoom_out")])
 
 # ======================= CHAPTER 6: the last question =======================
@@ -778,15 +791,15 @@ B("decayed", "చెక్క బోర్డు ఎప్పుడో పాడ
   [ph("sign", 85, motion="zoom_in")])
 B("name_q", "ఆ బోర్డు, ఊరి పేరా? ఒక దేవుడి పేరా? ఎవరి పేరు?",
   "Aa board, oori peraa? Oka dhevudi peraa? Evari peru?", 6,
-  [ai("ten white letter shapes inlaid on a long weathered wooden board, lying in the sand before a stone gateway",
-      "the board seen close, its white shapes bright in the morning sun", DH_SET, light="bright morning sun",
-      camera="close medium shot, 50 mm lens, low angle", details="weathered wood grain, white inlay, sand",
-      avoid="readable words, Latin letters")])
+  scene={"type": "checklist", "checklist": {"title": "WHAT DO THE 10 SIGNS SAY?", "items": [
+      {"text": "ఊరి పేరా?", "ok": False, "at": 0.5},
+      {"text": "దేవుడి పేరా?", "ok": False, "at": 1.5},
+      {"text": "ఇంకెవరి పేరైనానా?", "ok": False, "at": 2.5}]}}, search=F["dh"])
 B("kingname", "రాజే లేని నగరంలో, రాజు పేరు ఉంటుందా?",
   "Raaje leni nagaramlo, raaju peru untundhaa?", 6,
   [ph("dh24", 75, motion="pan_right")])
-B("change", "ఆ పది అక్షరాలు చదివే రోజు, ఈ మొత్తం కథే మారిపోవచ్చు.",
-  "Aa padhi aksharaalu chadhive roju, ee motham kathe maaripovachu.", 6,
+B("change", "ఈ పది అక్షరాలు చదివే రోజు, ఈ మొత్తం కథే మారిపోవచ్చు.",
+  "Ee padhi aksharaalu chadhive roju, ee motham kathe maaripovachu.", 6,
   [ph("seals", 50, motion="zoom_out")])
 B("didnt_vanish", "ఒక విషయం మాత్రం పక్కా. ఈ మనుషులు మాయం కాలేదు.",
   "Oka vishayam maathram pakkaa. Ee manushulu maayam kaaledhu.", 6,
@@ -934,7 +947,7 @@ MORE_SHORTS = [
     {"from": KEY["enter"], "to": KEY["think"],
      "title": "4,500 ఏళ్ళ క్రితమే ఇంట్లో బాత్‌రూమ్! | Mohenjo-daro Drainage Telugu",
      "comment": "నాలుగున్నర వేల ఏళ్ళ క్రితం ఇంట్లో బావి, బాత్‌రూమ్. ఏది మిమ్మల్ని ఎక్కువ ఆశ్చర్యపరిచింది?"},
-    {"from": KEY["answer_in"], "to": KEY["million"],
+    {"from": KEY["tiny"], "to": KEY["million"],
      "title": "ఈ రాత చదివితే ఒక మిలియన్ డాలర్లు! | Indus Script Prize Telugu",
      "comment": "ఈ రాతని ఎప్పటికైనా ఎవరైనా చదువుతారని మీరు అనుకుంటున్నారా?"},
     {"from": KEY["who"], "to": KEY["onegenome"],
@@ -1020,6 +1033,18 @@ board = {
 
 if __name__ == "__main__":
     OUT.write_text(json.dumps(board, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    import subprocess, sys
+    subprocess.run([sys.executable, "-m", "ytauto.cta", str(OUT)], check=True, cwd=OUT.parents[2])
+    done = json.loads(OUT.read_text(encoding="utf-8"))   # ytauto.cta shifts shorts and claims, not more_shorts
+    at = next(i for i, b in enumerate(done["beats"]) if b.get("cta"))
+    n = sum(1 for b in done["beats"] if b.get("cta"))
+    for m in done["more_shorts"]:
+        assert not (m["from"] < at <= m["to"]), m
+        if m["from"] >= at:
+            m["from"] += n
+            m["to"] += n
+    OUT.write_text(json.dumps(done, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    BEATS[:] = done["beats"]
     words = sum(len(b["narration"].split()) for b in BEATS)
     shots = [s for b in BEATS for s in b.get("shots", [])]
     real = sum(1 for s in shots if s.get("search"))
