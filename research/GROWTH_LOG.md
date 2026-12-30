@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-30 17:19 (two waiting titles without the words people type)
+- Found: full videos get few views (55-220 at 48 h except Voyager). Of the new waiting scripts, K2-18b said "Planet" where YouTube suggests many "aliens telugu ..." searches (only 2 for "k2 18b telugu"), and Pataliputra had "City" in the middle of the typed "chandragupta maurya telugu story".
+- Changed (boards/queue, title only): "K2-18b Aliens Telugu" and "Chandragupta Maurya Telugu Story". Telugu halves, thumbnails and scripts unchanged; both videos are unpublished.
+- Will see: Studio "YouTube search" views and search words on these two. "aliens telugu" also shows film searches, so only a hint.
+- Rejected: rewriting the K2-18b script (read in full, strong, and its doubts match the newest studies found); other new titles (British, Indus, world war, Kalam: already carry typed words or nothing better is typed).
+
 ## 2026-12-30 15:25 (extra Shorts: the first line, in the stock already cut)
 - Found: the first-line check of today only looks at new scripts. Of 28 extra Shorts still waiting from the first five videos, 11 opened on a line no stranger can follow
   ("Then Saturn", "One of those", a bare date).
