@@ -1,14 +1,6 @@
 [
  {
   "at": "2026-12-30T14:49+05:30",
-  "file": "boards/queue/lost-chandrayaan-1.json",
-  "branch": "claude/short-first-lines",
-  "sha": "0034af5b4b60f962517a3453af9671b9c4f1f5c9",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:49+05:30",
   "file": "boards/queue/mangalyaan-sleeping-engine.json",
   "branch": "claude/short-first-lines",
   "sha": "eba07acce011a25bc0d6902f88ade65deab6333a",
@@ -329,5 +321,13 @@
   "problems": [
    "check could not run: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&titles=File%3AAn+old+Banyan+tree+near+Kummaripalem+01.jpg%7CFile%3AAndhra%"
   ]
+ },
+ {
+  "at": "2026-12-30T23:57+05:30",
+  "file": "boards/queue/yaganti.json",
+  "branch": "claude/temple-hooks",
+  "sha": "3ef5cb5b7b49b00a2a4b8d97d90c14052684558d",
+  "result": "merged",
+  "problems": []
  }
 ]
