@@ -1,14 +1,6 @@
 [
  {
   "at": "2026-12-30T14:39+05:30",
-  "file": "boards/queue/palace-treasure-on-the-run.json",
-  "branch": "claude/openings-not-alike",
-  "sha": "913f7483cc0a6a2b4a5a8a3e1095726c1d9f5afa",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T14:39+05:30",
   "file": "boards/queue/pataliputra-greek-guest.json",
   "branch": "claude/openings-not-alike",
   "sha": "1868c66e633b941807457869c47234b59e112775",
@@ -323,6 +315,14 @@
   "file": "boards/queue/alien-planet-k2-18b.json",
   "branch": "claude/planet-two-pictures",
   "sha": "614c028be27c917d1d67bce33292f5c5911c1cc1",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2026-12-30T18:42+05:30",
+  "file": "boards/queue/alien-planet-k2-18b.json",
+  "branch": "claude/planet-small-dot",
+  "sha": "8d7ce4c678ea812a40006e5c4d83543fe30e286e",
   "result": "merged",
   "problems": []
  }
