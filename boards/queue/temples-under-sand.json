@@ -1027,31 +1027,22 @@
    "chapter": 1,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
-   "visual": "brass oil lamps burning before a dark stone linga in a small granite sanctum",
+   "visual": "a long row of small brass oil lamps burning on a worn granite step inside an old temple hall",
    "shots": [
     {
      "still": {
-      "subject": "brass oil lamps burning before a dark stone linga in a small granite sanctum",
-      "moment": "a lamp being lit before the linga",
-      "people": "an elderly Karnataka temple priest in a white dhoti, sacred thread, vibhuti lines, seen from behind",
-      "setting": "a small dim granite sanctum of an old Karnataka Shiva temple: one smooth solid upright pillar with straight sides and a rounded dome top on a low round stone base, brass oil lamps, flowers",
+      "subject": "a long row of small brass oil lamps burning on a worn granite step inside an old temple hall",
+      "moment": "the last lamp in the row has just been lit, all flames upright",
+      "people": "no people visible",
+      "setting": "a dim pillared granite hall of an old Karnataka temple: square carved stone pillars, a flat stone ceiling, a worn stone step, marigold petals",
       "weather": "still air inside, dust floating in the light",
       "light": "warm flickering oil-lamp light, deep shadows",
-      "camera": "close shot, 50 mm lens",
+      "camera": "close shot, 50 mm lens, lamps in the lower half, dark pillars behind",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
-      "details": "flowers, a brass bell, smoke curling up",
-      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+      "details": "marigold petals, oil shining on the stone, thin smoke",
+      "avoid": "any statue, any idol, any linga, people, English text, signs, Mughal domes, pots, jars, magic glow, phones, plastic, cartoon"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "three small oil lamps flicker before a dark stone linga in a dim granite sanctum.",
-      "t1": "the flames sway gently and a thin line of smoke rises.",
-      "t2": "the camera stays almost still; the warm light stays steady to the end.",
-      "camera": "very slow push in",
-      "physics": "only the flames and smoke move",
-      "sound": "a soft temple bell far away"
-     },
-     "clip_from": "still"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1428,32 +1419,22 @@
    "chapter": 1,
    "search": "File:Vaidyanatheshwara Temple Thalakadu.jpg",
    "visual_type": "ai_image",
-   "visual": "a small gold nose ornament with a pearl sinking slowly through dark green river water",
+   "visual": "a small round gold nose ring with one white pearl, fully under dark green water, sinking",
    "shots": [
     {
      "still": {
-      "subject": "a small gold nose ornament with a pearl sinking slowly through dark green river water",
+      "subject": "a small round gold nose ring with one white pearl, fully under dark green water, sinking",
       "moment": "the jewel sinking, turning once",
       "people": "no people visible",
-      "setting": "a deep dark swirling pool in the Kaveri river beside a dark rocky bank in southern Karnataka, foam turning in one slow circle",
-      "weather": "dark monsoon clouds, gusts of wind",
-      "light": "flat grey overcast light",
-      "camera": "underwater close shot, 50 mm",
+      "setting": "deep under the surface of a river, only dark green water on all sides, no river bank and no sky in the picture",
+      "weather": "calm water under the surface",
+      "light": "one soft beam of daylight coming down from above",
+      "camera": "underwater close shot, 50 mm, the ornament in the centre",
       "grade": "moody teal shadows with warm amber highlights, deep blacks, realistic documentary photograph",
-      "details": "tiny bubbles, a thread of light from above",
-      "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
+      "details": "tiny air bubbles rising, fine silt in the water",
+      "avoid": "water surface, sky, clouds, trees, river bank, thread, string, chain, hands, people, English text, magic glow, plastic, cartoon"
      },
-     "motion": "zoom_in",
-     "clip": {
-      "t0": "a small gold ornament with a pearl sinks slowly through dark green water.",
-      "t1": "it turns once as it sinks, a few small bubbles rise past it.",
-      "t2": "it drifts down out of the light; the dim green light stays steady to the end.",
-      "camera": "steady, slight tilt down",
-      "physics": "only the jewel and bubbles move",
-      "sound": "muffled underwater hush"
-     },
-     "clip_from": "still",
-     "hero": true
+     "motion": "zoom_in"
     }
    ]
   },
