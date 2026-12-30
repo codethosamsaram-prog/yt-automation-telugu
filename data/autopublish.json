@@ -334,5 +334,83 @@
    "2026-12-31T13:00:00+05:30",
    "2026-12-31T16:00:00+05:30"
   ]
+ },
+ "dl17s-yzsPw": {
+  "title": "ఒక్క ఫోన్ కాల్... బ్యాంకు నుంచి 60 లక్షలు మాయం! | Nagarwala Case 1971 Telugu",
+  "topic": "Nagarwala case 1971: the Rs 60 lakh phone call",
+  "board": "boards/2026-12-28.json",
+  "run": "52720144535",
+  "number": "62",
+  "shorts": [
+   "psI_U9xTJiY",
+   "JfEYBDgUMGg",
+   "efm-cdkiQug",
+   "IEgebYuZ8vo"
+  ],
+  "comment": "ఒక్క ఫోన్ కాల్‌కి అరవై లక్షలు... ఆ ఫోన్ నిజంగా ఎవరు చేశారని మీరు అనుకుంటున్నారు?",
+  "score": 73.0,
+  "wrong_pictures": [
+   {
+    "file": "final_video.mp4",
+    "sec": 139.6,
+    "line": "story scene, narration \"Sardar Patel Marg dhaggara, dabbu pettenu oka taxi loki maarchaaru.\"",
+    "kind": "unrelated",
+    "why": "The image shows the Palmleaf Manuscripts Museum in Kerala, which has nothing to do with transferring money into a taxi near Sardar Patel Marg in Delhi."
+   },
+   {
+    "file": "final_video.mp4",
+    "sec": 158.0,
+    "line": "story scene, narration \"Akkadi nunchi neruga Parliament House ki. Akkada principal secretary Haksar ne kalisaaru.\"",
+    "kind": "unrelated",
+    "why": "The image shows a bundle of palm leaf manuscripts, which is unrelated to Parliament House or meeting principal secretary Haksar."
+   },
+   {
+    "file": "final_video.mp4",
+    "sec": 195.7,
+    "line": "story scene, narration \"Delhi poleesulu city motham jalleda pattaaru. Taxilu, hotellu, sathraalu.\"",
+    "kind": "unrelated",
+    "why": "The image shows ancient palm leaf manuscript leaves, which is unrelated to Delhi police searching the city, taxis, and hotels."
+   },
+   {
+    "file": "final_video.mp4",
+    "sec": 406.4,
+    "line": "story scene, narration \"Atu jaillo unna Nagarwalaki, September padhi nunchi gunde noppi modhalaindhi.\"",
+    "kind": "unrelated",
+    "why": "The visual shows ancient palm-leaf manuscripts on display, which is completely unrelated to Nagarwala experiencing chest pain in jail."
+   },
+   {
+    "file": "final_video.mp4",
+    "sec": 445.5,
+    "line": "story scene, narration \"May muppai, nineteen seventy two. Lok Sabha lo ee case meedha peddha charcha jarigindhi.\"",
+    "kind": "unrelated",
+    "why": "The visual shows ancient palm-leaf manuscripts, which is completely unrelated to a 1972 parliamentary debate in the Lok Sabha."
+   },
+   {
+    "file": "final_video.mp4",
+    "sec": 634.8,
+    "line": "story scene, narration \"Charithra dhaachina ilaanti nijamaina kesula kosam, subscribe chesukondi.\"",
+    "kind": "unrelated",
+    "why": " The image shows tourists under a banyan tree, which has nothing to do with the 1971 Nagarwala case or the narration."
+   },
+   {
+    "file": "short_2.mp4",
+    "sec": 17.0,
+    "line": "a vertical Short that tells ONE episode of this video, called '8 గంటల్లో 60 లక్షల దొంగ దొరికాడు! | Delhi 1971 Telugu'; a red banner stands o",
+    "kind": "unrelated",
+    "why": "The image shows ancient palm-leaf manuscripts, which has nothing to do with a 1971 bank fraud case in Delhi."
+   }
+  ],
+  "checked": "2026-12-30T17:26+05:30",
+  "status": "failed",
+  "problems": [
+   "wrong picture in final_video.mp4 at 139.6 s (unrelated): The image shows the Palmleaf Manuscripts Museum in Kerala, which has nothing to do with transferring money into a taxi near Sardar Patel Marg in Delhi.",
+   "wrong picture in final_video.mp4 at 158.0 s (unrelated): The image shows a bundle of palm leaf manuscripts, which is unrelated to Parliament House or meeting principal secretary Haksar.",
+   "wrong picture in final_video.mp4 at 195.7 s (unrelated): The image shows ancient palm leaf manuscript leaves, which is unrelated to Delhi police searching the city, taxis, and hotels.",
+   "wrong picture in final_video.mp4 at 406.4 s (unrelated): The visual shows ancient palm-leaf manuscripts on display, which is completely unrelated to Nagarwala experiencing chest pain in jail.",
+   "wrong picture in final_video.mp4 at 445.5 s (unrelated): The visual shows ancient palm-leaf manuscripts, which is completely unrelated to a 1972 parliamentary debate in the Lok Sabha.",
+   "wrong picture in final_video.mp4 at 634.8 s (unrelated):  The image shows tourists under a banyan tree, which has nothing to do with the 1971 Nagarwala case or the narration.",
+   "wrong picture in short_2.mp4 at 17.0 s (unrelated): The image shows ancient palm-leaf manuscripts, which has nothing to do with a 1971 bank fraud case in Delhi."
+  ],
+  "looks": 1
  }
 }
