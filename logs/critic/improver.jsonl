@@ -99,3 +99,4 @@
 {"at": "20261230-0845", "branch": "improve/2026-12-30-slv3-brief", "result": "merged", "change": "chore(research): facts and sources for the SLV-3 story (1979 fall, 1980 success)", "selfcheck_tail": ""}
 {"at": "20261230-0903", "branch": "improve/2026-12-30-slv3-builder", "result": "merged", "change": "chore(research): builder of the SLV-3 script", "selfcheck_tail": ""}
 {"at": "20261230-0910", "branch": "improve/2026-12-30-openings-not-alike", "result": "merged", "change": "improve(openings): the writer warns when two waiting scripts open with the same sentence", "selfcheck_tail": ""}
+{"at": "20261230-0910", "branch": "improve/2026-12-30-slv3-builder-2", "result": "merged", "change": "chore(research): SLV-3 builder with archived sources", "selfcheck_tail": ""}
