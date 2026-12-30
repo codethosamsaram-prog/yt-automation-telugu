@@ -741,6 +741,18 @@ def same_opening(lines: list[str], others: dict[str, list[str]]) -> list[str]:
     return out
 
 
+def repeated_photos(beats: list[dict]) -> list[str]:
+    """One exact photo file named twice, also behind `footage` (2026-12-30: the render never shows it twice, so the second line
+    holds one picture for longer or gets an unrelated one; the 1971 call failed its checks twice)."""
+    seen: dict[str, list[int]] = {}
+    for i, x in enumerate(beats):
+        for s in [] if x.get("cta") else x.get("shots") or []:
+            if (q := str(s.get("search") or "")).lower().startswith("file:"):
+                seen.setdefault(q.lower(), []).append(i)
+    return [f"photo {q[5:65]!r} is named {len(v)} times (beats {', '.join(map(str, v))}): give each shot its own file"
+            for q, v in seen.items() if len(v) > 1]
+
+
 def lingam_clips(beats: list[dict]) -> list[str]:
     """AI video clips that draw a Shiva lingam (26 and 30 Dec 2026: the model made a pot of it, twice, with careful words too)."""
     out = []
@@ -950,5 +962,6 @@ if __name__ == "__main__":
               for f in sorted((settings.ROOT / "boards" / "queue").glob("*.json")) if f.stem != Path(args[0]).stem}
     b["warnings"] += same_opening([x["narration"] for x in b["beats"]], others)
     b["warnings"] += lingam_clips(json.loads(Path(args[0]).read_text(encoding="utf-8"))["beats"])
+    b["warnings"] += repeated_photos(json.loads(Path(args[0]).read_text(encoding="utf-8"))["beats"])
     for w in b["warnings"]:
         print("warning:", w)

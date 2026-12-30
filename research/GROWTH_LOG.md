@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-30 19:45 (the same photo named many times in waiting scripts)
+- Found: full videos lose viewers early (still watching at 0:30: 43-74%, target 65%). The render never shows one photo twice, so a line then keeps one picture longer or gets another one. Repeats: K2-18b 18, the palace treasure 14, Mangalyaan 10; five more scripts 1-6.
+- Changed (ytauto/writer.py): a warning names each photo used twice and its beats, so new and reworked scripts name their own files. It blocks nothing; no video or script changed.
+- Will see: no such warning on scripts written from now on. Views cannot show this.
+- Still open: new photos for those three scripts. Wikimedia refused this session's searches ("too many requests"), so a later run should try, the palace story first. Rejected: close-up cuts of the same photo (near copies are dropped too).
+
 ## 2026-12-30 17:19 (two waiting titles without the words people type)
 - Found: full videos get few views (55-220 at 48 h except Voyager). Of the new waiting scripts, K2-18b said "Planet" where YouTube suggests many "aliens telugu ..." searches (only 2 for "k2 18b telugu"), and Pataliputra had "City" in the middle of the typed "chandragupta maurya telugu story".
 - Changed (boards/queue, title only): "K2-18b Aliens Telugu" and "Chandragupta Maurya Telugu Story". Telugu halves, thumbnails and scripts unchanged; both videos are unpublished.
