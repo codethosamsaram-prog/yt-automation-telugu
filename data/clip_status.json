@@ -36,6 +36,13 @@
    "pct": 0,
    "ready": false
   },
+  "boards/queue/indus-silent-cities.json": {
+   "board_id": "indus-silent-cities",
+   "done": 0,
+   "total": 8,
+   "pct": 0,
+   "ready": false
+  },
   "boards/queue/lepakshi.json": {
    "board_id": "lepakshi",
    "done": 6,
