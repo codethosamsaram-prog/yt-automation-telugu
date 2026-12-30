@@ -336,10 +336,10 @@
    ],
    "status": "fact",
    "sources": [
-    "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/north-korea/",
-    "https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/CoIDPRK/Report/A.HRC.25.CRP.1_ENG.doc"
+    "https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/CoIDPRK/Report/A.HRC.25.CRP.1_ENG.doc",
+    "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/north-korea/"
    ],
-   "quote": "Incarceration in a kwanliso was in most cases for life and in many cases included three generations of the prisoner’s family."
+   "quote": "the inmates of all other existing prison camps are incarcerated for life without any chance of release"
   },
   {
    "claim": "No definitive count exists; most estimates put political prisoners at 80,000 to 120,000, about 1 in every 200 citizens.",
@@ -351,11 +351,11 @@
    ],
    "status": "fact",
    "sources": [
-    "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/north-korea/",
     "https://documents.un.org/api/symbol/access?s=A/HRC/25/63&l=en&t=pdf",
+    "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/north-korea/",
     "https://archive.org/details/2015-the-hidden-gulag-iv-gender-repression-and-prisoner-disappearances-committee"
    ],
-   "quote": "most external estimates were between 80,000 and 120,000"
+   "quote": "it is estimated that between 80,000 and 120,000 political prisoners are currently detained in four large political prison camps"
   },
   {
    "claim": "North Korea denies that the political prison camps exist, but they are visible on satellite imagery.",
@@ -593,9 +593,9 @@
    ],
    "status": "fact",
    "sources": [
-    "https://images.nasa.gov/details/iss038e038300",
-    "https://images.nasa.gov/details/GSFC_20171208_Archive_e001639",
-    "https://www.smithsonianmag.com/smart-news/nasa-image-shows-north-korea-still-dark-180949912/"
+    "https://earthobservatory.nasa.gov/images/83182/the-koreas-at-night",
+    "https://www.smithsonianmag.com/smart-news/nasa-image-shows-north-korea-still-dark-180949912/",
+    "https://images.nasa.gov/details/GSFC_20171208_Archive_e001639"
    ],
    "quote": "North Korea is almost completely dark compared to neighboring South Korea and China."
   },
@@ -675,11 +675,11 @@
    ],
    "status": "fact",
    "sources": [
-    "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/north-korea/",
     "https://documents.un.org/api/symbol/access?s=A/HRC/25/63&l=en&t=pdf",
+    "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/north-korea/",
     "https://www.state.gov/reports/2022-country-reports-on-human-rights-practices/north-korea/"
    ],
-   "quote": "By year’s end, the government was known to be operating six kwanliso"
+   "quote": "Satellite imagery proves that the camp system continues to be in operation."
   },
   {
    "claim": "A 2020 law against reactionary ideology allows punishments up to the death penalty for foreign media; the UN reported executions for distributing it.",
@@ -691,22 +691,22 @@
    ],
    "status": "fact",
    "sources": [
-    "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/north-korea/",
-    "https://news.un.org/en/story/2025/09/1165837"
+    "https://news.un.org/en/story/2025/09/1165837",
+    "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/north-korea/"
    ],
-   "quote": "punishments including the death penalty for accessing foreign information"
+   "quote": "escapees said that from 2020, execution has been used for the distribution of unauthorized media"
   },
   {
-   "claim": "Children are punished in schooling for the songbun and transgressions of family members.",
+   "claim": "The descendants of people with low songbun are often kept out of higher education.",
    "beats": [
     125
    ],
    "status": "fact",
    "sources": [
-    "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/north-korea/",
-    "https://documents.un.org/api/symbol/access?s=A/HRC/25/63&l=en&t=pdf"
+    "https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/CoIDPRK/Report/A.HRC.25.CRP.1_ENG.doc",
+    "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/north-korea/"
    ],
-   "quote": "subjected them to punishment and disadvantages because of the songbun loyalty classification system and collective punishment for transgressions of family members"
+   "quote": "their descendants often were excluded from higher education"
   },
   {
    "claim": "After release she fled to China, was forced back and arrested again; in 2009 she reached South Korea via China, Laos and Thailand.",
@@ -4374,8 +4374,8 @@
    "seed_beat": 121
   },
   {
-   "narration": "స్కూల్ పిల్లల్ని కూడా, ఇంట్లో వాళ్ళ తప్పుకి శిక్షిస్తున్నారని అమెరికా రిపోర్ట్ రాసింది.",
-   "narration_roman": "School pillalni kooda, intlo vaalla thappuki shikshisthunnaarani America report raasindi.",
+   "narration": "తక్కువ ముద్ర ఉన్నవాళ్ళ పిల్లలకి, పై చదువులు కూడా చాలాసార్లు దొరకవు.",
+   "narration_roman": "Thakkuva mudra unnavaalla pillalaki, pai chaduvulu kooda chaalaasaarlu dorakavu.",
    "chapter": 6,
    "search": "iss038e038300",
    "visual_type": "ai_image",
