@@ -1669,61 +1669,39 @@
    "narration": "భూమికి పదిహేను లక్షల కిలోమీటర్ల దూరంలో, చల్లని చీకట్లో నిలబడి చూస్తుంది.",
    "narration_roman": "Bhoomiki padihenu lakshala kilometerla dooramlo, challani cheekatlo nilabadi choosthundi.",
    "chapter": 2,
-   "search": "File:James Webb Primary Mirror.jpg",
+   "search": "File:James Webb Space Telescope 2009 top.jpg",
    "visual_type": "ai_image",
-   "visual": "the James Webb telescope: a wide honeycomb mirror of eighteen gold hexagons standing on a long silver kite-shaped sunshi",
+   "visual": "real archive picture: File:James Webb Space Telescope 2009 top.jpg",
    "shots": [
     {
-     "still": {
-      "subject": "the James Webb telescope: a wide honeycomb mirror of eighteen gold hexagons standing on a long silver kite-shaped sunshield",
-      "moment": "a golden eye in the dark",
-      "people": "no people visible",
-      "setting": "black space, the telescope alone, small sharp stars",
-      "weather": "no air, still vacuum",
-      "light": "hard white sunlight from below, steady to the end",
-      "camera": "three-quarter view, 35 mm lens",
-      "grade": "natural gold and silver on black, realistic space photo look",
-      "details": "gold hexagons reflecting stars, silver sheets",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, extra moons, spaceships with windows"
-     },
-     "motion": "zoom_out",
-     "clip": {
-      "t0": "the golden mirror stands still in the dark.",
-      "t1": "a soft reflection slides slowly across the gold hexagons.",
-      "t2": "the camera comes a little closer to the mirror.",
-      "camera": "very slow push in",
-      "physics": "rigid craft, only light moves",
-      "sound": "deep quiet hum"
-     },
-     "clip_from": "still",
-     "hero": true
+     "search": "File:James Webb Space Telescope 2009 top.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
-   ]
+   ],
+   "pick": 1
   },
   {
    "narration": "సూర్యుడి వేడి తగలకుండా, టెన్నిస్ కోర్ట్ అంత పెద్ద గొడుగు కూడా ఉంది.",
    "narration_roman": "Sooryudi vedi thagalakundaa, tennis court antha pedda godugu kooda undi.",
    "chapter": 2,
-   "search": "File:James Webb Space Telescope Mirror Seen in Full Bloom (33433274343).jpg",
+   "search": "File:James Webb Space Telescope (artist's impression) (jwst poster01).jpg",
    "visual_type": "ai_image",
-   "visual": "a very large flat kite-shaped silver sheet with five thin layers, bright sun on one side and dark on the other",
+   "visual": "real archive picture: File:James Webb Space Telescope (artist's impression) (jwst poster01).jpg",
    "shots": [
     {
-     "still": {
-      "subject": "a very large flat kite-shaped silver sheet with five thin layers, bright sun on one side and dark on the other",
-      "moment": "a sunshade as big as a tennis court",
-      "people": "no people visible",
-      "setting": "black space, the telescope alone, small sharp stars",
-      "weather": "no air, still vacuum",
-      "light": "hard white sunlight from below, steady to the end",
-      "camera": "low wide shot, 28 mm lens",
-      "grade": "natural gold and silver on black, realistic space photo look",
-      "details": "thin crinkled silver film, tight edges",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, extra moons, spaceships with windows"
-     },
+     "search": "File:James Webb Space Telescope (artist's impression) (jwst poster01).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
-   ]
+   ],
+   "pick": 1
   },
   {
    "narration": "గ్రహం నక్షత్రం ముందుకి రాగానే, కొంచెం వెలుగు దాని గాలిలోంచి దూరి వస్తుంది.",
@@ -3833,27 +3811,21 @@
    "narration": "వేల ఏళ్ల ప్రశ్న. ఒక్క రోజు చూపు దానికి దారి చూపించొచ్చు.",
    "narration_roman": "Vela ella prasna. Okka roju choopu daaniki daari choopinchochu.",
    "chapter": 6,
-   "search": "File:Mullard Radio Astronomy Observatory - geograph.org.uk - 4991327.jpg",
+   "search": "File:James Webb Space Telescope Artist Conception - 50489833002.jpg",
    "visual_type": "ai_image",
-   "visual": "the James Webb telescope: a wide honeycomb mirror of eighteen gold hexagons standing on a long silver kite-shaped sunshi",
+   "visual": "real archive picture: File:James Webb Space Telescope Artist Conception - 50489833002.jpg",
    "shots": [
     {
-     "still": {
-      "subject": "the James Webb telescope: a wide honeycomb mirror of eighteen gold hexagons standing on a long silver kite-shaped sunshield, seen from behind facing a field of stars",
-      "moment": "one day of looking",
-      "people": "no people visible",
-      "setting": "black space, the telescope alone, small sharp stars",
-      "weather": "no air, still vacuum",
-      "light": "hard white sunlight from below, steady to the end",
-      "camera": "wide shot, 28 mm lens",
-      "grade": "natural gold and silver on black, realistic space photo look",
-      "details": "silver sheets, tiny stars",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, extra moons, spaceships with windows"
-     },
+     "search": "File:James Webb Space Telescope Artist Conception - 50489833002.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
-   "seed_beat": 115
+   "seed_beat": 115,
+   "pick": 1
   },
   {
    "narration": "కానీ గ్యాస్ ఉందని తేలినా, దాన్ని తయారు చేసింది ప్రాణమేనా అన్నది ఇంకా పెద్ద ప్రశ్న.",
