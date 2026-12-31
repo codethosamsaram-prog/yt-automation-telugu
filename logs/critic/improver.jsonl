@@ -127,3 +127,4 @@
 {"at": "20261230-1952", "branch": "improve/20261231-0125-publish-grow-questions", "result": "merged", "change": "Six extra Shorts from the next two space videos now end on a question that leads viewers to the full video", "selfcheck_tail": ""}
 {"at": "20261230-2151", "branch": "improve/20261231-0319-publish-grow-openings", "result": "merged", "change": "Five coming Shorts now say in their first line who or which place they are about", "selfcheck_tail": ""}
 {"at": "20261230-2352", "branch": "improve/20261231-0535-publish-grow-titles", "result": "merged", "change": "Coming Short titles no longer say the story's name twice and read as proper titles", "selfcheck_tail": ""}
+{"at": "20261231-0153", "branch": "improve/20261231-0721-publish-grow-repeats", "result": "merged", "change": "Coming videos show a photo again where it is named twice, instead of a wrong picture or a stopped video", "selfcheck_tail": ""}
