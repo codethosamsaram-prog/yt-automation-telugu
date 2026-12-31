@@ -141,13 +141,6 @@
    "pct": 0,
    "ready": false
   },
-  "boards/queue/temples-under-sand.json": {
-   "board_id": "temples-under-sand",
-   "done": 6,
-   "total": 6,
-   "pct": 100,
-   "ready": true
-  },
   "boards/queue/yaganti.json": {
    "board_id": "yaganti",
    "done": 0,
@@ -166,6 +159,13 @@
    "board_id": "lost-chandrayaan-1",
    "done": 8,
    "total": 8,
+   "pct": 100,
+   "ready": true
+  },
+  "boards/2026-12-31.json": {
+   "board_id": "temples-under-sand",
+   "done": 6,
+   "total": 6,
    "pct": 100,
    "ready": true
   }
