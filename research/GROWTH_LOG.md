@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-31 17:18 (a line in the British script that sounds wrong to anyone who knows Madras)
+- Found: full videos lose viewers early (at 0:30: 45-73%, goal 65%). The first chapter card falls at 33-68 s in the waiting scripts, but the plan asks for no visible change before 2 January. So looked for real mistakes: the British script (his pick, waiting) said "1757 Bengal, 1803 Madras, Bombay"; the British held Madras town from the 1600s.
+- Changed (boards/queue/british-never-came.json, beat 52, both narration lines): now "by 1803 the Madras and Bombay provinces", as the source (Maddison) says. Pictures unchanged.
+- Will see: no correction comments on this line. A mistake fix, too small to show in views. Read the Talakadu script in full: nothing to change.
+- For the manager: after the 1971 call has 48 hours, one test could be the first chapter card off (or later than 90 s), judged by share still watching at 1:00.
+
 ## 2026-12-31 15:20 (the few-words thumbnail never reached a real video)
 - Found: clicks are weak (home page 3.7-4.2%, goal 5%). The render reads the board after validation, which silently dropped `few_words`, `layout`, `scene_only` and `scene_photo`; thumbnail samples read the raw file, so they looked right. No waiting temple script had `few_words` either.
 - Changed (ytauto/writer.py, selfcheck test): those settings now survive, and a temple board without `few_words` gets a warning. The 6 waiting temple scripts have it; Yaganti shows the Nandi photo. Outside the simple/full test.
