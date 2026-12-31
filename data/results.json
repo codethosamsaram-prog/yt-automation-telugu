@@ -11,6 +11,10 @@
    "48h": {
     "views": 240,
     "age_h": 48
+   },
+   "7d": {
+    "views": 242,
+    "age_h": 168
    }
   }
  },
@@ -565,6 +569,10 @@
    "24h": {
     "views": 212,
     "age_h": 24
+   },
+   "48h": {
+    "views": 233,
+    "age_h": 48
    }
   }
  },
@@ -682,7 +690,12 @@
   "title": "నిప్పులో కూడా కరగని ఆరు విగ్రహాలు?! | Gandikota Fort Mystery Telugu",
   "short": false,
   "published": "2026-12-30T12:30:40Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 38,
+    "age_h": 24
+   }
+  }
  },
  "JLE05FmTVdU": {
   "title": "కొండ ఎక్కిన తుపాకులు! | Gandikota Siege 1652 Telugu #Shorts",
@@ -736,6 +749,12 @@
   "title": "ఒకే దారి, ఒకే గేటు! | Gandikota Fort Secrets Telugu #Shorts",
   "short": true,
   "published": "2026-12-31T10:30:28Z",
+  "marks": {}
+ },
+ "Sg4720Iwqu0": {
+  "title": "చంద్రుడి నుంచి తిరిగొచ్చిన ఇస్రో వాహనం! | ISRO Brought It Back, Chandrayaan 3 Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-31T11:30:31Z",
   "marks": {}
  }
 }
