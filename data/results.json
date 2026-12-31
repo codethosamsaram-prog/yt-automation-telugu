@@ -550,6 +550,10 @@
    "24h": {
     "views": 1,
     "age_h": 24
+   },
+   "48h": {
+    "views": 1,
+    "age_h": 48
    }
   }
  },
@@ -634,7 +638,12 @@
   "title": "గుడిని తరలించాలా, వదిలేయాలా? | Two Sangameswara Temples Telugu #Shorts",
   "short": true,
   "published": "2026-12-30T10:30:00Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 1109,
+    "age_h": 24
+   }
+  }
  },
  "EK-UOT1p5AY": {
   "title": "గుడిలోకి నీళ్ళు ఇలా వస్తాయి! | Sangameswaram Goes Under Telugu #Shorts",
@@ -710,6 +719,12 @@
   "title": "నాసా ఈ రికార్డుని రిజెక్ట్ చేసింది! | NASA Rejected the Golden Record, Voyager 1 Telugu #Shorts",
   "short": true,
   "published": "2026-12-31T06:15:18Z",
+  "marks": {}
+ },
+ "IWEcvGJheA0": {
+  "title": "నీళ్ళలోంచి బయటకొచ్చే గుడి! | Sangameswaram Comes Back Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-31T09:00:34Z",
   "marks": {}
  }
 }
