@@ -257,6 +257,9 @@ class ThumbPhoto(BaseModel):
 
 class ThumbDesign(BaseModel):
     """The owner-approved thumbnail (2026-12-22, ytauto/thumb_v3.py)."""
+    # keep few_words, layout, scene_only, scene_photo, scene_seed: validate() dumps the board for the render, and
+    # until 2026-12-31 these were silently lost there (the samples, made from the raw file, showed them)
+    model_config = {"extra": "allow"}
     subject: str = Field(min_length=60, max_length=900, description=(
         "ONE huge close-up on the left (statue head, creature, skull, cobra, object), whole inside the frame with empty "
         "space around it, plain dark background. A real photograph in ordinary light, natural colours, no magic glow (CLAUDE.md rule 7, LEARNED). "
@@ -516,6 +519,10 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
         if stems(lab) and not stems(lab) & stems(board["title"].split("|")[0]):
             board["warnings"].append(f"thumbnail label {lab!r} shares no word with the title's hook: the picture must ask the same "
                                      "question the title asks (critic T12 rated a mismatch 4/10)")
+    if td and board.get("category") == "temple":
+        few = getattr(td, "few_words", None) if not isinstance(td, dict) else td.get("few_words")
+        if not few:
+            board["warnings"].append('thumbnail_design: a temple video gets "few_words": true (owner\'s yes 2026-12-31)')
     # "టైమ్ ప్రకారం" sounds like "according to the time": a board citing TIME must say "టైమ్ మేగజైన్" (2026-12-29)
     if any("time.com/" in s for c in board.get("claims") or [] for s in c.get("sources") or []):
         bare = [i for i, b in enumerate(board["beats"])
