@@ -45,6 +45,34 @@ def _synthetic(tmp: Path) -> None:
     (tmp / "qa" / "report.json").write_text(json.dumps({"duration": 690, "checks": {"x": {"pass": True}}}))
 
 
+def _start_job_problems(tmp: Path) -> list[str]:
+    """tools/start_job.sh tries again after a GitHub error, and never starts the same job twice (a pretend `gh`)."""
+    import os
+    import shutil
+    import subprocess
+    bash = shutil.which("bash")
+    if not bash or "system32" in bash.lower():   # Windows' own bash is WSL: the cloud gate runs this test
+        return []
+    d = tmp / "start_job"
+    d.mkdir(parents=True, exist_ok=True)
+    gh = d / "gh"
+    gh.write_text('#!/usr/bin/env bash\ncd "$(dirname "$0")"\n'
+                  'if [ "$2" = list ]; then echo "$LISTED"; exit 0; fi\n'
+                  'echo x >> starts\n[ "$(wc -l < starts)" -ge "$WORKS_AT" ]\n', encoding="utf-8", newline="\n")
+    gh.chmod(0o755)
+    script, bad = Path(__file__).resolve().parent.parent / "tools" / "start_job.sh", []
+    for name, works_at, listed, code, starts in (("starts at once", 1, 0, 0, 1), ("starts at the third try", 3, 0, 0, 3),
+                                                 ("an error, but it did start", 9, 1, 0, 1), ("never starts", 9, 0, 1, 4)):
+        (d / "starts").unlink(missing_ok=True)
+        env = {**os.environ, "PATH": f"{d}{os.pathsep}{os.environ['PATH']}", "START_JOB_WAIT": "0",
+               "WORKS_AT": str(works_at), "LISTED": str(listed)}
+        r = subprocess.run([bash, script.as_posix(), "x.yml"], env=env, capture_output=True, timeout=60)
+        n = len((d / "starts").read_text().split()) if (d / "starts").exists() else 0
+        if (r.returncode, n) != (code, starts):
+            bad.append(f"tools/start_job.sh, {name}: exit {r.returncode} after {n} starts, expected {code} after {starts}")
+    return bad
+
+
 def main() -> int:
     if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
         sys.stdout.reconfigure(encoding="utf-8")
@@ -680,6 +708,9 @@ def main() -> int:
     if hashlib.sha1((prompts.STYLE_VID_ID + "|" + prompts.AVOID_ID).encode()).hexdigest()[:16] != "3c76a41cb6c88db1":
         bad.append("prompts.STYLE_VID_ID / AVOID_ID were edited: every made clip would be orphaned (edit STYLE_VID / "
                    "AVOID instead)")
+
+    with tempfile.TemporaryDirectory() as td:
+        bad += _start_job_problems(Path(td))
 
     for b in bad:
         print("FAIL", b)
