@@ -1639,19 +1639,12 @@
    "visual": "a long brick veranda floor with the stumps of old pillar bases in a line",
    "shots": [
     {
-     "still": {
-      "subject": "a long brick veranda floor with the stumps of old pillar bases in a line",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "high three-quarter angle, 28 mm lens",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "pan_left"
+     "search": "File:Buddhist Vihara Nalanda University India - panoramio.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1776,19 +1769,12 @@
    "visual": "a narrow brick corridor between two thick ruined walls, morning light at the far end",
    "shots": [
     {
-     "still": {
-      "subject": "a narrow brick corridor between two thick ruined walls, morning light at the far end",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "high three-quarter angle, 28 mm lens",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "zoom_in"
+     "search": "File:Buddhist Institute Nalanda University India - panoramio (1).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ]
   },
@@ -1828,18 +1814,11 @@
    "visual": "low broken brick walls of a monastery courtyard with a raised brick platform in the middle",
    "shots": [
     {
-     "still": {
-      "subject": "low broken brick walls of a monastery courtyard with a raised brick platform in the middle",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
+     "search": "File:Ancient Indian Knowledge 8.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_out"
     }
    ]
@@ -1965,18 +1944,11 @@
    "visual": "a long straight brick path between a row of monasteries and a row of temple mounds",
    "shots": [
     {
-     "still": {
-      "subject": "a long straight brick path between a row of monasteries and a row of temple mounds",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
+     "search": "File:Architecture of Nalanda University.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ],
@@ -1992,18 +1964,11 @@
    "visual": "the whole row of red-brick monastery ruins seen from far away across a green lawn",
    "shots": [
     {
-     "still": {
-      "subject": "the whole row of red-brick monastery ruins seen from far away across a green lawn",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "medium shot, 35 mm lens, eye level",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
+     "search": "File:Grave Yard, Nalanda University, Rajgir, Bihar, India.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -2053,18 +2018,11 @@
    "visual": "a ruined red-brick monastery wall with a row of small square niches, soft morning light",
    "shots": [
     {
-     "still": {
-      "subject": "a ruined red-brick monastery wall with a row of small square niches, soft morning light",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
+     "search": "File:Inside Ancient Nalanda ruins.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     },
     {
@@ -2119,19 +2077,12 @@
    "visual": "the top of a brick stair on a ruined monastery wall, green lawn far below",
    "shots": [
     {
-     "still": {
-      "subject": "the top of a brick stair on a ruined monastery wall, green lawn far below",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "zoom_in"
+     "search": "File:Buddhist Institute Nalanda University India - panoramio.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2180,19 +2131,12 @@
    "visual": "the long northern brick boundary of the ruins with trees behind",
    "shots": [
     {
-     "still": {
-      "subject": "the long northern brick boundary of the ruins with trees behind",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "zoom_out"
+     "search": "File:Ancient Nalanda vishvavidyalay remains pic 16.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     },
     {
      "search": "File:Nalanda - 039 Monastic Wall and Trees (9250741035).jpg",
@@ -2262,19 +2206,12 @@
    "visual": "a long row of excavated red-brick monastery blocks with thick walls and stairs, green lawns between them",
    "shots": [
     {
-     "still": {
-      "subject": "a long row of excavated red-brick monastery blocks with thick walls and stairs, green lawns between them",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "medium shot, 35 mm lens, eye level",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "zoom_out"
+     "search": "File:A view of Nalanda.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2312,19 +2249,12 @@
    "visual": "the tall stepped red-brick mound of the main stupa at Nalanda with small votive stupas around its base",
    "shots": [
     {
-     "still": {
-      "subject": "the tall stepped red-brick mound of the main stupa at Nalanda with small votive stupas around its base",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "high three-quarter angle, 28 mm lens",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "zoom_in"
+     "search": "File:Temple 3 - Sariputta Stupa - Nalanda Mahavihara (1).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "callout": "800",
@@ -2432,19 +2362,12 @@
    "visual": "the corner of a ruined monastery with a brick stair going up to nowhere",
    "shots": [
     {
-     "still": {
-      "subject": "the corner of a ruined monastery with a brick stair going up to nowhere",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "medium shot, 35 mm lens, eye level",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "pan_left"
+     "search": "File:Archeological Ruins of Nalanda Mahavihara.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2482,19 +2405,12 @@
    "visual": "a broad brick staircase climbing the side of a ruined monastery wall",
    "shots": [
     {
-     "still": {
-      "subject": "a broad brick staircase climbing the side of a ruined monastery wall",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "high three-quarter angle, 28 mm lens",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "pan_right"
+     "search": "File:Architecture in ancinent India.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ]
   },
@@ -3007,18 +2923,11 @@
    "visual": "rows of small square brick cells around an open courtyard, seen from a high wall",
    "shots": [
     {
-     "still": {
-      "subject": "rows of small square brick cells around an open courtyard, seen from a high wall",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
+     "search": "File:Cells - panoramio.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
@@ -3033,18 +2942,11 @@
    "visual": "a ruined brick doorway leading into a small square cell",
    "shots": [
     {
-     "still": {
-      "subject": "a ruined brick doorway leading into a small square cell",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
+     "search": "File:Ancient Indian Knowledge 7.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_right"
     }
    ],
@@ -3154,19 +3056,12 @@
    "visual": "low broken brick walls of a monastery courtyard with a raised brick platform in the middle",
    "shots": [
     {
-     "still": {
-      "subject": "low broken brick walls of a monastery courtyard with a raised brick platform in the middle",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "pan_right"
+     "search": "File:Buddhist Institute Nalanda University India - panoramio (3).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 84
@@ -3208,18 +3103,11 @@
    "visual": "the stepped side of a big brick stupa mound seen close, small votive stupas in front",
    "shots": [
     {
-     "still": {
-      "subject": "the stepped side of a big brick stupa mound seen close, small votive stupas in front",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "medium shot, 35 mm lens, eye level",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
+     "search": "File:Temple 3 - Sariputta Stupa - Stucco Works - Nalanda Mahavihara (11).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "pan_left"
     }
    ],
@@ -3286,19 +3174,12 @@
    "reveal": true,
    "shots": [
     {
-     "still": {
-      "subject": "a long straight brick path between a row of monasteries and a row of temple mounds",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "high three-quarter angle, 28 mm lens",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "pan_right"
+     "search": "File:ARCHEOLOGICAL AND ARCHITECURTAL MARVEL , THE RUINS OF NALANDA.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 89
@@ -3367,19 +3248,12 @@
    "visual": "the top of a brick stair on a ruined monastery wall, green lawn far below",
    "shots": [
     {
-     "still": {
-      "subject": "the top of a brick stair on a ruined monastery wall, green lawn far below",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "zoom_out"
+     "search": "File:NalandaUniversityRuins7-Nalanda-Bihar-N-BR-43.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 91
@@ -3393,19 +3267,12 @@
    "visual": "thick red-brick walls of two monastery blocks with a narrow lawn path between them",
    "shots": [
     {
-     "still": {
-      "subject": "thick red-brick walls of two monastery blocks with a narrow lawn path between them",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "pan_left"
+     "search": "File:Architecture of Ancient India.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "callout": "3",
@@ -3421,19 +3288,12 @@
    "visual": "a brick floor of a ruined courtyard with the round mouth of an old well",
    "shots": [
     {
-     "still": {
-      "subject": "a brick floor of a ruined courtyard with the round mouth of an old well",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "medium shot, 35 mm lens, eye level",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "zoom_in"
+     "search": "File:Buddhist Institute Nalanda University India - panoramio (5).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 93
@@ -3474,19 +3334,12 @@
    "visual": "weathered carved brick mouldings on the base of a ruined temple wall, close up",
    "shots": [
     {
-     "still": {
-      "subject": "weathered carved brick mouldings on the base of a ruined temple wall, close up",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "high three-quarter angle, 28 mm lens",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "zoom_out"
+     "search": "File:Temple 3 - Sariputta Stupa - Votive Stupas - Nalanda Mahavihara (3).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     },
     {
      "still": {
@@ -3640,19 +3493,12 @@
    "visual": "the stepped side of a big brick stupa mound seen close, small votive stupas in front",
    "shots": [
     {
-     "still": {
-      "subject": "the stepped side of a big brick stupa mound seen close, small votive stupas in front",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "high three-quarter angle, 28 mm lens",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "pan_left"
+     "search": "File:Temple 3 - Sariputta Stupa - Brick Votive Stupas - Nalanda Mahavihara (12).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 100
@@ -4010,19 +3856,12 @@
    "visual": "rows of small square brick cells around an open courtyard, seen from a high wall",
    "shots": [
     {
-     "still": {
-      "subject": "rows of small square brick cells around an open courtyard, seen from a high wall",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "pan_left"
+     "search": "File:Temple 3 - Sariputta Stupa - Nalanda Mahavihara (10).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 113
@@ -4063,19 +3902,12 @@
    "visual": "the whole row of red-brick monastery ruins seen from far away across a green lawn",
    "shots": [
     {
-     "still": {
-      "subject": "the whole row of red-brick monastery ruins seen from far away across a green lawn",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "pan_right"
+     "search": "File:Ancient Indian Knowledge 4.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 115
@@ -4089,19 +3921,12 @@
    "visual": "a wide view of the excavated red-brick monastery ruins with a few trees at the edge",
    "shots": [
     {
-     "still": {
-      "subject": "a wide view of the excavated red-brick monastery ruins with a few trees at the edge",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "high three-quarter angle, 28 mm lens",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "zoom_out"
+     "search": "File:Budhha stupa.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "callout": "1862",
@@ -4284,19 +4109,12 @@
    "visual": "thick red-brick walls of two monastery blocks with a narrow lawn path between them",
    "shots": [
     {
-     "still": {
-      "subject": "thick red-brick walls of two monastery blocks with a narrow lawn path between them",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "medium shot, 35 mm lens, eye level",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "zoom_out"
+     "search": "File:Ancient Nalanda vishvavidyalay remains pic 02.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 123
@@ -4310,19 +4128,12 @@
    "visual": "a brick floor of a ruined courtyard with the round mouth of an old well",
    "shots": [
     {
-     "still": {
-      "subject": "a brick floor of a ruined courtyard with the round mouth of an old well",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "pan_left"
+     "search": "File:Temple 3 - Sariputta Stupa - Stucco Works - Nalanda Mahavihara (20).jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 124
@@ -4374,19 +4185,12 @@
    "visual": "a long row of excavated red-brick monastery blocks with thick walls and stairs, green lawns between them",
    "shots": [
     {
-     "still": {
-      "subject": "a long row of excavated red-brick monastery blocks with thick walls and stairs, green lawns between them",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "high three-quarter angle, 28 mm lens",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "zoom_in"
+     "search": "File:ARCHEOLOGICAL AND KNOWLEDGE MARVEL , THE RUINS OF NALANDA.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 126
@@ -4419,19 +4223,12 @@
    "visual": "a long low brick wall with grass growing on its top, a monastery ruin behind",
    "shots": [
     {
-     "still": {
-      "subject": "a long low brick wall with grass growing on its top, a monastery ruin behind",
-      "moment": "the ruins as they stand today",
-      "people": "no people visible",
-      "setting": "the excavated red-brick monastery ruins of Nalanda in Bihar, rows of thick brick walls, small square cells, brick stairs, green lawns between the blocks",
-      "weather": "dry winter morning, light haze",
-      "light": "soft low morning sun",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
-      "grade": "natural warm colours, realistic documentary photograph",
-      "details": "red brick, green lawn, morning haze, no people",
-      "avoid": "real person's face, text, letters, logos, watermark, cartoon look, gore, blood, fire, smoke, modern buildings, cars, phones, plastic, glowing magic light, temple towers, minarets, domes, pagodas"
-     },
-     "motion": "zoom_out"
+     "search": "File:Ancient Nalanda vishvavidyalay remains pic 09.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 128
