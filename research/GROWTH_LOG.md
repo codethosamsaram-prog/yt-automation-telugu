@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-01 05:19 (three coming space Shorts that a stranger could not follow)
+- Found: Shorts bring most followers (20 of 26 in 28 days). In the K2-18b script, the next space story after the dated ones, Shorts said "this planet" before any planet, "that's how it was found" and "those numbers", so a stranger could not tell what was meant.
+- Changed (boards/queue/alien-planet-k2-18b.json, beats 7, 21, 75, 108, both narration lines): each now says what it is about. Same facts, clips 4 of 7 kept, pictures unchanged, not voiced yet.
+- Will see: share watched of these Shorts against the other Shorts of the same video. Small numbers, a hint only.
+- Checked, no change: searched for newer K2-18b results; the script's "no strong proof" still stands. Still open: one night-sky photo is named 7 times here (Wikimedia often refuses this session).
+
 ## 2027-01-01 03:21 (the list of new topics for the owner's mail ran low)
 - Found: `picks open` said LOW (32 new topics, the limit is 36). His marks ("More like this": real people, the body, hidden things) are the best guide we have to what gets made.
 - Changed (data/picks/pool.json): 12 new true stories (3 body, 4 real lives, 3 animals, 2 mystery; 7 Indian; no space or war), each looked for on YouTube itself on 1 January. Leads only, every fact to be proved before writing.
