@@ -59,11 +59,11 @@ jobs:
                 git add data/pending_clips && git commit -qm "one a day: $BOARD waits for its slot"
                 for i in 1 2 3 4 5; do git push -q && break; sleep 5; git pull -q --rebase; done
                 [ -z "$(git log origin/main..HEAD --oneline)" ] || { echo "::error::could not save the slot"; exit 1; }
-                gh workflow run pendingrender.yml || true
+                bash tools/start_job.sh pendingrender.yml || true
                 exit 0
               fi
             fi
-            gh workflow run render.yml --repo "${{ github.repository }}" -f storyboard="$BOARD" -f voice=tts
+            bash tools/start_job.sh render.yml --repo "${{ github.repository }}" -f storyboard="$BOARD" -f voice=tts
             echo "render started with AI narration for $BOARD"
           else
             python -m ytauto.notify record --board "$BOARD"

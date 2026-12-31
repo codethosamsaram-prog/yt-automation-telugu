@@ -41,4 +41,4 @@ jobs:
           git diff --cached --quiet && exit 0
           NEW=$(git diff --cached --name-only -- boards/queue | wc -l)
           git commit -qm "chore(queue): checked scripts from the cloud writer" && bash tools/push_retry.sh
-          if [ "$NEW" -gt 0 ]; then gh workflow run clipqueue.yml; fi
+          if [ "$NEW" -gt 0 ]; then bash tools/start_job.sh clipqueue.yml; fi
