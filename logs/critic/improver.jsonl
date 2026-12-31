@@ -136,3 +136,4 @@
 {"at": "20261231-1857", "branch": "improve/20270101-job-starts-test", "result": "merged", "change": "A test guards the tool that starts the next cloud job", "selfcheck_tail": ""}
 {"at": "20261231-1903", "branch": "improve/20270101-publish-fix-orbit-pictures", "result": "merged", "change": "The lost Chandrayaan video: five space pictures no longer show a desert dish next to the spacecraft", "selfcheck_tail": ""}
 {"at": "20261231-1954", "branch": "improve/20270101-0121-publish-grow-mars", "result": "merged", "change": "The coming Mars story no longer shows Moon craters, a Russian rocket or the wrong Indian rocket on its lines", "selfcheck_tail": ""}
+{"at": "20261231-2154", "branch": "improve/20270101-0321-publish-grow-topics", "result": "merged", "change": "Your next topic mails have twelve new true stories to choose from", "selfcheck_tail": ""}
