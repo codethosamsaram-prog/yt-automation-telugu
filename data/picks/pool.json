@@ -1061,6 +1061,126 @@
     "2026-12-31"
    ],
    "like": "monk-mummy-spiti"
+  },
+  {
+   "id": "bombay-blood-1952",
+   "kind": "body",
+   "title_en": "A blood that matched no group, found in Bombay",
+   "title_te": "ఏ గ్రూప్‌కీ మ్యాచ్ అవ్వని రక్తం... బాంబేలో దొరికింది!",
+   "why": "Mumbai, 1952. Doctors met blood that did not fit A, B or O and traced a new type. Why can its owner take blood from almost nobody else?",
+   "found": "Telugu videos explain the blood group (one about 47,000 views; a 2 million one on O positive also touches it)",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "nurse-who-smells-disease",
+   "kind": "body",
+   "title_en": "She could smell a disease years before doctors found it",
+   "title_te": "డాక్టర్ల కంటే ముందే... ఆమె వాసనతో జబ్బు పట్టేసింది!",
+   "why": "A retired nurse in Scotland noticed her husband's smell change long before he was told he had Parkinson's. Scientists put her nose to the test.",
+   "found": "No Telugu video on this woman found; only English and Turkish ones",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "stomach-window",
+   "kind": "body",
+   "title_en": "A hole in his stomach let a doctor watch food digest",
+   "title_te": "పొట్టలో రంధ్రం... లోపల అన్నం అరగడం డాక్టర్ చూశాడు!",
+   "why": "1822. A young man survived a gunshot, but the hole never closed, and a doctor studied digestion through it for years.",
+   "found": "No Telugu video found; small English ones (largest about 93,000 views)",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "spy-who-counted-steps",
+   "kind": "person",
+   "title_en": "He mapped a closed country by counting his own steps",
+   "title_te": "అడుగులు లెక్కపెడుతూ... ఒక దేశం మ్యాప్ రహస్యంగా గీశాడు!",
+   "why": "Nain Singh Rawat walked into Tibet in disguise in the 1860s, counted paces on prayer beads and hid his notes. Would he be caught?",
+   "found": "No Telugu video found; one Hindi video with about 373,000 views",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "man-who-measured-everest",
+   "kind": "person",
+   "title_en": "The Indian who worked out the world's highest peak from far away",
+   "title_te": "కొండ ఎక్కకుండానే... ప్రపంచంలో ఎత్తైన శిఖరం కనిపెట్టాడు!",
+   "why": "Radhanath Sikdar's calculations in the 1850s showed how high Peak XV was. The mountain got another man's name.",
+   "found": "No Telugu video found; only small English ones",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "rukhmabai-said-no",
+   "kind": "person",
+   "title_en": "Married as a child, she told the court she would rather go to jail",
+   "title_te": "కాపురం కంటే జైలే మేలు... కోర్టులో ఆ అమ్మాయి చెప్పేసింది!",
+   "why": "Bombay, 1880s. Rukhmabai refused to live with the man she was married to at 11, fought in court, and later became a doctor.",
+   "found": "Telugu videos by BBC News Telugu and others (largest about 36,000 views)",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "yellapragada-no-prize",
+   "kind": "person",
+   "title_en": "A Telugu man's work became medicines; few know his name",
+   "title_te": "మన భీమవరం మనిషి మందులు... కోట్ల మందిని కాపాడాయి!",
+   "why": "Yellapragada Subbarow left for America with little money and led research behind medicines used to this day.",
+   "found": "Telugu videos exist (one talk about 117,000 views, others under 11,000)",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "baboon-signalman",
+   "kind": "animal",
+   "title_en": "The baboon that worked a railway signal box",
+   "title_te": "రైల్వేలో ఉద్యోగం చేసిన కోతి... ఒక్క తప్పు చేయలేదంట!",
+   "why": "South Africa, 1880s. A signalman who had lost his legs trained a baboon to pull the levers. What happened when a passenger complained?",
+   "found": "No Telugu video found; a large English one with about 1.2 million views",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "horse-that-did-sums",
+   "kind": "animal",
+   "title_en": "The horse that answered sums, until one man found the trick",
+   "title_te": "లెక్కలు చేసే గుర్రం... అసలు ట్రిక్ తెలిస్తే షాక్!",
+   "why": "Berlin, early 1900s. Clever Hans tapped out answers in front of crowds. A young researcher found what the horse was really reading.",
+   "found": "No Telugu video found; English ones up to about 80,000 views",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "rudraprayag-leopard",
+   "kind": "animal",
+   "title_en": "The leopard that kept a whole pilgrim road awake for eight years",
+   "title_te": "ఎనిమిదేళ్ళు... చీకటి పడితే ఆ ఊళ్ళలో తలుపు తీయలేదు!",
+   "why": "Garhwal, 1918 to 1926. Traps, poison and hunters failed against one leopard on the way to Kedarnath, until Jim Corbett waited for it.",
+   "found": "One small Telugu full story (about 6,000 views); larger English ones",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "pillar-that-does-not-rust",
+   "kind": "mystery",
+   "title_en": "An iron pillar stands in rain for centuries and hardly rusts",
+   "title_te": "1,600 ఏళ్ళుగా వానలో ఉంది... ఈ ఇనుముకు తుప్పు ఎందుకు పట్టదు?",
+   "why": "The Delhi iron pillar. Forget aliens and lost magic: metal experts found what protects it.",
+   "found": "Small Telugu videos (largest about 3,000 views); large English ones",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "man-on-somerton-beach",
+   "kind": "mystery",
+   "title_en": "A man dead on a beach, no name, and a hidden scrap of paper",
+   "title_te": "జేబులో ఒక చిన్న కాగితం... ఆ శవం ఎవరిదో 70 ఏళ్ళు తెలియలేదు!",
+   "why": "Australia, 1948. The labels were cut from his clothes and a torn line of poetry was in a hidden pocket. A DNA claim came only in 2022.",
+   "found": "Only very small Telugu videos found; a large English one with about 900,000 views",
+   "checked": "2027-01-01",
+   "offered": []
   }
  ]
 }

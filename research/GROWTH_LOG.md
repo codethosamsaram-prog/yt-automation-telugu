@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-01 03:21 (the list of new topics for the owner's mail ran low)
+- Found: `picks open` said LOW (32 new topics, the limit is 36). His marks ("More like this": real people, the body, hidden things) are the best guide we have to what gets made.
+- Changed (data/picks/pool.json): 12 new true stories (3 body, 4 real lives, 3 animals, 2 mystery; 7 Indian; no space or war), each looked for on YouTube itself on 1 January. Leads only, every fact to be proved before writing.
+- Will see: whether he picks or marks any of them, and later how that video does.
+- Rejected after looking: deja vu (crowded by films of the same name), the man who could see while blind (little in Telugu to search for), the test-tube baby doctor (the story turns on a suicide).
+
 ## 2027-01-01 01:30 (three wrong pictures in the waiting Mangalyaan script)
 - Found: the plan allows only real mistake fixes until 2 January, and a wrong picture costs trust and can fail a video (the 1971 call failed twice on pictures). This space script showed a GSLV Mk III rocket for "the old GSLV kept failing, so PSLV", a Russian Soyuz launch as the photo behind India's Mars line, and Moon craters for the air and ice of Mars.
 - Changed (boards/queue/mangalyaan-sleeping-engine.json, beats 12, 41, 107): the real Mangalyaan PSLV launch (ISRO, GODL-India), a picture of the craft over Mars, and the Moon shot removed. Looked at; words, clips and prompts unchanged.
