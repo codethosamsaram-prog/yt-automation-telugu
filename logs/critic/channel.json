@@ -1,73 +1,125 @@
 {
- "at": "20261230-0649",
- "week_ending": "2026-12-30",
+ "at": "20261231-0646",
+ "week_ending": "2026-12-31",
  "videos": [
-  {
-   "video": "Vv2Vh7ycSKE",
-   "title": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery Telugu",
-   "thumb_ctr": 1.3,
-   "home_ctr": 3.68,
-   "averageViewPercentage": 31.29,
-   "subs_per_1k": 6.06,
-   "likes_per_1k": 18.18,
-   "ret30": 0.6
-  },
   {
    "video": "8wQ7yBiYr8c",
    "title": "ఏలియన్స్ కోసం తెలుగులో మెసేజ్ పంపిన నాసా! | Voyager 1 Golden Record Telugu",
-   "thumb_ctr": 3.16,
-   "home_ctr": 4.46,
-   "averageViewPercentage": 41.46,
-   "subs_per_1k": 3.83,
-   "likes_per_1k": 15.33,
-   "ret30": 0.74
+   "thumb_ctr": 3.18,
+   "home_ctr": 4.2,
+   "averageViewPercentage": 39.25,
+   "subs_per_1k": 3.14,
+   "likes_per_1k": 12.58,
+   "ret30": 0.7
+  },
+  {
+   "video": "Vv2Vh7ycSKE",
+   "title": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery Telugu",
+   "thumb_ctr": 1.28,
+   "home_ctr": 3.72,
+   "averageViewPercentage": 31.01,
+   "subs_per_1k": 5.95,
+   "likes_per_1k": 17.86,
+   "ret30": 0.6
   },
   {
    "video": "8-miXoeIRJM",
    "title": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery Telugu",
-   "thumb_ctr": 4.3,
-   "home_ctr": 3.97,
-   "averageViewPercentage": 21.7,
-   "subs_per_1k": 5.32,
-   "likes_per_1k": 10.64,
-   "ret30": 0.43
+   "thumb_ctr": 4.12,
+   "home_ctr": 4.17,
+   "averageViewPercentage": 29.61,
+   "subs_per_1k": 4.65,
+   "likes_per_1k": 9.3,
+   "ret30": 0.53
+  },
+  {
+   "video": "NN52t9bLhU0",
+   "title": "కృష్ణుడే తల నరికిన ఆ వీరుడు ఎవరు?! | Barbarika Mahabharatam Telugu Story",
+   "thumb_ctr": 1.3,
+   "home_ctr": 2.16,
+   "averageViewPercentage": 41.29,
+   "subs_per_1k": 4.78,
+   "likes_per_1k": 28.71,
+   "ret30": 0.73
   },
   {
    "video": "shWwP1Kq72E",
    "title": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | Roopkund Skeleton Lake Telugu",
-   "thumb_ctr": 2.13,
-   "home_ctr": 4.04,
-   "averageViewPercentage": 22.49,
+   "thumb_ctr": 2.31,
+   "home_ctr": 3.93,
+   "averageViewPercentage": 21.91,
    "subs_per_1k": 0.0,
-   "likes_per_1k": 11.43,
+   "likes_per_1k": 11.17,
    "ret30": 0.47
-  },
-  {
-   "video": "1oVyFUIoeDE",
-   "title": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full Story Telugu",
-   "thumb_ctr": 2.63,
-   "home_ctr": 4.98,
-   "averageViewPercentage": 23.72,
-   "subs_per_1k": 25.0,
-   "likes_per_1k": 41.67,
-   "ret30": 0.45
   },
   {
    "video": "Y8UdvV3SxxM",
    "title": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samudrayaan Telugu",
-   "thumb_ctr": 2.76,
-   "home_ctr": 4.31,
-   "averageViewPercentage": 22.34,
+   "thumb_ctr": 2.73,
+   "home_ctr": 3.96,
+   "averageViewPercentage": 28.16,
    "subs_per_1k": 0.0,
-   "likes_per_1k": 32.97,
-   "ret30": 0.48
+   "likes_per_1k": 24.69,
+   "ret30": 0.51
+  },
+  {
+   "video": "1oVyFUIoeDE",
+   "title": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full Story Telugu",
+   "thumb_ctr": 2.81,
+   "home_ctr": 4.97,
+   "averageViewPercentage": 23.31,
+   "subs_per_1k": 24.39,
+   "likes_per_1k": 40.65,
+   "ret30": 0.45
   }
  ],
  "gaps": [
   {
    "target": "C1",
    "severity": "high",
-   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: thumbnail CTR % on the home page 3.68 < 5.0",
+   "gap": "ఏలియన్స్ కోసం తెలుగులో మెసేజ్ పంపిన నాసా! | Voyager 1 Golden: thumbnail CTR % on the home page 4.20 < 5.0",
+   "evidence": {
+    "video": "8wQ7yBiYr8c",
+    "biggest_drops(at_ratio)": [
+     0.03,
+     0.01
+    ]
+   },
+   "next_step": "a clearer picture or a stronger question in the title (the running thumbnail test decides the style)",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C3",
+   "severity": "high",
+   "gap": "ఏలియన్స్ కోసం తెలుగులో మెసేజ్ పంపిన నాసా! | Voyager 1 Golden: average % viewed 39.25 < 40.0",
+   "evidence": {
+    "video": "8wQ7yBiYr8c",
+    "biggest_drops(at_ratio)": [
+     0.03,
+     0.01
+    ]
+   },
+   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C5",
+   "severity": "high",
+   "gap": "ఏలియన్స్ కోసం తెలుగులో మెసేజ్ పంపిన నాసా! | Voyager 1 Golden: likes per 1k views 12.58 < 40.0",
+   "evidence": {
+    "video": "8wQ7yBiYr8c",
+    "biggest_drops(at_ratio)": [
+     0.03,
+     0.01
+    ]
+   },
+   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C1",
+   "severity": "high",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: thumbnail CTR % on the home page 3.72 < 5.0",
    "evidence": {
     "video": "Vv2Vh7ycSKE",
     "biggest_drops(at_ratio)": [
@@ -95,7 +147,7 @@
   {
    "target": "C3",
    "severity": "high",
-   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: average % viewed 31.29 < 40.0",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: average % viewed 31.01 < 40.0",
    "evidence": {
     "video": "Vv2Vh7ycSKE",
     "biggest_drops(at_ratio)": [
@@ -109,7 +161,7 @@
   {
    "target": "C5",
    "severity": "high",
-   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: likes per 1k views 18.18 < 40.0",
+   "gap": "ఈ గుడి ఓడల్ని లాగేసిందా?! | Konark Sun Temple Magnet Mystery: likes per 1k views 17.86 < 40.0",
    "evidence": {
     "video": "Vv2Vh7ycSKE",
     "biggest_drops(at_ratio)": [
@@ -123,35 +175,7 @@
   {
    "target": "C1",
    "severity": "high",
-   "gap": "ఏలియన్స్ కోసం తెలుగులో మెసేజ్ పంపిన నాసా! | Voyager 1 Golden: thumbnail CTR % on the home page 4.46 < 5.0",
-   "evidence": {
-    "video": "8wQ7yBiYr8c",
-    "biggest_drops(at_ratio)": [
-     0.01,
-     0.03
-    ]
-   },
-   "next_step": "a clearer picture or a stronger question in the title (the running thumbnail test decides the style)",
-   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
-  },
-  {
-   "target": "C5",
-   "severity": "high",
-   "gap": "ఏలియన్స్ కోసం తెలుగులో మెసేజ్ పంపిన నాసా! | Voyager 1 Golden: likes per 1k views 15.33 < 40.0",
-   "evidence": {
-    "video": "8wQ7yBiYr8c",
-    "biggest_drops(at_ratio)": [
-     0.01,
-     0.03
-    ]
-   },
-   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
-   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
-  },
-  {
-   "target": "C1",
-   "severity": "high",
-   "gap": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery : thumbnail CTR % on the home page 3.97 < 5.0",
+   "gap": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery : thumbnail CTR % on the home page 4.17 < 5.0",
    "evidence": {
     "video": "8-miXoeIRJM",
     "biggest_drops(at_ratio)": [
@@ -165,7 +189,7 @@
   {
    "target": "C2",
    "severity": "high",
-   "gap": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery : share still watching at 0:30 0.43 < 0.65",
+   "gap": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery : share still watching at 0:30 0.53 < 0.65",
    "evidence": {
     "video": "8-miXoeIRJM",
     "biggest_drops(at_ratio)": [
@@ -179,7 +203,7 @@
   {
    "target": "C3",
    "severity": "high",
-   "gap": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery : average % viewed 21.70 < 40.0",
+   "gap": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery : average % viewed 29.61 < 40.0",
    "evidence": {
     "video": "8-miXoeIRJM",
     "biggest_drops(at_ratio)": [
@@ -193,7 +217,7 @@
   {
    "target": "C5",
    "severity": "high",
-   "gap": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery : likes per 1k views 10.64 < 40.0",
+   "gap": "ఈ గుడిని మనుషులే చెక్కారా?! | Kailasa Temple Ellora Mystery : likes per 1k views 9.30 < 40.0",
    "evidence": {
     "video": "8-miXoeIRJM",
     "biggest_drops(at_ratio)": [
@@ -207,7 +231,35 @@
   {
    "target": "C1",
    "severity": "high",
-   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : thumbnail CTR % on the home page 4.04 < 5.0",
+   "gap": "కృష్ణుడే తల నరికిన ఆ వీరుడు ఎవరు?! | Barbarika Mahabharatam : thumbnail CTR % on the home page 2.16 < 5.0",
+   "evidence": {
+    "video": "NN52t9bLhU0",
+    "biggest_drops(at_ratio)": [
+     0.02,
+     0.04
+    ]
+   },
+   "next_step": "a clearer picture or a stronger question in the title (the running thumbnail test decides the style)",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C5",
+   "severity": "high",
+   "gap": "కృష్ణుడే తల నరికిన ఆ వీరుడు ఎవరు?! | Barbarika Mahabharatam : likes per 1k views 28.71 < 40.0",
+   "evidence": {
+    "video": "NN52t9bLhU0",
+    "biggest_drops(at_ratio)": [
+     0.02,
+     0.04
+    ]
+   },
+   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C1",
+   "severity": "high",
+   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : thumbnail CTR % on the home page 3.93 < 5.0",
    "evidence": {
     "video": "shWwP1Kq72E",
     "biggest_drops(at_ratio)": [
@@ -235,7 +287,7 @@
   {
    "target": "C3",
    "severity": "high",
-   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : average % viewed 22.49 < 40.0",
+   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : average % viewed 21.91 < 40.0",
    "evidence": {
     "video": "shWwP1Kq72E",
     "biggest_drops(at_ratio)": [
@@ -263,7 +315,7 @@
   {
    "target": "C5",
    "severity": "high",
-   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : likes per 1k views 11.43 < 40.0",
+   "gap": "హిమాలయాల్లో అస్థిపంజరాల సరస్సు... గ్రీకులు ఎందుకొచ్చారు?! | : likes per 1k views 11.17 < 40.0",
    "evidence": {
     "video": "shWwP1Kq72E",
     "biggest_drops(at_ratio)": [
@@ -277,7 +329,77 @@
   {
    "target": "C1",
    "severity": "high",
-   "gap": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full St: thumbnail CTR % on the home page 4.98 < 5.0",
+   "gap": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samud: thumbnail CTR % on the home page 3.96 < 5.0",
+   "evidence": {
+    "video": "Y8UdvV3SxxM",
+    "biggest_drops(at_ratio)": [
+     0.03,
+     0.01
+    ]
+   },
+   "next_step": "a clearer picture or a stronger question in the title (the running thumbnail test decides the style)",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C2",
+   "severity": "high",
+   "gap": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samud: share still watching at 0:30 0.51 < 0.65",
+   "evidence": {
+    "video": "Y8UdvV3SxxM",
+    "biggest_drops(at_ratio)": [
+     0.03,
+     0.01
+    ]
+   },
+   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C3",
+   "severity": "high",
+   "gap": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samud: average % viewed 28.16 < 40.0",
+   "evidence": {
+    "video": "Y8UdvV3SxxM",
+    "biggest_drops(at_ratio)": [
+     0.03,
+     0.01
+    ]
+   },
+   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C4",
+   "severity": "high",
+   "gap": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samud: subs per 1k views 0.00 < 3.0",
+   "evidence": {
+    "video": "Y8UdvV3SxxM",
+    "biggest_drops(at_ratio)": [
+     0.03,
+     0.01
+    ]
+   },
+   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C5",
+   "severity": "high",
+   "gap": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samud: likes per 1k views 24.69 < 40.0",
+   "evidence": {
+    "video": "Y8UdvV3SxxM",
+    "biggest_drops(at_ratio)": [
+     0.03,
+     0.01
+    ]
+   },
+   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
+   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
+  },
+  {
+   "target": "C1",
+   "severity": "high",
+   "gap": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full St: thumbnail CTR % on the home page 4.97 < 5.0",
    "evidence": {
     "video": "1oVyFUIoeDE",
     "biggest_drops(at_ratio)": [
@@ -305,82 +427,12 @@
   {
    "target": "C3",
    "severity": "high",
-   "gap": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full St: average % viewed 23.72 < 40.0",
+   "gap": "రష్యా కూలిపోయింది... మనం ఎలా దిగాం?! | Chandrayaan 3 Full St: average % viewed 23.31 < 40.0",
    "evidence": {
     "video": "1oVyFUIoeDE",
     "biggest_drops(at_ratio)": [
      0.01,
      0.05
-    ]
-   },
-   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
-   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
-  },
-  {
-   "target": "C1",
-   "severity": "high",
-   "gap": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samud: thumbnail CTR % on the home page 4.31 < 5.0",
-   "evidence": {
-    "video": "Y8UdvV3SxxM",
-    "biggest_drops(at_ratio)": [
-     0.03,
-     0.04
-    ]
-   },
-   "next_step": "a clearer picture or a stronger question in the title (the running thumbnail test decides the style)",
-   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
-  },
-  {
-   "target": "C2",
-   "severity": "high",
-   "gap": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samud: share still watching at 0:30 0.48 < 0.65",
-   "evidence": {
-    "video": "Y8UdvV3SxxM",
-    "biggest_drops(at_ratio)": [
-     0.03,
-     0.04
-    ]
-   },
-   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
-   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
-  },
-  {
-   "target": "C3",
-   "severity": "high",
-   "gap": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samud: average % viewed 22.34 < 40.0",
-   "evidence": {
-    "video": "Y8UdvV3SxxM",
-    "biggest_drops(at_ratio)": [
-     0.03,
-     0.04
-    ]
-   },
-   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
-   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
-  },
-  {
-   "target": "C4",
-   "severity": "high",
-   "gap": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samud: subs per 1k views 0.00 < 3.0",
-   "evidence": {
-    "video": "Y8UdvV3SxxM",
-    "biggest_drops(at_ratio)": [
-     0.03,
-     0.04
-    ]
-   },
-   "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",
-   "where": "CLAUDE.md, research/SCRIPT_PLAYBOOK.md"
-  },
-  {
-   "target": "C5",
-   "severity": "high",
-   "gap": "6 కిలోమీటర్ల లోతులో ఇండియాకి ఏం కావాలి?! | Matsya 6000 Samud: likes per 1k views 32.97 < 40.0",
-   "evidence": {
-    "video": "Y8UdvV3SxxM",
-    "biggest_drops(at_ratio)": [
-     0.03,
-     0.04
     ]
    },
    "next_step": "find the beat at the biggest drop (logs/critic/<board>.json beat start/end) and change the PATTERN that caused it in the writer rules / playbook",

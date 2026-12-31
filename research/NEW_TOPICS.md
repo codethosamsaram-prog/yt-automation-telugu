@@ -3,6 +3,17 @@
 Written by `ytauto/topics.py` every day at 11:30 IST. Do not edit by hand. Rules: CLAUDE.md, WHAT IF RULES.
 Leads only: nothing is proved. Before writing one, search the web and YouTube for it in Telugu; if a well-watched Telugu video already asks the same, change the question or take the next.
 
+## 2026-12-31
+
+**Why videos are getting famous now:**
+
+- A massive, sudden scale shift ('stranger than we think', 'lost continent') that makes the viewer feel small.
+- Unsolved institutional failure or cover-up ('NASA can't solve', 'masterplan how one cab driver tricked everyone') creating urgency.
+- Direct personal bodily intrusion or intimate sensory shock ('I finally saw with my own eyes', 'what happens in the body').
+- Imminent planetary danger and invisible threats ('Something is going wrong', 'Strongest El Nino', 'AI crossed the line').
+
+No idea passed the strict look today: invent your own from the reasons above (CLAUDE.md, WHAT IF RULES).
+
 ## 2026-12-30
 
 **Why videos are getting famous now:**

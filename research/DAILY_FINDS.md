@@ -4,6 +4,33 @@ Written by `ytauto/study.py` every day at 11:30 IST. Do not edit by hand.
 **Videos of other channels:** (length and subject checked against the real video) take the technique, never the words, the story or the pictures. Our own numbers (LESSONS.md) and CLAUDE.md win.
 **Projects:** suggestions only. Nothing here is installed, downloaded or run without the owner's yes.
 
+## 2026-12-31
+
+**Subjects taking off now** (full videos of similar channels, under 45 days old; a lead for a topic, never copy the title or the story):
+
+- 😱 మోపిదేవి ఆలయ రహస్యం ఏమిటి? నాగరూపంలో సుబ్రహ్మణ్య స్వామి తపస్సు చేసిన క్షేత్రం! 🐍 god devotional (ss vighnu, 852,736 views in 43 days, 859.2x its normal, youtu.be/3iaJ4CgsrDA)
+- భూమిలోకి వెళ్లే ముందు సీతాదేవి చెప్పిన రహస్యం విని రాముడు కూడా ఏడ్చాడు! 😢 రామాయణం (Telugu Lens, 200,813 views in 18 days, 76.4x its normal, youtu.be/jePHjPg2rEU)
+- సంగమేశ్వరాలయం యొక్క పూర్తి చరిత్ర సప్త నదీ సంగమం Sangameshwara Temple Mystery kurnool (Thej Darpan, 1,184,207 views in 24 days, 64.4x its normal, youtu.be/WsvX1AnHIeA)
+- కర్ణుడికి అంత్యక్రియలు చేయడానికి ఎవరూ ముందుకు రాలేదా? 😢 కృష్ణుడే ఎందుకు ఏడ్చాడు? KarnaLastRites (Telugu Lens, 112,051 views in 22 days, 42.6x its normal, youtu.be/QlJiJVtNwbA)
+- తాటక ఎవరు? 16 ఏళ్ల రాముడు వెయ్య ఏనుగుల బలం ఉన్న రాక్షసిని ఎలా చంపాడు? 🏹 Tataka Vadh Mythology Telugu (GSK stories, 443,968 views in 39 days, 24.1x its normal, youtu.be/bkZzPdAG27k)
+- ముస్లిం కోటలో త్రిశూల ఫిరంగి ఎందుకుంది? Medak Fort (History Facts Telugu, 118,295 views in 7 days, 14.9x its normal, youtu.be/MoqEMRaTOuU)
+- భస్మాసురుడు 🔱శివుడినే ప్రాణభయంతో పరుగులు పెట్టించిన రాక్షసుడు Bhasmasura Mythology Telugu (GSK stories, 238,208 views in 37 days, 12.9x its normal, youtu.be/ukpXk-4AGrM)
+- బోర్రా గుహల 80 మీటర్ల లోతులో ఏం దాగుంది? Borra Caves Mystery Telugu (History Facts Telugu, 90,870 views in 23 days, 11.4x its normal, youtu.be/UjTLMZFr51Q)
+
+**Thej Darpan: The mystery of the underwater Srisailam Sangameswara temple and its wooden Shiva lingam** (youtu.be/WsvX1AnHIeA, 1,184,207 views, 64.4x that channel's normal)
+
+- To use: Use dramatic hook questions in the first 15 seconds to retain viewers
+- To use: Combine real historical drone footage with high-quality AI-generated cinematic mythological recreations
+- To use: Break down complex traditional mysteries into clear scientific reasons with visual bullet points
+- Opening: Starts with dramatic drone shots of the half-submerged temple in roaring floodwaters, followed by a mysterious underwater reveal and a hook question about how a wooden lingam survives underwater for decades without rotting.
+- Structure: 0:00 Introduction of the underwater temple; 2:03 Mahabharata legend flashback of Pandavas and Bheema; 5:22 The mystery of who built it and the 1981 dam challenge; 9:20 The 1981 drought reveal when the temple re-emerged; 11:21 Scientific breakdown of the three reasons for the wooden lingam survival; 13:22 Seasonal cycle and final call to action.
+- Voice: Steady, dramatic tone with moderate pace, asking rhetorical questions to keep curiosity alive, speaking with emotional resonance during legendary flashbacks.
+- Pictures: A mix of real drone footage of the flooded temple, AI-generated historical recreations of Mahabharata scenes with cinematic lighting, underwater CGI views of the temple and lingam, text overlays with dates and water levels, and diagrammatic close-ups of scientific explanations.
+- Ending: Summarizes the wonder of ancient Indian science combined with devotion, shows how the temple resurfaces seasonally, and asks viewers to comment their opinions, like, share, and subscribe with the bell icon.
+- Weak: Some of the AI-generated historical flashback scenes repeat too often in the middle section.
+
+- No new project worth a look.
+
 ## 2026-12-30
 
 **Subjects taking off now** (full videos of similar channels, under 45 days old; a lead for a topic, never copy the title or the story):
