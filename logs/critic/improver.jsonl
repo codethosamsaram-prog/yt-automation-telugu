@@ -134,3 +134,4 @@
 {"at": "20261231-1401", "branch": "improve/20261231-1940-publish-grow-firstword", "result": "merged", "change": "Coming Shorts no longer lose their first spoken word, and their captions now match the voice", "selfcheck_tail": ""}
 {"at": "20261231-1846", "branch": "improve/20270101-job-starts-retry", "result": "merged", "change": "One GitHub hiccup no longer stops a job from starting the next one (a finished video could have stayed unpublished)", "selfcheck_tail": ""}
 {"at": "20261231-1857", "branch": "improve/20270101-job-starts-test", "result": "merged", "change": "A test guards the tool that starts the next cloud job", "selfcheck_tail": ""}
+{"at": "20261231-1903", "branch": "improve/20270101-publish-fix-orbit-pictures", "result": "merged", "change": "The lost Chandrayaan video: five space pictures no longer show a desert dish next to the spacecraft", "selfcheck_tail": ""}
