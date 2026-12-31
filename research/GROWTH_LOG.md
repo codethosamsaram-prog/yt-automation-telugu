@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-31 09:20 (three Shorts of the next two videos opened on "one of them" or "it")
+- Found: Shorts bring most followers (20 of 26 in 28 days). In the robot and lost Chandrayaan videos, 3 extra Shorts opened on a line that does not say who or what: "one of them", "inside it", "it saw ice".
+- Changed (boards/2026-12-29.json beat 93; 2026-12-30.json beats 42 and 72): each first line now names Shubhanshu as a Gaganyaan pilot, Chandrayaan, or Chandrayaan's radar, both narration lines. Same facts, clips unchanged, neither video voiced yet.
+- Will see: share watched of these 3 against the other extra Shorts of the two videos. Small numbers, a hint only.
+- Checked, no change: the robot flight's date (no launch day announced, the script's "first three months of 2027" still stands); first 14 lines and Shorts of the next videos read fine.
+
 ## 2026-12-31 07:21 (a photo named for two lines could put a wrong picture on screen or stop the video)
 - Found: waiting scripts name exact photos for more lines than they have photos (British 80 lines, 34 photos; "crueler than Hitler" 35 and 12; Chaya temple 87 and 44). A second use was swapped for another photo, and with none left the render could stop: a late or lost day. The 1971 call failed its picture check this way.
 - Changed (motion/pipeline/build.py, a test in selfcheck.py): an exact file named again is shown again. No script, title, thumbnail or check changed.
