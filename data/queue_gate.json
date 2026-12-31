@@ -1,14 +1,6 @@
 [
  {
   "at": "2026-12-30T23:52+05:30",
-  "file": "boards/queue/chaya-someswara.json",
-  "branch": "claude/temple-hooks",
-  "sha": "0d123bf2473621bbdbba2e33c910d73f56bece26",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T23:52+05:30",
   "file": "boards/queue/lepakshi.json",
   "branch": "claude/temple-hooks",
   "sha": "c5485547a338dd4c835829fdebfed5518880c758",
@@ -334,6 +326,14 @@
   "file": "boards/queue/palace-treasure-on-the-run.json",
   "branch": "claude/20270101-real-photos",
   "sha": "3059be23675805e422096dc480bce0e400ebcb84",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2027-01-01T00:24+05:30",
+  "file": "boards/queue/alive-on-earth-dead-on-paper.json",
+  "branch": "claude/20270101-court-photo",
+  "sha": "f9d5e9f247fd3f97973231ed6e31d09b4358b5fa",
   "result": "merged",
   "problems": []
  }
