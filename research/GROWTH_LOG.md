@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-31 07:21 (a photo named for two lines could put a wrong picture on screen or stop the video)
+- Found: waiting scripts name exact photos for more lines than they have photos (British 80 lines, 34 photos; "crueler than Hitler" 35 and 12; Chaya temple 87 and 44). A second use was swapped for another photo, and with none left the render could stop: a late or lost day. The 1971 call failed its picture check this way.
+- Changed (motion/pipeline/build.py, a test in selfcheck.py): an exact file named again is shown again. No script, title, thumbnail or check changed.
+- Will see: no "already in the video" swaps for exact files and no "no unused archive photo" in the next renders. A mistake fix, too small to show in views.
+- Still open: those scripts would look better with more different photos (Wikimedia still refuses this session's searches, "too many requests").
+
 ## 2026-12-31 05:35 (coming Short titles that say the name twice)
 - Found: Shorts bring most followers (20 of 26 in 28 days) and their title is what search reads. The K2-18b Shorts would go out as "K2-18b Telugu, K2-18b #Shorts", and the world-war ones ended in small letters ("what happens after world war 3").
 - Changed (ytauto/shorts.py upload_title, a test in selfcheck.py): the name is not added when the title already has it, and a search phrase gets capital first letters. Only Shorts cut from now on; no script, picture or voice changed.
