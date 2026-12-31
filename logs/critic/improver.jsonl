@@ -132,3 +132,4 @@
 {"at": "20261231-0952", "branch": "improve/20261231-1520-publish-grow-thumbs", "result": "merged", "change": "Coming temple videos now really get the clean few-words thumbnail you approved", "selfcheck_tail": ""}
 {"at": "20261231-1151", "branch": "improve/20261231-1718-publish-grow-madras", "result": "merged", "change": "The coming video about India without the British no longer says they got Madras only in 1803", "selfcheck_tail": ""}
 {"at": "20261231-1401", "branch": "improve/20261231-1940-publish-grow-firstword", "result": "merged", "change": "Coming Shorts no longer lose their first spoken word, and their captions now match the voice", "selfcheck_tail": ""}
+{"at": "20261231-1846", "branch": "improve/20270101-job-starts-retry", "result": "merged", "change": "One GitHub hiccup no longer stops a job from starting the next one (a finished video could have stayed unpublished)", "selfcheck_tail": ""}
