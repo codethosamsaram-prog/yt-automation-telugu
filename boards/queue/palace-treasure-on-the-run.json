@@ -1674,10 +1674,11 @@
    "narration": "పంతొమ్మిది వందల ముప్పై మూడు, ఫిబ్రవరి. ఒక గడ్డకట్టే రాత్రి, మొదటి విడత పెట్టెలు బయలుదేరాయి.",
    "narration_roman": "Panthommidhi vandhala muppai moodu, February. Oka gaddakatte raathri, modhati vidatha pettelu bayaludheraayi.",
    "chapter": 2,
-   "search": "File:Meridian Gate in snow (20220213153145).jpg",
+   "search": "File:Gate of Divine Might (Forbidden City) 2015 December (wide).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Meridian Gate in snow (20220213153145).jpg",
-   "shots": []
+   "visual": "real archive picture: File:Gate of Divine Might (Forbidden City) 2015 December (wide).jpg",
+   "shots": [],
+   "pick": 1
   },
   {
    "narration": "మ్యూజియం ముందు ఉన్న పెద్ద ప్రాంగణం, పెట్టెలతో, బళ్ళతో, మనుషులతో నిండిపోయింది.",
@@ -2471,11 +2472,12 @@
    "narration": "పెట్టెలు మళ్ళీ రోడ్డెక్కాల్సి వచ్చింది. ఈసారి, మూడు వేర్వేరు దారుల్లో.",
    "narration_roman": "Pettelu malli roddekkaalsi vachchindhi. Eesaari, moodu vervveru dhaarullo.",
    "chapter": 3,
-   "search": "File:1936 in Nanjing,20251227.jpg",
+   "search": "File:Sun Yat-sen Mausoleum at 1930s (2).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:1936 in Nanjing,20251227.jpg",
+   "visual": "real archive picture: File:Sun Yat-sen Mausoleum at 1930s (2).jpg",
    "shots": [],
-   "seed_beat": 60
+   "seed_beat": 60,
+   "pick": 1
   },
   {
    "narration": "ఒక దారి దక్షిణానికి. ఒకటి యాంగ్సీ నది మీదుగా పడమరకి. ఇంకోటి రైలులో ఉత్తరానికి.",
@@ -4317,11 +4319,12 @@
    "narration": "మిగిలినవి? పదివేలకు పైగా పెట్టెలు, యాభై ఎనిమిది కల్లా బీజింగ్ తిరిగి వెళ్ళాయి.",
    "narration_roman": "Migilinavi? Padhivelaku paigaa pettelu, yaabhai enimidhi kallaa Beijing thirigi vellaayi.",
    "chapter": 5,
-   "search": "File:Meridian Gate (Forbidden City) 2015 December.jpg",
+   "search": "File:Forbidden City Beijing Shenwumen Gate.JPG",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Meridian Gate (Forbidden City) 2015 December.jpg",
+   "visual": "real archive picture: File:Forbidden City Beijing Shenwumen Gate.JPG",
    "shots": [],
-   "seed_beat": 116
+   "seed_beat": 116,
+   "pick": 1
   },
   {
    "narration": "రెండు వేల రెండొందల ఇరవై ఒక్క పెట్టెలు మాత్రం, నాన్జింగ్‌లోనే ఉండిపోయాయి.",
@@ -4510,11 +4513,12 @@
    "narration": "ఆ ఖజానా ఇప్పటికీ ఒక్కటి కాలేదు. ఎప్పటికైనా కలుస్తుందా? ఎవరికీ తెలియదు.",
    "narration_roman": "Aa khajaanaa ippatikee okkati kaaledhu. Eppatikainaa kalusthundhaa? Evarikee theliyadhu.",
    "chapter": 6,
-   "search": "File:National Palace Museum 2026 6K.jpg",
+   "search": "File:202001 國立故宮博物院 冬 夕景.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:National Palace Museum 2026 6K.jpg",
+   "visual": "real archive picture: File:202001 國立故宮博物院 冬 夕景.jpg",
    "shots": [],
-   "seed_beat": 123
+   "seed_beat": 123,
+   "pick": 1
   },
   {
    "narration": "ఇప్పుడు ఆ ప్రయాణం మీదే, మ్యూజియంలలో ఎగ్జిబిషన్లు పెడుతున్నారు. ఆ పాత పెట్టెలే అక్కడ ఎగ్జిబిట్స్.",
@@ -4645,11 +4649,12 @@
    "narration": "ఒక దేశం భూమిని పోగొట్టుకోవచ్చు. కానీ తన జ్ఞాపకాన్ని కాపాడుకుంటే, మళ్ళీ లేచి నిలబడుతుంది.",
    "narration_roman": "Oka dhesham bhoomini pogottukovachchu. Kaani thana gnaapakaanni kaapaadukunte, malli lechi nilabaduthundhi.",
    "chapter": 6,
-   "search": "File:Meridian Gate (Forbidden City) 2015 December.jpg",
+   "search": "File:Gate-of-Divine-Might-Forbidden-City-2018-Luka-Peternel.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Inside the Palace of Tranquil Longevity (Stone Drum Exhibition Hall) of the Palace Museum, 20",
+   "visual": "real archive picture: File:Gate-of-Divine-Might-Forbidden-City-2018-Luka-Peternel.jpg",
    "shots": [],
-   "seed_beat": 128
+   "seed_beat": 128,
+   "pick": 1
   },
   {
    "narration": "మొఘల్ ఖజానాతో పోల్చిన ఆ సంపద, ఈ రోజు నిలిచి ఉందంటే... కారణం కొన్ని పెట్టెలు, కొంతమంది మనుషులు.",

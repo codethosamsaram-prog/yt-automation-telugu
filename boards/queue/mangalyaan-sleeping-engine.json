@@ -1028,18 +1028,11 @@
    "visual": "a big dark mission control wall screen with one plain curve and one dot on it, rows of desks in front",
    "shots": [
     {
-     "still": {
-      "subject": "a big dark mission control wall screen with one plain curve and one dot on it, rows of desks in front",
-      "moment": "everyone waits for one signal",
-      "people": "Indian engineers in their 30s-50s in cotton shirts and sarees, seen only from behind, faces not visible",
-      "setting": "a large Indian mission control room in Bengaluru in 2014: rows of desks with flat monitors, a big front wall screen with plain curves and dots",
-      "weather": "still air indoors",
-      "light": "cool monitor glow and soft white ceiling lights",
-      "camera": "wide shot from the back of the room, 28 mm lens",
-      "grade": "teal shadows, warm highlights, tense documentary look",
-      "details": "monitor glow on empty chairs, a steel water bottle on a desk",
-      "avoid": "astronauts, faces, fire in space, smoke in vacuum, readable text, logos, flags, cartoon look, magic glow, light beams, sparks, aliens, extra solar panels"
-     },
+     "search": "File:Isro headquarters.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ]
@@ -1694,19 +1687,12 @@
    "visual": "thick layers of crinkled gold foil blanket wrapped neatly over a spacecraft box, a gloved hand smoothing one fold",
    "shots": [
     {
-     "still": {
-      "subject": "thick layers of crinkled gold foil blanket wrapped neatly over a spacecraft box, a gloved hand smoothing one fold",
-      "moment": "a warm coat for the long cold trip",
-      "people": "engineers in white clean-room suits and caps, seen from behind, faces not visible",
-      "setting": "a bright Indian spacecraft clean room in 2013: white walls, a steel stand, cables on the floor",
-      "weather": "still filtered air",
-      "light": "even white overhead light",
-      "camera": "tight close-up, 85 mm lens",
-      "grade": "clean whites with gold foil highlights, realistic documentary look",
-      "details": "the foil shining, small white tape strips at the edges",
-      "avoid": "astronauts, faces, fire in space, smoke in vacuum, readable text, logos, flags, cartoon look, magic glow, light beams, sparks, aliens, extra solar panels"
-     },
-     "motion": "pan_left"
+     "search": "File:Loading of Mars Orbiter Mission spacecraft into the Large Space Simulation Chamber for Thermo Vacuum test.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in"
     }
    ]
   },
@@ -3367,6 +3353,15 @@
       "avoid": "astronauts, faces, fire in space, smoke in vacuum, readable text, logos, flags, cartoon look, magic glow, light beams, sparks, aliens, extra solar panels"
      },
      "motion": "pan_left"
+    },
+    {
+     "search": "File:Successful launch of Mangalyaan - celebration at koorachundu gp.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_in",
+     "cue": "స్వీట్లు"
     }
    ],
    "seed_beat": 94

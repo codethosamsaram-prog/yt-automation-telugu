@@ -1,31 +1,5 @@
 [
  {
-  "at": "2026-12-30T18:49+05:30",
-  "file": "boards/queue/alien-planet-k2-18b.json",
-  "branch": "claude/planet-real-transit",
-  "sha": "afe344e1e070e9f36a4c9dc8758ecda8f3a23810",
-  "result": "refused",
-  "problems": [
-   "INVALID: schema: beats.10.search: String should have at most 80 characters"
-  ]
- },
- {
-  "at": "2026-12-30T18:50+05:30",
-  "file": "boards/queue/alien-planet-k2-18b.json",
-  "branch": "claude/planet-real-transit",
-  "sha": "98887c20a2d0ada713443f8b40e3a5add2be1ff2",
-  "result": "merged",
-  "problems": []
- },
- {
-  "at": "2026-12-30T21:34+05:30",
-  "file": "boards/queue/north-korea-punishments.json",
-  "branch": "claude/trusting-heisenberg-au8xp2",
-  "sha": "23d4efaa21e18892020fe535e73451d5d0bcc696",
-  "result": "merged",
-  "problems": []
- },
- {
   "at": "2026-12-30T23:52+05:30",
   "file": "boards/queue/chaya-someswara.json",
   "branch": "claude/temple-hooks",
@@ -336,6 +310,30 @@
   "file": "boards/queue/humans-vanish.json",
   "branch": "claude/trusting-heisenberg-csmopn",
   "sha": "b4d95a82444afb149a7e01facc044fe5e393acd4",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2027-01-01T00:21+05:30",
+  "file": "boards/queue/mangalyaan-sleeping-engine.json",
+  "branch": "claude/20270101-real-photos",
+  "sha": "75d6f7606df2641eeac9c5c1d776d28bec64cf32",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2027-01-01T00:22+05:30",
+  "file": "boards/queue/nalanda-lost-library.json",
+  "branch": "claude/20270101-real-photos",
+  "sha": "b98a3cb20798d56c9a2f5a36995279f54aa7f9a1",
+  "result": "merged",
+  "problems": []
+ },
+ {
+  "at": "2027-01-01T00:23+05:30",
+  "file": "boards/queue/palace-treasure-on-the-run.json",
+  "branch": "claude/20270101-real-photos",
+  "sha": "3059be23675805e422096dc480bce0e400ebcb84",
   "result": "merged",
   "problems": []
  }
