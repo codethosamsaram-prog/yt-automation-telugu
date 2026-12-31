@@ -535,6 +535,10 @@
    "24h": {
     "views": 9,
     "age_h": 24
+   },
+   "48h": {
+    "views": 9,
+    "age_h": 48
    }
   }
  },
@@ -642,7 +646,12 @@
   "title": "గుడిని రాయి రాయిగా విప్పేశారు! | Temple Moved Stone by Stone Telugu, Sangameswaram temple #Shorts",
   "short": true,
   "published": "2026-12-30T07:30:31Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 1119,
+    "age_h": 24
+   }
+  }
  },
  "ZmyOFgkT23Q": {
   "title": "హిందూ మహాసముద్రంలో ఇండియాకే హక్కు! | India's 75,000 sq km, Matsya 6000 Telugu #Shorts",
@@ -684,6 +693,18 @@
   "title": "నాలుగు రోజుల ముందే రష్యా కూలింది! | Before Chandrayaan 3 Landed Telugu #Shorts",
   "short": true,
   "published": "2026-12-31T05:00:20Z",
+  "marks": {}
+ },
+ "0zfpugMDIzk": {
+  "title": "కరగని ఆరు విగ్రహాలు! | Gandikota Idols Mystery Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-31T07:30:01Z",
+  "marks": {}
+ },
+ "FEgZ_PXXWko": {
+  "title": "నాసా ఈ రికార్డుని రిజెక్ట్ చేసింది! | NASA Rejected the Golden Record, Voyager 1 Telugu #Shorts",
+  "short": true,
+  "published": "2026-12-31T06:15:18Z",
   "marks": {}
  }
 }
