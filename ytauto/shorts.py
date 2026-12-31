@@ -81,7 +81,9 @@ def ranges(board: dict, props: dict) -> list[dict]:
         idx = [n for n, s in enumerate(props["scenes"]) if sp["from"] <= s.get("beat", -1) <= sp["to"]]
         if not idx:
             continue
-        a = (starts[idx[0]] + (T if idx[0] else 0)) / fps          # after the incoming transition
+        # where its voice starts: after the incoming transition, AT ONCE after a plain cut (2026-12-31: a fixed 0.3 s
+        # offset shaved the first word off every Short that began on a cut, most of them)
+        a = (starts[idx[0]] + (T if idx[0] and props["scenes"][idx[0]].get("transitionIn") != "cut" else 0)) / fps
         b = (starts[idx[-1]] + props["scenes"][idx[-1]]["durationInFrames"] - T) / fps
         if a < l1 and b > l0:                                      # never the channel logo inside a Short
             a = l1
@@ -123,14 +125,13 @@ def end_text(full: str = "") -> str:
 def words_in(props: dict, start: float, end: float) -> list[tuple[float, float, str]]:
     """(t, e, word) in seconds from the Short's start, for every spoken word between start and end."""
     from .motion_engine import _scene_starts
-    starts, fps, T = _scene_starts(props), props["fps"], props["transitionFrames"]
+    starts, fps = _scene_starts(props), props["fps"]
     out = []
     for i, sc in enumerate(props["scenes"]):
-        v0 = (starts[i] + (0 if i == 0 or sc.get("transitionIn") == "cut" else T)) / fps   # where its voice starts
-        for w in sc.get("words") or []:
-            t, e = v0 + float(w["t"]), v0 + float(w["e"])
-            if t >= start and e <= end:
-                out.append((t - start, e - start, str(w["w"])))
+        for w in sc.get("words") or []:        # word times already count from the scene's start (motion/pipeline/build.py)
+            t, e = starts[i] / fps + float(w["t"]), starts[i] / fps + float(w["e"])
+            if t >= start - 0.05 and e <= end:          # "start" is rounded to 0.01 s
+                out.append((max(0.0, t - start), e - start, str(w["w"])))
     return out
 
 

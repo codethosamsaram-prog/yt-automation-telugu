@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-31 19:40 (most Shorts lost their first spoken word)
+- Found: Shorts bring most followers (20 of 26 in 28 days) and about half swipe away at once. On render 64, three of four Shorts started 0.3 s after the voice: "Delhi", "sixty" and most of "Nagarwala" were gone from sound and caption (102 of 126 scenes begin on a plain cut). Shorts starting on a fade had captions 0.3 s late.
+- Changed (ytauto/shorts.py, a test in selfcheck.py): the cut starts where the voice starts and captions follow it; checked by cutting that Nagarwala Short again. ytauto/extra.py: the waiting extra Shorts are cut again from their stored videos before upload. Shorts already on YouTube are not touched.
+- Will see: share watched of Shorts cut from 1 January against earlier ones. Other things differ too, so only a hint.
+- For the manager: watch shares of Shorts uploaded before 1 January were measured with this fault, so do not judge first lines or opening kinds by them alone.
+
 ## 2026-12-31 17:18 (a line in the British script that sounds wrong to anyone who knows Madras)
 - Found: full videos lose viewers early (at 0:30: 45-73%, goal 65%). The first chapter card falls at 33-68 s in the waiting scripts, but the plan asks for no visible change before 2 January. So looked for real mistakes: the British script (his pick, waiting) said "1757 Bengal, 1803 Madras, Bombay"; the British held Madras town from the 1600s.
 - Changed (boards/queue/british-never-came.json, beat 52, both narration lines): now "by 1803 the Madras and Bombay provinces", as the source (Maddison) says. Pictures unchanged.

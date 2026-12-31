@@ -24,6 +24,9 @@ from . import settings, shorts
 LIST = settings.ROOT / "data" / "extra_shorts.json"
 SLOTS = [(7, 0), (8, 30), (10, 30), (11, 45), (14, 30), (17, 0)]          # IST; the daily ones are 13:00, 16:00, 19:30, 21:00 (autopublish.SHORTS_AT)
 PER_DAY = 6
+# A cut made by a GitHub run older than this is made again before it is uploaded (run numbers only grow): until
+# 2026-12-31 the cut shaved the first word off a Short that began on a plain cut.
+RECUT_FROM = 52976000000
 hook = lambda t: t.split("|")[0].replace("#Shorts", "").strip()  # noqa: E731
 
 
@@ -153,9 +156,13 @@ def refill(items: list[dict], now: datetime) -> list[dict]:
     if new := new_items(items, st, boards):
         items = mix(items + new)
         print(f"[extra] {len(new)} new moments from {len({i['full'] for i in new})} videos")
+    for i in items:
+        if not i.get("video_id") and i.get("ok") and int(i.get("cut_run") or RECUT_FROM) < RECUT_FROM:
+            for k in ("cut_run", "asked", "tries", "file"):
+                i.pop(k, None)
     for number in {i["number"] for i in items if not i.get("cut_run") and not i.get("video_id") and i.get("ok") is not False}:
         mine = [i for i in items if i["number"] == number and not i.get("cut_run") and not i.get("video_id") and i.get("ok") is not False]
-        arts = [a for a in json.loads(_gh("api", f"repos/{{owner}}/{{repo}}/actions/artifacts?name=extra-{number}&per_page=5"))["artifacts"] if not a["expired"]]
+        arts = [a for a in json.loads(_gh("api", f"repos/{{owner}}/{{repo}}/actions/artifacts?name=extra-{number}&per_page=5"))["artifacts"] if not a["expired"] and a["workflow_run"]["id"] >= RECUT_FROM]
         if arts:
             run = max(arts, key=lambda a: a["created_at"])["workflow_run"]["id"]
             made = {m["hook"]: m for m in _files(run, number)}
