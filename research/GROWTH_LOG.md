@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-01 01:30 (three wrong pictures in the waiting Mangalyaan script)
+- Found: the plan allows only real mistake fixes until 2 January, and a wrong picture costs trust and can fail a video (the 1971 call failed twice on pictures). This space script showed a GSLV Mk III rocket for "the old GSLV kept failing, so PSLV", a Russian Soyuz launch as the photo behind India's Mars line, and Moon craters for the air and ice of Mars.
+- Changed (boards/queue/mangalyaan-sleeping-engine.json, beats 12, 41, 107): the real Mangalyaan PSLV launch (ISRO, GODL-India), a picture of the craft over Mars, and the Moon shot removed. Looked at; words, clips and prompts unchanged.
+- Will see: no "unrelated" picture on these lines in its checks. A mistake fix, too small to show in views.
+- Rejected: changing its six star-field stand-ins (dull, not wrong, and behind stock video); new openings or titles (the plan asks to wait). Still open: more different photos for this, K2-18b and the palace script (Wikimedia refuses searches, "too many requests").
+
 ## 2026-12-31 19:40 (most Shorts lost their first spoken word)
 - Found: Shorts bring most followers (20 of 26 in 28 days) and about half swipe away at once. On render 64, three of four Shorts started 0.3 s after the voice: "Delhi", "sixty" and most of "Nagarwala" were gone from sound and caption (102 of 126 scenes begin on a plain cut). Shorts starting on a fade had captions 0.3 s late.
 - Changed (ytauto/shorts.py, a test in selfcheck.py): the cut starts where the voice starts and captions follow it; checked by cutting that Nagarwala Short again. ytauto/extra.py: the waiting extra Shorts are cut again from their stored videos before upload. Shorts already on YouTube are not touched.
