@@ -3241,18 +3241,11 @@
    "visual": "an old colonial-era Indian high court corridor with tall arches and stacked files",
    "shots": [
     {
-     "still": {
-      "subject": "an old colonial-era Indian high court corridor with tall arches and stacked files",
-      "moment": "files stacked on a bench",
-      "people": "no people visible",
-      "setting": "a colonial-era Indian high court building",
-      "weather": "still, dry air",
-      "light": "soft arched-window light",
-      "camera": "deep wide shot, 24 mm lens",
-      "grade": "natural colours, soft film grain, realistic documentary photograph",
-      "details": "dust in the air, worn wood",
-      "avoid": "readable text or letters, modern phones, plastic, cartoon, gore, blood, magic glow, light beams, sparks, any visible face, portraits, Buddha statues, anime look"
-     },
+     "search": "File:Allahabad high court.jpg",
+     "pick": 1,
+     "sources": [
+      "wikimedia"
+     ],
      "motion": "zoom_in"
     }
    ],
