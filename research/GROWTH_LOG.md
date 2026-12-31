@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2026-12-31 15:20 (the few-words thumbnail never reached a real video)
+- Found: clicks are weak (home page 3.7-4.2%, goal 5%). The render reads the board after validation, which silently dropped `few_words`, `layout`, `scene_only` and `scene_photo`; thumbnail samples read the raw file, so they looked right. No waiting temple script had `few_words` either.
+- Changed (ytauto/writer.py, selfcheck test): those settings now survive, and a temple board without `few_words` gets a warning. The 6 waiting temple scripts have it; Yaganti shows the Nandi photo. Outside the simple/full test.
+- Will see: fewer texts on the next temple thumbnail; home page clicks against Konark 3.7% and Kailasa 4.2%. Small numbers, a hint only.
+- Rejected: changing openings or titles (checked often already; the plan asks for no other visible change until 2 January).
+
 ## 2026-12-31 09:20 (three Shorts of the next two videos opened on "one of them" or "it")
 - Found: Shorts bring most followers (20 of 26 in 28 days). In the robot and lost Chandrayaan videos, 3 extra Shorts opened on a line that does not say who or what: "one of them", "inside it", "it saw ice".
 - Changed (boards/2026-12-29.json beat 93; 2026-12-30.json beats 42 and 72): each first line now names Shubhanshu as a Gaganyaan pilot, Chandrayaan, or Chandrayaan's radar, both narration lines. Same facts, clips unchanged, neither video voiced yet.

@@ -641,6 +641,12 @@ def main() -> int:
     le = thumb_v3.lean({"few_words": True, "big": [["X", "white"]], "label": "q", "chips": [["1", "A"]], "tag": "T", "photos": [{"a": 1}, {"a": 2}]})
     if le["chips"] or le["tag"] or le["photos"] != [{"a": 1}] or thumb_v3.lean({"chips": [1]}) != {"chips": [1]}:
         bad.append("thumb_v3.lean must keep one photo and drop chips and tag, only with few_words")
+    from .writer import ThumbDesign   # the render reads the validated board: the layout settings must survive it
+    kept = ThumbDesign.model_validate({"subject": "x" * 60, "scene": "y" * 60, "big": [["X", "white"]], "label": "abc?", "chips": [["1", "A"]],
+                                       "photos": [{"search": "abc", "title_has": "abc", "caption": "abc"}], "few_words": True, "layout": "story",
+                                       "scene_only": True, "scene_photo": {"search": "abc"}, "scene_seed": 7}).model_dump()
+    if not {"few_words", "layout", "scene_only", "scene_photo", "scene_seed"} <= set(kept):
+        bad.append("writer.ThumbDesign loses few_words / layout / scene_only / scene_photo / scene_seed before the render")
     cl = thumb_v3.clean({"big": [["X", "white"]], "label": "q", "chips": [["1", "A"]], "tag": "T", "photos": [{}]})
     if cl["chips"] or cl["tag"] or cl["photos"] or cl["label"] != "q":
         bad.append("thumb_v3.clean must drop the small print and keep the question")

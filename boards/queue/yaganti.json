@@ -19,6 +19,7 @@
   }
  ],
  "thumbnail_design": {
+  "few_words": true,
   "subject": "close-up photograph of the head of an enormous dark stone Nandi bull with short horns, smooth polished black stone, a red tilak on the forehead and a marigold garland, one warm oil-lamp glow from the side, whole inside the frame with empty space above and on both sides, plain dark background",
   "subject_style": "photo",
   "scene": "real photograph of a carved stone gopuram of an old South Indian temple at the foot of tall layered limestone cliffs in dry rocky hills at sunrise, wide angle, calm open sky on the right",
@@ -51,14 +52,14 @@
   ],
   "photos": [
    {
-    "search": "Yaganti Umamahesvara temple 105",
-    "title_has": "India - 105.jpg",
-    "caption": "YAGANTI TEMPLE"
-   },
-   {
     "search": "Nandi at Yaganti Temple",
     "title_has": "Nandi at Yaganti",
     "caption": "YAGANTI NANDI"
+   },
+   {
+    "search": "Yaganti Umamahesvara temple 105",
+    "title_has": "India - 105.jpg",
+    "caption": "YAGANTI TEMPLE"
    }
   ]
  },
