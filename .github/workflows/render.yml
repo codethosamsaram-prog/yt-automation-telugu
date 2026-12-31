@@ -242,7 +242,7 @@ jobs:
       # Repo variable AUTO_PUBLISH=false brings the review email back.
       - name: Check and publish
         if: steps.gate.outputs.go == '1' && steps.tts.outputs.held != '1' && success() && env.UPLOAD == 'true' && env.MINUTES == '' && vars.AUTO_PUBLISH != 'false'
-        run: gh workflow run publish.yml -f run=${{ github.run_id }} -f number=${{ github.run_number }}
+        run: bash tools/start_job.sh publish.yml -f run=${{ github.run_id }} -f number=${{ github.run_number }}
 
       - name: Email - ready for review
         if: steps.gate.outputs.go == '1' && steps.tts.outputs.held != '1' && success() && env.UPLOAD == 'true' && vars.AUTO_PUBLISH == 'false'

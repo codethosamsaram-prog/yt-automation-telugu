@@ -60,5 +60,5 @@ jobs:
           done
           [ "$OK" = merged ] && git push -q origin --delete "$BR" || true
           # a repaired video waits in data/pending_clips/: render it now, not at the next timer (2026-12-24)
-          if [ "$OK" = merged ] && ls data/pending_clips/*.json >/dev/null 2>&1; then GH_TOKEN="${{ github.token }}" gh workflow run pendingrender.yml || true; fi
+          if [ "$OK" = merged ] && ls data/pending_clips/*.json >/dev/null 2>&1; then GH_TOKEN="${{ github.token }}" bash tools/start_job.sh pendingrender.yml || true; fi
           echo "$BR -> $OK"

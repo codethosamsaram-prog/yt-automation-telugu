@@ -41,7 +41,7 @@ jobs:
           echo "active GPU kernels: $n"
           [ $n -lt 2 ] || { echo "no free Kaggle slot yet"; exit 0; }
           sb=$(jq -r .storyboard data/pending_render.json); url=$(jq -r .takes_url data/pending_render.json)
-          gh workflow run render.yml -f storyboard="$sb" -f takes_url="$url"
+          bash tools/start_job.sh render.yml -f storyboard="$sb" -f takes_url="$url"
           git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
           git rm -q data/pending_render.json
           git commit -qm "pending-render: started render for $sb"
@@ -69,7 +69,7 @@ jobs:
             age_h=$(python -c "import time,sys;print(int((time.time()-float(sys.argv[1]))/3600))" "$since")
             if python -m ytauto.clip_status ready "$sb" || [ "$age_h" -ge 24 ]; then
               echo "starting render for $sb (held ${age_h} h)"
-              gh workflow run render.yml -f storyboard="$sb" -f voice=tts
+              bash tools/start_job.sh render.yml -f storyboard="$sb" -f voice=tts
               break
             fi
           done
@@ -84,4 +84,4 @@ jobs:
           left=$(( T0 + 25*60 - $(date +%s) )); if [ "$left" -gt 0 ]; then sleep "$left"; fi
           n=$(gh run list -w pendingrender.yml -L 10 --json status --jq '[.[]|select(.status=="queued" or .status=="pending" or .status=="waiting")]|length')
           [ "$n" = "0" ] || { echo "a check is already waiting: no chain"; exit 0; }
-          gh workflow run pendingrender.yml && echo "chained the next pending-render check"
+          bash tools/start_job.sh pendingrender.yml && echo "chained the next pending-render check"

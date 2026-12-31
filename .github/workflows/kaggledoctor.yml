@@ -60,4 +60,4 @@ jobs:
           # pending run per group). It hands the chain back when it ends (kaggleclips.yml). 2026-12-19: before this,
           # the chain died whenever kaggle-clips was waiting (09:03 and 11:55 UTC runs).
           [ "$(gh run list -w kaggleclips.yml -L 10 --json status --jq "$q")" = "0" ] || { echo "kaggle-clips is waiting: it re-starts the doctor"; exit 0; }
-          gh workflow run kaggledoctor.yml && echo "chained the next doctor run ($p clips pending)"
+          bash tools/start_job.sh kaggledoctor.yml && echo "chained the next doctor run ($p clips pending)"
