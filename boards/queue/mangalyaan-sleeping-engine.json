@@ -1165,14 +1165,14 @@
    "chapter": 1,
    "search": "File:Mars Orbitor Mission Launch.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:02 GSLV Mk III D2 with GSAT-29 on Second Launch Pad of Satish Dhawan Space Centre, Sriharikot",
+   "visual": "real archive picture: File:PSLV Mangalyan.jpg",
    "shots": [
     {
-     "search": "File:02 GSLV Mk III D2 with GSAT-29 on Second Launch Pad of Satish Dhawan Space Centre, Sriharikota (SDSC SHAR).jpg#30",
+     "search": "File:PSLV Mangalyan.jpg",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "pick": 1
     }
    ]
@@ -1853,11 +1853,11 @@
    "chapter": 2,
    "search": "File:Mars Orbiter Mission Over Mars (15237158879).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Image of the Soyuz MS-10 launch as seen from the International Space Station.jpg",
+   "visual": "real archive picture: File:Mars Orbiter Mission Over Mars (15237158879).jpg#30",
    "shots": [
     {
      "footage": "night sky stars",
-     "search": "File:Image of the Soyuz MS-10 launch as seen from the International Space Station.jpg",
+     "search": "File:Mars Orbiter Mission Over Mars (15237158879).jpg#30",
      "sources": [
       "wikimedia"
      ],
@@ -3593,17 +3593,6 @@
       "wikimedia"
      ],
      "motion": "zoom_out",
-     "pick": 1
-    },
-    {
-     "footage": "earth moon space",
-     "search": "File:On the Way Down (3036669129).jpg#20",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left",
-     "cue": "ధ్రువాల",
-     "footage_pick": 1,
      "pick": 1
     }
    ],
