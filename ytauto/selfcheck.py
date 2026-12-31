@@ -314,6 +314,14 @@ def main() -> int:
     if _sh._ask_at(_sp(["story"] * 4), 0, 40) != 22.0 or not 6 < _sh._ask_at(_sp(["story", "story", "document", "story"]), 0, 40) < 17 \
             or _sh._ask_at(_sp(["map"] * 4), 0, 40) != 22.0:
         bad.append("shorts._ask_at: the subscribe strip can lie over a document or map")
+    _w = lambda t: [{"w": "x", "t": t, "e": t + 0.5}]  # noqa: E731
+    _cp = {"fps": 30, "transitionFrames": 9, "scenes": [{"type": "story", "beat": k, "durationInFrames": 600, "transitionIn": tr, "words": _w(at)}
+                                                       for k, (tr, at) in enumerate([("cut", 0.0), ("cut", 0.0), ("fade", 0.3)])]}
+    for _k, _from in ((1, 20.0), (2, 40.0)):   # a Short that starts on a plain cut, and one on a fade
+        _r = _sh.ranges({"title": "t", "beats": [{}] * 3, "shorts": [{"from": _k, "to": _k, "title": "t"}] * 4}, _cp)[0]
+        _got = _sh.words_in(_cp, _r["start"], _r["end"])
+        if abs(_r["start"] - _from) > 0.02 or not _got or _got[0][0] > 0.02:
+            bad.append("shorts: a Short loses its first spoken word, or its captions come late")
     if _sh.upload_title({"title": "సముద్రం?! | K2-18b Telugu"}, {"tags": ["K2-18b"]}).count("K2-18b") != 1 \
             or "What Happens" not in _sh.upload_title({"title": "చలి | Ozone Layer Telugu"}, {"tags": ["what happens after world war 3"]}):
         bad.append("shorts.upload_title repeats the story's name or leaves a search phrase in small letters")
