@@ -584,6 +584,10 @@
    "24h": {
     "views": 243,
     "age_h": 24
+   },
+   "48h": {
+    "views": 527,
+    "age_h": 48
    }
   }
  },
@@ -701,7 +705,12 @@
   "title": "కొండ ఎక్కిన తుపాకులు! | Gandikota Siege 1652 Telugu #Shorts",
   "short": true,
   "published": "2026-12-30T14:00:02Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 6,
+    "age_h": 24
+   }
+  }
  },
  "_LE5eFXEIss": {
   "title": "12,000 మంది, ఐదు సంచులే! | Gandikota Diamonds Telugu #Shorts",
@@ -755,6 +764,12 @@
   "title": "చంద్రుడి నుంచి తిరిగొచ్చిన ఇస్రో వాహనం! | ISRO Brought It Back, Chandrayaan 3 Telugu #Shorts",
   "short": true,
   "published": "2026-12-31T11:30:31Z",
+  "marks": {}
+ },
+ "G1m3Fr3-Tug": {
+  "title": "ఒక్క ఫోన్ కాల్... బ్యాంకు నుంచి 60 లక్షలు మాయం! | Nagarwala Case 1971 Telugu",
+  "short": false,
+  "published": "2026-12-31T14:00:26Z",
   "marks": {}
  }
 }
