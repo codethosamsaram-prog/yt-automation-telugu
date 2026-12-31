@@ -332,6 +332,19 @@ def main() -> int:
         _ar.mark(_pic("a", 67), _seen)
         if [_ar.is_used(_pic("b", 85), _seen), _ar.is_used(_pic("c", 67), _seen)] != [False, True]:
             bad.append("archive.is_used: framed upright photos are compared by their border, not by the photo")
+    _s0, _f0, _m0, _u0 = _pb.archive.search, _pb.archive.full, _pb.archive.mark, _pb.archive.is_used
+    try:   # 2026-12-31: an exact file named for two lines was swapped for another photo, or stopped the render
+        _pb.archive.search = lambda q, n=8, sources=None: [{"n": 1, "title": q, "file": "x/" + q[5:], "author": "", "license": "", "provider": "", "source_url": q}]
+        _pb.archive.full = lambda c: True
+        _pb.archive.mark, _pb.archive.is_used = (lambda c, u: u.add(c["file"])), (lambda c, u: c["file"] in u)
+        _u, _cr = set(), []
+        _two_times = [_pb._photo_file({"search": "File:A.jpg", "pick": 1}, Path("."), _u, _cr) for _ in range(2)]
+        if _two_times[0] != _two_times[1]:
+            bad.append("build._photo_file swaps an exact photo that is named twice")
+    except LookupError as exc:
+        bad.append(f"build._photo_file stops on an exact photo named twice: {exc}")
+    finally:
+        _pb.archive.search, _pb.archive.full, _pb.archive.mark, _pb.archive.is_used = _s0, _f0, _m0, _u0
     from ytauto import learn as _ln, queue_gate as _qg, thumb_v3 as _tv
     if _tv.first_style("2026-12-21") != "full" or (not _tv.WINNER.exists() and [_tv.first_style(d) for d in ("2026-12-23", "2026-12-24")] != ["simple", "full"]):
         bad.append("thumb_v3.first_style: the thumbnail test does not take turns")
