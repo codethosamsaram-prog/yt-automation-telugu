@@ -130,3 +130,4 @@
 {"at": "20261231-0153", "branch": "improve/20261231-0721-publish-grow-repeats", "result": "merged", "change": "Coming videos show a photo again where it is named twice, instead of a wrong picture or a stopped video", "selfcheck_tail": ""}
 {"at": "20261231-0353", "branch": "improve/20261231-0925-publish-grow-names", "result": "merged", "change": "Three Shorts from the next two space videos now say in their first line who or what they are about", "selfcheck_tail": ""}
 {"at": "20261231-0952", "branch": "improve/20261231-1520-publish-grow-thumbs", "result": "merged", "change": "Coming temple videos now really get the clean few-words thumbnail you approved", "selfcheck_tail": ""}
+{"at": "20261231-1151", "branch": "improve/20261231-1718-publish-grow-madras", "result": "merged", "change": "The coming video about India without the British no longer says they got Madras only in 1803", "selfcheck_tail": ""}
