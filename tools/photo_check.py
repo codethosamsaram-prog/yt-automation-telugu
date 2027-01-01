@@ -99,6 +99,14 @@ def check(path: str, sheet: Path | None = None) -> dict:
 
 def main() -> int:
     archive.full = _preview_only
+    real, asked = archive.search, {}
+
+    def once(query, n=8, sources=None):   # a missing photo is asked for once, not by every shot that looks for a fallback
+        k = (query, n, tuple(sources or ()))
+        if k not in asked:
+            asked[k] = real(query, n, sources=sources)
+        return [dict(c) for c in asked[k]]
+    archive.search = once
     args, sheet, bad = sys.argv[1:], None, 0
     if args[:1] == ["--sheet"]:
         sheet, args = Path(args[1]), args[2:]

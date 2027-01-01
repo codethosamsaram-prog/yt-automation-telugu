@@ -1953,16 +1953,17 @@
    "narration": "ఇంతలో ఒక వింత ఆఫర్ వచ్చింది. లండన్‌లో, ఒక పెద్ద ఎగ్జిబిషన్.",
    "narration_roman": "Inthalo oka vintha offer vachchindhi. London lo, oka pedhdha egzibishan.",
    "chapter": 2,
-   "search": "File:Shanghai Harbor 1937.jpg",
+   "search": "File:1930 Shanghai.jpg#0",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Shanghai Harbor 1937.jpg",
    "shots": [
     {
-     "search": "File:Shanghai Harbor 1937.jpg",
+     "search": "File:1930 Shanghai.jpg#0",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "pick": 1
     },
     {
      "footage": "london river thames",
