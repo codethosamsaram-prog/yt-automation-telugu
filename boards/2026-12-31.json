@@ -717,8 +717,7 @@
    "visual": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg",
    "shots": [
     {
-     "footage": "india river sunset",
-     "search": "File:Sunset , Kaveri river, Talakadu - panoramio.jpg#0",
+     "search": "File:Talakad,karnataka.jpg",
      "pick": 1,
      "motion": "pan_right"
     },
@@ -990,8 +989,8 @@
      "motion": "zoom_in"
     },
     {
-     "footage": "sand dunes wind",
-     "search": "Talakadu sand",
+     "search": "File:A temple buried in the sand, Talakadu.jpg",
+     "pick": 1,
      "motion": "pan_left"
     }
    ]
@@ -1655,8 +1654,8 @@
      "motion": "zoom_out"
     },
     {
-     "footage": "sand dunes",
-     "search": "Talakadu sand",
+     "search": "File:Talakad (7727179192).jpg",
+     "pick": 1,
      "motion": "pan_right"
     }
    ]
@@ -1877,8 +1876,8 @@
      "motion": "zoom_in"
     },
     {
-     "footage": "desert sand wind",
-     "search": "Talakadu sand",
+     "search": "File:A temple buried in the sand, Talakadu.jpg#20",
+     "pick": 1,
      "motion": "pan_right"
     }
    ]
@@ -1967,8 +1966,8 @@
    "visual": "File:A Temple in Talakadu.jpg",
    "shots": [
     {
-     "footage": "eucalyptus trees wind",
-     "search": "Talakadu sand",
+     "search": "File:Talakad (7727179192).jpg#12",
+     "pick": 1,
      "motion": "pan_right"
     }
    ]
@@ -3289,8 +3288,8 @@
      "clip_from": "still"
     },
     {
-     "footage": "sand dunes wind",
-     "search": "Talakadu sand",
+     "search": "File:A temple buried in the sand, Talakadu.jpg#35",
+     "pick": 1,
      "motion": "pan_right"
     }
    ],
@@ -3337,7 +3336,7 @@
       "label": "RIVER: GRAVEL"
      },
      "right": {
-      "search": "File:A temple buried in the sand, Talakadu.jpg",
+      "search": "File:A temple buried in the sand, Talakadu.jpg#25",
       "label": "TOWN: FINE SAND"
      }
     }
