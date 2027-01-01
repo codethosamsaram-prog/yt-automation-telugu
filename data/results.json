@@ -273,6 +273,10 @@
    "48h": {
     "views": 185,
     "age_h": 48
+   },
+   "7d": {
+    "views": 273,
+    "age_h": 168
    }
   }
  },
@@ -734,6 +738,10 @@
    "24h": {
     "views": 38,
     "age_h": 24
+   },
+   "48h": {
+    "views": 44,
+    "age_h": 48
    }
   }
  },
@@ -899,6 +907,12 @@
   "title": "నక్షత్రాల మధ్య తిరుగుతున్న ప్రేమ కథ! | Love Story on Voyager 1 Telugu #Shorts",
   "short": true,
   "published": "2027-01-01T09:00:08Z",
+  "marks": {}
+ },
+ "U0dj_AZ_7yA": {
+  "title": "ఓడిన టీమే తన డిజైన్‌కి శత్రువైంది! | How ISRO Fixed Chandrayaan 3 Telugu #Shorts",
+  "short": true,
+  "published": "2027-01-01T11:30:23Z",
   "marks": {}
  }
 }
