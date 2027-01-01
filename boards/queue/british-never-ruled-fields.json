@@ -2757,7 +2757,7 @@
       "label": "OAK: ENGLAND"
      },
      "right": {
-      "search": "File:H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1605077.jpg",
+      "search": "File:Her_Majesty's_Ships_Amphitrite_and_Trincomalee_Beating_out_of_San_Francisco_on_Sepr_23rd_1854_RMG_PY0799.jpg",
       "label": "TEAK: BOMBAY"
      }
     }
@@ -2787,14 +2787,6 @@
      "motion": "zoom_in",
      "label": "MALABAR TEAK",
      "label_te": "మలబార్ టేకు"
-    },
-    {
-     "search": "File:H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1605077.jpg#20",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right",
-     "pick": 1
     }
    ]
   },
@@ -2819,7 +2811,7 @@
       "details": "newsprint, a brass cup, teak grain, morning light",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -2829,22 +2821,22 @@
    "chapter": 3,
    "search": "File:HMS_Trincomalee_at_Hartlepool_2010_(800x600).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1605077.jpg#15",
+   "visual": "real archive picture: File:H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1604019.jpg",
    "shots": [
     {
-     "search": "File:H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1605077.jpg#15",
+     "search": "File:H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1604019.jpg",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "zoom_out",
+     "pick": 1
+    },
+    {
+     "search": "File:H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1605098.jpg#15",
      "sources": [
       "wikimedia"
      ],
      "motion": "pan_left",
-     "pick": 1
-    },
-    {
-     "search": "File:H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1604019.jpg#30",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in",
      "pick": 1
     }
    ]
@@ -2870,7 +2862,7 @@
       "details": "ropes, waves spreading from the hull, flags without symbols, palm trees",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "label": "12 OCT 1817"
     }
    ]
@@ -2885,11 +2877,11 @@
    "shots": [
     {
      "footage": "sailing ship sea",
-     "search": "File:Her_Majesty's_Ships_Amphitrite_and_Trincomalee_Beating_out_of_San_Francisco_on_Sepr_23rd_1854_RMG_PY0799.jpg",
+     "search": "File:Her_Majesty's_Ships_Amphitrite_and_Trincomalee_Beating_out_of_San_Francisco_on_Sepr_23rd_1854_RMG_PY0799.jpg#15",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "footage_pick": 1,
      "pick": 1
     },
@@ -2898,7 +2890,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "cue": "పోర్ట్స్‌మౌత్",
      "pick": 1
     }
@@ -2925,7 +2917,7 @@
       "details": "many tall masts, plain saffron cloth pennants without symbols, stone quays",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "IMAGINED",
      "label_te": "ఊహ"
     }
@@ -2945,7 +2937,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "footage_pick": 1,
      "pick": 1
     }
@@ -2967,12 +2959,12 @@
       "setting": "the open Arabian Sea",
       "weather": "humid morning haze",
       "light": "soft early morning sun",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "natural colours, realistic documentary photograph",
       "details": "full white sails, golden water, a few gulls",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ]
   },
@@ -3108,7 +3100,7 @@
       "details": "ink lines, brass compass, a wooden ruler, a reed pen",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "A CITY ON PAPER"
     }
    ],
@@ -3127,7 +3119,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     },
     {
@@ -3135,7 +3127,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "cue": "జైపూర్",
      "pick": 1
     }
@@ -3155,7 +3147,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -3175,7 +3167,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "footage_pick": 1,
      "pick": 1
     },
@@ -3184,7 +3176,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
@@ -3235,7 +3227,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "pick": 1
     },
     {
@@ -3243,7 +3235,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "cue": "నాసా",
      "pick": 1
     }
@@ -3266,12 +3258,12 @@
       "setting": "Jaipur in Rajasthan around 1730, pink and ochre stone buildings, wide straight streets, city wall and gates, Aravalli hills behind",
       "weather": "clear dry sky",
       "light": "golden morning light",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "natural colours, realistic documentary photograph",
       "details": "pink stone, carved arches, small domed kiosks on top, an empty road",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "SUN GATE",
      "label_te": "సూర్య ద్వారం"
     }
@@ -3299,7 +3291,7 @@
       "details": "pink stone, small arches, dry grass, hills",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 89
@@ -3325,7 +3317,7 @@
       "details": "baked brick walls, straight lanes, drains, dry ground",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 90
@@ -3343,7 +3335,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -3363,7 +3355,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -3382,7 +3374,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
@@ -3401,7 +3393,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
@@ -3420,7 +3412,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1,
      "still": {
       "subject": "the giant triangular stone sundial wall of the Samrat Yantra at Jantar Mantar, Jaipur",
@@ -3462,7 +3454,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -3482,7 +3474,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     },
     {
@@ -3498,7 +3490,7 @@
       "details": "carved marble scale, fine lines, warm stone",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "label": "2 SECONDS",
      "label_te": "రెండు సెకన్లు"
     }
@@ -3597,7 +3589,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     },
     {
@@ -3606,7 +3598,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "footage_pick": 1,
      "pick": 1
     }
@@ -3629,12 +3621,12 @@
       "setting": "Jaipur in Rajasthan around 1730, pink and ochre stone buildings, wide straight streets, city wall and gates, Aravalli hills behind",
       "weather": "clear dry sky",
       "light": "steady moonlight",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "natural colours, realistic documentary photograph",
       "details": "brass rings, stone stairs, lamps in windows, stars",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "IMAGINED",
      "label_te": "ఊహ"
     }
@@ -3657,12 +3649,12 @@
       "setting": "an Indian merchant's shop on the Coromandel coast around 1700",
       "weather": "bright breezy day",
       "light": "clear daylight",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
       "grade": "natural colours, realistic documentary photograph",
       "details": "silver coins, brass scale, folded bright cloth, a wooden box",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 101
@@ -3683,12 +3675,12 @@
       "setting": "a cotton-painting workshop on the Coromandel coast of south India around 1700, long white cloths drying on bamboo poles by a river",
       "weather": "bright breezy day",
       "light": "clear daylight",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "natural colours, realistic documentary photograph",
       "details": "red and blue painted flowers, bamboo poles, river sand, palm trees",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "clip": {
       "t0": "long painted cotton cloths hang drying on bamboo poles beside a river.",
       "t1": "the wind lifts the cloths slowly, they ripple.",
@@ -3705,7 +3697,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "cue": "బట్ట",
      "pick": 1
     }
@@ -3725,7 +3717,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     },
     {
@@ -3733,7 +3725,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "cue": "చింట్జ్",
      "pick": 1
     }
@@ -3753,7 +3745,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     },
     {
@@ -3761,7 +3753,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "cue": "కాపీ",
      "pick": 1
     }
@@ -3781,7 +3773,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
@@ -3803,12 +3795,12 @@
       "setting": "a busy London dock on the Thames around 1700",
       "weather": "cold grey morning",
       "light": "flat overcast light",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "muted natural colours, realistic documentary photograph, soft grain",
       "details": "bales wrapped in sacking, ropes, barrels, the Thames in fog",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 106
@@ -3826,7 +3818,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -3845,7 +3837,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     },
     {
@@ -3856,12 +3848,12 @@
       "setting": "a weaver's cottage in England around 1720",
       "weather": "cold grey morning",
       "light": "flat overcast light",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "muted natural colours, realistic documentary photograph, soft grain",
       "details": "wool yarn, wooden shuttle, a small window, a stool",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "WOOL vs COTTON"
     }
    ],
@@ -3880,7 +3872,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
@@ -3903,12 +3895,12 @@
       "setting": "the old House of Commons in London",
       "weather": "cold grey morning",
       "light": "dim candle light",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "muted natural colours, realistic documentary photograph, soft grain",
       "details": "green leather benches, oak panels, a mace on a table, candles",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "label": "1700 ACT",
      "label_te": "మొదటి చట్టం"
     }
@@ -3958,7 +3950,7 @@
       "details": "flowered cotton scrap, cobbles, mud, fog, shop shutters",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "CALICO RIOTS",
      "label_te": "బట్ట గొడవలు"
     }
@@ -3986,7 +3978,7 @@
       "details": "red wax, parchment, a gold ring, candle",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "23 MARCH 1721"
     }
    ],
@@ -4006,7 +3998,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
@@ -4028,12 +4020,12 @@
       "setting": "a harbour town in British North America around 1730",
       "weather": "cold grey morning",
       "light": "flat overcast light",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "muted natural colours, realistic documentary photograph, soft grain",
       "details": "wooden shutters, flowered cotton bolts, barrels, a muddy street",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 115
@@ -4051,7 +4043,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -4070,7 +4062,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
@@ -4092,12 +4084,12 @@
       "setting": "a cotton-painting workshop on the Coromandel coast of south India around 1700, long white cloths drying on bamboo poles by a river",
       "weather": "bright breezy day",
       "light": "clear daylight",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
       "grade": "natural colours, realistic documentary photograph",
       "details": "bales, bright cotton, wooden scales, awnings",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "label": "IMAGINED",
      "label_te": "ఊహ"
     }
@@ -4117,7 +4109,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     },
     {
@@ -4126,7 +4118,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "footage_pick": 1,
      "pick": 1
     }
@@ -4154,7 +4146,7 @@
       "details": "candle, a closed book, spectacles, rain drops on the glass",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 120
@@ -4175,12 +4167,12 @@
       "setting": "a village on the Deccan plateau in south India around 1790, mud-brick houses with tiled roofs, tamarind trees, dry red earth",
       "weather": "clear dry afternoon",
       "light": "warm low evening sun",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "natural colours, realistic documentary photograph, gentle contrast",
       "details": "chisels, a small hammer, a brass lamp, wood shavings",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 121
@@ -4198,7 +4190,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     },
     {
@@ -4206,7 +4198,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -4248,7 +4240,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "footage_pick": 1,
      "pick": 1
     }
@@ -4271,12 +4263,12 @@
       "setting": "Jaipur in Rajasthan around 1730, pink and ochre stone buildings, wide straight streets, city wall and gates, Aravalli hills behind",
       "weather": "clear dry sky",
       "light": "soft dusk light",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "natural colours, realistic documentary photograph",
       "details": "clay lamps, pink stone, neem leaves, the first stars",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 125
@@ -4285,16 +4277,16 @@
    "narration": "ఇప్పుడు ఆ ఓడ ట్విస్ట్. ట్రింకోమలీ చివరికి ఏమైంది?",
    "narration_roman": "Ippudu aa oda twist. Trincomalee chivariki emaindhi?",
    "chapter": 6,
-   "search": "File:HMS_Trincomalee.jpg#30",
+   "search": "File:HMS_Trincomalee_at_Hartlepool_2010_(800x600).jpg#25",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:HMS_Trincomalee.jpg#30",
+   "visual": "real archive picture: File:HMS_Trincomalee_at_Hartlepool_2010_(800x600).jpg#25",
    "shots": [
     {
-     "search": "File:HMS_Trincomalee.jpg#30",
+     "search": "File:HMS_Trincomalee_at_Hartlepool_2010_(800x600).jpg#25",
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -4304,16 +4296,16 @@
    "narration": "రెండు వందల ఏళ్ళ తర్వాత కూడా, అది ఇంకా నీళ్ళ మీద తేలుతూనే ఉంది.",
    "narration_roman": "Rendu vandhala ella tharvaatha kooda, adhi inkaa neella meedha theluthoone undhi.",
    "chapter": 6,
-   "search": "File:HMS_Trincomalee_at_Hartlepool_2010_(800x600).jpg#30",
+   "search": "File:HMS_Trincomalee_at_Hartlepool_2010_(800x600).jpg#10",
    "visual_type": "ai_image",
    "visual": "the old three-masted wooden frigate HMS Trincomalee moored at the quay in Hartlepool",
    "shots": [
     {
-     "search": "File:HMS_Trincomalee_at_Hartlepool_2010_(800x600).jpg#30",
+     "search": "File:HMS_Trincomalee_at_Hartlepool_2010_(800x600).jpg#10",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1,
      "still": {
       "subject": "the old three-masted wooden frigate HMS Trincomalee moored at the quay in Hartlepool",
@@ -4347,22 +4339,22 @@
    "chapter": 6,
    "search": "File:HMS_Trincomalee_at_Hartlepool_2010_(800x600).jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1604022.jpg#30",
+   "visual": "real archive picture: File:H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1604022.jpg#25",
    "shots": [
     {
-     "search": "File:H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1604022.jpg#30",
+     "search": "File:H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1604022.jpg#25",
+     "sources": [
+      "wikimedia"
+     ],
+     "motion": "pan_left",
+     "pick": 1
+    },
+    {
+     "search": "File:Captains_cabin_HMS_Trincomalee_geograph.org.uk_1605087_e0de772e-by-Ian-Petticrew.jpg",
      "sources": [
       "wikimedia"
      ],
      "motion": "zoom_in",
-     "pick": 1
-    },
-    {
-     "search": "File:Captains_cabin_HMS_Trincomalee_geograph.org.uk_1605087_e0de772e-by-Ian-Petticrew.jpg#30",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -4382,15 +4374,15 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "pick": 1
     },
     {
-     "search": "File:H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1605077.jpg#40",
+     "search": "File:H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1604022.jpg#10",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -4412,12 +4404,12 @@
       "setting": "an open-air village smithy in the Deccan around 1700, a low round clay furnace, small clay crucible pots, leather bellows, a thatched shade",
       "weather": "still dry air",
       "light": "orange glow of charcoal and soft daylight",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
       "grade": "natural colours, realistic documentary photograph, deep shadows",
       "details": "palm leaf, steel ingot, brass lamp, wood grain",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "zoom_in"
+     "motion": "pan_left"
     }
    ],
    "seed_beat": 130
@@ -4438,12 +4430,12 @@
       "setting": "Jaipur in Rajasthan around 1730, pink and ochre stone buildings, wide straight streets, city wall and gates, Aravalli hills behind",
       "weather": "clear dry sky",
       "light": "golden morning light",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "natural colours, realistic documentary photograph",
       "details": "yellow plaster, marble scale, long shadow, clear sky",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 131

@@ -31,15 +31,16 @@ def B(key, te, ro, ch, shots=None, scene=None, **k):
 
 USED: dict[str, set] = {}
 CUTS = [None, 15, 30, 45, 10, 25, 40, 5, 20, 35]
+SMALL_CUTS = [None, 15, 25, 10, 20, 5]    # photos of 640 x 480 or 800 x 600: close-ups only up to #25
 
 
 def _name(name, cut=None):
     """Every shot gets its own picture: a file already used gets the next free close-up ('#15' = a wide cut starting 15% down)."""
     if cut == 0:
         cut = None
-    have = USED.setdefault(name, set())
-    if cut in have or cut not in CUTS:
-        cut = next(c for c in CUTS if c not in have)
+    have, cuts = USED.setdefault(name, set()), SMALL_CUTS if name in SMALL else CUTS
+    if cut in have or cut not in cuts:
+        cut = next(c for c in cuts if c not in have)
     have.add(cut)
     return "File:" + name + (f"#{cut}" if cut is not None else "")
 
@@ -58,7 +59,7 @@ def clip(t0, t1, t2, cam, phys, snd, frm="still"):
 
 
 # ---- photos (each looked at on a contact sheet, 2027-01-01)
-TRI_A, TRI_B, TRI_C = "HMS_Trincomalee_at_Hartlepool_2010_(800x600).jpg", "H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1604022.jpg", "H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1605077.jpg"
+TRI_A, TRI_B = "HMS_Trincomalee_at_Hartlepool_2010_(800x600).jpg", "H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1604022.jpg"   # 1605077 and 1605081 are under 500 px wide
 TRI_D, TRI_E, TRI_F = "H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1605098.jpg", "Captains_cabin_HMS_Trincomalee_geograph.org.uk_1605087_e0de772e-by-Ian-Petticrew.jpg", "HMS_Trincomalee.jpg"
 TRI_G = "H.M.S._Trincomalee,_Hartlepool_Maritime_Experience_-_geograph.org.uk_-_1604019.jpg"
 TRI_SEA = "Her_Majesty's_Ships_Amphitrite_and_Trincomalee_Beating_out_of_San_Francisco_on_Sepr_23rd_1854_RMG_PY0799.jpg"
@@ -76,6 +77,8 @@ MASULI = "Musalipatam_Mschilipatnam_port_in_1759.jpg"
 CH_A, CH_B, CH_C = "Chintz_Panel_(India),_18th_century_(CH_18481755).jpg", "Chintz_dresses,_Victoria_&_Albert_Museum,_London_-_DSCF0380.JPG", "Chintz_fragment_with_tulips_and_insects.JPG"
 CH_E, CH_F, CH_G = "Antique_Palampore_Chintz_Indian_Textile.jpg", "Palempore_aux_paons_(3).jpg", "Kalamkari_Rumal_MET_Rumal_MMA_1928.159.2.jpg"
 KALAM, WOOL = "Kalamkari_painting.jpg", "Spinning_and_carding_wool_-_The_costume_of_Yorkshire_(1814),_plate_XXIX,_opposite_69_-_BL.jpg"
+
+SMALL = {TRI_A, TRI_B, TRI_D, TRI_E, TRI_F, TRI_G, JM_F}   # sizes read on their Commons pages, 2027-01-01
 
 # ---- sources (all opened 2027-01-01)
 BL = "https://www.bl.uk/stories/blogs/posts/britains-first-nose-job"
@@ -439,18 +442,18 @@ B("twoyears", "రెండో సెట్ ప్లాన్లు, రెం�
      "idle teak timbers, coiled ropes, puddles, palm trees", **{**DOCKL, "people": "no people visible", "weather": "monsoon clouds"})])
 B("oak", "ఇంగ్లాండ్ ఇలాంటి నలభై ఏడు ఓడల్లో, దాదాపు అన్నీ ఓక్ చెక్కతోనే కట్టింది.",
   "England ilaanti nalabhai edu odallo, dhaadhaapu annii oak chekkathone kattindhi.", 3,
-  scene=split(_name(TRI_B), "OAK: ENGLAND", _name(TRI_C), "TEAK: BOMBAY"))
+  scene=split(_name(TRI_B), "OAK: ENGLAND", _name(TRI_SEA), "TEAK: BOMBAY"))
 B("teak", "కానీ బొంబాయి ఓడలు మాత్రం, మలబార్ టేకుతో. అదే వాటి సీక్రెట్.",
   "Kaani Bombay odalu maathram, Malabar teak tho. Adhe vaati secret.", 3,
   [S("thick golden-brown teak planks stacked in a dry shed, their grain shining in a shaft of sun", "the wood that made the difference",
-     "oily teak grain, adze marks, wood shavings on the floor", cam="tight close-up, 85 mm lens", label="MALABAR TEAK", te="మలబార్ టేకు"), P(TRI_C, 20)])
+     "oily teak grain, adze marks, wood shavings on the floor", cam="tight close-up, 85 mm lens", label="MALABAR TEAK", te="మలబార్ టేకు")])
 B("courier", "ఆ రోజుల్లో బొంబాయి పేపర్ ఒకటి, గర్వంగా ఇలా రాసింది.",
   "Aa rojullo Bombay paper okati, garvamgaa ilaa raasindhi.", 3,
   [S("a folded 1808 Bombay newspaper lying on a teak table beside a cup of tea, its print blurred and unreadable", "the Bombay paper's proud line",
      "newsprint, a brass cup, teak grain, morning light", cam="tight close-up, 85 mm lens", **{**DOCKL, "people": "no people visible"})])
 B("rival", "మన ఇండియన్ టేకు, బ్రిటిష్ ఓక్ కీర్తికే పోటీ ఇస్తుందని. మరి ఆ ఓడ ఎప్పుడు నీళ్ళలోకి దిగింది?",
   "Mana Indian teak, British oak keerthike poti isthundhani. Mari aa oda eppudu neellaloki dhigindhi?", 3,
-  [P(TRI_C, 0), P(TRI_G, 30)])
+  [P(TRI_G, 0), P(TRI_D, 30)])
 B("launch", "ఎయిటీన్ సెవెంటీన్, అక్టోబర్ పన్నెండు. ట్రింకోమలీ బొంబాయి నీళ్ళలోకి దిగింది.",
   "Eighteen seventeen, October pannendu. Trincomalee Bombay neellaloki dhigindhi.", 3,
   [S("a big new wooden frigate sliding slowly down the slipway into calm harbour water, small boats waiting", "launch day at Bombay",
@@ -645,7 +648,7 @@ B("comment", "మీరు ఏమనుకుంటున్నారు? ఏ �
 b.look(**DOCKL)
 B("twist", "ఇప్పుడు ఆ ఓడ ట్విస్ట్. ట్రింకోమలీ చివరికి ఏమైంది?",
   "Ippudu aa oda twist. Trincomalee chivariki emaindhi?", 6,
-  [P(TRI_F, 30)])
+  [P(TRI_A, 15)])
 B("afloat", "రెండు వందల ఏళ్ళ తర్వాత కూడా, అది ఇంకా నీళ్ళ మీద తేలుతూనే ఉంది.",
   "Rendu vandhala ella tharvaatha kooda, adhi inkaa neella meedha theluthoone undhi.", 6,
   [{**P(TRI_A), "still": {"subject": "the old three-masted wooden frigate HMS Trincomalee moored at the quay in Hartlepool",
@@ -660,7 +663,7 @@ B("hartlepool", "ఇంగ్లాండ్‌లోని హార్ట్�
   [P(TRI_B, 30), P(TRI_E, 30)])
 B("built", "బ్రిటిష్ నేవీ మ్యూజియం గర్వంగా చూపించే ఆ ఓడని, బొంబాయిలో, మన టేకుతో, ఒక ఇండియన్ కట్టాడు.",
   "British Navy museum garvamgaa choopinche aa odani, Bombay lo, mana teak tho, oka Indian kattaadu.", 6,
-  [P(WADIA, 45), P(TRI_C, 40)], reveal=True)
+  [P(WADIA, 45), P(TRI_B, 40)], reveal=True)
 B("end", "గతాన్ని మళ్ళీ రాయలేం. కానీ మన ఉక్కు మాట వెనక ఉన్న కథ, ఇప్పుడు మీకు తెలుసు.",
   "Gathaanni malli raayalem. Kaani mana ukku maata venaka unna katha, ippudu meeku thelusu.", 6,
   [S("a small dark steel ingot resting on an old palm-leaf manuscript on a wooden table, warm lamp light", "the word and the steel together",
