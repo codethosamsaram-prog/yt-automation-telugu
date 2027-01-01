@@ -8,13 +8,6 @@
    "pct": 0,
    "ready": false
   },
-  "boards/queue/alien-planet-k2-18b.json": {
-   "board_id": "alien-planet-k2-18b",
-   "done": 7,
-   "total": 7,
-   "pct": 100,
-   "ready": true
-  },
   "boards/queue/alive-on-earth-dead-on-paper.json": {
    "board_id": "alive-on-earth-dead-on-paper",
    "done": 0,
@@ -159,6 +152,13 @@
    "board_id": "temples-under-sand",
    "done": 6,
    "total": 6,
+   "pct": 100,
+   "ready": true
+  },
+  "boards/2027-01-01.json": {
+   "board_id": "alien-planet-k2-18b",
+   "done": 7,
+   "total": 7,
    "pct": 100,
    "ready": true
   }
