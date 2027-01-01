@@ -621,6 +621,10 @@
    "24h": {
     "views": 3,
     "age_h": 24
+   },
+   "48h": {
+    "views": 3,
+    "age_h": 48
    }
   }
  },
@@ -746,7 +750,12 @@
   "title": "పైనుంచి కిందకి చెక్కిన గుడి! | How Kailasa Temple Was Carved Telugu #Shorts",
   "short": true,
   "published": "2026-12-31T03:00:16Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 1260,
+    "age_h": 24
+   }
+  }
  },
  "qr3qiBnEZ28": {
   "title": "నాలుగు రోజుల ముందే రష్యా కూలింది! | Before Chandrayaan 3 Landed Telugu #Shorts",
@@ -800,6 +809,12 @@
   "title": "పీఎం పేరుతో ఫోన్... 60 లక్షలు ఇచ్చేశాడు! | Nagarwala Case Telugu #Shorts",
   "short": true,
   "published": "2026-12-31T15:30:00Z",
+  "marks": {}
+ },
+ "bIqUKCtHMIA": {
+  "title": "ఆ పంతొమ్మిది నిమిషాలు! | Chandrayaan 3 Landing Minutes Telugu #Shorts",
+  "short": true,
+  "published": "2027-01-01T03:00:31Z",
   "marks": {}
  }
 }
