@@ -24,6 +24,7 @@ jobs:
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
       NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
       PYTHONIOENCODING: utf-8
+      PYTHONUNBUFFERED: "1"   # 1 Jan 2027: 27 min of checking showed no line until the end, so a slow check looked like a hung one
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
