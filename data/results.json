@@ -719,6 +719,10 @@
    "24h": {
     "views": 1129,
     "age_h": 24
+   },
+   "48h": {
+    "views": 1255,
+    "age_h": 48
    }
   }
  },
@@ -836,7 +840,12 @@
   "title": "చంద్రుడి నుంచి తిరిగొచ్చిన ఇస్రో వాహనం! | ISRO Brought It Back, Chandrayaan 3 Telugu #Shorts",
   "short": true,
   "published": "2026-12-31T11:30:31Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 624,
+    "age_h": 24
+   }
+  }
  },
  "G1m3Fr3-Tug": {
   "title": "ఒక్క ఫోన్ కాల్... బ్యాంకు నుంచి 60 లక్షలు మాయం! | Nagarwala Case 1971 Telugu",
@@ -878,6 +887,18 @@
   "title": "చంద్రుడి మట్టి అర లీటర్... 2,104 కోట్లు! | Chandrayaan 4 Plan Telugu #Shorts",
   "short": true,
   "published": "2027-01-01T06:15:16Z",
+  "marks": {}
+ },
+ "d8f4WREIrVs": {
+  "title": "3 రోజుల్లో శిక్ష... ఎందుకంత హడావిడి? | Nagarwala Trial Telugu #Shorts",
+  "short": true,
+  "published": "2027-01-01T10:30:12Z",
+  "marks": {}
+ },
+ "gf7vtlzW5NM": {
+  "title": "నక్షత్రాల మధ్య తిరుగుతున్న ప్రేమ కథ! | Love Story on Voyager 1 Telugu #Shorts",
+  "short": true,
+  "published": "2027-01-01T09:00:08Z",
   "marks": {}
  }
 }
