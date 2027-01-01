@@ -2168,20 +2168,20 @@
    "chapter": 3,
    "search": "File:001220-Gurdim-IMG 1100-2.jpg",
    "visual_type": "ai_image",
-   "visual": "a single line of bare human footprints on smooth wet sand leading away toward the sea",
+   "visual": "one trail of ordinary bare footprints left by one grown person, left and right foot in turn, walking away over smooth wet sand toward the sea",
    "shots": [
     {
      "still": {
-      "subject": "a single line of bare human footprints on smooth wet sand leading away toward the sea",
+      "subject": "one trail of ordinary bare footprints left by one grown person, left and right foot in turn, walking away over smooth wet sand toward the sea",
       "moment": "somebody was here",
       "people": "no people visible",
       "setting": "a wide sandy beach on the Andhra coast at dawn, small fishing boats, low green hills",
       "weather": "warm sea breeze, light mist",
       "light": "soft early sun",
-      "camera": "low close shot, 35 mm lens",
+      "camera": "standing eye height looking down along the trail, 35 mm lens",
       "grade": "natural blue and gold, real photo look",
-      "details": "water filling the prints, soft shadows",
-      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, extra moons, spaceships with windows"
+      "details": "about ten prints of the same natural size getting smaller with distance, a little water in them, soft shadows",
+      "avoid": "giant footprints, prints side by side, text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, extra moons, spaceships with windows"
      },
      "motion": "zoom_out",
      "label": "A FOOTPRINT"

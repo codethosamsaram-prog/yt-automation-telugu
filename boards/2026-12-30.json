@@ -3300,20 +3300,20 @@
    "chapter": 5,
    "search": "File:Goldstone DSN antenna.jpg",
    "visual_type": "ai_image",
-   "visual": "the full dark Moon in the night sky above a silent radio dish",
+   "visual": "a small full Moon high in the upper left of a wide dark night sky, and far below it one white radio dish on the desert floor at the lower right, a wide empty gap of sky between them",
    "shots": [
     {
      "still": {
-      "subject": "the full dark Moon in the night sky above a silent radio dish",
+      "subject": "a small full Moon high in the upper left of a wide dark night sky, and far below it one white radio dish on the desert floor at the lower right, a wide empty gap of sky between them",
       "moment": "where do you point it",
       "people": "no people visible",
       "setting": "the Mojave desert in California: dry brown hills, low creosote bushes, one huge white radio dish on a steel mount",
       "weather": "dry clear night air",
       "light": "cold starlight and one small warm lamp at the dish base",
-      "camera": "low angle, 24 mm lens",
+      "camera": "very wide level shot from far away, 24 mm lens, the dish takes up a fifth of the frame",
       "grade": "deep blue night, natural look, fine grain",
-      "details": "stars around the Moon, the dish small below",
-      "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
+      "details": "the Moon is small and far away and touches nothing, stars in the gap, the dish points up towards it",
+      "avoid": "the Moon resting on the dish, astronauts, faces, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, aliens, extra solar panels"
      },
      "motion": "pan_left"
     }
@@ -3767,20 +3767,20 @@
    "chapter": 6,
    "search": "File:Goldstone DSN antenna.jpg",
    "visual_type": "ai_image",
-   "visual": "three small spacecraft at different heights above the grey Moon, far apart",
+   "visual": "three small spacecraft at different heights in empty black space, and the one grey Moon as a curved horizon along the bottom of the frame",
    "shots": [
     {
      "still": {
-      "subject": "three small spacecraft at different heights above the grey Moon, far apart",
+      "subject": "three small spacecraft at different heights in empty black space, and the one grey Moon as a curved horizon along the bottom of the frame",
       "moment": "the Moon is getting crowded",
       "people": "no people visible",
       "setting": "black space close above the grey cratered Moon, the curved lunar horizon below",
       "weather": "no air, perfectly still vacuum",
       "light": "hard white sunlight from one side, deep black shadows",
-      "camera": "very wide shot, 24 mm lens",
+      "camera": "very wide shot from orbit looking along the horizon, 24 mm lens",
       "grade": "cold greys and blacks with warm gold highlights, realistic space documentary look",
-      "details": "each craft a small bright point with a solar panel",
-      "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
+      "details": "each craft a small bright point with a solar panel, far apart, the sky above the horizon is plain black and empty",
+      "avoid": "a second moon, a planet in the sky, astronauts, faces, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, aliens, extra solar panels"
      },
      "motion": "zoom_out"
     }
