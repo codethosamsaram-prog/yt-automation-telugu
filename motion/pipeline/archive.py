@@ -83,7 +83,8 @@ def score(c: dict, query: str) -> float:
 
 def _slug(query: str, source: str) -> str:
     base = re.sub(r"[^a-z0-9]+", "-", query.lower()).strip("-")[:48]
-    return f"{base}-{source}-{hashlib.md5(query.encode()).hexdigest()[:6]}"
+    cut = "cut2" if crop_top(query) is not None else ""   # close-ups are cut differently since 2027-01-01: never an old one
+    return f"{base}-{source}-{hashlib.md5((query + cut).encode()).hexdigest()[:6]}"
 
 
 def _clean(html: str) -> str:
@@ -127,7 +128,9 @@ def wikimedia(query: str, n: int) -> list[dict]:
         meta = ii.get("extmetadata", {})
         lic = _clean(meta.get("LicenseShortName", {}).get("value", ""))
         low = lic.lower()
-        isro = bool(ISRO_QUERY.search(query))
+        # a named file is one the writer looked at, and has no `pick` order to shift: ISRO's "TV-D1 mission stacking" photos
+        # were refused because their name lacks these words, and the robot video ran out of pictures (2027-01-01)
+        isro = exact(query) or bool(ISRO_QUERY.search(query))
         if ii.get("mime") not in ("image/jpeg", "image/png") and not (isro and ii.get("mime") == "image/webp"):
             continue
         if not (any(low.startswith(ok) for ok in OK_LICENSES[:5]) or (isro and low.startswith("godl"))) or "nc" in low.replace(" ", "-").split("-") \
@@ -279,11 +282,13 @@ def _frame(im: Image.Image, c: dict, real: tuple[int, int] | None = None) -> Ima
     im = im.convert("RGB")
     w, h = im.size
     if c.get("crop") is not None:
-        ch = round(w * 9 / 16)
-        if ch > h:
-            return None
-        top = min(round(h * c["crop"] / 100), h - ch)
-        return im.crop((0, top, w, top + ch))
+        # the cut starts where the writer asked. A photo with little height to spare (3:2, 16:9) used to slide back up, so
+        # "#20", "#30" and "#45" were one and the same picture (robot video, 2027-01-01): now the cut gets tighter instead
+        top = round(h * min(c["crop"], 55) / 100)
+        ch = min(round(w * 9 / 16), h - top)
+        cw = min(w, round(ch * 16 / 9))
+        left = (w - cw) // 2
+        return im.crop((left, top, left + cw, top + ch))
     size = real or (w, h)
     if _fits(*size):
         return im

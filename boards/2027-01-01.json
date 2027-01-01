@@ -1962,13 +1962,13 @@
    "narration": "ఆ గుర్తు పేరు డీ ఎమ్ ఎస్. ఇక్కడే అసలు కథ మొదలైంది.",
    "narration_roman": "Aa gurthu peru D M S. Ikkade asalu katha modalaindi.",
    "chapter": 2,
-   "search": "File:K2-18 b Mid-Infrared Transmission Spectrum.png#30",
+   "search": "File:James Webb Space Telescope Artist Conception - 50489833002.jpg#20",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:K2-18 b Mid-Infrared Transmission Spectrum.png#30",
    "reveal": true,
    "shots": [
     {
-     "search": "File:K2-18 b Mid-Infrared Transmission Spectrum.png#30",
+     "search": "File:James Webb Space Telescope Artist Conception - 50489833002.jpg#20",
      "sources": [
       "wikimedia"
      ],
@@ -2109,25 +2109,16 @@
    "narration": "కొన్నిసార్లు ఇవి ఎంతగా పెరుగుతాయంటే, అంతరిక్షం నుంచి కూడా కనిపిస్తాయి.",
    "narration_roman": "Konnisaarlu ivi enthagaa peruguthaayante, anthariksham nunchi kooda kanipisthaayi.",
    "chapter": 3,
-   "search": "File:Phytoplankton bloom in the English Channel.jpg",
+   "search": "File:2002 satellite picture of Phytoplankton bloom in the Black Sea.jpg#20",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Phytoplankton bloom in the English Channel.jpg",
    "shots": [
     {
-     "search": "File:Phytoplankton bloom in the English Channel.jpg",
+     "search": "File:2002 satellite picture of Phytoplankton bloom in the Black Sea.jpg#20",
      "sources": [
       "wikimedia"
      ],
      "motion": "zoom_in",
-     "pick": 1
-    },
-    {
-     "search": "File:Baltic blooms ESA21514635.jpeg#15",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right",
-     "cue": "అంతరిక్షం",
      "pick": 1
     }
    ]
@@ -2454,12 +2445,12 @@
    "narration": "కానీ అదే రిపోర్ట్‌లో ఒక చిన్న నంబర్ దాగి ఉంది. అసలు ట్విస్ట్ అక్కడే ఉంది.",
    "narration_roman": "Kaanee ade report lo oka chinna number daagi undi. Asalu twist akkade undi.",
    "chapter": 3,
-   "search": "File:K2-18 b Mid-Infrared Transmission Spectrum.png#8",
+   "search": "File:James Webb Space Telescope (artist's impression) (jwst poster01).jpg#20",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:K2-18 b Mid-Infrared Transmission Spectrum.png#8",
    "shots": [
     {
-     "search": "File:K2-18 b Mid-Infrared Transmission Spectrum.png#8",
+     "search": "File:James Webb Space Telescope (artist's impression) (jwst poster01).jpg#20",
      "sources": [
       "wikimedia"
      ],

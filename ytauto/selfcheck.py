@@ -379,14 +379,31 @@ def main() -> int:
             _pb.archive.search(q)[0] if "x/" + q[5:] not in u and not u.add("x/" + q[5:]) else (_ for _ in ()).throw(LookupError(q)))
         _u, _cr = set(), []
         _spec = {"search": "File:A.jpg", "pick": 1, "fallback_more": ["File:A.jpg", "File:B.jpg"]}
-        _two_times = [_pb._photo_file(dict(_spec), Path("."), _u, _cr) for _ in range(2)]
-        if [Path(f).name for f in _two_times] != ["A.jpg", "B.jpg"]:
+        _two_times = [_pb._photo_file(dict(_spec), Path("."), _u, _cr) for _ in range(6)]
+        # first other cuts of the photo chosen for the line, then the board's other photo; never one picture twice
+        if [Path(f).name for f in _two_times] != ["A.jpg", "A.jpg#15", "A.jpg#30", "A.jpg#45", "B.jpg", "B.jpg#15"]:
             bad.append("build._photo_file shows a named photo twice, or not the board's other file")
     except LookupError as exc:
         bad.append(f"build._photo_file stops on an exact photo named twice: {exc}")
     finally:
         _pb.archive.search, _pb.archive.full, _pb.archive.mark, _pb.archive.is_used = _s0, _f0, _m0, _u0
         _pb.archive.fetch = _f1
+    # 2027-01-01 robot video: "#20", "#30" and "#45" of a 3:2 photo were one picture, and ISRO photos without "ISRO" in their name
+    # were refused, so the render ran out of photos
+    from PIL import Image as _I2
+    _big = _I2.effect_noise((1500, 1000), 90)
+    _cuts2 = [_pb.archive._frame(_big, {"exact": True, "crop": n, "w": 1500, "h": 1000}) for n in (0, 15, 30, 45)]
+    if len({c.tobytes() for c in _cuts2}) != 4 or any(abs(c.width / c.height - 16 / 9) > 0.02 for c in _cuts2):
+        bad.append("archive._frame: two close-ups of a photo are the same picture, or not 16:9")
+    _g0 = _pb.archive._get
+    try:
+        _pg = {"title": "File:TV-D1 x.jpg", "imageinfo": [{"mime": "image/jpeg", "url": "u", "width": 5472, "height": 3648,
+               "extmetadata": {"LicenseShortName": {"value": "GODL-India"}}}]}
+        _pb.archive._get = lambda *a, **k: type("R", (), {"json": lambda self: {"query": {"pages": {"1": _pg}}}})()
+        if not _pb.archive.wikimedia("File:TV-D1 x.jpg", 1) or _pb.archive.wikimedia("village well", 1):
+            bad.append("archive.wikimedia: a named ISRO photo is refused, or GODL is let into every search")
+    finally:
+        _pb.archive._get = _g0
     from ytauto import learn as _ln, queue_gate as _qg, thumb_v3 as _tv
     if _tv.first_style("2026-12-21") != "full" or (not _tv.WINNER.exists() and [_tv.first_style(d) for d in ("2026-12-23", "2026-12-24")] != ["simple", "full"]):
         bad.append("thumb_v3.first_style: the thumbnail test does not take turns")
