@@ -606,3 +606,10 @@ now allows 25 beats between maps/lists, and T5 takes a real photo in the opening
 - Changed (boards/queue/british-never-ruled-fields.json, beats 0, 1, 3, both narration lines): it now begins "a man's nose was cut off, later a new nose came". Same facts and sources, pictures and clip prompts unchanged.
 - Will see: share still watching at 0:30 against other full videos, and share watched of its first Short. One video, so a hint only.
 - Checked, no change: what people type into YouTube against 16 waiting stories' titles and tags (no clear gap). Rejected: new titles (thumbnail test running).
+
+## 2027-01-02 01:50 (a waiting video gave its ending away at about 20 seconds)
+- Found: full videos lose viewers early (still watching at 0:30: 46-71%, goal 65%). In "If all humans vanished" (waiting, the owner's pick) beat 5 showed the golden disc and beat 6 the Voyager record with a Telugu hint: both are the ending's surprise, held back again at beat 106.
+- Changed (boards/queue/humans-vanish.json): beat 5 shows a lone stone pillar; beat 6 now asks the viewer to guess (temple tower, dam or towers), with a new AI still. The record is also gone as fallback photo of beats 6, 8, 23, 36. Clips, beat numbers, facts unchanged.
+- Will see: share still watching at 0:30 and share watched on this video. One video, so a hint only.
+- Still open: repeated photos in the K2-18b and Mangalyaan scripts (mostly footage fallbacks); Wikimedia refused this session ("too many requests"), so nothing new could be looked at.
+- Rejected: new titles or thumbnails (test running); giving old proof-card lines the photo their script already names (nearly all are used elsewhere in the same video).
