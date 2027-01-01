@@ -484,6 +484,8 @@ def search(query: str, n: int = 8, sources: list[str] | None = None) -> list[dic
             c["rank"] = rank
             if exact(query):
                 c["exact"], c["crop"] = True, crop_top(query)
+                if c["crop"] is None and c["h"] and c["w"] / c["h"] > 2.4:
+                    c["crop"] = 0      # a panorama was refused and another picture shown: its middle fills the screen instead
     queue, seen = [], set()
     for c in sorted((c for name in sources for c in results[name] or []), key=lambda c: -score(c, query)):
         k = re.sub(r"\.(jpe?g|png|tiff?)$", "", c["title"].lower()).strip()  # same file mirrored on 2 sources
