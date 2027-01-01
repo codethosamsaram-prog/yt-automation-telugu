@@ -696,6 +696,10 @@
    "24h": {
     "views": 1119,
     "age_h": 24
+   },
+   "48h": {
+    "views": 1139,
+    "age_h": 48
    }
   }
  },
@@ -780,7 +784,12 @@
   "title": "కరగని ఆరు విగ్రహాలు! | Gandikota Idols Mystery Telugu #Shorts",
   "short": true,
   "published": "2026-12-31T07:30:01Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 14,
+    "age_h": 24
+   }
+  }
  },
  "FEgZ_PXXWko": {
   "title": "నాసా ఈ రికార్డుని రిజెక్ట్ చేసింది! | NASA Rejected the Golden Record, Voyager 1 Telugu #Shorts",
@@ -839,6 +848,18 @@
   "title": "20 ఏళ్లు చచ్చిన ఇంజిన్ మళ్ళీ బతికింది! | Voyager 1 Thrusters Telugu #Shorts",
   "short": true,
   "published": "2027-01-01T05:00:12Z",
+  "marks": {}
+ },
+ "ZB7qkoW-KOI": {
+  "title": "8 గంటల్లో 60 లక్షల దొంగ దొరికాడు! | Delhi 1971 Telugu, Nagarwala case #Shorts",
+  "short": true,
+  "published": "2027-01-01T07:30:01Z",
+  "marks": {}
+ },
+ "Ybafcu11fkI": {
+  "title": "చంద్రుడి మట్టి అర లీటర్... 2,104 కోట్లు! | Chandrayaan 4 Plan Telugu #Shorts",
+  "short": true,
+  "published": "2027-01-01T06:15:16Z",
   "marks": {}
  }
 }
