@@ -136,8 +136,9 @@ def _photo_file(spec: dict, base: Path, used: set[str], credits: list[dict]) -> 
             # one missing photo must not kill a 4-minute render: fall back to the video's main subject, then to every
             # other photo search of the video (insets and splits carry no fallback of their own; 2026-12-18 Ramappa)
             c = None
-            for q in dict.fromkeys([q for q in (spec.get("fallback_search"), *(spec.get("fallback_more") or []),
-                                                 *FALLBACKS) if q]):
+            rest = list(dict.fromkeys(q for q in (spec.get("fallback_search"), *(spec.get("fallback_more") or []), *FALLBACKS) if q))
+            # a named photo is gone from Commons: when the board's others are shown too, a close-up of one of them
+            for q in rest + [z for q in rest if archive.exact(q) for z in closeups(q)]:
                 if q == query:
                     continue
                 try:
