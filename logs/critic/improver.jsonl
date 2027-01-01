@@ -148,3 +148,4 @@
 {"at": "20270101-0617", "branch": "improve/20270101-photo-gate", "result": "merged", "change": "merge main", "selfcheck_tail": ""}
 {"at": "20270101-0621", "branch": "improve/20270101-last-photos", "result": "merged", "change": "merge main", "selfcheck_tail": ""}
 {"at": "20270101-0801", "branch": "improve/20270101-indus-cuts", "result": "merged", "change": "The Indus video shows the ancient writing where the story speaks about it, and the whole face of the priest", "selfcheck_tail": ""}
+{"at": "20270101-0831", "branch": "improve/20270101-wide-photo-test", "result": "merged", "change": "A test now guards very wide photos, so they are not swapped for another picture again", "selfcheck_tail": ""}
