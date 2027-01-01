@@ -59,7 +59,7 @@ def _get(url: str, **kw) -> requests.Response:
                 raise
             time.sleep(1.5 * (attempt + 1))
             continue
-        if r.status_code != 429:
+        if r.status_code not in (429, 502, 503, 504):      # a passing server fault too (Commons gave a 503, 2027-01-02)
             r.raise_for_status()
             return r
         time.sleep(min(20.0, float(r.headers.get("Retry-After") or 2 ** (attempt + 1))))
