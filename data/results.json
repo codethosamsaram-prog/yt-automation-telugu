@@ -337,6 +337,10 @@
    "48h": {
     "views": 956,
     "age_h": 48
+   },
+   "7d": {
+    "views": 1027,
+    "age_h": 168
    }
   }
  },
@@ -772,6 +776,10 @@
    "24h": {
     "views": 3,
     "age_h": 24
+   },
+   "48h": {
+    "views": 4,
+    "age_h": 48
    }
   }
  },
@@ -884,7 +892,12 @@
   "title": "పీఎం పేరుతో ఫోన్... 60 లక్షలు ఇచ్చేశాడు! | Nagarwala Case Telugu #Shorts",
   "short": true,
   "published": "2026-12-31T15:30:00Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 2,
+    "age_h": 24
+   }
+  }
  },
  "bIqUKCtHMIA": {
   "title": "ఆ పంతొమ్మిది నిమిషాలు! | Chandrayaan 3 Landing Minutes Telugu #Shorts",
@@ -938,6 +951,12 @@
   "title": "మనిషి కంటే ముందు రోబో ఎందుకు?! | Vyommitra Gaganyaan Robot Telugu",
   "short": false,
   "published": "2027-01-01T12:30:17Z",
+  "marks": {}
+ },
+ "uaaW5E7aGpI": {
+  "title": "ఐదు సెకన్ల ముందు ఆగిన రాకెట్! | Gaganyaan TV-D1 Telugu, Vyommitra #Shorts",
+  "short": true,
+  "published": "2027-01-01T15:30:29Z",
   "marks": {}
  }
 }
