@@ -39,16 +39,20 @@ def photo_problems(board: dict, exists=None) -> list[str]:
              and not s.get("still")]
     names = sorted({s["search"].split("#")[0] for s in shots if str(s.get("search", "")).startswith("File:")})
     gone = (exists or missing)(names) if names else []
-    return [f"photo without an exact file name: {x}" for x in loose[:6]] + [f"photo not on Commons: {x}" for x in gone[:6]]
+    return [f"photo without an exact file name: {x}" for x in loose[:6]] + [f"photo not on Commons, or under 500 x 440: {x}" for x in gone[:6]]
 
 
 def missing(names: list[str]) -> list[str]:
     out = []
     for k in range(0, len(names), 40):
         r = requests.get("https://commons.wikimedia.org/w/api.php", timeout=60, headers={"User-Agent": "yt-queue-gate/1.0"},
-                         params={"action": "query", "format": "json", "formatversion": 2, "titles": "|".join(names[k:k + 40])})
+                         params={"action": "query", "format": "json", "formatversion": 2, "prop": "imageinfo", "iiprop": "size",
+                                 "titles": "|".join(names[k:k + 40])})
         r.raise_for_status()
-        out += [p["title"] for p in r.json()["query"]["pages"] if p.get("missing")]
+        for p in r.json()["query"]["pages"]:
+            size = (p.get("imageinfo") or [{}])[0]      # too small = the render swaps it for another picture (Indus, 2027-01-01)
+            if p.get("missing") or size and (size["width"] < 500 or size["height"] < 440):
+                out.append(p["title"])
     return out
 
 

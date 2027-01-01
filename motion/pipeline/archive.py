@@ -84,7 +84,7 @@ def score(c: dict, query: str) -> float:
 
 def _slug(query: str, source: str) -> str:
     base = re.sub(r"[^a-z0-9]+", "-", query.lower()).strip("-")[:48]
-    cut = "cut2" if crop_top(query) is not None else ""   # close-ups are cut differently since 2027-01-01: never an old one
+    cut = "cut3" if crop_top(query) is not None else ""   # close-ups are cut differently since 2027-01-01: never an old one
     return f"{base}-{source}-{hashlib.md5((query + cut).encode()).hexdigest()[:6]}"
 
 
@@ -281,7 +281,7 @@ def _cut(w: int, h: int, crop: int) -> tuple[int, int, int, int]:
     "#20", "#30" and "#45" were one and the same picture (robot video, 2027-01-01): now the cut gets tighter instead. From a photo
     too small to fill the screen it is 4:3, and _frame shows it framed."""
     ratio = 16 / 9 if w >= MIN_W else 4 / 3
-    top = round(h * min(crop, 55) / 100)
+    top = round(h * min(crop, 55 if w >= MIN_W else 25) / 100)   # deep cuts of a small photo were stamps in an empty frame
     ch = min(round(w / ratio), h - top)
     cw = min(w, round(ch * ratio))
     left = (w - cw) // 2
