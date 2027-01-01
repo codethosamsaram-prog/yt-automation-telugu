@@ -73,10 +73,10 @@
   },
   "boards/queue/mangalyaan-sleeping-engine.json": {
    "board_id": "mangalyaan-sleeping-engine",
-   "done": 0,
+   "done": 6,
    "total": 6,
-   "pct": 0,
-   "ready": false
+   "pct": 100,
+   "ready": true
   },
   "boards/queue/nalanda-lost-library.json": {
    "board_id": "nalanda-lost-library",
