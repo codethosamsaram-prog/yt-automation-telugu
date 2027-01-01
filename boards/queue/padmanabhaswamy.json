@@ -3388,8 +3388,9 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "Vijayanagara gold coin",
-      "label": "విజయనగర నాణెం"
+      "search": "File:Pagoda of Krishnadevaraya.jpg",
+      "label": "విజయనగర నాణెం",
+      "pick": 1
      },
      "right": {
       "search": "File:Medieval Venetian ducat (FindID 805820).jpg",
@@ -4294,8 +4295,9 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "torch light dark corridor",
-      "label": "కాగడాలు"
+      "search": "File:Brennende Fackel im Wind bei Nacht 001.JPG",
+      "label": "కాగడాలు",
+      "pick": 1
      },
      "right": {
       "search": "File:Light Bulb 3.jpg",

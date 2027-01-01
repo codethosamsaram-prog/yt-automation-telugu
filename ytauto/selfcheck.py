@@ -446,6 +446,8 @@ def main() -> int:
     ph = {"beats": [{"shots": [{"search": "gold crown museum"}, {"search": "File:A.jpg#12"}, {"search": "File:B.jpg"}]}]}
     if len(_qg.photo_problems(ph, lambda n: [x for x in n if x == "File:B.jpg"])) != 2:
         bad.append("queue_gate.photo_problems misses a loose or missing photo")
+    if len(_qg.photo_problems({"beats": [{"scene": {"split": {"left": {"search": "gold coin"}, "right": {"search": "File:B.jpg"}}}}]}, lambda n: n)) != 2:
+        bad.append("queue_gate.photo_problems does not look at side-by-side pictures")
     _lic = _pb.archive.licence_ok
     if not all(map(_lic, ("Public domain", "CC0", "CC BY-SA 4.0", "CC BY 2.0"))) or any(map(_lic, ("GFDL", "FAL", "", "CC BY-NC 2.0", "CC BY-ND 4.0", "GODL-India"))) \
             or not _lic("GODL-India", True):
