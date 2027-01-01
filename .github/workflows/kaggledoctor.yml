@@ -15,6 +15,7 @@ concurrency: { group: kaggle-clips, cancel-in-progress: false }
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 90   # longest good run 55 min (1 Jan 2027)
     permissions: { contents: write, actions: write }
     env:
       GPU_SECRET: ${{ secrets.GPU_SECRET }}
