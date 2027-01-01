@@ -1,0 +1,144 @@
+{
+ "board": "vyommitra-first-gaganyaan",
+ "topic": "Vyommitra: why ISRO sends a robot before the first Gaganyaan astronauts (G1, crew escape)",
+ "at": "20270101-0303",
+ "run": "53072524260",
+ "commit": "2980ac63f813e5cfaf72ef0280824bc94e4a001a",
+ "score": 60.0,
+ "metrics": {
+  "T1": {
+   "pass": false,
+   "failed": [
+    "a_no_repeated_photo"
+   ]
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 682
+  },
+  "T3": {
+   "pass": true,
+   "median_shot_s": 2.93,
+   "long_share": 0.029
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 9.9,
+   "first_chapter_s": 41.4
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 6,
+   "planned": 124
+  },
+  "T13": {
+   "pass": false,
+   "real_videos": 8,
+   "target": 10
+  },
+  "T7": {
+   "pass": true,
+   "real_share": 0.37
+  },
+  "T8": {
+   "pass": true,
+   "graphics": 20,
+   "longest_gap_beats": 10
+  },
+  "T9": {
+   "pass": true,
+   "label_share": 0.25,
+   "back_to_back": 0
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 7,
+   "longest_s": 169
+  },
+  "T11": {
+   "pass": false,
+   "polish": 8.0,
+   "bad_frames": 2
+  },
+  "T12": {
+   "pass": false,
+   "score": 6.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T1",
+   "severity": "critical",
+   "gap": "QA check a_no_repeated_photo failed",
+   "evidence": {
+    "pass": false,
+    "repeated": [
+     "run/graded_00_full_1b4144.jpg",
+     "run/graded_00_full_2b92b4.jpg",
+     "run/graded_00_full_72c229.jpg",
+     "run/graded_00_full_79f447.jpg",
+     "run/graded_00_full_8b46ba.jpg",
+     "run/graded_00_full_8cfbb0.jpg",
+     "run/graded_00_full_e694be.jpg"
+    ]
+   },
+   "next_step": "fix the cause in the audio/visual code, not the threshold",
+   "where": "ytauto/qa.py + the step it checks"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 59: Frame is too dark and muddy, loses visual detail for a weather delay scene.",
+   "evidence": {
+    "frame": 7,
+    "beat": 59
+   },
+   "next_step": "Increase mid-tone exposure and add subtle atmospheric lighting in prompt/grading.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 85: The ship is labeled 'SEA HUNTER' which is a US Navy vessel, not an Indian Navy recovery ship.",
+   "evidence": {
+    "frame": 10,
+    "beat": 85
+   },
+   "next_step": "Change prompt to feature an Indian Navy vessel or remove clear western ship markings.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 6.0/10: Bright daylight scenery lacks a mysterious or eerie mood.; Multiple text blocks create visual clutter at 160px size.",
+   "evidence": [
+    "Bright daylight scenery lacks a mysterious or eerie mood.",
+    "Multiple text blocks create visual clutter at 160px size."
+   ],
+   "next_step": "Darken the background for an eerie tone and remove the top English text to reduce clutter.",
+   "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T13",
+   "severity": "medium",
+   "gap": "only 8 real video clips (target 10+)",
+   "evidence": {
+    "pass": false,
+    "real_videos": 8,
+    "target": 10
+   },
+   "next_step": "writer: 6-12 footage shots; check footage-check workflow / Commons + Pixabay",
+   "where": "ytauto/enhance.py footage_shots, ytauto/footage.py"
+  }
+ ],
+ "next_steps": [
+  "fix the cause in the audio/visual code, not the threshold",
+  "Increase mid-tone exposure and add subtle atmospheric lighting in prompt/grading.",
+  "Change prompt to feature an Indian Navy vessel or remove clear western ship markings."
+ ]
+}

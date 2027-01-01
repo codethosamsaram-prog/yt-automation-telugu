@@ -1,0 +1,210 @@
+{
+  "date": "20270101",
+  "started": "2027-01-01T07:36:54+05:30",
+  "events": [
+    {
+      "t": "2027-01-01T07:44:43+05:30",
+      "step": "enhance",
+      "msg": "real photos: +3 second shots (wanted 10, 11 relevant Commons photos, 47 did not fit their line): b92, b18, b50"
+    },
+    {
+      "t": "2027-01-01T07:44:43+05:30",
+      "step": "enhance",
+      "msg": "footage: +1 real video shots (had 9, want 10): b40 'Space'"
+    },
+    {
+      "t": "2027-01-01T07:44:43+05:30",
+      "step": "validate",
+      "msg": "128 beats, 1400 words, visuals {'ai_video': 0, 'ai_image': 128, 'stock_video': 0}"
+    },
+    {
+      "t": "2027-01-01T07:44:43+05:30",
+      "step": "validate",
+      "msg": "warning: thinned 1 on-screen labels (target: 25-35% of story beats, never two beats in a row)"
+    },
+    {
+      "t": "2027-01-01T07:44:44+05:30",
+      "step": "clips",
+      "msg": "uploaded 0 first-frame images for image+text clips"
+    },
+    {
+      "t": "2027-01-01T07:44:46+05:30",
+      "step": "clips",
+      "msg": "posted 8 clip jobs for the college GPU (board vyommitra-first-gaganyaan)"
+    },
+    {
+      "t": "2027-01-01T07:44:49+05:30",
+      "step": "clips",
+      "msg": "college GPU: 8/8 clips ready after 0 min"
+    },
+    {
+      "t": "2027-01-01T07:45:07+05:30",
+      "step": "clips",
+      "msg": "clip check: 2 broken clips replaced by their still: 873df4a716589f14 3/10 parachutes and capsules multiply inconsistently and warp across frames; 2ce9bb6d33fdebf9 3/10 The capsule and flotation collar morph and distort inconsistently across frames"
+    },
+    {
+      "t": "2027-01-01T07:45:07+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 6/8 clips"
+    },
+    {
+      "t": "2027-01-01T07:50:11+05:30",
+      "step": "scenes",
+      "msg": "beat 70: ltx/owner: daily GPU quota used up; wan22/owner: daily GPU quota used up; zimage-turbo: z-image: every token's ZeroGPU quota is used up (AppError: You have exceeded your free ZeroGPU quota (60s requested vs. 0s left).)"
+    },
+    {
+      "t": "2027-01-01T07:50:14+05:30",
+      "step": "scenes",
+      "msg": "beat 72: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
+    },
+    {
+      "t": "2027-01-01T07:52:38+05:30",
+      "step": "scenes",
+      "msg": "beat 104: 'File:02 GSLV Mk III D2 with GSAT-29 on Second Launch Pad of ' was already shown: the line keeps its other picture; no footage for 'night clouds': photo instead"
+    },
+    {
+      "t": "2027-01-01T07:54:11+05:30",
+      "step": "scenes",
+      "msg": "beat 110: no footage for 'sea waves': photo instead"
+    },
+    {
+      "t": "2027-01-01T07:54:21+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 128/128 beats"
+    },
+    {
+      "t": "2027-01-01T07:54:21+05:30",
+      "step": "motion",
+      "msg": "134 scenes: story=108, photo=0, map=1, document=13, checklist=6, split=0, chapter=6; AI shots {'generated': 2, 'cached': 144, 'failed': 0, 'providers': {'cf#0': 2, 'cf-flux2-klein': 2}}; hero clips {'made': 6, 'cached': 0, 'failed': 1, 'by': {}}"
+    },
+    {
+      "t": "2027-01-01T07:54:23+05:30",
+      "step": "music",
+      "msg": "library (frozen_star.wav), volume 0.15, duck 0.45"
+    },
+    {
+      "t": "2027-01-01T07:54:23+05:30",
+      "step": "music",
+      "msg": "acts: frozen_star@scene0 -> echoes_of_time@scene37 -> impact_prelude@scene107"
+    },
+    {
+      "t": "2027-01-01T08:28:28+05:30",
+      "step": "render",
+      "msg": "motion engine: 134 scenes, 192.3 MB, 51 archive credits, 88 AI images"
+    },
+    {
+      "t": "2027-01-01T08:29:40+05:30",
+      "step": "thumbnail",
+      "msg": "owner-approved design (simple first), 1 real photos, 2 variants"
+    },
+    {
+      "t": "2027-01-01T08:30:20+05:30",
+      "step": "verify",
+      "msg": "ok: 681.6s, 192.3 MB, mean -16.9 dB",
+      "report": {
+        "duration": 681.6,
+        "size_mb": 192.3,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "2055785"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "192882"
+        },
+        "mean_volume_db": -16.9,
+        "problems": []
+      }
+    },
+    {
+      "t": "2027-01-01T08:31:10+05:30",
+      "step": "qa",
+      "msg": "FAILED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=FAIL, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 19.9 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 681.6,
+        "scenes": {
+          "story": 108,
+          "photo": 0,
+          "map": 1,
+          "document": 13,
+          "checklist": 6,
+          "split": 0,
+          "chapter": 6
+        },
+        "checks": {
+          "a_ai_images": {
+            "pass": true,
+            "made": 88,
+            "planned": 80,
+            "floor": 0.5
+          },
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 126,
+            "archive_credits": 51,
+            "ai_images": 88
+          },
+          "a_no_repeated_photo": {
+            "pass": false,
+            "repeated": [
+              "run/graded_00_full_1b4144.jpg",
+              "run/graded_00_full_2b92b4.jpg",
+              "run/graded_00_full_72c229.jpg",
+              "run/graded_00_full_79f447.jpg",
+              "run/graded_00_full_8b46ba.jpg",
+              "run/graded_00_full_8cfbb0.jpg",
+              "run/graded_00_full_e694be.jpg"
+            ]
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 2.4,
+            "true_peak_dbfs": -1.4
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.5,
+            "music_lufs": -34.4,
+            "voice_over_music_db": 19.9
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": false,
+        "frames": [
+          "qa_frame_1.png @ 56.8s",
+          "qa_frame_2.png @ 170.4s",
+          "qa_frame_3.png @ 284.0s",
+          "qa_frame_4.png @ 397.6s",
+          "qa_frame_5.png @ 511.2s",
+          "qa_frame_6.png @ 624.8s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2027-01-01T08:31:10+05:30",
+      "step": "qa",
+      "msg": "not uploading: fix what output/qa/report.json flags and re-run (see CLAUDE.md, QA loop)"
+    }
+  ],
+  "status": "qa_failed",
+  "topic": "Vyommitra: why ISRO sends a robot before the first Gaganyaan astronauts (G1, crew escape)",
+  "title": "మనిషి కంటే ముందు రోబో ఎందుకు?! | Vyommitra Gaganyaan Robot Telugu"
+}
