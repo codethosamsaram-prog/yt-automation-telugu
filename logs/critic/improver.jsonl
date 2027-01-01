@@ -147,3 +147,4 @@
 {"at": "20270101-0614", "branch": "improve/20270101-small-closeups", "result": "merged", "change": "Small old photos can be shown as framed close-ups instead of being swapped for other pictures", "selfcheck_tail": ""}
 {"at": "20270101-0617", "branch": "improve/20270101-photo-gate", "result": "merged", "change": "merge main", "selfcheck_tail": ""}
 {"at": "20270101-0621", "branch": "improve/20270101-last-photos", "result": "merged", "change": "merge main", "selfcheck_tail": ""}
+{"at": "20270101-0801", "branch": "improve/20270101-indus-cuts", "result": "merged", "change": "The Indus video shows the ancient writing where the story speaks about it, and the whole face of the priest", "selfcheck_tail": ""}
