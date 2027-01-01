@@ -83,10 +83,22 @@ def _photo_file(spec: dict, base: Path, used: set[str], credits: list[dict]) -> 
             # search below has the board's fallback searches; never kill the render (2026-12-20 Roopkund 'Nanda Devi')
             print(f"[archive] pick {pick} not among {len(cands)} candidates for {query!r}; searching without the pick")
             return _photo_file({k: v for k, v in spec.items() if k != "pick"}, base, used, credits)
-        if archive.is_used(c, used) and not (archive.exact(query) and archive.full(c)):
-            # the same photo was already shown (two shots picked it, or another search found it): never repeat it.
-            # Not for an exact file (2026-12-31): the writer named it for this line, a second line with one picture shows it
-            # again; the swap gave a stranger (1971 bank call: palm leaves) and, with nothing left, stopped the render
+        if archive.is_used(c, used):
+            # the same photo was already shown (two shots picked it, or another search found it): never repeat it,
+            # the render check refuses a photo shown twice (2027-01-01: seven repeats, the robot video was not uploaded).
+            # A named file first gives way to another file the board names (2026-12-31: a search gave strangers)
+            if archive.exact(query):
+                about = archive.subject_words(query, spec.get("fallback_search"))
+                named = [q for q in dict.fromkeys([spec.get("fallback_search"), *(spec.get("fallback_more") or []),
+                                                   *FALLBACKS]) if q and q != query and archive.exact(q)]
+                for q in sorted(named, key=lambda q: -len(archive.subject_words(q) & about)):
+                    try:
+                        c = archive.fetch(q, used, spec.get("sources"))
+                    except LookupError:
+                        continue
+                    print(f"[archive] {query!r} is already in the video; showing the board's {q!r}")
+                    credits.append({k: c[k] for k in ("title", "author", "license", "provider", "source_url")})
+                    return str(ROOT / c["file"])
             print(f"[archive] pick {pick} for {query!r} is already in the video; taking the next unused photo")
             return _photo_file({k: v for k, v in spec.items() if k != "pick"}, base, used, credits)
         if not archive.full(c):

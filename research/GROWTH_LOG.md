@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-01 09:35 (the robot video was not uploaded: seven photos showed twice)
+- Found: today's render of the Gaganyaan robot video (run 53072524260) failed the "no photo twice" check (7 repeats, score 60, nothing uploaded). Cause: the 31 Dec 07:21 change let a named photo show again, which that check refuses.
+- Changed (motion/pipeline/build.py, test in selfcheck.py): a used photo now gives way to another file the board itself names, then the old search; never shown twice. boards/2026-12-29.json beat 85: the "ship sea" stock film (it showed a US Navy ship) is now the real recovery photo. No check or limit changed.
+- Will see: a_no_repeated_photo=ok on the next renders and the robot video uploaded. If it runs out of board files, search strangers can come back: look at the picture check.
+- Rejected: letting the check accept repeats (that weakens it).
+
 ## 2027-01-01 07:35 (the sand temple video would have shown foreign-looking desert film)
 - Found: viewers leave early (still watching at 0:30: 45-73%, goal 65%). In the Talakadu script, waiting to render, line 2 says "not in a desert, beside a river among green fields", yet five lines asked for stock film of sand dunes, desert wind or eucalyptus for the sand. A place that is not Talakadu looks wrong and can fail the picture check (the 1971 call lost a day that way).
 - Changed (boards/2026-12-31.json, beats 1, 10, 33, 42, 46, 96, 98): real Commons photos of Talakadu, looked at: the green river valley from above, a temple dug out of the sand, the dunes and eucalyptus beside it (CC BY-SA). Words and clips unchanged (6 of 6).
