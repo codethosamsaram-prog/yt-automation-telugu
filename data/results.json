@@ -352,6 +352,10 @@
    "48h": {
     "views": 771,
     "age_h": 48
+   },
+   "7d": {
+    "views": 800,
+    "age_h": 168
    }
   }
  },
@@ -753,6 +757,10 @@
    "24h": {
     "views": 6,
     "age_h": 24
+   },
+   "48h": {
+    "views": 6,
+    "age_h": 48
    }
   }
  },
@@ -859,7 +867,12 @@
   "title": "ఒక్క ఫోన్ కాల్... బ్యాంకు నుంచి 60 లక్షలు మాయం! | Nagarwala Case 1971 Telugu",
   "short": false,
   "published": "2026-12-31T14:00:26Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 13,
+    "age_h": 24
+   }
+  }
  },
  "AgvxdcWznZc": {
   "title": "హలో అంటే... జవాబుకి రెండు రోజులు! | Voyager 1, One Light Day Away Telugu #Shorts",
@@ -913,6 +926,18 @@
   "title": "ఓడిన టీమే తన డిజైన్‌కి శత్రువైంది! | How ISRO Fixed Chandrayaan 3 Telugu #Shorts",
   "short": true,
   "published": "2027-01-01T11:30:23Z",
+  "marks": {}
+ },
+ "1FXcfev05ek": {
+  "title": "దర్యాప్తు ఆఫీసర్ యాక్సిడెంట్... యాదృచ్ఛికమా? | Nagarwala Mystery Telugu #Shorts",
+  "short": true,
+  "published": "2027-01-01T14:00:36Z",
+  "marks": {}
+ },
+ "T7kYK5deEmo": {
+  "title": "మనిషి కంటే ముందు రోబో ఎందుకు?! | Vyommitra Gaganyaan Robot Telugu",
+  "short": false,
+  "published": "2027-01-01T12:30:17Z",
   "marks": {}
  }
 }
