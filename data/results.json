@@ -610,6 +610,10 @@
    "24h": {
     "views": 35,
     "age_h": 24
+   },
+   "48h": {
+    "views": 39,
+    "age_h": 48
    }
   }
  },
@@ -761,7 +765,12 @@
   "title": "నాలుగు రోజుల ముందే రష్యా కూలింది! | Before Chandrayaan 3 Landed Telugu #Shorts",
   "short": true,
   "published": "2026-12-31T05:00:20Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 53,
+    "age_h": 24
+   }
+  }
  },
  "0zfpugMDIzk": {
   "title": "కరగని ఆరు విగ్రహాలు! | Gandikota Idols Mystery Telugu #Shorts",
