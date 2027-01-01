@@ -412,7 +412,9 @@
    "why": "Payments, trains, hospitals: what breaks first?",
    "found": "Others have made it: needs our own angle",
    "checked": "2026-12-26",
-   "offered": [],
+   "offered": [
+    "2027-01-01"
+   ],
    "kind": "whatif"
   },
   {
@@ -468,7 +470,9 @@
    "why": "A real man did. The baby he remembered was a grown-up.",
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
-   "offered": [],
+   "offered": [
+    "2027-01-01"
+   ],
    "kind": "survival"
   },
   {
@@ -478,7 +482,9 @@
    "why": "A real soldier kept fighting alone until 1974.",
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
-   "offered": [],
+   "offered": [
+    "2027-01-01"
+   ],
    "kind": "survival"
   },
   {
@@ -520,7 +526,9 @@
    "why": "Jobs, marriage, family, crowds: everything changes.",
    "found": "Others have made it: needs our own angle",
    "checked": "2026-12-26",
-   "offered": [],
+   "offered": [
+    "2027-01-01"
+   ],
    "kind": "body"
   },
   {
@@ -530,7 +538,9 @@
    "why": "The question everyone has and nobody asks. Told gently, only from medical studies.",
    "found": "Others have made it: needs our own angle",
    "checked": "2026-12-26",
-   "offered": [],
+   "offered": [
+    "2027-01-01"
+   ],
    "kind": "body"
   },
   {
@@ -607,7 +617,9 @@
    "why": "In 1943 a body with fake secret letters changed where an army waited.",
    "found": "No popular video found, in any language",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [
+    "2027-01-01"
+   ]
   },
   {
    "id": "cat-spy",
@@ -627,7 +639,9 @@
    "why": "Only about 75 people knew what was being dug in the desert.",
    "found": "Big in English, no big Telugu video found",
    "checked": "2026-12-26",
-   "offered": []
+   "offered": [
+    "2027-01-01"
+   ]
   },
   {
    "id": "ghazi-vizag",
@@ -1100,7 +1114,9 @@
    "why": "Nain Singh Rawat walked into Tibet in disguise in the 1860s, counted paces on prayer beads and hid his notes. Would he be caught?",
    "found": "No Telugu video found; one Hindi video with about 373,000 views",
    "checked": "2027-01-01",
-   "offered": []
+   "offered": [
+    "2027-01-01"
+   ]
   },
   {
    "id": "man-who-measured-everest",
@@ -1110,7 +1126,9 @@
    "why": "Radhanath Sikdar's calculations in the 1850s showed how high Peak XV was. The mountain got another man's name.",
    "found": "No Telugu video found; only small English ones",
    "checked": "2027-01-01",
-   "offered": []
+   "offered": [
+    "2027-01-01"
+   ]
   },
   {
    "id": "rukhmabai-said-no",
@@ -1140,7 +1158,9 @@
    "why": "South Africa, 1880s. A signalman who had lost his legs trained a baboon to pull the levers. What happened when a passenger complained?",
    "found": "No Telugu video found; a large English one with about 1.2 million views",
    "checked": "2027-01-01",
-   "offered": []
+   "offered": [
+    "2027-01-01"
+   ]
   },
   {
    "id": "horse-that-did-sums",
@@ -1170,7 +1190,9 @@
    "why": "The Delhi iron pillar. Forget aliens and lost magic: metal experts found what protects it.",
    "found": "Small Telugu videos (largest about 3,000 views); large English ones",
    "checked": "2027-01-01",
-   "offered": []
+   "offered": [
+    "2027-01-01"
+   ]
   },
   {
    "id": "man-on-somerton-beach",
@@ -1180,7 +1202,9 @@
    "why": "Australia, 1948. The labels were cut from his clothes and a torn line of poetry was in a hidden pocket. A DNA claim came only in 2022.",
    "found": "Only very small Telugu videos found; a large English one with about 900,000 views",
    "checked": "2027-01-01",
-   "offered": []
+   "offered": [
+    "2027-01-01"
+   ]
   }
  ]
 }

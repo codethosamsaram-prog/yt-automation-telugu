@@ -1,0 +1,102 @@
+{
+ "date": "2027-01-01",
+ "mailed": "",
+ "topics": [
+  {
+   "id": "live-200-years",
+   "kind": "body",
+   "title_en": "What if humans lived for 200 years?",
+   "title_te": "మనుషులు 200 ఏళ్ళు బతికితే?!",
+   "why": "Jobs, marriage, family, crowds: everything changes.",
+   "found": "Others have made it: needs our own angle"
+  },
+  {
+   "id": "dead-man-spy",
+   "kind": "secret",
+   "title_en": "The dead man who fooled Hitler",
+   "title_te": "హిట్లర్‌ని మోసం చేసిన శవం!",
+   "why": "In 1943 a body with fake secret letters changed where an army waited.",
+   "found": "No popular video found, in any language"
+  },
+  {
+   "id": "spy-who-counted-steps",
+   "kind": "person",
+   "title_en": "He mapped a closed country by counting his own steps",
+   "title_te": "అడుగులు లెక్కపెడుతూ... ఒక దేశం మ్యాప్ రహస్యంగా గీశాడు!",
+   "why": "Nain Singh Rawat walked into Tibet in disguise in the 1860s, counted paces on prayer beads and hid his notes. Would he be caught?",
+   "found": "No Telugu video found; one Hindi video with about 373,000 views"
+  },
+  {
+   "id": "pillar-that-does-not-rust",
+   "kind": "mystery",
+   "title_en": "An iron pillar stands in rain for centuries and hardly rusts",
+   "title_te": "1,600 ఏళ్ళుగా వానలో ఉంది... ఈ ఇనుముకు తుప్పు ఎందుకు పట్టదు?",
+   "why": "The Delhi iron pillar. Forget aliens and lost magic: metal experts found what protects it.",
+   "found": "Small Telugu videos (largest about 3,000 views); large English ones"
+  },
+  {
+   "id": "coma-19-years",
+   "kind": "survival",
+   "title_en": "What if you woke up after 19 years in a coma?",
+   "title_te": "19 ఏళ్ళ కోమా తర్వాత కళ్ళు తెరిస్తే?!",
+   "why": "A real man did. The baby he remembered was a grown-up.",
+   "found": "Big in English, no big Telugu video found"
+  },
+  {
+   "id": "last-minutes",
+   "kind": "body",
+   "title_en": "What happens in your body in the last minutes before death?",
+   "title_te": "చనిపోయే ముందు చివరి నిమిషాల్లో ఏం జరుగుతుంది?!",
+   "why": "The question everyone has and nobody asks. Told gently, only from medical studies.",
+   "found": "Others have made it: needs our own angle"
+  },
+  {
+   "id": "india-1974-secret",
+   "kind": "secret",
+   "title_en": "The secret India hid from the whole world in 1974",
+   "title_te": "1974లో ప్రపంచానికి తెలియకుండా ఇండియా దాచిన రహస్యం!",
+   "why": "Only about 75 people knew what was being dug in the desert.",
+   "found": "Big in English, no big Telugu video found"
+  },
+  {
+   "id": "man-who-measured-everest",
+   "kind": "person",
+   "title_en": "The Indian who worked out the world's highest peak from far away",
+   "title_te": "కొండ ఎక్కకుండానే... ప్రపంచంలో ఎత్తైన శిఖరం కనిపెట్టాడు!",
+   "why": "Radhanath Sikdar's calculations in the 1850s showed how high Peak XV was. The mountain got another man's name.",
+   "found": "No Telugu video found; only small English ones"
+  },
+  {
+   "id": "baboon-signalman",
+   "kind": "animal",
+   "title_en": "The baboon that worked a railway signal box",
+   "title_te": "రైల్వేలో ఉద్యోగం చేసిన కోతి... ఒక్క తప్పు చేయలేదంట!",
+   "why": "South Africa, 1880s. A signalman who had lost his legs trained a baboon to pull the levers. What happened when a passenger complained?",
+   "found": "No Telugu video found; a large English one with about 1.2 million views"
+  },
+  {
+   "id": "man-on-somerton-beach",
+   "kind": "mystery",
+   "title_en": "A man dead on a beach, no name, and a hidden scrap of paper",
+   "title_te": "జేబులో ఒక చిన్న కాగితం... ఆ శవం ఎవరిదో 70 ఏళ్ళు తెలియలేదు!",
+   "why": "Australia, 1948. The labels were cut from his clothes and a torn line of poetry was in a hidden pocket. A DNA claim came only in 2022.",
+   "found": "Only very small Telugu videos found; a large English one with about 900,000 views"
+  },
+  {
+   "id": "internet-30-days",
+   "kind": "whatif",
+   "title_en": "What if the internet stopped for 30 days?",
+   "title_te": "30 రోజులు ఇంటర్నెట్ ఆగిపోతే?!",
+   "why": "Payments, trains, hospitals: what breaks first?",
+   "found": "Others have made it: needs our own angle"
+  },
+  {
+   "id": "war-nobody-told",
+   "kind": "survival",
+   "title_en": "What if nobody told you the war was over? 29 years in the jungle",
+   "title_te": "యుద్ధం అయిపోయిందని 29 ఏళ్ళు తెలియకపోతే?!",
+   "why": "A real soldier kept fighting alone until 1974.",
+   "found": "Big in English, no big Telugu video found"
+  }
+ ]
+}
