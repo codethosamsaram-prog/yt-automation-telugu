@@ -2489,14 +2489,6 @@
      },
      "motion": "zoom_in",
      "cue": "మహాదేవుడి"
-    },
-    {
-     "search": "File:Ashwashtama attack on shiva.jpg",
-     "pick": 1,
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_right"
     }
    ]
   },
@@ -4159,7 +4151,7 @@
    "visual": "a scholar's finger running down an old printed translation page by lamp light, stopping at a blank margin",
    "shots": [
     {
-     "search": "File:Cover page of The Mahabharata translated by K.M. Ganguli (1883).jpg",
+     "search": "File:Shanti Parva.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"

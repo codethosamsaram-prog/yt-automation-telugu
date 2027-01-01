@@ -1365,21 +1365,12 @@
    "visual_type": "ai_image",
    "shots": [
     {
-     "search": "File:Rakhaldas Benerjee.jpg",
-     "pick": 1,
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in"
-    },
-    {
      "search": "File:Mohenja-daro excavations 1924.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
-     "cue": "దిబ్బ"
+     "motion": "pan_right"
     }
    ],
    "visual": "real archive picture: File:Rakhaldas Bandyopadhyay.jpg",
@@ -2558,7 +2549,7 @@
    "visual_type": "ai_image",
    "shots": [
     {
-     "search": "File:Susa seal with Indus signs.jpg",
+     "search": "File:Susa seal with Indus signs.jpg#25",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -3155,7 +3146,7 @@
    "visual_type": "ai_image",
    "shots": [
     {
-     "search": "File:Dholavira1.JPG",
+     "search": "File:Water reservoir at Dholavira site.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -3184,7 +3175,7 @@
    "visual_type": "ai_image",
    "shots": [
     {
-     "search": "File:Dholavira1.JPG#50",
+     "search": "File:Water storage tanks at Dholavira Citadel.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -3812,7 +3803,7 @@
    "visual_type": "ai_image",
    "shots": [
     {
-     "search": "File:Mohenjodaro Sindh.jpeg#75",
+     "search": "File:Great Bath of Mohenjo-daro.jpg",
      "pick": 1,
      "sources": [
       "wikimedia"

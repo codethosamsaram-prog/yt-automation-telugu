@@ -446,6 +446,10 @@ def main() -> int:
     ph = {"beats": [{"shots": [{"search": "gold crown museum"}, {"search": "File:A.jpg#12"}, {"search": "File:B.jpg"}]}]}
     if len(_qg.photo_problems(ph, lambda n: [x for x in n if x == "File:B.jpg"])) != 2:
         bad.append("queue_gate.photo_problems misses a loose or missing photo")
+    _lic = _pb.archive.licence_ok
+    if not all(map(_lic, ("Public domain", "CC0", "CC BY-SA 4.0", "CC BY 2.0"))) or any(map(_lic, ("GFDL", "FAL", "", "CC BY-NC 2.0", "CC BY-ND 4.0", "GODL-India"))) \
+            or not _lic("GODL-India", True):
+        bad.append("archive.licence_ok: a photo licence is judged wrongly")
     from ytauto import study as _st
     vs = [{"id": i, "channel": c, "seconds": 600, "views": n} for i, c, n in (("a", "X", 100), ("b", "X", 900), ("c", "X", 100), ("d", "Y", 10), ("e", "Y", 30))]
     if [v["id"] for v in _st.best(vs + [{"id": "s", "channel": "X", "seconds": 50, "views": 9999}], {"e"})] != ["b", "d"]:

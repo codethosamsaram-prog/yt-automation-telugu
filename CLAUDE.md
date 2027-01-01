@@ -667,6 +667,8 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
   Best: name the exact Commons file you looked at, `"search": "File:Name.jpg", "pick": 1` (no search server, never swapped).
   Upright or square photos work this way too (statues, portraits): shown whole over a blurred copy, or `"File:Name.jpg#12"`
   = a wide close-up cut starting 12% down. One photo may give several different close-ups. Look at each cut first.
+  Licence of a Commons photo: public domain, CC0, CC BY or CC BY-SA (ISRO: GODL). GFDL, FAL, "No restrictions", NC and ND are refused and the
+  line would show some other picture (2027-01-01); the script gate checks this. Same name is not same thing: "SLV-3-construction.jpg" is an American rocket.
   Small old paintings and photos (from 500 x 440 px) work when named exactly: they are shown framed, never blown up. Smaller
   ones are refused (the line would show another picture). Cuts of one photo must differ: #0, #15, #30, #45 (small photos: up to #25).
   **Check every script before its render (2027-01-01):** `python tools/photo_check.py --sheet out boards/queue/<name>.json` shows which
