@@ -113,22 +113,62 @@
   "history": []
  },
  "8wQ7yBiYr8c": {
-  "current": "a",
-  "history": []
+  "current": "b",
+  "history": [
+   {
+    "from": "a",
+    "to": "b",
+    "at": "2027-01-01T08:52+00:00",
+    "why": "CTR 3.97% on 2745 home page impressions",
+    "ctr": 3.97
+   }
+  ]
  },
  "jYBMSbmywe8": {
   "current": "a",
   "history": []
  },
  "NN52t9bLhU0": {
-  "current": "a",
-  "history": []
+  "current": "b",
+  "history": [
+   {
+    "from": "a",
+    "to": "b",
+    "at": "2027-01-01T08:52+00:00",
+    "why": "CTR 1.97% on 608 home page impressions",
+    "ctr": 1.97
+   }
+  ]
  },
  "6rBpahs99Qk": {
+  "current": "b",
+  "history": [
+   {
+    "from": "a",
+    "to": "b",
+    "at": "2027-01-01T08:52+00:00",
+    "why": "CTR 2.88% on 416 home page impressions",
+    "ctr": 2.88
+   }
+  ]
+ },
+ "U89O6Hg-FGg": {
   "current": "a",
   "history": []
  },
- "U89O6Hg-FGg": {
+ "c0duEhgJc48": {
+  "current": "a",
+  "history": []
+ },
+ "T7kYK5deEmo": {
+  "current": "a",
+  "history": []
+ },
+ "dl17s-yzsPw": {
+  "current": "a",
+  "history": []
+ },
+ "G1m3Fr3-Tug": {
   "current": "a",
   "history": []
  }
