@@ -600,3 +600,9 @@ For the owner: Gandikota's second Short (30 Dec, 21:00) shows two titles on top 
 The dark card with the source's words, its highlighted line and the marker sound are gone from every video made from now on. The line shows a closer
 view of the picture before it and, when it is long, of the next one (`build._hold_pictures`). Do not bring the cards back to reach a score: critic T8
 now allows 25 beats between maps/lists, and T5 takes a real photo in the opening as proof. New scripts give each such line its own picture.
+
+## 2027-01-01 23:21 (today's pick opened on a London magazine, not on what happened)
+- Found: people leave full videos in the first 30 seconds (still watching at 0:30: 46-71%, goal 65%) and 47% once swiped our Shorts away. "What India led before British rule" (waiting, the owner's 1 Jan pick) began "a strange letter was printed in a London magazine"; the cut nose came at line 3, in the video and its first Short.
+- Changed (boards/queue/british-never-ruled-fields.json, beats 0, 1, 3, both narration lines): it now begins "a man's nose was cut off, later a new nose came". Same facts and sources, pictures and clip prompts unchanged.
+- Will see: share still watching at 0:30 against other full videos, and share watched of its first Short. One video, so a hint only.
+- Checked, no change: what people type into YouTube against 16 waiting stories' titles and tags (no clear gap). Rejected: new titles (thumbnail test running).

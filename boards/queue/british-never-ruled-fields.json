@@ -632,8 +632,8 @@
  "clip_board": "british-never-ruled-fields",
  "beats": [
   {
-   "narration": "లండన్ పత్రికలో ఒక వింత ఉత్తరం అచ్చయింది. ఇండియా నుంచి వచ్చిన ఉత్తరం, సెవెంటీన్ నైంటీ ఫోర్‌లో.",
-   "narration_roman": "London pathrikalo oka vintha uttharam achchayindhi. India nunchi vachina uttharam, seventeen ninety four lo.",
+   "narration": "ఒక మనిషి ముక్కు కోసేశారు. తర్వాత కొత్త ముక్కు వచ్చింది! లండన్ పత్రిక రాసింది.",
+   "narration_roman": "Oka manishi mukku kosesaaru. Tharvaatha kotha mukku vachindhi! London pathrika raasindhi.",
    "chapter": 0,
    "search": "File:Joseph_Constantine_Carpue._Stipple_engraving._Wellcome_V0001016.jpg",
    "visual_type": "ai_image",
@@ -668,8 +668,8 @@
    ]
   },
   {
-   "narration": "అందులో ఒక మనిషి కథ ఉంది. అతని పేరు కవాస్జీ, బ్రిటిష్ వాళ్ళ దగ్గర పని చేసేవాడు.",
-   "narration_roman": "Andhulo oka manishi katha undhi. Athani peru Cowasjee, British vaalla dhaggara pani chesevaadu.",
+   "narration": "ఇండియా నుంచి సెవెంటీన్ నైంటీ ఫోర్‌లో వెళ్ళిన ఉత్తరం అది. మనిషి పేరు కవాస్జీ, బ్రిటిష్ పనివాడు.",
+   "narration_roman": "India nunchi seventeen ninety four lo vellina uttharam adhi. Manishi peru Cowasjee, British panivaadu.",
    "chapter": 0,
    "search": "File:1793_Faden_Wall_Map_of_India_-_Geographicus_-_India-faden-1793.jpg",
    "visual_type": "ai_image",
@@ -732,8 +732,8 @@
    ]
   },
   {
-   "narration": "కానీ ఉత్తరం అసలు చెప్పింది వేరే. ఒక ఇండియన్, అతనికి కొత్త ముక్కు పెట్టాడు.",
-   "narration_roman": "Kaani uttharam asalu cheppindhi vere. Oka Indian, athaniki kotha mukku pettaadu.",
+   "narration": "కానీ ఉత్తరంలో అసలు వింత ఇది. అతనికి కొత్త ముక్కు పెట్టింది, ఒక ఇండియన్!",
+   "narration_roman": "Kaani uttharamlo asalu vintha idhi. Athaniki kotha mukku pettindhi, oka Indian!",
    "chapter": 0,
    "search": "File:Joseph_Constantine_Carpue._Stipple_engraving._Wellcome_V0001016.jpg",
    "visual_type": "ai_image",
