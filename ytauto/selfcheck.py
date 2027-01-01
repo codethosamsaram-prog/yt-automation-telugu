@@ -448,6 +448,12 @@ def main() -> int:
         bad.append("queue_gate.photo_problems misses a loose or missing photo")
     if len(_qg.photo_problems({"beats": [{"scene": {"split": {"left": {"search": "gold coin"}, "right": {"search": "File:B.jpg"}}}}]}, lambda n: n)) != 2:
         bad.append("queue_gate.photo_problems does not look at side-by-side pictures")
+    from types import SimpleNamespace as _NS
+    from unittest import mock as _mock
+    _busy, _fine = _NS(status_code=503, headers={}), _NS(status_code=200, headers={}, raise_for_status=lambda: None)
+    with _mock.patch.object(_pb.archive.requests, "get", side_effect=[_busy, _fine]), _mock.patch("time.sleep"):
+        if _pb.archive._get("https://x") is not _fine:
+            bad.append("archive._get does not ask again after a 503")
     _lic = _pb.archive.licence_ok
     if not all(map(_lic, ("Public domain", "CC0", "CC BY-SA 4.0", "CC BY 2.0"))) or any(map(_lic, ("GFDL", "FAL", "", "CC BY-NC 2.0", "CC BY-ND 4.0", "GODL-India"))) \
             or not _lic("GODL-India", True):
