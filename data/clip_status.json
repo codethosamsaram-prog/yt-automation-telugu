@@ -136,10 +136,10 @@
   },
   "boards/queue/slv3-fall-and-rise.json": {
    "board_id": "slv3-fall-and-rise",
-   "done": 0,
+   "done": 10,
    "total": 10,
-   "pct": 0,
-   "ready": false
+   "pct": 100,
+   "ready": true
   },
   "boards/queue/yaganti.json": {
    "board_id": "yaganti",
