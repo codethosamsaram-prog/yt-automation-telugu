@@ -151,3 +151,4 @@
 {"at": "20270101-0831", "branch": "improve/20270101-wide-photo-test", "result": "merged", "change": "A test now guards very wide photos, so they are not swapped for another picture again", "selfcheck_tail": ""}
 {"at": "20270101-1201", "branch": "improve/20270101-1729-publish-grow-pictures", "result": "merged", "change": "Three coming videos should show fewer AI pictures with nonsense letters on newspapers, charts and lists", "selfcheck_tail": ""}
 {"at": "20270101-1340", "branch": "improve/20270101-2000-no-proof-cards", "result": "merged", "change": "No more proof cards: the dark card with highlighted words and its marker sound are gone, the line shows a picture instead", "selfcheck_tail": ""}
+{"at": "20270101-1422", "branch": "improve/20270101-1949-publish-grow-openings", "result": "merged", "change": "The coming videos show a new picture about 15 seconds in, instead of a zoomed repeat of the picture before", "selfcheck_tail": ""}
