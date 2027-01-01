@@ -387,6 +387,16 @@ def main() -> int:
     finally:
         _pb.archive.search, _pb.archive.full, _pb.archive.mark, _pb.archive.is_used = _s0, _f0, _m0, _u0
         _pb.archive.fetch = _f1
+    _g0 = _pb.archive._get
+    try:   # 2027-01-01: an ISRO photo named exactly is found although its file name names no ISRO mission
+        _lic = {"mime": "image/jpeg", "url": "u", "width": 5472, "height": 3648,
+                "extmetadata": {"LicenseShortName": {"value": "GODL-India"}}}
+        _pb.archive._get = lambda url, **k: type("R", (), {"json": lambda self: {"query": {"pages": {"1": {
+            "title": "File:TV-D1 mission stacking operations 01.jpg", "imageinfo": [_lic]}}}}})()
+        if not _pb.archive.wikimedia("File:TV-D1 mission stacking operations 01.jpg", 1) or _pb.archive.wikimedia("stacking operations", 1):
+            bad.append("archive.wikimedia: GODL-India is for files named exactly and ISRO searches")
+    finally:
+        _pb.archive._get = _g0
     from ytauto import learn as _ln, queue_gate as _qg, thumb_v3 as _tv
     if _tv.first_style("2026-12-21") != "full" or (not _tv.WINNER.exists() and [_tv.first_style(d) for d in ("2026-12-23", "2026-12-24")] != ["simple", "full"]):
         bad.append("thumb_v3.first_style: the thumbnail test does not take turns")

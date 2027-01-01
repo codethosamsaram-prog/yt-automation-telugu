@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-01 11:35 (the robot video's render stopped: its own ISRO photos were not found)
+- Found: run 53090776381 (04:51 UTC) failed with "no unused archive photo": both stacking photos named for about 20 shots came back empty. They are ISRO's under GODL-India, and that licence was accepted only when the file name held a word like "ISRO" or "Gaganyaan". Before the no-repeat change this was hidden by other photos standing in.
+- Changed (motion/pipeline/archive.py, test in selfcheck.py): a file named exactly is accepted under GODL-India; other searches give the same results as before. Tried here: 35 of the script's 36 named photos resolve (one came back empty, likely the photo site's rate limit).
+- Will see: the robot video renders and shows the stacking pictures on those lines. Not yet proved by a full render; one started before this change may fail the same way.
+- Rejected: letting a photo show twice or marking it as a close-up cut to pass (that weakens the check).
+
 ## 2027-01-01 09:35 (the robot video was not uploaded: seven photos showed twice)
 - Found: today's render of the Gaganyaan robot video (run 53072524260) failed the "no photo twice" check (7 repeats, score 60, nothing uploaded). Cause: the 31 Dec 07:21 change let a named photo show again, which that check refuses.
 - Changed (motion/pipeline/build.py, test in selfcheck.py): a used photo now gives way to another file the board itself names, then the old search; never shown twice. boards/2026-12-29.json beat 85: the "ship sea" stock film (it showed a US Navy ship) is now the real recovery photo. No check or limit changed.
