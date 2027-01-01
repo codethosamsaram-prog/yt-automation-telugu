@@ -145,3 +145,4 @@
 {"at": "20270101-0611", "branch": "improve/20270101-photos-enough", "result": "merged", "change": "Close-ups of a photo are really different pictures, so the robot video has enough real photos", "selfcheck_tail": ""}
 {"at": "20270101-0612", "branch": "improve/20270101-photos-last-resort", "result": "merged", "change": "Two coming videos show fitting photos where a named photo was gone or too small", "selfcheck_tail": ""}
 {"at": "20270101-0614", "branch": "improve/20270101-small-closeups", "result": "merged", "change": "Small old photos can be shown as framed close-ups instead of being swapped for other pictures", "selfcheck_tail": ""}
+{"at": "20270101-0617", "branch": "improve/20270101-photo-gate", "result": "merged", "change": "merge main", "selfcheck_tail": ""}
