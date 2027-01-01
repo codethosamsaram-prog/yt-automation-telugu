@@ -408,6 +408,21 @@ def main() -> int:
             bad.append("archive.wikimedia: GODL-India is for files named exactly and ISRO searches")
     finally:
         _pb.archive._get = _g0
+    # 2027-01-01 antenna photo of the lost Chandrayaan video: a very wide photo named exactly is cut, not swapped for another picture
+    import tempfile as _tf
+    _src0, _dp0, _c0, _asked = dict(_pb.archive.SOURCES), _pb.archive._download_preview, _pb.archive.CACHE, []
+    try:
+        for _w, _q in ((6000, "File:Wide.jpg"), (3000, "File:Normal.jpg")):
+            _pb.archive.SOURCES["wikimedia"] = lambda q, n, w=_w: [{"title": q, "w": w, "h": 2000, "url": "u", "thumb": "u", "source": "wikimedia"}]
+            _pb.archive._download_preview = lambda c, f: _asked.append(c.get("crop"))
+            with _tf.TemporaryDirectory() as _d:
+                _pb.archive.CACHE = Path(_d)
+                _pb.archive.search(_q, 1)
+        if _asked != [0, None]:
+            bad.append(f"archive.search: a very wide named photo is not cut to fit, or a normal one is ({_asked})")
+    finally:
+        _pb.archive.SOURCES.clear(); _pb.archive.SOURCES.update(_src0)
+        _pb.archive._download_preview, _pb.archive.CACHE = _dp0, _c0
     from ytauto import learn as _ln, queue_gate as _qg, thumb_v3 as _tv
     if _tv.first_style("2026-12-21") != "full" or (not _tv.WINNER.exists() and [_tv.first_style(d) for d in ("2026-12-23", "2026-12-24")] != ["simple", "full"]):
         bad.append("thumb_v3.first_style: the thumbnail test does not take turns")
