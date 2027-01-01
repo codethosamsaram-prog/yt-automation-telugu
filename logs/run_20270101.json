@@ -1,102 +1,308 @@
 {
   "date": "20270101",
-  "started": "2027-01-01T11:23:20+05:30",
+  "started": "2027-01-01T12:27:21+05:30",
   "events": [
     {
-      "t": "2027-01-01T11:31:12+05:30",
+      "t": "2027-01-01T12:33:46+05:30",
       "step": "enhance",
-      "msg": "real photos: +5 second shots (wanted 10, 11 relevant Commons photos, 49 did not fit their line): b77, b92, b35, b69, b42"
+      "msg": "real photos: +5 second shots (wanted 10, 11 relevant Commons photos, 50 did not fit their line): b109, b21, b99, b35, b38"
     },
     {
-      "t": "2027-01-01T11:31:28+05:30",
+      "t": "2027-01-01T12:34:02+05:30",
       "step": "enhance",
       "msg": "footage: +2 real video shots (had 8, want 10): b35 'Gaganyaan', b40 'Space'"
     },
     {
-      "t": "2027-01-01T11:31:28+05:30",
+      "t": "2027-01-01T12:34:02+05:30",
       "step": "validate",
       "msg": "128 beats, 1400 words, visuals {'ai_video': 0, 'ai_image': 128, 'stock_video': 0}"
     },
     {
-      "t": "2027-01-01T11:31:28+05:30",
+      "t": "2027-01-01T12:34:02+05:30",
       "step": "validate",
       "msg": "warning: thinned 1 on-screen labels (target: 25-35% of story beats, never two beats in a row)"
     },
     {
-      "t": "2027-01-01T11:31:28+05:30",
+      "t": "2027-01-01T12:34:02+05:30",
       "step": "validate",
       "msg": "warning: beat 85: the photo 'Gaganyaan TV-D1 successfully secured on deck 04.jpg' is already in beat 74; name another photo or another close-up of it (#NN)"
     },
     {
-      "t": "2027-01-01T11:31:29+05:30",
+      "t": "2027-01-01T12:34:03+05:30",
       "step": "clips",
       "msg": "uploaded 0 first-frame images for image+text clips"
     },
     {
-      "t": "2027-01-01T11:31:31+05:30",
+      "t": "2027-01-01T12:34:05+05:30",
       "step": "clips",
       "msg": "posted 8 clip jobs for the college GPU (board vyommitra-first-gaganyaan)"
     },
     {
-      "t": "2027-01-01T11:31:31+05:30",
+      "t": "2027-01-01T12:34:06+05:30",
       "step": "clips",
       "msg": "college GPU: 8/8 clips ready after 0 min"
     },
     {
-      "t": "2027-01-01T11:31:42+05:30",
+      "t": "2027-01-01T12:34:12+05:30",
       "step": "clips",
-      "msg": "clip check: 1 broken clips replaced by their still: 873df4a716589f14 3/10 Parachutes multiply and morph erratically across frames; The scene morphs into multiple distinct parachute set"
+      "msg": "clip check: 2 broken clips replaced by their still: 873df4a716589f14 2/10 Parachutes multiply and shift positions unnaturally; Capsules multiply; 2ce9bb6d33fdebf9 3/10 The capsule morphs and distorts unnaturally as it floats, showing severe AI generation artifacts and morphing "
     },
     {
-      "t": "2027-01-01T11:31:42+05:30",
+      "t": "2027-01-01T12:34:12+05:30",
       "step": "clips",
-      "msg": "college GPU delivered 7/8 clips"
+      "msg": "college GPU delivered 6/8 clips"
     },
     {
-      "t": "2027-01-01T11:33:25+05:30",
+      "t": "2027-01-01T12:35:25+05:30",
       "step": "scenes",
       "msg": "beat 35: no footage for 'Gaganyaan': photo instead"
     },
     {
-      "t": "2027-01-01T11:34:29+05:30",
+      "t": "2027-01-01T12:36:02+05:30",
       "step": "scenes",
       "msg": "beat 70: ltx/owner: daily GPU quota used up; wan22/owner: daily GPU quota used up"
     },
     {
-      "t": "2027-01-01T11:35:11+05:30",
+      "t": "2027-01-01T12:36:02+05:30",
       "step": "scenes",
-      "msg": "beat 110: no footage for 'sea waves': photo instead"
+      "msg": "beat 72: non-hero clip skipped (college GPU offline; free quota kept for 'hero' shots)"
     },
     {
-      "t": "2027-01-01T11:35:19+05:30",
+      "t": "2027-01-01T12:37:22+05:30",
       "step": "voice",
       "msg": "narrator takes for 128/128 beats"
     },
     {
-      "t": "2027-01-01T11:35:19+05:30",
+      "t": "2027-01-01T12:37:22+05:30",
       "step": "motion",
-      "msg": "134 scenes: story=108, photo=0, map=1, document=13, checklist=6, split=0, chapter=6; AI shots {'generated': 0, 'cached': 141, 'failed': 0, 'providers': {}}; hero clips {'made': 7, 'cached': 0, 'failed': 1, 'by': {}}"
+      "msg": "134 scenes: story=108, photo=0, map=1, document=13, checklist=6, split=0, chapter=6; AI shots {'generated': 0, 'cached': 146, 'failed': 0, 'providers': {}}; hero clips {'made': 6, 'cached': 0, 'failed': 1, 'by': {}}"
     },
     {
-      "t": "2027-01-01T11:35:19+05:30",
+      "t": "2027-01-01T12:37:22+05:30",
       "step": "music",
       "msg": "library (frozen_star.wav), volume 0.15, duck 0.45"
     },
     {
-      "t": "2027-01-01T11:35:19+05:30",
+      "t": "2027-01-01T12:37:22+05:30",
       "step": "music",
       "msg": "acts: frozen_star@scene0 -> echoes_of_time@scene37 -> impact_prelude@scene107"
+    },
+    {
+      "t": "2027-01-01T13:10:31+05:30",
+      "step": "render",
+      "msg": "motion engine: 134 scenes, 199.9 MB, 53 archive credits, 89 AI images"
+    },
+    {
+      "t": "2027-01-01T13:10:47+05:30",
+      "step": "thumbnail",
+      "msg": "owner-approved design (simple first), 2 real photos, 2 variants"
+    },
+    {
+      "t": "2027-01-01T13:11:20+05:30",
+      "step": "verify",
+      "msg": "ok: 681.6s, 199.9 MB, mean -16.9 dB",
+      "report": {
+        "duration": 681.6,
+        "size_mb": 199.9,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "2144399"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "192882"
+        },
+        "mean_volume_db": -16.9,
+        "problems": []
+      }
+    },
+    {
+      "t": "2027-01-01T13:12:01+05:30",
+      "step": "qa",
+      "msg": "PASSED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 19.9 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 681.6,
+        "scenes": {
+          "story": 108,
+          "photo": 0,
+          "map": 1,
+          "document": 13,
+          "checklist": 6,
+          "split": 0,
+          "chapter": 6
+        },
+        "checks": {
+          "a_ai_images": {
+            "pass": true,
+            "made": 89,
+            "planned": 80,
+            "floor": 0.5
+          },
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 129,
+            "archive_credits": 53,
+            "ai_images": 89
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 2.4,
+            "true_peak_dbfs": -1.4
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.5,
+            "music_lufs": -34.4,
+            "voice_over_music_db": 19.9
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": true,
+        "frames": [
+          "qa_frame_1.png @ 56.8s",
+          "qa_frame_2.png @ 170.4s",
+          "qa_frame_3.png @ 284.0s",
+          "qa_frame_4.png @ 397.6s",
+          "qa_frame_5.png @ 511.2s",
+          "qa_frame_6.png @ 624.8s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2027-01-01T13:19:40+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2027-01-01T13:19:44+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/T7kYK5deEmo privacy=private"
+    },
+    {
+      "t": "2027-01-01T13:25:23+05:30",
+      "step": "captions",
+      "msg": "subtitle tracks ['te', 'en', 'hi']; localized title/description ['hi']"
+    },
+    {
+      "t": "2027-01-01T13:25:24+05:30",
+      "step": "growth",
+      "msg": "added to playlist 'అంతరిక్ష రహస్యాలు | Space Mysteries'"
+    },
+    {
+      "t": "2027-01-01T13:25:24+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2027-01-01T13:25:26+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/uaaW5E7aGpI privacy=private"
+    },
+    {
+      "t": "2027-01-01T13:25:26+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2027-01-01T13:25:27+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/yn4dlmElomc privacy=private"
+    },
+    {
+      "t": "2027-01-01T13:25:27+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2027-01-01T13:25:29+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/B5nE7pmXqmc privacy=private"
+    },
+    {
+      "t": "2027-01-01T13:25:29+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2027-01-01T13:25:30+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/PCu11jS0bhY privacy=private"
     }
   ],
-  "status": "failed:render",
+  "status": "awaiting_review",
   "topic": "Vyommitra: why ISRO sends a robot before the first Gaganyaan astronauts (G1, crew escape)",
   "title": "మనిషి కంటే ముందు రోబో ఎందుకు?! | Vyommitra Gaganyaan Robot Telugu",
-  "errors": [
-    {
-      "t": "2027-01-01T11:37:46+05:30",
-      "step": "render",
-      "error": "LookupError: no unused archive photo for 'File:LVM3 M4, Chandrayaan-3 - Launch vehicle lifting off from the Second Launch Pad (SLP) of SDSC-SHAR, Sriharikota (edit).jpg' or any of the board's other searches",
-      "trace": "Traceback (most recent call last):\n  File \"~/work/yt-automation-telugu/yt-automation-telugu/ytauto/main.py\", line 148, in main\n    info = motion_engine.render(board, work, final, log)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"~/work/yt-automation-telugu/yt-automation-telugu/ytauto/motion_engine.py\", line 541, in render\n    props_path = mbuild.build(script_path)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"~/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/build.py\", line 756, in build\n    s[\"shots\"] = _story(raw, s.get(\"words\", []), frames, t_in, base, used, credits, pauses)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"~/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/build.py\", line 485, in _story\n    shot = {\"photo\": _photo_spec(spec, base, used, credits), \"from\": start}\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"~/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/build.py\", line 394, in _photo_spec\n    f = _photo_file(spec, base, used, credits)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"~/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/build.py\", line 103, in _photo_file\n    return _photo_file({k: v for k, v in spec.items() if k != \"pick\"}, base, used, credits)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"~/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/build.py\", line 145, in _photo_file\n    raise LookupError(f\"no unused archive photo for {query!r} or any of the board's other searches\") from None\nLookupError: no unused archive photo for 'File:LVM3 M4, Chandrayaan-3 - Launch vehicle lifting off from the Second Launch Pad (SLP) of SDSC-SHAR, Sriharikota (edit).jpg' or any of the board's other searches\n"
-    }
-  ]
+  "youtube": {
+    "video_id": "T7kYK5deEmo",
+    "url": "https://youtu.be/T7kYK5deEmo",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true,
+    "captions": {
+      "tracks": [
+        "te",
+        "en",
+        "hi"
+      ],
+      "localized": [
+        "hi"
+      ]
+    },
+    "playlist": "PLa_M78OECvWk",
+    "comment": "మన మొదటి ఆస్ట్రోనాట్ పక్కన కూర్చునే అవకాశం వస్తే, మీరు వెళ్తారా? కామెంట్‌లో చెప్పండి.",
+    "shorts": [
+      {
+        "video_id": "uaaW5E7aGpI",
+        "url": "https://youtu.be/uaaW5E7aGpI",
+        "title": "ఐదు సెకన్ల ముందు ఆగిన రాకెట్! | Gaganyaan TV-D1 Telugu",
+        "file": "short_1.mp4",
+        "full_url": "https://youtu.be/T7kYK5deEmo"
+      },
+      {
+        "video_id": "yn4dlmElomc",
+        "url": "https://youtu.be/yn4dlmElomc",
+        "title": "రాకెట్ పడిపోతుంటే ఆస్ట్రోనాట్స్ ఎలా బతికారు? | Soyuz Abort Telugu",
+        "file": "short_2.mp4",
+        "full_url": "https://youtu.be/T7kYK5deEmo"
+      },
+      {
+        "video_id": "B5nE7pmXqmc",
+        "url": "https://youtu.be/B5nE7pmXqmc",
+        "title": "కాళ్ళు లేని ఆస్ట్రోనాట్! | Vyommitra ISRO Robot Telugu",
+        "file": "short_3.mp4",
+        "full_url": "https://youtu.be/T7kYK5deEmo"
+      },
+      {
+        "video_id": "PCu11jS0bhY",
+        "url": "https://youtu.be/PCu11jS0bhY",
+        "title": "హెలికాప్టర్ నుంచి క్యాప్సూల్‌ని వదిలేశారు! | Gaganyaan Air Drop Test Telugu",
+        "file": "short_4.mp4",
+        "full_url": "https://youtu.be/T7kYK5deEmo"
+      }
+    ]
+  }
 }

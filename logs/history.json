@@ -285,5 +285,24 @@
     "privacy": "private",
     "thumbnail_set": true,
     "synthetic": true
+  },
+  {
+    "date": "20270101",
+    "topic": "Vyommitra: why ISRO sends a robot before the first Gaganyaan astronauts (G1, crew escape)",
+    "title": "మనిషి కంటే ముందు రోబో ఎందుకు?! | Vyommitra Gaganyaan Robot Telugu",
+    "duration": 681.6,
+    "status": "awaiting_review",
+    "music": [
+      "frozen_star",
+      "echoes_of_time",
+      "impact_prelude"
+    ],
+    "video_id": "T7kYK5deEmo",
+    "url": "https://youtu.be/T7kYK5deEmo",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true
   }
 ]

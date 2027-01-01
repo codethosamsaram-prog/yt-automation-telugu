@@ -1,16 +1,14 @@
 {
  "board": "vyommitra-first-gaganyaan",
  "topic": "Vyommitra: why ISRO sends a robot before the first Gaganyaan astronauts (G1, crew escape)",
- "at": "20270101-0303",
- "run": "53072524260",
- "commit": "2980ac63f813e5cfaf72ef0280824bc94e4a001a",
- "score": 60.0,
+ "at": "20270101-0756",
+ "run": "53102771759",
+ "commit": "52b7a568a3673802b3237c61bc57e82a02c05564",
+ "score": 80.0,
  "metrics": {
   "T1": {
-   "pass": false,
-   "failed": [
-    "a_no_repeated_photo"
-   ]
+   "pass": true,
+   "failed": []
   },
   "T2": {
    "pass": true,
@@ -38,12 +36,12 @@
   },
   "T13": {
    "pass": false,
-   "real_videos": 8,
+   "real_videos": 9,
    "target": 10
   },
   "T7": {
    "pass": true,
-   "real_share": 0.37
+   "real_share": 0.38
   },
   "T8": {
    "pass": true,
@@ -62,8 +60,8 @@
   },
   "T11": {
    "pass": false,
-   "polish": 8.0,
-   "bad_frames": 2
+   "polish": 6.0,
+   "bad_frames": 1
   },
   "T12": {
    "pass": false,
@@ -72,64 +70,61 @@
  },
  "gaps": [
   {
-   "target": "T1",
-   "severity": "critical",
-   "gap": "QA check a_no_repeated_photo failed",
-   "evidence": {
-    "pass": false,
-    "repeated": [
-     "run/graded_00_full_1b4144.jpg",
-     "run/graded_00_full_2b92b4.jpg",
-     "run/graded_00_full_72c229.jpg",
-     "run/graded_00_full_79f447.jpg",
-     "run/graded_00_full_8b46ba.jpg",
-     "run/graded_00_full_8cfbb0.jpg",
-     "run/graded_00_full_e694be.jpg"
-    ]
-   },
-   "next_step": "fix the cause in the audio/visual code, not the threshold",
-   "where": "ytauto/qa.py + the step it checks"
-  },
-  {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 59: Frame is too dark and muddy, loses visual detail for a weather delay scene.",
+   "gap": "beat 93: Shows satellite instead of ISS/astronaut mentioned in speech",
    "evidence": {
-    "frame": 7,
-    "beat": 59
+    "frame": 11,
+    "beat": 93
    },
-   "next_step": "Increase mid-tone exposure and add subtle atmospheric lighting in prompt/grading.",
+   "next_step": "Replace photo with International Space Station or astronaut visual.",
    "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
   },
   {
    "target": "T11",
    "severity": "high",
-   "gap": "beat 85: The ship is labeled 'SEA HUNTER' which is a US Navy vessel, not an Indian Navy recovery ship.",
-   "evidence": {
-    "frame": 10,
-    "beat": 85
-   },
-   "next_step": "Change prompt to feature an Indian Navy vessel or remove clear western ship markings.",
-   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+   "gap": "visual polish 6.0/10 (target 8+)",
+   "evidence": [
+    {
+     "frame": 0,
+     "ok": true,
+     "problem": "None",
+     "fix": "Keep visual as rendered."
+    },
+    {
+     "frame": 1,
+     "ok": true,
+     "problem": "None",
+     "fix": "Keep press room visual."
+    },
+    {
+     "frame": 2,
+     "ok": true,
+     "problem": "Generic lab environment",
+     "fix": "Add official ISRO lab branding elements."
+    }
+   ],
+   "next_step": "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
+   "where": "ytauto/prompts.py, motion/"
   },
   {
    "target": "T12",
    "severity": "high",
-   "gap": "thumbnail 6.0/10: Bright daylight scenery lacks a mysterious or eerie mood.; Multiple text blocks create visual clutter at 160px size.",
+   "gap": "thumbnail 6.0/10: Daylight lighting lacks an eerie mystery atmosphere; Multiple text layers create visual clutter at small screen sizes",
    "evidence": [
-    "Bright daylight scenery lacks a mysterious or eerie mood.",
-    "Multiple text blocks create visual clutter at 160px size."
+    "Daylight lighting lacks an eerie mystery atmosphere",
+    "Multiple text layers create visual clutter at small screen sizes"
    ],
-   "next_step": "Darken the background for an eerie tone and remove the top English text to reduce clutter.",
+   "next_step": "Darken background contrast for a mysterious vibe and remove top English text to focus on main subject.",
    "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
   },
   {
    "target": "T13",
    "severity": "medium",
-   "gap": "only 8 real video clips (target 10+)",
+   "gap": "only 9 real video clips (target 10+)",
    "evidence": {
     "pass": false,
-    "real_videos": 8,
+    "real_videos": 9,
     "target": 10
    },
    "next_step": "writer: 6-12 footage shots; check footage-check workflow / Commons + Pixabay",
@@ -137,8 +132,8 @@
   }
  ],
  "next_steps": [
-  "fix the cause in the audio/visual code, not the threshold",
-  "Increase mid-tone exposure and add subtle atmospheric lighting in prompt/grading.",
-  "Change prompt to feature an Indian Navy vessel or remove clear western ship markings."
+  "Replace photo with International Space Station or astronaut visual.",
+  "look at the repeated problem class across frames and fix it at the source (prompt template, grade, motion, clip worker settings)",
+  "Darken background contrast for a mysterious vibe and remove top English text to focus on main subject."
  ]
 }
