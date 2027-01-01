@@ -8,6 +8,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20   # longest good run 1 min (1 Jan 2027); without a limit a hung job blocks the next ones for 6 h
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

@@ -17,6 +17,7 @@ on:
 jobs:
   post:
     runs-on: ubuntu-latest
+    timeout-minutes: 30   # longest good run 4 min (1 Jan 2027); without a limit a hung job blocks the next ones for 6 h
     permissions: { contents: write, actions: read }   # clip store = GitHub release assets (ytauto/clipstore.py)
     env:
       GPU_SECRET: ${{ secrets.GPU_SECRET }}

@@ -11,6 +11,7 @@ on:
 jobs:
   analytics:
     runs-on: ubuntu-latest
+    timeout-minutes: 20   # longest good run 1 min (1 Jan 2027); without a limit a hung job blocks the next ones for 6 h
     permissions: { contents: write }
     env:
       YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}

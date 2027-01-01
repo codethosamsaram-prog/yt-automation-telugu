@@ -12,6 +12,7 @@ concurrency: { group: pending-render, cancel-in-progress: false }
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 120   # longest good run 49 min (1 Jan 2027); without a limit a hung job blocks the next ones for 6 h
     permissions: { contents: write, actions: write }
     env:
       GPU_SECRET: ${{ secrets.GPU_SECRET }}
