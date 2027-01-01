@@ -80,8 +80,12 @@ jobs:
             sudo timeout -k 10 90 apt-get -o Acquire::http::Timeout=20 -o Acquire::Retries=3 update -qq || true
             sudo timeout -k 10 300 apt-get -o Acquire::http::Timeout=20 -o Acquire::Retries=3 install -y -qq ffmpeg fonts-noto-core fonts-noto-extra && break
             echo "::warning::system packages: try $try failed"; sudo dpkg --configure -a || true; sleep 10
+            # 1 Jan 2027: GitHub's own mirror hung for all three tries; the next try asks Ubuntu's main server
+            sudo sed -i '/azure/d' /etc/apt/apt-mirrors.txt 2>/dev/null || true
+            sudo sed -i 's|azure.archive.ubuntu.com|archive.ubuntu.com|g' /etc/apt/sources.list /etc/apt/sources.list.d/*.sources /etc/apt/sources.list.d/*.list 2>/dev/null || true
           done
-          command -v ffmpeg && ls /usr/share/fonts/truetype/noto/NotoSansTelugu*Regular* > /dev/null   # stop here, not after an hour
+          # stop here, not after an hour. "a && b" does not stop a script when a fails (1 Jan 2027: the render went on without ffmpeg)
+          if ! command -v ffmpeg || ! ls /usr/share/fonts/truetype/noto/NotoSansTelugu*Regular* > /dev/null; then echo "::error::system packages are missing"; exit 1; fi
           ffmpeg -hide_banner -filters | grep -E "arnndn|rubberband|deesser" || echo "::warning::ffmpeg lacks a voice filter"
 
       - uses: actions/setup-python@v5
