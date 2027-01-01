@@ -35,6 +35,8 @@ def _git(*a: str) -> str:
 def photo_problems(board: dict, exists=None) -> list[str]:
     """Every photo names one exact Commons file, and that file is really there."""
     shots = [s for b in board["beats"] for s in b.get("shots") or []]
+    # side-by-side pictures too: "Vijayanagara gold coin" had shown a foreign coin, "torch light" a statue's fist (2027-01-02)
+    shots += [v for b in board["beats"] for v in ((b.get("scene") or {}).get("split") or {}).values() if isinstance(v, dict)]
     loose = [s["search"] for s in shots if s.get("search") and not s["search"].startswith("File:") and not s.get("footage") and not s.get("prompt")
              and not s.get("still")]
     names = sorted({s["search"].split("#")[0] for s in shots if str(s.get("search", "")).startswith("File:")})

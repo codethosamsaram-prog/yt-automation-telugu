@@ -2753,12 +2753,14 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "Indian sculpture head of a young man",
-      "label": "భర్త తల + అన్న శరీరం"
+      "search": "File:MET 1975 414.jpg",
+      "label": "భర్త తల + అన్న శరీరం",
+      "pick": 1
      },
      "right": {
-      "search": "Indian sculpture male torso",
-      "label": "అన్న తల + భర్త శరీరం"
+      "search": "File:MET 264800.jpg",
+      "label": "అన్న తల + భర్త శరీరం",
+      "pick": 1
      }
     }
    }
