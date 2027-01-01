@@ -1037,15 +1037,6 @@
      },
      "clip_from": "still",
      "hero": true
-    },
-    {
-     "search": "File:SLV-3-construction.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_out",
-     "cue": "మనిషి",
-     "pick": 1
     }
    ]
   },
@@ -1276,7 +1267,7 @@
    "visual": "real archive picture: File:S Dhawan official Portrait ISRO.webp",
    "shots": [
     {
-     "search": "File:Satish Dhawan Space Centre, India by Planet Labs.jpg",
+     "search": "File:Satish Dhawan Space Centre, India by Planet Labs.jpg#15",
      "sources": [
       "wikimedia"
      ],

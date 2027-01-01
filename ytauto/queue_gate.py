@@ -39,19 +39,22 @@ def photo_problems(board: dict, exists=None) -> list[str]:
              and not s.get("still")]
     names = sorted({s["search"].split("#")[0] for s in shots if str(s.get("search", "")).startswith("File:")})
     gone = (exists or missing)(names) if names else []
-    return [f"photo without an exact file name: {x}" for x in loose[:6]] + [f"photo not on Commons, or under 500 x 440: {x}" for x in gone[:6]]
+    return [f"photo without an exact file name: {x}" for x in loose[:6]] + [f"photo not on Commons, under 500 x 440, or its licence is not public domain / CC0 / CC BY / CC BY-SA: {x}" for x in gone[:6]]
 
 
 def missing(names: list[str]) -> list[str]:
+    from motion.pipeline import archive
     out = []
     for k in range(0, len(names), 40):
-        r = requests.get("https://commons.wikimedia.org/w/api.php", timeout=60, headers={"User-Agent": "yt-queue-gate/1.0"},
-                         params={"action": "query", "format": "json", "formatversion": 2, "prop": "imageinfo", "iiprop": "size",
+        r = archive._get("https://commons.wikimedia.org/w/api.php",   # waits and asks again when Commons says 429
+                         params={"action": "query", "format": "json", "formatversion": 2, "prop": "imageinfo", "iiprop": "size|extmetadata",
+                                 "iiextmetadatafilter": "LicenseShortName",
                                  "titles": "|".join(names[k:k + 40])})
         r.raise_for_status()
         for p in r.json()["query"]["pages"]:
             size = (p.get("imageinfo") or [{}])[0]      # too small = the render swaps it for another picture (Indus, 2027-01-01)
-            if p.get("missing") or size and (size["width"] < 500 or size["height"] < 440):
+            lic = ((size.get("extmetadata") or {}).get("LicenseShortName") or {}).get("value", "")
+            if p.get("missing") or size and (size["width"] < 500 or size["height"] < 440 or not archive.licence_ok(lic, isro=True)):
                 out.append(p["title"])
     return out
 

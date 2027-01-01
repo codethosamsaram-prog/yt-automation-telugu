@@ -106,6 +106,14 @@ def crop_top(query: str) -> int | None:
     return int(m[1]) if m else None
 
 
+def licence_ok(lic: str, isro: bool = False) -> bool:
+    """May a Commons photo with this licence be shown? The script gate asks the same question (2027-01-01: two GFDL / FAL
+    photos passed the gate, were refused here, and 12 lines would have shown a palace or a portrait instead)."""
+    low = lic.lower()
+    parts = low.replace(" ", "-").split("-")
+    return (any(low.startswith(ok) for ok in OK_LICENSES[:5]) or (isro and low.startswith("godl"))) and not {"nc", "nd"} & set(parts)
+
+
 def wikimedia(query: str, n: int) -> list[dict]:
     import time
     find = {"titles": query.split("#")[0], "redirects": 1} if exact(query) else {
@@ -128,14 +136,12 @@ def wikimedia(query: str, n: int) -> list[dict]:
         ii = (p.get("imageinfo") or [{}])[0]
         meta = ii.get("extmetadata", {})
         lic = _clean(meta.get("LicenseShortName", {}).get("value", ""))
-        low = lic.lower()
         # a file named exactly keeps ISRO's licence whatever its name says (2027-01-01: "TV-D1 mission stacking operations"
         # has neither "ISRO" nor "Gaganyaan" in it, came back empty, and the robot video ran out of photos)
         isro = exact(query) or bool(ISRO_QUERY.search(query))
         if ii.get("mime") not in ("image/jpeg", "image/png") and not (isro and ii.get("mime") == "image/webp"):
             continue
-        if not (any(low.startswith(ok) for ok in OK_LICENSES[:5]) or (isro and low.startswith("godl"))) or "nc" in low.replace(" ", "-").split("-") \
-                or "nd" in low.replace(" ", "-").split("-"):
+        if not licence_ok(lic, isro):
             continue
         full = ii.get("thumburl") or ii["url"]
         # Wikimedia serves thumbnails only at standard widths now (2400 -> a /3840px- URL, 2026-12-20), so the old
