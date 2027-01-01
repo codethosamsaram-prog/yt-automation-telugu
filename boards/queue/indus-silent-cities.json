@@ -2162,7 +2162,7 @@
    "visual_type": "ai_image",
    "shots": [
     {
-     "search": "File:Mohenjo-daro Priesterkönig.jpeg#35",
+     "search": "File:Mohenjo-daro Priesterkönig.jpeg#15",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -2170,7 +2170,7 @@
      "motion": "zoom_out"
     }
    ],
-   "visual": "real archive picture: File:Mohenjo-daro Priesterkönig.jpeg#35",
+   "visual": "real archive picture: File:Mohenjo-daro Priesterkönig.jpeg#15",
    "search": "File:Mohenjo-daro Priesterkönig.jpeg"
   },
   {
@@ -2539,7 +2539,7 @@
    "visual_type": "ai_image",
    "shots": [
     {
-     "search": "File:Stamp seal and modern impression- unicorn and incense burner (?) MET DP23101 (cropped).jpg#70",
+     "search": "File:Stamp seal and modern impression- unicorn and incense burner (?) MET DP23101 (cropped).jpg#12",
      "pick": 1,
      "sources": [
       "wikimedia"
@@ -2547,7 +2547,7 @@
      "motion": "zoom_out"
     }
    ],
-   "visual": "real archive picture: File:Stamp seal and modern impression- unicorn and incense burner (?) MET DP23101 (cropped).jpg#70",
+   "visual": "real archive picture: File:Stamp seal and modern impression- unicorn and incense burner (?) MET DP23101 (cropped).jpg#12",
    "search": "Mohenjo-daro ruins",
    "callout": "$1 MILLION"
   },
