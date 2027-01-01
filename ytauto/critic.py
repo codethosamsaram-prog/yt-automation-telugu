@@ -124,14 +124,14 @@ def measure(props: dict, board: dict, qa: dict) -> tuple[dict, list[dict]]:
     first = content[0] if content else None
     b0_clip = bool(first and any(_vid(sh) for sh in first["shots"]))
     proof = next((round(t["start"], 1) for t in content
-                  if t["type"] == "document" or any(sh.get("inset") for sh in t["shots"])), None)
+                  if any(sh.get("inset") or not (sh.get("ai") or sh.get("punch") or _vid(sh)) for sh in t["shots"])), None)   # a real photo
     ch1 = next((round(t["start"], 1) for t in tl if t["type"] == "chapter"), None)
     m["T5"] = {"pass": b0_clip and proof is not None and proof <= 25 and (ch1 is None or ch1 >= 20),
                "beat0_clip": b0_clip, "proof_at_s": proof, "first_chapter_s": ch1}
     if not m["T5"]["pass"]:
         gaps.append(_gap("T5", "critical", "opening misses Promise+Proof+Path",
                          m["T5"], "beat 0 must be a hero clip that rendered (priority in kaggle clip worker); "
-                         "a document/inset before 0:25", "gpu_pull/kaggle_clips priority, CLAUDE.md opening rule"))
+                         "a real photo (alone or as inset) before 0:25", "gpu_pull/kaggle_clips priority, CLAUDE.md opening rule"))
 
     # T6 clips rendered
     vids = sum(1 for t in content for sh in t["shots"] if _vid(sh))
@@ -165,16 +165,17 @@ def measure(props: dict, board: dict, qa: dict) -> tuple[dict, list[dict]]:
         gaps.append(_gap("T7", "medium", f"real photos {rs:.0%} of shots (target 30-55%)", m["T7"],
                          "writer: pick more/fewer archive shots", "CLAUDE.md, research/build_*_board.py"))
 
-    # T8 graphics rhythm
+    # T8 graphics rhythm. Since 2027-01-01 (owner) there are no proof cards, which were most of the graphics: maps, lists and
+    # comparisons alone come about every 20 beats, so the longest run allowed went from 12 to 25. Not comparable with older videos.
     kinds = [t["type"] for t in content]
     gidx = [i for i, k in enumerate(kinds) if k in ("map", "document", "checklist", "split")]
     gaps_b = [b - a for a, b in zip(gidx, gidx[1:])]
     twins = [i for a, i in zip(gidx, gidx[1:]) if i - a == 1 and kinds[a] == kinds[i]]
     biggest = max([gidx[0]] + gaps_b + [len(kinds) - gidx[-1]]) if gidx else len(kinds)
-    m["T8"] = {"pass": bool(gidx) and biggest <= 12 and not twins, "graphics": len(gidx), "longest_gap_beats": biggest}
+    m["T8"] = {"pass": bool(gidx) and biggest <= 25 and not twins, "graphics": len(gidx), "longest_gap_beats": biggest}
     if not m["T8"]["pass"]:
         gaps.append(_gap("T8", "medium", f"{len(gidx)} graphic scenes, longest run without one {biggest} beats", m["T8"],
-                         "writer validation: a graphic every 5-9 beats", "ytauto/writer.py"))
+                         "writer: a map, checklist or split at least every 20 beats (never a proof card)", "ytauto/writer.py"))
 
     # T9 labels
     story = [t for t in content if t["type"] == "story"]

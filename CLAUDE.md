@@ -383,7 +383,11 @@ These categories are the owner's explicit choice and override FINDINGS.md's "for
 ## OWNER'S STANDING RULES (2026-11-30): every video, until he changes them
 
 - **Editing (owner 2026-12-28): no whoosh and no paper look.** No whoosh, rising swell or paper-slide sound, no page flip, no cream paper
-  sheet. Proof cards are dark with an amber accent and come in with a silent focus pull (`transitions.tsx` Focus, `fact_sheet.py`).
+  sheet. 
+- **No proof cards (owner 2027-01-01, robot video 5:29: "remove that kind of text editing with their sound effects").** No card with the source's
+  words, no highlighted line, no marker sound. Never write a `document` scene in a new script: give the line its own `shots` (an exact real photo or
+  an AI still). Old scripts still hold some; the render shows a closer view of the neighbouring picture there (`build._hold_pictures`).
+  Sources stay in `claims` and in the description.
 
 1. **Length: 10+ minutes, always.** 1,300-1,500 Telugu words (owner 2026-12-18: the Kiran AI voice reads ~1.95 words/s incl. cards, 969 words rendered only 8.3 min; the writer refuses under 1,250 and warns under 1,300), 95-150 beats, 5-7 chapters (the writer refuses less).
 2. **Full details of the subject.** Cover it completely: origin/legend, history, names and meanings, the people
@@ -631,11 +635,10 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
     నేనూ తెలుసుకుంటాను", "నమ్మడం కష్టమే... మీరే చూడండి", "భక్తుల నమ్మకాన్ని గౌరవిస్తూనే, ఒక చిన్న ప్రశ్న"). No boasting, no lecture, no "we will
     prove". Never again "ఇది కట్టుకథ కాదు": it stood in 9 of 13 scripts. The writer warns on both.
   - 0:05-0:15: the specific curiosity promise ("ఆ గుడి ఎలా నిలబడిందో... ఈ వీడియో చివర్లో తెలుస్తుంది").
-  - 0:15-0:25: credible PROOF on screen (a `document` scene with the verbatim source line, or a real archive `inset`),
+  - 0:15-0:25: credible PROOF on screen (a real archive photo as `inset`; never a proof card),
     then one line on the twist ahead.
-- **Proof by beat 3, graphics every 5-9 beats** (critic T5/T8, render 2026-12-16: proof at 30 s, one 35-beat gap): put the
-  `document` scene or a real `inset` in beats 1-3 (before ~18 s of narration), then a map/document/checklist/split at
-  least every 9 beats. `ytauto/writer.py` warns on both.
+- **Proof by beat 3, a graphic at least every 20 beats** (critic T5/T8; no proof cards since 2027-01-01): put a real photo
+  `inset` in beats 1-3 (before ~18 s of narration), then a map/checklist/split at least every 20 beats. `ytauto/writer.py` warns on both.
 - Body: 4–5 chapters that escalate. Each chapter OPENS on a mini-question ("కానీ అసలు ట్విస్ట్ ఇక్కడే...") and ENDS on a
   concrete payoff + the next cliffhanger, so the middle never sags. The biggest reveal comes at about 75%.
 - Ending: resolve the main question, leave one open mystery, one closing thought, then ONE identity-based subscribe
@@ -766,13 +769,13 @@ changing on screen every 2-3 s.
 *Plain photo beats* (no `shots`): a real archive photo for `search`/`pick`, with Depth-Anything parallax. Use them when
 the real photo IS the point.
 
-*Graphic scenes: set `scene` instead of shots. Use one every 5–7 beats, never two of the same type in a row.*
+*Graphic scenes: set `scene` instead of shots. Use one at least every 20 beats, never two of the same type in a row.*
 - `{"type": "map", "map": {"pins": [{"lonlat": [lon, lat], "label": "Kadena", "at": 0.3}], "routes": [{"from": [lon, lat],
   "to": [lon, lat], "at": 0.8, "color": "#38BDF8", "dashed": true}], "focus": [[lon, lat], [lon, lat]]}}`: real
   geography with great-circle routes. `at` is seconds from the scene start: time it to the words. Coordinates must be real.
   Get them with `python -m ytauto.geo "<place>, <district>, <state>"` (OpenStreetMap; India only unless `--world`). It
   prints the top 3 matches: CHECK the state/country in the name (a bare "Kedarnath Temple" matches Nepal and Gujarat).
-- `{"type": "document", "fact": {"title": ..., "source": "Wikipedia, '<page>' (CC BY-SA 4.0)", "headline": "<3-5 words>",
+- **NOT ANY MORE (owner 2027-01-01, no proof cards); kept only to read old scripts:** `{"type": "document", "fact": {"title": ..., "source": "Wikipedia, '<page>' (CC BY-SA 4.0)", "headline": "<3-5 words>",
   "paragraphs": ["<verbatim source sentences>", ...], "highlight": ["<the one sentence the line is about>"]}}`: a fact
   sheet with highlighter sweeps. Quote the source **verbatim**; this is the "here's the evidence" beat.
   **News clipping (2026-12-20, James Jani's "internet sequences"):** for the "why now" peg in beats 1-3, add

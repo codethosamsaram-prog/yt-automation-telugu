@@ -589,3 +589,8 @@ For the owner: Gandikota's second Short (30 Dec, 21:00) shows two titles on top 
 - Done today: 24 weak opening lines rewritten, real photos in every queued script, a line that asks people to share in their stories, free pictures kept for
   the next video.
 - Rejected: buying or trading subscribers (fake, YouTube punishes it); topics copied from liked Shorts (owner's rule).
+
+## 2027-01-01 evening: no proof cards (the owner's order, robot video 5:29)
+The dark card with the source's words, its highlighted line and the marker sound are gone from every video made from now on. The line shows a closer
+view of the picture before it and, when it is long, of the next one (`build._hold_pictures`). Do not bring the cards back to reach a score: critic T8
+now allows 25 beats between maps/lists, and T5 takes a real photo in the opening as proof. New scripts give each such line its own picture.

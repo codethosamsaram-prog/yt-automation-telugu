@@ -656,6 +656,45 @@ def _punch_ins(shots: list[dict], raw: dict, words: list[dict], frames: int, t_i
     return out
 
 
+HOLD_SCALE, HOLD_SPLIT_S = 1.28, 4.5
+
+
+def _hold_pictures(scenes: list[dict]) -> None:
+    """A line that had a proof card (owner 2027-01-01: those cards and their marker sound are gone) shows a closer view of the
+    picture before it; a long line changes halfway to a closer view of the next picture. A still goes before a clip's first
+    frame, and two such lines in a row never show the same picture."""
+    def pics(j: int, last: bool) -> dict | None:
+        if not 0 <= j < len(scenes) or scenes[j].get("hold"):
+            return None
+        sc = scenes[j]
+        sh = (sc.get("shots") or [{"photo": sc["photo"]} if sc.get("photo") else {}])[-1 if last else 0]
+        return sh if (sh.get("photo") or {}).get("src") else None
+
+    def view(sh: dict) -> dict:
+        ph = {k: v for k, v in sh["photo"].items() if not k.startswith("video") and k != "realVideo"}
+        return {"photo": ph, "punch": HOLD_SCALE if sh.get("punch") else PUNCH_SCALE, **({"ai": True} if sh.get("ai") else {})}
+
+    for i, sc in enumerate(scenes):
+        if not sc.get("hold"):
+            continue
+        before, after = pics(i - 1, True), pics(i + 1, False)
+        near = [p for p in (before, after) if p] or [p for d in range(2, len(scenes)) for p in (pics(i - d, True), pics(i + d, False)) if p][:1]
+        if not near:
+            raise LookupError("no picture in the whole video for a line without its own")
+        near.sort(key=lambda p: bool(p["photo"].get("video")))          # stable: the one before stays first
+        stills = [p for p in near if not p["photo"].get("video")]
+        two = len(stills) == 2 and stills[0]["photo"]["src"] != stills[1]["photo"]["src"] and not scenes[i + 1].get("reveal")
+        sc["shots"] = [{**view(near[0]), "from": 0}]
+        end = sc["durationInFrames"] - T
+        if end < HOLD_SPLIT_S * FPS:
+            continue
+        cut = min([round(w["t"] * FPS) - 2 for w in sc.get("words") or []] or [end // 2], key=lambda f: abs(f - end // 2))
+        if not 36 <= cut <= end - 36:
+            cut = end // 2
+        second = view(stills[1]) if two else {**view(near[0]), "punch": PUNCH_SCALE if sc["shots"][0]["punch"] == HOLD_SCALE else HOLD_SCALE}
+        sc["shots"].append({**second, "from": cut})
+
+
 def _take_gain(wav: Path, target: float = -19.0) -> float:
     """dB to bring a recorded take to `target` LUFS (before the studio compressor), capped at +30 dB."""
     err = subprocess.run([settings.binary("ffmpeg"), "-hide_banner", "-i", str(wav), "-af", "ebur128", "-f", "null", "-"],
@@ -760,7 +799,12 @@ def build(script_path: Path) -> Path:
         if raw.get("narration") and nxt.get("reveal") and nxt.get("narration"):
             breath += 0.45
         frames = t_in + math.ceil((dur + breath) * FPS) + T
-        if s["type"] == "story":
+        if s.get("hold"):
+            s["shots"] = []        # _hold_pictures fills it when every other picture is known
+            if raw.get("fact"):
+                credits.append({"title": raw["fact"]["title"], "author": "", "license": "", "provider": "text",
+                                "source_url": raw["fact"]["source"]})
+        elif s["type"] == "story":
             pauses = _pauses(PUBLIC / s["voice"]) if raw.get("take") and s.get("voice") else None
             s["shots"] = _story(raw, s.get("words", []), frames, t_in, base, used, credits, pauses)
             if pauses:
@@ -786,6 +830,7 @@ def build(script_path: Path) -> Path:
         scenes.append(s)
         print(f"[scene] {s['id']} {s['type']}: {s['durationInFrames'] / FPS:.1f}s")
     (RUN / "credits.json").write_text(json.dumps(credits, ensure_ascii=False, indent=1), encoding="utf-8")
+    _hold_pictures(scenes)
     # no text on a blank screen (owner 2026-12-19, like ThinkDeep's news cards): document and checklist scenes sit on
     # the nearest story picture (dimmed), not on a grid/desk; chapter cards show their chapter's first picture.
     def _pic(sc: dict) -> str | None:
