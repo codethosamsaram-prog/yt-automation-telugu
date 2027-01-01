@@ -10,10 +10,10 @@
   },
   "boards/queue/alien-planet-k2-18b.json": {
    "board_id": "alien-planet-k2-18b",
-   "done": 4,
+   "done": 7,
    "total": 7,
-   "pct": 57,
-   "ready": false
+   "pct": 100,
+   "ready": true
   },
   "boards/queue/alive-on-earth-dead-on-paper.json": {
    "board_id": "alive-on-earth-dead-on-paper",
