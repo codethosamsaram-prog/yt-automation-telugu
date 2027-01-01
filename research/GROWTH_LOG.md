@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-01 07:35 (the sand temple video would have shown foreign-looking desert film)
+- Found: viewers leave early (still watching at 0:30: 45-73%, goal 65%). In the Talakadu script, waiting to render, line 2 says "not in a desert, beside a river among green fields", yet five lines asked for stock film of sand dunes, desert wind or eucalyptus for the sand. A place that is not Talakadu looks wrong and can fail the picture check (the 1971 call lost a day that way).
+- Changed (boards/2026-12-31.json, beats 1, 10, 33, 42, 46, 96, 98): real Commons photos of Talakadu, looked at: the green river valley from above, a temple dug out of the sand, the dunes and eucalyptus beside it (CC BY-SA). Words and clips unchanged (6 of 6).
+- Will see: no "unrelated" picture on these lines in its checks. A mistake fix, too small to show in views.
+- Checked, no change: the overlapping-titles fault seen on a Gandikota Short is already fixed in the card code.
+
 ## 2027-01-01 05:19 (three coming space Shorts that a stranger could not follow)
 - Found: Shorts bring most followers (20 of 26 in 28 days). In the K2-18b script, the next space story after the dated ones, Shorts said "this planet" before any planet, "that's how it was found" and "those numbers", so a stranger could not tell what was meant.
 - Changed (boards/queue/alien-planet-k2-18b.json, beats 7, 21, 75, 108, both narration lines): each now says what it is about. Same facts, clips 4 of 7 kept, pictures unchanged, not voiced yet.
