@@ -674,6 +674,10 @@
    "24h": {
     "views": 1109,
     "age_h": 24
+   },
+   "48h": {
+    "views": 1119,
+    "age_h": 48
    }
   }
  },
@@ -821,7 +825,12 @@
   "title": "ఒకే దారి, ఒకే గేటు! | Gandikota Fort Secrets Telugu #Shorts",
   "short": true,
   "published": "2026-12-31T10:30:28Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 17,
+    "age_h": 24
+   }
+  }
  },
  "Sg4720Iwqu0": {
   "title": "చంద్రుడి నుంచి తిరిగొచ్చిన ఇస్రో వాహనం! | ISRO Brought It Back, Chandrayaan 3 Telugu #Shorts",
