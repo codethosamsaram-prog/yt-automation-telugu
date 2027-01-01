@@ -7,6 +7,10 @@
   "boards/2026-12-25.json": {
    "n": 2,
    "at": 1798348401.210526
+  },
+  "boards/2026-12-29.json": {
+   "n": 1,
+   "at": 1798779058.7140777
   }
  },
  "reported": [
@@ -32,8 +36,7 @@
   "modal:2026-12:0.8"
  ],
  "last_actions": [
-  "2026-12-31 12:15 IST learn: no lessons run today -> started one",
-  "2026-12-31 12:15 IST picks: today's topic mail was not sent -> started it"
+  "2027-01-01 10:21 IST render boards/2026-12-29.json (retry 1/2: no video, not held, no render running)"
  ],
  "publish": {
   "51633285701": 1,
