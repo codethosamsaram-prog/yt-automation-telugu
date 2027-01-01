@@ -1073,22 +1073,25 @@
    "chapter": 0,
    "search": "File:SLV-3-construction.jpg",
    "visual_type": "ai_image",
-   "visual": "document graphic scene",
+   "visual": "one Indian engineer seen from behind, looking up at a tall steel launch tower with a slim plain white rocket beside it",
    "reveal": true,
-   "scene": {
-    "type": "document",
-    "fact": {
-     "title": "ISRO: A Personal History, by R. Aravamudan",
-     "source": "https://dailyo.in/politics/slv-3-isro-apj-abdul-kalam-16388",
-     "headline": "AN ISRO ENGINEER WHO WAS THERE",
-     "paragraphs": [
-      "Bapiah quickly climbed the tower and gave the cable a hefty kick"
-     ],
-     "highlight": [
-      "a hefty kick"
-     ]
+   "shots": [
+    {
+     "still": {
+      "subject": "one Indian engineer seen from behind, looking up at a tall steel launch tower with a slim plain white rocket beside it",
+      "moment": "he watches from the ground as a tiny figure climbs the tower",
+      "people": "an Indian man of about forty, short black hair, a white half-sleeved shirt and grey trousers of 1979, a closed dark notebook in his hand, face not seen",
+      "setting": "a launch site on a flat sandy island on the Andhra coast: casuarina trees, a low concrete blockhouse",
+      "weather": "as in the setting, clear and natural",
+      "light": "hard morning sun from the side",
+      "camera": "low angle from behind his shoulder, 35 mm, the tower rising through the frame",
+      "grade": "natural colours, realistic documentary photograph, gentle contrast",
+      "details": "sweat on the shirt back, sand underfoot, thick cables on the ground",
+      "avoid": "any writing, letters, numbers, signs, English text, modern phones, plastic, magic glow, cartoon, gore, space shuttle, huge modern rocket, flags"
+     },
+     "motion": "zoom_in"
     }
-   }
+   ]
   },
   {
    "narration": "రాకెట్‌కి కట్టిన ఒక బరువైన కేబుల్ ఊడి రాలేదు. లాంచ్ ఆగిపోయింది.",

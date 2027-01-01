@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-01 19:49 (a zoomed repeat picture stood where the opening proof card was)
+- Found: people leave in the first 30 seconds (still watching at 0:30: 46-71%, goal 65%). Since the proof cards were removed today, the line at about 12-18 s in coming scripts only showed a closer view of the picture before it.
+- Changed (6 scripts: boards/2026-12-31, 2027-01-01, queue slv3, palace, mangalyaan, british): that line now has its own picture of what the words say (AI stills; K2-18b: a real Cambridge astronomy photo, looked at). Words and clips unchanged.
+- Will see: share still watching at 0:30 on these against earlier videos. One picture per video, so a hint only; check the new stills on the overview pages.
+- Rejected: changing the build (the owner's order stands), real photos for the other five (Wikimedia refused searches, "too many requests"). Still open: the same line in the later queued scripts, and boards/2026-12-30 (too close to its render).
+
 ## 2027-01-01 17:29 (AI pictures that ask for writing come out as nonsense letters)
 - Found: the last two checked videos each had one "broken" picture with fake letters (a phone dial, the backs of flight suits), and coming scripts asked for newspapers, name charts, calligraphy and chalk numbers.
 - Changed (still pictures without clips in boards/2026-12-30.json, 2026-12-31.json and queue/palace-treasure-on-the-run.json): the same scenes with closed books, tied palm leaves, plain paper rolls and lamps. Words, clips and clip prompts unchanged.

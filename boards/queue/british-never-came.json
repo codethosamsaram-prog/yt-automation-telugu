@@ -645,22 +645,24 @@
    "chapter": 0,
    "visual_type": "ai_image",
    "search": "File:The Nawab's artillery at Plassey.jpg",
-   "scene": {
-    "type": "document",
-    "fact": {
-     "title": "Battle of Plassey",
-     "source": "National Army Museum, London: https://www.nam.ac.uk/explore/battle-plassey",
-     "headline": "THE RAIN AT PLASSEY",
-     "paragraphs": [
-      "A heavy downpour of rain then interrupted proceedings.",
-      "The British artillerymen quickly covered their cannon and ammunition with tarpaulins. The enemy failed to do the same and their artillery was put out of action."
-     ],
-     "highlight": [
-      "The enemy failed to do the same and their artillery was put out of action."
-     ]
+   "visual": "two soldiers' wet hands and arms dragging a heavy dark waterproof cloth over an old bronze cannon on a wooden carriage in pouring rain",
+   "shots": [
+    {
+     "still": {
+      "subject": "two soldiers' wet hands and arms dragging a heavy dark waterproof cloth over an old bronze cannon on a wooden carriage in pouring rain",
+      "moment": "the cloth half over the barrel, the gunpowder kept dry just in time",
+      "people": "only hands and forearms of eighteenth-century soldiers in soaked red coat sleeves, no faces",
+      "setting": "a flat muddy field beside a mango grove in Bengal, June 1757",
+      "weather": "as in the setting, clear and natural",
+      "light": "grey monsoon daylight",
+      "camera": "close shot, 50 mm, low angle along the barrel",
+      "grade": "natural colours, realistic documentary photograph, gentle contrast",
+      "details": "heavy rain streaks, water running off the cloth, mud, wooden wheel spokes, small wooden powder casks under the cloth",
+      "avoid": "any writing, letters, numbers, signs, English text, modern phones, plastic, magic glow, cartoon, gore, modern tanks, plastic sheet, blue tarpaulin"
+     },
+     "motion": "zoom_in"
     }
-   },
-   "visual": "document graphic scene"
+   ]
   },
   {
    "narration": "తడిసిన మందుగుండు పేలలేదు... ఆ ఫిరంగులు మూగబోయాయి.",

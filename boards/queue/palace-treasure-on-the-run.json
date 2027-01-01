@@ -668,24 +668,24 @@
    "chapter": 0,
    "search": "File:Meridian Gate Beijing Pre 1900.jpg",
    "visual_type": "ai_image",
-   "visual": "document graphic scene",
-   "scene": {
-    "type": "document",
-    "fact": {
-     "title": "Journey to the South: How China Saved Its Most Precious Artifacts",
-     "source": "https://www.sixthtone.com/news/1006218",
-     "headline": "MARTIAL LAW",
-     "paragraphs": [
-      "At 8 that night, the road from Tiananmen Square through the Great Qing Gate to Zhengyangmen West Train Station was put under martial law."
-     ],
-     "highlight": [
-      "At 8 that night, the road from Tiananmen Square through the Great Qing Gate to Zhengyangmen West Train Station was put under martial law."
-     ],
-     "style": "news",
-     "outlet": "Sixth Tone",
-     "date": "2 Oct 2020"
+   "visual": "a long empty stone-paved city avenue at night with a few soldiers standing far apart along both sides, seen from behind",
+   "shots": [
+    {
+     "still": {
+      "subject": "a long empty stone-paved city avenue at night with a few soldiers standing far apart along both sides, seen from behind",
+      "moment": "the road to the railway station closed and silent before the carts arrive",
+      "people": "soldiers of 1933 China seen from behind as dark figures: padded grey winter uniforms, soft caps, long rifles on shoulders",
+      "setting": "old Beijing in winter: a tall grey city gate tower with curved tiled roofs at the far end of the avenue, bare trees",
+      "weather": "as in the setting, clear and natural",
+      "light": "a few dim lamps, cold blue night",
+      "camera": "eye-level wide shot, 35 mm, the avenue running to the gate",
+      "grade": "natural colours, realistic documentary photograph, gentle contrast",
+      "details": "frost on the paving stones, breath in the cold air",
+      "avoid": "any writing, letters, numbers, signs, English text, modern phones, plastic, magic glow, cartoon, gore, Japanese shrine gates, cars, neon light"
+     },
+     "motion": "zoom_in"
     }
-   }
+   ]
   },
   {
    "narration": "అప్పటి టైమ్ మేగజైన్ రాసింది, ఆ ఒక్క రాత్రే మూడు వేల పెట్టెలు వెళ్ళాయని.",
