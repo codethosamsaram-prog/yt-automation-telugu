@@ -1,84 +1,89 @@
 {
   "date": "20270101",
-  "started": "2027-01-01T10:30:14+05:30",
+  "started": "2027-01-01T11:23:20+05:30",
   "events": [
     {
-      "t": "2027-01-01T10:35:47+05:30",
+      "t": "2027-01-01T11:31:12+05:30",
       "step": "enhance",
-      "msg": "real photos: +5 second shots (wanted 10, 11 relevant Commons photos, 49 did not fit their line): b77, b109, b50, b56, b122"
+      "msg": "real photos: +5 second shots (wanted 10, 11 relevant Commons photos, 49 did not fit their line): b77, b92, b35, b69, b42"
     },
     {
-      "t": "2027-01-01T10:35:47+05:30",
+      "t": "2027-01-01T11:31:28+05:30",
       "step": "enhance",
-      "msg": "footage: +2 real video shots (had 8, want 10): b40 'Space', b47 'Escape'"
+      "msg": "footage: +2 real video shots (had 8, want 10): b35 'Gaganyaan', b40 'Space'"
     },
     {
-      "t": "2027-01-01T10:35:47+05:30",
+      "t": "2027-01-01T11:31:28+05:30",
       "step": "validate",
       "msg": "128 beats, 1400 words, visuals {'ai_video': 0, 'ai_image': 128, 'stock_video': 0}"
     },
     {
-      "t": "2027-01-01T10:35:47+05:30",
+      "t": "2027-01-01T11:31:28+05:30",
       "step": "validate",
       "msg": "warning: thinned 1 on-screen labels (target: 25-35% of story beats, never two beats in a row)"
     },
     {
-      "t": "2027-01-01T10:35:47+05:30",
+      "t": "2027-01-01T11:31:28+05:30",
       "step": "validate",
       "msg": "warning: beat 85: the photo 'Gaganyaan TV-D1 successfully secured on deck 04.jpg' is already in beat 74; name another photo or another close-up of it (#NN)"
     },
     {
-      "t": "2027-01-01T10:35:48+05:30",
+      "t": "2027-01-01T11:31:29+05:30",
       "step": "clips",
       "msg": "uploaded 0 first-frame images for image+text clips"
     },
     {
-      "t": "2027-01-01T10:35:50+05:30",
+      "t": "2027-01-01T11:31:31+05:30",
       "step": "clips",
       "msg": "posted 8 clip jobs for the college GPU (board vyommitra-first-gaganyaan)"
     },
     {
-      "t": "2027-01-01T10:35:51+05:30",
+      "t": "2027-01-01T11:31:31+05:30",
       "step": "clips",
       "msg": "college GPU: 8/8 clips ready after 0 min"
     },
     {
-      "t": "2027-01-01T10:37:04+05:30",
+      "t": "2027-01-01T11:31:42+05:30",
       "step": "clips",
-      "msg": "clip check: 1 broken clips replaced by their still: 873df4a716589f14 2/10 Parachutes and capsules multiply unnaturally; Capsules change shape and orientation inconsistently across fram"
+      "msg": "clip check: 1 broken clips replaced by their still: 873df4a716589f14 3/10 Parachutes multiply and morph erratically across frames; The scene morphs into multiple distinct parachute set"
     },
     {
-      "t": "2027-01-01T10:37:04+05:30",
+      "t": "2027-01-01T11:31:42+05:30",
       "step": "clips",
       "msg": "college GPU delivered 7/8 clips"
     },
     {
-      "t": "2027-01-01T10:38:21+05:30",
+      "t": "2027-01-01T11:33:25+05:30",
       "step": "scenes",
-      "msg": "beat 47: no footage for 'Escape': photo instead"
+      "msg": "beat 35: no footage for 'Gaganyaan': photo instead"
     },
     {
-      "t": "2027-01-01T10:38:49+05:30",
+      "t": "2027-01-01T11:34:29+05:30",
       "step": "scenes",
       "msg": "beat 70: ltx/owner: daily GPU quota used up; wan22/owner: daily GPU quota used up"
     },
     {
-      "t": "2027-01-01T10:39:18+05:30",
+      "t": "2027-01-01T11:35:11+05:30",
+      "step": "scenes",
+      "msg": "beat 110: no footage for 'sea waves': photo instead"
+    },
+    {
+      "t": "2027-01-01T11:35:19+05:30",
       "step": "voice",
       "msg": "narrator takes for 128/128 beats"
     },
     {
-      "t": "2027-01-01T10:39:18+05:30",
+      "t": "2027-01-01T11:35:19+05:30",
       "step": "motion",
-      "msg": "134 scenes: story=108, photo=0, map=1, document=13, checklist=6, split=0, chapter=6; AI shots {'generated': 0, 'cached': 145, 'failed': 0, 'providers': {}}; hero clips {'made': 7, 'cached': 0, 'failed': 1, 'by': {}}"
+      "msg": "134 scenes: story=108, photo=0, map=1, document=13, checklist=6, split=0, chapter=6; AI shots {'generated': 0, 'cached': 141, 'failed': 0, 'providers': {}}; hero clips {'made': 7, 'cached': 0, 'failed': 1, 'by': {}}"
     },
     {
-      "t": "2027-01-01T10:39:18+05:30",
+      "t": "2027-01-01T11:35:19+05:30",
       "step": "music",
       "msg": "library (frozen_star.wav), volume 0.15, duck 0.45"
     },
     {
-      "t": "2027-01-01T10:39:18+05:30",
+      "t": "2027-01-01T11:35:19+05:30",
       "step": "music",
       "msg": "acts: frozen_star@scene0 -> echoes_of_time@scene37 -> impact_prelude@scene107"
     }
@@ -88,7 +93,7 @@
   "title": "మనిషి కంటే ముందు రోబో ఎందుకు?! | Vyommitra Gaganyaan Robot Telugu",
   "errors": [
     {
-      "t": "2027-01-01T10:42:43+05:30",
+      "t": "2027-01-01T11:37:46+05:30",
       "step": "render",
       "error": "LookupError: no unused archive photo for 'File:LVM3 M4, Chandrayaan-3 - Launch vehicle lifting off from the Second Launch Pad (SLP) of SDSC-SHAR, Sriharikota (edit).jpg' or any of the board's other searches",
       "trace": "Traceback (most recent call last):\n  File \"~/work/yt-automation-telugu/yt-automation-telugu/ytauto/main.py\", line 148, in main\n    info = motion_engine.render(board, work, final, log)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"~/work/yt-automation-telugu/yt-automation-telugu/ytauto/motion_engine.py\", line 541, in render\n    props_path = mbuild.build(script_path)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"~/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/build.py\", line 756, in build\n    s[\"shots\"] = _story(raw, s.get(\"words\", []), frames, t_in, base, used, credits, pauses)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"~/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/build.py\", line 485, in _story\n    shot = {\"photo\": _photo_spec(spec, base, used, credits), \"from\": start}\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"~/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/build.py\", line 394, in _photo_spec\n    f = _photo_file(spec, base, used, credits)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"~/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/build.py\", line 103, in _photo_file\n    return _photo_file({k: v for k, v in spec.items() if k != \"pick\"}, base, used, credits)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"~/work/yt-automation-telugu/yt-automation-telugu/motion/pipeline/build.py\", line 145, in _photo_file\n    raise LookupError(f\"no unused archive photo for {query!r} or any of the board's other searches\") from None\nLookupError: no unused archive photo for 'File:LVM3 M4, Chandrayaan-3 - Launch vehicle lifting off from the Second Launch Pad (SLP) of SDSC-SHAR, Sriharikota (edit).jpg' or any of the board's other searches\n"
