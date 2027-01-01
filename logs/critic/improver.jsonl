@@ -139,3 +139,4 @@
 {"at": "20261231-2154", "branch": "improve/20270101-0321-publish-grow-topics", "result": "merged", "change": "Your next topic mails have twelve new true stories to choose from", "selfcheck_tail": ""}
 {"at": "20261231-2352", "branch": "improve/20270101-0519-publish-grow-clearer", "result": "merged", "change": "Shorts of the coming alien planet video now say what they are talking about, so a new viewer can follow them", "selfcheck_tail": ""}
 {"at": "20270101-0206", "branch": "improve/20270101-0735-publish-grow-sand", "result": "merged", "change": "The coming Talakadu sand temple video shows real photos of the place instead of desert film from elsewhere", "selfcheck_tail": ""}
+{"at": "20270101-0352", "branch": "improve/20270101-0935-publish-grow-repeats", "result": "merged", "change": "The robot video and later videos no longer show the same photo twice, so they are not stopped from uploading", "selfcheck_tail": ""}
