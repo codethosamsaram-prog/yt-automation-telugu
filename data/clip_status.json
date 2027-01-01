@@ -148,13 +148,6 @@
    "pct": 0,
    "ready": false
   },
-  "boards/2026-12-29.json": {
-   "board_id": "vyommitra-first-gaganyaan",
-   "done": 8,
-   "total": 8,
-   "pct": 100,
-   "ready": true
-  },
   "boards/2026-12-30.json": {
    "board_id": "lost-chandrayaan-1",
    "done": 8,
