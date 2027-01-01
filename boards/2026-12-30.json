@@ -895,7 +895,7 @@
    "narration": "అది పంపిన తరంగాలు, చీకట్లో తిరుగుతున్న ఏదో ఒక చిన్న వస్తువుకి తగిలి వెనక్కి వచ్చాయి.",
    "narration_roman": "Adhi pampina tharangaalu, cheekatlo thiruguthunna edho oka chinna vasthuvuki thagili venakki vachchaayi.",
    "chapter": 0,
-   "search": "File:Goldstone Antenna (radar-goldstone-16a070).jpg",
+   "search": "File:A 34-meter Antenna at Goldstone (PIA26719).png",
    "visual_type": "ai_image",
    "visual": "a small cube-shaped lunar orbiter wrapped in crinkled gold foil, one flat dark-blue solar panel on a short arm, one smal",
    "reveal": true,
@@ -916,7 +916,7 @@
      "motion": "pan_left"
     },
     {
-     "search": "File:Goldstone Antenna (radar-goldstone-16a070).jpg",
+     "search": "File:A 34-meter Antenna at Goldstone (PIA26719).png",
      "sources": [
       "wikimedia"
      ],
@@ -2491,7 +2491,7 @@
      "pick": 1
     },
     {
-     "search": "File:Chandrayaan1 Spacecraft Discovery Moon Water.jpg#30",
+     "search": "File:Water Detected at High Latitudes on the Moon.jpg#20",
      "sources": [
       "wikimedia"
      ],
@@ -2519,7 +2519,7 @@
      "pick": 1
     },
     {
-     "search": "File:Chandrayaan1 Spacecraft Discovery Moon Water.jpg#5",
+     "search": "File:Water Detected at High Latitudes on the Moon.jpg#45",
      "sources": [
       "wikimedia"
      ],
@@ -2991,12 +2991,12 @@
    "narration": "చంద్రుడి చుట్టూ తిరిగే చిన్న మెషిన్లని, భూమి మీద నుంచే రాడార్‌తో పట్టుకోగలమా?",
    "narration_roman": "Chandrudi chuttoo thirige chinna machine lani, bhoomi meedha nunche radar tho pattukogalamaa?",
    "chapter": 5,
-   "search": "File:Goldstone Antenna (radar-goldstone-16a070).jpg#45",
+   "search": "File:Goldstone Deep Space Communication Complex - GPN-2000-000506.jpg",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Goldstone Antenna (radar-goldstone-16a070).jpg#45",
    "shots": [
     {
-     "search": "File:Goldstone Antenna (radar-goldstone-16a070).jpg#45",
+     "search": "File:Goldstone Deep Space Communication Complex - GPN-2000-000506.jpg",
      "sources": [
       "wikimedia"
      ],
@@ -3190,7 +3190,7 @@
      "pick": 1
     },
     {
-     "search": "File:Goldstone Antenna (radar-goldstone-16a070).jpg#20",
+     "search": "File:Goldstone Deep Space Network - Deep Space Station 14.jpg",
      "sources": [
       "wikimedia"
      ],
@@ -3214,7 +3214,7 @@
     "type": "split",
     "split": {
      "left": {
-      "search": "File:Goldstone Antenna (radar-goldstone-16a070).jpg#30",
+      "search": "File:Goldstone Deep Space Network - Deep Space Station 14.jpg#20",
       "label": "GOLDSTONE 70 M: SENDS"
      },
      "right": {
@@ -3913,12 +3913,12 @@
    "narration": "కానీ ఒక్కటి మాత్రం పక్కా. ఆ మొదటి అడుగు లేకపోతే, తర్వాత వచ్చిన విక్రమ్ కథ లేదు. మరి తర్వాత మనం ఎక్కడికి వెళ్ళాం?",
    "narration_roman": "Kaani okkati maathram pakkaa. Aa modhati adugu lekapothe, tharvaatha vachchina Vikram katha ledhu. Mari tharvaatha manam ekkadiki vellaam?",
    "chapter": 6,
-   "search": "File:Chandryaan1modelatNSPD24TVM.jpg#40",
+   "search": "File:Chandryaan1modelatNSPD24TVM.jpg#5",
    "visual_type": "ai_image",
    "visual": "real archive picture: File:Chandryaan1modelatNSPD24TVM.jpg#40",
    "shots": [
     {
-     "search": "File:Chandryaan1modelatNSPD24TVM.jpg#40",
+     "search": "File:Chandryaan1modelatNSPD24TVM.jpg#5",
      "sources": [
       "wikimedia"
      ],

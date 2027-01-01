@@ -4,6 +4,11 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-01 11:55 (videos ran out of photos: close-ups were all the same picture)
+- Found: with the ISRO licence repaired, 11 shots of the robot video still had no photo. "#20", "#30", "#45" of a 3:2 or 16:9 photo gave one and the same cut, small photos (under 1,100 px wide) and panoramas were refused. The K2-18b video and two queued ones would have stopped too; about 75 shots in the queue would have shown another picture.
+- Changed: motion/pipeline/archive.py (real close-ups, small cuts framed, panoramas cut), build.py (a used photo first gives way to a close-up of itself), queue_gate.py (photos under 500 x 440 are sent back), new tools/photo_check.py, photos replaced in 8 scripts.
+- Will see: no more "no unused archive photo" stops, fewer wrong pictures in data/autopublish.json. Not yet proved by a finished render.
+
 ## 2027-01-01 11:35 (the robot video's render stopped: its own ISRO photos were not found)
 - Found: run 53090776381 (04:51 UTC) failed with "no unused archive photo": both stacking photos named for about 20 shots came back empty. They are ISRO's under GODL-India, and that licence was accepted only when the file name held a word like "ISRO" or "Gaganyaan". Before the no-repeat change this was hidden by other photos standing in.
 - Changed (motion/pipeline/archive.py, test in selfcheck.py): a file named exactly is accepted under GODL-India; other searches give the same results as before. Tried here: 35 of the script's 36 named photos resolve (one came back empty, likely the photo site's rate limit).
