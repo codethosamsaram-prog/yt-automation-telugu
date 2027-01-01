@@ -912,22 +912,25 @@
    "chapter": 0,
    "search": "File:Mars Orbiter Mission in cleanroom (2).jpg",
    "visual_type": "ai_image",
-   "visual": "document graphic scene",
+   "visual": "a dim spacecraft control room with rows of desks and dark glowing screens, engineers seen from behind leaning forward and waiting",
    "reveal": true,
-   "scene": {
-    "type": "document",
-    "fact": {
-     "title": "Mangalyaan enters Mars orbit",
-     "source": "Nature India: https://www.nature.com/articles/nindia.2014.127",
-     "headline": "WILL IT RESTART?",
-     "paragraphs": [
-      "However, there was still a question whether MOM's main engine — that had remained idle for nearly 10 months — would re-start to perform the crucial manoeuvre and slow down the spacecraft enough to be captured into Mars orbit."
-     ],
-     "highlight": [
-      "whether MOM's main engine — that had remained idle for nearly 10 months — would re-start"
-     ]
+   "shots": [
+    {
+     "still": {
+      "subject": "a dim spacecraft control room with rows of desks and dark glowing screens, engineers seen from behind leaning forward and waiting",
+      "moment": "the whole team holding still, not knowing whether the engine will wake",
+      "people": "Indian men and women engineers seen only from behind: shirts, cotton sarees, headsets",
+      "setting": "an Indian space control centre of 2014: long curved desk rows, one large wall screen showing only a plain red planet",
+      "weather": "as in the setting, clear and natural",
+      "light": "soft blue screen light, dark room",
+      "camera": "from the back of the room, 28 mm, heads in the foreground",
+      "grade": "natural colours, realistic documentary photograph, gentle contrast",
+      "details": "headset cables, paper cups, a red planet disc on the big screen",
+      "avoid": "any writing, letters, numbers, signs, English text, modern phones, plastic, magic glow, cartoon, gore, faces toward camera, American flags, science fiction holograms"
+     },
+     "motion": "zoom_in"
     }
-   }
+   ]
   },
   {
    "narration": "ఇప్పుడు అది మేలుకోకపోతే, మెషిన్ మార్స్ పక్క నుంచి దూసుకెళ్ళిపోతుంది. మళ్ళీ తిరిగి రాదు.",

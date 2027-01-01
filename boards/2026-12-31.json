@@ -734,24 +734,26 @@
    "chapter": 0,
    "search": "File:A temple buried in the sand, Talakadu.jpg",
    "visual_type": "ai_image",
-   "visual": "document graphic",
-   "scene": {
-    "type": "document",
-    "fact": {
-     "title": "Mysore Gazetteer, Vol. V (C. Hayavadana Rao, 1930), Talkad, p. 844",
-     "source": "https://archive.org/details/in.ernet.dli.2015.11584",
-     "headline": "MORE THAN THIRTY TEMPLES",
-     "paragraphs": [
-      "The old city of Talkad is completely buried beneath the hills of sand stretching for nearly a mile in length, only the tops of two pagodas being visible.",
-      "More than thirty temples, it is stated, are beneath the sand."
-     ],
-     "highlight": [
-      "More than thirty temples, it is stated, are beneath the sand."
-     ]
+   "visual": "the carved grey granite tops of several small South Indian temple towers poking out of wide smooth sand dunes, seen from a high viewpoint",
+   "shots": [
+    {
+     "still": {
+      "subject": "the carved grey granite tops of several small South Indian temple towers poking out of wide smooth sand dunes, seen from a high viewpoint",
+      "moment": "many buried temples showing only their highest stones, spread far across the sand",
+      "people": "no people visible",
+      "setting": "a river bank in southern Karnataka: pale dunes, dark green eucalyptus and coconut trees at the edge, a wide river far behind",
+      "weather": "as in the setting, clear and natural",
+      "light": "low warm evening sun, long shadows across the sand ripples",
+      "camera": "high wide shot, 28 mm, the tower tops spread from near to far",
+      "grade": "natural colours, realistic documentary photograph, gentle contrast",
+      "details": "wind ripples in the sand, weathered stone carving, dry grass tufts",
+      "avoid": "any writing, letters, numbers, signs, English text, modern phones, plastic, magic glow, cartoon, gore, desert without trees, Mughal domes, pyramids, Buddha statues"
+     },
+     "motion": "zoom_in",
+     "label": "30+ TEMPLES",
+     "label_te": "ఇసుక కింద గుళ్ళు"
     }
-   },
-   "callout": "30+",
-   "callout_sub": "గుళ్ళు ఇసుక కింద"
+   ]
   },
   {
    "narration": "ఊళ్ళో వాళ్ళు చెప్పే కారణం ఒక్కటే... ఒక రాణి పెట్టిన శాపం.",

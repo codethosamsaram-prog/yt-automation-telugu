@@ -886,24 +886,17 @@
    "narration": "కేంబ్రిడ్జ్ టీమ్ చెప్పిన మాట మీరే చూడండి. ఆ గ్యాస్ గుర్తులు, సౌర కుటుంబం బయట కనిపించాయి!",
    "narration_roman": "Cambridge team cheppina maata meere choodandi. Aa gas gurthulu, soura kutumbam bayata kanipinchaayi!",
    "chapter": 0,
-   "search": "File:Exoplanet K2-18 b (Illustration).jpg",
+   "search": "File:Institute of Astronomy, Cambridge 2026 33.jpg",
    "visual_type": "ai_image",
-   "visual": "document graphic scene",
+   "visual": "real archive picture: File:Institute of Astronomy, Cambridge 2026 33.jpg",
    "reveal": true,
-   "scene": {
-    "type": "document",
-    "fact": {
-     "title": "Strongest hints yet of biological activity outside the solar system",
-     "source": "https://www.cam.ac.uk/stories/strongest-hints-of-biological-activity",
-     "headline": "UNIVERSITY OF CAMBRIDGE",
-     "paragraphs": [
-      "Astronomers have detected the most promising signs yet of a possible biosignature outside the solar system, although they remain cautious."
-     ],
-     "highlight": [
-      "a possible biosignature outside the solar system"
-     ]
+   "shots": [
+    {
+     "search": "File:Institute of Astronomy, Cambridge 2026 33.jpg",
+     "pick": 1,
+     "motion": "zoom_in"
     }
-   }
+   ]
   },
   {
    "narration": "ఆ టీమ్ లీడర్ నిక్కు మధుసూదన్. మన వారణాసిలో ఇంజనీరింగ్ చదువుకున్న మనిషి.",
