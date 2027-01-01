@@ -1205,6 +1205,126 @@
    "offered": [
     "2027-01-01"
    ]
+  },
+  {
+   "id": "cells-that-never-died",
+   "kind": "body",
+   "title_en": "She died in 1951. Her cells are still alive today",
+   "title_te": "ఆమె 1951లో చనిపోయింది... ఆమె కణాలు ఇంకా బతికే ఉన్నాయి!",
+   "why": "Henrietta Lacks. Doctors kept her cells without asking her. They helped medicine everywhere, and her family learned of it only in the 1970s.",
+   "found": "A Sakshi TV podcast (about 26,000 views); other Telugu videos very small",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "golden-arm",
+   "kind": "body",
+   "title_en": "One man's blood helped protect millions of babies",
+   "title_te": "ఒక్కడి రక్తం... లక్షల మంది పిల్లల్ని కాపాడింది!",
+   "why": "James Harrison of Australia gave blood 1,173 times, because his blood held something rare that protects unborn babies.",
+   "found": "Only very small Telugu videos found (under 200 views)",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "boy-in-the-bubble",
+   "kind": "body",
+   "title_en": "The boy who lived 12 years without one human touch",
+   "title_te": "12 ఏళ్ళు... ఎవ్వరూ తాకని పిల్లాడు!",
+   "why": "David Vetter's body could not fight any germ, so he grew up inside a plastic bubble. What happened when they tried to free him?",
+   "found": "Only very small Telugu videos found (under 500 views)",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "woman-without-fear",
+   "kind": "body",
+   "title_en": "The woman who cannot feel fear",
+   "title_te": "ఆమెకి భయం అంటే ఏంటో తెలియదు!",
+   "why": "One small part of her brain is gone. Scientists tried snakes and haunted houses, and then found the one thing that did scare her.",
+   "found": "No Telugu video about her came up in the search",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "eighteen-years-in-airport",
+   "kind": "person",
+   "title_en": "The man who lived in an airport for 18 years",
+   "title_te": "18 ఏళ్ళు ఎయిర్‌పోర్ట్‌లోనే బతికాడు... ఎందుకు?",
+   "why": "Mehran Nasseri had no papers to go forward or back. When he was finally allowed to leave, he stayed.",
+   "found": "News clips in Telugu (up to about 56,000 views); the one story video found is very small",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "she-survived-titanic-and-sister",
+   "kind": "person",
+   "title_en": "She survived the Titanic. Then she boarded its sister ship",
+   "title_te": "టైటానిక్ నుంచి బతికింది... మళ్ళీ అలాంటి షిప్పే ఎక్కింది!",
+   "why": "Violet Jessop was on all three sister ships: one crashed, two sank, and she lived to be 83.",
+   "found": "Only very small Telugu videos found (under 400 views)",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "country-vanished-while-in-space",
+   "kind": "person",
+   "title_en": "He was in space when his country stopped existing",
+   "title_te": "అంతరిక్షంలో ఉండగానే... తన దేశం మాయమైంది!",
+   "why": "Sergei Krikalev went up from the Soviet Union in 1991. His return was delayed again and again, and he came down after 311 days.",
+   "found": "Only very small Telugu videos found (a few hundred views)",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "temple-crocodile-babiya",
+   "kind": "animal",
+   "title_en": "The temple crocodile that people fed rice by hand",
+   "title_te": "గుడి చెరువులో మొసలి... చేత్తో అన్నం పెట్టేవాళ్ళు!",
+   "why": "Babiya lived for decades in a Kerala temple lake. People say she never hurt anyone. After she died, another crocodile appeared there.",
+   "found": "News clips in Telugu (up to about 495,000 views, 55 seconds); no full story found",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "bear-who-was-a-soldier",
+   "kind": "animal",
+   "title_en": "The bear that was made a soldier in a real army",
+   "title_te": "ఈ ఎలుగుబంటి... నిజమైన ఆర్మీలో సోల్జర్!",
+   "why": "Polish soldiers raised a cub called Wojtek, took him to war with a rank of his own, and had to part from him at the end.",
+   "found": "Only very small Telugu videos found (under 1,500 views)",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "whale-nobody-answers",
+   "kind": "animal",
+   "title_en": "The whale that sings in a voice no other whale has",
+   "title_te": "ఈ తిమింగలం పాటకి... ఎవ్వరూ జవాబివ్వలేదా?",
+   "why": "First heard in 1989, followed by sound for years, never seen. Is it really alone? Scientists do not agree.",
+   "found": "One very small Telugu video found (13 views)",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "delhi-monkey-man",
+   "kind": "mystery",
+   "title_en": "The Monkey Man that kept Delhi awake in 2001",
+   "title_te": "2001... ఢిల్లీని నిద్రపోనివ్వని మంకీ మ్యాన్!",
+   "why": "Hundreds of calls to the police and real injuries, but nobody was ever caught. What did the investigation say?",
+   "found": "One Telugu video with about 60,000 views; the others very small",
+   "checked": "2027-01-01",
+   "offered": []
+  },
+  {
+   "id": "ship-with-nobody",
+   "kind": "mystery",
+   "title_en": "The ship was sailing. Nobody was on it",
+   "title_te": "షిప్ వెళ్తూనే ఉంది... లోపల ఒక్కరు కూడా లేరు!",
+   "why": "Mary Celeste, 1872. Food for six months was on board, the lifeboat was gone, and ten people were never found.",
+   "found": "Only small Telugu videos found (up to about 4,800 views)",
+   "checked": "2027-01-01",
+   "offered": []
   }
  ]
 }

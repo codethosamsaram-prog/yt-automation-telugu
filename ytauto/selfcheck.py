@@ -575,6 +575,10 @@ def main() -> int:
     _kinds = [x["kind"] for x in _pk.choose(_tk, set(), 6, {"a": 5, "b": -1})]
     if not _kinds.count("a") >= 3 or _kinds.count("b") > _kinds.count("c") or len(set(_kinds)) != 3:
         bad.append(f"picks.choose does not follow more / less like this: {_kinds}")
+    _many = [{"id": f"{k}{n}", "kind": k, "offered": []} for k in ("body", "person", "animal", "mystery", "secret", "whatif", "heist") for n in range(9)]
+    _got = [x["kind"] for x in _pk.choose(_many, set(), 12, {"secret": 5}, extra=_pk.CLICKS)]
+    if sum(k in _pk.CLICKS for k in _got) < 8 or not all(k in _got for k in (*_pk.CLICKS, "secret")):
+        bad.append(f"picks.choose: the mail is not mostly the kinds the owner asked for on 1 Jan 2027: {_got}")
     if not {f.stem for f in (settings.ROOT / "boards" / "queue").glob("*.json")} <= _pk.made():
         bad.append("picks.made does not see the scripts we have")
     _ph = _pk.mail_html({"topics": [{"title_en": "What <b>if</b>?", "why": "w", "found": "f"}]}, "https://x/pick.html?d=1&k=2", [])
