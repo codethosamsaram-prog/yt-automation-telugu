@@ -993,7 +993,7 @@
       "light": "one hanging bulb, deep shadows",
       "camera": "slow tracking view, 50 mm lens",
       "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
-      "details": "paper seal strips, chalk numbers on the wood",
+      "details": "paper seal strips, worn wood grain",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
      "motion": "zoom_out"
@@ -1296,15 +1296,15 @@
    "shots": [
     {
      "still": {
-      "subject": "a long wooden table with an open ledger and a brush pen beside a stack of empty crates",
-      "moment": "a hand writing a list in the ledger",
+      "subject": "a long wooden table with a closed cloth-bound ledger and a brush pen beside a stack of empty crates",
+      "moment": "a hand tying the ledger shut with string",
       "people": "one hand of a 1930s Chinese clerk in a dark cotton sleeve, no face visible",
       "setting": "a 1930s office inside an old Chinese palace hall",
       "weather": "cold dry winter air",
       "light": "warm lamp light",
       "camera": "high three-quarter angle, 28 mm lens",
       "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
-      "details": "an inkstone, a seal, paper labels",
+      "details": "an inkstone, a carved seal, a ball of string",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
      "motion": "pan_right"
@@ -1377,7 +1377,7 @@
    "shots": [
     {
      "still": {
-      "subject": "an old printed newspaper page lying on a wooden table beside a cup of tea",
+      "subject": "a steaming cup of tea and a pair of round spectacles on a wooden table by a window",
       "moment": "steam rising from the tea",
       "people": "no people visible",
       "setting": "a 1930s Beijing tea house table",
@@ -1385,7 +1385,7 @@
       "light": "soft window light",
       "camera": "tight close-up, 85 mm lens",
       "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
-      "details": "Chinese newsprint with unreadable columns, a pair of spectacles",
+      "details": "a folded plain cloth, cold morning light",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
      "motion": "zoom_out"
@@ -1538,15 +1538,15 @@
    "shots": [
     {
      "still": {
-      "subject": "a handwritten Chinese list on thin paper lying on top of the packed objects in an open crate",
-      "moment": "a second copy of the list in an open ledger beside it",
+      "subject": "a folded sheet of thin paper closed with a red wax seal lying on top of the packed objects in an open crate",
+      "moment": "a closed cloth-bound ledger beside it",
       "people": "no people visible",
       "setting": "a wooden bench in a palace hall",
       "weather": "cold dry winter air",
       "light": "warm lamp light",
       "camera": "high top-down shot, 35 mm lens",
       "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
-      "details": "brush calligraphy, a red seal, an inkstone",
+      "details": "a red seal, an inkstone, a brush",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
      "motion": "pan_right",
@@ -1633,7 +1633,7 @@
       "light": "pale winter morning light",
       "camera": "high wide shot, 24 mm lens",
       "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
-      "details": "chalk numbers on the crates, carts, ropes",
+      "details": "dust on the crates, carts, ropes",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
      "motion": "zoom_out"
@@ -1660,7 +1660,7 @@
       "light": "soft daylight",
       "camera": "medium shot, 50 mm lens",
       "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
-      "details": "paper seal strips, chalk numbers",
+      "details": "paper seal strips, dusty wood grain",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
      "motion": "pan_right",
@@ -1932,8 +1932,8 @@
    "shots": [
     {
      "still": {
-      "subject": "a desk piled with thick hand-bound ledgers beside stacked crates in a dim warehouse",
-      "moment": "a lamp lit over the open ledger",
+      "subject": "a desk piled with thick closed hand-bound ledgers beside stacked crates in a dim warehouse",
+      "moment": "a lamp lit beside the tied ledgers",
       "people": "no people visible",
       "setting": "a 1930s Shanghai brick warehouse with wooden beams",
       "weather": "cold dry winter air",
@@ -2241,7 +2241,7 @@
       "light": "soft daylight",
       "camera": "slow tracking view, 50 mm lens",
       "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
-      "details": "numbered crates, a swept floor, high windows",
+      "details": "plain crates, a swept floor, high windows",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
      "motion": "zoom_out"
@@ -3173,7 +3173,7 @@
       "light": "soft grey light",
       "camera": "wide shot, 24 mm lens",
       "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
-      "details": "wooden beams, stone floor, chalk numbers",
+      "details": "wooden beams, stone floor, dusty wood grain",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
      "motion": "zoom_out",
@@ -4021,7 +4021,7 @@
       "light": "soft daylight from high windows",
       "camera": "high wide shot, 28 mm lens",
       "grade": "slightly faded warm film look, soft grain, natural colours, realistic documentary photograph",
-      "details": "chalk numbers, ledgers, paper seals",
+      "details": "dusty wood grain, ledgers, paper seals",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
      "motion": "zoom_in"

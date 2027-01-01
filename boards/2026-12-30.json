@@ -1042,7 +1042,7 @@
    "shots": [
     {
      "still": {
-      "subject": "an old 2009 newspaper lying folded on a wooden table under a lamp, headline turned away from the camera",
+      "subject": "two empty steel tea glasses on a wooden table under a lamp, two chairs pushed back",
       "moment": "everyone heard the same thing",
       "people": "no people visible",
       "setting": "a small middle-class Indian living room in 2009",
@@ -1937,7 +1937,7 @@
    "shots": [
     {
      "still": {
-      "subject": "a row of small switches on an old control panel, all down except one",
+      "subject": "a row of small plain metal toggle switches on a bare steel plate, all down except one",
       "moment": "only one at a time",
       "people": "no people visible",
       "setting": "a small Indian satellite control room at night in 2009: rows of desks, old square monitors with plain green curves, a big dark wall screen",
@@ -2110,7 +2110,7 @@
       "light": "blue monitor glow and small warm desk lamps",
       "camera": "medium shot, 35 mm lens",
       "grade": "teal shadows, warm highlights, tense documentary look",
-      "details": "a wall clock in the dark, desk lamps",
+      "details": "desk lamps, an empty chair, soft green light on the desk",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
      "motion": "pan_left"
@@ -2301,7 +2301,7 @@
    "shots": [
     {
      "still": {
-      "subject": "a paper checklist on a clipboard with almost every line ticked, one pen resting on it",
+      "subject": "a row of small round indicator lamps on a bare steel plate, every one lit green except one",
       "moment": "almost every job done",
       "people": "no people visible",
       "setting": "a small Indian satellite control room at night in 2009: rows of desks, old square monitors with plain green curves, a big dark wall screen",
@@ -2309,7 +2309,7 @@
       "light": "blue monitor glow and small warm desk lamps",
       "camera": "top-down, 50 mm lens",
       "grade": "teal shadows, warm highlights, tense documentary look",
-      "details": "blue ink ticks, a paper clip, a steel desk",
+      "details": "worn steel, soft reflections, one dark lamp at the end",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
      "motion": "zoom_in"
@@ -2970,7 +2970,7 @@
     },
     {
      "still": {
-      "subject": "engineers seen from behind around a table with a printed map of the Moon's poles",
+      "subject": "engineers seen from behind around a table with a plain grey cratered model of the Moon",
       "moment": "an idea in a quiet room",
       "people": "engineers in their 30s-50s in casual shirts, seen only from behind, faces not visible",
       "setting": "a small American science office in 2016, whiteboard with plain curves",
@@ -3077,7 +3077,7 @@
       "light": "one tube light",
       "camera": "medium shot, 35 mm lens",
       "grade": "deep blue night with warm yellow lamp light, natural look",
-      "details": "steel vessels, a calendar on the wall",
+      "details": "steel vessels on a shelf, morning light from a small window",
       "avoid": "astronauts, faces, flames or smoke in vacuum, readable text, logos, flags, cartoon look, famous faces, magic glow, light beams, sparks, Buddha statues, aliens, extra solar panels"
      },
      "motion": "pan_right",

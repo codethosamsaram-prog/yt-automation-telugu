@@ -1098,7 +1098,7 @@
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "medium shot, 50 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
-      "details": "palm-leaf letters tied with thread, a seal ring",
+      "details": "tied bundles of palm leaves, a seal ring",
       "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
@@ -1593,15 +1593,15 @@
     },
     {
      "still": {
-      "subject": "an old open printed book with yellowed pages on a wooden desk, a brass lamp",
-      "moment": "a page being turned",
+      "subject": "an old closed book with a worn plain cloth cover on a wooden desk, a brass lamp",
+      "moment": "a hand resting on the cover",
       "people": "no people visible",
       "setting": "a seventeenth-century South Indian royal hall: carved wooden pillars, brass lamps, silk curtains, a low throne platform",
       "weather": "still air inside, dust floating in the light",
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "close shot, 50 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
-      "details": "a magnifying glass, ink stains",
+      "details": "a magnifying glass, ink stains on the wood",
       "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
@@ -3187,8 +3187,8 @@
    "shots": [
     {
      "still": {
-      "subject": "a palm-leaf manuscript with old Kannada letters open on a wooden stand, a brass lamp",
-      "moment": "the manuscript in the lamp light",
+      "subject": "a closed bundle of brown palm leaves tied with thread on a wooden stand, a brass lamp",
+      "moment": "the bundle in the lamp light",
       "people": "no people visible",
       "setting": "a seventeenth-century South Indian royal hall: carved wooden pillars, brass lamps, silk curtains, a low throne platform",
       "weather": "still air inside, dust floating in the light",
@@ -3476,14 +3476,14 @@
     {
      "still": {
       "subject": "an old bundle of palm-leaf manuscripts untied on a mat",
-      "moment": "one leaf lifted to the light",
+      "moment": "one plain brown leaf lifted to the light",
       "people": "no people visible",
       "setting": "a seventeenth-century South Indian royal hall: carved wooden pillars, brass lamps, silk curtains, a low throne platform",
       "weather": "still air inside, dust floating in the light",
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "close shot, 50 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
-      "details": "frayed thread, old Kannada letters, a lamp",
+      "details": "frayed thread, worn wooden covers, a lamp",
       "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
@@ -3654,7 +3654,7 @@
       "light": "low golden evening sun, long shadows",
       "camera": "close shot, 50 mm lens",
       "grade": "natural colours, warm earth tones, gentle contrast, realistic documentary photograph",
-      "details": "a field notebook, a map, eucalyptus shade",
+      "details": "a coil of rope, a water bottle, eucalyptus shade",
       "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"
@@ -4111,15 +4111,15 @@
    "shots": [
     {
      "still": {
-      "subject": "an old family tree chart drawn in ink on a long paper scroll on a wooden table",
-      "moment": "the scroll unrolled under a lamp",
+      "subject": "a long roll of old yellow paper tied with red thread on a wooden table",
+      "moment": "the roll lying closed under a lamp",
       "people": "no people visible",
       "setting": "a seventeenth-century South Indian royal hall: carved wooden pillars, brass lamps, silk curtains, a low throne platform",
       "weather": "still air inside, dust floating in the light",
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "top-down shot, 35 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
-      "details": "many names in boxes and lines, a brass paperweight",
+      "details": "a brass paperweight, soft dust, dark wood grain",
       "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in",
@@ -4139,15 +4139,15 @@
    "shots": [
     {
      "still": {
-      "subject": "a finger tracing lines on an old ink family tree chart",
-      "moment": "the finger stopping at a box",
+      "subject": "a finger resting on the knot of a red thread that ties an old paper roll",
+      "moment": "the finger stopping at the knot",
       "people": "one hand only",
       "setting": "a seventeenth-century South Indian royal hall: carved wooden pillars, brass lamps, silk curtains, a low throne platform",
       "weather": "still air inside, dust floating in the light",
       "light": "warm flickering oil-lamp light, deep shadows",
       "camera": "macro shot, 100 mm lens",
       "grade": "slightly faded warm film look, soft grain, realistic",
-      "details": "names, lines, a reading glass",
+      "details": "a reading glass beside the roll, dark wood, lamp light",
       "avoid": "English text, signs, Mughal domes, Thai or Chinese temples, Buddha statues, pots, jars, lids, face on the linga, standing Nandi, walking statues, magic glow, phones, plastic, cartoon, gore"
      },
      "motion": "zoom_in"

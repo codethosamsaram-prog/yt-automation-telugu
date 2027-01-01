@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-01 17:29 (AI pictures that ask for writing come out as nonsense letters)
+- Found: the last two checked videos each had one "broken" picture with fake letters (a phone dial, the backs of flight suits), and coming scripts asked for newspapers, name charts, calligraphy and chalk numbers.
+- Changed (still pictures without clips in boards/2026-12-30.json, 2026-12-31.json and queue/palace-treasure-on-the-run.json): the same scenes with closed books, tied palm leaves, plain paper rolls and lamps. Words, clips and clip prompts unchanged.
+- Will see: fewer "garbled writing" notes under wrong_pictures in data/autopublish.json for these three. A mistake fix, too small to show in views.
+- Rejected: a general change in ytauto/prompts.py (it can change the ids of clips already made; "no text" is already in every prompt and is ignored). Still open: the same habit in the other queued scripts.
+
 ## 2027-01-01 11:55 (videos ran out of photos: close-ups were all the same picture)
 - Found: with the ISRO licence repaired, 11 shots of the robot video still had no photo. "#20", "#30", "#45" of a 3:2 or 16:9 photo gave one and the same cut, small photos (under 1,100 px wide) and panoramas were refused. The K2-18b video and two queued ones would have stopped too; about 75 shots in the queue would have shown another picture.
 - Changed: motion/pipeline/archive.py (real close-ups, small cuts framed, panoramas cut), build.py (a used photo first gives way to a close-up of itself), queue_gate.py (photos under 500 x 440 are sent back), new tools/photo_check.py, photos replaced in 8 scripts.
