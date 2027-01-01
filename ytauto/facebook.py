@@ -12,6 +12,9 @@ Only Shorts that are already PUBLIC on YouTube (the owner's "Yes, publish" stays
 one per hourly run, 07-23 IST, the extra Shorts too (owner: "do more than 8 and post on both facebook and youtube"). Facebook allows 30 a day.
 Owner 2026-12-29 ("do it"): also our most watched older Shorts, one a day, on top of the 4: data/facebook_best.json, in its order
 (cut again with correct letters by recut.yml).
+Owner 2027-01-02 ("yes do it"), test for 4 days (TEST_DAYS): 6 Reels a day in all, spread over 14-22 IST, because 15 of 18 Reels posted before
+13:15 since 30 December got only 4-32 views and 1 of 15 after 14:00. YouTube stays at 10 a day. After the test the old rule returns by itself.
+For good: ISRO and India's own achievements go first (the two hits, 65K and 29K views), and the text asks to follow the Page.
 Every Reel carries Facebook's own "made with AI" mark.
 """
 
@@ -19,10 +22,11 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from . import settings
@@ -32,12 +36,20 @@ STATE = settings.ROOT / "data" / "facebook.json"
 BEST = settings.ROOT / "data" / "facebook_best.json"
 REPO = os.getenv("GITHUB_REPOSITORY", "codethosamsaram-prog/yt-automation-telugu")
 PER_DAY, GAP_H, HOURS = 10, 0.75, range(7, 23)
+TEST_DAYS = (date(2027, 1, 2), date(2027, 1, 5))   # first and last day
+TEST_PER_DAY, TEST_HOURS, TEST_STEP_MIN = 6, range(14, 22), 80   # the older hit counts too; Reel n not before 14:00 + n x 80 minutes
+INDIA = re.compile(r"chandrayaan|gaganyaan|vyommitra|\bisro|matsya 6000|mangalyaan|aditya.?l1|shubhanshu|\bindia(?:ns?)?\b|చంద్రయాన్|గగన్.?యాన్|ఇస్రో|ఇండియా|భారత్", re.I)
+
+
+def india_first(items) -> list[dict]:
+    """ISRO and India's own achievements before the rest; otherwise the order stays."""
+    return sorted(items, key=lambda f: not INDIA.search(f.get("title", "")))
 
 
 def text(title: str, full_url: str) -> str:
     te = title.replace("#Shorts", "").split("|")[0].strip()
     en = title.replace("#Shorts", "").split("|")[1].strip() if "|" in title else ""
-    return f"{te}\n{en}\n\nపూర్తి కథ YouTube లో, ఛానెల్: TeluguDiscoverX\nFull story on YouTube, channel: TeluguDiscoverX\n{full_url}\n\n🔔 ఇలాంటి కథలు ఇంకా కావాలంటే, YouTube లో సబ్‌స్క్రైబ్ చేసుకోండి\nSubscribe on YouTube for more stories like this\n\n#Telugu #TeluguStories #TeluguFacts".replace("\n\n\n", "\n\n")
+    return f"{te}\n{en}\n\n👍 ఇలాంటి కథలు రోజూ చూడాలంటే ఈ పేజీని ఫాలో అవ్వండి\nFollow this Page for a new story every day\n\nపూర్తి కథ YouTube లో, ఛానెల్: TeluguDiscoverX\nFull story on YouTube, channel: TeluguDiscoverX\n{full_url}\n\n🔔 ఇలాంటి కథలు ఇంకా కావాలంటే, YouTube లో సబ్‌స్క్రైబ్ చేసుకోండి\nSubscribe on YouTube for more stories like this\n\n#Telugu #TeluguStories #TeluguFacts".replace("\n\n\n", "\n\n")
 
 
 def pick(files: list[dict], public: set[str], state: dict, now: datetime, best: list[dict] = ()) -> dict | None:
@@ -47,7 +59,13 @@ def pick(files: list[dict], public: set[str], state: dict, now: datetime, best: 
     times = [datetime.fromisoformat(p["at"]) for p in posted.values()]
     hits = {b["video_id"] for b in best}
     today = [k for k, p in posted.items() if datetime.fromisoformat(p["at"]).date() == now.date()]
-    if now.hour not in HOURS or (times and now - max(times) < timedelta(hours=GAP_H)):
+    files, best = india_first(files), india_first(best)
+    test = TEST_DAYS[0] <= now.date() <= TEST_DAYS[1]
+    if test:
+        opens = now.replace(hour=TEST_HOURS[0], minute=0, second=0, microsecond=0) + timedelta(minutes=TEST_STEP_MIN * len(today))
+        if len(today) >= TEST_PER_DAY or now < opens:
+            return None
+    if now.hour not in (TEST_HOURS if test else HOURS) or (times and now - max(times) < timedelta(hours=GAP_H)):
         return None
     if not hits & set(today):
         hit = next((b for b in best if b["video_id"] in public and b["video_id"] not in posted), None)

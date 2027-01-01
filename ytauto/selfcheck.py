@@ -663,6 +663,18 @@ def main() -> int:
            facebook.pick(fs, pub, P(*four, ("h1", 12)), n0, hits), facebook.pick(fs, pub, P(("h1", 0.5)), n0, hits), facebook.pick(fs, {"x"}, P(), n0, hits)]
     if [g and g["video_id"] for g in got] != ["h1", "x", "h2", "h1", "x", None, None, "x"]:
         bad.append("facebook.pick: the daily older hit breaks the rules")
+    t0, day = datetime(2027, 1, 3, tzinfo=settings.TZ), {"posted": {}}   # the 4-day test: 6 a day, 14-22 IST, spread out, India first
+    many = [{"video_id": f"n{k}", "title": "Voyager 1"} for k in range(9)] + [{"video_id": "i", "title": "How ISRO Won"}]
+    for m in range(0, 24 * 60, 55):
+        t = t0 + timedelta(minutes=m)
+        g = facebook.pick(many, {f["video_id"] for f in many}, day, t)
+        if g:
+            day["posted"][g["video_id"]] = {"at": t.isoformat()}
+    at = [datetime.fromisoformat(v["at"]) for v in day["posted"].values()]
+    if len(at) != 6 or next(iter(day["posted"])) != "i" or at[0].hour != 14 or at[-1].hour > 21 or min(b - a for a, b in zip(at, at[1:])) < timedelta(minutes=50):
+        bad.append("facebook.pick: the afternoon test breaks its rules")
+    if facebook.pick(many, {"n0"}, {}, t0.replace(day=6, hour=9)) is None or "Follow this Page" not in facebook.text("క | A #Shorts", "https://youtu.be/x"):
+        bad.append("facebook: the old rule does not return after the test, or the follow line is missing")
     from ytauto import extra   # extra Shorts: found by their words, six hours a day that the daily Shorts never use
     _o = {"x": ["నమ్మడం కష్టమే... రండి, కలిసి చూద్దాం."]}
     if len(writer.same_opening(["ఒక రాజు కథ.", "నమ్మడం కష్టమే. కొత్త మాట ఇది."], _o)) != 1 or writer.same_opening(["ఒక రాజు కథ ఇది.", "రండి."], _o):
