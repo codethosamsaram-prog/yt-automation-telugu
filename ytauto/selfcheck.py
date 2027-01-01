@@ -388,6 +388,18 @@ def main() -> int:
     finally:
         _pb.archive.search, _pb.archive.full, _pb.archive.mark, _pb.archive.is_used = _s0, _f0, _m0, _u0
         _pb.archive.fetch = _f1
+    # owner 2027-01-01: no proof cards and no marker sound; the line shows a closer view of the pictures around it
+    _ph = lambda n, **k: {"type": "story", "durationInFrames": 120, "shots": [{"photo": {"src": n, **k}, "from": 0}]}  # noqa: E731
+    _hd = lambda d: {"type": "story", "hold": True, "durationInFrames": d, "shots": [], "words": []}  # noqa: E731
+    _hs = [_ph("a"), _hd(200), _ph("b"), _hd(90), _hd(90), _ph("c", video="c.mp4", videoSeconds=4), _hd(90), {"type": "chapter", "durationInFrames": 60}]
+    _pb._hold_pictures(_hs)
+    _seen = [[sh["photo"]["src"] for sh in s["shots"]] for s in _hs if s.get("hold")]
+    if _seen != [["a", "b"], ["b"], ["c"], ["c"]] or any("video" in sh["photo"] or not sh.get("punch") for s in _hs if s.get("hold") for sh in s["shots"]):
+        bad.append(f"build._hold_pictures: a line without its proof card gets a wrong picture or restarts a clip: {_seen}")
+    from . import motion_engine as _me9
+    import inspect as _in9
+    if "evidence_scenes" in _in9.getsource(__import__("ytauto.enhance", fromlist=["x"])) or '"hold": True' not in _in9.getsource(_me9.to_script):
+        bad.append("motion_engine: proof cards are back (owner 2027-01-01: none)")
     # 2027-01-01 robot video: "#20", "#30" and "#45" of a 3:2 photo were one picture, and ISRO photos without "ISRO" in their name
     # were refused, so the render ran out of photos
     from PIL import Image as _I2

@@ -228,8 +228,11 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
             spec = dict(b["scene"])
             kind = spec.pop("type")
             scene = {"type": kind, **base, "background": spec.pop("background", "grid")}
-            if kind == "document" and "fact" in spec:
-                scene["fact"] = spec.pop("fact")
+            if kind == "document":   # owner 2027-01-01: no proof card, no marker sound; build._hold_pictures gives the line a picture
+                scene = {"type": "story", **base, "shots": [], "hold": True}
+                if "fact" in spec:
+                    scene["fact"] = spec.pop("fact")     # its source is still credited in the description
+                spec.pop("document", None)
             if kind in spec:
                 scene[kind] = spec.pop(kind)
         else:
@@ -249,7 +252,7 @@ def to_script(board: dict[str, Any], work: Path, log) -> tuple[dict, list[dict]]
         take = human_voice.take_for(board, i)
         if take:
             scene["take"] = str(take)
-        scene["transitionIn"] = _transition(len(scenes), scene, scenes[-1] if scenes else None)
+        scene["transitionIn"] = "cut" if scene.get("hold") else _transition(len(scenes), scene, scenes[-1] if scenes else None)
         scenes.append(scene)
     st = human_voice.status(board)
     if settings.CFG["audio"].get("require_human_voice") and st.count("ok") < len(st):
@@ -286,7 +289,7 @@ def _thumb_echo(scenes: list[dict], board: dict, log=None) -> None:
     sees no sign of the thumbnail in the first seconds leaves."""
     from .editor import split_thumb_text
     payoff = split_thumb_text(board.get("thumbnail_text") or "")[1].strip()
-    first = next((s for s in scenes if s["type"] == "story"), None)
+    first = next((s for s in scenes if s["type"] == "story" and s["shots"]), None)
     if not payoff or not first or scenes.index(first) > 1 or len(payoff) > 24:
         return
     shot = first["shots"][0]

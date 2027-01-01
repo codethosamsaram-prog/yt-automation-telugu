@@ -874,23 +874,23 @@ def pacing_problems(sb: "Storyboard") -> list[str]:
     out: list[str] = []
     t = 0.0
     for i, b in enumerate(sb.beats):
-        if b.scene and b.scene.get("type") == "document" or any(sh.inset for sh in b.shots):
+        if any(sh.inset for sh in b.shots):      # a proof card is not drawn any more (owner 2027-01-01)
             if t > 18:
-                out.append(f"beat {i}: first proof scene (document/inset) starts at ~{t:.0f} s; it must start "
+                out.append(f"beat {i}: first proof (a real-photo inset) starts at ~{t:.0f} s; it must start "
                            "before ~18 s (beat 1-3) so it lands before 0:25")
             break
         t += len(b.narration.split()) / 1.56 + 0.4
     else:
-        out.append("no proof scene (a 'document' scene or a real-photo 'inset') in the opening")
+        out.append("no real-photo 'inset' in the opening (enhance.proof_inset adds one when it finds a photo)")
     gap = 0
     for i, b in enumerate(sb.beats):
-        if b.scene and b.scene.get("type") in ("map", "document", "checklist", "split"):
+        if b.scene and b.scene.get("type") in ("map", "checklist", "split"):
             gap = 0
         else:
             gap += 1
-            if gap > 9:
-                out.append(f"beat {i}: {gap} beats in a row without a graphic scene (map/document/checklist/split); "
-                           "add one every 5-9 beats")
+            if gap > 20:
+                out.append(f"beat {i}: {gap} beats in a row without a graphic scene (map/checklist/split); "
+                           "add one at least every 20 beats")
                 break
     return out
 
