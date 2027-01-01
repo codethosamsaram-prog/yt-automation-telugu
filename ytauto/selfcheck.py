@@ -396,12 +396,13 @@ def main() -> int:
     if len({c.tobytes() for c in _cuts2}) != 4 or any(abs(c.width / c.height - 16 / 9) > 0.02 for c in _cuts2):
         bad.append("archive._frame: two close-ups of a photo are the same picture, or not 16:9")
     _g0 = _pb.archive._get
-    try:
-        _pg = {"title": "File:TV-D1 x.jpg", "imageinfo": [{"mime": "image/jpeg", "url": "u", "width": 5472, "height": 3648,
-               "extmetadata": {"LicenseShortName": {"value": "GODL-India"}}}]}
-        _pb.archive._get = lambda *a, **k: type("R", (), {"json": lambda self: {"query": {"pages": {"1": _pg}}}})()
-        if not _pb.archive.wikimedia("File:TV-D1 x.jpg", 1) or _pb.archive.wikimedia("village well", 1):
-            bad.append("archive.wikimedia: a named ISRO photo is refused, or GODL is let into every search")
+    try:   # 2027-01-01: an ISRO photo named exactly is found although its file name names no ISRO mission
+        _lic = {"mime": "image/jpeg", "url": "u", "width": 5472, "height": 3648,
+                "extmetadata": {"LicenseShortName": {"value": "GODL-India"}}}
+        _pb.archive._get = lambda url, **k: type("R", (), {"json": lambda self: {"query": {"pages": {"1": {
+            "title": "File:TV-D1 mission stacking operations 01.jpg", "imageinfo": [_lic]}}}}})()
+        if not _pb.archive.wikimedia("File:TV-D1 mission stacking operations 01.jpg", 1) or _pb.archive.wikimedia("stacking operations", 1):
+            bad.append("archive.wikimedia: GODL-India is for files named exactly and ISRO searches")
     finally:
         _pb.archive._get = _g0
     from ytauto import learn as _ln, queue_gate as _qg, thumb_v3 as _tv

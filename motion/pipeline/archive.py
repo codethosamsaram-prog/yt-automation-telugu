@@ -39,7 +39,8 @@ UA = {"User-Agent": settings.USER_AGENT}
 MIN_W, MIN_H = 1100, 600
 OK_LICENSES = ("public domain", "pd", "cc0", "cc by", "cc-by", "no restrictions", "by", "by-sa")
 # ISRO's own photos on Commons are GODL-India (free reuse with credit, commercial too) and mostly WebP. Both were dropped, so
-# "Vikram lander" returned other Moon pictures (2026-12-22). Only for ISRO searches: elsewhere it would shift boards' `pick`s.
+# "Vikram lander" returned other Moon pictures (2026-12-22). Only for ISRO searches and files named exactly: in other
+# searches it would shift boards' `pick`s.
 ISRO_QUERY = re.compile(r"chandrayaan|vikram lander|pragyan|lvm3|gslv|pslv|isro|aditya-l1|gaganyaan|samudrayaan|sriharikota", re.I)
 
 
@@ -128,8 +129,8 @@ def wikimedia(query: str, n: int) -> list[dict]:
         meta = ii.get("extmetadata", {})
         lic = _clean(meta.get("LicenseShortName", {}).get("value", ""))
         low = lic.lower()
-        # a named file is one the writer looked at, and has no `pick` order to shift: ISRO's "TV-D1 mission stacking" photos
-        # were refused because their name lacks these words, and the robot video ran out of pictures (2027-01-01)
+        # a file named exactly keeps ISRO's licence whatever its name says (2027-01-01: "TV-D1 mission stacking operations"
+        # has neither "ISRO" nor "Gaganyaan" in it, came back empty, and the robot video ran out of photos)
         isro = exact(query) or bool(ISRO_QUERY.search(query))
         if ii.get("mime") not in ("image/jpeg", "image/png") and not (isro and ii.get("mime") == "image/webp"):
             continue
