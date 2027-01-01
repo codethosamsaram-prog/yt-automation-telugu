@@ -235,6 +235,7 @@
    ],
    "status": "disputed",
    "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4520582/fullTextXML",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4520582/",
     "https://www.bl.uk/stories/blogs/posts/britains-first-nose-job"
    ],
@@ -3787,8 +3788,8 @@
    "seed_beat": 105
   },
   {
-   "narration": "కంపెనీ ఈ బట్టని, లండన్ నుంచి యూరప్, ఆఫ్రికా, అమెరికా దాకా అమ్మింది.",
-   "narration_roman": "Company ee battani, London nunchi Europe, Africa, America dhaakaa ammindhi.",
+   "narration": "ఈస్ట్ ఇండియా కంపెనీ ఈ బట్టని, లండన్ నుంచి యూరప్, ఆఫ్రికా, అమెరికా దాకా అమ్మింది.",
+   "narration_roman": "East India Company ee battani, London nunchi Europe, Africa, America dhaakaa ammindhi.",
    "chapter": 5,
    "search": "File:Chintz_Panel_(India),_18th_century_(CH_18481755).jpg",
    "visual_type": "ai_image",
@@ -3918,29 +3919,22 @@
    "narration": "అయినా జనం మన బట్టలే కొన్నారు. దాంతో, వీధుల్లో గొడవలు మొదలయ్యాయి.",
    "narration_roman": "Ayinaa janam mana battale konnaaru. Dhaamtho, veedhullo godavalu modhalayyaayi.",
    "chapter": 5,
-   "search": "File:Chintz_dresses,_Victoria_&_Albert_Museum,_London_-_DSCF0380.JPG#45",
+   "search": "File:Chintz_dresses,_Victoria_&_Albert_Museum,_London_-_DSCF0380.JPG",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Spinning_and_carding_wool_-_The_costume_of_Yorkshire_(1814),_plate_XXIX,_opposite_69_-_BL.jpg",
-   "shots": [
-    {
-     "footage": "london street",
-     "search": "File:Spinning_and_carding_wool_-_The_costume_of_Yorkshire_(1814),_plate_XXIX,_opposite_69_-_BL.jpg#15",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "pan_left",
-     "footage_pick": 1,
-     "pick": 1
-    },
-    {
-     "search": "File:Chintz_dresses,_Victoria_&_Albert_Museum,_London_-_DSCF0380.JPG#45",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in",
-     "pick": 1
+   "visual": "split graphic scene",
+   "scene": {
+    "type": "split",
+    "split": {
+     "left": {
+      "search": "File:Chintz_fragment_with_tulips_and_insects.JPG#15",
+      "label": "INDIAN COTTON"
+     },
+     "right": {
+      "search": "File:Spinning_and_carding_wool_-_The_costume_of_Yorkshire_(1814),_plate_XXIX,_opposite_69_-_BL.jpg#15",
+      "label": "ENGLISH WOOL"
+     }
     }
-   ],
+   },
    "seed_beat": 111
   },
   {
@@ -3964,7 +3958,7 @@
       "details": "flowered cotton scrap, cobbles, mud, fog, shop shutters",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_right",
+     "motion": "pan_left",
      "label": "CALICO RIOTS",
      "label_te": "బట్ట గొడవలు"
     }
@@ -3992,7 +3986,7 @@
       "details": "red wax, parchment, a gold ring, candle",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "label": "23 MARCH 1721"
     }
    ],
@@ -4012,7 +4006,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -4034,12 +4028,12 @@
       "setting": "a harbour town in British North America around 1730",
       "weather": "cold grey morning",
       "light": "flat overcast light",
-      "camera": "tight close-up, 85 mm lens, shallow depth of field",
+      "camera": "wide establishing shot, 24 mm lens, low angle",
       "grade": "muted natural colours, realistic documentary photograph, soft grain",
       "details": "wooden shutters, flowered cotton bolts, barrels, a muddy street",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
    "seed_beat": 115
@@ -4057,7 +4051,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
@@ -4076,7 +4070,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
@@ -4098,12 +4092,12 @@
       "setting": "a cotton-painting workshop on the Coromandel coast of south India around 1700, long white cloths drying on bamboo poles by a river",
       "weather": "bright breezy day",
       "light": "clear daylight",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "natural colours, realistic documentary photograph",
       "details": "bales, bright cotton, wooden scales, awnings",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_left",
+     "motion": "pan_right",
      "label": "IMAGINED",
      "label_te": "ఊహ"
     }
@@ -4123,16 +4117,16 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     },
     {
      "footage": "cotton weaving",
-     "search": "File:Chintz_fragment_with_tulips_and_insects.JPG#15",
+     "search": "File:Chintz_fragment_with_tulips_and_insects.JPG#30",
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "footage_pick": 1,
      "pick": 1
     }
@@ -4160,7 +4154,7 @@
       "details": "candle, a closed book, spectacles, rain drops on the glass",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 120
@@ -4181,12 +4175,12 @@
       "setting": "a village on the Deccan plateau in south India around 1790, mud-brick houses with tiled roofs, tamarind trees, dry red earth",
       "weather": "clear dry afternoon",
       "light": "warm low evening sun",
-      "camera": "slow tracking view, 50 mm lens, subject on the left third",
+      "camera": "tight close-up, 85 mm lens, shallow depth of field",
       "grade": "natural colours, realistic documentary photograph, gentle contrast",
       "details": "chisels, a small hammer, a brass lamp, wood shavings",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 121
@@ -4204,7 +4198,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     },
     {
@@ -4212,7 +4206,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
@@ -4254,7 +4248,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "footage_pick": 1,
      "pick": 1
     }
@@ -4277,12 +4271,12 @@
       "setting": "Jaipur in Rajasthan around 1730, pink and ochre stone buildings, wide straight streets, city wall and gates, Aravalli hills behind",
       "weather": "clear dry sky",
       "light": "soft dusk light",
-      "camera": "high three-quarter angle, 28 mm lens",
+      "camera": "medium shot, 35 mm lens, eye level",
       "grade": "natural colours, realistic documentary photograph",
       "details": "clay lamps, pink stone, neem leaves, the first stars",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 125
@@ -4300,7 +4294,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
@@ -4319,7 +4313,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1,
      "still": {
       "subject": "the old three-masted wooden frigate HMS Trincomalee moored at the quay in Hartlepool",
@@ -4360,7 +4354,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "pick": 1
     },
     {
@@ -4368,7 +4362,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
@@ -4388,7 +4382,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     },
     {
@@ -4396,7 +4390,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
@@ -4418,12 +4412,12 @@
       "setting": "an open-air village smithy in the Deccan around 1700, a low round clay furnace, small clay crucible pots, leather bellows, a thatched shade",
       "weather": "still dry air",
       "light": "orange glow of charcoal and soft daylight",
-      "camera": "wide establishing shot, 24 mm lens, low angle",
+      "camera": "high three-quarter angle, 28 mm lens",
       "grade": "natural colours, realistic documentary photograph, deep shadows",
       "details": "palm leaf, steel ingot, brass lamp, wood grain",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
    "seed_beat": 130
@@ -4444,12 +4438,12 @@
       "setting": "Jaipur in Rajasthan around 1730, pink and ochre stone buildings, wide straight streets, city wall and gates, Aravalli hills behind",
       "weather": "clear dry sky",
       "light": "golden morning light",
-      "camera": "medium shot, 35 mm lens, eye level",
+      "camera": "slow tracking view, 50 mm lens, subject on the left third",
       "grade": "natural colours, realistic documentary photograph",
       "details": "yellow plaster, marble scale, long shadow, clear sky",
       "avoid": "any writing, letters, numbers, signs, logos, watermarks, cartoon look, magic glow, light beams, sparks, famous faces, gore, blood, wounds, injured faces, modern buildings, cars, phones, plastic"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
    "seed_beat": 131

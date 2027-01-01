@@ -80,6 +80,7 @@ KALAM, WOOL = "Kalamkari_painting.jpg", "Spinning_and_carding_wool_-_The_costume
 # ---- sources (all opened 2027-01-01)
 BL = "https://www.bl.uk/stories/blogs/posts/britains-first-nose-job"
 PMC = "https://pmc.ncbi.nlm.nih.gov/articles/PMC4520582/"           # Freshwater, Aesthetic Surgery Journal 2015 (read with curl)
+EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4520582/fullTextXML"   # the same paper's full text at Europe PMC (readable by programs)
 IIS = "https://dtrinkle.matse.illinois.edu/MatSE584/articles/wootz_advanced_material/wootz_steel.html"   # Srinivasan & Ranganathan, IISc
 KIEL = "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/advanced/ta_4_2.html"
 NAT = "https://www.nature.com/articles/129045a0"
@@ -563,8 +564,8 @@ B("vam", "లండన్ వి అండ్ ఎ మ్యూజియం, ద�
 B("expo", "ఆ మ్యూజియం వెబ్‌సైట్ ప్రకారం, ఈ సెప్టెంబర్‌లో మన చింట్జ్ మీదే పెద్ద ఎగ్జిబిషన్ పెడుతోంది.",
   "Aa museum website prakaaram, ee September lo mana chintz meedhe pedda exhibition peduthondhi.", 5,
   [P(CH_G)])
-B("cloth_world", "కంపెనీ ఈ బట్టని, లండన్ నుంచి యూరప్, ఆఫ్రికా, అమెరికా దాకా అమ్మింది.",
-  "Company ee battani, London nunchi Europe, Africa, America dhaakaa ammindhi.", 5,
+B("cloth_world", "ఈస్ట్ ఇండియా కంపెనీ ఈ బట్టని, లండన్ నుంచి యూరప్, ఆఫ్రికా, అమెరికా దాకా అమ్మింది.",
+  "East India Company ee battani, London nunchi Europe, Africa, America dhaakaa ammindhi.", 5,
   [S("bales of painted Indian cotton being unloaded from a sailing ship onto a London dock, crates and barrels around", "Indian cloth arrives for the world",
      "bales wrapped in sacking, ropes, barrels, the Thames in fog", **{**ENG, "setting": "a busy London dock on the Thames around 1700"})])
 B("riot", "కానీ మూడు వందల ఏళ్ళ క్రితం, ఇదే బట్ట ఇంగ్లాండ్‌లో పెద్ద గొడవ రేపింది.",
@@ -586,7 +587,7 @@ B("1700", "సెవెంటీన్ హండ్రెడ్‌లో, ఇం
      light="dim candle light", label="1700 ACT", te="మొదటి చట్టం")])
 B("buy", "అయినా జనం మన బట్టలే కొన్నారు. దాంతో, వీధుల్లో గొడవలు మొదలయ్యాయి.",
   "Ayinaa janam mana battale konnaaru. Dhaamtho, veedhullo godavalu modhalayyaayi.", 5,
-  [F("london street", WOOL), P(CH_B, 45)])
+  scene=split(_name(CH_C), "INDIAN COTTON", _name(WOOL), "ENGLISH WOOL"))
 B("attack", "సెవెంటీన్ నైంటీన్ నుంచి, నేతగాళ్ళ గుంపులు, ఆ బట్టలు వేసుకున్న ఆడవాళ్ళ మీదే దాడి చేశాయి.",
   "Seventeen nineteen nunchi, nethagaalla gumpulu, aa battalu vesukunna aadavaalla meedhe dhaadi chesaayi.", 5,
   [S("a narrow London street in 1720 with a torn piece of flowered cotton cloth lying in the mud, an angry crowd far away in the fog", "the calico riots",
@@ -687,7 +688,7 @@ claims = [
       "book germany plastic", "fact", [BL, PMC],
       "Carpue’s work inspired further practice by the German surgeon Carl Ferdinand von Gräfe, who is credited with coining the term “plastic surgery”."),
     C("A surgeon-historian (Freshwater, Aesthetic Surgery Journal 2015) calls the Indian story that Carpue used 'apocryphal': the report is real, its details are not proved.",
-      "doubt honest", "disputed", [PMC, BL],
+      "doubt honest", "disputed", [EPMC, PMC, BL],
       "Carpue took an apocryphal story of surgery performed in India more than twenty years earlier and transformed it into the beginning of modern plastic surgery."),
     C("George Pearson's 1795 paper in the Philosophical Transactions of the Royal Society was on 'a kind of steel manufactured at Bombay and there called wootz'; he was the first to use the word in print.",
       "lump 1795 bombay", "fact", [KIEL, IIS],
