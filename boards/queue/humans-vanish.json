@@ -730,19 +730,19 @@
    "chapter": 0,
    "search": "File:Skyline of Hyderabad 11.jpg",
    "visual_type": "ai_image",
-   "visual": "a single small golden disc floating alone in black space among faint stars",
+   "visual": "one old weathered grey stone pillar standing alone in tall dry grass",
    "shots": [
     {
      "still": {
-      "subject": "a single small golden disc floating alone in black space among faint stars",
-      "moment": "the last thing left",
+      "subject": "one old weathered grey stone pillar standing alone in tall dry grass",
+      "moment": "the one thing still standing long after the people have gone",
       "people": "no people visible",
-      "setting": "deep space far beyond the planets, black sky full of small distant stars",
-      "weather": "no air, still vacuum",
-      "light": "faint distant starlight, steady to the end",
-      "camera": "tight close-up, 85 mm lens",
-      "grade": "black and deep blue, realistic space photograph",
-      "details": "soft reflections on the gold surface, tiny grooves",
+      "setting": "an empty open plain near a low rocky hill in India, wild grass and small shrubs, no buildings",
+      "weather": "still evening air, a few thin clouds",
+      "light": "low golden evening sun, steady to the end",
+      "camera": "medium wide shot, 35 mm lens, low angle",
+      "grade": "natural muted colours, realistic documentary photograph",
+      "details": "cracks and pale lichen on the stone, dry grass heads, long shadow of the pillar",
       "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
      },
      "motion": "pan_left"
@@ -750,20 +750,27 @@
    ]
   },
   {
-   "narration": "ఆ జవాబులో, మన తెలుగు భాష కూడా ఒక చిన్న పాత్ర పోషిస్తుంది.",
-   "narration_roman": "Aa javaabulo, mana Telugu bhaasha kooda oka chinna paathra poshisthundi.",
+   "narration": "గుడి గోపురమా? పెద్ద డ్యామా? హైదరాబాద్ టవర్లా? మీ జవాబు, ఇప్పుడే మనసులో పెట్టుకోండి.",
+   "narration_roman": "Gudi gopuramaa? Peddha dyaamaa? Hyderabad towerlaa? Mee javaabu, ippude manasulo pettukondi.",
    "chapter": 0,
-   "search": "File:Record is attached to Voyager 1.jpg",
+   "search": "File:Skyline of Hyderabad 11.jpg",
    "visual_type": "ai_image",
-   "visual": "real archive picture: File:Record is attached to Voyager 1.jpg",
+   "visual": "a tall old carved stone temple tower with tall modern glass office towers far behind it",
    "shots": [
     {
-     "search": "File:Record is attached to Voyager 1.jpg",
-     "sources": [
-      "wikimedia"
-     ],
-     "motion": "zoom_in",
-     "pick": 1
+     "still": {
+      "subject": "a tall old carved stone temple tower with tall modern glass office towers far behind it",
+      "moment": "old and new stand side by side, and one of them will last longer",
+      "people": "no people visible",
+      "setting": "a South Indian temple gopuram at the edge of a large Indian city, coconut palms, a modern skyline in the distance",
+      "weather": "clear morning with light haze",
+      "light": "soft warm morning sunlight, steady to the end",
+      "camera": "wide shot, 35 mm lens, eye level",
+      "grade": "natural colours, realistic documentary photograph",
+      "details": "weathered stone tiers on the tower, glass reflections on the far buildings, birds in the sky",
+      "avoid": "text, letters, numbers, logos, watermarks, cartoon look, neon glow, light beams, magic glow, fire, explosions, blood, dead bodies, famous faces, crowds, weapons, zombies"
+     },
+     "motion": "zoom_in"
     }
    ]
   },
@@ -796,7 +803,7 @@
    "narration": "మోతీకి ఇవేమీ తెలియవు. దానికి తెలిసింది ఒక్కటే. ఈ ఉదయం ఎవరూ ఒక్క బిస్కెట్ కూడా వేయలేదు.",
    "narration_roman": "Moti ki ivemee theliyavu. Daaniki thelisindi okkate. Ee udayam evaroo okka biscuit kooda veyaledu.",
    "chapter": 0,
-   "search": "File:Record is attached to Voyager 1.jpg",
+   "search": "File:Skyline of Hyderabad 11.jpg",
    "visual_type": "ai_image",
    "visual": "a torn empty biscuit packet lying on a stone step beside a closed tea stall at dawn",
    "shots": [
@@ -1212,7 +1219,7 @@
    "narration": "ఫ్రిజ్‌లో పాలు, కూరగాయలు... రెండు మూడు రోజుల్లో పాడవ్వడం మొదలవుతుంది. ఇళ్ళ నుంచి వాసన మొదలు.",
    "narration_roman": "Fridge lo paalu, kooragaayalu... Rendu moodu rojullo paadavvadam modalavuthundi. Illa nunchi vaasana modalu.",
    "chapter": 1,
-   "search": "File:Record is attached to Voyager 1.jpg",
+   "search": "File:Skyline of Hyderabad 11.jpg",
    "visual_type": "ai_image",
    "visual": "an open dark fridge in an empty Indian kitchen with a milk packet and wilted vegetables inside",
    "shots": [
@@ -1522,7 +1529,7 @@
    "narration": "మన ఊహలో, కొన్ని కుక్కలు ఊరి బయటి పొలాల వైపు వెళ్తాయి. ఎలుకలు, పిట్టల్ని పట్టుకోవడం నేర్చుకుంటాయి.",
    "narration_roman": "Mana oohalo, konni kukkalu oori bayati polaala vaipu velthaayi. Elukalu, pittalni pattukovadam nerchukuntaayi.",
    "chapter": 2,
-   "search": "File:Record is attached to Voyager 1.jpg",
+   "search": "File:Skyline of Hyderabad 11.jpg",
    "visual_type": "ai_image",
    "visual": "one light brown Indian street dog with a white chest and one folded ear trotting along a dusty path beside green paddy f",
    "shots": [
