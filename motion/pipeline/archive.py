@@ -276,21 +276,29 @@ def _front(w: int, h: int) -> tuple[int, int]:
     return round(w * fh / h), fh
 
 
+def _cut(w: int, h: int, crop: int) -> tuple[int, int, int, int]:
+    """The close-up "#30" of a photo: it starts 30% down. A photo with little height to spare (3:2, 16:9) used to slide back up, so
+    "#20", "#30" and "#45" were one and the same picture (robot video, 2027-01-01): now the cut gets tighter instead. From a photo
+    too small to fill the screen it is 4:3, and _frame shows it framed."""
+    ratio = 16 / 9 if w >= MIN_W else 4 / 3
+    top = round(h * min(crop, 55) / 100)
+    ch = min(round(w / ratio), h - top)
+    cw = min(w, round(ch * ratio))
+    left = (w - cw) // 2
+    return left, top, left + cw, top + ch
+
+
 def _frame(im: Image.Image, c: dict, real: tuple[int, int] | None = None) -> Image.Image | None:
     """An exact photo that is upright, square or small, made wide: a close-up cut ("#12"), or the whole photo over a blurred,
     darkened copy of itself. The Veiled Rebecca is only on Commons as upright photos (2026-12-24). None = too small.
     `real`: the photo's true size when `im` is only its small preview, so the preview is framed exactly like the photo."""
     im = im.convert("RGB")
-    w, h = im.size
+    size = real or im.size
     if c.get("crop") is not None:
-        # the cut starts where the writer asked. A photo with little height to spare (3:2, 16:9) used to slide back up, so
-        # "#20", "#30" and "#45" were one and the same picture (robot video, 2027-01-01): now the cut gets tighter instead
-        top = round(h * min(c["crop"], 55) / 100)
-        ch = min(round(w * 9 / 16), h - top)
-        cw = min(w, round(ch * 16 / 9))
-        left = (w - cw) // 2
-        return im.crop((left, top, left + cw, top + ch))
-    size = real or (w, h)
+        x0, y0, x1, y1 = _cut(*size, c["crop"])
+        kx, ky = im.width / size[0], im.height / size[1]     # a preview is cut in the same place as the photo
+        im, size = im.crop((round(x0 * kx), round(y0 * ky), round(x1 * kx), round(y1 * ky))), (x1 - x0, y1 - y0)
+    w, h = im.size
     if _fits(*size):
         return im
     if w / h > 2.4:
@@ -312,7 +320,7 @@ def _usable(c: dict) -> bool:
     if not c.get("exact"):
         return _fits(w, h)
     # chosen by name after looking at it, so a small old painting is allowed (shown framed, never blown up)
-    return w >= MIN_W if c.get("crop") is not None else _fits(w, h) or (h >= 440 and w >= 400 and w / h <= 2.4)
+    return w >= 500 and h >= 440 if c.get("crop") is not None else _fits(w, h) or (h >= 440 and w >= 400 and w / h <= 2.4)
 
 
 def _rel(p: Path) -> str:
@@ -379,7 +387,10 @@ def _dhash(c: dict) -> int | None:
         p = ROOT / (c.get("preview_file") or c.get("file") or "")
         with Image.open(p) as im:
             w, h = c.get("w") or 0, c.get("h") or 0
-            if c.get("exact") and c.get("crop") is None and w and h and not _fits(w, h) and w / h <= 2.4:
+            if c.get("crop") is not None and w and h:
+                x0, y0, x1, y1 = _cut(w, h, c["crop"])
+                w, h = x1 - x0, y1 - y0
+            if c.get("exact") and w and h and not _fits(w, h) and w / h <= 2.4:
                 # framed: compare the photo, not its blurred border (2026-12-26 Barbarika: three different upright
                 # paintings counted as one, and two of them would have been swapped for other pictures)
                 fw, fh = (v * im.width / 1920 for v in _front(w, h))

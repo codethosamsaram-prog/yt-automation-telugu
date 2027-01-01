@@ -395,6 +395,9 @@ def main() -> int:
     _cuts2 = [_pb.archive._frame(_big, {"exact": True, "crop": n, "w": 1500, "h": 1000}) for n in (0, 15, 30, 45)]
     if len({c.tobytes() for c in _cuts2}) != 4 or any(abs(c.width / c.height - 16 / 9) > 0.02 for c in _cuts2):
         bad.append("archive._frame: two close-ups of a photo are the same picture, or not 16:9")
+    _sm = _pb.archive._frame(_big.resize((880, 650)), {"exact": True, "crop": 20, "w": 880, "h": 650})
+    if _sm is None or _sm.size != (1920, 1080) or not _pb.archive._usable({"exact": True, "crop": 20, "w": 880, "h": 650}):
+        bad.append("archive._frame: a close-up of a small old photo is refused instead of framed")
     _g0 = _pb.archive._get
     try:   # 2027-01-01: an ISRO photo named exactly is found although its file name names no ISRO mission
         _lic = {"mime": "image/jpeg", "url": "u", "width": 5472, "height": 3648,
