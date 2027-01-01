@@ -340,7 +340,7 @@ money. So a set of 12 has at most one space or war topic, prefers INDIAN places 
 **MORE = SIMILAR, NOT THE SAME; NOTHING TWICE (owner 2026-12-27: "when i click more like suggest similar topics like that not same"; the "less like this" button is gone).** A topic is offered once only. When `picks open` prints
 `ADD SIMILAR`, the growth worker's next run (before LOW) adds 3 DIFFERENT true stories with the same pull as that topic to the pool, each with `"like": "<that topic's id>"`: another person, place and event, checked on
 YouTube like every other. They come first in the next mail.
-When you add 12: at least 7 of the kinds that Telugu viewers click (`body`, `person`, `animal`, `mystery`), at most 2 `whatif` unless he marked them MORE, at least 4 kinds, true stories with
+When you add 12: at least 9 of the kinds that Telugu viewers click (`body`, `person`, `animal`, `mystery`; owner again 1 Jan 2027: "send more topics like this"), from 6 January also 1 epic (`epic`), at most 1 ISRO or space story and only with a mystery in it, at most 1 `whatif` unless he marked them MORE, at least 4 kinds, true stories with
 documents behind them (opened files, court papers, museum pages, books). His own words (Nazi experiments, a Russian secret operation) were EXAMPLES: bring others of that kind. Tell
 crimes and wars for what they were: no praise, no gore, no invented conspiracy; where experts doubt a famous version, say so. No running court case, no politics of today. Board
 `category`: `history`, `heroes` or `whatif`, whichever fits. Seen on YouTube 26 Dec and already taken in Telugu: Alcatraz, D.B. Cooper, MH370, Dyatlov, Ravindra Kaushik, Operation Cactus, Tutankhamun.

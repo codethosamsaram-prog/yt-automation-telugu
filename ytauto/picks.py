@@ -20,8 +20,8 @@ from . import settings
 
 DIR = settings.ROOT / "data" / "picks"
 POOL = DIR / "pool.json"
-CLICKS = {"body": 1, "person": 1, "animal": 1, "mystery": 1}   # above normal on 80 Telugu channels (27 Dec); owner: "send more topics like this"
-A_DAY, LOW, SIMILAR = 12, 36, 3               # topics per mail; the pool is low under this many new ones
+CLICKS = {"body": 2, "person": 2, "animal": 2, "mystery": 2}   # above normal on 80 Telugu channels (27 Dec); owner 27 Dec and again 1 Jan: "send more topics like this"
+A_DAY, LOW, SIMILAR = 12, 27, 3               # topics per mail; the pool is low under this many new ones OF THE CLICKS KINDS (1 Jan: 30 new ones were left, 13 of them what-ifs and no mystery)
 
 
 def _read(p, default=None):
@@ -32,14 +32,14 @@ def _write(p, d) -> None:
     p.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
-def choose(topics: list[dict], taken: set[str], n: int = A_DAY, taste: dict[str, int] | None = None, score: dict[str, int] | None = None, more: set[str] | None = None) -> list[dict]:
+def choose(topics: list[dict], taken: set[str], n: int = A_DAY, taste: dict[str, int] | None = None, score: dict[str, int] | None = None, more: set[str] | None = None, extra: dict[str, int] | None = None) -> list[dict]:
     """Only topics he has NEVER seen (owner 2026-12-27), in the pool's order. First up to half a mail of stories written to be like the ones he marked "More like
-    this" (`like` = that topic's id), then a mix of kinds; a kind he wants more of gets up to 2 extra places. Within a kind the learned score (ytauto/topic_model.py) goes first, when there is one."""
+    this" (`like` = that topic's id), then a mix of kinds; a kind he wants more of gets up to 2 extra places, and `extra` (CLICKS) comes on top. Within a kind the learned score (ytauto/topic_model.py) goes first, when there is one."""
     left = [t for t in sorted(topics, key=lambda t: -(score or {}).get(t["id"], 50)) if t["id"] not in taken and not t["offered"]]
     out = [t for t in left if t.get("like") in (more or ())][:n // 2]
     left = [t for t in left if t not in out]
     while left and len(out) < n:
-        t = min(left, key=lambda t: sum(o.get("kind") == t.get("kind") for o in out) - max(-2, min(2, (taste or {}).get(t.get("kind"), 0))))
+        t = min(left, key=lambda t: sum(o.get("kind") == t.get("kind") for o in out) - max(-2, min(2, (taste or {}).get(t.get("kind"), 0))) - (extra or {}).get(t.get("kind"), 0))
         out.append(t)
         left.remove(t)
     return out
@@ -131,7 +131,7 @@ def prepare(now: datetime) -> bool:
         print("[picks] today's topics are there already")
         return False
     pool = _read(POOL)
-    got = choose(pool["topics"], made() | {t["id"] for c in choices().values() for t in (c.get("picks") or []) + (c.get("less") or [])}, taste={k: CLICKS.get(k, 0) + v for k, v in {**dict.fromkeys(CLICKS, 0), **taste()}.items()}, score=learned(), more={t["id"] for t in liked()[0]})
+    got = choose(pool["topics"], made() | {t["id"] for c in choices().values() for t in (c.get("picks") or []) + (c.get("less") or [])}, taste=taste(), extra=CLICKS, score=learned(), more={t["id"] for t in liked()[0]})
     if not got:
         raise RuntimeError("no topic left to offer")
     for t in got:
@@ -195,8 +195,9 @@ def main() -> int:
             print("he wants LESS like: " + "; ".join(t["title_en"] for t in less[-12:]))
         for t in similar_wanted(pool):
             print(f"ADD SIMILAR: {SIMILAR} new stories like {t}")
-        new = sum(not t["offered"] for t in pool)
-        print(f"new topics in the pool: {new}" + (" (LOW: add 12)" if new < LOW else ""))
+        new = [t for t in pool if not t["offered"]]
+        good = sum(t.get("kind") in CLICKS for t in new)
+        print(f"new topics in the pool: {len(new)}, {good} of them {', '.join(CLICKS)}" + (" (LOW: add 12, at least 9 of these kinds)" if good < LOW else ""))
     else:
         print(__doc__)
         return 2
