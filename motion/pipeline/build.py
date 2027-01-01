@@ -70,6 +70,12 @@ def _searches(obj) -> list[str]:
     return out
 
 
+def closeups(query: str) -> list[str]:
+    """Other cuts of a named photo: "File:Name.jpg#30" starts 30% down. Cuts that look the same are refused by is_used."""
+    name = query.split("#")[0]
+    return [q for q in (f"{name}#{n}" for n in (15, 30, 45)) if q != query]
+
+
 def _photo_file(spec: dict, base: Path, used: set[str], credits: list[dict]) -> str:
     """A scene image: an explicit file ("image"/"src"), or an archive photo for "search" (candidate "pick", default best)."""
     if spec.get("image") or spec.get("src"):
@@ -91,7 +97,9 @@ def _photo_file(spec: dict, base: Path, used: set[str], credits: list[dict]) -> 
                 about = archive.subject_words(query, spec.get("fallback_search"))
                 named = [q for q in dict.fromkeys([spec.get("fallback_search"), *(spec.get("fallback_more") or []),
                                                    *FALLBACKS]) if q and q != query and archive.exact(q)]
-                for q in sorted(named, key=lambda q: -len(archive.subject_words(q) & about)):
+                named.sort(key=lambda q: -len(archive.subject_words(q) & about))
+                # first a close-up of the same photo (the one chosen for this line), last close-ups of the board's others
+                for q in closeups(query) + named + [z for q in named for z in closeups(q)]:
                     try:
                         c = archive.fetch(q, used, spec.get("sources"))
                     except LookupError:
