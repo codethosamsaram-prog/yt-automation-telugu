@@ -4,6 +4,33 @@ Written by `ytauto/study.py` every day at 11:30 IST. Do not edit by hand.
 **Videos of other channels:** (length and subject checked against the real video) take the technique, never the words, the story or the pictures. Our own numbers (LESSONS.md) and CLAUDE.md win.
 **Projects:** suggestions only. Nothing here is installed, downloaded or run without the owner's yes.
 
+## 2027-01-01
+
+**Subjects taking off now** (full videos of similar channels, under 45 days old; a lead for a topic, never copy the title or the story):
+
+- 😱 మోపిదేవి ఆలయ రహస్యం ఏమిటి? నాగరూపంలో సుబ్రహ్మణ్య స్వామి తపస్సు చేసిన క్షేత్రం! 🐍 god devotional (ss vighnu, 854,673 views in 44 days, 847.0x its normal, youtu.be/3iaJ4CgsrDA)
+- భూమిలోకి వెళ్లే ముందు సీతాదేవి చెప్పిన రహస్యం విని రాముడు కూడా ఏడ్చాడు! 😢 రామాయణం (Telugu Lens, 201,784 views in 19 days, 84.3x its normal, youtu.be/jePHjPg2rEU)
+- సంగమేశ్వరాలయం యొక్క పూర్తి చరిత్ర సప్త నదీ సంగమం Sangameshwara Temple Mystery kurnool (Thej Darpan, 1,224,650 views in 25 days, 66.6x its normal, youtu.be/WsvX1AnHIeA)
+- కర్ణుడికి అంత్యక్రియలు చేయడానికి ఎవరూ ముందుకు రాలేదా? 😢 కృష్ణుడే ఎందుకు ఏడ్చాడు? KarnaLastRites (Telugu Lens, 112,091 views in 23 days, 46.8x its normal, youtu.be/QlJiJVtNwbA)
+- తాటక ఎవరు? 16 ఏళ్ల రాముడు వెయ్య ఏనుగుల బలం ఉన్న రాక్షసిని ఎలా చంపాడు? 🏹 Tataka Vadh Mythology Telugu (GSK stories, 444,271 views in 40 days, 24.1x its normal, youtu.be/bkZzPdAG27k)
+- ముస్లిం కోటలో త్రిశూల ఫిరంగి ఎందుకుంది? Medak Fort (History Facts Telugu, 120,878 views in 8 days, 14.6x its normal, youtu.be/MoqEMRaTOuU)
+- భస్మాసురుడు 🔱శివుడినే ప్రాణభయంతో పరుగులు పెట్టించిన రాక్షసుడు Bhasmasura Mythology Telugu (GSK stories, 239,710 views in 38 days, 13.0x its normal, youtu.be/ukpXk-4AGrM)
+- బోర్రా గుహల 80 మీటర్ల లోతులో ఏం దాగుంది? Borra Caves Mystery Telugu (History Facts Telugu, 95,788 views in 24 days, 11.6x its normal, youtu.be/UjTLMZFr51Q)
+
+**Telugu Lens: The emotional tragedy of Sita Devi's final words and departure into Earth** (youtu.be/jePHjPg2rEU, 201,784 views, 83.6x that channel's normal)
+
+- To use: Hook viewers by placing the most dramatic emotional climax scene right at the start of the video.
+- To use: Use character close-ups with tears and expressive lighting to heighten emotional impact during narrative peaks.
+- To use: Frame historical or epic events around a central philosophical dilemma to keep audience engagement high.
+- Opening: Starts immediately with the high-stakes emotional climax in Ayodhya court, showcasing crying characters and magic visuals to intrigue viewers before stepping back into chronological context.
+- Structure: 0:00 - 1:42: Dramatic climax teaser of Sita standing in court; 1:43 - 2:22: Central questions about Sita's sacrifice; 2:23 - 3:38: Ayodhya gossip and Rama's painful decision to banish Sita; 3:39 - 4:56: Valmiki's ashram, birth and education of Lava-Kusha; 4:57 - 6:13: Rama's grief and the Ashvamedha Yajna with the golden idol; 6:14 - 6:57: Rama discovers the twins and summons Sita; 6:58 - 8:45: The grand assembly and Valmiki's oath of Sita's purity; 8:46 - 11:27: Sita's internal conflict regardi
+- Voice: The narrator uses a slow, deeply solemn, and respectful tone filled with emotional gravitas, incorporating dramatic pauses and poignant questions to evoke sympathy.
+- Pictures: AI-generated mythological illustrations with subtle animations, digital lighting effects, and frequent visual cuts every 3 to 6 seconds highlighting character expressions.
+- Ending: Summarizes the core moral theme of dignity and self-respect over social validation, then prompts viewers to comment on which moment moved them most and subscribe.
+- Weak: Some AI-generated character faces appear slightly inconsistent across different scenes and look visibly synthetic in motion.
+
+- No new project worth a look.
+
 ## 2026-12-31
 
 **Subjects taking off now** (full videos of similar channels, under 45 days old; a lead for a topic, never copy the title or the story):

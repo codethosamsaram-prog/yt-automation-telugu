@@ -617,6 +617,97 @@
     }
    ],
    "repos": []
+  },
+  {
+   "date": "2027-01-01",
+   "at": "2027-01-01T12:14+05:30",
+   "hot": [
+    {
+     "id": "3iaJ4CgsrDA",
+     "channel": "ss vighnu",
+     "title": "😱 మోపిదేవి ఆలయ రహస్యం ఏమిటి? నాగరూపంలో సుబ్రహ్మణ్య స్వామి తపస్సు చేసిన క్షేత్రం! 🐍 god devotional",
+     "views": 854673,
+     "times": 847.0,
+     "days": 44
+    },
+    {
+     "id": "jePHjPg2rEU",
+     "channel": "Telugu Lens",
+     "title": "భూమిలోకి వెళ్లే ముందు సీతాదేవి చెప్పిన రహస్యం విని రాముడు కూడా ఏడ్చాడు! 😢 రామాయణం",
+     "views": 201784,
+     "times": 84.3,
+     "days": 19
+    },
+    {
+     "id": "WsvX1AnHIeA",
+     "channel": "Thej Darpan",
+     "title": "సంగమేశ్వరాలయం యొక్క పూర్తి చరిత్ర సప్త నదీ సంగమం Sangameshwara Temple Mystery kurnool",
+     "views": 1224650,
+     "times": 66.6,
+     "days": 25
+    },
+    {
+     "id": "QlJiJVtNwbA",
+     "channel": "Telugu Lens",
+     "title": "కర్ణుడికి అంత్యక్రియలు చేయడానికి ఎవరూ ముందుకు రాలేదా? 😢 కృష్ణుడే ఎందుకు ఏడ్చాడు? KarnaLastRites",
+     "views": 112091,
+     "times": 46.8,
+     "days": 23
+    },
+    {
+     "id": "bkZzPdAG27k",
+     "channel": "GSK stories",
+     "title": "తాటక ఎవరు? 16 ఏళ్ల రాముడు వెయ్య ఏనుగుల బలం ఉన్న రాక్షసిని ఎలా చంపాడు? 🏹 Tataka Vadh Mythology Telugu",
+     "views": 444271,
+     "times": 24.1,
+     "days": 40
+    },
+    {
+     "id": "MoqEMRaTOuU",
+     "channel": "History Facts Telugu",
+     "title": "ముస్లిం కోటలో త్రిశూల ఫిరంగి ఎందుకుంది? Medak Fort",
+     "views": 120878,
+     "times": 14.6,
+     "days": 8
+    },
+    {
+     "id": "ukpXk-4AGrM",
+     "channel": "GSK stories",
+     "title": "భస్మాసురుడు 🔱శివుడినే ప్రాణభయంతో పరుగులు పెట్టించిన రాక్షసుడు Bhasmasura Mythology Telugu",
+     "views": 239710,
+     "times": 13.0,
+     "days": 38
+    },
+    {
+     "id": "UjTLMZFr51Q",
+     "channel": "History Facts Telugu",
+     "title": "బోర్రా గుహల 80 మీటర్ల లోతులో ఏం దాగుంది? Borra Caves Mystery Telugu",
+     "views": 95788,
+     "times": 11.6,
+     "days": 24
+    }
+   ],
+   "videos": [
+    {
+     "id": "jePHjPg2rEU",
+     "channel": "Telugu Lens",
+     "views": 201784,
+     "times": 83.6,
+     "about": "The emotional tragedy of Sita Devi's final words and departure into Earth",
+     "opening": "Starts immediately with the high-stakes emotional climax in Ayodhya court, showcasing crying characters and magic visuals to intrigue viewers before stepping back into chronological context.",
+     "structure": "0:00 - 1:42: Dramatic climax teaser of Sita standing in court; 1:43 - 2:22: Central questions about Sita's sacrifice; 2:23 - 3:38: Ayodhya gossip and Rama's painful decision to banish Sita; 3:39 - 4:56: Valmiki's ashram, birth and education of Lava-Kusha; 4:57 - 6:13: Rama's grief and the Ashvamedha Yajna with the golden idol; 6:14 - 6:57: Rama discovers the twins and summons Sita; 6:58 - 8:45: The grand assembly and Valmiki's oath of Sita's purity; 8:46 - 11:27: Sita's internal conflict regardi",
+     "voice": "The narrator uses a slow, deeply solemn, and respectful tone filled with emotional gravitas, incorporating dramatic pauses and poignant questions to evoke sympathy.",
+     "pictures": "AI-generated mythological illustrations with subtle animations, digital lighting effects, and frequent visual cuts every 3 to 6 seconds highlighting character expressions.",
+     "ending": "Summarizes the core moral theme of dignity and self-respect over social validation, then prompts viewers to comment on which moment moved them most and subscribe.",
+     "weak": "Some AI-generated character faces appear slightly inconsistent across different scenes and look visibly synthetic in motion.",
+     "use": [
+      "Hook viewers by placing the most dramatic emotional climax scene right at the start of the video.",
+      "Use character close-ups with tears and expressive lighting to heighten emotional impact during narrative peaks.",
+      "Frame historical or epic events around a central philosophical dilemma to keep audience engagement high."
+     ]
+    }
+   ],
+   "repos": []
   }
  ],
  "videos": [
@@ -627,7 +718,8 @@
   "txHwmTRcBaY",
   "nsBexjPD2VI",
   "Ss3x68duBMo",
-  "WsvX1AnHIeA"
+  "WsvX1AnHIeA",
+  "jePHjPg2rEU"
  ],
  "repos": [
   "JuneYaooo/rea-video",
@@ -705,6 +797,21 @@
   "infiniflow/ragflow",
   "mattpocock/skills",
   "pbakaus/impeccable",
-  "NousResearch/hermes-agent"
+  "NousResearch/hermes-agent",
+  "Tencent-Hunyuan/MovieRoll",
+  "ai-forever/Kandinsky3D",
+  "kantiai/kanti-tts",
+  "iamumeransari/claude-show-your-work",
+  "Manan-Santoki/OpenShelf",
+  "John201-del/phrasesplice",
+  "ymybxx/SoloMCN",
+  "zr9959/auto-xhs",
+  "KeygraphHQ/shannon",
+  "soxoj/maigret",
+  "firecrawl/firecrawl",
+  "hatchet-dev/hatchet",
+  "bytedance/deer-flow",
+  "physicsdolphin/nv-uefi-unlocker",
+  "OpenBMB/MiniCPM-o"
  ]
 }

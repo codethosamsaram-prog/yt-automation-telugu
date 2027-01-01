@@ -3,6 +3,16 @@
 Written by `ytauto/topics.py` every day at 11:30 IST. Do not edit by hand. Rules: CLAUDE.md, WHAT IF RULES.
 Leads only: nothing is proved. Before writing one, search the web and YouTube for it in Telugu; if a well-watched Telugu video already asks the same, change the question or take the next.
 
+## 2027-01-01
+
+**Why videos are getting famous now:**
+
+- Existential scale and cosmic terror: Threatening or mind-bending concepts that dwarf normal human experience make viewers feel an immediate, urgent need to understand their own place in the universe.
+- Hidden or terrifying reality behind everyday things: Revealing shocking, unseen mechanisms or forbidden truths behind familiar objects, places, or phenomena triggers extreme curiosity.
+- Direct personal threat or sensory awe: Stating that a law of nature, body function, or survival reality is breaking down creates instant emotional stakes.
+
+No idea passed the strict look today: invent your own from the reasons above (CLAUDE.md, WHAT IF RULES).
+
 ## 2026-12-31
 
 **Why videos are getting famous now:**
