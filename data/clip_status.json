@@ -71,13 +71,6 @@
    "pct": 0,
    "ready": false
   },
-  "boards/queue/lepakshi.json": {
-   "board_id": "lepakshi",
-   "done": 6,
-   "total": 6,
-   "pct": 100,
-   "ready": true
-  },
   "boards/queue/mangalyaan-sleeping-engine.json": {
    "board_id": "mangalyaan-sleeping-engine",
    "done": 6,
@@ -159,6 +152,13 @@
    "board_id": "alien-planet-k2-18b",
    "done": 7,
    "total": 7,
+   "pct": 100,
+   "ready": true
+  },
+  "boards/2027-01-02.json": {
+   "board_id": "lepakshi",
+   "done": 6,
+   "total": 6,
    "pct": 100,
    "ready": true
   }
