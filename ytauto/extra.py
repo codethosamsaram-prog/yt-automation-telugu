@@ -133,7 +133,8 @@ def new_items(items: list[dict], videos: dict[str, dict], boards: dict[str, dict
 
 def record(videos: list[dict]) -> dict[str, int]:
     """Per full video: 1 = its Shorts die, -1 = they do well, nothing = not known. 2 Jan 2027: 12 of the 13 Shorts with 0-22 views came from three
-    stories (Nagarwala, Barbarika, Gandikota), while all six of Sangameswaram got 428-1,160 on the same days and hours (shuffled 20,000 times: p = 0.00005)."""
+    stories (Nagarwala, Barbarika, Gandikota), while all six of Sangameswaram got 428-1,160 on the same days and hours (shuffled 20,000 times: p = 0.00005).
+    One hit saves a story: the same evening Gandikota had 5, 6, 16, 19 and then 1,218 views (its canyon)."""
     seen: dict[str, list[int]] = {}
     for v in videos:
         full = re.search(r"youtu\.be/([\w-]{11})", v["snippet"].get("description", ""))
@@ -143,7 +144,7 @@ def record(videos: list[dict]) -> dict[str, int]:
     out = {}
     for full, n in seen.items():
         alive = sum(x >= 100 for x in n) / len(n)
-        if len(n) >= 3 and (alive <= 0.25 or alive >= 0.8 and sorted(n)[len(n) // 2] >= 400):
+        if len(n) >= 3 and not (alive <= 0.25 and max(n) >= 1000) and (alive <= 0.25 or alive >= 0.8 and sorted(n)[len(n) // 2] >= 400):
             out[full] = 1 if alive <= 0.25 else -1
     return out
 

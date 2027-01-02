@@ -745,7 +745,7 @@ def main() -> int:
         if _fbk.own_copy(_yt) != _yt or (_fb.write_bytes(b"x"), _fbk.own_copy(_yt))[1] != _fb or list(Path(_d).glob("short_*.mp4")):
             bad.append("facebook.own_copy: wrong file, or the YouTube upload would take the Facebook copy too")
     _sv = lambda full, views, at="2026-12-30T08:00:00Z", age=30: {"public": True, "short": True, "age_h": age, "views": views, "snippet": {"publishedAt": at, "description": f"x https://youtu.be/{full}\ny"}}   # noqa: E731
-    _rec = extra.record([*(_sv("deadstory01", n) for n in (0, 8, 22, 5)), *(_sv("goodstory01", n) for n in (428, 1160, 882)), *(_sv("newstory001", n) for n in (3, 4)),
+    _rec = extra.record([*(_sv("deadstory01", n) for n in (0, 8, 22, 5)), *(_sv("onehitstory", n) for n in (5, 6, 16, 19, 1218)), *(_sv("goodstory01", n) for n in (428, 1160, 882)), *(_sv("newstory001", n) for n in (3, 4)),
                          *(_sv("morning0001", 3, "2026-12-30T02:00:00Z") for _ in range(4)), *(_sv("tooyoung001", 0, age=2) for _ in range(4))])
     if _rec != {"deadstory01": 1, "goodstory01": -1}:
         bad.append(f"extra.record: wrong judgement of a story's Shorts: {_rec}")

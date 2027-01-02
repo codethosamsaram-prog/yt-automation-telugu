@@ -4,6 +4,10 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-02 20:41 (the story effect has an exception)
+- The Gandikota canyon Short (11:45 today) has 1,218 views after 9 hours, the best of the day; the other four of that story had 5 to 19. What one SEES in it may count as much as the story.
+  `extra.record` now leaves a story in its normal place when one of its Shorts reached 1,000. Nagarwala (4 afternoon Shorts, none alive) still waits last.
+
 ## 2027-01-02 20:30 (Facebook Reels ask to FOLLOW)
 - 116,000 Reel views had brought 167 followers, and every Reel asked to SUBSCRIBE, a button Facebook does not have. Each new Short now gets a second copy `fb_<name>` (`shorts.page_copy`): the top banner, the box in
   the middle and the end card say FOLLOW, the end card names YouTube for the full video. YouTube's file does not change. No copy = the YouTube file is posted as before.
