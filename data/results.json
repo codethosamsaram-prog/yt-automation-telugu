@@ -383,6 +383,10 @@
    "48h": {
     "views": 684,
     "age_h": 48
+   },
+   "7d": {
+    "views": 692,
+    "age_h": 168
    }
   }
  },
@@ -919,6 +923,10 @@
    "24h": {
     "views": 13,
     "age_h": 24
+   },
+   "48h": {
+    "views": 17,
+    "age_h": 48
    }
   }
  },
@@ -1025,7 +1033,12 @@
   "title": "దర్యాప్తు ఆఫీసర్ యాక్సిడెంట్... యాదృచ్ఛికమా? | Nagarwala Mystery Telugu #Shorts",
   "short": true,
   "published": "2027-01-01T14:00:36Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 0,
+    "age_h": 24
+   }
+  }
  },
  "T7kYK5deEmo": {
   "title": "మనిషి కంటే ముందు రోబో ఎందుకు?! | Vyommitra Gaganyaan Robot Telugu",
