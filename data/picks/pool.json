@@ -1325,6 +1325,39 @@
    "found": "Only small Telugu videos found (up to about 4,800 views)",
    "checked": "2027-01-01",
    "offered": []
+  },
+  {
+   "id": "lazarus-heart-restarted",
+   "kind": "body",
+   "title_en": "Doctors stopped trying. Then the heart started again",
+   "title_te": "డాక్టర్లు ఆశ వదిలేశారు... అప్పుడు గుండె మళ్ళీ కొట్టుకుంది!",
+   "why": "It is very rare and it is in medical journals: after CPR was stopped, some hearts started on their own. One patient's story, told gently, and why doctors now keep watching for 10 minutes.",
+   "found": "In Telugu only film explainers found, no real story",
+   "checked": "2027-01-02",
+   "offered": [],
+   "like": "last-minutes"
+  },
+  {
+   "id": "terminal-lucidity",
+   "kind": "body",
+   "title_en": "She forgot everyone for years. Just before dying she remembered",
+   "title_te": "ఏళ్ల తరబడి ఎవరినీ గుర్తుపట్టలేదు... చనిపోయే ముందు అన్నీ గుర్తొచ్చాయి!",
+   "why": "Researchers have collected cases of sick people whose mind came back for a short while near the end. Nobody knows why. Told only from the journal cases.",
+   "found": "No Telugu video on it found; English ones exist",
+   "checked": "2027-01-02",
+   "offered": [],
+   "like": "last-minutes"
+  },
+  {
+   "id": "fifteen-seconds-vacuum",
+   "kind": "body",
+   "title_en": "His suit lost its air. His last memory: saliva boiling on his tongue",
+   "title_te": "సూట్‌లో గాలి పోయింది... నాలుక మీద ఉమ్మి మరగడం మొదలైంది!",
+   "why": "Houston, 1966: a test worker was exposed to near vacuum, passed out within seconds and lived. What does the body do in those seconds?",
+   "found": "Only one very small Telugu video found (about 100 views)",
+   "checked": "2027-01-02",
+   "offered": [],
+   "like": "last-minutes"
   }
  ]
 }
