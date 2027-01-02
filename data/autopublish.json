@@ -548,5 +548,39 @@
    "2027-01-02T19:30:00+05:30"
   ],
   "commented": true
+ },
+ "i2UnqQ-F9Vc": {
+  "title": "తప్పిపోయిన చంద్రయాన్ ఎలా దొరికింది?! | Lost Chandrayaan-1 Found by NASA Telugu",
+  "topic": "Lost Chandrayaan-1: India's first Moon craft went silent in 2009 and a NASA radar found it in 2016",
+  "board": "boards/2026-12-30.json",
+  "run": "53232076240",
+  "number": "70",
+  "shorts": [
+   "_9pnMXdK_4g",
+   "u1xAc9hO6FM",
+   "O6QtV6etp_M",
+   "fE0-qEa3pmA"
+  ],
+  "comment": "ఏడేళ్ళు మౌనంగా ఉన్న మన చంద్రయాన్ ఇంకా తిరుగుతోందా? మీరేమనుకుంటున్నారు?",
+  "score": 72.0,
+  "wrong_pictures": [
+   {
+    "file": "short_2.mp4",
+    "sec": 9.6,
+    "line": "a vertical Short that tells ONE episode of this video, called 'ఏడేళ్ళ తర్వాత చంద్రయాన్ దొరికింది! | Lost Chandrayaan-1 Telugu'; a red banner",
+    "kind": "unrelated",
+    "why": "The background shows an empty rural bus stop / bench at night, which has nothing to do with Chandrayaan-1, space exploration, or a lost satellite."
+   }
+  ],
+  "checked": "2027-01-02T08:51+05:30",
+  "status": "scheduled",
+  "problems": [],
+  "publish_at": "2027-01-02T19:30:00+05:30",
+  "shorts_at": [
+   "2027-01-02T21:00:00+05:30",
+   "2027-01-03T13:00:00+05:30",
+   "2027-01-03T16:00:00+05:30",
+   "2027-01-03T19:30:00+05:30"
+  ]
  }
 }
