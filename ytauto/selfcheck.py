@@ -662,7 +662,7 @@ def main() -> int:
     dv = [{"id": "v", "title": "కథ | Story Telugu", "short": False}]
     dt = daily.write(dn, {"at": dn.isoformat(), "subs": 51, "videos": {"v": {"views": 130, "likes": 3, "subs": None}}}, daily.day_before(ds, dn), dv,
                      {"2027-01-02": {"subs": 48, "views": 1, "fb": {"followers": 160, "reels": {"r": 10}}}}, 110.0, {"followers": 167, "reels": {"r": 40, "gone": 5}}, {"r": "v"})
-    if not daily.due({}, dn) or daily.due({"2027-01-03": {}}, dn) or daily.due({}, dn.replace(hour=6)) or "51 subscribers (+3), Facebook 167" not in dt[0] \
+    if not daily.due({}, dn) or daily.due({"2027-01-03": {}}, dn) or daily.due({}, dn.replace(hour=6)) or daily.due({}, dn.replace(hour=19)) or "51 subscribers (+3), Facebook 167" not in dt[0] \
             or not all(x in dt[1] for x in ("<b>+40</b>", "(+7 since", "<b>30</b> views", "51 of 100, 49 to go", "110 of the 8,000")):
         bad.append("daily: the morning mail is sent at the wrong time or shows wrong numbers")
     from ytauto import facebook   # Reels: public only, never twice, one an hour, 10 a day, daytime

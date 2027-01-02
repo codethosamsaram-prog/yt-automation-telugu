@@ -1,6 +1,6 @@
 """The morning mail (owner 2027-01-02: "send youtube numbers also one mail daily at morning"): the last day on YouTube and Facebook.
 
-    python -m ytauto.daily          # promote.yml, hourly: sends once a day, the first run after 07:00 IST
+    python -m ytauto.daily          # promote.yml, hourly: sends once a day, the first run from 07:00 IST on, never after noon
     python -m ytauto.daily --dry    # print it, send and save nothing
 
 The 6-hour mail (report.py) stays as it is. Subscribers, views and likes are live; watch hours come from YouTube about 2 days late.
@@ -19,13 +19,13 @@ from datetime import datetime, timedelta
 from . import settings
 
 STATE = settings.ROOT / "data" / "daily_mail.json"
-HOUR = 7
+HOUR, LAST = 7, 12   # not at noon or later: a late "good morning" says nothing new
 GOALS = (100, 500, 1000, 2000, 5000, 10000, 50000)   # 500 = fan funding, 1,000 + 8,000 watch hours = ads (from 1 Feb 2027)
 HOURS_FOR_ADS = 8000
 
 
 def due(days: dict, now: datetime) -> bool:
-    return now.hour >= HOUR and now.strftime("%Y-%m-%d") not in days
+    return HOUR <= now.hour < LAST and now.strftime("%Y-%m-%d") not in days
 
 
 def day_before(state: list[dict], now: datetime) -> dict | None:
