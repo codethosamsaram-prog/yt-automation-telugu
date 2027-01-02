@@ -6,12 +6,9 @@ ANGLE: one night at Vizag. A clock under the sea stops at 12:15, the city runs o
 information brought the Pakistani submarine Ghazi, hunting INS Vikrant, to our harbour; an old destroyer played the bait.
 The Navy credits the destroyer's two depth charges; the wreck and later readers raise three doubts. The viewer chooses.
 
-PROOF (2 Jan 2027, written from this session): web.archive.org, Google Books and the Commons search could not be reached, so
-the brief's archived pages (Indian Defence Review, Sify, Times of India) are NOT cited and their details are left out: the
-telegram about a sick mother, the ration orders, the fishermen and the life jacket, the unbroken eggs, the divers' words,
-the General's phone call, the lost papers and the 2024 rescue vehicle. Every fact below stands on a page that was opened:
-the IIT Kanpur excerpt of the Navy's official history (strong), the Visakhapatnam corporation's history page (strong) and the
-non-weak sites Bharat Rakshak, Indpaedia, Rediff, The Indian Express, The Wire, The News and uboat.net.
+PROOF (2 Jan 2027): written by the cloud session, which could not open web.archive.org; the same evening the archived pages (Indian Defence
+Review 1 + 2, Sify, Times of India) were opened from another computer, every quote read word for word, and the rations, the telegram, the Karachi
+signal, the lifebelt, the diver, the eggs and the lost papers added. Left out: the General's phone call and the 2024 rescue vehicle.
 PHOTOS: only the ten Commons files whose size and licence were read before Commons answered 429; the rest are AI stills.
 Both crews did their duty: no mocking, no gore, the dead get one quiet line. Never says the Navy lied.
 """
@@ -58,6 +55,10 @@ IP = "http://indpaedia.com/ind/index.php/PNS_Ghazi"
 RD = "http://www.rediff.com/news/2007/jan/22inter.htm"
 IE = "https://indianexpress.com/article/india/latest-news/in-1971-war-pak-sub-sunk-for-unknown-reasonsexnavy-chief/"
 WI = "https://m.thewire.in/article/security/1971-series-indian-navy-bangladesh-war-stellar-role-arun-prakash"
+I1 = "https://web.archive.org/web/2017/http://www.indiandefencereview.com/spotlights/1971-war-the-sinking-of-the-ghazi/"     # long extracts of Krishnan's book and the official history
+I2 = "https://web.archive.org/web/2017/http://www.indiandefencereview.com/spotlights/1971-war-the-sinking-of-the-ghazi/2/"   # officers and divers in their own words
+SI = "https://web.archive.org/web/20100528130109/http://sify.com/news/the-truth-behind-the-navy-s-sinking-of-ghazi-news-columns-kfztj3bhjeh.html"
+TI = "https://web.archive.org/web/20100514003739/http://timesofindia.indiatimes.com/india/Now-no-record-of-Navy-sinking-Pakistani-submarine-in-1971/articleshow/5919209.cms"
 N1 = "https://www.thenews.com.pk/print/170120-Pak-submarine-disaster-in-1971-remains-a-mystery"
 UB = "https://uboat.net/allies/warships/ship/5903.html"
 
@@ -172,9 +173,17 @@ B("lie", "అప్పుడు వేశారు ఒక వల. తుపా�
     S("a fishing net spread on a wooden table under a desk lamp in a dark naval office", "a trap made of information", "knotted net, a telephone, a file", "medium close shot, 50 mm lens", label="THE TRAP", te="వల")])
 B("misinfo", "శత్రువుకి ఒక తప్పుడు వార్త వెళ్ళింది. విక్రాంత్ వైజాగ్‌లోనే ఉంది అని.", "Shathruvuki oka thappudu vaartha vellindi. Vikrant Vizag lone undi ani.", 2, [
     S("a teleprinter printing a long paper roll in a dim naval office", "a false message goes out", "paper roll curling to the floor, a steel desk", "close shot, 50 mm lens", label="FALSE NEWS", te="తప్పుడు సమాచారం")], reveal=True)
-B("drama", "శత్రువు చెవిలో పడేలా, విక్రాంత్ ఇంకా ఇక్కడే ఉన్నట్టు ఒక నాటకం మొదలైంది.", "Shathruvu chevilo padelaa, Vikrant inkaa ikkade unnattu oka naatakam modalaindi.", 2, [
-    S("a black telephone and a headset on a steel desk beside a radio set with glowing dials", "a play is staged for the enemy's ears", "coiled cord, glowing dials, a logbook", "close shot, 50 mm lens")])
-B("bait", "ఆ వలకి ఎర కావాలి. ఆ ఎర ఒక పాత డిస్ట్రాయర్, ఐ ఎన్ ఎస్ రాజ్‌పుత్.", "Aa valaki era kaavaali. Aa era oka paatha destroyer, I N S Rajput.", 2, [P(ROT)])
+B("drama", "వైజాగ్ కాంట్రాక్టర్లకి, మామూలు కంటే చాలా ఎక్కువ మాంసం, కూరగాయలు ఆర్డర్ ఇచ్చారు.", "Vizag contractorlaki, maamoolu kante chaalaa ekkuva maamsam, kooragaayalu order ichaaru.", 2, [
+    S("crates of fresh vegetables and covered baskets stacked high on a handcart in a harbour-side market lane", "far more food than the town's ships need", "green gourds, onions, jute sacks, wet stone", "medium shot, 35 mm lens",
+      setting="a wholesale market lane near the Visakhapatnam harbour in 1971", weather="humid early morning", light="soft grey morning light", people="two Indian porters seen from behind, faces not visible")])
+B("rumour", "పెద్ద షిప్ వచ్చిందని బజార్‌లో పుకారు పుట్టాలి. అది గూఢచారుల చెవిలో పడాలి. అదీ ప్లాన్.", "Pedda ship vachindani bazaar lo pukaaru puttaali. Adi goodhachaarula chevilo padaali. Adee plan.", 2, [
+    S("a small crowded tea stall in a harbour lane, glasses of tea on a wooden bench, heads leaning close together", "a rumour passes from ear to ear", "tea glasses, a kerosene stove, steam", "medium shot, 50 mm lens",
+      setting="a tea stall in Visakhapatnam in 1971", weather="humid evening", light="one weak yellow bulb", people="Indian dock workers in lungis and cotton shirts seen from behind, faces not visible")])
+B("telegram", "ఒక టెలిగ్రామ్ కూడా వెళ్ళింది. విక్రాంత్ నావికుడు, తన అమ్మ ఆరోగ్యం ఎలా ఉందని అడుగుతున్నట్టు.", "Oka telegram koodaa vellindi. Vikrant naavikudu, thana amma aarogyam elaa undani aduguthunnattu.", 2, [
+    S("a brass telegraph key under a desk lamp, a blank folded paper slip beside it", "a private message goes out on the open air", "worn brass key, a blank paper slip, a pencil", "macro close-up, 100 mm lens", people="only the fingertips of one hand on the key")], reveal=True)
+B("tele2", "చూడటానికి ఒక కొడుకు బాధ. నిజానికి అది, శత్రువు వినాలని వేసిన ఎర. మరి శత్రువు నమ్మాడా?", "Choodataaniki oka koduku baadha. Nijaaniki adi, shathruvu vinaalani vesina era. Mari shathruvu nammaadaa?", 2, [
+    S("a radio listener's empty chair, a headset lying on an open blank logbook beside a receiver with glowing dials", "someone far away is listening", "headset, glowing dials, blank pages", "close shot, 50 mm lens", people="no people visible")])
+B("bait", "మన నేవీ, ఒక పాత షిప్‌ని కూడా ఎరగా పంపింది. దాని పేరు ఐ ఎన్ ఎస్ రాజ్‌పుత్.", "Mana Navy, oka paatha ship ni koodaa eragaa pampindi. Daani peru I N S Rajput.", 2, [P(ROT)])
 B("decoy", "దాని పని ఒక్కటే. విక్రాంత్ లా నటించాలి. శత్రువు కళ్ళు తన మీదే ఉండేలా చేయాలి.", "Daani pani okkate. Vikrant laa natinchaali. Shathruvu kallu thana meede undelaa cheyaali.", 2,
   scene=split("File:" + D2 + "#55", "THE HUNTER", "File:" + ROT + "#55", "THE BAIT"), search="File:" + ROT)
 B("night_eye", "రాత్రి చీకట్లో, దూరం నుంచి, ఏ షిప్ ఏదో ఎవరు కనిపెట్టగలరు?", "Raathri cheekatlo, dooram nunchi, e ship edo evaru kanipettagalaru?", 2, [
@@ -189,6 +198,8 @@ B("channel0", "పోర్ట్ లోపలికి, బయటికి వ�
 B("worked", "మరి ప్లాన్ పని చేసిందా? ఘాజీ నిజంగా వైజాగ్ వైపు తిరిగిందా?", "Mari plan pani chesindaa? Ghazi nijamgaa Vizag vaipu thirigindaa?", 2, [P(D1 + "#30")])
 B("yes", "తిరిగింది. విక్రాంత్ ఇక్కడే ఉందనుకుని, ఘాజీ వైజాగ్ దగ్గరే వెతకడం మొదలుపెట్టింది.", "Thirigindi. Vikrant ikkade undanukuni, Ghazi Vizag daggare vethakadam modalupettindi.", 2, [
     S("the thin dark tip of a periscope cutting the black sea surface near a dark coast", "searching for a ship that is not there", "a tiny wake, far-off dark hills", "low shot at water level, 85 mm lens", label="SEARCHING", te="వెతుకులాట", **NIGHTSEA)])
+B("signal", "కరాచీ నుంచి ఘాజీకి వెళ్ళిన ఒక సిగ్నల్ తర్వాత దొరికింది. క్యారియర్ పోర్ట్‌లోనే ఉంది అని అందులో ఉంది.", "Karachi nunchi Ghazi ki vellina oka signal tharvaatha dorikindi. Carrier port lone undi ani andulo undi.", 2, [
+    S("a crumpled water-stained blank paper slip drying on a steel tray under a lamp", "the message that came up from the wreck", "wrinkled wet paper with no writing, steel tray, water drops", "macro close-up, 100 mm lens", people="no people visible")])
 B("dark", "ఊరంతా బ్లాక్‌అవుట్. ఇళ్ళ లైట్లే కాదు, సముద్రంలో దారి చూపే లైట్లు కూడా ఆపేశారు.", "Ooranthaa blackout. Illa lightle kaadu, samudramlo daari choope lightlu kooda aapeshaaru.", 2, [F("night city", 1, VIC + "#40")])
 B("blind", "అంటే ఘాజీ కళ్ళు కట్టేసినట్టే. తను ఎక్కడ ఉందో, తనకే సరిగ్గా తెలియదు.", "Ante Ghazi kallu kattesinatte. Thanu ekkada undo, thanake sariggaa theliyadu.", 2, [
     S("a dark lighthouse on a rocky hill with its lamp switched off, black sea below", "the lights that show the way are dark", "cold glass lantern room, rocks, surf", "low angle, 35 mm lens", label="LIGHTS OFF", te="లైట్లు బంద్", **TOWN)])
@@ -240,7 +251,13 @@ B("city", "ఊహించండి, ఊళ్ళో వేల మంది క�
 B("waiting", "ఆ రాత్రి అందరూ ప్రధానమంత్రి రేడియో ప్రసంగం కోసం ఎదురుచూస్తున్నారు. దేశమంతా టెన్షన్‌తో ఉన్న రాత్రి అది.", "Aa raathri andaroo pradhaanamanthri radio prasangam kosam edurucho osthunnaaru. Deshamanthaa tension tho unna raathri adi.".replace("o o", "oo"), 3, [
     F("radio", 1, K[8])])
 b.look(search="File:" + K[9], **UNDER)
+B("jacket", "తెల్లవారాక, నీళ్ళ మీద తేలుతున్న వస్తువుల్లో ఒక లైఫ్ జాకెట్ దొరికింది. దాని మీద పేరు... డయాబ్లో.", "Thellavaaraaka, neella meeda theluthunna vasthuvullo oka life jacket dorikindi. Daani meeda peru... Diablo.", 4, [
+    S("an old faded canvas life jacket floating on grey-green sea water beside a small wooden fishing boat", "the sea gives back one clue", "wet canvas, loose straps, oil sheen on the water", "medium shot, 50 mm lens",
+      setting="the sea off Visakhapatnam in 1971", weather="calm morning after a dark night", light="pale early morning light", people="only the dark hands of one fisherman reaching down")])
 B("morning", "తర్వాత సముద్రం అడుగున ఉన్న ఆ శిథిలం నుంచి, కొన్ని వస్తువులు బయటికి తీశారు.", "Tharvaatha samudram aduguna unna aa shithilam nunchi, konni vasthuvulu bayatiki theeshaaru.", 3, [F("underwater", 1, K[9] + "#5")])
+B("diver", "ఒక డైవర్ కిందికి వెళ్ళి, ఆ సబ్‌మెరైన్ గోడ మీద చెయ్యి పెట్టాడు. వేళ్ళకి అక్షరాలు తగిలాయి... ఘాజీ.", "Oka diver kindiki velli, aa submarine goda meeda cheyyi pettaadu. Vellaki aksharaalu thagilaayi... Ghazi.", 4, [
+    S("the gloved hand of a diver resting on a dark riveted steel hull under water", "reading a name by touch", "rivets, silt, small bubbles, rough steel", "close shot, 35 mm lens",
+      setting="the murky seabed off Visakhapatnam", weather="silty still water", light="dim green light from above", people="only one gloved hand and forearm")])
 B("found", "కింద ఉన్నది ఘాజీనే. దాని ముందు భాగం చిరిగిపోయి ఉంది.", "Kinda unnadi Ghazi ne. Daani mundu bhaagam chirigipoyi undi.", 3, [
     S("the torn front end of a long dark submarine lying on a muddy seabed, twisted steel plates bent open", "the hunter lies broken", "silt, twisted plates, small fish", "low wide shot, 24 mm lens", label="THE WRECK", te="శిథిలం")])
 B("clock2", "బయటికి తీసిన వాటిలో, ఆ గడియారం కూడా ఉంది. అది ఆగిన టైమ్... పన్నెండుంబావు.", "Bayatiki theesina vaatilo, aa gadiyaaram kooda undi. Adi aagina time... pannendumbaavu.", 3, [
@@ -327,6 +344,9 @@ B("outward", "కానీ దిమ్మతిరిగే విషయం ఇ
     S("torn steel hull plates peeled outwards from a submarine bow on the seabed", "blown from the inside", "plates bent outwards, silt", "low wide shot, 24 mm lens", label="BLOWN OUTWARDS", te="బయటికి చిరిగింది")], reveal=True)
 B("tin", "ఒక టిన్ డబ్బాని లోపల నుంచి పేలిస్తే, దాని రేకులు బయటికి విచ్చుకుంటాయి. అచ్చం అలాగే.", "Oka tin dabbaani lopala nunchi pelisthe, daani rekulu bayatiki vichukuntaayi. Achham alaage.", 5, [
     S("an old tin can torn open from the inside, its metal petals curled outwards, lying on wet sand", "torn from the inside", "curled metal petals, wet sand", "macro close-up, 100 mm lens", setting="a wet sandy beach on the Andhra coast", weather="grey morning", light="soft grey light", grade="natural colours, realistic photo", people="no people visible")])
+B("eggs", "ఇంకో వింత చూడండి. ముందు భాగం అంతా పేలిపోయినా, లోపల ఉన్న గుడ్లు మాత్రం ఒక్కటీ పగలలేదట!", "Inko vintha choodandi. Mundu bhaagam anthaa pelipoyinaa, lopala unna gudlu maathram okkatee pagalaledata!", 5, [
+    S("a wire tray of whole white hen eggs on a steel galley shelf under water, fine silt drifting over them", "nothing in this tray is broken", "smooth whole shells, wire tray, drifting silt", "close shot, 50 mm lens",
+      setting="the small galley of an old submarine under water", weather="still silty water", light="one diver's lamp from the side", people="no people visible")], reveal=True)
 B("inner", "అంటే పేలుడు సబ్‌మెరైన్ లోపలే మొదలై ఉండొచ్చు. మరి నేవీ పెద్దలు ఏమన్నారు?", "Ante peludu submarine lopale modalai undochu. Mari Navy peddalu emannaaru?", 5, [P(K[8] + "#40")])
 b.look(search="File:" + VIC, **STUDY)
 B("chief", "ఆ మాజీ చీఫ్ అడ్మిరల్ అరుణ్ ప్రకాశ్. యుద్ధం జరిగిన నలభై ఏళ్ళ తర్వాత, ఒక సభలో ఆయన అన్న మాట ఇది.", "Aa maajee chief Admiral Arun Prakash. Yuddham jarigina nalabhai ella tharvaatha, oka sabhalo aayana anna maata idi.", 5, [
@@ -335,6 +355,9 @@ B("chief", "ఆ మాజీ చీఫ్ అడ్మిరల్ అరుణ�
 B("unknown", "ఘాజీ మునిగింది, తెలియని కారణాల వల్ల. ఇన్నాళ్ళూ రాజ్‌పుత్ కథ విన్నవాళ్ళకి, ఇది పెద్ద షాక్.", "Ghazi munigindi, theliyani kaaranaala valla. Innaalloo Rajput katha vinnavaallaki, idi pedda shock.", 5, [
     S("a dark sea at night with one small question of foam on its surface, nothing else", "nobody knows why", "black water, faint foam", "wide shot, 50 mm lens", label="UNKNOWN REASONS", te="తెలియని కారణాలు", **NIGHTSEA)], reveal=True)
 B("later", "తర్వాత ఆయనే రాశారు. లోపల జరిగిన పేలుడు వల్లే ఘాజీ మునిగిందని.", "Tharvaatha aayane raashaaru. Lopala jarigina peludu valle Ghazi munigindani.", 5, [P(K[2] + "#40")])
+B("papers", "మరి పాత రికార్డులు చూస్తే సరిపోదా? నైన్టీన్ ఎయిటీలో, ఒక నేవీ ఆఫీసర్ వెళ్ళి వెతికారు.", "Mari paatha recordulu choosthe saripodaa? Nineteen eighty lo, oka Navy officer velli vethikaaru.", 5, [
+    S("long steel racks of old files in a dim record room, one rack completely empty", "the shelf that should hold the answer", "dusty files tied with cloth tape, an empty rack", "wide shot, 28 mm lens", setting="a naval record room in Visakhapatnam in 1980", people="one man in white uniform far away, seen from behind")])
+B("gone", "ఘాజీ కాగితాలు, సిగ్నల్స్... అన్నీ ఆ ఏడాదే నాశనం చేసేశారని ఆయన రాశారు. ఇక మిగిలింది ప్రశ్నలే.", "Ghazi kaagithaalu, signals... Annee aa edaadhe naashanam chesesaarani aayana raashaaru. Ika migilindi prashnale.", 5, scene=check("GHAZI RECORDS, 1980", ("PAPERS", False, 0.6), ("SIGNALS", False, 1.4), ("ANSWERS", False, 3.2)), search="File:" + D2)
 
 # ================================================================ 6 three answers
 b.look(search="File:" + VIC, **UNDER)
@@ -373,8 +396,22 @@ claims = [
       "the 2500 ton ex-US submarine Diablo, re-named PNS Ghazi, was fed mis-intelligence that INS Vikrant was at Vizag when it was actually at a secret cove."),
     C("Ghazi was sent a long distance to seek out the aircraft carrier INS Vikrant; The Wire gives a 3,000-mile voyage.", "why long mission vikrant far miles knew", "fact", [IITK, WI, BR],
       "the submarine PNS Ghazi which had been deployed long distance to seek out the Vikrant, was sunk on Dec 3 at Vishakhapatnam harbour."),
-    C("Vikrant was hidden at a secret cove while Ghazi was fed false information that it was at Vizag.", "hide cove misinfo drama yes net", "fact", [IITK, BR, RD],
+    C("Vikrant was hidden at a secret cove while Ghazi was fed false information that it was at Vizag.", "hide cove misinfo yes net", "fact", [IITK, BR, RD],
       "was fed mis-intelligence that INS Vikrant was at Vizag when it was actually at a secret cove."),
+    C("Krishnan: much more rations, especially meat and fresh vegetables, were ordered at Visakhapatnam so that bazaar rumours would reach spies.", "drama rumour", "fact", [I1, IITK, BR],
+      "we ordered much more rations, especially meat and fresh vegetables, from our contractors"),
+    C("An unclassified private telegram, as if from a sailor of Vikrant, asked about his sick mother, to be overheard by the enemy.", "telegram tele2", "fact", [I1, IITK, BR],
+      "asking about the welfare of his mother"),
+    C("A signal from Karachi to Ghazi, recovered from the wreck, said the carrier was in port.", "signal", "fact", [I1, IITK, BR],
+      "In a secret signal which we recovered from the sunken GHAZI"),
+    C("Among the floating debris was a lifebelt with the old name Diablo.", "jacket", "fact", [SI, N1, I2],
+      "Among the debris was a lifebelt with"),
+    C("A diver put his hand on the ship's side and felt the letters of GHAZI.", "diver", "fact", [I2, I1, BR],
+      "he had put his hand on the ships side and felt the letters of GHAZI"),
+    C("The eggs inside the submarine were totally intact although the explosion had destroyed its forward end (told by Navy divers' officers).", "eggs", "disputed", [I2, I1, BR],
+      "the eggs inside the submarine were totally intact"),
+    C("In December 1980 a Navy officer wrote that all Ghazi papers and signals had been destroyed that year.", "papers gone", "fact", [TI, I2, BR],
+      "all Gazi papers and signals were destroyed this year"),
     C("The destroyer INS Rajput acted as the decoy for Vikrant.", "bait decoy night_eye danger", "fact", [IITK, BR, N1], "The destroyer INS Rajput, was acting as decoy for the Vikrant."),
     C("The Eastern Naval Command has its base at Visakhapatnam (since 1947).", "port", "fact", [GV, BR, IP], "The Eastern Naval Command established its base in Visakhapatnam."),
     C("Rajput sailed before midnight of 3/4 December and went out along the narrow channel.", "q2 sail channel channel0 clear", "fact", [IITK, BR, IP],
@@ -455,15 +492,18 @@ b.write("ghazi-vizag", {
         ("G.M. Hiranandani, Transition to Triumph: History of the Indian Navy 1965-1975 (book excerpts, IIT Kanpur)", IITK), ("History of Visakhapatnam - Greater Visakhapatnam Municipal Corporation", GV),
         ("The Sinking of the Ghazi - Bharat Rakshak", BR), ("PNS Ghazi - Indpaedia (India Today and Hiranandani texts)", IP), ("Admiral S.M. Nanda interview - Rediff (2007)", RD),
         ("In 1971 war, Pak sub sunk for unknown reasons: ex-Navy chief - The Indian Express (2011)", IE), ("Adm. Arun Prakash on the Navy in 1971 - The Wire (2021)", WI),
-        ("Pak submarine disaster in 1971 remains a mystery - The News (2016)", N1), ("USS Diablo (SS-479) - uboat.net", UB)]],
+        ("Pak submarine disaster in 1971 remains a mystery - The News (2016)", N1), ("USS Diablo (SS-479) - uboat.net", UB),
+        ("1971 War: The Sinking of the Ghazi - Indian Defence Review (archived)", I1), ("Lt Gen J.F.R. Jacob on the sinking of Ghazi - Sify (2010, archived)", SI),
+        ("Now, no record of Navy sinking Pakistani submarine in 1971 - The Times of India (2010, archived)", TI)]],
     "comment": "ఘాజీని ఏది ముంచింది అనుకుంటున్నారు? రాజ్‌పుత్ ఛార్జులా, తన మైనా, లేక హైడ్రోజనా?",
     "queue_order": ORDER, "claims": claims,
     "shorts": [
         {"from": K_["night"], "to": K_["why"], "title": "వైజాగ్‌లో అర్ధరాత్రి భూకంపం? కాదు! | PNS Ghazi Vizag Telugu", "comment": "ఆ రాత్రి మీ ఇంట్లో పెద్దవాళ్ళు ఎవరైనా ఆ శబ్దం విన్నారా?"},
-        {"from": K_["misinfo"], "to": K_["worked"], "title": "ఎరగా వెళ్ళిన పాత షిప్! | INS Rajput Ghazi Telugu", "comment": "ఆ షిప్‌లో మీరుంటే భయపడేవాళ్లా?"},
+        {"from": K_["bait"], "to": K_["worked"], "title": "ఎరగా వెళ్ళిన పాత షిప్! | INS Rajput Ghazi Telugu", "comment": "ఆ షిప్‌లో మీరుంటే భయపడేవాళ్లా?"},
         {"from": K_["clear"], "to": K_["onward"], "title": "అర మైలు ముందు నీళ్ళలో కలకలం! | Ghazi Sinking Night Telugu", "comment": "ఆ రెండు ఛార్జులే ఘాజీని ముంచాయా? మీ మాట రాయండి."},
         {"from": K_["d3"], "to": K_["inner"], "title": "బయటికి చిరిగిన సబ్‌మెరైన్! | Ghazi Wreck Mystery Telugu", "comment": "లోపలి పేలుడా, బయటి బాంబా? మీరేమనుకుంటున్నారు?"}],
     "more_shorts": [
+        {"from": K_["misinfo"], "to": K_["tele2"], "title": "అమ్మకి బాగోలేదా? ఆ టెలిగ్రామ్ ఒక వల! | Ghazi Telegram Trap Telugu", "comment": "ఆ టెలిగ్రామ్ చూస్తే మీరైనా నమ్మేవాళ్ళా?"},
         {"from": K_["hunter"], "to": K_["mission"], "title": "అమెరికాలో పుట్టిన పాక్ సబ్‌మెరైన్! | Ghazi Diablo Telugu", "comment": "ఒక సబ్‌మెరైన్ పేరు ఎందుకు మార్చి ఉంటారు?"},
         {"from": K_["crash"], "to": K_["neat"], "title": "చీకట్లో కంగారు డైవ్! | Ghazi Last Minutes Telugu", "comment": "ఆ చీకట్లో ఆ సబ్‌మెరైన్ కెప్టెన్ ఏం చేసి ఉండాల్సింది?"},
         {"from": K_["doubt"], "to": K_["d1d"], "title": "పేలుడు ఏ రాత్రి జరిగింది? | Ghazi Mystery Telugu", "comment": "తేదీలు ఇలా మారడం మీకు వింతగా అనిపిస్తోందా?"},

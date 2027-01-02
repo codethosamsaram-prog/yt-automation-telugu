@@ -126,6 +126,18 @@
   {
    "title": "USS Diablo (SS-479) - uboat.net",
    "url": "https://uboat.net/allies/warships/ship/5903.html"
+  },
+  {
+   "title": "1971 War: The Sinking of the Ghazi - Indian Defence Review (archived)",
+   "url": "https://web.archive.org/web/2017/http://www.indiandefencereview.com/spotlights/1971-war-the-sinking-of-the-ghazi/"
+  },
+  {
+   "title": "Lt Gen J.F.R. Jacob on the sinking of Ghazi - Sify (2010, archived)",
+   "url": "https://web.archive.org/web/20100528130109/http://sify.com/news/the-truth-behind-the-navy-s-sinking-of-ghazi-news-columns-kfztj3bhjeh.html"
+  },
+  {
+   "title": "Now, no record of Navy sinking Pakistani submarine in 1971 - The Times of India (2010, archived)",
+   "url": "https://web.archive.org/web/20100514003739/http://timesofindia.indiatimes.com/india/Now-no-record-of-Navy-sinking-Pakistani-submarine-in-1971/articleshow/5919209.cms"
   }
  ],
  "comment": "ఘాజీని ఏది ముంచింది అనుకుంటున్నారు? రాజ్‌పుత్ ఛార్జులా, తన మైనా, లేక హైడ్రోజనా?",
@@ -172,9 +184,8 @@
     26,
     27,
     30,
-    31,
-    39,
-    123
+    42,
+    132
    ],
    "status": "fact",
    "sources": [
@@ -185,12 +196,106 @@
    "quote": "was fed mis-intelligence that INS Vikrant was at Vizag when it was actually at a secret cove."
   },
   {
+   "claim": "Krishnan: much more rations, especially meat and fresh vegetables, were ordered at Visakhapatnam so that bazaar rumours would reach spies.",
+   "beats": [
+    31,
+    32
+   ],
+   "status": "fact",
+   "sources": [
+    "https://web.archive.org/web/2017/http://www.indiandefencereview.com/spotlights/1971-war-the-sinking-of-the-ghazi/",
+    "https://cse.iitk.ac.in/users/amit/books/hiranandani-2000-transition-to-triumph.html",
+    "https://www.bharat-rakshak.com/navy/history/1971war/ghazi-sinking/"
+   ],
+   "quote": "we ordered much more rations, especially meat and fresh vegetables, from our contractors"
+  },
+  {
+   "claim": "An unclassified private telegram, as if from a sailor of Vikrant, asked about his sick mother, to be overheard by the enemy.",
+   "beats": [
+    33,
+    34
+   ],
+   "status": "fact",
+   "sources": [
+    "https://web.archive.org/web/2017/http://www.indiandefencereview.com/spotlights/1971-war-the-sinking-of-the-ghazi/",
+    "https://cse.iitk.ac.in/users/amit/books/hiranandani-2000-transition-to-triumph.html",
+    "https://www.bharat-rakshak.com/navy/history/1971war/ghazi-sinking/"
+   ],
+   "quote": "asking about the welfare of his mother"
+  },
+  {
+   "claim": "A signal from Karachi to Ghazi, recovered from the wreck, said the carrier was in port.",
+   "beats": [
+    43
+   ],
+   "status": "fact",
+   "sources": [
+    "https://web.archive.org/web/2017/http://www.indiandefencereview.com/spotlights/1971-war-the-sinking-of-the-ghazi/",
+    "https://cse.iitk.ac.in/users/amit/books/hiranandani-2000-transition-to-triumph.html",
+    "https://www.bharat-rakshak.com/navy/history/1971war/ghazi-sinking/"
+   ],
+   "quote": "In a secret signal which we recovered from the sunken GHAZI"
+  },
+  {
+   "claim": "Among the floating debris was a lifebelt with the old name Diablo.",
+   "beats": [
+    65
+   ],
+   "status": "fact",
+   "sources": [
+    "https://web.archive.org/web/20100528130109/http://sify.com/news/the-truth-behind-the-navy-s-sinking-of-ghazi-news-columns-kfztj3bhjeh.html",
+    "https://www.thenews.com.pk/print/170120-Pak-submarine-disaster-in-1971-remains-a-mystery",
+    "https://web.archive.org/web/2017/http://www.indiandefencereview.com/spotlights/1971-war-the-sinking-of-the-ghazi/2/"
+   ],
+   "quote": "Among the debris was a lifebelt with"
+  },
+  {
+   "claim": "A diver put his hand on the ship's side and felt the letters of GHAZI.",
+   "beats": [
+    67
+   ],
+   "status": "fact",
+   "sources": [
+    "https://web.archive.org/web/2017/http://www.indiandefencereview.com/spotlights/1971-war-the-sinking-of-the-ghazi/2/",
+    "https://web.archive.org/web/2017/http://www.indiandefencereview.com/spotlights/1971-war-the-sinking-of-the-ghazi/",
+    "https://www.bharat-rakshak.com/navy/history/1971war/ghazi-sinking/"
+   ],
+   "quote": "he had put his hand on the ships side and felt the letters of GHAZI"
+  },
+  {
+   "claim": "The eggs inside the submarine were totally intact although the explosion had destroyed its forward end (told by Navy divers' officers).",
+   "beats": [
+    115
+   ],
+   "status": "disputed",
+   "sources": [
+    "https://web.archive.org/web/2017/http://www.indiandefencereview.com/spotlights/1971-war-the-sinking-of-the-ghazi/2/",
+    "https://web.archive.org/web/2017/http://www.indiandefencereview.com/spotlights/1971-war-the-sinking-of-the-ghazi/",
+    "https://www.bharat-rakshak.com/navy/history/1971war/ghazi-sinking/"
+   ],
+   "quote": "the eggs inside the submarine were totally intact"
+  },
+  {
+   "claim": "In December 1980 a Navy officer wrote that all Ghazi papers and signals had been destroyed that year.",
+   "beats": [
+    120,
+    121
+   ],
+   "status": "fact",
+   "sources": [
+    "https://web.archive.org/web/20100514003739/http://timesofindia.indiatimes.com/india/Now-no-record-of-Navy-sinking-Pakistani-submarine-in-1971/articleshow/5919209.cms",
+    "https://web.archive.org/web/2017/http://www.indiandefencereview.com/spotlights/1971-war-the-sinking-of-the-ghazi/2/",
+    "https://www.bharat-rakshak.com/navy/history/1971war/ghazi-sinking/"
+   ],
+   "quote": "all Gazi papers and signals were destroyed this year"
+  },
+  {
    "claim": "The destroyer INS Rajput acted as the decoy for Vikrant.",
    "beats": [
-    32,
-    33,
-    34,
-    35
+    35,
+    36,
+    37,
+    38
    ],
    "status": "fact",
    "sources": [
@@ -203,7 +308,7 @@
   {
    "claim": "The Eastern Naval Command has its base at Visakhapatnam (since 1947).",
    "beats": [
-    36
+    39
    ],
    "status": "fact",
    "sources": [
@@ -216,11 +321,11 @@
   {
    "claim": "Rajput sailed before midnight of 3/4 December and went out along the narrow channel.",
    "beats": [
-    43,
-    44,
-    45,
-    37,
-    47
+    47,
+    48,
+    49,
+    40,
+    51
    ],
    "status": "fact",
    "sources": [
@@ -233,9 +338,9 @@
   {
    "claim": "Clear of the harbour, the commanding officer saw a severe disturbance in the water about half a mile ahead and took it for a diving submarine.",
    "beats": [
-    48,
-    49,
-    50
+    52,
+    53,
+    54
    ],
    "status": "fact",
    "sources": [
@@ -248,9 +353,9 @@
   {
    "claim": "He closed the spot at speed and dropped two depth charges, then went on with his main mission.",
    "beats": [
-    51,
-    52,
-    54
+    55,
+    56,
+    58
    ],
    "status": "fact",
    "sources": [
@@ -263,10 +368,10 @@
   {
    "claim": "A little later a very loud explosion was heard by the Coast Battery and reported to the Maritime Operations Room; the time was 0015 hours.",
    "beats": [
-    55,
-    56,
-    57,
-    58,
+    59,
+    60,
+    61,
+    62,
     0
    ],
    "status": "fact",
@@ -281,9 +386,9 @@
    "claim": "The clock recovered from the Ghazi had stopped at the same time as the explosion, 0015.",
    "beats": [
     3,
-    63,
-    64,
-    61
+    69,
+    70,
+    66
    ],
    "status": "fact",
    "sources": [
@@ -298,8 +403,8 @@
    "beats": [
     1,
     2,
-    59,
-    60
+    63,
+    64
    ],
    "status": "fact",
    "sources": [
@@ -312,11 +417,11 @@
   {
    "claim": "There was a blackout and all navigational lights were switched off, which made it very hard for Ghazi to fix her position.",
    "beats": [
-    40,
-    41,
-    79,
-    80,
-    42
+    44,
+    45,
+    85,
+    86,
+    46
    ],
    "status": "fact",
    "sources": [
@@ -328,9 +433,9 @@
   {
    "claim": "Naval experts judged the night from the position of Ghazi's rudder, the extent of the damage and notes on the recovered charts.",
    "beats": [
-    74,
-    75,
-    76
+    80,
+    81,
+    82
    ],
    "status": "fact",
    "sources": [
@@ -342,11 +447,11 @@
   {
    "claim": "Their assessment: Ghazi came up to periscope or surface depth to fix her position, probably saw or heard a destroyer coming almost head-on, dived in a hurry with the rudder hard over to get away to seaward.",
    "beats": [
-    77,
-    81,
-    82,
     83,
-    84
+    87,
+    88,
+    89,
+    90
    ],
    "status": "fact",
    "sources": [
@@ -358,11 +463,11 @@
   {
    "claim": "In the crash dive her nose may have hit the shallow ground; a fire probably broke out forward where mines and torpedoes were, fully armed.",
    "beats": [
-    85,
-    86,
-    87,
+    91,
+    92,
+    93,
     22,
-    114
+    123
    ],
    "status": "fact",
    "sources": [
@@ -374,8 +479,8 @@
   {
    "claim": "The charges were dropped so close to the wreck's position that some damage to Ghazi is a very high probability (Krishnan).",
    "beats": [
-    89,
-    90
+    95,
+    96
    ],
    "status": "fact",
    "sources": [
@@ -387,8 +492,8 @@
   {
    "claim": "Vice Admiral N. Krishnan wrote the book No Way But Surrender and there names Rajput's charges as the prime reason.",
    "beats": [
-    91,
-    92
+    97,
+    98
    ],
    "status": "fact",
    "sources": [
@@ -401,9 +506,9 @@
   {
    "claim": "The official answer credits INS Rajput with destroying the Ghazi off Visakhapatnam; the Visakhapatnam corporation's history says so.",
    "beats": [
-    66,
-    67,
-    68
+    72,
+    73,
+    74
    ],
    "status": "disputed",
    "sources": [
@@ -416,8 +521,8 @@
   {
    "claim": "Vice Admiral G.M. Hiranandani was the Navy's official historian and wrote Transition to Triumph.",
    "beats": [
-    94,
-    95
+    100,
+    101
    ],
    "status": "fact",
    "sources": [
@@ -430,11 +535,11 @@
   {
    "claim": "Other accounts say the blast came a night earlier; a former Navy chief wrote the night of 1/2 December.",
    "beats": [
-    97,
-    98,
-    99,
-    100,
-    94
+    103,
+    104,
+    105,
+    106,
+    100
    ],
    "status": "disputed",
    "sources": [
@@ -448,10 +553,10 @@
   {
    "claim": "One account says Rajput got a heavy jolt from the blast; another says no one on Rajput appears to have heard it.",
    "beats": [
-    101,
-    102,
-    103,
-    104
+    107,
+    108,
+    109,
+    110
    ],
    "status": "disputed",
    "sources": [
@@ -464,13 +569,13 @@
   {
    "claim": "The damage indicates an internal explosion: the hull was blown outwards.",
    "beats": [
-    69,
-    62,
-    105,
-    106,
-    107,
-    108,
-    109
+    75,
+    68,
+    111,
+    112,
+    113,
+    114,
+    116
    ],
    "status": "disputed",
    "sources": [
@@ -483,9 +588,9 @@
   {
    "claim": "In 2011 former Navy chief Arun Prakash said Ghazi sank for 'unknown reasons'; in 2021 he wrote it sank due to an internal explosion. The Navy has maintained Rajput sank it.",
    "beats": [
-    110,
-    111,
-    112
+    117,
+    118,
+    119
    ],
    "status": "disputed",
    "sources": [
@@ -498,10 +603,10 @@
   {
    "claim": "It could have been a malfunction of one of the mines it carried, or a hydrogen explosion; Pakistani accounts blame its own mines or an internal explosion.",
    "beats": [
-    113,
-    115,
-    116,
-    117
+    122,
+    124,
+    125,
+    126
    ],
    "status": "disputed",
    "sources": [
@@ -515,8 +620,8 @@
    "claim": "Hydrogen accumulates during charging and discharging of submarine batteries.",
    "beats": [
     21,
-    118,
-    119
+    127,
+    128
    ],
    "status": "fact",
    "sources": [
@@ -529,9 +634,9 @@
    "claim": "Vikrant's later operations against ports and shipping were very effective; Ghazi never reached it.",
    "beats": [
     15,
-    124,
-    121,
-    122
+    133,
+    130,
+    131
    ],
    "status": "fact",
    "sources": [
@@ -550,25 +655,31 @@
    "comment": "ఆ రాత్రి మీ ఇంట్లో పెద్దవాళ్ళు ఎవరైనా ఆ శబ్దం విన్నారా?"
   },
   {
-   "from": 30,
-   "to": 38,
+   "from": 35,
+   "to": 41,
    "title": "ఎరగా వెళ్ళిన పాత షిప్! | INS Rajput Ghazi Telugu",
    "comment": "ఆ షిప్‌లో మీరుంటే భయపడేవాళ్లా?"
   },
   {
-   "from": 47,
-   "to": 54,
+   "from": 51,
+   "to": 58,
    "title": "అర మైలు ముందు నీళ్ళలో కలకలం! | Ghazi Sinking Night Telugu",
    "comment": "ఆ రెండు ఛార్జులే ఘాజీని ముంచాయా? మీ మాట రాయండి."
   },
   {
-   "from": 105,
-   "to": 109,
+   "from": 111,
+   "to": 116,
    "title": "బయటికి చిరిగిన సబ్‌మెరైన్! | Ghazi Wreck Mystery Telugu",
    "comment": "లోపలి పేలుడా, బయటి బాంబా? మీరేమనుకుంటున్నారు?"
   }
  ],
  "more_shorts": [
+  {
+   "from": 30,
+   "to": 34,
+   "title": "అమ్మకి బాగోలేదా? ఆ టెలిగ్రామ్ ఒక వల! | Ghazi Telegram Trap Telugu",
+   "comment": "ఆ టెలిగ్రామ్ చూస్తే మీరైనా నమ్మేవాళ్ళా?"
+  },
   {
    "from": 8,
    "to": 12,
@@ -576,20 +687,20 @@
    "comment": "ఒక సబ్‌మెరైన్ పేరు ఎందుకు మార్చి ఉంటారు?"
   },
   {
-   "from": 83,
-   "to": 88,
+   "from": 89,
+   "to": 94,
    "title": "చీకట్లో కంగారు డైవ్! | Ghazi Last Minutes Telugu",
    "comment": "ఆ చీకట్లో ఆ సబ్‌మెరైన్ కెప్టెన్ ఏం చేసి ఉండాల్సింది?"
   },
   {
-   "from": 96,
-   "to": 100,
+   "from": 102,
+   "to": 106,
    "title": "పేలుడు ఏ రాత్రి జరిగింది? | Ghazi Mystery Telugu",
    "comment": "తేదీలు ఇలా మారడం మీకు వింతగా అనిపిస్తోందా?"
   },
   {
-   "from": 113,
-   "to": 120,
+   "from": 122,
+   "to": 129,
    "title": "ఘాజీని ముంచిన మూడు జవాబులు! | PNS Ghazi Telugu",
    "comment": "ఈ మూడింట్లో మీరు ఏది నమ్ముతారు?"
   }
@@ -1427,24 +1538,24 @@
    ]
   },
   {
-   "narration": "శత్రువు చెవిలో పడేలా, విక్రాంత్ ఇంకా ఇక్కడే ఉన్నట్టు ఒక నాటకం మొదలైంది.",
-   "narration_roman": "Shathruvu chevilo padelaa, Vikrant inkaa ikkade unnattu oka naatakam modalaindi.",
+   "narration": "వైజాగ్ కాంట్రాక్టర్లకి, మామూలు కంటే చాలా ఎక్కువ మాంసం, కూరగాయలు ఆర్డర్ ఇచ్చారు.",
+   "narration_roman": "Vizag contractorlaki, maamoolu kante chaalaa ekkuva maamsam, kooragaayalu order ichaaru.",
    "chapter": 2,
    "search": "File:Victory at sea monument on Vizag beach road.jpg",
    "visual_type": "ai_image",
-   "visual": "a black telephone and a headset on a steel desk beside a radio set with glowing dials",
+   "visual": "crates of fresh vegetables and covered baskets stacked high on a handcart in a harbour-side market lane",
    "shots": [
     {
      "still": {
-      "subject": "a black telephone and a headset on a steel desk beside a radio set with glowing dials",
-      "moment": "a play is staged for the enemy's ears",
-      "people": "Indian naval officers in white uniforms seen only from behind, faces not visible",
-      "setting": "a naval operations room in India in 1971, a large wall chart of the coast, a teleprinter, black telephones, steel desks",
-      "weather": "still air indoors",
-      "light": "white tube lights and one desk lamp",
-      "camera": "close shot, 50 mm lens",
+      "subject": "crates of fresh vegetables and covered baskets stacked high on a handcart in a harbour-side market lane",
+      "moment": "far more food than the town's ships need",
+      "people": "two Indian porters seen from behind, faces not visible",
+      "setting": "a wholesale market lane near the Visakhapatnam harbour in 1971",
+      "weather": "humid early morning",
+      "light": "soft grey morning light",
+      "camera": "medium shot, 35 mm lens",
       "grade": "faded 1970s colour film, green and cream",
-      "details": "coiled cord, glowing dials, a logbook",
+      "details": "green gourds, onions, jute sacks, wet stone",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
      "motion": "pan_left"
@@ -1452,8 +1563,84 @@
    ]
   },
   {
-   "narration": "ఆ వలకి ఎర కావాలి. ఆ ఎర ఒక పాత డిస్ట్రాయర్, ఐ ఎన్ ఎస్ రాజ్‌పుత్.",
-   "narration_roman": "Aa valaki era kaavaali. Aa era oka paatha destroyer, I N S Rajput.",
+   "narration": "పెద్ద షిప్ వచ్చిందని బజార్‌లో పుకారు పుట్టాలి. అది గూఢచారుల చెవిలో పడాలి. అదీ ప్లాన్.",
+   "narration_roman": "Pedda ship vachindani bazaar lo pukaaru puttaali. Adi goodhachaarula chevilo padaali. Adee plan.",
+   "chapter": 2,
+   "search": "File:Victory at sea monument on Vizag beach road.jpg",
+   "visual_type": "ai_image",
+   "visual": "a small crowded tea stall in a harbour lane, glasses of tea on a wooden bench, heads leaning close together",
+   "shots": [
+    {
+     "still": {
+      "subject": "a small crowded tea stall in a harbour lane, glasses of tea on a wooden bench, heads leaning close together",
+      "moment": "a rumour passes from ear to ear",
+      "people": "Indian dock workers in lungis and cotton shirts seen from behind, faces not visible",
+      "setting": "a tea stall in Visakhapatnam in 1971",
+      "weather": "humid evening",
+      "light": "one weak yellow bulb",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "faded 1970s colour film, green and cream",
+      "details": "tea glasses, a kerosene stove, steam",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
+     },
+     "motion": "zoom_in"
+    }
+   ]
+  },
+  {
+   "narration": "ఒక టెలిగ్రామ్ కూడా వెళ్ళింది. విక్రాంత్ నావికుడు, తన అమ్మ ఆరోగ్యం ఎలా ఉందని అడుగుతున్నట్టు.",
+   "narration_roman": "Oka telegram koodaa vellindi. Vikrant naavikudu, thana amma aarogyam elaa undani aduguthunnattu.",
+   "chapter": 2,
+   "search": "File:Victory at sea monument on Vizag beach road.jpg",
+   "visual_type": "ai_image",
+   "visual": "a brass telegraph key under a desk lamp, a blank folded paper slip beside it",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "a brass telegraph key under a desk lamp, a blank folded paper slip beside it",
+      "moment": "a private message goes out on the open air",
+      "people": "only the fingertips of one hand on the key",
+      "setting": "a naval operations room in India in 1971, a large wall chart of the coast, a teleprinter, black telephones, steel desks",
+      "weather": "still air indoors",
+      "light": "white tube lights and one desk lamp",
+      "camera": "macro close-up, 100 mm lens",
+      "grade": "faded 1970s colour film, green and cream",
+      "details": "worn brass key, a blank paper slip, a pencil",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
+     },
+     "motion": "pan_right"
+    }
+   ]
+  },
+  {
+   "narration": "చూడటానికి ఒక కొడుకు బాధ. నిజానికి అది, శత్రువు వినాలని వేసిన ఎర. మరి శత్రువు నమ్మాడా?",
+   "narration_roman": "Choodataaniki oka koduku baadha. Nijaaniki adi, shathruvu vinaalani vesina era. Mari shathruvu nammaadaa?",
+   "chapter": 2,
+   "search": "File:Victory at sea monument on Vizag beach road.jpg",
+   "visual_type": "ai_image",
+   "visual": "a radio listener's empty chair, a headset lying on an open blank logbook beside a receiver with glowing dials",
+   "shots": [
+    {
+     "still": {
+      "subject": "a radio listener's empty chair, a headset lying on an open blank logbook beside a receiver with glowing dials",
+      "moment": "someone far away is listening",
+      "people": "no people visible",
+      "setting": "a naval operations room in India in 1971, a large wall chart of the coast, a teleprinter, black telephones, steel desks",
+      "weather": "still air indoors",
+      "light": "white tube lights and one desk lamp",
+      "camera": "close shot, 50 mm lens",
+      "grade": "faded 1970s colour film, green and cream",
+      "details": "headset, glowing dials, blank pages",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
+     },
+     "motion": "zoom_out"
+    }
+   ]
+  },
+  {
+   "narration": "మన నేవీ, ఒక పాత షిప్‌ని కూడా ఎరగా పంపింది. దాని పేరు ఐ ఎన్ ఎస్ రాజ్‌పుత్.",
+   "narration_roman": "Mana Navy, oka paatha ship ni koodaa eragaa pampindi. Daani peru I N S Rajput.",
    "chapter": 2,
    "search": "File:HMS Rotherham 1942 IWM FL 10240.jpg",
    "visual_type": "ai_image",
@@ -1464,7 +1651,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     }
    ]
@@ -1511,7 +1698,7 @@
       "details": "a faint outline, black water",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "pan_right"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -1536,7 +1723,7 @@
       "details": "a faint silhouette of the hull above, dark water",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "label": "BAIT",
      "label_te": "ఎర"
     }
@@ -1556,7 +1743,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "footage_pick": 1,
      "pick": 1
     }
@@ -1583,7 +1770,7 @@
       "details": "rocks, surf line, a dark buoy",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "label": "ONE WAY OUT",
      "label_te": "ఒకటే దారి"
     }
@@ -1602,7 +1789,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "pick": 1
     }
    ]
@@ -1628,9 +1815,34 @@
       "details": "a tiny wake, far-off dark hills",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_out",
+     "motion": "pan_right",
      "label": "SEARCHING",
      "label_te": "వెతుకులాట"
+    }
+   ]
+  },
+  {
+   "narration": "కరాచీ నుంచి ఘాజీకి వెళ్ళిన ఒక సిగ్నల్ తర్వాత దొరికింది. క్యారియర్ పోర్ట్‌లోనే ఉంది అని అందులో ఉంది.",
+   "narration_roman": "Karachi nunchi Ghazi ki vellina oka signal tharvaatha dorikindi. Carrier port lone undi ani andulo undi.",
+   "chapter": 2,
+   "search": "File:Victory at sea monument on Vizag beach road.jpg",
+   "visual_type": "ai_image",
+   "visual": "a crumpled water-stained blank paper slip drying on a steel tray under a lamp",
+   "shots": [
+    {
+     "still": {
+      "subject": "a crumpled water-stained blank paper slip drying on a steel tray under a lamp",
+      "moment": "the message that came up from the wreck",
+      "people": "no people visible",
+      "setting": "a naval operations room in India in 1971, a large wall chart of the coast, a teleprinter, black telephones, steel desks",
+      "weather": "still air indoors",
+      "light": "white tube lights and one desk lamp",
+      "camera": "macro close-up, 100 mm lens",
+      "grade": "faded 1970s colour film, green and cream",
+      "details": "wrinkled wet paper with no writing, steel tray, water drops",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
+     },
+     "motion": "zoom_out"
     }
    ]
   },
@@ -2187,6 +2399,31 @@
    ]
   },
   {
+   "narration": "తెల్లవారాక, నీళ్ళ మీద తేలుతున్న వస్తువుల్లో ఒక లైఫ్ జాకెట్ దొరికింది. దాని మీద పేరు... డయాబ్లో.",
+   "narration_roman": "Thellavaaraaka, neella meeda theluthunna vasthuvullo oka life jacket dorikindi. Daani meeda peru... Diablo.",
+   "chapter": 4,
+   "search": "File:Interior of INS Kursura (S20), the submarine museum in Vizag 09.jpg",
+   "visual_type": "ai_image",
+   "visual": "an old faded canvas life jacket floating on grey-green sea water beside a small wooden fishing boat",
+   "shots": [
+    {
+     "still": {
+      "subject": "an old faded canvas life jacket floating on grey-green sea water beside a small wooden fishing boat",
+      "moment": "the sea gives back one clue",
+      "people": "only the dark hands of one fisherman reaching down",
+      "setting": "the sea off Visakhapatnam in 1971",
+      "weather": "calm morning after a dark night",
+      "light": "pale early morning light",
+      "camera": "medium shot, 50 mm lens",
+      "grade": "murky green and grey, realistic underwater photo",
+      "details": "wet canvas, loose straps, oil sheen on the water",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
+     },
+     "motion": "pan_left"
+    }
+   ]
+  },
+  {
    "narration": "తర్వాత సముద్రం అడుగున ఉన్న ఆ శిథిలం నుంచి, కొన్ని వస్తువులు బయటికి తీశారు.",
    "narration_roman": "Tharvaatha samudram aduguna unna aa shithilam nunchi, konni vasthuvulu bayatiki theeshaaru.",
    "chapter": 3,
@@ -2200,9 +2437,34 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "zoom_in",
      "footage_pick": 1,
      "pick": 1
+    }
+   ]
+  },
+  {
+   "narration": "ఒక డైవర్ కిందికి వెళ్ళి, ఆ సబ్‌మెరైన్ గోడ మీద చెయ్యి పెట్టాడు. వేళ్ళకి అక్షరాలు తగిలాయి... ఘాజీ.",
+   "narration_roman": "Oka diver kindiki velli, aa submarine goda meeda cheyyi pettaadu. Vellaki aksharaalu thagilaayi... Ghazi.",
+   "chapter": 4,
+   "search": "File:Interior of INS Kursura (S20), the submarine museum in Vizag 09.jpg",
+   "visual_type": "ai_image",
+   "visual": "the gloved hand of a diver resting on a dark riveted steel hull under water",
+   "shots": [
+    {
+     "still": {
+      "subject": "the gloved hand of a diver resting on a dark riveted steel hull under water",
+      "moment": "reading a name by touch",
+      "people": "only one gloved hand and forearm",
+      "setting": "the murky seabed off Visakhapatnam",
+      "weather": "silty still water",
+      "light": "dim green light from above",
+      "camera": "close shot, 35 mm lens",
+      "grade": "murky green and grey, realistic underwater photo",
+      "details": "rivets, silt, small bubbles, rough steel",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
+     },
+     "motion": "pan_right"
     }
    ]
   },
@@ -2227,7 +2489,7 @@
       "details": "silt, twisted plates, small fish",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "label": "THE WRECK",
      "label_te": "శిథిలం"
     }
@@ -2255,7 +2517,7 @@
       "details": "water drops, rust, a coil of rope",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "pan_right",
+     "motion": "pan_left",
      "label": "12:15"
     }
    ]
@@ -2302,7 +2564,7 @@
       "details": "soft ripples, grey light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ]
   },
@@ -2327,7 +2589,7 @@
       "details": "a pin, a sea chart, a pencil",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "pan_left",
+     "motion": "pan_right",
      "label": "OFFICIAL VERSION",
      "label_te": "అధికారిక జవాబు"
     }
@@ -2346,7 +2608,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ]
@@ -2365,7 +2627,7 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "footage_pick": 1,
      "pick": 1
     }
@@ -2392,7 +2654,7 @@
       "details": "silt, torn steel, drifting particles",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "label": "DOESN'T FIT",
      "label_te": "సరిపోలేదు"
     }
@@ -2507,7 +2769,7 @@
     }
    ],
    "cta": true,
-   "seed_beat": 71
+   "seed_beat": 77
   },
   {
    "narration": "శిథిలం మాట్లాడదు. కానీ దానికి మూడు గుర్తులు ఉన్నాయి.",
@@ -2522,11 +2784,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
-   "seed_beat": 70
+   "seed_beat": 76
   },
   {
    "narration": "రడ్డర్ ఏ వైపు తిరిగి ఉంది, డ్యామేజ్ ఎంత, చార్టుల మీద ఏం రాసి ఉంది.",
@@ -2558,7 +2820,7 @@
      ]
     }
    },
-   "seed_beat": 71
+   "seed_beat": 77
   },
   {
    "narration": "రడ్డర్ అంటే సబ్‌మెరైన్ తోక దగ్గర ఉండే స్టీరింగ్. దాన్ని ఎటు తిప్పితే, సబ్‌మెరైన్ అటు తిరుగుతుంది.",
@@ -2581,12 +2843,12 @@
       "details": "propeller blades, silt, rust",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "label": "RUDDER HARD OVER",
      "label_te": "పూర్తిగా ఒక పక్కకి"
     }
    ],
-   "seed_beat": 72
+   "seed_beat": 78
   },
   {
    "narration": "ఈ గుర్తులతో నేవీ నిపుణులు ఆ రాత్రిని మళ్ళీ కలిపి చూశారు.",
@@ -2609,10 +2871,10 @@
       "details": "pencil lines, crosses, an eraser",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
-   "seed_beat": 73
+   "seed_beat": 79
   },
   {
    "narration": "నేవీ నిపుణుల అంచనా ఇది. ఘాజీ తను ఎక్కడ ఉందో చూసుకోవడానికి పైకి వచ్చింది.",
@@ -2635,7 +2897,7 @@
       "details": "a tiny white wake, black water",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "label": "PERISCOPE",
      "label_te": "పెరిస్కోప్",
      "clip": {
@@ -2649,7 +2911,7 @@
      "clip_from": "still"
     }
    ],
-   "seed_beat": 74
+   "seed_beat": 80
   },
   {
    "narration": "పెరిస్కోప్ అంటే, నీళ్ళ కింద నుంచి పైకి చూసే ఒక పొడవాటి కన్ను.",
@@ -2664,11 +2926,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
-   "seed_beat": 75
+   "seed_beat": 81
   },
   {
    "narration": "కానీ బ్లాక్‌అవుట్ వల్ల, బయట ఒక్క లైట్ కూడా కనిపించలేదు.",
@@ -2691,10 +2953,10 @@
       "details": "black hills, black water",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
-   "seed_beat": 76
+   "seed_beat": 82
   },
   {
    "narration": "పైన నల్లటి ఆకాశం, దూరంగా నల్లటి కొండలు. ఎటు చూసినా ఒకటే చీకటి.",
@@ -2710,12 +2972,12 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "footage_pick": 1,
      "pick": 1
     }
    ],
-   "seed_beat": 77
+   "seed_beat": 83
   },
   {
    "narration": "అప్పుడే ఒక డిస్ట్రాయర్ తన వైపే దూసుకొస్తూ కనిపించి ఉండాలి.",
@@ -2738,11 +3000,11 @@
       "details": "bow wave, dark hull",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "label": "HEAD-ON"
     }
    ],
-   "seed_beat": 78
+   "seed_beat": 84
   },
   {
    "narration": "చీకట్లో ఒక యుద్ధ నౌక మీదకి దూసుకొస్తుంటే, ఎవరికైనా ముచ్చెమటలు పడతాయి.",
@@ -2757,11 +3019,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
-   "seed_beat": 79
+   "seed_beat": 85
   },
   {
    "narration": "ఘాజీ కంగారుగా లోపలికి దూకింది. అదే టైమ్‌లో రడ్డర్ పూర్తిగా ఒక పక్కకి తిప్పింది.",
@@ -2784,12 +3046,12 @@
       "details": "bubbles, a wake of silt, turning hull",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "label": "CRASH DIVE",
      "label_te": "కంగారు డైవ్"
     }
    ],
-   "seed_beat": 80
+   "seed_beat": 86
   },
   {
    "narration": "ఉద్దేశం ఒక్కటే. లోతైన సముద్రం వైపు పారిపోవాలి.",
@@ -2812,10 +3074,10 @@
       "details": "faint rays, empty water",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "pan_right"
+     "motion": "pan_left"
     }
    ],
-   "seed_beat": 81
+   "seed_beat": 87
   },
   {
    "narration": "కానీ అక్కడ సముద్రం లోతు తక్కువ. ఆ కంగారులో, ముందు భాగం నేలకి గట్టిగా గుద్దుకుని ఉండొచ్చు.",
@@ -2838,12 +3100,12 @@
       "details": "silt cloud, bent steel",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "label": "NOSE HITS GROUND",
      "label_te": "నేలకి గుద్దుకుంది"
     }
    ],
-   "seed_beat": 82
+   "seed_beat": 88
   },
   {
    "narration": "ముందు భాగంలో మంటలు వచ్చి ఉంటాయని అంచనా. అక్కడే రెడీగా ఉన్నాయి మైన్స్, టార్పిడోలు.",
@@ -2859,11 +3121,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
-   "seed_beat": 83
+   "seed_beat": 89
   },
   {
    "narration": "ఒక మంట, రెడీగా ఉన్న మైన్స్... ఒక్క దెబ్బతో ముందు భాగం మొత్తం పేలిపోయింది.",
@@ -2886,10 +3148,10 @@
       "details": "twisted plates, silt, small fish",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
-   "seed_beat": 84
+   "seed_beat": 90
   },
   {
    "narration": "ఈ కథలో అన్నీ సరిపోతున్నాయి కదా? ఛార్జులు, భయంతో దూకడం, పేలుడు.",
@@ -2904,11 +3166,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
-   "seed_beat": 85
+   "seed_beat": 91
   },
   {
    "narration": "ఇంకో విషయం కూడా ఉంది. ఛార్జులు పడిన చోటు, శిథిలం దొరికిన చోటు, దాదాపు ఒకటే.",
@@ -2931,12 +3193,12 @@
       "details": "a rusty buoy, calm water",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "label": "SAME SPOT",
      "label_te": "అదే చోటు"
     }
    ],
-   "seed_beat": 86
+   "seed_beat": 92
   },
   {
    "narration": "అందుకే ఘాజీకి కొంతైనా దెబ్బ తగిలి ఉండే ఛాన్స్ చాలా ఎక్కువ అని రాశారు.",
@@ -2951,11 +3213,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_left",
+     "motion": "pan_right",
      "pick": 1
     }
    ],
-   "seed_beat": 87
+   "seed_beat": 93
   },
   {
    "narration": "ఈ మాటలు రాసింది వైస్ అడ్మిరల్ ఎన్ కృష్ణన్. ఆ యుద్ధం గురించి ఆయన ఒక పుస్తకం రాశారు.",
@@ -2978,10 +3240,10 @@
       "details": "a pair of spectacles, an old pen",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
-   "seed_beat": 88
+   "seed_beat": 94
   },
   {
    "narration": "ఆ పుస్తకం పేరు, నో వే బట్ సరెండర్. ఆయన లెక్కలో, ఘాజీ మునగడానికి పెద్ద కారణం రాజ్‌పుత్.",
@@ -2997,12 +3259,12 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "pan_left",
      "footage_pick": 2,
      "pick": 1
     }
    ],
-   "seed_beat": 89
+   "seed_beat": 95
   },
   {
    "narration": "కానీ ఇదే కథని తర్వాత చదివిన వాళ్ళకి... ఏం కనిపించింది?",
@@ -3024,7 +3286,7 @@
      }
     }
    },
-   "seed_beat": 90
+   "seed_beat": 96
   },
   {
    "narration": "వాళ్ళలో ఒకరు వైస్ అడ్మిరల్ జి ఎం హీరానందాని. నేవీ అధికారిక చరిత్రకారుడు.",
@@ -3047,12 +3309,12 @@
       "details": "string, yellowed paper, a typewriter",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "label": "OFFICIAL HISTORIAN",
      "label_te": "నేవీ చరిత్రకారుడు"
     }
    ],
-   "seed_beat": 91
+   "seed_beat": 97
   },
   {
    "narration": "ఆయన రాసిన నేవీ చరిత్ర పుస్తకం పేరు, ట్రాన్సిషన్ టు ట్రయంఫ్.",
@@ -3075,10 +3337,10 @@
       "details": "a bookmark ribbon, soft dust",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
-   "seed_beat": 92
+   "seed_beat": 98
   },
   {
    "narration": "ఘాజీ కథని తర్వాత చదివిన చాలా మంది తల పట్టుకున్నారు. కొన్ని ప్రశ్నలు మిగిలిపోయాయి.",
@@ -3093,11 +3355,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
-   "seed_beat": 93
+   "seed_beat": 99
   },
   {
    "narration": "మొదటి ప్రశ్న. పేలుడు నిజంగా ఏ రాత్రి జరిగింది?",
@@ -3120,12 +3382,12 @@
       "details": "pins, pencil marks, thin paper",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "pan_right",
+     "motion": "pan_left",
      "label": "WHICH NIGHT?",
      "label_te": "ఏ రాత్రి?"
     }
    ],
-   "seed_beat": 94
+   "seed_beat": 100
   },
   {
    "narration": "కొందరు ఆఫీసర్ల జ్ఞాపకం ప్రకారం, అది ఒక రాత్రి ముందే జరిగింది.",
@@ -3140,11 +3402,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
-   "seed_beat": 95
+   "seed_beat": 101
   },
   {
    "narration": "ఒక మాజీ నేవీ చీఫ్ అయితే, ఇంకా ముందు రాత్రి అని రాశారు.",
@@ -3167,10 +3429,10 @@
       "details": "ink, a crossed-out line",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "pan_left"
+     "motion": "pan_right"
     }
    ],
-   "seed_beat": 96
+   "seed_beat": 102
   },
   {
    "narration": "అదే నిజమైతే, ఆ రాత్రి రాజ్‌పుత్ బయటికే వెళ్ళలేదు. మరి ఆ పేలుడుకి కారణం ఏంటి?",
@@ -3185,11 +3447,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
-   "seed_beat": 97
+   "seed_beat": 103
   },
   {
    "narration": "ఘాజీని ముంచిన ఆ పేలుడు, రాజ్‌పుత్ మీద ఉన్నవాళ్ళకి వినిపించిందా?",
@@ -3212,12 +3474,12 @@
       "details": "a compass, a voice pipe, binocular strap",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "pan_right",
+     "motion": "pan_left",
      "label": "DID THEY HEAR?",
      "label_te": "వినిపించిందా?"
     }
    ],
-   "seed_beat": 98
+   "seed_beat": 104
   },
   {
    "narration": "ఒక కథనం ప్రకారం, పేలుడు తర్వాత షిప్ గట్టిగా కుదిలింది.",
@@ -3233,12 +3495,12 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_out",
+     "motion": "zoom_in",
      "footage_pick": 2,
      "pick": 1
     }
    ],
-   "seed_beat": 99
+   "seed_beat": 105
   },
   {
    "narration": "ఇంకో కథనం ప్రకారం, ఆ షిప్‌లో ఎవరూ ఆ పేలుడు విన్నట్టు కనిపించదు.",
@@ -3262,12 +3524,12 @@
       "details": "flat wake, dark water",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "pan_left",
+     "motion": "pan_right",
      "label": "NOBODY HEARD IT?",
      "label_te": "ఎవరూ వినలేదా?"
     }
    ],
-   "seed_beat": 100
+   "seed_beat": 106
   },
   {
    "narration": "ఒకే షిప్, ఒకే రాత్రి. రెండు వేర్వేరు మాటలు. ఏది నిజం?",
@@ -3282,11 +3544,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "zoom_out",
      "pick": 1
     }
    ],
-   "seed_beat": 101
+   "seed_beat": 107
   },
   {
    "narration": "పాకిస్తాన్ సబ్‌మెరైన్ ఘాజీ శిథిలం, ఏ వైపుకి చిరిగింది? ఇదే అన్నిటికంటే పెద్ద ప్రశ్న.",
@@ -3309,12 +3571,12 @@
       "details": "bent plates, silt, a crab",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "pan_right",
+     "motion": "pan_left",
      "label": "WHICH WAY?",
      "label_te": "ఏ వైపుకి?"
     }
    ],
-   "seed_beat": 102
+   "seed_beat": 108
   },
   {
    "narration": "సాధారణంగా బయటి నుంచి బాంబు తగిలితే, గోడ లోపలికి వంగుతుంది.",
@@ -3337,10 +3599,10 @@
       "details": "a deep inward dent, rust",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_in"
     }
    ],
-   "seed_beat": 103
+   "seed_beat": 109
   },
   {
    "narration": "కానీ దిమ్మతిరిగే విషయం ఇది. ఘాజీ గోడ బయటికి చిరిగి ఉంది, లోపలి నుంచి ఏదో పేలినట్టు.",
@@ -3364,12 +3626,12 @@
       "details": "plates bent outwards, silt",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "pan_left",
+     "motion": "pan_right",
      "label": "BLOWN OUTWARDS",
      "label_te": "బయటికి చిరిగింది"
     }
    ],
-   "seed_beat": 104
+   "seed_beat": 110
   },
   {
    "narration": "ఒక టిన్ డబ్బాని లోపల నుంచి పేలిస్తే, దాని రేకులు బయటికి విచ్చుకుంటాయి. అచ్చం అలాగే.",
@@ -3392,10 +3654,37 @@
       "details": "curled metal petals, wet sand",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_out"
     }
    ],
-   "seed_beat": 105
+   "seed_beat": 111
+  },
+  {
+   "narration": "ఇంకో వింత చూడండి. ముందు భాగం అంతా పేలిపోయినా, లోపల ఉన్న గుడ్లు మాత్రం ఒక్కటీ పగలలేదట!",
+   "narration_roman": "Inko vintha choodandi. Mundu bhaagam anthaa pelipoyinaa, lopala unna gudlu maathram okkatee pagalaledata!",
+   "chapter": 5,
+   "search": "File:Interior of INS Kursura (S20), the submarine museum in Vizag 09.jpg",
+   "visual_type": "ai_image",
+   "visual": "a wire tray of whole white hen eggs on a steel galley shelf under water, fine silt drifting over them",
+   "reveal": true,
+   "shots": [
+    {
+     "still": {
+      "subject": "a wire tray of whole white hen eggs on a steel galley shelf under water, fine silt drifting over them",
+      "moment": "nothing in this tray is broken",
+      "people": "no people visible",
+      "setting": "the small galley of an old submarine under water",
+      "weather": "still silty water",
+      "light": "one diver's lamp from the side",
+      "camera": "close shot, 50 mm lens",
+      "grade": "murky green and grey, realistic underwater photo",
+      "details": "smooth whole shells, wire tray, drifting silt",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
+     },
+     "motion": "pan_left"
+    }
+   ],
+   "seed_beat": 112
   },
   {
    "narration": "అంటే పేలుడు సబ్‌మెరైన్ లోపలే మొదలై ఉండొచ్చు. మరి నేవీ పెద్దలు ఏమన్నారు?",
@@ -3410,11 +3699,11 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "pan_right",
+     "motion": "zoom_in",
      "pick": 1
     }
    ],
-   "seed_beat": 106
+   "seed_beat": 113
   },
   {
    "narration": "ఆ మాజీ చీఫ్ అడ్మిరల్ అరుణ్ ప్రకాశ్. యుద్ధం జరిగిన నలభై ఏళ్ళ తర్వాత, ఒక సభలో ఆయన అన్న మాట ఇది.",
@@ -3437,10 +3726,10 @@
       "details": "microphone, wooden lectern, soft stage light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "zoom_out"
+     "motion": "pan_right"
     }
    ],
-   "seed_beat": 107
+   "seed_beat": 114
   },
   {
    "narration": "ఘాజీ మునిగింది, తెలియని కారణాల వల్ల. ఇన్నాళ్ళూ రాజ్‌పుత్ కథ విన్నవాళ్ళకి, ఇది పెద్ద షాక్.",
@@ -3464,12 +3753,12 @@
       "details": "black water, faint foam",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
      },
-     "motion": "pan_left",
+     "motion": "zoom_out",
      "label": "UNKNOWN REASONS",
      "label_te": "తెలియని కారణాలు"
     }
    ],
-   "seed_beat": 108
+   "seed_beat": 115
   },
   {
    "narration": "తర్వాత ఆయనే రాశారు. లోపల జరిగిన పేలుడు వల్లే ఘాజీ మునిగిందని.",
@@ -3484,11 +3773,69 @@
      "sources": [
       "wikimedia"
      ],
-     "motion": "zoom_in",
+     "motion": "pan_left",
      "pick": 1
     }
    ],
-   "seed_beat": 109
+   "seed_beat": 116
+  },
+  {
+   "narration": "మరి పాత రికార్డులు చూస్తే సరిపోదా? నైన్టీన్ ఎయిటీలో, ఒక నేవీ ఆఫీసర్ వెళ్ళి వెతికారు.",
+   "narration_roman": "Mari paatha recordulu choosthe saripodaa? Nineteen eighty lo, oka Navy officer velli vethikaaru.",
+   "chapter": 5,
+   "search": "File:Victory at sea monument on Vizag beach road.jpg",
+   "visual_type": "ai_image",
+   "visual": "long steel racks of old files in a dim record room, one rack completely empty",
+   "shots": [
+    {
+     "still": {
+      "subject": "long steel racks of old files in a dim record room, one rack completely empty",
+      "moment": "the shelf that should hold the answer",
+      "people": "one man in white uniform far away, seen from behind",
+      "setting": "a naval record room in Visakhapatnam in 1980",
+      "weather": "still air indoors",
+      "light": "soft afternoon window light",
+      "camera": "wide shot, 28 mm lens",
+      "grade": "warm natural colours, realistic photo",
+      "details": "dusty files tied with cloth tape, an empty rack",
+      "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, magic glow, famous faces, gore, dead bodies, modern ships, modern buildings, nuclear submarine, missiles"
+     },
+     "motion": "zoom_in"
+    }
+   ],
+   "seed_beat": 117
+  },
+  {
+   "narration": "ఘాజీ కాగితాలు, సిగ్నల్స్... అన్నీ ఆ ఏడాదే నాశనం చేసేశారని ఆయన రాశారు. ఇక మిగిలింది ప్రశ్నలే.",
+   "narration_roman": "Ghazi kaagithaalu, signals... Annee aa edaadhe naashanam chesesaarani aayana raashaaru. Ika migilindi prashnale.",
+   "chapter": 5,
+   "search": "File:Ussdiablo.jpg",
+   "visual_type": "ai_image",
+   "visual": "checklist graphic scene",
+   "scene": {
+    "type": "checklist",
+    "checklist": {
+     "title": "GHAZI RECORDS, 1980",
+     "items": [
+      {
+       "text": "PAPERS",
+       "ok": false,
+       "at": 0.6
+      },
+      {
+       "text": "SIGNALS",
+       "ok": false,
+       "at": 1.4
+      },
+      {
+       "text": "ANSWERS",
+       "ok": false,
+       "at": 3.2
+      }
+     ]
+    }
+   },
+   "seed_beat": 118
   },
   {
    "narration": "ఘాజీని ఏది ముంచింది? మన ముందు మూడు జవాబులు ఉన్నాయి.",
@@ -3520,7 +3867,7 @@
      ]
     }
    },
-   "seed_beat": 110
+   "seed_beat": 119
   },
   {
    "narration": "ఒకటి, రాజ్‌పుత్ ఛార్జుల భయంతో కంగారుగా దూకి, నేలకి గుద్దుకుని, లోపల మంటలు.",
@@ -3539,7 +3886,7 @@
      "pick": 1
     }
    ],
-   "seed_beat": 111
+   "seed_beat": 120
   },
   {
    "narration": "రెండు, తను మోసుకొచ్చిన మైన్స్‌లో ఒకటి పొరపాటున పేలిపోయింది.",
@@ -3567,7 +3914,7 @@
      "label_te": "తన మైనే"
     }
    ],
-   "seed_beat": 112
+   "seed_beat": 121
   },
   {
    "narration": "పాకిస్తాన్ వైపు వినిపించే మాట ఇదే. తమ సబ్‌మెరైన్ తన మైన్స్ వల్లో, లోపలి పేలుడు వల్లో పోయిందని.",
@@ -3586,7 +3933,7 @@
      "pick": 1
     }
    ],
-   "seed_beat": 113
+   "seed_beat": 122
   },
   {
    "narration": "మూడు, బ్యాటరీల దగ్గర పోగైన హైడ్రోజన్ గ్యాస్ పేలింది.",
@@ -3614,7 +3961,7 @@
      "label_te": "హైడ్రోజన్"
     }
    ],
-   "seed_beat": 114
+   "seed_beat": 123
   },
   {
    "narration": "గుర్తుందా ఆ బ్యాటరీలు? ఛార్జ్ అయ్యేటప్పుడు, వాటి నుంచి హైడ్రోజన్ పోగవుతుంది.",
@@ -3633,7 +3980,7 @@
      "pick": 1
     }
    ],
-   "seed_beat": 115
+   "seed_beat": 124
   },
   {
    "narration": "ఒక్క చిన్న నిప్పురవ్వ చాలు, ఆ గ్యాస్ బాంబులా పేలడానికి.",
@@ -3660,7 +4007,7 @@
      "label": "ONE SPARK"
     }
    ],
-   "seed_beat": 116
+   "seed_beat": 125
   },
   {
    "narration": "మరి ఏది నిజం? ఎవరూ తేల్చి చెప్పలేకపోయారు. కానీ ఒక్క విషయం మాత్రం పక్కా. ఏంటది?",
@@ -3681,7 +4028,7 @@
      "pick": 1
     }
    ],
-   "seed_beat": 117
+   "seed_beat": 126
   },
   {
    "narration": "విక్రాంత్ కోసం అంత దూరం వచ్చిన ఘాజీ, విక్రాంత్ దాకా ఎప్పుడూ చేరలేదు.",
@@ -3710,7 +4057,7 @@
      "label_te": "విక్రాంత్ సేఫ్"
     }
    ],
-   "seed_beat": 118
+   "seed_beat": 127
   },
   {
    "narration": "ఘాజీ టార్పిడోల్లో ఒక్కటి కూడా విక్రాంత్ వైపు వెళ్ళలేదు.",
@@ -3729,7 +4076,7 @@
      "pick": 1
     }
    ],
-   "seed_beat": 119
+   "seed_beat": 128
   },
   {
    "narration": "దాన్ని వైజాగ్ దాకా తీసుకొచ్చింది మన వల. తప్పుడు ఇన్ఫర్మేషన్‌తో వేసిన వల.",
@@ -3748,7 +4095,7 @@
      "pick": 1
     }
    ],
-   "seed_beat": 120
+   "seed_beat": 129
   },
   {
    "narration": "ఆ తర్వాత యుద్ధంలో, విక్రాంత్ విమానాలు శత్రువు పోర్టుల మీద గట్టి దెబ్బ కొట్టాయి.",
@@ -3774,7 +4121,7 @@
      "motion": "pan_left"
     }
    ],
-   "seed_beat": 121
+   "seed_beat": 130
   },
   {
    "narration": "ఆ రాత్రి జవాబు మాత్రం, ఘాజీతో పాటే వైజాగ్ సముద్రం అడుగున ఉండిపోయింది.",
@@ -3810,7 +4157,7 @@
      "hero": true
     }
    ],
-   "seed_beat": 122
+   "seed_beat": 131
   },
   {
    "narration": "వైజాగ్ బీచ్ రోడ్ మీద నడిచేటప్పుడు, ఒక్కసారి ఆ సముద్రం వైపు చూడండి.",
@@ -3831,7 +4178,7 @@
      "pick": 1
     }
    ],
-   "seed_beat": 123
+   "seed_beat": 132
   },
   {
    "narration": "మీరైతే ఏ జవాబు నమ్ముతారు? రాజ్‌పుత్ ఛార్జులా, తన మైనా, లేక హైడ్రోజనా? కామెంట్‌లో రాయండి.",
@@ -3850,7 +4197,7 @@
      "pick": 1
     }
    ],
-   "seed_beat": 124
+   "seed_beat": 133
   },
   {
    "narration": "ప్రపంచం దాచిన ఇలాంటి నిజమైన కథల కోసం, సబ్‌స్క్రైబ్ చేసుకోండి.",
@@ -3869,7 +4216,7 @@
      "pick": 1
     }
    ],
-   "seed_beat": 125
+   "seed_beat": 134
   }
  ]
 }
