@@ -647,6 +647,11 @@ def main() -> int:
     once = promote.scrub(promote.with_related(d, rel, "https://a.in/x"))
     if once != promote.scrub(promote.with_related(once, rel, "https://a.in/x")) or once.count(promote.MARK) != 1:
         bad.append("promote.with_related adds its block again every day")
+    wa = lambda t: promote.scrub(promote.with_related(t, rel, "https://a.in/x", "9876543210_"))  # noqa: E731
+    full = "h\n\n" + "x" * (promote.LIMIT - len(promote.with_related("h\n\n", rel, "https://a.in/x")) - 5)
+    if wa(d) != wa(wa(d)) or wa(d).count("wa.me/?text=https%3A%2F%2Fyoutu.be%2F9876543210_") != 1 \
+            or "wa.me" in wa(full) or promote.MARK not in wa(full) or len(wa(full)) > promote.LIMIT:
+        bad.append("promote.with_related: the WhatsApp share link repeats, is lost, or pushes out the watch-next links")
     from datetime import datetime, timedelta
     from ytauto import facebook   # Reels: public only, never twice, one an hour, 10 a day, daytime
     n0 = datetime(2026, 12, 25, 12, 0, tzinfo=settings.TZ)
