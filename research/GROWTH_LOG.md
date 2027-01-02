@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-02 07:25 (no new stories yet like the one the owner marked about the last minutes before death)
+- Found: `picks open` asked for 3 new stories like that topic (0 in the pool) and also said LOW (44 new, 20 of the kinds people click; add 12). His marks are our best guide to what gets made.
+- Changed (data/picks/pool.json): 3 true body stories with the same pull: a heart that restarted after CPR was stopped, memory that returns just before death, a man exposed to near vacuum. Each looked for in Telugu on YouTube on 2 January. Leads only, prove every fact before writing.
+- Will see: whether he picks or marks one, and how that video does.
+- Rejected: the "brain in the last 30 seconds" angle (BBC Telugu has it, 62,000 views). Still open for the next run, before the 11:30 IST mail: the 12 topics for LOW (similar ones come first, per the rules).
+
 ## 2027-01-01 19:49 (a zoomed repeat picture stood where the opening proof card was)
 - Found: people leave in the first 30 seconds (still watching at 0:30: 46-71%, goal 65%). Since the proof cards were removed today, the line at about 12-18 s in coming scripts only showed a closer view of the picture before it.
 - Changed (6 scripts: boards/2026-12-31, 2027-01-01, queue slv3, palace, mangalyaan, british): that line now has its own picture of what the words say (AI stills; K2-18b: a real Cambridge astronomy photo, looked at). Words and clips unchanged.
