@@ -462,6 +462,7 @@
   {
    "claim": "Na Chih-liang (Na Zhiliang, 1908-1998), a Palace Museum staff member photographed near Baoji, couriered large numbers of the collections to safety; he learned of his father's death only after the crisis had passed; in late 1948 he escorted artifacts to Taiwan.",
    "beats": [
+    4,
     88,
     89,
     95,
@@ -738,8 +739,8 @@
    ]
   },
   {
-   "narration": "రండి, ఆ పెట్టెల వెనకాలే, మీతో కలిసి నేనూ ఒక్కో అడుగు వేస్తాను.",
-   "narration_roman": "Randi, aa pettela venakaale, meetho kalisi nenoo okko adugu vesthaanu.",
+   "narration": "ఆ పెట్టెల్లో ఎన్నింటినో కాపాడిన ఒక యువకుడు... పేరు నా జీలియాంగ్. రండి, అతని వెనకే వెళ్దాం.",
+   "narration_roman": "Aa pettello ennintino kaapaadina oka yuvakudu... peru Na Zhiliang. Randi, athani venake veldhaam.",
    "chapter": 0,
    "search": "File:Meridian Gate in snow (20220213153145).jpg",
    "visual_type": "ai_image",
