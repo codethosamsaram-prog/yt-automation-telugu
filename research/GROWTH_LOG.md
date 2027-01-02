@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-02 09:40 (the topic list for the owner's mail was still low)
+- Found: `picks open` said LOW (47 new topics, 23 of the kinds people click; add 12, at least 9 of those kinds). What he marks "More like this" is the best guide to what gets made.
+- Changed (data/picks/pool.json): 12 new true stories (4 animals, 2 body, 4 people, 2 mystery; 7 Indian; no space, war or what-if), each looked for on YouTube on 2 January. Leads only, prove every fact before writing.
+- Will see: whether he picks or marks one, and how that video does.
+- Rejected after looking, already well watched in Telugu: Kerala red rain (672,000 views), the 1987 Opera House heist (491,000), the Flannan lighthouse (300,000), the Goiania blue powder (102,000).
+
 ## 2027-01-02 07:25 (no new stories yet like the one the owner marked about the last minutes before death)
 - Found: `picks open` asked for 3 new stories like that topic (0 in the pool) and also said LOW (44 new, 20 of the kinds people click; add 12). His marks are our best guide to what gets made.
 - Changed (data/picks/pool.json): 3 true body stories with the same pull: a heart that restarted after CPR was stopped, memory that returns just before death, a man exposed to near vacuum. Each looked for in Telugu on YouTube on 2 January. Leads only, prove every fact before writing.
