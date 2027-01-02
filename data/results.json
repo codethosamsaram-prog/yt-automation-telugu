@@ -836,6 +836,10 @@
    "24h": {
     "views": 14,
     "age_h": 24
+   },
+   "48h": {
+    "views": 15,
+    "age_h": 48
    }
   }
  },
@@ -946,7 +950,12 @@
   "title": "8 గంటల్లో 60 లక్షల దొంగ దొరికాడు! | Delhi 1971 Telugu, Nagarwala case #Shorts",
   "short": true,
   "published": "2027-01-01T07:30:01Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 21,
+    "age_h": 24
+   }
+  }
  },
  "Ybafcu11fkI": {
   "title": "చంద్రుడి మట్టి అర లీటర్... 2,104 కోట్లు! | Chandrayaan 4 Plan Telugu #Shorts",
@@ -1017,6 +1026,12 @@
   "title": "కోడ్ వర్డ్ చెప్పాడు... 60 లక్షలు ఇచ్చేశారు! | Nagarwala Case 1971 Telugu #Shorts",
   "short": true,
   "published": "2027-01-02T05:00:39Z",
+  "marks": {}
+ },
+ "yn4dlmElomc": {
+  "title": "రాకెట్ పడిపోతుంటే ఆస్ట్రోనాట్స్ ఎలా బతికారు? | Soyuz Abort Telugu, Vyommitra #Shorts",
+  "short": true,
+  "published": "2027-01-02T07:30:26Z",
   "marks": {}
  }
 }
