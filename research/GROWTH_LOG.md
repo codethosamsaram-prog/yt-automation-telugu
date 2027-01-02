@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-02 19:45 (the Forbidden City video had no person in its first 30 seconds)
+- Found: people leave full videos early (still watching at 0:30: 46-71%, goal 65%). The waiting treasure story named its young museum man, Na Zhiliang, only at line 88.
+- Changed (palace-treasure-on-the-run, line 4, both narration lines; not voiced yet): it now names him as the young man who saved many of the boxes and asks the viewer to follow him. Same sources, pictures and clip unchanged. Writer OK, quotes 27 of 27, selfcheck passed.
+- Will see: share still watching at 0:30 on this video against earlier ones. One video, so a hint only.
+- Still open: the photo check of the next three scripts did not finish (over 8 minutes each); repeated photos in the treasure script (the writer names six files).
+
 ## 2027-01-02 15:20 (Shorts could use up the notifications before the full video came out)
 - Found: every upload asked YouTube to notify subscribers, about 10 Shorts and 1 full video a day. YouTube Help (7389684): at most 3 notifications per channel in 24 hours; with more uploads, switch some off.
 - Changed (uploader.py, main.py, extra.py): all Shorts upload without a notification; full videos keep it. Nothing on YouTube was touched; Shorts already uploaded stay as they are.
