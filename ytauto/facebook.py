@@ -126,6 +126,12 @@ def upload(path: Path, page: str, token: str, title: str, desc: str, before_publ
     return vid
 
 
+def own_copy(short: Path) -> Path:
+    """The copy that says FOLLOW instead of SUBSCRIBE (shorts.page_copy), when the Short has one."""
+    mine = short.with_name(f"fb_{short.name}")
+    return mine if mine.exists() else short
+
+
 def post() -> int:
     page, token = os.getenv("FB_PAGE_ID", "").strip(), os.getenv("FB_PAGE_TOKEN", "").strip()
     if not page or not token:
@@ -147,7 +153,7 @@ def post() -> int:
 
     with tempfile.TemporaryDirectory() as d:
         _gh("run", "download", str(s["run"]), "-R", REPO, "-n", s["artifact"], "-D", d)
-        reel = upload(Path(d) / s["file"], page, token, s["title"].split("|")[0].strip(), text(s["title"], s["full_url"]), note)
+        reel = upload(own_copy(Path(d) / s["file"]), page, token, s["title"].split("|")[0].strip(), text(s["title"], s["full_url"]), note)
     print(f"[facebook] Reel {reel} posted ({s['title'][:50]})")
     return 0
 

@@ -86,6 +86,7 @@ def cut(folder: str, number: str) -> int:
             continue
         r = {**got[0], "n": k}
         f = shorts.cut(final, r, out / f"extra_{k}.mp4", work, props, None, str(board.get("title") or ""))
+        shorts.page_copy(f, final, r, work, props, None, str(board.get("title") or ""))
         made.append({"hook": hook(item["title"]), "file": f.name, "seconds": round(r["end"] - r["start"], 1),
                      "title": shorts.upload_title(r, board), "description": shorts.description(r, board, f"https://youtu.be/{item['full']}"),
                      "tags": board.get("tags") or []})

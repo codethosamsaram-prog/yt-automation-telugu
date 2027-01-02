@@ -734,6 +734,14 @@ def main() -> int:
         bad.append("extra.mix: two of one video in a row")
     if [i["n"] for i in extra.mix([{"full": "a", "number": "1", "n": n, **r} for n, r in ((1, {"rank": 2}), (2, {}), (3, {"rank": 0}))])] != [3, 2, 1]:
         bad.append("extra.mix: the strongest moments do not come first")
+    from ytauto import facebook as _fbk
+    _said = [_sh.for_page(x) for x in (_sh.TOP_TEXT, _sh.MID_TEXT, _sh.END_TEXT, _sh.end_text("పేరు | Name"))]
+    if any("SUBSCRIBE" in x or "FOLLOW" not in x for x in _said) or "YouTube" not in _said[3] or "SUBSCRIBE" not in _sh.TOP_TEXT:
+        bad.append("shorts.for_page: a Facebook Reel still asks to SUBSCRIBE")
+    with tempfile.TemporaryDirectory() as _d:
+        _yt, _fb = Path(_d) / "short_1.mp4", Path(_d) / "fb_short_1.mp4"
+        if _fbk.own_copy(_yt) != _yt or (_fb.write_bytes(b"x"), _fbk.own_copy(_yt))[1] != _fb or list(Path(_d).glob("short_*.mp4")):
+            bad.append("facebook.own_copy: wrong file, or the YouTube upload would take the Facebook copy too")
     _sv = lambda full, views, at="2026-12-30T08:00:00Z", age=30: {"public": True, "short": True, "age_h": age, "views": views, "snippet": {"publishedAt": at, "description": f"x https://youtu.be/{full}\ny"}}   # noqa: E731
     _rec = extra.record([*(_sv("deadstory01", n) for n in (0, 8, 22, 5)), *(_sv("goodstory01", n) for n in (428, 1160, 882)), *(_sv("newstory001", n) for n in (3, 4)),
                          *(_sv("morning0001", 3, "2026-12-30T02:00:00Z") for _ in range(4)), *(_sv("tooyoung001", 0, age=2) for _ in range(4))])

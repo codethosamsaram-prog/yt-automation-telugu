@@ -206,6 +206,22 @@ Dialogue: 0,0:00:00.00,{_t(max(0.0, dur - 3.0))},Top,,0,0,0,,{TOP_TEXT}
 {ask}""" + "\n".join(caps or []) + "\n", encoding="utf-8")
 
 
+def for_page(text: str) -> str:
+    """The same words for a Facebook Reel. 2 Jan 2027: 116,000 Reel views, 167 followers, and every Reel asked to SUBSCRIBE, a button Facebook does not have."""
+    return text.replace("SUBSCRIBE చేయండి", "FOLLOW చేయండి").replace("ఛానెల్‌లో పూర్తి వీడియో:", "YouTube లో పూర్తి వీడియో:")
+
+
+def page_copy(made: Path, *args, **kw) -> Path | None:
+    """fb_<name>: the Facebook copy beside a finished Short. A bonus: without it facebook.py posts the YouTube one."""
+    out = made.with_name(f"fb_{made.name}")
+    try:
+        return cut(args[0], args[1], out, *args[2:], page=True, **kw)
+    except (subprocess.SubprocessError, OSError) as exc:
+        out.unlink(missing_ok=True)         # never a half-written file
+        print(f"[shorts] no Facebook copy of {made.name}: {type(exc).__name__}")
+        return None
+
+
 def _t(x: float) -> str:
     return f"{int(x // 3600)}:{int(x // 60 % 60):02d}:{x % 60:05.2f}"
 
@@ -227,7 +243,7 @@ def _vertical(r: dict, work: Path, props: dict) -> Path:
 
 
 def cut(final: Path, r: dict, out: Path, work: Path, props: dict | None = None, tall: Path | None = None,
-        full: str = "") -> Path:
+        full: str = "", page: bool = False) -> Path:
     ass = work / f"short_{r['n']}.ass"
     dur = r["end"] - r["start"]
     # captions run to the very last word: the end card sits above them (2026-12-25: they stopped 3 s early, so a muted
@@ -235,6 +251,8 @@ def cut(final: Path, r: dict, out: Path, work: Path, props: dict | None = None, 
     caps = _captions(words_in(props, r["start"], r["end"])) if props else []
     _ass(r["title"], ass, dur, caps, full, _ask_at(props, r["start"], r["end"]) if props else None,
          bool(props) and _ends_on_card(props, r["start"], r["end"]))
+    if page:
+        ass.write_text(for_page(ass.read_text(encoding="utf-8")), encoding="utf-8")
     # Ramabhadra from assets/fonts, like the thumbnails: with the runner's Noto Sans Telugu every joined letter fell
     # apart in all Shorts until 2026-12-23
     esc = lambda x: str(x).replace("\\", "/").replace(":", "\\:")          # noqa: E731
@@ -274,6 +292,7 @@ def make(board: dict, props: dict, final: Path, work: Path) -> list[dict]:
             except Exception as exc:  # noqa: BLE001 - old layout instead
                 print(f"[shorts] short_{r['n']}: full-screen render failed ({str(exc)[:200]}), using the old layout")
             cut(final, r, out, work, props, tall, str(board.get("title") or ""))
+            page_copy(out, final, r, work, props, tall, str(board.get("title") or ""))
             made.append({**r, "file": str(out)})
             print(f"[shorts] short_{r['n']}: {r['end'] - r['start']:.1f}s from {r['start']:.1f}s, "
                   f"{'full screen' if tall else 'old layout'}")

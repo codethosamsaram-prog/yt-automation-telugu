@@ -40,12 +40,12 @@ jobs:
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }   # its own look at the pictures
       - name: Pictures to look at
         run: |
-          for f in output/extra/extra_*.mp4; do
+          for f in output/extra/*.mp4; do
             ffmpeg -loglevel error -y -i "$f" -vf "fps=1/5,scale=270:-2,tile=6x2" -frames:v 1 "${f%.mp4}.jpg"
             ffmpeg -loglevel error -y -sseof -2 -i "$f" -vf scale=540:-2 -frames:v 1 "${f%.mp4}.end.jpg"
           done
           ls -l output/extra
       - uses: actions/upload-artifact@v4
-        with: { name: "extra-${{ inputs.number }}", retention-days: 45, path: "output/extra/extra_*.mp4\noutput/extra/list.json" }
+        with: { name: "extra-${{ inputs.number }}", retention-days: 45, path: "output/extra/extra_*.mp4\noutput/extra/fb_extra_*.mp4\noutput/extra/list.json" }
       - uses: actions/upload-artifact@v4
         with: { name: "extralook-${{ inputs.number }}", retention-days: 7, path: "output/extra/*.j*" }
