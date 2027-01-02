@@ -22,7 +22,9 @@ from pathlib import Path
 from . import settings, shorts
 
 LIST = settings.ROOT / "data" / "extra_shorts.json"
-SLOTS = [(7, 0), (8, 30), (10, 30), (11, 45), (14, 30), (17, 0)]          # IST; the daily ones are 13:00, 16:00, 19:30, 21:00 (autopublish.SHORTS_AT)
+# IST; the daily ones are 13:00, 16:00, 19:30, 21:00 (autopublish.SHORTS_AT). No morning hours since 2027-01-02: of the 12 extra Shorts at 07:00, 08:30
+# and 10:30 one passed 100 views in its first day (middle one 38), of the 12 from 11:45 on ten did (middle one 423). Same pool of videos.
+SLOTS = [(11, 45), (12, 30), (14, 30), (15, 15), (17, 0), (20, 15)]
 PER_DAY = 6
 # A cut made by a GitHub run older than this is made again before it is uploaded (run numbers only grow): until
 # 2026-12-31 the cut shaved the first word off a Short that began on a plain cut.

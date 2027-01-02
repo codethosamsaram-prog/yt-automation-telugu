@@ -42,6 +42,10 @@ jobs:
         if: ${{ !cancelled() }}
         env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
         run: python -m ytauto.report
+      - name: The morning mail with YouTube and Facebook numbers (once a day, after 07:00 IST)
+        if: ${{ !cancelled() }}
+        env: { FB_PAGE_ID: "${{ secrets.FB_PAGE_ID }}", FB_PAGE_TOKEN: "${{ secrets.FB_PAGE_TOKEN }}" }
+        run: python -m ytauto.daily
       - name: Viewers' comments (a friendly reply; a mail for those that need the owner)
         if: ${{ !cancelled() }}
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", AUTO_REPLY: "${{ vars.AUTO_REPLY }}" }
@@ -61,5 +65,5 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           git config user.name "yt-robot"; git config user.email "actions@users.noreply.github.com"
-          for f in data/promote.json data/promote_days.json data/promote_seen.json data/replies.json data/site.json data/facebook.json data/telegram.json data/autopublish.json data/daily_guard.json data/results.json data/report_state.json data/extra_shorts.json; do git add "$f" 2>/dev/null || true; done
+          for f in data/promote.json data/promote_days.json data/promote_seen.json data/replies.json data/site.json data/facebook.json data/telegram.json data/autopublish.json data/daily_guard.json data/results.json data/report_state.json data/daily_mail.json data/extra_shorts.json; do git add "$f" 2>/dev/null || true; done
           git commit -qm "chore(promote): $(TZ=Asia/Kolkata date +'%F %H:%M') [skip ci]" && bash tools/push_retry.sh || true

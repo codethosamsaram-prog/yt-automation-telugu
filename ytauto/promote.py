@@ -74,7 +74,16 @@ def related(title: str, tags: list[str], videos: list[dict], skip: str = "", n: 
 
 
 def with_related(desc: str, rel: list[dict], page: str = "", vid: str = "") -> str:
-    """The description with one fresh "watch next" block (before the chapters); unchanged if it would get too long.
+    """The fullest block that fits. Kailasa had none at all, not even the subscribe link: its photo credits left too little room (2 Jan 2027)."""
+    for args in ((rel, page, vid), (rel, page, ""), (rel[:1], page, ""), (rel[:1], "", ""), ([], "", "")):
+        new = _with_block(desc, *args)
+        if new is not None:
+            return new
+    return desc
+
+
+def _with_block(desc: str, rel: list[dict], page: str, vid: str) -> str | None:
+    """The description with one fresh "watch next" block (before the chapters); None if it would get too long.
     `page`: this video's story on our website, so Google finds the site (it follows links).
     `vid`: this video's id, for a link that opens WhatsApp with the video ready to send (2027-01-02); left out if there is no room."""
     base = re.sub(r"\n*" + re.escape(MARK) + r"\n(?:[^\n]+\n?)*", "\n\n", desc).strip()
@@ -89,7 +98,7 @@ def with_related(desc: str, rel: list[dict], page: str = "", vid: str = "") -> s
     while len("\n".join(lines)) > LIMIT:   # then credits that need no credit at all
         k = next((k for k in range(len(lines) - 1, -1, -1) if re.search(r"\((?:Public domain|CC0)", lines[k])), None)
         if k is None:
-            return with_related(desc, rel, page) if vid else desc
+            return None
         del lines[k]
     return "\n".join(lines)
 
@@ -105,6 +114,7 @@ def channel(yt) -> tuple[dict, list[dict]]:
         token = r.get("nextPageToken")
         if not token:
             break
+    ids = list(dict.fromkeys(ids))   # YouTube's list can hold one upload twice (5 of them on 2 Jan 2027): its views were counted twice
     now, out = datetime.now(timezone.utc), []
     for k in range(0, len(ids), 50):
         for v in yt.videos().list(part="snippet,status,statistics,contentDetails", id=",".join(ids[k:k + 50])).execute()["items"]:

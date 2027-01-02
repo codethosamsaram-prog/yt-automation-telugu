@@ -652,7 +652,19 @@ def main() -> int:
     if wa(d) != wa(wa(d)) or wa(d).count("wa.me/?text=https%3A%2F%2Fyoutu.be%2F9876543210_") != 1 \
             or "wa.me" in wa(full) or promote.MARK not in wa(full) or len(wa(full)) > promote.LIMIT:
         bad.append("promote.with_related: the WhatsApp share link repeats, is lost, or pushes out the watch-next links")
+    tight = "h\n\n" + "x" * (promote.LIMIT - 140)   # Kailasa: no room for the whole block
+    if promote.SUB not in promote.with_related(tight, rel, "https://a.in/x", "aaaaaaaaaaa"):
+        bad.append("promote.with_related: a nearly full description gets no subscribe link")
     from datetime import datetime, timedelta
+    from ytauto import daily
+    dn = datetime(2027, 1, 3, 7, 20, tzinfo=settings.TZ)
+    ds = [{"at": (dn - timedelta(hours=h)).isoformat(), "subs": s, "videos": {"v": {"views": n, "likes": 1, "subs": None}}} for h, s, n in ((34, 40, 50), (22, 48, 90), (4, 50, 100))]
+    dv = [{"id": "v", "title": "కథ | Story Telugu", "short": False}]
+    dt = daily.write(dn, {"at": dn.isoformat(), "subs": 51, "videos": {"v": {"views": 130, "likes": 3, "subs": None}}}, daily.day_before(ds, dn), dv,
+                     {"2027-01-02": {"subs": 48, "views": 1, "fb": {"followers": 160, "reels": {"r": 10}}}}, 110.0, {"followers": 167, "reels": {"r": 40, "gone": 5}}, {"r": "v"})
+    if not daily.due({}, dn) or daily.due({"2027-01-03": {}}, dn) or daily.due({}, dn.replace(hour=6)) or "51 subscribers (+3), Facebook 167" not in dt[0] \
+            or not all(x in dt[1] for x in ("<b>+40</b>", "(+7 since", "<b>30</b> views", "51 of 100, 49 to go", "110 of the 8,000")):
+        bad.append("daily: the morning mail is sent at the wrong time or shows wrong numbers")
     from ytauto import facebook   # Reels: public only, never twice, one an hour, 10 a day, daytime
     n0 = datetime(2026, 12, 25, 12, 0, tzinfo=settings.TZ)
     fs, done = [{"video_id": "x"}, {"video_id": "y"}], lambda h: {"posted": {"x": {"at": (n0 - timedelta(hours=h)).isoformat()}}}  # noqa: E731
@@ -701,7 +713,7 @@ def main() -> int:
     _n1 = datetime(2026, 12, 29, 17, 0, tzinfo=settings.TZ)
     _s1 = extra.free_slot([], _n1)
     _s2 = extra.free_slot([{"publish_at": _s1.isoformat()}], _n1)
-    if extra.spec(_x, _bs) != {"from": 2, "to": 4, "title": "t"} or [f"{s:%d %H:%M}" for s in (_s1, _s2)] != ["30 07:00", "30 08:30"] \
+    if extra.spec(_x, _bs) != {"from": 2, "to": 4, "title": "t"} or [f"{s:%d %H:%M}" for s in (_s1, _s2)] != ["29 20:15", "30 11:45"] \
             or {(h, m) for h, m in extra.SLOTS} & {(h, m) for _, h, m in ap.SHORTS_AT} | {h for h in extra.SLOTS if h == ap.FULL_AT}:
         bad.append("extra: wrong lines or a wrong hour for an extra Short")
     _b = {"beats": _bs, "more_shorts": [{"from": 1, "to": 3, "title": "n | N"}, {"from": 0, "to": 2, "title": "t | T"}, {"from": 6, "to": 9, "title": "z | Z"}]}
