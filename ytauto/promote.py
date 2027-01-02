@@ -75,14 +75,15 @@ def related(title: str, tags: list[str], videos: list[dict], skip: str = "", n: 
 
 def with_related(desc: str, rel: list[dict], page: str = "", vid: str = "") -> str:
     """The fullest block that fits. Kailasa had none at all, not even the subscribe link: its photo credits left too little room (2 Jan 2027)."""
-    for args in ((rel, page, vid), (rel, page, ""), (rel[:1], page, ""), (rel[:1], "", ""), ([], "", "")):
-        new = _with_block(desc, *args)
-        if new is not None:
-            return new
+    for name in (48, 32):      # letters kept of a long photo file name; the shorter one only when nothing else fits (Gandikota)
+        for args in ((rel, page, vid), (rel, page, ""), (rel[:1], page, ""), (rel[:1], "", ""), ([], "", "")):
+            new = _with_block(desc, *args, name)
+            if new is not None:
+                return new
     return desc
 
 
-def _with_block(desc: str, rel: list[dict], page: str, vid: str) -> str | None:
+def _with_block(desc: str, rel: list[dict], page: str, vid: str, name: int = 48) -> str | None:
     """The description with one fresh "watch next" block (before the chapters); None if it would get too long.
     `page`: this video's story on our website, so Google finds the site (it follows links).
     `vid`: this video's id, for a link that opens WhatsApp with the video ready to send (2027-01-02); left out if there is no room."""
@@ -93,7 +94,8 @@ def _with_block(desc: str, rel: list[dict], page: str, vid: str) -> str | None:
     head, sep, tail = base.partition("⏱️ Chapters")
     new = f"{head.rstrip()}\n\n{block}\n\n{sep}{tail}" if sep else f"{base}\n\n{block}"
     if len(new) > LIMIT:        # shorter file names in the credits (author + licence stay)
-        new = re.sub(r"(?m)^• (.{48})[^\n]*?( - [^\n]{1,60} \([^()\n]*(?:\([^()\n]*\))?[^()\n]*\))$", r"• \1…\2", new)
+        new = re.sub(rf"(?m)^• (.{{{name}}})[^\n]*?"
+                     r"( - [^\n]{1,60} \([^()\n]*(?:\([^()\n]*\))?[^()\n]*\))$", r"• \1…\2", new)
     lines = new.split("\n")
     while len("\n".join(lines)) > LIMIT:   # then credits that need no credit at all
         k = next((k for k in range(len(lines) - 1, -1, -1) if re.search(r"\((?:Public domain|CC0)", lines[k])), None)

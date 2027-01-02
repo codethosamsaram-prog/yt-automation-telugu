@@ -655,6 +655,11 @@ def main() -> int:
     tight = "h\n\n" + "x" * (promote.LIMIT - 140)   # Kailasa: no room for the whole block
     if promote.SUB not in promote.with_related(tight, rel, "https://a.in/x", "aaaaaaaaaaa"):
         bad.append("promote.with_related: a nearly full description gets no subscribe link")
+    names = "h\n\n" + "\n".join(f"• {'n' * 47}…{k} - Some One (CC BY-SA 4.0, Wikimedia Commons)" for k in range(10, 54))
+    names += "\n" + "x" * (promote.LIMIT - len(names) - 20)
+    got = promote.with_related(names, rel, "https://a.in/x", "aaaaaaaaaaa")
+    if promote.SUB not in got or len(got) > promote.LIMIT or got.count("Some One (CC BY-SA 4.0") != 44 or got != promote.with_related(got, rel, "https://a.in/x", "aaaaaaaaaaa"):
+        bad.append("promote.with_related: shorter photo names lose a credit, or change again every hour")
     from datetime import datetime, timedelta
     from ytauto import daily
     dn = datetime(2027, 1, 3, 7, 20, tzinfo=settings.TZ)
