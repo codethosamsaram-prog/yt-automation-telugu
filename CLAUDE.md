@@ -632,11 +632,13 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
     No news with a date that can pass before the video goes out.
   - **Humble and warm (owner 2026-12-24 "at starting keep the script very interesting and sound humble"):** beat 0 = the strangest TRUE
     moment, told simply; then in beats 1-6 one line that takes the viewer along like a friend, different in every video ("రండి, మీతో కలిసి
-    నేనూ తెలుసుకుంటాను", "నమ్మడం కష్టమే... మీరే చూడండి", "భక్తుల నమ్మకాన్ని గౌరవిస్తూనే, ఒక చిన్న ప్రశ్న"). No boasting, no lecture, no "we will
+    నేనూ తెలుసుకుంటాను", "నమ్మడం కష్టమే... రండి", "భక్తుల నమ్మకాన్ని గౌరవిస్తూనే, ఒక చిన్న ప్రశ్న"). No boasting, no lecture, no "we will
     prove". Never again "ఇది కట్టుకథ కాదు": it stood in 9 of 13 scripts. The writer warns on both.
   - 0:05-0:15: the specific curiosity promise ("ఆ గుడి ఎలా నిలబడిందో... ఈ వీడియో చివర్లో తెలుస్తుంది").
-  - 0:15-0:25: credible PROOF on screen (a real archive photo as `inset`; never a proof card),
-    then one line on the twist ahead.
+  - 0:10-0:35: the story MOVES on (measured 2 Jan 2027: in all six full videos with a curve the biggest loss, 8-22% of the viewers, came at 14-23 s, 4-8 s
+    after a line like "do not take my word, see what this book wrote"). Proof here is SILENT: a real archive photo as `inset`, never a proof card. No spoken
+    source, book, paper or website before ~0:35 (`writer.opening_source_talk` warns): name it later, where the viewer starts to doubt. "అట" or a
+    short "టైమ్ మేగజైన్ మాట" at the end of a line keeps a claim honest. Then one line on the twist ahead.
 - **Proof by beat 3, a graphic at least every 20 beats** (critic T5/T8; no proof cards since 2027-01-01): put a real photo
   `inset` in beats 1-3 (before ~18 s of narration), then a map/checklist/split at least every 20 beats. `ytauto/writer.py` warns on both.
 - Body: 4–5 chapters that escalate. Each chapter OPENS on a mini-question ("కానీ అసలు ట్విస్ట్ ఇక్కడే...") and ENDS on a

@@ -4,6 +4,15 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-02 20:10 (why viewers leave at second 14-23: we talked about our sources)
+- Found: YouTube's curves of nine full videos. The biggest single loss sits at 14-23 s in most of them (Gandikota 22% at 20 s, Matsya 16% at 21 s, Barbarika 13% at 16 s, Voyager 10% at 21 s).
+  In Gandikota, Sangameswaram, Barbarika, Voyager and Matsya it comes 4-8 s after a line like "do not take my word, see the government site / his diary". Kailasa says it at about 24 s and has its second
+  biggest loss (10%) at 28 s. Our own rule asked for it ("0:15-0:25 credible PROOF"). The cards went on 1 January, the spoken lines had stayed in 14 waiting scripts.
+- Changed: 16 lines in those scripts (Talakadu and K2-18b too) now tell the next moment of the story; facts and sources unchanged, the source is named later or in the description. CLAUDE.md: silent proof
+  (a real photo), no spoken source before ~0:35. writer.py warns (`opening_source_talk`), selfcheck covers it.
+- Will see: the loss between 0:12 and 0:25 on Talakadu (3 Jan) and later videos, against 8-22% before; still watching at 0:30 against 49-74%.
+- Not proved: some viewers leave at 15-20 s of any video; Chandrayaan and Roopkund lost as many there and were not read line by line. Lepakshi keeps its gazetteer line, its mystery hangs on that page.
+
 ## 2027-01-02 19:45 (the Forbidden City video had no person in its first 30 seconds)
 - Found: people leave full videos early (still watching at 0:30: 46-71%, goal 65%). The waiting treasure story named its young museum man, Na Zhiliang, only at line 88.
 - Changed (palace-treasure-on-the-run, line 4, both narration lines; not voiced yet): it now names him as the young man who saved many of the boxes and asks the viewer to follow him. Same sources, pictures and clip unchanged. Writer OK, quotes 27 of 27, selfcheck passed.

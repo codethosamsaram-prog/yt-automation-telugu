@@ -534,6 +534,9 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
                                  "Konark lost half its viewers; keep the story moving there and tell those later")
     if sign := opening_signposts([b["narration"] for b in board["beats"]]):
         board["warnings"].append(f'beats {sign}: "first let us go / look" in the first 90 s; turn it into a clue or a question')
+    if talk := opening_source_talk([b["narration"] for b in board["beats"]]):
+        board["warnings"].append(f"beats {talk}: spoken talk about the source in the first 35 s, where every video lost the most viewers; tell the "
+                                 "next moment of the story there and name the source later")
     thinned = thin_labels(board["beats"])   # critic T9 (render 2026-12-19: 44% labelled, 3 back-to-back)
     if thinned:
         board["warnings"].append(f"thinned {thinned} on-screen labels (target: 25-35% of story beats, never two beats in a row)")
@@ -802,6 +805,21 @@ def opening_signposts(lines: list[str]) -> list[int]:
     out, words = [], 0
     for i, x in enumerate(lines):
         if 26 <= words < 175 and _SIGNPOST.search(x):
+            out.append(i)
+        words += len(x.split())
+    return out
+
+
+# "do not take my word, see what this book wrote": in all six full videos measured on 2 Jan 2027 the biggest loss of viewers came 4-8 s after such a line
+_SOURCE_TALK = re.compile(r"మీరే చదవండి|ఇవే. మీరే చూడండి|మాట (?:మీరే )?చూడండి|నా మాట కాదు|నేను చెప్పడం కాదు|పుకారు కాదు|సైట్‌?\s?లోనే|"
+                          r"(?:పుస్తక|గెజిటీర్|గెజెటీర్|మేగజైన్|పేపర్|రిపోర్ట్)\S*[^.!?]*(?:రాసింది|రాసాడు|రాశారు|అచ్చయింది|ఉన్నాయి|ఉంది)")
+
+
+def opening_source_talk(lines: list[str]) -> list[int]:
+    """Beats in the first ~35 s (1.95 words a second) that talk about the source instead of telling the story."""
+    out, words = [], 0
+    for i, x in enumerate(lines):
+        if words < 68 and _SOURCE_TALK.search(x):
             out.append(i)
         words += len(x.split())
     return out
