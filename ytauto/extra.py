@@ -29,7 +29,8 @@ SLOTS = [(11, 45), (12, 30), (14, 30), (15, 15), (17, 0), (20, 15)]
 PER_DAY = 6
 # A cut made by a GitHub run older than this is made again before it is uploaded (run numbers only grow): until
 # 2026-12-31 the cut shaved the first word off a Short that began on a plain cut.
-RECUT_FROM = 52976000000
+# 2027-01-02: raised again, so that every waiting Short gets its Facebook copy (FOLLOW instead of SUBSCRIBE).
+RECUT_FROM = 53312504449
 hook = lambda t: t.split("|")[0].replace("#Shorts", "").strip()  # noqa: E731
 
 
