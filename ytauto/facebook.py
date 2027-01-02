@@ -152,6 +152,19 @@ def post() -> int:
     return 0
 
 
+def numbers() -> dict:
+    """{"followers": n, "reels": {reel: views}} for every Reel we posted; one that Facebook refuses is left out."""
+    page, head = os.environ["FB_PAGE_ID"].strip(), {"Authorization": f"OAuth {os.environ['FB_PAGE_TOKEN'].strip()}"}
+    posted = json.loads(STATE.read_text(encoding="utf-8")).get("posted", {}) if STATE.exists() else {}
+    out = {"followers": int(_call("GET", f"{API}/{page}", params={"fields": "followers_count"}, headers=head)["followers_count"]), "reels": {}}
+    for p in list(posted.values())[-150:]:
+        try:
+            out["reels"][p["reel"]] = int(_call("GET", f"{API}/{p['reel']}", params={"fields": "views"}, headers=head).get("views", 0))
+        except RuntimeError as exc:
+            print(f"[facebook] no views for {p['reel']}: {exc}")
+    return out
+
+
 def check(page: str = "", token: str = "") -> int:
     page, token = page or os.getenv("FB_PAGE_ID", ""), token or os.getenv("FB_PAGE_TOKEN", "")
     d = _call("GET", f"{API}/{page}", params={"fields": "name,followers_count"}, headers={"Authorization": f"OAuth {token}"})
