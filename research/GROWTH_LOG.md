@@ -4,6 +4,14 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-02 20:40 (where watch hours come from: suggested videos)
+- Found, 21 to 30 December: suggested videos gave 986 views but 5,202 minutes (5.3 a view); 29,715 Shorts views gave 6,941. Per full video: Barbarika 291 suggested views and 1,605 minutes, Voyager 210 and 1,168,
+  Konark 156 and 811, Sangameswaram 140 and 630, Kailasa 55, Matsya 45, Roopkund 32, Gandikota 23, Chandrayaan-3 15. Space wins on the home page instead (Voyager 602 views there).
+- Who sends them: 393 of 435 come from other channels, a few each: devotional, old films, family comedy, crime facts, Think Deep. So it is the general Telugu family audience, not a small niche.
+- So a Mahabharata story is weak as Shorts (see 20:25) and the strongest as a full video. One video only. Ashwatthama stands 19th in the line; moving it up is part of plan B and waits for the owner's yes.
+- Facebook, first six Reels of a day only: every story gets a middle of 240-400 views; the three that broke out (65.9K, 36.1K, 2.6K) were Chandrayaan, Matsya and Sangameswaram. India first stays.
+- The link from a Short to its full video was used 3 times, end screens 2 times.
+
 ## 2027-01-02 20:25 (why many Shorts get 0-20 views: the story they come from)
 - Found: 40 Shorts public from 11:45 or later since 25 December. 13 stayed under 50 views, 12 of them from three stories: Nagarwala 4 of 4, Barbarika 4 of 4, Gandikota 4 of 5. On the same days and hours
   Sangameswaram had 6 of 6 alive (428-1,160), Kailasa, Matsya and Chandrayaan-3 all alive. Shuffled 20,000 times: p = 0.00005. Length, size, tags, language and category are the same, so YouTube does not find
