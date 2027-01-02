@@ -1,0 +1,102 @@
+{
+ "date": "2027-01-02",
+ "mailed": "",
+ "topics": [
+  {
+   "id": "lazarus-heart-restarted",
+   "kind": "body",
+   "title_en": "Doctors stopped trying. Then the heart started again",
+   "title_te": "డాక్టర్లు ఆశ వదిలేశారు... అప్పుడు గుండె మళ్ళీ కొట్టుకుంది!",
+   "why": "It is very rare and it is in medical journals: after CPR was stopped, some hearts started on their own. One patient's story, told gently, and why doctors now keep watching for 10 minutes.",
+   "found": "In Telugu only film explainers found, no real story"
+  },
+  {
+   "id": "terminal-lucidity",
+   "kind": "body",
+   "title_en": "She forgot everyone for years. Just before dying she remembered",
+   "title_te": "ఏళ్ల తరబడి ఎవరినీ గుర్తుపట్టలేదు... చనిపోయే ముందు అన్నీ గుర్తొచ్చాయి!",
+   "why": "Researchers have collected cases of sick people whose mind came back for a short while near the end. Nobody knows why. Told only from the journal cases.",
+   "found": "No Telugu video on it found; English ones exist"
+  },
+  {
+   "id": "fifteen-seconds-vacuum",
+   "kind": "body",
+   "title_en": "His suit lost its air. His last memory: saliva boiling on his tongue",
+   "title_te": "సూట్‌లో గాలి పోయింది... నాలుక మీద ఉమ్మి మరగడం మొదలైంది!",
+   "why": "Houston, 1966: a test worker was exposed to near vacuum, passed out within seconds and lived. What does the body do in those seconds?",
+   "found": "Only one very small Telugu video found (about 100 views)"
+  },
+  {
+   "id": "rukhmabai-said-no",
+   "kind": "person",
+   "title_en": "Married as a child, she told the court she would rather go to jail",
+   "title_te": "కాపురం కంటే జైలే మేలు... కోర్టులో ఆ అమ్మాయి చెప్పేసింది!",
+   "why": "Bombay, 1880s. Rukhmabai refused to live with the man she was married to at 11, fought in court, and later became a doctor.",
+   "found": "Telugu videos by BBC News Telugu and others (largest about 36,000 views)"
+  },
+  {
+   "id": "delhi-monkey-man",
+   "kind": "mystery",
+   "title_en": "The Monkey Man that kept Delhi awake in 2001",
+   "title_te": "2001... ఢిల్లీని నిద్రపోనివ్వని మంకీ మ్యాన్!",
+   "why": "Hundreds of calls to the police and real injuries, but nobody was ever caught. What did the investigation say?",
+   "found": "One Telugu video with about 60,000 views; the others very small"
+  },
+  {
+   "id": "ghazi-vizag",
+   "kind": "secret",
+   "title_en": "The Pakistani submarine lying under the sea at Vizag",
+   "title_te": "వైజాగ్ సముద్రం అడుగున పాకిస్తాన్ సబ్‌మెరైన్!",
+   "why": "It came for one Indian ship in 1971. How it sank is still argued about.",
+   "found": "Big in English, no big Telugu video found"
+  },
+  {
+   "id": "yellapragada-no-prize",
+   "kind": "person",
+   "title_en": "A Telugu man's work became medicines; few know his name",
+   "title_te": "మన భీమవరం మనిషి మందులు... కోట్ల మందిని కాపాడాయి!",
+   "why": "Yellapragada Subbarow left for America with little money and led research behind medicines used to this day.",
+   "found": "Telugu videos exist (one talk about 117,000 views, others under 11,000)"
+  },
+  {
+   "id": "horse-that-did-sums",
+   "kind": "animal",
+   "title_en": "The horse that answered sums, until one man found the trick",
+   "title_te": "లెక్కలు చేసే గుర్రం... అసలు ట్రిక్ తెలిస్తే షాక్!",
+   "why": "Berlin, early 1900s. Clever Hans tapped out answers in front of crowds. A young researcher found what the horse was really reading.",
+   "found": "No Telugu video found; English ones up to about 80,000 views"
+  },
+  {
+   "id": "ship-with-nobody",
+   "kind": "mystery",
+   "title_en": "The ship was sailing. Nobody was on it",
+   "title_te": "షిప్ వెళ్తూనే ఉంది... లోపల ఒక్కరు కూడా లేరు!",
+   "why": "Mary Celeste, 1872. Food for six months was on board, the lifeboat was gone, and ten people were never found.",
+   "found": "Only small Telugu videos found (up to about 4,800 views)"
+  },
+  {
+   "id": "ghost-army",
+   "kind": "secret",
+   "title_en": "The army of balloons that fooled the enemy",
+   "title_te": "శత్రువుని బోల్తా కొట్టించిన బెలూన్ల సైన్యం!",
+   "why": "Artists, rubber tanks and loudspeakers against real soldiers.",
+   "found": "Big in English, no big Telugu video found"
+  },
+  {
+   "id": "bombay-blood-1952",
+   "kind": "body",
+   "title_en": "A blood that matched no group, found in Bombay",
+   "title_te": "ఏ గ్రూప్‌కీ మ్యాచ్ అవ్వని రక్తం... బాంబేలో దొరికింది!",
+   "why": "Mumbai, 1952. Doctors met blood that did not fit A, B or O and traced a new type. Why can its owner take blood from almost nobody else?",
+   "found": "Telugu videos explain the blood group (one about 47,000 views; a 2 million one on O positive also touches it)"
+  },
+  {
+   "id": "rudraprayag-leopard",
+   "kind": "animal",
+   "title_en": "The leopard that kept a whole pilgrim road awake for eight years",
+   "title_te": "ఎనిమిదేళ్ళు... చీకటి పడితే ఆ ఊళ్ళలో తలుపు తీయలేదు!",
+   "why": "Garhwal, 1918 to 1926. Traps, poison and hunters failed against one leopard on the way to Kedarnath, until Jim Corbett waited for it.",
+   "found": "One small Telugu full story (about 6,000 views); larger English ones"
+  }
+ ]
+}
