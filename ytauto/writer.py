@@ -537,6 +537,12 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     thinned = thin_labels(board["beats"])   # critic T9 (render 2026-12-19: 44% labelled, 3 back-to-back)
     if thinned:
         board["warnings"].append(f"thinned {thinned} on-screen labels (target: 25-35% of story beats, never two beats in a row)")
+    # critic T9 (render 2027-01-02): labels stood on 12% of story beats (target 25-40%): thin_labels only removes, and the render
+    # drops a label from every real-photo shot. Count beats that still have an AI/clip shot to carry one.
+    carry = [b for b in board["beats"] if any(not (sh.get("search") or sh.get("footage")) or sh.get("clip") for sh in b.get("shots") or [])]
+    if len(carry) >= 20 and sum(1 for b in carry if any(sh.get("label") for sh in b["shots"])) / len(carry) < 0.30:
+        board["warnings"].append("on-screen labels on under 30% of the beats that can carry one (critic T9 wants 25-40% of all story beats "
+                                 "and real photos show none): give a short English label to about 1 AI-picture beat in 3, never two in a row")
     cut = thin_cuts(board["beats"])
     if cut:
         board["warnings"].append(f"dropped {cut} plain 2nd shots on the shortest beats (median shot was under 2.6 s; critic T3)")
