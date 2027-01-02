@@ -947,7 +947,9 @@
       "details": "mud, rocks, a broken wooden bridge rail",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "pan_left"
+     "motion": "pan_left",
+     "label": "BOMBS BEHIND",
+     "label_te": "వెనక బాంబులు"
     }
    ]
   },
@@ -1121,7 +1123,8 @@
       "details": "roof dragons, crows in the sky",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "label": "WAR IS COMING"
     }
    ]
   },
@@ -1307,7 +1310,9 @@
       "details": "an inkstone, a carved seal, a ball of string",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "label": "MOVE SOUTH",
+     "label_te": "దక్షిణానికి"
     }
    ]
   },
@@ -1422,7 +1427,8 @@
       "physics": "only dust, cloth and the workers' arms move a little; the hall stays the same",
       "sound": "soft hammering, rustling straw"
      },
-     "clip_from": "still"
+     "clip_from": "still",
+     "label": "PACKING BEGINS"
     }
    ]
   },
@@ -1550,7 +1556,9 @@
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
      "motion": "pan_right",
-     "cue": "పుస్తకంలో"
+     "cue": "పుస్తకంలో",
+     "label": "TWO LISTS",
+     "label_te": "రెండు లిస్టులు"
     }
    ]
   },
@@ -1769,7 +1777,8 @@
       "physics": "the train does not move; only steam and lamp light move",
       "sound": "hissing steam"
      },
-     "clip_from": "still"
+     "clip_from": "still",
+     "label": "BY TRAIN"
     },
     {
      "footage": "steam train",
@@ -2104,7 +2113,9 @@
       "details": "straw spilling out, a typed list, a long table",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "label": "LONDON",
+     "label_te": "లండన్"
     }
    ]
   },
@@ -2407,7 +2418,8 @@
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
      "motion": "pan_right",
-     "cue": "యుద్ధం"
+     "cue": "యుద్ధం",
+     "label": "1937: FULL WAR"
     }
    ],
    "seed_beat": 58
@@ -2857,7 +2869,9 @@
       "physics": "only dust and papers move; the columns and rubble stay still",
       "sound": "wind, distant silence"
      },
-     "clip_from": "still"
+     "clip_from": "still",
+     "label": "LIBRARY BOMBED",
+     "label_te": "లైబ్రరీ మీద బాంబు"
     }
    ],
    "seed_beat": 68
@@ -3124,7 +3138,9 @@
       "details": "old roof tiles, a river below",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "label": "SWEDISH FLAG",
+     "label_te": "స్వీడన్ జెండా"
     }
    ],
    "seed_beat": 76
@@ -3897,7 +3913,8 @@
       "details": "natural textures, soft shadows",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "label": "8 YEARS OCCUPIED"
     }
    ],
    "seed_beat": 102
@@ -4219,7 +4236,9 @@
       "sound": "wind and waves"
      },
      "clip_from": "still",
-     "hero": true
+     "hero": true,
+     "label": "ACROSS THE SEA",
+     "label_te": "సముద్రం దాటి"
     }
    ],
    "seed_beat": 111
@@ -4578,7 +4597,8 @@
       "details": "natural textures, soft shadows",
       "avoid": "English text, signs, flags, modern cars, phones, plastic, cartoon, gore, blood, explosions, magic glow, light beams, close-up faces, Buddha statues, anime look"
      },
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "label": "A MEMORIAL"
     }
    ],
    "seed_beat": 125

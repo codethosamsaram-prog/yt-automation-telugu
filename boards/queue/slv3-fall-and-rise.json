@@ -1105,7 +1105,9 @@
       "details": "scratched metal plug, rain drops, bolts",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, modern giant rockets, space shuttles, side boosters"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "label": "STUCK CABLE",
+     "label_te": "ఇరుక్కున్న కేబుల్"
     }
    ]
   },
@@ -1254,7 +1256,8 @@
       "details": "rolled paper, pencil, soft dust in window light",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, modern giant rockets, space shuttles, side boosters"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "label": "DECEMBER 1971"
     }
    ]
   },
@@ -1364,7 +1367,9 @@
       "details": "coarse jute weave, a few spilled rice grains",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, modern giant rockets, space shuttles, side boosters"
      },
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "label": "ONLY 40 KG",
+     "label_te": "40 కిలోలే"
     }
    ]
   },
@@ -1470,7 +1475,8 @@
       "details": "marigolds, banana leaves, brass lamp",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, modern giant rockets, space shuttles, side boosters"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "label": "A TEAM JOKE"
     }
    ]
   },
@@ -1597,7 +1603,9 @@
       "details": "soot marks, bent sheet metal, wet floor",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, modern giant rockets, space shuttles, side boosters"
      },
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "label": "BLAST!",
+     "label_te": "పేలుడు"
     }
    ]
   },
@@ -1716,7 +1724,8 @@
       "details": "thick grey smoke, open lockers, scattered bags",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, modern giant rockets, space shuttles, side boosters"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "label": "THICK SMOKE"
     }
    ]
   },
@@ -1902,7 +1911,8 @@
       "physics": "small natural movements, papers stay still",
       "sound": "low electric hum, fan"
      },
-     "clip_from": "still"
+     "clip_from": "still",
+     "label": "COUNTDOWN"
     }
    ]
   },
@@ -1993,7 +2003,9 @@
       "details": "scratched glass, brass ring, plain dial with small marks only",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, modern giant rockets, space shuttles, side boosters"
      },
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "label": "PRESSURE DROPPING",
+     "label_te": "ప్రెషర్ తగ్గుతోంది"
     }
    ]
   },
@@ -2120,7 +2132,9 @@
       "details": "one bright small flame, curling smoke",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, modern giant rockets, space shuttles, side boosters"
      },
-     "motion": "pan_right"
+     "motion": "pan_right",
+     "label": "TUMBLING!",
+     "label_te": "దొర్లుతోంది"
     }
    ]
   },
@@ -2365,7 +2379,8 @@
       "details": "machined steel, green and red cloth",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, modern giant rockets, space shuttles, side boosters"
      },
-     "motion": "pan_left"
+     "motion": "pan_left",
+     "label": "FIRST TRY"
     }
    ]
   },
@@ -2580,7 +2595,9 @@
       "details": "machined metal, tags without writing",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, modern giant rockets, space shuttles, side boosters"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "label": "36 OF 44 WORKED",
+     "label_te": "44లో 36 పనిచేశాయి"
     }
    ]
   },
@@ -3051,7 +3068,9 @@
       "details": "polished steel, one thin pipe, orange stain",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, modern giant rockets, space shuttles, side boosters"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "label": "ACID GONE",
+     "label_te": "యాసిడ్ ఖాళీ"
     }
    ],
    "seed_beat": 73
@@ -3230,7 +3249,8 @@
       "details": "white cloth walls, steel stand, gloves",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, modern giant rockets, space shuttles, side boosters"
      },
-     "motion": "pan_left"
+     "motion": "pan_left",
+     "label": "NEW FILTERS"
     }
    ],
    "seed_beat": 80
@@ -3535,7 +3555,9 @@
       "physics": "light fast drift, swinging cable",
       "sound": "strong wind"
      },
-     "clip_from": "still"
+     "clip_from": "still",
+     "label": "BALLOON LOST",
+     "label_te": "బెలూన్ ఎగిరిపోయింది"
     }
    ],
    "seed_beat": 91
@@ -3778,7 +3800,9 @@
       "sound": "dull metal clank"
      },
      "clip_from": "still",
-     "hero": true
+     "hero": true,
+     "label": "ONE KICK!",
+     "label_te": "ఒక్క తన్ను"
     }
    ],
    "seed_beat": 100
@@ -4051,7 +4075,9 @@
       "details": "old headphones, dial lamp, rack of receivers",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, modern giant rockets, space shuttles, side boosters"
      },
-     "motion": "zoom_out"
+     "motion": "zoom_out",
+     "label": "A SIGNAL!",
+     "label_te": "సిగ్నల్ వచ్చింది"
     }
    ],
    "seed_beat": 109
@@ -4300,7 +4326,8 @@
       "details": "scorched steel, calm water, long shadows",
       "avoid": "text, letters, numbers, logos, flags, watermarks, cartoon look, neon glow, light beams, famous faces, modern giant rockets, space shuttles, side boosters"
      },
-     "motion": "zoom_in"
+     "motion": "zoom_in",
+     "label": "THE SAME SEA"
     }
    ],
    "seed_beat": 118

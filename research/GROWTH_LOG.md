@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-02 13:29 (the next three videos had English words on very few pictures)
+- Found: the last render had words on 12% of story pictures (target 25-40%). The three videos next in line had them on 9 of 76, 13 of 78 and 13 of 64 pictures that can carry one.
+- Changed (slv3-fall-and-rise, palace-treasure-on-the-run, mangalyaan-sleeping-engine): short English words, many with Telugu below, on 40 more pictures. Narration, pictures, clips and facts unchanged. Writer OK, selfcheck passed.
+- Will see: share watched and share still watching at 0:30 on these three against earlier full videos. Many things differ between videos, so only a hint.
+- Rejected: replacing repeated photos in the same scripts (Wikimedia still answers "too many requests", nothing new could be looked at). Still open.
+
 ## 2027-01-02 11:48 (two coming Shorts began with nothing happening)
 - Found: Shorts bring most followers (20 of 26 in 28 days). In Mangalyaan beat 70 the Short began "just imagine once"; in North Korea beat 61 it began "now about the food" and then spoke of "that girl" a stranger had never met.
 - Changed (both boards in queue, both narration lines, not voiced yet): one now opens on ISRO waking a sleeping engine, the other names a girl who grew up hungry in a North Korean camp. Same facts, clips and pictures unchanged.
