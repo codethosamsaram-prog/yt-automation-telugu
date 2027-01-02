@@ -25,3 +25,9 @@ B* https://www.boloji.com/articles/8002/ · W* https://en.wikipedia.org/wiki/Mak
 changes with leap years and the hour of the crossing, so do not explain that jump with the wobble. Never tell people which day to celebrate.
 **Things to SEE:** spinning top, Bhogi fire, rangoli, kites, Gangireddu, star trails, the pole star changing (in about 12,000 years Vega). **Shorts:** the top that slows down; 12 January 1863; Sankranti in December;
 20 minutes a year; another pole star.
+
+**Photos on Commons (names and licences read on 2 Jan 2027, pictures NOT looked at: look at each before use):** `File:Bhogi Festival Bon Fire 1.jpg` to `12.jpg` (CC BY 4.0), `File:Bhogi Mantalu (YS) (1).JPG` (CC BY-SA 3.0),
+`File:Bhogi flame.jpg`, `File:Haridasu.jpg`, `File:Makar sankranti 01.jpg` to `03.jpg`, `File:Star trail in Rishikesh.jpg`, `File:Rangoli Competition on the Day of Bhogi.jpg` (all CC BY-SA 4.0),
+`File:Gangireddu Decorated Bull Hyderabad 2009.jpg` (CC BY 2.0), `File:Kites flying on sankranti festival day.JPG` (CC BY-SA 3.0), `File:International Space Station star trails - JSC2012E039800.jpg` (public domain),
+`File:Swami Vivekananda 1893 Scanned Image.jpg` (public domain), `File:Axial and apsidal precession.png` (CC BY-SA 4.0). Commons search often answers "too busy", which looks like an empty result: list the category instead
+(`Category:Bhogi`, `Category:Gangireddu`, `Category:Makar Sankranti`). Lohri, Bihu and Jharkhand river photos there are NOT our festival.
