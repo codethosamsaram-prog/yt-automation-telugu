@@ -4,7 +4,7 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
-## 2027-01-02 20:32 (Facebook Reels ask to FOLLOW)
+## 2027-01-02 20:30 (Facebook Reels ask to FOLLOW)
 - 116,000 Reel views had brought 167 followers, and every Reel asked to SUBSCRIBE, a button Facebook does not have. Each new Short now gets a second copy `fb_<name>` (`shorts.page_copy`): the top banner, the box in
   the middle and the end card say FOLLOW, the end card names YouTube for the full video. YouTube's file does not change. No copy = the YouTube file is posted as before.
 - Tested on GitHub (run 53312504449): 6 of 6 copies made, pictures looked at side by side, whole cut 12 minutes.

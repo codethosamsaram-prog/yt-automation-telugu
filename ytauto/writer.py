@@ -209,6 +209,15 @@ DATE_START = re.compile(r"^[^.!?]*(?<![\u0c00-\u0c7f])(?:శతాబ్దం|�
 SHORT_OPENING = "the first sentence is 8 words or fewer and something HAPPENS in it; names, dates and places come after"
 
 
+# "I will tell you at the end of the video": true in the full video, a broken promise in a Short cut from it (3 of 205 on 2 Jan 2027)
+_PROMISE = re.compile(r"(?:చివర్లో|చివరి?లో)\s+(?:మీకే\s+)?(?:చెప్తా|చెబుతా|చూద్దాం|తెలుస్తుంది)|చివరి? వరకూ చూడండి")
+
+
+def promise_beats(lines: list[str], a: int, z: int) -> list[int]:
+    """Beats of a Short that promise an answer at the end of the video."""
+    return [i for i in range(a, z + 1) if _PROMISE.search(lines[i])]
+
+
 def extra_short_problems(lines: list[str], a: int, z: int) -> list[str]:
     """What is wrong with an extra Short (beats a-z): cut off before its last lines, or a first line no stranger can follow."""
     first, n, out = lines[a].strip(), sum(len(x.split()) for x in lines[a:z + 1]), []
@@ -221,6 +230,8 @@ def extra_short_problems(lines: list[str], a: int, z: int) -> list[str]:
         out.append(f"opens on a line a stranger can't follow: \"{first[:60]}\"; name the person, place or thing, or start on another beat")
     if "?" not in lines[z]:   # 2026-12-31: 60 of the waiting extra Shorts ended on a finished line, only `shorts` were checked
         out.append(f"ends on a finished line: add a short open question to beat {z} (voice and caption) that the next beats answer")
+    if late := promise_beats(lines, a, z):
+        out.append(f"promises an answer \"at the end\" in beat {late}, which the Short never gives: make that line a plain question")
     return out
 
 
@@ -636,6 +647,8 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
         if "?" not in board["beats"][sp["to"]]["narration"]:  # CLAUDE.md: a Short ends on a question the full video answers
             board["warnings"].append(f"shorts[{k}] ends on a finished line: add a short open question to beat {sp['to']} "
                                      "that the full video answers")
+        if late := promise_beats([b["narration"] for b in board["beats"]], sp["from"], sp["to"]):
+            board["warnings"].append(f"shorts[{k}] promises an answer \"at the end\" in beat {late}, which the Short never gives: make that line a plain question")
     if len(board.get("shorts") or []) < 4:
         board["warnings"].append(f"{len(board.get('shorts') or [])} shorts: write 4 (the rest are auto-cut around reveals)")
     for k, sp in enumerate(raw.get("more_shorts") or []):      # 2026-12-30: 6 of the 10 Shorts a day, and nobody checked their first line or length

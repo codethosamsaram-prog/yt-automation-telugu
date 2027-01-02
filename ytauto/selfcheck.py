@@ -711,6 +711,8 @@ def main() -> int:
     _far = ["ఒక పదం " * 20, "పాట పాడాడు " * 20]
     if writer.opening_source_talk(["కథ మొదలైంది.", "ఒక సైన్స్ మేగజైన్ కూడా అతని గురించి రాసింది.", "రండి, మీరే చూడండి... గెలిచింది వాళ్ళే.", *_far, "గెజిటీర్ కూడా రాసింది."]) != [1]:
         bad.append("writer.opening_source_talk: misses a line about the source in the opening, or flags a good or a late one")
+    if writer.promise_beats(["ఆ ఇంజన్ లేచిందా?", "ఏమైందో వీడియో చివర్లో చెప్తాను.", "ఏది నిజం, చివర్లో మీకే తెలుస్తుంది.", "కలియుగం చివర్లో, నంది కదులుతుందట.", "చివర్లో చూద్దాం."], 0, 3) != [1, 2]:
+        bad.append("writer.promise_beats: misses a promise in a Short, or flags a plain line")
     _r = lambda a, z: {"from": a, "to": z}   # noqa: E731
     if len(writer.shared_short_beats([_r(1, 5)], [_r(5, 9), _r(9, 12), _r(13, 15)])) != 2 or writer.shared_short_beats([_r(1, 5)], [_r(6, 9)]):
         bad.append("writer.shared_short_beats: misses an extra Short that repeats another one, or flags a good one")
