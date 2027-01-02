@@ -4,6 +4,17 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-02 19:40 (posting hours on YouTube, Reels a day on Facebook; asked for by the owner)
+- Found, YouTube: of the 12 extra Shorts that went out at 07:00, 08:30 or 10:30 since 30 December, one passed 100 views in its first day (middle one 38). Of the 12 from 11:45 on,
+  ten did (middle one 423). Same pool of videos; chance alone gives this about 1 time in 3,000. The topics were not shared out evenly (Voyager was mostly in the morning), so part of it can be the topic.
+- Changed: `extra.SLOTS` is now 11:45, 12:30, 14:30, 15:15, 17:00, 20:15, still 6 a day; three Shorts already planned for the morning of 3 January moved too. ISRO people and firsts go before more Voyager moments.
+- Will see: first-day views of extra Shorts from 3 to 8 January against the middle 38 and 423 above. If 12:30, 15:15 and 20:15 stay under 100, it was not the hour.
+- Found, Facebook (views of 55 Reels read from the Page): a day there seems to start about 13:30 IST (midnight in California). The first 6 Reels of each such day get normal views (200 and more), all later ones 6-34.
+  This rule is right for 54 of 55 Reels; "after 13:30 is better" only for 44. Mornings were fine from 26 to 29 December, at 4 a day. Facebook does not write this down anywhere we know: it is what our numbers show.
+- So: the 6 a day of the test (until 5 January) fit. Ten a day again from 6 January would waste about 4 a day. `For the manager`: the number is the owner's decision; it is in the morning report.
+- Found, full videos: shown on their first day 4,108 / 7,626 / 6,299 times (27-29 December), then 1,174 / 851 (30-31 December, since ten Shorts a day). Not proven, the topics differ. Fewer Shorts waits for the owner's yes.
+- Fixed: YouTube's list named 5 uploads twice, so total views were too high (43,273 instead of 40,337 on 2 January; older rows in data/promote_days.json keep the error). Kailasa had no subscribe link in its description.
+
 ## 2027-01-02 15:20 (Shorts could use up the notifications before the full video came out)
 - Found: every upload asked YouTube to notify subscribers, about 10 Shorts and 1 full video a day. YouTube Help (7389684): at most 3 notifications per channel in 24 hours; with more uploads, switch some off.
 - Changed (uploader.py, main.py, extra.py): all Shorts upload without a notification; full videos keep it. Nothing on YouTube was touched; Shorts already uploaded stay as they are.
