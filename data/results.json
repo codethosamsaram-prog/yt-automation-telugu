@@ -307,6 +307,10 @@
    "48h": {
     "views": 1354,
     "age_h": 48
+   },
+   "7d": {
+    "views": 1354,
+    "age_h": 168
    }
   }
  },
@@ -881,6 +885,10 @@
    "24h": {
     "views": 17,
     "age_h": 24
+   },
+   "48h": {
+    "views": 19,
+    "age_h": 48
    }
   }
  },
@@ -976,7 +984,12 @@
   "title": "3 రోజుల్లో శిక్ష... ఎందుకంత హడావిడి? | Nagarwala Trial Telugu #Shorts",
   "short": true,
   "published": "2027-01-01T10:30:12Z",
-  "marks": {}
+  "marks": {
+   "24h": {
+    "views": 8,
+    "age_h": 24
+   }
+  }
  },
  "gf7vtlzW5NM": {
   "title": "నక్షత్రాల మధ్య తిరుగుతున్న ప్రేమ కథ! | Love Story on Voyager 1 Telugu #Shorts",
