@@ -304,5 +304,24 @@
     "privacy": "private",
     "thumbnail_set": true,
     "synthetic": true
+  },
+  {
+    "date": "20270102",
+    "topic": "Lost Chandrayaan-1: India's first Moon craft went silent in 2009 and a NASA radar found it in 2016",
+    "title": "తప్పిపోయిన చంద్రయాన్ ఎలా దొరికింది?! | Lost Chandrayaan-1 Found by NASA Telugu",
+    "duration": 665.68,
+    "status": "awaiting_review",
+    "music": [
+      "space_1990",
+      "half_mystery",
+      "lightless_dawn"
+    ],
+    "video_id": "i2UnqQ-F9Vc",
+    "url": "https://youtu.be/i2UnqQ-F9Vc",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true
   }
 ]

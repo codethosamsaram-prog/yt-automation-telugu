@@ -1,0 +1,136 @@
+{
+ "board": "lost-chandrayaan-1",
+ "topic": "Lost Chandrayaan-1: India's first Moon craft went silent in 2009 and a NASA radar found it in 2016",
+ "at": "20270102-0306",
+ "run": "53232076240",
+ "commit": "d975b9aaf462b5a50e145e46c9dea1f9b8c36433",
+ "score": 72.0,
+ "metrics": {
+  "T1": {
+   "pass": true,
+   "failed": []
+  },
+  "T2": {
+   "pass": true,
+   "seconds": 666
+  },
+  "T3": {
+   "pass": true,
+   "median_shot_s": 2.7,
+   "long_share": 0.019
+  },
+  "T4": {
+   "pass": true,
+   "static": []
+  },
+  "T5": {
+   "pass": true,
+   "beat0_clip": true,
+   "proof_at_s": 14.9,
+   "first_chapter_s": 50.8
+  },
+  "T6": {
+   "pass": true,
+   "rendered": 8,
+   "planned": 126
+  },
+  "T13": {
+   "pass": true,
+   "real_videos": 14,
+   "target": 10
+  },
+  "T7": {
+   "pass": true,
+   "real_share": 0.516
+  },
+  "T8": {
+   "pass": false,
+   "graphics": 11,
+   "longest_gap_beats": 31
+  },
+  "T9": {
+   "pass": false,
+   "label_share": 0.121,
+   "back_to_back": 0
+  },
+  "T10": {
+   "pass": true,
+   "chapters": 7,
+   "longest_s": 148
+  },
+  "T11": {
+   "pass": false,
+   "polish": 8.0,
+   "bad_frames": 2
+  },
+  "T12": {
+   "pass": false,
+   "score": 5.0
+  }
+ },
+ "gaps": [
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 94: The visual shows a generic moon crater with a circle overlay, but does not clearly convey the concept of a radar beam widening over distance.",
+   "evidence": {
+    "frame": 12,
+    "beat": 94
+   },
+   "next_step": "Update generation prompt to show an expanding radio wave or radar cone projecting from Earth toward the Moon.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T11",
+   "severity": "high",
+   "gap": "beat 101: The visual shows a random foggy school sports field, which has no connection to orbital mechanics or shifting a radar beam by 180 degrees.",
+   "evidence": {
+    "frame": 13,
+    "beat": 101
+   },
+   "next_step": "Update prompt to show a technical diagram or simulation of a satellite signal trajectory adjustment.",
+   "where": "ytauto/prompts.py (prompt expansion) or the board writer rules"
+  },
+  {
+   "target": "T12",
+   "severity": "high",
+   "gap": "thumbnail 5.0/10: Too much clutter: 3 different text blocks, English and Telugu mixed, plus two small photo insets that become invisible on mobile.; The Telugu text 'ఎలా దొరికింది?' is tiny, placed on a bright red strip, and very hard to read at 160px width.; Lacks a strong emotional or mysterious focal point; looks more like a textbook infographic than a clickable documentary thumbnail.",
+   "evidence": [
+    "Too much clutter: 3 different text blocks, English and Telugu mixed, plus two small photo insets that become invisible on mobile.",
+    "The Telugu text 'ఎలా దొరికింది?' is tiny, placed on a bright red strip, and very hard to read at 160px width.",
+    "Lacks a strong emotional or mysterious focal point; looks more like a textbook infographic than a clickable documentary thumbnail."
+   ],
+   "next_step": "Remove the small photo insets and the '2009/2016' badges. Use a massive, high-contrast Telugu text hook like 'చంద్రయాన్ జాడ ఎలా?' on one clean line, make the satellite pop with dramatic lighting against a dark moody space background, and add a subtle glowing radar wave for the mystery element.",
+   "where": "the board's thumbnail_design, ytauto/thumb_v3.py (style approved by the owner), CLAUDE.md rule 7"
+  },
+  {
+   "target": "T8",
+   "severity": "medium",
+   "gap": "11 graphic scenes, longest run without one 31 beats",
+   "evidence": {
+    "pass": false,
+    "graphics": 11,
+    "longest_gap_beats": 31
+   },
+   "next_step": "writer: a map, checklist or split at least every 20 beats (never a proof card)",
+   "where": "ytauto/writer.py"
+  },
+  {
+   "target": "T9",
+   "severity": "low",
+   "gap": "labels on 12% of story beats, 0 back-to-back",
+   "evidence": {
+    "pass": false,
+    "label_share": 0.121,
+    "back_to_back": 0
+   },
+   "next_step": "writer: labels on 1 beat in 3, never two in a row",
+   "where": "CLAUDE.md, ytauto/writer.py"
+  }
+ ],
+ "next_steps": [
+  "Update generation prompt to show an expanding radio wave or radar cone projecting from Earth toward the Moon.",
+  "Update prompt to show a technical diagram or simulation of a satellite signal trajectory adjustment.",
+  "Remove the small photo insets and the '2009/2016' badges. Use a massive, high-contrast Telugu text hook like 'చంద్రయాన్ జాడ ఎలా?' on one clean line, make the satellite pop with dramatic lighting against a dark moody space background, and add a subtle glowing radar wave for the mystery element."
+ ]
+}

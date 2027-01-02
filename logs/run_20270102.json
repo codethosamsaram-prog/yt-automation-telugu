@@ -1,0 +1,298 @@
+{
+  "date": "20270102",
+  "started": "2027-01-02T07:34:13+05:30",
+  "events": [
+    {
+      "t": "2027-01-02T07:34:13+05:30",
+      "step": "validate",
+      "msg": "118 beats, 1400 words, visuals {'ai_video': 0, 'ai_image': 118, 'stock_video': 0}"
+    },
+    {
+      "t": "2027-01-02T07:34:13+05:30",
+      "step": "validate",
+      "msg": "warning: no real-photo 'inset' in the opening (enhance.proof_inset adds one when it finds a photo)"
+    },
+    {
+      "t": "2027-01-02T07:34:13+05:30",
+      "step": "validate",
+      "msg": "warning: beat 75: 21 beats in a row without a graphic scene (map/checklist/split); add one at least every 20 beats"
+    },
+    {
+      "t": "2027-01-02T07:34:13+05:30",
+      "step": "validate",
+      "msg": "warning: thinned 2 on-screen labels (target: 25-35% of story beats, never two beats in a row)"
+    },
+    {
+      "t": "2027-01-02T07:34:13+05:30",
+      "step": "validate",
+      "msg": "warning: beat 75: the photo 'Water Detected at High Latitudes on the Moon.jpg#20' is already in beat 62; name another photo or another close-up of it (#NN)"
+    },
+    {
+      "t": "2027-01-02T07:34:14+05:30",
+      "step": "clips",
+      "msg": "uploaded 0 first-frame images for image+text clips"
+    },
+    {
+      "t": "2027-01-02T07:34:16+05:30",
+      "step": "clips",
+      "msg": "posted 8 clip jobs for the college GPU (board lost-chandrayaan-1)"
+    },
+    {
+      "t": "2027-01-02T07:34:20+05:30",
+      "step": "clips",
+      "msg": "college GPU: 8/8 clips ready after 0 min"
+    },
+    {
+      "t": "2027-01-02T07:34:35+05:30",
+      "step": "clips",
+      "msg": "clip check: no broken clips"
+    },
+    {
+      "t": "2027-01-02T07:34:35+05:30",
+      "step": "clips",
+      "msg": "college GPU delivered 8/8 clips"
+    },
+    {
+      "t": "2027-01-02T07:39:54+05:30",
+      "step": "scenes",
+      "msg": "beat 75: 'File:Water Detected at High Latitudes on the Moon.jpg#20' was already shown: the line keeps its other picture"
+    },
+    {
+      "t": "2027-01-02T07:43:39+05:30",
+      "step": "voice",
+      "msg": "narrator takes for 118/118 beats"
+    },
+    {
+      "t": "2027-01-02T07:43:39+05:30",
+      "step": "motion",
+      "msg": "124 scenes: story=107, photo=0, map=2, document=0, checklist=7, split=2, chapter=6; AI shots {'generated': 0, 'cached': 106, 'failed': 0, 'providers': {}}; hero clips {'made': 8, 'cached': 0, 'failed': 0, 'by': {}}"
+    },
+    {
+      "t": "2027-01-02T07:43:41+05:30",
+      "step": "music",
+      "msg": "library (space_1990.wav), volume 0.15, duck 0.45"
+    },
+    {
+      "t": "2027-01-02T07:43:41+05:30",
+      "step": "music",
+      "msg": "acts: space_1990@scene0 -> half_mystery@scene44 -> lightless_dawn@scene83 -> space_1990@scene112"
+    },
+    {
+      "t": "2027-01-02T08:16:53+05:30",
+      "step": "render",
+      "msg": "motion engine: 124 scenes, 160.7 MB, 65 archive credits, 77 AI images"
+    },
+    {
+      "t": "2027-01-02T08:17:08+05:30",
+      "step": "thumbnail",
+      "msg": "owner-approved design (full first), 2 real photos, 2 variants"
+    },
+    {
+      "t": "2027-01-02T08:17:38+05:30",
+      "step": "verify",
+      "msg": "ok: 665.68s, 160.7 MB, mean -16.9 dB",
+      "report": {
+        "duration": 665.68,
+        "size_mb": 160.7,
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "bit_rate": "1729991"
+        },
+        "audio": {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "r_frame_rate": "0/0",
+          "bit_rate": "192653"
+        },
+        "mean_volume_db": -16.9,
+        "problems": []
+      }
+    },
+    {
+      "t": "2027-01-02T08:18:15+05:30",
+      "step": "qa",
+      "msg": "PASSED: a_ai_images=ok, a_photos_resolved=ok, a_no_repeated_photo=ok, b_motion=ok, c_loudness=ok, c_music_present=ok, d_tts_text_clean=ok; -14.0 LUFS, voice 20.6 dB over music",
+      "report": {
+        "video": "final_video.mp4",
+        "engine": "motion",
+        "duration": 665.68,
+        "scenes": {
+          "story": 107,
+          "photo": 0,
+          "map": 2,
+          "document": 0,
+          "checklist": 7,
+          "split": 2,
+          "chapter": 6
+        },
+        "checks": {
+          "a_ai_images": {
+            "pass": true,
+            "made": 77,
+            "planned": 59,
+            "floor": 0.5
+          },
+          "a_photos_resolved": {
+            "pass": true,
+            "photos": 125,
+            "archive_credits": 65,
+            "ai_images": 77
+          },
+          "a_no_repeated_photo": {
+            "pass": true,
+            "repeated": []
+          },
+          "b_motion": {
+            "pass": true,
+            "frozen_at_s": []
+          },
+          "c_loudness": {
+            "pass": true,
+            "integrated_lufs": -14.0,
+            "lra_lu": 2.4,
+            "true_peak_dbfs": -1.3
+          },
+          "c_music_present": {
+            "pass": true,
+            "voice_lufs": -14.6,
+            "music_lufs": -35.2,
+            "voice_over_music_db": 20.6
+          },
+          "d_tts_text_clean": {
+            "pass": true,
+            "leaks": []
+          }
+        },
+        "passed": true,
+        "frames": [
+          "qa_frame_1.png @ 55.5s",
+          "qa_frame_2.png @ 166.4s",
+          "qa_frame_3.png @ 277.4s",
+          "qa_frame_4.png @ 388.3s",
+          "qa_frame_5.png @ 499.3s",
+          "qa_frame_6.png @ 610.2s"
+        ],
+        "spectrogram": "spectrogram.png"
+      }
+    },
+    {
+      "t": "2027-01-02T08:26:28+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2027-01-02T08:26:32+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/i2UnqQ-F9Vc privacy=private"
+    },
+    {
+      "t": "2027-01-02T08:30:58+05:30",
+      "step": "captions",
+      "msg": "subtitle tracks ['te', 'en', 'hi']; localized title/description ['hi']"
+    },
+    {
+      "t": "2027-01-02T08:30:59+05:30",
+      "step": "growth",
+      "msg": "added to playlist 'అంతరిక్ష రహస్యాలు | Space Mysteries'"
+    },
+    {
+      "t": "2027-01-02T08:30:59+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2027-01-02T08:31:01+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/_9pnMXdK_4g privacy=private"
+    },
+    {
+      "t": "2027-01-02T08:31:01+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2027-01-02T08:31:03+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/u1xAc9hO6FM privacy=private"
+    },
+    {
+      "t": "2027-01-02T08:31:03+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2027-01-02T08:31:05+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/O6QtV6etp_M privacy=private"
+    },
+    {
+      "t": "2027-01-02T08:31:05+05:30",
+      "step": "publish",
+      "msg": "uploading; publishAt=now; containsSyntheticMedia=True"
+    },
+    {
+      "t": "2027-01-02T08:31:07+05:30",
+      "step": "publish",
+      "msg": "uploaded https://youtu.be/fE0-qEa3pmA privacy=private"
+    }
+  ],
+  "status": "awaiting_review",
+  "topic": "Lost Chandrayaan-1: India's first Moon craft went silent in 2009 and a NASA radar found it in 2016",
+  "title": "తప్పిపోయిన చంద్రయాన్ ఎలా దొరికింది?! | Lost Chandrayaan-1 Found by NASA Telugu",
+  "youtube": {
+    "video_id": "i2UnqQ-F9Vc",
+    "url": "https://youtu.be/i2UnqQ-F9Vc",
+    "publish_at": null,
+    "review": true,
+    "privacy": "private",
+    "thumbnail_set": true,
+    "synthetic": true,
+    "captions": {
+      "tracks": [
+        "te",
+        "en",
+        "hi"
+      ],
+      "localized": [
+        "hi"
+      ]
+    },
+    "playlist": "PLa_M78OECvWk",
+    "comment": "ఏడేళ్ళు మౌనంగా ఉన్న మన చంద్రయాన్ ఇంకా తిరుగుతోందా? మీరేమనుకుంటున్నారు?",
+    "shorts": [
+      {
+        "video_id": "_9pnMXdK_4g",
+        "url": "https://youtu.be/_9pnMXdK_4g",
+        "title": "చంద్రుడి దగ్గర మెషిన్ ఎలా తప్పిపోతుంది? | Chandrayaan-1 Telugu",
+        "file": "short_1.mp4",
+        "full_url": "https://youtu.be/i2UnqQ-F9Vc"
+      },
+      {
+        "video_id": "u1xAc9hO6FM",
+        "url": "https://youtu.be/u1xAc9hO6FM",
+        "title": "ఏడేళ్ళ తర్వాత చంద్రయాన్ దొరికింది! | Lost Chandrayaan-1 Telugu",
+        "file": "short_2.mp4",
+        "full_url": "https://youtu.be/i2UnqQ-F9Vc"
+      },
+      {
+        "video_id": "O6QtV6etp_M",
+        "url": "https://youtu.be/O6QtV6etp_M",
+        "title": "చంద్రుడి మట్టిలో నీళ్ళు ఎంత? | Chandrayaan-1 Water Telugu",
+        "file": "short_3.mp4",
+        "full_url": "https://youtu.be/i2UnqQ-F9Vc"
+      },
+      {
+        "video_id": "fE0-qEa3pmA",
+        "url": "https://youtu.be/fE0-qEa3pmA",
+        "title": "చంద్రయాన్ వన్ ఫెయిల్ అయిందా? | Chandrayaan-1 Truth Telugu",
+        "file": "short_4.mp4",
+        "full_url": "https://youtu.be/i2UnqQ-F9Vc"
+      }
+    ]
+  }
+}
