@@ -4,6 +4,13 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-02 11:48 (two coming Shorts began with nothing happening)
+- Found: Shorts bring most followers (20 of 26 in 28 days). In Mangalyaan beat 70 the Short began "just imagine once"; in North Korea beat 61 it began "now about the food" and then spoke of "that girl" a stranger had never met.
+- Changed (both boards in queue, both narration lines, not voiced yet): one now opens on ISRO waking a sleeping engine, the other names a girl who grew up hungry in a North Korean camp. Same facts, clips and pictures unchanged.
+- Will see: share watched of these two Shorts against the other Shorts of the same videos. Small numbers, a hint only.
+- Checked, no change: the line before the subscribe request in coming scripts; endings of coming Shorts. Rejected: shortening every long first line of the extra Shorts (no number says length of the first line matters).
+- Still open: photo check of the next scripts (Wikimedia refused this session, "too many requests").
+
 ## 2027-01-02 09:40 (the topic list for the owner's mail was still low)
 - Found: `picks open` said LOW (47 new topics, 23 of the kinds people click; add 12, at least 9 of those kinds). What he marks "More like this" is the best guide to what gets made.
 - Changed (data/picks/pool.json): 12 new true stories (4 animals, 2 body, 4 people, 2 mystery; 7 Indian; no space, war or what-if), each looked for on YouTube on 2 January. Leads only, prove every fact before writing.
