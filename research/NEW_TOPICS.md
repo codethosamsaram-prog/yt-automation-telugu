@@ -3,6 +3,22 @@
 Written by `ytauto/topics.py` every day at 11:30 IST. Do not edit by hand. Rules: CLAUDE.md, WHAT IF RULES.
 Leads only: nothing is proved. Before writing one, search the web and YouTube for it in Telugu; if a well-watched Telugu video already asks the same, change the question or take the next.
 
+## 2027-01-02
+
+**Why videos are getting famous now:**
+
+- A massive, existential 'what if' scale that alters the entire planet or human history instantly
+- Extreme time-travel or historical immersion putting the viewer directly inside a legendary lost era
+- Deep biological vulnerability involving extreme body states, survival against odds, or the human mind
+- Counterintuitive scientific or cosmic anomalies that shatter common everyday assumptions
+
+**What if all humans vanished tomorrow and nature reclaimed Hyderabad?** (రేపు మనుషులందరూ అదృశ్యమైతే, మన హైదరాబాద్ నగరం ఏమవుతుంది?)
+
+- Why they click: A haunting future vision of familiar local streets taken over by wild nature.
+- Starts at home with: Charminar or your own neighborhood street in Hyderabad
+- Story: First, within days the power grids fail and Hussain Sagar lake overflows into empty streets. Second, after ten years, peepal tree roots crack open concrete flyovers and buildings. Third, after a century, concrete structures collapse into dust and wild leopards roam the ruins. Fourth, after a thousand years, only granite monuments like the Golconda fort remain as silent stone witnesses.
+- Check first: Urban decay studies and 'Life After People' ecological frameworks
+
 ## 2027-01-01
 
 **Why videos are getting famous now:**

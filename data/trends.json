@@ -1,186 +1,183 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "sources": {
   "google_trends": [
    {
-    "title": "vijayendra kumeria",
+    "title": "टेलीविजन चैनल",
     "traffic": "200+",
     "context": [
-     "'I Love You': Vijayendra Kumeria Confirms Dating Teri Meri Doriyaann Co-Star Himanshi Parashar",
-     "Vijayendra Kumeria confirms relationship with Himanshi Parashar: We are very much in love - EXCLUSIVE"
+     "सरकार ने बदले टीवी और रेडियो सेक्टर के नियम, अब एक ही फ्रेमवर्क में आएंगी कई ब्रॉडकास्टिंग सेवाएं",
+     "ब्रॉडकास्टिंग सेक्टर को केंद्र की बड़ी राहत: आवेदन से मंजूरी तक सब कुछ डिजिटल, कई सेवाओं के लिए अवधि दोगुनी"
     ]
    },
    {
-    "title": "బస్సు",
-    "traffic": "200+",
-    "context": [
-     "విమానాశ్రయానికి నేరుగా.. ఐటీకారిడార్‌కు చుట్టూరా..!",
-     "హైదరాబాదీలకు గుడ్ న్యూస్ : సిటీ ఆర్టీసీ న్యూ ఇయర్ కానుక .. జనవరి 1నుంచి మూడు కొత్త మార్గాల్లో బస్సు సర్వీసులు"
-    ]
-   },
-   {
-    "title": "veera manikanta",
-    "traffic": "200+",
-    "context": [
-     "‘Veera Manikanta’ Creates a Devotional Buzz Across 150 Theatres",
-     "‘Veera Manikanta’ Wins Praise at Premiere"
-    ]
-   },
-   {
-    "title": "hindi news by dainik bhaskar",
-    "traffic": "200+",
-    "context": [
-     "सिकंदराबाद कैंप में पहले उपभोक्ता ने ओटीएस कराया: बिजली विभाग ने फूलमाला पहनाकर किया सम्मानित, लाभ लेने की ...",
-     "पूर्व सैनिक की हत्या में बहन-बहनोई गिरफ्तार: नूरसराय के धर्मपुर गांव में जमीन विवाद के कारण मारी थी गोली"
-    ]
-   },
-   {
-    "title": "दुष्काळ",
-    "traffic": "1000+",
-    "context": [
-     "Video | Devendra Fadnavis | दुष्काळाबाबत पंतप्रधान मोदींना माहिती दिली, जास्तीत जास्त मदतीची विनंती - फडणवीस",
-     "Video | अडचणीत असलेल्या शेतकऱ्यांसाठी 57 हजार कोटींचं पॅकेज, कृषीमंत्री Dattatray Bharane यांची माहिती"
-    ]
-   },
-   {
-    "title": "visa movie review",
-    "traffic": "100+",
-    "context": [
-     "Sri Gouri Priya: I believe everything happens for a reason",
-     "Tollywood Producers Break Silence Over Mounting Financial Woes"
-    ]
-   },
-   {
-    "title": "यूआईडीएआई",
-    "traffic": "10000+",
-    "context": [
-     "UIDAI ने आधार मोबाइल ऐप के ज़रिए ईमेल एड्रेस अपडेट करने पर लगने वाले शुल्क की छूट 31 दिसंबर 2027 तक बढ़ाई",
-     "ईमेल से बॉयोमेट्रिक तक... फ्री में अपडेट करें अपना आधार, ये है लास्‍ट डेट"
-    ]
-   },
-   {
-    "title": "பரந்தூர் விமான நிலையம்",
+    "title": "കലണ്ടര്",
     "traffic": "500+",
     "context": [
-     "இரண்டாம் கட்ட மெட்ரோ ரயில் திட்டம்: 4, 5-வது வழித்தடங்களை இணைக்கும் இரட்டை அடுக்குப் பாலத்தில் பொறியியல் சாதனை",
-     "பரந்தூர் விமான நிலைய நிலம் எடுப்பு அலுவலகங்கள் மூடல்! ஊழியர்களும் வேறு பணிகளுக்கு மாற்றம்!"
+     "‘ഇഎംഎസിന്റെ ജന്മദിനം കലണ്ടറിലില്ലേ? ഹിന്ദുക്കളുടെ വിശേഷദിനം ഉൾപ്പെടുത്തുന്നതിൽ CPM ഭ്രാന്തുപിടിക്കുന്നതെന്തിന്?’ | സർക്കാർ കലണ്ടറിൽ അയോധ്യ പ്രതിഷ്ഠാദിനം: നിലപാട് വ്യക്തമാക്കി ബിജ",
+     "സംസ്ഥാന സർക്കാർ കലണ്ടറിൽ അയോധ്യ പുനഃപ്രതിഷ്ഠാ ദിനം- Kerala Chief Minister | Ayodhya"
     ]
    },
    {
-    "title": "पुलिस",
-    "traffic": "1000+",
-    "context": [
-     "गाजीपुर में बड़ा हादसा, ढाबे से खाना लेकर थाने लौट रहे 3 सिपाहियों की सड़क हादसे में मौत",
-     "परेड पर जा रहे सिपाहियों की बाइक ट्रैक्टर से टकराई: गाजीपुर में एक की मौत, साथी घायल; चालक फरार"
-    ]
-   },
-   {
-    "title": "గుండెనిండా గుడిగంటలు",
+    "title": "விமானம்",
     "traffic": "200+",
     "context": [
-     "Gundeninda Gudigantalu Serial: భార్యకి క్షమాపణ చెప్పిన మనోజ్.. మీనా దూరమైన బాధలో బాలు!",
-     "Gundeninda Gudigantalu Serial Today డిసెంబర్ 29 ఎపిసోడ్: బయట పడ్డ రిజిష్టర్ మ్యారేజ్.. పెళ్లి మండపం నుంచి వెళ్లిపోయిన బాలు.. మీనా, సుమతి కన్నీళ్లు"
+     "துபை மீது வான்வழித் தாக்குதல்! இந்தியர் பலி; இருவர் காயம்!",
+     "2027 தொடங்கியதுமே ரத்தவெறி.. டிரம்பின் நெஞ்சுக்குள் குத்திய அந்த `முள்’ இதுவா?"
+    ]
+   },
+   {
+    "title": "தனியார் நிறுவனம்",
+    "traffic": "200+",
+    "context": [
+     "21-ஆவது வேலைவாய்ப்பு முகாம்:\nரூ.3,900 கோடி ஊக்கத்தொகையை விடுவிக்கும் பிரதமா் மோடி",
+     "71,000-க்கும் மேற்பட்ட புதிய பணியாளர்களுக்கு இன்று பணி நியமன ஆணைகளை வழங்கும் பிரதமர் மோடி"
+    ]
+   },
+   {
+    "title": "michael schumacher",
+    "traffic": "200+",
+    "context": [
+     "Formula 1 great Michael Schumacher ‘no longer bedridden’ in major health update",
+     "How Mercedes beat the December blues by signing Michael Schumacher"
+    ]
+   },
+   {
+    "title": "kurnool news",
+    "traffic": "200+",
+    "context": [
+     "Tragic Accident In Andhra Pradesh: Six Cricket Players Killed, 10 Injured After Lorry Rams Into Their Toofan Vehicle",
+     "Injuries Claim Another Young Cricketer"
+    ]
+   },
+   {
+    "title": "ராசி பலன்",
+    "traffic": "500+",
+    "context": [
+     "மீனம் - இன்றைய ராசி பலன் (02.01.2027)",
+     "இன்றைய ராசிப்பலன் - 02.01.2027"
+    ]
+   },
+   {
+    "title": "केन्द्रीय अन्वेषण ब्यूरो",
+    "traffic": "500+",
+    "context": []
+   },
+   {
+    "title": "बॉर्डर-गावस्कर ट्रॉफी",
+    "traffic": "1000+",
+    "context": [
+     "'AUS को हराने के लिए क्या लगेगा... याद है न', BGT से पहले टीम इंडिया को 'कोच' गावस्कर की 'क्लास', गंभीर कहां 'गायब'?",
+     "बीजीटी टीम चयन से पहले तेज गेंदबाजी के आखिरी स्थान और रिजर्व बल्लेबाजों के चयन पर रहेगी नजर"
+    ]
+   },
+   {
+    "title": "air arabia",
+    "traffic": "200+",
+    "context": [
+     "Oman Aviation Academy Completes Core Flying Skills Training for First Air Arabia Cadet Cohort",
+     "US-Israel-Iran war escalates: Full list of UAE flight cancellations, airport disruptions and travel warnings"
     ]
    }
   ],
   "news_te": [
    {
-    "title": "కశ్మీర్ హిమపాత విషాదం.. మొబైల్ సిగ్నల్ కోసం 3 కి.మీ. నడిచి కొండెక్కి సమాచారం ఇచ్చిన బాధితుడు - Samayam Telugu",
+    "title": "IAS: తెలంగాణలో భారీగా ఐఏఎస్‌ల బదిలీ - Eenadu",
     "traffic": "",
     "context": []
    },
    {
-    "title": "JNU Student M*urder Case: JNUలో దారుణం.. విద్యార్థి రవి తేజ మృతి కేసులో నిందితుడికి 14 రోజుల కస్టడీ! - NTV Telugu",
+    "title": "ఇరాన్‌పై అమెరికా, ఇజ్రాయెల్‌ దాడులు - Prajasakti",
     "traffic": "",
     "context": []
    },
    {
-    "title": "PNB MCLR: కొత్త సంవత్సరం వేళ ప్రభుత్వ బ్యాంక్ షాక్.. భారీగా వడ్డీ రేట్ల పెంపు.. జనవరి 1 నుంచే అమలు - Samayam Telugu",
+    "title": "Iran: అక్కడ చమురు ట్యాంకర్లు నిలపొద్దు.. దాడుల వేళ ఇరాన్ నిషేధం - Eenadu",
     "traffic": "",
     "context": []
    },
    {
-    "title": "Flight Journey: 2027లో టేకాఫ్‌.. 2026లో ల్యాండింగ్.. ఈ ప్రయాణికులకు లక్కీ ఛాన్స్‌ - Eenadu",
+    "title": "డీలిమిటేషన్‌.. సోషల్ మీడియా ఖాతాలు ప్రారంభం - Sakshi",
     "traffic": "",
     "context": []
    },
    {
-    "title": "హోర్ముజ్‌‌లో చమురు నౌకపై దాడి.. ఇద్దరు భారతీయ నావికుల గల్లంతు! - Andhrajyothy",
+    "title": "SBI vs HDFC vs PNB vs Canara vs BOB... జనవరిలో ఎఫ్‌డీ చేయడానికి ఏ బ్యాంక్ బెస్ట్... తాజా వడ్డీ రేట్లివే! - The Economic Times Telugu",
     "traffic": "",
     "context": []
    },
    {
-    "title": "Bank Holidays in 2027: బ్యాంకుకు వెళ్లే ముందు ఇది తెలుసుకోండి... 2027లో ఎన్ని సెలవులో తెలుసా? - News18 Telugu",
+    "title": "నేటి రాశిఫలాలు.. శనివారం 02-01- 2027 - Andhrajyothy",
     "traffic": "",
     "context": []
    },
    {
-    "title": "కేకులు.. కేకలు హోరెత్తిన నూతన వేడుకలు - Eenadu",
+    "title": "జమ్మూ కాశ్మీర్‌లో కళ్లముందే కుప్పకూలిన మంచు దిబ్బ.. షాకింగ్ వీడియో వైరల్ - Andhrajyothy",
     "traffic": "",
     "context": []
    },
    {
-    "title": "రుషికొండ భవనాలు రాష్ట్ర విలువైన ఆస్తి - Sakshi",
+    "title": "KTR: శైలిమపై లుకౌట్‌.. కోర్టు పరిధిని అధిగమించడమే: కేటీఆర్‌ - Eenadu",
     "traffic": "",
     "context": []
    },
    {
-    "title": "Karimnagar: కరీంనగర్‌లో డ్రంక్ అండ్ డ్రైవ్ తనిఖీలు పర్యవేక్షించిన సీపీ గౌష్ ఆలం! - HMTV",
+    "title": "Hyderabad Police: 2027 న్యూ ఇయర్ వేడుకలు.. హైదరాబాద్ పోలీస్ సరికొత్త రికార్డ్ - 10TV Telugu",
     "traffic": "",
     "context": []
    },
    {
-    "title": "అండాల దందాపై దద్దరిల్లిన సభ - Eenadu",
+    "title": "కన్నుల పండువగా శ్రీవారి తిరువీధి సేవ - Sakshi",
     "traffic": "",
     "context": []
    },
    {
-    "title": "Cuba-Us-Tensions : క్యూబా..సిద్ధం..! Andhra Prabha Top Story - prabhanews.com",
+    "title": "దుబాయ్‌లో కూలిన ఇరాన్ క్షిపణి శకలాలు.. భారతీయ వ్యక్తి మృతి! - Andhrajyothy",
     "traffic": "",
     "context": []
    },
    {
-    "title": "Donald Trump: కెనడా కార్లపై 35 శాతం సుంకాలు విధించిన ట్రంప్‌.. దీటుగా స్పందిస్తామన్న మార్క్‌ కార్నీ - Eenadu",
+    "title": "Chemical Weapon: రసాయన ఆయుధాల ముప్పు.. అమెరికా కీలక నిఘా నివేదిక - Eenadu",
     "traffic": "",
     "context": []
    },
    {
-    "title": "'న్యూ ఇయర్‌'ని ముందుగా స్వాగతం పలికే దేశమేదో తెలుసా!? - Sakshi",
+    "title": "ఆ 4 దేశాలకు విమాన రాకపోకలు బంద్: ఎయిర్ స్పేస్ మూసివేత - V6 Velugu",
     "traffic": "",
     "context": []
    },
    {
-    "title": "2027లో అంతు చిక్కని వ్యాధి, బంగారం ధరల పెరుగుదల.. వైరల్‌గా మారిన బాబా వంగా జోస్యం - Samayam Telugu",
+    "title": "ట్రంప్‌ పై అభిశంసనకు చర్యలు : డెమోక్రటిక్‌ ప్రతినిధి రో ఖన్నా - Prajasakti",
     "traffic": "",
     "context": []
    },
    {
-    "title": "Kiran Abbavaram: కిరణ్‌ అబ్బవరం అలా మాట్లాడటం సరికాదు: ఎన్వీ ప్రసాద్‌ - Eenadu",
+    "title": "Mysaa Day 1 Collection : మైసా ఫస్ట్ డే కలెక్షన్స్ - రష్మిక యాక్షన్ థ్రిల్లర్ ఎంత కలెక్ట్ చేసిందంటే? - ABP Desam",
     "traffic": "",
     "context": []
    },
    {
-    "title": "Director Ramkumar: రూ.100 కోట్లు ఇచ్చినా సిగరెట్‌ సీన్‌ పెట్టను - Eenadu",
+    "title": "Chiranjeevi: నీ కూర వద్దు నీ డబ్బా వద్దు, యాంకర్ సుమని వెళ్ళిపోమన్న చిరంజీవి..మెగాస్టార్ ఇలా ఎందుకు చేశారంటే - Asianet News Telugu",
     "traffic": "",
     "context": []
    },
    {
-    "title": "యానిమల్ రణ విజయ్ కొడుకు అభయ్.. స్పిరిట్ వంగా యూనివర్స్ లో భాగమా? - NTV Telugu",
+    "title": "ఆశా టాకీస్‌లో రోజూ మూడు సినిమాలు - Eenadu",
     "traffic": "",
     "context": []
    },
    {
-    "title": "this week ott releases: కొత్త ఏడాది ఓటీటీలో అలరించడానికి వచ్చిన క్రేజీ చిత్రాలివే - Eenadu",
+    "title": "Prabhas Wedding: 'ప్రభాస్‌కి రహస్యంగా పెళ్లయిందా?'.. చిరంజీవి షోలో ఓపెన్ అయిన రెబల్ స్టార్.. - NTV Telugu",
     "traffic": "",
     "context": []
    },
    {
-    "title": "Shreyas Iyers Sister: అది ‘GG’ కాదు బాబూ..: పెంపుడు పిల్లి పేరు వివాదంపై శ్రేయస్‌ సోదరి - Eenadu",
+    "title": "Travis Head: పీఎస్‌ఎల్‌లో రూ.138 కోట్ల ఆఫర్.. మాటపై నిలబడ్డ ట్రావిస్ హెడ్ - Eenadu",
     "traffic": "",
     "context": []
    },
    {
-    "title": "IND vs ZIM 1st ODI: భారత్‌-జింబాబ్వే మొదటి వన్డే.. ఈ ఆసక్తికర విషయాలు తెలుసా? - NTV Telugu",
+    "title": "IND vs ZIM 1st ODI: వామ్మో.. తొలి వన్డేలో 400+ స్కోర్ పక్కా.. జింబాబ్వే జట్టుకు మరణశాసనమే..! - TV9 Telugu",
     "traffic": "",
     "context": []
    }
@@ -189,311 +186,311 @@
    {
     "title": "SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu | Prabhas, Triptii | Sandeep R Vanga |Bhushan K|Vishal M",
     "channel": "T-Series Telugu",
-    "views": 7157522
+    "views": 21891557
    },
    {
     "title": "Spirit Trailer | Prabhas | Vivek Oberoi | Prakash Raj | Sandeep Reddy Vanga | Prabhas Spirit Trailer",
     "channel": "Cinema Matters",
-    "views": 1152569
+    "views": 2008063
    },
    {
     "title": "STEALING A SUPERCAR FROM A TRUCK | GTA 6 GAMEPLAY #14",
     "channel": "Techno Gamerz",
-    "views": 694111
+    "views": 6089826
    },
    {
-    "title": "BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Kolli | Thaman S | Faria | KVN",
-    "channel": "Zee Music South",
-    "views": 17403744
+    "title": "Tun Jotha - Video | Nikitha | Mamitha Baiju, Anamika | @SaiAbhyankkar | The Alpha Unit | PR Show",
+    "channel": "Think Music India",
+    "views": 7590803
    },
    {
-    "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
-    "channel": "Dil Raju",
-    "views": 35282807
+    "title": "Spirit Pre-Teaser Was Crazy!! King & Monster Controversy? - Flick the News 111",
+    "channel": "FlickVerse",
+    "views": 857699
    },
    {
-    "title": "CAN I ESCAPE FROM THIS HAUNTED LIFT | THE LAST ELEVATOR",
-    "channel": "kG Empire",
-    "views": 5683936
+    "title": "T1 SCRIMS WITH TEAM | BGMI LIVE @LoLzZzGaming",
+    "channel": "LoLzZz Gaming",
+    "views": 967484
+   },
+   {
+    "title": "#Video | 1 जनवरी | Khesari Lal Yadav | 1 January Bhojpuri Song | Happy New Year 2027 Special",
+    "channel": "Ananta Music World",
+    "views": 2089177
+   },
+   {
+    "title": "Spirit Pre Teaser (Telugu) 2027 | Prabhas & Triptii Dimri | Sandeep Reddy Vanga | 4K",
+    "channel": "S-Series Studio ",
+    "views": 680030
+   },
+   {
+    "title": "WHO'S NEXT? 😈 FULL MAP CUSTOM LIVE | RIOT FF LIVE",
+    "channel": "RIOT FF",
+    "views": 1216151
+   },
+   {
+    "title": "SR= 2525 ASLAM SINGER ZAMIDAR {मत लगा कर ग़म की story} HAPPY NEW YEAR LETEST 4K AUDIO VIDEO SONG ",
+    "channel": "Aslam Singer Zamidar",
+    "views": 594080
+   },
+   {
+    "title": "Kisi Ko Batana Mat - Official Trailer",
+    "channel": "Anubhav Singh Bassi",
+    "views": 1156602
+   },
+   {
+    "title": "New Evo Bizon is Worst 🫣 Tonde Gamer",
+    "channel": "Tonde Gamer",
+    "views": 2019610
    },
    {
     "title": "#Video | फिर से नहाए के परी | #Khesari Lal Yadav | #Shilpi Raj | Akanksha Puri | New Bhojpuri Song",
     "channel": "Yashi Films",
-    "views": 4226949
+    "views": 5361481
    },
    {
     "title": "SPIRIT Pre-Teaser Reaction with @BnfTV || sanki reacts",
     "channel": "sanki reacts",
-    "views": 115977
+    "views": 252417
+   },
+   {
+    "title": "GTA 5 LIVE #gta5 #shortsfeed #viral ‪#AvijayGaming #gta6",
+    "channel": "Avijay Gaming",
+    "views": 2372225
+   },
+   {
+    "title": "BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Kolli | Thaman S | Faria | KVN",
+    "channel": "Zee Music South",
+    "views": 21941144
+   },
+   {
+    "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
+    "channel": "Dil Raju",
+    "views": 35643985
    },
    {
     "title": "5 RAREST Scary Minecraft Mobs in Real Life!",
     "channel": "Carry Depie",
-    "views": 727120
+    "views": 1344004
    },
    {
-    "title": "New Year Party Mix 2027 | Non Stop Party Songs | Bollywood Songs | Party Songs Mashup | Dance Songs",
-    "channel": "Tips Official",
-    "views": 970457
-   },
-   {
-    "title": "SPIRIT Pre-Teaser Trailer | Glimpse | Prabhas | Sandeep  Reddy Vanga Self Fan Made Creation ",
-    "channel": "Clay Vines",
-    "views": 293733
-   },
-   {
-    "title": "GTA 5 LIVE TRAINS GAMEPLAY  #gta5 #shortsfeed  #gaming",
-    "channel": "SANGU IS LIVE",
-    "views": 2640523
-   },
-   {
-    "title": "Happy New Year Song 2027 | 1 January 2027 | Sannu Kumar | Naya Sal Ke Gana | Naya Sal Ka Gana | Dj",
-    "channel": "Sannu Kumar",
-    "views": 470112
-   },
-   {
-    "title": "Not Krrish 4 Hrithik Roshan + Spirit Prabhas 3 Minute Trailer | Deeksha Sharma",
-    "channel": "Filmi Indian",
-    "views": 884385
-   },
-   {
-    "title": "Himlands - We Became an UNSTOPPABLE DUO! Minecraft SMP",
-    "channel": "YesSmartyPie",
-    "views": 949655
-   },
-   {
-    "title": "Tumhe Apna Banane Ki Kasam ❤️ | Old Is Gold | 90s Evergreen Hindi Love Song",
-    "channel": "Mohak Music",
-    "views": 807038
+    "title": "Dil Tote Tote Ho Gaya - Video Song | Bichhoo | Shweta Shetty, Hansraj Han | Bobby Deol, Rani M",
+    "channel": "T-Series Bollywood Classics",
+    "views": 677082
    },
    {
     "title": "THE POND | CHAPTER 9 | Teaser | Coming Soon !!",
     "channel": "LLN MOVIES",
-    "views": 86452
+    "views": 205499
    },
    {
-    "title": "CHAINED TOGETHER Live Stream",
-    "channel": "AG playz",
-    "views": 928952
+    "title": "SHERU BHAI GAVE RIYA A SHOCKING NEW YEAR SURPRISE! 😱🎁❤️ | INDIAN THEFT AUTO SIMULATOR",
+    "channel": "ANAXGAMING",
+    "views": 196810
    },
    {
-    "title": "गया 2026 आया 2027 | Happy New Year Khatu Shyam | New Year #khatushyambhajan ",
-    "channel": "Monotek Bhakti Sagar",
-    "views": 126469
+    "title": "New Year Party Mix 2027 | Non Stop Party Songs | Bollywood Songs | Party Songs Mashup | Dance Songs",
+    "channel": "Tips Official",
+    "views": 1625657
    },
    {
-    "title": "SPIRIT Trailer | Prabhas | Vivek Oberoi | Sandeep Reddy Vanga | Prakash Raj | Tripti Dimri",
-    "channel": "Cinemads",
-    "views": 89350
+    "title": "Jungle Book Adhyayam 1 Official Teaser | Aju Varghese | Arun Sagara | Sujin Dev | Saju Parthasarthy",
+    "channel": "GOODWILL ENTERTAINMENTS",
+    "views": 49267
    },
    {
-    "title": "How I Mastered DISCS To RULE This Minecraft SMP",
-    "channel": "SenpaiSpider",
-    "views": 711979
+    "title": "$10,000 Every Bank You Rob",
+    "channel": "MrBeast Gaming",
+    "views": 16860658
    },
    {
-    "title": "Golmaal 5: Rehja Re 2.0 (Song) | Ajay,Akshay,Arshad,Tusshar,Kunal,Shreyas,Sharman | Rohit Shetty",
-    "channel": "T-Series",
-    "views": 16866937
-   },
-   {
-    "title": "Baawri - Official Trailer | Taapsee Pannu | Prime Video India",
-    "channel": "Prime Video India",
-    "views": 15646014
-   },
-   {
-    "title": "🙍 Shinchan Aur Sheru Ka Ghar Ban Gaya Oreo Pool! 🍫😱 Jack Bhaiya Bhi Aa Gaye | ITAS #gta #gta5 #viral",
-    "channel": "Aroganix",
-    "views": 329385
-   },
-   {
-    "title": "EMIWAY BANTAI - MARFA | PROD BY. MEMAX | OFFICIAL MUSIC VIDEO",
-    "channel": "Emiway Bantai",
-    "views": 1932578
+    "title": "Rendu Hrudayalu",
+    "channel": "Vishal Mishra - Topic",
+    "views": 607101
    }
   ],
   "wiki_te": [
    {
     "title": "సాత్విక వీరవల్లి",
-    "views": 2954
+    "views": 2112
    },
    {
-    "title": "తెలుగు సినిమాలు 2026",
-    "views": 889
+    "title": "స్పిరిట్ (సినిమా)",
+    "views": 943
    },
    {
-    "title": "దస్త్రం:Wikipedia Gurinchi Meeku Telusa?.pdf",
-    "views": 547
+    "title": "ఆసియా సయ్యద్",
+    "views": 902
    },
    {
     "title": "భారతదేశంలో కోడి పందాలు",
-    "views": 364
+    "views": 788
+   },
+   {
+    "title": "దస్త్రం:Wikipedia Gurinchi Meeku Telusa?.pdf",
+    "views": 637
+   },
+   {
+    "title": "తెలుగు సినిమాలు 2026",
+    "views": 574
    },
    {
     "title": "రహస్య గోరక్",
-    "views": 296
-   },
-   {
-    "title": "నిరంజన్ రెడ్డి",
-    "views": 288
+    "views": 349
    },
    {
     "title": "అశోక్ గల్లా",
-    "views": 262
+    "views": 298
    },
    {
-    "title": "కిరణ్ అబ్బవరం",
-    "views": 245
-   },
-   {
-    "title": "దాదా (2026 సినిమా)",
-    "views": 242
-   },
-   {
-    "title": "ఆవు",
-    "views": 201
-   },
-   {
-    "title": "కల్పనా చావ్లా",
-    "views": 196
-   },
-   {
-    "title": "భలే అబ్బాయిలు (1969 సినిమా)",
-    "views": 184
+    "title": "నూతన సంవత్సర రోజు",
+    "views": 296
    },
    {
     "title": "రెండు ఆకాశాలు",
-    "views": 178
+    "views": 275
+   },
+   {
+    "title": "కిరణ్ అబ్బవరం",
+    "views": 262
    },
    {
     "title": "సుఖేశ్ చంద్రశేఖర్",
-    "views": 170
+    "views": 215
+   },
+   {
+    "title": "కల్పనా చావ్లా",
+    "views": 197
+   },
+   {
+    "title": "దాదా (2026 సినిమా)",
+    "views": 182
+   },
+   {
+    "title": "విష్ణు విశాల్",
+    "views": 167
    },
    {
     "title": "ఆకాశం లో ఒక తారా",
-    "views": 169
+    "views": 149
    },
    {
-    "title": "రమణ మహర్షి",
-    "views": 158
+    "title": "శ్రీ లక్ష్మీ అష్టోత్తర స్తోత్రము",
+    "views": 140
    },
    {
-    "title": "ప్రగతి శ్రీవాస్తవ",
-    "views": 155
+    "title": "గులేబకావళి కథ",
+    "views": 139
    },
    {
-    "title": "సుందరకాండ (1992 సినిమా)",
-    "views": 145
+    "title": "దాదా",
+    "views": 137
    },
    {
-    "title": "శేష్నీ నాయుడు",
-    "views": 129
-   },
-   {
-    "title": "పాములపర్తి వెంకట నరసింహారావు",
-    "views": 127
+    "title": "కొంగర జగ్గయ్య",
+    "views": 133
    }
   ],
   "wiki_in": [
    {
-    "title": "National Payments Corporation of India",
-    "views": 233700
-   },
-   {
     "title": "King (2026 film)",
-    "views": 184400
+    "views": 147900
    },
    {
     "title": "Irandu Vaanam",
-    "views": 105500
+    "views": 104200
+   },
+   {
+    "title": "National Payments Corporation of India",
+    "views": 88000
    },
    {
     "title": "Avengers: Doomsday",
-    "views": 80200
+    "views": 71600
    },
    {
     "title": "Aakasamlo Oka Tara",
-    "views": 61600
+    "views": 46900
    },
    {
-    "title": "Aadhaar",
-    "views": 28700
+    "title": "Alias Rukmini",
+    "views": 38800
+   },
+   {
+    "title": "New Year's Eve",
+    "views": 34800
+   },
+   {
+    "title": "N221/222次列车",
+    "views": 27600
+   },
+   {
+    "title": "Jumanji: Open World",
+    "views": 25300
    },
    {
     "title": "Mamitha Baiju",
-    "views": 27400
+    "views": 25200
    },
    {
     "title": "Ramayana (2026 film)",
-    "views": 24300
-   },
-   {
-    "title": "List of Tamil films of 2026",
-    "views": 23100
+    "views": 24100
    },
    {
     "title": "List of highest-grossing Indian films",
     "views": 22800
    },
    {
-    "title": "Dulquer Salmaan",
-    "views": 21900
+    "title": "Vishnu Vishal",
+    "views": 21700
+   },
+   {
+    "title": "Aadhaar",
+    "views": 21600
+   },
+   {
+    "title": "List of Tamil films of 2026",
+    "views": 20900
    },
    {
     "title": "Dune: Part Three",
-    "views": 21200
+    "views": 19700
+   },
+   {
+    "title": "Dulquer Salmaan",
+    "views": 18700
+   },
+   {
+    "title": "PlentyOfFish",
+    "views": 17600
    },
    {
     "title": "Hail Mary (2026 film)",
-    "views": 20600
-   },
-   {
-    "title": "XNXX",
-    "views": 19100
-   },
-   {
-    "title": "Vishnu Vishal",
-    "views": 19000
-   },
-   {
-    "title": "Eetha",
     "views": 16100
    },
    {
     "title": "List of highest-grossing films",
-    "views": 15200
+    "views": 15900
    },
    {
-    "title": "Satvika Veeravalli",
-    "views": 14500
+    "title": "Eetha",
+    "views": 14200
    },
    {
-    "title": "Служебная:Поиск",
-    "views": 13800
-   },
-   {
-    "title": "Jumanji: Open World",
+    "title": "Ram Kumar (director)",
     "views": 13500
    },
    {
-    "title": "ब्लू मूवी",
+    "title": "Wikisource:Main Page",
     "views": 13300
    },
    {
-    "title": "Athimanoharam",
-    "views": 13000
-   },
-   {
-    "title": "Ruhani Sharma",
-    "views": 12700
-   },
-   {
     "title": "Cleopatra",
-    "views": 11800
+    "views": 12800
    },
    {
-    "title": "Reality (2026 film)",
-    "views": 11500
+    "title": "ब्लू मूवी",
+    "views": 12000
    }
   ]
  },

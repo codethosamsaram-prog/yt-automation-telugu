@@ -4,6 +4,45 @@ Written by `ytauto/study.py` every day at 11:30 IST. Do not edit by hand.
 **Videos of other channels:** (length and subject checked against the real video) take the technique, never the words, the story or the pictures. Our own numbers (LESSONS.md) and CLAUDE.md win.
 **Projects:** suggestions only. Nothing here is installed, downloaded or run without the owner's yes.
 
+## 2027-01-02
+
+**Subjects taking off now** (full videos of similar channels, under 45 days old; a lead for a topic, never copy the title or the story):
+
+- భూమిలోకి వెళ్లే ముందు సీతాదేవి చెప్పిన రహస్యం విని రాముడు కూడా ఏడ్చాడు! 😢 రామాయణం (Telugu Lens, 202,550 views in 20 days, 84.6x its normal, youtu.be/jePHjPg2rEU)
+- సంగమేశ్వరాలయం యొక్క పూర్తి చరిత్ర సప్త నదీ సంగమం Sangameshwara Temple Mystery kurnool (Thej Darpan, 1,267,115 views in 26 days, 68.9x its normal, youtu.be/WsvX1AnHIeA)
+- కర్ణుడికి అంత్యక్రియలు చేయడానికి ఎవరూ ముందుకు రాలేదా? 😢 కృష్ణుడే ఎందుకు ఏడ్చాడు? KarnaLastRites (Telugu Lens, 112,125 views in 24 days, 46.8x its normal, youtu.be/QlJiJVtNwbA)
+- తాటక ఎవరు? 16 ఏళ్ల రాముడు వెయ్య ఏనుగుల బలం ఉన్న రాక్షసిని ఎలా చంపాడు? 🏹 Tataka Vadh Mythology Telugu (GSK stories, 444,672 views in 41 days, 24.0x its normal, youtu.be/bkZzPdAG27k)
+- ముస్లిం కోటలో త్రిశూల ఫిరంగి ఎందుకుంది? Medak Fort (History Facts Telugu, 122,631 views in 9 days, 14.2x its normal, youtu.be/MoqEMRaTOuU)
+- భస్మాసురుడు 🔱శివుడినే ప్రాణభయంతో పరుగులు పెట్టించిన రాక్షసుడు Bhasmasura Mythology Telugu (GSK stories, 240,865 views in 39 days, 13.0x its normal, youtu.be/ukpXk-4AGrM)
+- బోర్రా గుహల 80 మీటర్ల లోతులో ఏం దాగుంది? Borra Caves Mystery Telugu (History Facts Telugu, 99,172 views in 25 days, 11.5x its normal, youtu.be/UjTLMZFr51Q)
+- పాల పొడి నిజంగా పాలేనా లేక కెమికలా? అసలు నిజం! How Milk Powder Is Made (Think Deep, 1,197,273 views in 27 days, 9.9x its normal, youtu.be/At2zv6wZacM)
+
+**Telugu Lens: A dramatic retelling of Karna's final moments and the secret of his virtue.** (youtu.be/QlJiJVtNwbA, 112,125 views, 46.4x that channel's normal)
+
+- To use: Use AI-generated cinematic visual art for epic mythological stories.
+- To use: Open the video with a gripping philosophical question and dramatic scenery.
+- To use: Keep the narrator voice steady, emotional, and slow-paced to hold attention.
+- Opening: It starts with an epic cinematic battlefield view at sunset and a deep, emotional narrator voice posing a philosophical question.
+- Structure: 0:00 Introduction of the battlefield setting; 1:19 Karna's charitable nature explored; 2:13 Arjuna's arrow strike and Krishna's dialogue; 5:06 Karna's final wish and Krishna's condition; 7:06 The search for untainted land; 9:48 The miraculous funeral and final revelation; 13:30 Reflection on true greatness and outro.
+- Voice: Slow, serious, rhythmic narration with rhetorical questions and emotional weight without humour.
+- Pictures: AI-generated epic mythological cinematic stills and slow zooms that change every 3 to 5 seconds with Telugu text captions.
+- Ending: It concludes with a moral summary about true greatness, asks viewers to leave comments, like, and subscribe.
+- Weak: Some of the visual scenes repeat or feel too similar during the long search for untainted land.
+
+**COUNTRY THOUGHTS: Biography of folk singer Saichand, his music, and his political life in Telangana** (youtu.be/GUe3aaDjDX4, 733,159 views, 32.0x that channel's normal)
+
+- To use: Include emotional music clips in the middle of biographical narratives.
+- To use: Use archival photographs and newspaper clippings to visually validate historical claims.
+- To use: End with direct appeals from channel guests to boost subscriber engagement.
+- Opening: It starts with an energetic channel intro, then immediately introduces the singer's early struggles, setting a dramatic and emotional tone right away.
+- Structure: 0:00 Intro; 0:23 Early life and family background; 1:09 Musical journey and early fame; 2:38 Entry into politics and student movements; 3:52 Police harassment and political troubles; 4:41 Closeness with TRS leaders and KCR; 5:58 MLC denials and party roles; 6:46 Final days and sudden demise; 7:32 Family condolences and outro.
+- Voice: The narrator speaks with an empathetic, fast-paced, and engaging tone, using rhetorical questions to maintain viewers' interest.
+- Pictures: The video features frequent image changes, archival photos, video clips, and text overlays in Telugu for context.
+- Ending: It concludes with condolences for Saichand's family and asks viewers to subscribe, like, and share the video.
+- Weak: The narrative sometimes drags during the political timeline details without new visual evidence.
+
+- No new project worth a look.
+
 ## 2027-01-01
 
 **Subjects taking off now** (full videos of similar channels, under 45 days old; a lead for a topic, never copy the title or the story):
