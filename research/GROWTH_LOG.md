@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-02 21:29 (two Kalam rocket Shorts opened with nobody doing anything)
+- Found: ISRO Shorts bring the most subscribers (the two best: 5 and 4), and the Kalam SLV-3 story is next in line. Of its extra Shorts, one began "what they had in hand were drawing boards" (no who), one "as Kalam remembers, ..." before anything happened.
+- Changed (boards/queue/slv3-fall-and-rise.json, lines 15 and 47, both narration lines; not voiced yet): now "ISRO's rocket was drawn on drawing boards!" and "The rocket fell into the sea. A room full of journalists!". Same facts and sources, 10 of 10 clips kept, writer OK, selfcheck passed.
+- Will see: share watched of these two Shorts against the story's other extra Shorts. Two Shorts only, so a hint at most.
+- Rejected: Mangalyaan Short openings (read, understandable). The picture check of SLV-3 did not finish (Wikimedia refused this machine, "too many requests").
+
 ## 2027-01-02 20:41 (the story effect has an exception)
 - The Gandikota canyon Short (11:45 today) has 1,218 views after 9 hours, the best of the day; the other four of that story had 5 to 19. What one SEES in it may count as much as the story.
   `extra.record` now leaves a story in its normal place when one of its Shorts reached 1,000. Nagarwala (4 afternoon Shorts, none alive) still waits last.
