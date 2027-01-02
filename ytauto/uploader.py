@@ -82,7 +82,7 @@ def slot(now: datetime | None = None) -> str | None:
 
 
 def upload(video: Path, thumb: Path | None, *, title: str, description: str, tags: list[str], synthetic: bool,
-           log) -> dict[str, Any]:
+           log, notify: bool = True) -> dict[str, Any]:
     from googleapiclient.errors import HttpError
     from googleapiclient.http import MediaFileUpload
 
@@ -104,7 +104,9 @@ def upload(video: Path, thumb: Path | None, *, title: str, description: str, tag
                         "defaultAudioLanguage": settings.LANG},
             "status": status}
     log.event("publish", f"uploading; publishAt={publish_at or 'now'}; containsSyntheticMedia={synthetic}")
-    req = yt.videos().insert(part="snippet,status", body=body,
+    # YouTube sends a subscriber at most 3 upload notifications per channel in 24 hours (Help 7389684), and with more
+    # uploads it says to switch some off: Shorts pass notify=False, so the daily full video keeps its notification.
+    req = yt.videos().insert(part="snippet,status", body=body, notifySubscribers=notify,
                              media_body=MediaFileUpload(str(video), mimetype="video/mp4", chunksize=16 * 1024 * 1024,
                                                         resumable=True))
     resp = None
