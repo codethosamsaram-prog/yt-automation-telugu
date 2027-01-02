@@ -209,7 +209,7 @@ def post() -> int:
 
             class Log:
                 event = staticmethod(lambda step, msg, **k: print(f"[{step}] {msg}"))
-            vid = uploader.upload(Path(d) / m["file"], None, title=item.get("upload_title") or m["title"], description=m["description"], tags=m["tags"], synthetic=True, log=Log)["video_id"]
+            vid = uploader.upload(Path(d) / m["file"], None, title=item.get("upload_title") or m["title"], description=m["description"], tags=m["tags"], synthetic=True, log=Log, notify=False)["video_id"]
             item["file"] = m["file"]
     item.update(video_id=vid, uploaded=now.isoformat(timespec="minutes"), publish_at=at.isoformat())
     save(items)

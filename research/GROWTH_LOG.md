@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-02 15:20 (Shorts could use up the notifications before the full video came out)
+- Found: every upload asked YouTube to notify subscribers, about 10 Shorts and 1 full video a day. YouTube Help (7389684): at most 3 notifications per channel in 24 hours; with more uploads, switch some off.
+- Changed (uploader.py, main.py, extra.py): all Shorts upload without a notification; full videos keep it. Nothing on YouTube was touched; Shorts already uploaded stay as they are.
+- Will see: Studio "Notifications" views and first-day views of full videos uploaded from now (the 1971 call had 13, Gandikota 38 on day one). 49 subscribers, so a small gain and only a hint.
+- Not proved: YouTube's pages do not say how this works for scheduled uploads. Rejected: fewer Shorts a day (the owner's decision); opening changes (the manager asks to wait until this evening).
+
 ## 2027-01-02 13:29 (the next three videos had English words on very few pictures)
 - Found: the last render had words on 12% of story pictures (target 25-40%). The three videos next in line had them on 9 of 76, 13 of 78 and 13 of 64 pictures that can carry one.
 - Changed (slv3-fall-and-rise, palace-treasure-on-the-run, mangalyaan-sleeping-engine): short English words, many with Telugu below, on 40 more pictures. Narration, pictures, clips and facts unchanged. Writer OK, selfcheck passed.

@@ -244,7 +244,7 @@ def main() -> int:
                             sp = uploader.upload(Path(r["file"]), None, title=shorts.upload_title(r, board),
                                                  description=shorts.description(r, board, pub["url"]),
                                                  tags=board["tags"][:10] + ["Shorts"],
-                                                 synthetic=any(c.get("ai") for c in credits), log=log)
+                                                 synthetic=any(c.get("ai") for c in credits), log=log, notify=False)
                             pub["shorts"].append({"video_id": sp["video_id"], "url": sp["url"], "title": r["title"],
                                                   "file": Path(r["file"]).name, "full_url": pub["url"]})
                             break
