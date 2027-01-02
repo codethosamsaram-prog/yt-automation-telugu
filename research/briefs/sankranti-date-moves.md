@@ -11,13 +11,17 @@ Nobody moved it. The Earth's axis wobbles like a slowing top, one turn in about 
 | The wobble | "like a slightly off-center spinning toy top" ... "The cycle of axial precession spans about 25,771.5 years" | N* |
 | 20 minutes a year | "Hindu year is about 20 minutes longer than the Gregorian year! ... a difference of one day every 72 years" | T* |
 | Checked by us | 365.256363 - 365.2425 = 0.01386 day = one day in 72.1 years; 285 to 2027 = 24.1 days, 1863 to 2027 = 2.3 days | arithmetic |
-| Old dates | 21 December in 272 or 285 (pages differ), 31 December in 1000: seen only in search results, NOT opened | open one before use |
+| Old date | "in 285 AD, the solstices and the equinoxes were per the present Gregorian calendar; Makar Sankranti fell on 21st Dec" (agrees with our arithmetic) | B* |
+| 31 December in 1000 | seen only in a search result, not opened: leave out or prove | open |
+| The next step | "Makar Sankranti will be on 16 January for the first in the year 2102" | W* |
+| This year | Andhra Pradesh order G.O.Rt.No. 2231 of 30 November 2026: Bhogi Thursday 14, Sankranti Friday 15, Kanuma Saturday 16 January 2027 | G* |
 | Vivekananda | born Monday 12 January 1863, 6:33 in the morning | V* |
-| ... on Sankranti | several pages say on the day, The Hans India says the eve: find a solid source or say "around Sankranti" | open |
+| ... on Sankranti | "the last day of the ninth Bengali month Poush, known as Makara Sankranti day"; our arithmetic gives 12 January too. The Hans India says the eve | V* |
 
-N* https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/ · T* https://storytrails.in/?p=13194 · V* https://vivekananda.net/biographical-svastrochart
+N* https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/ · T* https://storytrails.in/?p=13194 · V* https://vivekananda.net/biographical-svastrochart ·
+B* https://www.boloji.com/articles/8002/ · W* https://en.wikipedia.org/wiki/Makar_Sankranti (follow its source) · G* https://www.thecurrentindia.com/govt/andhra-pradesh-government-holidays-2027/
 
 **Traps:** the longest night is 21-22 December, NOT Sankranti: today the sun already turns north about three weeks earlier. Say this kindly; the festival follows the stars and is not "wrong". 14 or 15 January also
-changes with leap years and the hour of the crossing, so do not explain that jump with the wobble. Check the official 2027 day before naming one. Never tell people which day to celebrate.
+changes with leap years and the hour of the crossing, so do not explain that jump with the wobble. Never tell people which day to celebrate.
 **Things to SEE:** spinning top, Bhogi fire, rangoli, kites, Gangireddu, star trails, the pole star changing (in about 12,000 years Vega). **Shorts:** the top that slows down; 12 January 1863; Sankranti in December;
 20 minutes a year; another pole star.

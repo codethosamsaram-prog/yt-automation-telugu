@@ -4,6 +4,12 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-02 20:32 (Facebook Reels ask to FOLLOW)
+- 116,000 Reel views had brought 167 followers, and every Reel asked to SUBSCRIBE, a button Facebook does not have. Each new Short now gets a second copy `fb_<name>` (`shorts.page_copy`): the top banner, the box in
+  the middle and the end card say FOLLOW, the end card names YouTube for the full video. YouTube's file does not change. No copy = the YouTube file is posted as before.
+- Tested on GitHub (run 53312504449): 6 of 6 copies made, pictures looked at side by side, whole cut 12 minutes.
+- Measure: Page followers per 1,000 Reel views, 7 days before against 7 days after the first Reel with a copy. Shorts cut before this run have no copy.
+
 ## 2027-01-02 20:18 (correction of 19:50: the source line is not proved to drive viewers away)
 - Checked again, every sentence of six openings against the curve. While the "see the source" line is spoken viewers leave at 0.7-1.4% a second, no faster than in the lines beside it. The fastest losses are
   the lines after it: Gandikota 4.0% a second (third new thread in 15 seconds: diamonds, guns, idols), Matsya 2.1-2.4 (name, metres, "come, let us find out"), Kailasa 2.0-2.1 (who carved it; the district),
