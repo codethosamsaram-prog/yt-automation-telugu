@@ -13,6 +13,7 @@ New videos bring their own: `more_shorts` in the board (same form as `shorts`) j
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -128,15 +129,34 @@ def new_items(items: list[dict], videos: dict[str, dict], boards: dict[str, dict
     return out
 
 
-def mix(items: list[dict]) -> list[dict]:
-    """The waiting ones take turns between the full videos, the newest video first: never six of one story on one day."""
+def record(videos: list[dict]) -> dict[str, int]:
+    """Per full video: 1 = its Shorts die, -1 = they do well, nothing = not known. 2 Jan 2027: 12 of the 13 Shorts with 0-22 views came from three
+    stories (Nagarwala, Barbarika, Gandikota), while all six of Sangameswaram got 428-1,160 on the same days and hours (shuffled 20,000 times: p = 0.00005)."""
+    seen: dict[str, list[int]] = {}
+    for v in videos:
+        full = re.search(r"youtu\.be/([\w-]{11})", v["snippet"].get("description", ""))
+        at = datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00")).astimezone(settings.TZ)
+        if full and v["public"] and v["short"] and v["age_h"] >= 6 and (at.hour, at.minute) >= (11, 45):   # mornings are weak for every story
+            seen.setdefault(full[1], []).append(v["views"])
+    out = {}
+    for full, n in seen.items():
+        alive = sum(x >= 100 for x in n) / len(n)
+        if len(n) >= 3 and (alive <= 0.25 or alive >= 0.8 and sorted(n)[len(n) // 2] >= 400):
+            out[full] = 1 if alive <= 0.25 else -1
+    return out
+
+
+def mix(items: list[dict], known: dict[str, int] | None = None) -> list[dict]:
+    """The waiting ones take turns between the full videos, the newest video first: never six of one story on one day.
+    `known` (see record): a story whose Shorts die waits behind all others, a proven one moves up one rank."""
+    known = known or {}
     done, wait = [i for i in items if i.get("video_id")], [i for i in items if not i.get("video_id")]
     turn, keyed = {}, []
     for i in wait:
         turn[i["full"]] = turn.get(i["full"], -1) + 1
         keyed.append((turn[i["full"]], -int(i["number"]), i))
     # "rank" 0 = a rescue, a loss, a person; 2 = an explanation or a description (legends 900-1,300 views, a "how it works" one 98); none = 1
-    return done + [i for _, _, i in sorted(keyed, key=lambda k: (k[2].get("rank", 1), *k[:2]))]
+    return done + [i for _, _, i in sorted(keyed, key=lambda k: (known.get(k[2]["full"]) == 1, max(0, k[2].get("rank", 1) + min(0, known.get(k[2]["full"], 0))), *k[:2]))]
 
 
 def _gh(*args: str) -> str:
@@ -193,6 +213,9 @@ def post() -> int:
         items = refill(items, now)
     except (subprocess.SubprocessError, OSError, ValueError, KeyError) as exc:   # GitHub did not answer: post what is ready, look again in an hour
         print(f"[extra] refill later: {type(exc).__name__}")
+    yt = uploader.service()
+    videos = promote.channel(yt)[1]
+    items = mix(items, record(videos))
     save(items)
     item = next((i for i in items if i.get("ok") and i.get("cut_run") and not i.get("video_id")), None)
     today = sum(1 for i in items if str(i.get("uploaded", "")).startswith(str(now.date())))
@@ -200,8 +223,7 @@ def post() -> int:
     if not item or today >= PER_DAY or not at or at > now + timedelta(hours=40):
         print("[extra] nothing to upload now")
         return 0
-    yt = uploader.service()
-    twin = next((v for v in promote.channel(yt)[1] if v["short"] and hook(v["snippet"]["title"]) == hook(item["title"])), None)
+    twin = next((v for v in videos if v["short"] and hook(v["snippet"]["title"]) == hook(item["title"])), None)
     if twin:                         # an upload whose note was lost: never a second copy
         vid = twin["id"]
     else:

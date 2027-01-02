@@ -4,6 +4,17 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-02 20:25 (why many Shorts get 0-20 views: the story they come from)
+- Found: 40 Shorts public from 11:45 or later since 25 December. 13 stayed under 50 views, 12 of them from three stories: Nagarwala 4 of 4, Barbarika 4 of 4, Gandikota 4 of 5. On the same days and hours
+  Sangameswaram had 6 of 6 alive (428-1,160), Kailasa, Matsya and Chandrayaan-3 all alive. Shuffled 20,000 times: p = 0.00005. Length, size, tags, language and category are the same, so YouTube does not find
+  viewers for those subjects here. Gandikota's one success was the canyon (1,218), not the battle, diamonds or idols. Barbarika's FULL video did well (7,626 impressions): this is about Shorts only.
+- The morning stays weak inside one story too: Voyager 40 before 11:45 against 242 later, Chandrayaan-3 28 against 435.
+- Changed: `extra.record` judges each story by its own Shorts before every upload; a story whose Shorts die waits behind all others, a proven one moves up a rank (`extra.mix`). Sangameswaram, the best record,
+  had stood in the last group. Selfcheck covers it.
+- For writers: in `shorts` and `more_shorts` prefer a place one can SEE (temple, canyon, sea, Moon) over a court, bank or battle; of a crime or war story take the place, the object or the machine.
+- Will see: Shorts under 50 views from 3 January, against 13 of 40. Not proved: why YouTube does this; three stories are few.
+- Also: 29 Shorts compared, 40-57 s ones keep more people than 16-37 s ones (pattern only). Five Chandrayaan-1 extra Shorts approved, one blocked (showed a lander for an orbiter).
+
 ## 2027-01-02 20:10 (why viewers leave at second 14-23: we talked about our sources)
 - Found: YouTube's curves of nine full videos. The biggest single loss sits at 14-23 s in most of them (Gandikota 22% at 20 s, Matsya 16% at 21 s, Barbarika 13% at 16 s, Voyager 10% at 21 s).
   In Gandikota, Sangameswaram, Barbarika, Voyager and Matsya it comes 4-8 s after a line like "do not take my word, see the government site / his diary". Kailasa says it at about 24 s and has its second

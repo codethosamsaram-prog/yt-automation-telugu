@@ -734,6 +734,13 @@ def main() -> int:
         bad.append("extra.mix: two of one video in a row")
     if [i["n"] for i in extra.mix([{"full": "a", "number": "1", "n": n, **r} for n, r in ((1, {"rank": 2}), (2, {}), (3, {"rank": 0}))])] != [3, 2, 1]:
         bad.append("extra.mix: the strongest moments do not come first")
+    _sv = lambda full, views, at="2026-12-30T08:00:00Z", age=30: {"public": True, "short": True, "age_h": age, "views": views, "snippet": {"publishedAt": at, "description": f"x https://youtu.be/{full}\ny"}}   # noqa: E731
+    _rec = extra.record([*(_sv("deadstory01", n) for n in (0, 8, 22, 5)), *(_sv("goodstory01", n) for n in (428, 1160, 882)), *(_sv("newstory001", n) for n in (3, 4)),
+                         *(_sv("morning0001", 3, "2026-12-30T02:00:00Z") for _ in range(4)), *(_sv("tooyoung001", 0, age=2) for _ in range(4))])
+    if _rec != {"deadstory01": 1, "goodstory01": -1}:
+        bad.append(f"extra.record: wrong judgement of a story's Shorts: {_rec}")
+    if [i["n"] for i in extra.mix([{"full": f, "number": "1", "n": n, "rank": r} for f, n, r in (("deadstory01", 1, 0), ("other000001", 2, 2), ("goodstory01", 3, 2), ("other000001", 4, 0))], _rec)] != [4, 3, 2, 1]:
+        bad.append("extra.mix: a story whose Shorts die does not wait, or a proven one does not move up")
     if any(not {"title", "number", "run", "full", "first", "last"} <= set(i) or len(extra.hook(i["title"])) > 60 for i in extra.load()):
         bad.append("data/extra_shorts.json has an incomplete entry")
     from ytauto import captions, translate   # an "en" title hid the Telugu one from English phones (2026-12-23)
