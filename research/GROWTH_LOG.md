@@ -4,6 +4,13 @@ Written by the cloud Claude that works every 2 hours (owner 2026-12-25: "every 2
 Each entry: date and time IST, the weakest link and its number, what was changed, how we will see if it worked, ideas rejected and why.
 Never repeat an idea that is here. A line that starts with `For the owner:` = needs their hands (it is mailed to them once). `For the manager` = a topic or a test for data/manager.json.
 
+## 2027-01-02 20:18 (correction of 19:50: the source line is not proved to drive viewers away)
+- Checked again, every sentence of six openings against the curve. While the "see the source" line is spoken viewers leave at 0.7-1.4% a second, no faster than in the lines beside it. The fastest losses are
+  the lines after it: Gandikota 4.0% a second (third new thread in 15 seconds: diamonds, guns, idols), Matsya 2.1-2.4 (name, metres, "come, let us find out"), Kailasa 2.0-2.1 (who carved it; the district),
+  Barbarika 2.1. Sangameswaram and Voyager, which stay with one question, lose most evenly.
+- So: the 16 rewritten lines stay (they are shorter and keep the story moving), but the gain may be nothing. New guess to test: ONE thread in the first 35 seconds.
+- Limits: the curve has one point per ~7 s, the sentence times are estimates from word counts with 690 s for every video, and the videos have 100-500 views each.
+
 ## 2027-01-02 20:10 (where watch hours come from: suggested videos)
 - Found, 21 to 30 December: suggested videos gave 986 views but 5,202 minutes (5.3 a view); 29,715 Shorts views gave 6,941. Per full video: Barbarika 291 suggested views and 1,605 minutes, Voyager 210 and 1,168,
   Konark 156 and 811, Sangameswaram 140 and 630, Kailasa 55, Matsya 45, Roopkund 32, Gandikota 23, Chandrayaan-3 15. Space wins on the home page instead (Voyager 602 views there).

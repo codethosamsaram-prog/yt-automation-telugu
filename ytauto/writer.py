@@ -535,7 +535,7 @@ def validate(raw: dict, minutes: float | None = None, check_history: bool = True
     if sign := opening_signposts([b["narration"] for b in board["beats"]]):
         board["warnings"].append(f'beats {sign}: "first let us go / look" in the first 90 s; turn it into a clue or a question')
     if talk := opening_source_talk([b["narration"] for b in board["beats"]]):
-        board["warnings"].append(f"beats {talk}: spoken talk about the source in the first 35 s, where every video lost the most viewers; tell the "
+        board["warnings"].append(f"beats {talk}: spoken talk about the source in the first 35 s, where viewers leave fastest; tell the "
                                  "next moment of the story there and name the source later")
     thinned = thin_labels(board["beats"])   # critic T9 (render 2026-12-19: 44% labelled, 3 back-to-back)
     if thinned:
@@ -810,7 +810,7 @@ def opening_signposts(lines: list[str]) -> list[int]:
     return out
 
 
-# "do not take my word, see what this book wrote": in all six full videos measured on 2 Jan 2027 the biggest loss of viewers came 4-8 s after such a line
+# "do not take my word, see what this book wrote" stops the story at 0:10-0:35, where full videos lose viewers fastest. Not proved to be the cause (GROWTH_LOG 2 Jan 2027, 20:18)
 _SOURCE_TALK = re.compile(r"మీరే చదవండి|ఇవే. మీరే చూడండి|మాట (?:మీరే )?చూడండి|నా మాట కాదు|నేను చెప్పడం కాదు|పుకారు కాదు|సైట్‌?\s?లోనే|"
                           r"(?:పుస్తక|గెజిటీర్|గెజెటీర్|మేగజైన్|పేపర్|రిపోర్ట్)\S*[^.!?]*(?:రాసింది|రాసాడు|రాశారు|అచ్చయింది|ఉన్నాయి|ఉంది)")
 

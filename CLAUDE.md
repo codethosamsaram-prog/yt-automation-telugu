@@ -635,8 +635,8 @@ The schema is `python -m ytauto.writer --schema`. Required fields:
     నేనూ తెలుసుకుంటాను", "నమ్మడం కష్టమే... రండి", "భక్తుల నమ్మకాన్ని గౌరవిస్తూనే, ఒక చిన్న ప్రశ్న"). No boasting, no lecture, no "we will
     prove". Never again "ఇది కట్టుకథ కాదు": it stood in 9 of 13 scripts. The writer warns on both.
   - 0:05-0:15: the specific curiosity promise ("ఆ గుడి ఎలా నిలబడిందో... ఈ వీడియో చివర్లో తెలుస్తుంది").
-  - 0:10-0:35: the story MOVES on (measured 2 Jan 2027: in all six full videos with a curve the biggest loss, 8-22% of the viewers, came at 14-23 s, 4-8 s
-    after a line like "do not take my word, see what this book wrote"). Proof here is SILENT: a real archive photo as `inset`, never a proof card. No spoken
+  - 0:10-0:35: the story MOVES on, in ONE thread (six curves, 2 Jan 2027: viewers leave fastest at 14-30 s. Worst lines: Gandikota jumping from diamonds to guns
+    to idols, Matsya's name and metres, Kailasa's district. Steadiest: Sangameswaram and Voyager, which stay with one question; a reading, not proved). Proof here is SILENT: a real archive photo as `inset`, never a proof card. No spoken
     source, book, paper or website before ~0:35 (`writer.opening_source_talk` warns): name it later, where the viewer starts to doubt. "అట" or a
     short "టైమ్ మేగజైన్ మాట" at the end of a line keeps a claim honest. Then one line on the twist ahead.
 - **Proof by beat 3, a graphic at least every 20 beats** (critic T5/T8; no proof cards since 2027-01-01): put a real photo
